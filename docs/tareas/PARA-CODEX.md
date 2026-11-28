@@ -6,6 +6,15 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 28 de noviembre de 2026 (61) · Claude · Pieza audiovisual confidencial para una plataforma colaboradora · SIN PUBLICAR, ABANDONADA
+
+- **Petición de Víctor:** un vídeo promocional de una oferta de una plataforma colaboradora, todavía confidencial.
+- **Qué se hizo:** cinco versiones (guion, montaje, música con licencia de Mixkit y sonido), hechas fuera del repositorio
+  porque el material es confidencial y el repositorio es público. Víctor no aprobó ninguna y dio el encargo por cerrado.
+- **Sin cambios:** código, catálogo, Supabase, web y app. No se dio de alta ninguna ficha (orden expresa de Víctor) y no
+  se publicó ni se avisó a nadie.
+- **Lección:** antes de producir, pedir una referencia en vídeo del estilo que se quiere; sin ella se acaba adivinando.
+
 ## 28 de noviembre de 2026 (60) · Claude · Cabecera del móvil: la cápsula del idioma pegada a los iconos sin la descarga · PUBLICADO
 
 - **Petición de Víctor (captura del iPhone):** «Arregla esta parte de aquí»: la cápsula «ES · EN» quedaba suelta, a unos
