@@ -6,6 +6,20 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 29 de noviembre de 2026 (61) · Claude · Vídeo vertical de Cartagena 16 para redes · SIN CAMBIOS EN EL CÓDIGO
+
+- **Petición de Víctor:** pasar a vertical (móvil, redes) el vídeo horizontal de Cartagena 16, a pantalla completa,
+  nítido y limpio; después, «usa las imágenes reales» del correo de Fernando (Hausera).
+- **Hecho:** vídeo de 1080×1920 y 30 s, con la misma música, el mismo orden de escenas y los mismos textos. Las fotos
+  salen de la carpeta «Renders» que Fernando compartió el 26/11 en Drive (fachada vertical, piscina, salón, dormitorio,
+  terraza, cocina, pareja en la terraza y segundo salón), una distinta por escena. Ampliadas con una mezcla de
+  Real-ESRGAN y Lanczos y con un acercamiento lento. Textos en Inter, abajo, con «Puedes perder todo el capital.
+  Rentabilidad no garantizada.» y «Visualización del proyecto». El logo del principio y el cierre del final vienen del
+  vídeo original.
+- **No publicado** en ningún sitio: el archivo se entregó a Víctor en la sesión. No toca la web, la app ni Supabase.
+- **Pendiente si se reutiliza:** Fernando pidió el 29/11 matices de redacción para la ficha (p. ej. «Inviertes desde
+  100 €», «valoración» en vez de «tasación», mencionar la retención fiscal). El vídeo conserva los textos del original.
+
 ## 28 de noviembre de 2026 (60) · Claude · Cabecera del móvil: la cápsula del idioma pegada a los iconos sin la descarga · PUBLICADO
 
 - **Petición de Víctor (captura del iPhone):** «Arregla esta parte de aquí»: la cápsula «ES · EN» quedaba suelta, a unos
