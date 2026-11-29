@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-11-28",
+  "actualizadoEl": "2026-11-29",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
       "id": "emiratos-bonos-soberanos-digitales-dirhams",
       "fecha": "2026-11-27",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "Emiratos coloca 180 millones de dírhams en bonos digitales",
@@ -23,13 +23,13 @@
         "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/",
         "tipo": "organismo"
       },
-      "consultadaEl": "2026-11-28",
+      "consultadaEl": "2026-11-29",
       "tituloInformativo": "El Ministerio de Finanzas de Emiratos emite sus primeros bonos del Tesoro digitales en dírhams con Euroclear"
     },
     {
       "id": "amf-euroclear-france-liquidacion-tokenizada",
       "fecha": "2026-11-27",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "regulacion",
       "ambito": "UE",
       "titulo": "Euroclear France podrá liquidar valores tokenizados",
@@ -46,31 +46,54 @@
         "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-11-28",
+      "consultadaEl": "2026-11-29",
       "tituloInformativo": "La AMF aprueba que Euroclear France integre el sistema de liquidación DLT D-FMI+ en ESES France"
     },
     {
-      "id": "poloniex-abre-16-acciones-etf-tokenizados",
+      "id": "cnmv-inscribe-emision-tokenizada-tokenkey",
       "fecha": "2026-11-27",
-      "seccion": "hoy",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Poloniex abre 16 acciones y ETF tokenizados de EE. UU.",
-      "resumen": "El mercado de criptoactivos Poloniex abre el 27/11 a las 05:00 (UTC) la compraventa en USDT de 16 acciones y ETF de EE. UU. tokenizados de la serie bStocks, entre ellos Apple, Microsoft, Amazon y un ETF del S&P 500. Forman parte de un lote de 21 que anunció el 25/11.",
-      "porQueImporta": "El propio anuncio avisa de que tener el token no es tener la acción y no da derecho a voto. Según el emisor, cada token está respaldado 1 a 1 por una acción guardada en un intermediario regulado de EE. UU.",
+      "seccion": "importante",
+      "categoria": "regulacion",
+      "ambito": "España",
+      "titulo": "La CNMV inscribe una emisión tokenizada de 2,5 millones",
+      "resumen": "La CNMV inscribe a Ursus-3 Capital como entidad responsable del registro de una emisión de obligaciones simples de Tokenkey Properties, representada con tecnología de registros distribuidos, por 2,5 millones de euros (ISIN ES0306102007). La emisión se inscribió en el Registro Mercantil el 2 de octubre.",
+      "porQueImporta": "Es deuda española en blockchain con su registro en la CNMV. La propia CNMV advierte de que la inscripción no implica que haya validado las condiciones de la emisión ni la información del emisor.",
       "en": {
-        "titulo": "Poloniex opens trading in 16 tokenised US stocks and ETFs",
-        "resumen": "Crypto exchange Poloniex opens USDT trading in 16 tokenised US stocks and ETFs from the bStocks series at 05:00 (UTC) on 27/11, including Apple, Microsoft, Amazon and an S&P 500 ETF. They are part of a batch of 21 announced on 25/11.",
-        "porQueImporta": "The announcement itself warns that holding the token is not owning the share and carries no voting rights. According to the issuer, each token is backed 1:1 by a share held at a regulated US broker-dealer.",
-        "tituloInformativo": "Poloniex opens spot trading in 16 bStocks tokenised US stocks and ETFs"
+        "titulo": "Spain’s CNMV registers a €2.5 million tokenised bond issue",
+        "resumen": "Spain’s CNMV registers Ursus-3 Capital as the entity responsible for recording an issue of plain bonds by Tokenkey Properties, represented using distributed ledger technology, for €2.5 million (ISIN ES0306102007). The issue was entered in the Commercial Registry on 2 October.",
+        "porQueImporta": "It is Spanish debt on a blockchain with its registration at the CNMV. The CNMV itself warns that the registration does not mean it has validated the terms of the issue or the issuer’s information.",
+        "tituloInformativo": "Spain’s CNMV registers Ursus-3 Capital as the DLT registry entity for a €2.5 million Tokenkey bond issue"
       },
       "fuente": {
-        "nombre": "Poloniex, anuncio del 27/11/2026 sobre la apertura de 16 acciones y ETF tokenizados",
-        "url": "https://www.poloniex.com/announcement/45050069368899",
-        "tipo": "empresa"
+        "nombre": "CNMV, registro de entidades responsables de valores negociables basados en TRD (27/11/2026)",
+        "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+        "tipo": "regulador"
       },
-      "consultadaEl": "2026-11-28",
-      "tituloInformativo": "Poloniex abre la negociación de 16 acciones y ETF tokenizados de la serie bStocks"
+      "consultadaEl": "2026-11-29",
+      "tituloInformativo": "La CNMV inscribe a Ursus-3 Capital como registro de una emisión tokenizada de Tokenkey de 2,5 millones"
+    },
+    {
+      "id": "eurosistema-fase-2-proyecto-agora",
+      "fecha": "2026-11-27",
+      "seccion": "importante",
+      "categoria": "regulacion",
+      "ambito": "UE",
+      "titulo": "El Eurosistema se suma a la fase II de Agorá hasta 2027",
+      "resumen": "El Consejo de Gobierno del BCE aprobó el 18 de noviembre que el Eurosistema, representado por el Banco de Francia, participe en la fase II del proyecto Agorá del Centro de Innovación del BPI, que durará hasta diciembre de 2027. Los demás bancos centrales nacionales podrán sumarse a un nuevo grupo técnico.",
+      "porQueImporta": "El BCE aclara que su participación no adelanta ninguna decisión futura sobre ofrecer dinero de banco central en plataformas DLT externas o compartidas.",
+      "en": {
+        "titulo": "The Eurosystem joins phase II of Project Agorá to 2027",
+        "resumen": "On 18 November the ECB Governing Council approved the Eurosystem’s participation, represented by the Banque de France, in phase II of the BIS Innovation Hub’s Project Agorá, which runs until December 2027. Other national central banks may join a new technical group.",
+        "porQueImporta": "The ECB makes clear that taking part does not prejudge any future decision on providing central bank money on external or shared DLT platforms.",
+        "tituloInformativo": "The ECB approves the Eurosystem’s participation, through the Banque de France, in phase II of Project Agorá"
+      },
+      "fuente": {
+        "nombre": "BCE, otras decisiones del Consejo de Gobierno (27/11/2026)",
+        "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-11-29",
+      "tituloInformativo": "El BCE aprueba que el Eurosistema, a través del Banco de Francia, participe en la fase II del proyecto Agorá"
     },
     {
       "id": "canada-csa-proyecto-tokenizacion-fase-2",
@@ -92,7 +115,7 @@
         "url": "https://www.asc.ca/en/news-and-publications/news-releases/2026/11/26-csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-11-28",
+      "consultadaEl": "2026-11-29",
       "tituloInformativo": "Los supervisores de valores de Canadá abren la fase 2 de su proyecto de tokenización y piden propuestas"
     },
     {
@@ -115,31 +138,8 @@
         "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-11-28",
+      "consultadaEl": "2026-11-29",
       "tituloInformativo": "La autoridad monetaria de Hong Kong anuncia una plataforma para emitir y liquidar deuda tokenizada"
-    },
-    {
-      "id": "cnmv-avisa-entidades-belgica-25-noviembre",
-      "fecha": "2026-11-25",
-      "seccion": "importante",
-      "categoria": "riesgo",
-      "ambito": "España",
-      "titulo": "La CNMV difunde alertas del supervisor belga",
-      "resumen": "La CNMV publica una lista de entidades no registradas que le ha remitido el supervisor financiero de Bélgica, la FSMA. El documento identifica por nombre y dirección web las entidades advertidas y marca expresamente un caso de suplantación.",
-      "porQueImporta": "El aviso permite distinguir a las entidades que figuran en la lista, incluso cuando un nombre comercial se parece al de una empresa legítima.",
-      "en": {
-        "titulo": "Spain’s CNMV shares warnings from the Belgian regulator",
-        "resumen": "Spain’s CNMV publishes a list of unregistered entities reported by Belgium’s financial regulator, the FSMA. The document identifies the entities by name and website and explicitly flags one case of impersonation.",
-        "porQueImporta": "The warning helps distinguish the entities listed, including when a trading name resembles that of a legitimate firm.",
-        "tituloInformativo": "Spain’s CNMV publishes Belgian regulator warnings about unregistered entities"
-      },
-      "fuente": {
-        "nombre": "CNMV, advertencias de supervisores internacionales del 25/11/2026",
-        "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b4a2ff209-394f-4d63-8170-a9ed63e761b3%7d",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-11-28",
-      "tituloInformativo": "La CNMV publica advertencias remitidas por el supervisor belga sobre entidades no registradas"
     },
     {
       "id": "bce-valores-tokenizados-garantia-2027",
@@ -161,7 +161,7 @@
         "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-11-28",
+      "consultadaEl": "2026-11-29",
       "tituloInformativo": "El BCE amplía las garantías admisibles del Eurosistema a ciertos valores negociables emitidos en plataformas DLT autorizadas"
     },
     {
@@ -184,7 +184,7 @@
         "url": "https://www.oekb-csd.at/news/news/2026/delphi-erfolgreicher-praxistest.html",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-11-28",
+      "consultadaEl": "2026-11-29",
       "tituloInformativo": "OeKB CSD, Erste Group, RBI y SWIAT liquidan operaciones con valores en DLT y dinero de banco central vía Pontes (DELPHI)"
     }
   ]

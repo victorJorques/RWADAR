@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "fecha": "2026-11-29",
+  "generado": "2026-11-29T13:32:14.975Z",
+  "fuentes": [
+    {
+      "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 282321,
+      "sha256": "89fc305b6c85d332930e31443e0ba20dd0bbedb99e69d4b63e1b76344be7e75f",
+      "horaUtc": "2026-11-29T13:32:11.871Z",
+      "error": null
+    },
+    {
+      "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 66935,
+      "sha256": "9666aaf221f4ef24b5295a52fe29c43cb6d8277d86d3de8025235a097980fc9e",
+      "horaUtc": "2026-11-29T13:32:11.914Z",
+      "error": null
+    },
+    {
+      "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 182283,
+      "sha256": "17dc102267a17e4b13c7f41e46ec44e7250c820892c21b57fbebedd4946cb99c",
+      "horaUtc": "2026-11-29T13:32:11.915Z",
+      "error": null
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 111588,
+      "sha256": "30281936e5e4419c83903709c6d279a108013ba1c7fb36d3da6addbed079cfe1",
+      "horaUtc": "2026-11-29T13:32:11.916Z",
+      "error": null
+    },
+    {
+      "url": "https://www.asc.ca/en/news-and-publications/news-releases/2026/11/26-csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 156552,
+      "sha256": "8c2c10a7c9e11e7dd812935e41bfb98c2b38f08f5c25abdd76b7d42f973d4b3b",
+      "horaUtc": "2026-11-29T13:32:11.918Z",
+      "error": null
+    },
+    {
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 82379,
+      "sha256": "ba7937b915e42ca5e4a0635e5987a91d5cffbcc7d4ad64593d6bba485a172089",
+      "horaUtc": "2026-11-29T13:32:11.919Z",
+      "error": null
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 105545,
+      "sha256": "6e1a5c99e2979285a13795287dc48515446d13b94be8e939f8d8d30f76b661d6",
+      "horaUtc": "2026-11-29T13:32:14.860Z",
+      "error": null
+    },
+    {
+      "url": "https://www.oekb-csd.at/news/news/2026/delphi-erfolgreicher-praxistest.html",
+      "http": 200,
+      "tipo": "text/html;charset=UTF-8",
+      "bytes": 29983,
+      "sha256": "ca0d8779f192e06a5e30965a77cc63a150f45458a05c53462a81bc51ba27ee08",
+      "horaUtc": "2026-11-29T13:32:11.920Z",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "6d2d5a66-4124-58b6-9869-933fcbc1ec8b",
+  "hash": "6d2d5a66412458b69869933fcbc1ec8be131243e2d29b0559be3bb87c79dfd45",
+  "revisionAnterior": "4f87fe7f-c952-18a5-2e11-e08bf37103d7",
+  "hashRevisionAnterior": "4f87fe7fc95218a52e11e08bf37103d791d001ea3cbacbc6d56ac84c2a7d3d46",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-11-29-v2/lectura-publica/",
+  "etiqueta": "2026-11-29",
+  "fechaRadar": "2026-11-29",
+  "revisionDocumental": "2026-11-29",
+  "plataformas": 83,
+  "ofertas": 46,
+  "colecciones": {
+    "principales": 29,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "vigenciaDias": 7,
+  "venceTrasEl": "2026-12-03",
+  "nuevasAltas": 2,
+  "ofertasAltas": [
+    "raiz-milaires-devoto",
+    "nomura-landport-tokai-obu-yokohama-sugita"
+  ],
+  "plataformasAltas": [
+    "stake",
+    "scintilla-network",
+    "21x",
+    "nomura-securities"
+  ],
+  "retiradas": 0,
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

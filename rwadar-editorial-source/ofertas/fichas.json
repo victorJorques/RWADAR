@@ -589,6 +589,36 @@
     "Vendes o canjeas un lingote"
    ],
    "concepto": "lingotes de plata"
+  },
+  {
+   "slug": "raiz-milaires-devoto",
+   "escena": "edificio",
+   "op": {
+    "pisos": 6,
+    "mat": "blanco",
+    "semilla": 1229
+   },
+   "lugar": "Buenos Aires · Argentina",
+   "pasos": [
+    "Compras tokens del piso",
+    "Cobras la renta cada mes",
+    "Vendes en Raíz o esperas"
+   ],
+   "concepto": "un edificio de pisos en Buenos Aires"
+  },
+  {
+   "slug": "nomura-landport-tokai-obu-yokohama-sugita",
+   "escena": "empresa",
+   "op": {
+    "forma": "nave"
+   },
+   "lugar": "Aichi y Yokohama · Japón",
+   "pasos": [
+    "Lo pides en Nomura",
+    "Cobras el reparto cada semestre",
+    "Se venden las naves al final"
+   ],
+   "concepto": "naves logísticas en Japón"
   }
  ]
 }

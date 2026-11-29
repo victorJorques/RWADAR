@@ -1,0 +1,49 @@
+{
+  "fecha": "2026-11-29",
+  "nota": "Cambios del radar comprobados el 29/11/2026. Parte de la publicada 2026-11-28 (147 fuentes). Hoy se contrastan de nuevo todas con las capturas de las 13:2x–13:3x UTC; cuatro se leyeron a mano (abajo). Ninguna fuente cambia de dirección ni se sustituye.",
+  "fuentes": {},
+  "comprobacionesCambiadas": [],
+  "plataformas": {},
+  "verificacionesManuales": {
+    "spiko-regafi-pasaporte-es": {
+      "motivo": "La página de REGAFI no carga sus datos en la captura (se pintan con JavaScript). Se leyó la API pública de pasaportes salientes del mismo registro.",
+      "metodo": "API pública de REGAFI (prd-banque-passeports-sortants), leída con curl el 29/11/2026 a las 13:33:25 UTC; copia en radar-manual/regafi-spiko-pasaporte-espagne.json (SHA-256 fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6, igual que del 26 al 28/11)",
+      "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+      "literales": [
+        "\"type_passeport\": \"Libre prestation de services\"",
+        "\"pays\": \"ESPAGNE\", \"date_debut\": \"2026-01-08\""
+      ]
+    },
+    "paxg-occ": {
+      "motivo": "La captura recibe una respuesta que no es el PDF; con un navegador normal (Chromium, sin sesión) el servidor entrega el PDF.",
+      "metodo": "PDF descargado con Chromium el 29/11/2026 a las 13:33:50 UTC (SHA-256 b8cbc850db1698718fbe2d6bfe95659ed6db530ae614a5537f6cb66c6497a274, el mismo que del 26 al 28/11); texto en radar-manual/occ-trust-by-name.txt (SHA-256 f21564dc5e73abee56adab8afd8d374932ae3b8e696d4326ff350dcea1d68239)",
+      "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+      "literales": [
+        "Trust Banks Active As of 10/31/2026",
+        "25379 Paxos Trust Company, National Association"
+      ]
+    },
+    "colb-web": {
+      "motivo": "La captura se quedó con la portada a medio cargar (menos texto); leída otra vez con Chromium, esperando a que cargue entera.",
+      "metodo": "Página leída con Chromium (sin sesión) el 29/11/2026 a las 13:34:06 UTC; texto completo en radar-manual/colb-web.txt (SHA-256 f76d00a1530f941bbe52adbb67f23e78b48f0fe2ee7d74f9da115f8c5a35f53b); sin personas",
+      "url": "https://www.colb.finance/",
+      "literales": [
+        "Colb Asset SA is a registered financial intermediary under Swiss law",
+        "member of ARIF",
+        "Pre-IPO opportunities"
+      ]
+    },
+    "bondea-duk": {
+      "motivo": "Las respuestas de las preguntas frecuentes de Bondea están plegadas y la captura solo guarda el texto visible; con Chromium se leyó también el texto de las respuestas plegadas.",
+      "metodo": "Página leída con Chromium (sin sesión) el 29/11/2026 a las 13:34:17 UTC; texto visible y de las respuestas plegadas en radar-manual/bondea-duk.txt (SHA-256 1caf8d7ca8cb31010baaaa0d7523f455eeeffa0f9d450f3edd058ef4aa155f3c)",
+      "url": "https://bondea.lt/lt/duk",
+      "literales": [
+        "Lietuvos banko licencijuota ir prižiūrima",
+        "Axiology DLT",
+        "Minimali investavimo suma „Bondea“ platformoje yra 500 arba 1000 EUR"
+      ]
+    }
+  },
+  "sustituciones": {},
+  "retiradas": {}
+}

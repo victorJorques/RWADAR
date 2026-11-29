@@ -1,0 +1,34 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-11-29",
+  "etiqueta": "2026-11-29",
+  "revisionAnterior": "4f87fe7f-c952-18a5-2e11-e08bf37103d7",
+  "revisionNueva": "6d2d5a66-4124-58b6-9869-933fcbc1ec8b",
+  "decision": "Orden de la dirección del 29/11/2026: actualización de RWAdar con la investigación consolidada V4 de ese día, «lo de siempre» (quitar lo caducado y añadir las ofertas, plataformas, noticias y gráfico nuevos). Ninguna oferta publicada había caducado (releídas hoy); entran las ofertas con fuente primaria y condiciones leídas hoy y las plataformas con su web y su registro leídos hoy; el radar entero se comprobó hoy.",
+  "archivos": {
+    "altas.json": "774cceb37e5a5a3450e42807e619cf51df4d24eb4a6f06e197ef378e3ebc7bed",
+    "fuentes/lecturas-2026-11-29.json": "dafcb3c41d1cc8bbbb45f9c6778fea20825b73f1f15ddcf45fb67bc09cd34ba6",
+    "radar-contraste-2026-11-29.json": "4d0d7963e076084ddeec60a615c1fbeff7bce4ee2ba6bccb86d54c6b42a5c42b",
+    "cambios-radar.json": "a3abe4c67522acd45f9a0c847afd54d48f899bf4614d0882ffc04a0f15910c58",
+    "vigia.json": "43588b004feda0f0886b16a9be3cda139c51b64fb689d8013b1c31965f4b3c28"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "stake",
+      "scintilla-network",
+      "21x",
+      "nomura-securities"
+    ],
+    "ofertas": [
+      "raiz-milaires-devoto",
+      "nomura-landport-tokai-obu-yokohama-sugita"
+    ]
+  },
+  "colecciones": {
+    "principales": 29,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-11-29T13:15:08Z – 2026-11-29T13:15:12Z"
+}

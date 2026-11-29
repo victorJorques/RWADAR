@@ -1,0 +1,113 @@
+{
+  "tipo": "ensayo_local_pglite",
+  "ejecutadoEl": "2026-11-29T13:35:31.690Z",
+  "etiqueta": "2026-11-29",
+  "revisionAnterior": "4f87fe7f-c952-18a5-2e11-e08bf37103d7",
+  "revisionNueva": "6d2d5a66-4124-58b6-9869-933fcbc1ec8b",
+  "sha256AplicarYAprobar": "8d04bd0c6b3b31118d1dfd50badfb1618d965bdb24eaf1c0523a29b0465f80e5",
+  "pruebas": [
+    "inventario: una transacción serializable; guarda (publicada 4f87fe7f con su huella 4f87fe7fc952…, catálogo no retirado, fecha del 29/11 al 03/12, destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 4 plataformas, con guarda y comprobación de que quedan exactas); inserts idempotentes en rwadar_catalogo (1 en revisiones, 158 en fuentes, 83 en plataformas, 302 en plataforma_fuentes, 94 en alertas, 106 en alerta_fuentes, 46 en ofertas); aprobación al final; sin DDL, borrados, updates en public, permisos, Auth ni funciones",
+    "cadena de producción (seed antes de ARTEX + 29 lotes, del 2026-10-22 a la 2026-11-28): la publicada es la 4f87fe7f",
+    "antes de aplicar, PGlite enseña la 2026-11-28 local (79 plataformas, 44 ofertas 28/13/3, documentación idéntica) y lo leído como visitante en lectura-publica/",
+    "idempotente: aplicarla dos veces da lo mismo",
+    "public.plataformas: las 84 de antes, idénticas, y las 4 nuevas exactas (83 en el radar y 5 descartadas); regiones, igual; public.fuentes, cambios de estado, avisos y emisiones, intactos (dar de alta no avisa a nadie); las revisiones anteriores se conservan y la nueva queda aprobada",
+    "publicada la revisión nueva: 83 plataformas y 46 ofertas (29 principales, 13 de reventa y 4 en camino); las 4 plataformas y las 2 ofertas nuevas, con sus datos de altas.json; las 44 ofertas y las 79 plataformas de antes, iguales a la 2026-11-28 salvo la revisión, el manifiesto del lote y las fechas de consulta del radar; las 5 descartadas, iguales",
+    "lector de la web (validarLotePublicoV2) y de la app (adaptarCatalogoV2): aceptan 83 plataformas y 46 ofertas con 4 en camino; el lote vale del 29/11 al 06/12 y caduca el 07/12; cada tarjeta vale 7 días desde su comprobación (las nuevas, hasta el 06/12; las del 28/11, hasta el 05/12; las del 27/11, hasta el 04/12; Liqi, Mitsui y mTBILL, hasta el 03/12); las tarjetas de antes no cambian",
+    "sincronizador real con estas vistas: 83 plataformas, 46 ofertas y 5 descartadas (CSV de 88 filas); sin añadir las 6 páginas nuevas a la lista cerrada las fichas no se generan; con la lista nueva salen 134 páginas, las 6 nuevas incluidas y en el sitemap",
+    "worker con la lista nueva: las 6 fichas nuevas (ofertas y plataformas) se sirven",
+    "exportado a /tmp/claude-0/export-1129 lo que leería un visitante después de aplicar",
+    "si la revisión nueva y sus plataformas ya estaban dentro, el aplicador la aprueba y la publica sin duplicar ni cambiar filas",
+    "falla y no deja nada: la publicada no es la 2026-11-28 (es la 2026-11-27.3, cf150c1e) → Publicación distinta de la revisión anterior prevista: cf150c1e-16ba-8507-2779-cbd2057dad3f. No aplicar este lote.",
+    "falla y no deja nada: la revisión publicada con otra huella → La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+    "falla y no deja nada: el catálogo está retirado → Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+    "falla y no deja nada: la revisión destino ya existe con otra huella → La revisión destino existe con otra identidad o está retirada",
+    "falla y no deja nada: aplicada después del último día vigente (lote caducado) → Lote caducado: sus fichas valían hasta el 03/12/2026. No aplicar este lote.",
+    "falla y no deja nada: una plataforma del radar no está en public.plataformas (catálogo incompleto) → Catálogo incompleto: se conserva el lote anterior",
+    "falla y no deja nada: una plataforma nueva ya existe con otros datos → La plataforma stake ya existe con otros datos: no aplicar.",
+    "falla y no deja nada: el radar no tiene las 79 plataformas previstas (hay una más) → El radar no tiene 79 plataformas (ni las 83 de este lote): no aplicar."
+  ],
+  "casos": [
+    {
+      "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
+      "falla": false,
+      "publicada": "6d2d5a66-4124-58b6-9869-933fcbc1ec8b"
+    },
+    {
+      "caso": "la publicada no es la 2026-11-28 (es la 2026-11-27.3, cf150c1e)",
+      "falla": true,
+      "error": "Publicación distinta de la revisión anterior prevista: cf150c1e-16ba-8507-2779-cbd2057dad3f. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión publicada con otra huella",
+      "falla": true,
+      "error": "La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el catálogo está retirado",
+      "falla": true,
+      "error": "Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión destino ya existe con otra huella",
+      "falla": true,
+      "error": "La revisión destino existe con otra identidad o está retirada",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada después del último día vigente (lote caducado)",
+      "falla": true,
+      "error": "Lote caducado: sus fichas valían hasta el 03/12/2026. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma del radar no está en public.plataformas (catálogo incompleto)",
+      "falla": true,
+      "error": "Catálogo incompleto: se conserva el lote anterior",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma nueva ya existe con otros datos",
+      "falla": true,
+      "error": "La plataforma stake ya existe con otros datos: no aplicar.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el radar no tiene las 79 plataformas previstas (hay una más)",
+      "falla": true,
+      "error": "El radar no tiene 79 plataformas (ni las 83 de este lote): no aplicar.",
+      "todoIgual": true
+    }
+  ],
+  "inventario": {
+    "rwadar_catalogo.revisiones": 1,
+    "rwadar_catalogo.fuentes": 158,
+    "rwadar_catalogo.plataformas": 83,
+    "rwadar_catalogo.plataforma_fuentes": 302,
+    "rwadar_catalogo.alertas": 94,
+    "rwadar_catalogo.alerta_fuentes": 106,
+    "rwadar_catalogo.ofertas": 46,
+    "public.regiones": 0,
+    "public.plataformas": 4
+  },
+  "lecturaPublica": true,
+  "tarjetasNuevas": {
+    "raiz-milaires-devoto": {
+      "minimo": "Desde 50 USD",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Venta en la plataforma con un 2 % de coste; sin mercado público",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "nomura-landport-tokai-obu-yokohama-sugita": {
+      "minimo": "Desde 1.000.000 JPY (1 unidad)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Al venderse los inmuebles (unos 7 años); antes, venta solo con Nomura y en sus ventanas",
+      "estado": "Anuncio documentado · apertura sin confirmar",
+      "vencida": false
+    }
+  },
+  "resultado": "correcto"
+}
