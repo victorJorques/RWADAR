@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-11-28",
+  "actualizadoEl": "2026-11-29",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Cabecera del móvil en la web: más margen arriba (12 px, y 16 px bajo el reloj con RWAdar en la pantalla de inicio) y 9 px abajo; el desplazamiento a los anclajes cuenta la zona segura. Revisado por la sesión principal.",
+  "nota": "Catálogo 2026-11-29 (revisión 6d2d5a66): 2 ofertas y 4 plataformas nuevas de la investigación V4, radar comprobado entero, noticias del 29/11 (CNMV/Tokenkey y Agorá II), fichas, portadas, ilustraciones, transparencia y textos del radar en inglés.",
   "revisionAprobada": {
-    "commit": "3e6c24e4d5a035893fa966a2b3927cc26a97f9c9",
-    "contenidoSha256": "sha256:51970287bfee7067edef74477ac762ffdccf6ccbbb5bf921677431a69e47fba8",
+    "commit": "c0d9619559071019e4cb347041bddad4486ee6fc",
+    "contenidoSha256": "sha256:e6ba976079f79b7a2426d9be3415dcf877b114c6b9d0891a40ad06466f0ac0fc",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
