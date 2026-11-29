@@ -1,0 +1,122 @@
+{
+ "vara-stake": {
+  "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+  "horaUtc": "2026-11-29T13:21:02Z",
+  "http": 200,
+  "archivo": "fuentes/vara-stake.txt",
+  "sha256": "d4699e865df655e2cc62e601dcfb15df2221231a18f80cc15834e34ef9470034",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-tokenized": {
+  "url": "https://getstake.com/tokenized",
+  "horaUtc": "2026-11-29T13:21:09Z",
+  "http": 200,
+  "archivo": "fuentes/stake-tokenized.txt",
+  "sha256": "ddecbb7c8962c9e853a0bcc3759fa54f32999a97a3e0ee8c74520531a3c336b7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-riesgos": {
+  "url": "https://getstake.com/legal/key-risks/tokenized-properties",
+  "horaUtc": "2026-11-29T13:21:16Z",
+  "http": 200,
+  "archivo": "fuentes/stake-riesgos.txt",
+  "sha256": "9be5e03125f6a1a9a71680a9685108bb52a2db41f69386b88ad8ed28bf49e3dc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "vara-scintilla": {
+  "url": "https://www.vara.ae/en/licenses-and-register/public-register/scintilla-network-fze/",
+  "horaUtc": "2026-11-29T13:21:22Z",
+  "http": 200,
+  "archivo": "fuentes/vara-scintilla.txt",
+  "sha256": "e224edb1172852844f9d205574830660b01cb5ce35c7e9f818e177eee91fe9bb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "scintilla-web": {
+  "url": "https://www.scintillanetwork.com/",
+  "horaUtc": "2026-11-29T13:21:31Z",
+  "http": 200,
+  "archivo": "fuentes/scintilla-web.txt",
+  "sha256": "1359a78e0d539d50446d777d2c10dce5b503a394a11060bbd5afee3023891207",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "scintilla-greatx": {
+  "url": "https://www.scintillanetwork.com/greatx",
+  "horaUtc": "2026-11-29T13:21:37Z",
+  "http": 200,
+  "archivo": "fuentes/scintilla-greatx.txt",
+  "sha256": "446df5982fb543f73db9bbb27bf0a4d215a765f50b05e1fb48f101588d124897",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bafin-21x": {
+  "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=162185",
+  "horaUtc": "2026-11-29T13:21:46Z",
+  "http": 200,
+  "archivo": "fuentes/bafin-21x.txt",
+  "sha256": "7423a25c5e9a9335b648738ec373bdb7859eec76f1ef22d6fcd7ee593e5443fa",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "21x-web": {
+  "url": "https://21x.eu/",
+  "horaUtc": "2026-11-29T13:21:55Z",
+  "http": 200,
+  "archivo": "fuentes/21x-web.txt",
+  "sha256": "39415764eb3b18728468e6dfeec342c74abb5700fc4a2b2d64ee397e8696b366",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "21x-regulacion": {
+  "url": "https://21x.eu/regulatory",
+  "horaUtc": "2026-11-29T13:22:03Z",
+  "http": 200,
+  "archivo": "fuentes/21x-regulacion.txt",
+  "sha256": "1c80f7498bfa46f2457e946e81fd38ed880a5f84e03d78f2338d259efca4c06f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-landport": {
+  "url": "https://www.nomura.co.jp/sto/st12/",
+  "horaUtc": "2026-11-29T13:22:11Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-landport.txt",
+  "sha256": "43c6d29e14fbdb8a0f91aeda5ac733bd1952ef4b3b34eea01b05a7f3ab3e3bf2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-st": {
+  "url": "https://www.nomura.co.jp/sto/",
+  "horaUtc": "2026-11-29T13:22:20Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-st.txt",
+  "sha256": "79df97b636ee0188e5fb5ae816c897fcc2790f1e21f8b2874443bfdd5a134a95",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "raiz-proyectos": {
+  "url": "https://raiz.finance/proyectos",
+  "horaUtc": "2026-11-29T13:22:27Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-proyectos.txt",
+  "sha256": "be279cbeb1a58552428c8f0fd8755da2245e0437d87cf04d7f8742dd6f6a4620",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "raiz-milaires": {
+  "url": "https://raiz.finance/proyectos/milaires",
+  "horaUtc": "2026-11-29T13:22:33Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-milaires.txt",
+  "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "raiz-marco-legal": {
+  "url": "https://raiz.finance/marco-legal",
+  "horaUtc": "2026-11-29T13:22:39Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-marco-legal.txt",
+  "sha256": "3cd4d1416bc8d1c6843f1ef77525b1ed4bdae076a7644d1ec7cbc1b07b992708",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "raiz-faq": {
+  "url": "https://raiz.finance/faqs",
+  "horaUtc": "2026-11-29T13:22:46Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-faq.txt",
+  "sha256": "14ee2cac4b3a5851a54c6e4a10741f918023d982f01c71fb2bb1c86cf23398d4",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

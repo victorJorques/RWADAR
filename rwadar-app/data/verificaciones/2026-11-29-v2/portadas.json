@@ -1,0 +1,37 @@
+{
+  "nota": "Portadas de las 4 plataformas nuevas de la entrega 2026-11-29: representación editorial generada con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (1024×1024, mismo estilo realista y sin texto).",
+  "portadas": [
+    {
+      "empresa": "Stake",
+      "maestro": "stake.webp",
+      "semilla": 1301,
+      "descripcionVisual": "Torres de viviendas junto a un puerto deportivo en Dubái al atardecer, por los inmuebles de la plataforma; no es un inmueble suyo.",
+      "prompt": "residential towers along a marina in Dubai at golden hour, calm water with moored yachts, palm trees on the promenade, no signs or logos",
+      "paginaReferencia": "https://getstake.com/tokenized"
+    },
+    {
+      "empresa": "Scintilla Network",
+      "maestro": "scintilla-network.webp",
+      "semilla": 1307,
+      "descripcionVisual": "Rascacielos de oficinas de Dubái vistos desde abajo con cielo despejado, por el distribuidor de Dubái; no es su sede.",
+      "prompt": "glass office skyscrapers of a Dubai business district seen from street level looking up, clear blue sky, crisp daylight, no signs or logos",
+      "paginaReferencia": "https://www.scintillanetwork.com/"
+    },
+    {
+      "empresa": "21X",
+      "maestro": "21x.webp",
+      "semilla": 1319,
+      "descripcionVisual": "Rascacielos del distrito financiero de Fráncfort sobre el río Meno, por el mercado regulado alemán; no es su sede.",
+      "prompt": "Frankfurt financial district skyline over the Main river at blue hour, calm water reflections, bridge in the foreground, no signs or logos",
+      "paginaReferencia": "https://21x.eu/"
+    },
+    {
+      "empresa": "Nomura Securities",
+      "maestro": "nomura-securities.webp",
+      "semilla": 1321,
+      "descripcionVisual": "Calle de oficinas de Tokio con edificios de cristal y piedra a primera hora, por la casa de valores japonesa; no es su sede.",
+      "prompt": "quiet street in central Tokyo office district with glass and stone buildings in early morning light, clean sidewalk, a few ginkgo trees, no signs or logos, no people",
+      "paginaReferencia": "https://www.nomura.co.jp/sto/"
+    }
+  ]
+}

@@ -151,6 +151,17 @@
     "schindlersx-marketplace": ["SilverBits SLVR", "Fully raised", "Offer closed"],
     "schindlersx-about": ["Schindlers Digital Assets \\(Pty\\) Ltd, a registered Financial Services Provider, FSP 53789"],
     "schindlersx-silverbits": ["Open to South African and international investors", "Restrictions apply"],
-    "sfc-vatp-licenciadas": ["List of licensed virtual asset trading platforms", "BUT670 EXIO Limited N/A EX\\.IO 18/12/2024"]
+    "sfc-vatp-licenciadas": ["List of licensed virtual asset trading platforms", "BUT670 EXIO Limited N/A EX\\.IO 18/12/2024"],
+    "vara-stake": ["VL/26/11/001", "Licence Issued: 2026/11/09", "Permitted to serve UAE-based customers only", "Status: Active"],
+    "stake-tokenized": ["Tokenized Properties", "Coming soon", "start from AED 2,000", "Powered by Solana"],
+    "stake-riesgos": ["Stake RWA FZE is licensed by the Virtual Assets Regulatory Authority \\(VARA\\) to provide Broker-Dealer Services"],
+    "vara-scintilla": ["VL/23/07/003", "Broker-Dealer Services", "Exchange Services", "Status: Active"],
+    "scintilla-web": ["VARA-regulated entity licensed to operate broker-dealer and exchange services"],
+    "scintilla-greatx": ["Qualified & Institutional Investors", "Scintilla is not the issuer or obligor of GRTX", "VARA has not approved or endorsed GRTX"],
+    "bafin-21x": ["21X AG", "Betrieb von DLT-TSS", "16\\.12\\.2024"],
+    "21x-web": ["Licensed under the EU DLT Regime", "Secondary markets for blockchain-based financial instruments", "Open access for any onboarded user"],
+    "21x-regulacion": ["Following our license award in December 2024"],
+    "nomura-st": ["不動産ST", "取扱実績", "関東財務局長（金商）第142号"],
+    "nomura-landport": ["申込期間\\s*2026年12月7日", "発行価格\\s*100万円/口", "野村證券以外の口座への移管はできず"]
   }
 }

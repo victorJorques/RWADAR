@@ -1,0 +1,140 @@
+{
+ "version": 1,
+ "pase": 1,
+ "fecha": "2026-11-29",
+ "edicionSha256": "fe81b4223a71a7e1ffa5c4ceb17f03364404b016a11f474c647b857f1bd95875",
+ "veredicto": "conforme",
+ "noticias": [
+  {
+   "id": "emiratos-bonos-soberanos-digitales-dirhams",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/",
+    "http": 200,
+    "horaUtc": "2026-11-29T13:32:11.871Z",
+    "sha256": "89fc305b6c85d332930e31443e0ba20dd0bbedb99e69d4b63e1b76344be7e75f",
+    "caida": false
+   },
+   "literal": "AED 180 million (approximately USD 50 million), with a two-year tenor",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "amf-euroclear-france-liquidacion-tokenizada",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
+    "http": 200,
+    "horaUtc": "2026-11-29T13:32:11.914Z",
+    "sha256": "9666aaf221f4ef24b5295a52fe29c43cb6d8277d86d3de8025235a097980fc9e",
+    "caida": false
+   },
+   "literal": "Décision d’approbation des modifications de règles de fonctionnement du dépositaire central Euroclear France",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "cnmv-inscribe-emision-tokenizada-tokenkey",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+    "http": 200,
+    "horaUtc": "2026-11-29T13:32:11.915Z",
+    "sha256": "17dc102267a17e4b13c7f41e46ec44e7250c820892c21b57fbebedd4946cb99c",
+    "caida": false
+   },
+   "literal": "emisión de obligaciones simples no convertibles, representada mediante sistemas basados en tecnología de registros distribuidos, con ISIN ES0306102007 e importe de 2.500.000 euros",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "eurosistema-fase-2-proyecto-agora",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+    "http": 200,
+    "horaUtc": "2026-11-29T13:32:11.916Z",
+    "sha256": "30281936e5e4419c83903709c6d279a108013ba1c7fb36d3da6addbed079cfe1",
+    "caida": false
+   },
+   "literal": "Phase II of the BIS Innovation Hub’s Project Agorá which is due to run until December 2027",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "canada-csa-proyecto-tokenizacion-fase-2",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://www.asc.ca/en/news-and-publications/news-releases/2026/11/26-csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants",
+    "http": 200,
+    "horaUtc": "2026-11-29T13:32:11.918Z",
+    "sha256": "8c2c10a7c9e11e7dd812935e41bfb98c2b38f08f5c25abdd76b7d42f973d4b3b",
+    "caida": false
+   },
+   "literal": "invited to submit proposals by March 26, 2027",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "hong-kong-hkma-plataforma-bonos-tokenizados",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
+    "http": 200,
+    "horaUtc": "2026-11-29T13:32:11.919Z",
+    "sha256": "ba7937b915e42ca5e4a0635e5987a91d5cffbcc7d4ad64593d6bba485a172089",
+    "caida": false
+   },
+   "literal": "Launch of CMU Digital Asset Platform",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "bce-valores-tokenizados-garantia-2027",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+    "http": 200,
+    "horaUtc": "2026-11-29T13:32:14.860Z",
+    "sha256": "6e1a5c99e2979285a13795287dc48515446d13b94be8e939f8d8d30f76b661d6",
+    "caida": false
+   },
+   "literal": "implementation planned to take effect in June 2027",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "austria-delphi-liquidacion-dinero-banco-central",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://www.oekb-csd.at/news/news/2026/delphi-erfolgreicher-praxistest.html",
+    "http": 200,
+    "horaUtc": "2026-11-29T13:32:11.920Z",
+    "sha256": "ca0d8779f192e06a5e30965a77cc63a150f45458a05c53462a81bc51ba27ee08",
+    "caida": false
+   },
+   "literal": "DELPHI",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  }
+ ],
+ "hoyCorrecto": true,
+ "faltaAlgo": [],
+ "correcciones": []
+}

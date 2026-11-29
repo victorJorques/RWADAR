@@ -1,0 +1,148 @@
+{
+  "fecha": "2026-11-29",
+  "fuentesNuevas": 11,
+  "correctas": 11,
+  "contraste": [
+    {
+      "id": "vara-stake",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+      "horaUtc": "2026-11-29T13:21:02Z",
+      "copia": "fuentes/vara-stake.txt",
+      "sha256": "d4699e865df655e2cc62e601dcfb15df2221231a18f80cc15834e34ef9470034",
+      "comprobaciones": [
+        "VL/26/11/001",
+        "Licence Issued: 2026/11/09",
+        "Permitted to serve UAE-based customers only",
+        "Status: Active"
+      ],
+      "ok": true
+    },
+    {
+      "id": "stake-tokenized",
+      "url": "https://getstake.com/tokenized",
+      "horaUtc": "2026-11-29T13:21:09Z",
+      "copia": "fuentes/stake-tokenized.txt",
+      "sha256": "ddecbb7c8962c9e853a0bcc3759fa54f32999a97a3e0ee8c74520531a3c336b7",
+      "comprobaciones": [
+        "Tokenized Properties",
+        "Coming soon",
+        "start from AED 2,000",
+        "Powered by Solana"
+      ],
+      "ok": true
+    },
+    {
+      "id": "stake-riesgos",
+      "url": "https://getstake.com/legal/key-risks/tokenized-properties",
+      "horaUtc": "2026-11-29T13:21:16Z",
+      "copia": "fuentes/stake-riesgos.txt",
+      "sha256": "9be5e03125f6a1a9a71680a9685108bb52a2db41f69386b88ad8ed28bf49e3dc",
+      "comprobaciones": [
+        "Stake RWA FZE is licensed by the Virtual Assets Regulatory Authority \\(VARA\\) to provide Broker-Dealer Services"
+      ],
+      "ok": true
+    },
+    {
+      "id": "vara-scintilla",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/scintilla-network-fze/",
+      "horaUtc": "2026-11-29T13:21:22Z",
+      "copia": "fuentes/vara-scintilla.txt",
+      "sha256": "e224edb1172852844f9d205574830660b01cb5ce35c7e9f818e177eee91fe9bb",
+      "comprobaciones": [
+        "VL/23/07/003",
+        "Broker-Dealer Services",
+        "Exchange Services",
+        "Status: Active"
+      ],
+      "ok": true
+    },
+    {
+      "id": "scintilla-web",
+      "url": "https://www.scintillanetwork.com/",
+      "horaUtc": "2026-11-29T13:21:31Z",
+      "copia": "fuentes/scintilla-web.txt",
+      "sha256": "1359a78e0d539d50446d777d2c10dce5b503a394a11060bbd5afee3023891207",
+      "comprobaciones": [
+        "VARA-regulated entity licensed to operate broker-dealer and exchange services"
+      ],
+      "ok": true
+    },
+    {
+      "id": "scintilla-greatx",
+      "url": "https://www.scintillanetwork.com/greatx",
+      "horaUtc": "2026-11-29T13:21:37Z",
+      "copia": "fuentes/scintilla-greatx.txt",
+      "sha256": "446df5982fb543f73db9bbb27bf0a4d215a765f50b05e1fb48f101588d124897",
+      "comprobaciones": [
+        "Qualified & Institutional Investors",
+        "Scintilla is not the issuer or obligor of GRTX",
+        "VARA has not approved or endorsed GRTX"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bafin-21x",
+      "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=162185",
+      "horaUtc": "2026-11-29T13:21:46Z",
+      "copia": "fuentes/bafin-21x.txt",
+      "sha256": "7423a25c5e9a9335b648738ec373bdb7859eec76f1ef22d6fcd7ee593e5443fa",
+      "comprobaciones": [
+        "21X AG",
+        "Betrieb von DLT-TSS",
+        "16\\.12\\.2024"
+      ],
+      "ok": true
+    },
+    {
+      "id": "21x-web",
+      "url": "https://21x.eu/",
+      "horaUtc": "2026-11-29T13:21:55Z",
+      "copia": "fuentes/21x-web.txt",
+      "sha256": "39415764eb3b18728468e6dfeec342c74abb5700fc4a2b2d64ee397e8696b366",
+      "comprobaciones": [
+        "Licensed under the EU DLT Regime",
+        "Secondary markets for blockchain-based financial instruments",
+        "Open access for any onboarded user"
+      ],
+      "ok": true
+    },
+    {
+      "id": "21x-regulacion",
+      "url": "https://21x.eu/regulatory",
+      "horaUtc": "2026-11-29T13:22:03Z",
+      "copia": "fuentes/21x-regulacion.txt",
+      "sha256": "1c80f7498bfa46f2457e946e81fd38ed880a5f84e03d78f2338d259efca4c06f",
+      "comprobaciones": [
+        "Following our license award in December 2024"
+      ],
+      "ok": true
+    },
+    {
+      "id": "nomura-st",
+      "url": "https://www.nomura.co.jp/sto/",
+      "horaUtc": "2026-11-29T13:22:20Z",
+      "copia": "fuentes/nomura-st.txt",
+      "sha256": "79df97b636ee0188e5fb5ae816c897fcc2790f1e21f8b2874443bfdd5a134a95",
+      "comprobaciones": [
+        "不動産ST",
+        "取扱実績",
+        "関東財務局長（金商）第142号"
+      ],
+      "ok": true
+    },
+    {
+      "id": "nomura-landport",
+      "url": "https://www.nomura.co.jp/sto/st12/",
+      "horaUtc": "2026-11-29T13:22:11Z",
+      "copia": "fuentes/nomura-landport.txt",
+      "sha256": "43c6d29e14fbdb8a0f91aeda5ac733bd1952ef4b3b34eea01b05a7f3ab3e3bf2",
+      "comprobaciones": [
+        "申込期間\\s*2026年12月7日",
+        "発行価格\\s*100万円/口",
+        "野村證券以外の口座への移管はできず"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 147 fuentes de antes se comprobaron hoy: radar-contraste-2026-11-29.json (comprobar-radar.mjs y cambios-radar.json)."
+}

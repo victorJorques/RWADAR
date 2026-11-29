@@ -332,6 +332,20 @@
    "encuadre": "70% 55%",
    "concepto": "plata fundida vertiéndose en un molde de lingote en una fundición, imagen genérica; no la del producto",
    "prompt": "close-up of glowing molten silver being poured from a crucible into a plain steel ingot mold in a small foundry, sparks, dark background, no text, no people"
+  },
+  "raiz-milaires-devoto": {
+   "modelo": "realvisxl",
+   "semilla": 1229,
+   "encuadre": "70% 55%",
+   "concepto": "un edificio de viviendas moderno de pocas plantas entre árboles en un barrio residencial de Buenos Aires, imagen genérica; no el del proyecto",
+   "prompt": "modern six-storey residential building with balconies among tall jacaranda trees on a quiet tree-lined street in a Buenos Aires neighbourhood, late afternoon light, no signs, no people"
+  },
+  "nomura-landport-tokai-obu-yokohama-sugita": {
+   "modelo": "realvisxl",
+   "semilla": 1237,
+   "encuadre": "70% 55%",
+   "concepto": "una gran nave logística de varias plantas con rampas para camiones en un polígono de Japón, imagen genérica; no las del producto",
+   "prompt": "large multi-storey modern logistics warehouse with spiral truck ramp in an industrial area in Japan, clear winter daylight, empty loading bays, no logos or signs, no people"
   }
  }
 }
