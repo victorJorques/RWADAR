@@ -507,6 +507,26 @@
       "revisadoEl": "2026-11-26"
     },
     {
+      "slug": "nomura-landport-tokai-obu-yokohama-sugita",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-nomura-landport-tokai-obu-yokohama-sugita.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 42810,
+      "hashSha256": "ecf0bf5381f3fdab02de1ec164ada1866dc6696005aadd96a84fe2d2c50100cc",
+      "alt": "Ilustración editorial de una gran nave logística de varias plantas con rampas para camiones en un polígono de Japón, imagen genérica; no las del producto, imagen generada con IA. Pasos: lo pides en Nomura; cobras el reparto cada semestre; se venden las naves al final. No es una foto del activo real.",
+      "concepto": "una gran nave logística de varias plantas con rampas para camiones en un polígono de Japón, imagen genérica; no las del producto",
+      "pasos": [
+        "Lo pides en Nomura",
+        "Cobras el reparto cada semestre",
+        "Se venden las naves al final"
+      ],
+      "lugar": "Aichi y Yokohama · Japón",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-11-26"
+    },
+    {
       "slug": "osl-taikang-kaitai-usd-mmf",
       "categoria": "Tesoro y fondos",
       "archivo": "oferta-osl-taikang-kaitai-usd-mmf.webp",
@@ -542,6 +562,26 @@
         "Vendes y cobras en euros"
       ],
       "lugar": "Custodia en España",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-11-26"
+    },
+    {
+      "slug": "raiz-milaires-devoto",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-raiz-milaires-devoto.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 83482,
+      "hashSha256": "5ec1f6944efb42458415d4a4052af7f33265b420e37c9b5b715fd6283bd60c74",
+      "alt": "Ilustración editorial de un edificio de viviendas moderno de pocas plantas entre árboles en un barrio residencial de Buenos Aires, imagen genérica; no el del proyecto, imagen generada con IA. Pasos: compras tokens del piso; cobras la renta cada mes; vendes en Raíz o esperas. No es una foto del activo real.",
+      "concepto": "un edificio de viviendas moderno de pocas plantas entre árboles en un barrio residencial de Buenos Aires, imagen genérica; no el del proyecto",
+      "pasos": [
+        "Compras tokens del piso",
+        "Cobras la renta cada mes",
+        "Vendes en Raíz o esperas"
+      ],
+      "lugar": "Buenos Aires · Argentina",
       "origen": "foto-generada",
       "modelo": "RealVisXL V5.0 Lightning (SG161222)",
       "revisadoEl": "2026-11-26"

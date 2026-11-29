@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-11-28";
+export const TRANSPARENCIA_REVISADA_EL = "2026-11-29";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -675,6 +675,39 @@ export const TRANSPARENCIA_POR_SLUG = {
     "salidaCorta": "Venta del inmueble (~5 años)",
     "puntos": []
   },
+  "nomura-landport-tokai-obu-yokohama-sugita": {
+    "verificadaEl": "2026-11-29",
+    "anadidaEl": "2026-11-29",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "La coloca una casa de valores japonesa con folleto en Japón; no la supervisa un supervisor de la UE ni está inscrita en la CNMV.",
+      "fuente": {
+        "titulo": "Nomura Securities · Landport",
+        "url": "https://www.nomura.co.jp/sto/st12/"
+      },
+      "consultadaEl": "2026-11-29"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "El folleto y la ficha están en japonés; no hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "Nomura Securities · Landport",
+        "url": "https://www.nomura.co.jp/sto/st12/"
+      },
+      "consultadaEl": "2026-11-29"
+    },
+    "minimoCorto": "1.000.000 JPY",
+    "salidaCorta": "Al venderse los inmuebles",
+    "puntos": [
+      {
+        "texto": "Naves Landport de Nomura Real Estate",
+        "fuente": {
+          "titulo": "Nomura Securities · Landport",
+          "url": "https://www.nomura.co.jp/sto/st12/"
+        }
+      }
+    ]
+  },
   "osl-taikang-kaitai-usd-mmf": {
     "verificadaEl": "2026-11-27",
     "anadidaEl": "2026-11-27",
@@ -744,6 +777,39 @@ export const TRANSPARENCIA_POR_SLUG = {
         "fuente": {
           "titulo": "Fuente de la ficha · Prosegur Crypto",
           "url": "https://www.prosegurcrypto.com/digital-gold"
+        }
+      }
+    ]
+  },
+  "raiz-milaires-devoto": {
+    "verificadaEl": "2026-11-29",
+    "anadidaEl": "2026-11-29",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Raíz no tiene licencia de valores; sus pagos los procesa un proveedor de activos virtuales registrado en la CNV argentina. No está inscrita en la CNMV.",
+      "fuente": {
+        "titulo": "Raíz · marco legal",
+        "url": "https://raiz.finance/marco-legal"
+      },
+      "consultadaEl": "2026-11-29"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: la web remite al contrato de suscripción de cada proyecto.",
+      "fuente": {
+        "titulo": "Raíz · preguntas frecuentes",
+        "url": "https://raiz.finance/faqs"
+      },
+      "consultadaEl": "2026-11-29"
+    },
+    "minimoCorto": "50 USD",
+    "salidaCorta": "Venta en Raíz, con un coste",
+    "puntos": [
+      {
+        "texto": "Promueve Grupo ECIPSA",
+        "fuente": {
+          "titulo": "Raíz · MilAires",
+          "url": "https://raiz.finance/proyectos/milaires"
         }
       }
     ]

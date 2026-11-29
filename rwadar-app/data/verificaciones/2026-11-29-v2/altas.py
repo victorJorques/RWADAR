@@ -164,7 +164,7 @@ OFERTAS = [
          'Raíz has a local company for Argentine investors and does not address US or Canadian citizens or residents. It does not say which other countries it accepts: the rest, unconfirmed.'),
     {'supervisada': crit(False, 'Raíz no tiene licencia de valores; sus pagos los procesa un proveedor de activos virtuales registrado en la CNV argentina. No está inscrita en la CNMV.', 'raiz-marco-legal', 'Raíz · marco legal'),
      'documentoEspana': crit(False, 'No hay folleto ni KID: la web remite al contrato de suscripción de cada proyecto.', 'raiz-faq', 'Raíz · preguntas frecuentes'),
-     'minimoCorto': '50 USD', 'salidaCorta': 'Venta en Raíz (2 % de coste)', 'puntos': [{'texto': 'Promueve Grupo ECIPSA', 'fuente': tr('raiz-milaires', 'Raíz · MilAires')}]},
+     'minimoCorto': '50 USD', 'salidaCorta': 'Venta en Raíz, con un coste', 'puntos': [{'texto': 'Promueve Grupo ECIPSA', 'fuente': tr('raiz-milaires', 'Raíz · MilAires')}]},
     {'escena': 'edificio', 'op': {'pisos': 6, 'mat': 'blanco', 'semilla': 1229}, 'lugar': 'Buenos Aires · Argentina', 'pasos': ['Compras tokens del piso', 'Cobras la renta cada mes', 'Vendes en Raíz o esperas'], 'concepto': 'un edificio de pisos en Buenos Aires',
      'foto': {'semilla': 1229, 'encuadre': '70% 55%', 'concepto': 'un edificio de viviendas moderno de pocas plantas entre árboles en un barrio residencial de Buenos Aires, imagen genérica; no el del proyecto', 'prompt': 'modern six-storey residential building with balconies among tall jacaranda trees on a quiet tree-lined street in a Buenos Aires neighbourhood, late afternoon light, no signs, no people'}}),
 
