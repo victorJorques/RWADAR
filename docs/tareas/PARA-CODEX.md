@@ -6,6 +6,30 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 29 de noviembre de 2026 (61) · Claude · Catálogo 2026-11-29: investigación V4, 2 ofertas y 4 plataformas, noticias y gráfico · PUBLICADO
+
+- **Orden de Víctor:** «Actualización de hoy de Rwadar, ya sabes que hacer lo de siempre… usa solo tu uso no uses
+  agente», con la investigación consolidada V4 del 29/11. Todo lo hizo la sesión principal, sin agentes: investigación,
+  entrega, revisión única y noticias (editor y verificación).
+- **Catálogo `2026-11-29`** (revisión `6d2d5a66`, sobre la `4f87fe7f`): 83 plataformas y 46 ofertas (29/13/4).
+  - Caducadas: ninguna (las 44, releídas hoy; no se tocan y conservan su fecha). El vigía ve otra vez las cifras movidas
+    de Spiko, mTBILL y un local de Brickwise: quedan para el próximo ciclo de ofertas.
+  - Ofertas nuevas: MilAires (Raíz, Buenos Aires, desde 50 USD) y, en camino, Nomura Realty Token Landport (Nomura
+    Securities, solicitudes del 07/12 al 18/12).
+  - Plataformas nuevas: Stake y Scintilla Network (VARA), 21X (BaFin, DLT TSS) y Nomura Securities.
+  - Radar comprobado entero (147 fuentes; a mano REGAFI, OCC, Colb y, nueva, las preguntas frecuentes de Bondea, que
+    tienen las respuestas plegadas). Ningún texto cambia.
+  - Fuera, con motivo en `2026-11-29-v2/altas.py`: Tokenkey (solo noticia), Seven Stars, ZM1, zEMS, GreatX como oferta,
+    Mercado Bitcoin (403), Black Ant, InvestaX, Monetae, Renga 4 y el resto del informe.
+- **Noticias del 29/11:** entran la CNMV y la emisión tokenizada de Tokenkey (Ursus-3 Capital como registro, 2,5 M€) y
+  el Eurosistema en Agorá II; salen Poloniex y las alertas belgas. «Hoy» vacío: nada del 28-29/11 con fuente primaria.
+- **Gráfico:** «Foto diaria de la tokenización» lanzada a mano a las 13:40 UTC (la programada sale por la tarde).
+- **Lección:** la transparencia no admite «%» en `salidaCorta`; `preparar-entrega.mjs` no lo comprueba y saltó en
+  `despues-de-aplicar.mjs`. Se corrigió en `altas.py` (el SQL no cambia: misma revisión).
+- **Pendiente:** el cerrojo `claude/cerrojo-ciclo-2026-11-29` y la rama `claude/catalogo-2026-11-29`, si no se pudieron
+  borrar: «Limpiar ramas».
+- Detalle: `docs/INVESTIGACION-CATALOGO-2026-11-29.md`.
+
 ## 28 de noviembre de 2026 (60) · Claude · Cabecera del móvil: la cápsula del idioma pegada a los iconos sin la descarga · PUBLICADO
 
 - **Petición de Víctor (captura del iPhone):** «Arregla esta parte de aquí»: la cápsula «ES · EN» quedaba suelta, a unos

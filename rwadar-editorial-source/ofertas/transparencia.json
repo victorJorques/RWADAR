@@ -1,9 +1,9 @@
 {
   "versionEsquema": 1,
   "nota": "Datos editoriales de RWAdar para la tarjeta y la ficha: puntos fuertes comprobados, textos cortos y dos de las cinco comprobaciones de transparencia (las otras tres se calculan con el catálogo). No es una recomendación de inversión. Se revisa en cada ciclo del catálogo: una oferta cuya verificadaEl no coincida con la del catálogo no enseña nada de esto.",
-  "revisadoEl": "2026-11-28",
-  "lote": "2026-11-28",
-  "revisionCatalogo": "4f87fe7f-c952-18a5-2e11-e08bf37103d7",
+  "revisadoEl": "2026-11-29",
+  "lote": "2026-11-29",
+  "revisionCatalogo": "6d2d5a66-4124-58b6-9869-933fcbc1ec8b",
   "revision": {
     "evaluacion": "workflow «criterios-documentacion» (2 evaluadores y 1 escéptico por oferta con algún sí, 03/11/2026)",
     "decision": "Claude como CEO, con Víctor (03/11/2026)"
@@ -1423,6 +1423,72 @@
           "fuente": {
             "titulo": "SchindlersX · SilverBits SLVR",
             "url": "https://schindlersx.io/silverbits"
+          }
+        }
+      ]
+    },
+    "raiz-milaires-devoto": {
+      "verificadaEl": "2026-11-29",
+      "anadidaEl": "2026-11-29",
+      "supervisada": {
+        "cumple": false,
+        "motivo": "Raíz no tiene licencia de valores; sus pagos los procesa un proveedor de activos virtuales registrado en la CNV argentina. No está inscrita en la CNMV.",
+        "fuente": {
+          "titulo": "Raíz · marco legal",
+          "url": "https://raiz.finance/marco-legal"
+        },
+        "consultadaEl": "2026-11-29"
+      },
+      "documentoEspana": {
+        "cumple": false,
+        "motivo": "No hay folleto ni KID: la web remite al contrato de suscripción de cada proyecto.",
+        "fuente": {
+          "titulo": "Raíz · preguntas frecuentes",
+          "url": "https://raiz.finance/faqs"
+        },
+        "consultadaEl": "2026-11-29"
+      },
+      "minimoCorto": "50 USD",
+      "salidaCorta": "Venta en Raíz, con un coste",
+      "puntos": [
+        {
+          "texto": "Promueve Grupo ECIPSA",
+          "fuente": {
+            "titulo": "Raíz · MilAires",
+            "url": "https://raiz.finance/proyectos/milaires"
+          }
+        }
+      ]
+    },
+    "nomura-landport-tokai-obu-yokohama-sugita": {
+      "verificadaEl": "2026-11-29",
+      "anadidaEl": "2026-11-29",
+      "supervisada": {
+        "cumple": false,
+        "motivo": "La coloca una casa de valores japonesa con folleto en Japón; no la supervisa un supervisor de la UE ni está inscrita en la CNMV.",
+        "fuente": {
+          "titulo": "Nomura Securities · Landport",
+          "url": "https://www.nomura.co.jp/sto/st12/"
+        },
+        "consultadaEl": "2026-11-29"
+      },
+      "documentoEspana": {
+        "cumple": false,
+        "motivo": "El folleto y la ficha están en japonés; no hay folleto ni KID europeos.",
+        "fuente": {
+          "titulo": "Nomura Securities · Landport",
+          "url": "https://www.nomura.co.jp/sto/st12/"
+        },
+        "consultadaEl": "2026-11-29"
+      },
+      "minimoCorto": "1.000.000 JPY",
+      "salidaCorta": "Al venderse los inmuebles",
+      "puntos": [
+        {
+          "texto": "Naves Landport de Nomura Real Estate",
+          "fuente": {
+            "titulo": "Nomura Securities · Landport",
+            "url": "https://www.nomura.co.jp/sto/st12/"
           }
         }
       ]
