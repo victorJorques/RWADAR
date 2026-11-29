@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-11-29 (revisión 6d2d5a66): 2 ofertas y 4 plataformas nuevas de la investigación V4, radar comprobado entero, noticias del 29/11 (CNMV/Tokenkey y Agorá II), fichas, portadas, ilustraciones, transparencia y textos del radar en inglés.",
+  "nota": "Noticias del 29/11, segunda versión: el informe mensual de RWAWeekly (29/11) entra en «Hoy» y sale Austria (23/11); el catálogo 2026-11-29 y el resto de la web no cambian.",
   "revisionAprobada": {
-    "commit": "c0d9619559071019e4cb347041bddad4486ee6fc",
-    "contenidoSha256": "sha256:e6ba976079f79b7a2426d9be3415dcf877b114c6b9d0891a40ad06466f0ac0fc",
+    "commit": "abae99a039b58c5bc1ec29b61460cfde3e69a2be",
+    "contenidoSha256": "sha256:a27a5e145bfd86d927d49dda53f6bd7e19d71884425bc6788148c4a86f9b4552",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
