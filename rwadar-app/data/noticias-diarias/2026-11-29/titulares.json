@@ -7,6 +7,36 @@
  },
  "noticias": [
   {
+   "id": "rwaweekly-informe-mensual-noviembre-2026",
+   "propuestas": {
+    "es": [
+     "Franklin crece 562 millones y BUIDL cae 477 en noviembre",
+     "Tokens: 2.500 millones menos, sobre todo por cobertura",
+     "Noviembre en tokens: 20.690 millones según RWAWeekly"
+    ],
+    "en": [
+     "Franklin’s fund up $562m, BUIDL down $477m in November",
+     "Tokenised assets down $2.5bn, mostly coverage changes",
+     "November in tokens: RWAWeekly tracks $20.69bn"
+    ]
+   },
+   "elegido": {
+    "es": "Franklin crece 562 millones y BUIDL cae 477 en noviembre",
+    "en": "Franklin’s fund up $562m, BUIDL down $477m in November"
+   },
+   "motivo": "Lleva dos nombres conocidos y las cifras de la fuente; la segunda pone delante una caída que el propio informe atribuye sobre todo a la cobertura y la tercera no dice qué cambia.",
+   "heredado": null,
+   "foto": {
+    "clave": "real-pantalla-cotizaciones-grafico",
+    "encaje": "propia",
+    "alternativas": [
+     "fondos-liquidez",
+     "planeta-noche"
+    ],
+    "faltaria": null
+   }
+  },
+  {
    "id": "emiratos-bonos-soberanos-digitales-dirhams",
    "elegido": {
     "es": "Emiratos coloca 180 millones de dírhams en bonos digitales",
@@ -152,24 +182,6 @@
     "alternativas": [
      "real-monedas-euro-bandera",
      "instituciones-ue"
-    ],
-    "faltaria": null
-   }
-  },
-  {
-   "id": "austria-delphi-liquidacion-dinero-banco-central",
-   "elegido": {
-    "es": "Austria liquida bonos tokenizados en dinero de banco central",
-    "en": "Austria settles tokenised bonds in central bank money"
-   },
-   "motivo": "Mismo titular que el publicado el 28/11; la fuente, abierta hoy, dice lo mismo.",
-   "heredado": "2026-11-28",
-   "foto": {
-    "clave": "red-europea",
-    "encaje": "propia",
-    "alternativas": [
-     "real-monedas-euro-bandera",
-     "banco-sala"
     ],
     "faltaria": null
    }

@@ -1,15 +1,24 @@
 {
   "version": 1,
   "fecha": "2026-11-29",
-  "generado": "2026-11-29T13:32:14.975Z",
+  "generado": "2026-11-29T14:21:18.704Z",
   "fuentes": [
+    {
+      "url": "https://rwaweekly.io/reports/2026-11/",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 48022,
+      "sha256": "f25f944665086ec1f2e885379c7e4776438967e77af4aee90bd8ce1331d31a6b",
+      "horaUtc": "2026-11-29T14:21:14.938Z",
+      "error": null
+    },
     {
       "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/",
       "http": 200,
       "tipo": "text/html; charset=UTF-8",
       "bytes": 282321,
       "sha256": "89fc305b6c85d332930e31443e0ba20dd0bbedb99e69d4b63e1b76344be7e75f",
-      "horaUtc": "2026-11-29T13:32:11.871Z",
+      "horaUtc": "2026-11-29T14:21:14.992Z",
       "error": null
     },
     {
@@ -18,7 +27,7 @@
       "tipo": "text/html; charset=utf-8",
       "bytes": 66935,
       "sha256": "9666aaf221f4ef24b5295a52fe29c43cb6d8277d86d3de8025235a097980fc9e",
-      "horaUtc": "2026-11-29T13:32:11.914Z",
+      "horaUtc": "2026-11-29T14:21:14.994Z",
       "error": null
     },
     {
@@ -27,7 +36,7 @@
       "tipo": "text/html; charset=utf-8",
       "bytes": 182283,
       "sha256": "17dc102267a17e4b13c7f41e46ec44e7250c820892c21b57fbebedd4946cb99c",
-      "horaUtc": "2026-11-29T13:32:11.915Z",
+      "horaUtc": "2026-11-29T14:21:14.995Z",
       "error": null
     },
     {
@@ -35,8 +44,8 @@
       "http": 200,
       "tipo": "text/html; charset=UTF-8",
       "bytes": 111588,
-      "sha256": "30281936e5e4419c83903709c6d279a108013ba1c7fb36d3da6addbed079cfe1",
-      "horaUtc": "2026-11-29T13:32:11.916Z",
+      "sha256": "d750e187a1b65aa156ce8af510336bda18661c26e3f2a9e0998c0edfde5de469",
+      "horaUtc": "2026-11-29T14:21:14.997Z",
       "error": null
     },
     {
@@ -44,8 +53,8 @@
       "http": 200,
       "tipo": "text/html; charset=utf-8",
       "bytes": 156552,
-      "sha256": "8c2c10a7c9e11e7dd812935e41bfb98c2b38f08f5c25abdd76b7d42f973d4b3b",
-      "horaUtc": "2026-11-29T13:32:11.918Z",
+      "sha256": "91c458260e9d153df1878a6bd86cce0a129923af418f0d418524e5f4816b1eb9",
+      "horaUtc": "2026-11-29T14:21:14.998Z",
       "error": null
     },
     {
@@ -53,26 +62,17 @@
       "http": 200,
       "tipo": "text/html; charset=UTF-8",
       "bytes": 82379,
-      "sha256": "ba7937b915e42ca5e4a0635e5987a91d5cffbcc7d4ad64593d6bba485a172089",
-      "horaUtc": "2026-11-29T13:32:11.919Z",
+      "sha256": "907a4efee21a7da213d6375289ba136594cd7e6a9a46ca095594b01648745aa3",
+      "horaUtc": "2026-11-29T14:21:14.999Z",
       "error": null
     },
     {
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
       "http": 200,
       "tipo": "text/html; charset=UTF-8",
-      "bytes": 105545,
-      "sha256": "6e1a5c99e2979285a13795287dc48515446d13b94be8e939f8d8d30f76b661d6",
-      "horaUtc": "2026-11-29T13:32:14.860Z",
-      "error": null
-    },
-    {
-      "url": "https://www.oekb-csd.at/news/news/2026/delphi-erfolgreicher-praxistest.html",
-      "http": 200,
-      "tipo": "text/html;charset=UTF-8",
-      "bytes": 29983,
-      "sha256": "ca0d8779f192e06a5e30965a77cc63a150f45458a05c53462a81bc51ba27ee08",
-      "horaUtc": "2026-11-29T13:32:11.920Z",
+      "bytes": 105543,
+      "sha256": "928a211c6c4e3eb25d36c7a7bed8f90adf7e217a83f82a0910ed909ede880fc3",
+      "horaUtc": "2026-11-29T14:21:17.854Z",
       "error": null
     }
   ]

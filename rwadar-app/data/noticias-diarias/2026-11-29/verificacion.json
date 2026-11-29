@@ -2,16 +2,32 @@
  "version": 1,
  "pase": 1,
  "fecha": "2026-11-29",
- "edicionSha256": "fe81b4223a71a7e1ffa5c4ceb17f03364404b016a11f474c647b857f1bd95875",
+ "edicionSha256": "78b9cdc6a51e6ef6762326d4a7e64c7326b10d2c0312460edbb0cb520010228c",
  "veredicto": "conforme",
  "noticias": [
+  {
+   "id": "rwaweekly-informe-mensual-noviembre-2026",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://rwaweekly.io/reports/2026-11/",
+    "http": 200,
+    "horaUtc": "2026-11-29T14:18:41.227Z",
+    "sha256": "f25f944665086ec1f2e885379c7e4776438967e77af4aee90bd8ce1331d31a6b",
+    "caida": false
+   },
+   "literal": "The RWAWeekly board total stands at $20.69B (netted) as of Nov 29, 2026",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
   {
    "id": "emiratos-bonos-soberanos-digitales-dirhams",
    "veredicto": "confirmada",
    "fuente": {
     "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/",
     "http": 200,
-    "horaUtc": "2026-11-29T13:32:11.871Z",
+    "horaUtc": "2026-11-29T14:18:41.267Z",
     "sha256": "89fc305b6c85d332930e31443e0ba20dd0bbedb99e69d4b63e1b76344be7e75f",
     "caida": false
    },
@@ -27,7 +43,7 @@
    "fuente": {
     "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
     "http": 200,
-    "horaUtc": "2026-11-29T13:32:11.914Z",
+    "horaUtc": "2026-11-29T14:18:41.268Z",
     "sha256": "9666aaf221f4ef24b5295a52fe29c43cb6d8277d86d3de8025235a097980fc9e",
     "caida": false
    },
@@ -43,7 +59,7 @@
    "fuente": {
     "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
     "http": 200,
-    "horaUtc": "2026-11-29T13:32:11.915Z",
+    "horaUtc": "2026-11-29T14:18:41.269Z",
     "sha256": "17dc102267a17e4b13c7f41e46ec44e7250c820892c21b57fbebedd4946cb99c",
     "caida": false
    },
@@ -59,8 +75,8 @@
    "fuente": {
     "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
     "http": 200,
-    "horaUtc": "2026-11-29T13:32:11.916Z",
-    "sha256": "30281936e5e4419c83903709c6d279a108013ba1c7fb36d3da6addbed079cfe1",
+    "horaUtc": "2026-11-29T14:18:41.270Z",
+    "sha256": "d21e4e690d78f0d5be7a755fe3887f80a277020748d4ebf99ea994acb9f98d98",
     "caida": false
    },
    "literal": "Phase II of the BIS Innovation Hub’s Project Agorá which is due to run until December 2027",
@@ -75,8 +91,8 @@
    "fuente": {
     "url": "https://www.asc.ca/en/news-and-publications/news-releases/2026/11/26-csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants",
     "http": 200,
-    "horaUtc": "2026-11-29T13:32:11.918Z",
-    "sha256": "8c2c10a7c9e11e7dd812935e41bfb98c2b38f08f5c25abdd76b7d42f973d4b3b",
+    "horaUtc": "2026-11-29T14:18:41.271Z",
+    "sha256": "22785bdfbe66d7554c7c1420c28b868bc81bfe1d6776c5a2708de4956aabd633",
     "caida": false
    },
    "literal": "invited to submit proposals by March 26, 2027",
@@ -91,8 +107,8 @@
    "fuente": {
     "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
     "http": 200,
-    "horaUtc": "2026-11-29T13:32:11.919Z",
-    "sha256": "ba7937b915e42ca5e4a0635e5987a91d5cffbcc7d4ad64593d6bba485a172089",
+    "horaUtc": "2026-11-29T14:18:41.272Z",
+    "sha256": "53facb93db83aa2b47c32315129218ac4bf914bcc7690fc9394bf57d42599092",
     "caida": false
    },
    "literal": "Launch of CMU Digital Asset Platform",
@@ -107,27 +123,11 @@
    "fuente": {
     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
     "http": 200,
-    "horaUtc": "2026-11-29T13:32:14.860Z",
-    "sha256": "6e1a5c99e2979285a13795287dc48515446d13b94be8e939f8d8d30f76b661d6",
+    "horaUtc": "2026-11-29T14:18:44.119Z",
+    "sha256": "1b570cee1bad330f0c70bb19e8ad4665110b18983ab7c302b4d58f0b3471a9f8",
     "caida": false
    },
    "literal": "implementation planned to take effect in June 2027",
-   "titularRespaldado": true,
-   "fotoAdecuada": true,
-   "personas": false,
-   "fechaCorrecta": true
-  },
-  {
-   "id": "austria-delphi-liquidacion-dinero-banco-central",
-   "veredicto": "confirmada",
-   "fuente": {
-    "url": "https://www.oekb-csd.at/news/news/2026/delphi-erfolgreicher-praxistest.html",
-    "http": 200,
-    "horaUtc": "2026-11-29T13:32:11.920Z",
-    "sha256": "ca0d8779f192e06a5e30965a77cc63a150f45458a05c53462a81bc51ba27ee08",
-    "caida": false
-   },
-   "literal": "DELPHI",
    "titularRespaldado": true,
    "fotoAdecuada": true,
    "personas": false,

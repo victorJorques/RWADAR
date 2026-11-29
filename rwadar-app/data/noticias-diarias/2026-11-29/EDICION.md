@@ -1,17 +1,18 @@
-# Edición del 29/11/2026
+# Edición del 29/11/2026 (segunda versión, a petición de la dirección: «no veo noticias de hoy»)
 
-- «Hoy»: ninguna. Es domingo y no hay ninguna noticia del 28 o del 29/11 con fuente primaria: el barrido del programa
-  (7 fuentes) no trae nada nuevo del sector desde el 28/11, y las pistas con esas fechas de la investigación consolidada
-  del día son un informe mensual de una empresa de datos (RWAWeekly: no es fuente primaria de un hecho) y republicaciones.
-- «Lo más importante» (8): Emiratos y AMF/Euroclear France (27/11, pasan de «Hoy» a esta sección por fecha), la CNMV y la
+- «Hoy»: el informe mensual de RWAWeekly, publicado el 29/11 con datos de las 03:18 UTC de ese día (20.690 millones
+  seguidos, 2.500 millones menos que el 31/10, la mayoría por cambios de cobertura; Franklin +562 millones y BUIDL −477).
+  Es la fuente primaria de sus propios datos. No hay ningún comunicado oficial del 28 o del 29/11 (fin de semana): ni el
+  barrido ni las búsquedas encuentran ninguno.
+- «Lo más importante» (7): Emiratos y AMF/Euroclear France (27/11, pasan de «Hoy» a esta sección por fecha), la CNMV y la
   emisión tokenizada de Tokenkey (27/11, nueva), el Eurosistema en la fase II de Agorá (27/11, nueva), Canadá (26/11),
-  Hong Kong (25/11), BCE y garantías DLT (23/11) y Austria, DELPHI (23/11).
+  Hong Kong (25/11), BCE y garantías DLT (23/11).
 - Entran: la CNMV inscribe a Ursus-3 Capital como entidad responsable del registro de una emisión de obligaciones de
   Tokenkey Properties en DLT (2,5 millones de euros, ISIN ES0306102007), leída en el registro de la CNMV, que avisa de
   que la inscripción no valida las condiciones; y la decisión del Consejo de Gobierno del BCE del 18/11, publicada el
   27/11, de que el Eurosistema participe en la fase II de Agorá hasta diciembre de 2027 (sin adelantar decisiones sobre
   dinero de banco central en plataformas DLT externas).
-- Salen, para dejar sitio dentro de las 8: Poloniex (anuncio comercial de una plataforma de cambio) y las alertas del
+- Salen, para dejar sitio dentro de las 8: Austria, DELPHI (23/11, la más antigua), Poloniex (anuncio comercial de una plataforma de cambio) y las alertas del
   supervisor belga que difundió la CNMV (25/11).
 - Las que ya estaban: fuentes abiertas hoy por el barrido. AMF, CNMV, Poloniex y Austria dan los mismos bytes que
   ayer; Emiratos (AED 180 millones), Canadá (233 organizaciones, plazo del 26/03/2027), Hong Kong (CMU Digital Asset

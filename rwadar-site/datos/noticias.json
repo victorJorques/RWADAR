@@ -4,6 +4,29 @@
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
+      "id": "rwaweekly-informe-mensual-noviembre-2026",
+      "fecha": "2026-11-29",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Franklin crece 562 millones y BUIDL cae 477 en noviembre",
+      "resumen": "El informe mensual de RWAWeekly, con datos del 29 de noviembre, cifra en 20.690 millones de dólares los activos reales tokenizados que sigue, 2.500 millones menos que el 31 de octubre. Los productos seguidos todo el mes explican 658 millones; el fondo de Franklin sube 562 y BUIDL, de BlackRock, baja 477.",
+      "porQueImporta": "Ayuda a no leer como salida de dinero lo que es un cambio de cobertura: según el informe, 1.660 millones de la bajada vienen de productos que dejan de contarse o se miden de otra forma.",
+      "en": {
+        "titulo": "Franklin’s fund up $562m, BUIDL down $477m in November",
+        "resumen": "RWAWeekly’s monthly report, with data as of 29 November, puts the tokenised real-world assets it tracks at $20.69bn, $2.5bn less than on 31 October. Products tracked all month explain $658m; Franklin’s fund rose $562m and BlackRock’s BUIDL fell $477m.",
+        "porQueImporta": "It helps avoid reading a coverage change as money leaving: according to the report, $1.66 billion of the drop comes from products no longer counted or measured differently.",
+        "tituloInformativo": "RWAWeekly’s November report: $20.69bn tracked, with most of the monthly drop due to coverage changes"
+      },
+      "fuente": {
+        "nombre": "RWAWeekly, «Tokenized RWA Monitor: November 2026» (29/11/2026)",
+        "url": "https://rwaweekly.io/reports/2026-11/",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-11-29",
+      "tituloInformativo": "Informe de noviembre de RWAWeekly: 20.690 millones seguidos y una caída mensual debida sobre todo a cambios de cobertura"
+    },
+    {
       "id": "emiratos-bonos-soberanos-digitales-dirhams",
       "fecha": "2026-11-27",
       "seccion": "importante",
@@ -163,29 +186,6 @@
       },
       "consultadaEl": "2026-11-29",
       "tituloInformativo": "El BCE amplía las garantías admisibles del Eurosistema a ciertos valores negociables emitidos en plataformas DLT autorizadas"
-    },
-    {
-      "id": "austria-delphi-liquidacion-dinero-banco-central",
-      "fecha": "2026-11-23",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "UE",
-      "titulo": "Austria liquida bonos tokenizados en dinero de banco central",
-      "resumen": "El depositario central austriaco OeKB CSD, Erste Group, Raiffeisen Bank International y el socio tecnológico SWIAT anuncian el 23/11 que liquidaron por primera vez operaciones con valores entre la infraestructura tradicional y una basada en DLT, con el pago en dinero de banco central mediante Pontes, del Eurosistema.",
-      "porQueImporta": "Los bonos se emitieron en la plataforma digital de OeKB CSD y las operaciones se cerraron en minutos y en firme; después, los valores volvieron a la infraestructura habitual. Es una prueba en real, no un servicio abierto al público.",
-      "en": {
-        "titulo": "Austria settles tokenised bonds in central bank money",
-        "resumen": "Austrian central securities depository OeKB CSD, Erste Group, Raiffeisen Bank International and technology partner SWIAT announce on 23/11 the first settlement of securities transactions between traditional and DLT-based infrastructure, paid in central bank money via the Eurosystem’s Pontes.",
-        "porQueImporta": "The bonds were issued on OeKB CSD’s digital issuer platform and the trades settled within minutes with immediate finality; the securities then returned to the existing infrastructure. It is a live test, not a service open to the public.",
-        "tituloInformativo": "OeKB CSD, Erste Group, RBI and SWIAT settle DLT securities trades in central bank money via Pontes (DELPHI)"
-      },
-      "fuente": {
-        "nombre": "OeKB CSD, noticia del 23/11/2026 sobre la iniciativa DELPHI (en alemán)",
-        "url": "https://www.oekb-csd.at/news/news/2026/delphi-erfolgreicher-praxistest.html",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-11-29",
-      "tituloInformativo": "OeKB CSD, Erste Group, RBI y SWIAT liquidan operaciones con valores en DLT y dinero de banco central vía Pontes (DELPHI)"
     }
   ]
 }

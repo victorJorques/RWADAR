@@ -23,6 +23,10 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
     Mercado Bitcoin (403), Black Ant, InvestaX, Monetae, Renga 4 y el resto del informe.
 - **Noticias del 29/11:** entran la CNMV y la emisión tokenizada de Tokenkey (Ursus-3 Capital como registro, 2,5 M€) y
   el Eurosistema en Agorá II; salen Poloniex y las alertas belgas. «Hoy» vacío: nada del 28-29/11 con fuente primaria.
+- **Noticias, segunda versión (Víctor: «no veo noticias de hoy»):** «Hoy» lleva el informe mensual de RWAWeekly del
+  29/11 (20.690 millones seguidos; Franklin +562 y BUIDL −477, sobre todo cambios de cobertura); sale Austria (23/11).
+  Ojo: la prueba de `noticias-sector.test.cjs` añade « Más.» al resumen de la primera noticia, así que esa noticia debe
+  quedarse en 315 caracteres como mucho.
 - **Gráfico:** «Foto diaria de la tokenización» lanzada a mano a las 13:40 UTC (la programada sale por la tarde).
 - **Lección:** la transparencia no admite «%» en `salidaCorta`; `preparar-entrega.mjs` no lo comprueba y saltó en
   `despues-de-aplicar.mjs`. Se corrigió en `altas.py` (el SQL no cambia: misma revisión).
