@@ -1,0 +1,170 @@
+name: Medición de campañas (base)
+
+# La migración 40 (rwadar-app/db/40_medicion_campanas.sql): sumas por día de lo
+# que pasa en la página de una campaña (visitas, lectura, tiempo, simulador,
+# fotos, documentos y clics a la empresa), sin IP, cookies ni identificadores.
+# Plan: docs/tareas/MEDICION-CAMPANAS-2026-11-27.md. Orden expresa de Víctor
+# del 01/12/2026 (lanzamiento de Cartagena 16): «Sí, actívalo».
+#
+# Mismas garantías que «Textos del radar (base)»: solo desde main, la misma
+# cola que «Aplicar catálogo», conexión cifrada, solo acciones fijas (no se
+# puede pasar un archivo cualquiera) y el verificador al final.
+#
+#   ensayo-40       la 40, su verificador, el encendido y la campaña en una
+#                   transacción que se deshace.
+#   aplicar-40      con copia cifrada antes (35 días). Nace apagada.
+#   activar-cartagena16  enciende la medición y la campaña cartagena16
+#                   (01/12 al 30/12/2026).
+#   apagar          apaga la medición (las sumas se conservan).
+#   verificar-40    solo lee.
+#   informe-cartagena16  solo lee: las sumas por día, en el resumen del flujo.
+#
+# Las que cambian la base piden MEDICION en «confirmar».
+# Usa los secretos de la copia de seguridad: SUPABASE_DB_URL y COPIA_CLAVE.
+
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: 'Qué hacer'
+        required: true
+        type: choice
+        options:
+          - ensayo-40
+          - verificar-40
+          - aplicar-40
+          - activar-cartagena16
+          - apagar
+          - informe-cartagena16
+      confirmar:
+        description: 'Escribe MEDICION para aplicar-40, activar-cartagena16 o apagar'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+# La misma cola que «Aplicar catálogo» y los avisos: nunca dos escrituras a la vez.
+concurrency:
+  group: rwadar-aplicar-catalogo
+  cancel-in-progress: false
+
+# Conexiones a Supabase siempre cifradas (lo comprueba .github/flujos.test.mjs).
+env:
+  PGSSLMODE: require
+
+jobs:
+  base:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Solo desde main
+        if: github.ref != 'refs/heads/main'
+        run: |
+          echo "La medición solo se aplica desde main (se pidió desde ${GITHUB_REF})."
+          exit 1
+
+      - name: Descargar el código
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Comprobar la acción
+        env:
+          ACCION: ${{ inputs.accion }}
+          CONFIRMAR: ${{ inputs.confirmar }}
+        run: |
+          set -euo pipefail
+          export LC_ALL=C
+          D=rwadar-app/db
+          V40="$D/40_medicion_campanas_verificar.sql"
+          ENSAYO=no; COPIA=no; INFORME=no; SQL=""
+          case "$ACCION" in
+            ensayo-40)           SQL="$D/40_medicion_campanas.sql"; CAMBIA=no; ENSAYO=si ;;
+            verificar-40)        SQL="$V40"; CAMBIA=no ;;
+            aplicar-40)          SQL="$D/40_medicion_campanas.sql"; CAMBIA=si; COPIA=si ;;
+            activar-cartagena16) SQL="$D/40_medicion_campana_cartagena16.sql"; CAMBIA=si ;;
+            apagar)              SQL="$D/40_medicion_campanas_apagar.sql"; CAMBIA=si ;;
+            informe-cartagena16) SQL="$V40"; CAMBIA=no; INFORME=si ;;
+            *) echo "Acción no válida: $ACCION"; exit 1 ;;
+          esac
+          for f in "$SQL" "$V40" "$D/40_medicion_campanas_activar.sql" "$D/40_medicion_campana_cartagena16.sql"; do
+            test -f "$f" || { echo "No existe $f"; exit 1; }
+          done
+          if [ "$CAMBIA" = si ] && [ "$CONFIRMAR" != "MEDICION" ]; then
+            echo "Esta acción cambia la base: escribe MEDICION en «confirmar»."; exit 1
+          fi
+          { echo "ACCION=$ACCION"; echo "SQL=$SQL"; echo "CAMBIA=$CAMBIA"; echo "ENSAYO=$ENSAYO"; echo "COPIA=$COPIA"; echo "INFORME=$INFORME"; echo "V40=$V40"; echo "D=$D"; } >> "$GITHUB_ENV"
+
+      - name: Instalar psql y pg_dump 17 (misma versión que Supabase)
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq postgresql-common gnupg
+          sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
+          sudo apt-get install -y -qq postgresql-client-17
+          echo "/usr/lib/postgresql/17/bin" >> "$GITHUB_PATH"
+
+      - name: Copia de seguridad antes de cambiar nada
+        if: env.COPIA == 'si'
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          COPIA_CLAVE: ${{ secrets.COPIA_CLAVE }}
+        run: bash rwadar-app/copia-seguridad.sh copia-antes-medicion
+
+      - name: Guardar la copia 35 días
+        if: env.COPIA == 'si'
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: copia-antes-medicion-${{ github.run_number }}
+          path: copia-antes-medicion/
+          retention-days: 35
+          compression-level: 0
+          if-no-files-found: error
+
+      - name: Ensayo sin cambiar nada (se deshace al final)
+        if: env.ENSAYO == 'si'
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          set -euo pipefail
+          ENSAYO_SQL="$(mktemp)"
+          { echo 'begin;'; cat "$SQL" "$V40" "$D/40_medicion_campanas_activar.sql" "$D/40_medicion_campana_cartagena16.sql"; echo 'rollback;'; } > "$ENSAYO_SQL"
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$ENSAYO_SQL"
+          echo "ENSAYO CORRECTO: la 40, su verificador, el encendido y la campaña pasan en producción. No se ha cambiado nada (rollback)."
+
+      - name: Aplicar
+        if: env.CAMBIA == 'si'
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          set -euo pipefail
+          if [ "$ACCION" = activar-cartagena16 ]; then
+            psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X --single-transaction -f "$D/40_medicion_campanas_activar.sql" -f "$SQL"
+          else
+            psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X --single-transaction -f "$SQL"
+          fi
+
+      - name: Verificar
+        if: env.ENSAYO != 'si'
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          set -euo pipefail
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$V40"
+
+      - name: Informe (solo sumas por día)
+        if: env.INFORME == 'si'
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          set -euo pipefail
+          {
+            echo "## Medición · Cartagena 16"
+            echo
+            echo "Sumas por día (sin datos de personas). Variante: canal y versión (web-a, app-a)."
+            echo
+            echo '```'
+            psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -P pager=off -c "begin transaction read only; select accion, variante, sum(n) as total from rwadar_medicion.recuentos where campana = 'cartagena16' group by accion, variante order by accion, variante; select dia, accion, variante, detalle, n from rwadar_medicion.recuentos where campana = 'cartagena16' order by dia, accion, variante, detalle; rollback;"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
