@@ -24,6 +24,13 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   (sus commits, reconstruidos del historial), el flujo nuevo «Medición de campañas (base)» (`medicion-base.yml`:
   ensayo, aplicar con copia, activar la campaña `cartagena16` del 01/12 al 30/12, apagar, verificar e informe en el
   resumen del flujo) y el apartado «Páginas de campaña» de Privacidad. Informe en llano: `rwadar-app/informe-medicion.mjs`.
+- **Publicado el 01/12:** PR #254, #255 (catálogo y sello), #256 (medición) y #257/#258 (ver OTA). «Aplicar catálogo»
+  (revisión `7b90eb12`); «Publicar web» revisión y producción, comprobadas en vivo (Destacada, ficha, `/ir/` → Hausera
+  con `utm_content=web-a`, colaboradoras, Transparencia); «Medición de campañas (base)»: ensayo-40, aplicar-40 (con
+  copia), activar-cartagena16; `/api/medir` responde 204 desde la ficha publicada (2 envíos de prueba nuestros).
+  **OTA** grupo 9222ec4c (runtime 1.4.2): para pasar la regla de compatibilidad, el PR #257 dejó el lockfile de la app
+  como el del APK (fa30779) y el #258 vuelve a poner `cross-spawn` 7.1.2. **La próxima OTA** necesitará repetir ese
+  paso temporal o un APK nuevo. «Avisar novedad»: anuncio 33, «Por fin llega Cartagena 16, de la mano de Hausera».
 - **Pendiente:** el catálogo vence el 03/12 (ofertas del 26/11): la tarea de la mañana lo preparará. Quitar la Destacada
   después del 23/12. Confirmar con Hausera los `utm_content` (`web-a`, `app-a`).
 - Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-01.md`.
