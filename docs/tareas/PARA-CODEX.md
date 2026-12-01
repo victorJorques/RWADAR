@@ -31,6 +31,9 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   **OTA** grupo 9222ec4c (runtime 1.4.2): para pasar la regla de compatibilidad, el PR #257 dejó el lockfile de la app
   como el del APK (fa30779) y el #258 vuelve a poner `cross-spawn` 7.1.2. **La próxima OTA** necesitará repetir ese
   paso temporal o un APK nuevo. «Avisar novedad»: anuncio 33, «Por fin llega Cartagena 16, de la mano de Hausera».
+- **Vídeo (PR #259, publicado):** el vídeo horizontal del proyecto (1080p, 60 fps, 30 s; 21 MB en
+  `rwadar-site/campanas/cartagena-16/video/`) en el sitio del render principal de la Ficha clara, con botón «Ver el
+  vídeo · 30 s»; se mide como `foto` (`video`, `video-completo`). CSP `media-src 'self'` (antes `'none'`).
 - **Pendiente:** el catálogo vence el 03/12 (ofertas del 26/11): la tarea de la mañana lo preparará. Quitar la Destacada
   después del 23/12. Confirmar con Hausera los `utm_content` (`web-a`, `app-a`).
 - Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-01.md`.
