@@ -1,10 +1,10 @@
 {
   "tipo": "ensayo_local_pglite",
-  "ejecutadoEl": "2026-12-01T09:24:08.176Z",
+  "ejecutadoEl": "2026-12-01T09:37:14.505Z",
   "etiqueta": "2026-12-01",
   "revisionAnterior": "6d2d5a66-4124-58b6-9869-933fcbc1ec8b",
-  "revisionNueva": "bdbeb115-4aa1-9e19-961b-90de30f17ebb",
-  "sha256AplicarYAprobar": "d1f770be43d9b16f0639a289fec843d682517dd126f45ce532de563e2831e479",
+  "revisionNueva": "7b90eb12-df0b-d93a-3540-18c979d2a145",
+  "sha256AplicarYAprobar": "b8cf87030dbb6b3179690638f009ff6d60f9807d0f6cc7a2942b28bafc3023d4",
   "pruebas": [
     "inventario: una transacción serializable; guarda (publicada 6d2d5a66 con su huella 6d2d5a664124…, catálogo no retirado, fecha del 29/11 al 03/12, destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 1 plataformas, con guarda y comprobación de que quedan exactas); inserts idempotentes en rwadar_catalogo (1 en revisiones, 163 en fuentes, 84 en plataformas, 308 en plataforma_fuentes, 96 en alertas, 108 en alerta_fuentes, 47 en ofertas); aprobación al final; sin DDL, borrados, updates en public, permisos, Auth ni funciones",
     "cadena de producción (seed antes de ARTEX + 30 lotes, del 2026-10-22 a la 2026-11-29): la publicada es la 6d2d5a66",
@@ -29,7 +29,7 @@
     {
       "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
       "falla": false,
-      "publicada": "bdbeb115-4aa1-9e19-961b-90de30f17ebb"
+      "publicada": "7b90eb12-df0b-d93a-3540-18c979d2a145"
     },
     {
       "caso": "la publicada no es la 2026-11-29 (es la 2026-11-28, 4f87fe7f)",

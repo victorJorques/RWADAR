@@ -23,7 +23,7 @@ PLATAFORMAS = [
   {'slug': 'hausera', 'nombre': 'Hausera',
    'publica': {'categoria_slug': 'inmobiliario', 'region_slug': 'espana', 'actor': 'Emisor', 'acceso': 'Minorista', 'ticket': 'Bajo',
                'cadenas': 'Polygon', 'web': U['hausera-web'],
-               'aval': 'HOLDTX SPAIN, S.L. opera hausera.io y dice no ser empresa de servicios de inversión. Las emisiones de sus sociedades de proyecto las inscribe en la CNMV Ursus-3 Capital A.V. como entidad de registro.',
+               'aval': 'HOLDTX SPAIN, S.L. opera hausera.io y dice no ser empresa de servicios de inversión. La CNMV recoge emisiones de sus sociedades de proyecto inscritas por Ursus-3 Capital A.V. como entidad de registro.',
                'nota': 'Promotora inmobiliaria de Cartagena que financia cada proyecto con obligaciones tokenizadas en Polygon, desde 100 €. Su próximo proyecto, Cartagena 16, abre la preventa el 16/12/2026.'},
    'fuentes': [fuente('hausera-web', 'empresa', 'Hausera · portada'),
                fuente('hausera-oportunidades', 'empresa', 'Hausera · Oportunidades'),
@@ -38,7 +38,7 @@ PLATAFORMAS = [
    'radar': {
      'estadoOperativo': campo('observada', 'Su web publica sus operaciones inmobiliarias; la próxima, Cartagena 16, con preventa el 16/12/2026 y oferta pública el 23/12/2026.', 'hausera-oportunidades', 'hausera-web'),
      'licenciaRegistro': campo('sin_registro_declarado', 'HOLDTX SPAIN, S.L., que opera la web, dice no ser empresa de servicios de inversión. La CNMV recoge emisiones de sus sociedades de proyecto (SPV) inscritas por Ursus-3 Capital A.V. como entidad de registro.', 'hausera-terms', 'cnmv-ursus3'),
-     'acceso': campo('confirmado_condicionado', 'Se invierte en hausera.io con la sociedad de cada proyecto, que solo admite a quien no es inversor profesional si considera que tiene experiencia y conocimientos suficientes.', 'hausera-terms', 'hausera-c16-emision'),
+     'acceso': campo('confirmado_condicionado', 'Se invierte en hausera.io con la sociedad de cada proyecto. En Cartagena 16, la sociedad emisora solo admite a quien no es inversor profesional si considera que tiene experiencia y conocimientos suficientes.', 'hausera-terms', 'hausera-c16-emision'),
      'alertasCriticas': [alerta('sin_folleto', 'Sus emisiones van sin folleto: el documento de emisión no lo ha revisado la CNMV.', 'hausera-c16-emision'),
                          alerta('liquidez', 'Se cobra al vender cada proyecto y no hay un mercado secundario garantizado.', 'hausera-c16-emision')]}},
 ]
@@ -104,7 +104,7 @@ OFERTAS = [
           lit('hausera-c16-emision', 'Hausera · documento de emisión de Cartagena 16', 'Es responsabilidad de los inversores potenciales fuera de la jurisdicción española')],
          'Emisión española que se contrata en hausera.io. Si no eres inversor profesional, el emisor comprueba que la inversión encaja con tu experiencia. Fuera de España, cada inversor debe comprobar su normativa: el resto, sin confirmar.',
          'Spanish issue subscribed on hausera.io. If you are not a professional investor, the issuer checks that it fits your experience. Outside Spain, each investor must check local rules: the rest, unconfirmed.'),
-    {'supervisada': crit(False, 'Hausera (HOLDTX SPAIN, S.L.) dice no ser empresa de servicios de inversión y no está registrada en la CNMV; la emisión la inscribe Ursus-3 Capital A.V. como entidad de registro.', 'hausera-terms', 'Hausera · Condiciones generales'),
+    {'supervisada': crit(False, 'Hausera (HOLDTX SPAIN, S.L.) dice no ser empresa de servicios de inversión; la emisión la inscribe Ursus-3 Capital A.V. como entidad de registro, y la CNMV no revisa el documento.', 'hausera-terms', 'Hausera · Condiciones generales'),
      'documentoEspana': crit(False, 'Hay documento de emisión público, pero no es un folleto ni un KID: la emisión está exenta de folleto y la CNMV no lo ha revisado.', 'hausera-c16-emision', 'Hausera · documento de emisión de Cartagena 16'),
      'minimoCorto': 'Desde 100 € · preventa el 16/12', 'salidaCorta': 'Al vender el edificio, sin fecha fija',
      'puntos': [{'texto': 'Los inversores cobran antes que Hausera', 'fuente': tr('hausera-c16-emision', 'Hausera · documento de emisión §3.4')}]},

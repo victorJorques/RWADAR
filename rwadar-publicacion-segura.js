@@ -140,6 +140,9 @@ const PAGINAS_SECCIONES = Object.freeze([
   'aprende/index.html',
   // «Novedades de RWAdar» en detalle (12/11/2026): adonde lleva la ventana de Inicio.
   'novedades-rwadar/index.html',
+  // Lanzamiento de Cartagena 16 (01/12/2026): páginas puente que cuentan los clics hacia Hausera (web y app).
+  'ir/cartagena-16/index.html',
+  'ir/cartagena-16-app/index.html',
 ]);
 
 const ARCHIVOS_PUBLICABLES = Object.freeze([
@@ -162,6 +165,8 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'assets/academy-candado-20261108.css',
   'assets/academy-candado-20261108.js',
   'assets/analitica-20260927.js',
+  // La página puente hacia el proveedor (01/12/2026).
+  'assets/ir-20261201.js',
   'assets/baja-20261105.js',
   'assets/error-20260820.css',
   'assets/ficha-editorial-20261022.js',

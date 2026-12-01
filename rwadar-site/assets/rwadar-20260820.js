@@ -1955,7 +1955,7 @@ function pintarEmisiones(){
 function destacadaOfertasHtml(catalogo){
  const o=ofertaDestacadaLocal(catalogo);
  if(!o||emiCat&&o.categoria!==emiCat||!coincideBusquedaOfertaLocal(o)||paisWeb()&&!paisWeb().pasaFiltro(o))return '';
- return '<div class="catalogo-bloque catalogo-destacada" role="group" aria-labelledby="emiDestacadaTit"><header class="catalogo-bloque-cab"><h3 id="emiDestacadaTit">Destacada <span>· la oferta del día en RWAdar</span></h3></header>'+
+ return '<div class="catalogo-bloque catalogo-destacada" role="group" aria-labelledby="emiDestacadaTit"><header class="catalogo-bloque-cab"><h3 id="emiDestacadaTit">Destacada <span>· nueva en RWAdar; no es una recomendación</span></h3></header>'+
   tarjetaOfertaLocal(o,{nivel:4})+'</div>';
 }
 function seccionReferenciasCatalogo(catalogo,coleccion){

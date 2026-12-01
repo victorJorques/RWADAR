@@ -13,7 +13,7 @@
     "ticket": "Bajo",
     "cadenas": "Polygon",
     "web": "https://hausera.io/",
-    "aval": "HOLDTX SPAIN, S.L. opera hausera.io y dice no ser empresa de servicios de inversión. Las emisiones de sus sociedades de proyecto las inscribe en la CNMV Ursus-3 Capital A.V. como entidad de registro.",
+    "aval": "HOLDTX SPAIN, S.L. opera hausera.io y dice no ser empresa de servicios de inversión. La CNMV recoge emisiones de sus sociedades de proyecto inscritas por Ursus-3 Capital A.V. como entidad de registro.",
     "nota": "Promotora inmobiliaria de Cartagena que financia cada proyecto con obligaciones tokenizadas en Polygon, desde 100 €. Su próximo proyecto, Cartagena 16, abre la preventa el 16/12/2026."
    },
    "fuentes": [
@@ -100,7 +100,7 @@
     },
     "acceso": {
      "estado": "confirmado_condicionado",
-     "detalle": "Se invierte en hausera.io con la sociedad de cada proyecto, que solo admite a quien no es inversor profesional si considera que tiene experiencia y conocimientos suficientes.",
+     "detalle": "Se invierte en hausera.io con la sociedad de cada proyecto. En Cartagena 16, la sociedad emisora solo admite a quien no es inversor profesional si considera que tiene experiencia y conocimientos suficientes.",
      "fuentes": [
       "hausera-terms",
       "hausera-c16-emision"
@@ -334,7 +334,7 @@
     "anadidaEl": "2026-12-01",
     "supervisada": {
      "cumple": false,
-     "motivo": "Hausera (HOLDTX SPAIN, S.L.) dice no ser empresa de servicios de inversión y no está registrada en la CNMV; la emisión la inscribe Ursus-3 Capital A.V. como entidad de registro.",
+     "motivo": "Hausera (HOLDTX SPAIN, S.L.) dice no ser empresa de servicios de inversión; la emisión la inscribe Ursus-3 Capital A.V. como entidad de registro, y la CNMV no revisa el documento.",
      "fuente": {
       "titulo": "Hausera · Condiciones generales",
       "url": "https://hausera.io/terms/"
