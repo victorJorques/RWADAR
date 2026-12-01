@@ -33,7 +33,7 @@ export default function FichaPropia({ url, titulo, onCerrar, onAbrirEnlace }) {
             <Text noTraducir idiomaOriginal="es-ES" style={e.titulo} numberOfLines={1}>{titulo || ''}</Text>
           </View>
           {/* Compartir la Ficha clara (01/12/2026, petición de Víctor: «en Cartagena… que yo pueda compartirlo»). */}
-          {visible ? <Compartir compacto url={String(url).split(/[?#]/)[0]} titulo={titulo} /> : null}
+          {visible ? <Compartir url={String(url).split(/[?#]/)[0]} titulo={titulo} estilo={e.compartir} /> : null}
           {visible && !fallo ? (
             <View style={{ flex: 1 }}>
               <WebView
@@ -78,6 +78,7 @@ export default function FichaPropia({ url, titulo, onCerrar, onAbrirEnlace }) {
 export { esOrigenRWAdar };
 
 const e = StyleSheet.create({
+  compartir: { marginHorizontal: 16, marginTop: 4, marginBottom: 8 },
   pantalla: { flex: 1, backgroundColor: C.noche },
   cabecera: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 16, paddingVertical: 10 },
   volver: { minHeight: 44, justifyContent: 'center' },
