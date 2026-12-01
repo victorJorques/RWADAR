@@ -233,9 +233,9 @@ test('las ofertas reales publicadas: la tarjeta lleva solo Mínimo y España, de
     }
     assert.match(textoDetalle, /Lo esencial/);
     // Cada oferta con su propia fecha de comprobación (27/11/2026: las que no se pudieron releer conservan
-    // la anterior y caducan antes): válidas 7 días desde esa fecha.
+    // la anterior y caducan antes): válidas sus días de vigencia (7 hasta el 01/12/2026; 15 o más desde entonces).
     const suya = String(o.verificadaEl || revisadas).slice(0, 10);
-    const restan = 5 - Math.round((Date.parse(revisadas + 'T00:00:00Z') - Date.parse(suya + 'T00:00:00Z')) / 86400000);
+    const restan = (o.vigenciaDias || 7) - 2 - Math.round((Date.parse(revisadas + 'T00:00:00Z') - Date.parse(suya + 'T00:00:00Z')) / 86400000);
     assert.match(esencial(detalle, 'Cifras'), o.coleccion === 'principales' && o.estadoRevision === 'actual'
       ? new RegExp(`^Revisadas el ${suya.split('-').reverse().join('\\/')} · válidas ${restan ? `${restan} días? más` : 'hasta hoy'}$`) : /sin confirmar|conflicto/, o.slug);
     assert.match(textoDetalle, /Revisión del catálogo:\s*\d{2}\/\d{2}\/2026/, o.slug);
@@ -246,7 +246,9 @@ test('las ofertas reales publicadas: la tarjeta lleva solo Mínimo y España, de
   // El catálogo caduca por la fecha del lote (la última revisión del catálogo), que puede ser posterior a la de las
   // ofertas si ese día solo se comprobó el radar (27/11/2026): se cuentan los 8 días desde la más reciente.
   const fechaLote = lote.plataformas[0].verificado_lote_el.slice(0, 10);
-  const tarde = new Date(Date.parse((fechaLote > revisadas ? fechaLote : revisadas) + 'T12:00:00Z') + 8 * 86400000), uiTarde = componentes(tarde);
+  // Un día después de la vigencia del lote (7 días hasta el 01/12/2026; 20 desde la entrega 2026-12-01.4).
+  const plazoLote = lote.plataformas[0].vigencia_lote_dias || 7;
+  const tarde = new Date(Date.parse((fechaLote > revisadas ? fechaLote : revisadas) + 'T12:00:00Z') + (plazoLote + 1) * 86400000), uiTarde = componentes(tarde);
   const caducado = require('../lib/catalogo-remoto').adaptarCatalogoV2(lote, tarde);
   assert.equal(caducado.caducado, true);
   for (const o of caducado.ofertas) {
