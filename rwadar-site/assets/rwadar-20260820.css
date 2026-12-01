@@ -1367,8 +1367,10 @@ body.detalle-local-abierto{overflow:hidden}
     border:var(--bd);border-bottom:0;border-radius:var(--r-xl) var(--r-xl) 0 0;
     transform:translateY(103%);box-shadow:var(--e-2)}
   #drawer.panel.show{transform:translateY(0)}
-  #drawer .pn-hd{position:relative;top:auto;padding:8px var(--movil-margen) 13px;
-    background:rgba(16,15,14,.98);border-bottom:var(--bd)}
+  /* Como la Ficha clara: el iPhone desenfoca una franja algo más alta que la barra de estado; la cabecera baja un 70 % de
+     la barra más, con fondo liso. Sin barra (ordenador, Android), igual que antes. */
+  #drawer .pn-hd{position:relative;top:auto;padding:calc(8px + env(safe-area-inset-top,0px) * .7) var(--movil-margen) 13px;
+    background:#100f0e;border-bottom:var(--bd)}
   #drawer .pn-row{align-items:center;gap:10px}
   #drawer .pn-id{min-width:0;gap:11px}
   #drawer .pn-id>div{min-width:0}
