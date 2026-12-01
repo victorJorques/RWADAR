@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Cartagena 16 con el render oficial de Hausera en su tarjeta y su ficha",
+  "nota": "Compartir cada ficha (WhatsApp, correo, enlace) en web y app",
   "revisionAprobada": {
-    "commit": "a603a2d19e34d4c8b8f41adcdbd7f5e70bbf7680",
-    "contenidoSha256": "sha256:ffae6da31445355b6185798626ef9af15c9d1f92d27c23532e7066d60d3315c2",
+    "commit": "6d2f9ebae3c40324f760256a7cbe51629014b4f9",
+    "contenidoSha256": "sha256:a549149b2c7a9b4666e2bf3b727496c23fa3ffab9b395a6873d9a0a319cd9c28",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
