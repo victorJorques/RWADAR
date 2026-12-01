@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Vigencia del catálogo hasta 21 días (preparación)",
+  "nota": "Catálogo 2026-12-01.4: vigencia hasta el 16/12",
   "revisionAprobada": {
-    "commit": "f38d73bdf0379be07dd3ae0c523bfc61be322bef",
-    "contenidoSha256": "sha256:2b09cb3bb6c913da193679468c28b5c0c442b79b61c566d7e5da9e50834a29df",
+    "commit": "c27cfcc2f3327ccbb2be25adbe653286673b7b19",
+    "contenidoSha256": "sha256:ae84a48ef1cf0a3251b3ee7e0891171e04a220b0848d8ccf478c4c8fdc5a5b9e",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
