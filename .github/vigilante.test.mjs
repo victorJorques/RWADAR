@@ -242,7 +242,7 @@ test('catálogo: lote incompleto, mezclado, sin filas, con plazo raro o fechado 
     [() => json(lote(26).slice(0, 25)), /incompleto: 25 plataformas de 26/],
     [() => json([...lote(25, { plataformas_esperadas: 26 }), { verificado_lote_el: '2026-11-04', vigencia_lote_dias: 7, plataformas_esperadas: 26 }]), /lote mezclado/],
     [() => json([]), /no devuelve ninguna fila/],
-    [() => json(lote(3, { vigencia_lote_dias: 9 })), /plazo de vigencia no es válido: 9/],
+    [() => json(lote(3, { vigencia_lote_dias: 22 })), /plazo de vigencia no es válido: 22/], // tope 21 desde el 01/12/2026
     [() => json(lote(3, { verificado_lote_el: '2026-02-30' })), /fecha de revisión no es válida/],
     [() => json(lote(3, { verificado_lote_el: '2026-11-09' })), /está en el futuro/],
     [() => json({ error: 'servicio' }, 502), /la pasarela del catálogo da 502/],

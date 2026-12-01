@@ -1,0 +1,133 @@
+name: Vigencia del catálogo (base)
+
+# La migración 41 (rwadar-app/db/41_vigencia_catalogo.sql): el catálogo y cada oferta pueden valer hasta 21 días
+# (antes, 7). Orden expresa de Víctor del 01/12/2026: «extiéndelo mínimo 15 días… Necesitamos 15 días por lo menos».
+# Solo cambia dos reglas (check) de rwadar_catalogo; ninguna fila, vista ni permiso.
+#
+# Mismas garantías que «Medición de campañas (base)»: solo desde main, la misma cola que «Aplicar catálogo»,
+# conexión cifrada, solo acciones fijas y el verificador al final.
+#
+#   ensayo-41     la 41 y su verificador en una transacción que se deshace.
+#   aplicar-41    con copia cifrada antes (35 días).
+#   verificar-41  solo lee.
+#
+# aplicar-41 pide VIGENCIA en «confirmar». Usa los secretos de la copia de seguridad: SUPABASE_DB_URL y COPIA_CLAVE.
+
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: 'Qué hacer'
+        required: true
+        type: choice
+        options:
+          - ensayo-41
+          - verificar-41
+          - aplicar-41
+      confirmar:
+        description: 'Escribe VIGENCIA para aplicar-41'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+# La misma cola que «Aplicar catálogo» y los avisos: nunca dos escrituras a la vez.
+concurrency:
+  group: rwadar-aplicar-catalogo
+  cancel-in-progress: false
+
+# Conexiones a Supabase siempre cifradas (lo comprueba .github/flujos.test.mjs).
+env:
+  PGSSLMODE: require
+
+jobs:
+  base:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Solo desde main
+        if: github.ref != 'refs/heads/main'
+        run: |
+          echo "La 41 solo se aplica desde main (se pidió desde ${GITHUB_REF})."
+          exit 1
+
+      - name: Descargar el código
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Comprobar la acción
+        env:
+          ACCION: ${{ inputs.accion }}
+          CONFIRMAR: ${{ inputs.confirmar }}
+        run: |
+          set -euo pipefail
+          export LC_ALL=C
+          D=rwadar-app/db
+          V41="$D/41_vigencia_catalogo_verificar.sql"
+          ENSAYO=no; COPIA=no; SQL=""
+          case "$ACCION" in
+            ensayo-41)    SQL="$D/41_vigencia_catalogo.sql"; CAMBIA=no; ENSAYO=si ;;
+            verificar-41) SQL="$V41"; CAMBIA=no ;;
+            aplicar-41)   SQL="$D/41_vigencia_catalogo.sql"; CAMBIA=si; COPIA=si ;;
+            *) echo "Acción no válida: $ACCION"; exit 1 ;;
+          esac
+          for f in "$SQL" "$V41"; do test -f "$f" || { echo "No existe $f"; exit 1; }; done
+          if [ "$CAMBIA" = si ] && [ "$CONFIRMAR" != "VIGENCIA" ]; then
+            echo "Esta acción cambia la base: escribe VIGENCIA en «confirmar»."; exit 1
+          fi
+          { echo "ACCION=$ACCION"; echo "SQL=$SQL"; echo "CAMBIA=$CAMBIA"; echo "ENSAYO=$ENSAYO"; echo "COPIA=$COPIA"; echo "V41=$V41"; } >> "$GITHUB_ENV"
+
+      - name: Instalar psql y pg_dump 17 (misma versión que Supabase)
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq postgresql-common gnupg
+          sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
+          sudo apt-get install -y -qq postgresql-client-17
+          echo "/usr/lib/postgresql/17/bin" >> "$GITHUB_PATH"
+
+      - name: Copia de seguridad antes de cambiar nada
+        if: env.COPIA == 'si'
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          COPIA_CLAVE: ${{ secrets.COPIA_CLAVE }}
+        run: bash rwadar-app/copia-seguridad.sh copia-antes-vigencia
+
+      - name: Guardar la copia 35 días
+        if: env.COPIA == 'si'
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: copia-antes-vigencia-${{ github.run_number }}
+          path: copia-antes-vigencia/
+          retention-days: 35
+          compression-level: 0
+          if-no-files-found: error
+
+      - name: Ensayo sin cambiar nada (se deshace al final)
+        if: env.ENSAYO == 'si'
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          set -euo pipefail
+          ENSAYO_SQL="$(mktemp)"
+          { echo 'begin;'; cat "$SQL" "$V41"; echo 'rollback;'; } > "$ENSAYO_SQL"
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$ENSAYO_SQL"
+          echo "ENSAYO CORRECTO: la 41 y su verificador pasan en producción. No se ha cambiado nada (rollback)."
+
+      - name: Aplicar
+        if: env.CAMBIA == 'si'
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          set -euo pipefail
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X --single-transaction -f "$SQL"
+
+      - name: Verificar
+        if: env.ENSAYO != 'si'
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          set -euo pipefail
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$V41"

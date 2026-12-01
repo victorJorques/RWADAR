@@ -254,7 +254,7 @@ export function vigenciaCatalogo(filas, ahora) {
   if (!Number.isFinite(base) || new Date(base).toISOString().slice(0, 10) !== fecha) {
     return { error: `la fecha de revisión no es válida: ${taparDatos(JSON.stringify(fecha), 40)}` };
   }
-  if (!Number.isInteger(plazo) || plazo < 1 || plazo > 7) {
+  if (!Number.isInteger(plazo) || plazo < 1 || plazo > 21) { // 21 desde el 01/12/2026 (migración 41)
     return { error: `el plazo de vigencia no es válido: ${taparDatos(JSON.stringify(plazo), 40)}` };
   }
   if (base > ahora) return { error: `la fecha de revisión (${fechaES(base)}) está en el futuro` };

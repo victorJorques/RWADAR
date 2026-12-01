@@ -256,7 +256,7 @@ test('un 200 vacío, parcial o inválido no se publica y conserva la última cop
     l => { l.ofertas[0].verificada_el = '2026-09-28'; },
     l => { l.ofertas[0].verificada_el = '2026-02-30'; },
     l => { l.ofertas[0].verificada_el += 'T00:00:00Z'; },
-    l => { l.ofertas[0].vigencia_dias = 8; },
+    l => { l.ofertas[0].vigencia_dias = 22; }, // tope 21 desde el 01/12/2026
     l => { l.ofertas[0].metricas = ['texto sin estructura']; },
     l => { l.ofertas[0].avisos = [{ texto: {}, tono: 'ok' }]; },
     l => { l.ofertas[0].url = 'https://usuario:secreto@example.test/'; },

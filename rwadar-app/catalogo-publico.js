@@ -156,11 +156,18 @@ function construirSqlImportacion(fuentes) {
   const contenido = JSON.stringify({ radar, ofertas: escaparate.ofertas, ...(v2 ? { manifiesto } : {}) });
   const hash = crypto.createHash('sha256').update(contenido).digest('hex');
   const revisionId = uuidDesdeHash(hash);
+  /* Vigencia de la revisión (01/12/2026): si el radar la trae (radar.vigenciaDias), va en la fila; si no, la de la base
+     (7). Los lotes de antes no la traen y salen igual que siempre. */
+  const vigenciaLote = radar.vigenciaDias === undefined ? null : radar.vigenciaDias;
+  asegurar(vigenciaLote === null || (Number.isInteger(vigenciaLote) && vigenciaLote >= 1 && vigenciaLote <= MAX_VIGENCIA_DIAS),
+    'radar local: vigenciaDias inválida');
+  asegurar(escaparate.ofertas.every(o => vigenciaLote === null ? o.vigenciaDias <= 7 : o.vigenciaDias <= vigenciaLote),
+    'escaparate local: una oferta vale más que su revisión');
   const lineas = [
     '-- Generado localmente; revisar antes de cualquier aplicación remota.',
     '-- El lote entra como BORRADOR. Este fichero nunca lo aprueba ni lo publica.',
     'begin;',
-    `insert into rwadar_catalogo.revisiones (id, verificado_el, contenido_sha256, origen${v2 ? ',version_esquema,plataformas_esperadas,ofertas_esperadas,colecciones_esperadas' : ''}) values (${sqlTexto(revisionId)}::uuid, ${sqlFecha(radar.verificadoEl)}, ${sqlTexto(hash)}, ${sqlTexto(radar.alcance)}${v2 ? `,2,${manifiesto.plataformasEsperadas},${manifiesto.ofertasEsperadas},${sqlJson(manifiesto.coleccionesEsperadas)}` : ''}) on conflict (id) do nothing;`,
+    `insert into rwadar_catalogo.revisiones (id, verificado_el, contenido_sha256, origen${v2 ? ',version_esquema,plataformas_esperadas,ofertas_esperadas,colecciones_esperadas' : ''}${vigenciaLote ? ',vigencia_dias' : ''}) values (${sqlTexto(revisionId)}::uuid, ${sqlFecha(radar.verificadoEl)}, ${sqlTexto(hash)}, ${sqlTexto(radar.alcance)}${v2 ? `,2,${manifiesto.plataformasEsperadas},${manifiesto.ofertasEsperadas},${sqlJson(manifiesto.coleccionesEsperadas)}` : ''}${vigenciaLote ? `,${vigenciaLote}` : ''}) on conflict (id) do nothing;`,
   ];
 
   for (const f of radar.fuentes) {

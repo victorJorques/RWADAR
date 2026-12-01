@@ -3670,12 +3670,14 @@ function ofertaCatalogoRemota(e,fecha){
      x.puntuacion!==null||x.disponibleEs!==null)))throw new Error('colección fuera del contrato documental');
  }
  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(x.slug)||!x.url||!fechaOfertaPublicaValida(x.verificadaEl,fecha)||
-    !Number.isInteger(vigencia)||vigencia<1||vigencia>7||!Object.hasOwn(CATMETA,x.categoria)||
+    !Number.isInteger(vigencia)||vigencia<1||vigencia>21/* VIGENCIA_MAX_DIAS */||!Object.hasOwn(CATMETA,x.categoria)||
     !metricas.length||!avisos.length||!fuentes.length||
     (estado!=='actual'&&(x.rentabilidad!==null||x.precio!==null)))
   throw new Error('oferta fuera del contrato público');
  return x;
 }
+/* Vigencia máxima de una revisión y de una oferta (01/12/2026, orden de Víctor: «extiéndelo mínimo 15 días»; antes, 7).
+   La misma que la base (migración 41) y que rwadar-movil/lib/contrato-catalogo.js; va escrita como 21 donde se usa. */
 function fechaOfertaPublicaValida(fecha,fechaRadar){
  return fechaLocalValida(fecha)&&fechaLocalValida(fechaRadar)&&
   fecha<=new Date().toISOString().slice(0,10)&&
@@ -3709,7 +3711,7 @@ function validarManifiestoCatalogoV2(plataformas,ofertas){
     new Set(plataformas.map(p=>p.slug)).size!==plataformasEsperadas||new Set(ofertas.map(o=>o.slug)).size!==ofertasEsperadas)
   throw new Error('V2: lote incompleto o duplicado');
  const filas=[...plataformas,...ofertas],fecha=filas[0].verificado_lote_el,plazo=filas[0].vigencia_lote_dias;
- if(!fechaLocalValida(fecha)||!Number.isInteger(plazo)||plazo<1||plazo>7)
+ if(!fechaLocalValida(fecha)||!Number.isInteger(plazo)||plazo<1||plazo>21/* VIGENCIA_MAX_DIAS */)
   throw new Error('V2: fecha o plazo del lote inválido');
  if(!filas.every(f=>f.version_esquema===2&&f.plataformas_esperadas===plataformasEsperadas&&f.ofertas_esperadas===ofertasEsperadas&&
     f.verificado_lote_el===fecha&&f.vigencia_lote_dias===plazo&&f.colecciones_esperadas&&
