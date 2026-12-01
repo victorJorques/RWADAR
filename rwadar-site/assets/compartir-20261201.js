@@ -72,9 +72,7 @@
     var titulo = (document.querySelector('meta[property="og:title"]') || {}).content || document.title;
     var bloque = html({ url: url, titulo: titulo, clase: 'compartir-campana' });
     if (!bloque) return;
-    if (!document.querySelector('link[href="/assets/compartir-20261201.css"]')) {
-      var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/assets/compartir-20261201.css'; document.head.appendChild(l);
-    }
+    /* La hoja va enlazada en la página (la publicación le pone su huella al nombre). */
     main.insertAdjacentHTML('afterend', '<div class="compartir-campana-caja">' + bloque + '</div>');
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', enCampana); else enCampana();

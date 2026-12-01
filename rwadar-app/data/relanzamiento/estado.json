@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Compartir cada ficha (WhatsApp, correo, enlace) en web y app",
+  "nota": "Compartir en la Ficha clara con su hoja de estilos",
   "revisionAprobada": {
-    "commit": "6d2f9ebae3c40324f760256a7cbe51629014b4f9",
-    "contenidoSha256": "sha256:a549149b2c7a9b4666e2bf3b727496c23fa3ffab9b395a6873d9a0a319cd9c28",
+    "commit": "5eb95b18cb09c9e23b0727dee180ac6ca6e036d2",
+    "contenidoSha256": "sha256:f28fc6dffcd914f3d9f62f9a1b40253251bd1ec84a472b335268aec2ce6b18c3",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
