@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-01.2 y .3 (investigación del 01/12: 8 plataformas, Spiko UK T-Bills, 10 ofertas releídas), noticias del 01/12 y Hausera la primera en Plataformas",
+  "nota": "Cartagena 16 con el render oficial de Hausera en su tarjeta y su ficha",
   "revisionAprobada": {
-    "commit": "213fb940a66f09e33638dce2e2d37463129614f6",
-    "contenidoSha256": "sha256:e38bc9a6da91fc09bfea87c048b0604858d11bedcb618ea069ab086328cf9f16",
+    "commit": "a603a2d19e34d4c8b8f41adcdbd7f5e70bbf7680",
+    "contenidoSha256": "sha256:ffae6da31445355b6185798626ef9af15c9d1f92d27c23532e7066d60d3315c2",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
