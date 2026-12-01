@@ -38,12 +38,14 @@ export default function FichaPropia({ url, titulo, onCerrar, onAbrirEnlace }) {
                 style={e.web}
                 originWhitelist={['https://*']}
                 onLoadEnd={() => setCargando(false)}
+                // La ficha avisa con «rwadar:cerrar» cuando se pulsa su «‹ Ofertas» dentro de la app.
+                onMessage={(ev) => { if (ev?.nativeEvent?.data === 'rwadar:cerrar') onCerrar?.(); }}
                 onError={() => setFallo(true)}
                 onHttpError={() => setFallo(true)}
                 setSupportMultipleWindows={false}
                 onShouldStartLoadWithRequest={(r) => {
                   const destino = r?.url || '';
-                  if (destino === url || destino === url + '/' || destino.startsWith(url + '#')) return true;
+                  if (destino === url || destino.startsWith(url + '#') || destino.startsWith(url + '?')) return true;
                   // Lo demás (Hausera, los documentos, otras páginas) fuera de la app, con su navegador.
                   if (/^https:\/\//.test(destino)) onAbrirEnlace?.(destino);
                   return false;

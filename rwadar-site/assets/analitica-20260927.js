@@ -10,7 +10,7 @@
     // Lanzamiento de Cartagena 16 (01/12/2026): las visitas a su ficha y los clics hacia Hausera, que pasan por
     // una página puente de RWAdar (/ir/…) antes de ir a la web de Hausera. Solo recuentos, sin cookies.
     '/ofertas/hausera-cartagena-16', '/ofertas/hausera-cartagena-16.html',
-    '/ir/cartagena-16/', '/ir/cartagena-16-app/',
+    '/campanas/cartagena-16/', '/ir/cartagena-16/', '/ir/cartagena-16-app/',
   ]);
   // RWAdar Academy: el índice y cada lección, siempre con su URL limpia.
   const academy = /^\/academy\/(?:[a-z0-9]+(?:-[a-z0-9]+)*)?$/;

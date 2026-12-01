@@ -2012,11 +2012,11 @@ function inicioSinCifras(){return Boolean(CATALOGO_CADUCADO||CATALOGO_SIN_COMPRO
 /* Oferta destacada (01/12/2026, lanzamiento de Cartagena 16; orden de Víctor: «ponla en inicio en la portada en primera
    plana de ofertas»). Sale la primera en Inicio y en Ofertas con la etiqueta «Destacada» mientras esté en el catálogo
    vigente y hasta el día «hasta»; no es una recomendación ni hay pago (Transparencia comercial). Su ficha es la «Ficha
-   clara» de /ofertas/<slug>, revisada con Hausera: al abrirla se va a esa página. La app hace lo mismo
+   clara» de /campanas/cartagena-16/, revisada con Hausera: al abrirla se va a esa página. La app hace lo mismo
    (lib/destacadas.js). */
 const OFERTA_DESTACADA=Object.freeze({slug:'hausera-cartagena-16',hasta:'2026-12-23',
  colabora:'Hausera colabora con RWAdar facilitando su documentación oficial. No hay pago: RWAdar no cobra por la ficha ni recibe dinero de las inversiones.'});
-const FICHAS_PROPIAS=new Set(['hausera-cartagena-16']);
+const FICHAS_PROPIAS=new Map([['hausera-cartagena-16','/campanas/cartagena-16/']]);
 function ofertaDestacadaLocal(lista){
  const hoy=new Date().toISOString().slice(0,10);
  if(inicioSinCifras()||hoy>OFERTA_DESTACADA.hasta)return null;
@@ -2977,7 +2977,7 @@ function dialogoOfertaLocal(){
  document.body.appendChild(d);return d;
 }
 function abrirDetalleOfertaLocal(slug){
- if(typeof FICHAS_PROPIAS!=='undefined'&&FICHAS_PROPIAS.has(slug)&&typeof location!=='undefined'&&typeof location.assign==='function'){location.assign('/ofertas/'+slug);return;}
+ if(typeof FICHAS_PROPIAS!=='undefined'&&FICHAS_PROPIAS.has(slug)&&typeof location!=='undefined'&&typeof location.assign==='function'){location.assign(FICHAS_PROPIAS.get(slug));return;}
  const o=ofertaDetalleLocalPorSlug(slug);
  if(!o){
   const anterior=document.getElementById('escaparateDetalleLocal');

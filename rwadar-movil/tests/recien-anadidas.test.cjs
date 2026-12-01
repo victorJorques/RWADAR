@@ -152,6 +152,6 @@ test('la oferta destacada va la primera en Inicio mientras dura', () => {
   assert.deepEqual(r.ofertasDestacadas(ofertas, [], { tabla, ahora: dia('2026-12-01') }).map((o) => o.slug), ['hausera-cartagena-16', 'a', 'b']);
   assert.deepEqual(r.ofertasDestacadas(ofertas, [], { tabla, ahora: dia('2026-12-24') }).map((o) => o.slug), ['a', 'b']);
   assert.deepEqual(r.ofertasDestacadas(ofertas, [], { tabla, ahora: dia('2026-12-01'), catalogoCaducado: true }), []);
-  assert.equal(destacadas.fichaPropia({ slug: 'hausera-cartagena-16' }), 'https://rwadar.pages.dev/ofertas/hausera-cartagena-16');
+  assert.equal(destacadas.fichaPropia({ slug: 'hausera-cartagena-16' }), 'https://rwadar.pages.dev/campanas/cartagena-16/');
   assert.equal(destacadas.fichaPropia({ slug: 'a' }), null);
 });

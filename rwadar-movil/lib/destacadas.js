@@ -8,12 +8,12 @@
      el catálogo vigente y hasta el día `hasta`. No hay pago ni es una
      recomendación (Transparencia comercial).
    - Su ficha es la «Ficha clara» revisada con Hausera, publicada en la web
-     (/ofertas/<slug>): la app la abre dentro, en una vista web.
+     (/campanas/cartagena-16/): la app la abre dentro, en una vista web.
    --------------------------------------------------------------------- */
 export const OFERTA_DESTACADA = Object.freeze({ slug: 'hausera-cartagena-16', hasta: '2026-12-23',
   colabora: 'Hausera colabora con RWAdar facilitando su documentación oficial. No hay pago: RWAdar no cobra por la ficha ni recibe dinero de las inversiones.' });
 export const FICHAS_PROPIAS = Object.freeze({
-  'hausera-cartagena-16': 'https://rwadar.pages.dev/ofertas/hausera-cartagena-16',
+  'hausera-cartagena-16': 'https://rwadar.pages.dev/campanas/cartagena-16/',
 });
 
 const hoyIso = (ahora) => {
