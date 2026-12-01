@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Cabecera sólida en la Ficha clara",
+  "nota": "Cabecera nítida en el iPhone",
   "revisionAprobada": {
-    "commit": "52c6a29181732b8c3a296d1ee27bb0f025306032",
-    "contenidoSha256": "sha256:f6d63e62f5285bf50e33634d90ad1ee626646c084250fad4d5be6deab7ee5e55",
+    "commit": "f61eafa2612a51cf0632b9ac07d66c745a6cc8c9",
+    "contenidoSha256": "sha256:9da824e6207fa75219435274bb790a22d5da269914811b7fcffd689c7d5389ab",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
