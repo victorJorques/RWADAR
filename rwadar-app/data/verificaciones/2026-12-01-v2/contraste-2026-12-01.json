@@ -1,0 +1,29 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-01",
+  "etiqueta": "2026-12-01",
+  "revisionAnterior": "6d2d5a66-4124-58b6-9869-933fcbc1ec8b",
+  "revisionNueva": "bdbeb115-4aa1-9e19-961b-90de30f17ebb",
+  "decision": "Orden de la dirección del 01/12/2026: lanzamiento de Cartagena 16 de Hausera en RWAdar («Añádela a RWAdar… sube la oferta con su notificación y todo»). Entran la plataforma Hausera y la oferta Cartagena 16 (preventa el 16/12/2026), con sus fuentes primarias leídas hoy; el radar entero se comprobó hoy y las 46 ofertas publicadas no cambian.",
+  "archivos": {
+    "altas.json": "4a999eedc05920cb6cc1d2c6267ddbe5a11e563b2926d37526901f234f5f2c4f",
+    "fuentes/lecturas-2026-12-01.json": "91d40b26d437c70e2313d8432fc7835f25ba12532b63fbf42c210a3d51f3b6ae",
+    "radar-contraste-2026-12-01.json": "07a574af087f7cd12e6507ae1b1e18ab11e9b92037aca355922f0c40a4edfa86",
+    "cambios-radar.json": "18316535ff8d0dba1cd53b6c3eb07110a0a791e2ec3091f9c68f3eae8abb9fbb"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "hausera"
+    ],
+    "ofertas": [
+      "hausera-cartagena-16"
+    ]
+  },
+  "colecciones": {
+    "principales": 29,
+    "secundario": 13,
+    "en_camino": 5
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-01T09:03:48Z – 2026-12-01T09:03:53Z"
+}

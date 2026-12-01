@@ -2499,3 +2499,7 @@ html[lang="en"] .disp-pais [data-es],html:not([lang="en"]) .disp-pais [data-en]{
     body[data-movil-pestana="inicio"] .movil-cabecera.movil-cabecera .movil-cabecera-accion.movil-campana{margin-right:47px}
   }
 }
+
+/* Oferta destacada (01/12/2026, lanzamiento de Cartagena 16) */
+.etq-destacada{background:var(--senal);color:var(--en-senal);font-weight:700}
+.catalogo-destacada{margin-bottom:18px}

@@ -1,0 +1,69 @@
+{
+  "fecha": "2026-12-01",
+  "fuentesNuevas": 5,
+  "correctas": 5,
+  "contraste": [
+    {
+      "id": "hausera-web",
+      "url": "https://hausera.io/",
+      "horaUtc": "2026-12-01T09:07:04Z",
+      "copia": "fuentes/hausera-web.txt",
+      "sha256": "8f488ab705c165264d8ba1d61c9bd14be57d8d139a34fbd641b4e96be516c35e",
+      "comprobaciones": [
+        "NUEVO PROYECTO: CARTAGENA 16",
+        "Preventa: 16/12/2026"
+      ],
+      "ok": true
+    },
+    {
+      "id": "hausera-oportunidades",
+      "url": "https://hausera.io/oportunidades/",
+      "horaUtc": "2026-12-01T09:07:10Z",
+      "copia": "fuentes/hausera-oportunidades.txt",
+      "sha256": "f0a71049bbcb337f687f97ac5cd5f869cfd0d83d1bdba8fdfa62885cb176337d",
+      "comprobaciones": [
+        "Cartagena 16",
+        "Importe a financiar: 7\\.924\\.000€",
+        "Inicio de preventa: 16/12/2026"
+      ],
+      "ok": true
+    },
+    {
+      "id": "hausera-terms",
+      "url": "https://hausera.io/terms/",
+      "horaUtc": "2026-12-01T09:07:16Z",
+      "copia": "fuentes/hausera-terms.txt",
+      "sha256": "6e8e93eb86f89dac1119fe7c83f67e42fc9020a06b12629fd8293ac87f7f3675",
+      "comprobaciones": [
+        "HOLDTX SPAIN, S\\.L\\.",
+        "no actúa como empresa de servicios de inversión"
+      ],
+      "ok": true
+    },
+    {
+      "id": "cnmv-ursus3",
+      "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A86796182&lang=es",
+      "horaUtc": "2026-12-01T09:07:31Z",
+      "copia": "fuentes/cnmv-ursus3.txt",
+      "sha256": "b5190c9142b7245cefa1776568ebb70bc3911fb20dc7b4ee10429244c2e9c79e",
+      "comprobaciones": [
+        "URSUS-3 CAPITAL, A\\.V\\., S\\.A\\.",
+        "HAUSERA PROPERTY MANAGER SPV 8, S\\.A\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "hausera-c16-emision",
+      "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+      "horaUtc": "2026-12-01T09:07:32Z",
+      "copia": "fuentes/hausera-c16-emision.txt",
+      "sha256": "3d000e8765065f6d3fa575c58dc487423f9b2aaf40b8293b2c58379d4b09a8ae",
+      "comprobaciones": [
+        "no es considerado un folleto informativo",
+        "Ursus-3 Capital AV, S\\.A \\(nº Registro 251\\)"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 158 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-01.json (comprobar-radar.mjs y cambios-radar.json)."
+}

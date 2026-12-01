@@ -26,7 +26,8 @@ function cargar(ruta, mocks = {}) {
 }
 
 const contenido = cargar('lib/transparencia-contenido.js');
-const r = cargar('lib/recien-anadidas.js', { './transparencia-contenido': contenido });
+const destacadas = cargar('lib/destacadas.js');
+const r = cargar('lib/recien-anadidas.js', { './transparencia-contenido': contenido, './destacadas': destacadas });
 const dia = (iso) => new Date(`${iso}T12:00:00`);
 const oferta = (slug, plataformaNombre = 'P', titulo = slug) => ({ slug, plataformaNombre, titulo });
 
@@ -104,7 +105,8 @@ test('Ofertas de Inicio (21/11/2026): Principales por fecha de alta, de la más 
   assert.deepEqual(ofertasDestacadas([null, { slug: 7 }, o('a')], [], { tabla }).map((x) => x.slug), ['a'], 'lo que no tiene slug no entra');
   // La web hace lo mismo (ofertasInicio de rwadar-20260820.js).
   const web = fs.readFileSync(path.join(RAIZ, '../rwadar-site/assets/rwadar-20260820.js'), 'utf8');
-  assert.match(web, /function ofertasInicio\(c\)\{[\s\S]*?o\.coleccion==='principales'[\s\S]*?altaOferta\(b\)\.localeCompare\(altaOferta\(a\)\)\|\|\(enSel\.has\(b\.slug\)\?1:0\)-\(enSel\.has\(a\.slug\)\?1:0\)\|\|masNuevasPrimero\(a,b\)\)\.slice\(0,6\)/);
+  assert.match(web, /function ofertasInicio\(c\)\{[\s\S]*?o\.coleccion==='principales'[\s\S]*?altaOferta\(b\)\.localeCompare\(altaOferta\(a\)\)\|\|\(enSel\.has\(b\.slug\)\?1:0\)-\(enSel\.has\(a\.slug\)\?1:0\)\|\|masNuevasPrimero\(a,b\)\);\n return \(destacada\?\[destacada,\.\.\.resto\]:resto\)\.slice\(0,6\)/);
+  assert.match(web, /function ofertasInicio\(c\)\{[\s\S]*?destacada=typeof ofertaDestacadaLocal===.function.\?ofertaDestacadaLocal\(\):null/);
 });
 
 // 21/11/2026, orden de Víctor: la tarjeta de Inicio pone la fecha más reciente: «Añadida el», «Verificada el»
@@ -139,4 +141,17 @@ test('fechaTarjeta: la más reciente entre el alta, la verificación del catálo
     { tipo: 'verificada', fecha: '2026-11-20' });
   // Con el catálogo caducado, ninguna fecha.
   assert.equal(r.fechaTarjeta(con('vieja', '2026-11-20'), { ahora, tabla, catalogoCaducado: true }), null);
+});
+
+/* La oferta destacada (01/12/2026, lanzamiento de Cartagena 16): la primera en Inicio aunque esté «en camino», hasta su
+   último día; con el catálogo caducado o después, como siempre. */
+test('la oferta destacada va la primera en Inicio mientras dura', () => {
+  const tabla = { a: { anadidaEl: '2026-11-29' }, b: { anadidaEl: '2026-11-28' }, 'hausera-cartagena-16': { anadidaEl: '2026-12-01' } };
+  const ofertas = [{ ...oferta('a'), coleccion: 'principales' }, { ...oferta('b'), coleccion: 'principales' },
+    { ...oferta('hausera-cartagena-16'), coleccion: 'en_camino' }];
+  assert.deepEqual(r.ofertasDestacadas(ofertas, [], { tabla, ahora: dia('2026-12-01') }).map((o) => o.slug), ['hausera-cartagena-16', 'a', 'b']);
+  assert.deepEqual(r.ofertasDestacadas(ofertas, [], { tabla, ahora: dia('2026-12-24') }).map((o) => o.slug), ['a', 'b']);
+  assert.deepEqual(r.ofertasDestacadas(ofertas, [], { tabla, ahora: dia('2026-12-01'), catalogoCaducado: true }), []);
+  assert.equal(destacadas.fichaPropia({ slug: 'hausera-cartagena-16' }), 'https://rwadar.pages.dev/ofertas/hausera-cartagena-16');
+  assert.equal(destacadas.fichaPropia({ slug: 'a' }), null);
 });

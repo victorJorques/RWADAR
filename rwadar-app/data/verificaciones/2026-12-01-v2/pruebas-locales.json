@@ -1,0 +1,105 @@
+{
+  "tipo": "ensayo_local_pglite",
+  "ejecutadoEl": "2026-12-01T09:24:08.176Z",
+  "etiqueta": "2026-12-01",
+  "revisionAnterior": "6d2d5a66-4124-58b6-9869-933fcbc1ec8b",
+  "revisionNueva": "bdbeb115-4aa1-9e19-961b-90de30f17ebb",
+  "sha256AplicarYAprobar": "d1f770be43d9b16f0639a289fec843d682517dd126f45ce532de563e2831e479",
+  "pruebas": [
+    "inventario: una transacción serializable; guarda (publicada 6d2d5a66 con su huella 6d2d5a664124…, catálogo no retirado, fecha del 29/11 al 03/12, destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 1 plataformas, con guarda y comprobación de que quedan exactas); inserts idempotentes en rwadar_catalogo (1 en revisiones, 163 en fuentes, 84 en plataformas, 308 en plataforma_fuentes, 96 en alertas, 108 en alerta_fuentes, 47 en ofertas); aprobación al final; sin DDL, borrados, updates en public, permisos, Auth ni funciones",
+    "cadena de producción (seed antes de ARTEX + 30 lotes, del 2026-10-22 a la 2026-11-29): la publicada es la 6d2d5a66",
+    "antes de aplicar, PGlite enseña la 2026-11-29 local (83 plataformas, 46 ofertas 29/13/4, documentación idéntica) y lo leído como visitante en lectura-publica/",
+    "idempotente: aplicarla dos veces da lo mismo",
+    "public.plataformas: las 88 de antes, idénticas, y las 1 nuevas exactas (84 en el radar y 5 descartadas); regiones, igual; public.fuentes, cambios de estado, avisos y emisiones, intactos (dar de alta no avisa a nadie); las revisiones anteriores se conservan y la nueva queda aprobada",
+    "publicada la revisión nueva: 84 plataformas y 47 ofertas (29 principales, 13 de reventa y 5 en camino); las 1 plataformas y las 1 ofertas nuevas, con sus datos de altas.json; las 46 ofertas y las 83 plataformas de antes, iguales a la 2026-11-29 salvo la revisión, el manifiesto del lote y las fechas de consulta del radar; las 5 descartadas, iguales",
+    "lector de la web (validarLotePublicoV2) y de la app (adaptarCatalogoV2): aceptan 84 plataformas y 47 ofertas con 5 en camino; el lote vale del 01/12 al 08/12 y caduca el 09/12; cada tarjeta vale 7 días desde su comprobación (Cartagena 16, hasta el 08/12; las de antes conservan su fecha); las tarjetas de antes no cambian",
+    "sincronizador real con estas vistas: 84 plataformas, 47 ofertas y 5 descartadas (CSV de 89 filas); sin añadir las 2 páginas nuevas a la lista cerrada las fichas no se generan; con la lista nueva salen 136 páginas, las 2 nuevas incluidas y en el sitemap",
+    "worker con la lista nueva: las 2 fichas nuevas (ofertas y plataformas) se sirven",
+    "si la revisión nueva y sus plataformas ya estaban dentro, el aplicador la aprueba y la publica sin duplicar ni cambiar filas",
+    "falla y no deja nada: la publicada no es la 2026-11-29 (es la 2026-11-28, 4f87fe7f) → Publicación distinta de la revisión anterior prevista: 4f87fe7f-c952-18a5-2e11-e08bf37103d7. No aplicar este lote.",
+    "falla y no deja nada: la revisión publicada con otra huella → La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+    "falla y no deja nada: el catálogo está retirado → Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+    "falla y no deja nada: la revisión destino ya existe con otra huella → La revisión destino existe con otra identidad o está retirada",
+    "falla y no deja nada: aplicada después del último día vigente (lote caducado) → Lote caducado: sus fichas valían hasta el 03/12/2026. No aplicar este lote.",
+    "falla y no deja nada: una plataforma del radar no está en public.plataformas (catálogo incompleto) → Catálogo incompleto: se conserva el lote anterior",
+    "falla y no deja nada: una plataforma nueva ya existe con otros datos → La plataforma hausera ya existe con otros datos: no aplicar.",
+    "falla y no deja nada: el radar no tiene las 83 plataformas previstas (hay una más) → Cuentas del radar inesperadas tras las altas."
+  ],
+  "casos": [
+    {
+      "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
+      "falla": false,
+      "publicada": "bdbeb115-4aa1-9e19-961b-90de30f17ebb"
+    },
+    {
+      "caso": "la publicada no es la 2026-11-29 (es la 2026-11-28, 4f87fe7f)",
+      "falla": true,
+      "error": "Publicación distinta de la revisión anterior prevista: 4f87fe7f-c952-18a5-2e11-e08bf37103d7. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión publicada con otra huella",
+      "falla": true,
+      "error": "La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el catálogo está retirado",
+      "falla": true,
+      "error": "Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión destino ya existe con otra huella",
+      "falla": true,
+      "error": "La revisión destino existe con otra identidad o está retirada",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada después del último día vigente (lote caducado)",
+      "falla": true,
+      "error": "Lote caducado: sus fichas valían hasta el 03/12/2026. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma del radar no está en public.plataformas (catálogo incompleto)",
+      "falla": true,
+      "error": "Catálogo incompleto: se conserva el lote anterior",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma nueva ya existe con otros datos",
+      "falla": true,
+      "error": "La plataforma hausera ya existe con otros datos: no aplicar.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el radar no tiene las 83 plataformas previstas (hay una más)",
+      "falla": true,
+      "error": "Cuentas del radar inesperadas tras las altas.",
+      "todoIgual": true
+    }
+  ],
+  "inventario": {
+    "rwadar_catalogo.revisiones": 1,
+    "rwadar_catalogo.fuentes": 163,
+    "rwadar_catalogo.plataformas": 84,
+    "rwadar_catalogo.plataforma_fuentes": 308,
+    "rwadar_catalogo.alertas": 96,
+    "rwadar_catalogo.alerta_fuentes": 108,
+    "rwadar_catalogo.ofertas": 47,
+    "public.regiones": 0,
+    "public.plataformas": 1
+  },
+  "lecturaPublica": true,
+  "tarjetasNuevas": {
+    "hausera-cartagena-16": {
+      "minimo": "Desde 100 € · preventa el 16/12/2026",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Cobras al venderse el edificio (previsto el 23/08/2028, sin fecha cierta); sin mercado secundario garantizado",
+      "estado": "Anuncio documentado · apertura sin confirmar",
+      "vencida": false
+    }
+  },
+  "resultado": "correcto"
+}

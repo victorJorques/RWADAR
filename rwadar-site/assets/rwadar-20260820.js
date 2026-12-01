@@ -1879,6 +1879,7 @@ function pintarEmisiones(){
   /* Con un filtro o una búsqueda, el recuento también a la vista (el lector ya lo oye en #movilOfertasEstado). */
   caja.innerHTML=(movil?(emiCat||emiBusquedaLocal?'<p class="catalogo-recuento" aria-hidden="true">'+escHtml(recuento)+'</p>':'')+
    '<p class="catalogo-nota-movil">No es una recomendación de inversión · RWAdar no recibe dinero de las inversiones.</p>':'')+
+   (typeof destacadaOfertasHtml==='function'?destacadaOfertasHtml(catalogo):'')+
    '<header class="catalogo-coleccion-cab"><h3>Ofertas principales</h3><p>'+visibles.length+' de '+principales.length+' fichas. Son informativas y gratuitas. Si puedes invertir, las condiciones y los riesgos los confirma la empresa que ofrece cada producto. RWAdar no recibe dinero de las inversiones.</p></header>'+
    '<div class="catalogo-principales">'+filas+'</div>'+
    seccionReferenciasCatalogo(catalogo,'secundario')+seccionReferenciasCatalogo(catalogo,'en_camino')+
@@ -1951,6 +1952,12 @@ function pintarEmisiones(){
    'Ir a la web del proveedor (sales de RWAdar) ↗</a></div></article>';
  }).join('');
 }
+function destacadaOfertasHtml(catalogo){
+ const o=ofertaDestacadaLocal(catalogo);
+ if(!o||emiCat&&o.categoria!==emiCat||!coincideBusquedaOfertaLocal(o)||paisWeb()&&!paisWeb().pasaFiltro(o))return '';
+ return '<div class="catalogo-bloque catalogo-destacada" role="group" aria-labelledby="emiDestacadaTit"><header class="catalogo-bloque-cab"><h3 id="emiDestacadaTit">Destacada <span>· la oferta del día en RWAdar</span></h3></header>'+
+  tarjetaOfertaLocal(o,{nivel:4})+'</div>';
+}
 function seccionReferenciasCatalogo(catalogo,coleccion){
  const todas=catalogo.filter(o=>o.coleccion===coleccion);
  const visibles=todas.filter(o=>(!emiCat||o.categoria===emiCat)&&coincideBusquedaOfertaLocal(o)&&(!paisWeb()||paisWeb().pasaFiltro(o)))
@@ -2002,6 +2009,18 @@ function pintarFiltrosEmision(){
 let huellaInicio='';
 function fechaBarras(iso){const p=String(iso||'').split('-');return p.length===3&&/^\d{4}$/.test(p[0])?p[2]+'/'+p[1]+'/'+p[0]:''}
 function inicioSinCifras(){return Boolean(CATALOGO_CADUCADO||CATALOGO_SIN_COMPROBAR||CATALOGO_EMBEBIDO_BLOQUEADO||!P.length)}
+/* Oferta destacada (01/12/2026, lanzamiento de Cartagena 16; orden de Víctor: «ponla en inicio en la portada en primera
+   plana de ofertas»). Sale la primera en Inicio y en Ofertas con la etiqueta «Destacada» mientras esté en el catálogo
+   vigente y hasta el día «hasta»; no es una recomendación ni hay pago (Transparencia comercial). Su ficha es la «Ficha
+   clara» de /ofertas/<slug>, revisada con Hausera: al abrirla se va a esa página. La app hace lo mismo
+   (lib/destacadas.js). */
+const OFERTA_DESTACADA=Object.freeze({slug:'hausera-cartagena-16',hasta:'2026-12-23'});
+const FICHAS_PROPIAS=new Set(['hausera-cartagena-16']);
+function ofertaDestacadaLocal(lista){
+ const hoy=new Date().toISOString().slice(0,10);
+ if(inicioSinCifras()||hoy>OFERTA_DESTACADA.hasta)return null;
+ return (lista||ofertasCatalogoInicio()).find(o=>o&&o.slug===OFERTA_DESTACADA.slug)||null;
+}
 function ofertasCatalogoInicio(){
  if(CATALOGO_EMBEBIDO_BLOQUEADO||(MODO_LOCAL_SEGURO&&ESCAPARATE_LOCAL))return [];
  const l=EMI.filter(o=>o&&o.catalogo===true);
@@ -2160,9 +2179,11 @@ function lugarTarjetaHtml(lugar){
    «Pasa las 5 comprobaciones») y abre su ficha. La app hace lo mismo
    (ofertasDestacadas de rwadar-movil/lib/recien-anadidas.js). */
 function ofertasInicio(c){
- const enSel=new Set(c.seleccion.map(o=>o.slug)),vistas=new Set();
- return ofertasCatalogoInicio().filter(o=>o&&typeof o.slug==='string'&&o.coleccion==='principales'&&!vistas.has(o.slug)&&vistas.add(o.slug))
-  .sort((a,b)=>altaOferta(b).localeCompare(altaOferta(a))||(enSel.has(b.slug)?1:0)-(enSel.has(a.slug)?1:0)||masNuevasPrimero(a,b)).slice(0,6);
+ const enSel=new Set(c.seleccion.map(o=>o.slug)),vistas=new Set(),destacada=typeof ofertaDestacadaLocal==='function'?ofertaDestacadaLocal():null;
+ if(destacada)vistas.add(destacada.slug);
+ const resto=ofertasCatalogoInicio().filter(o=>o&&typeof o.slug==='string'&&o.coleccion==='principales'&&!vistas.has(o.slug)&&vistas.add(o.slug))
+  .sort((a,b)=>altaOferta(b).localeCompare(altaOferta(a))||(enSel.has(b.slug)?1:0)-(enSel.has(a.slug)?1:0)||masNuevasPrimero(a,b));
+ return (destacada?[destacada,...resto]:resto).slice(0,6);
 }
 /* La fecha de cada tarjeta de Inicio (21/11/2026, orden de Víctor: «lo que más
    actualizado esté, si la documentación la hemos actualizado o hemos añadido
@@ -2188,7 +2209,7 @@ function tarjetaInicioHtml(o,i,seleccion){
  const dc=datosCortosOferta(o,resumenEditorialOferta(o)),noEsp=estadoVigenciaLocal(o).clase!=='caducado'&&noDisponiblePais(o);
  return '<li class="rel-tarjeta rel-nueva"><article aria-labelledby="'+id+'">'+
   (img?'<div class="rel-tarjeta-img"><img data-src="'+escHtml(img.src)+'" alt="'+escHtml(img.alt)+'"'+respaldoImagen(img)+' width="640" height="440" loading="lazy" decoding="async"></div>':'')+
-  '<div class="rel-tarjeta-cuerpo"><p class="rel-nueva-meta">'+(nueva?'<span class="etq etq-ok">Nueva</span>':'')+(sel?'<span class="etq ini-etq-cinco">Pasa las 5 comprobaciones</span>':'')+'</p>'+
+  '<div class="rel-tarjeta-cuerpo"><p class="rel-nueva-meta">'+(typeof OFERTA_DESTACADA!=='undefined'&&o.slug===OFERTA_DESTACADA.slug?'<span class="etq etq-destacada">Destacada</span>':'')+(nueva?'<span class="etq etq-ok">Nueva</span>':'')+(sel?'<span class="etq ini-etq-cinco">Pasa las 5 comprobaciones</span>':'')+'</p>'+
   '<h3 id="'+id+'" lang="es" translate="no"><button class="rel-nueva-abrir" type="button" data-perfil-oferta="'+escHtml(o.slug)+'"><span>'+escHtml(t)+'</span></button></h3>'+
   '<p class="rel-tarjeta-plat"><span translate="no" lang="es">'+escHtml(o.plataformaNombre||'')+'</span>'+(img&&img.lugar?' · '+lugarTarjetaHtml(img.lugar):'')+'</p>'+
   '<p class="rel-tarjeta-datos"><span>Mínimo</span> <b>'+escHtml(dc.minimo)+'</b><span class="rel-tarjeta-sep" aria-hidden="true"> · </span><span>'+escHtml(dc.pais)+'</span> <b>'+escHtml(noEsp?'No disponible':dc.espanaCorta)+'</b></p>'+
@@ -2954,6 +2975,7 @@ function dialogoOfertaLocal(){
  document.body.appendChild(d);return d;
 }
 function abrirDetalleOfertaLocal(slug){
+ if(typeof FICHAS_PROPIAS!=='undefined'&&FICHAS_PROPIAS.has(slug)&&typeof location!=='undefined'&&typeof location.assign==='function'){location.assign('/ofertas/'+slug);return;}
  const o=ofertaDetalleLocalPorSlug(slug);
  if(!o){
   const anterior=document.getElementById('escaparateDetalleLocal');

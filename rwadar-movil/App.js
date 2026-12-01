@@ -38,6 +38,8 @@ import {
   consultarEstadoAvisos, registrarParaAvisos, observarAperturasAvisos, observarAvisosRecibidos, capacidadPushNovedades,
 } from './lib/avisos';
 import Explicador from './componentes/Explicador';
+import FichaPropia from './componentes/FichaPropia';
+import { fichaPropia } from './lib/destacadas';
 import Academy from './componentes/Academy';
 import Inicio from './componentes/Inicio';
 import Cuenta from './componentes/Cuenta';
@@ -174,7 +176,15 @@ export default function App() {
   const [filtrosOfertasAbiertos, setFiltrosOfertasAbiertos] = useState(false);
   const [criteriosOfertasAbiertos, setCriteriosOfertasAbiertos] = useState(false);
   const [abierta, setAbierta] = useState(null);
-  const [ofertaAbierta, setOfertaAbierta] = useState(null);
+  const [ofertaAbierta, setOfertaAbiertaBase] = useState(null);
+  // Una oferta con ficha propia (la Ficha clara de Cartagena 16, lib/destacadas.js) abre esa página dentro de la app.
+  const [fichaPropiaAbierta, setFichaPropiaAbierta] = useState(null);
+  const setOfertaAbierta = useCallback((valor) => {
+    const o = typeof valor === 'function' ? null : valor;
+    const url = o ? fichaPropia(o) : null;
+    if (url) { setFichaPropiaAbierta({ url, titulo: o.titulo }); return; }
+    setOfertaAbiertaBase(valor);
+  }, []);
   // La pantalla abierta encima de Inicio («Mercado y noticias», «Aprende» o
   // una noticia): la ventana de novedades espera a que se cierre.
   const [pantallaInicio, setPantallaInicio] = useState(null);
@@ -1271,6 +1281,9 @@ export default function App() {
             setInversionInicial(ofertaAbierta); setOfertaAbierta(null); setPestana('perfil');
           }}
         />
+
+        <FichaPropia url={fichaPropiaAbierta?.url} titulo={fichaPropiaAbierta?.titulo}
+          onCerrar={() => { tacto.eleccion(); setFichaPropiaAbierta(null); }} onAbrirEnlace={abrirEnlace} />
 
         <Modal visible={explicando} animationType="slide" onRequestClose={cerrarTutorial}>
           <SafeAreaProvider>
