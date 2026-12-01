@@ -138,6 +138,7 @@ function cargarActivosEditoriales(raiz = __dirname) {
       hashSha256: entrada.hashSha256,
       bytes: entrada.bytes,
       origen,
+      oficial: entrada.origen === 'render-oficial',
       salida: `${RUTA_PUBLICA_BASE}/${entrada.archivo}`,
     }));
   }
@@ -187,6 +188,7 @@ function cargarActivosEditoriales(raiz = __dirname) {
       hashSha256: entrada.hashSha256,
       bytes: entrada.bytes,
       origen,
+      oficial: entrada.origen === 'render-oficial',
       salida: `${RUTA_PUBLICA_BASE}/${entrada.archivo}`,
     }));
   }
