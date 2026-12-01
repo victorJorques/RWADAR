@@ -6,6 +6,19 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 1 de diciembre de 2026 (68) · Claude · Medición de lo compartido (migración 42)
+
+- Víctor: «que cuantifique también las entradas… las del link… y las compartidas»; permiso expreso para la base: «Tienes
+  mi permiso para tocar lo que necesites».
+- Nuevo: `compartir` (whatsapp, correo, enlace, otro) y llegadas `ficha_vista` = `compartido-…` gracias a `?via=` en
+  los enlaces compartidos. Base `rwadar-app/db/42_medicion_compartir.sql` (+ verificador y copia en
+  `supabase/migrations/20261201200000_medicion_compartir.sql`), servidor `rwadar-acceso/medicion-servidor.mjs`, web
+  `compartir-20261201.js` y `campana-cartagena16-20261127.js`, app `Compartir.js` y `FichaPropia.js`, informe
+  `informe-medicion.mjs`, flujo `medicion-base.yml` (ensayo-42, aplicar-42, verificar-42). Detalle en
+  `docs/tareas/MEDICION-CAMPANAS-2026-11-27.md`.
+- Pruebas: PGlite 67/67 (40 y 42), informe 22, servidor, app (`tests/compartir-medicion.test.cjs`) y prueba en
+  Chromium contra la Ficha clara publicada con los archivos nuevos (web y app).
+
 ## 1 de diciembre de 2026 (67) · Claude · Ficha de plataforma nítida en el iPhone
 
 - Víctor: «En plataformas ocurre lo mismo soluciónalo igual que en ofertas». La ficha de plataforma de la web (móvil,

@@ -32,7 +32,9 @@ const CAMPANA_M = /^[a-z0-9][a-z0-9-]{2,40}$/;
 const VARIANTE_M = /^(web|app)-[a-z]$/;
 const DETALLE_M = /^[a-z0-9-]{0,24}$/;
 const ACCIONES_M = Object.freeze(['tarjeta_vista', 'tarjeta_abierta', 'ficha_vista', 'lectura', 'tiempo', 'simulador',
-  'planta', 'foto', 'documento', 'guardar', 'clic_salida']);
+  'planta', 'foto', 'documento', 'guardar', 'clic_salida',
+  // Migración 42 (01/12/2026): el botón Compartir de la ficha (whatsapp, correo, enlace u otro).
+  'compartir']);
 const ROBOT_M = /bot\b|bot\/|crawler|spider|slurp|preview|headless|lighthouse|pagespeed|curl\/|wget\/|python-requests|httpclient|go-http-client|axios\//i;
 
 function falloMedir(mensaje, estado) { const e = new Error(mensaje); e.estadoMedir = estado; return e; }

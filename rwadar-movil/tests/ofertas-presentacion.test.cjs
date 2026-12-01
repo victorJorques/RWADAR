@@ -783,7 +783,7 @@ test('compartir: botón al principio de la ficha que despliega WhatsApp, Correo 
   assert.match(ofertas, /accessibilityRole="header">\{oferta\.titulo\}<\/Text>\n\s*\{\/\*[^*]*\*\/\}\n\s*\{fichaPublica \? <Compartir url=\{fichaPublica\} titulo=\{oferta\.titulo\} \/> : null\}/);
   const app = fs.readFileSync(path.join(RAIZ, 'App.js'), 'utf8');
   assert.match(app, /<Text style=\{e\.detCategoria\}>\{p\.categoria\}<\/Text>\n\s*\{\/\*[^*]*\*\/\}\n\s*\{\/\^\[a-z0-9\][^\n]*<Compartir url=\{`\$\{ORIGEN_COMPARTIR\}\/plataformas\/\$\{p\.slug\}`\} titulo=\{p\.nombre\} \/>/);
-  assert.match(fs.readFileSync(path.join(RAIZ, 'componentes/FichaPropia.js'), 'utf8'), /<Compartir url=\{String\(url\)\.split/);
+  assert.match(fs.readFileSync(path.join(RAIZ, 'componentes/FichaPropia.js'), 'utf8'), /<Compartir url=\{String\(url\)\.split[^\n]*alCompartir=\{alCompartir\}/);
   const babel2 = require('@babel/core');
   const cjs = require('@babel/plugin-transform-modules-commonjs');
   const { code } = babel2.transformSync(fuente.replace(/^import[\s\S]*?from '\.\.\/lib\/tema';\n/, ''), { babelrc: false, configFile: false, plugins: [jsx, cjs] });
@@ -793,13 +793,13 @@ test('compartir: botón al principio de la ficha que despliega WhatsApp, Correo 
   new Function('module', 'exports', 'React', 'useState', 'RN', 'Svg', 'Circle', 'Path', 'Pressable', 'Text', 'View', 'C', 'F', code)(
     m, m.exports, { createElement: () => null }, (v) => [v, () => {}], RN, 'Svg', 'Circle', 'Path', 'Pressable', 'Text', 'View', {}, {});
   const e = m.exports.enlacesCompartir('https://rwadar.pages.dev/campanas/cartagena-16/', 'Cartagena 16 · 40 apartamentos');
-  assert.equal(e.whatsapp, 'https://wa.me/?text=' + encodeURIComponent('Cartagena 16 · 40 apartamentos · en RWAdar\nhttps://rwadar.pages.dev/campanas/cartagena-16/'));
+  assert.equal(e.whatsapp, 'https://wa.me/?text=' + encodeURIComponent('Cartagena 16 · 40 apartamentos · en RWAdar\nhttps://rwadar.pages.dev/campanas/cartagena-16/?via=whatsapp'));
   assert.ok(e.correo.startsWith('mailto:?subject=Cartagena%2016'));
   assert.equal(m.exports.urlCompartible('https://otra.web/x'), false);
   assert.equal(m.exports.urlCompartible('https://rwadar.pages.dev/ofertas/spiko-letras-del-tesoro-libra'), true);
   let copiado = '';
   assert.equal(m.exports.copiarEnlace('https://rwadar.pages.dev/plataformas/dtcc', 'DTCC', { setString: (t) => { copiado = t; } }), true);
-  assert.equal(copiado, 'https://rwadar.pages.dev/plataformas/dtcc');
+  assert.equal(copiado, 'https://rwadar.pages.dev/plataformas/dtcc?via=enlace');
   assert.equal(m.exports.copiarEnlace('https://rwadar.pages.dev/plataformas/dtcc', 'DTCC', null), false, 'sin portapapeles, el menú del sistema');
-  assert.match(compartido.message, /DTCC · en RWAdar\nhttps:\/\/rwadar\.pages\.dev\/plataformas\/dtcc/);
+  assert.match(compartido.message, /DTCC · en RWAdar\nhttps:\/\/rwadar\.pages\.dev\/plataformas\/dtcc\?via=otro/);
 });

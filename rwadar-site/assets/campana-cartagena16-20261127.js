@@ -188,15 +188,22 @@
       lectura: ['lectura', String(parseInt(e.hasta, 10) || '')], tiempo: ['tiempo', String(e.seg || '')],
       simulador: ['simulador', slug(e.escenario)], planta: ['planta', slug(e.planta)], foto: ['foto', slug(e.foto)],
       documento: ['documento', slug(e.doc)], guardar: ['guardar', slug(e.valor)], clic_hausera: ['clic_salida', slug(e.lugar)],
+      compartir: ['compartir', VIAS.includes(e.via) ? e.via : ''],
     }[e.evento];
     if (!m || !/^(web|app)$/.test(e.canal || '') || !/^[a-z]$/.test(e.piloto || '')) return null;
     return { campana: CAMPANA, variante: `${e.canal}-${e.piloto}`, accion: m[0], detalle: m[1] };
   }
   /* Cómo se llegó a la oferta, sin guardar la dirección de origen:
      catálogo (desde RWAdar), directo (enlace pegado o compartido, sin página
-     de origen), buscador, redes u otra web; en la app, «app». */
+     de origen), buscador, redes u otra web; en la app, «app».
+     Migración 42 (01/12/2026): con un enlace del botón Compartir de la ficha
+     (?via=whatsapp|correo|enlace|otro), «compartido-…» y por dónde salió. */
+  const VIAS = ['whatsapp', 'correo', 'enlace', 'otro'];
+  function viaCompartida() { const v = new URLSearchParams(location.search).get('via'); return VIAS.includes(v) ? v : null; }
   function origenVisita(canal) {
     if (canal === 'app') return 'app';
+    const via = viaCompartida();
+    if (via) return 'compartido-' + via;
     let r = null; try { r = document.referrer ? new URL(document.referrer) : null; } catch (_) { r = null; }
     if (!r) return 'directo';
     if (r.origin === location.origin) return 'catalogo';
@@ -263,18 +270,21 @@
     tarjeta_vista: 'Tarjeta vista', tarjeta_abierta: 'Tarjeta abierta', ficha_vista: 'Ficha abierta',
     lectura: 'Lectura', tiempo: 'Tiempo en la ficha', simulador: 'Simulador usado', planta: 'Planta consultada',
     foto: 'Foto ampliada', documento: 'Documento oficial abierto', clic_hausera: 'Clic a Hausera', guardar: 'Guardada',
+    compartir: 'Compartida',
   };
   function resumen(eventos) {
     const grupos = {};
     for (const e of eventos) {
       const v = `${e.canal || '?'}-${e.piloto || '?'}`;
-      grupos[v] = grupos[v] || { vistas: 0, aperturas: 0, fichas: 0, docs: 0, clics: 0, lect75: 0, seg60: 0, interacciones: 0 };
+      grupos[v] = grupos[v] || { vistas: 0, aperturas: 0, fichas: 0, docs: 0, clics: 0, lect75: 0, seg60: 0, interacciones: 0, compartidas: 0, llegadasCompartidas: 0 };
       const g = grupos[v];
       if (e.evento === 'tarjeta_vista') g.vistas++;
       if (e.evento === 'tarjeta_abierta') g.aperturas++;
       if (e.evento === 'ficha_vista') g.fichas++;
       if (e.evento === 'documento') g.docs++;
       if (e.evento === 'clic_hausera') g.clics++;
+      if (e.evento === 'compartir') g.compartidas++;
+      if (e.evento === 'ficha_vista' && /^compartido-/.test(e.origen || '')) g.llegadasCompartidas++;
       if (e.evento === 'lectura' && e.hasta === '75 %') g.lect75++;
       if (e.evento === 'tiempo' && e.seg === 60) g.seg60++;
       if (['simulador', 'planta', 'foto'].includes(e.evento)) g.interacciones++;
@@ -340,7 +350,7 @@
     ['Indicaciones de Hausera: preventa del 16/12, obra a precio cerrado y supervisión', '29/11/2026', 'Correo de Hausera, 29/11/2026'],
   ];
 
-  window.C16 = { etapa, origenVisita, CALC, reparto, CIEN, TRES, JUSTOS, COMPROBADO, FUENTES, MODO, CAMPANA, aServidor, estilos, DOCS, P, PLANTAS, CALENDARIO, RIESGOS, QUIEN, IMG, ENLACE_BASE, enlaceHausera, eur, num, pct, fecha, diasHasta, pilotoAsignado, medir, alMedir, leer, borrar, medirLectura, medirVista, NOMBRES, resumen, privado };
+  window.C16 = { etapa, origenVisita, VIAS, CALC, reparto, CIEN, TRES, JUSTOS, COMPROBADO, FUENTES, MODO, CAMPANA, aServidor, estilos, DOCS, P, PLANTAS, CALENDARIO, RIESGOS, QUIEN, IMG, ENLACE_BASE, enlaceHausera, eur, num, pct, fecha, diasHasta, pilotoAsignado, medir, alMedir, leer, borrar, medirLectura, medirVista, NOMBRES, resumen, privado };
 })();
 
 /* RWAdar · Piloto «Cartagena 16» · piezas de interfaz compartidas:
@@ -948,6 +958,17 @@
     window.C16Ficha.montar(host, { canal, piloto, volver });
     window.C16.medir('ficha_vista', { canal, piloto, origen: window.C16.origenVisita(canal) });
     window.C16.medirLectura(null, { canal, piloto });
+    // La marca ?via= ya se contó: se quita de la barra de direcciones para que recargar o copiar la dirección no
+    // vuelva a contar la visita como llegada por enlace compartido.
+    if (new URLSearchParams(location.search).has('via')) {
+      try { const u = new URL(location.href); u.searchParams.delete('via'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (_) { /* sin history */ }
+    }
+    // Migración 42: el botón Compartir (assets/compartir-20261201.js en la web; la cabecera de la app en su visor)
+    // avisa con «rwadar:compartir» de por dónde se compartió. Solo esa suma.
+    window.addEventListener('rwadar:compartir', (ev) => {
+      const via = ev && ev.detail && ev.detail.via;
+      if (window.C16.VIAS.includes(via)) window.C16.medir('compartir', { canal, piloto, via });
+    });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', arrancar); else arrancar();
 })();

@@ -1,10 +1,10 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { ActivityIndicator, Modal, StyleSheet } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { WebView } from 'react-native-webview';
 import { Pressable, Text, View } from './Idioma';
 import { esOrigenRWAdar } from './Explicador';
-import Compartir from './Compartir';
+import Compartir, { VIAS } from './Compartir';
 import { C, F, T } from '../lib/tema';
 
 /* ---------------------------------------------------------------------
@@ -21,6 +21,13 @@ export default function FichaPropia({ url, titulo, onCerrar, onAbrirEnlace }) {
   const [cargando, setCargando] = useState(true);
   const [fallo, setFallo] = useState(false);
   const visible = Boolean(url);
+  const web = useRef(null);
+  /* Migración 42: compartir desde esta cabecera se cuenta en la propia Ficha clara, que es la que mide (suma por día
+     de «por dónde»). La vía es una de cuatro palabras fijas: nada más entra en la página. */
+  const alCompartir = (via) => {
+    if (!VIAS.includes(via)) return;
+    web.current?.injectJavaScript(`try{window.dispatchEvent(new CustomEvent('rwadar:compartir',{detail:{via:'${via}'}}))}catch(e){};true;`);
+  };
   return (
     <Modal visible={visible} animationType="slide" onRequestClose={onCerrar}>
       <SafeAreaProvider>
@@ -33,10 +40,11 @@ export default function FichaPropia({ url, titulo, onCerrar, onAbrirEnlace }) {
             <Text noTraducir idiomaOriginal="es-ES" style={e.titulo} numberOfLines={1}>{titulo || ''}</Text>
           </View>
           {/* Compartir la Ficha clara (01/12/2026, petición de Víctor: «en Cartagena… que yo pueda compartirlo»). */}
-          {visible ? <Compartir url={String(url).split(/[?#]/)[0]} titulo={titulo} estilo={e.compartir} /> : null}
+          {visible ? <Compartir url={String(url).split(/[?#]/)[0]} titulo={titulo} estilo={e.compartir} alCompartir={alCompartir} /> : null}
           {visible && !fallo ? (
             <View style={{ flex: 1 }}>
               <WebView
+                ref={web}
                 source={{ uri: url }}
                 style={e.web}
                 originWhitelist={['https://*']}

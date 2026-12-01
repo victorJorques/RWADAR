@@ -8,7 +8,12 @@
      plataforma), las fichas fijas (lo genera rwadar-fichas.js con este mismo archivo) y la Ficha clara.
    - En la Ficha clara (main[data-campana]) se pone solo, arriba, sin tocar su contenido. Dentro de la app no: allí lo
      pone la propia app.
-   Sin datos de nadie: el enlace es la dirección pública de la ficha y nada más. */
+   Sin datos de nadie: el enlace es la dirección pública de la ficha y nada más.
+
+   Medición (migración 42, 01/12/2026, petición de Víctor: «que cuantifique también las entradas… las del link… y las
+   compartidas»): el enlace que sale lleva por dónde salió (?via=whatsapp, correo, enlace u otro) y cada vez que alguien
+   elige una opción la página recibe el evento «rwadar:compartir» ({via}). Las páginas que miden (la Ficha clara) lo
+   cuentan como suma por día; las demás lo ignoran. Ni quién comparte ni con quién. */
 (function (global) {
   'use strict';
   var ORIGEN = 'https://rwadar.pages.dev';
@@ -18,12 +23,20 @@
   function valida(url) {
     return typeof url === 'string' && url.indexOf(ORIGEN + '/') === 0 && !/[\s"'<>]/.test(url) && url.length < 400;
   }
+  var VIAS = ['whatsapp', 'correo', 'enlace', 'otro'];
+  function sinVia(url) { return String(url).replace(/([?&])via=[^&#]*&?/, '$1').replace(/[?&](#|$)/, '$1'); }
+  function conVia(url, via) {
+    var u = sinVia(url), i = u.indexOf('#'), h = i < 0 ? '' : u.slice(i); u = i < 0 ? u : u.slice(0, i);
+    return u + (u.indexOf('?') < 0 ? '?' : '&') + 'via=' + via + h;
+  }
   function textoDe(titulo) { return String(titulo || 'RWAdar').replace(/\s+/g, ' ').trim().slice(0, 160) + ' · en RWAdar'; }
   function enlaces(url, titulo) {
     var t = textoDe(titulo);
     return {
-      whatsapp: 'https://wa.me/?text=' + encodeURIComponent(t + '\n' + url),
-      correo: 'mailto:?subject=' + encodeURIComponent(t) + '&body=' + encodeURIComponent(t + '\n\n' + url)
+      whatsapp: 'https://wa.me/?text=' + encodeURIComponent(t + '\n' + conVia(url, 'whatsapp')),
+      correo: 'mailto:?subject=' + encodeURIComponent(t) + '&body=' + encodeURIComponent(t + '\n\n' + conVia(url, 'correo')),
+      enlace: conVia(url, 'enlace'),
+      otro: conVia(url, 'otro')
     };
   }
   /* Iconos en SVG, sin pedir nada fuera: los logos reales de WhatsApp (trazado oficial de Simple Icons 16.39.0, CC0) y de
@@ -43,13 +56,13 @@
     return '<details class="compartir' + (o.clase ? ' ' + esc(o.clase) : '') + '">' +
       '<summary class="compartir-boton" aria-label="Compartir esta ficha">' + ICONOS.compartir + '<span>Compartir</span></summary>' +
       '<div class="compartir-menu">' +
-      '<a class="compartir-op" href="' + esc(e.whatsapp) + '" target="_blank" rel="noopener" aria-label="Compartir por WhatsApp: ' + esc(titulo) + '">' + ICONOS.whatsapp + '<span>WhatsApp</span></a>' +
-      '<a class="compartir-op" href="' + esc(e.correo) + '" aria-label="Compartir por correo: ' + esc(titulo) + '">' + ICONOS.correo + '<span>Correo</span></a>' +
-      '<button class="compartir-op" type="button" data-compartir-copiar="' + esc(url) + '">' + ICONOS.enlace + '<span>Copiar enlace</span></button>' +
-      (nativo ? '<button class="compartir-op" type="button" data-compartir-nativo="' + esc(url) + '" data-compartir-titulo="' + esc(titulo) + '">' + ICONOS.mas + '<span>Más opciones</span></button>' : '') +
+      '<a class="compartir-op" href="' + esc(e.whatsapp) + '" target="_blank" rel="noopener" data-compartir-via="whatsapp" aria-label="Compartir por WhatsApp: ' + esc(titulo) + '">' + ICONOS.whatsapp + '<span>WhatsApp</span></a>' +
+      '<a class="compartir-op" href="' + esc(e.correo) + '" data-compartir-via="correo" aria-label="Compartir por correo: ' + esc(titulo) + '">' + ICONOS.correo + '<span>Correo</span></a>' +
+      '<button class="compartir-op" type="button" data-compartir-via="enlace" data-compartir-copiar="' + esc(e.enlace) + '">' + ICONOS.enlace + '<span>Copiar enlace</span></button>' +
+      (nativo ? '<button class="compartir-op" type="button" data-compartir-via="otro" data-compartir-nativo="' + esc(e.otro) + '" data-compartir-titulo="' + esc(titulo) + '">' + ICONOS.mas + '<span>Más opciones</span></button>' : '') +
       '<p class="compartir-estado" role="status" aria-live="polite"></p></div></details>';
   }
-  var api = { html: html, enlaces: enlaces, ICONOS: ICONOS, ORIGEN: ORIGEN };
+  var api = { html: html, enlaces: enlaces, conVia: conVia, sinVia: sinVia, VIAS: VIAS, ICONOS: ICONOS, ORIGEN: ORIGEN };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
   if (typeof document === 'undefined') return;
 
@@ -69,6 +82,12 @@
     var t = ev.target;
     // Pulsar fuera cierra el desplegable.
     document.querySelectorAll('details.compartir[open]').forEach(function (d) { if (!d.contains(t)) d.removeAttribute('open'); });
+    // Se eligió una opción: la página que mide lo cuenta (solo «por dónde»).
+    var op = t && t.closest && t.closest('[data-compartir-via]');
+    var via = op && op.getAttribute('data-compartir-via');
+    if (via && VIAS.indexOf(via) >= 0) {
+      try { global.dispatchEvent(new CustomEvent('rwadar:compartir', { detail: { via: via } })); } catch (err) { /* navegador antiguo */ }
+    }
     var b = t && t.closest && t.closest('[data-compartir-copiar],[data-compartir-nativo]');
     if (!b) return;
     var url = b.getAttribute('data-compartir-copiar') || b.getAttribute('data-compartir-nativo');
@@ -93,7 +112,7 @@
       if (m.querySelector('[data-compartir-nativo]')) return;
       var c = m.querySelector('[data-compartir-copiar]'); if (!c) return;
       var titulo = (document.querySelector('meta[property="og:title"]') || {}).content || document.title;
-      c.insertAdjacentHTML('afterend', '<button class="compartir-op" type="button" data-compartir-nativo="' + esc(c.getAttribute('data-compartir-copiar')) +
+      c.insertAdjacentHTML('afterend', '<button class="compartir-op" type="button" data-compartir-via="otro" data-compartir-nativo="' + esc(conVia(c.getAttribute('data-compartir-copiar'), 'otro')) +
         '" data-compartir-titulo="' + esc(titulo) + '">' + ICONOS.mas + '<span>Más opciones</span></button>');
     });
   }
@@ -109,5 +128,5 @@
   }
   function iniciar() { completarFijas(); enCampana(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
-  global.RWAdarCompartir = Object.freeze({ html: htmlNavegador, enlaces: enlaces, ORIGEN: ORIGEN });
+  global.RWAdarCompartir = Object.freeze({ html: htmlNavegador, enlaces: enlaces, conVia: conVia, sinVia: sinVia, ORIGEN: ORIGEN });
 })(typeof window !== 'undefined' ? window : this);

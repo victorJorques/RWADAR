@@ -24,6 +24,24 @@ El piloto (A o B) se sortea en cada visita y **no se guarda nada en el
 dispositivo**, así que no hace falta pedir consentimiento (LSSI art. 22.2). Se
 cuenta por visita, no por persona.
 
+## Lo compartido (migración 42, 01/12/2026)
+
+Petición de Víctor: «que cuantifique también las entradas… las del link… y las compartidas»; permiso: «Tienes mi
+permiso para tocar lo que necesites».
+
+- **Compartir**: cada vez que alguien elige WhatsApp, Correo, Copiar enlace o «Más opciones» en el botón Compartir de
+  la Ficha clara (web, o la cabecera de la app), suma 1 en `compartir` con el detalle `whatsapp`, `correo`, `enlace` u
+  `otro`. Cuenta la elección, no si de verdad se envió.
+- **Llegadas por enlace compartido**: el enlace que sale lleva `?via=whatsapp|correo|enlace|otro`
+  (`assets/compartir-20261201.js` y `rwadar-movil/componentes/Compartir.js`, en todas las fichas). En la Ficha clara,
+  esa visita cuenta en `ficha_vista` como `compartido-whatsapp`, `compartido-correo`, `compartido-enlace` o
+  `compartido-otro` (antes caía en `directo`), y la marca se quita de la dirección para no contarla dos veces.
+- El botón avisa a la página con el evento `rwadar:compartir` ({via}); en la app, `FichaPropia.js` lo lanza dentro de la
+  vista web. Lista cerrada en la base (`db/42_medicion_compartir.sql`), en el servidor (`ACCIONES_M`) y en la página.
+- Informe: `informe-medicion.mjs` añade «Veces compartida», «visitas que llegaron por un enlace compartido» y la tabla
+  por vía. Flujo «Medición de campañas (base)»: `ensayo-42`, `aplicar-42` (copia antes, confirmar `MEDICION`),
+  `verificar-42`.
+
 ## Pruebas
 
 - `node rwadar-app/probar-medicion-campanas.mjs`: la 40 en PGlite (51 pruebas:

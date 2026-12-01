@@ -16,11 +16,21 @@ const { Linking, Share, StyleSheet } = RN;
    Logos: WhatsApp, trazado oficial de Simple Icons 16.39.0 (CC0); Gmail,
    icono de 2020 de Wikimedia Commons (rwadar-editorial-source/compartir).
    El enlace es la ficha pública de la web; sin datos de nadie.
+   Medición (migración 42): el enlace lleva por dónde salió (?via=whatsapp,
+   correo, enlace u otro) y alCompartir(via) avisa a quien lo use (la Ficha
+   clara lo cuenta como suma por día). Ni quién comparte ni con quién.
    --------------------------------------------------------------------- */
 export const ORIGEN_WEB = 'https://rwadar.pages.dev';
 
 export function urlCompartible(url) {
   return typeof url === 'string' && url.startsWith(`${ORIGEN_WEB}/`) && !/[\s"'<>]/.test(url) && url.length < 400;
+}
+
+export const VIAS = ['whatsapp', 'correo', 'enlace', 'otro'];
+export function sinVia(url) { return String(url).replace(/([?&])via=[^&#]*&?/, '$1').replace(/[?&](#|$)/, '$1'); }
+export function conVia(url, via) {
+  let u = sinVia(url); const i = u.indexOf('#'); const h = i < 0 ? '' : u.slice(i); u = i < 0 ? u : u.slice(0, i);
+  return `${u}${u.includes('?') ? '&' : '?'}via=${via}${h}`;
 }
 
 export function textoCompartir(titulo) {
@@ -30,8 +40,10 @@ export function textoCompartir(titulo) {
 export function enlacesCompartir(url, titulo) {
   const t = textoCompartir(titulo);
   return {
-    whatsapp: `https://wa.me/?text=${encodeURIComponent(`${t}\n${url}`)}`,
-    correo: `mailto:?subject=${encodeURIComponent(t)}&body=${encodeURIComponent(`${t}\n\n${url}`)}`,
+    whatsapp: `https://wa.me/?text=${encodeURIComponent(`${t}\n${conVia(url, 'whatsapp')}`)}`,
+    correo: `mailto:?subject=${encodeURIComponent(t)}&body=${encodeURIComponent(`${t}\n\n${conVia(url, 'correo')}`)}`,
+    enlace: conVia(url, 'enlace'),
+    otro: conVia(url, 'otro'),
   };
 }
 
@@ -40,6 +52,7 @@ async function abrir(url) {
 }
 
 export async function compartirSistema(url, titulo) {
+  url = conVia(url, 'otro');
   try {
     await Share.share({ title: textoCompartir(titulo), message: `${textoCompartir(titulo)}\n${url}`, url });
   } catch { /* cerrar el menú no es un error */ }
@@ -49,7 +62,7 @@ export async function compartirSistema(url, titulo) {
 export function copiarEnlace(url, titulo, portapapeles) {
   try {
     const p = portapapeles === undefined ? RN.Clipboard : portapapeles;
-    if (p && typeof p.setString === 'function') { p.setString(url); return true; }
+    if (p && typeof p.setString === 'function') { p.setString(conVia(url, 'enlace')); return true; }
   } catch { /* sin portapapeles: menú del sistema */ }
   compartirSistema(url, titulo);
   return false;
@@ -95,11 +108,12 @@ function IconoCompartir({ tamano = 18, color = C.senal }) {
   );
 }
 
-export default function Compartir({ url, titulo, estilo }) {
+export default function Compartir({ url, titulo, estilo, alCompartir }) {
   const [abierto, setAbierto] = useState(false);
   const [estado, setEstado] = useState('');
   if (!urlCompartible(url)) return null;
   const e = enlacesCompartir(url, titulo);
+  const avisar = (via) => { try { alCompartir?.(via); } catch { /* medir nunca estorba */ } };
   const opcion = (clave, icono, texto, onPress, etiqueta) => (
     <Pressable key={clave} onPress={onPress} accessibilityRole="button" accessibilityLabel={etiqueta}
       style={({ pressed }) => [s.opcion, pressed && s.pulsado]}>
@@ -117,9 +131,9 @@ export default function Compartir({ url, titulo, estilo }) {
       </Pressable>
       {abierto ? (
         <View style={s.menu}>
-          {opcion('whatsapp', <IconoWhatsApp />, 'WhatsApp', () => abrir(e.whatsapp), `Compartir por WhatsApp: ${titulo || ''}`)}
-          {opcion('correo', <IconoGmail />, 'Correo', () => abrir(e.correo), `Compartir por correo: ${titulo || ''}`)}
-          {opcion('copiar', <IconoEnlace />, 'Copiar enlace', () => { if (copiarEnlace(url, titulo)) setEstado('Enlace copiado'); }, 'Copiar el enlace de esta ficha')}
+          {opcion('whatsapp', <IconoWhatsApp />, 'WhatsApp', () => { avisar('whatsapp'); abrir(e.whatsapp); }, `Compartir por WhatsApp: ${titulo || ''}`)}
+          {opcion('correo', <IconoGmail />, 'Correo', () => { avisar('correo'); abrir(e.correo); }, `Compartir por correo: ${titulo || ''}`)}
+          {opcion('copiar', <IconoEnlace />, 'Copiar enlace', () => { const copiado = copiarEnlace(url, titulo); avisar(copiado ? 'enlace' : 'otro'); if (copiado) setEstado('Enlace copiado'); }, 'Copiar el enlace de esta ficha')}
           {estado ? <Text style={s.estado} accessibilityLiveRegion="polite">{estado}</Text> : null}
         </View>
       ) : null}
