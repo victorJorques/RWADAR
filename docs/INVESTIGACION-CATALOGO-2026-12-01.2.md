@@ -71,6 +71,8 @@ España: Spiko solo distribuye este fondo en Francia».
   la primera en Inicio y Ofertas; Hausera la primera en Plataformas; ficha de UKTBL «No disponible desde España»; fichas
   nuevas con HTTP 200; noticias del 01/12; Ficha clara de Cartagena 16, 200.
 - OTA Android: grupo `fd7a4a6e` (runtime 1.4.2), con el mismo paso temporal del lockfile que la de esta mañana.
+- «Avisar novedad»: anuncio 36, «De Madrid a Dubái: 8 plataformas que no estaban en tu radar» («Y más: siete plantas de
+  oficinas de Tokio, troceadas en tokens, y DTCC, que ya mira a Solana. Te lo contamos en RWAdar.»).
 - PGlite: .2 con 18 pruebas y 8 casos de fallo; .3 con 16 y 6. `npm test` en verde. gitleaks sin hallazgos.
 
 ## Cómo

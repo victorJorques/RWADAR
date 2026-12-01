@@ -22,7 +22,8 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Noticias del 01/12:** 8 (3 en «Hoy»: Daiwa Kioicho, Progmat, Securitize en MSCI).
 - **Publicado:** PR #261–#264 y el de cierre; «Aplicar catálogo» .2 y .3; «Publicar web» revisión y producción
   (comprobadas con Playwright a 390 y 1366 px); OTA grupo `fd7a4a6e` con el mismo paso temporal del lockfile que la
-  de esta mañana (#264) y `cross-spawn` 7.1.2 de vuelta en el PR de cierre.
+  de esta mañana (#264) y `cross-spawn` 7.1.2 de vuelta en el PR de cierre. «Avisar novedad»: anuncio 36, «De Madrid a
+  Dubái: 8 plataformas que no estaban en tu radar» (enlace a /plataformas/); ninguno nuevo de Cartagena 16.
 - **Pendiente:** el catálogo vence el 03/12 (la tarea de la mañana); el vigía ve cifras movidas en Spiko EUR/USD, mTBILL y
   tres de Brickwise. Quitar las destacadas tras el 23/12. Cerrojo `claude/cerrojo-ciclo-2026-12-01`: ver el resumen final.
 - Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-01.2.md`.
