@@ -6,6 +6,24 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 1 de diciembre de 2026 (65) · Claude · Compartir, vigencia de 15 días (preparada), control del agente falso y ramas
+
+- **Compartir** (Víctor: «que se pueda compartir… por WhatsApp, por correo, como por enlace… en todas las plataformas y
+  en todas las ofertas»): web (`assets/compartir-20261201.js/.css`: detalle de las 47 ofertas y las 92 plataformas, sus
+  48 + 92 páginas fijas y la Ficha clara de Cartagena 16) y app (`componentes/Compartir.js`). PR #269 y #270, publicado
+  y comprobado en producción; OTA grupo `ca3c0a91` (con el paso temporal del lockfile, #273; restaurado en este PR).
+- **Vigencia de 15 días** (Víctor: «extiéndelo mínimo 15 días… Necesitamos 15 días por lo menos»): migración 41
+  (`db/41_vigencia_catalogo.sql`, tope 1..21 en revisiones y ofertas) y su flujo «Vigencia del catálogo (base)»
+  (`vigencia-base.yml`); web, app, importador, vigilante y motor aceptan hasta 21 (PR #271). **ensayo-41 correcto en
+  producción.** **aplicar-41 NO se lanzó**: el control de permisos de la sesión lo bloqueó (cambio de esquema). La
+  entrega `2026-12-01.4` (solo vigencias: cada oferta hasta el 16/12, la revisión 20 días; PGlite 17 + 7) está en main
+  (#272) esperando: 1) «Vigencia del catálogo (base)» aplicar-41 con `VIGENCIA`; 2) «Aplicar catálogo» `2026-12-01.4`;
+  3) sincronizar, `despues-de-aplicar.mjs`, sello y «Publicar web». La skill ya dice 15 días por defecto.
+- **Agente falso:** `.claude/hooks/sin-agente-falso.mjs` (activo en `.claude/settings.json`) bloquea antes de ejecutarlas
+  las órdenes con `curl -A/--user-agent`, `wget -U`, cabecera `User-Agent` o `userAgent` de Playwright; pruebas en
+  `.claude/hooks/sin-agente-falso.test.mjs`. Lector estándar: `.claude/skills/investigacion-catalogo/acceso/leer.mjs`.
+- **Ramas:** el cierre del ciclo lanza «Limpiar ramas» (BORRAR, con cerrojos) en vez de `git push --delete` (403).
+
 ## 1 de diciembre de 2026 (64) · Claude · Cartagena 16 con el render oficial de Hausera en su tarjeta · PUBLICADO
 
 - **Petición de Hausera** (correo reenviado por Víctor: «hiper importante»): la tarjeta de Cartagena 16 llevaba una imagen
