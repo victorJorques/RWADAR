@@ -19,6 +19,11 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   `2026-12-01.4` aplicada (revisión `8d237e98`: solo vigencias, las 48 ofertas valen hasta el 16/12 y el lote 20 días),
   sincronizada, sellada y publicada (PR #272 y #275); comprobado en producción. La skill ya dice 15 días por defecto.
 - **Avisos:** anuncio 37, «¿Una ficha que le gustaría a un amigo? Mándasela por WhatsApp» (botón de compartir).
+- **Compartir, versión desplegable** (Víctor: «un botón compartir… se pulse y salga WhatsApp… correo con el icono de
+  gmail y copiar enlace… al principio, cuando abres la ficha» y «los iconos reales»): botón «Compartir» al principio de
+  cada ficha (web y app) que despliega WhatsApp, Correo y Copiar enlace con los logos reales (WhatsApp de Simple Icons,
+  CC0; Gmail 2020 de Wikimedia Commons; originales en `rwadar-editorial-source/compartir/`). PR #277, web publicada y
+  comprobada; OTA grupo `529a29e6` (lockfile temporal #278, restaurado en este PR).
 - **Agente falso:** `.claude/hooks/sin-agente-falso.mjs` (activo en `.claude/settings.json`) bloquea antes de ejecutarlas
   las órdenes con `curl -A/--user-agent`, `wget -U`, cabecera `User-Agent` o `userAgent` de Playwright; pruebas en
   `.claude/hooks/sin-agente-falso.test.mjs`. Lector estándar: `.claude/skills/investigacion-catalogo/acceso/leer.mjs`.
