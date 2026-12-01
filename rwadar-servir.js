@@ -98,7 +98,7 @@ const TIPO = {
 };
 const CSP = "default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; " +
   "frame-ancestors 'none'; worker-src 'self'; manifest-src 'self'; script-src 'self'; style-src 'self'; " +
-  "font-src 'self' data:; img-src 'self' data:; media-src 'none'; " +
+  "font-src 'self' data:; img-src 'self' data:; media-src 'self'; " +
   "connect-src 'self'; form-action 'none'";
 
 const cabecerasSeguras = tipo => ({

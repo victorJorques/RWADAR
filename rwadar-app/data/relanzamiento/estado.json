@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Medición de campañas para el lanzamiento de Cartagena 16 (01/12/2026): migración 40 y /api/medir (sumas por día, sin datos personales), flujo «Medición de campañas (base)» y el apartado «Páginas de campaña» de Privacidad, por orden expresa de Víctor.",
+  "nota": "Vídeo del proyecto Cartagena 16 (1080p, 60 fps, 30 s) en la Ficha clara, en el sitio del render principal, con botón de reproducir y su medición; CSP media-src 'self' para servir solo vídeos propios. Orden de Víctor del 01/12/2026.",
   "revisionAprobada": {
-    "commit": "27ce44e33d61dd0ecf5ec215da8df4db141be140",
-    "contenidoSha256": "sha256:9f168688e3836dd9e5ea6d68f2608170d7efee84826c74ba4a1dba00eb8a0be5",
+    "commit": "5624d7ce1bb71810253d371e00a97f13ddc0142e",
+    "contenidoSha256": "sha256:2e1a79fdc75458ab762be5628aeee619d05889e8c5f34f759c5ee546691c95c2",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

@@ -199,6 +199,8 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'campanas/cartagena-16/img/terraza-5.webp',
   'campanas/cartagena-16/img/terraza-6-mini.webp',
   'campanas/cartagena-16/img/terraza-6.webp',
+  // El vídeo del proyecto (1080p, 60 fps, 30 s; 21 MB, por debajo del límite de 25 MB de Cloudflare Pages).
+  'campanas/cartagena-16/video/cartagena-16.mp4',
   'assets/baja-20261105.js',
   'assets/error-20260820.css',
   'assets/ficha-editorial-20261022.js',
