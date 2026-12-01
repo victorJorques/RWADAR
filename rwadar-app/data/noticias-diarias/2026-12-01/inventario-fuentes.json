@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "fecha": "2026-12-01",
+  "generado": "2026-12-01T12:38:29.102Z",
+  "fuentes": [
+    {
+      "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+      "http": 200,
+      "tipo": "text/html;charset=utf-8",
+      "bytes": 59215,
+      "sha256": "a9b306b6f1d9602f2e36cbe0dbea082649277470ba2a01b6dd67165b4e87eb4f",
+      "horaUtc": "2026-12-01T12:38:26.917Z",
+      "error": null
+    },
+    {
+      "url": "https://speakerdeck.com/progmat/progmat-monthly-st-market-report-2026-nov",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 322690,
+      "sha256": "2d99e1ce8aa244307d827af41b92d5a5707c44e70f2220acd34ac492be038aad",
+      "horaUtc": "2026-12-01T12:38:26.963Z",
+      "error": null
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/securitize-joins-msci-usa-small-cap-index-302952165.html",
+      "http": 200,
+      "tipo": "text/html",
+      "bytes": 180732,
+      "sha256": "d625d486728320cf247a3c40b38b4f268241d3eb105124ea127846e94ac8e744",
+      "horaUtc": "2026-12-01T12:38:26.964Z",
+      "error": null
+    },
+    {
+      "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 282347,
+      "sha256": "1abe4f5fa895afec5717a2136ab43f9584d63590816abfb38092a132da881b85",
+      "horaUtc": "2026-12-01T12:38:26.965Z",
+      "error": null
+    },
+    {
+      "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 66935,
+      "sha256": "9666aaf221f4ef24b5295a52fe29c43cb6d8277d86d3de8025235a097980fc9e",
+      "horaUtc": "2026-12-01T12:38:26.966Z",
+      "error": null
+    },
+    {
+      "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 182283,
+      "sha256": "17dc102267a17e4b13c7f41e46ec44e7250c820892c21b57fbebedd4946cb99c",
+      "horaUtc": "2026-12-01T12:38:26.968Z",
+      "error": null
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 105658,
+      "sha256": "75575a4ce983b31a0ef4976f1355d8440e52bd627955e2ab4b930f1aaf9a0262",
+      "horaUtc": "2026-12-01T12:38:26.969Z",
+      "error": null
+    },
+    {
+      "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 303386,
+      "sha256": "ca67df3339eacf8fab0ce6937a9a3e0c609bbf7182320c7450b56a0dee6c2875",
+      "horaUtc": "2026-12-01T12:38:26.970Z",
+      "error": null
+    }
+  ]
+}

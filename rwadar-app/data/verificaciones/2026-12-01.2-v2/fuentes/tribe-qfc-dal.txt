@@ -1,0 +1,292 @@
+Skip to main content
+Client Portal
+Vendor Portal
+Public Register
+Resource Centre
+عربي
+About Us
+Doing Business
+Media Centre
+Register Your Interest
+
+DIGITAL ASSETS LAB
+
+Participants
+Home
+Digital Assets Lab
+DAL Participants
+Share
+32 participants
+Explorins
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+pers.ninja
+Company overview
+
+eXplorins is a technology company developing phygital solutions for the experience economy, spanning tourism, hospitality, culture, retail, and events. Through PERS, its SaaS tokenization infrastructure, eXplorins enables brands, companies, and destinations to measure, secure, and tokenize user interactions across both physical and digital touchpoints.
+
+Lab use case
+Blockchain Based Tourism Experience
+Physical and Digital Experiences
+Tokenised Rewards and Loyalty System
+Visit website
+Alt Realtech Private Limited
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+www.AltDRX.com
+Company overview
+
+Alt DRX is the world's first Digital Real Estate Exchange, offering a blockchain-powered digital marketplace for buying and selling tokenized properties by the square foot. The platform provides real-time pricing, instantaneous settlements, and solves both entry and exit challenges in real estate trading.
+
+Lab use case
+Institutional Tokenization as a Service
+Retail Tokenized Investment Products
+Government Policy Enablement for Tourism and Commerce
+Visit website
+DMZ Fintech Pte. Ltd.
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+dmz.finance
+Company overview
+
+DMZ Fintech Pte. Ltd., headquartered in Singapore, bridges traditional finance and the crypto world by integrating Real World Assets (RWA) onto blockchain platforms. The company focuses on providing secure and efficient solutions that offer deep liquidity while isolating counterparty risks, empowering clients to leverage blockchain technology securely.
+
+Lab use case
+Fund Tokenization and Collateral Management
+User and Fund Administrator Digital Asset Operations
+Blockchain-Based Transaction Recording and Approval
+Visit website
+Tribe
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+tribeinvest.co/tribe-qatar
+Company overview
+
+Tribe RWA Technologies LLC is a Qatar Financial Centre-incorporated technology company specialising in the tokenisation of real estate assets. Tribe's mission is to democratise access to institutional-grade real estate investment by leveraging blockchain technology to enable fractional ownership, enhance liquidity, and reduce the capital barriers that have historically limited participation in property markets.
+
+Lab use case
+Real Estate Tokenisation
+Institutional Tokenization as a Service
+Visit website
+Barzah Capital LLC
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+www.barzah.co
+Company overview
+
+Barzah Capital LLC is a Qatar-based FinTech company registered with the Qatar Financial Centre and developing infrastructure for the tokenization of Real-World Assets (RWAs). Barzah is developing a business-to-business, multi-asset model focused on RWA and Real Estate tokenization, designed to enable asset owners, issuers, fund managers and financial institutions to structure, issue and manage tokenized real-world assets within a regulated digital-asset framework. Real estate will serve as Barzah's initial and core use case, building on the company's experience and market access in Qatar, while the infrastructure is being designed to support additional eligible RWA asset classes as the regulatory framework and business model develop. Barzah's objective is to establish Qatar-based regulated tokenization infrastructure that connects real-world assets with blockchain-based issuance and lifecycle management while maintaining appropriate governance, KYC/AML controls and regulatory compliance.
+
+Lab use case
+Real Estate Tokenization
+RWA Tokenization
+Visit website
+Blockstead (QCRI, HBKU)
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+app.blockstead.io
+Company overview
+
+Blockstead provides automated security audits for EVM-compatible smart contracts, ensuring compliance and security for blockchain-based applications.
+
+Lab use case
+Startup Security Audits
+Regulatory Compliance Integration
+Visit website
+Audteye
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+audteye.com
+Company overview
+
+Audteye is a deep technology and digital transformation company focusing on converting event tickets and sports collectibles into blockchain assets and NFTs.
+
+Lab use case
+Event Ticket Tokenization
+Sports Collectibles NFTs
+Visit website
+Blade Labs
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+bladelabs.io
+Company overview
+
+Blade Labs is an established embedded FinTech solutions provider, architecting and executing advanced solutions from SDKs and APIs to full white-label wallets for enterprises seeking to interact with tokenized digital assets.
+
+Lab use case
+Real-World Asset Tokenization
+Commercial Lending Platform Integration
+White-Label Wallet Infrastructure
+Visit website
+iTOO Technologies WLL (Asset Tokenazation)
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+www.itooTechnologies.com
+Company overview
+
+iToo provides a comprehensive real estate fractionalization and tokenization platform, operational in the US and Europe. The platform supports the complete lifecycle of fractionalizing off-plan or ready properties for retail and commercial markets.
+
+Lab use case
+Assure - Banking Artefact Exchange Platform
+Fragments - Digital Asset Tokenization Platform
+Visit website
+Polygon Labs Services (Switzerland) AG
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+polygon.technology
+Company overview
+
+Polygon Labs, originally founded as Matic Network in 2017, addresses Ethereum's scalability constraints through its low-fee, high-throughput proof-of-stake network. The platform enables seamless interoperability and improved scalability for Ethereum-based applications, securing its position as a leading solution in the web3 ecosystem.
+
+Lab use case
+Financial Asset Tokenization
+Institutional Blockchain Adoption
+Visit website
+Verity Solutions LLC
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+www.veritydlt.com
+Company overview
+
+Verity is a QFC Licensed Fintech with proprietary blockchain-based distributed ledger technology platform. Verity has multiple industry use cases and global applications, including in the domain of Invoice Factoring, Multi-party contract and order management, Carbon emissions verification, and offset.
+
+Lab use case
+Tokenized Invoice Factoring
+Green Energy Carbon Offsets
+Distributed Ledger Contract Management
+Visit website
+Oori
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+www.oori.co
+Company overview
+
+Oori democratizes access to private markets through blockchain and security tokenization, enabling the digitization and fractionalization of assets for broader market participation.
+
+Lab use case
+Sustainable Asset Tokenization
+Private Company Shares Tokenization
+Bonds/Sukuks Tokenization
+Real Estate Tokenization
+Token Custody and Transfer Services
+Visit website
+Tokunten Pte Ltd
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+www.xalts.io
+Company overview
+
+Xalts is a platform enabling institutions to build and manage smart workflows, automating real-world business processes using smart contracts. By integrating off-chain data with blockchain technology, Xalts provides cost-effective, production-ready solutions for assets and liabilities. Founded by former HSBC and Meta executives, Xalts is supported by Accel and Citi.
+
+Lab use case
+Financial Services Blockchain Exploration
+CDBC & Digital Currency Adoption
+Digital Asset Platform Development
+Trade & Supply Chain Finance Integration
+Tokenization Ecosystem for Startups and Institutions
+Visit website
+ScieNFT
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+www.scienft.com
+Company overview
+
+ScieNFT is a blockchain-based platform enabling scientists to publish their research as NFTs, facilitating the tokenization of scientific and knowledge-based assets. The platform allows researchers to share and monetize their findings, promoting open access to a broad range of scientific content for educators and researchers alike.
+
+Lab use case
+Tokenization of Scientific and Knowledge-based assets
+Visit website
+Falcon Nest Labs LLC
+APPLICANT
+[nombre retirado]
+CONTACT
+[contacto retirado]
+WEBSITE
+www.fnl.qa
+Company overview
+
+Falcon Nest Labs is a pioneering technology company specializing in DLT solutions across diverse industries. The company focuses on driving innovation in digital asset management, tokenization, and distributed ledger technology, with a commitment to transforming traditional financial systems through secure, transparent, and efficient digital solutions.
+
+Lab use case
+Tokenization of Private Company Shares and Real Estate
+Carbon Markets Ecosystem for Sustainability
+Global Collaboration for Digital Asset Innovation
+Visit website
+Previous
+1
+2
+3
+Next
+Subscribe to our newsletter
+
+Stay informed with the latest QFC news, insights, events, and business opportunities.
+
+Enter e-mail address
+About Us
+Overview
+Leadership
+Ecosystem
+Doing Business
+Business Solutions
+Laws & Regulations
+Public Register 
+(opens in a new tab)
+Resource Centre
+Media Centre
+Latest News
+Latest Events
+Reports and Publications
+Contact Us
+Make an enquiry
+Whistleblowing
+Apply
+
+© 2026 Qatar Financial Centre. All rights reserved.
+
+Privacy Policy
+Terms of Use
+We use necessary cookies to make our website work, and we set optional cookies to improve our website and provide additional features. By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyse site usage, and assist in our marketing efforts. More information about your privacy
+Cookie Settings
+Reject All
+Accept All Cookies

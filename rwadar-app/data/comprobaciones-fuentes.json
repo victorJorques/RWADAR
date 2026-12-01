@@ -168,6 +168,26 @@
     "hausera-terms": ["HOLDTX SPAIN, S\\.L\\.", "no actúa como empresa de servicios de inversión"],
     "cnmv-ursus3": ["URSUS-3 CAPITAL, A\\.V\\., S\\.A\\.", "HAUSERA PROPERTY MANAGER SPV 8, S\\.A\\."],
     "hausera-c16-emision": ["no es considerado un folleto informativo", "Ursus-3 Capital AV, S\\.A \\(nº Registro 251\\)"],
-    "pruv-regulatorio": ["official participant in the Regulatory Sandbox administered by the Financial Services Authority \\(Otoritas Jasa Keuangan", "Sandbox participation is not equivalent to full licensing"]
+    "pruv-regulatorio": ["official participant in the Regulatory Sandbox administered by the Financial Services Authority \\(Otoritas Jasa Keuangan", "Sandbox participation is not equivalent to full licensing"],
+    "token-city-cnmv-esi": ["TOKEN CITY EUROPEAN EXCHANGE A\\.V\\., S\\.A\\.", "Sociedades y Agencias de Valores", "334 06/02/2026", "Fondo de Garantía de Inversiones \\(FOGAIN\\)"],
+    "token-city-cnmv-erir": ["Emisiones inscritas de TOKEN CITY EUROPEAN EXCHANGE A\\.V\\., S\\.A\\.", "SERIES A GRUPO UAE", "por importe de 60\\.000 euros", "06/11/2026", "no implica que la CNMV haya validado las condiciones de la emisión"],
+    "token-city-exchange": ["Agencia de Valores inscrita en el registro oficial de la CNMV \\(Nº 334\\)", "Institucionales y minoristas", "CANDO1", "En estudio", "Inversión mínima 1\\.000 €", "PRÓXIMAMENTE Mercado secundario", "conforme a normativa MiFID"],
+    "progmat-web": ["Progmat デジタルアセットプラットフォーム", "参加企業 368", "DCC入会申し込み"],
+    "progmat-concept": ["国内全体とProgmat上で発行したSTの件数 \\(全体\\) 106 件 \\(Progmat\\) 51 件", "\\(全体\\) 9,805 億円超 \\(Progmat\\) 6,038 億円超", "公開済/発行予定の公募案件も含む"],
+    "progmat-about": ["Company Name Progmat Inc\\.", "Date of Establishment 2023\\.10\\.2", "Chiyoda City, Tokyo, Japan"],
+    "tribe-vara": ["VL/26/06/002", "Broker-Dealer Services", "Licence Issued: 2026/06/22", "Permitted to serve Institutional Investors, Qualified Investors and Retail Investors", "Status: Active"],
+    "tribe-web": ["licensed by VARA, through which investors hold tokenised real estate in Dubai, the UAE and beyond", "List your tokens on our secondary marketplace", "A sale depends on there being a buyer", "Net rental income is paid to your wallet every month", "On the XRP Ledger", "Segregated with Zand Bank", "can be from as little as AED 2,000", "Get Verified"],
+    "tribe-qatar": ["Join the Waitlist", "actively working with relevant regulatory sandboxes to pilot tokenised fractional property ownership", "First Listings Go Live"],
+    "tribe-qfc-dal": ["Tribe RWA Technologies LLC is a Qatar Financial Centre-incorporated technology company"],
+    "synthesys-web": ["Financial Market Infrastructure For the Tokenized Economy", "80\\+ Tokenized Funds", "Synthesys is a technology provider"],
+    "synthesys-wisdomtree": ["Synthesys does not offer, sell or distribute securities", "available exclusively to regulated intermediaries", "Pinetree Securities, who will promote the WisdomTree tokenized funds to certain eligible institutional clients in Singapore", "Pinetree Securities Pte\\. Ltd\\., the holder of a Capital Markets Services License", "Nov 17, 2026"],
+    "streamex-gldy": ["Each GLDY represents one fine troy ounce of investment-grade bullion", "GLDY gives accredited investors exposure", "distributed as additional GLDY"],
+    "streamex-web": ["in reliance on Rule 506\\(c\\) of Regulation D", "non.U\\.S\\. persons\\) will be required to satisfy accredited.investor verification", "GLDY is expected to be issued by Streamex, Ltd\\., a Cayman Islands exempt company", "the SPV is not registered with CIMA and no approval has been granted", "will be \"restricted securities\"", "any stated or displayed yield or APY is variable and not guaranteed"],
+    "streamex-equitytrust": ["Total AUM \\$13M\\+", "Invest in GLDY with a self-directed IRA from Equity Trust", "secondary market trading are not supported for IRA investors"],
+    "dtcc-golive": ["today launched the DTCC Tokenization Service \\(DTS\\)", "20 DTC Participants \\(clients\\) have signed agreements to access DTS", "currently integrated with the Canton Network and DTCC.s private Besu network", "received a No-Action Letter from the U\\.S\\. Securities and Exchange Commission authorizing it to tokenize Russell 1000 constituents"],
+    "dtcc-solana": ["DTC-tokenized assets expected to be available on Solana in the second half of 2027", "DTS launched on Oct\\. 28"],
+    "investax-web": ["operated by IC SG Pte\\. Ltd\\.", "Capital Markets Services license No\\. CMS100635", "licensed by the Authority as a recognised market operator", "designed for accredited, institutional and expert investors", "does not accept users from the United States or sanctioned countries", "Franklin Templeton.s OnChain U\\.S\\. Dollar Short-Term Money Market Fund", "Matrixdock STBT", "The Organized Market allows investors to purchase securities from, and sell securities to other investors"],
+    "ursus-3-capital-cnmv-esi": ["URSUS-3 CAPITAL, A\\.V\\., S\\.A\\.", "Sociedades y Agencias de Valores", "251 29/08/2013", "Fondo de Garantía de Inversiones \\(FOGAIN\\)"],
+    "ursus-3-capital-cnmv-erir": ["Emisiones inscritas de URSUS-3 CAPITAL, A\\.V\\., S\\.A\\.", "Página 1 de 3", "27/11/2026 TOKENKEY PROPERTIES, S\\.A\\.", "con ISIN ES0306102007 e importe de 2\\.500\\.000 euros", "no implica que la CNMV haya validado las condiciones de la emisión"]
   }
 }

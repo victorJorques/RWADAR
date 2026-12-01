@@ -1,0 +1,69 @@
+{
+ "nota": "Portadas de las 8 plataformas nuevas (borrador) de la entrega 2026-12-01.2: representación editorial generada con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (1024×1024, mismo estilo realista y sin texto).",
+ "portadas": [
+  {
+   "empresa": "Token City Exchange",
+   "maestro": "token-city.webp",
+   "semilla": 1703,
+   "descripcionVisual": "Fachadas de oficinas de cristal en el norte de Madrid a primera hora, por la agencia de valores madrileña; no es su sede.",
+   "prompt": "modern glass office buildings along a wide avenue in northern Madrid in early morning light, clear sky, a few trees, no signs or logos, no people",
+   "paginaReferencia": "https://exchange.token-city.com/es"
+  },
+  {
+   "empresa": "Progmat",
+   "maestro": "progmat.webp",
+   "semilla": 1709,
+   "descripcionVisual": "Rascacielos de oficinas de Marunouchi (Tokio) junto a la estación al atardecer, por la plataforma japonesa; no es su sede.",
+   "prompt": "office skyscrapers of the Marunouchi business district in Tokyo at dusk, warm window lights, wide clean plaza, no signs or logos, no people",
+   "paginaReferencia": "https://progmat.co.jp/"
+  },
+  {
+   "empresa": "Tribe",
+   "maestro": "tribe.webp",
+   "semilla": 1721,
+   "descripcionVisual": "Torres de viviendas de Business Bay (Dubái) junto al canal al atardecer, por los inmuebles de la plataforma; no es un inmueble suyo.",
+   "prompt": "residential towers along the Dubai Water Canal in Business Bay at golden hour, calm water, palm-lined promenade, no signs or logos, no people",
+   "paginaReferencia": "https://tribeinvest.co/"
+  },
+  {
+   "empresa": "Synthesys",
+   "maestro": "synthesys.webp",
+   "semilla": 1723,
+   "descripcionVisual": "Rascacielos del distrito financiero de Singapur desde la bahía al anochecer, por la red de fondos tokenizados; no es su sede.",
+   "prompt": "Singapore central business district skyline seen across Marina Bay at blue hour, calm water reflections, no signs or logos, no people",
+   "paginaReferencia": "https://www.synthesys.co/"
+  },
+  {
+   "empresa": "Streamex",
+   "maestro": "streamex.webp",
+   "semilla": 1733,
+   "descripcionVisual": "Lingotes de oro apilados en una cámara acorazada, por el token respaldado por oro; no son sus lingotes.",
+   "prompt": "stacked gold bullion bars on a steel shelf inside a dimly lit bank vault, soft directional light, shallow depth of field, no text, no logos, no people",
+   "paginaReferencia": "https://www.streamex.com/gldy/"
+  },
+  {
+   "empresa": "DTCC",
+   "maestro": "dtcc.webp",
+   "semilla": 1741,
+   "descripcionVisual": "Edificios de piedra y cristal del distrito financiero del Bajo Manhattan a primera hora, por el depositario central de valores de EE. UU.; no es su sede.",
+   "prompt": "stone and glass office buildings in the Lower Manhattan financial district seen from a quiet street in early morning light, no signs or logos, no people",
+   "paginaReferencia": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live"
+  },
+  {
+   "empresa": "InvestaX",
+   "maestro": "investax.webp",
+   "semilla": 1747,
+   "descripcionVisual": "Torres de oficinas de Raffles Place (Singapur) vistas desde abajo con cielo despejado, por la plataforma de Singapur; no es su sede.",
+   "prompt": "glass office towers of Raffles Place in Singapore seen from street level looking up, clear blue sky, crisp daylight, no signs or logos, no people",
+   "paginaReferencia": "https://investax.io/"
+  },
+  {
+   "empresa": "URSUS-3 Capital",
+   "maestro": "ursus-3-capital.webp",
+   "semilla": 1753,
+   "descripcionVisual": "Estanterías de un archivo con carpetas ordenadas en luz suave, por el registro de valores que lleva; no es su oficina.",
+   "prompt": "rows of neatly ordered archive shelves with binders in a quiet records room, soft natural light from a high window, no text, no logos, no people",
+   "paginaReferencia": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182"
+  }
+ ]
+}

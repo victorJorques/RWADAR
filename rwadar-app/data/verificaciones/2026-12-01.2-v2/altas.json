@@ -1,0 +1,3240 @@
+{
+  "fecha": "2026-12-01",
+  "regiones": [],
+  "plataformas": [
+    {
+      "slug": "token-city",
+      "nombre": "Token City Exchange",
+      "publica": {
+        "categoria_slug": "infraestructura",
+        "region_slug": "espana",
+        "actor": "Marketplace",
+        "acceso": "Minorista",
+        "ticket": "Medio",
+        "cadenas": "No la publica",
+        "web": "https://exchange.token-city.com/es",
+        "aval": "Token City European Exchange, A.V., S.A. es agencia de valores inscrita en la CNMV con el n.º 334 desde el 06/02/2026, y la CNMV la tiene también como entidad que lleva el registro de valores tokenizados (ERIR).",
+        "nota": "Agencia de valores de Madrid para emitir, registrar, colocar y, más adelante, negociar valores tokenizados. Hoy no tiene ninguna oferta abierta: la primera que anuncia, sobre un complejo de apartamentos para mayores en La Moraleja, figura «En estudio»."
+      },
+      "fuentes": [
+        {
+          "id": "token-city-cnmv-esi",
+          "tipo": "regulador",
+          "titulo": "CNMV · Empresas de servicios de inversión · Token City European Exchange, A.V., S.A.",
+          "url": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A25988981&lang=es",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "token-city-cnmv-erir",
+          "tipo": "regulador",
+          "titulo": "CNMV · Entidad responsable del registro de valores basados en TRD (ERIR) · Token City European Exchange",
+          "url": "https://api.cnmv.es/portal/Consultas/esi/erir_esi?nif=A25988981",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "token-city-exchange",
+          "tipo": "empresa",
+          "titulo": "Token City Exchange",
+          "url": "https://exchange.token-city.com/es",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        }
+      ],
+      "comprobaciones": {
+        "token-city-cnmv-esi": [
+          "TOKEN CITY EUROPEAN EXCHANGE A\\.V\\., S\\.A\\.",
+          "Sociedades y Agencias de Valores",
+          "334 06/02/2026",
+          "Fondo de Garantía de Inversiones \\(FOGAIN\\)"
+        ],
+        "token-city-cnmv-erir": [
+          "Emisiones inscritas de TOKEN CITY EUROPEAN EXCHANGE A\\.V\\., S\\.A\\.",
+          "SERIES A GRUPO UAE",
+          "por importe de 60\\.000 euros",
+          "06/11/2026",
+          "no implica que la CNMV haya validado las condiciones de la emisión"
+        ],
+        "token-city-exchange": [
+          "Agencia de Valores inscrita en el registro oficial de la CNMV \\(Nº 334\\)",
+          "Institucionales y minoristas",
+          "CANDO1",
+          "En estudio",
+          "Inversión mínima 1\\.000 €",
+          "PRÓXIMAMENTE Mercado secundario",
+          "conforme a normativa MiFID"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web no tiene hoy ninguna oferta abierta: la única que anuncia, CANDO1 (un complejo de apartamentos para mayores en La Moraleja, desde 1.000 €), figura «En estudio», y el mercado secundario, «Próximamente». En la CNMV lleva el registro de una emisión: acciones de Series A Grupo UAE por 60.000 €, inscrita el 06/11/2026.",
+          "fuentes": [
+            "token-city-exchange",
+            "token-city-cnmv-erir"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "confirmada_regulador",
+          "detalle": "La CNMV inscribe a Token City European Exchange, A.V., S.A. como agencia de valores n.º 334 desde el 06/02/2026, adherida al FOGAIN, y como entidad responsable del registro de valores tokenizados (ERIR).",
+          "fuentes": [
+            "token-city-cnmv-esi",
+            "token-city-cnmv-erir"
+          ]
+        },
+        "acceso": {
+          "estado": "confirmado_condicionado",
+          "detalle": "Dice atender a inversores institucionales y minoristas, que se registran en su web y cursan sus órdenes conforme a MiFID; hoy no hay ninguna emisión en la que invertir.",
+          "fuentes": [
+            "token-city-exchange"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "lanzamiento",
+            "detalle": "Aún no hay ofertas abiertas ni mercado secundario: la primera emisión que anuncia figura «En estudio».",
+            "fuentes": [
+              "token-city-exchange"
+            ]
+          },
+          {
+            "codigo": "registro_no_es_aval",
+            "detalle": "La CNMV advierte de que inscribir una emisión en su registro no supone validar sus condiciones ni la información del emisor.",
+            "fuentes": [
+              "token-city-cnmv-erir"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "progmat",
+      "nombre": "Progmat",
+      "publica": {
+        "categoria_slug": "infraestructura",
+        "region_slug": "asia-pacifico",
+        "actor": "Infraestructura",
+        "acceso": "Empresas",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://progmat.co.jp/",
+        "aval": "Progmat, Inc. (Tokio, fundada el 02/10/2023) da la plataforma tecnológica; su web no declara licencia financiera propia ni vende valores a particulares.",
+        "nota": "Plataforma japonesa para emitir y gestionar valores tokenizados (security tokens) y otros activos digitales. Según su web, en ella se han emitido 51 de los 106 valores tokenizados de Japón, con más de 603.800 millones de yenes en gestión."
+      },
+      "fuentes": [
+        {
+          "id": "progmat-web",
+          "tipo": "empresa",
+          "titulo": "Progmat · Plataforma de activos digitales",
+          "url": "https://progmat.co.jp/",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "progmat-concept",
+          "tipo": "empresa",
+          "titulo": "Progmat · Concept (cifras de valores tokenizados)",
+          "url": "https://progmat.co.jp/concept/",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "progmat-about",
+          "tipo": "empresa",
+          "titulo": "Progmat · About Us",
+          "url": "https://progmat.co.jp/en/about/",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        }
+      ],
+      "comprobaciones": {
+        "progmat-web": [
+          "Progmat デジタルアセットプラットフォーム",
+          "参加企業 368",
+          "DCC入会申し込み"
+        ],
+        "progmat-concept": [
+          "国内全体とProgmat上で発行したSTの件数 \\(全体\\) 106 件 \\(Progmat\\) 51 件",
+          "\\(全体\\) 9,805 億円超 \\(Progmat\\) 6,038 億円超",
+          "公開済/発行予定の公募案件も含む"
+        ],
+        "progmat-about": [
+          "Company Name Progmat Inc\\.",
+          "Date of Establishment 2023\\.10\\.2",
+          "Chiyoda City, Tokyo, Japan"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web cuenta 51 de los 106 valores tokenizados emitidos en Japón (incluidos los ya anunciados) y más de 603.800 millones de yenes en gestión en su plataforma, y un consorcio del sector con 368 empresas.",
+          "fuentes": [
+            "progmat-concept",
+            "progmat-web"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "sin_registro_declarado",
+          "detalle": "Progmat, Inc. (Tokio) se presenta como plataforma tecnológica y su web no declara licencia financiera propia.",
+          "fuentes": [
+            "progmat-about",
+            "progmat-web"
+          ]
+        },
+        "acceso": {
+          "estado": "no_aplica_plataforma",
+          "detalle": "Trabaja con empresas, que se adhieren a su consorcio con una solicitud; no ofrece inversión a particulares.",
+          "fuentes": [
+            "progmat-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "infraestructura_b2b",
+            "detalle": "No vende a particulares: es la infraestructura sobre la que otras entidades emiten valores tokenizados en Japón.",
+            "fuentes": [
+              "progmat-concept"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "tribe",
+      "nombre": "Tribe",
+      "publica": {
+        "categoria_slug": "inmobiliario",
+        "region_slug": "oriente-medio",
+        "actor": "Marketplace",
+        "acceso": "Minorista",
+        "ticket": "Bajo",
+        "cadenas": "XRP Ledger",
+        "web": "https://tribeinvest.co/",
+        "aval": "Tribe Tokenisation FZE tiene licencia activa de VARA (Dubái), VL/26/06/002 desde el 22/06/2026, para intermediación, con permiso para atender a minoristas, cualificados e institucionales.",
+        "nota": "Plataforma de Dubái para invertir en fracciones tokenizadas de inmuebles de Dubái y de otros países, con renta mensual y un mercado secundario propio entre inversores. En Catar está en el laboratorio de activos digitales del QFC y solo tiene lista de espera."
+      },
+      "fuentes": [
+        {
+          "id": "tribe-vara",
+          "tipo": "regulador",
+          "titulo": "VARA · Registro público · Tribe Tokenisation FZE",
+          "url": "https://www.vara.ae/en/licenses-and-register/public-register/tribe-tokenisation-fze/",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "tribe-web",
+          "tipo": "empresa",
+          "titulo": "Tribe",
+          "url": "https://tribeinvest.co/",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "tribe-qatar",
+          "tipo": "empresa",
+          "titulo": "Tribe · Tribe Qatar",
+          "url": "https://tribeinvest.co/tribe-qatar",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "tribe-qfc-dal",
+          "tipo": "regulador",
+          "titulo": "QFC · Digital Assets Lab · Participantes",
+          "url": "https://www.qfc.qa/en/digital-ai-and-technology/digital-assets-lab/dal-participants/",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        }
+      ],
+      "comprobaciones": {
+        "tribe-vara": [
+          "VL/26/06/002",
+          "Broker-Dealer Services",
+          "Licence Issued: 2026/06/22",
+          "Permitted to serve Institutional Investors, Qualified Investors and Retail Investors",
+          "Status: Active"
+        ],
+        "tribe-web": [
+          "licensed by VARA, through which investors hold tokenised real estate in Dubai, the UAE and beyond",
+          "List your tokens on our secondary marketplace",
+          "A sale depends on there being a buyer",
+          "Net rental income is paid to your wallet every month",
+          "On the XRP Ledger",
+          "Segregated with Zand Bank",
+          "can be from as little as AED 2,000",
+          "Get Verified"
+        ],
+        "tribe-qatar": [
+          "Join the Waitlist",
+          "actively working with relevant regulatory sandboxes to pilot tokenised fractional property ownership",
+          "First Listings Go Live"
+        ],
+        "tribe-qfc-dal": [
+          "Tribe RWA Technologies LLC is a Qatar Financial Centre-incorporated technology company"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web vende fracciones tokenizadas de inmuebles, con renta neta mensual y reventa en su mercado secundario si hay comprador; la titularidad se anota en el XRP Ledger y el dinero de los clientes está separado en Zand Bank.",
+          "fuentes": [
+            "tribe-web"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "confirmada_regulador",
+          "detalle": "El registro público de VARA da a Tribe Tokenisation FZE licencia activa VL/26/06/002, del 22/06/2026, para intermediación (broker-dealer).",
+          "fuentes": [
+            "tribe-vara",
+            "tribe-web"
+          ]
+        },
+        "acceso": {
+          "estado": "confirmado_condicionado",
+          "detalle": "VARA le permite atender a minoristas, cualificados e institucionales, que se verifican en su app; su web no dice desde qué países se admite y da un mínimo según el inmueble, desde 2.000 AED.",
+          "fuentes": [
+            "tribe-vara",
+            "tribe-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "sandbox",
+            "detalle": "En Catar aún no opera: Tribe RWA Technologies está en el laboratorio de activos digitales del QFC y su web solo ofrece lista de espera. Un laboratorio no es una licencia.",
+            "fuentes": [
+              "tribe-qatar",
+              "tribe-qfc-dal"
+            ]
+          },
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Plataforma de Dubái. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "fuentes": [
+              "tribe-vara"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "synthesys",
+      "nombre": "Synthesys",
+      "publica": {
+        "categoria_slug": "infraestructura",
+        "region_slug": "asia-pacifico",
+        "actor": "Infraestructura",
+        "acceso": "Empresas",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://www.synthesys.co/",
+        "aval": "Empresa de tecnología que dice no ofrecer, vender ni distribuir valores, y no publica su razón social. Los fondos los ofrecen intermediarios con licencia propia, como Pinetree Securities en Singapur.",
+        "nota": "Red que conecta fondos tokenizados con bancos, brókeres y fintechs con una sola integración; dice tener más de 80 fondos. En noviembre sumó tres de WisdomTree, que en Singapur ofrece Pinetree Securities a ciertos clientes institucionales."
+      },
+      "fuentes": [
+        {
+          "id": "synthesys-web",
+          "tipo": "empresa",
+          "titulo": "Synthesys",
+          "url": "https://www.synthesys.co/",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "synthesys-wisdomtree",
+          "tipo": "empresa",
+          "titulo": "Synthesys · Nota sobre los fondos tokenizados de WisdomTree en Singapur (PR Newswire)",
+          "url": "https://www.prnewswire.com/news-releases/synthesys-announces-collaboration-with-wisdomtree-following-registration-of-three-tokenized-funds-in-singapore-302940804.html",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        }
+      ],
+      "comprobaciones": {
+        "synthesys-web": [
+          "Financial Market Infrastructure For the Tokenized Economy",
+          "80\\+ Tokenized Funds",
+          "Synthesys is a technology provider"
+        ],
+        "synthesys-wisdomtree": [
+          "Synthesys does not offer, sell or distribute securities",
+          "available exclusively to regulated intermediaries",
+          "Pinetree Securities, who will promote the WisdomTree tokenized funds to certain eligible institutional clients in Singapore",
+          "Pinetree Securities Pte\\. Ltd\\., the holder of a Capital Markets Services License",
+          "Nov 17, 2026"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web ofrece a bancos, brókeres y fintechs una sola conexión para suscribir fondos tokenizados y dice tener más de 80; el 17/11/2026 anunció tres fondos de WisdomTree registrados en Singapur.",
+          "fuentes": [
+            "synthesys-web",
+            "synthesys-wisdomtree"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "no_aplica_plataforma",
+          "detalle": "Dice ser un proveedor de tecnología que no ofrece, vende ni distribuye valores: lo hacen intermediarios con su propia licencia, como Pinetree Securities (licencia de servicios de mercados de capitales de la MAS, según la nota; no lo hemos comprobado en la MAS).",
+          "fuentes": [
+            "synthesys-wisdomtree",
+            "synthesys-web"
+          ]
+        },
+        "acceso": {
+          "estado": "no_aplica_plataforma",
+          "detalle": "Solo trabaja con intermediarios regulados y, a través de ellos, con inversores elegibles; los fondos de WisdomTree se ofrecen en Singapur a ciertos clientes institucionales.",
+          "fuentes": [
+            "synthesys-wisdomtree"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "infraestructura_b2b",
+            "detalle": "No vende a particulares: conecta fondos tokenizados con bancos, brókeres y otros intermediarios.",
+            "fuentes": [
+              "synthesys-wisdomtree"
+            ]
+          },
+          {
+            "codigo": "licencia_de_tercero",
+            "detalle": "La licencia que cita es de Pinetree Securities, no de Synthesys, que no publica su razón social.",
+            "fuentes": [
+              "synthesys-wisdomtree"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "streamex",
+      "nombre": "Streamex",
+      "publica": {
+        "categoria_slug": "materias-primas",
+        "region_slug": "ee-uu",
+        "actor": "Emisor",
+        "acceso": "Acreditado",
+        "ticket": "Alto",
+        "cadenas": "No la publica",
+        "web": "https://www.streamex.com/gldy/",
+        "aval": "El token GLDY no está registrado como valor y se ofrece solo a inversores acreditados (exención 506(c) de la Regulación D de EE. UU.). Su emisor, Streamex, Ltd. (Islas Caimán), aún no está registrado en la CIMA.",
+        "nota": "Token de oro: cada GLDY representa una onza troy de oro y reparte en más GLDY lo que se obtenga prestando ese oro, sin garantía. Dice gestionar más de 13 millones de dólares; en EE. UU. también se puede tener en un plan de jubilación IRA con Equity Trust."
+      },
+      "fuentes": [
+        {
+          "id": "streamex-gldy",
+          "tipo": "empresa",
+          "titulo": "Streamex · GLDY",
+          "url": "https://www.streamex.com/gldy/",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "streamex-web",
+          "tipo": "documento_legal",
+          "titulo": "Streamex · Aviso legal de GLDY (pie de la web)",
+          "url": "https://www.streamex.com/",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "streamex-equitytrust",
+          "tipo": "empresa",
+          "titulo": "Streamex · GLDY con Equity Trust (IRA)",
+          "url": "https://www.streamex.com/equitytrust/",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        }
+      ],
+      "comprobaciones": {
+        "streamex-gldy": [
+          "Each GLDY represents one fine troy ounce of investment-grade bullion",
+          "GLDY gives accredited investors exposure",
+          "distributed as additional GLDY"
+        ],
+        "streamex-web": [
+          "in reliance on Rule 506\\(c\\) of Regulation D",
+          "non.U\\.S\\. persons\\) will be required to satisfy accredited.investor verification",
+          "GLDY is expected to be issued by Streamex, Ltd\\., a Cayman Islands exempt company",
+          "the SPV is not registered with CIMA and no approval has been granted",
+          "will be \"restricted securities\"",
+          "any stated or displayed yield or APY is variable and not guaranteed"
+        ],
+        "streamex-equitytrust": [
+          "Total AUM \\$13M\\+",
+          "Invest in GLDY with a self-directed IRA from Equity Trust",
+          "secondary market trading are not supported for IRA investors"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web invita a comprar GLDY, un token respaldado por oro que reparte en más GLDY lo que se obtenga prestando ese oro, y dice gestionar más de 13 millones de dólares; su aviso legal aún habla de una oferta futura. También se compra desde un plan IRA de EE. UU. con Equity Trust.",
+          "fuentes": [
+            "streamex-gldy",
+            "streamex-equitytrust",
+            "streamex-web"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "sin_registro_declarado",
+          "detalle": "Su aviso legal dice que GLDY no está registrado como valor en EE. UU. ni en otro país, que se ofrecerá con la exención 506(c) solo a acreditados y que el emisor, Streamex, Ltd. (Islas Caimán), aún no está registrado en la CIMA.",
+          "fuentes": [
+            "streamex-web"
+          ]
+        },
+        "acceso": {
+          "estado": "confirmado_condicionado",
+          "detalle": "Solo inversores acreditados verificados, también los de fuera de EE. UU.; los tokens son valores restringidos y para revenderlos hay que cumplir una exención y estar en su lista blanca.",
+          "fuentes": [
+            "streamex-web",
+            "streamex-gldy"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "no_minorista",
+            "detalle": "No es para particulares: solo inversores acreditados verificados.",
+            "fuentes": [
+              "streamex-web"
+            ]
+          },
+          {
+            "codigo": "oro_tokenizado",
+            "detalle": "Que esté respaldado por oro no significa que no tenga riesgo: el reparto depende de cuánto oro se preste y no está garantizado.",
+            "fuentes": [
+              "streamex-web"
+            ]
+          },
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Oferta privada de EE. UU. con emisor en las Islas Caimán. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "fuentes": [
+              "streamex-web"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dtcc",
+      "nombre": "DTCC",
+      "publica": {
+        "categoria_slug": "infraestructura",
+        "region_slug": "ee-uu",
+        "actor": "Infraestructura",
+        "acceso": "Institucional",
+        "ticket": "No aplica",
+        "cadenas": "Canton Network y una red Besu privada",
+        "web": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+        "aval": "Depositario central de valores de EE. UU. (DTC, filial de DTCC). Según DTCC, la SEC le dio en diciembre de 2025 una carta de no acción para tokenizar valores del Russell 1000, ETF de grandes índices y deuda del Tesoro; no lo hemos comprobado en la SEC.",
+        "nota": "Servicio de tokenización del depositario central de valores de EE. UU., en marcha desde el 28/10/2026: crea versiones en token de valores que custodia DTC y las entrega en carteras digitales de sus participantes. Prevé llegar a Solana en la segunda mitad de 2027."
+      },
+      "fuentes": [
+        {
+          "id": "dtcc-golive",
+          "tipo": "empresa",
+          "titulo": "DTCC · DTCC Tokenization Service Goes Live",
+          "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "dtcc-solana",
+          "tipo": "empresa",
+          "titulo": "DTCC · DTCC Tokenization Service to Connect with Solana",
+          "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        }
+      ],
+      "comprobaciones": {
+        "dtcc-golive": [
+          "today launched the DTCC Tokenization Service \\(DTS\\)",
+          "20 DTC Participants \\(clients\\) have signed agreements to access DTS",
+          "currently integrated with the Canton Network and DTCC.s private Besu network",
+          "received a No-Action Letter from the U\\.S\\. Securities and Exchange Commission authorizing it to tokenize Russell 1000 constituents"
+        ],
+        "dtcc-solana": [
+          "DTC-tokenized assets expected to be available on Solana in the second half of 2027",
+          "DTS launched on Oct\\. 28"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "DTCC puso en marcha su servicio de tokenización el 28/10/2026, conectado a Canton Network y a su red Besu privada; 20 participantes de DTC han firmado para usarlo y prevé añadir Solana en la segunda mitad de 2027.",
+          "fuentes": [
+            "dtcc-golive",
+            "dtcc-solana"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "no_verificable",
+          "detalle": "DTCC dice que la SEC dio a DTC en diciembre de 2025 una carta de no acción para tokenizar valores del Russell 1000, ETF de grandes índices y deuda del Tesoro de EE. UU.; no lo hemos comprobado en la SEC.",
+          "fuentes": [
+            "dtcc-golive"
+          ]
+        },
+        "acceso": {
+          "estado": "no_aplica_plataforma",
+          "detalle": "Solo para participantes de DTC (bancos y brókeres) que firman el acuerdo del servicio; no es para particulares.",
+          "fuentes": [
+            "dtcc-golive"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "infraestructura_b2b",
+            "detalle": "No vende a particulares: es la infraestructura de custodia y liquidación que usan bancos y brókeres de EE. UU.",
+            "fuentes": [
+              "dtcc-golive"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "investax",
+      "nombre": "InvestaX",
+      "publica": {
+        "categoria_slug": "tesoro-y-fondos",
+        "region_slug": "asia-pacifico",
+        "actor": "Marketplace",
+        "acceso": "Acreditado",
+        "ticket": "Alto",
+        "cadenas": "No la publica",
+        "web": "https://investax.io/",
+        "aval": "Según su web, IC SG Pte. Ltd. (InvestaX) tiene licencia de servicios de mercados de capitales de la MAS (CMS100635) y es mercado reconocido en Singapur; no lo hemos comprobado en el directorio de la MAS.",
+        "nota": "Plataforma de Singapur para tokenizar activos reales y dar acceso a fondos tokenizados (monetarios, letras del Tesoro de EE. UU., bonos de alto rendimiento) a inversores acreditados, institucionales y expertos, con mercado secundario entre ellos."
+      },
+      "fuentes": [
+        {
+          "id": "investax-web",
+          "tipo": "empresa",
+          "titulo": "InvestaX",
+          "url": "https://investax.io/",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        }
+      ],
+      "comprobaciones": {
+        "investax-web": [
+          "operated by IC SG Pte\\. Ltd\\.",
+          "Capital Markets Services license No\\. CMS100635",
+          "licensed by the Authority as a recognised market operator",
+          "designed for accredited, institutional and expert investors",
+          "does not accept users from the United States or sanctioned countries",
+          "Franklin Templeton.s OnChain U\\.S\\. Dollar Short-Term Money Market Fund",
+          "Matrixdock STBT",
+          "The Organized Market allows investors to purchase securities from, and sell securities to other investors"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web ofrece «vaults» de rendimiento con fondos tokenizados (el monetario OnChain de Franklin Templeton, la letra del Tesoro tokenizada de Matrixdock y un token propio ligado a un ETF de bonos de alto rendimiento) y lista sus emisiones tokenizadas, cerradas y en curso.",
+          "fuentes": [
+            "investax-web"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "no_verificable",
+          "detalle": "Su web dice que IC SG Pte. Ltd. tiene la licencia CMS100635 de la MAS para negociar valores y es mercado reconocido; el directorio de la MAS no se dejó filtrar hoy, así que no lo hemos comprobado.",
+          "fuentes": [
+            "investax-web"
+          ]
+        },
+        "acceso": {
+          "estado": "confirmado_condicionado",
+          "detalle": "Solo inversores acreditados, institucionales y expertos que pasan su verificación (KYC); no admite usuarios de EE. UU. ni de países sancionados.",
+          "fuentes": [
+            "investax-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "solo_profesionales",
+            "detalle": "No es para particulares: inversores acreditados, institucionales o expertos. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "fuentes": [
+              "investax-web"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ursus-3-capital",
+      "nombre": "URSUS-3 Capital",
+      "publica": {
+        "categoria_slug": "infraestructura",
+        "region_slug": "espana",
+        "actor": "Infraestructura",
+        "acceso": "Empresas",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+        "aval": "URSUS-3 Capital, A.V., S.A. es agencia de valores inscrita en la CNMV con el n.º 251 desde el 29/08/2013 y figura como entidad que lleva el registro de valores tokenizados (ERIR).",
+        "nota": "Agencia de valores de Madrid que la CNMV tiene como registro oficial de valores tokenizados: anota quién es titular de las emisiones de otras sociedades, sobre todo obligaciones de sociedades inmobiliarias. Su papel es llevar el registro, no vender las emisiones."
+      },
+      "fuentes": [
+        {
+          "id": "ursus-3-capital-cnmv-esi",
+          "tipo": "regulador",
+          "titulo": "CNMV · Empresas de servicios de inversión · URSUS-3 Capital, A.V., S.A.",
+          "url": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A86796182&lang=es",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        },
+        {
+          "id": "ursus-3-capital-cnmv-erir",
+          "tipo": "regulador",
+          "titulo": "CNMV · Entidad responsable del registro de valores basados en TRD (ERIR) · URSUS-3 Capital",
+          "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+          "primaria": true,
+          "consultadaEl": "2026-12-01"
+        }
+      ],
+      "comprobaciones": {
+        "ursus-3-capital-cnmv-esi": [
+          "URSUS-3 CAPITAL, A\\.V\\., S\\.A\\.",
+          "Sociedades y Agencias de Valores",
+          "251 29/08/2013",
+          "Fondo de Garantía de Inversiones \\(FOGAIN\\)"
+        ],
+        "ursus-3-capital-cnmv-erir": [
+          "Emisiones inscritas de URSUS-3 CAPITAL, A\\.V\\., S\\.A\\.",
+          "Página 1 de 3",
+          "27/11/2026 TOKENKEY PROPERTIES, S\\.A\\.",
+          "con ISIN ES0306102007 e importe de 2\\.500\\.000 euros",
+          "no implica que la CNMV haya validado las condiciones de la emisión"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "El registro de la CNMV le atribuye, en tres páginas, emisiones tokenizadas de varias sociedades; la última, del 27/11/2026, son obligaciones de Tokenkey Properties por 2.500.000 €.",
+          "fuentes": [
+            "ursus-3-capital-cnmv-erir"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "confirmada_regulador",
+          "detalle": "La CNMV inscribe a URSUS-3 Capital, A.V., S.A. como agencia de valores n.º 251 desde el 29/08/2013, adherida al FOGAIN, y como entidad responsable del registro de valores tokenizados (ERIR).",
+          "fuentes": [
+            "ursus-3-capital-cnmv-esi",
+            "ursus-3-capital-cnmv-erir"
+          ]
+        },
+        "acceso": {
+          "estado": "no_aplica_plataforma",
+          "detalle": "Lleva el registro de titulares de emisiones de otras sociedades; quien quiera invertir en una de ellas lo hace por el canal de esa emisión.",
+          "fuentes": [
+            "ursus-3-capital-cnmv-erir"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "infraestructura_b2b",
+            "detalle": "No es una plataforma de inversión: lleva el registro de titulares de valores tokenizados que emiten otras sociedades.",
+            "fuentes": [
+              "ursus-3-capital-cnmv-erir"
+            ]
+          },
+          {
+            "codigo": "registro_no_es_aval",
+            "detalle": "La CNMV advierte de que inscribir una emisión en su registro no supone validar sus condiciones ni la información del emisor.",
+            "fuentes": [
+              "ursus-3-capital-cnmv-erir"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "ofertas": [
+    {
+      "oferta": {
+        "slug": "spiko-letras-del-tesoro-libra",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Letras del Tesoro Libra: el monetario en libras que solo se vende en Francia",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Fondo monetario UCITS en libras de Spiko que invierte solo en letras del Tesoro británico a menos de seis meses, con acciones registradas en blockchain. Desde 1 £. La tabla de países de Spiko solo lo marca en Francia: en España no se vende.",
+        "url": "https://data.spiko.io/uktbl/",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Letras del Tesoro Libra: el monetario en libras que solo se vende en Francia",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": false,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "3,59 %",
+          "literal": "Rendimiento anualizado de los últimos 30 días que publica Spiko, con el valor liquidativo del 30/11/2026 (1,0377 £); consultado el 01/12/2026. En libras: para quien invierte en euros cuenta también el tipo de cambio. Variable y no garantizado."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "GBP",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 GBP"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "GBP (libra esterlina)"
+          },
+          {
+            "etiqueta": "Dónde se vende",
+            "valor": "Solo en Francia, según la tabla de países de Spiko (España, no)"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (fondo, Francia); Spiko SICAV inscrita en la CNMV (n.º 2380)"
+          },
+          {
+            "etiqueta": "Gastos corrientes (KID)",
+            "valor": "0,25 % anual"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles, corte 11:30 París"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, más riesgo de cambio, sin contar los riesgos del registro en blockchain"
+          },
+          {
+            "etiqueta": "Patrimonio",
+            "valor": "9.474.788 GBP (30/11/2026)"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Solo se vende en Francia: desde España no se puede contratar.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Riesgo de cambio: si inviertes en euros, una bajada de la libra puede producir pérdidas aunque el fondo suba.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Capital no garantizado; el reembolso puede limitarse si las solicitudes superan el 10 % del patrimonio.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "No se vende a personas de EE. UU.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://data.spiko.io/uktbl/",
+          "https://docs.spiko.io/documentation/product_overview/tbills/spiko_MMFs/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+          "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "Fondo monetario UCITS en libras de Spiko (Spiko UK T-Bills Money Market Fund, UKTBL) que invierte solo en letras del Tesoro del Reino Unido a menos de seis meses y busca el SONIA; reinvierte los intereses. Qué se adquiere: acciones de capitalización de la clase GBP (FR0014012MN7) del compartimento de Spiko SICAV (Francia), inscritas a nombre del titular en blockchain. Desde 1 £, con reembolso diario en días hábiles. La tabla de países de Spiko (actualizada el 26/11/2026) solo lo marca en Francia; en el resto, también en España, no se distribuye.",
+        "fuentes": [
+          "https://data.spiko.io/uktbl/",
+          "https://docs.spiko.io/documentation/product_overview/tbills/spiko_MMFs/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+          "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance SAS (empresa de servicios de inversión autorizada en Francia; en la CNMV, ESI del EEE en libre prestación n.º 5325)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "SPIKO SICAV, compartimento SPIKO UK T-BILLS MONEY MARKET FUND; sociedad gestora TWENTY FIRST CAPITAL"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones de capitalización de la clase GBP (FR0014012MN7), inscritas a nombre del titular en blockchain"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "GBP"
+          },
+          {
+            "etiqueta": "Identificador",
+            "valor": "ISIN FR0014012MN7 · símbolo UKTBL"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "1 GBP",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+            "alcance": "Folleto de Spiko SICAV: clase GBP FR0014012MN7, suscripción inicial mínima de 1 GBP, para todos los inversores."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "No: la tabla de países de Spiko no marca España para este fondo",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+            "alcance": "Fund Availability de Spiko (actualizada el 26/11/2026): columna T-Bills Pound marcada solo en Francia."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles, con corte a las 11:30 (hora de París)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+            "alcance": "KID en español del fondo, ¿Cuánto tiempo debo mantenerlo…?; puede limitarse por encima del 10 % del patrimonio."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 30 días",
+            "valor": "3,59 %",
+            "fechaDato": "2026-11-30",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://data.spiko.io/uktbl/",
+            "alcance": "Rendimiento anualizado a 30 días que publica Spiko (valor liquidativo del 30/11/2026: 1,0377 £). Variable y no garantizado."
+          },
+          {
+            "etiqueta": "Comisiones",
+            "valor": "Gastos de gestión y otros gastos: 0,25 % del valor de la inversión al año",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+            "alcance": "KID en español del 01/09/2026; sin gastos de entrada ni de salida."
+          },
+          {
+            "etiqueta": "Riesgos",
+            "valor": "Indicador de riesgo 1 sobre 7",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+            "alcance": "No confundir un riesgo bajo con una garantía: el capital no está garantizado."
+          },
+          {
+            "etiqueta": "Registro de la SICAV en España",
+            "valor": "Spiko SICAV · CNMV n.º 2380 (30/01/2026)",
+            "fechaDato": "2026-01-30",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+            "alcance": "Registro de IIC extranjeras de la CNMV; la CNMV no detalla los fondos de la SICAV uno a uno y este no está en la tabla de España."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "FR"
+          ],
+          "excluidos": [
+            "*"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability",
+              "literal": "They can be distributed in France and, through the UCITS marketing passport, in every other country of the European Economic Area (EEA) where the share class has been registered.",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇫🇷 France ✅ ✅ ✅ ✅",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones:",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "La tabla de países de Spiko solo marca este fondo (T-Bills Pound) en Francia; en los demás países de la tabla, también España y el Reino Unido, no se distribuye, y fuera de ella tampoco. No se vende a personas de EE. UU.",
+          "notaEn": "Spiko's country table only marks this fund (T-Bills Pound) for France; in the other listed countries, including Spain and the United Kingdom, it is not distributed, nor outside the table. Not sold to US persons.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-12-01",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Hay KID en español, pero la tabla de países de Spiko no marca España para este fondo: no se vende en España.",
+          "fuente": {
+            "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+            "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "1 GBP",
+        "salidaCorta": "Reembolso diario",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          },
+          {
+            "texto": "KID en español",
+            "fuente": {
+              "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
+            }
+          }
+        ]
+      },
+      "editorial": {
+        "escena": "tesoro",
+        "op": {},
+        "lugar": "Reino Unido",
+        "pasos": [
+          "Abres cuenta con KYC",
+          "Compras participaciones",
+          "Pides el reembolso"
+        ],
+        "concepto": "un fondo monetario genérico que compra letras del Tesoro británico",
+        "foto": {
+          "modelo": "realvisxl",
+          "semilla": 1307,
+          "encuadre": "70% 50%",
+          "concepto": "el Támesis y la City de Londres desde la orilla sur, imagen genérica del Reino Unido",
+          "prompt": "the river Thames in London seen from an empty South Bank embankment, old stone buildings and towers of the City on the far bank, overcast morning, nobody around"
+        }
+      }
+    }
+  ],
+  "actualizaciones": [
+    {
+      "slug": "mufg-realty-token-kioicho",
+      "oferta": {
+        "slug": "mufg-realty-token-kioicho",
+        "tipo": "rendimiento",
+        "titulo": "MUFG Realty Token: oficinas del Tokyo Garden Terrace Kioicho, solicitudes abiertas hasta el 8 de diciembre",
+        "plataformaSlug": "daiwa-securities",
+        "plataformaNombre": "Daiwa Securities",
+        "categoria": "Inmobiliario",
+        "pais": "JP",
+        "resumen": "Valores tokenizados sobre las plantas 10 a 16 de oficinas (y parte del suelo) de un rascacielos de 2016 en Kioicho (Tokio). Se solicitan hasta el 08/12/2026 en Daiwa Securities (en línea, hasta el 03/12), desde 100.000 yenes, para unos 5 años y 2 meses.",
+        "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+        "cta": "Ver fuente",
+        "imagenAlt": "MUFG Realty Token: oficinas del Tokyo Garden Terrace Kioicho, solicitudes abiertas hasta el 8 de diciembre",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "JPY",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Solicitudes",
+            "valor": "Del 01/12 al 08/12/2026 (en línea, del 01/12 a las 6:00 al 03/12 a las 12:00, hora de Japón)"
+          },
+          {
+            "etiqueta": "Mínimo",
+            "valor": "100.000 JPY (1 unidad)"
+          },
+          {
+            "etiqueta": "Unidades",
+            "valor": "341.000"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "Unos 5 años y 2 meses; puede venderse antes o alargarse"
+          },
+          {
+            "etiqueta": "Reparto previsto",
+            "valor": "1,5 % y 3,4 % anual antes de impuestos en los dos primeros periodos, con devolución de capital incluida; no garantizado"
+          },
+          {
+            "etiqueta": "Fiduciario",
+            "valor": "Mitsubishi UFJ Trust and Banking"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Solicitudes abiertas hasta el 08/12/2026; en línea, solo hasta el 03/12 a las 12:00 de Japón (las 4:00 en España). Daiwa decide la asignación.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Para clientes de Daiwa Securities; la información y el folleto están en japonés.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "El reparto previsto no está garantizado y los dos primeros incluyen devolución de capital.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Puede venderse antes de tiempo o alargarse el plazo; venderlo tú antes no es fácil.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Producto japonés. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "MUFG Realty Token sobre las plantas 10 a 16 de oficinas y una parte del suelo (cerca del 18,6 %) del Tokyo Garden Terrace Kioicho, un complejo de 2016 junto a la estación de Nagatacho (Tokio); la parte en la que se invierte estaba tasada en 105.000 millones de yenes el 30/09/2026. Son derechos de beneficiario de un fideicomiso (fiduciario: Mitsubishi UFJ Trust and Banking) registrados en blockchain. Los vende Daiwa Securities: 341.000 unidades de 100.000 yenes, con solicitudes del 01/12 al 08/12/2026, pago el 09/12 y entrega el 10/12. Plazo de unos 5 años y 2 meses; el reparto previsto de los dos primeros periodos incluye devolución de capital.",
+        "fuentes": [
+          "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Daiwa Securities (colocador)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Fideicomiso con Mitsubishi UFJ Trust and Banking como fiduciario"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Derechos de beneficiario de un fideicomiso inmobiliario, en forma de security token"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "JPY"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 100.000 JPY (1 unidad)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+            "alcance": "Condiciones de la oferta en la web de Daiwa."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: se contrata con una cuenta de Daiwa Securities, en japonés",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+            "alcance": "Web del producto: apertura de cuenta y solicitud en línea."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al venderse el inmueble (unos 5 años y 2 meses); antes, venta limitada",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+            "alcance": "Web del producto: riesgos de liquidez y de venta anticipada o prórroga."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [],
+          "conRequisitos": [
+            {
+              "paises": [
+                "JP"
+              ],
+              "requisito": "Tener cuenta en Daiwa Securities",
+              "requisitoEn": "Hold an account with Daiwa Securities"
+            }
+          ],
+          "fuentes": [
+            {
+              "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+              "titulo": "Daiwa Securities · condiciones de la oferta",
+              "literal": "当初取扱金融商品取引業者 大和証券株式会社 · 募集有価証券の種類 受益証券発行信託の受益権を表象するセキュリティ・トークン（トークン化有価証券）",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+              "titulo": "Daiwa Securities · condiciones de la oferta",
+              "literal": "「受益権発行届出目論見書」は大和証券株式会社の本支店・営業所の窓口でご請求下さい。",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "Oferta pública japonesa (con folleto registrado en Japón) que se contrata con una cuenta de Daiwa Securities, todo en japonés. No dice si admite residentes fuera de Japón: el resto, sin confirmar.",
+          "notaEn": "Japanese public offering (with a prospectus filed in Japan) subscribed through a Daiwa Securities account, all in Japanese. It does not say whether non-residents of Japan are accepted: the rest, unconfirmed.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-11-27",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Lo coloca una casa de valores japonesa; no está autorizado por un supervisor de la UE ni inscrito en la CNMV.",
+          "fuente": {
+            "titulo": "Daiwa Securities · MUFG Realty Token",
+            "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Folleto japonés; no hay folleto ni KID europeos.",
+          "fuente": {
+            "titulo": "Daiwa Securities · MUFG Realty Token",
+            "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "100.000 JPY",
+        "salidaCorta": "Venta del inmueble (~5 años)",
+        "puntos": []
+      },
+      "nota": "Daiwa ya admite solicitudes (01/12 al 08/12/2026): pasa de «en camino» a principales."
+    },
+    {
+      "slug": "bondea-vph-riga-vi",
+      "oferta": {
+        "slug": "bondea-vph-riga-vi",
+        "tipo": "rendimiento",
+        "titulo": "Parque comercial con Rimi en Riga: bono a 16 meses al 9 % en Bondea, desde 1.000 €",
+        "plataformaSlug": "bondea",
+        "plataformaNombre": "Bondea",
+        "categoria": "Inmobiliario",
+        "pais": "LV",
+        "resumen": "Bono de financiación participativa para la fase VI de un parque comercial con supermercado Rimi que promueve VPH en Riga (Letonia): 9 % anual, intereses cada seis meses y devolución a los 16 meses. Desde 1.000 €. El 01/12 llevaba 585.000 € de 750.000 € y le quedaban 4 días.",
+        "url": "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas",
+        "cta": "Ver fuente",
+        "imagenAlt": "Parque comercial con Rimi en Riga: bono a 16 meses al 9 % en Bondea, desde 1.000 €",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": true,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "9,00 %",
+          "literal": "Interés anual del 9 %, pagado cada seis meses, según la ficha de Bondea (consultada el 01/12/2026). La ficha anuncia hasta un 10,5 % que no se explica sin entrar en la cuenta: aquí solo se muestra el 9 %."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "EUR",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1.000 EUR (una obligación)"
+          },
+          {
+            "etiqueta": "Proyecto",
+            "valor": "Parque comercial con supermercado Rimi, Valmieras iela 2, Riga (fase VI)"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "16 meses; intereses cada seis meses"
+          },
+          {
+            "etiqueta": "Préstamo sobre garantía",
+            "valor": "LTV del 80 %"
+          },
+          {
+            "etiqueta": "Captado",
+            "valor": "585.000 € de 750.000 € (01/12/2026)"
+          },
+          {
+            "etiqueta": "Plazo de suscripción",
+            "valor": "Quedaban 4 días el 01/12/2026"
+          },
+          {
+            "etiqueta": "Registro",
+            "valor": "Los bonos de Bondea se anotan en una cuenta de valores de Axiology DLT"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Es financiación participativa a un promotor: si el proyecto no va bien, puedes perder lo invertido.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Un LTV del 80 % significa que el préstamo es el 80 % de la garantía: un margen estrecho si el inmueble vale menos.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "La información completa del proyecto solo se ve con una cuenta de Bondea.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Quedan pocos días de suscripción y la ficha no dice qué pasa si no se llega a los 750.000 €.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "A los no residentes, Bondea les retiene un 15 % de impuesto lituano sobre los intereses.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Esta fase aún no aparece en el registro público de Axiology; sí aparecen bonos anteriores de Bondea.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas",
+          "https://bondea.lt/lt/duk",
+          "https://tss.axiology.xyz/bonds"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "Bondea, plataforma lituana de financiación participativa, capta 750.000 € para la fase VI del parque comercial con supermercado Rimi que desarrolla VPH en Valmieras iela 2 (Riga, Letonia). Son obligaciones a 16 meses de 1.000 € cada una, con un 9 % de interés anual pagado cada seis meses (la ficha anuncia una horquilla del 9 % al 10,5 %) y un LTV del 80 %. El 01/12/2026 llevaba 585.000 € y le quedaban 4 días. Según Bondea, los bonos que se compran en su plataforma se anotan en una cuenta de valores de Axiology DLT, sistema DLT lituano; esta fase todavía no figura en el registro público de Axiology.",
+        "fuentes": [
+          "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas",
+          "https://bondea.lt/lt/duk",
+          "https://tss.axiology.xyz/bonds"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Bondea (UAB Bondea, Lituania)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "La sociedad del proyecto de VPH (la ficha pública no da su nombre)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Obligaciones (bonos) del proyecto; no la propiedad del parque comercial"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1.000 € (una obligación)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas",
+            "alcance": "Ficha del proyecto en Bondea (Obligacijos kaina)."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: admite residentes de Lituania y de otros países, sin lista",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://bondea.lt/lt/duk",
+            "alcance": "Preguntas frecuentes de Bondea: quién puede invertir."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al vencimiento (16 meses); la ficha no menciona venta antes",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas",
+            "alcance": "Ficha del proyecto (Obligacijų terminas: 16 mėn.)."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada",
+            "valor": "9 % anual, cada seis meses (horquilla anunciada del 9 % al 10,5 %)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas",
+            "alcance": "Ficha del proyecto (Metinė palūkanų norma 9 %; Metinis pajamingumas 9 %-10.50 %)."
+          },
+          {
+            "etiqueta": "Estado de la oferta · 01/12/2026",
+            "valor": "585.000 € de 750.000 €; quedaban 4 días",
+            "fechaDato": "2026-12-01",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas",
+            "alcance": "Ficha del proyecto (Surinkta, Tikslas, Liko 4 dienos); el listado de proyectos da la misma cifra."
+          },
+          {
+            "etiqueta": "Registro en DLT",
+            "valor": "Bonos anotados en Axiology DLT; esta fase aún no figura en su registro",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://tss.axiology.xyz/bonds",
+            "alcance": "Preguntas frecuentes de Bondea y registro público de bonos de Axiology."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "LT"
+          ],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://bondea.lt/lt/duk",
+              "titulo": "Bondea · preguntas frecuentes",
+              "literal": "Investuoti ir registruotis gali ne jaunesni nei 18 metų asmenys – tiek Lietuvos, tiek užsienio valstybių gyventojai.",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "Bondea admite a residentes de Lituania y de otros países, mayores de 18 años y con la identidad verificada, pero no publica qué países: fuera de Lituania, sin confirmar.",
+          "notaEn": "Bondea accepts residents of Lithuania and other countries, aged 18+ with verified identity, but does not say which countries: outside Lithuania, unconfirmed.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-11-28",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Bondea dice tener licencia de financiación participativa del Banco de Lituania; no lo hemos podido comprobar el 28/11/2026 en el registro, y no está inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "Bondea · preguntas frecuentes",
+            "url": "https://bondea.lt/lt/duk"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "No hay documento en castellano a la vista: la ficha está en lituano y la información completa pide cuenta.",
+          "fuente": {
+            "titulo": "Bondea · ficha del proyecto",
+            "url": "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "1.000 €",
+        "salidaCorta": "Al vencimiento (16 meses)",
+        "puntos": []
+      },
+      "nota": "Captado 585.000 € de 750.000 €; quedan 4 días (ficha y listado coinciden hoy)."
+    },
+    {
+      "slug": "conda-devolo-bono-2026",
+      "oferta": {
+        "slug": "conda-devolo-bono-2026",
+        "tipo": "rendimiento",
+        "titulo": "devolo: bono tokenizado de la empresa alemana de redes domésticas al 7 % en efectivo (o 10 % en vales), desde 250 €",
+        "plataformaSlug": "conda",
+        "plataformaNombre": "CONDA",
+        "categoria": "Crédito privado",
+        "pais": "DE",
+        "resumen": "Bono de devolo solutions GmbH, marca de equipos de red doméstica de Aquisgrán, registrado como token en el registro de criptovalores de NYALA: 7 % anual en efectivo o 10 % en vales de la marca, pago anual y devolución el 30/11/2029. Desde 250 €, en CONDA; se ofrece en Alemania y Austria.",
+        "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+        "cta": "Ver fuente",
+        "imagenAlt": "devolo: bono tokenizado de la empresa alemana de redes domésticas al 7 % en efectivo (o 10 % en vales), desde 250 €",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": false,
+        "eu": true,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "7,00 %",
+          "literal": "Interés anual en efectivo, según CONDA (consultado el 01/12/2026); el 10 % solo se cobra en vales de devolo. Los intereses dependen de que la empresa pueda pagarlos y no están garantizados."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "EUR",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "250 € (una unidad)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "devolo solutions GmbH (Aquisgrán, Alemania)"
+          },
+          {
+            "etiqueta": "Intereses",
+            "valor": "7 % anual en efectivo o 10 % en vales; cada 30/11 desde 2027"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "Hasta el 30/11/2029; devolución al final"
+          },
+          {
+            "etiqueta": "Importe",
+            "valor": "Hasta 2.000.000 €; umbral mínimo de 400.000 €"
+          },
+          {
+            "etiqueta": "Registro",
+            "valor": "Token de bono en el registro de criptovalores de NYALA (supervisado por la BaFin); ISIN DE000A5GS1B8 (efectivo) y DE000A5GS1A0 (vales)"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "No se ofrece en España: la campaña es para Alemania y Austria.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Los intereses dependen de que la empresa pueda pagarlos y no están garantizados; puedes perder lo invertido.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "El 10 % solo se cobra en vales de productos devolo, no en dinero.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "La empresa anterior pasó por dos procedimientos de insolvencia en 2022 y 2023; la sociedad actual sigue con el negocio desde abril de 2024.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Es un bono sin cotización: venderlo antes del vencimiento no es fácil.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Financiación participativa: la autorización de CONDA no es una garantía del Estado.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+          "https://www.nyala.de/en/products/electronic-securities"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "Bono de devolo solutions GmbH (Aquisgrán), marca de equipos de red doméstica y Powerline, colocado por CONDA Capital, que dice ser proveedor de financiación participativa autorizado en la UE. La empresa anterior pasó por dos procedimientos de insolvencia en 2022 y 2023; la sociedad actual sigue con el negocio desde abril de 2024. Paga un 7 % anual en efectivo o un 10 % en vales de la marca, cada 30/11 desde 2027, y devuelve el nominal el 30/11/2029. Unidades de 250 €, hasta 2.000.000 € con un umbral de 400.000 €. Está inscrito como token de bono en el registro de criptovalores de NYALA. Se ofrece en Alemania y Austria; el 01/12/2026 llevaba 366.000 € de un objetivo de 500.000 € y quedaban 9 días de campaña.",
+        "fuentes": [
+          "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+          "https://www.nyala.de/en/products/electronic-securities"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "CONDA (CONDA Capital GmbH)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "devolo solutions GmbH"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Un bono de la empresa, registrado como criptovalor; no da parte de la empresa"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 250 € (una unidad)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+            "alcance": "Ficha de la campaña en CONDA."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "No disponible: se ofrece en Alemania y Austria",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+            "alcance": "Ficha de la campaña en CONDA: «Angeboten in AT, DE»."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al vencimiento (30/11/2029); sin cotización",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+            "alcance": "Ficha de la campaña: devolución al final."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada",
+            "valor": "7 % anual en efectivo (10 % en vales)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+            "alcance": "Ficha de la campaña en CONDA."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "DE"
+          ],
+          "excluidos": [
+            "*"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+              "titulo": "CONDA · ficha de la campaña devolo",
+              "literal": "Angeboten in AT, DE",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "La campaña se ofrece solo en Austria y Alemania; el resto de países queda fuera.",
+          "notaEn": "The campaign is offered only in Austria and Germany; all other countries are out.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-11-27",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Según su web, CONDA está autorizada en la UE como plataforma de financiación participativa (no lo hemos comprobado); el bono no se ofrece en España ni está inscrito en la CNMV.",
+          "fuente": {
+            "titulo": "CONDA · devolo solutions GmbH – Anleihe",
+            "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "La documentación de la campaña está en alemán y no se ofrece en España.",
+          "fuente": {
+            "titulo": "CONDA · devolo solutions GmbH – Anleihe",
+            "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "250 €",
+        "salidaCorta": "Al vencimiento (2029)",
+        "puntos": []
+      },
+      "nota": "366.000 € de 500.000 €; quedan 9 días."
+    },
+    {
+      "slug": "superstate-invesco-iroxx",
+      "oferta": {
+        "slug": "superstate-invesco-iroxx",
+        "tipo": "rendimiento",
+        "titulo": "Invesco IROXX: el monetario tokenizado para las reservas de las monedas estables",
+        "plataformaSlug": "superstate",
+        "plataformaNombre": "Superstate",
+        "categoria": "Tesoro y fondos",
+        "pais": "US",
+        "resumen": "Fondo monetario estadounidense de Invesco (Rule 2a-7) en Ethereum, pensado para guardar las reservas de emisores de monedas estables: invierte en deuda pública de EE. UU. a corto plazo y busca mantener 1 USD por participación. Desde 1.000.000 USD, en Superstate.",
+        "url": "https://superstate.com/assets/iroxx",
+        "cta": "Ver fuente",
+        "imagenAlt": "Invesco IROXX: el monetario tokenizado para las reservas de las monedas estables",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "3,63 %",
+          "literal": "Rentabilidad SEC a 7 días a 30/11/2026 (3,43 % sin la renuncia de comisiones), según Superstate (consultada el 01/12/2026). Es pasada y cambia cada día; no está garantizada."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1.000.000 USD"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Invesco Advisers, Inc."
+          },
+          {
+            "etiqueta": "Fondo",
+            "valor": "Monetario de EE. UU. (SEC Rule 2a-7); custodio y administrador, The Bank of New York"
+          },
+          {
+            "etiqueta": "Suscripción y reembolso",
+            "valor": "El mismo día, hasta las 17:00 (hora de Nueva York), en USD o USDC"
+          },
+          {
+            "etiqueta": "Gastos",
+            "valor": "0,36 % bruto y 0,20 % neto al año (renuncia de la gestora hasta el 31/12/2027)"
+          },
+          {
+            "etiqueta": "Patrimonio",
+            "valor": "10.093.016 USD (30/11/2026)"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Solo para inversores de los países que admite Superstate y desde 1.000.000 USD: no es para particulares.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Un fondo monetario no es un depósito: busca mantener 1 USD por participación, pero no lo garantiza y puedes perder dinero.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Está pensado para emisores de monedas estables: si varios reembolsan a la vez, el fondo puede sufrir en liquidez, rentabilidad y gastos.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "El fondo no invierte en monedas estables ni en sus emisores.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Es nuevo y la tecnología blockchain añade riesgos de red, de wallet y de ciberataques.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Fondo de EE. UU. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://superstate.com/assets/iroxx"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "El Invesco Stablecoin Reserves Onchain Fund (IROXX) es un fondo monetario de EE. UU. (Rule 2a-7) que gestiona Invesco Advisers y que invierte en deuda pública estadounidense a corto plazo, con el objetivo de mantener 1 USD por participación. La propiedad de las participaciones se lleva como un token en Ethereum. Se suscribe y reembolsa el mismo día en USD o USDC, desde 1.000.000 USD, a través de Superstate (agente de transferencias delegado); el custodio y administrador es The Bank of New York. Superstate da a 30/11/2026 un patrimonio de 10.093.016 USD y una rentabilidad SEC a 7 días del 3,63 % (3,43 % sin la renuncia de comisiones).",
+        "fuentes": [
+          "https://superstate.com/assets/iroxx"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Superstate (agente de transferencias delegado: Superstate Services LLC)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Invesco Stablecoin Reserves Onchain Fund (gestora: Invesco Advisers, Inc.)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Participaciones del fondo monetario, registradas como token IROXX en Ethereum"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1.000.000 USD",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://superstate.com/assets/iroxx",
+            "alcance": "Ficha de IROXX en Superstate (Minimum investment)."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: solo inversores de los países que admite Superstate, sin lista en la ficha",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://superstate.com/assets/iroxx",
+            "alcance": "Ficha de IROXX (Eligible investors: «Investors in supported jurisdictions»)."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "El mismo día, hasta las 17:00 de Nueva York, en USD o USDC",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://superstate.com/assets/iroxx",
+            "alcance": "Ficha de IROXX (Redemption timing)."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada",
+            "valor": "3,63 % SEC a 7 días (3,43 % sin subvención) a 30/11/2026",
+            "fechaDato": "2026-11-30",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://superstate.com/assets/iroxx",
+            "alcance": "Ficha de IROXX en Superstate, datos a 30/11/2026; rentabilidad pasada."
+          },
+          {
+            "etiqueta": "Gastos",
+            "valor": "0,36 % bruto y 0,20 % neto al año",
+            "fechaDato": "2026-11-30",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://superstate.com/assets/iroxx",
+            "alcance": "Ficha de IROXX: la gestora renuncia a parte de las comisiones al menos hasta el 31/12/2027."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://superstate.com/assets/iroxx",
+              "titulo": "Superstate · ficha de IROXX",
+              "literal": "Investors in supported jurisdictions",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "Superstate solo lo abre a inversores de los países que admite, pero la ficha no publica la lista. Pide además 1.000.000 USD como mínimo.",
+          "notaEn": "Superstate only opens it to investors in the jurisdictions it supports, but the page does not list them. It also requires a USD 1,000,000 minimum.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-11-28",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Fondo monetario registrado en EE. UU. y supervisado por la SEC, no por un supervisor de la UE; no está inscrito en la CNMV.",
+          "fuente": {
+            "titulo": "Superstate · IROXX",
+            "url": "https://superstate.com/assets/iroxx"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Hay folleto en inglés para EE. UU.; no hay KID europeo ni documento en castellano.",
+          "fuente": {
+            "titulo": "Superstate · IROXX",
+            "url": "https://superstate.com/assets/iroxx"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "1.000.000 USD",
+        "salidaCorta": "Reembolso el mismo día",
+        "puntos": [
+          {
+            "texto": "Custodio: The Bank of New York",
+            "fuente": {
+              "titulo": "Superstate · IROXX",
+              "url": "https://superstate.com/assets/iroxx"
+            }
+          }
+        ]
+      },
+      "nota": "Foto del 30/11: 10.093.016 USD, 3,63 % SEC a 7 días (3,43 % sin subvención)."
+    },
+    {
+      "slug": "tohkn-iber1",
+      "oferta": {
+        "slug": "tohkn-iber1",
+        "tipo": "rendimiento",
+        "titulo": "IBER1: deuda tokenizada de Iberplastic al 7 % fijo anual (El Salvador)",
+        "plataformaSlug": "tohkn",
+        "plataformaNombre": "TOHKN",
+        "categoria": "Crédito privado",
+        "pais": "SV",
+        "resumen": "Primer tramo de deuda digital de Iberplastic, fabricante salvadoreño de productos de limpieza con material reciclado: 7,00 % fijo anual, intereses cada mes y devolución a los 24 meses. Se compra solo en la app de TOHKN.",
+        "url": "https://www.tohkn.com/en/issuances/iber1",
+        "cta": "Ver fuente",
+        "imagenAlt": "IBER1: deuda tokenizada de Iberplastic al 7 % fijo anual (El Salvador)",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "7,00 %",
+          "literal": "Interés fijo anual del primer tramo, pagado cada mes, según TOHKN (consultado el 01/12/2026). Lo promete el emisor: si Iberplastic no paga, puedes perder lo invertido."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "100 USD (1 token)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Iberplastic, S.A. de C.V. (El Salvador)"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "24 meses (primer tramo); capital al vencimiento"
+          },
+          {
+            "etiqueta": "Intereses",
+            "valor": "Cada mes, en USDT o USDC"
+          },
+          {
+            "etiqueta": "Importe",
+            "valor": "2.000.000 USD el primer tramo (hasta 4.000.000 USD autorizados)"
+          },
+          {
+            "etiqueta": "Registro",
+            "valor": "Oferta pública de activos digitales en El Salvador (CNAD); token ERC-3643 en Polygon"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Emisión registrada en El Salvador, no en la UE: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Es deuda de una sola empresa: si Iberplastic no paga, puedes perder parte o todo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "TOHKN no publica qué países admite: comprueba en su app si puedes invertir desde donde vives.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Cobras en USDT o USDC (stablecoins en dólares): hay riesgo de cambio y riesgo de la stablecoin.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Solo se puede vender antes del vencimiento si TOHKN habilita un secundario; la liquidez no está asegurada.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.tohkn.com/en/issuances/iber1",
+          "https://www.tohkn.com/en/issuances",
+          "https://www.tohkn.com/en/legal/terms-and-conditions"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "Deuda digital (token de deuda) de Iberplastic, S.A. de C.V., fabricante salvadoreño fundado en 1997. El primer tramo, de 2.000.000 USD, paga un 7,00 % fijo anual con intereses mensuales y devuelve el capital a los 24 meses. Los fondos se destinan a ampliar sus plantas de reciclaje. Se invierte desde 100 USD solo en la app de TOHKN, tras verificar la identidad; los pagos se hacen en USDT o USDC.",
+        "fuentes": [
+          "https://www.tohkn.com/en/issuances/iber1",
+          "https://www.tohkn.com/en/issuances",
+          "https://www.tohkn.com/en/legal/terms-and-conditions"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "TOHKN (MIO3, S.A. de C.V.)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Iberplastic, S.A. de C.V."
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Un derecho de cobro de capital e intereses frente a Iberplastic; no da propiedad de la empresa ni votos"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD (pagos en USDT o USDC)"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 100 USD (1 token)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.tohkn.com/en/issuances/iber1",
+            "alcance": "Resumen de la oferta en la ficha de IBER1 de TOHKN."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: TOHKN no publica qué países admite",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.tohkn.com/en/legal/terms-and-conditions",
+            "alcance": "Sus condiciones excluyen jurisdicciones restringidas sin publicar la lista."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al vencimiento (24 meses); antes, solo si TOHKN abre un mercado secundario",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.tohkn.com/en/issuances/iber1",
+            "alcance": "Ficha de IBER1: la liquidez no está garantizada."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada",
+            "valor": "7,00 % fijo anual (primer tramo)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.tohkn.com/en/issuances/iber1",
+            "alcance": "Interés fijo del primer tramo, pagado cada mes."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "SV"
+          ],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://www.tohkn.com/en/issuances/iber1",
+              "titulo": "TOHKN · ficha de la emisión",
+              "literal": "Invest in Iberplastic's recycling expansion through IBER1, a public digital debt offering in El Salvador with a $100 minimum investment.",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+              "titulo": "TOHKN · Términos y condiciones",
+              "literal": "They are not included on any international sanctions lists and are not a resident of restricted jurisdictions under MIO3's policies or those of international bodies (OFAC, UN, EU, FATF, or others).",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+              "titulo": "TOHKN · Términos y condiciones §10.8",
+              "literal": "MIO3 will maintain a prohibited persons and restricted jurisdictions policy at tohkn.com/legal/restricted. This list may be updated without prior notice for compliance or risk reasons.",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "Es una oferta pública registrada en El Salvador; TOHKN excluye «jurisdicciones restringidas» pero la página de su lista (tohkn.com/legal/restricted) no existe (error 404 el 27/11/2026), así que el resto de países queda sin confirmar.",
+          "notaEn": "It is a public offering registered in El Salvador; TOHKN excludes «restricted jurisdictions» but its list page (tohkn.com/legal/restricted) does not exist (404 on 27/11/2026), so all other countries remain unconfirmed.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-11-26",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "La vende MIO3 (TOHKN), autorizada en El Salvador según su web, no por un supervisor de la UE ni inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
+            "url": "https://www.tohkn.com/en/issuances"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "La documentación de IBER1 es salvadoreña (DIR y aviso de oferta pública ante la CNAD); no hay folleto ni KID europeos.",
+          "fuente": {
+            "titulo": "TOHKN · Emisiones de activos digitales",
+            "url": "https://www.tohkn.com/en/issuances"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "100 USD",
+        "salidaCorta": "Al vencimiento (24 meses)",
+        "puntos": [
+          {
+            "texto": "Interés fijo y pago mensual",
+            "fuente": {
+              "titulo": "TOHKN · IBER1",
+              "url": "https://www.tohkn.com/en/issuances/iber1"
+            }
+          }
+        ]
+      },
+      "nota": "Sigue «Open», 7,00 %."
+    },
+    {
+      "slug": "tohkn-mmlti1",
+      "oferta": {
+        "slug": "tohkn-mmlti1",
+        "tipo": "rendimiento",
+        "titulo": "MMLTI1: deuda tokenizada de MultiMoney al 6,20 % fijo anual (El Salvador)",
+        "plataformaSlug": "tohkn",
+        "plataformaNombre": "TOHKN",
+        "categoria": "Crédito privado",
+        "pais": "SV",
+        "resumen": "Primer tramo del programa de deuda digital de MultiMoney, sociedad salvadoreña de ahorro y crédito: 6,20 % fijo anual, intereses cada mes y devolución a los 24 meses. Se compra solo en la app de TOHKN.",
+        "url": "https://www.tohkn.com/en/issuances/mmlti1",
+        "cta": "Ver fuente",
+        "imagenAlt": "MMLTI1: deuda tokenizada de MultiMoney al 6,20 % fijo anual (El Salvador)",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "6,20 %",
+          "literal": "Interés fijo anual del primer tramo, pagado cada mes, según TOHKN (consultado el 01/12/2026). Lo promete el emisor: si MultiMoney no paga, puedes perder lo invertido."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "100 USD (1 token)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Sociedad de Ahorro y Crédito Multimoney, S.A. (El Salvador)"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "24 meses (primer tramo); capital al vencimiento"
+          },
+          {
+            "etiqueta": "Intereses",
+            "valor": "Cada mes"
+          },
+          {
+            "etiqueta": "Importe",
+            "valor": "Hasta 2.000.000 USD el primer tramo (programa MMY de hasta 10.000.000 USD)"
+          },
+          {
+            "etiqueta": "Registro",
+            "valor": "Oferta pública de activos digitales en El Salvador (CNAD); token ERC-3643 en Polygon"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Emisión registrada en El Salvador, no en la UE: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Es deuda de una sola entidad: si MultiMoney no paga, puedes perder parte o todo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "TOHKN no publica qué países admite: comprueba en su app si puedes invertir desde donde vives.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Precio y pagos en dólares: riesgo de cambio frente al euro.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Solo se puede vender antes del vencimiento si TOHKN habilita un secundario; la liquidez no está asegurada.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.tohkn.com/en/issuances/mmlti1",
+          "https://www.tohkn.com/en/issuances",
+          "https://www.tohkn.com/en/legal/terms-and-conditions"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "Deuda digital del programa MMY de la Sociedad de Ahorro y Crédito Multimoney, S.A. (El Salvador). El primer tramo, de hasta 2.000.000 USD, paga un 6,20 % fijo anual con intereses mensuales y devuelve el capital a los 24 meses; el dinero financia el crecimiento de su cartera de créditos. Se invierte desde 100 USD solo en la app de TOHKN, tras verificar la identidad.",
+        "fuentes": [
+          "https://www.tohkn.com/en/issuances/mmlti1",
+          "https://www.tohkn.com/en/issuances",
+          "https://www.tohkn.com/en/legal/terms-and-conditions"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "TOHKN (MIO3, S.A. de C.V.)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Sociedad de Ahorro y Crédito Multimoney, S.A."
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Un derecho de cobro de capital e intereses frente a MultiMoney, según el programa de emisión"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 100 USD (1 token)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.tohkn.com/en/issuances/mmlti1",
+            "alcance": "Resumen de la oferta en la ficha de MMLTI1 de TOHKN."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: TOHKN no publica qué países admite",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.tohkn.com/en/legal/terms-and-conditions",
+            "alcance": "Sus condiciones excluyen jurisdicciones restringidas sin publicar la lista."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al vencimiento (24 meses); antes, solo si TOHKN abre un mercado secundario",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.tohkn.com/en/issuances/mmlti1",
+            "alcance": "Ficha de MMLTI1 de TOHKN."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada",
+            "valor": "6,20 % fijo anual (primer tramo)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.tohkn.com/en/issuances/mmlti1",
+            "alcance": "Interés fijo del primer tramo, pagado cada mes."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "SV"
+          ],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://www.tohkn.com/en/issuances/mmlti1",
+              "titulo": "TOHKN · ficha de la emisión",
+              "literal": "Invest in the growth of MultiMoney's credit portfolio through MMLTI1, the first tranche of the MMY issuance programme, a public digital debt offering in El Salvador with a $100 minimum investment.",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+              "titulo": "TOHKN · Términos y condiciones",
+              "literal": "They are not included on any international sanctions lists and are not a resident of restricted jurisdictions under MIO3's policies or those of international bodies (OFAC, UN, EU, FATF, or others).",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+              "titulo": "TOHKN · Términos y condiciones §10.8",
+              "literal": "MIO3 will maintain a prohibited persons and restricted jurisdictions policy at tohkn.com/legal/restricted. This list may be updated without prior notice for compliance or risk reasons.",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "Es una oferta pública registrada en El Salvador; TOHKN excluye «jurisdicciones restringidas» pero la página de su lista (tohkn.com/legal/restricted) no existe (error 404 el 27/11/2026), así que el resto de países queda sin confirmar.",
+          "notaEn": "It is a public offering registered in El Salvador; TOHKN excludes «restricted jurisdictions» but its list page (tohkn.com/legal/restricted) does not exist (404 on 27/11/2026), so all other countries remain unconfirmed.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-11-26",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "La vende MIO3 (TOHKN), autorizada en El Salvador según su web, no por un supervisor de la UE ni inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
+            "url": "https://www.tohkn.com/en/issuances"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "La documentación de MMLTI1 es salvadoreña (DIR y aviso de oferta pública ante la CNAD); no hay folleto ni KID europeos.",
+          "fuente": {
+            "titulo": "TOHKN · Emisiones de activos digitales",
+            "url": "https://www.tohkn.com/en/issuances"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "100 USD",
+        "salidaCorta": "Al vencimiento (24 meses)",
+        "puntos": [
+          {
+            "texto": "Interés fijo y pago mensual",
+            "fuente": {
+              "titulo": "TOHKN · MMLTI1",
+              "url": "https://www.tohkn.com/en/issuances/mmlti1"
+            }
+          }
+        ]
+      },
+      "nota": "Sigue «Open», 6,20 %."
+    },
+    {
+      "slug": "tohkn-rncrrev",
+      "oferta": {
+        "slug": "tohkn-rncrrev",
+        "tipo": "rendimiento",
+        "titulo": "Renacer Condominio: ingresos por la venta de pisos en San Salvador (RNCRrev)",
+        "plataformaSlug": "tohkn",
+        "plataformaNombre": "TOHKN",
+        "categoria": "Inmobiliario",
+        "pais": "SV",
+        "resumen": "Token de ingresos ligado a las ventas de un condominio residencial en San Salvador: el promotor apunta a una TIR del 15 % al 20 % en unos 29 meses, sin garantía. Se compra solo en la app de TOHKN.",
+        "url": "https://www.tohkn.com/en/issuances/rncrrev",
+        "cta": "Ver fuente",
+        "imagenAlt": "Renacer Condominio: ingresos por la venta de pisos en San Salvador (RNCRrev)",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "100 USD (1 token)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Desarrolladora Orizaba S.A. de C.V. (El Salvador)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Derechos económicos sobre lo que se cobre por la venta de las viviendas"
+          },
+          {
+            "etiqueta": "TIR objetivo del promotor",
+            "valor": "15 % a 20 % (objetivo, no garantizado)"
+          },
+          {
+            "etiqueta": "Plazo estimado",
+            "valor": "29 meses, sujeto a que se termine el proyecto"
+          },
+          {
+            "etiqueta": "Importe objetivo",
+            "valor": "7.000.000 USD"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Emisión registrada en El Salvador, no en la UE: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "La TIR es un objetivo del promotor: si el proyecto se retrasa o las viviendas se venden peor, puedes ganar menos o perder parte o todo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "No compras viviendas: compras un derecho a parte de lo que se cobre al venderlas.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "TOHKN no publica qué países admite: comprueba en su app si puedes invertir desde donde vives.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.tohkn.com/en/issuances/rncrrev",
+          "https://www.tohkn.com/en/issuances",
+          "https://www.tohkn.com/en/legal/terms-and-conditions"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "Token de ingresos de Renacer Condominio, un proyecto residencial de Desarrolladora Orizaba en San Salvador. Da derechos económicos sobre los flujos de la venta de las viviendas; el promotor apunta a una TIR del 15 % al 20 % en un plazo estimado de 29 meses, sujeto a que el proyecto se termine. Se invierte desde 100 USD solo en la app de TOHKN.",
+        "fuentes": [
+          "https://www.tohkn.com/en/issuances/rncrrev",
+          "https://www.tohkn.com/en/issuances",
+          "https://www.tohkn.com/en/legal/terms-and-conditions"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "TOHKN (MIO3, S.A. de C.V.)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Desarrolladora Orizaba S.A. de C.V."
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Derechos económicos sobre los flujos de venta de las viviendas; no la propiedad"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 100 USD (1 token)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.tohkn.com/en/issuances/rncrrev",
+            "alcance": "Resumen de la oferta en la ficha de RNCRrev de TOHKN."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: TOHKN no publica qué países admite",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.tohkn.com/en/legal/terms-and-conditions",
+            "alcance": "Sus condiciones excluyen jurisdicciones restringidas sin publicar la lista."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Cuando se vendan las viviendas (unos 29 meses, sin fecha cierta)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.tohkn.com/en/issuances/rncrrev",
+            "alcance": "Ficha de RNCRrev: plazo estimado y sujeto a terminar el proyecto."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "SV"
+          ],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://www.tohkn.com/en/issuances/rncrrev",
+              "titulo": "TOHKN · ficha de la emisión",
+              "literal": "This offering is structured and registered in accordance with El Salvador's Digital Assets Issuance Law (LEAD) and complies with the regulatory framework for public offerings overseen by the National Commission of Digital Assets (CNAD).",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+              "titulo": "TOHKN · Términos y condiciones",
+              "literal": "They are not included on any international sanctions lists and are not a resident of restricted jurisdictions under MIO3's policies or those of international bodies (OFAC, UN, EU, FATF, or others).",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+              "titulo": "TOHKN · Términos y condiciones §10.8",
+              "literal": "MIO3 will maintain a prohibited persons and restricted jurisdictions policy at tohkn.com/legal/restricted. This list may be updated without prior notice for compliance or risk reasons.",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "Es una oferta pública registrada en El Salvador; TOHKN excluye «jurisdicciones restringidas» pero la página de su lista (tohkn.com/legal/restricted) no existe (error 404 el 27/11/2026), así que el resto de países queda sin confirmar.",
+          "notaEn": "It is a public offering registered in El Salvador; TOHKN excludes «restricted jurisdictions» but its list page (tohkn.com/legal/restricted) does not exist (404 on 27/11/2026), so all other countries remain unconfirmed.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-11-26",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "La vende MIO3 (TOHKN), autorizada en El Salvador según su web, no por un supervisor de la UE ni inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
+            "url": "https://www.tohkn.com/en/issuances"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "La documentación de RNCRrev es salvadoreña (DIR y aviso de oferta pública ante la CNAD); no hay folleto ni KID europeos.",
+          "fuente": {
+            "titulo": "TOHKN · Emisiones de activos digitales",
+            "url": "https://www.tohkn.com/en/issuances"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "100 USD",
+        "salidaCorta": "Venta de las viviendas",
+        "puntos": []
+      },
+      "nota": "Sigue «Open», TIR objetivo 15–20 % (no se muestra como rentabilidad)."
+    },
+    {
+      "slug": "raiz-milaires-devoto",
+      "oferta": {
+        "slug": "raiz-milaires-devoto",
+        "tipo": "rendimiento",
+        "titulo": "MilAires: un piso en Villa Devoto (Buenos Aires) en tokens desde 50 dólares",
+        "plataformaSlug": "raiz",
+        "plataformaNombre": "Raíz",
+        "categoria": "Inmobiliario",
+        "pais": "AR",
+        "resumen": "Tokens en Polygon de un piso de tres ambientes en Villa Devoto (Buenos Aires), de Grupo ECIPSA, con renta mensual en dólares. Desde 50 USD y como mucho el 15 % por inversor. Raíz estima un 7,8 % anual, sin garantía. No es para residentes de EE. UU. ni de Canadá.",
+        "url": "https://raiz.finance/proyectos/milaires",
+        "cta": "Ver fuente",
+        "imagenAlt": "MilAires: un piso en Villa Devoto (Buenos Aires) en tokens desde 50 dólares",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "50 USD"
+          },
+          {
+            "etiqueta": "Inmueble",
+            "valor": "Piso de 3 ambientes (118,68 m²) en Villa Devoto, Buenos Aires"
+          },
+          {
+            "etiqueta": "Promotor",
+            "valor": "Grupo ECIPSA"
+          },
+          {
+            "etiqueta": "Retorno que estima Raíz",
+            "valor": "7,8 % anual, con renta mensual en USD; no garantizado"
+          },
+          {
+            "etiqueta": "Finalización",
+            "valor": "Diciembre de 2028, según la ficha"
+          },
+          {
+            "etiqueta": "Salida anticipada",
+            "valor": "Venta en Raíz con un 2 % de coste (se bonifica si esperas al vencimiento)"
+          },
+          {
+            "etiqueta": "Límite",
+            "valor": "Ningún inversor puede tener más del 15 % de la propiedad"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "El 7,8 % anual es una estimación de Raíz: no está garantizado y puede no cumplirse.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Raíz dice que puedes vender en su plataforma en menos de 48 horas, pero también que sus tokens no tienen mercado público ni se pueden negociar fuera: vender depende de que haya comprador en Raíz.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "La ficha da diciembre de 2028 como «finalización» sin explicar si es la obra o el final de la inversión.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Raíz no tiene licencia de valores: los pagos los procesa un proveedor de activos virtuales registrado en la CNV argentina (no lo hemos comprobado en el registro).",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "No es para residentes ni ciudadanos de EE. UU. o Canadá.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Producto argentino. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://raiz.finance/proyectos/milaires",
+          "https://raiz.finance/proyectos",
+          "https://raiz.finance/marco-legal",
+          "https://raiz.finance/faqs"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "Raíz (Raíz Finance, con sociedades en Argentina y Uruguay) vende en tokens sobre Polygon un piso de tres ambientes (118,68 m², dos dormitorios, dos cocheras y terraza) en un edificio de Villa Devoto (Buenos Aires) que desarrolla Grupo ECIPSA. Cada propiedad se aísla en un vehículo legal propio y Raíz canaliza hacia él el dinero de los inversores; los pagos los procesa Manteca.dev (Sixalime S.A.S.), proveedor de servicios de activos virtuales registrado en la CNV. Se invierte desde 50 USD, sin pasar del 15 % de la propiedad por inversor, con renta mensual en dólares y un retorno anual que Raíz estima en el 7,8 %, sin garantía. Salir antes cuesta un 2 % (bonificado al vencimiento); la ficha da diciembre de 2028 como finalización.",
+        "fuentes": [
+          "https://raiz.finance/proyectos/milaires",
+          "https://raiz.finance/proyectos",
+          "https://raiz.finance/marco-legal",
+          "https://raiz.finance/faqs"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Raíz (Raíz Finance S.A., Argentina; Haunek S.A., Uruguay)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "El vehículo legal propio del inmueble (la ficha no da su nombre)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Tokens en Polygon que representan una fracción del inmueble, a través de su vehículo legal"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 50 USD",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://raiz.finance/proyectos/milaires",
+            "alcance": "Ficha de MilAires en Raíz (Inversión mínima USD 50)."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: Raíz no publica desde qué países se puede invertir",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://raiz.finance/marco-legal",
+            "alcance": "Marco legal de Raíz: una sociedad para inversores argentinos y otra en Uruguay; descargo: no a residentes de EE. UU. ni de Canadá."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Venta en la plataforma con un 2 % de coste; sin mercado público",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://raiz.finance/faqs",
+            "alcance": "Preguntas frecuentes de Raíz y su descargo de responsabilidad."
+          },
+          {
+            "etiqueta": "Retorno anunciado",
+            "valor": "7,8 % anual estimado, con renta mensual en USD; no garantizado",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://raiz.finance/proyectos/milaires",
+            "alcance": "Ficha de MilAires: «7,8% retorno anual estimado»."
+          },
+          {
+            "etiqueta": "Estado de la oferta · 01/12/2026",
+            "valor": "Disponible, abierta a nuevos inversores",
+            "fechaDato": "2026-12-01",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://raiz.finance/proyectos",
+            "alcance": "Lista de proyectos de Raíz: MilAires, en «Disponibles para invertir»; los otros tres, agotados."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AR"
+          ],
+          "excluidos": [
+            "US",
+            "CA"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://raiz.finance/marco-legal",
+              "titulo": "Raíz · marco legal",
+              "literal": "Entidad local para inversores argentinos.",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://raiz.finance/proyectos/milaires",
+              "titulo": "Raíz · descargo de responsabilidad",
+              "literal": "dirige exclusivamente a ciudadanos y/o residentes no estadounidenses y no canadienses.",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "Raíz tiene una sociedad para inversores argentinos y no se dirige a ciudadanos ni residentes de EE. UU. o Canadá. No publica qué otros países admite: el resto, sin confirmar.",
+          "notaEn": "Raíz has a local company for Argentine investors and does not address US or Canadian citizens or residents. It does not say which other countries it accepts: the rest, unconfirmed.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-11-29",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Raíz no tiene licencia de valores; sus pagos los procesa un proveedor de activos virtuales registrado en la CNV argentina. No está inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "Raíz · marco legal",
+            "url": "https://raiz.finance/marco-legal"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "No hay folleto ni KID: la web remite al contrato de suscripción de cada proyecto.",
+          "fuente": {
+            "titulo": "Raíz · preguntas frecuentes",
+            "url": "https://raiz.finance/faqs"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "50 USD",
+        "salidaCorta": "Venta en Raíz, con un coste",
+        "puntos": [
+          {
+            "texto": "Promueve Grupo ECIPSA",
+            "fuente": {
+              "titulo": "Raíz · MilAires",
+              "url": "https://raiz.finance/proyectos/milaires"
+            }
+          }
+        ]
+      },
+      "nota": "Sigue disponible; los otros proyectos de Raíz, agotados (no se usan sus cifras)."
+    },
+    {
+      "slug": "nomura-landport-tokai-obu-yokohama-sugita",
+      "oferta": {
+        "slug": "nomura-landport-tokai-obu-yokohama-sugita",
+        "tipo": "rendimiento",
+        "titulo": "Nomura Realty Token: dos grandes naves logísticas Landport, solicitudes del 7 al 18 de diciembre",
+        "plataformaSlug": "nomura-securities",
+        "plataformaNombre": "Nomura Securities",
+        "categoria": "Inmobiliario",
+        "pais": "JP",
+        "resumen": "Valores tokenizados sobre parte de las dos mayores naves logísticas Landport de Nomura Real Estate, en Obu (Aichi) y Yokohama. Se solicitan del 07/12 al 18/12/2026 en Nomura Securities, desde 1.000.000 de yenes, para unos 7 años.",
+        "url": "https://www.nomura.co.jp/sto/st12/",
+        "cta": "Ver fuente",
+        "imagenAlt": "Nomura Realty Token: dos grandes naves logísticas Landport, solicitudes del 7 al 18 de diciembre",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "no_verificable",
+        "coleccion": "en_camino",
+        "moneda": "JPY",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Solicitudes",
+            "valor": "Del 07/12 al 18/12/2026; pago el 22/12 y entrega el 23/12"
+          },
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1.000.000 JPY (1 unidad)"
+          },
+          {
+            "etiqueta": "Unidades",
+            "valor": "29.081 (29.081 millones de yenes en total)"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "Unos 7 años (hasta 2033); puede amortizarse antes o alargarse hasta 2 años"
+          },
+          {
+            "etiqueta": "Reparto previsto",
+            "valor": "4,0 % anual antes de impuestos en los dos primeros periodos, con devolución de capital incluida; no garantizado"
+          },
+          {
+            "etiqueta": "Deuda",
+            "valor": "LTV del 59,1 % sobre el activo total"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Solicitudes del 07/12 al 18/12/2026: todavía no se pueden pedir.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Para clientes de Nomura Securities; la información y el folleto están en japonés.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "El reparto previsto no está garantizado y los dos primeros incluyen devolución de capital.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Solo se compra y se vende a través de Nomura, en las ventanas que fija Nomura; la amortización puede adelantarse o alargarse hasta 2 años.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Producto japonés. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.nomura.co.jp/sto/st12/",
+          "https://www.nomura.co.jp/sto/"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "Nomura Realty Token sobre una parte de Landport Tokai Obu I (Obu, Aichi; el 49 %) y Landport Yokohama Sugita (Yokohama; el 36,5 %), las dos mayores naves logísticas de la serie Landport de Nomura Real Estate; esas partes estaban tasadas en 70.700 millones de yenes el 01/10/2026. Son derechos de beneficiario de un fideicomiso (fiduciario: オルタナ信託株式会社) registrados en la red ibet for Fin y gestionados por dos gestoras del grupo Nomura. Los vende Nomura Securities: 29.081 unidades de 1.000.000 de yenes, con solicitudes del 07/12 al 18/12/2026, pago el 22/12 y entrega el 23/12. Plazo de unos 7 años, hasta 2033, con amortización anticipada o prórroga posibles; el reparto previsto de los dos primeros periodos (4,0 % anual) incluye devolución de capital. El LTV es del 59,1 %.",
+        "fuentes": [
+          "https://www.nomura.co.jp/sto/st12/",
+          "https://www.nomura.co.jp/sto/"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Nomura Securities (colocador)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Fideicomiso con オルタナ信託株式会社 como fiduciario y 合同会社N-exus como fideicomitente"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Derechos de beneficiario de un fideicomiso inmobiliario, en forma de security token"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "JPY"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1.000.000 JPY (1 unidad)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.nomura.co.jp/sto/st12/",
+            "alcance": "Condiciones de la oferta en la web de Nomura (発行価格 100万円/口)."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: se contrata con una cuenta de Nomura Securities, en japonés",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.nomura.co.jp/sto/st12/",
+            "alcance": "Web del producto: compra, venta y custodia solo a través de Nomura."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al venderse los inmuebles (unos 7 años); antes, venta solo con Nomura y en sus ventanas",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.nomura.co.jp/sto/st12/",
+            "alcance": "Web del producto: restricciones de transmisión y de venta anticipada o prórroga."
+          },
+          {
+            "etiqueta": "Estado de la oferta · 01/12/2026",
+            "valor": "Solicitudes del 07/12 al 18/12/2026",
+            "fechaDato": "2026-12-01",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.nomura.co.jp/sto/st12/",
+            "alcance": "Web del producto (申込期間)."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [],
+          "conRequisitos": [
+            {
+              "paises": [
+                "JP"
+              ],
+              "requisito": "Tener cuenta en Nomura Securities",
+              "requisitoEn": "Hold an account with Nomura Securities"
+            }
+          ],
+          "fuentes": [
+            {
+              "url": "https://www.nomura.co.jp/sto/st12/",
+              "titulo": "Nomura Securities · condiciones de la oferta",
+              "literal": "野村證券以外の口座への移管はできず、また野村證券以外を通じた売買もできません。",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://www.nomura.co.jp/sto/st12/",
+              "titulo": "Nomura Securities · condiciones de la oferta",
+              "literal": "申込期間\t2026年12月7日（月）～12月18日（金）",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "Oferta pública japonesa que se contrata con una cuenta de Nomura Securities, todo en japonés. No dice si admite residentes fuera de Japón: el resto, sin confirmar.",
+          "notaEn": "Japanese public offering subscribed through a Nomura Securities account, all in Japanese. It does not say whether non-residents of Japan are accepted: the rest, unconfirmed.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-11-29",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "La coloca una casa de valores japonesa con folleto en Japón; no la supervisa un supervisor de la UE ni está inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "Nomura Securities · Landport",
+            "url": "https://www.nomura.co.jp/sto/st12/"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "El folleto y la ficha están en japonés; no hay folleto ni KID europeos.",
+          "fuente": {
+            "titulo": "Nomura Securities · Landport",
+            "url": "https://www.nomura.co.jp/sto/st12/"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "1.000.000 JPY",
+        "salidaCorta": "Al venderse los inmuebles",
+        "puntos": [
+          {
+            "texto": "Naves Landport de Nomura Real Estate",
+            "fuente": {
+              "titulo": "Nomura Securities · Landport",
+              "url": "https://www.nomura.co.jp/sto/st12/"
+            }
+          }
+        ]
+      },
+      "nota": "Sigue en camino: solicitudes del 07/12 al 18/12/2026."
+    },
+    {
+      "slug": "franklin-onchain-euro-liquidity",
+      "oferta": {
+        "slug": "franklin-onchain-euro-liquidity",
+        "tipo": "rendimiento",
+        "titulo": "Franklin OnChain Euro Liquidity Fund: fondo monetario en euros tokenizado (anunciado para minoristas)",
+        "plataformaSlug": "franklin-templeton",
+        "plataformaNombre": "Franklin Templeton",
+        "categoria": "Tesoro y fondos",
+        "pais": "LU",
+        "resumen": "Fondo monetario UCITS de Luxemburgo, en euros y tokenizado con la tecnología Benji. Franklin Templeton lo anunció el 23/11/2026 y dice que estará disponible para minoristas en Austria, Francia, Alemania, Luxemburgo, Países Bajos, Portugal y España.",
+        "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund",
+        "cta": "Ver fuente",
+        "imagenAlt": "Franklin OnChain Euro Liquidity Fund: fondo monetario en euros tokenizado (anunciado para minoristas)",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": true,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "no_verificable",
+        "coleccion": "en_camino",
+        "moneda": "EUR",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Anuncio",
+            "valor": "23/11/2026"
+          },
+          {
+            "etiqueta": "Tipo",
+            "valor": "Fondo monetario UCITS LVNAV en euros; objetivo de 1 EUR por participación"
+          },
+          {
+            "etiqueta": "Para quién",
+            "valor": "Minoristas en AT, FR, DE, LU, NL, PT y ES; institucionales en IT y CH"
+          },
+          {
+            "etiqueta": "Tecnología",
+            "valor": "Benji: registro en blockchain y traspasos 24/7 entre wallets aprobados"
+          },
+          {
+            "etiqueta": "Rendimiento",
+            "valor": "Reparte y reinvierte cada día, en línea con los tipos del euro"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Es un anuncio: todavía no hemos encontrado dónde ni cómo puede contratarlo un particular.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Un fondo monetario puede perder valor; no es un depósito.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "Franklin Templeton anunció el 23/11/2026 el Franklin OnChain Euro Liquidity Fund, un fondo monetario UCITS registrado en Luxemburgo dentro de su paraguas Franklin Templeton OnChain Funds. Es de valor liquidativo de baja volatilidad (LVNAV), busca mantener 1 euro por participación y reparte y reinvierte el rendimiento cada día. Las participaciones se registran con su tecnología Benji y se pueden traspasar 24/7 entre wallets aprobados. Según el comunicado, estará disponible para minoristas en Austria, Francia, Alemania, Luxemburgo, Países Bajos, Portugal y España, y para institucionales en Italia y Suiza.",
+        "fuentes": [
+          "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Franklin Templeton"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Participaciones de un fondo monetario UCITS, registradas en blockchain"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Sin publicar todavía",
+            "fechaDato": "2026-11-23",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund",
+            "alcance": "Comunicado de Franklin Templeton del 23/11/2026."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Anunciado para minoristas en España; canal aún sin publicar",
+            "fechaDato": "2026-11-23",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund",
+            "alcance": "Comunicado de Franklin Templeton del 23/11/2026."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Sin publicar todavía",
+            "fechaDato": "2026-11-23",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund",
+            "alcance": "Comunicado de Franklin Templeton del 23/11/2026."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "FR",
+            "DE",
+            "LU",
+            "NL",
+            "PT",
+            "ES"
+          ],
+          "excluidos": [
+            "US"
+          ],
+          "conRequisitos": [
+            {
+              "paises": [
+                "IT",
+                "CH"
+              ],
+              "requisito": "Solo inversores institucionales",
+              "requisitoEn": "Institutional investors only"
+            }
+          ],
+          "fuentes": [
+            {
+              "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund",
+              "titulo": "Franklin Templeton · comunicado del 23/11/2026",
+              "literal": "The new Fund will be available to retail investors in Austria, France, Germany, Luxembourg, the Netherlands, Portugal and Spain, and to institutional investors in Italy and Switzerland.",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund",
+              "titulo": "Franklin Templeton · comunicado · aviso legal",
+              "literal": "No shares of the Fund may be directly or indirectly offered or sold to residents of the United States of America.",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "Según el comunicado de lanzamiento, el fondo se dirige a particulares de Austria, Francia, Alemania, Luxemburgo, Países Bajos, Portugal y España, y solo a institucionales en Italia y Suiza; no a residentes en EE. UU. Aún no se ha publicado por qué canal se contrata.",
+          "notaEn": "Per the launch release, the fund is for retail investors in Austria, France, Germany, Luxembourg, the Netherlands, Portugal and Spain, and institutional investors only in Italy and Switzerland; not for US residents. The subscription channel is not yet published.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-11-26",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Todavía no hay entidad ni canal publicados para venderlo en España.",
+          "fuente": {
+            "titulo": "Franklin Templeton · Comunicado del 23/11/2026",
+            "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Aún no hemos encontrado su KID en español.",
+          "fuente": {
+            "titulo": "Franklin Templeton · Comunicado del 23/11/2026",
+            "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "Sin publicar",
+        "salidaCorta": "Sin publicar",
+        "puntos": []
+      },
+      "nota": "Comunicado igual; la disponibilidad por país ya estaba (minoristas en 7 países, España incluida)."
+    }
+  ],
+  "descartesPlataformas": {
+    "Barzah Capital": "Solo un anuncio: el QFC la recibe en su Digital Assets Lab (19/10/2026) para desarrollar y probar un modelo de tokenización inmobiliaria; no tiene servicio ni producto en marcha.",
+    "Apex Digital (Apex Group)": "Solo un anuncio de entrada en el Digital Assets Lab del QFC (18/11/2026) para desarrollar casos de tokenización de fondos en Catar; no nombra una sociedad concreta ni un servicio abierto.",
+    "Allfunds": "La fuente de la pista (blog de Centrifuge) devuelve 403 (bloqueo de Cloudflare) y no se elude; la página de Allfunds Blockchain da 404 y la portada de Allfunds no describe ningún servicio tokenizado comprobable.",
+    "Tangem": "Es un monedero (hardware wallet) que da acceso a los tokens de Ondo Global Markets, ya en el radar con Ondo Finance; Tangem no los emite ni gestiona y no declara entidad ni licencia propia para ese servicio.",
+    "Aviva Investors": "La nota (26/10/2026) solo dice que la clase tokenizada del fondo monetario en libras es para «inversores elegibles con cartera digital», sin decir quiénes ni el mínimo; el registro de la FCA devuelve 403 y la página de liquidez da 404. Sin fuente de acceso ni de licencia comprobable.",
+    "Progmat · informe mensual de noviembre": "No entra como fuente: el enlace abre Speaker Deck sin el texto de las diapositivas. Progmat entra con su web.",
+    "Token City (web corporativa)": "tokencity.com devuelve 502 hoy; la plataforma entra con exchange.token-city.com y los registros de la CNMV.",
+    "Binance, WisdomTree, GreatX (vía GlobeNewswire)": "Solo fuentes bloqueadas (403/challenge): no se usan."
+  }
+}

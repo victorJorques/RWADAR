@@ -1,0 +1,293 @@
+{
+  "fecha": "2026-12-01",
+  "fuentesNuevas": 20,
+  "correctas": 20,
+  "contraste": [
+    {
+      "id": "token-city-cnmv-esi",
+      "url": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A25988981&lang=es",
+      "horaUtc": "2026-12-01T12:38:53Z",
+      "copia": "fuentes/token-city-cnmv-esi.txt",
+      "sha256": "ac91abc8440e8310be6da4b0f792a1b044624a7926155d66976528a14a3ad157",
+      "comprobaciones": [
+        "TOKEN CITY EUROPEAN EXCHANGE A\\.V\\., S\\.A\\.",
+        "Sociedades y Agencias de Valores",
+        "334 06/02/2026",
+        "Fondo de Garantía de Inversiones \\(FOGAIN\\)"
+      ],
+      "ok": true
+    },
+    {
+      "id": "token-city-cnmv-erir",
+      "url": "https://api.cnmv.es/portal/Consultas/esi/erir_esi?nif=A25988981",
+      "horaUtc": "2026-12-01T12:33:47Z",
+      "copia": "fuentes/token-city-cnmv-erir.txt",
+      "sha256": "e339c5075615e29c559622dd3b110f239d37e50e5becc18fe3781beba6aa8275",
+      "comprobaciones": [
+        "Emisiones inscritas de TOKEN CITY EUROPEAN EXCHANGE A\\.V\\., S\\.A\\.",
+        "SERIES A GRUPO UAE",
+        "por importe de 60\\.000 euros",
+        "06/11/2026",
+        "no implica que la CNMV haya validado las condiciones de la emisión"
+      ],
+      "ok": true
+    },
+    {
+      "id": "token-city-exchange",
+      "url": "https://exchange.token-city.com/es",
+      "horaUtc": "2026-12-01T12:39:42Z",
+      "copia": "fuentes/token-city-exchange.txt",
+      "sha256": "e9f391b2ee3c09be5b989dbd65491e20c12b72fb5fcb22afada75cc3aa5bbc1f",
+      "comprobaciones": [
+        "Agencia de Valores inscrita en el registro oficial de la CNMV \\(Nº 334\\)",
+        "Institucionales y minoristas",
+        "CANDO1",
+        "En estudio",
+        "Inversión mínima 1\\.000 €",
+        "PRÓXIMAMENTE Mercado secundario",
+        "conforme a normativa MiFID"
+      ],
+      "ok": true
+    },
+    {
+      "id": "progmat-web",
+      "url": "https://progmat.co.jp/",
+      "horaUtc": "2026-12-01T12:33:59Z",
+      "copia": "fuentes/progmat-web.txt",
+      "sha256": "e5258f8f0c3b7e8d198adacfa5096413a9d095281924e4e836024e2dbfd36259",
+      "comprobaciones": [
+        "Progmat デジタルアセットプラットフォーム",
+        "参加企業 368",
+        "DCC入会申し込み"
+      ],
+      "ok": true
+    },
+    {
+      "id": "progmat-concept",
+      "url": "https://progmat.co.jp/concept/",
+      "horaUtc": "2026-12-01T12:40:35Z",
+      "copia": "fuentes/progmat-concept.txt",
+      "sha256": "584fed12f854cfd3706f3f35ac9e35246c8c116c40183034b816057049f9c5b9",
+      "comprobaciones": [
+        "国内全体とProgmat上で発行したSTの件数 \\(全体\\) 106 件 \\(Progmat\\) 51 件",
+        "\\(全体\\) 9,805 億円超 \\(Progmat\\) 6,038 億円超",
+        "公開済/発行予定の公募案件も含む"
+      ],
+      "ok": true
+    },
+    {
+      "id": "progmat-about",
+      "url": "https://progmat.co.jp/en/about/",
+      "horaUtc": "2026-12-01T12:37:01Z",
+      "copia": "fuentes/progmat-about.txt",
+      "sha256": "9797f4787f9c2f084e871e45de6024505d6f8f73d5b4f4ac787f041a7ed49cdb",
+      "comprobaciones": [
+        "Company Name Progmat Inc\\.",
+        "Date of Establishment 2023\\.10\\.2",
+        "Chiyoda City, Tokyo, Japan"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tribe-vara",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/tribe-tokenisation-fze/",
+      "horaUtc": "2026-12-01T12:35:14Z",
+      "copia": "fuentes/tribe-vara.txt",
+      "sha256": "f665262dc3f948f2c02b1678446196a75d2c2374f6418647602e853df337e28d",
+      "comprobaciones": [
+        "VL/26/06/002",
+        "Broker-Dealer Services",
+        "Licence Issued: 2026/06/22",
+        "Permitted to serve Institutional Investors, Qualified Investors and Retail Investors",
+        "Status: Active"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tribe-web",
+      "url": "https://tribeinvest.co/",
+      "horaUtc": "2026-12-01T12:50:40Z",
+      "copia": "fuentes/tribe-web.txt",
+      "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+      "comprobaciones": [
+        "licensed by VARA, through which investors hold tokenised real estate in Dubai, the UAE and beyond",
+        "List your tokens on our secondary marketplace",
+        "A sale depends on there being a buyer",
+        "Net rental income is paid to your wallet every month",
+        "On the XRP Ledger",
+        "Segregated with Zand Bank",
+        "can be from as little as AED 2,000",
+        "Get Verified"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tribe-qatar",
+      "url": "https://tribeinvest.co/tribe-qatar",
+      "horaUtc": "2026-12-01T12:34:18Z",
+      "copia": "fuentes/tribe-qatar.txt",
+      "sha256": "6f893b51c2a7e9338b9f140f4db0da5d2e3bd635ec5749bd81e421216e75b764",
+      "comprobaciones": [
+        "Join the Waitlist",
+        "actively working with relevant regulatory sandboxes to pilot tokenised fractional property ownership",
+        "First Listings Go Live"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tribe-qfc-dal",
+      "url": "https://www.qfc.qa/en/digital-ai-and-technology/digital-assets-lab/dal-participants/",
+      "horaUtc": "2026-12-01T12:34:13Z",
+      "copia": "fuentes/tribe-qfc-dal.txt",
+      "sha256": "29954b1819d8e3fb047717f9e1d52ceda2bf6438b9d32fcad0527439a4532ce8",
+      "comprobaciones": [
+        "Tribe RWA Technologies LLC is a Qatar Financial Centre-incorporated technology company"
+      ],
+      "ok": true
+    },
+    {
+      "id": "synthesys-web",
+      "url": "https://www.synthesys.co/",
+      "horaUtc": "2026-12-01T12:35:24Z",
+      "copia": "fuentes/synthesys-web.txt",
+      "sha256": "c5571becea8bcd6f648ed0550253e1aad4a69f4bbb9a8d50143445b1dfaa93e7",
+      "comprobaciones": [
+        "Financial Market Infrastructure For the Tokenized Economy",
+        "80\\+ Tokenized Funds",
+        "Synthesys is a technology provider"
+      ],
+      "ok": true
+    },
+    {
+      "id": "synthesys-wisdomtree",
+      "url": "https://www.prnewswire.com/news-releases/synthesys-announces-collaboration-with-wisdomtree-following-registration-of-three-tokenized-funds-in-singapore-302940804.html",
+      "horaUtc": "2026-12-01T12:35:29Z",
+      "copia": "fuentes/synthesys-wisdomtree.txt",
+      "sha256": "577d8a37dbedd39a0a62af849af00a7b125d10ae503ca67ceddc6b7a24da67b5",
+      "comprobaciones": [
+        "Synthesys does not offer, sell or distribute securities",
+        "available exclusively to regulated intermediaries",
+        "Pinetree Securities, who will promote the WisdomTree tokenized funds to certain eligible institutional clients in Singapore",
+        "Pinetree Securities Pte\\. Ltd\\., the holder of a Capital Markets Services License",
+        "Nov 17, 2026"
+      ],
+      "ok": true
+    },
+    {
+      "id": "streamex-gldy",
+      "url": "https://www.streamex.com/gldy/",
+      "horaUtc": "2026-12-01T12:37:10Z",
+      "copia": "fuentes/streamex-gldy.txt",
+      "sha256": "59aab41d731bfa51a0f263732a7d9c01616f1ee7bbcdceaab88caa26e1ab0f29",
+      "comprobaciones": [
+        "Each GLDY represents one fine troy ounce of investment-grade bullion",
+        "GLDY gives accredited investors exposure",
+        "distributed as additional GLDY"
+      ],
+      "ok": true
+    },
+    {
+      "id": "streamex-web",
+      "url": "https://www.streamex.com/",
+      "horaUtc": "2026-12-01T12:35:34Z",
+      "copia": "fuentes/streamex-web.txt",
+      "sha256": "41eff28a78f6e1d5679b0ba5d0aec2c9eb3ec784f4b4bb619004a4a2c89dbbb9",
+      "comprobaciones": [
+        "in reliance on Rule 506\\(c\\) of Regulation D",
+        "non.U\\.S\\. persons\\) will be required to satisfy accredited.investor verification",
+        "GLDY is expected to be issued by Streamex, Ltd\\., a Cayman Islands exempt company",
+        "the SPV is not registered with CIMA and no approval has been granted",
+        "will be \"restricted securities\"",
+        "any stated or displayed yield or APY is variable and not guaranteed"
+      ],
+      "ok": true
+    },
+    {
+      "id": "streamex-equitytrust",
+      "url": "https://www.streamex.com/equitytrust/",
+      "horaUtc": "2026-12-01T12:35:38Z",
+      "copia": "fuentes/streamex-equitytrust.txt",
+      "sha256": "c99a17f140965921fac0d5e5a8f137b9403ae9a9ab95deb01a0ceb4622c17e1b",
+      "comprobaciones": [
+        "Total AUM \\$13M\\+",
+        "Invest in GLDY with a self-directed IRA from Equity Trust",
+        "secondary market trading are not supported for IRA investors"
+      ],
+      "ok": true
+    },
+    {
+      "id": "dtcc-golive",
+      "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+      "horaUtc": "2026-12-01T12:37:14Z",
+      "copia": "fuentes/dtcc-golive.txt",
+      "sha256": "e091837859f081fdd6a91c89023becbaacb72812ac9b240e2b142265fd91c026",
+      "comprobaciones": [
+        "today launched the DTCC Tokenization Service \\(DTS\\)",
+        "20 DTC Participants \\(clients\\) have signed agreements to access DTS",
+        "currently integrated with the Canton Network and DTCC.s private Besu network",
+        "received a No-Action Letter from the U\\.S\\. Securities and Exchange Commission authorizing it to tokenize Russell 1000 constituents"
+      ],
+      "ok": true
+    },
+    {
+      "id": "dtcc-solana",
+      "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana",
+      "horaUtc": "2026-12-01T12:35:43Z",
+      "copia": "fuentes/dtcc-solana.txt",
+      "sha256": "3c525785712f02e958ea61b6c52fe51bc85e31749145a48299197101a9b58bc2",
+      "comprobaciones": [
+        "DTC-tokenized assets expected to be available on Solana in the second half of 2027",
+        "DTS launched on Oct\\. 28"
+      ],
+      "ok": true
+    },
+    {
+      "id": "investax-web",
+      "url": "https://investax.io/",
+      "horaUtc": "2026-12-01T12:38:14Z",
+      "copia": "fuentes/investax-web.txt",
+      "sha256": "6a4edab718275ec5253fed202d4b226a4939bc98277b12807e825a6d5555ccf1",
+      "comprobaciones": [
+        "operated by IC SG Pte\\. Ltd\\.",
+        "Capital Markets Services license No\\. CMS100635",
+        "licensed by the Authority as a recognised market operator",
+        "designed for accredited, institutional and expert investors",
+        "does not accept users from the United States or sanctioned countries",
+        "Franklin Templeton.s OnChain U\\.S\\. Dollar Short-Term Money Market Fund",
+        "Matrixdock STBT",
+        "The Organized Market allows investors to purchase securities from, and sell securities to other investors"
+      ],
+      "ok": true
+    },
+    {
+      "id": "ursus-3-capital-cnmv-esi",
+      "url": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A86796182&lang=es",
+      "horaUtc": "2026-12-01T12:39:06Z",
+      "copia": "fuentes/ursus-3-capital-cnmv-esi.txt",
+      "sha256": "e695fcc183a8afe4c179c09cd261945a23497ed130e80ba1e1ea33c616959e42",
+      "comprobaciones": [
+        "URSUS-3 CAPITAL, A\\.V\\., S\\.A\\.",
+        "Sociedades y Agencias de Valores",
+        "251 29/08/2013",
+        "Fondo de Garantía de Inversiones \\(FOGAIN\\)"
+      ],
+      "ok": true
+    },
+    {
+      "id": "ursus-3-capital-cnmv-erir",
+      "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+      "horaUtc": "2026-12-01T12:36:55Z",
+      "copia": "fuentes/ursus-3-capital-cnmv-erir.txt",
+      "sha256": "b5190c9142b7245cefa1776568ebb70bc3911fb20dc7b4ee10429244c2e9c79e",
+      "comprobaciones": [
+        "Emisiones inscritas de URSUS-3 CAPITAL, A\\.V\\., S\\.A\\.",
+        "Página 1 de 3",
+        "27/11/2026 TOKENKEY PROPERTIES, S\\.A\\.",
+        "con ISIN ES0306102007 e importe de 2\\.500\\.000 euros",
+        "no implica que la CNMV haya validado las condiciones de la emisión"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 163 fuentes de antes se comprobaron hoy: 2026-12-01-v2/radar-contraste-2026-12-01.json (comprobar-radar.mjs y cambios-radar.json)."
+}

@@ -353,6 +353,13 @@
    "encuadre": "70% 55%",
    "concepto": "un edificio blanco de apartamentos con piscina cerca del mar en la costa de Murcia, imagen genérica; no el del proyecto, que hoy es un solar",
    "prompt": "modern white ten-storey apartment building with stepped terraces and a swimming pool in front, pine trees and palm trees, near the Mediterranean coast in the Region of Murcia, Spain, ordinary daylight, no signs, no people"
+  },
+  "spiko-letras-del-tesoro-libra": {
+   "modelo": "realvisxl",
+   "semilla": 1307,
+   "encuadre": "70% 50%",
+   "concepto": "el Támesis y la City de Londres desde la orilla sur, imagen genérica del Reino Unido",
+   "prompt": "the river Thames in London seen from an empty South Bank embankment, old stone buildings and towers of the City on the far bank, overcast morning, nobody around"
   }
  }
 }
