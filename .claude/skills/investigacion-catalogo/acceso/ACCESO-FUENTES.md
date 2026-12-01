@@ -32,7 +32,7 @@ personas. **No se publica.**
 | No se hace | Por qué |
 |---|---|
 | Eludir un control anti-bots o un CAPTCHA (Cloudflare, etc.) | La web ha dicho que no. Saltarlo es acceso no autorizado. El 11/11 el control de seguridad ya bloqueó un intento: no se repite. |
-| Falsear el agente de usuario o imitar un navegador para engañar | Es lo mismo que lo anterior, con otro disfraz. |
+| Falsear el agente de usuario o imitar un navegador para engañar | Es lo mismo que lo anterior, con otro disfraz. Desde el 01/12/2026 lo bloquea antes de ejecutarse `.claude/hooks/sin-agente-falso.mjs`. |
 | VPN o proxy para cambiar de país | Fingir que estamos en otro sitio falsea el dato de acceso desde España y salta los filtros del emisor. |
 | Crear cuentas, iniciar sesión, KYC, conectar wallets, rellenar formularios | Nos haría clientes o usuarios. Exige datos personales y aceptar condiciones. |
 | Decompilar apps o usar API internas que piden token | Es entrar por la puerta de atrás. La API interna de la web de Midas (`api-prod.midas.app`) la denegó el control de seguridad: está fuera de límites. |
@@ -54,7 +54,7 @@ Sí vale:
 - Fichas de tiendas de apps, KID y condiciones en PDF, notas de prensa, GitHub
   público, agregadores gratuitos (CoinGecko, DefiLlama, rwa.xyz).
 
-Herramientas: `curl` con su agente por defecto, Python con `-I` y `pdftotext`,
+Herramientas: `curl` con su agente por defecto, el lector `acceso/leer.mjs` (Chromium con su agente propio), Python con `-I` y `pdftotext`,
 Node `fetch`, Playwright sin trucos de ocultación.
 
 Una regla práctica: **si la respuesta es un 403 o trae `cf-mitigated: challenge`,

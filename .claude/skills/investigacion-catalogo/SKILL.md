@@ -242,6 +242,21 @@ reglas por país, por producto y no solo por plataforma: `admitidos`, `excluidos
 - Los criterios de transparencia 2 y 3 (CNMV y folleto o KID) son referencia de España y,
   fuera de España, no deciden la Selección. El 1 es «se contrata desde tu país».
 
+**Leer fuentes (desde el 01/12/2026):** con el lector estándar
+`RWADAR_CARPETA=<ciclo> node .claude/skills/investigacion-catalogo/acceso/leer.mjs id=URL …`
+(Chromium con su agente propio, sin sesión; copia con hora UTC, HTTP y SHA-256) o
+con `curl` y su agente por defecto. **Nunca** `-A`, `--user-agent`, una cabecera
+`User-Agent` ni un `userAgent` de Playwright: el control del proyecto
+(`.claude/hooks/sin-agente-falso.mjs`, activo en `.claude/settings.json`) bloquea
+esas órdenes antes de ejecutarlas. El 01/12/2026 una sesión comprobó unas webs con
+un agente de navegador falso (solo códigos de respuesta, nada se usó); por eso existe.
+
+**Vigencia (desde el 01/12/2026, Víctor: «extiéndelo mínimo 15 días… Necesitamos
+15 días por lo menos»):** cada oferta vale **15 días** desde su comprobación
+(`vigenciaDias: 15`) y la revisión, `radar.vigenciaDias` (hasta 21; la base lo
+admite desde la migración 41). El catálogo publicado no debe quedar con menos de
+15 días por delante.
+
 Trampas conocidas:
 - **Webs y apps que bloquean** (Cloudflare, bloqueo por país, contenido solo
   con cuenta): no se elude nada. Están prohibidos:
@@ -323,11 +338,19 @@ Informe fechado (`docs/INVESTIGACION-CATALOGO-<fecha>.md`), `docs/INTERNO.md`
 en llano, entrada arriba de `docs/tareas/PARA-CODEX.md` y, para Víctor, un
 resumen corto: qué cambió en las ofertas, qué no entró y por qué, y qué está
 publicado y comprobado. Borra la rama de cerrojo de las noticias
-automáticas (`git push origin --delete claude/cerrojo-ciclo-<fecha>`), también
-si el ciclo se paró a medias. Si da 403 (desde las sesiones suele pasar), dile
-a Víctor que la borre en GitHub › Branches o que lance «Limpiar ramas»
-(`limpiar-ramas.yml`) con `confirmar: BORRAR` e `incluir_cerrojos: si`: si
-se queda, las noticias automáticas de la mañana siguiente se paran.
+automáticas y las ramas ya unidas, también si el ciclo se paró a medias,
+**lanzando tú «Limpiar ramas»** (Víctor, 01/12/2026: «siempre te pasa lo mismo
+lo de la rama… haz lo que sé que sí que puedes»): desde las sesiones
+`git push --delete` y la API de refs dan 403, pero lanzar el flujo sí se puede:
+
+```bash
+gh api -X POST repos/victorJorques/RWADAR/actions/workflows/limpiar-ramas.yml/dispatches \
+  -f ref=main -f 'inputs[confirmar]=BORRAR' -f 'inputs[incluir_cerrojos]=si'
+```
+
+Espera a que acabe y comprueba con `git ls-remote origin 'refs/heads/claude/cerrojo-*'`
+que el cerrojo ya no está. Si se queda, las noticias automáticas de la mañana
+siguiente se paran.
 
 ## Vigía: medido el 13/11/2026
 
