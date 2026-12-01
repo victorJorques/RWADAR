@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Cabecera nítida en el iPhone",
+  "nota": "Ficha de plataforma nítida en el iPhone",
   "revisionAprobada": {
-    "commit": "f61eafa2612a51cf0632b9ac07d66c745a6cc8c9",
-    "contenidoSha256": "sha256:9da824e6207fa75219435274bb790a22d5da269914811b7fcffd689c7d5389ab",
+    "commit": "1a4cb2747f3d02c999514c111060f48cc9d32694",
+    "contenidoSha256": "sha256:3188781cc18ceb06a83e5c89edc9fa34cc098c3126c20b17f110363646cd8eb5",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
