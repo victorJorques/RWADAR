@@ -493,8 +493,9 @@ button { font: inherit; color: inherit; }
 /* Página de campaña: cabecera de la web y ajustes de producción. */
 .saltar { position: absolute; left: -999px; top: 8px; background: var(--senal); color: var(--enSenal); padding: 8px 12px; border-radius: 8px; z-index: 100; }
 .saltar:focus { left: 8px; }
-/* Con RWAdar instalada en el iPhone (barra de estado translúcida), la cabecera deja el hueco de la barra (01/12/2026). */
-.campana-cab { padding-top: env(safe-area-inset-top, 0px); position: sticky; top: 0; z-index: 30; background: rgba(11,10,10,.86); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--bd); }
+/* Con RWAdar instalada en el iPhone (barra de estado translúcida), la cabecera deja el hueco de la barra y es de color
+   sólido, como la de Inicio: semitransparente y difuminada se veía con una sombra bajo la barra (01/12/2026). */
+.campana-cab { padding-top: env(safe-area-inset-top, 0px); position: sticky; top: 0; z-index: 30; background: var(--s0); border-bottom: 1px solid var(--bd); }
 .campana-cab-in { max-width: 1180px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 22px; }
 .campana-cab nav { margin-left: auto; display: flex; gap: 20px; font-size: 14.5px; }
 .campana-cab nav a { color: var(--tx); text-decoration: none; }
