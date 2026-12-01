@@ -6,6 +6,27 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 1 de diciembre de 2026 (63) · Claude · Catálogo 2026-12-01.2 y .3: investigación del 01/12 sin tocar Cartagena 16 · PUBLICADO
+
+- **Orden de Víctor:** «Actualiza RWAdar hoy… [Hausera] no la toques porque está perfecta. Solo quiero que añadas esto…
+  que sigas manteniendo Hausera la primera de inicio, la primera de ofertas, la primera en plataforma». Con su
+  investigación del 01/12 (4 barridos, 144 decisiones).
+- **Hausera la primera en Plataformas:** `PLATAFORMA_DESTACADA` (web) y `destacadaPrimero` (app, `lib/orden-plataformas.js`)
+  hasta el 23/12/2026; sin ella, DTCC (alta de hoy, misma fecha) se ponía delante. Pruebas en la app y en `probar-web.mjs`.
+- **Catálogo** (revisión `c514a0d6`): 92 plataformas y 48 ofertas (31/13/4). Altas: Token City Exchange, URSUS-3 Capital,
+  Progmat, Tribe, Synthesys, Streamex, DTCC, InvestaX y la oferta Spiko Letras del Tesoro Libra (UKTBL, solo Francia).
+  Releídas: Kioicho (a principales), Bondea, CONDA, IROXX con cifras nuevas; TOHKN x3, MilAires, Nomura y Franklin Euro
+  re-fechadas. Liqi (403) conserva su fecha. Cartagena 16 y Hausera, idénticas (comprobado antes y después de aplicar).
+- **.3:** corrige el «Acceso desde España» de UKTBL («No: …» → «No disponible desde España: …»): la ficha lo leía como
+  «Sin comprobar». Ojo para próximas altas: ese valor tiene que empezar por «No disponible…» o «Disponible…».
+- **Noticias del 01/12:** 8 (3 en «Hoy»: Daiwa Kioicho, Progmat, Securitize en MSCI).
+- **Publicado:** PR #261–#264 y el de cierre; «Aplicar catálogo» .2 y .3; «Publicar web» revisión y producción
+  (comprobadas con Playwright a 390 y 1366 px); OTA grupo `fd7a4a6e` con el mismo paso temporal del lockfile que la
+  de esta mañana (#264) y `cross-spawn` 7.1.2 de vuelta en el PR de cierre.
+- **Pendiente:** el catálogo vence el 03/12 (la tarea de la mañana); el vigía ve cifras movidas en Spiko EUR/USD, mTBILL y
+  tres de Brickwise. Quitar las destacadas tras el 23/12. Cerrojo `claude/cerrojo-ciclo-2026-12-01`: ver el resumen final.
+- Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-01.2.md`.
+
 ## 1 de diciembre de 2026 (62) · Claude · Lanzamiento de Cartagena 16 (Hausera): catálogo, Ficha clara, destacada, colaboradoras y medición
 
 - **Orden de Víctor:** lanzar Cartagena 16 con la ficha aprobada «tal cual», en portada, con Hausera en Plataformas,
