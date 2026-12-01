@@ -1528,7 +1528,15 @@ function altaPlataforma(p){const t=typeof ALTA_PLATAFORMA_POR_SLUG!=='undefined'
   f=t&&p&&typeof p.slug==='string'&&Object.hasOwn(t,p.slug)?t[p.slug]:'';
  return typeof f==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(f)?f:''}
 function plataformasPorNombre(a,b){return String(a.n).localeCompare(String(b.n),'es')}
-function plataformasMasNuevasPrimero(a,b){return altaPlataforma(b).localeCompare(altaPlataforma(a))||plataformasPorNombre(a,b)}
+/* Plataforma destacada (01/12/2026, lanzamiento de Cartagena 16; orden de Víctor: «Hausera en primera plana de
+   plataformas» y «sigue manteniéndola la primera en todos los sitios»): Hausera va la primera en «Más nuevas primero»
+   hasta el mismo día que la oferta destacada, aunque otras plataformas entren el mismo día. La app hace lo mismo
+   (lib/orden-plataformas.js). */
+const PLATAFORMA_DESTACADA=Object.freeze({slug:'hausera',hasta:'2026-12-23'});
+function plataformaDestacadaPrimero(a,b){
+ if(new Date().toISOString().slice(0,10)>PLATAFORMA_DESTACADA.hasta)return 0;
+ return (b&&b.slug===PLATAFORMA_DESTACADA.slug?1:0)-(a&&a.slug===PLATAFORMA_DESTACADA.slug?1:0)}
+function plataformasMasNuevasPrimero(a,b){return plataformaDestacadaPrimero(a,b)||altaPlataforma(b).localeCompare(altaPlataforma(a))||plataformasPorNombre(a,b)}
 function setView(v){S2.view=v;['vGrid','vMat'].forEach((id,i)=>{const b=document.getElementById(id),on=(i===0)===(v==='grid');b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false')});render();llevaAResultados({soloMovil:true})}
 
 function render(){

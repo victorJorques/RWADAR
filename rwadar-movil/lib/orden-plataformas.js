@@ -20,11 +20,23 @@ export function altaPlataforma(plataforma, tabla = ALTA_PLATAFORMA_POR_SLUG) {
   return typeof f === 'string' && dia.test(f) ? f : '';
 }
 
-export function compararPlataformasMasNuevas(tabla = ALTA_PLATAFORMA_POR_SLUG) {
-  return (a, b) => altaPlataforma(b, tabla).localeCompare(altaPlataforma(a, tabla))
+/* Plataforma destacada (01/12/2026, lanzamiento de Cartagena 16; orden de Víctor: «Hausera en primera plana de
+   plataformas» y «sigue manteniéndola la primera en todos los sitios»): la primera en «Más nuevas primero» hasta el
+   mismo día que la oferta destacada (lib/destacadas.js), aunque otras plataformas entren el mismo día. */
+export const PLATAFORMA_DESTACADA = Object.freeze({ slug: 'hausera', hasta: '2026-12-23' });
+
+export function destacadaPrimero(a, b, ahora = new Date()) {
+  const d = new Date(ahora);
+  if (!Number.isFinite(d.getTime()) || d.toISOString().slice(0, 10) > PLATAFORMA_DESTACADA.hasta) return 0;
+  return (b?.slug === PLATAFORMA_DESTACADA.slug ? 1 : 0) - (a?.slug === PLATAFORMA_DESTACADA.slug ? 1 : 0);
+}
+
+export function compararPlataformasMasNuevas(tabla = ALTA_PLATAFORMA_POR_SLUG, ahora = new Date()) {
+  return (a, b) => destacadaPrimero(a, b, ahora)
+    || altaPlataforma(b, tabla).localeCompare(altaPlataforma(a, tabla))
     || String(a?.nombre || '').localeCompare(String(b?.nombre || ''), 'es');
 }
 
-export function ordenarPlataformasMasNuevas(plataformas, tabla = ALTA_PLATAFORMA_POR_SLUG) {
-  return (Array.isArray(plataformas) ? plataformas : []).slice().sort(compararPlataformasMasNuevas(tabla));
+export function ordenarPlataformasMasNuevas(plataformas, tabla = ALTA_PLATAFORMA_POR_SLUG, ahora = new Date()) {
+  return (Array.isArray(plataformas) ? plataformas : []).slice().sort(compararPlataformasMasNuevas(tabla, ahora));
 }

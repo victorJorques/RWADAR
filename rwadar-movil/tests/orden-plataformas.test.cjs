@@ -59,3 +59,18 @@ test('la lista de plataformas de la app usa ese orden', () => {
   assert.match(app, /import \{ ordenarPlataformasMasNuevas \} from '\.\/lib\/orden-plataformas';/);
   assert.match(app, /const visibles = useMemo\(\(\) => \{[\s\S]{0,200}return ordenarPlataformasMasNuevas\(radar\.filter\(/);
 });
+
+test('Hausera, la primera hasta el 23/12/2026 aunque entren otras el mismo día (después, el orden normal)', () => {
+  const tabla = { hausera: '2026-12-01', binance: '2026-12-01', alfa: '2026-12-01', vieja: '2026-09-21' };
+  const lista = [{ slug: 'vieja', nombre: 'Vieja' }, { slug: 'alfa', nombre: 'Alfa' }, { slug: 'binance', nombre: 'Binance' },
+    { slug: 'hausera', nombre: 'Hausera' }];
+  assert.deepEqual(o.ordenarPlataformasMasNuevas(lista, tabla, new Date('2026-12-01T10:00:00Z')).map((p) => p.slug),
+    ['hausera', 'alfa', 'binance', 'vieja']);
+  assert.deepEqual(o.ordenarPlataformasMasNuevas(lista, tabla, new Date('2026-12-23T22:00:00Z')).map((p) => p.slug)[0], 'hausera');
+  assert.deepEqual(o.ordenarPlataformasMasNuevas(lista, tabla, new Date('2026-12-24T08:00:00Z')).map((p) => p.slug),
+    ['alfa', 'binance', 'hausera', 'vieja']);
+  const web = fs.readFileSync(path.join(RAIZ, '..', 'rwadar-site', 'assets', 'rwadar-20260820.js'), 'utf8');
+  assert.match(web, /const PLATAFORMA_DESTACADA=Object\.freeze\(\{slug:'hausera',hasta:'2026-12-23'\}\);/);
+  assert.equal(o.PLATAFORMA_DESTACADA.hasta, '2026-12-23');
+  assert.match(web, /function plataformasMasNuevasPrimero\(a,b\)\{return plataformaDestacadaPrimero\(a,b\)\|\|/);
+});
