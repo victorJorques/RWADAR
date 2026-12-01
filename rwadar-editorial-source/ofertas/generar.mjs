@@ -91,7 +91,13 @@ function validar(spec, catalogo) {
   return { errores, sinImagen, porSlug };
 }
 
-const altDe = (f, foto) => `${ETIQUETA_OBLIGATORIA} de ${foto ? foto.concepto : f.concepto}` +
+/* Render oficial (01/12/2026, Hausera: «Es necesario que se use alguno de los oficiales que os hicimos llegar»): la
+   imagen es la del promotor, no una generada por RWAdar; el texto lo dice así. */
+const esOficial = foto => !!(foto && fotos.modelos[foto.modelo] && fotos.modelos[foto.modelo].oficial === true);
+const altDe = (f, foto) => esOficial(foto)
+  ? `${ETIQUETA_OBLIGATORIA} con ${foto.concepto}. Pasos: ` +
+    `${f.pasos.map(p => p.charAt(0).toLowerCase() + p.slice(1)).join('; ')}. Es la imagen del proyecto, no una foto.`
+  : `${ETIQUETA_OBLIGATORIA} de ${foto ? foto.concepto : f.concepto}` +
   `${foto ? ', imagen generada con IA' : ''}. Pasos: ` +
   `${f.pasos.map(p => p.charAt(0).toLowerCase() + p.slice(1)).join('; ')}. No es una foto del activo real.`;
 
@@ -173,7 +179,8 @@ try {
       slug: f.slug, categoria, archivo, ancho: FICHA_ANCHO, alto: FICHA_ALTO, bytes: webp.length,
       hashSha256: crypto.createHash('sha256').update(webp).digest('hex'),
       alt: altDe(f, foto), concepto: foto ? foto.concepto : f.concepto, pasos: f.pasos, ...(f.lugar ? { lugar: f.lugar } : {}),
-      ...(foto ? { origen: 'foto-generada', modelo: fotos.modelos[foto.modelo].nombre } : { origen: 'dibujo-propio', escena: f.escena }),
+      ...(esOficial(foto) ? { origen: 'render-oficial', modelo: fotos.modelos[foto.modelo].nombre }
+        : foto ? { origen: 'foto-generada', modelo: fotos.modelos[foto.modelo].nombre } : { origen: 'dibujo-propio', escena: f.escena }),
       revisadoEl: spec.revisadoEl,
     });
     if (HOJA) miniaturas.push(await sharp(png).resize(640, 440).png().toBuffer());
