@@ -29,6 +29,7 @@ const FUENTES_POR_FICHA = Object.freeze({
   'oferta-fotovoltaica-greenpoint.webp': require('../assets/ofertas-editoriales/oferta-fotovoltaica-greenpoint.webp'),
   'oferta-franklin-onchain-euro-liquidity.webp': require('../assets/ofertas-editoriales/oferta-franklin-onchain-euro-liquidity.webp'),
   'oferta-groma-real-estate-trust.webp': require('../assets/ofertas-editoriales/oferta-groma-real-estate-trust.webp'),
+  'oferta-hausera-cartagena-16.webp': require('../assets/ofertas-editoriales/oferta-hausera-cartagena-16.webp'),
   'oferta-hsbc-hkd-money-fund-class-sd.webp': require('../assets/ofertas-editoriales/oferta-hsbc-hkd-money-fund-class-sd.webp'),
   'oferta-hwk-1365-zukunftsanleihe.webp': require('../assets/ofertas-editoriales/oferta-hwk-1365-zukunftsanleihe.webp'),
   'oferta-kraken-xstocks.webp': require('../assets/ofertas-editoriales/oferta-kraken-xstocks.webp'),

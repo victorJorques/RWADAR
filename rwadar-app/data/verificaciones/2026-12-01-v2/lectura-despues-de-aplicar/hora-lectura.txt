@@ -1,0 +1,2 @@
+Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-01T10:49:32Z – 2026-12-01T10:49:35Z
+Resultado: {"revision":["7b90eb12-df0b-d93a-3540-18c979d2a145"],"plataformas":84,"ofertas":47,"colecciones":{"principales":29,"secundario":13,"en_camino":5},"descartadas":["artex-global-markets","domoblock","goldfinch","realt","toucan-protocol"],"verificadaEl":["2026-11-27","2026-11-28","2026-11-26","2026-11-29","2026-12-01"]}

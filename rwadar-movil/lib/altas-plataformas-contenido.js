@@ -42,6 +42,7 @@ export const ALTA_PLATAFORMA_POR_SLUG = {
   "hashkey-rwa": "2026-11-27",
   "hastra": "2026-11-27",
   "hator": "2026-11-26",
+  "hausera": "2026-12-01",
   "hsbc": "2026-11-27",
   "hwk-1365": "2026-11-27",
   "inx": "2026-09-21",

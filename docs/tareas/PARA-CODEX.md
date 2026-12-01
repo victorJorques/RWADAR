@@ -6,6 +6,26 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 1 de diciembre de 2026 (62) · Claude · Lanzamiento de Cartagena 16 (Hausera): catálogo, Ficha clara, destacada, colaboradoras y medición
+
+- **Orden de Víctor:** lanzar Cartagena 16 con la ficha aprobada «tal cual», en portada, con Hausera en Plataformas,
+  la notificación y la medición. Sin agentes (orden a mitad de ciclo).
+- **Catálogo `2026-12-01`** (revisión `7b90eb12`): 84 plataformas y 47 ofertas (29/13/5). Altas: Hausera y Cartagena 16
+  (en camino). Radar 158/158 (Pruv sustituida por su página regulatoria; Axiology con comprobaciones nuevas).
+- **Ficha clara** en `/campanas/cartagena-16/` (web) y dentro de la app (`componentes/FichaPropia.js`, vista web). Viene
+  del paquete del piloto (`hausera-cartagena16-piloto/lanzamiento`, reconstruido del historial; comparado con el PDF).
+- **Destacada** (`OFERTA_DESTACADA` en la web y `lib/destacadas.js` en la app, hasta el 23/12/2026) y **Empresas
+  colaboradoras** (pie de la web y `componentes/Colaboradoras.js`; Transparencia comercial §5).
+- **Medición:** Cloudflare Web Analytics cuenta `/campanas/cartagena-16/` y las páginas puente `/ir/cartagena-16/` y
+  `/ir/cartagena-16-app/` (llevan a Hausera con sus UTM). La medición propia del piloto (migración 40, `/api/medir`,
+  panel interno) **sigue sin aplicar**: necesita orden expresa de Víctor.
+- **CI:** `cross-spawn` 7.1.2 en la app (aviso crítico del 01/12; 3 líneas del lockfile).
+- **Pendiente:** el catálogo vence el 03/12 (ofertas del 26/11): la tarea de la mañana lo preparará. Quitar la Destacada
+  después del 23/12. Confirmar con Hausera los `utm_content` (`web-a`, `app-a`).
+- Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-01.md`.
+
+---
+
 ## 29 de noviembre de 2026 (61) · Claude · Catálogo 2026-11-29: investigación V4, 2 ofertas y 4 plataformas, noticias y gráfico · PUBLICADO
 
 - **Orden de Víctor:** «Actualización de hoy de Rwadar, ya sabes que hacer lo de siempre… usa solo tu uso no uses

@@ -1,9 +1,9 @@
 {
   "versionEsquema": 1,
   "nota": "Datos editoriales de RWAdar para la tarjeta y la ficha: puntos fuertes comprobados, textos cortos y dos de las cinco comprobaciones de transparencia (las otras tres se calculan con el catálogo). No es una recomendación de inversión. Se revisa en cada ciclo del catálogo: una oferta cuya verificadaEl no coincida con la del catálogo no enseña nada de esto.",
-  "revisadoEl": "2026-11-29",
-  "lote": "2026-11-29",
-  "revisionCatalogo": "6d2d5a66-4124-58b6-9869-933fcbc1ec8b",
+  "revisadoEl": "2026-12-01",
+  "lote": "2026-12-01",
+  "revisionCatalogo": "7b90eb12-df0b-d93a-3540-18c979d2a145",
   "revision": {
     "evaluacion": "workflow «criterios-documentacion» (2 evaluadores y 1 escéptico por oferta con algún sí, 03/11/2026)",
     "decision": "Claude como CEO, con Víctor (03/11/2026)"
@@ -1489,6 +1489,39 @@
           "fuente": {
             "titulo": "Nomura Securities · Landport",
             "url": "https://www.nomura.co.jp/sto/st12/"
+          }
+        }
+      ]
+    },
+    "hausera-cartagena-16": {
+      "verificadaEl": "2026-12-01",
+      "anadidaEl": "2026-12-01",
+      "supervisada": {
+        "cumple": false,
+        "motivo": "Hausera (HOLDTX SPAIN, S.L.) dice no ser empresa de servicios de inversión; la emisión la inscribe Ursus-3 Capital A.V. como entidad de registro, y la CNMV no revisa el documento.",
+        "fuente": {
+          "titulo": "Hausera · Condiciones generales",
+          "url": "https://hausera.io/terms/"
+        },
+        "consultadaEl": "2026-12-01"
+      },
+      "documentoEspana": {
+        "cumple": false,
+        "motivo": "Hay documento de emisión público, pero no es un folleto ni un KID: la emisión está exenta de folleto y la CNMV no lo ha revisado.",
+        "fuente": {
+          "titulo": "Hausera · documento de emisión de Cartagena 16",
+          "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj"
+        },
+        "consultadaEl": "2026-12-01"
+      },
+      "minimoCorto": "Desde 100 € · preventa el 16/12",
+      "salidaCorta": "Al vender el edificio, sin fecha fija",
+      "puntos": [
+        {
+          "texto": "Los inversores cobran antes que Hausera",
+          "fuente": {
+            "titulo": "Hausera · documento de emisión §3.4",
+            "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj"
           }
         }
       ]

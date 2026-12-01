@@ -367,6 +367,26 @@
       "revisadoEl": "2026-11-26"
     },
     {
+      "slug": "hausera-cartagena-16",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-hausera-cartagena-16.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 83978,
+      "hashSha256": "e62e8b1ebd925eb4ed6a66c8f784011db54f1ddae768bed1b2a736c86054896a",
+      "alt": "Ilustración editorial de un edificio blanco de apartamentos con piscina cerca del mar en la costa de Murcia, imagen genérica; no el del proyecto, que hoy es un solar, imagen generada con IA. Pasos: reservas en la preventa; se construye y se vende; cobras al vender el edificio. No es una foto del activo real.",
+      "concepto": "un edificio blanco de apartamentos con piscina cerca del mar en la costa de Murcia, imagen genérica; no el del proyecto, que hoy es un solar",
+      "pasos": [
+        "Reservas en la preventa",
+        "Se construye y se vende",
+        "Cobras al vender el edificio"
+      ],
+      "lugar": "Playa Honda · Cartagena",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-11-26"
+    },
+    {
       "slug": "hsbc-hkd-money-fund-class-sd",
       "categoria": "Tesoro y fondos",
       "archivo": "oferta-hsbc-hkd-money-fund-class-sd.webp",
