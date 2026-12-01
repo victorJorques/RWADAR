@@ -6,6 +6,16 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 1 de diciembre de 2026 (66) · Claude · Cabecera nítida en el iPhone (Ficha clara y fichas fijas)
+
+- Víctor (captura del iPhone, 19:39): «Se sigue viendo mal, dale más margen con lo de arriba o quita la distorsión».
+  El iPhone (PWA con barra translúcida) desenfoca una franja algo más alta que la barra de estado; la cabecera caía
+  dentro. Ahora el margen superior es la barra × 1,7 (`calc(env(safe-area-inset-top,0px) * 1.7)`) en
+  `campana-cartagena16-20261127.css` (`.campana-cab`, fondo liso) y `fichas-20261022.css` (`body`). Sin barra
+  (ordenador, Android) el margen es 0: nada cambia allí.
+- Comprobado con Chromium (iPhone 13 y zona segura simulada de 47 px): margen 79,9 px, logo a 92 px del borde.
+  `npm test` 386/386.
+
 ## 1 de diciembre de 2026 (65) · Claude · Compartir, vigencia de 15 días (preparada), control del agente falso y ramas
 
 - **Compartir** (Víctor: «que se pueda compartir… por WhatsApp, por correo, como por enlace… en todas las plataformas y

@@ -495,7 +495,9 @@ button { font: inherit; color: inherit; }
 .saltar:focus { left: 8px; }
 /* Con RWAdar instalada en el iPhone (barra de estado translúcida), la cabecera deja el hueco de la barra y es de color
    sólido, como la de Inicio: semitransparente y difuminada se veía con una sombra bajo la barra (01/12/2026). */
-.campana-cab { padding-top: env(safe-area-inset-top, 0px); position: sticky; top: 0; z-index: 30; background: var(--s0); border-bottom: 1px solid var(--bd); }
+/* El margen es la barra y un 70 % más: el iPhone desenfoca una franja algo más alta que la barra (captura del 01/12, 19:39).
+   Sin barra (ordenador, Android), 0. */
+.campana-cab { padding-top: calc(env(safe-area-inset-top, 0px) * 1.7); position: sticky; top: 0; z-index: 30; background: var(--s0); border-bottom: 1px solid var(--bd); }
 .campana-cab-in { max-width: 1180px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 22px; }
 .campana-cab nav { margin-left: auto; display: flex; gap: 20px; font-size: 14.5px; }
 .campana-cab nav a { color: var(--tx); text-decoration: none; }
