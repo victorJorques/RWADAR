@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "El radar de Inicio en todas las páginas",
+  "nota": "Cabecera sólida en la Ficha clara",
   "revisionAprobada": {
-    "commit": "7dfb92ebcde87d9bd605516b0f20e25df5b8e18e",
-    "contenidoSha256": "sha256:2f717430d33257cdd111216153139796dbb8207003e047d176dc968a1a0024bc",
+    "commit": "52c6a29181732b8c3a296d1ee27bb0f025306032",
+    "contenidoSha256": "sha256:f6d63e62f5285bf50e33634d90ad1ee626646c084250fad4d5be6deab7ee5e55",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
