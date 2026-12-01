@@ -1,0 +1,54 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "5d64d6f2-cdba-d7db-2881-86c210a73a66",
+  "hash": "5d64d6f2cdbad7db288186c210a73a66fd0ba8f3d6876e267cfdad6e0a3b6a32",
+  "revisionAnterior": "7b90eb12-df0b-d93a-3540-18c979d2a145",
+  "hashRevisionAnterior": "7b90eb12df0bd93a354018c979d2a1456614757e52c71a4fde0e6d79f95aca46",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-01.2-v2/lectura-publica/",
+  "etiqueta": "2026-12-01.2",
+  "fechaRadar": "2026-12-01",
+  "revisionDocumental": "2026-12-01",
+  "plataformas": 92,
+  "ofertas": 48,
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "vigenciaDias": 7,
+  "venceTrasEl": "2026-12-03",
+  "nuevasAltas": 1,
+  "ofertasAltas": [
+    "spiko-letras-del-tesoro-libra"
+  ],
+  "plataformasAltas": [
+    "token-city",
+    "progmat",
+    "tribe",
+    "synthesys",
+    "streamex",
+    "dtcc",
+    "investax",
+    "ursus-3-capital"
+  ],
+  "ofertasReleidas": [
+    "mufg-realty-token-kioicho",
+    "bondea-vph-riga-vi",
+    "conda-devolo-bono-2026",
+    "superstate-invesco-iroxx",
+    "tohkn-iber1",
+    "tohkn-mmlti1",
+    "tohkn-rncrrev",
+    "raiz-milaires-devoto",
+    "nomura-landport-tokai-obu-yokohama-sugita",
+    "franklin-onchain-euro-liquidity"
+  ],
+  "retiradas": 0,
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

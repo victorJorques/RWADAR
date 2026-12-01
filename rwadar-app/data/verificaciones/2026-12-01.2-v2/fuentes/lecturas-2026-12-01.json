@@ -1,0 +1,250 @@
+{
+ "axiology-bonds": {
+  "url": "https://tss.axiology.xyz/bonds",
+  "horaUtc": "2026-12-01T12:35:16Z",
+  "http": 200,
+  "archivo": "fuentes/axiology-bonds.txt",
+  "sha256": "ad47983a131a234cf0caeb336dd6b960acc056f34267e9d290802eff7ccd2923",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-01T09:13:37Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-duk.txt",
+  "sha256": "c90c9389bcf623213a232fbbf95b53aca5560d10a086de04daa8f3767bb4b152",
+  "nota": "respuestas plegadas leídas con Chromium, sin sesión (lectura a mano del radar de hoy: 2026-12-01-v2/radar-manual/bondea-duk.txt)"
+ },
+ "bondea-projektai": {
+  "url": "https://bondea.lt/lt/projektai",
+  "horaUtc": "2026-12-01T12:33:47Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-projektai.txt",
+  "sha256": "9d41241dbf20ac4ea1696901b6107f33b6ffe6bf0e238c3a9215870474124629",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-riga-vi": {
+  "url": "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas",
+  "horaUtc": "2026-12-01T12:35:23Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-riga-vi.txt",
+  "sha256": "c0224d1b3a3ee27554150d3fe2d3c8a2bd516deceb8095681a3199d3bdf31113",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-finance": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
+  "horaUtc": "2026-12-01T12:39:56Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-finance.txt",
+  "sha256": "bd0c8d569ada953fd4b00d7210ce594d87e5161be3b37cd5ad89266ad6f71c04",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-sicav": {
+  "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+  "horaUtc": "2026-12-01T12:40:02Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-sicav.txt",
+  "sha256": "c6f73c81433a72e9f5bb5a56e82624f2c9ea673dbcf082038868317341cee283",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "conda-campaign": {
+  "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+  "horaUtc": "2026-12-01T12:34:53Z",
+  "http": 200,
+  "archivo": "fuentes/conda-campaign.txt",
+  "sha256": "81d8288e6ab2eb0305fbfff0279798a91133072ac16adf484e3e8285d3cb01da",
+  "nota": "texto visible con Chromium, sin sesión; 1 nombre de inversor retirado"
+ },
+ "conda-kampagne": {
+  "url": "https://conda-capital.com/kampagnen/devolo-solutions-gmbh-anleihe",
+  "horaUtc": "2026-12-01T12:34:58Z",
+  "http": 200,
+  "archivo": "fuentes/conda-kampagne.txt",
+  "sha256": "81d8288e6ab2eb0305fbfff0279798a91133072ac16adf484e3e8285d3cb01da",
+  "nota": "texto visible con Chromium, sin sesión; 1 nombre de inversor retirado"
+ },
+ "daiwa-kioicho": {
+  "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+  "horaUtc": "2026-12-01T12:35:29Z",
+  "http": 200,
+  "archivo": "fuentes/daiwa-kioicho.txt",
+  "sha256": "e91965c3c986acfe080389fec6acd36f7e4ce5ebc837a0a28cfb28d78ba3ba9c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "daiwa-kioicho-pdf": {
+  "url": "https://www.daiwa.jp/content/dam/daiwasecurities/products/securitytoken/pdf/mufg_kioicho.pdf",
+  "horaUtc": "2026-12-01T12:31:16Z",
+  "http": 200,
+  "archivo": "fuentes/daiwa-kioicho-pdf.txt",
+  "sha256": "a00b6d9c256019de40fe7fd833a33e056dde465f67be48258d42a4a792f24cea",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "daiwa-st": {
+  "url": "https://www.daiwa.jp/products/securitytoken/",
+  "horaUtc": "2026-12-01T12:31:15Z",
+  "http": 200,
+  "archivo": "fuentes/daiwa-st.txt",
+  "sha256": "89484cbb43e3c5f9bd35e4d73132d795aa77a76b31951e710a2f3d29bda1dac2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "franklin-euro": {
+  "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund",
+  "horaUtc": "2026-12-01T12:34:20Z",
+  "http": 200,
+  "archivo": "fuentes/franklin-euro.txt",
+  "sha256": "186a0330619bee157bea24eea100fe2268c74f0e914d08c2a1fc1e90fc195fcb",
+  "nota": "texto visible con Chromium, sin sesión; citas de dos directivos retiradas (nombres)"
+ },
+ "nomura-st12": {
+  "url": "https://www.nomura.co.jp/sto/st12/",
+  "horaUtc": "2026-12-01T12:34:14Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-st12.txt",
+  "sha256": "43c6d29e14fbdb8a0f91aeda5ac733bd1952ef4b3b34eea01b05a7f3ab3e3bf2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-sto": {
+  "url": "https://www.nomura.co.jp/sto/",
+  "horaUtc": "2026-12-01T12:35:35Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-sto.txt",
+  "sha256": "79df97b636ee0188e5fb5ae816c897fcc2790f1e21f8b2874443bfdd5a134a95",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nyala-esecurities": {
+  "url": "https://www.nyala.de/en/products/electronic-securities",
+  "horaUtc": "2026-12-01T12:35:40Z",
+  "http": 200,
+  "archivo": "fuentes/nyala-esecurities.txt",
+  "sha256": "21102d5f06538c5115c34a61e4521ca9b27eed682dc6c08a446348b2f1de289b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "raiz-faqs": {
+  "url": "https://raiz.finance/faqs",
+  "horaUtc": "2026-12-01T12:35:02Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-faqs.txt",
+  "sha256": "14ee2cac4b3a5851a54c6e4a10741f918023d982f01c71fb2bb1c86cf23398d4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "raiz-marco-legal": {
+  "url": "https://raiz.finance/marco-legal",
+  "horaUtc": "2026-12-01T12:35:06Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-marco-legal.txt",
+  "sha256": "3cd4d1416bc8d1c6843f1ef77525b1ed4bdae076a7644d1ec7cbc1b07b992708",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "raiz-milaires": {
+  "url": "https://raiz.finance/proyectos/milaires",
+  "horaUtc": "2026-12-01T12:35:11Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-milaires.txt",
+  "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "raiz-proyectos": {
+  "url": "https://raiz.finance/proyectos",
+  "horaUtc": "2026-12-01T12:34:06Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-proyectos.txt",
+  "sha256": "be279cbeb1a58552428c8f0fd8755da2245e0437d87cf04d7f8742dd6f6a4620",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-availability": {
+  "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+  "horaUtc": "2026-12-01T12:36:47Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-availability.txt",
+  "sha256": "f158b2d98ef3d9951fdc142afd1f8fb20662a4c1e039cdd586e0fc5e6c900783",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-kid-uktbl-es": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+  "horaUtc": "2026-12-01T12:37:16Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-kid-uktbl-es.txt",
+  "sha256": "9a861ff7e31e53d131192b097eb84d820d06b21ff82ff79e0fb534a18a89cc94",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "spiko-onboarding": {
+  "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+  "horaUtc": "2026-12-01T12:37:22Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-onboarding.txt",
+  "sha256": "8ed7b1d84cf65590c43e1c2d522de11ca6dc19cbc4f24d718bf8d262b52145f1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-prospectus": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+  "horaUtc": "2026-12-01T12:37:17Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-prospectus.txt",
+  "sha256": "6483c5df447b4d037b3478676224d6c8717bd69f24d6df9c535dba1403c88ae9",
+  "nota": "PDF público, texto con pdftotext; extracto: portada, sección del compartimento UK T-Bills y tabla de su clase GBP (el folleto completo nombra a los administradores)"
+ },
+ "spiko-tbills-docs": {
+  "url": "https://docs.spiko.io/documentation/product_overview/tbills/spiko_MMFs/",
+  "horaUtc": "2026-12-01T12:36:52Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-tbills-docs.txt",
+  "sha256": "05f3a0306ff5da17c132f888188e138d3d33df442a24cdd987d9924f4b4711d6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-uktbl-data": {
+  "url": "https://data.spiko.io/uktbl/",
+  "horaUtc": "2026-12-01T12:36:42Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-uktbl-data.txt",
+  "sha256": "fad09525dcdd3bcba0cd240a74b3f27708fe809d4b78e8790f143a0bc060281d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "superstate-iroxx": {
+  "url": "https://superstate.com/assets/iroxx",
+  "horaUtc": "2026-12-01T12:31:35Z",
+  "http": 200,
+  "archivo": "fuentes/superstate-iroxx.txt",
+  "sha256": "5c60d2643d30f6d75947c9351ce66b2e7c7fcf2d4b1e040839efc441642cc275",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-iber1-en": {
+  "url": "https://www.tohkn.com/en/issuances/iber1",
+  "horaUtc": "2026-12-01T12:35:49Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-iber1-en.txt",
+  "sha256": "c8356b7f1c24887c7aead27bdd727ec2520014e99caf5dcb339ab1d9bdfec7ff",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-issuances": {
+  "url": "https://www.tohkn.com/en/issuances",
+  "horaUtc": "2026-12-01T12:35:45Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-issuances.txt",
+  "sha256": "1b619c180a50298c17b2a37fd15a0b90ca3476bbb42ac9ea17613df0e7870433",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-mmlti1": {
+  "url": "https://www.tohkn.com/en/issuances/mmlti1",
+  "horaUtc": "2026-12-01T12:33:56Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-mmlti1.txt",
+  "sha256": "d9dc9721b8eb64cec6d340dc0c8fc37f7599cb541d97287eb357955c1a370a1c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-rncrrev-en": {
+  "url": "https://www.tohkn.com/en/issuances/rncrrev",
+  "horaUtc": "2026-12-01T12:35:54Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-rncrrev-en.txt",
+  "sha256": "693c34fa984cf061903716a4601cebc232a619fdc32d3bab970084888fa3b781",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-terms": {
+  "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+  "horaUtc": "2026-12-01T12:35:58Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-terms.txt",
+  "sha256": "e100d17b61a6d6ab1c2a0323cdb15c60eb20d170e21f767aeb7335da5fe598ce",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

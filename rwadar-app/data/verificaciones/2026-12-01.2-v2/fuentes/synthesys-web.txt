@@ -1,0 +1,140 @@
+Home
+Products
+Resources
+Company
+Speak with us
+Financial Market Infrastructure For the Tokenized Economy
+
+Connect to the global tokenized economy through a single API for order management, NAV data and manage compliant flows across subscription to settlement. 
+
+Book a demo →
+80+
+Tokenized Funds
+100%
+Historical Uptime
+20+
+Supported Currencies
+[ SYNTHESYS NETWORK ]
+Fully adapted for next generation financial markets
+
+Synthesys Network API is the default way to build alongside tokenized funds, powering different asset classes to adapt to your needs. 
+
+Learn More →
+01
+Every asset class, one API
+Register investors, pull live NAV, place subscription orders, and track settlement through a single endpoint. When a new fund joins the network, it goes live for every connected distributor instantly.
+02
+Network-level compliance
+Orders carry verified KYC and AML status before they move, and every settlement is written on-chain creating an immutable ledger that eliminates manual reconciliation risk.
+03
+Real-time fund data, standardized
+Receive live NAV, real-time order status, fact sheets and compliance logs in a single standard from different fund managers.
+04
+Get to market faster
+Launch and scale tokenized fund products with lower operational overhead using embedded components and REST-compatible messaging to drop straight into your existing stack.
+[ CONNECTIVITY ]
+One API. Every tokenised asset.
+
+Plug into tokenised equities and funds from leading issuers and fund managers, without building each integration yourself.
+
+Without Synthesys
+With Synthesys
+[ SUPPLY ]
+Tokenised Equities
+Us & global stocks
+Tokenised Funds
+Money market, ETFs, private funds
+Other Assets
+Bonds, commodities, real-world assets
+ETFs
+Index funds & thematic ETFs
+Synthesys Network
+Interoperable Distribution Layer
+[ DISTRIBUTION ]
+Trading Platforms
+Integrate tokenized assets into your platform
+Financial Institutions
+Build and manage tokenized assets
+Brokers
+Connect investors to tokenised assets
+Fund Managers
+Expand fund distribution
+Better pricing
+Access multiple issuer
+Bigger market reach
+Broader liquidity access
+[ BUILT FOR ]
+Both sides of the market. One unified standard.
+
+Whether you are issuing tokenized funds, or distributing them, seamlessly integrating into Synthesys Network APIs without disruption to your existing infrastructure.
+
+Learn More →
+Neobanks & Fintechs
+Embed tokenized fund products directly into your interface. Network API handles the fund connectivity, compliance logic, and backend settlement.
+Fund managers
+List your fund once to reach every distributor on the network. Eliminate the need to build and maintain bespoke pipelines for every single partner.
+Wealth platforms
+Offer tokenized funds seamlessly alongside traditional assets. Pull live NAV, historical performance, and compliance status directly from the network.
+Fund administrators
+Replace fragmented, bilateral data feeds with a single, standardized pipeline for order flow, compliance events, and final settlement.
+[ DEVELOPERS ]
+Integrate in a sprint,
+not a roadmap.
+Request for docs →
+
+Network API pairs REST ease with SWIFT-compatible messaging. Build against clean, predictable schemas that look identical across every fund manager. Test in the sandbox, ship when you're ready.
+
+bash
+1
+# Place a subscription order on any fund in the network
+2
+ 
+3
+curl https://api.synthesys.co/v1/orders \
+4
+  -H "Authorization: Bearer $API_KEY" \
+5
+  -d '{
+6
+    "fund": "fund_a_class_i",
+7
+    "investor": "inv_8f21",
+8
+    "type": "subscription",
+9
+    "amount": 250000,
+10
+    "currency": "USD"
+11
+}'
+12
+ 
+13
+# → compliance checked, routed, accepted on-chain
+14
+{ "status": "processing", "nav": 1.0427 } 
+[ THE FULL STACK ]
+The full stack, if you need it
+Native Tokenization
+
+Mint, built in collaboration with Chainlink, enables programmatic management of on-chain registry simplifying issuance, NAV publication, subscriptions, and redemptions natively onto a digital ledger.
+
+Learn More →
+DeFi Composability
+
+Extend regulated fund exposure into DeFi. ZODIAC issues NAV-accreting tokens backed 1:1 by funds on the network, so compliant capital can access permissionless protocols without leaving the regulatory perimeter. 
+
+Learn More →
+Ready to distribute tokenized funds?
+
+Talk to our team. We'll guide you through the Network API integration, introduce you to live fund managers on the network, and show you what onboarding looks like for your platform.
+
+Book a demo →
+Company
+About
+Blog
+Careers
+Find us
+support@synthesys.co
+© 2026 Synthesys. All rights reserved.
+Synthesys is a technology provider. Nothing on this site constitutes an offer to sell or a solicitation to buy any security, or investment advice.

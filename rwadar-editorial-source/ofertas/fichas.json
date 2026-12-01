@@ -635,6 +635,18 @@
     "Cobras al vender el edificio"
    ],
    "concepto": "un edificio de apartamentos turísticos junto al mar"
+  },
+  {
+   "slug": "spiko-letras-del-tesoro-libra",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "Reino Unido",
+   "pasos": [
+    "Abres cuenta con KYC",
+    "Compras participaciones",
+    "Pides el reembolso"
+   ],
+   "concepto": "un fondo monetario genérico que compra letras del Tesoro británico"
   }
  ]
 }

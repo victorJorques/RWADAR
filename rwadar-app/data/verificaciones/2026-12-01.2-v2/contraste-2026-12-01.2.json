@@ -1,0 +1,47 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-01",
+  "etiqueta": "2026-12-01.2",
+  "revisionAnterior": "7b90eb12-df0b-d93a-3540-18c979d2a145",
+  "revisionNueva": "5d64d6f2-cdba-d7db-2881-86c210a73a66",
+  "decision": "Orden de la dirección del 01/12/2026: «Actualiza RWAdar hoy… solo quiero que añadas esto, pero que sigas manteniendo Hausera la primera… y que no toques nada de lo que ya hemos realizado». Entran las plataformas y la oferta de la investigación del día que pasan sus fuentes primarias leídas hoy y se releen 10 ofertas publicadas; Cartagena 16 y Hausera quedan idénticas y Cartagena 16 sigue la primera.",
+  "archivos": {
+    "altas.json": "bb0aeffd7b59eccb5dc23ebae30cfb8f5374f9bd4cfbf00ad06eb21792c4453a",
+    "fuentes/lecturas-2026-12-01.json": "a6d1a53180ae227002013c9caf6c01a6a334e1f8c7f6a893188d5df9ec719bc1",
+    "fuentes/lecturas-plataformas.json": "5481dd06bf4c1c188e3d9e776d5a0ce8cc5042ab96277ecabd2cc7ff39119557"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "token-city",
+      "progmat",
+      "tribe",
+      "synthesys",
+      "streamex",
+      "dtcc",
+      "investax",
+      "ursus-3-capital"
+    ],
+    "ofertas": [
+      "spiko-letras-del-tesoro-libra"
+    ]
+  },
+  "actualizaciones": [
+    "mufg-realty-token-kioicho",
+    "bondea-vph-riga-vi",
+    "conda-devolo-bono-2026",
+    "superstate-invesco-iroxx",
+    "tohkn-iber1",
+    "tohkn-mmlti1",
+    "tohkn-rncrrev",
+    "raiz-milaires-devoto",
+    "nomura-landport-tokai-obu-yokohama-sugita",
+    "franklin-onchain-euro-liquidity"
+  ],
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-01T12:27:24Z – 2026-12-01T12:27:28Z"
+}

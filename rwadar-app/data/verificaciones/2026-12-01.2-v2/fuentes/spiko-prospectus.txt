@@ -1,0 +1,53 @@
+Société d'Investissement à Capital Variable à compartiments
+Open-Ended Investment Company with Sub-Funds
+
+    Spiko US T-Bills Money Market Fund (USTBL)
+    Spiko EU T-Bills Money Market Fund (EUTBL)
+    Spiko UK T-Bills Money Market Fund (UKTBL)
+    Spiko Amundi Overnight Swap Fund (SAFO)
+
+
+
+
+Prospectus – Articles of Association
+[…]
+services provided by these various intermediaries, and on the breakdown of transaction volumes. The Broker Committee
+approves any updates to the list of authorized intermediaries.
+
+                                3.2.3.       SPIKO UK T-BILLS MONEY MARKET FUND
+
+                                                  ISIN code
+
+GBP Share: FR0014012MN7
+EUR Share: FR0014012MO5
+
+                                                  Accounting currency
+
+Pound Sterling (GBP)
+[…]
+                                                  Where and how the net asset value is published or communicated
+
+www.twentyfirstcapital.com and www.spiko.io
+
+                                                  Characteristics of shares
+
+                                       Initial                                                             Minimum         Minimum
+                                                    Allocation of                         Minimum
+                                        net                           Currency                          amount of shares   amount of    Potential
+  Name            ISIN Code                         distributable                           initial
+                                       asset                          of shares                           subscribed         shares     investors
+                                                        sums                             subscription
+                                       value                                                             subsequently      redeemed
+
+                                                  Allocation of
+                                                  net income:
+                                                  Capitalization
+    GBP
+               FR0014012MN7            1 GBP                            GBP                 1 GBP            1 GBP          1 GBP      All investors
+   Share                                          Allocation of
+                                                  net realized
+                                                  capital gains:
+                                                  Capitalization
+
+
+[…]
