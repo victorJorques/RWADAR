@@ -267,7 +267,7 @@ verificar('con la revisión vencida la página fija deja de afirmar que se contr
   vm.runInNewContext(codigo,contexto,{timeout:1000});
   assert.equal(filas.contratable.dataset.cumple,'si');assert.equal(filas.minimoSalida.dataset.cumple,'si');assert.equal(filas.vigencia.dataset.cumple,'si');
   assert.equal(campos.botonProveedor.textContent,'Ver oferta en Robinhood Europe ↗');
-  reloj=new Date(Date.parse(oferta.verificadaEl+'T12:00:00Z')+9*864e5);volver();
+  reloj=new Date(Date.parse(oferta.verificadaEl+'T12:00:00Z')+(oferta.vigenciaDias+2)*864e5);volver(); // pasada su vigencia (15 días o más desde el 01/12/2026)
   for(const n of ['contratable','minimoSalida','vigencia']){assert.equal(filas[n].dataset.cumple,'no',n);assert.equal(filas[n].marca.textContent,'✗ No',n);}
   assert.match(campos.contratable.textContent,/^Pendiente de volver a comprobar: la revisión semanal ha caducado\.$/);
   // Revisión legal 5.3: con «Se contrata hoy desde España» en «No», el botón dice que sales de RWAdar.
