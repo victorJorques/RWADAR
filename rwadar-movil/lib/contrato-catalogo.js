@@ -11,7 +11,10 @@ const MANIFIESTO_CATALOGO_V2 = Object.freeze({ versionEsquema: 2,
 // Techo de los lectores, independiente del manifiesto editorial cerrado del
 // importador. Permite crecer sin confundir el límite REST con un lote completo.
 const LIMITES_CATALOGO_V2 = Object.freeze({ plataformas: 256, ofertas: 1000 });
-const MAX_VIGENCIA_DIAS = 7;
+// Vigencia máxima de una revisión y de una oferta: 21 días desde el 01/12/2026 (orden de Víctor: «extiéndelo
+// mínimo 15 días»; antes, 7). La misma que la base (migración 41) y que la web (VIGENCIA_MAX_DIAS).
+const MAX_VIGENCIA_DIAS = 21;
+const VIGENCIA_V1_DIAS = 7;
 const ESTADOS_OPERATIVOS = new Set(['observada', 'no_verificable']);
 const ESTADOS_LICENCIA = new Set([
   'confirmada_regulador', 'confirmada_documento_producto',
@@ -196,7 +199,8 @@ function validarLotePublico(plataformas, ofertas, { hoy = new Date() } = {}) {
   asegurar(esFecha(hoyIso), 'la fecha de ejecución no es válida');
   const edad = diasEntre(fecha, hoyIso);
   asegurar(edad >= 0, 'la revisión está fechada en el futuro');
-  asegurar(edad <= MAX_VIGENCIA_DIAS, `la revisión tiene ${edad} días y está caducada`);
+  // El formato V1 (sin vigencia en la fila) sigue valiendo 7 días, como siempre.
+  asegurar(edad <= VIGENCIA_V1_DIAS, `la revisión tiene ${edad} días y está caducada`);
 
   plataformas.forEach((plataforma, indice) => {
     asegurar(plataforma && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(plataforma.slug || ''),

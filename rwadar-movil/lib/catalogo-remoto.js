@@ -173,7 +173,7 @@ function crearLectorCatalogo({ almacenamiento, clientePublico, ahora = () => new
 }
 
 // Invalida también una app que permanece abierta o vuelve de suspensión.
-function vigilarCaducidadCatalogo({ fecha, vigenciaDias = MAX_VIGENCIA_DIAS, alCaducar, appState,
+function vigilarCaducidadCatalogo({ fecha, vigenciaDias = 7, alCaducar, appState,
   ahora = () => Date.now(), programar = setTimeout, cancelar = clearTimeout }) {
   const inicio = esFecha(fecha) ? Date.parse(`${fecha}T00:00:00Z`) : NaN;
   const plazo = Number.isInteger(vigenciaDias) && vigenciaDias >= 1 && vigenciaDias <= MAX_VIGENCIA_DIAS

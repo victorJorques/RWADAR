@@ -121,7 +121,7 @@ export function cargarDecisiones(ruta) {
   assert.equal(D.etiqueta.slice(0, 10), D.fecha, 'la etiqueta empieza por la fecha');
   assert.match(D.fecha, FECHA_RX); assert.match(D.desde, ETIQUETA_RX); assert.match(D.ultimoDia, FECHA_RX);
   assert.ok(D.desde < D.etiqueta || D.desde.slice(0, 10) < D.fecha, 'desde: la entrega publicada es anterior');
-  assert.ok(Number.isInteger(D.vigenciaDias) && D.vigenciaDias >= 1 && D.vigenciaDias <= 7, 'vigenciaDias: de 1 a 7');
+  assert.ok(Number.isInteger(D.vigenciaDias) && D.vigenciaDias >= 1 && D.vigenciaDias <= 21, 'vigenciaDias: de 1 a 21');
   assert.equal(D.ultimoDia, masDias(D.fecha, D.vigenciaDias), `ultimoDia: la fecha más ${D.vigenciaDias} días`);
   assert.match(D.previa.revisionId, UUID_RX, 'previa.revisionId'); assert.match(D.previa.hash, /^[0-9a-f]{64}$/, 'previa.hash');
   assert.match(D.previa.ultimoDia, FECHA_RX, 'previa.ultimoDia');
