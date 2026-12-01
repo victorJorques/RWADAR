@@ -1,30 +1,76 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-11-29",
+  "actualizadoEl": "2026-12-01",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
-      "id": "rwaweekly-informe-mensual-noviembre-2026",
-      "fecha": "2026-11-29",
+      "id": "daiwa-mufg-realty-token-kioicho",
+      "fecha": "2026-12-01",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Daiwa ofrece en tokens siete plantas de oficinas de Tokio",
+      "resumen": "Daiwa Securities recibe del 1 al 8 de diciembre solicitudes de MUFG Realty Token Tokyo Garden Terrace Kioicho: 341.000 unidades de 100.000 yenes (34.100 millones en total) sobre las plantas 10 a 16 de oficinas de ese complejo de Tokio y parte del suelo. En línea, hasta el 3/12 a las 12:00 de Japón.",
+      "porQueImporta": "Es para clientes de Daiwa Securities y la información está en japonés. Dura unos 5 años y 2 meses; el reparto previsto puede variar, los dos primeros incluyen una parte de devolución de capital y venderlo antes no es fácil.",
+      "en": {
+        "titulo": "Daiwa offers seven floors of Tokyo offices as tokens",
+        "resumen": "Daiwa Securities takes applications from 1 to 8 December for MUFG Realty Token Tokyo Garden Terrace Kioicho: 341,000 units of ¥100,000 (¥34.1bn in total) backed by office floors 10 to 16 of that Tokyo complex and part of the land. Online, until 3/12 at 12:00 Japan time.",
+        "porQueImporta": "It is for Daiwa Securities clients and the information is in Japanese. It runs for about 5 years and 2 months; forecast payouts may vary, the first two include a partial return of capital and selling early is not easy.",
+        "tituloInformativo": "Daiwa Securities opens applications from 1 to 8/12 for MUFG Realty Token backed by offices at Tokyo Garden Terrace Kioicho"
+      },
+      "fuente": {
+        "nombre": "Daiwa Securities, condiciones de MUFG Realty Token Tokyo Garden Terrace Kioicho (solicitudes del 01/12 al 08/12/2026)",
+        "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-01",
+      "tituloInformativo": "Daiwa Securities abre del 1 al 8/12 las solicitudes de MUFG Realty Token sobre oficinas del Tokyo Garden Terrace Kioicho"
+    },
+    {
+      "id": "progmat-informe-mensual-noviembre-2026",
+      "fecha": "2026-11-30",
       "seccion": "hoy",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "Franklin crece 562 millones y BUIDL cae 477 en noviembre",
-      "resumen": "El informe mensual de RWAWeekly, con datos del 29 de noviembre, cifra en 20.690 millones de dólares los activos reales tokenizados que sigue, 2.500 millones menos que el 31 de octubre. Los productos seguidos todo el mes explican 658 millones; el fondo de Franklin sube 562 y BUIDL, de BlackRock, baja 477.",
-      "porQueImporta": "Ayuda a no leer como salida de dinero lo que es un cambio de cobertura: según el informe, 1.660 millones de la bajada vienen de productos que dejan de contarse o se miden de otra forma.",
+      "titulo": "Japón ya suma 106 emisiones de valores tokenizados",
+      "resumen": "El informe mensual de Progmat, publicado el 30/11, cuenta 106 emisiones públicas de valores tokenizados en Japón, incluidas las ya amortizadas, por más de 502.700 millones de yenes. En noviembre se presentaron 4 nuevas, de 81.460 millones de yenes en total: 3 inmobiliarias y 1 de bonos.",
+      "porQueImporta": "Da la medida del mercado japonés, el de los tokens inmobiliarios como el de Kioicho. Las 110 emisiones a final de 2026 son una previsión, no un dato. Progmat, que hace el informe, es también la plataforma con más emisiones.",
       "en": {
-        "titulo": "Franklin’s fund up $562m, BUIDL down $477m in November",
-        "resumen": "RWAWeekly’s monthly report, with data as of 29 November, puts the tokenised real-world assets it tracks at $20.69bn, $2.5bn less than on 31 October. Products tracked all month explain $658m; Franklin’s fund rose $562m and BlackRock’s BUIDL fell $477m.",
-        "porQueImporta": "It helps avoid reading a coverage change as money leaving: according to the report, $1.66 billion of the drop comes from products no longer counted or measured differently.",
-        "tituloInformativo": "RWAWeekly’s November report: $20.69bn tracked, with most of the monthly drop due to coverage changes"
+        "titulo": "Japan now counts 106 tokenised securities issues",
+        "resumen": "Progmat’s monthly report, published on 30/11, counts 106 public issues of tokenised securities in Japan, including those already redeemed, for more than ¥502.7bn. In November 4 new ones were launched, worth ¥81.46bn in total: 3 in real estate and 1 in bonds.",
+        "porQueImporta": "It sizes up Japan’s market, home to real estate tokens such as Kioicho’s. The 110 issues by the end of 2026 are a forecast, not data. Progmat, which writes the report, is also the platform with the most issues.",
+        "tituloInformativo": "Progmat’s November report: 106 public tokenised securities issues in Japan worth over ¥502.7bn"
       },
       "fuente": {
-        "nombre": "RWAWeekly, «Tokenized RWA Monitor: November 2026» (29/11/2026)",
-        "url": "https://rwaweekly.io/reports/2026-11/",
+        "nombre": "Progmat, «Monthly ST Market Report (2026 Nov)» (30/11/2026)",
+        "url": "https://speakerdeck.com/progmat/progmat-monthly-st-market-report-2026-nov",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-11-29",
-      "tituloInformativo": "Informe de noviembre de RWAWeekly: 20.690 millones seguidos y una caída mensual debida sobre todo a cambios de cobertura"
+      "consultadaEl": "2026-12-01",
+      "tituloInformativo": "Informe de noviembre de Progmat: 106 emisiones públicas de valores tokenizados en Japón por más de 502.700 millones de yenes"
+    },
+    {
+      "id": "securitize-indice-msci-usa-small-cap",
+      "fecha": "2026-11-30",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Las acciones de Securitize entran en un índice de MSCI",
+      "resumen": "Securitize, empresa que tokeniza fondos y otros valores y cotiza en la Bolsa de Nueva York desde el 2 de julio, entra en el índice MSCI USA Small Cap, de empresas pequeñas de EE. UU., con efecto al cierre del 30/11, dentro de la revisión de noviembre de MSCI.",
+      "porQueImporta": "Son acciones de la empresa, no tokens. Securitize espera ganar visibilidad entre inversores institucionales y llegar a fondos que siguen índices. Dice tener unos 5.000 millones de dólares en activos tokenizados (septiembre de 2026).",
+      "en": {
+        "titulo": "Securitize shares join an MSCI index",
+        "resumen": "Securitize, a company that tokenises funds and other securities and has traded on the New York Stock Exchange since 2 July, joins the MSCI USA Small Cap Index of small US companies, effective at the close on 30/11, as part of MSCI’s November review.",
+        "porQueImporta": "These are the company’s shares, not tokens. Securitize expects more visibility among institutional investors and exposure to index-tracking funds. It reports about $5bn in tokenised assets on its platform (September 2026).",
+        "tituloInformativo": "Securitize joins the MSCI USA Small Cap Index, effective at the close on 30 November 2026"
+      },
+      "fuente": {
+        "nombre": "Securitize, comunicado del 30/11/2026 sobre su entrada en el índice MSCI USA Small Cap (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/securitize-joins-msci-usa-small-cap-index-302952165.html",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-01",
+      "tituloInformativo": "Securitize entra en el índice MSCI USA Small Cap con efecto al cierre del 30 de noviembre de 2026"
     },
     {
       "id": "emiratos-bonos-soberanos-digitales-dirhams",
@@ -46,7 +92,7 @@
         "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/",
         "tipo": "organismo"
       },
-      "consultadaEl": "2026-11-29",
+      "consultadaEl": "2026-12-01",
       "tituloInformativo": "El Ministerio de Finanzas de Emiratos emite sus primeros bonos del Tesoro digitales en dírhams con Euroclear"
     },
     {
@@ -69,7 +115,7 @@
         "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-11-29",
+      "consultadaEl": "2026-12-01",
       "tituloInformativo": "La AMF aprueba que Euroclear France integre el sistema de liquidación DLT D-FMI+ en ESES France"
     },
     {
@@ -92,77 +138,8 @@
         "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-11-29",
+      "consultadaEl": "2026-12-01",
       "tituloInformativo": "La CNMV inscribe a Ursus-3 Capital como registro de una emisión tokenizada de Tokenkey de 2,5 millones"
-    },
-    {
-      "id": "eurosistema-fase-2-proyecto-agora",
-      "fecha": "2026-11-27",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "UE",
-      "titulo": "El Eurosistema se suma a la fase II de Agorá hasta 2027",
-      "resumen": "El Consejo de Gobierno del BCE aprobó el 18 de noviembre que el Eurosistema, representado por el Banco de Francia, participe en la fase II del proyecto Agorá del Centro de Innovación del BPI, que durará hasta diciembre de 2027. Los demás bancos centrales nacionales podrán sumarse a un nuevo grupo técnico.",
-      "porQueImporta": "El BCE aclara que su participación no adelanta ninguna decisión futura sobre ofrecer dinero de banco central en plataformas DLT externas o compartidas.",
-      "en": {
-        "titulo": "The Eurosystem joins phase II of Project Agorá to 2027",
-        "resumen": "On 18 November the ECB Governing Council approved the Eurosystem’s participation, represented by the Banque de France, in phase II of the BIS Innovation Hub’s Project Agorá, which runs until December 2027. Other national central banks may join a new technical group.",
-        "porQueImporta": "The ECB makes clear that taking part does not prejudge any future decision on providing central bank money on external or shared DLT platforms.",
-        "tituloInformativo": "The ECB approves the Eurosystem’s participation, through the Banque de France, in phase II of Project Agorá"
-      },
-      "fuente": {
-        "nombre": "BCE, otras decisiones del Consejo de Gobierno (27/11/2026)",
-        "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-11-29",
-      "tituloInformativo": "El BCE aprueba que el Eurosistema, a través del Banco de Francia, participe en la fase II del proyecto Agorá"
-    },
-    {
-      "id": "canada-csa-proyecto-tokenizacion-fase-2",
-      "fecha": "2026-11-26",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "Los supervisores de Canadá buscan proyectos tokenizados",
-      "resumen": "Los supervisores de valores de Canadá (CSA) abren el 26/11 la fase 2 de su proyecto de tokenización: invitan a las empresas a presentar productos, servicios, infraestructuras y modelos de negocio tokenizados hasta el 26/03/2027, para ver con ellas cómo encajan en las normas actuales.",
-      "porQueImporta": "En la fase 1 participaron 233 organizaciones. Ahora los supervisores pasan a trabajar con proyectos concretos y podrían publicar guías o cambios. Presentar una propuesta no es una autorización ni cambia las leyes.",
-      "en": {
-        "titulo": "Canadian regulators seek tokenised projects",
-        "resumen": "Canada’s securities regulators (CSA) launch phase 2 of their tokenisation project on 26/11, inviting firms to submit tokenised products, services, infrastructure and business models by 26/03/2027 to work out how existing rules apply.",
-        "porQueImporta": "Phase 1 involved 233 organisations. Regulators now move to specific projects and may issue guidance or policy changes. Submitting a proposal is not an approval and does not change the law.",
-        "tituloInformativo": "Canadian Securities Administrators launch phase 2 of Project Tokenization and invite proposals"
-      },
-      "fuente": {
-        "nombre": "Comisión de Valores de Alberta, comunicado de los supervisores canadienses (CSA) del 26/11/2026",
-        "url": "https://www.asc.ca/en/news-and-publications/news-releases/2026/11/26-csa-launches-phase-2-of-project-tokenization-invites-proposals-from-market-participants",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-11-29",
-      "tituloInformativo": "Los supervisores de valores de Canadá abren la fase 2 de su proyecto de tokenización y piden propuestas"
-    },
-    {
-      "id": "hong-kong-hkma-plataforma-bonos-tokenizados",
-      "fecha": "2026-11-25",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Hong Kong estrena una plataforma de bonos tokenizados",
-      "resumen": "La autoridad monetaria de Hong Kong anuncia el lanzamiento de CMU Digital Asset Platform. La infraestructura permite emitir deuda, liquidar compras y ventas, pagar cupones y amortizar los títulos al vencimiento. También permite tokenizar deuda existente.",
-      "porQueImporta": "El sistema permite liquidar operaciones en varias monedas las 24 horas mediante tokens de efectivo. La posible incorporación de fondos y otros activos queda en la hoja de ruta.",
-      "en": {
-        "titulo": "Hong Kong launches a platform for tokenised bonds",
-        "resumen": "Hong Kong’s monetary authority announces the launch of CMU Digital Asset Platform. The infrastructure supports debt issuance, trade settlement, coupon payments and redemption at maturity. Existing debt securities can also be tokenised.",
-        "porQueImporta": "The system supports round-the-clock settlement in several currencies using digital cash tokens. Funds and other assets are possible additions on the roadmap.",
-        "tituloInformativo": "Hong Kong’s monetary authority launches a platform for issuing and settling tokenised debt"
-      },
-      "fuente": {
-        "nombre": "Autoridad Monetaria de Hong Kong, comunicado del 25/11/2026 sobre CMU Digital Asset Platform",
-        "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-11-29",
-      "tituloInformativo": "La autoridad monetaria de Hong Kong anuncia una plataforma para emitir y liquidar deuda tokenizada"
     },
     {
       "id": "bce-valores-tokenizados-garantia-2027",
@@ -184,8 +161,31 @@
         "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-11-29",
+      "consultadaEl": "2026-12-01",
       "tituloInformativo": "El BCE amplía las garantías admisibles del Eurosistema a ciertos valores negociables emitidos en plataformas DLT autorizadas"
+    },
+    {
+      "id": "dtcc-tokenizacion-solana-2027",
+      "fecha": "2026-11-12",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "DTCC prevé llevar valores tokenizados a Solana en 2027",
+      "resumen": "DTCC, la infraestructura de EE. UU. que compensa, liquida y custodia valores, anuncia el 12/11 que conectará su servicio de tokenización (DTS, en marcha desde el 28 de octubre) con la red Solana, para tokenizar valores admitidos que custodia su filial DTC. Lo prevé para la segunda mitad de 2027.",
+      "porQueImporta": "Según DTCC, esos valores tokenizados conservarán las mismas protecciones, derechos de propiedad y salvaguardas que los que se tienen de la forma tradicional. Solana se suma a su estrategia de conectar varias redes.",
+      "en": {
+        "titulo": "DTCC plans to bring tokenised securities to Solana in 2027",
+        "resumen": "DTCC, the US infrastructure that clears, settles and holds securities, announces on 12/11 that it will connect its tokenisation service (DTS, live since 28 October) to the Solana network to tokenise eligible securities held at its subsidiary DTC. It plans this for the second half of 2027.",
+        "porQueImporta": "According to DTCC, those tokenised securities will keep the same investor protections, ownership rights and safeguards as traditionally held securities. Solana is part of its strategy of connecting several networks.",
+        "tituloInformativo": "DTCC plans to connect its Tokenization Service to Solana, with DTC-tokenised assets expected in the second half of 2027"
+      },
+      "fuente": {
+        "nombre": "DTCC, comunicado del 12/11/2026 sobre la conexión de su servicio de tokenización con Solana",
+        "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-01",
+      "tituloInformativo": "DTCC anuncia que conectará su servicio de tokenización con Solana, con valores tokenizados de DTC previstos en la segunda mitad de 2027"
     }
   ]
 }
