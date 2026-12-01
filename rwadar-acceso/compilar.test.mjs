@@ -60,9 +60,11 @@ test('la compilación rechaza un servidor que exporta algo que no es una funció
     const tokenizacion = fs.readFileSync(path.join(AQUI, 'tokenizacion-servidor.mjs'), 'utf8');
     const webpush = fs.readFileSync(path.join(AQUI, 'webpush-servidor.mjs'), 'utf8');
     const sinCuenta = fs.readFileSync(path.join(AQUI, 'avisos-sin-cuenta-servidor.mjs'), 'utf8');
-    const escribir = (s, c = cartera, k = tokenizacion, w = webpush, sc = sinCuenta) => { fs.writeFileSync(path.join(raiz, 'servidor.mjs'), s);
+    const medicion = fs.readFileSync(path.join(AQUI, 'medicion-servidor.mjs'), 'utf8');
+    const escribir = (s, c = cartera, k = tokenizacion, w = webpush, sc = sinCuenta, m = medicion) => { fs.writeFileSync(path.join(raiz, 'servidor.mjs'), s);
       fs.writeFileSync(path.join(raiz, 'cartera-servidor.mjs'), c); fs.writeFileSync(path.join(raiz, 'tokenizacion-servidor.mjs'), k);
-      fs.writeFileSync(path.join(raiz, 'webpush-servidor.mjs'), w); fs.writeFileSync(path.join(raiz, 'avisos-sin-cuenta-servidor.mjs'), sc); };
+      fs.writeFileSync(path.join(raiz, 'webpush-servidor.mjs'), w); fs.writeFileSync(path.join(raiz, 'avisos-sin-cuenta-servidor.mjs'), sc);
+      fs.writeFileSync(path.join(raiz, 'medicion-servidor.mjs'), m); };
     escribir(servidor);
     assert.equal(construirWorker(raiz), construirWorker(), 'la copia sin cambios compila igual');
     for (const extra of ["export const VERSION_PRUEBA = 'x';", 'export let marca = 1;', 'export var activo = false;',
@@ -77,7 +79,16 @@ test('la compilación rechaza un servidor que exporta algo que no es una funció
       assert.throws(() => construirWorker(raiz), /webpush-servidor\.mjs solo puede exportar/, extra);
       escribir(servidor, cartera, tokenizacion, webpush, sinCuenta + '\n' + extra + '\n');
       assert.throws(() => construirWorker(raiz), /avisos-sin-cuenta-servidor\.mjs solo puede exportar/, extra);
+      escribir(servidor, cartera, tokenizacion, webpush, sinCuenta, medicion + '\n' + extra + '\n');
+      assert.throws(() => construirWorker(raiz), /medicion-servidor\.mjs solo puede exportar/, extra);
     }
+    /* Medición de campañas (27/11/2026): igual que los avisos sin cuenta. */
+    escribir(servidor, cartera, tokenizacion, webpush, sinCuenta, medicion + '\nexport function otraMedicion() {}\n');
+    assert.throws(() => construirWorker(raiz), /medicion-servidor\.mjs solo puede exportar crearMedicionServidor/);
+    escribir(servidor, cartera, tokenizacion, webpush, sinCuenta, "import x from 'node:crypto';\n" + medicion);
+    assert.throws(() => construirWorker(raiz), /La medición no admite dependencias/);
+    escribir(servidor.replace("import { crearMedicionServidor } from './medicion-servidor.mjs';\n", ''));
+    assert.throws(() => construirWorker(raiz), /Falta la integración explícita de la medición de campañas/);
     /* Notificaciones sin cuenta (14/11/2026): como las notificaciones web, en
        su propio ámbito, sin dependencias y solo crearAvisosSinCuentaServidor. */
     escribir(servidor, cartera, tokenizacion, webpush, sinCuenta + '\nexport function otraSinCuenta() {}\n');

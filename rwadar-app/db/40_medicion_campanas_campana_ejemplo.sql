@@ -1,0 +1,23 @@
+-- RWAdar 40 · PLANTILLA para dar de alta, encender y cerrar UNA campaña.
+-- No se aplica tal cual: copia el bloque y cambia lo marcado con REEMPLAZAR.
+-- El nombre de una campaña no se publica en este repositorio hasta que la
+-- oferta sea pública (acuerdos de confidencialidad con las empresas).
+--
+-- Alta y encendido (las variantes son las versiones de la página que se
+-- sortean; las fechas, el periodo de medición acordado):
+--
+--   insert into rwadar_medicion.campanas (campana, variantes, activa, desde, hasta)
+--   values ('REEMPLAZAR-campana', '{web-a,web-b,app-a,app-b}', true, date 'REEMPLAZAR-AAAA-MM-DD', date 'REEMPLAZAR-AAAA-MM-DD')
+--   on conflict (campana) do update set variantes = excluded.variantes, activa = true,
+--     desde = excluded.desde, hasta = excluded.hasta;
+--
+-- Cierre (deja de contar; los recuentos se conservan):
+--
+--   update rwadar_medicion.campanas set activa = false where campana = 'REEMPLAZAR-campana';
+--
+-- Lectura para el informe (con la clave de servicio, desde el flujo, o con
+-- una sesión de administrador por /api/acceso/medicion):
+--
+--   select dia, variante, accion, detalle, n from rwadar_medicion.recuentos
+--   where campana = 'REEMPLAZAR-campana' order by 1, 2, 3, 4;
+select 'plantilla: no hace nada' as aviso;

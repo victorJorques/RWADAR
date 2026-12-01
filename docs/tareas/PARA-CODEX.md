@@ -20,6 +20,10 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   `/ir/cartagena-16-app/` (llevan a Hausera con sus UTM). La medición propia del piloto (migración 40, `/api/medir`,
   panel interno) **sigue sin aplicar**: necesita orden expresa de Víctor.
 - **CI:** `cross-spawn` 7.1.2 en la app (aviso crítico del 01/12; 3 líneas del lockfile).
+- **Medición completa (orden expresa de Víctor, 01/12: «Sí, actívalo»):** la migración 40 y `/api/medir` del piloto
+  (sus commits, reconstruidos del historial), el flujo nuevo «Medición de campañas (base)» (`medicion-base.yml`:
+  ensayo, aplicar con copia, activar la campaña `cartagena16` del 01/12 al 30/12, apagar, verificar e informe en el
+  resumen del flujo) y el apartado «Páginas de campaña» de Privacidad. Informe en llano: `rwadar-app/informe-medicion.mjs`.
 - **Pendiente:** el catálogo vence el 03/12 (ofertas del 26/11): la tarea de la mañana lo preparará. Quitar la Destacada
   después del 23/12. Confirmar con Hausera los `utm_content` (`web-a`, `app-a`).
 - Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-01.md`.

@@ -3,6 +3,7 @@ import { crearCarteraServidor } from './cartera-servidor.mjs';
 import { crearTokenizacionServidor, crearTokenizacionDirectoServidor } from './tokenizacion-servidor.mjs';
 import { crearWebpushServidor } from './webpush-servidor.mjs';
 import { crearAvisosSinCuentaServidor } from './avisos-sin-cuenta-servidor.mjs';
+import { crearMedicionServidor } from './medicion-servidor.mjs';
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const ORIGEN_AUTH = 'https://exgpmjpaaebyoolpwced.supabase.co';
 const COOKIE = '__Host-rwadar-acceso';
@@ -54,12 +55,14 @@ const MAX_BODY = 16 * 1024;
 // Mobile carriers put many people behind one address (CGNAT), so these are
 // generous: the real barrier is the hourly and total quota in the database.
 const LIMITES = Object.freeze({ clave: 30, envio: 10, baja: 20, webpush: 2000, webpushSinClave: 300, renovar: 60,
-  avisosAlta: 20, avisosBaja: 60, avisosEstado: 120 });
+  avisosAlta: 20, avisosBaja: 60, avisosEstado: 120, medir: 240 });
 const VENTANA_S = 600;
 const GRUPO_LIMITE = Object.freeze({ '/api/acceso/entrar': 'clave', '/api/acceso/reautenticar': 'clave',
   '/api/acceso/registrar': 'envio', '/api/acceso/recuperar': 'envio', '/api/acceso/reenviar': 'envio',
   '/api/acceso/baja': 'baja', '/api/interno/webpush': 'webpush', '/api/interno/webpush:sin-clave': 'webpushSinClave',
-  '/api/avisos:alta': 'avisosAlta', '/api/avisos:baja': 'avisosBaja', '/api/avisos:estado': 'avisosEstado' });
+  '/api/avisos:alta': 'avisosAlta', '/api/avisos:baja': 'avisosBaja', '/api/avisos:estado': 'avisosEstado',
+  // Medición de campañas (27/11/2026): por encima del cupo no se cuenta (204).
+  '/api/medir': 'medir' });
 // Avisos de novedades (docs/tareas/AVISOS-Y-ACADEMY-REGISTRO-2026-11-05.md): la
 // casilla del alta es opcional y versionada. Cambiar su texto obliga a otra versión.
 // Ninguna de estas constantes se exporta: este archivo acaba dentro de
@@ -541,6 +544,7 @@ export function crearAccesoServidor({ fetchImpl = fetch, plazoMs = 8000, ahora =
   const atenderDirecto = crearTokenizacionDirectoServidor({ api, ahora, respuesta, leerTexto });
   const webpush = crearWebpushServidor({ fetchImpl, ahora, plazoMs: plazoWebpushMs, api, cuerpoJSON, respuesta, reservarIntento });
   const atenderAvisosSinCuenta = crearAvisosSinCuentaServidor({ api, ahora, respuesta, reservarIntento, activo: avisosSinCuenta });
+  const medicion = crearMedicionServidor({ api, respuesta, reservarIntento, sesion: sesionPeticion });
   async function atender(context) {
     const { request, env } = context; const url = new URL(request.url);
     // Set-Cookie de la sesión renovada en esta petición, también si después falla.
@@ -555,6 +559,9 @@ export function crearAccesoServidor({ fetchImpl = fetch, plazoMs = 8000, ahora =
     // Notificaciones sin cuenta (14/11/2026): sin sesión ni cookies; la app
     // nativa no manda Origin. Sus propias reglas de Origin, método y cuerpo.
     if (path.startsWith('/api/avisos/')) return atenderAvisosSinCuenta({ request, env, url, path });
+    // Medición de campañas (27/11/2026, migración 40): sin sesión ni cookies;
+    // la app nativa no manda Origin. Sus propias reglas (medicion-servidor.mjs).
+    if (path === '/api/medir') return medicion.medir({ request, env, url });
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       if (!endpoint || request.method !== 'POST') return respuesta({ error: 'metodo_no_permitido' }, 405);
       // Host-only cookies plus strict Origin and JSON prevent login/logout CSRF.
@@ -583,6 +590,8 @@ export function crearAccesoServidor({ fetchImpl = fetch, plazoMs = 8000, ahora =
       return (await puertaAcademy(context, url)) || context.next();
     }
     if (path === '/api/acceso/cartera') return atenderCartera({ request, env });
+    // Panel interno de medición: sesión de la web y solo administradores (la base lo comprueba).
+    if (path === '/api/acceso/medicion') return medicion.leer({ request, env, url });
     if (endpoint && !recursoCatalogo && !['/api/acceso/sesion', '/api/acceso/entrar', '/api/acceso/registrar',
       '/api/acceso/recuperar', '/api/acceso/reenviar', '/api/acceso/inspeccionar',
       '/api/acceso/adoptar', '/api/acceso/nueva-clave', '/api/acceso/salir', '/api/acceso/datos', '/api/acceso/reautenticar', '/api/acceso/tutorial', '/api/acceso/tutorial-continuar.js',

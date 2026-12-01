@@ -30,7 +30,7 @@ test('todo flujo que usa SUPABASE_DB_URL exige TLS con PGSSLMODE=require para to
   const conBase = fs.readdirSync(FLUJOS).filter(n => /\.ya?ml$/.test(n))
     .filter(n => /secrets\.SUPABASE_DB_URL/.test(fs.readFileSync(path.join(FLUJOS, n), 'utf8'))).sort();
   assert.deepEqual(conBase, ['aplicar-catalogo.yml', 'avisar-novedad.yml', 'avisos-base.yml', 'copia-seguridad.yml',
-    'correo-lettermint.yml', 'dominio-correo.yml', 'mercado-directo-base.yml', 'notificaciones-web.yml', 'numeros.yml', 'textos-radar-base.yml',
+    'correo-lettermint.yml', 'dominio-correo.yml', 'medicion-base.yml', 'mercado-directo-base.yml', 'notificaciones-web.yml', 'numeros.yml', 'textos-radar-base.yml',
     'vigilante.yml'],
     'si se añade un flujo con la base, que entre en esta regla');
   for (const n of conBase) {
@@ -608,6 +608,29 @@ test('textos-radar-base.yml: acciones fijas de la 38, solo desde main, en la col
   assert.ok(copia > 0 && aplicar > copia, 'la copia, antes de aplicar');
   assert.match(flujo.slice(copia, aplicar), /if: env\.COPIA == 'si'[\s\S]*COPIA_CLAVE: \$\{\{ secrets\.COPIA_CLAVE \}\}[\s\S]*copia-seguridad\.sh/);
   assert.doesNotMatch(sinComentarios(flujo), /inputs\.(archivo|sql|fichero)/, 'no se puede pasar un archivo cualquiera');
+});
+
+/* ---------- medicion-base.yml: la 40, con las garantías de los demás (01/12/2026) ---------- */
+test('medicion-base.yml: acciones fijas de la 40, solo desde main, en la cola del catálogo, MEDICION y copia antes de aplicar', () => {
+  const flujo = leer('.github/workflows/medicion-base.yml');
+  const opciones = flujo.match(/ {6}accion:\n(?: {8}.*\n)*? {8}options:\n((?: {10}- .*\n)+)/)?.[1].trim().split('\n').map(l => l.trim().slice(2));
+  assert.deepEqual(opciones, ['ensayo-40', 'verificar-40', 'aplicar-40', 'activar-cartagena16', 'apagar', 'informe-cartagena16']);
+  const casos = [...flujo.matchAll(/^ {12}([a-z0-9-]+)\)\s+SQL="([^"]+)";\s+CAMBIA=(si|no)(.*)$/gm)].map(m => [m[1], m[2], m[3], m[4]]);
+  assert.deepEqual(casos.map(c => c.slice(0, 3)), [
+    ['ensayo-40', '$D/40_medicion_campanas.sql', 'no'], ['verificar-40', '$V40', 'no'],
+    ['aplicar-40', '$D/40_medicion_campanas.sql', 'si'], ['activar-cartagena16', '$D/40_medicion_campana_cartagena16.sql', 'si'],
+    ['apagar', '$D/40_medicion_campanas_apagar.sql', 'si'], ['informe-cartagena16', '$V40', 'no']]);
+  assert.match(casos[2][3], /COPIA=si/, 'aplicar-40 hace la copia cifrada antes');
+  for (const f of ['40_medicion_campanas.sql', '40_medicion_campanas_verificar.sql', '40_medicion_campanas_activar.sql',
+    '40_medicion_campanas_apagar.sql', '40_medicion_campana_cartagena16.sql']) assert.ok(fs.existsSync(path.join(raiz, 'rwadar-app/db', f)), f);
+  assert.match(flujo, /if \[ "\$CAMBIA" = si \] && \[ "\$CONFIRMAR" != "MEDICION" \]; then/);
+  assert.match(flujo, /- name: Solo desde main\n {8}if: github\.ref != 'refs\/heads\/main'\n/);
+  assert.match(flujo, /^concurrency:\n {2}group: rwadar-aplicar-catalogo\n {2}cancel-in-progress: false$/m);
+  assert.match(flujo, /^permissions:\n {2}contents: read$/m);
+  const copia = flujo.indexOf('- name: Copia de seguridad antes de cambiar nada'), aplicar = flujo.indexOf('- name: Aplicar');
+  assert.ok(copia > 0 && aplicar > copia, 'la copia, antes de aplicar');
+  assert.doesNotMatch(sinComentarios(flujo), /inputs\.(archivo|sql|fichero)/, 'no se puede pasar un archivo cualquiera');
+  assert.match(flujo, /begin transaction read only; select accion, variante, sum\(n\)/, 'el informe solo lee');
 });
 
 /* ---------- ensayo de restauración ---------- */

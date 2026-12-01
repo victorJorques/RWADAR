@@ -1,0 +1,87 @@
+/* =====================================================================
+   RWAdar · informe de una campaña medida (migración 40)
+   ---------------------------------------------------------------------
+   Convierte las sumas por día de una campaña en un informe en Markdown,
+   en lenguaje llano: visitas, cómo llegaron, clics a la web de la empresa
+   y la comparación entre versiones (a/b) y canales (web/app).
+   Entrada: el JSON de /api/acceso/medicion?campana=… ({campana, filas}) o
+   el CSV de 40_medicion_campanas_informe.sql (dia,variante,accion,detalle,n).
+   Uso: node rwadar-app/informe-medicion.mjs datos.json|datos.csv [--nombre "Cartagena 16"]
+   ===================================================================== */
+import fs from 'node:fs';
+
+export function leerFilas(texto) {
+  const t = texto.replace(/^/, '').trim();
+  if (t.startsWith('{') || t.startsWith('[')) {
+    const d = JSON.parse(t);
+    return (Array.isArray(d) ? d : d.filas || []).map(normal);
+  }
+  const lineas = t.split(/\r?\n/).filter(Boolean);
+  const sep = lineas[0].includes(';') ? ';' : ',';
+  const cab = lineas[0].split(sep).map(c => c.replace(/"/g, '').trim());
+  return lineas.slice(1).map(l => { const v = l.split(sep).map(c => c.replace(/"/g, '').trim()); return normal(Object.fromEntries(cab.map((c, i) => [c, v[i]]))); });
+}
+function normal(f) { return { dia: String(f.dia).slice(0, 10), variante: f.variante, accion: f.accion, detalle: f.detalle || '', n: Number(f.n) || 0 }; }
+
+const ORIGEN = { catalogo: 'Desde el catálogo de RWAdar', directo: 'Enlace directo (compartido o pegado)', buscador: 'Buscador', redes: 'Redes sociales', 'otra-web': 'Otra web', app: 'App de RWAdar', '': 'Sin dato' };
+const num = (n, d = 0) => new Intl.NumberFormat('es-ES', { maximumFractionDigits: d, minimumFractionDigits: d, useGrouping: 'always' }).format(n);
+const pct = (a, b) => (b ? `${num(a / b * 100, 1)} %` : '—');
+
+export function calcular(filas) {
+  const suma = (f) => filas.filter(f).reduce((s, x) => s + x.n, 0);
+  const variantes = [...new Set(filas.map(f => f.variante))].sort();
+  const por = (v) => {
+    const de = (a, d) => suma(f => f.variante === v && f.accion === a && (d === undefined || f.detalle === d));
+    return { variante: v, tarjetas: de('tarjeta_vista'), aperturas: de('tarjeta_abierta'), visitas: de('ficha_vista'), lee75: de('lectura', '75'),
+      min1: de('tiempo', '60'), docs: de('documento'), clics: de('clic_salida'), directo: de('ficha_vista', 'directo') };
+  };
+  const dias = [...new Set(filas.map(f => f.dia))].sort();
+  const origen = {}; filas.filter(f => f.accion === 'ficha_vista').forEach(f => { origen[f.detalle] = (origen[f.detalle] || 0) + f.n; });
+  const docs = {}; filas.filter(f => f.accion === 'documento').forEach(f => { docs[f.detalle] = (docs[f.detalle] || 0) + f.n; });
+  return { desde: dias[0], hasta: dias[dias.length - 1], dias: dias.length, variantes: variantes.map(por), origen, docs,
+    total: { visitas: suma(f => f.accion === 'ficha_vista'), clics: suma(f => f.accion === 'clic_salida'), tarjetas: suma(f => f.accion === 'tarjeta_vista'),
+      aperturas: suma(f => f.accion === 'tarjeta_abierta'), directo: suma(f => f.accion === 'ficha_vista' && f.detalle === 'directo') } };
+}
+
+/* ¿La diferencia de clics por visita entre dos versiones puede ser casualidad?
+   Prueba z de dos proporciones; con menos de 30 visitas por lado no se opina. */
+export function comparar(a, b) {
+  if (a.visitas < 30 || b.visitas < 30) return { veredicto: 'pocos datos', z: null };
+  const p1 = a.clics / a.visitas, p2 = b.clics / b.visitas, p = (a.clics + b.clics) / (a.visitas + b.visitas);
+  const se = Math.sqrt(p * (1 - p) * (1 / a.visitas + 1 / b.visitas));
+  const z = se ? (p1 - p2) / se : 0;
+  return { veredicto: Math.abs(z) >= 1.96 ? 'diferencia clara' : 'puede ser casualidad', z };
+}
+
+export function informe(filas, nombre = 'la campaña') {
+  const r = calcular(filas);
+  const L = [];
+  L.push(`# Informe de medición · ${nombre}`, '', `Del ${r.desde} al ${r.hasta} (${r.dias} días con datos). Solo sumas: sin datos de personas.`, '');
+  L.push('## Lo esencial', '', `- **Visitas a la oferta:** ${num(r.total.visitas)}`, `- **Entraron por enlace directo:** ${num(r.total.directo)} (${pct(r.total.directo, r.total.visitas)})`,
+    `- **Clics a la web de la empresa:** ${num(r.total.clics)} (${pct(r.total.clics, r.total.visitas)} de las visitas)`,
+    `- **Tarjeta vista en el catálogo:** ${num(r.total.tarjetas)} veces; abierta ${num(r.total.aperturas)} (${pct(r.total.aperturas, r.total.tarjetas)})`, '');
+  L.push('## Cómo llegaron a la oferta', '', '| Origen | Visitas | % |', '|---|---:|---:|');
+  Object.entries(r.origen).sort((x, y) => y[1] - x[1]).forEach(([k, n]) => L.push(`| ${ORIGEN[k] || k} | ${num(n)} | ${pct(n, r.total.visitas)} |`));
+  L.push('', '## Por versión y canal', '', '| Variante | Visitas | Leen el 75 % | 1 min o más | Documentos | Clics a la empresa | Clic / visita |', '|---|---:|---:|---:|---:|---:|---:|');
+  r.variantes.forEach(v => L.push(`| ${v.variante} | ${num(v.visitas)} | ${num(v.lee75)} | ${num(v.min1)} | ${num(v.docs)} | ${num(v.clics)} | ${pct(v.clics, v.visitas)} |`));
+  for (const canal of ['web', 'app']) {
+    const a = r.variantes.find(v => v.variante === `${canal}-a`), b = r.variantes.find(v => v.variante === `${canal}-b`);
+    if (!a || !b) continue;
+    const c = comparar(a, b);
+    const mejor = a.clics / (a.visitas || 1) >= b.clics / (b.visitas || 1) ? 'versión 1 (a)' : 'versión 2 (b)';
+    L.push('', `**${canal === 'web' ? 'Web' : 'App'}:** ${c.veredicto === 'pocos datos' ? 'todavía hay pocos datos para comparar las versiones.' : `convierte mejor la ${mejor} (versión 1: ${pct(a.clics, a.visitas)} de clics por visita; versión 2: ${pct(b.clics, b.visitas)}); ${c.veredicto === 'diferencia clara' ? 'la diferencia es clara (no parece casualidad)' : 'con estos números la diferencia puede ser casualidad'}.`}`);
+  }
+  if (Object.keys(r.docs).length) {
+    L.push('', '## Documentos oficiales abiertos', '');
+    Object.entries(r.docs).sort((x, y) => y[1] - x[1]).forEach(([k, n]) => L.push(`- ${k}: ${num(n)}`));
+  }
+  L.push('', 'Notas: se cuenta por visita, no por persona. No se cuenta a quien pide «No rastrear» o Global Privacy Control, ni a los robots. Los registros, reservas e inversiones los mide la empresa con utm_content.');
+  return L.join('\n') + '\n';
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const archivo = process.argv[2];
+  if (!archivo) { console.error('Uso: node rwadar-app/informe-medicion.mjs datos.json|datos.csv [--nombre "…"]'); process.exit(1); }
+  const i = process.argv.indexOf('--nombre');
+  process.stdout.write(informe(leerFilas(fs.readFileSync(archivo, 'utf8')), i > 0 ? process.argv[i + 1] : undefined));
+}
