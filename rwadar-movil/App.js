@@ -39,6 +39,7 @@ import {
 } from './lib/avisos';
 import Explicador from './componentes/Explicador';
 import FichaPropia from './componentes/FichaPropia';
+import Compartir, { ORIGEN_WEB as ORIGEN_COMPARTIR } from './componentes/Compartir';
 import Colaboradoras from './componentes/Colaboradoras';
 import { fichaPropia } from './lib/destacadas';
 import Academy from './componentes/Academy';
@@ -2247,6 +2248,7 @@ function Detalle({ p, sigue, onCerrar, onSeguir, deshabilitado }) {
               accessibilityRole="link">
               <Text style={e.botonBordeTxt}>Abrir la web oficial ↗</Text>
             </Pressable>
+            {/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.slug || '') ? <Compartir url={`${ORIGEN_COMPARTIR}/plataformas/${p.slug}`} titulo={p.nombre} /> : null}
             <Text style={e.nota}>
               {verificacion
                 ? 'Revisión de fuentes primarias, sin comprobación transaccional. No acredita una oferta abierta ni constituye asesoramiento financiero.'

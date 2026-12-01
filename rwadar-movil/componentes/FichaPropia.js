@@ -4,6 +4,7 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { WebView } from 'react-native-webview';
 import { Pressable, Text, View } from './Idioma';
 import { esOrigenRWAdar } from './Explicador';
+import Compartir from './Compartir';
 import { C, F, T } from '../lib/tema';
 
 /* ---------------------------------------------------------------------
@@ -31,6 +32,8 @@ export default function FichaPropia({ url, titulo, onCerrar, onAbrirEnlace }) {
             </Pressable>
             <Text noTraducir idiomaOriginal="es-ES" style={e.titulo} numberOfLines={1}>{titulo || ''}</Text>
           </View>
+          {/* Compartir la Ficha clara (01/12/2026, petición de Víctor: «en Cartagena… que yo pueda compartirlo»). */}
+          {visible ? <Compartir compacto url={String(url).split(/[?#]/)[0]} titulo={titulo} /> : null}
           {visible && !fallo ? (
             <View style={{ flex: 1 }}>
               <WebView
