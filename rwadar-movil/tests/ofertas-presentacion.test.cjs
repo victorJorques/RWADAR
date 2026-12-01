@@ -181,7 +181,8 @@ test('la tarjeta de la lista enseña título, proveedor y Mínimo · España; lo
 // dice el propio lote (24 hasta la entrega 2026-11-05; 22 desde la 2026-11-05.2, sin BILLA ni Casa de Outeiro).
 test('las ofertas reales publicadas: la tarjeta lleva solo Mínimo y España, de la misma función que la ficha, que lo conserva todo', async () => {
   assert.ok(DOC_ACTUAL, `sin lectura en línea de la revisión ${REVISION_WEB}`);
-  const revisadas = JSON.parse(fs.readFileSync(path.join(DOC_ACTUAL, 'ofertas-v2.json'), 'utf8'))[0].verificada_el.slice(0, 10);
+  // El día del lote (01/12/2026: la primera oferta leída puede ser de antes del lote; «ahora» no puede ir antes del lote).
+  const revisadas = JSON.parse(fs.readFileSync(path.join(DOC_ACTUAL, 'ofertas-v2.json'), 'utf8'))[0].verificado_lote_el.slice(0, 10);
   const dia = n => new Date(Date.parse(revisadas + 'T12:00:00Z') + n * 86400000);
   const ahora = dia(2);
   const revisadasES = revisadas.split('-').reverse().join('/');
@@ -235,7 +236,7 @@ test('las ofertas reales publicadas: la tarjeta lleva solo Mínimo y España, de
     const suya = String(o.verificadaEl || revisadas).slice(0, 10);
     const restan = 5 - Math.round((Date.parse(revisadas + 'T00:00:00Z') - Date.parse(suya + 'T00:00:00Z')) / 86400000);
     assert.match(esencial(detalle, 'Cifras'), o.coleccion === 'principales' && o.estadoRevision === 'actual'
-      ? new RegExp(`^Revisadas el ${suya.split('-').reverse().join('\\/')} · válidas ${restan} días? más$`) : /sin confirmar|conflicto/, o.slug);
+      ? new RegExp(`^Revisadas el ${suya.split('-').reverse().join('\\/')} · válidas ${restan ? `${restan} días? más` : 'hasta hoy'}$`) : /sin confirmar|conflicto/, o.slug);
     assert.match(textoDetalle, /Revisión del catálogo:\s*\d{2}\/\d{2}\/2026/, o.slug);
   }
   assert.ok(conPuntos >= 8, `solo ${conPuntos} ofertas con puntos fuertes`);

@@ -763,6 +763,26 @@
       "revisionPortada": 6
     },
     {
+      "empresa": "Hausera",
+      "archivo": "plataformas/hausera.webp",
+      "pagina": null,
+      "paginaReferencia": "https://hausera.io/",
+      "imagenOrigen": null,
+      "creador": "RWAdar",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "capturada": "2026-12-01T12:00:00.000Z",
+      "sha256": "85417776d0a7e9ef6f8282ef1d948945ad6d61c494fc8bdfba42241d5cd84141",
+      "bytes": 59584,
+      "metodo": "Representación editorial generada para RWAdar y optimizada localmente sin metadatos.",
+      "tipoVisual": "Representación editorial generada",
+      "descripcionVisual": "Edificios de apartamentos blancos frente al mar en la costa de Murcia, por los proyectos inmobiliarios de la plataforma; no es un inmueble suyo.",
+      "encuadre": "cover",
+      "foco": "50% 50%",
+      "origenVisual": "representacion-editorial-generada",
+      "uso": "Representación editorial creada por RWAdar para explicar inmobiliario. No muestra un activo concreto de Hausera ni implica afiliación, patrocinio o recomendación de inversión.",
+      "revisionPortada": 6
+    },
+    {
       "empresa": "HSBC",
       "archivo": "plataformas/hsbc.webp",
       "pagina": null,

@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-11-29";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-01";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -460,6 +460,39 @@ export const TRANSPARENCIA_POR_SLUG = {
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Sin salida publicada",
     "puntos": []
+  },
+  "hausera-cartagena-16": {
+    "verificadaEl": "2026-12-01",
+    "anadidaEl": "2026-12-01",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Hausera (HOLDTX SPAIN, S.L.) dice no ser empresa de servicios de inversión; la emisión la inscribe Ursus-3 Capital A.V. como entidad de registro, y la CNMV no revisa el documento.",
+      "fuente": {
+        "titulo": "Hausera · Condiciones generales",
+        "url": "https://hausera.io/terms/"
+      },
+      "consultadaEl": "2026-12-01"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Hay documento de emisión público, pero no es un folleto ni un KID: la emisión está exenta de folleto y la CNMV no lo ha revisado.",
+      "fuente": {
+        "titulo": "Hausera · documento de emisión de Cartagena 16",
+        "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj"
+      },
+      "consultadaEl": "2026-12-01"
+    },
+    "minimoCorto": "Desde 100 € · preventa el 16/12",
+    "salidaCorta": "Al vender el edificio, sin fecha fija",
+    "puntos": [
+      {
+        "texto": "Los inversores cobran antes que Hausera",
+        "fuente": {
+          "titulo": "Hausera · documento de emisión §3.4",
+          "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj"
+        }
+      }
+    ]
   },
   "hsbc-hkd-money-fund-class-sd": {
     "verificadaEl": "2026-11-27",

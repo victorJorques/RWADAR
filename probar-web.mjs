@@ -2294,7 +2294,8 @@ const simulacionPublicador = vm.runInNewContext(
 prueba(`el simulador real conserva URL HTTPS, las ${N_PLATAFORMAS} plataformas y las ${N_OFERTAS} referencias documentadas`,
   vm.runInContext("new URL('https://example.test/fuente').protocol", simulacionPublicador.contexto) === 'https:' &&
   (simulacionPublicador.capturado.grid.match(/class="abrir"/g) || []).length === N_PLATAFORMAS &&
-  (simulacionPublicador.capturado.emiLista.match(/data-oferta-detalle=/g) || []).length === N_OFERTAS &&
+  // Una oferta destacada (01/12/2026) sale dos veces: arriba, en «Destacada», y en su lista; se cuentan fichas distintas.
+  new Set([...simulacionPublicador.capturado.emiLista.matchAll(/data-oferta-detalle="([^"]+)"/g)].map(m => m[1])).size === N_OFERTAS &&
   // Tarjeta sencilla (Víctor, 05/11/2026): sin fechas, recuentos de avisos ni puntos fuertes; esos datos, en la ficha.
   !/<time\b|escaparate-avisos-n|escaparate-puntos|avisos? en la ficha/.test(simulacionPublicador.capturado.emiLista));
 // Ejecutar el cliente entero, con un reloj y un DOM persistentes como los de
@@ -2766,8 +2767,10 @@ for(const [nombre,alterar] of [
   // mucho; a igual fecha, primero las que pasan las 5 comprobaciones y después por proveedor y título. Sin huecos guardados.
   const altaIni=o=>transparencia.ofertas[o.slug]?.anadidaEl||'';
   const enSelIni=new Set(JSON.parse(vm.runInContext("JSON.stringify(cifrasInicio().seleccion.map(o=>o.slug))",c)));
-  const espInicio=()=>emi.filter(o=>o.coleccion==='principales').sort((a,b)=>altaIni(b).localeCompare(altaIni(a))||(enSelIni.has(b.slug)?1:0)-(enSelIni.has(a.slug)?1:0)||
-    a.plataformaNombre.localeCompare(b.plataformaNombre,'es')||a.titulo.localeCompare(b.titulo,'es')).slice(0,6).map(o=>o.slug);
+  // La oferta destacada (01/12/2026, lanzamiento de Cartagena 16) va la primera mientras dura; después, como siempre.
+  const destIni=vm.runInContext("(ofertaDestacadaLocal()||{}).slug||''",c);
+  const espInicio=()=>[...(destIni?[destIni]:[]),...emi.filter(o=>o.coleccion==='principales'&&o.slug!==destIni).sort((a,b)=>altaIni(b).localeCompare(altaIni(a))||(enSelIni.has(b.slug)?1:0)-(enSelIni.has(a.slug)?1:0)||
+    a.plataformaNombre.localeCompare(b.plataformaNombre,'es')||a.titulo.localeCompare(b.titulo,'es')).map(o=>o.slug)].slice(0,6);
   const destacadas=JSON.parse(vm.runInContext("JSON.stringify(ofertasInicio(cifrasInicio()).map(o=>o.slug))",c)),carrusel=()=>[...p.obtiene('relNuevasLista').innerHTML.matchAll(/data-perfil-oferta="([^"]+)"/g)].map(m=>m[1]);
   const conAltas=carrusel(),oculto=p.obtiene('relNuevas').hidden,espHoy=espInicio();
   vm.runInContext("var _a=Object.values(TRANSPARENCIA_POR_SLUG).map(e=>[e,e.anadidaEl]);_a.forEach(([e])=>e.anadidaEl='2000-01-01');huellaInicio='';pintarInicio()",c);
@@ -2779,7 +2782,7 @@ for(const [nombre,alterar] of [
     JSON.stringify(conAltas)===JSON.stringify(destacadas)&&JSON.stringify(conAltas)===JSON.stringify(espHoy)&&conAltas.length<=6&&
     new Set(conAltas).size===conAltas.length&&oculto===!conAltas.length&&
     // Todas con la misma fecha: primero las de la Selección.
-    JSON.stringify(sinAltas[0])===JSON.stringify(espSin)&&sinAltas[0].slice(0,Math.min(6,enSelIni.size)).every(x=>enSelIni.has(x))&&!sinAltas[1]&&
+    JSON.stringify(sinAltas[0])===JSON.stringify(espSin)&&sinAltas[0].filter(x=>x!==destIni).slice(0,Math.min(5,enSelIni.size)).every(x=>enSelIni.has(x))&&!sinAltas[1]&&
     /id="relPortada"[\s\S]*id="relNuevas"[\s\S]*id="mercado"/.test(panelInicioHTML));
   // 21/11/2026, orden de Víctor («lo que más actualizado esté, si la documentación la hemos actualizado o hemos añadido
   // la ficha»): cada tarjeta de Inicio lleva su fecha más reciente: «Añadida el» (alta), «Verificada el» (catálogo, solo
