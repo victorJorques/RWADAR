@@ -152,18 +152,11 @@ function fuentes(lista) {
         ' <span>· consultada el ' + esc(corta(f.consultadaEl)) + '</span>' : '') + '</li>').join('') + '</ul>';
 }
 
-/* Compartir (01/12/2026, petición de Víctor): WhatsApp, Correo y Copiar enlace en cada ficha de oferta y plataforma.
-   Los dos enlaces funcionan sin JavaScript; «Copiar enlace» lo atiende assets/compartir-20261201.js, que pinta lo mismo
-   en la web principal. */
-function compartirHtml(url,titulo) {
-  const t = String(titulo).replace(/\s+/g,' ').trim().slice(0,160)+' · en RWAdar';
-  const id = 'compartirTit-'+url.replace(/[^a-z0-9]+/gi,'-');
-  return '<section class="compartir" aria-labelledby="'+id+'"><h3 class="compartir-tit" id="'+id+'">Compartir esta ficha</h3><div class="compartir-botones">'+
-    '<a class="compartir-b compartir-whatsapp" href="'+esc('https://wa.me/?text='+encodeURIComponent(t+'\n'+url))+'" target="_blank" rel="noopener" aria-label="Compartir por WhatsApp: '+esc(titulo)+'">WhatsApp</a>'+
-    '<a class="compartir-b compartir-correo" href="'+esc('mailto:?subject='+encodeURIComponent(t)+'&body='+encodeURIComponent(t+'\n\n'+url))+'" aria-label="Compartir por correo: '+esc(titulo)+'">Correo</a>'+
-    '<button class="compartir-b compartir-copiar" type="button" data-compartir-copiar="'+esc(url)+'">Copiar enlace</button>'+
-    '</div><p class="compartir-estado" role="status" aria-live="polite"></p></section>';
-}
+/* Compartir (01/12/2026, petición de Víctor): el botón «Compartir» al principio de cada ficha de oferta y plataforma,
+   que despliega WhatsApp, Correo y Copiar enlace con sus iconos. El mismo HTML que la web principal
+   (assets/compartir-20261201.js); se abre sin JavaScript y «Copiar enlace» lo atiende ese mismo archivo. */
+const { html: compartirHtmlComun } = require('./rwadar-site/assets/compartir-20261201.js');
+const compartirHtml = (url, titulo) => compartirHtmlComun({ url, titulo });
 
 function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',organizacion,oferta}) {
   const tituloPestana = (titulo.length > 55 ? titulo.slice(0,54).trimEnd() + '…' : titulo) + ' · RWAdar';
@@ -198,7 +191,7 @@ function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',org
     '</head><body><a class="saltar" href="#contenido">Saltar al contenido</a><header class="cabecera"><a class="marca" href="/" aria-label="RWAdar · Inicio">RWA<span>dar</span></a>' +
     '<nav aria-label="Principal"><a href="/#emisiones" data-volver="ofertas">Ofertas</a><a href="/#tool">Plataformas</a><a href="/academy/">Academy</a><a href="/cambios">Novedades</a></nav></header>' +
     '<div data-selector-idioma></div><main id="contenido"'+(organizacion ? ' data-ficha-consulta' : ' data-idioma-documental="es"')+(oferta ? ' data-oferta="'+esc(json(oferta))+'"' : '')+'><p class="migas"><a href="/">Inicio</a> / <span'+ORIGINAL+'>'+esc(titulo)+'</span></p>' +
-    '<h1'+(organizacion ? ORIGINAL : '')+'>'+esc(titulo)+'</h1>'+contenido+(organizacion ? compartirHtml(ORIGEN+ruta,titulo) : '')+'</main><footer><p>RWAdar es un catálogo gratuito con información propia. Que algo aparezca aquí no es una recomendación ni una garantía. Si inviertes, lo haces directamente con el proveedor.</p>' +
+    '<h1'+(organizacion ? ORIGINAL : '')+'>'+esc(titulo)+'</h1>'+(organizacion ? compartirHtml(ORIGEN+ruta,titulo) : '')+contenido+'</main><footer><p>RWAdar es un catálogo gratuito con información propia. Que algo aparezca aquí no es una recomendación ni una garantía. Si inviertes, lo haces directamente con el proveedor.</p>' +
     '<nav aria-label="Información"><a href="/metodologia">Cómo verificamos</a><a href="/transparencia-comercial">Transparencia comercial</a><a href="/privacidad">Privacidad y aviso legal</a>' +
     '<a href="/novedades.xml">RSS</a><a href="mailto:rwadares@gmail.com">Comunicar un error</a></nav></footer></body></html>\n';
 }

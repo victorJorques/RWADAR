@@ -768,24 +768,38 @@ test('ES/EN marca títulos, valores y citas originales sin cambiar datos y muest
   assert.equal(JSON.stringify(oferta),original);
 });
 
-test('compartir: WhatsApp, correo y «Copiar o más» con la ficha pública, en ofertas, plataformas y la Ficha clara', () => {
+test('compartir: botón al principio de la ficha que despliega WhatsApp, Correo y Copiar enlace con sus logos reales', () => {
   const fuente = fs.readFileSync(path.join(RAIZ, 'componentes/Compartir.js'), 'utf8');
   assert.match(fuente, /https:\/\/wa\.me\/\?text=/);
   assert.match(fuente, /mailto:\?subject=/);
-  assert.match(fuente, /Share\.share/);
+  // Logos reales: el trazado oficial de WhatsApp (Simple Icons) y el icono de Gmail de 2020, a todo color.
+  const wa = fs.readFileSync(path.join(RAIZ, '..', 'rwadar-editorial-source/compartir/whatsapp-simple-icons-16.39.0.svg'), 'utf8').match(/<path d="([^"]+)"/)[1];
+  assert.ok(fuente.includes(`<Path fill="#25D366" d="${wa}" />`), 'logo de WhatsApp');
+  const gm = fs.readFileSync(path.join(RAIZ, '..', 'rwadar-editorial-source/compartir/gmail-2020-wikimedia.svg'), 'utf8');
+  for (const m of gm.matchAll(/<path fill="([^"]+)" d="([^"]+)"\/>/g)) assert.ok(fuente.includes(`<Path fill="${m[1]}" d="${m[2]}" />`), 'logo de Gmail');
+  for (const t of ["'WhatsApp'", "'Correo'", "'Copiar enlace'", '>Compartir<']) assert.ok(fuente.includes(t), t);
+  // Al principio de cada ficha: tras el título de la oferta, tras la categoría de la plataforma y en la Ficha clara.
+  const ofertas = fs.readFileSync(path.join(RAIZ, 'componentes/Ofertas.js'), 'utf8');
+  assert.match(ofertas, /accessibilityRole="header">\{oferta\.titulo\}<\/Text>\n\s*\{\/\*[^*]*\*\/\}\n\s*\{fichaPublica \? <Compartir url=\{fichaPublica\} titulo=\{oferta\.titulo\} \/> : null\}/);
   const app = fs.readFileSync(path.join(RAIZ, 'App.js'), 'utf8');
-  assert.match(app, /<Compartir url=\{`\$\{ORIGEN_COMPARTIR\}\/plataformas\/\$\{p\.slug\}`\} titulo=\{p\.nombre\} \/>/);
-  assert.match(fs.readFileSync(path.join(RAIZ, 'componentes/Ofertas.js'), 'utf8'), /<Compartir url=\{fichaPublica\} titulo=\{oferta\.titulo\} \/>/);
-  assert.match(fs.readFileSync(path.join(RAIZ, 'componentes/FichaPropia.js'), 'utf8'), /<Compartir compacto url=/);
+  assert.match(app, /<Text style=\{e\.detCategoria\}>\{p\.categoria\}<\/Text>\n\s*\{\/\*[^*]*\*\/\}\n\s*\{\/\^\[a-z0-9\][^\n]*<Compartir url=\{`\$\{ORIGEN_COMPARTIR\}\/plataformas\/\$\{p\.slug\}`\} titulo=\{p\.nombre\} \/>/);
+  assert.match(fs.readFileSync(path.join(RAIZ, 'componentes/FichaPropia.js'), 'utf8'), /<Compartir url=\{String\(url\)\.split/);
   const babel2 = require('@babel/core');
   const cjs = require('@babel/plugin-transform-modules-commonjs');
   const { code } = babel2.transformSync(fuente.replace(/^import[\s\S]*?from '\.\.\/lib\/tema';\n/, ''), { babelrc: false, configFile: false, plugins: [jsx, cjs] });
   const m = { exports: {} };
-  new Function('module', 'exports', 'React', 'Linking', 'Share', 'StyleSheet', 'Pressable', 'Text', 'View', 'C', 'F', code)(
-    m, m.exports, { createElement: () => null }, {}, {}, { create: (x) => x }, 'Pressable', 'Text', 'View', {}, {});
+  let compartido = null;
+  const RN = { Linking: {}, Share: { share: async (x) => { compartido = x; } }, StyleSheet: { create: (x) => x } };
+  new Function('module', 'exports', 'React', 'useState', 'RN', 'Svg', 'Circle', 'Path', 'Pressable', 'Text', 'View', 'C', 'F', code)(
+    m, m.exports, { createElement: () => null }, (v) => [v, () => {}], RN, 'Svg', 'Circle', 'Path', 'Pressable', 'Text', 'View', {}, {});
   const e = m.exports.enlacesCompartir('https://rwadar.pages.dev/campanas/cartagena-16/', 'Cartagena 16 · 40 apartamentos');
   assert.equal(e.whatsapp, 'https://wa.me/?text=' + encodeURIComponent('Cartagena 16 · 40 apartamentos · en RWAdar\nhttps://rwadar.pages.dev/campanas/cartagena-16/'));
   assert.ok(e.correo.startsWith('mailto:?subject=Cartagena%2016'));
   assert.equal(m.exports.urlCompartible('https://otra.web/x'), false);
   assert.equal(m.exports.urlCompartible('https://rwadar.pages.dev/ofertas/spiko-letras-del-tesoro-libra'), true);
+  let copiado = '';
+  assert.equal(m.exports.copiarEnlace('https://rwadar.pages.dev/plataformas/dtcc', 'DTCC', { setString: (t) => { copiado = t; } }), true);
+  assert.equal(copiado, 'https://rwadar.pages.dev/plataformas/dtcc');
+  assert.equal(m.exports.copiarEnlace('https://rwadar.pages.dev/plataformas/dtcc', 'DTCC', null), false, 'sin portapapeles, el menú del sistema');
+  assert.match(compartido.message, /DTCC · en RWAdar\nhttps:\/\/rwadar\.pages\.dev\/plataformas\/dtcc/);
 });

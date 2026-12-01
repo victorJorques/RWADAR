@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-01.4: vigencia hasta el 16/12",
+  "nota": "Compartir desplegable con logos reales, al principio de cada ficha",
   "revisionAprobada": {
-    "commit": "c27cfcc2f3327ccbb2be25adbe653286673b7b19",
-    "contenidoSha256": "sha256:ae84a48ef1cf0a3251b3ee7e0891171e04a220b0848d8ccf478c4c8fdc5a5b9e",
+    "commit": "35dd652885b6e67ae4ff0e0d6fa0d50c005c32bc",
+    "contenidoSha256": "sha256:04e30e82536d2f7ab333ba1e6ca8540f571ef8e8358aad665ae22978f5718004",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

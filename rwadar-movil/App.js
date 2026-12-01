@@ -2216,6 +2216,8 @@ function Detalle({ p, sigue, onCerrar, onSeguir, deshabilitado }) {
             contentContainerStyle={e.detCuerpo} contentInsetAdjustmentBehavior="never">
             <Text noTraducir idiomaOriginal="es-ES" style={e.detNombre} accessibilityRole="header">{p.nombre}</Text>
             <Text style={e.detCategoria}>{p.categoria}</Text>
+            {/* Compartir, lo primero al abrir la ficha (01/12/2026, petición de Víctor). */}
+            {/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.slug || '') ? <Compartir url={`${ORIGEN_COMPARTIR}/plataformas/${p.slug}`} titulo={p.nombre} /> : null}
             {verificacion ? (
               <PanelVerificacionLocal verificacion={verificacion} />
             ) : (
@@ -2248,7 +2250,6 @@ function Detalle({ p, sigue, onCerrar, onSeguir, deshabilitado }) {
               accessibilityRole="link">
               <Text style={e.botonBordeTxt}>Abrir la web oficial ↗</Text>
             </Pressable>
-            {/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.slug || '') ? <Compartir url={`${ORIGEN_COMPARTIR}/plataformas/${p.slug}`} titulo={p.nombre} /> : null}
             <Text style={e.nota}>
               {verificacion
                 ? 'Revisión de fuentes primarias, sin comprobación transaccional. No acredita una oferta abierta ni constituye asesoramiento financiero.'

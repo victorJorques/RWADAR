@@ -543,6 +543,8 @@ export function DetalleOferta({
               : oferta.coleccion === 'secundario' || oferta.tipo === 'secundario' ? 'Reventa entre inversores' : 'Oferta principal'}</Text>
             <FuenteOriginal idiomaOriginal="es-ES" />
             <Text noTraducir idiomaOriginal="es-ES" style={e.modalTitulo} accessibilityRole="header">{oferta.titulo}</Text>
+            {/* Compartir, lo primero al abrir la ficha (01/12/2026, petición de Víctor). */}
+            {fichaPublica ? <Compartir url={fichaPublica} titulo={oferta.titulo} /> : null}
             {oferta.patrocinada ? (
               <Text style={e.patrocinioAviso}>
                 Patrocinada. Consulta la relación comercial en la ficha; no cambia el orden editorial ni implica recomendación.
@@ -632,7 +634,6 @@ export function DetalleOferta({
                   </Pressable>
                 </View>
               ) : null}
-              {fichaPublica ? <Compartir url={fichaPublica} titulo={oferta.titulo} /> : null}
               {fichaOficial ? (
                 <Pressable onPress={() => onAbrirEnlace(fichaOficial)}
                   style={({ pressed }) => [e.enlaceSecundario, pressed && e.pulsado]}

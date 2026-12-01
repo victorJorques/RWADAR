@@ -1608,7 +1608,7 @@ function openDrawer(i){
   ? `<aside class="pn-origen-visual" aria-label="Origen de la portada"><strong>Imagen ilustrativa</strong><span>Representación editorial creada por RWAdar para explicar ${escHtml(p.cat.toLowerCase())}. No muestra un activo concreto de ${escHtml(p.n)}.</span></aside>`
   : `<aside class="pn-origen-visual oficial" aria-label="Origen de la portada"><strong>Imagen oficial</strong><span>Portada procedente de una fuente oficial y usada con finalidad informativa.</span></aside>`;
  document.getElementById('dwId').innerHTML=`${siglaEl(p)}<div><h3 id="dwTitulo">${escHtml(p.n)}</h3><div class="cat">${escHtml(p.cat)}</div></div>`;
- document.getElementById('dwBody').innerHTML=`
+ document.getElementById('dwBody').innerHTML=`${compartirFichaHtml(propia,p.n)}
   <section class="pn-seccion pn-resumen" aria-labelledby="dwResumenTit">
    <h4 id="dwResumenTit">Resumen</h4>
    <p id="dwResumen">${escHtml(p.nota)}</p>
@@ -1645,7 +1645,6 @@ function openDrawer(i){
    <h4 id="dwSeguimientoTit">Seguimiento</h4>
    <div id="dwVigilar"></div>
   </section>
-  ${compartirFichaHtml(propia,p.n)}
   <div class="pn-web-escritorio">
    ${web?`<a class="pn-cta" href="${escHtml(web)}" target="_blank" rel="noopener">Abrir ${escHtml(p.n)} ↗</a>`:'<p class="pn-nota">Web oficial no disponible.</p>'}
    <p class="pn-nota">Se abre la web oficial en otra pestaña. Comprueba siempre los datos en la web oficial.</p>
@@ -3046,7 +3045,8 @@ function abrirDetalleOfertaLocal(slug){
  d.innerHTML='<div class="escaparate-dialogo-marco"><header class="escaparate-dialogo-cab">'+
   '<div><span>'+(o.coleccion==='en_camino'?'Próxima':o.coleccion==='secundario'||secundario?'Reventa entre inversores':'Oferta principal')+'</span><h2 id="escaparateDetalleTitulo">'+escHtml(o.titulo)+'</h2></div>'+
   '<button type="button" data-cerrar-detalle aria-label="Cerrar detalle">×</button></header>'+
-  '<div class="escaparate-dialogo-cuerpo">'+esencial+
+  /* Compartir, lo primero al abrir la ficha (01/12/2026, petición de Víctor). */
+  '<div class="escaparate-dialogo-cuerpo">'+compartirFichaHtml(rutaFichaPublica('ofertas',o.slug),o.titulo)+esencial+
   (avisos.length?'<section class="escaparate-dialogo-seccion" aria-labelledby="detalleAvisosTit"><h3 id="detalleAvisosTit">Avisos de esta oferta</h3><ul class="escaparate-dialogo-avisos">'+
    avisos.map(x=>'<li>'+escHtml(x)+'</li>').join('')+'</ul></section>':'')+
   '<div class="escaparate-dialogo-imagen"><img src="'+escHtml(imagen.src)+'" alt="'+
@@ -3054,7 +3054,7 @@ function abrirDetalleOfertaLocal(slug){
   '<section class="escaparate-dialogo-seccion escaparate-antes-fuente"><h3>Antes de invertir</h3><ul><li>Puedes perder parte o todo lo que inviertas.</li><li>La salida depende del contrato y puede requerir compradores.</li><li>Comprueba quién custodia el activo y quién responde.</li><li>El registro de una empresa no cubre todos sus productos.</li></ul></section>'+
   /* Un div, no un footer: la regla global de footer lo ocultaba en el móvil. */
   '<div class="escaparate-dialogo-pie"><p>No es una recomendación de inversión. RWAdar no vende ni recibe tu dinero: confirma las condiciones con el proveedor.</p><div>'+enlaces+'</div></div>'+
-  enlaceFichaPublicaHtml(rutaFichaPublica('ofertas',o.slug))+compartirFichaHtml(rutaFichaPublica('ofertas',o.slug),o.titulo)+
+  enlaceFichaPublicaHtml(rutaFichaPublica('ofertas',o.slug))+
   (paisWeb()?paisWeb().detalleHtml(o):'')+transparenciaDetalleHtml(o,resumen)+
   '<details class="escaparate-dialogo-seccion escaparate-detalle-ampliable"><summary>Acceso, salida y costes, con su fuente</summary>'+datosClaveOfertaHtml(resumen,true,metricas)+'</details>'+
   doc.ficha+doc.referencias+
