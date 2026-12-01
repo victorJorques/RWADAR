@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Lanzamiento de Cartagena 16 (Hausera), 01/12/2026: catálogo 2026-12-01 aplicado (revisión 7b90eb12, 84 plataformas y 47 ofertas, con Hausera y Cartagena 16), Ficha clara en /campanas/cartagena-16/ (web y app), oferta destacada en Inicio y Ofertas, franja de empresas colaboradoras y Transparencia comercial §5, y medición de visitas y clics en Cloudflare.",
+  "nota": "Medición de campañas para el lanzamiento de Cartagena 16 (01/12/2026): migración 40 y /api/medir (sumas por día, sin datos personales), flujo «Medición de campañas (base)» y el apartado «Páginas de campaña» de Privacidad, por orden expresa de Víctor.",
   "revisionAprobada": {
-    "commit": "cb48978d573a3425d596f6e85bd56e4aabf7ea4f",
-    "contenidoSha256": "sha256:29a5113bc2392c4a59c8cbf8cb00e881b7629bea6575409ac3dc43cab26c2b6b",
+    "commit": "27ce44e33d61dd0ecf5ec215da8df4db141be140",
+    "contenidoSha256": "sha256:9f168688e3836dd9e5ea6d68f2608170d7efee84826c74ba4a1dba00eb8a0be5",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
