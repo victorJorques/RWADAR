@@ -515,3 +515,5 @@ body.en-app .fi-migas { display: none; }
 .fi-video-v { display: block; width: 100%; aspect-ratio: 16/9; background: #000; }
 .fi-video.reproduciendo figcaption { display: none; }
 @media (max-width: 520px) { .fi-video-play { padding: 10px 16px 10px 10px; font-size: 14px; } .fi-video-icono { width: 38px; height: 38px; } .fi-video-icono::after { left: 15px; top: 11px; border-width: 8px 0 8px 13px; } }
+/* El radar de la marca, el mismo que en Inicio (01/12/2026). */
+.marca-radar-img { width: 30px; height: 30px; flex: 0 0 30px; display: block; }

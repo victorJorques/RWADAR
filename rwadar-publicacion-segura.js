@@ -207,6 +207,7 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'assets/ficha-pagina-20261022.js',
   'assets/compartir-20261201.js',
   'assets/compartir-20261201.css',
+  'assets/marca-radar-20261201.svg',
   'assets/fichas-20261022.css',
   'assets/fuentes/geist-normal-6ab67a4f11f1.woff2',
   'assets/fuentes/geist-italic-0138eaff66cd.woff2',
