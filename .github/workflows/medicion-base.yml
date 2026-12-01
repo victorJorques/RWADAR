@@ -18,6 +18,14 @@ name: Medición de campañas (base)
 #   apagar          apaga la medición (las sumas se conservan).
 #   verificar-40    solo lee.
 #   informe-cartagena16  solo lee: las sumas por día, en el resumen del flujo.
+#   ensayo-42       la 42 (lo compartido: rwadar-app/db/42_medicion_compartir.sql)
+#                   y los verificadores de la 42 y la 40, en una transacción que
+#                   se deshace. Petición de Víctor del 01/12/2026: «que
+#                   cuantifique también las entradas… las del link… y las
+#                   compartidas»; permiso: «Tienes mi permiso para tocar lo que
+#                   necesites».
+#   aplicar-42      con copia cifrada antes (35 días).
+#   verificar-42    solo lee.
 #
 # Las que cambian la base piden MEDICION en «confirmar».
 # Usa los secretos de la copia de seguridad: SUPABASE_DB_URL y COPIA_CLAVE.
@@ -36,8 +44,11 @@ on:
           - activar-cartagena16
           - apagar
           - informe-cartagena16
+          - ensayo-42
+          - verificar-42
+          - aplicar-42
       confirmar:
-        description: 'Escribe MEDICION para aplicar-40, activar-cartagena16 o apagar'
+        description: 'Escribe MEDICION para aplicar-40, aplicar-42, activar-cartagena16 o apagar'
         required: false
         type: string
 
@@ -78,6 +89,7 @@ jobs:
           export LC_ALL=C
           D=rwadar-app/db
           V40="$D/40_medicion_campanas_verificar.sql"
+          V42="$D/42_medicion_compartir_verificar.sql"
           ENSAYO=no; COPIA=no; INFORME=no; SQL=""
           case "$ACCION" in
             ensayo-40)           SQL="$D/40_medicion_campanas.sql"; CAMBIA=no; ENSAYO=si ;;
@@ -86,15 +98,18 @@ jobs:
             activar-cartagena16) SQL="$D/40_medicion_campana_cartagena16.sql"; CAMBIA=si ;;
             apagar)              SQL="$D/40_medicion_campanas_apagar.sql"; CAMBIA=si ;;
             informe-cartagena16) SQL="$V40"; CAMBIA=no; INFORME=si ;;
+            ensayo-42)           SQL="$D/42_medicion_compartir.sql"; CAMBIA=no; ENSAYO=si ;;
+            verificar-42)        SQL="$V42"; CAMBIA=no ;;
+            aplicar-42)          SQL="$D/42_medicion_compartir.sql"; CAMBIA=si; COPIA=si ;;
             *) echo "Acción no válida: $ACCION"; exit 1 ;;
           esac
-          for f in "$SQL" "$V40" "$D/40_medicion_campanas_activar.sql" "$D/40_medicion_campana_cartagena16.sql"; do
+          for f in "$SQL" "$V40" "$V42" "$D/40_medicion_campanas_activar.sql" "$D/40_medicion_campana_cartagena16.sql"; do
             test -f "$f" || { echo "No existe $f"; exit 1; }
           done
           if [ "$CAMBIA" = si ] && [ "$CONFIRMAR" != "MEDICION" ]; then
             echo "Esta acción cambia la base: escribe MEDICION en «confirmar»."; exit 1
           fi
-          { echo "ACCION=$ACCION"; echo "SQL=$SQL"; echo "CAMBIA=$CAMBIA"; echo "ENSAYO=$ENSAYO"; echo "COPIA=$COPIA"; echo "INFORME=$INFORME"; echo "V40=$V40"; echo "D=$D"; } >> "$GITHUB_ENV"
+          { echo "ACCION=$ACCION"; echo "SQL=$SQL"; echo "CAMBIA=$CAMBIA"; echo "ENSAYO=$ENSAYO"; echo "COPIA=$COPIA"; echo "INFORME=$INFORME"; echo "V40=$V40"; echo "V42=$V42"; echo "D=$D"; } >> "$GITHUB_ENV"
 
       - name: Instalar psql y pg_dump 17 (misma versión que Supabase)
         run: |
@@ -129,9 +144,15 @@ jobs:
         run: |
           set -euo pipefail
           ENSAYO_SQL="$(mktemp)"
-          { echo 'begin;'; cat "$SQL" "$V40" "$D/40_medicion_campanas_activar.sql" "$D/40_medicion_campana_cartagena16.sql"; echo 'rollback;'; } > "$ENSAYO_SQL"
-          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$ENSAYO_SQL"
-          echo "ENSAYO CORRECTO: la 40, su verificador, el encendido y la campaña pasan en producción. No se ha cambiado nada (rollback)."
+          if [ "$ACCION" = ensayo-42 ]; then
+            { echo 'begin;'; cat "$SQL" "$V42" "$V40"; echo 'rollback;'; } > "$ENSAYO_SQL"
+            psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$ENSAYO_SQL"
+            echo "ENSAYO CORRECTO: la 42 y los verificadores de la 42 y la 40 pasan en producción. No se ha cambiado nada (rollback)."
+          else
+            { echo 'begin;'; cat "$SQL" "$V40" "$D/40_medicion_campanas_activar.sql" "$D/40_medicion_campana_cartagena16.sql"; echo 'rollback;'; } > "$ENSAYO_SQL"
+            psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$ENSAYO_SQL"
+            echo "ENSAYO CORRECTO: la 40, su verificador, el encendido y la campaña pasan en producción. No se ha cambiado nada (rollback)."
+          fi
 
       - name: Aplicar
         if: env.CAMBIA == 'si'
@@ -152,6 +173,7 @@ jobs:
         run: |
           set -euo pipefail
           psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$V40"
+          case "$ACCION" in *-42) psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$V42" ;; esac
 
       - name: Informe (solo sumas por día)
         if: env.INFORME == 'si'

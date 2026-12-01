@@ -614,13 +614,18 @@ test('textos-radar-base.yml: acciones fijas de la 38, solo desde main, en la col
 test('medicion-base.yml: acciones fijas de la 40, solo desde main, en la cola del catálogo, MEDICION y copia antes de aplicar', () => {
   const flujo = leer('.github/workflows/medicion-base.yml');
   const opciones = flujo.match(/ {6}accion:\n(?: {8}.*\n)*? {8}options:\n((?: {10}- .*\n)+)/)?.[1].trim().split('\n').map(l => l.trim().slice(2));
-  assert.deepEqual(opciones, ['ensayo-40', 'verificar-40', 'aplicar-40', 'activar-cartagena16', 'apagar', 'informe-cartagena16']);
+  assert.deepEqual(opciones, ['ensayo-40', 'verificar-40', 'aplicar-40', 'activar-cartagena16', 'apagar', 'informe-cartagena16',
+    'ensayo-42', 'verificar-42', 'aplicar-42']);
   const casos = [...flujo.matchAll(/^ {12}([a-z0-9-]+)\)\s+SQL="([^"]+)";\s+CAMBIA=(si|no)(.*)$/gm)].map(m => [m[1], m[2], m[3], m[4]]);
   assert.deepEqual(casos.map(c => c.slice(0, 3)), [
     ['ensayo-40', '$D/40_medicion_campanas.sql', 'no'], ['verificar-40', '$V40', 'no'],
     ['aplicar-40', '$D/40_medicion_campanas.sql', 'si'], ['activar-cartagena16', '$D/40_medicion_campana_cartagena16.sql', 'si'],
-    ['apagar', '$D/40_medicion_campanas_apagar.sql', 'si'], ['informe-cartagena16', '$V40', 'no']]);
+    ['apagar', '$D/40_medicion_campanas_apagar.sql', 'si'], ['informe-cartagena16', '$V40', 'no'],
+    ['ensayo-42', '$D/42_medicion_compartir.sql', 'no'], ['verificar-42', '$V42', 'no'], ['aplicar-42', '$D/42_medicion_compartir.sql', 'si']]);
   assert.match(casos[2][3], /COPIA=si/, 'aplicar-40 hace la copia cifrada antes');
+  assert.match(casos[8][3], /COPIA=si/, 'aplicar-42 hace la copia cifrada antes');
+  assert.match(casos[6][3], /ENSAYO=si/, 'ensayo-42 se deshace');
+  for (const f of ['42_medicion_compartir.sql', '42_medicion_compartir_verificar.sql']) assert.ok(fs.existsSync(path.join(raiz, 'rwadar-app/db', f)), f);
   for (const f of ['40_medicion_campanas.sql', '40_medicion_campanas_verificar.sql', '40_medicion_campanas_activar.sql',
     '40_medicion_campanas_apagar.sql', '40_medicion_campana_cartagena16.sql']) assert.ok(fs.existsSync(path.join(raiz, 'rwadar-app/db', f)), f);
   assert.match(flujo, /if \[ "\$CAMBIA" = si \] && \[ "\$CONFIRMAR" != "MEDICION" \]; then/);

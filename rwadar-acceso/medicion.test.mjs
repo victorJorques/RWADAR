@@ -152,3 +152,11 @@ test('no administrador: 403; parámetros raros: 400; base sin la 40: 404', async
   const sin40 = new Error('auth_rechazado'); sin40.status = 404;
   assert.equal((await lector({ falla: sin40 }).pedir('?campana=campana-prueba')).status, 404);
 });
+
+test('42: el botón Compartir de la ficha cuenta («compartir», por dónde) y una visita llegada por enlace compartido también', async () => {
+  const e = entorno();
+  const r1 = await e.pedir('/api/medir', { datos: { campana: 'campana-prueba', variante: 'web-a', accion: 'compartir', detalle: 'whatsapp' } });
+  const r2 = await e.pedir('/api/medir', { datos: { campana: 'campana-prueba', variante: 'web-a', accion: 'ficha_vista', detalle: 'compartido-whatsapp' } });
+  assert.equal(r1.status, 204); assert.equal(r2.status, 204);
+  assert.deepEqual(e.llamadas.map(l => l.cuerpo.p_accion + ':' + l.cuerpo.p_detalle), ['compartir:whatsapp', 'ficha_vista:compartido-whatsapp']);
+});

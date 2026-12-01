@@ -1,5 +1,5 @@
 /* =====================================================================
-   RWAdar · prueba de la migración 40 (medición de campañas)
+   RWAdar · prueba de las migraciones 40 (medición de campañas) y 42 (lo compartido)
    Postgres real en WebAssembly (PGlite): no hay red ni Supabase.
    Uso: node probar-medicion-campanas.mjs
    ===================================================================== */
@@ -39,6 +39,15 @@ db.onNotice = undefined;
 try { await db.exec(leer('db/40_medicion_campanas_verificar.sql')); prueba('verificador sobre la base recién aplicada', true); }
 catch (e) { prueba('verificador: ' + e.message, false); }
 
+// 42: lo compartido. Dos veces (idempotente), su copia en supabase/migrations y su verificador.
+await db.exec(leer('db/42_medicion_compartir.sql'));
+await db.exec(leer('db/42_medicion_compartir.sql'));
+prueba('42: la copia de supabase/migrations es idéntica', leer('db/42_medicion_compartir.sql') === leer('supabase/migrations/20261201200000_medicion_compartir.sql'));
+try { await db.exec(leer('db/42_medicion_compartir_verificar.sql')); prueba('42: verificador', true); }
+catch (e) { prueba('42: verificador: ' + e.message, false); }
+try { await db.exec(leer('db/40_medicion_campanas_verificar.sql')); prueba('42: el verificador de la 40 sigue pasando', true); }
+catch (e) { prueba('42: verificador de la 40: ' + e.message, false); }
+
 // Reloj de prueba: el día lo fija la prueba.
 await db.exec(`create table public._dia(d date not null); insert into public._dia values (date '2026-12-20');
   create or replace function rwadar_medicion.hoy() returns date language sql stable security definer set search_path = '' as $$ select d from public._dia $$;
@@ -65,6 +74,10 @@ const validos = [
   ['web-b', 'tarjeta_abierta', ''], ['app-a', 'ficha_vista', ''], ['web-a', 'ficha_vista', 'directo'], ['web-b', 'ficha_vista', 'catalogo'], ['app-b', 'ficha_vista', 'app'], ['app-b', 'lectura', '75'], ['web-a', 'tiempo', '60'],
   ['web-b', 'simulador', 'favorable'], ['web-b', 'planta', 'pb'], ['app-a', 'foto', 'salon'], ['web-a', 'documento', 'emision'],
   ['web-a', 'guardar', 'si'], ['web-b', 'clic_salida', 'barra'],
+  // 42
+  ['web-a', 'compartir', 'whatsapp'], ['web-a', 'compartir', 'correo'], ['app-a', 'compartir', 'enlace'], ['web-a', 'compartir', 'otro'],
+  ['web-a', 'ficha_vista', 'compartido-whatsapp'], ['web-a', 'ficha_vista', 'compartido-correo'], ['web-a', 'ficha_vista', 'compartido-enlace'],
+  ['web-a', 'ficha_vista', 'compartido-otro'],
 ];
 for (const [v, a, d] of validos) prueba(`válido ${v} ${a} ${d}`, (await medir('campana-prueba', v, a, d)) === true);
 
@@ -74,6 +87,9 @@ const malos = [
   ['campana-prueba', 'web-a', 'compra', ''], ['campana-prueba', 'web-a', 'tarjeta_vista', 'x'], ['campana-prueba', 'web-a', 'ficha_vista', 'instagram-com'], ['campana-prueba', 'web-a', 'lectura', '80'],
   ['campana-prueba', 'web-a', 'tiempo', '5'], ['campana-prueba', 'web-a', 'documento', ''], ['campana-prueba', 'web-a', 'documento', 'Emisión'],
   ['campana-prueba', 'web-a', 'planta', 'abcd'], ['campana-prueba', 'web-a', 'clic_salida', 'a'.repeat(25)],
+  // 42: la lista sigue cerrada.
+  ['campana-prueba', 'web-a', 'compartir', ''], ['campana-prueba', 'web-a', 'compartir', 'telegram'], ['campana-prueba', 'web-a', 'compartir', 'WhatsApp'],
+  ['campana-prueba', 'web-a', 'ficha_vista', 'compartido-telegram'], ['campana-prueba', 'web-a', 'ficha_vista', 'compartido'],
   [null, 'web-a', 'tarjeta_vista', ''], ['campana-prueba', null, 'tarjeta_vista', ''], ['campana-prueba', 'web-a', null, ''],
   ["campana-prueba'; drop table x; --", 'web-a', 'tarjeta_vista', ''],
 ];
@@ -140,5 +156,5 @@ prueba('limpiar borra lo de hace más de 24 meses', borradas === 1);
 try { await db.exec(leer('db/40_medicion_campanas_verificar.sql')); prueba('verificador al final', true); }
 catch (e) { prueba('verificador al final: ' + e.message, false); }
 
-console.log(`RWAdar 40 · medición de campañas: ${ok} pruebas bien, ${mal} mal`);
+console.log(`RWAdar 40 y 42 · medición de campañas: ${ok} pruebas bien, ${mal} mal`);
 process.exit(mal ? 1 : 0);
