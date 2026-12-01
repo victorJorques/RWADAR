@@ -167,6 +167,8 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'assets/analitica-20260927.js',
   // La página puente hacia el proveedor (01/12/2026).
   'assets/ir-20261201.js',
+  // Logo de la primera empresa colaboradora (01/12/2026), en la franja «Empresas colaboradoras».
+  'assets/hausera-logo-20261201.png',
   'assets/baja-20261105.js',
   'assets/error-20260820.css',
   'assets/ficha-editorial-20261022.js',

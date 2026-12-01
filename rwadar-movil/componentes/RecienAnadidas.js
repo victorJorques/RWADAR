@@ -6,7 +6,7 @@ import { ImagenOferta, avisosCriticos, lugarConPais, ofertaParaResumen } from '.
 import { resumenOferta } from '../lib/ficha-editorial';
 import { imagenEditorialOferta } from '../fixtures/imagenes-editoriales';
 import { esNueva, fechaTarjeta } from '../lib/recien-anadidas';
-import { esDestacada } from '../lib/destacadas';
+import { OFERTA_DESTACADA, esDestacada } from '../lib/destacadas';
 import { textosInicio } from '../lib/inicio-contenido';
 import { datosTarjetaOferta, fechaES, noDisponiblePais } from '../lib/transparencia';
 import { C, F, R, T, UI, pulsado } from '../lib/tema';
@@ -91,6 +91,7 @@ export default function RecienAnadidas({ ofertas = [], seleccion = new Set(), on
                   ))}
                 </View>
                 {letra ? <Text noTraducir style={e.letra}>{letra}</Text> : null}
+                {destacada ? <Text style={e.letra}>{OFERTA_DESTACADA.colabora}</Text> : null}
                 {bloqueo ? (
                   <Text style={e.aviso}>
                     <Text style={e.avisoStopMarca}>Importante</Text> · <Text noTraducir idiomaOriginal="es-ES">{bloqueo.texto}</Text>

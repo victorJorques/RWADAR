@@ -7,6 +7,7 @@ import { Icono } from './Navegacion';
 import { AVISO_COMUN, DESTINOS, LECCIONES, NIVELES } from '../lib/academy-contenido';
 import { leerProgresoAcademy, guardarProgresoAcademy } from '../lib/datos';
 import { alternarLeida, progresoVacio, registrarTest } from '../lib/academy-progreso';
+import Colaboradoras from './Colaboradoras';
 
 /* ---------------------------------------------------------------------
    RWAdar Academy, nativa
@@ -124,6 +125,8 @@ export default function Academy({ slug, onAbrirLeccion, onVolver, onCerrar, onAc
         ) : (
           <Indice progreso={progreso} onAbrirLeccion={onAbrirLeccion} onExplicar={onExplicar} />
         )}
+        {/* Empresas colaboradoras (01/12/2026), al final de cada pestaña. */}
+        {!leccion ? <Colaboradoras onAbrirEnlace={(url) => onAccion?.({ app: 'web', url })} /> : null}
       </ScrollView>
     </View>
   );

@@ -12,6 +12,7 @@ import NoticiasSector from './NoticiasSector';
 import AprendeInicio, { enlaceCorto } from './AprendeInicio';
 import CalculadoraInicio, { ResultadoFlotante } from './CalculadoraInicio';
 import Colabora from './Colabora';
+import Colaboradoras from './Colaboradoras';
 import { useVistoEnPantalla } from './CampanaAvisos';
 import { ofertasDestacadas } from '../lib/recien-anadidas';
 import { textosInicio } from '../lib/inicio-contenido';
@@ -245,6 +246,9 @@ export default function Inicio({
           <Text noTraducir style={e.verTxtPie}>{b.notaLegal}{' →'}</Text>
         </Pressable>
       </View>
+
+      {/* 8 · Empresas colaboradoras (01/12/2026): la franja pequeña del final, como en la web. */}
+      <Colaboradoras onAbrirEnlace={onAbrirEnlace} />
     </ScrollView>
     <ResultadoFlotante estado={calculoFlotante} />
 

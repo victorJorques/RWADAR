@@ -1956,7 +1956,7 @@ function destacadaOfertasHtml(catalogo){
  const o=ofertaDestacadaLocal(catalogo);
  if(!o||emiCat&&o.categoria!==emiCat||!coincideBusquedaOfertaLocal(o)||paisWeb()&&!paisWeb().pasaFiltro(o))return '';
  return '<div class="catalogo-bloque catalogo-destacada" role="group" aria-labelledby="emiDestacadaTit"><header class="catalogo-bloque-cab"><h3 id="emiDestacadaTit">Destacada <span>· nueva en RWAdar; no es una recomendación</span></h3></header>'+
-  tarjetaOfertaLocal(o,{nivel:4})+'</div>';
+  tarjetaOfertaLocal(o,{nivel:4})+'<p class="catalogo-destacada-nota">'+escHtml(OFERTA_DESTACADA.colabora)+' <a href="/transparencia-comercial#colaboradoras">Qué significa</a></p></div>';
 }
 function seccionReferenciasCatalogo(catalogo,coleccion){
  const todas=catalogo.filter(o=>o.coleccion===coleccion);
@@ -2014,7 +2014,8 @@ function inicioSinCifras(){return Boolean(CATALOGO_CADUCADO||CATALOGO_SIN_COMPRO
    vigente y hasta el día «hasta»; no es una recomendación ni hay pago (Transparencia comercial). Su ficha es la «Ficha
    clara» de /ofertas/<slug>, revisada con Hausera: al abrirla se va a esa página. La app hace lo mismo
    (lib/destacadas.js). */
-const OFERTA_DESTACADA=Object.freeze({slug:'hausera-cartagena-16',hasta:'2026-12-23'});
+const OFERTA_DESTACADA=Object.freeze({slug:'hausera-cartagena-16',hasta:'2026-12-23',
+ colabora:'Hausera colabora con RWAdar facilitando su documentación oficial. No hay pago: RWAdar no cobra por la ficha ni recibe dinero de las inversiones.'});
 const FICHAS_PROPIAS=new Set(['hausera-cartagena-16']);
 function ofertaDestacadaLocal(lista){
  const hoy=new Date().toISOString().slice(0,10);
@@ -2215,6 +2216,7 @@ function tarjetaInicioHtml(o,i,seleccion){
   '<p class="rel-tarjeta-datos"><span>Mínimo</span> <b>'+escHtml(dc.minimo)+'</b><span class="rel-tarjeta-sep" aria-hidden="true"> · </span><span>'+escHtml(dc.pais)+'</span> <b>'+escHtml(noEsp?'No disponible':dc.espanaCorta)+'</b></p>'+
   (noEsp?'<p class="rel-nueva-aviso escaparate-no-disponible">No disponible desde '+escHtml(dc.pais)+'</p>':'')+
   (nota?'<p class="rel-tarjeta-nota">'+escHtml(nota)+'</p>':'')+
+  (typeof OFERTA_DESTACADA!=='undefined'&&o.slug===OFERTA_DESTACADA.slug?'<p class="rel-tarjeta-nota">'+escHtml(OFERTA_DESTACADA.colabora)+'</p>':'')+
   (bloqueo?'<p class="rel-nueva-aviso rel-nueva-bloqueo"><b>Importante</b> · <span lang="es" translate="no">'+escHtml(textoLocal(bloqueo.texto))+'</span></p>':'')+
   (f?'<p class="rel-nueva-fecha"><span>'+f.etiqueta+'</span> <time datetime="'+escHtml(f.fecha)+'">'+escHtml(fechaES(f.fecha))+'</time></p>':'')+
   '</div></article></li>';
@@ -7580,6 +7582,24 @@ function ponerColabora(raiz){
  });
 }
 if(typeof document!=='undefined'&&typeof document.querySelectorAll==='function')ponerColabora(document);
+
+/* Empresas colaboradoras (01/12/2026, encargo de Víctor: «al final de cada pestaña… empresas colaboradoras y el logo,
+   en pequeñito»). La franja vive una vez en el pie (#colaboradoras, a la vista en escritorio); en el móvil el pie no se
+   ve, así que se copia al final de cada pestaña. Nos facilitan su documentación; no pagan a RWAdar. */
+function ponerColaboradoras(doc){
+ const modelo=doc.getElementById&&doc.getElementById('colaboradoras');
+ if(!modelo||typeof modelo.cloneNode!=='function')return;
+ const destinos={inicio:'#movilPanelInicio .movil-panel-cuerpo',ofertas:'#emisiones',plataformas:'#tool',academy:'#movilPanelAcademy .movil-panel-cuerpo',cuenta:'#movilPanelMas .movil-panel-cuerpo'};
+ for(const [donde,sel] of Object.entries(destinos)){
+  const caja=doc.querySelector(sel);
+  if(!caja||caja.querySelector('.colab-seccion'))continue;
+  const copia=modelo.cloneNode(true);
+  copia.removeAttribute('id');copia.classList.add('colab-seccion');copia.classList.remove('wrap');
+  const t=copia.querySelector('.colab-tit');if(t){t.id='colabTit-'+donde;copia.setAttribute('aria-labelledby',t.id);}
+  caja.appendChild(copia);
+ }
+}
+if(typeof document!=='undefined'&&typeof document.querySelectorAll==='function')ponerColaboradoras(document);
 
 /* El trabajador solo se registra en HTTP(S), nunca durante el pre-render ni
    al abrir el archivo directamente. `updateViaCache:none` y update() evitan
