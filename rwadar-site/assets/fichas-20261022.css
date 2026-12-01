@@ -5,3 +5,5 @@
 @media (pointer:coarse){main :is(p,li,dd) a{padding-block:12px}}
 /* Con RWAdar instalada en el iPhone (barra de estado translúcida), la página deja el hueco de la barra (01/12/2026). */
 body{padding-top:env(safe-area-inset-top,0px)}
+/* El radar de la marca, el mismo que en Inicio (01/12/2026). */
+.marca{display:inline-flex;align-items:center}.marca-radar-img{width:30px;height:30px;flex:0 0 30px;display:block;margin-right:9px}

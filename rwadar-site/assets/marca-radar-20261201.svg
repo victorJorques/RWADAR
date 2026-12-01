@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="104" viewBox="0 0 104 104">
+<!-- El radar de la marca, el mismo que dibuja la web en Inicio (rwadar-20260820.js, .radar.mk), para las páginas que no
+     lo pintan (fichas fijas, Ficha clara, metodología, novedades, cuenta). 01/12/2026. El barrido gira como en Inicio. -->
+<g fill="none" stroke="#25E39A" stroke-width="1.6" opacity=".45"><circle cx="52" cy="52" r="46"/><circle cx="52" cy="52" r="35"/><circle cx="52" cy="52" r="24"/></g>
+<g fill="none" stroke="#25E39A" stroke-width="1.4" stroke-linecap="round" opacity=".30"><path d="M52 4v14M52 86v14M4 52h14M86 52h14"/></g>
+<path d="M52 52 L64.74 20.48 A34 34 0 0 1 83.52 39.26 Z" fill="#25E39A" opacity=".38"><animateTransform attributeName="transform" type="rotate" from="0 52 52" to="360 52 52" dur="4.6s" repeatCount="indefinite"/></path>
+<g><path d="M65 52L58.5 63.26L45.5 63.26L39 52L45.5 40.74L58.5 40.74Z" fill="#25E39A"/><path d="M65 52L58.5 63.26L45.5 63.26L39 52Z" fill="#0F7A57"/><path d="M58.5 40.74L65 52L58.5 63.26" fill="none" stroke="#6BF0C0" stroke-width="1.6" stroke-linejoin="round"/></g>
+<g fill="#25E39A"><circle cx="22" cy="30" r="3.1"/><circle cx="25" cy="78" r="2.6"/><circle cx="82" cy="76" r="2.9"/></g>
+</svg>

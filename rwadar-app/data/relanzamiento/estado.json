@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Hueco de la barra de estado del iPhone en la Ficha clara y las páginas fijas",
+  "nota": "El radar de Inicio en todas las páginas",
   "revisionAprobada": {
-    "commit": "e9d13984f6f2513b4fbc1a93769873321e8dcee0",
-    "contenidoSha256": "sha256:7c82af3f2b104b9cf9ca55da18738bc7aa1af15f383fe7cad7032bd5e4f653d3",
+    "commit": "7dfb92ebcde87d9bd605516b0f20e25df5b8e18e",
+    "contenidoSha256": "sha256:2f717430d33257cdd111216153139796dbb8207003e047d176dc968a1a0024bc",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
