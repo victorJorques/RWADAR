@@ -27,6 +27,8 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   tres de Brickwise. Quitar las destacadas tras el 23/12. Cerrojo `claude/cerrojo-ciclo-2026-12-01`: ver el resumen final.
 - Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-01.2.md`.
 
+---
+
 ## 1 de diciembre de 2026 (62) · Claude · Lanzamiento de Cartagena 16 (Hausera): catálogo, Ficha clara, destacada, colaboradoras y medición
 
 - **Orden de Víctor:** lanzar Cartagena 16 con la ficha aprobada «tal cual», en portada, con Hausera en Plataformas,
