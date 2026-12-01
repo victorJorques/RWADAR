@@ -6,6 +6,14 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 1 de diciembre de 2026 (67) · Claude · Ficha de plataforma nítida en el iPhone
+
+- Víctor: «En plataformas ocurre lo mismo soluciónalo igual que en ofertas». La ficha de plataforma de la web (móvil,
+  `#drawer.panel` en `rwadar-20260820.css`) empezaba justo bajo la barra de estado, dentro de la franja que el iPhone
+  desenfoca. La ficha sigue arriba, pero su cabecera (`#drawer .pn-hd`) baja un 70 % de la barra más y tiene fondo liso
+  (`#100f0e`): el nombre y «Cerrar» quedan a la altura de la Ficha clara (92 px con barra de 47). Sin barra, como antes.
+- Comprobado con Chromium (iPhone 13 y zona segura simulada) sobre la web publicada con la hoja nueva. `npm test` en verde.
+
 ## 1 de diciembre de 2026 (66) · Claude · Cabecera nítida en el iPhone (Ficha clara y fichas fijas)
 
 - Víctor (captura del iPhone, 19:39): «Se sigue viendo mal, dale más margen con lo de arriba o quita la distorsión».
