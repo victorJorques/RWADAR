@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { Animated, AppState, Modal, Share, StyleSheet } from 'react-native';
+import { Animated, AppState, Modal, StyleSheet } from 'react-native';
+import Compartir from './Compartir';
 import { Image, Pressable, ScrollView, Text, View, FuenteOriginal, useIdioma } from './Idioma';
 import { traducir } from '../lib/idioma';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
@@ -421,11 +422,6 @@ export function urlFichaPublica(oferta) {
   return oferta?.catalogo === true && typeof slug === 'string' && slug.length <= 160
     && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) ? `${ORIGEN_WEB}/ofertas/${slug}` : '';
 }
-async function compartirFicha(oferta, url) {
-  try {
-    await Share.share({ title: oferta.titulo, message: `${oferta.titulo} · RWAdar\n${url}`, url });
-  } catch { /* Cerrar el diálogo o no poder compartir no es un error que haya que enseñar. */ }
-}
 
 export function DetalleOferta({
   oferta: ofertaOriginal, onCerrar, onAbrirEnlace, plataforma, guardada = false, onGuardar,
@@ -634,13 +630,9 @@ export function DetalleOferta({
                     accessibilityRole="link" noTraducir accessibilityLabel={`${traducir('Ficha completa')}: ${fichaPublica}`}>
                     <Text style={e.enlaceSecundarioTxt}>{'Ficha completa'} ↗</Text>
                   </Pressable>
-                  <Pressable onPress={() => compartirFicha(oferta, fichaPublica)}
-                    style={({ pressed }) => [e.enlaceSecundario, pressed && e.pulsado]}
-                    accessibilityRole="button" accessibilityLabel="Compartir">
-                    <Text style={e.enlaceSecundarioTxt}>Compartir</Text>
-                  </Pressable>
                 </View>
               ) : null}
+              {fichaPublica ? <Compartir url={fichaPublica} titulo={oferta.titulo} /> : null}
               {fichaOficial ? (
                 <Pressable onPress={() => onAbrirEnlace(fichaOficial)}
                   style={({ pressed }) => [e.enlaceSecundario, pressed && e.pulsado]}

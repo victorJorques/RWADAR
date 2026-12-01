@@ -1,0 +1,15 @@
+/* Compartir una ficha (01/12/2026): WhatsApp, Correo, Copiar enlace y «Más…». Web principal, fichas fijas y Ficha clara. */
+.compartir{margin:18px 0;padding:16px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(255,255,255,.03)}
+.compartir .compartir-tit{margin:0 0 10px;font-size:1rem;line-height:1.3;color:inherit}
+.compartir-botones{display:flex;flex-wrap:wrap;gap:8px}
+.compartir-b{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;
+  border:1px solid rgba(37,227,154,.45);background:rgba(37,227,154,.1);color:#25E39A;font:inherit;font-weight:600;font-size:.95rem;
+  text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.compartir-b:hover{background:rgba(37,227,154,.2)}
+.compartir-b:focus-visible{outline:2px solid #25E39A;outline-offset:2px}
+.compartir-whatsapp{border-color:rgba(37,211,102,.55);background:rgba(37,211,102,.14);color:#4ae583}
+.compartir-estado{margin:8px 0 0;min-height:1.2em;font-size:.88rem;color:#bdbbad;overflow-wrap:anywhere}
+.compartir-estado:empty{margin:0;min-height:0}
+.compartir-oculto{position:fixed;left:-9999px;top:0;opacity:0}
+.compartir-campana-caja{max-width:760px;margin:0 auto;padding:0 16px calc(104px + env(safe-area-inset-bottom));color:#f4f3eb}
+@media(max-width:420px){.compartir-b{flex:1 1 calc(50% - 8px)}}

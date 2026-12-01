@@ -664,11 +664,13 @@ const rutaCatalogo = '/assets/catalogo-publico-20261022.js';
 // La quinta, el candado de las lecciones sin cuenta (08/11/2026), compartida con /academy/.
 // La sexta, «Noticias del sector» (10/11/2026); la séptima, «Mercado y noticias» al estilo de una app de bolsa (11/11/2026);
 // la novena, «Calcula tus números» (11/11/2026); la décima, «Novedades de RWAdar» (12/11/2026).
-prueba('las diez hojas propias versionadas cargan en el orden declarado',
+// La undécima, «Compartir esta ficha» (01/12/2026).
+prueba('las once hojas propias versionadas cargan en el orden declarado',
   JSON.stringify(estilos.map(estilo=>estilo[1])) === JSON.stringify([
     '/assets/rwadar-20260820.css','/assets/cartera-cuenta-ui-20261028.css','/assets/idioma-20261022.css','/assets/mapa-buscar-20261027.css',
     '/assets/academy-candado-20261108.css','/assets/noticias-sector-20261110.css','/assets/mercado-20261111.css',
-    '/assets/secciones-20261110.css','/assets/calculadora-20261111.css','/assets/novedades-producto-20261112.css']));
+    '/assets/secciones-20261110.css','/assets/calculadora-20261111.css','/assets/novedades-producto-20261112.css',
+    '/assets/compartir-20261201.css']));
 for (const recurso of [rutaScriptApp, rutaCatalogo, rutaAnalitica, estilos[0][1], '/assets/privacidad-20260820.css', '/assets/error-20260820.css'])
   prueba(`existe ${recurso}`, fs.existsSync(path.join(sitio, '.' + recurso)));
 
@@ -1928,7 +1930,8 @@ prueba('la salida incluye solo el manifiesto, los cuatro fallback y las ilustrac
     esperadas.length > 0 && JSON.stringify([...new Set(conPropia)].sort()) === JSON.stringify(esperadas.sort()));
 }
 prueba('HTML conserva sus recursos con huella sin depender de un precache del worker',
-  recursoJSPublicado && hojasPublicadas.length === 11 &&
+  recursoJSPublicado && hojasPublicadas.length === 12 &&
+  hojasPublicadas.filter(ruta => /\/compartir-20261201\.[a-f0-9]{12}\.css$/.test(ruta)).length === 1 &&
   hojasPublicadas.filter(ruta => /\/secciones-20261110\.[a-f0-9]{12}\.css$/.test(ruta)).length === 1 &&
   hojasPublicadas.filter(ruta => /\/novedades-producto-20261112\.[a-f0-9]{12}\.css$/.test(ruta)).length === 1 &&
   hojasPublicadas.filter(ruta => /\/calculadora-20261111\.[a-f0-9]{12}\.css$/.test(ruta)).length === 1 &&

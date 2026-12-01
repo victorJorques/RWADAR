@@ -1645,6 +1645,7 @@ function openDrawer(i){
    <h4 id="dwSeguimientoTit">Seguimiento</h4>
    <div id="dwVigilar"></div>
   </section>
+  ${compartirFichaHtml(propia,p.n)}
   <div class="pn-web-escritorio">
    ${web?`<a class="pn-cta" href="${escHtml(web)}" target="_blank" rel="noopener">Abrir ${escHtml(p.n)} ↗</a>`:'<p class="pn-nota">Web oficial no disponible.</p>'}
    <p class="pn-nota">Se abre la web oficial en otra pestaña. Comprueba siempre los datos en la web oficial.</p>
@@ -2637,6 +2638,11 @@ function resumenEditorialOferta(o){
 const RUTAS_FICHAS_DESPLEGADAS=new Set([
  ...P.map(p=>'/plataformas/'+p.slug),...EMI.map(o=>'/ofertas/'+o.slug)
 ]);
+/* Compartir (01/12/2026, petición de Víctor): WhatsApp, Correo y Copiar enlace en el detalle de cada oferta y
+   plataforma, con la dirección de su ficha fija (assets/compartir-20261201.js). Sin ficha fija, nada. */
+function compartirFichaHtml(ruta,titulo){
+ return ruta&&typeof window!=='undefined'&&window.RWAdarCompartir?window.RWAdarCompartir.html({url:'https://rwadar.pages.dev'+ruta,titulo}):'';
+}
 function rutaFichaPublica(tipo,slug){
  const ruta=['ofertas','plataformas'].includes(tipo)&&typeof slug==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)
   ?'/'+tipo+'/'+slug:'';
@@ -2645,7 +2651,8 @@ function rutaFichaPublica(tipo,slug){
 function enlaceFichaPublicaHtml(ruta){
  if(!ruta)return '';
  return '<div class="ficha-permanente"><a href="'+escHtml(ruta)+'" aria-label="Ficha completa">Ficha completa</a>'+
-  '<button type="button" data-copiar-ficha="'+escHtml(ruta)+'">Copiar enlace</button></div>';
+  /* «Copiar enlace» va ahora en la fila «Compartir esta ficha» (01/12/2026); sin ella, aquí. */
+  (typeof window!=='undefined'&&window.RWAdarCompartir?'':'<button type="button" data-copiar-ficha="'+escHtml(ruta)+'">Copiar enlace</button>')+'</div>';
 }
 async function copiarEnlaceFicha(ruta){
  if(!/^\/(?:ofertas|plataformas)\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(ruta||''))return;
@@ -3047,7 +3054,7 @@ function abrirDetalleOfertaLocal(slug){
   '<section class="escaparate-dialogo-seccion escaparate-antes-fuente"><h3>Antes de invertir</h3><ul><li>Puedes perder parte o todo lo que inviertas.</li><li>La salida depende del contrato y puede requerir compradores.</li><li>Comprueba quién custodia el activo y quién responde.</li><li>El registro de una empresa no cubre todos sus productos.</li></ul></section>'+
   /* Un div, no un footer: la regla global de footer lo ocultaba en el móvil. */
   '<div class="escaparate-dialogo-pie"><p>No es una recomendación de inversión. RWAdar no vende ni recibe tu dinero: confirma las condiciones con el proveedor.</p><div>'+enlaces+'</div></div>'+
-  enlaceFichaPublicaHtml(rutaFichaPublica('ofertas',o.slug))+
+  enlaceFichaPublicaHtml(rutaFichaPublica('ofertas',o.slug))+compartirFichaHtml(rutaFichaPublica('ofertas',o.slug),o.titulo)+
   (paisWeb()?paisWeb().detalleHtml(o):'')+transparenciaDetalleHtml(o,resumen)+
   '<details class="escaparate-dialogo-seccion escaparate-detalle-ampliable"><summary>Acceso, salida y costes, con su fuente</summary>'+datosClaveOfertaHtml(resumen,true,metricas)+'</details>'+
   doc.ficha+doc.referencias+

@@ -75,6 +75,7 @@ function componentes(ahora = AHORA, opciones = {}) {
     '../lib/tema': { C: {}, COLOR_CATEGORIA: {}, F: { media: 'Media', semi: 'Semi' }, R: {}, T: {}, UI: { tactil: 44, boton: 48 }, iniciales: () => 'PR' },
     './Navegacion': { Icono: 'Icono' },
     './useTransicionFicha': { default: (_visible, cerrar) => ({ cerrar, estilo: {} }), __esModule: true },
+    './Compartir': { default: function Compartir() { return null; }, __esModule: true },
   }, { Date: Reloj, setTimeout: () => 1, clearTimeout() {} });
   return { ...render, estilos };
 }
@@ -728,8 +729,8 @@ test('la ficha de plataforma también deja el nombre completo en un scroll acota
   const crear = (tipo, props, ...children) => ({tipo, props, children});
   const e = {};
   const nombres = ['Modal','SafeAreaProvider','SafeAreaView','View','Text','Pressable','ScrollView','FuenteOriginal'];
-  const fn = new Function('React',...nombres,'e','C','COLOR_CATEGORIA','iniciales','Animated','useTransicionFicha', code + '; return Detalle;');
-  const Detalle = fn({createElement:crear},...nombres,e,{},{},()=> 'PR', {View:'AnimatedView'},(_visible,cerrar)=>({cerrar,estilo:{}}));
+  const fn = new Function('React',...nombres,'e','C','COLOR_CATEGORIA','iniciales','Animated','useTransicionFicha','Compartir','ORIGEN_COMPARTIR', code + '; return Detalle;');
+  const Detalle = fn({createElement:crear},...nombres,e,{},{},()=> 'PR', {View:'AnimatedView'},(_visible,cerrar)=>({cerrar,estilo:{}}),'Compartir','https://rwadar.pages.dev');
   const p = {slug:'plataforma-larga',nombre:'Nombre completo de plataforma '.repeat(9),categoria:'Inmobiliario'};
   let cerrado = false;
   const arbol = Detalle({p,onCerrar:()=>{cerrado=true;}});
@@ -763,4 +764,26 @@ test('ES/EN marca títulos, valores y citas originales sin cambiar datos y muest
     assert.equal(node?.props.noTraducir,true,literal);
   }
   assert.equal(JSON.stringify(oferta),original);
+});
+
+test('compartir: WhatsApp, correo y «Copiar o más» con la ficha pública, en ofertas, plataformas y la Ficha clara', () => {
+  const fuente = fs.readFileSync(path.join(RAIZ, 'componentes/Compartir.js'), 'utf8');
+  assert.match(fuente, /https:\/\/wa\.me\/\?text=/);
+  assert.match(fuente, /mailto:\?subject=/);
+  assert.match(fuente, /Share\.share/);
+  const app = fs.readFileSync(path.join(RAIZ, 'App.js'), 'utf8');
+  assert.match(app, /<Compartir url=\{`\$\{ORIGEN_COMPARTIR\}\/plataformas\/\$\{p\.slug\}`\} titulo=\{p\.nombre\} \/>/);
+  assert.match(fs.readFileSync(path.join(RAIZ, 'componentes/Ofertas.js'), 'utf8'), /<Compartir url=\{fichaPublica\} titulo=\{oferta\.titulo\} \/>/);
+  assert.match(fs.readFileSync(path.join(RAIZ, 'componentes/FichaPropia.js'), 'utf8'), /<Compartir compacto url=/);
+  const babel2 = require('@babel/core');
+  const cjs = require('@babel/plugin-transform-modules-commonjs');
+  const { code } = babel2.transformSync(fuente.replace(/^import[\s\S]*?from '\.\.\/lib\/tema';\n/, ''), { babelrc: false, configFile: false, plugins: [jsx, cjs] });
+  const m = { exports: {} };
+  new Function('module', 'exports', 'React', 'Linking', 'Share', 'StyleSheet', 'Pressable', 'Text', 'View', 'C', 'F', code)(
+    m, m.exports, { createElement: () => null }, {}, {}, { create: (x) => x }, 'Pressable', 'Text', 'View', {}, {});
+  const e = m.exports.enlacesCompartir('https://rwadar.pages.dev/campanas/cartagena-16/', 'Cartagena 16 · 40 apartamentos');
+  assert.equal(e.whatsapp, 'https://wa.me/?text=' + encodeURIComponent('Cartagena 16 · 40 apartamentos · en RWAdar\nhttps://rwadar.pages.dev/campanas/cartagena-16/'));
+  assert.ok(e.correo.startsWith('mailto:?subject=Cartagena%2016'));
+  assert.equal(m.exports.urlCompartible('https://otra.web/x'), false);
+  assert.equal(m.exports.urlCompartible('https://rwadar.pages.dev/ofertas/spiko-letras-del-tesoro-libra'), true);
 });

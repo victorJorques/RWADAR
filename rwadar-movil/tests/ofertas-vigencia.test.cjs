@@ -229,6 +229,7 @@ function componentesMoviles(ahora, simulacion = {}) {
     '../lib/tema': { C: {}, COLOR_CATEGORIA: {}, F: {}, R: {}, T: {}, UI: {}, iniciales: () => 'PR' },
     './Navegacion': { Icono: 'Icono' },
     './useTransicionFicha': { default: (_visible, cerrar) => ({ cerrar, estilo: {} }), __esModule: true },
+    './Compartir': { default: function Compartir() { return null; }, __esModule: true },
   }, { Date: FechaControlada, setTimeout: simulacion.setTimeout || (() => 1), clearTimeout: simulacion.clearTimeout || (() => {}) });
 }
 
