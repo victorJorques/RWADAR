@@ -47,6 +47,7 @@ const FUENTES_POR_FICHA = Object.freeze({
   'oferta-securitize-hinc.webp': require('../assets/ofertas-editoriales/oferta-securitize-hinc.webp'),
   'oferta-spiko-letras-del-tesoro-dolar.webp': require('../assets/ofertas-editoriales/oferta-spiko-letras-del-tesoro-dolar.webp'),
   'oferta-spiko-letras-del-tesoro-euro.webp': require('../assets/ofertas-editoriales/oferta-spiko-letras-del-tesoro-euro.webp'),
+  'oferta-spiko-letras-del-tesoro-libra.webp': require('../assets/ofertas-editoriales/oferta-spiko-letras-del-tesoro-libra.webp'),
   'oferta-spiko-smart-cash-euro.webp': require('../assets/ofertas-editoriales/oferta-spiko-smart-cash-euro.webp'),
   'oferta-superstate-invesco-iroxx.webp': require('../assets/ofertas-editoriales/oferta-superstate-invesco-iroxx.webp'),
   'oferta-switzerlend.webp': require('../assets/ofertas-editoriales/oferta-switzerlend.webp'),

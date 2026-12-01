@@ -727,6 +727,26 @@
       "revisadoEl": "2026-11-26"
     },
     {
+      "slug": "spiko-letras-del-tesoro-libra",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-spiko-letras-del-tesoro-libra.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 50586,
+      "hashSha256": "99762f24968567569a59199115323e4876f9256d0a76c3461dfa5ef8653402ca",
+      "alt": "Ilustración editorial de el Támesis y la City de Londres desde la orilla sur, imagen genérica del Reino Unido, imagen generada con IA. Pasos: abres cuenta con KYC; compras participaciones; pides el reembolso. No es una foto del activo real.",
+      "concepto": "el Támesis y la City de Londres desde la orilla sur, imagen genérica del Reino Unido",
+      "pasos": [
+        "Abres cuenta con KYC",
+        "Compras participaciones",
+        "Pides el reembolso"
+      ],
+      "lugar": "Reino Unido",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-11-26"
+    },
+    {
       "slug": "spiko-smart-cash-euro",
       "categoria": "Tesoro y fondos",
       "archivo": "oferta-spiko-smart-cash-euro.webp",

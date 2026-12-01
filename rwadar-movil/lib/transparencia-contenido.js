@@ -172,7 +172,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "bondea-vph-riga-vi": {
-    "verificadaEl": "2026-11-28",
+    "verificadaEl": "2026-12-01",
     "anadidaEl": "2026-11-28",
     "supervisada": {
       "cumple": false,
@@ -181,7 +181,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Bondea · preguntas frecuentes",
         "url": "https://bondea.lt/lt/duk"
       },
-      "consultadaEl": "2026-11-28"
+      "consultadaEl": "2026-12-01"
     },
     "documentoEspana": {
       "cumple": false,
@@ -190,7 +190,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Bondea · ficha del proyecto",
         "url": "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas"
       },
-      "consultadaEl": "2026-11-28"
+      "consultadaEl": "2026-12-01"
     },
     "minimoCorto": "1.000 €",
     "salidaCorta": "Al vencimiento (16 meses)",
@@ -230,7 +230,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "conda-devolo-bono-2026": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-01",
     "anadidaEl": "2026-11-27",
     "supervisada": {
       "cumple": false,
@@ -239,7 +239,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CONDA · devolo solutions GmbH – Anleihe",
         "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "documentoEspana": {
       "cumple": false,
@@ -248,7 +248,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CONDA · devolo solutions GmbH – Anleihe",
         "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "minimoCorto": "250 €",
     "salidaCorta": "Al vencimiento (2029)",
@@ -412,7 +412,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "franklin-onchain-euro-liquidity": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-01",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -421,7 +421,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Franklin Templeton · Comunicado del 23/11/2026",
         "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "documentoEspana": {
       "cumple": false,
@@ -430,7 +430,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Franklin Templeton · Comunicado del 23/11/2026",
         "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "minimoCorto": "Sin publicar",
     "salidaCorta": "Sin publicar",
@@ -684,7 +684,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "mufg-realty-token-kioicho": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-01",
     "anadidaEl": "2026-11-27",
     "supervisada": {
       "cumple": false,
@@ -693,7 +693,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Daiwa Securities · MUFG Realty Token",
         "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "documentoEspana": {
       "cumple": false,
@@ -702,14 +702,14 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Daiwa Securities · MUFG Realty Token",
         "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "minimoCorto": "100.000 JPY",
     "salidaCorta": "Venta del inmueble (~5 años)",
     "puntos": []
   },
   "nomura-landport-tokai-obu-yokohama-sugita": {
-    "verificadaEl": "2026-11-29",
+    "verificadaEl": "2026-12-01",
     "anadidaEl": "2026-11-29",
     "supervisada": {
       "cumple": false,
@@ -718,7 +718,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Nomura Securities · Landport",
         "url": "https://www.nomura.co.jp/sto/st12/"
       },
-      "consultadaEl": "2026-11-29"
+      "consultadaEl": "2026-12-01"
     },
     "documentoEspana": {
       "cumple": false,
@@ -727,7 +727,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Nomura Securities · Landport",
         "url": "https://www.nomura.co.jp/sto/st12/"
       },
-      "consultadaEl": "2026-11-29"
+      "consultadaEl": "2026-12-01"
     },
     "minimoCorto": "1.000.000 JPY",
     "salidaCorta": "Al venderse los inmuebles",
@@ -815,7 +815,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "raiz-milaires-devoto": {
-    "verificadaEl": "2026-11-29",
+    "verificadaEl": "2026-12-01",
     "anadidaEl": "2026-11-29",
     "supervisada": {
       "cumple": false,
@@ -824,7 +824,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Raíz · marco legal",
         "url": "https://raiz.finance/marco-legal"
       },
-      "consultadaEl": "2026-11-29"
+      "consultadaEl": "2026-12-01"
     },
     "documentoEspana": {
       "cumple": false,
@@ -833,7 +833,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Raíz · preguntas frecuentes",
         "url": "https://raiz.finance/faqs"
       },
-      "consultadaEl": "2026-11-29"
+      "consultadaEl": "2026-12-01"
     },
     "minimoCorto": "50 USD",
     "salidaCorta": "Venta en Raíz, con un coste",
@@ -1066,6 +1066,46 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
+  "spiko-letras-del-tesoro-libra": {
+    "verificadaEl": "2026-12-01",
+    "anadidaEl": "2026-12-01",
+    "supervisada": {
+      "cumple": true,
+      "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+      "fuente": {
+        "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+        "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+      },
+      "consultadaEl": "2026-12-01"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Hay KID en español, pero la tabla de países de Spiko no marca España para este fondo: no se vende en España.",
+      "fuente": {
+        "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+        "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
+      },
+      "consultadaEl": "2026-12-01"
+    },
+    "minimoCorto": "1 GBP",
+    "salidaCorta": "Reembolso diario",
+    "puntos": [
+      {
+        "texto": "Inscrita en la CNMV (UE)",
+        "fuente": {
+          "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+          "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+        }
+      },
+      {
+        "texto": "KID en español",
+        "fuente": {
+          "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+          "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
+        }
+      }
+    ]
+  },
   "spiko-smart-cash-euro": {
     "verificadaEl": "2026-11-27",
     "anadidaEl": "2026-11-03",
@@ -1100,7 +1140,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "superstate-invesco-iroxx": {
-    "verificadaEl": "2026-11-28",
+    "verificadaEl": "2026-12-01",
     "anadidaEl": "2026-11-28",
     "supervisada": {
       "cumple": false,
@@ -1109,7 +1149,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Superstate · IROXX",
         "url": "https://superstate.com/assets/iroxx"
       },
-      "consultadaEl": "2026-11-28"
+      "consultadaEl": "2026-12-01"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1118,7 +1158,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Superstate · IROXX",
         "url": "https://superstate.com/assets/iroxx"
       },
-      "consultadaEl": "2026-11-28"
+      "consultadaEl": "2026-12-01"
     },
     "minimoCorto": "1.000.000 USD",
     "salidaCorta": "Reembolso el mismo día",
@@ -1166,7 +1206,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "tohkn-iber1": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-01",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -1175,7 +1215,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1184,7 +1224,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "minimoCorto": "100 USD",
     "salidaCorta": "Al vencimiento (24 meses)",
@@ -1199,7 +1239,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "tohkn-mmlti1": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-01",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -1208,7 +1248,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1217,7 +1257,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "minimoCorto": "100 USD",
     "salidaCorta": "Al vencimiento (24 meses)",
@@ -1232,7 +1272,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "tohkn-rncrrev": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-01",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -1241,7 +1281,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1250,7 +1290,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-01"
     },
     "minimoCorto": "100 USD",
     "salidaCorta": "Venta de las viviendas",
