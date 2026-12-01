@@ -106,6 +106,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "dtcc": {
+      "anadidaEl": "2026-12-01",
+      "lote": "2026-12-01.2-v2"
+    },
     "estating": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
@@ -161,6 +165,10 @@
     "hwk-1365": {
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27.2-v2"
+    },
+    "investax": {
+      "anadidaEl": "2026-12-01",
+      "lote": "2026-12-01.2-v2"
     },
     "inx": {
       "anadidaEl": "2026-09-21",
@@ -238,6 +246,10 @@
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
     },
+    "progmat": {
+      "anadidaEl": "2026-12-01",
+      "lote": "2026-12-01.2-v2"
+    },
     "pruv": {
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27.2-v2"
@@ -294,6 +306,10 @@
       "anadidaEl": "2026-11-29",
       "lote": "2026-11-29-v2"
     },
+    "streamex": {
+      "anadidaEl": "2026-12-01",
+      "lote": "2026-12-01.2-v2"
+    },
     "superstate": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
@@ -301,6 +317,10 @@
     "swarm": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
+    },
+    "synthesys": {
+      "anadidaEl": "2026-12-01",
+      "lote": "2026-12-01.2-v2"
     },
     "tangiblex": {
       "anadidaEl": "2026-11-26",
@@ -318,6 +338,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.3-v2"
     },
+    "token-city": {
+      "anadidaEl": "2026-12-01",
+      "lote": "2026-12-01.2-v2"
+    },
     "tokeniza": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
@@ -330,9 +354,17 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "tribe": {
+      "anadidaEl": "2026-12-01",
+      "lote": "2026-12-01.2-v2"
+    },
     "tzero": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
+    },
+    "ursus-3-capital": {
+      "anadidaEl": "2026-12-01",
+      "lote": "2026-12-01.2-v2"
     },
     "winvesta": {
       "anadidaEl": "2026-11-28",

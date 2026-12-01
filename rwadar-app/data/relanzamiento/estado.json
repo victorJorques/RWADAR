@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Vídeo del proyecto Cartagena 16 (1080p, 60 fps, 30 s) en la Ficha clara, en el sitio del render principal, con botón de reproducir y su medición; CSP media-src 'self' para servir solo vídeos propios. Orden de Víctor del 01/12/2026.",
+  "nota": "Catálogo 2026-12-01.2 y .3 (investigación del 01/12: 8 plataformas, Spiko UK T-Bills, 10 ofertas releídas), noticias del 01/12 y Hausera la primera en Plataformas",
   "revisionAprobada": {
-    "commit": "5624d7ce1bb71810253d371e00a97f13ddc0142e",
-    "contenidoSha256": "sha256:2e1a79fdc75458ab762be5628aeee619d05889e8c5f34f759c5ee546691c95c2",
+    "commit": "213fb940a66f09e33638dce2e2d37463129614f6",
+    "contenidoSha256": "sha256:e38bc9a6da91fc09bfea87c048b0604858d11bedcb618ea069ab086328cf9f16",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
