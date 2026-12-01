@@ -14,11 +14,11 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   y comprobado en producción; OTA grupo `ca3c0a91` (con el paso temporal del lockfile, #273; restaurado en este PR).
 - **Vigencia de 15 días** (Víctor: «extiéndelo mínimo 15 días… Necesitamos 15 días por lo menos»): migración 41
   (`db/41_vigencia_catalogo.sql`, tope 1..21 en revisiones y ofertas) y su flujo «Vigencia del catálogo (base)»
-  (`vigencia-base.yml`); web, app, importador, vigilante y motor aceptan hasta 21 (PR #271). **ensayo-41 correcto en
-  producción.** **aplicar-41 NO se lanzó**: el control de permisos de la sesión lo bloqueó (cambio de esquema). La
-  entrega `2026-12-01.4` (solo vigencias: cada oferta hasta el 16/12, la revisión 20 días; PGlite 17 + 7) está en main
-  (#272) esperando: 1) «Vigencia del catálogo (base)» aplicar-41 con `VIGENCIA`; 2) «Aplicar catálogo» `2026-12-01.4`;
-  3) sincronizar, `despues-de-aplicar.mjs`, sello y «Publicar web». La skill ya dice 15 días por defecto.
+  (`vigencia-base.yml`); web, app, importador, vigilante y motor aceptan hasta 21 (PR #271). ensayo-41 correcto y
+  **aplicar-41 hecho** (orden expresa de Víctor: «Hazlo tú… te doy permiso»; copia `rwadar-20261201-1628`). Entrega
+  `2026-12-01.4` aplicada (revisión `8d237e98`: solo vigencias, las 48 ofertas valen hasta el 16/12 y el lote 20 días),
+  sincronizada, sellada y publicada (PR #272 y #275); comprobado en producción. La skill ya dice 15 días por defecto.
+- **Avisos:** anuncio 37, «¿Una ficha que le gustaría a un amigo? Mándasela por WhatsApp» (botón de compartir).
 - **Agente falso:** `.claude/hooks/sin-agente-falso.mjs` (activo en `.claude/settings.json`) bloquea antes de ejecutarlas
   las órdenes con `curl -A/--user-agent`, `wget -U`, cabecera `User-Agent` o `userAgent` de Playwright; pruebas en
   `.claude/hooks/sin-agente-falso.test.mjs`. Lector estándar: `.claude/skills/investigacion-catalogo/acceso/leer.mjs`.
