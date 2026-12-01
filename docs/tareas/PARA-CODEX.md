@@ -6,6 +6,18 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 1 de diciembre de 2026 (64) · Claude · Cartagena 16 con el render oficial de Hausera en su tarjeta · PUBLICADO
+
+- **Petición de Hausera** (correo reenviado por Víctor: «hiper importante»): la tarjeta de Cartagena 16 llevaba una imagen
+  generada que no es el proyecto (piscina exterior; la del proyecto está en la cubierta).
+- **Arreglo:** la foto de la ficha (`fotos.json`, modelo nuevo `oficial-hausera`) es el render principal oficial, el mismo
+  archivo que `campanas/cartagena-16/img/principal-horizontal.webp`. `generar.mjs` escribe para ella un texto alternativo
+  que dice que es el render oficial (sin «generada con IA») y `origen: render-oficial`; la ficha estática pone el pie
+  «Render oficial del proyecto, facilitado por el promotor». Prueba: `rwadar-movil/tests/cartagena-render-oficial.test.cjs`.
+- **Publicado:** PR #266, «Publicar web» revisión y producción (la imagen servida es la nueva, mismo SHA-256), OTA grupo
+  `ec7843dd` con el paso temporal del lockfile (#267) y `cross-spawn` 7.1.2 de vuelta en este PR. «Limpiar ramas» lanzado
+  (BORRAR, con cerrojos): el cerrojo del 01/12 ya no existe.
+
 ## 1 de diciembre de 2026 (63) · Claude · Catálogo 2026-12-01.2 y .3: investigación del 01/12 sin tocar Cartagena 16 · PUBLICADO
 
 - **Orden de Víctor:** «Actualiza RWAdar hoy… [Hausera] no la toques porque está perfecta. Solo quiero que añadas esto…
