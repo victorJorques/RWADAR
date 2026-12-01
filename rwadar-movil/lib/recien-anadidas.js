@@ -13,6 +13,7 @@
    Con el catálogo caducado no se enseña nada de esto.
    --------------------------------------------------------------------- */
 import { TRANSPARENCIA_POR_SLUG } from './transparencia-contenido';
+import { ofertaDestacada } from './destacadas';
 
 export const DIAS_RECIEN = 30;
 export const DIAS_NUEVA = 14;
@@ -82,15 +83,18 @@ export function recienAnadidas(ofertas, { ahora = new Date(), catalogoCaducado =
    de la Selección (las que pasan las 5 comprobaciones) y después por
    proveedor y título. Con el catálogo caducado no sale ninguna. */
 export function ofertasDestacadas(ofertas = [], seleccion = [], { catalogoCaducado = false, max = MAX_RECIEN,
-  tabla = TRANSPARENCIA_POR_SLUG } = {}) {
+  tabla = TRANSPARENCIA_POR_SLUG, ahora = new Date() } = {}) {
   if (catalogoCaducado) return [];
   const enSeleccion = new Set((Array.isArray(seleccion) ? seleccion : []).filter((o) => o && typeof o.slug === 'string').map((o) => o.slug));
   const vistas = new Set();
+  // La destacada (lib/destacadas.js), la primera aunque no sea de Principales; como ofertasInicio de la web.
+  const destacada = ofertaDestacada(ofertas, { ahora });
+  if (destacada) vistas.add(destacada.slug);
   const porFecha = compararMasNuevas(tabla);
-  return (Array.isArray(ofertas) ? ofertas : [])
+  const resto = (Array.isArray(ofertas) ? ofertas : [])
     .filter((o) => o && typeof o.slug === 'string' && (o.coleccion ?? 'principales') === 'principales'
       && !vistas.has(o.slug) && vistas.add(o.slug))
     .sort((a, b) => fechaAlta(b, tabla).localeCompare(fechaAlta(a, tabla))
-      || (enSeleccion.has(b.slug) ? 1 : 0) - (enSeleccion.has(a.slug) ? 1 : 0) || porFecha(a, b))
-    .slice(0, max);
+      || (enSeleccion.has(b.slug) ? 1 : 0) - (enSeleccion.has(a.slug) ? 1 : 0) || porFecha(a, b));
+  return (destacada ? [destacada, ...resto] : resto).slice(0, max);
 }

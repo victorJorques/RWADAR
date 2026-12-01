@@ -1,0 +1,388 @@
+{
+ "fecha": "2026-12-01",
+ "regiones": [],
+ "plataformas": [
+  {
+   "slug": "hausera",
+   "nombre": "Hausera",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "espana",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "Polygon",
+    "web": "https://hausera.io/",
+    "aval": "HOLDTX SPAIN, S.L. opera hausera.io y dice no ser empresa de servicios de inversión. La CNMV recoge emisiones de sus sociedades de proyecto inscritas por Ursus-3 Capital A.V. como entidad de registro.",
+    "nota": "Promotora inmobiliaria de Cartagena que financia cada proyecto con obligaciones tokenizadas en Polygon, desde 100 €. Su próximo proyecto, Cartagena 16, abre la preventa el 16/12/2026."
+   },
+   "fuentes": [
+    {
+     "id": "hausera-web",
+     "tipo": "empresa",
+     "titulo": "Hausera · portada",
+     "url": "https://hausera.io/",
+     "primaria": true,
+     "consultadaEl": "2026-12-01"
+    },
+    {
+     "id": "hausera-oportunidades",
+     "tipo": "empresa",
+     "titulo": "Hausera · Oportunidades",
+     "url": "https://hausera.io/oportunidades/",
+     "primaria": true,
+     "consultadaEl": "2026-12-01"
+    },
+    {
+     "id": "hausera-terms",
+     "tipo": "empresa",
+     "titulo": "Hausera · Condiciones generales (HOLDTX SPAIN, S.L.)",
+     "url": "https://hausera.io/terms/",
+     "primaria": true,
+     "consultadaEl": "2026-12-01"
+    },
+    {
+     "id": "cnmv-ursus3",
+     "tipo": "regulador",
+     "titulo": "CNMV · Ursus-3 Capital A.V., emisiones inscritas como ERIR",
+     "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A86796182&lang=es",
+     "primaria": true,
+     "consultadaEl": "2026-12-01"
+    },
+    {
+     "id": "hausera-c16-emision",
+     "tipo": "documento",
+     "titulo": "Hausera · documento de emisión de Cartagena 16",
+     "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+     "primaria": true,
+     "consultadaEl": "2026-12-01"
+    }
+   ],
+   "comprobaciones": {
+    "hausera-web": [
+     "NUEVO PROYECTO: CARTAGENA 16",
+     "Preventa: 16/12/2026"
+    ],
+    "hausera-oportunidades": [
+     "Cartagena 16",
+     "Importe a financiar: 7\\.924\\.000€",
+     "Inicio de preventa: 16/12/2026"
+    ],
+    "hausera-terms": [
+     "HOLDTX SPAIN, S\\.L\\.",
+     "no actúa como empresa de servicios de inversión"
+    ],
+    "cnmv-ursus3": [
+     "URSUS-3 CAPITAL, A\\.V\\., S\\.A\\.",
+     "HAUSERA PROPERTY MANAGER SPV 8, S\\.A\\."
+    ],
+    "hausera-c16-emision": [
+     "no es considerado un folleto informativo",
+     "Ursus-3 Capital AV, S\\.A \\(nº Registro 251\\)"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web publica sus operaciones inmobiliarias; la próxima, Cartagena 16, con preventa el 16/12/2026 y oferta pública el 23/12/2026.",
+     "fuentes": [
+      "hausera-oportunidades",
+      "hausera-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "HOLDTX SPAIN, S.L., que opera la web, dice no ser empresa de servicios de inversión. La CNMV recoge emisiones de sus sociedades de proyecto (SPV) inscritas por Ursus-3 Capital A.V. como entidad de registro.",
+     "fuentes": [
+      "hausera-terms",
+      "cnmv-ursus3"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Se invierte en hausera.io con la sociedad de cada proyecto. En Cartagena 16, la sociedad emisora solo admite a quien no es inversor profesional si considera que tiene experiencia y conocimientos suficientes.",
+     "fuentes": [
+      "hausera-terms",
+      "hausera-c16-emision"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "sin_folleto",
+      "detalle": "Sus emisiones van sin folleto: el documento de emisión no lo ha revisado la CNMV.",
+      "fuentes": [
+       "hausera-c16-emision"
+      ]
+     },
+     {
+      "codigo": "liquidez",
+      "detalle": "Se cobra al vender cada proyecto y no hay un mercado secundario garantizado.",
+      "fuentes": [
+       "hausera-c16-emision"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "hausera-cartagena-16",
+    "tipo": "rendimiento",
+    "titulo": "Cartagena 16 · 40 apartamentos turísticos en Playa Honda",
+    "plataformaSlug": "hausera",
+    "plataformaNombre": "Hausera",
+    "categoria": "Inmobiliario",
+    "pais": "ES",
+    "resumen": "Obligaciones tokenizadas para financiar el proyecto: comprar el solar, construir 40 apartamentos turísticos con piscina en Playa Honda (Cartagena) y venderlos. Preventa el 16/12/2026, desde 100 €.",
+    "url": "https://hausera.io/oportunidades/",
+    "cta": "Ver fuente",
+    "imagenAlt": "Cartagena 16 · 40 apartamentos turísticos en Playa Honda",
+    "verificadaEl": "2026-12-01",
+    "vigenciaDias": 7,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": true,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "no_verificable",
+    "coleccion": "en_camino",
+    "moneda": "EUR",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Preventa",
+      "valor": "16/12/2026, con acuerdo de reserva de suscripción; suscripción del 23/12/2026 al 30/09/2027"
+     },
+     {
+      "etiqueta": "Mínimo",
+      "valor": "100 € (79.240 valores de 100 €)"
+     },
+     {
+      "etiqueta": "Importe total",
+      "valor": "7.924.000 €; si el 30/12/2026 no se reúne el 70 % (5.546.800 €), se devuelve el dinero sin intereses"
+     },
+     {
+      "etiqueta": "Plazo estimado",
+      "valor": "20 meses (vencimiento previsto el 23/08/2028); sin fecha cierta: depende de la venta"
+     },
+     {
+      "etiqueta": "Tope para el inversor",
+      "valor": "22 % en total (13,20 % anual simple si se cumple el plazo), antes de impuestos; es un tope, no una promesa"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Obligaciones, representadas como tokens en la red Polygon"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-01"
+     },
+     {
+      "texto": "Preventa el 16/12/2026: todavía no se puede invertir.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-01"
+     },
+     {
+      "texto": "Hausera (HOLDTX SPAIN, S.L.) dice no ser empresa de servicios de inversión; la inversión se firma con la sociedad del proyecto, Hausera Property Manager SPV 13, S.A.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-01"
+     },
+     {
+      "texto": "El documento de emisión no es un folleto y la CNMV no lo ha revisado.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-01"
+     },
+     {
+      "texto": "Si firmas el acuerdo de reserva, el emisor puede usar el dinero para avanzar el proyecto mientras se formaliza la emisión; solo se devuelve, sin intereses, si la emisión no sale adelante.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-01"
+     },
+     {
+      "texto": "El 22 % es un tope, no una promesa: si el edificio se vende peor, se cobra menos y se puede perder parte o todo lo invertido.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-01"
+     },
+     {
+      "texto": "No se cobra nada hasta la venta y solo se puede transmitir a compradores que Hausera autorice.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-01"
+     }
+    ],
+    "fuentesActuales": [
+     "https://hausera.io/oportunidades/",
+     "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+     "https://drive.google.com/file/d/1IJZ064CkjGnRcbRLYuWcWai2mINsf6HK",
+     "https://drive.google.com/file/d/1kStAuK5GGopR3bUeT99oukk6gc68F3G6",
+     "https://hausera.io/terms/",
+     "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A86796182&lang=es"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-01",
+    "descripcion": "Hausera Property Manager SPV 13, S.A., sociedad creada para este proyecto, emite 79.240 obligaciones de 100 € (7.924.000 €), representadas como tokens en Polygon, para comprar un solar en Playa Honda (Cartagena), construir 40 apartamentos turísticos con piscina y venderlos. Con la venta se amortizan las obligaciones: los inversores cobran primero, hasta un tope del 22 % en total (13,20 % anual simple si se cumple el plazo de 20 meses); lo que pase de ahí es para Hausera. Si el 30/12/2026 no se reúne el 70 %, la emisión no se constituye y se devuelve el dinero. Preventa el 16/12/2026 con acuerdo de reserva; suscripción del 23/12/2026 al 30/09/2027; vencimiento previsto el 23/08/2028. Revisó el documento una empresa de asesoramiento financiero inscrita en la CNMV y registra los valores Ursus-3 Capital A.V.",
+    "fuentes": [
+     "https://hausera.io/oportunidades/",
+     "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+     "https://drive.google.com/file/d/1IJZ064CkjGnRcbRLYuWcWai2mINsf6HK",
+     "https://drive.google.com/file/d/1kStAuK5GGopR3bUeT99oukk6gc68F3G6",
+     "https://hausera.io/terms/",
+     "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A86796182&lang=es"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Hausera"
+     },
+     {
+      "etiqueta": "Entidad que comercializa",
+      "valor": "HOLDTX SPAIN, S.L. (opera hausera.io; no es empresa de servicios de inversión según sus condiciones)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Hausera Property Manager SPV 13, S.A. (CIF A05820915)"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Obligaciones con tecnología DLT, representadas como tokens en Polygon"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "EUR"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 100 € · preventa el 16/12/2026",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-01",
+      "fuente": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+      "alcance": "Documento de emisión, portada: 79.240 valores de 100 € de nominal; preventa en la lista de oportunidades de Hausera."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Emisión española en hausera.io; si no eres inversor profesional, el emisor comprueba que encaje contigo",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-01",
+      "fuente": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+      "alcance": "Documento de emisión §5.7 y §5.8: inversores cualificados y particulares que el emisor considere idóneos; suscripción en www.hausera.io."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Cobras al venderse el edificio (previsto el 23/08/2028, sin fecha cierta); sin mercado secundario garantizado",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-01",
+      "fuente": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+      "alcance": "Documento de emisión §2.3.5 (plazo y prórrogas), §6 (transmisión a compradores autorizados) y §8.6 (liquidez)."
+     },
+     {
+      "etiqueta": "Estado de la oferta · 01/12/2026",
+      "valor": "Próxima oportunidad: preventa el 16/12/2026 y oferta pública el 23/12/2026",
+      "fechaDato": "2026-12-01",
+      "fechaConsulta": "2026-12-01",
+      "fuente": "https://hausera.io/oportunidades/",
+      "alcance": "Lista de oportunidades de Hausera: Cartagena 16, «Próxima oportunidad»."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [
+      {
+       "paises": [
+        "ES"
+       ],
+       "requisito": "Si no eres inversor profesional, el emisor comprueba que tienes experiencia y conocimientos suficientes",
+       "requisitoEn": "If you are not a professional investor, the issuer checks that you have enough experience and knowledge"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+       "titulo": "Hausera · documento de emisión de Cartagena 16, §5.7",
+       "literal": "determinar que el inversor tiene la suficiente experiencia y conocimientos financieros como para",
+       "consultadaEl": "2026-12-01"
+      },
+      {
+       "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+       "titulo": "Hausera · documento de emisión de Cartagena 16",
+       "literal": "Es responsabilidad de los inversores potenciales fuera de la jurisdicción española",
+       "consultadaEl": "2026-12-01"
+      }
+     ],
+     "nota": "Emisión española que se contrata en hausera.io. Si no eres inversor profesional, el emisor comprueba que la inversión encaja con tu experiencia. Fuera de España, cada inversor debe comprobar su normativa: el resto, sin confirmar.",
+     "notaEn": "Spanish issue subscribed on hausera.io. If you are not a professional investor, the issuer checks that it fits your experience. Outside Spain, each investor must check local rules: the rest, unconfirmed.",
+     "verificadaEl": "2026-12-01"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-01",
+    "anadidaEl": "2026-12-01",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Hausera (HOLDTX SPAIN, S.L.) dice no ser empresa de servicios de inversión; la emisión la inscribe Ursus-3 Capital A.V. como entidad de registro, y la CNMV no revisa el documento.",
+     "fuente": {
+      "titulo": "Hausera · Condiciones generales",
+      "url": "https://hausera.io/terms/"
+     },
+     "consultadaEl": "2026-12-01"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Hay documento de emisión público, pero no es un folleto ni un KID: la emisión está exenta de folleto y la CNMV no lo ha revisado.",
+     "fuente": {
+      "titulo": "Hausera · documento de emisión de Cartagena 16",
+      "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj"
+     },
+     "consultadaEl": "2026-12-01"
+    },
+    "minimoCorto": "Desde 100 € · preventa el 16/12",
+    "salidaCorta": "Al vender el edificio, sin fecha fija",
+    "puntos": [
+     {
+      "texto": "Los inversores cobran antes que Hausera",
+      "fuente": {
+       "titulo": "Hausera · documento de emisión §3.4",
+       "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj"
+      }
+     }
+    ]
+   },
+   "editorial": {
+    "escena": "edificio",
+    "op": {
+     "pisos": 10,
+     "mat": "blanco",
+     "semilla": 1601
+    },
+    "lugar": "Playa Honda · Cartagena",
+    "pasos": [
+     "Reservas en la preventa",
+     "Se construye y se vende",
+     "Cobras al vender el edificio"
+    ],
+    "concepto": "un edificio de apartamentos turísticos junto al mar",
+    "foto": {
+     "semilla": 1601,
+     "encuadre": "70% 55%",
+     "concepto": "un edificio blanco de apartamentos con piscina cerca del mar en la costa de Murcia, imagen genérica; no el del proyecto, que hoy es un solar",
+     "prompt": "modern white ten-storey apartment building with stepped terraces and a swimming pool in front, pine trees and palm trees, near the Mediterranean coast in the Region of Murcia, Spain, ordinary daylight, no signs, no people"
+    }
+   }
+  }
+ ]
+}

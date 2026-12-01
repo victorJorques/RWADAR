@@ -38,6 +38,9 @@ import {
   consultarEstadoAvisos, registrarParaAvisos, observarAperturasAvisos, observarAvisosRecibidos, capacidadPushNovedades,
 } from './lib/avisos';
 import Explicador from './componentes/Explicador';
+import FichaPropia from './componentes/FichaPropia';
+import Colaboradoras from './componentes/Colaboradoras';
+import { fichaPropia } from './lib/destacadas';
 import Academy from './componentes/Academy';
 import Inicio from './componentes/Inicio';
 import Cuenta from './componentes/Cuenta';
@@ -174,7 +177,15 @@ export default function App() {
   const [filtrosOfertasAbiertos, setFiltrosOfertasAbiertos] = useState(false);
   const [criteriosOfertasAbiertos, setCriteriosOfertasAbiertos] = useState(false);
   const [abierta, setAbierta] = useState(null);
-  const [ofertaAbierta, setOfertaAbierta] = useState(null);
+  const [ofertaAbierta, setOfertaAbiertaBase] = useState(null);
+  // Una oferta con ficha propia (la Ficha clara de Cartagena 16, lib/destacadas.js) abre esa página dentro de la app.
+  const [fichaPropiaAbierta, setFichaPropiaAbierta] = useState(null);
+  const setOfertaAbierta = useCallback((valor) => {
+    const o = typeof valor === 'function' ? null : valor;
+    const url = o ? fichaPropia(o) : null;
+    if (url) { setFichaPropiaAbierta({ url, titulo: o.titulo }); return; }
+    setOfertaAbiertaBase(valor);
+  }, []);
   // La pantalla abierta encima de Inicio («Mercado y noticias», «Aprende» o
   // una noticia): la ventana de novedades espera a que se cierre.
   const [pantallaInicio, setPantallaInicio] = useState(null);
@@ -1001,6 +1012,7 @@ export default function App() {
                 <View onLayout={(ev) => { medidasPlataformas.current.pie = ev.nativeEvent.layout.height; bajarADescartadas(); }}>
                   <Descartadas fuera={fuera} />
                   <PiePrivacidad onAbrir={() => setPrivacidad(true)} />
+                  <View style={{ paddingHorizontal: UI.margen }}><Colaboradoras onAbrirEnlace={abrirEnlace} /></View>
                 </View>
               }
             />
@@ -1182,6 +1194,7 @@ export default function App() {
               ListFooterComponent={<View>
                 {filasOfertas.length ? <Text style={e.notaImagenes}>Imágenes ilustrativas, no fotos del activo</Text> : null}
                 <ExclusionesOfertas datos={exclusionesOfertas} onAbrirEnlace={abrirEnlace} />
+                <View style={{ paddingHorizontal: UI.margen }}><Colaboradoras onAbrirEnlace={abrirEnlace} /></View>
               </View>}
             />
           ) : null}
@@ -1271,6 +1284,9 @@ export default function App() {
             setInversionInicial(ofertaAbierta); setOfertaAbierta(null); setPestana('perfil');
           }}
         />
+
+        <FichaPropia url={fichaPropiaAbierta?.url} titulo={fichaPropiaAbierta?.titulo}
+          onCerrar={() => { tacto.eleccion(); setFichaPropiaAbierta(null); }} onAbrirEnlace={abrirEnlace} />
 
         <Modal visible={explicando} animationType="slide" onRequestClose={cerrarTutorial}>
           <SafeAreaProvider>
@@ -1643,6 +1659,9 @@ function PantallaPerfil({
       <Text style={e.notaMas}>
         RWAdar no pide datos bancarios, claves de monedero ni frases de recuperación. Esto no es asesoramiento financiero.
       </Text>
+
+      {/* Empresas colaboradoras (01/12/2026), al final de cada pestaña. */}
+      <Colaboradoras onAbrirEnlace={onAbrirEnlace} />
     </ScrollView>
   );
 }

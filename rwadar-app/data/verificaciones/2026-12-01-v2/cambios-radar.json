@@ -1,0 +1,117 @@
+{
+  "fecha": "2026-12-01",
+  "nota": "Cambios del radar comprobados el 01/12/2026. Parte de la publicada 2026-11-29 (las fuentes de su radar). Se contrastan de nuevo todas con las capturas de las 09:0x–09:3x UTC; cuatro se leyeron a mano (abajo). Ninguna fuente cambia de dirección ni se sustituye.",
+  "fuentes": {},
+  "comprobacionesCambiadas": [
+    {
+      "id": "axiology-web",
+      "motivo": "Axiology rehízo su portada: ya no usa las frases de antes, pero sigue diciendo lo mismo (supervisada por el Banco de Lituania, licencia MiFID2 y licencia de sistema DLT de negociación y liquidación del régimen piloto de la UE, sobre XRP Ledger). El texto del radar no cambia.",
+      "antes": [
+        "Authorised under Regulation \\(EU\\) 2022/858",
+        "MIFID Investment firm authorised by the Bank of Lithuania",
+        "Permissioned infrastructure built on the XRP Ledger"
+      ],
+      "ahora": [
+        "supervised by the Bank of Lithuania",
+        "MiFID2 licence and the second DLT Trading and Settlement System licence",
+        "XRP Ledger"
+      ]
+    }
+  ],
+  "plataformas": {
+    "pruv": {
+      "licenciaRegistro": {
+        "estado": "no_verificable",
+        "detalle": "Dice participar en el sandbox de la OJK de Indonesia, que no es una licencia; no lo hemos comprobado en la OJK.",
+        "fuentes": [
+          "pruv-regulatorio"
+        ]
+      },
+      "acceso": {
+        "estado": "no_verificable",
+        "detalle": "Se entra con registro en su app; no publica qué países admite.",
+        "fuentes": [
+          "pruv-productos"
+        ]
+      },
+      "estadoOperativo": {
+        "estado": "observada",
+        "detalle": "Su app enseña hoy fondos tokenizados con mínimo, plazo de reembolso y suscripción en curso.",
+        "fuentes": [
+          "pruv-productos"
+        ]
+      },
+      "alertasCriticas": [
+        {
+          "codigo": "fuera_ue",
+          "detalle": "Plataforma de Indonesia en un sandbox, sin licencia comprobada. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+          "fuentes": [
+            "pruv-regulatorio"
+          ]
+        }
+      ]
+    }
+  },
+  "verificacionesManuales": {
+    "spiko-regafi-pasaporte-es": {
+      "motivo": "La página de REGAFI no carga sus datos en la captura (se pintan con JavaScript). Se leyó la API pública de pasaportes salientes del mismo registro.",
+      "metodo": "API pública de REGAFI (prd-banque-passeports-sortants), leída con curl el 01/12/2026 a las 09:12:19 UTC; copia en radar-manual/regafi-spiko-pasaporte-espagne.json (SHA-256 bf9255c7e1b0070db605730301b71f7eee94e73e93142ff043ebab47edded0c3)",
+      "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+      "literales": [
+        "\"type_passeport\": \"Libre prestation de services\"",
+        "\"pays\": \"ESPAGNE\", \"date_debut\": \"2026-01-08\""
+      ]
+    },
+    "paxg-occ": {
+      "motivo": "La captura recibe una respuesta que no es el PDF; con un navegador normal (Chromium, sin sesión) el servidor entrega el PDF.",
+      "metodo": "PDF descargado con Chromium (sin sesión) el 01/12/2026 a las 09:14:18 UTC (SHA-256 b8cbc850db1698718fbe2d6bfe95659ed6db530ae614a5537f6cb66c6497a274, el mismo que del 26 al 29/11); texto en radar-manual/occ-trust-by-name.txt (SHA-256 f21564dc5e73abee56adab8afd8d374932ae3b8e696d4326ff350dcea1d68239)",
+      "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+      "literales": [
+        "Trust Banks Active As of 10/31/2026",
+        "25379 Paxos Trust Company, National Association"
+      ]
+    },
+    "colb-web": {
+      "motivo": "La captura se quedó con la portada a medio cargar (menos texto); leída otra vez con Chromium, esperando a que cargue entera.",
+      "metodo": "Página leída con Chromium (sin sesión) el 01/12/2026 a las 09:13:27 UTC; texto completo en radar-manual/colb-web.txt (SHA-256 f76d00a1530f941bbe52adbb67f23e78b48f0fe2ee7d74f9da115f8c5a35f53b); sin personas",
+      "url": "https://www.colb.finance/",
+      "literales": [
+        "Colb Asset SA is a registered financial intermediary under Swiss law",
+        "member of ARIF",
+        "Pre-IPO opportunities"
+      ]
+    },
+    "bondea-duk": {
+      "motivo": "Las respuestas de las preguntas frecuentes de Bondea están plegadas y la captura solo guarda el texto visible; con Chromium se leyó también el texto de las respuestas plegadas.",
+      "metodo": "Página leída con Chromium (sin sesión) el 01/12/2026 a las 09:13:37 UTC; texto visible y de las respuestas plegadas en radar-manual/bondea-duk.txt (SHA-256 c90c9389bcf623213a232fbbf95b53aca5560d10a086de04daa8f3767bb4b152)",
+      "url": "https://bondea.lt/lt/duk",
+      "literales": [
+        "Lietuvos banko licencijuota ir prižiūrima",
+        "Axiology DLT",
+        "Minimali investavimo suma „Bondea“ platformoje yra 500 arba 1000 EUR"
+      ]
+    }
+  },
+  "sustituciones": {
+    "pruv-web": {
+      "motivo": "La portada de Pruv (pruv.finance) devuelve 503 el 01/12/2026 (caída del servidor: «upstream connect error»), con y sin navegador, también al reintentar. Se usa su página pública de marco regulatorio, que dice lo mismo que respalda la fuente (participación en el sandbox de la OJK, que no es una licencia).",
+      "nueva": {
+        "id": "pruv-regulatorio",
+        "tipo": "empresa",
+        "titulo": "Pruv · Regulatory Framework",
+        "url": "https://pruv.gitbook.io/documentation/regulatory-framework"
+      },
+      "lectura": {
+        "horaUtc": "2026-12-01T09:22:33Z",
+        "http": 200,
+        "archivo": "fuentes/pruv-regulatory.txt",
+        "sha256": "0d9f57ff3822fba44c55ef277004450af6a151f1dd450eeb124bbb820c263043"
+      },
+      "comprobaciones": [
+        "official participant in the Regulatory Sandbox administered by the Financial Services Authority \\(Otoritas Jasa Keuangan",
+        "Sandbox participation is not equivalent to full licensing"
+      ]
+    }
+  },
+  "retiradas": {}
+}

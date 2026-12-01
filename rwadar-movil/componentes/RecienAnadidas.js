@@ -6,6 +6,7 @@ import { ImagenOferta, avisosCriticos, lugarConPais, ofertaParaResumen } from '.
 import { resumenOferta } from '../lib/ficha-editorial';
 import { imagenEditorialOferta } from '../fixtures/imagenes-editoriales';
 import { esNueva, fechaTarjeta } from '../lib/recien-anadidas';
+import { OFERTA_DESTACADA, esDestacada } from '../lib/destacadas';
 import { textosInicio } from '../lib/inicio-contenido';
 import { datosTarjetaOferta, fechaES, noDisponiblePais } from '../lib/transparencia';
 import { C, F, R, T, UI, pulsado } from '../lib/tema';
@@ -51,6 +52,7 @@ export default function RecienAnadidas({ ofertas = [], seleccion = new Set(), on
           const bloqueo = critico?.tono === 'stop' ? critico : null;
           const nueva = esNueva(o, { dias: 30 });
           const cinco = seleccion.has(o.slug);
+          const destacada = esDestacada(o);
           // Todas con los mismos dos datos que la lista de Ofertas (21/11/2026): el mínimo y España.
           const resumen = resumenOferta(ofertaParaResumen(o), [], new Date());
           const datos = datosTarjetaOferta(o, resumen, { noEspana: !!resumen.cifrasVigentes && noDisponiblePais(o, resumen) });
@@ -62,14 +64,15 @@ export default function RecienAnadidas({ ofertas = [], seleccion = new Set(), on
                 // Como FichaOferta: el lector de pantalla oye lo que se ve, el aviso crítico entero.
                 bloqueo ? `${traducir('Aviso bloqueante')}: ${String(bloqueo.texto).replace(/\.$/, '')}` : null,
                 ...datos.map(([etiqueta, valor]) => `${traducir(etiqueta)}: ${traducir(valor)}`),
-                nueva ? b.nueva : null, cinco ? b.etiquetaCinco : null,
+                destacada ? b.destacada : null, nueva ? b.nueva : null, cinco ? b.etiquetaCinco : null,
                 fecha || null].filter(Boolean).join('. ')}>
               {/* «Nueva» y «Pasa las 5 comprobaciones», sobre la foto en su píldora oscura, como en
                   la lista de Ofertas: los títulos de las tarjetas empiezan a la misma altura. */}
               <View style={e.foto}>
                 <ImagenOferta oferta={o} decorativa estilo={e.imagen} />
-                {nueva || cinco ? (
+                {destacada || nueva || cinco ? (
                   <View style={e.etiquetas}>
+                    {destacada ? <Text noTraducir style={[e.etiqueta, e.etiquetaDestacada]}>{b.destacada}</Text> : null}
                     {nueva ? <Text noTraducir style={e.etiqueta}>{b.nueva}</Text> : null}
                     {cinco ? <Text noTraducir style={e.etiqueta}>{b.etiquetaCinco}</Text> : null}
                   </View>
@@ -88,6 +91,7 @@ export default function RecienAnadidas({ ofertas = [], seleccion = new Set(), on
                   ))}
                 </View>
                 {letra ? <Text noTraducir style={e.letra}>{letra}</Text> : null}
+                {destacada ? <Text style={e.letra}>{OFERTA_DESTACADA.colabora}</Text> : null}
                 {bloqueo ? (
                   <Text style={e.aviso}>
                     <Text style={e.avisoStopMarca}>Importante</Text> · <Text noTraducir idiomaOriginal="es-ES">{bloqueo.texto}</Text>
@@ -170,6 +174,7 @@ const e = StyleSheet.create({
   criterioTxt: { ...T.menor, fontSize: 15, lineHeight: 21, color: C.tx, flex: 1 },
   // Sobre la foto: píldora oscura y texto verde (las marcas de las tarjetas de Ofertas en la web).
   etiqueta: { ...T.etiqueta, color: C.senal, backgroundColor: 'rgba(11,10,10,0.72)', borderRadius: R.p, paddingHorizontal: 10, paddingVertical: 4, overflow: 'hidden' },
+  etiquetaDestacada: { color: C.enSenal, backgroundColor: C.senal },
   fecha: { ...T.dato, color: C.tx2 },
   nota: { ...T.menor, fontSize: 12, lineHeight: 17, color: C.tx3, marginTop: 12 },
   b3: { minHeight: UI.tactil, borderRadius: R.m, justifyContent: 'center', alignSelf: 'flex-start', paddingHorizontal: 8, marginHorizontal: -8, marginTop: 4 },

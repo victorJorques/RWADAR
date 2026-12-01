@@ -1,0 +1,13 @@
+{
+  "nota": "Portada de la plataforma nueva de la entrega 2026-12-01 (Hausera): representación editorial generada con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (1024×1024, mismo estilo realista y sin texto).",
+  "portadas": [
+    {
+      "empresa": "Hausera",
+      "maestro": "hausera.webp",
+      "semilla": 1601,
+      "descripcionVisual": "Edificios de apartamentos blancos frente al mar en la costa de Murcia, por los proyectos inmobiliarios de la plataforma; no es un inmueble suyo.",
+      "prompt": "white modern apartment buildings with balconies along a Mediterranean beach promenade in the Region of Murcia, Spain, palm trees, calm sea, clear daylight, no signs or logos",
+      "paginaReferencia": "https://hausera.io/"
+    }
+  ]
+}

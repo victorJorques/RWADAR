@@ -140,6 +140,11 @@ const PAGINAS_SECCIONES = Object.freeze([
   'aprende/index.html',
   // «Novedades de RWAdar» en detalle (12/11/2026): adonde lleva la ventana de Inicio.
   'novedades-rwadar/index.html',
+  // Lanzamiento de Cartagena 16 (01/12/2026): páginas puente que cuentan los clics hacia Hausera (web y app).
+  'ir/cartagena-16/index.html',
+  'ir/cartagena-16-app/index.html',
+  // La «Ficha clara» de Cartagena 16 (paquete de lanzamiento del piloto con Hausera, publicado el 01/12/2026).
+  'campanas/cartagena-16/index.html',
 ]);
 
 const ARCHIVOS_PUBLICABLES = Object.freeze([
@@ -162,6 +167,38 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'assets/academy-candado-20261108.css',
   'assets/academy-candado-20261108.js',
   'assets/analitica-20260927.js',
+  // La página puente hacia el proveedor (01/12/2026).
+  'assets/ir-20261201.js',
+  // Logo de la primera empresa colaboradora (01/12/2026), en la franja «Empresas colaboradoras».
+  'assets/hausera-logo-20261201.png',
+  // Ficha clara de Cartagena 16 (01/12/2026): su JS, su hoja y las imágenes del proyecto que facilitó Hausera.
+  'assets/campana-cartagena16-20261127.js',
+  'assets/campana-cartagena16-20261127.css',
+  'campanas/cartagena-16/img/bano-mini.webp',
+  'campanas/cartagena-16/img/bano.webp',
+  'campanas/cartagena-16/img/cocina-1-mini.webp',
+  'campanas/cartagena-16/img/cocina-1.webp',
+  'campanas/cartagena-16/img/dormitorio-1-mini.webp',
+  'campanas/cartagena-16/img/dormitorio-1.webp',
+  'campanas/cartagena-16/img/dormitorio-2-mini.webp',
+  'campanas/cartagena-16/img/dormitorio-2.webp',
+  'campanas/cartagena-16/img/dormitorio-5-mini.webp',
+  'campanas/cartagena-16/img/dormitorio-5.webp',
+  'campanas/cartagena-16/img/principal-horizontal.webp',
+  'campanas/cartagena-16/img/principal-vertical.webp',
+  'campanas/cartagena-16/img/salon-1-mini.webp',
+  'campanas/cartagena-16/img/salon-1.webp',
+  'campanas/cartagena-16/img/solar-1.webp',
+  'campanas/cartagena-16/img/solar-2.webp',
+  'campanas/cartagena-16/img/solar-3.webp',
+  'campanas/cartagena-16/img/solar-aereo.webp',
+  'campanas/cartagena-16/img/terraza-1-mini.webp',
+  'campanas/cartagena-16/img/terraza-1.webp',
+  'campanas/cartagena-16/img/terraza-4-mini.webp',
+  'campanas/cartagena-16/img/terraza-4.webp',
+  'campanas/cartagena-16/img/terraza-5.webp',
+  'campanas/cartagena-16/img/terraza-6-mini.webp',
+  'campanas/cartagena-16/img/terraza-6.webp',
   'assets/baja-20261105.js',
   'assets/error-20260820.css',
   'assets/ficha-editorial-20261022.js',

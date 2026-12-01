@@ -1,0 +1,69 @@
+{
+ "hausera-web": {
+  "url": "https://hausera.io/",
+  "horaUtc": "2026-12-01T09:07:04Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-web.txt",
+  "sha256": "8f488ab705c165264d8ba1d61c9bd14be57d8d139a34fbd641b4e96be516c35e",
+  "nota": "texto visible con Chromium, sin sesión; un nombre de persona retirado"
+ },
+ "hausera-oportunidades": {
+  "url": "https://hausera.io/oportunidades/",
+  "horaUtc": "2026-12-01T09:07:10Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-oportunidades.txt",
+  "sha256": "f0a71049bbcb337f687f97ac5cd5f869cfd0d83d1bdba8fdfa62885cb176337d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hausera-terms": {
+  "url": "https://hausera.io/terms/",
+  "horaUtc": "2026-12-01T09:07:16Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-terms.txt",
+  "sha256": "6e8e93eb86f89dac1119fe7c83f67e42fc9020a06b12629fd8293ac87f7f3675",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hausera-faq": {
+  "url": "https://hausera.io/faq/",
+  "horaUtc": "2026-12-01T09:07:23Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-faq.txt",
+  "sha256": "b10dde910112756ffb79a897d65e8b44278ceec6f94f3c83b2bbc8a49a3dc66a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-ursus3": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A86796182&lang=es",
+  "horaUtc": "2026-12-01T09:07:31Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-ursus3.txt",
+  "sha256": "b5190c9142b7245cefa1776568ebb70bc3911fb20dc7b4ee10429244c2e9c79e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-01T09:07:32Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-c16-emision.txt",
+  "sha256": "3d000e8765065f6d3fa575c58dc487423f9b2aaf40b8293b2c58379d4b09a8ae",
+  "pdfSha256": "e5e778e2a0ec83c75216beb469f53bb87bdb22ab62c01677001164dda90500df",
+  "nota": "PDF público de Google Drive enlazado por Hausera; texto con pdftotext -layout; nombres de personas y DNI retirados"
+ },
+ "hausera-c16-reserva": {
+  "url": "https://drive.google.com/file/d/1IJZ064CkjGnRcbRLYuWcWai2mINsf6HK",
+  "horaUtc": "2026-12-01T09:07:34Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-c16-reserva-extracto.txt",
+  "sha256": "d9dd6522a462005bd7289116493edd5a8c5645cebdaaa4c7fdb88d223ddb16cc",
+  "pdfSha256": "51f326141feda608af77e5e2b68fbeb8c43538cb63171c58c860c365d4d06a37",
+  "nota": "PDF público de Google Drive enlazado por Hausera; extracto de las cláusulas (pdftotext -layout), con nombres, DNI e IBAN retirados"
+ },
+ "hausera-c16-dossier": {
+  "url": "https://drive.google.com/file/d/1kStAuK5GGopR3bUeT99oukk6gc68F3G6",
+  "horaUtc": "2026-12-01T09:07:36Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-c16-dossier.txt",
+  "sha256": "5a995fd009ec11d7ccaf33eccbd99651d01c3d10486330b37014e18409a8fd30",
+  "pdfSha256": "5c194f75b27fa072f81837e3ceed1b2744f0a7c60fd267bb1b549d25303c5380",
+  "nota": "PDF público de Google Drive enlazado por Hausera; texto con pdftotext -layout; nombres de personas y DNI retirados"
+ }
+}

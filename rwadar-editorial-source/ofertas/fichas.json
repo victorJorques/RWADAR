@@ -619,6 +619,22 @@
     "Se venden las naves al final"
    ],
    "concepto": "naves logísticas en Japón"
+  },
+  {
+   "slug": "hausera-cartagena-16",
+   "escena": "edificio",
+   "op": {
+    "pisos": 10,
+    "mat": "blanco",
+    "semilla": 1601
+   },
+   "lugar": "Playa Honda · Cartagena",
+   "pasos": [
+    "Reservas en la preventa",
+    "Se construye y se vende",
+    "Cobras al vender el edificio"
+   ],
+   "concepto": "un edificio de apartamentos turísticos junto al mar"
   }
  ]
 }
