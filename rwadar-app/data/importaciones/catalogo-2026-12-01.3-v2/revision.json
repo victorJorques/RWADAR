@@ -1,0 +1,32 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "c514a0d6-190e-bd71-4a08-8ff972a04291",
+  "hash": "c514a0d6190ebd714a088ff972a04291157f6a6ee25f03d805ee8f9dc3ab52f0",
+  "revisionAnterior": "5d64d6f2-cdba-d7db-2881-86c210a73a66",
+  "hashRevisionAnterior": "5d64d6f2cdbad7db288186c210a73a66fd0ba8f3d6876e267cfdad6e0a3b6a32",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-01.3-v2/lectura-publica/",
+  "etiqueta": "2026-12-01.3",
+  "fechaRadar": "2026-12-01",
+  "revisionDocumental": "2026-12-01",
+  "plataformas": 92,
+  "ofertas": 48,
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "vigenciaDias": 7,
+  "venceTrasEl": "2026-12-03",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [
+    "spiko-letras-del-tesoro-libra"
+  ],
+  "retiradas": 0,
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}
