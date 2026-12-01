@@ -18,6 +18,12 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   `docs/tareas/MEDICION-CAMPANAS-2026-11-27.md`.
 - Pruebas: PGlite 67/67 (40 y 42), informe 22, servidor, app (`tests/compartir-medicion.test.cjs`) y prueba en
   Chromium contra la Ficha clara publicada con los archivos nuevos (web y app).
+- Publicado: PR #285; «Medición de campañas (base)» `ensayo-42`, `aplicar-42` (copia antes) y `verificar-42` en verde
+  («RWAdar 42 OK»); «Publicar web» revisión y producción; OTA Android grupo `acfa9b77` (runtime 1.4.2), con el paso
+  temporal del lockfile (PR #286) y su vuelta a `cross-spawn` 7.1.2 en el PR siguiente. Comprobado en producción sin
+  ensuciar los datos: `/api/medir` acepta `compartir` (204 con «No rastrear») y rechaza lo que no está en la lista (400);
+  en Chromium, la Ficha clara publicada envía `compartido-whatsapp`, `compartir:whatsapp` y `compartir:enlace` (web) y
+  `compartir:correo` (app), con los envíos interceptados para que no llegaran a la base.
 
 ## 1 de diciembre de 2026 (67) · Claude · Ficha de plataforma nítida en el iPhone
 
