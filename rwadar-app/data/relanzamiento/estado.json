@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-11-29",
+  "actualizadoEl": "2026-12-01",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Noticias del 29/11, segunda versión: el informe mensual de RWAWeekly (29/11) entra en «Hoy» y sale Austria (23/11); el catálogo 2026-11-29 y el resto de la web no cambian.",
+  "nota": "Lanzamiento de Cartagena 16 (Hausera), 01/12/2026: catálogo 2026-12-01 aplicado (revisión 7b90eb12, 84 plataformas y 47 ofertas, con Hausera y Cartagena 16), Ficha clara en /campanas/cartagena-16/ (web y app), oferta destacada en Inicio y Ofertas, franja de empresas colaboradoras y Transparencia comercial §5, y medición de visitas y clics en Cloudflare.",
   "revisionAprobada": {
-    "commit": "abae99a039b58c5bc1ec29b61460cfde3e69a2be",
-    "contenidoSha256": "sha256:a27a5e145bfd86d927d49dda53f6bd7e19d71884425bc6788148c4a86f9b4552",
+    "commit": "cb48978d573a3425d596f6e85bd56e4aabf7ea4f",
+    "contenidoSha256": "sha256:29a5113bc2392c4a59c8cbf8cb00e881b7629bea6575409ac3dc43cab26c2b6b",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
