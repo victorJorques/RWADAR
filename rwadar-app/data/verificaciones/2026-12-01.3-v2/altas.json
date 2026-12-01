@@ -1,0 +1,291 @@
+{
+  "fecha": "2026-12-01",
+  "regiones": [],
+  "plataformas": [],
+  "ofertas": [],
+  "actualizaciones": [
+    {
+      "slug": "spiko-letras-del-tesoro-libra",
+      "oferta": {
+        "slug": "spiko-letras-del-tesoro-libra",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Letras del Tesoro Libra: el monetario en libras que solo se vende en Francia",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Fondo monetario UCITS en libras de Spiko que invierte solo en letras del Tesoro británico a menos de seis meses, con acciones registradas en blockchain. Desde 1 £. La tabla de países de Spiko solo lo marca en Francia: en España no se vende.",
+        "url": "https://data.spiko.io/uktbl/",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Letras del Tesoro Libra: el monetario en libras que solo se vende en Francia",
+        "verificadaEl": "2026-12-01",
+        "vigenciaDias": 7,
+        "permanente": false,
+        "disponibleEs": false,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "3,59 %",
+          "literal": "Rendimiento anualizado de los últimos 30 días que publica Spiko, con el valor liquidativo del 30/11/2026 (1,0377 £); consultado el 01/12/2026. En libras: para quien invierte en euros cuenta también el tipo de cambio. Variable y no garantizado."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "GBP",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 GBP"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "GBP (libra esterlina)"
+          },
+          {
+            "etiqueta": "Dónde se vende",
+            "valor": "Solo en Francia, según la tabla de países de Spiko (España, no)"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (fondo, Francia); Spiko SICAV inscrita en la CNMV (n.º 2380)"
+          },
+          {
+            "etiqueta": "Gastos corrientes (KID)",
+            "valor": "0,25 % anual"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles, corte 11:30 París"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, más riesgo de cambio, sin contar los riesgos del registro en blockchain"
+          },
+          {
+            "etiqueta": "Patrimonio",
+            "valor": "9.474.788 GBP (30/11/2026)"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Solo se vende en Francia: desde España no se puede contratar.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Riesgo de cambio: si inviertes en euros, una bajada de la libra puede producir pérdidas aunque el fondo suba.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "Capital no garantizado; el reembolso puede limitarse si las solicitudes superan el 10 % del patrimonio.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          },
+          {
+            "texto": "No se vende a personas de EE. UU.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-01"
+          }
+        ],
+        "fuentesActuales": [
+          "https://data.spiko.io/uktbl/",
+          "https://docs.spiko.io/documentation/product_overview/tbills/spiko_MMFs/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+          "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-01",
+        "descripcion": "Fondo monetario UCITS en libras de Spiko (Spiko UK T-Bills Money Market Fund, UKTBL) que invierte solo en letras del Tesoro del Reino Unido a menos de seis meses y busca el SONIA; reinvierte los intereses. Qué se adquiere: acciones de capitalización de la clase GBP (FR0014012MN7) del compartimento de Spiko SICAV (Francia), inscritas a nombre del titular en blockchain. Desde 1 £, con reembolso diario en días hábiles. La tabla de países de Spiko (actualizada el 26/11/2026) solo lo marca en Francia; en el resto, también en España, no se distribuye.",
+        "fuentes": [
+          "https://data.spiko.io/uktbl/",
+          "https://docs.spiko.io/documentation/product_overview/tbills/spiko_MMFs/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+          "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance SAS (empresa de servicios de inversión autorizada en Francia; en la CNMV, ESI del EEE en libre prestación n.º 5325)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "SPIKO SICAV, compartimento SPIKO UK T-BILLS MONEY MARKET FUND; sociedad gestora TWENTY FIRST CAPITAL"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones de capitalización de la clase GBP (FR0014012MN7), inscritas a nombre del titular en blockchain"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "GBP"
+          },
+          {
+            "etiqueta": "Identificador",
+            "valor": "ISIN FR0014012MN7 · símbolo UKTBL"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "1 GBP",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+            "alcance": "Folleto de Spiko SICAV: clase GBP FR0014012MN7, suscripción inicial mínima de 1 GBP, para todos los inversores."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "No disponible desde España: Spiko solo distribuye este fondo en Francia",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+            "alcance": "Fund Availability de Spiko (actualizada el 26/11/2026): columna T-Bills Pound marcada solo en Francia."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles, con corte a las 11:30 (hora de París)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+            "alcance": "KID en español del fondo, ¿Cuánto tiempo debo mantenerlo…?; puede limitarse por encima del 10 % del patrimonio."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 30 días",
+            "valor": "3,59 %",
+            "fechaDato": "2026-11-30",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://data.spiko.io/uktbl/",
+            "alcance": "Rendimiento anualizado a 30 días que publica Spiko (valor liquidativo del 30/11/2026: 1,0377 £). Variable y no garantizado."
+          },
+          {
+            "etiqueta": "Comisiones",
+            "valor": "Gastos de gestión y otros gastos: 0,25 % del valor de la inversión al año",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+            "alcance": "KID en español del 01/09/2026; sin gastos de entrada ni de salida."
+          },
+          {
+            "etiqueta": "Riesgos",
+            "valor": "Indicador de riesgo 1 sobre 7",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+            "alcance": "No confundir un riesgo bajo con una garantía: el capital no está garantizado."
+          },
+          {
+            "etiqueta": "Registro de la SICAV en España",
+            "valor": "Spiko SICAV · CNMV n.º 2380 (30/01/2026)",
+            "fechaDato": "2026-01-30",
+            "fechaConsulta": "2026-12-01",
+            "fuente": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+            "alcance": "Registro de IIC extranjeras de la CNMV; la CNMV no detalla los fondos de la SICAV uno a uno y este no está en la tabla de España."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "FR"
+          ],
+          "excluidos": [
+            "*"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability",
+              "literal": "They can be distributed in France and, through the UCITS marketing passport, in every other country of the European Economic Area (EEA) where the share class has been registered.",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇫🇷 France ✅ ✅ ✅ ✅",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌",
+              "consultadaEl": "2026-12-01"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones:",
+              "consultadaEl": "2026-12-01"
+            }
+          ],
+          "nota": "La tabla de países de Spiko solo marca este fondo (T-Bills Pound) en Francia; en los demás países de la tabla, también España y el Reino Unido, no se distribuye, y fuera de ella tampoco. No se vende a personas de EE. UU.",
+          "notaEn": "Spiko's country table only marks this fund (T-Bills Pound) for France; in the other listed countries, including Spain and the United Kingdom, it is not distributed, nor outside the table. Not sold to US persons.",
+          "verificadaEl": "2026-12-01"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-01",
+        "anadidaEl": "2026-12-01",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Hay KID en español, pero la tabla de países de Spiko no marca España para este fondo: no se vende en España.",
+          "fuente": {
+            "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+            "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
+          },
+          "consultadaEl": "2026-12-01"
+        },
+        "minimoCorto": "1 GBP",
+        "salidaCorta": "Reembolso diario",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          },
+          {
+            "texto": "KID en español",
+            "fuente": {
+              "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
+            }
+          }
+        ]
+      },
+      "nota": "Acceso desde España: «No disponible desde España: Spiko solo distribuye este fondo en Francia»."
+    }
+  ]
+}

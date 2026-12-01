@@ -1,0 +1,7 @@
+{
+  "fecha": "2026-12-01",
+  "fuentesNuevas": 0,
+  "correctas": 0,
+  "contraste": [],
+  "nota": "Las 183 fuentes de antes se comprobaron hoy: 2026-12-01-v2/radar-contraste-2026-12-01.json (comprobar-radar.mjs y cambios-radar.json)."
+}

@@ -1514,11 +1514,14 @@ prueba('las portadas explican qué muestran y conservan el encuadre editorial el
    fecha, al final. data-abrir sigue siendo el índice en P. */
 const altasPlataformas = JSON.parse(fs.readFileSync(path.join(raiz, 'rwadar-editorial-source/plataformas/altas.json'), 'utf8')).plataformas;
 const altaFuente = p => altasPlataformas[p.slug]?.anadidaEl || '';
+/* Hausera, la primera hasta el 23/12/2026 (lanzamiento de Cartagena 16; PLATAFORMA_DESTACADA). */
+const destacadaHoy = new Date().toISOString().slice(0, 10) <= '2026-12-23';
+const primeroDestacada = (a, b) => destacadaHoy ? (plataformasFuente[b].slug === 'hausera') - (plataformasFuente[a].slug === 'hausera') : 0;
 const ordenRejillaEsperado = plataformasFuente.map((p, i) => i)
-  .sort((a, b) => altaFuente(plataformasFuente[b]).localeCompare(altaFuente(plataformasFuente[a])) ||
+  .sort((a, b) => primeroDestacada(a, b) || altaFuente(plataformasFuente[b]).localeCompare(altaFuente(plataformasFuente[a])) ||
     String(plataformasFuente[a].n).localeCompare(String(plataformasFuente[b].n), 'es'));
 const indicesRejilla = botonesEmpresaVisual.map(b => Number(atributoHTML(b[2], 'data-abrir')));
-prueba('la rejilla estática enseña primero las plataformas más nuevas (fecha de alta y, a igual fecha, nombre)',
+prueba('la rejilla estática enseña primero las plataformas más nuevas (Hausera, fija hasta el 23/12; luego fecha de alta y, a igual fecha, nombre)',
   indicesRejilla.length === N_PLATAFORMAS && indicesRejilla.join() === ordenRejillaEsperado.join() &&
   plataformasFuente.every(p => altaFuente(p) !== '') &&
   altaFuente(plataformasFuente[indicesRejilla[0]]) === plataformasFuente.map(altaFuente).sort().at(-1) &&
@@ -2451,7 +2454,10 @@ probarFocoAlCerrarFicha({ p: pestanaCatalogo(), prueba });
     const r=JSON.parse(vm.runInContext(`(()=>{
       const alta=s=>Object.hasOwn(ALTA_PLATAFORMA_POR_SLUG,s)?ALTA_PLATAFORMA_POR_SLUG[s]:'';
       const porDefecto=filtered(),ordInicial=S2.ord;
-      const bienOrdenada=porDefecto.every((x,i,l)=>!i||alta(l[i-1].slug)>alta(x.slug)||
+      /* Hausera, fija la primera hasta el 23/12/2026 (PLATAFORMA_DESTACADA); el resto, por fecha y nombre. */
+      const fija=new Date().toISOString().slice(0,10)<=PLATAFORMA_DESTACADA.hasta,hauseraPrimera=!fija||porDefecto[0].slug==='hausera';
+      const resto=fija?porDefecto.filter(x=>x.slug!=='hausera'):porDefecto;
+      const bienOrdenada=hauseraPrimera&&resto.every((x,i,l)=>!i||alta(l[i-1].slug)>alta(x.slug)||
         (alta(l[i-1].slug)===alta(x.slug)&&l[i-1].n.localeCompare(x.n,'es')<=0));
       const enRejilla=[...document.getElementById('grid').innerHTML.matchAll(/class="empresa-visual__abrir" data-abrir="(\\d+)"/g)].map(m=>P[Number(m[1])].slug);
       S2.view='matrix';render();
@@ -2469,7 +2475,7 @@ probarFocoAlCerrarFicha({ p: pestanaCatalogo(), prueba });
         matrizEsperada:Object.keys(CATMETA).flatMap(k=>[...ACCESOS,''].flatMap(a=>porDefecto.filter(x=>x.cat===k&&accesoClasificado(x)===a))).map(x=>x.slug),nombresP:P.map(x=>x.n).sort((a,b)=>a.localeCompare(b,'es')),
         filtradaNueva:filtradaNueva.map(x=>x.slug),vuelta,sinFecha,primeraUltima:[porDefecto[0].slug,porDefecto[porDefecto.length-1].slug],
         todasConFecha:P.every(x=>alta(x.slug)!==''),resetConserva:(()=>{S2.ord='nombre';resetAll();const o=S2.ord;S2.ord='nuevas';render();return o})()})})()`,c));
-    prueba('Plataformas: por defecto «Más nuevas primero» (fecha de alta y, a igual fecha, nombre) y toda P con su fecha',
+    prueba('Plataformas: por defecto «Más nuevas primero» (Hausera fija hasta el 23/12; luego fecha de alta y, a igual fecha, nombre) y toda P con su fecha',
       r.ordInicial==='nuevas'&&r.n===N_PLATAFORMAS&&r.bienOrdenada&&r.todasConFecha&&r.primera===r.max&&r.primera>='2026-11-27');
     prueba('Plataformas: la rejilla sigue el orden de filtered() y la tabla lo conserva dentro de cada casilla, con todas',
       r.enRejilla.join()===r.defecto.join()&&r.enMatriz.join()===r.matrizEsperada.join()&&r.enMatriz.length===N_PLATAFORMAS);
