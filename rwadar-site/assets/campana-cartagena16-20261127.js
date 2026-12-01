@@ -508,7 +508,11 @@
     <p class="fi-quien">Lo ofrece <b>Hausera</b> · emite ${P.emisor} · ${P.lugar}</p>`;
 
   S.heroSimple = () => `
-    <figure class="fi-hero"><img src="${IMG.fachada}" alt="Render de la fachada del edificio Cartagena 16" decoding="async"><figcaption>Render del proyecto · Hausera</figcaption></figure>
+    <figure class="fi-hero fi-video" data-video>
+      <img src="${IMG.fachada}" alt="Render de la fachada del edificio Cartagena 16" decoding="async">
+      <button type="button" class="fi-video-play" data-video-play aria-label="Ver el vídeo de Cartagena 16 (30 segundos, con sonido)"><span class="fi-video-icono" aria-hidden="true"></span><span class="fi-video-txt">Ver el vídeo <small>· 30 s</small></span></button>
+      <figcaption>Render del proyecto · Hausera</figcaption>
+    </figure>
     <div class="fi-tira">${IMG.galeria.slice(0, 6).map(([f, t]) => `<button type="button" data-foto="img/${f}.webp" data-txt="${t}"><img src="img/${f}-mini.webp" alt="${t}" loading="lazy"></button>`).join('')}</div>`;
 
   S.heroInmersivo = () => `
@@ -797,6 +801,23 @@
     host.querySelectorAll('[data-hausera]').forEach(a => a.addEventListener('click', () => medir('clic_hausera', { ...base, lugar: a.dataset.hausera, destino: a.href.replace('https://', '') })));
     host.querySelectorAll('[data-doc]').forEach(a => a.addEventListener('click', () => medir('documento', { ...base, doc: a.dataset.doc })));
     host.querySelectorAll('[data-foto]').forEach(x => x.addEventListener('click', () => { abrirFoto(x.dataset.foto, x.dataset.txt); medir('foto', { ...base, foto: x.dataset.txt }); }));
+    // Lanzamiento 01/12 (orden de Víctor): el vídeo del proyecto (1080p, 60 fps, 30 s) en el sitio del render principal.
+    // Solo se descarga al pulsar; cada reproducción y cada vídeo visto entero se cuentan como «foto» (video, video-completo).
+    host.querySelectorAll('[data-video]').forEach(fig => {
+      const boton = fig.querySelector('[data-video-play]');
+      if (!boton) return;
+      boton.addEventListener('click', () => {
+        const v = document.createElement('video');
+        v.className = 'fi-video-v'; v.src = 'video/cartagena-16.mp4'; v.poster = IMG.fachada;
+        v.controls = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.preload = 'auto';
+        v.setAttribute('aria-label', 'Vídeo del proyecto Cartagena 16');
+        fig.classList.add('reproduciendo'); fig.querySelector('img').replaceWith(v); boton.remove();
+        let entero = false;
+        v.addEventListener('ended', () => { if (!entero) { entero = true; medir('foto', { ...base, foto: 'video-completo' }); } });
+        const p = v.play(); if (p && p.catch) p.catch(() => {});
+        medir('foto', { ...base, foto: 'video' });
+      });
+    });
     host.querySelectorAll('[data-copiar]').forEach(x => x.addEventListener('click', () => { navigator.clipboard && navigator.clipboard.writeText(x.dataset.copiar); x.textContent = 'Copiado ✓'; }));
     host.querySelectorAll('[data-volver]').forEach(x => x.addEventListener('click', (e) => { e.preventDefault(); b.volver && b.volver(); }));
 
