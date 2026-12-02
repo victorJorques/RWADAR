@@ -257,6 +257,16 @@ un agente de navegador falso (solo códigos de respuesta, nada se usó); por eso
 admite desde la migración 41). El catálogo publicado no debe quedar con menos de
 15 días por delante.
 
+**Cada oferta caduca cuando lo diga su web (Víctor, 02/12/2026: «que cada oferta
+caduque cuando ponga su web obviamente»):** si la fuente de una oferta da una
+fecha de cierre (fin de solicitudes o de campaña, «quedan N días», plazo de
+suscripción) antes de esos 15 días, la ficha vale **hasta ese día incluido** y su
+tarjeta oculta las cifras desde el siguiente. En el motor, `ofertas.<slug>.cierre`
+(`{ "fecha": "AAAA-MM-DD", "prueba": … }`, ver `entrega/FORMATO.md`); en los ciclos
+montados a mano, `cierre=` de `comun.py`. Si cierra hoy o ya cerró, no se re-fecha:
+se retira. Primer caso: entrega `2026-12-02.2` (Kioicho hasta el 08/12, CONDA devolo
+hasta el 10/12).
+
 Trampas conocidas:
 - **Webs y apps que bloquean** (Cloudflare, bloqueo por país, contenido solo
   con cuenta): no se elude nada. Están prohibidos:

@@ -19,7 +19,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
-import { RAIZ_REPO, require, CANONICA, leer, cargarDecisiones, contexto, fechaLarga } from './comun.mjs';
+import { RAIZ_REPO, require, CANONICA, leer, cargarDecisiones, contexto, fechaLarga, vigenciaDe, masDias } from './comun.mjs';
 import { inventario, cuentaPorTabla } from './sql.mjs';
 
 const hoyReal = () => new Date().toISOString().slice(0, 10);
@@ -234,7 +234,7 @@ export async function comprobar(opciones = {}) {
 
         assert.ok([...v1.p, ...v1.o].every(x => x.revision_id === NUEVA) && v1.p.length === NP && v1.o.length === NO);
         assert.ok([...v1.p, ...v1.o].every(x => x.plataformas_esperadas === NP && x.ofertas_esperadas === NO && isDeepStrictEqual(x.colecciones_esperadas, COLECCIONES)));
-        assert.ok(v1.o.every(o => o.verificada_el === FECHA && o.vigencia_dias === D.vigenciaDias) && v1.p.every(p => p.verificado_lote_el === FECHA));
+        assert.ok(v1.o.every(o => o.verificada_el === FECHA && o.vigencia_dias === vigenciaDe(D, o.slug)) && v1.p.every(p => p.verificado_lote_el === FECHA));
         assert.deepEqual(v1.o.map(o => [o.slug, o.coleccion, o.plataforma_slug, o.estado_revision]), v0.o.map(o => [o.slug, o.coleccion, o.plataforma_slug, o.estado_revision]),
           `mismas ${NO} fichas, en el mismo orden, colecciones, plataformas y estados`);
         assert.deepEqual(v1.p.map(p => p.slug), v0.p.map(p => p.slug), `mismas ${NP} plataformas`);
@@ -331,7 +331,10 @@ export async function comprobar(opciones = {}) {
         assert.deepEqual(r.manifiesto.coleccionesEsperadas, COLECCIONES);
         lector(ULTIMO);
         assert.throws(() => lector(CADUCA), /caducad/);
-        assert.ok(v1.o.every(o => !pinta(o, ULTIMO).vencida && pinta(o, CADUCA).vencida), `las ${NO} tarjetas valen hasta el ${fechaLarga(ULTIMO).slice(0, 5)}`);
+        // Cada tarjeta vale hasta su último día: el de la entrega o el cierre que da su web, si es antes (02/12/2026).
+        const ultimoDe = o => masDias(FECHA, vigenciaDe(D, o.slug));
+        assert.ok(v1.o.every(o => !pinta(o, ultimoDe(o)).vencida && pinta(o, masDias(ultimoDe(o), 1)).vencida), `las ${NO} tarjetas valen hasta su último día`);
+        assert.ok(v1.o.every(o => ultimoDe(o) <= ULTIMO), 'ninguna tarjeta vale más que la entrega');
         const movil = adaptarCatalogoV2({ version: 2, plataformas: v1.p, ofertas: v1.o }, new Date(`${FECHA}T12:00:00Z`));
         assert.equal(movil.plataformas.length, NP); assert.equal(movil.ofertas.length, NO);
         assert.equal(movil.ofertas.filter(o => o.coleccion === 'en_camino').length, COLECCIONES.en_camino);

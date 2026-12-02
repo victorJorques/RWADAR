@@ -115,6 +115,7 @@ Las claves desconocidas se rechazan.
 | `desde` | etiqueta de la entrega publicada de la que se parte |
 | `previa` | `{ revisionId, hash, ultimoDia }` de la publicada (de su `revision.json`) |
 | `vigenciaDias`, `ultimoDia` | 15 y la fecha + 15 (desde el 01/12/2026; hasta 21, migración 41). La revisión toma `radar.vigenciaDias` de la entrega anterior (20 desde la 2026-12-01.4): ninguna oferta puede valer más que su revisión |
+| `ofertas.<slug>.cierre` | Opcional (02/12/2026, «que cada oferta caduque cuando ponga su web»): `{ "fecha": "AAAA-MM-DD", "prueba": … }` con el cierre que publica la web de la oferta (fin de solicitudes o de campaña) y su prueba, con la misma forma que la de un cambio. La ficha vale hasta ese día incluido (`vigenciaDe`: el mínimo de `vigenciaDias` y los días hasta el cierre). Si cierra hoy o ya cerró, el motor para: hay que retirarla a mano |
 | `colecciones`, `plataformas` | cantidades (las de la publicada: el motor no monta altas) |
 | `cadena` | los lotes aplicados en producción, en orden; el último, `desde` (el de ayer más el de ayer) |
 | `pedido` | exactamente «puesta al día pedida por el responsable del proyecto» (sin nombres): va a la cabecera del SQL y a la aprobación |

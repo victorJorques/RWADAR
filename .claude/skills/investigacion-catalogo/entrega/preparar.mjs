@@ -12,7 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   RAIZ_REPO, require, EDITORIAL, CANONICA, PREFIJO, APIRX, CSP, leer, escribir, sha, plano, textoAviso, unico, escRx,
-  capital, cargarDecisiones, contexto, resolverPrueba, comprobarCalculo,
+  capital, cargarDecisiones, contexto, resolverPrueba, comprobarCalculo, vigenciaDe
 } from './comun.mjs';
 import { guarda, aprobacion, aplicarYAprobar } from './sql.mjs';
 
@@ -200,7 +200,7 @@ export function preparar(opciones = {}) {
     assert.equal(o.avisos[0].texto, EDITORIAL, `${o.slug}: el primer aviso es el editorial común`);
     if (D.ofertas[o.slug]?.decision) assert.equal(exp.decision, D.ofertas[o.slug].decision, `${o.slug}: decisión del expediente`);
     o.verificadaEl = FECHA;
-    o.vigenciaDias = D.vigenciaDias;
+    o.vigenciaDias = vigenciaDe(D, o.slug); // hasta su cierre si la web da uno antes (02/12/2026)
   }
   for (const slug of Object.keys(documentos)) documentos[slug].revisadaEl = FECHA;
   // Un expediente «publicada» por oferta y los de candidatas, todas «no_admitir» (el motor no monta altas).
@@ -419,6 +419,10 @@ export function preparar(opciones = {}) {
       for (const u of c.despues.filter(u => !c.antes.includes(u))) FUENTES_DE_OFERTA.add(u);
     },
   };
+  // El cierre que da la web de cada oferta (si lo da), con su prueba: la ficha vale hasta ese día (vigenciaDe).
+  for (const [slug, o] of Object.entries(D.ofertas)) if (o.cierre) {
+    PRUEBAS.push({ slug, cierre: o.cierre.fecha, pruebas: resolverPrueba(o.cierre.prueba, { D, DIR, FECHA, expediente: expedientes[slug], donde: `${slug} · cierre` }) });
+  }
   for (const [slug, o] of Object.entries(D.ofertas)) {
     for (const [n, c] of o.cambios.entries()) {
       const donde = `${slug} · cambio ${n + 1} (${c.tipo})`;
