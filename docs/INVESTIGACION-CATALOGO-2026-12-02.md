@@ -83,9 +83,12 @@ prohibido desde el 01/12; ahora Chromium y curl van con su propio agente. Por es
 
 ## Pendiente
 
-- **Kioicho** cierra sus solicitudes el 08/12 (en línea, el 03/12 a las 4:00 de España): retirarla en el siguiente ciclo
-  aunque su vigencia dure más. **Nomura Landport** abre el 07/12: pasarla a principales ese día.
-- Liqi y mTBILL vencen el 16/12 con su fecha del 26/11: si sus webs siguen bloqueando, no se podrán re-fechar.
-- El control del agente falso (`.claude/hooks/sin-agente-falso.mjs` y `.claude/settings.json`) no está en Git: el
-  `.gitignore` lo excluye. Hay que añadirlo al repositorio para que valga en todas las sesiones.
-- Quitar las dos destacadas (oferta y plataforma) después del 23/12.
+- **Programado** (permiso de Víctor del 02/12: «haz lo que quede»): el 07/12 a las 8:37 esta sesión pasa Nomura Landport
+  a principales (abre solicitudes ese día) y el 09/12 a las 8:37 retira Kioicho (cerró el 08/12), cada una con su
+  entrega, su publicación y, si trae algo nuevo, su aviso.
+- Liqi y mTBILL vencen el 16/12 con su fecha del 26/11: si sus webs siguen bloqueando, no se podrán re-fechar (la
+  preparación automática lo verá el 13/12).
+- Las dos destacadas (oferta y plataforma) dejan de aplicarse solas después del 23/12; luego se puede quitar el código.
+
+Resuelto el mismo día: el control «sin agente falso» ya está en Git (`.claude/hooks/sin-agente-falso.mjs`, sus pruebas en
+`npm test` y `.claude/settings.json`), y «Limpiar ramas» no tenía nada que borrar.

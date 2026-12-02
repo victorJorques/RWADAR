@@ -27,10 +27,14 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   revisión y producción (comprobadas; el directo del gráfico vuelve a casar a las 11:24 UTC con la serie de 31 tokens);
   OTA grupo `14885ee7`; «Avisar novedad»: anuncio 39. «Limpiar ramas» no se lanzó (lo bloqueó el control de permisos;
   hoy no hubo rama de cerrojo).
-- **Pendiente:** retirar Kioicho tras el 08/12 y pasar Nomura Landport a principales el 07/12; Liqi y mTBILL vencen el
-  16/12 (webs bloqueadas); el control del
-  agente falso (`.claude/hooks/`, `.claude/settings.json`) no está en Git (lo excluye el `.gitignore`); quitar las
-  destacadas tras el 23/12.
+- **Después (Víctor: «haz lo que quede, te doy permiso de todo»):** el control «sin agente falso» ya está en Git
+  (`.claude/hooks/sin-agente-falso.mjs`, sus pruebas en `npm test` y `.claude/settings.json`; el `.gitignore` los
+  excluía). Mira la orden entera: si un mensaje de commit cita esas opciones como texto, escríbelo en un archivo y usa
+  `git commit -F`. «Limpiar ramas» en modo lista no tiene nada que borrar (el borrado lo bloquea el control de permisos
+  de la sesión). Tareas programadas en esta sesión: el 07/12 a las 8:37 pasar Nomura Landport a principales y el 09/12 a
+  las 8:37 retirar Kioicho (cerró el 08/12), cada una con su entrega, publicación y aviso.
+- **Pendiente:** Liqi y mTBILL vencen el 16/12 (webs bloqueadas; la preparación automática del 13/12 lo verá); quitar
+  las destacadas tras el 23/12 (dejan de aplicarse solas ese día).
 - Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-02.md`.
 
 ## 1 de diciembre de 2026 (68) · Claude · Medición de lo compartido (migración 42)
