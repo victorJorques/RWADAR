@@ -167,26 +167,6 @@
       "revisadoEl": "2026-11-26"
     },
     {
-      "slug": "bondea-vph-riga-vi",
-      "categoria": "Inmobiliario",
-      "archivo": "oferta-bondea-vph-riga-vi.webp",
-      "ancho": 960,
-      "alto": 660,
-      "bytes": 72310,
-      "hashSha256": "8ec62ad0ff31800ab0a2c81674515b2970cc31f87fcd9ef9030506dec7e16827",
-      "alt": "Ilustración editorial de un parque comercial de una planta con aparcamiento en las afueras de una ciudad báltica, imagen genérica; no el del proyecto, imagen generada con IA. Pasos: suscribes el bono; cobras el interés cada semestre; recuperas el nominal al final. No es una foto del activo real.",
-      "concepto": "un parque comercial de una planta con aparcamiento en las afueras de una ciudad báltica, imagen genérica; no el del proyecto",
-      "pasos": [
-        "Suscribes el bono",
-        "Cobras el interés cada semestre",
-        "Recuperas el nominal al final"
-      ],
-      "lugar": "Riga · Letonia",
-      "origen": "foto-generada",
-      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
-      "revisadoEl": "2026-11-26"
-    },
-    {
       "slug": "boss-info",
       "categoria": "Acciones y capital privado",
       "archivo": "oferta-boss-info.webp",
@@ -922,6 +902,26 @@
         "Recuperas el nominal al final"
       ],
       "lugar": "Zug · Suiza",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-11-26"
+    },
+    {
+      "slug": "touchstone-d-square-shin-sapporo",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-touchstone-d-square-shin-sapporo.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 61184,
+      "hashSha256": "935a6dc55699a87a7fbf88aac8b0257cc977965f1cf7bdeaac6e199345134927",
+      "alt": "Ilustración editorial de una calle nevada de Sapporo con edificios modernos de pocas plantas, imagen genérica; no el edificio del producto, imagen generada con IA. Pasos: lo pides en Tokai Tokyo; reparto semestral, si lo hay; se vende el edificio al final. No es una foto del activo real.",
+      "concepto": "una calle nevada de Sapporo con edificios modernos de pocas plantas, imagen genérica; no el edificio del producto",
+      "pasos": [
+        "Lo pides en Tokai Tokyo",
+        "Reparto semestral, si lo hay",
+        "Se vende el edificio al final"
+      ],
+      "lugar": "Sapporo · Japón",
       "origen": "foto-generada",
       "modelo": "RealVisXL V5.0 Lightning (SG161222)",
       "revisadoEl": "2026-11-26"

@@ -52,9 +52,9 @@
   {
    "empresa": "NexBridge",
    "maestro": "nexbridge.webp",
-   "semilla": 1871,
-   "descripcionVisual": "Un volcán verde sobre las afueras de San Salvador con cielo despejado, por el emisor salvadoreño; no es un activo suyo.",
-   "prompt": "a green volcano rising above the outskirts of San Salvador under a clear blue sky, coffee plantations on the slopes, no signs or logos, no people",
+   "semilla": 1877,
+   "descripcionVisual": "Un volcán dormido y verde sobre las afueras de San Salvador con cielo despejado, por el emisor salvadoreño; no es un activo suyo.",
+   "prompt": "a calm dormant green volcano covered in forest above the outskirts of San Salvador, clear blue sky, no smoke, coffee plantations on the slopes, no signs or logos, no people",
    "paginaReferencia": "https://pre.nexbridge.io/en/issuances"
   },
   {
@@ -84,9 +84,9 @@
   {
    "empresa": "PantherTrade",
    "maestro": "panthertrade.webp",
-   "semilla": 1913,
-   "descripcionVisual": "Una calle de Central (Hong Kong) con un tranvía al anochecer, por la plataforma de negociación de Hong Kong; no es su sede.",
-   "prompt": "a street in Central, Hong Kong at dusk with a double-decker tram and tall office buildings, wet pavement reflections, no readable signs, no logos, no people",
+   "semilla": 1933,
+   "descripcionVisual": "Rascacielos de oficinas de Hong Kong vistos desde abajo a la hora azul, por la plataforma de negociación de Hong Kong; no es su sede.",
+   "prompt": "several modern office skyscrapers in Hong Kong seen from a low angle at blue hour, clean glass facades with lit windows, clear sky, no signs, no logos, no people",
    "paginaReferencia": "https://www.panthertrade.com/en"
   },
   {

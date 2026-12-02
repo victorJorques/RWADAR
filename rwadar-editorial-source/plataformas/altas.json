@@ -10,6 +10,10 @@
       "anadidaEl": "2026-11-29",
       "lote": "2026-11-29-v2"
     },
+    "360x": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
+    },
     "addx": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
@@ -50,6 +54,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "bitfinex-securities": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
+    },
     "blackrock": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.3-v2"
@@ -74,6 +82,10 @@
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
     },
+    "chinaamc-hk": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
+    },
     "colb": {
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27-v2"
@@ -89,6 +101,10 @@
     "cradle": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
+    },
+    "csd-prague": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
     },
     "ctrl-alt": {
       "anadidaEl": "2026-11-26",
@@ -174,6 +190,14 @@
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
     },
+    "kraken": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
+    },
+    "kucoin": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
+    },
     "libeara": {
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27-v2"
@@ -181,6 +205,10 @@
     "liqi": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.3-v2"
+    },
+    "lise": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
     },
     "lofty": {
       "anadidaEl": "2026-09-21",
@@ -209,6 +237,14 @@
     "midas": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
+    },
+    "minos-securities": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
+    },
+    "nexbridge": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
     },
     "nomura-securities": {
       "anadidaEl": "2026-11-29",
@@ -242,9 +278,17 @@
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27.2-v2"
     },
+    "panthertrade": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
+    },
     "pax-gold": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
+    },
+    "polymesh": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
     },
     "progmat": {
       "anadidaEl": "2026-12-01",
@@ -265,6 +309,10 @@
     "real-tokn": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
+    },
+    "reality": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
     },
     "reental": {
       "anadidaEl": "2026-09-21",
@@ -337,6 +385,10 @@
     "tohkn": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.3-v2"
+    },
+    "tokai-tokyo-securities": {
+      "anadidaEl": "2026-12-02",
+      "lote": "2026-12-02-v2"
     },
     "token-city": {
       "anadidaEl": "2026-12-01",
