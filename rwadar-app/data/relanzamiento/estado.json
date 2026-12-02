@@ -11,9 +11,9 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-02 (revisión a30763b2): investigación del 02/12 con 13 plataformas nuevas, la oferta en camino Touchstone D-Square Shin Sapporo, la retirada de Bondea VPH Riga VI y 26 ofertas releídas; radar comprobado entero; noticias del 02/12; Cartagena 16 y Hausera iguales y las primeras.",
+  "nota": "Cierre del catálogo 2026-12-02 (revisión a30763b2): vuelve cross-spawn 7.1.2 en la app tras la OTA del día y se anotan el informe del ciclo, INTERNO.md y el traspaso a Codex; el contenido publicado no cambia.",
   "revisionAprobada": {
-    "commit": "fbcd73289d482b36f63231fe1b21559e914f0992",
+    "commit": "b5601566c52814cde7d2a1f1b22d5f919c974dc1",
     "contenidoSha256": "sha256:643307691cd9912ce0fc863b08487a69f282bf215d3fc202c0195639b65a7d63",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
