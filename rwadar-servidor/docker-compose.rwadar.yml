@@ -1,0 +1,68 @@
+# =====================================================================
+# RWAdar · ajustes propios encima del docker-compose oficial de Supabase
+# (self-hosted/v0.8.6) y de su docker-compose.caddy.yml.
+#
+# instalar.sh lo copia a /opt/rwadar/supabase/rwadar/ y lo añade al final
+# de COMPOSE_FILE en el .env. Así los archivos oficiales no se tocan y
+# update.sh de Supabase los puede actualizar sin pelearse con nosotros.
+# =====================================================================
+services:
+
+  # La puerta de la API (Envoy) solo escucha dentro del servidor. Desde
+  # internet se entra por Caddy (HTTPS). Desde tu ordenador, solo con el
+  # túnel SSH de la guía («Abrir el panel de Supabase»).
+  api-gw:
+    ports: !override
+      - "127.0.0.1:8000:8000"
+
+  # La base de datos NUNCA queda abierta a internet: el repartidor de
+  # conexiones (Supavisor) solo escucha dentro del servidor. Ojo: Docker se
+  # salta el cortafuegos ufw con los puertos que publica, por eso se fija
+  # aquí 127.0.0.1 y, además, la guía pone el cortafuegos de Hetzner.
+  supavisor:
+    ports: !override
+      - "127.0.0.1:5432:5432"
+      - "127.0.0.1:6543:6543"
+
+  # La base, directa (sin repartidor), también solo dentro del servidor:
+  # es la puerta del túnel SSH de los flujos de GitHub (tunel-github.sh).
+  db:
+    ports:
+      - "127.0.0.1:5433:5432"
+
+  # Caddy: HTTPS automático (Let's Encrypt) para api.rwadar.app. Con
+  # nuestro Caddyfile, que solo deja pasar /auth/v1 y /rest/v1 y sirve,
+  # solo dentro de la red de Docker, las plantillas de correo de Auth.
+  caddy:
+    environment:
+      CERTBOT_EMAIL: ${CERTBOT_EMAIL}
+    volumes:
+      - ./rwadar/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./rwadar/plantillas-auth:/srv/plantillas-auth:ro
+
+  # Auth (GoTrue): claves del formato nuevo y las plantillas y asuntos de
+  # rwadar-app/plantillas-auth/ (los mismos que en el panel de Supabase).
+  auth:
+    environment:
+      GOTRUE_JWT_KEYS: ${JWT_KEYS:-[]}
+      # Como en la nube (docs/tareas/REABRIR-CUENTAS.md, paso 2): contraseña
+      # de 12 o más, cambio de correo seguro y 30 correos por hora.
+      GOTRUE_PASSWORD_MIN_LENGTH: "12"
+      GOTRUE_MAILER_SECURE_EMAIL_CHANGE_ENABLED: "true"
+      GOTRUE_RATE_LIMIT_EMAIL_SENT: "30"
+      GOTRUE_MAILER_SUBJECTS_CONFIRMATION: "Confirma tu correo y desbloquea gratis la Academy"
+      GOTRUE_MAILER_SUBJECTS_RECOVERY: "Recupera tu acceso a RWAdar"
+      GOTRUE_MAILER_TEMPLATES_CONFIRMATION: "http://caddy:8081/confirmar-alta.html"
+      GOTRUE_MAILER_TEMPLATES_RECOVERY: "http://caddy:8081/recuperar-acceso.html"
+
+  # Las demás piezas verifican las claves del formato nuevo (lo que en el
+  # original hay que descomentar a mano).
+  realtime:
+    environment:
+      API_JWT_JWKS: ${JWT_JWKS:-{"keys":[]}}
+  storage:
+    environment:
+      JWT_JWKS: ${JWT_JWKS:-{"keys":[]}}
+  functions:
+    environment:
+      SUPABASE_JWKS: ${JWT_JWKS:-{"keys":[]}}

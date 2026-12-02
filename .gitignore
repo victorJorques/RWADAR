@@ -58,6 +58,8 @@
 !/rwadar-servir.js
 !/rwadar-banco-de-sonidos.html
 !/rwadar-qr/
+# Servidor propio (Supabase autoalojado): instalar, mudanza, copias y estado (02/12/2026).
+!/rwadar-servidor/
 !/rwadar-limpieza/
 
 # La documentación del proyecto

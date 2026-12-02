@@ -1,0 +1,30 @@
+# =====================================================================
+# RWAdar · Caddy delante de nuestro Supabase (api.rwadar.app)
+# ---------------------------------------------------------------------
+# Solo se publica lo que usan la web y la app: cuentas (/auth/v1) y datos
+# (/rest/v1). El panel (Studio), Realtime, Storage y Functions NO salen a
+# internet. El certificado HTTPS lo pide y lo renueva Caddy solo.
+# =====================================================================
+{
+	email {$CERTBOT_EMAIL}
+}
+
+{$PROXY_DOMAIN} {
+	@api path /auth/v1/* /rest/v1/*
+	handle @api {
+		reverse_proxy api-gw:8000
+	}
+
+	handle {
+		respond "RWAdar" 404
+	}
+
+	header -server
+}
+
+# Plantillas de correo de Auth. Solo dentro de la red de Docker: este
+# puerto no se publica en el servidor.
+http://:8081 {
+	root * /srv/plantillas-auth
+	file_server
+}

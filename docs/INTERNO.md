@@ -1,6 +1,6 @@
 # RWAdar · cómo está el proyecto
 
-*Actualizado el 1 de diciembre de 2026.* Si solo vas a leer un documento, que
+*Actualizado el 2 de diciembre de 2026.* Si solo vas a leer un documento, que
 sea este. Lo que hizo cada sesión, con sus pruebas, está en
 [`tareas/PARA-CODEX.md`](tareas/PARA-CODEX.md). El detalle técnico antiguo está
 en los informes con fecha y en
@@ -127,26 +127,42 @@ app). **Sin publicar:** el vídeo promocional del 28/10, pendiente de valoració
    que se hizo antes para gastar menos (la CI repartida en trabajos a la vez y
    el PR del sello sin la batería entera) se queda, porque también acorta la
    espera.
-5. **Actualizar Postgres.** Antes, descargar una copia y abrirla una vez, como
+5. **Servidor propio (preparado y ensayado el 02/12/2026, sin abrir).** Base
+   y cuentas en un servidor nuestro (Supabase autoalojado en Hetzner, UE,
+   `api.rwadar.app`) en vez del plan gratuito de la nube; la web sigue en
+   Cloudflare. Scripts en `rwadar-servidor/` (instalar, mudanza, copias,
+   estado) y ensayo completo con Docker: mismas 57 tablas, la gente entra con
+   su contraseña, sin avisos repetidos. Guía para Víctor:
+   [`GUIA-SERVIDOR-PROPIO.md`](GUIA-SERVIDOR-PROPIO.md); informe:
+   [`VERIFICACION-SERVIDOR-PROPIO-2026-12-02.md`](VERIFICACION-SERVIDOR-PROPIO-2026-12-02.md).
+   Falta: que Víctor compre el dominio y cree el servidor (pasos 1–6) y la
+   orden para la mudanza. Hallazgo: la copia de GitHub de cada noche no lleva
+   `rwadar_medicion`, `rwadar_mercado`, `rwadar_comunidad_privada`,
+   `rwadar_acceso_privado`, la cartera ni Vault.
+6. **Actualizar Postgres.** Antes, descargar una copia y abrirla una vez, como
    explica [`COPIAS-DE-SEGURIDAD.md`](COPIAS-DE-SEGURIDAD.md).
-6. **Node.js del PC.** GitHub y EAS ya usan la versión corregida (22.23.4). En
+7. **Node.js del PC.** GitHub y EAS ya usan la versión corregida (22.23.4). En
    el PC, `node rwadar-node-seguro.js` dice si la que hay vale; el 30/10 Víctor
    lanzó su actualización y falta confirmarla con `node --version`.
-7. **Cuentas, lo que queda por probar de verdad:** el cambio de contraseña de
+8. **Cuentas, lo que queda por probar de verdad:** el cambio de contraseña de
    recuperación y la entrada posterior con credenciales reales, y la app en un
    teléfono físico. No presentarlos como hechos. Plan:
    [`tareas/CUENTAS-WEB-MOVIL-2026-10-11.md`](tareas/CUENTAS-WEB-MOVIL-2026-10-11.md).
-8. **Dependencias:** la auditoría de paquetes **no está limpia** (consulta del
+9. **Dependencias:** la auditoría de paquetes **no está limpia** (consulta del
    22/10: 21 avisos en la app y uno en la herramienta de imágenes). Corregirlos
    con versiones compatibles antes de otra compilación nativa
    ([informe](VERIFICACION-DEPENDENCIAS-ANDROID-2026-10-22.md)).
-9. **Tiendas.** Apple y Google tienen cada uno una consulta de soporte
+10. **Tiendas.** Apple y Google tienen cada uno una consulta de soporte
    pendiente sobre el alta como persona física. Hasta que respondan, no se paga
    ni se rellena nada. El paquete para Google Play ya está preparado
    ([`ENTREGA-TIENDAS-Y-ANUNCIOS.md`](ENTREGA-TIENDAS-Y-ANUNCIOS.md)).
-10. **iPhone:** falta probar la app en un simulador o un iPhone de verdad antes
+   Guía paso a paso para Víctor (después del servidor propio):
+   [`GUIA-TIENDAS.md`](GUIA-TIENDAS.md). Las dos tiendas enseñan el nombre
+   legal del titular con cuenta de persona física; Google pide 12 probadores
+   durante 14 días y un móvil Android para verificar la cuenta.
+11. **iPhone:** falta probar la app en un simulador o un iPhone de verdad antes
     de enviarla, y la cuenta de Apple Developer.
-11. **Ingresos:** decidir con un abogado cómo se puede cobrar a las
+12. **Ingresos:** decidir con un abogado cómo se puede cobrar a las
     plataformas. El veredicto editorial no se vende nunca.
 
 ---

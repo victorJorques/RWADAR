@@ -12,6 +12,8 @@ RWAdar, qué funciona hoy y qué falta.
 | [`OPERACION-LANZAMIENTO.md`](OPERACION-LANZAMIENTO.md) | Cómo se publica una versión |
 | [`COPIAS-DE-SEGURIDAD.md`](COPIAS-DE-SEGURIDAD.md) | Copias nocturnas, recuperar datos y actualizar Postgres |
 | [`ANALITICA.md`](ANALITICA.md) | Dónde mirar las visitas y cómo interpretarlas |
+| [`GUIA-SERVIDOR-PROPIO.md`](GUIA-SERVIDOR-PROPIO.md) | Paso a paso para Víctor: nuestro servidor con la base de datos (Hetzner, `api.rwadar.app`) y la mudanza desde Supabase |
+| [`GUIA-TIENDAS.md`](GUIA-TIENDAS.md) | Paso a paso para Víctor: Google Play y App Store (después del servidor) |
 | [`ENTREGA-TIENDAS-Y-ANUNCIOS.md`](ENTREGA-TIENDAS-Y-ANUNCIOS.md) | Google Play, App Store y AdMob |
 | [`../rwadar-academy/LEEME.md`](../rwadar-academy/LEEME.md) | Cómo se actualizan y publican las lecciones de RWAdar Academy |
 | [`academy/`](academy/) | Entrega de la Academy de Eric y la revisión de su contenido |
@@ -63,6 +65,7 @@ publicación los cita, por eso siguen aquí y **no se deben borrar ni mover**.
 | [`CORRECCION-OFERTAS-2026-09-30.md`](CORRECCION-OFERTAS-2026-09-30.md) | La corrección de ofertas y enlaces |
 | [`SEO-2026-09-30.md`](SEO-2026-09-30.md) | Indexación en Google |
 | [`PREPARACION-PLAY-2026-09-30.md`](PREPARACION-PLAY-2026-09-30.md) | Gráficos y paquete para Google Play |
+| [`VERIFICACION-SERVIDOR-PROPIO-2026-12-02.md`](VERIFICACION-SERVIDOR-PROPIO-2026-12-02.md) | Ensayo con Docker del servidor propio y de la mudanza |
 
 Más atrás, en [`archive/`](archive/): agosto (antes y durante el apagado), la
 versión detallada del estado a 30 de septiembre y:

@@ -6,6 +6,40 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 2 de diciembre de 2026 (69) · Claude · Servidor propio (Supabase autoalojado) y guías paso a paso: servidor, Play y App Store
+
+- Víctor: «necesito que me hagas paso a paso como si fuera tonto para abrir nuestro propio servidor y también play Store y
+  en Apple Store pero primero nuestro propio servidor con nuestra base de datos» y «Claro que sea específico para Rwadar».
+- **Nuevo `rwadar-servidor/`** (en la lista blanca de `.gitignore`; ver su `LEEME.md`): `instalar.sh` (Ubuntu 24.04 de
+  Hetzner: parches automáticos, ufw, fail2ban, swap, registros de Docker con tope, Supabase `self-hosted/v0.8.6` fijado,
+  claves nuevas con `claves.mjs` —también `sb_publishable_`/`sb_secret_`—, Caddy con HTTPS para `api.rwadar.app`, Auth como
+  en la nube —mínimo 12, cambio de correo seguro, 30 correos/h, redirecciones exactas—, plantillas de
+  `rwadar-app/plantillas-auth/`, copia nocturna con systemd y llavero), `mudanza.sh` (comprueba todo antes de pausar los
+  pg_cron de la nube con PARAR; copia public + rwadar_*, datos de auth, disparadores de auth, extensiones, pg_cron y Vault;
+  carga con los disparadores apagados; `activar`, `pausar`, `reanudar-nube`, `cargar --copia`), `tunel-github.sh` (usuario
+  que solo reenvía a la base en 127.0.0.1:5433), `copia.sh`, `estado.sh`, `correo.sh`, `empezar-de-cero.sh` y
+  `servidor.test.mjs` (12 pruebas, en `test:tools`).
+- **Ensayo con Docker** (sin tocar nada en línea): 41 migraciones y 34 lotes en el Postgres autoalojado (revisión
+  `8d237e98`, 92/48); mudanza copiar → borrar el servidor → instalar con claves nuevas → cargar: 57 tablas idénticas, las
+  cuentas entran con su contraseña, cartera protegida, alta con la plantilla de RWAdar y su perfil, borrar la cuenta, pg_cron
+  sin solaparse, copia nocturna y recuperación; túnel probado con un SSH real. Informe:
+  `docs/VERIFICACION-SERVIDOR-PROPIO-2026-12-02.md`.
+- **Una revisión independiente** (scripts y guías). Lo grave que encontró y quedó corregido: los 3 disparadores de RWAdar
+  sobre `auth.users` no viajaban (un alta nueva se quedaba sin perfil) y faltaba cómo llegan los flujos de GitHub a la base
+  (túnel). Además: comprobaciones antes de pausar la nube, avisos a medias, estado original de pg_cron fuera de la copia,
+  puertos SMTP bloqueados por Hetzner, secretos fuera de `ps`, vuelta atrás coherente, ensayo con datos reales (paso 6 bis),
+  APK nuevo y altas cerradas en la nube la noche del cambio, DPA fuera del repositorio público, pasos de Apple que faltaban
+  y canal propio de la versión de Play.
+- **Guías para Víctor:** `docs/GUIA-SERVIDOR-PROPIO.md` (pasos 1–9 y, al final, el inventario de lo que hay que cambiar en
+  la web, la app, la privacidad y los 13 flujos) y `docs/GUIA-TIENDAS.md` (Google Play y App Store con las normas leídas el
+  02/12). `INTERNO.md` (punto 5 nuevo y tiendas) y `LEEME.md` al día.
+- **Hallazgo:** la copia de GitHub de cada noche no lleva `rwadar_medicion`, `rwadar_mercado`, `rwadar_comunidad_privada`,
+  `rwadar_acceso_privado`, la cartera, Vault ni los disparadores de auth.
+- Pruebas: `test:web`, `test:tools` (con las 12 nuevas) y `.github/flujos.test.mjs` en verde.
+- **No se ha tocado** Supabase en línea, la web publicada, la app ni EAS. Pendiente de Víctor: dominio, Hetzner y su DPA
+  (pasos 1–6), el ensayo con datos reales (6 bis) y la orden «haz la mudanza». Precios del 02/12: Hetzner CX23/CX33 «not
+  available»; CPX22 en Helsinki 16,99 € + 20 % de copias, sin IVA.
+
 ## 1 de diciembre de 2026 (68) · Claude · Medición de lo compartido (migración 42)
 
 - Víctor: «que cuantifique también las entradas… las del link… y las compartidas»; permiso expreso para la base: «Tienes
