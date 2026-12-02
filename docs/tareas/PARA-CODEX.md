@@ -6,6 +6,20 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 2 de diciembre de 2026 (70) · Claude · Cada oferta caduca cuando lo dice su web (motor y entrega 2026-12-02.2) · PUBLICADO
+
+- **Orden de Víctor:** «que cada oferta caduque cuando ponga su web obviamente».
+- **Regla permanente:** si la fuente de una oferta da una fecha de cierre (fin de solicitudes o de campaña, «quedan N
+  días») antes de los 15 días de vigencia, la ficha vale hasta ese día incluido y la tarjeta oculta las cifras desde el
+  siguiente. Si cierra hoy o ya cerró, se retira. En el motor: `ofertas.<slug>.cierre` (`{fecha, prueba}`) y
+  `vigenciaDe` (preparar, comprobar y pruebas en `motor.test.mjs`); en los ciclos a mano: `cierre=` de `comun.py`;
+  escrito en la skill, en `FORMATO.md` y en el encargo.
+- **Entrega `2026-12-02.2`** (revisión `c298f792`): Kioicho vale hasta el 08/12 y CONDA devolo hasta el 10/12; ningún
+  dato cambia. PGlite 16 + 6 casos. «Aplicar catálogo», sincronización, sello y «Publicar web» (revisión y producción).
+  Sin OTA (la app no cambia). Sin aviso a usuarios (no hay nada nuevo que contar).
+- **Tareas programadas** de la sesión: 07/12 Nomura Landport a principales (vale hasta su cierre, el 18/12); 09/12
+  retirar Kioicho; 14/12 Touchstone Sapporo a principales (hasta su cierre, el 23/12).
+
 ## 2 de diciembre de 2026 (69) · Claude · Catálogo 2026-12-02: investigación del 02/12, Hausera y Cartagena 16 las primeras · PUBLICADO
 
 - **Orden de Víctor:** «Actualiza RWAdar y mantén a Hausera y Cartagena 16 los primeros… y actualiza las ofertas,

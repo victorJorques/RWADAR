@@ -81,10 +81,20 @@ identificadores públicos de la API de Brickwise y Aktionariat) se queda en disc
 `rwadar-app/capturar-fuentes.mjs` se ha corregido: todavía se hacía pasar por un navegador de Windows, lo que está
 prohibido desde el 01/12; ahora Chromium y curl van con su propio agente. Por eso hoy algunas webs bloquean.
 
+## Cada oferta caduca cuando lo dice su web (entrega 2026-12-02.2)
+
+Orden de Víctor, el mismo día: «que cada oferta caduque cuando ponga su web». Si la fuente de una oferta da una fecha de
+cierre antes de los 15 días de vigencia, la ficha vale hasta ese día incluido y su tarjeta oculta las cifras desde el
+siguiente (si cierra hoy o ya cerró, se retira). Queda en el motor (`ofertas.<slug>.cierre`), en `comun.py` (`cierre=`),
+en la skill y en `FORMATO.md`. Entrega `2026-12-02.2` (revisión `c298f792`): Kioicho vale hasta el 08/12 (Daiwa:
+solicitudes hasta el 08/12) y CONDA devolo hasta el 10/12 (quedaban 8 días el 02/12); ningún dato cambia. Aplicada,
+sincronizada, sellada y publicada; sin OTA (la app no cambia).
+
 ## Pendiente
 
 - **Programado** (permiso de Víctor del 02/12: «haz lo que quede»): el 07/12 a las 8:37 esta sesión pasa Nomura Landport
-  a principales (abre solicitudes ese día) y el 09/12 a las 8:37 retira Kioicho (cerró el 08/12), cada una con su
+  a principales (abre solicitudes ese día; vale hasta su cierre, el 18/12), el 09/12 a las 8:37 retira Kioicho (cerró el
+  08/12) y el 14/12 a las 8:37 pasa Touchstone Sapporo a principales (hasta su cierre, el 23/12), cada una con su
   entrega, su publicación y, si trae algo nuevo, su aviso.
 - Liqi y mTBILL vencen el 16/12 con su fecha del 26/11: si sus webs siguen bloqueando, no se podrán re-fechar (la
   preparación automática lo verá el 13/12).
