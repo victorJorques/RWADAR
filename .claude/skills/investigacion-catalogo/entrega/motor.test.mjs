@@ -127,6 +127,8 @@ test('guardas de preparar: cada cambio indebido en decisiones.json para la entre
     ['un nombre además de «responsable del proyecto»', d => { d.pedido = 'puesta al día pedida por el responsable del proyecto, Juan Pérez'; }, /responsable del proyecto/],
     ['último día que no es la fecha más la vigencia', d => { d.ultimoDia = '2026-11-20'; }, /ultimoDia/],
     ['oferta «sin cambios» con cambios', d => { d.sinCambios.push('aktionariat'); }, /sinCambios/],
+    ['cierre de la oferta hoy (hay que retirarla)', d => { d.ofertas.aktionariat.cierre = { fecha: '2026-11-12', prueba: cambio(d, 'aktionariat', 'metrica').prueba }; }, /cierra hoy o ya cerró/],
+    ['cierre de la oferta sin prueba', d => { d.ofertas.aktionariat.cierre = { fecha: '2026-11-15' }; }, /cierre: falta la prueba/],
   ];
   for (const [nombre, cambia, rx] of casos) {
     const e = conDecisiones(cambia);
@@ -138,6 +140,18 @@ test('guardas de preparar: cada cambio indebido en decisiones.json para la entre
   const dir = tmp('web');
   try { assert.throws(() => prepara({ salida: dir, web }), /el catálogo sincronizado de la web no es/); }
   finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('cierre: una oferta cuya web da un cierre antes de la vigencia vale hasta ese día; las demás, la vigencia de la entrega', () => {
+  const d = structuredClone(DECISIONES);
+  d.ofertas.aktionariat.cierre = { fecha: '2026-11-15', prueba: cambio(d, 'aktionariat', 'metrica').prueba };
+  const dir = tmp('cierre'), ruta = path.join(dir, 'decisiones.json');
+  fs.writeFileSync(ruta, JSON.stringify(d, null, 2));
+  try {
+    prepara({ decisiones: ruta, salida: path.join(dir, 'salida') });
+    const esc = leer(path.join(dir, 'salida/rwadar-app/data/verificaciones/2026-11-12-v2/escaparate-publicacion.json'));
+    for (const o of esc.ofertas) assert.equal(o.vigenciaDias, o.slug === 'aktionariat' ? 3 : d.vigenciaDias, o.slug);
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });
 
 test('fuenteQuita y tarjetaFecha: quitan una fuente que nada cita y re-fechan un dato de tarjeta sin tocar su valor, con sus guardas', () => {

@@ -1,0 +1,42 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "c298f792-d94a-9050-f33f-6cc6a5a87ded",
+  "hash": "c298f792d94a9050f33f6cc6a5a87dede69394a8bbcd0a28c74a87d7d1e0581c",
+  "revisionAnterior": "a30763b2-d773-8dde-971e-266c5a7bfd85",
+  "hashRevisionAnterior": "a30763b2d7738dde971e266c5a7bfd856d12126a64326913436812d6a47f1935",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-02.2-v2/lectura-publica/",
+  "etiqueta": "2026-12-02.2",
+  "fechaRadar": "2026-12-02",
+  "revisionDocumental": "2026-12-02",
+  "plataformas": 105,
+  "ofertas": 48,
+  "colecciones": {
+    "principales": 30,
+    "secundario": 13,
+    "en_camino": 5
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-08",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [],
+  "vigenciasHastaElCierre": [
+    {
+      "slug": "mufg-realty-token-kioicho",
+      "cierre": "2026-12-08",
+      "vigenciaDias": 6
+    },
+    {
+      "slug": "conda-devolo-bono-2026",
+      "cierre": "2026-12-10",
+      "vigenciaDias": 8
+    }
+  ],
+  "retiradas": 0,
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

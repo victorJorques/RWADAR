@@ -1,0 +1,83 @@
+{
+  "tipo": "ensayo_local_pglite",
+  "ejecutadoEl": "2026-12-02T12:52:43.038Z",
+  "etiqueta": "2026-12-02.2",
+  "revisionAnterior": "a30763b2-d773-8dde-971e-266c5a7bfd85",
+  "revisionNueva": "c298f792-d94a-9050-f33f-6cc6a5a87ded",
+  "sha256AplicarYAprobar": "4ccdf3f30b43c55e8633c49dd2d302251c0e6739a793bd1b56dac11379ded487",
+  "pruebas": [
+    "inventario: una transacción serializable; guarda (publicada a30763b2 con su huella a30763b2d773…, catálogo no retirado, fecha del 02/12 al 2026-12-08 (el cierre más próximo), destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 0 plataformas, con guarda y comprobación de que quedan exactas); inserts idempotentes en rwadar_catalogo (1 en revisiones, 223 en fuentes, 105 en plataformas, 412 en plataforma_fuentes, 138 en alertas, 156 en alerta_fuentes, 48 en ofertas); aprobación al final; sin DDL, borrados, updates en public, permisos, Auth ni funciones",
+    "cadena de producción (seed antes de ARTEX + 35 lotes, del 2026-10-22 a la 2026-12-02): la publicada es la a30763b2",
+    "antes de aplicar, PGlite enseña la 2026-12-02 local (105 plataformas, 48 ofertas 30/13/5, documentación idéntica) y lo leído como visitante en lectura-publica/",
+    "idempotente: aplicarla dos veces da lo mismo",
+    "public.plataformas: las 110 de antes, idénticas, y las 0 nuevas exactas (105 en el radar y 5 descartadas); regiones, igual; public.fuentes, cambios de estado, avisos y emisiones, intactos (dar de alta no avisa a nadie); las revisiones anteriores se conservan y la nueva queda aprobada",
+    "publicada la revisión nueva: 105 plataformas y 48 ofertas (30 principales, 13 de reventa y 5 en camino); 2 ofertas valen hasta el cierre de su web (mufg-realty-token-kioicho → 2026-12-08, conda-devolo-bono-2026 → 2026-12-10) y su tarjeta caduca al día siguiente; Cartagena 16 y Hausera idénticas; las 0 plataformas y las 0 ofertas nuevas, con sus datos de altas.json; las demás ofertas y plataformas, iguales a la 2026-12-02 salvo la revisión, el manifiesto del lote y las fechas de consulta del radar (0 plataformas con texto del radar cambiado); las 5 descartadas, iguales",
+    "lector de la web (validarLotePublicoV2) y de la app (adaptarCatalogoV2): aceptan 105 plataformas y 48 ofertas con 5 en camino; el lote vale del 02/12 al 22/12 y caduca el 23/12; cada tarjeta vale como mínimo hasta el 2026-12-08; las tarjetas que no se releyeron no cambian",
+    "sincronizador real con estas vistas: 105 plataformas, 48 ofertas y 5 descartadas (CSV de 110 filas); con la lista nueva salen 158 páginas, las 0 nuevas incluidas y en el sitemap",
+    "worker con la lista nueva: las 0 fichas nuevas (ofertas y plataformas) se sirven",
+    "si la revisión nueva y sus plataformas ya estaban dentro, el aplicador la aprueba y la publica sin duplicar ni cambiar filas",
+    "falla y no deja nada: la publicada no es la 2026-12-02 (es la 2026-12-01.4, 8d237e98) → Publicación distinta de la revisión anterior prevista: 8d237e98-1cca-fee3-8d1c-5994064f5db4. No aplicar este lote.",
+    "falla y no deja nada: la revisión publicada con otra huella → La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+    "falla y no deja nada: el catálogo está retirado → Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+    "falla y no deja nada: la revisión destino ya existe con otra huella → La revisión destino existe con otra identidad o está retirada",
+    "falla y no deja nada: aplicada después del último día vigente (lote caducado) → Lote caducado: sus fichas valían hasta el 08/12/2026. No aplicar este lote.",
+    "falla y no deja nada: una plataforma del radar no está en public.plataformas (catálogo incompleto) → Catálogo incompleto: se conserva el lote anterior"
+  ],
+  "casos": [
+    {
+      "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
+      "falla": false,
+      "publicada": "c298f792-d94a-9050-f33f-6cc6a5a87ded"
+    },
+    {
+      "caso": "la publicada no es la 2026-12-02 (es la 2026-12-01.4, 8d237e98)",
+      "falla": true,
+      "error": "Publicación distinta de la revisión anterior prevista: 8d237e98-1cca-fee3-8d1c-5994064f5db4. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión publicada con otra huella",
+      "falla": true,
+      "error": "La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el catálogo está retirado",
+      "falla": true,
+      "error": "Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión destino ya existe con otra huella",
+      "falla": true,
+      "error": "La revisión destino existe con otra identidad o está retirada",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada después del último día vigente (lote caducado)",
+      "falla": true,
+      "error": "Lote caducado: sus fichas valían hasta el 08/12/2026. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma del radar no está en public.plataformas (catálogo incompleto)",
+      "falla": true,
+      "error": "Catálogo incompleto: se conserva el lote anterior",
+      "todoIgual": true
+    }
+  ],
+  "inventario": {
+    "rwadar_catalogo.revisiones": 1,
+    "rwadar_catalogo.fuentes": 223,
+    "rwadar_catalogo.plataformas": 105,
+    "rwadar_catalogo.plataforma_fuentes": 412,
+    "rwadar_catalogo.alertas": 138,
+    "rwadar_catalogo.alerta_fuentes": 156,
+    "rwadar_catalogo.ofertas": 48,
+    "public.regiones": 0,
+    "public.plataformas": 0
+  },
+  "lecturaPublica": true,
+  "tarjetasNuevas": {},
+  "resultado": "correcto"
+}

@@ -161,12 +161,26 @@ export function cargarDecisiones(ruta) {
       assert.ok(TIPOS_CAMBIO.includes(c.tipo), `ofertas.${slug}.cambios[${i}]: tipo «${c.tipo}» desconocido (${TIPOS_CAMBIO.join(', ')})`);
       assert.ok(c.prueba, `ofertas.${slug}.cambios[${i}] (${c.tipo}): falta la prueba (fuente, literal y hora)`);
     }
+    // Cierre de la oferta según su web (Víctor, 02/12/2026: «que cada oferta caduque cuando ponga su web»): la ficha vale
+    // hasta ese día incluido, aunque la vigencia normal sea más larga. Si cierra hoy o ya cerró, se retira (a mano).
+    if (o.cierre !== undefined) {
+      assert.ok(o.cierre && FECHA_RX.test(o.cierre.fecha || ''), `ofertas.${slug}.cierre.fecha: AAAA-MM-DD`);
+      assert.ok(o.cierre.fecha > D.fecha, `ofertas.${slug}.cierre: cierra hoy o ya cerró: hay que retirarla (el motor no monta retiradas)`);
+      assert.ok(o.cierre.prueba, `ofertas.${slug}.cierre: falta la prueba (lo que dice su web, con fuente y hora)`);
+    }
     for (const [k, motivo] of Object.entries(o.difiere || {})) {
       assert.ok(DIFIERE.includes(k), `ofertas.${slug}.difiere.${k}: clave desconocida (${DIFIERE.join(', ')})`);
       assert.ok(typeof motivo === 'string' && motivo.length >= 10, `ofertas.${slug}.difiere.${k}: falta el motivo`);
     }
   }
   return D;
+}
+
+// Vigencia de una oferta: la de la entrega o, si su web da un cierre antes, hasta ese día incluido.
+export function diasEntre(desde, hasta) { return Math.round((Date.parse(`${hasta}T00:00:00Z`) - Date.parse(`${desde}T00:00:00Z`)) / 864e5); }
+export function vigenciaDe(D, slug) {
+  const cierre = D.ofertas?.[slug]?.cierre?.fecha;
+  return cierre ? Math.min(D.vigenciaDias, diasEntre(D.fecha, cierre)) : D.vigenciaDias;
 }
 
 // Fechas y nombres que usan las tres fases.

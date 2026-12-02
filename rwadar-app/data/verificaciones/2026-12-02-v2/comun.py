@@ -68,6 +68,18 @@ def copia_url(url):
     return ' '.join(copia(k) for k in POR_URL.get(url, []))
 
 
+# ------------------------------------------------------------------ vigencia (cada oferta caduca, como tarde, el día que su web da como cierre)
+def vigencia_hasta(cierre=None):
+    """Vigencia de una ficha comprobada hoy: 15 días o, si su web da un cierre antes (Víctor, 02/12/2026: «que cada oferta
+    caduque cuando ponga su web»), hasta ese día incluido. Si cierra hoy o ya cerró, no se re-fecha: se retira."""
+    if not cierre:
+        return VIGENCIA
+    import datetime
+    dias = (datetime.date.fromisoformat(cierre) - datetime.date.fromisoformat(FECHA)).days
+    assert dias >= 1, f'cierre {cierre}: la oferta cierra hoy o ya cerró: va a RETIRADAS'
+    return min(VIGENCIA, dias)
+
+
 # ------------------------------------------------------------------ ofertas publicadas que se releen hoy
 def redatar(x):
     if isinstance(x, dict):
@@ -87,7 +99,7 @@ def reemplazar(obj, viejo, nuevo):
     return json.loads(t.replace(v, n))
 
 
-def actualizar(slug, cambios=(), campos=None, nota='', doc_campos=None, trans_campos=None):
+def actualizar(slug, cambios=(), campos=None, nota='', doc_campos=None, trans_campos=None, cierre=None):
     """Oferta publicada releída hoy: aplica los reemplazos exactos de `cambios` ([(viejo, nuevo), …], sobre oferta y
     documentación a la vez), los `campos` de la oferta, y re-fecha la ficha entera (verificadaEl, fechaConsulta,
     consultadaEl, revisadaEl) con vigencia de 15 días. Exige que TODAS las URL de la ficha se hayan leído hoy."""
@@ -105,7 +117,7 @@ def actualizar(slug, cambios=(), campos=None, nota='', doc_campos=None, trans_ca
     if trans_campos:
         t.update(trans_campos)
     o, d = redatar(o), redatar(d)
-    o['vigenciaDias'] = VIGENCIA
+    o['vigenciaDias'] = vigencia_hasta(cierre)
     anadida = t['anadidaEl']
     t = redatar(t)
     t['anadidaEl'] = anadida
@@ -139,10 +151,10 @@ def disp(admitidos, excluidos, con, fuentes, nota, nota_en):
 
 
 def oferta(slug, plataforma, nombre_plat, titulo, categoria, pais, moneda, coleccion, disponible, eu, resumen, url_fid, rent, metricas, avisos, fuentes_fids,
-           descripcion, caracteristicas, referencias, disponibilidad, transparencia, editorial):
+           descripcion, caracteristicas, referencias, disponibilidad, transparencia, editorial, cierre=None):
     return {'oferta': {'slug': slug, 'tipo': 'rendimiento', 'titulo': titulo, 'plataformaSlug': plataforma, 'plataformaNombre': nombre_plat,
                        'categoria': categoria, 'pais': pais, 'resumen': resumen, 'url': U[url_fid], 'cta': 'Ver fuente', 'imagenAlt': titulo,
-                       'verificadaEl': FECHA, 'vigenciaDias': VIGENCIA, 'permanente': False, 'disponibleEs': disponible, 'eu': eu,
+                       'verificadaEl': FECHA, 'vigenciaDias': vigencia_hasta(cierre), 'permanente': False, 'disponibleEs': disponible, 'eu': eu,
                        'fueraLadrillo': categoria != 'Inmobiliario', 'puntuacion': None, 'rentabilidad': rent, 'precio': None,
                        'estadoRevision': 'actual' if coleccion == 'principales' else 'no_verificable',
                        'coleccion': coleccion, 'moneda': moneda, 'patrocinada': False, 'metricas': metricas,

@@ -1,0 +1,35 @@
+{
+  "fecha": "2026-12-02",
+  "cierres": [
+    {
+      "slug": "mufg-realty-token-kioicho",
+      "cierre": "2026-12-08",
+      "vigenciaAntes": 15,
+      "vigenciaDias": 6,
+      "verificadaEl": "2026-12-02",
+      "prueba": {
+        "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+        "horaUtc": "2026-12-02T09:59:00Z",
+        "copia": "2026-12-02-v2/fuentes/daiwa-st-kioicho.txt",
+        "sha256": "e91965c3c986acfe080389fec6acd36f7e4ce5ebc837a0a28cfb28d78ba3ba9c",
+        "literal": "申込期間 2026年12月1日（火）から2026年12月8日（火）まで"
+      },
+      "nota": "Daiwa admite solicitudes hasta el 08/12/2026: la ficha vale hasta ese día."
+    },
+    {
+      "slug": "conda-devolo-bono-2026",
+      "cierre": "2026-12-10",
+      "vigenciaAntes": 15,
+      "vigenciaDias": 8,
+      "verificadaEl": "2026-12-02",
+      "prueba": {
+        "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+        "horaUtc": "2026-12-02T09:59:59Z",
+        "copia": "2026-12-02-v2/fuentes/conda-campana-devolo.txt",
+        "sha256": "a1ac1e14f7fee3064a18a94c889167f87cfa6f65b4f2bccbe69768f7f47d8327",
+        "literal": "8 Tage"
+      },
+      "nota": "La campaña de CONDA daba «8 Tage» (quedan 8 días) el 02/12/2026 a las 09:59 UTC: cierra el 10/12; la ficha vale hasta ese día."
+    }
+  ]
+}

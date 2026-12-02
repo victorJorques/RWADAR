@@ -76,6 +76,9 @@ Mira cada `AVISO`: sobre todo las fechas en texto que siguen siendo de otro día
   «(consultada el 01/12/2026)», «Estado de la oferta · 01/12/2026», «Visto en la fuente oficial el …»).
 - Si una oferta ya no admite inversores (financiada al 100 %, cerrada, plazo vencido): `RETIRADAS` con la prueba leída
   hoy (URL y literal). No se re-fecha.
+- Si su web da una fecha de cierre (fin de solicitudes, de campaña, «quedan N días») antes de los 15 días, pásala:
+  `actualizar(..., cierre='AAAA-MM-DD')` (u `oferta(..., cierre=...)`): la ficha vale hasta ese día (orden de Víctor del
+  02/12/2026: «que cada oferta caduque cuando ponga su web»).
 - Cada cita de disponibilidad por país (`documentacion.disponibilidad.fuentes[].literal`) tiene que estar en la copia de
   hoy de su URL.
 
