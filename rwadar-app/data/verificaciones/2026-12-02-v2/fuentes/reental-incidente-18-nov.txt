@@ -1,0 +1,181 @@
+Proyectos
+Token $RNT
+Wealth
+Reental Club
+About Us
+Cómo invertir
+Corporate
+Contacto
+Regístrate
+Acceder
+Idioma
+Volver a Prensa
+Notas de prensa
+Informe sobre incidente de seguridad del 18 de noviembre: análisis de los hechos, respuesta estratégica, aprendizajes y medidas adoptadas
+
+Reental ha restablecido su operativa tras recuperar íntegramente los tokens inmobiliarios que se vieron afectados, restituyendo además los fondos comprometidos y reforzando la seguridad de su infraestructura.
+
+1. Qué ocurrió
+
+El pasado 18 de noviembre, Reental fue víctima de un ataque informático dirigido contra miembros de su equipo de desarrollo mediante técnicas de ingeniería social (social engineering), orientadas a comprometer sus credenciales y accesos.
+
+Los atacantes consiguieron acceder de forma no autorizada a recursos de GitHub vinculados al desarrollo de nuestra infraestructura tecnológica y obtener credenciales con privilegios administrativos sobre determinados contratos inteligentes.
+
+Estos accesos les permitieron sustituir temporalmente la implementación de varios contratos por versiones maliciosas y retirar fraudulentamente los fondos depositados en ellos.
+
+Durante las primeras etapas de desarrollo de RNT Lend, una credencial administrativa de Reental disponía también de permisos sobre los mercados de este protocolo para facilitar las gestiones iniciales. El compromiso de dicha credencial explica que el incidente afectara simultáneamente a ambas infraestructuras. Puedes consultar todos los detalles del incidente de RNT Lend en el comunicado oficial de RNT Protocol.
+
+En el caso de Reental, el ataque afectó a contratos de distribución de rendimientos y terminación de proyectos, con una sustracción de aproximadamente 499.000 USDT, desglosados de la siguiente manera:
+
+340.083,29 USDT correspondientes a rendimientos pendientes de reclamar por los inversores.
+Aproximadamente 159.000 USDT correspondientes a fondos de un contrato de terminación de proyecto, cuya distribución a los inversores todavía no se había realizado.
+
+También se produjeron transferencias no autorizadas de tokens inmobiliarios desde cuentas y contratos propios de Reental.
+
+La diferencia entre las wallets de distribución interna y las wallets de los inversores
+
+Los inversores de Reental mantienen sus tokens inmobiliarios en autocustodia, conservando el control de sus propias wallets.
+
+Para la distribución de rendimientos, Reental utiliza contratos inteligentes denominados wallets de distribución interna, en los que se depositan los importes que corresponden a cada inversor hasta que este los reclama (claim) y los transfiere a su wallet personal.
+
+El ataque afectó a 1.149 de estas wallets de distribución interna, cuyos saldos pendientes de reclamar fueron sustraídos. Reental repuso íntegramente estos importes con recursos propios, manteniendo las cantidades disponibles para sus respectivos beneficiarios.
+
+Las wallets de distribución interna afectadas son contratos inteligentes de distribución de rendimientos, no wallets personales de los inversores. La investigación no ha identificado sustracciones directamente desde las wallets personales de nuestros usuarios a las que solo ellos tienen acceso.
+
+2. Cómo hemos respondido
+
+Desde la identificación del incidente, Reental y RNT Protocol establecieron una estrategia de actuación conjunta, movilizando recursos técnicos, directivos, operativos y de comunicación.
+
+Todas las horas indicadas corresponden a la hora peninsular española (CET).
+
+18 de noviembre — Contención y activación del gabinete de crisis
+13:40: revocación de los permisos administrativos comprometidos.
+14:23: recuperación de los tokens inmobiliarios afectados en la infraestructura de Reental y traslado a una cuenta segura.
+Durante la tarde: activación del gabinete de crisis por parte del CEO de Reental, reuniones conjuntas con RNT Protocol e investigación intensiva para determinar el alcance del incidente y coordinar las actuaciones de recuperación.
+Suspensión temporal de la operativa: Reental pone su plataforma en mantenimiento mientras se realizan las verificaciones de seguridad necesarias.
+23:31: despliegue de una nueva implementación del sistema de control de direcciones autorizadas (whitelist).
+
+Durante estas primeras horas recibimos ofrecimientos de colaboración de algunos de nuestros principales partners e inversores. Se movilizaron especialistas externos en ciberseguridad y análisis blockchain, incluyendo el contacto con SEAL 911 y entidades relacionadas con los movimientos de activos identificados.
+
+Paralelamente, los equipos de comunicación y atención al inversor reforzaron los canales de contacto directo con la comunidad, especialmente Telegram y Discord.
+
+19 y 20 de noviembre — Restauración y protección económica
+
+Los equipos de Reental y RNT Protocol trabajaron conjuntamente en la restauración de los contratos inteligentes, la revisión de accesos y credenciales, la identificación de los importes afectados y las actuaciones pertinentes para la recuperación de dichos fondos.
+
+Durante esta fase, Reental tomó también la decisión estratégica de asumir el déficit generado por el ataque a los mercados de stablecoins de RNT Lend, protegiendo las posiciones económicas de los demás depositantes del protocolo.
+
+21 de noviembre — Restablecimiento de la operativa
+
+Durante la mañana del sábado 21 de noviembre, Reental.co volvió a estar operativa tras completar las actuaciones de contención, restauración y las estrictas verificaciones necesarias.
+
+Ese mismo día, como un refuerzo de las medidas de seguridad que ya adoptamos, Reental formalizó un acuerdo con Zerod.io, una empresa especializada en ciberseguridad con la que ya se había planeado empezar una colaboración. Comunicaremos durante las próximas semanas los términos de nuestro acuerdo, pero la empresa ya se encuentra trabajando con nuestro equipo técnico.
+
+3. Protección de los inversores y situación actual
+
+A fecha de publicación de este informe:
+
+Se han recuperado el 100 % de los tokens inmobiliarios afectados.
+Se han restituido íntegramente, con recursos propios de Reental, los aproximadamente 499.000 USDT sustraídos: 340.083,29 USDT de 1.149 wallets de distribución interna y 159.000 USDT de un contrato de terminación de proyecto.
+Los activos inmobiliarios subyacentes y los derechos económicos de los inversores permanecen intactos.
+Además, Reental asumió un déficit cercano a los 454.815 dólares en RNT Lend al renunciar a una fracción de sus propios derechos de depósito como proveedor de liquidez.
+Actualmente la plataforma Reental.co se encuentra 100 % operativa.
+
+La autocustodia y los mecanismos específicos de recuperación asociados a los security tokens han desempeñado un papel fundamental durante el incidente.
+
+La capacidad de recuperar estos tokens pone de manifiesto una característica relevante de la arquitectura de tokenización de activos reales: una transferencia no autorizada no implica necesariamente la pérdida irreversible de los derechos vinculados al activo subyacente.
+
+Actualmente, continúan las gestiones para recuperar las stablecoins sustraídas de la infraestructura de Reental. Hasta la fecha, no se han recuperado estos fondos.
+
+4. Lecciones aprendidas y medidas de seguridad adoptadas
+
+La seguridad de una infraestructura blockchain depende tanto del funcionamiento de sus contratos inteligentes como de la protección de las credenciales, la distribución de privilegios administrativos y los procedimientos de autorización de operaciones críticas.
+
+El incidente ha permitido identificar áreas prioritarias de mejora sobre las que ya estamos trabajando arduamente.
+
+Medidas implementadas
+Revocación de los permisos administrativos comprometidos.
+Eliminación de los permisos compartidos que permitieron extender el ataque a RNT Lend.
+Restauración de las implementaciones legítimas de los contratos afectados.
+Nuevo sistema de rotación de claves y credenciales sensibles.
+Fortalecimiento de los controles de acceso, la gestión de claves secretas y los sistemas de autenticación.
+Refuerzo al equipo de seguridad con Zerod.io, una empresa externa especializada en ciberseguridad.
+Multifirma: se han reforzado los mecanismos de autorización para que las operaciones administrativas críticas requieran la aprobación de múltiples responsables.
+Segregación de privilegios: se han limitado y distribuido los permisos administrativos, reduciendo la dependencia de credenciales individuales.
+Medidas adicionales en desarrollo y evaluación
+Auditorías independientes: ampliar las revisiones externas de los contratos inteligentes, la infraestructura y los procedimientos de seguridad.
+Doble revisión externa: incorporar un segundo partner especializado que aporte una evaluación independiente y complementaria.
+Monitorización permanente: reforzar los sistemas de detección de actividad anómala, alertas y respuesta ante incidentes.
+Seguro de ciberriesgo: evaluar más soluciones de cobertura que complementen los mecanismos tecnológicos y operativos de protección.
+Distribución directa de rendimientos: avanzar en la actualización tecnológica que permitirá eliminar la utilización de las wallets de distribución interna como paso intermedio.
+
+Nuestro objetivo es consolidar un esquema de seguridad integral estructurado en múltiples niveles de protección, control de accesos, monitorización y capacidad de respuesta, respaldado tanto por nuestros equipos como por la experiencia de consultores externos especializados.
+
+5. Agradecimiento y próximos pasos
+
+A lo largo de estos días, la comunidad nos ha transmitido constantes muestras de confianza, apoyo y comprensión, al tiempo que diversos inversores y partners nos han ofrecido su colaboración activa.
+
+La comunicación directa mantenida en canales como Telegram y Discord ha resultado fundamental. Este firme respaldo ha permitido que nuestros equipos mantengan una dedicación prioritaria en las labores de investigación, recuperación de fondos y restablecimiento completo de la operativa.
+
+Agradecemos sinceramente la estrecha cooperación prestada por RNT Protocol, los expertos externos y todos los profesionales involucrados en la resolución de este incidente.
+
+Seguimos enfocados en tres ejes principales: la recuperación de los fondos restantes sustraídos, el fortalecimiento de nuestras salvaguardas de seguridad y la integración de nuevos mecanismos de auditoría e inspección independiente.
+
+Seguiremos compartiendo los avances relevantes de este proceso.
+
+La confianza se construye a lo largo del tiempo y se demuestra con hechos. Nuestro compromiso es seguir correspondiendo a la confianza de nuestros inversores con responsabilidad, transparencia y una mejora continua de nuestra infraestructura.
+
+El equipo de Reental
+
+Real Estate Investing 3.0, la nueva era de las inversiones en proyectos inmobiliarios. Más accesible, más rentable, más inteligente.
+
+Inversión
+Oportunidades de inversión inmobiliaria
+Reental Wealth
+Financiación para promotores
+Reental
+Equipo
+Noticias
+Eventos  y Webinars
+Reental Tour
+Trabaja con nosotros
+Comparte y gana
+Trae un amigo
+Programa de afiliados
+Ecosistema $RNT
+$RNT Token
+Dapp
+RNT Lend
+Ayuda
+Descubre la plataforma
+Cómo invertir con Reental
+Preguntas frecuentes
+Educación financiera
+Seguridad
+Contacto
+
+La inversión en productos financieros puede conllevar riesgos como no obtención de la rentabilidad deseada, falta de liquidez o la pérdida total o parcial del capital invertido. Para conocer todos los detalles de cada proyecto y los riesgos asociados al mismo, lea con detenimiento el whitepaper asociado a cada proyecto en Reental.co.
+
+© 2026 Reental
+Política de privacidad 
+    
+Política de cookies
+    
+ Términos y condiciones
+Aviso Legal
+ 
+Portal de transparencia
+ 
+Configurar cookies
+
+Consentimiento de Cookies
+
+Utilizamos cookies propias y de terceros para analizar el uso del sitio web y/o mostrar publicidad relacionada con tu preferencia sobre la base de un perfil elaborado a partir de tu hábito de navegación (por ejemplo, páginas visitadas).
+
+Para más información consulta la política de cookies.
+
+Puedes aceptar todas las cookies pulsando el botón "Aceptar", rechazar su uso pulsando el botón "Rechazar" y configurarlas pulsando el botón "Configurar".
+
+Aceptar
+Rechazar
+Configurar

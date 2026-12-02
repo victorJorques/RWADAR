@@ -563,20 +563,6 @@
    "concepto": "préstamos con garantía inmobiliaria en Europa"
   },
   {
-   "slug": "bondea-vph-riga-vi",
-   "escena": "empresa",
-   "op": {
-    "forma": "tienda"
-   },
-   "lugar": "Riga · Letonia",
-   "pasos": [
-    "Suscribes el bono",
-    "Cobras el interés cada semestre",
-    "Recuperas el nominal al final"
-   ],
-   "concepto": "un parque comercial en Riga"
-  },
-  {
    "slug": "schindlersx-silverbits-slvr",
    "escena": "empresa",
    "op": {
@@ -647,6 +633,22 @@
     "Pides el reembolso"
    ],
    "concepto": "un fondo monetario genérico que compra letras del Tesoro británico"
+  },
+  {
+   "slug": "touchstone-d-square-shin-sapporo",
+   "escena": "edificio",
+   "op": {
+    "pisos": 6,
+    "mat": "blanco",
+    "semilla": 1759
+   },
+   "lugar": "Sapporo · Japón",
+   "pasos": [
+    "Lo pides en Tokai Tokyo",
+    "Reparto semestral, si lo hay",
+    "Se vende el edificio al final"
+   ],
+   "concepto": "un edificio de clínicas y oficinas en Sapporo"
   }
  ]
 }

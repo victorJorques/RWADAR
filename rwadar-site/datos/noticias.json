@@ -1,99 +1,99 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-01",
+  "actualizadoEl": "2026-12-02",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
-      "id": "daiwa-mufg-realty-token-kioicho",
+      "id": "hkex-piloto-creditos-carbono-tokenizados",
+      "fecha": "2026-12-02",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "La Bolsa de Hong Kong prueba créditos de carbono en tokens",
+      "resumen": "HKEX, la Bolsa de Hong Kong, anuncia el 02/12 que ha completado un piloto en Core Climate, su mercado de créditos de carbono: liquidó en tokens una compraventa de créditos entre dos usuarios, fuera de mercado, con una plataforma de tokenización que aún está desarrollando.",
+      "porQueImporta": "Es una prueba entre empresas, no un producto para particulares. HKEX estudia usar esa plataforma con otros activos y prepara para 2027 otro piloto, con bancos, de financiación con recibos de almacén tokenizados.",
+      "en": {
+        "titulo": "Hong Kong’s exchange tests carbon credits as tokens",
+        "resumen": "HKEX, the Hong Kong stock exchange group, announces on 02/12 that it has completed a pilot on Core Climate, its carbon credit marketplace: it settled an over-the-counter trade of credits between two users as tokens, using a tokenisation platform it is still developing.",
+        "porQueImporta": "It is a test between companies, not a product for retail investors. HKEX is exploring that platform for other assets and is preparing another pilot with banks for 2027, on financing backed by tokenised warehouse receipts.",
+        "tituloInformativo": "HKEX completes a tokenised carbon credit settlement pilot on Core Climate using a tokenisation platform under development"
+      },
+      "fuente": {
+        "nombre": "HKEX, comunicado del 02/12/2026 sobre el piloto de créditos de carbono tokenizados en Core Climate",
+        "url": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "HKEX completa en Core Climate un piloto de liquidación tokenizada de créditos de carbono con una plataforma aún en desarrollo"
+    },
+    {
+      "id": "caiman-activos-tokenizados-1500-millones",
       "fecha": "2026-12-01",
       "seccion": "hoy",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Daiwa ofrece en tokens siete plantas de oficinas de Tokio",
-      "resumen": "Daiwa Securities recibe del 1 al 8 de diciembre solicitudes de MUFG Realty Token Tokyo Garden Terrace Kioicho: 341.000 unidades de 100.000 yenes (34.100 millones en total) sobre las plantas 10 a 16 de oficinas de ese complejo de Tokio y parte del suelo. En línea, hasta el 3/12 a las 12:00 de Japón.",
-      "porQueImporta": "Es para clientes de Daiwa Securities y la información está en japonés. Dura unos 5 años y 2 meses; el reparto previsto puede variar, los dos primeros incluyen una parte de devolución de capital y venderlo antes no es fácil.",
-      "en": {
-        "titulo": "Daiwa offers seven floors of Tokyo offices as tokens",
-        "resumen": "Daiwa Securities takes applications from 1 to 8 December for MUFG Realty Token Tokyo Garden Terrace Kioicho: 341,000 units of ¥100,000 (¥34.1bn in total) backed by office floors 10 to 16 of that Tokyo complex and part of the land. Online, until 3/12 at 12:00 Japan time.",
-        "porQueImporta": "It is for Daiwa Securities clients and the information is in Japanese. It runs for about 5 years and 2 months; forecast payouts may vary, the first two include a partial return of capital and selling early is not easy.",
-        "tituloInformativo": "Daiwa Securities opens applications from 1 to 8/12 for MUFG Realty Token backed by offices at Tokyo Garden Terrace Kioicho"
-      },
-      "fuente": {
-        "nombre": "Daiwa Securities, condiciones de MUFG Realty Token Tokyo Garden Terrace Kioicho (solicitudes del 01/12 al 08/12/2026)",
-        "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-01",
-      "tituloInformativo": "Daiwa Securities abre del 1 al 8/12 las solicitudes de MUFG Realty Token sobre oficinas del Tokyo Garden Terrace Kioicho"
-    },
-    {
-      "id": "progmat-informe-mensual-noviembre-2026",
-      "fecha": "2026-11-30",
-      "seccion": "hoy",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "Japón ya suma 106 emisiones de valores tokenizados",
-      "resumen": "El informe mensual de Progmat, publicado el 30/11, cuenta 106 emisiones públicas de valores tokenizados en Japón, incluidas las ya amortizadas, por más de 502.700 millones de yenes. En noviembre se presentaron 4 nuevas, de 81.460 millones de yenes en total: 3 inmobiliarias y 1 de bonos.",
-      "porQueImporta": "Da la medida del mercado japonés, el de los tokens inmobiliarios como el de Kioicho. Las 110 emisiones a final de 2026 son una previsión, no un dato. Progmat, que hace el informe, es también la plataforma con más emisiones.",
+      "titulo": "Caimán supera los 1.500 millones de dólares en tokens",
+      "resumen": "Cayman Finance, la asociación del sector financiero de las islas Caimán, cifra el 01/12 en más de 1.500 millones de dólares los activos reales tokenizados de emisores con sede allí, con datos de RWA.xyz. Ya hay 15 fondos tokenizados registrados ante su supervisor (CIMA), frente a 9 en abril.",
+      "porQueImporta": "Entre los lanzamientos del año cita el primer fondo tokenizado de Fidelity International, de liquidez en dólares. La cifra no incluye los fondos de Caimán cuyo administrador de tokens está regulado en otro país.",
       "en": {
-        "titulo": "Japan now counts 106 tokenised securities issues",
-        "resumen": "Progmat’s monthly report, published on 30/11, counts 106 public issues of tokenised securities in Japan, including those already redeemed, for more than ¥502.7bn. In November 4 new ones were launched, worth ¥81.46bn in total: 3 in real estate and 1 in bonds.",
-        "porQueImporta": "It sizes up Japan’s market, home to real estate tokens such as Kioicho’s. The 110 issues by the end of 2026 are a forecast, not data. Progmat, which writes the report, is also the platform with the most issues.",
-        "tituloInformativo": "Progmat’s November report: 106 public tokenised securities issues in Japan worth over ¥502.7bn"
+        "titulo": "Cayman tops $1.5bn in tokenised real-world assets",
+        "resumen": "Cayman Finance, the association of the Cayman Islands financial services industry, puts tokenised real-world assets from issuers based there at more than $1.5bn on 01/12, using RWA.xyz data. 15 tokenised funds are now registered with the regulator (CIMA), up from 9 in April.",
+        "porQueImporta": "Among this year’s launches it cites Fidelity International’s first tokenised fund, a US dollar liquidity fund. The figure excludes Cayman funds whose token administrator is regulated in another jurisdiction.",
+        "tituloInformativo": "Cayman Finance: tokenised real-world assets from Cayman-domiciled issuers exceed $1.5bn, with 15 tokenised funds registered with CIMA"
       },
       "fuente": {
-        "nombre": "Progmat, «Monthly ST Market Report (2026 Nov)» (30/11/2026)",
-        "url": "https://speakerdeck.com/progmat/progmat-monthly-st-market-report-2026-nov",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-01",
-      "tituloInformativo": "Informe de noviembre de Progmat: 106 emisiones públicas de valores tokenizados en Japón por más de 502.700 millones de yenes"
-    },
-    {
-      "id": "securitize-indice-msci-usa-small-cap",
-      "fecha": "2026-11-30",
-      "seccion": "hoy",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Las acciones de Securitize entran en un índice de MSCI",
-      "resumen": "Securitize, empresa que tokeniza fondos y otros valores y cotiza en la Bolsa de Nueva York desde el 2 de julio, entra en el índice MSCI USA Small Cap, de empresas pequeñas de EE. UU., con efecto al cierre del 30/11, dentro de la revisión de noviembre de MSCI.",
-      "porQueImporta": "Son acciones de la empresa, no tokens. Securitize espera ganar visibilidad entre inversores institucionales y llegar a fondos que siguen índices. Dice tener unos 5.000 millones de dólares en activos tokenizados (septiembre de 2026).",
-      "en": {
-        "titulo": "Securitize shares join an MSCI index",
-        "resumen": "Securitize, a company that tokenises funds and other securities and has traded on the New York Stock Exchange since 2 July, joins the MSCI USA Small Cap Index of small US companies, effective at the close on 30/11, as part of MSCI’s November review.",
-        "porQueImporta": "These are the company’s shares, not tokens. Securitize expects more visibility among institutional investors and exposure to index-tracking funds. It reports about $5bn in tokenised assets on its platform (September 2026).",
-        "tituloInformativo": "Securitize joins the MSCI USA Small Cap Index, effective at the close on 30 November 2026"
-      },
-      "fuente": {
-        "nombre": "Securitize, comunicado del 30/11/2026 sobre su entrada en el índice MSCI USA Small Cap (PR Newswire)",
-        "url": "https://www.prnewswire.com/news-releases/securitize-joins-msci-usa-small-cap-index-302952165.html",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-01",
-      "tituloInformativo": "Securitize entra en el índice MSCI USA Small Cap con efecto al cierre del 30 de noviembre de 2026"
-    },
-    {
-      "id": "emiratos-bonos-soberanos-digitales-dirhams",
-      "fecha": "2026-11-27",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Emiratos coloca 180 millones de dírhams en bonos digitales",
-      "resumen": "El Ministerio de Finanzas de Emiratos Árabes Unidos anuncia el 27/11 su primera emisión de bonos del Tesoro digitales en dírhams: 180 millones (unos 50 millones de dólares) a dos años. Se emiten y liquidan en la infraestructura digital D-FMI de Euroclear.",
-      "porQueImporta": "Se repartieron a partes iguales entre los seis creadores de mercado de la deuda del país, no entre particulares. Se admitirán a negociación en Nasdaq Dubai y el ministerio evaluará el resultado para próximas emisiones.",
-      "en": {
-        "titulo": "UAE issues AED 180m in its first digital treasury bonds",
-        "resumen": "The UAE Ministry of Finance announces on 27/11 its first issue of dirham-denominated digital treasury bonds: AED 180 million (about USD 50 million) with a two-year tenor. They are issued and settled on Euroclear’s Digital Financial Market Infrastructure (D-FMI).",
-        "porQueImporta": "They were allocated equally among the country’s six primary dealers, not to retail investors. They will be admitted to trading on Nasdaq Dubai, and the ministry will assess the results for future issues.",
-        "tituloInformativo": "UAE Ministry of Finance issues its first dirham-denominated digital treasury bonds through Euroclear"
-      },
-      "fuente": {
-        "nombre": "Ministerio de Finanzas de Emiratos Árabes Unidos, comunicado del 27/11/2026 sobre sus primeros bonos del Tesoro digitales",
-        "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-first-aed-denominated-digital-sovereign-treasury-bonds/",
+        "nombre": "Cayman Finance, nota del 01/12/2026 sobre los activos tokenizados de emisores de las islas Caimán",
+        "url": "https://caymanfinance.ky/2026/12/01/cayman-islands-tokenised-real-world-assets-surpass-us1-5bn/",
         "tipo": "organismo"
       },
-      "consultadaEl": "2026-12-01",
-      "tituloInformativo": "El Ministerio de Finanzas de Emiratos emite sus primeros bonos del Tesoro digitales en dírhams con Euroclear"
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "Cayman Finance: los activos reales tokenizados de emisores de Caimán superan los 1.500 millones de dólares y hay 15 fondos registrados"
+    },
+    {
+      "id": "uphold-compra-dlt-finance",
+      "fecha": "2026-12-01",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "UE",
+      "titulo": "Uphold compra la alemana DLT Finance para valores en tokens",
+      "resumen": "Uphold, empresa de servicios financieros con blockchain, completa el 01/12 la compra de DLT Finance, firma con sede en Alemania y licencias del supervisor alemán (BaFin). Según el comunicado, DLT Finance tiene nueve licencias de empresa de inversión (MiFID) y autorización MiCA para criptoactivos.",
+      "porQueImporta": "La compra amplía el negocio de Uphold con empresas en Europa: bancos, brókeres y fintechs podrán dar a sus clientes productos tokenizados con una sola conexión. Uphold ya tenía autorización MiCA del Banco de Portugal.",
+      "en": {
+        "titulo": "Uphold buys Germany’s DLT Finance for tokenised securities",
+        "resumen": "Uphold, a blockchain financial services company, completes on 01/12 its purchase of DLT Finance, a Germany-based firm licensed by the German regulator (BaFin). According to the release, DLT Finance holds nine investment-firm (MiFID) licences and MiCA crypto-asset authorisation.",
+        "porQueImporta": "The deal expands Uphold’s enterprise business in Europe: banks, brokers and fintechs will be able to give their clients tokenised products through a single integration. Uphold already held MiCA authorisation from the Bank of Portugal.",
+        "tituloInformativo": "Uphold completes the acquisition of DLT Finance, a BaFin-licensed onchain securities infrastructure provider based in Germany"
+      },
+      "fuente": {
+        "nombre": "DLT Finance, comunicado del 01/12/2026 sobre su compra por Uphold",
+        "url": "https://www.dlt-finance.com/news/dltfinance-joins-uphold",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "Uphold completa la compra de DLT Finance, firma alemana con licencias de BaFin que ofrece infraestructura para valores tokenizados"
+    },
+    {
+      "id": "kucoin-cinco-tokens-de-acciones-xstocks",
+      "fecha": "2026-12-01",
+      "seccion": "importante",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "KuCoin suma cinco tokens de acciones, de Alphabet a Micron",
+      "resumen": "KuCoin abre el 01/12 en su mercado al contado la compraventa, contra la moneda estable USDT, de cinco xStocks: tokens que representan acciones de Alphabet, SanDisk y Micron y otros dos ligados al S&P 500 y al Nasdaq. Se depositan en la red Solana.",
+      "porQueImporta": "Según KuCoin, cada token está respaldado 1 a 1 por el activo, en manos de un custodio regulado. Solo está disponible en los países donde la ley lo permite y avisa de que los tokens recién listados pueden moverse mucho de precio.",
+      "en": {
+        "titulo": "KuCoin adds five stock tokens, from Alphabet to Micron",
+        "resumen": "KuCoin opens trading on its spot market on 01/12, against the USDT stablecoin, of five xStocks: tokens representing shares of Alphabet, SanDisk and Micron, plus two linked to the S&P 500 and the Nasdaq. They are deposited on the Solana network.",
+        "porQueImporta": "According to KuCoin, each token is backed 1:1 by the asset, held with a regulated custodian. It is only available in eligible jurisdictions, and it warns that newly listed tokens may see large price swings.",
+        "tituloInformativo": "KuCoin lists five xStocks tokenised stocks (GOOGLX, SPYX, QQQX, SNDKX and MUX) against USDT on its spot market"
+      },
+      "fuente": {
+        "nombre": "KuCoin, anuncio del 01/12/2026 de cinco acciones tokenizadas (xStocks) en su mercado al contado",
+        "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "KuCoin lista cinco xStocks (GOOGLX, SPYX, QQQX, SNDKX y MUX) contra USDT en su mercado al contado"
     },
     {
       "id": "amf-euroclear-france-liquidacion-tokenizada",
@@ -115,7 +115,7 @@
         "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-12-01",
+      "consultadaEl": "2026-12-02",
       "tituloInformativo": "La AMF aprueba que Euroclear France integre el sistema de liquidación DLT D-FMI+ en ESES France"
     },
     {
@@ -138,8 +138,31 @@
         "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-12-01",
+      "consultadaEl": "2026-12-02",
       "tituloInformativo": "La CNMV inscribe a Ursus-3 Capital como registro de una emisión tokenizada de Tokenkey de 2,5 millones"
+    },
+    {
+      "id": "reental-incidente-seguridad-18-noviembre",
+      "fecha": "2026-11-24",
+      "seccion": "importante",
+      "categoria": "riesgo",
+      "ambito": "España",
+      "titulo": "Reental repone con dinero propio los 499.000 USDT robados",
+      "resumen": "Reental, plataforma de inmuebles tokenizados, informa de que el 18/11 un ataque a credenciales de su equipo permitió sacar unos 499.000 USDT de sus contratos de reparto de rendimientos y de cierre de un proyecto, y mover tokens de inmuebles. Dice que ha recuperado todos esos tokens y volvió a operar el 21/11.",
+      "porQueImporta": "Repuso esos USDT con dinero propio; los robados no se han recuperado. Según Reental, los inmuebles y los derechos de los inversores siguen intactos y no ha visto robos desde sus carteras personales. Estudia ampliar las auditorías externas.",
+      "en": {
+        "titulo": "Reental repays 499,000 stolen USDT from its own funds",
+        "resumen": "Reental, a tokenised real estate platform, reports that on 18/11 an attack on its team’s credentials let attackers take about 499,000 USDT from its yield distribution and project closing contracts, and move property tokens. It says it has recovered all those tokens and resumed operations on 21/11.",
+        "porQueImporta": "It repaid those USDT from its own funds; the stolen ones are not yet recovered. Reental says the properties and investors’ rights remain intact and it found no thefts from their personal wallets. It is weighing wider external audits.",
+        "tituloInformativo": "Reental reports on the 18 November security incident: property tokens recovered and about 499,000 USDT repaid from its own funds"
+      },
+      "fuente": {
+        "nombre": "Reental, informe sobre el incidente de seguridad del 18 de noviembre de 2026",
+        "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "Reental informa del incidente del 18 de noviembre: recupera los tokens de inmuebles y repone unos 499.000 USDT con fondos propios"
     },
     {
       "id": "bce-valores-tokenizados-garantia-2027",
@@ -161,31 +184,8 @@
         "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-12-01",
+      "consultadaEl": "2026-12-02",
       "tituloInformativo": "El BCE amplía las garantías admisibles del Eurosistema a ciertos valores negociables emitidos en plataformas DLT autorizadas"
-    },
-    {
-      "id": "dtcc-tokenizacion-solana-2027",
-      "fecha": "2026-11-12",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "DTCC prevé llevar valores tokenizados a Solana en 2027",
-      "resumen": "DTCC, la infraestructura de EE. UU. que compensa, liquida y custodia valores, anuncia el 12/11 que conectará su servicio de tokenización (DTS, en marcha desde el 28 de octubre) con la red Solana, para tokenizar valores admitidos que custodia su filial DTC. Lo prevé para la segunda mitad de 2027.",
-      "porQueImporta": "Según DTCC, esos valores tokenizados conservarán las mismas protecciones, derechos de propiedad y salvaguardas que los que se tienen de la forma tradicional. Solana se suma a su estrategia de conectar varias redes.",
-      "en": {
-        "titulo": "DTCC plans to bring tokenised securities to Solana in 2027",
-        "resumen": "DTCC, the US infrastructure that clears, settles and holds securities, announces on 12/11 that it will connect its tokenisation service (DTS, live since 28 October) to the Solana network to tokenise eligible securities held at its subsidiary DTC. It plans this for the second half of 2027.",
-        "porQueImporta": "According to DTCC, those tokenised securities will keep the same investor protections, ownership rights and safeguards as traditionally held securities. Solana is part of its strategy of connecting several networks.",
-        "tituloInformativo": "DTCC plans to connect its Tokenization Service to Solana, with DTC-tokenised assets expected in the second half of 2027"
-      },
-      "fuente": {
-        "nombre": "DTCC, comunicado del 12/11/2026 sobre la conexión de su servicio de tokenización con Solana",
-        "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-01",
-      "tituloInformativo": "DTCC anuncia que conectará su servicio de tokenización con Solana, con valores tokenizados de DTC previstos en la segunda mitad de 2027"
     }
   ]
 }

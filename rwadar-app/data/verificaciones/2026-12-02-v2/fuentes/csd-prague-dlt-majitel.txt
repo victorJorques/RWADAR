@@ -1,0 +1,181 @@
+Novinky
+Tiskové centrum
+O nás, kontakty
+Co je CDCP
+Kontakty
+Zaměstnání
+CS
+Můj depozitář
+Rezervujte si schůzku
+Široká veřejnost
+Obecné informace pro širokou veřejnost
+Služby pro širokou veřejnost
+Výkon práv akcionářů (SRD)
+Státní správa
+Obecné informace pro uživatele z řad státní správy
+NOTÁŘI
+Smlouvy a informační příručky pro notáře
+Služby pro notáře
+SOUDY A STÁTNÍ ZASTUPITELSTVÍ
+Smlouvy a informační příručky pro soudy a státní zastupitelství
+Služby pro soudy a státní zastupitelství
+INSOLVENČNÍ SPRÁVCI A LIKVIDÁTOŘI
+Smlouvy a informační příručky pro insolvenční správce a likvidátory
+Služby pro insolvenční správce a likvidátory
+OSTATNÍ
+Smlouvy a informační příručky pro ostatní uživatele z řad státní správy
+Služby pro ostatní uživatele z řad státní správy
+Účastníci
+Obecné informace pro účastníky
+Vypořádání
+Seznam účastníků
+Pravidla, smlouvy a metodiky pro účastníky
+Služby pro účastníky
+Emitenti
+Vstup do Můj depozítář
+OBECNÉ INFORMACE O ZAKNIHOVÁNÍ
+Kroky vedoucí k zaknihování
+Poplatky emitenta
+Doplňující informace
+SLUŽBY PRO EMITENTY A ADMINISTRÁTORY
+Služby online v aplikaci Můj Depozitář
+Vstup do Můj Depozitář
+DOKUMENTY
+Smluvní dokumentace
+Příručka pro emitenty a administrátory
+Videonávody
+PŘIKAZY JINÝCH OSOB
+Příkazy jiných osob ve vztahu k emisi
+Vstup do Můj Depozitář
+DLT
+Vstup do DLT
+EMITENT
+Informace o zaknihování v DLT
+Vstup do Můj depozitář
+DLT EVIDENCE
+Projekt
+Technologie
+Učastníci DLT
+MAJITEL
+Informace o majetkovém účtu v DLT
+Vypořádaní převodů
+Vstup do CDCP DLT
+DOKUMENTY
+Předpisy
+Parametry systému
+Bezpečnost
+LEI
+Služby LEI (přidělení, prodloužení...)
+Další informace o LEI
+DLT
+Majitel
+Informace o majetkovém účtu v DLT
+Informace o majetkovém účtu v DLT
+Související odkazy
+Jak založit majetkový účet v DLT evidenci
+Jak stáhnout a spárovat aplikaci s majetkovým účtem v DLT evidenci
+Informace o majetkovém účtu v DLT
+
+Otevření majetkového účtu fyzických a právnických osob v DLT Evidenci je možné pouze elektronicky s využitím Bank iD v internetové aplikaci Můj depozitář – Majitel účtu DLT
+
+Majitel si může spárovat svůj majetkový účet s mobilní aplikaci. Internetová a mobilní aplikace pak majitele účtu informují o stavu na majetkovém účtu, změnách, poplatcích za vedení majetkového účtu či provedených transakcích a zasílají notifikace o všech změnách na majetkových účtech na mobilní telefon.
+
+Emitent může v rámci primárního úpisu připsat na tento účet majiteli cenné papíry. Majitel má možnost provést převody cenných papírů, a to na základě dohody s protistranou. Tyto převody mohou být jak bez současného převodu peněžních prostředků nebo i se současným převodem peněžních prostředků.
+
+Internetová i mobilní aplikace jsou dostupné 24 hodin denně a 7 dní v týdnu.
+
+Podívejte se na video, jak založit majetkový účet v DLT evidenci a jak spárovat účet s mobilní aplikací:
+
+Návod
+
+Videonávod (odkaz)
+
+QR kód (odkaz)
+
+Založení účtu v DLT evidenci
+
+Jak spárovat aplikaci s účtem DLT
+
+Postup otevření majetkového účtu v DLT evidenci
+
+Fyzická osoba
+
+Založení účtu v DLT provedete prostřednictvím stránek www.cdcp.cz sekce DLT – Vstup do DLT.
+Vyberte dlaždici „Majitel účtu v DLT“ a následně volbu „Založit majetkový účet“.
+Zvolte banku, prostřednictvím které provedete v další fázi ověření své osoby přes službu Bankovní identita.
+Zvolte „Založení účtu pro fyzickou osobu“ a udělte souhlas s identifikací prostřednictvím bankovní identity.
+Udělte Souhlas s podmínkami smlouvy o zřízení účtu v DLT evidenci a uhraďte poplatek za ověření fyzické osoby ve výši 180 Kč (platba přes platební bránu).
+Nastavte si souhlas se zasíláním obchodních sdělení a uveďte zemi bydliště pro daňové účely.
+Zvolte (v případě, že máte více účtů) primární bankovní účet a potvrďte.
+Proces Otevření majetkového účtu v evidenci DLT byl dokončen.
+Smlouvu o otevření účtu v evidenci DLT naleznete v sekci „Moje nastavení„.
+
+Právnická osoba
+
+Proces založení majetkového účtu pro právnickou osobu má tři hlavní fáze:
+
+Zřízení přístupu pro správce majetkového účtu právnické osoby
+Na stránkách www.cdcp.cz otevřete část DLT – Vstup do DLT.
+Zvolte „Majitel účtu v DLT“ a možnost „Založit majetkový účet„.
+Vyberte banku pro ověření totožnosti prostřednictvím Bankovní identity, zvolte
+„Založení účtu pro právnickou osobu“ a potvrďte identifikaci.
+Uhraďte poplatek 180 Kč za ověření jednající fyzické osoby.
+Nastavte souhlasy, uveďte zemi daňové rezidence a případně vyberte primární
+bankovní účet správce.
+Tímto je přístup správce do aplikace DLT zřízen.
+
+Založení majetkového účtu pro právnickou osobu
+Přihlaste se do webové aplikace DLT a v nastavení zvolte „Správa právnických osob„.
+Vytvořte uživatelský účet pro novou právnickou osobu, uveďte stát sídla a IČO; u
+zahraničních subjektů doplňte název ručně.
+Vyplňte dotazníky CRS a AML, potvrďte správnost údajů a odešlete AML do CDCP.
+Tímto je část procesu na straně správce dokončena.
+
+Otevření majetkového účtu v evidenci DLT
+Majetkový účet bude otevřen po schválení dotazníku AML ze strany CDCP.
+Správce obdrží notifikaci o otevření účtu, případně informaci o důvodu
+neschválení nebo požadavek na doplnění údajů.
+Smlouva o otevření účtu je dostupná ve webové aplikaci DLT v sekci „Moje nastavení„.
+Otevřením účtu je proces dokončen.
+
+Tip. Mobilní aplikaci pro správu účtu a potvrzování transakcí lze spárovat v sekci „Moje nastavení„.
+
+Způsob ovládání internetové a mobilní aplikace
+
+Internetová aplikace se po přihlášení skládá z následujících částí a poskytuje následující informace či služby:
+
+Záhlaví
+Logo DX Evidence DLT, zprávy od CDCP, nastavení uživatele a aplikace, přihlášený uživatel a možnost odhlášení.
+Majetkový účet
+Informace o stavech cenných papírů evidovaných na majetkovém účtu včetně informace o dané emisi a stavu cenných papírů (převáděné, blokované)
+Převody
+Informace o aktivních převodech, tedy převodech, kdy k danému okamžiku ještě nedošlo k převodu cenných papírů, a zároveň o převodech historických ať již úspěšně vypořádaných či zrušených.
+Finanční transakce
+Část finanční transakce obsahuje informace o finančních převodech, které se týkají převodů i vedení majetkového účtu. Jedná se tedy zejména o informace o platbách za vypořádání (celková částka jako úhrada za cenné papíry), nebo o poplatcích za převod či za vedení cenných papírů na účtu.
+Zápatí
+V zápatí jsou k dispozici Předpisy upravující řízení DLT, technické informace a odkazy.
+
+Spočítejte si poplatky pro české cenné papíry díky naší kalkulačce.
+Přejít na kalkulačku
+Dokumenty
+Předpisy a pravidla společnosti
+Statistiky
+Technické informace
+Popis komunikačních rozhraní Můj depozitář
+Popis číselníků
+Informační soubory
+Odkazy
+BCPP
+PXE
+Jsme členem:
+Obsah stránek: 2023 Centrální depozitář cenných papírů, a.s.
+Právní informace
+Nastavení cookies
+Ochrana osobních údajů a nastavení cookies
+Kontakty
+Aby se vám web dobře používal (Souhlas s cookies)
+Pro co nejpohodlnější používání webu potřebujeme váš souhlas se zpracováním souborů cookies.
+Souhlas udělíte kliknutím na tlačítko "Povolit vše".
+Povolit vše
+Nastavit
+Odmítnout vše

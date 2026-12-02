@@ -1,0 +1,326 @@
+General menu
+
+Navigate easily with quick search and customize the application.
+
+Lise
+Dashboard
+Market
+About
+Resources
+Create an account
+Login
+Lightning Stock Exchange
+More than a
+stock exchange
+A market that never sleeps.
+Become an investor.
+Open an account
+0% account fees
+Market open 24/7
+A stock exchange authorised by the ACPR and supervised by the AMF and the Banque de France
+#
+Don't wait for them to reach the CAC 40
+to become a shareholder
+
+
+Invest in an IPO
+Primary market
+
+Investing in an IPO means joining a company's share capital at a pivotal moment. On Lise, you can invest when French SMEs go public and subscribe directly.
+
+Possible tax benefits (IR-PME)
+0% account fees
+0% subscription fees
+Trade stocks
+Secondary market
+
+Lise's secondary market allows investors to buy and sell already issued shares. Accessible 24/7, place orders and execute securely — anytime.
+
+Secure transactions
+Instant settlement
+Immediate delivery of securities
+Create an account
+#
+#
+
+Lise is a next-generation stock exchange designed for SME equity investment. A visionary move to transform savings into capital that builds the country's future.
+
+Re-imagine yourequity portfolio
+Portfolio management
+
+Pick your stocks. Build your portfolio. Fully digital.
+
+Always-on market
+
+Why stop at market hours? Lise is open 24/7.
+
+Secure
+
+A stock exchange authorised by the ACPR and supervised by the AMF and the Banque de France
+
+Create an account
+More than a stock exchange,
+
+the first tokenized market infrastructure
+Powered by DLT
+
+Lise is built on Distributed Ledger Technology, designed to modernize stock market investment and streamline every transaction
+
+Tokenized shares
+
+Each share is tokenized, represented in digital form and traded on a permissioned blockchain, operated by authorized actors to guarantee security and trust.
+
+One single platform
+
+A market infrastructure that integrates all the building blocks needed to operate a stock exchange (MTF & CSD) for a market simpler, smoother and more efficient.
+
+Secure transactions
+
+Instant execution and secure transactions, eliminating error risks and reducing costs for greater reliability.
+
+Instant settlement
+
+Buy a share, it's delivered to you immediately. Thanks to DLT, payment and settlement are synchronized, with no delay.
+
+European Innovation
+
+Lise operates within a specific European regulatory framework: the Pilot Regime, designed for financial markets based on Distributed Ledger Technology (DLT)
+
+You know how to spot opportunities,
+
+
+
+Lise selects strategic companies and gives you access to clear, complete, regulated information.
+
+Direct access to French companies
+
+Invest directly in companies across the country, raising up to €12m.
+
+Strategic industries that matter
+
+Back the industries that drive sovereignty: defense, energy, infrastructure.
+
+A 24/7 market: liquidity on your terms
+
+Your capital doesn't stay locked. Trade 24/7 and find a counterparty anytime.
+
+Create an account
+
+Investing in equities involves risk of capital loss. Lise, as a market infrastructure, does not provide investment advice. Investors are encouraged to consult licensed professionals before making any investment decision.
+
+Infrastructure
+Immobilier
+Industry
+Défense
+Énergie
+Healthcare
+For business leaders
+
+Lise, the next-generation exchange for small and mid-caps
+
+Lightning Stock Exchange is reinventing access to market financing. Built for small and midcaps, Lise is a next-generation exchange designed to fuel company growth.
+
+Going public is a powerful lever to:
+
+Grow
+
+Finance long-term growth while strengthening equity capital.
+
+Build credibility
+
+A listing builds trust with clients, partners, and market stakeholders.
+
+Attract investors
+
+Open your capital to new investors ready to support your story.
+
+Go public
+Press room
+
+
+Latest
+Communication
+24 April 26
+Lise successfully closes the world’s first tokenized IPO making a new era for capital markets
+
+Lise (Lightning Stock Exchange) today announced the successful closing of the world's first Initial Public Offering (IPO) executed on a fully regulated, natively tokenized market infrastructure marking a major turning point for European capital markets. As the first exchange in history to achieve this, Lise demonstrates that DLT-native equity offerings can meet the full legal and operational standards of traditional markets, opening a new chapter for capital formation in Europe.
+
+Communication
+02 April 26
+A world first for financial markets: Lise launches the world’s first tokenised IPO with ST GROUP
+
+Five months after receiving regulatory approval from French and European financial authorities, Lise (Lightning Stock Exchange) announces the inaugural launch of its market. Scheduled for April 9, 2026, this first initial public offering (IPO) will see ST GROUP become the inaugural company to list, a French growth-stage industrial SME specialising in the manufacture of composite parts and sub-assemblies for the aerospace and defence sectors. It will mark a historic milestone for financial markets: the first listing on a natively tokenised stock exchange.
+
+Communication
+08 December 25
+Lise partners with Memo Bank to launch the first real-time settlement solution powered by tokenized deposits
+
+Lise–Lightning Stock Exchange announces a strategic partnership with Memo Bank to deploy Europe’s first dedicated tokenized equity exchange for SMEs and mid-caps. Memo Bank will provide the underlying payment infrastructure, including its banking API and segregated account framework, enabling real-time, atomic delivery-versus- payment (DvP).
+
+Administration
+15 October 25
+Set to launch Europe’s first fully tokenized equity exchange, Lise secures DLT TSS license
+
+Paris, October 16, Lise – Lightning Stock Exchange today announced that it has secured DLT TSS license from the ACPR, under the European Union’s DLT Pilot Regime. This authorization process, carried out in collaboration with the ACPR, Banque de France, ESMA, AMF, Eurosystem and ECB represents a historic achievement. This landmark approval positions Lise as the first market infrastructure of its kind, paving the way for the launch of a fully tokenized equity exchange dedicated to SMEs and midcaps.
+
+Administration
+04 August 25
+CACEIS acquires a stake in Kriptown to support the launch of Lise, Europe’s first tokenised asset-based exchange for SMEs and mid-cap companies
+
+CACEIS announces the acquisition of a minority stake in Kriptown, the French fintech specialising in asset tokenisation. This investment coincides with the upcoming launch of Lise (Lightning Stock Exchange), its subsidiary, which will be the first European tokenised exchange dedicated to SMEs and mid-cap companies.
+
+Administration
+28 April 25
+Lise strengthens Its board with the appointment of [nombre retirado] as Chair and [nombre retirado] as member
+
+Paris, April 28, 2025 - Lise (Lightning Stock Exchange), the upcoming European stock exchange dedicated to financing strategic SMEs and mid-sized companies, is pleased to announce the appointment of [nombre retirado] as Chair of its Board of Directors. She will serve alongside [nombre retirado], who joins as a member of the Board. Both are seasoned finance professionals whose expertise will help strengthen Lise’s governance to shape it into the next-generation capital market infrastructure.
+
+Communication
+02 April 25
+Lise: The future Stock Exchange for strategic SMEs and Mid-Caps companies
+
+Paris, April 2, 2025 – A new market infrastructure is set to be launched in Europe. Named Lise (Lightning Stock Exchange), this next-generation stock exchange is designed to broaden access to public equity markets for strategic SMEs and mid-cap companies, leveraging cutting-edge technology and an innovative regulatory framework. By fundamentally rethinking the IPO, Lise aims to shorten the public listing process, making it more cost-effective and accessible.
+
+Press Kit
+02 April 25
+Press Kit
+
+Discover our press kit containing visual resources and elements of the Lise brand.
+
+They talk about us
+Article
+26 April 26
+Lise clôture la première IPO au monde sur infrastructure nativement tokenisée : ST Group lève 2,07 M€
+
+Finyear
+
+Article
+24 April 26
+ST GROUP réussit son introduction en Bourse sur Lise avec 2,1 Meuros levés
+
+ABC Bourse
+
+Article
+23 April 26
+ST GROUP : Succès de l'introduction en bourse de ST GROUP sur Lise, Lightning Stock Exchange
+
+Minyanville
+
+Article
+23 April 26
+Clifford Chance promeut
+
+CFNEWS
+
+Article
+23 April 26
+Succès de l'introduction en bourse de st group sur lise, lightning stock exchange
+
+Le Guide Boursier
+
+Article
+23 April 26
+Succès de l'introduction en bourse de ST GROUP sur Lise, Lightning Stock Exchange
+
+CentralCharts
+
+Article
+23 April 26
+Succès de la 1ère introduction en Bourse Tokenisée au monde sur LISE, ça s’est passé en France : une rupture majeure dans l’histoire des marchés financiers !
+
+Place des Investisseurs
+
+Article
+23 April 26
+ST GROUP : Succès de l'introduction en bourse de ST GROUP sur Lise, Lightning Stock Exchange
+
+Financial Content
+
+Article
+23 April 26
+ST GROUP : Succès de l'introduction en bourse de ST GROUP sur Lise, Lightning Stock Exchange
+
+MarketMinute
+
+Article
+22 April 26
+IPO de ST Group : le seuil de souscription fixé à 1,96 M€ dépassé
+
+Tout Sur Mes Finances
+
+Everything you need to know about Lise - Lightning Stock Exchange (F.A.Q.)
+
+
+1
+What is Lise - Lightning Stock Exchange?
+2
+Who can access the Lise platform?
+3
+What is the Pilot Regime and the DLT-TSS ?
+4
+What are the benefits of tokenized securities?
+5
+What technology powers the Lise platform?
+6
+What is the main role of DLT (Distributed Ledger Technology) used by Lise?
+7
+Why does Lise use a permissioned DLT?
+8
+What happens after a share purchase is completed?
+9
+How are transactions secured on the Lise platform?
+10
+What characterizes the DLT used by the Lise platform?
+Lightning Stock Exchange
+Reconnects savers with companies in thereal economy
+
+We firmly believe that market-based finance, by strengthening companies’ capital base and providing them with the necessary visibility, is the key to ensuring the long-term viability of our SME and mid-market business sector.
+
+The French, and more broadly Europeans, are showing a growing interest in investing directly in local businesses. This commitment stems from a twofold desire: to secure their financial future and to play an active role in boosting the local economy.
+
+We are building Lise as a practical solution to the financing needs of SMEs and mid-market companies, through a market infrastructure that is better suited, more accessible and more efficient.
+
+Be among the first to hear about IPOs and Lise news.
+
+Sign up for the newsletter
+Lise enables investment in shares. As with any investment of this kind, it involves risks, including the risk of losing your entire investment.
+Lise
+
+Community
+
+Lise on X
+Lise on LinkedIn
+Lise on Instagram
+Lise on YouTube
+Markets
+Initial public offerings (IPOs)
+Secondary market
+Customization
+English
+System theme
+About
+Why an IPO ?
+About Lise
+Market Infrastructure technology
+Information leaflet
+Blog
+Documentation
+Terms of Use
+Privacy and Data Protection Policy
+Complaints Handling Policy
+Pricing Transparency Policy
+Lise Operation Rules
+Complaint Form
+Emergency Form
+
+Investing in shares involves risks, including the risk of total or partial loss of the capital invested and liquidity risk. Past performance is not indicative of future results. Lise does not act in an advisory capacity and does not provide any investment recommendations. Before making any decision, please consult the issuer’s prospectus available at www.lise.com and, where appropriate, seek advice from a professional adviser.
+
+This website is not intended for residents of the United States of America, Canada, Australia or Japan.
+
+Lise SA – A public limited company with a share capital of €3,000,000 – 40 Rue du Colisée, 75008 Paris – Paris Trade and Companies Register No. 938 642 709 – LEI 894500LNKGRT1I5QBU56
+
+An investment firm authorised by the French Prudential Supervision and Resolution Authority (CIB 18883), supervised by the French Financial Markets Authority. Operator of an organised multilateral trading facility (MTF) registered as an SME Growth Market, and of a distributed ledger settlement system, pursuant to Regulation (EU) 2022/858.
+
+© 2026 Lise SA. All rights reserved.
+
+Lise

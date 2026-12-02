@@ -1,0 +1,114 @@
+{
+ "alterna-web": {
+  "url": "https://alterna-z.com/",
+  "horaUtc": "2026-12-02T10:03:37Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-web.txt",
+  "sha256": "b5c8422b1202fb3c6061ac0a18fed392bbdd0ad79af24d80b1aa2989e649d506",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "centrifuge-github": {
+  "url": "https://raw.githubusercontent.com/centrifuge/protocol/main/README.md",
+  "horaUtc": "2026-12-02T10:03:46Z",
+  "http": 200,
+  "archivo": "fuentes/centrifuge-github.txt",
+  "sha256": "c2e44f1935ac221c21d456914dcce8be4f6b2337285c1869368c41cd5a749fe2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "digift-comunicado-hines": {
+  "url": "https://www.prnewswire.com/news-releases/digift-collaborates-with-hines-to-bring-tokenized-access-to-institutionalquality-global-real-estate-302678381.html",
+  "horaUtc": "2026-12-02T10:03:51Z",
+  "http": 200,
+  "archivo": "fuentes/digift-comunicado-hines.txt",
+  "sha256": "ac906e0e4a5ba25ca0c7946580ab372125c3316c851e544944b034f3332af1df",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "liqi-web": {
+  "url": "https://www.liqi.com.br/",
+  "horaUtc": "2026-12-02T10:03:42Z",
+  "http": 200,
+  "archivo": "fuentes/liqi-web.txt",
+  "sha256": "473fb3aa80380dc720ef46b56e3dfbfcae1032c0584d9afebd1aa0933fb35482",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "radar-alterna-ofertas": {
+  "url": "https://app.alterna-z.com/offerings",
+  "horaUtc": "2026-12-02T09:59:23Z",
+  "http": 403,
+  "archivo": "fuentes/radar-alterna-ofertas.txt",
+  "sha256": "58404bdf6dc25c24fedd979469e69bfb8dc9ebca64a469929a858a12b12b9c30",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-02T10:00:13Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-duk.txt",
+  "sha256": "816a14fd8722d89c147ce1f3c499cf7e8bb31ceabe2d113410dfce1c8945d14b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-centrifuge-web": {
+  "url": "https://centrifuge.io/",
+  "horaUtc": "2026-12-02T09:59:09Z",
+  "http": 403,
+  "archivo": "fuentes/radar-centrifuge-web.txt",
+  "sha256": "97f46e0eb2df5d0c40acd47517db6a8ad7107b99eac3f0fa8d986377676082ea",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-colb-web": {
+  "url": "https://www.colb.finance/",
+  "horaUtc": "2026-12-02T10:00:18Z",
+  "http": 200,
+  "archivo": "fuentes/radar-colb-web.txt",
+  "sha256": "0ba1c71f4a90a6677aa5560a5d2ec46d63ae59fcfe5208a98d96c5776a769294",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-courtyard-web": {
+  "url": "https://courtyard.io/",
+  "horaUtc": "2026-12-02T09:59:14Z",
+  "http": 403,
+  "archivo": "fuentes/radar-courtyard-web.txt",
+  "sha256": "58404bdf6dc25c24fedd979469e69bfb8dc9ebca64a469929a858a12b12b9c30",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-digift-web": {
+  "url": "https://www.digift.io/",
+  "horaUtc": "2026-12-02T09:59:18Z",
+  "http": 403,
+  "archivo": "fuentes/radar-digift-web.txt",
+  "sha256": "642849563e4d3816c3cac2301f3d81f9170053b22e3b39f9cfb892009cb0b80b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-02T09:59:38Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-c16-emision.txt",
+  "sha256": "189703abaf7cc7351ec485d2e4467ce4047c73b438a038d0200db4fd4bce39c0",
+  "nota": "texto visible con Chromium, sin sesión; se guarda solo el extracto de la portada usado (sin nombres de personas)"
+ },
+ "radar-liqi-ofertas": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-02T09:59:27Z",
+  "http": 403,
+  "archivo": "fuentes/radar-liqi-ofertas.txt",
+  "sha256": "352bbf7927e47c60c5adb9736c1b53a229012c6fc2528c99c72bc5815cb37f47",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-paxg-occ": {
+  "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+  "horaUtc": "2026-12-02T10:00:28Z",
+  "http": 200,
+  "archivo": "fuentes/radar-paxg-occ.txt",
+  "sha256": "f21564dc5e73abee56adab8afd8d374932ae3b8e696d4326ff350dcea1d68239",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "radar-tribe-web": {
+  "url": "https://tribeinvest.co/",
+  "horaUtc": "2026-12-02T10:00:08Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tribe-web.txt",
+  "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

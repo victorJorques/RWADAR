@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "pase": 1,
+  "fecha": "2026-12-02",
+  "edicionSha256": "cd5f40b4f176a2e8ba6c31dad00f1d8a10bec02d4f9ebb1165f3babdd857a7b8",
+  "veredicto": "conforme",
+  "noticias": [
+    {
+      "id": "hkex-piloto-creditos-carbono-tokenizados",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
+        "http": 200,
+        "horaUtc": "2026-12-02T10:09:41Z",
+        "sha256": "f01925818363ae07e9ca1856c8c84d1224040f793ee9fd565a1900a3b22880cc",
+        "caida": false
+      },
+      "literal": "Hong Kong Exchanges and Clearing Limited (HKEX) is pleased to announce today (Wednesday) the successful completion of a tokenised carbon credit pilot on its Core Climate marketplace that leverages a tokenisation platform currently under development by HKEX.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "caiman-activos-tokenizados-1500-millones",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://caymanfinance.ky/2026/12/01/cayman-islands-tokenised-real-world-assets-surpass-us1-5bn/",
+        "http": 200,
+        "horaUtc": "2026-12-02T10:09:45Z",
+        "sha256": "8102e29ba434168247376684ab8760ab6f26a59106d42860bccf5a2aa8d0972d",
+        "caida": false
+      },
+      "literal": "The Cayman Islands continues to strengthen its position as a leading jurisdiction for tokenised investment products, with the value of tokenised real-world assets attributed to Cayman Islands-domiciled issuers now exceeding US$1.5bn.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "uphold-compra-dlt-finance",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.dlt-finance.com/news/dltfinance-joins-uphold",
+        "http": 200,
+        "horaUtc": "2026-12-02T10:09:45Z",
+        "sha256": "2b42ec80690394d02ea96292132a0c949153a30650d137ac417e05622fa4f43b",
+        "caida": false
+      },
+      "literal": "Uphold, a leading infrastructure provider for onchain finance, today announced it has completed the acquisition of DLT Finance, a Germany-headquartered, Bafin-licensed financial services firm and onchain securities infrastructure provider.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "kucoin-cinco-tokens-de-acciones-xstocks",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+        "http": 200,
+        "horaUtc": "2026-12-02T10:09:46Z",
+        "sha256": "a613bfdbacecd69aacaa8b9bd5c4c18606e5a4ad67e5b9cbb90f73e42478579b",
+        "caida": false
+      },
+      "literal": "KuCoin is proud to announce 5 new tokenized stock assets coming to our Spot Trading platform. [...] Each xStock token is fully collateralized 1:1 by the corresponding underlying asset held with a regulated custodian.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "amf-euroclear-france-liquidacion-tokenizada",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
+        "http": 200,
+        "horaUtc": "2026-12-02T10:09:47Z",
+        "sha256": "9666aaf221f4ef24b5295a52fe29c43cb6d8277d86d3de8025235a097980fc9e",
+        "caida": false
+      },
+      "literal": "Sont approuvées les modifications des règles de fonctionnement du dépositaire central Euroclear France telles qu’annexées à la présente décision, visant à intégrer le système de règlement DLT D-FMI+ au sein du Système ESES France. [...] Elles entreront en vigueur à la date déterminée par Euroclear France.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "cnmv-inscribe-emision-tokenizada-tokenkey",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+        "http": 200,
+        "horaUtc": "2026-12-02T10:09:48Z",
+        "sha256": "7c40020c00e486af56ce1aed52d377235e3150b1cec704320a06b32032127966",
+        "caida": false
+      },
+      "literal": "a URSUS-3 CAPITAL, A.V., S.A. como entidad responsable de la inscripción y del registro de la emisión de obligaciones simples no convertibles, representada mediante sistemas basados en tecnología de registros distribuidos, con ISIN ES0306102007 e importe de 2.500.000 euros, realizada por TOKENKEY PROPERTIES, S.A.U., e inscrita en el Registro Mercantil el 2 de octubre de 2026.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "reental-incidente-seguridad-18-noviembre",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
+        "http": 200,
+        "horaUtc": "2026-12-02T10:09:49Z",
+        "sha256": "fb4cebc47bf36e627377d223fc3efeeaaec22740ec26eac28966e88a909c03c8",
+        "caida": false
+      },
+      "literal": "Se han restituido íntegramente, con recursos propios de Reental, los aproximadamente 499.000 USDT sustraídos: 340.083,29 USDT de 1.149 wallets de distribución interna y 159.000 USDT de un contrato de terminación de proyecto.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "bce-valores-tokenizados-garantia-2027",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+        "http": 200,
+        "horaUtc": "2026-12-02T10:09:49Z",
+        "sha256": "fa577a66bcaa95178b64da0acecfd3a6bc2dcdd38486b80af80d4f6e3077d741",
+        "caida": false
+      },
+      "literal": "The Governing Council of the European Central Bank (ECB) has approved the acceptance of marketable assets issued on DLT platforms licensed under the EU DLT Pilot Regime Regulation as eligible collateral for Eurosystem credit operations, subject to specific Eurosystem requirements.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    }
+  ],
+  "hoyCorrecto": true,
+  "faltaAlgo": [],
+  "correcciones": []
+}

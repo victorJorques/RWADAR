@@ -1,0 +1,122 @@
+{
+ "alterna-bono-mitsui-campana": {
+  "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0",
+  "horaUtc": "2026-12-02T10:00:54Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-bono-mitsui-campana.txt",
+  "sha256": "7f6b694834fa5f72e684d61882ba8df4ed3308c11f52f07d8625a6a308b5a1cd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "alterna-bono-mitsui-campana-2": {
+  "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0-2",
+  "horaUtc": "2026-12-02T10:01:00Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-bono-mitsui-campana-2.txt",
+  "sha256": "fdddd623fe06a24bd1d12b8c39b6d6b9268d008bc230c6a8d73c319354d0441b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "alterna-bono-mitsui-ficha": {
+  "url": "https://app.alterna-z.com/offerings/d9m61f28l0ho9ibt4ae0",
+  "horaUtc": "2026-12-02T10:00:49Z",
+  "http": 403,
+  "archivo": "fuentes/alterna-bono-mitsui-ficha.txt",
+  "sha256": "58404bdf6dc25c24fedd979469e69bfb8dc9ebca64a469929a858a12b12b9c30",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "alterna-campana-residencias": {
+  "url": "https://alterna-z.com/news/campaign-db1f1fc90ukjfiu5tpeg",
+  "horaUtc": "2026-12-02T10:00:01Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-campana-residencias.txt",
+  "sha256": "7393c5dbaba435652eadf447d48fac95642b86df2920b827f523274f3c42536e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "alterna-offerings-lista": {
+  "url": "https://app.alterna-z.com/offerings",
+  "horaUtc": "2026-12-02T09:59:49Z",
+  "http": 403,
+  "archivo": "fuentes/alterna-offerings-lista.txt",
+  "sha256": "58404bdf6dc25c24fedd979469e69bfb8dc9ebca64a469929a858a12b12b9c30",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "alterna-portada": {
+  "url": "https://alterna-z.com/",
+  "horaUtc": "2026-12-02T09:59:55Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-portada.txt",
+  "sha256": "b5c8422b1202fb3c6061ac0a18fed392bbdd0ad79af24d80b1aa2989e649d506",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "daiwa-st-kioicho": {
+  "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+  "horaUtc": "2026-12-02T09:59:00Z",
+  "http": 200,
+  "archivo": "fuentes/daiwa-st-kioicho.txt",
+  "sha256": "e91965c3c986acfe080389fec6acd36f7e4ce5ebc837a0a28cfb28d78ba3ba9c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "edinet-dsquare-shinsapporo-rectificacion": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZK5Y.pdf",
+  "horaUtc": "2026-12-02T10:02:24Z",
+  "http": 200,
+  "archivo": "fuentes/edinet-dsquare-shinsapporo-rectificacion.txt",
+  "sha256": "20f25fbbc33185618b34abec863a85486be17b1a7eb39cc0f7f3172fa452485c",
+  "nota": "PDF público, texto con pdftotext; nombres de personas retirados"
+ },
+ "edinet-dsquare-shinsapporo-registro": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "horaUtc": "2026-12-02T10:02:23Z",
+  "http": 200,
+  "archivo": "fuentes/edinet-dsquare-shinsapporo-registro.txt",
+  "sha256": "8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55",
+  "nota": "PDF público, texto con pdftotext; nombres de personas retirados"
+ },
+ "japanst-dsquare-shinsapporo": {
+  "url": "https://japan-st.jp/issues/2026-12-tcm-121-d-square-shin-sapporo/",
+  "horaUtc": "2026-12-02T10:01:47Z",
+  "http": 200,
+  "archivo": "fuentes/japanst-dsquare-shinsapporo.txt",
+  "sha256": "531f250f3b8271e00c77666e12b3c95d222cccda8c64468d1a0131a6339036a0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-sto-lista": {
+  "url": "https://www.nomura.co.jp/sto/",
+  "horaUtc": "2026-12-02T09:59:13Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-sto-lista.txt",
+  "sha256": "79df97b636ee0188e5fb5ae816c897fcc2790f1e21f8b2874443bfdd5a134a95",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-sto-st12": {
+  "url": "https://www.nomura.co.jp/sto/st12/",
+  "horaUtc": "2026-12-02T09:59:07Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-sto-st12.txt",
+  "sha256": "43c6d29e14fbdb8a0f91aeda5ac733bd1952ef4b3b34eea01b05a7f3ab3e3bf2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tokai-tokyo-fsa-registro": {
+  "url": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.pdf",
+  "horaUtc": "2026-12-02T10:13:04Z",
+  "http": 200,
+  "archivo": "fuentes/tokai-tokyo-fsa-registro.txt",
+  "sha256": "645b7996e42155fd42ce2a8e642b9fd271cf5d1891c45e7fb6f4a1076df80618",
+  "nota": "PDF público del registro de la FSA, descargado con curl (agente por defecto) y texto con pdftotext; se guarda solo el extracto usado (cabecera y las líneas de Tokai Tokyo y Juroku TT), sin el resto de inscritos"
+ },
+ "tokai-tokyo-solicitud-cuenta": {
+  "url": "https://www.tokaitokyo.co.jp/kantan/request/index.html",
+  "horaUtc": "2026-12-02T10:03:34Z",
+  "http": 200,
+  "archivo": "fuentes/tokai-tokyo-solicitud-cuenta.txt",
+  "sha256": "99406b73e4fd5c122a2536cc3ee291577d02611ef4ba3e4d0c15270336bb7cdd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tokai-tokyo-sto": {
+  "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+  "horaUtc": "2026-12-02T10:03:22Z",
+  "http": 200,
+  "archivo": "fuentes/tokai-tokyo-sto.txt",
+  "sha256": "b591f102e9514f65087217289ffcb358bdade94ab6ce53d6fafad486362d28ed",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

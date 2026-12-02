@@ -1,0 +1,45 @@
+DOCUMENTO DE EMISIÓN DE OBLIGACIONES POR PARTE DE
+
+HAUSERA PROPERTY MANAGER SPV 13, S.A CON NOMBRE COMERCIAL “HAUSERA”
+
+Denominación del valor con tecnología DLT: CARTAGENA 16
+
+Emisor
+
+Tipo de valor emitido:
+
+HAUSERA PROPERTY MANAGER SPV 13, S.A
+
+Obligaciones
+
+Plazo de vencimiento de emisión:
+
+Número de valores:
+
+Valor nominal de cada valor:
+
+23/08/2028
+
+79.240
+
+100 €
+
+Entidad de Servicios de Inversión interviniente: [persona] EAFN. (no Registro 21)
+
+Entidad Responsable Inscripción y Registro (ERIR) Ursus-3 Capital AV, S.A (no Registro 251)
+
+Comisario Sindicato de Obligacionistas D. [persona]
+
+Dirección del Smart Contract (Polygon): 0xc3e3f25fbba68f360c33b9DFB9C08effc6079a95
+
+Información sobre la Inversión:
+
+La emisión de los derechos y obligaciones de instrumentos financieros con tecnología DLT por parte de
+
+HAUSERA PROPERTY MANAGER SPV 13, S.A., se realiza al amparo de lo dispuesto en la ley 6/2023 de los
+
+Mercados de Valores y de los Servicios de Inversión.
+
+El presente documento no es considerado un folleto informativo ni ha sido revisado por parte de la Comisión
+
+del Mercado de Valores ni ninguna otra autoridad competente o administrativa, según lo establecido en el

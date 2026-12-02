@@ -1,0 +1,307 @@
+xStocks not available en EE.UU.. Geo restrictions apply. See kraken.com/legal/xstocks to learn more.
+
+Kraken
+Pro
+Monedero
+Prime
+VIP
+Mercados
+Acerca de
+ES
+Iniciar sesión
+Registrarse
+Official Rules
+
+Kraken bStocks-to-xStocks Exchange Offer
+
+OFFICIAL TERMS AND CONDITIONS
+
+Kraken bStocks-to-xStocks Exchange Offer
+
+OPENING: PROMOTIONAL OFFER, EXCHANGE AND HOLDING REQUIRED
+
+THIS IS A PROMOTIONAL OFFER FOR ELIGIBLE KRAKEN CLIENTS. TO RECEIVE THE PROMOTIONAL BONUS YOU MUST EXCHANGE ELIGIBLE bStocks FOR xStocks AND KEEP HOLDING THOSE xStocks AS DESCRIBED BELOW. TAKING PART INVOLVES FINANCIAL RISK. VOID WHERE PROHIBITED.
+
+By participating in this Promotion, you agree to be bound by these Official Terms and Conditions (the “Terms”), by the Kraken Terms of Service that apply to you, and by the decisions of Kraken, which are final and binding in all matters relating to this Promotion to the extent permitted by law.
+
+Section 1: Sponsor and Counterparty
+
+Sponsor: Tulip HoldCo Ltd. (company number 2121376), 2nd Floor, Water’s Edge Building, Wickhams Cay II, Road Town, Tortola, British Virgin Islands (“Sponsor”). “Kraken” has the meaning given in Section 13.
+
+Counterparty: Each Exchange is a transaction between you and Payward Digital Solutions, Ltd. (“PDSL”), a Bermuda company licensed to conduct digital asset business by the Bermuda Monetary Authority, company number 202403268, with its registered office at Park Place, 55 Par-la-Ville Road, Hamilton, Pembroke, HM 11, Bermuda, which purchases your Eligible bStocks as principal and credits you with xStocks. Rewards under this Promotion will be provided by Tulip HoldCo Ltd. or an affiliate of Tulip HoldCo Ltd. (including PDSL) acting on its behalf.
+
+Binance, BTech Holdings Limited and Backed Assets (JE) Limited are not sponsors of this Promotion. See Section 15.1 for non-association disclaimers.
+
+Section 2: Eligible Areas
+
+The Promotion is open to eligible customers residing in jurisdictions where xStocks are available through PDSL. Residents of the United States, the United Kingdom, the European Economic Area, Switzerland, Canada and Australia are not eligible. Void where prohibited.
+
+Section 3: Promotion Period
+
+Exchanges are accepted from 15:00:00 UTC on 30 November 2026 until 23:59:59 UTC on 30 May 2027 (the “Promotion Period”; the end of that period, the “End Time”). All Exchanges must be completed before the End Time to be eligible. Kraken’s systems are the official timekeeping device for this Promotion.
+
+Section 4: How to Participate
+
+4.1 Eligible Assets
+
+The Eligible bStocks and the xStocks they may be exchanged for are listed in Schedule A. Kraken may add or remove assets, and any change applies to Exchanges made after notice.
+
+4.2 Steps
+
+During the Promotion Period, to participate:
+
+Hold a Kraken Account with access to xStocks through PDSL.
+Deposit Eligible bStocks from your Binance account or an on-chain wallet into your Kraken Account. Deposited bStocks appear in your portfolio but cannot be traded on Kraken, and you may withdraw them to a wallet without exchanging.
+In the Kraken web or mobile app (not Kraken Pro), select Exchange, review the disclosure and confirm.
+
+4.3 The Exchange
+
+PDSL purchases your Eligible bStocks from you as principal and credits your Kraken Account with xStocks of equivalent USD value at the time of the Exchange (the “Exchanged Value”). The Exchange is a single transaction that either completes in full or does not complete. Kraken does not charge you a spread or fee on the Exchange. Network fees or third-party charges may apply when you deposit or withdraw. The number of xStocks credited may differ from the number of bStocks deposited, because each token reflects corporate actions differently, including through rebasing. “Equivalent value at the time” is not a guarantee of any particular outcome.
+
+4.4 Limits and Availability
+
+Each Exchange is capped at USD 150,000. There is no daily limit on the number of Exchanges you may make, and Exchanges are subject to per-asset limits and available inventory. There is no minimum Exchange amount. PDSL may apply additional limits, including per-client limits, and may treat related Exchanges as one for the purpose of those additional limits. PDSL may decline, delay, limit, hold or block any Exchange at any time. Examples are where an Eligible bStock’s price moves away from its reference price beyond limits PDSL sets, around corporate actions, where liquidity is unavailable, or for compliance or security reasons (including where assets are suspected to be stolen, frozen or subject to a third-party claim). Exchanges may not be available at all times, including weekends. An Exchange above the cap may be declined in the app, and you may make further Exchanges subject to these Terms. If Kraken agrees to process a larger Exchange through a separate process, it is also subject to these Terms, including the same Promotional Bonus rate.
+
+4.5 Finality
+
+Once you confirm an Exchange, it is final and cannot be cancelled or reversed, except that PDSL may reverse an Exchange if the bStock deposit fails or is reversed. Title to the Eligible bStocks passes to PDSL when the Exchange completes, and you will have no further right to them.
+
+Section 5: Promotional Bonus (Entitlement)
+
+5.1 Entitlement
+
+Every eligible participant who completes an Exchange and satisfies the Holding Condition receives the Promotional Bonus. There is no random selection, subject to Kraken’s rights in Sections 6.4 and 15.
+
+5.2 Rate
+
+The Promotional Bonus is 0.25% of the Exchanged Value per full month. For any part month, it is pro-rated by the number of days you held divided by the number of days in that month. This applies to the month of your Exchange and to the final period ending at the End Time. It is a promotional reward. It is not interest or a return on any deposit or investment.
+
+5.3 Exchanged Value Only
+
+The Promotional Bonus applies only to the Exchanged Value. It does not apply to xStocks you already hold, buy later or receive other than through an Exchange.
+
+5.4 Bonus Term
+
+The Promotional Bonus accrues from the time of your Exchange until the End Time. An Exchange made later in the Promotion Period earns it for a shorter time.
+
+5.5 Holding Condition
+
+From your Exchange until the relevant Cutoff, you must continuously hold in your Kraken Account the xStocks credited to you on Exchange, with an aggregate value across all Eligible xStocks, calculated at the price applied at the time of your Exchange, of at least the Exchanged Value (the “Holding Condition”). xStocks you add or buy after your Exchange do not count toward the Holding Condition and do not earn the Promotional Bonus. If the Holding Condition is not met at any time, including if you withdraw or transfer the xStocks credited on Exchange off Kraken, even if you later redeposit them, the Promotional Bonus stops accruing on that Exchanged Value from that time and you cease to be eligible for it on that Exchanged Value. The Promotional Bonus accrued up to that time will be paid on the next payment date. Before you withdraw or transfer xStocks that count toward the Holding Condition, the app will warn you. Where available, the Rewards page shows whether you are in good standing. This is for information only, and Kraken’s records prevail.
+
+5.6 Cutoff and Payment
+
+“Cutoff” means 23:59:59 UTC on the last day of each calendar month during the Promotion Period, and the End Time. The Promotional Bonus is calculated in USD and paid in xStocks, in the same xStock you received on Exchange, on or about the fifth business day after each Cutoff, so every participant is paid on the same date regardless of Exchange date. A “business day” is a day other than a Saturday, Sunday or public holiday in Bermuda. The Promotional Bonus is converted into xStocks at Kraken’s reference price for the relevant xStock at 12:00:00 UTC on the payment date.
+
+5.7 Other Kraken Products
+
+xStocks used in other Kraken products (for example Earn or vaults) or as collateral do not count toward the Holding Condition. Those products have their own terms, rates and eligibility. No combined rate is offered or guaranteed.
+
+Section 6: Reward and Approximate Value
+
+6.1 Description
+
+The Promotional Bonus (the “Reward”) is paid in xStocks, not in cash, and credited to your Kraken Account.
+
+6.2 Value
+
+The Reward has no fixed value. It depends on the Exchanged Value and the days held. For illustration only, USD 10,000 of Exchanged Value held from the start of the Promotion Period to the End Time, with all conditions met, earns approximately USD 150 (USD 10,000 × 0.25% × about 6 months), before any change in the market value of the xStocks.
+
+6.3 Reward Conditions and Substitute Reward Right
+
+The Reward is non-transferable, non-assignable and has no cash alternative. If the relevant xStock becomes unavailable, Kraken may pay the Reward in an asset of equivalent value.
+
+6.4 Limits and Changes
+
+The Promotion is subject to budget, inventory and per-asset limits set by Kraken. Kraken may cap, change, suspend or end the Promotion or the Exchange feature at any time. Changes apply to Exchanges made after notice, and Rewards accrued on earlier Exchanges will be paid in accordance with these Terms.
+
+Section 7: Kraken Account and KYC Requirement
+
+You need a Kraken Account in good standing with access to xStocks through PDSL to make an Exchange. To receive a Reward, a participant must, at the time of Reward fulfilment, have:
+
+a Kraken Account in good standing; and
+completed at least Intermediate KYC verification, plus any additional verification required by Kraken or applicable law in the participant’s jurisdiction.
+Section 8: Eligibility
+
+This Promotion is open to natural persons who are: (a) legal residents of an eligible jurisdiction as specified in Section 2; (b) at least 18 years of age (or the age of majority in their jurisdiction, if higher) at the time of the Exchange; (c) not U.S. persons and not located in the United States; (d) owners of the Eligible bStocks, free of encumbrances, having acquired them lawfully; and (e) not employees, officers, directors, agents or contractors of Kraken or its parent companies, subsidiaries, affiliates or promotional agencies, nor immediate family members (spouse, parent, child, sibling) or members of the same household of any such person.
+
+By participating, you represent and warrant that you satisfy all eligibility requirements, that you are not ineligible under applicable law (including sanctions laws), and that your participation is not prohibited by applicable law.
+
+Section 9: Disqualification
+
+Kraken reserves the right to disqualify any participant it determines, in its sole discretion, to have: (a) used fraudulent means to participate; (b) provided false or inaccurate information; (c) used multiple Kraken accounts, accounts operated for others, bots, scripts or automated tools to circumvent the process or gain an unfair advantage; (d) circumvented geographic restrictions, including by misrepresenting their location; (e) abused the Promotion, including through repeated deposit, exchange and withdrawal cycles, or any arrangement designed to earn the Reward without genuinely holding xStocks or to exploit price differences between bStocks and xStocks; (f) violated these Terms, the Kraken Terms of Service or applicable law; or (g) acted in a manner contrary to the spirit of the Promotion.
+
+Kraken may withhold or reverse a Reward from a disqualified participant, to the extent permitted by law.
+
+Section 10: Reward Fulfilment
+
+Rewards are credited automatically to your Kraken Account on the payment date and, where available, shown in your payout view. No separate notification is required. If a Reward cannot be credited (for example because your account is closed or restricted, you fail the KYC requirements in Section 7, or the conditions in these Terms are not met), it is forfeited and no alternative is provided. Kraken’s decisions regarding Reward fulfilment are final to the extent permitted by law.
+
+Section 11: Consents, Data and Privacy
+
+By participating, you consent to the collection and use of your personal information (including your name, email address and Kraken Account ID) for the purposes of administering this Promotion, determining eligibility and fulfilling Rewards, and to its disclosure to service providers and liquidity providers involved in administering and settling Exchanges. You also consent to administrative communications about the Promotion. Participation is not conditional on consenting to marketing communications.
+
+Your personal information will be processed in accordance with Kraken’s Privacy Policy at kraken.com/legal/privacy.
+
+Section 12: Disclaimers and Risk
+
+xStocks. xStocks are tokenized representations of US-listed equities and ETFs that give on-chain price exposure to them. They are not shares. Holding xStocks does not confer ownership of the underlying securities or any shareholder rights, and the benefit of dividends is passed through economically by token rebasing, not as an entitlement. Their value can fall as well as rise, and you may lose some or all of the value you hold.
+
+xStocks are issued by Backed Assets (JE) Limited (a Jersey private limited company) and offered to eligible Kraken customers via Payward Digital Solutions Ltd. (PDSL), a company licensed to conduct digital asset business by the Bermuda Monetary Authority. xStocks are not, nor will they be registered with any local securities regulators. PDSL (Kraken) does not provide investment advice and/or recommendations, and, no communication, through any Kraken App or website or otherwise, should be construed as such. Individual investors should make their own decisions or seek professional independent advice if they are unsure as to the suitability / appropriateness of any investment for their circumstances or needs, including potential tax treatment. Investing in xStocks involves an element of risk. The value of an investment may go down as well as up, and past performance is not a reliable indicator of future results. Not available in the U.S. or to U.S. persons. Geo restrictions apply. Read Kraken’s xStocks Risk Disclosure at kraken.com/legal/xstocks as well as the Base Prospectus and related Final Terms for xStocks at assets.backed.fi/legal-documentation to learn more.
+
+bStocks. bStocks are third-party tokens. Kraken does not issue, control or guarantee them, and their value and features may change.
+
+No advice. Nothing in the Promotion is investment, tax or legal advice or a recommendation to exchange, hold or sell any asset.
+
+Kraken is not responsible for: (a) technical failures, network outages or interruptions affecting deposits, Exchanges or payments, including blockchain network delays or congestion; (b) market disruption or other events beyond its reasonable control, including force majeure; (c) any loss arising from changes in the value of any bStock or xStock; (d) acts or omissions of third parties, including issuers of bStocks; or (e) failure by a participant to provide required information or satisfy eligibility requirements, in each case to the extent permitted by law.
+
+Kraken reserves the right to modify, suspend or terminate this Promotion at any time and for any reason, including if the integrity of the Promotion has been compromised, subject to Section 6.4.
+
+Section 13: Limitation of Liability, Disputes and Governing Law
+
+By participating in this Promotion, you agree to and hereby release and hold harmless Tulip HoldCo Ltd. and its affiliates, officers, directors, employees, and agents (collectively, “Kraken”) from any damage, injury, death, loss, claim, action, demand, or other liability (“Claims”) arising from or related to your participation in this Promotion or your receipt or use of any Reward, regardless of whether such Claims, or knowledge of the facts constituting such Claims, exist at the time of entry or arise at any time thereafter.
+
+TO THE EXTENT PERMITTED BY APPLICABLE LAW: (1) ANY AND ALL DISPUTES, CLAIMS AND CAUSES OF ACTION THAT CANNOT BE RESOLVED BETWEEN YOU AND KRAKEN ARISING OUT OF OR CONNECTED WITH THE PROMOTION WILL BE RESOLVED INDIVIDUALLY, WITHOUT RESORT TO ANY FORM OF CLASS ACTION; (2) ANY AND ALL CLAIMS, JUDGMENTS, AND AWARDS WILL BE LIMITED TO ACTUAL THIRD-PARTY, OUT-OF-POCKET COSTS INCURRED, IF ANY, NOT TO EXCEED TWENTY-FIVE US DOLLARS (USD $25.00). ATTORNEYS’ FEES ARE NOT RECOVERABLE; (3) YOU WAIVE ALL RIGHTS TO SEEK PUNITIVE, INCIDENTAL, CONSEQUENTIAL, OR SPECIAL DAMAGES, OR LOST PROFITS; AND (4) YOUR REMEDIES ARE LIMITED TO A CLAIM FOR MONEY DAMAGES ONLY AND YOU IRREVOCABLY WAIVE ANY RIGHT TO SEEK INJUNCTIVE OR EQUITABLE RELIEF.
+
+Dispute resolution and governing law are governed by the Kraken Terms of Service applicable to you, available at kraken.com/legal/global-terms, including all dispute resolution and governing law provisions contained therein.
+
+The release and limits in this Section apply to the Promotion and the Reward. They do not apply to the Exchange transaction itself, which is governed by the Kraken Terms of Service, or to any liability that cannot be limited by law.
+
+Section 14: Taxes
+
+An Exchange and the receipt of a Reward may be a taxable event in your jurisdiction. All tax obligations arising from participation in this Promotion or receipt of a Reward are your sole responsibility, including any reporting and filings. Kraken does not provide tax advice, so please speak to your own adviser.
+
+Section 15: General Terms
+
+Kraken reserves the right to interpret these Terms in its sole discretion, to the extent permitted by law. Kraken’s decisions are final and binding in all matters relating to this Promotion, to the extent permitted by law. If any provision of these Terms is held invalid or unenforceable, the remaining provisions continue in full force and effect. Failure to enforce a provision is not a waiver. You may not assign your rights. These Terms and the Kraken Terms of Service are the entire agreement on the Promotion, and these Terms prevail on the Promotion if there is a conflict. Void where prohibited.
+
+15.1 Non-Association Disclaimers
+
+This Promotion is not sponsored, endorsed, administered by, or associated with Binance or BTech Holdings Limited, or any of their respective affiliates, subsidiaries or rights-holders. None of them is a party to the Promotion, any Exchange or these Terms, and none has any obligation to you in connection with them. Any claim or dispute relating to this Promotion must be directed to Kraken and not to Binance or BTech Holdings Limited.
+
+Backed Assets (JE) Limited (“BAJE”), the issuer of xStocks, is not a party to the Exchange or these Terms, and its role is limited to the ordinary issuance and redemption of xStocks.
+
+“Binance” and “bStocks” are used solely for descriptive identification purposes and remain the property of their respective owners. Kraken makes no claim to ownership of any such marks.
+
+15.2 Contact
+
+For questions about this Promotion, contact Kraken Support through the Kraken app or website.
+
+Schedule A: Eligible bStocks and xStocks
+Eligible bStock	Exchanged for
+SPCXb	SPCXx
+CRCLb	CRCLx
+MSTRb	MSTRx
+INTCb	INTCx
+NBISb	NBISx
+AMZNb	AMZNx
+ANTb	ANTx
+TSLAb	TSLAx
+COINb	COINx
+AMDb	AMDx
+Create account
+Sign in
+Funciones →
+Comprar criptos
+Vender criptos
+Margin trading
+Futuros perpetuos de criptomonedas
+Trading OTC
+Prime brokerage
+API trading
+Recompensas de staking
+Compras recurrentes
+Kraken Borrow
+Kraken Funded
+Acerca de Kraken →
+Seguridad de Kraken
+Trabaja en Kraken
+Blog de Kraken
+Kraken para desarrolladores
+Programa de afiliados
+Listados de activos
+Estado de Kraken
+Centro de Atención al cliente
+Quejas
+Precios de las criptomonedas →
+Precio de Bitcoin
+Precio de Ethereum
+Precio de Dogecoin
+Precio de Ripple
+Precio de Cardano
+Precio de Solana
+Precio de Litecoin
+Categorías de criptos
+Predicciones de precios
+Convertir criptos →
+BTC a USD
+ETH a USD
+XRP a USD
+BNB a USD
+SOL a USD
+DOGE a USD
+ADA a USD
+TRX a USD
+LTC a USD
+Comprar criptos →
+Compre Bitcoin
+Comprar Ethereum
+Comprar Dogecoin
+Comprar XRP
+Comprar Cardano
+Comprar Solana
+Comprar Litecoin
+Compra acciones →
+Comprar Nvidia
+Comprar Tesla
+Comprar Apple
+Comprar Amazon
+Comprar Palantir
+Comprar Microsoft
+Comprar renta variable tokenizada →
+Comprar NVDAx
+Comprar TSLAx
+Comprar AAPLx
+Comprar SPYx
+Comprar AMZNx
+Educación financiera →
+¿Qué es una criptomoneda?
+¿Qué son los contratos inteligentes?
+¿Qué es Bitcoin?
+Qué es la tokenización
+Mejores aplicaciones de criptomonedas
+Mejores plataformas de intercambio de criptomonedas
+Kraken y Coinbase
+Centro de privacidad
+Aviso de privacidad
+Política de cookies
+No vender/compartir
+Centro de cumplimiento
+Términos de servicio
+Normas de trading en el exchange
+Divulgaciones
+Aviso de privacidad para candidatos
+by PAYWARD
+© 2011–2026 Payward, Inc.
+Trading
+Kraken
+Kraken Pro
+NinjaTrader
+Breakout
+VIP
+API trading
+|
+Servicios
+Payward Services
+xStocks
+CF Benchmarks
+Reap
+|
+Banca
+Krak
+Prime
+OTC
+Custodia
+|
+Gestión de activos
+
+Estos materiales ofrecen únicamente información general y no deben entenderse como asesoramiento sobre inversiones o productos financieros ni como una recomendación o una solicitud para comprar, vender, hacer staking ni mantener ningún criptoactivo, ni para participar en ninguna estrategia de trading específica. Kraken no trabaja ni trabajará para aumentar o disminuir el precio de ningún criptoactivo en particular de los que ofrece. Los mercados de criptoactivos son impredecibles y, por tanto, la inversión en este tipo de activos puede suponer la pérdida de capital. Es posible que la rentabilidad o el incremento del valor de tus criptoactivos estén sujetos a impuestos. Pueden aplicarse restricciones geográficas. Algunos productos y mercados de criptomonedas no están regulados. El estado normativo de Kraken para sus productos y sus servicios difiere según la jurisdicción y es posible que la compensación gubernamental o los sistemas de protección normativa no te protejan. Consulta las divulgaciones legales de cada jurisdicción.

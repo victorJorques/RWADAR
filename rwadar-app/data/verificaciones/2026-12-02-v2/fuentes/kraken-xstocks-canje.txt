@@ -1,0 +1,93 @@
+ xStocks are not available in the U.S. or to U.S. persons. Geo restrictions apply. Read Kraken's xStocks Risk Disclosure and the Base Prospectus and related Final Terms for more information.
+
+Products
+Partner Hub
+News
+Contact
+Back
+
+November 30, 2026
+
+Exchange your bStocks for xStocks
+
+A new way into xStocks on Kraken, with the bonus paid in xStocks.
+
+Eligible Kraken clients can exchange selected bStocks for xStocks at equivalent value at the time, with no spread or fees*, and receive 0.25% per month on the exchanged value, paid in xStocks while they hold.
+
+The offer begins with ten tokenized assets (SPCXx, CRCLx, MSTRx, INTCx, TSLAx, COINx, AMDx, NBISx, AMZNx and ANTx) and runs from November 30, 2026 to May 30, 2027.
+
+There is no minimum amount, and per-exchange limits apply. Clients who want to exchange larger amounts can contact Kraken’s VIP team. The same bonus terms apply.
+
+How the Exchange into xStocks Works
+
+The exchange is available through Kraken on web and mobile:
+
+Deposit: Transfer eligible bStocks from an exchange account or onchain wallet to a Kraken account. Deposited bStocks cannot be traded on Kraken.
+Exchange: Select the bStock in the portfolio, review the xStocks to be received at equivalent value at the time, and confirm. The exchange is completed in full or not at all.
+Hold: Keep the xStocks received in the Kraken account to remain eligible for the bonus.
+Receive the bonus: The bonus is paid monthly in the same xStock received from the exchange, five business days after each month-end. The first payment is expected in early December 2026.
+How the bonus works
+
+The promotional bonus is paid monthly at 0.25% of the value exchanged and prorated for the days the xStocks are held. For example, exchanging $10,000 of eligible bStocks would result in approximately $25 of additional xStocks for each full month of eligible holding.
+
+The bonus applies only to xStocks received through an eligible exchange. xStocks already held, or bought later, are excluded. If any are sold or withdrawn, the bonus stops on those xStocks from that point, and the bonus accrued up to then is still paid. xStocks moved off Kraken and deposited again do not regain eligibility.
+
+More xStocks may be added during the promotion. To read full terms, click here.
+
+*Third-party or network fees may apply.
+
+Eligible customers can exchange bStocks for xStocks of equivalent value at the time. Payward Digital Solutions Ltd. (“PDSL”) buys your bStocks as principal and credits your account with xStocks. Binance, BTech Holdings Limited and BAJE are not parties to the exchange.
+
+Hold the xStocks you receive and earn a promotional bonus of 0.25% a month on your qualifying balance, paid in xStocks after each monthly cutoff. Your first month is pro-rated, and you need to keep at least the amount you exchanged during the full period between cutoffs. The offer runs for 6 months. The bonus is not interest or yield and is not guaranteed.
+
+Availability is subject to change, and PDSL may cap, suspend, change or end the offer at any time. Available in eligible regions only. An exchange is completed only once your bStock deposit has settled on-chain, and PDSL may reverse an exchange if the deposit fails. You can’t reverse a completed exchange, and an exchange may be a taxable event. Tax is your responsibility, so speak to your own advisor. https://www.kraken.com/legal/bstocks-to-xstocks-exchange-offer
+
+xStocks are issued by Backed Assets (JE) Limited (a Jersey private limited company) and offered to eligible Kraken customers via Payward Digital Solutions Ltd. (PDSL), a company licensed to conduct digital asset business by the Bermuda Monetary Authority. xStocks are not, nor will they be registered with any local securities regulators. PDSL (Kraken) does not provide investment advice and/or recommendations, and, no communication, through any Kraken App or website or otherwise, should be construed as such. Individual investors should make their own decisions or seek professional independent advice if they are unsure as to the suitability / appropriateness of any investment for their circumstances or needs, including potential tax treatment. Investing in xStocks involves an element of risk. The value of an investment may go down as well as up, and past performance is not a reliable indicator of future results. Not available in the U.S. or to U.S. persons. Geo restrictions apply. Read Kraken’s xStocks Risk Disclosure at kraken.com/legal/xstocks as well as the Base Prospectus and related Final Terms for xStocks at assets.backed.fi/legal-documentation to learn more.
+
+XSTOCKS TOKENIZED EQUITIES
+
+Setting the benchmark for
+liquidity across global markets.
+See Latest News
+Follow us
+LinkedIn
+X
+Telegram
+Discord
+Products
+Partner Hub
+News
+Contact
+Cookie Preferences
+Terms of Service
+Privacy Policy
+
+This website is provided for informational purposes only. xStocks are not available in the United States or to U.S. persons, and nothing on this website constitutes an offer to sell or a solicitation of an offer to buy any securities in the United States or in any jurisdiction where such offer or sale would be unlawful. xStocks are issued by Backed Assets (JE) Limited (a Jersey private limited company) and offered to eligible Kraken customers via Payward Digital Solutions Ltd. (“PDSL”), a company licensed to conduct digital asset business by the Bermuda Monetary Authority. In the European Union / European Economic Area, xStocks are offered to eligible customers via Payward Europe Digital Solutions (CY) Ltd. (“PEDLS-CY”), a Cyprus investment firm authorized and regulated under MiFID II. xStocks are not registered under the U.S. Securities Act and are not available in the United States or to U.S. persons. xStocks are also not currently available in the United Kingdom or in any other jurisdiction where their offer or distribution would be unlawful or would require regulatory authorization that has not been obtained. Neither PDSL, PEDLS-CY nor their respective affiliates provide investment advice and/or recommendations, and no communication, through any Kraken App or website or otherwise, should be construed as such. Individual investors should make their own decisions or seek professional independent advice if they are unsure as to the suitability / appropriateness of any investment for their circumstances or needs, including potential tax treatment. Investing in xStocks involves an element of risk. The value of an investment may go down as well as up, and past performance is not a reliable indicator of future results. Geo restrictions apply. Read Kraken’s xStocks Risk Disclosure at https://www.kraken.com/legal/xstocks as well as the Base Prospectus and related Final Terms for xStocks at https://assets.backed.fi/legal-documentation to learn more.
+
+by
+
+© 2011–2026 Payward, Inc.
+
+Trading
+Kraken
+Kraken Pro
+NinjaTrader
+Breakout
+VIP
+API Trading
+Services
+Payward Services
+xStocks
+CF Benchmarks
+Reap
+Banking
+Krak
+Prime
+OTC
+Custody
+Asset Management
+Coming Soon
+
+The information contained on this website is for informational purposes only and is not intended to market, offer, or solicit you to buy or sell any financial product directly from us or any of our partners. xStocks are not intended for distribution in the United States, to any US person, or in any other prohibited jurisdiction.
+
+Accept and Continue

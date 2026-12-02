@@ -1,0 +1,303 @@
+{
+  "fecha": "2026-12-02",
+  "nota": "Cambios del radar comprobados el 02/12/2026. Parte de la publicada 2026-12-01.4 (las 183 fuentes de su radar), contrastadas con las capturas de esta mañana (capturar-fuentes.mjs, ya sin agente falso: Chromium con su propio agente y curl con el suyo). 172 pasan solas; 7 se leyeron a mano (abajo) y 4 webs que bloquean a un visitante automático se sustituyen por otra fuente primaria que sí se lee, con el texto del radar ajustado a lo que esa fuente dice.",
+  "fuentes": {},
+  "comprobacionesCambiadas": [
+    {
+      "id": "prypco-mint",
+      "motivo": "El radar dice ahora (alerta y acceso nuevos) que PRYPCO Mint es solo para titulares de Emirates ID; se añade esa frase a lo que la página tiene que seguir diciendo. El resto, igual.",
+      "antes": [
+        "starting from AED 1,000",
+        "Dubai Land Depar"
+      ],
+      "ahora": [
+        "starting from AED 1,000",
+        "Dubai Land Depar",
+        "currently available to Emirates ID holders only"
+      ]
+    }
+  ],
+  "verificacionesManuales": {
+    "paxg-occ": {
+      "motivo": "La captura recibe una respuesta que no es el PDF; con Chromium (sin sesión) el servidor entrega el PDF.",
+      "metodo": "PDF descargado con Chromium (leer.mjs); copia en fuentes/radar-paxg-occ.txt (SHA-256 f21564dc5e73abee56adab8afd8d374932ae3b8e696d4326ff350dcea1d68239, 2026-12-02T10:00:28Z)",
+      "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+      "literales": [
+        "Trust Banks Active As of 10/31/2026",
+        "25379 Paxos Trust Company, National Association"
+      ]
+    },
+    "spiko-regafi-pasaporte-es": {
+      "motivo": "La página de REGAFI pinta sus datos con JavaScript; se lee la API pública de pasaportes salientes del mismo registro.",
+      "metodo": "API pública de REGAFI (prd-banque-passeports-sortants), leída con curl el 02/12/2026 a las 10:00:28 UTC; copia en radar-manual/regafi-spiko-pasaporte-espagne.json (SHA-256 fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6)",
+      "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+      "literales": [
+        "\"type_passeport\": \"Libre prestation de services\"",
+        "\"pays\": \"ESPAGNE\"",
+        "\"date_debut\": \"2026-01-08\""
+      ]
+    },
+    "colb-web": {
+      "motivo": "La captura se quedó con la portada a medio cargar; leída otra vez con Chromium y el texto completo.",
+      "metodo": "Página leída con Chromium (leer.mjs, texto completo); copia en fuentes/radar-colb-web.txt (SHA-256 0ba1c71f4a90a6677aa5560a5d2ec46d63ae59fcfe5208a98d96c5776a769294, 2026-12-02T10:00:18Z)",
+      "url": "https://www.colb.finance/",
+      "literales": [
+        "registered financial intermediary under Swiss law",
+        "member of ARIF",
+        "Pre-IPO opportunities"
+      ]
+    },
+    "bondea-duk": {
+      "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+      "metodo": "Página leída con Chromium (leer.mjs, texto completo); copia en fuentes/radar-bondea-duk.txt (SHA-256 816a14fd8722d89c147ce1f3c499cf7e8bb31ceabe2d113410dfce1c8945d14b, 2026-12-02T10:00:13Z)",
+      "url": "https://bondea.lt/lt/duk",
+      "literales": [
+        "Axiology DLT",
+        "Minimali investavimo suma „Bondea“ platformoje yra 500 arba 1000 EUR"
+      ]
+    },
+    "tribe-web": {
+      "motivo": "La respuesta del mínimo está plegada; leída con Chromium y el texto completo.",
+      "metodo": "Página leída con Chromium (leer.mjs, texto completo); copia en fuentes/radar-tribe-web.txt (SHA-256 b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1, 2026-12-02T10:00:08Z)",
+      "url": "https://tribeinvest.co/",
+      "literales": [
+        "can be from as little as AED 2,000"
+      ]
+    },
+    "hausera-c16-emision": {
+      "motivo": "Mismo documento; hoy la extracción del texto da «no Registro 251» en lugar de «nº Registro 251» (el símbolo º sale como «o»). Dice lo mismo.",
+      "metodo": "Documento leído con Chromium (visor público de Google Drive); copia en fuentes/radar-hausera-c16-emision.txt (SHA-256 189703abaf7cc7351ec485d2e4467ce4047c73b438a038d0200db4fd4bce39c0, 2026-12-02T09:59:38Z)",
+      "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+      "literales": [
+        "no es considerado un folleto informativo",
+        "Entidad Responsable Inscripción y Registro (ERIR) Ursus-3 Capital AV, S.A (no Registro 251)"
+      ]
+    },
+    "courtyard-web": {
+      "motivo": "La web responde 403 a Chromium y a curl; se leyó con WebFetch (lector web, sin sesión ni agente falso), que devuelve el texto sin copia local.",
+      "metodo": "WebFetch el 02/12/2026 hacia las 10:02 UTC (HTTP 200)",
+      "url": "https://courtyard.io/",
+      "literales": [
+        "Popular Packs",
+        "Ship and vault directly from eBay, PWCC, & PSA"
+      ]
+    }
+  },
+  "sustituciones": {
+    "alterna-ofertas": {
+      "motivo": "app.alterna-z.com responde 403 a Chromium, a curl y a WebFetch; su web corporativa (alterna-z.com) enseña hoy las ofertas y el registro.",
+      "nueva": {
+        "id": "alterna-web",
+        "tipo": "empresa",
+        "titulo": "ALTERNA · Web (ofertas y datos de la gestora)",
+        "url": "https://alterna-z.com/"
+      },
+      "lectura": {
+        "http": 200,
+        "horaUtc": "2026-12-02T10:03:37Z",
+        "archivo": "fuentes/alterna-web.txt",
+        "sha256": "b5c8422b1202fb3c6061ac0a18fed392bbdd0ad79af24d80b1aa2989e649d506"
+      },
+      "comprobaciones": [
+        "三井物産株式会社 第1回個人向け無担保セキュリティトークン社債",
+        "仮申込受付中",
+        "2027年1月5日に決定",
+        "関東財務局長（金商）第3277号",
+        "日本非居住者のお客様は口座開設できません"
+      ]
+    },
+    "liqi-ofertas": {
+      "motivo": "tokens.liqi.com.br responde 403 a Chromium, a curl y a WebFetch; su web corporativa (www.liqi.com.br) sí se lee.",
+      "nueva": {
+        "id": "liqi-web",
+        "tipo": "empresa",
+        "titulo": "Liqi · Web corporativa",
+        "url": "https://www.liqi.com.br/"
+      },
+      "lectura": {
+        "http": 200,
+        "horaUtc": "2026-12-02T10:03:42Z",
+        "archivo": "fuentes/liqi-web.txt",
+        "sha256": "473fb3aa80380dc720ef46b56e3dfbfcae1032c0584d9afebd1aa0933fb35482"
+      },
+      "comprobaciones": [
+        "Liqi lança stablecoin BRLD",
+        "Investimentos em tokens agora ficam em tokens\\.liqi\\.com\\.br",
+        "Captação via marketplace da Liqi",
+        "Infraestrutura regulada pela CVM e Banco Central"
+      ]
+    },
+    "centrifuge-web": {
+      "motivo": "centrifuge.io y docs.centrifuge.io responden 403 a Chromium, a curl y a WebFetch; se usa el README de su repositorio público del protocolo.",
+      "nueva": {
+        "id": "centrifuge-github",
+        "tipo": "documentacion",
+        "titulo": "Centrifuge · Repositorio público del protocolo (README)",
+        "url": "https://raw.githubusercontent.com/centrifuge/protocol/main/README.md"
+      },
+      "lectura": {
+        "http": 200,
+        "horaUtc": "2026-12-02T10:03:46Z",
+        "archivo": "fuentes/centrifuge-github.txt",
+        "sha256": "c2e44f1935ac221c21d456914dcce8be4f6b2337285c1869368c41cd5a749fe2"
+      },
+      "comprobaciones": [
+        "open-source, decentralized protocol for tokenizing and distributing financial products",
+        "from permissioned investment funds to freely tradable tokenized assets",
+        "currently live on \\[11 blockchains\\]"
+      ]
+    },
+    "digift-web": {
+      "motivo": "digift.io responde 403 a Chromium, a curl y a WebFetch; se usa su comunicado oficial más reciente con su ficha («About DigiFT»).",
+      "nueva": {
+        "id": "digift-comunicado-hines",
+        "tipo": "empresa",
+        "titulo": "DigiFT · Comunicado con Hines (03/02/2026)",
+        "url": "https://www.prnewswire.com/news-releases/digift-collaborates-with-hines-to-bring-tokenized-access-to-institutionalquality-global-real-estate-302678381.html"
+      },
+      "lectura": {
+        "http": 200,
+        "horaUtc": "2026-12-02T10:03:51Z",
+        "archivo": "fuentes/digift-comunicado-hines.txt",
+        "sha256": "ac906e0e4a5ba25ca0c7946580ab372125c3316c851e544944b034f3332af1df"
+      },
+      "comprobaciones": [
+        "DigiFT, a regulated digital asset exchange for institutional-grade real-world assets",
+        "Available exclusively to Accredited Investors, Professional Investors, and Institutional Investors",
+        "regulated by the Monetary Authority of Singapore \\(MAS\\) and the Hong Kong Securities and Futures Commission \\(SFC\\)",
+        "provides licensed issuance, distribution, and secondary market infrastructure"
+      ]
+    }
+  },
+  "retiradas": {},
+  "plataformas": {
+    "alterna": {
+      "estadoOperativo": {
+        "estado": "observada",
+        "detalle": "Su web enseña en pre-solicitud el primer bono digital para particulares de Mitsui & Co.; el tipo de interés y la calificación se fijan el 05/01/2027. La lista de su app no se dejó leer el 02/12/2026.",
+        "fuentes": [
+          "alterna-web"
+        ]
+      },
+      "licenciaRegistro": {
+        "estado": "no_verificable",
+        "detalle": "La web dice que Mitsui & Co. Digital Asset Management está registrada como intermediario financiero en Japón (n.º 3277 de la Oficina de Finanzas de Kanto). No lo hemos comprobado en el registro del supervisor japonés.",
+        "fuentes": [
+          "alterna-web"
+        ]
+      },
+      "acceso": {
+        "estado": "confirmado_condicionado",
+        "detalle": "Su web dice que no abre cuenta a quien no resida en Japón ni a menores de 18 años; web y documentos solo en japonés.",
+        "fuentes": [
+          "alterna-web"
+        ]
+      },
+      "alertasCriticas": [
+        {
+          "codigo": "fuera_ue",
+          "detalle": "Productos japoneses, sin folleto ni KID europeos; la CNMV no los supervisa.",
+          "fuentes": [
+            "alterna-web"
+          ]
+        }
+      ]
+    },
+    "liqi": {
+      "estadoOperativo": {
+        "estado": "observada",
+        "detalle": "Su web presenta su sociedad de titulización, la captación en su propio mercado de tokens y su moneda estable BRLD. La lista de ofertas (tokens.liqi.com.br) no se dejó leer el 02/12/2026.",
+        "fuentes": [
+          "liqi-web"
+        ]
+      },
+      "licenciaRegistro": {
+        "estado": "no_verificable",
+        "detalle": "Su web dice ser una infraestructura regulada por la CVM y el Banco Central de Brasil. No lo hemos comprobado en sus registros.",
+        "fuentes": [
+          "liqi-web"
+        ]
+      },
+      "acceso": {
+        "estado": "no_verificable",
+        "detalle": "Web en portugués y en reales; no publica si admite inversores que no residan en Brasil.",
+        "fuentes": [
+          "liqi-web"
+        ]
+      },
+      "alertasCriticas": [
+        {
+          "codigo": "fuera_ue",
+          "detalle": "Emisiones brasileñas en reales, sin folleto ni KID europeos; la CNMV no las supervisa.",
+          "fuentes": [
+            "liqi-web"
+          ]
+        }
+      ]
+    },
+    "centrifuge": {
+      "estadoOperativo": {
+        "estado": "observada",
+        "detalle": "Su repositorio público describe el protocolo Centrifuge para tokenizar y distribuir productos financieros, activo en 11 redes según el propio repositorio. Su web no se dejó leer el 02/12/2026 (bloqueo anti-bots).",
+        "fuentes": [
+          "centrifuge-github"
+        ]
+      },
+      "licenciaRegistro": {
+        "estado": "no_verificable",
+        "detalle": "Centrifuge es un protocolo de infraestructura; su web y sus términos legales no se dejaron leer el 02/12/2026 (bloqueo anti-bots), así que no hemos podido volver a comprobar lo que dicen sobre licencias.",
+        "fuentes": [
+          "centrifuge-github"
+        ]
+      },
+      "acceso": {
+        "estado": "no_verificable",
+        "detalle": "La disponibilidad depende de cada fondo: el protocolo sirve tanto para fondos con permisos como para tokens de libre negociación. El 02/12/2026 no pudimos volver a leer sus términos.",
+        "fuentes": [
+          "centrifuge-github"
+        ]
+      },
+      "alertasCriticas": [
+        {
+          "codigo": "protocolo_no_emisor",
+          "detalle": "Centrifuge es el protocolo, no el emisor: la licencia que pueda tener el vehículo de un fondo no es de Centrifuge. Revisa en cada fondo el emisor, la jurisdicción y el documento de la oferta.",
+          "fuentes": [
+            "centrifuge-github"
+          ]
+        }
+      ]
+    },
+    "digift": {
+      "estadoOperativo": {
+        "estado": "observada",
+        "detalle": "Dice ofrecer emisión, distribución y mercado secundario de activos tokenizados; en su comunicado del 03/02/2026 anunció con Hines el acceso tokenizado a un fondo inmobiliario global. Su web no se dejó leer el 02/12/2026 (bloqueo anti-bots).",
+        "fuentes": [
+          "digift-comunicado-hines"
+        ]
+      },
+      "licenciaRegistro": {
+        "estado": "no_verificable",
+        "detalle": "Dice estar regulada por la MAS de Singapur y por la SFC de Hong Kong; no lo hemos comprobado en sus registros.",
+        "fuentes": [
+          "digift-comunicado-hines"
+        ]
+      },
+      "acceso": {
+        "estado": "confirmado_condicionado",
+        "detalle": "Según su comunicado, sus productos son solo para inversores acreditados, profesionales o institucionales.",
+        "fuentes": [
+          "digift-comunicado-hines"
+        ]
+      },
+      "alertasCriticas": [
+        {
+          "codigo": "no_minorista",
+          "detalle": "No es para particulares: solo inversores acreditados, profesionales o institucionales.",
+          "fuentes": [
+            "digift-comunicado-hines"
+          ]
+        }
+      ]
+    }
+  }
+}

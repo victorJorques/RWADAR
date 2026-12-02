@@ -1,0 +1,112 @@
+Novinky
+Tiskové centrum
+O nás, kontakty
+Co je CDCP
+Kontakty
+Zaměstnání
+CS
+Můj depozitář
+Rezervujte si schůzku
+Široká veřejnost
+Obecné informace pro širokou veřejnost
+Služby pro širokou veřejnost
+Výkon práv akcionářů (SRD)
+Státní správa
+Obecné informace pro uživatele z řad státní správy
+NOTÁŘI
+Smlouvy a informační příručky pro notáře
+Služby pro notáře
+SOUDY A STÁTNÍ ZASTUPITELSTVÍ
+Smlouvy a informační příručky pro soudy a státní zastupitelství
+Služby pro soudy a státní zastupitelství
+INSOLVENČNÍ SPRÁVCI A LIKVIDÁTOŘI
+Smlouvy a informační příručky pro insolvenční správce a likvidátory
+Služby pro insolvenční správce a likvidátory
+OSTATNÍ
+Smlouvy a informační příručky pro ostatní uživatele z řad státní správy
+Služby pro ostatní uživatele z řad státní správy
+Účastníci
+Obecné informace pro účastníky
+Vypořádání
+Seznam účastníků
+Pravidla, smlouvy a metodiky pro účastníky
+Služby pro účastníky
+Emitenti
+Vstup do Můj depozítář
+OBECNÉ INFORMACE O ZAKNIHOVÁNÍ
+Kroky vedoucí k zaknihování
+Poplatky emitenta
+Doplňující informace
+SLUŽBY PRO EMITENTY A ADMINISTRÁTORY
+Služby online v aplikaci Můj Depozitář
+Vstup do Můj Depozitář
+DOKUMENTY
+Smluvní dokumentace
+Příručka pro emitenty a administrátory
+Videonávody
+PŘIKAZY JINÝCH OSOB
+Příkazy jiných osob ve vztahu k emisi
+Vstup do Můj Depozitář
+DLT
+Vstup do DLT
+EMITENT
+Informace o zaknihování v DLT
+Vstup do Můj depozitář
+DLT EVIDENCE
+Projekt
+Technologie
+Učastníci DLT
+MAJITEL
+Informace o majetkovém účtu v DLT
+Vypořádaní převodů
+Vstup do CDCP DLT
+DOKUMENTY
+Předpisy
+Parametry systému
+Bezpečnost
+LEI
+Služby LEI (přidělení, prodloužení...)
+Další informace o LEI
+Novinky
+Dva roky DLT evidence: Centrální depozitář eviduje cenné papíry za půl miliardy korun. Jeho technologii využila i ČNB
+23. 11. 2026 15:33
+Dva roky DLT evidence: Centrální depozitář eviduje cenné papíry za půl miliardy korun. Jeho technologii využila i ČNB
+
+DLT evidence Centrálního depozitáře cenných papírů (CDCP) má za sebou dva roky fungování. Od svého spuštění 18. listopadu 2024 se rozrostla na 48 emisí cenných papírů v celkové nominální hodnotě přibližně půl miliardy korun. Významným milníkem bylo také nedávné využití této infrastruktury Českou národní bankou, která jejím prostřednictvím otestovala vydání a vypořádání vlastních tokenizovaných dluhopisů.
+
+Centrální depozitář se v roce 2024 stal prvním centrálním depozitářem v Evropské unii, který získal povolení k provozování DLT vypořádacího systému podle evropského nařízení o DLT pilotním režimu. Nová evidence umožňuje vydávání, vedení a vypořádání cenných papírů s využitím technologie distribuovaného registru. Její výhodou je zejména rychlost, nižší administrativní náročnost a možnost vypořádání transakcí nepřetržitě, tedy 24 hodin denně, sedm dní v týdnu.
+
+„Před dvěma lety jsme spouštěli technologii, která byla na evropském kapitálovém trhu novinkou. Dnes v ní evidujeme téměř padesát emisí a využila ji i Česká národní banka. To považuji za důležité potvrzení, že DLT není jen technologickým experimentem, ale může se stát běžnou součástí infrastruktury kapitálového trhu. Český trh má v této oblasti náskok a chceme jej dále rozvíjet, tak jak nám to postupně evropská a tuzemská regulace dovolí“ říká [nombre retirado], generální ředitel Centrálního depozitáře cenných papírů.
+
+Z celkových 48 emisí vedených v DLT evidenci tvoří pět dluhopisové emise. Technologie přitom nachází uplatnění i za hranicemi České republiky. Třináct evidovaných emisí pochází ze Slovenska a patnáct emisí je denominováno v eurech. V současnosti se připravuje zaknihování dalších čtyř emisí. Služby DLT evidence využívají mimo jiné crowdfundingové platformy Crowdberry, Roier nebo Fundster.
+
+Významným krokem pro další rozvoj DLT infrastruktury bylo její nedávné využití Českou národní bankou. Ta v rámci svého inovačního projektu ČNB Lab vydala tokenizované dluhopisy a otestovala jejich převody, nákup a prodej proti platbě, i repo operace.
+
+DLT technologie otevírá nové možnosti nejen finančním institucím, ale také firmám hledajícím efektivnější způsob vydávání a správy cenných papírů. Vedle dluhopisů může sloužit například pro evidenci akcií nebo zaměstnaneckých akciových programů. Centrální depozitář chce proto v dalších letech pokračovat v rozšiřování jejího využití na českém i zahraničním trhu pro další typy cenných papírů a digitálních aktiv, vypořádání proti stablecoinům nebo tokenizovaným penězům či propojení s dalšími blockchainy a DLT systémy.
+
+Více informací naleznete na internetových stránkách centrálního depozitáře www.cdcp.cz v kapitole DLT.
+
+Spočítejte si poplatky pro české cenné papíry díky naší kalkulačce.
+Přejít na kalkulačku
+Dokumenty
+Předpisy a pravidla společnosti
+Statistiky
+Technické informace
+Popis komunikačních rozhraní Můj depozitář
+Popis číselníků
+Informační soubory
+Odkazy
+BCPP
+PXE
+Jsme členem:
+Obsah stránek: 2023 Centrální depozitář cenných papírů, a.s.
+Právní informace
+Nastavení cookies
+Ochrana osobních údajů a nastavení cookies
+Kontakty
+Aby se vám web dobře používal (Souhlas s cookies)
+Pro co nejpohodlnější používání webu potřebujeme váš souhlas se zpracováním souborů cookies.
+Souhlas udělíte kliknutím na tlačítko "Povolit vše".
+Povolit vše
+Nastavit
+Odmítnout vše

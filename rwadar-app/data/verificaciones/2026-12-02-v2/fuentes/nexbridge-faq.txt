@@ -1,0 +1,248 @@
+Inicio
+OTC
+Emisiones
+Marco Legal
+Contacto
+Ingreso OTC
+FAQ
+
+Respuestas simples a preguntas complejas.
+
+Todo lo que necesita para entender cómo funciona NEXBRIDGE — desde la claridad regulatoria hasta el acceso del inversor. Encuentre respuestas claras sobre nuestro modelo, los tipos de activos y la infraestructura blockchain.
+
+¿Quiénes somos?
+¿Qué es NEXBRIDGE?
+NEXBRIDGE es un emisor regulado de activos digitales estructurados con un diseño similar a un ETF, basados en reglas publicadas y emitidos de forma nativa en la Liquid Network de Bitcoin por Blockstream, una capa de nivel institucional diseñada para los mercados de capitales.
+
+Diferenciador clave. Las emisiones de NEXBRIDGE están reguladas a nivel de token, no solo a nivel del “envoltorio”. Cada token se emite con una hoja de términos pública en forma de un Documento de Información Relevante (RID) que define claramente las comisiones, reglas, riesgos y derechos de los inversores, y recibe un número de registro dedicado disponible en el registro público de emisiones (Archivo de Emisiones de la CNAD).
+
+En paralelo, NEXBRIDGE está preparando listados selectivos en plataformas de negociación y exchanges centralizados (CEX) para ampliar el acceso al mercado y aportar liquidez adicional. Una de nuestras emisiones ya está disponible en Bitfinex Securities (Admisión a Negociación en Bitfinex | Resumen de la Oferta USTBL), y se anunciarán exchanges adicionales en el sitio web de NEXBRIDGE (Emisiones de Activos Digitales | Tokenización Regulada de NEXBRIDGE) a medida que se finalicen nuevos listados.
+¿Cómo se comparan los tokens de NEXBRIDGE con los ETF?
+Porque —similar a los ETF en TradFi— nuestros tokens están diseñados para seguir el mercado de referencia bajo reglas claras y publicadas. En la práctica para los inversores:
+
+
+● Transparencia. Un mecanismo documentado de re-escalado mantiene el token alineado con su referencia; la metodología se divulga en el RID (hoja de términos) público.
+● Precios “lo que ves es lo que obtienes”. Las comisiones están incorporadas y publicadas por adelantado; la ejecución está estructurada para minimizar el slippage y que el comportamiento del token coincida con las reglas declaradas.
+● Suscripciones/redenciones justas. El mercado primario OTC fija precios al NAV (T+1) para evitar el arbitraje temporal y proteger a los tenedores existentes.
+● Calidad de mercado por diseño. Listados secundarios selectivos en CEX complementan el OTC, ayudando a mantener una oferta permanente y precios cercanos al NAV.
+● Claridad regulatoria. Regulación a nivel de token y un RID público que detalla comisiones, reglas, riesgos y derechos de los inversores.
+● Prueba de Reservas. Respaldo verificable y auditado de los activos que refuerza el vínculo entre el token y sus activos de referencia.
+● Rieles de liquidación institucionales. Emisión nativa en la Liquid Network de Bitcoin para funciones de mercados de capitales (velocidad de liquidación, confidencialidad); acceso multichain opcional vía “envoltorios” cuando se busca mayor liquidez.
+● Enfoque en liquidez. Las decisiones de diseño (OTC + CEX selectivos, reglas estandarizadas y flujos claros de emisión/redención) apuntan a una liquidez profunda y continua y a una mayor participación de mercado.
+¿Cómo garantizan transparencia en precios y desempeño?
+● Mecanismo de re-escalado documentado. Mantiene el token alineado con su(s) activo(s)/índice de referencia según lo definido en el RID público, evitando derivas artificiales que pueden aparecer en modelos que simplemente mintean al precio spot.
+● Comisiones están incorporadas y totalmente divulgadas en el Documento de Información Relevante (RID) — sin costos ocultos.
+● Mercado primario (Desk OTC). Los procesos están diseñados para minimizar el slippage y ofrecer best execution alrededor del NAV.
+● Mercados secundarios (CEX). Aunque los libros de órdenes son externos, apoyamos la integridad de precios mediante:
+a) publicar el NAV oficial diario en nuestro sitio web (Emisiones de Activos Digitales | Tokenización Regulada de NEXBRIDGE),
+b) trabajar con market makers profesionales con KPI de spread/profundidad para ayudar a mantener una oferta/demanda permanente, y
+c) habilitar suscripciones/redenciones en el mercado primario a/en torno al NAV, lo cual ancla de forma natural los precios secundarios hacia el NAV.
+● Principio: “lo que ves es lo que obtienes”. Reglas claras, costos divulgados y flujos alineados entre primario/secundario reducen derivas ocultas entre el precio del token y la referencia subyacente.
+¿Qué es Best Execution?
+Best Execution es el compromiso y la política de NEXBRIDGE para obtener el mejor resultado posible en las órdenes de los clientes, en línea con las leyes aplicables y con nuestra Política de Best Execution interna. Actuamos con diligencia, pericia y cuidado, buscando el equilibrio óptimo entre los factores de ejecución relevantes, incluyendo precio, costos/comisiones totales, velocidad, probabilidad de ejecución y liquidación, tamaño, naturaleza de la orden y otras consideraciones divulgadas en nuestra política.
+
+Esto aplica a nuestro Desk OTC (funcionalidad de la plataforma) y a cualquier venue externo que utilicemos (p. ej., CEX y otras plataformas de negociación) al enrutar o facilitar la ejecución. En el Desk OTC, las órdenes de los clientes se gestionan normalmente mediante un flujo de trabajo de RFQ (solicitud de cotización) para evidenciar descubrimiento de precios y resultados de Best Execution, respaldados por cotizaciones con marca de tiempo y controles procedimentales. Periódicamente monitoreamos, revisamos y mejoramos nuestros arreglos de ejecución, y gestionamos posibles conflictos de interés bajo la supervisión de Cumplimiento.
+¿Por qué construir sobre Liquid Network (tecnología de Bitcoin)?
+Emitimos de forma nativa en una capa basada en Bitcoin orientada a los mercados de capitales porque, junto con nuestras políticas de emisión y un marco legal específico para activos digitales, permite:
+
+
+● Garantía anclada a Bitcoin: Bitcoin es ampliamente considerada la blockchain más segura, y la capa elegida se ancla a Bitcoin, beneficiándose de su infraestructura probada en batalla y su auditabilidad, mientras aplica una finalidad basada en federación apropiada para flujos de mercados de capitales.
+● Controles basados en políticas para emisión regulada (acuñación/quema gobernada, whitelisting de direcciones, restricciones de transferencia) implementados mediante nuestro marco y reglas de programa.
+● Liquidación predecible y eficiente, adecuada para flujos primarios/secundarios y operaciones institucionales.
+● Un modelo de seguridad maduro y amplia familiaridad institucional con la infraestructura, custodia y herramientas de Bitcoin.
+● Capacidades de transacciones confidenciales (donde estén soportadas) que limitan la filtración de información y ayudan a reducir riesgos de manipulación de mercado/front-running, preservando la verificabilidad a nivel de emisión.
+
+
+Para más información sobre el ecosistema de Liquid Network, visite https://liquid.net.
+¿Sus tokens son multichain?
+La emisión canónica se realiza sobre tecnología Bitcoin y actúa como la única fuente de verdad para el suministro, los controles y la redención.
+Cuando un acceso más amplio aporte valor real, podremos introducir “wrappers” de acceso en otras cadenas en el futuro. Si/cuando se ofrezcan, estos:
+
+
+● Reflejarán las mismas reglas y economía definidas en el RID.
+● Serán 1:1 con el suministro canónico bajo acuñación/quema gobernada.
+● Liquidarán y redimirán de vuelta a la cadena canónica para preservar la integridad.
+¿Qué es BTCfi y cómo encaja NEXBRIDGE?
+BTCfi es el desarrollo de mercados y servicios construidos sobre rieles de Bitcoin. El papel de NEXBRIDGE es emitir activos digitales regulados en una capa basada en Bitcoin (Liquid Network) y proporcionar los mecanismos —emisión primaria basada en NAV, rieles de liquidación, colateralización y programas de liquidez— que permiten que esos activos funcionen de manera predecible.
+¿Cómo está regulado NEXBRIDGE? ¿Qué permisos cubren emisión y distribución?
+Debidamente autorizados por la Comisión Nacional de Activos Digitales (CNAD) de El Salvador, bajo el número de registro EAD-0005. Cada emisión realizada por NEXBRIDGE recibe un número de registro único del regulador (por ejemplo, USTBL: AD-00004). Operamos dentro de marcos reconocidos y adoptamos estándares de primer nivel más allá de los requisitos locales mínimos. El alcance incluye:
+
+
+● Licencia de emisor: Los emisores, incluidos aquellos que emiten stablecoins, pueden realizar ofertas públicas reguladas por la Ley de Emisión de Activos Digitales de El Salvador; y
+● Permisos de distribución: Intercambiar activos digitales por dinero fiduciario o equivalente o por otros activos digitales, ya sea utilizando capital propio o de terceros; colocar activos digitales en plataformas o billeteras digitales; y promover, estructurar y administrar todo tipo de productos de inversión en activos digitales.
+● Consulte nuestras licencias y divulgaciones aquí:
+a) Emisor: https://cnad.gob.sv/issuers/.
+b) DASP: https://cnad.gob.sv/public-registry/digital-assets-service-provider/.
+¿Cómo ejecutan Proof of Reserve (PoR) para sus tokens?
+● Fase 1 (actual): Prueba de Reservas (PoR) mensual por Grant Thornton sobre nuestras emisiones (atestaciones independientes sobre reservas y conciliaciones).
+● Fase 2 (en curso): PoR híbrida — continuar con la atestación mensual más verificación automática on-chain (cuentas de custodia, direcciones en blockchain, saldos en exchanges).
+¿Quién salvaguarda los activos subyacentes? ¿Qué controles aplican a las reservas?
+Las reservas subyacentes que respaldan cada emisión se mantienen con custodios independientes y regulados.
+
+
+● Custodia de reservas: cuentas segregadas y específicas por emisión en custodios externos regulados, con políticas claras de gestión de activos por emisión según se describe en el Documento de Información Relevante (RID).
+● Controles: doble control (maker-checker) sobre NAV, acuñación/quema, suscripciones/redenciones; segregación de funciones; aprobaciones documentadas con registros con marca de tiempo.
+● Verificación diaria: conciliaciones entre cuentas bancarias, wallets en custodia, el libro oficial de operaciones y la blockchain para garantizar una correspondencia 1:1 entre reservas y oferta en circulación.
+● Aseguramiento independiente: atestaciones mensuales de Prueba de Reservas (PoR), con verificaciones híbridas on-chain a medida que se despliegan.
+● Dónde leer los detalles: consulte el RID de cada emisión para conocer la política de reservas, cut-offs y SLA.
+¿Dónde se guardan mis tokens?
+Tus tokens se mantienen ya sea en autocustodia (tu wallet aprobada) o bajo custodia de un exchange (donde estén listados).
+
+
+● Autocustodia: puedes retirar a direcciones en whitelist (p. ej., Blockstream Green/Jade) aprobadas en tu perfil.
+● Custodia en exchange: los tokens pueden mantenerse en CEX regulados que listen la emisión; aplican las políticas de seguridad y retiro del venue.
+● Transferencias y whitelisting: las transferencias solo se permiten entre direcciones aprobadas para reducir el fraude y cumplir con la normativa.
+¿Qué es el whitelisting y por qué se requiere?
+El whitelisting es el proceso de vincular direcciones de wallet aprobadas a tu perfil de inversor para que los activos digitales regulados solo puedan moverse entre endpoints autorizados.
+
+Dónde aplica
+
+
+● Tokens regulados de NEXBRIDGE (flujos primarios y secundarios).
+● Desk OTC: usado para la liquidación de suscripciones/redenciones.
+● Exchanges: usado para depósitos/retiros de tokens regulados (el exchange coordina la aprobación de direcciones con el emisor).
+
+Cómo funciona
+
+
+● Autocustodia: proporcionas tus direcciones de Green/Jade (u otras aprobadas) durante el onboarding; una vez aprobadas, se agregan a tu allow-list.
+● Custodia en exchange: tu dirección de depósito del exchange se aprueba automáticamente como parte del onboarding del venue con el emisor.
+● Controles: las transferencias de tokens regulados se restringen a direcciones en whitelist; los destinos no aprobados se bloquean.
+¿Dónde encuentro información sobre riesgos de inversión?
+Cada emisión de NEXBRIDGE cuenta con una Hoja de Términos Pública (Documento de Información Relevante – RID) publicada en el sitio web de NEXBRIDGE. El RID incluye la Divulgación Oficial de Riesgos, junto con las reglas del producto, las comisiones y los derechos de los inversores.
+Para obtener la información más precisa y completa, consulta el RID de la emisión específica antes de suscribirte o negociar, disponible en NEXBRIDGE's website Digital Asset Issuances | NEXBRIDGE Regulated Tokenization
+¿Qué es DeFIDR y lo están considerando?
+DeFIDR (DeFi Depository Receipt) es un concepto similar a los ADR para recibos on-chain con derechos legales. Es estratégicamente interesante para instituciones, pero legalmente complejo. Nuestro enfoque a corto plazo sigue siendo la exposición tipo ETF (seguimiento de desempeño, regulación a nivel de token), mientras estudiamos DeFIDR como una opción a más largo plazo cuando se desean derechos de propiedad plenos.
+¿Qué puedes comprar?
+¿Qué es USTBL?
+USTBL es nuestro activo digital de renta fija de corto plazo (exposición tipo Treasury) emitido sobre infraestructura de Bitcoin. Ofrece un rendimiento transparente e integrado (mantener = rendimiento) y actúa como referencia, ancla de liquidez y bloque de construcción para productos estructurados.
+¿Qué productos ofrece NEXBRIDGE — ahora y próximamente?
+● Ahora: USTBL (exposición de renta fija de corto plazo, on-chain) www.ustbl.io
+● Próximamente: Acciones tokenizadas; renta fija innovadora (p. ej., cupón garantizado + exposición opcional a BTC con descuento); y emisión de acciones nativa, on-chain y de largo plazo.
+● A la medida: Activos digitales personalizados para instituciones (exposiciones simétricas/complejas, estructuras derivadas/híbridas), emitidos de forma privada o pública según el mandato.
+¿Por qué USTBL es más que “solo colateral”?
+Puede ser la referencia de renta fija on-chain (referencia libre de riesgo), una vía para que las instituciones reduzcan el riesgo de su exposición sin salir del ecosistema de activos digitales, un ancla de liquidez para la formación de mercado/préstamos y una base para notas estructuradas, todo mientras paga un rendimiento claro e integrado a los tenedores.
+¿Cómo puedes comprar?
+¿Quién puede acceder hoy a los activos de NEXBRIDGE?
+El acceso depende del canal de distribución (OTC vs. exchange), la jurisdicción y la elegibilidad del inversor para cada emisión.
+
+Mercado primario — Desk OTC (hoy)
+
+
+● Quién: principalmente inversores profesionales e institucionales (p. ej., fondos, bancos, brókers, family offices, corporativos, market makers).
+● Requisitos: KYC/AML, elegibilidad del inversor (según lo definido en el RID/régimen) y whitelisting de direcciones de liquidación.
+● Cómo te suscribes/redimes: a valor justo (NAV) bajo los procedimientos del RID.
+
+Mercado secundario — Plataformas de negociación y CEX (despliegue por fases)
+
+
+● Quién: usuarios autogestionados en jurisdicciones elegibles, sujetos al KYC y a las normas locales de cada venue.
+● Disponibilidad: los listados son selectivos y específicos por jurisdicción; mantenemos una lista actualizada de venues aquí: Términos y Condiciones.
+● Cómo operas: en el libro de órdenes del venue; los depósitos/retiros de tokens regulados usan whitelisting coordinado por el exchange.
+
+Notas generales
+
+
+● La jurisdicción importa: algunos países están restringidos (p. ej., Personas de EE. UU. y regiones sancionadas); revisa los Términos y Condiciones (Enlace) para más información.
+● Reglas por emisión: elegibilidad, cut-offs y límites pueden variar según el producto; consulta siempre la Hoja de Términos Pública (RID) de la emisión específica.
+● Autocustodia: admitida mediante wallets aprobadas (p. ej., Green/Jade) una vez en whitelist; la custodia en exchange también está disponible donde esté listado.
+¿Cómo funciona el onboarding con el Desk OTC?
+Desk OTC (mercado primario)
+
+
+● KYC/AML y elegibilidad: completa la verificación (individual o corporativa), según lo requiera el RID de la emisión.
+● Whitelisting: registra tu dirección de liquidación (autocustodia Green/Jade o una dirección de depósito de un exchange aprobado).
+● Configuración de cuenta: firma los términos OTC y recibe los contactos del desk y los horarios de cut-off.
+● Listo: suscríbete/redime a NAV a través del Desk OTC bajo los procedimientos descritos en el RID.
+
+Exchanges (mercado secundario)
+
+
+● Abre una cuenta en un venue compatible y completa el KYC/AML del venue.
+● Opera 24/7 en el libro de órdenes una vez que el activo esté listado en tu jurisdicción.
+● El whitelisting para depósitos/retiros de tokens regulados se coordina automáticamente por el exchange con el emisor.
+¿Cómo funcionan las suscripciones y redenciones en el Desk OTC?
+El flujo OTC es un proceso regulado llevado a cabo bajo nuestras licencias y supervisión.
+
+Fase 1 — “Best Execution” (pre-financiado, simple, predecible) — modo de lanzamiento
+
+Suscripciones (compra):
+● Indicas el monto que deseas invertir en stablecoins admitidas (USDT/USDC) y el producto que quieres comprar.
+● Pre-financias la orden (fondos recibidos → orden válida).
+● Ejecutamos al NAV de fin de día (mejor ejecución alrededor del NAV); los tokens se activan T+1 y quedan transferibles a tu dirección en whitelist.
+
+Redenciones (venta):
+● Indicas la cantidad de tokens que deseas redimir y tu ruta de liquidación en whitelist.
+● Bloqueamos los tokens en T (solicitud válida).
+● Procesamos el pago en T+1 con base en el NAV de fin de día, normalmente en USDT/USDC.
+
+Cut-off y reglas: las órdenes recibidas antes del cut-off califican para el NAV EOD del mismo día. Todos los plazos/SLA están detallados en el RID de la emisión.
+
+Fase 2 — “RFQ + Collateralized Flex” (solicitudes a medida) — siguiente paso
+
+
+● RFQ: para solicitudes mayores o personalizadas, envía una Request for Quote y recibe un rango de precio ajustado.
+● Margin wallet (opcional): donde esté habilitado, una wallet de colateral (stablecoins) puede, progresivamente, permitir liquidación más rápida (incluido T+0), sujeta a liquidez y límites de riesgo.
+● Beneficio: ejecución más rápida y a medida, preservando la disciplina de precios y los controles de riesgo.
+Comisiones — ¿dónde veo todos los costos?
+Desk OTC (primario):
+
+
+● Comisiones: las comisiones de negociación/gestión se establecen en los Términos y Condiciones del Desk OTC; las comisiones de suscripción/redención se divulgan en la Hoja de Términos Pública (RID) de cada emisión.
+● Otros costos: cuando corresponda, se detallan las comisiones de red/settlement (p. ej., comisiones de blockchain, transferencias) y cualquier FX.
+
+Exchanges centralizados (secundario):
+
+
+● Comisiones: cada venue aplica sus propias comisiones de negociación y retiro; los spreads dependen de la liquidez del libro de órdenes según las tablas del venue.
+
+Principio: lo que ves es lo que obtienes — sin costos ocultos; todas las reglas y comisiones se publican en el RID y en las tablas de tarifas del venue.
+¿En qué moneda/par puedo suscribirme o negociar?
+OTC (mercado primario):
+
+
+● Ahora: las suscripciones/redenciones se aceptan normalmente en las principales stablecoins (USDT/USDC).
+● Planificado: se añadirán transferencias bancarias en USD.
+● Hoja de ruta: nuestra stablecoin regulada podría ofrecerse como moneda operativa de liquidación para habilitar liquidación atómica de las emisiones de NEXBRIDGE (pendiente de aprobación regulatoria).
+
+CEX (secundario):
+
+
+● Los pares dependen del venue.
+● Revisa la lista de pares admitidos de cada exchange; también mantendremos una página en vivo de “Dónde operar”.
+¿Qué vendrá después?
+Enfoque a corto plazo
+Operar el Desk OTC con funcionalidades que se expanden con el tiempo: comenzar con best execution alrededor del NAV (pre-financiado), luego introducir RFQ y financiamiento con margen. Ampliar las wallets de autocustodia autorizadas y desplegar listados selectivos en CEX con market makers profesionales. Publicaremos actualizaciones sobre la integración de nuestra stablecoin regulada para mejorar aún más la eficiencia de liquidación a medida que se finalicen las aprobaciones.
+Visión a largo plazo
+Una stack de mercados de capitales interoperable y “Bitcoin-first”, donde las instituciones puedan acceder, estructurar y liquidar exposiciones del mundo real on-chain con claridad tipo ETF: comenzar desde índices de referencia (p. ej., USTBL), expandirse a estructuras innovadoras y líquidas, y evolucionar hacia emisión de acciones nativas on-chain, con hojas de términos públicas, PoR híbrida y calidad de mercado (OTC a NAV + liquidez secundaria creíble).
+
+¿No encontró lo que buscaba?
+
+Centro de Ayuda
+Tutoriales
+Contáctenos
+No te pierdas ninguna nueva edición. ¡Suscríbete hoy mismo a nuestro boletín!
+Notificaciones
+Al hacer clic, reconoces que has leído y aceptas los Términos y Condiciones.
+EN/ES
+PRINCIPAL
+Inicio
+Nosotros
+Contacto
+Marco Legal
+SERVICIOS
+OTC
+Emisiones
+Centro de Ayuda
+APRENDE
+FAQs
+Novedades
+Glosario
+Tutoriales
+RECURSOS
+Legal
+Kit de Marca
+
+NEXBRIDGE es una marca registrada propiedad de NEXBRIDGE Digital Financial Solutions S.A. de C.V., una empresa organizada y existente bajo las leyes de la República de El Salvador. Los productos y servicios ofrecidos por NEXBRIDGE están sujetos a la legislación aplicable sobre activos digitales en la República de El Salvador. Cualquier referencia a productos y servicios se entenderá como referida a aquellos productos y servicios que hayan sido autorizados para su oferta o venta por las autoridades competentes de la República de El Salvador. Nada de lo contenido en este sitio web pretende ser un consejo de inversión en activos digitales. Todo inversor debe leer y entender los prospectos de emisión y otra documentación publicada en relación con la oferta, emisión o venta de activos digitales. Estos prospectos contendrán todos los factores de riesgo relacionados con los activos digitales que se ofrecen.
+
+Copyright © 2025 NEXBRIDGE®. Todos los derechos reservados.

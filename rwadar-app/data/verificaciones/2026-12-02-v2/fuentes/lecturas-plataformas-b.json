@@ -1,0 +1,266 @@
+{
+ "chinaamc-fondo-usd": {
+  "url": "https://www.chinaamc.com.hk/detail?fundId=FUSDDMMF&fundName=ChinaAMC-USD-Digital-Money-Market-Fund-%28Tokenized-Class-%28Primary-and-Secondary%29%29",
+  "horaUtc": "2026-12-02T09:59:47Z",
+  "http": 200,
+  "archivo": "fuentes/chinaamc-fondo-usd.txt",
+  "sha256": "6bc27902276d255a8f268433e64ad17afbeaf46750c5e4fd61748108b48cb545",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "chinaamc-sfc-26pr174": {
+  "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR174",
+  "horaUtc": "2026-12-02T10:00:57Z",
+  "http": 200,
+  "archivo": "fuentes/chinaamc-sfc-26pr174.txt",
+  "sha256": "54899dca9e92e1d1cd75b1ad5ca76dedeb6c501fa55cbe19bea84b8a314aec09",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "chinaamc-web": {
+  "url": "https://www.chinaamc.com.hk/",
+  "horaUtc": "2026-12-02T10:04:23Z",
+  "http": 200,
+  "archivo": "fuentes/chinaamc-web.txt",
+  "sha256": "ad6778026e0c124fa3b4b375e0d635ff77755c5869d3612172e9ce7a20fe0cb3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fidelity-intl-folleto-fisgf": {
+  "url": "https://www.fidelityinternational.com/legal/documents/FISGF/en/pr.fisgf.en.xx.pdf",
+  "horaUtc": "2026-12-02T10:04:11Z",
+  "http": 403,
+  "archivo": "fuentes/fidelity-intl-folleto-fisgf.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: Command failed: pdftotext -layout /home/user/RWADAR/rwadar-app/data/verificaciones/2026-12-02-v2/fuentes/.fidelity-intl-folleto-fisgf.pdf -"
+ },
+ "fidelity-intl-moodys": {
+  "url": "https://www.moodys.com/web/en/us/solutions/ratings/digital-economy/fidelity-international-case-study.html",
+  "horaUtc": "2026-12-02T10:04:17Z",
+  "http": 200,
+  "archivo": "fuentes/fidelity-intl-moodys.txt",
+  "sha256": "1ea8c5f9309154f4be9440bfb92a59a50adc882da31e82bd7eb288f41d6044a8",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "fidelity-intl-sygnum": {
+  "url": "https://www.sygnum.com/news/sygnum-powers-fidelity-internationals-first-tokenized-product-launch-with-moodys-aaa-mf-assessment/",
+  "horaUtc": "2026-12-02T10:01:41Z",
+  "http": 403,
+  "archivo": "fuentes/fidelity-intl-sygnum.txt",
+  "sha256": "6fa5164540ea0fb10a6fafa19eb0ee92ea2fcc77d9c656a4fb9b36a897180abe",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fidelity-intl-web": {
+  "url": "https://www.fidelityinternational.com/",
+  "horaUtc": "2026-12-02T10:05:32Z",
+  "http": 403,
+  "archivo": "fuentes/fidelity-intl-web.txt",
+  "sha256": "c7d14c179959d565a77a8c4a4ca1c800004fdfd32717df8b279c0fc01d170583",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-canje-condiciones": {
+  "url": "https://www.kraken.com/legal/bstocks-to-xstocks-exchange-offer",
+  "horaUtc": "2026-12-02T09:59:22Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-canje-condiciones.txt",
+  "sha256": "52c95816108dc3f28353a133b0bdd0e8be5860f6c283ce6ea582b5196fe2d504",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-cnmv-libre-prestacion": {
+  "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=4474",
+  "horaUtc": "2026-12-02T10:05:28Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-cnmv-libre-prestacion.txt",
+  "sha256": "0c6955e42ff96c314eba0220795dcf25bf80a4c5669742c518bd79f8d1321569",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-cysec-pedls": {
+  "url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/45914/",
+  "horaUtc": "2026-12-02T10:04:55Z",
+  "http": 500,
+  "archivo": "fuentes/kraken-cysec-pedls.txt",
+  "sha256": "bd1ce9be3ef5cc955d687040a326f7e777c946d51cb0b7e0badf4a36a3dfce73",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-eu-xstocks": {
+  "url": "https://eu.kraken.com/xstocks",
+  "horaUtc": "2026-12-02T10:03:54Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-eu-xstocks.txt",
+  "sha256": "9daa9263e140ddfad2fe504484ddcac6c26ae1ad1eefef9105301871cce128f9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-legal": {
+  "url": "https://www.kraken.com/legal",
+  "horaUtc": "2026-12-02T09:59:27Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-legal.txt",
+  "sha256": "684634841a854744f011c03548a3cc8dd9d61a6484637afa1bdba4d3207324a6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-xstocks-canje": {
+  "url": "https://xstocks.fi/news/exchange-your-bstocks-for-xstocks",
+  "horaUtc": "2026-12-02T09:59:17Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-xstocks-canje.txt",
+  "sha256": "d5c9480704fcb0e97af38fc1c34c2ebca9803d561fbb1e77d26f4be5a4e9c562",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kucoin-anuncio-xstocks": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+  "horaUtc": "2026-12-02T09:59:34Z",
+  "http": 200,
+  "archivo": "fuentes/kucoin-anuncio-xstocks.txt",
+  "sha256": "06f374400dee14740797e113d1fa122dc551b12ec63ffbb970a60865d0d43579",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kucoin-condiciones": {
+  "url": "https://www.kucoin.com/legal/terms-of-use",
+  "horaUtc": "2026-12-02T09:59:41Z",
+  "http": 200,
+  "archivo": "fuentes/kucoin-condiciones.txt",
+  "sha256": "ae9cf0f17f4ed4ada49085f90d5b4c0a4d67912a3cbdeae9919fa79260ea22fa",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kucoin-esma-mica-interino": {
+  "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+  "horaUtc": "2026-12-02T10:05:37Z",
+  "http": 200,
+  "archivo": "fuentes/kucoin-esma-mica-interino.txt",
+  "sha256": "798374165a10d0885757c71858326491e44edad6224af8db3019547a4dfb638e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kucoin-eu-web": {
+  "url": "https://www.kucoin.eu/",
+  "horaUtc": "2026-12-02T10:04:00Z",
+  "http": 200,
+  "archivo": "fuentes/kucoin-eu-web.txt",
+  "sha256": "ecaa99eb39e7f36aeff2d9492cbd7ca4ccbfa5e7ae822fe383613de1dc9d9df3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kucoin-fma-registro": {
+  "url": "https://www.fma.gv.at/en/search-company-database/?cname=KuCoin",
+  "horaUtc": "2026-12-02T10:04:04Z",
+  "http": 403,
+  "archivo": "fuentes/kucoin-fma-registro.txt",
+  "sha256": "6032ca49545ee39d785d1105bb87a615b03e844580cb0f823fccc7b21e355216",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "metawealth-about": {
+  "url": "https://metawealth.co/about-us",
+  "horaUtc": "2026-12-02T10:04:11Z",
+  "http": 404,
+  "archivo": "fuentes/metawealth-about.txt",
+  "sha256": "15b1741e019d095b08e7a920f0ed4ba96e218b66acc628ab01510eab397da4d7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "metawealth-bess3-ficha": {
+  "url": "https://bess3.metawealth.co/assets/docs/BESS3-Factsheet-EN.pdf",
+  "horaUtc": "2026-12-02T10:04:06Z",
+  "http": 200,
+  "archivo": "fuentes/metawealth-bess3-ficha.txt",
+  "sha256": "e05c1bbc3b7edaf700fe4c0d91d6cc7c4b9e8104cd6546d710a9d1ff4828e6e8",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "metawealth-web": {
+  "url": "https://metawealth.co/",
+  "horaUtc": "2026-12-02T10:01:26Z",
+  "http": 200,
+  "archivo": "fuentes/metawealth-web.txt",
+  "sha256": "19a3bf25d563b751962ac28ac33a6ff49e88e24d6f74f828d5ea0f8561d0633c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "panthertrade-camff": {
+  "url": "https://www.panthertrade.com/en/markets/CAMFFHKD-CC/profile",
+  "horaUtc": "2026-12-02T10:00:03Z",
+  "http": 200,
+  "archivo": "fuentes/panthertrade-camff.txt",
+  "sha256": "4238deea3522f8fd7b4e06af82b61bf745e151739312bf708ab2600daf07d7a1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "panthertrade-cumfu": {
+  "url": "https://www.panthertrade.com/en/markets/CUMFUUSD-CC/profile",
+  "horaUtc": "2026-12-02T09:59:56Z",
+  "http": 200,
+  "archivo": "fuentes/panthertrade-cumfu.txt",
+  "sha256": "674d2f984fe2a96f828a6f5d9b3e294a695c7bd5a7b59db91e31e00df9bc2c0b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "panthertrade-sfc-lista-vatp": {
+  "url": "https://www.sfc.hk/en/Welcome-to-the-Fintech-Contact-Point/Virtual-assets/Virtual-asset-trading-platforms-operators/Lists-of-virtual-asset-trading-platforms",
+  "horaUtc": "2026-12-02T10:00:51Z",
+  "http": 200,
+  "archivo": "fuentes/panthertrade-sfc-lista-vatp.txt",
+  "sha256": "43ba5dce99b4bd77e94a1780a366bcb46246960911da3025bfe630755b33db44",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "panthertrade-sfc-registro": {
+  "url": "https://apps.sfc.hk/publicregWeb/corp/BUY578/details",
+  "horaUtc": "2026-12-02T10:08:33Z",
+  "http": 200,
+  "archivo": "fuentes/panthertrade-sfc-registro.txt",
+  "sha256": "2fadfa0f90c680c2dfe63b022b74ca9c36ec2c6864093b94deca9053851b58b2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "panthertrade-web": {
+  "url": "https://www.panthertrade.com/en",
+  "horaUtc": "2026-12-02T10:01:07Z",
+  "http": 200,
+  "archivo": "fuentes/panthertrade-web.txt",
+  "sha256": "5712e7ecd731e2b024ad92bd60eb01628efb483723444944cd9f8d4adda6c4f0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "polymesh-confidencial": {
+  "url": "https://developers.polymesh.network/confidential-assets/",
+  "horaUtc": "2026-12-02T10:01:12Z",
+  "http": 200,
+  "archivo": "fuentes/polymesh-confidencial.txt",
+  "sha256": "34a3612f51a5fb3b1a9311e3c29352df9b130a22d767751740345283d800d32c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "polymesh-nota-polymath": {
+  "url": "https://www.prnewswire.com/news-releases/polymath-launches-confidential-assets-enabling-privacy-preserving-settlement-of-tokenized-assets-on-its-public-blockchain-302953666.html",
+  "horaUtc": "2026-12-02T10:01:21Z",
+  "http": 200,
+  "archivo": "fuentes/polymesh-nota-polymath.txt",
+  "sha256": "d78e9711b4ae54620724ec75b6c6ad33725dbebc3fa2d4bb2be63343398242fe",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "polymesh-web": {
+  "url": "https://polymesh.network/",
+  "horaUtc": "2026-12-02T10:01:16Z",
+  "http": 403,
+  "archivo": "fuentes/polymesh-web.txt",
+  "sha256": "09d2f868628e6ce9cdc9e1fb91626876a80637f4f7ffb263711cd903b8a9f635",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "prypco-mint-como-invertir-hoy": {
+  "url": "https://help.prypco.com/mint/en/articles/13627737-how-to-invest-in-tokenized-real-estate-on-prypco-mint",
+  "horaUtc": "2026-12-02T10:01:47Z",
+  "http": 200,
+  "archivo": "fuentes/prypco-mint-como-invertir-hoy.txt",
+  "sha256": "f4381b36940cb7d284de79db38c4241020625aa57326388d3e0d3c8fb16696b0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "prypco-mint-mercado": {
+  "url": "https://help.prypco.com/mint/en/articles/13774709-is-the-marketplace-always-available",
+  "horaUtc": "2026-12-02T10:01:52Z",
+  "http": 200,
+  "archivo": "fuentes/prypco-mint-mercado.txt",
+  "sha256": "ef125ed50b395089983fbc7f0422d8a863751417443e735b699445ebbb406783",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "reality-nota-200m": {
+  "url": "https://www.globenewswire.com/news-release/2026/12/01/3412976/0/en/reality-overtakes-robinhood-becoming-a-top-5-tokenization-issuer-with-200m-in-aum.html",
+  "horaUtc": "2026-12-02T10:01:37Z",
+  "http": 403,
+  "archivo": "fuentes/reality-nota-200m.txt",
+  "sha256": "f6c96b3d858cf2d23cd171f5348ad5420ee2bb1bbdaca11465fd183e74df0fcc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "reality-web": {
+  "url": "https://realityfinance.xyz/",
+  "horaUtc": "2026-12-02T10:01:33Z",
+  "http": 200,
+  "archivo": "fuentes/reality-web.txt",
+  "sha256": "8c02c0a31508fe7cacf39f98caef326728e4f4f9cab86dc1acf66c2400151496",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ }
+}

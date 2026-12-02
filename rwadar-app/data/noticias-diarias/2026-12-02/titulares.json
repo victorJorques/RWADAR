@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "fecha": "2026-12-02",
+  "guia": {
+    "ruta": "rwadar-editorial-source/noticias/GUIA-TITULARES.md",
+    "sha256": "728b4c59aa61ee47b0e3eaabc1a30e826866c9859f3c40e4777a675b4a57de6f"
+  },
+  "noticias": [
+    {
+      "id": "hkex-piloto-creditos-carbono-tokenizados",
+      "propuestas": {
+        "es": [
+          "La Bolsa de Hong Kong prueba créditos de carbono en tokens",
+          "HKEX liquida en tokens una venta de créditos de carbono",
+          "Tras el carbono, la Bolsa de Hong Kong apunta a 2027"
+        ],
+        "en": [
+          "Hong Kong’s exchange tests carbon credits as tokens",
+          "HKEX settles a carbon credit trade as tokens in a pilot",
+          "After carbon, Hong Kong’s exchange eyes a 2027 pilot"
+        ]
+      },
+      "elegido": {
+        "es": "La Bolsa de Hong Kong prueba créditos de carbono en tokens",
+        "en": "Hong Kong’s exchange tests carbon credits as tokens"
+      },
+      "motivo": "«Prueba» dice lo que es (un piloto ya terminado, no un servicio abierto) y «la Bolsa de Hong Kong» se entiende sin saber la sigla; la segunda exige saber qué es HKEX y la tercera no dice qué pasó.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-sala-servidores-bastidores",
+        "encaje": "propia",
+        "alternativas": [
+          "real-servidores-cables",
+          "planeta-noche"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "caiman-activos-tokenizados-1500-millones",
+      "propuestas": {
+        "es": [
+          "Caimán supera los 1.500 millones de dólares en tokens",
+          "Caimán ya tiene 15 fondos tokenizados, frente a 9 en abril",
+          "Fidelity y State Street, en el auge tokenizado de Caimán"
+        ],
+        "en": [
+          "Cayman tops $1.5bn in tokenised real-world assets",
+          "Cayman now has 15 tokenised funds, up from 9 in April",
+          "Fidelity and State Street join Cayman’s tokenised funds"
+        ]
+      },
+      "elegido": {
+        "es": "Caimán supera los 1.500 millones de dólares en tokens",
+        "en": "Cayman tops $1.5bn in tokenised real-world assets"
+      },
+      "motivo": "La cifra de la nota (más de 1.500 millones) es el dato más claro y está en el resumen; los fondos van detrás y la tercera exagera («auge») y mezcla dos lanzamientos que la nota describe de forma distinta.",
+      "heredado": null,
+      "foto": {
+        "clave": "fondos-liquidez",
+        "encaje": "propia",
+        "alternativas": [
+          "real-tesoro-eeuu-fachada",
+          "real-monedas-euro-bandera"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "uphold-compra-dlt-finance",
+      "propuestas": {
+        "es": [
+          "Uphold compra la alemana DLT Finance para valores en tokens",
+          "Bancos y brókeres de la UE: Uphold compra DLT Finance",
+          "Uphold suma nueve licencias europeas al comprar DLT Finance"
+        ],
+        "en": [
+          "Uphold buys Germany’s DLT Finance for tokenised securities",
+          "EU banks and brokers: Uphold buys DLT Finance",
+          "Uphold adds nine EU licences by buying DLT Finance"
+        ]
+      },
+      "elegido": {
+        "es": "Uphold compra la alemana DLT Finance para valores en tokens",
+        "en": "Uphold buys Germany’s DLT Finance for tokenised securities"
+      },
+      "motivo": "Quién compra, a quién y para qué, en una línea; la segunda no tiene verbo claro y la tercera mezcla licencias MiFID y MiCA, que el resumen explica.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-bolsa-francfort-toro-oso",
+        "encaje": "propia",
+        "alternativas": [
+          "real-sede-bafin-francfort",
+          "banco-sala"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "kucoin-cinco-tokens-de-acciones-xstocks",
+      "propuestas": {
+        "es": [
+          "KuCoin suma cinco tokens de acciones, de Alphabet a Micron",
+          "Alphabet, Micron y el S&P 500, en tokens en KuCoin",
+          "KuCoin abre la compraventa de cinco xStocks contra USDT"
+        ],
+        "en": [
+          "KuCoin adds five stock tokens, from Alphabet to Micron",
+          "Alphabet, Micron and the S&P 500 as tokens on KuCoin",
+          "KuCoin opens trading in five xStocks against USDT"
+        ]
+      },
+      "elegido": {
+        "es": "KuCoin suma cinco tokens de acciones, de Alphabet a Micron",
+        "en": "KuCoin adds five stock tokens, from Alphabet to Micron"
+      },
+      "motivo": "Cifra y nombres conocidos sin jerga; la segunda no tiene verbo y la tercera usa dos siglas («xStocks», «USDT») que no son de uso corriente.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-bolsa-nueva-york-fachada",
+        "encaje": "propia",
+        "alternativas": [
+          "acciones-movil",
+          "real-pantalla-cotizaciones-grafico"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "amf-euroclear-france-liquidacion-tokenizada",
+      "elegido": {
+        "es": "Euroclear France podrá liquidar valores tokenizados",
+        "en": "Euroclear France to be able to settle tokenised securities"
+      },
+      "motivo": "Mismo titular que el publicado el 29/11; la fuente dice lo mismo hoy. Cambia la foto: la de cables de servidores pasa a Reental (ciberseguridad) y aquí va la red de luces sobre una ciudad europea.",
+      "heredado": "2026-11-29",
+      "foto": {
+        "clave": "red-europea",
+        "encaje": "propia",
+        "alternativas": [
+          "real-comision-europea-berlaymont",
+          "instituciones-ue"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "cnmv-inscribe-emision-tokenizada-tokenkey",
+      "elegido": {
+        "es": "La CNMV inscribe una emisión tokenizada de 2,5 millones",
+        "en": "Spain’s CNMV registers a €2.5 million tokenised bond issue"
+      },
+      "motivo": "Mismo titular que el publicado el 29/11; la fuente dice lo mismo hoy.",
+      "heredado": "2026-11-29",
+      "foto": {
+        "clave": "real-cnmv-sede-madrid",
+        "encaje": "propia",
+        "alternativas": [
+          "real-cnmv-entrada-edison",
+          "regulador-espana"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "reental-incidente-seguridad-18-noviembre",
+      "propuestas": {
+        "es": [
+          "Reental repone con dinero propio los 499.000 USDT robados",
+          "Ataque a Reental: recupera los tokens, no los USDT robados",
+          "Reental vuelve a operar tras el ataque del 18 de noviembre"
+        ],
+        "en": [
+          "Reental repays 499,000 stolen USDT from its own funds",
+          "Reental hack: tokens recovered, stolen USDT still missing",
+          "Reental back in operation after its 18 November hack"
+        ]
+      },
+      "elegido": {
+        "es": "Reental repone con dinero propio los 499.000 USDT robados",
+        "en": "Reental repays 499,000 stolen USDT from its own funds"
+      },
+      "motivo": "Dice lo que más le importa al inversor (le han repuesto lo robado y quién lo paga) con la cifra del informe; la segunda podría leerse como que el inversor pierde los USDT y la tercera calla lo principal.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-servidores-cables",
+        "encaje": "propia",
+        "alternativas": [
+          "servidores-seguridad",
+          "alerta-fraude-3"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "bce-valores-tokenizados-garantia-2027",
+      "elegido": {
+        "es": "El BCE aceptará ciertos valores tokenizados en garantía",
+        "en": "ECB to accept some tokenised securities as collateral"
+      },
+      "motivo": "Mismo titular que el publicado el 29/11; la fuente dice lo mismo hoy.",
+      "heredado": "2026-11-29",
+      "foto": {
+        "clave": "real-bce-francfort",
+        "encaje": "propia",
+        "alternativas": [
+          "real-monedas-euro-bandera",
+          "instituciones-ue"
+        ],
+        "faltaria": null
+      }
+    }
+  ]
+}

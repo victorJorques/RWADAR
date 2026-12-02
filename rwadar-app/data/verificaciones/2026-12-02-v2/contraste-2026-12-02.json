@@ -1,0 +1,258 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-02",
+  "etiqueta": "2026-12-02",
+  "revisionAnterior": "8d237e98-1cca-fee3-8d1c-5994064f5db4",
+  "revisionNueva": "a30763b2-d773-8dde-971e-266c5a7bfd85",
+  "decision": "Orden de la dirección del 02/12/2026: «Actualiza RWAdar y mantén a Hausera y Cartagena 16 los primeros… y actualiza las ofertas, plataformas, noticias y gráfico». Entra lo de la investigación del día que pasa sus fuentes primarias leídas hoy; se releen las ofertas cuyas cifras se movieron o que cita la investigación; se retiran las que ya no admiten inversores; el radar se comprueba entero. Cartagena 16 queda idéntica y la primera; Hausera, idéntica.",
+  "archivos": {
+    "altas.json": "c6c4da924a24cbda2fba9146b3bbc7bdc88b22e2f6fb3a5186f529a5ded89e5d",
+    "radar-contraste-2026-12-02.json": "45171a85d706c395f40da457d04ec68060cd397ef01d9787cd9caf3bffe4ae5d",
+    "cambios-radar.json": "f3d837593e33e8070d1b4eb25156e4732716a10f4b6320c6e7926e09c1516701",
+    "fuentes/lecturas-brickwise-suiza.json": "08b4f47a02721320bd4afa2be846866d043cc419e3cbf0a5854b6c0d28d1cf57",
+    "fuentes/lecturas-informe.json": "697b2f686a9ca542c77534b9db29473d8c5ac75c93963128db6723c7ea94d02a",
+    "fuentes/lecturas-japon.json": "d029aeedcfc4fc338b5db0ed8b424ece7cdf9c7d5809647752ffd64ed07d251e",
+    "fuentes/lecturas-plataformas-a.json": "72bc8541df42b554c1c469da7d2295d3249128b6d34b368199d5273f57e959a7",
+    "fuentes/lecturas-plataformas-b.json": "e9fbf382c3ba5a9da7e08eef88d67be2fdbf784995396971fe8aac7cf815390a",
+    "fuentes/lecturas-radar.json": "ba4896694b13bfa88989579d9c0f73ced1cb18b5545424ffdd2583854003250c",
+    "fuentes/lecturas-spiko-midas.json": "b2fe810cf5cff611ed36a0faf68371dd766e8a279a36709fde63f2a37cb3109e"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "tokai-tokyo-securities",
+      "minos-securities",
+      "360x",
+      "lise",
+      "csd-prague",
+      "bitfinex-securities",
+      "nexbridge",
+      "kraken",
+      "kucoin",
+      "chinaamc-hk",
+      "panthertrade",
+      "polymesh",
+      "reality"
+    ],
+    "ofertas": [
+      "touchstone-d-square-shin-sapporo"
+    ]
+  },
+  "actualizaciones": [
+    "local-de-estanco-klagenfurt",
+    "apartamento-vacacional-hinterstoder-50",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+    "vivienda-pluddemanngasse-101-graz",
+    "vivienda-sonnleithnergasse-2-viena",
+    "vivienda-stallhofstra-e-28-gratwein",
+    "vivienda-schwarzer-weg-18-graz",
+    "drautalresidenz-paternion",
+    "randhartingergasse-9-viena",
+    "fotovoltaica-greenpoint",
+    "fotovoltaica-cohotel",
+    "switzerlend",
+    "conda-devolo-bono-2026",
+    "superstate-invesco-iroxx",
+    "tohkn-iber1",
+    "tohkn-mmlti1",
+    "tohkn-rncrrev",
+    "raiz-milaires-devoto",
+    "franklin-onchain-euro-liquidity",
+    "mufg-realty-token-kioicho",
+    "nomura-landport-tokai-obu-yokohama-sugita",
+    "alterna-bono-digital-mitsui",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-smart-cash-euro",
+    "spiko-letras-del-tesoro-libra"
+  ],
+  "retiradas": [
+    {
+      "slug": "bondea-vph-riga-vi",
+      "url": "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas",
+      "literales": [
+        "Finansavimas surinktas",
+        "Surinkta: 750 000 € Tikslas: 750 000 €"
+      ],
+      "motivo": "Financiada: la ficha de Bondea dice hoy «Finansavimas surinktas» (financiación conseguida) y 750.000 € de 750.000 €; el listado de proyectos da lo mismo. Aunque el contador aún marca «3 dienos», el objetivo está cubierto y ya no se puede invertir."
+    }
+  ],
+  "cambiosRadar": [
+    "alterna",
+    "liqi",
+    "centrifuge",
+    "digift",
+    "reental",
+    "prypco-mint"
+  ],
+  "lecturasNoValidas": [
+    {
+      "id": "liqi-lista-tokens",
+      "url": "https://tokens.liqi.com.br/tokens",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "liqi-tramo-pedu09",
+      "url": "https://tokens.liqi.com.br/tokens/PEDU?tranche=PEDUUNQ09",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "liqi-tramo-recon1sr01",
+      "url": "https://tokens.liqi.com.br/tokens/RECON1?tranche=RECON1SR01",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "tohkn-lista-restringidos",
+      "url": "https://tohkn.com/legal/restricted",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "alterna-bono-mitsui-ficha",
+      "url": "https://app.alterna-z.com/offerings/d9m61f28l0ho9ibt4ae0",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "alterna-offerings-lista",
+      "url": "https://app.alterna-z.com/offerings",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "bitfinex-securities-cnad",
+      "url": "https://cnad.gob.sv/public-registry/digital-assets-service-provider/",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión; HTTP 404: el registro de la CNAD no se pudo leer hoy"
+    },
+    {
+      "id": "euroclear-dfmi",
+      "url": "https://www.euroclear.com/services/en/issuer-services/digital-financial-market-infrastructure.html",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión; HTTP 403 («Euroclear.com is currently unavailable»): no se elude ni se reintenta"
+    },
+    {
+      "id": "nexbridge-cnad-emisores",
+      "url": "https://cnad.gob.sv/issuers/",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión; HTTP 404: el registro de la CNAD no se pudo leer hoy"
+    },
+    {
+      "id": "sygnum-filq",
+      "url": "https://www.sygnum.com/filq/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión; HTTP 403 con verificación de seguridad de Cloudflare: no se elude ni se reintenta"
+    },
+    {
+      "id": "fidelity-intl-folleto-fisgf",
+      "url": "https://www.fidelityinternational.com/legal/documents/FISGF/en/pr.fisgf.en.xx.pdf",
+      "http": 403,
+      "nota": "error: Command failed: pdftotext -layout /home/user/RWADAR/rwadar-app/data/verificaciones/2026-12-02-v2/fuentes/.fidelity-intl-folleto-fisgf.pdf -"
+    },
+    {
+      "id": "fidelity-intl-sygnum",
+      "url": "https://www.sygnum.com/news/sygnum-powers-fidelity-internationals-first-tokenized-product-launch-with-moodys-aaa-mf-assessment/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "fidelity-intl-web",
+      "url": "https://www.fidelityinternational.com/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kraken-cysec-pedls",
+      "url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/45914/",
+      "http": 500,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kucoin-fma-registro",
+      "url": "https://www.fma.gv.at/en/search-company-database/?cname=KuCoin",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "metawealth-about",
+      "url": "https://metawealth.co/about-us",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "polymesh-web",
+      "url": "https://polymesh.network/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "reality-nota-200m",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412976/0/en/reality-overtakes-robinhood-becoming-a-top-5-tokenization-issuer-with-200m-in-aum.html",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-alterna-ofertas",
+      "url": "https://app.alterna-z.com/offerings",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-centrifuge-web",
+      "url": "https://centrifuge.io/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-courtyard-web",
+      "url": "https://courtyard.io/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-digift-web",
+      "url": "https://www.digift.io/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-liqi-ofertas",
+      "url": "https://tokens.liqi.com.br/tokens",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "midas-docs-legal-mtbill",
+      "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión; 403 con página de verificación de seguridad de Cloudflare: no se elude"
+    },
+    {
+      "id": "midas-docs-legal-mtbill-reintento",
+      "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión; 403 con página de verificación de seguridad de Cloudflare: no se elude"
+    },
+    {
+      "id": "midas-mtbill-web",
+      "url": "https://midas.app/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión; 403 con página de verificación de seguridad de Cloudflare: no se elude"
+    },
+    {
+      "id": "midas-mtbill-web-reintento",
+      "url": "https://midas.app/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión; 403 con página de verificación de seguridad de Cloudflare: no se elude"
+    }
+  ],
+  "colecciones": {
+    "principales": 30,
+    "secundario": 13,
+    "en_camino": 5
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-02T09:47:57Z – 2026-12-02T09:48:00Z"
+}

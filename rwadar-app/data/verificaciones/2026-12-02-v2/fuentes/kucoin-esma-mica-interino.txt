@@ -1,0 +1,105 @@
+This site uses cookies. Visit our cookies policy page or click the link in any footer for more information and to change your preferences.
+
+Accept all cookies
+Accept only essential cookies
+Skip to main content
+Search
+About ESMA
+Toggle submenu
+ESMA's Activities
+Toggle submenu
+News & Publications
+Toggle submenu
+Investor Corner
+Toggle submenu
+Interact With ESMA
+Toggle submenu
+Contact & Help
+Toggle submenu
+
+Breadcrumb
+
+Home
+ESMA's Activities
+Digital Finance and Innovation
+Markets In Crypto-Assets Regulation (MiCA)
+Markets in Crypto-Assets Regulation (MiCA)
+
+The Markets in Crypto-Assets Regulation (MiCA) institutes uniform EU market rules for crypto-assets. The regulation covers crypto-assets that are not currently regulated by existing financial services legislation. Key provisions for those issuing and trading crypto-assets (including asset-reference tokens and e-money tokens) cover transparency, disclosure, authorisation and supervision of transactions. The new legal framework supports market integrity and financial stability by regulating public offers of crypto-assets and by ensuring consumers are better informed about their associated risks.
+
+MiCA Implementing Measures
+
+The Markets in Crypto Assets Regulation (MiCA) entered into force in June 2023. The regulation includes a substantial number of Level 2 and Level 3 measures that must be developed before the entry into application of the new regime (within a 12-to-18-month deadline depending on the mandate).
+
+During the implementation phase of MiCA, ESMA (in close cooperation with EBA, EIOPA, and the ECB)  consulted with the public on a range of technical standards that will be published sequentially in three packages. The aim was to deliver draft level 2 and 3 measures that incorporated feedback from the public. Most of these measures have entered into application following the adoption by the European Commission and approval by the European Parliament and the Council of the EU. A compilation of level 2 and level 3 measures can be found in this table:
+
+▸ Overview of Level 2 and Level 3 measures
+
+Interim MiCA Register
+The latest version can be downloaded through the following links:
+↓ White papers for crypto-assets other than ART and EMT
+↓ Issuers of ART
+↓ Issuers of EMT
+↓ Crypto-asset service providers
+↓ Non-compliant entities
+
+Last update: 27 November 2026
+
+ 
+
+The crypto-asset white papers listed in ESMA’s register have not been reviewed or approved by any competent authority in any Member State of the European Union. The offeror and/or issuer of the crypto-asset is solely responsible for the content of each crypto-asset white paper.
+About Interim MiCA Register
+Information on MiCA data standards and white paper formatting requirements
+
+MiCA and its associated implementing regulations set out the technical format requirements for crypto-asset white papers and for the order book records to be kept by crypto-asset service providers operating a trading platform. It also sets out the data standards applicable to record-keeping by certain crypto-asset service providers whose services involve placement of orders or execution of transactions.
+
+For an overview of all MiCA data standards and formatting requirements, see the ESMA statement published on 28 November 2025:
+
+▸ Statement to support the smooth implementation of MiCA standards and format
+
+The purpose of these requirements is to ensure transparency, facilitate market surveillance and allow for the comparability of information across crypto-asset market participants.
+
+MiCA order book and record keeping
+MiCA white paper formatting requirements
+Supervisory Convergence in the MiCA Transitional Phase
+
+In parallel to the drafting of technical standards, ESMA is working with the national competent authorities (NCAs) on a convergent approach to authorisations of crypto-asset service providers (CASPs) during the transitional phase.
+
+The purpose of this supervisory convergence work is to ensure alignment on supervisory expectations related to entities offering crypto-asset services across EEA jurisdictions in the transitional period of MiCA and to promote, from the outset, consistent practices to be used after the entry into application of MiCA, starting with the authorisation regime.
+
+▸ List of grandfathering periods
+
+More background on MiCA transitional measures
+ESMA workplan
+Information regarding notification requirements for Member States
+Member States notification requirements
+Useful reminders
+Warnings
+ESMA Links
+External Links
+MiCA order book and records keeping message specifications
+Statement to support the smooth implementation of MiCA standards and format
+MiCA White Paper Taxonomy 2025
+Statement on MiCA Transitional Measures
+Final Report on the Guidelines on the conditions and criteria for the qualification of crypto-assets as financial instruments
+Final Report on the Draft technical Standards specifying certain requirements in relation to the detection and prevention of market abuse
+Final Report on the Guidelines specifying Union standards on the maintenance of systems and security access protocols for offerors and persons seeking admission to trading of crypto-assets other than asset referenced tokens and e-money tokens
+Final Report on the Guidelines specifying certain requirements of MiCA on investor protection – third package
+Final Report on the Guidelines on reverse solicitation
+Final Report on the Technical Standards specifying certain requirements of MiCA (2nd package)
+Final Report on the Technical Standards specifying requirements for cooperation, exchange of information, and notification between competent authorities, ESAs, and third countries under MiCA
+Final Report on the Technical Standards specifying certain requirements of MiCA (1st package)
+Consultation Paper on the Technical Standards specifying certain requirements of MiCA (3rd package)
+Consultation Paper on the draft Guidelines on the conditions and criteria for the qualification of crypto-assets as financial instruments
+Consultation Paper on the draft Guidelines on reverse solicitation under MiCA
+Consultation Paper on the Technical Standards specifying certain requirements of MiCA (2nd package)
+Consultation Paper on the Technical Standards specifying certain requirements of MiCA (1st package)
+Joint Q&As
+ESMA is an authority of the European Union
+Careers
+ESMA Documents
+Contact & Help
+Media Corner
+Cookie Policy
+Data Protection
+Social Media

@@ -1,0 +1,301 @@
+Home
+
+About
+
+Membership
+
+Services
+
+News
+
+Docs
+
+Schedule Demo
+
+Trade DLT Instruments.
+Secure. Institutions only. Always-On.
+
+We offer regulated secondary trading of tokenized securities to wholesale clients. Leverage our multi-venue marketplace to secure liquidity and drive new growth.
+
+PARTICIPANTS AND PARTNERS
+
+Commercial Paper
+Money Markets
+Private Markets
+Funds
+Equities
+Fixed Income
+Commercial Paper
+Money Markets
+Private Markets
+Funds
+Equities
+Fixed Income
+Commercial Paper
+Money Markets
+Private Markets
+Funds
+Equities
+Fixed Income
+Commercial Paper
+Money Markets
+Private Markets
+Funds
+Equities
+Fixed Income
+Check if your organisation is eligible for membership.
+
+Check Membership
+
+VENUES
+
+We enable digital capital markets for institutions at scale.
+
+OTC
+
+Bilateral trading venue for tailored execution.
+
+MIC:360X
+
+MTF
+
+Multilateral trading facility for rule-based CLOB trading.
+
+MIC:360M
+
+DLT-MTF
+
+Regulated DLT CLOB under the EU DLT Pilot Regime.
+
+MIC:360D
+
+24/7
+
+Trade instruments across all our venues with 0 downtime.
+
+MIC:360X, 360M, 360D
+
+JUN 10, 2026, 12:00 AM
+
+360X One-Pager 2026
+
+NOV 4, 2026, 12:00 AM
+
+DAX40 Equities on 360X
+
+Our licenses
+
+CLOB
+
+Orders are submitted to a central limit order book and matched automatically based on price–time priority. We support GTD, GTC, GFD, FOK, and IOC time in force.
+
+RFQ
+
+Request-for-Quote and solicit executable, bespoke price quotes to and from specific counterparties or liquidity providers.
+
+CTT
+
+The Click-to-Trade functionality provides streamlined, single-action execution for immediate order submission.
+
+L1-L3
+
+Subscribe to our L1-L3 data streams for BBO, MBP, MBO, and more.
+
+Learn more
+
+Contact us
+
+BACKED BY
+
+INSTRUMENTS
+
+Access tokenized financial instruments across fixed income, funds, equities, and private markets through a single, secure entry point.
+
+01
+
+Sovereign & Supranational Debt
+
+02
+
+Corporate Debt
+
+03
+
+Equity
+
+04
+
+Private Markets
+
+05
+
+Short Term Liquidity
+
+Search instruments
+
+SETTLEMENT
+
+Our clients are always in control. Settle where and how you want.
+
+While tokenized instruments remain siloed across diverse chains, jurisdictions, and custodians our platform bridges this fragmentation into a single point of entry.
+
+Clearstream
+
+Our venue provides full settlement support across the digital asset spectrum of Clearstream instruments. This includes native integration for digital assets issued via Deutsche Börse Group’s D7 platform.
+
+Canton Network
+
+By integrating with the Canton Network, we tap into a financial ecosystem of exceptionally high institutional density.
+
+Bilateral
+
+We facilitate direct peer-to-peer settlement via premier institutional networks and tokenized cash rails. Participants can settle bilaterally using SWIAT or Regulated Layer 1.
+
+DLT-PR (T)SS
+
+Operating under the EU DLT Pilot Regime, we enable direct settlement for digital instruments booked with either a Trading and Settlement System (TSS) or a Settlement System (SS).
+
+EMT or FIAT
+
+Settle instruments in their denominated FIAT currencies or choose EMT for settlement currencies. We support EURC, USDC, EURCV, USDCV, EURAU.
+
+Learn more
+
+Unlock all digital securities. Connect today.
+
+Connect to 360X and access all digital securities no matter where they originated or custodized. Start your desks journey toward on-chain capital markets, today.
+
+Contact us
+
+REGULATION & COMPLIANCE
+
+Our commitment to regulatory compliance extends to all our partners. For a reliable trading environment.
+Regulation
+
+We are regulated and licensed by BaFin and Bundesbank. Ensuring the security and integrity of our customers' trading experience is paramount to us.
+
+Audits
+
+We regularly undergo independent audits and WpHg examinations to ensure complete compliance and transparency.
+
+Service Providers
+
+We meticulously assess and evaluate our partners to ensure a seamless and compliant experience. We place the same level of trust in our partners as our clients place in us.
+
+Infrastructure Security
+
+We regularly perform penetration tests on our infrastructure to uphold robust security measures, resulting in institutional-grade infrastructure.
+
+Our licenses
+
+NEWS
+
+Ideas. Insights. News.
+
+COMPANY ANNOUNCEMENT
+
+Deutsche Börse Group Offers 24/7 Global Trading for Tokenized DAX 40 Equities on 360X
+Deutsche Börse Group Offers 24/7 Global Trading for Tokenized DAX 40 Equities on 360X
+
+xStocks brings the DAX 40 onchain, opening Germany’s largest listed companies to 24/7 global trading on 360X. Tokenized shares of all 40 DAX constituents arrive as part of an xStocks expansion into UK- and EU-listed equities, building on Payward’s strategic partnership with Deutsche Börse Group. Tokenized versions of SAP (SAPx), Siemens (SIEx), Allianz (ALV.DEx), Deutsche Telekom (DTE.DEx) are available from day one.
+
+COMPANY ANNOUNCEMENT
+
+Deutsche Börse Group Launches 24/7 Trading for DAX 40 Equities on 360X
+Deutsche Börse Group Launches 24/7 Trading for DAX 40 Equities on 360X
+
+Deutsche Börse Group introduces an extended market model combining core Xetra market liquidity with 24/7 trading via 360X, its affiliated entity.
+
+PRODUCT UPDATE
+
+Trading venue eligibility check now available
+Trading venue eligibility check now available
+
+Specify your market segment, firm type, and instruments to check your organisation's eligibility to onboard with 360X.
+
+Learn more
+
+360X AG
+Westend Carree, Grüneburgweg 16-18
+60322 Frankfurt am Main
+
+MIC: 360X, 360M, 360D
+LEI: 529900M42L36KXZ1JD69
+
+LinkedIn
+
+Venue
+
+Broker Dealers
+
+Market Makers
+
+Issuers
+
+Listed Instruments
+
+Trading Hours
+
+Trading Calendar
+
+Membership
+
+Developers
+
+Docs
+
+Status
+
+REST API
+
+FIX
+
+WebSockets
+
+Connect
+
+Company
+
+About
+
+News
+
+Contact
+
+Helpdesk
+
+Careers
+
+Media Kit
+
+Legal
+
+Imprint
+
+Privacy Policy
+
+General Terms
+
+General Resources
+
+Rules and Regs
+
+Whistleblowing
+
+Portal
+
+Investor Relations
+
+Supervisory Board
+
+OTC Open
+
+MTF Open
+
+DLT-MTF Open
+
+360X AG (“360X”) is a BaFin-regulated investment firm. Content is for informational purposes only and intended solely for professional clients (MiFID II) and does not constitute investment advice, an offer, or a solicitation to trade. 360X makes no warranties regarding the content's completeness or accuracy and accepts no liability for reliance placed upon it. Content may contain forward-looking statements subject to market risks and changes. For full terms, please refer to the 360X General Terms or contact info@360x.com.
+
+© 2026 360X AG All rights reserved.
+
+ 

@@ -1,0 +1,175 @@
+General menu
+
+Navigate easily with quick search and customize the application.
+
+Lise
+Dashboard
+Market
+About
+Resources
+Create an account
+Login
+
+THE NEW EXCHANGE
+
+Lightning Stock Exchange
+
+First unified market infrastructure in Europe for natively tokenised equities
+
+Mission
+
+Reconnecting savers with the real economy
+
+We believe that capital markets are essential to bridging the gap between available savings and financing needs.
+
+Households have capital to invest; companies need funding to grow. Yet the two rarely meet. A modern, accessible, and transparent market infrastructure is the prerequisite for this connection to happen — and for savings to genuinely finance the productive economy.
+
+Vision
+
+Rethinking the stock exchange. The era of the Unified Market
+
+Technology is a powerful driver of change. Stock exchanges have always evolved to meet their times — and today, that evolution points toward the Unified Market: a seamless, frictionless flow across the entire security lifecycle.
+
+Operating under the European regulatory framework, Lise has build a unified infrastructure where technological innovation finally delivers real capital efficiency — positioning France at the forefront of this new generation of markets.
+
+Tokenisation
+
+The new market standard
+
+Tokenisation means representing a financial asset — a share, a bond — as a digital security on a DLT (blockchain) infrastructure, while preserving the same legal rights.
+
+12th – 16th century
+
+From the public square to the "Beurs
+
+In Bruges, at the Van der Beurse family house, commerce found a dedicated home: trust moved out of the fairs and into a permanent marketplace.
+
+1602
+
+The Modern "Share"
+
+The Dutch East India Company in Amsterdam created the tradeable ownership stake — the "share." Ownership became liquid, and the secondary market was born
+
+1971
+
+Digital breakthrough
+
+Birth of NASDAQ, the first electronic stock exchange, and the dematerialisation of paper certificates. In France, the famous "Corbeille" trading floor at the Palais Brongniart closed for good in 1987.
+
+From 2000
+
+Fragmentation & algorithmic
+
+The internet and high-frequency trading accelerate flows and scatter liquidity across servers and platforms.
+
+Today
+
+The era of the Unified Market
+
+Lise reunifies fragmented functions into a native DLT and tokenised flow, ushering in a new generation of market infrastructure.
+
+What we do
+The Stock exchange, end to end
+
+Lise bridges two worlds that were once separate: trading and post-trade. For the first time, a single interface lets you manage the entire lifecycle of a security — from its issuance on the market to day-to-day shareholder management.
+
+Market & Trading
+Settlement system & CSD
+Corporate actions & Governance
+Regulated & supervised
+Issuance & Trading
+
+— A regulated equity market operating as a Multilateral Trading Facility (MTF)
+
+— Securities trading between buyers and sellers through an order book
+
+— A market that never sleeps: open around the clock, 24/7
+
+Technology
+
+An on-chain market
+
+DLT (Distributed Ledger Technology, or blockchain) is the foundation of our infrastructure
+
+01
+Tokenisation
+
+Full dematerialisation of securities to optimise trading and registry traceability
+
+02
+Atomic settlement
+
+Simultaneous transfer of securities (shares) and cash (euros) in a single operation, eliminating settlement failure and all counterparty risk
+
+03
+Permissioned DLT
+
+Lise uses a Hyperledger Besu blockchain. Access to registry data and node validation is strictly limited to Lise and regulatory authorities.
+
+Our shareholders
+
+At the heart of the financial ecosystem
+
+Lise draws on the expertise of leading institutional partners to build tomorrow's market infrastructure.
+
+BP
+BNP Paribas
+EUROPEAN BANKING LEADER
+The leading banking group in the eurozone. Present across the entire financial value chain, BNP Paribas has supported Lise's development as a strategic partner since its earliest stages.
+C
+CACEIS
+ASSET SERVICING - GROUPE CRÉDIT AGRICOLE
+A leading banking group dedicated to institutional investors and asset managers. The European leader in post-trade services, CACEIS brings critical expertise in asset custody and fund services.
+B
+Bpifrance
+PUBLIC INVESTMENT BANK
+France's public investment bank, supporting business development and innovation. Bpifrance backs Lise in its mission to transform market infrastructure and finance the real economy.
+Stay up to date with Lise.
+
+Join our waitlist
+
+Subscribe
+
+By subscribing, you agree to receive emails from us. You can unsubscribe at any time.
+
+Lise enables investment in shares. As with any investment of this kind, it involves risks, including the risk of losing your entire investment.
+Lise
+
+Community
+
+Lise on X
+Lise on LinkedIn
+Lise on Instagram
+Lise on YouTube
+Markets
+Initial public offerings (IPOs)
+Secondary market
+Customization
+English
+System theme
+About
+Why an IPO ?
+About Lise
+Market Infrastructure technology
+Information leaflet
+Blog
+Documentation
+Terms of Use
+Privacy and Data Protection Policy
+Complaints Handling Policy
+Pricing Transparency Policy
+Lise Operation Rules
+Complaint Form
+Emergency Form
+
+Investing in shares involves risks, including the risk of total or partial loss of the capital invested and liquidity risk. Past performance is not indicative of future results. Lise does not act in an advisory capacity and does not provide any investment recommendations. Before making any decision, please consult the issuer’s prospectus available at www.lise.com and, where appropriate, seek advice from a professional adviser.
+
+This website is not intended for residents of the United States of America, Canada, Australia or Japan.
+
+Lise SA – A public limited company with a share capital of €3,000,000 – 40 Rue du Colisée, 75008 Paris – Paris Trade and Companies Register No. 938 642 709 – LEI 894500LNKGRT1I5QBU56
+
+An investment firm authorised by the French Prudential Supervision and Resolution Authority (CIB 18883), supervised by the French Financial Markets Authority. Operator of an organised multilateral trading facility (MTF) registered as an SME Growth Market, and of a distributed ledger settlement system, pursuant to Regulation (EU) 2022/858.
+
+© 2026 Lise SA. All rights reserved.
+
+Lise

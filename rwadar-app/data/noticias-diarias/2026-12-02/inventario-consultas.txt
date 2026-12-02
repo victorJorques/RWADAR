@@ -1,0 +1,24 @@
+2026-12-02T10:00:06Z 403 text/html 2389e322946ca6ca2313d5f560987107aba90082e72a56d1904bec0eeab54fea https://www.sec.gov/comments/4-927/4927-1169799-4156107.pdf
+2026-12-02T10:00:06Z 403 text/html 4879710f1e39d31f597c99d3c1e6323d2b1e3d0b24d5185a64a44094ba073d77 https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting
+2026-12-02T10:00:06Z 403 text/html d089c94d279c67bb2090cbbfada618abb992c77a1f956b6a03ff644bea66f1e1 https://www.globenewswire.com/news-release/2026/12/01/3412976/0/en/reality-overtakes-robinhood-becoming-a-top-5-tokenization-issuer-with-200m-in-aum.html
+2026-12-02T10:00:06Z 200 text/html; charset=utf-8 b3b814b58e1f7d2e211ab2a9dc94a58af9ccb28578329857d5e5cf8e60e09ede https://www.kraken.com/legal/bstocks-to-xstocks-exchange-offer
+2026-12-02T10:00:06Z 200 text/html; charset=utf-8 90a5cb2eb9650bfab2943d276f475a6ddf2fbeff7db25fb934df5b28fece54e7 https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026
+2026-12-02T10:00:06Z 200 text/html dd285456a5a9e19d5c3ef79b038cf315e3d1e648170244fdeebf6df271ff2740 https://www.prnewswire.com/news-releases/dl-holdings-interim-revenue-more-than-doubles-as-it-launches-the-next-gen-ai-securities-strategy-302953780.html
+2026-12-02T10:00:06Z 200 text/html ed9b0b31ea53207b8fa235cb972f316755327efc6b685a87039a6660d5bc732d https://www.prnewswire.com/news-releases/polymath-launches-confidential-assets-enabling-privacy-preserving-settlement-of-tokenized-assets-on-its-public-blockchain-302953666.html
+2026-12-02T10:00:06Z 200 text/html 0ed14a9c3bddca28ee4a24bfccde825ea4638f5b572ad7380d0b7cabc6587e76 https://www.luno.com/en-ke/newsroom/luno-and-circle-sign-mou-to-explore-the-next-generation-of-finance-in-africa
+2026-12-02T10:00:06Z 200 text/html; charset=utf-8 cbb6a5c604dc22e3ff7ec270fe9215c9b1ee142f978791588a416a14901af7b5 https://xstocks.fi/news/exchange-your-bstocks-for-xstocks
+2026-12-02T10:00:06Z 200 text/html; charset=UTF-8 2b42ec80690394d02ea96292132a0c949153a30650d137ac417e05622fa4f43b https://www.dlt-finance.com/news/dltfinance-joins-uphold
+2026-12-02T10:00:06Z 200 text/html; charset=UTF-8 0f8c16e14c8a270a0c2cd36f79052981c02fcfca9143c0473713bf170be8c197 https://xrpl.org/blog/
+2026-12-02T10:00:06Z 202 text/html; charset=UTF-8 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 https://bursa.listedcompany.com/news.html/id/2637015
+2026-12-02T10:00:06Z 200 text/html; charset=utf-8 9055c4872564bdbc7da4cdbef56d5cd5da8c30679a5a359404467f6a8c670610 https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux
+2026-12-02T10:00:06Z 200 text/html; charset=utf-8 85466f3fbecc5f42813ad67d592e807a21a7c46e6ddf14e05ed21dcf4fcb1f8c https://www.hkex.com.hk/News/News-Release?sc_lang=en
+2026-12-02T10:00:24Z 200 text/html; charset=utf-8 94fb4e854d592d37ee2f8d0dee55160d8f052a0f6db1763eaa78d67af38b6821 https://www.reental.co/corporate
+2026-12-02T10:00:24Z 404 text/html; charset=utf-8 79146eb7c04872bd0f6c3fce3494bc13285cabab65d1d03914f74070a1c48e5f https://www.reental.co/noticias
+2026-12-02T10:01:03Z 200 text/html; charset=utf-8 deb6e031e36b13e3bf813521319b00070f8bb83467f99ae2d241fb819f51af27 https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en
+2026-12-02T10:01:43Z 200 text/html; charset=UTF-8 fde8542b58a96f8a5050e743506a020efc2f6386c9759a1c1bdd106503303476 https://www.caymanfinance.ky/
+2026-12-02T10:01:43Z 200 text/html; charset=utf-8 4961937461514db06f8902ae0e601849b7338427f24284a3aa1f41c647c8b9bf https://xrpldashboard.com/amendments
+2026-12-02T10:01:43Z 200 text/html; charset=UTF-8 7f12e370b6eee5b979702b004cec04872e3a04537297aa490adcb935b51c52f9 https://www.caymanfinance.ky/news
+2026-12-02T10:01:53Z 200 text/html; charset=UTF-8 2572b63fe0b6ee583fb039408a957d1d8d5308e95fcc1cd5a1be76358ae20496 https://caymanfinance.ky/2026/12/01/cayman-islands-tokenised-real-world-assets-surpass-us1-5bn/
+2026-12-02T10:03:04Z 200 text/html; charset=UTF-8 6a16817a6f31abab6b8dacc33ae1207b82d98f9d98d4b9dfc7e514e9aab4b06b https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html
+2026-12-02T10:03:04Z 200 text/html; charset=utf-8 9666aaf221f4ef24b5295a52fe29c43cb6d8277d86d3de8025235a097980fc9e https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear
+2026-12-02T10:03:04Z 200 text/html; charset=utf-8 17dc102267a17e4b13c7f41e46ec44e7250c820892c21b57fbebedd4946cb99c https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182

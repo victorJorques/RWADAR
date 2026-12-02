@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "actualizadoEl": "2026-12-02",
+  "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
+  "noticias": [
+    {
+      "id": "hkex-piloto-creditos-carbono-tokenizados",
+      "fecha": "2026-12-02",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "La Bolsa de Hong Kong prueba créditos de carbono en tokens",
+      "resumen": "HKEX, la Bolsa de Hong Kong, anuncia el 02/12 que ha completado un piloto en Core Climate, su mercado de créditos de carbono: liquidó en tokens una compraventa de créditos entre dos usuarios, fuera de mercado, con una plataforma de tokenización que aún está desarrollando.",
+      "porQueImporta": "Es una prueba entre empresas, no un producto para particulares. HKEX estudia usar esa plataforma con otros activos y prepara para 2027 otro piloto, con bancos, de financiación con recibos de almacén tokenizados.",
+      "en": {
+        "titulo": "Hong Kong’s exchange tests carbon credits as tokens",
+        "resumen": "HKEX, the Hong Kong stock exchange group, announces on 02/12 that it has completed a pilot on Core Climate, its carbon credit marketplace: it settled an over-the-counter trade of credits between two users as tokens, using a tokenisation platform it is still developing.",
+        "porQueImporta": "It is a test between companies, not a product for retail investors. HKEX is exploring that platform for other assets and is preparing another pilot with banks for 2027, on financing backed by tokenised warehouse receipts.",
+        "tituloInformativo": "HKEX completes a tokenised carbon credit settlement pilot on Core Climate using a tokenisation platform under development"
+      },
+      "fuente": {
+        "nombre": "HKEX, comunicado del 02/12/2026 sobre el piloto de créditos de carbono tokenizados en Core Climate",
+        "url": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "HKEX completa en Core Climate un piloto de liquidación tokenizada de créditos de carbono con una plataforma aún en desarrollo",
+      "imagen": "real-sala-servidores-bastidores"
+    },
+    {
+      "id": "caiman-activos-tokenizados-1500-millones",
+      "fecha": "2026-12-01",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Caimán supera los 1.500 millones de dólares en tokens",
+      "resumen": "Cayman Finance, la asociación del sector financiero de las islas Caimán, cifra el 01/12 en más de 1.500 millones de dólares los activos reales tokenizados de emisores con sede allí, con datos de RWA.xyz. Ya hay 15 fondos tokenizados registrados ante su supervisor (CIMA), frente a 9 en abril.",
+      "porQueImporta": "Entre los lanzamientos del año cita el primer fondo tokenizado de Fidelity International, de liquidez en dólares. La cifra no incluye los fondos de Caimán cuyo administrador de tokens está regulado en otro país.",
+      "en": {
+        "titulo": "Cayman tops $1.5bn in tokenised real-world assets",
+        "resumen": "Cayman Finance, the association of the Cayman Islands financial services industry, puts tokenised real-world assets from issuers based there at more than $1.5bn on 01/12, using RWA.xyz data. 15 tokenised funds are now registered with the regulator (CIMA), up from 9 in April.",
+        "porQueImporta": "Among this year’s launches it cites Fidelity International’s first tokenised fund, a US dollar liquidity fund. The figure excludes Cayman funds whose token administrator is regulated in another jurisdiction.",
+        "tituloInformativo": "Cayman Finance: tokenised real-world assets from Cayman-domiciled issuers exceed $1.5bn, with 15 tokenised funds registered with CIMA"
+      },
+      "fuente": {
+        "nombre": "Cayman Finance, nota del 01/12/2026 sobre los activos tokenizados de emisores de las islas Caimán",
+        "url": "https://caymanfinance.ky/2026/12/01/cayman-islands-tokenised-real-world-assets-surpass-us1-5bn/",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "Cayman Finance: los activos reales tokenizados de emisores de Caimán superan los 1.500 millones de dólares y hay 15 fondos registrados",
+      "imagen": "fondos-liquidez"
+    },
+    {
+      "id": "uphold-compra-dlt-finance",
+      "fecha": "2026-12-01",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "UE",
+      "titulo": "Uphold compra la alemana DLT Finance para valores en tokens",
+      "resumen": "Uphold, empresa de servicios financieros con blockchain, completa el 01/12 la compra de DLT Finance, firma con sede en Alemania y licencias del supervisor alemán (BaFin). Según el comunicado, DLT Finance tiene nueve licencias de empresa de inversión (MiFID) y autorización MiCA para criptoactivos.",
+      "porQueImporta": "La compra amplía el negocio de Uphold con empresas en Europa: bancos, brókeres y fintechs podrán dar a sus clientes productos tokenizados con una sola conexión. Uphold ya tenía autorización MiCA del Banco de Portugal.",
+      "en": {
+        "titulo": "Uphold buys Germany’s DLT Finance for tokenised securities",
+        "resumen": "Uphold, a blockchain financial services company, completes on 01/12 its purchase of DLT Finance, a Germany-based firm licensed by the German regulator (BaFin). According to the release, DLT Finance holds nine investment-firm (MiFID) licences and MiCA crypto-asset authorisation.",
+        "porQueImporta": "The deal expands Uphold’s enterprise business in Europe: banks, brokers and fintechs will be able to give their clients tokenised products through a single integration. Uphold already held MiCA authorisation from the Bank of Portugal.",
+        "tituloInformativo": "Uphold completes the acquisition of DLT Finance, a BaFin-licensed onchain securities infrastructure provider based in Germany"
+      },
+      "fuente": {
+        "nombre": "DLT Finance, comunicado del 01/12/2026 sobre su compra por Uphold",
+        "url": "https://www.dlt-finance.com/news/dltfinance-joins-uphold",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "Uphold completa la compra de DLT Finance, firma alemana con licencias de BaFin que ofrece infraestructura para valores tokenizados",
+      "imagen": "real-bolsa-francfort-toro-oso"
+    },
+    {
+      "id": "kucoin-cinco-tokens-de-acciones-xstocks",
+      "fecha": "2026-12-01",
+      "seccion": "importante",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "KuCoin suma cinco tokens de acciones, de Alphabet a Micron",
+      "resumen": "KuCoin abre el 01/12 en su mercado al contado la compraventa, contra la moneda estable USDT, de cinco xStocks: tokens que representan acciones de Alphabet, SanDisk y Micron y otros dos ligados al S&P 500 y al Nasdaq. Se depositan en la red Solana.",
+      "porQueImporta": "Según KuCoin, cada token está respaldado 1 a 1 por el activo, en manos de un custodio regulado. Solo está disponible en los países donde la ley lo permite y avisa de que los tokens recién listados pueden moverse mucho de precio.",
+      "en": {
+        "titulo": "KuCoin adds five stock tokens, from Alphabet to Micron",
+        "resumen": "KuCoin opens trading on its spot market on 01/12, against the USDT stablecoin, of five xStocks: tokens representing shares of Alphabet, SanDisk and Micron, plus two linked to the S&P 500 and the Nasdaq. They are deposited on the Solana network.",
+        "porQueImporta": "According to KuCoin, each token is backed 1:1 by the asset, held with a regulated custodian. It is only available in eligible jurisdictions, and it warns that newly listed tokens may see large price swings.",
+        "tituloInformativo": "KuCoin lists five xStocks tokenised stocks (GOOGLX, SPYX, QQQX, SNDKX and MUX) against USDT on its spot market"
+      },
+      "fuente": {
+        "nombre": "KuCoin, anuncio del 01/12/2026 de cinco acciones tokenizadas (xStocks) en su mercado al contado",
+        "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "KuCoin lista cinco xStocks (GOOGLX, SPYX, QQQX, SNDKX y MUX) contra USDT en su mercado al contado",
+      "imagen": "real-bolsa-nueva-york-fachada"
+    },
+    {
+      "id": "amf-euroclear-france-liquidacion-tokenizada",
+      "fecha": "2026-11-27",
+      "seccion": "importante",
+      "categoria": "regulacion",
+      "ambito": "UE",
+      "titulo": "Euroclear France podrá liquidar valores tokenizados",
+      "resumen": "El supervisor de los mercados de Francia (AMF) publica el 27/11 su decisión, firmada el 26/11, que aprueba los cambios en las reglas de Euroclear France para integrar D-FMI+, un sistema de liquidación con tecnología de registro distribuido, en su sistema ESES France, al amparo del régimen piloto DLT de la UE.",
+      "porQueImporta": "Según las reglas aprobadas, D-FMI+ se ocupa de la parte de los valores y otra plataforma de la del efectivo, en tokens. Los cambios entran en vigor en la fecha que fije Euroclear France.",
+      "en": {
+        "titulo": "Euroclear France to be able to settle tokenised securities",
+        "resumen": "France’s markets regulator (AMF) publishes on 27/11 its decision, signed on 26/11, approving changes to Euroclear France’s rules to integrate D-FMI+, a settlement system based on distributed ledger technology, into its ESES France system under the EU DLT Pilot Regime.",
+        "porQueImporta": "Under the approved rules, D-FMI+ handles the securities leg while another platform handles the cash leg in tokens. The changes take effect on a date to be set by Euroclear France.",
+        "tituloInformativo": "France’s AMF approves Euroclear France rule changes to integrate the D-FMI+ DLT settlement system into ESES France"
+      },
+      "fuente": {
+        "nombre": "Autoridad de los Mercados Financieros de Francia (AMF), decisión publicada el 27/11/2026 sobre las reglas de Euroclear France",
+        "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "La AMF aprueba que Euroclear France integre el sistema de liquidación DLT D-FMI+ en ESES France",
+      "imagen": "red-europea"
+    },
+    {
+      "id": "cnmv-inscribe-emision-tokenizada-tokenkey",
+      "fecha": "2026-11-27",
+      "seccion": "importante",
+      "categoria": "regulacion",
+      "ambito": "España",
+      "titulo": "La CNMV inscribe una emisión tokenizada de 2,5 millones",
+      "resumen": "La CNMV inscribe a Ursus-3 Capital como entidad responsable del registro de una emisión de obligaciones simples de Tokenkey Properties, representada con tecnología de registros distribuidos, por 2,5 millones de euros (ISIN ES0306102007). La emisión se inscribió en el Registro Mercantil el 2 de octubre.",
+      "porQueImporta": "Es deuda española en blockchain con su registro en la CNMV. La propia CNMV advierte de que la inscripción no implica que haya validado las condiciones de la emisión ni la información del emisor.",
+      "en": {
+        "titulo": "Spain’s CNMV registers a €2.5 million tokenised bond issue",
+        "resumen": "Spain’s CNMV registers Ursus-3 Capital as the entity responsible for recording an issue of plain bonds by Tokenkey Properties, represented using distributed ledger technology, for €2.5 million (ISIN ES0306102007). The issue was entered in the Commercial Registry on 2 October.",
+        "porQueImporta": "It is Spanish debt on a blockchain with its registration at the CNMV. The CNMV itself warns that the registration does not mean it has validated the terms of the issue or the issuer’s information.",
+        "tituloInformativo": "Spain’s CNMV registers Ursus-3 Capital as the DLT registry entity for a €2.5 million Tokenkey bond issue"
+      },
+      "fuente": {
+        "nombre": "CNMV, registro de entidades responsables de valores negociables basados en TRD (27/11/2026)",
+        "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "La CNMV inscribe a Ursus-3 Capital como registro de una emisión tokenizada de Tokenkey de 2,5 millones",
+      "imagen": "real-cnmv-sede-madrid"
+    },
+    {
+      "id": "reental-incidente-seguridad-18-noviembre",
+      "fecha": "2026-11-24",
+      "seccion": "importante",
+      "categoria": "riesgo",
+      "ambito": "España",
+      "titulo": "Reental repone con dinero propio los 499.000 USDT robados",
+      "resumen": "Reental, plataforma de inmuebles tokenizados, informa de que el 18/11 un ataque a credenciales de su equipo permitió sacar unos 499.000 USDT de sus contratos de reparto de rendimientos y de cierre de un proyecto, y mover tokens de inmuebles. Dice que ha recuperado todos esos tokens y volvió a operar el 21/11.",
+      "porQueImporta": "Repuso esos USDT con dinero propio; los robados no se han recuperado. Según Reental, los inmuebles y los derechos de los inversores siguen intactos y no ha visto robos desde sus carteras personales. Estudia ampliar las auditorías externas.",
+      "en": {
+        "titulo": "Reental repays 499,000 stolen USDT from its own funds",
+        "resumen": "Reental, a tokenised real estate platform, reports that on 18/11 an attack on its team’s credentials let attackers take about 499,000 USDT from its yield distribution and project closing contracts, and move property tokens. It says it has recovered all those tokens and resumed operations on 21/11.",
+        "porQueImporta": "It repaid those USDT from its own funds; the stolen ones are not yet recovered. Reental says the properties and investors’ rights remain intact and it found no thefts from their personal wallets. It is weighing wider external audits.",
+        "tituloInformativo": "Reental reports on the 18 November security incident: property tokens recovered and about 499,000 USDT repaid from its own funds"
+      },
+      "fuente": {
+        "nombre": "Reental, informe sobre el incidente de seguridad del 18 de noviembre de 2026",
+        "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "Reental informa del incidente del 18 de noviembre: recupera los tokens de inmuebles y repone unos 499.000 USDT con fondos propios",
+      "imagen": "real-servidores-cables"
+    },
+    {
+      "id": "bce-valores-tokenizados-garantia-2027",
+      "fecha": "2026-11-23",
+      "seccion": "importante",
+      "categoria": "regulacion",
+      "ambito": "UE",
+      "titulo": "El BCE aceptará ciertos valores tokenizados en garantía",
+      "resumen": "El BCE ha aprobado que ciertos valores negociables emitidos en plataformas autorizadas bajo el régimen piloto DLT de la UE puedan servir de garantía en operaciones de crédito del Eurosistema. La aplicación está prevista para junio de 2027.",
+      "porQueImporta": "Las entidades que se financian con el Eurosistema podrán aportar esos valores como respaldo si cumplen los criterios habituales y los requisitos específicos. El sistema de liquidación tendrá que ofrecer acceso a TARGET2-Securities.",
+      "en": {
+        "titulo": "ECB to accept some tokenised securities as collateral",
+        "resumen": "The ECB has approved the use of certain marketable securities issued on platforms authorised under the EU DLT Pilot Regime as collateral in Eurosystem credit operations. Implementation is planned for June 2027.",
+        "porQueImporta": "Institutions borrowing from the Eurosystem will be able to pledge those securities if they meet standard and specific requirements. Their settlement system must offer settlement in TARGET2-Securities.",
+        "tituloInformativo": "The ECB expands eligible Eurosystem collateral to certain marketable securities issued on authorised DLT platforms"
+      },
+      "fuente": {
+        "nombre": "Banco Central Europeo, comunicado del 23/11/2026 sobre activos basados en DLT como garantía",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-02",
+      "tituloInformativo": "El BCE amplía las garantías admisibles del Eurosistema a ciertos valores negociables emitidos en plataformas DLT autorizadas",
+      "imagen": "real-bce-francfort"
+    }
+  ]
+}

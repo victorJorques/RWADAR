@@ -1,0 +1,178 @@
+{
+ "axiology-lista-bonos": {
+  "url": "https://tss.axiology.xyz/bonds",
+  "horaUtc": "2026-12-02T09:59:37Z",
+  "http": 200,
+  "archivo": "fuentes/axiology-lista-bonos.txt",
+  "sha256": "ad47983a131a234cf0caeb336dd6b960acc056f34267e9d290802eff7ccd2923",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-duk-hoy": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-02T09:59:32Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-duk-hoy.txt",
+  "sha256": "1286af823bcbe6a7da4b3bc46a3c5cd0a022c8111c67a07cc6fa304c6dc048ed",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-ficha-chorzow-iii": {
+  "url": "https://www.bondea.lt/lt/projektai/nordspace-chorzow-obligacijos-iii-etapas",
+  "horaUtc": "2026-12-02T09:59:43Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-ficha-chorzow-iii.txt",
+  "sha256": "9fb9238c26c5b27cb1a420ed72e9bec404d7c520f42aba7d0381e44d21cfe5a7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-ficha-riga-vi": {
+  "url": "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas",
+  "horaUtc": "2026-12-02T09:59:27Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-ficha-riga-vi.txt",
+  "sha256": "a629fb4e782c81724775efec3d7426216baca3ac33a7a2ce12c2febed8d67a55",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-lista-proyectos": {
+  "url": "https://www.bondea.lt/lt/projektai",
+  "horaUtc": "2026-12-02T09:59:50Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-lista-proyectos.txt",
+  "sha256": "a4e33f9890dad16f554caa933408e97c49eea1725758a9a7471a47d491131168",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "conda-campana-devolo": {
+  "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+  "horaUtc": "2026-12-02T09:59:59Z",
+  "http": 200,
+  "archivo": "fuentes/conda-campana-devolo.txt",
+  "sha256": "a1ac1e14f7fee3064a18a94c889167f87cfa6f65b4f2bccbe69768f7f47d8327",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (contacto del emisor y un inversor)"
+ },
+ "franklin-comunicado-euro": {
+  "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund",
+  "horaUtc": "2026-12-02T10:01:00Z",
+  "http": 200,
+  "archivo": "fuentes/franklin-comunicado-euro.txt",
+  "sha256": "d5ce65349688585071977ce55db8c7cc17951a61454e5b0bace4e84a1dec9a35",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (citas de dos directivos)"
+ },
+ "liqi-lista-tokens": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-02T09:59:06Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-lista-tokens.txt",
+  "sha256": "7fa12afe15df9af63cb26e8ee7225ea6f27e7724fd01df245f0cb9b1cf5608b2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-tramo-pedu09": {
+  "url": "https://tokens.liqi.com.br/tokens/PEDU?tranche=PEDUUNQ09",
+  "horaUtc": "2026-12-02T09:58:55Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-tramo-pedu09.txt",
+  "sha256": "a031cdb0f7c47b127f34dcdb6aaef6c6cff98ee279ea08bb84752cd4cc4c940a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-tramo-recon1sr01": {
+  "url": "https://tokens.liqi.com.br/tokens/RECON1?tranche=RECON1SR01",
+  "horaUtc": "2026-12-02T09:59:10Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-tramo-recon1sr01.txt",
+  "sha256": "7646efc853f15f802f502fe26c1bd0af97ae1f92db1e33ac236316f69a52118b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nyala-valores-electronicos": {
+  "url": "https://www.nyala.de/en/products/electronic-securities",
+  "horaUtc": "2026-12-02T10:00:04Z",
+  "http": 200,
+  "archivo": "fuentes/nyala-valores-electronicos.txt",
+  "sha256": "795e0e4b232711fae94ea3c7e47280f70becc781903eb83921740a247811d174",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (contacto de un empleado)"
+ },
+ "raiz-ficha-milaires": {
+  "url": "https://raiz.finance/proyectos/milaires",
+  "horaUtc": "2026-12-02T10:00:46Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-ficha-milaires.txt",
+  "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "raiz-lista-proyectos": {
+  "url": "https://raiz.finance/proyectos",
+  "horaUtc": "2026-12-02T10:00:41Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-lista-proyectos.txt",
+  "sha256": "be279cbeb1a58552428c8f0fd8755da2245e0437d87cf04d7f8742dd6f6a4620",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "raiz-marco-legal-hoy": {
+  "url": "https://raiz.finance/marco-legal",
+  "horaUtc": "2026-12-02T10:00:54Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-marco-legal-hoy.txt",
+  "sha256": "3cd4d1416bc8d1c6843f1ef77525b1ed4bdae076a7644d1ec7cbc1b07b992708",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "raiz-preguntas": {
+  "url": "https://raiz.finance/faqs",
+  "horaUtc": "2026-12-02T10:00:50Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-preguntas.txt",
+  "sha256": "14ee2cac4b3a5851a54c6e4a10741f918023d982f01c71fb2bb1c86cf23398d4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "superstate-ficha-iroxx": {
+  "url": "https://superstate.com/assets/iroxx",
+  "horaUtc": "2026-12-02T10:00:10Z",
+  "http": 200,
+  "archivo": "fuentes/superstate-ficha-iroxx.txt",
+  "sha256": "dc9e7cb769f4e63705c10817d74d155bfca5e48b48725cdc083b92720b63c731",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-ficha-iber1": {
+  "url": "https://www.tohkn.com/en/issuances/iber1",
+  "horaUtc": "2026-12-02T10:00:23Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-ficha-iber1.txt",
+  "sha256": "c8356b7f1c24887c7aead27bdd727ec2520014e99caf5dcb339ab1d9bdfec7ff",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-ficha-mmlti1": {
+  "url": "https://www.tohkn.com/en/issuances/mmlti1",
+  "horaUtc": "2026-12-02T10:00:28Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-ficha-mmlti1.txt",
+  "sha256": "d9dc9721b8eb64cec6d340dc0c8fc37f7599cb541d97287eb357955c1a370a1c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-ficha-rncrrev": {
+  "url": "https://www.tohkn.com/en/issuances/rncrrev",
+  "horaUtc": "2026-12-02T10:00:32Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-ficha-rncrrev.txt",
+  "sha256": "693c34fa984cf061903716a4601cebc232a619fdc32d3bab970084888fa3b781",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-lista-emisiones": {
+  "url": "https://www.tohkn.com/en/issuances",
+  "horaUtc": "2026-12-02T10:00:19Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-lista-emisiones.txt",
+  "sha256": "1b619c180a50298c17b2a37fd15a0b90ca3476bbb42ac9ea17613df0e7870433",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-lista-restringidos": {
+  "url": "https://tohkn.com/legal/restricted",
+  "horaUtc": "2026-12-02T10:02:22Z",
+  "http": 404,
+  "archivo": "fuentes/tohkn-lista-restringidos.txt",
+  "sha256": "8dea9823d071304b8ad9da53b68729b050f04991c19b8b94278e79ff7178dbe5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-terminos": {
+  "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+  "horaUtc": "2026-12-02T10:00:37Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-terminos.txt",
+  "sha256": "e100d17b61a6d6ab1c2a0323cdb15c60eb20d170e21f767aeb7335da5fe598ce",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

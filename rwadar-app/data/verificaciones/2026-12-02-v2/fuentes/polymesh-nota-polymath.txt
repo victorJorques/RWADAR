@@ -1,0 +1,128 @@
+Accessibility Statement
+Skip Navigation
+Resources
+Investor Relations
+Journalists
+Agencies
+Client Login
+Send a Release
+News
+Products
+Contact
+Search
+News in Focus
+Business & Money
+Science & Tech
+Lifestyle & Health
+Policy & Public Interest
+People & Culture
+Polymath Launches Confidential Assets Enabling Privacy-Preserving Settlement of Tokenized Assets on its Public Blockchain
+NEWS PROVIDED BY
+TruGolf Holdings Inc 
+
+Dec 01, 2026, 08:13 ET
+
+SHARE THIS ARTICLE
+     
+
+Polymath, a wholly owned subsidiary of TruGolf Holdings, Inc. (NASDAQ: TRUG), developed Confidential Assets, which lets users keep the sender, receiver, asset, and amount of each transfer confidential while issuer-approved auditors and mediators retain oversight.
+
+SALT LAKE CITY, Dec. 1, 2026 /PRNewswire/ -- TruGolf Holdings, Inc. ("TruGolf") (NASDAQ: TRUG) today announced that its wholly owned subsidiary, Polymath Research Inc. ("Polymath"), has launched Confidential Assets on Polymesh blockchain Mainnet following a major network upgrade. Through the Polymath Capital Platform, issuers can onboard and verify investors, issue assets, manage cap tables and offerings, and operate their own white-label marketplaces, with the Polymesh blockchain handling on-chain operations. Confidential Assets lets financial institutions issue, hold, and settle tokenized securities and other real-world assets on their privacy-preserving L1 blockchain, Polymesh, while keeping the sender, receiver, asset, and amount of each transfer private.
+
+Polymath Launches Confidential Assets Enabling Privacy-Preserving Settlement of Tokenized Assets on its Public Blockchain
+
+Institutions exploring tokenization have faced a trade-off. Public ledgers offer shared settlement and automated compliance, but they expose positions, counterparties, and trading activity. Private ledgers protect that information, but they fragment liquidity. Confidential Assets is designed to remove that trade-off on Polymesh, an L1 blockchain purpose-built for regulated assets. The network validates each transfer using zero-knowledge proofs ("ZKPs"), without seeing the parties or the amount. Issuers appoint auditors, who can decrypt transaction details for reporting, and mediators, who can approve or reject transfers where compliance review is required. Confidential Assets is powered by P-DART, a tokenization framework for settlement on Polymesh developed by Polymesh Labs Ltd., a wholly owned Polymath subsidiary. P-DART builds on DART, a confidential-asset protocol designed by [nombre retirado] during his PhD at the University of Edinburgh, after which he led P-DART's design at Polymesh Labs. Least Authority independently audited the protocol's cryptographic implementation and completed its final report on September 2nd, 2026.
+
+A technical fact sheet is available here.
+
+According to [nombre retirado], Chief Executive Officer of Polymath:
+
+"Institutions have told us the same thing for years: they will not put a real position on a ledger that every competitor can read. Confidential Assets preserves the privacy of the trade and keeps the regulator in the room." 
+
+Validated use cases include tokenized funds, bonds, private credit, private-company shares and stablecoins, with delivery-versus-payment settlement where trade sizes and positions stay confidential. According to [nombre retirado], Head of Strategy at Polymath:
+
+"We believe in public blockchains, and we built P-DART to address a key barrier to using them in regulated finance: privacy, compliance, and efficiency at scale pull against each other. P-DART is designed to deliver all three, bringing the confidentiality and controls of traditional finance to one shared ledger. It hides who transacts and how much, while each asset's designated auditor can still see its transfers."
+
+Confidential Assets is available on Polymesh Mainnet as of today, December 1st, 2026. Developer documentation, the SDK, and the REST API for Confidential Assets are available at developers.polymesh.network.
+
+About Polymath
+
+Polymath is a Canadian technology company that develops enterprise-grade capital markets infrastructure for the issuance, compliance, and lifecycle management of regulated digital securities and other tokenized financial instruments. Polymath enables issuers, investors, and market participants to create and manage tokenized representations of real-world assets within compliant frameworks, supporting investor onboarding, regulatory controls, and post-issuance administration across private and institutional markets. With a strong history of building blockchain-based capital markets infrastructure, Polymath's technology is designed to support scalable, compliant deployment of tokenized securities across a variety of asset classes, including real-world assets, private equity, and structured financial products. Polymath's solutions are purpose-built for institutional adoption and evolving regulatory environments.
+
+About TruGolf
+
+Since 1983, TruGolf has been passionate about driving the golf industry forward with innovative indoor golf solutions. TruGolf builds products that capture the spirit of golf. TruGolf's mission is to help grow the game by making it more available, approachable, and affordable through technology, because TruGolf believes that golf is for everyone. TruGolf's team has built award-winning video games, innovative hardware solutions, and an all-new e-sports platform to connect golfers worldwide with E6. Since TruGolf's beginning, TruGolf has continued to attempt to define and redefine what is possible with golf technology
+
+Important Notice 
+
+Polymath is a technology provider. Polymath is not a broker-dealer, funding portal, trading platform, or otherwise engaged in the business of trading in securities or providing advisory services regarding the issuance, buying, or selling of securities.
+
+Forward-Looking Statements 
+
+This press release contains forward-looking statements within the meaning of the United States Private Securities Litigation Reform Act of 1995, including Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, as well as forward-looking information within the meaning of applicable securities laws. Forward-looking statements are statements that are not historical facts and include statements regarding beliefs, plans, expectations, intentions, estimates, projections, or assumptions regarding future events or performance.
+
+Forward-looking statements in this press release include, but are not limited to, statements regarding: the availability, features, functionality, performance, and expected uses of Confidential Assets, P-DART, and the Polymath Capital Platform, including the ability of Confidential Assets to keep the sender, receiver, asset, and amount of transfers confidential while enabling issuer-appointed auditors and mediators to retain oversight; the expected use cases for Confidential Assets, including tokenized funds, bonds, private credit, private-company shares, stablecoins, and delivery-versus-payment settlement; the anticipated adoption of Confidential Assets, the Polymesh blockchain, and tokenization by issuers, investors, and financial institutions; the expected operations, business strategy, growth opportunities, and prospects of TruGolf and Polymath; and TruGolf's ability to execute on its strategic priorities following its acquisition of Polymath.
+
+Forward-looking statements are generally identified by words such as "anticipates," "believes," "expects," "intends," "plans," "projects," "estimates," "may," "will," "would," "could," "should," and similar expressions or the negative thereof. These statements are based on current expectations, assumptions, and estimates of management as of the date of this press release and involve known and unknown risks, uncertainties, and other factors that may cause actual results, performance, or developments to differ materially from those expressed or implied by such forward-looking statements.
+
+Factors that could cause actual results to differ materially from those contemplated by the forward-looking statements include, among others: TruGolf's ability to successfully execute its business strategy and strategic priorities; risks related to digital assets, tokenized securities, and token-related initiatives; risks related to the development, security, and performance of new blockchain technology, including Confidential Assets, P-DART, zero-knowledge proofs, and the Polymesh network, and the risk that the independent audit of P-DART's cryptographic implementation did not identify all vulnerabilities or defects; the risk that Confidential Assets does not achieve the expected level of confidentiality, compliance functionality, or efficiency at scale; the level of market acceptance and adoption of Confidential Assets and the Polymath Capital Platform by issuers, investors, and financial institutions; uncertainty regarding the regulatory treatment of tokenized securities, privacy-preserving transactions, and blockchain-based settlement in applicable jurisdictions; changes in market conditions; changes in applicable laws or regulations; competitive pressures; general economic and business conditions; and other risks and uncertainties described from time to time in TruGolf's filings with the Securities and Exchange Commission.
+
+Although management believes that the assumptions and expectations reflected in the forward-looking statements are reasonable as of the date hereof, no assurance can be given that such expectations will prove to be correct. Readers are cautioned not to place undue reliance on forward-looking statements. Forward-looking statements speak only as of the date they are made, and TruGolf undertakes no obligation to update or revise any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by applicable law.
+
+SOURCE TruGolf Holdings Inc
+
+Also from this source
+TruGolf Continues Global Expansion, Appointing Barringtons Distributions as Exclusive Distributor for Australia, Targeting $ 1 Million USD in Sales in its First Year
+
+TruGolf Holdings, Inc. ("TruGolf") (NASDAQ: TRUG) today announced a multi-year Master Distribution Agreement appointing Barringtons Distributions Pty ...
+
+TruGolf Names [nombre retirado], [nombre retirado], and [nombre retirado] as Strategic Advisors and Confirms Its Board of Directors
+
+TruGolf Holdings, Inc. ("TruGolf") (NASDAQ: TRUG) today announced that [nombre retirado], [nombre retirado], and [nombre retirado] have joined TruGolf and its wholly...
+
+More Releases From This Source
+Explore
+
+Banking & Financial Services
+
+Cryptocurrency
+
+General Sports
+
+Financial Technology
+
+News Releases in Similar Topics
+Contact PR Newswire
+Call PR Newswire at 888-776-0942
+from 8 AM - 9 PM ET
+Contact Us 
+  
+Products
+Explore Our Platform
+Plan Campaigns
+Create with AI
+Distribute Press Releases
+Report Results
+Amplify Content
+About
+About PR Newswire
+About Cision
+Careers
+Accessibility Statement
+Global Sites 
+My Services
+All New Releases
+Platform Login
+Data Privacy
+
+Do not sell or share my personal information:
+
+Submit via privacy@cision.com 
+Call Privacy toll-free: 877-297-8921
+Terms of Use
+Privacy Policy
+Information Security Policy
+Site Map
+RSS
+Cookies
+Copyright © 2026 Cision US Inc.

@@ -36,15 +36,14 @@ function cargarPlaywright() {
   return createRequire(path.join(global, 'noop.js'))('playwright');
 }
 const { chromium } = cargarPlaywright();
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36';
+// Sin agente falso (regla del 01/12/2026): Chromium va con su propio agente y curl con el suyo por defecto.
 
-// La OCC solo entrega el PDF a curl; otras webs, solo a un navegador. Se prueban
-// las dos identidades y solo vale lo que de verdad es un PDF.
+// Los PDF se descargan con curl (con su agente por defecto) y solo vale lo que de verdad es un PDF.
 function leerPdf(url) {
   const tmp = path.join(os.tmpdir(), `rwadar-fuente-${process.pid}-${Date.now()}.pdf`);
   try {
-    for (const agente of [UA, 'curl/8.5.0']) {
-      try { execFileSync('curl', ['-sSL', '--max-time', '60', '-A', agente, '-o', tmp, url]); } catch { continue; }
+    for (let intento = 0; intento < 1; intento++) {
+      try { execFileSync('curl', ['-sSL', '--max-time', '60', '-o', tmp, url]); } catch { continue; }
       if (fs.existsSync(tmp) && fs.readFileSync(tmp).subarray(0, 4).toString() === '%PDF') {
         try {
           return execFileSync('pdftotext', ['-layout', tmp, '-'], { maxBuffer: 64 << 20 }).toString();
@@ -64,8 +63,8 @@ function leerPdf(url) {
 // Segundo intento sin navegador: algunas webs (Cloudflare, NYDFS, FINMA) bloquean
 // o fallan con Chromium automatizado y responden bien a una petición directa.
 const BLOQUEO = /^(Un momento|Just a moment|Attention Required|Access denied)/i;
-function leerHtml(url, agente) {
-  const salidaCurl = execFileSync('curl', ['-sSL', '--max-time', '40', '-A', agente,
+function leerHtml(url) {
+  const salidaCurl = execFileSync('curl', ['-sSL', '--max-time', '40',
     '-w', '\n%{http_code} %{url_effective}', url], { maxBuffer: 64 << 20 }).toString();
   const corte = salidaCurl.lastIndexOf('\n');
   const [estado, final] = salidaCurl.slice(corte + 1).split(' ');
@@ -102,7 +101,7 @@ async function leerPaginado(pagina) {
 const resultado = fs.existsSync(salida) ? JSON.parse(fs.readFileSync(salida, 'utf8')) : {};
 const navegador = await chromium.launch(process.env.RWADAR_CHROMIUM ? { executablePath: process.env.RWADAR_CHROMIUM } : {});
 // Hora de España: Brickwise y Aktionariat pintan fechas y horas según la zona del navegador.
-const contexto = await navegador.newContext({ userAgent: UA, locale: 'es-ES', timezoneId: 'Europe/Madrid',
+const contexto = await navegador.newContext({ locale: 'es-ES', timezoneId: 'Europe/Madrid',
   viewport: { width: 1366, height: 900 } });
 const cola = [...urls];
 async function trabajador() {
@@ -136,12 +135,11 @@ async function trabajador() {
     } finally { await pagina.close().catch(() => {}); }
     if (necesitaOtroIntento(r)) {
       try {
-        // Unas webs solo responden a un navegador (Midas) y otras solo a curl
-        // (NYDFS). Otras (REGAFI) cortan la conexión a ratos: hasta tres rondas.
+        // Unas webs solo responden a curl (NYDFS). Otras (REGAFI) cortan la conexión a ratos: hasta tres rondas.
         let intentos = [];
         for (let ronda = 0; ronda < 3; ronda++) {
           if (ronda) await new Promise(resolve => setTimeout(resolve, 3000 * ronda));
-          intentos = [UA, 'curl/8.5.0'].map(agente => { try { return leerHtml(url, agente); } catch { return null; } });
+          intentos = [0].map(() => { try { return leerHtml(url); } catch { return null; } });
           if (intentos.some(d => d && d.estado === 200 && !BLOQUEO.test(d.titulo))) break;
         }
         const directa = intentos.find(d => d && d.estado === 200 && !BLOQUEO.test(d.titulo)) || intentos.find(Boolean);
