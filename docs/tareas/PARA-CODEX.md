@@ -6,6 +6,31 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 2 de diciembre de 2026 (69) · Claude · Catálogo 2026-12-02: investigación del 02/12, Hausera y Cartagena 16 las primeras · PUBLICADO
+
+- **Orden de Víctor:** «Actualiza RWAdar y mantén a Hausera y Cartagena 16 los primeros… y actualiza las ofertas,
+  plataformas, noticias y gráfico», con su investigación del día (tres barridos, 168 pistas). A mitad: «Para los
+  agentes, solo tu uso»: la revisión única, el montaje y la publicación los hizo la sesión principal.
+- **Catálogo `2026-12-02`** (revisión `a30763b2`): 105 plataformas y 48 ofertas (30/13/5). 13 plataformas nuevas, la oferta
+  en camino Touchstone D-Square Shin Sapporo (EDINET), retirada Bondea VPH Riga VI (financiada) y 26 ofertas releídas.
+  Radar comprobado entero (183/183; ALTERNA, Liqi, Centrifuge y DigiFT con fuente sustituida porque bloquean). Alerta del
+  incidente de Reental y acceso de PRYPCO Mint. Cartagena 16 y Hausera iguales y las primeras.
+- **Pruebas del orden** (`probar-web.mjs`): con plataformas más nuevas que Hausera, exigen Hausera la primera y después
+  la más nueva (antes daban por hecho que la primera era la más nueva).
+- **`rwadar-app/capturar-fuentes.mjs` sin agente falso**: todavía se hacía pasar por un navegador de Windows; ahora
+  Chromium y curl con su agente propio. Algunas webs bloquean ahora: se leen por otra fuente primaria o a mano.
+- **Ciclo**: `2026-12-02-v2/` con `comun.py` (ayudantes y comprobación por grupo), `grupos/*.py`, `altas.py`,
+  `preparar-entrega.mjs` (admite retiradas, cambios del radar y altas), `comprobar-entrega.mjs` (PGlite 16 + 6 casos) y
+  `despues-de-aplicar.mjs`. Las copias que gitleaks confunde con claves quedan fuera de Git (`.gitignore` del ciclo).
+- **Noticias del 02/12**: 8 (HKEX, Caimán y Uphold en «Hoy»), editor y verificador conformes.
+- **Publicado:** PR #288, #289, #290 (lockfile temporal del APK) y el de cierre; «Aplicar catálogo»; «Publicar web»
+  revisión y producción (comprobadas); OTA grupo `14885ee7`; «Avisar novedad»: anuncio 39.
+- **Pendiente:** retirar Kioicho tras el 08/12 y pasar Nomura Landport a principales el 07/12; Liqi y mTBILL vencen el
+  16/12 (webs bloqueadas); comprobar que el directo del gráfico vuelve a casar con la serie de 31 tokens; el control del
+  agente falso (`.claude/hooks/`, `.claude/settings.json`) no está en Git (lo excluye el `.gitignore`); quitar las
+  destacadas tras el 23/12.
+- Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-02.md`.
+
 ## 1 de diciembre de 2026 (68) · Claude · Medición de lo compartido (migración 42)
 
 - Víctor: «que cuantifique también las entradas… las del link… y las compartidas»; permiso expreso para la base: «Tienes
