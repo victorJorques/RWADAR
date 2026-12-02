@@ -62,7 +62,7 @@ y sin eludir bloqueos). Lo que no se pudo leer así no entra. Las pistas no son 
   serie del 02/12 (31 tokens, 43.806 millones de USD).
 - El directo del gráfico (`/api/tokenizacion/directo`) respondía «directo_no_casa» justo después de publicar: la base
   sumaba la lista de 30 tokens de la serie anterior y la web ya sirve la de 31. La base relee la lista publicada cada
-  15 minutos (ver abajo).
+  15 minutos: a las 11:24 UTC ya respondía bien (dato de las 11:23, 31 tokens).
 - OTA Android: grupo `14885ee7` (runtime 1.4.2), con el mismo paso temporal del lockfile que ayer.
 - «Avisar novedad»: anuncio 39, «De Sapporo a Praga: 13 plataformas nuevas en tu radar, Kraken incluida» («Y más: la
   Bolsa de Hong Kong prueba créditos de carbono en tokens y un edificio de clínicas en Sapporo se trocea en tokens. Te lo
