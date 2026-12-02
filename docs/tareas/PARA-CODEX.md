@@ -24,9 +24,11 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   `despues-de-aplicar.mjs`. Las copias que gitleaks confunde con claves quedan fuera de Git (`.gitignore` del ciclo).
 - **Noticias del 02/12**: 8 (HKEX, Caimán y Uphold en «Hoy»), editor y verificador conformes.
 - **Publicado:** PR #288, #289, #290 (lockfile temporal del APK) y el de cierre; «Aplicar catálogo»; «Publicar web»
-  revisión y producción (comprobadas); OTA grupo `14885ee7`; «Avisar novedad»: anuncio 39.
+  revisión y producción (comprobadas; el directo del gráfico vuelve a casar a las 11:24 UTC con la serie de 31 tokens);
+  OTA grupo `14885ee7`; «Avisar novedad»: anuncio 39. «Limpiar ramas» no se lanzó (lo bloqueó el control de permisos;
+  hoy no hubo rama de cerrojo).
 - **Pendiente:** retirar Kioicho tras el 08/12 y pasar Nomura Landport a principales el 07/12; Liqi y mTBILL vencen el
-  16/12 (webs bloqueadas); comprobar que el directo del gráfico vuelve a casar con la serie de 31 tokens; el control del
+  16/12 (webs bloqueadas); el control del
   agente falso (`.claude/hooks/`, `.claude/settings.json`) no está en Git (lo excluye el `.gitignore`); quitar las
   destacadas tras el 23/12.
 - Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-02.md`.
