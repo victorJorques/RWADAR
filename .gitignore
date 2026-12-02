@@ -97,6 +97,10 @@ credentials*.json
 !/.claude/skills/**
 !/.claude/workflows/
 !/.claude/workflows/**
+# Control «sin agente falso» (02/12/2026): el hook y la configuración que lo activa van en Git para todas las sesiones.
+!/.claude/hooks/
+!/.claude/hooks/**
+!/.claude/settings.json
 coverage/
 .cache/
 *.tmp
