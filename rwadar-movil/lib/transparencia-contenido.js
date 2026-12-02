@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-01";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-02";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -64,27 +64,27 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "alterna-bono-digital-mitsui": {
-    "verificadaEl": "2026-11-26",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
       "motivo": "La vende una entidad japonesa; no hay autorización de un supervisor de la UE ni inscripción en la CNMV.",
       "fuente": {
-        "titulo": "ALTERNA · Lista de ofertas",
-        "url": "https://app.alterna-z.com/offerings"
+        "titulo": "ALTERNA · Campaña del bono de Mitsui",
+        "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
       "motivo": "Documentos solo en japonés; no hay folleto ni KID europeos.",
       "fuente": {
-        "titulo": "ALTERNA · Lista de ofertas",
-        "url": "https://app.alterna-z.com/offerings"
+        "titulo": "ALTERNA · Campaña del bono de Mitsui",
+        "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Sin publicar",
+    "minimoCorto": "100.000 JPY",
     "salidaCorta": "Al vencimiento (1 año)",
     "puntos": []
   },
@@ -114,7 +114,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "apartamento-vacacional-hinterstoder-50": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -123,7 +123,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -132,15 +132,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A31KP7)",
         "url": "https://cdn.brickwise.at/3aa9bf9c-ae7d-4dde-ab03-f6169dc9327a.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Desde 77 € la participación (26/11)",
+    "minimoCorto": "Desde 77 € la participación (02/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (26/11/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -169,31 +169,6 @@ export const TRANSPARENCIA_POR_SLUG = {
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Por el distribuidor",
-    "puntos": []
-  },
-  "bondea-vph-riga-vi": {
-    "verificadaEl": "2026-12-01",
-    "anadidaEl": "2026-11-28",
-    "supervisada": {
-      "cumple": false,
-      "motivo": "Bondea dice tener licencia de financiación participativa del Banco de Lituania; no lo hemos podido comprobar el 28/11/2026 en el registro, y no está inscrita en la CNMV.",
-      "fuente": {
-        "titulo": "Bondea · preguntas frecuentes",
-        "url": "https://bondea.lt/lt/duk"
-      },
-      "consultadaEl": "2026-12-01"
-    },
-    "documentoEspana": {
-      "cumple": false,
-      "motivo": "No hay documento en castellano a la vista: la ficha está en lituano y la información completa pide cuenta.",
-      "fuente": {
-        "titulo": "Bondea · ficha del proyecto",
-        "url": "https://www.bondea.lt/lt/projektai/vph-vystomas-prekybos-parkas-su-rimi-parduotuve-rygoje-vi-etapas"
-      },
-      "consultadaEl": "2026-12-01"
-    },
-    "minimoCorto": "1.000 €",
-    "salidaCorta": "Al vencimiento (16 meses)",
     "puntos": []
   },
   "boss-info": {
@@ -230,7 +205,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "conda-devolo-bono-2026": {
-    "verificadaEl": "2026-12-01",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-27",
     "supervisada": {
       "cumple": false,
@@ -239,7 +214,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CONDA · devolo solutions GmbH – Anleihe",
         "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -248,14 +223,14 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CONDA · devolo solutions GmbH – Anleihe",
         "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "250 €",
     "salidaCorta": "Al vencimiento (2029)",
     "puntos": []
   },
   "drautalresidenz-paternion": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -264,7 +239,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -273,15 +248,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2YPQ0)",
         "url": "https://cdn.brickwise.at/2dcc086d-98b7-4707-8281-4ff3fa354109.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Desde 70 € la participación (26/11)",
+    "minimoCorto": "Desde 70 € la participación (02/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (26/11/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -346,7 +321,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "fotovoltaica-cohotel": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -355,7 +330,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -364,22 +339,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A38J40)",
         "url": "https://cdn.brickwise.at/da8e1df3-d334-4075-9311-299f93c8563e.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Desde 110 € la participación (26/11)",
+    "minimoCorto": "Desde 110 € la participación (02/12)",
     "salidaCorta": "Nominal en 2038; antes, reventa",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (26/11/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "fotovoltaica-greenpoint": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -388,7 +363,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -397,22 +372,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A38J32)",
         "url": "https://cdn.brickwise.at/f6c7c7ff-f2f1-4272-86dd-39e02432868c.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Desde 102 € la participación (26/11)",
+    "minimoCorto": "Desde 102 € la participación (02/12)",
     "salidaCorta": "Nominal en 2038; antes, reventa",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (26/11/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "franklin-onchain-euro-liquidity": {
-    "verificadaEl": "2026-12-01",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -421,7 +396,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Franklin Templeton · Comunicado del 23/11/2026",
         "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -430,7 +405,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Franklin Templeton · Comunicado del 23/11/2026",
         "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "Sin publicar",
     "salidaCorta": "Sin publicar",
@@ -611,7 +586,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "local-de-estanco-klagenfurt": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -620,7 +595,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -629,15 +604,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2U5V3)",
         "url": "https://cdn.brickwise.at/a53b857c-4664-4a58-a6a6-11e8b2a4f911.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Desde 95 € la participación (26/11)",
+    "minimoCorto": "Desde 95 € la participación (02/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (26/11/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -684,7 +659,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "mufg-realty-token-kioicho": {
-    "verificadaEl": "2026-12-01",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-27",
     "supervisada": {
       "cumple": false,
@@ -693,7 +668,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Daiwa Securities · MUFG Realty Token",
         "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -702,14 +677,14 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Daiwa Securities · MUFG Realty Token",
         "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "100.000 JPY",
     "salidaCorta": "Venta del inmueble (~5 años)",
     "puntos": []
   },
   "nomura-landport-tokai-obu-yokohama-sugita": {
-    "verificadaEl": "2026-12-01",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-29",
     "supervisada": {
       "cumple": false,
@@ -718,7 +693,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Nomura Securities · Landport",
         "url": "https://www.nomura.co.jp/sto/st12/"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -727,7 +702,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Nomura Securities · Landport",
         "url": "https://www.nomura.co.jp/sto/st12/"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "1.000.000 JPY",
     "salidaCorta": "Al venderse los inmuebles",
@@ -815,7 +790,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "raiz-milaires-devoto": {
-    "verificadaEl": "2026-12-01",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-29",
     "supervisada": {
       "cumple": false,
@@ -824,7 +799,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Raíz · marco legal",
         "url": "https://raiz.finance/marco-legal"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -833,7 +808,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Raíz · preguntas frecuentes",
         "url": "https://raiz.finance/faqs"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "50 USD",
     "salidaCorta": "Venta en Raíz, con un coste",
@@ -848,7 +823,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "randhartingergasse-9-viena": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -857,7 +832,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -866,15 +841,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2ZT84)",
         "url": "https://cdn.brickwise.at/8c331bfe-ab6a-436c-9d07-bb9c36aabad9.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Desde 78 € la participación (26/11)",
+    "minimoCorto": "Desde 78 € la participación (02/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (26/11/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -987,7 +962,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-dolar": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-02",
     "supervisada": {
       "cumple": true,
@@ -996,7 +971,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1005,7 +980,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario",
@@ -1027,7 +1002,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-euro": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": true,
@@ -1036,7 +1011,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1045,7 +1020,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario",
@@ -1067,7 +1042,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-libra": {
-    "verificadaEl": "2026-12-01",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-12-01",
     "supervisada": {
       "cumple": true,
@@ -1076,7 +1051,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1085,7 +1060,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "1 GBP",
     "salidaCorta": "Reembolso diario",
@@ -1107,7 +1082,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-euro": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-03",
     "supervisada": {
       "cumple": true,
@@ -1116,7 +1091,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1125,7 +1100,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos uno a uno)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario, con límites",
@@ -1140,7 +1115,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "superstate-invesco-iroxx": {
-    "verificadaEl": "2026-12-01",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-28",
     "supervisada": {
       "cumple": false,
@@ -1149,7 +1124,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Superstate · IROXX",
         "url": "https://superstate.com/assets/iroxx"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1158,7 +1133,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Superstate · IROXX",
         "url": "https://superstate.com/assets/iroxx"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "1.000.000 USD",
     "salidaCorta": "Reembolso el mismo día",
@@ -1173,7 +1148,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "switzerlend": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1182,7 +1157,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Switzerlend AG · Investor Relations (afiliación a PolyReg y mercado no supervisado)",
         "url": "https://www.lend.ch/de/investor-relations"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1191,9 +1166,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Switzerlend AG · Investor Relations («weder Anlageberatung noch ein Prospekt»)",
         "url": "https://www.lend.ch/de/investor-relations"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "1 acción (68,01 CHF a 26/11)",
+    "minimoCorto": "1 acción (68,01 CHF a 02/12)",
     "salidaCorta": "Venta a otros accionistas",
     "puntos": [
       {
@@ -1206,7 +1181,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "tohkn-iber1": {
-    "verificadaEl": "2026-12-01",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -1215,7 +1190,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1224,7 +1199,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "100 USD",
     "salidaCorta": "Al vencimiento (24 meses)",
@@ -1239,7 +1214,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "tohkn-mmlti1": {
-    "verificadaEl": "2026-12-01",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -1248,7 +1223,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1257,7 +1232,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "100 USD",
     "salidaCorta": "Al vencimiento (24 meses)",
@@ -1272,7 +1247,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "tohkn-rncrrev": {
-    "verificadaEl": "2026-12-01",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -1281,7 +1256,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1290,7 +1265,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "TOHKN · Emisiones de activos digitales",
         "url": "https://www.tohkn.com/en/issuances"
       },
-      "consultadaEl": "2026-12-01"
+      "consultadaEl": "2026-12-02"
     },
     "minimoCorto": "100 USD",
     "salidaCorta": "Venta de las viviendas",
@@ -1395,8 +1370,41 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
+  "touchstone-d-square-shin-sapporo": {
+    "verificadaEl": "2026-12-02",
+    "anadidaEl": "2026-12-02",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "La coloca una casa de valores japonesa con registro oficial en Japón; no la supervisa un supervisor de la UE ni está inscrita en la CNMV.",
+      "fuente": {
+        "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
+        "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
+      },
+      "consultadaEl": "2026-12-02"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "El registro oficial está en japonés; no hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
+        "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
+      },
+      "consultadaEl": "2026-12-02"
+    },
+    "minimoCorto": "1.000.000 JPY",
+    "salidaCorta": "Al venderse el inmueble",
+    "puntos": [
+      {
+        "texto": "Folleto registrado en Japón (EDINET)",
+        "fuente": {
+          "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
+          "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
+        }
+      }
+    ]
+  },
   "vivienda-pluddemanngasse-101-graz": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1405,7 +1413,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1414,22 +1422,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2RAH5)",
         "url": "https://cdn.brickwise.at/f96b7e13-f9cb-4e13-a3f8-10974353ec4e.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Desde 75 € la participación (26/11)",
+    "minimoCorto": "Desde 75 € la participación (02/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (26/11/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "vivienda-pottendorfer-stra-e-62-wr-neustadt": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1438,7 +1446,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1447,22 +1455,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A324B4)",
         "url": "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Desde 81 € la participación (26/11)",
+    "minimoCorto": "Desde 82 € la participación (02/12)",
     "salidaCorta": "Primera cancelación a 15 años; reventa",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (26/11/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "vivienda-schwarzer-weg-18-graz": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1471,7 +1479,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1480,22 +1488,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2WCE8)",
         "url": "https://cdn.brickwise.at/4d0dd404-4a76-417a-b21d-606a1f11ba63.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Desde 71 € la participación (26/11)",
+    "minimoCorto": "Desde 71 € la participación (02/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (26/11/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "vivienda-sonnleithnergasse-2-viena": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1504,7 +1512,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1513,22 +1521,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2T4D7)",
         "url": "https://cdn.brickwise.at/8d71cb16-1152-4535-8c36-d41c07e5ec05.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Desde 75 € la participación (26/11)",
+    "minimoCorto": "Desde 75 € la participación (02/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (26/11/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "vivienda-stallhofstra-e-28-gratwein": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-02",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1537,7 +1545,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-11-26"
+      "consultadaEl": "2026-12-02"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1546,15 +1554,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2WCD0)",
         "url": "https://cdn.brickwise.at/4f7737ce-d8b6-45e2-88ef-d6f6d6acafee.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-02"
     },
-    "minimoCorto": "Desde 70 € la participación (26/11)",
+    "minimoCorto": "Desde 70 € la participación (02/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (26/11/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }

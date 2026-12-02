@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-01",
+  "actualizadoEl": "2026-12-02",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Cierre: medición de lo compartido publicada",
+  "nota": "Catálogo 2026-12-02 (revisión a30763b2): investigación del 02/12 con 13 plataformas nuevas, la oferta en camino Touchstone D-Square Shin Sapporo, la retirada de Bondea VPH Riga VI y 26 ofertas releídas; radar comprobado entero; noticias del 02/12; Cartagena 16 y Hausera iguales y las primeras.",
   "revisionAprobada": {
-    "commit": "548af9757ef2c4325c926355263d30ae8ea02065",
-    "contenidoSha256": "sha256:24852c4795f18426060b47a014db8ddeb45255819f1ea1f2e01e1d653d8c6c25",
+    "commit": "fbcd73289d482b36f63231fe1b21559e914f0992",
+    "contenidoSha256": "sha256:643307691cd9912ce0fc863b08487a69f282bf215d3fc202c0195639b65a7d63",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

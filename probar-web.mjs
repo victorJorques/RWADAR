@@ -1526,7 +1526,8 @@ const indicesRejilla = botonesEmpresaVisual.map(b => Number(atributoHTML(b[2], '
 prueba('la rejilla estática enseña primero las plataformas más nuevas (Hausera, fija hasta el 23/12; luego fecha de alta y, a igual fecha, nombre)',
   indicesRejilla.length === N_PLATAFORMAS && indicesRejilla.join() === ordenRejillaEsperado.join() &&
   plataformasFuente.every(p => altaFuente(p) !== '') &&
-  altaFuente(plataformasFuente[indicesRejilla[0]]) === plataformasFuente.map(altaFuente).sort().at(-1) &&
+  (!destacadaHoy || plataformasFuente[indicesRejilla[0]].slug === 'hausera') &&
+  altaFuente(plataformasFuente[indicesRejilla[destacadaHoy ? 1 : 0]]) === plataformasFuente.filter(p => !destacadaHoy || p.slug !== 'hausera').map(altaFuente).sort().at(-1) &&
   altaFuente(plataformasFuente[indicesRejilla.at(-1)]) === plataformasFuente.map(altaFuente).sort()[0]);
 prueba('cada portada móvil es el botón accesible que abre su ficha y carga la imagen de forma eficiente',
   botonesEmpresaVisual.length === N_PLATAFORMAS && imagenesEmpresaVisual.length === N_PLATAFORMAS &&
@@ -2473,13 +2474,14 @@ probarFocoAlCerrarFicha({ p: pestanaCatalogo(), prueba });
       const vuelta=filtered().map(x=>x.slug);
       /* Una plataforma sin fecha (p. ej. llegada del catálogo remoto antes de publicar la web) va al final, por nombre. */
       const sinFecha=[{slug:'zz-sin-fecha-b',n:'Bbb'},{slug:'zz-sin-fecha-a',n:'Aaa'},porDefecto[porDefecto.length-1],porDefecto[0]].sort(plataformasMasNuevasPrimero).map(x=>x.slug);
-      return JSON.stringify({ordInicial,n:porDefecto.length,bienOrdenada,primera:alta(porDefecto[0].slug),max:P.map(x=>alta(x.slug)).sort().at(-1),
+      return JSON.stringify({ordInicial,n:porDefecto.length,bienOrdenada,primera:alta(porDefecto[0].slug),segunda:alta(porDefecto[1].slug),maxSinHausera:P.filter(x=>x.slug!=='hausera').map(x=>alta(x.slug)).sort().at(-1),max:P.map(x=>alta(x.slug)).sort().at(-1),
         defecto:porDefecto.map(x=>x.slug),enRejilla,enMatriz,porNombre,
         matrizEsperada:Object.keys(CATMETA).flatMap(k=>[...ACCESOS,''].flatMap(a=>porDefecto.filter(x=>x.cat===k&&accesoClasificado(x)===a))).map(x=>x.slug),nombresP:P.map(x=>x.n).sort((a,b)=>a.localeCompare(b,'es')),
         filtradaNueva:filtradaNueva.map(x=>x.slug),vuelta,sinFecha,primeraUltima:[porDefecto[0].slug,porDefecto[porDefecto.length-1].slug],
         todasConFecha:P.every(x=>alta(x.slug)!==''),resetConserva:(()=>{S2.ord='nombre';resetAll();const o=S2.ord;S2.ord='nuevas';render();return o})()})})()`,c));
     prueba('Plataformas: por defecto «Más nuevas primero» (Hausera fija hasta el 23/12; luego fecha de alta y, a igual fecha, nombre) y toda P con su fecha',
-      r.ordInicial==='nuevas'&&r.n===N_PLATAFORMAS&&r.bienOrdenada&&r.todasConFecha&&r.primera===r.max&&r.primera>='2026-11-27');
+      r.ordInicial==='nuevas'&&r.n===N_PLATAFORMAS&&r.bienOrdenada&&r.todasConFecha&&r.primera>='2026-11-27'&&
+      (new Date().toISOString().slice(0,10)<='2026-12-23' ? r.defecto[0]==='hausera'&&r.segunda===r.maxSinHausera : r.primera===r.max));
     prueba('Plataformas: la rejilla sigue el orden de filtered() y la tabla lo conserva dentro de cada casilla, con todas',
       r.enRejilla.join()===r.defecto.join()&&r.enMatriz.join()===r.matrizEsperada.join()&&r.enMatriz.length===N_PLATAFORMAS);
     prueba('Plataformas: «Por nombre (A-Z)» vuelve al orden alfabético y «Más nuevas primero» lo deshace; limpiar filtros conserva el orden',
