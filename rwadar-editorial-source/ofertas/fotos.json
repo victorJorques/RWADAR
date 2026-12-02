@@ -324,13 +324,6 @@
    "concepto": "un bloque de pisos antiguo y vacío en una ciudad del sur de Europa, imagen genérica de inmuebles recuperados; no un activo del bono",
    "prompt": "empty older apartment building with closed shutters on a quiet street in a southern European town, overcast daylight, no people, no signs"
   },
-  "bondea-vph-riga-vi": {
-   "modelo": "realvisxl",
-   "semilla": 1129,
-   "encuadre": "70% 55%",
-   "concepto": "un parque comercial de una planta con aparcamiento en las afueras de una ciudad báltica, imagen genérica; no el del proyecto",
-   "prompt": "single-storey retail park with large glass entrance and car park on the outskirts of a Baltic city, birch trees, overcast autumn day, no logos or signs"
-  },
   "schindlersx-silverbits-slvr": {
    "modelo": "realvisxl",
    "semilla": 1151,
@@ -363,6 +356,13 @@
    "encuadre": "70% 50%",
    "concepto": "el Támesis y la City de Londres desde la orilla sur, imagen genérica del Reino Unido",
    "prompt": "the river Thames in London seen from an empty South Bank embankment, old stone buildings and towers of the City on the far bank, overcast morning, nobody around"
+  },
+  "touchstone-d-square-shin-sapporo": {
+   "modelo": "realvisxl",
+   "semilla": 1759,
+   "encuadre": "70% 55%",
+   "concepto": "una calle nevada de Sapporo con edificios modernos de pocas plantas, imagen genérica; no el edificio del producto",
+   "prompt": "snowy street in Sapporo in winter with modern low-rise office buildings and an elevated railway in the distance, fresh snow on the pavements, soft morning light, no signs, no logos, no people"
   }
  }
 }

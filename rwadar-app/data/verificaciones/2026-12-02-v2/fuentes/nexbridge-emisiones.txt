@@ -1,0 +1,200 @@
+Home
+OTC Desk
+Issuances
+Legal Framework
+Contact
+OTC Sign In
+Issuances
+
+Regulated access to real world assets, built for modern markets.
+
+NexBridge issues regulated digital assets starting with USTBL, providing U.S. Treasury exposure through a compliant and transparent structure. Compared to traditional markets, tokenized instruments offer lower fees, tighter spreads, faster settlement, and reduced operational friction, without relying on legacy intermediaries.
+
+View NAV, supply, and disclosures in real time, and verify where issued tokens trade through authorized market participants only.
+
+Digital Asset
+Last Update
+Last Price(24h change)
+Circulating Supply
+NAV
+U.S. Treasury Bills
+USTBL (CNAD Registration: AD-00004)
+API USTBL
+01/12/2026
+$1.072
+30,125,140 USTBL
+$32,301,913.97
+Trade:
+Bitfinex -
+USTBL/USDT
+Bitfinex -
+USTBL/USD
+Coinstore -
+USTBL/USDT
+Coinstore -
+BTC/USTBL
+XT -
+USTBL/USDT
+Category:
+Fixed Income
+Max Supply:
+Elastic (demand-driven)
+Trading Currencies:
+USDT
+USDC
+USD
+Underlying Assets:
+iShares 0-1yr US Treasury ETF (IE00BGSF1X88) + cash for liquidity
+Documents:
+Public Termsheet (RID)
+Latest Audit Report
+Market Participants (AD / AP)
+Particula Rating Report (A)
+Launching Soon
+ETA: Jan 2026
+MicroStrategy Incorporated
+
+nMSTR
+
+Tesla, Inc.
+
+nTSLA
+
+Invesco QQQ TrustSM, Series 1
+
+nNSDQ
+
+JPMorgan Investment Funds - Global Income Conservative Fund
+
+USYLD
+
+Coming Soon
+Equities
+Apple Inc.
+
+nAAPL
+
+Adobe Inc.
+
+nADBE
+
+Advanced Micro Devices, Inc.
+
+nAMD
+
+Amazon.com, Inc.
+
+nAMZN
+
+Berkshire Hathaway Inc.
+
+nBRKB
+
+Salesforce, Inc.
+
+nCRM
+
+Alphabet Inc.
+
+nGOOG
+
+The Home Depot Inc.
+
+nHD
+
+Johnson & Johnson
+
+nJNJ
+
+JPMorgan Chase & Co
+
+nJPM
+
+Mastercard Incorporated
+
+nMA
+
+Meta Platforms, Inc.
+
+nMETA
+
+Microsoft Corporation
+
+nMSFT
+
+Netflix, Inc.
+
+nNFLX
+
+NVIDIA Corporation
+
+nNVDA
+
+The Procter & Gamble Company
+
+nPG
+
+Visa Inc.
+
+nVISA
+
+Walmart Inc.
+
+nWMT
+
+Exxon Mobil Corporation
+
+nXOM
+
+Indexes
+iShares MSCI EM Asia UCITS ETF
+
+nASIA
+
+Xtrackers MSCI Emerging Markets UCITS ETF 1C
+
+nEMEQ
+
+SPDR® S&P 500® ETF Trust
+
+nSPY
+
+AA Series
+BlackRock Managed Index Portfolios - Growth
+
+USGRW
+
+Can’t Find Your Exposure?
+
+Looking for a tokenized version of a specific exposure?
+
+Let us know what you need — our team is ready to build it with you.
+
+Contact us
+Stay updated on new regulated digital asset issuances. Subscribe to receive institutional updates.
+Get Notified
+By clicking, you acknowledge that you have read and agree to the Terms and Conditions.
+EN/ES
+MAIN
+Home
+About
+Contact
+Legal Framework
+SERVICES
+OTC Desk
+Issuances
+Help Center
+LEARN
+FAQs
+Insights
+Glossary
+Tutorials
+RESOURCES
+Legal
+Brand Kit
+
+NEXBRIDGE® is a registered trademark owned by NexBridge Digital Financial Solutions S.A. de C.V., a company organized and existing under the laws of the Republic of El Salvador. All products and services are subject to the applicable digital asset legislation of the Republic of El Salvador and are offered under regulatory public oversight. Any reference to products or services shall be understood as referring solely to those products and services that have been duly authorized for offer or sale by the competent authorities of the Republic of El Salvador.The digital assets described on this website are issued from the Republic of El Salvador and any reference to an 'offer', ;'issuance' or 'availability' shall be understood as an offer made from El Salvador and governed exclusively by Salvadoran law and regulatory authorization. Access to such digital assets from other jurisdictions is subject to applicable local laws, eligibility requirements and the relevant Terms and Conditions, and may be restricted or unavailable. Nothing on this website constitutes an offer or solicitation in any jurisdiction where such offer or solicitation would be unlawful.
+
+Where digital assets are made accessible through authorized distributors or licensed intermediaries, such access is provided under the regulatory responsibility of such distributors or intermediaries, in accordance with applicable local laws and licensing requirements. Nothing contained in this website is intended as investment advice on digital assets. Every investor must read and fully understand the relevant issuance prospectuses, termsheets and other documentation published in connection with the issuance, offer or sale of digital assets. Such documentation contains all applicable risk factors relating to the digital assets being offered.
+
+Copyright © 2025 for NEXBRIDGE®. All rights reserved.

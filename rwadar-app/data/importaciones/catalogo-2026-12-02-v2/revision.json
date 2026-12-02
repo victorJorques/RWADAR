@@ -1,0 +1,78 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "a30763b2-d773-8dde-971e-266c5a7bfd85",
+  "hash": "a30763b2d7738dde971e266c5a7bfd856d12126a64326913436812d6a47f1935",
+  "revisionAnterior": "8d237e98-1cca-fee3-8d1c-5994064f5db4",
+  "hashRevisionAnterior": "8d237e981ccafee38d1c5994064f5db4d63b7759f5879ee5492b210133cd938c",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-02-v2/lectura-publica/",
+  "etiqueta": "2026-12-02",
+  "fechaRadar": "2026-12-02",
+  "revisionDocumental": "2026-12-02",
+  "plataformas": 105,
+  "ofertas": 48,
+  "colecciones": {
+    "principales": 30,
+    "secundario": 13,
+    "en_camino": 5
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-16",
+  "nuevasAltas": 1,
+  "ofertasAltas": [
+    "touchstone-d-square-shin-sapporo"
+  ],
+  "plataformasAltas": [
+    "tokai-tokyo-securities",
+    "minos-securities",
+    "360x",
+    "lise",
+    "csd-prague",
+    "bitfinex-securities",
+    "nexbridge",
+    "kraken",
+    "kucoin",
+    "chinaamc-hk",
+    "panthertrade",
+    "polymesh",
+    "reality"
+  ],
+  "ofertasReleidas": [
+    "local-de-estanco-klagenfurt",
+    "apartamento-vacacional-hinterstoder-50",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+    "vivienda-pluddemanngasse-101-graz",
+    "vivienda-sonnleithnergasse-2-viena",
+    "vivienda-stallhofstra-e-28-gratwein",
+    "vivienda-schwarzer-weg-18-graz",
+    "drautalresidenz-paternion",
+    "randhartingergasse-9-viena",
+    "fotovoltaica-greenpoint",
+    "fotovoltaica-cohotel",
+    "switzerlend",
+    "conda-devolo-bono-2026",
+    "superstate-invesco-iroxx",
+    "tohkn-iber1",
+    "tohkn-mmlti1",
+    "tohkn-rncrrev",
+    "raiz-milaires-devoto",
+    "franklin-onchain-euro-liquidity",
+    "mufg-realty-token-kioicho",
+    "nomura-landport-tokai-obu-yokohama-sugita",
+    "alterna-bono-digital-mitsui",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-smart-cash-euro",
+    "spiko-letras-del-tesoro-libra"
+  ],
+  "retiradas": 1,
+  "ofertasRetiradas": [
+    "bondea-vph-riga-vi"
+  ],
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

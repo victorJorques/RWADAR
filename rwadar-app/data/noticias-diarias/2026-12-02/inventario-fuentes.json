@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "fecha": "2026-12-02",
+  "generado": "2026-12-02T10:08:34.451Z",
+  "fuentes": [
+    {
+      "url": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 240321,
+      "sha256": "c4185f129d56ceda4b0cb1705f8b88a972c24d1b1881139f74d939adb32ac4d1",
+      "horaUtc": "2026-12-02T10:08:32.476Z",
+      "error": null
+    },
+    {
+      "url": "https://caymanfinance.ky/2026/12/01/cayman-islands-tokenised-real-world-assets-surpass-us1-5bn/",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 123054,
+      "sha256": "87eac4fc456c5eb33941a67e00a9fc20001bca4f28f21481e1255ba427661d3e",
+      "horaUtc": "2026-12-02T10:08:32.507Z",
+      "error": null
+    },
+    {
+      "url": "https://www.dlt-finance.com/news/dltfinance-joins-uphold",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 28456,
+      "sha256": "2b42ec80690394d02ea96292132a0c949153a30650d137ac417e05622fa4f43b",
+      "horaUtc": "2026-12-02T10:08:32.508Z",
+      "error": null
+    },
+    {
+      "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 142386,
+      "sha256": "5da807f84eb5207f7803dc03d24ecdd94e8eb81cb9ddeae42341bf306002df60",
+      "horaUtc": "2026-12-02T10:08:32.509Z",
+      "error": null
+    },
+    {
+      "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 66935,
+      "sha256": "9666aaf221f4ef24b5295a52fe29c43cb6d8277d86d3de8025235a097980fc9e",
+      "horaUtc": "2026-12-02T10:08:32.510Z",
+      "error": null
+    },
+    {
+      "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 182283,
+      "sha256": "17dc102267a17e4b13c7f41e46ec44e7250c820892c21b57fbebedd4946cb99c",
+      "horaUtc": "2026-12-02T10:08:32.511Z",
+      "error": null
+    },
+    {
+      "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 132415,
+      "sha256": "79ac3718f6e0f1ca95a2eb041cabf16922b1a8670f63cb0db5ee04eea6ce60a3",
+      "horaUtc": "2026-12-02T10:08:32.511Z",
+      "error": null
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 105743,
+      "sha256": "4c08c5bb59b0ae843018f633811dbcb72b10316865592219820e88d668d612ba",
+      "horaUtc": "2026-12-02T10:08:32.512Z",
+      "error": null
+    }
+  ]
+}

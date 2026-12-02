@@ -1,0 +1,93 @@
+English '> en
+Русский '> ru
+Қазақ '> kk
+ en
+ABOUT
+FIRMS
+CONSUMERS
+FINTECH
+REGISTRATION
+LEGAL FRAMEWORK
+PUBLIC REGISTER
+NOTICE REGISTER
+Menu
+ Index
+ Registered entities
+ Special Purpose Companies
+ Authorised Firms
+ Ancillary Service Providers
+ Recognised Non-AIFC entities
+ FinTech Lab Participants
+ Digital Asset Service Providers
+ Insolvency Practitioners and Official Liquidators
+Authorised Market Institutions
+return
+
+Company Company name contains
+License Number contains
+Status of the license contains
+Activities
+---------
+Operating a Representative Office
+Dealing in Investments as Principal
+Dealing in Investments as Agent
+Managing Investments
+Managing a Collective Investment Scheme
+Providing Custody
+Arranging Custody
+Providing Trust Services
+Providing Fund Administration
+Acting as the Trustee of a Fund
+Advising on Investments
+Arranging Deals in Investments
+Managing a Restricted Profit Sharing Investment Account
+Islamic Banking Business
+Providing Islamic Financing
+Insurance Intermediation
+Accepting Deposits
+Providing Credit
+Advising on a Credit Facility
+Arranging a Credit Facility
+Providing Money Services
+Effecting Contracts of Insurance
+Carrying on Contracts of Insurance
+Insurance Management
+Takaful Business
+Opening and operating Bank Accounts
+Operation of a payment system
+Operating an Exchange
+Operating a Clearing House
+Operating a Loan Crowdfunding Platform
+Operating a Digital Asset Trading Facility
+Operating a Private Financing Platform
+Operating a Multilateral Trading Facility
+Operating an Organised Trading Facility
+Operating an Investment Crowdfunding Platform
+Providing Credit without permission to provide Credit Facilities to natural persons unless assessed as Professional Clients
+Carrying on Contracts of Insurance as a Class 1 Captive Insurer
+Providing Money Services without permission to conduct Islamic Banking Business activities of raising, accepting and managing funds or moneyplacements and managing Unrestricted Profit-Sharing Investment Accounts
+Dealing in Investments as Principal (on a matched basis)
+Managing a Collective Investment Scheme in respect of Exempt Funds
+Providing Money Services, the scope of which is restricted only to execution of payment transactions and money remittance
+Providing Money Services in relation to Digital Assets
+Dealing in Investments as Principal (as a matched principal)
+Dealing in Investments as Principal (on a non-matched basis)
+Providing Credit Rating Services
+Dealing in Investments as Principal in relation to Digital Assets
+Dealing in Investments as Agent in relation to Digital Assets
+Managing Investments in relation to Digital Assets
+Managing a Collective Investment Scheme in relation to Digital Assets
+Providing Custody in relation to Digital Assets
+Arranging Custody in relation to Digital Assets
+Advising on Investments in relation to Digital Assets
+Arranging Deals in Investments in relation to Digital Assets
+Products product contains
+Search
+Company name	License Number	Status of the license	License issue date:	Ordered activities	Details
+FFusion Ltd.	AFSA-A-LA-2025-0017	active	21-07-2025	Operating a Loan Crowdfunding Platform;Operating an Investment Crowdfunding Platform	show more
+ITS Central Securities Depository Limited	AFSA-A-LA-2024-0014	active	06-06-2024	Operating a Clearing House	show more
+International Trading System Limited	AFSA-A-LA-2023-006	active	12-04-2024	Operating a Clearing House	show more
+iKapitalist Ltd.	AFSA-A-LA-2023-0005	active	27-04-2023	Operating a Loan Crowdfunding Platform;Operating an Investment Crowdfunding Platform	show more
+GoCrowd Limited	AFSA-A-LA-2021-0014	active	18-06-2021	Operating a Loan Crowdfunding Platform;Operating an Investment Crowdfunding Platform	show more
+Astana International Exchange Central Securities Depository Ltd.	092018-001	active	25-09-2018	Operating a Clearing House	show more
+Astana International Exchange Limited	042018-001	active	19-04-2018	Operating an Exchange	show more

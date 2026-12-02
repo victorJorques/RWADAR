@@ -1,0 +1,511 @@
+Operar
+Noticias
+Recaudación de Capital
+Nueva oferta
+Iniciar sesión
+Registrarse
+Español
+LEGAL Y PRIVACIDAD
+Términos de Bitfinex Securities
+Términos de servicio
+Acuerdo de membresía
+Glosario
+Reglamento de Negocio
+Creadores de mercado
+Privacidad de Bitfinex Securities
+Avisos y términos generales
+Envíos de Emisores
+Lista Oficial
+BITFINEX SECURITIES SITE TERMS OF SERVICE
+
+IMPORTANT: By accessing or using the Site or accessing or using any of the Services (each as defined below), you acknowledge that you have read, understand, and completely agree to these Terms of Service, as updated and amended from time to time. If you do not agree to be bound by these Terms of Service or with any subsequent amendments, changes or updates, you may not access or use the Site or any of the Services, and if you do access or use the Site or any of the Services, you will be bound by these Terms of Service, as updated and amended from time to time. These Terms of Service were adopted on September 2, 2026.
+
+Only eligible persons are permitted to access or use the Services. Access to certain Services is restricted in some jurisdictions. Use of Services or access to the Site (defined below) in a manner restricted or prohibited will be in breach of these Terms of Service and may subject any Fiat, Digital Tokens, Admitted Securities, funds, proceeds or other property, to confiscation (all as defined below).
+
+These Terms of Service apply to users of the web pages of https://www.bitfinex.com/securities/ (all web pages at such address are sometimes referred to as the “Site”). You should read these Terms of Service carefully to determine which provisions apply to you. By accessing or using any services offered by Bitfinex Securities or its Affiliates, trading any of the Admitted Securities on the Bitfinex Securities Trading Facilities from time to time or creating or funding a Trading Account (collectively or individually, the “Services”) or reviewing content and materials posted to the Site or otherwise accessing or using the Site, the user (referred to herein as “user”, “you” or “your”) agrees to these Terms of Service.
+
+The following documents are incorporated into these Terms of Service by reference: the Bitfinex Securities Risk Disclosure Statement; the Bitfinex Securities Fee Schedule, the Law Enforcement Requests Policy; API Terms of Service; Bitfinex Market Data Terms of Use; Trademark Notices; and the Anti-Spam Policy. Also, these Terms of Service should be read in conjunction with the Bitfinex Privacy Statement, Bitfinex Securities Privacy Statement and Cookies Policy. These Terms of Service, together with the Bitfinex Securities Business Rules for Members published from time to time by Bitfinex Securities available at (the “Bitfinex Securities Business Rules for Members”) and any applicable Bitfinex Securities Membership Agreement (as defined below), constitute the entire agreement and understanding with respect to the access or use of the Site, any or all of the Services, or of the Bitfinex Securities Trading Facilities, between you and Bitfinex Securities Ltd (together with its successors and assigns, “Bitfinex Securities”) or any successor operator of the Bitfinex Securities Trading Facilities (each of you and Bitfinex Securities being a “Party” and collectively, the “Parties”).
+
+These Terms of Service may be amended, changed, or updated by Bitfinex Securities at any time and without prior notice to you. You should check back often on the Site to confirm that your copy and understanding of these Terms of Service is current and correct. Your non-termination or continued access or use of the Site or any Services after the effective date of any amendments, changes, or updates constitutes your acceptance of these Terms of Service, as modified by such amendments, changes, or updates.
+
+The access or use of the Site, the Bitfinex Securities Trading Facilities and any of the Services is void where such access or use is prohibited by, would constitute a violation of, or would be subject to penalties under applicable Laws, and shall not be the basis for the assertion or recognition of any interest, right, remedy, power, or privilege.
+
+These Terms of Service are in addition to the requirements set forth in the Bitfinex Securities Business Rules for Members and any applicable Bitfinex Securities Membership Agreement (together, the “Service Terms”) and you are subject to all requirements of these Terms of Service and the Service Terms, as applicable.
+
+Interpretations:
+
+Definitions: In these Bitfinex Securities Terms of Service and all document incorporated herein by reference, the following words have the following meanings unless otherwise indicated:
+
+“Action” means any action, claim, demand, proceeding, arbitration, suit, prosecution, inquiry or investigation (whether civil, criminal, administrative or judicial), or any appeal therefrom (including any claim, audit, litigation, administrative proceeding or arbitration against any Person involving the AIFC);
+
+“Admission to Trading Platform” means the portion of the Bitfinex Securities Trading Facilities that allows an Issuer to make Offers of Securities in connection with the Admitted Securities;
+
+“Admitted Securities” means cryptographic tokens representing securities under the FSFR and GEN that are authorized for peer-to-peer trading on the Bitfinex Securities Trading Facilities;
+
+“Affiliate” means, with respect to any Person, any other Person directly or indirectly controlling, controlled by, or under common control with, such Person as of the date on which, or at any time during the period for which, the determination of affiliation is being made. For purposes of this definition, the term “control” (including the correlative meanings of the terms “controlled by” and “under common control with”), as used with respect to any Person, means the possession, direct or indirect, of the power to direct or cause the direction of the management and policies of such Person (which, in the case of a limited partnership, means such power and authority with respect to the general partner thereof), whether through the ownership of voting securities, by contract or otherwise;
+
+“AFSA” means the Astana Financial Services Authority;
+
+“AFSA Regulations” means the rules and regulations set forth by AFSA under the AIFC Financial Services Framework Regulations (“FSFR”) and the AIFC General Rules (“GEN”);
+
+“AIFC” means the Astana International Financial Centre;
+
+“AIFC AMI Rules” means the AIFC Authorized Market Institution Rules;
+
+“AML” means anti-money laundering, including all Laws applicable to the Parties prohibiting money laundering or any acts or attempted acts to conceal or disguise the identity or origin of; change the form of; or move, transfer, or transport, illicit proceeds, property, funds, Fiat, or Admitted Securities, including the promotion of any unlawful activity such as fraud, tax evasion, embezzlement, insider trading, financial crime, bribery, cyber theft or hack, narcotics trafficking, weapons proliferation, terrorism, or Economic Sanctions violations, which may also require internal controls to detect, prevent, report, and maintain records of suspected money laundering or terrorist financing;
+
+“Anti-Corruption” means all Laws applicable to each Party prohibiting corruption or bribery of Government Officials, kickbacks, inducements, and other related forms of commercial corruption or bribery;
+
+“Associates” means Bitfinex Securities and each and every one of its Affiliates and each of Bitfinex Securities’ and its Affiliates’ shareholders, directors, officers, employees, contractors, agents, partners, insurers, and attorneys;
+
+“Authorised Firm” means an entity formed under the Law of or accredited by the AIFC and which has been licensed by the AFSA to carry on one or more activities on the Bitfinex Securities Trading Facilities;
+
+“Bitfinex Securities Trading Facilities” means the facilities and processes made available to Members by Bitfinex Securities for the communication and processing of orders, settlement transactions, trades in Admitted Securities, market data and related messaging, enquiries, reporting, data collection and dissemination. The Bitfinex Securities Trading Facilities include the Admission to Trading Platform;
+
+“Canadian Person” means:
+
+a resident of any province or territory of Canada;
+
+any Person established or organised in or under the Laws of Canada or any province or territory of Canada;
+
+any estate of a decedent who was a resident of any province or territory of Canada; and
+
+any Person established or organised outside Canada or any province or territory of Canada, in which any of the Persons described in bullets one, two or three above (and in the case of Person(s) described in bullet two, provided that such Person(s) are themselves actively carrying on business in Canada), whether singularly or in the aggregate, directly or indirectly (i) holds a 50 percent or greater equity interest by votes or value, (ii) holds a majority of seats or memberships on the board of directors of the entity, or (iii) authorizes, establishes, directs, or otherwise controls the actions, policies, personnel decisions, or day-to-day operations of the Person.
+
+“Digital Tokens” means a digital representation of value that functions as (i) a medium of exchange; (ii) a unit of account; (iii) a store of value, and/or (iv) other similar digital representations of rights or assets, which is neither issued nor guaranteed by any country or jurisdiction and does not have legal tender status in any country or jurisdiction, typically including blockchain-based assets or rights including sovereign cryptocurrency or virtual currency such as bitcoins, Litecoins, and ethers;
+
+“Economic Sanctions” means financial sanctions, trade embargoes, export or import controls, anti-boycott, and restrictive trade measures enacted, administered, enforced, or penalized by any Laws applicable to the Member or the Bitfinex Securities Trading Facilities;
+
+“Exempt Japanese Person” means any Person who is registered as a crypto asset exchange service provider under the Payment Services Act (Japan) and is using the Services solely to conduct transactions on its own behalf and not for the benefit of any other Person;
+
+“Event of Default” means an Event of Default as defined in the Bitfinex Securities Default Rules of the Bitfinex Securities Business Rules for Members;
+
+“FIA” means the Financial Investigation Authority of the British Virgin Islands;
+
+“Fiat” means the money or currency of any country or jurisdiction that is designated as legal tender; and, circulated, customarily used, and accepted as a medium of exchange in the country or jurisdiction of issuance;
+
+“FinCEN” means the Financial Crimes Enforcement Network;
+
+“Force Majeure Event” means any of the following having a material effect on a Party, its business or its operations: fires; strikes; floods; power outages or failures; acts of God or the state’s enemies; acts of any Governmental Authority or government official; any and all market movements, shifts, or volatility; system failures; Viruses; Security Breaches; criminal acts; or, any other delays, defaults,failures or interruptions that cannot reasonably be foreseen or provided against through the exercise of due care, or use of alternate sources, workaround plans, or other means;
+
+“Government” means any national, federal, state, municipal, local, or foreign branch of government, including any department, agency, subdivision, bureau, commission, court, tribunal, arbitral body, or other governmental, government appointed, or quasi-governmental authority or component exercising executive, legislative, juridical, regulatory, or administrative powers, authority, or functions of or pertaining to a government instrumentality, including any parasternal company, or state-owned (majority or greater) or controlled business enterprise;
+
+“Government Approval” means any authorization, license, permit, consent, approval, franchise, concession, lease, ruling, certification, exemption, exception, or waiver by or with any Government necessary to conduct the business of either Party or the execution, delivery and performance of the Services or any transaction entered into under these Terms of Service;
+
+“Governmental Authority” means any domestic or foreign federal, national, state, municipal, city, county or local government or any court, administrative, arbitrative or regulatory agency or commission, board, judicial body, legislature instrumentality, office or other governmental authority or agency;
+
+“Government Official” means an officer or employee of any Government, a director, officer, or employee of any instrumentality of any Government, a candidate for public office, a political party or political party official, an officer or employee of a public international organization, and any Person who is acting in an official capacity for any of the foregoing, even if such Person is acting in that capacity temporarily and without compensation;
+
+“Issuer” means the Person which issues or sells, or which is obligated to issue or sell, any Admitted Security through the Admission to Trading Platform;
+
+“Issuer Submissions” means content or materials published by or at the direction of the Issuer of Admitted Securities that are made available through the Admission to Trading Platform, Third-Party Services or the Site, including any Prospectus, one or more or Supplementary Prospectuses and other disclosures of risk and marketplace considerations in the Admission to Trading Platform;
+
+“Laws” means any applicable law, rule, regulation, or order of any Governmental Authority of applicable jurisdiction;
+
+“Losses” means, collectively, any Action, application, loss, injury, delay, accident, cost, business interruption costs, or any other expenses (including attorneys’ fees or the costs of any claim or suit), including any incidental, direct, indirect, general, special, punitive, exemplary, or consequential damages, loss of goodwill or a business profits, work stoppage, data loss, computer failure or malfunction, or any and all other commercial losses;
+
+“Non-Exempt Japanese Person” means any Person who: (i) is a resident of Japan, (ii) is established or organised in or under the Laws of Japan, or (iii) is a branch office of a person who is not established or organised in or under the Laws of Japan, and in each case who is not an Exempt Japanese Person.
+
+“Non-Exempt United Kingdom Person” means any natural or legal person using the Services in the United Kingdom who has not been assessed by Bitfinex Securities as exempt from the financial promotion restriction in section 21(1) of the Financial Services and Markets Act 2000 (United Kingdom);
+
+“Nonparticipating Foreign Financial Institution” means a nonparticipating foreign financial institution, as defined in the United States Foreign Account Tax Compliance Act, as enacted by Title V, Subtitle A of the Hiring Incentives to Restore Employment Act, P.L 111-147 (2010), as amended.
+
+“OFAC” means Office of Foreign Assets Control of the U.S. Department of the Treasury;
+
+“Offer of Securities” means a communication to any Person in any form or by any means, presenting information on the terms of the offer and the Admitted Securities offered, so as to enable an investor to decide whether or not to buy or subscribe to those Admitted Securities, subject to the exclusions set forth in the Bitfinex Securities Business Rules for Members;
+
+“Other Market Participants” means other Persons to which Bitfinex Securities shall provide access to the Services and the Bitfinex Securities Trading Facilities, in its sole discretion;
+
+“Person” means an individual, a sole proprietorship, a partnership, a corporation, an association, an institution, a joint stock company, a limited liability company, a trust, a joint venture, an unincorporated organization, or a Governmental Authority or any other legal entity or specified division within a legal entity;
+
+“Present in the U.S.” means being present in the U.S. Without limitation, a Person will be present in the U.S. if an individual acts for the financial or other benefit of or on behalf of the Person, including as an officer or other authorized representative of any entity or through any other power or authority, while the individual is present in the U.S.;
+
+“Personal Information” has the meaning set out in the Bitfinex Securities Privacy Statement;
+
+“Prohibited Jurisdiction” means any of: (i) a jurisdiction subject to a comprehensive embargo by Kazakhstan, the United States, the British Virgin Islands or the United Nations, which comprise as of the Effective Date, Iran, the Democratic People's Republic of Korea (“North Korea”), Cuba, Syria, Crimea (a region of Ukraine annexed by the Russian Federation), the self-proclaimed Donetsk People's Republic (a region of Ukraine), the self-proclaimed Luhansk People's Republic (a region of Ukraine), the self-proclaimed Kherson People's Republic (a region of Ukraine) and the self-proclaimed Zaporizhzhia People's Republic (a region of Ukraine), including Governmental Authorities of those jurisdictions; (ii) a high risk jurisdiction subject to a call for action by the Financial Action Task Force, which comprise as of the date of adoption, Iran and North Korea; and (iii) any other country for so long as it prohibits or would require the registration or qualification of the Bitfinex Securities Trading Facilities, Bitfinex Securities, or any Associate with a Governmental Authority;
+
+“Prohibited Person” means any U.S. Person; Canadian Person; Spanish Person; Non-Exempt Japanese Person; Non-Exempt United Kingdom Person; the Government of Venezuela; any citizen or resident of, or Government or Government Official of, any Nonparticipating Foreign Financial Institution, any Prohibited Jurisdiction; and any Sanctioned Person;
+
+“Prospectus” has the meaning set out in the Bitfinex Securities Business Rules for Members;
+
+“Representatives” means with respect to any Person, its members, stockholders, employees, managers, officers, directors, investment bankers, accountants, attorneys, agents, representatives, or Affiliates;
+
+“Sanctions List” means the “Specially Designated Nationals and Blocked Persons” (“SDN”) List and the Non-SDN List, including the “Sectoral Sanctions Identifications List”, published by OFAC; the Section 311 Special Measures for Jurisdictions, Financial Institutions, or International Transactions of Primary Money Laundering Concern published by FinCEN; and, any other foreign terrorist organization or other sanctioned, restricted, or debarred party list published by the FIA, or under Economic Sanctions, AML, or CTF Laws of or by Governments of the United States, the British Virgin Islands (including any sanctioned, restricted, or debarred party list under the Laws of the United Kingdom and applicable in the British Virgin Islands), or the United Nations;
+
+“Sanctioned Person” refers to any Person or Digital Tokens address that is: (i) specifically listed in any Sanctions List; (ii) directly or indirectly owned 50 percent or more by any Person or group of Persons in the aggregate, or a Trading Account associated with such Person or Persons, referred to in any Sanctions List, or Government or Government Official of any Prohibited Jurisdiction; or (iii) that is subject to any Government Approval or otherwise sanctioned, restricted, or penalized under applicable Economic Sanctions, AML, or CTF Laws;
+
+“Security Breach” means any access, acquisition or disclosure of the Member’s Personal Data relating to the Bitfinex Securities Trading Facilities by any Person other than the Member or its authorized recipients (including any loss or theft of devices that may contain such data or as a result of any cybersecurity attacks, hacks, or other intrusions) or any reasonable possibility that any of the foregoing may have occurred or the Member’s failure to comply with Privacy Laws;
+
+“Spanish Person” means:
+
+a resident of Spain;
+
+any Person established or organized in or under the Laws of Spain;
+
+any estate of a decedent who was a resident of Spain if the beneficiary of the estate is a resident of Spain;
+
+any Person established or organized outside Spain or any province of Spain (“Foreign Person”), in which any of the three foregoing cases, whether individually or jointly, directly or indirectly: holds a 50 percent or greater equity interest by votes or value; holds a majority of seats or memberships on the board of directors of the Foreign Person; authorises, establishes, directs, or otherwise controls the actions, policies, personnel decisions, or day-to-day operations of the Foreign Person; or
+
+any Person operating accounts that are owned or controlled by the four foregoing cases.
+
+“Supplementary Prospectus” has the meaning set out in the Bitfinex Securities Business Rules for Members;
+
+“Tax Information Exchange Laws” means Laws relating to the exchange of information relating to taxes between Governments, including the United States Foreign Account Tax Compliance Act, as enacted by Title V, Subtitle A of the Hiring Incentives to Restore Employment Act, P.L 111-147 (2010), as amended; and the Organisation for Economic Co-operation and Development Common Reporting Standard and the Standard for Automatic Exchange of Financial Account Information;
+
+“Territory” means worldwide, but excluding the United States of America and any Prohibited Jurisdiction;
+
+“Third-Party Services” means any data, information, insights, analysis, or articles that are contracted with third parties and made available through the Site or the Services and websites or services not controlled by Bitfinex Securities or any of its Affiliates that are linked through the Site or any Services;
+
+“Trading Account” is the means for holding, storing, and transferring Admitted Securities, Digital Tokens and Fiat that Bitfinex Securities provides the Member as a part of the Bitfinex Securities Trading Facilities, subject to these Terms of Service.
+
+“United States” or “U.S.” means the several states of the United States, the District of Columbia; Puerto Rico; the Virgin Islands; Guam; the Commonwealth of the Northern Mariana Islands; and all other territories and possessions of the United States, other than the Indian lands;
+
+“U.S. Citizen or U.S. Resident” includes any: (i) U.S. citizen; (ii) U.S. lawful permanent resident, protected individual or asylee under the U.S. Immigration and Nationality Act; (iii) individual who holds a passport issued by the United States Government (i.e., a U.S. national); or (iv) individual that is both (a) physically Present in the United States for at least 31 days during the calendar year and (b) physically Present in the United States during the current year and the 2 preceding calendar years (when multiplied by the applicable multiplier determined under the following table) for at least 183 days.
+
+IN THE CASE OF DAYS IN:	THE APPLICABLE MULTIPLIER IS:
+Current year	1
+First preceding year	1/3
+Second preceding year	1/6
+
+“U.S. Person” means:
+
+a U.S. Citizen or U.S. Resident;
+
+a corporation, partnership, or other entity established or organized in or under the Laws of the United States;
+
+any Government or Government Official of the United States;
+
+any Person organized or incorporated outside the United States in which any of the foregoing U.S. Persons, whether singularly or in the aggregate, directly or indirectly (i) holds a 25 percent or greater equity interest by votes or value; (ii) holds a majority of seats or memberships on the board of directors of the Person; or (iii) authorizes, establishes, directs, or otherwise controls the actions, policies, personnel decisions, or day-to-day operations of the Person;
+
+any Person organized or incorporated outside the United States formed by a U.S. Person principally for the purpose of investing in securities, unless it is organized or incorporated, and owned, by accredited investors who are not natural persons, estates or trusts;
+
+an agency or branch located in the United States of a non-U.S. entity;
+
+any estate of: (i) a decedent who was a U.S. Citizen or U.S. Resident or (ii) which any executor or administrator is a U.S. Person (unless this executor or administrator is a professional fiduciary and shares with a non-U.S. Person investment discretion with respect to the assets of an estate that is governed by non-U.S. law);
+
+any trust if: (i) the trustee is a U.S. Person (unless this trustee is a professional fiduciary and shares with a non-U.S. Person investment discretion with respect to the trust assets and no beneficiary of the trust (and no settlor if the trust is revocable) is a U.S. Person) or (ii) a court within the United States is able to exercise primary supervision over the administration of the trust, and one or more United States Persons have the authority to control all substantial decisions of the trust;
+
+a non-discretionary account or similar account held by a dealer or other fiduciary for the benefit or account of a U.S. Person; or
+
+any discretionary account or similar account held by a dealer or other fiduciary organized, incorporated, or resident in the U.S. (that is not for the exclusive benefit or account of non-U.S. Persons);
+
+“U.S. Financial Institution” means any U.S. Person and any of its affiliates, branches, offices, or agents incorporated, organized, or located in the United States that is engaged in the business of: (i) accepting deposits; (ii) making, granting, transferring, holding, or brokering remittances, loans, or credits; or (iii) purchasing or selling foreign exchange, securities, commodity futures or options, or procuring purchases and sellers thereof, whether as principal or agent, and this term applies to affiliates, branches, offices, and agencies of any foreign financial institution that are located in the United States, but not such foreign financial institution’s affiliates, branches, offices, or agencies located outside the United States; and
+
+“Virus” means any harmful or surreptitious code with a purpose to, effect of or that could be reasonably be expected to: (i) cause any unplanned interruption of the operation of a website or computer systems; (ii) unauthorized use of a website or computer systems; (iii) altering, destroying, or inhibiting the use of a website, software or computer systems; or (iv) block access to, or prevent the use or accessibility of a website or computer systems. Viruses include malware, trojan horses, system monitors/keyloggers, dialers, adware, and adware cookies lockup, time bomb, key lock device program, or disabling code.
+
+Application for Membership:
+
+To access and participate in the Services, you must submit an application to Bitfinex Securities for admission as a “Member”. A decision on an Application for Membership is entirely at the discretion of Bitfinex Securities and Bitfinex Securities may (i) admit an Applicant unconditionally; (ii) admit an Applicant subject to such terms and conditions as Bitfinex Securities may prescribe; or (iii) refuse the Application.
+
+If you are admitted by Bitfinex Securities as a Member, you will be required to execute a Bitfinex Securities Membership Agreement between you and Bitfinex Securities (the “Bitfinex Securities Membership Agreement”) and comply with the Bitfinex Securities Business Rules for Members in order to access the Services. As shall be described further in the Bitfinex Securities Membership Agreement, if you are admitted by Bitfinex Securities as a Member, only certain Persons are eligible to use the Services and admission by Bitfinex Securities as a Member is only one of several requirements for eligibility.
+
+Without limiting the scope of requirements set forth in the Service Terms, if you are granted access to the Services, you must comply with the below paragraphs applicable to admitted Members.
+
+Use of the Services by Members:
+
+If you are admitted by Bitfinex Securities as a Member, Bitfinex Securities will grant you certain limited rights to access the Services pursuant to the Bitfinex Securities Membership Agreement and you must comply with any terms and requirements set forth in the Service Terms, including that you shall not engage in an Event of Default and that your rights as a Member are subject at all times to the rights of Other Market Participants.
+
+As of the effective date of the Bitfinex Securities Membership Agreement, if any is applicable to you, Bitfinex Securities hereby shall grant to you the limited right to access the Bitfinex Securities Trading Facilities and the Services during the Term. The right of each Member to use the Services is a personal, restricted, non-exclusive, non-transferable, non-sublicensable, revocable, limited license, and it is subject to the limitations and obligations in these Terms of Service, the Bitfinex Securities Business Rules for Members, including but not limited to certain rules governing the admission of members to access the Bitfinex Securities Trading Facilities as required by Section 2.6 of the AIFC AMI Rules (the “Membership Rules”) and certain rules governing events of default of Members as required by Sections 3.5 and 4.6 of the AIFC AMI Rules (the “Default Rules”) and the Member’s Membership Agreement. Nothing in these Terms of Service gives any Member any license (other than as set out in this paragraph), right, title, or ownership of, in, or to the Bitfinex Securities Trading Facilities, any of theServices, the Copyrights or the Marks. Furthermore, each Member’s use of the Bitfinex Securities Trading Facilities or the Services is restricted at any time that the Member is Present in the United States. Bitfinex Securities may suspend or terminate the provision of Services to each Member or each Member’s Trading Account, or freeze or terminate each Member’s Trading Account, or reverse, reject or cancel any purchase of Admitted Securities on the Admission to Trading Platform, each in its sole discretion, as required by applicable Laws or upon any “Event of Default” as defined in the Default Rules. Bitfinex Securities shall provide access to the Services and the Bitfinex Securities Trading Facilities to other Persons (“Other Market Participants”) in its sole discretion,and each Member’s right to use the Services and the Bitfinex Securities Trading Facilities are subject at all times to the rights of Other Market Participants.
+
+Restrictions Regarding Prohibited Persons and Prohibited Jurisdictions:
+
+On each day on which you utilize the Bitfinex Securities Trading Facilities or the Services or access the Site, in each case with reference to the facts and circumstances existing at such date, you covenant and agree as follows:
+
+If at any time you become a Prohibited Person, you will immediately cease directly or indirectly holding, owning or operating a Trading Account in any way or otherwise transacting on the Bitfinex Securities Trading Facilities or using the Services.
+
+If at any time you are present in the U.S. or any jurisdiction in which the Bitfinex Securities Trading Facilities or any Services are unlawful, you will not access the Bitfinex Securities Trading Facilities, the Site or the Services during such time.
+
+You will not operate your Trading Account for or make any order or transaction in a Trading Account for the financial or other benefit of a Prohibited Person.
+
+You will not operate your Trading Account for or make any order or transaction ina Trading Account for the financial or other benefit of any Person present in the U.S. or any jurisdiction in which the Bitfinex Securities Trading Facilities or any Services is unlawful.
+
+In addition, where a Member is not a U.S. Person, but Bitfinex Securities knows or has reason to know that the Member is making a deposit, withdrawal, or transfer of Fiat or Admitted Securities to, from, or through a U.S. Financial Institution to facilitate the provision of the Services to the Member, then the Member may be prohibited from using the Bitfinex Securities Trading Facilities or any Services, at the sole discretion of Bitfinex Securities.
+
+Risks and Limitation of Liability: IMPORTANT: This paragraph 5 is in addition to the Limitation of Liability and Release set forth in paragraph 21 hereof and any risk disclosure statement provided by Bitfinex Securities.
+
+Each Member acknowledges and agrees to the following:
+
+Trading in Admitted Securities is volatile and markets shift quickly in terms of price, liquidity, market depth, and trading dynamics;
+
+The information presented on or through the Bitfinex Securities Trading Facilities is made available solely for general information purposes and Bitfinex Securities does not warrant the accuracy, completeness, or usefulness of this information;
+
+The Member is solely responsible and liable: for any and all trading and non-trading activity on the Bitfinex Securities Trading Facilities and for the Member’s Trading Account; and, for knowing the true status of any position or contract with any other party on the Bitfinex Securities Trading Facilities, even if presented incorrectly by the Bitfinex Securities Trading Facilities at any time;
+
+In the event of any conflict between the information reflected in the Member’s Trading Account or elsewhere on the Bitfinex Securities Trading Facilities and information on the books and records of Bitfinex Securities, the books and records of Bitfinex Securities shall control, even if this results in Losses to the Member or increases the Member’s Losses;
+
+The Member shall be fully responsible and liable for its trading and non-trading actions and inactions on the Bitfinex Securities Trading Facilities and all gains and Losses sustained from its use of the Bitfinex Securities Trading Facilities and any of the Services; to be responsible for any negative balance in its Trading Account; and, to be fully responsible for safeguarding access to, and any information provided through, the Bitfinex Securities Trading Facilities and any of the Services, including its Trading Account, Digital Tokens addresses, private keys, usernames, passwords, and bank account details;
+
+The Member shall have no right whatsoever to claim damages, specific performance, or compensation in any form from Bitfinex Securities as a result of actions it takes in its administration of the Admitted Security market;
+
+There is no guarantee against Losses on the Bitfinex Securities Trading Facilities and the Member may lose more than is in its Trading Account if it engages in short selling on the Bitfinex Securities Trading Facilities, engages other Services or if there is a Force Majeure Event;
+
+The Member’s failure to respond promptly to requests of Bitfinex Securities can result in the forced liquidation of Admitted Securities in the Member’s Trading Account in Bitfinex Securities’ sole discretion; or
+
+Bitfinex Securities cannot guarantee to stop losses even with the ability to force-liquidate any of the Member’s positions (due to, for example, market volatility and liquidity).
+
+Role of Bitfinex Securities: Bitfinex Securities does not generally act as principal, counterparty, or market-maker in the transactions effected through trading on the Bitfinex Securities Trading Facilities. However, from time to time, Bitfinex Securities may choose to do so or to contract with third parties to do so. When Bitfinex Securities are transacting on the Bitfinex Securities Trading Facilities, their orders, trades and other transactions will be treated the same as, or provided lower priority than, a Member’s orders, trades or other transactions. Additionally, Bitfinex Securities administers the Bitfinex Securities Trading Facilities for the bids and offers of Admitted Securities. Bitfinex Securities does not provide any investment, portfolio management, legal, accounting, tax or other advice, or advice on trading techniques, models, algorithms, or any other schemes. Bitfinex Securities does not accredit, supervise, inspect, evaluate or license any third party who may provide or purport to provide any of the foregoing.
+
+Withdrawals and Deposits: Bitfinex Securities reserves the right to process and send withdrawals from each Member’s Trading Account using Fiat or any one or more Admitted Securities even if the Member initiates the withdrawal in a different Admitted Security or Fiat. You acknowledge and agree that certain Admitted Securities may be subject to restrictions which require whitelisting and that withdrawal of such Admitted Securities may require the use of a whitelisted address. In the course of processing and sending any withdrawals in Fiat or one or more Admitted Securities, or when processing and receiving deposits, to a Member’s Trading Account, Bitfinex Securities or its Associates may be required to share the Member’s user information with other contractual parties, including financial institutions, or as required under applicable Laws or demanded upon a lawful request by any Government. You hereby irrevocably grant full permission and authority for Bitfinex Securities and its Associates to share this information with such contractual third parties, or as required under applicable Laws or demanded upon a lawful request by any Government, and release Bitfinex Securities and its Associates from any liability, error, mistake, or negligence related thereto except to the extent that it is finally judicially determined to result from the bad faith of Bitfinex Securities or such Associate.
+
+Admission to Trading Platform:IMPORTANT: You acknowledge that Bitfinex Securities charges Issuers for their use of the Admission to Trading Platform to facilitate the purchase and sale of Admitted Securities. The amount of that fee is agreed between the Issuer and Bitfinex Securities.
+
+Bitfinex Securities facilitates the purchase by Members of Admitted Securities from Issuers. Neither Bitfinex Securities, nor any of its Associates recommends any: Issuer, Admitted Security or purchase by you of Admitted Securities through the Admission to Trading Platform. If you decide to purchase Admitted Securities through the Admission to Trading Platform, that purchase: (i) will be subject to the terms you agree upon with the Issuer for the purchase and sale of the Admitted Securities (the “Purchase Agreement”), and (ii) may be subject to limitations described on the Admission to Trading Platform.
+
+To purchase Admitted Securities in any Offer of Securities through the Admission to Trading Platform, you must transfer sufficient Fiat or Digital Tokens from your Trading Account to the account for the Issuer identified in the Admission to Trading Platform. The Bitfinex Securities Trading Platform will be used to facilitate: (i) the transfer from your Trading Account to the Issuer’s account the number and type of Fiat or Digital Tokens you agree upon with the Issuer for the Admitted Securities; (ii) the transfer from the Issuer to your Trading Account the Admitted Securities upon consummation of an Offer of Securities; and (iii) other administrative matters such as execution of the Purchase Agreement between you and the Issuer, submission of information about you by the Issuer, and confirming receipt and delivery of Digital Tokens or Admitted Securities, as applicable, by the Issuer and by you. Bitfinex Securities may, as agreed with Issuers, hold back or receive as compensation certain amounts of Digital Tokens allocated from you to an Issuer.
+
+Admitted Securities will generally be allocated on a “first come, first serve” basis, however the structure of the sale will be set by the Issuer and described in the Issuer Submissions.
+
+Admitted Securities sold through the Admission to Trading Platform may be subject to a "hold" period, as described in your Purchase Agreement, the Admission to Trading Platform, or both. You acknowledge that Bitfinex Securities may facilitate that “hold” by freezing the Admitted Securities in your Trading Account until the agreed "hold" period ends. Bitfinex Securities may also implement such other “holds” as Bitfinex Securities believes may be required by applicable Law.
+
+User Submissions; Feedback and Suggestions:
+
+The Bitfinex Securities Trading Facilities or certain Services may contain member profile pages, forums, groups, and other interactive features that allow Members and Other Market Participants to post, submit, publish, display, or transmit to Other Market Participants’ content or materials (collectively, “User Submissions”) on or through the Site. You hereby grant Bitfinex Securities and its Affiliates a worldwide, perpetual, irrevocable, non-exclusive, royalty-free license (with the right to sublicense) to use, copy, reproduce, modify, publish, transmit, broadcast, display, and distribute the User Submissions in any and all media or distribution methods, whether now known or later developed. In order to use the Site and the Services, you hereby agree that you are responsible for, and indemnify and save and hold harmless Bitfinex Securities and its Associates from, any User Submissions that you submit or contribute, and that the you, not Bitfinex Securities or its Associates, have full responsibility for such content, including its legality, reliability, accuracy, and appropriateness. Bitfinex Securities and its Associates are not responsible, or liable to any Person, for the content or accuracy of User Submissions posted by any Member or Other Market Participants of the Bitfinex Securities Trading Facilities.
+
+Without limiting the scope of paragraph 9.1, by sharing feedback and suggestions with Bitfinex Securities or its Associates, you grant Bitfinex Securities and its Associates a worldwide, perpetual, irrevocable, non-exclusive, royalty-free license (with the right to sublicense) to any intellectual property rights that you may have in the feedback and suggestions it shares with Bitfinex Securities or its Associates to use, including to improve the Services, copy, reproduce, modify, publish, transmit, broadcast, display, and distribute. You hereby agree that by submitting feedback or suggestions to Bitfinex Securities or its Associates the Member is not entitled to any form of compensation should Bitfinex Securities or its Associates consider or develop technology that is the same or similar to such feedback or suggestions.
+
+Issuer Submissions: Issuer Submissions have not been verified by Bitfinex Securities for adequacy, accuracy or completeness. Bitfinex Securities and its Affiliates are not responsible for the legality, reliability, accuracy, and appropriateness of such content or materials. Further, use of the information provided may be restricted by the Issuer under any additional terms required by them. Any relationship arising between the Member and the Issuer as a result of the Member’s ownership of Admitted Securities or otherwise shall be exclusively between the Member and the Issuer. The Member is personally responsible for verifying any information that it finds on the Site or otherwise on the Bitfinex Securities Trading Facilities that it wishes to rely on, whether for investment decisions or otherwise.
+
+Prohibited Uses:
+
+No Member admitted by Bitfinex Securities shall:
+
+use the Bitfinex Securities Trading Facilities or any Services in order to disguise the origin or nature of illicit proceeds of, or to further, any breach of applicable Laws, or to transact or deal in, any contraband Admitted Securities, Digital Tokens, Fiat, funds, property, or proceeds;
+
+use the Bitfinex Securities Trading Facilities or any Services if any applicable Laws, including AML Laws, CTF Laws, Anti-Corruption Laws, Economic Sanctions Laws and AFSA Regulations, prohibit, penalize, sanction, or expose Bitfinex Securities to liability for any Services furnished or offered to the Member or the Member’s Trading Account(s) under these Terms of Service;
+
+use the Bitfinex Securities Trading Facilities or any of the Services, or any financial services of a U.S. Financial Institution, whether or not an Associate of Bitfinex Securities, to facilitate, approve, evade, avoid, or circumvent any applicable Laws, including AML Laws, CTF Laws, Anti-Corruption Laws, Economic Sanctions Laws and AFSA Regulations;
+
+use the Bitfinex Securities Trading Facilities or any Services to evade taxes under AIFC Laws, or any other jurisdiction(s) applicable to the Member or the Bitfinex Securities Trading Facilities;
+
+trade on the Bitfinex Securities Trading Facilities, or use any Services, with anything other than Fiat, Digital Tokens, keys, property, or Admitted Securities that have been legally obtained by the Member;
+
+use the Bitfinex Securities Trading Facilities or any Services to interfere with or subvert the rights or obligations of Bitfinex Securities or the rights or obligations of any Other Market Participant or any other Person;
+
+post, submit, publish, display, or transmit any Member Submission that violates these Terms of Service or the rights of any Person, including the intellectual property rights of any Person;
+
+present misleading or inaccurate information to Bitfinex Securities, any Issuer or take advantage of any technical glitch, malfunction, failure, delay, default, or Security Breach;
+
+use the Bitfinex Securities Trading Facilities or any Services to cause a Security Breach, whether through direct access, use of automated programs or otherwise;
+
+use the Bitfinex Securities Trading Facilities or any Services to engage in conduct that is detrimental to Bitfinex Securities, any Issuer, any Other Market Participant or any other Person;
+
+use the Bitfinex Securities Trading Facilities or any Services in contravention of the Bitfinex Securities Market Supervision Rules section of the Bitfinex Securities Business Rules for Members;
+
+falsify any Trading Account, Digital Tokens address, exchange, or administration details provided to Bitfinex Securities or any of its Associates, impersonate another Person or misrepresent its affiliation with a Person;
+
+post, submit, publish, display, or transmit any Member Submission that is likely to deceive any Person;
+
+falsify or materially omit any information or provide misleading or inaccurate information requested by Bitfinex Securities or any of its Associates, including during the course of administering any Services to the Member;
+
+cause injury to, or attempt to harm, Bitfinex Securities, any of its Associates or any Person through the Member’s access to the Bitfinex Securities Trading Facilities or any Services, including, posting, submitting, publishing, displaying, or transmitting any: (i) Member Submission that is defamatory, obscene, indecent, abusive, offensive, harassing, violent, hateful, inflammatory, or otherwise objectionable; or (ii) order or transaction intended to take advantage of any error by another Person or manipulate an Admitted Securities market;
+
+promote discrimination based on race, religion, nationality, disability, sexual orientation, gender or gender identity, or age;
+
+give the impression that a Member Submission emanates from or is endorsed by Bitfinex Securities or its Associates or any other Person if that is not the case;
+
+have more than one registered identity on the Bitfinex Securities Trading Facilities, or use any Trading Account on a one-time, ‘throwaway’ basis; any such additional Trading Accounts or one time ‘throwaway’ Trading Account may be terminated or suspended at the absolute discretion of Bitfinex Securities;
+
+where the Member is subject to prohibitions or restrictions as set forth in paragraph 4, access the Bitfinex Securities Trading Facilities or use any Services utilizing any virtual private network, proxy service, or any other third-party service, network, or product with the effect of disguising the Member’s IP address or location, or access the Bitfinex Securities Trading Facilities or use any Services using a Digital Tokens address in or subject to the jurisdiction of any Prohibited Jurisdiction or Government or Government Official thereof;
+
+access the Bitfinex Securities Trading Facilities or use any Services while the Member is present in or is subject to the jurisdiction of any Prohibited Jurisdiction, the United States or any jurisdiction in which use of the Admission to Trading Platform is unlawful or a Government or Government Official of any Prohibited Jurisdiction;
+
+post, submit, publish, display, or transmit any advertising or promotional material without the prior written consent of Bitfinex Securities or its Affiliate;
+
+utilize a Trading Account, any Services or the Bitfinex Securities Trading Facilities for the financial or other benefit of a Prohibited Person or any Person Present in the United States or in any jurisdiction in which any of the Bitfinex Securities Trading Facilities or Services are unlawful;
+
+utilize a Trading Account, any Services or the Bitfinex Securities Trading Facilities for the financial or other benefit of any other Person unless the Member is an Authorised Firm or any jurisdiction in which such utilization by Member for the financial or other benefit of any other Person is unlawful; or
+
+violate, promote, cause a violation of, or conspire or attempt to violate these Terms of Service or applicable Laws.
+
+Any use as described in this paragraph shall constitute a “Prohibited Use”. If Bitfinex Securities determines or suspects that the Member has engaged in any Prohibited Use, Bitfinex Securities may address such Prohibited Use through an appropriate sanction, in its sole and absolute discretion. Such sanction may include, but is not limited to, removing or declining to post any User Submissions provided by the Member, or applying any of the disciplinary actions set forth in the Bitfinex Securities Disciplinary Rules section of the Bitfinex Securities Business Rules for Members (the “Disciplinary Rules”) or Default Rules.
+
+Other Site Requirements:
+
+To the extent any requirement listed in this paragraph 12 conflicts with a provision of the Service Terms, the Service Terms shall prevail. Without limiting the scope of requirements set forth in the Service Terms, if you are granted access to the Services, you must:
+
+comply with all applicable Laws and not participate in, facilitate or further illegal activities;
+
+immediately notify Bitfinex Securities if you learn of a Security Breach or other illegal activity on the Services;
+
+protect your Trading Account name and password;
+
+not engage in any activity that is harmful to Bitfinex Securities, our users, members, affiliates or third-party service providers;
+
+not use any automated process to access or use the Services or any process, whether automated or manual, to capture data or content from the Site or the Bitfinex Securities Trading Facilities or circumvent any mechanisms for preventing the unauthorized reproduction or distribution of the Services for any reason; and
+
+not use the Services or any process to damage, disable, impair, or otherwise attack the Services, the Bitfinex Securities Trading Facilities, the Site or the networks connected thereto.
+
+To prevent violations and enforce these Terms of Service and remediate any violations including engaging in any suspicious activity, Bitfinex Securities shall have the right to suspend, terminate or impose any of the sanctions set forth in the Service Terms on you within its sole and absolute discretion at any time, including but not limited to upon the occurrence of an Event of Default.
+
+Access: You are responsible for obtaining at your own expense all equipment and services needed to access the Site or, if admitted as a Member, the Services. If you are accessing the Site by a mobile device, your wireless carrier may charge you fees for data, text messaging, and other wireless access or communications services. Bitfinex Securities does not guarantee that the Site can be accessed through all wireless devices or service plans or are available in all geographical locations.
+
+Due Diligence Generally, Anti-Money Laundering and Counter-Terrorist Financing:
+
+Bitfinex Securities is committed to providing safe, compliant, and reputable services to identify, detect, prevent, and report on money laundering, terrorist financing, and other improper activities under applicable AML Laws, CTF Laws, Anti-Corruption Laws, and Economic Sanctions Laws. Accordingly, Bitfinex Securities insists on a comprehensive and thorough member due diligence process and ongoing analysis and reporting. Each Member admitted by Bitfinex Securities shall affirmatively certify that it is not a Prohibited Person and is not utilizing a Trading Account for the benefit of a Prohibited Person, and shall provide promptly all information requested and necessary to satisfy due diligence requirements and obligations pursuant to applicable Laws and the compliance policies or procedures of Bitfinex Securities or any of its Affiliates. Each Member shall agree to provide promptly any documentation, information, or records requested by Bitfinex Securities at any time, including a self-certification permitting the determination of tax residence and status as required under Tax Information Exchange Laws. Such information may include, but is not limited to, self-certifications as to beneficial ownership and control. Bitfinex Securities needs to retain certain information, documentation, and records on file pursuant to applicable Laws and its contractual relationships, and Bitfinex Securities hereby expressly reserves the right to keep such information, documentation, and records. Additionally, Bitfinex Securities monitors for and assesses suspicious or sanctionable transactions under applicable AML, CTF, Anti-Corruption, and Economic Sanctions Laws, as well as undertakes mandatory reporting to FinCEN, OFAC, FIA, AFSA and international regulators. These undertakings shall apply even when the applicable Member suspends or terminates its relationship with Bitfinex Securities or abandons its application to have a Trading Account. Bitfinex Securities’ policies apply to any and all Admitted Securities, Fiat, and other funds or property being exchanged on or through the Bitfinex Securities Trading Facilities or by any of the applicable Member or its Affiliates.
+
+Subject to the procedures set forth in the Disciplinary Rules, Bitfinex Securities reserves the right to bar transactions from or to, to undertake enhanced due diligence, or to suspend the administration of Services, or the creation or administration of any Trading Account for or with, any Member for any reason (or for no reason) at any time, subject to any limitations imposed by applicable Laws. In lieu of refusing registration, access or ongoing administration of a Member’s Trading Account, Bitfinex Securities may, in its sole discretion, perform enhanced due diligence procedures. At all times, any Member may be subject to enhanced due diligence procedures in its use of the Bitfinex Securities Trading Facilities or any Service. If a Member declines to provide requested due diligence information or otherwise does not reply timely or substantively with the documentation or data requested, Bitfinex Securities has the absolute discretion to apply formal disciplinary actions in accordance with the Disciplinary Rules.
+
+Change in Service: You acknowledge and agree that nothing in these Terms of Service constitutes an undertaking by Bitfinex Securities to provide updates, modifications or enhancements to the Site or to continue providing you with access to the Site, or any aspect or portion of the Site, in the future. Bitfinex Securities may, in its sole discretion, change any aspect of a Site or discontinue the Site without notice.
+
+Intellectual Property:
+
+You acknowledge that the trademarks, service marks, and trade names, including both word marks and design marks (the “Mark(s)”) are used by Bitfinex Securities under license. You agree not to appropriate, copy, display, or use the Marks or other content without express, prior, written permission from Bitfinex Securities or the owner of the Marks, including as a domain name, as a social media profile/handle, on a website, in an advertisement, as or in connection with a phone number, as or in connection with an email address, in Internet search results, in meta data or code, or in any other manner;
+
+You acknowledge that unless otherwise indicated, all materials on the Site and, as applicable, the Bitfinex Securities Trading Facilities are used by Bitfinex Securities under license (“Copyrights”). You agree not to appropriate, copy, display, or use the Copyrights or other content without express, prior, written permission from Bitfinex Securities or the third-party owner;
+
+You may link to the Site homepage or other pages, provided you do so in a way that is fair and legal and does not damage Bitfinex Securities’ reputation or take advantage of it, but you shall not establish a link in such a way as to suggest any form of association, approval, or endorsement on Bitfinex Securities’ part without prior, express, written consent;
+
+Each Member admitted by Bitfinex Securities acknowledges that Bitfinex Securities may provide certain social media features that enable the Member to link, send communications, or display certain content from the Bitfinex Securities Trading Facilities. The Member shall have the option to use these features solely as they are provided by Bitfinex Securities. The Member shall not establish a link from any website that is not owned by the Member, cause the Bitfinex Securities Trading Facilities or portions of it to be displayed on or by any other site (for example, framing, deep linking, or in-line linking), or otherwise take any action with respect to the materials on the Bitfinex Securities Trading Facilities that is inconsistent with any other provision of these Terms of Service; and
+
+You acknowledge that the Services and, as applicable, the Bitfinex Securities Trading Facilities, are protected by copyright, trademark, and other intellectual property or proprietary rights laws in various jurisdictions and that all rights not expressly granted to you in these Terms of Service or any applicable Bitfinex Securities Membership Agreement are reserved. Except as expressly authorized by Bitfinex Securities, you agree that you shall not (i) license, sublicense, rent, sell, resell, transfer, assign, distribute, or otherwise commercially exploit or make available to any Person all or any part of the Site or, as applicable, the Bitfinex Securities Trading Facilities or Services in any way; (ii) copy, modify, republish, distribute, or make derivative works based upon all or any part of the Site or, as applicable, the Bitfinex Securities Trading Facilities or Services; (iii) “frame” or “mirror” all or any part of the Site or, as applicable, the Bitfinex Securities Trading Facilities or Services on any other server or wireless or Internet-based device; or (iv) reverse engineer or access all or any part of the Site or, as applicable, the Bitfinex Securities Trading Facilities or its Services in order to (a) build a competitive product or service, (b) build a product or service using similar ideas, features, functions, or graphics of all or any part of the Bitfinex Securities Trading Facilities or Services, or (c) copy any ideas, features, functions, or graphics of all or any part of the Site or, as applicable, the Bitfinex Securities Trading Facilities or Services.
+
+Your Representations & Warranties:
+
+You hereby represent and warrant to Bitfinex Securities on each day on which you utilize the Bitfinex Securities Trading Facilities or the Services or access the Site, in each case with reference to the facts and circumstances existing at such date, as follows:
+
+if an individual, he or she is 18 years of age or older and has the capacity to contract under applicable Laws;
+
+if it is an organization, (i) it is duly organized and validly existing under the applicable laws of its jurisdiction of organization and (ii) the Member, and any individuals utilizing the services on its behalf are duly authorized to act on its behalf;
+
+that neither the Member nor any Person using the Bitfinex Securities Trading Facilities on its behalf is a U.S. Person, or is using the Bitfinex Securities Trading Facilities in a manner restricted or prohibited by paragraph 4 of these Terms of Service;
+
+that it understands the risks associated with using the Bitfinex Securities Trading Facilities, that it is not prohibited or restricted from using the Bitfinex Securities Trading Facilities by paragraph 4 of these Terms of Service, and that it is not otherwise prohibited by applicable Laws from using, or acting for the benefit of another Person that is prohibited or restricted from using, the Bitfinex Securities Trading Facilities and that it has had the opportunity to seek legal, accounting, taxation and other professional advice regarding the applicable Bitfinex Securities Membership Agreement and the Services;
+
+that, prior to trading any Admitted Security, it (i) has carefully considered and has, to the extent the Member believes such discussion necessary, discussed with the Member’s professional legal, tax, accounting and financial advisers the suitability of the relevant Admitted Security and (ii) has carefully reviewed any Issuer Submissions for such Admitted Security, which may include details regarding technology, functionality, risks and marketplace considerations;
+
+that Issuer Submissions have not been verified by Bitfinex Securities for adequacy, accuracy or completeness and Bitfinex Securities and its Affiliates are not responsible for the legality, reliability, accuracy, and appropriateness of such content or materials;
+
+that it will not use the Bitfinex Securities Trading Facilities or any Services in order to conceal or disguise the origin or nature of proceeds of crime or terrorist financing, or to further, any breach of applicable AML Laws or CTF Laws, or to deal in any unlawful Digital Token, Fiat, property, funds, or proceeds;
+
+that it will not trade or otherwise transact on the Bitfinex Securities Trading Facilities or use any Services with anything other than Fiat funds, or Admitted Securities that have been legally obtained, in which it has good and marketable title or other relevant and sufficient rights thereto and that are not subject to any liens, claims, and encumbrances that are inconsistent with such transactions on the Bitfinex Securities Trading Facilities or use of Services;
+
+that it is in compliance with, and must, at its own cost and expense, comply with all Laws that relate to or affect the Services conducted under these Terms of Service and the applicable Bitfinex Securities Membership Agreement, including AML Laws, CTF Laws, Anti-Corruption Laws, Economic Sanctions Laws, Tax Information Exchange Laws or other tax Laws, and AFSA Regulations;
+
+that it consents to any and all tax and information reporting under AML Laws, CTF Laws, Anti-Corruption Laws, Economic Sanctions Laws, Tax Information Exchange Laws or other tax Laws or AFSA Regulations as Bitfinex Securities may reasonably determine;
+
+that neither it nor any of its Affiliates shall use any Admitted Securities, Fiat, property, proceeds or funds subject to the Services, the Bitfinex Securities Trading Facilities directly or indirectly: (i) on behalf of or for the benefit of a Prohibited Person or any Person subject to the jurisdiction of a Prohibited Jurisdiction, except where authorized under any Government Approval or not restricted by applicable Laws; (ii) in violation of or as prohibited, restricted, or penalized under applicable Economic Sanctions Laws; or (iii) in any way that would violate, be inconsistent with, penalized under, or cause the omission of filing of any report required under applicable AML Laws, CTF Laws, Economic Sanctions Laws or AFSA Regulations;
+
+that it has not (i) violated; (ii) been fined, debarred, sanctioned, the subject of Economic Sanctions-related restrictions, or otherwise penalized under; (iii) received any oral or written notice from any Government concerning actual or possible violation by it under; or (iv) received any other report that it is the subject or target of sanctions, restrictions, penalties, or enforcement action or investigation under, any applicable Laws, including AML Laws, CTF Laws, Anti-Corruption Laws, or Economic Sanctions Laws;
+
+that neither it nor any of its Affiliates is: (i) itself or owned (beneficially or of record) or controlled by a Sanctioned Person; (ii) involved in any transaction, transfer, or conduct, whether or not by using or receiving the Services from any Trading Account or Digital Tokens address, that is likely to result in it or its Associates becoming a Sanctioned Person; (iii) residing or domiciled in, or transferring Admitted Securities, Fiat, funds, or property to, from, or through any Trading Account or Digital Tokens address, or engaging in any transaction on the Bitfinex Securities Trading Facilities from a Prohibited Jurisdiction; (iv) a Government or Government Official of a Prohibited Jurisdiction; or (v) otherwise a Prohibited Person;
+
+that neither it nor any of its Associates has directly or indirectly offered, promised, given, or authorized any payment, or offered, promised, given, or authorized the giving of anything else of value, including any Admitted Securities or Fiat, to a Government Official or individual employed by another entity in the private sector in violation of any applicable Anti-Corruption Laws;
+
+that it will not falsify any Trading Account or registration or administration details provided to Bitfinex Securities or any Issuer;
+
+that it will not falsify or materially omit any information or provide misleading or inaccurate information requested by Bitfinex Securities or an Issuer in the course of, directly or indirectly relating to, or arising from its activities on the Bitfinex Securities Trading Facilities or use of any Services, including at registration or during administration or other due diligence processes, and that if any information provided to Bitfinex Securities becomes incorrect or outdated, including information relating to its beneficial ownership, it will promptly provide corrected information to Bitfinex Securities in accordance with Section 6.1(b) of the Membership Rules;
+
+that it shall employ reasonable anti-virus, anti-malware and other software and techniques to protect it and its Trading Account from being the victim of a hack or of other malicious actions, so as to protect the integrity of its Trading Account and to keep such Trading Account and the access to the Bitfinex Securities Trading Facilities out of the reach of other Persons;
+
+that it shall not introduce or transmit any Virus into the Bitfinex Securities Trading Facilities or Bitfinex Securities and its Affiliates’ computer systems;
+
+that it acknowledges and agrees that Fiat, Admitted Securities or other property reflected in its Trading Account are not segregated assets held in its name or for its benefit but reflected only in the books and records of Bitfinex Securities;
+
+that it acknowledges and agrees that any trading or other instructions received or undertaken through its login credentials or from its authorized e-mail address on file with Bitfinex Securities are deemed to be valid, binding, and conclusive, regardless of whether there is any error resulting from an instruction made by it, any error resulting, directly or indirectly, from fraud or the duplication of any instruction made by it or the malfunction of any device or compromise of credentials used by it to deliver instructions, and that Bitfinex Securities may act upon those instructions without incurring any liability or responsibility;
+
+that it will fairly and promptly report all income associated with its activity on the Bitfinex Securities Trading Facilities pursuant to applicable Laws and pay any and all taxes thereon;
+
+that it owns or controls all rights in and to its User Submissions and has the right to grant the licenses granted above to Bitfinex Securities, its Affiliates and their respective licensees, successors, and assigns;
+
+that Bitfinex Securities and its Associates’ use of the User Submissions in connection with the Services does not and will not infringe the rights of any other person or violate applicable laws or regulations;
+
+that all of its User Submissions comply with these Terms of Service and the applicable Bitfinex Securities Membership Agreement; and
+
+that it will accurately and promptly inform Bitfinex Securities if it knows or has reason to know whether any of the foregoing representations or warranties no longer is correct or becomes incorrect.
+
+No Representations & Warranties by Bitfinex Securities: Bitfinex Securities makes no representations, warranties, covenants, or guarantees to you of any kind and, to the extent permitted by applicable Laws, Bitfinex Securities expressly disclaims all representations, warranties, covenants or guarantees, express, implied or statutory, with respect to the Site or, as applicable, the Bitfinex Securities Trading Facilities and the Services. The Site and, as applicable, the Bitfinex Securities Trading Facilities and the Services, are offered strictly on an as-is, where-is basis and, without limiting the generality of the foregoing, are offered without any representation as to merchantability or fitness for any particular purpose. Bitfinex Securities may also provide access to features or services that are identified as “beta” or “pre-release”. Without limiting the preceding sentences in this paragraph, you understand that such services are still in development, may have bugs or errors, may be feature incomplete, may materially change prior to a full commercial launch, or may never be released commercially.
+
+Third-Party Services: In addition to these Terms of Service and the applicable Bitfinex Securities Membership Agreement, the Member may be bound by any additional terms required by providers of Third-Party Services, including privacy settings, policies and/or procedures of the provider of Third-Party Services, which may differ from those of Bitfinex Securities and its Associates. Bitfinex Securities and its Associates make no representations about, accept no liability for and are unable to control any Third-Party Services or the privacy, security, or other practices of any provider of Third-Party Services. Further, Bitfinex Securities and its Associates are not responsible for the accuracy or reliability of any information, data, opinions, policies, advice, or statements contained in Third-Party Services or the services offered thereby and it is the Member’s sole responsibility to review such information.
+
+No Advice: The Services are complex and carry a high level of risk and are not appropriate for Persons who do not possess the appropriate level of knowledge and experience to deal in them. If you are admitted by Bitfinex Securities as a Member, Bitfinex Securities is under no obligation to assess the suitability of the Services for you and any comment or statement which may be made by Bitfinex Securities or any of its Associates as to the suitability of the Services to you should under no circumstances be considered as investment or legal advice and should not be received or relied upon as such. If you are admitted by Bitfinex Securities as a Member, you acknowledge that Bitfinex Securities: (i) is not your broker, lawyer or advisor and does not provide any investment, portfolio management, legal, accounting, tax or other advice, or advice on trading techniques, models, algorithms, or any other schemes; and (ii) has no fiduciary relationship or obligation to you regarding any decisions made by you with respect to use of the Services.
+
+Limitation of Liability and Release: IMPORTANT: To the maximum extent permitted by applicable Law, you irrevocably agree and acknowledge that no Associate assumes any liability or responsibility for and no Associate shall have any liability or responsibility for any Losses directly or indirectly arising out of or related to:
+
+any breach by you of your Bitfinex Securities Membership Agreement or these Terms of Service;
+
+the Bitfinex Securities Trading Facilities, the Admission to Trading Platform, Site and your use of any of them, except as explicitly provided for in these Terms of Service;
+
+the Services, and your use of any of them, except as explicitly provided by your Bitfinex Securities Membership Agreement or these Terms of Service;
+
+any failure by you, any of your affiliates or any Issuer to comply with applicable Laws;
+
+any information or materials available through the Bitfinex Securities Trading Facilities, whether Issuer Submissions, available through or Third-Party Services or originating from Bitfinex Securities, any of its Associates or any Issuer;
+
+the real or perceived value of any currencies or Admitted Securities sold through the Admission to Trading Platform or traded or utilized on the Bitfinex Securities Trading Facilities, or the price of any Admitted Security displayed on the Bitfinex Securities Trading Facilities at any time;
+
+any inaccurate, misleading, or incomplete statement (i) by Bitfinex Securities; (ii) in any Issuer Submission; or (iii) on the Bitfinex Securities Trading Facilities regarding Admitted Securities or the Member’s Trading Account, in each case whether caused by Bitfinex Securities’ negligence or otherwise;
+
+any failure, delay, malfunction, interruption, or decision (including any decision by Bitfinex Securities to vary or interfere with the Member’s rights) by Bitfinex Securities in operating the Bitfinex Securities Trading Facilities or providing any Service;
+
+any stolen, lost, or unauthorized use of the Member’s Trading Account information, any breach of security or data breach related to the Member’s Trading Account information, or any criminal or other third-party act affecting Bitfinex Securities or any Associate; or
+
+any offer, representation, suggestion, statement, or claim made about Bitfinex Securities, the Bitfinex Securities Trading Facilities or any Service by any Associate.
+
+The Member shall agree to release the Associates from liability for any and all Losses, and the Member shall indemnify and save and hold the Associates harmless from and against all Losses; provided, however , that no release or indemnification by Member shall be made to the extent that any Losses shall be finally judicially determined to have resulted from the bad faith of the Associates. To the extent permitted by Law, the foregoing limitations of liability, releases and indemnities shall apply whether the alleged liability or Losses are based on contract, negligence, tort, unjust enrichment, strict liability, violation of law or regulation, or any other basis, even if the Associates have been advised of or should have known of the possibility of such Losses and damages, and without regard to the success or effectiveness of any other remedies.
+
+No Insurance: You hereby acknowledge that Admitted Securities, Digital Tokens and Fiat are not subject to the protections or insurance provided by any Government. In addition, although any Person may maintain insurance for its own benefit in connection with its business, this insurance, if maintained, is solely for the benefit of such Person and does not guarantee or insure the Other Market Participants of the Bitfinex Securities Trading Facilities in any way.
+
+No Waiver; Available Remedies: Any failure by Bitfinex Securities to exercise any of its rights, powers, or remedies under these Terms of Service or your Bitfinex Securities Membership Agreement, or any delay by Bitfinex Securities in doing so, does not constitute a waiver of any such right, power, or remedy. The single or partial exercise of any right, power, or remedy by Bitfinex Securities does not prevent either from exercising any other rights, powers, or remedies. The remedies of Bitfinex Securities are cumulative with and not exclusive of any other remedy conferred by the provisions of these Terms of Service or the applicable Bitfinex Securities Membership Agreement, or by law or equity. You hereby agree that the remedies to which Bitfinex Securities is entitled include: (i) injunctions to prevent breaches of these Terms of Service or the applicable Bitfinex Securities Membership Agreement and to enforce specifically the terms and provisions hereof and thereof, and the Member waives the requirement of any posting of a bond in connection with such remedies; (ii) the right to recover the amount of any Losses by set off against any amounts that Bitfinex Securities would otherwise be obligated to pay to the Member; and (iii) the right to seize and recover against any assets in the Member’s Trading Account, or the Member’s interests therein, that are held by Bitfinex Securities or any of its Associates.
+
+Force Majeure: You hereby agree that Bitfinex Securities is not responsible for damages caused by delay or failure to perform undertakings under these Terms of Service or any applicable Bitfinex Securities Membership Agreement when the delay or failure is due to fires; strikes; floods; power outages or failures; acts of God or the state’s enemies; acts of any Government or Government Official; any and all market movements, shifts, or volatility; computer, server, or Internet malfunctions; Security Breaches or cyberattacks; criminal acts; delays or defaults caused by common carriers; acts or omissions of other Persons; or, any other delays, defaults, failures or interruptions that cannot reasonably be foreseen or provided against. In the event of force majeure, Bitfinex Securities is excused from any and all performance obligations under these Terms of Service or any applicable Bitfinex Securities Membership Agreement.
+
+Assignment and Third-Party Rights: These Terms of Service and any applicable Bitfinex Securities Membership Agreement, and any of the rights, duties, and obligations contained or incorporated herein or therein, are not assignable by you without prior written consent of Bitfinex Securities. These Terms of Service and any applicable Bitfinex Securities Membership Agreement, and any of the rights, duties, and obligations contained herein or therein, are freely assignable by Bitfinex Securities, in whole or in part, without notice or your consent (for clarity, this assignment right includes the right for Bitfinex Securities to assign any claim, in whole or in part, arising hereunder). Any attempt by you to assign these Terms of Service and any applicable Bitfinex Securities Membership Agreement without written consent is void. Subject to the foregoing, these Terms of Service and any applicable Bitfinex Securities Membership Agreement, and any of the rights, duties, and obligations contained or incorporated herein or therein, shall be binding upon and inure to the benefit of the heirs, executors, administrators, personal or legal representatives, successors and assigns of you and of Bitfinex Securities. None of the provisions of these Terms of Service or any applicable Bitfinex Securities Membership Agreement, or any of the rights, duties, and obligations contained or incorporated herein or therein, are for the benefit of or enforceable by any creditors of you or Bitfinex Securities or any other persons, except (i) such as inure to a successor or assign in accordance herewith and (ii) that the Associates of Bitfinex Securities are intended third-party beneficiaries of the rights and privileges expressly stated to apply to the Associates hereunder and shall be entitled to enforce such rights and privileges (including those and privileges set out in paragraphs 21 and 30) as if in direct privity under these Terms of Service or any applicable Bitfinex Securities Membership Agreement, subject to the conditions and limitations hereof and thereof including those relating to the resolution of disputes. No consent of any Person is required for any modification or amendment to these Terms of Service or any applicable Membership Agreement.
+
+Term and Termination: The relationship between you and Bitfinex Securities with respect to the Site may be terminated at any time for any reason by either Party. If you are admitted as a Member, this provision shall be subject to any requirements set forth in the Service Terms with respect to Members.
+
+Severability: If any provision of these Terms of Service or part thereof, as amended from time to time, is determined to be invalid, void, or unenforceable, in whole or in part, by any court of competent jurisdiction, such invalidity, voidness, or unenforceability attaches only to such provision to the extent of its illegality, unenforceability, invalidity, or voidness, as may be, and everything else in these Terms of Service continues in full force and effect.
+
+Sharing of Personal Information: From time to time, Bitfinex Securities receives information requests from Governments, law enforcement agencies and courts around the world. In this context, Bitfinex Securities might be ordered to share and/or will provide on a voluntary basis, if this appears reasonable and necessary, your Personal Information with/to law enforcement agencies, the Persons identified by a court and/or a Government. For more information on the sharing of Personal Information, please refer to the Bitfinex Securities Privacy Statement available here [bitfinex.com/legal/securities/privacy].
+
+Electronic Communications: You agree and consent to receive electronically all communications, agreements, documents, receipts, notices and disclosures that Bitfinex Securities may provide in connection with these Terms of Service through publication on any part of the Site or, as applicable to you if you are admitted by Bitfinex Securities as a Member, through the Bitfinex Securities Trading Facilities or to your authorized e-mail address on file with Bitfinex Securities. Such notices shall be deemed effective and received by you on the date on which the notice is published on any part of the Site or, if applicable, the Bitfinex Securities Trading Facilities or on which the e-mail is sent to such authorized e-mail address.
+
+Governing Law & Dispute Resolution:
+
+These Terms of Service shall be governed by and construed and enforced in accordance with, AIFC laws and shall be interpreted in all respects as an AIFC contract. Any transaction, dispute, controversy, claim or action arising from or related to your access or use of the Site or these Terms of Service likewise shall be governed by the Laws of the AIFC, exclusive of choice-of-law principles.
+
+Any dispute, claim, controversy or action arising out of or related to (i) these Terms of Service or the existence, breach, termination, enforcement, interpretation or validity hereof; (ii) your access to the Site; or (iii) if you are a Member, your Trading Account, the operations of the Bitfinex Securities Trading Facilities or your access or use of the Services at any time, shall be subject to the exclusive jurisdiction of the courts of the AIFC. For the avoidance of doubt, and without limiting the generality of the foregoing, this provision expressly applies to any claim, whether in tort, contract or otherwise, against Bitfinex Securities.
+
+You irrevocably and unconditionally agree and consent to the jurisdiction and venue of AIFC courts, and waive any objections thereto, including under the doctrine of forum non conveniens or other similar doctrines.
+
+You agree that you may bring claims against Bitfinex Securities only on an individual basis and not as a plaintiff or class member in any purported class or representative action or proceeding whether with other users or any other Persons. No adjudicator may consolidate or join more than one Person’s claims and may not otherwise preside over any form of a consolidated, representative, or class proceeding. Any relief awarded to any other user cannot and may not affect you.
+
+JURY TRIAL WAIVER: TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, YOU HEREBY IRREVOCABLY AND UNCONDITIONALLY WAIVE ALL RIGHT TO TRIAL BY JURY IN ANY LEGAL ACTION OR PROCEEDING OF ANY KIND WHATSOEVER ARISING OUT OF OR RELATING TO THESE TERMS OR ANY BREACH THEREOF, ANY USE OR ATTEMPTED USE OF THE SITE OR, IF YOU ARE ADMITTED AS A MEMBER, THE BITFINEX SECURITIES TRADING FACILITIES OR THE SERVICES, AND/OR ANY OTHER MATTER INVOLVING THE PARTIES.
+
+Los Mecanismos de Trading de Securities de Bitfinex y otros Servicios no se ofrecen ni se ponen a disposición de Personas Prohibidas, tales como Personas Estadounidenses, o Personas presentes en los EE.UU. o en cualquier otra jurisdicción donde la oferta o venta sea ilegal. Para obtener más información, consulta las Condiciones de Servicio del Sitio de Securities de Bitfinex para AIFC o El Salvador.
+
+AQUÍ COMIENZA EL TRADING
+Aprovecha la tecnología para tomar las riendas de tu futuro financiero
+Iniciar sesión
+Registrarse
+Sobre Nosotros
+Bitfinex Securities
+Admisión a Trading
+Trading de Securities
+Nuestras comisiones
+Blog
+Anuncios
+Aprende
+Base de Conocimiento
+Verificación
+Como listar tu moneda
+Cómo hacer trading
+Participar en un levantamiento de capital
+Legal y Privacidad AIFC
+Términos de servicio
+Declaración de Privacidad
+Preferencias de cookies
+Avisos y términos generales
+Envíos de Emisores
+Lista Oficial
+Legal y Privacidad El Salvador
+Términos de servicio
+Declaración de Privacidad
+Preferencias de cookies
+Avisos y términos generales
+Envíos de Emisores
+Lista Oficial
+Soporte
+Soporte al Cliente
+Contáctanos
+
+Copyright © 2013-2026 iFinex Inc. Todos los derechos reservados.

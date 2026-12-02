@@ -1,0 +1,234 @@
+{
+ "360x-esma": {
+  "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+  "horaUtc": "2026-12-02T10:05:57Z",
+  "http": 200,
+  "archivo": "fuentes/360x-esma.txt",
+  "sha256": "0f6a09bb7425f806a9735a1d08f0470cfe24cceeb0c9213fefa2231710d41e7f",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "360x-imprint": {
+  "url": "https://www.360x.com/legal/imprint",
+  "horaUtc": "2026-12-02T10:02:39Z",
+  "http": 200,
+  "archivo": "fuentes/360x-imprint.txt",
+  "sha256": "6b3132b356f5c906d672b2edd2e9b401c57c029f904601b4c98319c0d96ccb13",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "360x-membership": {
+  "url": "https://www.360x.com/membership",
+  "horaUtc": "2026-12-02T10:02:43Z",
+  "http": 200,
+  "archivo": "fuentes/360x-membership.txt",
+  "sha256": "c4a939cec9ef8a10ec2826b5b06a2c8b63008b138b8ef096a8b3c3879b785ec2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "360x-web": {
+  "url": "https://www.360x.com/",
+  "horaUtc": "2026-12-02T10:00:47Z",
+  "http": 200,
+  "archivo": "fuentes/360x-web.txt",
+  "sha256": "3c7202aa0f8228bac2be0042a65f87c4cdb3ce32c18c4aee797aaeb13d59a35b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bitfinex-securities-about": {
+  "url": "https://www.bitfinex.com/securities/about",
+  "horaUtc": "2026-12-02T10:01:57Z",
+  "http": 200,
+  "archivo": "fuentes/bitfinex-securities-about.txt",
+  "sha256": "740824ece8e57a029855a2ab66c45e5f176290ade9af9f1bbbe551bc9752124d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bitfinex-securities-afsa": {
+  "url": "https://publicreg.myafsa.com/",
+  "horaUtc": "2026-12-02T10:02:11Z",
+  "http": 200,
+  "archivo": "fuentes/bitfinex-securities-afsa.txt",
+  "sha256": "416f993ad4934f8d335464922317b18a25c1a6a4cbec52c9385998722550245d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bitfinex-securities-afsa-ami": {
+  "url": "https://publicreg.myafsa.com/authorised_mi/",
+  "horaUtc": "2026-12-02T10:03:30Z",
+  "http": 200,
+  "archivo": "fuentes/bitfinex-securities-afsa-ami.txt",
+  "sha256": "8477183d71286dc05d196839049a3bb9a36b2bf2c13066dcb25868074c015098",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bitfinex-securities-cnad": {
+  "url": "https://cnad.gob.sv/public-registry/digital-assets-service-provider/",
+  "horaUtc": "2026-12-02T10:02:16Z",
+  "http": 404,
+  "archivo": "fuentes/bitfinex-securities-cnad.txt",
+  "sha256": "68ef9d78d2994849f9668f5a1b9f14a4fe660246ee7f73841549b3bbc7833aca",
+  "nota": "texto visible con Chromium, sin sesión; HTTP 404: el registro de la CNAD no se pudo leer hoy"
+ },
+ "bitfinex-securities-terminos-aifc": {
+  "url": "https://www.bitfinex.com/legal/securities/AIFC/terms/",
+  "horaUtc": "2026-12-02T10:02:06Z",
+  "http": 200,
+  "archivo": "fuentes/bitfinex-securities-terminos-aifc.txt",
+  "sha256": "0d87f247ab70a32bb3401398ea19ca8d10fb649e457b904aeaac7cd888e30965",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bitfinex-securities-terminos-sv": {
+  "url": "https://www.bitfinex.com/legal/securities/El-Salvador/terms/",
+  "horaUtc": "2026-12-02T10:02:01Z",
+  "http": 200,
+  "archivo": "fuentes/bitfinex-securities-terminos-sv.txt",
+  "sha256": "2c3a45560e974d87d4442fd4be454ce47c141b5f3744e44f2daca9cb691a3760",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bitfinex-securities-web": {
+  "url": "https://www.bitfinex.com/securities/",
+  "horaUtc": "2026-12-02T09:59:16Z",
+  "http": 200,
+  "archivo": "fuentes/bitfinex-securities-web.txt",
+  "sha256": "455d7d7522305876930101cc806785ff885f096f6a6173af88b18bfff9fcdd03",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "csd-prague-dlt-dos-anos": {
+  "url": "https://www.cdcp.cz/dva-roky-dlt-evidence-centralni-depozitar-eviduje-cenne-papiry-za-pul-miliardy-korun-jeho-technologii-vyuzila-i-cnb/",
+  "horaUtc": "2026-12-02T10:02:29Z",
+  "http": 200,
+  "archivo": "fuentes/csd-prague-dlt-dos-anos.txt",
+  "sha256": "cdf02b1aa9c79293d2ff5cf898dd49d94cfb691a2e516cfb789ae43e4b195439",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "csd-prague-dlt-majitel": {
+  "url": "https://www.cdcp.cz/dlt/majitel/informace-o-majetkovem-uctu-v-dlt/",
+  "horaUtc": "2026-12-02T10:02:34Z",
+  "http": 200,
+  "archivo": "fuentes/csd-prague-dlt-majitel.txt",
+  "sha256": "54b7d598ad7b6545bf0bf2e2a39897751b8f8fd153750db8a0fc788c94a8a7c9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "csd-prague-esma": {
+  "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+  "horaUtc": "2026-12-02T10:05:57Z",
+  "http": 200,
+  "archivo": "fuentes/csd-prague-esma.txt",
+  "sha256": "0f6a09bb7425f806a9735a1d08f0470cfe24cceeb0c9213fefa2231710d41e7f",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "csd-prague-web": {
+  "url": "https://www.cdcp.cz/",
+  "horaUtc": "2026-12-02T10:01:07Z",
+  "http": 200,
+  "archivo": "fuentes/csd-prague-web.txt",
+  "sha256": "8a139472c959132d1f6543a0a7cdbdfb2da075f90c68750a7e6eb36f9a4da5d0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "esma-dlt-autorizadas": {
+  "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+  "horaUtc": "2026-12-02T09:58:48Z",
+  "http": 200,
+  "archivo": "fuentes/esma-dlt-autorizadas.txt",
+  "sha256": "0f6a09bb7425f806a9735a1d08f0470cfe24cceeb0c9213fefa2231710d41e7f",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "euroclear-amf-decision": {
+  "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
+  "horaUtc": "2026-12-02T10:01:20Z",
+  "http": 200,
+  "archivo": "fuentes/euroclear-amf-decision.txt",
+  "sha256": "9d901a0de8584e35d2a0495b9870ab3ccfcfe53187e0ff9f52453e14589523d9",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "euroclear-dfmi": {
+  "url": "https://www.euroclear.com/services/en/issuer-services/digital-financial-market-infrastructure.html",
+  "horaUtc": "2026-12-02T10:01:11Z",
+  "http": 403,
+  "archivo": "fuentes/euroclear-dfmi.txt",
+  "sha256": "7d36c52b4e5631172f22ec0b92d843655bac5eb83ad5add874b3e1763e031f2b",
+  "nota": "texto visible con Chromium, sin sesión; HTTP 403 («Euroclear.com is currently unavailable»): no se elude ni se reintenta"
+ },
+ "lise-esma": {
+  "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+  "horaUtc": "2026-12-02T10:05:57Z",
+  "http": 200,
+  "archivo": "fuentes/lise-esma.txt",
+  "sha256": "0f6a09bb7425f806a9735a1d08f0470cfe24cceeb0c9213fefa2231710d41e7f",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "lise-portada": {
+  "url": "https://www.lise.com/",
+  "horaUtc": "2026-12-02T10:00:59Z",
+  "http": 200,
+  "archivo": "fuentes/lise-portada.txt",
+  "sha256": "61e0f92b4d763c513326227c9e299dac89fc1f404078e9f2966fbf29eaf2a6f9",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "lise-web": {
+  "url": "https://www.lise.com/en/about/unified-market-infrastructure",
+  "horaUtc": "2026-12-02T10:00:53Z",
+  "http": 200,
+  "archivo": "fuentes/lise-web.txt",
+  "sha256": "964021ee0a7fbd23984da5c6a8b172a2345b1b29fd0140e3be03def0065b5bc4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "minos-cnmv-erir": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A23875529",
+  "horaUtc": "2026-12-02T09:59:01Z",
+  "http": 200,
+  "archivo": "fuentes/minos-cnmv-erir.txt",
+  "sha256": "f47e455bbc5ca44d708be623ec2be1daf16ab4520dec7c54f39ab2b133bdd041",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "minos-cnmv-esi": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esis?lang=es&nif=A23875529",
+  "horaUtc": "2026-12-02T09:58:54Z",
+  "http": 200,
+  "archivo": "fuentes/minos-cnmv-esi.txt",
+  "sha256": "1d2dfa129dcd5a68efe6149f7746dc9082ee62aac52f5afae36e4eb05e762d2e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "minos-web": {
+  "url": "https://minos-securities.com/",
+  "horaUtc": "2026-12-02T10:00:42Z",
+  "http": 200,
+  "archivo": "fuentes/minos-web.txt",
+  "sha256": "c0a159b3358ed78b02887652a7eadbfe1ebb2ca5640fe5b89b1e351d04ad397f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nexbridge-cnad-emisores": {
+  "url": "https://cnad.gob.sv/issuers/",
+  "horaUtc": "2026-12-02T10:02:21Z",
+  "http": 404,
+  "archivo": "fuentes/nexbridge-cnad-emisores.txt",
+  "sha256": "68ef9d78d2994849f9668f5a1b9f14a4fe660246ee7f73841549b3bbc7833aca",
+  "nota": "texto visible con Chromium, sin sesión; HTTP 404: el registro de la CNAD no se pudo leer hoy"
+ },
+ "nexbridge-emisiones": {
+  "url": "https://pre.nexbridge.io/en/issuances",
+  "horaUtc": "2026-12-02T09:59:26Z",
+  "http": 200,
+  "archivo": "fuentes/nexbridge-emisiones.txt",
+  "sha256": "8da3b2b40326ea1265863c7a30cb9aadf60e493dfe3696d2dea570db1694673f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nexbridge-faq": {
+  "url": "https://pre.nexbridge.io/es/faq",
+  "horaUtc": "2026-12-02T09:59:22Z",
+  "http": 200,
+  "archivo": "fuentes/nexbridge-faq.txt",
+  "sha256": "10f28c4a81891e0c59ac923b47d36bb81eb1c5786b1a5d1c49d125d3b6132f21",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "reental-incidente-18-nov": {
+  "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
+  "horaUtc": "2026-12-02T09:59:07Z",
+  "http": 200,
+  "archivo": "fuentes/reental-incidente-18-nov.txt",
+  "sha256": "0b1a4165a77d813d48e20a9c013ba24d3940be817ff8d4b07bf47912a8f99c11",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "sygnum-filq": {
+  "url": "https://www.sygnum.com/filq/",
+  "horaUtc": "2026-12-02T09:59:11Z",
+  "http": 403,
+  "archivo": "fuentes/sygnum-filq.txt",
+  "sha256": "142b68e3b3451094b25be5cbe52d7effb760572e4106bee9e50df5560d096cf4",
+  "nota": "texto visible con Chromium, sin sesión; HTTP 403 con verificación de seguridad de Cloudflare: no se elude ni se reintenta"
+ }
+}

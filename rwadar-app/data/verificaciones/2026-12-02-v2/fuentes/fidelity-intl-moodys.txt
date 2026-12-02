@@ -1,0 +1,141 @@
+Sign In
+Who We Serve
+Solutions
+Capabilities
+Insights
+About Us
+Support
+FIDELITY INTERNATIONAL CASE STUDY
+Bringing transparency to tokenized liquidity fund financing
+
+Moody's Ratings assigns Aaa-mf assessment to Fidelity International's tokenized liquidity fund- the first prime tokenized Money Market Fund (“MMF”) to receive this assessment from Moody's Ratings
+
+Connect with us
+JUMP TO
+MOODY'S RATINGS INSIGHT
+WHY IT MATTERS
+Get in touch
+Background
+
+The USD Digital Liquidity Fund SP (The Fund), managed by FIL Investments International, issues tokenized units on the Ethereum blockchain, designed for institutional participants in the digital asset ecosystem - including stablecoin issuers, crypto exchanges, digital banks, and blockchain-related firms seeking high-quality on-chain liquidity management. It offers near-instant liquidity and 24/7 redemptions, with no direct exposure to stablecoins or crypto assets. Instead, it follows the investment strategy of Fidelity's existing Aaa-mf-assessed Irish-domiciled Low Volatility Net Asset Value (LVNAV) fund, investing in a diversified portfolio of high-quality short-term instruments including government and bank debt, commercial paper, and certificates of deposit. For these investors, the Fund may represent an alternative to stablecoins - one that allows them to earn money market yields on idle crypto liquidity without exiting the blockchain environment.
+
+“In a market that is increasingly moving towards 24/7 trading and real-time access, the evolution of traditional assessment models is critical. Moody’s Ratings’ assessment of our tokenised liquidity solution demonstrated a strong understanding of this shift by adapting its approach to better reflect the operational realities of digital assets and always-on markets. This evolution is key to strengthening investor confidence and supporting broader adoption.
+
+This also helps to support greater transparency and consistency as the digital asset ecosystem matures. As institutional participation continues to grow, frameworks like these will play an important role in strengthening confidence and enabling broader adoption across the market.”
+[nombre retirado], HEAD OF DIGITAL ASSETS DISTRIBUTION AT FIDELITY INTERNATIONAL
+Moody's Ratings insight
+Aaa-mf assessment assigned
+
+The assignment of the Aaa-mf assessment reflects our view that the Fund will have a very strong ability to meet its objectives of capital preservation and high liquidity.
+
+The Fund follows an LVNAV-aligned approach, with a weighted average maturity below 60 days and at least 10% daily and 30% weekly liquidity, supporting a very strong liquidity profile.
+
+Moody’s Ratings also considered the Fund’s 24/7 redemption framework/features, including a multi-layer liquidity cascade (cash buffer, credit lines, and queuing mechanisms), as well as dual-channel processing through both blockchain and traditional banking rails (or as the ability to process subscriptions and redemptions both on-chain and through U.S. dollar banking rails).
+
+In addition, the assessment evaluated operational safeguards related to tokenization, including off-chain ownership records, permissioned smart contracts, and regulated service providers. 
+
+Why it matters
+
+As institutional investors in the digital asset ecosystem seek yield‑bearing alternatives to stablecoins and continuous access to liquidity, tokenized money market fund structures are attracting institutional participants in digital assets.
+
+Moody’s Ratings’ assessment demonstrates how independent credit assessment can be applied to evaluate these structures, providing transparency on their credit and liquidity characteristics and highlighting associated risks.
+
+For investors and market participants, this transparency supports a more informed evaluation of emerging investment structures in the rapidly evolving tokenized fund landscape.
+
+In a rapidly evolving financial landscape driven by digital innovation, making confident decisions is more challenging than ever. Moody’s Ratings brings clarity to digital finance markets, helping you navigate risk related to blockchain, tokenized assets, AI, and cyber with trusted insights and global expertise.
+
+Visit moodys.com/connectingthedots to learn more 
+
+GET IN TOUCH
+Speak to the team
+
+Let’s discuss your needs and how we can support you.
+
+Get in touch
+
+Note: Moody’s Corporation is comprised of separate divisions. Moody's Ratings publishes credit ratings and provides assessment services on a wide range of debt obligations, programs and facilities, and the entities that issue such obligations in markets worldwide, including various corporate, financial institution and governmental obligations, and structured finance securities. Moody's Ratings products are set out here. All other products and solutions described on this site are provided by Moody's, a global provider of data and information, research and insights, and decision solutions.
+
+Who We Serve
+
+Banking
+Buy-side
+Insurance
+Corporations
+Public Sector
+Asset Management
+
+Solutions
+
+Ratings
+Investment Research
+Third-Party Risk
+Lending
+Growth & Strategy
+Financial and Regulatory Reporting
+Balance Sheet Management
+Insurance Underwriting
+Portfolio Management
+Model Risk and Governance
+Casualty Insurance
+
+Capabilities
+
+Catastrophe Modeling
+Credit Risk
+Physical and Transition Risk
+Cyber Risk
+Company Reference Data
+Economic Data
+Commercial Properties
+Structured Finance
+AI and GenAI
+
+Contact Us
+
+Careers
+Moodys.com Support
+Insurance Solutions Support
+Contact Us
+FAQs
+Submit a Complaint
+
+Moody's Integrity Hotline
+
+Via the Internet:
+moodys.ethicspoint.com
+
+By telephone from the United States:
+Dial 1-866-330-MDYS (1-866-330-6397)
+
+By telephone from outside the United States:
+Dial the AT&T Direct Dial Access* code for your location. Then at the prompt, dial 866-330-MDYS (866-330-6397)
+
+Company Information
+
+About Moody's
+Trust Center
+Legal
+Moody's Code of Business Conduct
+Modern Slavery and Human Trafficking Statement
+Gender Pay Gap Reports
+
+Regulatory
+
+ratings.moodys.com
+
+Language
+
+Access the Japanese site
+
+Moody’s delivers credit ratings, research, and a wide suite of data, analytics, and workflow solutions that help organizations understand risk and act with confidence. Agentic AI capabilities are embedded into our data ecosystem, deploying intelligent agents designed to uncover insights faster for smarter, more informed decisions.
+
+Terms of Use
+Privacy Policy
+Do Not Sell My Personal Information
+Configuración de cookies
+
+© 2026 Moody’s Corporation, Moody’s Investors Service, Inc., Moody’s Analytics, Inc. and/or their licensors and affiliates (collectively, “MOODY’S”). All rights reserved; see MOODY'S Copyright Notice and Legal Disclaimer for further details. All content is for informational purposes only and does not constitute legal, financial, compliance or other professional advice; please consult with a qualified professional.
+
+Note: Moody's does not post ratings to its social media accounts
+
+Utilizamos cookies para mejorar la experiencia del usuario y el rendimiento del sitio, ofrecer publicidad dirigida a sus intereses y permitir el intercambio con las redes sociales. Más información

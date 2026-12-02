@@ -1,0 +1,24 @@
+# Entrega 2026-12-02 · copias que se quedan en disco (con su SHA-256 en fuentes/lecturas-*.json) y no van a Git:
+# - respuestas de API y páginas con identificadores públicos (tokenId, direcciones de contrato) que el escáner de
+#   secretos (gitleaks) confunde con claves;
+# - copias grandes que no respalda ningún dato publicado (se leyeron para buscar, no se citan).
+vigia-crudo/
+fuentes/bws-aktionariat-brokerbot-daks.txt
+fuentes/bws-bossinfo-brokerbot.txt
+fuentes/bws-brickwise-api-asset-at0000a2rah5.txt
+fuentes/bws-brickwise-api-asset-at0000a2t4d7.txt
+fuentes/bws-brickwise-api-asset-at0000a2u5v3.txt
+fuentes/bws-brickwise-api-asset-at0000a2wcd0.txt
+fuentes/bws-brickwise-api-asset-at0000a2wce8.txt
+fuentes/bws-brickwise-api-asset-at0000a2ypq0.txt
+fuentes/bws-brickwise-api-asset-at0000a2zt84.txt
+fuentes/bws-brickwise-api-asset-at0000a31kp7.txt
+fuentes/bws-brickwise-api-asset-at0000a324b4.txt
+fuentes/bws-brickwise-api-asset-at0000a38j32.txt
+fuentes/bws-brickwise-api-asset-at0000a38j40.txt
+fuentes/bws-brickwise-api-v1-assets.txt
+fuentes/bws-brickwise-api-v2-assets.txt
+fuentes/bws-brickwise-app-codigo.txt
+fuentes/bws-lend-brokerbot.txt
+fuentes/midas-docs-llms-full.txt
+fuentes/midas-mtbill-condiciones-finales.txt

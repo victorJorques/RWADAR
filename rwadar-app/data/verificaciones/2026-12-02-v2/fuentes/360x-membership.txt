@@ -1,0 +1,119 @@
+Home
+
+About
+
+Membership
+
+Services
+
+News
+
+Docs
+
+Schedule Demo
+
+PARTICIPANT ELIGIBILITY CHECK
+
+Check membership eligibility
+
+Choose the options that best describe your organisation and usecase.
+
+Participant type*
+⌄
+Counterparty type*
+⌄
+Instrument type*
+⌄
+Settlement type*
+⌄
+Product type*
+⌄
+
+*Required
+
+This information constitutes a marketing communication pursuant to Section 63 (6) sentence 2 of the German Securities Trading Act (Wertpapierhandelsgesetz – WpHG) and does not constitute investment advice. Furthermore, the “Participant Eligibility Check” serves solely to verify platform admission criteria and does not constitute an assessment of suitability or appropriateness within the meaning of MiFID II or WpHG requirements.
+
+360X AG (“360X”) is a BaFin-regulated investment firm. Content is for informational purposes only and intended solely for professional clients (MiFID II) and does not constitute investment advice, an offer, or a solicitation to trade. 360X makes no warranties regarding the content's completeness or accuracy and accepts no liability for reliance placed upon it. Content may contain forward-looking statements subject to market risks and changes. For full terms, please refer to the 360X General Terms or contact info@360x.com.
+
+360X AG
+Westend Carree, Grüneburgweg 16-18
+60322 Frankfurt am Main
+
+MIC: 360X, 360M, 360D
+LEI: 529900M42L36KXZ1JD69
+
+LinkedIn
+
+Venue
+
+Broker Dealers
+
+Market Makers
+
+Issuers
+
+Listed Instruments
+
+Trading Hours
+
+Trading Calendar
+
+Membership
+
+Developers
+
+Docs
+
+Status
+
+REST API
+
+FIX
+
+WebSockets
+
+Connect
+
+Company
+
+About
+
+News
+
+Contact
+
+Helpdesk
+
+Careers
+
+Media Kit
+
+Legal
+
+Imprint
+
+Privacy Policy
+
+General Terms
+
+General Resources
+
+Rules and Regs
+
+Whistleblowing
+
+Portal
+
+Investor Relations
+
+Supervisory Board
+
+OTC Open
+
+MTF Open
+
+DLT-MTF Open
+
+360X AG (“360X”) is a BaFin-regulated investment firm. Content is for informational purposes only and intended solely for professional clients (MiFID II) and does not constitute investment advice, an offer, or a solicitation to trade. 360X makes no warranties regarding the content's completeness or accuracy and accepts no liability for reliance placed upon it. Content may contain forward-looking statements subject to market risks and changes. For full terms, please refer to the 360X General Terms or contact info@360x.com.
+
+© 2026 360X AG All rights reserved.

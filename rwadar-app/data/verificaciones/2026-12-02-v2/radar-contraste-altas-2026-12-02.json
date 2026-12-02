@@ -1,0 +1,596 @@
+{
+  "fecha": "2026-12-02",
+  "fuentesNuevas": 40,
+  "correctas": 40,
+  "contraste": [
+    {
+      "id": "reental-incidente-18-nov",
+      "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
+      "horaUtc": "2026-12-02T09:59:07Z",
+      "copia": "fuentes/reental-incidente-18-nov.txt",
+      "sha256": "0b1a4165a77d813d48e20a9c013ba24d3940be817ff8d4b07bf47912a8f99c11",
+      "comprobaciones": [
+        "Informe sobre incidente de seguridad del 18 de noviembre",
+        "sustracción de aproximadamente 499\\.000 USDT",
+        "Se han recuperado el 100 % de los tokens inmobiliarios afectados",
+        "Se han restituido íntegramente, con recursos propios de Reental, los aproximadamente 499\\.000 USDT sustraídos",
+        "un déficit cercano a los 454\\.815 dólares en RNT Lend",
+        "Reental\\.co volvió a estar operativa",
+        "Hasta la fecha, no se han recuperado estos fondos",
+        "Actualmente la plataforma Reental\\.co se encuentra 100 % operativa"
+      ],
+      "ok": true
+    },
+    {
+      "id": "prypco-mint-mercado",
+      "url": "https://help.prypco.com/mint/en/articles/13774709-is-the-marketplace-always-available",
+      "horaUtc": "2026-12-02T10:01:52Z",
+      "copia": "fuentes/prypco-mint-mercado.txt",
+      "sha256": "ef125ed50b395089983fbc7f0422d8a863751417443e735b699445ebbb406783",
+      "comprobaciones": [
+        "available only through the PRYPCO Mint app",
+        "registered on the Dubai REST app to buy or sell tokens",
+        "subject to a 3-month lock-in period"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tokai-tokyo-sto",
+      "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+      "horaUtc": "2026-12-02T10:03:22Z",
+      "copia": "fuentes/tokai-tokyo-sto.txt",
+      "sha256": "b591f102e9514f65087217289ffcb358bdade94ab6ce53d6fafad486362d28ed",
+      "comprobaciones": [
+        "当社が取扱う不動産ST一覧",
+        "不動産STは当社店舗にてご購入いただけます",
+        "東海財務局長（金商）第140号",
+        "日本STO協会",
+        "大和ハウスＬｏｇｉトークン"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tokai-tokyo-fsa-registro",
+      "url": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.pdf",
+      "horaUtc": "2026-12-02T10:13:04Z",
+      "copia": "fuentes/tokai-tokyo-fsa-registro.txt",
+      "sha256": "645b7996e42155fd42ce2a8e642b9fd271cf5d1891c45e7fb6f4a1076df80618",
+      "comprobaciones": [
+        "金融商品取引業者登録一覧",
+        "令和8年10月31日 現在",
+        "東海財務局長（金商）第140号 平成22年4月1日 東海東京証券株式会社"
+      ],
+      "ok": true
+    },
+    {
+      "id": "edinet-dsquare-shinsapporo-registro",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+      "horaUtc": "2026-12-02T10:02:23Z",
+      "copia": "fuentes/edinet-dsquare-shinsapporo-registro.txt",
+      "sha256": "8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55",
+      "comprobaciones": [
+        "東海東京証券株式会社 愛知県名古屋市中村区名駅四丁目7番1号 31,010口",
+        "2026年12月14日（月）から2026年12月23日（水）",
+        "本邦以外の地域での発行 該当事項はありません",
+        "ibet for Fin"
+      ],
+      "ok": true
+    },
+    {
+      "id": "minos-cnmv-esi",
+      "url": "https://www.cnmv.es/portal/consultas/esi/esis?lang=es&nif=A23875529",
+      "horaUtc": "2026-12-02T09:58:54Z",
+      "copia": "fuentes/minos-cnmv-esi.txt",
+      "sha256": "1d2dfa129dcd5a68efe6149f7746dc9082ee62aac52f5afae36e4eb05e762d2e",
+      "comprobaciones": [
+        "MINOS SECURITIES, A\\.V\\.,S\\.A\\.",
+        "Sociedades y Agencias de Valores",
+        "333 19/12/2025",
+        "Fondo de Garantía de Inversiones \\(FOGAIN\\)"
+      ],
+      "ok": true
+    },
+    {
+      "id": "minos-cnmv-erir",
+      "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A23875529",
+      "horaUtc": "2026-12-02T09:59:01Z",
+      "copia": "fuentes/minos-cnmv-erir.txt",
+      "sha256": "f47e455bbc5ca44d708be623ec2be1daf16ab4520dec7c54f39ab2b133bdd041",
+      "comprobaciones": [
+        "Emisiones inscritas de MINOS SECURITIES, A\\.V\\.,S\\.A\\.",
+        "06/11/2026 PROSEGUR CASH, S\\.A\\.",
+        "1ª Emisión de Pagarés Prosegur Cash 2026",
+        "por importe de 500\\.000 euros",
+        "no implica que la CNMV haya validado las condiciones de la emisión"
+      ],
+      "ok": true
+    },
+    {
+      "id": "minos-web",
+      "url": "https://minos-securities.com/",
+      "horaUtc": "2026-12-02T10:00:42Z",
+      "copia": "fuentes/minos-web.txt",
+      "sha256": "c0a159b3358ed78b02887652a7eadbfe1ebb2ca5640fe5b89b1e351d04ad397f",
+      "comprobaciones": [
+        "emisión, custodia, comercialización y registro de activos financieros tokenizados \\(ERIR\\)",
+        "con el número 333 a Minos Securities, A\\.V\\., S\\.A\\.",
+        "Ejecución de órdenes por cuenta de clientes",
+        "Colocación de instrumentos financieros sin base en un compromiso firme",
+        "Tokenización \\(digitalización de instrumentos financieros mediante tecnología DLT\\)"
+      ],
+      "ok": true
+    },
+    {
+      "id": "360x-esma",
+      "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+      "horaUtc": "2026-12-02T10:05:57Z",
+      "copia": "fuentes/lise-esma.txt",
+      "sha256": "0f6a09bb7425f806a9735a1d08f0470cfe24cceeb0c9213fefa2231710d41e7f",
+      "comprobaciones": [
+        "360X AG 360X DLT MTF Germany Federal Financial Supervisory Authority \\(BaFin\\) 29 April 2025"
+      ],
+      "ok": true
+    },
+    {
+      "id": "360x-web",
+      "url": "https://www.360x.com/",
+      "horaUtc": "2026-12-02T10:00:47Z",
+      "copia": "fuentes/360x-web.txt",
+      "sha256": "3c7202aa0f8228bac2be0042a65f87c4cdb3ce32c18c4aee797aaeb13d59a35b",
+      "comprobaciones": [
+        "Secure\\. Institutions only\\. Always-On",
+        "regulated secondary trading of tokenized securities to wholesale clients",
+        "Regulated DLT CLOB under the EU DLT Pilot Regime",
+        "MIC:360D",
+        "We are regulated and licensed by BaFin and Bundesbank",
+        "intended solely for professional clients \\(MiFID II\\)",
+        "OTC Open MTF Open DLT-MTF Open",
+        "Deutsche Börse Group Offers 24/7 Global Trading for Tokenized DAX 40 Equities on 360X",
+        "its affiliated entity"
+      ],
+      "ok": true
+    },
+    {
+      "id": "lise-esma",
+      "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+      "horaUtc": "2026-12-02T10:05:57Z",
+      "copia": "fuentes/lise-esma.txt",
+      "sha256": "0f6a09bb7425f806a9735a1d08f0470cfe24cceeb0c9213fefa2231710d41e7f",
+      "comprobaciones": [
+        "LISE SA LISE DLT TSS France 13 October 2025"
+      ],
+      "ok": true
+    },
+    {
+      "id": "lise-portada",
+      "url": "https://www.lise.com/",
+      "horaUtc": "2026-12-02T10:00:59Z",
+      "copia": "fuentes/lise-portada.txt",
+      "sha256": "61e0f92b4d763c513326227c9e299dac89fc1f404078e9f2966fbf29eaf2a6f9",
+      "comprobaciones": [
+        "Become an investor\\. Open an account",
+        "A stock exchange authorised by the ACPR and supervised by the AMF and the Banque de France",
+        "Lise successfully closes the world.s first tokenized IPO",
+        "ST GROUP become the inaugural company to list",
+        "Investing in equities involves risk of capital loss",
+        "raising up to €12m"
+      ],
+      "ok": true
+    },
+    {
+      "id": "lise-web",
+      "url": "https://www.lise.com/en/about/unified-market-infrastructure",
+      "horaUtc": "2026-12-02T10:00:53Z",
+      "copia": "fuentes/lise-web.txt",
+      "sha256": "964021ee0a7fbd23984da5c6a8b172a2345b1b29fd0140e3be03def0065b5bc4",
+      "comprobaciones": [
+        "First unified market infrastructure in Europe for natively tokenised equities",
+        "Lise uses a Hyperledger Besu blockchain",
+        "An investment firm authorised by the French Prudential Supervision and Resolution Authority \\(CIB 18883\\)",
+        "distributed ledger settlement system, pursuant to Regulation \\(EU\\) 2022/858",
+        "not intended for residents of the United States of America, Canada, Australia or Japan",
+        "risk of total or partial loss of the capital invested and liquidity risk"
+      ],
+      "ok": true
+    },
+    {
+      "id": "csd-prague-esma",
+      "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+      "horaUtc": "2026-12-02T10:05:57Z",
+      "copia": "fuentes/lise-esma.txt",
+      "sha256": "0f6a09bb7425f806a9735a1d08f0470cfe24cceeb0c9213fefa2231710d41e7f",
+      "comprobaciones": [
+        "CSD Prague \\(Centrální",
+        "depozitář cenných papírů, DLT Register DLT Settlement System Czech Republic Czech National Bank 11 October 2024"
+      ],
+      "ok": true
+    },
+    {
+      "id": "csd-prague-web",
+      "url": "https://www.cdcp.cz/",
+      "horaUtc": "2026-12-02T10:01:07Z",
+      "copia": "fuentes/csd-prague-web.txt",
+      "sha256": "8a139472c959132d1f6543a0a7cdbdfb2da075f90c68750a7e6eb36f9a4da5d0",
+      "comprobaciones": [
+        "ZAKNIHUJTE VAŠI EMISI V DLT EVIDENCI",
+        "Centrální depozitář cenných papírů, a\\.s\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "csd-prague-dlt-dos-anos",
+      "url": "https://www.cdcp.cz/dva-roky-dlt-evidence-centralni-depozitar-eviduje-cenne-papiry-za-pul-miliardy-korun-jeho-technologii-vyuzila-i-cnb/",
+      "horaUtc": "2026-12-02T10:02:29Z",
+      "copia": "fuentes/csd-prague-dlt-dos-anos.txt",
+      "sha256": "cdf02b1aa9c79293d2ff5cf898dd49d94cfb691a2e516cfb789ae43e4b195439",
+      "comprobaciones": [
+        "23\\. 11\\. 2026",
+        "Od svého spuštění 18\\. listopadu 2024 se rozrostla na 48 emisí",
+        "přibližně půl miliardy korun",
+        "prvním centrálním depozitářem v Evropské unii, který získal povolení k provozování DLT vypořádacího systému",
+        "tvoří pět dluhopisové emise",
+        "Třináct evidovaných emisí pochází ze Slovenska a patnáct emisí je denominováno v eurech",
+        "dalších čtyř emisí",
+        "crowdfundingové platformy",
+        "otestovala vydání a vypořádání vlastních tokenizovaných dluhopisů"
+      ],
+      "ok": true
+    },
+    {
+      "id": "csd-prague-dlt-majitel",
+      "url": "https://www.cdcp.cz/dlt/majitel/informace-o-majetkovem-uctu-v-dlt/",
+      "horaUtc": "2026-12-02T10:02:34Z",
+      "copia": "fuentes/csd-prague-dlt-majitel.txt",
+      "sha256": "54b7d598ad7b6545bf0bf2e2a39897751b8f8fd153750db8a0fc788c94a8a7c9",
+      "comprobaciones": [
+        "Otevření majetkového účtu fyzických a právnických osob v DLT Evidenci je možné pouze elektronicky s využitím Bank iD",
+        "poplatek za ověření fyzické osoby ve výši 180 Kč",
+        "Emitent může v rámci primárního úpisu připsat na tento účet majiteli cenné papíry",
+        "na základě dohody s protistranou"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bitfinex-securities-web",
+      "url": "https://www.bitfinex.com/securities/",
+      "horaUtc": "2026-12-02T09:59:16Z",
+      "copia": "fuentes/bitfinex-securities-web.txt",
+      "sha256": "455d7d7522305876930101cc806785ff885f096f6a6173af88b18bfff9fcdd03",
+      "comprobaciones": [
+        "Con licencia en Kazajistán y El Salvador",
+        "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+        "iShares \\$ Treasury Bond 0-1yr UCITS ETF",
+        "1\\.07246 USDt 1 USDt",
+        "1 USD 120,000 USD",
+        "El-Salvador Listing",
+        "AIFC Listing",
+        "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+        "iFinex Inc\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "bitfinex-securities-about",
+      "url": "https://www.bitfinex.com/securities/about",
+      "horaUtc": "2026-12-02T10:01:57Z",
+      "copia": "fuentes/bitfinex-securities-about.txt",
+      "sha256": "740824ece8e57a029855a2ab66c45e5f176290ade9af9f1bbbe551bc9752124d",
+      "comprobaciones": [
+        "opera con licencias en el Centro Financiero Internacional de Astana, en Kazajstán, y en El Salvador",
+        "acciones y bonos tokenizados"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bitfinex-securities-terminos-aifc",
+      "url": "https://www.bitfinex.com/legal/securities/AIFC/terms/",
+      "horaUtc": "2026-12-02T10:02:06Z",
+      "copia": "fuentes/bitfinex-securities-terminos-aifc.txt",
+      "sha256": "0d87f247ab70a32bb3401398ea19ca8d10fb649e457b904aeaac7cd888e30965",
+      "comprobaciones": [
+        "between you and Bitfinex Securities Ltd",
+        "“AFSA” means the Astana Financial Services Authority",
+        "Prohibited Person” means any U\\.S\\. Person; Canadian Person; Spanish Person",
+        "Spanish Person” means: a resident of Spain"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bitfinex-securities-terminos-sv",
+      "url": "https://www.bitfinex.com/legal/securities/El-Salvador/terms/",
+      "horaUtc": "2026-12-02T10:02:01Z",
+      "copia": "fuentes/bitfinex-securities-terminos-sv.txt",
+      "sha256": "2c3a45560e974d87d4442fd4be454ce47c141b5f3744e44f2daca9cb691a3760",
+      "comprobaciones": [
+        "maintained by Bitfinex Securities El Salvador S\\.A\\. de C\\.V\\.",
+        "National Commission of Digital Assets",
+        "Prohibited Person” means any U\\.S\\. Person; Canadian Person; Spanish Person",
+        "Spanish Person” means: a resident of Spain"
+      ],
+      "ok": true
+    },
+    {
+      "id": "nexbridge-emisiones",
+      "url": "https://pre.nexbridge.io/en/issuances",
+      "horaUtc": "2026-12-02T09:59:26Z",
+      "copia": "fuentes/nexbridge-emisiones.txt",
+      "sha256": "8da3b2b40326ea1265863c7a30cb9aadf60e493dfe3696d2dea570db1694673f",
+      "comprobaciones": [
+        "USTBL \\(CNAD Registration: AD-00004\\)",
+        "01/12/2026 \\$1\\.072 30,125,140 USTBL \\$32,301,913\\.97",
+        "iShares 0-1yr US Treasury ETF \\(IE00BGSF1X88\\) \\+ cash for liquidity",
+        "Bitfinex - USTBL/USDT",
+        "Coinstore - USTBL/USDT",
+        "XT - USTBL/USDT",
+        "NexBridge Digital Financial Solutions S\\.A\\. de C\\.V\\.",
+        "governed exclusively by Salvadoran law",
+        "Coming Soon"
+      ],
+      "ok": true
+    },
+    {
+      "id": "nexbridge-faq",
+      "url": "https://pre.nexbridge.io/es/faq",
+      "horaUtc": "2026-12-02T09:59:22Z",
+      "copia": "fuentes/nexbridge-faq.txt",
+      "sha256": "10f28c4a81891e0c59ac923b47d36bb81eb1c5786b1a5d1c49d125d3b6132f21",
+      "comprobaciones": [
+        "bajo el número de registro EAD-0005",
+        "USTBL: AD-00004",
+        "emitidos de forma nativa en la Liquid Network de Bitcoin",
+        "principalmente inversores profesionales e institucionales",
+        "whitelisting de direcciones de liquidación",
+        "Personas de EE\\. UU\\. y regiones sancionadas",
+        "fija precios al NAV \\(T\\+1\\)"
+      ],
+      "ok": true
+    },
+    {
+      "id": "kraken-cnmv-libre-prestacion",
+      "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=4474",
+      "horaUtc": "2026-12-02T10:05:28Z",
+      "copia": "fuentes/kraken-cnmv-libre-prestacion.txt",
+      "sha256": "0c6955e42ff96c314eba0220795dcf25bf80a4c5669742c518bd79f8d1321569",
+      "comprobaciones": [
+        "PAYWARD EUROPE DIGITAL SOLUTIONS \\(CY\\) LIMITED",
+        "Espacio Econ.mico Europeo en Libre Prestaci.n",
+        "4474 05/01/2018"
+      ],
+      "ok": true
+    },
+    {
+      "id": "kraken-eu-xstocks",
+      "url": "https://eu.kraken.com/xstocks",
+      "horaUtc": "2026-12-02T10:03:54Z",
+      "copia": "fuentes/kraken-eu-xstocks.txt",
+      "sha256": "9daa9263e140ddfad2fe504484ddcac6c26ae1ad1eefef9105301871cce128f9",
+      "comprobaciones": [
+        "Puedes comenzar con tan solo 1 EUR",
+        "Opera 24/5",
+        "n.mero de licencia 342/17",
+        "emitidos por Backed Assets \\(JE\\) Limited",
+        "no otorgan titularidad",
+        "no est.n disponibles en EE\\. UU\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "kraken-xstocks-canje",
+      "url": "https://xstocks.fi/news/exchange-your-bstocks-for-xstocks",
+      "horaUtc": "2026-12-02T09:59:17Z",
+      "copia": "fuentes/kraken-xstocks-canje.txt",
+      "sha256": "d5c9480704fcb0e97af38fc1c34c2ebca9803d561fbb1e77d26f4be5a4e9c562",
+      "comprobaciones": [
+        "runs from November 30, 2026 to May 30, 2027",
+        "licensed to conduct digital asset business by the Bermuda Monetary Authority",
+        "xStocks are offered to eligible customers via Payward Europe Digital Solutions \\(CY\\) Ltd",
+        "The bonus is not interest or yield"
+      ],
+      "ok": true
+    },
+    {
+      "id": "kraken-canje-condiciones",
+      "url": "https://www.kraken.com/legal/bstocks-to-xstocks-exchange-offer",
+      "horaUtc": "2026-12-02T09:59:22Z",
+      "copia": "fuentes/kraken-canje-condiciones.txt",
+      "sha256": "52c95816108dc3f28353a133b0bdd0e8be5860f6c283ce6ea582b5196fe2d504",
+      "comprobaciones": [
+        "company number 202403268",
+        "the European Economic Area, Switzerland, Canada and Australia are not eligible",
+        "It is not interest or a return on any deposit or investment"
+      ],
+      "ok": true
+    },
+    {
+      "id": "kucoin-anuncio-xstocks",
+      "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+      "horaUtc": "2026-12-02T09:59:34Z",
+      "copia": "fuentes/kucoin-anuncio-xstocks.txt",
+      "sha256": "06f374400dee14740797e113d1fa122dc551b12ec63ffbb970a60865d0d43579",
+      "comprobaciones": [
+        "01/12/2026, 03:27:00",
+        "GOOGLX/USDT, SPYX/USDT, QQQX/USDT, SNDKX/USDT y MUX/USDT",
+        "Red admitida: SOL-SPL",
+        "respaldado 1:1 por el activo subyacente",
+        "solo est.n disponibles para usuarios en jurisdicciones elegibles",
+        "volatilidad significativa en los precios"
+      ],
+      "ok": true
+    },
+    {
+      "id": "kucoin-condiciones",
+      "url": "https://www.kucoin.com/legal/terms-of-use",
+      "horaUtc": "2026-12-02T09:59:41Z",
+      "copia": "fuentes/kucoin-condiciones.txt",
+      "sha256": "ae9cf0f17f4ed4ada49085f90d5b4c0a4d67912a3cbdeae9919fa79260ea22fa",
+      "comprobaciones": [
+        "information intermediary service Platform",
+        "Singapore, the mainland of China and Hong Kong",
+        "France, Netherlands"
+      ],
+      "ok": true
+    },
+    {
+      "id": "kucoin-eu-web",
+      "url": "https://www.kucoin.eu/",
+      "horaUtc": "2026-12-02T10:04:00Z",
+      "copia": "fuentes/kucoin-eu-web.txt",
+      "sha256": "ecaa99eb39e7f36aeff2d9492cbd7ca4ccbfa5e7ae822fe383613de1dc9d9df3",
+      "comprobaciones": [
+        "MiCAR-aligned institution",
+        "KuCoin\\.eu"
+      ],
+      "ok": true
+    },
+    {
+      "id": "chinaamc-sfc-26pr174",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR174",
+      "horaUtc": "2026-12-02T10:00:57Z",
+      "copia": "fuentes/chinaamc-sfc-26pr174.txt",
+      "sha256": "54899dca9e92e1d1cd75b1ad5ca76dedeb6c501fa55cbe19bea84b8a314aec09",
+      "comprobaciones": [
+        "SFC approves first-ever secondary trading of tokenised public funds",
+        "two existing SFC-authorised tokenised money market funds",
+        "ChinaAMC HKD Digital Money Market Fund and ChinaAMC USD Digital Money Market Fund",
+        "26 Oct 2026"
+      ],
+      "ok": true
+    },
+    {
+      "id": "chinaamc-fondo-usd",
+      "url": "https://www.chinaamc.com.hk/detail?fundId=FUSDDMMF&fundName=ChinaAMC-USD-Digital-Money-Market-Fund-%28Tokenized-Class-%28Primary-and-Secondary%29%29",
+      "horaUtc": "2026-12-02T09:59:47Z",
+      "copia": "fuentes/chinaamc-fondo-usd.txt",
+      "sha256": "6bc27902276d255a8f268433e64ad17afbeaf46750c5e4fd61748108b48cb545",
+      "comprobaciones": [
+        "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+        "only to residents in Hong Kong that are not U\\.S\\. Persons",
+        "HK0001153532",
+        "Minimum Subscription \\(for primary dealing only\\) Nil",
+        "Class F USD USD 02-12-2026 104\\.8578",
+        "Futu Securities International \\(HK\\) Ltd",
+        "Commencement of Dealing 26 Oct 2026",
+        "price divergence from Net Asset Value",
+        "limited liquidity outside normal trading hours"
+      ],
+      "ok": true
+    },
+    {
+      "id": "chinaamc-web",
+      "url": "https://www.chinaamc.com.hk/",
+      "horaUtc": "2026-12-02T10:04:23Z",
+      "copia": "fuentes/chinaamc-web.txt",
+      "sha256": "ad6778026e0c124fa3b4b375e0d635ff77755c5869d3612172e9ce7a20fe0cb3",
+      "comprobaciones": [
+        "24/7 Secondary Trading of Public Digital Funds",
+        "Digital Asset & Tokenised Funds"
+      ],
+      "ok": true
+    },
+    {
+      "id": "panthertrade-sfc-registro",
+      "url": "https://apps.sfc.hk/publicregWeb/corp/BUY578/details",
+      "horaUtc": "2026-12-02T10:08:33Z",
+      "copia": "fuentes/panthertrade-sfc-registro.txt",
+      "sha256": "2fadfa0f90c680c2dfe63b022b74ca9c36ec2c6864093b94deca9053851b58b2",
+      "comprobaciones": [
+        "Panthertrade \\(Hong Kong\\) Limited",
+        "BUY578",
+        "Operating a Virtual Asset Trading Platform",
+        "27 Jan 2025",
+        "Providing Automated Trading Services"
+      ],
+      "ok": true
+    },
+    {
+      "id": "panthertrade-web",
+      "url": "https://www.panthertrade.com/en",
+      "horaUtc": "2026-12-02T10:01:07Z",
+      "copia": "fuentes/panthertrade-web.txt",
+      "sha256": "5712e7ecd731e2b024ad92bd60eb01628efb483723444944cd9f8d4adda6c4f0",
+      "comprobaciones": [
+        "SFC-Licensed Platform \\(CE No\\.: BUY578\\)",
+        "wholly established by Futu Holdings Limited",
+        "qualified high net worth individuals",
+        "24/7 Secondary Trading of Tokenized Public Funds"
+      ],
+      "ok": true
+    },
+    {
+      "id": "panthertrade-cumfu",
+      "url": "https://www.panthertrade.com/en/markets/CUMFUUSD-CC/profile",
+      "horaUtc": "2026-12-02T09:59:56Z",
+      "copia": "fuentes/panthertrade-cumfu.txt",
+      "sha256": "674d2f984fe2a96f828a6f5d9b3e294a695c7bd5a7b59db91e31e00df9bc2c0b",
+      "comprobaciones": [
+        "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+        "104\\.8354",
+        "Ethereum \\(permissioned tokenized shares\\)",
+        "Official ownership is the off-chain register"
+      ],
+      "ok": true
+    },
+    {
+      "id": "panthertrade-camff",
+      "url": "https://www.panthertrade.com/en/markets/CAMFFHKD-CC/profile",
+      "horaUtc": "2026-12-02T10:00:03Z",
+      "copia": "fuentes/panthertrade-camff.txt",
+      "sha256": "4238deea3522f8fd7b4e06af82b61bf745e151739312bf708ab2600daf07d7a1",
+      "comprobaciones": [
+        "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+        "103\\.2000",
+        "Official ownership is the off-chain register"
+      ],
+      "ok": true
+    },
+    {
+      "id": "polymesh-confidencial",
+      "url": "https://developers.polymesh.network/confidential-assets/",
+      "horaUtc": "2026-12-02T10:01:12Z",
+      "copia": "fuentes/polymesh-confidencial.txt",
+      "sha256": "34a3612f51a5fb3b1a9311e3c29352df9b130a22d767751740345283d800d32c",
+      "comprobaciones": [
+        "Confidential Assets is live on Testnet and Mainnet",
+        "those roles require a claim configured by governance",
+        "closed until governance sets the requirements",
+        "designated by asset issuers"
+      ],
+      "ok": true
+    },
+    {
+      "id": "polymesh-nota-polymath",
+      "url": "https://www.prnewswire.com/news-releases/polymath-launches-confidential-assets-enabling-privacy-preserving-settlement-of-tokenized-assets-on-its-public-blockchain-302953666.html",
+      "horaUtc": "2026-12-02T10:01:21Z",
+      "copia": "fuentes/polymesh-nota-polymath.txt",
+      "sha256": "d78e9711b4ae54620724ec75b6c6ad33725dbebc3fa2d4bb2be63343398242fe",
+      "comprobaciones": [
+        "Polymath Research Inc\\.",
+        "launched Confidential Assets on Polymesh blockchain Mainnet",
+        "available on Polymesh Mainnet as of today, December 1st, 2026",
+        "Polymath is a technology provider",
+        "not a broker-dealer, funding portal, trading platform"
+      ],
+      "ok": true
+    },
+    {
+      "id": "reality-web",
+      "url": "https://realityfinance.xyz/",
+      "horaUtc": "2026-12-02T10:01:33Z",
+      "copia": "fuentes/reality-web.txt",
+      "sha256": "8c02c0a31508fe7cacf39f98caef326728e4f4f9cab86dc1acf66c2400151496",
+      "comprobaciones": [
+        "regulated RWA issuance platform",
+        "\\$3\\.92B Trading Volume",
+        "3,338 Tokenized Assets",
+        "Top-5 Tokenization Issuer with \\$200M in AUM",
+        "BG El Salvador, S\\.A\\. de C\\.V\\.",
+        "Article 19 of El Salvador.s Digital Asset Issuance Law as a Category I",
+        "do not constitute legal ownership of the underlying shares or confer shareholder voting rights",
+        "available only to eligible users in supported jurisdictions",
+        "not offered to U\\.S\\. persons except where permitted"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 183 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-02.json (comprobar-radar.mjs y cambios-radar.json)."
+}

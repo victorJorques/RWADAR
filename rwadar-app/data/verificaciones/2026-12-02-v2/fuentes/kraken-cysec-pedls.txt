@@ -1,0 +1,10 @@
+block
+Web Page Blocked!
+
+The page cannot be displayed. Please contact the administrator for additional information.
+
+URL: www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/45914/
+
+Client IP: 160.79.106.159
+Attack ID: 20000051
+Message ID: 000222431087

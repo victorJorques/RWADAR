@@ -1,0 +1,214 @@
+This site uses cookies to remember your settings. By continuing to browse the site you are agreeing to our use of cookies.
+
+OK
+SIGN IN
+Homepage
+ >
+Prospectus III Documents
+Basic information - Register
+
+Selected Register:
+Prospectus III Documents
+
+Refine search
+Keyword search: 
+
+
+Document Type
+- Select -
+Amendment
+Final terms, including the summary of the individual issue annexed to them
+Translation of Appendix
+Base prospectus with Final terms
+Base prospectus without Final terms
+Registration document
+Universal registration document
+Securities note
+Translation of Summary
+Standalone prospectus
+Summary
+Supplement
+Structure Type
+- Select -
+Single document prospectus
+Tripartite prospectus with Summary
+Tripartite prospectus without Summary
+Home Member State
+- Select -
+AUSTRIA
+BELGIUM
+BULGARIA
+CROATIA
+CYPRUS
+CZECHIA
+DENMARK
+ESTONIA
+FINLAND
+FRANCE
+GERMANY
+GREECE
+HUNGARY
+ICELAND
+IRELAND
+ITALY
+LATVIA
+LIECHTENSTEIN
+LITHUANIA
+LUXEMBOURG
+MALTA
+NETHERLANDS
+NORWAY
+POLAND
+PORTUGAL
+ROMANIA
+SLOVAKIA
+SLOVENIA
+SPAIN
+SWEDEN
+Host Member State(s)
+- Select -
+AUSTRIA
+BELGIUM
+BULGARIA
+CROATIA
+CYPRUS
+CZECHIA
+DENMARK
+ESTONIA
+FINLAND
+FRANCE
+GERMANY
+GREECE
+HUNGARY
+ICELAND
+IRELAND
+ITALY
+LATVIA
+LIECHTENSTEIN
+LITHUANIA
+LUXEMBOURG
+MALTA
+NETHERLANDS
+NORWAY
+POLAND
+PORTUGAL
+ROMANIA
+SLOVAKIA
+SLOVENIA
+SPAIN
+SWEDEN
+Issuer / Offeror / Guarantor Information
+- Select -
+Guarantor
+Issuer
+Offeror
+Applicable Annexes (Disclosure Regimes)
+- Select -
+Annex 1: Registration document for equity securities
+Annex 2: Universal registration document
+Annex 3: Registration document for secondary issuances of equity securities
+Annex 4: Registration document for units of closed-end collective investment undertakings
+Annex 5: Registration document for depository receipts issued over shares
+Annex 6: Registration document for retail non-equity securities
+Annex 7: Registration document for wholesale non-equity securities
+Annex 8: Registration document for secondary issuances of non-equity securities
+Annex 9: Registration document for asset-backed securities
+Annex 10: Registration documents for non-equity securities issued by third countries and their regional and local authorities
+Annex 11: Securities note for equity securities or units issued by collective investment undertakings of the closed-end type
+Annex 12: Securities note for secondary issuances of equity securities or of units issued by collective investment undertakings of the closed-end type
+Annex 13: Securities note for depository receipts issued over shares
+Annex 14: Securities note for retail non-equity securities
+Annex 15: Securities note for wholesale non-equity securities
+Annex 16: Securities note for secondary issuances of non-equity securities
+Annex 17: Securities giving rise to payment or delivery obligations linked to an underlying asset
+Annex 18: Underlying share
+Annex 19: Asset-backed securities
+Annex 20: Pro forma information
+Annex 21: Guarantees
+Annex 22: Consent
+Annex 23: Specific summary for the EU Growth prospectus
+Annex 24: EU Growth registration document for equity securities
+Annex 25: EU Growth registration document for non-equity securities
+Annex 26: EU Growth securities note for equity securities
+Annex 27: EU Growth securities note for non-equity securities
+Annex 28: List of additional information in final terms
+Annex 29: List of specialist issue
+Annex 30: EU Follow-on prospectus for equity securities
+Annex 31: EU Follow-on prospectus for non-equity securities
+Annex 32: EU Follow-on registration document for non-equity securities
+Annex 33: EU Follow-on securities note for non-equity securities
+Annex 34: EU Growth issuance prospectus for equity securities
+Annex 35: EU Growth issuance prospectus for non-equity securities
+EU Growth Prospectus Category
+- Select -
+SME under PR Article 15(1)(a)
+Issuer other than SME under PR Article 15(1)(b)
+Issuer other than SME under PR Article 15(1)(c)
+Offeror of securities under PR Article 15(1)(d)
+National document ID
+ISIN
+Prospectus Type
+- Select -
+Base Prospectus
+Standalone Prospectus
+Prospectus ID
+Last Update Date
+Approval or filing date
+Passported
+- Select -
+Passported
+Not Passported
+Select criteria to add: 
+- Select -
+Document Type
+Structure Type
+Home Member State
+Host Member State(s)
+Applicable Annexes (Disclosure Regimes)
+EU Growth Prospectus Category
+National document ID
+ISIN
+Prospectus Type
+Prospectus ID
+Last Update Date
+Approval or filing date
+Passported
+_nest_path_
+Language
+Related Document ID
+
+SEARCH CLEAR
+
+Display data
+Show table columns
+
+Link to: Prospectus III Securities
+
+
+
+Prospectus register
+
+This register allows users to search for and download prospectuses, registration documents, universal registration documents, securities notes, summaries, supplements, amendments and final terms that have been approved by national competent authorities in the European Economic Area. Users can search for documents using various criteria, such as an issuer's name (by entering their full name in the search field or by entering a part of their name ) or LEI, the ISIN number of the securities, the Members States in which the securities may be offered and/or listed on a regulated market and the type of the securities.
+
+Where a prospectus is made up of separate documents, such as a registration document, securities note and summary or a base prospectus with final terms, the prospectus register links the various documents comprising the prospectus. The prospectus register also displays the supplements that have amended the information in a prospectus.
+
+Registration documents and universal registration documents are only included in the register if they have been used in a prospectus. If the registration document or universal registration document is not (yet) available in ESMA's prospectus register, users may be interested in searching for it on the issuer's website.
+
+ESMA has compiled this register on the basis of notifications from national competent authorities in accordance with Article 25 of Regulation 2017/1129 (the 'Prospectus Regulation').
+
+Disclaimer
+
+ESMA does not provide any representation or warranty that the available content on this website are complete, accurate or up to date. The mere fact that a prospectus has been approved and published implies nothing about the probity or creditworthiness of the issuer.
+
+Responsibility for prospectuses and any related documentation made available through this register lies with the issuer or the person responsible for drawing up the prospectus and of competent authorities, to the extent that the latter approve prospectuses on the basis of a scrutiny of the completeness, consistency and comprehensibility of the information given in the prospectus and are required to upload any documentation in accordance with the Prospectus Regulation. Questions regarding the content of prospectus should be directed to the national competent authority responsible for the approval of the prospectus or the issuer/person responsible for drawing up the prospectus.
+
+The making of prospectuses available through this register does not constitute publication within the meaning of art. 3 (1) and 21 of the Prospectus Regulation. It therefore does not release those concerned from any relevant legal obligation.
+
+ESMA also recommends that users consult the legal notice on ESMA's website.
+
+Last update: 02/12/2026, 03:10:51
+ESMA is an authority of the European Union
+Contact
+Help
+Legal Notice
+© European Securities and Markets Authority | version: 5.0.4

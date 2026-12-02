@@ -1,0 +1,730 @@
+{
+ "bws-aktionariat-brokerbot-daks": {
+  "url": "https://shares.aktionariat.com/api/brokerbotsettings?ticker=DAKS",
+  "horaUtc": "2026-12-02T10:02:09Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-brokerbot-daks.txt",
+  "sha256": "13c294581c1233e45dc4e34f3e5b7286f90248e6fb38d8c1ffe6b8c7fa528d60",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-disclaimer": {
+  "url": "https://www.aktionariat.com/disclaimer",
+  "horaUtc": "2026-12-02T10:02:29Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-disclaimer.txt",
+  "sha256": "4caaad0bc4a184fbc0b9a807324c824a5015f5c01c72fda66a1fdf78b384b14e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-invest": {
+  "url": "https://shares.aktionariat.com/invest",
+  "horaUtc": "2026-12-02T10:02:14Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-invest.txt",
+  "sha256": "f0c5709e8d68689f9dfdcb56c48cd468bd210c41ccf29f1328565df3e63b0719",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-mercado-ajustes": {
+  "url": "https://shares.aktionariat.com/api/secondarymarketsettings?ticker=DAKS",
+  "horaUtc": "2026-12-02T10:11:36Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-mercado-ajustes.txt",
+  "sha256": "132754731b9730b021e1af85fc7a5d3bba93adf20d426922e381b0ae85a25f61",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-portal": {
+  "url": "https://shares.aktionariat.com/",
+  "horaUtc": "2026-12-02T10:02:05Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-portal.txt",
+  "sha256": "b3762830d86d539e28d20cef747b81db2f54b58a3e9d12029398f534e3f183ff",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-portal-sin-barra": {
+  "url": "https://shares.aktionariat.com",
+  "horaUtc": "2026-12-02T10:01:59Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-portal-sin-barra.txt",
+  "sha256": "b3762830d86d539e28d20cef747b81db2f54b58a3e9d12029398f534e3f183ff",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-registration-agreement": {
+  "url": "https://storage.googleapis.com/aktionariat/public/77/233613e7-3462-4aa5-b9b2-93d6684305f5/Registration%20Agreement.pdf",
+  "horaUtc": "2026-12-02T10:02:25Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-registration-agreement.txt",
+  "sha256": "9114c1af291161f21be2a4c98b4315ce78c0b13feb2e97da0091815ce1abad5a",
+  "nota": "PDF público, texto con pdftotext; nombres de personas retirados"
+ },
+ "bws-aktionariat-terms": {
+  "url": "https://shares.aktionariat.com/investor-page-terms",
+  "horaUtc": "2026-12-02T10:02:18Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-terms.txt",
+  "sha256": "cbd900026a9e72974cc8bd2ef239eae628b4fae7dcde6e9622b02a54e842f93b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-terms-of-service": {
+  "url": "https://www.aktionariat.com/terms-of-service",
+  "horaUtc": "2026-12-02T10:02:34Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-terms-of-service.txt",
+  "sha256": "983739a7469965d97f2dbe6bf662c520a900e271ef07f274f6d7d19a7c50d0c5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-trade": {
+  "url": "https://shares.aktionariat.com/trade",
+  "horaUtc": "2026-12-02T10:02:23Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-trade.txt",
+  "sha256": "cec18a4443131ae9a0dda5cb226c4a4e79324ca3926b3ae32efb32f2c227778d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-bossinfo-brokerbot": {
+  "url": "https://shares.bossinfo.com/api/brokerbotsettings?ticker=BOSS",
+  "horaUtc": "2026-12-02T10:02:56Z",
+  "http": 200,
+  "archivo": "fuentes/bws-bossinfo-brokerbot.txt",
+  "sha256": "4b083f5453de23fa17fc63f5f1b19b78bc54b5a4ca85d42b639046562b48be79",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bws-bossinfo-invest": {
+  "url": "https://shares.bossinfo.com/invest",
+  "horaUtc": "2026-12-02T10:03:01Z",
+  "http": 200,
+  "archivo": "fuentes/bws-bossinfo-invest.txt",
+  "sha256": "53d928916bb750f6c77ca0475927fbe58ec44dd35a374249e531637e5d61b517",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-bossinfo-mercado-ajustes": {
+  "url": "https://shares.bossinfo.com/api/secondarymarketsettings?ticker=BOSS",
+  "horaUtc": "2026-12-02T10:11:41Z",
+  "http": 200,
+  "archivo": "fuentes/bws-bossinfo-mercado-ajustes.txt",
+  "sha256": "5aaeee13184326fc8ba93fe6691fd41a3c01699371162341815f5d65469c61f3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-bossinfo-portal": {
+  "url": "https://shares.bossinfo.com/",
+  "horaUtc": "2026-12-02T10:02:51Z",
+  "http": 200,
+  "archivo": "fuentes/bws-bossinfo-portal.txt",
+  "sha256": "59f38c356fee17948606867457ea69e443f96987bd1631cabc1059479b9257dd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-bossinfo-portal-sin-barra": {
+  "url": "https://shares.bossinfo.com",
+  "horaUtc": "2026-12-02T10:02:47Z",
+  "http": 200,
+  "archivo": "fuentes/bws-bossinfo-portal-sin-barra.txt",
+  "sha256": "59f38c356fee17948606867457ea69e443f96987bd1631cabc1059479b9257dd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-bossinfo-registration-regulations": {
+  "url": "https://www.bossinfo.com/wp-content/uploads/Boss_Info_AG-Registration_Regulations-CMTA_compatible_220524_signiert.pdf",
+  "horaUtc": "2026-12-02T10:03:12Z",
+  "http": 200,
+  "archivo": "fuentes/bws-bossinfo-registration-regulations.txt",
+  "sha256": "798b08420cb2e44e556dba6074e6138cd471cbcf29f6013904e217dcd8d7136e",
+  "nota": "PDF público, texto con pdftotext; nombres de personas retirados"
+ },
+ "bws-bossinfo-terms": {
+  "url": "https://shares.bossinfo.com/investor-page-terms",
+  "horaUtc": "2026-12-02T10:03:05Z",
+  "http": 200,
+  "archivo": "fuentes/bws-bossinfo-terms.txt",
+  "sha256": "cbd900026a9e72974cc8bd2ef239eae628b4fae7dcde6e9622b02a54e842f93b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-bossinfo-trade": {
+  "url": "https://shares.bossinfo.com/trade",
+  "horaUtc": "2026-12-02T10:03:11Z",
+  "http": 200,
+  "archivo": "fuentes/bws-bossinfo-trade.txt",
+  "sha256": "5190719770c2bec8430b08e561af9a059a923e233a14a1a23acc81a94e07ae91",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-asset-at0000a2rah5": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A2RAH5",
+  "horaUtc": "2026-12-02T10:07:10Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a2rah5.txt",
+  "sha256": "2af9a6fb2eda4e42f14648597a5718cb7cb8db2ea30cfed5aeb14d98cc915765",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bws-brickwise-api-asset-at0000a2t4d7": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A2T4D7",
+  "horaUtc": "2026-12-02T10:07:15Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a2t4d7.txt",
+  "sha256": "d894876f256827f828fe296d082c563b64e0a1dbe47fb2c6919a3282c432e0c3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-asset-at0000a2u5v3": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A2U5V3",
+  "horaUtc": "2026-12-02T10:07:19Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a2u5v3.txt",
+  "sha256": "ee5c29e0ba33822023e85e44b842a4cdb27de47492d5b9ef84a4a1b324e4b0b9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-asset-at0000a2wcd0": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A2WCD0",
+  "horaUtc": "2026-12-02T10:07:24Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a2wcd0.txt",
+  "sha256": "d8e08fce1b0c9c6df21c4f57ad3422a228b9c21a178cb8b275e3993a381aea48",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-asset-at0000a2wce8": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A2WCE8",
+  "horaUtc": "2026-12-02T10:07:28Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a2wce8.txt",
+  "sha256": "d67ce221fba7388eee0f7a6c7f8be13ac7c5b291f0e8d4e08e817d4f412b4f80",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-asset-at0000a2ypq0": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A2YPQ0",
+  "horaUtc": "2026-12-02T10:07:32Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a2ypq0.txt",
+  "sha256": "07624b059c1c3e0d0c90640707fe5e1a944c056f9c2a6b1836357115789713de",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-asset-at0000a2zt84": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A2ZT84",
+  "horaUtc": "2026-12-02T10:07:37Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a2zt84.txt",
+  "sha256": "bf8961041e3a185d5c4745682c9be6d327f4d49bc6f59e0af657192aee1c3b42",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-asset-at0000a31kp7": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A31KP7",
+  "horaUtc": "2026-12-02T10:07:42Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a31kp7.txt",
+  "sha256": "05c2ffb5e7b7b6d5eb06243d210f6bdd266270855371578f629e5686354bd010",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-asset-at0000a324b4": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A324B4",
+  "horaUtc": "2026-12-02T10:07:46Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a324b4.txt",
+  "sha256": "986413f9ab2f3d9602f2b8e2aa87a29eeb3c38897d17740349730d489a526308",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bws-brickwise-api-asset-at0000a38j32": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A38J32",
+  "horaUtc": "2026-12-02T10:03:45Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a38j32.txt",
+  "sha256": "8120daee485ebcbc78781d63915747369776d361c68254eb4f802f3c83b9969d",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bws-brickwise-api-asset-at0000a38j40": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A38J40",
+  "horaUtc": "2026-12-02T10:03:50Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a38j40.txt",
+  "sha256": "47eda5103ef5b1df37bc97de95e01c50d8287f12a6fa83a56e01161063dccbdb",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bws-brickwise-api-v1-assets": {
+  "url": "https://api.app.brickwise.at/api/v1/assets",
+  "horaUtc": "2026-12-02T10:00:11Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-v1-assets.txt",
+  "sha256": "8826aded60771e9d25b424ec58c578ef8582b911a12028485bc4fdcea0c0f4ba",
+  "nota": "texto visible con Chromium, sin sesión; carteras de particulares retiradas"
+ },
+ "bws-brickwise-api-v2-assets": {
+  "url": "https://api.app.brickwise.at/api/v2/assets",
+  "horaUtc": "2026-12-02T10:00:15Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-v2-assets.txt",
+  "sha256": "f6478bbee6478d567bea3e2feb358ab48e66e07aef28ebb59b7e63f3232bfb14",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-app-codigo": {
+  "url": "https://app.brickwise.at/js/app.85dda63a.js",
+  "horaUtc": "2026-12-02T10:05:25Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-app-codigo.txt",
+  "sha256": "02bc63fc55ac8a233d446b0d7c19bf6eb35ac312adce3c53f0d1a512baae5e24",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bws-brickwise-app-marketplace": {
+  "url": "https://app.brickwise.at/desktopWeb/marketplace",
+  "horaUtc": "2026-12-02T10:00:20Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-app-marketplace.txt",
+  "sha256": "4e3081f2757b7ea991b7309c6dc432923daf8d9bda9111a900afff4d16109924",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-faq-cuenta-eee": {
+  "url": "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+  "horaUtc": "2026-12-02T10:00:35Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-faq-cuenta-eee.txt",
+  "sha256": "8831bcfa9cb93447a157209284cdfc0898ac94c9b24f49d128ed787c2a5ae834",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bws-brickwise-faq-impuestos": {
+  "url": "https://www.brickwise.at/support/wie-sind-die-ertrage-zu-versteuern-2",
+  "horaUtc": "2026-12-02T10:00:39Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-faq-impuestos.txt",
+  "sha256": "ae37fdda5234edefd3733f7615fd945aefb1590c42974f0dbb104cba94d72b2e",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bws-brickwise-ficha-at0000a2rah5": {
+  "url": "https://www.brickwise.at/assets/at0000a2rah5",
+  "horaUtc": "2026-12-02T10:03:17Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2rah5.txt",
+  "sha256": "1417085e4f8a3474bd6bc56d57a46c951f3362e7b6acf14b58a7a639ec93a3a6",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bws-brickwise-ficha-at0000a2t4d7": {
+  "url": "https://www.brickwise.at/assets/at0000a2t4d7",
+  "horaUtc": "2026-12-02T10:03:22Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2t4d7.txt",
+  "sha256": "0f4e145902b31f8f676b93c0192537ac8e0bf699b8637dcadc070da8f268d7fe",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2u5v3": {
+  "url": "https://www.brickwise.at/assets/at0000a2u5v3",
+  "horaUtc": "2026-12-02T10:00:26Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2u5v3.txt",
+  "sha256": "4d8e460792daa3823f9883ed7bd044c71f063e49bcd5177e6911b6e726299b10",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2wcd0": {
+  "url": "https://www.brickwise.at/assets/at0000a2wcd0",
+  "horaUtc": "2026-12-02T10:03:26Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2wcd0.txt",
+  "sha256": "6efb21f7258ce2bd65590e1a89b12b45d3e443556d52e34c1ffe843967c38f92",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2wce8": {
+  "url": "https://www.brickwise.at/assets/at0000a2wce8",
+  "horaUtc": "2026-12-02T10:03:31Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2wce8.txt",
+  "sha256": "de57af814590cc88dbabafa9bf8353a2c6055c63e40e201c4060e87b8e470f70",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2ypq0": {
+  "url": "https://www.brickwise.at/assets/at0000a2ypq0",
+  "horaUtc": "2026-12-02T10:03:36Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2ypq0.txt",
+  "sha256": "4ee3f3b1612d30023cfc2594eae25c8838273c2f8e67044cdc5e14057d98e8aa",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2zt84": {
+  "url": "https://www.brickwise.at/assets/at0000a2zt84",
+  "horaUtc": "2026-12-02T10:03:41Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2zt84.txt",
+  "sha256": "584e29b02390199f3fdd9e614d7a4dd376eb99e38a49e21c032e874f319c1367",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a31kp7": {
+  "url": "https://www.brickwise.at/assets/at0000a31kp7",
+  "horaUtc": "2026-12-02T10:01:44Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a31kp7.txt",
+  "sha256": "2d00fbcccc1f93f956a180c5cca851667a9db31228d365813b6139b8ab9fa471",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a324b4": {
+  "url": "https://www.brickwise.at/assets/at0000a324b4",
+  "horaUtc": "2026-12-02T10:01:49Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a324b4.txt",
+  "sha256": "63601532d9b26584ac4a07abbf80b4e842bee8d7c50c21cf5b22d71e68e7522b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-imprint": {
+  "url": "https://www.brickwise.at/imprint",
+  "horaUtc": "2026-12-02T10:00:30Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-imprint.txt",
+  "sha256": "eb62d48ad4f9c3c154e5f171b822bd30bf7ee97f082cbc12035a87833fb0cab2",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bws-brickwise-kosteninformationen": {
+  "url": "https://cdn.brickwise.at/legal/Kosteninformationen_Brickwise.pdf",
+  "horaUtc": "2026-12-02T10:00:21Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-kosteninformationen.txt",
+  "sha256": "6a85daaead9b886735193c579760d3d78e6890154d086b02a311989f4e22d594",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-03bdd125": {
+  "url": "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf",
+  "horaUtc": "2026-12-02T10:01:45Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-03bdd125.txt",
+  "sha256": "c9fab8e3e3292922f25db7bd80a2329aec3113615891268c3629c7332a58bcf9",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-1997cf37": {
+  "url": "https://cdn.brickwise.at/1997cf37-2b9f-4c8b-a3f8-982628c71d1a.pdf",
+  "horaUtc": "2026-12-02T10:03:26Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-1997cf37.txt",
+  "sha256": "8867075c5a1e88bf1d0d6ef04052f963443261dc551e3a07ff726f0a68b4412d",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-2dcc086d": {
+  "url": "https://cdn.brickwise.at/2dcc086d-98b7-4707-8281-4ff3fa354109.pdf",
+  "horaUtc": "2026-12-02T10:03:31Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-2dcc086d.txt",
+  "sha256": "2adc0f10bbdf669c0294813a12d09bca0a5bed0c8e7870ae58de17f3fcc98116",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-3aa9bf9c": {
+  "url": "https://cdn.brickwise.at/3aa9bf9c-ae7d-4dde-ab03-f6169dc9327a.pdf",
+  "horaUtc": "2026-12-02T10:01:39Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-3aa9bf9c.txt",
+  "sha256": "699bd3bb75a882759fc89e49903a2b6bb0c09bc7e1f00c48dc7f16ed142f0e16",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-4d0dd404": {
+  "url": "https://cdn.brickwise.at/4d0dd404-4a76-417a-b21d-606a1f11ba63.pdf",
+  "horaUtc": "2026-12-02T10:03:26Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-4d0dd404.txt",
+  "sha256": "bbb440e6d2d33151c124e382a94247c2255cd8f1adcba126a4655bac3a4f91fc",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-4f7737ce": {
+  "url": "https://cdn.brickwise.at/4f7737ce-d8b6-45e2-88ef-d6f6d6acafee.pdf",
+  "horaUtc": "2026-12-02T10:03:22Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-4f7737ce.txt",
+  "sha256": "8f555001cd59edf15fedc41f1a63331af645287145a3fcf08571e4786d9a64b1",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-55386e50": {
+  "url": "https://cdn.brickwise.at/55386e50-130d-42bd-a39e-f3d7d4972196.pdf",
+  "horaUtc": "2026-12-02T10:03:12Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-55386e50.txt",
+  "sha256": "f77dfce969a11f788f8cf806fd951c7f7d0c4db5e7fc166592888c57f9e18a90",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-5602c0af": {
+  "url": "https://cdn.brickwise.at/5602c0af-8376-4e87-a53d-d6277428d333.pdf",
+  "horaUtc": "2026-12-02T10:00:20Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-5602c0af.txt",
+  "sha256": "e2569f1dfa1b43a31673f97e564406cfc9b93e69481891482e3c2dcfaa669fde",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-585459c7": {
+  "url": "https://cdn.brickwise.at/585459c7-9fac-4607-a2cc-63d4954334df.pdf",
+  "horaUtc": "2026-12-02T10:03:31Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-585459c7.txt",
+  "sha256": "a5fc9bc75b110b52acdb7d8daa6911cd129cdef35e44fd7929f411c74c294cf3",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-5cfbdc1f": {
+  "url": "https://cdn.brickwise.at/5cfbdc1f-e33a-4df8-986c-b3491446f8b7.pdf",
+  "horaUtc": "2026-12-02T10:03:36Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-5cfbdc1f.txt",
+  "sha256": "13f0ea627292a19f34bc9f1bfc264e905b3c39a3c8947564ec518146b0a0aa1a",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-5d912bfb": {
+  "url": "https://cdn.brickwise.at/5d912bfb-b159-483c-83cc-3d60352ddc3e.pdf",
+  "horaUtc": "2026-12-02T10:03:45Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-5d912bfb.txt",
+  "sha256": "4bfc7e574b3a40eb3d355aec9283c643e760e0b2c9b2645c043ae2c835b099bc",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-8a16682d": {
+  "url": "https://cdn.brickwise.at/8a16682d-6e93-4e0d-9771-894eb18abdf9.pdf",
+  "horaUtc": "2026-12-02T10:01:39Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-8a16682d.txt",
+  "sha256": "356e71bb5b1da649714718cc5fcbd9612efcf18fe19a38d4f2f545b13623d8ad",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-8c331bfe": {
+  "url": "https://cdn.brickwise.at/8c331bfe-ab6a-436c-9d07-bb9c36aabad9.pdf",
+  "horaUtc": "2026-12-02T10:03:36Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-8c331bfe.txt",
+  "sha256": "aab0dd5c93d58e2567c61cff26c23cb03ba75bb217298141c87d48f15538f753",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-8d71cb16": {
+  "url": "https://cdn.brickwise.at/8d71cb16-1152-4535-8c36-d41c07e5ec05.pdf",
+  "horaUtc": "2026-12-02T10:03:17Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-8d71cb16.txt",
+  "sha256": "70e8f07373d3cc0336d55055e1c4e932ed2a3b01aaa48daf939f3b605c159e69",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-a53b857c": {
+  "url": "https://cdn.brickwise.at/a53b857c-4664-4a58-a6a6-11e8b2a4f911.pdf",
+  "horaUtc": "2026-12-02T10:00:21Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-a53b857c.txt",
+  "sha256": "5505d236b4ccde659497a68686242506434af45a0e0b21950c06a18ffcc7bb12",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-bb85e799": {
+  "url": "https://cdn.brickwise.at/bb85e799-705d-49a3-ab69-5104a8d90ea6.pdf",
+  "horaUtc": "2026-12-02T10:03:22Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-bb85e799.txt",
+  "sha256": "420dbc1fb395f7b3cceed64b2223fb07a246dfb4bebe6e519dbbb9ab5659f01c",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-bd253831": {
+  "url": "https://cdn.brickwise.at/bd253831-9074-4268-860c-1c6c85b1b606.pdf",
+  "horaUtc": "2026-12-02T10:03:17Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-bd253831.txt",
+  "sha256": "95743a149a09eed448e9082bd5eae7c589f98de3eb65425cf7c64687bea3a731",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-bf300673": {
+  "url": "https://cdn.brickwise.at/bf300673-e32d-4f8d-9328-9fc5dbda049c.pdf",
+  "horaUtc": "2026-12-02T10:01:45Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-bf300673.txt",
+  "sha256": "17e3f1aabf061744fb91c86030c115dcde1748f366f4b4281b5cd4f5a8e58626",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-d72ef1c5": {
+  "url": "https://cdn.brickwise.at/d72ef1c5-5f6e-4d57-9368-8f464356cf35.pdf",
+  "horaUtc": "2026-12-02T10:03:50Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-d72ef1c5.txt",
+  "sha256": "83dee6d8b4d95fec40a6cae9eb7778b4684e44377401fc50457266b765a23631",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-da8e1df3": {
+  "url": "https://cdn.brickwise.at/da8e1df3-d334-4075-9311-299f93c8563e.pdf",
+  "horaUtc": "2026-12-02T10:03:50Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-da8e1df3.txt",
+  "sha256": "75189fd82a354e1ffbed2c7779c20a8413a806b5a62f0a57f4ba15c00490d053",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-f6c7c7ff": {
+  "url": "https://cdn.brickwise.at/f6c7c7ff-f2f1-4272-86dd-39e02432868c.pdf",
+  "horaUtc": "2026-12-02T10:03:45Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-f6c7c7ff.txt",
+  "sha256": "a8cb2b4657fb3e496aba3beed5b7be409235a167d984c7e4837224c85e0b996c",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-f96b7e13": {
+  "url": "https://cdn.brickwise.at/f96b7e13-f9cb-4e13-a3f8-10974353ec4e.pdf",
+  "horaUtc": "2026-12-02T10:03:12Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-f96b7e13.txt",
+  "sha256": "9475289ee9dd453db07d01be3e5cbf7061667e29ebae4221fe945c1656ef17cf",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a2rah5": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2RAH5/AT0000A2RAH5_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-02T10:03:12Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a2rah5.txt",
+  "sha256": "62abdfb45061931c5432cdf63e2e8641c8265aa2086ad5282559b8ff0bca0065",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a2t4d7": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2T4D7/AT0000A2T4D7_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-02T10:03:17Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a2t4d7.txt",
+  "sha256": "d89e781a7e3544440545b631e2b931402284537e072d36649ad0293d7b266525",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a2u5v3": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2U5V3/AT0000A2U5V3_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-02T10:00:21Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a2u5v3.txt",
+  "sha256": "a71e497c1f8e20f149ddd1bb76dede4fa5b6ec45a4b008dcd4ac1cedd59f2876",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a2wcd0": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2WCD0/AT0000A2WCD0_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-02T10:03:22Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a2wcd0.txt",
+  "sha256": "ae2167c21d4f7792c3901fb4f030ccb4c6c5c20a1b3e2573102c43fa0d6aa54c",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a2wce8": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2WCE8/AT0000A2WCE8_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-02T10:03:27Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a2wce8.txt",
+  "sha256": "b242687f0e2efbaf23fca07ce0f46814f66fbc20b32e5657c40eadc7dd65815b",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a2ypq0": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2YPQ0/AT0000A2YPQ0_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-02T10:03:32Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a2ypq0.txt",
+  "sha256": "cdf6a42b9e207dd11f9bd268d3c93c85711444919d1fe697dfb9b3b49ea3f518",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a2zt84": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2ZT84/AT0000A2ZT84_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-02T10:03:37Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a2zt84.txt",
+  "sha256": "6247ebc95a02ad496c4326d049ff971a53e23a831019fec3bcb5e0ecb68959ff",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a31kp7": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A31KP7/AT0000A31KP7_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-02T10:01:40Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a31kp7.txt",
+  "sha256": "1f6c08a42d9c34ba698bfc29e0ccd289d15ee1f9493b0e86bed0efa9ca4ea587",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a324b4": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A324B4/AT0000A324B4_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-02T10:01:45Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a324b4.txt",
+  "sha256": "7f8628033b36d184797671a7e7d2076a5e14f5b6ef825bd1af2e2f2d776b5e38",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a38j32": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A38J32/AT0000A38J32_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-02T10:03:46Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a38j32.txt",
+  "sha256": "7221d964d47020e100c088f900127dfb272e23ccaee759475e38b084f7962104",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a38j40": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A38J40/AT0000A38J40_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-02T10:03:51Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a38j40.txt",
+  "sha256": "0a81d03cdce18cf59bb41f91f8af7e207bb7072e601825245bced01916ec71b5",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-web-marketplace": {
+  "url": "https://www.brickwise.at/marketplace",
+  "horaUtc": "2026-12-02T10:01:54Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-web-marketplace.txt",
+  "sha256": "0edf4e8df08fe4a1fbfa7c61bd1550858a48d77dbe27230821e735babcdc4025",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-cnmv-effecta-agentes": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8",
+  "horaUtc": "2026-12-02T10:05:27Z",
+  "http": 200,
+  "archivo": "fuentes/bws-cnmv-effecta-agentes.txt",
+  "sha256": "3ce091a648637d9557eaf7f2367e7b3a9f3259bcec90bcd12270e77bf618185d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-finma-autorizados": {
+  "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/",
+  "horaUtc": "2026-12-02T10:02:41Z",
+  "http": 200,
+  "archivo": "fuentes/bws-finma-autorizados.txt",
+  "sha256": "b649d18c14afa483a19ef8e80add604a46975abab82bd1ca8014aaec44ca41c4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-brokerbot": {
+  "url": "https://shares.lend.ch/api/brokerbotsettings?ticker=LENDS",
+  "horaUtc": "2026-12-02T10:03:18Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-brokerbot.txt",
+  "sha256": "58a1e9d1cf5567288e01dd9d6cd69e649363e2f6849a552b82b54ee7571c4837",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-invest": {
+  "url": "https://shares.lend.ch/invest",
+  "horaUtc": "2026-12-02T09:59:48Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-invest.txt",
+  "sha256": "bf799edec451e8ad4ebdd435a05aeb2d63bbb93e66014a4dfaf4e990a1d548ea",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-investor-relations": {
+  "url": "https://www.lend.ch/de/investor-relations",
+  "horaUtc": "2026-12-02T10:00:05Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-investor-relations.txt",
+  "sha256": "ccf8501c734a5aa76f2c8c534098f5328fa1f099e610b2f6f15f8b9d9733bfb8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-mercado-ajustes": {
+  "url": "https://shares.lend.ch/api/secondarymarketsettings?ticker=LENDS",
+  "horaUtc": "2026-12-02T10:11:31Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-mercado-ajustes.txt",
+  "sha256": "49b876e974c4aa0520d1162656935c5645834c900911abb60d3ce82f2f9b781f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-portal": {
+  "url": "https://shares.lend.ch/",
+  "horaUtc": "2026-12-02T09:59:43Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-portal.txt",
+  "sha256": "917553321e140b5b911a1f8cf79440e7212071197bbc647e8cf6c95a3e029e72",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-portal-sin-barra": {
+  "url": "https://shares.lend.ch",
+  "horaUtc": "2026-12-02T09:59:38Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-portal-sin-barra.txt",
+  "sha256": "917553321e140b5b911a1f8cf79440e7212071197bbc647e8cf6c95a3e029e72",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-terms": {
+  "url": "https://shares.lend.ch/investor-page-terms",
+  "horaUtc": "2026-12-02T09:59:53Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-terms.txt",
+  "sha256": "cbd900026a9e72974cc8bd2ef239eae628b4fae7dcde6e9622b02a54e842f93b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-token-agreement": {
+  "url": "https://storage.googleapis.com/aktionariat/public/40880/100926f2-49f5-4958-ace3-ecaabeef4526/LENDS_TOKEN_Agreement.pdf",
+  "horaUtc": "2026-12-02T09:59:59Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-token-agreement.txt",
+  "sha256": "2442144d3ffc82d00faf2bad85079f4de3bced2d065b5827a8ad36a5e68e95b6",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-lend-trade": {
+  "url": "https://shares.lend.ch/trade",
+  "horaUtc": "2026-12-02T09:59:57Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-trade.txt",
+  "sha256": "0854e2fdc88ff86c25117a1cafa88326f090a413be0d424c95ad1c3fd10bf4be",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

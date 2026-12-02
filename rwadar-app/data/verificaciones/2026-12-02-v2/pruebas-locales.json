@@ -1,0 +1,91 @@
+{
+  "tipo": "ensayo_local_pglite",
+  "ejecutadoEl": "2026-12-02T10:17:43.086Z",
+  "etiqueta": "2026-12-02",
+  "revisionAnterior": "8d237e98-1cca-fee3-8d1c-5994064f5db4",
+  "revisionNueva": "a30763b2-d773-8dde-971e-266c5a7bfd85",
+  "sha256AplicarYAprobar": "b9807ae283e601a410f3ec131f7b2cc80eb91a230914a4498716ff6615ee2fcd",
+  "pruebas": [
+    "inventario: una transacción serializable; guarda (publicada 8d237e98 con su huella 8d237e981cca…, catálogo no retirado, fecha del 02/12 al 2026-12-16, destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 13 plataformas, con guarda y comprobación de que quedan exactas); inserts idempotentes en rwadar_catalogo (1 en revisiones, 223 en fuentes, 105 en plataformas, 412 en plataforma_fuentes, 138 en alertas, 156 en alerta_fuentes, 48 en ofertas); aprobación al final; sin DDL, borrados, updates en public, permisos, Auth ni funciones",
+    "cadena de producción (seed antes de ARTEX + 34 lotes, del 2026-10-22 a la 2026-12-01.4): la publicada es la 8d237e98",
+    "antes de aplicar, PGlite enseña la 2026-12-01.4 local (92 plataformas, 48 ofertas 31/13/4, documentación idéntica) y lo leído como visitante en lectura-publica/",
+    "idempotente: aplicarla dos veces da lo mismo",
+    "public.plataformas: las 97 de antes, idénticas, y las 13 nuevas exactas (105 en el radar y 5 descartadas); regiones, igual; public.fuentes, cambios de estado, avisos y emisiones, intactos (dar de alta no avisa a nadie); las revisiones anteriores se conservan y la nueva queda aprobada",
+    "publicada la revisión nueva: 105 plataformas y 48 ofertas (30 principales, 13 de reventa y 5 en camino); 26 releídas hoy (valen 15 días) y 1 retiradas; Cartagena 16 y Hausera idénticas; las 13 plataformas y las 1 ofertas nuevas, con sus datos de altas.json; las demás ofertas y plataformas, iguales a la 2026-12-01.4 salvo la revisión, el manifiesto del lote y las fechas de consulta del radar (6 plataformas con texto del radar cambiado); las 5 descartadas, iguales",
+    "lector de la web (validarLotePublicoV2) y de la app (adaptarCatalogoV2): aceptan 105 plataformas y 48 ofertas con 5 en camino; el lote vale del 02/12 al 22/12 y caduca el 23/12; cada tarjeta vale como mínimo hasta el 2026-12-16; las tarjetas que no se releyeron no cambian",
+    "sincronizador real con estas vistas: 105 plataformas, 48 ofertas y 5 descartadas (CSV de 110 filas); sin añadir las 14 páginas nuevas a la lista cerrada las fichas no se generan; con la lista nueva salen 158 páginas, las 14 nuevas incluidas y en el sitemap",
+    "worker con la lista nueva: las 14 fichas nuevas (ofertas y plataformas) se sirven",
+    "si la revisión nueva y sus plataformas ya estaban dentro, el aplicador la aprueba y la publica sin duplicar ni cambiar filas",
+    "falla y no deja nada: la publicada no es la 2026-12-01.4 (es la 2026-12-01.3, c514a0d6) → Publicación distinta de la revisión anterior prevista: c514a0d6-190e-bd71-4a08-8ff972a04291. No aplicar este lote.",
+    "falla y no deja nada: la revisión publicada con otra huella → La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+    "falla y no deja nada: el catálogo está retirado → Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+    "falla y no deja nada: la revisión destino ya existe con otra huella → La revisión destino existe con otra identidad o está retirada",
+    "falla y no deja nada: aplicada después del último día vigente (lote caducado) → Lote caducado: sus fichas valían hasta el 16/12/2026. No aplicar este lote.",
+    "falla y no deja nada: una plataforma del radar no está en public.plataformas (catálogo incompleto) → Catálogo incompleto: se conserva el lote anterior"
+  ],
+  "casos": [
+    {
+      "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
+      "falla": false,
+      "publicada": "a30763b2-d773-8dde-971e-266c5a7bfd85"
+    },
+    {
+      "caso": "la publicada no es la 2026-12-01.4 (es la 2026-12-01.3, c514a0d6)",
+      "falla": true,
+      "error": "Publicación distinta de la revisión anterior prevista: c514a0d6-190e-bd71-4a08-8ff972a04291. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión publicada con otra huella",
+      "falla": true,
+      "error": "La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el catálogo está retirado",
+      "falla": true,
+      "error": "Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión destino ya existe con otra huella",
+      "falla": true,
+      "error": "La revisión destino existe con otra identidad o está retirada",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada después del último día vigente (lote caducado)",
+      "falla": true,
+      "error": "Lote caducado: sus fichas valían hasta el 16/12/2026. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma del radar no está en public.plataformas (catálogo incompleto)",
+      "falla": true,
+      "error": "Catálogo incompleto: se conserva el lote anterior",
+      "todoIgual": true
+    }
+  ],
+  "inventario": {
+    "rwadar_catalogo.revisiones": 1,
+    "rwadar_catalogo.fuentes": 223,
+    "rwadar_catalogo.plataformas": 105,
+    "rwadar_catalogo.plataforma_fuentes": 412,
+    "rwadar_catalogo.alertas": 138,
+    "rwadar_catalogo.alerta_fuentes": 156,
+    "rwadar_catalogo.ofertas": 48,
+    "public.regiones": 0,
+    "public.plataformas": 13
+  },
+  "lecturaPublica": true,
+  "tarjetasNuevas": {
+    "touchstone-d-square-shin-sapporo": {
+      "minimo": "Desde 1.000.000 JPY (10 unidades de 100.000 JPY, en múltiplos de 10)",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Salida: Al venderse el inmueble (unos 5 años y 2 meses); antes, reventa solo desde después de las cuentas de agosto de 2027 y con el intermediario",
+      "estado": "Anuncio documentado · apertura sin confirmar",
+      "vencida": false
+    }
+  },
+  "resultado": "correcto"
+}

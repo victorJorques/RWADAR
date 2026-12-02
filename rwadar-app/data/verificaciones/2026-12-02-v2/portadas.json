@@ -1,0 +1,109 @@
+{
+ "nota": "Portadas de las 13 plataformas nuevas de la entrega 2026-12-02: representación editorial generada con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (1024×1024, mismo estilo realista y sin texto).",
+ "portadas": [
+  {
+   "empresa": "Tokai Tokyo Securities",
+   "maestro": "tokai-tokyo-securities.webp",
+   "semilla": 1801,
+   "descripcionVisual": "Torres de oficinas junto a la estación de Nagoya al anochecer, por la casa de valores de Nagoya; no es su sede.",
+   "prompt": "office towers next to Nagoya Station in Japan at dusk, wide plaza, warm window lights, no signs or logos, no people",
+   "paginaReferencia": "https://www.tokaitokyo.co.jp/sto/index.html"
+  },
+  {
+   "empresa": "Minos Securities",
+   "maestro": "minos-securities.webp",
+   "semilla": 1811,
+   "descripcionVisual": "Edificios clásicos de oficinas en una calle tranquila de Madrid por la mañana, por la agencia de valores española; no es su sede.",
+   "prompt": "classic stone office buildings with iron balconies on a quiet tree-lined street in Madrid in morning light, no signs or logos, no people",
+   "paginaReferencia": "https://minos-securities.com/"
+  },
+  {
+   "empresa": "360X",
+   "maestro": "360x.webp",
+   "semilla": 1823,
+   "descripcionVisual": "El perfil de rascacielos de Fráncfort junto al río Meno al atardecer, por el mercado DLT alemán; no es su sede.",
+   "prompt": "Frankfurt am Main skyline across the river Main at sunset, bridge in the foreground, calm water, no signs or logos, no people",
+   "paginaReferencia": "https://www.360x.com/"
+  },
+  {
+   "empresa": "Lise",
+   "maestro": "lise.webp",
+   "semilla": 1831,
+   "descripcionVisual": "Fachadas haussmannianas de un bulevar de París a primera hora, por el mercado DLT francés; no es su sede.",
+   "prompt": "Haussmann style limestone buildings along an empty Paris boulevard in early morning light, no signs or logos, no people",
+   "paginaReferencia": "https://www.lise.com/"
+  },
+  {
+   "empresa": "CSD Prague",
+   "maestro": "csd-prague.webp",
+   "semilla": 1847,
+   "descripcionVisual": "Tejados rojos y torres del casco antiguo de Praga desde lo alto por la mañana, por el depositario central checo; no es su sede.",
+   "prompt": "red rooftops and church towers of Prague old town seen from above in soft morning light, no signs or logos, no people",
+   "paginaReferencia": "https://www.cdcp.cz/"
+  },
+  {
+   "empresa": "Bitfinex Securities",
+   "maestro": "bitfinex-securities.webp",
+   "semilla": 1861,
+   "descripcionVisual": "Torres de oficinas modernas de San Salvador con los volcanes al fondo, por el mercado de valores tokenizados con sede en El Salvador; no es su sede.",
+   "prompt": "modern glass office towers in San Salvador, El Salvador, with green volcanic mountains in the background, clear sky, no signs or logos, no people",
+   "paginaReferencia": "https://www.bitfinex.com/securities/"
+  },
+  {
+   "empresa": "NexBridge",
+   "maestro": "nexbridge.webp",
+   "semilla": 1871,
+   "descripcionVisual": "Un volcán verde sobre las afueras de San Salvador con cielo despejado, por el emisor salvadoreño; no es un activo suyo.",
+   "prompt": "a green volcano rising above the outskirts of San Salvador under a clear blue sky, coffee plantations on the slopes, no signs or logos, no people",
+   "paginaReferencia": "https://pre.nexbridge.io/en/issuances"
+  },
+  {
+   "empresa": "Kraken",
+   "maestro": "kraken.webp",
+   "semilla": 1879,
+   "descripcionVisual": "Una mesa de operaciones vacía con varias pantallas apagadas en una oficina moderna de noche, por el exchange que distribuye acciones tokenizadas; no es su oficina.",
+   "prompt": "an empty modern trading desk with several dark computer monitors in an open office at night, city lights through the windows, no readable screens, no logos, no people",
+   "paginaReferencia": "https://eu.kraken.com/xstocks"
+  },
+  {
+   "empresa": "KuCoin",
+   "maestro": "kucoin.webp",
+   "semilla": 1889,
+   "descripcionVisual": "Una oficina diáfana con filas de mesas vacías y grandes ventanales al anochecer, por el exchange que lista acciones tokenizadas; no es su oficina.",
+   "prompt": "a modern open-plan office with rows of empty desks and large windows at dusk, city skyline outside, no screens with text, no logos, no people",
+   "paginaReferencia": "https://www.kucoin.com/"
+  },
+  {
+   "empresa": "ChinaAMC (Hong Kong)",
+   "maestro": "chinaamc-hk.webp",
+   "semilla": 1901,
+   "descripcionVisual": "El perfil de Central (Hong Kong) desde el puerto Victoria por la mañana, por la gestora de fondos monetarios con clase tokenizada; no es su sede.",
+   "prompt": "Hong Kong Central skyline seen across Victoria Harbour in clear morning light, calm water, no signs or logos, no people",
+   "paginaReferencia": "https://www.chinaamc.com.hk/"
+  },
+  {
+   "empresa": "PantherTrade",
+   "maestro": "panthertrade.webp",
+   "semilla": 1913,
+   "descripcionVisual": "Una calle de Central (Hong Kong) con un tranvía al anochecer, por la plataforma de negociación de Hong Kong; no es su sede.",
+   "prompt": "a street in Central, Hong Kong at dusk with a double-decker tram and tall office buildings, wet pavement reflections, no readable signs, no logos, no people",
+   "paginaReferencia": "https://www.panthertrade.com/en"
+  },
+  {
+   "empresa": "Polymesh (Polymath)",
+   "maestro": "polymesh.webp",
+   "semilla": 1931,
+   "descripcionVisual": "Un pasillo de servidores con cables ordenados y luces de estado verdes, por la cadena de bloques para valores; no son sus servidores.",
+   "prompt": "a clean data center aisle with server racks, tidy cable trays and small green status lights, cool light, no text, no logos, no people",
+   "paginaReferencia": "https://developers.polymesh.network/confidential-assets/"
+  },
+  {
+   "empresa": "Reality",
+   "maestro": "reality.webp",
+   "semilla": 1949,
+   "descripcionVisual": "Columnas de piedra de un edificio financiero clásico por la mañana, por el emisor de instrumentos ligados a acciones; no es su sede.",
+   "prompt": "classic stone columns of an old financial district building in soft morning light, empty steps, no signs or logos, no people",
+   "paginaReferencia": "https://realityfinance.xyz/"
+  }
+ ]
+}
