@@ -7,6 +7,64 @@
   },
   "noticias": [
     {
+      "id": "sec-comite-inversores-acciones-tokenizadas",
+      "propuestas": {
+        "es": [
+          "La SEC debate hoy en público las acciones en token",
+          "Acciones de EE. UU. en token: la SEC las debate hoy",
+          "El supervisor de EE. UU. abre hoy el debate del token"
+        ],
+        "en": [
+          "The SEC debates tokenised stocks in public today",
+          "Tokenised US stocks: the SEC debates them today",
+          "US regulator opens tokenised stock debate today"
+        ]
+      },
+      "elegido": {
+        "es": "La SEC debate hoy en público las acciones en token",
+        "en": "The SEC debates tokenised stocks in public today"
+      },
+      "motivo": "Dice quién (la SEC, que el lector conoce), qué (acciones en token) y cuándo (hoy, en público), sin dar a entender que decide nada: es un comité asesor.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-sec-washington",
+        "encaje": "propia",
+        "alternativas": [
+          "acciones-eeuu"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "rwaxyz-bnb-chain-supera-ethereum-fondos-tesoro",
+      "propuestas": {
+        "es": [
+          "BNB Chain ya supera a Ethereum en fondos del Tesoro en token",
+          "4.600 millones: BNB Chain pasa a Ethereum en deuda en token",
+          "Los fondos del Tesoro en token cambian de red favorita"
+        ],
+        "en": [
+          "BNB Chain overtakes Ethereum in tokenised Treasury funds",
+          "$4.6bn: BNB Chain passes Ethereum in tokenised US debt",
+          "Tokenised Treasury funds have a new favourite network"
+        ]
+      },
+      "elegido": {
+        "es": "BNB Chain ya supera a Ethereum en fondos del Tesoro en token",
+        "en": "BNB Chain overtakes Ethereum in tokenised Treasury funds"
+      },
+      "motivo": "Nombra las dos redes que el lector reconoce y lo que cambia (Ethereum deja de ser la primera); la cifra va en el resumen.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-sala-servidores-bastidores",
+        "encaje": "propia",
+        "alternativas": [
+          "real-servidores-cables"
+        ],
+        "faltaria": null
+      }
+    },
+    {
       "id": "alpaca-finra-custodia-acciones-tokenizadas",
       "propuestas": {
         "es": [
@@ -67,28 +125,6 @@
       }
     },
     {
-      "id": "hkex-piloto-creditos-carbono-tokenizados",
-      "propuestas": {
-        "es": [],
-        "en": []
-      },
-      "elegido": {
-        "es": "La Bolsa de Hong Kong prueba créditos de carbono en tokens",
-        "en": "Hong Kong’s exchange tests carbon credits as tokens"
-      },
-      "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
-      "heredado": "2026-12-02",
-      "foto": {
-        "clave": "real-sala-servidores-bastidores",
-        "encaje": "propia",
-        "alternativas": [
-          "real-servidores-cables",
-          "planeta-noche"
-        ],
-        "faltaria": null
-      }
-    },
-    {
       "id": "midas-mtbill-redstone-settle-salida-inmediata",
       "propuestas": {
         "es": [
@@ -114,28 +150,6 @@
         "alternativas": [
           "fondos-liquidez",
           "moneda-digital"
-        ],
-        "faltaria": null
-      }
-    },
-    {
-      "id": "uphold-compra-dlt-finance",
-      "propuestas": {
-        "es": [],
-        "en": []
-      },
-      "elegido": {
-        "es": "Uphold compra la alemana DLT Finance para valores en tokens",
-        "en": "Uphold buys Germany’s DLT Finance for tokenised securities"
-      },
-      "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
-      "heredado": "2026-12-02",
-      "foto": {
-        "clave": "real-bolsa-francfort-toro-oso",
-        "encaje": "propia",
-        "alternativas": [
-          "real-sede-bafin-francfort",
-          "red-europea"
         ],
         "faltaria": null
       }
