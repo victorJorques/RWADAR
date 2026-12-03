@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-02";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-03";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -659,7 +659,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "mufg-realty-token-kioicho": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-03",
     "anadidaEl": "2026-11-27",
     "supervisada": {
       "cumple": false,
@@ -668,7 +668,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Daiwa Securities · MUFG Realty Token",
         "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-03"
     },
     "documentoEspana": {
       "cumple": false,
@@ -677,7 +677,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Daiwa Securities · MUFG Realty Token",
         "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-03"
     },
     "minimoCorto": "100.000 JPY",
     "salidaCorta": "Venta del inmueble (~5 años)",
@@ -962,7 +962,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-dolar": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-03",
     "anadidaEl": "2026-11-02",
     "supervisada": {
       "cumple": true,
@@ -971,7 +971,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-03"
     },
     "documentoEspana": {
       "cumple": true,
@@ -980,7 +980,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-03"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario",
@@ -1002,7 +1002,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-euro": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-03",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": true,
@@ -1011,7 +1011,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-03"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1020,7 +1020,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-03"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario",
@@ -1042,7 +1042,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-libra": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-03",
     "anadidaEl": "2026-12-01",
     "supervisada": {
       "cumple": true,
@@ -1051,7 +1051,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-03"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1060,7 +1060,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-03"
     },
     "minimoCorto": "1 GBP",
     "salidaCorta": "Reembolso diario",

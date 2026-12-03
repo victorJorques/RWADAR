@@ -1,0 +1,77 @@
+{
+ "nota": "Portadas de las 9 plataformas nuevas de la entrega 2026-12-03: representación editorial generada con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (1024×1024, mismo estilo realista y sin texto).",
+ "portadas": [
+  {
+   "empresa": "Alpaca",
+   "maestro": "alpaca.webp",
+   "semilla": 2101,
+   "descripcionVisual": "Fachadas de oficinas en una calle del bajo Manhattan por la mañana, por el bróker de Nueva York; no es su sede.",
+   "prompt": "stone and glass office buildings on a quiet street in lower Manhattan in morning light, no signs or logos, no people",
+   "paginaReferencia": "https://alpaca.markets/"
+  },
+  {
+   "empresa": "Sharegain",
+   "maestro": "sharegain.webp",
+   "semilla": 2111,
+   "descripcionVisual": "Edificios de oficinas de la City de Londres junto al Támesis a primera hora, por el servicio de préstamo de valores; no es su sede.",
+   "prompt": "office buildings of the City of London by the river Thames in early morning light, calm water, no signs or logos, no people",
+   "paginaReferencia": "https://www.sharegain.com/"
+  },
+  {
+   "empresa": "STOKR",
+   "maestro": "stokr.webp",
+   "semilla": 2121,
+   "descripcionVisual": "Edificios del barrio financiero de Kirchberg en Luxemburgo bajo un cielo nublado, por la plataforma luxemburguesa; no es su sede.",
+   "prompt": "modern office buildings in the Kirchberg district of Luxembourg under a soft overcast sky, wide empty plaza, no signs or logos, no people",
+   "paginaReferencia": "https://stokr.io/"
+  },
+  {
+   "empresa": "Plume",
+   "maestro": "plume.webp",
+   "semilla": 2131,
+   "descripcionVisual": "Un puerto deportivo tranquilo de las Islas Caimán al atardecer, por la fundación que firma la web; no es su sede.",
+   "prompt": "quiet marina in George Town Cayman Islands at sunset, moored boats, calm turquoise water, no signs or logos, no people",
+   "paginaReferencia": "https://plume.org/"
+  },
+  {
+   "empresa": "Bitwise Onchain Solutions",
+   "maestro": "bitwise-onchain.webp",
+   "semilla": 2141,
+   "descripcionVisual": "Una sala de servidores ordenada con luz tenue, por las bóvedas en cadena; no es su sede.",
+   "prompt": "tidy server room aisle with rows of racks and cable trays in dim natural light, no signs or logos, no people",
+   "paginaReferencia": "https://onchain.bitwiseinvestments.com/vaults/pplus"
+  },
+  {
+   "empresa": "RedStone",
+   "maestro": "redstone.webp",
+   "semilla": 2151,
+   "descripcionVisual": "Monitores con gráficos de precios sobre una mesa de trabajo, por los datos de precios en cadena; no es su oficina.",
+   "prompt": "desk with two computer monitors showing abstract price charts in a quiet office at dusk, no readable text, no signs or logos, no people",
+   "paginaReferencia": "https://www.redstone.finance/"
+  },
+  {
+   "empresa": "Brickken",
+   "maestro": "brickken.webp",
+   "semilla": 2161,
+   "descripcionVisual": "Fachadas modernistas de una calle del Eixample de Barcelona por la mañana, por la empresa española de tecnología; no es su sede.",
+   "prompt": "modernist building facades on a quiet street in the Eixample district of Barcelona in morning light, no signs or logos, no people",
+   "paginaReferencia": "https://www.brickken.com/"
+  },
+  {
+   "empresa": "HokenFi",
+   "maestro": "hokenfi.webp",
+   "semilla": 2171,
+   "descripcionVisual": "Una mesa con un portátil y documentos de una emisión en una oficina luminosa, por el software para emisores; no es su oficina.",
+   "prompt": "bright office table with a closed laptop and neatly stacked paper documents and a pen, soft daylight from a window, no readable text, no signs or logos, no people",
+   "paginaReferencia": "https://hokenfi.com/"
+  },
+  {
+   "empresa": "TokenOne",
+   "maestro": "tokenone.webp",
+   "semilla": 2181,
+   "descripcionVisual": "Torres de oficinas en la avenida Faria Lima de São Paulo al anochecer, por la plataforma brasileña; no es su sede.",
+   "prompt": "office towers along Faria Lima avenue in Sao Paulo Brazil at dusk, warm window lights, tropical trees, no signs or logos, no people",
+   "paginaReferencia": "https://tokenone.com.br/"
+  }
+ ]
+}
