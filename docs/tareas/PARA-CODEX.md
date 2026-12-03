@@ -42,6 +42,9 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   los tickets, pero no es seguro: si quedan, se podrá participar desde el 23/12» (hora de hausera.io). Nada más de
   Cartagena 16 cambia. **RWA-10:** el aviso de Emiratos no se reescribe (la tabla de anuncios es la copia de lo
   enviado); regla nueva en `AGENTS.md` (cifras con su nombre y enlace a la sección).
+- **RWA-08 preparado:** `rwadar-limpieza/index.html` (la página de `rwadar.netlify.app`) añade «RWAdar está ahora en
+  rwadar.pages.dev» con enlace. No hay flujo ni credencial de Netlify: hay que subir la carpeta `rwadar-limpieza` en
+  Netlify (Deploys › arrastrar la carpeta). Los correos ya enlazan a rwadar.pages.dev (migración 23).
 - **Pendiente:** punto de Cartagena 16 en el mapa (Hausera); mTBILL y Liqi siguen bloqueadas
   (no se eluden). Quitar la Destacada después del 23/12.
 - Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-03.md`.
