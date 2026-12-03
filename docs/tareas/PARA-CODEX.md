@@ -6,6 +6,34 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 3 de diciembre de 2026 (71) · Claude · Catálogo 2026-12-03: 9 plataformas nuevas, Cartagena 16 y Hausera las primeras, fallos RWA · PUBLICADO
+
+- **Orden de Víctor:** «Actualización de hoy de Rwadar… no uses agentes y que Cartagena 16 diga en primera plana de
+  todo tanto ofertas como en hausera en plataformas. Actualiza todas las ofertas plataformas noticias y gráfico y envía
+  notificación», con su investigación consolidada (O01–O43, P01–P41, N01–N22, G01–G06) y la lista de fallos RWA-01 a
+  RWA-10. Todo lo hizo la sesión principal, **sin agentes**.
+- **Catálogo `2026-12-03`** (revisión `e948f56c`): 114 plataformas (9 nuevas: Alpaca, Sharegain, STOKR, Plume,
+  Bitwise Onchain Solutions, RedStone, Brickken, HokenFi y TokenOne, con portada RealVisXL sin personas ni logotipos) y
+  48 ofertas (30/13/5; 4 releídas, 0 nuevas, 0 retiradas). Radar 223/223 (Courtyard: fuente sustituida por
+  docs.courtyard.io; Blocksquare leída tras media hora de 502). PGlite 16 + 6 casos. El lote vale hasta el 23/12.
+  Cartagena 16 y Hausera: ningún campo cambia (solo el sobre del lote en su ficha: revisión, fecha y número de
+  plataformas); Cartagena 16 «Destacada» y la primera en Ofertas; Hausera la primera en Plataformas.
+- **Fallos RWA** (en el PR #296): 01, 02, 04 (texto), 05, 06, 07, 09 arreglados. RWA-03 y el punto de Cartagena 16 en el
+  mapa esperan confirmación de Hausera; RWA-08 (Netlify) fuera; RWA-10 (aviso de Emiratos ya enviado) exige tocar
+  Supabase: falta permiso.
+- **Publicado:** PR #296 (entrega y fallos), #297 (sincronización, portadas, sello), #298 (OTA) y este de cierre.
+  «Aplicar catálogo» 47088145362; «Publicar web» revisión 47092647650 y producción 47093762846, comprobadas con
+  Playwright a 390 y 1366 px. **OTA** grupo `71b58288` (runtime 1.4.2). «Avisar novedad»: anuncio 40, «¿Quién custodia
+  las acciones en token? 9 plataformas nuevas en tu radar».
+- **OTA y `package.json` raíz:** la prueba del control «sin agente falso» pasa a `test:acceso`
+  (`rwadar-acceso/sin-agente-falso-hook.test.mjs`) y el `package.json` raíz vuelve a ser el del APK (fa30779): así la
+  próxima OTA solo tiene que repetir el paso temporal del lockfile. **No añadáis nada al `package.json` raíz** sin
+  contar con que bloquea la OTA. El #298 dejó el lockfile del APK (cross-spawn 7.0.6; la CI falla solo en el bloqueo de
+  dependencias críticas, como el #290); este PR devuelve cross-spawn 7.1.2.
+- **Pendiente:** RWA-03 y punto del mapa (Hausera); RWA-10 (permiso de Supabase); mTBILL y Liqi siguen bloqueadas
+  (no se eluden). Quitar la Destacada después del 23/12.
+- Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-03.md`.
+
 ## 2 de diciembre de 2026 (70) · Claude · Cada oferta caduca cuando lo dice su web (motor y entrega 2026-12-02.2) · PUBLICADO
 
 - **Orden de Víctor:** «que cada oferta caduque cuando ponga su web obviamente».

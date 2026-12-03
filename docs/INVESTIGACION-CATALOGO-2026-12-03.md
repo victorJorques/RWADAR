@@ -201,3 +201,17 @@ en la rama `datos-tokenizacion`, en orden y sin días repetidos, y sale con «Pu
 - `comprobar-radar.mjs`: 223/223. `preparar-entrega.mjs` dos veces: mismo SQL (SHA-256 `9cb9e04d…`).
 - `comprobar-entrega.mjs` (PGlite, cadena de producción): 16 pruebas y 6 casos de fallo que se detienen sin dejar nada.
 - `npm test` y gitleaks 8.30.1, antes del PR.
+
+## Publicado
+
+- PR #296 (entrega y fallos RWA), #297 (sincronización, 9 portadas, fichas y sello), #298 (OTA: `package.json` raíz y
+  lockfile del APK) y el PR de cierre (cross-spawn 7.1.2 y documentos).
+- «Aplicar catálogo» 2026-12-03: revisión `e948f56c`, 114 plataformas y 48 ofertas leídas como visitante.
+- «Publicar web» revisión y producción. Comprobado en vivo con Playwright a 390 y 1366 px: Cartagena 16 «Destacada» y la
+  primera en Ofertas; Hausera la primera en Plataformas, delante de las 9 nuevas con su portada; «114 de 114 plataformas
+  · última revisión 03/12/2026»; noticias del 03/12 (8); gráfico «44.041 M$» (30 tokens); CSV, calculadora en reales y
+  ficha y campaña de Cartagena 16 responden 200. Sin desbordamiento horizontal.
+- OTA Android: grupo `71b58288-ea74-4264-9fa4-85fff8e40997`, runtime 1.4.2.
+- «Avisar novedad», anuncio 40: «¿Quién custodia las acciones en token? 9 plataformas nuevas en tu radar» · «Alpaca, el
+  bróker que guarda la mayoría de las acciones tokenizadas, anuncia el sí de FINRA. Entran también Plume, Sharegain,
+  STOKR y Brickken, y 4 noticias nuevas. Te lo contamos en RWAdar.» · enlace /plataformas/.
