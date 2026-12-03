@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-02",
+  "actualizadoEl": "2026-12-03",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-02.2 (revisión c298f792): cada oferta caduca, como tarde, el día que su web da como cierre; Kioicho vale hasta el 08/12 y CONDA devolo hasta el 10/12, sin cambiar ningún dato; Cartagena 16 y Hausera iguales y las primeras.",
+  "nota": "Catálogo 2026-12-03 aplicado (revisión e948f56c): 114 plataformas, 48 ofertas, 9 portadas nuevas; Cartagena 16 primera en Ofertas y Hausera en Plataformas",
   "revisionAprobada": {
-    "commit": "2e8cb7ab7734114dbc7ff8c132f830a31d62fd2f",
-    "contenidoSha256": "sha256:503c3b9fc956fa0a0517bdc2ad622704e08c5fd90d8935f9e80eddd9aed2094b",
+    "commit": "6ecb179f39c3914712433f4901215990e3470ecc",
+    "contenidoSha256": "sha256:6d703c174be0589f2a5833b6bacd5f77f6dc5ae46add35c072bd2fc3bdceaf2c",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
