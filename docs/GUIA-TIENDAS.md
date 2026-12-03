@@ -1,273 +1,318 @@
 # RWAdar en Google Play y en la App Store, paso a paso
 
-*Guía para Víctor · 2 de diciembre de 2026.* Va **después** del servidor
-propio ([`GUIA-SERVIDOR-PROPIO.md`](GUIA-SERVIDOR-PROPIO.md)): la app que se
-suba a las tiendas tiene que llamar ya a `api.rwadar.app`, y la privacidad
-tiene que decir dónde están los datos de verdad. Subirla antes obligaría a
-cambiarlo todo otra vez a las pocas semanas.
+*Guía para Víctor · 3 de diciembre de 2026.* Cada paso dice qué pulsar,
+con su enlace directo, qué tienes que ver y qué hacer si no sale. Va
+**después del dominio** ([`GUIA-DOMINIO.md`](GUIA-DOMINIO.md)): las fichas de
+las tiendas llevan la web y la privacidad en `rwadar.app`. **No hace falta
+el servidor propio**: la app sigue con la base de datos de siempre.
 
-Las normas citadas se leyeron el 02/12/2026 en las páginas oficiales de
-Google y Apple (enlaces al final). Cambian a menudo: Claude las vuelve a
-mirar el día que empieces.
+> **Truco para ganar tiempo:** las cuentas (G1 y A1) puedes crearlas **hoy
+> mismo**, aunque el dominio no esté listo. Google y Apple tardan de horas a
+> varios días en verificar tu identidad, y Google exige además 14 días de
+> prueba. Cuanto antes empiece el reloj, antes sale la app.
+
+Las normas se leyeron el 02/12/2026 en las páginas oficiales (enlaces al
+final). Cambian a menudo: Claude las vuelve a mirar el día que envíes.
 
 ---
 
-## Lo que tienes que decidir antes de pagar nada
+## Antes de pagar: 4 cosas que decides tú (5 minutos)
 
 1. **¿Te contestaron Google y Apple?** En septiembre se les preguntó si
-   RWAdar puede publicarse como persona física. Busca en tu correo (el de la
-   cuenta y `rwadares@gmail.com`) «Google Play Console» y «Apple Developer».
-   Si hay respuesta, pásasela a Claude antes de seguir.
-2. **Tu nombre a la vista.** En las dos tiendas, con cuenta de persona
-   física, **se ve tu nombre legal**: Apple lo pone como vendedor de la app;
-   Google enseña el nombre de desarrollador («RWAdar»), **tu nombre legal, el
-   país y el correo** (y la dirección completa si algún día se cobra). Para
-   que solo salga «RWAdar» hace falta una empresa con número D-U-N-S. Tú
-   dijiste que no querías tu nombre en la primera capa: con persona física no
-   hay forma de evitarlo.
-3. **¿Eres «comerciante» (DSA)?** Las dos tiendas obligan a declarar si
-   publicas como comerciante (*trader*) en la UE. Si dices que sí, enseñan
-   tu **dirección, teléfono y correo** (en Google, desde el 01/03/2027). Hoy
-   RWAdar no tiene ingresos; si piensa cobrar a las plataformas, quizá lo
-   seas. Es la misma consulta pendiente con el abogado sobre los ingresos:
-   decídelo con él. Declarar «no comerciante» siéndolo puede traer sanciones.
-4. **Un Android a mano.** Google pide a las cuentas personales nuevas
-   **verificar que tienes un móvil Android** con su app *Play Console*. Tú
-   usas iPhone: sirve uno prestado o barato, solo para ese paso (y para
-   probar la app).
+   RWAdar puede publicarse como persona física. Busca en Gmail:
+   👉 <https://mail.google.com/mail/u/0/#search/%22Play+Console%22+OR+%22Apple+Developer%22>
+   (y lo mismo en `rwadares@gmail.com`). Si hay respuesta, pásasela a Claude
+   antes de pagar.
+2. **Tu nombre se va a ver.** Con cuenta de persona física, Apple pone **tu
+   nombre legal** como vendedor de la app, y Google enseña el nombre
+   «RWAdar» **más tu nombre legal, el país y el correo**. Para que solo
+   salga «RWAdar» hace falta una empresa con número D-U-N-S. Si te parece
+   bien, sigue.
+3. **¿Eres «comerciante»?** Las dos tiendas te lo preguntan (ley europea de
+   servicios digitales). Si dices que sí, enseñan **tu dirección, teléfono y
+   correo**. Hoy RWAdar no cobra nada; si va a cobrar a las plataformas,
+   seguramente lo seas. Decídelo con el abogado (es la misma consulta que la
+   de los ingresos). Mentir aquí puede traer sanciones.
+4. **Un móvil Android prestado.** Google obliga a las cuentas personales
+   nuevas a demostrar que tienen un Android (con la app Play Console). Te
+   vale el de cualquier familiar, solo para ese paso.
 
 ## Cuánto cuesta y cuánto tarda
 
-| | Precio | Tiempo hasta estar publicada |
+| | Precio | Hasta estar publicada |
 |---|---|---|
-| Google Play | 25 $ una sola vez | 3–5 semanas: verificación, **14 días de prueba cerrada** obligatoria y revisión |
-| App Store | 99 $ al año (se cobra en euros al pagar; ronda los 99 €) | 1–3 semanas: alta, TestFlight y revisión |
+| Google Play | **25 $, una sola vez** | 3–5 semanas (verificación, **14 días de prueba obligatoria** y revisión) |
+| App Store | **99 $ al año** (se cobra en euros, ronda los 99 €) | 1–3 semanas (alta, prueba en tu iPhone y revisión) |
 
 ## Quién hace qué
 
-| Tú | Claude (con tu orden para compilar y enviar) |
+| Tú (piden tu identidad, tu tarjeta o tu firma) | Claude (con tu orden para compilar y enviar) |
 |---|---|
-| Crear las cuentas, pagar, verificar tu identidad, aceptar contratos | Preparar la versión de tienda de la app (sin el aviso de «descarga el APK de GitHub») |
-| Declaraciones legales (comerciante, contenido) con los textos que te deje Claude | Textos de la ficha, capturas, imagen de presentación y respuestas de privacidad |
-| Buscar 12 probadores con Android (Google) | Compilar con EAS y subirla (`eas build` / `eas submit`) |
-| Probarla en tu iPhone con TestFlight | Cuenta de prueba para los revisores y avisar de la novedad al salir |
+| Crear las cuentas, pagar, verificar tu identidad | Preparar la versión de tienda de la app |
+| Pegar las respuestas que te deje Claude | Textos, capturas, imágenes y respuestas de privacidad |
+| Buscar 12 probadores con Android (Google) | Compilar la app y subirla |
+| Probar la app en tu iPhone | Avisar de la novedad cuando salga |
 
-Claude y Codex **nunca** rellenan datos personales, bancarios ni de
-identidad: esa parte es solo tuya.
+Claude **nunca** rellena datos personales, bancarios ni de identidad.
 
 ---
 
-## Google Play
+# GOOGLE PLAY
 
-### G1 · Crear la cuenta de desarrollador (20 minutos + verificación)
+## G1 · Crear la cuenta de Google Play (20 minutos + verificación) · puede ser HOY
 
-1. Entra en <https://play.google.com/console/signup> con la cuenta de
-   Google que quieras usar para RWAdar.
-2. Tipo de cuenta: **Personal** (para «Organización» hace falta empresa y
-   número D-U-N-S). Ojo: Google exige cuenta de organización a quien presta
-   ciertos servicios financieros; RWAdar solo informa, pero es justo lo que
-   se le preguntó a soporte (punto 1 de arriba).
-3. Nombre de desarrollador: `RWAdar`. Correo de contacto: `rwadares@gmail.com`.
-4. Paga los 25 $ con una tarjeta **a tu nombre** (no de prepago) y
-   **verifica tu identidad** (DNI). Si la verificación falla, Google no
-   devuelve la cuota: que el nombre coincida exactamente con el del DNI.
-5. Instala la app **Google Play Console** en el móvil Android, entra con la
-   misma cuenta y sigue el paso **«Verificar el acceso a un dispositivo
-   Android»**.
-6. Verifica tu teléfono cuando te lo pida.
+1. Abre el alta de desarrolladores con la cuenta de Google que quieras usar
+   para RWAdar:
+   👉 <https://play.google.com/console/signup>
+2. **Tipo de cuenta:** elige **Personal / Para uso propio** (la de
+   «Organización» pide empresa y número D-U-N-S).
+3. **Nombre de desarrollador:** `RWAdar`.
+4. **Correo de contacto:** `rwadares@gmail.com`.
+5. **Pago:** 25 $ con una tarjeta **a tu nombre** (no de prepago).
+6. **Identidad:** sube tu DNI. Que el nombre sea **exactamente** el del DNI:
+   si la verificación falla, Google no devuelve los 25 $.
+7. **Teléfono:** verifícalo con el código que te llega por SMS.
+8. **Comerciante:** contesta lo que decidiste en el punto 3 de arriba.
+9. **El Android prestado:** instala en él la app *Google Play Console*:
+   👉 <https://play.google.com/store/apps/details?id=com.google.android.apps.playconsole>
+   Entra con **tu** cuenta de Google y sigue «**Verificar el acceso a un
+   dispositivo Android**». Después puedes cerrar sesión en ese móvil.
 
-✅ En la Consola tienes que ver tu cuenta sin avisos pendientes de
-verificación.
+✅ **Tienes que ver** en 👉 <https://play.google.com/console> tu cuenta sin
+avisos rojos de verificación (puede tardar de horas a unos días).
 
-### G2 · Registrar el paquete de la app (también salva el APK de GitHub)
+➡️ **Dile a Claude: «cuenta de Google creada».**
 
-Android va a exigir que **toda** app esté registrada por un desarrollador
-verificado, también la que se instala fuera de Play (nuestro APK de GitHub).
-Hoy (desde el 30/09/2026) solo se aplica en Brasil, Indonesia, Singapur y
-Tailandia; **en 2027 llega a todo el mundo**. Sin registro, el APK de GitHub
-dejaría de instalarse en los móviles normales de España (solo con un
-procedimiento «avanzado» muy incómodo).
+## G2 · Crear la ficha vacía de la app (10 minutos)
 
-- La identidad de G1 ya vale. Las apps que se publican en Play se registran
-  solas; la de GitHub se registra en la misma Play Console demostrando que
-  tenemos su llave de firma (un APK firmado). La llave la guarda EAS y Claude
-  prepara la prueba. Como en G6 se usa la misma llave, queda todo cubierto.
+1. 👉 <https://play.google.com/console> › botón **Crear aplicación**.
+2. Nombre: `RWAdar` · Idioma: **español (España)** · **Aplicación** (no
+   juego) · **Gratis**.
+3. Marca las dos casillas de declaraciones › **Crear aplicación**.
 
-### G3 · Crear la app en la Consola (10 minutos)
+## G3 · Las preguntas de «Contenido de la aplicación» (30 minutos)
 
-**Crear app** → Nombre `RWAdar` · Idioma español (España) · **Aplicación**
-· **Gratis** → acepta las declaraciones.
+En la app recién creada: menú **Panel** › **Configurar tu aplicación**.
+Sale una lista de apartados. Claude te deja un documento con **la respuesta
+exacta de cada uno**; tú la copias y la pegas. Para hacerte una idea:
 
-### G4 · «Contenido de la aplicación» (30 minutos, con los textos de Claude)
-
-En **Panel › Configurar tu aplicación** sale una lista. Claude te dejará las
-respuestas escritas en un documento; tú las pegas:
-
-| Apartado | Qué se contesta (lo prepara Claude) |
+| Apartado | Respuesta (te la deja Claude) |
 |---|---|
-| Política de privacidad | `https://rwadar.pages.dev/privacidad` |
-| Acceso a la app | Hay que iniciar sesión: una **cuenta de prueba** ya confirmada (Claude la crea en nuestro servidor) |
+| Política de privacidad | `https://rwadar.app/privacidad` |
+| Acceso a la app | Hace falta cuenta: la **cuenta de prueba** del paso G4 |
 | Anuncios | No tiene anuncios |
-| Clasificación de contenido | Cuestionario (informativa, sin violencia ni compras) |
+| Clasificación de contenido | Cuestionario (app informativa, sin violencia ni compras) |
 | Público objetivo | Mayores de 18 |
-| Seguridad de los datos (*Data safety*) | Correo, nombre opcional, cartera manual, lista de seguimiento, identificador de notificaciones, Firebase; cifrado en tránsito; se puede borrar la cuenta |
-| Borrado de la cuenta | Dentro de la app (Perfil › Borrar mi cuenta) y por web: `https://rwadar.pages.dev/privacidad#derechos` |
-| Funciones financieras | **Obligatorio aunque no haya ninguna.** Ojo: entre las categorías está «Stock trading and portfolio management», y la app tiene «Mis inversiones» (un registro manual). Se decide con la respuesta de soporte y leyendo la política de servicios financieros; nunca se declara una licencia que no tenemos |
-| Comerciante (DSA) | Lo que decidiste arriba. En las cuentas nuevas se declara al crearlas (*Manage account › Account details › About you*); las demás, antes del **01/02/2027** |
+| Seguridad de los datos | Qué datos usa la app y para qué (correo, cartera, avisos…) |
+| Eliminación de cuenta | Dentro de la app (Perfil › Borrar mi cuenta) y en `https://rwadar.app/privacidad#derechos` |
+| Funciones financieras | Obligatorio aunque no haya ninguna; Claude te explica qué marcar |
 
-### G5 · La ficha (Claude la deja lista)
+## G4 · Una cuenta de prueba para los revisores (5 minutos)
 
-Descripción corta (80 letras), descripción larga, icono 512 × 512, **imagen
-de presentación 1024 × 500** (no existe todavía) y al menos 2 capturas del
-móvil (las de septiembre enseñan una app vieja: se rehacen).
+Google y Apple entran en la app para revisarla y necesitan una cuenta.
 
-### G6 · La versión para Play (Claude, con tu orden «compila para Play»)
+1. En 👉 <https://rwadar.app> (si el dominio aún no está, en
+   <https://rwadar.pages.dev>) pulsa **Crear cuenta** con este correo:
+   `rwadares+revision@gmail.com` (llega a tu mismo buzón de `rwadares`) y una
+   contraseña de 12 letras o más.
+2. Abre el correo de confirmación en `rwadares@gmail.com` y confírmala.
+3. Guarda el correo y la contraseña en tu gestor como «RWAdar · cuenta de
+   revisión». Esos dos datos se pegan en «Acceso a la app» (G3) y en Apple
+   (A7).
 
-Claude compila un **AAB** con el flujo «Compilar app Android», perfil
-`production`, ya apuntando a `api.rwadar.app` y **sin el aviso de
-«descarga la versión nueva de GitHub»** (Play no permite que una app se
-actualice por fuera). Ya cumple lo que pide Play en 2026 (Android 16, API 36).
+## G5 · La versión de la app para Play (Claude) · tu orden: «compila para Play»
 
-**Antes, Claude separa la versión de Play de la de GitHub:** hoy las dos
-compilaciones reciben las mismas actualizaciones automáticas (canal
-`production`), y el aviso de «descarga el APK» va en esas actualizaciones.
-Sin separar, la primera OTA normal devolvería el aviso a la app de Play, que
-Play puede retirar. La versión de Play lleva su propio canal (`play`), un
-número de versión mayor que el APK (25 o más) y el aviso apagado en ese
-canal; el flujo «OTA Android» publica cada OTA en los dos canales. Sin esto,
-no se sube.
+Claude prepara y compila la app para Play. Te lo cuenta en llano, pero lo
+importante es:
 
-**Lo más importante de Google Play para RWAdar: la llave de firma.** Android
-solo deja actualizar una app si viene firmada con la misma llave. Al
-configurar la firma de Play (*Play App Signing*) en la primera versión, hay
-que elegir **«Change key / Usar mi propia clave»** y subir **la misma llave
-del APK de GitHub** (Claude la saca de EAS y la prepara con la herramienta
-PEPK de Google). Así quien tiene el APK de GitHub puede pasarse a Play sin
-desinstalar. Si se deja que Google genere una llave nueva, ya no tiene
-arreglo después de la prueba abierta o de producción.
+- La versión de Play **no** muestra el aviso de «descarga el APK de
+  GitHub» (Play no lo permite).
+- Se firma con **la misma llave** que el APK de GitHub. Así quien ya tiene la
+  app puede pasarse a la de Play sin desinstalar, y el APK de GitHub sigue
+  valiendo cuando Android empiece a exigir apps registradas, en 2027.
+- Claude te dirá el momento exacto de la configuración de firma de Play
+  (*Play App Signing*) en que hay que elegir **«Usar mi propia clave»**. Ese
+  paso solo tiene marcha atrás antes de publicar: lo hacéis juntos.
 
-### G7 · Prueba cerrada: 12 personas durante 14 días (lo más lento)
+## G6 · La prueba con 12 personas durante 14 días (lo más lento)
 
-Para cuentas personales nuevas, Google exige **al menos 12 probadores que
-sigan apuntados 14 días seguidos** antes de dejarte publicar.
+Google obliga a las cuentas personales nuevas a probar la app con **al menos
+12 personas que sigan apuntadas 14 días seguidos** antes de publicarla.
 
-1. En la Consola: **Probar › Prueba cerrada › Crear canal**; sube el AAB de
-   G6 (o Claude lo sube).
-2. Probadores: crea una lista con 12 correos de Gmail de personas con
-   Android (familia, amigos, Eric…). **Mejor 15**, por si alguno se borra.
-3. Mándales el enlace de la prueba: tienen que pulsar **«Hacerme
-   probador»**, instalar la app desde Play y **no desapuntarse** en 14 días.
-4. A los 14 días, en el Panel aparece **«Solicitar acceso a producción»**:
-   contesta las preguntas sobre la prueba (Claude te ayuda).
+1. **Busca 15 personas** con móvil Android y cuenta de Gmail (familia,
+   amigos, Eric, Samu…). Pon 15 por si alguna se borra. Apunta sus Gmail.
+2. En la Consola, menú **Probar y publicar › Pruebas › Prueba cerrada** ›
+   **Crear canal** (o usa el canal *Alpha* que ya viene).
+3. Pestaña **Testers** › **Crear lista de correo** › nombre `Probadores
+   RWAdar` › pega los 15 Gmail › **Guardar**.
+4. Claude sube la versión de G5 a ese canal (o te dice dónde pulsar).
+5. Copia el **enlace para unirse a la prueba** (sale en esa misma página) y
+   mándaselo por WhatsApp a los 15 con este mensaje:
+   > «Hola, ¿me ayudas? Abre este enlace en tu Android, pulsa *Convertirse
+   > en tester* y después instala RWAdar desde Google Play. Déjala
+   > instalada 14 días, no hace falta usarla mucho. ¡Gracias!»
+6. Pasados 14 días, en el **Panel** aparece **«Solicitar acceso a
+   producción»**: contesta las preguntas sobre la prueba (Claude te ayuda con
+   las respuestas).
 
-### G8 · Producción y aviso
+✅ En **Prueba cerrada** tiene que poner **12 o más** testers apuntados.
 
-Envías a revisión (unos días; a veces más). Cuando esté publicada, Claude
-lanza **«Avisar novedad»** con gancho, como siempre.
+## G7 · Publicar y avisar
+
+Pulsas **Enviar a revisión** (unos días). Cuando esté publicada, Claude
+lanza **«Avisar novedad»** («RWAdar ya está en Google Play»).
 
 ---
 
-## App Store (iPhone)
+# APP STORE (iPhone)
 
-### A1 · Apple Developer Program (15 minutos, desde tu iPhone)
+## A1 · Apple Developer Program (15 minutos, desde tu iPhone) · puede ser HOY
 
-1. Instala la app **Apple Developer** en el iPhone.
-2. **Cuenta › Inscribirse** con tu Apple ID (con verificación en dos pasos).
-3. Tipo: **Individual / Persona física**. Escanea tu DNI cuando lo pida.
-4. Paga la cuota anual (99 $, en euros al pagar).
+1. Instala la app **Apple Developer** en tu iPhone:
+   👉 <https://apps.apple.com/app/apple-developer/id640199958>
+2. Ábrela › pestaña **Cuenta** › entra con tu Apple ID (tiene que tener la
+   verificación en dos pasos, que en iPhone casi seguro ya está).
+3. Pulsa **Inscribirse ahora** › tipo **Persona física / Individual**.
+4. Escanea tu DNI cuando te lo pida y confirma tus datos (nombre legal, sin
+   apodos).
+5. Paga la cuota anual (99 $; te sale en euros) con tu tarjeta.
 
-✅ En <https://developer.apple.com/account> tiene que poner que la
-membresía está activa (puede tardar hasta 48 h).
+✅ **Tienes que ver** «Membresía activa» en
+👉 <https://developer.apple.com/account> (de minutos a 48 horas).
 
-### A2 · Comerciante (DSA) y contratos (5 minutos)
+➡️ **Dile a Claude: «cuenta de Apple creada».**
 
-En <https://appstoreconnect.apple.com> › **Business › Agreements ›
-Compliance › Digital Services Act**: declara si eres comerciante (lo decidido
-arriba; si lo eres, Apple verifica y publica dirección, teléfono y correo).
-Sin esa declaración, Apple **no publica apps en la UE**. El contrato de apps
-gratuitas ya va aceptado.
+## A2 · Declarar si eres comerciante (5 minutos)
 
-### A3 · Crear la app (5 minutos)
+Sin esto, Apple **no publica la app en Europa**.
 
-1. Primero, el identificador: <https://developer.apple.com/account> ›
-   **Certificates, Identifiers & Profiles › Identifiers › +** › **App IDs** ›
-   **App** › descripción `RWAdar`, *Bundle ID* **Explicit**
-   `com.rwadar.app`, marca **Push Notifications** › **Register**.
-2. App Store Connect › **Apps › + › Nueva app**: plataforma iOS · nombre
-   `RWAdar` · idioma español · identificador del paquete `com.rwadar.app`
-   (el del punto 1) · SKU `rwadar`.
+1. 👉 <https://appstoreconnect.apple.com/business>
+   (o App Store Connect › **Negocio** / *Business*).
+2. Busca el apartado **Ley de servicios digitales de la UE** (*Digital
+   Services Act*) › **Configurar**.
+3. Contesta lo que decidiste en el punto 3 de arriba. Si dices que eres
+   comerciante, Apple te pedirá verificar dirección y teléfono (se
+   publican).
 
-### A4 · Una llave para que Claude pueda compilar (5 minutos)
+## A3 · Registrar el nombre de la app (5 minutos)
 
-Para compilar la app de iPhone no hace falta un Mac: la compila Expo en la
-nube. Pero necesita permiso en tu cuenta de Apple:
+1. Abre la lista de identificadores:
+   👉 <https://developer.apple.com/account/resources/identifiers/add/bundleId>
+2. Elige **App IDs** › **Continue** › **App** › **Continue**.
+3. **Description:** `RWAdar`. **Bundle ID:** marca **Explicit** y escribe
+   `com.rwadar.app`.
+4. Baja hasta **Capabilities** y marca **Push Notifications**.
+5. **Continue** › **Register**.
+6. Ahora crea la ficha de la app:
+   👉 <https://appstoreconnect.apple.com/apps>
+   › botón **+** › **Nueva app**: plataforma **iOS** · nombre `RWAdar` ·
+   idioma **español (España)** · identificador del paquete
+   `com.rwadar.app` (el del punto 3) · SKU `rwadar` · acceso **Completo** ›
+   **Crear**.
 
-1. App Store Connect › **Usuarios y acceso › Integraciones › App Store
-   Connect API** › **+**. Nombre `EAS RWAdar`, acceso **App Manager**.
-2. **Descarga** el archivo `.p8` (solo se puede una vez) y apunta el **ID de
-   la clave** y el **ID del emisor** (*Issuer ID*).
-3. **La de las notificaciones (APNs)** es otra llave: en
-   <https://developer.apple.com/account> › **Keys › +**, nombre
-   `RWAdar push`, marca **Apple Push Notifications service (APNs)** ›
-   Continue › Register › **Download** (solo se puede una vez). Apunta su
+## A4 · Tres llaves para que Claude pueda compilar (10 minutos)
+
+La app de iPhone se compila en la nube de Expo, sin Mac. Pero Expo necesita
+permiso en tu cuenta de Apple. **Estos archivos solo se descargan una vez:
+guárdalos bien.**
+
+1. **Llave de App Store Connect:**
+   👉 <https://appstoreconnect.apple.com/access/integrations/api>
+   (o App Store Connect › **Usuarios y acceso** › **Integraciones** ›
+   **App Store Connect API**). Pulsa **+** › nombre `EAS RWAdar` › acceso
+   **App Manager** › **Generar**. Pulsa **Descargar** (un archivo `.p8`) y
+   apunta el **ID de clave** (*Key ID*) y el **ID del emisor** (*Issuer ID*,
+   arriba de la tabla).
+2. **Llave de las notificaciones:**
+   👉 <https://developer.apple.com/account/resources/authkeys/add>
+   Nombre `RWAdar push` › marca **Apple Push Notifications service (APNs)**
+   › **Continue** › **Register** › **Download** (otro `.p8`). Apunta su
    **Key ID**.
-4. Apunta tu **Team ID** (developer.apple.com/account › *Membership
-   details*).
-5. Guárdalo todo en GitHub (repositorio › Settings › Secrets and variables ›
-   Actions › New repository secret): `ASC_KEY_P8` (el contenido del primer
-   archivo), `ASC_KEY_ID`, `ASC_ISSUER_ID`, `APNS_KEY_P8` (el contenido del
-   segundo), `APNS_KEY_ID` y `APPLE_TEAM_ID`. **No los pegues en el chat.**
+3. **Tu Team ID:** 👉 <https://developer.apple.com/account> › baja a
+   **Membership details** › copia el **Team ID** (10 letras y números).
+4. **Guárdalo todo en GitHub** (no en el chat):
+   👉 <https://github.com/victorJorques/RWADAR/settings/secrets/actions/new>
+   Crea **seis** secretos, uno por uno (*Name* y *Secret* › **Add secret**):
 
-### A5 · La versión de iPhone (Claude, con tu orden «compila para iPhone»)
+   | Name | Secret |
+   |---|---|
+   | `ASC_KEY_P8` | El contenido del **primer** `.p8` (ábrelo con el Bloc de notas, copia todo) |
+   | `ASC_KEY_ID` | Su Key ID |
+   | `ASC_ISSUER_ID` | El Issuer ID |
+   | `APNS_KEY_P8` | El contenido del **segundo** `.p8` |
+   | `APNS_KEY_ID` | Su Key ID |
+   | `APPLE_TEAM_ID` | Tu Team ID |
 
-Claude prepara el flujo de compilación de iPhone (hoy solo existe el de
-Android), crea con esas llaves los certificados y configura las
-notificaciones, compila en la nube de Expo (plan gratuito: 15 compilaciones de
-iPhone al mes, con cola lenta) y la sube a **TestFlight**. Antes de enviarla hay que
-decidir tres cosas que suelen hacer que Apple la rechace:
+➡️ **Dile a Claude: «llaves de Apple guardadas».**
 
-| Riesgo | Por qué | Propuesta |
-|---|---|---|
-| **Pide cuenta para todo** (desde la 1.4.1) | Apple no deja exigir registro si lo principal no depende de la cuenta (norma 5.1.1) | En la versión de iPhone, ver catálogo, plataformas y noticias sin cuenta, como en la web |
-| **Tema financiero y cripto** | Apple pide que las apps de servicios financieros regulados las publique una empresa (5.1.1 ix), y que las de «invertir o gestionar dinero» las publique la entidad que presta el servicio (3.2.1 viii). «Mis inversiones» puede confundir al revisor | Dejar claro en la ficha y en las notas al revisor que es un radar informativo: no vende, no invierte, no custodia, y «Mis inversiones» es una libreta manual. Es el mayor riesgo de rechazo |
-| **«Solo enlaces» o una web envuelta** | La 4.2 rechaza apps que son una web reempaquetada o una colección de enlaces (los catálogos sí se admiten) | Que el revisor vea lo propio de la app: fichas, filtros, cartera, avisos. Revisar qué pantallas son una vista web (el explicador, la Ficha clara) |
-| **iPad** | La app dice que sirve para iPad: entonces piden capturas de iPad | Quitar el iPad de momento (solo iPhone) |
+## A5 · La versión de iPhone (Claude) · tu orden: «compila para iPhone»
 
-Borrar la cuenta desde la app (norma 5.1.1 v): **ya está** (Perfil › Borrar
-mi cuenta), y en el servidor propio funciona (ensayado el 02/12/2026).
+Claude prepara la compilación de iPhone y la sube a **TestFlight** (la
+prueba de Apple). Antes resolvéis juntos 3 cosas que suelen hacer que Apple
+rechace una app como RWAdar:
 
-### A6 · Probarla en tu iPhone (TestFlight)
+| Riesgo | Qué propone Claude |
+|---|---|
+| La app **pide cuenta para todo**, y Apple no deja exigirla si lo principal no la necesita | En iPhone, ver catálogo, plataformas y noticias **sin cuenta**, como en la web |
+| **Tema de inversiones y cripto**: Apple pide que lo publique una empresa con licencia si la app invierte o gestiona dinero | Dejar claro en la ficha y al revisor que RWAdar **solo informa**: no vende, no invierte, no guarda dinero; «Mis inversiones» es una libreta |
+| **iPad**: si la app dice que vale para iPad, piden capturas de iPad | De momento, solo iPhone |
 
-Antes, en App Store Connect › **TestFlight › Pruebas internas › +**, crea
-un grupo `RWAdar` y **añádete** (si no, no llega ninguna invitación). Luego
-instala la app **TestFlight** en el iPhone, acepta la invitación que te
-llegará por correo y prueba: entrar, catálogo, ficha, cartera, avisos, borrar una cuenta
-de prueba. Si algo falla, pásale captura a Claude.
+Borrar la cuenta desde la app (Apple lo exige) **ya está** (Perfil › Borrar
+mi cuenta).
 
-### A7 · Ficha y envío a revisión
+## A6 · Probarla en tu iPhone (15 minutos)
 
-Claude te deja: descripción, palabras clave, capturas de iPhone 6,9", la
-categoría (**Finanzas** o **Noticias**), la **etiqueta de privacidad**
-(lo mismo que *Data safety*) y las notas al revisor con la cuenta de prueba.
-Tú pulsas **Enviar a revisión**. Al salir, «Avisar novedad».
+1. Apúntate como probador:
+   👉 <https://appstoreconnect.apple.com/apps> › **RWAdar** › pestaña
+   **TestFlight** › **Pruebas internas** › **+** › grupo `RWAdar` › añádete
+   a ti mismo.
+2. Instala **TestFlight** en tu iPhone:
+   👉 <https://apps.apple.com/app/testflight/id899247664>
+3. Abre el correo de invitación que te llega y pulsa **Ver en TestFlight** ›
+   **Instalar**.
+4. Prueba: entrar con tu cuenta, ver ofertas y plataformas, abrir una ficha,
+   la cartera, los avisos, y borrar la cuenta de prueba de G4 (después la
+   vuelves a crear).
+
+❌ Si algo falla: captura de pantalla a Claude.
+
+## A7 · Ficha y envío a revisión (15 minutos)
+
+1. 👉 <https://appstoreconnect.apple.com/apps> › **RWAdar** › la versión
+   **1.0** (o la que ponga).
+2. Pega lo que te deja Claude: descripción, palabras clave, capturas,
+   categoría (**Finanzas**), enlaces (`https://rwadar.app` y
+   `https://rwadar.app/privacidad`) y la **etiqueta de privacidad**.
+3. En **Información de la revisión de la app**: correo y contraseña de la
+   cuenta de revisión (G4) y las notas al revisor que te deja Claude.
+4. **Añadir para revisión** › **Enviar a revisión de App Review**.
+
+Cuando esté publicada, Claude lanza **«Avisar novedad»** («RWAdar ya está en
+la App Store»).
+
+---
+
+## Si algo sale mal
+
+| Pasa esto | Haz esto |
+|---|---|
+| Google rechaza la verificación de identidad | No pagues otra vez. Captura del mensaje a Claude. |
+| No tengo ningún Android para verificar | Cualquiera prestado sirve unos minutos; si no hay forma, díselo a Claude. |
+| No llego a 12 probadores | Pide ayuda en el Instagram de RWAdar o a Hausera; los 14 días empiezan a contar cuando hay 12. |
+| Apple no me deja inscribirme desde la app | Prueba en la web: <https://developer.apple.com/programs/enroll/> |
+| Perdí un archivo `.p8` | Se revoca y se crea otro (A4); avisa a Claude. |
+| Apple rechaza la app | Pásale a Claude el mensaje de *Resolution Center*: casi siempre se arregla y se reenvía. |
 
 ---
 
 ## Fuentes oficiales (leídas el 02/12/2026)
 
-- Google Play · requisitos de prueba para cuentas personales nuevas (12
-  probadores, 14 días): <https://support.google.com/googleplay/android-developer/answer/14151465>
-- Google Play · requisitos de Play Console (tipo de cuenta, verificación del
-  dispositivo Android): <https://support.google.com/googleplay/android-developer/answer/10788890>
-- Google Play · declaración de funciones financieras (todas las apps):
-  <https://support.google.com/googleplay/android-developer/answer/13849271>
-- Google Play · estado de comerciante (DSA): <https://support.google.com/googleplay/android-developer/answer/17594752>
-- Google Play · alta y verificación de la cuenta: <https://support.google.com/googleplay/android-developer/answer/6112435>
-- Google Play · borrado de la cuenta (dentro de la app y por web): <https://support.google.com/googleplay/android-developer/answer/13327111>
-- Android · verificación de desarrolladores (también fuera de Play):
-  <https://developer.android.com/developer-verification>
-- Apple · inscripción en el Developer Program y cuota:
-  <https://developer.apple.com/programs/enroll/>
-- Apple · estado de comerciante en la UE (DSA): App Store Connect Help ›
-  *Manage compliance information* › *Digital Services Act*
-- Apple · normas de revisión (4.2, 5.1.1): <https://developer.apple.com/app-store/review/guidelines/>
+- Google Play · prueba con 12 probadores durante 14 días: <https://support.google.com/googleplay/android-developer/answer/14151465>
+- Google Play · requisitos de la cuenta (tipo de cuenta, Android): <https://support.google.com/googleplay/android-developer/answer/10788890>
+- Google Play · alta y verificación: <https://support.google.com/googleplay/android-developer/answer/6112435>
+- Google Play · funciones financieras: <https://support.google.com/googleplay/android-developer/answer/13849271>
+- Google Play · comerciante (DSA): <https://support.google.com/googleplay/android-developer/answer/17594752>
+- Google Play · borrado de la cuenta: <https://support.google.com/googleplay/android-developer/answer/13327111>
+- Android · registro de desarrolladores (también fuera de Play): <https://developer.android.com/developer-verification>
+- Apple · inscripción y cuota: <https://developer.apple.com/programs/enroll/>
+- Apple · normas de revisión: <https://developer.apple.com/app-store/review/guidelines/>
