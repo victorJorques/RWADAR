@@ -185,7 +185,7 @@
       b.setAttribute('aria-pressed', String(ofertaElegida === of.slug));
       const pct = modelo.porcentaje(of.rentabilidad, idioma(), 2), fecha = modelo.fechaCorta(of.fecha, idioma());
       b.append(el('span', 'ci-chip-nom', of.nombre), el('span', 'ci-chip-pct', pct), el('span', 'ci-chip-fecha', fecha));
-      if (of.enDolares) b.append(el('span', 'ci-chip-usd', t('en dólares')));
+      if (of.marcaMoneda || of.enDolares) b.append(el('span', 'ci-chip-usd', t(of.marcaMoneda || 'en dólares')));
       b.setAttribute('aria-label', modelo.etiquetaOferta(of, idioma()));
       const a = el('a', 'ci-ficha', t('Ficha'));
       a.href = of.ficha; a.dataset.perfilOferta = of.slug;

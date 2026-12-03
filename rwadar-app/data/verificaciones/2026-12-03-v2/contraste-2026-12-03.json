@@ -1,0 +1,126 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-03",
+  "etiqueta": "2026-12-03",
+  "revisionAnterior": "c298f792-d94a-9050-f33f-6cc6a5a87ded",
+  "revisionNueva": "e948f56c-1240-c5f9-32c6-e03d2dcba7a8",
+  "decision": "Orden de la dirección del 03/12/2026: «que Cartagena 16 diga en primera plana de todo tanto ofertas como en hausera en plataformas. Actualiza todas las ofertas plataformas noticias y gráfico». Entra lo de la investigación del día que pasa sus fuentes primarias leídas hoy; se releen las ofertas cuyas cifras se movieron según el vigía y se dejan leer; el radar se comprueba entero. Cartagena 16 queda idéntica y la primera; Hausera, idéntica.",
+  "archivos": {
+    "altas.json": "3d24a6cf3f8fabc4ce73c3e3f20ae1d9991eb7df51e81d48c402eff70021f31c",
+    "radar-contraste-2026-12-03.json": "82f47dc1f4b1a4dcb21981b5afc306f54f1722fbf148294b0bdbc034b8c1ee90",
+    "cambios-radar.json": "5e8cf3bff5091d42c1d051a55fd96071c5d9438945bb6bfc00f6cef9d281de61",
+    "fuentes/lecturas-ofertas.json": "ff13d2321b5e59f034a377d200ba1ffeafc7776aa24934e0614e24982a3f77b5",
+    "fuentes/lecturas-plataformas-2.json": "a132dc2d3f7ddb9f4a68272f06aa528d78f79517bcf84c69dab2c7ec64e378c0",
+    "fuentes/lecturas-plataformas.json": "cd3534035832d10a3c0295df1203f48d012bf7bf8f3eab67ca1698cc674e5a53",
+    "fuentes/lecturas-radar.json": "948fee334d1e8c809ec3dc48684c4bd99a99dacd9ad1d97df305517317e33625",
+    "fuentes/lecturas-spiko.json": "b5b8bc9a662b978866fd815bc734053a435e089f21d79bced038fd09356a84c1"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "alpaca",
+      "sharegain",
+      "stokr",
+      "plume",
+      "bitwise-onchain",
+      "redstone",
+      "brickken",
+      "hokenfi",
+      "tokenone"
+    ],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "mufg-realty-token-kioicho",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-letras-del-tesoro-libra"
+  ],
+  "retiradas": [],
+  "cambiosRadar": [
+    "chinaamc-hk",
+    "panthertrade",
+    "nexbridge",
+    "courtyard"
+  ],
+  "lecturasNoValidas": [
+    {
+      "id": "liqi-mtginc",
+      "url": "https://tokens.liqi.com.br/tokens/MTGINC?tranche=MTGINCUNQ18",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "liqi-pedu",
+      "url": "https://tokens.liqi.com.br/tokens/PEDU?tranche=PEDUUNQ09",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "liqi-psales",
+      "url": "https://tokens.liqi.com.br/tokens/PSALES01?tranche=PSALES01UNQ06",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "liqi-recon",
+      "url": "https://tokens.liqi.com.br/tokens/RECON1?tranche=RECON1SR01",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "liqi-sc",
+      "url": "https://tokens.liqi.com.br/tokens/SC?tranche=SCUNQ21",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "liqi-tokens",
+      "url": "https://tokens.liqi.com.br/tokens",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "midas-mtbill",
+      "url": "https://midas.app/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "fca-sharegain",
+      "url": "https://register.fca.org.uk/s/firm?id=001b000003rXuMpAAK",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "binance-rwa-anuncio",
+      "url": "https://www.binance.com/en/support/announcement/detail/a083ee130bf34f3cb36d00364a8e3351",
+      "http": 405,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "mb-oferta",
+      "url": "https://www.mercadobitcoin.com.br/oferta-publica",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-courtyard-web",
+      "url": "https://courtyard.io/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "cnmv-spiko-finance-5325-servicios",
+      "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&vista=17&lang=es",
+      "http": 400,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 30,
+    "secundario": 13,
+    "en_camino": 5
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-03T09:40:15Z – 2026-12-03T09:40:18Z"
+}

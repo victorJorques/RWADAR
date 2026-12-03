@@ -1,0 +1,283 @@
+Products
+Developers
+Institutional
+Asset Issuers
+News
+Company
+CONTACT US
+Products
+Developers
+Institutional
+Asset Issuers
+News
+Company
+CONTACT US
+The Infrastructure for
+Onchain Finance
+
+RedStone powers 24/7 oracle data, risk intelligence, and instant liquidity for tokenized real-world assets.
+
+Speak with our team
+Get 24/7 data now
+Total value secured
+$9B+
+Clients
+200+
+Blockchain networks integrated
+110+
+Assets priced
+1,300+
+ISO/IEC 27001:2022
+ISO Certified
+RedStone in the media
+
+Coverage in the financial and digital asset press.
+
+‹
+›
+The Block
+Stripe-backed Tempo taps RedStone as data oracle for global payments network
+FINTECH.TV
+RedStone COO [persona] on the future of oracles
+CoinDesk
+Securitize and RedStone pilot a Trusted Single Source Oracle to secure tokenized fund NAVs
+Investing.com
+Nasdaq makes push to launch trading of tokenized securities
+Reuters
+Yield-bearing crypto assets poised to grow after regulatory clarity
+Yahoo Finance
+RedStone Settle gives NYLIM's $838B tokenized bond fund instant onchain exits
+Securities Finance Times
+Securities Finance Times
+RedStone Oracles adds instant liquidity layer for RWA collateral
+Cointelegraph
+RedStone launches Stellar price feeds for DeFi infrastructure
+As featured in Reuters · Forbes · Yahoo Finance · Barron's · Axios · The Banker · The Economic Times · TheStreet · Investing.com · CoinDesk · The Block · Cointelegraph · Securities Finance Times · FINTECH.TV
+What our partners say
+“Our partnership with RedStone allows us to not only transact with tokenized securities onchain, but also integrate them into existing DeFi infrastructure and develop entirely new DeFi primitives, marrying traditional finance giants and crypto native applications.”
+[persona]
+Co-founder and CEO, Securitize
+“That's why institutions like Goldman Sachs, BNP Paribas, and HSBC use Canton at scale—because no other network meets their standards for data permissioning, asset control, and compliance. We're excited to work with RedStone to bridge the gap between traditional finance and crypto-native innovation.”
+[persona]
+Co-founder and Head of Network Strategy, Digital Asset (Canton)
+“What turns that early interest into real adoption is the ecosystem around issuance: pricing, liquidity, and the DeFi rails. That's the difference between value that sits on a network and value that moves. RedStone has been a key part of building that out with us.”
+[persona]
+Chief Business Officer, Stellar Development Foundation
+“We see tokenization as a way to put traditional investment strategies into the hands of on-chain builders. With HYBOND, we want to broaden the range of financial products those builders can create around professionally managed bond exposure, and RedStone provides the verifiable valuation data they need to bring them to market.”
+[persona]
+Founder and CEO, OpenEden
+“We are excited to have RedStone providing real-time FX data on Tempo. Reliable currency pricing is foundational for the global payment use cases being built on the network.”
+[persona]
+GTM, Tempo
+Three products, one integration
+
+Integrate RedStone once and every product is available, so you never re-platform as your asset moves into new markets.
+
+Market Data
+
+NAV and market pricing for any asset across 110+ networks, with continuous Proof of Reserve. Every price is independently sourced, validated and signed before delivery.
+
+First
+oracle to publish NAV onchain for BlackRock's BUIDL fund, with Securitize
+
+$1.5B+
+traded across 12 perpetual futures markets on Hyperliquid, priced by RedStone
+
+Explore Market Data
+Instant liquidity
+
+Holders redeem and lenders liquidate at T+0. Verified liquidity providers pay out in stablecoins and carry the redemption period on their own balance sheet.
+
+Instant
+New York Life Investments' tokenized HYB fund, now live as collateral on Morpho
+
+$500M+
+in liquidation value recaptured for lending markets, supporting 5 to 10% more borrowing capacity
+
+Explore Instant liquidity
+Risk Intelligence
+
+Independent Credora ratings on an A+ to D scale, and continuous risk intelligence across tokenized funds, markets and vaults.
+
+$307M to $1.39B
+Spark Savings USDT vault TVL in three months after its Credora rating
+
+$10B+
+in assets rated by Credora, across 100+ products
+
+Explore Risk Intelligence
+Latest from RedStone
+
+Announcements, and conversations with the institutions building onchain on The RedStone Podcast.
+
+RedStone Joins the DTC Digital Assets Solutions Industry Working Group
+Nov 5, 2026
+NEWS
+RedStone Brings Price Feeds and Rapid Settlement to Hadron by Tether
+Oct 27, 2026
+PODCAST
+The RedStone Podcast Ep18: Austin Campbell (ZK Consulting) on Why Tokenization Takes Decades
+Oct 27, 2026
+PODCAST
+The RedStone Podcast Ep17: Simon Letort (Canton) on Building Compliance Into the Chain
+Oct 23, 2026
+PODCAST
+The RedStone Podcast Ep16: Anna Wroblewska (Dinari) on Why the Token Must Mirror the Share
+Oct 21, 2026
+PODCAST
+The RedStone Podcast Ep15: Todd McDonald (R3) on Packaging Real-World Yield for DeFi
+Dec 1, 2026
+EDUCATION
+Independent NAV Feeds: What They Are and What They Verify
+Nov 25, 2026
+EDUCATION
+From Usable to Used: What It Takes to Put Stellar’s Tokenized Assets to Work
+What tokenized assets need to work onchain
+
+Issuance puts an asset onchain. To be borrowed against, traded or used as collateral, it needs three things issuance alone does not provide.
+
+A price the market trusts
+
+Smart contracts need NAV and pricing data to interact with an asset, and lending markets need it to accept the asset as collateral. Without it, an asset can only be held.
+
+An independent risk rating
+
+Offchain, assets come with a credit rating and a track record. Onchain, most don't. Allocators, risk managers and lending markets won't fund what they can't assess.
+
+Instant liquidity
+
+Redemptions on tokenized funds take anywhere from T+1 to six months, while onchain lending liquidates in seconds. That mismatch leaves more than $30B of tokenized assets idle.
+
+See how a tokenized asset becomes eligible collateral with RedStone's zero mispricing track record.
+Speak with our team
+Case studies
+All case studies
+
+How issuers, networks and lending markets use RedStone in production.
+
+Market Data
+
+Securitize
+
+A trusted single source oracle publishing fund net asset value onchain, starting with BlackRock's BUIDL, then extended across Securitize's tokenized products.
+
+First
+Onchain oracle for BlackRock's BUIDL
+Read the case study
+
+Risk Intelligence
+
+Morpho
+
+Oracle coverage from day one on every Morpho deployment, with Credora ratings alongside it, so curators have both the valuation and the underwriting in one place.
+
+Day one
+On each Morpho deployment since Blue launched
+Read the case study
+
+Capital Efficiency
+
+Stellar
+
+Price oracles across the Stellar ecosystem, extended into real-world asset coverage for the issuers already there, and renewed this year.
+
+Main provider
+Oracle coverage across the Stellar ecosystem
+Read the case study
+RedStone research
+October 2026
+Tokenized Stocks Report 2026
+
+A comprehensive analysis of tokenized equities: market structure, regulatory frameworks, issuance platforms, and the infrastructure enabling 24/7 trading of traditional securities onchain.
+
+Read the report
+tokenized stocks analyzed
+50+
+issuance platforms
+12
+market cap tracked
+$500M+
+Institutional Bites
+
+Our newsletter for institutional onchain finance, in your inbox.
+
+Subscribe
+TokenizeThis
+Explore TokenizeThis
+
+RedStone runs New York's flagship conference for tokenized finance.
+
+Attendees include Securitize, DTCC, Citi, WisdomTree, Hamilton Lane, Galaxy, Fidelity, Northern Trust, Invesco and Apollo.
+
+Cannes
+
+TokenizeThis expands to Europe. Join institutional leaders and DeFi builders at our Cannes edition during Consensus 2026.
+
+Tell us about your fund, asset or platform
+
+A member of our institutional team will respond directly.
+
+Inquiries route to institutional@redstone.finance.
+
+Name
+Work email
+Organization
+Project website
+Firm type
+Select
+Asset issuer
+Curator
+Chain
+Other
+What are you looking to accomplish?
+Submit inquiry
+
+The infrastructure for onchain finance.
+
+$RED Token
+Bug Bounty
+ISO/IEC 27001:2022 Certified
+PRODUCTS
+Product Stack
+Institutional
+Price Feeds
+Proof of Reserve
+Atom
+Bolt
+RedStone Live
+RedStone Settle
+COMPANY
+Clients
+Developers
+Docs
+Team
+Careers
+Security
+Contact
+Brand kit
+NEWS
+Blog
+Case Studies
+Reports
+RSS News feed
+SOCIALS
+Telegram
+X (Twitter)
+Discord
+YouTube
+GitHub
+LinkedIn
+
+© 2026 RedStone. All rights reserved.
+
+contact@redstone.finance
+Manage Cookies
+We Value Your Privacy
+
+RedStone uses cookies to enhance your experience with our blockchain oracle services. We process your data in accordance with GDPR requirements to provide personalized content and analyze our traffic.
+
+By clicking "Accept All", you consent to our use of cookies. Customize your preferences anytime.
+Learn more | Privacy Policy | Terms of Service
+CUSTOMIZE
+REJECT OPTIONAL
+ACCEPT ALL

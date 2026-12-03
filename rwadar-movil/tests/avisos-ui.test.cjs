@@ -520,7 +520,7 @@ test('campana: abrirla es verlos, el globo baja a 0 y los puntos «Sin leer» se
   for (const id of ['9', 'bienvenida']) {
     const aviso = nodos(lista).find((n) => n.props?.testID === `campanaAviso-${id}`);
     assert.ok(aviso, id);
-    assert.match(texto(aviso), /Sin leer/, id);
+    assert.match(texto(aviso), /Nuevo/, id);
   }
   assert.match(texto(lista), /2 fichas nuevas en el radar de RWAdar/);
   assert.match(texto(lista), /05\/11\/2026/);
@@ -535,7 +535,7 @@ test('campana: abrirla es verlos, el globo baja a 0 y los puntos «Sin leer» se
   campana = c.hook(p.estadoHook());
   assert.equal(campana.abierta, false);
   lista = c.lista(p.estadoHook());
-  assert.doesNotMatch(texto(lista), /Sin leer/);
+  assert.doesNotMatch(texto(lista), /Nuevo/);
   // Vacía, lo dice.
   assert.match(texto(c.lista({ avisos: [] })), /Aquí verás las fichas nuevas del radar/);
   p.h.desmontar(); c.h.desmontar();
@@ -1221,7 +1221,7 @@ test('la campana y su lista se renderizan también con React y react-native-web 
   assert.match(html, /¿No quieres estos avisos\? Desactívalos en Perfil o en los ajustes del móvil\./);
   assert.ok(html.lastIndexOf('¿No quieres estos avisos?') > html.lastIndexOf('Te damos la bienvenida'), 'debajo de la lista');
   assert.match(html, /01\/11\/2026/);
-  assert.equal((html.match(/Sin leer/g) || []).length, 1, 'solo el que estaba sin leer al abrir');
+  assert.equal((html.match(/>Nuevo</g) || []).length, 1, 'solo el que estaba sin leer al abrir');
   assert.equal((html.match(/>Abrir</g) || []).length, 2);
   assert.doesNotMatch(html, /Marcar como leídos|undefined/);
 });

@@ -70,7 +70,7 @@ export function ListaAvisos({ avisos = [], sinLeer = [], cargando = false, error
           <View key={aviso.id} style={[s.aviso, nuevo && s.avisoNuevo]} testID={`campanaAviso-${aviso.id}`}>
             <View style={[s.punto, !nuevo && s.puntoLeido]} accessible={false} />
             <View style={s.avisoCuerpo}>
-              {nuevo ? <Text style={s.sinLeer}>Sin leer</Text> : null}
+              {nuevo ? <Text style={s.sinLeer}>Nuevo</Text> : null}
               <Text style={s.avisoTitulo} accessibilityRole="header">{aviso.titulo}</Text>
               <Text style={s.avisoTexto}>{aviso.texto}</Text>
               <View style={s.avisoPie}>

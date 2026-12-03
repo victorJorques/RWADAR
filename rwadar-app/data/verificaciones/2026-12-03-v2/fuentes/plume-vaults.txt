@@ -1,0 +1,270 @@
+Access Denied
+Crypto assets on this website are not registered under the Securities Act of 1933, as amended (the “Act”). They are not offered nor sold in the U.S., to U.S. persons (as defined in Rule 902(k) of the Act), nor for the account or benefit of U.S. persons, nor in or to persons in other restricted jurisdictions. View Geo Restrictions
+
+Plume Morpho markets are now live on Ethereum! Access additional liquidity and amplify your RWA yield with one-click looping.
+
+Earn
+
+Loop
+
+Lend
+
+Borrow
+
+Portfolio
+
+More
+
+Search
+
+Ctrl
+
+K
+
+Earn
+
+Available on Ethereum, Solana, and other networks
+
+Currently up to 11.5% APY
+backed by real-world assets
+
+Access institutional assets once locked behind legacy systems.
+Now natively composable, transparent, and compliant.
+
+Connect wallet
+Explore vaults
+
+Audited by leading security firms
+
+How it works
+
+1
+
+Deposit stablecoins
+
+Start with USDC, USDT, and other stablecoins
+
+2
+
+Earn yield
+
+Yield accrues automatically as vault token price grows
+
+Up to 11.5% APY
+
+3
+
+Redeem anytime
+
+Choose instant, or standard for a lower fee
+
+Learn more
+
+Boost with Loop · Optional
+
+Automated leverage with an exit in one redemption period
+
+Up to 28.42% APY
+Integrated with Morpho, Pendle, Strata, and more
+Featured vaults
+BlackOpal LiquidStone II
+
+Private credit vault offering exposure to institutional-grade Brazilian credit card receivables, FX-hedged and short-dated.
+
+Vault APY
+
+11.02%
+
+Max Loop APY
+
+28.42%
+
+TVL
+
+$150.9M
+
+Networks
+
+FACTOR
+
+Net working capital financing backed by current receivables and other short-dated collateral, in partnership with Tradable and Deep Ocean Partners.
+
+Vault APY
+
+11.19%
+
+TVL
+
+$14M
+
+Networks
+
+Aerie x Plume USDC Core
+
+Lend USDC to earn yield paid by borrowers, with rates driven by market utilization.
+
+Total APY
+
+10.68%
+
+TVL
+
+$4.4M
+
+Networks
+
+All vaults
+$262M TVL
+Asset classes
+All networks
+Vault
+APY
+TVL
+Available networks
+
+BlackOpal LiquidStone II
+
+Payment financing
+
+11.02%
+
+$150.9M
+
++3
+
+FALX Structured Credit Facility
+
+Prime Brokerage Lending
+
+8.01%
+
+$16.2M
+
++2
+
+FACTOR
+
+Private Credit
+
+11.19%
+
+$14M
+
++2
+
+Plume PRIME
+
+Yield Bearing Stablecoin
+
+6.62%
+
+$12.2M
+
+Alpha
+
+Diversified Index
+
+9.89%
+
+$11.9M
+
++1
+
+AXI
+
+Private Credit
+
+11.5%
+
+$5.6M
+
+At capacity
+
+Treasury
+
+US Treasuries
+
+3.85%
+
+$4.7M
+
+AAA CLO
+
+ETF
+
+4.38%
+
+$1.6M
+
+Basis
+
+Crypto Basis
+
+0.97%
+
+$133.4K
+
+ACRDX
+
+Private Credit
+
+2.0%
+
+$100K
+
+Credit
+
+Private Credit
+
+8.0%
+
+$33.3K
+
+Plume ONyc
+
+6.68%
+
+$23.4K
+
+WisdomTree CRDYX
+
+Private Credit
+
+6.0%
+
+$14.4K
+
+Liquid Credit
+
+Diversified Index
+
+11.0%
+
+$218.82
+
+Partner vaults
+Institutional-grade vaults powered by Plume Vaults and distributed through leading exchanges, wallets, and financial platforms.
+
+Binance Wallet
+
+4 vaults
+
+$68.2M
+
+TVL
+
+Etherfi
+
+1 vault
+
+$35M
+
+TVL
+
+Bybit
+
+3 vaults
+
+$8.7M
+
+TVL

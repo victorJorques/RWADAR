@@ -1,0 +1,117 @@
+Use Cases
+Products
+Developers
+Company
+Insights
+Contact Us 
+NRI and Digital Asset Sign MOU on the Provision of Tokenized Real-World Assets Using the Canton Network
+ by Digital Asset December 2, 2026
+Share this article
+Collaboration aims to connect Japanese financial institutions to global on-chain markets through the Canton Network and NRI’s I-STAR capabilities 
+
+Tokyo, Dec 2, 2026 – Nomura Research Institute, Ltd. (“NRI”) and Digital Asset (Switzerland) GmbH (“DA”) today announced they have signed a memorandum of understanding (MOU) regarding a non-exclusive partnership to provide Japanese financial institutions with access to tokenized real-world assets (RWAs) on the Canton Network.
+
+Under the MOU, NRI and DA will collaborate on the following initiatives for financial institutions across Japan's financial ecosystem:
+
+Exploring business opportunities leveraging tokenized Japanese government bonds (JGBs), tokenized deposits, and other RWA use cases
+Supporting the onboarding of Japanese financial institutions to the Canton Network
+
+Access to RWA trading on an open, global blockchain network could help Japanese financial institutions connect with overseas markets and counterparties and expand their revenue opportunities by tapping into emerging sources of digital asset liquidity.
+
+NRI will leverage its deep business knowledge of Japan's financial industry, its systems integration expertise, and the capabilities of I-STAR, its existing back-office solution, to support financial institutions from evaluating these use cases through to production deployment.
+
+As part of the MOU, NRI is exploring connectivity between the Canton Network and I-STAR, as well as the development and offering of I-STAR/TZ, a new service designed to manage the settlement of RWAs on blockchain networks while minimizing the impact on financial institutions' existing systems. NRI and DA will jointly explore the technical approach and timeline toward productization of these initiatives.
+
+“Together with Digital Asset, a leading innovator in blockchain and digital assets across the U.S. and APAC, we aim to help Japanese financial institutions adopt real-world assets on the Canton Network. By combining NRI’s systems integration expertise and I-STAR platform with Canton’s infrastructure, we believe we can leverage the strengths of both companies to deliver new value to Japan’s financial markets and help clients move from experimentation to execution.” – [persona], Division Manager Capital Markets & Wealth Management Solutions Division, NRI
+
+“Over the past year, we’ve seen real progress as we’ve worked to bring privacy-enabled, compliant on-chain infrastructure to Japan, including JGBs moving on-chain as collateral and a growing set of other use cases. NRI is a trusted technology leader in the region, and this partnership will help us deepen our presence in Japan and accelerate meaningful activity on Canton.” – [persona], CEO and Co-Founder of Digital Asset
+
+FAQ:
+
+Q: What are tokenized real-world assets (RWAs)?
+
+A: Tokenized real-world assets (RWAs) are digital representations of existing assets, such as government bonds, corporate bonds, equities, and funds, issued or recorded on blockchain networks. Tokenization can enable new approaches to asset transfers, settlement, financing, and collateral management.
+
+Q: What is the Canton Network?
+
+A: The Canton Network is a blockchain network developed under the leadership of Digital Asset Holdings and designed specifically for institutional finance. It enables financial applications, assets, and market participants to interact while maintaining the privacy and control required by regulated financial institutions.
+
+For more information, visit www.canton.network.
+
+Q: What is I-STAR?
+
+A: I-STAR is NRI’s suite of solutions for wholesale securities back-office operations. It supports key functions including trade confirmation management, settlement, securities and cash balance management, accounting, and external reporting.
+
+For more information, visit www.nri.com/en/service/solution/i_star_core.html.
+
+Q: What is I-STAR/TZ?
+
+A: I-STAR/TZ is a proposed service being considered by NRI to support the settlement of tokenized real-world assets on blockchain networks. It is intended to operate alongside I-STAR or independently, with the aim of minimizing the impact on financial institutions’ existing systems.
+
+About Nomura Research Institute, Ltd.
+
+Nomura Research Institute, Ltd. (“NRI”) was founded in 1965, NRI is a leading global provider of consulting services and system solutions, including management consulting, system integration, and IT management and solutions for the financial, manufacturing, retail and service industries. Clients from all layers of these individual industries partner with NRI to tap NRI’s research expertise and innovative solutions across the organization to expand businesses, design corporate structures and create new business strategies. NRI Group today brings together over 16,000 professionals across 16 countries and regions, including major hubs such as New York, London, Tokyo, Hong Kong, Singapore, and Sydney. NRI reported annual revenues exceeding 815 billion yen for the fiscal year ended March 2026 and is rated “A” by S&P Global Ratings Japan. For more information, visit https://www.nri.com/en
+
+About Digital Asset
+
+Digital Asset is a leading innovator in blockchain technology, transforming traditional and digital financial markets with privacy-enabled solutions that improve capital flow and create a more efficient, fair, and resilient global system. As the creator of the Canton Network, the only public layer one blockchain with privacy, and a founding member of its Canton Foundation, Digital Asset has been a pioneer of this open, secure, and interoperable infrastructure. Founded in 2014, Digital Asset is committed to reshaping the future of finance by enabling real-time efficiencies, 24/7 global transactions, and unlocking the full potential of cryptocurrencies, digital assets, and the continued convergence of decentralized and traditional finance.
+
+About Canton Network
+
+Canton Network is an open blockchain network designed for financial markets, governed by the independent non-profit Canton Foundation. It allows for the connection of different applications, assets, and participants while enabling the sharing of only necessary information between transaction parties, aiming to balance the privacy and control required by regulated financial institutions.
+
+Keep Reading
+November 10, 2026
+Strategic Collaboration toward Accelerating the On-Chain Transformation of Real World Assets Transactions
+Digital Asset
+November 5, 2026
+OpenAssets and Digital Asset Partner to Modernize Capital Markets Infrastructure
+Digital Asset
+August 21, 2026
+American Idea Foundation and Digital Asset Partner to Launch First-of-its-Kind RISE Benefit Distribution Pilot on Canton
+Digital Asset
+Use cases
+
+
+Asset Tokenization
+Collateral Mobility
+Onchain payments
+Wallets & Custody
+Products
+
+
+DA Covalidation
+DA Registry
+Resources
+
+
+Insights
+Developers
+Training & certification
+Build, Connect, Scale
+Media resources
+Support portal
+DA Status Page
+Company
+
+
+About us
+Newsroom
+Careers
+Trust center
+Partners
+Contact us
+Brand & Trademark
+  
+Copyright © 2026 Digital Asset · All rights reserved · 
+Phishing warning
+ · 
+Responsible disclosure
+ · 
+Email disclaimer
+ · 
+Privacy Policy
+ · 
+Disclosure
+ · 
+Unsubscribe

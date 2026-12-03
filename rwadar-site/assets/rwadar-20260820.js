@@ -2221,7 +2221,7 @@ function tarjetaInicioHtml(o,i,seleccion){
  /* Todas las tarjetas con los mismos dos datos que la lista de Ofertas (21/11/2026): el mínimo y si se contrata desde España. */
  const dc=datosCortosOferta(o,resumenEditorialOferta(o)),noEsp=estadoVigenciaLocal(o).clase!=='caducado'&&noDisponiblePais(o);
  return '<li class="rel-tarjeta rel-nueva"><article aria-labelledby="'+id+'">'+
-  (img?'<div class="rel-tarjeta-img"><img data-src="'+escHtml(img.src)+'" alt="'+escHtml(img.alt)+'"'+respaldoImagen(img)+' width="640" height="440" loading="lazy" decoding="async"></div>':'')+
+  (img?'<div class="rel-tarjeta-img"><img data-src="'+escHtml(img.src)+'" alt="'+escHtml(img.alt)+'"'+respaldoImagen(img)+' lang="es" width="640" height="440" loading="lazy" decoding="async"></div>':'')+
   '<div class="rel-tarjeta-cuerpo"><p class="rel-nueva-meta">'+(typeof OFERTA_DESTACADA!=='undefined'&&o.slug===OFERTA_DESTACADA.slug?'<span class="etq etq-destacada">Destacada</span>':'')+(nueva?'<span class="etq etq-ok">Nueva</span>':'')+(sel?'<span class="etq ini-etq-cinco">Pasa las 5 comprobaciones</span>':'')+'</p>'+
   '<h3 id="'+id+'" lang="es" translate="no"><button class="rel-nueva-abrir" type="button" data-perfil-oferta="'+escHtml(o.slug)+'"><span>'+escHtml(t)+'</span></button></h3>'+
   '<p class="rel-tarjeta-plat"><span translate="no" lang="es">'+escHtml(o.plataformaNombre||'')+'</span>'+(img&&img.lugar?' · '+lugarTarjetaHtml(img.lugar):'')+'</p>'+
@@ -2888,7 +2888,7 @@ function tarjetaOfertaLocal(o,{secundario=false,nivel=3}={}){
  const noEspana=estado.clase!=='caducado'&&noDisponiblePais(o);
  const cat=Object.hasOwn(CATMETA,o.categoria)?catClase({cat:o.categoria}):'';
  return '<article class="emi escaparate-oferta'+cat+(secundario?' escaparate-oferta-secundaria':'')+'">'+
-  '<div class="escaparate-imagen"><img src="'+escHtml(imagen.src)+'" alt="'+escHtml(imagen.alt)+'"'+respaldoImagen(imagen)+' loading="lazy" decoding="async" width="640" height="440">'+botonGuardarOferta(o)+'</div>'+
+  '<div class="escaparate-imagen"><img src="'+escHtml(imagen.src)+'" alt="'+escHtml(imagen.alt)+'"'+respaldoImagen(imagen)+' lang="es" loading="lazy" decoding="async" width="640" height="440">'+botonGuardarOferta(o)+'</div>'+
   '<div class="escaparate-cuerpo">'+
    (o.patrocinada||nueva?'<p class="escaparate-marcas">'+(o.patrocinada?'<span class="escaparate-patrocinada">Patrocinada</span>':'')+
     (nueva?'<span class="etq etq-ok emi-nueva">Nueva</span>':'')+'</p>':'')+
@@ -2932,7 +2932,7 @@ function filaSecundariaLocal(o){
  const ultima=metricasOfertaLocal(o).find(x=>/ultima operacion/i.test(normalizaBuscaLocal(x.etiqueta)));
  const urlMercado=urlHttps(o.urlMercado),urlFicha=urlHttps(o.url),url=urlMercado||urlFicha;
  return '<article class="escaparate-sec-fila"><div class="escaparate-sec-imagen"><img src="'+escHtml(imagen.src)+'" alt="'+
-  escHtml(imagen.alt)+'"'+respaldoImagen(imagen)+' loading="lazy" decoding="async" width="640" height="440"></div><div class="escaparate-sec-contenido">'+
+  escHtml(imagen.alt)+'"'+respaldoImagen(imagen)+' lang="es" loading="lazy" decoding="async" width="640" height="440"></div><div class="escaparate-sec-contenido">'+
   '<div class="escaparate-sec-meta"><b>'+escHtml(o.plataformaNombre)+'</b><span class="escaparate-estado '+estado.clase+'">'+escHtml(estado.texto)+'</span></div>'+
   '<h4>'+escHtml(o.titulo)+'</h4><div class="escaparate-sec-cifras"><span><b>'+escHtml(rentabilidad)+'</b><small>Rentabilidad ajustada</small></span>'+
   '<span><b>'+escHtml(precio)+'</b><small>Precio observado</small></span></div>'+
@@ -3053,7 +3053,7 @@ function abrirDetalleOfertaLocal(slug){
   (avisos.length?'<section class="escaparate-dialogo-seccion" aria-labelledby="detalleAvisosTit"><h3 id="detalleAvisosTit">Avisos de esta oferta</h3><ul class="escaparate-dialogo-avisos">'+
    avisos.map(x=>'<li>'+escHtml(x)+'</li>').join('')+'</ul></section>':'')+
   '<div class="escaparate-dialogo-imagen"><img src="'+escHtml(imagen.src)+'" alt="'+
-   escHtml(imagen.alt)+'"'+respaldoImagen(imagen)+' width="960" height="540" decoding="async"></div><p class="nota-ilustrativa">Imágenes ilustrativas, no fotos del activo</p>'+
+   escHtml(imagen.alt)+'"'+respaldoImagen(imagen)+' lang="es" width="960" height="540" decoding="async"></div><p class="nota-ilustrativa">Imágenes ilustrativas, no fotos del activo</p>'+
   '<section class="escaparate-dialogo-seccion escaparate-antes-fuente"><h3>Antes de invertir</h3><ul><li>Puedes perder parte o todo lo que inviertas.</li><li>La salida depende del contrato y puede requerir compradores.</li><li>Comprueba quién custodia el activo y quién responde.</li><li>El registro de una empresa no cubre todos sus productos.</li></ul></section>'+
   /* Un div, no un footer: la regla global de footer lo ocultaba en el móvil. */
   '<div class="escaparate-dialogo-pie"><p>No es una recomendación de inversión. RWAdar no vende ni recibe tu dinero: confirma las condiciones con el proveedor.</p><div>'+enlaces+'</div></div>'+
@@ -5363,8 +5363,9 @@ const Cuenta = (function(){
   return {id:f.id,titulo,texto:cuerpo,enlace,fecha:valida?new Date(f.creado_el):null};
  }
  /* La lista se pinta en la cuenta (#pfBandeja) y en el diálogo de la campana
-    (#avisosDialogoLista). Un aviso sin leer lleva un punto y «Sin leer» para
-    el lector de pantalla. Sin botón de «Marcar como leídos» (21/11/2026): en
+    (#avisosDialogoLista). Un aviso nuevo lleva un punto y «Nuevo» para el
+    lector de pantalla (RWA-06, 03/12/2026: antes decía «Sin leer» aunque
+    la campana ya los daba por vistos al abrir el diálogo). Sin botón de «Marcar como leídos» (21/11/2026): en
     el diálogo, abrirlo ya es verlos; en la cuenta, se dan por vistos cuando la
     lista lleva 1,5 s en pantalla (vigilarBandejaPerfil). */
  function pintarBandeja(){
@@ -5381,7 +5382,7 @@ const Cuenta = (function(){
    :!lista?'<p class="perfil-nota" role="status">Cargando tus avisos…</p>'
    :!lista.length?'<p class="perfil-nota">Aquí verás la bienvenida y los anuncios de RWAdar.</p>'
    :'<ul class="bandeja-avisos">'+lista.map(a=>{const nuevo=!leidos.has(a.id);
-     return '<li'+(nuevo?' class="nuevo"':'')+'>'+(nuevo?'<span class="bandeja-punto" aria-hidden="true"></span><span class="solo-lector">Sin leer</span> ':'')+
+     return '<li'+(nuevo?' class="nuevo"':'')+'>'+(nuevo?'<span class="bandeja-punto" aria-hidden="true"></span><span class="solo-lector">Nuevo</span> ':'')+
      '<b>'+esc(a.titulo)+'</b><p>'+esc(a.texto)+'</p>'+
      (a.fecha?'<time datetime="'+iso(a.fecha)+'">'+dia(a.fecha)+'</time>':'')+
      (a.enlace?' <a href="'+esc(a.enlace)+'" aria-label="'+esc('Abrir '+a.titulo)+'">Abrir</a>':'')+'</li>';}).join('')+'</ul>';
@@ -6429,7 +6430,7 @@ const Cuenta = (function(){
    :!l?'<p class="perfil-nota" role="status">Cargando los avisos…</p>'
    :!l.length?'<p class="perfil-nota">Aquí verás las fichas nuevas del radar y las novedades de RWAdar.</p>'
    :'<ul class="bandeja-avisos">'+l.map(a=>{const n=nuevo(a);
-     return '<li'+(n?' class="nuevo"':'')+'>'+(n?'<span class="bandeja-punto" aria-hidden="true"></span><span class="solo-lector">Sin leer</span> ':'')+
+     return '<li'+(n?' class="nuevo"':'')+'>'+(n?'<span class="bandeja-punto" aria-hidden="true"></span><span class="solo-lector">Nuevo</span> ':'')+
      '<b>'+esc(a.titulo)+'</b><p>'+esc(a.texto)+'</p>'+
      (a.fecha?'<time datetime="'+iso(a.fecha)+'">'+dia(a.fecha)+'</time>':'')+
      (a.enlace?' <a href="'+esc(a.enlace)+'" aria-label="'+esc('Abrir '+a.titulo)+'">Abrir</a>':'')+'</li>';}).join('')+'</ul>');

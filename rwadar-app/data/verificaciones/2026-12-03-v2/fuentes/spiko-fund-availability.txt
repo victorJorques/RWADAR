@@ -1,0 +1,107 @@
+Skip to main content
+Products
+Spiko Direct
+Spiko Embedded
+API Reference
+Search
+K
+OUR PRODUCTS
+Overview
+Spiko T-Bills
+Spiko Smart Cash
+Spiko Cash & Carry
+Fund Availability
+Onboarding Restrictions
+ACCOUNT MANAGEMENT
+Account creation
+Multi-User Access Management
+Deposits and Withdrawals
+Currency Exchange
+Accounting and Tax Treatment
+TOKENIZATION
+Explaining Tokenization
+Transfers & Redemptions
+Addresses
+Security Audits
+NAV Data Feed
+LEGAL
+Legal Notice
+Regulatory Information
+Terms of Use
+Privacy Policy
+Our products
+Fund Availability
+Fund Availability
+
+The Spiko UCITS funds are authorized by the French Financial Markets Authority (AMF). They can be distributed in France and, through the UCITS marketing passport, in every other country of the European Economic Area (EEA) where the share class has been registered. Outside the EEA, they can be distributed only where they are recognized under the local regime: in the United Kingdom, Smart Cash is recognized by the Financial Conduct Authority (FCA) under the Overseas Funds Regime (OFR).
+
+The table below lists, for each country, the funds that can be distributed there. The Smart Cash column covers all four share classes: Spiko Euro, Spiko Dollar, Spiko Pound and Spiko Swiss Franc.
+
+COUNTRY	SMART CASH	T-BILLS EURO	T-BILLS DOLLAR	T-BILLS POUND
+🇦🇹 Austria	✅	✅	✅	❌
+🇧🇬 Bulgaria	✅	✅	✅	❌
+🇭🇷 Croatia	✅	✅	✅	❌
+🇨🇾 Cyprus	✅	✅	✅	❌
+🇨🇿 Czech Republic	✅	✅	✅	❌
+🇩🇰 Denmark	✅	✅	✅	❌
+🇪🇪 Estonia	✅	✅	✅	❌
+🇫🇮 Finland	✅	✅	✅	❌
+🇫🇷 France	✅	✅	✅	✅
+🇩🇪 Germany	✅	✅	✅	❌
+🇬🇷 Greece	✅	✅	✅	❌
+🇭🇺 Hungary	✅	✅	✅	❌
+🇮🇸 Iceland	✅	✅	✅	❌
+🇮🇪 Ireland	✅	✅	✅	❌
+🇮🇹 Italy	✅	✅	✅	❌
+🇱🇻 Latvia	✅	✅	✅	❌
+🇱🇮 Liechtenstein	✅	✅	✅	❌
+🇱🇹 Lithuania	✅	✅	✅	❌
+🇱🇺 Luxembourg	✅	✅	✅	❌
+🇲🇹 Malta	✅	✅	✅	❌
+🇳🇱 Netherlands	✅	✅	✅	❌
+🇳🇴 Norway	✅	✅	✅	❌
+🇵🇱 Poland	✅	✅	✅	❌
+🇵🇹 Portugal	✅	✅	✅	❌
+🇷🇴 Romania	✅	✅	✅	❌
+🇸🇰 Slovakia	✅	✅	✅	❌
+🇸🇮 Slovenia	✅	✅	✅	❌
+🇪🇸 Spain	✅	✅	✅	❌
+🇸🇪 Sweden	✅	✅	✅	❌
+🇬🇧 United Kingdom	✅	❌	❌	❌
+
+Last updated: November 26, 2026.
+
+BULGARIA
+
+The funds are registered for distribution in Bulgaria, but we do not currently onboard clients from Bulgaria, for AML reasons. See Onboarding Restrictions.
+
+REGISTRATIONS ARE PER SHARE CLASS
+
+When a fund is first registered in a country, all its existing share classes are covered. A share class created later needs its own registration before it can be distributed there, so availability can differ between share classes of the same fund.
+
+This page covers Spiko's UCITS funds (Smart Cash and T-Bills). Spiko Cash & Carry is a professional fund: contact us for its availability in your country.
+
+PREVIOUS
+Legal Documentation
+NEXT
+Onboarding Restrictions
+DOCUMENTATION
+Products
+Spiko Direct
+Spiko Embedded
+API Reference
+APIS
+Public API
+Investor API
+Distributor API
+LEGAL
+Legal notice
+Regulatory information
+Terms of use
+Privacy policy
+SPIKO
+spiko.io
+Spiko app
+Contact
+LinkedIn
+© 2026 Spiko. All rights reserved.

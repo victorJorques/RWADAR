@@ -33,7 +33,7 @@ const RECIENTES = [
     texto: 'Tu cuenta está confirmada y la Academy ya está desbloqueada: es gratis con tu cuenta.',
     enlace: 'https://rwadar.pages.dev/academy/', creado_el: '2026-11-01T10:00:00Z' },
 ];
-const SIN_LEER = '<span class="bandeja-punto" aria-hidden="true"></span><span class="solo-lector">Sin leer</span> ';
+const SIN_LEER = '<span class="bandeja-punto" aria-hidden="true"></span><span class="solo-lector">Nuevo</span> ';
 
 function entorno({ encendida = true, sesion = true, recientes = RECIENTES, falla = false, publicos = null, guardado = null } = {}) {
   const llamadas = [], nodos = new Map(), almacen = new Map(Object.entries(guardado || {}));

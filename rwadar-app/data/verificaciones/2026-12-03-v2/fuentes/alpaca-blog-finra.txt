@@ -1,0 +1,142 @@
+Trade
+Build
+Connect
+Developers
+Resources
+Sign in
+Contact Sales
+✕
+Alpaca Secures FINRA Approval to Custody and Clear Digital Asset Securities
+By [persona] • December 02, 2026
+
+FINRA approval lets Alpaca custody and clear digital asset securities, including tokenized stocks, the same way as any other asset class provided through Alpaca’s APIs
+
+FINRA has approved Alpaca Clearing’s continuing membership application (CMA), enabling Alpaca to custody, clear, and trade digital asset securities, including tokenized stocks, directly inside a regulated US brokerage framework. This marks a significant milestone for the industry as tokenization continues to gain momentum. Alpaca Clearing can now custody and clear digital asset securities, just as it does for other asset classes available through our Broker API and Trading API.
+
+Alpaca’s partners could clear and custody the underlying shares through Alpaca while the tokenized stocks sat elsewhere, adding operational complexity across accounts. Through this approval, Alpaca can hold both the tokenized stock and the underlying share within a single regulated brokerage framework at Alpaca Clearing. This reduces friction for partners while cutting the operational and settlement risk.
+
+What this unlocks for our broker partners and traders:
+
+Broker API: Our network of over 300 broker partners can offer tokenized stocks, subject to applicable regulatory requirements, to their end customers through the same infrastructure they already use for US and global stocks, options, crypto, and fixed income
+Trading API: Users will be able to hold and trade tokenized stocks alongside the rest of their portfolio, subject to applicable regulatory requirements
+
+Investors around the world will soon be able to trade tokenized stocks through partner platforms powered by Alpaca, or through Alpaca’s Trading API directly, knowing the full stack, from underlying share to the tokenized stock, is cleared and custodied in a FINRA-member framework.
+
+Built on infrastructure that is already running at scale
+
+Until today, Alpaca’s role in tokenization has centered on brokerage infrastructure for the underlying share. We provide custody, clearing, settlement, and movement of the underlying shares backing more than 90% of tokenized stocks, including for issuing partners like Binance, Bitget, Coinbase, Crypto.com, Gate, Ondo, and xStocks by Payward. 
+
+Instant Tokenization Network (ITN), which Alpaca launched in 2025, is a settlement and conversion layer that enables market makers and issuers to mint and redeem digital asset securities in kind, converting seamlessly between the tokenized ones and their underlying ones. As of November 2026, ITN has crossed $10 billion in cumulative minting and redemption volume. This volume reflects sustained institutional demand for in-kind conversion between traditional and tokenized stocks. Additionally, as of November 2026, our assets under custody (AUC) of underlying shares backing tokenized stocks surpassed $4 billion.
+
+We are also a member of multiple industry groups globally aiming to shape the interoperability and operating standards of onchain markets. We were among the first US broker-dealers live on DTCC’s Tokenization Service, sit on DTCC’s digital assets advisory council, are a member of the DTCC’s Industry Working Group, and were recently announced as a participant in the Issuer Sponsored Token Coalition formed by Bullish and Equiniti.
+
+This approval to clear and custody digital asset securities is our latest milestone in opening financial services to everyone on the planet.
+
+Contact Alpaca
+
+Interested in learning more about Alpaca’s tokenization infrastructure? For prospective partners, contact Alpaca’s Sales team at sales@alpaca.markets or complete our sales form.
+
+For existing partners, contact your Customer Success Manager or email customersuccess@alpaca.markets.
+
+Alpaca Securities LLC (dba “Alpaca Clearing”) is a wholly owned subsidiary of AlpacaDB, Inc.
+
+This communication does not constitute an offer, solicitation, or recommendation to buy or sell any security or tokenized asset, or to open a brokerage account, in any jurisdiction where the applicable Alpaca entity is not registered, licensed, or otherwise authorized to conduct business.
+
+Additional geographic restrictions may apply for tokenization services based on local regulatory requirements. Alpaca’s Instant Tokenization Network is owned and developed by AlpacaDB, Inc. Neither AlpacaDB, Inc. nor Alpaca Securities LLC issues tokenized assets or performs the tokenization of assets; tokenization is performed by third-party issuers, except with respect to DTC-tokenized securities entitlements converted through DTC’s Tokenization Service, where Alpaca provides brokerage, custody, clearing, and settlement services.
+
+Unless explicitly stated otherwise in the applicable offering materials, tokenized assets generally provide economic exposure to underlying securities rather than direct equity ownership in the underlying company. Accordingly, holders may not possess shareholder rights, including voting rights, dividend entitlements, or legal claims to the underlying shares or residual assets in the event of the underlying company’s liquidation or insolvency. DTCC-tokenized entitlements are the same security, with the same symbol and CUSIP, recorded on DTC’s books; rights for third-party-issued tokens depend on the issuer’s structure.
+
+Tokenized assets involve risk, including the possible loss of the entire investment. For more information, please review our Tokenization Risk Disclosure.
+
+Securities brokerage services are provided by Alpaca Clearing, member FINRA/SIPC, a wholly-owned subsidiary of AlpacaDB, Inc. Technology and services are offered by AlpacaDB, Inc.
+
+ Alpaca News,tokenization
+   
+ Previous Post : Alpaca Launches Prediction Markets for Paper Trading on Trading API   Next Post : Alpaca Brings UK Stocks and additional UCITS ETFs to Broker Partners Through the London Stock Exchange 
+
+The financial infrastructure platform for traders and businesses.
+
+Region:
+United States
+
+TRADE
+
+Trading API
+Alpaca Elite
+Agentic trading
+TradingView
+QuantConnect
+
+BUILD
+
+Broker API
+Agentic building
+Fintechs
+Broker-dealers
+Digital wallets
+Crypto exchanges
+Robo advisors
+Shariah compliant investing
+Tokenization platforms
+
+OFFERINGS
+
+US Stocks & ETFs
+Global Stocks
+Equity & Index Options
+Crypto
+IPOs
+Fixed Income
+Market Data
+
+CONNECT
+
+Connect / OAuth
+MCP server
+CLI
+
+DEVELOPERS
+
+Alpaca docs
+API reference
+Trading MCP
+Trading CLI
+Broker MCP
+SDKs & tools
+API status
+
+COMPANY
+
+About us
+Newsroom
+Blog
+Careers
+Learn
+FAQs
+Community forum
+Slack
+Contact us
+Get Support
+Security
+Privacy Policy
+Terms of Service
+Disclosures
+
+© 2026 Alpaca Securities LLC (dba “Alpaca Clearing”) All rights reserved.
+
+© 2026 Alpaca Crypto LLC All rights reserved.
+
+© 2026 AlpacaDB, Inc. All rights reserved.
+
+All investments involve risk.
+
+Securities brokerage services are provided by Alpaca Securities LLC (dba “Alpaca Clearing”), member FINRA/SIPC, a wholly-owned subsidiary of AlpacaDB, Inc. Technology and services are offered by AlpacaDB, Inc.
+
+Options trading is not suitable for all investors due to its inherent high risk, which can potentially result in significant losses. Please read Characteristics and Risks of Standardized Options before investing in options.
+
+Cryptocurrency services are made available by Alpaca Crypto LLC (“Alpaca Crypto”), a FinCEN registered money services business (NMLS # 2160858), and a wholly-owned subsidiary of AlpacaDB, Inc. Alpaca Crypto is not a member of SIPC or FINRA. Cryptocurrencies are not stocks and your cryptocurrency investments are not protected by either FDIC or SIPC.
+
+Cryptocurrency is highly speculative in nature, involves a high degree of risks, such as volatile market price swings, market manipulation, flash crashes, and cybersecurity risks. Cryptocurrency regulations are continuously evolving, and it is your responsibility to understand and abide by them. Cryptocurrency trading can lead to large, immediate and permanent loss of financial value. You should have appropriate knowledge and experience before engaging in cryptocurrency trading. For additional information, please read Crypto Risk Disclosures.
+
+Alpaca and selected third parties use cookies on this website as specified in the cookie policy. You accept the use of these cookies or other identifiers by pressing ‘Accept’, closing this notice, or logging into your account.
+Accept

@@ -1220,13 +1220,14 @@ function graficoPestana(serie, clave, idioma = 'es') {
       : en ? LARGO_EN[clave] : clave === 'ytd' ? 'en ' + anio : FRASE_ES[clave],
     alcance: dentro === s.incluidos ? (en ? `sum of the ${s.incluidos} largest` : `suma de los ${s.incluidos} mayores`)
       : (en ? `sum of ${dentro} of the ${s.incluidos} largest` : `suma de ${dentro} de los ${s.incluidos} mayores`),
+    parcial: dentro !== s.incluidos,
     avisoTokens: aviso,
     fuera: elegida.fuera.length ? { tokens: elegida.fuera.slice(), valor: elegida.valorFuera } : null,
     avisoFuera: fuera,
     // En las finas, «de 43.547 M$ el 12/11/2026, 16:05 (hora de España) a …», sin paréntesis alrededor (se leía «(… (hora de España))»).
     etiqueta: (en
-      ? `Sum of the ${s.incluidos} largest tokens, ${largo}: from ${millones(e.inicio, 'en')} ${desdeHasta(t[0])} to ${millones(e.fin, 'en')} ${desdeHasta(t[t.length - 1])}, ${porcentaje(e.cambio, 'en')}. High ${millones(e.max.valor, 'en')}, low ${millones(e.min.valor, 'en')}.`
-      : `Suma de los ${s.incluidos} mayores tokens, ${largo}: de ${millones(e.inicio)} ${desdeHasta(t[0])} a ${millones(e.fin)} ${desdeHasta(t[t.length - 1])}, ${porcentaje(e.cambio)}. Máximo ${millones(e.max.valor)}, mínimo ${millones(e.min.valor)}.`) +
+      ? `${dentro === s.incluidos ? `Sum of the ${s.incluidos} largest` : `Sum of ${dentro} of the ${s.incluidos} largest`} tokens, ${largo}: from ${millones(e.inicio, 'en')} ${desdeHasta(t[0])} to ${millones(e.fin, 'en')} ${desdeHasta(t[t.length - 1])}, ${porcentaje(e.cambio, 'en')}. High ${millones(e.max.valor, 'en')}, low ${millones(e.min.valor, 'en')}.`
+      : `${dentro === s.incluidos ? `Suma de los ${s.incluidos} mayores` : `Suma de ${dentro} de los ${s.incluidos} mayores`} tokens, ${largo}: de ${millones(e.inicio)} ${desdeHasta(t[0])} a ${millones(e.fin)} ${desdeHasta(t[t.length - 1])}, ${porcentaje(e.cambio)}. Máximo ${millones(e.max.valor)}, mínimo ${millones(e.min.valor)}.`) +
       (aviso ? ` ${aviso[0].toUpperCase()}${aviso.slice(1)}.` : '') + (fuera ? ` ${fuera[0].toUpperCase()}${fuera.slice(1)}.` : ''),
   };
 }

@@ -375,10 +375,17 @@ test('25 · las ofertas con rentabilidad publicada y vigente, del catálogo: nom
   const r = c.ofertasConRentabilidad(lista, { ahora });
   eq(r.map((o) => o.slug), ['a', 'b'], 'el orden del catálogo, sin repetidas ni caducadas, ni rangos, ni de fuera de los límites, ni con fecha futura');
   assert.deepEqual(r[0], { slug: 'a', nombre: 'Fondo a', titulo: 'Fondo a: con detalle', plataforma: 'Plataforma', rentabilidad: 2.84, texto: '2,84 %',
-    fecha: '2026-11-09', moneda: null, enDolares: false, ficha: '/ofertas/a' });
+    fecha: '2026-11-09', moneda: null, enDolares: false, extranjera: false, marcaMoneda: '', ficha: '/ofertas/a' });
   eq(r[1].enDolares, true);
   eq(c.textoOferta(r[0]), 'Fondo a · 2,84 % · 09/11/2026');
-  assert.match(c.notaOferta(r[1]), /^Rentabilidad que publicó Plataforma con fecha 09\/11\/2026\. Puede cambiar y no está garantizada; .* Es en dólares: en euros, el resultado cambia con el tipo de cambio\.$/);
+  assert.match(c.notaOferta(r[1]), /^Rentabilidad que publicó Plataforma con fecha 09\/11\/2026\. Puede cambiar y no está garantizada; .* Es en dólares \(USD\), no en euros: el resultado no incluye el efecto del tipo de cambio, que en euros puede ser mayor o menor\.$/);
+  eq(r[1].marcaMoneda, 'en dólares');
+  // RWA-02 (03/12/2026): una rentabilidad en reales se marca y avisa (antes se simulaba en euros sin decirlo).
+  const brl = c.ofertasConRentabilidad([oferta('l', { moneda: 'BRL', rentabilidad: { mostrada: '20,98 %', literal: 'Rentabilidad anual en reales' } })], { ahora })[0];
+  eq([brl.moneda, brl.extranjera, brl.enDolares, brl.marcaMoneda], ['BRL', true, false, 'en reales']);
+  assert.match(c.etiquetaOferta(brl), /en reales brasileños \(BRL\), sin el tipo de cambio$/);
+  assert.match(c.notaOferta(brl), /Es en reales brasileños \(BRL\), no en euros: el resultado no incluye el efecto del tipo de cambio/);
+  assert.match(c.notaOferta(brl, 'en'), /Brazilian reais \(BRL\), not euros/);
   // El catálogo caducado (o sin comprobar) no da ninguna: el bloque no sale.
   eq(c.ofertasConRentabilidad(lista, { ahora: new Date('2026-11-18T00:00:00Z') }), []);
   eq(c.ofertasConRentabilidad(lista, { ahora, catalogoVigente: false }), []);

@@ -1,0 +1,141 @@
+Trade
+Build
+Connect
+Developers
+Resources
+Sign in
+Contact Sales
+Securities Disclosures & Agreements
+FDIC Bank Sweep Disclosures
+Disclosures for Jurisdictions with Sharia Based Regulations
+Retirement Account Disclosures
+Securities Forms
+605 Reports
+606 Reports
+Crypto Disclosures & Agreements
+Market Data
+Securities Disclosures & Agreements
+Securities Disclosures
+Alpaca Clearing Business Continuity Plan Summary
+Alpaca PFOF Disclosure
+Alpaca Clearing Privacy Notice
+Alpaca Risks of Automated Trading
+Alpaca Conditional Orders Disclosure
+Alpaca Use and Risk Disclosures
+Alpaca Margin Disclosure Statement
+Alpaca - Supplemental Limited Margin Agreement
+Alpaca Broker API Exhibit B: Other Fees
+FINRA - Customer Identification Program Notice
+FINRA - Day Trading Risk Disclosure
+FINRA - ETF Risk Disclosure
+FINRA - Investor Education and Protection
+Alpaca Extended Hours & Overnight Trading Risk Disclosure
+Alpaca Clearing Brokerage Fee Schedule
+Alpaca Clearing Audited Statement of Financial Condition (Dec 31, 2025)
+Alpaca Annual Client Disclosure Notice
+PTP Withholding Disclosure
+Responsibilities of Introducing Broker and Clearing Broker
+Alpaca Clearing Unaudited Statement of Financial Condition (June 30, 2026)
+Large Trader ID (LTID) Disclosure
+SIPC and Excess SIPC Protection
+Alpaca Options Disclosure
+Characteristics and Risks of Standardized Options
+Important Risk Disclosures With Respect To Participating In Fully Paid Securities Lending Transactions
+Initial Public Offering Risk Disclosures
+Securities Agreements
+Alpaca Account Application and Customer Agreement
+Alpaca Terms & Conditions
+NASDAQ OMX Global Subscriber Agreement
+NYSE Market Data Display Services Agreement
+Signup Rewards Program Terms & Conditions
+Customer Options Agreement
+DVP Account Application and Agreement
+Alpaca Master Securities Lending Agreement for Fully Paid Securities Lending
+Alpaca Elite Agreement
+ACATS Promotions Terms & Conditions
+Foreign Markets / Global Equities Addendum
+
+The financial infrastructure platform for traders and businesses.
+
+Region:
+United States
+
+TRADE
+
+Trading API
+Alpaca Elite
+Agentic trading
+TradingView
+
+BUILD
+
+Broker API
+Agentic building
+Tokenization
+Fintechs
+Broker-dealers
+Digital wallets
+Crypto exchanges
+Robo advisors
+Shariah compliant investing
+
+OFFERINGS
+
+US Stocks & ETFs
+Global Stocks
+Equity & Index Options
+Crypto
+IPOs
+Fixed Income
+Market Data
+
+CONNECT
+
+Connect / OAuth
+TradingView
+QuantConnect
+
+DEVELOPERS
+
+Alpaca docs
+Trading API MCP
+Trading CLI
+Broker API MCP
+SDKs & tools
+API status
+
+COMPANY
+
+About us
+Newsroom
+Blog
+Careers
+Learn
+FAQs
+Community forum
+Slack
+Contact us
+Get Support
+Security
+Terms of Service
+Disclosures
+Business Continuity
+Form CRS
+Form CRS Responses to Conversation Starters
+Privacy Policy
+
+© 2026 Alpaca Securities LLC (dba “Alpaca Clearing”) All rights reserved.
+
+© 2026 Alpaca Crypto LLC All rights reserved.
+
+© 2026 AlpacaDB, Inc. All rights reserved.
+
+All investments involve risk.
+
+Securities brokerage services are provided by Alpaca Securities LLC (dba “Alpaca Clearing”), member FINRA/SIPC, a wholly-owned subsidiary of AlpacaDB, Inc. Technology and services are offered by AlpacaDB, Inc.
+
+Options trading is not suitable for all investors due to its inherent high risk, which can potentially result in significant losses. Please read Characteristics and Risks of Standardized Options before investing in options.
+
+Cryptocurrency services are made available by Alpaca Crypto LLC (“Alpaca Crypto”), a FinCEN registered money services business (NMLS # 2160858), and a wholly-owned subsidiary of AlpacaDB, Inc. Alpaca Crypto is not a member of SIPC or FINRA. Cryptocurrencies are not stocks and your cryptocurrency investments are not protected by either FDIC or SIPC.
+
+Cryptocurrency is highly speculative in nature, involves a high degree of risks, such as volatile market price swings, market manipulation, flash crashes, and cybersecurity risks. Cryptocurrency regulations are continuously evolving, and it is your responsibility to understand and abide by them. Cryptocurrency trading can lead to large, immediate and permanent loss of financial value. You should have appropriate knowledge and experience before engaging in cryptocurrency trading. For additional information, please read Crypto Risk Disclosures.

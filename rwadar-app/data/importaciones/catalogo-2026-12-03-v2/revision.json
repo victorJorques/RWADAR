@@ -1,0 +1,48 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "e948f56c-1240-c5f9-32c6-e03d2dcba7a8",
+  "hash": "e948f56c1240c5f932c6e03d2dcba7a854c714aafe8758b8c0289ac27ce065ed",
+  "revisionAnterior": "c298f792-d94a-9050-f33f-6cc6a5a87ded",
+  "hashRevisionAnterior": "c298f792d94a9050f33f6cc6a5a87dede69394a8bbcd0a28c74a87d7d1e0581c",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-03-v2/lectura-publica/",
+  "etiqueta": "2026-12-03",
+  "fechaRadar": "2026-12-03",
+  "revisionDocumental": "2026-12-03",
+  "plataformas": 114,
+  "ofertas": 48,
+  "colecciones": {
+    "principales": 30,
+    "secundario": 13,
+    "en_camino": 5
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-08",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [
+    "alpaca",
+    "sharegain",
+    "stokr",
+    "plume",
+    "bitwise-onchain",
+    "redstone",
+    "brickken",
+    "hokenfi",
+    "tokenone"
+  ],
+  "ofertasReleidas": [
+    "mufg-realty-token-kioicho",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-letras-del-tesoro-libra"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

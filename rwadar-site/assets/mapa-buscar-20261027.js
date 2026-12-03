@@ -67,8 +67,8 @@
    const linea=porId('mapaPermisoCuenta');
    if(!ubicaciones){linea.hidden=true;return;}
    const elegibles=actuales(),n=U.unir(elegibles,ubicaciones).length;
-   linea.textContent=n?n+' de '+ofertas(elegibles.length)+(n===1?' tiene':' tienen')+' ubicación documentada.':
-    'Ninguna oferta de esta selección tiene ubicación documentada.';
+   linea.textContent=n?n+' de '+ofertas(elegibles.length)+(n===1?' tiene':' tienen')+' punto en el mapa.':
+    'Ninguna oferta de esta selección tiene punto en el mapa todavía.';
    linea.hidden=false;
   }
   function tipo(f){
@@ -233,7 +233,7 @@
    porId('mapaMargen').textContent=cercania&&Number.isFinite(origen.precision)?margenTexto(origen.precision):'';
    porId('mapaVacio').hidden=datos.length>0;
    const cuenta=porId('mapaCuenta');cuenta.hidden=!sinPunto;
-   cuenta.textContent=sinPunto?sinPunto+' de '+ofertas(elegibles.length)+(sinPunto===1?' no tiene ubicación documentada; sigue en Lista.':' no tienen ubicación documentada; siguen en Lista.'):'';
+   cuenta.textContent=sinPunto?sinPunto+' de '+ofertas(elegibles.length)+(sinPunto===1?' aún no tiene punto en el mapa (su ubicación, si la hay, está en su ficha); sigue en Lista.':' aún no tienen punto en el mapa (su ubicación, si la hay, está en su ficha); siguen en Lista.'):'';
    const notas=porId('mapaNotas');notas.replaceChildren(...[...new Set(datos.map(f=>f.ubicacion.nota).filter(Boolean))].map(t=>texto('span',t)));
    notas.hidden=!datos.length;
    requestAnimationFrame(()=>mapa?.invalidateSize({pan:false}));

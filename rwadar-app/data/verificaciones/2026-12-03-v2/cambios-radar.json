@@ -1,0 +1,375 @@
+{
+ "fecha": "2026-12-03",
+ "nota": "Comprobación del radar entero el 03/12/2026, para re-fechar sus fuentes y sus plataformas y añadir las 9 nuevas. Lo que la captura no pudo confirmar se resolvió así.",
+ "fuentes": {},
+ "comprobacionesCambiadas": [
+  {
+   "id": "hausera-web",
+   "motivo": "La portada de Hausera ya no dice «NUEVO PROYECTO: CARTAGENA 16»: ahora dice «Cartagena 16 PRÓXIMA OPORTUNIDAD», con la preventa el 16/12/2026 y el inicio de la oferta pública el 23/12/2026. El texto del radar sobre Hausera no cambia: lo sigue respaldando.",
+   "antes": [
+    "NUEVO PROYECTO: CARTAGENA 16",
+    "Preventa: 16/12/2026"
+   ],
+   "ahora": [
+    "Cartagena 16 PRÓXIMA OPORTUNIDAD",
+    "Preventa: 16/12/2026",
+    "Inicio de oferta pública: 23/12/2026"
+   ]
+  },
+  {
+   "id": "lise-portada",
+   "motivo": "La portada de LISE se sirve hoy en francés. Se cambian las frases en inglés por sus equivalentes en francés, que dicen lo mismo (abrir cuenta, bolsa autorizada por la ACPR y supervisada por la AMF y el Banco de Francia, cierre de la salida a bolsa de ST Group el 24/04/2026, riesgo de pérdida y no se dirige a EE. UU., Canadá, Australia ni Japón).",
+   "antes": [
+    "Become an investor\\. Open an account",
+    "A stock exchange authorised by the ACPR and supervised by the AMF and the Banque de France",
+    "Lise successfully closes the world.s first tokenized IPO",
+    "ST GROUP become the inaugural company to list",
+    "Investing in equities involves risk of capital loss",
+    "raising up to €12m"
+   ],
+   "ahora": [
+    "Devenez investisseur\\. Ouvrir un compte",
+    "Bourse agréé par ACPR et supervisée par l.AMF et la Banque de France",
+    "Lise clôture la première introduction en bourse nativement tokenisée",
+    "ST GROUP a levé 2,07 M€",
+    "24 avril 26",
+    "comportent un risque de perte en capital",
+    "ne s.adresse pas aux personnes résidant aux États-Unis d.Amérique, au Canada, en Australie ou au Japon"
+   ]
+  },
+  {
+   "id": "chinaamc-fondo-usd",
+   "motivo": "Valor liquidativo diario: hoy 104,8687 USD con fecha 03/12/2026. El texto del radar se actualiza con esa cifra.",
+   "antes": [
+    "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+    "only to residents in Hong Kong that are not U\\.S\\. Persons",
+    "HK0001153532",
+    "Minimum Subscription \\(for primary dealing only\\) Nil",
+    "Class F USD USD 02-12-2026 104\\.8578",
+    "Futu Securities International \\(HK\\) Ltd",
+    "Commencement of Dealing 26 Oct 2026",
+    "price divergence from Net Asset Value",
+    "limited liquidity outside normal trading hours"
+   ],
+   "ahora": [
+    "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+    "only to residents in Hong Kong that are not U\\.S\\. Persons",
+    "HK0001153532",
+    "Minimum Subscription \\(for primary dealing only\\) Nil",
+    "Class F USD USD 03-12-2026 104\\.8687",
+    "Futu Securities International \\(HK\\) Ltd",
+    "Commencement of Dealing 26 Oct 2026",
+    "price divergence from Net Asset Value",
+    "limited liquidity outside normal trading hours"
+   ]
+  },
+  {
+   "id": "panthertrade-cumfu",
+   "motivo": "Precio diario: hoy 104,8463 USD. El texto del radar se actualiza.",
+   "antes": [
+    "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+    "104\\.8354",
+    "Ethereum \\(permissioned tokenized shares\\)",
+    "Official ownership is the off-chain register"
+   ],
+   "ahora": [
+    "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+    "104\\.8463",
+    "Ethereum \\(permissioned tokenized shares\\)",
+    "Official ownership is the off-chain register"
+   ]
+  },
+  {
+   "id": "panthertrade-camff",
+   "motivo": "Precio diario: hoy 103,2362 HKD. El texto del radar se actualiza.",
+   "antes": [
+    "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+    "103\\.2000",
+    "Official ownership is the off-chain register"
+   ],
+   "ahora": [
+    "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+    "103\\.2362",
+    "Official ownership is the off-chain register"
+   ]
+  },
+  {
+   "id": "nexbridge-emisiones",
+   "motivo": "Dato diario de USTBL: hoy, con fecha 03/12/2026, 30.125.140 tokens, 32.311.660,53 USD y 1,073 USD. El texto del radar se actualiza.",
+   "antes": [
+    "USTBL \\(CNAD Registration: AD-00004\\)",
+    "01/12/2026 \\$1\\.072 30,125,140 USTBL \\$32,301,913\\.97",
+    "iShares 0-1yr US Treasury ETF \\(IE00BGSF1X88\\) \\+ cash for liquidity",
+    "Bitfinex - USTBL/USDT",
+    "Coinstore - USTBL/USDT",
+    "XT - USTBL/USDT",
+    "NexBridge Digital Financial Solutions S\\.A\\. de C\\.V\\.",
+    "governed exclusively by Salvadoran law",
+    "Coming Soon"
+   ],
+   "ahora": [
+    "USTBL \\(CNAD Registration: AD-00004\\)",
+    "03/12/2026 \\$1\\.073 30,125,140 USTBL \\$32,311,660\\.53",
+    "iShares 0-1yr US Treasury ETF \\(IE00BGSF1X88\\) \\+ cash for liquidity",
+    "Bitfinex - USTBL/USDT",
+    "Coinstore - USTBL/USDT",
+    "XT - USTBL/USDT",
+    "NexBridge Digital Financial Solutions S\\.A\\. de C\\.V\\.",
+    "governed exclusively by Salvadoran law",
+    "Coming Soon"
+   ]
+  },
+  {
+   "id": "bitfinex-securities-web",
+   "motivo": "Precio diario de USTBL: hoy 1,072623 USDt (desde 1 USDt). El texto del radar no cita el precio y no cambia.",
+   "antes": [
+    "Con licencia en Kazajistán y El Salvador",
+    "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+    "iShares \\$ Treasury Bond 0-1yr UCITS ETF",
+    "1\\.07246 USDt 1 USDt",
+    "1 USD 120,000 USD",
+    "El-Salvador Listing",
+    "AIFC Listing",
+    "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+    "iFinex Inc\\."
+   ],
+   "ahora": [
+    "Con licencia en Kazajistán y El Salvador",
+    "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+    "iShares \\$ Treasury Bond 0-1yr UCITS ETF",
+    "1\\.072623 USDt 1 USDt",
+    "1 USD 120,000 USD",
+    "El-Salvador Listing",
+    "AIFC Listing",
+    "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+    "iFinex Inc\\."
+   ]
+  }
+ ],
+ "verificacionesManuales": {
+  "tribe-web": {
+   "motivo": "La respuesta del mínimo está plegada; leída con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (leer.mjs, texto completo); copia en fuentes/radar-tribe-web.txt (SHA-256 b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1, 2026-12-03T10:12:30Z)",
+   "url": "https://tribeinvest.co/",
+   "literales": [
+    "licensed by VARA, through which investors hold tokenised real estate in Dubai, the UAE and beyond",
+    "List your tokens on our secondary marketplace",
+    "A sale depends on there being a buyer",
+    "Net rental income is paid to your wallet every month",
+    "On the XRP Ledger",
+    "Segregated with Zand Bank",
+    "can be from as little as AED 2,000",
+    "Get Verified"
+   ]
+  },
+  "bondea-duk": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (leer.mjs, texto completo); copia en fuentes/radar-bondea-duk.txt (SHA-256 816a14fd8722d89c147ce1f3c499cf7e8bb31ceabe2d113410dfce1c8945d14b, 2026-12-03T10:12:36Z)",
+   "url": "https://bondea.lt/lt/duk",
+   "literales": [
+    "Lietuvos banko licencijuota ir prižiūrima",
+    "Axiology DLT",
+    "Minimali investavimo suma „Bondea“ platformoje yra 500 arba 1000 EUR"
+   ]
+  },
+  "colb-web": {
+   "motivo": "La captura se quedó con la portada a medio cargar; leída otra vez con Chromium y el texto completo (los datos de la portada van en la propia página).",
+   "metodo": "Página leída con Chromium (leer.mjs, texto completo); copia en fuentes/radar-colb-web.txt (SHA-256 540802613898b77e830bc8bd9c1fe1b1e22dedb3f480d638ccefd1fe5f7527c2, 2026-12-03T10:12:40Z)",
+   "url": "https://www.colb.finance/",
+   "literales": [
+    "registered financial intermediary under Swiss law",
+    "member of ARIF",
+    "Pre-IPO opportunities"
+   ]
+  },
+  "spiko-regafi-pasaporte-es": {
+   "motivo": "La página de REGAFI pinta sus datos con JavaScript; se lee la API pública de pasaportes salientes del mismo registro.",
+   "metodo": "API pública de REGAFI (prd-banque-passeports-sortants), leída con curl el 03/12/2026 a las 10:18:07 UTC; copia en radar-manual/regafi-spiko-pasaporte-espagne.json (SHA-256 70dc6c431515d6117e7fadb5d1c0775d68a4ceefe4fbdd07390ee87da1dc0f4d)",
+   "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+   "literales": [
+    "\"type_passeport\": \"Libre prestation de services\"",
+    "\"pays\": \"ESPAGNE\"",
+    "\"date_debut\": \"2026-01-08\""
+   ]
+  },
+  "tzero-company": {
+   "motivo": "La captura no recibió la página completa; leída otra vez con Chromium.",
+   "metodo": "Página leída con Chromium (leer.mjs); copia en fuentes/radar-tzero-company.txt (SHA-256 a5647c069938ae84f3a4eba82b3cbb0825505613afb3664ab719391fd27e47b9, 2026-12-03T10:08:26Z; nombres de personas retirados)",
+   "url": "https://tzero.com/company",
+   "literales": [
+    "tZERO Securities, LLC",
+    "tZERO Digital Asset Securities, LLC"
+   ]
+  },
+  "paxg-occ": {
+   "motivo": "La captura recibe una respuesta que no es el PDF; con Chromium (sin sesión) el servidor entrega el PDF.",
+   "metodo": "PDF descargado con Chromium (leer.mjs); copia en fuentes/radar-paxg-occ.txt (SHA-256 f21564dc5e73abee56adab8afd8d374932ae3b8e696d4326ff350dcea1d68239, 2026-12-03T10:09:59Z)",
+   "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+   "literales": [
+    "Trust Banks Active As of",
+    "Paxos Trust Company, National Association"
+   ]
+  },
+  "hausera-c16-emision": {
+   "motivo": "Mismo documento que el 02/12/2026; la extracción del texto da «no Registro 251» en lugar de «nº Registro 251» (el símbolo º sale como «o»). Dice lo mismo.",
+   "metodo": "Documento leído con Chromium (visor público de Google Drive); copia en fuentes/radar-hausera-c16-emision.txt (SHA-256 d83cc5a1f634ba0b1a81f0cbe93eadc5e2bfd36da70eb3e03ad66e17a7c14de9, 2026-12-03T10:25:09Z)",
+   "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+   "literales": [
+    "no es considerado un folleto informativo",
+    "Entidad Responsable Inscripción y Registro (ERIR) Ursus-3 Capital AV, S.A (no Registro 251)"
+   ]
+  },
+  "ursus-3-capital-cnmv-esi": {
+   "motivo": "La ficha de la CNMV carga sus datos tarde y la captura se quedó sin ellos; leída otra vez con Chromium.",
+   "metodo": "Página leída con Chromium (leer.mjs); copia en fuentes/radar-ursus-3-capital-cnmv-esi.txt (SHA-256 e695fcc183a8afe4c179c09cd261945a23497ed130e80ba1e1ea33c616959e42, 2026-12-03T10:08:59Z)",
+   "url": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A86796182&lang=es",
+   "literales": [
+    "URSUS-3 CAPITAL, A\\.V\\., S\\.A\\.",
+    "Sociedades y Agencias de Valores",
+    "251 29/08/2013",
+    "Fondo de Garantía de Inversiones \\(FOGAIN\\)"
+   ]
+  },
+  "ursus-3-capital-cnmv-erir": {
+   "motivo": "La ficha de la CNMV carga sus datos tarde y la captura se quedó sin ellos; leída otra vez con Chromium.",
+   "metodo": "Página leída con Chromium (leer.mjs); copia en fuentes/radar-ursus-3-capital-cnmv-erir.txt (SHA-256 b5190c9142b7245cefa1776568ebb70bc3911fb20dc7b4ee10429244c2e9c79e, 2026-12-03T10:09:06Z)",
+   "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+   "literales": [
+    "Emisiones inscritas de URSUS-3 CAPITAL, A\\.V\\., S\\.A\\.",
+    "Página 1 de 3",
+    "27/11/2026 TOKENKEY PROPERTIES, S\\.A\\.",
+    "con ISIN ES0306102007 e importe de 2\\.500\\.000 euros",
+    "no implica que la CNMV haya validado las condiciones de la emisión"
+   ]
+  },
+  "minos-cnmv-esi": {
+   "motivo": "La ficha de la CNMV carga sus datos tarde y la captura se quedó sin ellos; leída otra vez con Chromium.",
+   "metodo": "Página leída con Chromium (leer.mjs); copia en fuentes/radar-minos-cnmv-esi.txt (SHA-256 1d2dfa129dcd5a68efe6149f7746dc9082ee62aac52f5afae36e4eb05e762d2e, 2026-12-03T10:09:12Z)",
+   "url": "https://www.cnmv.es/portal/consultas/esi/esis?lang=es&nif=A23875529",
+   "literales": [
+    "MINOS SECURITIES, A\\.V\\.,S\\.A\\.",
+    "Sociedades y Agencias de Valores",
+    "333 19/12/2025",
+    "Fondo de Garantía de Inversiones \\(FOGAIN\\)"
+   ]
+  },
+  "minos-cnmv-erir": {
+   "motivo": "La ficha de la CNMV carga sus datos tarde y la captura se quedó sin ellos; leída otra vez con Chromium.",
+   "metodo": "Página leída con Chromium (leer.mjs); copia en fuentes/radar-minos-cnmv-erir.txt (SHA-256 f47e455bbc5ca44d708be623ec2be1daf16ab4520dec7c54f39ab2b133bdd041, 2026-12-03T10:09:19Z)",
+   "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A23875529",
+   "literales": [
+    "Emisiones inscritas de MINOS SECURITIES, A\\.V\\.,S\\.A\\.",
+    "06/11/2026 PROSEGUR CASH, S\\.A\\.",
+    "1ª Emisión de Pagarés Prosegur Cash 2026",
+    "por importe de 500\\.000 euros",
+    "no implica que la CNMV haya validado las condiciones de la emisión"
+   ]
+  },
+  "edinet-dsquare-shinsapporo-registro": {
+   "motivo": "La captura no extrae el texto japonés del PDF; descargado con Chromium y extraído con pdftotext (con los datos de idioma japonés). El SHA-256 de la copia, con los nombres de personas retirados, es el mismo que el 02/12/2026: es el mismo documento.",
+   "metodo": "PDF descargado con Chromium (leer.mjs); copia en fuentes/radar-edinet-dsquare-shinsapporo-registro.txt (SHA-256 8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55, 2026-12-03T10:17:47Z)",
+   "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+   "literales": [
+    "東海東京証券株式会社 愛知県名古屋市中村区名駅四丁目7番1号 31,010口",
+    "2026年12月14日（月）から2026年12月23日（水）",
+    "本邦以外の地域での発行 該当事項はありません",
+    "ibet for Fin"
+   ]
+  },
+  "kucoin-anuncio-xstocks": {
+   "motivo": "La captura no muestra la hora del anuncio; leída otra vez con Chromium.",
+   "metodo": "Página leída con Chromium (leer.mjs); copia en fuentes/radar-kucoin-anuncio-xstocks.txt (SHA-256 12a8a96412a8bc1af32f22576643c80e132faea104ac5a657fc1f68f560bae36, 2026-12-03T10:09:39Z)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+   "literales": [
+    "01/12/2026, 03:27:00",
+    "GOOGLX/USDT, SPYX/USDT, QQQX/USDT, SNDKX/USDT y MUX/USDT",
+    "Red admitida: SOL-SPL",
+    "respaldado 1:1 por el activo subyacente",
+    "solo est.n disponibles para usuarios en jurisdicciones elegibles",
+    "volatilidad significativa en los precios"
+   ]
+  },
+  "blocksquare-web": {
+   "motivo": "El servidor de Blocksquare respondió 502 o la página sin pintar durante la captura y varios reintentos; a las 10:29 UTC cargó entera con Chromium.",
+   "metodo": "Página leída con Chromium (agente propio, sin sesión, 30 s de espera); copia en fuentes/radar-blocksquare-web.txt (SHA-256 8f94552253e6a59dd9c8b67b62310694ff52b521245bb770c5d37c304319c3db, 2026-12-03T10:29:28Z; nombres de personas retirados)",
+   "url": "https://blocksquare.io/",
+   "literales": [
+    "Tokenization infrastructure for real estate",
+    "Contact sales|Send Inquiry"
+   ]
+  },
+  "blocksquare-terms": {
+   "motivo": "El servidor de Blocksquare respondió 502 o la página sin pintar durante la captura y varios reintentos; a las 10:29 UTC cargó entera con Chromium.",
+   "metodo": "Página leída con Chromium (agente propio, sin sesión, 30 s de espera); copia en fuentes/radar-blocksquare-terms.txt (SHA-256 8f94552253e6a59dd9c8b67b62310694ff52b521245bb770c5d37c304319c3db, 2026-12-03T10:29:28Z; nombres de personas retirados)",
+   "url": "https://blocksquare.io/",
+   "literales": [
+    "Regulation\\W+Available soon",
+    "Ljubljana"
+   ]
+  }
+ },
+ "sustituciones": {
+  "courtyard-web": {
+   "motivo": "courtyard.io responde 403 a Chromium y a curl; su documentación pública (docs.courtyard.io) describe hoy el mismo servicio.",
+   "nueva": {
+    "id": "courtyard-docs",
+    "tipo": "empresa",
+    "titulo": "Courtyard · Documentación (qué es Courtyard)",
+    "url": "https://docs.courtyard.io/courtyard"
+   },
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-03T10:18:53Z",
+    "archivo": "fuentes/courtyard-docs.txt",
+    "sha256": "d3a01c68689b314339350e23942d9476b6f45d99da03f7bc038fd32518d1d51e"
+   },
+   "comprobaciones": [
+    "Courtyard\\.io is a first-of-its-kind marketplace and tokenization service",
+    "physical collectibles",
+    "Once tokenized and vaulted, collectibles can be bought and sold instantly",
+    "Vault Your Cards"
+   ]
+  }
+ },
+ "retiradas": {},
+ "plataformas": {
+  "chinaamc-hk": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (104,8687 USD el 03/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.",
+    "fuentes": [
+     "chinaamc-fondo-usd",
+     "chinaamc-web"
+    ]
+   }
+  },
+  "panthertrade": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web daba el 03/12/2026 precio para CUMFU/USD (104,8463 USD) y CAMFF/HKD (103,2362 HKD). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.",
+    "fuentes": [
+     "panthertrade-cumfu",
+     "panthertrade-camff"
+    ]
+   }
+  },
+  "nexbridge": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web publica para USTBL, con dato del 03/12/2026, 30.125.140 tokens en circulación, un valor liquidativo total de 32.311.660,53 USD y un último precio de 1,073 USD, y lo lista en Bitfinex, Coinstore y XT. Sus otros tokens figuran como «próximamente».",
+    "fuentes": [
+     "nexbridge-emisiones"
+    ]
+   }
+  },
+  "courtyard": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su documentación describe un mercado y servicio de tokenización de coleccionables físicos (cartas, relojes) que se guardan en su cámara y se compran y venden sin moverlos.",
+    "fuentes": [
+     "courtyard-docs"
+    ]
+   }
+  }
+ }
+}
