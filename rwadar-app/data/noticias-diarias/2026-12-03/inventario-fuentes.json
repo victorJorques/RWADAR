@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "fecha": "2026-12-03",
+  "generado": "2026-12-03T09:58:37.260Z",
+  "fuentes": [
+    {
+      "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 113806,
+      "sha256": "4a089c8412f9915ad98ad8f989e83259a06563e8043c82b344b1f6a33fdbe299",
+      "horaUtc": "2026-12-03T09:58:33.239Z",
+      "error": null
+    },
+    {
+      "url": "https://blog.digitalasset.com/press-release/sharegain-and-digital-asset-partner-to-advance-securities-lending",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 49370,
+      "sha256": "18b90556e8d1c4c9037d638fad01b657350476bec7b64ace4ff6eebb16e08ee8",
+      "horaUtc": "2026-12-03T09:58:33.276Z",
+      "error": null
+    },
+    {
+      "url": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 366240,
+      "sha256": "1e1cbe66f9f7085129da97b3cb5c0f49f8b55bc42b77edf389036b448fb631c4",
+      "horaUtc": "2026-12-03T09:58:33.277Z",
+      "error": null
+    },
+    {
+      "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
+      "http": 200,
+      "tipo": "text/html",
+      "bytes": 135961,
+      "sha256": "2d83e572a4861f3f8ee0e7f802f68b4bc9157f8d8816f9e4fbd5f4e28de0ce2f",
+      "horaUtc": "2026-12-03T09:58:33.278Z",
+      "error": null
+    },
+    {
+      "url": "https://www.dlt-finance.com/news/dltfinance-joins-uphold",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 28456,
+      "sha256": "2b42ec80690394d02ea96292132a0c949153a30650d137ac417e05622fa4f43b",
+      "horaUtc": "2026-12-03T09:58:33.279Z",
+      "error": null
+    },
+    {
+      "url": "https://www.plume.org/blog/plume-expands-institutional-rwa-access-through-binance-wallet",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 288606,
+      "sha256": "9acc012447b30c9438fde39fb37ebb4988313a94c1a2ff1e1fe5d4b1b0a55410",
+      "horaUtc": "2026-12-03T09:58:33.282Z",
+      "error": null
+    },
+    {
+      "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 132415,
+      "sha256": "d465cec07d4c906639a9e3af520fe7f09fe2e49710a49ca8971c0c58985cf1a3",
+      "horaUtc": "2026-12-03T09:58:33.283Z",
+      "error": null
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 105658,
+      "sha256": "17912816233413dd27bbffef73fc108b706287dfe20d046c7b16bbd252b37f39",
+      "horaUtc": "2026-12-03T09:58:33.284Z",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "fecha": "2026-12-03",
+  "inicioUtc": "2026-12-03T09:56:28.298Z",
+  "finUtc": "2026-12-03T09:56:33.764Z",
+  "desde": "2026-12-02",
+  "fuentes": [
+    {
+      "id": "cnmv-notas",
+      "nombre": "CNMV, notas de prensa",
+      "url": "https://www.cnmv.es/portal/aldia/notasprensa",
+      "critica": true,
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 242085,
+      "sha256": "47eebde4d17aa7d304fad44370a16a5f439052146d5a9457fd98a6df69996adb",
+      "horaUtc": "2026-12-03T09:56:28.298Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 10,
+      "fueraDelSector": 0,
+      "omitidosPorNombre": 0,
+      "elementos": [
+        {
+          "fecha": "2026-12-02",
+          "hora": "16:10",
+          "titulo": "Advertencias de entidades no registradas en supervisores internacionales",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b724f0754-60f8-4049-9c4e-3df02c9b3308%7d"
+        },
+        {
+          "fecha": "2026-12-02",
+          "hora": "11:00",
+          "titulo": "La CNMV publica una guía para ayudar a identificar y prevenir las estafas relacionadas con criptoactivos",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be82fba09-0506-4ad8-adc3-b3986edda929%7d"
+        },
+        {
+          "fecha": "2026-12-01",
+          "hora": "14:50",
+          "titulo": "La CNMV convoca la décima edición del Premio de periodismo Antonio Moreno Espejo",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b43aa6b27-bac9-4ccd-9af5-ffa4cebacba4%7d"
+        },
+        {
+          "fecha": "2026-11-30",
+          "hora": "11:20",
+          "titulo": "Advertencias de la CNMV de entidades no registradas",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b00aa8e43-ff46-4c99-81af-ffc4b6ffbba4%7d"
+        },
+        {
+          "fecha": "2026-11-25",
+          "hora": "18:23",
+          "titulo": "Nuevo sistema organizado de contratación en España: Braemar OTF",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b21ccb4f1-bd97-483c-9b8e-8e3d099cce21%7d"
+        },
+        {
+          "fecha": "2026-11-25",
+          "hora": "18:05",
+          "titulo": "La CNMV autoriza la oferta pública voluntaria de adquisición de acciones de Azkoyen presentada por Ohmnia",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b806f32fc-34c0-4b0f-b401-31b2d7cf64f4%7d"
+        },
+        {
+          "fecha": "2026-11-25",
+          "hora": "14:15",
+          "titulo": "Advertencias de entidades no registradas en supervisores internacionales",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b4a2ff209-394f-4d63-8170-a9ed63e761b3%7d"
+        },
+        {
+          "fecha": "2026-11-23",
+          "hora": "12:05",
+          "titulo": "Advertencias de la CNMV de entidades no registradas",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b65e67674-78a5-4888-a025-ad85ecc74493%7d"
+        },
+        {
+          "fecha": "2026-11-18",
+          "hora": "13:30",
+          "titulo": "Advertencias de entidades no registradas en supervisores internacionales",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bb0c4a848-4bd7-40b7-9b28-8f013ad97bc4%7d"
+        },
+        {
+          "fecha": "2026-11-16",
+          "hora": "11:50",
+          "titulo": "Advertencias de la CNMV de entidades no registradas",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bf3fcb37a-091d-4f8b-b217-60ba8b126e7e%7d"
+        }
+      ],
+      "nuevos": [
+        {
+          "fecha": "2026-12-02",
+          "hora": "16:10",
+          "titulo": "Advertencias de entidades no registradas en supervisores internacionales",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b724f0754-60f8-4049-9c4e-3df02c9b3308%7d"
+        },
+        {
+          "fecha": "2026-12-02",
+          "hora": "11:00",
+          "titulo": "La CNMV publica una guía para ayudar a identificar y prevenir las estafas relacionadas con criptoactivos",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be82fba09-0506-4ad8-adc3-b3986edda929%7d"
+        }
+      ]
+    },
+    {
+      "id": "esma-rss",
+      "nombre": "ESMA, noticias (RSS)",
+      "url": "https://www.esma.europa.eu/rss.xml",
+      "critica": true,
+      "http": 200,
+      "tipo": "application/rss+xml; charset=utf-8",
+      "bytes": 49731,
+      "sha256": "d79984b74952b98bc495932f832fefb13478cb8297456103bb79374265e0160e",
+      "horaUtc": "2026-12-03T09:56:28.338Z",
+      "error": null,
+      "cambia": false,
+      "leidos": 10,
+      "fueraDelSector": 2,
+      "omitidosPorNombre": 0,
+      "elementos": [
+        {
+          "fecha": "2026-12-01",
+          "hora": "09:37",
+          "titulo": "ESMA and national authorities to examine the use of AI in investment services",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services"
+        },
+        {
+          "fecha": "2026-11-18",
+          "hora": "09:51",
+          "titulo": "DRSP supervisory responsibilities remain unchanged following ESMA assessment",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/drsp-supervisory-responsibilities-remain-unchanged-following-esma-assessment"
+        },
+        {
+          "fecha": "2026-11-09",
+          "hora": "09:54",
+          "titulo": "EU seeks nominations for stakeholder group on tokenisation standards in finance",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance"
+        },
+        {
+          "fecha": "2026-10-29",
+          "hora": "14:26",
+          "titulo": "ESMA publishes latest edition of its newsletter",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-latest-edition-its-newsletter-45"
+        },
+        {
+          "fecha": "2026-10-29",
+          "hora": "10:05",
+          "titulo": "ESMA proposes simpler EU Taxonomy reporting",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-proposes-simpler-eu-taxonomy-reporting"
+        },
+        {
+          "fecha": "2026-10-22",
+          "hora": "16:51",
+          "titulo": "ESMA streamlines several Q&As as part of simplification efforts",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-streamlines-several-qas-part-simplification-efforts"
+        },
+        {
+          "fecha": "2026-10-20",
+          "hora": "14:34",
+          "titulo": "ESMA specifies requirements to facilitate safe use of post-trade risk reduction services",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-specifies-requirements-facilitate-safe-use-post-trade-risk-reduction"
+        },
+        {
+          "fecha": "2026-10-16",
+          "hora": "12:21",
+          "titulo": "ESMA finalises the review of guidelines on the delay in disclosure of inside information",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-finalises-review-guidelines-delay-disclosure-inside-information"
+        }
+      ],
+      "nuevos": []
+    },
+    {
+      "id": "boe-sumario",
+      "nombre": "BOE, sumario del día (API de datos abiertos)",
+      "url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261203",
+      "critica": false,
+      "http": 200,
+      "tipo": "application/xml",
+      "bytes": 188184,
+      "sha256": "02f8b928fec7181c4df2dca33c86df78cb89df45c148be63a91862de1700791d",
+      "horaUtc": "2026-12-03T09:56:28.339Z",
+      "error": null,
+      "sinEdicion": false,
+      "cambia": true,
+      "leidos": 225,
+      "fueraDelSector": 218,
+      "omitidosPorNombre": 0,
+      "elementos": [
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Resolución de 21 de noviembre de 2026, de la Secretaría General de Financiación Autonómica y Local, por la que se regula el procedimiento para la compensación de los beneficios fiscales en el Impuesto sobre Bienes Inmuebles y en el Impuesto",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25359"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada. Objeto: Suministro de Sistemas de Gestión de Claves Electrónicas (EKMS). Expediente: 2026/AR40U/00002636E.",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39898"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada. Objeto: Repuestos Aletas Estabilizadoras F-100. Expediente: 2026/AR40U/00001580E.",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39906"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: División Económica y Técnica (Cuerpo Nacional de Policía). Objeto: Adquisición de un software informático integral para la digitalización de la Unidad de Medios Aéreos de la Policía Nacional. Expedi",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39916"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Subdirección General de Planificación y Gestión Económica. Objeto: Servicio de Integración de Plataforma Online Aprendizaje LMS. Expediente: 2026Grm00003.",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39918"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Junta de Contratación del Ministerio de Cultura . Objeto: Servicio de mantenimiento de conservación preventiva de los bienes muebles e inmueble histórico declarados BIC en el Museo Nacional de Cerám",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39939"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Junta de Contratación del Ministerio de Cultura . Objeto: Servicio de limpieza del Museo Nacional de Cerámica y Artes Suntuarias 'González Martí' de Valencia. Expediente: J260008.",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39941"
+        }
+      ],
+      "nuevos": [
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Resolución de 21 de noviembre de 2026, de la Secretaría General de Financiación Autonómica y Local, por la que se regula el procedimiento para la compensación de los beneficios fiscales en el Impuesto sobre Bienes Inmuebles y en el Impuesto",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25359"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada. Objeto: Suministro de Sistemas de Gestión de Claves Electrónicas (EKMS). Expediente: 2026/AR40U/00002636E.",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39898"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada. Objeto: Repuestos Aletas Estabilizadoras F-100. Expediente: 2026/AR40U/00001580E.",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39906"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: División Económica y Técnica (Cuerpo Nacional de Policía). Objeto: Adquisición de un software informático integral para la digitalización de la Unidad de Medios Aéreos de la Policía Nacional. Expedi",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39916"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Subdirección General de Planificación y Gestión Económica. Objeto: Servicio de Integración de Plataforma Online Aprendizaje LMS. Expediente: 2026Grm00003.",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39918"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Junta de Contratación del Ministerio de Cultura . Objeto: Servicio de mantenimiento de conservación preventiva de los bienes muebles e inmueble histórico declarados BIC en el Museo Nacional de Cerám",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39939"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Junta de Contratación del Ministerio de Cultura . Objeto: Servicio de limpieza del Museo Nacional de Cerámica y Artes Suntuarias 'González Martí' de Valencia. Expediente: J260008.",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39941"
+        }
+      ]
+    },
+    {
+      "id": "consejo-rss",
+      "nombre": "Consejo de la UE, comunicados (RSS)",
+      "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+      "critica": false,
+      "http": 200,
+      "tipo": "text/xml; charset=utf-8",
+      "bytes": 13931,
+      "sha256": "76059891916e940ec91db460be052ffd31502e77b0586e8b104691cf4245bfca",
+      "horaUtc": "2026-12-03T09:56:28.340Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 20,
+      "fueraDelSector": 20,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    },
+    {
+      "id": "bce-rss",
+      "nombre": "BCE, prensa (RSS)",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "critica": false,
+      "http": 200,
+      "tipo": "application/rss+xml",
+      "bytes": 5689,
+      "sha256": "c6a4f4030b4701e5e935969c410f3594288fd8fa58abf84742d104cb6213bd8c",
+      "horaUtc": "2026-12-03T09:56:28.340Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 15,
+      "fueraDelSector": 15,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    },
+    {
+      "id": "eba-rss",
+      "nombre": "EBA, noticias (RSS)",
+      "url": "https://www.eba.europa.eu/rss.xml",
+      "critica": false,
+      "http": 200,
+      "tipo": "application/rss+xml; charset=utf-8",
+      "bytes": 19586,
+      "sha256": "2f604666e06fb6949a1332562909926b010f4afabd6155f70d056fae91336e80",
+      "horaUtc": "2026-12-03T09:56:28.341Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 10,
+      "fueraDelSector": 10,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    },
+    {
+      "id": "comision-fisma",
+      "nombre": "Comisión Europea, noticias de finanzas (DG FISMA)",
+      "url": "https://finance.ec.europa.eu/finance-news_en",
+      "critica": false,
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 174311,
+      "sha256": "86d3f473b96a0262bcc9fac214813715d28e29db9976b10e856f4ee3fde9dd23",
+      "horaUtc": "2026-12-03T09:56:28.342Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 0,
+      "fueraDelSector": 0,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    }
+  ],
+  "deNoticias": [
+    {
+      "id": "hkex-piloto-creditos-carbono-tokenizados",
+      "url": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 240334,
+      "sha256": "f039b3ecbb3f13092f07c15f90ff8838f91a85585b687df0215ba17dfd25d3e6",
+      "horaUtc": "2026-12-03T09:56:28.343Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "caiman-activos-tokenizados-1500-millones",
+      "url": "https://caymanfinance.ky/2026/12/01/cayman-islands-tokenised-real-world-assets-surpass-us1-5bn/",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 122912,
+      "sha256": "c310d370d0507589ef7639965560b6768ee53b6b5dfe9ff6c583692b5d2aad16",
+      "horaUtc": "2026-12-03T09:56:28.344Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "uphold-compra-dlt-finance",
+      "url": "https://www.dlt-finance.com/news/dltfinance-joins-uphold",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 28456,
+      "sha256": "2b42ec80690394d02ea96292132a0c949153a30650d137ac417e05622fa4f43b",
+      "horaUtc": "2026-12-03T09:56:28.345Z",
+      "error": null,
+      "igualQuePublicada": true
+    },
+    {
+      "id": "kucoin-cinco-tokens-de-acciones-xstocks",
+      "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 142904,
+      "sha256": "fdefe221ea79bfce04d7323ed713099e549686768e3289740ba808abfced68db",
+      "horaUtc": "2026-12-03T09:56:28.346Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "amf-euroclear-france-liquidacion-tokenizada",
+      "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 67965,
+      "sha256": "0c5e8701663ba171e8c8a395cf21e1bf22519ed4ee21dd0efefa557e3e1eabcc",
+      "horaUtc": "2026-12-03T09:56:28.347Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "cnmv-inscribe-emision-tokenizada-tokenkey",
+      "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 182283,
+      "sha256": "17dc102267a17e4b13c7f41e46ec44e7250c820892c21b57fbebedd4946cb99c",
+      "horaUtc": "2026-12-03T09:56:32.341Z",
+      "error": null,
+      "igualQuePublicada": true
+    },
+    {
+      "id": "reental-incidente-seguridad-18-noviembre",
+      "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 132415,
+      "sha256": "29a4925efb5e6e46a80fec396da45799067c230d6bb32379c910e37d469a4cde",
+      "horaUtc": "2026-12-03T09:56:28.347Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "bce-valores-tokenizados-garantia-2027",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 105658,
+      "sha256": "16f88d1ab68e977ab32ac7f0d8c3b45728965ea2f829fd472232491880b50fa4",
+      "horaUtc": "2026-12-03T09:56:30.909Z",
+      "error": null,
+      "igualQuePublicada": false
+    }
+  ],
+  "caidas": [],
+  "criticasCaidas": []
+}
