@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "pase": 1,
+  "fecha": "2026-12-03",
+  "edicionSha256": "249569dc7d3092e55e4e784af07215efd34286b13c68e50aa6af3b5b25f59863",
+  "veredicto": "conforme",
+  "noticias": [
+    {
+      "id": "alpaca-finra-custodia-acciones-tokenizadas",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
+        "http": 200,
+        "horaUtc": "2026-12-03T09:58:58Z",
+        "sha256": "ea6f4fcac22375706f16c35fa75e1b7a1e3bf760898b25ce632cf8d1e3d33d3c",
+        "caida": false
+      },
+      "literal": "backing more than 90% of tokenized stocks",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "sharegain-digital-asset-prestamo-valores-canton",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://blog.digitalasset.com/press-release/sharegain-and-digital-asset-partner-to-advance-securities-lending",
+        "http": 200,
+        "horaUtc": "2026-12-03T09:58:58Z",
+        "sha256": "18b90556e8d1c4c9037d638fad01b657350476bec7b64ace4ff6eebb16e08ee8",
+        "caida": false
+      },
+      "literal": "Sharegain is now live on Canton",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "hkex-piloto-creditos-carbono-tokenizados",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
+        "http": 200,
+        "horaUtc": "2026-12-03T09:58:58Z",
+        "sha256": "df5a65b4bbf651eca3f0ffbe48fa208b95f4cc0cf0e74f6ecc5fb7d4112ff99a",
+        "caida": false
+      },
+      "literal": "Core Climate",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "midas-mtbill-redstone-settle-salida-inmediata",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
+        "http": 200,
+        "horaUtc": "2026-12-03T09:42:10Z",
+        "sha256": "275f4a5d98c72633be942e7ee4aacb471bbddf290fffdc1fbc46bdbae80f4862",
+        "caida": false
+      },
+      "literal": "No KYC is needed to sell mTBILL on Settle",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "uphold-compra-dlt-finance",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.dlt-finance.com/news/dltfinance-joins-uphold",
+        "http": 200,
+        "horaUtc": "2026-12-03T09:59:01Z",
+        "sha256": "2b42ec80690394d02ea96292132a0c949153a30650d137ac417e05622fa4f43b",
+        "caida": false
+      },
+      "literal": "nine MiFID investment-firm licences",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "plume-boveda-blackopal-binance-wallet",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.plume.org/blog/plume-expands-institutional-rwa-access-through-binance-wallet",
+        "http": 200,
+        "horaUtc": "2026-12-03T09:46:18Z",
+        "sha256": "bdf547a022a58604ba9ccffa0644a4468485f9f542e4555ccaa62ba7ee1d8a6f",
+        "caida": false
+      },
+      "literal": "The BlackOpal Vault (nOPAL) is available from launch, with FalconX Credit (nFXCF) to follow",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "reental-incidente-seguridad-18-noviembre",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
+        "http": 200,
+        "horaUtc": "2026-12-03T09:59:02Z",
+        "sha256": "00c831e8cb0740946e7aebe9f3f985d59ae20ff9cf17061f144de70a14f04c98",
+        "caida": false
+      },
+      "literal": "499.000 USDT",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "bce-valores-tokenizados-garantia-2027",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+        "http": 200,
+        "horaUtc": "2026-12-03T09:59:02Z",
+        "sha256": "17912816233413dd27bbffef73fc108b706287dfe20d046c7b16bbd252b37f39",
+        "caida": false
+      },
+      "literal": "June 2027",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    }
+  ],
+  "hoyCorrecto": true,
+  "faltaAlgo": [],
+  "correcciones": []
+}

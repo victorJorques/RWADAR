@@ -1,0 +1,174 @@
+Products
+Developers
+Institutional
+Asset Issuers
+News
+Company
+CONTACT US
+Products
+Developers
+Institutional
+Asset Issuers
+News
+Company
+CONTACT US
+HOME
+/
+BLOG
+/
+INTEGRATIONS
+RedStone Settle Powers Instant Redemptions for Midas’s mTBILL
+BY
+[persona]
+•
+DECEMBER 1, 2026
+•
+5 MIN READ
+COPY TEXT FOR AI
+Copied for AI! ⚡
+Copied!
+CONTENTS
+How Settle Works for mTBILL
+Why Exit Routes Matter for Tokenized Treasuries
+Settle in the RedStone Stack
+Frequently Asked Questions
+About RedStone
+About Midas
+
+Midas has added RedStone Settle as an instant redemption option for mTBILL, its tokenized US Treasury bill product, so holders can sell mTBILL in a single onchain transaction.
+
+TL;DR
+EXECUTIVE SUMMARY
+mTBILL is a tokenized RWA issued by Midas that gives investors onchain exposure to short-term US Treasury bills.
+mTBILL holders can now exit their positions instantly via Settle on Ethereum mainnet from the mTBILL page on Midas’s site.
+No KYC is needed to sell mTBILL on Settle; wallets are screened against sanctions lists, and Settle is not available to US persons.
+Covering the redemptions are qualified liquidity providers competing in an auction to take over the position and redeem natively.
+How Settle Works for mTBILL
+
+Midas tokenizes institutional investment strategies as ERC-20 tokens, called mTokens, that work across DeFi protocols such as Morpho and Pendle. Midas reports more than $4 billion in cumulative asset issuance and more than $50 million in yield paid to holders. In March 2026 it raised a $50 million Series A led by RRE and Creandum.
+
+mTBILL is Midas’s tokenized US Treasury bill product, giving holders exposure to short-duration US Treasuries. Ethereum is its main chain, and most of its DeFi activity is on Pendle. Midas offers mTBILL holders several ways to exit, including its own instant redemption. Starting today, RedStone Settle is another route for instant mTBILL redemptions. A holder follows the link on Midas’s mTBILL page to settle.redstone.finance, connects a wallet, enters an amount and sees the price before confirming. The swap is atomic: both legs settle in the same transaction, or neither does. The first redemption has already been carried out this way.
+
+Behind the swap, a liquidity provider who covered the instant liquidity needed for the exit takes on the waiting period and redeems the mTBILL with Midas through the standard process, which settles in up to two business days. Midas’s operations stay as they are, and the holder has no redemption request to track.
+
+Why Exit Routes Matter for Tokenized Treasuries
+
+A tokenized investment strategy moves onchain in seconds, but the underlying strategy still redeems on a cycle. Issuers close that gap with instant liquidity pools, and every pool is finite. When many holders redeem at once, a single pool can run dry, so some of the holders have to wait for the standard cycle.
+
+More independent sources of exit liquidity spread that load. Midas presents exits as a choice of routes. An extra route funded by separate capital means a holder’s exit doesn’t depend on the balance of one pool. We set out the trade-offs between these models in a recent blog post, which uses Midas’s mF-ONE as its worked example.
+
+The same question shapes how lending markets treat a token as collateral: a curator can only lend against an asset that can be sold quickly when a position needs closing. Settle was first built for that problem.
+
+Settle in the RedStone Stack
+
+RedStone Settle is RedStone’s liquidity product for tokenized assets. It sits alongside RedStone’s price feeds and Credora risk ratings, and has already been announced for NYLIM HYB fund, tokenized by Centrifuge. Explore the Settle app now.
+
+“Settle adds another exit route for mTBILL holders, and having more routes means less dependence on any single pool of liquidity. It also lets issuers keep less of their own capital on standby for exits and put more of it into their products.”
+
+[persona], RedStone Co-Founder & COO
+
+“Investors check the exit before they invest. RedStone Settle gives mTBILL holders another route next to our own instant redemption, backed by a separate pool of capital and settled in one transaction.”
+
+[persona], Midas Co-Founder & CEO
+
+Frequently Asked Questions
+What is RedStone Settle?
+What is Midas mTBILL?
+How is selling on Settle different from redeeming with Midas?
+Who can use RedStone Settle?
+About RedStone
+
+RedStone is the data layer for institutional DeFi, delivering secure, low-latency price feeds for digital assets, RWAs, stablecoins, LSTs, LRTs, and Bitcoin LSTs across 110+ chains. Trusted by 200+ clients, including Securitize, Morpho, Pendle, Spark, Ether.fi, Ethena, Lombard, and Compound, RedStone powers lending, stablecoins, perpetuals, and tokenized asset markets with custom pricing infrastructure built for complex onchain systems. RedStone provides data for tokenized products including BlackRock’s BUIDL, Apollo ACRED, and Hamilton Lane SCOPE. Zero mispricing events. 100% uptime. Learn more at redstone.finance.
+
+About Midas
+
+Midas is a platform for composable onchain investment products. It gives investors exposure to institutional strategies, run by professional strategy managers, through its performance-linked mTokens. These tokens offer full transparency, instant redemptions, and native composability across DeFi.
+
+Founded in 2024 by [persona] (formerly Goldman Sachs), [persona] (FJ Labs), and [persona] (formerly Ondo Finance), Midas is backed by leading investors including RRE, Creandum, Framework Ventures, HV Capital, Ledger Cathay and Coinbase Ventures. The company recently secured $50M in Series A funding, building on a track record that includes over $4B in asset issuance and $50M+ in yield paid out to date.
+
+SHARE THIS ARTICLE
+Copy text for AI
+Share on X
+LinkedIn
+Copy Link
+DISCOVER MORE
+Related Insights & Updates
+View All Articles
+NOV 24, 2026
+6 MIN READ
+SPLUS’s Reserves Are Now Independently Verified by RedStone
+
+RedStone’s Proof of Reserve dashboard for Sierra’s SPLUS shows what backs every token, from the onchain vault position down to the RWAs in OpenTrade’s Prime+ vault.
+
+READ STORY
+INTEGRATIONS
+NOV 24, 2026
+6 MIN READ
+RealFi’s USDrf and sUSDrf Get a Full RedStone Stack for Lending Markets
+
+RedStone brings a NAV feed, an sUSDrf exchange rate feed, Credora ratings, and a Proof of Reserves dashboard to RealFi’s private credit-backed stablecoin.
+
+READ STORY
+INTEGRATIONS
+OCT 26, 2026
+4 MIN READ
+RedStone Enables DeFi in the Dogecoin ecosystem with DogeOS
+
+RedStone oracle infrastructure is now integrated with DogeOS, the app layer for the Dogecoin ecosystem built by the team behind MyDoge, the #1 Dogecoin wallet. DOGE holders have waited more than a decade to use their coins in DeFi. RedStone supplies the price data that lending markets, perpetuals, and stablecoins can rely on, enabling builders […]
+
+READ STORY
+INTEGRATIONS
+
+The infrastructure for onchain finance.
+
+$RED Token
+Bug Bounty
+ISO/IEC 27001:2022 Certified
+PRODUCTS
+Product Stack
+Institutional
+Price Feeds
+Proof of Reserve
+Atom
+Bolt
+RedStone Live
+RedStone Settle
+COMPANY
+Clients
+Developers
+Docs
+About Us
+Careers
+Security
+Contact
+Brand kit
+NEWS
+Blog
+Case Studies
+Reports
+RSS News feed
+SOCIALS
+Telegram
+X (Twitter)
+Discord
+YouTube
+GitHub
+LinkedIn
+
+© 2026 RedStone. All rights reserved.
+
+Security
+MICA white paper
+Privacy Policy
+Terms of Use
+contact@redstone.finance
+Manage Cookies
+We Value Your Privacy
+
+RedStone uses cookies to enhance your experience with our blockchain oracle services. We process your data in accordance with GDPR requirements to provide personalized content and analyze our traffic.
+
+By clicking "Accept All", you consent to our use of cookies. Customize your preferences anytime.
+Learn more | Privacy Policy | Terms of Service
+CUSTOMIZE
+REJECT OPTIONAL
+ACCEPT ALL

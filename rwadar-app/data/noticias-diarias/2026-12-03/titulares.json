@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "fecha": "2026-12-03",
+  "guia": {
+    "ruta": "rwadar-editorial-source/noticias/GUIA-TITULARES.md",
+    "sha256": "728b4c59aa61ee47b0e3eaabc1a30e826866c9859f3c40e4777a675b4a57de6f"
+  },
+  "noticias": [
+    {
+      "id": "alpaca-finra-custodia-acciones-tokenizadas",
+      "propuestas": {
+        "es": [
+          "El bróker del 90 % de las acciones en token, con sí de FINRA",
+          "FINRA deja a Alpaca guardar también las acciones en token",
+          "Alpaca podrá custodiar acciones en token con aval de FINRA"
+        ],
+        "en": [
+          "The broker behind 90% of tokenised stocks gets FINRA nod",
+          "FINRA lets Alpaca hold tokenised stocks as well",
+          "Alpaca wins FINRA approval to custody tokenised stocks"
+        ]
+      },
+      "elegido": {
+        "es": "El bróker del 90 % de las acciones en token, con sí de FINRA",
+        "en": "The broker behind 90% of tokenised stocks gets FINRA nod"
+      },
+      "motivo": "La cifra del 90 % dice al lector por qué importa ese bróker y «el sí de FINRA» dice qué cambia; las otras dos exigen saber qué es Alpaca.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-bolsa-nueva-york-fachada",
+        "encaje": "propia",
+        "alternativas": [
+          "real-sec-washington",
+          "acciones-eeuu"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "sharegain-digital-asset-prestamo-valores-canton",
+      "propuestas": {
+        "es": [
+          "Prestar tus acciones, ahora también en token: Sharegain",
+          "Sharegain lleva el préstamo de valores a Canton Network",
+          "El préstamo de valores llega a los mercados tokenizados"
+        ],
+        "en": [
+          "Lending your shares, now as tokens too: Sharegain",
+          "Sharegain brings securities lending to Canton Network",
+          "Securities lending reaches tokenised markets"
+        ]
+      },
+      "elegido": {
+        "es": "Prestar tus acciones, ahora también en token: Sharegain",
+        "en": "Lending your shares, now as tokens too: Sharegain"
+      },
+      "motivo": "Empieza por lo que el lector entiende (prestar sus acciones) y dice qué empresa lo hace; la segunda exige saber qué es Canton y la tercera no dice quién.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-pantalla-cotizaciones-grafico",
+        "encaje": "propia",
+        "alternativas": [
+          "acciones-movil",
+          "banco-sala"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "hkex-piloto-creditos-carbono-tokenizados",
+      "propuestas": {
+        "es": [],
+        "en": []
+      },
+      "elegido": {
+        "es": "La Bolsa de Hong Kong prueba créditos de carbono en tokens",
+        "en": "Hong Kong’s exchange tests carbon credits as tokens"
+      },
+      "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
+      "heredado": "2026-12-02",
+      "foto": {
+        "clave": "real-sala-servidores-bastidores",
+        "encaje": "propia",
+        "alternativas": [
+          "real-servidores-cables",
+          "planeta-noche"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "midas-mtbill-redstone-settle-salida-inmediata",
+      "propuestas": {
+        "es": [
+          "mTBILL, letras de EE. UU. en token, suma otra salida rápida",
+          "Vender mTBILL al momento: Midas añade la vía de RedStone",
+          "Midas suma RedStone Settle al reembolso de mTBILL"
+        ],
+        "en": [
+          "mTBILL, tokenised US T-bills, adds another quick exit",
+          "Selling mTBILL instantly: Midas adds RedStone’s route",
+          "Midas adds RedStone Settle to mTBILL redemptions"
+        ]
+      },
+      "elegido": {
+        "es": "mTBILL, letras de EE. UU. en token, suma otra salida rápida",
+        "en": "mTBILL, tokenised US T-bills, adds another quick exit"
+      },
+      "motivo": "Explica qué es mTBILL (letras de EE. UU. en token, una ficha de RWAdar) y qué cambia (otra salida rápida), sin prometer que siempre haya liquidez.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-tesoro-eeuu-fachada",
+        "encaje": "propia",
+        "alternativas": [
+          "fondos-liquidez",
+          "moneda-digital"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "uphold-compra-dlt-finance",
+      "propuestas": {
+        "es": [],
+        "en": []
+      },
+      "elegido": {
+        "es": "Uphold compra la alemana DLT Finance para valores en tokens",
+        "en": "Uphold buys Germany’s DLT Finance for tokenised securities"
+      },
+      "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
+      "heredado": "2026-12-02",
+      "foto": {
+        "clave": "real-bolsa-francfort-toro-oso",
+        "encaje": "propia",
+        "alternativas": [
+          "real-sede-bafin-francfort",
+          "red-europea"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "plume-boveda-blackopal-binance-wallet",
+      "propuestas": {
+        "es": [
+          "Cobros con tarjeta en Brasil, en token en Binance Wallet",
+          "Binance Wallet abre una sección de activos reales con Plume",
+          "Plume lleva su bóveda BlackOpal a Binance Wallet"
+        ],
+        "en": [
+          "Brazil card payments, as tokens inside Binance Wallet",
+          "Binance Wallet opens a real-world asset hub with Plume",
+          "Plume brings its BlackOpal vault to Binance Wallet"
+        ]
+      },
+      "elegido": {
+        "es": "Cobros con tarjeta en Brasil, en token en Binance Wallet",
+        "en": "Brazil card payments, as tokens inside Binance Wallet"
+      },
+      "motivo": "Lo concreto y sorprendente primero (cobros con tarjeta de Brasil dentro de una cartera cripto conocida); las otras dos son más genéricas o exigen saber qué es BlackOpal.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-datafono-tarjeta",
+        "encaje": "propia",
+        "alternativas": [
+          "pago-online",
+          "moneda-digital"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "reental-incidente-seguridad-18-noviembre",
+      "propuestas": {
+        "es": [],
+        "en": []
+      },
+      "elegido": {
+        "es": "Reental repone con dinero propio los 499.000 USDT robados",
+        "en": "Reental repays 499,000 stolen USDT from its own funds"
+      },
+      "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
+      "heredado": "2026-12-02",
+      "foto": {
+        "clave": "real-servidores-cables",
+        "encaje": "propia",
+        "alternativas": [
+          "servidores-seguridad",
+          "alerta-fraude"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "bce-valores-tokenizados-garantia-2027",
+      "propuestas": {
+        "es": [],
+        "en": []
+      },
+      "elegido": {
+        "es": "El BCE aceptará ciertos valores tokenizados en garantía",
+        "en": "ECB to accept some tokenised securities as collateral"
+      },
+      "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
+      "heredado": "2026-12-02",
+      "foto": {
+        "clave": "real-bce-francfort",
+        "encaje": "propia",
+        "alternativas": [
+          "instituciones-ue",
+          "real-monedas-euro-bandera"
+        ],
+        "faltaria": null
+      }
+    }
+  ]
+}

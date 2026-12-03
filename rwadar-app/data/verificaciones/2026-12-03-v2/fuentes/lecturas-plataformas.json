@@ -1,0 +1,266 @@
+{
+ "alpaca-blog-finra": {
+  "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
+  "horaUtc": "2026-12-03T09:45:29Z",
+  "http": 200,
+  "archivo": "fuentes/alpaca-blog-finra.txt",
+  "sha256": "e6f88de845564d8ef7ebf62a072baf4c569a4d8f956891d017f879b365faed9c",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "alpaca-disclosures": {
+  "url": "https://alpaca.markets/disclosures",
+  "horaUtc": "2026-12-03T09:45:39Z",
+  "http": 200,
+  "archivo": "fuentes/alpaca-disclosures.txt",
+  "sha256": "2a0053872b38a7ebd5e46c63b7f8dd239d93f6ce90c37ed30ba28dcb4b6d0ecb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "alpaca-web": {
+  "url": "https://alpaca.markets/",
+  "horaUtc": "2026-12-03T09:45:34Z",
+  "http": 200,
+  "archivo": "fuentes/alpaca-web.txt",
+  "sha256": "05fa0b91396806524d7a18cb709dcd5b37bd6dec07831a2680a9dd0000da3a72",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "binance-rwa-anuncio": {
+  "url": "https://www.binance.com/en/support/announcement/detail/a083ee130bf34f3cb36d00364a8e3351",
+  "horaUtc": "2026-12-03T09:48:20Z",
+  "http": 405,
+  "archivo": "fuentes/binance-rwa-anuncio.txt",
+  "sha256": "cae512d4a5c544473ab59b5685f4444b6e4a9d62e8aae6230fac39f05a8c6295",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bitwise-pplus": {
+  "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+  "horaUtc": "2026-12-03T09:46:22Z",
+  "http": 200,
+  "archivo": "fuentes/bitwise-pplus.txt",
+  "sha256": "a4f689c9fd77b2b9f316222e082bc48f302c18674d6706ae582aa2c8060046ca",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "blackant-web": {
+  "url": "https://blackant.tech/",
+  "horaUtc": "2026-12-03T09:48:05Z",
+  "http": 200,
+  "archivo": "fuentes/blackant-web.txt",
+  "sha256": "7e43698d4a826eb69669e6de2233a326569101316df30eaafe51a03dddc40e97",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bosko-invest": {
+  "url": "https://invest.bosko.es/",
+  "horaUtc": "2026-12-03T09:47:44Z",
+  "http": 200,
+  "archivo": "fuentes/bosko-invest.txt",
+  "sha256": "afd9de635c40d26c8dac6b22d914f50e345ea22b372152e28df591a66c8be066",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "brickken-live": {
+  "url": "https://www.brickken.com/live-tokenizations",
+  "horaUtc": "2026-12-03T09:47:30Z",
+  "http": 200,
+  "archivo": "fuentes/brickken-live.txt",
+  "sha256": "cb47844ba1625553bb7bde2ce33e2cdf21e29eb88f0b2cf225c4fad6d75c99c1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "brickken-web": {
+  "url": "https://www.brickken.com/",
+  "horaUtc": "2026-12-03T09:47:25Z",
+  "http": 200,
+  "archivo": "fuentes/brickken-web.txt",
+  "sha256": "28c637fe09af77efc60a1bcc686153aafb47e259f116dca0019bcc3b66536c4a",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "credix-app": {
+  "url": "https://app.credix.finance/",
+  "horaUtc": "2026-12-03T09:46:51Z",
+  "http": 200,
+  "archivo": "fuentes/credix-app.txt",
+  "sha256": "009f5bed247fd29f09ae5c92ea5e2c5cef24969f606bd13a3fff0545e8ca1915",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "credix-web": {
+  "url": "https://credix.finance/",
+  "horaUtc": "2026-12-03T09:46:46Z",
+  "http": 200,
+  "archivo": "fuentes/credix-web.txt",
+  "sha256": "a2c4cef857effecf1bbb3fdc09a847aadf562aa22e351d6e67341cd90ebfe11e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "da-nri": {
+  "url": "https://blog.digitalasset.com/press-release/nri-and-digital-asset-sign-mou-on-the-provision-of-tokenized-real-world-assets",
+  "horaUtc": "2026-12-03T09:46:41Z",
+  "http": 200,
+  "archivo": "fuentes/da-nri.txt",
+  "sha256": "3575ebface3f5647a20cc1d5fb6d4d10395c18a468e33e3252225fb8260d6a2b",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "da-sharegain": {
+  "url": "https://blog.digitalasset.com/press-release/sharegain-and-digital-asset-partner-to-advance-securities-lending",
+  "horaUtc": "2026-12-03T09:46:36Z",
+  "http": 200,
+  "archivo": "fuentes/da-sharegain.txt",
+  "sha256": "4d82beedf60dbd55b21bab772c357cd2b5fcf74c6bb644c678dcdfa3ae6aa260",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "dlt-finance-web": {
+  "url": "https://dlt-finance.com/",
+  "horaUtc": "2026-12-03T09:45:50Z",
+  "http": 200,
+  "archivo": "fuentes/dlt-finance-web.txt",
+  "sha256": "291cfb39961dec1acd6a11a7c3e5d004fc53a5727fcf130cf750659f47303d6a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "gbx-app": {
+  "url": "https://app.gbx.ai/",
+  "horaUtc": "2026-12-03T09:48:00Z",
+  "http": 200,
+  "archivo": "fuentes/gbx-app.txt",
+  "sha256": "c64cccfd882be27c0ae961baecc9d31dff33726bc1a83394bbae4a56072c86f2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hkex-carbono": {
+  "url": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
+  "horaUtc": "2026-12-03T09:47:06Z",
+  "http": 200,
+  "archivo": "fuentes/hkex-carbono.txt",
+  "sha256": "89fe420ffe0b96cab50f5a0014cacad41e2fb7c53ab858b35df41101512b85be",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "hokenfi-web": {
+  "url": "https://hokenfi.com/",
+  "horaUtc": "2026-12-03T09:47:19Z",
+  "http": 200,
+  "archivo": "fuentes/hokenfi-web.txt",
+  "sha256": "f2e629699da39ee88b494ab31ee5bbbbdcf898a840e9ae67ea53162eecc82f91",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "japanst-touchstone": {
+  "url": "https://japan-st.jp/issues/2026-12-tcm-121-d-square-shin-sapporo/",
+  "horaUtc": "2026-12-03T09:48:30Z",
+  "http": 200,
+  "archivo": "fuentes/japanst-touchstone.txt",
+  "sha256": "0437cec232e821342de544280fbfad5f1d6ef7d8747f1690c6a330f205bb2620",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kabal-web": {
+  "url": "https://www.soykabal.com/",
+  "horaUtc": "2026-12-03T09:47:49Z",
+  "http": 200,
+  "archivo": "fuentes/kabal-web.txt",
+  "sha256": "7b7ec0f2c2d62aeb4ee8bfa3497d6534d22a4c63647082bf1b9b0a44cff0e258",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mb-oferta": {
+  "url": "https://www.mercadobitcoin.com.br/oferta-publica",
+  "horaUtc": "2026-12-03T09:48:15Z",
+  "http": 403,
+  "archivo": "fuentes/mb-oferta.txt",
+  "sha256": "55205208eb3bd2c84ed7fe2b6915b11787822404f34e5f1c9922ca6c171352fe",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ondo-prime": {
+  "url": "https://ondo.finance/blog/introducing-ondo-prime",
+  "horaUtc": "2026-12-03T09:48:24Z",
+  "http": 200,
+  "archivo": "fuentes/ondo-prime.txt",
+  "sha256": "4483bbb85d5c7dbfb82e751950ea9beebac9cf0fd024054569749465ebc469a4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "plume-binance": {
+  "url": "https://www.plume.org/blog/plume-expands-institutional-rwa-access-through-binance-wallet",
+  "horaUtc": "2026-12-03T09:46:18Z",
+  "http": 200,
+  "archivo": "fuentes/plume-binance.txt",
+  "sha256": "bdf547a022a58604ba9ccffa0644a4468485f9f542e4555ccaa62ba7ee1d8a6f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "plume-vaults": {
+  "url": "https://app.plume.org/vaults",
+  "horaUtc": "2026-12-03T09:46:13Z",
+  "http": 200,
+  "archivo": "fuentes/plume-vaults.txt",
+  "sha256": "77e4d13cb6e82533d0e8a79f1c8b45c953fa90364d8c4a61f392e26f88c537fa",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "plume-web": {
+  "url": "https://plume.org/",
+  "horaUtc": "2026-12-03T09:46:08Z",
+  "http": 200,
+  "archivo": "fuentes/plume-web.txt",
+  "sha256": "0328343e4faca4b39acf7ec4536dd66a566cd17b4bc2230033b4cf22bd303b90",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "redstone-web": {
+  "url": "https://www.redstone.finance/",
+  "horaUtc": "2026-12-03T09:46:56Z",
+  "http": 200,
+  "archivo": "fuentes/redstone-web.txt",
+  "sha256": "98129c8576d110758a86b706f2f34f508f44170770fd538e53c97c6d1993c9f1",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "sharegain-web": {
+  "url": "https://www.sharegain.com/",
+  "horaUtc": "2026-12-03T09:46:31Z",
+  "http": 200,
+  "archivo": "fuentes/sharegain-web.txt",
+  "sha256": "7206383f7d349e6f0e751e39e2d70c78416bdfce504b8bb4e027431d888e72a4",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "sinq-web": {
+  "url": "https://sinqtoken.com/",
+  "horaUtc": "2026-12-03T09:48:10Z",
+  "http": 200,
+  "archivo": "fuentes/sinq-web.txt",
+  "sha256": "a8cadd9db6e64608f0f5a54b917cdcd15bc1829f7f682fa4141a80532e47725f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stokr-featured": {
+  "url": "https://stokr.io/featured-assets",
+  "horaUtc": "2026-12-03T09:46:03Z",
+  "http": 200,
+  "archivo": "fuentes/stokr-featured.txt",
+  "sha256": "47e80d4613c6b405a6ae3df733906d4223a267a438b3f049d5e41124b3b33d10",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stokr-web": {
+  "url": "https://stokr.io/",
+  "horaUtc": "2026-12-03T09:45:55Z",
+  "http": 200,
+  "archivo": "fuentes/stokr-web.txt",
+  "sha256": "313c7f830fa78feaa94dd18fa3865db3ea8052778124c8ab286df054e66dbd32",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "tendencia-inv": {
+  "url": "https://www.tendenciatotal.com/inversiones/",
+  "horaUtc": "2026-12-03T09:47:38Z",
+  "http": 200,
+  "archivo": "fuentes/tendencia-inv.txt",
+  "sha256": "edecabd535c8f281171e02e5f397ab74429402254bc60eb5e912495c1e119b3e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tokenone-web": {
+  "url": "https://tokenone.com.br/",
+  "horaUtc": "2026-12-03T09:47:11Z",
+  "http": 200,
+  "archivo": "fuentes/tokenone-web.txt",
+  "sha256": "889dd2b4cf013a144ab484ffeda56f198b2bc9d73f4dacc4b07f21fa2167a1dd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tytl-web": {
+  "url": "https://tytl.ai/",
+  "horaUtc": "2026-12-03T09:47:55Z",
+  "http": 200,
+  "archivo": "fuentes/tytl-web.txt",
+  "sha256": "e521e855c30dcbddb01c23d577e27179a39f24b182b85592e1c252fb87c9659e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "uphold-web": {
+  "url": "https://uphold.com/",
+  "horaUtc": "2026-12-03T09:45:44Z",
+  "http": 200,
+  "archivo": "fuentes/uphold-web.txt",
+  "sha256": "7e2960ab893236855ea7072b185c2baf5831c38a2c02eb57a90e54bfd6db7903",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

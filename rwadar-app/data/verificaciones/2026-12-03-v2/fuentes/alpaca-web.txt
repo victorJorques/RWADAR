@@ -1,0 +1,348 @@
+Trade
+Build
+Connect
+Developers
+Resources
+Sign in
+Contact Sales
+Agent-first brokerage and clearing infrastructure
+
+Access data, execute trades, build products, and automate financial operations across US stocks, options, and crypto—through one modern API built for agents, traders, builders, and businesses.
+
+Get started
+Talk to our team
+
+TRUSTED BY MILLIONS OF TRADERS AND HUNDREDS OF FINANCIAL INSTITUTIONS
+
+Build and trade with Alpaca
+Disclosures
+Broker API
+
+Infrastructure for modern finance
+
+Trusted by hundreds of financial institutions worldwide, our self-clearing infrastructure lets you launch and scale a brokerage while we manage ledgering, clearing, settlement, and custody behind the scenes.
+
+Explore Broker API
+Institutional-grade clearing infrastructure
+
+Power your brokerage with the same self-clearing infrastructure trusted by leading financial institutions. As a direct member of DTCC, NSCC, FICC, and OCC, Alpaca delivers the clearing, settlement, and custody capabilities to scale with confidence.
+
+Unified trading & execution
+
+From retail-friendly fractional shares and advanced order types to FIX connectivity for institutional order flow, our APIs provide the sophisticated trading infrastructure required to power the world’s most advanced financial apps.
+
+Manage broker-dealer operations
+
+Ledgering, clearing, settlement, reconciliation, regulatory reporting, and other middle and back office operations are all handled through a single API.
+
+Tools to support revenue growth
+
+From day-one execution to long-term growth, our modular infrastructure gives you the building blocks to launch, scale, and generate revenue through fully paid securities lending and configurable fee models.
+
+Trading API
+
+The API for the modern quant
+
+Trade, backtest, and automate strategies with a modern API. The same endpoints that power paper and live trading are agent-native — drop our official MCPs into Claude, ChatGPT, or any agent stack.
+
+Explore Trading API
+Multiple asset classes, one API
+
+Trade stocks, ETFs, equity and index options, and crypto from one account.
+
+Robust paper trading environment
+
+Build, test, and refine multiple strategies in Alpaca’s real-time paper trading environment using the same API and order logic as live trading. Simulate performance across market conditions, run strategies in parallel, and move to live without rebuilding your integration.
+
+Market data with every account
+
+Real-time and historical market data included with every account. Snapshots, bars, quotes, and trades via REST or WebSocket.
+
+Institutional scale and complexity
+
+Route market, limit, stop, stop-limit, trailing stop, and bracket orders with the precision advanced strategies demand. Use FIX 4.2 connectivity for low-latency, high-throughput order submission, cancellation, and modification. Submit single-leg or multi-leg options strategies in a single request and manage complex positions entirely through code.
+
+Purpose-built to support you at scale
+
+As of November 2026
+
+300+
+
+Global partners
+
+60+
+
+Partner countries
+
+10
+
+Global licenses
+
+16M+
+
+Active accounts
+
+A brokerage platform built like a developer tool
+
+Most brokerages bolt an API onto legacy rails as an add-on. We built self-clearing infrastructure purpose-built for programmability, exposed through a modern REST API and FIX surface.
+
+We spent a decade turning finance’s black boxes into clean, programmable layers. Once a system is that legible, you don’t need a developer to operate it. An agent can.
+
+Expand what your platform can offer
+Disclosures
+Tradable Asset Classes
+US Stocks & ETFs
+
+Offer access to 11,000+ US stocks and ETFs, with fractional investing from $1.
+
+Learn more
+Global Stocks
+
+Offer access to international markets including German stocks, UK stocks and UCITS ETFs, Dutch stocks, and Hong Kong stocks.
+
+Learn more
+IPO
+
+Offer access to US IPOs through notional-based conditional buy orders and API participation.
+
+Learn more
+Options
+
+Offer single- and multi-leg equity and index options strategies through Level 3.
+
+Learn more
+Fixed Income
+
+Offer US Treasuries and corporate bonds with competitive execution.
+
+Learn more
+Crypto
+
+Offer 35+ cryptocurrencies with secure MPC custody and 24/7 trading through the same API as equities.
+
+Learn more
+Yield & Monetization
+High-Yield Cash
+
+Sweep idle balances into FDIC-insured accounts to earn yield.
+
+Fully Paid Securities Lending
+
+Generate additional income from fully paid shares while maintaining customer positions.
+
+Data & Infrastructure
+Market Data
+
+Access real-time and historical bars, quotes, and trades for US and global equities, options, fixed income, crypto and market news.
+
+Learn more
+Self-Clearing
+
+Build on Alpaca’s in-house trading, clearing, and settlement infrastructure to reduce third-party dependencies and streamline operations from execution through settlement.
+
+Flexible Account Structures
+
+Choose among Fully Disclosed, Omnibus, and OmniSub models based on your licensing, customer experience, and operating needs.
+
+Tokenization
+Tokenization
+
+Expand distribution and connect US and Global stocks to on-chain markets and traditional liquidity through Alpaca’s self-clearing, FINRA-member broker-dealer.
+
+Learn more
+Instant Tokenization Network
+
+Connect to 24/7 tokenized markets with instant in-kind minting and redemption of underlying securities.
+
+Learn more
+Trusted by those building the future of finance
+Disclosures
+
+"
+As a US-licensed financial institution powering the tokenized US stocks and ETF market, Alpaca brings leading expertise in brokerage infrastructure... helping users gain confidence in their Tokenized Stocks positions."
+
+[persona]
+
+Co-Founder and CEO of Crypto.com
+
+"
+For us, the priority was making US stock access a coherent part of the BingX experience. The integration with Alpaca helps eligible users access another major market through the platform they already use."
+
+[persona]
+
+Chief Strategy Officer at BingX
+
+"
+Working with Alpaca, a partner that understands both traditional institutional standards and modern API-driven scalability, ensures users accessing services through the Bybit platform receive a reliable, top-tier experience."
+
+[persona]
+
+Co-Founder and CEO of Bybit
+
+"
+Working with Alpaca allows us to tokenize US stocks and ETFs with the speed, accessibility, and programmability of blockchain for these global investors."
+
+[persona]
+
+Chief Executive Officer, Ondo Finance
+
+"
+There are service providers that tell you, this is what we have, take it or leave it. Not Alpaca. They listen. They understand our region. They’re helping us offer the best possible products to our clients."
+
+[persona]
+
+Co-Founder & Deputy CEO, ZAD
+
+Global infrastructure built for scale
+
+Build with Alpaca’s multi-jurisdictional regulatory footprint, self-clearing capabilities, and enterprise-grade security.
+
+Global licensing
+
+United States
+
+Alpaca Clearing — SEC-registered broker-dealer and member of FINRA, SIPC, and Nasdaq
+Alpaca Crypto LLC — FinCEN-registered Money Services Business
+Alpaca Derivatives LLC — CFTC-registered and NFA-member Futures Commission Merchant
+
+Europe
+
+Alpaca Europe A.V., S.L.U. — MiFID II investment firm registered with the CNMV and passported across 30 countries
+
+United Kingdom
+
+Alpaca UK, Trading name for WealthKernel Limited — FCA-regulated entity
+
+India
+
+Alpaca Securities India IFSC Private Limited — IFSCA-regulated broker-dealer and Global Access Provider
+Alpaca PSP India IFSC Private Limited — IFSCA-regulated Payment Service Provider
+
+Japan
+
+AlpacaJapan Co., Ltd. — Registered Financial Instruments Business Operator regulated by the FSA
+
+Bahamas
+
+AlpacaX Crypto Ltd. — Digital Assets Business under the Digital Assets and Registered Exchanges Act
+AlpacaX Securities Ltd. — Broker-dealer under the Securities Industry Act
+Self-clearing & self-custody
+We provide clearing and custody services as a DTCC member through participation in DTC, memberships in NSCC and FICC, and as an OCC clearing member, supporting trade processing and settlement for our global partners and customers.
+Ledgering, clearing & settlement
+We manage the complete post-trade lifecycle, including reconciliation, regulatory reporting, and other middle- and back-office functions, through a single API.
+Secure & private by design
+We maintain industry-recognized security and privacy certifications: ISO 27001:2022 certified, SOC 2 Type II controls, GDPR, EU US DPF, CSA Level 1, and ICO standards.
+Digital asset licensing and registration
+Our crypto offerings are provided through our US registered Money Services Businesses (MSB) with FinCEN (NMLS # 2160858) and Bahamas Registered Digital Asset Businesses (# 208648 B).
+
+Best Broker for Algorithmic Trading
+
+2026
+
+FinTech of the Year
+
+2025
+
+Fintech 100 List
+
+2025
+
+Power Partner Award
+
+2025
+
+The Best Workplace Culture
+
+2025
+
+Financial infrastructure, done right
+
+More than an API endpoint. Data, trading, clearing, custody, and developer tools come together in one platform, so you go from idea to production faster.
+
+Start trading now
+Talk to our team
+
+The financial infrastructure platform for traders and businesses.
+
+Region:
+United States
+
+TRADE
+
+Trading API
+Alpaca Elite
+Agentic trading
+TradingView
+
+BUILD
+
+Broker API
+Agentic building
+Tokenization
+Fintechs
+Broker-dealers
+Digital wallets
+Crypto exchanges
+Robo advisors
+Shariah compliant investing
+
+OFFERINGS
+
+US Stocks & ETFs
+Global Stocks
+Equity & Index Options
+Crypto
+IPOs
+Fixed Income
+Market Data
+
+CONNECT
+
+Connect / OAuth
+TradingView
+QuantConnect
+
+DEVELOPERS
+
+Alpaca docs
+Trading API MCP
+Trading CLI
+Broker API MCP
+SDKs & tools
+API status
+
+COMPANY
+
+About us
+Newsroom
+Blog
+Careers
+Learn
+FAQs
+Community forum
+Slack
+Contact us
+Get Support
+Security
+Terms of Service
+Disclosures
+Business Continuity
+Form CRS
+Form CRS Responses to Conversation Starters
+Privacy Policy
+
+© 2026 Alpaca Securities LLC (dba “Alpaca Clearing”) All rights reserved.
+
+© 2026 Alpaca Crypto LLC All rights reserved.
+
+© 2026 AlpacaDB, Inc. All rights reserved.
+
+All investments involve risk.
+
+Securities brokerage services are provided by Alpaca Securities LLC (dba “Alpaca Clearing”), member FINRA/SIPC, a wholly-owned subsidiary of AlpacaDB, Inc. Technology and services are offered by AlpacaDB, Inc.
+
+Options trading is not suitable for all investors due to its inherent high risk, which can potentially result in significant losses. Please read Characteristics and Risks of Standardized Options before investing in options.
+
+Cryptocurrency services are made available by Alpaca Crypto LLC (“Alpaca Crypto”), a FinCEN registered money services business (NMLS # 2160858), and a wholly-owned subsidiary of AlpacaDB, Inc. Alpaca Crypto is not a member of SIPC or FINRA. Cryptocurrencies are not stocks and your cryptocurrency investments are not protected by either FDIC or SIPC.
+
+Cryptocurrency is highly speculative in nature, involves a high degree of risks, such as volatile market price swings, market manipulation, flash crashes, and cybersecurity risks. Cryptocurrency regulations are continuously evolving, and it is your responsibility to understand and abide by them. Cryptocurrency trading can lead to large, immediate and permanent loss of financial value. You should have appropriate knowledge and experience before engaging in cryptocurrency trading. For additional information, please read Crypto Risk Disclosures.

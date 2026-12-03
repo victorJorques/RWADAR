@@ -710,7 +710,7 @@
     a.setAttribute('aria-label', tx('Mercado de activos tokenizados', 'Tokenised asset market') + ', ' +
       (serie ? tx(`suma de los ${serie.incluidos} mayores tokens`, `sum of the ${serie.incluidos} largest tokens`) : tx('total de la categoría', 'category total')) + ': ' +
       modelo.millonesHablados(hoy.valor, idioma()) +
-      (g ? ', ' + (g.direccion === 'sube' ? tx('sube', 'up') : g.direccion === 'baja' ? tx('baja', 'down') : tx('sin cambios', 'unchanged')) + ' ' + g.cambioTexto + ' ' + g.cambioFrase +
+      (g ? ', ' + (g.direccion === 'sube' ? tx('sube', 'up') : g.direccion === 'baja' ? tx('baja', 'down') : tx('sin cambios', 'unchanged')) + ' ' + g.cambioTexto + ' ' + g.cambioFrase + (g.parcial ? ' (' + g.alcance + ')' : '') +
         (g.avisoTokens ? '; ' + g.avisoTokens : '') + (g.avisoFuera ? '; ' + g.avisoFuera : '') : '') +
       (atrasada() ? '; ' + tx('serie hasta el ', 'series to ') + modelo.fechaCorta(serie.puntos.at(-1).fecha, idioma()) : '') +
       '. ' + tx('Ver el gráfico', 'See the chart'));

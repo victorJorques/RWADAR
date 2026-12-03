@@ -1,0 +1,267 @@
+Register
+Sign In
+Tokenize
+Tokenize
+Capital Formation
+Issuance Infrastructure
+Secondary Trading
+Trade
+Trade
+Investing with tZERO
+Explore Offerings
+Liquidity
+Custody & Security
+Connect
+Connect
+Global Rails
+API-suite
+Integrations
+API for Developers
+Content Hub
+Content Hub
+News
+Media
+Insights
+Podcast
+Learn
+Company
+Company
+Partners
+Team
+Careers
+Contact
+Legal Hub
+Developers
+API for Developers
+Investor Relations
+Investor Relations
+Company
+Where Wall Street Meets Web3
+We build regulated digital asset infrastructure uniting blockchain efficiency with institutional-grade compliance for tokenized finance.
+Our Vision
+
+To redefine how capital is raised, traded, and owned by bridging traditional finance and Web3 through compliant, interoperable, and multi-asset digital rails.
+
+Cross-asset interoperability – trade seamlessly across equities, debt, funds, and digital assets
+Global convergence – 24/7 cross-border access through a unified, smart-contract-driven infrastructure
+Efficiency, transparency & customization – reduce operational friction, intermediaries, and settlement times
+A Decade-Built Regulatory Moat
+
+tZERO operates one of the most comprehensive regulatory infrastructures of any digital asset securities company in the United States. The following licenses and registrations have been built through years of regulatory approvals and operational rigor:
+
+Registered Broker-Dealer Custodian
+
+tZERO Digital Asset Securities, LLC is authorized to custody, clear, and settle digital asset securities under US securities law, controlling its own wallets and private keys on behalf of direct clients and broker-dealer correspondents.
+
+Regulated Alternative Trading System (ATS)
+
+tZERO’s Alternative Trading System (ATS), operated by tZERO Securities, LLC, is SEC-regulated for the trading of digital asset securities in the U.S. The ATS has been supporting secondary trading for digital securities since in 2019, providing liquidity for tokenized equities, debt instruments, and other real-world assets.
+
+Registered Broker-Dealer
+
+tZERO Securities, LLC is a broker-dealer registered with the SEC and a member of FINRA and SIPC, enabling the company to facilitate the full spectrum of brokerage services for digital and traditional securities — from investor onboarding and accreditation verification to order execution and transaction reporting. It is the operator of the tZERO Securities ATS.
+
+SEC-Registered Transfer Agent
+
+As part of its full-stack infrastructure, tZERO operates as an SEC-registered transfer agent, providing real-time investor management, cap table recordkeeping, and corporate action processing for tokenized securities issuers.
+
+Private Fund Investor Advisor
+
+tZERO Capital Partners, LLC is an exempt reporting advisor in the state of Utah.
+
+Introducing Broker
+
+tZERO Introducing Broker, LLC is a CFTC-registered introducing broker and NFA member firm.
+
+Pending CFTC Licenses (DCO/DCM/IB)
+
+tZERO has filed applications for Derivatives Clearing Organization (DCO), Designated Contract Market (DCM) licenses with the CFTC, extending its regulatory footprint into derivatives markets for digital assets.
+
+Significant Blockchain IP Portfolio
+
+tZERO holds a substantial portfolio of granted and pending US and international patents covering blockchain-based securities issuance, trading, settlement, and custody – all filed with early priority dates reflecting the company's decade-long operational history.
+
+
+
+
+Tokenize. Trade. Connect.
+
+tZERO's three-product architecture is purpose-built to serve every stage of the digital asset securities lifecycle – from inception to secondary liquidity.
+
+01
+Tokenize
+End-to-end issuance infrastructure for converting real-world assets – equities, debt, funds, real estate, and other RWAs – into blockchain-native digital securities. Supports Reg D, Reg A+, and Reg CF offerings under US securities law.
+02
+Trade
+An SEC-regulated Alternative Trading System providing secondary market liquidity for tokenized securities. Offers continuous trading, block trades, and fixed-date liquidity auctions with T+0 settlement via tZERO's proprietary True Settlement® technology.
+03
+Connect
+An API suite and white-label infrastructure layer enabling banks, broker-dealers, fintech platforms, and institutional partners to integrate tZERO's regulated tokenization and trading capabilities – "tZERO under the hood."
+Key Facts
+Founded: 2014, as a subsidiary of Overstock.com, Inc. (now Bed, Bath & Beyond, Inc.). One of the earliest blockchain-native capital markets companies in the United States.
+Headquarters: 10 West Broadway, Suite 700, Salt Lake City, UT 84101. Additional office at 525 Washington Blvd, Suite 300, Jersey City, NJ 07310.
+CEO: [nombre retirado], Chief Executive Officer and Chairman of the Board. [nombre retirado] leads tZERO's strategic direction across tokenization infrastructure, regulatory development, and institutional market expansion.
+Backed by ICE: tZERO has received investment from Intercontinental Exchange (ICE), the owner of the New York Stock Exchange and a leading operator of global financial market infrastructure.
+VerifyInvestor: tZERO is an 81% shareholder of VerifyInvestor, which supports compliance with services including KYC/AML screening, qualified purchaser and qualified client verification, and certified validation of identity documents, including a tokenized investor passport, OnchainPass.
+True Settlement®: tZERO's proprietary T+0 settlement technology completes trade execution and settlement simultaneously, eliminating multi-day settlement windows and counterparty risk.
+Protocol-agnostic: tZERO supports tokenization across multiple blockchains including Ethereum, Stellar, Solana, Avalanche, Aptos, Algorand, and Polymesh, among others, and is chain-agnostic by design.
+Live ATS since 2019: tZERO's regulated Alternative Trading System has been continuously operating since 2019 – providing a live, auditable track record of real secondary market activity in tokenized securities.
+tZERO Halo: Enables AI agents to conduct digital asset transactions – payments, transfers, and trading – within user-defined guardrails and compliance parameters.
+Who We Serve
+
+tZERO® supports the full lifecycle of tokenized finance – connecting issuers, investors,
+and partners – from asset issuance to secondary trading and institutional connectivity.
+
+Our Ecosystem
+TOKENIZE
+
+For public and private company issuers, banks, broker-dealers, and asset managers bringing securities, funds, and real-world assets onchain through regulated tokenization and compliant digital issuance.
+
+Digitize equity, debt, or fund interests through tokenization.
+Expand product offerings with digital securities and onchain issuance.
+Launch tokenized funds and yield products for global investors.
+TRADE
+CONNECT
+Team
+Our Board of Directors brings deep expertise across global markets, technology, and digital assets.
+[nombre retirado]
+
+Partner
+Pelion Venture Partners
+
+Read Bio
+[nombre retirado]
+
+Founder & CEO
+Incamera Solutions
+
+Read Bio
+[nombre retirado]
+
+Founder & CEO
+Q3 Advisors, LLC
+
+Read Bio
+[nombre retirado]
+
+President, Fleckenstein Capital Inc.
+
+Read Bio
+[nombre retirado]
+
+Chairman of the Board
+
+Chief Executive Officer, tZERO Group, Inc.
+
+Read Bio
+Previous slide
+Next slide
+Meet Our Team
+
+Our leadership team combines decades of experience in finance, technology, and regulatory compliance to drive innovation in digital asset markets.
+
+[nombre retirado]
+Chairman of the Board &
+
+Chief Executive Officer
+
+[nombre retirado]
+
+EVP, Chief Financial Officer
+
+[nombre retirado]
+EVP, Chief Technology and Security Officer
+
+[nombre retirado]
+EVP, Chief Legal & Administrative Officer and Board Secretary
+
+[nombre retirado]
+EVP, Chief Strategic Relationships Officer
+
+[nombre retirado]
+EVP, Head of Project Execution
+
+[nombre retirado]
+EVP, Brokerage Strategy and Operations, and President, tZERO Securities, LLC and tZERO Digital Asset Securities, LLC
+
+[nombre retirado]
+SVP, Head of Sales
+
+[nombre retirado]
+SVP, Head of Marketing, Communications & Institutional Growth
+
+[nombre retirado]
+VP, Chief of Staff
+
+Partners
+Strengthened by Strategic Partnerships
+
+Our partnerships bring together market expertise and technology innovation to create more efficient, transparent, and connected financial workflows.
+
+Talk to Our Team
+Contact Us
+
+Reach out with inquiries or partnership opportunities – we’re here to help.
+
+Please note: This contact form is not intended for time-sensitive, trade, or account-related matters, as it is not monitored in real time. For these requests, email support@tzero.com directly.
+
+Company Location
+
+525 Washington Blvd
+
+Suite 300
+
+Jersey City, NJ 07310
+
+-
+
+10 West Broadway, Suite 700
+
+Salt Lake City, UT 84101
+
+Follow Us
+Companies
+For issuers exploring digital asset solutions.
+Request a Demo
+Investors
+For accredited or institutional investment inquiries.
+Investor Inquiry
+Company Locations:
+
+525 Washington Blvd
+
+Suite 300
+
+Jersey City, NJ 07310
+
+-
+
+10 West Broadway, Suite 700
+
+Salt Lake City, UT 84101
+
+Talk to Our Team
+Solutions
+Tokenize
+Trade
+Connect
+Developers
+Company
+Company
+Careers
+Contact Us
+Support
+Content Hub
+News
+Media
+Insights
+Podcasts
+Learn
+Legal Hub
+Privacy, Customer Agreements and Disclosures
+Trademarks
+Recent Stockholder Notices
+TZROP Full Tokenization FAQ
+TZROP Amendment
+
+Copyright © 2026 tZERO Technologies. All Rights Reserved.

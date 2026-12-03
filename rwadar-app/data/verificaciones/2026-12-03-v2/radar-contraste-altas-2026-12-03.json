@@ -1,0 +1,282 @@
+{
+  "fecha": "2026-12-03",
+  "fuentesNuevas": 19,
+  "correctas": 19,
+  "contraste": [
+    {
+      "id": "alpaca-blog-finra",
+      "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
+      "horaUtc": "2026-12-03T09:45:29Z",
+      "copia": "fuentes/alpaca-blog-finra.txt",
+      "sha256": "e6f88de845564d8ef7ebf62a072baf4c569a4d8f956891d017f879b365faed9c",
+      "comprobaciones": [
+        "FINRA has approved Alpaca Clearing.s continuing membership application",
+        "backing more than 90% of tokenized stocks",
+        "ITN has crossed \\$10 billion in cumulative minting and redemption volume",
+        "Additional geographic restrictions may apply for tokenization services"
+      ],
+      "ok": true
+    },
+    {
+      "id": "alpaca-disclosures",
+      "url": "https://alpaca.markets/disclosures",
+      "horaUtc": "2026-12-03T09:45:39Z",
+      "copia": "fuentes/alpaca-disclosures.txt",
+      "sha256": "2a0053872b38a7ebd5e46c63b7f8dd239d93f6ce90c37ed30ba28dcb4b6d0ecb",
+      "comprobaciones": [
+        "Securities brokerage services are provided by Alpaca Securities LLC \\(dba .Alpaca Clearing.\\), member FINRA/SIPC"
+      ],
+      "ok": true
+    },
+    {
+      "id": "finra-alpaca",
+      "url": "https://brokercheck.finra.org/firm/summary/288202",
+      "horaUtc": "2026-12-03T09:48:39Z",
+      "copia": "fuentes/finra-alpaca.txt",
+      "sha256": "93105c59407444612037b37733510a1de086ac9440194eee0e2d06d634d892df",
+      "comprobaciones": [
+        "ALPACA SECURITIES LLC",
+        "CRD#: 288202/SEC#: 8-69928",
+        "Brokerage Firm Regulated by FINRA",
+        "Approved",
+        "03/26/2018"
+      ],
+      "ok": true
+    },
+    {
+      "id": "sharegain-web",
+      "url": "https://www.sharegain.com/",
+      "horaUtc": "2026-12-03T09:46:31Z",
+      "copia": "fuentes/sharegain-web.txt",
+      "sha256": "7206383f7d349e6f0e751e39e2d70c78416bdfce504b8bb4e027431d888e72a4",
+      "comprobaciones": [
+        "Securities Lending as a Service",
+        "authorized and regulated by the Financial Conduct Authority \\(no\\. 730395\\)",
+        "intended exclusively for institutional investors and financial intermediaries"
+      ],
+      "ok": true
+    },
+    {
+      "id": "da-sharegain",
+      "url": "https://blog.digitalasset.com/press-release/sharegain-and-digital-asset-partner-to-advance-securities-lending",
+      "horaUtc": "2026-12-03T09:46:36Z",
+      "copia": "fuentes/da-sharegain.txt",
+      "sha256": "4d82beedf60dbd55b21bab772c357cd2b5fcf74c6bb644c678dcdfa3ae6aa260",
+      "comprobaciones": [
+        "Sharegain and Digital Asset partner to advance securities lending in tokenized markets",
+        "Sharegain is now live on Canton",
+        "brokers, banks and wealth platforms"
+      ],
+      "ok": true
+    },
+    {
+      "id": "finra-sharegain",
+      "url": "https://brokercheck.finra.org/firm/summary/318555",
+      "horaUtc": "2026-12-03T09:48:44Z",
+      "copia": "fuentes/finra-sharegain.txt",
+      "sha256": "ae560ef90411f80d720b9c134d1c0313a7d9eb15fc3b8c697210b6529d515389",
+      "comprobaciones": [
+        "SHAREGAIN SECURITIES INC\\.",
+        "CRD#: 318555/SEC#: 8-70867",
+        "Brokerage Firm Regulated by FINRA",
+        "02/14/2023"
+      ],
+      "ok": true
+    },
+    {
+      "id": "stokr-web",
+      "url": "https://stokr.io/",
+      "horaUtc": "2026-12-03T09:45:55Z",
+      "copia": "fuentes/stokr-web.txt",
+      "sha256": "313c7f830fa78feaa94dd18fa3865db3ea8052778124c8ab286df054e66dbd32",
+      "comprobaciones": [
+        "STOKR SECURES CASP & PI LICENSES IN LUXEMBOURG",
+        "Issued on Bitcoin.s Liquid Network",
+        "\\$2\\.1BN",
+        "\\$321M"
+      ],
+      "ok": true
+    },
+    {
+      "id": "stokr-featured",
+      "url": "https://stokr.io/featured-assets",
+      "horaUtc": "2026-12-03T09:46:03Z",
+      "copia": "fuentes/stokr-featured.txt",
+      "sha256": "47e80d4613c6b405a6ae3df733906d4223a267a438b3f049d5e41124b3b33d10",
+      "comprobaciones": [
+        "Available to qualified investors",
+        "ACTIVE ISSUANCES\\s*9",
+        "The offerings listed are those of independent third-party issuers",
+        "you may lose all of the capital you invest and the instruments may be illiquid",
+        "METAPLANET NOTE",
+        "PKH MINING NOTE 2"
+      ],
+      "ok": true
+    },
+    {
+      "id": "stokr-licencias",
+      "url": "https://stokr.io/press-releases",
+      "horaUtc": "2026-12-03T09:48:54Z",
+      "copia": "fuentes/stokr-licencias.txt",
+      "sha256": "19b70dd6854f26641a9e77fd592258442de2348bdbd0a5183985f89e4269d1cc",
+      "comprobaciones": [
+        "under number B226662",
+        "authorised as a crypto asset service provider \\(CASP\\) and as a payment institution \\(PI\\) and registered with the CSSF",
+        "does not issue, offer, place, market or promote financial instruments"
+      ],
+      "ok": true
+    },
+    {
+      "id": "plume-web",
+      "url": "https://plume.org/",
+      "horaUtc": "2026-12-03T09:46:08Z",
+      "copia": "fuentes/plume-web.txt",
+      "sha256": "0328343e4faca4b39acf7ec4536dd66a566cd17b4bc2230033b4cf22bd303b90",
+      "comprobaciones": [
+        "Open finance for institutional assets",
+        "Plume Foundation SEZC",
+        "Kimber Labs, the development company behind Plume"
+      ],
+      "ok": true
+    },
+    {
+      "id": "plume-vaults",
+      "url": "https://app.plume.org/vaults",
+      "horaUtc": "2026-12-03T09:46:13Z",
+      "copia": "fuentes/plume-vaults.txt",
+      "sha256": "77e4d13cb6e82533d0e8a79f1c8b45c953fa90364d8c4a61f392e26f88c537fa",
+      "comprobaciones": [
+        "They are not offered nor sold in the U\\.S\\., to U\\.S\\. persons",
+        "\\$262M TVL",
+        "BlackOpal LiquidStone II",
+        "At capacity",
+        "Binance Wallet"
+      ],
+      "ok": true
+    },
+    {
+      "id": "plume-binance",
+      "url": "https://www.plume.org/blog/plume-expands-institutional-rwa-access-through-binance-wallet",
+      "horaUtc": "2026-12-03T09:46:18Z",
+      "copia": "fuentes/plume-binance.txt",
+      "sha256": "bdf547a022a58604ba9ccffa0644a4468485f9f542e4555ccaa62ba7ee1d8a6f",
+      "comprobaciones": [
+        "The BlackOpal Vault \\(nOPAL\\) is available from launch, with FalconX Credit \\(nFXCF\\) to follow",
+        "Binance Wallet users can now subscribe to Plume.s BlackOpal, and FalconX Credit vaults directly in the new RWA Earn hub",
+        "vault receipt tokens \\(nOPAL, nFXCF\\) held directly in users. non-custodial wallets"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bitwise-pplus",
+      "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+      "horaUtc": "2026-12-03T09:46:22Z",
+      "copia": "fuentes/bitwise-pplus.txt",
+      "sha256": "a4f689c9fd77b2b9f316222e082bc48f302c18674d6706ae582aa2c8060046ca",
+      "comprobaciones": [
+        "Bitwise Premium",
+        "Hastra PRIME, Huma PST, and sUSDai",
+        "September 22, 2026",
+        "~\\$100M",
+        "This vault is not available to U\\.S\\. persons",
+        "operated by Ember Protocol Inc\\., a company incorporated in Panama",
+        "Up to 5x",
+        "T\\+4 up to 25% of the vault, T\\+7 above 25%",
+        "15%, no hurdle",
+        "0\\.10%",
+        "\\$36\\.407M",
+        "risk of partial or total loss of deposited assets"
+      ],
+      "ok": true
+    },
+    {
+      "id": "redstone-web",
+      "url": "https://www.redstone.finance/",
+      "horaUtc": "2026-12-03T09:46:56Z",
+      "copia": "fuentes/redstone-web.txt",
+      "sha256": "98129c8576d110758a86b706f2f34f508f44170770fd538e53c97c6d1993c9f1",
+      "comprobaciones": [
+        "RedStone powers 24/7 oracle data, risk intelligence, and instant liquidity for tokenized real-world assets",
+        "ISO/IEC 27001:2022",
+        "1,300\\+",
+        "110\\+ networks"
+      ],
+      "ok": true
+    },
+    {
+      "id": "redstone-mtbill",
+      "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
+      "horaUtc": "2026-12-03T09:42:10Z",
+      "copia": "fuentes/redstone-mtbill.txt",
+      "sha256": "275f4a5d98c72633be942e7ee4aacb471bbddf290fffdc1fbc46bdbae80f4862",
+      "comprobaciones": [
+        "Midas has added RedStone Settle as an instant redemption option for mTBILL",
+        "No KYC is needed to sell mTBILL on Settle",
+        "Settle is not available to US persons",
+        "DECEMBER 1, 2026",
+        "single onchain transaction"
+      ],
+      "ok": true
+    },
+    {
+      "id": "brickken-web",
+      "url": "https://www.brickken.com/",
+      "horaUtc": "2026-12-03T09:47:25Z",
+      "copia": "fuentes/brickken-web.txt",
+      "sha256": "28c637fe09af77efc60a1bcc686153aafb47e259f116dca0019bcc3b66536c4a",
+      "comprobaciones": [
+        "The Institutional Tokenization Infrastructure for Digital Assets",
+        "\\+150",
+        "\\+\\$660M",
+        "BRICKKEN Solutions S\\.L\\.",
+        "EU Blockchain Sandbox"
+      ],
+      "ok": true
+    },
+    {
+      "id": "brickken-live",
+      "url": "https://www.brickken.com/live-tokenizations",
+      "horaUtc": "2026-12-03T09:47:30Z",
+      "copia": "fuentes/brickken-live.txt",
+      "sha256": "cb47844ba1625553bb7bde2ce33e2cdf21e29eb88f0b2cf225c4fad6d75c99c1",
+      "comprobaciones": [
+        "Brickken"
+      ],
+      "ok": true
+    },
+    {
+      "id": "hokenfi-web",
+      "url": "https://hokenfi.com/",
+      "horaUtc": "2026-12-03T09:47:19Z",
+      "copia": "fuentes/hokenfi-web.txt",
+      "sha256": "f2e629699da39ee88b494ab31ee5bbbbdcf898a840e9ae67ea53162eecc82f91",
+      "comprobaciones": [
+        "Instrumentos financieros, ahora tokenizados",
+        "Integración con la ERIR Ursus-3 Capital",
+        "Ethereum y Polygon",
+        "HokenFi es un software de Unknown Gravity",
+        "no es CASP, ESI, EAF, ERIR, entidad de crédito ni plataforma de financiación participativa",
+        "por unos 94 M€",
+        "26 emisiones"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tokenone-web",
+      "url": "https://tokenone.com.br/",
+      "horaUtc": "2026-12-03T09:47:11Z",
+      "copia": "fuentes/tokenone-web.txt",
+      "sha256": "889dd2b4cf013a144ab484ffeda56f198b2bc9d73f4dacc4b07f21fa2167a1dd",
+      "comprobaciones": [
+        "Ofertas distribuídas pela TokenOne Ltda, plataforma autorizada pela CVM \\(Ato nº 24\\.785/2026\\)",
+        "Debêntures emitidas pela TokenOne Securitizadora S\\.A\\.",
+        "não conta com a garantia do FGC",
+        "R\\$ 75 mi\\+",
+        "investidores qualificados",
+        "Cada oferta define quem pode investir, o valor mínimo e os riscos"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 223 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-03.json (comprobar-radar.mjs y cambios-radar.json)."
+}

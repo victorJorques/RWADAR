@@ -1,0 +1,98 @@
+Este sitio web utiliza tecnologías como cookies para habilitar la funcionalidad esencial del sitio, así como para analítica, personalización y publicidad dirigida. Para obtener más información, consulte el siguiente enlace: Política de privacidad
+Administrar preferencias
+Use Cases
+Products
+Developers
+Company
+Insights
+Contact Us 
+Sharegain and Digital Asset partner to advance securities lending in tokenized markets
+ by Digital Asset December 2, 2026
+Share this article
+The collaboration gives brokers, banks and wealth platforms a path to extend existing securities lending programs to include tokenized assets
+
+London / New York, 2 December 2026: Sharegain Ltd., a global leader in securities lending for retail-facing financial institutions, today announced a collaboration with Digital Asset, the creators of the Canton Network, to extend its securities lending platform to tokenized markets. The aim is to give brokers, banks and wealth platforms one partner for traditional and tokenized securities lending, with the technology and operations to support both. As a first step in the collaboration, Sharegain is now live on Canton, the institutional-grade blockchain network where over $9 trillion in tokenized assets are issued or processed every month.
+
+Tokenization changes more than how securities settle; it broadens the range of lendable assets and collateral and can make securities lending viable for more institutions. As institutions continue to advance their tokenization strategies, they require lendable inventory, institutional borrowers, and the operations to manage loans and collateral. Sharegain’s platform on Canton will meet that demand, giving its clients a straightforward and efficient path into tokenized lending. Sharegain has chosen to work with Digital Asset because Canton’s interoperable network offers the privacy, governance and controls regulated institutions require for onchain finance.
+
+[persona], Founder and CEO of Sharegain, said:
+
+“We built Sharegain around a simple idea that brokers, banks and wealth platforms shouldn’t have to build and maintain a costly securities lending business in order to be able to benefit from this basic ownership right. The same is true in tokenized markets. The real opportunity isn’t just to lend the same assets on new infrastructure. It’s to make more assets available to lend, give more institutions access to the market, and create more ways for their clients to earn from the assets they hold. We’re bringing the lending business we already operate to that opportunity.”
+
+[persona], Chief Business Development Officer at Digital Asset, said:
+
+"Securities lending is a critical part of the capital markets ecosystem, but it's still constrained by a fragmented infrastructure, settlement risk and idle collateral. Tokenization addresses part of that by making assets more dynamic and easier to use, but a functioning market also needs the brokers, banks and wealth platforms to put those assets to work. With Sharegain now live on Canton, we are helping bring these market participants and services together."
+
+ 
+
+About Sharegain
+
+Sharegain is the global leader in securities lending for retail-facing financial institutions. Founded in 2015, its end-to-end solution enables brokers, banks and wealth managers to launch securities lending programs quickly, helping institutions and their clients unlock new revenue streams with full control and transparency.
+
+About Digital Asset
+
+Digital Asset is a leading innovator in blockchain technology, transforming traditional and digital financial markets with privacy-enabled solutions that improve capital flow and create a more efficient, fair, and resilient global system. As the creator of the Canton Network, the only public layer-one blockchain with institutional-grade privacy, and a founding member of the Canton Foundation, Digital Asset has pioneered this open, secure, and interoperable infrastructure for regulated finance. Founded in 2014, Digital Asset is committed to reshaping the future of finance by enabling real-time efficiencies, 24/7 global transactions, and unlocking the full potential of cryptocurrencies, digital assets, and the continued convergence of decentralized and traditional finance.
+
+About Canton
+
+Canton is the only public, permissionless blockchain purpose-built for institutional finance–uniquely combining privacy, compliance, and scalability. With participation from leading global financial institutions and network governance independently facilitated by the Canton Foundation, Canton enables real-time, secure synchronization and settlement across multiple asset classes on a shared, interoperable infrastructure. The open-source network is powered by its native token, Canton Coin, and supports decentralized governance and collaborative application development. It’s the proven link between the promise of blockchain and the power of global finance, making finance flow the way it should. Learn more at: canton.network.
+
+ 
+
+ 
+
+Keep Reading
+December 2, 2026
+NRI and Digital Asset Sign MOU on the Provision of Tokenized Real-World Assets Using the Canton Network
+Digital Asset
+November 10, 2026
+Strategic Collaboration toward Accelerating the On-Chain Transformation of Real World Assets Transactions
+Digital Asset
+November 5, 2026
+OpenAssets and Digital Asset Partner to Modernize Capital Markets Infrastructure
+Digital Asset
+Use cases
+
+
+Asset Tokenization
+Collateral Mobility
+Onchain payments
+Wallets & Custody
+Products
+
+
+DA Covalidation
+DA Registry
+Resources
+
+
+Insights
+Developers
+Training & certification
+Build, Connect, Scale
+Media resources
+Support portal
+DA Status Page
+Company
+
+
+About us
+Newsroom
+Careers
+Trust center
+Partners
+Contact us
+Brand & Trademark
+  
+Copyright © 2026 Digital Asset · All rights reserved · 
+Phishing warning
+ · 
+Responsible disclosure
+ · 
+Email disclaimer
+ · 
+Privacy Policy
+ · 
+Disclosure
+ · 
+Unsubscribe

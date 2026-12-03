@@ -1,0 +1,628 @@
+Saltar al contenido
+
+GUÍA 2026
+Cómo tokenizar un activo en España, contrastada con tres despachos.
+Descárgala →
+
+Emitir
+Plataforma
+Aprende
+Precios
+ES
+EN
+PT
+Acceder
+Solicita una propuesta
+Instrumentos financieros, ahora tokenizados.
+
+Financia tu proyecto o empresa emitiendo acciones, bonos u otros valores en formato digital, unificando todo el proceso en una sola cuenta.
+
+Solicita una propuesta
+Ver cómo funciona
+Marca blanca integrada
+KYC/KYB integrado
+Firma y pago integrados
+Conectado con la ERIR
+EN TREINTA SEGUNDOS
+Tokenizar es anotar un instrumento financiero en un registro digital.
+
+Una acción tokenizada sigue siendo una acción. Cambia dónde queda anotada. En el mercado se le llama security token.
+
+Tu sociedad
+
+La que quiere financiarse. Mejor si es anónima.
+
+Emite el instrumento
+
+Acciones, bonos o pagarés, con los mismos derechos.
+
+Una ERIR lo inscribe
+
+La entidad autorizada que lleva el registro digital.
+
+Tus inversores suscriben
+
+Pagan y quedan anotados como titulares.
+
+Es legal en España desde 2023 y la CNMV ya publica emisiones tokenizadas en su registro.
+
+EL MERCADO
+La tokenización ya está en marcha, en España y en Europa.
+0
+
+emisiones de acciones y bonos tokenizados inscritas en la CNMV desde febrero de 2025, por unos 94 M€.
+
+CNMV, actualizado cada día
+×0
+
+el valor mundial de los activos tokenizados en blockchains públicas, de 7.400 M€ a principios de 2024 a 38.000 M€ en febrero de 2026.
+
+BCE, abril de 2026
+≈0M€
+
+colocados por emisores europeos en renta fija sobre blockchain desde 2021.
+
+BCE con datos de AFME, marzo de 2026
+Emisiones tokenizadas inscritas en España
+Millones de euros y número de emisiones, por trimestre
+Acumulado
+Por periodo
+5 M€
+1T 25
+1 emisión
+5 M€
+2T 25
+1 emisión
+13 M€
+3T 25
+2 emisiones
+31 M€
+4T 25
+7 emisiones
+31 M€
+1T 26
+9 emisiones
+61 M€
+2T 26
+17 emisiones
+78 M€
+3T 26
+21 emisiones
+94 M€
+4T 26
+26 emisiones
+
+Fuente: registro público de la CNMV, actualizado cada día.
+
+MiFID II
+
+Verificación del inversor y test de conveniencia integrados.
+
+Ley 6/2023
+
+Valores inscritos por una ERIR, con el marco español.
+
+ERIR Ursus-3
+
+Integración con la ERIR Ursus-3 Capital.
+
+KYC/KYB
+
+Verificación de inversores y empresas en la plataforma.
+
+Redes
+
+Ethereum y Polygon. ISBE y Solana, próximamente.
+
+CON QUÉ TE FINANCIAS
+Acciones, deuda y más.
+Acciones
+
+Tu S.A. amplía capital y suma accionistas con el registro siempre al día.
+
+Ver Acciones
+→
+Deuda
+
+Con bonos, obligaciones o pagarés te financias a un plazo y con un interés, sin ceder capital.
+
+Ver Deuda
+→
+Convertibles y warrants
+
+Deuda que puede pasar a capital, o el derecho a comprar acciones más adelante a un precio que fijas hoy. Estudiamos tu caso con tu despacho.
+
+Ver Convertibles y warrants
+→
+Préstamo participativo
+
+Pocas personas con las que ya tienes relación te prestan con un interés ligado a la marcha de tu empresa. Vale también para una S.L.
+
+Ver Préstamo participativo
+→
+QUÉ PUEDES FINANCIAR
+Detrás de cada emisión, un proyecto real.
+
+Con los mismos instrumentos financias proyectos muy distintos.
+
+Si el activo está en otra sociedad, emite esa sociedad. En derechos de cobro y royalties, tu despacho confirma la estructura en su oferta.
+
+01
+El crecimiento de tu empresa
+
+Una planta nueva, maquinaria o circulante. Tu sociedad emite y tus inversores la financian.
+
+02
+Un proyecto inmobiliario
+
+Promoción, rehabilitación o alquiler. La sociedad que tiene el proyecto emite acciones o deuda.
+
+03
+Una cartera de derechos de cobro
+
+Facturas, contratos o créditos que generan cobros futuros.
+
+04
+Royalties o propiedad intelectual
+
+Música, patentes, licencias o marcas que generan ingresos.
+
+DOS CAMINOS PARA TOKENIZAR
+Elige bien el tuyo.
+
+Puedes emitir valores, con una ERIR que los inscribe, o financiarte con un préstamo participativo, sin ERIR. Cambian la sociedad que lo hace, qué recibe el inversor y a quién puedes ofrecerlo.
+
+CON ERIR
+Emisión de valores
+Tu sociedad es una S.A., o una S.L. si solo emite deuda y cabe en su tope.
+El inversor recibe acciones, bonos o pagarés: valores negociables.
+La ESI valida la oferta cuando la ley lo exige.
+La ERIR inscribe los valores en un registro digital.
+Puedes ofrecerla a inversores que aún no conoces.
+Ver cómo se emite
+SIN ERIR
+Préstamo participativo
+Vale para una S.L., como la sociedad de un proyecto.
+Cada inversor firma un préstamo con tu sociedad. No compra valores.
+El token refleja ese préstamo en un registro digital de prestamistas.
+Interés variable según el resultado, y fijo si lo pactáis. Al vencer se puede capitalizar.
+Para pocas personas con las que ya tienes relación: no es una oferta pública.
+Ver préstamo participativo
+CÓMO FUNCIONA
+Seis pasos, en una sola cuenta.
+01
+Cuentas qué quieres emitir
+
+Indicas el activo, el importe y el plazo, y la plataforma te prepara los hitos de tu emisión.
+
+02
+Tu sociedad
+
+Si hace falta, un despacho mercantil crea la sociedad que emite o transforma la tuya en sociedad anónima. Pides ofertas y eliges sin salir de la cuenta.
+
+Ser sociedad anónima
+Un despacho mercantil
+Acreditar el respaldo financiero
+Tú
+03
+Tu documento de emisión
+
+Lo redacta un despacho especializado en valores o una empresa de servicios de inversión (ESI). También lo eliges por ofertas.
+
+Redactar el documento de emisión
+Un despacho especializado en valores, una ESI o tú
+04
+Tu emisión
+
+Activas tu plan y creas los tokens de tu emisión.
+
+Activar tu plan
+Tú
+Crear los tokens
+Tú
+Cerrar el documento definitivo
+Tú
+05
+Salir al mercado
+
+La ESI valida cuando la ley lo exige, la ERIR inscribe y abres la cuenta de cobro de la emisión.
+
+Validación de una ESI, si aplica
+La ESI
+Inscripción con la ERIR
+La ERIR
+Cuenta de cobro con IBAN propio
+Tú · incluido en Scale o 199 € al mes
+06
+Abres a tus inversores
+
+Se verifican, suscriben y pagan por transferencia a la cuenta de tu emisión. La ERIR los anota como titulares y tú ves la lista en tu panel.
+
+PASO 01 · EMPEZAR
+admin.hokenfi.com
+QUIÉN HACE QUÉ
+Cada uno hace su parte. HokenFi lo coordina.
+
+Lo gestionas todo desde tu cuenta de HokenFi. La plataforma conecta al resto, y lo regulado lo hacen entidades autorizadas.
+
+Tú, el emisor
+
+Decides qué emites y traes a tus inversores.
+
+HokenFi
+
+Coordina ofertas, contratos, pagos y verificaciones.
+
+Despacho de abogados
+
+Prepara la documentación.
+
+ESI
+
+Valida la oferta cuando la ley lo exige.
+
+ERIR
+
+Inscribe la emisión y lleva el registro.
+
+Pagos
+
+Pagas sin salir de la cuenta.
+
+Verificación
+
+Comprueba a inversores y empresas.
+
+Firma electrónica
+
+Firmas los contratos de encargo.
+
+PLUGINS
+Tu plataforma, con tu marca.
+
+Activa los plugins que necesites. Iremos sumando nuevos.
+
+inversores.tuempresa.com
+Tu empresa
+Emisión de bonos 2026
+Invertir
+Marca blanca
+Incluido en Scale e Institutional
+
+Tu logo, tus colores, los textos del portal y los correos a tus inversores, con tu marca. Configúralo con tu dominio. En Starter y Growth se contrata como plugin, por 390 € al mes.
+
+Logo y colores
+Textos del portal
+Correos con tu marca
+Tu propio dominio
+Sin Powered by HokenFi
+EJEMPLO
+
+¿Cuándo se paga el próximo cupón?
+
+AIPher
+Plugin mensual
+
+Un asistente con IA que responde a tus inversores dentro de la plataforma.
+
+GET /emisiones/bono-2026
+{
+  "estado": "abierta",
+  "suscrito": 412000,
+  "inversores": 38
+}
+API
+Próximamente
+
+Conecta HokenFi con tus sistemas.
+
+Más plugins
+En camino
+
+Iremos añadiendo funciones nuevas a la plataforma y al whitelabel.
+
+PRECIOS
+No pagas el plan hasta que lanzas.
+
+Mientras preparas tu emisión, solo pagas una vez el acceso de 249 €. Los honorarios del despacho, de la ERIR y de la ESI van aparte y los ves en cada oferta antes de firmar.
+
+Precio de fundador mientras sigas en tu plan.
+
+Las 10 primeras empresas pagan menos durante toda su suscripción en Starter, Growth y Scale. Y el acceso, 99 € en vez de 249 €.
+
+7 de 10 plazas libres
+Cierra el 31 de diciembre
+28 d 13 h 11 min
+TODOS LOS PLANES INCLUYEN
+ERIR, despacho y ESI en la misma plataforma
+Repartos de dividendos, intereses y cupones
+Test de conveniencia MiFID
+KYC + KYB + AML
+Firma electrónica avanzada
+Certificado fiscal anual para tus inversores
+Sin tope de captación
+Sin comisión por lo captado
+Pago por tarjeta o cripto
+Próximamente
+Mensual
+Anual −17 %
+Contrata online y empieza hoy.
+
+Pagas con tarjeta, en mensual o en anual. Mientras quedan plazas, con precio Fundador.
+
+Crear cuenta
+Precio de fundador
+Starter
+
+Para tu primera emisión.
+
+2.890 €
+−31 %
+1.990 €
+al año
+
+equivale a 166 € al mes · 2 meses gratis
+
++ pago único de acceso: 249 € 99 €
+
+INCLUYE
+1 emisión activa
+3 personas de equipo
+120 KYC incluidos al año
+12 KYB incluidos al año
+1 h de consultoría al mes
+Dominio propio
+Marca blanca completa, 390 € al mes
+IBAN automatizado, 199 € al mes
+
+Emisión extra, 150 € al mes · KYC extra, 3,50 € · KYB extra, 20 €
+
+Empieza tu emisión
+Precio de fundador
+Growth
+
+Para varias emisiones a la vez.
+
+6.290 €
+−38 %
+3.900 €
+al año
+
+equivale a 325 € al mes · 2 meses gratis
+
++ pago único de acceso: 249 € 99 €
+
+TODO LO DE STARTER, Y
+Tus colores en el portal
+5 emisiones activas
+10 personas de equipo
+300 KYC incluidos al año
+36 KYB incluidos al año
+2 h de consultoría al mes
+Marca blanca completa, 390 € al mes
+IBAN automatizado, 199 € al mes
+
+Emisión extra, 100 € al mes · KYC extra, 3 € · KYB extra, 18 €
+
+Empieza tu emisión
+Recomendado
+Precio de fundador
+Scale
+
+Para quien emite de forma continua.
+
+11.990 €
+−42 %
+6.900 €
+al año
+
+equivale a 575 € al mes · 2 meses gratis
+
++ pago único de acceso: 249 € 99 €
+
+Incluye 7.068 € al año en plugins
+
+TODO LO DE GROWTH, Y
+Marca blanca completa incluida
+IBAN automatizado incluido para una sociedad
+15 emisiones activas
+25 personas de equipo
+600 KYC incluidos al año
+60 KYB incluidos al año
+4 h de consultoría al mes
+
+Emisión extra, 80 € al mes · KYC extra, 2,75 € · KYB extra, 16 €
+
+Empieza tu emisión
+Institutional, con nuestro equipo.
+
+Para plataformas, gestoras, ESI y bancos. Las condiciones se cierran en una llamada.
+
+Hablar con ventas
+Institutional Esencial
+
+Para plataformas, CASP y gestoras pequeñas.
+
+27.390 €
+al año
+
+equivale a 2.283 € al mes · 1 mes gratis
+
++ pago único de acceso: 249 €
+
+Incluye 7.068 € al año en plugins
+
+TODO LO DE SCALE, Y
+Soporte con acuerdo de nivel de servicio
+Emisiones activas ilimitadas
+Equipo sin límite
+1.200 KYC incluidos al año
+120 KYB incluidos al año
+Consultoría a medida
+
+Emisión extra negociada · KYC extra, desde 2,50 € · KYB extra, desde 15 €
+
+Hablar con ventas
+Institutional Profesional
+
+Para ESI, agencias de valores y gestoras medianas.
+
+43.890 €
+al año
+
+equivale a 3.658 € al mes · 1 mes gratis
+
++ pago único de acceso: 249 €
+
++ alta: 15.000 €
+
+Incluye 7.068 € al año en plugins
+
+TODO LO DE ESENCIAL, Y
+Varias entidades
+Soporte prioritario
+Emisiones activas ilimitadas
+Equipo sin límite
+1.200 KYC incluidos al año
+120 KYB incluidos al año
+Consultoría a medida
+
+Emisión extra negociada · KYC extra, desde 2,50 € · KYB extra, desde 15 €
+
+Hablar con ventas
+Institutional Banca
+
+Para bancos, depositarias y gestoras grandes.
+
+Desde
+76.890 €
+al año
+
+equivale a 6.408 € al mes · 1 mes gratis
+
++ pago único de acceso: 249 €
+
++ alta: de 30.000 a 75.000 €, a medida
+
+Incluye 7.068 € al año en plugins
+
+TODO LO DE PROFESIONAL, Y
+Condiciones a medida
+Emisiones activas ilimitadas
+Equipo sin límite
+1.200 KYC incluidos al año
+120 KYB incluidos al año
+Consultoría a medida
+
+Emisión extra negociada · KYC extra, desde 2,50 € · KYB extra, desde 15 €
+
+Hablar con ventas
+
+Pagando anual, tienes los KYC y KYB de todo el año desde el primer día.
+
+Precios sin IVA. Ver todo lo que incluye cada plan →
+
+GUÍA OPERATIVA 2026
+Tokenización de activos en España, en 70 páginas.
+
+El proceso paso a paso, qué vía encaja con cada activo y cuánto cuesta.
+
+Revisada por
+Nombre *
+Email *
+¿Qué activo quieres tokenizar?
+Opcional
+Inmuebles
+Acciones de sociedades
+Deuda (bono/pagaré)
+Energía o derechos de cobro
+Fondos (IIC)
+Otro
+He leído la política de privacidad y acepto que HokenFi me envíe la guía por correo electrónico.
+Quiero recibir la newsletter semanal de HokenFi con lo que pasa en la tokenización, lo que cambia en la normativa y lo nuevo del producto. Puedo darme de baja cuando quiera.
+Descargar la guía
+PREGUNTAS
+Lo que suele preguntar quien empieza.
+¿HokenFi es una entidad regulada?
+
+No. HokenFi es software. Las funciones reguladas las ejercen entidades autorizadas, la ERIR y, cuando la ley la exige, la ESI. La parte jurídica la lleva tu despacho y HokenFi coordina a todos.
+
+¿Quién pone el dinero?
+
+Los inversores que traigas tú. HokenFi no los busca por ti. Los verifica antes de que inviertan y te enseña en tu panel quién ha suscrito.
+
+¿Cuánto cuesta en total?
+
+La suscripción y el acceso de HokenFi, los honorarios del despacho, la ERIR y la ESI, y la notaría y el Registro Mercantil. Los honorarios los ves en cada oferta antes de firmar.
+
+¿Cuánto tarda?
+
+Depende sobre todo de tu despacho, la ESI y la ERIR. Solo el tramo entre la inscripción en el Registro Mercantil y la publicación en la CNMV ha ido de algo más de un mes a casi ocho en las emisiones publicadas hasta agosto de 2026.
+
+¿Necesito folleto?
+
+Por debajo de 12 millones en la UE en doce meses, en general no, si no pasaportas la oferta a otros Estados. Lo fija el reglamento europeo de folletos desde el 5 de junio de 2026, aunque la Ley 6/2023 aún diga 8. Sí necesitas el documento de emisión y, si la ofreces al público, una ESI que valide la información.
+
+Mi sociedad es una S.L. ¿Puedo emitir?
+
+Mejor una S.A. Una S.L. no puede tokenizar sus participaciones, y en bonos no puede pasar del doble de sus recursos propios salvo con garantías. Transformarla exige acuerdo de junta, escritura, inscripción y 60.000 € de capital. Puedes pedir ofertas de despachos para hacerlo desde la plataforma.
+
+EMPEZAR
+¿Tienes un activo que financiar? Pide tus primeras ofertas.
+
+Crea la cuenta, activa el acceso y te llegan las ofertas de los despachos.
+
+Solicita una propuesta
+Crear cuenta
+LA NEWSLETTER DE HOKENFI
+Entiende la tokenización con un correo cada martes.
+Cómo se financian las empresas con valores tokenizados, qué cambia en la normativa y cómo funciona por dentro.
+Email *
+Quiero recibir la newsletter semanal de HokenFi. He leído la política de privacidad y puedo darme de baja cuando quiera.
+Suscribirme
+Software para emitir instrumentos financieros. Solo somos proveedores de tecnología. Un producto de Unknown Gravity.
+PRODUCTO
+Cómo funciona
+Con qué te financias
+Plugins
+Precios
+RECURSOS
+Guía 2026
+Blog
+Registro de emisiones
+Glosario
+Preguntas
+Informe 2026
+Herramientas interactivas
+GUÍAS
+Qué es un security token
+Qué es la tokenización de activos
+Cómo emitir un security token
+Qué es una ERIR
+Qué es una SPV
+PARTNERS
+Hazte partner
+Despachos
+ESI
+Referidores
+LEGAL
+Aviso legal
+Privacidad
+Cookies
+Preferencias de cookies
+Términos de uso
+Cumplimiento normativo
+Contacto
+
+HokenFi es un software de Unknown Gravity. No presta servicios de inversión ni asesoramiento jurídico o financiero, no busca ni coloca inversores, no custodia activos ni fondos y no es CASP, ESI, EAF, ERIR, entidad de crédito ni plataforma de financiación participativa. Las funciones reguladas las ejercen las entidades autorizadas que correspondan según la regulación escogida. © 2026 Unknown Gravity
+
+Cookies en HokenFi
+
+Usamos las cookies necesarias para que la web funcione. Si aceptas, usaremos también las de Google para medir cómo se usa la web y el resultado de nuestras campañas. Hasta que decidas, no se carga nada más.
+
+Política de cookies
+
+Aceptar todas
+Rechazar todas
+Configurar
+01 · INSTRUMENTOS FINANCIEROS, AHORA TO

@@ -1,8 +1,56 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-02",
+  "actualizadoEl": "2026-12-03",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
+    {
+      "id": "alpaca-finra-custodia-acciones-tokenizadas",
+      "fecha": "2026-12-02",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "El bróker del 90 % de las acciones en token, con sí de FINRA",
+      "resumen": "Alpaca, bróker estadounidense que custodia las acciones que respaldan más del 90 % de las acciones tokenizadas (de emisores como Ondo, xStocks o Binance), anuncia el 02/12 que FINRA le permite custodiar, compensar y negociar también los propios valores en token, dentro de su sociedad de valores regulada.",
+      "porQueImporta": "Hasta ahora guardaba la acción de verdad y el token estaba en otro sitio. Dice que sus más de 300 brókeres asociados podrán ofrecer acciones tokenizadas a sus clientes, según las normas de cada país; no da fechas ni lista de países.",
+      "en": {
+        "titulo": "The broker behind 90% of tokenised stocks gets FINRA nod",
+        "resumen": "Alpaca, a US broker that holds the shares backing more than 90% of tokenised stocks (from issuers such as Ondo, xStocks or Binance), announces on 02/12 that FINRA allows it to hold, clear and trade the tokenised securities themselves too, within its regulated broker-dealer.",
+        "porQueImporta": "Until now it held the real share while the token sat elsewhere. It says its more than 300 partner brokers will be able to offer tokenised stocks to their clients, subject to each country’s rules; it gives no dates or list of countries.",
+        "tituloInformativo": "FINRA approves Alpaca Clearing’s application to custody, clear and trade digital asset securities, including tokenised stocks"
+      },
+      "fuente": {
+        "nombre": "Alpaca, comunicado del 02/12/2026 sobre la aprobación de FINRA para custodiar y compensar valores digitales",
+        "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-03",
+      "tituloInformativo": "FINRA aprueba que Alpaca Clearing custodie, compense y negocie valores digitales, incluidas las acciones tokenizadas",
+      "imagen": "real-bolsa-nueva-york-fachada"
+    },
+    {
+      "id": "sharegain-digital-asset-prestamo-valores-canton",
+      "fecha": "2026-12-02",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Prestar tus acciones, ahora también en token: Sharegain",
+      "resumen": "Sharegain, que gestiona el préstamo de valores de brókeres, bancos y gestoras para sus clientes, anuncia el 02/12 con Digital Asset que lleva ese servicio a los valores tokenizados. Como primer paso ya opera en Canton Network, la red de Digital Asset.",
+      "porQueImporta": "El préstamo de valores deja a otros tus acciones a cambio de un ingreso. Sharegain no vende a particulares: llegaría a través de cada bróker o banco que lo contrate, con sus riesgos (contraparte y garantías).",
+      "en": {
+        "titulo": "Lending your shares, now as tokens too: Sharegain",
+        "resumen": "Sharegain, which runs securities lending for brokers, banks and wealth managers on behalf of their clients, announces on 02/12 with Digital Asset that it is extending that service to tokenised securities. As a first step it is already live on Canton Network, Digital Asset’s network.",
+        "porQueImporta": "Securities lending lends your shares to others in exchange for income. Sharegain does not sell to individuals: it would come through each broker or bank that uses it, with its own risks (counterparty and collateral).",
+        "tituloInformativo": "Sharegain and Digital Asset partner to extend securities lending to tokenised markets; Sharegain is live on Canton"
+      },
+      "fuente": {
+        "nombre": "Digital Asset, comunicado del 02/12/2026 sobre su acuerdo con Sharegain",
+        "url": "https://blog.digitalasset.com/press-release/sharegain-and-digital-asset-partner-to-advance-securities-lending",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-03",
+      "tituloInformativo": "Sharegain y Digital Asset se alían para llevar el préstamo de valores a los mercados tokenizados; Sharegain ya opera en Canton",
+      "imagen": "real-pantalla-cotizaciones-grafico"
+    },
     {
       "id": "hkex-piloto-creditos-carbono-tokenizados",
       "fecha": "2026-12-02",
@@ -23,38 +71,38 @@
         "url": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-02",
+      "consultadaEl": "2026-12-03",
       "tituloInformativo": "HKEX completa en Core Climate un piloto de liquidación tokenizada de créditos de carbono con una plataforma aún en desarrollo",
       "imagen": "real-sala-servidores-bastidores"
     },
     {
-      "id": "caiman-activos-tokenizados-1500-millones",
+      "id": "midas-mtbill-redstone-settle-salida-inmediata",
       "fecha": "2026-12-01",
-      "seccion": "hoy",
-      "categoria": "mercado",
+      "seccion": "importante",
+      "categoria": "producto",
       "ambito": "Mundo",
-      "titulo": "Caimán supera los 1.500 millones de dólares en tokens",
-      "resumen": "Cayman Finance, la asociación del sector financiero de las islas Caimán, cifra el 01/12 en más de 1.500 millones de dólares los activos reales tokenizados de emisores con sede allí, con datos de RWA.xyz. Ya hay 15 fondos tokenizados registrados ante su supervisor (CIMA), frente a 9 en abril.",
-      "porQueImporta": "Entre los lanzamientos del año cita el primer fondo tokenizado de Fidelity International, de liquidez en dólares. La cifra no incluye los fondos de Caimán cuyo administrador de tokens está regulado en otro país.",
+      "titulo": "mTBILL, letras de EE. UU. en token, suma otra salida rápida",
+      "resumen": "Midas añade Settle, de RedStone, como otra forma de vender al momento mTBILL, su token de letras del Tesoro de EE. UU.: en una sola operación en Ethereum, sin KYC y no para personas de EE. UU. Un proveedor de liquidez se queda el token y lo reembolsa en hasta dos días hábiles.",
+      "porQueImporta": "Más salidas reducen la dependencia de un único fondo de liquidez, pero cada fondo es limitado: si muchos venden a la vez, algunos tendrán que esperar al reembolso normal.",
       "en": {
-        "titulo": "Cayman tops $1.5bn in tokenised real-world assets",
-        "resumen": "Cayman Finance, the association of the Cayman Islands financial services industry, puts tokenised real-world assets from issuers based there at more than $1.5bn on 01/12, using RWA.xyz data. 15 tokenised funds are now registered with the regulator (CIMA), up from 9 in April.",
-        "porQueImporta": "Among this year’s launches it cites Fidelity International’s first tokenised fund, a US dollar liquidity fund. The figure excludes Cayman funds whose token administrator is regulated in another jurisdiction.",
-        "tituloInformativo": "Cayman Finance: tokenised real-world assets from Cayman-domiciled issuers exceed $1.5bn, with 15 tokenised funds registered with CIMA"
+        "titulo": "mTBILL, tokenised US T-bills, adds another quick exit",
+        "resumen": "Midas adds RedStone’s Settle as another way to sell mTBILL, its tokenised US Treasury bill product, instantly: in a single transaction on Ethereum, without KYC and not for US persons. A liquidity provider takes the token and redeems it in up to two business days.",
+        "porQueImporta": "More exits reduce reliance on a single liquidity pool, but every pool is finite: if many sell at once, some will have to wait for the standard redemption.",
+        "tituloInformativo": "Midas adds RedStone Settle as an instant redemption option for its tokenised US Treasury bill product mTBILL"
       },
       "fuente": {
-        "nombre": "Cayman Finance, nota del 01/12/2026 sobre los activos tokenizados de emisores de las islas Caimán",
-        "url": "https://caymanfinance.ky/2026/12/01/cayman-islands-tokenised-real-world-assets-surpass-us1-5bn/",
-        "tipo": "organismo"
+        "nombre": "RedStone, artículo del 01/12/2026 sobre Settle para el reembolso inmediato de mTBILL",
+        "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
+        "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-02",
-      "tituloInformativo": "Cayman Finance: los activos reales tokenizados de emisores de Caimán superan los 1.500 millones de dólares y hay 15 fondos registrados",
-      "imagen": "fondos-liquidez"
+      "consultadaEl": "2026-12-03",
+      "tituloInformativo": "Midas añade RedStone Settle como vía de reembolso inmediato de mTBILL, su token de letras del Tesoro de EE. UU.",
+      "imagen": "real-tesoro-eeuu-fachada"
     },
     {
       "id": "uphold-compra-dlt-finance",
       "fecha": "2026-12-01",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "UE",
       "titulo": "Uphold compra la alemana DLT Finance para valores en tokens",
@@ -71,81 +119,33 @@
         "url": "https://www.dlt-finance.com/news/dltfinance-joins-uphold",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-02",
+      "consultadaEl": "2026-12-03",
       "tituloInformativo": "Uphold completa la compra de DLT Finance, firma alemana con licencias de BaFin que ofrece infraestructura para valores tokenizados",
       "imagen": "real-bolsa-francfort-toro-oso"
     },
     {
-      "id": "kucoin-cinco-tokens-de-acciones-xstocks",
-      "fecha": "2026-12-01",
+      "id": "plume-boveda-blackopal-binance-wallet",
+      "fecha": "2026-11-30",
       "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
-      "titulo": "KuCoin suma cinco tokens de acciones, de Alphabet a Micron",
-      "resumen": "KuCoin abre el 01/12 en su mercado al contado la compraventa, contra la moneda estable USDT, de cinco xStocks: tokens que representan acciones de Alphabet, SanDisk y Micron y otros dos ligados al S&P 500 y al Nasdaq. Se depositan en la red Solana.",
-      "porQueImporta": "Según KuCoin, cada token está respaldado 1 a 1 por el activo, en manos de un custodio regulado. Solo está disponible en los países donde la ley lo permite y avisa de que los tokens recién listados pueden moverse mucho de precio.",
+      "titulo": "Cobros con tarjeta en Brasil, en token en Binance Wallet",
+      "resumen": "Plume lleva a la nueva sección RWA Earn de Binance Wallet su bóveda BlackOpal, ligada a pagos con tarjeta en Brasil, y después la de crédito de FalconX. Se suscribe con USDT o USDC y el token queda en la cartera del usuario; la campaña incluye premios en BNB.",
+      "porQueImporta": "Acerca activos reales a los usuarios de una gran cartera cripto. Antes de suscribir, la sección enseña de cada bóveda sus activos, de dónde sale el rendimiento, las comisiones y cómo se sale: son productos en cadena, con riesgos.",
       "en": {
-        "titulo": "KuCoin adds five stock tokens, from Alphabet to Micron",
-        "resumen": "KuCoin opens trading on its spot market on 01/12, against the USDT stablecoin, of five xStocks: tokens representing shares of Alphabet, SanDisk and Micron, plus two linked to the S&P 500 and the Nasdaq. They are deposited on the Solana network.",
-        "porQueImporta": "According to KuCoin, each token is backed 1:1 by the asset, held with a regulated custodian. It is only available in eligible jurisdictions, and it warns that newly listed tokens may see large price swings.",
-        "tituloInformativo": "KuCoin lists five xStocks tokenised stocks (GOOGLX, SPYX, QQQX, SNDKX and MUX) against USDT on its spot market"
+        "titulo": "Brazil card payments, as tokens inside Binance Wallet",
+        "resumen": "Plume brings its BlackOpal vault, linked to card payments in Brazil, to Binance Wallet’s new RWA Earn section, with FalconX’s credit vault to follow. Users subscribe with USDT or USDC and keep the token in their own wallet; the campaign includes BNB rewards.",
+        "porQueImporta": "It brings real-world assets to users of a large crypto wallet. Before subscribing, the section shows each vault’s underlying assets, yield sources, fees and how to exit; these are on-chain products with their own risks.",
+        "tituloInformativo": "Plume launches its BlackOpal vault, with FalconX Credit to follow, in Binance Wallet’s RWA Earn hub"
       },
       "fuente": {
-        "nombre": "KuCoin, anuncio del 01/12/2026 de cinco acciones tokenizadas (xStocks) en su mercado al contado",
-        "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+        "nombre": "Plume, comunicado del 30/11/2026 sobre sus bóvedas en Binance Wallet",
+        "url": "https://www.plume.org/blog/plume-expands-institutional-rwa-access-through-binance-wallet",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-02",
-      "tituloInformativo": "KuCoin lista cinco xStocks (GOOGLX, SPYX, QQQX, SNDKX y MUX) contra USDT en su mercado al contado",
-      "imagen": "real-bolsa-nueva-york-fachada"
-    },
-    {
-      "id": "amf-euroclear-france-liquidacion-tokenizada",
-      "fecha": "2026-11-27",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "UE",
-      "titulo": "Euroclear France podrá liquidar valores tokenizados",
-      "resumen": "El supervisor de los mercados de Francia (AMF) publica el 27/11 su decisión, firmada el 26/11, que aprueba los cambios en las reglas de Euroclear France para integrar D-FMI+, un sistema de liquidación con tecnología de registro distribuido, en su sistema ESES France, al amparo del régimen piloto DLT de la UE.",
-      "porQueImporta": "Según las reglas aprobadas, D-FMI+ se ocupa de la parte de los valores y otra plataforma de la del efectivo, en tokens. Los cambios entran en vigor en la fecha que fije Euroclear France.",
-      "en": {
-        "titulo": "Euroclear France to be able to settle tokenised securities",
-        "resumen": "France’s markets regulator (AMF) publishes on 27/11 its decision, signed on 26/11, approving changes to Euroclear France’s rules to integrate D-FMI+, a settlement system based on distributed ledger technology, into its ESES France system under the EU DLT Pilot Regime.",
-        "porQueImporta": "Under the approved rules, D-FMI+ handles the securities leg while another platform handles the cash leg in tokens. The changes take effect on a date to be set by Euroclear France.",
-        "tituloInformativo": "France’s AMF approves Euroclear France rule changes to integrate the D-FMI+ DLT settlement system into ESES France"
-      },
-      "fuente": {
-        "nombre": "Autoridad de los Mercados Financieros de Francia (AMF), decisión publicada el 27/11/2026 sobre las reglas de Euroclear France",
-        "url": "https://www.amf-france.org/fr/reglementation/regles-professionnelles-approuvees/decision-dapprobation-des-modifications-de-regles-de-fonctionnement-du-depositaire-central-euroclear",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-12-02",
-      "tituloInformativo": "La AMF aprueba que Euroclear France integre el sistema de liquidación DLT D-FMI+ en ESES France",
-      "imagen": "red-europea"
-    },
-    {
-      "id": "cnmv-inscribe-emision-tokenizada-tokenkey",
-      "fecha": "2026-11-27",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "España",
-      "titulo": "La CNMV inscribe una emisión tokenizada de 2,5 millones",
-      "resumen": "La CNMV inscribe a Ursus-3 Capital como entidad responsable del registro de una emisión de obligaciones simples de Tokenkey Properties, representada con tecnología de registros distribuidos, por 2,5 millones de euros (ISIN ES0306102007). La emisión se inscribió en el Registro Mercantil el 2 de octubre.",
-      "porQueImporta": "Es deuda española en blockchain con su registro en la CNMV. La propia CNMV advierte de que la inscripción no implica que haya validado las condiciones de la emisión ni la información del emisor.",
-      "en": {
-        "titulo": "Spain’s CNMV registers a €2.5 million tokenised bond issue",
-        "resumen": "Spain’s CNMV registers Ursus-3 Capital as the entity responsible for recording an issue of plain bonds by Tokenkey Properties, represented using distributed ledger technology, for €2.5 million (ISIN ES0306102007). The issue was entered in the Commercial Registry on 2 October.",
-        "porQueImporta": "It is Spanish debt on a blockchain with its registration at the CNMV. The CNMV itself warns that the registration does not mean it has validated the terms of the issue or the issuer’s information.",
-        "tituloInformativo": "Spain’s CNMV registers Ursus-3 Capital as the DLT registry entity for a €2.5 million Tokenkey bond issue"
-      },
-      "fuente": {
-        "nombre": "CNMV, registro de entidades responsables de valores negociables basados en TRD (27/11/2026)",
-        "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-12-02",
-      "tituloInformativo": "La CNMV inscribe a Ursus-3 Capital como registro de una emisión tokenizada de Tokenkey de 2,5 millones",
-      "imagen": "real-cnmv-sede-madrid"
+      "consultadaEl": "2026-12-03",
+      "tituloInformativo": "Plume lleva su bóveda BlackOpal, y después FalconX Credit, a la sección RWA Earn de Binance Wallet",
+      "imagen": "real-datafono-tarjeta"
     },
     {
       "id": "reental-incidente-seguridad-18-noviembre",
@@ -167,7 +167,7 @@
         "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-02",
+      "consultadaEl": "2026-12-03",
       "tituloInformativo": "Reental informa del incidente del 18 de noviembre: recupera los tokens de inmuebles y repone unos 499.000 USDT con fondos propios",
       "imagen": "real-servidores-cables"
     },
@@ -191,7 +191,7 @@
         "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-12-02",
+      "consultadaEl": "2026-12-03",
       "tituloInformativo": "El BCE amplía las garantías admisibles del Eurosistema a ciertos valores negociables emitidos en plataformas DLT autorizadas",
       "imagen": "real-bce-francfort"
     }

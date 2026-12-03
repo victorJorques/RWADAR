@@ -1,0 +1,252 @@
+Investidores
+Originadores
+Securitizadoras e gestores
+Quem somos
+Área do investidor
+BR
+US
+SECURITIZAÇÃO DE RECEBÍVEIS · TIDC
+Recebíveis viram investimento. Investimento vira capital para empresas.
+
+Para quem investe, lastro à vista. Para quem capta, caixa sem o banco no meio. Para quem estrutura, a plataforma pronta para emitir e gerir TIDC.
+
+POR ONDE VOCÊ ENTRA?
+
+INVESTIDORES
+Invista em crédito de empresas reais
+Debêntures lastreadas em duplicatas, com a carteira e os documentos à vista antes de investir.
+Quero investir
+ORIGINADORES
+Transforme notas fiscais e duplicatas em capital
+Suas vendas a prazo viram caixa hoje, com a estruturação feita pela TokenOne Securitizadora.
+Quero captar
+SECURITIZADORAS E GESTORES
+A plataforma completa para emitir e gerir TIDC
+Portal com a sua marca, carteira em tempo real, investidores, compliance e registro em blockchain.
+Conhecer a plataforma
+Ofertas distribuídas pela TokenOne Ltda, plataforma autorizada pela CVM (Ato nº 24.785/2026)
+Registro de cada oferta em blockchain
+Carteira e documentos abertos ao investidor
+
+Investir em debêntures envolve riscos, inclusive de perda do capital investido, e não conta com a garantia do FGC.
+
+HISTÓRICO
+Experiência real em tokenização de crédito
+R$ 75 mi+
+tokenizados
+em CCBs, Notas Comerciais e Debêntures
+17
+ativos estruturados
+operações públicas e privadas
+56
+investidores qualificados
+fundos privados e family offices
+75 mil+
+tokens emitidos
+registrados em blockchain
+
+Histórico das operações na plataforma da TokenOne Ltda.
+
+PARA INVESTIDORES
+Renda fixa privada, fora do balcão do banco
+
+Debêntures emitidas pela TokenOne Securitizadora S.A. e lastreadas em duplicatas de empresas brasileiras. Você vê a carteira, os riscos e os documentos antes de decidir, e acompanha tudo até o vencimento. Cada oferta define quem pode investir, o valor mínimo e os riscos.
+
+Lastro em duplicatas registradas em CERC, B3, Núclea ou SPC Grafeno
+Cedente e sacado analisados em Serasa, Quod e Boa Vista antes de cada compra
+Carteira, riscos e documentos abertos em cada oferta
+Investimento por Pix e acompanhamento no painel
+Quero investir
+Como funciona para o investidor
+
+Não invista antes de entender as informações essenciais da oferta.
+
+SIMULE SEU INVESTIMENTO
+Quanto você investe
+R$ 50.000
+Por quanto tempo
+3 anos
+Spread sobre o CDI (ilustrativo)
+CDI + 3,0%
+Você resgata em 3 anos, líquido de IR
+R$ 75.672,46
++R$ 30.202,89 de rendimento bruto · equivale a 125% do CDI
+1
+2
+3
+CDI + 3,0%
+CDI
+
+Projeção, não garantia. CDI de 13,65% a.a. (BACEN, 08/10/2026) mantido até o fim do prazo; spread escolhido por você, ilustrativo; IR de 15,0% sobre o rendimento. A rentabilidade-alvo de cada oferta consta nas suas informações essenciais, na plataforma. Investir em debêntures envolve risco de perda do capital e não conta com a garantia do FGC.
+
+Ver como investir
+Pré-análise
+Diligência
+Estruturação
+Emissão
+Acompanhamento
+PARA ORIGINADORES
+Suas vendas a prazo, no caixa hoje
+
+Se a sua empresa vende a prazo e tem notas fiscais, duplicatas ou recebíveis de contratos, a TokenOne Securitizadora S.A. compra esses direitos e emite debêntures lastreadas neles. Capital sem depender do limite do banco.
+
+Notas fiscais, duplicatas e recebíveis de contratos
+Pré-análise rápida com a equipe de originação
+Estruturação e emissão pela TokenOne Securitizadora
+Acompanhamento da carteira até a liquidação
+Quero captar com recebíveis
+Simular uma operação
+Antecipar com plataformas parceiras
+PARA SECURITIZADORAS E GESTORES
+Emita e gerencie TIDC com a sua marca
+
+Uma plataforma completa para securitizadoras e gestores de FIDC: portal de investimento com a sua marca, carteira e lastro em tempo real, cadastro e KYC de investidores, compliance e registro em blockchain. Tecnologia fornecida pela TokenOne Ltda.
+
+Portal whitelabel com domínio próprio
+Carteira, aging e concentração em tempo real
+KYC, suitability e conta escrow integrados
+APIs e documentação para integrar aos seus sistemas
+Conhecer a plataforma
+Agendar demonstração
+
+Comprar recebíveis em plataformas parceiras →
+
+TIDC · Debêntures
+TokenOne Securitizadora S.A.
+Oferta aberta
+Visão geral
+Carteira
+Riscos
+Documentos
+Blockchain
+CARTEIRA DE DUPLICATAS
+A vencer
+Até 15 dias
+16 a 30 dias
+Acima de 30
+CONCENTRAÇÃO POR SACADO
+DOCUMENTOS DA OFERTA
+Escritura de emissão
+Lâmina da oferta
+Informações essenciais
+CAPTAÇÃO
+Registro on-chain
+0x7a3f…c91e
+Imagem ilustrativa da plataforma
+COMO FUNCIONA
+Do recebível ao seu portfólio
+
+Cada empresa tem um papel claro. Você sabe quem emite, quem distribui e o que está por trás do título.
+
+CEDE RECEBÍVEIS
+Empresa originadora
+
+Empresas com vendas a prazo cedem duplicatas mercantis já performadas.
+
+ORIGINA E EMITE
+TokenOne Securitizadora S.A.
+
+Compra os direitos creditórios e emite debêntures lastreadas neles.
+
+DEBÊNTURE TOKENIZADA
+TIDC
+
+O título é representado por um token em blockchain, com documentos e regras públicos.
+
+PELA TOKENONE LTDA
+Você, investidor
+
+Investe na plataforma da TokenOne Ltda, autorizada pela CVM (Ato nº 24.785/2026), e acompanha a carteira até o vencimento.
+
+DEBÊNTURE TOKENIZADA
+TIDC
+LASTRO
+Direitos creditórios
+EMISSORA
+TokenOne Securitizadora S.A.
+DISTRIBUIÇÃO
+TokenOne Ltda
+REGISTRO
+Blockchain
+O QUE É TIDC
+TIDC: Token de Investimento em Direitos Creditórios
+
+TIDC (Token de Investimento em Direitos Creditórios) é o nome que a TokenOne dá ao token que representa, em blockchain, debêntures emitidas pela TokenOne Securitizadora S.A. com lastro em direitos creditórios, como duplicatas mercantis.
+
+As ofertas de TIDC são distribuídas pela TokenOne Ltda, na plataforma, com as informações essenciais, os documentos e os riscos de cada oferta.
+
+O TIDC não é cota de fundo de investimento, não conta com a garantia do FGC e envolve risco de perda do capital investido.
+
+Saiba mais sobre o TIDC
+Perguntas frequentes
+Quem emite as debêntures?
+Quem distribui as ofertas?
+O que é TIDC?
+O investimento tem garantia do FGC?
+
+Ver todas as perguntas
+
+Por onde você quer começar?
+
+Investir, captar com recebíveis ou operar a plataforma com a sua marca. Escolha o seu caminho.
+
+Sou investidor
+Sou originador
+Sou securitizadora ou gestor
+
+Investir em debêntures envolve riscos, inclusive de perda do capital investido, e não conta com a garantia do FGC.
+
+Investidores
+Como investir
+O que são tokens?
+O que é crowdfunding?
+Originadores
+Captar com recebíveis
+Simulador
+Antecipação com parceiros
+Fale com a originação
+Securitizadoras e gestores
+Plataforma para emitir e gerir TIDC
+Comprar recebíveis
+CaaS (caas.tokenone.com.br)
+Documentação (docs.tokenone.com.br)
+Fale com a equipe de tecnologia
+Transparência
+Material didático
+Ofertas encerradas
+Empresas inadimplentes
+Política de PLD/CFT
+Processo de KYC/PLD
+Código de Ética e Conduta
+Canal de denúncias
+Canal LGPD
+Jurídico
+Termos e Condições
+Política de Privacidade (LGPD)
+Política de Cookies
+Termo de Ciência e Risco
+Declaração Investidor Qualificado
+Institucional
+Quem somos
+Fale conosco
+Perguntas frequentes
+Trabalhe conosco
+Branding Guidelines
+Quem é quem
+
+TOKENONE SECURITIZADORA S.A., CNPJ 68.567.733/0001-46. Origina e emite: estrutura operações de crédito lastreadas em recebíveis de empresas, da análise de crédito de cedentes e sacados à aquisição e ao registro dos direitos creditórios, como duplicatas mercantis; emite os títulos de securitização lastreados neles (CR, CRI, CRA e debêntures) e faz a gestão e a cobrança da carteira até a liquidação dos títulos.
+
+TOKENONE LTDA., CNPJ 37.728.588/0001-04, com sede em São Paulo, SP. Distribui: é a plataforma eletrônica de investimento participativo autorizada pela CVM, nos termos da Resolução CVM nº 88, de 27 de abril de 2022, a realizar a distribuição de valores mobiliários de emissão de sociedades empresárias de pequeno porte com dispensa de registro ("Plataforma de Crowdfunding"). Também fornece tecnologia (SaaS) a outras empresas.
+
+Ato Declaratório CVM nº 24.785, de 4 de fevereiro de 2026 (DOU)
+Conferir na CVM
+
+As sociedades empresárias de pequeno porte e as ofertas apresentadas nesta plataforma estão automaticamente dispensadas de registro pela Comissão de Valores Mobiliários - CVM. A CVM não analisa previamente as ofertas. As ofertas realizadas não implicam por parte da CVM a garantia da veracidade das informações prestadas, de adequação à legislação vigente ou julgamento sobre a qualidade da sociedade empresária de pequeno porte. Antes de aceitar uma oferta, leia com atenção as informações essenciais da oferta, em especial a seção de alertas sobre riscos.
+
+© 2026 TokenOne. Todos os direitos reservados.
+
+Usamos cookies necessários para o site funcionar. Com a sua permissão, usamos também cookies de análise (Mixpanel), que incluem a gravação de sessão, para entender como o site é usado. Saiba mais
+
+Configurar
+Recusar
+Aceitar

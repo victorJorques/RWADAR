@@ -1,0 +1,130 @@
+{
+ "alterna-portada": {
+  "url": "https://alterna-z.com/",
+  "horaUtc": "2026-12-03T09:41:50Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-portada.txt",
+  "sha256": "02a7aa24b215b7517025e629f0b950b20e59954f9cc254caf865b9738c0e2fa2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "conda-devolo": {
+  "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+  "horaUtc": "2026-12-03T09:41:58Z",
+  "http": 200,
+  "archivo": "fuentes/conda-devolo.txt",
+  "sha256": "38700be144aab5f9c974a150babe7ae6784ea832bb2363303495115be9955611",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "daiwa-kioicho": {
+  "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+  "horaUtc": "2026-12-03T09:40:48Z",
+  "http": 200,
+  "archivo": "fuentes/daiwa-kioicho.txt",
+  "sha256": "a99077141b49e06a03378781045a1ac7f4609e6a2ce6f6531f26931fcc97387e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "daiwa-st": {
+  "url": "https://www.daiwa.jp/products/securitytoken/",
+  "horaUtc": "2026-12-03T09:40:54Z",
+  "http": 200,
+  "archivo": "fuentes/daiwa-st.txt",
+  "sha256": "19ee56f53b662b009fab3d3da2fbbe3b50b127beed61861b55f79e33a0721918",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-mtginc": {
+  "url": "https://tokens.liqi.com.br/tokens/MTGINC?tranche=MTGINCUNQ18",
+  "horaUtc": "2026-12-03T09:41:30Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-mtginc.txt",
+  "sha256": "9ee5ff5fc80f37f983f44009044e8723302502be7546f0b21bc951e91dd933fb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-pedu": {
+  "url": "https://tokens.liqi.com.br/tokens/PEDU?tranche=PEDUUNQ09",
+  "horaUtc": "2026-12-03T09:41:35Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-pedu.txt",
+  "sha256": "2d29d89a8b866196cb3d348f4edc51d6cded44a8f3b5c1188ab20d87cb11156f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-psales": {
+  "url": "https://tokens.liqi.com.br/tokens/PSALES01?tranche=PSALES01UNQ06",
+  "horaUtc": "2026-12-03T09:41:39Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-psales.txt",
+  "sha256": "699bb9e964b91314e7d56c6822585d94cc2a7e3773aa2ab7b20b6ec8b5ffb118",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-recon": {
+  "url": "https://tokens.liqi.com.br/tokens/RECON1?tranche=RECON1SR01",
+  "horaUtc": "2026-12-03T09:41:26Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-recon.txt",
+  "sha256": "4a6cb90a21b39a4355a097f61fde2fe26d222015780e24f9c19a5c463dc14e2a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-sc": {
+  "url": "https://tokens.liqi.com.br/tokens/SC?tranche=SCUNQ21",
+  "horaUtc": "2026-12-03T09:41:22Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-sc.txt",
+  "sha256": "26994a6dc9705a6e9c797e3a96eabc3fec8eef49d9c0cca12d84b9510cbc5d8c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-tokens": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-03T09:41:18Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-tokens.txt",
+  "sha256": "652f80e97671649efc9d1d62f94c97ea4f7b4d56814aa7f81ffe58fec0670001",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-mtbill": {
+  "url": "https://midas.app/mtbill",
+  "horaUtc": "2026-12-03T09:41:44Z",
+  "http": 403,
+  "archivo": "fuentes/midas-mtbill.txt",
+  "sha256": "30e63c860eec1aded42d600a5ef70d85cca7c5c389e4a108aa147637ac386ea1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-list": {
+  "url": "https://www.nomura.co.jp/sto/list/",
+  "horaUtc": "2026-12-03T09:41:13Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-list.txt",
+  "sha256": "5affe45ec3d4d398822be8b20e86c0de8c343eadb2e842c63063986c86b672ac",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-st12": {
+  "url": "https://www.nomura.co.jp/sto/st12/",
+  "horaUtc": "2026-12-03T09:41:07Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-st12.txt",
+  "sha256": "43c6d29e14fbdb8a0f91aeda5ac733bd1952ef4b3b34eea01b05a7f3ab3e3bf2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-sto": {
+  "url": "https://www.nomura.co.jp/sto/",
+  "horaUtc": "2026-12-03T09:41:02Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-sto.txt",
+  "sha256": "79df97b636ee0188e5fb5ae816c897fcc2790f1e21f8b2874443bfdd5a134a95",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "redstone-mtbill": {
+  "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
+  "horaUtc": "2026-12-03T09:42:10Z",
+  "http": 200,
+  "archivo": "fuentes/redstone-mtbill.txt",
+  "sha256": "275f4a5d98c72633be942e7ee4aacb471bbddf290fffdc1fbc46bdbae80f4862",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "reental-props": {
+  "url": "https://www.reental.co/properties",
+  "horaUtc": "2026-12-03T09:42:05Z",
+  "http": 200,
+  "archivo": "fuentes/reental-props.txt",
+  "sha256": "43eaa9470ad5beacf9130421803ce105e1ca537bca06d8c1e2f72c0a4e438e6d",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

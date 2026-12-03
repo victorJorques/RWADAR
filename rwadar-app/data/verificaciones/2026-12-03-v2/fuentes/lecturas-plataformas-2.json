@@ -1,0 +1,34 @@
+{
+ "fca-sharegain": {
+  "url": "https://register.fca.org.uk/s/firm?id=001b000003rXuMpAAK",
+  "horaUtc": "2026-12-03T09:48:49Z",
+  "http": 403,
+  "archivo": "fuentes/fca-sharegain.txt",
+  "sha256": "5735acfd02c3ea608d0e4df3aa0978c353ed3d16985c093768acfb00dfdccb82",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "finra-alpaca": {
+  "url": "https://brokercheck.finra.org/firm/summary/288202",
+  "horaUtc": "2026-12-03T09:48:39Z",
+  "http": 200,
+  "archivo": "fuentes/finra-alpaca.txt",
+  "sha256": "93105c59407444612037b37733510a1de086ac9440194eee0e2d06d634d892df",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "finra-sharegain": {
+  "url": "https://brokercheck.finra.org/firm/summary/318555",
+  "horaUtc": "2026-12-03T09:48:44Z",
+  "http": 200,
+  "archivo": "fuentes/finra-sharegain.txt",
+  "sha256": "ae560ef90411f80d720b9c134d1c0313a7d9eb15fc3b8c697210b6529d515389",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stokr-licencias": {
+  "url": "https://stokr.io/press-releases",
+  "horaUtc": "2026-12-03T09:48:54Z",
+  "http": 200,
+  "archivo": "fuentes/stokr-licencias.txt",
+  "sha256": "19b70dd6854f26641a9e77fd592258442de2348bdbd0a5183985f89e4269d1cc",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

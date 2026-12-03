@@ -1,0 +1,402 @@
+Meet FACTOR: Invoice Factoring and NWC Financing in a single token. 14% APY with weekly liquidity. Limited capacity available. Explore FACTOR
+
+Individuals
+Institutions
+Company
+
+Regulation
+
+Docs
+Work with us
+Launch app
+
+Available on Ethereum, Solana, and other networks
+
+Open finance for institutional assets
+
+Plume is bringing institutional assets out of closed financial systems and putting them to work onchain.
+
+Start earning
+
+Currently up to 11.5% APY · Redeem anytime
+
+Treasuries to private credit
+
+Access institutional assets once reserved for large investors, including AAA CLOs, structured receivables, and market-neutral strategies, now open onchain.
+
+BlackOpal
+
+11.0% APY
+
+Explore vaults
+
+TVL
+
+$0
+
+Volume
+
+$0
+
+Holder base
+
+0
+
+Trusted by industry leaders
+
+See how leading institutions bring assets onchain and reach investors through Plume.
+
+Apollo
+
+Apollo's $938B+ credit platform reaches 196K onchain investors through Plume
+
+Read more
+
+EtherFi
+
+EtherFi allocates $100M into institutional RWA yield for its $6B+ customer base through Plume Vaults
+
+Read more
+
+Bybit
+
+Bybit brings institutional fixed income from PIMCO and CMBI to millions of crypto users through Plume
+
+Read more
+Read more
+
+Plume is contributing to
+the future of tokenization
+policy, not waiting for it.
+
+Making the case for tokenized finance in US Congress
+
+Kimber Labs, the development company behind Plume, is helping shape the regulatory conversation around tokenized finance. In March 2026, its General Counsel, Salman Banaei, testified before the US House Financial Services Committee on the future of tokenization in US markets.
+
+Read the Forbes coverage
+
+Watch testimony highlights
+
+Plume Vaults
+
+Currently up to 11.5% APY
+
+Institutional-grade yield from real-world assets.
+
+Start earning
+
+BlackOpal LiquidStone II
+
+Payment financing
+
+Private credit vault offering exposure to institutional-grade Brazilian credit card receivables, FX-hedged and short-dated.
+
+Vault APY
+
+11.0%
+
+TVL
+
+$150.9M
+
+Networks
+
+FACTOR
+
+Private Credit
+
+Net working capital financing backed by current receivables and other short-dated collateral, in partnership with Tradable and Deep Ocean Partners.
+
+Vault APY
+
+11.2%
+
+TVL
+
+$14M
+
+Networks
+
+Vault
+Current APY
+TVL
+Networks
+
+BlackOpal LiquidStone II
+
+11.0%
+
+$150.9M
+
++3
+
+FALX Structured Credit Facility
+
+8.0%
+
+$16.2M
+
++2
+
+FACTOR
+
+11.2%
+
+$14M
+
++2
+
+Plume PRIME
+
+6.6%
+
+$12.2M
+
+Alpha
+
+9.9%
+
+$11.9M
+
++1
+
+AXI
+
+11.5%
+
+$5.6M
+
+At capacity
+
+nTBILL
+
+3.9%
+
+$4.7M
+
+AAA CLO
+
+4.4%
+
+$1.6M
+
+Basis
+
+1.0%
+
+$133.4K
+
+ACRDX
+
+2.0%
+
+$100K
+
+Credit
+
+8.0%
+
+$33.3K
+
+Plume ONyc
+
+6.7%
+
+$23.4K
+
+WisdomTree
+
+6.0%
+
+$14.4K
+
+Liquid Credit
+
+11.0%
+
+$218.82
+
+View all vaults
+
+Deposit, earn, redeem
+
+Three steps from stablecoins to real-world yield, fully onchain.
+
+Deposit stablecoins
+
+Start with USDC, USDT, or Plume's own pUSD. Deposit into a vault and receive a vault token that represents your position.
+
+Select stablecoin
+
+USDC
+
+USDT
+
+pUSD
+
+Earn yield
+
+Every vault holds regulated real-world assets. Yield accrues automatically as the value of your vault token grows.
+
+$108,332.0200
+
++2.61% in the last 90 days
+
+Redeem anytime
+
+Most redemptions complete within minutes. You get back what you put in, and everything you've earned.
+
+Redeem
+
+Pending
+
+-$31,415.92
+
+Mint
+
+May 4, 2026
+
++$72,221.35
+
+Mint
+
+Mar 4, 2026
+
++$36,110.67
+
+Do more with your assets
+
+Borrow against your holdings, amplify your yield, or trade your future yield, powered by Morpho and Pendle.
+
+Loop
+
+Maximize your exposure with automated leverage
+
+Borrow
+
+Instant loans against your vault tokens
+
+Lend
+
+Supply pUSD and earn from borrowers
+
+Yield trading
+
+Trade your future yield
+
+Up to 6.7x leverage
+
+One redemption period
+
+Fully automated
+
+Build up to 6.7x leverage in one transaction. One redemption period to unwind it, instead of one for every loop.
+
+Start looping
+Powered by Morpho
+
+Collateral keeps earning
+
+Repay anytime
+
+Competitive rates
+
+Borrow stablecoins against your vault tokens while they keep earning. Repay anytime, as long as your LTV stays healthy.
+
+Start borrowing
+Powered by Morpho
+
+Currently 2.31% APY
+
+Supply pUSD
+
+Redeem anytime
+
+Supply pUSD to earn yield from borrowers. Redeem anytime, subject to available liquidity.
+
+Start lending
+Powered by Morpho
+
+Lock in a fixed rate
+
+Go long on yield
+
+Sell yield upfront
+
+Split your assets into principal and yield through Pendle. Lock in a fixed rate, go long on yield, or sell your future yield upfront.
+
+Start trading
+Powered by Pendle
+
+Highlights
+
+New York Times features Plume’s role in tokenization
+
+The New York Times · Dec 17, 2025
+
+EtherFi and Plume expand RWA yield with $100M vault
+
+The Block · Jun 4, 2026
+
+Plume counsel urges SEC to accelerate tokenization rules
+
+Forbes · Mar 27, 2026
+
+Apollo invests in Plume to advance RWA development
+
+The Block · Apr 8, 2025
+
+Read our blog
+
+Trusted by leaders in finance
+
+Read success stories
+
+“Our investment in Plume underscores Apollo’s focus on technologies that broaden access to institutional-quality products and create more seamless, innovative client experiences.”
+
+[persona]
+
+Partner and Head of Digital Assets at Apollo
+
+Open finance together
+
+Work with Plume to issue, distribute, and manage real-world assets.
+
+Work with us
+
+Individuals
+
+Plume Vaults
+PLUME
+Stake PLUME
+pUSD
+FACTOR
+
+Institutions
+
+Asset distribution
+Asset issuance
+Asset management
+Plume Foundry
+
+Company
+
+About
+Press and brand kit
+Blog
+Contact
+
+Socials
+
+X
+Telegram
+Discord
+
+© 2026
+
+Plume Foundation SEZC
+
+Terms of Service
+Privacy Policy
+Geo restrictions
+MiCA

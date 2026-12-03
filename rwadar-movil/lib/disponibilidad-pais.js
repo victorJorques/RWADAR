@@ -31,8 +31,11 @@ const tiene = (o, k) => !!o && Object.prototype.hasOwnProperty.call(o, k);
 
 function idiomaDe(idioma) { return idioma === 'en' ? 'en' : 'es'; }
 function codigoValido(codigo) { return typeof codigo === 'string' && tiene(DATOS.paises, codigo); }
+/* «UK» no es un código ISO 3166-1: el Reino Unido es «GB». Lo que se guardó con «UK» pasa a «GB» (RWA-01, 03/12/2026). */
+const ALIAS_PAIS = { UK: 'GB' };
 function normalizarCodigo(codigo) {
-  const c = typeof codigo === 'string' ? codigo.trim().toUpperCase() : '';
+  const t = typeof codigo === 'string' ? codigo.trim().toUpperCase() : '';
+  const c = ALIAS_PAIS[t] || t;
   return codigoValido(c) ? c : '';
 }
 function nombrePais(codigo, idioma) {

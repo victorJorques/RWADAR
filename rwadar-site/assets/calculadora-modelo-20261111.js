@@ -474,7 +474,15 @@ function fechaRentabilidad(o) {
   if (f && fechaIsoValida(`${f[3]}-${f[2]}-${f[1]}`)) return `${f[3]}-${f[2]}-${f[1]}`;
   return fechaIsoValida(o.verificadaEl) ? o.verificadaEl : null;
 }
+/* Monedas con nombre (RWA-02, 03/12/2026): una rentabilidad en otra moneda se marca antes de usarla y la nota
+   avisa de que la cuenta no incluye el tipo de cambio. */
+const MONEDAS = {
+  USD: ['dólares', 'US dollars', 'en dólares'], GBP: ['libras esterlinas', 'pounds sterling', 'en libras'],
+  BRL: ['reales brasileños', 'Brazilian reais', 'en reales'], JPY: ['yenes', 'Japanese yen', 'en yenes'],
+  CHF: ['francos suizos', 'Swiss francs', 'en francos'],
+};
 function monedaOferta(o) {
+  if (typeof o.moneda === 'string' && /^[A-Z]{3}$/.test(o.moneda)) return o.moneda;
   const mon = (o.metricas || []).find((m) => m && m.etiqueta === 'Moneda');
   const rent = (o.metricas || []).find((m) => m && /^Rentabilidad publicada/.test(m.etiqueta || ''));
   if ((mon && /^USD\b/.test(mon.valor || '')) || (rent && /\b(?:en )?USD\b/.test(rent.etiqueta)) ||
@@ -501,9 +509,10 @@ function ofertasConRentabilidad(ofertas, { ahora = new Date(), catalogoVigente =
     const fecha = fechaRentabilidad(o);
     if (valor == null || !fecha || fecha > new Date(ahora).toISOString().slice(0, 10)) continue;
     vistos.add(o.slug);
-    const moneda = monedaOferta(o);
+    const moneda = monedaOferta(o), extranjera = !!moneda && moneda !== 'EUR';
     lista.push({ slug: o.slug, nombre: nombreCorto(o.titulo), titulo: String(o.titulo), plataforma: String(o.plataformaNombre || ''),
-      rentabilidad: valor, texto: o.rentabilidad.mostrada.trim(), fecha, moneda, enDolares: moneda === 'USD', ficha: '/ofertas/' + o.slug });
+      rentabilidad: valor, texto: o.rentabilidad.mostrada.trim(), fecha, moneda, enDolares: moneda === 'USD',
+      extranjera, marcaMoneda: extranjera ? (MONEDAS[moneda] ? MONEDAS[moneda][2] : 'en ' + moneda) : '', ficha: '/ofertas/' + o.slug });
     if (lista.length >= MAX_OFERTAS) break;
   }
   return lista;
@@ -514,16 +523,20 @@ function textoOferta(of, idioma = 'es') {
 /* Lo que oye el lector de pantalla en el chip. */
 function etiquetaOferta(of, idioma = 'es') {
   const pct = porcentaje(of.rentabilidad, idioma, 2), fecha = fechaCorta(of.fecha, idioma);
-  return tx(idioma, `Usar el ${pct} de ${of.nombre}, publicado el ${fecha}${of.enDolares ? ', en dólares' : ''}`,
-    `Use ${pct} from ${of.nombre}, published on ${fecha}${of.enDolares ? ', in US dollars' : ''}`);
+  const m = of.extranjera || of.enDolares ? (MONEDAS[of.moneda] || [of.moneda, of.moneda]) : null;
+  return tx(idioma, `Usar el ${pct} de ${of.nombre}, publicado el ${fecha}${m ? `, en ${m[0]} (${of.moneda}), sin el tipo de cambio` : ''}`,
+    `Use ${pct} from ${of.nombre}, published on ${fecha}${m ? `, in ${m[1]} (${of.moneda}), without exchange rate effects` : ''}`);
 }
 function notaOferta(of, idioma = 'es') {
   if (!of) return '';
   const base = tx(idioma,
     `Rentabilidad que publicó ${of.plataforma || 'la oferta'} con fecha ${fechaCorta(of.fecha, idioma)}. Puede cambiar y no está garantizada; mira en su ficha si ya descuenta comisiones y si te paga lo que gana o lo acumula (si lo acumula, elige «Lo reinvierto»).`,
     `Return published by ${of.plataforma || 'the offer'} dated ${fechaCorta(of.fecha, idioma)}. It can change and is not guaranteed; check its page to see whether fees are already deducted and whether it pays out what it earns or accumulates it (if it accumulates, choose “I reinvest it”).`);
-  return of.enDolares ? base + ' ' + tx(idioma, 'Es en dólares: en euros, el resultado cambia con el tipo de cambio.',
-    'It is in US dollars: in euros, the result changes with the exchange rate.') : base;
+  if (!(of.extranjera || of.enDolares)) return base;
+  const m = MONEDAS[of.moneda] || [of.moneda, of.moneda];
+  return base + ' ' + tx(idioma,
+    `Es en ${m[0]} (${of.moneda}), no en euros: el resultado no incluye el efecto del tipo de cambio, que en euros puede ser mayor o menor.`,
+    `It is in ${m[1]} (${of.moneda}), not euros: the result does not include exchange rate effects, which can make it higher or lower in euros.`);
 }
 
 /* ---- El explicador «¿Qué es tokenizar?» ---- */

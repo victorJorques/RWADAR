@@ -1,0 +1,113 @@
+Latest Market Data
+Hang Seng Index22,536.62-126.73 (-0.56%)HKEX Tech 100 Index5,375.61+1.45 (+0.03%)HKEX Offshore RMB Bond Index118.4421-0.0002 (-0.00%)HSCEI7,532.38-73.53 (-0.97%)Hang Seng TECH Index3,517.81-22.54 (-0.64%)Hang Seng HKEX Stock Connect China Enterprises Index3,302.96-28.36 (-0.85%)MSCI China A 50 Connect Index2,315.02-13.93 (-0.60%)HSI Volatility Index18.79-0.30 (-1.57%)CSI 300 Index4,059.93-16.16 (-0.40%)CES China120 Index5,704.98-38.97 (-0.68%)HKEX Bitcoin Reference Index54,067.78-1,998.59 (-3.56%)HKEX Ether Reference Index1,543.25-31.73 (-2.01%)CNH Gold Futures – Spot Price Index-- (-)USD Gold Futures – Spot Price Index-- (-)
+Refresh
+Market Turnover
+ 
+-
+	
+	
+
+	
+	
+
+	
+	
+
+	
+	
+
+-
+-
+|
+|
+|
+|
+|
+|
+-
+
+				
+
+				
+-
+				
+-
+About HKEX Related Sites: LME 繁 简  
+Our
+ProductsOur
+ServicesJoin
+Our MarketsListing
+RegulationsNews
+CentreConnect
+ProgrammesMarket
+Data 
+HKEX - News Centre
+ 
+Corporate News Releases
+ 
+2026
+ 
+HKEX Completes Tokenised Carbon Credit Pilot on Core Climate
+HKEX Completes Tokenised Carbon Credit Pilot on Core Climate
+Corporate News Releases
+HKEX COMPLETES TOKENISED CARBON CREDIT PILOT ON CORE CLIMATE
+Corporate Products
+02 Dec 2026
+
+Pilot puts tokenised carbon credit settlement into practice
+Supports HKEX’s development of a blockchain-backed, multi-asset tokenisation platform 
+
+Hong Kong Exchanges and Clearing Limited (HKEX) is pleased to announce today (Wednesday) the successful completion of a tokenised carbon credit pilot on its Core Climate marketplace that leverages a tokenisation platform currently under development by HKEX.
+
+The pilot put tokenised carbon credit settlement into practice through an over-the-counter (OTC) transaction between two Core Climate users, with the buyer being China Energy Conservation & Environmental Protection (Hong Kong) Investment Co., Limited, InnoBlock Technology Limited as seller, and Core Climate as settlement agent.
+
+The carbon credits traded were issued under the Colombian standard Cercarbono and recorded on blockchain-based EcoRegistry, providing a practical use case for HKEX to test tokenised settlement in a real transaction environment.
+
+HKEX Group General Counsel and Group Chief Sustainability Officer, [persona], said: “This pilot marks an important step in developing HKEX’s multi-asset tokenisation platform, taking tokenisation from concept to practice through carbon credit settlement. The practical experience gained in applying blockchain technology will guide the platform’s development as we explore its potential across other asset classes and support the evolution of sustainable finance.”
+
+HKEX is also working towards launching a tokenised warehouse-receipt financing pilot with designated banks in 2027. The pilot will include commodity warehouse receipts from London Metal Exchange-approved warehouses to promote the use of commodity inventories as collateral by enterprises in securing liquidity.
+
+Launched in 2022, Core Climate is Hong Kong’s international environmental marketplace, offering trading, custody and settlement services for a selection of internationally certified carbon projects from around the world. The platform enables corporates, investors and project owners to access transparent and certified environmental instruments, and forms part of HKEX’s broader commitment to advancing Hong Kong’s role as a leading sustainable finance centre.
+
+ 
+
+About HKEX
+
+Hong Kong Exchanges and Clearing Limited (HKEX) is a publicly-traded company (HKEX Stock Code:388) and one of the world’s leading global exchange groups, offering a range of equity, derivative, commodity, fixed income and other financial markets, products and services, including the London Metal Exchange.
+
+As a superconnector and gateway between East and West, HKEX facilitates the two-way flow of capital, ideas and dialogue between China and the rest of the world, through its pioneering Connect schemes, increasingly diversified product ecosystem and its deep, liquid and international markets.
+
+HKEX is a purpose-led organisation which, across its business and through the work of HKEX Foundation, seeks to connect, promote and progress its markets and the communities it supports for the prosperity of all.
+
+www.hkexgroup.com
+
+ 
+
+ 
+
+Ends
+
+Updated 02 Dec 2026
+
+LATEST
+View All  
+NEWS RELEASE
+HKEX Completes Tokenised Carbon Credit Pilot on Core Climate
+02 Dec 2026
+HKEX Adds FDR007 as New Reference Rate Under Swap Connect
+30 Nov 2026
+New Articles of Association Approved
+26 Nov 2026
+HKEX Announces Senior Appointments
+18 Nov 2026
+Notification of Specified Date under Uncertificated Securities Market Regime 
+16 Nov 2026
+AlertContactCareerFAQInvestor Product VideosMarket System StatusSitemapGlossaryHKEX Subscription CentreTerms Of UseHKEX Privacy NoticesCookie NoticeRSS Feed
+
+©2017-26 Hong Kong Exchanges and Clearing Limited. All rights reserved.
+
+Cookie Use
+
+We use cookies to ensure our Website works properly and help us understand how it is used so we can improve our communications, services, and browsing experience such as with tailored content. Some of these cookies are essential for the basic functionality of our Website. For the additional cookies, you can choose whether to accept them – or you can also select which cookies to accept by using the manage preferences link below. Please review our Cookie Notice for further details.
+
+Manage Preferences Decline Accept

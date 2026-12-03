@@ -307,7 +307,7 @@ export default function CalculadoraInicio({ ofertas = [], catalogoVigente = true
                     <View style={e.chipFila}>
                       <Text noTraducir style={e.chipPct}>{M.porcentaje(of.rentabilidad, idioma, 2)}</Text>
                       <Text noTraducir style={e.chipFecha}>{M.fechaCorta(of.fecha, idioma)}</Text>
-                      {of.enDolares ? <Text style={e.chipUsd}>en dólares</Text> : null}
+                      {of.marcaMoneda || of.enDolares ? <Text style={e.chipUsd}>{of.marcaMoneda || 'en dólares'}</Text> : null}
                     </View>
                   </Pressable>
                   {original && onAbrirOferta ? (

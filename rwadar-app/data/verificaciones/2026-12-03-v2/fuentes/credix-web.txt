@@ -1,0 +1,266 @@
+We use cookies to improve your experience. By continuing to use this site, you agree to our use of cookies.
+
+Accept
+Products
+Customers
+How it works
+Backing & compliance
+Newsroom
+Team
+Docs
+EN
+PT
+Go to app
+Book a demo
+Credit infrastructure
+for Brazil's most
+ambitious businesses
+
+Enterprise distributors, platforms and marketplaces use Credix to offer their buyers payment terms at checkout. We underwrite, fund and collect, and the credit risk never touches your balance sheet.
+
+Book a demo
+See how it works
+
+Trusted by industry leaders across the supply chain
+
+WHY CREDIX
+Sell more without lending your own money
+Grow without risk
+
+Approve more buyers and capture incremental sales. Credix underwrites and carries the credit risk, so growth doesn't come out of your balance sheet.
+
+REAL RESULT
+Nors: +10% sales, +24% risk-free revenue
+Reduce operational burden
+
+Credit analysis, limit management, boleto issuance, and collections, all handled by Credix. Your team stops chasing invoices and gets back to selling.
+
+TIME SAVED
+Hours of manual work, down to minutes
+Agile, modular integration
+
+A modular API, docs that answer in real time, and native integrations with the main ERPs. Start manual, then turn on only the modules you need as you grow.
+
+GO-LIVE
+Live from day one
+PRODUCT MODELS
+Three ways to offer credit
+
+One platform, one underwriting engine, multiple credit instruments. Pick the model that fits your liquidity needs and risk appetite, or combine them as you scale.
+
+ANTICIPATION
+Get paid upfront
+
+Credix advances the full sale amount at the point of purchase while your buyer pays in installments. Credit risk moves off your books to Credix, and your cash cycle drops to zero.
+
+Cash to you
+Upfront, at point of sale
+Credit risk
+Transferred to Credix
+Best for
+Optimized cash flow
+GUARANTEED PAYMENTS
+Get paid at maturity
+
+Credix powers underwriting, funding, and collections, while assuming the credit risk. You approve more buyers, unlock incremental sales, and get paid without tying up capital.
+
+Cash to you
+At buyer maturity
+Credit risk
+Transferred to Credix
+Best for
+Lower cost
+FIDC AS A SERVICE
+Run your own fund
+
+Credix gives you the infrastructure to launch and operate your own FIDC, from technology and underwriting to servicing and collections. You provide the capital, retain the credit risk, and capture the portfolio returns.
+
+Cash to you
+Capital into FIDC quota
+Credit risk
+You assume it
+Best for
+Earn the fund's return
+SUCCESS STORIES
+Each model, a real result
+
+Same platform, two different funding models.
+
+"Credix is the credit layer we wish we'd built ourselves. The team plugs into our reality and ships in days, not months."
+Head of Sales Operations, Volvo Trucks
+ANTICIPATION
+Truck manufacturer
+
+Automated credit at checkout. Buyers analyzed and approved in minutes instead of waiting on a manual credit desk. Client paid upfront, Credix carries the risk.
+
+RESULTS
+Credit decision
+Seconds, automated
+Approval rate
+70%+
+Incremental sales
+R$ 100M and +30% Share of Wallet
+GUARANTEED PAYMENTS
+Auto parts distributor
+
+Family-owned distributor with billions in yearly revenue. When strong customers hit their credit limit, orders stalled. Credix layers extra credit on top, underwritten and serviced by us.
+
+RESULTS
+First month
+Unblocked R$5M in blocked sales
+Annual target with Credix
+R$ 250M
+Capital required
+None
+LIVE NUMBERS
+What Credix processes today
+R$ 0M+
+In credit limit processed across B2B buyers.
+0%+
+Average approval rate, where banks reject most B2B buyers.
+0k+
+Brazilian companies paying in installments.
+< 0 min
+Median credit decision, end-to-end and fully automated.
+0 days
+Average payment term supported for buyers.
+24/7
+Automated boleto issuance, collections, and CERC filing.
+INTEGRATION
+Connect once. Turn on what you need. Go live in days
+
+One integration powers your seller platform and your customer checkout, with all three credit models behind it.
+
+YOUR SELLER PLATFORM
+CREDIPAY
+COMPRADORES
+Distribuidora Nova Era Ltda
+12.345.678/0001-90
+R$ 42.500,00
+ELEGÍVEL
+Comércio Horizonte S.A.
+23.456.789/0001-81
+R$ 0,00
+NÃO ELEGÍVEL
+Grupo Atlas Materiais Ltda
+34.567.890/0001-72
+R$ 0,00
+FALTA INFORMAÇÕES
+Construtora Boa Vista ME
+45.678.901/0001-63
+R$ 8.900,00
+ELEGÍVEL
+YOUR CUSTOMER'S CHECKOUT
+Finalizar compra
+Resumo do pedido
+R$ 15.000,00
+Pix
+CrediPay
+Cartão de crédito
+CREDIPAY
+PRAZO DE PAGAMENTO
+30/60 dias
+01
+Modular
+
+Turn on only what you need, add more as you scale.
+
+02
+AI-native
+
+Docs that answer in real time, with sample code included.
+
+03
+Capital markets
+
+Every receivable is registered with CERC, Brazil's receivables registry.
+
+Explore the documentation
+INSTITUTIONAL PARTNERS
+The institutional foundation behind every Credix transaction
+
+Our funds are administered by BTG Pactual and every receivable is registered with CERC. Here is who backs us.
+
+R$ 500M+
+Raised across debt and equity since 2021.
+US$ 20M
+Equity raised, most recent round led by Patria in Nov 2025.
+R$ 470M
+Latest FIDC round with BTG Pactual Asset Management.
+BTG Pactual
+Fund administrator and custodian for our FIDCs
+CERC
+Every receivable registered, fully traceable
+Duplicata Escritural
+Compliant with Brazil's electronic duplicata rules
+Capital markets
+Senior debt facilities with BTG Pactual Asset Management
+BACKED BY GLOBAL INVESTORS
+NEWSROOM
+In the news
+
+Funding, partnerships, and the people changing how credit works in Latin America.
+
+BLOOMBERG
+BTG and Patria among investors in Credix's US$ 93M funding round
+November 2025 · Read more
+VALOR ECONÔMICO
+Credix raises R$ 470M in FIDC and R$ 30M in equity in a round led by Patria
+November 2025 · Read more
+INFOMONEY
+With interest rates high, Credix bets on technology to fuel B2B credit for SMEs
+2025 · Read more
+STARTSE
+Credix closes US$ 60M Series A, doubles down on tech to expand B2B credit in LATAM
+2024 · Read more
+FINSIDERS BRASIL
+Credix raises R$ 60M to scale its team and launch new credit solutions
+2024 · Read more
+CREDIX ON MEDIUM
+Read our latest thinking on capital markets, AI underwriting, and B2B credit
+Visit the blog
+TEAM & CULTURE
+Redefining how credit works
+
+Credix was built by people who've sat in the seats of capital markets, engineering, and enterprise sales. We move fast, work in the open, and stay close to the customers we serve.
+
+We hire the most ambitious operators in LATAM. If you want your work to show up in the cash flow of the country's largest companies, read the open roles.
+
++40
+TEAM MEMBERS
+São Paulo
+HQ
+2021
+FOUNDED
+See open roles on LinkedIn
+Read our stories on Medium
+Get a proposal within one business day
+
+Tell us about your sales operation. We'll come back within one business day with a tailored proposal across our three credit models.
+
+Book a demo
+Explore products
+
+Credit infrastructure for Latin America's largest enterprises.
+
+COMPANY
+About
+Team
+Newsroom
+Contact
+PRODUCT
+Anticipation
+Guaranteed payments
+FIDC as a Service
+Documentation
+LEGAL
+Privacy policy
+Terms of service
+CONNECT
+LinkedIn
+Medium
+X / Twitter
+Contact
+© 2026 Credix. All rights reserved.
+EN
+PT

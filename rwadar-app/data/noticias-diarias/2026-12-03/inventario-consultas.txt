@@ -1,0 +1,9 @@
+2026-12-03T09:45:29Z 200 text/html e6f88de845564d8ef7ebf62a072baf4c569a4d8f956891d017f879b365faed9c https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/
+2026-12-03T09:46:36Z 200 text/html 4d82beedf60dbd55b21bab772c357cd2b5fcf74c6bb644c678dcdfa3ae6aa260 https://blog.digitalasset.com/press-release/sharegain-and-digital-asset-partner-to-advance-securities-lending
+2026-12-03T09:47:06Z 200 text/html 89fe420ffe0b96cab50f5a0014cacad41e2fb7c53ab858b35df41101512b85be https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en
+2026-12-03T09:42:10Z 200 text/html 275f4a5d98c72633be942e7ee4aacb471bbddf290fffdc1fbc46bdbae80f4862 https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/
+2026-12-03T09:45:50Z 200 text/html 291cfb39961dec1acd6a11a7c3e5d004fc53a5727fcf130cf750659f47303d6a https://dlt-finance.com/
+2026-12-03T09:46:18Z 200 text/html bdf547a022a58604ba9ccffa0644a4468485f9f542e4555ccaa62ba7ee1d8a6f https://www.plume.org/blog/plume-expands-institutional-rwa-access-through-binance-wallet
+2026-12-03T09:48:24Z 200 text/html 4483bbb85d5c7dbfb82e751950ea9beebac9cf0fd024054569749465ebc469a4 https://ondo.finance/blog/introducing-ondo-prime
+2026-12-03T09:48:20Z 405 text/html cae512d4a5c544473ab59b5685f4444b6e4a9d62e8aae6230fac39f05a8c6295 https://www.binance.com/en/support/announcement/detail/a083ee130bf34f3cb36d00364a8e3351
+2026-12-03T09:46:41Z 200 text/html 3575ebface3f5647a20cc1d5fb6d4d10395c18a468e33e3252225fb8260d6a2b https://blog.digitalasset.com/press-release/nri-and-digital-asset-sign-mou-on-the-provision-of-tokenized-real-world-assets
