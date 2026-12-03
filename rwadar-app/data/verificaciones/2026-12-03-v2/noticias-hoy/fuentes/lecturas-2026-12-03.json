@@ -1,0 +1,35 @@
+{
+  "rwaxyz-treasuries": {
+    "url": "https://app.rwa.xyz/treasuries",
+    "horaUtc": "2026-12-03T11:23:22Z",
+    "http": 200,
+    "archivo": "fuentes/rwaxyz-treasuries.txt",
+    "sha256": "56acddadfd2354cf944f99fd89ebf74a0aa56780e86991caf2c065b4c00c6c1d",
+    "nota": "texto visible con Chromium, sin sesión"
+  },
+  "sec-iac": {
+    "url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+    "horaUtc": "2026-12-03T11:22:38Z",
+    "http": 403,
+    "archivo": "fuentes/sec-iac.txt",
+    "sha256": "113dc2e7d959494786a4e2ed1df790e7d05dacd68e83fc185f869bdb97244dc2",
+    "nota": "sec.gov responde 403 al visitante automático (pide identificarse con un agente propio); no se elude"
+  },
+  "federal-register-2026-24202": {
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24202.htm",
+    "horaUtc": "2026-12-03T11:22:56Z",
+    "http": 200,
+    "archivo": "fuentes/federal-register-2026-24202.txt",
+    "sha256Original": "81da21a0bcb73ade6d154772c0152086e191339a18497761c7015c57e710b5ff",
+    "sha256": "e9d3688de5cccb1662b8ba0eeec66f4cbeb340c6d0d136328224ba545820369f",
+    "nota": "curl con su agente por defecto; texto sin etiquetas y con dos nombres de personas retirados (por eso cambia el SHA-256)"
+  },
+  "rwaxyz-treasuries-redes": {
+    "url": "https://app.rwa.xyz/treasuries",
+    "horaUtc": "2026-12-03T11:24:35Z",
+    "http": 200,
+    "archivo": "fuentes/rwaxyz-treasuries-redes.txt",
+    "sha256": "4322b131e9b7a2adfa128979f231e53d301ec3fc98deef34219f7903ea141f1f",
+    "nota": "Chromium con su agente propio, sin sesión, tras pulsar la pestaña «Networks» como un visitante; «as of 12/03/2026»"
+  }
+}

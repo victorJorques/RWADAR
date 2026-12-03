@@ -2,17 +2,52 @@
   "version": 1,
   "pase": 1,
   "fecha": "2026-12-03",
-  "edicionSha256": "249569dc7d3092e55e4e784af07215efd34286b13c68e50aa6af3b5b25f59863",
+  "edicionSha256": "b3553cdcb54131700c2739f15094e9f49dd8655779a88b7cc0e17f3a591e1e75",
   "veredicto": "conforme",
+  "hoyCorrecto": true,
+  "faltaAlgo": [],
+  "correcciones": [],
   "noticias": [
+    {
+      "id": "sec-comite-inversores-acciones-tokenizadas",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24202.htm",
+        "http": 200,
+        "horaUtc": "2026-12-03T11:26:24Z",
+        "sha256": "455535bed06d5c6df74aa46d70f4cd1507bdb6e363817ea623643198157790e2",
+        "caida": false
+      },
+      "literal": "will hold a public meeting on Thursday, December 3, 2026. The meeting will begin at 9:30 a.m. (ET) [...] a panel discussion regarding tokenizing U.S. public company shares and the Commission's Innovation Exemption",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "rwaxyz-bnb-chain-supera-ethereum-fondos-tesoro",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://app.rwa.xyz/treasuries",
+        "http": 200,
+        "horaUtc": "2026-12-03T11:26:24Z",
+        "sha256": "da0490d22f9e07086bc6d7cdd661a4b2cac57ad842489ae841ad73348c1d45f4",
+        "caida": false
+      },
+      "literal": "Distributed Value $14.27B [...] Network | RWA Count | Total Value: 1 BNB Chain 37 $4.6B; 2 Ethereum 72 $4.3B; 3 Stellar 17 $2.1B; 4 Solana 43 $1.9B [...] as of 12/03/2026 (copia de Chromium, pestaña Networks, 11:24:35 UTC, SHA-256 99d3028a…)",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
     {
       "id": "alpaca-finra-custodia-acciones-tokenizadas",
       "veredicto": "confirmada",
       "fuente": {
         "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
         "http": 200,
-        "horaUtc": "2026-12-03T09:58:58Z",
-        "sha256": "ea6f4fcac22375706f16c35fa75e1b7a1e3bf760898b25ce632cf8d1e3d33d3c",
+        "horaUtc": "2026-12-03T11:26:24Z",
+        "sha256": "dd45830c36de82529df5d7c9785ba724e6cb6e43415f530b0cfbbccd21eb4b08",
         "caida": false
       },
       "literal": "backing more than 90% of tokenized stocks",
@@ -27,27 +62,11 @@
       "fuente": {
         "url": "https://blog.digitalasset.com/press-release/sharegain-and-digital-asset-partner-to-advance-securities-lending",
         "http": 200,
-        "horaUtc": "2026-12-03T09:58:58Z",
+        "horaUtc": "2026-12-03T11:26:24Z",
         "sha256": "18b90556e8d1c4c9037d638fad01b657350476bec7b64ace4ff6eebb16e08ee8",
         "caida": false
       },
       "literal": "Sharegain is now live on Canton",
-      "titularRespaldado": true,
-      "fotoAdecuada": true,
-      "personas": false,
-      "fechaCorrecta": true
-    },
-    {
-      "id": "hkex-piloto-creditos-carbono-tokenizados",
-      "veredicto": "confirmada",
-      "fuente": {
-        "url": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
-        "http": 200,
-        "horaUtc": "2026-12-03T09:58:58Z",
-        "sha256": "df5a65b4bbf651eca3f0ffbe48fa208b95f4cc0cf0e74f6ecc5fb7d4112ff99a",
-        "caida": false
-      },
-      "literal": "Core Climate",
       "titularRespaldado": true,
       "fotoAdecuada": true,
       "personas": false,
@@ -59,27 +78,11 @@
       "fuente": {
         "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
         "http": 200,
-        "horaUtc": "2026-12-03T09:42:10Z",
-        "sha256": "275f4a5d98c72633be942e7ee4aacb471bbddf290fffdc1fbc46bdbae80f4862",
+        "horaUtc": "2026-12-03T11:26:24Z",
+        "sha256": "2d83e572a4861f3f8ee0e7f802f68b4bc9157f8d8816f9e4fbd5f4e28de0ce2f",
         "caida": false
       },
       "literal": "No KYC is needed to sell mTBILL on Settle",
-      "titularRespaldado": true,
-      "fotoAdecuada": true,
-      "personas": false,
-      "fechaCorrecta": true
-    },
-    {
-      "id": "uphold-compra-dlt-finance",
-      "veredicto": "confirmada",
-      "fuente": {
-        "url": "https://www.dlt-finance.com/news/dltfinance-joins-uphold",
-        "http": 200,
-        "horaUtc": "2026-12-03T09:59:01Z",
-        "sha256": "2b42ec80690394d02ea96292132a0c949153a30650d137ac417e05622fa4f43b",
-        "caida": false
-      },
-      "literal": "nine MiFID investment-firm licences",
       "titularRespaldado": true,
       "fotoAdecuada": true,
       "personas": false,
@@ -91,8 +94,8 @@
       "fuente": {
         "url": "https://www.plume.org/blog/plume-expands-institutional-rwa-access-through-binance-wallet",
         "http": 200,
-        "horaUtc": "2026-12-03T09:46:18Z",
-        "sha256": "bdf547a022a58604ba9ccffa0644a4468485f9f542e4555ccaa62ba7ee1d8a6f",
+        "horaUtc": "2026-12-03T11:26:24Z",
+        "sha256": "5ae313def07340f12391d7a7291e97872182d543d546dd1c06d398d5d7b7b660",
         "caida": false
       },
       "literal": "The BlackOpal Vault (nOPAL) is available from launch, with FalconX Credit (nFXCF) to follow",
@@ -107,8 +110,8 @@
       "fuente": {
         "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
         "http": 200,
-        "horaUtc": "2026-12-03T09:59:02Z",
-        "sha256": "00c831e8cb0740946e7aebe9f3f985d59ae20ff9cf17061f144de70a14f04c98",
+        "horaUtc": "2026-12-03T11:26:24Z",
+        "sha256": "018f945869260e0d515a830321f22dd04bd7a91dad111045b77946b6de913e58",
         "caida": false
       },
       "literal": "499.000 USDT",
@@ -123,8 +126,8 @@
       "fuente": {
         "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
         "http": 200,
-        "horaUtc": "2026-12-03T09:59:02Z",
-        "sha256": "17912816233413dd27bbffef73fc108b706287dfe20d046c7b16bbd252b37f39",
+        "horaUtc": "2026-12-03T11:26:24Z",
+        "sha256": "05b940baf3f40ede05995d8dabb49a0113b8f4a65bb0cdd59778f5a47e94e788",
         "caida": false
       },
       "literal": "June 2027",
@@ -133,8 +136,5 @@
       "personas": false,
       "fechaCorrecta": true
     }
-  ],
-  "hoyCorrecto": true,
-  "faltaAlgo": [],
-  "correcciones": []
+  ]
 }

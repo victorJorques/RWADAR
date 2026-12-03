@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-03 aplicado (revisión e948f56c): 114 plataformas, 48 ofertas, 9 portadas nuevas; Cartagena 16 primera en Ofertas y Hausera en Plataformas",
+  "nota": "Noticias del 03/12 (segunda edición), PR #298 y #299 (OTA y vuelta a cross-spawn 7.1.2) y notas del ciclo",
   "revisionAprobada": {
-    "commit": "6ecb179f39c3914712433f4901215990e3470ecc",
-    "contenidoSha256": "sha256:6d703c174be0589f2a5833b6bacd5f77f6dc5ae46add35c072bd2fc3bdceaf2c",
+    "commit": "2659a3c8855baaa1d9050ef17db1941803db0a1d",
+    "contenidoSha256": "sha256:146db73a13fcf2d080826f5f6cd610638fd81fcb033707d7ff1dfc89e8cdfb36",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

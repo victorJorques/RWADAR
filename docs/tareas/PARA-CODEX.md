@@ -30,6 +30,12 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   próxima OTA solo tiene que repetir el paso temporal del lockfile. **No añadáis nada al `package.json` raíz** sin
   contar con que bloquea la OTA. El #298 dejó el lockfile del APK (cross-spawn 7.0.6; la CI falla solo en el bloqueo de
   dependencias críticas, como el #290); este PR devuelve cross-spawn 7.1.2.
+- **Noticias, segunda edición (PR #300):** Víctor: «De noticias solo veo las de ayer». La edición de la mañana no tenía
+  ningún hecho del 03/12. Entran en «Hoy» la sesión pública de hoy del comité asesor de inversores de la SEC sobre
+  acciones tokenizadas (Federal Register vía govinfo.gov; sec.gov da 403 y federalregister.gov pide CAPTCHA) y BNB Chain
+  por delante de Ethereum en fondos tokenizados del Tesoro de EE. UU. (RWA.xyz, datos a 03/12, leído con Chromium);
+  salen por espacio HKEX y Uphold. Copias en `2026-12-03-v2/noticias-hoy/`. Sin segundo aviso: el de noticias es uno al
+  día y ya salió (anuncio 40). **Lección:** antes de publicar, comprobar que «Hoy» lleva al menos un hecho del día.
 - **Pendiente:** RWA-03 y punto del mapa (Hausera); RWA-10 (permiso de Supabase); mTBILL y Liqi siguen bloqueadas
   (no se eluden). Quitar la Destacada después del 23/12.
 - Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-03.md`.

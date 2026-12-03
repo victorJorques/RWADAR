@@ -18,3 +18,16 @@ consolidada del día (pistas N01–N22) y el barrido del programa (CNMV, ESMA, B
 - Caimán, KuCoin, Euroclear France y la emisión de TokenKey en la CNMV: salen por espacio (siguen en ediciones anteriores).
 - La guía de la CNMV contra las estafas con criptoactivos (02/12): de criptoactivos, no de activos tokenizados.
 - BOE del día: nada del sector.
+
+## Segunda edición (tarde del 03/12)
+
+Víctor: «De noticias solo veo las de ayer, no veo ninguna de hoy». La edición de la mañana no tenía ningún hecho del 03/12
+(las 22 pistas de la investigación eran de días anteriores). Se buscaron hechos del día con fuente primaria:
+
+- Entran en «Hoy»: la sesión pública de hoy del comité asesor de inversores de la SEC con su panel sobre acciones
+  tokenizadas (aviso oficial del Federal Register) y BNB Chain por delante de Ethereum en fondos tokenizados del Tesoro de
+  EE. UU. (RWA.xyz, datos a 03/12). Alpaca (02/12) sigue en «Hoy».
+- Sharegain (02/12) pasa a «Lo más importante». Salen por espacio HKEX (créditos de carbono) y Uphold, las de menos peso
+  para quien invierte desde España; siguen en la edición publicada del 02/12.
+- No entran: la carta de AMC a la SEC (sin fuente primaria leída), Bullish y Subvisual (anuncio del 02/12, sin fuente
+  primaria leída) y Stellar frente a Solana (va dentro de la de RWA.xyz).

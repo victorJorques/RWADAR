@@ -4,6 +4,52 @@
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
+      "id": "sec-comite-inversores-acciones-tokenizadas",
+      "fecha": "2026-12-03",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "La SEC debate hoy en público las acciones en token",
+      "resumen": "El comité asesor de inversores de la SEC, el supervisor de los mercados de EE. UU., celebra hoy, 03/12, a las 9:30 de Nueva York (15:30 en España) una sesión pública a distancia. En el orden del día, un panel sobre tokenizar acciones de empresas cotizadas de EE. UU. y la «exención de innovación» de la SEC.",
+      "porQueImporta": "El comité asesora a la SEC, no aprueba normas, y el aviso oficial no adelanta conclusiones. Aun así, da pistas de hacia dónde puede ir EE. UU. con las acciones tokenizadas.",
+      "en": {
+        "titulo": "The SEC debates tokenised stocks in public today",
+        "resumen": "The SEC’s Investor Advisory Committee, advising the US markets regulator, holds a public remote meeting today, 03/12, at 9:30 a.m. New York time (3:30 p.m. in Spain). Its agenda includes a panel on tokenising US public company shares and the SEC’s Innovation Exemption.",
+        "porQueImporta": "The committee advises the SEC and does not adopt rules, and the official notice gives no conclusions. Still, it hints at where the US may go with tokenised stocks.",
+        "tituloInformativo": "SEC Investor Advisory Committee meets in public on 03/12 with a panel on tokenising US public company shares"
+      },
+      "fuente": {
+        "nombre": "Federal Register (govinfo.gov): aviso de la SEC del 24/11/2026 sobre la sesión pública del 03/12/2026 de su comité asesor de inversores",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24202.htm",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-03",
+      "tituloInformativo": "El comité asesor de inversores de la SEC celebra el 03/12 una sesión pública con un panel sobre tokenizar acciones de cotizadas de EE. UU."
+    },
+    {
+      "id": "rwaxyz-bnb-chain-supera-ethereum-fondos-tesoro",
+      "fecha": "2026-12-03",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "BNB Chain ya supera a Ethereum en fondos del Tesoro en token",
+      "resumen": "Según RWA.xyz, a 03/12 los fondos tokenizados de deuda pública de EE. UU. (letras, bonos y monetarios que invierten en ellos) suman 14.270 millones de dólares. BNB Chain es la red con más: 4.600 millones en 37 activos, por delante de Ethereum (4.300 millones en 72). Stellar (2.100) adelanta a Solana (1.900).",
+      "porQueImporta": "La red decide con qué carteras y plataformas se puede usar cada token. Son datos de un agregador privado, no de los emisores, y pueden cambiar de un día para otro.",
+      "en": {
+        "titulo": "BNB Chain overtakes Ethereum in tokenised Treasury funds",
+        "resumen": "According to RWA.xyz, as of 03/12 tokenised US government debt funds (bills, bonds and money market funds investing in them) total $14.27 billion. BNB Chain is the largest network: $4.6 billion in 37 assets, ahead of Ethereum ($4.3 billion in 72). Stellar ($2.1bn) is ahead of Solana ($1.9bn).",
+        "porQueImporta": "The network determines which wallets and platforms each token can be used with. These are figures from a private aggregator, not from the issuers, and they can change from one day to the next.",
+        "tituloInformativo": "RWA.xyz: BNB Chain holds $4.6bn of tokenised US Treasury funds as of 03/12, ahead of Ethereum’s $4.3bn"
+      },
+      "fuente": {
+        "nombre": "RWA.xyz, panel de fondos tokenizados del Tesoro de EE. UU., tabla por redes (datos a 03/12/2026)",
+        "url": "https://app.rwa.xyz/treasuries",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-03",
+      "tituloInformativo": "RWA.xyz: BNB Chain suma 4.600 millones de dólares en fondos tokenizados del Tesoro de EE. UU. a 03/12, por delante de los 4.300 de Ethereum"
+    },
+    {
       "id": "alpaca-finra-custodia-acciones-tokenizadas",
       "fecha": "2026-12-02",
       "seccion": "hoy",
@@ -29,7 +75,7 @@
     {
       "id": "sharegain-digital-asset-prestamo-valores-canton",
       "fecha": "2026-12-02",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "Prestar tus acciones, ahora también en token: Sharegain",
@@ -48,29 +94,6 @@
       },
       "consultadaEl": "2026-12-03",
       "tituloInformativo": "Sharegain y Digital Asset se alían para llevar el préstamo de valores a los mercados tokenizados; Sharegain ya opera en Canton"
-    },
-    {
-      "id": "hkex-piloto-creditos-carbono-tokenizados",
-      "fecha": "2026-12-02",
-      "seccion": "hoy",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "La Bolsa de Hong Kong prueba créditos de carbono en tokens",
-      "resumen": "HKEX, la Bolsa de Hong Kong, anuncia el 02/12 que ha completado un piloto en Core Climate, su mercado de créditos de carbono: liquidó en tokens una compraventa de créditos entre dos usuarios, fuera de mercado, con una plataforma de tokenización que aún está desarrollando.",
-      "porQueImporta": "Es una prueba entre empresas, no un producto para particulares. HKEX estudia usar esa plataforma con otros activos y prepara para 2027 otro piloto, con bancos, de financiación con recibos de almacén tokenizados.",
-      "en": {
-        "titulo": "Hong Kong’s exchange tests carbon credits as tokens",
-        "resumen": "HKEX, the Hong Kong stock exchange group, announces on 02/12 that it has completed a pilot on Core Climate, its carbon credit marketplace: it settled an over-the-counter trade of credits between two users as tokens, using a tokenisation platform it is still developing.",
-        "porQueImporta": "It is a test between companies, not a product for retail investors. HKEX is exploring that platform for other assets and is preparing another pilot with banks for 2027, on financing backed by tokenised warehouse receipts.",
-        "tituloInformativo": "HKEX completes a tokenised carbon credit settlement pilot on Core Climate using a tokenisation platform under development"
-      },
-      "fuente": {
-        "nombre": "HKEX, comunicado del 02/12/2026 sobre el piloto de créditos de carbono tokenizados en Core Climate",
-        "url": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-03",
-      "tituloInformativo": "HKEX completa en Core Climate un piloto de liquidación tokenizada de créditos de carbono con una plataforma aún en desarrollo"
     },
     {
       "id": "midas-mtbill-redstone-settle-salida-inmediata",
@@ -94,29 +117,6 @@
       },
       "consultadaEl": "2026-12-03",
       "tituloInformativo": "Midas añade RedStone Settle como vía de reembolso inmediato de mTBILL, su token de letras del Tesoro de EE. UU."
-    },
-    {
-      "id": "uphold-compra-dlt-finance",
-      "fecha": "2026-12-01",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "UE",
-      "titulo": "Uphold compra la alemana DLT Finance para valores en tokens",
-      "resumen": "Uphold, empresa de servicios financieros con blockchain, completa el 01/12 la compra de DLT Finance, firma con sede en Alemania y licencias del supervisor alemán (BaFin). Según el comunicado, DLT Finance tiene nueve licencias de empresa de inversión (MiFID) y autorización MiCA para criptoactivos.",
-      "porQueImporta": "La compra amplía el negocio de Uphold con empresas en Europa: bancos, brókeres y fintechs podrán dar a sus clientes productos tokenizados con una sola conexión. Uphold ya tenía autorización MiCA del Banco de Portugal.",
-      "en": {
-        "titulo": "Uphold buys Germany’s DLT Finance for tokenised securities",
-        "resumen": "Uphold, a blockchain financial services company, completes on 01/12 its purchase of DLT Finance, a Germany-based firm licensed by the German regulator (BaFin). According to the release, DLT Finance holds nine investment-firm (MiFID) licences and MiCA crypto-asset authorisation.",
-        "porQueImporta": "The deal expands Uphold’s enterprise business in Europe: banks, brokers and fintechs will be able to give their clients tokenised products through a single integration. Uphold already held MiCA authorisation from the Bank of Portugal.",
-        "tituloInformativo": "Uphold completes the acquisition of DLT Finance, a BaFin-licensed onchain securities infrastructure provider based in Germany"
-      },
-      "fuente": {
-        "nombre": "DLT Finance, comunicado del 01/12/2026 sobre su compra por Uphold",
-        "url": "https://www.dlt-finance.com/news/dltfinance-joins-uphold",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-03",
-      "tituloInformativo": "Uphold completa la compra de DLT Finance, firma alemana con licencias de BaFin que ofrece infraestructura para valores tokenizados"
     },
     {
       "id": "plume-boveda-blackopal-binance-wallet",
