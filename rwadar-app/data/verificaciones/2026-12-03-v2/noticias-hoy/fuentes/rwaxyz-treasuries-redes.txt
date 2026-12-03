@@ -1,0 +1,954 @@
+# 2026-12-03T11:24:35.402Z HTTP 200 https://app.rwa.xyz/treasuries (pestaña Networks)
+CMD + K
+Press & Citations
+Enterprise API
+New
+NEW
+→
+Book Demo
+Log in
+Sign up
+Expand or Collapse Navigation
+
+Latest
+
+Market Overview
+Asset Screener
+New Asset Monitor
+Leveraged Yield
+BETA
+
+Asset Classes
+
+Stablecoins
+U.S. Treasury Funds
+Non-U.S. Govt. Debt
+Credit
+Stocks
+PE / VC
+Active Strategies
+Commodities
+Real Estate
+
+Participants
+
+Asset Managers
+Networks
+Platforms
+
+Data & API
+
+Data Catalog
+Documentation
+Enterprise API
+NEW
+
+Media
+
+Research Blog
+Press & Citations
+Changelog
+For Issuers & Tokenization Platforms
+Register Your Assets
+START
+↗
+Tokenized U.S. Treasury Funds
+Explore tokenized U.S. government debt, including Treasury bills, notes, bonds, and Treasury-focused money market funds.
+
+Distributed Value
+
+$14.27B
+
+▲
++0.10%
+from 30d ago
+
+Represented Value
+
+$90.53M
+
+▼
+0.76%
+from 30d ago
+
+7D APY
+
+3.69%
+
+▼
+1.46%
+from 7d ago
+
+Assets
+
+123
+
+Holders
+
+87,365
+
+▼
+0.04%
+from 7d ago
+
+Treasury Fund Metrics
+
+Code Samples
+Download CSV
+Open options
+Metric
+Total Value
+Asset Holders
+Active Addresses
+Transfer Volume
+Fund Flows
+7D APY
+Asset Type
+Distributed
+Represented
+All
+
+Group By
+
+Asset
+
+Show % of Total
+
+2022​2022
+2023​2023
+2024​2024
+2025​2025
+2026​2026
+1/4
+1/1/22
+1/1/23
+1/1/24
+1/1/25
+1/1/26
+$0.00
+$5.0B
+$10.0B
+$15.0B
+$20.0B
+Ondo U.S. Dollar Yield
+Circle USYC
+iBENJI
+BlackRock USD Institutional Digital Liquidity Fund
+BENJI
+JPMorgan OnChain Liquidity-Token Money Market Fund
+WisdomTree Treasury Money Market Digital Fund
+ChinaAMC USD Digital Money Market Fund Class I USD
+Invesco Short Duration US Government Securities Fund
+State Street Galaxy OnChain Liquidity Sweep Fund
+iShares 0–1 Year Treasury Bond ETF (Ondo Tokenized)
+Ondo Short-Term US Government Bond Fund
+OpenEden TBILL Vault
+sgBENJI
+Spiko US T-Bills Money Market Fund
+Bosera Digital Liquidity Income Fund SP
+Theo Short Duration US Treasury Fund
+VanEck Treasury Fund
+My OnChain Net Yield Fund
+gBENJI
+BlackRock Daily Reinvestment Stablecoin Reserve Vehicle
+Midas TBILL
+Guggenheim Treasury Services DCP
+Janus Henderson Treasury Fund
+Blackrock ICS US Dollar Liquidity Fund (Kaio Tokenized)
+JTRSY deRWA
+Fidelity International USD Digital Liquidity Fund SP - ACC Class
+abrdn Liquidity Fund (Lux) – US Dollar Fund
+iShares 0-3 Month Treasury Bond ETF (Ondo Tokenized)
+iShares 20+ Year Treasury Bond ETF (Ondo Tokenized)
+Matrixdock Short-term Treasury Bill Token
+Etherfuse USTRY
+iShares TIPS Bond ETF (Ondo Tokenized)
+Fidelity ILF - The United States Dollar Fund
+State Street USD Liquidity LVNAV Fund
+UBS USD Money Market Investment Fund Token
+ChinaAMC USD Digital Money Market Fund Class F USD
+Delta Wellington Ultra Short Treasury On-Chain Fund
+USDC Liquidity Vault 1
+BlackRock ICS US Treasury Fund
+LGIM US Dollar Liquidity Fund
+iShares 0-3 Month Treasury Bond ETF xStock
+State Street USD Liquidity Fund
+Nest Treasury Vault
+CMBI USD Money Market Fund Token
+Arca Institutional U.S. Treasury Fund
+WisdomTree Floating Rate Treasury Fund
+Kamui Stable Vault
+Real Yield Token
+WisdomTree Floating Rate Treasury Digital Fund
+All Others (59 Items)
+
+Treasury Fund League Table
+
+Distributed
+Represented
+All
+Platforms
+Managers
+Networks
+Jurisdiction Country
+#
+Network
+RWA Count
+Total Value
+30D%
+Market Share
+1
+BNB Chain
+37
+$4.6B
+Login to Unlock
+Login to Unlock
+2
+Ethereum
+72
+$4.3B
+Login to Unlock
+Login to Unlock
+3
+Stellar
+17
+$2.1B
+Login to Unlock
+Login to Unlock
+4
+Solana
+43
+$1.9B
+Login to Unlock
+Login to Unlock
+5
+XRP Ledger
+5
+$434.7M
+Login to Unlock
+Login to Unlock
+6
+Avalanche C-Chain
+28
+$334.4M
+Login to Unlock
+Login to Unlock
+7
+SEI
+6
+$262.3M
+Login to Unlock
+Login to Unlock
+8
+Arbitrum
+49
+$83.2M
+Login to Unlock
+Login to Unlock
+9
+Aptos
+4
+$74.4M
+Login to Unlock
+Login to Unlock
+10
+Hedera
+8
+$56.5M
+Login to Unlock
+Login to Unlock
+
+Treasury Funds Value
+
+Distributed
+Represented
+All
+
+Group By
+
+Network
+BNB Chain​$4.6B
+Ethereum​$4.3B
+Stellar​$2.1B
+Solana​$1.9B
+XRP Ledger​$434.7M
+Avalanche C-Chain​$334.4M
+as of 12/03/2026
+
+Treasury Fund Net Flows
+
+as of 12/03/2026
+
+Period:
+30D
+$482M
+$170M
+$75M
+-$51M
+-$52M
+-$76M
+-$88M
+-$477M
+-$500M
+-$250M
+$0.0
+$250M
+$500M
+BENJI
+State Street Galaxy OnChain Liquidity Sweep Fund
+iShares 0–1 Year Treasury Bond ETF (Ondo Tokenized)
+ChinaAMC USD Digital Money Market Fund Class I USD
+iBENJI
+Janus Henderson Treasury Fund
+JPMorgan OnChain Liquidity-Token Money Market Fund
+BlackRock USD Institutional Digital Liquidity Fund
+
+Latest Transactions
+
+Period:
+7 days
+$0 - $100k
+$100k - $1M
+$1M - $10M
+$10M+
+#
+Asset
+USD Amount
+Date
+Network
+1
+USTBL
+$100,000
+11/30/26
+
+Arbitrum
+
+2
+SGOVon
+$99,994
+11/30/26
+
+Ethereum
+
+3
+SGOVon
+$99,994
+11/30/26
+
+Ethereum
+
+4
+SGOVon
+$99,994
+11/30/26
+
+Ethereum
+
+5
+SGOVon
+$99,994
+11/30/26
+
+Ethereum
+
+6
+SGOVon
+$99,994
+11/30/26
+
+Ethereum
+
+7
+SGOVon
+$99,994
+11/30/26
+
+Ethereum
+
+8
+SGOVon
+$99,994
+11/30/26
+
+Ethereum
+
+9
+SGOVon
+$99,994
+11/30/26
+
+Ethereum
+
+10
+SGOVon
+$99,994
+11/30/26
+
+Ethereum
+
+Tokenized U.S. Treasury Funds
+
+123 Total
+Code Samples
+Download Data
+Platform
+Network
+Clear Filters
+
+Name
+
+Ticker
+
+Asset Manager
+Total Value
+NAV
+7D APY
+Holders
+Tokenization Type
+Platform
+Networks
+Eligible Investors
+Domicile
+Regulatory Framework
+Min. Investment
+Management Fees
+Subscription Fees
+Redemption Fees
+Performance Fees
+Contract Address
+Ondo U.S. Dollar Yield
+USDY
+Login to Unlock
+$
+2,378,358,207
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Circle USYC
+USYC
+Login to Unlock
+$
+2,231,855,195
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+iBENJI
+iBENJI
+Login to Unlock
+$
+1,660,906,653
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+BlackRock USD Institutional Digital Liquidity Fund
+BUIDL
+Login to Unlock
+$
+1,540,264,434
+▼
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+BENJI
+BENJI
+Login to Unlock
+$
+1,412,103,106
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+JPMorgan OnChain Liquidity-Token Money Market Fund
+JLTXX
+Login to Unlock
+$
+707,703,724
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+WisdomTree Treasury Money Market Digital Fund
+WTGXX
+Login to Unlock
+$
+707,266,504
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+ChinaAMC USD Digital Money Market Fund Class I USD
+CUMIU
+Login to Unlock
+$
+506,740,057
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Invesco Short Duration US Government Securities Fund
+USTB
+Login to Unlock
+$
+458,854,278
+▼
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+State Street Galaxy OnChain Liquidity Sweep Fund
+SWEEP
+Login to Unlock
+$
+455,147,494
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+iShares 0–1 Year Treasury Bond ETF (Ondo Tokenized)
+SHVon
+Login to Unlock
+$
+410,764,795
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Ondo Short-Term US Government Bond Fund
+OUSG
+Login to Unlock
+$
+318,077,248
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+OpenEden TBILL Vault
+TBILL
+Login to Unlock
+$
+285,111,059
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+sgBENJI
+sgBENJI
+Login to Unlock
+$
+230,413,455
+▼
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Spiko US T-Bills Money Market Fund
+USTBL
+Login to Unlock
+$
+165,610,593
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Bosera Digital Liquidity Income Fund SP
+BELIF
+Login to Unlock
+$
+104,369,282
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Theo Short Duration US Treasury Fund
+thBILL
+Login to Unlock
+$
+61,441,057
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+VanEck Treasury Fund
+VBILL
+Login to Unlock
+$
+58,390,901
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+My OnChain Net Yield Fund
+MONY
+Login to Unlock
+$
+53,377,666
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+gBENJI
+gBENJI
+Login to Unlock
+$
+52,761,616
+▼
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+BlackRock Daily Reinvestment Stablecoin Reserve Vehicle
+BRSRV
+Login to Unlock
+$
+50,613,739
+▲
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Aviva Investors US Dollar Liquidity Fund T Inc
+AUS
+Login to Unlock
+$
+50,050,000
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Midas TBILL
+mTBILL
+Login to Unlock
+$
+48,991,104
+▼
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Guggenheim Treasury Services DCP
+DCP
+Login to Unlock
+$
+40,356,901
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Janus Henderson Treasury Fund
+JTRSY
+Login to Unlock
+$
+38,522,063
+▼
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+Login to Unlock
+
+Showing 1 to 25 of 123 results
+
+Create a free account to view all assets
+
+RWA.xyz
+All Rights Reserved
+
+Documentation
+Blog
+Careers
+Terms of Use
+Privacy Policy

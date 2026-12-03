@@ -28,7 +28,7 @@ sin eludir bloqueos). Lo que no se pudo leer así no entra. Una pista no es un a
 | Plataformas del radar | 105 | 114 (9 nuevas) |
 | Fuentes del radar | 223 (comprobadas hoy: 223 de 223) | 242 (19 nuevas, leídas hoy) |
 | Ofertas | 48 (30/13/5) | 48 (30/13/5): 4 releídas hoy, 0 nuevas, 0 retiradas |
-| Noticias | 8 (edición del 02/12) | 8: 2 nuevas en «Hoy» y 2 nuevas en «Lo más importante» |
+| Noticias | 8 (edición del 02/12) | 8. Segunda edición de la tarde: en «Hoy», 2 hechos del 03/12 (SEC y RWA.xyz) y Alpaca (02/12); en «Lo más importante», Sharegain, mTBILL, Plume, Reental y el BCE |
 | Gráfico | serie hasta el 02/12 | serie hasta el 03/12 (44.041 millones de USD, 30 tokens de la cesta) |
 
 ## Radar: comprobado entero
@@ -215,3 +215,7 @@ en la rama `datos-tokenizacion`, en orden y sin días repetidos, y sale con «Pu
 - «Avisar novedad», anuncio 40: «¿Quién custodia las acciones en token? 9 plataformas nuevas en tu radar» · «Alpaca, el
   bróker que guarda la mayoría de las acciones tokenizadas, anuncia el sí de FINRA. Entran también Plume, Sharegain,
   STOKR y Brickken, y 4 noticias nuevas. Te lo contamos en RWAdar.» · enlace /plataformas/.
+- Noticias, segunda edición (PR #300): la de la mañana no tenía ningún hecho del 03/12 (Víctor: «solo veo las de
+  ayer»). Entran en «Hoy» «La SEC debate hoy en público las acciones en token» (Federal Register, sesión del 03/12) y
+  «BNB Chain ya supera a Ethereum en fondos del Tesoro en token» (RWA.xyz, datos a 03/12). Salen por espacio HKEX y
+  Uphold.
