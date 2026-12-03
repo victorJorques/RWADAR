@@ -18,6 +18,10 @@
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
     },
+    "alpaca": {
+      "anadidaEl": "2026-12-03",
+      "lote": "2026-12-03-v2"
+    },
     "alterna": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.3-v2"
@@ -58,6 +62,10 @@
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
     },
+    "bitwise-onchain": {
+      "anadidaEl": "2026-12-03",
+      "lote": "2026-12-03-v2"
+    },
     "blackrock": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.3-v2"
@@ -73,6 +81,10 @@
     "bondea": {
       "anadidaEl": "2026-11-28",
       "lote": "2026-11-28-v2"
+    },
+    "brickken": {
+      "anadidaEl": "2026-12-03",
+      "lote": "2026-12-03-v2"
     },
     "caliber": {
       "anadidaEl": "2026-11-26",
@@ -173,6 +185,10 @@
     "hausera": {
       "anadidaEl": "2026-12-01",
       "lote": "2026-12-01-v2"
+    },
+    "hokenfi": {
+      "anadidaEl": "2026-12-03",
+      "lote": "2026-12-03-v2"
     },
     "hsbc": {
       "anadidaEl": "2026-11-27",
@@ -286,6 +302,10 @@
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
     },
+    "plume": {
+      "anadidaEl": "2026-12-03",
+      "lote": "2026-12-03-v2"
+    },
     "polymesh": {
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
@@ -313,6 +333,10 @@
     "reality": {
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
+    },
+    "redstone": {
+      "anadidaEl": "2026-12-03",
+      "lote": "2026-12-03-v2"
     },
     "reental": {
       "anadidaEl": "2026-09-21",
@@ -346,6 +370,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "sharegain": {
+      "anadidaEl": "2026-12-03",
+      "lote": "2026-12-03-v2"
+    },
     "spiko": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
@@ -353,6 +381,10 @@
     "stake": {
       "anadidaEl": "2026-11-29",
       "lote": "2026-11-29-v2"
+    },
+    "stokr": {
+      "anadidaEl": "2026-12-03",
+      "lote": "2026-12-03-v2"
     },
     "streamex": {
       "anadidaEl": "2026-12-01",
@@ -397,6 +429,10 @@
     "tokeniza": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
+    },
+    "tokenone": {
+      "anadidaEl": "2026-12-03",
+      "lote": "2026-12-03-v2"
     },
     "tokeny": {
       "anadidaEl": "2026-09-21",
