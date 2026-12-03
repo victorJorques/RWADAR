@@ -187,14 +187,14 @@ en la rama `datos-tokenizacion`, en orden y sin días repetidos, y sale con «Pu
 |---|---|
 | RWA-01 Reino Unido dos veces | Fuera «UK» de la lista de países; «UK» se lee como «GB». |
 | RWA-02 La calculadora y el 20,98 % de Liqi | La calculadora dice la moneda de cada oferta («en reales brasileños (BRL), sin el tipo de cambio») y avisa de que el resultado en euros no incluye el efecto del cambio. |
-| RWA-03 Preventa de Cartagena 16 | Sin cambios: es de la ficha protegida; espera confirmación de Hausera. |
+| RWA-03 Preventa de Cartagena 16 | Corregido con el permiso general de Víctor (tarde del 03/12): «Hausera dice que es el día en que normalmente se agotan los tickets, pero no es seguro: si quedan, se podrá participar desde el 23/12», con la hora oficial (09:00). |
 | RWA-04 Mapa | El texto dice ahora «aún no tiene punto en el mapa (su ubicación, si la hay, está en su ficha)». El punto de Cartagena 16 no se añade (protegida). |
 | RWA-05 Gráfico, 31 frente a 29 tokens | El nombre accesible dice «Suma de X de los Y mayores» cuando la suma no incluye todos. |
 | RWA-06 Campana | Los avisos nuevos dicen «Nuevo» en lugar de «Sin leer». |
 | RWA-07 Inglés parcial | Traducidos los textos que faltaban; las imágenes con texto en castellano llevan `lang="es"`. |
-| RWA-08 Netlify | Fuera de este ciclo (la dirección antigua no es nuestra web publicada). |
+| RWA-08 Netlify | Preparado: la página de `rwadar.netlify.app` (`rwadar-limpieza/`) enlaza ya a rwadar.pages.dev; falta subirla a Netlify (no hay credencial aquí). Los correos ya enlazan a la web actual. |
 | RWA-09 Etiqueta del CSV | «Descargar plataformas (CSV)». |
-| RWA-10 Aviso de Emiratos | Ya enviado; corregirlo exige tocar Supabase fuera del catálogo: pendiente de permiso. |
+| RWA-10 Aviso de Emiratos | No se reescribe: la base guarda cada aviso como copia de lo enviado. Regla nueva en `AGENTS.md` para los siguientes (el de hoy ya la cumple: enlace a /plataformas/). |
 
 ## Pruebas
 

@@ -40,6 +40,12 @@ Lo de `docs/archive/` es histórico y no describe el estado vigente.
   entrar), sin decir nada que no esté publicado, sin promesas y sin
   «oportunidad», «rentabilidad», «garantiz…» ni %. El texto de
   `aviso-usuarios` es la base de hechos; el titular se reescribe con gancho.
+  **Cifras claras y enlace concreto (fallo RWA-10, 03/12/2026):** si el aviso
+  da cifras de cosas distintas (ofertas, plataformas, noticias), cada una con
+  su nombre y sin que el título prometa una y el texto hable de otra; el
+  enlace lleva a la sección donde se ve (`/plataformas/`, `/mercado/`, la
+  ficha), no a la portada. Los avisos enviados no se corrigen: son la copia
+  de lo que se mandó.
   Modelos (27/11): «Un token de Amazon que no es del todo tuyo. Te lo
   explicamos» y «De Hong Kong a Bermudas: 8 plataformas que no estaban en tu
   radar» y «Las catástrofes ya tienen token: los reaseguros. Y 7 sorpresas
