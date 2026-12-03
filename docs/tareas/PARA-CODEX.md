@@ -36,7 +36,13 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   por delante de Ethereum en fondos tokenizados del Tesoro de EE. UU. (RWA.xyz, datos a 03/12, leído con Chromium);
   salen por espacio HKEX y Uphold. Copias en `2026-12-03-v2/noticias-hoy/`. Sin segundo aviso: el de noticias es uno al
   día y ya salió (anuncio 40). **Lección:** antes de publicar, comprobar que «Hoy» lleva al menos un hecho del día.
-- **Pendiente:** RWA-03 y punto del mapa (Hausera); RWA-10 (permiso de Supabase); mTBILL y Liqi siguen bloqueadas
+- **Con permiso general de Víctor** («Te doy permiso para que hagas todo lo que necesites por Rwadar»): **RWA-03**
+  corregido en la Ficha clara (`campana-cartagena16-20261127.js`, una frase): la preventa ya no dice «no podrás
+  participar»; ahora: «Desde las 09:00 se puede hacer la reserva. Hausera dice que es el día en que normalmente se agotan
+  los tickets, pero no es seguro: si quedan, se podrá participar desde el 23/12» (hora de hausera.io). Nada más de
+  Cartagena 16 cambia. **RWA-10:** el aviso de Emiratos no se reescribe (la tabla de anuncios es la copia de lo
+  enviado); regla nueva en `AGENTS.md` (cifras con su nombre y enlace a la sección).
+- **Pendiente:** punto de Cartagena 16 en el mapa (Hausera); mTBILL y Liqi siguen bloqueadas
   (no se eluden). Quitar la Destacada después del 23/12.
 - Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-03.md`.
 

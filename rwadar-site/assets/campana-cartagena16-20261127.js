@@ -94,7 +94,7 @@
   })();
 
   const CALENDARIO = [
-    { fecha: '2026-12-16', clave: true, t: 'Preventa', d: 'Es cuando se puede hacer la reserva y es el día en que normalmente se agotan los tickets. Si esperas al 23/12, no podrás participar porque ya se habrá reservado todo el día 16.', f: 'Hausera, 29/11/2026 · acuerdo de reserva de suscripción' },
+    { fecha: '2026-12-16', clave: true, t: 'Preventa', d: 'Desde las 09:00 se puede hacer la reserva. Hausera dice que es el día en que normalmente se agotan los tickets, pero no es seguro: si quedan, se podrá participar desde el 23/12.', f: 'Hausera, 29/11/2026 · acuerdo de reserva de suscripción · hausera.io (preventa 16/12/2026 09:00h), 03/12/2026' },
     { fecha: '2026-12-23', t: 'Se inicia el proyecto y la suscripción', d: 'En hausera.io, desde 100 €.', f: 'Documento de emisión §5.9' },
     { fecha: '2026-12-30', t: 'O se junta el 70 %, o se devuelve todo', d: 'Si a esta fecha no se han reunido 5.546.800 €, la emisión no se constituye y se devuelve el dinero, sin intereses.', f: 'Documento de emisión §5.9 · acuerdo de reserva, cláusula 3' },
     { fecha: '2027-09-30', t: 'Fin de la suscripción', d: 'Salvo que se complete antes.', f: 'Documento de emisión §5.9' },
