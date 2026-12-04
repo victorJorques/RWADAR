@@ -1228,51 +1228,70 @@ const escudoSVG=`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" str
 const RADIO_ACCESO={"Minorista":0.40,"Acreditado":0.60,"Empresas":0.76,"Institucional":0.90};
 const VUELTA=8;   /* segundos que tarda el barrido en dar la vuelta */
 
-/* Dónde cae cada plataforma en el radar. La comparten el radar de Buscar
-   y la portada de Inicio, para que los dos dibujen exactamente lo mismo. */
-function puntosRadar(CX,CY,RMAX){
+/* Dónde cae cada plataforma en el radar. La comparten el radar de Buscar,
+   la portada de Inicio y la miniatura, para que dibujen lo mismo.
+
+   04/12/2026 (Víctor, con 123 plataformas: «arregla los puntos del radar
+   porque se ve mal… si no caben solo pon las más recientes de cada
+   sector»). Antes se repartían todas en su sector con un escalón de radio
+   pequeño: con 21 de infraestructura en el mismo anillo quedaban a menos de
+   su propio diámetro y se pisaban. Ahora cada sector (60°) tiene una fila
+   por anillo de acceso, y cada fila admite los puntos que caben con una
+   separación mínima D entre centros, también frente al sector de al lado
+   (margen de D/2 a cada borde). Si en una fila no caben todas, se dibujan
+   las más recientes (fecha de alta, la de «Más nuevas primero»), con la
+   destacada siempre dentro mientras lo sea. La lista y los números de cada
+   categoría siguen contando todas. */
+function puntosRadar(CX,CY,RMAX,D){
+ D=D||13;
  const cats=Object.keys(CATMETA);
  const pol=(ang,rad)=>[CX+Math.cos(ang*Math.PI/180)*rad, CY+Math.sin(ang*Math.PI/180)*rad];
- return P.map((p,i)=>{
-  const ci=Math.max(0,cats.indexOf(p.cat));
-  const n=P.filter(x=>x.cat===p.cat).length;
-  const k=P.filter(x=>x.cat===p.cat).indexOf(p);
-  /* Repartidas dentro de su sector, y separadas TAMBIÉN en radio.
-     Repartirlas solo en ángulo no bastaba: dos plataformas de la misma
-     categoría y el mismo tipo de acceso caen en el mismo anillo y se
-     tocaban.
-
-     Estos tres números no son a ojo. Se buscaron probando el espacio
-     entero y midiendo la distancia mínima entre puntos, con dos límites
-     que no se pueden cruzar: la apertura no puede pasar de 56° o algún
-     punto se sale de su sector y parece de otra categoría, y el escalón
-     no puede pasar de 0,12 o invade el anillo de al lado y se pierde la
-     lectura de "distancia = a quién deja entrar". Dentro de eso, el mejor
-     reparto deja 11,2 unidades entre los dos puntos más juntos, frente a
-     las 9,4 de antes. Y el azar sobra: jitter 0 gana a cualquier jitter,
-     porque desordena sin separar. */
-  const ang=-90+ci*60+(((k+0.5)/Math.max(n,1))-0.5)*56;
-  /* Un acceso que el overlay actual no pudo confirmar no conserva en el
-     dibujo la posición histórica de «Minorista». Se lleva al perímetro,
-     fuera de los cuatro anillos con significado, para no codificar como
-     hecho visual precisamente lo que la revisión deja abierto. */
-  const accesoRadar=p.verificacionLocal&&p.verificacionLocal.acceso.estado==='no_verificable'
-   ?'__no_verificable':p.acceso;
-  const base=accesoRadar==='__no_verificable'?0.98:
-   (RADIO_ACCESO[accesoRadar]!=null?RADIO_ACCESO[accesoRadar]:0.7);
-  const mismos=P.filter(x=>x.cat===p.cat&&(
-   x.verificacionLocal&&x.verificacionLocal.acceso.estado==='no_verificable'
-    ?'__no_verificable':x.acceso)===accesoRadar);
-  const kk=mismos.indexOf(p);
-  const escalon=mismos.length>1 ? ((kk/(mismos.length-1))-0.5)*0.115 : 0;
-  /* Reservamos el radio del halo/anillo seleccionado y su margen. El
-     escalón del acceso sin verificar nunca puede empujar un punto fuera. */
-  const RADIO_VISUAL_MAX=12,MARGEN_BORDE=2;
-  const rad=Math.max(0,Math.min(RMAX-RADIO_VISUAL_MAX-MARGEN_BORDE,RMAX*(base+escalon)));
-  const [x,y]=pol(ang,rad);
-  const col=colOf(p);
-  return {p,i,x,y,ang,col};
+ /* Un acceso que la revisión no pudo confirmar no toma la posición de
+    «Minorista»: va al anillo de fuera, el más lejano. Reservamos el radio
+    del halo/anillo de selección (12) y un margen (2) para que nada se salga. */
+ const RMAX_PUNTO=RMAX-12-2;
+ const radioDe=p=>{
+  const a=p.verificacionLocal&&p.verificacionLocal.acceso.estado==='no_verificable'?'__no_verificable':p.acceso;
+  const f=a==='__no_verificable'?1:(RADIO_ACCESO[a]!=null?RADIO_ACCESO[a]:0.76);
+  return Math.min(RMAX_PUNTO,RMAX*f);
+ };
+ const alta=p=>(typeof ALTA_PLATAFORMA_POR_SLUG!=='undefined'&&Object.prototype.hasOwnProperty.call(ALTA_PLATAFORMA_POR_SLUG,p.slug))?ALTA_PLATAFORMA_POR_SLUG[p.slug]:'';
+ const destacada=p=>typeof PLATAFORMA_DESTACADA!=='undefined'&&p.slug===PLATAFORMA_DESTACADA.slug&&
+  new Date().toISOString().slice(0,10)<=PLATAFORMA_DESTACADA.hasta;
+ const salida=[];
+ cats.forEach((cat,ci)=>{
+  const centro=-90+ci*60;
+  const filas=new Map();
+  P.map((p,i)=>({p,i})).filter(x=>x.p.cat===cat)
+   .sort((a,b)=>(destacada(b.p)-destacada(a.p))||(alta(a.p)<alta(b.p)?1:alta(a.p)>alta(b.p)?-1:0)||a.p.n.localeCompare(b.p.n,'es'))
+   .forEach(x=>{
+    const r=radioDe(x.p);
+    const margen=Math.asin(Math.min(1,(D/2)/r))*180/Math.PI;
+    const util=Math.max(0,60-2*margen);
+    /* Paso mínimo en grados para que la cuerda entre dos vecinos mida D. */
+    const pasoMin=2*Math.asin(Math.min(1,D/(2*r)))*180/Math.PI;
+    const cabe=Math.floor(util/pasoMin+1e-9)+1;
+    const k=r.toFixed(2);
+    if(!filas.has(k))filas.set(k,{r,util,cabe,lista:[]});
+    const f=filas.get(k);
+    if(f.lista.length<f.cabe)f.lista.push(x);
+   });
+  filas.forEach(({r,util,lista})=>{
+   const c=lista.length;
+   /* Repartidas por igual, sin abrirse más de lo que hace falta: dos o tres
+      puntos no se van a las esquinas del sector. */
+   const pasoMin=2*Math.asin(Math.min(1,D/(2*r)))*180/Math.PI;
+   const paso=c>1?Math.min(util/(c-1),2.2*pasoMin):0;
+   const ancho=paso*(c-1);
+   /* Dentro de la fila, por nombre: el orden de la lista no salta al entrar una nueva. */
+   lista.slice().sort((a,b)=>a.p.n.localeCompare(b.p.n,'es')).forEach((x,j)=>{
+    const ang=centro-ancho/2+paso*j;
+    const [px,py]=pol(ang,r);
+    salida.push({p:x.p,i:x.i,x:px,y:py,ang,col:colOf(x.p)});
+   });
+  });
  });
+ return salida;
 }
 
 function pintarRadar(){
@@ -2123,7 +2142,7 @@ function radarInicioSvg(sin,rotulos){
  s+='<g'+(quieto?' transform="rotate(-38 200 200)"':'')+'>'+
   '<line x1="200" y1="200" x2="'+(CX+R)+'" y2="200" stroke="#25E39A" stroke-width="1.6" opacity=".85"/>'+
   (quieto?'':'<animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="'+VUELTA+'s" repeatCount="indefinite"/>')+'</g>';
- puntosRadar(CX,CY,R).forEach(({x,y,ang,col})=>{
+ puntosRadar(CX,CY,R,14).forEach(({x,y,ang,col})=>{
   const X=n1(x),Y=n1(y),t=((((ang%360)+360)%360)/360*VUELTA).toFixed(2);
   if(!quieto)s+='<circle cx="'+X+'" cy="'+Y+'" r="5" fill="'+col+'" opacity="0">'+
    '<animate attributeName="opacity" values=".8;0;0" keyTimes="0;.2;1" dur="'+VUELTA+'s" begin="'+t+'s" repeatCount="indefinite"/>'+
@@ -2139,7 +2158,7 @@ function radarMiniSvg(){
  let s='<circle class="radar-borde" cx="200" cy="200" r="136"/>';
  [0.40,0.60,0.76,0.90].forEach(f=>{s+='<circle class="radar-anillo" cx="200" cy="200" r="'+(136*f).toFixed(1)+'"/>'});
  s+='<path d="M200 200 L336 200 A136 136 0 0 0 204.7 64.1 Z" fill="rgba(37,227,154,.16)"/>';
- return s+puntosRadar(200,200,136).map(({x,y,col})=>'<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="9" fill="'+col+'"/>').join('');
+ return s+puntosRadar(200,200,136,20).map(({x,y,col})=>'<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="9" fill="'+col+'"/>').join('');
 }
 function fechaRevisionOferta(o){const d=documentacionOfertaLocal(o);return d&&d.revisadaEl||o.verificadaEl||''}
 /* Selección de Inicio: la letra pequeña de cada oferta es texto editorial de

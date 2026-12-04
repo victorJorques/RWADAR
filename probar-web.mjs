@@ -2450,8 +2450,26 @@ probarFocoAlCerrarFicha({ p: pestanaCatalogo(), prueba });
   const p=pestanaCatalogo();
   const puntos=[...p.obtiene('radarHero').innerHTML.matchAll(/<g class="blip"[^>]*data-x="([\d.]+)" data-y="([\d.]+)"/g)].map(x=>({x:Number(x[1]),y:Number(x[2])}));
   // El círculo de selección mide9+0.6 de trazo; el halo llega a3.4x3.4.
-  prueba(`las ${N_PLATAFORMAS} plataformas quedan dentro del radar con punto, anillo y halo de hover/foco completos`,
-    puntos.length===N_PLATAFORMAS&&puntos.every(({x,y})=>Math.hypot(x-200,y-200)+11.56+2<=140.1));
+  // 04/12/2026 (Víctor: «si no caben solo pon las más recientes de cada sector»): cada fila de anillo admite los
+  // puntos que caben a 13 unidades entre centros (12,85 con el redondeo de data-x/data-y a un decimal); los que no caben
+  // no se dibujan (la lista y las cifras, completas).
+  const dist=puntos.flatMap((a,i)=>puntos.slice(i+1).map(b=>Math.hypot(a.x-b.x,a.y-b.y)));
+  prueba(`el radar dibuja sin pisarse (13 unidades entre centros como mínimo) y dentro del círculo, con punto, anillo y halo completos`,
+    puntos.length>0&&puntos.length<=N_PLATAFORMAS&&Math.min(...dist)>=12.85&&puntos.every(({x,y})=>Math.hypot(x-200,y-200)+11.56+2<=140.1));
+  {
+    const c=p.contexto;
+    const r=JSON.parse(vm.runInContext(`(()=>{
+      const dibujados=new Set(puntosRadar(200,200,140).map(x=>x.p.slug));
+      const alta=s=>Object.hasOwn(ALTA_PLATAFORMA_POR_SLUG,s)?ALTA_PLATAFORMA_POR_SLUG[s]:'';
+      /* En cada categoría, la plataforma de alta más reciente siempre se ve. */
+      const cats=Object.keys(CATMETA).filter(k=>P.some(x=>x.cat===k));
+      const masNueva=cats.every(k=>{const l=P.filter(x=>x.cat===k);const m=l.reduce((a,b)=>alta(b.slug)>alta(a.slug)?b:a);return dibujados.has(m.slug)});
+      const fija=new Date().toISOString().slice(0,10)<=PLATAFORMA_DESTACADA.hasta;
+      return JSON.stringify({masNueva,destacada:!fija||dibujados.has(PLATAFORMA_DESTACADA.slug),cada:cats.every(k=>[...dibujados].some(s=>P.find(x=>x.slug===s).cat===k))});
+    })()`,c));
+    prueba('si no caben todas, el radar enseña las más recientes de cada categoría (y la destacada), y ninguna categoría se queda sin puntos',
+      r.masNueva&&r.destacada&&r.cada);
+  }
   // Plataformas «Más nuevas primero» (27/11/2026): orden por defecto, selector «Por nombre» y matriz.
   {
     const c=p.contexto;
