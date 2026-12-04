@@ -24,7 +24,7 @@ sin eludir bloqueos). Lo que no se pudo leer así no entra. Una pista no es un a
 | Plataformas del radar | 114 | 123 (9 nuevas) |
 | Fuentes del radar | 242 (comprobadas hoy: 241 + 1 retirada) | 260 (19 nuevas, leídas hoy) |
 | Ofertas | 48 (30/13/5) | 48 (30/13/5): 5 releídas hoy, 0 nuevas, 0 retiradas |
-| Noticias | 8 (edición del 03/12) | 8 (edición del 04/12: 6 nuevas) |
+| Noticias | 8 (edición del 03/12) | 8 (edición del 04/12: 6 nuevas; abre la de la EBA y la criptografía poscuántica) |
 | Gráfico | serie hasta el 03/12 | serie hasta el 04/12 (foto diaria lanzada a mano: el horario de GitHub se la saltó) |
 
 ## Radar: comprobado entero
@@ -130,7 +130,7 @@ venta 298 → 288). Securitize HINC no se re-fecha (su página se carga sin text
 | N11 | BCE y MEDE | no entra | Por espacio; sigue la del BCE del 23/11. |
 | N12 | Lofty | alta (importante) | Expediente del DFI (13/11). |
 | N13 | RealT | no entra | Sin hecho nuevo. |
-| N14 | RWA.xyz a 04/12 | alta (Hoy) | 41.690 millones (−2,46 %) y 6.022.492 titulares (+6,61 %). |
+| N14 | RWA.xyz a 04/12 | alta (importante, la primera) | 41.690 millones (−2,46 %) y 6.022.492 titulares (+6,61 %). Va en «Lo más importante» para que la de la EBA abra la edición. |
 | N15–N18 | Ondo Prime, Uphold, HKEX, NRI y Sharegain | no entra | Ya publicadas antes o fuera por espacio. |
 | N19 | Obligate, 1.000 millones | alta (Hoy) | Anuncio del 03/12 en su web. |
 | N20 | TradeFlow | no entra | Por espacio. |
@@ -141,8 +141,14 @@ venta 298 → 288). Securitize HINC no se re-fecha (su página se carga sin text
 | N25 | CMU DAP | alta (importante) | Comunicado de la HKMA (25/11). |
 | N26–N27 | BCE estándares, Stobox | no entra | Antecedentes o por espacio. |
 
-Siguen además Alpaca (02/12), mTBILL (01/12) y el BCE (23/11). Salen BNB Chain (sus cifras ya son de hoy), Sharegain,
-Plume y Reental por espacio.
+**Añadida por la tarde, a petición de Víctor** («¿Hay alguna noticia sobre la computación cuántica…? … que salga la
+primera»): la EBA, en su informe de tendencias de innovación del 03/12 (PDF oficial, fechado en su página de
+publicaciones), pide a los bancos prepararse para la criptografía poscuántica antes de 2030 en los usos de riesgo alto y
+de 2035 en los de riesgo medio; el mismo informe dice que el 28 % de los bancos europeos espera ofrecer depósitos
+tokenizados. Abre «Hoy». El titular no habla de bolsas ni de pánico: la fuente no lo dice.
+
+Siguen además Alpaca (02/12) y el BCE (23/11). Salen BNB Chain (sus cifras ya son de hoy), mTBILL, Sharegain, Plume y
+Reental por espacio.
 
 ### Gráfico
 
@@ -156,5 +162,6 @@ noticia de «Hoy». La foto diaria del 04/12 no se hizo a su hora (GitHub se sal
 - `comprobar-radar.mjs`: 241/241. `preparar-entrega.mjs` dos veces: mismo SQL (SHA-256 `7310985a…`).
 - `comprobar-entrega.mjs` (PGlite, cadena de producción de 37 lotes): 10 pruebas y 6 casos de fallo que se detienen sin
   dejar nada. El ensayo cazó un valor no admitido («No lo publica» en el importe mínimo de dos plataformas): corregido.
-- Noticias: `comprobar-fuentes` 8/8, `validar` (13 reglas) y verificación conforme atada a los bytes de la edición.
+- Noticias: `comprobar-fuentes` 8/8, `validar` (13 reglas) y verificación conforme atada a los bytes de la edición (rehecha
+  por la tarde con la de la EBA).
 - `npm test` y gitleaks 8.30.1, antes del PR.

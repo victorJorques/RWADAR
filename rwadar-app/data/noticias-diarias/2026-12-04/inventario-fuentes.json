@@ -1,15 +1,15 @@
 {
   "version": 1,
   "fecha": "2026-12-04",
-  "generado": "2026-12-04T14:41:22.043Z",
+  "generado": "2026-12-04T15:18:46.543Z",
   "fuentes": [
     {
-      "url": "https://app.rwa.xyz/networks",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf",
       "http": 200,
-      "tipo": "text/html; charset=utf-8",
-      "bytes": 6233979,
-      "sha256": "0d901f075c77872340f112491400f12c0d461cba0459713bd301b3b0e7bc68c0",
-      "horaUtc": "2026-12-04T14:41:20.885Z",
+      "tipo": "application/pdf",
+      "bytes": 1441020,
+      "sha256": "e9343da91a7ef8d5dd534a713a26f8a8971ac0c9c74d4edd02b9aed507047c88",
+      "horaUtc": "2026-12-04T15:18:45.356Z",
       "error": null
     },
     {
@@ -18,7 +18,16 @@
       "tipo": "text/html; charset=utf-8",
       "bytes": 295954,
       "sha256": "4354bc079b3ace6b59b7351fa2d60efbfc5fd820d4477a2a19015c2438c408f9",
-      "horaUtc": "2026-12-04T14:41:20.924Z",
+      "horaUtc": "2026-12-04T15:18:45.386Z",
+      "error": null
+    },
+    {
+      "url": "https://app.rwa.xyz/networks",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 6233990,
+      "sha256": "7ab523913bf93ce5729d1eae9b7013640fdedb433d1990a47a0340f5c66c9f6f",
+      "horaUtc": "2026-12-04T15:18:45.387Z",
       "error": null
     },
     {
@@ -26,17 +35,8 @@
       "http": 200,
       "tipo": "text/html; charset=utf-8",
       "bytes": 113806,
-      "sha256": "b1bd4baca2b1da086161a04ce0cc42316ee8eed2ded83b900e3a8fd15f660661",
-      "horaUtc": "2026-12-04T14:41:20.925Z",
-      "error": null
-    },
-    {
-      "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
-      "http": 200,
-      "tipo": "text/html",
-      "bytes": 136532,
-      "sha256": "93bdac6a8a561576af98c88c052aa18052c00e716e3d620c5dbb8b7bb12b0ccc",
-      "horaUtc": "2026-12-04T14:41:20.926Z",
+      "sha256": "b81b4d90c762aa34d2ebe680767bd466da0af744247d4278fc19829173e6b919",
+      "horaUtc": "2026-12-04T15:18:45.387Z",
       "error": null
     },
     {
@@ -44,8 +44,8 @@
       "http": 200,
       "tipo": "text/html; charset=utf-8",
       "bytes": 76787,
-      "sha256": "a3f314db8d5948156594dc5e1e4ddcb9b8b030da94af690d98f6861e406c6cbc",
-      "horaUtc": "2026-12-04T14:41:20.927Z",
+      "sha256": "60d0765b875ad0f6a5e367f23078f812571bc992a2d1d89419b0c583e2a0994b",
+      "horaUtc": "2026-12-04T15:18:45.388Z",
       "error": null
     },
     {
@@ -53,8 +53,8 @@
       "http": 200,
       "tipo": "text/html; charset=UTF-8",
       "bytes": 82357,
-      "sha256": "987dfad9ff5b00bcfaf5a869b99aff49de8e1244988b56ac65dada98fb54ae8c",
-      "horaUtc": "2026-12-04T14:41:20.928Z",
+      "sha256": "1baf5c9e1def93932658fb4592e606324ed282cc973474e8b6ed03103b799366",
+      "horaUtc": "2026-12-04T15:18:45.389Z",
       "error": null
     },
     {
@@ -62,8 +62,8 @@
       "http": 200,
       "tipo": "text/html; charset=UTF-8",
       "bytes": 105658,
-      "sha256": "7c6d029ac422f4f1e8c967dd489e2c2da84a5432cefc4434c6cb090d9a357a1f",
-      "horaUtc": "2026-12-04T14:41:20.929Z",
+      "sha256": "9d4c22b15d60caaae6922772db7a359c41b799061374ebf375b8360d0d2b15c8",
+      "horaUtc": "2026-12-04T15:18:45.390Z",
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "tipo": "text/html; charset=utf-8",
       "bytes": 25773,
       "sha256": "800e4eed0f183e9ff191e490544e9c815c490ad926291cdd22e36c419d08d9ff",
-      "horaUtc": "2026-12-04T14:41:20.930Z",
+      "horaUtc": "2026-12-04T15:18:45.391Z",
       "error": null
     }
   ]

@@ -1,4 +1,20 @@
 {
+ "noticia-eba-factsheet": {
+  "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf",
+  "horaUtc": "2026-12-04T15:17:27Z",
+  "http": 200,
+  "archivo": "fuentes/noticia-eba-factsheet.txt",
+  "sha256": "56ec8a98e65ebf247bc29561412dce61ad598fbfa0d69b6f3ed787ee2f9aecc9",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "noticia-eba-publicaciones": {
+  "url": "https://www.eba.europa.eu/publications-and-media/publications",
+  "horaUtc": "2026-12-04T15:17:37Z",
+  "http": 200,
+  "archivo": "fuentes/noticia-eba-publicaciones.txt",
+  "sha256": "c9d8dc116b274363f1ac5682ad0317c1920c3a4a02a159b1eee5344bdd1387cb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
  "noticia-rwaxyz-inicio": {
   "url": "https://app.rwa.xyz/",
   "horaUtc": "2026-12-04T14:36:54Z",

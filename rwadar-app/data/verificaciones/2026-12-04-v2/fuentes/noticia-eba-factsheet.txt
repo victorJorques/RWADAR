@@ -1,0 +1,315 @@
+EBA INNOVATION TRENDS
+FACTSHEET 2026
+December 2026
+
+
+
+The EBA has a mandate to monitor and assess                                    EBA Digital Finance
+market developments and financial innovation
+                                                                                   PRIORITIES ON INNOVATIVE APPLICATIONS 2026/27
+in the EU banking and payments sector. This
+aims to provide a strategic insight into
+innovation trends, opportunities and risks.
+                                                                                   1   DECENTRALISED FINANCE, CRYPTO AND TOKENISATION
+                                                                                       Decentralised finance · Crypto lending/staking · Tokenised
+                                                                                       settlement assets · DLT use cases (banking and payments)
+
+In 2026, the EBA’s priorities encompassed monitoring
+trends in Artificial Intelligence, crypto-assets (including
+                                                                                   2   ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING
+                                                                                       Intersection of AI Act and sectoral requirements ·
+DeFi), tokenisation, value chain developments and other                                Generative AI · Agentic AI
+innovations, including quantum computing.
+                                                                                   3   VALUE CHAIN DEVELOPMENTS
+                                                                                       White labelling · Monitoring BigTech relevance to the EU
+This factsheet provides an overview of the key observed                                financial sector
+trends.
+
+
+
+
+   Adoption of core technologies by EU/EEA banks
+  In the spotlight!                      Figure 1: an overview of different technologies used by EU/EEA banks 2026
+  Banks have significantly               (comparison with 2023)
+  increased their use of different                                                                                                                 In use (2026)
+  technologies in the period                                                                                                                            99%
+                                                                         AI
+  2023-26, particularly:
+                                                                    GPAI                                                                                92%
+
+
+  99% use AI
+  +26 p.p. compared to 2023
+                                                              AI agents                                                                                 65%
+
+                                               Agentic AI payments                                                                                          5%
+
+                                           Cloud / Edge computing                                                                                       96%
+
+  96% use cloud
+  +16 p.p.
+                                                     Big Data analytics                                                                                 91%
+
+                                                            Biometrics                                                                                  81%
+
+
+
+  92% use general
+                                            Digital / Mobile Wallets                                                                                    66%
+
+                                                                        DLT                                                                             24%
+  +67 p.p.    purpose AI (GPAI)
+                                                 Other tokenisation                                                                                     12%
+
+                                                      Smart contracts                                                                                       8%
+
+                                              Quantum computing                                                                                             1%
+                                                                              0%         20%           40%            60%            80%        100%
+                                                                                          % of banks indicating they use each technology
+                                            In use      Pilot testing     Under development          Under discussion         No activity   In use (2023)
+
+
+                                         Source: EBA Risk Assessment Questionnaires (2023, 2026)
+                                                                                                                                                             2
+
+Artificial Intelligence
+
+  61% of payment and e-money institutions use GPAI
+  across different use cases.
+  Source: EBA AI TPP Survey, 2026.
+
+
+EU/EEA banks and payment institutions are using AI
+across a broad range of use cases. The use of GPAI and
+agentic AI is concentrated in areas such as customer
+support, chatbots and internal processes, although
+adoption is increasing in cybersecurity. In critical use cases
+such as creditworthiness assessment (CWA), fraud                                  Reliance on a small number of GPAI model developers
+detection and anti-money laundering (AML), financial                              is evident, with more than 72% of surveyed financial
+institutions continue to rely on more traditional                                 institutions reporting that they use models from the
+techniques, such as supervised learning models.                                   same model developer. A considerable proportion of
+As AI models are becoming increasingly capable of                                 financial institutions appear to be entering into direct
+performing complex tasks, they introduce and amplify                              relationships with model developers (more than 44% of
+a range of risks and supervisory challenges, especially                           surveyed FIs). This may provide financial institutions with
+in the cybersecurity domain, underscoring the urgent need                         greater flexibility in selecting the models underpinning
+for robust cybersecurity measures and rapid incident                              their AI systems. However, risks may arise from the fact
+response capabilities.                                                            that model developers control the decision-making around
+When adopting GPAI and agentic AI, EU/EEA financial                               model design, creating challenges related to transparency
+institutions are increasingly relying on AI third-party                           and explainability, and potentially limiting financial
+providers (AI TPPs), due to their capacity to develop                             institutions’ capacity to understand, monitor and
+highly capable models underpinning AI systems used                                effectively audit the AI systems they use.
+across the banking and payments sector. This reliance                             Structural dependencies between financial institutions
+is particularly pronounced in use cases that aim to                               and AI TPPs may also be reinforced at the
+optimise internal operations related to document                                  infrastructure layer, with AI hosting reliant on a small
+processing, chatbots and assistants and cybersecurity.                            number of non-EU AI TPPs that operate at multiple points
+The 2026 EBA survey on AI third-party providers¹                                  of the supply chain (so-called ‘hyperscalers’) – e.g. 60% of
+points to a significant degree of concentration among                             AI TPPs rely on their own cloud services. The use of
+a limited number of predominantly non-EU providers²,                              proprietary APIs, software development kits and
+operating across different layers of the AI value chain,                          provider-specific development tools may further
+including AI systems, models and supporting                                       increase switching costs and reinforce technological
+infrastructure.                                                                   dependencies.
+
+
+
+
+The trend towards ‘agentic economies’ – an increasing use of agentic AI
+                                                                                                           14% of EU/EEA banks are working on
+for transactions initiated and completed by AI agents, without direct
+                                                                                                           agentic AI solutions in payments
+human intervention – is also likely to enhance reliance on AI TPPs, as
+                                                                                                           (5% in use, 8% in pilot testing, 1% in
+well as to raise challenges around agent identity, authentication and
+                                                                                                           development).
+transaction security. BigTechs and financial institutions are experimenting
+with AI agents evolving from automating simple assistant tasks to managing                                 Source: EBA 2026 Autumn RAQ
+entire payment workflows (Figure 3).
+
+Figure 3: Illustration of the level of autonomy of AI agents
+
+                  AI Assistant                                        AI Operator                                             AI Agent
+
+                    Provides                                      Executes end-to-end                                  Manages the entire
+                   suggestions                                     defined processes                                   payments workflow
+
+
+
+
+¹ The results of the 2026 EBA Survey on AI TPPs are based on a sample of 86 financial institutions, comprising credit, payment and e-money institutions
+across the EU/EEA. Given the composition and size of the sample, the results should be interpreted as indicative of emerging market trends. ‘AI system
+provider’ refers to the direct vendors of the AI systems for financial institutions, ‘model developers’ refers to the companies developing the AI or GPAI models
+that are integrated in AI systems, and ‘infrastructure providers’ refers to the companies supplying the hardware, software and other AI infrastructure
+elements (e.g. Cloud, data centres, bandwidth) on which AI systems rely.
+² Some of the top AI TPPs that EU financial institutions use their services are: Amazon Web Services, Anthropic, Google, Microsoft, Nvidia, OpenAI, Mistral AI,
+Alibaba, DeepSeek.
+                                                                                                                                                                       33
+
+Agentic AI may significantly                                                 However, without appropriate                  European Environment Agency:
+transform the payments                                                       safeguards, delegating payment                “AI offers significant potential to
+ecosystem. Early experiments show                                            initiation and execution to                   support more sustainable practices
+that agentic AI can improve the                                              autonomous AI agents could                    across society, industry, and public
+efficiency of e-commerce                                                     introduce new risks to consumers              governance. However, it risks
+transactions. In particular, AI agents                                       (e.g. ‘unintended’ payments, fraud)           reinforcing resource-intensive
+could identify and select cheaper and                                        and operational and systemic risks            models, market concentration, and
+faster payment rails and prioritise                                          (e.g. due to highly correlated                social inequalities if governance is
+cost-efficient means of payment.                                             automated behaviours across                   inadequate.”
+                                                                                                                           Source: AI and sustainable consumption in
+                                                                             financial markets) as well as giving rise     Europe
+                                                                             to ESG implications.
+
+
+
+Tokenised settlement assets
+                                                                                                   To support markets in tokenised assets, tokenised
+  44% of EU/EEA banks are already using, testing or
+                                                                                                   settlement assets are increasingly deployed to enable
+  developing DLT.
+                                                                                                   payments to be made on the blockchain. Tokenised
+  Source: EBA 2026 Autumn RAQ                                                                      settlement assets can take the form of tokenised cash (as
+                                                                                                   delivered via the Eurosystem’s projects Pontes, for
+                                                                                                   wholesale applications, and Appia), commercial bank
+ The use of crypto-assets, and wider asset tokenisation,
+                                                                                                   money (usually tokenised deposits), and stablecoins, such
+ has gained momentum within the EU financial sector³.
+                                                                                                   as MiCA e-money tokens (EMTs).
+ Tokenisation refers to the process of representing rights in
+ a digital form using DLT (mainly blockchain). Tokenised                                           45 EMTs have been issued under MiCA in the EU since
+ assets include financial instruments and tokenised                                                2024, including four by banks. Interest in tokenised
+ tangible goods such as commodities and real estate.                                               deposits is also gaining momentum. According to 2026
+                                                                                                   data (see Figure 4), 28% of EU/EEA banks expect to start
+                                                                                                   offering tokenised deposits in the coming years, compared
+  Figure 4: evolution of EU/EEA bank expectations to                                               to 17% two years ago⁴.
+  develop tokenised settlement assets (2023-2026)
+                               30%                                                                 EU credit institutions are also completing experiments
+                                                                                   28%             to transfer deposits on DLT, including to explore
+  % respondents (~ 85 banks)
+
+
+
+
+                               25%                                                                 interoperability across different bank systems. For
+                                                                                                   instance, the first corporate treasury transaction using a
+                               20%
+                                                                                                   tokenised deposit was carried out between an EU credit
+                                                                                   18%
+                                                                                                   institution and a third-country bank and involved moving
+                               15%
+                                                                                                   money from a euro deposit account to a foreign currency
+                               10%
+                                                                                                   deposit account.
+                                  H2        H1        H2      H1       H2        H1
+                                 2023      2024      2024    2025     2025      2026
+
+                                        Tokenised deposits     EMTs
+
+  Source: EBA Risk Assessment Questionnaires (2023- 2026)
+
+
+
+
+Decentralised Finance (DeFi)
+
+  With a 3% share of the overall crypto-asset                                                        DeFi risks are often not disclosed to consumers,
+  market, DeFi⁵ remains a relatively small market                                                    and if losses occur, there are no recourse or redress
+                                                                                                     mechanisms comparable to those typically available
+  segment, with limited EU user engagement.
+                                                                                                     in intermediated financial services.
+
+
+So-called stablecoins, including EMTs, play a central                                              also lowering access barriers. However, due to the
+role as a means of settlement and as collateral for                                                absence of effective disclosures (e.g. on pricing, fees,
+borrowing and trading in DeFi. These activities can                                                collateral changes, and rights and liabilities),
+enable stablecoin holders to generate ‘yield’, outside the                                         consumers engaging with DeFi may not be aware of
+MiCA regulatory perimeter. However, the ability to build                                           the related risks.
+high leverage and the risk of non-repayment of loaned
+                                                                                                   In light of these considerations, the EBA has
+crypto-assets can expose consumers to significant losses.
+                                                                                                   recommended that the European Commission⁶ assess
+DeFi is becoming increasingly accessible to consumers                                              whether additional regulatory requirements should
+via service providers such as crypto-asset exchanges                                               be imposed on crypto-asset service providers (CASPs)
+and trading platforms. AI-enabled tools and agents are                                             facilitating access to DeFi, in particular lending protocols.
+
+
+³ See the EBA’s Report on Stablecoin Market Development (December 2026) (EBA/REP/2026/24)
+⁴ As of September 2026
+⁵ Decentralised Finance (DeFi) is a system of financial applications built on blockchain networks that aims to replicate some of the functions of the
+traditional financial system in a seemingly open and permissionless way, eliminating traditional financial intermediaries and centralised institutions.
+⁶ The EBA identifies priorities for the review of MiCA
+                                                                                                                                                        4
+
+
+
+          Value chain evolution
+         Financial services and products are increasingly offered                    40% of EU/EEA banks are embedding financial
+         through non-financial partners (white labelling) and                        services and products in digital ecosystems operated
+         integrated into non-financial customer experiences                          by third parties.
+         (embedded finance). These new business models can give
+                                                                                     8% of EU/EEA banks are entering into agreements
+         consumers easier and faster access to a wider range of
+                                                                                     with BigTechs for the distribution of financial services
+         financial products. However, they can also create
+                                                                                     and products, including via white labelling (same as
+         challenges, including potential mis-selling, insufficient                   2025)
+         disclosures and fraud.
+                                                                                     Source: EBA 2026 Autumn RAQ
+
+
+
+
+      Quantum computing and post-quantum cryptography
+      Quantum computing leverages the properties of
+                                                                                    Institutions should start preparing for the transition to
+      quantum mechanics to perform calculations in
+                                                                                    post-quantum cryptography⁸
+      fundamentally different ways from classical
+      computing. Unlike classical bits, which can take only the                     by the end of 2030 for high-risk, and
+      value ‘0’ or ‘1’, quantum bits can exist in multiple states
+      simultaneously, which allows quantum computers to                             by the end of 2035 for medium-risk use cases⁹
+      process many potential solution paths. For certain classes
+      of complex problems this may offer significant
+      computational advantages over classical approaches.                         Sufficiently powerful quantum computers may break
+                                                                                  public-key cryptography algorithms that are currently
+                                                                                  used to secure communications, authentication and
+      5% of EU/EEA banks⁷ are testing how the enhanced                            digital signatures.
+      processing capabilities of quantum computing could
+      bring opportunities in optimisation, simulation, fraud                      To stay secure, a new type of cryptography called post-
+      detection and other complex analytical tasks.                               quantum cryptography (PQC), which uses algorithms
+                                                                                  designed to resist attacks from both classical and
+                                                                                  quantum computers, should be adopted.
+
+      Key factors to be considered when developing a proportionate and risk-based approach to PQC transition include:
+
+
+             STRATEGIC GOVERNANCE                                 CRYPTOGRAPHIC INVENTORY                       PRIORITISATION
+
+
+
+             CRYPTOGRAPHIC AGILITY                                THIRD-PARTY DEPENDENCIES                      COOPERATION
+
+
+
+
+       Looking ahead
+      In 2027 the EBA will:                                                                                       Get in touch!
+                                                                                                                  Click here and let us know
+         maintain a focus on the areas of crypto-assets, DLT and tokenisation,
+                                                                                                                  about emerging innovative
+         and value chain developments;
+                                                                                                                  applications, and related
+         deepen emphasis on AI, including agentic AI in payments and credit                                       potential regulatory or
+         access, and quantum computing;                                                                           supervisory impediments.
+         facilitate financial institutions' PQC preparedness;
+         further monitor banks’ role in digital asset markets.
+
+
+
+
+      ⁷ Source: EBA 2026 Autumn Risk Assessment Questionnaire
+      ⁸ Post-Quantum Cryptography | Shaping Europe’s digital future
+      ⁹ The Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography does not define high- or medium-risk use cases; these should
+      be determined by individual financial institutions through risk-based assessments.
+
+
+© European Banking Authority, 2026                                             PDF ISBN 978-92-9407-385-3 doi:10.2853/6844238 DZ-01-26-037-EN-N]
+Luxembourg: Publications Office of the European Union, 2026
+Reproduction is authorised provided the source is acknowledged.
+

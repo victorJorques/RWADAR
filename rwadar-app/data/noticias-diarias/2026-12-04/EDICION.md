@@ -6,11 +6,15 @@ Comisión: nada nuevo del sector desde el 03/12).
 
 ## Qué entra (8)
 
-- Hoy: RWA.xyz a 04/12 (41.690 millones distribuidos, −2,46 % en 30 días; titulares +6,61 %), pista N14; Obligate supera
-  1.000 millones de volumen (03/12), pista N19.
-- Lo más importante: Alpaca y FINRA (02/12), mTBILL y RedStone Settle (01/12), el bono verde digital de Yapı Kredi para
-  IFC (26/11, pista N05), el lanzamiento de CMU DAP por la HKMA (25/11, pista N25), el BCE y la garantía con valores
-  tokenizados (23/11) y los cargos del regulador de Washington contra Lofty (13/11, pista N12).
+- Hoy, la primera (petición de Víctor por la tarde: «¿Hay alguna noticia sobre la computación cuántica…? … que salga la
+  primera»): la EBA pide a los bancos prepararse para la criptografía poscuántica (antes de 2030 en los usos de riesgo
+  alto), en su informe de tendencias de innovación del 03/12 (PDF oficial). El titular no habla de pánico ni de bolsas:
+  la fuente no lo dice. Después, Obligate supera 1.000 millones de volumen (03/12), pista N19.
+- Lo más importante: RWA.xyz a 04/12 (41.690 millones distribuidos, −2,46 % en 30 días; titulares +6,61 %), pista N14,
+  que pasa aquí para que la de la EBA abra la edición (el motor ordena por fecha dentro de cada sección); Alpaca y FINRA
+  (02/12), el bono verde digital de Yapı Kredi para IFC (26/11, pista N05), el lanzamiento de CMU DAP por la HKMA (25/11,
+  pista N25), el BCE y la garantía con valores tokenizados (23/11) y los cargos del regulador de Washington contra Lofty
+  (13/11, pista N12). Sale mTBILL (01/12) por espacio.
 
 ## Qué queda fuera y por qué
 

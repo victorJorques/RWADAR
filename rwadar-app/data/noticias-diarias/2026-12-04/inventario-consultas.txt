@@ -1,8 +1,8 @@
-2026-12-04T14:41:20.885Z 200 text/html; charset=utf-8 0d901f075c77872340f112491400f12c0d461cba0459713bd301b3b0e7bc68c0 https://app.rwa.xyz/networks
-2026-12-04T14:41:20.924Z 200 text/html; charset=utf-8 4354bc079b3ace6b59b7351fa2d60efbfc5fd820d4477a2a19015c2438c408f9 https://www.obligate.com/
-2026-12-04T14:41:20.925Z 200 text/html; charset=utf-8 b1bd4baca2b1da086161a04ce0cc42316ee8eed2ded83b900e3a8fd15f660661 https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/
-2026-12-04T14:41:20.926Z 200 text/html 93bdac6a8a561576af98c88c052aa18052c00e716e3d620c5dbb8b7bb12b0ccc https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/
-2026-12-04T14:41:20.927Z 200 text/html; charset=utf-8 a3f314db8d5948156594dc5e1e4ddcb9b8b030da94af690d98f6861e406c6cbc https://yapikrediinvestorrelations.com/en/publications/detail/Pioneering-step-in-Turkiyes-Capital-markets/899/2852/0
-2026-12-04T14:41:20.928Z 200 text/html; charset=UTF-8 987dfad9ff5b00bcfaf5a869b99aff49de8e1244988b56ac65dada98fb54ae8c https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/
-2026-12-04T14:41:20.929Z 200 text/html; charset=UTF-8 7c6d029ac422f4f1e8c967dd489e2c2da84a5432cefc4434c6cb090d9a357a1f https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html
-2026-12-04T14:41:20.930Z 200 text/html; charset=utf-8 800e4eed0f183e9ff191e490544e9c815c490ad926291cdd22e36c419d08d9ff https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc
+2026-12-04T15:18:45.356Z 200 application/pdf e9343da91a7ef8d5dd534a713a26f8a8971ac0c9c74d4edd02b9aed507047c88 https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf
+2026-12-04T15:18:45.386Z 200 text/html; charset=utf-8 4354bc079b3ace6b59b7351fa2d60efbfc5fd820d4477a2a19015c2438c408f9 https://www.obligate.com/
+2026-12-04T15:18:45.387Z 200 text/html; charset=utf-8 7ab523913bf93ce5729d1eae9b7013640fdedb433d1990a47a0340f5c66c9f6f https://app.rwa.xyz/networks
+2026-12-04T15:18:45.387Z 200 text/html; charset=utf-8 b81b4d90c762aa34d2ebe680767bd466da0af744247d4278fc19829173e6b919 https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/
+2026-12-04T15:18:45.388Z 200 text/html; charset=utf-8 60d0765b875ad0f6a5e367f23078f812571bc992a2d1d89419b0c583e2a0994b https://yapikrediinvestorrelations.com/en/publications/detail/Pioneering-step-in-Turkiyes-Capital-markets/899/2852/0
+2026-12-04T15:18:45.389Z 200 text/html; charset=UTF-8 1baf5c9e1def93932658fb4592e606324ed282cc973474e8b6ed03103b799366 https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/
+2026-12-04T15:18:45.390Z 200 text/html; charset=UTF-8 9d4c22b15d60caaae6922772db7a359c41b799061374ebf375b8360d0d2b15c8 https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html
+2026-12-04T15:18:45.391Z 200 text/html; charset=utf-8 800e4eed0f183e9ff191e490544e9c815c490ad926291cdd22e36c419d08d9ff https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc

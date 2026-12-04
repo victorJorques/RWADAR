@@ -7,6 +7,36 @@
  },
  "noticias": [
   {
+   "id": "eba-bancos-criptografia-poscuantica-2030",
+   "propuestas": {
+    "es": [
+     "La banca europea, a blindarse ante el ordenador cuántico",
+     "Ordenadores cuánticos: la banca tiene hasta 2030",
+     "La EBA pide criptografía poscuántica a los bancos"
+    ],
+    "en": [
+     "European banks told to shield up against quantum computers",
+     "Quantum computers: banks have until 2030",
+     "EBA asks banks for post-quantum cryptography"
+    ]
+   },
+   "elegido": {
+    "es": "La banca europea, a blindarse ante el ordenador cuántico",
+    "en": "European banks told to shield up against quantum computers"
+   },
+   "motivo": "Lo que más llama (el ordenador cuántico) y quién se mueve (la banca europea), sin anunciar un peligro inmediato que la fuente no da.",
+   "heredado": null,
+   "foto": {
+    "clave": "real-sala-servidores-bastidores",
+    "encaje": "propia",
+    "alternativas": [
+     "servidores-seguridad",
+     "instituciones-ue"
+    ],
+    "faltaria": null
+   }
+  },
+  {
    "id": "rwaxyz-activos-tokenizados-bajan-suben-titulares",
    "propuestas": {
     "es": [
@@ -83,28 +113,6 @@
     "alternativas": [
      "real-sec-washington",
      "acciones-eeuu"
-    ],
-    "faltaria": null
-   }
-  },
-  {
-   "id": "midas-mtbill-redstone-settle-salida-inmediata",
-   "propuestas": {
-    "es": [],
-    "en": []
-   },
-   "elegido": {
-    "es": "mTBILL, letras de EE. UU. en token, suma otra salida rápida",
-    "en": "mTBILL, tokenised US T-bills, adds another quick exit"
-   },
-   "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
-   "heredado": "2026-12-03",
-   "foto": {
-    "clave": "real-tesoro-eeuu-fachada",
-    "encaje": "propia",
-    "alternativas": [
-     "fondos-liquidez",
-     "moneda-digital"
     ],
     "faltaria": null
    }
