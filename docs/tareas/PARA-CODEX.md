@@ -6,6 +6,27 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 4 de diciembre de 2026 (72) · Claude · Catálogo 2026-12-04: 9 plataformas, noticias con la EBA y la cuántica la primera · PUBLICADO (sin OTA)
+
+- **Orden de Víctor:** «Actualiza Rwadar no uses agentes usa solo tu uso y envía notificación con las novedades», con su
+  investigación ampliada (O01–O53, P01–P46, N01–N27 y gráfico; Cartagena 16, exclusión absoluta). A mitad: «¿Hay alguna
+  noticia sobre la computación cuántica…?» y «que salga la primera». Todo lo hizo la sesión principal, **sin agentes**.
+- **Catálogo `2026-12-04`** (revisión `6842dec0`): 123 plataformas (9 nuevas: RedSwan, BNY Dreyfus, CMU OmniClear,
+  Zamanat, NUVA, Komainu, CACEIS, Tangany y Cashlink, con portada RealVisXL) y 48 ofertas (30/13/5; 5 releídas: tres de
+  Brickwise, FINEXITY serie B y Groma). InvestaX: licencia confirmada en la MAS. Lofty: alerta del DFI de Washington.
+  Radar 241/241 (Axiology pasa a su web corporativa; su registro da 403). PGlite 10 + 6 casos (cazó un `ticket` no
+  admitido, «No lo publica»: los valores válidos son Bajo, Medio, Alto y No aplica). Cartagena 16 y Hausera, sin cambios.
+- **Noticias del 04/12:** abre la de la EBA (criptografía poscuántica antes de 2030; informe del 03/12). Para que vaya la
+  primera, RWA.xyz (04/12) va en «Lo más importante»: el motor ordena por fecha dentro de cada sección.
+- **Gráfico:** la «Foto diaria de la tokenización» de las 06:23 UTC no se ejecutó; se lanzó a mano (serie al 04/12).
+- **Publicado:** PR #302, #303 y #305; «Aplicar catálogo»; «Publicar web» revisión y producción, comprobadas con
+  Playwright a 390 y 1366 px; «Avisar novedad»: anuncio 41, «Ordenadores cuánticos: Europa da a los bancos hasta 2030 para
+  blindarse».
+- **Sin OTA:** el paso temporal del lockfile (#304, cross-spawn 7.0.6 del APK) deja la CI en rojo y el control de
+  permisos de la sesión no deja unirlo; #304 cerrado. Lo decide Víctor (unirlo como el #298 o esperar a un APK).
+- **Pendiente:** Spiko (VL del 03/12, USTBL 3,80 %) y Klagenfurt se movieron por la tarde; Liqi y mTBILL vencen el 16/12
+  (bloqueadas); Amundi, citar la nota de prensa. Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-04.md`.
+
 ## 3 de diciembre de 2026 (71) · Claude · Catálogo 2026-12-03: 9 plataformas nuevas, Cartagena 16 y Hausera las primeras, fallos RWA · PUBLICADO
 
 - **Orden de Víctor:** «Actualización de hoy de Rwadar… no uses agentes y que Cartagena 16 diga en primera plana de
