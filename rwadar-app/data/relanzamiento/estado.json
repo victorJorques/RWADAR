@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Radar sin puntos pisados: si no caben, las más recientes de cada sector (Víctor, 04/12).",
+  "nota": "Radar con la colocación de siempre, sin puntos pisados (Víctor, 04/12).",
   "revisionAprobada": {
-    "commit": "34d478812c6bc12dcae5a301d44d724f587a50c6",
-    "contenidoSha256": "sha256:9e6ac7c2e9c035c8d6b65006bbba596c7568137cfa1fe5bfb8efcfa7d35f53e9",
+    "commit": "098e84613b32921cf3f20cc3d80036df7931186c",
+    "contenidoSha256": "sha256:06dff7e768ba2c43128120b3596188e4406b5dfebe9d2864fa6203f025c721a0",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
