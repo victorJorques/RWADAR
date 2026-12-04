@@ -2145,14 +2145,16 @@ function radarInicioSvg(sin,rotulos){
   s+='<text class="ir-et" x="'+tx+'" y="'+y0+'" text-anchor="'+(der?'end':'start')+'" fill="'+CATMETA[c].c+'">'+
    lineas.map((l,k)=>'<tspan'+(cifra&&k===lineas.length-1?' class="'+claseN+'"':'')+' x="'+tx+'"'+(k?' dy="15"':'')+'>'+escHtml(l)+'</tspan>').join('')+'</text>';
  });
- s+='<g'+(quieto?' transform="rotate(-38 200 200)"':'')+'>'+
-  '<line x1="200" y1="200" x2="'+(CX+R)+'" y2="200" stroke="#25E39A" stroke-width="1.6" opacity=".85"/>'+
-  (quieto?'':'<animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="'+VUELTA+'s" repeatCount="indefinite"/>')+'</g>';
+ /* 04/12/2026 (Víctor: «mejora la fluidez y la animación general del radar»): el barrido y los ecos van con
+    animaciones CSS de transformación y opacidad (las mueve la tarjeta gráfica) en vez de SMIL, que
+    recalculaba el radio de cada eco en cada fotograma. Mismo dibujo y mismo ritmo (VUELTA). */
+ s+='<g'+(quieto?' transform="rotate(-38 200 200)"':' class="ir-barrido"')+'>'+
+  '<line x1="200" y1="200" x2="'+(CX+R)+'" y2="200" stroke="#25E39A" stroke-width="1.6" opacity=".85"/></g>';
  puntosRadar(CX,CY,R,13).forEach(({x,y,ang,col})=>{
-  const X=n1(x),Y=n1(y),t=((((ang%360)+360)%360)/360*VUELTA).toFixed(2);
-  if(!quieto)s+='<circle cx="'+X+'" cy="'+Y+'" r="5" fill="'+col+'" opacity="0">'+
-   '<animate attributeName="opacity" values=".8;0;0" keyTimes="0;.2;1" dur="'+VUELTA+'s" begin="'+t+'s" repeatCount="indefinite"/>'+
-   '<animate attributeName="r" values="5;15;15" keyTimes="0;.2;1" dur="'+VUELTA+'s" begin="'+t+'s" repeatCount="indefinite"/></circle>';
+  const X=n1(x),Y=n1(y);
+  /* El eco se enciende cuando pasa el barrido: su retardo sale del ángulo, en 72 pasos de 5°
+     (clases ir-eco-0 … ir-eco-71 de la hoja; la CSP no deja escribir el retardo en el elemento). */
+  if(!quieto)s+='<circle class="ir-eco ir-eco-'+(Math.round((((ang%360)+360)%360)/5)%72)+'" cx="'+X+'" cy="'+Y+'" r="5" fill="'+col+'"/>';
   s+='<circle cx="'+X+'" cy="'+Y+'" r="5.6" fill="'+col+'" stroke="#0B0A0A" stroke-width="1.6"/>';
  });
  /* En el centro, el hexágono de la marca. */
