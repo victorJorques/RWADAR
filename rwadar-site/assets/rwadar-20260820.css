@@ -183,9 +183,9 @@ body.locked{overflow:hidden}
 #radarHero{width:100%;height:auto;overflow:visible}
 .radar-anillo{fill:none;stroke:var(--senal);stroke-width:.7;opacity:.16}
 .radar-sector{stroke:var(--senal);stroke-width:.6;opacity:.10}
-.radar-borde{fill:none;stroke:var(--senal);stroke-width:1.1;opacity:.30}
+.radar-borde{fill:none;stroke:var(--senal);stroke-width:1.5;opacity:.62}
 .radar-centro{fill:var(--senal);opacity:.5}
-.radar-barrido{transform-origin:200px 200px;animation:girar 8s linear infinite}
+.radar-barrido{transform-origin:200px 200px;animation:girar 8s linear infinite;will-change:transform}
 .radar-et{font-family:var(--mono);font-size:8.5px;letter-spacing:.10em;text-transform:uppercase;
   fill:var(--tx-3);opacity:.72}
 .radar-tick{stroke:var(--senal);stroke-width:.7;opacity:.16}
@@ -1930,6 +1930,15 @@ Se dibujan de 34 px; con su margen invisible, 44 px de diana sin pisarse. */
 #movilPanelRadar .movil-radar-intro>*{grid-column:2;margin:0}
 /* Franja plegada: miniatura del radar (los mismos puntos), qué es y el marcador «0 €». */
 .movil-radar-mini{grid-column:1!important;grid-row:1/4;width:56px;height:56px;border-radius:var(--r-p);background:radial-gradient(circle,rgba(37,227,154,.12),transparent 70%)}
+/* Radar de Inicio (04/12/2026, Víctor: «marca un poco más la línea circular verde… y mejora la fluidez»).
+   El aro, con un grosor que no adelgaza al encoger el radar en el móvil. El barrido y los ecos, con
+   transformaciones CSS: van fluidos porque no se recalcula el dibujo en cada fotograma. */
+.inicio-radar .radar-borde{stroke-width:1.6px;vector-effect:non-scaling-stroke;opacity:.78}
+.ir-barrido{transform-origin:200px 200px;animation:girar 8s linear infinite;will-change:transform}
+.ir-eco{opacity:0;transform-box:fill-box;transform-origin:center;animation:irEco 8s linear infinite}
+@keyframes irEco{0%{opacity:.8;transform:scale(1);animation-timing-function:cubic-bezier(.22,.61,.36,1)}20%{opacity:0;transform:scale(3)}100%{opacity:0;transform:scale(3)}}
+.ir-eco-0{animation-delay:-8.000s}.ir-eco-1{animation-delay:-7.889s}.ir-eco-2{animation-delay:-7.778s}.ir-eco-3{animation-delay:-7.667s}.ir-eco-4{animation-delay:-7.556s}.ir-eco-5{animation-delay:-7.444s}.ir-eco-6{animation-delay:-7.333s}.ir-eco-7{animation-delay:-7.222s}.ir-eco-8{animation-delay:-7.111s}.ir-eco-9{animation-delay:-7.000s}.ir-eco-10{animation-delay:-6.889s}.ir-eco-11{animation-delay:-6.778s}.ir-eco-12{animation-delay:-6.667s}.ir-eco-13{animation-delay:-6.556s}.ir-eco-14{animation-delay:-6.444s}.ir-eco-15{animation-delay:-6.333s}.ir-eco-16{animation-delay:-6.222s}.ir-eco-17{animation-delay:-6.111s}.ir-eco-18{animation-delay:-6.000s}.ir-eco-19{animation-delay:-5.889s}.ir-eco-20{animation-delay:-5.778s}.ir-eco-21{animation-delay:-5.667s}.ir-eco-22{animation-delay:-5.556s}.ir-eco-23{animation-delay:-5.444s}.ir-eco-24{animation-delay:-5.333s}.ir-eco-25{animation-delay:-5.222s}.ir-eco-26{animation-delay:-5.111s}.ir-eco-27{animation-delay:-5.000s}.ir-eco-28{animation-delay:-4.889s}.ir-eco-29{animation-delay:-4.778s}.ir-eco-30{animation-delay:-4.667s}.ir-eco-31{animation-delay:-4.556s}.ir-eco-32{animation-delay:-4.444s}.ir-eco-33{animation-delay:-4.333s}.ir-eco-34{animation-delay:-4.222s}.ir-eco-35{animation-delay:-4.111s}.ir-eco-36{animation-delay:-4.000s}.ir-eco-37{animation-delay:-3.889s}.ir-eco-38{animation-delay:-3.778s}.ir-eco-39{animation-delay:-3.667s}.ir-eco-40{animation-delay:-3.556s}.ir-eco-41{animation-delay:-3.444s}.ir-eco-42{animation-delay:-3.333s}.ir-eco-43{animation-delay:-3.222s}.ir-eco-44{animation-delay:-3.111s}.ir-eco-45{animation-delay:-3.000s}.ir-eco-46{animation-delay:-2.889s}.ir-eco-47{animation-delay:-2.778s}.ir-eco-48{animation-delay:-2.667s}.ir-eco-49{animation-delay:-2.556s}.ir-eco-50{animation-delay:-2.444s}.ir-eco-51{animation-delay:-2.333s}.ir-eco-52{animation-delay:-2.222s}.ir-eco-53{animation-delay:-2.111s}.ir-eco-54{animation-delay:-2.000s}.ir-eco-55{animation-delay:-1.889s}.ir-eco-56{animation-delay:-1.778s}.ir-eco-57{animation-delay:-1.667s}.ir-eco-58{animation-delay:-1.556s}.ir-eco-59{animation-delay:-1.444s}.ir-eco-60{animation-delay:-1.333s}.ir-eco-61{animation-delay:-1.222s}.ir-eco-62{animation-delay:-1.111s}.ir-eco-63{animation-delay:-1.000s}.ir-eco-64{animation-delay:-0.889s}.ir-eco-65{animation-delay:-0.778s}.ir-eco-66{animation-delay:-0.667s}.ir-eco-67{animation-delay:-0.556s}.ir-eco-68{animation-delay:-0.444s}.ir-eco-69{animation-delay:-0.333s}.ir-eco-70{animation-delay:-0.222s}.ir-eco-71{animation-delay:-0.111s}
+@media (prefers-reduced-motion:reduce){.ir-barrido{animation:none}.ir-eco{display:none}}
 .movil-radar-mini .radar-anillo{stroke-width:4;opacity:.22}.movil-radar-mini .radar-borde{stroke-width:6;opacity:.45}
 .movil-radar-cero{color:var(--tx-2);font-size:.75rem;line-height:1.4}
 .movil-radar-cero b{color:var(--oro,#F2B23C);font-variant-numeric:tabular-nums}

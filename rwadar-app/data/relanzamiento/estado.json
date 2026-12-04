@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Radar con la colocación de siempre, sin puntos pisados (Víctor, 04/12).",
+  "nota": "Radar: aro más marcado y animación CSS más fluida (Víctor, 04/12).",
   "revisionAprobada": {
-    "commit": "098e84613b32921cf3f20cc3d80036df7931186c",
-    "contenidoSha256": "sha256:06dff7e768ba2c43128120b3596188e4406b5dfebe9d2864fa6203f025c721a0",
+    "commit": "19c460f490041e217cd2fb1bc97d9cda5915e241",
+    "contenidoSha256": "sha256:f4547a4c518e56421e53f38aeeb397d8b4c85fc3b8fc5b76ee63b2f48de27010",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
