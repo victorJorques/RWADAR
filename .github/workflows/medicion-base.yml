@@ -181,6 +181,9 @@ jobs:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
         run: |
           set -euo pipefail
+          # También en el registro del flujo (Víctor, 04/12/2026: «hazlo»): el
+          # resumen no se puede leer por la API y así Claude puede dar las cifras.
+          # Solo sumas por día, sin datos de personas, en una sesión de solo lectura.
           {
             echo "## Medición · Cartagena 16"
             echo
@@ -189,4 +192,8 @@ jobs:
             echo '```'
             psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -P pager=off -c "begin transaction read only; select accion, variante, sum(n) as total from rwadar_medicion.recuentos where campana = 'cartagena16' group by accion, variante order by accion, variante; select dia, accion, variante, detalle, n from rwadar_medicion.recuentos where campana = 'cartagena16' order by dia, accion, variante, detalle; rollback;"
             echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+          CSV="$RUNNER_TEMP/cartagena16.csv"
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -q --csv -c "begin transaction read only;" -c "select dia, variante, accion, detalle, n from rwadar_medicion.recuentos where campana = 'cartagena16' order by dia, accion, variante, detalle;" -c "rollback;" > "$CSV"
+          echo
+          node rwadar-app/informe-medicion.mjs "$CSV" --nombre "Cartagena 16" | tee -a "$GITHUB_STEP_SUMMARY"

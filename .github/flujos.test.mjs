@@ -636,6 +636,8 @@ test('medicion-base.yml: acciones fijas de la 40, solo desde main, en la cola de
   assert.ok(copia > 0 && aplicar > copia, 'la copia, antes de aplicar');
   assert.doesNotMatch(sinComentarios(flujo), /inputs\.(archivo|sql|fichero)/, 'no se puede pasar un archivo cualquiera');
   assert.match(flujo, /begin transaction read only; select accion, variante, sum\(n\)/, 'el informe solo lee');
+  assert.match(flujo, /-q --csv -c "begin transaction read only;" -c "select dia, variante, accion, detalle, n from rwadar_medicion\.recuentos where campana = 'cartagena16'[^"]*" -c "rollback;"/, 'el informe en llano también solo lee');
+  assert.match(flujo, /node rwadar-app\/informe-medicion\.mjs "\$CSV" --nombre "Cartagena 16" \| tee -a "\$GITHUB_STEP_SUMMARY"/, 'las cifras salen también en el registro');
 });
 
 /* ---------- ensayo de restauración ---------- */
