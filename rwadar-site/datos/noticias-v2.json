@@ -4,28 +4,28 @@
  "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
  "noticias": [
   {
-   "id": "rwaxyz-activos-tokenizados-bajan-suben-titulares",
-   "fecha": "2026-12-04",
+   "id": "eba-bancos-criptografia-poscuantica-2030",
+   "fecha": "2026-12-03",
    "seccion": "hoy",
-   "categoria": "mercado",
-   "ambito": "Mundo",
-   "titulo": "Menos valor en los activos en token, pero más titulares",
-   "resumen": "Según RWA.xyz, a 04/12 los activos reales tokenizados que se pueden mover entre carteras suman 41.690 millones de dólares, un 2,46 % menos que hace 30 días. Los titulares suben un 6,61 %, hasta 6.022.492. Ethereum sigue en cabeza (14.277 millones), por delante de BNB Chain y Solana.",
-   "porQueImporta": "La bajada puede deberse a precios o a cambios en lo que cuenta el agregador, no solo a salidas de dinero. Y los titulares son carteras, no personas: una misma persona puede tener varias.",
+   "categoria": "regulacion",
+   "ambito": "UE",
+   "titulo": "La banca europea, a blindarse ante el ordenador cuántico",
+   "resumen": "La Autoridad Bancaria Europea (EBA) avisó el 03/12 de que un ordenador cuántico lo bastante potente podría romper la criptografía que hoy protege comunicaciones y firmas digitales. Pide a los bancos pasarse a la criptografía poscuántica: antes de 2030 en los usos de riesgo alto y de 2035 en los de riesgo medio.",
+   "porQueImporta": "Los activos tokenizados también dependen de firmas digitales. La EBA no habla de un peligro inmediato: da plazos para prepararse. El mismo informe dice que el 28 % de los bancos europeos espera ofrecer depósitos tokenizados.",
    "en": {
-    "titulo": "Tokenised asset value dips, but holders keep rising",
-    "resumen": "According to RWA.xyz, as of 04/12 tokenised real-world assets that can move between wallets total $41.69 billion, 2.46% less than 30 days ago. Holders rose 6.61% to 6,022,492. Ethereum is still in the lead ($14.28bn), ahead of BNB Chain and Solana.",
-    "porQueImporta": "The fall may reflect prices or changes in what the aggregator counts, not only money leaving. And holders are wallets, not people: one person can have several.",
-    "tituloInformativo": "RWA.xyz: distributed tokenised assets total $41.69bn as of 04/12 (-2.46% in 30 days); holders +6.61%"
+    "titulo": "European banks told to shield up against quantum computers",
+    "resumen": "The European Banking Authority (EBA) warned on 03/12 that a powerful enough quantum computer could break the cryptography that protects communications and digital signatures today. It asks banks to move to post-quantum cryptography: by 2030 for high-risk uses and by 2035 for medium-risk ones.",
+    "porQueImporta": "Tokenised assets also rely on digital signatures. The EBA does not speak of an immediate danger: it sets deadlines to prepare. The same report says 28% of European banks expect to offer tokenised deposits.",
+    "tituloInformativo": "EBA innovation trends factsheet (03/12): banks should prepare the move to post-quantum cryptography by 2030 for high-risk uses"
    },
    "fuente": {
-    "nombre": "RWA.xyz, panel de redes de activos reales tokenizados (datos a 04/12/2026)",
-    "url": "https://app.rwa.xyz/networks",
-    "tipo": "empresa"
+    "nombre": "Autoridad Bancaria Europea (EBA), «EBA innovation trends factsheet 2026» (03/12/2026)",
+    "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf",
+    "tipo": "regulador"
    },
    "consultadaEl": "2026-12-04",
-   "tituloInformativo": "RWA.xyz: los activos tokenizados distribuidos suman 41.690 millones de dólares a 04/12 (−2,46 % en 30 días); titulares, +6,61 %",
-   "imagen": "real-pantalla-cotizaciones-grafico"
+   "tituloInformativo": "La EBA (03/12) pide a los bancos preparar el paso a la criptografía poscuántica antes de 2030 en los usos de riesgo alto",
+   "imagen": "real-sala-servidores-bastidores"
   },
   {
    "id": "obligate-supera-1000-millones-emitidos",
@@ -52,6 +52,30 @@
    "imagen": "red-europea"
   },
   {
+   "id": "rwaxyz-activos-tokenizados-bajan-suben-titulares",
+   "fecha": "2026-12-04",
+   "seccion": "importante",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "Menos valor en los activos en token, pero más titulares",
+   "resumen": "Según RWA.xyz, a 04/12 los activos reales tokenizados que se pueden mover entre carteras suman 41.690 millones de dólares, un 2,46 % menos que hace 30 días. Los titulares suben un 6,61 %, hasta 6.022.492. Ethereum sigue en cabeza (14.277 millones), por delante de BNB Chain y Solana.",
+   "porQueImporta": "La bajada puede deberse a precios o a cambios en lo que cuenta el agregador, no solo a salidas de dinero. Y los titulares son carteras, no personas: una misma persona puede tener varias.",
+   "en": {
+    "titulo": "Tokenised asset value dips, but holders keep rising",
+    "resumen": "According to RWA.xyz, as of 04/12 tokenised real-world assets that can move between wallets total $41.69 billion, 2.46% less than 30 days ago. Holders rose 6.61% to 6,022,492. Ethereum is still in the lead ($14.28bn), ahead of BNB Chain and Solana.",
+    "porQueImporta": "The fall may reflect prices or changes in what the aggregator counts, not only money leaving. And holders are wallets, not people: one person can have several.",
+    "tituloInformativo": "RWA.xyz: distributed tokenised assets total $41.69bn as of 04/12 (-2.46% in 30 days); holders +6.61%"
+   },
+   "fuente": {
+    "nombre": "RWA.xyz, panel de redes de activos reales tokenizados (datos a 04/12/2026)",
+    "url": "https://app.rwa.xyz/networks",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-04",
+   "tituloInformativo": "RWA.xyz: los activos tokenizados distribuidos suman 41.690 millones de dólares a 04/12 (−2,46 % en 30 días); titulares, +6,61 %",
+   "imagen": "real-pantalla-cotizaciones-grafico"
+  },
+  {
    "id": "alpaca-finra-custodia-acciones-tokenizadas",
    "fecha": "2026-12-02",
    "seccion": "importante",
@@ -74,30 +98,6 @@
    "consultadaEl": "2026-12-04",
    "tituloInformativo": "FINRA aprueba que Alpaca Clearing custodie, compense y negocie valores digitales, incluidas las acciones tokenizadas",
    "imagen": "real-bolsa-nueva-york-fachada"
-  },
-  {
-   "id": "midas-mtbill-redstone-settle-salida-inmediata",
-   "fecha": "2026-12-01",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "mTBILL, letras de EE. UU. en token, suma otra salida rápida",
-   "resumen": "Midas añade Settle, de RedStone, como otra forma de vender al momento mTBILL, su token de letras del Tesoro de EE. UU.: en una sola operación en Ethereum, sin KYC y no para personas de EE. UU. Un proveedor de liquidez se queda el token y lo reembolsa en hasta dos días hábiles.",
-   "porQueImporta": "Más salidas reducen la dependencia de un único fondo de liquidez, pero cada fondo es limitado: si muchos venden a la vez, algunos tendrán que esperar al reembolso normal.",
-   "en": {
-    "titulo": "mTBILL, tokenised US T-bills, adds another quick exit",
-    "resumen": "Midas adds RedStone’s Settle as another way to sell mTBILL, its tokenised US Treasury bill product, instantly: in a single transaction on Ethereum, without KYC and not for US persons. A liquidity provider takes the token and redeems it in up to two business days.",
-    "porQueImporta": "More exits reduce reliance on a single liquidity pool, but every pool is finite: if many sell at once, some will have to wait for the standard redemption.",
-    "tituloInformativo": "Midas adds RedStone Settle as an instant redemption option for its tokenised US Treasury bill product mTBILL"
-   },
-   "fuente": {
-    "nombre": "RedStone, artículo del 01/12/2026 sobre Settle para el reembolso inmediato de mTBILL",
-    "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-04",
-   "tituloInformativo": "Midas añade RedStone Settle como vía de reembolso inmediato de mTBILL, su token de letras del Tesoro de EE. UU.",
-   "imagen": "real-tesoro-eeuu-fachada"
   },
   {
    "id": "yapi-kredi-bono-verde-digital-ifc",

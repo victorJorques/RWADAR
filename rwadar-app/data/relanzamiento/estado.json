@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-04 (revisión 6842dec0): investigación ampliada del 04/12, 9 plataformas, 5 ofertas releídas, noticias del 04/12. Cartagena 16 y Hausera sin cambios.",
+  "nota": "Noticias del 04/12 con la EBA y la criptografía poscuántica la primera (petición de Víctor). Catálogo 2026-12-04 sin cambios.",
   "revisionAprobada": {
-    "commit": "d22b9cffab2aa9bb8033a14f6325202b5382677f",
-    "contenidoSha256": "sha256:6fb90402b8b04915466ba1965959abbea9f9eafc245e4b2f3afeba0bc7015fdc",
+    "commit": "3fa383fcb6265767ec93309817652821882f8638",
+    "contenidoSha256": "sha256:18dad24fa2c32ea26f1be752089655c495684db4ca955f698133e9e55defa9ea",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
