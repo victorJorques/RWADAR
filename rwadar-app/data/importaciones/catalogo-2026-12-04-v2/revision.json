@@ -1,0 +1,49 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "6842dec0-adf8-a554-0035-9b69efc425e5",
+  "hash": "6842dec0adf8a55400359b69efc425e567496883cb5cbb787752d3936f83d186",
+  "revisionAnterior": "e948f56c-1240-c5f9-32c6-e03d2dcba7a8",
+  "hashRevisionAnterior": "e948f56c1240c5f932c6e03d2dcba7a854c714aafe8758b8c0289ac27ce065ed",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-04-v2/lectura-publica/",
+  "etiqueta": "2026-12-04",
+  "fechaRadar": "2026-12-04",
+  "revisionDocumental": "2026-12-04",
+  "plataformas": 123,
+  "ofertas": 48,
+  "colecciones": {
+    "principales": 30,
+    "secundario": 13,
+    "en_camino": 5
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-08",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [
+    "redswan",
+    "bny-dreyfus",
+    "cmu-omniclear",
+    "zamanat",
+    "nuva",
+    "komainu",
+    "caceis",
+    "tangany",
+    "cashlink"
+  ],
+  "ofertasReleidas": [
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+    "randhartingergasse-9-viena",
+    "vivienda-schwarzer-weg-18-graz",
+    "finexity-bono-2026-2030-serie-b",
+    "groma-real-estate-trust"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

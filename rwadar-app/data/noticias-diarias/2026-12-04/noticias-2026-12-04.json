@@ -1,0 +1,199 @@
+{
+ "version": 1,
+ "actualizadoEl": "2026-12-04",
+ "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
+ "noticias": [
+  {
+   "id": "rwaxyz-activos-tokenizados-bajan-suben-titulares",
+   "fecha": "2026-12-04",
+   "seccion": "hoy",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "Menos valor en los activos en token, pero más titulares",
+   "resumen": "Según RWA.xyz, a 04/12 los activos reales tokenizados que se pueden mover entre carteras suman 41.690 millones de dólares, un 2,46 % menos que hace 30 días. Los titulares suben un 6,61 %, hasta 6.022.492. Ethereum sigue en cabeza (14.277 millones), por delante de BNB Chain y Solana.",
+   "porQueImporta": "La bajada puede deberse a precios o a cambios en lo que cuenta el agregador, no solo a salidas de dinero. Y los titulares son carteras, no personas: una misma persona puede tener varias.",
+   "en": {
+    "titulo": "Tokenised asset value dips, but holders keep rising",
+    "resumen": "According to RWA.xyz, as of 04/12 tokenised real-world assets that can move between wallets total $41.69 billion, 2.46% less than 30 days ago. Holders rose 6.61% to 6,022,492. Ethereum is still in the lead ($14.28bn), ahead of BNB Chain and Solana.",
+    "porQueImporta": "The fall may reflect prices or changes in what the aggregator counts, not only money leaving. And holders are wallets, not people: one person can have several.",
+    "tituloInformativo": "RWA.xyz: distributed tokenised assets total $41.69bn as of 04/12 (-2.46% in 30 days); holders +6.61%"
+   },
+   "fuente": {
+    "nombre": "RWA.xyz, panel de redes de activos reales tokenizados (datos a 04/12/2026)",
+    "url": "https://app.rwa.xyz/networks",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-04",
+   "tituloInformativo": "RWA.xyz: los activos tokenizados distribuidos suman 41.690 millones de dólares a 04/12 (−2,46 % en 30 días); titulares, +6,61 %",
+   "imagen": "real-pantalla-cotizaciones-grafico"
+  },
+  {
+   "id": "obligate-supera-1000-millones-emitidos",
+   "fecha": "2026-12-03",
+   "seccion": "hoy",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "Obligate pasa de 1.000 millones en bonos digitales emitidos",
+   "resumen": "Obligate, la plataforma suiza de bonos y pagarés digitales (eNotes) para empresas e inversores profesionales, anunció el 03/12 que ha superado los 1.000 millones de dólares de volumen en su plataforma. Su portada dice que se han emitido en ella más de 1.000 millones.",
+   "porQueImporta": "Es una cifra acumulada desde el inicio y la da la propia empresa: no es lo que hay invertido hoy ni dice cómo van esos bonos. Obligate está en el radar de RWAdar.",
+   "en": {
+    "titulo": "Obligate passes 1 billion in digital bonds issued",
+    "resumen": "Obligate, the Swiss platform for digital bonds and notes (eNotes) for companies and professional investors, announced on 03/12 that it has passed $1 billion in platform volume. Its home page says more than 1 billion has been issued on it.",
+    "porQueImporta": "It is a cumulative figure since launch and comes from the company itself: it is not what is invested today and says nothing about how those bonds are doing. Obligate is on the RWAdar radar.",
+    "tituloInformativo": "Obligate says it passed $1 billion in platform volume on 03/12"
+   },
+   "fuente": {
+    "nombre": "Obligate, portada (anuncio del 03/12/2026: «Obligate Surpasses $1 Billion in Platform Volume»)",
+    "url": "https://www.obligate.com/",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-04",
+   "tituloInformativo": "Obligate anuncia el 03/12 que supera los 1.000 millones de dólares de volumen en su plataforma",
+   "imagen": "red-europea"
+  },
+  {
+   "id": "alpaca-finra-custodia-acciones-tokenizadas",
+   "fecha": "2026-12-02",
+   "seccion": "importante",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "El bróker del 90 % de las acciones en token, con sí de FINRA",
+   "resumen": "Alpaca, bróker estadounidense que custodia las acciones que respaldan más del 90 % de las acciones tokenizadas (de emisores como Ondo, xStocks o Binance), anuncia el 02/12 que FINRA le permite custodiar, compensar y negociar también los propios valores en token, dentro de su sociedad de valores regulada.",
+   "porQueImporta": "Hasta ahora guardaba la acción de verdad y el token estaba en otro sitio. Dice que sus más de 300 brókeres asociados podrán ofrecer acciones tokenizadas a sus clientes, según las normas de cada país; no da fechas ni lista de países.",
+   "en": {
+    "titulo": "The broker behind 90% of tokenised stocks gets FINRA nod",
+    "resumen": "Alpaca, a US broker that holds the shares backing more than 90% of tokenised stocks (from issuers such as Ondo, xStocks or Binance), announces on 02/12 that FINRA allows it to hold, clear and trade the tokenised securities themselves too, within its regulated broker-dealer.",
+    "porQueImporta": "Until now it held the real share while the token sat elsewhere. It says its more than 300 partner brokers will be able to offer tokenised stocks to their clients, subject to each country’s rules; it gives no dates or list of countries.",
+    "tituloInformativo": "FINRA approves Alpaca Clearing’s application to custody, clear and trade digital asset securities, including tokenised stocks"
+   },
+   "fuente": {
+    "nombre": "Alpaca, comunicado del 02/12/2026 sobre la aprobación de FINRA para custodiar y compensar valores digitales",
+    "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-04",
+   "tituloInformativo": "FINRA aprueba que Alpaca Clearing custodie, compense y negocie valores digitales, incluidas las acciones tokenizadas",
+   "imagen": "real-bolsa-nueva-york-fachada"
+  },
+  {
+   "id": "midas-mtbill-redstone-settle-salida-inmediata",
+   "fecha": "2026-12-01",
+   "seccion": "importante",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "mTBILL, letras de EE. UU. en token, suma otra salida rápida",
+   "resumen": "Midas añade Settle, de RedStone, como otra forma de vender al momento mTBILL, su token de letras del Tesoro de EE. UU.: en una sola operación en Ethereum, sin KYC y no para personas de EE. UU. Un proveedor de liquidez se queda el token y lo reembolsa en hasta dos días hábiles.",
+   "porQueImporta": "Más salidas reducen la dependencia de un único fondo de liquidez, pero cada fondo es limitado: si muchos venden a la vez, algunos tendrán que esperar al reembolso normal.",
+   "en": {
+    "titulo": "mTBILL, tokenised US T-bills, adds another quick exit",
+    "resumen": "Midas adds RedStone’s Settle as another way to sell mTBILL, its tokenised US Treasury bill product, instantly: in a single transaction on Ethereum, without KYC and not for US persons. A liquidity provider takes the token and redeems it in up to two business days.",
+    "porQueImporta": "More exits reduce reliance on a single liquidity pool, but every pool is finite: if many sell at once, some will have to wait for the standard redemption.",
+    "tituloInformativo": "Midas adds RedStone Settle as an instant redemption option for its tokenised US Treasury bill product mTBILL"
+   },
+   "fuente": {
+    "nombre": "RedStone, artículo del 01/12/2026 sobre Settle para el reembolso inmediato de mTBILL",
+    "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-04",
+   "tituloInformativo": "Midas añade RedStone Settle como vía de reembolso inmediato de mTBILL, su token de letras del Tesoro de EE. UU.",
+   "imagen": "real-tesoro-eeuu-fachada"
+  },
+  {
+   "id": "yapi-kredi-bono-verde-digital-ifc",
+   "fecha": "2026-11-26",
+   "seccion": "importante",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "Turquía estrena su primer bono verde digital: 100 millones",
+   "resumen": "Yapı Kredi, banco turco, emitió un bono verde nativo digital de 100 millones de dólares, el primero de Turquía, en la infraestructura de registro distribuido de Euroclear. Lo compró IFC, del Grupo Banco Mundial; se emitió y liquidó el mismo día y financiará energía solar, eólica y eficiencia, entre otros.",
+   "porQueImporta": "Muestra que los bonos digitales ya se usan en mercados emergentes. Pero no se ofreció al público: lo compró un inversor institucional.",
+   "en": {
+    "titulo": "Türkiye debuts its first green digital bond: 100 million",
+    "resumen": "Yapı Kredi, a Turkish bank, issued a $100 million green digitally native note, Türkiye's first, on Euroclear's distributed ledger infrastructure. It was bought by IFC, part of the World Bank Group; it was issued and settled on the same day and will finance solar, wind and efficiency, among others.",
+    "porQueImporta": "It shows digital bonds are already used in emerging markets. But it was not offered to the public: an institutional investor bought it.",
+    "tituloInformativo": "Yapı Kredi completes Türkiye's first green digitally native note, $100 million, with IFC as purchaser (26/11)"
+   },
+   "fuente": {
+    "nombre": "Yapı Kredi, relación con inversores: «Pioneering step in Türkiye's Capital markets» (26/11/2026)",
+    "url": "https://yapikrediinvestorrelations.com/en/publications/detail/Pioneering-step-in-Turkiyes-Capital-markets/899/2852/0",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-04",
+   "tituloInformativo": "Yapı Kredi completa el primer bono verde nativo digital de Turquía, de 100 millones de dólares, con IFC como comprador (26/11)",
+   "imagen": "pagares-deuda"
+  },
+  {
+   "id": "hkma-cmu-dap-plataforma-bonos-digitales",
+   "fecha": "2026-11-25",
+   "seccion": "importante",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "Hong Kong lanza su plataforma oficial para bonos digitales",
+   "resumen": "La Autoridad Monetaria de Hong Kong (HKMA) lanzó el 25/11 CMU DAP, plataforma de su depositario central para emitir, liquidar y pagar cupones de deuda digital y tokenizar bonos tradicionales, con entrega contra pago en cadena. Más adelante quiere sumar fondos, otros activos reales y depósitos tokenizados.",
+   "porQueImporta": "Es infraestructura para bancos e instituciones, no un producto para particulares. Pero que un banco central tenga su propia vía en cadena para bonos acerca la deuda tokenizada al mercado de siempre.",
+   "en": {
+    "titulo": "Hong Kong launches its official digital bond platform",
+    "resumen": "The Hong Kong Monetary Authority (HKMA) launched CMU DAP on 25/11, a platform of its central depository to issue, settle and pay coupons on digital debt and to tokenise traditional bonds, with on-chain delivery versus payment. Later it plans to add funds, other real-world assets and tokenised deposits.",
+    "porQueImporta": "It is infrastructure for banks and institutions, not a product for individuals. But a central bank having its own on-chain route for bonds brings tokenised debt closer to the mainstream market.",
+    "tituloInformativo": "HKMA announces the official launch of the CMU Digital Asset Platform on 25/11"
+   },
+   "fuente": {
+    "nombre": "Autoridad Monetaria de Hong Kong (HKMA), comunicado del 25/11/2026: «Launch of CMU Digital Asset Platform»",
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
+    "tipo": "regulador"
+   },
+   "consultadaEl": "2026-12-04",
+   "tituloInformativo": "La HKMA anuncia el 25/11 el lanzamiento oficial de CMU Digital Asset Platform",
+   "imagen": "bonos-emision"
+  },
+  {
+   "id": "bce-valores-tokenizados-garantia-2027",
+   "fecha": "2026-11-23",
+   "seccion": "importante",
+   "categoria": "regulacion",
+   "ambito": "UE",
+   "titulo": "El BCE aceptará ciertos valores tokenizados en garantía",
+   "resumen": "El BCE ha aprobado que ciertos valores negociables emitidos en plataformas autorizadas bajo el régimen piloto DLT de la UE puedan servir de garantía en operaciones de crédito del Eurosistema. La aplicación está prevista para junio de 2027.",
+   "porQueImporta": "Las entidades que se financian con el Eurosistema podrán aportar esos valores como respaldo si cumplen los criterios habituales y los requisitos específicos. El sistema de liquidación tendrá que ofrecer acceso a TARGET2-Securities.",
+   "en": {
+    "titulo": "ECB to accept some tokenised securities as collateral",
+    "resumen": "The ECB has approved the use of certain marketable securities issued on platforms authorised under the EU DLT Pilot Regime as collateral in Eurosystem credit operations. Implementation is planned for June 2027.",
+    "porQueImporta": "Institutions borrowing from the Eurosystem will be able to pledge those securities if they meet standard and specific requirements. Their settlement system must offer settlement in TARGET2-Securities.",
+    "tituloInformativo": "The ECB expands eligible Eurosystem collateral to certain marketable securities issued on authorised DLT platforms"
+   },
+   "fuente": {
+    "nombre": "Banco Central Europeo, comunicado del 23/11/2026 sobre activos basados en DLT como garantía",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+    "tipo": "regulador"
+   },
+   "consultadaEl": "2026-12-04",
+   "tituloInformativo": "El BCE amplía las garantías admisibles del Eurosistema a ciertos valores negociables emitidos en plataformas DLT autorizadas",
+   "imagen": "real-bce-francfort"
+  },
+  {
+   "id": "lofty-cargos-regulador-washington",
+   "fecha": "2026-11-13",
+   "seccion": "importante",
+   "categoria": "riesgo",
+   "ambito": "Mundo",
+   "titulo": "El regulador de Washington presenta cargos contra Lofty",
+   "resumen": "El regulador financiero del estado de Washington (EE. UU.) presentó el 13/11 un pliego de cargos contra Lofty AI, la plataforma de inmuebles en token. Le acusa de vender desde 2021, sin registrarlas, participaciones inmobiliarias por 1,2 millones de dólares a al menos 7 inversores del estado. Pide cese y multa.",
+   "porQueImporta": "Es una acusación, no una resolución firme: Lofty puede pedir una vista. Si tienes participaciones en Lofty, sigue el expediente; RWAdar lo ha añadido como alerta en su ficha del radar.",
+   "en": {
+    "titulo": "Washington regulator files charges against Lofty",
+    "resumen": "Washington State's (US) financial regulator filed a statement of charges on 13/11 against Lofty AI, the tokenised real estate platform. It alleges that since 2021 it sold unregistered interests in real estate companies worth $1.2 million to at least 7 investors in the state. It seeks a cease and desist order and fines.",
+    "porQueImporta": "It is an allegation, not a final ruling: Lofty can request a hearing. If you hold interests in Lofty, follow the case; RWAdar has added it as an alert to its radar entry.",
+    "tituloInformativo": "Washington DFI files a statement of charges against Lofty AI, Inc. on 13/11 over unregistered sales"
+   },
+   "fuente": {
+    "nombre": "Departamento de Instituciones Financieras de Washington (DFI): Lofty AI, Inc. – Statement of Charges – S-22-3480-26-SC01",
+    "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+    "tipo": "regulador"
+   },
+   "consultadaEl": "2026-12-04",
+   "tituloInformativo": "El DFI de Washington presenta el 13/11 un pliego de cargos contra Lofty AI, Inc. por ventas sin registrar",
+   "imagen": "documentos-consulta"
+  }
+ ]
+}

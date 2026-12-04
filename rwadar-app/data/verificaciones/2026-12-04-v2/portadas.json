@@ -1,0 +1,77 @@
+{
+ "nota": "Portadas de las 9 plataformas nuevas de la entrega 2026-12-04: representación editorial generada con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (1024×1024, mismo estilo realista y sin texto).",
+ "portadas": [
+  {
+   "empresa": "RedSwan",
+   "maestro": "redswan.webp",
+   "semilla": 2201,
+   "descripcionVisual": "Hotel boutique frente al mar en la costa de California a media tarde, por el mercado de inmuebles comerciales; no es un inmueble suyo.",
+   "prompt": "small boutique hotel building facing the Pacific Ocean on the California coast in afternoon light, balconies and palm trees, no signs or logos, no people",
+   "paginaReferencia": "https://redswan.io/"
+  },
+  {
+   "empresa": "BNY Dreyfus (BCLXX)",
+   "maestro": "bny-dreyfus.webp",
+   "semilla": 2219,
+   "descripcionVisual": "El bajo Manhattan visto desde el East River al amanecer, por el fondo monetario de BNY en Nueva York; no es su sede.",
+   "prompt": "Lower Manhattan skyline seen across the calm East River at dawn, soft pastel light, still water reflections, no signs or logos, no people, no boats",
+   "paginaReferencia": "https://www.dreyfus.com/products/mm/fund/bny-dreyfus-on-chain-liquidity-fund.html"
+  },
+  {
+   "empresa": "CMU OmniClear (CMU DAP)",
+   "maestro": "cmu-omniclear.webp",
+   "semilla": 2221,
+   "descripcionVisual": "Rascacielos de Central, en Hong Kong, vistos desde el puerto de Victoria al amanecer, por la plataforma de la Autoridad Monetaria; no es su sede.",
+   "prompt": "skyscrapers of Central Hong Kong seen across Victoria Harbour at dawn, calm water, soft light, no signs or logos, no people, no boats with text",
+   "paginaReferencia": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/"
+  },
+  {
+   "empresa": "Zamanat",
+   "maestro": "zamanat.webp",
+   "semilla": 2231,
+   "descripcionVisual": "Naves y talleres de pequeñas empresas en un polígono del Golfo a última hora de la tarde, por el crédito a pymes; no son empresas suyas.",
+   "prompt": "row of small business warehouses and workshops in an industrial area in the Gulf region at late afternoon, desert light, closed shutters, no signs or logos, no people",
+   "paginaReferencia": "https://www.zamanathq.com/zamanat-news/zamanat-fund-launch"
+  },
+  {
+   "empresa": "NUVA",
+   "maestro": "nuva.webp",
+   "semilla": 2241,
+   "descripcionVisual": "Casas unifamiliares de un barrio residencial de EE. UU. por la mañana, por los préstamos sobre viviendas de sus bóvedas; no son casas concretas suyas.",
+   "prompt": "row of single family houses with front lawns on a quiet suburban street in the United States in morning light, no signs, no people, no cars with plates",
+   "paginaReferencia": "https://nuva.finance/"
+  },
+  {
+   "empresa": "Komainu",
+   "maestro": "komainu.webp",
+   "semilla": 2251,
+   "descripcionVisual": "Puerto de Saint Helier, en Jersey, con la marea baja y luz suave, por el custodio con licencia de Jersey; no es su sede.",
+   "prompt": "harbour of Saint Helier in Jersey at low tide with granite stone buildings, soft light, no signs or logos, no people",
+   "paginaReferencia": "https://www.komainu.com/about"
+  },
+  {
+   "empresa": "CACEIS",
+   "maestro": "caceis.webp",
+   "semilla": 2261,
+   "descripcionVisual": "Edificios de oficinas de La Défense, en París, bajo un cielo nublado, por el banco depositario de Crédit Agricole; no es su sede.",
+   "prompt": "modern office towers of La Defense business district in Paris under a soft overcast sky, wide empty esplanade, no signs or logos, no people",
+   "paginaReferencia": "https://www.caceis.com/who-we-are/"
+  },
+  {
+   "empresa": "Tangany",
+   "maestro": "tangany.webp",
+   "semilla": 2271,
+   "descripcionVisual": "Edificios de una calle de Múnich con luz de mañana, por el custodio de Múnich; no es su sede.",
+   "prompt": "classic stone buildings along a wide street in Munich in clear morning light, empty pavement, no signs or logos, no people",
+   "paginaReferencia": "https://www.tangany.com/imprint"
+  },
+  {
+   "empresa": "Cashlink",
+   "maestro": "cashlink.webp",
+   "semilla": 2281,
+   "descripcionVisual": "Rascacielos de Fráncfort junto al río Meno al amanecer, por el registro de valores electrónicos de Fráncfort; no es su sede.",
+   "prompt": "Frankfurt skyline with skyscrapers by the river Main at sunrise, calm water, no signs or logos, no people",
+   "paginaReferencia": "https://cashlink.de/en/imprint"
+  }
+ ]
+}

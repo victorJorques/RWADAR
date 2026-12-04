@@ -1,0 +1,65 @@
+Skip to main content
+	Contact Us 繁 简     
+News and Media
+Smart Consumers
+Data, Publications and Research
+Regulatory Resources
+Key Functions
+About Us
+Home / News and Media / Press Releases
+Press Releases
+25 Nov 2026
+Launch of CMU Digital Asset Platform
+
+The Hong Kong Monetary Authority (HKMA) announced today (25 November) the official launch of CMU Digital Asset Platform (CMU DAP). Developed and operated by CMU OmniClear Limited (CMU OmniClear) on behalf of the HKMA, this distributed ledger technology (DLT)-based platform of the Central Moneymarkets Unit (CMU) represents a major milestone in advancing the digital landscape of Hong Kong’s financial market.
+
+Financial market infrastructure serves as the backbone of capital markets. The launch of CMU DAP demonstrates the HKMA’s commitment to elevating existing financial market infrastructure to enhance settlement efficiency and reduce operational costs. This initiative aligns with the strategic objectives outlined in Hong Kong’s Roadmap for the Development of Fixed Income and Currency (FIC) Markets, which advocates for next-generation infrastructure to drive market innovation.
+
+CMU DAP not only facilitates a paperless process spanning debt securities primary issuance, clearing and settlement of secondary transactions, coupon payment and redemption at maturity, but also supports the tokenisation of traditional debt securities to bridge digital finance and traditional finance. Adopting an atomic Delivery versus Payment (DvP) on-chain settlement model, CMU DAP has direct interfaces with the Real Time Gross Settlement (RTGS) systems and central bank digital currencies (CBDC), and supports 24-hour settlement in multi-currencies using cash tokens, significantly enhancing market liquidity, operational efficiency and flexibility.
+
+Building on the solid foundation of CMU DAP, CMU OmniClear has formulated a strategic roadmap for future development. In collaboration with market participants, CMU OmniClear will explore opportunities to expand CMU DAP’s coverage from debt securities to additional asset classes, such as funds and real-world assets, and to integrate CMU DAP with other DLT platforms and wider payment instruments, including tokenised deposits and regulated stablecoins, with the aim of fostering a vibrant digital financial ecosystem.
+
+Mr [nombre retirado], Chief Executive of the HKMA and Chairperson of the Board of Directors of CMU OmniClear Holdings Limited, said, “Through CMU DAP, we are unlocking the transformative power of DLT to push the boundaries of financial innovation. CMU OmniClear is implementing a strategic roadmap to establish the CMU as the core infrastructure for a multi-asset digital financial ecosystem in Hong Kong. This also creates synergies with HKMA’s digital payment initiatives, facilitating efficient and secure end-to-end processes for digital assets. Looking ahead, we will continue to collaborate with industry stakeholders to drive financial innovation, developing the CMU into a leading central securities depository in Asia and bolstering Hong Kong’s role as a global FIC hub.”
+
+For more details of CMU DAP, please refer to the press release of CMU OmniClear.
+
+ 
+
+Hong Kong Monetary Authority
+25 November 2026
+
+	
+Latest Press Releases
+04 Dec 2026
+Record of Discussion of the Meeting of the Exchange Fund Advisory Committee Currency Board Sub-Committee held on 26 October 2026
+03 Dec 2026
+Interest rate of fourth interest payment for series of retail infrastructure bonds due 2027
+03 Dec 2026
+Results of 5-year RMB HKSAR Institutional Government Bonds tender through re-opening
+03 Dec 2026
+Results of 2-year RMB HKSAR Institutional Government Bonds tender through re-opening
+03 Dec 2026
+Ministry of Finance issues Renminbi Sovereign Bonds through Central Moneymarkets Unit of Hong Kong Monetary Authority
+View All
+Last revision date : 25 November 2026
+	
+Share
+Contact Us
+Subscribe to Email Alert
+Follow Us	      
+	
+Quick Links
+Data & Statistics
+Publications
+Research
+Legislative Council Issues
+Registers and Lists
+Authorization, Licensing, Designation and Approval
+	
+Guide to Hong Kong Monetary, Banking and Financial Terms
+Hotlines of Banks & Stored Value Facility Licensees
+Join Us
+Tender Invitations
+FAQs
+Access to InformationAccessibilityConsolidated Annual Open Data Plans (Spatial Data Plans included)Equal OpportunitiesPrivacy Policy StatementSecurity InformationSitemapTerms and Conditions of Use
+© 2026 Hong Kong Monetary Authority. All rights reserved.

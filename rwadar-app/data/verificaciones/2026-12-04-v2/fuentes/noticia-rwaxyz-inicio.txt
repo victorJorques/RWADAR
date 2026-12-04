@@ -1,0 +1,1075 @@
+CMD + K
+Press & Citations
+Enterprise API
+New
+NEW
+→
+Book Demo
+Log in
+Sign up
+Expand or Collapse Navigation
+
+Latest
+
+Market Overview
+Asset Screener
+New Asset Monitor
+Leveraged Yield
+BETA
+
+Asset Classes
+
+Stablecoins
+U.S. Treasury Funds
+Non-U.S. Govt. Debt
+Credit
+Stocks
+PE / VC
+Active Strategies
+Commodities
+Real Estate
+
+Participants
+
+Asset Managers
+Networks
+Platforms
+
+Data & API
+
+Data Catalog
+Documentation
+Enterprise API
+NEW
+
+Media
+
+Research Blog
+Press & Citations
+Changelog
+For Issuers & Tokenization Platforms
+Register Your Assets
+START
+↗
+Tokenized U.S. Treasury Funds
+USDY
+$2.4B
++0.16%
+USYC
+$2.2B
++3.01%
+iBENJI
+$1.6B
+-0.69%
+BUIDL
+$1.6B
++1.44%
+BENJI
+$1.4B
++0.06%
+WTGXX
+$708.3M
++4.46%
+JLTXX
+$707.8M
++0.06%
+CUMIU
+$506.8M
++0.07%
+USTB
+$456.2M
+-1.41%
+SWEEP
+$455.2M
++0.03%
+Stablecoins
+USDT
+$172.2B
+-0.52%
+USDC
+$67.2B
+-1.9%
+USDe
+$4.7B
+-4.4%
+DAI
+$4.3B
+-1.06%
+USDS
+$3.8B
++22.15%
+RLUSD
+$2.8B
+-0.92%
+USD1
+$2.3B
+-19.9%
+PYUSD
+$2.2B
+-2.94%
+USDf
+$1.7B
+0%
+USDG
+$1.3B
+-2.27%
+Non-U.S. Govt. Debt
+EUTBL
+$473.8M
+-1.35%
+NRW1
+$108.1M
+-1.26%
+CAMMF
+$91.9M
++0.05%
+AICRT
+$35.8M
++0.02%
+UKTBL
+$12.5M
++0.52%
+AICHT
+$5.5M
+-0.01%
+AAGLF
+$3.2M
+-20.27%
+CETES
+$2.9M
+-28.59%
+XEURC-LIQ-1
+$2.6M
++13.38%
+XEVT
+$2.4M
+-0.19%
+Credit
+JAAA
+$618.0M
++0.46%
+syrupUSDC
+$595.5M
+-3.45%
+BMN2
+$579.9M
+-10.51%
+PKH2
+$576.9M
+TPT30
+$500.0M
+PST
+$429.4M
++8.85%
+PRIME
+$375.8M
+-8.95%
+reUSD
+$328.4M
+-3.56%
+ONyc
+$291.1M
+-0.4%
+STAC
+$286.5M
++0.1%
+Stocks
+SECZ
+$179.8M
+-1.96%
+NVDAB
+$174.9M
+-15.29%
+SOXLB
+$153.2M
++23.87%
+CRCLB
+$111.8M
+-3.23%
+SPCXB
+$108.1M
+-2.27%
+STRCx
+$100.9M
+-1.45%
+QQQB
+$98.5M
+-0.62%
+GOOGLB
+$81.1M
++0.66%
+NVDAx
+$77.6M
++2.23%
+MUB
+$68.0M
+-8.05%
+PE / VC
+BCAP
+$937.1M
+-0.06%
+PRESPCX
+$429.0M
+TTN-III
+$341.5M
+HERA-I-E
+$321.5M
+CREV
+$88.1M
+EXODB
+$69.8M
++3.68%
+MGL
+$55.2M
+BTK
+$47.4M
+MCAS-TA
+$40.9M
+SPX
+$26.9M
+Active Strategies
+eurSAFO
+$2.1B
++2.02%
+sUSDe
+$1.0B
+-8.93%
+SAFO
+$261.1M
++2.31%
+eurSAFOd
+$189.2M
+-11.59%
+MI4
+$176.3M
+pEAK
+$144.5M
+gbpSAFO
+$61.8M
++0.75%
+aHYPER
+$52.8M
+-10.5%
+CFSAI
+$47.9M
+USCC
+$42.7M
+-0.98%
+Commodities
+XAUT
+$2.9B
++2.1%
+JMWH
+$2.6B
+PAXG
+$1.6B
++1.95%
+AZG
+$142.0M
++2.06%
+PGOLD
+$72.7M
++2.06%
+XAUm
+$50.7M
++2.06%
+SLVon
+$21.8M
++3.81%
+GLDY
+$13.9M
++5.97%
+MG999
+$12.6M
+DGLD
+$10.5M
++2.06%
+Real Estate
+GRO
+$115.0M
++0%
+PAZ-1
+$22.4M
+PRPTY
+$20.0M
+PRO-100
+$5.2M
+CME-1
+$4.2M
+LVT-2
+$2.5M
+CDS-1
+$2.2M
+MAD-5
+$2.1M
+SAT-1
+$2.0M
+ABD-1
+$1.8M
+Global Market Overview
+
+Welcome to RWA.xyz. Discover every tokenized real-world asset and the broader tokenization ecosystem, from asset managers to tokenization platforms to blockchains. Email team@rwa.xyz for questions or help.
+
+Distributed Asset Value
+
+$41.67B
+
+▼
+2,46%
+from 30d ago
+
+Represented Asset Value
+
+$480.75B
+
+▲
++31,99%
+from 30d ago
+
+Total Asset Holders
+
+6.021.596
+
+▲
++6,60%
+from 30d ago
+
+Total Stablecoin Value
+
+$270.89B
+
+▼
+4,58%
+from 30d ago
+
+Total Stablecoin Holders
+
+311.24M
+
+▲
++1,67%
+from 30d ago
+
+Total RWA Value
+
+Code Samples
+Download CSV
+Open options
+Metric
+Total Value
+Asset Holders
+Active Addresses
+Transfer Volume
+Asset Type
+Distributed
+Represented
+All
+Include Stablecoins
+
+Include stablecoins, cash and cash-equivalents
+
+2020​2020
+2022​2022
+2024​2024
+2026​2026
+1/1/24
+5/1/24
+9/1/24
+1/1/25
+5/1/25
+9/1/25
+1/1/26
+5/1/26
+9/1/26
+$0.00
+$10.0B
+$20.0B
+$30.0B
+$40.0B
+$50.0B
+US Treasury Debt
+Commodities
+Active Strategies
+Stocks
+Asset-Backed Credit
+Specialty Finance
+Corporate Credit
+Private Equity
+Venture Capital
+Diversified Credit
+non-US Government Debt
+Real Estate
+Municipal Credit
+
+RWA League Table
+
+Distributed
+Represented
+All
+Networks
+Managers
+Platforms
+Asset Classes
+#
+Network
+RWA Count
+Total Value
+30D%
+Market Share
+1
+Ethereum
+3206
+$14.3B
+Login to Unlock
+Login to Unlock
+2
+BNB Chain
+3096
+$6.5B
+Login to Unlock
+Login to Unlock
+3
+Solana
+2176
+$5.2B
+Login to Unlock
+Login to Unlock
+4
+Stellar
+62
+$5.0B
+Login to Unlock
+Login to Unlock
+5
+XRP Ledger
+26
+$3.2B
+Login to Unlock
+Login to Unlock
+6
+Avalanche C-Chain
+863
+$1.3B
+Login to Unlock
+Login to Unlock
+7
+Liquid Network
+9
+$1.2B
+Login to Unlock
+Login to Unlock
+8
+Arbitrum
+5784
+$1.0B
+Login to Unlock
+Login to Unlock
+9
+ZKsync Era
+1
+$937.1M
+Login to Unlock
+Login to Unlock
+10
+Base
+1536
+$761.9M
+Login to Unlock
+Login to Unlock
+
+Total RWA Value
+
+Distributed
+Represented
+All
+as of 12/04/2026
+
+Tokenized U.S. Treasury Yield
+
+Show Constituents
+SOFR data source: Federal Reserve Bank of New York.
+
+Tokenized High Yield
+
+All asset classes
+
+Net Flows
+
+as of 12/04/2026
+
+Group by
+Asset
+Asset Class
+Manager
+Period:
+30D
+
+Recently Registered Assets
+
+View All
+All Tokenized Assets
+Asset class category
+Equities
+6987
+Alternatives
+55
+Credit
+209
+Rates
+142
+Commodities
+89
+Real Estate
+63
+Asset class
+Stocks
+6947
+Private Equity
+31
+Venture Capital
+9
+Active Strategies
+55
+Corporate Credit
+91
+Diversified Credit
+60
+Asset-Backed Credit
+43
+Specialty Finance
+12
+Municipal Credit
+3
+US Treasury Debt
+114
+non-US Government Debt
+28
+Commodities
+89
+Real Estate
+63
+Filters
+All APYs (0.0% - 23.0%)
+All redemption terms
+All networks
+Non-KYC only
+#
+Name
+Platform
+Asset Class
+Total Value
+30D
+30D APY
+Networks
+1
+Tether Gold
+XAUT
+Tether Holdings
+Commodities
+$
+2.864.438.951
+Login to Unlock
+Login to Unlock
+2
+JMWH
+JMWH
+Justoken
+Commodities
+$
+2.577.016.166
+Login to Unlock
+Login to Unlock
+
+XRP Ledger
+
+3
+Ondo U.S. Dollar Yield
+USDY
+Ondo
+U.S. Treasury Funds
+$
+2.379.833.158
+Login to Unlock
+Login to Unlock
+4
+Circle USYC
+USYC
+Circle
+U.S. Treasury Funds
+$
+2.231.771.881
+Login to Unlock
+Login to Unlock
+5
+Spiko Amundi Overnight Swap Fund (EUR)
+eurSAFO
+Spiko
+Active Strategies
+$
+2.149.715.029
+Login to Unlock
+Login to Unlock
+6
+Paxos Gold
+PAXG
+Paxos
+Commodities
+$
+1.649.326.394
+Login to Unlock
+Login to Unlock
+7
+iBENJI
+iBENJI
+Franklin Templeton Benji Investments
+U.S. Treasury Funds
+$
+1.648.068.591
+Login to Unlock
+Login to Unlock
+8
+BlackRock USD Institutional Digital Liquidity Fund
+BUIDL
+Securitize
+U.S. Treasury Funds
+$
+1.569.695.602
+Login to Unlock
+Login to Unlock
+9
+BENJI
+BENJI
+Franklin Templeton Benji Investments
+U.S. Treasury Funds
+$
+1.396.538.365
+Login to Unlock
+Login to Unlock
+10
+Blockchain Capital Token
+BCAP
+Securitize
+Venture Capital
+$
+937.144.447
+Login to Unlock
+Login to Unlock
+11
+WisdomTree Treasury Money Market Digital Fund
+WTGXX
+WisdomTree
+U.S. Treasury Funds
+$
+708.336.123
+Login to Unlock
+Login to Unlock
+12
+JPMorgan OnChain Liquidity-Token Money Market Fund
+JLTXX
+Kinexys Digital Assets
+U.S. Treasury Funds
+$
+707.779.647
+Login to Unlock
+Login to Unlock
+13
+Janus Henderson AAA CLO Fund
+JAAA
+Centrifuge
+Corporate Credit
+$
+618.027.444
+Login to Unlock
+Login to Unlock
+14
+Syrup USDC
+syrupUSDC
+Maple Finance
+Asset-Backed Credit
+$
+595.450.408
+Login to Unlock
+Login to Unlock
+15
+Blockstream Mining Note 2
+BMN2
+STOKR
+Specialty Finance
+$
+579.939.038
+Login to Unlock
+Login to Unlock
+
+Liquid Network
+
+16
+PKH Mining Note 2
+PKH2
+STOKR
+Specialty Finance
+$
+576.892.856
+Login to Unlock
+Login to Unlock
+
+Liquid Network
+
+17
+ChinaAMC USD Digital Money Market Fund Class I USD
+CUMIU
+Libeara
+U.S. Treasury Funds
+$
+506.800.207
+Login to Unlock
+Login to Unlock
+
+Ethereum
+
+18
+VuMe Bond 2030
+TPT30
+Realiz
+Corporate Credit
+$
+500.000.000
+Login to Unlock
+Login to Unlock
+
+Stellar
+
+19
+Spiko EU T-Bills Money Market Fund
+EUTBL
+Spiko
+Non-U.S. Government Debt
+$
+473.754.184
+Login to Unlock
+Login to Unlock
+20
+Invesco Short Duration US Government Securities Fund
+USTB
+Superstate
+U.S. Treasury Funds
+$
+456.189.047
+Login to Unlock
+Login to Unlock
+21
+State Street Galaxy OnChain Liquidity Sweep Fund
+SWEEP
+Galaxy Digital
+U.S. Treasury Funds
+$
+455.191.132
+Login to Unlock
+Login to Unlock
+22
+PayFi Strategy Token
+PST
+Huma
+Asset-Backed Credit
+$
+429.369.251
+Login to Unlock
+Login to Unlock
+
+Solana
+
+23
+preSPCX - Powered by Republic for the Bitget Exchange
+PRESPCX
+Republic
+Private Equity
+$
+429.022.080
+Login to Unlock
+Login to Unlock
+
+Solana
+
+24
+iShares 0–1 Year Treasury Bond ETF (Ondo Tokenized)
+SHVon
+Ondo
+U.S. Treasury Funds
+$
+412.019.822
+Login to Unlock
+Login to Unlock
+
+Solana
+
+25
+PRIME
+PRIME
+Hastra
+Asset-Backed Credit
+$
+375.815.034
+Login to Unlock
+Login to Unlock
+26
+reUSD
+reUSD
+Re
+Specialty Finance
+$
+328.376.795
+Login to Unlock
+Login to Unlock
+27
+Ondo Short-Term US Government Bond Fund
+OUSG
+Ondo
+U.S. Treasury Funds
+$
+318.110.405
+Login to Unlock
+Login to Unlock
+28
+OnRe Tokenized Reinsurance
+ONyc
+OnRe
+Specialty Finance
+$
+291.141.859
+Login to Unlock
+Login to Unlock
+
+Solana
+
+29
+Securitize AAA CLO Tokenized Fund, Ltd
+STAC
+Securitize
+Corporate Credit
+$
+286.487.597
+Login to Unlock
+Login to Unlock
+30
+OpenEden TBILL Vault
+TBILL
+OpenEden Digital
+U.S. Treasury Funds
+$
+285.141.521
+Login to Unlock
+Login to Unlock
+31
+syrupUSDG
+syrupUSDG
+Maple Finance
+Asset-Backed Credit
+$
+278.427.746
+Login to Unlock
+Login to Unlock
+
+Ethereum
+
+32
+TownSquare Real Estate Investment Token
+townREIT
+TownSquare
+Asset-Backed Credit
+$
+266.666.700
+Login to Unlock
+Login to Unlock
+33
+Spiko Amundi Overnight Swap Fund
+SAFO
+Spiko
+Active Strategies
+$
+261.058.158
+Login to Unlock
+Login to Unlock
+34
+Midas Fasanara Global Open
+mGLO
+Midas
+Asset-Backed Credit
+$
+230.993.036
+Login to Unlock
+Login to Unlock
+35
+sgBENJI
+sgBENJI
+Franklin Templeton Benji Investments
+U.S. Treasury Funds
+$
+230.547.678
+Login to Unlock
+Login to Unlock
+36
+Stable Return SP
+CFSRS
+Asseto
+Diversified Credit
+$
+206.919.638
+Login to Unlock
+Login to Unlock
+
+Ethereum
+
+37
+Spiko Amundi Overnight Swap Fund (EUR D)
+eurSAFOd
+Spiko
+Active Strategies
+$
+189.199.370
+Login to Unlock
+Login to Unlock
+
+Arbitrum
+
+38
+Securitize Corp.
+SECZ
+Securitize
+Stocks
+$
+179.808.297
+Login to Unlock
+Login to Unlock
+39
+Syrup USDT
+syrupUSDT
+Maple Finance
+Asset-Backed Credit
+$
+178.329.638
+Login to Unlock
+Login to Unlock
+40
+Mantle Index Four Fund
+MI4
+Securitize
+Active Strategies
+$
+176.333.928
+Login to Unlock
+Login to Unlock
+
+Mantle
+
+41
+NVIDIA (bStocks)
+NVDAB
+bStocks
+Stocks
+$
+174.889.229
+Login to Unlock
+Login to Unlock
+
+BNB Chain
+
+42
+Spiko US T-Bills Money Market Fund
+USTBL
+Spiko
+U.S. Treasury Funds
+$
+166.111.013
+Login to Unlock
+Login to Unlock
+43
+Semicon Bull 3X ETF (bStocks)
+SOXLB
+bStocks
+Stocks
+$
+153.215.680
+Login to Unlock
+Login to Unlock
+
+BNB Chain
+
+44
+Nest BlackOpal LiquidStone II Vault
+nOPAL
+Plume Vaults
+Asset-Backed Credit
+$
+150.140.933
+Login to Unlock
+Login to Unlock
+45
+Peakwater Volatility Alpha Fund Token
+pEAK
+DigiFT
+Active Strategies
+$
+144.509.212
+Login to Unlock
+Login to Unlock
+
+Ethereum
+
+46
+AZ Gold Reserve
+AZG
+BT Asset Hub
+Commodities
+$
+142.035.273
+Login to Unlock
+Login to Unlock
+
+Ethereum
+
+47
+FalconX Credit Vault
+AA_FalconXUSDC
+Pareto
+Diversified Credit
+$
+138.866.744
+Login to Unlock
+Login to Unlock
+48
+TownSquare AI Robotics Credit Token
+townAIROBO
+TownSquare
+Asset-Backed Credit
+$
+121.570.000
+Login to Unlock
+Login to Unlock
+49
+AUTO
+AUTO
+Hastra
+Asset-Backed Credit
+$
+115.670.587
+Login to Unlock
+Login to Unlock
+50
+GromaCoin
+GRO
+Groma
+Real Estate
+$
+115.032.969
+Login to Unlock
+Login to Unlock
+
+Base
+
+RWA.xyz
+All Rights Reserved
+
+Documentation
+Blog
+Careers
+Terms of Use
+Privacy Policy
