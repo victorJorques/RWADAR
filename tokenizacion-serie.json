@@ -1,5 +1,4 @@
-{"version":1,"fuente":"CoinGecko","categoria":"tokenized-products","generado":"2026-12-03T08:10:17Z","pedidos":40,"incluidos":30,"discontinuos":10,"cobertura":85.7,"tokens":["figure-heloc","tether-gold","ondo-us-dollar-yield","spiko-amundi-overnight-swap-fund-eur","pax-gold","blackrock-usd-institutional-digital-liquidity-fund","superstate-short-duration-us-government-securities-fund-ustb","eutbl","kinesis-gold","ousg","safo","usa","nvidia-bstocks","spiko-us-t-bills-money-market-fund","kinesis-silver","semicon-bull-3x-etf-bstocks-tokenized-stock","nvidia-xstock","theo-short-duration-us-treasury-fund","alpha-bulgaria-warrants","spacex-bstocks-tokenized-stock","circle-internet-group-bstock","securitize-tokenized-aaa-clo-fund","tether-gold-tokens","strategy-pp-variable-xstock","circle-xstock","microstrategy-xstock","spacex-xstocks","nasdaq-xstock","sp500-xstock","alphabet-bstocks-tokenized-stock"],"puntos":[
-{"fecha":"2025-12-04","valor":23731465758,"tokens":18},
+{"version":1,"fuente":"CoinGecko","categoria":"tokenized-products","generado":"2026-12-04T15:11:58Z","pedidos":40,"incluidos":30,"discontinuos":10,"cobertura":85.7,"tokens":["figure-heloc","tether-gold","ondo-us-dollar-yield","spiko-amundi-overnight-swap-fund-eur","pax-gold","blackrock-usd-institutional-digital-liquidity-fund","superstate-short-duration-us-government-securities-fund-ustb","eutbl","kinesis-gold","ousg","safo","usa","spiko-us-t-bills-money-market-fund","kinesis-silver","nvidia-bstocks","nvidia-xstock","theo-short-duration-us-treasury-fund","alpha-bulgaria-warrants","circle-internet-group-bstock","securitize-tokenized-aaa-clo-fund","tether-gold-tokens","spacex-bstocks-tokenized-stock","semicon-bull-3x-etf-bstocks-tokenized-stock","strategy-pp-variable-xstock","circle-xstock","microstrategy-xstock","sp500-xstock","nasdaq-xstock","spacex-xstocks","alphabet-bstocks-tokenized-stock"],"puntos":[
 {"fecha":"2025-12-05","valor":23417048955,"tokens":18},
 {"fecha":"2025-12-06","valor":23945895741,"tokens":18},
 {"fecha":"2025-12-07","valor":23878556575,"tokens":18},
@@ -362,5 +361,6 @@
 {"fecha":"2026-11-30","valor":44560416124,"tokens":30},
 {"fecha":"2026-12-01","valor":43639671362,"tokens":30},
 {"fecha":"2026-12-02","valor":43793688019,"tokens":30},
-{"fecha":"2026-12-03","valor":44040844619,"tokens":30}
+{"fecha":"2026-12-03","valor":44032341815,"tokens":30},
+{"fecha":"2026-12-04","valor":43617492930,"tokens":30}
 ]}
