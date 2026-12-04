@@ -1,0 +1,283 @@
+Skip to content
+Skip to footer
+
+Select your client type 
+
+UK, English
+
+Menu
+- skip to menu
+Log in
+- skip to log in
+Search
+- skip to search
+
+You are currently within
+
+English  About us  Company news 
+Aviva Investors expands its tokenised offering with the launch of a Sterling Liquidity Fund tokenised share class
+26 October 2026
+
+(London) – Aviva Investors, the global asset management business of Aviva plc, and Ripple, the leading provider of blockchain-based enterprise solutions across traditional and digital finance, have today announced the launch of a new tokenised share class of the Aviva Investors Sterling (GBP) Liquidity Fund – the firm’s largest fund with approximately £22 billion in assets under management. 
+
+This marks an expansion of Aviva Investors’ tokenised fund offering, following the launch of a tokenised share class for the firm’s USD Liquidity Fund earlier this year. 
+Aviva Investors has launched a new tokenised share class for the Aviva Investors Sterling (GBP) Liquidity Fund, allowing investment in the fund in tokenised format, on the XRP Ledger
+This marks the second tokenisation of an existing Aviva Investors fund, and following the launch of a tokenised share class for the firm’s USD Liquidity Fund back in July 2026  
+This new share class launch means that Aviva Investors is now one of the largest tokenised Money Market Fund providers in Europe 
+
+Furthermore, this launch means that Aviva Investors is now one of the largest asset management providers of tokenised MMFs in Europe1, with over £86m ($116m) invested across its two tokenised share class offerings. Aviva has invested in the new tokenised share class of the Sterling Liquidity Fund, with an investment of £50m ($66m). 
+
+The Fund is an Ireland-domiciled UCITS Money Markets Fund. The Fund uses the “digital twin” model, an approach that allows us to introduce a digital access layer, where holdings can be represented on-chain while maintaining the integrity of the existing off-chain fund structure. 
+
+The tokenised Sterling Liquidity Fund is available on the XRP Ledger (XRPL). Investors benefit from the same investment objective, risk profile, liquidity characteristics and regulatory protections as the conventional fund, which was initially launched in 2002. The Fund targets low-risk returns and daily liquidity by offering investors exposure to high-grade UK Sterling-denominated short-term debt instruments. 
+
+This new share class launch has again been supported by Komainu, a regulated institutional digital asset custodian, alongside Licuido, a digital infrastructure platform that enables asset management companies to tokenise and trade real world assets. The new share class is available to eligible investors with digital wallets, with all assets held by the fund’s custodian, The Bank of New York Mellon. The structure has been designed to operate within existing regulatory frameworks, providing a scalable foundation for future innovation in fund distribution and market infrastructure.
+
+The XRPL will enable Aviva Investors to reliably issue and manage the tokenised share class of the GBP Liquidity Fund using fast, secure, low-cost blockchain transactions, in an energy efficient format. Since 2012, the network has processed more than 4 billion transactions, supports nearly 8 million active wallets, and is maintained by 130+ independent validators.
+
+[nombre retirado], CEO, Aviva Investors, said: 
+
+“We’re thrilled to be able to announce the launch of our second fund in the tokenisation space, with the addition of the new tokenised share class for our GBP Liquidity Fund. This expansion of our tokenised offering shows our clear intent to be a leader in this area and sets the groundwork for a future expansion of our capabilities. We believe tokenised funds can increase efficiency and ultimately lead to improved client outcomes. 
+
+Our partnership with Ripple has once again been vital to our efforts, and we look forward to continuing working together, as we look to further explore the possibilities of tokenisation.” 
+
+Nigel Khakoo, Senior Vice President, Trading and Markets, Ripple:
+
+“We are delighted to support Aviva Investors’ second tokenised fund launch on the XRP Ledger, which highlights the rapid pace of fund tokenisation across the investment industry. Markets are moving to 24/7 access and settlement is moving to real-time, always-on rails; this launch shows what that looks like in practice. As the bridge between traditional and digital finance, Ripple is helping institutions move, manage, hold and tokenise value on the XRP Ledger, which is bringing the compliance, privacy and security features needed by institutions.” 
+
+References
+
+1. https://app.rwa.xyz/
+
+For more information contact:
+
+[nombre retirado]
+
+Head of Media Relations
+
+Phone
+
+020 7809 8452
+
+Email
+
+steve.ainger@avivainvestors.com
+
+Laura Cocker
+
+Media Relations Manager
+
+Phone
+
+020 7809 6252
+
+Email
+
+laura.cocker@avivainvestors.com
+
+James Morgan
+
+Media Relations Manager
+
+Phone
+
+020 7809 6745
+
+Email
+
+james.morgan@avivainvestors.com
+
+[nombre retirado]
+
+Media Relations Manager
+
+Phone
+
+07385 018858
+
+Email
+
+thomas.green1@avivainvestors.com
+Important Information
+
+About Aviva Investors
+
+Aviva Investors is the global asset management business of Aviva plc. The business delivers investment management solutions, services and client-driven performance to clients worldwide. Aviva Investors operates in 9 countries in Asia Pacific, Europe, North America and the United Kingdom with £273 billion in assets under management as at 30 June 2026.
+
+About Ripple
+
+Founded in 2012, Ripple is the leading provider of blockchain solutions rewiring the global financial system. With over 85 licenses, Ripple provides a single trusted entry point for enterprises with payments, custody, prime brokerage and treasury management solutions. Ripple’s stablecoin, RLUSD, and the digital asset XRP underpin these capabilities, enabling Ripple and its customers to bridge the worlds of traditional and digital finance.
+
+Key Risks
+
+Investment Risk & Currency Risk
+The value of investments and the income from them will change over time. The Fund price may fall as well as rise and as a result you may not get back the original amount you invested.
+
+Money Market Securities Risk
+The Fund invests in money market instruments such as short-term bank debt, the market prices/value of which can rise as well as fall on a daily basis. Their values are affected by changes in interest rates, inflation and any decline in creditworthiness of the issuer.
+
+This is not a guaranteed investment, an investment in a Money Market Fund is different from an investment in deposits and can fluctuate in price meaning you may not get back the original amount you invested. This investment does not rely on external support for guaranteeing liquidity or stabilising the NAV per unit or share. The risk of loss of the principal is to be borne by the investor.
+
+Sustainability Risk
+The level of sustainability risk may fluctuate depending on which investment opportunities the Investment Manager identifies. This means that the fund is exposed to Sustainability Risk which may impact the value of investments over the long term.
+
+Important Information
+
+THIS IS A MARKETING COMMUNICATION
+
+Except where stated as otherwise, the source of all information is Aviva Investors Global Services Limited (“Aviva Investors”). Unless stated otherwise any opinions expressed are those of Aviva Investors. They should not be viewed as indicating any guarantee of return from an investment managed by Aviva Investors nor as advice of any nature. The value of an investment and any income from it may go down as well as up and the investor may not get back the original amount invested. Past performance is not a guide to the future. The content of this presentation does not purport to be representational or provide warranties above and beyond those contained in the Prospectus and subscription documentation of the Fund. The Prospectus and the subscription document contain the full terms, conditions, representations and warranties in respect of the Fund. The content of this presentation does not purport to be representational or provide warranties above and beyond those contained in the legal documentation and subscription documentation of the following funds/ sub funds:
+
+Aviva Investors GBP Sterling Liquidity Fund
+
+The legal documentation and the subscription documents contain the full terms, conditions, representations and warranties in respect of the Fund. Nothing in this presentation is intended to or should be construed as advice or recommendations of any nature. This document is not a recommendation to sell or purchase any investment. It does not form part of any contract for the sale or purchase of any investment. The Fund is subject to the tax laws and regulations of Ireland. Depending on your own country of residence, this might have an impact on your investment. This document should not be taken as a recommendation or offer by anyone in any jurisdiction in which such an offer is not authorised or to any person to whom it is unlawful to make such an offer or solicitation.
+
+For Investors located in EU/EEA countries, the Prospectus and Key Information Document (‘KID’), as well as the latest annual and semi-annual reports of the Fund are available, free of charge from the manager of the fund Aviva Investors Luxembourg S.A., 2 rue du Fort Bourbon .L-1249 Luxembourg, Grand Duchy of Luxembourg R.C.S. Luxembourg B25708, or from www.eifs.lu/aviva-investors.  The Prospectus is available in English. Where a sub fund is registered for public distribution in a jurisdiction, a KID in the official language of that jurisdiction will be available.
+
+For Investors in the United-Kingdom: Aviva Investors, 80 Fenchurch Street, London, EC3M 4AE, United Kingdom.
+
+Where relevant, information on our approach to the sustainability aspects of the fund and the Sustainable Finance disclosure regulation (SFDR) including policies and procedures can be found on the following link: https://www.avivainvestors.com/en-gb/capabilities/sustainable-finance-disclosure-regulation/
+
+In Europe this document is issued by Aviva Investors Luxembourg, acting as the Management Company of the fund, with its registered office located 2 rue du Fort Bourbon, L-1249 Luxembourg, Grand Duchy of Luxembourg. Aviva Investors Luxembourg is supervised by the Commission de Surveillance du Secteur Financier, R.C.S Luxembourg B25708. In the UK this document is issued by Aviva Investors Global Services Limited, registered in England and Wales No. 1151805, with its registered office located at 80 Fenchurch Street, London, EC3M 4AE. Aviva Investors Global Services Limited is authorised and regulated by the Financial Conduct Authority. Firm Reference No. 119178. 
+
+Search
+Search site
+Search
+Login or register
+FUND CENTRE
+Your account
+
+Hi
+,
+Your account
+
+Investments
+Change password
+Terms of use
+Log out
+Site navigation
+About
+Who we are
+Find out more about what we do, our business and how we can help investors like you.
+Our culture
+Our leadership
+Company news
+The latest news, announcements, press releases and company updates.
+Company news
+Careers
+
+Let's work together to make lasting change happen. Ready to come on board?
+
+FIND YOUR ROLE
+
+About Aviva Investors
+Sustainability
+Policies and documents
+Find out more about Aviva Investors' sustainability approach and activity through our policies and documents.
+Policies and documents
+Insights and views
+Thought pieces on People, Climate and Earth.
+Investment thinking
+Regulatory reporting
+Find out more about our sustainability approach and activity through sustainability regulatory reporting.
+EU Sustainable Finance Disclosure Regulation (SFDR)
+Task Force on Climate-related Financial Disclosures (TCFD)
+Sustainability at Aviva Investors
+Capabilities
+Capabilities by client type
+Explore investment and financing solutions tailored to your needs.
+Institutional investor
+Intermediary
+Private investor
+Commercial borrower
+Capabilities by asset classes
+Explore investment capabilities we offer across all major asset classes.
+Equities
+Fixed income
+Multi-asset & multi-strategy
+Private markets
+Liquidity
+Investment resources
+Access key fund documentation, performance reports and application forms.
+Fund centre
+Fund document library
+How to invest
+Application and transfer forms
+Reports and financial statements
+Fund charges and costs
+Events log
+Regulatory
+SFDR
+TCFD
+Consumer Duty
+Investment glossary
+Webcasts
+Corporate financing
+Explore an array of financing options we offer for commercial borrowers.
+Real estate finance
+Infrastructure finance
+Real estate long income
+GP finance
+Gilt yields
+Capabilities by sector
+Dedicated to understanding our clients' needs and delivering the outcomes that work for them.
+Insurance
+Pensions
+View all our capabilities
+Views
+Asset classes
+Get our perspective on key themes influencing investment markets globally.
+Equities
+Fixed income
+Multi-asset & multi-strategy
+Private markets
+Investment thinking
+Access analysis and commentary specific to you and your industry.
+Economic research
+Insurance
+Pensions
+Sustainability
+View all
+House View
+Expert views on markets, economies and investment themes.
+Macro House View
+Resources
+Data, analysis and information resources offering fresh perspectives for investment professionals.
+The Little Book of Data
+See all views
+Contact
+Contact us
+We have specialist teams on hand to help you with your enquiries.
+Get in touch
+Media relations
+Private markets enquiries
+Footer
+On this site
+About us
+Contact us
+Views
+Investment capabilities
+Equities
+Fixed income
+Multi-asset & multi-strategy
+Private markets
+Liquidity
+Investment resources
+Fund centre
+Regulatory
+Investment glossary
+Webcasts
+Other links
+Aviva 
+Aviva Ventures 
+Careers 
+Social
+LinkedIn
+Legal
+Legal & Regulatory Privacy notice Accessibility Digital safety Cookie notice Manage cookies
+Copyright
+RA26/0111 © 2026 Aviva Investors
+Cookies
+We use cookies to ensure our website works properly, create relevant advertising, personalise your online experience and understand how you use our website. For more information please see ourCookie Notice
+ESSENTIAL COOKIES ONLY
+ACCEPT ALL COOKIES
+MANAGE COOKIE SETTINGS

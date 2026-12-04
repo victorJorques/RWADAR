@@ -1,0 +1,218 @@
+{
+ "amundi-tokenizacion": {
+  "url": "https://about.amundi.com/article/amundi-extends-tokenisation-index-investing",
+  "horaUtc": "2026-12-04T14:18:42Z",
+  "http": 200,
+  "archivo": "fuentes/amundi-tokenizacion.txt",
+  "sha256": "639559afc0e87e239aa4c3e4446006eb8c3689aecae68ceaa3d62cf842b3e66f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "andx-ofertas": {
+  "url": "https://rwa.andx.ai/offerings",
+  "horaUtc": "2026-12-04T14:20:00Z",
+  "http": 200,
+  "archivo": "fuentes/andx-ofertas.txt",
+  "sha256": "d73c7823f927e519d84e4a6b7490b440d4201da37c266f56ee28c5c70aa0fa32",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "animoca-nuva": {
+  "url": "https://www.animocabrands.com/announcement/animoca-brands-and-franklin-templeton-collaborate-to-expand-institutional-access-to-tokenized-investments",
+  "horaUtc": "2026-12-04T14:19:11Z",
+  "http": 200,
+  "archivo": "fuentes/animoca-nuva.txt",
+  "sha256": "c5bbd173ded36fb4d62e7c18770f6f2a70af0c49338604665ed7be2e37d62234",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "aviva-digital": {
+  "url": "https://www.avivainvestors.com/en-gb/about/company-news/2026/10/aviva-investors-launches-tokenised-share-class-for-sterling-liquidity-fund/",
+  "horaUtc": "2026-12-04T14:18:54Z",
+  "http": 200,
+  "archivo": "fuentes/aviva-digital.txt",
+  "sha256": "135bc734c78ba34e4c26ad99d47bf1a1c3ba9dae8de87b53be841b438997085b",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "caceis-quienes": {
+  "url": "https://www.caceis.com/who-we-are/",
+  "horaUtc": "2026-12-04T14:25:44Z",
+  "http": 200,
+  "archivo": "fuentes/caceis-quienes.txt",
+  "sha256": "302149329c100df7ddaa22a4ea399778cdb85a4bdfbdf0a39a3189c8e229cebd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "caceis-web": {
+  "url": "https://www.caceis.com/",
+  "horaUtc": "2026-12-04T14:19:47Z",
+  "http": 200,
+  "archivo": "fuentes/caceis-web.txt",
+  "sha256": "1ce860364166e869d01cdcb5aba75fadd393b8534a5e049e64325c04c43674eb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cashlink-imprint": {
+  "url": "https://cashlink.de/en/imprint",
+  "horaUtc": "2026-12-04T14:25:32Z",
+  "http": 200,
+  "archivo": "fuentes/cashlink-imprint.txt",
+  "sha256": "96aeaa5090995d69a08006df76fb0967f0f997ed8906f002aa8acc1a15c6d666",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "cashlink-web": {
+  "url": "https://cashlink.de/",
+  "horaUtc": "2026-12-04T14:19:36Z",
+  "http": 200,
+  "archivo": "fuentes/cashlink-web.txt",
+  "sha256": "32f7e06bdfb6ed09a22f457dc199bbdc1e45586e2eeec73e2ad2b722f80b82d5",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "cmuomniclear-web": {
+  "url": "https://www.cmuomniclear.com/",
+  "horaUtc": "2026-12-04T14:26:02Z",
+  "http": 200,
+  "archivo": "fuentes/cmuomniclear-web.txt",
+  "sha256": "39ac3081aae98898f57e7a39378d21d2b5f93146dad2f37e0269fd88e5eb9c2d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "dreyfus-bclxx": {
+  "url": "https://www.dreyfus.com/products/mm/fund/bny-dreyfus-on-chain-liquidity-fund.html",
+  "horaUtc": "2026-12-04T14:18:37Z",
+  "http": 200,
+  "archivo": "fuentes/dreyfus-bclxx.txt",
+  "sha256": "d97dcb0020dec68908dc664436fce4f7053dc57773622585b5a05c348111b523",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "finloop-news": {
+  "url": "https://finlooprwa.com/news",
+  "horaUtc": "2026-12-04T14:19:55Z",
+  "http": 200,
+  "archivo": "fuentes/finloop-news.txt",
+  "sha256": "3424691b078920db75a6281e3fb4a36dfa89843c78f27688df216e0a9093bd5b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "finra-mellon": {
+  "url": "https://brokercheck.finra.org/firm/summary/105764",
+  "horaUtc": "2026-12-04T14:26:35Z",
+  "http": 200,
+  "archivo": "fuentes/finra-mellon.txt",
+  "sha256": "b0bca2ce38c35678e1d272fc392065403a77a149e6fdeccf9d1f910e15fe3d6d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "finra-redswan": {
+  "url": "https://brokercheck.finra.org/firm/summary/322259",
+  "horaUtc": "2026-12-04T14:26:30Z",
+  "http": 200,
+  "archivo": "fuentes/finra-redswan.txt",
+  "sha256": "6b3e1ffd3af130fa743f1a09cd7d35335100f3d08da33050a081e4022cde6d70",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "hkma-cmudap": {
+  "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
+  "horaUtc": "2026-12-04T14:19:00Z",
+  "http": 200,
+  "archivo": "fuentes/hkma-cmudap.txt",
+  "sha256": "7a521155e64bf64b43b2f281241acda1961aa750ec4c1b754bfc42ac88f1c043",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "investax-catalogo": {
+  "url": "https://investax.io/investment",
+  "horaUtc": "2026-12-04T14:18:25Z",
+  "http": 200,
+  "archivo": "fuentes/investax-catalogo.txt",
+  "sha256": "ca8b6555b24b3ca7ec5bb4258df9ea4ec7a6b6d79a726ef4b1b3f7cab1a6b6f1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "investax-getsolar": {
+  "url": "https://investax.io/deals/getsolar-assetco-series-1",
+  "horaUtc": "2026-12-04T14:18:29Z",
+  "http": 200,
+  "archivo": "fuentes/investax-getsolar.txt",
+  "sha256": "932bb13bc681ef3e45cd4202a29a690c25804a1c7b37a373caa1d096c695e5d7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "komainu-about": {
+  "url": "https://www.komainu.com/about",
+  "horaUtc": "2026-12-04T14:25:24Z",
+  "http": 200,
+  "archivo": "fuentes/komainu-about.txt",
+  "sha256": "1a36079a21a3ce2dc16a02b768ce9f036ba4242f9a1980e7d5916286437d08d9",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (equipo directivo)"
+ },
+ "komainu-web": {
+  "url": "https://www.komainu.com/",
+  "horaUtc": "2026-12-04T14:19:42Z",
+  "http": 200,
+  "archivo": "fuentes/komainu-web.txt",
+  "sha256": "8a63973f09c7df17569c598d55df9ff5bc82007ab89c6f658d6e4b7f8fc1f7d6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "licuido-web": {
+  "url": "https://www.licuido.com/",
+  "horaUtc": "2026-12-04T14:26:06Z",
+  "http": 200,
+  "archivo": "fuentes/licuido-web.txt",
+  "sha256": "9ff99ac3e76e0918e6693d171921434c7c529e8a9884811ddfdfb467da24b534",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-dfi": {
+  "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+  "horaUtc": "2026-12-04T14:18:13Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-dfi.txt",
+  "sha256": "0b4a0342a2b56139c157e5e1cfd910092777280628253f58ac44abf0bfb78503",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mas-icsg": {
+  "url": "https://eservices.mas.gov.sg/fid/institution/detail/218349-IC-SG-PTE-LTD",
+  "horaUtc": "2026-12-04T14:18:19Z",
+  "http": 200,
+  "archivo": "fuentes/mas-icsg.txt",
+  "sha256": "fe9071e01cbdcab5a437ad3b16a267533ce20ff5eeaada75b56a30771fd6fa5a",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "nuva-web": {
+  "url": "https://nuva.finance/",
+  "horaUtc": "2026-12-04T14:25:49Z",
+  "http": 200,
+  "archivo": "fuentes/nuva-web.txt",
+  "sha256": "7eeea61d852e4b0753510ba7c85c644a93771c474b56b29fe6347f582c00813f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "redswan-web": {
+  "url": "https://redswan.io/",
+  "horaUtc": "2026-12-04T14:19:21Z",
+  "http": 200,
+  "archivo": "fuentes/redswan-web.txt",
+  "sha256": "67bb1a59bc4fa8da3ba53b238109f67d54680c04cc31fd34c3d0bf39530e1245",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stobox-terminal": {
+  "url": "https://www.stobox.io/terminal",
+  "horaUtc": "2026-12-04T14:19:16Z",
+  "http": 200,
+  "archivo": "fuentes/stobox-terminal.txt",
+  "sha256": "82d1feea2a2f504b0f5806f73d47945b3d0a41bbfab5d5e37fe72d0b9901d235",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tangany-imprint": {
+  "url": "https://www.tangany.com/imprint",
+  "horaUtc": "2026-12-04T14:25:39Z",
+  "http": 200,
+  "archivo": "fuentes/tangany-imprint.txt",
+  "sha256": "c1d745da29afa546e8337c96d77609d1d7d8de2e0567b2d1252182a43d1d76d4",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "tangany-web": {
+  "url": "https://www.tangany.com/",
+  "horaUtc": "2026-12-04T14:19:28Z",
+  "http": 200,
+  "archivo": "fuentes/tangany-web.txt",
+  "sha256": "13fc2a89adf3d99f1f98ebe665d8ff89b0555281f790491db45fcac7f9555fb9",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "zamanat-fondo": {
+  "url": "https://www.zamanathq.com/zamanat-news/zamanat-fund-launch",
+  "horaUtc": "2026-12-04T14:19:07Z",
+  "http": 200,
+  "archivo": "fuentes/zamanat-fondo.txt",
+  "sha256": "d0b19f6bfa03e652f3805fea7a7eb3bfe882c168f613f74d5606bed54636ec14",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ }
+}

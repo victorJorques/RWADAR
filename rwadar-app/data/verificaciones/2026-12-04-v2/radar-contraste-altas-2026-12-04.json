@@ -1,0 +1,243 @@
+{
+  "fecha": "2026-12-04",
+  "fuentesNuevas": 19,
+  "correctas": 19,
+  "contraste": [
+    {
+      "id": "mas-icsg",
+      "url": "https://eservices.mas.gov.sg/fid/institution/detail/218349-IC-SG-PTE-LTD",
+      "horaUtc": "2026-12-04T14:18:19Z",
+      "copia": "fuentes/mas-icsg.txt",
+      "sha256": "fe9071e01cbdcab5a437ad3b16a267533ce20ff5eeaada75b56a30771fd6fa5a",
+      "comprobaciones": [
+        "IC SG PTE\\. LTD\\.",
+        "Capital Markets Services Licensee",
+        "Recognised Market Operator"
+      ],
+      "ok": true
+    },
+    {
+      "id": "lofty-dfi",
+      "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+      "horaUtc": "2026-12-04T14:18:13Z",
+      "copia": "fuentes/lofty-dfi.txt",
+      "sha256": "0b4a0342a2b56139c157e5e1cfd910092777280628253f58ac44abf0bfb78503",
+      "comprobaciones": [
+        "Lofty AI, Inc\\. . Statement of Charges . S-22-3480-26-SC01",
+        "unregistered membership interests in real estate limited liability companies",
+        "right to request a hearing on the Statement of Charges"
+      ],
+      "ok": true
+    },
+    {
+      "id": "redswan-web",
+      "url": "https://redswan.io/",
+      "horaUtc": "2026-12-04T14:19:21Z",
+      "copia": "fuentes/redswan-web.txt",
+      "sha256": "67bb1a59bc4fa8da3ba53b238109f67d54680c04cc31fd34c3d0bf39530e1245",
+      "comprobaciones": [
+        "Securities are offered through RedSwan Markets, LLC",
+        "registered broker-dealer and member FINRA/SIPC",
+        "Information is intended for accredited investors only"
+      ],
+      "ok": true
+    },
+    {
+      "id": "finra-redswan",
+      "url": "https://brokercheck.finra.org/firm/summary/322259",
+      "horaUtc": "2026-12-04T14:26:30Z",
+      "copia": "fuentes/finra-redswan.txt",
+      "sha256": "6b3e1ffd3af130fa743f1a09cd7d35335100f3d08da33050a081e4022cde6d70",
+      "comprobaciones": [
+        "REDSWAN MARKETS, LLC",
+        "CRD#: 322259/SEC#: 8-71020",
+        "Brokerage Firm Regulated by FINRA"
+      ],
+      "ok": true
+    },
+    {
+      "id": "dreyfus-bclxx",
+      "url": "https://www.dreyfus.com/products/mm/fund/bny-dreyfus-on-chain-liquidity-fund.html",
+      "horaUtc": "2026-12-04T14:18:37Z",
+      "copia": "fuentes/dreyfus-bclxx.txt",
+      "sha256": "d97dcb0020dec68908dc664436fce4f7053dc57773622585b5a05c348111b523",
+      "comprobaciones": [
+        "BNY Dreyfus On-Chain Liquidity Fund",
+        "BCLXX",
+        "designed for purchase by stablecoin issuers and institutional investors",
+        "The fund does not invest in stablecoins"
+      ],
+      "ok": true
+    },
+    {
+      "id": "hkma-cmudap",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
+      "horaUtc": "2026-12-04T14:19:00Z",
+      "copia": "fuentes/hkma-cmudap.txt",
+      "sha256": "7a521155e64bf64b43b2f281241acda1961aa750ec4c1b754bfc42ac88f1c043",
+      "comprobaciones": [
+        "official launch of CMU Digital Asset Platform",
+        "Developed and operated by CMU OmniClear Limited",
+        "tokenisation of traditional debt securities"
+      ],
+      "ok": true
+    },
+    {
+      "id": "cmuomniclear-web",
+      "url": "https://www.cmuomniclear.com/",
+      "horaUtc": "2026-12-04T14:26:02Z",
+      "copia": "fuentes/cmuomniclear-web.txt",
+      "sha256": "39ac3081aae98898f57e7a39378d21d2b5f93146dad2f37e0269fd88e5eb9c2d",
+      "comprobaciones": [
+        "CMU Digital Asset Platform",
+        "tokenisation of traditional debt securities"
+      ],
+      "ok": true
+    },
+    {
+      "id": "zamanat-fondo",
+      "url": "https://www.zamanathq.com/zamanat-news/zamanat-fund-launch",
+      "horaUtc": "2026-12-04T14:19:07Z",
+      "copia": "fuentes/zamanat-fondo.txt",
+      "sha256": "d0b19f6bfa03e652f3805fea7a7eb3bfe882c168f613f74d5606bed54636ec14",
+      "comprobaciones": [
+        "Zamanat Fund CEIC Limited",
+        "DFSA-regulated closed-ended fund registered as an Exempt Fund",
+        "ZM1 Investment Tokens",
+        "Professional Client"
+      ],
+      "ok": true
+    },
+    {
+      "id": "nuva-web",
+      "url": "https://nuva.finance/",
+      "horaUtc": "2026-12-04T14:25:49Z",
+      "copia": "fuentes/nuva-web.txt",
+      "sha256": "7eeea61d852e4b0753510ba7c85c644a93771c474b56b29fe6347f582c00813f",
+      "comprobaciones": [
+        "can access NUVA vaults, subject to AML screening and geo-blocks",
+        "Outcomes are not guaranteed",
+        "originated by Figure"
+      ],
+      "ok": true
+    },
+    {
+      "id": "animoca-nuva",
+      "url": "https://www.animocabrands.com/announcement/animoca-brands-and-franklin-templeton-collaborate-to-expand-institutional-access-to-tokenized-investments",
+      "horaUtc": "2026-12-04T14:19:11Z",
+      "copia": "fuentes/animoca-nuva.txt",
+      "sha256": "c5bbd173ded36fb4d62e7c18770f6f2a70af0c49338604665ed7be2e37d62234",
+      "comprobaciones": [
+        "NUVA, the Animoca Brands-backed vault marketplace",
+        "Franklin Templeton"
+      ],
+      "ok": true
+    },
+    {
+      "id": "komainu-web",
+      "url": "https://www.komainu.com/",
+      "horaUtc": "2026-12-04T14:19:42Z",
+      "copia": "fuentes/komainu-web.txt",
+      "sha256": "8a63973f09c7df17569c598d55df9ff5bc82007ab89c6f658d6e4b7f8fc1f7d6",
+      "comprobaciones": [
+        "The regulated bridge for tokenized finance"
+      ],
+      "ok": true
+    },
+    {
+      "id": "komainu-about",
+      "url": "https://www.komainu.com/about",
+      "horaUtc": "2026-12-04T14:25:24Z",
+      "copia": "fuentes/komainu-about.txt",
+      "sha256": "1a36079a21a3ce2dc16a02b768ce9f036ba4242f9a1980e7d5916286437d08d9",
+      "comprobaciones": [
+        "Virtual Asset Service Provider \\[VASP\\] licence from Virtual Asset Regulatory Authority in Dubai",
+        "Regulatory Approval from the Jersey Financial Services Commission",
+        "Founded as a Joint Venture by Nomura, CoinShares and Ledger"
+      ],
+      "ok": true
+    },
+    {
+      "id": "aviva-digital",
+      "url": "https://www.avivainvestors.com/en-gb/about/company-news/2026/10/aviva-investors-launches-tokenised-share-class-for-sterling-liquidity-fund/",
+      "horaUtc": "2026-12-04T14:18:54Z",
+      "copia": "fuentes/aviva-digital.txt",
+      "sha256": "135bc734c78ba34e4c26ad99d47bf1a1c3ba9dae8de87b53be841b438997085b",
+      "comprobaciones": [
+        "supported by Komainu, a regulated institutional digital asset custodian",
+        "tokenised share class"
+      ],
+      "ok": true
+    },
+    {
+      "id": "caceis-quienes",
+      "url": "https://www.caceis.com/who-we-are/",
+      "horaUtc": "2026-12-04T14:25:44Z",
+      "copia": "fuentes/caceis-quienes.txt",
+      "sha256": "302149329c100df7ddaa22a4ea399778cdb85a4bdfbdf0a39a3189c8e229cebd",
+      "comprobaciones": [
+        "CACEIS is the asset servicing banking group of Crédit Agricole"
+      ],
+      "ok": true
+    },
+    {
+      "id": "caceis-web",
+      "url": "https://www.caceis.com/",
+      "horaUtc": "2026-12-04T14:19:47Z",
+      "copia": "fuentes/caceis-web.txt",
+      "sha256": "1ce860364166e869d01cdcb5aba75fadd393b8534a5e049e64325c04c43674eb",
+      "comprobaciones": [
+        "EURXT is a MiCA compliant stablecoin for CACEIS clients"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tangany-web",
+      "url": "https://www.tangany.com/",
+      "horaUtc": "2026-12-04T14:19:28Z",
+      "copia": "fuentes/tangany-web.txt",
+      "sha256": "13fc2a89adf3d99f1f98ebe665d8ff89b0555281f790491db45fcac7f9555fb9",
+      "comprobaciones": [
+        "holds the Crypto Custody license",
+        "Support for tokenized assets"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tangany-imprint",
+      "url": "https://www.tangany.com/imprint",
+      "horaUtc": "2026-12-04T14:25:39Z",
+      "copia": "fuentes/tangany-imprint.txt",
+      "sha256": "c1d745da29afa546e8337c96d77609d1d7d8de2e0567b2d1252182a43d1d76d4",
+      "comprobaciones": [
+        "Tangany GmbH",
+        "BaFin License: 50085612"
+      ],
+      "ok": true
+    },
+    {
+      "id": "cashlink-web",
+      "url": "https://cashlink.de/",
+      "horaUtc": "2026-12-04T14:19:36Z",
+      "copia": "fuentes/cashlink-web.txt",
+      "sha256": "32f7e06bdfb6ed09a22f457dc199bbdc1e45586e2eeec73e2ad2b722f80b82d5",
+      "comprobaciones": [
+        "token-basierter Wertpapiere"
+      ],
+      "ok": true
+    },
+    {
+      "id": "cashlink-imprint",
+      "url": "https://cashlink.de/en/imprint",
+      "horaUtc": "2026-12-04T14:25:32Z",
+      "copia": "fuentes/cashlink-imprint.txt",
+      "sha256": "96aeaa5090995d69a08006df76fb0967f0f997ed8906f002aa8acc1a15c6d666",
+      "comprobaciones": [
+        "BaFin-Lizenz: 10160302",
+        "Kryptowertpapierregisters"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 241 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-04.json (comprobar-radar.mjs y cambios-radar.json)."
+}

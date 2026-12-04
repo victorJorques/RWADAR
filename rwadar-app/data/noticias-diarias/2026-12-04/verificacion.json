@@ -1,0 +1,140 @@
+{
+ "version": 1,
+ "pase": 1,
+ "fecha": "2026-12-04",
+ "edicionSha256": "03c79ef010760624360770a7adf3cfe72ee261fc82104c6d8cacc0f9728779a3",
+ "veredicto": "conforme",
+ "hoyCorrecto": true,
+ "faltaAlgo": [],
+ "correcciones": [],
+ "noticias": [
+  {
+   "id": "rwaxyz-activos-tokenizados-bajan-suben-titulares",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://app.rwa.xyz/networks",
+    "http": 200,
+    "horaUtc": "2026-12-04T14:41:20Z",
+    "sha256": "0d901f075c77872340f112491400f12c0d461cba0459713bd301b3b0e7bc68c0",
+    "caida": false
+   },
+   "literal": "Distributed Asset Value $41.69B ▼ 2,46% from 30d ago [...] Total RWA Holders 6.022.492 ▲ +6,61% from 30d ago [...] 1 Ethereum 3384 $ 14.277.050.671 [...] 2 BNB Chain 3096 $ 6.527.374.758 [...] 3 Solana 3600 $ 5.174.653.958 [...] as of 12/04/2026",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "obligate-supera-1000-millones-emitidos",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://www.obligate.com/",
+    "http": 200,
+    "horaUtc": "2026-12-04T14:41:20Z",
+    "sha256": "4354bc079b3ace6b59b7351fa2d60efbfc5fd820d4477a2a19015c2438c408f9",
+    "caida": false
+   },
+   "literal": "December 3, 2026 News Obligate Surpasses $1 Billion in Platform Volume As Institutional Money Moves On Chain [...] 1B+ ISSUED ON OBLIGATE",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "alpaca-finra-custodia-acciones-tokenizadas",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
+    "http": 200,
+    "horaUtc": "2026-12-04T14:41:20Z",
+    "sha256": "b1bd4baca2b1da086161a04ce0cc42316ee8eed2ded83b900e3a8fd15f660661",
+    "caida": false
+   },
+   "literal": "backing more than 90% of tokenized stocks",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "midas-mtbill-redstone-settle-salida-inmediata",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
+    "http": 200,
+    "horaUtc": "2026-12-04T14:41:20Z",
+    "sha256": "93bdac6a8a561576af98c88c052aa18052c00e716e3d620c5dbb8b7bb12b0ccc",
+    "caida": false
+   },
+   "literal": "No KYC is needed to sell mTBILL on Settle",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "yapi-kredi-bono-verde-digital-ifc",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://yapikrediinvestorrelations.com/en/publications/detail/Pioneering-step-in-Turkiyes-Capital-markets/899/2852/0",
+    "http": 200,
+    "horaUtc": "2026-12-04T14:41:20Z",
+    "sha256": "a3f314db8d5948156594dc5e1e4ddcb9b8b030da94af690d98f6861e406c6cbc",
+    "caida": false
+   },
+   "literal": "Yapı Kredi completes Türkiye’s first-ever green digitally native notes transaction amounting USD 100 million [...] International Finance Corporation (IFC) as purchaser [...] issued and settled on the same day (T+0) [...] Istanbul, 26 November 2026",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "hkma-cmu-dap-plataforma-bonos-digitales",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
+    "http": 200,
+    "horaUtc": "2026-12-04T14:41:20Z",
+    "sha256": "987dfad9ff5b00bcfaf5a869b99aff49de8e1244988b56ac65dada98fb54ae8c",
+    "caida": false
+   },
+   "literal": "announced today (25 November) the official launch of CMU Digital Asset Platform (CMU DAP). Developed and operated by CMU OmniClear Limited (CMU OmniClear) on behalf of the HKMA",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "bce-valores-tokenizados-garantia-2027",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+    "http": 200,
+    "horaUtc": "2026-12-04T14:41:20Z",
+    "sha256": "7c6d029ac422f4f1e8c967dd489e2c2da84a5432cefc4434c6cb090d9a357a1f",
+    "caida": false
+   },
+   "literal": "June 2027",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  },
+  {
+   "id": "lofty-cargos-regulador-washington",
+   "veredicto": "confirmada",
+   "fuente": {
+    "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+    "http": 200,
+    "horaUtc": "2026-12-04T14:41:20Z",
+    "sha256": "800e4eed0f183e9ff191e490544e9c815c490ad926291cdd22e36c419d08d9ff",
+    "caida": false
+   },
+   "literal": "On November 13, 2026, the Washington State Department of Financial Institutions Division of Securities entered a Statement of Charges (S-22-3480-26-SC01) against Lofty AI, Inc. [...] offered and sold $1,200,000 of unregistered membership interests in real estate limited liability companies to at least 7 Washington investors",
+   "titularRespaldado": true,
+   "fotoAdecuada": true,
+   "personas": false,
+   "fechaCorrecta": true
+  }
+ ]
+}

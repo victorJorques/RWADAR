@@ -1,0 +1,223 @@
+{
+ "version": 1,
+ "fecha": "2026-12-04",
+ "guia": {
+  "ruta": "rwadar-editorial-source/noticias/GUIA-TITULARES.md",
+  "sha256": "728b4c59aa61ee47b0e3eaabc1a30e826866c9859f3c40e4777a675b4a57de6f"
+ },
+ "noticias": [
+  {
+   "id": "rwaxyz-activos-tokenizados-bajan-suben-titulares",
+   "propuestas": {
+    "es": [
+     "Menos valor en los activos en token, pero más titulares",
+     "41.690 millones en token: menos valor y más titulares",
+     "Activos en token: un 2,46 % menos en un mes, más carteras"
+    ],
+    "en": [
+     "Tokenised asset value dips, but holders keep rising",
+     "$41.69bn in tokens: less value, more holders",
+     "Tokenised assets: 2.46% down in a month, more wallets"
+    ]
+   },
+   "elegido": {
+    "es": "Menos valor en los activos en token, pero más titulares",
+    "en": "Tokenised asset value dips, but holders keep rising"
+   },
+   "motivo": "Cuenta el contraste que el lector no espera (baja el valor, suben los titulares) sin exagerar la caída.",
+   "heredado": null,
+   "foto": {
+    "clave": "real-pantalla-cotizaciones-grafico",
+    "encaje": "propia",
+    "alternativas": [
+     "real-sala-servidores-bastidores"
+    ],
+    "faltaria": null
+   }
+  },
+  {
+   "id": "obligate-supera-1000-millones-emitidos",
+   "propuestas": {
+    "es": [
+     "Obligate pasa de 1.000 millones en bonos digitales emitidos",
+     "Mil millones en pagarés digitales: la cifra de Obligate",
+     "La plataforma suiza de bonos digitales supera 1.000 millones"
+    ],
+    "en": [
+     "Obligate passes 1 billion in digital bonds issued",
+     "A billion in digital notes: Obligate's milestone",
+     "Swiss digital bond platform tops 1 billion"
+    ]
+   },
+   "elegido": {
+    "es": "Obligate pasa de 1.000 millones en bonos digitales emitidos",
+    "en": "Obligate passes 1 billion in digital bonds issued"
+   },
+   "motivo": "Nombre y cifra, sin decir que es dinero invertido hoy.",
+   "heredado": null,
+   "foto": {
+    "clave": "red-europea",
+    "encaje": "generica",
+    "alternativas": [
+     "real-servidores-cables",
+     "bonos-emision"
+    ],
+    "faltaria": "Una vista de Zug o Zúrich sin rótulos."
+   }
+  },
+  {
+   "id": "alpaca-finra-custodia-acciones-tokenizadas",
+   "propuestas": {
+    "es": [],
+    "en": []
+   },
+   "elegido": {
+    "es": "El bróker del 90 % de las acciones en token, con sí de FINRA",
+    "en": "The broker behind 90% of tokenised stocks gets FINRA nod"
+   },
+   "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
+   "heredado": "2026-12-03",
+   "foto": {
+    "clave": "real-bolsa-nueva-york-fachada",
+    "encaje": "propia",
+    "alternativas": [
+     "real-sec-washington",
+     "acciones-eeuu"
+    ],
+    "faltaria": null
+   }
+  },
+  {
+   "id": "midas-mtbill-redstone-settle-salida-inmediata",
+   "propuestas": {
+    "es": [],
+    "en": []
+   },
+   "elegido": {
+    "es": "mTBILL, letras de EE. UU. en token, suma otra salida rápida",
+    "en": "mTBILL, tokenised US T-bills, adds another quick exit"
+   },
+   "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
+   "heredado": "2026-12-03",
+   "foto": {
+    "clave": "real-tesoro-eeuu-fachada",
+    "encaje": "propia",
+    "alternativas": [
+     "fondos-liquidez",
+     "moneda-digital"
+    ],
+    "faltaria": null
+   }
+  },
+  {
+   "id": "bce-valores-tokenizados-garantia-2027",
+   "propuestas": {
+    "es": [],
+    "en": []
+   },
+   "elegido": {
+    "es": "El BCE aceptará ciertos valores tokenizados en garantía",
+    "en": "ECB to accept some tokenised securities as collateral"
+   },
+   "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
+   "heredado": "2026-12-03",
+   "foto": {
+    "clave": "real-bce-francfort",
+    "encaje": "propia",
+    "alternativas": [
+     "instituciones-ue",
+     "real-monedas-euro-bandera"
+    ],
+    "faltaria": null
+   }
+  },
+  {
+   "id": "yapi-kredi-bono-verde-digital-ifc",
+   "propuestas": {
+    "es": [
+     "Turquía estrena su primer bono verde digital: 100 millones",
+     "Un banco turco emite un bono verde en cadena para IFC",
+     "Bonos verdes en token: Yapı Kredi coloca 100 millones"
+    ],
+    "en": [
+     "Türkiye debuts its first green digital bond: 100 million",
+     "A Turkish bank issues an on-chain green bond for IFC",
+     "Green bonds as tokens: Yapı Kredi places 100 million"
+    ]
+   },
+   "elegido": {
+    "es": "Turquía estrena su primer bono verde digital: 100 millones",
+    "en": "Türkiye debuts its first green digital bond: 100 million"
+   },
+   "motivo": "El país y la cifra llaman más que el nombre del banco; el resumen aclara que no fue al público.",
+   "heredado": null,
+   "foto": {
+    "clave": "pagares-deuda",
+    "encaje": "propia",
+    "alternativas": [
+     "bonos-emision"
+    ],
+    "faltaria": null
+   }
+  },
+  {
+   "id": "hkma-cmu-dap-plataforma-bonos-digitales",
+   "propuestas": {
+    "es": [
+     "Hong Kong lanza su plataforma oficial para bonos digitales",
+     "El banco central de Hong Kong ya liquida bonos en cadena",
+     "CMU DAP: la vía de Hong Kong para la deuda tokenizada"
+    ],
+    "en": [
+     "Hong Kong launches its official digital bond platform",
+     "Hong Kong's central bank now settles bonds on-chain",
+     "CMU DAP: Hong Kong's route for tokenised debt"
+    ]
+   },
+   "elegido": {
+    "es": "Hong Kong lanza su plataforma oficial para bonos digitales",
+    "en": "Hong Kong launches its official digital bond platform"
+   },
+   "motivo": "«Hong Kong» y «oficial» dicen quién y qué; sin siglas en el titular.",
+   "heredado": null,
+   "foto": {
+    "clave": "bonos-emision",
+    "encaje": "propia",
+    "alternativas": [
+     "pagares-deuda",
+     "banco-sala"
+    ],
+    "faltaria": null
+   }
+  },
+  {
+   "id": "lofty-cargos-regulador-washington",
+   "propuestas": {
+    "es": [
+     "El regulador de Washington presenta cargos contra Lofty",
+     "Lofty, acusada de vender participaciones sin registrar",
+     "Cargos contra Lofty por 1,2 millones en participaciones"
+    ],
+    "en": [
+     "Washington regulator files charges against Lofty",
+     "Lofty accused of selling unregistered interests",
+     "Charges against Lofty over 1.2 million in interests"
+    ]
+   },
+   "elegido": {
+    "es": "El regulador de Washington presenta cargos contra Lofty",
+    "en": "Washington regulator files charges against Lofty"
+   },
+   "motivo": "Dice quién acusa y a quién, sin dar por probado nada: es un pliego de cargos.",
+   "heredado": null,
+   "foto": {
+    "clave": "documentos-consulta",
+    "encaje": "propia",
+    "alternativas": [
+     "alerta-fraude-3"
+    ],
+    "faltaria": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# Entrega 2026-12-04 · copias que se quedan en disco (con su SHA-256 en fuentes/lecturas-*.json) y no van a Git:
+# - respuestas de API y código con identificadores públicos que el escáner de secretos (gitleaks) confunde con claves
+#   (y, en el código de la app de Brickwise y la API de cada emisión, nombres de personas de los emisores);
+# - lo crudo del vigía.
+vigia-crudo/
+fuentes/bws-brickwise-api-asset-at0000a2wce8.txt
+fuentes/bws-brickwise-api-asset-at0000a2zt84.txt
+fuentes/bws-brickwise-api-asset-at0000a324b4.txt
+fuentes/bws-brickwise-api-v1-assets.txt
+fuentes/bws-brickwise-api-v2-assets.txt
+fuentes/bws-brickwise-app-codigo.txt

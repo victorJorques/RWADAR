@@ -1,58 +1,58 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-03",
+  "actualizadoEl": "2026-12-04",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
-      "id": "sec-comite-inversores-acciones-tokenizadas",
-      "fecha": "2026-12-03",
+      "id": "rwaxyz-activos-tokenizados-bajan-suben-titulares",
+      "fecha": "2026-12-04",
       "seccion": "hoy",
-      "categoria": "regulacion",
+      "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "La SEC debate hoy en público las acciones en token",
-      "resumen": "El comité asesor de inversores de la SEC, el supervisor de los mercados de EE. UU., celebra hoy, 03/12, a las 9:30 de Nueva York (15:30 en España) una sesión pública a distancia. En el orden del día, un panel sobre tokenizar acciones de empresas cotizadas de EE. UU. y la «exención de innovación» de la SEC.",
-      "porQueImporta": "El comité asesora a la SEC, no aprueba normas, y el aviso oficial no adelanta conclusiones. Aun así, da pistas de hacia dónde puede ir EE. UU. con las acciones tokenizadas.",
+      "titulo": "Menos valor en los activos en token, pero más titulares",
+      "resumen": "Según RWA.xyz, a 04/12 los activos reales tokenizados que se pueden mover entre carteras suman 41.690 millones de dólares, un 2,46 % menos que hace 30 días. Los titulares suben un 6,61 %, hasta 6.022.492. Ethereum sigue en cabeza (14.277 millones), por delante de BNB Chain y Solana.",
+      "porQueImporta": "La bajada puede deberse a precios o a cambios en lo que cuenta el agregador, no solo a salidas de dinero. Y los titulares son carteras, no personas: una misma persona puede tener varias.",
       "en": {
-        "titulo": "The SEC debates tokenised stocks in public today",
-        "resumen": "The SEC’s Investor Advisory Committee, advising the US markets regulator, holds a public remote meeting today, 03/12, at 9:30 a.m. New York time (3:30 p.m. in Spain). Its agenda includes a panel on tokenising US public company shares and the SEC’s Innovation Exemption.",
-        "porQueImporta": "The committee advises the SEC and does not adopt rules, and the official notice gives no conclusions. Still, it hints at where the US may go with tokenised stocks.",
-        "tituloInformativo": "SEC Investor Advisory Committee meets in public on 03/12 with a panel on tokenising US public company shares"
+        "titulo": "Tokenised asset value dips, but holders keep rising",
+        "resumen": "According to RWA.xyz, as of 04/12 tokenised real-world assets that can move between wallets total $41.69 billion, 2.46% less than 30 days ago. Holders rose 6.61% to 6,022,492. Ethereum is still in the lead ($14.28bn), ahead of BNB Chain and Solana.",
+        "porQueImporta": "The fall may reflect prices or changes in what the aggregator counts, not only money leaving. And holders are wallets, not people: one person can have several.",
+        "tituloInformativo": "RWA.xyz: distributed tokenised assets total $41.69bn as of 04/12 (-2.46% in 30 days); holders +6.61%"
       },
       "fuente": {
-        "nombre": "Federal Register (govinfo.gov): aviso de la SEC del 24/11/2026 sobre la sesión pública del 03/12/2026 de su comité asesor de inversores",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24202.htm",
-        "tipo": "regulador"
+        "nombre": "RWA.xyz, panel de redes de activos reales tokenizados (datos a 04/12/2026)",
+        "url": "https://app.rwa.xyz/networks",
+        "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-03",
-      "tituloInformativo": "El comité asesor de inversores de la SEC celebra el 03/12 una sesión pública con un panel sobre tokenizar acciones de cotizadas de EE. UU."
+      "consultadaEl": "2026-12-04",
+      "tituloInformativo": "RWA.xyz: los activos tokenizados distribuidos suman 41.690 millones de dólares a 04/12 (−2,46 % en 30 días); titulares, +6,61 %"
     },
     {
-      "id": "rwaxyz-bnb-chain-supera-ethereum-fondos-tesoro",
+      "id": "obligate-supera-1000-millones-emitidos",
       "fecha": "2026-12-03",
       "seccion": "hoy",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "BNB Chain ya supera a Ethereum en fondos del Tesoro en token",
-      "resumen": "Según RWA.xyz, a 03/12 los fondos tokenizados de deuda pública de EE. UU. (letras, bonos y monetarios que invierten en ellos) suman 14.270 millones de dólares. BNB Chain es la red con más: 4.600 millones en 37 activos, por delante de Ethereum (4.300 millones en 72). Stellar (2.100) adelanta a Solana (1.900).",
-      "porQueImporta": "La red decide con qué carteras y plataformas se puede usar cada token. Son datos de un agregador privado, no de los emisores, y pueden cambiar de un día para otro.",
+      "titulo": "Obligate pasa de 1.000 millones en bonos digitales emitidos",
+      "resumen": "Obligate, la plataforma suiza de bonos y pagarés digitales (eNotes) para empresas e inversores profesionales, anunció el 03/12 que ha superado los 1.000 millones de dólares de volumen en su plataforma. Su portada dice que se han emitido en ella más de 1.000 millones.",
+      "porQueImporta": "Es una cifra acumulada desde el inicio y la da la propia empresa: no es lo que hay invertido hoy ni dice cómo van esos bonos. Obligate está en el radar de RWAdar.",
       "en": {
-        "titulo": "BNB Chain overtakes Ethereum in tokenised Treasury funds",
-        "resumen": "According to RWA.xyz, as of 03/12 tokenised US government debt funds (bills, bonds and money market funds investing in them) total $14.27 billion. BNB Chain is the largest network: $4.6 billion in 37 assets, ahead of Ethereum ($4.3 billion in 72). Stellar ($2.1bn) is ahead of Solana ($1.9bn).",
-        "porQueImporta": "The network determines which wallets and platforms each token can be used with. These are figures from a private aggregator, not from the issuers, and they can change from one day to the next.",
-        "tituloInformativo": "RWA.xyz: BNB Chain holds $4.6bn of tokenised US Treasury funds as of 03/12, ahead of Ethereum’s $4.3bn"
+        "titulo": "Obligate passes 1 billion in digital bonds issued",
+        "resumen": "Obligate, the Swiss platform for digital bonds and notes (eNotes) for companies and professional investors, announced on 03/12 that it has passed $1 billion in platform volume. Its home page says more than 1 billion has been issued on it.",
+        "porQueImporta": "It is a cumulative figure since launch and comes from the company itself: it is not what is invested today and says nothing about how those bonds are doing. Obligate is on the RWAdar radar.",
+        "tituloInformativo": "Obligate says it passed $1 billion in platform volume on 03/12"
       },
       "fuente": {
-        "nombre": "RWA.xyz, panel de fondos tokenizados del Tesoro de EE. UU., tabla por redes (datos a 03/12/2026)",
-        "url": "https://app.rwa.xyz/treasuries",
+        "nombre": "Obligate, portada (anuncio del 03/12/2026: «Obligate Surpasses $1 Billion in Platform Volume»)",
+        "url": "https://www.obligate.com/",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-03",
-      "tituloInformativo": "RWA.xyz: BNB Chain suma 4.600 millones de dólares en fondos tokenizados del Tesoro de EE. UU. a 03/12, por delante de los 4.300 de Ethereum"
+      "consultadaEl": "2026-12-04",
+      "tituloInformativo": "Obligate anuncia el 03/12 que supera los 1.000 millones de dólares de volumen en su plataforma"
     },
     {
       "id": "alpaca-finra-custodia-acciones-tokenizadas",
       "fecha": "2026-12-02",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "El bróker del 90 % de las acciones en token, con sí de FINRA",
@@ -69,31 +69,8 @@
         "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-03",
+      "consultadaEl": "2026-12-04",
       "tituloInformativo": "FINRA aprueba que Alpaca Clearing custodie, compense y negocie valores digitales, incluidas las acciones tokenizadas"
-    },
-    {
-      "id": "sharegain-digital-asset-prestamo-valores-canton",
-      "fecha": "2026-12-02",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Prestar tus acciones, ahora también en token: Sharegain",
-      "resumen": "Sharegain, que gestiona el préstamo de valores de brókeres, bancos y gestoras para sus clientes, anuncia el 02/12 con Digital Asset que lleva ese servicio a los valores tokenizados. Como primer paso ya opera en Canton Network, la red de Digital Asset.",
-      "porQueImporta": "El préstamo de valores deja a otros tus acciones a cambio de un ingreso. Sharegain no vende a particulares: llegaría a través de cada bróker o banco que lo contrate, con sus riesgos (contraparte y garantías).",
-      "en": {
-        "titulo": "Lending your shares, now as tokens too: Sharegain",
-        "resumen": "Sharegain, which runs securities lending for brokers, banks and wealth managers on behalf of their clients, announces on 02/12 with Digital Asset that it is extending that service to tokenised securities. As a first step it is already live on Canton Network, Digital Asset’s network.",
-        "porQueImporta": "Securities lending lends your shares to others in exchange for income. Sharegain does not sell to individuals: it would come through each broker or bank that uses it, with its own risks (counterparty and collateral).",
-        "tituloInformativo": "Sharegain and Digital Asset partner to extend securities lending to tokenised markets; Sharegain is live on Canton"
-      },
-      "fuente": {
-        "nombre": "Digital Asset, comunicado del 02/12/2026 sobre su acuerdo con Sharegain",
-        "url": "https://blog.digitalasset.com/press-release/sharegain-and-digital-asset-partner-to-advance-securities-lending",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-03",
-      "tituloInformativo": "Sharegain y Digital Asset se alían para llevar el préstamo de valores a los mercados tokenizados; Sharegain ya opera en Canton"
     },
     {
       "id": "midas-mtbill-redstone-settle-salida-inmediata",
@@ -115,54 +92,54 @@
         "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-03",
+      "consultadaEl": "2026-12-04",
       "tituloInformativo": "Midas añade RedStone Settle como vía de reembolso inmediato de mTBILL, su token de letras del Tesoro de EE. UU."
     },
     {
-      "id": "plume-boveda-blackopal-binance-wallet",
-      "fecha": "2026-11-30",
+      "id": "yapi-kredi-bono-verde-digital-ifc",
+      "fecha": "2026-11-26",
       "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
-      "titulo": "Cobros con tarjeta en Brasil, en token en Binance Wallet",
-      "resumen": "Plume lleva a la nueva sección RWA Earn de Binance Wallet su bóveda BlackOpal, ligada a pagos con tarjeta en Brasil, y después la de crédito de FalconX. Se suscribe con USDT o USDC y el token queda en la cartera del usuario; la campaña incluye premios en BNB.",
-      "porQueImporta": "Acerca activos reales a los usuarios de una gran cartera cripto. Antes de suscribir, la sección enseña de cada bóveda sus activos, de dónde sale el rendimiento, las comisiones y cómo se sale: son productos en cadena, con riesgos.",
+      "titulo": "Turquía estrena su primer bono verde digital: 100 millones",
+      "resumen": "Yapı Kredi, banco turco, emitió un bono verde nativo digital de 100 millones de dólares, el primero de Turquía, en la infraestructura de registro distribuido de Euroclear. Lo compró IFC, del Grupo Banco Mundial; se emitió y liquidó el mismo día y financiará energía solar, eólica y eficiencia, entre otros.",
+      "porQueImporta": "Muestra que los bonos digitales ya se usan en mercados emergentes. Pero no se ofreció al público: lo compró un inversor institucional.",
       "en": {
-        "titulo": "Brazil card payments, as tokens inside Binance Wallet",
-        "resumen": "Plume brings its BlackOpal vault, linked to card payments in Brazil, to Binance Wallet’s new RWA Earn section, with FalconX’s credit vault to follow. Users subscribe with USDT or USDC and keep the token in their own wallet; the campaign includes BNB rewards.",
-        "porQueImporta": "It brings real-world assets to users of a large crypto wallet. Before subscribing, the section shows each vault’s underlying assets, yield sources, fees and how to exit; these are on-chain products with their own risks.",
-        "tituloInformativo": "Plume launches its BlackOpal vault, with FalconX Credit to follow, in Binance Wallet’s RWA Earn hub"
+        "titulo": "Türkiye debuts its first green digital bond: 100 million",
+        "resumen": "Yapı Kredi, a Turkish bank, issued a $100 million green digitally native note, Türkiye's first, on Euroclear's distributed ledger infrastructure. It was bought by IFC, part of the World Bank Group; it was issued and settled on the same day and will finance solar, wind and efficiency, among others.",
+        "porQueImporta": "It shows digital bonds are already used in emerging markets. But it was not offered to the public: an institutional investor bought it.",
+        "tituloInformativo": "Yapı Kredi completes Türkiye's first green digitally native note, $100 million, with IFC as purchaser (26/11)"
       },
       "fuente": {
-        "nombre": "Plume, comunicado del 30/11/2026 sobre sus bóvedas en Binance Wallet",
-        "url": "https://www.plume.org/blog/plume-expands-institutional-rwa-access-through-binance-wallet",
+        "nombre": "Yapı Kredi, relación con inversores: «Pioneering step in Türkiye's Capital markets» (26/11/2026)",
+        "url": "https://yapikrediinvestorrelations.com/en/publications/detail/Pioneering-step-in-Turkiyes-Capital-markets/899/2852/0",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-03",
-      "tituloInformativo": "Plume lleva su bóveda BlackOpal, y después FalconX Credit, a la sección RWA Earn de Binance Wallet"
+      "consultadaEl": "2026-12-04",
+      "tituloInformativo": "Yapı Kredi completa el primer bono verde nativo digital de Turquía, de 100 millones de dólares, con IFC como comprador (26/11)"
     },
     {
-      "id": "reental-incidente-seguridad-18-noviembre",
-      "fecha": "2026-11-24",
+      "id": "hkma-cmu-dap-plataforma-bonos-digitales",
+      "fecha": "2026-11-25",
       "seccion": "importante",
-      "categoria": "riesgo",
-      "ambito": "España",
-      "titulo": "Reental repone con dinero propio los 499.000 USDT robados",
-      "resumen": "Reental, plataforma de inmuebles tokenizados, informa de que el 18/11 un ataque a credenciales de su equipo permitió sacar unos 499.000 USDT de sus contratos de reparto de rendimientos y de cierre de un proyecto, y mover tokens de inmuebles. Dice que ha recuperado todos esos tokens y volvió a operar el 21/11.",
-      "porQueImporta": "Repuso esos USDT con dinero propio; los robados no se han recuperado. Según Reental, los inmuebles y los derechos de los inversores siguen intactos y no ha visto robos desde sus carteras personales. Estudia ampliar las auditorías externas.",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Hong Kong lanza su plataforma oficial para bonos digitales",
+      "resumen": "La Autoridad Monetaria de Hong Kong (HKMA) lanzó el 25/11 CMU DAP, plataforma de su depositario central para emitir, liquidar y pagar cupones de deuda digital y tokenizar bonos tradicionales, con entrega contra pago en cadena. Más adelante quiere sumar fondos, otros activos reales y depósitos tokenizados.",
+      "porQueImporta": "Es infraestructura para bancos e instituciones, no un producto para particulares. Pero que un banco central tenga su propia vía en cadena para bonos acerca la deuda tokenizada al mercado de siempre.",
       "en": {
-        "titulo": "Reental repays 499,000 stolen USDT from its own funds",
-        "resumen": "Reental, a tokenised real estate platform, reports that on 18/11 an attack on its team’s credentials let attackers take about 499,000 USDT from its yield distribution and project closing contracts, and move property tokens. It says it has recovered all those tokens and resumed operations on 21/11.",
-        "porQueImporta": "It repaid those USDT from its own funds; the stolen ones are not yet recovered. Reental says the properties and investors’ rights remain intact and it found no thefts from their personal wallets. It is weighing wider external audits.",
-        "tituloInformativo": "Reental reports on the 18 November security incident: property tokens recovered and about 499,000 USDT repaid from its own funds"
+        "titulo": "Hong Kong launches its official digital bond platform",
+        "resumen": "The Hong Kong Monetary Authority (HKMA) launched CMU DAP on 25/11, a platform of its central depository to issue, settle and pay coupons on digital debt and to tokenise traditional bonds, with on-chain delivery versus payment. Later it plans to add funds, other real-world assets and tokenised deposits.",
+        "porQueImporta": "It is infrastructure for banks and institutions, not a product for individuals. But a central bank having its own on-chain route for bonds brings tokenised debt closer to the mainstream market.",
+        "tituloInformativo": "HKMA announces the official launch of the CMU Digital Asset Platform on 25/11"
       },
       "fuente": {
-        "nombre": "Reental, informe sobre el incidente de seguridad del 18 de noviembre de 2026",
-        "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
-        "tipo": "empresa"
+        "nombre": "Autoridad Monetaria de Hong Kong (HKMA), comunicado del 25/11/2026: «Launch of CMU Digital Asset Platform»",
+        "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
+        "tipo": "regulador"
       },
-      "consultadaEl": "2026-12-03",
-      "tituloInformativo": "Reental informa del incidente del 18 de noviembre: recupera los tokens de inmuebles y repone unos 499.000 USDT con fondos propios"
+      "consultadaEl": "2026-12-04",
+      "tituloInformativo": "La HKMA anuncia el 25/11 el lanzamiento oficial de CMU Digital Asset Platform"
     },
     {
       "id": "bce-valores-tokenizados-garantia-2027",
@@ -184,8 +161,31 @@
         "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-12-03",
+      "consultadaEl": "2026-12-04",
       "tituloInformativo": "El BCE amplía las garantías admisibles del Eurosistema a ciertos valores negociables emitidos en plataformas DLT autorizadas"
+    },
+    {
+      "id": "lofty-cargos-regulador-washington",
+      "fecha": "2026-11-13",
+      "seccion": "importante",
+      "categoria": "riesgo",
+      "ambito": "Mundo",
+      "titulo": "El regulador de Washington presenta cargos contra Lofty",
+      "resumen": "El regulador financiero del estado de Washington (EE. UU.) presentó el 13/11 un pliego de cargos contra Lofty AI, la plataforma de inmuebles en token. Le acusa de vender desde 2021, sin registrarlas, participaciones inmobiliarias por 1,2 millones de dólares a al menos 7 inversores del estado. Pide cese y multa.",
+      "porQueImporta": "Es una acusación, no una resolución firme: Lofty puede pedir una vista. Si tienes participaciones en Lofty, sigue el expediente; RWAdar lo ha añadido como alerta en su ficha del radar.",
+      "en": {
+        "titulo": "Washington regulator files charges against Lofty",
+        "resumen": "Washington State's (US) financial regulator filed a statement of charges on 13/11 against Lofty AI, the tokenised real estate platform. It alleges that since 2021 it sold unregistered interests in real estate companies worth $1.2 million to at least 7 investors in the state. It seeks a cease and desist order and fines.",
+        "porQueImporta": "It is an allegation, not a final ruling: Lofty can request a hearing. If you hold interests in Lofty, follow the case; RWAdar has added it as an alert to its radar entry.",
+        "tituloInformativo": "Washington DFI files a statement of charges against Lofty AI, Inc. on 13/11 over unregistered sales"
+      },
+      "fuente": {
+        "nombre": "Departamento de Instituciones Financieras de Washington (DFI): Lofty AI, Inc. – Statement of Charges – S-22-3480-26-SC01",
+        "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-04",
+      "tituloInformativo": "El DFI de Washington presenta el 13/11 un pliego de cargos contra Lofty AI, Inc. por ventas sin registrar"
     }
   ]
 }

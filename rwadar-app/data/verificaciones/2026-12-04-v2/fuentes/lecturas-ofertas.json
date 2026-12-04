@@ -1,0 +1,98 @@
+{
+ "amundi-articulo": {
+  "url": "https://about.amundi.com/article/amundi-extends-tokenisation-index-investing",
+  "horaUtc": "2026-12-04T14:23:30Z",
+  "http": 200,
+  "archivo": "fuentes/amundi-articulo.txt",
+  "sha256": "639559afc0e87e239aa4c3e4446006eb8c3689aecae68ceaa3d62cf842b3e66f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "finexity-bib": {
+  "url": "https://content.finexity.com/hubfs/documents/finexity-group/Bond-2026-2030/FINEXITY_BIB_Anleihe26_30_ISIN_B.pdf",
+  "horaUtc": "2026-12-04T14:23:02Z",
+  "http": 200,
+  "archivo": "fuentes/finexity-bib.txt",
+  "sha256": "56e053eb0c39c4285ac4c4e2b8d393dd2d7266037ccba40f2e29c87cacd7f2a5",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "finexity-eqs": {
+  "url": "https://www.eqs-news.com/de/news/corporate-news/finexity-ag-anleihe-2026-2030-ab-sofort-zeichenbar/d0a61970-4c07-430a-a04e-183fe0c58a71",
+  "horaUtc": "2026-12-04T14:23:14Z",
+  "http": 200,
+  "archivo": "fuentes/finexity-eqs.txt",
+  "sha256": "66877bbbfa79f151c551d754402b437d40a0347704e6203630db4d865560a452",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "finexity-ir": {
+  "url": "https://finexity-group.com/investor-relations/bond-2026-2030",
+  "horaUtc": "2026-12-04T14:23:07Z",
+  "http": 200,
+  "archivo": "fuentes/finexity-ir.txt",
+  "sha256": "7014439d944c9d2bc937772c8d21d8d707473f06644f19b71927f518051638a6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "finexity-termsheet": {
+  "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf",
+  "horaUtc": "2026-12-04T14:23:02Z",
+  "http": 200,
+  "archivo": "fuentes/finexity-termsheet.txt",
+  "sha256": "f6406254627ad54f988134848ec61848622211634315448dd00dbe1e557e710c",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "groma-invest": {
+  "url": "https://invest.groma.com/",
+  "horaUtc": "2026-12-04T14:23:20Z",
+  "http": 200,
+  "archivo": "fuentes/groma-invest.txt",
+  "sha256": "fbef56af4d1e13f9fdc9da4d41253eb0228a19af048ce8f432a8b90dd7242a2e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "groma-reit": {
+  "url": "https://www.gromareit.com/",
+  "horaUtc": "2026-12-04T14:23:24Z",
+  "http": 200,
+  "archivo": "fuentes/groma-reit.txt",
+  "sha256": "2996f50a04220d8e10990cd65eaa292ec364d4b23d2e180efdd45b08120bc654",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-clfix18": {
+  "url": "https://tokens.liqi.com.br/tokens/CLFIX?tranche=CLFIXUNQ18",
+  "horaUtc": "2026-12-04T14:15:04Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-clfix18.txt",
+  "sha256": "7a791b1e7e7169d3a714a443d35b6c453b7617c50d3f1d1426a1c4a9a09f787d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-lista": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-04T14:15:00Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-lista.txt",
+  "sha256": "4866efca9641b18b2f8ce0c5541a297ad2e4da812d2d5b475c226108077ede4b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "obligate-otfy": {
+  "url": "https://www.obligate.com/otfy",
+  "horaUtc": "2026-12-04T14:23:40Z",
+  "http": 200,
+  "archivo": "fuentes/obligate-otfy.txt",
+  "sha256": "f989567574cc583687929df6340d6205cca5a66b091af64ee2ccb4c19f594fe2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "obligate-portada": {
+  "url": "https://www.obligate.com/",
+  "horaUtc": "2026-12-04T14:23:45Z",
+  "http": 200,
+  "archivo": "fuentes/obligate-portada.txt",
+  "sha256": "6b342d18550cc1626a6f7b4726bafe405f69aacf828759dc87f15be4ef54468c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "securitize-hinc": {
+  "url": "https://securitize.io/hinc",
+  "horaUtc": "2026-12-04T14:23:35Z",
+  "http": 200,
+  "archivo": "fuentes/securitize-hinc.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

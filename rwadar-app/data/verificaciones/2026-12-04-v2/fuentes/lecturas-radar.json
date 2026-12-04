@@ -1,0 +1,114 @@
+{
+ "radar-axiology-bonos": {
+  "url": "https://tss.axiology.xyz/bonds",
+  "horaUtc": "2026-12-04T14:31:15Z",
+  "http": 403,
+  "archivo": "fuentes/radar-axiology-bonos.txt",
+  "sha256": "6308445b8d570a8bc96c57a43cbc9005ab9829c2a74c30ec2e664ec3283ad4a9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bitfinex-securities-web": {
+  "url": "https://www.bitfinex.com/securities/",
+  "horaUtc": "2026-12-04T14:31:45Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bitfinex-securities-web.txt",
+  "sha256": "b0c203f06cb942b113c8fa7248c67104127af053d164f80e128896c560886e0c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bitwise-pplus": {
+  "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+  "horaUtc": "2026-12-04T14:31:54Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bitwise-pplus.txt",
+  "sha256": "808fdd038597f7b1b411ae94b50e3cf9485b2537af09461cf41200b47c9448e4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-04T14:30:52Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-duk.txt",
+  "sha256": "816a14fd8722d89c147ce1f3c499cf7e8bb31ceabe2d113410dfce1c8945d14b",
+  "nota": "texto completo de la página (textContent, también lo plegado) con Chromium, sin sesión"
+ },
+ "radar-chinaamc-fondo-usd": {
+  "url": "https://www.chinaamc.com.hk/detail?fundId=FUSDDMMF&fundName=ChinaAMC-USD-Digital-Money-Market-Fund-%28Tokenized-Class-%28Primary-and-Secondary%29%29",
+  "horaUtc": "2026-12-04T14:31:21Z",
+  "http": 200,
+  "archivo": "fuentes/radar-chinaamc-fondo-usd.txt",
+  "sha256": "559611efd6c8abd66c580b56cd6a892b970ef594bd85b047393c6babf9aa8395",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-colb-web": {
+  "url": "https://www.colb.finance/",
+  "horaUtc": "2026-12-04T14:30:57Z",
+  "http": 200,
+  "archivo": "fuentes/radar-colb-web.txt",
+  "sha256": "8d462595ccfebc1a79e5aaf2b9e50348b30c567eaf7a875d24cfb357dbcc8534",
+  "nota": "texto completo de la página (textContent, también lo plegado) con Chromium, sin sesión"
+ },
+ "radar-edinet-dsquare-shinsapporo-registro": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "horaUtc": "2026-12-04T14:32:38Z",
+  "http": 200,
+  "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+  "sha256": "81096e523cd8d6839ec7b580bb09928427668be592a7807e8b74b753a28b4e27",
+  "nota": "PDF público, texto con pdftotext; nombres de personas retirados"
+ },
+ "radar-hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-04T14:31:02Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-c16-emision.txt",
+  "sha256": "72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "radar-kucoin-anuncio-xstocks": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+  "horaUtc": "2026-12-04T14:31:10Z",
+  "http": 200,
+  "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+  "sha256": "174773c3c59eacb4e037a663b1afad6c8df4e9fbf21d7e53d4621e210b90acb1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-nexbridge-emisiones": {
+  "url": "https://pre.nexbridge.io/en/issuances",
+  "horaUtc": "2026-12-04T14:31:40Z",
+  "http": 200,
+  "archivo": "fuentes/radar-nexbridge-emisiones.txt",
+  "sha256": "2c01c9fe7f11940b69d28bc938458743a05117946c7a4b4052faec77fe73cbd2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-panthertrade-camff": {
+  "url": "https://www.panthertrade.com/en/markets/CAMFFHKD-CC/profile",
+  "horaUtc": "2026-12-04T14:31:35Z",
+  "http": 200,
+  "archivo": "fuentes/radar-panthertrade-camff.txt",
+  "sha256": "afe4894190874a339cfc5c58c5e2397b150a92854cd950796587ab66d50c4758",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-panthertrade-cumfu": {
+  "url": "https://www.panthertrade.com/en/markets/CUMFUUSD-CC/profile",
+  "horaUtc": "2026-12-04T14:31:28Z",
+  "http": 200,
+  "archivo": "fuentes/radar-panthertrade-cumfu.txt",
+  "sha256": "ac286486a0c660c3b34fa37d1c0981243425f4ab4c28a5374e929e1a61ff72cc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-plume-vaults": {
+  "url": "https://app.plume.org/vaults",
+  "horaUtc": "2026-12-04T14:31:50Z",
+  "http": 200,
+  "archivo": "fuentes/radar-plume-vaults.txt",
+  "sha256": "b108ae786bb0d2a93b970a2081e7eff59caca5e3a2aca04e1b07f5fccb641fa0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-tribe-web": {
+  "url": "https://tribeinvest.co/",
+  "horaUtc": "2026-12-04T14:30:47Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tribe-web.txt",
+  "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+  "nota": "texto completo de la página (textContent, también lo plegado) con Chromium, sin sesión"
+ }
+}

@@ -1,0 +1,77 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-04",
+  "etiqueta": "2026-12-04",
+  "revisionAnterior": "e948f56c-1240-c5f9-32c6-e03d2dcba7a8",
+  "revisionNueva": "6842dec0-adf8-a554-0035-9b69efc425e5",
+  "decision": "Orden de la dirección del 04/12/2026: «Actualiza Rwadar… y envía notificación con las novedades», con su investigación ampliada; Cartagena 16 de Hausera, exclusión absoluta. Entra lo de la investigación del día que pasa sus fuentes primarias leídas hoy; se releen las ofertas cuyas cifras se movieron según el vigía y se dejan leer; el radar se comprueba entero. Cartagena 16 queda idéntica y la primera; Hausera, idéntica.",
+  "archivos": {
+    "altas.json": "bc7333e1d2701e24fc44687163cafa456e325a4386cd60ef0deedd97451f086b",
+    "radar-contraste-2026-12-04.json": "2ff39856f2e80ae6da8c74669c17472028e51de883c6a82107a9cbe10f3ad6c4",
+    "cambios-radar.json": "fe2d39c17ad62452bac2206b7c91ed8cb6c5ee2eb36197f610718d398a7b9421",
+    "fuentes/lecturas-brickwise.json": "951fbb3f14a75a8c284097251317073de23c4fa3541f714e62385a9409d9f3eb",
+    "fuentes/lecturas-noticias.json": "3a4400af848f4fd9462cd7a8d72b3371b7ee9e07c9e485d39495243d5d39e72a",
+    "fuentes/lecturas-ofertas.json": "688362f5c65202b765574f1f1af7b0a3adcd41e143c62cf8d9dad5a8139d1f25",
+    "fuentes/lecturas-plataformas.json": "dc36fc5f3bb27326ba60a0c30ed77b776b370e758413301c9a9d20c7b1c61c7c",
+    "fuentes/lecturas-radar.json": "929058d7f39a83ad13d6c98780b774dcc4673b62872834becf0a1f6c50604abf"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "redswan",
+      "bny-dreyfus",
+      "cmu-omniclear",
+      "zamanat",
+      "nuva",
+      "komainu",
+      "caceis",
+      "tangany",
+      "cashlink"
+    ],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+    "randhartingergasse-9-viena",
+    "vivienda-schwarzer-weg-18-graz",
+    "finexity-bono-2026-2030-serie-b",
+    "groma-real-estate-trust"
+  ],
+  "retiradas": [],
+  "cambiosRadar": [
+    "chinaamc-hk",
+    "panthertrade",
+    "nexbridge",
+    "plume",
+    "bitwise-onchain",
+    "axiology",
+    "investax",
+    "lofty"
+  ],
+  "lecturasNoValidas": [
+    {
+      "id": "liqi-clfix18",
+      "url": "https://tokens.liqi.com.br/tokens/CLFIX?tranche=CLFIXUNQ18",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "liqi-lista",
+      "url": "https://tokens.liqi.com.br/tokens",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-axiology-bonos",
+      "url": "https://tss.axiology.xyz/bonds",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 30,
+    "secundario": 13,
+    "en_camino": 5
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-04T14:16:06Z – 2026-12-04T14:16:10Z"
+}

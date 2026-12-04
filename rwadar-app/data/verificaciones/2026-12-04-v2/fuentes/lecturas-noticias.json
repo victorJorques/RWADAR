@@ -1,0 +1,26 @@
+{
+ "noticia-rwaxyz-inicio": {
+  "url": "https://app.rwa.xyz/",
+  "horaUtc": "2026-12-04T14:36:54Z",
+  "http": 200,
+  "archivo": "fuentes/noticia-rwaxyz-inicio.txt",
+  "sha256": "1173bd83aa05282410c491a2fdce3de13c0744edbc90275fdd87ea90b1958d09",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "noticia-rwaxyz-networks": {
+  "url": "https://app.rwa.xyz/networks",
+  "horaUtc": "2026-12-04T14:36:49Z",
+  "http": 200,
+  "archivo": "fuentes/noticia-rwaxyz-networks.txt",
+  "sha256": "49951449cf0030bba3893d424d752d5418db552da34a79cbe5f543c5a9b9b29e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "noticia-yapikredi": {
+  "url": "https://yapikrediinvestorrelations.com/en/publications/detail/Pioneering-step-in-Turkiyes-Capital-markets/899/2852/0",
+  "horaUtc": "2026-12-04T14:36:43Z",
+  "http": 200,
+  "archivo": "fuentes/noticia-yapikredi.txt",
+  "sha256": "4ede6acf4bdb07683b60e273f43747eb1bd0fba6bc35599d7bf1382f9b745b25",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

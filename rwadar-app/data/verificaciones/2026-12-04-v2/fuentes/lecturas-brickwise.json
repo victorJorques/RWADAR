@@ -1,0 +1,202 @@
+{
+ "bws-brickwise-api-asset-at0000a2wce8": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A2WCE8",
+  "horaUtc": "2026-12-04T14:22:04Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a2wce8.txt",
+  "sha256": "d67ce221fba7388eee0f7a6c7f8be13ac7c5b291f0e8d4e08e817d4f412b4f80",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-asset-at0000a2zt84": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A2ZT84",
+  "horaUtc": "2026-12-04T14:21:59Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a2zt84.txt",
+  "sha256": "c03aacac43df81c5b4fb0251922f187bdd20798dd62a60822426c5b1c46784c7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-asset-at0000a324b4": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A324B4",
+  "horaUtc": "2026-12-04T14:21:55Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-asset-at0000a324b4.txt",
+  "sha256": "9c1d4ef02653811258c7e6e79a7eb0e58fc0108be9de41bf96fa515f10304379",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-v1-assets": {
+  "url": "https://api.app.brickwise.at/api/v1/assets",
+  "horaUtc": "2026-12-04T14:20:58Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-v1-assets.txt",
+  "sha256": "31695b7d1c4794147e3d8861b14b24e0df09aff95a926f75e39b4da9380f1e79",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-api-v2-assets": {
+  "url": "https://api.app.brickwise.at/api/v2/assets",
+  "horaUtc": "2026-12-04T14:21:03Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-api-v2-assets.txt",
+  "sha256": "229dd06333a2d39bf885db7421ef8d45986754d9f470b984bc27ac7acb1be76d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-app-codigo": {
+  "url": "https://app.brickwise.at/js/app.85dda63a.js",
+  "horaUtc": "2026-12-04T14:22:08Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-app-codigo.txt",
+  "sha256": "b5c9c15438379efc1ddf96df1ceb9310b7991096c72a98cdb62b788a37e0601d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-app-marketplace": {
+  "url": "https://app.brickwise.at/desktopWeb/marketplace",
+  "horaUtc": "2026-12-04T14:21:07Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-app-marketplace.txt",
+  "sha256": "6b8f13a9e56c882ce2dfb35cbf5f8f750c49dcb3ca621e4faa55d6795af5bb53",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-faq-cuenta-eee": {
+  "url": "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+  "horaUtc": "2026-12-04T14:21:39Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-faq-cuenta-eee.txt",
+  "sha256": "b729750cbb8618b64539f4ba0865229d40856604b97079eb344711df5c3db391",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-faq-impuestos": {
+  "url": "https://www.brickwise.at/support/wie-sind-die-ertrage-zu-versteuern-2",
+  "horaUtc": "2026-12-04T14:21:43Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-faq-impuestos.txt",
+  "sha256": "9818c197ed46c077a240407b2bd19c0e3e6e86a5059908631ce68a4c951630f9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2wce8": {
+  "url": "https://www.brickwise.at/assets/at0000a2wce8",
+  "horaUtc": "2026-12-04T14:21:25Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2wce8.txt",
+  "sha256": "69abe0944fb302a3df90d6349559adf733bd62476d264203fcf4544c3d26da94",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2zt84": {
+  "url": "https://www.brickwise.at/assets/at0000a2zt84",
+  "horaUtc": "2026-12-04T14:21:20Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2zt84.txt",
+  "sha256": "e713af6dea3a2779e33571c71482da85a6692f368034aff4379baf9f64e8d24c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a324b4": {
+  "url": "https://www.brickwise.at/assets/at0000a324b4",
+  "horaUtc": "2026-12-04T14:21:16Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a324b4.txt",
+  "sha256": "31965a4c361db692e5b903aae51019eaa2ec98dc1da66c74e6c8fbf415934342",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-imprint": {
+  "url": "https://www.brickwise.at/imprint",
+  "horaUtc": "2026-12-04T14:21:30Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-imprint.txt",
+  "sha256": "eb62d48ad4f9c3c154e5f171b822bd30bf7ee97f082cbc12035a87833fb0cab2",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bws-brickwise-kosteninformationen": {
+  "url": "https://cdn.brickwise.at/legal/Kosteninformationen_Brickwise.pdf",
+  "horaUtc": "2026-12-04T14:21:08Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-kosteninformationen.txt",
+  "sha256": "6a85daaead9b886735193c579760d3d78e6890154d086b02a311989f4e22d594",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-03bdd125": {
+  "url": "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf",
+  "horaUtc": "2026-12-04T14:21:08Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-03bdd125.txt",
+  "sha256": "c9fab8e3e3292922f25db7bd80a2329aec3113615891268c3629c7332a58bcf9",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-1997cf37": {
+  "url": "https://cdn.brickwise.at/1997cf37-2b9f-4c8b-a3f8-982628c71d1a.pdf",
+  "horaUtc": "2026-12-04T14:21:08Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-1997cf37.txt",
+  "sha256": "8867075c5a1e88bf1d0d6ef04052f963443261dc551e3a07ff726f0a68b4412d",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-4d0dd404": {
+  "url": "https://cdn.brickwise.at/4d0dd404-4a76-417a-b21d-606a1f11ba63.pdf",
+  "horaUtc": "2026-12-04T14:21:08Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-4d0dd404.txt",
+  "sha256": "bbb440e6d2d33151c124e382a94247c2255cd8f1adcba126a4655bac3a4f91fc",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-5cfbdc1f": {
+  "url": "https://cdn.brickwise.at/5cfbdc1f-e33a-4df8-986c-b3491446f8b7.pdf",
+  "horaUtc": "2026-12-04T14:21:08Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-5cfbdc1f.txt",
+  "sha256": "13f0ea627292a19f34bc9f1bfc264e905b3c39a3c8947564ec518146b0a0aa1a",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-8c331bfe": {
+  "url": "https://cdn.brickwise.at/8c331bfe-ab6a-436c-9d07-bb9c36aabad9.pdf",
+  "horaUtc": "2026-12-04T14:21:08Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-8c331bfe.txt",
+  "sha256": "aab0dd5c93d58e2567c61cff26c23cb03ba75bb217298141c87d48f15538f753",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-pdf-bf300673": {
+  "url": "https://cdn.brickwise.at/bf300673-e32d-4f8d-9328-9fc5dbda049c.pdf",
+  "horaUtc": "2026-12-04T14:21:08Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-pdf-bf300673.txt",
+  "sha256": "17e3f1aabf061744fb91c86030c115dcde1748f366f4b4281b5cd4f5a8e58626",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a2wce8": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2WCE8/AT0000A2WCE8_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-04T14:21:10Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a2wce8.txt",
+  "sha256": "b242687f0e2efbaf23fca07ce0f46814f66fbc20b32e5657c40eadc7dd65815b",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a2zt84": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2ZT84/AT0000A2ZT84_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-04T14:21:09Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a2zt84.txt",
+  "sha256": "6247ebc95a02ad496c4326d049ff971a53e23a831019fec3bcb5e0ecb68959ff",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-ruecktritt-at0000a324b4": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A324B4/AT0000A324B4_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-04T14:21:09Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ruecktritt-at0000a324b4.txt",
+  "sha256": "7f8628033b36d184797671a7e7d2076a5e14f5b6ef825bd1af2e2f2d776b5e38",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bws-brickwise-web-marketplace": {
+  "url": "https://www.brickwise.at/marketplace",
+  "horaUtc": "2026-12-04T14:21:34Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-web-marketplace.txt",
+  "sha256": "ea51bd9fe18a3f60e28c0173c0b50b876f15a75fad44edc07f60313d14e3fe85",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-cnmv-effecta-agentes": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8",
+  "horaUtc": "2026-12-04T14:21:50Z",
+  "http": 200,
+  "archivo": "fuentes/bws-cnmv-effecta-agentes.txt",
+  "sha256": "3ce091a648637d9557eaf7f2367e7b3a9f3259bcec90bcd12270e77bf618185d",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}
