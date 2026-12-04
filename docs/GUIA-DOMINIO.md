@@ -160,6 +160,7 @@ Claude te deja escrito un correo corto para responder a su sugerencia del
 
 ## Y después: la app en Google Play y en la App Store
 
+**No necesitan el dominio**: se pueden hacer antes, después o a la vez.
 Guía aparte, con el mismo estilo y todos los enlaces:
 👉 [`GUIA-TIENDAS.md`](GUIA-TIENDAS.md)
 
@@ -170,7 +171,7 @@ En resumen, y en este orden:
 | Decidir 4 cosas (tu nombre visible, si eres «comerciante», el móvil Android prestado y si Google o Apple contestaron) | Antes de pagar nada |
 | **Crear la cuenta de Google Play** (25 $, una vez) | **Hoy mismo**: la verificación tarda |
 | **Crear la cuenta de Apple** (99 $/año, desde la app Apple Developer del iPhone) | **Hoy mismo**: la verificación tarda |
-| Cuenta de prueba para los revisores | Cuando el dominio esté conectado |
+| Cuenta de prueba para los revisores | Cuando quieras (no necesita el dominio) |
 | Claude prepara y compila la app de cada tienda | Con tu orden «compila para Play» / «compila para iPhone» |
 | Google: 12 personas prueban la app 14 días | Lo más lento |
 | Enviar a revisión y avisar a la gente | Al final |

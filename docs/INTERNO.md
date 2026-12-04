@@ -156,8 +156,8 @@ app). **Sin publicar:** el vídeo promocional del 28/10, pendiente de valoració
    pendiente sobre el alta como persona física. Hasta que respondan, no se paga
    ni se rellena nada. El paquete para Google Play ya está preparado
    ([`ENTREGA-TIENDAS-Y-ANUNCIOS.md`](ENTREGA-TIENDAS-Y-ANUNCIOS.md)).
-   Guía paso a paso para Víctor (después del dominio; no necesita el
-   servidor propio): [`GUIA-TIENDAS.md`](GUIA-TIENDAS.md). Dominio
+   Guía paso a paso para Víctor (no necesita ni el dominio ni el servidor
+   propio): [`GUIA-TIENDAS.md`](GUIA-TIENDAS.md). Dominio
    `rwadar.app`: [`GUIA-DOMINIO.md`](GUIA-DOMINIO.md). Las dos tiendas enseñan el nombre
    legal del titular con cuenta de persona física; Google pide 12 probadores
    durante 14 días y un móvil Android para verificar la cuenta.

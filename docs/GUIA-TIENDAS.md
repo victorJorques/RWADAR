@@ -1,10 +1,12 @@
 # RWAdar en Google Play y en la App Store, paso a paso
 
 *Guía para Víctor · 3 de diciembre de 2026.* Cada paso dice qué pulsar,
-con su enlace directo, qué tienes que ver y qué hacer si no sale. Va
-**después del dominio** ([`GUIA-DOMINIO.md`](GUIA-DOMINIO.md)): las fichas de
-las tiendas llevan la web y la privacidad en `rwadar.app`. **No hace falta
-el servidor propio**: la app sigue con la base de datos de siempre.
+con su enlace directo, qué tienes que ver y qué hacer si no sale. **No hace
+falta dominio propio ni servidor propio**: las tiendas solo piden enlaces que
+funcionen (privacidad, borrar la cuenta, soporte), y `rwadar.pages.dev` vale.
+Cuando esté `rwadar.app` ([`GUIA-DOMINIO.md`](GUIA-DOMINIO.md)), se cambian
+los enlaces de las fichas en un minuto. La app sigue con la base de datos de
+siempre.
 
 > **Truco para ganar tiempo:** las cuentas (G1 y A1) puedes crearlas **hoy
 > mismo**, aunque el dominio no esté listo. Google y Apple tardan de horas a
@@ -98,21 +100,20 @@ exacta de cada uno**; tú la copias y la pegas. Para hacerte una idea:
 
 | Apartado | Respuesta (te la deja Claude) |
 |---|---|
-| Política de privacidad | `https://rwadar.app/privacidad` |
+| Política de privacidad | `https://rwadar.pages.dev/privacidad` (o `https://rwadar.app/privacidad` si ya está el dominio) |
 | Acceso a la app | Hace falta cuenta: la **cuenta de prueba** del paso G4 |
 | Anuncios | No tiene anuncios |
 | Clasificación de contenido | Cuestionario (app informativa, sin violencia ni compras) |
 | Público objetivo | Mayores de 18 |
 | Seguridad de los datos | Qué datos usa la app y para qué (correo, cartera, avisos…) |
-| Eliminación de cuenta | Dentro de la app (Perfil › Borrar mi cuenta) y en `https://rwadar.app/privacidad#derechos` |
+| Eliminación de cuenta | Dentro de la app (Perfil › Borrar mi cuenta) y en `https://rwadar.pages.dev/privacidad#derechos` (o en `rwadar.app`) |
 | Funciones financieras | Obligatorio aunque no haya ninguna; Claude te explica qué marcar |
 
 ## G4 · Una cuenta de prueba para los revisores (5 minutos)
 
 Google y Apple entran en la app para revisarla y necesitan una cuenta.
 
-1. En 👉 <https://rwadar.app> (si el dominio aún no está, en
-   <https://rwadar.pages.dev>) pulsa **Crear cuenta** con este correo:
+1. En 👉 <https://rwadar.pages.dev> pulsa **Crear cuenta** con este correo:
    `rwadares+revision@gmail.com` (llega a tu mismo buzón de `rwadares`) y una
    contraseña de 12 letras o más.
 2. Abre el correo de confirmación en `rwadares@gmail.com` y confírmala.
@@ -281,8 +282,9 @@ mi cuenta).
 1. 👉 <https://appstoreconnect.apple.com/apps> › **RWAdar** › la versión
    **1.0** (o la que ponga).
 2. Pega lo que te deja Claude: descripción, palabras clave, capturas,
-   categoría (**Finanzas**), enlaces (`https://rwadar.app` y
-   `https://rwadar.app/privacidad`) y la **etiqueta de privacidad**.
+   categoría (**Finanzas**), enlaces (`https://rwadar.pages.dev` y
+   `https://rwadar.pages.dev/privacidad`, o los de `rwadar.app` si ya está)
+   y la **etiqueta de privacidad**.
 3. En **Información de la revisión de la app**: correo y contraseña de la
    cuenta de revisión (G4) y las notas al revisor que te deja Claude.
 4. **Añadir para revisión** › **Enviar a revisión de App Review**.
