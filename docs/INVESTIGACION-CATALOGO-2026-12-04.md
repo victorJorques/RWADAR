@@ -165,3 +165,31 @@ noticia de «Hoy». La foto diaria del 04/12 no se hizo a su hora (GitHub se sal
 - Noticias: `comprobar-fuentes` 8/8, `validar` (13 reglas) y verificación conforme atada a los bytes de la edición (rehecha
   por la tarde con la de la EBA).
 - `npm test` y gitleaks 8.30.1, antes del PR.
+
+## Publicado
+
+- PR #302 (entrega), #303 (sincronización, 9 portadas, fichas, inglés del radar y sello) y #305 (noticias con la EBA la
+  primera y sello). «Aplicar catálogo» 2026-12-04 en verde: revisión `6842dec0`, 123 plataformas y 48 ofertas (30/13/5),
+  leídas como visitante.
+- «Foto diaria de la tokenización» lanzada a mano (el horario de las 06:23 UTC no se ejecutó): serie hasta el 04/12, 30
+  tokens.
+- «Publicar web» revisión y producción. Comprobado en vivo con Playwright a 390 y 1366 px: Cartagena 16 «Destacada» y la
+  primera en Ofertas; Hausera la primera en Plataformas; «123 de 123 plataformas · última revisión 04/12/2026»; la noticia
+  de la EBA abre la edición del 04/12; gráfico a 04/12 (43.632 M$ a las 16:20); fichas de RedSwan, BNY Dreyfus y
+  Pottendorfer («Desde 73 €»), la campaña de Cartagena 16 y el CSV responden 200. Sin desbordamiento horizontal.
+- «Avisar novedad», anuncio 41: «Ordenadores cuánticos: Europa da a los bancos hasta 2030 para blindarse» · «Y 9
+  plataformas nuevas en tu radar, de BNY a la plataforma de bonos de la Autoridad Monetaria de Hong Kong, más una alerta
+  sobre Lofty. Te lo contamos en RWAdar.» · enlace /noticias/.
+- **OTA Android: no enviada.** Para pasar el guardián hace falta el paso temporal del lockfile (cross-spawn 7.0.6 del
+  APK), y su PR (#304) tiene la CI en rojo por esa dependencia; el control de permisos de esta sesión no deja unir un PR
+  con la CI en rojo. #304 está cerrado. La app ya recibe el catálogo (Supabase) y las noticias (web); lo que espera la OTA
+  es el inglés de los textos nuevos del radar, la transparencia y la fecha de alta de las 9 plataformas.
+
+## Pendiente
+
+- OTA: decidir si se une el paso temporal del lockfile con la CI en rojo (como el #298) o se espera a un APK nuevo.
+- Spiko publicó por la tarde su valor del 03/12 (USTBL 3,78 % → 3,80 %) y el libro de Klagenfurt se movió: las tarjetas
+  llevan la fecha de su dato; se re-fechan en la próxima entrega.
+- Liqi y mTBILL vencen el 16/12 y siguen bloqueadas; la investigación dice que tres series que nombra la tarjeta de Liqi
+  ya terminaron (sin poder comprobarlo).
+- Amundi: citar también la nota de prensa del 05/11 en la próxima entrega.
