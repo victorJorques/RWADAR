@@ -78,6 +78,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "bny-dreyfus": {
+      "anadidaEl": "2026-12-04",
+      "lote": "2026-12-04-v2"
+    },
     "bondea": {
       "anadidaEl": "2026-11-28",
       "lote": "2026-11-28-v2"
@@ -86,9 +90,17 @@
       "anadidaEl": "2026-12-03",
       "lote": "2026-12-03-v2"
     },
+    "caceis": {
+      "anadidaEl": "2026-12-04",
+      "lote": "2026-12-04-v2"
+    },
     "caliber": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
+    },
+    "cashlink": {
+      "anadidaEl": "2026-12-04",
+      "lote": "2026-12-04-v2"
     },
     "centrifuge": {
       "anadidaEl": "2026-09-21",
@@ -97,6 +109,10 @@
     "chinaamc-hk": {
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
+    },
+    "cmu-omniclear": {
+      "anadidaEl": "2026-12-04",
+      "lote": "2026-12-04-v2"
     },
     "colb": {
       "anadidaEl": "2026-11-27",
@@ -206,6 +222,10 @@
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
     },
+    "komainu": {
+      "anadidaEl": "2026-12-04",
+      "lote": "2026-12-04-v2"
+    },
     "kraken": {
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
@@ -265,6 +285,10 @@
     "nomura-securities": {
       "anadidaEl": "2026-11-29",
       "lote": "2026-11-29-v2"
+    },
+    "nuva": {
+      "anadidaEl": "2026-12-04",
+      "lote": "2026-12-04-v2"
     },
     "oaksvale": {
       "anadidaEl": "2026-11-26",
@@ -338,6 +362,10 @@
       "anadidaEl": "2026-12-03",
       "lote": "2026-12-03-v2"
     },
+    "redswan": {
+      "anadidaEl": "2026-12-04",
+      "lote": "2026-12-04-v2"
+    },
     "reental": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
@@ -402,6 +430,10 @@
       "anadidaEl": "2026-12-01",
       "lote": "2026-12-01.2-v2"
     },
+    "tangany": {
+      "anadidaEl": "2026-12-04",
+      "lote": "2026-12-04-v2"
+    },
     "tangiblex": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
@@ -457,6 +489,10 @@
     "winvesta": {
       "anadidaEl": "2026-11-28",
       "lote": "2026-11-28-v2"
+    },
+    "zamanat": {
+      "anadidaEl": "2026-12-04",
+      "lote": "2026-12-04-v2"
     }
   }
 }

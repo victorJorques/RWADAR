@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-03";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-04";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -288,7 +288,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "finexity-bono-2026-2030-serie-b": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-04",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -297,7 +297,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "FINEXITY · Hoja de términos del bono 2026/2030",
         "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-04"
     },
     "documentoEspana": {
       "cumple": false,
@@ -306,7 +306,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "FINEXITY · Hoja de términos («Public offer in Germany only»)",
         "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-04"
     },
     "minimoCorto": "1.000 €",
     "salidaCorta": "Al vencimiento (2030)",
@@ -412,7 +412,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "groma-real-estate-trust": {
-    "verificadaEl": "2026-11-27",
+    "verificadaEl": "2026-12-04",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -421,7 +421,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Groma Real Estate Trust (Reg D 506(c) y Reg CF)",
         "url": "https://www.gromareit.com/"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-04"
     },
     "documentoEspana": {
       "cumple": false,
@@ -430,7 +430,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Groma Real Estate Trust",
         "url": "https://www.gromareit.com/"
       },
-      "consultadaEl": "2026-11-27"
+      "consultadaEl": "2026-12-04"
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Sin salida publicada",
@@ -823,7 +823,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "randhartingergasse-9-viena": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-04",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -832,7 +832,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-04"
     },
     "documentoEspana": {
       "cumple": false,
@@ -841,15 +841,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2ZT84)",
         "url": "https://cdn.brickwise.at/8c331bfe-ab6a-436c-9d07-bb9c36aabad9.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-04"
     },
-    "minimoCorto": "Desde 78 € la participación (02/12)",
+    "minimoCorto": "Desde 78 € la participación (04/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (04/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -1437,7 +1437,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "vivienda-pottendorfer-stra-e-62-wr-neustadt": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-04",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1446,7 +1446,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-04"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1455,22 +1455,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A324B4)",
         "url": "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-04"
     },
-    "minimoCorto": "Desde 82 € la participación (02/12)",
+    "minimoCorto": "Desde 73 € la participación (04/12)",
     "salidaCorta": "Primera cancelación a 15 años; reventa",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (04/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "vivienda-schwarzer-weg-18-graz": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-04",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1479,7 +1479,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-04"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1488,15 +1488,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2WCE8)",
         "url": "https://cdn.brickwise.at/4d0dd404-4a76-417a-b21d-606a1f11ba63.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-04"
     },
-    "minimoCorto": "Desde 71 € la participación (02/12)",
+    "minimoCorto": "Desde 71 € la participación (04/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (04/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
