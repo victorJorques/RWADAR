@@ -6,6 +6,16 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 4 de diciembre de 2026 (73) · Claude · Informe de Cartagena 16 también en el registro del flujo
+
+- **Petición de Víctor:** «cuántas visitas lleva Hausera la oferta de Cartagena», y después «Sí, hazlo».
+- La medición de `cartagena16` está encendida desde el 01/12 a las 11:28 UTC (`activar-cartagena16`, ejecución
+  46636593972); el verificador del 04/12 lo confirma. El informe solo se escribía en el resumen del flujo, que no se
+  lee por la API.
+- `medicion-base.yml`, paso «Informe»: el mismo bloque también sale en el registro (`tee`) y se añade el informe en
+  llano de `informe-medicion.mjs` (con un CSV leído dentro de `begin transaction read only` … `rollback`).
+  Prueba nueva en `.github/flujos.test.mjs`. Ninguna escritura en la base.
+
 ## 4 de diciembre de 2026 (72) · Claude · Catálogo 2026-12-04: 9 plataformas, noticias con la EBA y la cuántica la primera · PUBLICADO (sin OTA)
 
 - **Orden de Víctor:** «Actualiza Rwadar no uses agentes usa solo tu uso y envía notificación con las novedades», con su
