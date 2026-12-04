@@ -2450,12 +2450,12 @@ probarFocoAlCerrarFicha({ p: pestanaCatalogo(), prueba });
   const p=pestanaCatalogo();
   const puntos=[...p.obtiene('radarHero').innerHTML.matchAll(/<g class="blip"[^>]*data-x="([\d.]+)" data-y="([\d.]+)"/g)].map(x=>({x:Number(x[1]),y:Number(x[2])}));
   // El círculo de selección mide9+0.6 de trazo; el halo llega a3.4x3.4.
-  // 04/12/2026 (Víctor: «si no caben solo pon las más recientes de cada sector»): cada fila de anillo admite los
-  // puntos que caben a 13 unidades entre centros (12,85 con el redondeo de data-x/data-y a un decimal); los que no caben
-  // no se dibujan (la lista y las cifras, completas).
+  // 04/12/2026 (Víctor: «si no caben solo pon las más recientes de cada sector… no cambies el estilo ni la
+  // distribución»): la colocación de siempre, pero solo con las que quedan a 11 unidades entre centros o más (10,85 con
+  // el redondeo de data-x/data-y a un decimal), de la más reciente a la más antigua. La lista y las cifras, completas.
   const dist=puntos.flatMap((a,i)=>puntos.slice(i+1).map(b=>Math.hypot(a.x-b.x,a.y-b.y)));
-  prueba(`el radar dibuja sin pisarse (13 unidades entre centros como mínimo) y dentro del círculo, con punto, anillo y halo completos`,
-    puntos.length>0&&puntos.length<=N_PLATAFORMAS&&Math.min(...dist)>=12.85&&puntos.every(({x,y})=>Math.hypot(x-200,y-200)+11.56+2<=140.1));
+  prueba(`el radar dibuja sin pisarse (11 unidades entre centros como mínimo) y dentro del círculo, con punto, anillo y halo completos`,
+    puntos.length>0&&puntos.length<=N_PLATAFORMAS&&Math.min(...dist)>=10.85&&puntos.every(({x,y})=>Math.hypot(x-200,y-200)+11.56+2<=140.1));
   {
     const c=p.contexto;
     const r=JSON.parse(vm.runInContext(`(()=>{
