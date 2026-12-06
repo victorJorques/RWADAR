@@ -13,225 +13,214 @@
    coinciden y que la app acepta el de la web.
    --------------------------------------------------------------------- */
 const NOVEDADES_PRODUCTO = {
-  "version": "2026-11-14.4",
+  "version": "2026-12-06",
   "titulo": "Novedades de RWAdar",
   "en": {
     "titulo": "RWAdar news"
   },
   "resumen": [
     {
-      "id": "mercado-directo",
-      "icono": "grafico",
-      "titulo": "El mercado, en directo",
-      "texto": "Se actualiza cada 5 minutos. Míralo en «Mercado y noticias».",
+      "id": "en-60-segundos",
+      "icono": "reproducir",
+      "titulo": "Las novedades, en 60 segundos",
+      "texto": "Como una historia: toca a la derecha para pasar. Vuelve a verla desde Inicio.",
       "en": {
-        "titulo": "The market, live",
-        "texto": "It updates every 5 minutes. See it in «Market and news»."
+        "titulo": "What's new, in 60 seconds",
+        "texto": "Like a story: tap on the right to move on. Watch it again from Home."
       }
     },
     {
-      "id": "noticias-foto",
-      "icono": "noticias",
-      "titulo": "Noticias con foto y titulares claros",
-      "texto": "La más importante sale arriba, en grande, con su foto.",
+      "id": "pregunta-a-rwadar",
+      "icono": "chat",
+      "titulo": "Pregunta a RWAdar",
+      "texto": "Escribe tu duda y te responde con lo publicado y la ficha al lado. Sin inventar.",
       "en": {
-        "titulo": "News with photos and clear headlines",
-        "texto": "The top story comes first, big, with its photo."
+        "titulo": "Ask RWAdar",
+        "texto": "Type your question and it answers with what is published and the page alongside. No making things up."
       }
     },
     {
-      "id": "avisos-movil",
+      "id": "avisame-si-cambia",
+      "icono": "seguir",
+      "titulo": "Avísame si cambia",
+      "texto": "En cada ficha. Te decimos qué ha cambiado, con lo de antes y lo de ahora.",
+      "en": {
+        "titulo": "Tell me if it changes",
+        "texto": "On every page. We tell you what changed, with before and now."
+      }
+    },
+    {
+      "id": "niveles-academy",
+      "icono": "nivel",
+      "titulo": "La Academy, por niveles",
+      "texto": "Termina un nivel y se desbloquea el siguiente, con tu insignia.",
+      "en": {
+        "titulo": "The Academy, in levels",
+        "texto": "Finish a level and the next one unlocks, with your badge."
+      }
+    },
+    {
+      "id": "tu-anio",
+      "icono": "resumen",
+      "titulo": "Tu 2026 en RWAdar",
+      "texto": "El año del radar en cifras y lo que has hecho tú. Hasta el 31 de enero.",
+      "en": {
+        "titulo": "Your 2026 on RWAdar",
+        "texto": "The radar's year in numbers and what you did. Until 31 January."
+      }
+    },
+    {
+      "id": "avisos-al-abrir",
       "icono": "notificacion",
-      "titulo": "Avisos en tu móvil",
-      "texto": "También sin cuenta. Actívalos en Perfil › Avisos.",
+      "titulo": "Los avisos, desde el primer día",
+      "texto": "En el móvil, al abrir RWAdar te preguntamos si quieres avisos. Se quitan cuando quieras.",
       "en": {
-        "titulo": "Alerts on your phone",
-        "texto": "No account needed. Turn them on in Profile › Alerts."
-      }
-    },
-    {
-      "id": "calcula-y-mercado",
-      "icono": "calculadora",
-      "titulo": "Calcula tus números y mira el mercado",
-      "texto": "En Inicio: «Calcula tus números» y «Mercado y noticias».",
-      "en": {
-        "titulo": "Work out your numbers and see the market",
-        "texto": "On Home: «Work out your numbers» and «Market and news»."
+        "titulo": "Alerts, from day one",
+        "texto": "On your phone, when you open RWAdar we ask if you want alerts. Turn them off any time."
       }
     }
   ],
   "detalle": [
     {
-      "id": "mercado-directo",
-      "titulo": "El mercado de activos tokenizados, en directo",
+      "id": "en-60-segundos",
+      "titulo": "Las novedades de RWAdar, en 60 segundos",
       "parrafos": [
-        "En «Mercado y noticias» ves cuánto valen, sumados, los mayores activos tokenizados: crédito privado, fondos del Tesoro, oro, acciones y otros. Los datos son de CoinGecko.",
-        "Desde el 14 de noviembre, el gráfico se actualiza cada 5 minutos. En la pestaña «24 h» ves cómo se ha movido en las últimas 24 horas; en «1 S» y «1 M», hora a hora.",
-        "La cifra mide el tamaño del mercado. No es lo que habría ganado una inversión."
+        "Cuando haya novedades, al abrir RWAdar las verás a pantalla completa, como una historia: una pantalla por novedad, que pasa sola.",
+        "Toca a la derecha para pasar, a la izquierda para volver y mantén el dedo para pararla. La cruz la cierra.",
+        "Si la cierras, la tienes unos días en Inicio, arriba, y siempre en Perfil › Novedades de RWAdar."
       ],
       "pasos": [
-        "En Inicio, entra en «Mercado y noticias».",
-        "Elige la pestaña «24 h»."
+        "Abre RWAdar o, en Inicio, pulsa «Novedades en 60 segundos»."
       ],
       "en": {
-        "titulo": "The tokenised asset market, live",
+        "titulo": "RWAdar news, in 60 seconds",
         "parrafos": [
-          "In «Market and news» you can see how much the largest tokenised assets are worth together: private credit, Treasury funds, gold, shares and others. The data comes from CoinGecko.",
-          "Since 14 November, the chart updates every 5 minutes. In the «24H» tab you can see how it has moved over the last 24 hours; in «1W» and «1M», hour by hour.",
-          "The figure measures the size of the market. It is not what an investment would have earned."
+          "When there is something new, opening RWAdar shows it full screen, like a story: one screen per feature, which moves on by itself.",
+          "Tap on the right to move on, on the left to go back, and hold your finger down to pause it. The cross closes it.",
+          "If you close it, it stays at the top of Home for a few days, and always in Profile › RWAdar news."
         ],
         "pasos": [
-          "On Home, open «Market and news».",
-          "Choose the «24H» tab."
+          "Open RWAdar or, on Home, tap «What's new in 60 seconds»."
         ]
       }
     },
     {
-      "id": "noticias-foto",
-      "titulo": "Noticias del sector con foto y titulares más claros",
+      "id": "pregunta-a-rwadar",
+      "titulo": "Pregunta a RWAdar: el chat del radar",
       "parrafos": [
-        "La noticia más importante sale arriba, en grande, con su foto y el titular encima.",
-        "Las demás van en tarjetas, cada una con su foto. Los titulares son más cortos y dicen lo importante.",
-        "Las fotos ilustran el tema; no son fotos de la noticia. Cada foto dice qué es: una ilustración hecha con IA lo pone, y una foto de Wikimedia Commons lleva su autor y su licencia. Cada noticia lleva el enlace a su fuente.",
-        "Las fotos pesan menos: en el móvil, Inicio descarga menos datos."
+        "Escribe una pregunta como «¿Qué es tokenizar?», «Ofertas de inmuebles» o el nombre de una plataforma, y te responde con lo que RWAdar ha comprobado: supervisión, para quién es, mínimo y alertas, con la ficha al lado para abrirla.",
+        "Solo responde con lo publicado en RWAdar. Si no lo sabe, lo dice, y no recomienda invertir en nada: no es asesoramiento.",
+        "Lo que escribes no sale de tu móvil ni de tu navegador: las respuestas se buscan ahí mismo."
       ],
       "pasos": [
-        "En Inicio, baja hasta las noticias.",
-        "Para verlas todas, entra en «Mercado y noticias»."
+        "Pulsa el botón redondo de «Pregunta a RWAdar», abajo a la derecha, o la tarjeta de Inicio.",
+        "Escribe tu pregunta o elige una de las sugeridas."
       ],
       "en": {
-        "titulo": "Sector news with photos and clearer headlines",
+        "titulo": "Ask RWAdar: the radar's chat",
         "parrafos": [
-          "The most important story comes first, big, with its photo and the headline on top.",
-          "The others come in cards, each with its photo. Headlines are shorter and say what matters.",
-          "The photos illustrate the topic; they are not photos of the news. Each photo says what it is: an AI-made illustration says so, and a Wikimedia Commons photo shows its author and licence. Each story links to its source.",
-          "The photos are lighter: on your phone, Home downloads less data."
+          "Type a question such as «What is tokenising?», «Property offers» or the name of a platform, and it answers with what RWAdar has checked: supervision, who it is for, minimum and alerts, with the page alongside to open it.",
+          "It only answers with what RWAdar has published. If it does not know, it says so, and it does not recommend investing in anything: it is not advice.",
+          "What you type does not leave your phone or browser: answers are looked up right there."
         ],
         "pasos": [
-          "On Home, scroll down to the news.",
-          "To see them all, open «Market and news»."
+          "Tap the round «Ask RWAdar» button, bottom right, or the card on Home.",
+          "Type your question or pick one of the suggestions."
         ]
       }
     },
     {
-      "id": "avisos-movil",
-      "titulo": "Avisos en tu móvil",
+      "id": "avisame-si-cambia",
+      "titulo": "Avísame si cambia: lo que sigues, al día",
       "parrafos": [
-        "Cuando haya algo nuevo en RWAdar, te puede llegar un aviso al móvil.",
-        "Es gratis y lo eliges tú: solo te llegan si los activas, y no hace falta cuenta. Los puedes quitar cuando quieras en Perfil › Avisos o en los ajustes del móvil.",
-        "En iPhone, primero añade la web a la pantalla de inicio: en Safari, pulsa el botón Compartir y después «Añadir a pantalla de inicio». Luego abre RWAdar desde ese icono.",
-        "En Android, puedes hacerlo en la app de RWAdar o en la web, desde el navegador del móvil."
+        "En la ficha de cada plataforma y de cada oferta hay un botón «Avísame si cambia». Al pulsarlo, RWAdar guarda lo que publica hoy: supervisión, para quién es, mínimo, rentabilidad publicada, avisos…",
+        "Cuando el catálogo cambia, en cuanto entras ves arriba en Inicio qué ha cambiado, con lo de antes y lo de ahora. Si algo se retira, también te lo decimos.",
+        "Se guarda en tu dispositivo. Con los avisos activados, además te llega una notificación cada vez que se actualiza el catálogo."
       ],
       "pasos": [
-        "Ve a Perfil › Avisos. No hace falta cuenta: en la app, si no has entrado, están en la primera pantalla.",
-        "Pulsa «Activar notificaciones en este móvil» y acepta cuando el móvil te pregunte.",
-        "Si has entrado en tu cuenta (en la web o en la app), activa «Avisos de novedades» y después «Notificaciones en este móvil»."
+        "Abre la ficha de una plataforma o de una oferta.",
+        "Pulsa «Avísame si cambia». Para dejar de seguirla, vuelve a pulsarlo."
       ],
       "en": {
-        "titulo": "Alerts on your phone",
+        "titulo": "Tell me if it changes: what you follow, up to date",
         "parrafos": [
-          "When there is something new on RWAdar, you can get an alert on your phone.",
-          "It is free and your choice: you only get them if you turn them on, and you don't need an account. You can turn them off whenever you like in Profile › Alerts or in your phone settings.",
-          "On iPhone, first add the website to your home screen: in Safari, tap the Share button and then «Add to Home Screen». Then open RWAdar from that icon.",
-          "On Android, you can do it in the RWAdar app or on the website, from your phone's browser."
+          "Every platform and offer page has a «Tell me if it changes» button. When you tap it, RWAdar saves what it publishes today: supervision, who it is for, minimum, published return, warnings…",
+          "When the catalogue changes, as soon as you come in you see at the top of Home what changed, with before and now. If something is withdrawn, we tell you too.",
+          "It is saved on your device. With alerts on, you also get a notification every time the catalogue is updated."
         ],
         "pasos": [
-          "Go to Profile › Alerts. You don't need an account: in the app, if you haven't signed in, they are on the first screen.",
-          "Tap «Turn on notifications on this phone» and accept when your phone asks.",
-          "If you have signed in to your account (on the website or in the app), turn on «News notices» and then «Notifications on this phone»."
+          "Open the page of a platform or an offer.",
+          "Tap «Tell me if it changes». To stop following it, tap it again."
         ]
       }
     },
     {
-      "id": "avisos-sin-leer",
-      "titulo": "Un número te dice cuántos avisos no has leído",
+      "id": "niveles-academy",
+      "titulo": "La Academy, por niveles y con insignias",
       "parrafos": [
-        "Si tienes avisos sin leer, verás un número, por ejemplo un «1».",
-        "En la web, sale en la campana de arriba y en Perfil. En la app, sale en la pestaña Inicio de abajo.",
-        "En iPhone, con RWAdar en la pantalla de inicio y las notificaciones activadas, también sale en su icono.",
-        "Cuando los lees, el número se va.",
-        "En la web, desde el 21/11/2026 también lo ves sin cuenta: la campana cuenta los avisos publicados que aún no has visto en este navegador."
-      ],
-      "pasos": [],
-      "en": {
-        "titulo": "A number tells you how many alerts you haven't read",
-        "parrafos": [
-          "If you have unread alerts, you will see a number, for example a «1».",
-          "On the website, it shows on the bell at the top and in Profile. In the app, it shows on the Home tab at the bottom.",
-          "On iPhone, with RWAdar on your home screen and notifications turned on, it also shows on its icon.",
-          "When you read them, the number goes away.",
-          "On the website, since 21/11/2026 you also see it without an account: the bell counts the published alerts you haven't seen yet in this browser."
-        ],
-        "pasos": []
-      }
-    },
-    {
-      "id": "sesion-30-dias",
-      "titulo": "En la web, tu sesión se queda abierta 30 días",
-      "parrafos": [
-        "Ya no tienes que escribir la contraseña cada vez que vuelves a la web.",
-        "Si al entrar marcas la casilla, tu sesión sigue abierta 30 días desde la última vez que usas RWAdar, aunque cierres el navegador. Si no la marcas, se cierra al cerrar el navegador.",
-        "Márcala solo en tu móvil o en tu ordenador, no en uno que compartas con otras personas. Para salir, pulsa «Cerrar sesión».",
-        "En la app de Android la sesión ya se quedaba abierta hasta que la cierras."
+        "Las 9 lecciones de la Academy van en 3 niveles. Al terminar las 3 lecciones de un nivel se desbloquea el siguiente y ganas su insignia: Explorador, Analista y Experto.",
+        "Una lección se termina marcándola como leída o aprobando su test (6 de cada 10 aciertos). Lo que ya habías hecho se queda hecho.",
+        "En la Academy ves tu nivel, lo que te falta para el siguiente y tus hitos, como el pleno en un test."
       ],
       "pasos": [
-        "Pulsa «Entrar» en la web de RWAdar.",
-        "Escribe tu correo y tu contraseña.",
-        "En la web, marca «Mantener la sesión iniciada en este dispositivo» y pulsa «Entrar»."
+        "Entra en la Academy y empieza por el Nivel 1."
       ],
       "en": {
-        "titulo": "On the website, your session stays open for 30 days",
+        "titulo": "The Academy, in levels and with badges",
         "parrafos": [
-          "You no longer have to type your password every time you come back to the website.",
-          "If you tick the box when you sign in, your session stays open for 30 days from the last time you use RWAdar, even if you close the browser. If you don't tick it, it closes when you close the browser.",
-          "Only tick it on your own phone or computer, not on one you share with other people. To leave, tap «Sign out».",
-          "In the Android app, your session already stayed open until you signed out."
+          "The Academy's 9 lessons come in 3 levels. Finishing the 3 lessons of a level unlocks the next one and earns its badge: Explorer, Analyst and Expert.",
+          "You finish a lesson by marking it as read or passing its test (6 out of 10 right). What you had already done stays done.",
+          "In the Academy you see your level, what is left for the next one and your milestones, such as full marks in a test."
         ],
         "pasos": [
-          "Tap «Sign in» on the RWAdar website.",
-          "Type your email and your password.",
-          "On the website, tick «Keep me signed in on this device» and tap «Sign in»."
+          "Open the Academy and start with Level 1."
         ]
       }
     },
     {
-      "id": "contacto",
-      "titulo": "Nuevo correo de contacto",
+      "id": "tu-anio",
+      "titulo": "Tu 2026 en RWAdar",
       "parrafos": [
-        "Para escribirnos, usa rwadares@gmail.com: dudas, un error en una ficha o tus datos.",
-        "Al final de Inicio hay un apartado nuevo, «¿Quieres colaborar con nosotros?». Es para plataformas, emisores, gente del sector o quien quiera proponer una mejora.",
-        "Colaborar no da un puesto en el catálogo: las ofertas se eligen con criterios editoriales."
+        "Hasta el 31 de enero, en Inicio tienes el resumen del año: cuántas plataformas hay en el radar y cuántas eran al empezar, el mes con más altas, las ofertas, las zonas del mundo y los tipos de activo.",
+        "Y lo tuyo: tus lecciones e insignia de la Academy y lo que sigues. Se calcula en tu dispositivo; no se envía a ningún sitio.",
+        "Al final puedes compartirlo, si quieres."
       ],
-      "pasos": [],
+      "pasos": [
+        "En Inicio, pulsa «Tu 2026 en RWAdar»."
+      ],
       "en": {
-        "titulo": "New contact email",
+        "titulo": "Your 2026 on RWAdar",
         "parrafos": [
-          "To write to us, use rwadares@gmail.com: questions, a mistake in an entry or your data.",
-          "At the end of Home there is a new section, «Would you like to work with us?». It is for platforms, issuers, people in the sector or anyone who wants to suggest an improvement.",
-          "Working with us does not buy a place in the catalogue: offers are chosen on editorial criteria."
+          "Until 31 January, Home has the year in review: how many platforms are on the radar and how many there were at the start, the busiest month, the offers, the regions and the asset types.",
+          "And yours: your Academy lessons and badge and what you follow. It is worked out on your device; it is not sent anywhere.",
+          "At the end you can share it, if you like."
         ],
-        "pasos": []
+        "pasos": [
+          "On Home, tap «Your 2026 on RWAdar»."
+        ]
       }
     },
     {
-      "id": "calcula-y-mercado",
-      "titulo": "Calcula tus números y mira cómo va el mercado",
+      "id": "avisos-al-abrir",
+      "titulo": "Los avisos, desde el primer día",
       "parrafos": [
-        "En Inicio tienes «Calcula tus números». Escribes cuánto pondrías, la rentabilidad y los años, y ves la cuenta paso a paso, con comisiones e impuestos.",
-        "Es solo una cuenta con los números que tú pones. No es una promesa de lo que vas a ganar: al invertir puedes perder dinero.",
-        "En «Mercado y noticias» ves en un gráfico el tamaño del mercado de activos tokenizados y, debajo, las noticias del sector con su fuente.",
-        "El gráfico mide el tamaño del mercado, no lo que habría ganado una inversión."
+        "En la app, la primera vez que la abres te preguntamos si quieres avisos de lo nuevo en RWAdar. Si dices que sí, el móvil te pide el permiso y listo; no hace falta cuenta.",
+        "Si prefieres que no, no pasa nada: te lo volvemos a preguntar como mucho dos veces más, con dos semanas de margen. En la web del móvil, igual, con el botón de la ventana.",
+        "Puedes quitarlos cuando quieras en Perfil › Avisos o en los ajustes del móvil."
       ],
-      "pasos": [],
+      "pasos": [
+        "Pulsa «Activar avisos» y acepta cuando el móvil te pregunte."
+      ],
       "en": {
-        "titulo": "Work out your numbers and see how the market is doing",
+        "titulo": "Alerts, from day one",
         "parrafos": [
-          "On Home you have «Work out your numbers». You type how much you would put in, the return and the years, and you see the sum step by step, with fees and taxes.",
-          "It is only a sum with the numbers you type. It is not a promise of what you will earn: when you invest you can lose money.",
-          "In «Market and news» you see the size of the tokenised asset market in a chart and, below it, news from the sector with its source.",
-          "The chart measures the size of the market, not what an investment would have earned."
+          "In the app, the first time you open it we ask whether you want alerts about what is new on RWAdar. If you say yes, your phone asks for permission and that's it; no account needed.",
+          "If you would rather not, that's fine: we ask again at most twice more, two weeks apart. On the mobile website, the same, with the button in the window.",
+          "You can turn them off any time in Profile › Alerts or in your phone settings."
         ],
-        "pasos": []
+        "pasos": [
+          "Tap «Turn on alerts» and accept when your phone asks."
+        ]
       }
     }
   ]
