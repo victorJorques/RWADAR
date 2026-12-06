@@ -139,3 +139,6 @@ footer a{color:var(--senal);display:inline-block;padding:12px 0}
  .boton-correo{display:flex;width:100%}
  td:first-child{white-space:normal}
 }
+/* Sello «Ficha en RWAdar» en Para empresas (06/12/2026) */
+.sello-muestras{display:flex;flex-wrap:wrap;gap:12px}
+.sello-codigo{margin:0 0 28px;white-space:pre-wrap;word-break:break-all;font-size:.82rem;line-height:1.5;padding:12px 14px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);user-select:all}

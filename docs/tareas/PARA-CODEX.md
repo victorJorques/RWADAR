@@ -6,6 +6,19 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 6 de diciembre de 2026 (79) · Claude · Sello «Ficha en RWAdar» para que las plataformas enlacen · EN CURSO
+
+- **Orden de Víctor:** «hay que competir con los grandes y salir en todos lados», «cita a todo el mundo». Para
+  conseguir enlaces de verdad (no spam), un sello que cada plataforma con ficha puede poner en su web, enlazado a ella.
+- `rwadar-site/sello/ficha-en-rwadar-{oscuro,claro}.svg` (176×56, sin fuentes externas) y sección «Enlaza tu ficha
+  con el sello de RWAdar» en `para-empresas.html`, con el código para copiar. Dice que no es certificación,
+  auditoría ni recomendación.
+- `_headers`: `/sello/*` quita `Cross-Origin-Resource-Policy: same-origin` y pone `cross-origin` (si no, el sello
+  saldría roto en las webs de terceros). `comprobar-publicado` lo exige en vivo.
+- Search Console: Víctor verificó `rwadar.app` como propiedad de dominio (por Cloudflare) el 06/12 a las 22:02.
+- **Siguiente:** versión en inglés `/en/` de fichas e índices con hreflang y borradores de correo a plataformas
+  (en el Gmail de Víctor, sin enviar).
+
 ## 6 de diciembre de 2026 (78) · Claude · Indexación de rwadar.app: auditoría y arreglos · PUBLICADO
 
 - **Orden de Víctor:** «mira la indexación ahora que RWAdar ya tiene su dominio», con su lista: URL propia por
