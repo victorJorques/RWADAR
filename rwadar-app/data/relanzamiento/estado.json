@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Mudanza de la web a rwadar.app (PR #319): dirección pública rwadar.app en canónicas, mapa del sitio, compartir y QR; página puente desde rwadar.pages.dev con favoritos e idioma; www a rwadar.app; la app, la API, los datos y las notificaciones siguen en rwadar.pages.dev.",
+  "nota": "Indexación de rwadar.app: índices de ofertas y plataformas, descripciones únicas, Inicio sin saltos, 301 para buscadores e IndexNow",
   "revisionAprobada": {
-    "commit": "9a61c63632d9c720f39e07ca693be9d73eedcba8",
-    "contenidoSha256": "sha256:e9ad41d4bc805460503e0f72fdc681caa352cf2a989744c523ba81605a94a100",
+    "commit": "4636c3f7cf42238326cf37d1c5821f602d111d94",
+    "contenidoSha256": "sha256:2f54090eeef18a0f2a59af3bd743877bf450ffc5c8853dd1d5040b9d4b631ee2",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
