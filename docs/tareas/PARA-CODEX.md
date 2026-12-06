@@ -24,7 +24,9 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Sin OTA:** el guard pide otro APK por `rwadar-movil/package-lock.json`, como el 04/12. Lo decide Víctor.
 - **Orden nueva de Víctor sobre los avisos (06/12):** «mejora los títulos… que tenga gancho de verdad», «que sientan que
   pierden la oportunidad». Anotada en `CLAUDE.md` («Que se note lo que se pierden si no entran»): lo que se pierden es
-  enterarse, no una ganancia; el filtro legal de palabras sigue igual.
+  enterarse, no una ganancia; el filtro legal de palabras sigue igual. Con su «Envía el nuevo» salió un segundo aviso: anuncio 45,
+  «Hay un token de Tesla que no te hace dueño de nada. ¿Sabías cuál?», con enlace a la ficha de NexBridge.
+- **«Limpiar ramas»:** no se lanzó; el control de permisos de la sesión lo denegó (borra ramas). Queda para Víctor.
 - **Pruebas:** `test:acceso` falla solo en `radar-inicio-navegador` (50 puntos en vez de 124), **igual que en `main`
   antes de este ciclo** (viene del radar de Inicio de 34d47881; la CI no lo corre con navegador). Sin tocar: es de la
   sesión que cambió el radar. `.github/flujos.test.mjs` busca ahora «relanzamiento» como palabra entera (saltaba con
