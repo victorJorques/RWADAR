@@ -1,0 +1,154 @@
+{
+ "axiology-orchestrate": {
+  "url": "https://www.axiologyfinance.com/post/axiology-orchestrate-funds-bond-placement-partnership",
+  "horaUtc": "2026-12-06T10:37:13Z",
+  "http": 200,
+  "archivo": "fuentes/axiology-orchestrate.txt",
+  "sha256": "0b3d35b04ff56a5d696ab2637be631350b561e8eb989840aee022027eec711b1",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "axiology-web": {
+  "url": "https://www.axiologyfinance.com/",
+  "horaUtc": "2026-12-06T10:38:55Z",
+  "http": 200,
+  "archivo": "fuentes/axiology-web.txt",
+  "sha256": "2ee496bef88d533db5251470d9bea690e28b87b8600e9ff49f8b7aff4a532c50",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bancolombia-wenia": {
+  "url": "https://prensa.bancolombia.com/noticias/productos-servicios/tokenizacion-de-activos-wenia",
+  "horaUtc": "2026-12-06T10:36:36Z",
+  "http": 200,
+  "archivo": "fuentes/bancolombia-wenia.txt",
+  "sha256": "1f24ad17c9738b8d43a69bcd24eb9ff68b5b0613fa6f4796f05d8425dc854dd0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "coinag-ayuda": {
+  "url": "https://activosreales.bancocoinag.com/help",
+  "horaUtc": "2026-12-06T10:37:01Z",
+  "http": 403,
+  "archivo": "fuentes/coinag-ayuda.txt",
+  "sha256": "a7f605666eb76c45f502884741ad6dae57b929ea71f2d924f8a38dcd488afd56",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "coinag-banco": {
+  "url": "https://www.bancocoinag.com/",
+  "horaUtc": "2026-12-06T10:36:56Z",
+  "http": 403,
+  "archivo": "fuentes/coinag-banco.txt",
+  "sha256": "4347a1085501e63560f7471094cc69bc9f8c79cf51031f0a06fa212a52748cab",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fma-homeshare": {
+  "url": "https://www.fma.govt.nz/business/legislation/secondary-legislation/exemptions/financial-markets-conduct-homeshare-exemption-notice-2025/",
+  "horaUtc": "2026-12-06T10:36:06Z",
+  "http": 403,
+  "archivo": "fuentes/fma-homeshare.txt",
+  "sha256": "b5a880e49072853d6cb424e69a1e1f7ab86ddb07a0952d7c3a323441caf4b2e9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "homeshare-web": {
+  "url": "https://www.homeshare.co.nz/early-access",
+  "horaUtc": "2026-12-06T10:36:11Z",
+  "http": 200,
+  "archivo": "fuentes/homeshare-web.txt",
+  "sha256": "ad80238bc5e14d36b6bd0dfdb4a15a564df75724ba013e80b681ab67a488bb98",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kasa-aviso": {
+  "url": "https://brand.staging.kr.kasa.exchange/",
+  "horaUtc": "2026-12-06T10:37:09Z",
+  "http": 0,
+  "archivo": "fuentes/kasa-aviso.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://brand.staging.kr.kasa.exchange/"
+ },
+ "luxivana-web": {
+  "url": "https://www.luxivana.com/",
+  "horaUtc": "2026-12-06T10:39:01Z",
+  "http": 200,
+  "archivo": "fuentes/luxivana-web.txt",
+  "sha256": "b0c907bd56ed612aa3b54be32f17af76b56c41fe5d4910c967d646b7a36de347",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "musicow-ayuda": {
+  "url": "https://help.musicow.com/ko/categories/%EC%98%A5%EC%85%98-984e0732",
+  "horaUtc": "2026-12-06T10:37:08Z",
+  "http": 200,
+  "archivo": "fuentes/musicow-ayuda.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "myriad-bonos": {
+  "url": "https://myriadcapital.lt/en/tokenised-bonds/",
+  "horaUtc": "2026-12-06T10:36:51Z",
+  "http": 200,
+  "archivo": "fuentes/myriad-bonos.txt",
+  "sha256": "368dc990ce1e72fdc1747c079d00807c382fafeb424f86d233a09dd227a732e0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nexbridge-faq": {
+  "url": "https://sv.nexbridge.finance/faq",
+  "horaUtc": "2026-12-06T10:54:59Z",
+  "http": 200,
+  "archivo": "fuentes/nexbridge-faq.txt",
+  "sha256": "3ac25794bf71bdb36062590b7f5485e9622563866fe81b889fda02512acdeab2",
+  "nota": "texto completo de la página (textContent, también lo plegado) con Chromium, sin sesión"
+ },
+ "nexbridge-rid-da": {
+  "url": "https://sv.nexbridge.finance/issuances/RID%20(ENG)%20-%20DA%20Series%20Apr%202026.pdf",
+  "horaUtc": "2026-12-06T10:38:45Z",
+  "http": 200,
+  "archivo": "fuentes/nexbridge-rid-da.txt",
+  "sha256": "3bfad1b0f108624b1c6862ce487a72f9c398205db075fc2d4d16c9aa47af3e50",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "nexfolio-web": {
+  "url": "https://www.nexfolio.com.au/platform/tokenisation-settlement",
+  "horaUtc": "2026-12-06T10:36:01Z",
+  "http": 200,
+  "archivo": "fuentes/nexfolio-web.txt",
+  "sha256": "3821f38abbe25a08d07580d5657e46f0a65e18800887c5b9f8d1c9edcb096a06",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "oztokenize-web": {
+  "url": "https://oztokenize.com.au/",
+  "horaUtc": "2026-12-06T10:35:56Z",
+  "http": 200,
+  "archivo": "fuentes/oztokenize-web.txt",
+  "sha256": "1be521521b2c7d2c53bb7dc6db668c69bcc2d1f2db174f95bb67881c91313663",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "qfc-apex": {
+  "url": "https://www.qfc.qa/en/news-detail/?id=1586",
+  "horaUtc": "2026-12-06T10:36:25Z",
+  "http": 200,
+  "archivo": "fuentes/qfc-apex.txt",
+  "sha256": "8a39709a33f4d4857d669bb777d43dc00af3b8aad67dc0abc83ef0e12b397abe",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "qfc-barzah": {
+  "url": "https://www.qfc.qa/en/news-detail/?id=1582",
+  "horaUtc": "2026-12-06T10:36:20Z",
+  "http": 200,
+  "archivo": "fuentes/qfc-barzah.txt",
+  "sha256": "12503ed2fd59ab73bd8c009a0930316d8e3f5b6146222084e8b15a5fdb6a5ed6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "qfc-commercialbank": {
+  "url": "https://www.qfc.qa/en/news-detail/?id=1584",
+  "horaUtc": "2026-12-06T10:36:30Z",
+  "http": 200,
+  "archivo": "fuentes/qfc-commercialbank.txt",
+  "sha256": "33551682251a52d22bac305450c83d7eefe5d54306ab31647d685295cbc2064b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "secng-fintech": {
+  "url": "https://www.sec.gov.ng/fintech-and-innovation-hub-finport/registered-fintech-operators/",
+  "horaUtc": "2026-12-06T10:36:43Z",
+  "http": 200,
+  "archivo": "fuentes/secng-fintech.txt",
+  "sha256": "9f867e559924a61edc25e37318eecfda4dff2e294b6c92b7137b70a97c2cb3f3",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

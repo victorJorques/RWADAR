@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "pase": 1,
+  "fecha": "2026-12-06",
+  "edicionSha256": "89039ea5b43145250594965ae10542abf0c2be71b9263d294b08999e466d8930",
+  "veredicto": "conforme",
+  "hoyCorrecto": true,
+  "faltaAlgo": [],
+  "correcciones": [],
+  "noticias": [
+    {
+      "id": "axiology-consorcio-appia-eurosistema",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.axiologyfinance.com/post/join-appia-tokenised-securities-consortium",
+        "http": 200,
+        "horaUtc": "2026-12-06T11:11:18Z",
+        "sha256": "c53c796b7b8103ac6ad0596dc1f90fc4e2c4d1888d47951d6a468a88abfd53e4",
+        "caida": false
+      },
+      "literal": "Axiology is forming one for the tokenised securities design stream and invites partners to join [...] which the Eurosystem aims to finish by 2028 [...] sell tokenised money market fund units to a bank [...] which operates under the EU DLT Pilot Regime [...] by 20 December 2026 [...] The Eurosystem's first experimentation round closes on 11 December 2026",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "bermudas-proyecto-pagar-impuestos-monedas-estables",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.parliament.bm/admin/uploads/bill/f0dba1fa5e4e4cc422e2ffff853a13ef.pdf",
+        "http": 200,
+        "horaUtc": "2026-12-06T11:11:18Z",
+        "sha256": "0aada82ee9781f2158409c774472bf341292be7f6ea2f2d52c26dc2f919552f2",
+        "caida": false
+      },
+      "literal": "AS TABLED IN THE HOUSE OF ASSEMBLY [...] A person may satisfy his obligation to the Government for any debt, tax, fees or any other obligation owed to the Government [...] (a) algorithmic stablecoins; or (b) crypto-collateralised stablecoins [...] The Minister shall consult with the Bermuda Monetary Authority [...] This Act shall come into operation on such day as the Minister may appoint",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "eba-bancos-criptografia-poscuantica-2030",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf",
+        "http": 200,
+        "horaUtc": "2026-12-06T11:11:18Z",
+        "sha256": "e9343da91a7ef8d5dd534a713a26f8a8971ac0c9c74d4edd02b9aed507047c88",
+        "caida": false
+      },
+      "literal": "Sufficiently powerful quantum computers may break public-key cryptography algorithms [...] Institutions should start preparing for the transition to post-quantum cryptography by the end of 2030 for high-risk, and by the end of 2035 for medium-risk use cases [...] 28% of EU/EEA banks expect to start offering tokenised deposits",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "obligate-supera-1000-millones-emitidos",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.obligate.com/",
+        "http": 200,
+        "horaUtc": "2026-12-06T11:11:18Z",
+        "sha256": "4354bc079b3ace6b59b7351fa2d60efbfc5fd820d4477a2a19015c2438c408f9",
+        "caida": false
+      },
+      "literal": "December 3, 2026 News [...] Obligate Surpasses $1 Billion in Platform Volume As Institutional Money Moves On Chain [...] 1B+ issued on Obligate",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "alpaca-finra-custodia-acciones-tokenizadas",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
+        "http": 200,
+        "horaUtc": "2026-12-06T11:11:18Z",
+        "sha256": "a7941084a866991304f93aed3ba375c29f218624025590b756b34c6cc61d99ad",
+        "caida": false
+      },
+      "literal": "backing more than 90% of tokenized stocks",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "bce-valores-tokenizados-garantia-2027",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+        "http": 200,
+        "horaUtc": "2026-12-06T11:11:18Z",
+        "sha256": "a5a1d703b9d251cf865cb5b3b464101891ec611e4a1ee53125a6ea3d16d85527",
+        "caida": false
+      },
+      "literal": "June 2027",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "colombia-piloto-bono-soberano-tokenizado",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.pte.gov.co/documents/d/portal/comunicado-minhacienda-impulsa-mercado-deuda-publica-colombia?download=true",
+        "http": 200,
+        "horaUtc": "2026-12-06T11:11:18Z",
+        "sha256": "f19b08887ced76a6983292b054aa009201d32a5fcc9e93df3b2b4ceaf9dbcbea",
+        "caida": false
+      },
+      "literal": "Bogotá, 19 de noviembre de 2026 [...] trabaja en la emisión del primer piloto de un bono de deuda pública tokenizado [...] permitirá probar la tecnología en el mercado colombiano antes de usarla a mayor escala [...] El referente internacional es Hong Kong",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "cnb-primer-bono-tokenizado-banco-central-checo",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.cnb.cz/en/cnb-news/press-releases/CNB-issues-its-first-DLT-bond/",
+        "http": 200,
+        "horaUtc": "2026-12-06T11:11:18Z",
+        "sha256": "29232c2e513717d65de233a64cb22e530eee31e5f9625045368f4ebec33b599d",
+        "caida": false
+      },
+      "literal": "has issued its bonds in tokenised form using distributed ledger technology (DLT) [...] It tested bond transfers, purchases and sales against payment, as well as repo transactions [...] the volume of the transactions was in the tens of thousands of koruna [...] It recently invested in a euro-denominated government bond that exists exclusively on DLT",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    }
+  ]
+}

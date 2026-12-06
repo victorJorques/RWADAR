@@ -1,0 +1,162 @@
+{
+ "abr-luxivana": {
+  "url": "https://abr.business.gov.au/ABN/View?id=48121464238",
+  "horaUtc": "2026-12-06T10:37:01Z",
+  "http": 200,
+  "archivo": "fuentes/abr-luxivana.txt",
+  "sha256": "4d0ec9472122ba9e4c2c3177d04701da50f36e02361694fd39066653235cb65e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "adgm-anuncios": {
+  "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/listing-authority-announcements",
+  "horaUtc": "2026-12-06T10:37:14Z",
+  "http": 200,
+  "archivo": "fuentes/adgm-anuncios.txt",
+  "sha256": "0c582aa2584c7f4f406c452f0c14b14d3d2238c43445a09cce16b66eb6646d02",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bitfinex-capital": {
+  "url": "https://capital.bitfinex.com/",
+  "horaUtc": "2026-12-06T10:36:21Z",
+  "http": 200,
+  "archivo": "fuentes/bitfinex-capital.txt",
+  "sha256": "93783f7c69460c91915125b2ebf35f5e2f0d64e661a77c88c67f2e5f495022a0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-articulos": {
+  "url": "https://bondea.lt/articles",
+  "horaUtc": "2026-12-06T10:40:38Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-articulos.txt",
+  "sha256": "86ff302aabc75ef21801d009bf64ef0f7415de9e56f6231a75c2d818b27c919e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-bukciai-iv": {
+  "url": "https://bondea.lt/projects/bonds-for-the-development-of-the-bukciai-real-estate-project-4th-tranche",
+  "horaUtc": "2026-12-06T10:36:09Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-bukciai-iv.txt",
+  "sha256": "a504d0c3879a18c36fae1ef49c84667db584fd4b5434c6eb83f184f89f934d4c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-06T10:41:19Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-duk.txt",
+  "sha256": "816a14fd8722d89c147ce1f3c499cf7e8bb31ceabe2d113410dfce1c8945d14b",
+  "nota": "texto completo de la página (textContent, también lo plegado) con Chromium, sin sesión"
+ },
+ "bondea-faq": {
+  "url": "https://bondea.lt/faq",
+  "horaUtc": "2026-12-06T10:36:03Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-faq.txt",
+  "sha256": "cfa341c7d273de31f667b4af92e2d59ea6e1f34d60c96743a64dc1ffa18eae7e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-laisves-i": {
+  "url": "https://bondea.lt/projects/laisves-59-bonds-1st-tranche",
+  "horaUtc": "2026-12-06T10:40:44Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-laisves-i.txt",
+  "sha256": "03a61741bfdf8c2a7d9b7f0c49def6b751dd949c0cf275227eb52279ab1738e6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-laisves-ii": {
+  "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+  "horaUtc": "2026-12-06T10:35:57Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-laisves-ii.txt",
+  "sha256": "3cea9b4fa67b93b86687ec4d884a606bcf81cabe728dd1d71bca28a9e580d1e9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-proyectos": {
+  "url": "https://bondea.lt/lt/projektai",
+  "horaUtc": "2026-12-06T10:41:26Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-proyectos.txt",
+  "sha256": "7f5efdd6049a03d33582c8a7189124e285ef00dbf253914febc077dbe8b1e2bd",
+  "nota": "texto completo de la página (textContent, también lo plegado) con Chromium, sin sesión"
+ },
+ "bondea-proyectos-en": {
+  "url": "https://bondea.lt/projects",
+  "horaUtc": "2026-12-06T10:40:50Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-proyectos-en.txt",
+  "sha256": "e83d3a6507934cf47161b5cc89f4b35626fcfadbff9bb1bfaa18c5026e68223c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "gtm-about": {
+  "url": "https://www.greentransitionalmetals.com/about/",
+  "horaUtc": "2026-12-06T10:36:31Z",
+  "http": 200,
+  "archivo": "fuentes/gtm-about.txt",
+  "sha256": "0f5e7eec4f40bc2be8bf072f14590b57b4f14d8b5ccc45b09cfa29937c4e7c97",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "gtm-evidence": {
+  "url": "https://www.greentransitionalmetals.com/evidence/",
+  "horaUtc": "2026-12-06T10:36:27Z",
+  "http": 200,
+  "archivo": "fuentes/gtm-evidence.txt",
+  "sha256": "1ad89239d861057ded0f9433dbd2a86debb1973d02a169dbc401df175f92b0e2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hallwilcox-luxivana": {
+  "url": "https://hallandwilcox.com.au/news/hall-wilcox-advises-on-one-of-the-first-asset-tokenisation-platforms-to-be-launched-in-australia/",
+  "horaUtc": "2026-12-06T10:37:06Z",
+  "http": 200,
+  "archivo": "fuentes/hallwilcox-luxivana.txt",
+  "sha256": "f867a51e42570c4dc17475c9fb1d1881931af7eadfb9f65684b93eafe94f021f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lena-proyecto": {
+  "url": "https://www.lenaburo.com/",
+  "horaUtc": "2026-12-06T10:36:37Z",
+  "http": 200,
+  "archivo": "fuentes/lena-proyecto.txt",
+  "sha256": "fc157e97ddd9f2cc2ef5dddd1cf37a26aae46fda384825bbd3f2c69cb003d07f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lena-terminos": {
+  "url": "https://www.lenaburo.com/terms",
+  "horaUtc": "2026-12-06T10:36:42Z",
+  "http": 200,
+  "archivo": "fuentes/lena-terminos.txt",
+  "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lena-unidad": {
+  "url": "https://www.lenaburo.com/items/0",
+  "horaUtc": "2026-12-06T10:36:47Z",
+  "http": 200,
+  "archivo": "fuentes/lena-unidad.txt",
+  "sha256": "34860793416200a611bebebdde3b562ab1adf13d9e1163632e43712d5656767f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "luxivana-premium": {
+  "url": "https://www.luxivana.com/premium-access",
+  "horaUtc": "2026-12-06T10:36:53Z",
+  "http": 200,
+  "archivo": "fuentes/luxivana-premium.txt",
+  "sha256": "b8e7a60ea8d4ce117ad30352989db2f7192ce119dec4fcff1e3a478b09b30e8f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nasdaq-tewox": {
+  "url": "https://attachment.news.eu.nasdaq.com/a0d62f0d66779b5dac2ca1c1831cc0b2b",
+  "horaUtc": "2026-12-06T10:43:16Z",
+  "http": 200,
+  "archivo": "fuentes/nasdaq-tewox.txt",
+  "sha256": "bb04d5f84928f7cd59ad9eaf979a22320493b24f07e4f6e4acd9fbbbf69a2a96",
+  "nota": "PDF público leído con curl (agente por defecto, sin sesión), texto con pdftotext"
+ },
+ "nexbridge-issuances": {
+  "url": "https://sv.nexbridge.finance/issuances",
+  "horaUtc": "2026-12-06T10:36:16Z",
+  "http": 200,
+  "archivo": "fuentes/nexbridge-issuances.txt",
+  "sha256": "a8f6599c0c091f3463877f216294dfd65160391e8603d04d811518e0c4eee71c",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

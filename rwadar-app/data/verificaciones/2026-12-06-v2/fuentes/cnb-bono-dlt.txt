@@ -1,0 +1,128 @@
+User section News archive For Media Contact us Complaints FAQ Search čeština
+About the CNB
+	
+Monetary policy
+	
+Financial stability
+	
+Supervision, regulation
+	
+Banknotes and coins
+	
+Payments
+	
+Financial markets
+	
+Resolution
+	
+Statistics
+	
+Research
+Home News archive Press releases
+PRESS RELEASES
+10. 11. 2026
+Financial markets
+CNB issues its first DLT bond
+Share 
+ 
+ 
+ 
+
+For the first time in its history, the Czech National Bank (CNB) has issued its bonds in tokenised form using distributed ledger technology (DLT). This will enable faster settlement of securities transactions 24/7 without unnecessary administration. The CNB tested the entire process – from changing contracts and rules through to managing the portfolio – within its CNB Lab innovation hub. It has thus joined the small group of EU central banks that have successfully tested these technologies, and it is ready to use them actively.
+
+The CNB has verified that it can use the new market infrastructure both for conducting monetary policy operations and for managing its international reserves. “We are conservative in monetary policy and innovative in everything else. We want low inflation and a strong koruna that is respected worldwide. And we think long term, which is why we are preparing for the future. We started with instant payments, thanks to which money now moves instantly from one account to another. Now we have tested the next level: DLT. A possible platform for the future,” said CNB Governor [nombre retirado].
+
+The central bank issued its koruna-denominated bonds in tokenised form on the DLT infrastructure operated by the Central Securities Depository, which also registers and settles trades in these securities. It tested bond transfers, purchases and sales against payment, as well as repo transactions. 
+
+These types of transactions are among the standard instruments used by central banks in their monetary policy operations. A domestic commercial bank acted as the counterparty in the tests. Settlement took place almost instantaneously. For testing purposes, the volume of the transactions was in the tens of thousands of koruna. The transactions took place in October and November.
+
+“The goal is clear: to create a large market for koruna-denominated assets that are easier to buy and sell than German Bunds. The central bank must be involved from the outset, so that settlement has central bank money at its core, not private money such as stablecoins,” added CNB Governor [nombre retirado].
+
+The CNB is also testing tokenisation in the management of its international reserves. It recently invested in a euro-denominated government bond that exists exclusively on DLT.
+
+Testing DLT in CNB Lab
+
+In the pilot, the CNB tested the entire end-to-end process, from changes to contracts, rules and processes, through transaction execution and settlement, to the technology itself and portfolio management. The experience gained increases the CNB’s readiness for the broader use of tokenised securities.
+
+Activities related to tokenisation form part of the CNB Lab innovation hub, which focuses on technologies and trends that have the potential to transform both the financial sector and central banking. A year ago, within CNB Lab, the CNB launched a test portfolio of digital assets, in which it is exploring bitcoin, a stablecoin and tokenised deposits. It is testing their legal, accounting, operational, security and technological aspects. Transactions involving tokenised securities represent the next step in this area.
+
+Tokenisation and DLT
+
+Tokenisation is a way of digitally recording financial assets by means of tokens recorded on distributed ledger technology (DLT), which is best known to the public as blockchain. It enables the various stages of a security’s life cycle, from issuance and trading through to settlement and servicing, to be connected within a single infrastructure. As a result, it can reduce administrative costs, accelerate transaction processing and create scope for greater automation of financial operations. Transactions on DLT can be settled 24/7.
+
+DLT can be thought of as a shared ledger. Today, each party to a transaction keeps its own records, which then have to be reconciled. In DLT, participants share synchronised and validated records. The rules are written directly into the bond and execute automatically. The technology takes what is useful from bitcoin and discards what regulated finance cannot use. The transaction record is visible only to the parties involved. Only approved financial institutions have access to the network. The bond takes the form of a digital token rather than a paper certificate.
+
+[nombre retirado]
+Director of the CNB Communications Division
+
+Note: Debt securities issued by the Czech National Bank with a maturity of up to and including one year are referred to as Czech National Bank bills. They are recorded in the relevant central register of book-entry securities maintained by an authorised entity in accordance with the laws of the Czech Republic.
+
+News
+Press releases
+Calendar
+Stay in touch Newsletter
+Facebook
+X
+LinkedIn
+YouTube
+Spotify
+Instagram
+RSS
+Common links
+IBAN – International Bank Account Number
+History of the discount rate
+History of the repo rate
+History of the Lombard rate
+Central Credit Register
+CNB's Schedule of Charges for Financial and Business Services
+Average of borrowing interest rates pursuant to Article 117a of the Consumer Credit Act
+Mandatory links
+Services for clients
+CNB extra
+Governor’s speeches, interviews and articles
+Governor’s speeches, interviews and articles (full text)
+CNB Visitor Centre
+Don't miss
+ARAD – time series system
+List of regulated entities
+Public notices
+Exchange rate fixing
+Contacts
+
+CNB headquarters
+
+Na Příkopě 864/28
+115 03 Prague 1
+
+IČO 48136450 
+
+Tel.: 224 411 111
+
+ 
+
+Green line
+Tel.: 800 160 170
+
+ 
+
+CNB offices in the Czech Republic
+
+© CNB 2026 
+Sitemap
+ 
+Processing of personal data
+ 
+Disclaimer
+	
+Our website uses cookies. We need your consent to use cookies relating to preferences, statistics and marketing. You can also use our website with necessary cookies only; in that case, however, some services (e.g. YouTube) may not function correctly.
+You can find detailed information on the cookies we use in the Information on cookies processing.
+Accept allReject all
+Save settings
+Necessary
+Necessary
+Statistics
+Statistics
+Preferences
+Preferences
+Marketing
+Marketing

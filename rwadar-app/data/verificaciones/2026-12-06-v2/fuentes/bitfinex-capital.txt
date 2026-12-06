@@ -1,0 +1,470 @@
+Login
+Sign up
+English
+El-Salvador Listing
+Liberty Bitcoin Accumulation Fund
+(LBAF)
+Completed
+
+CMCC Global is one of Asia’s earliest asset managers focused solely on blockchain technology, operating in the industry since 2016 with offices in North America and Asia.
+
+LBAF tokens represent economic ownership in the Liberty Bitcoin Accumulation Fund, a BTC denominated fund of hedge funds regulated as a segregated portfolio in the Cayman Islands. The Fund targets a net annualised yield of 8-12% in Bitcoin terms. The investment strategy holds a strong focus on capital preservation, targeting an annual volatility profile of under 5% with a minimal drawdown mandate. To achieve this, the Fund employs a multi-strategy approach, allocating capital across a diversified portfolio of 10–20 quantitative market-neutral strategies, such as market making, funding rate and basis arbitrage, volatility arbitrage, cross venue arbitrage and others. This diversification into uncorrelated strategies and managers reduces idiosyncratic risk while maintaining access to attractive cryptocurrency market yields.
+
+Starting at 0.0001 BTC
+View offering
+View our Markets
+
+The Bitfinex Securities Trading Facilities and other Services are not offered or made available to Prohibited Persons, such as U.S. Persons, or Persons present in the U.S. or any other jurisdiction where the offer or sale would be unlawful. For more information, please see the Bitfinex Securities Site Terms of Service.
+
+CAPITAL RAISE
+Assets
+	
+Sector
+	
+Price
+	
+Min Investment
+	
+Yield
+	
+Start Date
+	
+Days Left
+
+
+USTBL
+	
+Government Bonds
+	
+1.072939 USDt
+	
+1.072939 USDt
+	5.48%	2026-03-18	452
+
+ALKN
+	
+Metals
+	
+1 USD
+	
+120000 USD
+	0%	2026-09-02	9
+TRADING
+Assets
+	
+Sector
+	
+Price
+	
+Yield
+	
+Jurisdiction
+	
+Accredited
+
+Debt
+
+ALT2612
+	
+Microfinance
+	
+101.50 USD
+	10.00 %	
+AIFC Listing
+	
+Yes
+
+
+BMN2
+	
+Bitcoin Mining
+	
+40,000.00 USD
+	0.00 %	
+El-Salvador Listing
+	
+No
+
+
+TITAN1
+	
+Financial Services
+	
+1.60 USD
+	20.00 %	
+AIFC Listing
+	
+Yes
+
+
+TITAN2
+	
+Financial Services
+	
+2.50 USD
+	0.00 %	
+AIFC Listing
+	
+Yes
+
+
+TITAN4
+	
+Financial Services
+	
+1.85 USD
+	0.00 %	
+AIFC Listing
+	
+Yes
+
+Equity
+
+CALCPB
+	
+Bitcoin Treasury
+	
+49.92 USD
+	0.00 %	
+El-Salvador Listing
+	
+No
+
+
+CH100
+	
+Bitcoin Treasury
+	
+10.00 USD
+	0.00 %	
+El-Salvador Listing
+	
+No
+
+
+CMSTR
+	
+Bitcoin Treasury
+	
+6,078.00 USD
+	0.00 %	
+El-Salvador Listing
+	
+No
+
+
+CMTPL
+	
+Bitcoin Treasury
+	
+83.63 USD
+	0.00 %	
+El-Salvador Listing
+	
+No
+
+
+STRCST
+	
+Bitcoin Treasury
+	
+97.23 USD
+	0.00 %	
+El-Salvador Listing
+	
+No
+
+Fund
+
+ALKN
+	
+Metals
+	
+1.00 USD
+	0.00 %	
+El-Salvador Listing
+	
+Yes
+
+
+CREST
+	
+Fund
+	
+10.00 USD
+	0.00 %	
+El-Salvador Listing
+	
+Yes
+
+
+LBAF
+	
+Fund
+	
+10.00 USD
+	0.00 %	
+El-Salvador Listing
+	
+Yes
+
+
+USTBL
+	
+Government Bonds
+	
+1.05 USD
+	0.00 %	
+El-Salvador Listing
+	
+No
+Ways to Raise Capital
+Initial Public Offering (IPO)
+Provided you have successfully completed all the steps to become an authorised issuer on the Bitfinex Securities’ Admission to Trading platform, you may raise funds directly on Bitfinex Securities and have your product available for trading on the Site thereafter. Our unique proposition means that, subject to the limitations set out in our Terms of Service, your tokenized investments will be available for trading 24/7/365 to all Bitfinex Securities Ltd’s’ members.
+Bitfinex Securities Offerings
+USTBL
+El-Salvador Listing
+Open
+
+USTBL provides exposure to US Dollar-denominated short-term government bonds issued by the US Treasury, through the iShares $ Treasury Bond 0-1yr UCITS ETF, a publicly listed ETF.
+
+Learn More
+ALKN
+El-Salvador Listing
+Open
+Accredited
+
+ALKN is a digital asset representing tokenised limited partnership interests in Alkemya Metacore SCSp, a Luxembourg special limited partnership. The partnership’s principal asset is a strategic inventory of 7,026,905 linear metres of 99.99% pure (NP1-grade) nickel wire.
+
+This industrial-grade asset has been independently valued at approximately USD 1.6 billion. The valuation was conducted by ASACERT, a specialized engineering and certification firm, with its methodology reviewed by Deloitte. The asset’s existence and quantity have been physically verified by independent inspectors, and it is secured in a high-security vault in Lugano, Switzerland.
+
+Learn More
+Alternative 3-Year 2026-12
+AIFC Listing
+Completed 18/12/2023
+Accredited
+
+ALTERNATIVE primarily acquires risks connected to debt and equity of micro-financing companies, small financial institutions, leasing companies, banks or credit cooperatives granting access to financing services to micro-, small- and medium-sized enterprises and entrepreneurs in Italy, Romania, Moldova and in emerging countries along the Silk Road.
+
+Learn More
+Titan I Cell
+AIFC Listing
+Completed 1/1/2025
+Accredited
+
+TITAN1 represents equity in a Guernsey protected cell company (a form of special purpose vehicle) invested into Subordinate Debt issued by a UK-based Credit Union.
+
+Learn More
+Titan II Cell
+AIFC Listing
+Completed 1/1/2025
+Accredited
+
+TITAN2 represents equity in a Guernsey protected cell company (a form of special purpose vehicle) invested in financing claims through equity-linked notes held by Titan II Cell in a private Lux SPV.
+
+The underlying investment will fund the claims recovery process pursued by a law firm on behalf of claimants by subscribing to the private Lux SPV’s Secured Limited Recourse Notes.
+
+Learn More
+Blockstream Mining Note 2
+El-Salvador Listing
+Completed 14/3/2025
+
+The Blockstream Mining Note 2 (BMN2) offers investors exposure to Bitcoin mining through a tokenized Luxembourg securitization vehicle. Each BMN2 token entitles investors to the Bitcoin produced by 1 PH/s of Blockstream Mining’s hashrate over 48 months. BMN2 builds on the success of BMN1, which mined over 1,242 BTC and delivered returns of up to 103% over its three-year term.
+
+Learn More
+Titan IV Cell
+AIFC Listing
+Completed 5/5/2026
+Accredited
+
+TITAN4 represents equity in a Guernsey protected cell company (a form of special purpose vehicle) invested in financing claims through equity-linked notes held by Titan IV Cell in a private Lux SPV.
+
+The underlying investment will fund the claims recovery process pursued by a law firm on behalf of claimants by subscribing to the private Lux SPV’s Secured Limited Recourse Notes.
+
+Learn More
+CMSTR Note
+El-Salvador Listing
+Completed 2/6/2026
+
+CMSTR is a securities-backed note issued through a bankruptcy-remote Luxembourg securitization fund. Each note is fully backed by 100 shares of Strategy Inc.'s Class A Common Stock and directly reflects the economic performance of Strategy (Nasdaq: MSTR).
+
+Strategy Inc. is a publicly traded operating company committed to the continued development of the bitcoin network through its activities in financial markets, advocacy, and technological innovation.
+
+Learn More
+Metaplanet Note
+El-Salvador Listing
+Completed 2/7/2026
+
+CMTPL is a securities-backed note issued through a bankruptcy-remote Luxembourg securitization fund. Each note is fully backed by 100 shares of Metaplanet Inc. Common Stock and directly reflects the economic performance of Metaplanet (TYO: 3350).
+
+Metaplanet Inc. is a Japan-based company engaged in the hotel management, investment, and Bitcoin consulting business.
+
+Learn More
+H100 Note
+El-Salvador Listing
+Completed 2/7/2026
+
+CH100 is a securities-backed note issued through a bankruptcy-remote Luxembourg securitization fund. Each note is fully backed by 100 shares of H100 Group AB Common Stock and directly reflects the economic performance of H100 Group AB (NGM: H100).
+
+H100 Group AB, is a Sweden-based investment and health-tech company. Inspired by Bitcoin’s decentralized model, H100 is building secure, privacy-first infrastructure for preventive and data-sovereign health.
+
+Learn More
+Capital B Note
+El-Salvador Listing
+Completed 2/7/2026
+
+CALCPB is a securities-backed note issued through a bankruptcy-remote Luxembourg securitization fund. Each note is fully backed by 100 shares of Capital B Common Stock and directly reflects the economic performance of Capital B (ALXP: ALCPB).
+
+Capital B SA is a Bitcoin Treasury Company specialized in Data Intelligence, AI, and decentralized technology consulting and development services.
+
+Learn More
+STRC Note
+El-Salvador Listing
+Completed 2/7/2026
+
+STRCst is a securities-backed note issued through a bankruptcy-remote Luxembourg securitisation vehicle. Each note is backed on a 1:1 basis by one share of Strategy Inc.'s Variable Rate Series A Perpetual Preferred Stock (NASDAQ: STRC) and passes through the economic rights of that underlying share to the Noteholder.
+
+STRC carries a variable annual dividend rate, payable in cash twice per month. The dividend rate, payment frequency, and other terms of STRC are set and adjusted by Strategy Inc. at its sole discretion; neither the Compartment nor the Noteholders have consent rights over such adjustments. From July 15 onwards, the annual dividend rate is 12%.
+
+Learn More
+Liberty Bitcoin Accumulation Fund
+El-Salvador Listing
+Completed 30/10/2026
+Accredited
+
+CMCC Global is one of Asia’s earliest asset managers focused solely on blockchain technology, operating in the industry since 2016 with offices in North America and Asia.
+
+LBAF tokens represent economic ownership in the Liberty Bitcoin Accumulation Fund, a BTC denominated fund of hedge funds regulated as a segregated portfolio in the Cayman Islands. The Fund targets a net annualised yield of 8-12% in Bitcoin terms. The investment strategy holds a strong focus on capital preservation, targeting an annual volatility profile of under 5% with a minimal drawdown mandate. To achieve this, the Fund employs a multi-strategy approach, allocating capital across a diversified portfolio of 10–20 quantitative market-neutral strategies, such as market making, funding rate and basis arbitrage, volatility arbitrage, cross venue arbitrage and others. This diversification into uncorrelated strategies and managers reduces idiosyncratic risk while maintaining access to attractive cryptocurrency market yields.
+
+Learn More
+Crest Fund
+El-Salvador Listing
+Completed 30/10/2026
+Accredited
+
+CMCC Global is one of Asia’s earliest asset managers focused solely on blockchain technology, operating in the industry since 2016 with offices in North America and Asia.
+
+CREST tokens represent economic ownership in the Crest Fund, a USD denominated fund of hedge funds regulated as a segregated portfolio in the Cayman Islands. The Fund targets an outperformance of multipliers of United States Treasury bills. The investment strategy holds a strong focus on capital preservation, targeting an annual volatility profile of under 5% with a minimal drawdown mandate. To achieve this, the Fund employs a multi-strategy approach, allocating capital across a diversified portfolio of 10–20 quantitative market-neutral strategies, such as market making, funding rate and basis arbitrage, volatility arbitrage, cross venue arbitrage and others. This diversification into uncorrelated strategies and managers reduces idiosyncratic risk while maintaining access to attractive cryptocurrency market yields.
+
+Learn More
+How it works
+1
+Speak to our team
+Speak with our listing team to ensure your project meets the AIFC regulatory requirements. You can contact our team via the form below on our Capital Raise page
+2
+Register
+Register your project with Bitfinex Securities. Prepare a prospectus with required accompanying documentation and contact your listing analyst
+3
+Participate
+If accepted, participate in capital raise.
+4
+Provide details
+Provide us with all the relevant details of the capital raise: period during which the tokens will be offered for sale, any soft cap, max amount.
+5
+Prepare tokens
+Prepare tokens to be distributed after the capital raise event.
+6
+Your capital raise
+If successful, receive the proceeds of the capital raise.
+7
+Quarterly updates
+Continue to provide updated financial statements on a quarterly basis as required by the AFSA.
+Bitfinex Capital Listing Requirements
+Financial
+Shareholder equity
+$5m
+Market value of unrestricted share
+$10m
+Operating history
+2 years
+Number of unrestricted shares
+1m
+Corporate
+Issuers must have a board consisting of independent (non-employee / non-executive) directors
+Issuers must maintain a relationship with independent auditors and make audits available to shareholders
+Issuers must have a code of conduct applicable to all company personnel
+Get listed
+on Bitfinex Securities
+If you’re interested in listing on Bitfinex Securities please complete the form below. A member of our team will reach out to you to discuss your needs.
+
+Company name *
+
+Email address *
+
+First name *
+
+Job title *
+
+Last name *
+
+Location *
+
+Telephone number *
+
+Amount *
+
+Company website *
+
+Raise Type *
+
+Equity
+Debt
+Fund
+
+Additional information
+
+Submit
+English
+About us
+
+Bitfinex Securities
+
+Admission to Trading
+
+Securities Trading
+
+Our Fees
+
+Blog
+
+Announcements
+
+Newsletter
+
+Learn
+
+Participate in a Capital Raise
+
+AIFC Legal & Privacy
+
+Terms of Service
+
+Privacy Statement
+
+General Notices & Terms
+
+Issuers Submissions
+
+Official List
+
+El Salvador Legal & Privacy
+
+Terms of Service
+
+Privacy Statement
+
+General Notices & Terms
+
+Issuers Submissions
+
+Official List
+
+Support
+
+Customer Support
+
+Contact Us
+
+Careers
+
+Copyright © 2021-2026 Bitfinex Securities Ltd. All rights reserved.

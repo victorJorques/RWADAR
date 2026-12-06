@@ -1,0 +1,10 @@
+block
+Web Page Blocked!
+
+The page cannot be displayed. Please contact the administrator for additional information.
+
+URL: www.bancocoinag.com/
+
+Client IP: 160.79.106.152
+Attack ID: 20000051
+Message ID: 000162735590

@@ -1,0 +1,40 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "3f31209f-1874-6668-169c-228f7837c821",
+  "hash": "3f31209f18746668169c228f7837c821d5da6cd020bed743d2fb245b8a21e3c6",
+  "revisionAnterior": "6842dec0-adf8-a554-0035-9b69efc425e5",
+  "hashRevisionAnterior": "6842dec0adf8a55400359b69efc425e567496883cb5cbb787752d3936f83d186",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-06-v2/lectura-publica/",
+  "etiqueta": "2026-12-06",
+  "fechaRadar": "2026-12-06",
+  "revisionDocumental": "2026-12-06",
+  "plataformas": 124,
+  "ofertas": 49,
+  "colecciones": {
+    "principales": 30,
+    "secundario": 13,
+    "en_camino": 6
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-08",
+  "nuevasAltas": 1,
+  "ofertasAltas": [
+    "bondea-laisves-59-tramo-ii"
+  ],
+  "plataformasAltas": [
+    "oztokenize"
+  ],
+  "ofertasReleidas": [
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+    "local-de-estanco-klagenfurt"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

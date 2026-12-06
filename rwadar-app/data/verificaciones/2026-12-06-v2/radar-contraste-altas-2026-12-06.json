@@ -1,0 +1,84 @@
+{
+  "fecha": "2026-12-06",
+  "fuentesNuevas": 5,
+  "correctas": 5,
+  "contraste": [
+    {
+      "id": "nexbridge-rid-da",
+      "url": "https://sv.nexbridge.finance/issuances/RID%20(ENG)%20-%20DA%20Series%20Apr%202026.pdf",
+      "horaUtc": "2026-12-06T10:38:45Z",
+      "copia": "fuentes/nexbridge-rid-da.txt",
+      "sha256": "3bfad1b0f108624b1c6862ce487a72f9c398205db075fc2d4d16c9aa47af3e50",
+      "comprobaciones": [
+        "registration number EAD-0005",
+        "svMSTR \\(MicroStrategy Incorporated\\)",
+        "do not constitute exchange- ?traded funds \\(ETFs\\), shares or units in any investment fund",
+        "unsecured contractual obligations of the Issuer",
+        "voting rights are not transferred to Token Holders",
+        "minimum transaction amount for Subscriptions and Redemptions is set to USD 5,000\\.00",
+        "reverse solicitation"
+      ],
+      "ok": true
+    },
+    {
+      "id": "luxivana-premium",
+      "url": "https://www.luxivana.com/premium-access",
+      "horaUtc": "2026-12-06T10:36:53Z",
+      "copia": "fuentes/luxivana-premium.txt",
+      "sha256": "b8e7a60ea8d4ce117ad30352989db2f7192ce119dec4fcff1e3a478b09b30e8f",
+      "comprobaciones": [
+        "WHOLESALE INVESTOR ACCESS",
+        "25 Hardy Street, North Bondi \\(Fund 1\\)",
+        "Min investment \\$25,000",
+        "Forecasts are illustrative only and not guarantees of future performance",
+        "Luxivana tokens represent a beneficial interest in an unregistered managed investment scheme",
+        "Wholesale investors generally receive fewer statutory disclosure protections",
+        "CAR #1321612",
+        "AFSL #255475"
+      ],
+      "ok": true
+    },
+    {
+      "id": "axiology-orchestrate",
+      "url": "https://www.axiologyfinance.com/post/axiology-orchestrate-funds-bond-placement-partnership",
+      "horaUtc": "2026-12-06T10:37:13Z",
+      "copia": "fuentes/axiology-orchestrate.txt",
+      "sha256": "0b3d35b04ff56a5d696ab2637be631350b561e8eb989840aee022027eec711b1",
+      "comprobaciones": [
+        "Orchestrate Funds will act as a tied agent of Axiology",
+        "place investment funds and other corporate bonds with professional investors"
+      ],
+      "ok": true
+    },
+    {
+      "id": "axiology-appia",
+      "url": "https://www.axiologyfinance.com/post/join-appia-tokenised-securities-consortium",
+      "horaUtc": "2026-12-06T10:36:13Z",
+      "copia": "fuentes/axiology-appia.txt",
+      "sha256": "eb8b4296abce3b99b7d018fbcf174f4af5a3a3cba2c5a9e04c74deba96cad0ce",
+      "comprobaciones": [
+        "Axiology is forming one for the tokenised securities design stream",
+        "On 20 November 2026 the Eurosystem invited market participants",
+        "first experimentation round closes on 11 December 2026",
+        "by 20 December 2026"
+      ],
+      "ok": true
+    },
+    {
+      "id": "oztokenize-web",
+      "url": "https://oztokenize.com.au/",
+      "horaUtc": "2026-12-06T10:35:56Z",
+      "copia": "fuentes/oztokenize-web.txt",
+      "sha256": "1be521521b2c7d2c53bb7dc6db668c69bcc2d1f2db174f95bb67881c91313663",
+      "comprobaciones": [
+        "authorised representative 001321301 of Capital Matters RE Services Limited, holder of AFSL 563036",
+        "For eligible wholesale clients",
+        "Identity verification and wholesale eligibility are reviewed separately",
+        "A Nortech Labs company",
+        "Register your interest"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 260 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-06.json (comprobar-radar.mjs y cambios-radar.json)."
+}

@@ -1,0 +1,895 @@
+Securities Commission of The Bahamas                                          Document Title
+
+
+
+
+                                       PUBLIC CONSULTATION
+                                        CRYPTO-ASSET REPORTING BILL, 2026
+
+
+                                                                        CONSULTATION PERIOD:
+                                            FRIDAY 4 DECEMBER 2026 – FRIDAY 18 DECEMBER 2026
+FOR CONSULTATION:
+                                                                           Securities Commission of The Bahamas
+Draft Crypto-Asset Reporting Bill, 2026
+
+
+                                CRYPTO-ASSET REPORTING BILL, 2026
+
+The Securities Commission of The Bahamas (the Commission), in its capacity as regulator of digital assets
+business in The Bahamas and in anticipation of its role as a Designated Supervisory Authority under the
+proposed legislation, issues the draft Crypto-Asset Reporting Bill, 2026 (the Bill) for public consultation.
+
+Background
+The Crypto-Asset Reporting Framework (CARF), developed by the Organisation for Economic Co-operation
+and Development (OECD), establishes an international standard for the automatic exchange of
+information in relation to crypto-assets for tax purposes. The Bill seeks to give effect to The Bahamas’
+commitment to implementing the CARF and commencing exchanges of information in 2028.
+
+Summary/Purpose
+The draft Bill establishes the reporting, due diligence and record-keeping obligations of Reporting Crypto-
+Asset Service Providers and provides the administrative, supervisory and enforcement framework
+necessary for the effective implementation of the CARF in The Bahamas.
+The Bill seeks to:
+    (i)      establish the legislative framework for implementing the CARF in The Bahamas;
+    (ii)     prescribe registration, due diligence, reporting and record-keeping obligations for Reporting
+             Crypto-Asset Service Providers;
+    (iii)    provide for compliance and enforcement powers;
+    (iv)     establish the powers and functions of the Competent Authority and provide for the delegation
+             of the Competent Authority’s powers and functions to a Designated Supervisory Authority;
+             and
+    (v)      provide for confidentiality.
+Scope
+The proposed legislation would apply to individuals and entities that, as a business, provide services for
+or on behalf of customers to effect exchanges between Relevant Crypto-Assets and Fiat Currencies or
+between one or more forms of Relevant Crypto-Assets, including by acting as a counterparty or
+intermediary to such exchanges or by making available a trading platform, and that meet the prescribed
+criteria for being subject to reporting and due diligence obligations in The Bahamas.
+
+Implementation
+The Bill proposes a commencement date of 31 December 2026 and provides a ninety-day period following
+commencement for existing service providers subject to the registration requirements to register with the
+Competent Authority.
+
+The detailed reporting and due diligence procedures, together with other operational requirements
+necessary for the implementation of the CARF, are to be prescribed by regulations made under the
+proposed legislation.
+
+Consultation period
+Commences: Friday 4 December 2026
+Ends:          Friday 18 December 2026
+FOR CONSULTATION:                                           Securities Commission of The Bahamas
+Draft Crypto-Asset Reporting Bill, 2026
+
+Reply to:
+Please submit any comments to DAREConsultation@scb.gov.bs
+
+Or alternatively, to:
+Executive Director
+Securities Commission of The Bahamas
+Poinciana House North Building
+2nd Floor, 31A East Bay Street
+P.O. Box N-8347
+Nassau, The Bahamas
+Tel: (242) 397-4100
+Email: info@scb.gov.bs
+CONSULTATION DRAFT
+
+
+                CRYPTO-ASSET REPORTING BILL, 2026
+
+
+Arrangement of Sections
+Section
+1.    Short title and commencement.............................................................................2
+2.    Interpretation........................................................................................................2
+3.    Application, notification or return........................................................................6
+4.    Duty to register....................................................................................................6
+5.    Duty to de-register...............................................................................................6
+6.    Duty to notify change in reporting status.............................................................7
+7.    Due diligence obligations.....................................................................................7
+8.    Duty to keep records............................................................................................7
+9.    Retention of records on cessation of business......................................................7
+10.   Duty to file returns...............................................................................................9
+11.   Functions and powers of the Competent Authority............................................10
+12.   Crypto-Asset Reporting Framework Guidelines................................................11
+13.   Designation and delegation of functions and powers.........................................11
+14.   Confidentiality...................................................................................................11
+15.   Compliance notice..............................................................................................12
+16.   Administrative penalty.......................................................................................12
+17.   Limitation period................................................................................................13
+18.   Liability for administrative penalty....................................................................13
+19.   Enforcement of administrative penalty...............................................................13
+20.   Prosecution for breach of administrative penalty...............................................14
+21.   Penalty for legal arrangement or branch.............................................................14
+22.   Appeals..............................................................................................................14
+23.   Offences.............................................................................................................15
+24.   Anti-avoidance...................................................................................................15
+25.   Regulations........................................................................................................16
+26.   Act binds the Crown...........................................................................................16
+27.   Transitional provision........................................................................................16
+CONSULTATION DRAFT                          CRYPTO-ASSET REPORTING BILL, 2026
+
+
+
+
+            CRYPTO-ASSET REPORTING BILL, 2026
+
+A BILL FOR AN ACT TO PROVIDE FOR THE IMPLEMENTATION
+OF THE CRYPTO-ASSET REPORTING FRAMEWORK AND THE
+AUTOMATIC EXCHANGE OF INFORMATION IN RELATION TO
+CRYPTO-ASSETS; TO IMPOSE REPORTING, DUE DILIGENCE AND
+RECORD-KEEPING OBLIGATIONS ON REPORTING CRYPTO-
+ASSET SERVICE PROVIDERS; TO CONFER FUNCTIONS AND
+POWERS ON THE COMPETENT AUTHORITY; TO PROVIDE FOR
+COMPLIANCE NOTICES, ADMINISTRATIVE PENALTIES,
+O F F E N C E S , A P P E A L S A N D E N F O R C E M E N T; A N D F O R
+CONNECTED PURPOSES
+
+                 Enacted by the Parliament of The Bahamas
+
+1.    Short title and commencement.
+      (1)   This Act may be cited as the Crypto-Asset Reporting Act, 2026.
+      (2)   This Act shall come into force on the 31st day of December, 2026.
+
+2.    Interpretation.
+      (1)   In this Act —
+            “Agreements” means —
+                   (a) the Convention on Mutual Administrative Assistance in Tax
+                         Matters signed by The Bahamas on 15 th December, 2017, as
+                         amended from time to time; and
+                   (b) the Multilateral Competent Authority Agreement on
+                         Automatic Exchange of Information pursuant to the Crypto-
+                         Asset Reporting Framework, signed by The Bahamas on 19 th
+                         November, 2024;
+
+
+
+Page - 2
+CRYPTO-ASSET REPORTING BILL, 2026                                           DRAFT
+
+
+          “Competent Authority” means the Minister of Finance or the
+               representative of the Minister duly authorised in writing;
+          “Controlling Person” means a natural person who exercises control over
+               an Entity and —
+               (a) in the case of a trust, means the settlor, the trustees, the
+                      protector if any, the beneficiaries or class of beneficiaries,
+                      and any other natural person exercising ultimate effective
+                      control over the trust; and
+               (b) in the case of a legal arrangement other than a trust, means
+                      persons in equivalent or similar positions;
+               and, for the purposes of this definition, the term “Controlling
+               Persons” shall be interpreted in a manner consistent with the
+               Financial Action Task Force Recommendations (2012), as updated
+               in June 2019, including those relating to virtual asset service
+               providers;
+          “Crypto-Asset Reporting Framework” or “CARF” means the Crypto-
+               Asset Reporting Framework, consisting of the Rules and
+               Commentary, approved by the Council of the Organisation for
+               Economic Co-operation and Development on 8 th June 2023, which
+               contains due diligence and reporting procedures for the exchange of
+               information on an automatic basis;
+          “Crypto-Asset User” means an individual or Entity that is a customer of
+               a Reporting Crypto-Asset Service Provider for the purpose of
+               carrying out a Relevant Transaction, and —
+               (a) where an individual or Entity, other than a Financial
+                      Institution or a Reporting Crypto-Asset Service Provider, acts
+                      for the benefit or account of another individual or Entity as
+                      agent, custodian, nominee, signatory, investment adviser, or
+                      intermediary, that individual or Entity shall not be treated as
+                      the Crypto-Asset User, and the individual or Entity for whose
+                      benefit or on whose account that person acts shall be treated
+                      as the Crypto-Asset User; and
+               (b) where a Reporting Crypto-Asset Service Provider provides,
+                      for or on behalf of a merchant, a service to effect a
+                      transaction involving the transfer of Relevant Crypto-Assets
+                      in consideration of goods or services having a value
+                      exceeding USD fifty thousand, the Reporting Crypto-Asset
+                      Service Provider shall also treat as the Crypto-Asset User the
+                      customer who is the counterparty to the merchant in that
+                      transaction, where the Reporting Crypto-Asset Service
+                      Provider is required under any written law relating to anti-
+
+
+
+                                                                             Page - 3
+CONSULTATION DRAFT                          CRYPTO-ASSET REPORTING BILL, 2026
+
+
+                        money laundering to verify the identity of that customer by
+                        reason of that transaction;
+           “Designated Supervisory Authority” means the Securities Commission
+                 of The Bahamas and any person, body or authority designated as a
+                 Designated Supervisory Authority under section 13;
+           “Financial Institution” means a Custodial Institution, a Depository
+                 Institution, an Investment Entity, or a Specified Insurance
+                 Company;
+           “Information Return” means a return filed under section 10;
+           “Minister” means the Minister responsible for Finance;
+           “Nil Return” means a return filed under section 10;
+           “Notification Return” means a return filed under section 10;
+           “Partner Jurisdiction” means a jurisdiction that has put in place legal
+                 requirements equivalent to the requirements of the CARF and that
+                 is included in a list published by the Minister;
+           “portal” means the technology approved by the Competent Authority for
+                 the registration of Reporting Crypto-Asset Service Providers and
+                 filing of Returns;
+           “Relevant Transaction” means—
+                 (a) any of the following exchanges —
+                        (i)    an exchange between Relevant Crypto-Assets and Fiat
+                               Currencies;
+                        (ii) an exchange between one or more forms of Relevant
+                               Crypto-Assets; or
+                 (b) a transaction that moves a Relevant Crypto-Asset from or to
+                        the Crypto-Asset address or account of a Crypto-Asset User,
+                        other than one maintained by the Reporting Crypto-Asset
+                        Service Provider on behalf of the same Crypto-Asset User,
+                        where, based on the knowledge available to the Reporting
+                        Crypto-Asset Service Provider at the time of the transaction,
+                        the Reporting Crypto-Asset Service Provider cannot
+                        determine that the transaction is an exchange referred to
+                        under paragraph (a).
+           “Reportable Jurisdiction” means —
+                 (a) for the purposes of applying the prescribed due diligence
+                        procedures , a jurisdiction other than The Bahamas; and
+                 (b) for the purposes of applying the prescribed reporting
+                        procedures, a jurisdiction —
+
+
+
+
+Page - 4
+CRYPTO-ASSET REPORTING BILL, 2026                                              DRAFT
+
+
+                         (i)    with which an agreement or arrangement is in effect
+                                pursuant to which The Bahamas is obligated to
+                                provide;
+                         (ii) prescribed information with respect to Reportable
+                                Persons resident in that jurisdiction; and
+                         (iii) that is identified as a Reportable Jurisdiction in a list
+                                published by the Minister;
+             “Reportable Jurisdiction Person” means an individual or Entity that is
+                  resident in a Reportable Jurisdiction under the tax laws of such
+                  jurisdiction, or an estate of a decedent that was a resident of a
+                  Reportable Jurisdiction;
+             “Reportable Person” means a Reportable Jurisdiction Person that is not
+                  an Excluded Person;
+             “Reportable User” means a Crypto-Asset User that is a Reportable
+                  Person;
+             “Reporting Crypto-Asset Service Provider” means an individual or
+                  Entity that, as a business, provides for or on behalf of customers, a
+                  service to effect —
+                  (a) an exchange between Relevant Crypto-Assets and Fiat
+                         Currencies; or
+                  (b) an exchange between one or more forms of Relevant Crypto-
+                         Assets,
+                  including by acting as a counterparty or intermediary to such an
+                  exchange or by making available a trading platform;
+             “Securities Commission” means the Securities Commission established
+                  under the Securities Industry Act 20241.
+       (2)   Unless the context otherwise requires —
+             (a) a word or expression used under this Act shall have the meaning
+                   assigned to that word or expression; or
+             (b) where no meaning is assigned to a word or expression under this
+                   Act, the word or expression shall have the meaning assigned to it in
+                   the Crypto-Asset Reporting Framework approved by the Council of
+                   the Organisation for Economic Co-operation and Development on
+                   8th June 2023.
+       (3)   For the purposes of this Act, and unless the context otherwise requires, a
+             reference to a Reporting Crypto-Asset Service Provider shall be construed
+             as a reference to a Reporting Crypto-Asset Service Provider that is subject
+             to the reporting and due diligence requirements as prescribed.
+
+
+1
+ No. 39 of 2024
+
+
+                                                                                Page - 5
+CONSULTATION DRAFT                            CRYPTO-ASSET REPORTING BILL, 2026
+
+
+      (4)   Where any other law is inconsistent with, or would prevent or restrict
+            compliance with, a requirement imposed under this Act or the
+            Agreements, this Act and the Agreements shall prevail to the extent
+            necessary for the implementation, administration or enforcement of that
+            requirement.
+
+3.    Application, notification or return.
+      (1)   An application, notification or return required under this Act shall be
+            made electronically through the portal in the form and manner specified
+            by the Competent Authority.
+      (2)   An application, notification or return that is not made in accordance with
+            subsection (1) shall be treated as not having been made.
+
+4.    Duty to register.
+      (1)   A Reporting Crypto-Asset Service Provider shall register with the
+            Competent Authority, in the prescribed manner, no later than ninety days
+            after —
+            (a) the commencement of this Act; or
+            (b) the date on which it becomes a Reporting Crypto-Asset Service
+                   Provider;
+            whichever is later.
+      (2)   The Competent Authority shall maintain a register of Reporting Crypto-
+            Asset Service Providers registered under this Act.
+      (3)   If a Reporting Crypto-Asset Service Provider seeks to register during a
+            period in which the portal is not available to accept a registration, the
+            period specified under subsection (1) shall be calculated to exclude the
+            period during which the portal is unavailable.
+      (4)   A Reporting Crypto-Asset Service Provider that fails to register with the
+            Competent Authority in accordance with this section commits an offence
+            and is liable on summary conviction to a fine not exceeding one hundred
+            thousand dollars.
+
+5.    Duty to de-register.
+      (1)   If a Reporting Crypto-Asset Service Provider ceases to be a Reporting
+            Crypto-Asset Service Provider, it shall apply to the Competent Authority
+            to de-register within ninety days of the cessation.
+      (2)   The Competent Authority shall not effect de-registration under subsection
+            (1) unless the returns required to be filed under section 10 in respect of a
+            reporting period ending before the date of cessation have been filed.
+
+
+
+
+Page - 6
+CRYPTO-ASSET REPORTING BILL, 2026                                             DRAFT
+
+
+6.   Duty to notify change in reporting status.
+     A person who becomes or ceases to be a Reporting Crypto-Asset Service
+     Provider shall notify the Competent Authority, in the prescribed manner, within
+     thirty days after that event.
+
+7.   Due diligence obligations.
+     A Reporting Crypto-Asset Service Provider shall implement, maintain and apply
+     the due diligence procedures prescribed.
+
+8.   Duty to keep records.
+     (1)   A Reporting Crypto-Asset Service Provider shall —
+           (a) keep records of the steps undertaken and any evidence relied on for
+                the purpose of complying with this Act at its place of business or at
+                such other place as may be prescribed;
+           (b) retain the records referred to under paragraph (a), for a minimum
+                period of six years after the due date for filing the return for the
+                calendar year to which the record relates; and
+           (c) during the retention period referred to under paragraph (b), not
+                destroy, conceal or alter books of account, records or other
+                documents relating to its operations under this Act.
+     (2)   The records kept by a Reporting Crypto-Asset Service Provider shall —
+           (a) evidence the steps undertaken, procedures applied and information
+                 relied on in compliance with this Act;
+           (b) be sufficient to support the preparation and filing of an Information
+                 Return, Notification Return or Nil Return;
+           (c) demonstrate the basis on which the Reporting Crypto-Asset Service
+                 Provider classified any Crypto-Asset, Relevant Crypto-Asset or
+                 Relevant Transaction; and
+           (d) be readily accessible and, where not kept in English, be capable of
+                 being converted into English without unreasonable delay.
+     (3)   A Reporting Crypto-Asset Service Provider that fails to comply with this
+           section is liable to an administrative penalty referred to under section 16.
+
+9.   Retention of records on cessation of business.
+     (1)   Where a Reporting Crypto-Asset Service Provider is liquidated, dissolved
+           or otherwise ceases to carry on business as a Reporting Crypto-Asset
+           Service Provider before the expiry of the period specified under section 8,
+           the records required to be retained shall be retained for the remainder of
+           that period, if the Reporting Crypto-Asset Service Provider is —
+
+
+
+                                                                               Page - 7
+CONSULTATION DRAFT                           CRYPTO-ASSET REPORTING BILL, 2026
+
+
+           (a)   an individual, by that individual or, if that individual dies before the
+                 expiry of that period, by his personal representative;
+           (b)   a company or other body corporate, if —
+                 (i)    a liquidator or other person has been appointed to wind up its
+                        affairs, by that liquidator or other person;
+                 (ii) it ceases to carry on business as a Reporting Crypto-Asset
+                        Service Provider but continues in existence, by the company
+                        or other body corporate; or
+                 (iii) it is dissolved without a liquidator or other person having
+                        been appointed to wind up its affairs, by the persons who
+                        were its directors immediately before its dissolution;
+           (c)   a partnership —
+                 (i)    if a person has been appointed to wind up its affairs, by that
+                        person;
+                 (ii) if it ceases to carry on business as a Reporting Crypto-Asset
+                        Service Provider but continues in existence, in the case of an
+                        exempted limited partnership, by its general partners and, in
+                        the case of any other partnership, by its partners;
+                 (iii) in the case of an exempted limited partnership which is
+                        dissolved and if no person has been appointed to wind up its
+                        affairs, by the persons who were its general partners
+                        immediately before its dissolution; or
+                 (iv) in the case of any other partnership which is dissolved and
+                        where no person has been appointed, by the persons who
+                        were its partners immediately before its dissolution;
+           (d)   a trust, if —
+                 (i)    it ceases to carry on business as a Reporting Crypto-Asset
+                        Service Provider but the trust continues in existence, by its
+                        trustees; or
+                 (ii) the trust is terminated, by the persons who were its trustees
+                        immediately before its termination;
+           (e)   a foundation, if —
+                 (i)    a liquidator or other person has been appointed to wind up its
+                        affairs, by that liquidator or other person;
+                 (ii) it ceases to carry on business as a Reporting Crypto-Asset
+                        Service Provider but continues in existence, by the
+                        foundation; or
+                 (iii) it is dissolved without a liquidator or other person having
+                        been appointed to wind up its affairs, by the persons who
+                        were its officers immediately before its dissolution; and
+
+
+Page - 8
+CRYPTO-ASSET REPORTING BILL, 2026                                                DRAFT
+
+
+            (f)    any other Entity, by such person as may be prescribed.
+      (2)   A person required under subsection (1) to retain records shall —
+            (a) ensure that the records remain accessible and available for
+                  production; and
+            (b) on request, make the records available to the Competent Authority.
+      (3)   A person who fails to comply with the requirements under this section is
+            liable to an administrative penalty.
+
+10.   Duty to file returns.
+      (1)   Subject to subsections (4) and (5), a Reporting Crypto-Asset Service
+            Provider shall, for each calendar year, on or before the prescribed date,
+            file with the Competent Authority, an Information Return containing the
+            prescribed information..
+      (2)   An Information Return filed under subsection (1) shall contain the
+            prescribed information for each Crypto-Asset User with whom the
+            Reporting Crypto-Asset Service Provider maintains a relationship during
+            the calendar year and that the Reporting Crypto Asset Service Provider
+            identifies as —
+            (a) a Reportable User; or
+            (b) a Crypto-Asset User that has one or more Controlling Persons who
+                   are Reportable Persons.
+      (3)   For the purposes of subsection (2), a Reporting Crypto-Asset Service
+            Provider shall apply the prescribed due diligence procedures to determine
+            if —
+            (a) a Crypto-Asset User is a Reportable Person; or
+            (b) a Controlling Person of a Crypto-Asset User is a Reportable Person.
+      (4)   If a Reporting Crypto-Asset Service Provider is required to file an
+            Information Return under subsection (1) but has no Crypto-Asset User
+            referred to under subsection (2) for the relevant reporting period, the
+            Reporting Crypto-Asset Service Provider shall file a Nil Return.
+      (5)   A Reporting Crypto-Asset Service Provider is not required to comply with
+            subsections (1) to (4) and section 7 to the extent that the relevant reporting
+            and due diligence obligations are fulfilled by the Reporting Crypto-Asset
+            Service Provider, or its branch, in a Partner Jurisdiction in accordance
+            with the criteria as may be prescribed.
+      (6)   If subsection (5) applies, the Reporting Crypto-Asset Service Provider
+            shall file with the Competent Authority a Notification Return that
+            includes —
+            (a) the Partner Jurisdiction in which the relevant reporting and due
+                  diligence obligations are fulfilled; and
+
+
+                                                                                  Page - 9
+CONSULTATION DRAFT                          CRYPTO-ASSET REPORTING BILL, 2026
+
+
+            (b)   the information required under subsection (5).
+      (7)   An Information Return, Nil Return or Notification Return required under
+            this section shall be filed in accordance with section 3.
+      (8)   A Reporting Crypto-Asset Service Provider that fails to comply with this
+            section is liable to an administrative penalty.
+
+11.   Functions and powers of the Competent Authority.
+      (1)   The functions of the Competent Authority are to —
+            (a) administer this Act and the Agreements;
+            (b) enforce compliance with this Act and the Agreements; and
+            (c) obtain and exchange the information submitted by Reporting
+                  Crypto-Asset Service Providers.
+      (2)   The Competent Authority or a Designated Supervisory Authority may, for
+            the purpose of performing its functions under this Act —
+            (a) by notice in writing, require an individual or Entity to provide,
+                  within the time specified in the notice, such information,
+                  explanation, books, records or other documents as the Competent
+                  Authority or the Designated Supervisory Authority may require;
+            (b) require any individual or Entity to produce, or to make available for
+                  inspection, any books, records or other documents relating to —
+                  (i)    a Relevant Transaction;
+                  (ii) an Information Return, Nil Return or Notification Return;
+                  (iii) the status of the individual or Entity as a Reporting Crypto-
+                         Asset Service Provider; or
+                  (iv) any obligation under this Act;
+            (c) make, or require to be made, copies of any books, records or other
+                  documents for production under paragraph (a) or (b); and
+            (d) at all reasonable times, enter any premises or place of business of
+                  the individual or Entity for the inspection of books, records,
+                  documents, systems and procedures relevant to compliance with
+                  this Act.
+      (3)   The powers conferred under subsection (2) may be exercised to —
+            (a) determine whether an individual, Entity, or other person is required
+                  to be treated as a Reporting Crypto-Asset Service Provider;
+            (b) determine whether any information included in an Information
+                  Return made by a Reporting Crypto-Asset Service Provider is
+                  correct and complete;
+
+
+
+
+Page - 10
+CRYPTO-ASSET REPORTING BILL, 2026                                               DRAFT
+
+
+            (c)   examine the procedures, controls and systems put in place by a
+                  Reporting Crypto-Asset Service Provider for the compliance with
+                  this Act; or
+            (d)   verify compliance with any other requirement under this Act.
+
+12.   Crypto-Asset Reporting Framework Guidelines.
+      (1)   The Competent Authority may issue Crypto-Asset Reporting Framework
+            Guidelines as may be necessary for giving effect to this Act.
+      (2)   The guidelines issued under subsection (1) shall clarify, explain, illustrate
+            or provide guidance in relation to any procedure, process or matter
+            concerning the administration and enforcement of this Act.
+      (3)   The Competent Authority —
+            (a) shall publish the guidelines referred to under subsection (1) in such
+                 manner as it determines; and
+            (b) may amend the guidelines as necessary.
+
+13.   Designation and delegation of functions and powers.
+      (1)   The Competent Authority may, by Order published in the Gazette —
+            (a) designate a person, body or authority as a Designated Supervisory
+                 Authority;
+            (b) delegate any of its functions or powers to a Designated Supervisory
+                 Authority.
+      (2)   The Competent Authority may enter memoranda of understanding with a
+            Designated Supervisory Authority regarding the performance and exercise
+            of the functions and powers delegated to that Designated Supervisory
+            Authority.
+
+14.   Confidentiality.
+      (1)   A person who is or was employed, engaged or otherwise concerned in the
+            administration or enforcement of this Act shall —
+            (a) keep confidential any information received or obtained under this
+                  Act; and
+            (b) subject to subsection (2), not disclose confidential information
+                  except to the extent necessary for the implementation,
+                  administration or enforcement of this Act or the Agreements,
+                  including the exchange of information under the Agreements.
+      (2)   Any information received or exchanged shall be used or disclosed only in
+            accordance with the confidentiality, data safeguard, use and disclosure
+            requirements applicable under the Agreements.
+
+
+
+                                                                                Page - 11
+CONSULTATION DRAFT                           CRYPTO-ASSET REPORTING BILL, 2026
+
+
+      (3)   Any information received or obtained may be disclosed in court
+            proceedings relating to the exercise of a function or power of the
+            Competent Authority.
+      (4)   No action, suit, prosecution or other proceeding lies against the
+            Competent Authority, a Designated Supervisory Authority, a Reporting
+            Crypto-Asset Service Provider, or an officer, employee or agent of any of
+            them, in respect of a disclosure made in good faith and in accordance with
+            this Act.
+
+15.   Compliance notice.
+      (1)   The Competent Authority may issue a compliance notice in writing, if the
+            Competent Authority is satisfied that —
+            (a) a Reporting Crypto-Asset Service Provider;
+            (b) an Entity, or a director, officer or agent of that Entity; or
+            (c) any other person,
+            fails to comply with any requirement under this Act.
+      (2)   A compliance notice issued under subsection (1) shall —
+            (a) specify the provisions of this Act to which the notice relates;
+            (b) state the nature of the non-compliance;
+            (c) specify the action required to remedy the non-compliance; and
+            (d) specify the period within which the action to remedy must be taken.
+      (3)   If a person fails to comply with a compliance notice issued under
+            subsection (1) within the period specified in the notice, that person is
+            subject to an administrative penalty referred to under section 16.
+
+16.   Administrative penalty.
+      (1)   The Competent Authority may impose an administrative penalty, in an
+            amount not exceeding three hundred thousand dollars, on —
+            (a) a Reporting Crypto-Asset Service Provider;
+            (b) an Entity, or a director, officer or agent of that Entity; or
+            (c) any other person,
+            who fails to comply with a requirement under this Act.
+      (2)   In determining whether to impose an administrative penalty and the
+            amount of the penalty, the Competent Authority shall have regard to the
+            relevant circumstances, including —
+            (a) the seriousness of the failure;
+            (b) the period during which the failure continued; and
+            (c) any steps taken to remedy the failure.
+
+
+Page - 12
+CRYPTO-ASSET REPORTING BILL, 2026                                              DRAFT
+
+
+      (3)   The Competent Authority shall impose an administrative penalty by
+            notice in writing, and the notice shall —
+            (a) specify the nature of the failure to comply;
+            (b) identify the provision of this Act or any regulation with which the
+                   person failed to comply;
+            (c) specify the amount of the administrative penalty;
+            (d) specify the date by which the penalty must be paid; and
+            (e) inform the person of the right of appeal under section 22.
+      (4)   Subject to section 17, the Competent Authority shall impose an
+            administrative penalty within twelve months after the date on which the
+            Competent Authority first becomes aware of the failure.
+
+17.   Limitation period.
+      The Competent Authority shall not impose an administrative penalty or take any
+      proceedings against a person for a breach or failure to comply with any
+      provision of this Act after the expiry of six years from the date on which the
+      breach or non-compliance occurred or ought reasonably to have been
+      discovered.
+
+18.   Liability for administrative penalty.
+      (1)   If the Competent Authority is satisfied that a person had a reasonable
+            excuse for failing to comply with a requirement under this Act, no liability
+            to an administrative penalty shall arise for that failure.
+      (2)   For the purposes of subsection (1), the following shall not constitute a
+            reasonable excuse —
+            (a) an insufficiency of funds; or
+            (b) reliance on another person,
+            to carry out the duties under this Act.
+      (3)   If the circumstances which give rise to a reasonable excuse for a failure to
+            comply cease to exist, the person shall —
+            (a) remedy the failure without unreasonable delay; and
+            (b) be treated as having a reasonable excuse only if the failure is so
+                   remedied.
+
+19.   Enforcement of administrative penalty.
+      (1)   An administrative penalty shall be paid into the Consolidated Fund within
+            thirty days after —
+            (a) the date specified in the notice under section 16; or
+
+
+
+                                                                               Page - 13
+CONSULTATION DRAFT                            CRYPTO-ASSET REPORTING BILL, 2026
+
+
+            (b)   if an appeal is brought under section 22, the date on which the
+                  appeal is determined or withdrawn.
+      (2)   If an administrative penalty is not paid by the due date referred to under
+            subsection (1), interest shall accrue on the outstanding amount at the
+            prescribed rate for the period during which the amount remains unpaid.
+
+20.   Prosecution for breach of administrative penalty.
+      (1)   If the breach of a provision of this Act is an offence, the imposition of an
+            administrative penalty for the breach shall not prevent prosecution.
+      (2)   The Competent Authority shall, in fixing the administrative penalty for a
+            breach, have regard to the amount of any fine imposed on conviction for
+            an offence that arises from the breach.
+
+21.   Penalty for legal arrangement or branch.
+      (1)   If a Reporting Crypto-Asset Service Provider liable to an administrative
+            penalty is a legal arrangement or a branch located in The Bahamas, the
+            administrative penalty may be imposed on the person responsible.
+      (2)   For the purposes this section, “person responsible” includes —
+            (a) in the case of a trust, a trustee;
+            (b) in the case of a partnership, a partner;
+            (c) in the case of any other legal arrangement, an administrator,
+                  manager, fiduciary, agent or other person occupying a similar
+                  position; and
+            (d) in the case of a branch located in The Bahamas, the person
+                  responsible for the management, supervision or conduct of the
+                  business of the branch in The Bahamas.
+
+22.   Appeals.
+      (1)   A person aggrieved by a decision of the Competent Authority or
+            Securities Commission may within thirty days of the decision apply to the
+            Supreme Court to appeal that decision.
+      (2)   The lodging of an appeal shall not stay the decision of the Competent
+            Authority or Securities Commission except the Supreme Court on
+            application by the aggrieved person orders that the decision be stayed
+            pending the disposition of the appeal.
+      (3)   If the decision referred to under subsection (1) is appealed to the Supreme
+            Court, the Competent Authority or Securities Commission shall certify —
+            (a) the decision with a statement of reasons; and
+            (b) the record of correspondence or other material relevant to the
+                   appeal.
+
+
+Page - 14
+CRYPTO-ASSET REPORTING BILL, 2026                                               DRAFT
+
+
+      (4)   A judgment of the Supreme Court shall not prevent a further decision by
+            the Competent Authority or Securities Commission based on new material
+            or a material change in the relevant circumstances.
+
+23.   Offences.
+      (1)   A person commits an offence, if the person —
+            (a) in purported compliance with this Act, a compliance notice or a
+                  requirement of the Competent Authority or a Designated
+                  Supervisory Authority, knowingly, recklessly or with reasonable
+                  grounds to believe that a failure exists —
+                  (i)    files, causes to be filed, or permits the filing of a return,
+                         record, document or information that is false or misleading in
+                         a material particular;
+                  (ii) makes a statement that is false or misleading in a material
+                         particular;
+                  (iii) omits a material particular without which the return, record,
+                         document, statement or information is misleading;
+            (b) knowingly discloses confidential information otherwise than as
+                  authorised under section 14;
+            (c) obstructs, hinders or delays the Competent Authority or a
+                  Designated Supervisory Authority in the exercise of a function or
+                  power under this Act;
+            (d) without reasonable excuse, fails to comply with a requirement
+                  under section 11;
+            (e) knowingly destroys, conceals, alters or falsifies any record,
+                  document or information required to be kept, provided, produced or
+                  made available for inspection under this Act;
+            (f)   knowingly or recklessly signs or otherwise affirms a self-
+                  certification made for the due diligence procedures required under
+                  this Act that is false or materially incorrect.
+      (2)   A person who commits an offence under this section is liable on summary
+            conviction to a fine not exceeding twenty-five thousand dollars or to
+            imprisonment for a term not exceeding three years, or to both.
+
+24.   Anti-avoidance.
+      If a person enters into an arrangement or engages in a practice, the main purpose
+      or one of the main purposes of which is to avoid an obligation under this Act,
+      this Act shall have effect as if the person had not entered into the arrangement or
+      engaged in the practice.
+
+
+
+
+                                                                                Page - 15
+CONSULTATION DRAFT                           CRYPTO-ASSET REPORTING BILL, 2026
+
+
+25.   Regulations.
+      (1)   The Minister may make regulations for giving effect to this Act.
+      (2)   Without limiting subsection (1), the Minister may make regulations —
+            (a) prescribing the procedures and requirements for filing returns;
+            (b) prescribing electronic filing requirements;
+            (c) specifying the information required to be contained in an
+                 Information Return, Notification Return, Nil Return or any other
+                 return required under this Act;
+            (d) prescribing the time and manner for filing any return, notice,
+                 information or document required under this Act;
+            (e) prescribing the criteria for determining whether a Reporting
+                 Crypto-Asset Service Provider is subject to reporting and due
+                 diligence obligations, including criteria relating to residence,
+                 incorporation, management, regular place of business, branches,
+                 Partner Jurisdictions and substantially similar connection;
+            (f)  prescribing due diligence, reporting and record-keeping
+                 requirements;
+            (g) prescribing Partner Jurisdictions and Reportable Jurisdictions;
+            (h) prescribing the amount, or method for determining the amount, of
+                 an administrative penalty payable but no administrative penalty
+                 shall exceed three hundred thousand dollars; or
+            (i)  prescribing the rate of interest payable on an unpaid administrative
+                 penalty.
+      (3)   Subject to subsection (2), regulations made under this Act may prescribe
+            offences for contravention of the regulations and provide penalties not
+            exceeding five thousand dollars for such offences and, where the offence
+            continues after conviction, a further fine not exceeding seven hundred
+            fifty dollars for each day or part of a day during which the offence
+            continues.
+
+26.   Act binds the Crown.
+      This Act binds the Crown.
+
+27.   Transitional provision.
+      Notwithstanding section 4, a Reporting Crypto-Asset Service Provider that is in
+      existence immediately before the commencement of this Act shall —
+            (a) be treated as having become a Reporting Crypto-Asset Service
+                  Provider on the date of commencement of this Act; and
+
+
+
+
+Page - 16
+CRYPTO-ASSET REPORTING BILL, 2026                                      DRAFT
+
+
+          (b)   register with the Competent Authority no later than ninety days
+                after the commencement of the Act.
+
+
+
+
+                                                                       Page - 17
+CONSULTATION DRAFT                             CRYPTO-ASSET REPORTING BILL, 2026
+
+
+                             OBJECTS AND REASONS
+
+            This Bill, seeks to provide for the implementation of the Crypto-Asset
+      Reporting Framework and the automatic exchange of information in relation to
+      Crypto-Assets. This Bill establishes a regulatory framework imposing reporting,
+      due diligence and record-keeping obligations on Reporting Crypto-Asset Service
+      Providers; confers functions and powers on the Competent Authority; and
+      provides for compliance notices, administrative penalties, offences, appeals and
+      enforcement mechanisms.
+            Clause 1 sets out the Short title and commencement.
+             Clause 2 seeks to provide the list of definitions to ensure that stakeholders
+      are given clear explanations of terms utilized in the provisions and that where a
+      provision of any other law is inconsistent with, or would prevent or restrict
+      compliance with, a requirement imposed by or under the Crypto-Asset Reporting
+      Bill or the Agreement, the Crypto-Asset Reporting Bill and the Agreement shall
+      prevail to the extent necessary for the implementation, administration or
+      enforcement of that requirement.
+             Clause 3 seeks to provide for the process that an application, notification
+      or return required under this Act shall be made electronically through the portal
+      in the form and manner specified by the Competent Authority.
+             Clause 4 seeks to provide for mandatory registration of all Crypto-Asset
+      Service Providers with the Competent Authority within specified timeframes,
+      including transitional arrangements and provision for circumstances where the
+      registration system is unavailable.
+            Clause 5 provides a deregistration process for Crypto-Asset Service
+      Providers.
+            Clause 6 imposes a duty on the Crypto-Asset Service Providers to notify
+      the Competent Authority where there is a change in the Crypto-Asset Service
+      Providers reporting status.
+            Clause 7 seeks to provides for the requirements of ongoing due diligence
+      procedures by Crypto Asset Service Providers.
+            Clause 8 seeks to impose an obligation on Crypto-Asset Service Providers
+      keep records of the steps undertaken and any evidence relied upon for the
+      purpose of complying with this Bill at its place of business or at such other place
+      as may be prescribed for a period of six years.
+            Clause 9 seeks to provide for the retention of records on the cessation of
+      business.
+            Clause 10 seeks to require a Crypto Asset-Service Provider to file returns
+      including an Information Return, Nil Return or Notification Return ensuring
+      completeness and transparency within the Crypto-Asset Reporting Framework.
+
+
+Page - 18
+CRYPTO-ASSET REPORTING BILL, 2026                                              DRAFT
+
+
+           Clause 11 provides the functions and powers of the Competent Authority.
+             Clause 12 provides the Competent Authority with the power to publish
+     and amend Crypto-Asset Reporting Guidelines which may clarify, explain,
+     illustrate or provide guidance in relation to any procedure, process or matter
+     concerning the administration and enforcement of this Bill.
+          Clause 13 provides for the designation and delegation of functions and
+     powers by the Competent Authority to a Designated Supervisory Authority.
+           Clause 14 seeks to ensure confidentiality of the data and legal protection
+     to Reporting Crypto-Asset Service Providers when they provide the required
+     information to the Competent Authority.
+            Clause 15 provides for the issuance of compliance notices by the
+     Competent Authority as a remedial mechanism to secure compliance with the
+     Bill and the Regulations.
+           Clause 16 establishes a structured regime of administrative penalties.
+            Clause 17 provides a limitation period within which administrative
+     penalties may be imposed or proceedings commenced under the Bill, thereby
+     promoting legal certainty and finality and provide that an administrative penalty
+     does not preclude prosecution where the breach is also an offence under the Bill.
+            Clause 18 provides that liability to an administrative penalty under the
+     Bill does not arise if the person satisfies the Competent Authority that there is a
+     reasonable excuse for the contravention.
+           Clause 19 provides that administrative penalties collected under this Bill
+     must be paid into the Consolidated Fund.
+           Clause 20 provides that an administrative penalty does not preclude
+     prosecution where the breach is also an offence under the Bill.
+           Clause 21 provides for the Sanctioning of a legal arrangement.
+          Clause 22 seeks to provide that an aggrieved person may appeal decisions
+     made under the Bill to the Supreme Court.
+           Clause 23 seeks to provide the offences in the Bill.
+            Clause 24 seeks to set out the rule to prevent persons from circumventing
+     the reporting and due diligence procedures the Anti Avoidance.
+           Clause 25 allows for the Minister to make Regulations.
+           Clause 26 states that Act binds the Crown.
+            Clause 27 seeks to make transitional provision to ensure that Crypto-Asset
+     Service Providers in existence immediately before the commencement of the
+     Bill are brought within the registration framework within a specified period.
+
+
+
+
+                                                                               Page - 19
+

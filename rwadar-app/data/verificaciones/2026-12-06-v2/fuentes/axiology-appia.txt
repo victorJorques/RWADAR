@@ -1,0 +1,135 @@
+Skip to Main Content
+PRODUCTS
+SERVICES
+NEWS
+AXIOLOGY TSS
+GET STARTED
+Join the Eurosystem's Appia work on tokenised securities with Axiology
+Axiology
+28 minutes ago
+
+With Pontes already live, the Eurosystem is now using Appia to shape the long-term model for settling tokenised securities in central bank money across Europe. It wants market participants involved. Firms can only take part as members of a consortium. Axiology is forming one for the tokenised securities design stream and invites partners to join.
+
+
+
+What partners gain
+
+
+
+Appia will produce the blueprint for Europe's tokenised wholesale markets, which the Eurosystem aims to finish by 2028. Partners in a selected group help set settlement models, access rules and operating hours while those choices are still open. Firms that wait will have to adapt to them later. Partners also test settlement in central bank money on working infrastructure, and they take part in Eurosystem work that the rest of the market will follow closely.
+
+
+
+
+That design needs every side of the transaction at the table. The group is open to banks, liquidity providers, fund managers, transfer agents, custodians and market infrastructures. Corporate treasury teams seeking access to euro liquidity beyond fund dealing hours are equally encouraged to participate, ensuring their needs are considered from the outset.
+
+
+
+What is Appia and how does the ECB invitation work?
+
+
+
+Appia is the Eurosystem's initiative to design an integrated European tokenised financial ecosystem built on central bank money. It runs alongside Pontes, which already settles DLT transactions in central bank money today.
+
+
+
+
+On 20 November 2026 the Eurosystem invited market participants to join Appia's analytical and practical work. The work has three design streams. The first covers tokenised deposits and related payments, the second tokenised securities, and the third shared network governance. Firms can't apply on their own. They have to apply as a collective initiative, which is a group of independent legal entities working together on a solution or on a market challenge. Axiology's call is an invitation to form exactly such a group for the tokenised securities stream.
+
+
+
+The use case Axiology is exploring
+
+
+
+When a corporate treasurer needs euros after a fund's dealing cut-off or over a weekend, they sell tokenised money market fund units to a bank. The bank provides the liquidity and redeems the units at the next dealing point. To make that work, delivery of the units has to line up with settlement in central bank money. The treasurer also has to be able to use the proceeds the same evening. The group assembled by Axiology would test what both of those take in practice. 
+
+
+
+
+The tests will take place on Axiology's DLT trading and settlement system, which operates under the EU DLT Pilot Regime. The infrastructure is already live, with tokenised money market funds and bonds settling on the system. Axiology also brings first-hand experience of settling digital securities in central bank money, having been one of four companies live at the launch of Pontes in September 2026.
+
+
+
+
+Within the Appia group, Axiology will lead the application and coordinate with the Eurosystem. Partners will contribute their market expertise, help define the requirements the work should address and bring forward other tokenised securities use cases for the group to explore.
+
+
+
+How to join and key dates
+
+
+
+To join the Axiology's group, contact our Business Development Officer [nombre retirado] by 20 December 2026 at [nombre retirado].
+
+
+
+
+The Eurosystem's first experimentation round closes on 11 December 2026, but the invitation stays open after that. The Eurosystem assesses later applications on a rolling basis. It scores each one on relevance, expertise, practical experience, technical readiness, tangible outputs and resource commitment. It also looks at diversity of geography and stakeholder type.
+
+
+
+ 
+
+
+Become a subscriber
+
+Enjoyed this article? Subscribe to our newsletter to stay updated on the latest insights, news and developments straight to your inbox.
+
+Recent Posts
+See All
+Axiology expands its MiFID licence simplifying access to tokenised funds
+Axiology partners with VIALET to bring tokenised money market funds to client safeguarding
+Axiology and Orchestrate Funds launch fund and bond placement services for professional investors
+
+Supervised under EU law by
+
+ABOUT US
+
+Team
+
+Careers
+
+News
+
+Licences and Certifications
+
+Press kit
+
+TECHNOLOGY
+
+Infrastructure
+
+XRP Ledger
+
+Interoperability
+
+Security
+
+Technology Compliance
+
+LEGAL
+
+Privacy Policy
+
+Cookie Policy
+
+Regulatory Compliance
+
+Imprint
+
+CONTACTS
+
+Aukštaičių g. 7,
+
+Vilnius, LT-11341
+
+Lithuania
+
++370 625 13 762
+
+info@axiology.xyz
+
+For shareholder registry: 
+
+akcijuapskaita@axiology.lt
