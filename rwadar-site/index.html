@@ -79,7 +79,7 @@
 <link rel="stylesheet" href="/assets/mercado-20261111.css">
 <link rel="stylesheet" href="/assets/secciones-20261110.css">
 <link rel="stylesheet" href="/assets/calculadora-20261111.css">
-<link rel="stylesheet" href="/assets/novedades-producto-20261112.css"><link rel="stylesheet" href="/assets/compartir-20261201.css">
+<link rel="stylesheet" href="/assets/novedades-producto-20261112.css"><link rel="stylesheet" href="/assets/compartir-20261201.css"><link rel="stylesheet" href="/assets/experiencia-20261206.css">
 </head>
 <body>
 
@@ -184,6 +184,14 @@
 
     <!-- Ofertas por país (27/11/2026, al principio, con las ofertas y el radar):
          cuántas ofertas hay de cada país, del catálogo al pintar (pintarInicioPais). -->
+    <!-- 06/12/2026: el cartel grande de «Novedades de RWAdar en 60/90 segundos» (14 días
+         desde la edición), justo debajo de la cabecera: «Ver las ofertas» sigue en la primera
+         pantalla. Lo pinta experiencia-20261206.js. -->
+    <div data-experiencia="cartel" hidden></div>
+
+    <!-- 06/12/2026: «Ha cambiado en las ofertas que sigues» (solo si hay cambios). -->
+    <div data-experiencia="cambios" hidden></div>
+
     <div id="iniPorPais"></div>
 
     <!-- 2 · Ofertas: un solo carrusel con las de Principales por fecha de
@@ -204,6 +212,9 @@
       <p class="nota-ilustrativa">Imágenes ilustrativas, no fotos del activo</p>
       <a class="ini-ver" href="#emisiones" data-movil-ir="emisiones"><span>Ver todas las ofertas</span><span class="ini-ver-flecha" aria-hidden="true">→</span></a>
     </section>
+
+    <!-- 06/12/2026: «Para ti»: el chat, «Tu año en RWAdar» y tu nivel de la Academy. -->
+    <div data-experiencia="para-ti" hidden></div>
 
 
     <!-- 3 · Mercado y noticias (11/11/2026): una tarjeta tipo cotización
@@ -3040,7 +3051,7 @@
          por versión; aquí se vuelven a ver cuando se quiera (/novedades-rwadar/). -->
     <section class="movil-menu-grupo" aria-labelledby="perfilNovedadesProductoTit">
       <h3 id="perfilNovedadesProductoTit">Novedades</h3>
-      <div class="movil-menu">
+      <div class="movil-menu" data-experiencia="perfil">
         <a class="movil-menu-fila" href="/novedades-rwadar/" data-novedades-producto-enlace="perfil">
           <span class="movil-menu-icono" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v4M12 16.5v4M3.5 12h4M16.5 12h4M6.3 6.3l2.6 2.6M15.1 15.1l2.6 2.6M6.3 17.7l2.6-2.6M15.1 8.9l2.6-2.6"/></svg></span><span><b>Novedades de RWAdar</b><small>Lo nuevo de la web y la app, explicado fácil</small></span><i aria-hidden="true">›</i>
         </a>
@@ -3301,6 +3312,8 @@
 <script src="/assets/calculadora-20261111.js" defer></script>
 <script src="/assets/novedades-producto-modelo-20261112.js" defer></script>
 <script src="/assets/novedades-producto-20261112.js" defer></script>
+<script src="/assets/experiencia-modelo-20261206.js" defer></script>
+<script src="/assets/experiencia-20261206.js" defer></script>
 <script src="/assets/catalogo-publico-20261022.js" defer></script>
 <script src="/assets/ficha-editorial-20261022.js" defer></script>
 <script src="/assets/idioma-20261022.js" defer></script>

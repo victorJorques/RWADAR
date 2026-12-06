@@ -696,6 +696,7 @@ ${JSON.stringify(jsonLd)}
 <script src="${ANALITICA}" defer></script>
 <script src="/assets/idioma-20261022.js" defer></script>
 <script src="/assets/idioma-web-20261022.js" defer></script>
+<script src="/assets/experiencia-modelo-20261206.js" defer></script>
 <script src="${JS}" defer></script>
 </head>`;
 }
@@ -873,6 +874,7 @@ ${barraSuperior('leccion')}
       <li><span>Jurisdicción</span>${esc(l.jurisdiccion)}</li>
     </ul>
     <p class="ac-leida-aviso" data-academy-leida-aviso hidden>✓ Marcaste esta lección como leída en este navegador.</p>
+    <div class="ac-bloqueo" data-academy-bloqueo role="note" hidden></div>
   </header>
 
   ${htmlBloques(l.preambulo, ctx)}
@@ -996,6 +998,7 @@ function paginaIndice(academy) {
         <p class="ac-sobrelinea">Nivel ${k + 1} · ${esc(n.lema)}</p>
         <h2 id="nivel-${n.id}-tit">${esc(n.nombre)}</h2>
         <p class="ac-nivel-pregunta">${esc(n.pregunta)}</p>
+        <p class="ac-nivel-estado" data-academy-nivel-estado="${n.id}" hidden></p>
         <p class="ac-nivel-datos">${disponibles ? `${disponibles} de ${lecciones.length} ${lecciones.length === 1 ? 'lección disponible' : 'lecciones disponibles'} · ${minutos} min de lectura` : 'Próximamente'}</p>
       </header>
       <ol class="ac-tarjetas">
@@ -1057,7 +1060,8 @@ ${barraSuperior('academy')}
     `}<div class="ac-progreso" data-academy-progreso hidden>
       <progress max="${visibles.length}" value="0" aria-labelledby="progresoTxt"></progress>
       <p id="progresoTxt"><b data-academy-progreso-n>0</b> de ${visibles.length} lecciones leídas en este navegador</p>
-    </div>${conCuenta ? '' : `
+    </div>
+    <div class="ac-mi-nivel" data-academy-mi-nivel hidden></div>${conCuenta ? '' : `
     ${saltos}`}
   </header>
 

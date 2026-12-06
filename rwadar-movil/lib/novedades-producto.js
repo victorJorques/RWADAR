@@ -22,10 +22,10 @@ const NOVEDADES_PRODUCTO = {
     {
       "id": "en-60-segundos",
       "icono": "reproducir",
-      "titulo": "Las novedades, en 60 segundos",
-      "texto": "Como una historia: toca a la derecha para pasar. Vuelve a verla desde Inicio.",
+      "titulo": "Las novedades, en 90 segundos",
+      "texto": "Como una historia: toca a la derecha para pasar. Repítela desde Inicio.",
       "en": {
-        "titulo": "What's new, in 60 seconds",
+        "titulo": "What's new, in 90 seconds",
         "texto": "Like a story: tap on the right to move on. Watch it again from Home."
       }
     },
@@ -33,20 +33,20 @@ const NOVEDADES_PRODUCTO = {
       "id": "pregunta-a-rwadar",
       "icono": "chat",
       "titulo": "Pregunta a RWAdar",
-      "texto": "Escribe tu duda y te responde con lo publicado y la ficha al lado. Sin inventar.",
+      "texto": "Te responde con lo publicado, sin inventar, con la ficha al lado.",
       "en": {
         "titulo": "Ask RWAdar",
-        "texto": "Type your question and it answers with what is published and the page alongside. No making things up."
+        "texto": "It answers with what is published, nothing made up, page alongside."
       }
     },
     {
       "id": "avisame-si-cambia",
       "icono": "seguir",
       "titulo": "Avísame si cambia",
-      "texto": "En cada oferta. Te decimos qué ha cambiado, con lo de antes y lo de ahora.",
+      "texto": "En cada oferta: qué ha cambiado, con lo de antes y lo de ahora.",
       "en": {
         "titulo": "Tell me if it changes",
-        "texto": "On every offer. We tell you what changed, with before and now."
+        "texto": "On every offer: what changed, with before and now."
       }
     },
     {
@@ -73,34 +73,34 @@ const NOVEDADES_PRODUCTO = {
       "id": "avisos-al-abrir",
       "icono": "notificacion",
       "titulo": "Los avisos, desde el primer día",
-      "texto": "En el móvil, al abrir RWAdar te preguntamos si quieres avisos. Se quitan cuando quieras.",
+      "texto": "En el móvil, al abrir RWAdar te preguntamos si quieres avisos.",
       "en": {
         "titulo": "Alerts, from day one",
-        "texto": "On your phone, when you open RWAdar we ask if you want alerts. Turn them off any time."
+        "texto": "On your phone, opening RWAdar asks if you want alerts."
       }
     }
   ],
   "detalle": [
     {
       "id": "en-60-segundos",
-      "titulo": "Las novedades de RWAdar, en 60 segundos",
+      "titulo": "Las novedades de RWAdar, en 90 segundos",
       "parrafos": [
         "Cuando haya novedades, al abrir RWAdar las verás a pantalla completa, como una historia: una pantalla por novedad, que pasa sola.",
         "Toca a la derecha para pasar, a la izquierda para volver y mantén el dedo para pararla. La cruz la cierra.",
         "Si la cierras, la tienes unos días en Inicio, arriba, y siempre en Perfil › Novedades de RWAdar."
       ],
       "pasos": [
-        "Abre RWAdar o, en Inicio, pulsa «Novedades en 60 segundos»."
+        "Abre RWAdar o, en Inicio, pulsa el cartel «Novedades de RWAdar en 90 segundos»."
       ],
       "en": {
-        "titulo": "RWAdar news, in 60 seconds",
+        "titulo": "RWAdar news, in 90 seconds",
         "parrafos": [
           "When there is something new, opening RWAdar shows it full screen, like a story: one screen per feature, which moves on by itself.",
           "Tap on the right to move on, on the left to go back, and hold your finger down to pause it. The cross closes it.",
           "If you close it, it stays at the top of Home for a few days, and always in Profile › RWAdar news."
         ],
         "pasos": [
-          "Open RWAdar or, on Home, tap «What's new in 60 seconds»."
+          "Open RWAdar or, on Home, tap the «What's new on RWAdar in 90 seconds» banner."
         ]
       }
     },

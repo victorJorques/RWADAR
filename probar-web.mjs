@@ -664,13 +664,13 @@ const rutaCatalogo = '/assets/catalogo-publico-20261022.js';
 // La quinta, el candado de las lecciones sin cuenta (08/11/2026), compartida con /academy/.
 // La sexta, «Noticias del sector» (10/11/2026); la séptima, «Mercado y noticias» al estilo de una app de bolsa (11/11/2026);
 // la novena, «Calcula tus números» (11/11/2026); la décima, «Novedades de RWAdar» (12/11/2026).
-// La undécima, «Compartir esta ficha» (01/12/2026).
-prueba('las once hojas propias versionadas cargan en el orden declarado',
+// La undécima, «Compartir esta ficha» (01/12/2026); la duodécima, la experiencia del 06/12/2026.
+prueba('las doce hojas propias versionadas cargan en el orden declarado',
   JSON.stringify(estilos.map(estilo=>estilo[1])) === JSON.stringify([
     '/assets/rwadar-20260820.css','/assets/cartera-cuenta-ui-20261028.css','/assets/idioma-20261022.css','/assets/mapa-buscar-20261027.css',
     '/assets/academy-candado-20261108.css','/assets/noticias-sector-20261110.css','/assets/mercado-20261111.css',
     '/assets/secciones-20261110.css','/assets/calculadora-20261111.css','/assets/novedades-producto-20261112.css',
-    '/assets/compartir-20261201.css']));
+    '/assets/compartir-20261201.css','/assets/experiencia-20261206.css']));
 for (const recurso of [rutaScriptApp, rutaCatalogo, rutaAnalitica, estilos[0][1], '/assets/privacidad-20260820.css', '/assets/error-20260820.css'])
   prueba(`existe ${recurso}`, fs.existsSync(path.join(sitio, '.' + recurso)));
 
@@ -1931,8 +1931,9 @@ prueba('la salida incluye solo el manifiesto, los cuatro fallback y las ilustrac
     esperadas.length > 0 && JSON.stringify([...new Set(conPropia)].sort()) === JSON.stringify(esperadas.sort()));
 }
 prueba('HTML conserva sus recursos con huella sin depender de un precache del worker',
-  recursoJSPublicado && hojasPublicadas.length === 12 &&
+  recursoJSPublicado && hojasPublicadas.length === 13 &&
   hojasPublicadas.filter(ruta => /\/compartir-20261201\.[a-f0-9]{12}\.css$/.test(ruta)).length === 1 &&
+  hojasPublicadas.filter(ruta => /\/experiencia-20261206\.[a-f0-9]{12}\.css$/.test(ruta)).length === 1 &&
   hojasPublicadas.filter(ruta => /\/secciones-20261110\.[a-f0-9]{12}\.css$/.test(ruta)).length === 1 &&
   hojasPublicadas.filter(ruta => /\/novedades-producto-20261112\.[a-f0-9]{12}\.css$/.test(ruta)).length === 1 &&
   hojasPublicadas.filter(ruta => /\/calculadora-20261111\.[a-f0-9]{12}\.css$/.test(ruta)).length === 1 &&
@@ -4096,24 +4097,26 @@ console.log('\n=== NOVEDADES DE RWADAR ===');
     /^\d{4}-\d{2}-\d{2}(?:\.\d{1,2})?$/.test(datos.version) && Buffer.byteLength(textoJSON) <= modelo.MAX_BYTES &&
     datos.titulo === 'Novedades de RWAdar' && datos.en.titulo === 'RWAdar news' &&
     datos.resumen.every(p => p.en.titulo && p.en.texto) && datos.detalle.every(s => s.en.titulo && s.en.parrafos.length === s.parrafos.length));
-  prueba('el resumen son 4 o 5 puntos de una línea, cada uno con un icono conocido y su sección en el detalle',
-    datos.resumen.length >= 4 && datos.resumen.length <= 5 &&
+  prueba('el resumen son de 4 a 6 puntos de una línea, cada uno con un icono conocido y su sección en el detalle',
+    datos.resumen.length >= 4 && datos.resumen.length <= 6 &&
     datos.resumen.every(p => Object.hasOwn(modelo.ICONOS, p.icono) && datos.detalle.some(s => s.id === p.id) &&
       [p.titulo, p.en.titulo].every(t => t.length <= 45) && [p.texto, p.en.texto].every(t => t.length <= 72)));
-  // Desde el 14/11/2026, primero el mercado en directo y las noticias con foto; lo del 11 y el 12/11 sigue debajo.
+  // Edición del 06/12/2026: la historia en 60/90 segundos, el chat, «Avísame si cambia», los niveles de la Academy,
+  // «Tu año» y los avisos al abrir; «Avisos en tu móvil» sigue al final con los pasos de siempre.
   const seccionAvisos = datos.detalle.find(s => s.id === 'avisos-movil');
-  prueba('el detalle explica lo publicado del 11 al 14/11 en frases cortas (el mercado en directo, las noticias con foto, avisos, el «1», la sesión de 30 días, el correo y la calculadora)',
-    ['mercado-directo', 'noticias-foto', 'avisos-movil', 'avisos-sin-leer', 'sesion-30-dias', 'contacto', 'calcula-y-mercado'].every(id => datos.detalle.some(s => s.id === id)) &&
-    datos.detalle[0].id === 'mercado-directo' && /cada 5 minutos/.test(datos.detalle[0].parrafos.join(' ')) &&
-    /no son fotos de la noticia/.test(datos.detalle.find(s => s.id === 'noticias-foto').parrafos.join(' ')) &&
-    /they are not photos of the news/.test(datos.detalle.find(s => s.id === 'noticias-foto').en.parrafos.join(' ')) &&
-    datos.detalle.every(s => [...s.parrafos, ...s.pasos].every(f => f.split(/(?<=[.:!?])\s+/).every(frase => frase.length <= 160))) &&
-    /Perfil › Avisos/.test(JSON.stringify(seccionAvisos)) && /Safari/.test(seccionAvisos.parrafos.join(' ')) &&
-    /Mantener la sesión iniciada en este dispositivo/.test(JSON.stringify(datos.detalle)) && /rwadares@gmail\.com/.test(JSON.stringify(datos.detalle)));
-  prueba('sin promesas de rentabilidad: la calculadora dice que no es una promesa y que se puede perder dinero',
-    !/garantizad|asegurad|sin riesgo|ganar[áa]s|\d+\s?%/i.test(textoJSON) &&
-    /No es una promesa de lo que vas a ganar: al invertir puedes perder dinero\./.test(textoJSON) &&
-    /It is not a promise of what you will earn: when you invest you can lose money\./.test(textoJSON));
+  const detalleDe = id => datos.detalle.find(s => s.id === id);
+  prueba('el detalle explica lo publicado el 06/12 en frases cortas (la historia, el chat, «Avísame si cambia», los niveles, «Tu año», los avisos al abrir y en el móvil)',
+    ['en-60-segundos', 'pregunta-a-rwadar', 'avisame-si-cambia', 'niveles-academy', 'tu-anio', 'avisos-al-abrir', 'avisos-movil'].every(id => detalleDe(id)) &&
+    datos.detalle[0].id === 'en-60-segundos' && datos.resumen.every((p, i) => datos.detalle[i].id === p.id) &&
+    datos.detalle.every(s => [...s.parrafos, ...s.pasos, ...s.en.parrafos, ...s.en.pasos].every(f => f.split(/(?<=[.:!?])\s+/).every(frase => frase.length <= 160))) &&
+    /Leerla igualmente|Explorador, Analista y Experto/.test(detalleDe('niveles-academy').parrafos.join(' ')) &&
+    /no sale de tu móvil ni de tu navegador/.test(detalleDe('pregunta-a-rwadar').parrafos.join(' ')) &&
+    /Seguir esta plataforma/.test(detalleDe('avisame-si-cambia').parrafos.join(' ')) &&
+    /Perfil › Avisos/.test(JSON.stringify(seccionAvisos)) && /Safari/.test(seccionAvisos.parrafos.join(' ')));
+  prueba('sin promesas ni consejos: el chat dice que no recomienda invertir y que no es asesoramiento',
+    !/garantizad|asegurad|sin riesgo|ganar[áa]s|\d+\s?%|oportunidad|rentabilidad asegurada/i.test(textoJSON) &&
+    /no recomienda invertir en nada: no es asesoramiento/.test(detalleDe('pregunta-a-rwadar').parrafos.join(' ')) &&
+    /it does not recommend investing in anything: it is not advice/.test(detalleDe('pregunta-a-rwadar').en.parrafos.join(' ')));
   // La app lleva una copia de respaldo: tiene que decir lo mismo que la web (node rwadar-novedades-producto.js).
   const copiaApp = require('./rwadar-novedades-producto.js');
   prueba('la copia de la app (rwadar-movil/lib/novedades-producto.js y su ejemplo) dice lo mismo que el archivo de la web',
@@ -4142,7 +4145,7 @@ console.log('\n=== NOVEDADES DE RWADAR ===');
     modelo.CLAVE_VISTA === 'rwadar.novedades.vista' && modelo.pendiente(almacen, datos.version) && modelo.marcarVista(almacen, datos.version) &&
     JSON.stringify(memoria) === JSON.stringify({ 'rwadar.novedades.vista': datos.version }) && !modelo.pendiente(almacen, datos.version) &&
     modelo.marcarVista(almacen, '2026-11-01') && memoria['rwadar.novedades.vista'] === datos.version &&
-    modelo.pendiente(almacen, '2026-11-14.5') && modelo.posterior('2026-11-12.10', '2026-11-12.9') &&
+    modelo.pendiente(almacen, '2026-12-24.5') && modelo.posterior('2026-11-12.10', '2026-11-12.9') &&
     !modelo.pendiente(bloqueado, datos.version) && modelo.marcarVista(bloqueado, datos.version) === false && !modelo.pendiente(null, datos.version));
   const ui = lee('assets/novedades-producto-20261112.js');
   // Cuándo sale la ventana, sin navegador (revisión del 12/11/2026: en CI no hay Chromium). Funciones puras del modelo
@@ -4346,8 +4349,9 @@ console.log('\n=== NOTIFICACIONES SIN CUENTA (14/11/2026) ===');
     /Lo mismo vale para las notificaciones sin cuenta/.test(priv) && /<b>También sin cuenta<\/b> \(desde el 14\/11\/2026\)/.test(priv) &&
     /<b>Base jurídica:<\/b> tu consentimiento \(art\. 6\.1\.a RGPD y arts\. 21 y 22\.2 de la Ley 34\/2002\)/.test(priv));
   const avisosMovil = JSON.parse(lee('datos/novedades-producto.json')).detalle.find(s => s.id === 'avisos-movil');
-  prueba('novedades 2026-11-14.4: en los pasos, sin «Entra en tu cuenta», con «No hace falta cuenta» y, con cuenta, en la web o en la app',
-    JSON.parse(lee('datos/novedades-producto.json')).version === '2026-11-14.4' &&
+  // Desde la 2026-11-14.4 (y en la edición del 06/12/2026, que la mantiene al final).
+  prueba('novedades: «Avisos en tu móvil» en los pasos, sin «Entra en tu cuenta», con «No hace falta cuenta» y, con cuenta, en la web o en la app',
+    JSON.parse(lee('datos/novedades-producto.json')).version >= '2026-11-14.4' &&
     !avisosMovil.pasos.some(p => /Entra en tu cuenta/.test(p)) && avisosMovil.pasos.some(p => /No hace falta cuenta/.test(p)) &&
     avisosMovil.pasos.includes('Si has entrado en tu cuenta (en la web o en la app), activa «Avisos de novedades» y después «Notificaciones en este móvil».') &&
     avisosMovil.en.pasos.includes('If you have signed in to your account (on the website or in the app), turn on «News notices» and then «Notifications on this phone».') &&

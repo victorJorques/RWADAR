@@ -289,6 +289,11 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'assets/novedades-producto-20261112.js',
   'assets/novedades-producto-20261112.css',
   'datos/novedades-producto.json',
+  // Experiencia del 06/12/2026: el motor común con la app (chat, niveles de la
+  // Academy, «Avísame si cambia», «Tu año», historia de novedades) y su capa web.
+  'assets/experiencia-modelo-20261206.js',
+  'assets/experiencia-20261206.js',
+  'assets/experiencia-20261206.css',
   'assets/aprende-20261110.js',
   'c9417d2d5003bb9a41fee63c7f5ec00f.txt',
   'google6b2e3e5f58b7e557.html',

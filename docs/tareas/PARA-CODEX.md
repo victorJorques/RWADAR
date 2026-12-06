@@ -6,6 +6,34 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 6 de diciembre de 2026 (76) · Claude · Experiencia nueva en la app y la web (historia de novedades, chat, «Avísame si cambia», «Tu 2026», niveles de la Academy) · PREPARADO, SIN PUBLICAR
+
+- **Orden de Víctor:** «me gusta como planteas lo del chat, también el widget y que se anuncie bien en grande en Rwadar, las novedades de Rwadar en
+  60/90 segundos, el avísame de los cambios, el permiso lo pediría ni más abran la app […] el resumen anual y los hitos
+  desbloqueando niveles de academy. Prepáralo tú y avísame cuando lo tengas todo listo antes de lanzarlo». Sin agentes.
+  **No se ha publicado nada ni enviado OTA:** espera el «vale» de Víctor.
+- **Motor común** `rwadar-movil/lib/experiencia.js` (copiado a la web en `assets/experiencia-modelo-20261206.js` por
+  `node rwadar-app/experiencia/copiar-modelo-web.cjs`; `--comprobar` mira que sean iguales; la web lleva además
+  `LECCIONES_WEB`, sacadas de `rwadar-app/academy`). Decide la historia de novedades, el chat local (responde solo con lo
+  publicado), «Avísame si cambia» (antes/ahora), «Tu {año}», niveles e hitos de la Academy y cuándo pedir avisos.
+- **App** (commits `780046c6` y `12208416`): historia a pantalla completa al abrir, con cartel en Inicio 14 días;
+  «Activar avisos» pide el permiso del sistema al abrir; «Avísame si cambia» en cada oferta y «Ha cambiado en las ofertas
+  que sigues» en Inicio; «Pregunta a RWAdar»; «Tu 2026 en RWAdar»; niveles con insignia y candado suave («Leerla
+  igualmente»). Cabe en la OTA del runtime 1.4.2(24): `comprobar-ota-compatible.cjs --base fa30779f` da `ok`.
+- **Web** (este commit): `assets/experiencia-20261206.{js,css}` (en `ARCHIVOS_PUBLICABLES`). La ventana de novedades
+  (`novedades-producto-20261112.js`) abre ahora la historia (`RWAdarHistoria.abrirNovedades`); en el móvil, al cerrarla
+  sale «Activa los avisos». Inicio: cartel debajo de la portada, «Ha cambiado…» y «Para ti»; botón redondo del chat;
+  Perfil › Novedades con tres filas nuevas; «Avísame si cambia» dentro de la ficha de cada oferta (se guarda en
+  `rwadar.avisame.v1`, sin cuenta). Academy (`academy-20261002.{js,css}`, `rwadar-academy.js`): «Tu nivel», estado de
+  cada nivel, tarjetas con candado, aviso en la lección y ventana de «Nivel superado». En la web **solo funciona con
+  cuenta** (como el progreso que ya había); hoy las páginas de la Academy no cargan la cuenta, así que está dormido.
+  Al pintar arriba conserva la posición de lectura (`sinSalto`), que la prueba del candado mide al recargar.
+- **Novedades 2026-12-06** (`rwadar-site/datos/novedades-producto.json`, copiado a la app): 6 puntos, «en 90 segundos».
+- **Pruebas:** `npm test` completo (ver el resultado en el commit) y pruebas de navegador reescritas para la historia:
+  `rwadar-acceso/novedades-producto-navegador.test.mjs`, `avisos-sin-cuenta-navegador.test.mjs`; `probar-web.mjs`.
+- **Pendiente:** con el «vale» de Víctor: unir, «Publicar web», OTA y «Avisar novedad» con titular con gancho.
+  El widget de Android necesita el APK 1.5.0 (código nativo): decisión aparte, no va en esta OTA.
+
 ## 6 de diciembre de 2026 (75) · Claude · La OTA vuelve a salir sin el paso temporal del lockfile · ENVIADA
 
 - **Orden de Víctor:** «Como que no recibe los cambios? Actualiza la app apáñate y la web» (la web ya estaba publicada).

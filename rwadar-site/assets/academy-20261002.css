@@ -349,3 +349,44 @@ a.ac-tarjeta:hover{border-color:var(--senal);color:var(--tx);transform:translate
  *{transition:none!important;scroll-behavior:auto!important}
  a.ac-tarjeta:hover{transform:none}
 }
+
+/* ---- Niveles, insignias e hitos (06/12/2026) ---- */
+.ac-mi-nivel{margin-top:18px;padding:16px;border:1px solid var(--senal-30);border-radius:16px;background:var(--senal-10)}
+.ac-mi-nivel[hidden],.ac-nivel-estado[hidden],.ac-bloqueo[hidden]{display:none}
+.ac-mi-nivel-cab{display:flex;align-items:center;gap:14px}
+.ac-mi-nivel-cab>div{flex:1;min-width:0}
+.ac-mi-nivel-sobre{margin:0;color:var(--senal);font-size:.8125rem;font-weight:650}
+.ac-mi-nivel-insignia{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:var(--senal);color:#06140E;font:800 1.375rem/1 var(--display)}
+.ac-mi-nivel-tit{margin:2px 0 0;color:var(--tx);font:700 1.125rem/1.3 var(--display)}
+.ac-mi-nivel-sig{margin:2px 0 0;color:var(--tx-2);font-size:.9375rem;line-height:1.45}
+.ac-mi-nivel-n{flex:none;color:var(--senal);font:700 1.25rem/1 var(--mono)}
+.ac-mi-nivel-chapas{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.ac-mi-nivel-chapas li{padding:6px 12px;border:1px solid var(--linea-2);border-radius:999px;color:var(--tx-3);font-size:.875rem;font-weight:600}
+.ac-mi-nivel-chapas li.ganada{border-color:var(--senal);background:var(--senal);color:#06140E}
+.ac-mi-nivel-hitos{margin:12px 0 0;color:var(--tx-2);font-size:.875rem}
+.ac-oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ac-nivel-estado{display:inline-block;margin:8px 0 0;padding:5px 12px;border-radius:999px;background:var(--sup-2);color:var(--tx-2);font-size:.875rem;font-weight:600}
+.ac-nivel-estado.superado{background:var(--senal-10);color:var(--senal)}
+.ac-nivel-estado.bloqueado{background:var(--ambar-10);color:var(--ambar-tx)}
+.ac-tarjeta-cerrada{opacity:.6}
+.ac-tarjeta-candado{margin-top:auto;padding-top:6px;color:var(--ambar-tx);font-size:.8rem;font-weight:650}
+.ac-bloqueo{margin:18px 0 0;padding:16px;border:1px solid var(--ambar-30);border-radius:16px;background:var(--ambar-10)}
+.ac-bloqueo-tit{margin:0;color:var(--tx);font:700 1.125rem/1.3 var(--display)}
+.ac-bloqueo-txt{margin:6px 0 0;color:var(--tx-2);line-height:1.5}
+.ac-bloqueo-acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ac-bloqueo-acciones a,.ac-bloqueo-acciones button{display:inline-grid;place-items:center;min-height:46px;padding:0 16px;border-radius:12px;font:600 .9375rem/1.2 var(--display);text-decoration:none;cursor:pointer}
+.ac-bloqueo-ir{background:var(--senal);color:#06140E}
+.ac-bloqueo-indice{border:1px solid var(--linea-2);color:var(--tx)}
+.ac-bloqueo-igualmente{border:0;background:transparent;color:var(--tx-2);text-decoration:underline!important}
+.ac-tapado{filter:blur(5px);opacity:.35;user-select:none}
+.ac-hito{width:min(420px,calc(100% - 32px));padding:28px 24px 22px;border:1px solid var(--senal-30);border-radius:24px;background:var(--sup);color:var(--tx);text-align:center}
+.ac-hito::backdrop{background:rgba(0,0,0,.7)}
+.ac-hito-medalla{display:grid;place-items:center;width:84px;height:84px;margin:0 auto 14px;border-radius:50%;background:var(--senal);color:#06140E;font:800 2.5rem/1 var(--display)}
+.ac-hito-sobre{margin:0;color:var(--senal);font-size:.8125rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.ac-hito-tit{margin:6px 0 0;font:700 1.5rem/1.2 var(--display)}
+.ac-hito-txt{margin:10px 0 0;color:var(--tx-2);line-height:1.5}
+.ac-hito-mas{margin:8px 0 0;color:var(--tx-3);font-size:.875rem}
+.ac-hito-boton{width:100%;min-height:50px;margin-top:20px;border:0;border-radius:12px;background:var(--senal);color:#06140E;font:650 1.0625rem/1 var(--display);cursor:pointer}
+.ac-bloqueo a:focus-visible,.ac-bloqueo button:focus-visible,.ac-hito-boton:focus-visible{outline:2px solid var(--tx);outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.ac-hito[open]{animation:ac-hito .35s cubic-bezier(.2,.8,.2,1)}}
+@keyframes ac-hito{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}

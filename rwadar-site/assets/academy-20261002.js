@@ -46,8 +46,115 @@
 
   function guardar(estado) {
     if (!CLAVE) return false;
-    try { localStorage.setItem(CLAVE, JSON.stringify(estado)); return true; }
+    const antes = leer();
+    try { localStorage.setItem(CLAVE, JSON.stringify(estado)); }
     catch (_) { return false; }
+    celebrar(antes, estado);
+    pintarNiveles();
+    return true;
+  }
+
+  /* ---- Niveles, insignias e hitos (06/12/2026) ----
+     Las 9 lecciones van en 3 niveles: al terminar las de uno se desbloquea el
+     siguiente y se gana su insignia (Explorador, Analista, Experto). Una
+     lección se termina marcándola como leída o aprobando su test. Lo decide el
+     motor común con la app (experiencia-modelo-20261206.js); sin él, o sin
+     cuenta (sin progreso guardado), la Academy queda como antes. El candado es
+     suave: «Leerla igualmente» abre la lección (el contenido legal y de
+     riesgos no se esconde a nadie). */
+  const EXP = window.RWAdarExperiencia;
+  const LECCIONES = EXP && Array.isArray(EXP.LECCIONES_WEB) ? EXP.LECCIONES_WEB : [];
+  const conNiveles = () => !!(EXP && LECCIONES.length && CLAVE);
+  function nodo(etiqueta, clase, texto) {
+    const n = document.createElement(etiqueta);
+    if (clase) n.className = clase;
+    if (texto !== undefined) n.textContent = texto;
+    return n;
+  }
+  function celebrar(antes, despues) {
+    if (!conNiveles()) return;
+    const nuevos = EXP.hitosNuevos(LECCIONES, antes, despues, 'es').sort((a, b) => Number(b.nivel) - Number(a.nivel));
+    if (!nuevos.length) return;
+    const h = nuevos[0];
+    const d = nodo('dialog', 'ac-hito');
+    d.setAttribute('aria-labelledby', 'acHitoTit');
+    const sobre = nodo('p', 'ac-hito-sobre', h.nivel ? 'Nivel superado' : 'Hito conseguido');
+    const tit = nodo('h2', 'ac-hito-tit', h.titulo);
+    tit.id = 'acHitoTit';
+    const medalla = nodo('span', 'ac-hito-medalla', h.nivel ? '★' : '✓');
+    medalla.setAttribute('aria-hidden', 'true');
+    const seguir = nodo('button', 'ac-hito-boton', 'Continuar');
+    seguir.type = 'button';
+    seguir.addEventListener('click', () => d.close());
+    d.append(medalla, sobre, tit, nodo('p', 'ac-hito-txt', h.texto));
+    if (nuevos.length > 1) d.append(nodo('p', 'ac-hito-mas', 'Y además: ' + nuevos.slice(1).map(x => x.titulo).join(', ') + '.'));
+    d.append(seguir);
+    d.addEventListener('close', () => d.remove());
+    document.body.append(d);
+    if (typeof d.showModal === 'function') d.showModal(); else d.setAttribute('open', '');
+    seguir.focus();
+  }
+  /* Lo que se pinta arriba no mueve lo que se está leyendo: se toma como
+     ancla lo primero visible y, tras pintar, se compensa lo que se desplazó
+     (al recargar, Chromium ya ha devuelto la página a donde estaba). */
+  function sinSalto(pintar) {
+    const ancla = scrollY > 0 ? [...document.querySelectorAll('[data-academy-tarjeta], main h2, main h3')]
+      .find(n => n.getBoundingClientRect().bottom > 0) : null;
+    const antes = ancla ? ancla.getBoundingClientRect().top : 0;
+    pintar();
+    if (ancla && ancla.isConnected) {
+      const salto = ancla.getBoundingClientRect().top - antes;
+      if (Math.abs(salto) > 1) scrollBy(0, salto);
+    }
+  }
+  function pintarNiveles() {
+    if (!conNiveles()) return;
+    sinSalto(pintarNivelesYa);
+  }
+  function pintarNivelesYa() {
+    const estado = EXP.estadoNiveles(LECCIONES, leer(), 'es');
+    // Índice: tu nivel, el estado de cada nivel y las tarjetas de los bloqueados.
+    const mio = document.querySelector('[data-academy-mi-nivel]');
+    if (mio) {
+      const cab = nodo('div', 'ac-mi-nivel-cab');
+      const insignia = nodo('span', 'ac-mi-nivel-insignia', estado.insignia ? '★' : String(estado.nivelActual));
+      insignia.setAttribute('aria-hidden', 'true');
+      const textos = nodo('div', '');
+      textos.append(nodo('p', 'ac-mi-nivel-sobre', estado.insignia ? 'Tu insignia: ' + estado.insignia : 'Tu nivel'),
+        nodo('p', 'ac-mi-nivel-tit', estado.completada ? 'Academy completada' : 'Nivel ' + estado.nivelActual + ' · ' + (estado.niveles[estado.nivelActual - 1] || {}).nombre),
+        nodo('p', 'ac-mi-nivel-sig', estado.siguiente));
+      cab.append(insignia, textos, nodo('b', 'ac-mi-nivel-n', estado.hechas + '/' + estado.total));
+      const chapas = nodo('ul', 'ac-mi-nivel-chapas');
+      chapas.setAttribute('aria-label', 'Insignias');
+      for (const n of estado.niveles) {
+        const li = nodo('li', n.completo ? 'ganada' : '', (n.completo ? '★ ' : '') + n.insignia);
+        if (!n.completo) li.append(nodo('span', 'ac-oculto', ' (pendiente)'));
+        chapas.append(li);
+      }
+      const hitos = estado.hitos.filter(x => x.conseguido && !/^nivel-/.test(x.id));
+      mio.replaceChildren(cab, chapas);
+      if (hitos.length) mio.append(nodo('p', 'ac-mi-nivel-hitos', 'Hitos: ' + hitos.map(x => x.titulo).join(' · ')));
+      mio.hidden = false;
+    }
+    for (const n of estado.niveles) {
+      const linea = document.querySelector('[data-academy-nivel-estado="' + n.id + '"]');
+      if (linea) {
+        linea.textContent = n.completo ? '✓ Superado · insignia ' + n.insignia
+          : n.desbloqueado ? n.hechas + ' de ' + n.total + ' hechas · termínalo y ganas la insignia ' + n.insignia
+          : '🔒 Se desbloquea al terminar el Nivel ' + (n.numero - 1);
+        linea.className = 'ac-nivel-estado' + (n.completo ? ' superado' : n.desbloqueado ? '' : ' bloqueado');
+        linea.hidden = false;
+      }
+      for (const slug of n.lecciones) {
+        const tarjeta = document.querySelector('[data-academy-tarjeta="' + slug + '"]');
+        if (!tarjeta) continue;
+        const cerrada = !n.desbloqueado && !EXP.leccionHecha(leer(), slug);
+        tarjeta.classList.toggle('ac-tarjeta-cerrada', cerrada);
+        let candado = tarjeta.querySelector('.ac-tarjeta-candado');
+        if (cerrada && !candado) { candado = nodo('span', 'ac-tarjeta-candado', '🔒 Bloqueada'); tarjeta.append(candado); }
+        if (!cerrada && candado) candado.remove();
+      }
+    }
   }
 
   function sePuedeGuardar() {
@@ -86,6 +193,34 @@
         guardar(estado);
         pintarLeida();
       });
+    });
+
+    /* El candado suave del nivel (06/12/2026). */
+    cuentaLista.then(() => {
+      const caja = document.querySelector('[data-academy-bloqueo]');
+      if (!conNiveles() || !caja) return;
+      const bloqueo = EXP.bloqueoLeccion(slug, LECCIONES, leer(), 'es');
+      if (!bloqueo) return;
+      const previo = EXP.estadoNiveles(LECCIONES, leer(), 'es').niveles[bloqueo.requisito - 1];
+      const pendiente = previo && LECCIONES.find(l => previo.lecciones.includes(l.slug) && !EXP.leccionHecha(leer(), l.slug));
+      const tapados = [...leccion.children].filter(n => !n.matches('.ac-migas,.ac-leccion-cab'));
+      const tapar = si => tapados.forEach(n => { n.toggleAttribute('inert', si); n.classList.toggle('ac-tapado', si); });
+      const tit = nodo('p', 'ac-bloqueo-tit', '🔒 ' + bloqueo.titulo);
+      const acciones = nodo('div', 'ac-bloqueo-acciones');
+      if (pendiente) {
+        const ir = nodo('a', 'ac-bloqueo-ir', 'Ir a la lección ' + pendiente.modulo);
+        ir.href = pendiente.url;
+        acciones.append(ir);
+      }
+      const indice = nodo('a', 'ac-bloqueo-indice', 'Ver todas las lecciones');
+      indice.href = '/academy/';
+      const igualmente = nodo('button', 'ac-bloqueo-igualmente', 'Leerla igualmente');
+      igualmente.type = 'button';
+      igualmente.addEventListener('click', () => { tapar(false); caja.hidden = true; });
+      acciones.append(indice, igualmente);
+      caja.replaceChildren(tit, nodo('p', 'ac-bloqueo-txt', bloqueo.texto), acciones);
+      caja.hidden = false;
+      tapar(true);
     });
 
     /* Test: al elegir una opción se corrige, se bloquea la pregunta y se
@@ -199,6 +334,7 @@
         marca.hidden = false;
       }
     });
+    pintarNiveles();
     const progreso = document.querySelector('[data-academy-progreso]');
     const barra = progreso && progreso.querySelector('progress');
     const numero = document.querySelector('[data-academy-progreso-n]');

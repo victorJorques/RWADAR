@@ -327,6 +327,22 @@
   function mostrar(datos, almacen, avisos, rec = { modo: 'perfil' }) {
     if (document.getElementById('novedadesDialogo')) return;
     novedadesMostrada = true;
+    /* Desde el 06/12/2026, a pantalla completa como una historia (experiencia-20261206.js),
+       con «Ver en detalle» y «Entendido» siempre a mano. Al cerrarla, en el móvil y sin los
+       avisos activos, sale la ventana «Activa los avisos» (como piden permiso las apps al
+       abrirlas). Sin ese script, la ventana de siempre (abajo). */
+    const historia = globalThis.RWAdarHistoria;
+    if (historia && typeof historia.abrirNovedades === 'function') {
+      const abierta = historia.abrirNovedades(datos, {
+        avisos,
+        visto: () => modelo.marcarVista(almacen, datos.version),
+        onCerrar: () => {
+          if (!modelo.conRecordatorioAvisos(avisos) || !esMovil() || !['directo', 'instalar', 'perfil'].includes(rec.modo)) return;
+          setTimeout(() => { if (!document.querySelector('dialog[open]')) mostrarAvisos(rec); }, 500);
+        },
+      });
+      if (abierta) return;
+    }
     const d = el('dialog', 'escaparate-dialogo nov-dialogo');
     d.id = 'novedadesDialogo';
     d.setAttribute('aria-labelledby', 'novedadesTit');
@@ -513,6 +529,7 @@
     const d = el('dialog', 'escaparate-dialogo nov-dialogo av-dialogo');
     d.id = 'avisosDialogo';
     d.setAttribute('aria-labelledby', 'novedadesRecTit');
+    d.dataset.novModo = rec.modo;
     const origen = document.activeElement && document.activeElement !== document.body ? document.activeElement : null;
     pintarAvisos(d, rec);
     d.addEventListener('click', e => {

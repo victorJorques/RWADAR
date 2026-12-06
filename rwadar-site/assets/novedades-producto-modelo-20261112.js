@@ -81,6 +81,17 @@
     // Un periódico con su foto: las noticias con foto (14/11/2026).
     noticias: Object.freeze(['M4.5 4h15a1.5 1.5 0 0 1 1.5 1.5v13a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-13A1.5 1.5 0 0 1 4.5 4z',
       'M6.5 7.5h5V12h-5z', 'M14.5 8h3', 'M14.5 11.5h3', 'M6.5 15.5h11']),
+    // 06/12/2026 · «Play» en un círculo: las novedades en 60/90 segundos.
+    reproducir: Object.freeze(['M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0', 'M10 8.6v6.8l5.4-3.4z']),
+    // Un bocadillo: «Pregunta a RWAdar».
+    chat: Object.freeze(['M5 4.5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4.5 3.5v-3.5H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z', 'M8 9.5h8', 'M8 12.5h5']),
+    // La campana: «Avísame si cambia».
+    seguir: Object.freeze(['M6 9.5a6 6 0 0 1 12 0c0 6.2 2.5 6.8 2.5 8.5h-17C3.5 16.3 6 15.7 6 9.5z', 'M10 20.5a2.1 2.1 0 0 0 4 0']),
+    // Tres barras que suben: los niveles de la Academy.
+    nivel: Object.freeze(['M3 20h18', 'M5 20v-5h4v5', 'M10 20v-9h4v9', 'M15 20V5h4v15']),
+    // Un calendario con estrella: «Tu año en RWAdar».
+    resumen: Object.freeze(['M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z', 'M3 10h18', 'M8 3v4', 'M16 3v4',
+      'm12 12.4 1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z']),
   });
   // Para una clave que este modelo no conoce: una chispa.
   const ICONO_GENERICO = Object.freeze(['M12 3.5v4', 'M12 16.5v4', 'M3.5 12h4', 'M16.5 12h4', 'M6.3 6.3l2.6 2.6', 'M15.1 15.1l2.6 2.6',

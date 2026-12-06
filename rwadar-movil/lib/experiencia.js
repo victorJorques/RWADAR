@@ -631,8 +631,8 @@ const FAQ = [
     es: 'En diciembre y enero tienes «Tu año en RWAdar»: el radar en cifras y lo que has hecho tú, en unas pocas pantallas.',
     en: 'In December and January you have «Your year on RWAdar»: the radar in numbers and what you did, in a few screens.', accion: 'resumen' },
   { id: 'cambios', claves: ['que ha cambiado', 'cambios', 'cambiado', 'changed', 'changes'],
-    es: 'Lo que cambia de lo que sigues sale arriba en Inicio, con lo de antes y lo de ahora. Para seguir una oferta, pulsa «Avísame si cambia» en su ficha; una plataforma, «Seguir esta plataforma».',
-    en: 'What changes in what you follow shows at the top of Home, with before and now. To follow an offer, tap «Tell me if it changes» on its page; a platform, «Follow this platform».', accion: 'cambios' },
+    es: 'Lo que cambia de lo que sigues sale arriba en Inicio, con lo de antes y lo de ahora. Para seguir una oferta, pulsa «Avísame si cambia» en su ficha; una plataforma, en la app, «Seguir esta plataforma».',
+    en: 'What changes in what you follow shows at the top of Home, with before and now. To follow an offer, tap «Tell me if it changes» on its page; a platform, in the app, «Follow this platform».', accion: 'cambios' },
   { id: 'empresas', claves: ['soy una plataforma', 'aparecer en rwadar', 'salir en rwadar', 'colaborar', 'empresa', 'mi plataforma', 'partner', 'list my platform'],
     es: 'Entrar en el radar es gratis y no se puede comprar el veredicto. Si eres una plataforma, la página «Para empresas» explica cómo enviar tus datos y fuentes.',
     en: 'Being on the radar is free and the verdict cannot be bought. If you are a platform, the «For companies» page explains how to send your data and sources.', enlace: 'https://rwadar.pages.dev/para-empresas.html' },
@@ -845,8 +845,8 @@ function responder(pregunta, ctx = {}) {
           `There ${lista2.length === 1 ? 'is 1 offer' : `are ${lista2.length} offers`} like that in today's catalogue${desdeEspana ? ' (without those not available from Spain)' : ''}. Here are ${Math.min(5, lista2.length)}; they are all in Offers.`);
         r.tarjetas = lista2.slice(0, 5).map((o) => tarjetaOferta(o, idioma));
       } else {
-        r.texto = tx(idioma, 'Ahora mismo no hay ninguna oferta así en el catálogo. Las ofertas se comprueban cada pocos días: vuelve a mirarlo o pulsa «Avísame si cambia» en las plataformas que te interesen.',
-          'Right now there is no offer like that in the catalogue. Offers are checked every few days: look again later or tap «Tell me if it changes» on the platforms you are interested in.');
+        r.texto = tx(idioma, 'Ahora mismo no hay ninguna oferta así en el catálogo. Las ofertas se comprueban cada pocos días: vuelve a mirarlo o pulsa «Avísame si cambia» en las ofertas que te interesen.',
+          'Right now there is no offer like that in the catalogue. Offers are checked every few days: look again later or tap «Tell me if it changes» on the offers you are interested in.');
       }
       r.sugerencias = [tx(idioma, '¿Qué significa «acreditado»?', 'What does «accredited» mean?'), tx(idioma, '¿La rentabilidad está asegurada?', 'Is the return assured?'), tx(idioma, '¿Puedo vender cuando quiera?', 'Can I sell whenever I want?')];
       return r;

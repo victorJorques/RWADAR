@@ -1,0 +1,164 @@
+/* =====================================================================
+   RWAdar · la experiencia del 06/12/2026 en la web (experiencia-20261206.js)
+   ---------------------------------------------------------------------
+   La historia a pantalla completa, el chat, el cartel de Inicio, «Para ti»,
+   «Ha cambiado en las ofertas que sigues» y «Avísame si cambia». Solo los
+   tokens de rwadar-20260820.css (la web es oscura); letra de 16 px o más y
+   botones de 48 px; legible desde 320 px.
+   ===================================================================== */
+.exp-solo-lector,.exp-anuncio{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+html.exp-historia-abierta,html.exp-historia-abierta body,html.exp-chat-abierto,html.exp-chat-abierto body{overflow:hidden}
+
+/* ---- La historia ---- */
+.exp-historia{position:fixed;inset:0;width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:
+  env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  border:0;background:var(--noche);color:var(--tx);overflow:hidden}
+.exp-historia[open]{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto auto}
+.exp-historia::backdrop{background:var(--noche)}
+.exp-h-brillo{position:absolute;width:560px;height:560px;border-radius:50%;top:-280px;right:-220px;background:var(--senal-t);pointer-events:none}
+.exp-h-barras{position:relative;display:flex;gap:4px;padding:10px 12px 0;max-width:720px;width:100%;margin:0 auto}
+.exp-h-barra{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.22);overflow:hidden}
+.exp-h-lleno{display:block;height:100%;background:var(--tx);transform:scaleX(0);transform-origin:left center}
+.exp-h-cab{position:relative;display:flex;align-items:center;gap:4px;padding:8px 8px 0 16px;max-width:720px;width:100%;margin:0 auto}
+.exp-h-titulos{flex:1;min-width:0}
+.exp-h-sobre{display:block;color:var(--tx-3);font:600 .8125rem/1.35 var(--body)}
+.exp-h-etiqueta{margin:0;color:var(--tx-2);font:600 .9375rem/1.3 var(--body);outline:0}
+.exp-h-icono{display:grid;place-items:center;flex:none;width:44px;height:44px;border:0;border-radius:var(--r-p);background:transparent;color:var(--tx);cursor:pointer}
+.exp-h-icono:hover{background:var(--ton)}
+.exp-h-icono:focus-visible,.exp-h-paso:focus-visible,.exp-h-boton:focus-visible,.exp-cartel:focus-visible,.exp-pt-tarjeta:focus-visible,
+.exp-fab:focus-visible,.exp-avisame:focus-visible,.exp-chat-chip:focus-visible,.exp-chat-ficha:focus-visible,.exp-chat-enviar:focus-visible{outline:2px solid var(--senal);outline-offset:2px}
+.exp-h-pausa-txt{font:700 1rem/1 var(--body)}
+.exp-h-escena{position:relative;min-height:0;display:grid;overflow-y:auto;overscroll-behavior:contain}
+.exp-h-zona{position:absolute;top:0;bottom:0;z-index:1;-webkit-tap-highlight-color:transparent;cursor:pointer;touch-action:manipulation;user-select:none}
+.exp-h-atras{left:0;width:33%}
+.exp-h-adelante{right:0;width:67%}
+.exp-h-diapo{position:relative;z-index:0;align-self:center;align-self:safe center;width:100%;max-width:640px;margin:0 auto;padding:16px 28px;overflow-wrap:break-word;pointer-events:none}
+.exp-h-ico{display:grid;place-items:center;width:84px;height:84px;margin-bottom:26px;border-radius:24px;background:var(--senal);color:var(--en-senal)}
+.exp-h-cifra{margin:0;color:var(--senal);font:700 clamp(4rem,22vw,6.5rem)/1 var(--display);letter-spacing:-.04em}
+.exp-h-tit{margin:0;color:var(--tx);font:700 clamp(1.625rem,7vw,2.25rem)/1.18 var(--display);letter-spacing:-.02em;hyphens:auto}
+.exp-h-tit-cifra{margin-top:6px;font-size:clamp(1.375rem,6vw,1.75rem)}
+.exp-h-txt{margin:16px 0 0;color:var(--tx-2);font:400 clamp(1.0625rem,4.6vw,1.25rem)/1.5 var(--body)}
+.exp-h-paso-txt{display:inline-block;margin:22px 0 0;padding:10px 14px;border-radius:var(--r-m);background:var(--ton-2);color:var(--tx);font:600 1rem/1.4 var(--body)}
+@media (prefers-reduced-motion:no-preference){.exp-h-diapo>*{animation:exp-entra .32s var(--ease) both}.exp-h-diapo>*:nth-child(2){animation-delay:.05s}.exp-h-diapo>*:nth-child(n+3){animation-delay:.1s}}
+@keyframes exp-entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.exp-h-nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:14px;padding:4px 16px}
+.exp-h-paso{display:grid;place-items:center;width:44px;height:44px;border:var(--bd);border-radius:var(--r-p);background:var(--ton);color:var(--tx);cursor:pointer}
+.exp-h-paso:first-child svg{transform:rotate(180deg)}
+.exp-h-paso:disabled{opacity:.35;cursor:default}
+.exp-h-contador{min-width:56px;text-align:center;color:var(--tx-3);font:600 .875rem/1 var(--mono)}
+.exp-h-pie{position:relative;z-index:2;display:grid;gap:10px;width:100%;max-width:640px;margin:0 auto;padding:8px 20px 18px}
+.exp-h-botones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:10px}
+.exp-h-boton{display:grid;place-items:center;min-height:52px;padding:0 16px;border-radius:var(--r-m);font:600 1.0625rem/1.2 var(--body);text-align:center;text-decoration:none}
+.exp-h-ayuda{margin:0;color:var(--tx-3);font:500 .8125rem/1.4 var(--body);text-align:center}
+@media (hover:hover) and (pointer:fine){.exp-h-ayuda{display:none}}
+@media (hover:none),(pointer:coarse){.exp-h-nav{display:none}}
+
+/* ---- El cartel de Inicio ---- */
+[data-experiencia][hidden]{display:none!important}
+.exp-cartel{position:relative;display:flex;align-items:center;gap:16px;width:100%;margin:6px 0 16px;padding:18px;border:0;border-radius:var(--r-xl);
+  background:linear-gradient(135deg,#0F3D2B 0%,#0B2219 55%,var(--s1) 100%);box-shadow:0 0 0 1px var(--senal-30) inset;color:var(--tx);text-align:left;cursor:pointer;overflow:hidden}
+.exp-cartel::after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;right:-90px;top:-120px;background:var(--senal-18);pointer-events:none}
+.exp-cartel:hover{box-shadow:0 0 0 1px var(--senal) inset}
+.exp-cartel-play{display:grid;place-items:center;flex:none;width:64px;height:64px;border-radius:20px;background:var(--senal);color:var(--en-senal)}
+.exp-cartel-txt{position:relative;z-index:1;display:grid;gap:3px;min-width:0}
+.exp-cartel-txt small{color:var(--senal-cl);font:700 .75rem/1.3 var(--body);letter-spacing:.06em;text-transform:uppercase}
+.exp-cartel-txt b{font:700 clamp(1.125rem,4.8vw,1.375rem)/1.2 var(--display);letter-spacing:-.01em}
+.exp-cartel-txt span{color:var(--tx-2);font:400 .9375rem/1.4 var(--body)}
+
+/* ---- «Ha cambiado en las ofertas que sigues» ---- */
+.exp-cambios{margin:0 0 16px;padding:16px;border-radius:var(--r-l);background:var(--s1);box-shadow:0 0 0 1px var(--aviso) inset}
+.exp-cambios-cab{display:flex;align-items:center;gap:10px}
+.exp-cambios-ico{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:var(--r-m);background:var(--aviso-t);color:var(--aviso)}
+.exp-cambios-tit{flex:1;margin:0;font:700 1.0625rem/1.3 var(--display);color:var(--tx)}
+.exp-cambios-n{display:grid;place-items:center;min-width:26px;height:26px;padding:0 8px;border-radius:var(--r-p);background:var(--aviso);color:#1B1203;font:700 .8125rem/1 var(--body)}
+.exp-cambios-lista{display:grid;gap:12px;margin:14px 0 0;padding:0;list-style:none}
+.exp-cambio{padding-top:12px;border-top:var(--bd)}
+.exp-cambio>b{display:block;color:var(--tx);font:600 1rem/1.35 var(--body)}
+.exp-cambio-res{margin:4px 0 0;color:var(--tx-2);font:400 .9375rem/1.45 var(--body)}
+.exp-cambio-dif{display:grid;gap:8px;margin:10px 0 0}
+.exp-cambio-dif>div{display:grid;gap:2px;padding:10px 12px;border-radius:var(--r-m);background:var(--ton)}
+.exp-cambio-dif dt{color:var(--tx-3);font:600 .8125rem/1.35 var(--body)}
+.exp-cambio-dif dd{margin:0;color:var(--tx);font:400 .9375rem/1.4 var(--body);overflow-wrap:anywhere}
+.exp-cambio-dif dd span{display:inline-block;min-width:52px;margin-right:6px;color:var(--tx-3);font-weight:600}
+.exp-cambio-dif dd.antes{color:var(--tx-2);text-decoration:line-through;text-decoration-color:rgba(255,255,255,.35)}
+.exp-cambio-dif dd.antes span{text-decoration:none}
+.exp-cambio-ver{margin-top:8px;min-height:44px}
+.exp-cambios-mas{margin:10px 0 0;color:var(--tx-3);font:400 .875rem/1.4 var(--body)}
+.exp-cambios-vale{width:100%;min-height:48px;margin-top:14px}
+
+/* ---- «Para ti» ---- */
+.exp-pt{margin:0 0 18px}
+.exp-pt-tit{margin:0 0 10px}
+.exp-pt-fila{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px;scrollbar-width:none}
+.exp-pt-fila::-webkit-scrollbar{display:none}
+.exp-pt-tarjeta{display:grid;align-content:start;gap:4px;min-height:150px;padding:16px;border:var(--bd);border-radius:var(--r-l);background:var(--s1);color:var(--tx);text-align:left;text-decoration:none;cursor:pointer;scroll-snap-align:start}
+.exp-pt-tarjeta:hover{background:var(--s2)}
+.exp-pt-ico{display:grid;place-items:center;width:40px;height:40px;margin-bottom:8px;border-radius:var(--r-m);background:var(--senal-t);color:var(--senal)}
+.exp-pt-tarjeta small{color:var(--senal);font:600 .75rem/1.3 var(--body)}
+.exp-pt-tarjeta b{font:700 1.0625rem/1.3 var(--display)}
+.exp-pt-tarjeta>span:last-child{color:var(--tx-2);font:400 .875rem/1.45 var(--body)}
+
+/* ---- El botón redondo del chat ---- */
+.exp-fab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right));bottom:calc(24px + env(safe-area-inset-bottom));display:grid;place-items:center;width:58px;height:58px;
+  border:0;border-radius:50%;background:var(--senal);color:var(--en-senal);box-shadow:0 10px 30px -8px rgba(0,0,0,.7),0 0 0 6px rgba(37,227,154,.14);cursor:pointer}
+.exp-fab:hover{background:var(--senal-p)}
+.exp-fab[hidden]{display:none}
+html.movil-ui .exp-fab{bottom:calc(84px + env(safe-area-inset-bottom))}
+/* Que el botón no tape lo último de Inicio: se puede desplazar un poco más. */
+.inicio-cuerpo:has([data-experiencia="para-ti"]:not([hidden])){padding-bottom:88px}
+html.exp-historia-abierta .exp-fab,html.exp-chat-abierto .exp-fab,body.detalle-local-abierto .exp-fab{display:none}
+
+/* ---- El chat ---- */
+.exp-chat{position:fixed;inset:0 0 0 auto;width:min(480px,100%);max-width:none;height:100%;max-height:none;margin:0;padding:
+  env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);border:0;border-left:var(--bd);background:var(--noche);color:var(--tx)}
+.exp-chat[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto}
+.exp-chat::backdrop{background:rgba(0,0,0,.6)}
+.exp-chat-cab{display:flex;align-items:center;gap:12px;padding:10px 8px 10px 16px;border-bottom:var(--bd);background:var(--s1)}
+.exp-chat-avatar{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;background:var(--senal);color:var(--en-senal)}
+.exp-chat-titulos{flex:1;min-width:0}
+.exp-chat-tit{margin:0;font:700 1.0625rem/1.25 var(--display)}
+.exp-chat-sub{margin:2px 0 0;color:var(--tx-3);font:400 .8125rem/1.3 var(--body)}
+.exp-chat-cuerpo{overflow-y:auto;padding:16px;overscroll-behavior:contain}
+.exp-chat-aviso{margin:0 0 14px;padding:10px 12px;border-radius:var(--r-m);background:var(--ton);color:var(--tx-3);font:400 .8125rem/1.45 var(--body)}
+.exp-chat-registro{display:grid;gap:12px}
+.exp-chat-yo{justify-self:end;max-width:85%;margin:0;padding:10px 14px;border-radius:18px 18px 4px 18px;background:var(--senal);color:var(--en-senal);font:500 1rem/1.4 var(--body);overflow-wrap:anywhere}
+.exp-chat-rw{justify-self:start;display:grid;gap:8px;max-width:92%;padding:12px 14px;border-radius:18px 18px 18px 4px;background:var(--s2);font:400 1rem/1.5 var(--body);overflow-wrap:break-word}
+.exp-chat-rw p{margin:0}
+.exp-chat-lineas{display:grid;gap:4px;margin:0;padding-left:18px;color:var(--tx-2);font-size:.9375rem}
+.exp-chat-ficha{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border:var(--bd);border-radius:var(--r-m);background:var(--s1);color:var(--tx);text-align:left;cursor:pointer}
+.exp-chat-ficha:hover{background:var(--s3)}
+.exp-chat-ficha.descartada{opacity:.8;border-style:dashed}
+.exp-chat-ficha svg{flex:none;color:var(--tx-3)}
+.exp-chat-ficha-txt{display:grid;gap:1px;flex:1;min-width:0}
+.exp-chat-ficha-txt small{color:var(--tx-3);font:600 .75rem/1.3 var(--body);text-transform:uppercase;letter-spacing:.05em}
+.exp-chat-ficha-txt b{font:600 .9375rem/1.35 var(--body)}
+.exp-chat-ficha-txt span{color:var(--tx-2);font:400 .8125rem/1.35 var(--body)}
+.exp-chat-accion{min-height:44px;justify-self:start}
+.exp-chat-chips{display:flex;gap:8px;overflow-x:auto;padding:8px 16px;scrollbar-width:none}
+.exp-chat-chips::-webkit-scrollbar{display:none}
+.exp-chat-chip{flex:none;min-height:40px;padding:0 14px;border:1px solid var(--senal-30);border-radius:var(--r-p);background:transparent;color:var(--tx);font:500 .875rem/1 var(--body);white-space:nowrap;cursor:pointer}
+.exp-chat-chip:hover{background:var(--senal-t)}
+.exp-chat-entrada{display:flex;gap:8px;padding:8px 12px 12px;border-top:var(--bd);background:var(--s1)}
+.exp-chat-campo{flex:1;min-width:0;min-height:48px;padding:0 16px;border:var(--bd);border-radius:var(--r-p);background:var(--s0);color:var(--tx);font:400 1rem/1 var(--body)}
+.exp-chat-campo:focus{outline:2px solid var(--senal);outline-offset:0}
+.exp-chat-enviar{display:grid;place-items:center;flex:none;width:48px;height:48px;border:0;border-radius:50%;background:var(--senal);color:var(--en-senal);cursor:pointer}
+
+/* ---- «Avísame si cambia» en la ficha de una oferta ---- */
+.exp-avisame{display:flex;align-items:center;gap:12px;width:100%;margin:12px 0 4px;padding:12px 14px;border:1px solid var(--senal-30);border-radius:var(--r-m);
+  background:var(--senal-t);color:var(--tx);text-align:left;cursor:pointer}
+.exp-avisame:hover{border-color:var(--senal)}
+.exp-avisame-ico{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:var(--senal);color:var(--en-senal)}
+.exp-avisame-txt{display:grid;gap:2px;min-width:0}
+.exp-avisame-txt b{font:600 1rem/1.3 var(--body)}
+.exp-avisame-txt small{color:var(--tx-2);font:400 .8125rem/1.35 var(--body)}
+.exp-avisame.activo{background:var(--s2);border-color:var(--linea)}
+.exp-avisame.activo .exp-avisame-ico{background:var(--ton-2);color:var(--senal)}
+
+/* ---- Perfil ---- */
+.exp-fila{width:100%;border:0;border-bottom:var(--bd);background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.exp-fila:last-child{border-bottom:0}
+
+@media (min-width:1000px){
+  .exp-h-diapo{padding:16px 40px}
+  .exp-pt-fila{grid-auto-columns:minmax(240px,1fr)}
+}

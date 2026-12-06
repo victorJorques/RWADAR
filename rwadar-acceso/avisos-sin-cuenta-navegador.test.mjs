@@ -379,85 +379,86 @@ test('en Chromium: con sesión, cerrar sesión no quita la suscripción de sin c
 });
 
 /* La ventana de novedades: el recuadro arriba, a la vista sin desplazar. */
-const LEER_RECUADRO = () => {
-  const d = document.getElementById('novedadesDialogo'), c = d && d.querySelector('[data-nov-recordatorio]');
-  if (!c) return null;
-  const cuerpo = d.querySelector('.nov-cuerpo'), rc = cuerpo.getBoundingClientRect(), b = c.querySelector('[data-nov-avisos]');
-  const rb = b.getBoundingClientRect(), rr = c.getBoundingClientRect();
-  return { modo: c.dataset.novModo, titulo: c.querySelector('.nov-rec-tit').textContent, texto: c.querySelector('.nov-rec-txt').textContent,
-    boton: b.textContent.trim(), etiqueta: b.tagName, antesDePuntos: !!(c.compareDocumentPosition(d.querySelector('.nov-puntos')) & Node.DOCUMENT_POSITION_FOLLOWING),
-    aLaVista: cuerpo.scrollTop === 0 && rr.top >= rc.top - 0.5 && rb.bottom <= rc.bottom + 0.5 && rb.bottom <= innerHeight, alto: rb.height,
+/* Desde el 06/12/2026 las novedades salen como una historia a pantalla completa y, al cerrarla en el
+   móvil sin avisos activos, sale la ventana «Activa los avisos» (como piden permiso las apps al abrirlas),
+   con el mismo texto versionado, quién interviene y el permiso en el mismo toque. */
+const LEER_AVISOS = () => {
+  const d = document.getElementById('avisosDialogo');
+  if (!d) return null;
+  const b = d.querySelector('[data-nov-avisos]'), rb = b && b.getBoundingClientRect();
+  const permiso = d.querySelector('p.av-permiso'), q = d.querySelector('.av-pie > p.av-legal'), det = d.querySelector('details.av-info');
+  return { modo: d.dataset.novModo, titulo: d.querySelector('.av-tit').textContent, texto: permiso ? permiso.textContent : null,
+    boton: b ? b.textContent.trim() : null, etiqueta: b ? b.tagName : null, aLaVista: !!rb && rb.top >= 0 && rb.bottom <= innerHeight, alto: rb ? rb.height : 0,
     ventana: [innerWidth, innerHeight], fuera: [...d.querySelectorAll('*')].filter(n => { const r = n.getBoundingClientRect(); return r.width > 0 && (r.right > innerWidth + 0.5 || r.left < -0.5); }).length,
-    quien: (() => {
-      const q = c.querySelector('p.nov-rec-quien'), det = c.querySelector('details.nov-rec-info');
-      if (!q) return null;
-      return { texto: q.textContent, enlace: q.querySelector('a')?.getAttribute('href') || null, visible: q.getBoundingClientRect().height > 0,
-        trasBoton: !!(b.compareDocumentPosition(q) & Node.DOCUMENT_POSITION_FOLLOWING), antesDeInfo: !!det && !!(q.compareDocumentPosition(det) & Node.DOCUMENT_POSITION_FOLLOWING) };
-    })() };
+    quien: q ? { texto: q.textContent, enlace: q.querySelector('a')?.getAttribute('href') || null, visible: q.getBoundingClientRect().height > 0,
+      trasBoton: !!b && !!(b.compareDocumentPosition(q) & Node.DOCUMENT_POSITION_FOLLOWING), antesDeInfo: !!det && !!(q.compareDocumentPosition(det) & Node.DOCUMENT_POSITION_FOLLOWING) } : null };
 };
+async function cerrarHistoria(pagina) {
+  await pagina.waitForSelector('#novedadesDialogo[open]', { timeout: 20000 });
+  await pagina.click('#novedadesDialogo [data-nov-entendido]');
+  await pagina.waitForSelector('#avisosDialogo[open]', { timeout: 10000 });
+  await pagina.waitForTimeout(200);
+}
 
-test('en Chromium: ventana de novedades sin sesión: el recuadro arriba y a la vista (390 × 664 y 360 × 640) y «Activar avisos» activa aquí mismo', { skip: sinNavegador, timeout: 240000 }, async () => {
+test('en Chromium: tras la historia de novedades, sin sesión: «Activa los avisos» a la vista (390 × 664 y 360 × 640) y «Activar avisos» activa aquí mismo', { skip: sinNavegador, timeout: 240000 }, async () => {
   if (CAPTURAS) fs.mkdirSync(CAPTURAS, { recursive: true });
   const local = await arrancarWorkerLocal({ raiz: path.join(RAIZ, 'rwadar-site'), puerto: 0, responder });
   const navegador = await playwright.chromium.launch();
   try {
     escenario = {};
     for (const [dispositivo, ancho, alto] of [['iPhone 13', 390, 664], ['Pixel 7', 360, 640]]) {
-      // En el iPhone, con la web instalada (simulada): si no, el recuadro lleva a los pasos.
+      // En el iPhone, con la web instalada (simulada): si no, el botón lleva a los pasos.
       const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { dispositivo, viewport: { width: ancho, height: alto },
         cfg: { persona: true, standalone: dispositivo === 'iPhone 13' } });
-      await pagina.waitForSelector('#novedadesDialogo[open] [data-nov-recordatorio]', { timeout: 20000 });
-      await pagina.waitForTimeout(200);
-      const v = await pagina.evaluate(LEER_RECUADRO);
+      await cerrarHistoria(pagina);
+      assert.equal(await pagina.evaluate(() => localStorage.getItem('rwadar.novedades.vista')), NOVEDADES.version, 'la historia cuenta como vista');
+      const v = await pagina.evaluate(LEER_AVISOS);
       assert.equal(v.modo, 'directo', `${ancho} × ${alto}: activa aquí mismo`);
       assert.equal(v.texto, TEXTO_ES, 'con el texto versionado a la vista');
       assert.deepEqual([v.titulo, v.boton, v.etiqueta], ['Activa los avisos', 'Activar avisos', 'BUTTON']);
-      assert.ok(v.antesDePuntos, 'arriba, antes de los puntos');
-      assert.ok(v.aLaVista, `${ancho} × ${alto}: el recuadro y su botón, a la vista sin desplazar: ${JSON.stringify(v)}`);
+      assert.ok(v.aLaVista, `${ancho} × ${alto}: el botón, a la vista sin desplazar: ${JSON.stringify(v)}`);
       assert.ok(v.alto >= 44 && v.fuera === 0);
       // Anexo legal, 7.3: quién interviene, junto al botón y a la vista (no plegado), con «Privacidad» a #garantias-push.
       assert.ok(v.quien && v.quien.visible && v.quien.trasBoton && v.quien.antesDeInfo, `quién interviene, junto al botón: ${JSON.stringify(v.quien)}`);
       assert.match(v.quien.texto, /^El servicio de tu navegador puede estar fuera de la UE: ve la hora de cada aviso, pero no puede leer su texto\. .* Más en Privacidad\.$/);
       assert.equal(v.quien.enlace, '/privacidad#garantias-push');
-      await captura(pagina, `ventana-sin-cuenta-${dispositivo === 'iPhone 13' ? 'iphone13' : 'android'}-${ancho}x${alto}.png`);
-      await pagina.click('#novedadesDialogo [data-nov-avisos]');
-      await pagina.waitForFunction(() => /Notificaciones activadas en este móvil/.test(document.querySelector('#novedadesDialogo [data-nov-recordatorio]')?.textContent || ''), null, { timeout: 15000 });
+      await captura(pagina, `avisos-tras-historia-${dispositivo === 'iPhone 13' ? 'iphone13' : 'android'}-${ancho}x${alto}.png`);
+      await pagina.click('#avisosDialogo [data-nov-avisos]');
+      await pagina.waitForFunction(() => /Notificaciones activadas en este móvil/.test(document.getElementById('avisosDialogo')?.textContent || ''), null, { timeout: 15000 });
       const r = await rastro();
       assert.equal(r.findIndex(x => x[0] === 'requestPermission'), 0, 'el permiso, en el mismo toque');
       assert.equal(rpc(local, 'alta_aviso_sin_cuenta_web').at(-1).cuerpo.p_origen, 'novedades');
-      assert.equal(await pagina.evaluate(() => localStorage.getItem('rwadar.novedades.vista')), NOVEDADES.version, 'cuenta como vista');
-      assert.equal(await pagina.evaluate(() => document.querySelector('#novedadesDialogo [data-nov-avisos]')?.hidden ?? true), true, 'activadas: sin botón');
-      await captura(pagina, `ventana-sin-cuenta-activadas-${ancho}x${alto}.png`);
+      assert.equal(await pagina.evaluate(() => !document.querySelector('#avisosDialogo [data-nov-avisos]')), true, 'activadas: sin botón');
+      await captura(pagina, `avisos-tras-historia-activadas-${ancho}x${alto}.png`);
       assert.deepEqual(errores, []);
       await contexto.close();
     }
     // iPhone 13 sin instalar: el botón lleva a los pasos de añadirla a la pantalla de inicio.
     {
       const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { dispositivo: 'iPhone 13', cfg: { persona: true } });
-      await pagina.waitForSelector('#novedadesDialogo[open] [data-nov-recordatorio]', { timeout: 20000 });
-      const v = await pagina.evaluate(LEER_RECUADRO);
+      await cerrarHistoria(pagina);
+      const v = await pagina.evaluate(LEER_AVISOS);
       assert.equal(v.modo, 'instalar');
-      assert.ok(v.aLaVista && v.antesDePuntos, JSON.stringify(v));
-      await captura(pagina, 'ventana-sin-cuenta-iphone13-sin-instalar-390x664.png');
-      await pagina.click('#novedadesDialogo [data-nov-avisos]');
+      assert.ok(v.aLaVista, JSON.stringify(v));
+      await captura(pagina, 'avisos-tras-historia-iphone13-sin-instalar-390x664.png');
+      await pagina.click('#avisosDialogo [data-nov-avisos]');
       await pagina.waitForSelector('#instalarIphone[open]', { timeout: 5000 });
-      assert.equal(await pagina.locator('#novedadesDialogo').count(), 0, 'la ventana se cierra');
+      assert.equal(await pagina.locator('#avisosDialogo').count(), 0, 'la ventana se cierra');
       assert.equal((await rastro()).some(x => x[0] === 'requestPermission'), false);
-      await captura(pagina, 'ventana-sin-cuenta-iphone13-pasos-390x664.png');
       assert.deepEqual(errores, []);
       await contexto.close();
     }
-    // Base apagada (otro worker: el texto se guarda 60 s): el recuadro lleva a Perfil › Avisos, como antes, y no pide nada.
+    // Base apagada (otro worker: el texto se guarda 60 s): el botón lleva a Perfil › Avisos, como antes, y no pide nada.
     escenario = { activo: false };
     {
       const otro = await arrancarWorkerLocal({ raiz: path.join(RAIZ, 'rwadar-site'), puerto: 0, responder });
-      const { contexto, pagina, errores, rastro } = await abrir(navegador, otro, { viewport: { width: 360, height: 640 }, cfg: { persona: true } });
-      await pagina.waitForSelector('#novedadesDialogo[open] [data-nov-recordatorio]', { timeout: 20000 });
-      const v = await pagina.evaluate(LEER_RECUADRO);
+      const { contexto, pagina, errores, rastro } = await abrir(navegador, otro, { dispositivo: 'Pixel 7', viewport: { width: 360, height: 640 }, cfg: { persona: true } });
+      await cerrarHistoria(pagina);
+      const v = await pagina.evaluate(LEER_AVISOS);
       assert.deepEqual([v.modo, v.etiqueta], ['perfil', 'A']);
       assert.ok(v.aLaVista, JSON.stringify(v));
       assert.equal((await rastro()).some(x => x[0] === 'requestPermission'), false);
-      await captura(pagina, 'ventana-sin-cuenta-base-apagada-360x640.png');
+      await captura(pagina, 'avisos-tras-historia-base-apagada-360x640.png');
       assert.deepEqual(errores, []);
       await contexto.close();
       await otro.cerrar();
