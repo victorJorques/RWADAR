@@ -6,6 +6,20 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 6 de diciembre de 2026 (75) · Claude · La OTA vuelve a salir sin el paso temporal del lockfile
+
+- **Orden de Víctor:** «Como que no recibe los cambios? Actualiza la app apáñate y la web» (la web ya estaba publicada).
+- **Qué bloqueaba:** el guard (`rwadar-movil/scripts/comprobar-ota-compatible.cjs`) pedía otro APK porque el lockfile
+  de la app tiene `cross-spawn` 7.1.2 y el APK 1.4.2 se compiló con 7.0.6. Es la única diferencia (3 líneas).
+- **Arreglo de verdad, no el parche:** el guard admite ahora que el lockfile cambie **solo** en la versión de una
+  herramienta de Node de su lista `HERRAMIENTAS_NODE` (hoy, `cross-spawn`), y que cambie el propio guard. Cualquier otra
+  diferencia del lockfile (otro paquete, uno nuevo o que falte, dependencias, cabecera, orden) sigue pidiendo otro APK.
+  Comprobado antes: `cross-spawn` solo lo usan `@expo/spawn-async` y `@react-native/debugger-shell`, no tiene código
+  nativo, usa `child_process` y **no aparece** en el paquete de `npx expo export --platform android --no-bytecode`
+  (3 MB, 0 menciones). Pruebas nuevas en `rwadar-movil/tests/ota-compatible.test.cjs`; la app pasa 710 de 710.
+- **Ya no hace falta** el «paso temporal del lockfile» (PR con `cross-spawn` 7.0.6 y la CI en rojo). `LEEME.md` de la
+  app lo explica. Para añadir otro paquete a la lista: repetir la comprobación y escribirla en el guion.
+
 ## 6 de diciembre de 2026 (74) · Claude · Arreglos del cierre del 06/12: textos base de Shard, NexBridge y Luxivana (migración 43) y prueba del radar · PUBLICADO
 
 - **Orden de Víctor:** «Arregla lo que tengas que arreglar», sobre la lista de pendientes de la entrada (73). Sin agentes.

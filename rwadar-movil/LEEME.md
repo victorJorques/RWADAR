@@ -68,7 +68,21 @@ repositorio en `.easignore`, `.gitattributes`, `package.json`,
 `package-lock.json` y `.npmrc`, y dentro de `rwadar-movil/` en `package.json`,
 `package-lock.json`, `.npmrc`, `app.json`, `app.config.*`, `eas.json`,
 `plugins/`, `scripts/`, `android/`, `ios/` y en los iconos y archivos que
-`app.json` nombra por ruta. Eso exige otro APK. La OTA
+`app.json` nombra por ruta. Eso exige otro APK.
+
+Dos excepciones, desde el 06/12/2026 (orden de Víctor: «Actualiza la app»):
+el propio `scripts/comprobar-ota-compatible.cjs` (no lo usa la compilación) y
+el `package-lock.json` de la app **cuando lo único que cambia es la versión de
+una herramienta de Node de la lista `HERRAMIENTAS_NODE`** de ese guion (hoy,
+solo `cross-spawn`: lanza procesos con `child_process`, no tiene código nativo
+y no entra ni en el APK ni en el paquete JS de la OTA; comprobado con
+`npx expo export --platform android --no-bytecode`, donde no aparece). Si
+cambia cualquier otra cosa del lockfile, sigue pidiendo otro APK. Para añadir
+un paquete a la lista hay que repetir esa comprobación y dejarla escrita en el
+guion. Ya no hace falta el «paso temporal del lockfile» (unir un PR con
+`cross-spawn` 7.0.6 y la CI en rojo) que se usó hasta el 03/12.
+
+La OTA
 se envía con el flujo `.github/workflows/ota-android.yml` y siempre con
 permiso expreso de Víctor.
 
