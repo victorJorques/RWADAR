@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Indexación de rwadar.app: índices de ofertas y plataformas, descripciones únicas, Inicio sin saltos, 301 para buscadores e IndexNow",
+  "nota": "Indexación de rwadar.app e Inicio sin saltos",
   "revisionAprobada": {
-    "commit": "4636c3f7cf42238326cf37d1c5821f602d111d94",
-    "contenidoSha256": "sha256:2f54090eeef18a0f2a59af3bd743877bf450ffc5c8853dd1d5040b9d4b631ee2",
+    "commit": "14f243746dcc4ccc8939b48f2019613a0ea94f46",
+    "contenidoSha256": "sha256:278769d0ee22c5aa39c8edc33eac0b5852f795a4e56aa89d5c739af6c4e18cdf",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
