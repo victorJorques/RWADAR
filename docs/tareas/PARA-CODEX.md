@@ -6,7 +6,7 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
-## 6 de diciembre de 2026 (77) · Claude · La web pasa a rwadar.app · PREPARADO (falta conectar el dominio en Cloudflare)
+## 6 de diciembre de 2026 (77) · Claude · La web pasa a rwadar.app · PUBLICADO (web, OTA y aviso)
 
 - **Orden de Víctor:** «Ya he pagado el dominio, actualiza la dirección de RWAdar» y «haz tú el cambio de todo, que quede
   profesional». `rwadar.app` registrado en Cloudflare el 06/12/2026 a las 18:27 UTC.
@@ -29,9 +29,21 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   `rwadar.pages.dev/ofertas/spiko?via=enlace#condiciones` a la misma en `rwadar.app`, favoritos sumados, idioma
   conservado y la marca de notificaciones sin viajar; un enlace de correo con `#access_token` llega con su fragmento.
 - **Pruebas:** web, acceso 399/399, app 710/710, herramientas, QR y `.github` 132/132 en verde.
-- **Falta (Víctor):** Cloudflare › Workers & Pages › rwadar › Custom domains › `rwadar.app` y `www.rwadar.app`. **No
-  unir ni publicar antes**: la puente mandaría a la gente a un dominio que aún no responde. Después: PR, CI, «Publicar
-  web» revisión y producción, comprobación en vivo y aviso de novedad.
+- **Publicado (06/12/2026):**
+  - **Dominio:** conectado por la API de Pages (`dominio-web.yml`). Los dos CNAME, con proxy, a `rwadar.pages.dev`
+    se crearon con la clave de DNS de Víctor, guardada como secreto de red `api.cloudflare.com` del entorno «Rwadar
+    Con Internet».
+  - **PRs:** #319 (cambio), #320 (sello), #321.
+  - **Publicar web:** revisión 47691644165 (524/524). Producción 47691849858 dio 528/529, 47692961890 dio 529/529.
+    El fallo era la protección de correo de Cloudflare (Email Address Obfuscation) en la zona `rwadar.app`: cambia el
+    `mailto:` del pie y añade `email-decode.min.js`. `comprobar-publicado.mjs` la deshace exactamente antes de comparar
+    la Academy byte a byte (#321). No se pudo apagar por API; si Víctor la apaga en Cloudflare › rwadar.app › Scrape
+    Shield, la comprobación sigue valiendo.
+  - **OTA Android:** 47693117815, grupo c937730c-49bf-4dcd-9f5d-a61370da202a, runtime 1.4.2(24).
+  - **Aviso de novedad:** 47693342045 (anuncio 46).
+  - **Chromium a 390 px:** `rwadar.pages.dev/` acaba en `rwadar.app/`, y `www.rwadar.app/metodologia` en
+    `rwadar.app/metodologia`.
+  - `rwadar.pages.dev` se queda (Víctor, 06/12: «te hago caso»).
 - **Pendiente para más adelante:** la app (OTA) sigue leyendo de `rwadar.pages.dev` (funciona; cambiarlo no aporta nada
   al usuario); los avisos y correos, también.
 - **`www.rwadar.app`:** el worker lo manda con 301 a `rwadar.app` (misma ruta y consulta).
