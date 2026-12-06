@@ -6,6 +6,35 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 6 de diciembre de 2026 (74) · Claude · Arreglos del cierre del 06/12: textos base de Shard, NexBridge y Luxivana (migración 43) y prueba del radar · PUBLICADO
+
+- **Orden de Víctor:** «Arregla lo que tengas que arreglar», sobre la lista de pendientes de la entrada (73). Sin agentes.
+- **Migración 43** (`rwadar-app/db/43_textos_radar.sql` y su verificador; PR #314): corrige los textos base que la
+  comprobación del radar del 06/12 encontró desfasados. **Shard**: la web la firma Shard Prime Ltd y está en beta privada
+  sin abrir (aval y nota). **NexBridge**: web `sv.nexbridge.finance` y más tokens activos (web y nota). **Luxivana**:
+  acceso «Acreditado» (solo mayoristas) y nota con el vehículo no registrado. Antes, ahora y fuente:
+  `rwadar-app/data/verificaciones/2026-12-06-v2/textos-radar-43.json` (el SQL sale de `generar-43.py`, en esa carpeta).
+  Mismo molde que la 38; acciones nuevas `ensayo-43`, `verificar-43` y `aplicar-43` en «Textos del radar (base)».
+  Ensayo 47653849021 y aplicación 47653946305 (copia cifrada `copia-antes-textos-radar-4`), verificador correcto.
+- **Sincronizado después:** `sincronizar.js`, `volcar-seed.js`, fichas de las tres plataformas, CSV y los cuatro textos
+  en inglés (`textos-en.json`). La revisión del catálogo no cambia (`3f31209f`); lectura pública de después en
+  `…/2026-12-06-v2/lectura-despues-de-43/`.
+- **Prueba nueva:** `rwadar-app/probar-textos-radar-43.mjs` (26 comprobaciones, una sola base PGlite para caber en las
+  seis partes de la CI; vale con la semilla de antes y con la nueva).
+- **`radar-inicio-navegador.test.mjs` arreglada:** desde el 04/12 el radar de Inicio solo dibuja las más recientes si no
+  caben todas; la prueba pide ahora de «una por categoría» a «todas» y, si no están todas, que ningún par quede a menos
+  de 13 unidades.
+- **No se ha tocado, a propósito:** Cartagena 16 sale dos veces en «Próximas» **porque así se diseñó el 01/12** (arriba
+  como «Destacada» y en su sitio de la lista; lo dice `probar-web.mjs`) y la orden del barrido prohíbe tocar el
+  destacado: no es un fallo. **Spiko y mTBILL** no se re-fechan hoy: sus fichas dicen de qué día es cada cifra, valen
+  hasta el 18/12 y el 16/12, y el ciclo de mañana las relee con el valor liquidativo del lunes; una segunda entrega hoy
+  para eso no compensaba.
+- **Sigue sin OTA y sin «Limpiar ramas»:** la OTA solo sale uniendo el paso temporal del lockfile con la CI en rojo
+  (como el #298); no se hace sin decisión expresa de Víctor. Propuesta para él: o un APK nuevo, o enseñar al guard que
+  un cambio del lockfile limitado a `cross-spawn` (herramienta de Node, no entra en el APK) no pide otro APK. «Limpiar
+  ramas» lo denegó el control de permisos.
+- **Sin aviso nuevo a usuarios:** hoy ya salieron dos (anuncios 44 y 45) y esto son correcciones.
+
 ## 6 de diciembre de 2026 (73) · Claude · Catálogo 2026-12-06: OZTokenize, Bondea en «próximamente» y noticias · PUBLICADO (sin OTA)
 
 - **Orden de Víctor:** «Aquí tienes la actualización de hoy», con el tercer barrido internacional del 06/12 (el «segundo
