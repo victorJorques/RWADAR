@@ -214,8 +214,8 @@ if (paginasIngles.length) {
 }
 /* Sello «Ficha en RWAdar» (06/12/2026): lo cargan las webs de las plataformas,
    así que tiene que poder verse desde otro origen (el resto va con same-origin). */
-for (const variante of ['oscuro', 'claro']) {
-  const sello = await pedir(`/sello/ficha-en-rwadar-${variante}.svg`);
+for (const variante of ['ficha-en-rwadar-oscuro', 'ficha-en-rwadar-claro', 'listed-on-rwadar-dark', 'listed-on-rwadar-light']) {
+  const sello = await pedir(`/sello/${variante}.svg`);
   ok(`el sello ${variante} se puede cargar desde otras webs`, sello.estado === 200 &&
     sello.texto.includes('<svg') && (sello.cabeceras.get('content-type') || '').startsWith('image/svg+xml') &&
     sello.cabeceras.get('cross-origin-resource-policy') === 'cross-origin');
