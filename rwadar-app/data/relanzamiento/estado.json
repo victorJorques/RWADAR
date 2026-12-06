@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Fichas en inglés /en/",
+  "nota": "sello en inglés Listed on RWAdar",
   "revisionAprobada": {
-    "commit": "3b3ea6dd375e155959233f5b1ed212fec814322d",
-    "contenidoSha256": "sha256:aaa76961ff834a57d91b33667e9740e2b0ff610f6b9878373b394c94d1627e98",
+    "commit": "0515b7e2cc9022f8b1051361d021c63d971a83fa",
+    "contenidoSha256": "sha256:916dcff30dab8890ad736d07bda71fc444ccb94a0267be425e7c159f71f47811",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
