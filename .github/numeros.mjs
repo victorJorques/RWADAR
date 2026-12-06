@@ -144,7 +144,7 @@ export function informe({ cuentas, descargas, visitas, ahora }) {
       `| Usan la cartera (inversiones registradas) | ${c.con_cartera === null ? '— (la protección de esos datos no deja contarlos)' : c.con_cartera} |`);
     l.push('', 'Son totales: no salen correos ni nombres. Incluyen las cuentas de prueba del equipo.');
   }
-  l.push('', '### Visitas de la web (rwadar.pages.dev)');
+  l.push('', '### Visitas de la web (rwadar.app)');
   if (visitas.sinClave) l.push(`No las puedo leer: falta la clave de solo lectura de analítica (CLOUDFLARE_ANALITICA_TOKEN). Míralas en el [panel de Cloudflare](${PANEL}); se abre en el navegador del móvil con tu cuenta de Cloudflare.`);
   else if (visitas.error) l.push(`${visitas.error}. Míralas en el [panel de Cloudflare](${PANEL}).`);
   else {

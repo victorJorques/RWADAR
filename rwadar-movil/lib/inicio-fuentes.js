@@ -423,7 +423,7 @@ export const FUENTES_INICIO = [
   "texto": "RWAdar, «Transparencia comercial». Fuente propia",
   "texto_en": "RWAdar, «Commercial transparency». Our own source",
   "urls": [
-   "https://rwadar.pages.dev/transparencia-comercial"
+   "https://rwadar.app/transparencia-comercial"
   ],
   "consultadaEl": "2026-11-03"
  },
@@ -432,7 +432,7 @@ export const FUENTES_INICIO = [
   "texto": "RWAdar, «Cómo verificamos» y los criterios de transparencia de cada revisión del catálogo. Fuente propia",
   "texto_en": "RWAdar, «How we verify» and the transparency criteria of each catalogue review. Our own source",
   "urls": [
-   "https://rwadar.pages.dev/metodologia"
+   "https://rwadar.app/metodologia"
   ],
   "consultadaEl": "2026-11-03"
  },
@@ -450,7 +450,7 @@ export const FUENTES_INICIO = [
   "texto": "RWAdar, «Novedades y revisiones». Fuente propia",
   "texto_en": "RWAdar, «Updates and reviews». Our own source",
   "urls": [
-   "https://rwadar.pages.dev/cambios"
+   "https://rwadar.app/cambios"
   ],
   "consultadaEl": "2026-11-03"
  },

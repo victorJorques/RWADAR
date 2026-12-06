@@ -258,7 +258,7 @@ test('catálogo: lote incompleto, mezclado, sin filas, con plazo raro o fechado 
 
 test('catálogo: se lee por la pasarela pública de la web, sin clave', () => {
   assert.equal(new URL(CATALOGO).origin, WEB);
-  assert.match(CATALOGO, /^https:\/\/rwadar\.pages\.dev\/api\/acceso\/catalogo\/catalogo_plataformas_publicas_v2\?select=/);
+  assert.match(CATALOGO, /^https:\/\/rwadar\.app\/api\/acceso\/catalogo\/catalogo_plataformas_publicas_v2\?select=/);
   const servidor = fs.readFileSync(path.join(raiz, 'rwadar-acceso/servidor.mjs'), 'utf8');
   assert.match(servidor, /\\\/api\\\/acceso\\\/catalogo\\\/\(catalogo_plataformas_publicas_v2\|/);
   assert.match(servidor, /\['select', 'limit', 'order', 'estado', 'slug', 'nombre'\]/);

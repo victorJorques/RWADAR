@@ -8,7 +8,7 @@ lo tiene); `rwadar.com` lo registró un tercero el 04/09/2026. En el Gmail
 personal de Víctor no hay respuesta de Apple ni de Google a las consultas de
 septiembre (si contestaron, sería en `rwadares@gmail.com`).
 
-## 1 · Dominio `rwadar.app` (10 minutos, unos 8 $ el primer año y unos 14 $ los siguientes)
+## 1 · Dominio `rwadar.app` · COMPRADO el 06/12/2026 (falta el paso 3)
 
 1. Entrar en https://dash.cloudflare.com/?to=/:account/domains/register
    (la misma cuenta de Cloudflare donde está la web).

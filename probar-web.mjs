@@ -1662,7 +1662,7 @@ const aprendeHTML = lee('aprende/index.html');
     /<main id="contenido" class="sec-aprende inicio-cuerpo rel">/.test(aprendeHTML) &&
     !/data-movil-ir|data-inicio-radar/.test(aprendeHTML) &&
     /<script src="\/assets\/aprende-20261110\.js" defer><\/script>/.test(aprendeHTML) &&
-    /<link rel="canonical" href="https:\/\/rwadar\.pages\.dev\/aprende\/">/.test(aprendeHTML));
+    /<link rel="canonical" href="https:\/\/rwadar\.app\/aprende\/">/.test(aprendeHTML));
 }
 // Cada apartado lleva a su grupo de fuentes y la lista tiene todas las de HISTORIA-v2 §4 (ahora en /aprende/;
 // la Selección, desde las 5 comprobaciones de Inicio). Sin pruebas de redacción (decisión de Víctor, 04/11/2026).
@@ -1964,7 +1964,7 @@ prueba('HTML conserva sus recursos con huella sin depender de un precache del wo
     mercadoHTML.indexOf('id="noticias"') > a2 && /data-noticias="lista" data-noticias-nivel="3"/.test(mercadoHTML) &&
     mercadoHTML.includes('<dialog class="nt-dialogo" id="ntDialogo"') && (mercadoHTML.match(/<h1\b/g) || []).length === 1 &&
     /<script src="\/assets\/mercado-20261111\.js" defer><\/script>/.test(mercadoHTML) && !/tokenizacion-20261110\.(js|css)/.test(mercadoHTML) &&
-    /<link rel="canonical" href="https:\/\/rwadar\.pages\.dev\/mercado\/">/.test(mercadoHTML) &&
+    /<link rel="canonical" href="https:\/\/rwadar\.app\/mercado\/">/.test(mercadoHTML) &&
     /<title>Mercado y noticias · RWAdar<\/title>/.test(mercadoHTML));
   const scriptMercado = lee('assets/mercado-20261111.js');
   prueba('el gráfico de /mercado/ es SVG propio, sin bibliotecas ni estilos en línea, con su tabla, su cruz por teclado y «Datos: CoinGecko»',
@@ -1991,7 +1991,7 @@ prueba('HTML conserva sus recursos con huella sin depender de un precache del wo
   prueba('/noticias/ lleva a /mercado/#noticias y /noticias/#<id> a /mercado/#<id>, con refresco y enlace sin JavaScript',
     /<script src="\/assets\/noticias-a-mercado-20261111\.js"><\/script>/.test(noticiasHTML) &&
     /<meta http-equiv="refresh" content="0; url=\/mercado\/#noticias">/.test(noticiasHTML) &&
-    /<link rel="canonical" href="https:\/\/rwadar\.pages\.dev\/mercado\/">/.test(noticiasHTML) && /noindex/.test(noticiasHTML) &&
+    /<link rel="canonical" href="https:\/\/rwadar\.app\/mercado\/">/.test(noticiasHTML) && /noindex/.test(noticiasHTML) &&
     /href="\/mercado\/#noticias"/.test(noticiasHTML) && /location\.replace\('\/mercado\/' \+ ancla\)/.test(paso) &&
     /\^#\[a-z0-9-\]\{1,80\}\$/.test(paso) && !lee('sitemap.xml').includes('/noticias/'));
   const historicoPublicado = fs.readFileSync(path.join(publicado, 'datos', 'tokenizacion-historico.json'), 'utf8');
@@ -3054,7 +3054,7 @@ prueba('el publicador usa ComSpec en Windows y evita el EINVAL de ejecutar npx.c
   /\['\/d', '\/s', '\/c', 'npx\.cmd'\]/.test(publicador) &&
   /\.\.\.prefijoWrangler/.test(publicador));
 prueba('el origen Cloudflare está fijado y se valida como origen HTTPS exacto',
-  ORIGEN_PUBLICO === 'https://rwadar.pages.dev' && ORIGEN_LEGADO === 'https://rwadar.netlify.app' &&
+  ORIGEN_PUBLICO === 'https://rwadar.app' && ORIGEN_LEGADO === 'https://rwadar.netlify.app' &&
   PROYECTO_CLOUDFLARE === 'rwadar' && comprobarOrigenPublico() === ORIGEN_PUBLICO);
 prueba('solo se despliega rwadar-publicado al proyecto Cloudflare declarado',
   /'pages', 'deploy', SALIDA/.test(publicador) && /'--project-name', PROYECTO_CLOUDFLARE/.test(publicador));
@@ -3932,8 +3932,8 @@ prueba('los redirects usan sintaxis portable de Cloudflare Pages',
   !/301!/.test(redirecciones));
 prueba('security.txt tiene contacto, canonical, política de reporte y caducidad futura',
   /Contact: mailto:rwadares@gmail\.com/.test(lee('.well-known/security.txt')) &&
-  /Canonical: https:\/\/rwadar\.pages\.dev\/\.well-known\/security\.txt/.test(lee('.well-known/security.txt')) &&
-  /Policy: https:\/\/rwadar\.pages\.dev\/privacidad#reporte-seguridad/.test(lee('.well-known/security.txt')) &&
+  /Canonical: https:\/\/rwadar\.app\/\.well-known\/security\.txt/.test(lee('.well-known/security.txt')) &&
+  /Policy: https:\/\/rwadar\.app\/privacidad#reporte-seguridad/.test(lee('.well-known/security.txt')) &&
   !/github\.com/i.test(lee('.well-known/security.txt')) &&
   /Expires: 2027-08-22T00:00:00\.000Z/.test(lee('.well-known/security.txt')));
 const fechasSitemap = new Map([...lee('sitemap.xml').matchAll(
@@ -3950,7 +3950,7 @@ prueba('sitemap conserva por ruta las fechas reales del radar y de cada polític
   fechasSitemap.get(`${ORIGEN_PUBLICO}/privacidad`) === fechaPrivacidadSEO &&
   fechasSitemap.get(`${ORIGEN_PUBLICO}/transparencia-comercial`) === fechaTransparenciaSEO &&
   /data-partner-status=["']interest-only["']/.test(paraEmpresas) &&
-  !/<loc>https:\/\/rwadar\.pages\.dev\/para-empresas<\/loc>/.test(lee('sitemap.xml')));
+  !/<loc>https:\/\/rwadar\.app\/para-empresas<\/loc>/.test(lee('sitemap.xml')));
 prueba('todo el SEO absoluto usa el origen canónico de Cloudflare',
   html.includes(`<link rel="canonical" href="${ORIGEN_PUBLICO}/">`) &&
   transparenciaComercial.includes(
@@ -3959,7 +3959,7 @@ prueba('todo el SEO absoluto usa el origen canónico de Cloudflare',
   /<meta name="robots" content="noindex,nofollow">/.test(paraEmpresas) &&
   !/rwadar\.netlify\.app/.test(html) &&
   lee('robots.txt').includes(`${ORIGEN_PUBLICO}/sitemap.xml`) &&
-  (lee('sitemap.xml').match(/https:\/\/rwadar\.pages\.dev/g) || []).length ===
+  (lee('sitemap.xml').match(/https:\/\/rwadar\.app/g) || []).length ===
     (lee('sitemap.xml').match(/<loc>/g) || []).length &&
   require('./rwadar-fichas-manifiesto').filter(r=>r.endsWith('.html')).every(r=>
     fechasSitemap.has(`${ORIGEN_PUBLICO}/${r.slice(0,-5)}`)) &&
@@ -4230,7 +4230,7 @@ console.log('\n=== NOVEDADES DE RWADAR ===');
     PAGINAS_SECCIONES.includes('novedades-rwadar/index.html') &&
     ['novedades-rwadar/index.html', 'datos/novedades-producto.json', 'assets/novedades-producto-modelo-20261112.js',
       'assets/novedades-producto-20261112.js', 'assets/novedades-producto-20261112.css'].every(x => ARCHIVOS_PUBLICABLES.includes(x)) &&
-    pagina.includes('<link rel="canonical" href="https://rwadar.pages.dev/novedades-rwadar/">') && (pagina.match(/<h1\b/g) || []).length === 1 &&
+    pagina.includes('<link rel="canonical" href="https://rwadar.app/novedades-rwadar/">') && (pagina.match(/<h1\b/g) || []).length === 1 &&
     pagina.includes('<main id="contenido" class="sec sec-estrecha nov-pagina" data-novedades-producto="detalle" aria-busy="true">') &&
     pagina.includes('<link rel="stylesheet" href="/assets/novedades-producto-20261112.css">') &&
     JSON.stringify(scriptsPagina.slice(1, 4)) === JSON.stringify([['/assets/analitica-20260927.js', true],
@@ -4268,7 +4268,7 @@ console.log('\n=== NOVEDADES DE RWADAR ===');
   prueba('/novedades-rwadar/ va con su caché corta, en el sitemap, y el publicador y la comprobación de lo publicado miran el archivo',
     /^\/novedades-rwadar\n  Cache-Control: public, max-age=0, must-revalidate$/m.test(headers) &&
     /^\/novedades-rwadar\/\*\n  Cache-Control: public, max-age=0, must-revalidate$/m.test(headers) &&
-    lee('sitemap.xml').includes('<loc>https://rwadar.pages.dev/novedades-rwadar/</loc>') &&
+    lee('sitemap.xml').includes('<loc>https://rwadar.app/novedades-rwadar/</loc>') &&
     publicador.includes("novedadesModelo.validarTexto(fs.readFileSync(path.join(temporal, 'datos', 'novedades-producto.json'), 'utf8'))") &&
     fs.readFileSync(path.join(raiz, '.github', 'comprobar-publicado.mjs'), 'utf8').includes("pedir('/datos/novedades-producto.json')"));
   const paginaPublicada = fs.readFileSync(path.join(publicado, 'novedades-rwadar', 'index.html'), 'utf8');
@@ -4389,7 +4389,7 @@ console.log('\n=== RWADAR ACADEMY ===');
     pendientesA.every(l => !fs.existsSync(path.join(sitio, 'academy', `${l.slug}.html`))));
   for (const l of publicadasA) {
     const pagina = paginaDe(l.slug);
-    const canonica = `https://rwadar.pages.dev/academy/${l.slug}`;
+    const canonica = `https://rwadar.app/academy/${l.slug}`;
     const ld = JSON.parse(pagina.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
     const articulo = ld['@graph'].find(x => x['@type'] === 'Article');
     prueba(`lección ${l.modulo}: CSP estricta, URL canónica y datos estructurados Article`,
@@ -4488,7 +4488,7 @@ console.log('\n=== RWADAR ACADEMY ===');
     indiceAcademy.includes(`<progress max="${publicadasA.length}" value="0"`) &&
     (indiceAcademy.match(/ac-tarjeta ac-tarjeta-pronto/g) || []).length === pendientesA.length &&
     publicadasA.every(l => indiceAcademy.includes(`href="/academy/${l.slug}" data-academy-tarjeta="${l.slug}"`)) &&
-    indiceAcademy.includes('<link rel="canonical" href="https://rwadar.pages.dev/academy/">'));
+    indiceAcademy.includes('<link rel="canonical" href="https://rwadar.app/academy/">'));
   prueba('la portada enlaza la Academy desde la cabecera, el pie y el bloque de lecciones',
     html.includes('<a class="hdr-link" href="/academy/">Academy</a>') &&
     html.includes('<a href="/academy/">RWAdar Academy</a>') &&
@@ -4501,7 +4501,7 @@ console.log('\n=== RWADAR ACADEMY ===');
   prueba('academy.json declara quién abre las lecciones y hoy es "cuenta"',
     academyMod.ACCESOS.join('|') === 'cuenta|publico' && conCuentaA);
   prueba('el sitemap lleva el índice de la Academy y ninguna lección (van con cuenta)',
-    sitemapAcademy.includes('<loc>https://rwadar.pages.dev/academy/</loc>') &&
+    sitemapAcademy.includes('<loc>https://rwadar.app/academy/</loc>') &&
     academy.lecciones.every(l => !sitemapAcademy.includes(`/academy/${l.slug}`)));
   prueba('cada lección publicada lleva una sola etiqueta robots con noindex; el índice se indexa',
     publicadasA.every(l => (paginaDe(l.slug).match(/<meta name="robots"[^>]*>/g) || []).join() === '<meta name="robots" content="noindex, nofollow">') &&
@@ -4531,7 +4531,7 @@ console.log('\n=== RWADAR ACADEMY ===');
   const salidaPublica = nombre => salidasPublicas.get(path.join(sitio, ...nombre.split('/')));
   prueba('con "acceso": "publico", las lecciones se indexan, vuelven al sitemap y el índice las enumera',
     publicadasA.every(l => salidaPublica(`academy/${l.slug}.html`).includes('<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">') &&
-      salidaPublica('sitemap.xml').includes(`<loc>https://rwadar.pages.dev/academy/${l.slug}</loc>`)) &&
+      salidaPublica('sitemap.xml').includes(`<loc>https://rwadar.app/academy/${l.slug}</loc>`)) &&
     /"hasPart":\[/.test(salidaPublica('academy/index.html')) && !salidaPublica('academy/index.html').includes('Gratis con tu cuenta') &&
     salidaPublica('index.html').includes(`<h3 id="academiaLeccionesTit">${academy.lecciones.length} lecciones en 3 niveles</h3>`));
   prueba('el generador de la Academy rechaza un "acceso" desconocido',

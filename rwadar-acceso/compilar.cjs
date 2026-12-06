@@ -237,6 +237,11 @@ function construirWorker(raiz = __dirname, { fichas = PAGINAS_FICHAS, academy } 
     ARCHIVOS_RETIRADOS_WORKER +
     'const accesoRWAdar = crearAccesoServidor({ academy: academyRWAdar });\n' +
     'export default { async fetch(request, env, executionCtx) {\n' +
+    /* Mudanza a rwadar.app (06/12/2026): ver mudanzaDominio en servidor.mjs. */
+    '  const mudanza = mudanzaDominio(request);\n' +
+    '  if (mudanza) { const h = new Headers(mudanza.headers);\n' +
+    '    for (const [nombre, valor] of Object.entries(cabecerasRWAdar)) h.set(nombre, valor);\n' +
+    '    return new Response(mudanza.body, { status: mudanza.status, headers: h }); }\n' +
     '  const respuesta = await accesoRWAdar.atender({ request, env: configuracionRWAdar,\n' +
     '    waitUntil: executionCtx.waitUntil.bind(executionCtx),\n' +
     '    activo: ruta => env.ASSETS.fetch(new Request(ruta, { method: "GET" })),\n' +

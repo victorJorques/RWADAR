@@ -9,7 +9,7 @@
    correo a Víctor. Cada fallo dice, en llano, qué hacer.
 
    Comprueba:
-   1. La portada https://rwadar.pages.dev da 200.
+   1. La portada https://rwadar.app da 200.
    2. Una lección de la Academy pedida como navegador y sin cookie da 303 a
       /acceso?volver=/academy/<lección> (las lecciones van con cuenta).
    3. /privacidad da 200.
@@ -39,7 +39,7 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-export const WEB = 'https://rwadar.pages.dev';
+export const WEB = 'https://rwadar.app';
 export const VERSION_ANDROID = 'https://github.com/victorJorques/RWAdar-downloads/releases/latest/download/version-android.json';
 export const PREFIJO_APK = 'https://github.com/victorJorques/RWAdar-downloads/releases/download/';
 export const CATALOGO = `${WEB}/api/acceso/catalogo/catalogo_plataformas_publicas_v2` +

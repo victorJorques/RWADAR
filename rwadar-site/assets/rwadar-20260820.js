@@ -2672,7 +2672,7 @@ const RUTAS_FICHAS_DESPLEGADAS=new Set([
 /* Compartir (01/12/2026, petición de Víctor): WhatsApp, Correo y Copiar enlace en el detalle de cada oferta y
    plataforma, con la dirección de su ficha fija (assets/compartir-20261201.js). Sin ficha fija, nada. */
 function compartirFichaHtml(ruta,titulo){
- return ruta&&typeof window!=='undefined'&&window.RWAdarCompartir?window.RWAdarCompartir.html({url:'https://rwadar.pages.dev'+ruta,titulo}):'';
+ return ruta&&typeof window!=='undefined'&&window.RWAdarCompartir?window.RWAdarCompartir.html({url:'https://rwadar.app'+ruta,titulo}):'';
 }
 function rutaFichaPublica(tipo,slug){
  const ruta=['ofertas','plataformas'].includes(tipo)&&typeof slug==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)
@@ -2687,7 +2687,7 @@ function enlaceFichaPublicaHtml(ruta){
 }
 async function copiarEnlaceFicha(ruta){
  if(!/^\/(?:ofertas|plataformas)\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(ruta||''))return;
- const url='https://rwadar.pages.dev'+ruta;
+ const url='https://rwadar.app'+ruta;
  try{
   if(typeof navigator==='undefined'||!navigator.clipboard||!navigator.clipboard.writeText)throw new Error('Sin portapapeles');
   await navigator.clipboard.writeText(url);avisar('Enlace de la ficha copiado.');

@@ -217,7 +217,7 @@ export function probarEscritorio({ js, html, lee, prueba, ARCHIVOS_PUBLICABLES, 
       const canonica = (cabeza.match(/<link rel="canonical" href="([^"]+)">/) || [])[1];
       return canonica && cabeza.includes('<meta property="og:url" content="' + canonica + '">') &&
         ['og:title', 'og:description', 'og:type', 'og:site_name'].every(m => cabeza.includes('<meta property="' + m + '" content="')) &&
-        cabeza.includes('<meta property="og:image" content="https://rwadar.pages.dev/og.png">') &&
+        cabeza.includes('<meta property="og:image" content="https://rwadar.app/og.png">') &&
         cabeza.includes('<meta name="twitter:card" content="summary_large_image">') &&
         cabeza.includes('<script src="/assets/idioma-previo-20261104.js" data-idioma-en="/assets/idioma-en-20261022.js"></script>');
     }) && /<meta name="robots" content="noindex,nofollow">/.test(paraEmpresas));

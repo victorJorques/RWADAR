@@ -106,6 +106,45 @@ export function retornoSeguro(value, origin) {
   } catch { return '/'; }
 }
 
+/* Mudanza a rwadar.app (06/12/2026). Quien abre una página en
+   rwadar.pages.dev recibe una página puente (traslado.js) que le lleva a la
+   misma página en rwadar.app con sus favoritos e idioma. No se tocan /api/*,
+   los datos, las imágenes, sw.js ni ningún archivo: la app, sus WebView y las
+   notificaciones siguen usando rwadar.pages.dev. Tampoco la web instalada en
+   la pantalla de inicio (cookie rwadar-quedarse) ni las vistas previas
+   (revision.rwadar.pages.dev). En la dirección nueva, /traslado recoge los
+   datos. Sin JavaScript, la página puente lleva a la nueva con un refresco. */
+export function mudanzaDominio(request) {
+  let url;
+  try { url = new URL(request.url); } catch { return null; }
+  // www.rwadar.app: siempre a la dirección sin www, con un 301 (cualquier método y ruta).
+  if (url.hostname === 'www.rwadar.app') {
+    return new Response(null, { status: 301, headers: { Location: 'https://rwadar.app' + url.pathname + url.search, 'Cache-Control': 'public, max-age=86400' } });
+  }
+  if (request.method !== 'GET' && request.method !== 'HEAD') return null;
+  const recogida = url.hostname !== 'rwadar.pages.dev';
+  if (recogida && url.pathname !== '/traslado') return null;
+  if (!recogida) {
+    const ruta = url.pathname, ultimo = ruta.slice(ruta.lastIndexOf('/') + 1);
+    if (ruta.startsWith('/api/') || ruta.startsWith('/.well-known/') || ruta === '/traslado' ||
+      (ultimo.includes('.') && !ultimo.endsWith('.html'))) return null;
+    const destino = request.headers.get('sec-fetch-dest');
+    if (destino && destino !== 'document') return null;
+    if (/; wv\)/.test(request.headers.get('user-agent') || '')) return null;
+    if (/(?:^|;\s*)rwadar-quedarse=1(?:;|$)/.test(request.headers.get('cookie') || '')) return null;
+  }
+  const nueva = 'https://rwadar.app' + (recogida ? '/' : url.pathname + url.search);
+  const html = nueva.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+  const cuerpo = '<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">' +
+    '<meta name="viewport" content="width=device-width,initial-scale=1"><title>RWAdar está ahora en rwadar.app</title>' +
+    '<link rel="canonical" href="' + html + '">' +
+    '<script src="/traslado.js"></script><noscript><meta http-equiv="refresh" content="0;url=' + html + '"></noscript>' +
+    '</head><body><p>RWAdar está ahora en <a href="' + html + '">rwadar.app</a>.</p></body></html>';
+  return new Response(request.method === 'HEAD' ? null : cuerpo, { status: 200, headers: {
+    'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store',
+    'Link': '<' + nueva + '>; rel="canonical"' } });
+}
+
 function destinoCorreo(origin) {
   // Both roots are already allowed by Auth. Never copy an arbitrary request
   // origin into an account email or return a temporary deployment hostname.

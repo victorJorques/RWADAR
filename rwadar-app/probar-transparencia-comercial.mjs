@@ -95,8 +95,8 @@ paso('la página forma parte del árbol local publicable y de sus validaciones',
   && (publicador.match(/PAGINAS_HTML/g)?.length || 0) >= 4);
 
 paso('la ruta conserva canonical, sitemap y redirección; el worker no ofrece una copia offline',
-  pagina.includes('href="https://rwadar.pages.dev/transparencia-comercial"')
-  && sitemap.includes('<loc>https://rwadar.pages.dev/transparencia-comercial</loc>')
+  pagina.includes('href="https://rwadar.app/transparencia-comercial"')
+  && sitemap.includes('<loc>https://rwadar.app/transparencia-comercial</loc>')
   && redirecciones.includes('/transparencia-comercial.html  /transparencia-comercial   301')
   && cabeceras.includes('/transparencia-comercial\n')
   && /nombre\.startsWith\('rwadar-v'\)/.test(worker)

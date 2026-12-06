@@ -336,7 +336,7 @@ Trampas conocidas:
    «OTA Android» (punto 6), que no depende de la web; comprueba la
    preview (curl y Playwright a 390 y 1366: catálogo nuevo, cifras, tarjetas,
    ficha); después `destino: produccion` y la misma comprobación en
-   `https://rwadar.pages.dev`.
+   `https://rwadar.app` (desde el 06/12/2026; `rwadar.pages.dev` da la página puente).
 6. «OTA Android» (`ota-android.yml`) si cambió algo de `rwadar-movil/` o
    `transparencia.json` (la app lo lleva dentro); antes,
    `node rwadar-movil/scripts/comprobar-ota-compatible.cjs --base <commit del APK>`.

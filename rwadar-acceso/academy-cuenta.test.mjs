@@ -8,7 +8,7 @@ const require = createRequire(import.meta.url);
 const { construirWorker, academyPublicada } = require('./compilar.cjs');
 const { PAGINAS_ACADEMY } = require('../rwadar-publicacion-segura.js');
 
-const ORIGIN = 'https://rwadar.pages.dev';
+const ORIGIN = 'https://rwadar.app';
 const UID = '11111111-1111-4111-8111-111111111111';
 const TOKEN = 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIn0.prueba';
 const ENV = { SUPABASE_URL: 'https://exgpmjpaaebyoolpwced.supabase.co', SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_prueba' };
@@ -208,7 +208,7 @@ test('una configuración de la Academy rara hace fallar el arranque', () => {
 });
 
 // ---- El worker compilado con rwadar-academy/academy.json ----
-const BASE = 'https://rwadar.pages.dev';
+const BASE = 'https://rwadar.app';
 const CTX = { waitUntil() {} };
 let compilaciones = 0;
 async function compilar(opciones) {

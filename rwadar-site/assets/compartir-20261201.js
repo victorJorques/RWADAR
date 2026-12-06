@@ -16,7 +16,7 @@
    cuentan como suma por día; las demás lo ignoran. Ni quién comparte ni con quién. */
 (function (global) {
   'use strict';
-  var ORIGEN = 'https://rwadar.pages.dev';
+  var ORIGEN = 'https://rwadar.app';
   var esc = function (s) {
     return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
   };

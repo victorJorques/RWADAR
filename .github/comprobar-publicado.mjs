@@ -1,7 +1,7 @@
 /* =====================================================================
    RWAdar · comprueba la web YA publicada, página a página
    ---------------------------------------------------------------------
-   Uso:  node .github/comprobar-publicado.mjs https://rwadar.pages.dev
+   Uso:  node .github/comprobar-publicado.mjs https://rwadar.app
 
    Lo lanza el flujo «Publicar web» después de subir. Compara lo que sirve
    Cloudflare con lo que hay en el repositorio: portada, privacidad, mapa
@@ -20,7 +20,7 @@
    Vista previa (revision.rwadar.pages.dev o <hash>.rwadar.pages.dev): Cloudflare
    Pages añade «x-robots-tag: noindex» a todo archivo que sirve allí
    (docs/VERIFICACION-ACCESO-PUBLICO-2026-10-26.md, «Preview observada»). Por eso
-   solo con https://rwadar.pages.dev se exige que el índice de la Academy no
+   solo con https://rwadar.app se exige que el índice de la Academy no
    lleve noindex en la cabecera; en una vista previa basta la etiqueta robots
    «index,follow» de su HTML. Las demás valen igual en las dos: o no miran esa
    cabecera, o piden que lleve noindex (/baja), o miran la marca «noindex,
@@ -51,13 +51,14 @@ const { juzgarDirecto } = await import('./juzgar-directo.mjs');
 
 const base = String(process.argv[2] || '').replace(/\/$/, '');
 const prueba = process.env.RWADAR_COMPROBAR_LOCAL === '1' && /^http:\/\/127\.0\.0\.1:\d+$/.test(base);
-if (!prueba && !/^https:\/\/[a-z0-9.-]+\.pages\.dev$/.test(base)) {
-  console.error('Uso: node .github/comprobar-publicado.mjs https://rwadar.pages.dev');
+if (!prueba && base !== 'https://rwadar.app' && !/^https:\/\/[a-z0-9.-]+\.rwadar\.pages\.dev$/.test(base)) {
+  console.error('Uso: node .github/comprobar-publicado.mjs https://rwadar.app');
   process.exit(2);
 }
 
-// Producción: la única base que se indexa. Cualquier otra *.pages.dev es una vista previa.
-const produccion = prueba ? process.env.RWADAR_COMPROBAR_VISTA_PREVIA !== '1' : base === 'https://rwadar.pages.dev';
+// Producción: rwadar.app, la única base que se indexa (desde el 06/12/2026; antes,
+// rwadar.pages.dev, que ahora da la página puente). *.rwadar.pages.dev es una vista previa.
+const produccion = prueba ? process.env.RWADAR_COMPROBAR_VISTA_PREVIA !== '1' : base === 'https://rwadar.app';
 
 const academy = academyMod.cargarAcademy();
 const publicadas = academy.lecciones.filter(l => l.estado === 'publicado');
@@ -132,7 +133,7 @@ ok('privacidad explica dónde se guarda el progreso de la Academy',
 const sitemap = await pedir('/sitemap.xml');
 ok(conCuenta ? 'el mapa del sitio lista el índice de la Academy y ninguna lección (van con cuenta)'
   : 'el mapa del sitio lista la Academy publicada y nada más',
-  sitemap.estado === 200 && sitemap.texto.includes(`<loc>https://rwadar.pages.dev/academy/</loc>`) &&
+  sitemap.estado === 200 && sitemap.texto.includes(`<loc>https://rwadar.app/academy/</loc>`) &&
   publicadas.every(l => conCuenta ? !sitemap.texto.includes(`/academy/${l.slug}`) : sitemap.texto.includes(`/academy/${l.slug}</loc>`)) &&
   pendientes.every(l => !sitemap.texto.includes(l.slug)));
 
@@ -171,9 +172,9 @@ for (const nombre of paginasFichas) {
   const pagina = await pedir(ruta);
   const esHtml = nombre.endsWith('.html');
   ok(`ficha o novedades ${ruta} publicada`, pagina.estado === 200 && (esHtml
-    ? pagina.texto.includes(`<link rel="canonical" href="https://rwadar.pages.dev${ruta}">`) &&
+    ? pagina.texto.includes(`<link rel="canonical" href="https://rwadar.app${ruta}">`) &&
       (pagina.texto.match(/<h1\b[^>]*>/g) || []).length === 1 && /script-src 'self'/.test(pagina.cabeceras.get('content-security-policy') || '')
-    : pagina.texto.includes('<rss version="2.0"') && pagina.texto.includes('https://rwadar.pages.dev/')));
+    : pagina.texto.includes('<rss version="2.0"') && pagina.texto.includes('https://rwadar.app/')));
   /* El diccionario inglés va en data-idioma-en de idioma-previo (se carga solo
      en inglés; limpieza de la web, 13/11/2026): cuenta como uno de los cuatro. */
   if(esHtml){for(const m of pagina.texto.matchAll(/(?:href|src|data-idioma-en)="(\/assets\/(?:ficha-editorial|ficha-pagina|fichas|idioma(?:-en|-web)?)-20261022\.[0-9a-f]{12}\.(?:css|js))"/g)) assets.add(m[1]);
@@ -328,7 +329,7 @@ for (const nombre of PAGINAS_SECCIONES) {
   // Desde el 11/11/2026, /noticias/ lleva a /mercado/ (las noticias van debajo del gráfico).
   const canonica = ruta === '/noticias/' ? '/mercado/' : ruta;
   ok(`sección ${ruta} publicada con su canonical`, pagina.estado === 200 &&
-    pagina.texto.includes(`<link rel="canonical" href="https://rwadar.pages.dev${canonica}">`) &&
+    pagina.texto.includes(`<link rel="canonical" href="https://rwadar.app${canonica}">`) &&
     (pagina.texto.match(/<h1\b[^>]*>/g) || []).length === 1 && /script-src 'self'/.test(pagina.cabeceras.get('content-security-policy') || ''));
 }
 // «Mercado y noticias» (11/11/2026): la serie de un año del gráfico es la del build.
@@ -383,6 +384,28 @@ for (const clave of clavesUsadas) {
       /^image\/webp\b/.test(r.headers.get('content-type') || '') && Boolean(v) && b.length === v.bytes &&
       crypto.createHash('sha256').update(b).digest('hex') === v.sha256);
   }
+}
+
+/* Mudanza a rwadar.app (06/12/2026): en producción, la dirección antigua da la
+   página puente a quien abre una página, pero sigue sirviendo tal cual a la app
+   (sus datos y su API) y a la web instalada (cookie rwadar-quedarse). La WebView
+   de la app (sin puente) la cubre rwadar-acceso/mudanza.test.mjs. */
+if (produccion && !prueba) {
+  const antigua = 'https://rwadar.pages.dev';
+  const documento = { 'sec-fetch-dest': 'document' };
+  const puente = await fetch(`${antigua}/privacidad?x=1`, { headers: documento, cache: 'no-store', redirect: 'manual' });
+  const textoPuente = await puente.text();
+  ok('rwadar.pages.dev da la página puente a rwadar.app (con traslado.js)', puente.status === 200 &&
+    textoPuente.includes('<link rel="canonical" href="https://rwadar.app/privacidad?x=1">') &&
+    textoPuente.includes('<script src="/traslado.js"></script>') && /script-src 'self'/.test(puente.headers.get('content-security-policy') || ''));
+  const traslado = await fetch(`${antigua}/traslado.js`, { cache: 'no-store' });
+  ok('traslado.js se sirve en rwadar.pages.dev', traslado.status === 200 && (await traslado.text()).includes("var NUEVO = 'https://rwadar.app';"));
+  const datosApp = await fetch(`${antigua}/datos/noticias-v2.json`, { cache: 'no-store' });
+  ok('la app sigue leyendo sus datos en rwadar.pages.dev', datosApp.status === 200 && /json/.test(datosApp.headers.get('content-type') || ''));
+  const quedarse = await fetch(`${antigua}/`, { headers: { ...documento, cookie: 'rwadar-quedarse=1' }, cache: 'no-store' });
+  ok('la web instalada (cookie rwadar-quedarse) sigue en rwadar.pages.dev', quedarse.status === 200 && !(await quedarse.text()).includes('/traslado.js'));
+  const recogida = await fetch(`${base}/traslado`, { cache: 'no-store' });
+  ok('rwadar.app/traslado recoge los datos (página con traslado.js)', recogida.status === 200 && (await recogida.text()).includes('<script src="/traslado.js"></script>'));
 }
 
 console.log(`\n${correctas} correctas, ${fallos.length} fallidas`);

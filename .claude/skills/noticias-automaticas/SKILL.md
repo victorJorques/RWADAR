@@ -229,7 +229,7 @@ borra la rama del PR (`DELETE git/refs/heads/<rama>`, no gasta minutos).
 ## Paso 12 · Producción (3-5 min)
 
 Igual que el 11 con `destino: produccion` (y `main` todavía = `M`;
-`ejecucion-produccion.json`), y `NA comprobar-vivo --base https://rwadar.pages.dev`
+`ejecucion-produccion.json`), y `NA comprobar-vivo --base https://rwadar.app`
 (6 intentos de 20 s por el reparto de Cloudflare). Si la ejecución no acaba
 en verde o la comprobación falla: `PUBLICADO_CON_AVISO`, aviso urgente; **no**
 intentes deshacer nada solo.
