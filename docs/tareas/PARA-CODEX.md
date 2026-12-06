@@ -6,6 +6,33 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 6 de diciembre de 2026 (73) · Claude · Catálogo 2026-12-06: OZTokenize, Bondea en «próximamente» y noticias · PUBLICADO (sin OTA)
+
+- **Orden de Víctor:** «Aquí tienes la actualización de hoy», con el tercer barrido internacional del 06/12 (el «segundo
+  barrido consolidado» que cita no se recibió). Después: «Y las notificaciones acuérdate». Todo, la sesión principal,
+  **sin agentes**. Exigencia del barrido: no tocar nada de Cartagena 16; cumplida (comparación byte a byte).
+- **Catálogo `2026-12-06`** (revisión `3f31209f`): 124 plataformas (entra OZTokenize, Australia, solo mayoristas) y 49
+  ofertas (30/13/6; entra el segundo tramo de Laisvės 59 de Bondea en «próximamente», sin fecha de apertura; dos de
+  Brickwise releídas). Radar 260/260: NexBridge pasa a `sv.nexbridge.finance` con cinco tokens activos (alerta «no son
+  acciones»), Shard en prelanzamiento, Luxivana solo mayoristas. PGlite 16 + 6 casos. El lote vale hasta el 26/12.
+- **Noticias del 06/12 (8):** abre Axiology y Appia; entran Bermudas (04/12), Colombia (19/11) y el banco central checo
+  (10/11). El validador final (V-16) protesta en un ciclo de catálogo porque hay más archivos cambiados: es esperado.
+- **Publicado:** PR #310 y #311; «Aplicar catálogo» 47643922517; «Publicar web» revisión 47645796195 y producción
+  47646348771, comprobadas con Chromium a 390 y 1366 px; «Avisar novedad»: anuncio 44, «¿Pagar impuestos con monedas
+  estables? Bermudas ya lo tramita». **Ojo:** la base de datos veta «bono» en singular en los anuncios (también
+  «rendimiento», «descuento», «regalo», «autorizad…», «exclusiv…»): el primer intento falló por eso.
+- **Sin OTA:** el guard pide otro APK por `rwadar-movil/package-lock.json`, como el 04/12. Lo decide Víctor.
+- **Orden nueva de Víctor sobre los avisos (06/12):** «mejora los títulos… que tenga gancho de verdad», «que sientan que
+  pierden la oportunidad». Anotada en `CLAUDE.md` («Que se note lo que se pierden si no entran»): lo que se pierden es
+  enterarse, no una ganancia; el filtro legal de palabras sigue igual.
+- **Pruebas:** `test:acceso` falla solo en `radar-inicio-navegador` (50 puntos en vez de 124), **igual que en `main`
+  antes de este ciclo** (viene del radar de Inicio de 34d47881; la CI no lo corre con navegador). Sin tocar: es de la
+  sesión que cambió el radar. `.github/flujos.test.mjs` busca ahora «relanzamiento» como palabra entera (saltaba con
+  «prelanzamiento»).
+- **Pendiente:** textos base de NexBridge, Shard y Luxivana (piden orden expresa; flujo de la migración 38); re-fechar
+  Spiko y mTBILL; Cartagena 16 sale dos veces en «Próximas» (ya pasaba; no se toca sin orden); Lena, ALKN y North Bondi,
+  pendientes. Detalle: `docs/INVESTIGACION-CATALOGO-2026-12-06.md`.
+
 ## 4 de diciembre de 2026 (72) · Claude · Catálogo 2026-12-04: 9 plataformas, noticias con la EBA y la cuántica la primera · PUBLICADO (sin OTA)
 
 - **Orden de Víctor:** «Actualiza Rwadar no uses agentes usa solo tu uso y envía notificación con las novedades», con su

@@ -48,3 +48,17 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
   sí, siempre ciertos; no: dar a entender que el lector ya tiene o puede
   comprar algo que no hemos comprobado, ni invitar a invertir («invierte
   en…», «invertir en…»).
+- **Que se note lo que se pierden si no entran** (orden permanente de Víctor
+  del 06/12/2026: «mejora los títulos de las notificaciones que tenga gancho de
+  verdad que quieran entrar», «que sientan que pierden la oportunidad»). El
+  título tiene que dar la sensación de «esto está pasando y yo aún no lo he
+  visto»: algo que el lector cree saber y no es así, lo que cambia hoy, un
+  plazo real de la fuente, un nombre conocido con su letra pequeña. Un título
+  que solo informa («4 noticias nuevas», «Bermudas tramita…») no vale. Lo que
+  se pierden es **enterarse**, no una ganancia: siguen en pie las reglas de
+  arriba (nada que no esté publicado, sin promesas ni invitar a invertir, sin
+  plazos inventados) y la base de datos rechaza «oportunidad», «no te lo
+  pierdas», «últimas plazas», «exclusiv…», «bono» en singular, «rendimiento»,
+  «descuento», «regalo», «autorizad…» y «gana…». Modelos del 06/12: «Hay un
+  token de Tesla que no te hace dueño de nada. ¿Sabías cuál?» y «Hoy han
+  cambiado 6 cosas en tu radar. ¿Cuántas has visto?».
