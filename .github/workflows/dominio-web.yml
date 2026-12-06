@@ -1,0 +1,64 @@
+name: Dominio de la web
+
+# Conecta rwadar.app y www.rwadar.app al proyecto «rwadar» de Cloudflare Pages
+# y dice cómo va cada uno (06/12/2026, orden de Víctor: «conéctalo tú»). Lo
+# mismo que Workers & Pages › rwadar › Custom domains en el panel. Usa el
+# secreto CLOUDFLARE_API_TOKEN de «Publicar web» (Cloudflare Pages: Edit): no
+# toca el DNS ni nada más. Repetirlo no hace daño: un dominio que ya está se
+# deja como está y solo se vuelve a pedir su validación.
+#
+# «push» (solo esta rama y solo si cambia este archivo) es para lanzarlo antes
+# de que el cambio a rwadar.app llegue a main; después basta «Run workflow».
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/blissful-cerf-ayvx1w]
+    paths: [.github/workflows/dominio-web.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rwadar-dominio-web
+  cancel-in-progress: false
+
+jobs:
+  dominio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CUENTA: 52d07be006e7a27f5f793c59e1796b13
+      PROYECTO: rwadar
+    steps:
+      - name: Conectar rwadar.app y www.rwadar.app
+        run: |
+          set -euo pipefail
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "Falta el secreto CLOUDFLARE_API_TOKEN."; exit 1; fi
+          API="https://api.cloudflare.com/client/v4/accounts/$CUENTA/pages/projects/$PROYECTO/domains"
+          pedir() { curl -sS --max-time 30 -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" "$@"; }
+          resumen='{ok: .success, errores: [.errors[]? | {code, message}], nombre: .result.name, estado: .result.status, validacion: .result.validation_data, verificacion: .result.verification_data}'
+          for d in rwadar.app www.rwadar.app; do
+            echo "== $d"
+            ya="$(pedir "$API/$d" | jq -r '.success')"
+            if [ "$ya" = "true" ]; then
+              echo "Ya estaba en el proyecto: se vuelve a pedir la validación."
+              pedir -X PATCH "$API/$d" | jq "$resumen"
+            else
+              pedir -X POST --data "{\"name\":\"$d\"}" "$API" | jq "$resumen"
+            fi
+          done
+
+      - name: Cómo van (cada 20 s, hasta 4 minutos)
+        run: |
+          set -uo pipefail
+          API="https://api.cloudflare.com/client/v4/accounts/$CUENTA/pages/projects/$PROYECTO/domains"
+          for i in $(seq 1 12); do
+            estado="$(curl -sS --max-time 30 -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$API" \
+              | jq -c '[.result[]? | select(.name=="rwadar.app" or .name=="www.rwadar.app") | {nombre: .name, estado: .status, validacion: .validation_data.status, verificacion: .verification_data.status, error: (.validation_data.error_message // .verification_data.error_message)}]')"
+            echo "$(date -u +%H:%M:%S) $estado"
+            if echo "$estado" | jq -e 'length == 2 and all(.estado == "active")' >/dev/null; then echo "Los dos activos."; exit 0; fi
+            sleep 20
+          done
+          echo "Aún no están activos (Cloudflare puede tardar unos minutos más; el certificado, hasta 15). Vuelve a lanzar este flujo para ver cómo van."
