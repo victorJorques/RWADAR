@@ -171,6 +171,8 @@ test('la Academy se pinta: índice y todas las lecciones publicadas', () => {
     'react-native': rnw,
     '../lib/tacto': { tacto: new Proxy({}, { get: () => () => Promise.resolve() }) },
     './Navegacion': { Icono: () => null },
+    // La celebración de los hitos (06/12/2026) va en un Modal; aquí no hace falta.
+    './Experiencia': { Celebracion: () => null },
     '../lib/datos': {
       leerProgresoAcademy: async () => ({ leidas: [], tests: {} }),
       guardarProgresoAcademy: async (p) => p,
@@ -184,7 +186,11 @@ test('la Academy se pinta: índice y todas las lecciones publicadas', () => {
   // Con las nueve publicadas, el índice ya no tiene ninguna tarjeta «Próximamente».
   assert.equal((indice.match(/>Próximamente</g) || []).length, contenido.LECCIONES.length - publicadas.length);
   assert.equal(contenido.LECCIONES.length - publicadas.length, 0);
-  assert.match(indice, /0<\/span>|>0</);
+  // Niveles con insignia (06/12/2026): «Tu nivel», 0/9 y lo que falta para la primera.
+  assert.match(indice, />0\/9</);
+  assert.match(indice, /data-testid="miNivelAcademy"/);
+  assert.match(indice, /Te faltan 3 lecciones para ser Explorador\./);
+  for (const insignia of ['Explorador', 'Analista', 'Experto']) assert.ok(indice.includes(`Termínalo y ganas la insignia ${insignia}.`), insignia);
 
   for (const l of publicadas) {
     const html = renderToStaticMarkup(React.createElement(Academy, { ...props, slug: l.slug }));
@@ -201,7 +207,7 @@ test('la Academy se pinta: índice y todas las lecciones publicadas', () => {
   assert.ok(leccion8.includes('Checklist del expediente') && leccion8.includes('Evaluador de Viabilidad') && leccion8.includes('>Próximamente<'));
   assert.ok(leccion9.includes('Evaluador de Viabilidad') && leccion9.includes('>Próximamente<'));
   assert.ok(leccion8.includes('Lección 8 de 9'), 'la lección 8 se cuenta sobre 9');
-  assert.ok(indice.includes('de 9 lecciones leídas en este dispositivo'));
+  assert.ok(indice.includes('0 de 9 lecciones hechas'));
   assert.equal(academy.resolverDestino('evaluador-viabilidad').estado, 'proximamente');
   assert.equal(academy.resolverDestino('leccion:marco-legal-cuando-tu-token-es-un-valor').app, 'leccion');
   assert.equal(academy.resolverDestino('leccion:como-leer-el-radar').app, 'leccion');

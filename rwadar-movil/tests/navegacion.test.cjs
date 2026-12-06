@@ -119,7 +119,11 @@ test('Perfil reúne lo guardado y anuncia los avisos como próximamente', () => 
   assert.match(ofertas, /accessibilityLabel=\{guardada \? `\$\{traducir\('Quitar'\)\} \$\{oferta\.titulo\} \$\{traducir\('de guardadas'\)\}` : `\$\{traducir\('Guardar'\)\} \$\{oferta\.titulo\} \$\{traducir\('en Perfil'\)\}`\}/);
   const datos = leer('lib', 'datos.js');
   assert.match(datos, /const OFERTAS_GUARDADAS = `\$\{PREFIJO\}ofertas\.guardadas\.v1`;/);
-  assert.match(datos, /PROGRESO_ACADEMY,\s*OFERTAS_GUARDADAS,\s*\];/);
+  assert.match(datos, /PROGRESO_ACADEMY,\s*OFERTAS_GUARDADAS, AVISAME,\s*\];/);
+  // «Avísame si cambia» (06/12/2026): por cuenta y en Perfil, como lo guardado.
+  assert.match(datos, /const AVISAME = `\$\{PREFIJO\}avisame\.v1`;/);
+  assert.match(codigo, /Ofertas que sigues · \$\{ofertasAvisame\.length\}/);
+  assert.match(codigo, /avisame=\{!!ofertaAbierta && estaSiguiendo\(avisame, 'oferta', ofertaAbierta\.slug\)\}/);
 });
 
 test('las novedades de RWAdar salen de Inicio a Perfil (las mismas que la web) y no se enseña la comunidad', () => {
@@ -134,7 +138,7 @@ test('las novedades de RWAdar salen de Inicio a Perfil (las mismas que la web) y
   assert.doesNotMatch(inicio, /noticias-contenido|Comunidad|compartir aquí una publicación/);
   assert.match(app, /const URL_NOVEDADES = 'https:\/\/rwadar\.pages\.dev\/cambios';/);
   assert.match(app, /titulo="Novedades de RWAdar"/);
-  assert.match(app, /onNovedades=\{\(\) => \{ tacto\.abrir\(\); novedadesRwadar\.verDetalle\(\); \}\}/);
+  assert.match(app, /onNovedades=\{\(\) => \{ tacto\.abrir\(\); novedadesRwadar\.verHistoria\(\); \}\}/);
   assert.match(app, /onHistorial=\{\(\) => abrirEnlace\(URL_NOVEDADES\)\}/);
   assert.doesNotMatch(inicio, /TextInput|fetch\(|supabase/);
   const fuente = JSON.parse(fs.readFileSync(path.join(RAIZ, '..', 'rwadar-noticias', 'noticias.json'), 'utf8'));

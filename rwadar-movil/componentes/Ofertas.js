@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { BotonAvisame } from './Experiencia';
 import { Animated, AppState, Modal, StyleSheet } from 'react-native';
 import Compartir from './Compartir';
 import { Image, Pressable, ScrollView, Text, View, FuenteOriginal, useIdioma } from './Idioma';
@@ -425,7 +426,7 @@ export function urlFichaPublica(oferta) {
 
 export function DetalleOferta({
   oferta: ofertaOriginal, onCerrar, onAbrirEnlace, plataforma, guardada = false, onGuardar,
-  onRegistrarInversion, catalogoCaducado = false,
+  onRegistrarInversion, catalogoCaducado = false, avisame = false, onAvisame = null,
 }) {
   const idiomaActual=useIdioma();
   const ahora = useFechaOferta();
@@ -545,6 +546,8 @@ export function DetalleOferta({
             <Text noTraducir idiomaOriginal="es-ES" style={e.modalTitulo} accessibilityRole="header">{oferta.titulo}</Text>
             {/* Compartir, lo primero al abrir la ficha (01/12/2026, petición de Víctor). */}
             {fichaPublica ? <Compartir url={fichaPublica} titulo={oferta.titulo} /> : null}
+            {/* «Avísame si cambia» (06/12/2026): guarda lo publicado hoy y Inicio enseña lo que cambie. */}
+            {onAvisame ? <View style={{ marginTop: 12 }}><BotonAvisame activo={avisame} onPress={onAvisame} nombre={oferta.titulo} /></View> : null}
             {oferta.patrocinada ? (
               <Text style={e.patrocinioAviso}>
                 Patrocinada. Consulta la relación comercial en la ficha; no cambia el orden editorial ni implica recomendación.

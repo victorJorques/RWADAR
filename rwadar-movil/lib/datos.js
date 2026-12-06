@@ -5,6 +5,7 @@ import { revisionTemporalOferta, ofertaConCifrasVigentes } from './verificacion-
 import { CACHE_CATALOGO, crearLectorCatalogo } from './catalogo-remoto';
 import { normalizarProgreso, progresoVacio } from './academy-progreso';
 import { clavesPrivadasDispositivo } from './acceso-obligatorio';
+import { normalizarSeguimiento } from './experiencia';
 import { quitarPushConCliente } from './avisos-cuenta';
 import { bajaSinCuenta, validarGuardado } from './avisos-sin-cuenta';
 import { compararVersiones, versionValida } from './novedades-rwadar';
@@ -28,12 +29,16 @@ const CACHE_SIGO = `${PREFIJO}siguiendo`;
 const CACHE_PENDIENTES = `${PREFIJO}seguimiento.pendiente`;
 const PROGRESO_ACADEMY = `${PREFIJO}academy.progreso.v1`;
 const OFERTAS_GUARDADAS = `${PREFIJO}ofertas.guardadas.v1`;
+/* «Avísame si cambia» (06/12/2026, lib/experiencia.js): lo que se sigue y lo
+   que RWAdar publicaba de cada cosa al seguirla, por cuenta y solo en este
+   dispositivo. No se envía a ningún sitio. */
+const AVISAME = `${PREFIJO}avisame.v1`;
 /* Algunas de estas cachés solo las escribían versiones anteriores de la app:
    siguen en la lista para que «Borrar datos del dispositivo» las quite. */
 const CLAVES_LOCALES = [
   CACHE_RADAR, CACHE_FUERA, CACHE_OFERTAS, CACHE_SECUNDARIO,
   CACHE_EXCLUSIONES, CACHE_FECHA, CACHE_SIGO, CACHE_PENDIENTES, PROGRESO_ACADEMY,
-  OFERTAS_GUARDADAS,
+  OFERTAS_GUARDADAS, AVISAME,
 ];
 CLAVES_LOCALES.push(CACHE_CATALOGO, 'rwadar.cache.catalogo.v1');
 /* Novedades de RWAdar (12/11/2026): la última versión de la ventana de
@@ -55,7 +60,7 @@ CLAVES_LOCALES.push(NOVEDADES_VISTAS_V1);
 
 let lectorCatalogo = null;
 let accesoCatalogo = null;
-const DATOS_PERSONALES = new Set([CACHE_SIGO, CACHE_PENDIENTES, PROGRESO_ACADEMY, OFERTAS_GUARDADAS]);
+const DATOS_PERSONALES = new Set([CACHE_SIGO, CACHE_PENDIENTES, PROGRESO_ACADEMY, OFERTAS_GUARDADAS, AVISAME]);
 function claveAlmacenamiento(clave) {
   if (!DATOS_PERSONALES.has(clave)) return clave;
   return accesoCatalogo ? clave + ':' + accesoCatalogo.usuarioId : null;
@@ -464,6 +469,22 @@ export async function alternarOfertaGuardada(slug) {
     : [slug, ...actual].slice(0, MAX_GUARDADAS);
   await guardar(OFERTAS_GUARDADAS, nueva);
   return nueva;
+}
+
+export async function leerAvisame() {
+  try {
+    return normalizarSeguimiento(await leer(AVISAME));
+  } catch {
+    return [];
+  }
+}
+
+export async function guardarAvisame(lista) {
+  const cuenta = accesoCatalogo;
+  const limpia = normalizarSeguimiento(lista);
+  if (!cuenta || cuenta !== accesoCatalogo) throw new Error('La cuenta ha cambiado');
+  await guardar(AVISAME, limpia);
+  return limpia;
 }
 
 /* Progreso de la Academy: solo en este dispositivo y borrado junto con el

@@ -23,6 +23,9 @@ function cargarModulo(ruta, mocks = {}, contexto = {}) {
     if (nombre === './avisos-cuenta') return require('../lib/avisos-cuenta');
     if (nombre === './avisos-sin-cuenta') return require('../lib/avisos-sin-cuenta');
     if (nombre === './novedades-rwadar') return require('../lib/novedades-rwadar');
+    if (nombre === './experiencia') return require('../lib/experiencia');
+    // «Avísame si cambia» (06/12/2026) se prueba aparte (tests/experiencia-app.test.cjs).
+    if (nombre === './Experiencia' && !Object.hasOwn(mocks, nombre)) return { BotonAvisame: () => null };
     assert.ok(Object.hasOwn(mocks, nombre), `Dependencia inesperada: ${nombre}`);
     return mocks[nombre];
   }, ...Object.values(contexto));

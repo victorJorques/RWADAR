@@ -191,6 +191,32 @@ export function useAvisosNovedades({ cuenta, usuarioId, sinCuenta = null }) {
     actualizar(vuelta, { movil: nuevo, procesando: '', mensaje, error, sinCuenta: conSinCuenta });
   }
 
+  /* «Activar avisos» de la ventana al abrir la app (06/12/2026, Víctor: «el permiso lo pediría ni
+     más abran la app como las demás empresas»): en un solo paso, el permiso de los avisos (el texto
+     versionado, que la ventana enseña) y las notificaciones en este móvil (el móvil pide su permiso).
+     Devuelve { ok, estado } para que la ventana sepa si cerrarse o llevar a Perfil › Avisos. */
+  async function activarTodo() {
+    const g = gestor.current, vuelta = turno.current;
+    let servidor = vista.servidor;
+    if (!g || vista.procesando || !servidor) return { ok: false, estado: 'no-listo' };
+    actualizar(vuelta, { procesando: 'movil', mensaje: '', error: '' });
+    let mensaje = '', error = '', resultado = { ok: false, estado: 'error' };
+    try {
+      if (!servidor.novedades) servidor = await g.alternarNovedades(true, servidor, obtenerIdioma());
+      resultado = (await g.activarMovil(servidor)) || resultado;
+      if (resultado.ok) mensaje = MENSAJES.movilOn;
+      else error = resultado.estado === 'denegado' ? MENSAJES.denegado
+        : resultado.estado === 'sin-red' ? MENSAJES.sinRed : MENSAJES.movilError;
+    } catch (fallo) {
+      error = fallo?.code === 'avisos_texto_desfasado' ? MENSAJES.desfasado : sinSesion(fallo) ? MENSAJES.sesion : MENSAJES.error;
+      resultado = { ok: false, estado: 'error' };
+    }
+    let movil = vista.movil;
+    try { movil = await g.estadoMovil(servidor); } catch { /* Se conserva el último estado conocido. */ }
+    actualizar(vuelta, { servidor, movil, procesando: '', mensaje, error });
+    return resultado;
+  }
+
   /* Solo las de sin cuenta (el botón del panel, con la sesión abierta). */
   async function desactivarSinCuenta() {
     const vuelta = turno.current;
@@ -230,7 +256,7 @@ export function useAvisosNovedades({ cuenta, usuarioId, sinCuenta = null }) {
     return marcarLeidos(idsNoLeidos);
   }
   return { ...vista, activo: Boolean(cuenta && usuarioId), idsNoLeidos, noLeidos: idsNoLeidos.length,
-    alternarNovedades, alternarMovil, marcarLeidos, marcarTodosLeidos, recargar, desactivarSinCuenta };
+    alternarNovedades, alternarMovil, activarTodo, marcarLeidos, marcarTodosLeidos, recargar, desactivarSinCuenta };
 }
 
 /* Bandeja de avisos sin correo ni push (AVISOS_BANDEJA_REMOTA, 07/11/2026):

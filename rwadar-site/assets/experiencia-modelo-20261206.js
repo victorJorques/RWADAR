@@ -462,10 +462,10 @@ function resumenAnual(datos = {}) {
       titulo: tx(idioma, plural(sigues, 'cosa en tu radar', 'cosas en tu radar'), plural(sigues, 'thing on your radar', 'things on your radar')),
       texto: seguidos.length
         ? tx(idioma, `Te avisamos si cambia algo de ${plural(seguidos.length, 'la que sigues', `las ${seguidos.length} que sigues`)}.`, `We tell you if anything changes in the ${seguidos.length} you follow.`)
-        : tx(idioma, 'Pulsa «Avísame si cambia» en una ficha y te diremos qué cambia.', 'Tap «Tell me if it changes» on a page and we will tell you what changes.') }
+        : tx(idioma, 'Pulsa «Avísame si cambia» en una oferta y te diremos qué cambia.', 'Tap «Tell me if it changes» on an offer and we will tell you what changes.') }
     : { id: 'sigues', tipo: 'personal', cifra: '0',
       titulo: tx(idioma, 'cosas en tu radar… de momento', 'things on your radar… for now'),
-      texto: tx(idioma, 'En cada ficha hay un «Avísame si cambia». Pruébalo con la primera que te llame la atención.', 'Every page has a «Tell me if it changes». Try it with the first one that catches your eye.') });
+      texto: tx(idioma, 'Cada oferta tiene un «Avísame si cambia». Pruébalo con la primera que te llame la atención.', 'Every offer has a «Tell me if it changes». Try it with the first one that catches your eye.') });
   d.push({ id: 'cierre', tipo: 'cierre', titulo: tx(idioma, `Gracias por este ${anio}`, `Thank you for ${anio}`),
     texto: tx(idioma, 'RWAdar informa, no vende ni recomienda. Nos vemos en el radar.', 'RWAdar informs; it does not sell or recommend. See you on the radar.') });
 
@@ -611,8 +611,8 @@ const FAQ = [
     es: 'El oro tokenizado representa oro físico guardado por un custodio; lo importante es quién lo custodia, si se puede canjear por metal y qué comisiones cobra. Están en «Materias primas».',
     en: 'Tokenised gold represents physical gold held by a custodian; what matters is who holds it, whether it can be redeemed for metal and what fees apply. They are under «Commodities».' },
   { id: 'avisos', claves: ['avisos', 'aviso', 'notificacion', 'notificaciones', 'avisame', 'avisarme', 'alertas', 'notifications', 'notify', 'alerts'],
-    es: 'Puedes recibir un aviso en el móvil cuando haya algo nuevo en RWAdar, sin cuenta y gratis. Y en cada ficha, «Avísame si cambia» guarda lo que publicamos hoy y te dice qué ha cambiado cuando vuelvas.',
-    en: 'You can get an alert on your phone when there is something new on RWAdar, free and without an account. And on every page, «Tell me if it changes» saves what we publish today and tells you what changed when you come back.', accion: 'avisos' },
+    es: 'Puedes recibir un aviso en el móvil cuando haya algo nuevo en RWAdar, sin cuenta y gratis. Y en cada oferta, «Avísame si cambia» guarda lo que publicamos hoy y te dice qué ha cambiado cuando vuelvas.',
+    en: 'You can get an alert on your phone when there is something new on RWAdar, free and without an account. And on every offer, «Tell me if it changes» saves what we publish today and tells you what changed when you come back.', accion: 'avisos' },
   { id: 'cuenta', claves: ['cuenta', 'registrarme', 'registro', 'contrasena', 'iniciar sesion', 'account', 'sign up', 'password'],
     es: 'La cuenta es gratis. Sirve para la lista de seguimiento, «Mis inversiones» y las lecciones de la Academy. El resto se consulta igual.',
     en: 'The account is free. It is for your watchlist, «My investments» and the Academy lessons. Everything else works the same.' },
@@ -626,14 +626,14 @@ const FAQ = [
     es: 'La Academy son 9 lecciones en 3 niveles. Cada nivel que terminas desbloquea el siguiente y te da una insignia: Explorador, Analista y Experto. Una lección se termina marcándola como leída o aprobando su test.',
     en: 'The Academy is 9 lessons in 3 levels. Each level you finish unlocks the next and gives you a badge: Explorer, Analyst and Expert. You finish a lesson by marking it as read or passing its test.', accion: 'academy' },
   { id: 'novedades', claves: ['novedades', 'que hay de nuevo', 'que hay nuevo', 'nuevo en', 'actualizacion', 'whats new', 'what s new', 'news'],
-    es: 'Las novedades de RWAdar, contadas en un minuto, están en «RWAdar en 60 segundos». Y las noticias del sector, en «Mercado y noticias».',
-    en: 'RWAdar\'s new features, told in a minute, are in «RWAdar in 60 seconds». Sector news is in «Market and news».', accion: 'novedades' },
+    es: 'Las novedades de RWAdar, contadas en 60 a 90 segundos, salen en el cartel grande de Inicio y en Perfil › Novedades de RWAdar. Las noticias del sector, en «Mercado y noticias».',
+    en: 'RWAdar\'s new features, told in 60 to 90 seconds, are on the big banner on Home and in Profile › What\'s new on RWAdar. Sector news is in «Market and news».', accion: 'novedades' },
   { id: 'resumen', claves: ['resumen', 'mi ano', 'resumen anual', 'wrapped', 'my year', 'year in review'],
     es: 'En diciembre y enero tienes «Tu año en RWAdar»: el radar en cifras y lo que has hecho tú, en unas pocas pantallas.',
     en: 'In December and January you have «Your year on RWAdar»: the radar in numbers and what you did, in a few screens.', accion: 'resumen' },
   { id: 'cambios', claves: ['que ha cambiado', 'cambios', 'cambiado', 'changed', 'changes'],
-    es: 'Lo que cambia de lo que sigues sale arriba en Inicio, con lo de antes y lo de ahora. Para seguir algo, pulsa «Avísame si cambia» en su ficha.',
-    en: 'What changes in what you follow shows at the top of Home, with before and now. To follow something, tap «Tell me if it changes» on its page.', accion: 'cambios' },
+    es: 'Lo que cambia de lo que sigues sale arriba en Inicio, con lo de antes y lo de ahora. Para seguir una oferta, pulsa «Avísame si cambia» en su ficha; una plataforma, «Seguir esta plataforma».',
+    en: 'What changes in what you follow shows at the top of Home, with before and now. To follow an offer, tap «Tell me if it changes» on its page; a platform, «Follow this platform».', accion: 'cambios' },
   { id: 'empresas', claves: ['soy una plataforma', 'aparecer en rwadar', 'salir en rwadar', 'colaborar', 'empresa', 'mi plataforma', 'partner', 'list my platform'],
     es: 'Entrar en el radar es gratis y no se puede comprar el veredicto. Si eres una plataforma, la página «Para empresas» explica cómo enviar tus datos y fuentes.',
     en: 'Being on the radar is free and the verdict cannot be bought. If you are a platform, the «For companies» page explains how to send your data and sources.', enlace: 'https://rwadar.pages.dev/para-empresas.html' },
@@ -794,7 +794,7 @@ function responder(pregunta, ctx = {}) {
       r.tarjetas.push(tarjetaPlataforma(p, idioma, true));
     }
     r.texto = partes.join('\n\n');
-    r.acciones.push({ tipo: 'seguir', etiqueta: tx(idioma, 'Avísame si cambia', 'Tell me if it changes') });
+    if (encontradas.length) r.acciones.push({ tipo: 'seguir', etiqueta: tx(idioma, 'Seguir esta plataforma', 'Follow this platform') });
     r.sugerencias = encontradas.length
       ? [tx(idioma, `¿Qué ofertas tiene ${limpio(encontradas[0].nombre, 40)}?`, `What offers does ${limpio(encontradas[0].nombre, 40)} have?`), tx(idioma, '¿Qué significa «acreditado»?', 'What does «accredited» mean?'), tx(idioma, '¿Es segura?', 'Is it safe?')]
       : SUGERENCIAS[idioma].slice(0, 3);
@@ -913,7 +913,7 @@ function responder(pregunta, ctx = {}) {
 const ETIQUETAS_ACCION = {
   avisos: { es: 'Activar avisos', en: 'Turn on alerts' },
   academy: { es: 'Abrir la Academy', en: 'Open the Academy' },
-  novedades: { es: 'Ver RWAdar en 60 segundos', en: 'See RWAdar in 60 seconds' },
+  novedades: { es: 'Ver las novedades de RWAdar', en: 'See what\'s new on RWAdar' },
   resumen: { es: 'Ver mi año en RWAdar', en: 'See my year on RWAdar' },
   cambios: { es: 'Ver lo que ha cambiado', en: 'See what changed' },
   seguir: { es: 'Avísame si cambia', en: 'Tell me if it changes' },

@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState, useCallback } from 'react';
-import { ActivityIndicator, Animated, AppState, FlatList, Linking, Modal, RefreshControl, StatusBar, StyleSheet, useWindowDimensions } from 'react-native';
+import { ActivityIndicator, Animated, AppState, FlatList, Linking, Modal, RefreshControl, Share, StatusBar, StyleSheet, useWindowDimensions } from 'react-native';
 import { Alert, Pressable, ScrollView, Text, TextInput, View, SelectorIdioma, useIdioma, cargarIdiomaGuardado } from './componentes/Idioma';
 import { cambiarIdioma, traducir } from './lib/idioma';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
@@ -16,7 +16,7 @@ import {
   sincronizarSeguimientoPendiente, borrarDatosDispositivo,
   proveedoresDeOfertas, textoBusquedaOferta,
   ofertasGuardadas, alternarOfertaGuardada, leerNovedadesVistas, marcarNovedadesVistas,
-  leerCambiosVistos, marcarCambiosVistos,
+  leerCambiosVistos, marcarCambiosVistos, leerAvisame, guardarAvisame, leerProgresoAcademy,
 } from './lib/datos';
 import {
   SERVICIOS_USUARIO_REMOTOS, CUENTAS_REMOTAS, CORREO_AUTH_E2E, AVISOS_NOVEDADES_REMOTOS,
@@ -72,6 +72,14 @@ import { ordenarPlataformasMasNuevas } from './lib/orden-plataformas';
 import { esNueva, ordenarMasNuevas } from './lib/recien-anadidas';
 import { PantallaNovedades, VentanaAvisos, VentanaNovedades, useNovedadesRwadar } from './componentes/NovedadesRwadar';
 import { estadoAvisosMovil, textosNovedades } from './lib/novedades-rwadar';
+import Historia from './componentes/Historia';
+import { BloqueCambios, BotonChat, CartelHistoria, ParaTi, PantallaChat } from './componentes/Experiencia';
+import {
+  aceptarCambios, alternarSeguir, anioResumen, bannerHistoriaVisible, cambiosSeguidos, estadoNiveles,
+  estaSiguiendo, historiaNovedades, normalizarSeguimiento, resumenAnual,
+} from './lib/experiencia';
+import { ALTA_PLATAFORMA_POR_SLUG } from './lib/altas-plataformas-contenido';
+import { TEXTO_AVISOS_EN, TEXTO_AVISOS_ES } from './lib/avisos-cuenta';
 
 const URL_PRIVACIDAD = 'https://rwadar.pages.dev/privacidad';
 const URL_PRIVACIDAD_AVISOS = `${URL_PRIVACIDAD}#avisos-novedades`;
@@ -81,6 +89,7 @@ const URL_PRIVACIDAD_AVISOS = `${URL_PRIVACIDAD}#avisos-novedades`;
 // (/cambios, como siempre), enlazada desde ese detalle.
 const URL_NOVEDADES = 'https://rwadar.pages.dev/cambios';
 const LECCIONES_PUBLICADAS = LECCIONES.filter((l) => l.publicado).length;
+const LECCIONES_ACADEMY = LECCIONES.filter((l) => l.publicado);
 const USUARIO_LOCAL = SERVICIOS_USUARIO_REMOTOS !== true;
 // Las cuentas son independientes del seguimiento y los avisos de instalaciones.
 const CUENTA_REMOTA_ACTIVA = CUENTAS_REMOTAS === true && CORREO_AUTH_E2E === true;
@@ -191,6 +200,14 @@ export default function App() {
   // una noticia): la ventana de novedades espera a que se cierre.
   const [pantallaInicio, setPantallaInicio] = useState(null);
   const [inversionInicial, setInversionInicial] = useState(null);
+  /* Lo nuevo del 06/12/2026 (componentes/Experiencia.js y lib/experiencia.js):
+     «Avísame si cambia» de las ofertas (en el dispositivo, por cuenta), el
+     chat «Pregunta a RWAdar», «Tu año en RWAdar» y el progreso de la Academy
+     para su tarjeta de Inicio. */
+  const [avisame, setAvisame] = useState([]);
+  const [chatAbierto, setChatAbierto] = useState(false);
+  const [anioAbierto, setAnioAbierto] = useState(false);
+  const [progresoAcademy, setProgresoAcademy] = useState(null);
   // «¿No quieres estos avisos?» de Inicio: Perfil baja hasta Avisos y lo consume.
   const [enfocarAvisosPerfil, setEnfocarAvisosPerfil] = useState(false);
   const [explicando, setExplicando] = useState(false);
@@ -428,6 +445,19 @@ export default function App() {
     return () => { vivo = false; };
   }, [usuarioAdmitido]);
   useEffect(() => {
+    let vivo = true;
+    setAvisame([]);
+    if (usuarioAdmitido) leerAvisame().then((lista) => { if (vivo) setAvisame(lista); }, () => {});
+    return () => { vivo = false; };
+  }, [usuarioAdmitido, revisionCartera]);
+  // El progreso de la Academy, al entrar y al volver de la pestaña Academy.
+  useEffect(() => {
+    if (!usuarioAdmitido || pestana === 'academy') return undefined;
+    let vivo = true;
+    leerProgresoAcademy(LECCIONES.map((l) => l.slug)).then((p) => { if (vivo) setProgresoAcademy(p); }, () => {});
+    return () => { vivo = false; };
+  }, [usuarioAdmitido, pestana]);
+  useEffect(() => {
     if (!fechaCatalogo) return;
     // Al vencer, el catálogo no se borra: se vuelve a cargar y queda marcado
     // como caducado, con sus cifras vencidas ocultas. Ya caducado, basta con
@@ -532,6 +562,30 @@ export default function App() {
     ventanaAvisosActiva: true,
     avisos: AVISOS_NOVEDADES_ACTIVOS ? estadoAvisosMovil(novedadesCuenta, { sinCuenta: sinCuentaActiva }) : 'apagados',
   });
+  /* «Novedades de RWAdar en 60/90 segundos» (06/12/2026): la ventana de
+     novedades es ahora una historia a pantalla completa, hecha con el mismo
+     novedades-producto.json (lib/experiencia.js). Sus 14 primeros días, un
+     cartel grande arriba en Inicio la vuelve a abrir. */
+  const historia = useMemo(() => historiaNovedades(novedadesRwadar.datos, idioma === 'en' ? 'en' : 'es'),
+    [novedadesRwadar.datos, idioma]);
+  const cartelHistoria = historia && bannerHistoriaVisible(novedadesRwadar.datos?.version) ? (
+    <CartelHistoria encabezado={historia.diapositivas[0]?.titulo}
+      titulo={textosNovedades(novedadesRwadar.datos, idioma).resumen.slice(0, 3).map((r) => r.titulo).join(' · ')}
+      onPress={novedadesRwadar.verHistoria} />
+  ) : null;
+  /* «Activar avisos» de la ventana del principio: pide el permiso del móvil
+     aquí mismo (como las demás apps). Si no se puede (sin red, permiso
+     denegado o sin los avisos de la cuenta), lleva a Perfil › Avisos. */
+  const activarDesdeVentana = async () => {
+    if (!AVISOS_NOVEDADES_ACTIVOS || !novedadesCuenta.servidor) {
+      novedadesRwadar.cerrarAvisos(); irAAvisosPerfil(); return;
+    }
+    const r = await novedadesCuenta.activarTodo();
+    novedadesRwadar.cerrarAvisos();
+    if (!r?.ok) irAAvisosPerfil();
+  };
+  const textoPermisoAvisos = AVISOS_NOVEDADES_ACTIVOS && novedadesCuenta.servidor && !novedadesCuenta.servidor.novedades
+    ? (idioma === 'en' ? TEXTO_AVISOS_EN : TEXTO_AVISOS_ES) : '';
 
   const refrescar = async () => {
     setRefrescando(true);
@@ -582,6 +636,27 @@ export default function App() {
   // País de residencia (27/11/2026): la disponibilidad de cada oferta y el filtro «Solo las disponibles en tu país».
   const pais = usePais();
   const todasOfertas = useMemo(() => [...ofertas, ...secundario, ...enCamino], [ofertas, secundario, enCamino]);
+  /* «Avísame si cambia»: solo se compara con un catálogo cargado de verdad
+     (sin él, todo parecería retirado). */
+  const lenguaMotor = idioma === 'en' ? 'en' : 'es';
+  const catalogoAvisame = useMemo(() => ({ plataformas: [...radar, ...fuera], ofertas: todasOfertas }),
+    [radar, fuera, todasOfertas]);
+  const cambiosAvisame = useMemo(() => (cargando || !radar.length || !todasOfertas.length ? []
+    : cambiosSeguidos(avisame, catalogoAvisame, lenguaMotor)), [avisame, catalogoAvisame, cargando, radar.length, todasOfertas.length, lenguaMotor]);
+  const guardarListaAvisame = async (lista) => {
+    const limpia = normalizarSeguimiento(lista);
+    setAvisame(limpia);
+    try { await guardarAvisame(limpia); } catch {
+      Alert.alert('No se guardó el cambio', 'No pudimos guardar lo que sigues en este dispositivo.');
+    }
+  };
+  const alternarAvisame = (oferta) => { if (oferta?.slug) guardarListaAvisame(alternarSeguir(avisame, 'oferta', oferta)); };
+  const estadoAcademy = useMemo(() => estadoNiveles(LECCIONES_ACADEMY, progresoAcademy, lenguaMotor), [progresoAcademy, lenguaMotor]);
+  const anio = anioResumen(new Date());
+  const resumenDelAnio = useMemo(() => (anioAbierto ? resumenAnual({
+    ahora: new Date(), idioma: lenguaMotor, plataformas: radar, ofertas: todasOfertas, altas: ALTA_PLATAFORMA_POR_SLUG,
+    lecciones: LECCIONES_ACADEMY, progreso: progresoAcademy, seguidos: avisame, guardadas: guardadas.length + sigo.length,
+  }) : null), [anioAbierto, lenguaMotor, radar, todasOfertas, progresoAcademy, avisame, guardadas.length, sigo.length]);
   const ofertasDelGrupo = useMemo(() => grupoOfertas === 'principales' ? ofertas
     : grupoOfertas === 'secundario' ? secundario
       : grupoOfertas === 'en_camino' ? enCamino : [],
@@ -750,7 +825,7 @@ export default function App() {
   /* Destinos de Inicio (noticias y atajos). */
   const irA = (destino, url) => {
     if (destino === 'academy') abrirAcademy();
-    else if (destino === 'novedades') { tacto.abrir(); novedadesRwadar.verDetalle(); }
+    else if (destino === 'novedades') { tacto.abrir(); novedadesRwadar.verHistoria(); }
     else if (destino === 'web' && url) abrirEnlace(url);
     else if (destino === 'buscar' || destino === 'ofertas' || destino === 'ofertas-nuevas' || destino === 'fuera' || destino === 'plataformas') {
       tacto.eleccion();
@@ -797,6 +872,56 @@ export default function App() {
     } catch {
       Alert.alert('No se guardó el cambio', 'No pudimos actualizar las ofertas guardadas en este dispositivo.');
     }
+  };
+  /* «Pregunta a RWAdar»: lo que abre cada tarjeta y cada botón del chat. El
+     chat se cierra antes (las fichas van debajo de su pantalla). */
+  const contextoChat = useMemo(() => ({ plataformas: radar, descartadas: fuera, ofertas: todasOfertas,
+    lecciones: LECCIONES_ACADEMY }), [radar, fuera, todasOfertas]);
+  const abrirDesdeChat = (t) => {
+    setChatAbierto(false);
+    if (t.tipo === 'plataforma') {
+      const p = radar.find((x) => x.slug === t.slug);
+      if (p) { setPestana('buscar'); setVistaBuscar('empresas'); setAbierta(p); } else irA('fuera');
+    } else if (t.tipo === 'oferta') {
+      const o = ofertaPorSlug.get(t.slug);
+      if (o) setOfertaAbierta(o);
+    } else if (t.tipo === 'leccion') {
+      setLeccion(t.slug); setPestana('academy');
+    } else if (t.tipo === 'enlace' && t.url) {
+      abrirEnlace(t.url);
+    }
+  };
+  const accionDesdeChat = (a, r) => {
+    if (a.tipo === 'seguir') {
+      // Sigue lo primero que ha respondido (sin dejar de seguirlo si ya lo seguía) y abre su ficha.
+      const t = (r?.tarjetas || []).find((x) => x.tipo === 'plataforma' || x.tipo === 'oferta');
+      if (t?.tipo === 'plataforma') {
+        const p = radar.find((x) => x.slug === t.slug);
+        if (p && !sigo.includes(p.slug)) alternar(p);
+      } else if (t?.tipo === 'oferta') {
+        const o = ofertaPorSlug.get(t.slug);
+        if (o && !estaSiguiendo(avisame, 'oferta', o.slug)) alternarAvisame(o);
+      }
+      if (t) abrirDesdeChat(t);
+      return;
+    }
+    setChatAbierto(false);
+    if (a.tipo === 'avisos') irAAvisosPerfil();
+    else if (a.tipo === 'academy') abrirAcademy();
+    else if (a.tipo === 'novedades') novedadesRwadar.verHistoria();
+    else if (a.tipo === 'resumen') {
+      if (anio) setAnioAbierto(true);
+      else Alert.alert('Tu año en RWAdar', 'Sale cada año del 1 de diciembre al 31 de enero.');
+    } else if (a.tipo === 'cambios') { setAbierta(null); setOfertaAbierta(null); setPestana('inicio'); }
+  };
+  const compartirAnio = async () => {
+    if (!resumenDelAnio) return;
+    try { await Share.share({ message: resumenDelAnio.compartir }); } catch { /* cancelado */ }
+  };
+  const abrirCambioAvisame = (c) => {
+    const o = ofertaPorSlug.get(c.slug);
+    if (o) setOfertaAbierta(o);
+    else if (c.tipo === 'plataforma') { const p = radar.find((x) => x.slug === c.slug); if (p) setAbierta(p); }
   };
   const filtrar = (c) => { tacto.eleccion(); setCategoria(c); };
   const cambiarPestana = (id) => {
@@ -917,7 +1042,7 @@ export default function App() {
               onActualizar={refrescar}
               onDestino={irA}
               onPantalla={setPantallaInicio}
-              cubierta={campana.abierta || explicando || Boolean(novedadesRwadar.ventana) || Boolean(abierta)
+              cubierta={campana.abierta || explicando || Boolean(novedadesRwadar.ventana) || Boolean(abierta) || chatAbierto || anioAbierto
                 || Boolean(ofertaAbierta) || privacidad || Boolean(leccion) || appEnSegundoPlano}
               onExplicar={() => { tacto.abrir(); setExplicando(true); }}
               fuera={fuera}
@@ -931,6 +1056,16 @@ export default function App() {
               onAbrirOferta={(oferta) => { tacto.abrir(); setOfertaAbierta(oferta); }}
               onAbrirEnlace={abrirEnlace}
               irCalculadora={irCalculadora} onCalculadoraVista={() => setIrCalculadora(0)}
+              cartel={cartelHistoria}
+              extraCambios={cambiosAvisame.length ? (
+                <BloqueCambios cambios={cambiosAvisame} onAbrir={abrirCambioAvisame}
+                  onEntendido={() => guardarListaAvisame(aceptarCambios(avisame, catalogoAvisame, cambiosAvisame))} />
+              ) : null}
+              paraTi={(
+                <ParaTi anio={anio} academy={estadoAcademy}
+                  onChat={() => setChatAbierto(true)} onAnio={() => setAnioAbierto(true)}
+                  onAcademy={abrirAcademy} />
+              )}
             />
           ) : null}
 
@@ -1236,7 +1371,11 @@ export default function App() {
               onPrivacidad={() => setPrivacidad(true)}
               onPolitica={() => abrirEnlace(URL_PRIVACIDAD)}
               ultimaNovedad={textosNovedades(novedadesRwadar.datos, idioma).resumen[0]?.titulo || ''}
-              onNovedades={() => { tacto.abrir(); novedadesRwadar.verDetalle(); }}
+              onNovedades={() => { tacto.abrir(); novedadesRwadar.verHistoria(); }}
+              ofertasAvisame={avisame.filter((x) => x.tipo === 'oferta')}
+              onAbrirSeguida={(x) => { const o = ofertaPorSlug.get(x.slug); if (o) { tacto.abrir(); setOfertaAbierta(o); } }}
+              onChat={() => { tacto.abrir(); setChatAbierto(true); }}
+              anio={anio} onAnio={() => { tacto.abrir(); setAnioAbierto(true); }}
               onContacto={() => abrirEnlace('mailto:rwadares@gmail.com')}
               onBorrar={confirmarBorrado}
               inversionInicial={inversionInicial}
@@ -1256,6 +1395,10 @@ export default function App() {
                   onDesactivarSinCuenta={novedadesCuenta.desactivarSinCuenta} />
               ) : null}
             />
+          ) : null}
+          {/* «Pregunta a RWAdar», a mano en Inicio, Ofertas y Plataformas. */}
+          {pestana === 'inicio' || pestana === 'buscar' ? (
+            <BotonChat onPress={() => setChatAbierto(true)} abajo={16} />
           ) : null}
         </View>
 
@@ -1280,6 +1423,8 @@ export default function App() {
           plataforma={ofertaAbierta && radar.find(p => p.slug === ofertaAbierta.plataformaSlug)}
           guardada={!!ofertaAbierta && guardadas.includes(ofertaAbierta.slug)}
           onGuardar={() => ofertaAbierta && alternarGuardada(ofertaAbierta)}
+          avisame={!!ofertaAbierta && estaSiguiendo(avisame, 'oferta', ofertaAbierta.slug)}
+          onAvisame={() => ofertaAbierta && alternarAvisame(ofertaAbierta)}
           onRegistrarInversion={() => {
             if (!ofertaAbierta) return;
             setInversionInicial(ofertaAbierta); setOfertaAbierta(null); setPestana('perfil');
@@ -1315,12 +1460,30 @@ export default function App() {
           onDesactivar={AVISOS_NOVEDADES_ACTIVOS ? irAAvisosPerfil : undefined} />
 
         {/* Novedades de RWAdar: la ventana al abrir y su detalle (también desde Perfil). */}
-        <VentanaNovedades visible={novedadesRwadar.ventana} datos={novedadesRwadar.datos}
+        <Historia visible={Boolean(novedadesRwadar.ventana && historia)} diapositivas={historia?.diapositivas || []}
+          etiqueta={historia ? `RWAdar · ${historia.etiqueta}` : ''} lengua={lenguaMotor} testID="historiaNovedades"
+          onCerrar={novedadesRwadar.entendido}
+          acciones={[
+            { etiqueta: 'Entendido', principal: true, onPress: novedadesRwadar.entendido, testID: 'historiaEntendido' },
+            { etiqueta: 'Ver en detalle', onPress: novedadesRwadar.verDetalle, testID: 'historiaDetalle' },
+          ]} />
+        <Historia visible={Boolean(anioAbierto && resumenDelAnio)} diapositivas={resumenDelAnio?.diapositivas || []}
+          etiqueta={resumenDelAnio?.diapositivas[0]?.titulo || ''} lengua={lenguaMotor} testID="historiaAnio"
+          onCerrar={() => setAnioAbierto(false)}
+          acciones={[
+            { etiqueta: 'Compartir', principal: true, onPress: compartirAnio, testID: 'anioCompartir' },
+            { etiqueta: 'Cerrar', onPress: () => setAnioAbierto(false), testID: 'anioCerrar' },
+          ]} />
+        <PantallaChat visible={chatAbierto} onCerrar={() => setChatAbierto(false)} contexto={contextoChat}
+          onTarjeta={abrirDesdeChat} onAccion={accionDesdeChat} />
+        {/* Sin historia (unas novedades sin resumen), la ventana de siempre. */}
+        <VentanaNovedades visible={novedadesRwadar.ventana && !historia} datos={novedadesRwadar.datos}
           onDetalle={novedadesRwadar.verDetalle} onEntendido={novedadesRwadar.entendido}
           recordarAvisos={novedadesRwadar.recordarAvisos}
           onActivarAvisos={() => { novedadesRwadar.activarAvisos(); irAAvisosPerfil(); }} />
-        <VentanaAvisos visible={novedadesRwadar.ventanaAvisos}
-          onActivar={() => { novedadesRwadar.cerrarAvisos(); irAAvisosPerfil(); }}
+        <VentanaAvisos visible={novedadesRwadar.ventanaAvisos} textoPermiso={textoPermisoAvisos}
+          procesando={novedadesCuenta.procesando === 'movil'}
+          onActivar={activarDesdeVentana}
           onAhoraNo={novedadesRwadar.cerrarAvisos} />
         <PantallaNovedades visible={novedadesRwadar.detalle} datos={novedadesRwadar.datos}
           onCerrar={novedadesRwadar.cerrarDetalle}
@@ -1472,6 +1635,7 @@ function PantallaPerfil({
   onExplicar, onPrivacidad, onPolitica, onContacto, onBorrar, inversionInicial, onConsumirInversion,
   idioma, textosVersion, comprobandoVersion, onActualizarApp, avisosNovedades = false, casillaAlta = false, panelNovedades = null,
   enfocarAvisos = false, onAvisosEnfocados, ultimaNovedad = '', onNovedades,
+  ofertasAvisame = [], onAbrirSeguida, onChat, anio = null, onAnio,
 }) {
   const total = seguidas.length + ofertasGuardadas.length;
   /* Desde el enlace de baja de Inicio: se baja hasta Avisos cada vez que se
@@ -1555,6 +1719,16 @@ function PantallaPerfil({
             subtitulo="Abre una oferta y pulsa la estrella. Guardar no es invertir." onPress={onExplorar} ultima />
         )}
       </GrupoMenu>
+      {/* «Avísame si cambia» (06/12/2026): las ofertas que sigues, en este dispositivo. */}
+      <GrupoMenu titulo={`Ofertas que sigues · ${ofertasAvisame.length}`}>
+        {ofertasAvisame.length ? ofertasAvisame.map((x, i) => (
+          <FilaMenu key={x.slug} icono="avisos" titulo={x.nombre}
+            subtitulo="Te avisamos si cambia" onPress={() => onAbrirSeguida?.(x)} ultima={i === ofertasAvisame.length - 1} />
+        )) : (
+          <FilaMenu icono="avisos" titulo="Todavía no sigues ninguna"
+            subtitulo="Abre una oferta y pulsa «Avísame si cambia»" onPress={onExplorar} ultima />
+        )}
+      </GrupoMenu>
       {guardadasRetiradas > 0 ? (
         <Text style={e.notaGuardadas}>
           {guardadasRetiradas === 1 ? 'Una oferta guardada ya no está' : `${guardadasRetiradas} ofertas guardadas ya no están`} en
@@ -1601,6 +1775,20 @@ function PantallaPerfil({
           subtitulo={ultimaNovedad || 'Lo último de la web y la app'}
           onPress={onNovedades}
         />
+        <FilaMenu
+          icono="comunidad"
+          titulo="Pregunta a RWAdar"
+          subtitulo="Responde con lo publicado, sin inventar"
+          onPress={onChat}
+        />
+        {anio ? (
+          <FilaMenu
+            icono="comunidad"
+            titulo={`Tu ${anio} en RWAdar`}
+            subtitulo="El año del radar y lo que has hecho tú"
+            onPress={onAnio}
+          />
+        ) : null}
         <FilaMenu
           icono="actualizar"
           titulo="Actualizar catálogo"
@@ -2024,6 +2212,9 @@ function Privacidad({ visible, onCerrar, onBorrar, borrando, estadoCuenta, idiom
                 </Text>
                 <Text style={e.privacidadParrafo}>
                   La caché del catálogo también se separa por cuenta. Antes de leerla se necesita conexión para verificar la sesión actual; no permite entrar sin conexión. Si no puede actualizarse una copia completa, se conserva la anterior tras verificar la sesión y se avisa de su fecha. Las cifras vencidas se ocultan.
+                </Text>
+                <Text style={e.privacidadParrafo}>
+                  «Avísame si cambia» y «Pregunta a RWAdar»: las ofertas que sigues se guardan en este dispositivo, separadas por cuenta, junto con una copia de lo que estaba publicado de ellas (estado, cifras y avisos públicos) para decirte qué ha cambiado. No se envían a ningún sitio y se borran con «Borrar datos del dispositivo». El chat responde dentro de la app con lo publicado: lo que escribes no sale del móvil ni se guarda.
                 </Text>
                 <Text style={e.privacidadParrafo}>
                   Novedades de RWAdar: para no enseñarte dos veces la misma ventana de novedades, este dispositivo guarda qué versión has visto (por ejemplo, 2026-11-12). No es un dato personal, no se envía a ningún sitio y se borra con «Borrar datos del dispositivo». Las novedades se descargan de la web de RWAdar sin datos de tu cuenta.

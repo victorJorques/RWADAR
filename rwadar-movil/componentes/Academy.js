@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { StyleSheet } from 'react-native';
-import { FuenteOriginal, Pressable, ScrollView, Text, View } from './Idioma';
+import { FuenteOriginal, Pressable, ScrollView, Text, View, useIdioma } from './Idioma';
 import { C, F, R, T, UI } from '../lib/tema';
 import { tacto } from '../lib/tacto';
 import { Icono } from './Navegacion';
@@ -8,6 +8,8 @@ import { AVISO_COMUN, DESTINOS, LECCIONES, NIVELES } from '../lib/academy-conten
 import { leerProgresoAcademy, guardarProgresoAcademy } from '../lib/datos';
 import { alternarLeida, progresoVacio, registrarTest } from '../lib/academy-progreso';
 import Colaboradoras from './Colaboradoras';
+import { Celebracion } from './Experiencia';
+import { bloqueoLeccion, estadoNiveles, hitosNuevos, leccionHecha } from '../lib/experiencia';
 
 /* ---------------------------------------------------------------------
    RWAdar Academy, nativa
@@ -48,13 +50,20 @@ const soloAcciones = (tramos) => tramos.some((t) => t.a) &&
   tramos.every((t) => t.a || t.br || (t.v !== undefined && /^[\s·—–-]*$/.test(t.v)));
 
 export default function Academy({ slug, onAbrirLeccion, onVolver, onCerrar, onAccion, onExplicar }) {
+  const lengua = lenguaDe(useIdioma());
   const [progreso, setProgreso] = useState(progresoVacio);
   const [guardadoFallido, setGuardadoFallido] = useState(false);
+  const [cargado, setCargado] = useState(false);
+  // Hitos por celebrar (06/12/2026): uno detrás de otro, el de nivel primero.
+  const [celebraciones, setCelebraciones] = useState([]);
+  // Lecciones bloqueadas que la persona ha decidido leer igualmente.
+  const [igualmente, setIgualmente] = useState([]);
   const desplazamiento = useRef(null);
 
   useEffect(() => {
     let vivo = true;
-    leerProgresoAcademy(SLUGS).then((leido) => { if (vivo) setProgreso(leido); });
+    leerProgresoAcademy(SLUGS).then((leido) => { if (vivo) { setProgreso(leido); setCargado(true); } })
+      .catch(() => { if (vivo) setCargado(true); });
     return () => { vivo = false; };
   }, []);
 
@@ -63,6 +72,11 @@ export default function Academy({ slug, onAbrirLeccion, onVolver, onCerrar, onAc
   }, [slug]);
 
   const actualizar = async (siguiente) => {
+    const nuevos = hitosNuevos(PUBLICADAS, progreso, siguiente, lengua);
+    if (nuevos.length) {
+      tacto.novedad?.();
+      setCelebraciones((c) => [...c, ...nuevos.sort((a, b) => Number(b.nivel) - Number(a.nivel))]);
+    }
     setProgreso(siguiente);
     try {
       await guardarProgresoAcademy(siguiente);
@@ -73,6 +87,9 @@ export default function Academy({ slug, onAbrirLeccion, onVolver, onCerrar, onAc
   };
 
   const leccion = slug ? LECCIONES.find((l) => l.slug === slug && l.publicado) : null;
+  // Hasta leer el progreso no se bloquea nada (sería un parpadeo injusto).
+  const bloqueo = leccion && cargado && !igualmente.includes(leccion.slug)
+    ? bloqueoLeccion(leccion.slug, PUBLICADAS, progreso, lengua) : null;
 
   const accion = (clave) => {
     const destino = resolverDestino(clave);
@@ -112,7 +129,11 @@ export default function Academy({ slug, onAbrirLeccion, onVolver, onCerrar, onAc
             No se pudo guardar el progreso en este dispositivo. La lección se puede leer igual.
           </Text>
         ) : null}
-        {leccion ? (
+        {leccion && bloqueo ? (
+          <LeccionBloqueada l={leccion} bloqueo={bloqueo} progreso={progreso} lengua={lengua}
+            onAbrirLeccion={onAbrirLeccion} onVolver={onVolver}
+            onIgualmente={() => { tacto.eleccion(); setIgualmente((v) => [...v, leccion.slug]); }} />
+        ) : leccion ? (
           <Leccion
             l={leccion}
             progreso={progreso}
@@ -123,11 +144,12 @@ export default function Academy({ slug, onAbrirLeccion, onVolver, onCerrar, onAc
             onWeb={() => onAccion({ app: 'web', url: leccion.url })}
           />
         ) : (
-          <Indice progreso={progreso} onAbrirLeccion={onAbrirLeccion} onExplicar={onExplicar} />
+          <Indice progreso={progreso} cargado={cargado} lengua={lengua} onAbrirLeccion={onAbrirLeccion} onExplicar={onExplicar} />
         )}
         {/* Empresas colaboradoras (01/12/2026), al final de cada pestaña. */}
         {!leccion ? <Colaboradoras onAbrirEnlace={(url) => onAccion?.({ app: 'web', url })} /> : null}
       </ScrollView>
+      <Celebracion hito={celebraciones[0] || null} onCerrar={() => setCelebraciones((c) => c.slice(1))} />
     </View>
   );
 }
@@ -135,8 +157,8 @@ export default function Academy({ slug, onAbrirLeccion, onVolver, onCerrar, onAc
 /* ------------------------------------------------------------------ */
 /* Índice                                                               */
 /* ------------------------------------------------------------------ */
-function Indice({ progreso, onAbrirLeccion, onExplicar }) {
-  const leidas = PUBLICADAS.filter((l) => progreso.leidas.includes(l.slug)).length;
+function Indice({ progreso, cargado = true, lengua = 'es', onAbrirLeccion, onExplicar }) {
+  const estado = estadoNiveles(PUBLICADAS, progreso, lengua);
   return (
     <View>
       <Text style={e.sobrelinea}>{PUBLICADAS.length} LECCIONES · {NIVELES.length} NIVELES</Text>
@@ -163,23 +185,40 @@ function Indice({ progreso, onAbrirLeccion, onExplicar }) {
         <Text style={e.extraAlternativa}>Cuatro pasos, también en texto. A tu ritmo.</Text>
       </Pressable>
 
-      <View style={e.progreso} accessible accessibilityLabel={`${leidas} de ${PUBLICADAS.length} lecciones leídas en este dispositivo`}>
-        <View style={e.progresoBarra}>
-          <View style={[e.progresoRelleno, { flex: leidas }]} />
-          <View style={{ flex: Math.max(PUBLICADAS.length - leidas, 0) }} />
-        </View>
-        <Text style={e.progresoTxt}><Text style={e.negrita}>{leidas}</Text> de {PUBLICADAS.length} leídas en este dispositivo</Text>
-      </View>
-
+      <MiNivel estado={estado} lengua={lengua} />
       {NIVELES.map((n, k) => {
         const lecciones = LECCIONES.filter((l) => l.nivel === n.id);
+        const suyo = estado.niveles.find((x) => x.id === n.id);
+        const cerrado = Boolean(cargado && suyo && !suyo.desbloqueado);
         return (
-          <View key={n.id} style={e.nivel}>
-            <Text style={e.sobrelinea}>Nivel {k + 1} · {n.lema}</Text>
-            <Text style={e.nivelTit} accessibilityRole="header">{n.nombre}</Text>
+          <View key={n.id} style={e.nivel} testID={`nivelAcademy-${k + 1}`}>
+            <View style={e.nivelCab}>
+              <Text style={[e.sobrelinea, { flex: 1, marginBottom: 0 }]}>Nivel {k + 1} · {n.lema}</Text>
+              {suyo ? (
+                <View style={[e.nivelPill, suyo.completo && e.nivelPillOn, cerrado && e.nivelPillCerrado]}>
+                  {cerrado ? <Candado color={C.tx3} /> : null}
+                  <Text noTraducir style={[e.nivelPillTxt, suyo.completo && e.nivelPillTxtOn]}>
+                    {suyo.completo ? `✓ ${suyo.insignia}` : cerrado ? tx(lengua, 'Bloqueado', 'Locked')
+                      : tx(lengua, `${suyo.hechas} de ${suyo.total}`, `${suyo.hechas} of ${suyo.total}`)}
+                  </Text>
+                </View>
+              ) : null}
+            </View>
+            <Text style={[e.nivelTit, { marginTop: 8 }]} accessibilityRole="header">{n.nombre}</Text>
             <Text style={e.nivelPregunta}>{n.pregunta}</Text>
+            {cerrado ? (
+              <Text noTraducir style={e.nivelCerrado}>
+                {tx(lengua, `Se desbloquea al terminar el Nivel ${k}. Al completarlo ganas la insignia ${suyo.insignia}.`,
+                  `It unlocks when you finish Level ${k}. Complete it to earn the ${suyo.insignia} badge.`)}
+              </Text>
+            ) : suyo && !suyo.completo ? (
+              <Text noTraducir style={e.nivelMeta}>
+                {tx(lengua, `Termínalo y ganas la insignia ${suyo.insignia}.`, `Finish it to earn the ${suyo.insignia} badge.`)}
+              </Text>
+            ) : null}
             {lecciones.map((l) => (
-              <Tarjeta key={l.slug} l={l} progreso={progreso} onPress={() => { tacto.abrir(); onAbrirLeccion(l.slug); }} />
+              <Tarjeta key={l.slug} l={l} progreso={progreso} cerrada={cerrado && !leccionHecha(progreso, l.slug)}
+                onPress={() => { tacto.abrir(); onAbrirLeccion(l.slug); }} />
             ))}
           </View>
         );
@@ -193,10 +232,10 @@ function Indice({ progreso, onAbrirLeccion, onExplicar }) {
   );
 }
 
-function Tarjeta({ l, progreso, onPress }) {
+function Tarjeta({ l, progreso, onPress, cerrada = false }) {
   const leida = progreso.leidas.includes(l.slug);
   const test = progreso.tests[l.slug];
-  const estado = !l.publicado ? 'Próximamente'
+  const estado = !l.publicado ? 'Próximamente' : cerrada ? 'Bloqueada'
     : [leida ? '✓ Leída' : '', test ? `Test ${test.aciertos}/${test.total}` : ''].filter(Boolean).join(' · ');
   const contenido = (
     <>
@@ -206,18 +245,101 @@ function Tarjeta({ l, progreso, onPress }) {
       </View>
       <Text style={[e.tarjetaTit, !l.publicado && e.tarjetaTitPronto]}>{l.titulo}</Text>
       {l.publicado ? <Text style={e.tarjetaResumen} numberOfLines={3}>{l.resumen}</Text> : null}
-      {estado ? <Text style={[e.tarjetaEstado, !l.publicado && e.tarjetaEstadoPronto]}>{estado}</Text> : null}
+      {estado ? <Text style={[e.tarjetaEstado, !l.publicado && e.tarjetaEstadoPronto, cerrada && e.tarjetaEstadoCerrada]}>{estado}</Text> : null}
     </>
   );
   if (!l.publicado) {
     return <View style={[e.tarjeta, e.tarjetaPronto]} accessible accessibilityLabel={`Lección ${l.modulo}: ${l.titulo}. Próximamente`}>{contenido}</View>;
   }
   return (
-    <Pressable onPress={onPress} style={({ pressed }) => [e.tarjeta, pressed && e.pulsado]}
-      accessibilityRole="button"
+    <Pressable onPress={onPress} style={({ pressed }) => [e.tarjeta, cerrada && e.tarjetaCerrada, pressed && e.pulsado]}
+      accessibilityRole="button" testID={`tarjetaLeccion-${l.slug}`}
       accessibilityLabel={`Lección ${l.modulo}: ${l.titulo}. ${l.minutos} minutos.${estado ? ` ${estado}.` : ''}`}>
       {contenido}
     </Pressable>
+  );
+}
+
+/* Niveles e insignias (06/12/2026). Víctor: «los hitos desbloqueando
+   niveles de academy». Una lección cuenta como hecha si se marca como
+   leída o se aprueba su test; terminar un nivel da su insignia y abre el
+   siguiente. Lo hecho nunca se vuelve a bloquear. */
+const lenguaDe = (idioma) => (idioma === 'en' ? 'en' : 'es');
+const tx = (lengua, es, en) => (lengua === 'en' ? en : es);
+
+function Candado({ color = C.tx3, tamano = 13 }) {
+  return (
+    <View style={{ width: tamano, height: tamano, alignItems: 'center', justifyContent: 'flex-end' }} importantForAccessibility="no-hide-descendants">
+      <View style={{ position: 'absolute', top: 0, width: tamano * 0.6, height: tamano * 0.6, borderWidth: 1.6, borderBottomWidth: 0, borderColor: color, borderTopLeftRadius: tamano, borderTopRightRadius: tamano }} />
+      <View style={{ width: tamano * 0.9, height: tamano * 0.55, borderRadius: 2, backgroundColor: color }} />
+    </View>
+  );
+}
+
+function MiNivel({ estado, lengua = 'es' }) {
+  const conseguidos = estado.hitos.filter((h) => h.conseguido);
+  return (
+    <View style={e.miNivel} testID="miNivelAcademy" accessible noTraducir idiomaOriginal={lengua === 'en' ? 'en-US' : 'es-ES'}
+      accessibilityLabel={tx(lengua,
+        `${estado.insignia ? `Tu insignia: ${estado.insignia}. ` : ''}${estado.hechas} de ${estado.total} lecciones hechas. ${estado.siguiente}`,
+        `${estado.insignia ? `Your badge: ${estado.insignia}. ` : ''}${estado.hechas} of ${estado.total} lessons done. ${estado.siguiente}`)}>
+      <View style={e.miNivelCab}>
+        <View style={[e.insignia, !estado.insignia && e.insigniaVacia]}>
+          <Text style={[e.insigniaNum, !estado.insignia && { color: C.tx3 }]}>{estado.nivelActual}</Text>
+        </View>
+        <View style={{ flex: 1, minWidth: 0 }}>
+          <Text noTraducir style={e.sobrelinea}>{estado.insignia ? tx(lengua, 'Tu insignia', 'Your badge') : tx(lengua, 'Tu nivel', 'Your level')}</Text>
+          <Text noTraducir style={e.miNivelTit}>{estado.insignia || tx(lengua, `Nivel ${estado.nivelActual}`, `Level ${estado.nivelActual}`)}</Text>
+        </View>
+        <Text style={e.miNivelCifra}>{estado.hechas}/{estado.total}</Text>
+      </View>
+      <View style={e.progresoBarra}>
+        <View style={[e.progresoRelleno, { flex: estado.hechas }]} />
+        <View style={{ flex: Math.max(estado.total - estado.hechas, 0) }} />
+      </View>
+      {estado.siguiente ? <Text noTraducir style={e.progresoTxt}>{estado.siguiente}</Text> : null}
+      <View style={e.hitos}>
+        {estado.niveles.map((n) => (
+          <View key={n.id} style={[e.hito, n.completo && e.hitoOn]}>
+            <Text noTraducir style={[e.hitoTxt, n.completo && e.hitoTxtOn]}>{n.completo ? '✓ ' : ''}{n.insignia}</Text>
+          </View>
+        ))}
+        {conseguidos.filter((h) => !/^nivel-/.test(h.id)).map((h) => (
+          <View key={h.id} style={[e.hito, e.hitoOn]}><Text noTraducir style={[e.hitoTxt, e.hitoTxtOn]}>★ {h.titulo}</Text></View>
+        ))}
+      </View>
+    </View>
+  );
+}
+
+function LeccionBloqueada({ l, bloqueo, progreso, lengua = 'es', onAbrirLeccion, onVolver, onIgualmente }) {
+  const nivelPrevio = NIVELES[(bloqueo.requisito || 1) - 1];
+  const pendiente = PUBLICADAS.find((x) => x.nivel === nivelPrevio?.id && !leccionHecha(progreso, x.slug));
+  return (
+    <View style={e.bloqueo} testID="leccionBloqueada">
+      <View style={e.bloqueoIco}><Candado color={C.tx} tamano={26} /></View>
+      <Text noTraducir style={e.sobrelinea}>{tx(lengua, 'Lección', 'Lesson')} {l.modulo} · {l.titulo}</Text>
+      <Text noTraducir style={e.titular} accessibilityRole="header">{bloqueo.titulo}</Text>
+      <Text noTraducir style={e.entradilla}>{bloqueo.texto}</Text>
+      {pendiente ? (
+        <Pressable testID="bloqueoSiguiente" onPress={() => { tacto.abrir(); onAbrirLeccion(pendiente.slug); }}
+          style={({ pressed }) => [e.extraAccion, pressed && e.pulsado]} accessibilityRole="button" noTraducir
+          accessibilityLabel={tx(lengua, `Ir a la lección ${pendiente.modulo}: ${pendiente.titulo}`, `Go to lesson ${pendiente.modulo}: ${pendiente.titulo}`)}>
+          <Text noTraducir style={e.extraAccionTxt}>{tx(lengua, `Ir a la lección ${pendiente.modulo}`, `Go to lesson ${pendiente.modulo}`)}</Text>
+          <Icono nombre="flecha" color={C.noche} tamano={18} />
+        </Pressable>
+      ) : null}
+      <Pressable testID="bloqueoIndice" onPress={() => { tacto.eleccion(); onVolver?.(); }}
+        style={({ pressed }) => [e.bloqueoSecundario, pressed && e.pulsado]} accessibilityRole="button">
+        <Text style={e.bloqueoSecundarioTxt}>Ver todas las lecciones</Text>
+      </Pressable>
+      {/* Lo legal y los riesgos no se esconden: quien la necesita ya, la lee. */}
+      <Pressable testID="bloqueoIgualmente" onPress={onIgualmente} hitSlop={8}
+        style={({ pressed }) => [e.bloqueoEnlace, pressed && e.pulsado]} accessibilityRole="button"
+        accessibilityHint="Abre la lección sin desbloquear el nivel">
+        <Text style={e.bloqueoEnlaceTxt}>Leerla igualmente</Text>
+      </Pressable>
+    </View>
   );
 }
 
@@ -612,6 +734,34 @@ const e = StyleSheet.create({
   extraAlternativa: { ...T.menor, color: C.tx2, marginTop: 10 },
 
   nivel: { marginTop: 26 },
+  nivelCab: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  nivelPill: { flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 10, paddingVertical: 5, borderRadius: R.p, backgroundColor: C.sup2 },
+  nivelPillOn: { backgroundColor: C.senal10 },
+  nivelPillCerrado: { backgroundColor: 'transparent', borderWidth: 1, borderColor: C.linea2 },
+  nivelPillTxt: { fontFamily: F.semi, fontSize: 12.5, lineHeight: 16, color: C.tx2 },
+  nivelPillTxtOn: { color: C.senal },
+  nivelCerrado: { ...T.menor, color: C.tx2, backgroundColor: C.sup, borderRadius: R.m, padding: 12, marginBottom: 10 },
+  nivelMeta: { ...T.menor, color: C.tx3, marginBottom: 10 },
+  tarjetaCerrada: { opacity: 0.62 },
+  tarjetaEstadoCerrada: { color: C.tx3 },
+  miNivel: { backgroundColor: C.sup, borderWidth: 1, borderColor: C.linea, borderRadius: R.l, padding: 16, marginBottom: 12 },
+  miNivelCab: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 12 },
+  insignia: { width: 48, height: 48, borderRadius: 24, backgroundColor: C.senal, alignItems: 'center', justifyContent: 'center' },
+  insigniaVacia: { backgroundColor: 'transparent', borderWidth: 2, borderColor: C.linea2 },
+  insigniaNum: { fontFamily: F.negrita, fontSize: 20, color: C.noche },
+  miNivelTit: { ...T.seccion, color: C.tx, marginTop: -4 },
+  miNivelCifra: { fontFamily: F.semi, fontSize: 18, fontVariant: ['tabular-nums'], color: C.tx },
+  hitos: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: 12 },
+  hito: { paddingHorizontal: 10, paddingVertical: 5, borderRadius: R.p, borderWidth: 1, borderColor: C.linea2 },
+  hitoOn: { borderColor: C.senal34, backgroundColor: C.senal10 },
+  hitoTxt: { fontFamily: F.media, fontSize: 12.5, lineHeight: 16, color: C.tx3 },
+  hitoTxtOn: { color: C.senal },
+  bloqueo: { paddingTop: 8 },
+  bloqueoIco: { width: 64, height: 64, borderRadius: 20, backgroundColor: C.sup2, alignItems: 'center', justifyContent: 'center', marginBottom: 18 },
+  bloqueoSecundario: { minHeight: 48, borderRadius: R.m, alignItems: 'center', justifyContent: 'center', backgroundColor: C.sup2, marginTop: 10 },
+  bloqueoSecundarioTxt: { ...T.cuerpoFte, color: C.tx },
+  bloqueoEnlace: { alignSelf: 'center', paddingVertical: 12, marginTop: 6 },
+  bloqueoEnlaceTxt: { ...T.menor, color: C.tx2, textDecorationLine: 'underline' },
   nivelTit: { ...T.seccion, color: C.tx },
   nivelPregunta: { ...T.cuerpoFte, color: C.tx2, marginTop: 3, marginBottom: 12 },
   tarjeta: {

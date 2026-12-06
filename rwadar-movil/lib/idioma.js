@@ -86,6 +86,9 @@
           [/^([A-D])\. (.+?)\. Respuesta (correcta|incorrecta)$/,(m,l,o,r)=>l+'. '+t(o)+'. '+(r==='correcta'?'Correct answer':'Incorrect answer')],
           [/^Has acertado (\d+) de (\d+)\.(?: (.+))?$/,(m,n,total,r)=>'You got '+n+' out of '+total+' right.'+(r?' '+t(r):'')],
           [/^(Ofertas guardadas|Plataformas guardadas) · (\d+)$/,(m,tipo,n)=>(tipo==='Ofertas guardadas'?'Saved offers':'Saved platforms')+' · '+n],
+          // 06/12/2026: «Avísame si cambia» en Perfil y «Tu año en RWAdar».
+          [/^Ofertas que sigues · (\d+)$/,(m,n)=>'Offers you follow · '+n],
+          [/^Tu (\d{4}) en RWAdar$/,(m,n)=>'Your '+n+' on RWAdar'],
           [/^Lección (\d+) de (\d+)$/,(m,n,total)=>'Lesson '+n+' of '+total],
           [/^Ver (\d+) exclusiones$/,(m,n)=>'View '+n+' exclusions'],
           [/^(\d+) guardad[oa]s? en este dispositivo$/,(m,n)=>n+' saved on this device'],

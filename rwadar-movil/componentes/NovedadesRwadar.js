@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Modal, StyleSheet } from 'react-native';
+import { ActivityIndicator, Modal, StyleSheet } from 'react-native';
 import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 import { Pressable, ScrollView, Text, View, useIdioma } from './Idioma';
@@ -74,26 +74,36 @@ export function useNovedadesRwadar({ listo = false, leerVista, marcarVista, carg
 
   const pendiente = descargadas && vista?.ok === true && hayNovedadesSinVer(datos, vista.version);
   const comprobando = avisos === 'comprobando';
+  /* Desde el 06/12/2026 (Víctor: «el permiso lo pediría nada más abran la app como las demás
+     empresas»), con la ventana de los avisos activa, PRIMERO se piden los avisos (si en este móvil no
+     están activos) y DESPUÉS salen las novedades, ya como historia a pantalla completa. Una vez por
+     apertura; «Ahora no» la quita hasta la próxima vez que se abra la app. */
+  const [avisosResueltos, setAvisosResueltos] = useState(false);
+  const pedirAvisos = ventanaAvisosActiva && conRecordatorioAvisos(avisos);
+  const leido = descargadas && vista !== null;
   useEffect(() => {
-    if (!listo || !pendiente || ensenada.current || ventana || detalle) return undefined;
+    if (!ventanaAvisosActiva || !listo || !leido || avisosMirados.current || ventana || detalle || ventanaAvisos || comprobando
+      || !pedirAvisos) return undefined;
+    const reloj = setTimeout(() => { avisosMirados.current = true; setVentanaAvisos(true); }, esperaMs);
+    return () => clearTimeout(reloj);
+  }, [listo, leido, ventana, detalle, ventanaAvisos, comprobando, pedirAvisos]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Si comprobar los avisos tarda, las novedades no esperan más de esperaAvisosMs.
+  useEffect(() => {
+    if (!ventanaAvisosActiva || !listo || !comprobando || avisosResueltos) return undefined;
+    const reloj = setTimeout(() => setAvisosResueltos(true), esperaAvisosMs);
+    return () => clearTimeout(reloj);
+  }, [listo, comprobando, avisosResueltos]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Las novedades esperan a que se resuelvan los avisos (pedidos y cerrados, o que no haga falta pedirlos).
+  const avisosDespejados = !ventanaAvisosActiva || (!ventanaAvisos && (avisosResueltos || (!comprobando && !pedirAvisos)));
+  useEffect(() => {
+    if (!listo || !pendiente || ensenada.current || ventana || detalle || !avisosDespejados) return undefined;
     // Un momento después de verse Inicio, para no salir de golpe al cargar. Si aún
     // se comprueban las notificaciones de este móvil, se espera a saberlo (como mucho
     // esperaAvisosMs): así el recuadro «Activa los avisos» no sale a quien ya las tiene.
     const reloj = setTimeout(() => { ensenada.current = true; setVentana(true); }, comprobando ? esperaAvisosMs : esperaMs);
     return () => clearTimeout(reloj);
-  }, [listo, pendiente, ventana, detalle, comprobando]); // eslint-disable-line react-hooks/exhaustive-deps
-
-  /* Sale sola al abrir la app (una vez por apertura; Víctor: «al entrar que salte») si en ESTE móvil no
-     están activos, cuando ya se sabe que la de novedades no va a salir (vista) y no salió esta vez (lleva
-     el mismo recuadro) y sin nada encima. «Ahora no» la quita hasta la próxima vez que se abra la app. */
-  const sinNovedadesPendientes = descargadas && vista?.ok === true && !pendiente;
-  useEffect(() => {
-    if (!ventanaAvisosActiva || !listo || !sinNovedadesPendientes || ensenada.current || avisosMirados.current
-      || ventana || detalle || ventanaAvisos || comprobando || !conRecordatorioAvisos(avisos)) return undefined;
-    const reloj = setTimeout(() => { avisosMirados.current = true; setVentanaAvisos(true); }, esperaAvisosMs);
-    return () => clearTimeout(reloj);
-  }, [listo, sinNovedadesPendientes, ventana, detalle, ventanaAvisos, comprobando, avisos]); // eslint-disable-line react-hooks/exhaustive-deps
-  const cerrarAvisos = () => setVentanaAvisos(false);
+  }, [listo, pendiente, ventana, detalle, comprobando, avisosDespejados]); // eslint-disable-line react-hooks/exhaustive-deps
+  const cerrarAvisos = () => { setVentanaAvisos(false); setAvisosResueltos(true); };
 
   const guardarVista = () => {
     const version = datos.version;
@@ -110,6 +120,8 @@ export function useNovedadesRwadar({ listo = false, leerVista, marcarVista, carg
     // «Activar avisos» del recuadro: la cierra y cuenta como vista, como «Entendido»; App lleva a Perfil › Avisos.
     activarAvisos() { setVentana(false); guardarVista(); },
     cerrarDetalle() { setDetalle(false); },
+    // La historia, a mano (el cartel de Inicio, Perfil, el chat o un aviso).
+    verHistoria() { ensenada.current = true; setDetalle(false); setVentana(true); },
     ventanaAvisos,
     // «Activar avisos» (App lleva a Perfil › Avisos) y «Ahora no»: se cierra hasta la próxima vez que se abra la app.
     cerrarAvisos,
@@ -140,6 +152,17 @@ export const ICONOS = Object.freeze({
   // Un periódico con su foto: las noticias con foto (14/11/2026).
   noticias: ['M4.5 4h15a1.5 1.5 0 0 1 1.5 1.5v13a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5v-13A1.5 1.5 0 0 1 4.5 4z',
     'M6.5 7.5h5V12h-5z', 'M14.5 8h3', 'M14.5 11.5h3', 'M6.5 15.5h11'],
+  // El botón de reproducir: «RWAdar en 60 segundos» (06/12/2026).
+  reproducir: ['M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0', 'M10 8.6v6.8l5.4-3.4z'],
+  // El globo de conversación: «Pregunta a RWAdar».
+  chat: ['M5 4.5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4.5 3.5v-3.5H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z', 'M8 9.5h8', 'M8 12.5h5'],
+  // La campana: «Avísame si cambia».
+  seguir: ['M6 9.5a6 6 0 0 1 12 0c0 6.2 2.5 6.8 2.5 8.5h-17C3.5 16.3 6 15.7 6 9.5z', 'M10 20.5a2.1 2.1 0 0 0 4 0'],
+  // Los peldaños: los niveles de la Academy.
+  nivel: ['M3 20h18', 'M5 20v-5h4v5', 'M10 20v-9h4v9', 'M15 20V5h4v15'],
+  // El calendario con su estrella: «Tu año en RWAdar».
+  resumen: ['M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z', 'M3 10h18', 'M8 3v4', 'M16 3v4',
+    'm12 12.4 1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z'],
 });
 export const ICONO_GENERICO = ['M12 3.5v4', 'M12 16.5v4', 'M3.5 12h4', 'M16.5 12h4', 'M6.3 6.3l2.6 2.6', 'M15.1 15.1l2.6 2.6',
   'M6.3 17.7l2.6-2.6', 'M15.1 8.9l2.6-2.6'];
@@ -244,8 +267,11 @@ export function VentanaNovedades({ visible, datos, onDetalle, onEntendido, recor
 }
 
 /* 1 bis · La ventana «Activa los avisos» al entrar (27/11/2026), al estilo de iOS: icono, título y frase
-   centrados, el botón ancho (lleva a Perfil › Avisos, donde se da el permiso) y «Ahora no» como texto. */
-export function VentanaAvisos({ visible, onActivar, onAhoraNo }) {
+   centrados, el botón ancho y «Ahora no» como texto. Desde el 06/12/2026 (Víctor: «el permiso lo pediría
+   ni más abran la app como las demás empresas») el botón pide el permiso AHÍ MISMO: enseña el texto del
+   permiso de los avisos (el mismo, versionado, de Perfil › Avisos) y, al pulsar, se guarda y el móvil
+   pregunta. Si algo falla, App lleva a Perfil › Avisos, donde se explica. */
+export function VentanaAvisos({ visible, onActivar, onAhoraNo, textoPermiso = '', procesando = false }) {
   return (
     <Modal visible={!!visible} transparent animationType="fade" onRequestClose={onAhoraNo}
       statusBarTranslucent navigationBarTranslucent>
@@ -253,18 +279,27 @@ export function VentanaAvisos({ visible, onActivar, onAhoraNo }) {
         <SafeAreaProvider>
         <FondoSeguro>
           <View style={s.avTarjeta} testID="avisosVentana" role="dialog" aria-modal accessibilityViewIsModal accessibilityLabel="Activa los avisos">
-            <View style={s.avIcono}>
-              <Svg width={30} height={30} viewBox="0 0 24 24" accessible={false}>
-                <Path d="M6 9.5a6 6 0 0 1 12 0c0 6.2 2.5 6.8 2.5 8.5h-17C3.5 16.3 6 15.7 6 9.5z" fill="none" stroke={C.enSenal} strokeWidth={1.9} strokeLinecap="round" strokeLinejoin="round" />
-                <Path d="M10 20.5a2.1 2.1 0 0 0 4 0" fill="none" stroke={C.enSenal} strokeWidth={1.9} strokeLinecap="round" />
-              </Svg>
-            </View>
-            <Text style={s.avTit} accessibilityRole="header">Activa los avisos</Text>
-            <Text style={s.avTxt}>Recibe cada novedad en el móvil. Es gratis y puedes quitar los avisos cuando quieras.</Text>
-            <Pressable testID="avisosActivar" onPress={() => { tacto.eleccion(); onActivar?.(); }}
-              accessibilityRole="button" accessibilityLabel="Activar avisos" accessibilityHint="Te lleva a Perfil › Avisos"
+            <ScrollView style={s.desplazable} contentContainerStyle={s.avCuerpo} bounces={false}>
+              <View style={s.avIcono}>
+                <Svg width={30} height={30} viewBox="0 0 24 24" accessible={false}>
+                  <Path d="M6 9.5a6 6 0 0 1 12 0c0 6.2 2.5 6.8 2.5 8.5h-17C3.5 16.3 6 15.7 6 9.5z" fill="none" stroke={C.enSenal} strokeWidth={1.9} strokeLinecap="round" strokeLinejoin="round" />
+                  <Path d="M10 20.5a2.1 2.1 0 0 0 4 0" fill="none" stroke={C.enSenal} strokeWidth={1.9} strokeLinecap="round" />
+                </Svg>
+              </View>
+              <Text style={s.avTit} accessibilityRole="header">Activa los avisos</Text>
+              <Text style={s.avTxt}>Entérate antes que nadie: plataformas nuevas en el radar, ofertas que cambian y noticias del sector, en tu móvil.</Text>
+              <View style={s.avVentajas}>
+                {['Gratis y sin anuncios', 'Solo lo importante', 'Los quitas cuando quieras'].map((t) => (
+                  <Text key={t} style={s.avVentaja}>✓  {t}</Text>
+                ))}
+              </View>
+              {textoPermiso ? <Text style={s.avLegal} testID="avisosTextoPermiso">{textoPermiso}</Text> : null}
+            </ScrollView>
+            <Pressable testID="avisosActivar" onPress={() => { if (procesando) return; tacto.eleccion(); onActivar?.(); }}
+              accessibilityRole="button" accessibilityLabel="Activar avisos" accessibilityHint="El móvil te pedirá permiso para enviarte notificaciones"
+              accessibilityState={{ busy: procesando }}
               style={({ pressed, focused }) => [s.avBoton, focused && s.foco, pressed && pulsado('b1')]}>
-              <Text style={s.botonVerdeTxt}>Activar avisos</Text>
+              {procesando ? <ActivityIndicator color={C.enSenal} /> : <Text style={s.botonVerdeTxt}>Activar avisos</Text>}
             </Pressable>
             <Pressable testID="avisosAhoraNo" onPress={() => { tacto.eleccion(); onAhoraNo?.(); }}
               accessibilityRole="button" accessibilityLabel="Ahora no"
@@ -360,8 +395,12 @@ const s = StyleSheet.create({
      siguen a la vista). Los márgenes del fondo, en FondoSeguro. */
   fondo: { flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(0,0,0,0.72)' },
   // La ventana de los avisos (27/11/2026), al estilo de iOS.
-  avTarjeta: { width: '100%', maxWidth: 340, backgroundColor: C.s2, borderRadius: 22, borderWidth: 1, borderColor: C.bd,
-    paddingTop: 28, paddingBottom: 12, paddingHorizontal: 22, alignItems: 'center', ...E.e2 },
+  avTarjeta: { width: '100%', maxWidth: 360, maxHeight: '100%', backgroundColor: C.s2, borderRadius: 22, borderWidth: 1, borderColor: C.bd,
+    paddingTop: 28, paddingBottom: 12, paddingHorizontal: 22, ...E.e2 },
+  avCuerpo: { alignItems: 'center' },
+  avVentajas: { alignSelf: 'stretch', marginTop: 14, gap: 6 },
+  avVentaja: { fontFamily: F.semi, fontSize: 15, lineHeight: 21, color: C.tx },
+  avLegal: { ...T.menor, fontSize: 12, lineHeight: 17, color: C.tx3, marginTop: 14 },
   avIcono: { width: 64, height: 64, borderRadius: 16, backgroundColor: C.senal, alignItems: 'center', justifyContent: 'center' },
   avTit: { fontFamily: F.negrita, fontSize: 22, lineHeight: 27, color: C.tx, textAlign: 'center', marginTop: 16 },
   avTxt: { ...T.menor, fontSize: 15, lineHeight: 21, color: C.tx2, textAlign: 'center', marginTop: 8 },

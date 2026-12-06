@@ -30,20 +30,20 @@ const esperar = (ms = 2) => new Promise((r) => setTimeout(r, ms));
 /* ---------------------------------------------------------------------
    La copia incluida, el ejemplo y el JSON de la web
    --------------------------------------------------------------------- */
-test('novedades · la copia incluida es válida, igual al archivo de ejemplo y con 4-5 puntos de una línea en los dos idiomas', () => {
+test('novedades · la copia incluida es válida, igual al archivo de ejemplo y con 4-6 puntos de una línea en los dos idiomas', () => {
   const ejemplo = JSON.parse(leer('fixtures', 'novedades-producto.ejemplo.json'));
   assert.deepEqual(NOVEDADES_PRODUCTO, ejemplo, 'lib/novedades-producto.js y fixtures/novedades-producto.ejemplo.json no coinciden');
   const datos = n.validarNovedadesProducto(NOVEDADES_PRODUCTO);
   assert.deepEqual(n.RESPALDO, datos);
-  assert.equal(datos.version, '2026-11-14.4');
+  assert.equal(datos.version, '2026-12-06');
   assert.equal(datos.titulo, 'Novedades de RWAdar');
-  assert.ok(datos.resumen.length >= 4 && datos.resumen.length <= 5, 'entre 4 y 5 puntos');
+  assert.ok(datos.resumen.length >= 4 && datos.resumen.length <= 6, 'entre 4 y 6 puntos');
   for (const p of datos.resumen) {
     for (const t of [p.titulo, p.texto, p.en.titulo, p.en.texto]) assert.ok(!/[.!?].+[.!?].+[.!?]/.test(t), `más de una línea: ${t}`);
   }
-  // Lo nuevo del 14/11, dicho en el resumen: el mercado en directo y las noticias con foto; y siguen los avisos y la calculadora.
+  // Lo nuevo del 06/12, dicho en el resumen: la historia, el chat, «Avísame si cambia», los niveles, el año y los avisos al abrir.
   const todo = JSON.stringify(datos.resumen);
-  for (const x of ['cada 5 minutos', 'con su foto', 'sin cuenta', 'Perfil › Avisos', 'Calcula tus números', 'Mercado y noticias']) {
+  for (const x of ['60 segundos', 'Pregunta a RWAdar', 'Avísame si cambia', 'insignia', 'Tu 2026 en RWAdar', 'te preguntamos si quieres avisos']) {
     assert.ok(todo.includes(x), `falta en el resumen: ${x}`);
   }
   // Sin promesas de rentabilidad.
@@ -147,10 +147,10 @@ test('novedades · versiones: por fecha y, el mismo día, por el número de desp
   assert.equal(n.compararVersiones('2026-11-12', '2026-11-12'), 0);
   assert.equal(n.hayNovedadesSinVer(n.RESPALDO, null), true, 'sin ninguna vista, sale');
   assert.equal(n.hayNovedadesSinVer(n.RESPALDO, 'basura'), true);
-  assert.equal(n.hayNovedadesSinVer(n.RESPALDO, '2026-11-14.4'), false, 'ya vista, no sale');
+  assert.equal(n.hayNovedadesSinVer(n.RESPALDO, '2026-12-06'), false, 'ya vista, no sale');
   assert.equal(n.hayNovedadesSinVer(n.RESPALDO, '2026-11-14.2'), true, 'quien vio la 14.2 la vuelve a ver: el recuadro arriba y los avisos sin cuenta');
   assert.equal(n.hayNovedadesSinVer(n.RESPALDO, '2026-11-14'), true, 'quien vio la del 14/11 la vuelve a ver, con el recuadro de los avisos');
-  assert.equal(n.hayNovedadesSinVer(n.RESPALDO, '2026-11-20'), false, 'sin red, una copia más vieja que la vista no vuelve a salir');
+  assert.equal(n.hayNovedadesSinVer(n.RESPALDO, '2026-12-20'), false, 'sin red, una copia más vieja que la vista no vuelve a salir');
   assert.equal(n.hayNovedadesSinVer(n.RESPALDO, '2026-11-11'), true);
   for (const v of ['2025-12-31', '2026-13-01', '2026-11-12.', '2026-11-12.123', ' 2026-11-12']) assert.equal(n.versionValida(v), false, v);
 });
@@ -164,13 +164,13 @@ function respuesta(cuerpo, { status = 200, tipo = 'application/json; charset=utf
   return { ok: status >= 200 && status < 300, status, headers: { get: (k) => cabeceras[k.toLowerCase()] ?? null },
     async text() { leida = true; return cuerpo; }, get leida() { return leida; } };
 }
-const nueva = () => { const d = copia(NOVEDADES_PRODUCTO); d.version = '2026-11-20'; d.titulo = 'Más novedades de RWAdar'; return d; };
+const nueva = () => { const d = copia(NOVEDADES_PRODUCTO); d.version = '2026-12-20'; d.titulo = 'Más novedades de RWAdar'; return d; };
 
 test('novedades · descarga: pide el JSON de la web sin cookies ni sesión y se queda con la versión más nueva', async () => {
   const pedidas = [];
   const r = await n.cargarNovedadesProducto({ fetchImpl: async (url, opciones) => { pedidas.push([url, opciones]); return respuesta(JSON.stringify(nueva())); } });
   assert.equal(r.origen, 'web');
-  assert.equal(r.datos.version, '2026-11-20');
+  assert.equal(r.datos.version, '2026-12-20');
   assert.equal(r.datos.titulo, 'Más novedades de RWAdar');
   assert.equal(pedidas.length, 1);
   const [url, opciones] = pedidas[0];
@@ -185,7 +185,7 @@ test('novedades · descarga: pide el JSON de la web sin cookies ni sesión y se 
   const vieja = copia(NOVEDADES_PRODUCTO); vieja.version = '2026-11-01';
   const r2 = await n.cargarNovedadesProducto({ fetchImpl: async () => respuesta(JSON.stringify(vieja)) });
   assert.equal(r2.origen, 'respaldo');
-  assert.equal(r2.datos.version, '2026-11-14.4');
+  assert.equal(r2.datos.version, '2026-12-06');
 });
 
 test('novedades · sin red, con HTML, demasiado grande, error del servidor, plazo vencido o JSON malo: la copia incluida', async () => {
@@ -194,7 +194,7 @@ test('novedades · sin red, con HTML, demasiado grande, error del servidor, plaz
     'HTML de la web': async () => respuesta('<!doctype html><title>RWAdar</title>', { tipo: 'text/html; charset=utf-8' }),
     'HTML sin tipo': async () => respuesta('<!doctype html><title>RWAdar</title>', { tipo: '' }),
     'no es JSON': async () => respuesta('{"version": ', {}),
-    'JSON con forma rara': async () => respuesta(JSON.stringify({ ...NOVEDADES_PRODUCTO, version: '2026-11-30', extra: true })),
+    'JSON con forma rara': async () => respuesta(JSON.stringify({ ...NOVEDADES_PRODUCTO, version: '2026-12-30', extra: true })),
     'servidor con error': async () => respuesta('', { status: 404 }),
     'demasiado grande': async () => respuesta(`{"x":"${'a'.repeat(n.MAX_CARACTERES)}"}`),
   };
@@ -285,7 +285,7 @@ test('novedades · lo visto se guarda en el móvil por versión, nunca baja a un
    en la v1. Esa marca no cuenta: la ventana sale una vez más, con el recuadro. */
 test('novedades · lo que una versión vieja de la app dio por visto desde la 2026-11-14.2 no cuenta: sale una vez más, con el recuadro', async () => {
   // Sin la v2, la v1 se respeta hasta antes del recuadro.
-  for (const [v1, leida] of [['2026-11-12', '2026-11-12'], ['2026-11-14', '2026-11-14'], ['2026-11-14.2', '2026-11-14'], ['2026-11-20', '2026-11-14']]) {
+  for (const [v1, leida] of [['2026-11-12', '2026-11-12'], ['2026-11-14', '2026-11-14'], ['2026-11-14.2', '2026-11-14'], ['2026-12-20', '2026-11-14']]) {
     const { datos } = datosConAlmacen({ [CLAVE_VISTA_V1]: v1 });
     assert.deepEqual(await datos.leerNovedadesVistas(), { ok: true, version: leida }, v1);
   }
@@ -298,13 +298,13 @@ test('novedades · lo que una versión vieja de la app dio por visto desde la 20
   const app = arrancar({ avisos: 'inactivos', vista: datos.leerNovedadesVistas, marcar: datos.marcarNovedadesVistas });
   let s = await app.asentar();
   assert.equal(s.ventana, true, 'sale una vez más');
-  assert.equal(s.datos.version, '2026-11-14.4');
+  assert.equal(s.datos.version, '2026-12-06');
   assert.equal(s.recordarAvisos, true, 'ahora con el recuadro');
   s.entendido();
   s = await app.asentar();
   assert.equal(s.ventana, false);
-  assert.equal(mapa.get(CLAVE_VISTA), '2026-11-14.4');
-  assert.equal(mapa.get(CLAVE_VISTA_V1), '2026-11-14.4');
+  assert.equal(mapa.get(CLAVE_VISTA), '2026-12-06');
+  assert.equal(mapa.get(CLAVE_VISTA_V1), '2026-12-06');
   app.desmontar();
   // En el arranque siguiente ya no sale.
   const otra = arrancar({ avisos: 'inactivos', vista: datos.leerNovedadesVistas, marcar: datos.marcarNovedadesVistas });
@@ -433,26 +433,26 @@ test('novedades · la ventana sale una vez por versión al abrir la app, cuando 
   let s = await app.asentar();
   assert.equal(s.ventana, true, 'sale');
   assert.equal(s.detalle, false);
-  assert.equal(s.datos.version, '2026-11-14.4');
+  assert.equal(s.datos.version, '2026-12-06');
   // «Entendido» la cierra y guarda la versión vista.
   s.entendido();
   s = await app.asentar();
   assert.equal(s.ventana, false);
-  assert.deepEqual(app.marcadas, ['2026-11-14.4']);
+  assert.deepEqual(app.marcadas, ['2026-12-06']);
   // En la misma sesión no vuelve a salir.
   s = await app.asentar();
   assert.equal(s.ventana, false);
   app.desmontar();
   // Al volver a abrir la app con esa versión vista, tampoco.
-  const otra = arrancar({ vista: { ok: true, version: '2026-11-14.4' } });
+  const otra = arrancar({ vista: { ok: true, version: '2026-12-06' } });
   assert.equal((await otra.asentar()).ventana, false);
   assert.deepEqual(otra.marcadas, []);
   otra.desmontar();
   // Con una versión nueva en la web, sí.
-  const mas = arrancar({ vista: { ok: true, version: '2026-11-14.4' }, cargar: async () => ({ datos: n.validarNovedadesProducto(nueva()), origen: 'web' }) });
+  const mas = arrancar({ vista: { ok: true, version: '2026-12-06' }, cargar: async () => ({ datos: n.validarNovedadesProducto(nueva()), origen: 'web' }) });
   s = await mas.asentar();
   assert.equal(s.ventana, true);
-  assert.equal(s.datos.version, '2026-11-20');
+  assert.equal(s.datos.version, '2026-12-20');
   mas.desmontar();
 });
 
@@ -489,14 +489,14 @@ test('novedades · «Ver en detalle» abre el detalle y cuenta como vista; desde
   s = await app.asentar();
   assert.equal(s.ventana, false);
   assert.equal(s.detalle, true);
-  assert.deepEqual(app.marcadas, ['2026-11-14.4']);
+  assert.deepEqual(app.marcadas, ['2026-12-06']);
   s.cerrarDetalle();
   s = await app.asentar();
   assert.equal(s.detalle, false);
   assert.equal(s.ventana, false, 'cerrar el detalle no vuelve a abrir la ventana');
   app.desmontar();
   // Desde Perfil, aunque ya se hayan visto, y antes de que salga sola.
-  const perfil = arrancar({ vista: { ok: true, version: '2026-11-14.4' } });
+  const perfil = arrancar({ vista: { ok: true, version: '2026-12-06' } });
   s = await perfil.asentar();
   s.verDetalle();
   s = await perfil.asentar();
@@ -588,7 +588,7 @@ test('novedades · sin red sale la copia incluida; un JSON malo de la web se ign
   const malo = copia(NOVEDADES_PRODUCTO); malo.version = '2026-12-01'; malo.resumen[0].texto = '<img src=x onerror=alert(1)>';
   const conMalo = arrancar({ cargar: () => n.cargarNovedadesProducto({ fetchImpl: async () => respuesta(JSON.stringify(malo)) }) });
   s = await conMalo.asentar();
-  assert.equal(s.datos.version, '2026-11-14.4', 'se queda con la copia incluida');
+  assert.equal(s.datos.version, '2026-12-06', 'se queda con la copia incluida');
   assert.ok(!JSON.stringify(s.datos).includes('onerror'));
   conMalo.desmontar();
 
@@ -638,7 +638,7 @@ test('novedades · la ventana: diálogo accesible con el título, los puntos (ic
   assert.equal(modal.props.statusBarTranslucent, true);
   const cabecera = nodos(arbol).find((x) => x?.props?.accessibilityRole === 'header');
   assert.deepEqual(textos(cabecera), ['Novedades de RWAdar']);
-  assert.ok(textos(arbol).includes('14 de noviembre de 2026'));
+  assert.ok(textos(arbol).includes('6 de diciembre de 2026'));
   for (const p of n.RESPALDO.resumen) {
     const punto = porId(arbol, `novedadPunto-${p.id}`);
     assert.ok(punto, `falta el punto ${p.id}`);
@@ -748,7 +748,7 @@ test('novedades · en inglés: el contenido sale de su «en» y los botones del 
     const ventana = pantalla('VentanaNovedades', { visible: true, datos: n.RESPALDO }).arbol;
     const v = textos(ventana);
     assert.ok(v.includes(n.RESPALDO.en.titulo));
-    assert.ok(v.includes('14 November 2026'));
+    assert.ok(v.includes('6 December 2026'));
     for (const p of n.RESPALDO.resumen) { assert.ok(v.includes(p.en.titulo), p.en.titulo); assert.ok(v.includes(p.en.texto), p.en.texto); }
     assert.ok(v.includes('See details') && v.includes('Got it'));
     assert.equal(porId(ventana, 'novedadesVerDetalle').props.accessibilityLabel, 'See details');
@@ -799,12 +799,19 @@ test('novedades · App: la ventana espera a Inicio sin nada encima, el detalle l
   assert.match(app, /<Inicio\s+refrescando=\{refrescando\}\s+onActualizar=\{refrescar\}\s+onDestino=\{irA\}\s+onPantalla=\{setPantallaInicio\}/);
   assert.ok(app.indexOf('const [pantallaInicio, setPantallaInicio] = useState(null);') < app.indexOf('useNovedadesRwadar('));
   const inicio = leer('componentes', 'Inicio.js');
-  assert.match(inicio, /irCalculadora = 0, onCalculadoraVista, onPantalla, cubierta = false,\n\}\) \{/);
+  assert.match(inicio, /irCalculadora = 0, onCalculadoraVista, onPantalla, cubierta = false,\n[\s\S]{0,160}cartel = null, extraCambios = null, paraTi = null,\n\}\) \{/);
   assert.match(inicio, /useEffect\(\(\) => \{ avisarPantalla\.current\?\.\(seccion\); \}, \[seccion\]\);/);
   assert.match(inicio, /useEffect\(\(\) => \(\) => \{ avisarPantalla\.current\?\.\(null\); \}, \[\]\);/);
   // El hook va antes de cualquier return (reglas de los hooks).
   assert.ok(app.indexOf('useNovedadesRwadar(') < app.indexOf('if (CUENTA_REMOTA_ACTIVA && (restaurandoAcceso'));
-  assert.match(app, /<VentanaNovedades visible=\{novedadesRwadar\.ventana\} datos=\{novedadesRwadar\.datos\}\s*onDetalle=\{novedadesRwadar\.verDetalle\} onEntendido=\{novedadesRwadar\.entendido\}\s*recordarAvisos=\{novedadesRwadar\.recordarAvisos\}\s*onActivarAvisos=\{\(\) => \{ novedadesRwadar\.activarAvisos\(\); irAAvisosPerfil\(\); \}\} \/>/);
+  // Desde el 06/12/2026 la ventana es una historia a pantalla completa (60/90 segundos):
+  // «Entendido» y cerrar cuentan como vista; «Ver en detalle» abre el detalle.
+  assert.match(app, /<Historia visible=\{Boolean\(novedadesRwadar\.ventana && historia\)\}/);
+  assert.match(app, /onCerrar=\{novedadesRwadar\.entendido\}/);
+  assert.match(app, /\{ etiqueta: 'Entendido', principal: true, onPress: novedadesRwadar\.entendido, testID: 'historiaEntendido' \}/);
+  assert.match(app, /\{ etiqueta: 'Ver en detalle', onPress: novedadesRwadar\.verDetalle, testID: 'historiaDetalle' \}/);
+  // Sin historia posible, la ventana de siempre.
+  assert.match(app, /<VentanaNovedades visible=\{novedadesRwadar\.ventana && !historia\} datos=\{novedadesRwadar\.datos\}\s*onDetalle=\{novedadesRwadar\.verDetalle\} onEntendido=\{novedadesRwadar\.entendido\}\s*recordarAvisos=\{novedadesRwadar\.recordarAvisos\}\s*onActivarAvisos=\{\(\) => \{ novedadesRwadar\.activarAvisos\(\); irAAvisosPerfil\(\); \}\} \/>/);
   // El recuadro «Activa los avisos»: con lo que enseña Perfil › Avisos (useAvisosNovedades); sin los avisos en la app, no sale.
   // Con las notificaciones sin cuenta activas en este móvil, también cuentan como activas (14/11/2026).
   assert.ok(llamada.includes("avisos: AVISOS_NOVEDADES_ACTIVOS ? estadoAvisosMovil(novedadesCuenta, { sinCuenta: sinCuentaActiva }) : 'apagados',"));
@@ -814,7 +821,7 @@ test('novedades · App: la ventana espera a Inicio sin nada encima, el detalle l
   assert.match(app, /onHistorial=\{\(\) => abrirEnlace\(URL_NOVEDADES\)\}/);
   // Perfil: «Novedades de RWAdar» abre el detalle en la app, con lo primero de la lista debajo.
   assert.match(app, /titulo="Novedades de RWAdar"\s*subtitulo=\{ultimaNovedad \|\| 'Lo último de la web y la app'\}\s*onPress=\{onNovedades\}/);
-  assert.match(app, /onNovedades=\{\(\) => \{ tacto\.abrir\(\); novedadesRwadar\.verDetalle\(\); \}\}/);
+  assert.match(app, /onNovedades=\{\(\) => \{ tacto\.abrir\(\); novedadesRwadar\.verHistoria\(\); \}\}/);
   assert.match(app, /ultimaNovedad=\{textosNovedades\(novedadesRwadar\.datos, idioma\)\.resumen\[0\]\?\.titulo \|\| ''\}/);
   // irAAvisosPerfil baja hasta Avisos en Perfil.
   assert.match(app, /const irAAvisosPerfil = \(\) => \{[\s\S]{0,200}setEnfocarAvisosPerfil\(true\);\s*setPestana\('perfil'\);/);

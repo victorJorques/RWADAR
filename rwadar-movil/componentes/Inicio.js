@@ -75,6 +75,8 @@ export default function Inicio({
   refrescando, onActualizar, onDestino, onExplicar, fuera = [], cambios = [], renderCambio,
   plataformas = [], ofertas = [], fechaCatalogo = null, onAbrirPlataforma, onAbrirOferta, onAbrirEnlace,
   onCambiosVistos, irCalculadora = 0, onCalculadoraVista, onPantalla, cubierta = false,
+  // 06/12/2026: lo nuevo de la portada lo pinta App (componentes/Experiencia.js).
+  cartel = null, extraCambios = null, paraTi = null,
 }) {
   const idioma = useIdioma();
   const t = textosInicio(idioma);
@@ -149,6 +151,9 @@ export default function Inicio({
       contentContainerStyle={e.cuerpo}
       refreshControl={<RefreshControl refreshing={refrescando} onRefresh={onActualizar} tintColor={C.senal} />}
     >
+      {/* 0 · Las novedades de RWAdar en 60/90 segundos, en grande (sus 14 primeros días). */}
+      {cartel}
+
       {/* 1 · Cabecera: cabe entera en la primera pantalla, con el botón a la vista. */}
       <View style={e.portada} onLayout={(ev) => { portadaY.current = ev.nativeEvent.layout.y; calcularFin(); }}>
         {/* El radar sin texto dentro y, al lado, la leyenda de los seis tipos
@@ -192,10 +197,15 @@ export default function Inicio({
           {cambios.map((c) => <View key={String(c.id)}>{renderCambio(c)}</View>)}
         </View>
       ) : null}
+      {/* Las ofertas con «Avísame si cambia» que han cambiado, con antes y ahora. */}
+      {extraCambios}
 
       {/* 2 · Ofertas: recién añadidas y Selección, sin duplicados. */}
       <RecienAnadidas ofertas={destacadas} seleccion={enSeleccion}
         onAbrirOferta={onAbrirOferta} onVerTodas={() => onDestino('ofertas')} />
+
+      {/* Para ti: «Pregunta a RWAdar», «Tu año en RWAdar» y tu nivel de la Academy. */}
+      {paraTi}
 
       {/* 3 · Mercado y noticias: la cotización y las 3 noticias principales; el
           gráfico entero y todas las noticias, en su pantalla. */}
