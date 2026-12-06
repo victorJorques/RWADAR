@@ -17,12 +17,12 @@ test('el artefacto sirve lectura pública de exportaciones y páginas generadas'
   const { fichasPublicadas } = require('./compilar.cjs');
   const unaOferta = '/' + fichasPublicadas().find(r => r.startsWith('ofertas/')).replace(/\.html$/, '/');
   for (const ruta of ['/', unaOferta, '/rwadar.csv', '/assets/catalogo-publico-20261022.js']) {
-    const response = await worker.fetch(new Request('https://rwadar.pages.dev' + ruta), assets, ctx);
+    const response = await worker.fetch(new Request('https://rwadar.app' + ruta), assets, ctx);
     assert.equal(response.status, 200, ruta);
     assert.equal(response.headers.get('x-frame-options'), 'DENY');
     assert.equal(response.headers.get('x-robots-tag'), null, ruta);
   }
-  const publico = await worker.fetch(new Request('https://rwadar.pages.dev/acceso'), assets, ctx);
+  const publico = await worker.fetch(new Request('https://rwadar.app/acceso'), assets, ctx);
   assert.equal(publico.status, 200);
   assert.match(publico.headers.get('content-security-policy'), /frame-ancestors 'none'/);
   assert.equal(servidos, 5);
@@ -43,7 +43,7 @@ test('el worker compilado solo exporta funciones con nombre, además de default'
     const modulo = await import('data:text/javascript;base64,' + Buffer.from(construirWorker(undefined, opciones)).toString('base64') + '#' + marca);
     const conNombre = Object.keys(modulo).filter(nombre => nombre !== 'default');
     assert.deepEqual(conNombre.filter(nombre => typeof modulo[nombre] !== 'function'), [], marca + ': exportaciones que no son funciones');
-    assert.deepEqual(conNombre.sort(), ['crearAccesoServidor', 'crearCarteraServidor', 'crearTokenizacionDirectoServidor', 'crearTokenizacionServidor', 'retornoSeguro'], marca);
+    assert.deepEqual(conNombre.sort(), ['crearAccesoServidor', 'crearCarteraServidor', 'crearTokenizacionDirectoServidor', 'crearTokenizacionServidor', 'mudanzaDominio', 'retornoSeguro'], marca);
     assert.equal(typeof modulo.default?.fetch, 'function', marca);
   }
 });
@@ -124,10 +124,10 @@ test('la salida compilada permite recursos legales y lectura del catálogo', asy
   const env = { ASSETS: { fetch: async () => { llamadas++; return new Response('legal'); } } };
   for (const ruta of ['/assets/analitica-20260927.123456789abc.js', '/assets/idioma-web-20261022.123456789abc.js',
     '/assets/privacidad-20260820.123456789abc.css', '/assets/fuentes/geist-normal-6ab67a4f11f1.woff2', '/sw.js']) {
-    assert.equal((await worker.fetch(new Request('https://rwadar.pages.dev' + ruta), env, { waitUntil() {} })).status, 200);
+    assert.equal((await worker.fetch(new Request('https://rwadar.app' + ruta), env, { waitUntil() {} })).status, 200);
   }
   assert.equal(llamadas, 5);
-  assert.equal((await worker.fetch(new Request('https://rwadar.pages.dev/assets/catalogo-publico-20261022.123456789abc.js'), env, { waitUntil() {} })).status, 200);
+  assert.equal((await worker.fetch(new Request('https://rwadar.app/assets/catalogo-publico-20261022.123456789abc.js'), env, { waitUntil() {} })).status, 200);
   assert.equal(llamadas, 6);
 });
 
@@ -141,7 +141,7 @@ test('la salida compilada conserva la CSP estricta del intercambio nativo y no r
     worker = (await import('data:text/javascript;base64,' + Buffer.from(construirWorker()).toString('base64') + '#intercambio')).default;
   } finally { globalThis.fetch = original; }
   const token = 'eyJ0ZXN0.e30.ZmlybWE';
-  const response = await worker.fetch(new Request('https://rwadar.pages.dev/api/acceso/tutorial',
+  const response = await worker.fetch(new Request('https://rwadar.app/api/acceso/tutorial',
     { headers: { Authorization: 'Bearer ' + token } }), {}, { waitUntil() {} });
   assert.equal(response.status, 200);
   assert.equal(response.headers.get('content-security-policy'), "default-src 'none'; script-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'");
@@ -172,7 +172,7 @@ function assetsDePrueba(cabeceras = {}) {
     return new Response('contenido', { status: 200, headers: cabeceras });
   } } } };
 }
-const BASE_WEB = 'https://rwadar.pages.dev';
+const BASE_WEB = 'https://rwadar.app';
 const CTX = { waitUntil() {} };
 async function compilar(fichas, marca) {
   return (await import('data:text/javascript;base64,' + Buffer.from(construirWorker(undefined, { fichas })).toString('base64') + '#' + marca)).default;

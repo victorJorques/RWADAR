@@ -22,12 +22,12 @@ self.addEventListener('activate', event => {
 /* --- notificaciones ------------------------------------------------
    Carga (JSON, UTF-8): {"v":1,"titulo":"…","texto":"…","url":"https://rwadar.pages.dev/…","etiqueta":"rwadar-<id>"}.
    Lo que no cumple se sustituye por un texto propio; un enlace solo se
-   abre si es de rwadar.pages.dev o de este mismo origen. */
+   abre si es de rwadar.app, de rwadar.pages.dev o de este mismo origen. */
 /* Sin «badge»: Chrome en Android usa esa imagen como icono pequeño de la barra
    de estado y solo pinta su silueta; con un icono opaco sale un cuadrado
    blanco. Sin ella, el navegador pone la suya. */
 const ICONO = '/icono-192.png';
-const ORIGENES_PROPIOS = ['https://rwadar.pages.dev'];
+const ORIGENES_PROPIOS = ['https://rwadar.app', 'https://rwadar.pages.dev'];
 const SIN_CONTROL = /[\u0000-\u001f\u007f-\u009f\u2028\u2029]/g;
 function textoSeguro(valor, maximo) {
   if (typeof valor !== 'string') return '';

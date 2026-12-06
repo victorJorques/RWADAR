@@ -100,9 +100,9 @@ paso('la página queda pendiente: nadie la enlaza y su dirección lleva a Inicio
   && /^\/para-empresas\s+\/\s+302$/m.test(redirecciones));
 
 paso('canonical y ruta limpia se conservan, pero la página no es indexable ni está en sitemap',
-  pagina.includes('href="https://rwadar.pages.dev/para-empresas"')
+  pagina.includes('href="https://rwadar.app/para-empresas"')
   && /<meta name="robots" content="noindex,nofollow">/.test(pagina)
-  && !sitemap.includes('<loc>https://rwadar.pages.dev/para-empresas</loc>')
+  && !sitemap.includes('<loc>https://rwadar.app/para-empresas</loc>')
   && /^\/para-empresas\r?\n\s+Cache-Control:\s*public, max-age=0, must-revalidate\r?\n\s+X-Robots-Tag:\s*noindex, nofollow$/m.test(cabeceras)
   && /^\/para-empresas\.html\r?\n\s+Cache-Control:\s*public, max-age=0, must-revalidate\r?\n\s+X-Robots-Tag:\s*noindex, nofollow$/m.test(cabeceras));
 
@@ -128,7 +128,7 @@ paso('privacidad cubre de forma específica y conservadora las consultas B2B',
 paso('publica instrucciones de reporte de seguridad y security.txt no revela el repo privado',
   /id="reporte-seguridad"/.test(privacidad)
   && privacidad.includes('href="/.well-known/security.txt"')
-  && securityTxt.includes('Policy: https://rwadar.pages.dev/privacidad#reporte-seguridad')
+  && securityTxt.includes('Policy: https://rwadar.app/privacidad#reporte-seguridad')
   && !/github\.com/i.test(securityTxt));
 
 paso('el árbol publicable y el servidor local incluyen la página de forma explícita',

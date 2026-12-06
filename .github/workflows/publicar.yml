@@ -110,7 +110,7 @@ jobs:
       - name: Comprobar la web publicada
         run: |
           if [ "${{ inputs.destino }}" = "produccion" ]; then
-            URL=https://rwadar.pages.dev
+            URL=https://rwadar.app
           else
             URL=https://revision.rwadar.pages.dev
           fi

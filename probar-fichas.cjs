@@ -133,7 +133,7 @@ for(const [nombre,contenido] of salidas){
   if(!nombre.endsWith('.html')) continue;
   verificar(nombre+' tiene canonical propio, un h1 y metadatos sin venta',()=>{
     const ruta='/'+nombre.slice(0,-5);
-    assert(contenido.includes('<link rel="canonical" href="https://rwadar.pages.dev'+ruta+'">'));
+    assert(contenido.includes('<link rel="canonical" href="https://rwadar.app'+ruta+'">'));
     const titulos=[...contenido.matchAll(/<h1\b([^>]*)>/g)];
     assert.equal(titulos.length,1);
     if(contenido.includes('data-ficha-consulta')){
@@ -151,7 +151,7 @@ for(const [nombre,contenido] of salidas){
       const ld=JSON.parse(match[2]);
       assert.equal(ld['@type'],'WebPage');
       assert(!/"@type":"(?:Offer|Product|AggregateRating)"|"price"/.test(match[2]));
-      assert.equal(ld.url,'https://rwadar.pages.dev'+ruta);
+      assert.equal(ld.url,'https://rwadar.app'+ruta);
     }
     assert(!/https?:\/\/claude\.ai/.test(contenido));
   });
@@ -326,7 +326,7 @@ verificar('RSS enlaza noticias estables y el sitemap contiene todas las fichas',
   assert(rss.startsWith('<?xml'));assert(rss.includes('<rss version="2.0">'));
   const guids=[...rss.matchAll(/<guid isPermaLink="true">(.*?)<\/guid>/g)].map(m=>m[1]);
   assert(guids.length>=3);assert.equal(guids.length,new Set(guids).size);
-  for(const p of permitidas.filter(n=>n.endsWith('.html')))assert(mapa.includes('<loc>https://rwadar.pages.dev/'+p.slice(0,-5)+'</loc>'));
+  for(const p of permitidas.filter(n=>n.endsWith('.html')))assert(mapa.includes('<loc>https://rwadar.app/'+p.slice(0,-5)+'</loc>'));
 });
 // Remates 04/11/2026 (QA n.º 17): «Qué se adquiere» sale una sola vez en la ficha fija,
 // en su fila y con punto final, y ya no al final del párrafo inicial.

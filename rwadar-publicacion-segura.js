@@ -8,7 +8,7 @@ const PAGINAS_FICHAS = require('./rwadar-fichas-manifiesto');
 
 const SUPABASE_AUTH = 'https://exgpmjpaaebyoolpwced.supabase.co/auth/v1';
 const CLAVE_PUBLICA = 'sb_publishable_IjVAwxotgiimcVqI3Nnn3Q_dk7UOB5n';
-const ORIGEN_PUBLICO = 'https://rwadar.pages.dev';
+const ORIGEN_PUBLICO = 'https://rwadar.app';
 const ORIGEN_LEGADO = 'https://rwadar.netlify.app';
 const PROYECTO_CLOUDFLARE = 'rwadar';
 const VERSION_MANIFIESTO_RELANZAMIENTO = 3;
@@ -155,6 +155,8 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'acceso.html',
   // Baja de los avisos de novedades sin cuenta (contrato del 05/11/2026).
   'baja.html',
+  // Página puente de la mudanza a rwadar.app (06/12/2026): la sirve el servidor (mudanzaDominio).
+  'traslado.js',
   ...PAGINAS_ACADEMY,
   ...PAGINAS_SECCIONES,
   ...PAGINAS_FICHAS,

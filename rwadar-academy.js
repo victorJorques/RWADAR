@@ -33,7 +33,7 @@ const APRENDE_WEB = path.join(RAIZ, 'rwadar-site', 'aprende', 'index.html');
 const SITEMAP = path.join(RAIZ, 'rwadar-site', 'sitemap.xml');
 const DATOS_APP = path.join(RAIZ, 'rwadar-movil', 'lib', 'academy-contenido.js');
 
-const ORIGEN = 'https://rwadar.pages.dev';
+const ORIGEN = 'https://rwadar.app';
 const CSS = '/assets/academy-20261002.css';
 const JS = '/assets/academy-20261002.js';
 /* Candado del índice y del bloque de la portada (petición de Víctor del

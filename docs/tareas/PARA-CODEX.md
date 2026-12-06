@@ -6,6 +6,47 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 6 de diciembre de 2026 (77) · Claude · La web pasa a rwadar.app · PREPARADO (falta conectar el dominio en Cloudflare)
+
+- **Orden de Víctor:** «Ya he pagado el dominio, actualiza la dirección de RWAdar» y «haz tú el cambio de todo, que quede
+  profesional». `rwadar.app` registrado en Cloudflare el 06/12/2026 a las 18:27 UTC.
+- **Dirección pública = `https://rwadar.app`:** canónicas, og:, JSON-LD, mapa del sitio, robots, RSS, security.txt,
+  botones de compartir, QR y tarjeta (`rwadar-qr/`), fuentes de Aprende y enlaces de la Academy de la app.
+  Constantes: `ORIGEN` de `rwadar-fichas.js` y `rwadar-academy.js`, `ORIGEN_PUBLICO` de `rwadar-publicacion-segura.js`,
+  `ORIGEN` de `assets/compartir-20261201.js`. Analítica, Ficha clara de Cartagena (MODO) y `sw.js` aceptan las dos.
+- **Mudanza** (`mudanzaDominio` en `rwadar-acceso/servidor.mjs`, primera cosa del worker; `rwadar-site/traslado.js`):
+  una página de `rwadar.pages.dev` abierta en el navegador da una página puente (200, canónica a `rwadar.app`, sin JS un
+  refresco) que lleva a la misma ruta en `rwadar.app` con favoritos, idioma, país, avisos leídos y Academy, por
+  `/traslado#d=…` (el fragmento no llega a ningún servidor). Nunca la sesión ni la marca de las notificaciones.
+  **Se quedan en `rwadar.pages.dev`:** `/api/*`, `/datos/*`, archivos con extensión (sw.js, imágenes…), `.well-known`,
+  peticiones que no son de página, la WebView de la app (`; wv)`), la web instalada en la pantalla de inicio (cookie
+  `rwadar-quedarse`, la pone traslado.js) y las vistas previas. Supabase sigue mandando los correos y los avisos a
+  `rwadar.pages.dev` (la migración que obliga a que el enlace de un aviso sea de pages.dev no se toca): llegan bien
+  por la página puente.
+- **Comprobaciones:** «Publicar web» comprueba producción en `https://rwadar.app` y, además, que la dirección antigua da
+  la puente, sirve `traslado.js` y los datos de la app y respeta `rwadar-quedarse`. El vigilante mira `rwadar.app`.
+  Prueba nueva `rwadar-acceso/mudanza.test.mjs` (7). Prueba en Chromium con las dos direcciones simuladas: de
+  `rwadar.pages.dev/ofertas/spiko?via=enlace#condiciones` a la misma en `rwadar.app`, favoritos sumados, idioma
+  conservado y la marca de notificaciones sin viajar; un enlace de correo con `#access_token` llega con su fragmento.
+- **Pruebas:** web, acceso 399/399, app 710/710, herramientas, QR y `.github` 132/132 en verde.
+- **Falta (Víctor):** Cloudflare › Workers & Pages › rwadar › Custom domains › `rwadar.app` y `www.rwadar.app`. **No
+  unir ni publicar antes**: la puente mandaría a la gente a un dominio que aún no responde. Después: PR, CI, «Publicar
+  web» revisión y producción, comprobación en vivo y aviso de novedad.
+- **Pendiente para más adelante:** la app (OTA) sigue leyendo de `rwadar.pages.dev` (funciona; cambiarlo no aporta nada
+  al usuario); los avisos y correos, también.
+- **`www.rwadar.app`:** el worker lo manda con 301 a `rwadar.app` (misma ruta y consulta).
+
+## 6 de diciembre de 2026 (76) · Claude · Guía del dominio y de las cuentas de Google Play y Apple · SOLO DOCUMENTO
+
+- **Orden de Víctor:** «vamos a hacer lo del dominio y cuentas de creador Play Store y Apple Store, dímelo para tontos».
+- **Nuevo:** `docs/tareas/DOMINIO-Y-TIENDAS-PASOS.md`, con los enlaces y lo que hace Víctor (pagar, DNI) y lo que hace
+  Claude después de cada «hecho».
+- **Comprobado hoy:** `rwadar.app` libre (RDAP 404); `rwadar.com` de un tercero desde el 04/09/2026. Sin respuesta de
+  Apple ni Google en el Gmail personal de Víctor (falta mirar `rwadares@gmail.com`).
+- **Ojo:** Google pide a las cuentas personales nuevas verificar un Android físico con la app Play Console, y Víctor usa
+  iPhone: necesita uno prestado. Además, 12 probadores durante 14 días antes de producción.
+- Nada pagado, creado ni publicado.
+
 ## 6 de diciembre de 2026 (75) · Claude · La OTA vuelve a salir sin el paso temporal del lockfile · ENVIADA
 
 - **Orden de Víctor:** «Como que no recibe los cambios? Actualiza la app apáñate y la web» (la web ya estaba publicada).

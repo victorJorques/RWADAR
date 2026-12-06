@@ -57,7 +57,7 @@ test('la app trae las nueve lecciones y solo el texto completo de las publicadas
   assert.equal(publicadas.length, 9);
   assert.deepEqual(publicadas.map((l) => l.modulo), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
   for (const l of contenido.LECCIONES) {
-    assert.match(l.url, /^https:\/\/rwadar\.pages\.dev\/academy\/[a-z0-9-]+$/);
+    assert.match(l.url, /^https:\/\/rwadar\.app\/academy\/[a-z0-9-]+$/);
     if (l.publicado) {
       assert.equal(l.tldr.length, 3, l.slug);
       assert.ok(l.cuerpo.length > 10, l.slug);
@@ -96,7 +96,7 @@ test('cada botón de una lección lleva al radar, a la web o a «Próximamente»
     const destino = contenido.DESTINOS[clave];
     assert.ok(destino, `destino desconocido: ${clave}`);
     if (destino.estado === 'proximamente') assert.equal(destino.app, undefined, clave);
-    else if (destino.app === 'web') assert.match(destino.url, /^https:\/\/rwadar\.pages\.dev\/#[a-z]+$/, clave);
+    else if (destino.app === 'web') assert.match(destino.url, /^https:\/\/rwadar\.app\/#[a-z]+$/, clave);
     else assert.equal(destino.app, 'radar', clave);
   }
   assert.equal(contenido.DESTINOS['evaluador-viabilidad'].estado, 'proximamente');

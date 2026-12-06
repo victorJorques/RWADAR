@@ -178,7 +178,7 @@
   const privado = navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true;
   /* «real» en la web publicada (o con ?medir=real para probar contra un
      despliegue de revisión); en local, «vista previa». */
-  const MODO = (location.hostname === 'rwadar.pages.dev' || /\.rwadar\.pages\.dev$/.test(location.hostname)
+  const MODO = (location.hostname === 'rwadar.app' || location.hostname === 'rwadar.pages.dev' || /\.rwadar\.pages\.dev$/.test(location.hostname)
     || new URLSearchParams(location.search).get('medir') === 'real') ? 'real' : 'vista previa';
   const slug = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 24);
   /* Del evento de la página a lo que guarda la base (lista cerrada de la 40). */

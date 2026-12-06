@@ -48,8 +48,8 @@ riesgos.
 > con cada proveedor. Un activo tokenizado conserva sus riesgos.
 
 **Soporte:** rwadares@gmail.com
-**Web:** https://rwadar.pages.dev
-**Privacidad:** https://rwadar.pages.dev/privacidad
+**Web:** https://rwadar.app
+**Privacidad:** https://rwadar.app/privacidad
 
 ## Sobre los anuncios
 

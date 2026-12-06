@@ -1,10 +1,10 @@
 # RWAdar · código QR de entrada
 
-El código lleva a **https://rwadar.pages.dev**, que es la web pública y
+El código lleva a **https://rwadar.app**, que es la web pública y
 funciona igual en el móvil. *No* lleva a ninguna tienda de apps: la app de
 Android está publicada en GitHub (`RWAdar-downloads`), y desde la web se
 llega a ella con el enlace `/android`
-(https://rwadar.pages.dev/android). Todavía no está en Google Play ni en
+(https://rwadar.app/android). Todavía no está en Google Play ni en
 la App Store: las cuentas de desarrollador siguen pendientes
 (`docs/INTERNO.md` → «Lo que falta, por orden», punto «Tiendas»).
 Cuando la app esté en una de las tiendas, se regenera apuntando allí:
@@ -32,7 +32,7 @@ web, usa el PNG.
 ## Rehacerlo
 
 ```bash
-node rwadar-qr/hacer-qr.js            # los tres archivos, a rwadar.pages.dev
+node rwadar-qr/hacer-qr.js            # los tres archivos, a rwadar.app
 node rwadar-qr/hacer-qr.js https://…  # a otra dirección
 node rwadar-qr/comprobar-qr.js        # comprueba que se lee
 ```
@@ -72,7 +72,7 @@ Va a **nivel H**, el más protegido: aguanta que se estropee hasta el 30 %
 del dibujo y se sigue leyendo. Es el nivel que hay que usar en algo que se
 va a imprimir, doblar, fotocopiar o fotografiar de lado desde una pantalla.
 
-Para `https://rwadar.pages.dev` salen 29×29 módulos (versión 3) más los
+Para `https://rwadar.app` salen 29×29 módulos (versión 3) más los
 4 módulos de margen claro que exige la norma — sin ese margen el lector no
 encuentra dónde empieza el código, y es el fallo más común al recortar un
 QR de un diseño.

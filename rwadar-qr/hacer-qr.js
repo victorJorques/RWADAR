@@ -1,7 +1,7 @@
 /* =====================================================================
    RWAdar · genera el código QR de entrada
    ---------------------------------------------------------------------
-       node rwadar-qr/hacer-qr.js                     # a rwadar.pages.dev
+       node rwadar-qr/hacer-qr.js                     # a rwadar.app
        node rwadar-qr/hacer-qr.js https://otra.cosa   # a donde le digas
 
    Escribe tres archivos junto a este:
@@ -26,7 +26,7 @@
 const fs = require('fs'), path = require('path'), zlib = require('zlib');
 const { codificar } = require('./codigo-qr.js');
 
-const DESTINO = process.argv[2] || 'https://rwadar.pages.dev';
+const DESTINO = process.argv[2] || 'https://rwadar.app';
 const DESTINO_URL = new URL(DESTINO);
 if (DESTINO_URL.protocol !== 'https:' || DESTINO_URL.username || DESTINO_URL.password ||
     DESTINO_URL.port || DESTINO_URL.pathname !== '/' || DESTINO_URL.search || DESTINO_URL.hash) {

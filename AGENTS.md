@@ -1,7 +1,8 @@
 # RWAdar · instrucciones para agentes (Codex, Claude y otros)
 
-RWAdar está **publicado**: la web en `https://rwadar.pages.dev` y la app de
-Android en GitHub (`RWAdar-downloads`). El repositorio es público desde el
+RWAdar está **publicado**: la web en `https://rwadar.app` (desde el 06/12/2026;
+`rwadar.pages.dev` lleva allí a quien abre una página, y sigue sirviendo a la app,
+sus datos, la API y las notificaciones) y la app de Android en GitHub (`RWAdar-downloads`). El repositorio es público desde el
 21/11/2026 (decisión de Víctor); las claves siguen en los secretos de GitHub y
 nunca en Git.
 
