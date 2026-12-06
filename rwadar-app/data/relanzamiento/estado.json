@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Textos base de Shard, NexBridge y Luxivana corregidos (migración 43) y sincronizados; catálogo 2026-12-06 sin cambios",
+  "nota": "Mudanza de la web a rwadar.app (PR #319): dirección pública rwadar.app en canónicas, mapa del sitio, compartir y QR; página puente desde rwadar.pages.dev con favoritos e idioma; www a rwadar.app; la app, la API, los datos y las notificaciones siguen en rwadar.pages.dev.",
   "revisionAprobada": {
-    "commit": "64892c6952ce9f1c4ebd4043e672ec817da83436",
-    "contenidoSha256": "sha256:a67b00e8123c4e1649fc2ef5154833cecccef172ed7f3843ca485494f6597409",
+    "commit": "9a61c63632d9c720f39e07ca693be9d73eedcba8",
+    "contenidoSha256": "sha256:e9ad41d4bc805460503e0f72fdc681caa352cf2a989744c523ba81605a94a100",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
