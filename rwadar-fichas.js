@@ -159,8 +159,11 @@ function fuentes(lista) {
 const { html: compartirHtmlComun } = require('./rwadar-site/assets/compartir-20261201.js');
 const compartirHtml = (url, titulo) => compartirHtmlComun({ url, titulo });
 
-function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',organizacion,oferta,seccion}) {
-  const tituloPestana = (titulo.length > 55 ? titulo.slice(0,54).trimEnd() + '…' : titulo) + ' · RWAdar';
+function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',organizacion,oferta,seccion,tituloBuscador}) {
+  /* tituloBuscador: el <title> pensado para lo que la gente busca (06/12/2026);
+     el h1, og:title y JSON-LD siguen con el título de la ficha. */
+  const base = tituloBuscador && tituloBuscador.length <= 55 ? tituloBuscador : titulo;
+  const tituloPestana = (base.length > 55 ? base.slice(0,54).trimEnd() + '…' : base) + ' · RWAdar';
   const descripcionMeta = descripcion.replace(/\s+/g,' ').slice(0,159);
   // n.º 12: las consultas técnicas no se enlazan; su fecha es la de la consulta.
   const refsFuente = (oferta && oferta.documentacion && oferta.documentacion.referencias) || [];
@@ -361,7 +364,8 @@ function paginaPlataforma(p,catalogo) {
     '<section><h2>Fuentes y fechas</h2><p>Revisión editorial: '+esc(corta(v.verificadoEl || p.ver))+'. Cada fuente mantiene su propia fecha de consulta.</p>'+fuentes([...(v.estadoOperativo?.fuentes || []),...(v.alertasCriticas || []).flatMap(a=>a.fuentes || [])])+'</section>'+
     '<section><h2>Ofertas de esta plataforma en RWAdar</h2>'+(asociadas.length ? '<ul'+ORIGINAL+'>'+asociadas.map(o=>'<li><a href="'+rutaOferta(o)+'">'+esc(o.titulo)+'</a></li>').join('')+'</ul>' : '<p>Todavía no tenemos fichas de ofertas concretas de esta plataforma. Eso no quiere decir que no tenga productos.</p>')+'</section>'+
     '<p><a class="boton" href="'+esc(enlace(p.web))+'" target="_blank" rel="noopener noreferrer">Ir a la web de '+esc(p.n)+' ↗</a></p>';
-  return pagina({titulo:p.n,descripcion:p.nota,ruta:rutaPlataforma(p),contenido,revision:v.verificadoEl || p.ver,organizacion:{nombre:p.n,url:p.web},seccion:SECCION_PLATAFORMAS});
+  return pagina({titulo:p.n,descripcion:p.nota,ruta:rutaPlataforma(p),contenido,revision:v.verificadoEl || p.ver,organizacion:{nombre:p.n,url:p.web},seccion:SECCION_PLATAFORMAS,
+    tituloBuscador:p.n+': qué es, supervisión y riesgos'});
 }
 
 function novedades(catalogo) {
@@ -390,24 +394,24 @@ function agrupar(lista, clave) {
 }
 function indiceOfertas(c) {
   const grupos = agrupar(c.ofertas,o=>o.categoria);
-  const contenido = '<p class="intro">Las '+c.ofertas.length+' ofertas del catálogo de RWAdar, por tipo de activo. Cada ficha dice quién la ofrece, qué se adquiere, cómo se recupera el dinero y de dónde sale cada dato.</p>'+
+  const contenido = '<p class="intro">Las '+c.ofertas.length+' ofertas RWA (activos del mundo real tokenizados) del catálogo de RWAdar, por tipo de activo. Cada ficha dice quién la ofrece, qué se adquiere, cómo se recupera el dinero y de dónde sale cada dato.</p>'+
     '<p>Que una oferta esté aquí no significa que siga abierta ni que puedas contratarla desde tu país: compruébalo en su ficha y en la fuente. Para filtrar por país, tipo o estado, usa <a href="/#emisiones">el buscador de ofertas</a>.</p>'+
     grupos.map(([cat,l])=>'<section><h2>'+esc(cat)+' ('+l.length+')</h2><ul>'+l.slice().sort((a,b)=>porNombre(a.titulo,b.titulo))
       .map(o=>'<li><a href="'+rutaOferta(o)+'"'+ORIGINAL+'>'+esc(o.titulo)+'</a> · <span'+ORIGINAL+'>'+esc(o.plataformaNombre)+'</span></li>').join('')+'</ul></section>').join('')+
     '<p>Revisión del catálogo: <time datetime="'+esc(c.revision)+'">'+esc(corta(c.revision))+'</time>. También están <a href="/plataformas/">todas las plataformas</a>.</p>';
-  return pagina({titulo:'Todas las ofertas tokenizadas',descripcion:'Las '+c.ofertas.length+' ofertas tokenizadas que sigue RWAdar, por tipo de activo: inmobiliario, tesoro y fondos, crédito, acciones y más, cada una con su ficha y sus fuentes.',
+  return pagina({titulo:'Ofertas RWA: todas las ofertas tokenizadas',descripcion:'Las '+c.ofertas.length+' ofertas RWA (activos reales tokenizados) que sigue RWAdar, por tipo: inmobiliario, tesoro y fondos, crédito, acciones y más, con su ficha y sus fuentes.',
     ruta:'/ofertas/',contenido,revision:c.revision});
 }
 function indicePlataformas(c) {
   const grupos = agrupar(c.plataformas,p=>p.cat);
-  const contenido = '<p class="intro">Las '+c.plataformas.length+' plataformas de tokenización que sigue RWAdar, por tipo de activo. Cada ficha dice quién está detrás, qué supervisión consta y quién puede acceder, con sus fuentes.</p>'+
+  const contenido = '<p class="intro">Las '+c.plataformas.length+' plataformas de tokenización de RWA (activos del mundo real) que sigue RWAdar, por tipo de activo. Cada ficha dice quién está detrás, qué supervisión consta y quién puede acceder, con sus fuentes.</p>'+
     '<p>Que una plataforma esté en el radar no es una recomendación ni confirma que puedas usarla desde tu país. Para buscar y filtrar, usa <a href="/#tool">el radar de plataformas</a>.</p>'+
     grupos.map(([cat,l])=>'<section><h2>'+esc(cat)+' ('+l.length+')</h2><ul>'+l.slice().sort((a,b)=>porNombre(a.n,b.n))
       .map(p=>'<li><a href="'+rutaPlataforma(p)+'"'+ORIGINAL+'>'+esc(p.n)+'</a>'+(p.tipo ? ' · <span'+ORIGINAL+'>'+esc(p.tipo)+'</span>' : '')+'</li>').join('')+'</ul></section>').join('')+
     (c.fuera.length ? '<section id="descartadas"><h2>Descartadas ('+c.fuera.length+')</h2><p>Plataformas que hemos sacado del radar, con el motivo y su fuente.</p><ul>'+
       c.fuera.slice().sort((a,b)=>porNombre(a.n,b.n)).map(f=>'<li><a href="/fuera-del-radar/'+slug(f.n)+'"'+ORIGINAL+'>'+esc(f.n)+'</a></li>').join('')+'</ul></section>' : '')+
     '<p>Revisión del catálogo: <time datetime="'+esc(c.revision)+'">'+esc(corta(c.revision))+'</time>. También están <a href="/ofertas/">todas las ofertas</a>.</p>';
-  return pagina({titulo:'Todas las plataformas de tokenización',descripcion:'Las '+c.plataformas.length+' plataformas de tokenización de activos reales que sigue RWAdar, por tipo de activo, cada una con su ficha, su supervisión y sus fuentes.',
+  return pagina({titulo:'Plataformas RWA de tokenización',descripcion:'Las '+c.plataformas.length+' plataformas RWA de tokenización de activos reales que sigue RWAdar, por tipo de activo, cada una con su supervisión, sus riesgos y sus fuentes.',
     ruta:'/plataformas/',contenido,revision:c.revision});
 }
 
