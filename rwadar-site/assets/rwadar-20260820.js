@@ -2321,6 +2321,8 @@ function pintarInicio(){
  pon('relNuevasLista',destacadas.map((o,i)=>tarjetaInicioHtml(o,i,enSeleccion)).join(''));
  diferirFotosInicio();
  if(relatoInicio)relatoInicio.repintar();
+ const pendiente=typeof panel.querySelector==='function'&&panel.querySelector('[data-inicio-pendiente]');
+ if(pendiente)pendiente.removeAttribute('data-inicio-pendiente');
 }
 /* Plataformas en el móvil: el radar grande vive en Inicio; en Buscar se
    pliega para que la galería se vea antes, y se despliega con un toque. */

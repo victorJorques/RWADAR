@@ -134,7 +134,8 @@ function validarRutasCatalogo(catalogo, paginasPermitidas = permitidas) {
   assert(Array.isArray(paginasPermitidas) && new Set(paginasPermitidas).size===paginasPermitidas.length &&
     paginasPermitidas.every(n=>/^(?:(?:ofertas|plataformas|fuera-del-radar)\/[a-z0-9]+(?:-[a-z0-9]+)*\.html|(?:metodologia|cambios)\.html|novedades\.xml)$/.test(n)),
     'Manifiesto cerrado de rutas no válido');
-  const rutas = ['cambios.html','metodologia.html','novedades.xml',
+  assert(![...catalogo.ofertas,...catalogo.plataformas].some(x=>x.slug==='index'),'«index» está reservado para los índices');
+  const rutas = ['cambios.html','metodologia.html','novedades.xml','ofertas/index.html','plataformas/index.html',
     ...catalogo.plataformas.map(p=>'plataformas/'+p.slug+'.html'),
     ...catalogo.ofertas.map(o=>'ofertas/'+o.slug+'.html'),
     ...catalogo.fuera.map(f=>'fuera-del-radar/'+slug(f.n)+'.html')];
@@ -158,7 +159,7 @@ function fuentes(lista) {
 const { html: compartirHtmlComun } = require('./rwadar-site/assets/compartir-20261201.js');
 const compartirHtml = (url, titulo) => compartirHtmlComun({ url, titulo });
 
-function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',organizacion,oferta}) {
+function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',organizacion,oferta,seccion}) {
   const tituloPestana = (titulo.length > 55 ? titulo.slice(0,54).trimEnd() + '…' : titulo) + ' · RWAdar';
   const descripcionMeta = descripcion.replace(/\s+/g,' ').slice(0,159);
   // n.º 12: las consultas técnicas no se enlazan; su fecha es la de la consulta.
@@ -172,7 +173,8 @@ function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',org
       ...(enlace(organizacion.url) ? {url:enlace(organizacion.url)} : {})}} : {}),
     breadcrumb:{'@type':'BreadcrumbList',itemListElement:[
       {'@type':'ListItem',position:1,name:'Inicio',item:ORIGEN+'/'},
-      {'@type':'ListItem',position:2,name:titulo,item:ORIGEN+ruta}]}};
+      ...(seccion ? [{'@type':'ListItem',position:2,name:seccion.nombre,item:ORIGEN+seccion.ruta}] : []),
+      {'@type':'ListItem',position:seccion ? 3 : 2,name:titulo,item:ORIGEN+ruta}]}};
   return '<!doctype html>\n<html lang="es"><head><meta charset="utf-8">\n' +
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' +
     '<title>'+esc(tituloPestana)+'</title><meta name="description" content="'+esc(descripcionMeta)+'">\n' +
@@ -190,7 +192,7 @@ function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',org
     (oferta ? '<script src="/'+JS+'" defer></script>\n' : '') +
     '</head><body><a class="saltar" href="#contenido">Saltar al contenido</a><header class="cabecera"><a class="marca" href="/" aria-label="RWAdar · Inicio"><img class="marca-radar-img" src="/assets/marca-radar-20261201.svg" width="30" height="30" alt="">RWA<span>dar</span></a>' +
     '<nav aria-label="Principal"><a href="/#emisiones" data-volver="ofertas">Ofertas</a><a href="/#tool">Plataformas</a><a href="/academy/">Academy</a><a href="/cambios">Novedades</a></nav></header>' +
-    '<div data-selector-idioma></div><main id="contenido"'+(organizacion ? ' data-ficha-consulta' : ' data-idioma-documental="es"')+(oferta ? ' data-oferta="'+esc(json(oferta))+'"' : '')+'><p class="migas"><a href="/">Inicio</a> / <span'+ORIGINAL+'>'+esc(titulo)+'</span></p>' +
+    '<div data-selector-idioma></div><main id="contenido"'+(organizacion ? ' data-ficha-consulta' : ' data-idioma-documental="es"')+(oferta ? ' data-oferta="'+esc(json(oferta))+'"' : '')+'><p class="migas"><a href="/">Inicio</a> / '+(seccion ? '<a href="'+seccion.ruta+'">'+esc(seccion.nombre)+'</a> / ' : '')+'<span'+ORIGINAL+'>'+esc(titulo)+'</span></p>' +
     '<h1'+(organizacion ? ORIGINAL : '')+'>'+esc(titulo)+'</h1>'+(organizacion ? compartirHtml(ORIGEN+ruta,titulo) : '')+contenido+'</main><footer><p>RWAdar es un catálogo gratuito con información propia. Que algo aparezca aquí no es una recomendación ni una garantía. Si inviertes, lo haces directamente con el proveedor.</p>' +
     '<nav aria-label="Información"><a href="/metodologia">Cómo verificamos</a><a href="/transparencia-comercial">Transparencia comercial</a><a href="/privacidad">Privacidad y aviso legal</a>' +
     '<a href="/novedades.xml">RSS</a><a href="mailto:rwadares@gmail.com">Comunicar un error</a></nav></footer></body></html>\n';
@@ -293,6 +295,22 @@ function separarAdquiere(d) {
   return {intro:texto.slice(0,i).trim(), adquiere:/[.!?…]$/.test(valor) ? valor : valor+'.'};
 }
 
+/* Descripción para buscadores. Si el resumen es el genérico de «pendiente de
+   revisión» (20 fichas lo compartían el 06/12/2026), se arma con lo que ya dice
+   la ficha: tipo, proveedor y título, y se conserva el aviso. */
+const RESUMEN_PENDIENTE = /^Condiciones pendientes de nueva revisión\b/;
+function descripcionOferta(o) {
+  const resumen = String(o.resumen || '').replace(/\s+/g,' ').trim();
+  if (!RESUMEN_PENDIENTE.test(resumen)) return resumen;
+  const base = (o.categoria ? o.categoria+' en '+o.plataformaNombre : o.plataformaNombre)+': ';
+  for (const aviso of [' Condiciones pendientes de nueva revisión; consulta la fuente oficial.',' Pendiente de nueva revisión.']) {
+    const texto = base+String(o.titulo).replace(/[.\s]+$/,'')+'.'+aviso;
+    if (texto.length <= 159) return texto;
+  }
+  const aviso = ' Pendiente de nueva revisión.', cabe = 159-base.length-aviso.length-1;
+  return base+String(o.titulo).slice(0,cabe).replace(/\s+\S*$/,'')+'…'+aviso;
+}
+
 function paginaOferta(o,catalogo,imagen) {
   const d = o.documentacion || {}, {intro, adquiere} = separarAdquiere(d);
   const refs = (d.referencias || []).filter(r=>enlace(r.fuente) && fecha(r.fechaConsulta));
@@ -327,8 +345,8 @@ function paginaOferta(o,catalogo,imagen) {
     (refs.length ? '<details><summary>Ver los '+refs.length+' datos consultados y sus fechas</summary><ul class="referencias"'+ORIGINAL+'>'+refs.map(r=>'<li><strong>'+esc(rotuloReferencia(r.etiqueta))+'</strong><br>Dato fechado: '+esc(corta(r.fechaDato))+' · Consulta: '+esc(corta(r.fechaConsulta))+'<br><a href="'+esc(enlace(r.fuente))+'" target="_blank" rel="noopener noreferrer">Abrir fuente ↗</a><p>'+esc(r.alcance || '')+'</p></li>').join('')+'</ul></details>' : '')+
     fuentes([...(d.fuentes || []),...(o.fuentesActuales || [])])+'</section>'+
     '<p><a href="mailto:rwadares@gmail.com?subject='+encodeURIComponent('Corrección de ficha: '+o.titulo)+'">¿Ves un error en esta ficha?</a></p>';
-  return pagina({titulo:o.titulo,descripcion:o.resumen,ruta:rutaOferta(o),contenido,revision:o.verificadaEl,
-    imagen:imagen ? '/'+imagen.salida : '/og.png',organizacion:{nombre:o.plataformaNombre,url:o.url},oferta:o});
+  return pagina({titulo:o.titulo,descripcion:descripcionOferta(o),ruta:rutaOferta(o),contenido,revision:o.verificadaEl,
+    imagen:imagen ? '/'+imagen.salida : '/og.png',organizacion:{nombre:o.plataformaNombre,url:o.url},oferta:o,seccion:SECCION_OFERTAS});
 }
 
 function paginaPlataforma(p,catalogo) {
@@ -343,7 +361,7 @@ function paginaPlataforma(p,catalogo) {
     '<section><h2>Fuentes y fechas</h2><p>Revisión editorial: '+esc(corta(v.verificadoEl || p.ver))+'. Cada fuente mantiene su propia fecha de consulta.</p>'+fuentes([...(v.estadoOperativo?.fuentes || []),...(v.alertasCriticas || []).flatMap(a=>a.fuentes || [])])+'</section>'+
     '<section><h2>Ofertas de esta plataforma en RWAdar</h2>'+(asociadas.length ? '<ul'+ORIGINAL+'>'+asociadas.map(o=>'<li><a href="'+rutaOferta(o)+'">'+esc(o.titulo)+'</a></li>').join('')+'</ul>' : '<p>Todavía no tenemos fichas de ofertas concretas de esta plataforma. Eso no quiere decir que no tenga productos.</p>')+'</section>'+
     '<p><a class="boton" href="'+esc(enlace(p.web))+'" target="_blank" rel="noopener noreferrer">Ir a la web de '+esc(p.n)+' ↗</a></p>';
-  return pagina({titulo:p.n,descripcion:p.nota,ruta:rutaPlataforma(p),contenido,revision:v.verificadoEl || p.ver,organizacion:{nombre:p.n,url:p.web}});
+  return pagina({titulo:p.n,descripcion:p.nota,ruta:rutaPlataforma(p),contenido,revision:v.verificadoEl || p.ver,organizacion:{nombre:p.n,url:p.web},seccion:SECCION_PLATAFORMAS});
 }
 
 function novedades(catalogo) {
@@ -356,6 +374,42 @@ function novedades(catalogo) {
   return entradas.sort((a,b)=>b.fecha.localeCompare(a.fecha) || a.id.localeCompare(b.id));
 }
 
+/* Índices de fichas (06/12/2026, auditoría SEO con rwadar.app): la portada pinta
+   las tarjetas con JavaScript y no enlazaba en su HTML ninguna oferta ni
+   plataforma; los buscadores solo las encontraban por el mapa del sitio. Estas
+   dos páginas las enlazan todas en HTML, y cada ficha vuelve a su índice por
+   las migas. Antes /ofertas/ y /plataformas/ llevaban con un 302 a la portada. */
+const SECCION_OFERTAS = Object.freeze({nombre:'Ofertas',ruta:'/ofertas/'});
+const SECCION_PLATAFORMAS = Object.freeze({nombre:'Plataformas',ruta:'/plataformas/'});
+const porNombre = (a,b) => a.localeCompare(b,'es',{sensitivity:'base'});
+function agrupar(lista, clave) {
+  const grupos = new Map();
+  for (const x of lista) { const k = clave(x) || 'Otros'; if (!grupos.has(k)) grupos.set(k,[]); grupos.get(k).push(x); }
+  return [...grupos].sort((a,b)=>b[1].length-a[1].length || porNombre(a[0],b[0]));
+}
+function indiceOfertas(c) {
+  const grupos = agrupar(c.ofertas,o=>o.categoria);
+  const contenido = '<p class="intro">Las '+c.ofertas.length+' ofertas del catálogo de RWAdar, por tipo de activo. Cada ficha dice quién la ofrece, qué se adquiere, cómo se recupera el dinero y de dónde sale cada dato.</p>'+
+    '<p>Que una oferta esté aquí no significa que siga abierta ni que puedas contratarla desde tu país: compruébalo en su ficha y en la fuente. Para filtrar por país, tipo o estado, usa <a href="/#emisiones">el buscador de ofertas</a>.</p>'+
+    grupos.map(([cat,l])=>'<section><h2>'+esc(cat)+' ('+l.length+')</h2><ul>'+l.slice().sort((a,b)=>porNombre(a.titulo,b.titulo))
+      .map(o=>'<li><a href="'+rutaOferta(o)+'"'+ORIGINAL+'>'+esc(o.titulo)+'</a> · <span'+ORIGINAL+'>'+esc(o.plataformaNombre)+'</span></li>').join('')+'</ul></section>').join('')+
+    '<p>Revisión del catálogo: <time datetime="'+esc(c.revision)+'">'+esc(corta(c.revision))+'</time>. También están <a href="/plataformas/">todas las plataformas</a>.</p>';
+  return pagina({titulo:'Todas las ofertas tokenizadas',descripcion:'Las '+c.ofertas.length+' ofertas tokenizadas que sigue RWAdar, por tipo de activo: inmobiliario, tesoro y fondos, crédito, acciones y más, cada una con su ficha y sus fuentes.',
+    ruta:'/ofertas/',contenido,revision:c.revision});
+}
+function indicePlataformas(c) {
+  const grupos = agrupar(c.plataformas,p=>p.cat);
+  const contenido = '<p class="intro">Las '+c.plataformas.length+' plataformas de tokenización que sigue RWAdar, por tipo de activo. Cada ficha dice quién está detrás, qué supervisión consta y quién puede acceder, con sus fuentes.</p>'+
+    '<p>Que una plataforma esté en el radar no es una recomendación ni confirma que puedas usarla desde tu país. Para buscar y filtrar, usa <a href="/#tool">el radar de plataformas</a>.</p>'+
+    grupos.map(([cat,l])=>'<section><h2>'+esc(cat)+' ('+l.length+')</h2><ul>'+l.slice().sort((a,b)=>porNombre(a.n,b.n))
+      .map(p=>'<li><a href="'+rutaPlataforma(p)+'"'+ORIGINAL+'>'+esc(p.n)+'</a>'+(p.tipo ? ' · <span'+ORIGINAL+'>'+esc(p.tipo)+'</span>' : '')+'</li>').join('')+'</ul></section>').join('')+
+    (c.fuera.length ? '<section id="descartadas"><h2>Descartadas ('+c.fuera.length+')</h2><p>Plataformas que hemos sacado del radar, con el motivo y su fuente.</p><ul>'+
+      c.fuera.slice().sort((a,b)=>porNombre(a.n,b.n)).map(f=>'<li><a href="/fuera-del-radar/'+slug(f.n)+'"'+ORIGINAL+'>'+esc(f.n)+'</a></li>').join('')+'</ul></section>' : '')+
+    '<p>Revisión del catálogo: <time datetime="'+esc(c.revision)+'">'+esc(corta(c.revision))+'</time>. También están <a href="/ofertas/">todas las ofertas</a>.</p>';
+  return pagina({titulo:'Todas las plataformas de tokenización',descripcion:'Las '+c.plataformas.length+' plataformas de tokenización de activos reales que sigue RWAdar, por tipo de activo, cada una con su ficha, su supervisión y sus fuentes.',
+    ruta:'/plataformas/',contenido,revision:c.revision});
+}
+
 function construirSalidas({catalogo, paginasPermitidas = permitidas} = {}) {
   const c = catalogo ? validarCatalogoSnapshot(catalogo,{paginasPermitidas}) : leerCatalogo();
   validarRutasCatalogo(c,paginasPermitidas);
@@ -363,9 +417,11 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas} = {}) {
   const salidas = new Map();
   for (const o of c.ofertas) salidas.set('ofertas/'+o.slug+'.html',paginaOferta(o,c,fotos.get(o.slug)));
   for (const p of c.plataformas) salidas.set('plataformas/'+p.slug+'.html',paginaPlataforma(p,c));
+  salidas.set('ofertas/index.html',indiceOfertas(c));
+  salidas.set('plataformas/index.html',indicePlataformas(c));
   for (const f of c.fuera) {
     const ruta='/fuera-del-radar/'+slug(f.n);
-    salidas.set(ruta.slice(1)+'.html',pagina({titulo:f.n+' · Plataforma descartada',descripcion:f.why,ruta,revision:c.revision,
+    salidas.set(ruta.slice(1)+'.html',pagina({titulo:f.n+' · Plataforma descartada',descripcion:f.why,ruta,revision:c.revision,seccion:SECCION_PLATAFORMAS,
       contenido:'<p class="estado">'+esc(f.badge)+'</p><section><h2>Por qué la descartamos</h2><p>'+esc(f.why)+'</p></section><section><h2>Fuentes</h2>'+fuentes(f.fuentes || [])+'</section><p>Solo descartamos una plataforma si hay una fuente que lo justifique. Si sabes que algo ha cambiado, escríbenos y lo revisamos.</p>'}));
   }
   salidas.set('metodologia.html',pagina({titulo:'Cómo verificamos',descripcion:'Qué comprueba RWAdar, qué significa cada fecha y cómo se ordena un catálogo editorial independiente.',ruta:'/metodologia',revision:c.revision,
@@ -381,7 +437,7 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas} = {}) {
   assert.deepEqual([...salidas.keys()].sort(),[...paginasPermitidas].sort(),'Las páginas deben coincidir con el manifiesto cerrado');
   salidas.set(COMPARTIDO,fs.readFileSync(path.join(RAIZ,'rwadar-movil/lib/ficha-editorial.js'),'utf8'));
   const originales=fs.readFileSync(path.join(SITIO,'sitemap.xml'),'utf8').replace(/\s*<!--fichas:ini-->[\s\S]*?<!--fichas:fin-->/,'');
-  const urls=[...salidas.keys()].filter(n=>n.endsWith('.html')).map(n=>'<url><loc>'+ORIGEN+'/'+n.slice(0,-5)+'</loc><lastmod>'+c.revision+'</lastmod></url>').join('\n');
+  const urls=[...salidas.keys()].filter(n=>n.endsWith('.html')).map(n=>'<url><loc>'+ORIGEN+'/'+n.slice(0,-5).replace(/(^|\/)index$/,'$1')+'</loc><lastmod>'+c.revision+'</lastmod></url>').join('\n');
   salidas.set('sitemap.xml',originales.replace('</urlset>','  <!--fichas:ini-->\n'+urls+'\n  <!--fichas:fin-->\n</urlset>'));
   return salidas;
 }

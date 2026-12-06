@@ -183,7 +183,7 @@ ok('/academy redirige a /academy/', [301, 308].includes(sinBarra.estado) &&
 
 const assets = new Set();
 for (const nombre of paginasFichas) {
-  const ruta = '/' + (nombre.endsWith('.html') ? nombre.slice(0, -5) : nombre);
+  const ruta = '/' + (nombre.endsWith('.html') ? nombre.slice(0, -5).replace(/(^|\/)index$/, '$1') : nombre);
   const pagina = await pedir(ruta);
   const esHtml = nombre.endsWith('.html');
   ok(`ficha o novedades ${ruta} publicada`, pagina.estado === 200 && (esHtml
@@ -413,6 +413,10 @@ if (produccion && !prueba) {
   ok('rwadar.pages.dev da la página puente a rwadar.app (con traslado.js)', puente.status === 200 &&
     textoPuente.includes('<link rel="canonical" href="https://rwadar.app/privacidad?x=1">') &&
     textoPuente.includes('<script src="/traslado.js"></script>') && /script-src 'self'/.test(puente.headers.get('content-security-policy') || ''));
+  // Buscadores y vistas previas de enlaces no mandan Sec-Fetch-Dest: 301 a la misma página.
+  const robot = await fetch(`${antigua}/privacidad?x=1`, { cache: 'no-store', redirect: 'manual' });
+  ok('rwadar.pages.dev manda a los buscadores con un 301 a la misma página en rwadar.app',
+    robot.status === 301 && robot.headers.get('location') === 'https://rwadar.app/privacidad?x=1');
   const traslado = await fetch(`${antigua}/traslado.js`, { cache: 'no-store' });
   ok('traslado.js se sirve en rwadar.pages.dev', traslado.status === 200 && (await traslado.text()).includes("var NUEVO = 'https://rwadar.app';"));
   const datosApp = await fetch(`${antigua}/datos/noticias-v2.json`, { cache: 'no-store' });
