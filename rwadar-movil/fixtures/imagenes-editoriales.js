@@ -19,6 +19,7 @@ const FUENTES_POR_FICHA = Object.freeze({
   'oferta-amundi-core-stoxx-europe-600-tokenizada.webp': require('../assets/ofertas-editoriales/oferta-amundi-core-stoxx-europe-600-tokenizada.webp'),
   'oferta-apartamento-vacacional-hinterstoder-50.webp': require('../assets/ofertas-editoriales/oferta-apartamento-vacacional-hinterstoder-50.webp'),
   'oferta-blackrock-hkd-digital-liquidity.webp': require('../assets/ofertas-editoriales/oferta-blackrock-hkd-digital-liquidity.webp'),
+  'oferta-bondea-laisves-59-tramo-ii.webp': require('../assets/ofertas-editoriales/oferta-bondea-laisves-59-tramo-ii.webp'),
   'oferta-boss-info.webp': require('../assets/ofertas-editoriales/oferta-boss-info.webp'),
   'oferta-conda-devolo-bono-2026.webp': require('../assets/ofertas-editoriales/oferta-conda-devolo-bono-2026.webp'),
   'oferta-drautalresidenz-paternion.webp': require('../assets/ofertas-editoriales/oferta-drautalresidenz-paternion.webp'),

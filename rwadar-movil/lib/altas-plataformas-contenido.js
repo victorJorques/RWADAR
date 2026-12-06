@@ -84,6 +84,7 @@ export const ALTA_PLATAFORMA_POR_SLUG = {
   "onre": "2026-11-27",
   "openeden": "2026-09-21",
   "osl": "2026-11-27",
+  "oztokenize": "2026-12-06",
   "panthertrade": "2026-12-02",
   "pax-gold": "2026-09-21",
   "plume": "2026-12-03",

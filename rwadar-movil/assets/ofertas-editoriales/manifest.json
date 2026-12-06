@@ -167,6 +167,26 @@
       "revisadoEl": "2026-11-26"
     },
     {
+      "slug": "bondea-laisves-59-tramo-ii",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-bondea-laisves-59-tramo-ii.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 110980,
+      "hashSha256": "aca3357da76df8ae5e8bf07fc4eb6a8dee3d480c01bf6368456875ff033ed608",
+      "alt": "Ilustración editorial de unos bloques nuevos de ladrillo de pocas plantas junto a una avenida de una ciudad báltica, imagen genérica; no el proyecto real, imagen generada con IA. Pasos: suscribes el bono cuando abra; interés una vez al año; recuperas el nominal al final. No es una foto del activo real.",
+      "concepto": "unos bloques nuevos de ladrillo de pocas plantas junto a una avenida de una ciudad báltica, imagen genérica; no el proyecto real",
+      "pasos": [
+        "Suscribes el bono cuando abra",
+        "Interés una vez al año",
+        "Recuperas el nominal al final"
+      ],
+      "lugar": "Vilna · Lituania",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-11-26"
+    },
+    {
       "slug": "boss-info",
       "categoria": "Acciones y capital privado",
       "archivo": "oferta-boss-info.webp",

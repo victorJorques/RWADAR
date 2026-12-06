@@ -649,6 +649,22 @@
     "Se vende el edificio al final"
    ],
    "concepto": "un edificio de clínicas y oficinas en Sapporo"
+  },
+  {
+   "slug": "bondea-laisves-59-tramo-ii",
+   "escena": "edificio",
+   "op": {
+    "pisos": 5,
+    "mat": "arena",
+    "semilla": 1206
+   },
+   "lugar": "Vilna · Lituania",
+   "pasos": [
+    "Suscribes el bono cuando abra",
+    "Interés una vez al año",
+    "Recuperas el nominal al final"
+   ],
+   "concepto": "un conjunto de edificios nuevos en Vilna"
   }
  ]
 }

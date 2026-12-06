@@ -489,7 +489,8 @@ test('sello: todo lo que la batería comprueba de estado.json lo comprueba el tr
   // …y ningún guion que corra la batería empieza a leer el sello sin que se note:
   // estos son los únicos archivos de código que lo nombran. Si aparece otro, mira
   // si la batería lo corre y si el trabajo «Sello» cubre lo que mira, y añádelo aquí.
-  const codigo = execFileSync('git', ['grep', '--untracked', '-l', '-e', 'relanzamiento', '--', '*.js', '*.mjs', '*.cjs'], { cwd: raiz, encoding: 'utf8' })
+  // Con -w (palabra entera): «prelanzamiento», que sale en los textos del radar (Shard, 06/12/2026), no es el sello.
+  const codigo = execFileSync('git', ['grep', '--untracked', '-l', '-w', '-e', 'relanzamiento', '--', '*.js', '*.mjs', '*.cjs'], { cwd: raiz, encoding: 'utf8' })
     .split('\n').filter(f => f && !f.includes('node_modules/')).sort();
   // Las noticias automáticas (14/11/2026) sellan solo las noticias y sin tocar «actualizadoEl». La batería no lee el
   // sello del repositorio con ellas: sus pruebas hacen su «main» con un estado.json fijo (pruebas/fijos/estado.json),

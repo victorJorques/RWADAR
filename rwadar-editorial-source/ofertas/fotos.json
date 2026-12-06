@@ -363,6 +363,13 @@
    "encuadre": "70% 55%",
    "concepto": "una calle nevada de Sapporo con edificios modernos de pocas plantas, imagen genérica; no el edificio del producto",
    "prompt": "snowy street in Sapporo in winter with modern low-rise office buildings and an elevated railway in the distance, fresh snow on the pavements, soft morning light, no signs, no logos, no people"
+  },
+  "bondea-laisves-59-tramo-ii": {
+   "modelo": "realvisxl",
+   "semilla": 1206,
+   "encuadre": "70% 55%",
+   "concepto": "unos bloques nuevos de ladrillo de pocas plantas junto a una avenida de una ciudad báltica, imagen genérica; no el proyecto real",
+   "prompt": "new development of five-storey brick and pale pink blocks beside a wide tree-lined avenue in a Baltic city residential district, older panel housing blocks behind, autumn trees, clear daylight, no signs, no logos, no people"
   }
  }
 }
