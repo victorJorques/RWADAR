@@ -1603,6 +1603,26 @@
       "revisionPortada": 6
     },
     {
+      "empresa": "OZTokenize",
+      "archivo": "plataformas/oztokenize.webp",
+      "pagina": null,
+      "paginaReferencia": "https://oztokenize.com.au/",
+      "imagenOrigen": null,
+      "creador": "RWAdar",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "capturada": "2026-12-06T12:00:00.000Z",
+      "sha256": "d17b635a7cea27ac6c9c3a983cdc93ba3f322b7133d2d3b043ecb127b392efa9",
+      "bytes": 68326,
+      "metodo": "Representación editorial generada para RWAdar y optimizada localmente sin metadatos.",
+      "tipoVisual": "Representación editorial generada",
+      "descripcionVisual": "La bahía de Sídney con sus torres de oficinas al amanecer, por la plataforma australiana de tokenización; no es su sede ni un activo suyo.",
+      "encuadre": "cover",
+      "foco": "50% 50%",
+      "origenVisual": "representacion-editorial-generada",
+      "uso": "Representación editorial creada por RWAdar para explicar infraestructura. No muestra un activo concreto de OZTokenize ni implica afiliación, patrocinio o recomendación de inversión.",
+      "revisionPortada": 6
+    },
+    {
       "empresa": "PantherTrade",
       "archivo": "plataformas/panthertrade.webp",
       "pagina": null,

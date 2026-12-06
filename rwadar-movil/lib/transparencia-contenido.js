@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-04";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-06";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -169,6 +169,31 @@ export const TRANSPARENCIA_POR_SLUG = {
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Por el distribuidor",
+    "puntos": []
+  },
+  "bondea-laisves-59-tramo-ii": {
+    "verificadaEl": "2026-12-06",
+    "anadidaEl": "2026-12-06",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Bondea dice tener licencia de financiación participativa del Banco de Lituania; no lo hemos comprobado en su registro, y no está inscrita en la CNMV.",
+      "fuente": {
+        "titulo": "Bondea · preguntas frecuentes",
+        "url": "https://bondea.lt/lt/duk"
+      },
+      "consultadaEl": "2026-12-06"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay documento en castellano a la vista: la ficha está en inglés y lituano, y la información completa pide cuenta.",
+      "fuente": {
+        "titulo": "Bondea · ficha del proyecto Laisvės 59 (tramo II)",
+        "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche"
+      },
+      "consultadaEl": "2026-12-06"
+    },
+    "minimoCorto": "500 €",
+    "salidaCorta": "Al vencimiento (23 meses)",
     "puntos": []
   },
   "boss-info": {
@@ -586,7 +611,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "local-de-estanco-klagenfurt": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-06",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -595,7 +620,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-06"
     },
     "documentoEspana": {
       "cumple": false,
@@ -604,15 +629,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2U5V3)",
         "url": "https://cdn.brickwise.at/a53b857c-4664-4a58-a6a6-11e8b2a4f911.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-06"
     },
-    "minimoCorto": "Desde 95 € la participación (02/12)",
+    "minimoCorto": "Desde 95 € la participación (06/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (06/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -1437,7 +1462,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "vivienda-pottendorfer-stra-e-62-wr-neustadt": {
-    "verificadaEl": "2026-12-04",
+    "verificadaEl": "2026-12-06",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1446,7 +1471,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-04"
+      "consultadaEl": "2026-12-06"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1455,15 +1480,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A324B4)",
         "url": "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf"
       },
-      "consultadaEl": "2026-12-04"
+      "consultadaEl": "2026-12-06"
     },
-    "minimoCorto": "Desde 73 € la participación (04/12)",
+    "minimoCorto": "Desde 82 € la participación (06/12)",
     "salidaCorta": "Primera cancelación a 15 años; reventa",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (04/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (06/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
