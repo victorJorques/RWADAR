@@ -5,6 +5,8 @@ const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 const PAGINAS_FICHAS = require('./rwadar-fichas-manifiesto');
+// Fichas en inglés: solo las que rwadar-fichas.js generó completas (rwadar-fichas-en.js).
+const PAGINAS_INGLES = require('./rwadar-fichas-en').leerManifiesto();
 
 const SUPABASE_AUTH = 'https://exgpmjpaaebyoolpwced.supabase.co/auth/v1';
 const CLAVE_PUBLICA = 'sb_publishable_IjVAwxotgiimcVqI3Nnn3Q_dk7UOB5n';
@@ -77,6 +79,10 @@ const RUTAS_CONTENIDO_APROBADO = Object.freeze([
   'rwadar-noticias.js',
   'rwadar-fichas.js',
   'rwadar-fichas-manifiesto.js',
+  // Fichas en inglés (/en/, 06/12/2026): generador, traducciones y su lista.
+  'rwadar-fichas-en.js',
+  'rwadar-fichas-en.json',
+  'rwadar-fichas-en-manifiesto.json',
   'rwadar-adelgazar.js',
   'rwadar-app/sincronizar.js',
   'rwadar-app/catalogo-publico.js',
@@ -163,6 +169,7 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   // Índices de ofertas y plataformas (06/12/2026): los genera rwadar-fichas.js, no son fichas.
   'ofertas/index.html',
   'plataformas/index.html',
+  ...PAGINAS_INGLES,
   'assets/academy-20261002.css',
   'assets/acceso.css',
   'assets/acceso.js',

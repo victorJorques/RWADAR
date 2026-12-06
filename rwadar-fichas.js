@@ -415,7 +415,7 @@ function indicePlataformas(c) {
     ruta:'/plataformas/',contenido,revision:c.revision});
 }
 
-function construirSalidas({catalogo, paginasPermitidas = permitidas} = {}) {
+function construirSalidas({catalogo, paginasPermitidas = permitidas, sinIngles = false} = {}) {
   const c = catalogo ? validarCatalogoSnapshot(catalogo,{paginasPermitidas}) : leerCatalogo();
   validarRutasCatalogo(c,paginasPermitidas);
   const fotos = new Map(cargarActivosEditoriales(RAIZ).fichas.map(f=>[f.slug,f]));
@@ -440,6 +440,13 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas} = {}) {
   assert.deepEqual([...salidas.keys()].sort(),[...paginasPermitidas].sort(),'Las páginas deben coincidir con el manifiesto cerrado');
   // Los índices no son fichas: fuera de la lista cerrada, pero en el mapa del sitio.
   for (const [nombre,html] of [[INDICES[0],indiceOfertas(c)],[INDICES[1],indicePlataformas(c)]]) salidas.set(nombre,html);
+  /* Fichas en inglés (/en/, 06/12/2026): solo las que tienen todo su texto
+     traducido; ellas y su versión en castellano llevan hreflang. Ver rwadar-fichas-en.js. */
+  if (!sinIngles) {
+    const en=require('./rwadar-fichas-en').construirIngles(salidas);
+    for (const [nombre,html] of en.espanol) salidas.set(nombre,html);
+    for (const [nombre,html] of en.paginas) salidas.set(nombre,html);
+  }
   salidas.set(COMPARTIDO,fs.readFileSync(path.join(RAIZ,'rwadar-movil/lib/ficha-editorial.js'),'utf8'));
   const originales=fs.readFileSync(path.join(SITIO,'sitemap.xml'),'utf8').replace(/\s*<!--fichas:ini-->[\s\S]*?<!--fichas:fin-->/,'');
   const urls=[...salidas.keys()].filter(n=>n.endsWith('.html')).map(n=>'<url><loc>'+ORIGEN+'/'+n.slice(0,-5).replace(/(^|\/)index$/,'$1')+'</loc><lastmod>'+c.revision+'</lastmod></url>').join('\n');
@@ -447,12 +454,31 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas} = {}) {
   return salidas;
 }
 
+/* Páginas en inglés: la lista va en rwadar-fichas-en-manifiesto.json y no
+   puede quedar en rwadar-site/en/ ninguna que ya no se genere. */
+const MANIFIESTO_EN=path.join(RAIZ,'rwadar-fichas-en-manifiesto.json');
+const listaIngles=salidas=>JSON.stringify([...salidas.keys()].filter(n=>n.startsWith('en/')).sort(),null,1)+'\n';
+function sobrantesIngles(salidas) {
+  const dir=path.join(SITIO,'en'),sobran=[];
+  const recorrer=(d,rel)=>{ if(!fs.existsSync(d))return; for(const e of fs.readdirSync(d,{withFileTypes:true})){
+    const r=rel+'/'+e.name; if(e.isDirectory())recorrer(path.join(d,e.name),r); else if(!salidas.has(r.slice(1)))sobran.push(r.slice(1)); } };
+  recorrer(dir,'/en');
+  return sobran;
+}
 function comprobar() {
-  return [...construirSalidas()].filter(([n,c])=>!fs.existsSync(path.join(SITIO,n)) || fs.readFileSync(path.join(SITIO,n),'utf8')!==c).map(([n])=>n);
+  const salidas=construirSalidas();
+  const distintas=[...salidas].filter(([n,c])=>!fs.existsSync(path.join(SITIO,n)) || fs.readFileSync(path.join(SITIO,n),'utf8')!==c).map(([n])=>n);
+  const manifiesto=fs.existsSync(MANIFIESTO_EN)?fs.readFileSync(MANIFIESTO_EN,'utf8'):'';
+  return [...distintas,...sobrantesIngles(salidas),...(manifiesto===listaIngles(salidas)?[]:['rwadar-fichas-en-manifiesto.json'])];
 }
 function generar() {
   const cambiados=[];
-  for (const [nombre,contenido] of construirSalidas()) {
+  const salidas=construirSalidas();
+  for (const sobra of sobrantesIngles(salidas)) { fs.unlinkSync(path.join(SITIO,sobra)); cambiados.push(sobra+' (retirada)'); }
+  if (!fs.existsSync(MANIFIESTO_EN) || fs.readFileSync(MANIFIESTO_EN,'utf8')!==listaIngles(salidas)) {
+    fs.writeFileSync(MANIFIESTO_EN,listaIngles(salidas)); cambiados.push('rwadar-fichas-en-manifiesto.json');
+  }
+  for (const [nombre,contenido] of salidas) {
     const archivo=path.join(SITIO,nombre);
     if (fs.existsSync(archivo) && fs.readFileSync(archivo,'utf8')===contenido) continue;
     fs.mkdirSync(path.dirname(archivo),{recursive:true}); fs.writeFileSync(archivo,contenido,'utf8'); cambiados.push(nombre);

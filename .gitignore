@@ -37,6 +37,10 @@
 !/rwadar-novedades-producto.js
 !/rwadar-fichas.js
 !/rwadar-fichas-manifiesto.js
+# Fichas en inglés (/en/, 06/12/2026)
+!/rwadar-fichas-en.js
+!/rwadar-fichas-en.json
+!/rwadar-fichas-en-manifiesto.json
 !/probar-fichas.cjs
 !/probar-orden.mjs
 !/rwadar-editorial-source/
