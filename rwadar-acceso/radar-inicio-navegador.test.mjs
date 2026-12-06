@@ -123,6 +123,8 @@ const LEER_ESCRITORIO = `() => {
   const cruza = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
   return {
     vista: svg.getAttribute('viewBox'), puntos: puntos.length,
+    separacion: (() => { const c = [...svg.querySelectorAll('circle[r="5.6"]')].map(x => [+x.getAttribute('cx'), +x.getAttribute('cy')]);
+      let m = Infinity; for (let i = 0; i < c.length; i++) for (let j = i + 1; j < c.length; j++) m = Math.min(m, Math.hypot(c[i][0] - c[j][0], c[i][1] - c[j][1])); return m; })(),
     rotulos: rotulos.map(({ texto, q, n }) => ({ texto, n, holgura: +(distancia(aro, q) - aro.rMarcas).toFixed(1),
       sobrePunto: puntos.some(p => cruza(p, q)), dentro: q.left >= 0 && q.right <= innerWidth && q.top >= 0, visible: q.width > 0 && q.height > 0 })),
     entreSi: rotulos.filter((a, i) => rotulos.some((b, j) => j > i && cruza(a.q, b.q))).length,
@@ -210,7 +212,12 @@ function comprobarEscritorio(e, { ancho, alto, idioma, cuentas = CUENTAS }) {
   const donde = `${idioma} ${ancho}×${alto}`;
   const nombres = idioma === 'en' ? CORTOS.map(n => INGLES[n]) : CORTOS;
   assert.equal(e.vista, '-14 6 416 388', `${donde}: el radar grande con sitio para los rótulos`);
-  assert.equal(e.puntos, cuentas.reduce((a, b) => a + b, 0), `${donde}: un punto por plataforma`);
+  // Desde el 04/12/2026 (orden de la dirección: «si no caben solo pon las más recientes de cada sector») el radar
+  // dibuja todas las plataformas solo si caben sin pisarse; si no, las de alta más reciente, con al menos 13 unidades
+  // entre centros (puntosRadar). Las cifras de los rótulos siguen contando todas.
+  const total = cuentas.reduce((a, b) => a + b, 0), conPlataformas = cuentas.filter(n => n > 0).length;
+  assert.ok(e.puntos >= conPlataformas && e.puntos <= total, `${donde}: de ${conPlataformas} a ${total} puntos (hay ${e.puntos})`);
+  if (e.puntos < total) assert.ok(e.separacion >= 12.8, `${donde}: si no se dibujan todas es porque no caben; ningún par de puntos a menos de 13 (${e.separacion.toFixed(2)})`);
   assert.equal(e.rotulos.length, 6, `${donde}: 6 rótulos`);
   assert.deepEqual(e.rotulos.map(r => r.texto.replace(/\s*\d+$/, '')), nombres, `${donde}: rótulos traducidos y en su orden`);
   // Cada rótulo lleva su cifra; una categoría sin plataformas, su «0» atenuado (no un nombre suelto, que parece «sin cifras»).

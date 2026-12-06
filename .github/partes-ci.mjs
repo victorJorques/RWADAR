@@ -84,6 +84,8 @@ export const PESOS = Object.freeze({
   'node probar-mercado-directo-base.mjs': 8,
   'node probar-mercado-directo-flujo.mjs': 6,
   'node probar-textos-radar.mjs': 9,
+  // Textos del radar desfasados (migración 43, 06/12/2026): una sola base.
+  'node probar-textos-radar-43.mjs': 3.5,
   // La secuencia de tokens (migración 37, 20/11/2026).
   'node probar-mercado-directo-secuencia.mjs': 9,
   'node --test probar-mapa-buscar.test.cjs': 0.2,
