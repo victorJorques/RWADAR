@@ -6,7 +6,7 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
-## 6 de diciembre de 2026 (75) · Claude · La OTA vuelve a salir sin el paso temporal del lockfile
+## 6 de diciembre de 2026 (75) · Claude · La OTA vuelve a salir sin el paso temporal del lockfile · ENVIADA
 
 - **Orden de Víctor:** «Como que no recibe los cambios? Actualiza la app apáñate y la web» (la web ya estaba publicada).
 - **Qué bloqueaba:** el guard (`rwadar-movil/scripts/comprobar-ota-compatible.cjs`) pedía otro APK porque el lockfile
@@ -17,6 +17,9 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   Comprobado antes: `cross-spawn` solo lo usan `@expo/spawn-async` y `@react-native/debugger-shell`, no tiene código
   nativo, usa `child_process` y **no aparece** en el paquete de `npx expo export --platform android --no-bytecode`
   (3 MB, 0 menciones). Pruebas nuevas en `rwadar-movil/tests/ota-compatible.test.cjs`; la app pasa 710 de 710.
+- **OTA enviada** (PR #317, CI en verde; flujo 47662103058): actualización `01a24bcc`, grupo `596589be`, runtime
+  1.4.2(24). Lleva a la app el catálogo 2026-12-06, las noticias del 06/12 y los textos corregidos de la entrada (74).
+  Sin aviso nuevo a usuarios: es lo mismo que ya anunciaron los anuncios 44 y 45.
 - **Ya no hace falta** el «paso temporal del lockfile» (PR con `cross-spawn` 7.0.6 y la CI en rojo). `LEEME.md` de la
   app lo explica. Para añadir otro paquete a la lista: repetir la comprobación y escribirla en el guion.
 
