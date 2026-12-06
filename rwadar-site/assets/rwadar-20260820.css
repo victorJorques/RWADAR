@@ -1829,10 +1829,14 @@ body.detalle-local-abierto{overflow:hidden}
 @media (max-width:767px),(max-width:960px) and (max-height:540px) and (hover:none) and (pointer:coarse){.f-largo{display:none}.f-corto{display:inline}
 .inicio-cuerpo{padding-top:0}
 /* Inicio sin saltos (06/12/2026, CLS 0,55 en el móvil): el radar, sus cifras y
-   las ofertas por país se pintan con JavaScript; hasta la primera pintura el
-   cuerpo ocupa su sitio pero no se ve, y aparece entero. Si el script fallara,
-   se ve igual a los 4 s. */
-.inicio-cuerpo[data-inicio-pendiente]{visibility:hidden;animation:inicio-mostrar 0s linear 4s forwards}
+   las ofertas por país se pintan con JavaScript. Hasta la primera pintura la
+   frase, el botón y el aviso se ven en su sitio; las cifras tienen su hueco
+   reservado y el radar y lo que va debajo de la cabecera no se ven (no pueden
+   empujar nada). Si el script fallara, se ve igual a los 4 s. Medido el 06/12
+   en un móvil lento: CLS 0 y contenido a 1 s. En escritorio queda un salto
+   previo (0,16) a los 0,5 s, que no viene de aquí: pendiente. */
+.inicio-cuerpo[data-inicio-pendiente] :is(#inicioRadar,#inicioRadarLista,.ini-cab~*){visibility:hidden;animation:inicio-mostrar 0s linear 4s forwards}
+.inicio-cuerpo[data-inicio-pendiente] .ini-cifras:empty{min-height:60px}
 @keyframes inicio-mostrar{to{visibility:visible}}
 .inicio-radar-caja{position:relative;margin:0 calc(-1 * var(--movil-margen));cursor:pointer}
 .inicio-radar{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;aspect-ratio:416/388;overflow:visible}

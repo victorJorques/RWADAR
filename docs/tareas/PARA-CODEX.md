@@ -31,9 +31,15 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   - **20 de 49 ofertas compartían la misma meta descripción** («Condiciones pendientes de nueva revisión…»). Ahora
     se forma con tipo, proveedor y título (`descripcionOferta`), conservando el aviso: 49 de 49 distintas.
   - **La portada saltaba al cargar (CLS 0,55 en el móvil; Google llama «malo» a más de 0,25).** El radar, las
-    cifras y las ofertas por país se pintan con JavaScript sobre un hueco vacío. Ahora el cuerpo de Inicio
-    (`data-inicio-pendiente`) ocupa su sitio sin verse hasta la primera `pintarInicio()`. Si el script fallara,
-    la CSS lo muestra a los 4 s. Medido en local: CLS 0.
+    cifras y las ofertas por país se pintan con JavaScript sobre un hueco vacío.
+    - Ahora, hasta la primera `pintarInicio()` (`data-inicio-pendiente`), la frase, el botón y el aviso se ven en
+      su sitio y las cifras tienen el hueco reservado.
+    - El radar, su leyenda y todo lo que va bajo la cabecera ocupan su sitio sin verse. Si el script fallara, la
+      CSS los muestra a los 4 s.
+    - Medido en un móvil lento simulado (4G y CPU ×4): CLS 0 y contenido a 1 s. Ocultar el cuerpo entero daba
+      CLS 0, pero el contenido salía a 4,2 s: descartado.
+    - **Pendiente:** en escritorio queda un salto previo de 0,16 («mejorable») a los 0,5 s, cuando la cabecera
+      de escritorio se recoloca (clase `anim`, la barra de navegación cambia de ancho). No viene de este cambio.
   - **Buscadores en la dirección vieja:** sin `Sec-Fetch-Dest` (Googlebot, Bingbot, vistas previas de WhatsApp o
     Telegram, curl) `rwadar.pages.dev` da un **301** a la misma ruta en `rwadar.app`. Los navegadores lo mandan
     siempre y siguen recibiendo la página puente que trae favoritos e idioma. Así Google pasa cada página a la
