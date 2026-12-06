@@ -395,7 +395,7 @@ export async function comprobar(opciones = {}) {
           assert.equal(csv.length, 1 + NP + D.lecturaPublica.descartadas);
           if (!radarCambia) assert.equal(despues.csv, antes.csv, 'rwadar.csv sin diferencias (el radar no cambia)');
           const salidas = fichas.construirSalidas({ catalogo: snap });
-          const paginas = [...salidas.keys()].filter(n => /^(ofertas|plataformas|fuera-del-radar)\//.test(n));
+          const paginas = [...salidas.keys()].filter(n => /^(ofertas|plataformas|fuera-del-radar)\//.test(n) && !fichas.INDICES.includes(n));
           assert.deepEqual(paginas.sort(), manifiestoFichas.filter(r => /^(ofertas|plataformas|fuera-del-radar)\//.test(r)).sort(), 'mismas fichas que la lista cerrada');
           const salidas0 = fichas.construirSalidas({ catalogo: antes.snap });
           const distintas = paginas.filter(n => salidas0.get(n) !== salidas.get(n));

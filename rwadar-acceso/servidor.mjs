@@ -113,7 +113,8 @@ export function retornoSeguro(value, origin) {
    notificaciones siguen usando rwadar.pages.dev. Tampoco la web instalada en
    la pantalla de inicio (cookie rwadar-quedarse) ni las vistas previas
    (revision.rwadar.pages.dev). En la dirección nueva, /traslado recoge los
-   datos. Sin JavaScript, la página puente lleva a la nueva con un refresco. */
+   datos. Sin JavaScript, la página puente lleva a la nueva con un refresco.
+   Buscadores y vistas previas (sin Sec-Fetch-Dest) reciben un 301. */
 export function mudanzaDominio(request) {
   let url;
   try { url = new URL(request.url); } catch { return null; }
@@ -132,6 +133,13 @@ export function mudanzaDominio(request) {
     if (destino && destino !== 'document') return null;
     if (/; wv\)/.test(request.headers.get('user-agent') || '')) return null;
     if (/(?:^|;\s*)rwadar-quedarse=1(?:;|$)/.test(request.headers.get('cookie') || '')) return null;
+    // Sin Sec-Fetch-Dest no es un navegador actual (todos lo mandan al abrir una
+    // página): buscadores, vistas previas de enlaces, curl. Para ellos, un 301
+    // de verdad: así Google pasa la página a rwadar.app (y su «Cambio de
+    // dirección» lo acepta) y WhatsApp o Telegram enseñan la vista previa real.
+    if (!destino) {
+      return new Response(null, { status: 301, headers: { Location: 'https://rwadar.app' + url.pathname + url.search, 'Cache-Control': 'public, max-age=86400' } });
+    }
   }
   const nueva = 'https://rwadar.app' + (recogida ? '/' : url.pathname + url.search);
   const html = nueva.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');

@@ -120,3 +120,10 @@ jobs:
             echo "Reintento $intento en 20 s…"; sleep 20
           done
           exit 1
+
+      # Bing, Yandex, Seznam y Naver se enteran al momento de las páginas del
+      # mapa del sitio (IndexNow). No bloquea: si falla, la web ya está publicada.
+      - name: Avisar a los buscadores (IndexNow)
+        if: inputs.destino == 'produccion'
+        continue-on-error: true
+        run: node .github/indexnow.mjs

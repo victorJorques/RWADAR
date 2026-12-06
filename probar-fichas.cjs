@@ -132,7 +132,7 @@ verificar('marcadores del servidor no conservan contadores antiguos al crecer',(
 for(const [nombre,contenido] of salidas){
   if(!nombre.endsWith('.html')) continue;
   verificar(nombre+' tiene canonical propio, un h1 y metadatos sin venta',()=>{
-    const ruta='/'+nombre.slice(0,-5);
+    const ruta='/'+nombre.slice(0,-5).replace(/(^|\/)index$/,'$1');
     assert(contenido.includes('<link rel="canonical" href="https://rwadar.app'+ruta+'">'));
     const titulos=[...contenido.matchAll(/<h1\b([^>]*)>/g)];
     assert.equal(titulos.length,1);

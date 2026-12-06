@@ -27,8 +27,15 @@ test('una página de rwadar.pages.dev da la página puente a la misma página en
     assert.ok(html.includes(`<noscript><meta http-equiv="refresh" content="0;url=${despues}"></noscript>`));
     assert.doesNotMatch(html, /<style|\sstyle=|\son[a-z]+=|noindex/);
   }
-  // Sin Sec-Fetch-Dest (navegadores antiguos, buscadores) también.
-  assert.ok(pedir('https://rwadar.pages.dev/metodologia'));
+  // Sin Sec-Fetch-Dest (buscadores, vistas previas de enlaces, curl): 301 a la misma ruta.
+  const robot = pedir('https://rwadar.pages.dev/ofertas/spiko?via=enlace');
+  assert.equal(robot.status, 301);
+  assert.equal(robot.headers.get('location'), 'https://rwadar.app/ofertas/spiko?via=enlace');
+  assert.equal(pedir('https://rwadar.pages.dev/', {}, 'HEAD').status, 301);
+  // Pero no lo que se queda: API, datos, archivos, la web instalada.
+  for (const url of ['https://rwadar.pages.dev/api/tokenizacion', 'https://rwadar.pages.dev/datos/noticias-v2.json', 'https://rwadar.pages.dev/sw.js'])
+    assert.equal(pedir(url), null, url);
+  assert.equal(pedir('https://rwadar.pages.dev/', { cookie: 'rwadar-quedarse=1' }), null);
   // HEAD, sin cuerpo.
   const head = pedir('https://rwadar.pages.dev/', documento, 'HEAD');
   assert.equal(head.status, 200);

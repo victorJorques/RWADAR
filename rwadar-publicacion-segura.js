@@ -160,6 +160,9 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   ...PAGINAS_ACADEMY,
   ...PAGINAS_SECCIONES,
   ...PAGINAS_FICHAS,
+  // Índices de ofertas y plataformas (06/12/2026): los genera rwadar-fichas.js, no son fichas.
+  'ofertas/index.html',
+  'plataformas/index.html',
   'assets/academy-20261002.css',
   'assets/acceso.css',
   'assets/acceso.js',

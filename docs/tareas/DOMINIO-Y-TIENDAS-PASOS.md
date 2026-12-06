@@ -1,4 +1,4 @@
-# Dominio y cuentas de tiendas · pasos para Víctor (06/12/2026)
+# Dominio, Google y cuentas de tiendas · pasos para Víctor (06/12/2026)
 
 Lo que **solo puede hacer Víctor** (pagar, aceptar contratos, enseñar el DNI).
 Todo lo demás lo hace Claude en cuanto Víctor diga «hecho».
@@ -8,44 +8,73 @@ lo tiene); `rwadar.com` lo registró un tercero el 04/09/2026. En el Gmail
 personal de Víctor no hay respuesta de Apple ni de Google a las consultas de
 septiembre (si contestaron, sería en `rwadares@gmail.com`).
 
-## 1 · Dominio `rwadar.app` · COMPRADO el 06/12/2026 (falta el paso 3)
+## 1 · Dominio `rwadar.app` · HECHO (06/12/2026)
 
-1. Entrar en https://dash.cloudflare.com/?to=/:account/domains/register
-   (la misma cuenta de Cloudflare donde está la web).
-2. Escribir `rwadar.app`, «Purchase», pagar con tarjeta. Dejar la renovación
-   automática encendida. Los datos personales los oculta Cloudflare solo.
-3. Conectar la web: https://dash.cloudflare.com/?to=/:account/workers-and-pages
-   › proyecto **rwadar** › pestaña **Custom domains** › **Set up a custom
-   domain** › `rwadar.app` › **Continue** › **Activate domain**. Repetir con
-   `www.rwadar.app`.
-4. Decir a Claude «dominio hecho». Claude: comprueba que abre, cambia los
-   enlaces de la web a `rwadar.app` (canónicas, mapa del sitio, fichas),
-   publica y deja `rwadar.pages.dev` funcionando (la app lo usa).
+Comprado, conectado y publicado: la web, la app (OTA) y el aviso a todos.
+`rwadar.pages.dev` lleva sola a la dirección nueva.
 
-## 2 · Google Play (20 minutos + 14 días de prueba, 25 $ una sola vez)
+## 1 bis · Google y Bing: que encuentren `rwadar.app` (10 minutos, solo Víctor)
 
-Antes: tener a mano el DNI y **un móvil Android** (de un familiar vale): las
-cuentas personales nuevas tienen que verificar un Android de verdad con la app
-Play Console.
+Lo técnico está hecho: mapa del sitio con todas las fichas, índices
+`/ofertas/` y `/plataformas/`, 301 de la dirección vieja para los buscadores
+y aviso automático a Bing (IndexNow) cada vez que se publica. Falta decírselo a
+Google, que solo lo acepta desde la cuenta que ya verificó la web el 30/09.
 
-1. https://play.google.com/console/signup con `rwadares@gmail.com`.
-2. Tipo de cuenta: **Para ti** (personal). Nombre de desarrollador: `RWAdar`.
-3. Correo de contacto público: `rwadares@gmail.com` (se cambia a uno de
-   `rwadar.app` cuando haya correo). Pagar los 25 $. Subir foto del DNI.
-4. En el Android prestado: instalar «Google Play Console»
+1. Abrir https://search.google.com/search-console con esa cuenta de Google.
+2. Arriba a la izquierda, el desplegable de propiedades › **Añadir propiedad** ›
+   recuadro de la derecha, **Prefijo de la URL** › escribir
+   `https://rwadar.app/` › **Continuar**. Si no sale «Propiedad verificada» al
+   momento: **Etiqueta HTML** › **Verificar** (la etiqueta ya está publicada).
+3. Menú de la izquierda › **Sitemaps** › escribir `sitemap.xml` › **Enviar**.
+4. **Inspección de URLs** (arriba) › pegar `https://rwadar.app/` › **Solicitar
+   indexación**. Repetir con `https://rwadar.app/ofertas/` y
+   `https://rwadar.app/plataformas/` (Google deja unas pocas al día).
+5. Cambio de dirección: en el desplegable, elegir la propiedad vieja
+   `https://rwadar.pages.dev/` › **Ajustes** (rueda, abajo a la izquierda) ›
+   **Cambio de dirección** › elegir `https://rwadar.app/` › **Validar y
+   actualizar**. Si Google dice que no lo admite para esa dirección, no pasa
+   nada: el 301 y las canónicas hacen el mismo trabajo, algo más despacio.
+6. Bing (y lo que usa ChatGPT para buscar): https://www.bing.com/webmasters ›
+   entrar con la misma cuenta de Google › **Importar** desde Google Search
+   Console › marcar `rwadar.app` › **Importar**.
+
+Tarda días o semanas en notarse en los resultados; Search Console › **Páginas**
+dice cuántas hay indexadas.
+
+## 2 · Google Play (25 $ una sola vez; 20 minutos hoy + 14 días de prueba)
+
+Cuenta **personal** («Para ti»). La cuenta de organización solo la exige Google
+a quien da servicios financieros (bancos, préstamos, compraventa de valores,
+fondos, monederos o casas de cambio de cripto,
+https://support.google.com/googleplay/android-developer/answer/10788890 ).
+RWAdar informa y enlaza: no abre cuentas ni mueve dinero. La declaración de
+funciones financieras se rellena después, con Claude, al crear la ficha.
+
+Antes: el DNI a mano, el **móvil Android de Víctor** cargado y con la cuenta
+de Google con la que se va a dar de alta.
+
+1. En el ordenador: https://play.google.com/console/signup con
+   `rwadares@gmail.com`.
+2. **Para ti** › nombre público de desarrollador: `RWAdar` › correo de contacto
+   público: `rwadares@gmail.com` › web: `https://rwadar.app` › teléfono de
+   contacto (lo verifica con un SMS; no es público) › aceptar el contrato ›
+   pagar los 25 $ con tarjeta.
+3. Verificación de identidad: subir foto del DNI por las dos caras cuando lo
+   pida (puede tardar de horas a 2 días; llega un correo).
+4. En el móvil Android: instalar **Google Play Console**
    (https://play.google.com/store/apps/details?id=com.google.android.apps.playconsole),
-   entrar con la misma cuenta y seguir la verificación del dispositivo.
-5. Decir a Claude «Play hecho». Claude: crea la ficha (textos y gráficos ya
-   preparados), compila el AAB con EAS, lo sube a prueba cerrada y deja lista
-   la lista de probadores.
+   entrar con `rwadares@gmail.com` y seguir **Verificar dispositivo Android**.
+   Si ese móvil no tiene la cuenta, se añade en Ajustes › Cuentas.
+5. Decir a Claude «Play hecho». Claude prepara la ficha (textos y gráficos
+   listos), compila el AAB con EAS (1.4.2, `com.rwadar.app`), lo sube a prueba
+   cerrada y deja el enlace para los probadores.
 6. **Requisito de Google para cuentas personales nuevas:** 12 personas con
    Android apuntadas a la prueba cerrada durante 14 días seguidos antes de
-   pedir la publicación. Víctor solo pasa los correos de Gmail de 12 amigos o
-   familiares; Claude les manda el enlace.
+   pedir la publicación. Víctor pasa los Gmail de 12 amigos o familiares (el
+   suyo cuenta); Claude les manda el enlace y un texto de dos líneas.
 
-Ojo pendiente (lo resuelve Claude con Víctor en la declaración, no al crear la
-cuenta): la «declaración de funciones financieras». RWAdar no mueve dinero ni
-abre cuentas; ver `docs/PREPARACION-PLAY-2026-09-30.md`.
+Además: desde 2027 Google pedirá identidad verificada también para instalar
+APK fuera de Play (como el de GitHub). Con esta cuenta, ya queda hecho.
 
 ## 3 · Apple App Store (15 minutos, 99 al año; el precio en euros sale al pagar)
 
@@ -68,5 +97,7 @@ las cuentas individuales).
 
 ## Orden recomendado
 
-Primero el dominio (lo más corto y desbloquea el correo con Lettermint),
-después Google Play (empieza ya a correr el plazo de 14 días) y después Apple.
+El dominio ya está. Ahora: Google Play primero (cuanto antes empiecen los 14
+días de prueba, antes se publica), Search Console el mismo día (10 minutos) y
+Apple después. El dominio también desbloquea el correo `@rwadar.app` con
+Lettermint, cuando se quiera.

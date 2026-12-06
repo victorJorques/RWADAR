@@ -181,6 +181,15 @@ const sinBarra = await pedir('/academy');
 ok('/academy redirige a /academy/', [301, 308].includes(sinBarra.estado) &&
   /\/academy\/$/.test(sinBarra.cabeceras.get('location') || ''));
 
+/* Índices de ofertas y plataformas (06/12/2026): enlazan en HTML cada ficha
+   del manifiesto, para que los buscadores las encuentren sin JavaScript. */
+for (const carpeta of ['ofertas', 'plataformas']) {
+  const indice = await pedir(`/${carpeta}/`);
+  const esperadas = paginasFichas.filter(n => n.startsWith(carpeta + '/')).map(n => `/${n.slice(0, -5)}`);
+  ok(`/${carpeta}/ enlaza las ${esperadas.length} fichas en su HTML, con canónica propia`, indice.estado === 200 &&
+    indice.texto.includes(`<link rel="canonical" href="https://rwadar.app/${carpeta}/">`) &&
+    esperadas.every(r => indice.texto.includes(`href="${r}"`)));
+}
 const assets = new Set();
 for (const nombre of paginasFichas) {
   const ruta = '/' + (nombre.endsWith('.html') ? nombre.slice(0, -5) : nombre);
@@ -413,6 +422,10 @@ if (produccion && !prueba) {
   ok('rwadar.pages.dev da la página puente a rwadar.app (con traslado.js)', puente.status === 200 &&
     textoPuente.includes('<link rel="canonical" href="https://rwadar.app/privacidad?x=1">') &&
     textoPuente.includes('<script src="/traslado.js"></script>') && /script-src 'self'/.test(puente.headers.get('content-security-policy') || ''));
+  // Buscadores y vistas previas de enlaces no mandan Sec-Fetch-Dest: 301 a la misma página.
+  const robot = await fetch(`${antigua}/privacidad?x=1`, { cache: 'no-store', redirect: 'manual' });
+  ok('rwadar.pages.dev manda a los buscadores con un 301 a la misma página en rwadar.app',
+    robot.status === 301 && robot.headers.get('location') === 'https://rwadar.app/privacidad?x=1');
   const traslado = await fetch(`${antigua}/traslado.js`, { cache: 'no-store' });
   ok('traslado.js se sirve en rwadar.pages.dev', traslado.status === 200 && (await traslado.text()).includes("var NUEVO = 'https://rwadar.app';"));
   const datosApp = await fetch(`${antigua}/datos/noticias-v2.json`, { cache: 'no-store' });

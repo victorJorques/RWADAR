@@ -6,6 +6,50 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 6 de diciembre de 2026 (78) · Claude · Indexación de rwadar.app: auditoría y arreglos
+
+- **Orden de Víctor:** «mira la indexación ahora que RWAdar ya tiene su dominio», con su lista: URL propia por
+  oferta con título, descripción y metadatos; acceso sin sesión; enlaces internos, sitemap y canónicas; ofertas
+  cerradas que no parezcan abiertas; páginas rápidas en el móvil.
+- **Auditoría (las 187 páginas del mapa, como las lee un buscador, sin JavaScript):**
+  - Todas responden 200, sin noindex, cada una con su canónica a `rwadar.app`, título propio, descripción, h1,
+    og:image y JSON-LD.
+  - El contenido está en el HTML: unas 1.000 palabras por oferta y 400 por plataforma.
+  - Una oferta retirada (`/ofertas/bondea-vph-riga-vi`) da 404 con noindex.
+  - Ofertas y plataformas cargan en unos 0,5 s en un móvil con 4G lento (39 KB).
+- **Lo que fallaba y se arregla:**
+  - **La portada no enlazaba en su HTML ninguna oferta ni plataforma** (las tarjetas son de JavaScript): solo se
+    encontraban por el mapa del sitio. Nuevos índices estáticos `/ofertas/` y `/plataformas/`, por tipo de activo
+    Los genera `rwadar-fichas.js` (`INDICES`) y van al mapa del sitio, que pasa a 189.
+    **No son fichas:** quedan fuera de `rwadar-fichas-manifiesto.js`, así los recuentos de `ofertas/` y
+    `plataformas/` de las entregas y de `despues-de-aplicar` siguen cuadrando. Van por nombre en
+    `ARCHIVOS_PUBLICABLES`. `comprobar-publicado` exige que cada índice enlace todas sus fichas.
+    - Se quitan los 302 de `_redirects` que llevaban esas dos rutas a la portada.
+    - Las migas de cada ficha pasan a Inicio / Ofertas (o Plataformas) / ficha, también en JSON-LD.
+    - El pie de la portada enlaza los dos índices.
+    - El worker ya dejaba pasar `/ofertas/` (su patrón exige un slug). «index» queda reservado como slug.
+  - **20 de 49 ofertas compartían la misma meta descripción** («Condiciones pendientes de nueva revisión…»). Ahora
+    se forma con tipo, proveedor y título (`descripcionOferta`), conservando el aviso: 49 de 49 distintas.
+  - **La portada saltaba al cargar (CLS 0,55 en el móvil; Google llama «malo» a más de 0,25).** El radar, las
+    cifras y las ofertas por país se pintan con JavaScript sobre un hueco vacío. Ahora el cuerpo de Inicio
+    (`data-inicio-pendiente`) ocupa su sitio sin verse hasta la primera `pintarInicio()`. Si el script fallara,
+    la CSS lo muestra a los 4 s. Medido en local: CLS 0.
+  - **Buscadores en la dirección vieja:** sin `Sec-Fetch-Dest` (Googlebot, Bingbot, vistas previas de WhatsApp o
+    Telegram, curl) `rwadar.pages.dev` da un **301** a la misma ruta en `rwadar.app`. Los navegadores lo mandan
+    siempre y siguen recibiendo la página puente que trae favoritos e idioma. Así Google pasa cada página a la
+    dirección nueva y su «Cambio de dirección» lo puede validar. Prueba en `mudanza.test.mjs` y comprobación en vivo.
+  - **IndexNow:** `.github/indexnow.mjs` manda las direcciones del mapa del sitio a Bing, Yandex y otros tras cada
+    «Publicar web» en producción (paso que no bloquea). La llave ya existía
+    (`c9417d2d5003bb9a41fee63c7f5ec00f.txt`); nadie la usaba desde la dirección vieja. Prueba en `indexnow.test.mjs`.
+- **Lo que queda en manos de Víctor:** Search Console (propiedad `https://rwadar.app/`, mapa del sitio, cambio de
+  dirección) y Bing Webmaster (importar desde Google). Los pasos exactos están en
+  `docs/tareas/DOMINIO-Y-TIENDAS-PASOS.md` §1 bis.
+- **Tiendas:** la guía pasa a tener los pasos de Play con el móvil Android de Víctor. Se recomienda cuenta personal:
+  la de organización la exige Google para servicios financieros (bancos, préstamos, valores, fondos, monederos de
+  cripto), y RWAdar no lo es. La declaración de funciones financieras queda para la ficha.
+- **No se tocó:** las lecciones de la Academy siguen detrás de la cuenta (no indexables, a propósito) y `/mercado/`
+  sigue pintado con JavaScript (108 palabras en HTML).
+
 ## 6 de diciembre de 2026 (77) · Claude · La web pasa a rwadar.app · PUBLICADO (web, OTA y aviso)
 
 - **Orden de Víctor:** «Ya he pagado el dominio, actualiza la dirección de RWAdar» y «haz tú el cambio de todo, que quede
