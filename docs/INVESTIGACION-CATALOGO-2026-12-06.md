@@ -111,7 +111,9 @@ El PDF de Hacienda de Colombia dio un 403 pasajero dos veces. Fuera: Bahamas, Nu
 - «Avisar novedad»: anuncio 44, «¿Pagar impuestos con monedas estables? Bermudas ya lo tramita». El primer intento lo
   rechazó la base de datos por la palabra «bono» en singular (vetada en los anuncios); se reescribió sin ella.
   Después, Víctor pidió títulos con más gancho («que sientan que pierden la oportunidad»): queda como orden permanente
-  en `CLAUDE.md`.
+  en `CLAUDE.md`. Con su «Envía el nuevo» salió un segundo aviso, el anuncio 45: «Hay un token de Tesla que no te hace
+  dueño de nada. ¿Sabías cuál?», que lleva a la ficha de NexBridge (donde está publicado que esos tokens no son acciones).
+- «Limpiar ramas» no se lanzó: el control de permisos de la sesión lo denegó.
 - **Sin OTA**: `comprobar-ota-compatible.cjs` dice «Requiere revisión nativa y otro APK: rwadar-movil/package-lock.json»,
   como el 04/12. El catálogo le llega a la app sola; la ficha con foto de Bondea, la fecha de alta de OZTokenize y el
   inglés nuevo esperan a esa OTA.
