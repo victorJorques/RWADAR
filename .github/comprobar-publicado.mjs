@@ -189,6 +189,11 @@ for (const carpeta of ['ofertas', 'plataformas']) {
   ok(`/${carpeta}/ enlaza las ${esperadas.length} fichas en su HTML, con canónica propia`, indice.estado === 200 &&
     indice.texto.includes(`<link rel="canonical" href="https://rwadar.app/${carpeta}/">`) &&
     esperadas.every(r => indice.texto.includes(`href="${r}"`)));
+  // Con sus estilos versionados, como las fichas (el 06/12 la vista previa salió sin CSS).
+  const estilos = [...indice.texto.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map(m => m[1]);
+  const estilosOk = estilos.length > 0 && estilos.every(h => /^\/assets\/[a-z0-9-]+\.[0-9a-f]{12}\.css$/.test(h)) &&
+    (await Promise.all(estilos.map(h => fetch(base + h, { cache: 'no-store' }).then(r => r.status)))).every(e => e === 200);
+  ok(`/${carpeta}/ carga sus estilos versionados (${estilos.length})`, estilosOk);
 }
 const assets = new Set();
 for (const nombre of paginasFichas) {
