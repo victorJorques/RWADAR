@@ -19,6 +19,9 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Sincronizado después:** `sincronizar.js`, `volcar-seed.js`, fichas de las tres plataformas, CSV y los cuatro textos
   en inglés (`textos-en.json`). La revisión del catálogo no cambia (`3f31209f`); lectura pública de después en
   `…/2026-12-06-v2/lectura-despues-de-43/`.
+- **Publicado:** PR #314 (migración y prueba del radar) y #315 (sincronización y sello); «Publicar web» revisión
+  47655293342 y producción 47655731696, comprobadas con Chromium a 390 y 1366 px (las tres fichas con sus textos nuevos,
+  sin errores de página; Cartagena 16, la primera).
 - **Prueba nueva:** `rwadar-app/probar-textos-radar-43.mjs` (26 comprobaciones, una sola base PGlite para caber en las
   seis partes de la CI; vale con la semilla de antes y con la nueva).
 - **`radar-inicio-navegador.test.mjs` arreglada:** desde el 04/12 el radar de Inicio solo dibuja las más recientes si no
