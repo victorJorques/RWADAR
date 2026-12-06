@@ -102,7 +102,7 @@ export function crearAuthSimulado({ registro = [], responder = null } = {}) {
 
 /* ASSETS como Cloudflare Pages, sobre una carpeta: URL limpias (x.html → /x,
    carpeta/index.html → /carpeta/), redirecciones 308 de las otras formas,
-   _redirects, _headers (comodín *; una cabecera repetida se une con comas) y
+   _redirects, _headers (comodín *; una cabecera repetida se une con comas; «! Nombre» la quita) y
    404.html con estado 404. No sirve los archivos de configuración de Pages. */
 const TIPOS = Object.freeze({ html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'application/javascript',
   mjs: 'application/javascript', json: 'application/json', xml: 'application/xml', txt: 'text/plain; charset=utf-8',
@@ -117,6 +117,9 @@ function leerReglasCabeceras(texto) {
       const patron = new RegExp('^' + linea.trim().replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*')
         .replace(/:[A-Za-z]\w*/g, '[^/]+') + '$');
       reglas.push({ patron, cabeceras: [] });
+    } else if (reglas.length && linea.trim().startsWith('!')) {
+      // «! Nombre» quita esa cabecera puesta por otras reglas (como en Pages; sello, 06/12/2026).
+      reglas.at(-1).cabeceras.push([linea.trim().slice(1).trim(), null]);
     } else if (reglas.length) {
       const dos = linea.indexOf(':');
       if (dos > 0) reglas.at(-1).cabeceras.push([linea.slice(0, dos).trim(), linea.slice(dos + 1).trim()]);
@@ -146,8 +149,12 @@ export function crearAssetsLocales(raiz, { vistaPrevia = false } = {}) {
   const cabecerasDe = (ruta, propias = {}) => {
     const headers = new Headers(propias);
     const vistas = new Map();
+    const quitadas = new Map();
+    for (const regla of reglas) if (regla.patron.test(ruta)) for (const [nombre, valor] of regla.cabeceras)
+      if (valor === null) quitadas.set(nombre.toLowerCase(), regla);
     for (const regla of reglas) if (regla.patron.test(ruta)) for (const [nombre, valor] of regla.cabeceras) {
       const clave = nombre.toLowerCase();
+      if (valor === null || (quitadas.has(clave) && quitadas.get(clave) !== regla)) continue;
       vistas.set(clave, vistas.has(clave) ? vistas.get(clave) + ', ' + valor : valor);
     }
     for (const [nombre, valor] of vistas) headers.set(nombre, valor);
