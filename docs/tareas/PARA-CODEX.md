@@ -6,7 +6,7 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
-## 6 de diciembre de 2026 (80) · Claude · Fichas en inglés en /en/ con hreflang · EN CURSO
+## 6 de diciembre de 2026 (80) · Claude · Fichas en inglés en /en/ con hreflang · PUBLICADO
 
 - **Orden de Víctor:** «ponlo en inglés, ponlo en todos los idiomas que quieras, que salgamos en todos lados».
   Decisión: **solo inglés** por ahora. Cientos de páginas traducidas a máquina en muchos idiomas sin revisar es
@@ -24,6 +24,16 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   - En cada ciclo del catálogo: `node rwadar-fichas-en.js --faltan` (añadido a la skill investigacion-catalogo, §4).
 - **Pruebas:** `probar-fichas` (lista al día, hreflang en los dos sentidos, nunca a medias); `comprobar-publicado`
   pide cada página en inglés en vivo.
+- **Publicado:** 175 páginas en /en/ (PR #333/#334); sitemap con 364 direcciones e IndexNow avisado. Sello en inglés
+  «Listed on RWAdar» oscuro y claro (PR #335 y su sello; «Publicar web» revisión 47705403133 y producción
+  47705596640): `https://rwadar.app/sello/listed-on-rwadar-dark.svg` y `-light.svg` dan 200 con
+  `Cross-Origin-Resource-Policy: cross-origin`.
+- **Correos a las plataformas:** 61 borradores SIN ENVIAR en el Gmail personal de Víctor (7 en castellano, 54 en
+  inglés), uno por plataforma con dirección pública de contacto o prensa: enlace a su ficha, «si algo está mal,
+  respondednos con la fuente oficial», gratis y sin pago, y el código del sello (no es certificación ni aval). Las
+  respuestas, a rwadares@gmail.com. Los envía Víctor.
+- **Aviso de las listas /ofertas/ y /plataformas/:** no salió hoy porque ya iban 3 avisos el 06/12; queda programado
+  para la mañana del 07/12 (ver la entrada siguiente si cambia).
 
 ## 6 de diciembre de 2026 (79) · Claude · Sello «Ficha en RWAdar» para que las plataformas enlacen · PUBLICADO
 
