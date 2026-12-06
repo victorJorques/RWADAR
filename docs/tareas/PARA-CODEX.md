@@ -6,6 +6,21 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 6 de diciembre de 2026 (81) · Claude · Google Play: cuenta creada, AAB y guía de Play Console · EN CURSO
+
+- **Orden de Víctor:** «Tú arranca ya» (tras crear él la cuenta de desarrollador de Google Play, personal, «No soy
+  comerciante»). Es su permiso para compilar con EAS para las tiendas.
+- **AAB:** «Compilar app Android», perfil `production`, run 47710154015, desde `main` (1.4.2, código 24, el mismo
+  nativo que el APK 1.4.2: el lockfile solo difiere en `cross-spawn`, ver entrada 75; las OTA del runtime 1.4.2(24)
+  valen para las dos). No se ha subido nada a Play: la primera subida la hace Víctor a mano.
+- **Guía para Víctor:** `docs/tienda-play/PASO-A-PASO.md` (crear la app, prueba cerrada de 12 probadores × 14 días,
+  contenido de la app, seguridad de los datos, funciones financieras, ficha y gráficos). Gráficos:
+  `docs/tienda-play/icono-512.png` y `imagen-destacada-1024x500.png`. Faltan las capturas (las hace Víctor en su móvil).
+- **Ojo:** la app pide cuenta para todo desde la 1.4.1; los revisores de Google necesitan una cuenta de prueba que crea
+  Víctor. La ficha antigua de `ENTREGA-TIENDAS-Y-ANUNCIOS.md` decía «No necesitas crear una cuenta»: ya no vale.
+- **Apple:** Víctor se inscribe como Individual (el D-U-N-S solo se pide a empresas). Después, una clave de API de App
+  Store Connect (.p8) guardada como secreto, nunca en el chat.
+
 ## 6 de diciembre de 2026 (80) · Claude · Fichas en inglés en /en/ con hreflang · PUBLICADO
 
 - **Orden de Víctor:** «ponlo en inglés, ponlo en todos los idiomas que quieras, que salgamos en todos lados».
