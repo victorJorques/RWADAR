@@ -1,0 +1,420 @@
+Annex A: Invitation for market initiatives to join Appia analytical and
+practical work
+
+1.        Objective
+Following the Eurosystem report on the public consultation on the Appia Roadmap 1, which
+confirmed strong market interest, and the establishment of the Appia contact group, the
+Eurosystem now invites private collective initiatives 2 to conduct joint public-private work on
+targeted analytical and practical activities supporting the next phase of Appia.
+
+Appia aims to develop the design of a future-ready, integrated European tokenised financial
+ecosystem, and this call is the next step in structuring that collaboration. The three priority topics
+identified through the market consultation, referred to as design streams in this invitation, are
+tokenised deposits and related payments, tokenised securities, and shared network governance.
+Key design questions in these areas, require the combined perspectives of the entities that would
+use, operate and rely on these arrangements, and benefit from joint design and testing under
+realistic conditions of interoperability.
+
+This call, and any subsequent calls, complements the regular strategic dialogue with the Appia
+Contact Group by translating strategic priorities into delivery-focused workstreams centred on
+design and experimentation. Standardisation is out of scope and will be addressed through a
+separate call.
+
+2.        What we are looking for
+
+Collective initiatives are invited to participate in one or more of the following design streams 3:
+
+     I.    Tokenised deposits and related payments. Experimenting with the orchestration of
+           tokenised deposits, including netting, clearing and settlement against mock tokenised
+           central bank money on DLT networks used by the initiative; and jointly exploring ways to
+
+1 ECB (2026), Eurosystem report on the public consultation on the Appia Roadmap, October
+
+2A collective initiative is a group of independent legal entities that come together under a documented arrangement to
+
+collaborate on the development, testing or operation of a solution, or the analysis of a question, in relation to one or
+more of the design streams set out in this call. The initiative should demonstrate an established or clearly defined
+collaborative effort and the capability to carry out the proposed activities.
+3The design streams are the three priority areas of Appia in which collective initiatives may contribute analytical work,
+
+practical experimentation or both.
+         foster adoption and convergence across the pan-European tokenised deposit ecosystem,
+         for example through common business rules or technological synergies.
+  II.    Tokenised securities. Investigating how European tokenised securities can enhance
+         collateral mobility in bilateral and triparty repo and improve liquidity efficiency in clearing
+         and settlement, without compromising safety and finality. Proposals 4 may address one,
+         several or all of three focus areas: (1) tokenised repo and collateral mobility, including
+         central clearing (e.g. CCP functions and tokenised assets as collateral) as well as
+         collateral mobilisation for Eurosystem credit operations; (2) liquidity efficiency in securities
+         clearing and settlement; including the use of composability and transaction orchestration
+         to reduce prefunding needs and enhance liquidity recycling across linked transactions; (3)
+         settlement, interoperability and programmability requirements from market participants
+         and global corporate treasurers, for scalable adoption of tokenised securities or
+         instruments (such as Tokenised Money Market Funds) for cash and liquidity management.
+         Where a proposal addresses more than one focus area, each should be submitted as a
+         separate, self-contained proposal.
+ III.    Shared network governance. Collaborating on governance models for DLT-based
+         shared networks, including rules and frameworks that meet the requirements of potential
+         users of a shared network operating as a utility. The application should propose one or
+         several specific use cases (for instance, tokenised payments) and explain their relevance
+         for assessing governance needs and informing appropriate shared network governance
+         arrangements.
+
+Contributions should be collaborative and focused on these design streams rather than on
+promoting individual products or services. Acceptable outputs include demonstrations built to test
+relevant designs or interoperability questions, proofs of concept, pilots, testing environments,
+technical artefacts, analytical work and documented implementation experience. The work falls
+into two complementary kinds of activity: analytical 5 activities and experimentation 6 activities.
+Further opportunities, such as additional calls, workshops and deep-dives, may be introduced as
+the programme evolves.
+
+3.      Who can apply
+Applications may be submitted by collective initiatives, that work together under a documented
+arrangement Collective initiatives must meet the common criteria in Annex 1, section B, while
+design stream-specific requirements apply in addition, as set out in Annex 1, section C.
+
+Individual market participants cannot apply on their own. They may join a collective initiative as
+one of its members.
+
+
+4A proposal is the submission made by a collective initiative describing an existing or developing solution, or an
+
+analytical question, that it would bring to the design streams, together with the concrete analytical and/or experimental
+contribution it would make to the Appia work programme. A proposal may be submitted on the basis of an existing
+solution or a solution still in development.
+5Analytical activities focus on the development, assessment and refinement of concepts, requirements, business rules,
+
+governance arrangements, operating models and architectural options relevant to the Appia design streams.
+6 Experimentation activities focus on the practical validation of concepts and design choices through demonstrations,
+
+proofs of concept, pilots, simulations, testing environments, interoperability exercises and other forms of applied
+experimentation.
+
+
+
+
+                                                                                                            Page 2 of 10
+4.    How to apply
+
+Complete the online application form, using Annex 2 as guidance on the information required,
+indicating the relevant design stream(s), motivation, expertise, resources, the coordinating entity,
+the two designated experts, the point of contact and proposed contribution for selected
+stream(s).Applications received by 11 December 2026 (12:00 CET) will be considered in the first
+assessment round; later applications will be assessed on a rolling basis.
+Selected initiatives are expected to contribute to Appia work in 2027, with a view to informing the
+development of the Appia blueprint by 2028. The invitation remains open, and further operational
+details will be clarified as the engagement framework and selection process are finalised.
+Applications will be assessed against the eligibility requirements and the expected contribution
+to the selected streams, considering relevance, expertise, practical experience, technical
+readiness, tangible outputs and resource commitment. Geographic and stakeholder diversity will
+also be considered. Contributions submitted in the public consultation may inform future activities,
+subject to the eligibility criteria of this call.
+For more information on the Appia project, please see the dedicated page on the ECB website. If
+you have questions on the application process, or are unsure whether you meet the requirements,
+please contact appia@ecb.europa.eu. before submitting an application. When sending any
+correspondence on this matter, please include a specific subject line ("Appia Invitation for market
+initiatives – [Your organisation name]). The Eurosystem will provide selected participants with
+further details and support as the activities progress.
+
+
+
+
+                                                                                         Page 3 of 10
+Annex 1: Eligibility criteria
+
+
+   A. Applicant types
+
+      Consortia and collective initiatives: Subject to Section B and the stream requirements in Section
+       C.
+      Market stakeholders (individual institutions): Individual institutions may not apply alone. They
+       must participate as members of a collective initiative that meets Section B. Each member should
+       demonstrate relevant expertise in the selected stream(s), evidenced through existing (or
+       developing) initiatives, pilots, proofs of concept, operational deployments, rules, technical
+       implementations              or           documented               market            experience.
+
+   B. Common eligibility criteria for collective initiatives (applicable to all
+      streams)
+
+       Each applicant shall meet the following mandatory criteria:
+
+   a) Collective nature: at least five (5) independent legal entities (within the same collective initiative)
+      that participate actively as peers in the initiative, contributing to its design, testing or analysis. Active
+      participants may represent different parts of the value chain, including, for example, issuers,
+      investors, financial institutions, market infrastructures, corporates and technology providers.
+      Entities belonging to the same corporate group count as one member. Entities that participate
+      only as clients, providers or users of a service, without an active role in the initiative's design or
+      testing, do not count towards this minimum, although they may be named as supporting parties.
+   b) Geographic scope: Members are established in at least two (2) euro area Member States.
+      Consortia with members established in additional EEA countries are strongly encouraged, as
+      broader geographic representation will be given additional weight in assessment. Participation of
+      entities established outside the EEA is permitted.
+   c) Regulated membership: ensure that a majority of the members counted under B.a are authorised,
+      supervised or overseen financial entities under the relevant EU or national frameworks (e.g. CRD,
+      PSD2/EMD, MiFID II, CSDR, MiCAR, DLT Pilot Regime). Other entities, including corporate users
+      and technology providers, may also be counted under criterion B.a provided that they actively
+      contribute to the initiative's design, testing or analysis.
+   d) Governance arrangement: be governed by a documented arrangement between its members
+      (e.g. consortium agreement, MoU, letter of intent, joint venture or cooperative), with a coordinating
+      entity established in the EU mandated to represent the initiative and nominate its representatives.
+   e) Designated experts and point of contact: appoint two (2) designated experts from two different
+      member institutions, one business expert and one technical expert (or a governance expert where
+      relevant to the stream), with sufficient seniority and expertise. A separate point of contact, distinct
+      from the designated experts, handles coordination, scheduling and administration.
+   f) Commitment: active participation in the Appia work programme, including working sessions,
+      confidentiality and conflict-of-interest compliance, and the ability to deliver tangible outputs
+      (demonstrations, proofs of concept, pilots, testing environments, technical artefacts or documented
+      implementation experience).
+   g) Expertise: demonstrate substantial expertise and practical experience relevant to the selected
+      design stream(s), evidenced through existing or developing initiatives, pilots, proofs of concept,
+      operational deployments, rules, technical implementations or documented market experience.
+
+
+
+
+                                                                                                      Page 4 of 10
+        C. Stream-specific requirements 78
+
+               1. Tokenised deposits and related payments
+Essential
+   I.      Collective nature: as per B.a.
+  II.      Geographic scope: as per B.b.
+ III.      Regulated membership: as per B.c.
+ IV.       Governance arrangement: as per B.d. and B.e. with the representatives serving as designated
+           experts (one business expert and one technical expert).
+  V.       Link to central bank money settlement: at least two (2) members are TARGET participants or
+           eligible for TARGET access under the TARGET Guideline.
+Desired
+   I.      Existing pilot or proof of concept involving tokenised commercial bank money.
+  II.      Mature designs, specifications, technical solution(s) and test environments that could support
+           experimentation.
+ III.      Existing operational platform or test environment that can participate in experimentation.
+IV.        Demonstrated experience in payments, settlement or liquidity management.
+  V.       Demonstrated experience in tokenised finance.
+VI.        Ability to conduct practical interoperability or settlement testing between December 2026 and 2027.
+VII.       Broad geographic coverage and representation of the European market across EEA (European
+           Economic Area) countries.
+VIII.      Participants are encouraged to describe, where relevant, their current understanding of the
+           regulatory framework applicable to the proposed solution (e.g. token classification, regulatory
+           assumptions, or relevant licences).
+
+               2. Tokenised securities
+Proposals may address one, several or all three focus areas: tokenised repo and collateral mobility, liquidity
+efficiency in securities clearing and settlement, and settlement, interoperability and programmability
+requirements to support the scalable adoption of tokenised securities for cash and liquidity management,
+including the needs of market participants and corporate treasurers. Each proposal should be self-
+contained and demonstrate a clear link to central bank money settlement, consistent with the hierarchy of
+money. The expected outcomes will advance and complement the existing Eurosystem work on asset
+transferability and interoperability.
+Essential
+   I.      Collective nature: a lower number of participating entities than mentioned under B.a. will be
+           considered if the participating entities provide an adequate coverage of the selected focus area(s)
+           in terms of business functions/roles in the value chain: for instance two market participants and
+
+
+
+7Essential: are eligibility requirements that every application must satisfy to be considered. They are applied as a gate
+
+at the outset of assessment and serve to narrow the number of responses to those that are capable of contributing
+meaningfully to the relevant design stream. Applications that do not meet all essential criteria will not be assessed
+further.
+8Desired: are not eligibility requirements. They are used in the assessment of eligible applications to identify the most
+
+valuable contributors for each design stream, by reflecting the expertise, existing work and expected input that would
+most advance the objectives of Appia. Applications meeting desired criteria will receive additional weight in
+assessment.
+
+
+
+
+                                                                                                             Page 5 of 10
+        one market DLT operator that are eligible to connect to Pontes. Investors/issuers are welcome and
+        a clear plus.
+  II.   Geographic scope: Members should be established in at least one (1) euro area Member State.
+        Cross-border arrangements involving members established in additional euro area Member States
+        or EEA countries are strongly encouraged and will be positively considered in the assessment.
+        Participation of entities established outside the EEA is permitted.
+ III.   Governance arrangement: as per B.d. and B.e. with the representatives serving as designated
+        experts (one business expert and one technical expert).
+ IV.    Asset class coverage: the proposal covers at least one asset class, that is within the scope of the
+        relevant design stream(s) (e.g. government or sovereign debt, corporate debt, money market
+        instruments or investment fund units).
+ V.     Link to central bank money settlement: at least one (1) member is a TARGET participant or
+        eligible for TARGET access under the TARGET Guideline, or the proposal demonstrates a credible
+        route to settlement in central bank money (e.g. a DvP link with a TARGET participant). Proposals
+        should also explain the envisaged settlement model and the role of the central bank money cash
+        leg.
+ VI.    Regulated or supervised role: at least one member is a regulated or supervised entity responsible
+        for the securities or cash leg of the operations in scope.
+Desired
+The following desired criteria apply to proposals across all three groups in this design stream. They are not
+mandatory, but proposals that meet them will be given additional weight in assessment.
+   I.   Demonstrated experience with tokenised payments or cash legs in securities settlement, including
+        DvP and PvP mechanisms.
+  II.   Interoperability with existing market infrastructures, such as CSDs, CCPs or trading venues, and
+        experience connecting multiple DLT networks or platforms.
+ III.   Existing pilot, proof of concept or live use case involving tokenised repo, collateral management or
+        margin calls, particularly relevant to the tokenised repo and collateral mobility.
+ IV.    Ability to conduct practical experimentation on the collateral and clearing use cases between
+        December 2026 and 2027.
+ V.     Ability to demonstrate how the proposed approach could support interoperability across DLT
+        infrastructures, scalability and the reduction of fragmentation across European market
+        infrastructures.
+ VI.    Tokenised securities or fund units issued, held or traded under an applicable framework (e.g. DLT
+        Pilot Regime, CSDR, MiFID II, UCITS/AIFMD, or national equivalents), which strengthens the
+        realism of the later experimentation.
+VII.    Broad geographic coverage and representation of the European market across EEA countries.
+
+
+            3. Shared network governance
+Essential
+   I.   Collective nature: as per B.a.
+  II.   Geographic scope: as per B.b.
+ III.   Regulated membership: as per B.c.
+ IV.    Governance arrangement: as per B.d and B.e, with the representatives serving as designated
+        experts (one business expert and one technical or governance expert).
+ V.     Link to central bank money settlement: at least two (2) members are TARGET participants or
+        eligible for TARGET access under the TARGET Guideline.
+
+
+
+
+                                                                                                 Page 6 of 10
+ VI.    Relevance for wholesale market use cases which helps to identify the tangible modalities of an
+        adequate shared network governance.
+Desired
+   I.   Availability of a tested environment in which the connection of multiple networks or infrastructures
+        can be validated before full operational use.
+  II.   A governance framework, rulebook, participation model or operating model for a multi-party
+        network or shared infrastructure.
+ III.   Operational experience from operating, coordinating or participating in multi-network, multi-party or
+        interoperable DLT environments.
+ IV.    Demonstration of how a decentralised network model can be operationalised, including governance
+        arrangements, participant access models, compliance controls, liquidity management and
+        interoperability with existing market infrastructures.
+ V.     Broad geographic coverage and representation of the European market across EEA countries.
+
+
+
+
+                                                                                                 Page 7 of 10
+Annex 2:     Application Form
+Applicants should provide the following information in their application. Responses should be concise,
+factual and, where relevant, supported by reference to existing documentation, pilots, proofs of concept or
+operational deployments. The Eurosystem may request further clarification during the assessment.
+    1. Representatives: names, roles, institutions and email addresses of:
+             o two designated experts from two different member institutions: one business expert and
+                 one technical expert (or a governance expert where relevant to the stream), who will attend
+                 working meetings and contribute to the analytical and/or practical work;
+             o a point of contact, distinct from the two designated experts, who provides secretarial and
+                 coordination support, handles scheduling and administration, and is the main contact with
+                 the Eurosystem once work begins.
+    2. Motivation: Applicants should describe their motivation for participating in the Appia analytical and
+       practical work, what they hope to contribute, and what they would consider a successful outcome
+       of this joint public-private initiative. Responses should be specific to the initiative and should not
+       exceed 250 words.
+    3. Description of the solution or initiative: Applicants should explain their solution or initiative,
+       including its purpose, the problem it addresses, the main actors involved and how the proposed
+       arrangement would work in practice, including how it would link to existing infrastructures during
+       the transition or coexistence period. Where the initiative is at an early stage, applicants should
+       describe the concept and its intended development path.
+    4. Maturity and experimentation: Applicants should indicate the current level of maturity of the
+       solution, for example concept, design, prototype, proof of concept, pilot or live deployment, and
+       describe any experimentation already conducted, including its scope, results and limitations.
+       Applicants should also describe the experimentation they propose to carry out within the Appia
+       work programme and the outputs they expect to deliver.
+    5. Design stream of interest: Applicants should identify the design stream(s) to which their
+       application relates, namely (i) tokenised deposits and related payments, (ii) tokenised securities or
+       (iii) shared network governance.
+    6. Market problem and key questions: Applicants should describe the market problem or barrier
+       their initiative seeks to address and identify the key questions the proposed activity is intended to
+       explore. They should also set out the expected insights that may inform future market infrastructure
+       arrangements, including the relevance of these insights for the Appia objectives.
+    7. Stream-specific information:
+
+            a. Tokenised deposits and related payments. For experimentation, applicants may provide
+               information, including, but not limited to, the following:
+                              i. the permissioned DLT network(s) used, and the legal entity responsible
+                                 for its governance and operation (established in the EU/EEA);
+                             ii. the key operational transparency points for each network, including
+                                 validator set, admission rules and hosting location;
+                            iii. confirmation that, where mock tokenised central bank money is used, the
+                                 network operator will accommodate Eurosystem control functions,
+                                 including deployment of Eurosystem smart contracts and node operation,
+                                 and exclusive control over issuance, redemption, access and transaction
+                                 validation.
+
+            b. Tokenised securities. Applicants should indicate the specific topic(s) they wish to cover
+               within the relevant focus area(s), the asset classes concerned, the infrastructures and
+               networks involved, and the settlement model and role of the cash leg, including how the
+               cash leg connects to central bank money.
+
+
+
+
+                                                                                                 Page 8 of 10
+c.   Shared network governance.Applicants should describe the governance model proposed,
+     the network(s) to which it applies, the categories of stakeholders involved, and the
+     governance areas addressed, namely assets and services, network and interoperability,
+     and ecosystem governance. The application should detail the proposed use cases (for
+     instance, tokenised payments) and explain their relevance for identifying and assessing
+     appropriate shared network governance arrangements.
+
+
+
+
+                                                                                 Page 9 of 10
+Annex 3:       Collaboration with the Eurosystem
+
+
+     Participants should take also the following information into consideration:
+
+
+     1. Participation and Remuneration
+
+
+•    Participation in the Appia work is voluntary. Following the selection of the participants, a written
+     agreement will be put in place with the market participant (one organisation or consortium).
+•    Each participant (one organisation or consortium) shall bear its own costs and expenses associated
+     with its participation. The participants will not be reimbursed for their participation.
+•    The Eurosystem shall not provide hosting, infrastructure or technical support for participants'
+     environments. Any Eurosystem-operated components that might be used for the experimentation shall
+     be made available solely for the purposes of the work programme.
+
+
+     2. Intellectual property Rights
+
+Intellectual Property Rights will be elaborated in the written agreement. The main principles are:
+     •    Each participant will retain ownership of its pre-existing intellectual property rights. Ownership of
+          results and deliverables shall be determined in the written agreement.
+     •    The participants may need to grant a temporary right to use code, documentation or other materials
+          to the extent necessary to enable the collaboration and to produce the results.
+
+
+3.       Confidentiality
+
+Confidentiality restrictions will be elaborated in the written agreement. The main principles are:
+
+              •   Participants shall treat all non-public information received in connection with the Appia
+                  work as confidential, use it solely for the purposes of their participation, and not disclose it
+                  to third parties other than subcontractors supporting them in their participation, bound by
+                  equivalent confidentiality obligations, subject to any restrictions stipulated in the written
+                  agreement.
+
+              •   Participants shall not publicise their involvement in the Appia work until the ECB has made
+                  a public announcement identifying the participants, unless the ECB has given prior written
+                  approval for a specific communication.
+
+
+4.       Data protection
+
+Personal data protection will be elaborated in the written agreement. The main principles are:
+
+              •   Personal data processing shall be governed by applicable law (e.g. Regulation (EU)
+                  2016/679 (GDPR), Regulation (EU) 2018/1725, national law).
+
+
+
+
+                                                                                                     Page 10 of 10
+

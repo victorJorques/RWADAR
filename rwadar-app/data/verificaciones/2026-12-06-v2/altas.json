@@ -1,0 +1,1281 @@
+{
+  "fecha": "2026-12-06",
+  "regiones": [],
+  "plataformas": [
+    {
+      "slug": "oztokenize",
+      "nombre": "OZTokenize",
+      "publica": {
+        "categoria_slug": "infraestructura",
+        "region_slug": "asia-pacifico",
+        "actor": "Infraestructura",
+        "acceso": "Acreditado",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://oztokenize.com.au/",
+        "aval": "OZTokenize Pty Ltd dice en su web ser representante autorizada (n.º 001321301) de Capital Matters RE Services Limited, titular de una licencia australiana de servicios financieros (AFSL 563036). No lo hemos comprobado en el registro de ASIC.",
+        "nota": "Plataforma australiana, de Nortech Labs, para tokenizar activos reales, dar de alta a los inversores y administrar la inversión. Solo para clientes mayoristas, tras verificar su identidad y esa condición; su web no publica las condiciones de ninguna oferta."
+      },
+      "fuentes": [
+        {
+          "id": "oztokenize-web",
+          "tipo": "empresa",
+          "titulo": "OZTokenize · Australian asset tokenisation",
+          "url": "https://oztokenize.com.au/",
+          "primaria": true,
+          "consultadaEl": "2026-12-06"
+        }
+      ],
+      "comprobaciones": {
+        "oztokenize-web": [
+          "authorised representative 001321301 of Capital Matters RE Services Limited, holder of AFSL 563036",
+          "For eligible wholesale clients",
+          "Identity verification and wholesale eligibility are reviewed separately",
+          "A Nortech Labs company",
+          "Register your interest"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web presenta la plataforma (documentos de la inversión, alta de inversores y administración), invita a registrar interés y anuncia una inversión para mayoristas, sin publicar sus condiciones.",
+          "fuentes": [
+            "oztokenize-web"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "no_verificable",
+          "detalle": "Dice ser representante autorizada n.º 001321301 de Capital Matters RE Services Limited (AFSL 563036); no lo hemos comprobado en el registro de ASIC.",
+          "fuentes": [
+            "oztokenize-web"
+          ]
+        },
+        "acceso": {
+          "estado": "confirmado_condicionado",
+          "detalle": "Solo clientes mayoristas admitidos, con verificación de la identidad y de esa condición antes de participar; no dice si admite a residentes de fuera de Australia.",
+          "fuentes": [
+            "oztokenize-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "no_minorista",
+            "detalle": "No es para el pequeño inversor: solo admite clientes mayoristas según la ley australiana.",
+            "fuentes": [
+              "oztokenize-web"
+            ]
+          },
+          {
+            "codigo": "licencia_de_tercero",
+            "detalle": "La licencia es de otra empresa (Capital Matters RE Services Limited); OZTokenize actúa como su representante.",
+            "fuentes": [
+              "oztokenize-web"
+            ]
+          },
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Plataforma de Australia. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "fuentes": [
+              "oztokenize-web"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "ofertas": [
+    {
+      "oferta": {
+        "slug": "bondea-laisves-59-tramo-ii",
+        "tipo": "rendimiento",
+        "titulo": "Laisvės 59 en Vilna: segundo tramo de bonos en Bondea, anunciado y todavía sin abrir",
+        "plataformaSlug": "bondea",
+        "plataformaNombre": "Bondea",
+        "categoria": "Inmobiliario",
+        "pais": "LT",
+        "resumen": "Bondea, plataforma lituana de financiación participativa, anuncia como próximo el segundo tramo de bonos del proyecto Laisvės 59, en Vilna: quiere captar 1.580.000 € con bonos de 500 €, a 23 meses y con un interés anunciado del 8,5 % anual que se paga una vez al año. El 06/12 no había abierto ni captado nada.",
+        "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+        "cta": "Ver fuente",
+        "imagenAlt": "Laisvės 59 en Vilna: segundo tramo de bonos en Bondea, anunciado y todavía sin abrir",
+        "verificadaEl": "2026-12-06",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": true,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "no_verificable",
+        "coleccion": "en_camino",
+        "moneda": "EUR",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Estado",
+            "valor": "Anunciado como próximo; 0 € captados de 1.580.000 € (06/12/2026)"
+          },
+          {
+            "etiqueta": "Mínimo",
+            "valor": "500 € (un bono)"
+          },
+          {
+            "etiqueta": "Interés anunciado",
+            "valor": "8,5 % anual, pagado una vez al año (horquilla anunciada del 8,5 % al 10 %)"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "23 meses"
+          },
+          {
+            "etiqueta": "Préstamo sobre garantía",
+            "valor": "LTV del 70 %"
+          },
+          {
+            "etiqueta": "Riesgo según Bondea",
+            "valor": "B («bajo»), calificación de la propia plataforma"
+          },
+          {
+            "etiqueta": "Registro",
+            "valor": "Los bonos de Bondea se anotan en una cuenta de valores de Axiology DLT"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Todavía no se puede suscribir: Bondea lo anuncia como próximo y no hemos comprobado la fecha de apertura.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Es financiación participativa a un promotor: si el proyecto no va bien, puedes perder lo invertido.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "La información completa del proyecto y sus documentos solo se ven con una cuenta de Bondea: no hemos leído el documento de este tramo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "La ficha anuncia hasta un 10 % que no se explica sin entrar en la cuenta; el interés anual que enseña es el 8,5 %.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "La calificación de riesgo «B (bajo)» es de la propia Bondea, no de una agencia independiente.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "A los no residentes en Lituania, Bondea les retiene un 15 % de impuesto lituano sobre los intereses.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "La financiación participativa no está cubierta por los fondos de garantía de depósitos ni de inversores.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          }
+        ],
+        "fuentesActuales": [
+          "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+          "https://bondea.lt/lt/duk"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-06",
+        "descripcion": "Bondea, plataforma lituana de financiación participativa, anuncia como próximo («Will be announced soon») el segundo tramo de bonos del proyecto Laisvės 59, en Laisvės pr. 59 (Vilna, Lituania). Según su ficha pública, quiere captar 1.580.000 € con bonos de 500 € cada uno, a 23 meses, con un interés anual del 8,5 % que se paga una vez al año (la ficha anuncia una horquilla del 8,5 % al 10 %), un LTV del 70 % y una calificación de riesgo propia de «B (bajo)». El 06/12/2026 no había captado nada y la información completa pedía cuenta. El primer tramo del mismo proyecto captó 656.000 € y figura como financiado. Según Bondea, los bonos que se compran en su plataforma se anotan en una cuenta de valores de Axiology DLT, sociedad de valores lituana.",
+        "fuentes": [
+          "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+          "https://bondea.lt/lt/duk"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Bondea (plataforma de financiación participativa de Lituania)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "La sociedad del proyecto (la ficha pública no da su nombre)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Bonos (obligaciones) del proyecto; no la propiedad del inmueble"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 500 € (un bono)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto en Bondea (Bond price: 500 EUR)."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: admite residentes de Lituania y de otros países, sin lista",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://bondea.lt/lt/duk",
+            "alcance": "Preguntas frecuentes de Bondea: quién puede invertir."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al vencimiento (23 meses); la ficha no menciona venta antes",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto (Bond duration: 23 months)."
+          },
+          {
+            "etiqueta": "Interés anunciado",
+            "valor": "8,5 % anual, una vez al año (horquilla anunciada del 8,5 % al 10 %)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto (Annual interest rate 8.50%; Annual profitability 8.50%-10%; Interest paid frequency: Yearly)."
+          },
+          {
+            "etiqueta": "Estado de la oferta · 06/12/2026",
+            "valor": "Anunciada como próxima; 0 € de 1.580.000 €",
+            "fechaDato": "2026-12-06",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto (Will be announced soon; Raised: 0 €; Goal: 1 580 000 €)."
+          },
+          {
+            "etiqueta": "Registro en DLT",
+            "valor": "Según Bondea, sus bonos se anotan en una cuenta de valores de Axiology DLT; no hemos visto el registro de este tramo",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://bondea.lt/lt/duk",
+            "alcance": "Preguntas frecuentes de Bondea."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "LT"
+          ],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://bondea.lt/lt/duk",
+              "titulo": "Bondea · preguntas frecuentes",
+              "literal": "Investuoti ir registruotis gali ne jaunesni nei 18 metų asmenys – tiek Lietuvos, tiek užsienio valstybių gyventojai.",
+              "consultadaEl": "2026-12-06"
+            }
+          ],
+          "nota": "Bondea admite a residentes de Lituania y de otros países, mayores de 18 años y con la identidad verificada, pero no publica qué países: fuera de Lituania, sin confirmar.",
+          "notaEn": "Bondea accepts residents of Lithuania and other countries, aged 18+ with verified identity, but does not say which countries: outside Lithuania, unconfirmed.",
+          "verificadaEl": "2026-12-06"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-06",
+        "anadidaEl": "2026-12-06",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Bondea dice tener licencia de financiación participativa del Banco de Lituania; no lo hemos comprobado en su registro, y no está inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "Bondea · preguntas frecuentes",
+            "url": "https://bondea.lt/lt/duk"
+          },
+          "consultadaEl": "2026-12-06"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "No hay documento en castellano a la vista: la ficha está en inglés y lituano, y la información completa pide cuenta.",
+          "fuente": {
+            "titulo": "Bondea · ficha del proyecto Laisvės 59 (tramo II)",
+            "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche"
+          },
+          "consultadaEl": "2026-12-06"
+        },
+        "minimoCorto": "500 €",
+        "salidaCorta": "Al vencimiento (23 meses)",
+        "puntos": []
+      },
+      "editorial": {
+        "escena": "edificio",
+        "op": {
+          "pisos": 5,
+          "mat": "arena",
+          "semilla": 1206
+        },
+        "lugar": "Vilna · Lituania",
+        "pasos": [
+          "Suscribes el bono cuando abra",
+          "Interés una vez al año",
+          "Recuperas el nominal al final"
+        ],
+        "concepto": "un conjunto de edificios nuevos en Vilna",
+        "foto": {
+          "modelo": "realvisxl",
+          "semilla": 1206,
+          "encuadre": "70% 55%",
+          "concepto": "unos bloques nuevos de ladrillo de pocas plantas junto a una avenida de una ciudad báltica, imagen genérica; no el proyecto real",
+          "prompt": "new development of five-storey brick and pale pink blocks beside a wide tree-lined avenue in a Baltic city residential district, older panel housing blocks behind, autumn trees, clear daylight, no signs, no logos, no people"
+        }
+      }
+    }
+  ],
+  "actualizaciones": [
+    {
+      "slug": "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+      "oferta": {
+        "slug": "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+        "tipo": "rendimiento",
+        "titulo": "Vivienda Pottendorfer Straße 62 · Wiener Neustadt",
+        "plataformaSlug": "brickwise",
+        "plataformaNombre": "Brickwise",
+        "categoria": "Inmobiliario",
+        "pais": "AT",
+        "resumen": "Participaciones tokenizadas (Genussscheine) de Green-Point 62 GmbH ligadas a las rentas de un inmueble en Wiener Neustadt. Hoy solo se compran a otros inversores en el mercado de la app.",
+        "url": "https://app.brickwise.at/desktopWeb/marketplace",
+        "cta": "Ver fuente",
+        "imagenAlt": "Vivienda Pottendorfer Straße 62 · Wiener Neustadt",
+        "verificadaEl": "2026-12-06",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": null,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "metricas": [
+          {
+            "etiqueta": "Precio de emisión original",
+            "valor": "100,44 €"
+          },
+          {
+            "etiqueta": "Comisión por operación",
+            "valor": "1,5 % comprador y 1,5 % vendedor"
+          },
+          {
+            "etiqueta": "Intermediario",
+            "valor": "Agente vinculado de Effecta GmbH (BaFin)"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Primera cancelación a los 15 años"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "6 de 7"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Solo reventa entre inversores: la compra depende de que haya vendedor y la salida de que haya comprador.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Cuenta abierta a residentes del EEE (España incluida); esta emisión no pide número fiscal austriaco, pero no consta que se comercialice en España y la documentación está en alemán.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Riesgo 6 de 7 en el KID; posible pérdida total.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "La API describe un alquiler que terminó el 30/11/2025 y no informa de otro; la rentabilidad no se muestra.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "La garantía hipotecaria sigue pendiente de inscripción según la API.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Cada venta se anuncia con su precio y su número de participaciones; no consta que se pueda comprar solo una parte. El comprador paga además un 1,5 % de comisión.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Los precios y el libro de órdenes cambian a diario: compruébalos en la app del proveedor antes de operar.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "El emisor retiene en Austria el impuesto KESt de cada reparto; al vender no hay retención y la ganancia la declaras tú.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          }
+        ],
+        "estadoRevision": "no_verificable",
+        "fuentesActuales": [
+          "https://app.brickwise.at/desktopWeb/marketplace",
+          "https://api.app.brickwise.at/api/v2/assets",
+          "https://www.brickwise.at/assets/at0000a324b4",
+          "https://cdn.brickwise.at/bf300673-e32d-4f8d-9328-9fc5dbda049c.pdf",
+          "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf"
+        ],
+        "coleccion": "secundario",
+        "moneda": "EUR",
+        "patrocinada": false
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-06",
+        "descripcion": "Participaciones tokenizadas (Genussscheine) de Green-Point 62 GmbH ligadas a las rentas de un inmueble en Wiener Neustadt. Hoy solo se compran a otros inversores en el mercado de la app. Qué se adquiere: Genussschein tokenizado perpetuo de capital ajeno (participationRightDebtCapital)",
+        "fuentes": [
+          "https://app.brickwise.at/desktopWeb/marketplace",
+          "https://www.brickwise.at/marketplace",
+          "https://api.app.brickwise.at/api/v2/assets",
+          "https://www.brickwise.at/assets/at0000a324b4",
+          "https://cdn.brickwise.at/bf300673-e32d-4f8d-9328-9fc5dbda049c.pdf",
+          "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf",
+          "https://api.app.brickwise.at/api/v1/assets",
+          "https://cdn.brickwise.at/legal/Kosteninformationen_Brickwise.pdf",
+          "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+          "https://www.brickwise.at/imprint",
+          "https://storage.googleapis.com/brickwise_templates/assets/AT0000A324B4/AT0000A324B4_Ruecktrittsbelehrung.pdf",
+          "https://www.brickwise.at/support/wie-sind-die-ertrage-zu-versteuern-2"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Brickwise"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Brickwise Investment GmbH (agente vinculado de Effecta GmbH)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Green-Point 62 GmbH (FN 329414 h)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Genussschein tokenizado perpetuo de capital ajeno (participationRightDebtCapital)"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          },
+          {
+            "etiqueta": "Identificador",
+            "valor": "ISIN AT0000A324B4"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Destino de consulta comprobado",
+            "valor": "Mercado público de Brickwise",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://app.brickwise.at/desktopWeb/marketplace",
+            "alcance": "Destino público del proveedor comprobado el 06/12/2026 (mercado de la app abierto sin sesión). No renueva cifras económicas ni acredita una oferta abierta o ejecutable."
+          },
+          {
+            "etiqueta": "Moneda · 06/12/2026",
+            "valor": "EUR",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://www.brickwise.at/marketplace",
+            "alcance": "Visto en la fuente oficial el 06/12/2026."
+          },
+          {
+            "etiqueta": "Precio · consulta 06/12/2026",
+            "valor": "Ausgabepreis: EUR 100,44",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/bf300673-e32d-4f8d-9328-9fc5dbda049c.pdf",
+            "alcance": "Precio de la suscripción original, no precio actual ni mínimo de reventa. Localizador: Investitionsbedingungen (Stand 27.12.2022), p. 4."
+          },
+          {
+            "etiqueta": "Mínimo de inversión · consulta 06/12/2026",
+            "valor": "Mindestzeichnungsbetrag: EUR 100,44",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/bf300673-e32d-4f8d-9328-9fc5dbda049c.pdf",
+            "alcance": "Mínimo de la suscripción original (ya cerrada). El mínimo de compra en reventa no está documentado en las fuentes leídas. Localizador: Investitionsbedingungen (Stand 27.12.2022), p. 4."
+          },
+          {
+            "etiqueta": "Qué se adquiere · consulta 06/12/2026",
+            "valor": "Genussschein ... läuft grundsätzlich endlos/ewig (\"Perpetual\")",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf",
+            "alcance": "API: «Grundbücherliche Besicherung noch ausstehend» (garantía hipotecaria aún pendiente en 2026, emisión de 2023). Localizador: Basisinformationsblatt, p. 1."
+          },
+          {
+            "etiqueta": "Salida · consulta 06/12/2026",
+            "valor": "die ordentliche Kündigung ist erstmals nach 15 (fünfzehn) Jahren ab dem Ausgabetag und sodann alle ...",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/bf300673-e32d-4f8d-9328-9fc5dbda049c.pdf",
+            "alcance": "Recomendación de 5 años del KID no equivale a reembolso a 5 años. La copia del contrato en storage.googleapis.com tiene otro SHA-256 (22 p. frente a 23 p.); no cotejada. Localizador: Investitionsbedingungen (Datum 27.12.2022), p. 4."
+          },
+          {
+            "etiqueta": "Riesgos · consulta 06/12/2026",
+            "valor": "Wir haben dieses Produkt auf einer Skala von 1 bis 7 in die Risikoklasse 6 eingestuft",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf",
+            "alcance": "Pérdida total posible; sin protección de depósitos. KID solo en alemán. Localizador: Basisinformationsblatt, p. 2 (riesgo) y p. 3 (tenencia)."
+          },
+          {
+            "etiqueta": "Comisiones · consulta 06/12/2026",
+            "valor": "Vermittlungsgebühr 1,50% ... wird jedem/jeder Investor:in, die an einer Transaktion beteiligt ist (Käufer:in und Verkäufer:in), in Rechnung gestellt",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/legal/Kosteninformationen_Brickwise.pdf",
+            "alcance": "Comisión del intermediario sobre el importe de cada operación; los costes del producto (RIY) están en el KID de cada emisión y no se suman mecánicamente. Localizador: Kosteninformationen Brickwise, p. 1 (Last-Modified 01/04/2023)."
+          },
+          {
+            "etiqueta": "Acceso desde España · consulta 06/12/2026",
+            "valor": "Jede Person mit einem Wohnsitz in einem der EWR-Mitgliedstaaten kann einen Account eröffnen.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+            "alcance": "Abrir cuenta no confirma que cada emisión se distribuya en España; exige KYC, test de conveniencia y app propia. Effecta figura en la CNMV en libre prestación (RTO), sin agentes notificados. Documentación solo en alemán. Localizador: FAQ «Kann ich einen Account von jedem Land aus eröffnen?»."
+          },
+          {
+            "etiqueta": "Entidad que comercializa · consulta 06/12/2026",
+            "valor": "Die Brickwise Investment GmbH ist vertraglich gebundener Vermittler im Sinne von § 3 (2) WpIG und wird ... ausschließlich für Rechnung und unter Haftung der Effecta GmbH, Florstadt, tätig.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://www.brickwise.at/imprint",
+            "alcance": "Contrastado con el registro de agentes vinculados de la BaFin (nº 80174029, activo). Localizador: Impressum."
+          },
+          {
+            "etiqueta": "Custodia · consulta 06/12/2026",
+            "valor": "Die Verwaltung und Übertragung der Token erfolgt ausschließlich eigenverantwortlich durch den Anleger.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf",
+            "alcance": "La recuperación de una cuenta exige identificación notarial (~120 € según Kosteninformationen p. 1, nota 3). Localizador: Basisinformationsblatt, p. 1 «Art»."
+          },
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 82 € la participación en reventa (06/12)",
+            "fechaDato": "2026-12-04",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://app.brickwise.at/desktopWeb/marketplace",
+            "alcance": "Redacción en castellano del dato comprobado en la fuente el 06/12/2026. Precio por participación de la venta más barata del mercado de la app ese día, más un 1,5 % de comisión; a ese precio había 1 participación a la venta. Brickwise no publica un mínimo en reventa ni si una orden se puede comprar en parte. El precio lo fija cada vendedor y cambia a diario. No es el precio de emisión."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: cuenta para residentes del EEE (España incluida); no consta que esta emisión se distribuya en España.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+            "alcance": "Comprobado de nuevo en la fuente el 06/12/2026. Página de ayuda de Brickwise; documentos de la emisión solo en alemán."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Primera cancelación a los 15 años de la emisión; antes, solo vendiendo en la app si hay comprador (1,5 % de comisión)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/bf300673-e32d-4f8d-9328-9fc5dbda049c.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 06/12/2026. Contrato de la emisión (en alemán), punto 10.2: la primera cancelación ordinaria es a los 15 años de la emisión y después cada 15 años."
+          },
+          {
+            "etiqueta": "Venta más barata · 06/12/2026",
+            "valor": "82,00 € por participación (1 a ese precio, orden del 01/12/2026)",
+            "fechaDato": "2026-12-04",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://api.app.brickwise.at/api/v1/assets",
+            "alcance": "Libro de órdenes de la app de Brickwise leído el 06/12/2026 (10:59 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+          },
+          {
+            "etiqueta": "Orden de venta de menor importe · 06/12/2026",
+            "valor": "1 participación a 82,00 € (83,23 € con el 1,5 %)",
+            "fechaDato": "2026-12-04",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://api.app.brickwise.at/api/v1/assets",
+            "alcance": "Libro de órdenes de la app de Brickwise leído el 06/12/2026 (10:59 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+          },
+          {
+            "etiqueta": "Participaciones en venta · 06/12/2026",
+            "valor": "96",
+            "fechaDato": "2026-12-04",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://api.app.brickwise.at/api/v2/assets",
+            "alcance": "Participaciones de esta emisión a la venta entre inversores ese día (suma de las órdenes abiertas en la app). Cambia a diario."
+          },
+          {
+            "etiqueta": "Mejor oferta de compra · 06/12/2026",
+            "valor": "65,00 € (1 participación, orden del 05/12/2026)",
+            "fechaDato": "2026-12-04",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://api.app.brickwise.at/api/v1/assets",
+            "alcance": "Libro de órdenes de la app de Brickwise leído el 06/12/2026 (10:59 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+          },
+          {
+            "etiqueta": "Desistimiento",
+            "valor": "No hay derecho de desistimiento al comprar en reventa",
+            "fechaDato": "2026-07-10",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A324B4/AT0000A324B4_Ruecktrittsbelehrung.pdf",
+            "alcance": "Instrucciones de desistimiento de Brickwise para esta emisión (en alemán, versión del 10/07/2026), punto 2: en el mercado secundario no hay derecho de desistimiento."
+          },
+          {
+            "etiqueta": "Número fiscal austriaco · 06/12/2026",
+            "valor": "No hace falta (producto con retención austriaca KESt)",
+            "fechaDato": "2026-12-04",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://www.brickwise.at/support/wie-sind-die-ertrage-zu-versteuern-2",
+            "alcance": "Ayuda de Brickwise «Wie sind die Erträge zu versteuern?» y código público de la app, consultados el 06/12/2026: los productos con retención KESt se pueden comprar sin número fiscal austriaco."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "EEE"
+          ],
+          "excluidos": [
+            "*"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+              "titulo": "Brickwise · ¿Puedo abrir una cuenta desde cualquier país?",
+              "literal": "Kann ich einen Account von jedem Land aus eröffnen? Jede Person mit einem Wohnsitz in einem der EWR-Mitgliedstaaten kann einen Account eröffnen.",
+              "consultadaEl": "2026-12-06"
+            }
+          ],
+          "nota": "Brickwise abre cuenta a cualquier residente del Espacio Económico Europeo y compra y vende en su mercado entre inversores. Fuera del EEE, no.",
+          "notaEn": "Brickwise opens accounts for any resident of the European Economic Area, who can buy and sell on its investor market. Outside the EEA, no.",
+          "verificadaEl": "2026-12-06"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-06",
+        "anadidaEl": "2026-09-30",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Effecta (BaFin) figura en la CNMV, pero Brickwise, el agente que te vende, no consta notificado para operar en España.",
+          "fuente": {
+            "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
+          },
+          "consultadaEl": "2026-12-06"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Solo hay un KID en alemán y una ficha de la ley austriaca de financiación alternativa; ninguno cubre su venta en España.",
+          "fuente": {
+            "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A324B4)",
+            "url": "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf"
+          },
+          "consultadaEl": "2026-12-06"
+        },
+        "minimoCorto": "Desde 82 € la participación (06/12)",
+        "salidaCorta": "Primera cancelación a 15 años; reventa",
+        "puntos": [
+          {
+            "texto": "Reventa activa en la app",
+            "fuente": {
+              "titulo": "Brickwise · mercado de reventa en la app (06/12/2026)",
+              "url": "https://app.brickwise.at/desktopWeb/marketplace"
+            }
+          }
+        ]
+      },
+      "nota": "Releída hoy; mínimo de la tarjeta: 73 € → 82 €; venta más barata: 73,00 € por participación (1 a ese precio, orden del 04/12/2026) → 82,00 € por participación (1 a ese precio, orden del 01/12/2026); orden de venta de menor importe: 1 participación a 73,00 € (74,10 € con el 1,5 %) → 1 participación a 82,00 € (83,23 € con el 1,5 %); participaciones en venta: 97 → 96; mejor oferta de compra: 19,00 € (3 participaciones, orden del 06/11/2025) → 65,00 € (1 participación, orden del 05/12/2026)"
+    },
+    {
+      "slug": "local-de-estanco-klagenfurt",
+      "oferta": {
+        "slug": "local-de-estanco-klagenfurt",
+        "tipo": "rendimiento",
+        "titulo": "Local de estanco · Klagenfurt",
+        "plataformaSlug": "brickwise",
+        "plataformaNombre": "Brickwise",
+        "categoria": "Inmobiliario",
+        "pais": "AT",
+        "resumen": "Participaciones tokenizadas (Genussscheine) de Brick Qogir GmbH & Co KG ligadas a las rentas de un inmueble en Klagenfurt. Hoy solo se compran a otros inversores en el mercado de la app.",
+        "url": "https://app.brickwise.at/desktopWeb/marketplace",
+        "cta": "Ver fuente",
+        "imagenAlt": "Local de estanco · Klagenfurt",
+        "verificadaEl": "2026-12-06",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": null,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "metricas": [
+          {
+            "etiqueta": "Precio de emisión original",
+            "valor": "100,02 €"
+          },
+          {
+            "etiqueta": "Comisión por operación",
+            "valor": "1,5 % comprador y 1,5 % vendedor"
+          },
+          {
+            "etiqueta": "Intermediario",
+            "valor": "Agente vinculado de Effecta GmbH (BaFin)"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Sin reembolso ordinario; solo reventa"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "6 de 7"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Solo reventa entre inversores: la compra depende de que haya vendedor y la salida de que haya comprador.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Cuenta abierta a residentes del EEE, pero la app no deja comprar esta emisión sin número fiscal austriaco; no consta que se comercialice en España y la documentación está en alemán.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Para comprar hace falta un número fiscal austriaco: se pide a Hacienda de Austria y, según Brickwise, pedirlo con el asesor fiscal que te presenta no cuesta nada. Las rentas tributan en Austria (la emisora presenta una declaración conjunta) y, si vendes con ganancia, pagas allí la ImmoESt.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Riesgo 6 de 7 en el KID; posible pérdida total.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Cada venta se anuncia con su precio y su número de participaciones; no consta que se pueda comprar solo una parte. El comprador paga además un 1,5 % de comisión.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          },
+          {
+            "texto": "Los precios y el libro de órdenes cambian a diario: compruébalos en la app del proveedor antes de operar.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-06"
+          }
+        ],
+        "estadoRevision": "no_verificable",
+        "fuentesActuales": [
+          "https://app.brickwise.at/desktopWeb/marketplace",
+          "https://www.brickwise.at/assets/at0000a2u5v3",
+          "https://cdn.brickwise.at/5602c0af-8376-4e87-a53d-d6277428d333.pdf",
+          "https://cdn.brickwise.at/a53b857c-4664-4a58-a6a6-11e8b2a4f911.pdf"
+        ],
+        "coleccion": "secundario",
+        "moneda": "EUR",
+        "patrocinada": false
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-06",
+        "descripcion": "Participaciones tokenizadas (Genussscheine) de Brick Qogir GmbH & Co KG ligadas a las rentas de un inmueble en Klagenfurt. Hoy solo se compran a otros inversores en el mercado de la app. Qué se adquiere: Genussschein tokenizado perpetuo (participación en el excedente de alquiler y en la venta del inmueble); securityType=participationRightEquity",
+        "fuentes": [
+          "https://app.brickwise.at/desktopWeb/marketplace",
+          "https://www.brickwise.at/assets/at0000a2u5v3",
+          "https://cdn.brickwise.at/5602c0af-8376-4e87-a53d-d6277428d333.pdf",
+          "https://cdn.brickwise.at/a53b857c-4664-4a58-a6a6-11e8b2a4f911.pdf",
+          "https://api.app.brickwise.at/api/v1/assets",
+          "https://cdn.brickwise.at/legal/Kosteninformationen_Brickwise.pdf",
+          "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+          "https://www.brickwise.at/imprint",
+          "https://api.app.brickwise.at/api/v2/assets",
+          "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2U5V3/AT0000A2U5V3_Ruecktrittsbelehrung.pdf",
+          "https://www.brickwise.at/support/wie-sind-die-ertrage-zu-versteuern-2"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Brickwise"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Brickwise Investment GmbH (agente vinculado de Effecta GmbH)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Brick Qogir GmbH & Co KG (FN 549470 w)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Genussschein tokenizado perpetuo (participación en el excedente de alquiler y en la venta del inmueble); securityType=participationRightEquity"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          },
+          {
+            "etiqueta": "Identificador",
+            "valor": "ISIN AT0000A2U5V3"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Destino de consulta comprobado",
+            "valor": "Mercado público de Brickwise",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://app.brickwise.at/desktopWeb/marketplace",
+            "alcance": "Destino público del proveedor comprobado el 06/12/2026 (mercado de la app abierto sin sesión). No renueva cifras económicas ni acredita una oferta abierta o ejecutable."
+          },
+          {
+            "etiqueta": "Moneda · 06/12/2026",
+            "valor": "EUR",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://app.brickwise.at/desktopWeb/marketplace",
+            "alcance": "Visto en la fuente oficial el 06/12/2026."
+          },
+          {
+            "etiqueta": "Plazo · 06/12/2026",
+            "valor": "indefinido",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://app.brickwise.at/desktopWeb/marketplace",
+            "alcance": "Visto en la fuente oficial el 06/12/2026."
+          },
+          {
+            "etiqueta": "Precio · consulta 06/12/2026",
+            "valor": "Ausgabepreis: EUR 100,02",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/5602c0af-8376-4e87-a53d-d6277428d333.pdf",
+            "alcance": "Precio de la suscripción original, no precio actual ni mínimo de reventa. Localizador: Investitionsbedingungen (Stand 30.11.2021), p. 4."
+          },
+          {
+            "etiqueta": "Mínimo de inversión · consulta 06/12/2026",
+            "valor": "Mindestzeichnungsbetrag: EUR 100,02",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/5602c0af-8376-4e87-a53d-d6277428d333.pdf",
+            "alcance": "Mínimo de la suscripción original (ya cerrada). El mínimo de compra en reventa no está documentado en las fuentes leídas. Localizador: Investitionsbedingungen (Stand 30.11.2021), p. 4."
+          },
+          {
+            "etiqueta": "Qué se adquiere · consulta 06/12/2026",
+            "valor": "Das Produkt läuft endlos/ewig (\"Perpetual\") und kann durch den Anleger nur dann gekündigt werden, wenn die Token nicht mehr in den Handel auf einem öffentlich zugänglichen Marktplatz einbezogen sind.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/a53b857c-4664-4a58-a6a6-11e8b2a4f911.pdf",
+            "alcance": "No da propiedad del inmueble ni participación societaria. El landRegisterMortgageStatusText de la API dice «Grundbücherlich besicherter Genussschein». Localizador: Basisinformationsblatt, p. 1 «Art»."
+          },
+          {
+            "etiqueta": "Salida · consulta 06/12/2026",
+            "valor": "Ordentliche Kündigung: Nein (siehe zu den Ausnahmen Punkt 11)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/5602c0af-8376-4e87-a53d-d6277428d333.pdf",
+            "alcance": "La venta exige comprador y la transmisión requiere consentimiento previo del emisor según las condiciones del contrato. Localizador: Investitionsbedingungen, p. 4."
+          },
+          {
+            "etiqueta": "Riesgos · consulta 06/12/2026",
+            "valor": "Wir haben dieses Produkt auf einer Skala von 1 bis 7 in die Risikoklasse 6 eingestuft",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/a53b857c-4664-4a58-a6a6-11e8b2a4f911.pdf",
+            "alcance": "Pérdida total posible; sin protección de depósitos. KID solo en alemán. Localizador: Basisinformationsblatt, p. 2 (riesgo) y p. 3 (tenencia)."
+          },
+          {
+            "etiqueta": "Comisiones · consulta 06/12/2026",
+            "valor": "Vermittlungsgebühr 1,50% ... wird jedem/jeder Investor:in, die an einer Transaktion beteiligt ist (Käufer:in und Verkäufer:in), in Rechnung gestellt",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/legal/Kosteninformationen_Brickwise.pdf",
+            "alcance": "Comisión del intermediario sobre el importe de cada operación; los costes del producto (RIY) están en el KID de cada emisión y no se suman mecánicamente. Localizador: Kosteninformationen Brickwise, p. 1 (Last-Modified 01/04/2023)."
+          },
+          {
+            "etiqueta": "Acceso desde España · consulta 06/12/2026",
+            "valor": "Jede Person mit einem Wohnsitz in einem der EWR-Mitgliedstaaten kann einen Account eröffnen.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+            "alcance": "Abrir cuenta no basta para esta emisión: exige además un número fiscal austriaco (FAQ «Wie sind die Erträge zu versteuern?» y app). Effecta figura en la CNMV en libre prestación (RTO), sin agentes notificados. Documentación solo en alemán."
+          },
+          {
+            "etiqueta": "Entidad que comercializa · consulta 06/12/2026",
+            "valor": "Die Brickwise Investment GmbH ist vertraglich gebundener Vermittler im Sinne von § 3 (2) WpIG und wird ... ausschließlich für Rechnung und unter Haftung der Effecta GmbH, Florstadt, tätig.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://www.brickwise.at/imprint",
+            "alcance": "Contrastado con el registro de agentes vinculados de la BaFin (nº 80174029, activo). Localizador: Impressum."
+          },
+          {
+            "etiqueta": "Custodia · consulta 06/12/2026",
+            "valor": "Die Verwaltung und Übertragung der Token hat eigenverantwortlich durch den Anleger zu erfolgen.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/a53b857c-4664-4a58-a6a6-11e8b2a4f911.pdf",
+            "alcance": "La recuperación de una cuenta exige identificación notarial (~120 € según Kosteninformationen p. 1, nota 3). Localizador: Basisinformationsblatt, p. 1 «Art»."
+          },
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 95 € la participación en reventa (06/12)",
+            "fechaDato": "2026-12-02",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://app.brickwise.at/desktopWeb/marketplace",
+            "alcance": "Redacción en castellano del dato comprobado en la fuente el 06/12/2026. Precio por participación de la venta más barata del mercado de la app ese día, más un 1,5 % de comisión; a ese precio había 16 participaciones a la venta. Brickwise no publica un mínimo en reventa ni si una orden se puede comprar en parte. El precio lo fija cada vendedor y cambia a diario. No es el precio de emisión."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: cuenta para residentes del EEE (España incluida); no consta que esta emisión se distribuya en España.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+            "alcance": "Comprobado de nuevo en la fuente el 06/12/2026. Página de ayuda de Brickwise; documentos de la emisión solo en alemán."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Sin reembolso: vendes en el tablón de la app si hay comprador (1,5 % de comisión)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://cdn.brickwise.at/5602c0af-8376-4e87-a53d-d6277428d333.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 06/12/2026. Documento de la emisión (en alemán)."
+          },
+          {
+            "etiqueta": "Venta más barata · 06/12/2026",
+            "valor": "95,00 € por participación (16 a ese precio, en 3 órdenes de 5, 10, 1)",
+            "fechaDato": "2026-12-02",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://api.app.brickwise.at/api/v1/assets",
+            "alcance": "Libro de órdenes de la app de Brickwise leído el 06/12/2026 (10:59 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+          },
+          {
+            "etiqueta": "Orden de venta de menor importe · 06/12/2026",
+            "valor": "1 participación a 95,00 € (96,43 € con el 1,5 %)",
+            "fechaDato": "2026-12-02",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://api.app.brickwise.at/api/v1/assets",
+            "alcance": "Libro de órdenes de la app de Brickwise leído el 06/12/2026 (10:59 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+          },
+          {
+            "etiqueta": "Participaciones en venta · 06/12/2026",
+            "valor": "299",
+            "fechaDato": "2026-12-02",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://api.app.brickwise.at/api/v2/assets",
+            "alcance": "Participaciones de esta emisión a la venta entre inversores ese día (suma de las órdenes abiertas en la app). Cambia a diario."
+          },
+          {
+            "etiqueta": "Mejor oferta de compra · 06/12/2026",
+            "valor": "15,00 € (1 participación, orden del 21/09/2026)",
+            "fechaDato": "2026-12-02",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://api.app.brickwise.at/api/v1/assets",
+            "alcance": "Libro de órdenes de la app de Brickwise leído el 06/12/2026 (10:59 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+          },
+          {
+            "etiqueta": "Desistimiento",
+            "valor": "No hay derecho de desistimiento al comprar en reventa",
+            "fechaDato": "2026-07-10",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2U5V3/AT0000A2U5V3_Ruecktrittsbelehrung.pdf",
+            "alcance": "Instrucciones de desistimiento de Brickwise para esta emisión (en alemán, versión del 10/07/2026), punto 2: en el mercado secundario no hay derecho de desistimiento."
+          },
+          {
+            "etiqueta": "Número fiscal austriaco · 06/12/2026",
+            "valor": "Obligatorio para comprar esta emisión (producto de capital de un emisor austriaco); también hace falta para pagar en Austria la ImmoESt si vendes con ganancia.",
+            "fechaDato": "2026-12-02",
+            "fechaConsulta": "2026-12-06",
+            "fuente": "https://www.brickwise.at/support/wie-sind-die-ertrage-zu-versteuern-2",
+            "alcance": "Ayuda de Brickwise «Wie sind die Erträge zu versteuern?» consultada el 06/12/2026, y código público de la app (la ventana del número fiscal salta al comprar productos de capital propio de un emisor austriaco)."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [
+            "*"
+          ],
+          "conRequisitos": [
+            {
+              "paises": [
+                "EEE"
+              ],
+              "requisito": "Residir en el EEE y, si no tributas en Austria, dar antes un número fiscal austriaco",
+              "requisitoEn": "Live in the EEA and, if you are not tax resident in Austria, first provide an Austrian tax number"
+            }
+          ],
+          "fuentes": [
+            {
+              "url": "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+              "titulo": "Brickwise · ¿Puedo abrir una cuenta desde cualquier país?",
+              "literal": "Kann ich einen Account von jedem Land aus eröffnen? Jede Person mit einem Wohnsitz in einem der EWR-Mitgliedstaaten kann einen Account eröffnen.",
+              "consultadaEl": "2026-12-06"
+            },
+            {
+              "url": "https://www.brickwise.at/support/wie-sind-die-ertrage-zu-versteuern-2",
+              "titulo": "Brickwise · ¿Cómo tributan los rendimientos?",
+              "literal": "Investor:innen, deren Steuersitz nicht in Österreich liegt, und die in ein solches Eigenkapital-Produkt österreichischer Emittentinnen investieren möchten, können dies durch vorherige Bekanntgabe einer Steuernummer in Österreich tun.",
+              "consultadaEl": "2026-12-06"
+            }
+          ],
+          "nota": "Brickwise abre cuenta a cualquier residente del Espacio Económico Europeo; para esta emisión, quien no tribute en Austria necesita antes un número fiscal austriaco. Fuera del EEE, no.",
+          "notaEn": "Brickwise opens accounts for any resident of the European Economic Area; for this issue, anyone not tax resident in Austria first needs an Austrian tax number. Outside the EEA, no.",
+          "verificadaEl": "2026-12-06"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-06",
+        "anadidaEl": "2026-09-30",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Effecta (BaFin) figura en la CNMV, pero Brickwise, el agente que te vende, no consta notificado para operar en España.",
+          "fuente": {
+            "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
+          },
+          "consultadaEl": "2026-12-06"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Solo hay un KID en alemán y una ficha de la ley austriaca de financiación alternativa; ninguno cubre su venta en España.",
+          "fuente": {
+            "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2U5V3)",
+            "url": "https://cdn.brickwise.at/a53b857c-4664-4a58-a6a6-11e8b2a4f911.pdf"
+          },
+          "consultadaEl": "2026-12-06"
+        },
+        "minimoCorto": "Desde 95 € la participación (06/12)",
+        "salidaCorta": "Reventa en la app, si hay comprador",
+        "puntos": [
+          {
+            "texto": "Reventa activa en la app",
+            "fuente": {
+              "titulo": "Brickwise · mercado de reventa en la app (06/12/2026)",
+              "url": "https://app.brickwise.at/desktopWeb/marketplace"
+            }
+          }
+        ]
+      },
+      "nota": "Releída hoy; venta más barata: 95,00 € por participación (15 a ese precio, en 2 órdenes de 5, 10) → 95,00 € por participación (16 a ese precio, en 3 órdenes de 5, 10, 1); orden de venta de menor importe: 1 participación a 99,10 € (100,59 € con el 1,5 %) → 1 participación a 95,00 € (96,43 € con el 1,5 %); participaciones en venta: 298 → 299; mejor oferta de compra: 88,00 € (1 participación, orden del 29/11/2026) → 15,00 € (1 participación, orden del 21/09/2026)"
+    }
+  ],
+  "retiradas": [],
+  "cambiosRadar": {
+    "nexbridge": {
+      "fuentesNuevas": [
+        {
+          "id": "nexbridge-rid-da",
+          "tipo": "empresa",
+          "titulo": "NexBridge · Documento de información (RID) de la serie de acciones, índices y carteras",
+          "url": "https://sv.nexbridge.finance/issuances/RID%20(ENG)%20-%20DA%20Series%20Apr%202026.pdf",
+          "primaria": true,
+          "consultadaEl": "2026-12-06"
+        }
+      ],
+      "comprobaciones": {
+        "nexbridge-rid-da": [
+          "registration number EAD-0005",
+          "svMSTR \\(MicroStrategy Incorporated\\)",
+          "do not constitute exchange- ?traded funds \\(ETFs\\), shares or units in any investment fund",
+          "unsecured contractual obligations of the Issuer",
+          "voting rights are not transferred to Token Holders",
+          "minimum transaction amount for Subscriptions and Redemptions is set to USD 5,000\\.00",
+          "reverse solicitation"
+        ]
+      },
+      "campos": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web da hoy cinco tokens como activos: USTBL (30.125.140 en circulación, valor liquidativo total de 32.316.029 USD y último precio de 1,0727 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».",
+          "fuentes": [
+            "nexbridge-emisiones"
+          ]
+        },
+        "acceso": {
+          "estado": "confirmado_condicionado",
+          "detalle": "La suscripción directa (mesa OTC, al valor liquidativo) es principalmente para inversores profesionales e institucionales, con verificación (KYC) y cartera autorizada; en la serie de acciones, índices y carteras, cada suscripción o reembolso es de 5.000 USD como mínimo. Fuera de El Salvador solo se venden a través de proveedores con licencia en su país o a petición del propio inversor. Excluye a personas de EE. UU. y de regiones sancionadas.",
+          "fuentes": [
+            "nexbridge-faq",
+            "nexbridge-rid-da"
+          ]
+        }
+      },
+      "alertasNuevas": [
+        {
+          "codigo": "no_son_acciones",
+          "detalle": "Sus tokens de acciones, índices y carteras (svMSTR, svTSLA, svNSDQ, USYLD) no son acciones ni participaciones de un fondo: según su documento de información son una deuda sin garantía del emisor, sin propiedad sobre los activos que la respaldan y sin derecho de voto.",
+          "fuentes": [
+            "nexbridge-rid-da"
+          ]
+        }
+      ],
+      "motivo": "Barrido B3-O32–O36: la web actual del emisor (sv.nexbridge.finance) da cinco tokens como activos. Se describe en el radar, por familia, sin crear fichas de oferta: no son aperturas del 06/12 ni tienen acceso comprobado desde España."
+    },
+    "luxivana": {
+      "fuentesNuevas": [
+        {
+          "id": "luxivana-premium",
+          "tipo": "empresa",
+          "titulo": "Luxivana · Acceso mayorista (25 Hardy Street, North Bondi, Fund 1)",
+          "url": "https://www.luxivana.com/premium-access",
+          "primaria": true,
+          "consultadaEl": "2026-12-06"
+        }
+      ],
+      "comprobaciones": {
+        "luxivana-premium": [
+          "WHOLESALE INVESTOR ACCESS",
+          "25 Hardy Street, North Bondi \\(Fund 1\\)",
+          "Min investment \\$25,000",
+          "Forecasts are illustrative only and not guarantees of future performance",
+          "Luxivana tokens represent a beneficial interest in an unregistered managed investment scheme",
+          "Wholesale investors generally receive fewer statutory disclosure protections",
+          "CAR #1321612",
+          "AFSL #255475"
+        ]
+      },
+      "campos": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su página para mayoristas enseña un primer proyecto, 25 Hardy Street, en North Bondi (Sídney), «Fund 1», con un mínimo de 25.000 dólares, una asignación disponible de 1.510.000 dólares y un botón para cursar la orden. Sus previsiones son ilustrativas; no hemos comprobado sus documentos ni que la suscripción esté abierta.",
+          "fuentes": [
+            "luxivana-premium",
+            "luxivana-web"
+          ]
+        },
+        "acceso": {
+          "estado": "confirmado_condicionado",
+          "detalle": "Solo inversores mayoristas según la ley australiana, tras un cuestionario y una verificación final; no publica si admite a residentes de fuera de Australia.",
+          "fuentes": [
+            "luxivana-premium"
+          ]
+        }
+      },
+      "alertasNuevas": [
+        {
+          "codigo": "no_minorista",
+          "detalle": "Solo para inversores mayoristas, que según su propia web reciben menos protección legal. Sus tokens son una participación en un fondo no registrado, no la propiedad directa del inmueble.",
+          "fuentes": [
+            "luxivana-premium"
+          ]
+        }
+      ],
+      "motivo": "Barrido B3-O39: se actualiza la ficha que ya existía con lo que hoy enseña su página para mayoristas; North Bondi no entra como oferta (pendiente de documentos)."
+    },
+    "axiology": {
+      "fuentesNuevas": [
+        {
+          "id": "axiology-orchestrate",
+          "tipo": "empresa",
+          "titulo": "Axiology · Acuerdo con Orchestrate Funds para colocar fondos y bonos entre profesionales (14/10/2026)",
+          "url": "https://www.axiologyfinance.com/post/axiology-orchestrate-funds-bond-placement-partnership",
+          "primaria": true,
+          "consultadaEl": "2026-12-06"
+        },
+        {
+          "id": "axiology-appia",
+          "tipo": "empresa",
+          "titulo": "Axiology · Convocatoria de un consorcio para Appia, del Eurosistema (06/12/2026)",
+          "url": "https://www.axiologyfinance.com/post/join-appia-tokenised-securities-consortium",
+          "primaria": true,
+          "consultadaEl": "2026-12-06"
+        }
+      ],
+      "comprobaciones": {
+        "axiology-orchestrate": [
+          "Orchestrate Funds will act as a tied agent of Axiology",
+          "place investment funds and other corporate bonds with professional investors"
+        ],
+        "axiology-appia": [
+          "Axiology is forming one for the tokenised securities design stream",
+          "On 20 November 2026 the Eurosystem invited market participants",
+          "first experimentation round closes on 11 December 2026",
+          "by 20 December 2026"
+        ]
+      },
+      "campos": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web ofrece a empresas emitir bonos tokenizados, llevar un registro digital de acciones y acceder a fondos monetarios, y dice haber registrado acciones por 400 millones de euros. Desde octubre coloca fondos y bonos entre inversores profesionales con Orchestrate Funds como agente vinculado, y el 06/12/2026 llamó a formar un consorcio para las pruebas de Appia, del Eurosistema.",
+          "fuentes": [
+            "axiology-web",
+            "axiology-orchestrate",
+            "axiology-appia"
+          ]
+        }
+      },
+      "motivo": "Barrido (plataformas y noticias): canal de colocación a profesionales anunciado en octubre y convocatoria de consorcio para Appia; no es una selección oficial ni un producto."
+    }
+  },
+  "descartes": {
+    "brickwise: brickwise (las otras) y suizas": "El vigía no ve cambios en sus cifras (solo documentos sin huella publicada con la que comparar): conservan su comprobación del 02/12 o del 04/12/2026 (valen hasta el 17/12 y el 19/12).",
+    "ofertas: B3-O32 a B3-O36 · NexBridge (USTBL, svMSTR, svTSLA, svNSDQ, USYLD)": "Sin ficha de oferta: son emisiones públicas de El Salvador y, fuera de allí, el emisor solo atiende peticiones que parten del inversor. Entran como lectura descriptiva en la ficha de NexBridge en el radar (grupo «plataformas»). svNVDA, svSPY y USGRW siguen como «próximamente» en su web.",
+    "ofertas: B3-O37 · ALKN (Bitfinex Securities)": "Pendiente, sin ficha: el portal lo enseña en «Capital raise» desde 120.000 USD y solo para acreditados; no hemos comprobado que el tramo siga abierto y Bitfinex Securities excluye a los residentes en España. Ya consta en la ficha de la plataforma en el radar.",
+    "ofertas: B3-O38 · Lena Buró (Rosario, Argentina)": "Pendiente, sin ficha ni plataforma: su web no da un precio utilizable y sus términos definen el token como prueba de un contrato, sin derechos reales por sí mismo. Falta confirmar inventario, precio, contrato y quién puede contratar.",
+    "ofertas: B3-O39 · North Bondi Fund 1 (Luxivana)": "Pendiente, sin ficha: la web de Luxivana enseña el vehículo para inversores mayoristas con un rendimiento previsto «solo ilustrativo»; no hemos comprobado suscripción, documentos ni permiso. Se anota en la ficha de Luxivana en el radar.",
+    "ofertas: B3-O40 a B3-O42 · Bondea (NordSpace Chorzów III, VPH Riga VI, Bukčiai IV)": "Cerradas (captación completa): no se publican. VPH Riga VI ya se retiró el 02/12.",
+    "ofertas: B3-O43 · Tewox (LT0000138281)": "No entra: oferta de bonos convencional (Nasdaq CSD, suscripción del 1 al 15/12), sin tecnología de registro distribuido comprobada en su anuncio (fuentes/nasdaq-tewox.txt).",
+    "ofertas: B3-O44 · bStocks de Tencent, MiniMax y Z.AI (ADGM)": "No son lanzamientos nuevos: amplía la evidencia de la nota de Binance ya publicada. Sin ficha.",
+    "ofertas: spiko (4 fichas)": "No se re-fechan hoy: el vigía solo ve el valor liquidativo del último día hábil (04/12) y la rentabilidad a 30 días de EUTBL (2,43 % → 2,42 %). Conservan su comprobación del 03/12 (vale hasta el 18/12); se releen en el próximo ciclo.",
+    "ofertas: mtbill": "No se re-fecha: midas.app sigue bloqueando a cualquier visitante automático. Vale hasta el 16/12.",
+    "ofertas: liqi-creditos-empresas": "No se re-fecha: tokens.liqi.com.br sigue con la verificación de Cloudflare. Vale hasta el 16/12.",
+    "plataformas: Nexfolio, Homeshare": "Vigilancia: prelanzamiento con acceso anticipado; la página de la FMA de Nueva Zelanda sobre Homeshare responde 403 hoy (no se elude).",
+    "plataformas: Barzah Capital, Apex Digital 3.0, Commercial Bank (Catar)": "No entran: son pruebas del laboratorio de activos digitales del QFC, no plataformas abiertas al público.",
+    "plataformas: ETTIOS": "Excluida, como pide el barrido (circular del supervisor).",
+    "plataformas: Wenia (Bancolombia), Hashgreed (Nigeria)": "Vigilancia: sin oferta de activos reales tokenizados comprobada hoy en su web.",
+    "plataformas: Myriad Capital, Orchestrate Funds": "No son fichas aparte: canales de Axiology (ya en el radar). La integración de Myriad figura como próxima, con datos de ejemplo.",
+    "plataformas: Banco Coinag": "Su web responde 403 hoy (no se elude).",
+    "plataformas: Musicow, Kasa": "Sus páginas no se dejaron leer hoy (0 caracteres y error de conexión).",
+    "plataformas: Lena Buró": "Pendiente: su web enseña el proyecto, pero falta el precio y el contrato de la unidad concreta.",
+    "plataformas: Shard": "Ya está en el radar; hoy su web anuncia una beta privada y su texto se ajusta en cambios-radar.json. Su texto base (aval y nota) nombra todavía a Shard Developers Ltd, de Abuja: cambiarlo necesita orden de la dirección.",
+    "plataformas: NexBridge, Luxivana (texto base)": "Su nota pública dice todavía que las acciones de NexBridge están «próximamente» y Luxivana figura como «Minorista»: los textos base no se cambian en un ciclo; se avisa a la dirección."
+  },
+  "grupos": [
+    "brickwise",
+    "ofertas",
+    "plataformas"
+  ]
+}

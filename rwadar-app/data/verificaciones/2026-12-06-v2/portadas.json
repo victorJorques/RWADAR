@@ -1,0 +1,13 @@
+{
+ "nota": "Portada de la plataforma nueva de la entrega 2026-12-06: representación editorial generada con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (1024×1024, mismo estilo realista y sin texto).",
+ "portadas": [
+  {
+   "empresa": "OZTokenize",
+   "maestro": "oztokenize.webp",
+   "semilla": 2306,
+   "descripcionVisual": "La bahía de Sídney con sus torres de oficinas al amanecer, por la plataforma australiana de tokenización; no es su sede ni un activo suyo.",
+   "prompt": "office towers of the Sydney central business district seen across the calm harbour water at sunrise, soft warm light, a few moored sailing boats, no signs or logos, no people",
+   "paginaReferencia": "https://oztokenize.com.au/"
+  }
+ ]
+}

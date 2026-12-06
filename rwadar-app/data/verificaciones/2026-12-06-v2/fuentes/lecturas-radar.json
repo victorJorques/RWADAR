@@ -1,0 +1,146 @@
+{
+ "radar-bitfinex-securities-web": {
+  "url": "https://www.bitfinex.com/securities/",
+  "horaUtc": "2026-12-06T10:44:58Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bitfinex-securities-web.txt",
+  "sha256": "0fc8d1f4ff6312b4ec7c5f51c80dd23163c634692be1c4c1a6b1acee0c1dc23d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bitwise-pplus": {
+  "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+  "horaUtc": "2026-12-06T10:45:02Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bitwise-pplus.txt",
+  "sha256": "1a98e83359c8e7e970585924fa34b256815d1a2e2356c3c22adb8d70ec7c8c45",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-06T10:45:57Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-duk.txt",
+  "sha256": "816a14fd8722d89c147ce1f3c499cf7e8bb31ceabe2d113410dfce1c8945d14b",
+  "nota": "texto completo de la página (textContent, también lo plegado) con Chromium, sin sesión"
+ },
+ "radar-bondea-proyectos": {
+  "url": "https://bondea.lt/lt/projektai",
+  "horaUtc": "2026-12-06T10:58:24Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-proyectos.txt",
+  "sha256": "439da95f5da6513d84e4c6582b84af785900f907195f2347af0a245cc7bcc3b4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-colb-web": {
+  "url": "https://www.colb.finance/",
+  "horaUtc": "2026-12-06T10:46:02Z",
+  "http": 200,
+  "archivo": "fuentes/radar-colb-web.txt",
+  "sha256": "aef9f9438ad55df8e6e2ba19288b4f6615a12b8d10eb595e05368be9f6d99f2a",
+  "nota": "texto completo de la página (textContent, también lo plegado) con Chromium, sin sesión"
+ },
+ "radar-edinet-dsquare-shinsapporo-registro": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "horaUtc": "2026-12-06T10:46:31Z",
+  "http": 200,
+  "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+  "sha256": "f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902",
+  "nota": "PDF público, texto con pdftotext; nombres de personas retirados"
+ },
+ "radar-hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-06T10:45:44Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-c16-emision.txt",
+  "sha256": "72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "radar-kucoin-anuncio-xstocks": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+  "horaUtc": "2026-12-06T10:45:10Z",
+  "http": 200,
+  "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+  "sha256": "2fd05c807dd2c8ce3e396f17cb1cec484ff90a0d2c54644b36c81fbb0cd8aea4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-nexbridge-emisiones": {
+  "url": "https://pre.nexbridge.io/en/issuances",
+  "horaUtc": "2026-12-06T10:45:14Z",
+  "http": 200,
+  "archivo": "fuentes/radar-nexbridge-emisiones.txt",
+  "sha256": "4d3e19ac5120576f4f08eaadf664f14d75125c874ec4e8fe7cb29582fd838ef7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-panthertrade-camff": {
+  "url": "https://www.panthertrade.com/en/markets/CAMFFHKD-CC/profile",
+  "horaUtc": "2026-12-06T10:45:22Z",
+  "http": 200,
+  "archivo": "fuentes/radar-panthertrade-camff.txt",
+  "sha256": "6e238aac24e8ab7c6342cc4398b013314348e9530bf5f1e570de8446b47d80e3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-panthertrade-cumfu": {
+  "url": "https://www.panthertrade.com/en/markets/CUMFUUSD-CC/profile",
+  "horaUtc": "2026-12-06T10:45:29Z",
+  "http": 200,
+  "archivo": "fuentes/radar-panthertrade-cumfu.txt",
+  "sha256": "a57c84b05de13b42e4192b4594a30837b496632cd93320cd12a0c1859b96652a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-paxg-occ": {
+  "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+  "horaUtc": "2026-12-06T10:49:41Z",
+  "http": 200,
+  "archivo": "fuentes/radar-paxg-occ.txt",
+  "sha256": "f21564dc5e73abee56adab8afd8d374932ae3b8e696d4326ff350dcea1d68239",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "radar-plume-vaults": {
+  "url": "https://app.plume.org/vaults",
+  "horaUtc": "2026-12-06T10:45:35Z",
+  "http": 200,
+  "archivo": "fuentes/radar-plume-vaults.txt",
+  "sha256": "3ef7af3950bb140ee8895afe158ebf8cdf9cba63be909c4af75e282bbff5895a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-reality-web": {
+  "url": "https://realityfinance.xyz/",
+  "horaUtc": "2026-12-06T10:45:39Z",
+  "http": 200,
+  "archivo": "fuentes/radar-reality-web.txt",
+  "sha256": "3eabee862780358bc5fa307904c48f7b948a7c5f8f859e22df8c1a40d45f19db",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "radar-shard-web": {
+  "url": "https://shard.africa/",
+  "horaUtc": "2026-12-06T10:51:14Z",
+  "http": 200,
+  "archivo": "fuentes/radar-shard-web.txt",
+  "sha256": "171c182abaf9a6d20e48ea857d22fa4af7e66ce1267a587f39f3b441b577222a",
+  "nota": "HTML público leído con curl (agente por defecto, sin sesión); la copia es su texto, sin etiquetas, guiones ni estilos"
+ },
+ "radar-spiko-regafi-pasaporte-es": {
+  "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+  "horaUtc": "2026-12-06T10:46:39Z",
+  "http": 200,
+  "archivo": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+  "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "radar-token-city-cnmv-erir": {
+  "url": "https://api.cnmv.es/portal/Consultas/esi/erir_esi?nif=A25988981",
+  "horaUtc": "2026-12-06T10:45:52Z",
+  "http": 200,
+  "archivo": "fuentes/radar-token-city-cnmv-erir.txt",
+  "sha256": "e339c5075615e29c559622dd3b110f239d37e50e5becc18fe3781beba6aa8275",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-tribe-web": {
+  "url": "https://tribeinvest.co/",
+  "horaUtc": "2026-12-06T10:46:07Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tribe-web.txt",
+  "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+  "nota": "texto completo de la página (textContent, también lo plegado) con Chromium, sin sesión"
+ }
+}

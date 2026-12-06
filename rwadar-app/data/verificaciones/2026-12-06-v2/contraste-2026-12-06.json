@@ -1,0 +1,81 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-06",
+  "etiqueta": "2026-12-06",
+  "revisionAnterior": "6842dec0-adf8-a554-0035-9b69efc425e5",
+  "revisionNueva": "3f31209f-1874-6668-169c-228f7837c821",
+  "decision": "Orden de la dirección del 06/12/2026: «Aquí tienes la actualización de hoy», con su tercer barrido internacional; Cartagena 16 de Hausera, exclusión absoluta (si el lote la toca, se aborta). Entra lo del barrido que pasa sus fuentes primarias leídas hoy, sin rellenar datos desconocidos; se releen las ofertas de Brickwise cuyas cifras se movieron según el vigía; el radar se comprueba entero. Cartagena 16 queda idéntica y la primera; Hausera, idéntica.",
+  "archivos": {
+    "altas.json": "2a9550e3ca1cc595960092e53e85efe065b2271c50c2705de777cc635fa98ab3",
+    "radar-contraste-2026-12-06.json": "cecd3a40939a8bd7cc420d5eb93d68d0cd01dc60496119f8d5971a0d726a7219",
+    "cambios-radar.json": "ab2e8137d3a4268bf99b7cda638379265577b43a3cc41c27f772591a001cdd5e",
+    "fuentes/lecturas-brickwise.json": "35e847b57fe36e4f779f40a0961acf5fa79645d315c65a912a346f94517731b0",
+    "fuentes/lecturas-noticias.json": "84179cbec82d963538e317fb40bfefa0a092cb6b2704b017d76c55b2a538154e",
+    "fuentes/lecturas-ofertas.json": "b6912dcff4d3e628cebcb3278d9b1798a4a7b0dce322fa29e4d610cc09f345e8",
+    "fuentes/lecturas-plataformas.json": "c447fcdac7154019ea1ec1e5f52edca9dab9b04cdad46ca7e3cff7699bf40aeb",
+    "fuentes/lecturas-radar.json": "19fc0517b88f471bd9832740348cdb59b679e89a6d40edeaba211eb72bb1c170"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "oztokenize"
+    ],
+    "ofertas": [
+      "bondea-laisves-59-tramo-ii"
+    ]
+  },
+  "actualizaciones": [
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+    "local-de-estanco-klagenfurt"
+  ],
+  "retiradas": [],
+  "cambiosRadar": [
+    "panthertrade",
+    "plume",
+    "bitwise-onchain",
+    "reality",
+    "bondea",
+    "shard",
+    "nexbridge",
+    "luxivana",
+    "axiology"
+  ],
+  "lecturasNoValidas": [
+    {
+      "id": "adx-dfns",
+      "url": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/6239695",
+      "http": 403,
+      "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "coinag-ayuda",
+      "url": "https://activosreales.bancocoinag.com/help",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "coinag-banco",
+      "url": "https://www.bancocoinag.com/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "fma-homeshare",
+      "url": "https://www.fma.govt.nz/business/legislation/secondary-legislation/exemptions/financial-markets-conduct-homeshare-exemption-notice-2025/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kasa-aviso",
+      "url": "https://brand.staging.kr.kasa.exchange/",
+      "http": 0,
+      "nota": "error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://brand.staging.kr.kasa.exchange/"
+    }
+  ],
+  "colecciones": {
+    "principales": 30,
+    "secundario": 13,
+    "en_camino": 6
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-06T10:34:25Z – 2026-12-06T10:34:29Z"
+}

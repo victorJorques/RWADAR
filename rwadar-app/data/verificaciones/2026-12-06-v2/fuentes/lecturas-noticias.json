@@ -1,0 +1,130 @@
+{
+ "adx-dfns": {
+  "url": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/6239695",
+  "horaUtc": "2026-12-06T10:40:00Z",
+  "http": 403,
+  "archivo": "fuentes/adx-dfns.txt",
+  "sha256": "f44a61ced1670e89c797b5d837244f83efca322c23b92ae011d8a85b01365857",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "amf-cfd": {
+  "url": "https://www.amf-france.org/fr/actualites-publications/actualites/lautorite-des-marches-financiers-ajuste-sa-mesure-dintervention-sur-les-cfd-pour-clarifier-son",
+  "horaUtc": "2026-12-06T10:36:56Z",
+  "http": 200,
+  "archivo": "fuentes/amf-cfd.txt",
+  "sha256": "c5278ada9e8ccbc4fae0d35293b88dbf4efba4de02857a9dc6de87556ffe7349",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "axiology-appia": {
+  "url": "https://www.axiologyfinance.com/post/join-appia-tokenised-securities-consortium",
+  "horaUtc": "2026-12-06T10:36:13Z",
+  "http": 200,
+  "archivo": "fuentes/axiology-appia.txt",
+  "sha256": "eb8b4296abce3b99b7d018fbcf174f4af5a3a3cba2c5a9e04c74deba96cad0ce",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "bahamas-carf": {
+  "url": "https://scb.gov.bs/wp-content/uploads/2026/12/Draft-Crypto-Asset-Reporting-Bill-2026-Consultation-Document-3.pdf",
+  "horaUtc": "2026-12-06T10:36:34Z",
+  "http": 200,
+  "archivo": "fuentes/bahamas-carf.txt",
+  "sha256": "ee9afcdec2502ccdeb965be92e5d1ac6511068d1158862857704f516d4b3efd1",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bank-lv-depa": {
+  "url": "https://www.bank.lv/en/news-and-events/news-and-articles/news/17877-latvijas-banka-is-issuing-two-licences-to-depa-latvia-sia",
+  "horaUtc": "2026-12-06T10:37:09Z",
+  "http": 200,
+  "archivo": "fuentes/bank-lv-depa.txt",
+  "sha256": "ca1ee99d82223a85ecefc543636f5e64ba07c27889f082c95de3733879318c3e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bce-appia-anexo": {
+  "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261120_annexA.en.pdf",
+  "horaUtc": "2026-12-06T10:36:14Z",
+  "http": 200,
+  "archivo": "fuentes/bce-appia-anexo.txt",
+  "sha256": "019cc4a2329e11cba0239f9744869c3fb1cda8534435b18558bbc4d63230ac97",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bermuda-proyecto": {
+  "url": "https://www.parliament.bm/admin/uploads/bill/f0dba1fa5e4e4cc422e2ffff853a13ef.pdf",
+  "horaUtc": "2026-12-06T10:39:57Z",
+  "http": 200,
+  "archivo": "fuentes/bermuda-proyecto.txt",
+  "sha256": "5e0b7f40d9740ed673b3b25b4b1986ccbd57368aaf5667df18808f057ff8192d",
+  "nota": "PDF público leído con curl (agente por defecto, sin sesión), texto con pdftotext"
+ },
+ "bermuda-tramite": {
+  "url": "https://www.parliament.bm/bill/view/2026",
+  "horaUtc": "2026-12-06T10:36:33Z",
+  "http": 200,
+  "archivo": "fuentes/bermuda-tramite.txt",
+  "sha256": "e12704e3950311c2d563baaad30b31d717f6f1cad351cc3619e8ab37833a338a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cbr-decision": {
+  "url": "https://www.cbr.ru/rbr/dir_decisions/rsd_2026-12-04_34_01/",
+  "horaUtc": "2026-12-06T10:36:42Z",
+  "http": 200,
+  "archivo": "fuentes/cbr-decision.txt",
+  "sha256": "4cbaaf505a92f1fb05476a11630043f3839de200bb0a5dbd5e3f29e8d55892b4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnb-bono-dlt": {
+  "url": "https://www.cnb.cz/en/cnb-news/press-releases/CNB-issues-its-first-DLT-bond/",
+  "horaUtc": "2026-12-06T10:36:27Z",
+  "http": 200,
+  "archivo": "fuentes/cnb-bono-dlt.txt",
+  "sha256": "b8180217b1ae6635b61b86a6388af953cd61a1a1ac8529986e40c546368882c8",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "cvm-pilotos": {
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/grupo-de-trabalho-de-tokenizacao-da-cvm-recebe-11-propostas-de-pilotos-para-testes",
+  "horaUtc": "2026-12-06T10:37:39Z",
+  "http": 200,
+  "archivo": "fuentes/cvm-pilotos.txt",
+  "sha256": "dbb60d6df132484c2222c514380725ba7bc2ad1e0de4e4fdfee1352efa70775b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fincen-mexc": {
+  "url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global/",
+  "horaUtc": "2026-12-06T10:37:26Z",
+  "http": 200,
+  "archivo": "fuentes/fincen-mexc.txt",
+  "sha256": "8129181fc2f52401c0efcb4e64280730ec92f067c5f055289b1df828aaae9342",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fsc-bg": {
+  "url": "https://www.fsc.bg/resheniya-ot-zasedanie-na-03-12-2026-g/",
+  "horaUtc": "2026-12-06T10:39:59Z",
+  "http": 200,
+  "archivo": "fuentes/fsc-bg.txt",
+  "sha256": "8cc4b84bb8469d465789cb9d8112692a017737f115e35be20cf1d9c23b7cef14",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión); finales de línea pasados a LF"
+ },
+ "ird-carf": {
+  "url": "https://www.ird.govt.nz/updates/news-folder/2026/crypto-asset-reporting-framework-registration",
+  "horaUtc": "2026-12-06T10:36:48Z",
+  "http": 200,
+  "archivo": "fuentes/ird-carf.txt",
+  "sha256": "646d814a44461001b028884386be19a41c7a10b61527bf76dbb2ab9c358a3488",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "minhacienda-co": {
+  "url": "https://www.pte.gov.co/documents/d/portal/comunicado-minhacienda-impulsa-mercado-deuda-publica-colombia?download=true",
+  "horaUtc": "2026-12-06T10:39:58Z",
+  "http": 200,
+  "archivo": "fuentes/minhacienda-co.txt",
+  "sha256": "95b3f8a656a71cf02e350cbd385e982aa8e49353bc50eeb824bbc5be67d4966b",
+  "nota": "PDF público leído con curl (agente por defecto, sin sesión), texto con pdftotext; nombres de personas retirados"
+ },
+ "nava-tokenspot": {
+  "url": "https://www.nava.gov.kg/articles/Tokenspot",
+  "horaUtc": "2026-12-06T10:37:19Z",
+  "http": 200,
+  "archivo": "fuentes/nava-tokenspot.txt",
+  "sha256": "f6e9bffd0489810303cca18b9b4c043a0114b6ec6fb8c9d6bb11a2d5fe139571",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

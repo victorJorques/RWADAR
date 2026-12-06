@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "fecha": "2026-12-06",
+  "generado": "2026-12-06T11:11:20.189Z",
+  "fuentes": [
+    {
+      "url": "https://www.axiologyfinance.com/post/join-appia-tokenised-securities-consortium",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 1205287,
+      "sha256": "c53c796b7b8103ac6ad0596dc1f90fc4e2c4d1888d47951d6a468a88abfd53e4",
+      "horaUtc": "2026-12-06T11:11:18.858Z",
+      "error": null
+    },
+    {
+      "url": "https://www.parliament.bm/admin/uploads/bill/f0dba1fa5e4e4cc422e2ffff853a13ef.pdf",
+      "http": 200,
+      "tipo": "application/pdf",
+      "bytes": 105616,
+      "sha256": "0aada82ee9781f2158409c774472bf341292be7f6ea2f2d52c26dc2f919552f2",
+      "horaUtc": "2026-12-06T11:11:18.913Z",
+      "error": null
+    },
+    {
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf",
+      "http": 200,
+      "tipo": "application/pdf",
+      "bytes": 1441020,
+      "sha256": "e9343da91a7ef8d5dd534a713a26f8a8971ac0c9c74d4edd02b9aed507047c88",
+      "horaUtc": "2026-12-06T11:11:18.915Z",
+      "error": null
+    },
+    {
+      "url": "https://www.obligate.com/",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 295954,
+      "sha256": "4354bc079b3ace6b59b7351fa2d60efbfc5fd820d4477a2a19015c2438c408f9",
+      "horaUtc": "2026-12-06T11:11:18.917Z",
+      "error": null
+    },
+    {
+      "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 113806,
+      "sha256": "a7941084a866991304f93aed3ba375c29f218624025590b756b34c6cc61d99ad",
+      "horaUtc": "2026-12-06T11:11:18.919Z",
+      "error": null
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 105658,
+      "sha256": "a5a1d703b9d251cf865cb5b3b464101891ec611e4a1ee53125a6ea3d16d85527",
+      "horaUtc": "2026-12-06T11:11:18.920Z",
+      "error": null
+    },
+    {
+      "url": "https://www.pte.gov.co/documents/d/portal/comunicado-minhacienda-impulsa-mercado-deuda-publica-colombia?download=true",
+      "http": 200,
+      "tipo": "application/pdf",
+      "bytes": 249627,
+      "sha256": "f19b08887ced76a6983292b054aa009201d32a5fcc9e93df3b2b4ceaf9dbcbea",
+      "horaUtc": "2026-12-06T11:11:18.922Z",
+      "error": null
+    },
+    {
+      "url": "https://www.cnb.cz/en/cnb-news/press-releases/CNB-issues-its-first-DLT-bond/",
+      "http": 200,
+      "tipo": "text/html;charset=UTF-8",
+      "bytes": 62919,
+      "sha256": "29232c2e513717d65de233a64cb22e530eee31e5f9625045368f4ebec33b599d",
+      "horaUtc": "2026-12-06T11:11:18.923Z",
+      "error": null
+    }
+  ]
+}

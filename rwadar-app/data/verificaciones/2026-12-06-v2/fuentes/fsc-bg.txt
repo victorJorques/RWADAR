@@ -1,0 +1,930 @@
+
+<!DOCTYPE html>
+<html lang="bg-BG">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+<link rel="icon" type="image/png" href="https://www.fsc.bg/wp-content/themes/kfn/assets/img/favicon.png" />
+<link rel="profile" href="http://gmpg.org/xfn/11">
+<!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
+<script>var sticky_location = true;</script>
+<script>(function(html){html.className = html.className.replace(/\bno-js\b/,'js')})(document.documentElement);</script>
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Решения от заседание на 03.12.2026 г. - Комисия за финансов надзор</title>
+	<meta name="description" content="На заседанието си днес КФН реши:" />
+	<link rel="canonical" href="https://www.fsc.bg/resheniya-ot-zasedanie-na-03-12-2026-g/" />
+	<meta property="og:locale" content="bg_BG" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Решения от заседание на 03.12.2026 г. - Комисия за финансов надзор" />
+	<meta property="og:description" content="На заседанието си днес КФН реши:" />
+	<meta property="og:url" content="https://www.fsc.bg/resheniya-ot-zasedanie-na-03-12-2026-g/" />
+	<meta property="og:site_name" content="Комисия за финансов надзор" />
+	<meta property="article:published_time" content="2026-12-03T15:00:00+00:00" />
+	<meta name="author" content="Mappy" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="Mappy" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="2 минути" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/www.fsc.bg\/resheniya-ot-zasedanie-na-03-12-2026-g\/#article","isPartOf":{"@id":"https:\/\/www.fsc.bg\/resheniya-ot-zasedanie-na-03-12-2026-g\/"},"author":{"name":"Mappy","@id":"https:\/\/www.fsc.bg\/#\/schema\/person\/190d0765f1502df02a2207fea0cd0e8a"},"headline":"Решения от заседание на 03.12.2026 г.","datePublished":"2026-12-03T15:00:00+00:00","mainEntityOfPage":{"@id":"https:\/\/www.fsc.bg\/resheniya-ot-zasedanie-na-03-12-2026-g\/"},"wordCount":292,"publisher":{"@id":"https:\/\/www.fsc.bg\/#organization"},"keywords":["Комисия за финасов надзор","КФН Комисия за финансов надзор","решения заседание"],"articleSection":["Решения"],"inLanguage":"bg-BG"},{"@type":"WebPage","@id":"https:\/\/www.fsc.bg\/resheniya-ot-zasedanie-na-03-12-2026-g\/","url":"https:\/\/www.fsc.bg\/resheniya-ot-zasedanie-na-03-12-2026-g\/","name":"Решения от заседание на 03.12.2026 г. - Комисия за финансов надзор","isPartOf":{"@id":"https:\/\/www.fsc.bg\/#website"},"datePublished":"2026-12-03T15:00:00+00:00","description":"На заседанието си днес КФН реши:","breadcrumb":{"@id":"https:\/\/www.fsc.bg\/resheniya-ot-zasedanie-na-03-12-2026-g\/#breadcrumb"},"inLanguage":"bg-BG","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.fsc.bg\/resheniya-ot-zasedanie-na-03-12-2026-g\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/www.fsc.bg\/resheniya-ot-zasedanie-na-03-12-2026-g\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Начало","item":"https:\/\/www.fsc.bg\/"},{"@type":"ListItem","position":2,"name":"Решения от заседание на 03.12.2026 г."}]},{"@type":"WebSite","@id":"https:\/\/www.fsc.bg\/#website","url":"https:\/\/www.fsc.bg\/","name":"Комисия за финансов надзор","description":"","publisher":{"@id":"https:\/\/www.fsc.bg\/#organization"},"alternateName":"КФН","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.fsc.bg\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"bg-BG"},{"@type":"Organization","@id":"https:\/\/www.fsc.bg\/#organization","name":"Комисия за финансов надзор","alternateName":"КФН","url":"https:\/\/www.fsc.bg\/","logo":{"@type":"ImageObject","inLanguage":"bg-BG","@id":"https:\/\/www.fsc.bg\/#\/schema\/logo\/image\/","url":"https:\/\/www.fsc.bg\/wp-content\/uploads\/2025\/05\/untitled-5.png","contentUrl":"https:\/\/www.fsc.bg\/wp-content\/uploads\/2025\/05\/untitled-5.png","width":726,"height":140,"caption":"Комисия за финансов надзор"},"image":{"@id":"https:\/\/www.fsc.bg\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.linkedin.com\/company\/---\/","https:\/\/www.youtube.com\/channel\/UCtU52IKTtgEWJU-fRP8Aw5w"]},{"@type":"Person","@id":"https:\/\/www.fsc.bg\/#\/schema\/person\/190d0765f1502df02a2207fea0cd0e8a","name":"Mappy","image":{"@type":"ImageObject","inLanguage":"bg-BG","@id":"https:\/\/secure.gravatar.com\/avatar\/1e8a0bb3f3fa99a4b9d763c53cdc9ea4c19168f87285bc4197af2188cab2af94?s=96&d=mm&r=g","url":"https:\/\/secure.gravatar.com\/avatar\/1e8a0bb3f3fa99a4b9d763c53cdc9ea4c19168f87285bc4197af2188cab2af94?s=96&d=mm&r=g","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/1e8a0bb3f3fa99a4b9d763c53cdc9ea4c19168f87285bc4197af2188cab2af94?s=96&d=mm&r=g","caption":"Mappy"},"url":"https:\/\/www.fsc.bg\/author\/despotov_v\/"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
+<link rel="alternate" type="application/rss+xml" title="Комисия за финансов надзор &raquo; Поток" href="https://www.fsc.bg/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Комисия за финансов надзор &raquo; поток за коментари" href="https://www.fsc.bg/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.fsc.bg/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fsc.bg%2Fresheniya-ot-zasedanie-na-03-12-2026-g%2F&#038;lang=bg" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.fsc.bg/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.fsc.bg%2Fresheniya-ot-zasedanie-na-03-12-2026-g%2F&#038;format=xml&#038;lang=bg" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='wpa-css-css' href='https://www.fsc.bg/wp-content/plugins/wp-attachments/styles/0/wpa.css?ver=7.1.5' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://www.fsc.bg/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5' media='all' />
+<style id="wp-block-library-theme-inline-css">
+.wp-block-audio :where(figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-audio :where(figcaption){color:hsla(0,0%,100%,.65)}.wp-block-audio{margin:0 0 1em}.wp-block-code{border:1px solid #ccc;border-radius:4px;font-family:Menlo,Consolas,monaco,monospace;padding:.8em 1em}.wp-block-embed :where(figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-embed :where(figcaption){color:hsla(0,0%,100%,.65)}.wp-block-embed{margin:0 0 1em}.blocks-gallery-caption{color:#555;font-size:13px;text-align:center}.is-dark-theme .blocks-gallery-caption{color:hsla(0,0%,100%,.65)}:root :where(.wp-block-image figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme :root :where(.wp-block-image figcaption){color:hsla(0,0%,100%,.65)}.wp-block-image{margin:0 0 1em}.wp-block-pullquote{border-bottom:4px solid;border-top:4px solid;color:currentColor;margin-bottom:1.75em}.wp-block-pullquote :where(cite),.wp-block-pullquote :where(footer),.wp-block-pullquote__citation{color:currentColor;font-size:.8125em;font-style:normal;text-transform:uppercase}.wp-block-quote{border-left:.25em solid;margin:0 0 1.75em;padding-left:1em}.wp-block-quote cite,.wp-block-quote footer{color:currentColor;font-size:.8125em;font-style:normal;position:relative}.wp-block-quote:where(.has-text-align-right){border-left:none;border-right:.25em solid;padding-left:0;padding-right:1em}.wp-block-quote:where(.has-text-align-center){border:none;padding-left:0}.wp-block-quote.is-large,.wp-block-quote.is-style-large,.wp-block-quote:where(.is-style-plain){border:none}.wp-block-search .wp-block-search__label{font-weight:700}.wp-block-search__button{border:1px solid #ccc;padding:.375em .625em}:where(.wp-block-group.has-background){padding:1.25em 2.375em}.wp-block-separator.has-css-opacity{opacity:.4}.wp-block-separator{border:none;border-bottom:2px solid;margin-left:auto;margin-right:auto}.wp-block-separator.has-alpha-channel-opacity{opacity:1}.wp-block-separator:not(.is-style-wide):not(.is-style-dots){width:100px}.wp-block-separator.has-background:not(.is-style-dots){border-bottom:none;height:1px}.wp-block-separator.has-background:not(.is-style-wide):not(.is-style-dots){height:2px}.wp-block-table{margin:0 0 1em}.wp-block-table td,.wp-block-table th{word-break:normal}.wp-block-table :where(figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-table :where(figcaption){color:hsla(0,0%,100%,.65)}.wp-block-video :where(figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-video :where(figcaption){color:hsla(0,0%,100%,.65)}.wp-block-video{margin:0 0 1em}:root :where(.wp-block-template-part.has-background){margin-bottom:0;margin-top:0;padding:1.25em 2.375em}
+/*# sourceURL=/wp-includes/css/dist/block-library/theme.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<link rel='stylesheet' id='pll-language-switcher-css' href='https://www.fsc.bg/wp-content/plugins/polylang/css/build/language-switcher.min.css?ver=3.9.2' media='all' />
+<link rel='stylesheet' id='pll-navigation-language-switcher-css' href='https://www.fsc.bg/wp-content/plugins/polylang/css/build/navigation-language-switcher.min.css?ver=3.9.2' media='all' />
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:where(.wp-block-gallery.is-layout-flex){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}:where(.wp-block-gallery.is-layout-grid){gap: var( --wp--style--gallery-gap-default, var( --gallery-block--gutter-size, var( --wp--style--block-gap, 0.5em ) ) );}
+:where(.wp-block-latest-posts.is-layout-flex){gap: 1.25em;}:where(.wp-block-latest-posts.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='cookie-consent-box-css' href='https://www.fsc.bg/wp-content/plugins/cookie-consent-box/public/css/cookie-consent-box.css?ver=1.1.8' media='all' />
+<link rel='stylesheet' id='kfn-style-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/colors/main-color.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style2-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/bootstrap.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style3-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/font-awesome.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style4-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/simple-line-icons.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style5-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/rs-plugin/css/settings.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style6-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/rev-style.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style7-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/plugin/jPushMenu.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style8-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/plugin/animate.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style9-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/jquery-ui.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style10-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/plugin/jquery.fs.tipper.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style11-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/plugin/colorbox.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style12-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/plugin/mediaelementplayer.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style13-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/plugin/owl.carousel.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style14-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/plugin/flexslider.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style15-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/navigation.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='kfn-style16-css' href='https://www.fsc.bg/wp-content/themes/kfn/assets/css/style.css?ver=1795616995' media='all' />
+<link rel='stylesheet' id='font-awesome-free-css' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='ivory-search-styles-css' href='https://www.fsc.bg/wp-content/plugins/add-search-to-menu/public/css/ivory-search.min.css?ver=5.5.20' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://www.fsc.bg/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2' media='all' />
+<link rel='stylesheet' id='eael-general-css' href='https://www.fsc.bg/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/css/view/general.min.css?ver=6.8.11' media='all' />
+<script type='text/javascript'>
+		var elementskit = {
+			resturl: 'https://www.fsc.bg/wp-json/elementskit/v1/',
+		}
+
+		</script><script id="kfn-js1-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/jquery-1.12.4.min.js?ver=7.1.5"></script>
+<script id="kfn-js2-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/jquery.easing.js?ver=7.1.5"></script>
+<script id="kfn-js3-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/jquery-ui.min.js?ver=7.1.5"></script>
+<script id="kfn-js4-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/bootstrap.min.js?ver=7.1.5"></script>
+<script id="kfn-js5-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/jquery.flexslider.js?ver=7.1.5"></script>
+<script id="kfn-js6-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/background-check.min.js?ver=7.1.5"></script>
+<script id="kfn-js7-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/jquery.fitvids.js?ver=7.1.5"></script>
+<script id="kfn-js8-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/jquery.viewportchecker.js?ver=7.1.5"></script>
+<script id="kfn-js9-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/jquery.stellar.min.js?ver=7.1.5"></script>
+<script id="kfn-js10-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/wow.min.js?ver=7.1.5"></script>
+<script id="kfn-js11-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/jquery.colorbox-min.js?ver=7.1.5"></script>
+<script id="kfn-js12-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/owl.carousel.min.js?ver=7.1.5"></script>
+<script id="kfn-js13-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/isotope.pkgd.min.js?ver=7.1.5"></script>
+<script id="kfn-js14-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/masonry.pkgd.min.js?ver=7.1.5"></script>
+<script id="kfn-js15-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/imagesloaded.pkgd.min.js?ver=7.1.5"></script>
+<script id="kfn-js16-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/jPushMenu.js?ver=7.1.5"></script>
+<script id="kfn-js17-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/jquery.fs.tipper.min.js?ver=7.1.5"></script>
+<script id="kfn-js18-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/mediaelement-and-player.min.js?ver=7.1.5"></script>
+<script id="kfn-js19-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/theme.js?ver=7.1.5"></script>
+<script id="kfn-js20-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/navigation.js?ver=7.1.5"></script>
+<script id="kfn-js21-js" src="https://www.fsc.bg/wp-content/themes/kfn/assets/js/plugin/jquery.simple-text-rotator.min.js?ver=7.1.5"></script>
+<script id="jquery-core-js" src="https://www.fsc.bg/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://www.fsc.bg/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<link rel="https://api.w.org/" href="https://www.fsc.bg/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.fsc.bg/wp-json/wp/v2/posts/74209" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.fsc.bg/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel='shortlink' href='https://www.fsc.bg/?p=74209' />
+<meta name="generator" content="Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+						<style type="text/css">
+					</style>
+		
+    <!-- BEGIN - Make Tables Responsive -->
+    <style type="text/css">
+        
+    /* Multi-row tables */
+    @media (max-width: 650px) {
+
+        .mtr-table tbody,
+        .mtr-table {
+        	width: 100% !important;
+            display: table !important;
+        }
+
+        .mtr-table tr,
+        .mtr-table .mtr-th-tag,
+        .mtr-table .mtr-td-tag {
+        	display: block !important;
+            clear: both !important;
+            height: auto !important;
+        }
+
+        .mtr-table .mtr-td-tag,
+        .mtr-table .mtr-th-tag {
+        	text-align: right !important;
+            width: auto !important;
+            box-sizing: border-box !important;
+            overflow: auto !important;
+        }
+    
+            .mtr-table .mtr-cell-content {
+            	text-align: left !important;
+                width: 100%;
+                padding-left: 6px;
+                box-sizing: border-box;
+            }
+            
+        .mtr-table tbody,
+        .mtr-table tr,
+        .mtr-table {
+        	border: none !important;
+            padding: 0 !important;
+        }
+
+        .mtr-table .mtr-td-tag,
+        .mtr-table .mtr-th-tag {
+        	border: none;
+        }
+
+        .mtr-table tr:nth-child(even) .mtr-td-tag,
+        .mtr-table tr:nth-child(even) .mtr-th-tag {
+            border-bottom: 1px solid #dddddd !important;
+            border-left: 1px solid #dddddd !important;
+            border-right: 1px solid #dddddd !important;
+            border-top: none !important;
+        }
+
+        .mtr-table tr:nth-child(odd) .mtr-td-tag,
+        .mtr-table tr:nth-child(odd) .mtr-th-tag {
+            border-bottom: 1px solid #bbbbbb !important;
+            border-left: 1px solid #bbbbbb !important;
+            border-right: 1px solid #bbbbbb !important;
+            border-top: none !important;
+        }
+
+        .mtr-table tr:first-of-type td:first-of-type,
+        .mtr-table tr:first-of-type th:first-of-type {
+            border-top: 1px solid #bbbbbb !important;
+        }
+
+        .mtr-table.mtr-thead-td tr:nth-of-type(2) td:first-child,
+        .mtr-table.mtr-thead-td tr:nth-of-type(2) th:first-child,
+        .mtr-table.mtr-tr-th tr:nth-of-type(2) td:first-child,
+        .mtr-table.mtr-tr-th tr:nth-of-type(2) th:first-child,
+        .mtr-table.mtr-tr-td tr:nth-of-type(2) td:first-child,
+        .mtr-table.mtr-tr-td tr:nth-of-type(2) th:first-child {
+            border-top: 1px solid #dddddd !important;
+        }
+            .mtr-table tr:nth-child(even),
+            .mtr-table tr:nth-child(even) .mtr-td-tag,
+            .mtr-table tr:nth-child(even) .mtr-th-tag {
+                background: #ffffff !important;
+            }
+
+            .mtr-table tr:nth-child(odd),
+            .mtr-table tr:nth-child(odd) .mtr-td-tag,
+            .mtr-table tr:nth-child(odd) .mtr-th-tag {
+                background: #dddddd !important;
+            }
+        .mtr-table .mtr-td-tag,
+        .mtr-table .mtr-td-tag:first-child,
+        .mtr-table .mtr-th-tag,
+        .mtr-table .mtr-th-tag:first-child {
+            padding: 5px 10px !important;
+        }
+        
+        .mtr-table td[data-mtr-content]:before,
+        .mtr-table th[data-mtr-content]:before {
+        	display: inline-block !important;
+        	content: attr(data-mtr-content) !important;
+        	float: left !important;
+            text-align: left !important;
+            white-space: pre-line !important;
+        }
+        
+        .mtr-table thead,
+        .mtr-table.mtr-tr-th tr:first-of-type,
+        .mtr-table.mtr-tr-td tr:first-of-type,
+        .mtr-table colgroup {
+        	display: none !important;
+        }
+    
+        .mtr-cell-content {
+            max-width: 49% !important;
+            display: inline-block !important;
+        }
+            
+        .mtr-table td[data-mtr-content]:before,
+        .mtr-table th[data-mtr-content]:before {
+            max-width: 49% !important;
+        }
+            
+    }
+    
+    /* Single-row tables */
+    @media (max-width: 650px) {
+
+        .mtr-one-row-table .mtr-td-tag,
+        .mtr-one-row-table .mtr-th-tag {
+            box-sizing: border-box !important;
+        }
+
+        .mtr-one-row-table colgroup {
+        	display: none !important;
+        }
+
+    
+        .mtr-one-row-table tbody,
+        .mtr-one-row-table tr,
+        .mtr-one-row-table {
+        	border: none !important;
+            padding: 0 !important;
+            width: 100% !important;
+            display: block;
+        }
+
+        .mtr-one-row-table .mtr-td-tag,
+        .mtr-one-row-table .mtr-th-tag {
+            border: none;
+        }
+        
+        .mtr-one-row-table .mtr-td-tag,
+        .mtr-one-row-table .mtr-th-tag {
+        	display: block !important;
+            width: 50% !important;
+        }
+        .mtr-one-row-table tr {
+            display: flex !important;
+            flex-wrap: wrap !important;
+        }
+        
+            .mtr-one-row-table td:nth-child(4n+1),
+            .mtr-one-row-table th:nth-child(4n+1),
+            .mtr-one-row-table td:nth-child(4n+2),
+            .mtr-one-row-table th:nth-child(4n+2) {
+                background: #dddddd !important;
+            }
+
+            .mtr-one-row-table th:nth-child(2n+1),
+            .mtr-one-row-table td:nth-child(2n+1) {
+                border-right: 1px solid #bbbbbb !important;
+                border-left: 1px solid #bbbbbb !important;
+            }
+
+            .mtr-one-row-table td:nth-child(2n+2),
+            .mtr-one-row-table th:nth-child(2n+2) {
+                border-right: 1px solid #bbbbbb !important;
+            }
+
+            /* last two */
+            .mtr-one-row-table td:nth-last-child(-n+2),
+            .mtr-one-row-table th:nth-last-child(-n+2) {
+                border-bottom: 1px solid #bbbbbb !important;
+            }
+            
+        .mtr-one-row-table .mtr-td-tag,
+        .mtr-one-row-table .mtr-th-tag {
+            border-top: 1px solid #bbbbbb !important;
+            padding: 5px 10px !important;
+        }
+        
+    }
+    </style>
+    <!-- END - Make Tables Responsive -->
+        
+<!-- INSERT COUNTER CODE HERE -->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-113128210-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-113128210-1');
+</script>
+
+</head>
+<body class="wp-singular post-template-default single single-post postid-74209 single-format-standard wp-embed-responsive wp-theme-kfn full-intro background--dark group-blog has-header-image has-sidebar colors-light kfn elementor-default elementor-kit-21">
+<section id="preloader">
+  <div class="loader" id="loader">
+    <div class="loader-img"></div>
+  </div>
+</section>
+<!-- End Preloader -->
+
+<!-- Search menu Top -->
+<section class=" top-search-bar cbp-spmenu cbp-spmenu-horizontal cbp-spmenu-top">
+  <div class="container">
+    <div class="search-wraper">
+      <form  class="is-search-form is-form-style is-form-style-3 is-form-id-38962 " action="https://www.fsc.bg/" method="get" role="search" ><label for="is-search-input-38962"><span class="is-screen-reader-text">Search for:</span><input  type="search" id="is-search-input-38962" name="s" value="" class="is-search-input" placeholder="Търсене..." autocomplete=off /></label><button type="submit" class="is-search-submit"><span class="is-screen-reader-text">Search Button</span><span class="is-search-icon"><svg focusable="false" aria-label="Search" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24px"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path></svg></span></button><input type="hidden" name="id" value="38962" /></form><!--       <form action="/wordpress/" method="get">
+          <input type="text" class="input-sm form-full" placeholder="Търсене..." name="s" value="" />
+          <a class="search-bar-icon"><i class="fa fa-search"></i></a> <a class="bar-close toggle-menu menu-top push-body"><i class="ion ion-android-close"></i></a>
+        </form> -->
+  </div>
+  </div>
+</section>
+<!--End Search menu Top -->
+
+<!-- Site Wraper -->
+<div class="wrapper">
+
+    <!-- HEADER -->
+  <header class="header">
+    <div class="container-fluid">
+
+
+      <!-- logo -->
+            <div class="logo"> <a href="https://www.fsc.bg/">
+        <img class="l-black" src="https://www.fsc.bg/wp-content/themes/kfn/assets/img/logo-black.png.webp" width="250" height="40" alt="FSC logo" />
+        <img class="l-white" src="https://www.fsc.bg/wp-content/themes/kfn/assets/img/logo-white.png.webp" width="250" height="40" alt="FSC logo"/>
+        <img class="l-color" src="https://www.fsc.bg/wp-content/themes/kfn/assets/img/logo-white.png.webp" width="250" height="40" alt="FSC logo"/> </a>
+      </div>
+            <!--End logo-->
+
+      <!-- Rightside Menu (Search, Cart, Bart icon) -->
+      <div class="side-menu-btn">
+        <ul>
+          <!-- Search Icon -->
+          <li class=""> <a class="right-icon search toggle-menu menu-top push-body"><i class="fa fa-search"></i></a> </li>
+          <!-- End Search Icon -->
+        </ul>
+      </div>
+      <!-- End Rightside Menu -->
+
+      
+
+      <!-- Navigation Menu -->
+      <nav class='navigation'>
+
+	<ul id="menu-top-menu" class="menu"><li id="menu-item-99" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-99"><a href="https://www.fsc.bg/?page_id=28394">За Комисията<svg class="icon icon-angle-down" aria-hidden="true" role="img"> <use href="#icon-angle-down" xlink:href="#icon-angle-down"></use> </svg></a>
+<ul class="nav-dropdown  home-nav">
+	<li id="menu-item-37643" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-37643"><a href="https://www.fsc.bg/za-komisiyata/za-nas/">За нас</a></li>
+	<li id="menu-item-63049" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-63049"><a href="https://www.fsc.bg/za-komisiyata/rakovodstvo/">Ръководство</a></li>
+	<li id="menu-item-37573" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-37573"><a href="https://www.fsc.bg/za-komisiyata/strategiya-za-razvitie/">Стратегия за развитие</a></li>
+	<li id="menu-item-37574" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-37574"><a href="https://www.fsc.bg/za-komisiyata/otcheti/">Отчети</a></li>
+	<li id="menu-item-37575" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-37575"><a href="https://www.fsc.bg/za-komisiyata/byuletini/">Бюлетини</a></li>
+	<li id="menu-item-37576" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-37576"><a href="https://www.fsc.bg/za-komisiyata/analizi/">Анализи</a></li>
+	<li id="menu-item-37578" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37578"><a href="https://www.fsc.bg/?page_id=28429">Бюджет</a></li>
+	<li id="menu-item-37579" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-37579"><a href="https://www.fsc.bg/za-komisiyata/plashtaniya-prez-sebra/">Информация за плащания през СЕБРА</a></li>
+	<li id="menu-item-37580" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-37580"><a href="https://www.fsc.bg/za-komisiyata/inspektorat/">Инспекторат</a></li>
+	<li id="menu-item-37581" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-37581"><a href="https://www.fsc.bg/za-komisiyata/mezhdunarodna-deynost/">Международна дейност</a></li>
+	<li id="menu-item-37582" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-37582"><a href="https://www.fsc.bg/za-komisiyata/partnyori/">Партньори</a></li>
+</ul>
+</li>
+<li id="menu-item-37588" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-37588"><a href="https://www.fsc.bg/?page_id=21123">Инвестиционна дейност<svg class="icon icon-angle-down" aria-hidden="true" role="img"> <use href="#icon-angle-down" xlink:href="#icon-angle-down"></use> </svg></a>
+<ul class="nav-dropdown  home-nav">
+	<li id="menu-item-37600" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37600"><a href="https://www.fsc.bg/?page_id=21250">Списъци поднадзорни лица</a></li>
+	<li id="menu-item-37601" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37601"><a href="https://www.fsc.bg/?page_id=21213">Нормативна уредба</a></li>
+	<li id="menu-item-37602" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37602"><a href="https://www.fsc.bg/?page_id=21269">Статистика</a></li>
+	<li id="menu-item-37603" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37603"><a href="https://www.fsc.bg/?page_id=21124">Изпити за правоспособност</a></li>
+	<li id="menu-item-54187" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-54187"><a href="https://www.fsc.bg/investitsionna-deynost/spisak-na-potvardeni-prospekti/">Списък на одобрени проспекти</a></li>
+	<li id="menu-item-63861" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-63861"><a href="https://www.fsc.bg/investitsionna-deynost/formi-i-obraztsi/">Форми и образци</a></li>
+	<li id="menu-item-42506" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42506"><a href="https://www.fsc.bg/investitsionna-deynost/analiz-na-nay-chesto-izvarshvanite-administrativni-narusheniya-ot-uchastnitsite-na-kapitaloviya-pazar-ustanoveni-za-perioda-ot-2018-g-2021-g/">Анализ на най-често извършваните административни нарушения от участниците на капиталовия пазар, установени за периода от 2018 г. – 2021 г.</a></li>
+	<li id="menu-item-64393" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-64393"><a href="https://www.fsc.bg/investitsionna-deynost/taksi-investiczionna-dejnost/">Такси</a></li>
+	<li id="menu-item-73257" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-73257"><a href="https://www.fsc.bg/za-potrebitelya/preduprezhdeniya-za-potrebitelite/ot-komisiata-za-finansov-nadzor/spisak-na-liczata-koito-ne-sa-liczenzirani-i-nyamat-pravo-da-predostavyat-uslugi-svarzani-s-kriptoaktivi/">Списък на лицата, които не са лицензирани и нямат право да предоставят услуги, свързани с криптоактиви</a></li>
+</ul>
+</li>
+<li id="menu-item-37589" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-37589"><a href="https://www.fsc.bg/?page_id=22061">Застрахователна дейност<svg class="icon icon-angle-down" aria-hidden="true" role="img"> <use href="#icon-angle-down" xlink:href="#icon-angle-down"></use> </svg></a>
+<ul class="nav-dropdown  home-nav">
+	<li id="menu-item-58401" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-58401"><a href="https://www.fsc.bg/zastrahovatelna-deynost/spisaczi-podnadzorni-licza/">Списъци поднадзорни лица</a></li>
+	<li id="menu-item-37595" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37595"><a href="https://www.fsc.bg/?page_id=22101">Нормативна уредба</a></li>
+	<li id="menu-item-37596" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37596"><a href="https://www.fsc.bg/?page_id=22138">Статистика</a></li>
+	<li id="menu-item-37597" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37597"><a href="https://www.fsc.bg/?page_id=22069">Изпити за правоспособност</a></li>
+	<li id="menu-item-63863" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-63863"><a href="https://www.fsc.bg/zastrahovatelna-deynost/formi-i-obraztsi/">Форми и образци</a></li>
+	<li id="menu-item-42500" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42500"><a href="https://www.fsc.bg/zastrahovatelna-deynost/analiz-na-nay-chesto-izvarshvanite-administrativni-narusheniya-ot-uchastnitsite-na-zastrahovatelniya-pazar-ustanoveni-za-perioda-ot-2018-g-2021-g/">Анализ на най-често извършваните административни нарушения от участниците на застрахователния пазар, установени за периода от 2018 г. – 2021 г.</a></li>
+	<li id="menu-item-65244" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-65244"><a href="https://www.fsc.bg/zastrahovatelna-deynost/minimalni-limiti-po-zastrahovka-profesionalna-otgovornost-i-sobstveniya-kapital-na-zastrahovatelnite-posredniczi/">Минимални лимити по застраховка „Професионална отговорност“ и собствен капитал на застрахователните посредници</a></li>
+	<li id="menu-item-64392" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-64392"><a href="https://www.fsc.bg/zastrahovatelna-deynost/taksi-zastrahovatelna-dejnost/">Такси</a></li>
+</ul>
+</li>
+<li id="menu-item-37591" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-37591"><a href="https://www.fsc.bg/?page_id=21658">Осигурителна дейност<svg class="icon icon-angle-down" aria-hidden="true" role="img"> <use href="#icon-angle-down" xlink:href="#icon-angle-down"></use> </svg></a>
+<ul class="nav-dropdown  home-nav">
+	<li id="menu-item-37604" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37604"><a href="https://www.fsc.bg/?page_id=21700">Списъци поднадзорни лица</a></li>
+	<li id="menu-item-37605" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37605"><a href="https://www.fsc.bg/?page_id=21668">Нормативна уредба</a></li>
+	<li id="menu-item-37606" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37606"><a href="https://www.fsc.bg/osiguritelna-deynost/statistika/">Статистика</a></li>
+	<li id="menu-item-71920" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-71920"><a href="https://www.fsc.bg/osiguritelna-deynost/izpiti-za-pravosposobnost/">Изпити</a></li>
+	<li id="menu-item-63862" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-63862"><a href="https://www.fsc.bg/osiguritelna-deynost/formi-i-obraztsi/">Форми и образци</a></li>
+	<li id="menu-item-52778" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-52778"><a href="https://www.fsc.bg/osiguritelna-deynost/panevropeyski-personalen-pensionen-produkt/">Паневропейски персонален пенсионен продукт</a></li>
+	<li id="menu-item-52779" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-52779"><a href="https://www.fsc.bg/osiguritelna-deynost/informatsiya-za-natsionalnite-razporedbi-ot-prudentsialno-estestvo-saglasno-reglament-643-2014/">Информация за националните разпоредби от пруденциално естество в професионалното пенсионно осигуряване</a></li>
+	<li id="menu-item-42511" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42511"><a href="https://www.fsc.bg/osiguritelna-deynost/analiz-na-nay-chesto-izvarshvanite-administrativni-narusheniya-ot-pensionnosiguritelnite-druzhestva-ustanoveni-za-perioda-ot-2018-g-2021-g/">Анализ на най-често извършваните административни нарушения от пенсионносигурителните дружества, установени за периода от 2018 г. – 2021 г.</a></li>
+	<li id="menu-item-64391" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-64391"><a href="https://www.fsc.bg/osiguritelna-deynost/taksi-osiguritelna-dejnost/">Такси</a></li>
+</ul>
+</li>
+<li id="menu-item-37592" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-37592"><a href="https://www.fsc.bg/finansovi-inovacii/">Финансови иновации<svg class="icon icon-angle-down" aria-hidden="true" role="img"> <use href="#icon-angle-down" xlink:href="#icon-angle-down"></use> </svg></a>
+<ul class="nav-dropdown  home-nav">
+	<li id="menu-item-45749" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-45749"><a href="https://www.fsc.bg/finansovi-inovacii/strategiya-za-nablyudenie-na-finansovite-inovatsii-fintech/">Стратегия за наблюдение на финансовите иновации (FinTech)</a></li>
+	<li id="menu-item-45750" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-45750"><a href="https://www.fsc.bg/finansovi-inovacii/innovation-hub/">Innovation hub</a></li>
+	<li id="menu-item-45751" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-45751"><a href="https://www.fsc.bg/finansovi-inovacii/konsultatsii/">Консултации</a></li>
+	<li id="menu-item-45752" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-45752"><a href="https://www.fsc.bg/finansovi-inovacii/publikatsii/">Публикации</a></li>
+	<li id="menu-item-45754" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-45754"><a href="https://www.fsc.bg/finansovi-inovacii/novini/">Новини</a></li>
+</ul>
+</li>
+<li id="menu-item-37648" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-37648"><a href="https://www.fsc.bg/eis/">ЕИС<svg class="icon icon-angle-down" aria-hidden="true" role="img"> <use href="#icon-angle-down" xlink:href="#icon-angle-down"></use> </svg></a>
+<ul class="nav-dropdown  home-nav">
+	<li id="menu-item-52363" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-52363"><a href="https://eis.fsc.bg/">Вход</a></li>
+	<li id="menu-item-54068" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-54068"><a href="https://www.fsc.bg/eis/chesto-zadavani-vaprosi-ot-potrebitelite/">Често задавани въпроси от потребители</a></li>
+	<li id="menu-item-52379" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-52379"><a href="https://www.fsc.bg/eis/informatsiya/rakovodstvo-za-e-uslugi/">Ръководство за Е-услуги</a></li>
+	<li id="menu-item-50161" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-50161"><a href="https://www.fsc.bg/eis/informatsiya/">Информация</a></li>
+</ul>
+</li>
+<li id="menu-item-45769" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-45769"><a href="https://www.fsc.bg/karieri/svobodni-pozitsii/">Кариери<svg class="icon icon-angle-down" aria-hidden="true" role="img"> <use href="#icon-angle-down" xlink:href="#icon-angle-down"></use> </svg></a>
+<ul class="nav-dropdown  home-nav">
+	<li id="menu-item-56464" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-56464"><a href="https://www.fsc.bg/karieri/svobodni-pozitsii/">Свободни позиции</a></li>
+	<li id="menu-item-45770" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-45770"><a href="https://www.fsc.bg/karieri/neobhodimi-dokumenti/">Необходими документи</a></li>
+</ul>
+</li>
+<li id="menu-item-37608-en" class="polylang-item lang-item lang-item-29 lang-item-en no-translation pll-aspect-ratio-32 menu-item menu-item-type-custom menu-item-object-custom menu-item-37608-en"><a href="https://www.fsc.bg/en/" lang="en-AU" hreflang="en-AU"><span class="pll-switcher-label">EN</span></a></li>
+</ul>
+
+
+      </nav>
+      <!--End Navigation Menu --> 
+    </div>
+  </header>
+  <!-- END HEADER -->
+
+	
+  <section id="shop-item" class="ptb ptb-sm-80">
+    <div class="container">
+      <div class="post-cbody">
+
+			<div class="page-breadcrumb"><span><span><a href="https://www.fsc.bg/">Начало</a></span> / <span class="breadcrumb_last" aria-current="page">Решения от заседание на 03.12.2026 г.</span></span></div>
+<article id="post-74209" class="post-74209 post type-post status-publish format-standard hentry category-25 tag-559 tag-659 tag-739">
+		<header class="entry-header">
+		<h4 class="entry-title">Решения от заседание на 03.12.2026 г.</h4><div class="entry-meta"><div class="article_date"><span class="screen-reader-text">Публикувано на</span> <a href="https://www.fsc.bg/resheniya-ot-zasedanie-na-03-12-2026-g/" rel="bookmark"><time class="entry-date published" datetime="2026-12-03T17:00:00+02:00">03.12.2026</time></a></div>	<div style="display: inline-block; overflow: hidden;">
+      <a href="javascript:;" rel="nofollow" onclick="PrintElem(); return false;" title="Отпечатване" class="art_o4">
+        <img loading="lazy" loading="lazy" width="24" height="24" src="https://www.fsc.bg/wp-content/themes/kfn/assets/img/print_icon_cut.png.webp">
+      </a>
+      <div style="float: left;margin-left: 6px; cursor: pointer" onclick=" ChangeFontSize('-1');" class="sprite_n_minus">
+        <img loading="lazy" loading="lazy" width="24" height="24" src="https://www.fsc.bg/wp-content/themes/kfn/assets/img/smaller_font_icon_cut.png.webp">
+      </div>
+      <div style="float: left; margin-left: 4px; cursor: pointer" class="sprite_n_plus" onclick="ChangeFontSize('+1');">
+        <img loading="lazy" loading="lazy" width="24" height="24" src="https://www.fsc.bg/wp-content/themes/kfn/assets/img/bigger_font_icon_cut.png.webp">
+      </div>
+     </div>
+</div><!-- .entry-meta -->	</header><!-- .entry-header -->
+
+	
+	<div class="entry-content">
+		<p style="text-align: justify;">На заседанието си днес КФН реши:</p>
+<p style="text-align: justify;">1. Не издава окончателна забрана за публикуване на коригирано търгово предложение от „СЕ 2026 А“, Франция, за закупуване чрез инвестиционен посредник „УниКредит Булбанк“ АД на 13 244 827 броя акции, но не по-малко от 12 330 305 броя акции от капитала на „Шелли Груп“ ЕД от останалите акционери на дружеството.</p>
+<p style="text-align: justify;">2. Издава лиценз на <a href="https://www.fsc.bg/wp-content/uploads/2026/12/752.pdf">„Бифайнанс“ ЕООД</a> за извършване на дейност като доставчик на услуги за криптоактиви, с право да предоставя услугите по чл. 3, параграф 1, т. 16, букви „а“, „в“, „г“ и „й“ от Регламент (ЕС) 2023/1114, както следва:</p>
+<p style="text-align: justify;">&#8211; предоставяне на попечителство и администриране на криптоактиви от името на клиенти;</p>
+<p style="text-align: justify;">&#8211; обмен на криптоактиви срещу средства;</p>
+<p style="text-align: justify;">&#8211; обмен на криптоактиви срещу други криптоактиви;</p>
+<p style="text-align: justify;">&#8211; предоставяне на услуги за прехвърляне на криптоактиви от името на клиенти.</p>
+<p style="text-align: justify;">3. Издава лиценз на <a href="https://www.fsc.bg/wp-content/uploads/2026/12/748.pdf">„Придикт“ ЕООД</a> за предоставяне на услуги за колективно финансиране с право да извършва следната основна дейност:</p>
+<p style="text-align: justify;">&#8211; улесняване на отпускането на заеми, което включва предоставянето на относима информация като процент на неизпълнение по заемите;</p>
+<p style="text-align: justify;">и следните други дейности и услуги:</p>
+<p style="text-align: justify;">&#8211; прилагане на кредитни оценки към проектите за колективно финансиране;</p>
+<p style="text-align: justify;">&#8211; предложение за цената и/или лихвения процент на предложенията за колективно финансиране.</p>
+<p style="text-align: justify;">4. Одобрява <a href="https://www.fsc.bg/wp-content/uploads/2026/12/749.pdf">Веселин Василев</a> за нов член на съвета на директорите на „Фин Кълекшън“ АДСИЦ.</p>
+<p style="text-align: justify;">5. Одобрява <a href="https://www.fsc.bg/wp-content/uploads/2026/12/750.pdf">Христина Ташева</a> за нов член на съвета на директорите на „Индустриален фонд за недвижими имоти“ ЕАДСИЦ.</p>
+<p style="text-align: justify;">6. Одобрява представените промени в устава на <a href="https://www.fsc.bg/wp-content/uploads/2026/12/747.pdf">„Индустриален Фонд за Недвижими Имоти“ ЕАДСИЦ</a>.</p>
+<p style="text-align: justify;">7. <a href="https://www.fsc.bg/wp-content/uploads/2026/12/744.pdf">Вписва</a> Динамичен универсален подфонд „Съгласие“, Балансиран универсален подфонд „Съгласие“ и Консервативен универсален подфонд „Съгласие“ в регистъра на дружествата за допълнително социално осигуряване, управляваните от тях фондове и професионалните схеми.</p>
+<p style="text-align: justify;">8. Изпраща писмо до управляващо дружество „ЕФ Асет Мениджмънт“ АД с искане за допълнителна информация и документи във връзка с издаване на разрешение за организиране и управление на договорен фонд.</p>
+	</div><!-- .entry-content -->
+	<div class="clearfix"></div>
+
+	
+</article><!-- #post-74209 -->
+
+	<nav class="navigation post-navigation" aria-label="Публикации">
+		<h2 class="screen-reader-text">Навигация</h2>
+		<div class="nav-links"><div class="nav-previous"><a href="https://www.fsc.bg/balgarskiyat-kapitalov-pazar-uskoryava-podgotovkata-za-t1/" rel="prev"><div class="icon-hldr"><img loading="lazy" width="142" height="62" id="nav-prev" src="https://www.fsc.bg/wp-content/themes/kfn/assets/img/news-buttons/SIVO-PREV-BG.png.webp" /></div><div class="title-hldr"><span class="screen-reader-text">Предишна публикация</span><!--span aria-hidden="true" class="nav-subtitle">Предишни</span--> <span class="nav-title">Българският капиталов пазар ускорява подготовката за Т+1</span></div></a></div></div>
+	</nav>
+            <!-- End Right Sidebar -->
+          </div>
+        </div>
+      </section>
+      <!-- End Item Section -->
+
+
+
+
+
+			<!-- FOOTER -->
+			<footer class="footer pt-80">
+				<div class="container">
+
+					<!--Footer Info -->
+					<div class="row footer-info mb-60">
+            <div class="col-md-3 col-sm-6 col-xs-12 mb-sm-30 footer-contacts">
+<!--               <h5>Контакти</h5> -->
+                <!--  -->
+                <div class="c-row">
+                  <div class="c-icon-box">
+                    <i class="fas fa-globe-asia"></i>
+                  </div>
+                  <div class="c-text-box"> 
+                    <span><a href="https://www.google.com/maps/place/%D1%83%D0%BB.+%22%D0%91%D1%83%D0%B4%D0%B0%D0%BF%D0%B5%D1%89%D0%B0%22+16,+1000+%D0%A6%D0%B5%D0%BD%D1%82%D1%8A%D1%80,+%D0%A1%D0%BE%D1%84%D0%B8%D1%8F/data=!4m2!3m1!1s0x40aa856ff1533e7b:0x3377c9c70f52284b?sa=X&ved=2ahUKEwiA3eeXye31AhU-QfEDHZpiB_EQ8gF6BAgaEAE">1000 София, ул. Будапеща 16</a></span> <small>Адрес</small>
+                  </div>
+                </div>
+
+                <!--  -->
+                <div class="c-row">
+                  <div class="c-icon-box">
+                    <i class="fas fa-phone-alt"></i>
+                  </div>
+                  <div class="c-text-box"> 
+                    <span><a href="tel:0800 40 444">0800 40 444</a></span> <small>Информационен център</small>
+                  </div>
+                </div>
+
+
+
+            </div>
+						<div class="col-md-3 col-sm-6 col-xs-12 mb-sm-30 footer-contacts">
+
+                <!--  -->
+                <div class="c-row">
+                  <div class="c-icon-box">
+                    <i class="far fa-envelope"></i>
+                  </div>
+                  <div class="c-text-box"> 
+                    <span><a href="mailto:delovodstvo@fsc.bg">delovodstvo@fsc.bg</a></span> <small>Документи и жалби</small>
+                  </div>
+                </div>
+
+                <!--  -->
+                <div class="c-row">
+                  <br />
+                  <div class="c-icon-box">
+                    <i class="fas fa-phone-alt"></i>
+                  </div>
+                  <div class="c-text-box"> 
+                    <span><a href="tel:+359 2 9404 789">+359 2 9404 789</a></span> <small>Връзки с обществеността</small>
+                  </div>
+                </div>
+
+						</div>
+            <div class="col-md-3 col-sm-6 col-xs-12 mb-sm-30 footer-contacts">
+              
+                <!--  -->
+                <div class="c-row">
+                  <div class="c-icon-box">
+                    <i class="far fa-envelope"></i>
+                  </div>
+                  <div class="c-text-box"> 
+                    <span><a href="mailto:corruption@fsc.bg">corruption@fsc.bg</a></span> <small>Антикорупция</small>
+                  </div>
+                </div>
+
+                <!--  -->
+                <div class="c-row">
+                <br />
+                  <div class="c-icon-box">
+                    <i class="fas fa-phone-alt"></i>
+                  </div>
+                  <div class="c-text-box"> 
+                    <span><a href="tel:+359 2 940 45 45">+359 2 940 45 45</a></span> <small>Съобщения за нарушения на ЗПМПЗФИ</small>
+                  </div>
+                </div>
+
+            </div>
+            <div class="col-md-3 col-sm-6 col-xs-12 mb-sm-30 footer-contacts">
+              
+                <!--  -->
+                <div class="c-row">
+                  <div class="c-icon-box">
+                    <i class="far fa-envelope"></i>
+                  </div>
+                  <div class="c-text-box"> 
+                    <span><a class="ict-contact-point" href="mailto:ict_contact_point@fsc.bg">ict_contact_point@fsc.bg</a></span> <small>ИКТ звено - Докладване на инциденти и киберзаплахи</small>
+                  </div>
+                </div>
+
+                <!--  -->
+                <div class="c-row">
+                <br />
+                  <div class="c-icon-box">
+                    <i class="fas fa-phone-alt"></i>
+                  </div>
+                  <div class="c-text-box"> 
+                    <span><a href="tel:0882889492">0882 88 94 92</a></span> <small>ИКТ звено - Докладване на инциденти и киберзаплахи</small>
+                  </div>
+                </div>
+
+            </div>
+
+
+					</div>
+					<!-- End Footer Info -->
+				</div>
+<!--         <div style="width:100%; padding: 35px; text-align: center; background: #fff; color: #000;">
+          <p style="font-size: 21px !important;">
+            Имате възможност да се върнете на предходната версия на сайта от „<a href="https://old.fsc.bg:15443/bg">тук</a>“
+          </p>
+        </div> -->
+				<!-- Copyright Bar -->
+				<section class="copyright">
+					<div class="container">
+            <p class="">
+                              <a href="?page_id=49047">Достъпност на сайта</a> |
+               
+
+                              <a href="?page_id=30697">Политика за поверителност</a> |
+               
+
+                              <a href="?page_id=47248">Достъп до информация</a>
+               
+            </p>
+						<p class="">
+              	      <a href="https://www.fsc.bg/karta-na-sayta/">Карта на сайта </a> 
+                
+              |  Комисия за финансов надзор © 2022
+						</p>
+					</div>
+				</section>
+				<!-- End Copyright Bar -->
+
+			</footer>
+			<!-- END FOOTER -->
+
+			<!-- Scroll Top -->
+			<a class="scroll-top"> <i class="fa fa-angle-double-up"></i> </a>
+      <a class="change-color"> <i class="fas fa-cog"></i> </a>
+      <div id="change-wraper">
+        <button id="main">Основна тема</button><br><br>
+        <button id="sigma">Сигма тема</button>
+      </div>
+			<!-- End Scroll Top -->
+  
+</div>
+<!-- Site Wraper End --> 
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/kfn/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<script>
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			<script id="cookie-consent-box-js-extra">
+var CookieBoxConfig = {"language":"bg","backgroundColor":"#dddddd","textColor":"#111111","url":"https://www.fsc.bg/politika-za-poveritelnost/","linkTarget":"_blank","cookieExpireInDays":"30","containerWidth":"","content":{"title":"\u041f\u043e\u043b\u0438\u0442\u0438\u043a\u0430 \u0437\u0430 \u043f\u043e\u0432\u0435\u0440\u0438\u0442\u0435\u043b\u043d\u043e\u0441\u0442 (GDPR)","content":"\u0422\u043e\u0437\u0438 \u0443\u0435\u0431 \u0441\u0430\u0439\u0442 \u0438\u0437\u043f\u043e\u043b\u0437\u0432\u0430 \"\u0431\u0438\u0441\u043a\u0432\u0438\u0442\u043a\u0438\" (\"cookies\") \u0441\u043f\u043e\u0440\u0435\u0434 ","accept":"\u0421\u044a\u0433\u043b\u0430\u0441\u0435\u043d \u0441\u044a\u043c","learnMore":"\u041f\u043e\u043b\u0438\u0442\u0438\u043a\u0430 \u0437\u0430 \u043f\u043e\u0432\u0435\u0440\u0438\u0442\u0435\u043b\u043d\u043e\u0441\u0442"}};
+//# sourceURL=cookie-consent-box-js-extra
+</script>
+<script id="cookie-consent-box-js" defer async src="https://www.fsc.bg/wp-content/plugins/cookie-consent-box/public/js/cookie-consent-box.js?ver=1.1.8"></script>
+<script id="eael-general-js-extra">
+var localize = {"ajaxurl":"https://www.fsc.bg/wp-admin/admin-ajax.php","nonce":"cfdc68fb24","i18n":{"added":"Added ","compare":"Compare","loading":"Loading..."},"eael_translate_text":{"required_text":"is a required field","invalid_text":"Invalid","billing_text":"Billing","shipping_text":"Shipping","fg_mfp_counter_text":"of"},"page_permalink":"https://www.fsc.bg/resheniya-ot-zasedanie-na-03-12-2026-g/","cart_redirectition":"no","cart_page_url":"","el_breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"\u041b\u0430\u043f\u0442\u043e\u043f","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"\u0428\u0438\u0440\u043e\u043a \u0435\u043a\u0440\u0430\u043d","value":2400,"default_value":2400,"direction":"min","is_enabled":false}}};
+//# sourceURL=eael-general-js-extra
+</script>
+<script id="eael-general-js" src="https://www.fsc.bg/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/js/view/general.min.js?ver=6.8.11"></script>
+<script id="ivory-search-scripts-js-extra">
+var IvorySearchVars = {"is_analytics_enabled":"1"};
+//# sourceURL=ivory-search-scripts-js-extra
+</script>
+<script id="ivory-search-scripts-js" src="https://www.fsc.bg/wp-content/plugins/add-search-to-menu/public/js/ivory-search.min.js?ver=5.5.20"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://www.fsc.bg/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://www.fsc.bg/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+
+<script type="text/javascript">
+   
+  var change_color_wrapper = $('#change-wraper');
+
+  change_color_wrapper.hide();
+  $('.change-color').click(function (){
+    change_color_wrapper.show().fadeIn(400);
+  });
+
+  $('#sigma').click(function (){
+
+    jQuery.post("https:\/\/www.fsc.bg\/wp-admin\/admin-ajax.php",{'action': 'changetheme', 'theme': 'sigma'});
+
+    $('link[href="https://www.fsc.bg/wp-content/themes/kfn/assets/css/colors/main-color.css?ver=7.1.5"]').attr('href','https://www.fsc.bg/wp-content/themes/kfn/assets/css/colors/sigma-color.css?ver=7.1.5');
+    change_color_wrapper.hide().fadeOut(400);
+  });
+
+  $('#main').click(function (){
+
+    jQuery.post("https:\/\/www.fsc.bg\/wp-admin\/admin-ajax.php",{'action': 'changetheme', 'theme': 'classic'});
+
+    $('link[href="https://www.fsc.bg/wp-content/themes/kfn/assets/css/colors/sigma-color.css?ver=7.1.5"]').attr('href','https://www.fsc.bg/wp-content/themes/kfn/assets/css/colors/main-color.css?ver=7.1.5');
+    change_color_wrapper.hide().fadeOut(400);
+  });
+
+</script>
+
+<script type="text/javascript">
+   
+  var quick_links_wrapper = $('#quick-links');
+
+  quick_links_wrapper.hide();
+  $('.quick-links').click(function (){
+    quick_links_wrapper.show().fadeIn(400);
+    $('.quick-links').addClass('active-link');
+
+  $('.active-link').click(function (){
+    quick_links_wrapper.hide().fadeOut(400);
+    $('.quick-links').removeClass('active-link');
+  });
+
+  });
+
+  $('.investsafely').hover(
+    function(e){
+      e.preventDefault();
+      var language = $(this).attr('data-language');
+      if(language == 'en'){
+        $(this).find('img').attr('src','https://www.fsc.bg/wp-content/uploads/2022/01/MicrosoftTeams-image.png');
+      } else {
+        $(this).find('img').attr('src','https://www.fsc.bg/wp-content/uploads/2022/01/MicrosoftTeams-image-1.png');
+      }
+    },function(e) {
+      e.preventDefault();
+      var language = $(this).attr('data-language');
+      if(language == 'en'){
+        $(this).find('img').attr('src','https://www.fsc.bg/wp-content/uploads/2022/02/MicrosoftTeams-image-black.png');
+      } else {
+        $(this).find('img').attr('src','https://www.fsc.bg/wp-content/uploads/2022/02/MicrosoftTeams-image-1-black.png');
+      }
+    });
+
+  $('.tvoitefinansi').hover(
+    function(e){
+      e.preventDefault();
+      var language = $(this).attr('data-language');
+      if(language == 'bg'){
+        $(this).find('img').attr('src','https://www.fsc.bg/wp-content/uploads/2022/02/logo.png');
+      }
+    },function(e) {
+      e.preventDefault();
+      var language = $(this).attr('data-language');
+      if(language == 'bg'){
+        $(this).find('img').attr('src','https://www.fsc.bg/wp-content/uploads/2022/02/logogray.png');
+      }
+    });
+
+  $('.inovation-hub').hover(
+    function(e){
+      e.preventDefault();
+      var language = $(this).attr('data-language');
+      if(language == 'en'){
+        $(this).find('img').attr('src','https://www.fsc.bg/wp-content/uploads/2022/01/EN_Color.png');
+      } else {
+        $(this).find('img').attr('src','https://www.fsc.bg/wp-content/uploads/2022/01/BG_Color.png');
+      }
+    },function(e) {
+      e.preventDefault();
+      var language = $(this).attr('data-language');
+      if(language == 'en'){
+        $(this).find('img').attr('src','https://www.fsc.bg/wp-content/uploads/2022/02/EN_Dark.png');
+      } else {
+        $(this).find('img').attr('src','https://www.fsc.bg/wp-content/uploads/2022/02/BG_Dark.png');
+      }
+    });
+
+    $('.widget-open-arrow').on('click', function(e){
+    e.preventDefault();
+    if($('div.widget-holder').hasClass("active")){
+      $('div.widget-holder').removeClass('active');
+      $('.widget-open-arrow').addClass('closed');
+      $('.widget-open-arrow i').attr('class','fa-solid fa-angle-up').addClass('closed');
+      $('.fa-solid.fa-chevron-down').addClass('closed');
+    } else {
+      $('div.widget-holder').addClass('active');
+      $('.widget-open-arrow').removeClass('closed');
+      $('.widget-open-arrow i').attr('class','fa-solid fa-angle-down');
+      $('.fa-solid.fa-chevron-down').removeClass('closed')
+    }
+  });
+
+  $('.post-navigation').removeClass('navigation');
+  $('.pagination').removeClass('navigation');
+
+  if ($(window).width() < 960) {
+     $('.footer-info .c-row br').remove();
+     $('.footer-info .col-md-3').removeClass('mb-sm-30');
+  }
+
+  function ChangeFontSize(znak) {
+      tmpsize = $('.entry-content p').css('font-size');
+      newssize = parseInt(tmpsize) + parseInt(znak);
+      if (newssize < 9) newssize = 9;
+      if (newssize > 20) newssize = 20;
+      $('.entry-content p').css({
+          'font-size': newssize + 'px',
+          'line-height': (newssize + Math.floor(newssize * .4)) + 'px'
+      });
+      //setCookie('art_size', newssize, 604800);
+  }
+
+function PrintElem(elem = 'entry-content'){
+    var mywindow = window.open('', 'PRINT', 'height=400,width=600');
+
+    mywindow.document.write('<html><head><title>' + document.title  + '</title>');
+    mywindow.document.write('</head><body >');
+    mywindow.document.write('<h1>' + document.title  + '</h1>');
+    mywindow.document.write($('.entry-content').html());
+    mywindow.document.write('</body></html>');
+
+    mywindow.document.close(); // necessary for IE >= 10
+    mywindow.focus(); // necessary for IE >= 10*/
+
+    mywindow.print();
+    mywindow.close();
+
+    return true;
+}
+
+$('.wp-block-table table').attr('id', 'myTable');
+
+</script>
+<script>
+  document.addEventListener(
+	"DOMContentLoaded",
+	() => {
+    delete CookieBoxConfig.language;
+	},
+	false
+);
+</script>
+
+</body>
+</html>
+

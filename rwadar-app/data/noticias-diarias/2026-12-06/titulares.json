@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "fecha": "2026-12-06",
+  "guia": {
+    "ruta": "rwadar-editorial-source/noticias/GUIA-TITULARES.md",
+    "sha256": "728b4c59aa61ee47b0e3eaabc1a30e826866c9859f3c40e4777a675b4a57de6f"
+  },
+  "noticias": [
+    {
+      "id": "axiology-consorcio-appia-eurosistema",
+      "propuestas": {
+        "es": [
+          "Axiology busca socios para las pruebas del Eurosistema",
+          "Fondos monetarios en token fuera de horario: se busca prueba",
+          "Valores tokenizados: una firma arma un grupo para Appia"
+        ],
+        "en": [
+          "Axiology seeks partners for Eurosystem tokenisation work",
+          "Tokenised money funds after hours: a test in the making",
+          "Tokenised securities: one firm builds a group for Appia"
+        ]
+      },
+      "elegido": {
+        "es": "Axiology busca socios para las pruebas del Eurosistema",
+        "en": "Axiology seeks partners for Eurosystem tokenisation work"
+      },
+      "motivo": "Dice quién hace qué (una empresa busca socios) sin dar por hecha una selección oficial; «Appia» sola no la entiende un particular.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-monedas-euro-bandera",
+        "encaje": "propia",
+        "alternativas": [
+          "real-bce-francfort",
+          "instituciones-ue"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "bermudas-proyecto-pagar-impuestos-monedas-estables",
+      "propuestas": {
+        "es": [
+          "Pagar impuestos con monedas estables: el plan de Bermudas",
+          "Bermudas tramita aceptar activos digitales en sus cobros",
+          "Un proyecto de ley abriría el fisco de Bermudas a los tokens"
+        ],
+        "en": [
+          "Paying taxes in stablecoins: Bermuda's plan",
+          "Bermuda bill would take approved digital assets for fees",
+          "A bill would open Bermuda's tax office to tokens"
+        ]
+      },
+      "elegido": {
+        "es": "Pagar impuestos con monedas estables: el plan de Bermudas",
+        "en": "Paying taxes in stablecoins: Bermuda's plan"
+      },
+      "motivo": "Lo llamativo (pagar impuestos con monedas estables) y «plan» para no darlo por hecho: es un proyecto de ley.",
+      "heredado": null,
+      "foto": {
+        "clave": "moneda-digital",
+        "encaje": "propia",
+        "alternativas": [
+          "pago-online",
+          "real-datafono-tarjeta"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "eba-bancos-criptografia-poscuantica-2030",
+      "propuestas": {
+        "es": [],
+        "en": []
+      },
+      "elegido": {
+        "es": "La banca europea, a blindarse ante el ordenador cuántico",
+        "en": "European banks told to shield up against quantum computers"
+      },
+      "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
+      "heredado": "2026-12-04",
+      "foto": {
+        "clave": "real-sala-servidores-bastidores",
+        "encaje": "propia",
+        "alternativas": [
+          "servidores-seguridad",
+          "instituciones-ue"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "obligate-supera-1000-millones-emitidos",
+      "propuestas": {
+        "es": [],
+        "en": []
+      },
+      "elegido": {
+        "es": "Obligate pasa de 1.000 millones en bonos digitales emitidos",
+        "en": "Obligate passes 1 billion in digital bonds issued"
+      },
+      "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
+      "heredado": "2026-12-04",
+      "foto": {
+        "clave": "red-europea",
+        "encaje": "generica",
+        "alternativas": [
+          "real-servidores-cables",
+          "bonos-emision"
+        ],
+        "faltaria": "Una vista de Zug o Zúrich sin rótulos."
+      }
+    },
+    {
+      "id": "alpaca-finra-custodia-acciones-tokenizadas",
+      "propuestas": {
+        "es": [],
+        "en": []
+      },
+      "elegido": {
+        "es": "El bróker del 90 % de las acciones en token, con sí de FINRA",
+        "en": "The broker behind 90% of tokenised stocks gets FINRA nod"
+      },
+      "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
+      "heredado": "2026-12-03",
+      "foto": {
+        "clave": "real-bolsa-nueva-york-fachada",
+        "encaje": "propia",
+        "alternativas": [
+          "real-sec-washington",
+          "acciones-eeuu"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "bce-valores-tokenizados-garantia-2027",
+      "propuestas": {
+        "es": [],
+        "en": []
+      },
+      "elegido": {
+        "es": "El BCE aceptará ciertos valores tokenizados en garantía",
+        "en": "ECB to accept some tokenised securities as collateral"
+      },
+      "motivo": "Titular ya publicado; la fuente dice hoy lo mismo.",
+      "heredado": "2026-12-03",
+      "foto": {
+        "clave": "real-bce-francfort",
+        "encaje": "propia",
+        "alternativas": [
+          "instituciones-ue",
+          "real-monedas-euro-bandera"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "colombia-piloto-bono-soberano-tokenizado",
+      "propuestas": {
+        "es": [
+          "Colombia prepara su primer bono soberano tokenizado",
+          "Deuda pública en cadena de bloques: Colombia hará un piloto",
+          "Hacienda de Colombia trabaja en un bono público en token"
+        ],
+        "en": [
+          "Colombia prepares its first tokenised sovereign bond",
+          "Public debt on a blockchain: Colombia plans a pilot",
+          "Colombia's finance ministry works on a tokenised bond"
+        ]
+      },
+      "elegido": {
+        "es": "Colombia prepara su primer bono soberano tokenizado",
+        "en": "Colombia prepares its first tokenised sovereign bond"
+      },
+      "motivo": "Sujeto y hecho exactos; «prepara» porque la fuente dice que trabaja en ello, sin fecha.",
+      "heredado": null,
+      "foto": {
+        "clave": "bonos-emision",
+        "encaje": "propia",
+        "alternativas": [
+          "pagares-deuda",
+          "planeta-noche"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "cnb-primer-bono-tokenizado-banco-central-checo",
+      "propuestas": {
+        "es": [
+          "El banco central checo emite su primer bono tokenizado",
+          "Chequia prueba bonos en token que se liquidan al momento",
+          "Otro banco central de la UE ensaya deuda tokenizada"
+        ],
+        "en": [
+          "Czech central bank issues its first tokenised bond",
+          "Czechia tests tokenised bonds that settle almost instantly",
+          "Another EU central bank tries out tokenised debt"
+        ]
+      },
+      "elegido": {
+        "es": "El banco central checo emite su primer bono tokenizado",
+        "en": "Czech central bank issues its first tokenised bond"
+      },
+      "motivo": "Quién y qué, como lo titula el propio banco; que fue una prueba lo dice el texto.",
+      "heredado": null,
+      "foto": {
+        "clave": "banco-sala",
+        "encaje": "propia",
+        "alternativas": [
+          "pagares-deuda",
+          "instituciones-ue-2"
+        ],
+        "faltaria": null
+      }
+    }
+  ]
+}

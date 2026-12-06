@@ -1,0 +1,10 @@
+{
+  "version_esquema": 2,
+  "plataformas_esperadas": 124,
+  "ofertas_esperadas": 49,
+  "colecciones_esperadas": {
+    "principales": 30,
+    "secundario": 13,
+    "en_camino": 6
+  }
+}
