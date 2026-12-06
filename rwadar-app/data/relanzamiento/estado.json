@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Indexación de rwadar.app e Inicio sin saltos",
+  "nota": "Indexación de rwadar.app, Inicio sin saltos e índices con estilos",
   "revisionAprobada": {
-    "commit": "14f243746dcc4ccc8939b48f2019613a0ea94f46",
-    "contenidoSha256": "sha256:278769d0ee22c5aa39c8edc33eac0b5852f795a4e56aa89d5c739af6c4e18cdf",
+    "commit": "34440217d3a700512d5495a567ea14fef9bb1455",
+    "contenidoSha256": "sha256:9dc3602f8e82c089f7b1a135224a9ed91ef0d01310835a418b3edd11633132f5",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
