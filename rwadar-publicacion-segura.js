@@ -213,6 +213,9 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'assets/compartir-20261201.js',
   'assets/compartir-20261201.css',
   'assets/marca-radar-20261201.svg',
+  // Sello «Ficha en RWAdar» (06/12/2026) para que las plataformas enlacen su ficha.
+  'sello/ficha-en-rwadar-oscuro.svg',
+  'sello/ficha-en-rwadar-claro.svg',
   'assets/fichas-20261022.css',
   'assets/fuentes/geist-normal-6ab67a4f11f1.woff2',
   'assets/fuentes/geist-italic-0138eaff66cd.woff2',

@@ -195,6 +195,14 @@ for (const carpeta of ['ofertas', 'plataformas']) {
     (await Promise.all(estilos.map(h => fetch(base + h, { cache: 'no-store' }).then(r => r.status)))).every(e => e === 200);
   ok(`/${carpeta}/ carga sus estilos versionados (${estilos.length})`, estilosOk);
 }
+/* Sello «Ficha en RWAdar» (06/12/2026): lo cargan las webs de las plataformas,
+   así que tiene que poder verse desde otro origen (el resto va con same-origin). */
+for (const variante of ['oscuro', 'claro']) {
+  const sello = await pedir(`/sello/ficha-en-rwadar-${variante}.svg`);
+  ok(`el sello ${variante} se puede cargar desde otras webs`, sello.estado === 200 &&
+    sello.texto.includes('<svg') && (sello.cabeceras.get('content-type') || '').startsWith('image/svg+xml') &&
+    sello.cabeceras.get('cross-origin-resource-policy') === 'cross-origin');
+}
 const assets = new Set();
 for (const nombre of paginasFichas) {
   const ruta = '/' + (nombre.endsWith('.html') ? nombre.slice(0, -5) : nombre);

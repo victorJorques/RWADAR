@@ -256,6 +256,9 @@ function construirWorker(raiz = __dirname, { fichas = PAGINAS_FICHAS, academy } 
     '  }\n' +
     '  for (const [nombre, valor] of Object.entries(cabecerasRWAdar)) {\n' +
     '    if (nombre === "Content-Security-Policy" && headers.has(nombre)) continue;\n' +
+    /* Sello «Ficha en RWAdar» (06/12/2026): lo cargan otras webs, así que en /sello/
+       manda el Cross-Origin-Resource-Policy: cross-origin de _headers. */
+    '    if (nombre === "Cross-Origin-Resource-Policy" && new URL(request.url).pathname.startsWith("/sello/")) continue;\n' +
     '    headers.set(nombre, valor);\n' +
     '  }\n' +
     '  return new Response(respuesta.body, { status: respuesta.status, statusText: respuesta.statusText, headers });\n' +
