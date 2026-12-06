@@ -6,7 +6,7 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
-## 6 de diciembre de 2026 (78) · Claude · Indexación de rwadar.app: auditoría y arreglos
+## 6 de diciembre de 2026 (78) · Claude · Indexación de rwadar.app: auditoría y arreglos · EN VISTA PREVIA (falta producción)
 
 - **Orden de Víctor:** «mira la indexación ahora que RWAdar ya tiene su dominio», con su lista: URL propia por
   oferta con título, descripción y metadatos; acceso sin sesión; enlaces internos, sitemap y canónicas; ofertas
@@ -47,6 +47,11 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   - **IndexNow:** `.github/indexnow.mjs` manda las direcciones del mapa del sitio a Bing, Yandex y otros tras cada
     «Publicar web» en producción (paso que no bloquea). La llave ya existía
     (`c9417d2d5003bb9a41fee63c7f5ec00f.txt`); nadie la usaba desde la dirección vieja. Prueba en `indexnow.test.mjs`.
+- **Estado:** en `main`, sellado y en la vista previa.
+  - PRs #323 a #328; vista previa 47698710018, 528/528 (con la comprobación nueva de los índices y sus estilos).
+  - En la vista previa, en el móvil lento simulado: CLS 0,001 (antes 0,56) y contenido a 0,96 s (antes 1,5).
+  - **Producción no publicada:** esperando el permiso expreso de Víctor. Cuando lo dé, «Publicar web»
+    `produccion`, que además lanza IndexNow.
 - **Lo que queda en manos de Víctor:** Search Console (propiedad `https://rwadar.app/`, mapa del sitio, cambio de
   dirección) y Bing Webmaster (importar desde Google). Los pasos exactos están en
   `docs/tareas/DOMINIO-Y-TIENDAS-PASOS.md` §1 bis.
