@@ -3,9 +3,10 @@ name: Dominio de la web
 # Conecta rwadar.app y www.rwadar.app al proyecto «rwadar» de Cloudflare Pages
 # y dice cómo va cada uno (06/12/2026, orden de Víctor: «conéctalo tú»). Lo
 # mismo que Workers & Pages › rwadar › Custom domains en el panel. Usa el
-# secreto CLOUDFLARE_API_TOKEN de «Publicar web» (Cloudflare Pages: Edit): no
-# toca el DNS ni nada más. Repetirlo no hace daño: un dominio que ya está se
-# deja como está y solo se vuelve a pedir su validación.
+# secreto CLOUDFLARE_API_TOKEN de «Publicar web» (Cloudflare Pages: Edit) y, para
+# los dos CNAME que pide Pages, la clave que pueda editar el DNS de rwadar.app.
+# Repetirlo no hace daño: un dominio o un registro que ya está se deja como
+# está y solo se vuelve a pedir la validación.
 #
 # «push» (solo esta rama y solo si cambia este archivo) es para lanzarlo antes
 # de que el cambio a rwadar.app llegue a main; después basta «Run workflow».
@@ -49,6 +50,34 @@ jobs:
               pedir -X POST --data "{\"name\":\"$d\"}" "$API" | jq "$resumen"
             fi
           done
+
+      - name: Registros DNS (CNAME a rwadar.pages.dev, con proxy), si alguna clave puede
+        # Pages los pide («CNAME record not set»); el panel los crea solo, la API no.
+        # Se prueba con CLOUDFLARE_DNS_TOKEN (si existe) y con la de Pages; si
+        # ninguna tiene «Zone › DNS › Edit» en rwadar.app, se dice y no se toca nada.
+        env:
+          CLOUDFLARE_DNS_TOKEN: ${{ secrets.CLOUDFLARE_DNS_TOKEN }}
+        run: |
+          set -uo pipefail
+          for nombre_clave in CLOUDFLARE_DNS_TOKEN CLOUDFLARE_API_TOKEN; do
+            clave="${!nombre_clave}"
+            [ -n "$clave" ] || { echo "$nombre_clave: no existe."; continue; }
+            zona="$(curl -sS --max-time 30 -H "Authorization: Bearer $clave" "https://api.cloudflare.com/client/v4/zones?name=rwadar.app" | jq -r '.result[0].id // empty')"
+            [ -n "$zona" ] || { echo "$nombre_clave: no puede ver la zona rwadar.app."; continue; }
+            echo "$nombre_clave ve la zona rwadar.app."
+            listo=1
+            for d in rwadar.app www.rwadar.app; do
+              hay="$(curl -sS --max-time 30 -H "Authorization: Bearer $clave" "https://api.cloudflare.com/client/v4/zones/$zona/dns_records?name=$d" | jq -r '[.result[]? | "\(.type) \(.content)"] | join(", ")')"
+              if [ -n "$hay" ]; then echo "$d ya tiene: $hay (no se toca)."; continue; fi
+              r="$(curl -sS --max-time 30 -X POST -H "Authorization: Bearer $clave" -H "Content-Type: application/json" \
+                --data "{\"type\":\"CNAME\",\"name\":\"$d\",\"content\":\"rwadar.pages.dev\",\"proxied\":true,\"ttl\":1,\"comment\":\"Web RWAdar (Cloudflare Pages)\"}" \
+                "https://api.cloudflare.com/client/v4/zones/$zona/dns_records")"
+              echo "$d: $(echo "$r" | jq -c '{ok: .success, errores: [.errors[]? | .message]}')"
+              [ "$(echo "$r" | jq -r .success)" = "true" ] || listo=0
+            done
+            [ "$listo" = 1 ] && { echo "DNS listo."; exit 0; }
+          done
+          echo "Ninguna clave pudo crear los registros: hay que añadirlos en el panel (ver el resumen del flujo)."
 
       - name: Cómo van (cada 20 s, hasta 4 minutos)
         run: |
