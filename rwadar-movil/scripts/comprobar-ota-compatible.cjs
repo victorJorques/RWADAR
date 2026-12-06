@@ -4,6 +4,44 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 
+// Herramientas de Node que el lockfile de la app puede subir de versión sin
+// pedir otro APK (orden de la dirección del 06/12/2026: «Actualiza la app»).
+// Solo entra aquí un paquete que se ha comprobado que NO va ni en el APK ni
+// en el paquete JS de la OTA: sin código nativo y solo usable desde Node.
+//   cross-spawn: lanza procesos con child_process; lo usan @expo/spawn-async
+//   y @react-native/debugger-shell (herramientas de desarrollo). Comprobado
+//   el 06/12/2026: sin android/ ni ios/, y no aparece en `expo export`.
+// Añadir un paquete exige repetir esa comprobación y dejarla escrita aquí.
+const HERRAMIENTAS_NODE = Object.freeze(['node_modules/cross-spawn']);
+const CAMPOS_DE_VERSION = Object.freeze(['version', 'resolved', 'integrity']);
+// El propio guard: lo leen el flujo de la OTA y las pruebas, no la compilación
+// (package.json y eas.json no lo nombran; lo vigila tests/ota-compatible.test.cjs).
+const GUARD = 'rwadar-movil/scripts/comprobar-ota-compatible.cjs';
+
+// ¿Lo único que cambia entre dos lockfiles es la versión de esas herramientas?
+// Mismos paquetes, mismas dependencias de cada uno y nada más distinto.
+function soloHerramientasNode(textoBase, textoActual) {
+  let a, b;
+  try { a = JSON.parse(textoBase); b = JSON.parse(textoActual); } catch { return false; }
+  const paquetes = x => (x && typeof x.packages === 'object' && x.packages) || null;
+  const pa = paquetes(a), pb = paquetes(b);
+  if (!pa || !pb) return false;
+  const igual = (x, y) => JSON.stringify(x) === JSON.stringify(y);
+  if (!igual({ ...a, packages: null }, { ...b, packages: null })) return false;
+  if (!igual(Object.keys(pa), Object.keys(pb))) return false;
+  let cambiados = 0;
+  for (const nombre of Object.keys(pa)) {
+    if (igual(pa[nombre], pb[nombre])) continue;
+    if (!HERRAMIENTAS_NODE.includes(nombre)) return false;
+    const sinVersion = p => Object.fromEntries(Object.entries(p).filter(([campo]) => !CAMPOS_DE_VERSION.includes(campo)));
+    if (!igual(sinVersion(pa[nombre]), sinVersion(pb[nombre]))) return false;
+    if (!igual(Object.keys(pa[nombre]), Object.keys(pb[nombre]))) return false;
+    if (CAMPOS_DE_VERSION.some(campo => typeof pb[nombre][campo] !== 'string' || !pb[nombre][campo])) return false;
+    cambiados += 1;
+  }
+  return cambiados > 0;
+}
+
 // Solo lectura local. --base debe ser el gitCommitHash completo del APK real,
 // conservado al compilarlo; no se deduce de HEAD ni se consulta ningún servidor.
 function comprobarCompatibilidad({ raiz, base }) {
@@ -46,7 +84,13 @@ function comprobarCompatibilidad({ raiz, base }) {
   referencias(app); referencias(anterior);
   const cambiadas = git(['diff', '--name-only', '-z', '--no-renames', base, '--', ...rutas]).split('\0').filter(Boolean);
   const nuevas = git(['ls-files', '--others', '--exclude-standard', '-z', '--', ...rutas]).split('\0').filter(Boolean);
-  const bloqueo = [...new Set([...cambiadas, ...nuevas])].sort();
+  // Dos cambios no piden otro APK: el del propio guard y el del lockfile de la
+  // app cuando solo sube de versión una herramienta de Node de la lista.
+  const LOCK = 'rwadar-movil/package-lock.json';
+  const admitido = ruta => ruta === GUARD ||
+    (ruta === LOCK && !nuevas.includes(LOCK) && fs.existsSync(path.join(raiz, LOCK)) &&
+      soloHerramientasNode(git(['show', `${base}:${LOCK}`]), fs.readFileSync(path.join(raiz, LOCK), 'utf8')));
+  const bloqueo = [...new Set([...cambiadas, ...nuevas])].filter(ruta => !admitido(ruta)).sort();
   if (bloqueo.length) throw new Error(`Requiere revisión nativa y otro APK: ${bloqueo.join(', ')}`);
   return { ok: true, base, runtime: `${app.android.version || app.version}(${app.android.versionCode})`,
     channel: 'production', scope: 'compatibilidad-local', publicacionAutorizada: false };
@@ -62,4 +106,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { comprobarCompatibilidad };
+module.exports = { comprobarCompatibilidad, soloHerramientasNode, HERRAMIENTAS_NODE, GUARD };
