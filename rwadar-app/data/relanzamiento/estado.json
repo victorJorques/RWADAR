@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Indexación de rwadar.app, Inicio sin saltos e índices con estilos",
+  "nota": "SEO: Radar de RWA en portada, índices y títulos de plataforma",
   "revisionAprobada": {
-    "commit": "34440217d3a700512d5495a567ea14fef9bb1455",
-    "contenidoSha256": "sha256:9dc3602f8e82c089f7b1a135224a9ed91ef0d01310835a418b3edd11633132f5",
+    "commit": "2f23e2c5419c6b7b45c5f76f4bab8f7522e96db5",
+    "contenidoSha256": "sha256:78aea61622202268d3f8da55d232f017f2014f33bcc873360b5a1d6141de75dd",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
