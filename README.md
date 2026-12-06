@@ -4,8 +4,9 @@
 existen, cuáles están supervisadas y cuáles se han descartado, siempre con la
 fuente al lado.
 
-→ **https://rwadar.pages.dev** · App Android en
-[RWAdar-downloads](https://github.com/victorJorques/RWAdar-downloads/releases/latest)
+→ **[rwadar.app](https://rwadar.app)** · [Ofertas RWA](https://rwadar.app/ofertas/) ·
+[Plataformas de tokenización](https://rwadar.app/plataformas/) · [In English](https://rwadar.app/en/plataformas/) ·
+App Android en [RWAdar-downloads](https://github.com/victorJorques/RWAdar-downloads/releases/latest)
 
 > Este repositorio es **público** desde el 21/11/2026. RWAdar es un registro
 > independiente y no es asesoramiento financiero.
