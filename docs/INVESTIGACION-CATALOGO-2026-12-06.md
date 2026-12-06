@@ -77,14 +77,20 @@ su propio agente, sin sesión y sin eludir bloqueos). Lo que no se pudo leer as�
 | Laboratorio del QFC (Barzah, Apex, Commercial Bank) | no entra | Participantes de un laboratorio, no plataformas abiertas. |
 | Banco Coinag, Musicow, Kasa | bloqueo | 403, respuesta vacía o error de túnel. |
 
-## Textos base que piden orden expresa
+## Textos base: corregidos el mismo día (migración 43)
 
-Los textos base del radar (aval y nota de `public.plataformas`) no se cambian en un ciclo. Tres han quedado viejos y
-necesitan la orden expresa de la dirección (flujo `textos-radar-base.yml`):
+Los textos base del radar (aval, nota, acceso y web de `public.plataformas`) no se cambian en un ciclo. Tres habían
+quedado viejos; con la orden de Víctor del 06/12 («Arregla lo que tengas que arreglar») se corrigieron con la migración
+43 (flujo `textos-radar-base.yml`: ensayo, copia cifrada, aplicación y verificador), y la web se sincronizó después:
 
-- **NexBridge**: la nota aún dice que anuncia acciones e índices «próximamente» y cita la web antigua.
-- **Shard**: aval y nota nombran a «Shard Developers Ltd, de Abuja»; la web nombra ahora a Shard Prime Ltd.
-- **Luxivana**: el acceso figura como «Minorista» y es solo para mayoristas (la alerta nueva ya lo avisa).
+- **NexBridge**: la web pasa a `https://sv.nexbridge.finance/issuances` y la nota cuenta los tokens que su web da como
+  activos (USTBL, MicroStrategy, Tesla, Invesco QQQ y USYLD).
+- **Shard**: el aval nombra a Shard Prime Ltd (antes «Shard Developers Ltd, de Abuja») y la nota dice que aún no ha
+  abierto (beta privada con lista de espera).
+- **Luxivana**: el acceso pasa de «Minorista» a «Acreditado» (solo mayoristas) y la nota dice que los tokens representan
+  una participación en un vehículo no registrado, no una parte directa del activo.
+
+Antes, ahora y fuente de cada cambio: `rwadar-app/data/verificaciones/2026-12-06-v2/textos-radar-43.json`.
 
 ## Noticias del 06/12 (8)
 
@@ -130,8 +136,9 @@ El PDF de Hacienda de Colombia dio un 403 pasajero dos veces. Fuera: Bahamas, Nu
 
 ## Pendiente
 
-- Decidir la OTA (lockfile del APK) y los tres textos base (NexBridge, Shard, Luxivana).
-- Mañana conviene re-fechar Spiko (VL del 04/12 y 06/12) y mTBILL (1,0806 USD el 04/12), que el vigía da como movidas.
-- En «Próximas», Cartagena 16 sale dos veces (la destacada arriba y su sitio en la lista): ya pasaba antes de este ciclo;
-  no se toca sin orden, por ser de Cartagena.
-- Arreglar o actualizar `radar-inicio-navegador.test.mjs`.
+- Decidir la OTA (lockfile del APK): o un APK nuevo, o que el guard admita un cambio del lockfile limitado a
+  `cross-spawn`. No se une el paso temporal con la CI en rojo sin decisión expresa.
+- Mañana, re-fechar Spiko (VL del 04/12 y 06/12) y mTBILL (1,0806 USD el 04/12), que el vigía da como movidas.
+- En «Próximas», Cartagena 16 sale dos veces (la destacada arriba y su sitio en la lista): es así a propósito desde el
+  01/12 y no se toca, por ser de Cartagena.
+- `radar-inicio-navegador.test.mjs`: arreglada el 06/12 (PR #314).

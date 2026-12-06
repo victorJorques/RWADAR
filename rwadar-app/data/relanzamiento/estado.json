@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-06 (revisión 3f31209f: 124 plataformas y 49 ofertas) y noticias del 06/12",
+  "nota": "Textos base de Shard, NexBridge y Luxivana corregidos (migración 43) y sincronizados; catálogo 2026-12-06 sin cambios",
   "revisionAprobada": {
-    "commit": "58f0d39219eb3c002cec44a4ed410aceeabc18dd",
-    "contenidoSha256": "sha256:3ddd41cf1b4e0d04465378b5d057d528d60f17269619256b32e5b9b254f412d4",
+    "commit": "64892c6952ce9f1c4ebd4043e672ec817da83436",
+    "contenidoSha256": "sha256:a67b00e8123c4e1649fc2ef5154833cecccef172ed7f3843ca485494f6597409",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
