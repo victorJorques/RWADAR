@@ -6,7 +6,7 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
-## 6 de diciembre de 2026 (78) · Claude · Indexación de rwadar.app: auditoría y arreglos · EN VISTA PREVIA (falta producción)
+## 6 de diciembre de 2026 (78) · Claude · Indexación de rwadar.app: auditoría y arreglos · PUBLICADO
 
 - **Orden de Víctor:** «mira la indexación ahora que RWAdar ya tiene su dominio», con su lista: URL propia por
   oferta con título, descripción y metadatos; acceso sin sesión; enlaces internos, sitemap y canónicas; ofertas
@@ -50,8 +50,24 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Estado:** en `main`, sellado y en la vista previa.
   - PRs #323 a #328; vista previa 47698710018, 528/528 (con la comprobación nueva de los índices y sus estilos).
   - En la vista previa, en el móvil lento simulado: CLS 0,001 (antes 0,56) y contenido a 0,96 s (antes 1,5).
-  - **Producción no publicada:** esperando el permiso expreso de Víctor. Cuando lo dé, «Publicar web»
-    `produccion`, que además lanza IndexNow.
+  - **Producción:** Víctor dio permiso («vamos allá, haz lo de la indexación»). Producción 47699819547: 534/534.
+    IndexNow: 189 direcciones aceptadas (202).
+  - **Nombre y palabras de búsqueda (segunda tanda, misma orden):** Víctor, 06/12: «Es Rwadar» (el nombre es
+    RWAdar/Rwadar, nunca «Radar RWA» como marca) y a la vez «si buscan rwa o radar rwa quiero que salga Rwadar»,
+    «tú eres el CEO, tú te encargas». Por eso:
+    - `alternateName` de la Organization: «Rwadar», «RWA Radar», «Radar RWA», «RWAdar · Radar de RWA». Son solo
+      para que el buscador asocie esas búsquedas a la marca; en textos visibles el nombre sigue siendo RWAdar.
+    - Portada: título, og/twitter, WebPage y Dataset «RWAdar · Radar de RWA: ofertas y plataformas tokenizadas»;
+      descripción «El radar de RWA en español: ofertas y plataformas de activos tokenizados del mundo real…»
+      (sigue llevando «activos tokenizados» y «fuentes, fechas y advertencias», que exige `probar-web`).
+      Traducción EN en `idioma-en.js` (copiada a la web).
+    - Índices: «Ofertas RWA: todas las ofertas tokenizadas» y «Plataformas RWA de tokenización», con «RWA» en la
+      descripción y la entradilla.
+    - Plataformas: nuevo parámetro `tituloBuscador` de `pagina()` en `rwadar-fichas.js`; solo cambia el `<title>`:
+      «Nombre: qué es, supervisión y riesgos · RWAdar» (lo que la gente busca de una plataforma). El h1, og:title y
+      JSON-LD siguen con el nombre. 122 de 124; las 2 de nombre largo conservan el título corto.
+    - Expectativa honesta: «rwadar» saldrá primero; «rwa» a secas es muy competido (medios grandes y las propias
+      plataformas); lo realista es búsquedas largas en español y nombres de plataformas.
 - **Lo que queda en manos de Víctor:** Search Console (propiedad `https://rwadar.app/`, mapa del sitio, cambio de
   dirección) y Bing Webmaster (importar desde Google). Los pasos exactos están en
   `docs/tareas/DOMINIO-Y-TIENDAS-PASOS.md` §1 bis.

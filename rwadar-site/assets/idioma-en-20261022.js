@@ -821,6 +821,7 @@
   "EN": "EN",
   "ES": "ES",
   "RWAdar · Ofertas y plataformas tokenizadas": "RWAdar · Tokenised offers and platforms",
+  "RWAdar · Radar de RWA: ofertas y plataformas tokenizadas": "RWAdar · RWA radar: tokenised offers and platforms",
   "Datos públicos de RWAdar en CSV": "RWAdar public data in CSV",
   "Saltar al radar": "Skip to the radar",
   "RWAdar, inicio": "RWAdar, home",
