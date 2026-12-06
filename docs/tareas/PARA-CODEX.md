@@ -35,8 +35,10 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - `_headers`: `/sello/*` quita `Cross-Origin-Resource-Policy: same-origin` y pone `cross-origin` (si no, el sello
   saldría roto en las webs de terceros). `comprobar-publicado` lo exige en vivo.
 - Search Console: Víctor verificó `rwadar.app` como propiedad de dominio (por Cloudflare) el 06/12 a las 22:02.
-- **Siguiente:** versión en inglés `/en/` de fichas e índices con hreflang y borradores de correo a plataformas
-  (en el Gmail de Víctor, sin enviar).
+- **Versión inglesa del sello** (mismo día): `sello/listed-on-rwadar-{dark,light}.svg` («Listed on RWAdar»), para
+  las webs en inglés, que enlazan la ficha de `/en/`. En `para-empresas.html` y en `comprobar-publicado`.
+- **Correos:** 61 plataformas con un correo publicado en su propia web (prensa, colaboraciones o general; se
+  descartan soporte, privacidad, atención a clientes e inversores). Borradores en el Gmail de Víctor, sin enviar.
 
 ## 6 de diciembre de 2026 (78) · Claude · Indexación de rwadar.app: auditoría y arreglos · PUBLICADO
 
