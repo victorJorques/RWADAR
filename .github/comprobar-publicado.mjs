@@ -181,9 +181,18 @@ const sinBarra = await pedir('/academy');
 ok('/academy redirige a /academy/', [301, 308].includes(sinBarra.estado) &&
   /\/academy\/$/.test(sinBarra.cabeceras.get('location') || ''));
 
+/* Índices de ofertas y plataformas (06/12/2026): enlazan en HTML cada ficha
+   del manifiesto, para que los buscadores las encuentren sin JavaScript. */
+for (const carpeta of ['ofertas', 'plataformas']) {
+  const indice = await pedir(`/${carpeta}/`);
+  const esperadas = paginasFichas.filter(n => n.startsWith(carpeta + '/')).map(n => `/${n.slice(0, -5)}`);
+  ok(`/${carpeta}/ enlaza las ${esperadas.length} fichas en su HTML, con canónica propia`, indice.estado === 200 &&
+    indice.texto.includes(`<link rel="canonical" href="https://rwadar.app/${carpeta}/">`) &&
+    esperadas.every(r => indice.texto.includes(`href="${r}"`)));
+}
 const assets = new Set();
 for (const nombre of paginasFichas) {
-  const ruta = '/' + (nombre.endsWith('.html') ? nombre.slice(0, -5).replace(/(^|\/)index$/, '$1') : nombre);
+  const ruta = '/' + (nombre.endsWith('.html') ? nombre.slice(0, -5) : nombre);
   const pagina = await pedir(ruta);
   const esHtml = nombre.endsWith('.html');
   ok(`ficha o novedades ${ruta} publicada`, pagina.estado === 200 && (esHtml

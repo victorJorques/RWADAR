@@ -20,7 +20,10 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Lo que fallaba y se arregla:**
   - **La portada no enlazaba en su HTML ninguna oferta ni plataforma** (las tarjetas son de JavaScript): solo se
     encontraban por el mapa del sitio. Nuevos índices estáticos `/ofertas/` y `/plataformas/`, por tipo de activo
-    (en `rwadar-fichas.js`, en el manifiesto cerrado y en el mapa del sitio, que pasa a 189).
+    Los genera `rwadar-fichas.js` (`INDICES`) y van al mapa del sitio, que pasa a 189.
+    **No son fichas:** quedan fuera de `rwadar-fichas-manifiesto.js`, así los recuentos de `ofertas/` y
+    `plataformas/` de las entregas y de `despues-de-aplicar` siguen cuadrando. Van por nombre en
+    `ARCHIVOS_PUBLICABLES`. `comprobar-publicado` exige que cada índice enlace todas sus fichas.
     - Se quitan los 302 de `_redirects` que llevaban esas dos rutas a la portada.
     - Las migas de cada ficha pasan a Inicio / Ofertas (o Plataformas) / ficha, también en JSON-LD.
     - El pie de la portada enlaza los dos índices.

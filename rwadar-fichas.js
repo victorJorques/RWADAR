@@ -135,7 +135,7 @@ function validarRutasCatalogo(catalogo, paginasPermitidas = permitidas) {
     paginasPermitidas.every(n=>/^(?:(?:ofertas|plataformas|fuera-del-radar)\/[a-z0-9]+(?:-[a-z0-9]+)*\.html|(?:metodologia|cambios)\.html|novedades\.xml)$/.test(n)),
     'Manifiesto cerrado de rutas no válido');
   assert(![...catalogo.ofertas,...catalogo.plataformas].some(x=>x.slug==='index'),'«index» está reservado para los índices');
-  const rutas = ['cambios.html','metodologia.html','novedades.xml','ofertas/index.html','plataformas/index.html',
+  const rutas = ['cambios.html','metodologia.html','novedades.xml',
     ...catalogo.plataformas.map(p=>'plataformas/'+p.slug+'.html'),
     ...catalogo.ofertas.map(o=>'ofertas/'+o.slug+'.html'),
     ...catalogo.fuera.map(f=>'fuera-del-radar/'+slug(f.n)+'.html')];
@@ -379,6 +379,7 @@ function novedades(catalogo) {
    plataforma; los buscadores solo las encontraban por el mapa del sitio. Estas
    dos páginas las enlazan todas en HTML, y cada ficha vuelve a su índice por
    las migas. Antes /ofertas/ y /plataformas/ llevaban con un 302 a la portada. */
+const INDICES = Object.freeze(['ofertas/index.html','plataformas/index.html']);
 const SECCION_OFERTAS = Object.freeze({nombre:'Ofertas',ruta:'/ofertas/'});
 const SECCION_PLATAFORMAS = Object.freeze({nombre:'Plataformas',ruta:'/plataformas/'});
 const porNombre = (a,b) => a.localeCompare(b,'es',{sensitivity:'base'});
@@ -417,8 +418,6 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas} = {}) {
   const salidas = new Map();
   for (const o of c.ofertas) salidas.set('ofertas/'+o.slug+'.html',paginaOferta(o,c,fotos.get(o.slug)));
   for (const p of c.plataformas) salidas.set('plataformas/'+p.slug+'.html',paginaPlataforma(p,c));
-  salidas.set('ofertas/index.html',indiceOfertas(c));
-  salidas.set('plataformas/index.html',indicePlataformas(c));
   for (const f of c.fuera) {
     const ruta='/fuera-del-radar/'+slug(f.n);
     salidas.set(ruta.slice(1)+'.html',pagina({titulo:f.n+' · Plataforma descartada',descripcion:f.why,ruta,revision:c.revision,seccion:SECCION_PLATAFORMAS,
@@ -435,6 +434,8 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas} = {}) {
     contenido:'<p class="intro">Cambios en las fichas y novedades de RWAdar. <a href="/novedades.xml">Suscribirse por RSS</a> permite seguirlos sin cuenta ni correo.</p><ol class="novedades">'+entradas.map(e=>'<li id="'+esc(e.id)+'"><article><time datetime="'+e.fecha+'">'+corta(e.fecha)+'</time><h2>'+esc(e.titulo)+'</h2><p>'+esc(e.texto)+'</p></article></li>').join('')+'</ol>'}));
   salidas.set('novedades.xml','<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>RWAdar · Novedades</title><link>'+ORIGEN+'/cambios</link><description>Revisiones y novedades editoriales, sin registro.</description><language>es</language>'+entradas.map(e=>'<item><title>'+esc(e.titulo)+'</title><link>'+esc(e.url)+'</link><guid isPermaLink="true">'+esc(e.url)+'</guid><pubDate>'+new Date(e.fecha+'T00:00:00Z').toUTCString()+'</pubDate><description>'+esc(e.texto)+'</description></item>').join('')+'</channel></rss>\n');
   assert.deepEqual([...salidas.keys()].sort(),[...paginasPermitidas].sort(),'Las páginas deben coincidir con el manifiesto cerrado');
+  // Los índices no son fichas: fuera de la lista cerrada, pero en el mapa del sitio.
+  for (const [nombre,html] of [[INDICES[0],indiceOfertas(c)],[INDICES[1],indicePlataformas(c)]]) salidas.set(nombre,html);
   salidas.set(COMPARTIDO,fs.readFileSync(path.join(RAIZ,'rwadar-movil/lib/ficha-editorial.js'),'utf8'));
   const originales=fs.readFileSync(path.join(SITIO,'sitemap.xml'),'utf8').replace(/\s*<!--fichas:ini-->[\s\S]*?<!--fichas:fin-->/,'');
   const urls=[...salidas.keys()].filter(n=>n.endsWith('.html')).map(n=>'<url><loc>'+ORIGEN+'/'+n.slice(0,-5).replace(/(^|\/)index$/,'$1')+'</loc><lastmod>'+c.revision+'</lastmod></url>').join('\n');
@@ -454,7 +455,7 @@ function generar() {
   }
   return cambiados;
 }
-module.exports={leerBloquesCatalogo,validarCatalogoSnapshot,validarRutasCatalogo,leerCatalogo,
+module.exports={INDICES,leerBloquesCatalogo,validarCatalogoSnapshot,validarRutasCatalogo,leerCatalogo,
   construirSalidas,comprobar,generar,rutaOferta,rutaPlataforma,esc,enlace,consultaTecnica,sinEnlacesTecnicos};
 if (require.main===module) {
   const pendientes=process.argv.includes('--comprobar') ? comprobar() : generar();

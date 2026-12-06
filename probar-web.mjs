@@ -3962,7 +3962,7 @@ prueba('todo el SEO absoluto usa el origen canónico de Cloudflare',
   (lee('sitemap.xml').match(/https:\/\/rwadar\.app/g) || []).length ===
     (lee('sitemap.xml').match(/<loc>/g) || []).length &&
   require('./rwadar-fichas-manifiesto').filter(r=>r.endsWith('.html')).every(r=>
-    fechasSitemap.has(`${ORIGEN_PUBLICO}/${r.slice(0,-5)}`)) &&
+    fechasSitemap.has(`${ORIGEN_PUBLICO}/${r.slice(0,-5).replace(/(^|\/)index$/,'$1')}`)) &&
   validarOrigenPublicable(sitio) === ORIGEN_PUBLICO);
 prueba('el auditor compara lo publicado con el árbol adelgazado y rechaza analítica inyectada',
   /path\.join\(PUBLICADO, 'index\.html'\)/.test(arrancador) &&
