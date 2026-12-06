@@ -6,6 +6,17 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 6 de diciembre de 2026 (76) · Claude · Guía del dominio y de las cuentas de Google Play y Apple · SOLO DOCUMENTO
+
+- **Orden de Víctor:** «vamos a hacer lo del dominio y cuentas de creador Play Store y Apple Store, dímelo para tontos».
+- **Nuevo:** `docs/tareas/DOMINIO-Y-TIENDAS-PASOS.md`, con los enlaces y lo que hace Víctor (pagar, DNI) y lo que hace
+  Claude después de cada «hecho».
+- **Comprobado hoy:** `rwadar.app` libre (RDAP 404); `rwadar.com` de un tercero desde el 04/09/2026. Sin respuesta de
+  Apple ni Google en el Gmail personal de Víctor (falta mirar `rwadares@gmail.com`).
+- **Ojo:** Google pide a las cuentas personales nuevas verificar un Android físico con la app Play Console, y Víctor usa
+  iPhone: necesita uno prestado. Además, 12 probadores durante 14 días antes de producción.
+- Nada pagado, creado ni publicado.
+
 ## 6 de diciembre de 2026 (75) · Claude · La OTA vuelve a salir sin el paso temporal del lockfile · ENVIADA
 
 - **Orden de Víctor:** «Como que no recibe los cambios? Actualiza la app apáñate y la web» (la web ya estaba publicada).
