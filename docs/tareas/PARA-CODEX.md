@@ -29,7 +29,7 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   cuenta** (como el progreso que ya había); hoy las páginas de la Academy no cargan la cuenta, así que está dormido.
   Al pintar arriba conserva la posición de lectura (`sinSalto`), que la prueba del candado mide al recargar.
 - **Novedades 2026-12-06** (`rwadar-site/datos/novedades-producto.json`, copiado a la app): 6 puntos, «en 90 segundos».
-- **Pruebas:** `npm test` completo (ver el resultado en el commit) y pruebas de navegador reescritas para la historia:
+- **Pruebas:** `npm test` completo en verde (base de datos, web 747 + 196 + 41, QR, app 731, herramientas, acceso 392) y pruebas de navegador reescritas para la historia:
   `rwadar-acceso/novedades-producto-navegador.test.mjs`, `avisos-sin-cuenta-navegador.test.mjs`; `probar-web.mjs`.
 - **Pendiente:** con el «vale» de Víctor: unir, «Publicar web», OTA y «Avisar novedad» con titular con gancho.
   El widget de Android necesita el APK 1.5.0 (código nativo): decisión aparte, no va en esta OTA.

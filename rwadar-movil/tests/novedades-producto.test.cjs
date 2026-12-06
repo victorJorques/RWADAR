@@ -43,7 +43,7 @@ test('novedades · la copia incluida es válida, igual al archivo de ejemplo y c
   }
   // Lo nuevo del 06/12, dicho en el resumen: la historia, el chat, «Avísame si cambia», los niveles, el año y los avisos al abrir.
   const todo = JSON.stringify(datos.resumen);
-  for (const x of ['60 segundos', 'Pregunta a RWAdar', 'Avísame si cambia', 'insignia', 'Tu 2026 en RWAdar', 'te preguntamos si quieres avisos']) {
+  for (const x of ['90 segundos', 'Pregunta a RWAdar', 'Avísame si cambia', 'insignia', 'Tu 2026 en RWAdar', 'te preguntamos si quieres avisos']) {
     assert.ok(todo.includes(x), `falta en el resumen: ${x}`);
   }
   // Sin promesas de rentabilidad.
