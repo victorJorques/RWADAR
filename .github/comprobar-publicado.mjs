@@ -68,6 +68,21 @@ const publicado = fileURLToPath(new URL('../rwadar-publicado/', import.meta.url)
 const leerPublicado = relativa => {
   try { return fs.readFileSync(path.join(publicado, ...relativa.split('/')), 'utf8'); } catch { return null; }
 };
+/* rwadar.app pasa por la zona de Cloudflare, que «protege» las direcciones de
+   correo (Email Address Obfuscation): cambia el mailto por /cdn-cgi/… con la
+   dirección cifrada y añade su script. rwadar.pages.dev no lo hace. Esto lo
+   deshace exactamente para comparar byte a byte; cualquier otro cambio sigue
+   saliendo como fallo. */
+const descifrarCorreoCloudflare = hex => {
+  const clave = parseInt(hex.slice(0, 2), 16);
+  let texto = '';
+  for (let i = 2; i < hex.length; i += 2) texto += String.fromCharCode(parseInt(hex.slice(i, i + 2), 16) ^ clave);
+  return texto;
+};
+const sinProteccionDeCorreo = html => html
+  .replace(/<a href="\/cdn-cgi\/l\/email-protection#([0-9a-f]+)"><span class="__cf_email__" data-cfemail="([0-9a-f]+)">\[email&#160;protected\]<\/span><\/a>/g,
+    (_, enlace, texto) => `<a href="mailto:${descifrarCorreoCloudflare(enlace)}">${descifrarCorreoCloudflare(texto)}</a>`)
+  .replace(/\n<script data-cfasync="false" src="\/cdn-cgi\/scripts\/[0-9a-f]+\/cloudflare-static\/email-decode\.min\.js"><\/script>(?=<\/body>)/, '\n');
 const fallos = [];
 let correctas = 0;
 const ok = (nombre, condicion) => {
@@ -192,7 +207,7 @@ if (conCuenta) {
   /* El contenido se comprueba en rwadar-publicado/: el índice publicado debe
      ser byte a byte el de esa carpeta, o lo comprobado no es lo que se sirve. */
   ok('rwadar-publicado/ es lo que está publicado (el índice de la Academy coincide byte a byte)',
-    leerPublicado('academy/index.html') === indice.texto);
+    leerPublicado('academy/index.html') === sinProteccionDeCorreo(indice.texto));
   const fallosLecciones = academyMod.comprobarLeccionesPublicadas(publicado, academy);
   ok(`las ${publicadas.length} lecciones de rwadar-publicado/ llevan su contenido, su revisión legal y noindex` +
     (fallosLecciones.length ? `: ${fallosLecciones.join('; ')}` : ''), fallosLecciones.length === 0);
