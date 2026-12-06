@@ -8,14 +8,11 @@ name: Dominio de la web
 # Repetirlo no hace daño: un dominio o un registro que ya está se deja como
 # está y solo se vuelve a pedir la validación.
 #
-# «push» (solo esta rama y solo si cambia este archivo) es para lanzarlo antes
-# de que el cambio a rwadar.app llegue a main; después basta «Run workflow».
+# El 06/12/2026 se lanzó desde la rama del cambio (con «push»): los dos
+# dominios quedaron añadidos y pendientes de sus CNAME. Ahora, «Run workflow».
 
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/blissful-cerf-ayvx1w]
-    paths: [.github/workflows/dominio-web.yml]
 
 permissions:
   contents: read
