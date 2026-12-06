@@ -33,6 +33,7 @@ const MANIFIESTO = path.join(RAIZ, 'rwadar-fichas-en-manifiesto.json');
 const FALTAN = path.join(RAIZ, 'rwadar-fichas-en-faltan.json');
 const CARPETAS = ['ofertas', 'plataformas'];
 
+const CASTELLANO = /\b(?:de|del|la|las|los|que|el|con|por|para|una|sin|desde|según|también|está|son)\b/i;
 const normalizar = t => String(t).replace(/\s+/g, ' ').trim();
 const decodificar = t => t.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
   .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
@@ -60,7 +61,10 @@ function crearTraductor(traducciones = fs.existsSync(TRADUCCIONES) ? JSON.parse(
     let resultado = mapa.get(limpio);
     if (resultado === undefined) {
       const motor = ingles(limpio);
-      if (motor !== limpio) resultado = motor;
+      /* Algunas plantillas del motor traducen solo el principio de una frase
+         larga («Verified on de nuevo en la fuente…»): si al resultado le
+         quedan palabras en castellano, no vale y la frase va a traducirse. */
+      if (motor !== limpio && !CASTELLANO.test(motor)) resultado = motor;
     }
     if (resultado === undefined) { faltan.add(limpio); if (enPagina) enPagina.add(limpio); return texto; }
     return (texto.match(/^\s*/)[0]) + resultado + (texto.match(/\s*$/)[0]);
@@ -130,14 +134,22 @@ function paginaIngles(nombre, html, enIngles, traductor) {
         const ruta = '/' + decodeURIComponent(r);
         return enIngles.has(ruta) ? 'https%3A%2F%2Frwadar.app%2Fen%2F' + r : m;
       });
-      if (tag === '<div data-selector-idioma></div>') {
-        tag = '<p class="idioma-enlace"><a href="' + rutaEs + '" hreflang="es" lang="es">Leer en español</a></p>';
+      // En vez del selector del navegador, un enlace fijo a la versión en castellano.
+      if (tag === '<div data-selector-idioma>') {
+        tag = '<div class="idioma-enlace"><a href="' + rutaEs + '" hreflang="es" lang="es">Leer en español</a>';
       }
       salida += tag;
       continue;
     }
     salida += codificarTexto(traducir(decodificar(trozo)));
   }
+  // El título en inglés puede salir más largo: como en castellano, 55 caracteres y « · RWAdar».
+  salida = salida.replace(/<title>([\s\S]*?)<\/title>/, (m, titulo) => {
+    if (titulo.length <= 65) return m;
+    const base = titulo.replace(/ · RWAdar$/, '');
+    const corto = base.slice(0, 54).replace(/\s+\S*$/, '').replace(/[\s,;:·&-]+$/, '').replace(/&[a-z#0-9]*$/, '');
+    return '<title>' + corto + '… · RWAdar</title>';
+  });
   return terminarPagina() === 0 ? salida : null;
 }
 

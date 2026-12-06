@@ -45,6 +45,7 @@ import path from 'node:path';
 const require = createRequire(import.meta.url);
 const academyMod = require('../rwadar-academy.js');
 const paginasFichas = require('../rwadar-fichas-manifiesto.js');
+const paginasIngles = require('../rwadar-fichas-en.js').leerManifiesto();
 const {ARCHIVOS_PUBLICABLES, PAGINAS_SECCIONES} = require('../rwadar-publicacion-segura.js');
 const tokenizacionModelo = require('../rwadar-movil/lib/tokenizacion.js');
 const { juzgarDirecto } = await import('./juzgar-directo.mjs');
@@ -194,6 +195,22 @@ for (const carpeta of ['ofertas', 'plataformas']) {
   const estilosOk = estilos.length > 0 && estilos.every(h => /^\/assets\/[a-z0-9-]+\.[0-9a-f]{12}\.css$/.test(h)) &&
     (await Promise.all(estilos.map(h => fetch(base + h, { cache: 'no-store' }).then(r => r.status)))).every(e => e === 200);
   ok(`/${carpeta}/ carga sus estilos versionados (${estilos.length})`, estilosOk);
+}
+/* Fichas en inglés (/en/, 06/12/2026): cada una en inglés, con su canónica y
+   las alternas hreflang hacia la versión en castellano, que también las lleva. */
+for (const nombre of paginasIngles) {
+  const ruta = '/' + nombre.slice(0, -5).replace(/(^|\/)index$/, '$1');
+  const rutaEs = ruta.slice(3);
+  const pagina = await pedir(ruta);
+  ok(`${ruta} publicada en inglés con hreflang`, pagina.estado === 200 && pagina.texto.includes('<html lang="en">') &&
+    pagina.texto.includes(`<link rel="canonical" href="https://rwadar.app${ruta}">`) &&
+    pagina.texto.includes(`<link rel="alternate" hreflang="es" href="https://rwadar.app${rutaEs}">`) &&
+    pagina.texto.includes(`<link rel="alternate" hreflang="en" href="https://rwadar.app${ruta}">`));
+}
+if (paginasIngles.length) {
+  const muestra = paginasIngles[0].slice(3, -5).replace(/(^|\/)index$/, '$1');
+  const espanola = await pedir('/' + muestra);
+  ok('la ficha en castellano enlaza su versión en inglés', espanola.texto.includes(`hreflang="en" href="https://rwadar.app/en/${muestra}"`));
 }
 /* Sello «Ficha en RWAdar» (06/12/2026): lo cargan las webs de las plataformas,
    así que tiene que poder verse desde otro origen (el resto va con same-origin). */

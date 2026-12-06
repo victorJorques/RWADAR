@@ -6,7 +6,26 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
-## 6 de diciembre de 2026 (79) · Claude · Sello «Ficha en RWAdar» para que las plataformas enlacen · EN CURSO
+## 6 de diciembre de 2026 (80) · Claude · Fichas en inglés en /en/ con hreflang · EN CURSO
+
+- **Orden de Víctor:** «ponlo en inglés, ponlo en todos los idiomas que quieras, que salgamos en todos lados».
+  Decisión: **solo inglés** por ahora. Cientos de páginas traducidas a máquina en muchos idiomas sin revisar es
+  lo que Google castiga como contenido a escala, y aquí cada página habla de dinero y riesgos.
+- **Qué hay:** las 49 ofertas, las 124 plataformas y los 2 índices tienen versión en `https://rwadar.app/en/…`
+  (175 páginas), en HTML fijo, con `lang="en"`, canónica propia, `hreflang` es/en/x-default en las dos versiones
+  y un enlace «Leer en español» en lugar del selector del navegador. Van al mapa del sitio (364 direcciones).
+- **Cómo:** `rwadar-fichas-en.js` traduce el HTML de cada ficha con el motor de la app (`idioma.js`), las
+  etiquetas de las fichas (`uiConsulta` de `idioma-web`) y `rwadar-fichas-en.json` (2.376 frases del catálogo,
+  traducidas por 6 agentes con el diccionario de la app como glosario; números al formato inglés).
+  - **Regla:** una página en inglés solo sale si TODO su texto tiene traducción. Si una plantilla del motor deja
+    castellano («Verified on de nuevo en la fuente…», encontrado así), la frase cuenta como sin traducir.
+  - `rwadar-fichas.js` la llama al generar; la lista va en `rwadar-fichas-en-manifiesto.json` (la leen el
+    publicador, `ARCHIVOS_PUBLICABLES` y `comprobar-publicado`) y borra de `rwadar-site/en/` lo que ya no sale.
+  - En cada ciclo del catálogo: `node rwadar-fichas-en.js --faltan` (añadido a la skill investigacion-catalogo, §4).
+- **Pruebas:** `probar-fichas` (lista al día, hreflang en los dos sentidos, nunca a medias); `comprobar-publicado`
+  pide cada página en inglés en vivo.
+
+## 6 de diciembre de 2026 (79) · Claude · Sello «Ficha en RWAdar» para que las plataformas enlacen · PUBLICADO
 
 - **Orden de Víctor:** «hay que competir con los grandes y salir en todos lados», «cita a todo el mundo». Para
   conseguir enlaces de verdad (no spam), un sello que cada plataforma con ficha puede poner en su web, enlazado a ella.

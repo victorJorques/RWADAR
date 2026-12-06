@@ -328,6 +328,10 @@ Trampas conocidas:
    `rwadar-editorial-source/plataformas/textos-en.json`, mismo estilo que las que hay, y ejecuta
    `node rwadar-editorial-source/plataformas/textos-en.cjs` y
    `node rwadar-movil/scripts/copiar-idiomas-web.cjs`; cambia la app y pide OTA),
+   las **fichas en inglés** (desde el 06/12/2026, `/en/`: `node rwadar-fichas-en.js --faltan`;
+   si dice «Frases sin traducir: N» con N > 0, traduce `rwadar-fichas-en-faltan.json` al inglés
+   británico, mismo estilo que `rwadar-fichas-en.json`, añádelas ahí y borra el de faltan;
+   una ficha con frases sin traducir se queda sin versión en inglés, nunca sale a medias),
    otra vez `node rwadar-fichas.js` y `npm test`. Commit. Después el **sello**, con el
    árbol limpio: `node .claude/skills/investigacion-catalogo/sellar.cjs "nota"`
    (pone en `estado.json` el commit actual y la huella del contenido) y commit

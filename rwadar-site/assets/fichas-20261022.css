@@ -7,3 +7,5 @@
 body{padding-top:calc(env(safe-area-inset-top,0px) * 1.7)}
 /* El radar de la marca, el mismo que en Inicio (01/12/2026). */
 .marca{display:inline-flex;align-items:center}.marca-radar-img{width:30px;height:30px;flex:0 0 30px;display:block;margin-right:9px}
+/* Fichas en inglés (/en/, 06/12/2026): enlace a la versión en castellano. */
+.idioma-enlace{max-width:760px;margin:0 auto;padding:10px 20px 0;text-align:right;font-size:.9rem}
