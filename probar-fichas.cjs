@@ -136,7 +136,8 @@ for(const [nombre,contenido] of salidas){
     assert(contenido.includes('<link rel="canonical" href="https://rwadar.app'+ruta+'">'));
     const titulos=[...contenido.matchAll(/<h1\b([^>]*)>/g)];
     assert.equal(titulos.length,1);
-    if(contenido.includes('data-ficha-consulta')){
+    // Las fichas en inglés (/en/) ya llevan el nombre en inglés: sin la marca de original en castellano.
+    if(contenido.includes('data-ficha-consulta')&&!nombre.startsWith('en/')){
       assert(titulos[0][1].includes('data-idioma-fuente="es"'));
       assert(titulos[0][1].includes('lang="es"'));
       assert(titulos[0][1].includes('translate="no"'));
@@ -317,7 +318,8 @@ verificar('las páginas fijas llevan og:*, twitter:card e idioma-previo en head'
     const cabeza=contenido.slice(0,contenido.indexOf('</head>'));
     for(const meta of ['og:title','og:description','og:url','og:image'])assert(cabeza.includes('<meta property="'+meta+'" content="'),nombre+' '+meta);
     assert(cabeza.includes('<meta name="twitter:card" content="summary_large_image">'),nombre+' twitter:card');
-    assert(/<script src="\/assets\/idioma-previo-20261104\.js" data-idioma-en="\/assets\/idioma-en-20261022\.js"><\/script>/.test(cabeza),nombre+' idioma-previo');
+    // Las fichas en inglés (/en/) ya vienen traducidas: sin el traductor del navegador.
+    if(!nombre.startsWith('en/'))assert(/<script src="\/assets\/idioma-previo-20261104\.js" data-idioma-en="\/assets\/idioma-en-20261022\.js"><\/script>/.test(cabeza),nombre+' idioma-previo');
     assert(!/<script src="\/assets\/idioma-en-20261022\.js"/.test(contenido),nombre+' sin el diccionario inglés en <script>');
   }
 });
@@ -343,5 +345,22 @@ verificar('la característica «Qué se adquiere» sale una vez: en su fila con 
   // sobre las fichas que la llevan (27/11/2026: las 8 altas de la .2 no la llevan en la descripción).
   const conFrase=catalogo.ofertas.filter(o=>String((o.documentacion||{}).descripcion||'').includes('Qué se adquiere:')).length;
   assert(conFrase>0&&filas>=conFrase/2,`${filas} filas de ${conFrase} fichas con la frase`);
+});
+verificar('fichas en inglés: completas, en su lista, con hreflang en los dos sentidos y sin el traductor del navegador',()=>{
+  const en=require('./rwadar-fichas-en');
+  const lista=[...salidas.keys()].filter(n=>n.startsWith('en/')).sort();
+  assert.deepEqual(en.leerManifiesto(),lista,'rwadar-fichas-en-manifiesto.json al día (node rwadar-fichas.js)');
+  for(const nombre of lista){
+    const html=salidas.get(nombre),es=salidas.get(nombre.slice(3)),ruta=en.rutaPublica(nombre.slice(3));
+    assert(html.startsWith('<!doctype html>\n<html lang="en">'),nombre);
+    assert(html.includes('<link rel="canonical" href="https://rwadar.app/en'+ruta+'">'),nombre);
+    assert(!/idioma(?:-previo|-web)?-\d+\.js/.test(html)&&!html.includes('data-idioma-fuente="es"'),nombre);
+    assert(html.includes('hreflang="es" lang="es">Leer en español</a>'),nombre);
+    assert(es.includes('<link rel="alternate" hreflang="en" href="https://rwadar.app/en'+ruta+'">'),nombre);
+  }
+  // Una frase sin traducir deja la página sin versión en inglés (nunca a medias).
+  const t=en.crearTraductor({});
+  assert.equal(en.paginaIngles('ofertas/x.html','<!doctype html>\n<html lang="es"><head><title>Una frase sin traducir</title></head><body></body></html>',new Set(),t),null);
+  assert.equal(t.traducir('Comprobado de nuevo en la fuente el 02/12/2026. Algo nuevo.'),'Comprobado de nuevo en la fuente el 02/12/2026. Algo nuevo.');
 });
 console.log(pruebas+' verificaciones de páginas y RSS correctas');

@@ -147,6 +147,12 @@
           [/^(.+)\. Abrir ficha\.$/,(m,n)=>n+'. Open details.'],
           [/^(.+?)\. Filtrar plataformas de esta categoría\.$/,(m,n)=>t(n)+'. Filter platforms by this category.'],
           [/^(\d+) seleccionadas?$/,(m,n)=>n+' selected'],
+          // Fichas fijas en inglés (/en/, 06/12/2026): plantillas fechadas de fuentes y datos.
+          [/^Dato fechado: (.+?) · Consulta: (.+)$/,(m,f,c)=>'Data date: '+(f==='Sin fecha publicada'?'no published date':f)+' · Checked: '+c],
+          [/^Ver los (\d+) datos consultados y sus fechas$/,(m,n)=>'See the '+n+' data points checked and their dates'],
+          [/^Visto en la fuente oficial el (\d{2}\/\d{2}\/\d{4})\.$/,(m,f)=>'Seen in the official source on '+f+'.'],
+          [/^· consultada el (\d{2}\/\d{2}\/\d{4})$/,(m,f)=>'· checked on '+f],
+          [/^(.+?) · (\d{2}\/\d{2}\/\d{4})$/,(m,n,f)=>{const x=t(n);return x===n?m:x+' · '+f;}],
           // Chips con su recuento («Inmobiliario 8», «Todas 26»): solo si el nombre entero tiene traducción.
           [/^(.+?) (\d+)$/,(m,n,k)=>{const x=t(n);return x===n?m:x+' '+k;}],
         ];

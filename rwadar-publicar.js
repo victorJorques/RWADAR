@@ -63,7 +63,9 @@ const FILE = path.join(DIR, 'index.html');
 const PAGINAS_HTML = ['index.html', 'privacidad.html', 'transparencia-comercial.html', 'para-empresas.html', '404.html', 'acceso.html',
   'baja.html', ...PAGINAS_SECCIONES, ...PAGINAS_ACADEMY, ...PAGINAS_FICHAS.filter(nombre => nombre.endsWith('.html')),
   // Índices de ofertas y plataformas (06/12/2026): no son fichas, pero sí páginas propias.
-  'ofertas/index.html', 'plataformas/index.html'];
+  'ofertas/index.html', 'plataformas/index.html',
+  // Fichas en inglés (/en/, 06/12/2026).
+  ...require('./rwadar-fichas-en').leerManifiesto()];
 const SALIDA = path.join(__dirname, 'rwadar-publicado');
 const WRANGLER_VERSION = '4.125.0';
 const modos = ['--local', '--preview', '--produccion'].filter(x => process.argv.includes(x));
