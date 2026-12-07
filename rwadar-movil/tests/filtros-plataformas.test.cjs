@@ -117,3 +117,48 @@ test('la respuesta táctil se puede apagar desde el Perfil y se recuerda', async
   assert.deepEqual(llamadas, ['eleccion', 'impacto']);
   assert.equal(await t.cargarTacto({ getItem: async () => { throw new Error('sin almacén'); } }), true);
 });
+
+/* El comparador de la web, dentro de la app (07/12/2026, Víctor: «te he pedido
+   que sean exactamente iguales todas»). */
+test('comparar: hasta tres plataformas, y el «+» de la tarjeta añade y quita', () => {
+  const resumenOferta = (o) => o.resumen;
+  const c = cargar('lib/comparar-plataformas.js', { './ficha-editorial': { resumenOferta } });
+  assert.equal(c.TOPE_COMPARAR, 3);
+  assert.equal(c.AVISO_TOPE_COMPARAR, 'Puedes comparar hasta tres plataformas a la vez.');
+  let r = c.alternarComparada([], 'a');
+  assert.deepEqual(r, { elegidas: ['a'], lleno: false });
+  r = c.alternarComparada(['a', 'b'], 'a');
+  assert.deepEqual(r.elegidas, ['b']);
+  r = c.alternarComparada(['a', 'b', 'c'], 'd');
+  assert.deepEqual(r, { elegidas: ['a', 'b', 'c'], lleno: true });
+
+  // El mínimo: el más bajo en euros entre sus ofertas con la revisión vigente.
+  const oferta = (slug, euros, vigente = true) => ({ plataformaSlug: slug,
+    resumen: { cifrasVigentes: vigente, minimo: euros === null ? { texto: 'No documentado en euros' } : { euros, texto: `${euros} €` } } });
+  assert.equal(c.minimoPlataformaTexto({ slug: 'x', ticket: 'No aplica' }, []), 'No aplica');
+  assert.equal(c.minimoPlataformaTexto({ slug: 'x', ticket: 'Bajo' }, [oferta('y', 50)]), 'Sin documentar');
+  assert.equal(c.minimoPlataformaTexto({ slug: 'x' }, [oferta('x', 50, false), oferta('x', null)]), 'Sin documentar');
+  assert.deepEqual(c.minimoPlataformaTexto({ slug: 'x' }, [oferta('x', 100)]), { desde: false, texto: '100 €' });
+  assert.deepEqual(c.minimoPlataformaTexto({ slug: 'x' }, [oferta('x', 100), oferta('x', 50), oferta('y', 1)]), { desde: true, texto: '50 €' });
+});
+
+test('comparar: la tarjeta, la barra y la tabla «Comparativa» están en la pantalla, con los textos de la web', () => {
+  const app = fs.readFileSync(path.join(RAIZ, 'App.js'), 'utf8');
+  const tarjeta = fs.readFileSync(path.join(RAIZ, 'componentes/TarjetaPlataforma.js'), 'utf8');
+  const comparador = fs.readFileSync(path.join(RAIZ, 'componentes/Comparador.js'), 'utf8');
+  assert.match(tarjeta, /Añadir \$\{p\.nombre\} a la comparación/);
+  assert.match(tarjeta, /Quitar \$\{p\.nombre\} de la comparación/);
+  assert.match(tarjeta, /\[p\.actor, p\.region\]/); // «tipo · región», como la web
+  assert.doesNotMatch(tarjeta, /onSeguir/);
+  assert.match(app, /<TarjetaPlataforma[^>]+comparada=\{comparadas\.includes\(item\.slug\)\}/);
+  assert.match(app, /<BarraComparar plataformas=\{plataformasComparadas\}/);
+  assert.match(app, /<Comparativa visible=\{comparativaAbierta && plataformasComparadas\.length >= 2\}/);
+  assert.match(app, /Alert\.alert\(traducir\(AVISO_TOPE_COMPARAR\)\)/);
+  for (const texto of ['1 seleccionada · elige otra', 'seleccionadas', 'Comparar', 'Vaciar la comparación', 'Comparativa',
+    'Tipo de activo', 'Tipo de empresa', 'Región y normativa', 'Estado de acceso', 'Mínimo', 'Blockchains',
+    'Licencia o registro', 'Actividad', 'Avisos importantes', 'Revisión']) {
+    assert.ok(comparador.includes(texto), `falta «${texto}» en el comparador`);
+  }
+  assert.match(comparador, /disabled=\{!listo\}/); // «Comparar» no se pulsa con una sola
+  assert.match(comparador, /\^https:/); // solo se abre una web https
+});

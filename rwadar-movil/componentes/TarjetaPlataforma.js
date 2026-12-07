@@ -8,9 +8,10 @@ import { fechaVerificacionLocalVisible } from '../lib/verificacion-local';
 /* Tarjeta visual de una plataforma, como en la web del móvil (07/12/2026,
    Víctor, con la captura de su iPhone: «las plataformas me gustaría que se
    vieran así, tarjetas muy visuales y pequeñas»): la foto arriba con el «+» de
-   seguir, y debajo el tipo de activo, el nombre, qué es y la fecha de la
-   revisión. Dos por fila. El detalle (actividad, licencia, acceso) sigue en la
-   ficha, que se abre al tocar. */
+   comparar (el de la web; seguir está en la ficha), y debajo el tipo de
+   activo, el nombre, «tipo · región» y la fecha de la revisión. Dos por fila.
+   El detalle (actividad, licencia, acceso) sigue en la ficha, que se abre al
+   tocar. */
 
 /* Los mismos nombres cortos que la web (catCorta) y que la leyenda de Inicio. */
 const CORTO = {
@@ -35,7 +36,7 @@ export function anchoTarjetaPlataforma(anchoLista, columnas) {
   return Math.floor((anchoLista - HUECO_TARJETAS * (columnas - 1)) / columnas);
 }
 
-export default function TarjetaPlataforma({ p, ancho, sigue, onAbrir, onSeguir, deshabilitado }) {
+export default function TarjetaPlataforma({ p, ancho, comparada, onAbrir, onComparar }) {
   useIdioma();
   const [sinFoto, setSinFoto] = useState(false);
   useEffect(() => { setSinFoto(false); }, [p.slug]);
@@ -46,7 +47,7 @@ export default function TarjetaPlataforma({ p, ancho, sigue, onAbrir, onSeguir, 
     : traducir('Revisión editorial');
   const categoria = traducir(categoriaCorta(p.categoria));
   return (
-    <View style={[e.tarjeta, { width: ancho }]}>
+    <View style={[e.tarjeta, comparada && e.tarjetaOn, { width: ancho }]}>
       <Pressable onPress={onAbrir}
         style={({ pressed }) => [e.abrir, pressed && e.pulsada]}
         accessibilityRole="button" noTraducir
@@ -62,17 +63,19 @@ export default function TarjetaPlataforma({ p, ancho, sigue, onAbrir, onSeguir, 
         <View style={e.texto}>
           <Text noTraducir style={e.categoria} numberOfLines={1}>{categoria}</Text>
           <Text noTraducir idiomaOriginal="es-ES" style={e.nombre} numberOfLines={2}>{p.nombre}</Text>
-          <Text style={e.actor} numberOfLines={1}>{p.actor}</Text>
+          <Text noTraducir style={e.actor} numberOfLines={1}>
+            {[p.actor, p.region].filter(Boolean).map((t) => traducir(t)).join(' · ')}
+          </Text>
           <Text noTraducir style={e.revision} numberOfLines={2}>{revision}</Text>
         </View>
       </Pressable>
       {/* El «+» va encima de la foto, fuera del botón de abrir: son dos acciones. */}
-      <Pressable onPress={onSeguir} disabled={deshabilitado} hitSlop={6}
-        style={({ pressed }) => [e.seguir, sigue && e.seguirOn, deshabilitado && e.deshabilitado, pressed && e.seguirPulsado]}
+      <Pressable onPress={onComparar} hitSlop={6}
+        style={({ pressed }) => [e.seguir, comparada && e.seguirOn, pressed && e.seguirPulsado]}
         accessibilityRole="button" noTraducir
-        accessibilityLabel={`${p.nombre}. ${traducir(sigue ? '✓ Siguiendo esta plataforma' : 'Seguir esta plataforma')}`}
-        accessibilityState={{ selected: sigue, disabled: deshabilitado }}>
-        <Text noTraducir style={[e.seguirTxt, sigue && e.seguirTxtOn]}>{sigue ? '✓' : '+'}</Text>
+        accessibilityLabel={traducir(comparada ? `Quitar ${p.nombre} de la comparación` : `Añadir ${p.nombre} a la comparación`)}
+        accessibilityState={{ selected: !!comparada }}>
+        <Text noTraducir style={[e.seguirTxt, comparada && e.seguirTxtOn]}>{comparada ? '✓' : '+'}</Text>
       </Pressable>
     </View>
   );
@@ -83,6 +86,7 @@ const e = StyleSheet.create({
     backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd, borderRadius: R.l,
     overflow: 'hidden', marginBottom: HUECO_TARJETAS,
   },
+  tarjetaOn: { borderColor: C.senal },
   abrir: { flex: 1 },
   pulsada: { opacity: 0.82 },
   foto: { width: '100%', aspectRatio: 4 / 3, alignItems: 'center', justifyContent: 'center' },
@@ -99,7 +103,6 @@ const e = StyleSheet.create({
   },
   seguirOn: { backgroundColor: C.senal },
   seguirPulsado: { opacity: 0.7 },
-  deshabilitado: { opacity: 0.5 },
   seguirTxt: { fontFamily: F.media, fontSize: 22, lineHeight: 26, color: C.tx },
   seguirTxtOn: { color: C.enSenal, fontSize: 18 },
 });

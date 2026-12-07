@@ -6,6 +6,36 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 7 de diciembre de 2026 (90) · Claude · App: fuera las diferencias «a sabiendas» (comparador de plataformas y Perfil fila por fila)
+
+- **Orden de Víctor:** «¿Y por qué hay cosas distintas? Si te he pedido que sean exactamente iguales todas…
+  apáñate». Lo que la entrada 89 dejaba «distinto a sabiendas» ya no lo está. Sin subagentes.
+- **Plataformas · comparador** (`componentes/Comparador.js`, `lib/comparar-plataformas.js`, `TarjetaPlataforma.js`,
+  `App.js`): el «+» de cada tarjeta ya no sigue, **compara**, como en la web («Añadir X a la comparación», hasta
+  tres; a la cuarta, «Puedes comparar hasta tres plataformas a la vez.»). Abajo flota la barra de la web (siglas,
+  «1 seleccionada · elige otra» / «N seleccionadas», «Comparar», ✕ «Vaciar la comparación») y «Comparar» abre la
+  tabla «Comparativa» con las mismas filas que `openCompare`: tipo de activo, tipo de empresa, región y
+  normativa, estado de acceso, mínimo (`minimoPlataformaTexto`: el más bajo en euros entre sus ofertas con la
+  revisión vigente; «Sin documentar» o «No aplica»), blockchains, licencia o registro, actividad, avisos
+  importantes, revisión y «Abrir ↗». Con dos caben las dos columnas en pantalla. La tarjeta dice «tipo · región».
+- **Guardar una plataforma** se hace donde la web: en su ficha, con «☆ Guardar en favoritos» / «★ Guardada en
+  favoritos» (antes «Seguir esta plataforma»). Es la misma acción de siempre (`alternar`).
+- **Perfil:** las filas son las de la web, ni una más: «Política de privacidad», «Datos de una cuenta anterior ·
+  Cómo consultarlos o borrarlos» (abre la hoja de datos de la app), «Sonido y respuesta táctil», «Borrar lo
+  guardado aquí», «Descargar plataformas», «Contactar». Fuera «Actualizar catálogo» (se actualiza deslizando
+  hacia abajo, como siempre) y «Cómo funciona la tokenización» (está en la «?» de la cabecera, como en la web).
+  El texto de «Empresas guardadas» vacío es el de la web.
+- **Repasado y ya igual:** Inicio (mismo orden de bloques que la web del móvil a 390 px), Academy y la campana
+  de avisos recibidos (está en la cabecera, como en la web).
+- **Lo único que sigue distinto, y por qué:**
+  - «Usar mi ubicación» en el mapa: necesita un permiso que el binario 1.4.2 no lleva → **compilación nueva
+    (EAS), que requiere permiso expreso de Víctor**.
+  - Palabras que en una app serían falsas («de este navegador» → la app dice lo que borra de verdad) y el enlace
+    de la cabecera «Descargar RWAdar para Android» (dentro de la app instalada no tiene sentido).
+  - La fila «Versión de la app» del Perfil (la web no tiene versión que actualizar).
+- **Pruebas:** `npm test` 733 en verde (dos nuevas del comparador; actualizadas `cuentas-ui` y `flujo`).
+  Compuerta OTA `ok:true` contra `fa30779f` (solo JS).
+
 ## 7 de diciembre de 2026 (89) · Claude · App: lo que quedaba por igualar (filtros y tabla, mapa y órdenes, ajustes del Perfil)
 
 - **Orden de Víctor:** «primero acaba el trabajo» (cerrar la lista de «lo que NO está igualado» de la entrada 88) y
