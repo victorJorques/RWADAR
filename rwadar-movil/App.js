@@ -54,7 +54,8 @@ import { cambiosNoVistos, ultimoCambio } from './lib/campana-avisos';
 import { destinoAviso } from './lib/avisos-cuenta';
 import { LECCIONES } from './lib/academy-contenido';
 import Radar from './componentes/Radar';
-import TarjetaPlataforma, { anchoTarjetaPlataforma, HUECO_TARJETAS } from './componentes/TarjetaPlataforma';
+import { RadarMini } from './componentes/Radar';
+import TarjetaPlataforma, { anchoTarjetaPlataforma, categoriaCorta, HUECO_TARJETAS } from './componentes/TarjetaPlataforma';
 import Marca from './componentes/Marca';
 import Navegacion, { Icono } from './componentes/Navegacion';
 import useTransicionFicha from './componentes/useTransicionFicha';
@@ -168,6 +169,8 @@ export default function App() {
   const [sinConexion, setSinConexion] = useState(false);
   const [busqueda, setBusqueda] = useState('');
   const [categoria, setCategoria] = useState('');
+  // Plataformas: el radar va plegado, como en la web del móvil; «Ver el radar» lo abre.
+  const [radarAbierto, setRadarAbierto] = useState(false);
   const [busquedaOfertas, setBusquedaOfertas] = useState('');
   const [grupoOfertas, setGrupoOfertas] = useState('principales');
   // Orden de Ofertas, como el selector de la web: «aldia» o «nuevas».
@@ -604,6 +607,11 @@ export default function App() {
     return ordenOfertas === 'nuevas' ? ordenarMasNuevas(lista) : lista;
   }, [ofertasDelGrupo, busquedaOfertas, tipoOferta, proveedorOferta, ordenOfertas, pais.version]);
   const columnasOfertas = anchoPantalla >= 1120 ? 3 : anchoPantalla >= 720 ? 2 : 1;
+  /* La fecha de la revisión más reciente entre las plataformas, como ultimaRevision() de la web. */
+  const ultimaRevisionPlataformas = useMemo(() => {
+    const fechas = radar.map((p) => p.verificacionLocal?.verificadoEl).filter(Boolean).sort();
+    return fechas.length ? fechaVerificacionLocalVisible(fechas[fechas.length - 1]) : '';
+  }, [radar]);
   /* Plataformas: tarjetas con foto, dos por fila en el móvil (como la web). */
   const columnasPlataformas = anchoPantalla >= 1120 ? 4 : anchoPantalla >= 720 ? 3 : 2;
   const anchoTarjeta = anchoTarjetaPlataforma(anchoPantalla - 2 * UI.margen, columnasPlataformas);
@@ -953,20 +961,21 @@ export default function App() {
               ListHeaderComponent={
                 <View>
                   {avisoCatalogo}
-                  {/* El radar sigue siendo el producto y conserva toda su
-                      animación, lectura, puntos y filtros. */}
-                  <Radar
-                    datos={radar}
-                    categoriaActiva={categoria}
-                    onAbrir={(p) => abrir(p)}
-                    onFiltrar={(c) => filtrar(c)} />
+                  {/* 07/12/2026 (Víctor: «usa la versión de mi iPhone… no dejes
+                      ninguna parte por copiar»): la cabecera de Plataformas, en el
+                      orden de la web del móvil: título, colaboradoras, buscador, la
+                      franja del radar (plegado; «Ver el radar» lo abre con toda su
+                      animación, lectura, puntos y filtros), las categorías con su
+                      recuento y la línea de resultados. */}
+                  <Text style={e.platTitulo} accessibilityRole="header">Explorar plataformas</Text>
+                  <View style={e.platColaboradoras}><Colaboradoras onAbrirEnlace={abrirEnlace} /></View>
 
                   <View style={e.panelBusqueda}>
                     <View style={e.busquedaFila}>
                       <Icono nombre="buscar" color={C.tx2} tamano={23} />
                       <TextInput
                         style={e.buscador}
-                        placeholder="Plataforma o palabra clave"
+                        placeholder="Buscar plataforma…"
                         placeholderTextColor={C.tx3}
                         value={busqueda}
                         onChangeText={setBusqueda}
@@ -985,23 +994,44 @@ export default function App() {
                         </Pressable>
                       ) : null}
                     </View>
-                    <ScrollView
-                      horizontal
-                      showsHorizontalScrollIndicator={false}
-                      style={e.chips}
-                      contentContainerStyle={e.chipsContenido}
-                    >
-                      <Chip texto={`Todas ${radar.length}`} activo={!categoria} onPress={() => filtrar('')} />
-                      {categorias.map(([c, n]) => (
-                        <Chip key={c} texto={`${c} ${n}`} color={COLOR_CATEGORIA[c]}
-                          activo={categoria === c} onPress={() => filtrar(categoria === c ? '' : c)} />
-                      ))}
-                    </ScrollView>
-                    <View style={e.resultadoResumen}>
-                      <Text style={e.resultadoTit}>Plataformas detectadas</Text>
-                      <Text style={e.contador}>{visibles.length} de {radar.length}</Text>
-                    </View>
                   </View>
+
+                  <View style={e.radarFranja}>
+                    <View style={e.radarFranjaMini}><RadarMini datos={radar} lado={56} /></View>
+                    <View style={e.radarFranjaTexto}>
+                      <Text style={e.radarFranjaEtiqueta}>Radar interactivo</Text>
+                      <Text style={e.radarFranjaTit} accessibilityRole="header">Todas las plataformas en un solo gráfico</Text>
+                      <Text style={e.radarFranjaCero}>
+                        <Text style={e.radarFranjaCeroCifra}>0 €</Text>{' '}
+                        <Text>· lo que paga una plataforma por aparecer aquí</Text>
+                      </Text>
+                    </View>
+                    <Pressable onPress={() => { tacto.abrir(); setRadarAbierto((v) => !v); }}
+                      style={({ pressed }) => [e.radarFranjaBoton, pressed && e.pulsado]}
+                      accessibilityRole="button" accessibilityState={{ expanded: radarAbierto }}>
+                      <Text style={e.radarFranjaBotonTxt}>{radarAbierto ? 'Ocultar el radar' : 'Ver el radar'}</Text>
+                    </Pressable>
+                  </View>
+                  {radarAbierto ? (
+                    <Radar
+                      datos={radar}
+                      categoriaActiva={categoria}
+                      onAbrir={(p) => abrir(p)}
+                      onFiltrar={(c) => filtrar(c)} />
+                  ) : null}
+
+                  <View style={e.platChips}>
+                    <ChipCategoria nombre="Todas" total={radar.length} activo={!categoria} onPress={() => filtrar('')} />
+                    {Object.keys(COLOR_CATEGORIA).filter((c) => categorias.some(([x]) => x === c)).map((c) => (
+                      <ChipCategoria key={c} nombre={categoriaCorta(c)} color={COLOR_CATEGORIA[c]}
+                        total={categorias.find(([x]) => x === c)[1]}
+                        activo={categoria === c} onPress={() => filtrar(categoria === c ? '' : c)} />
+                    ))}
+                  </View>
+                  <Text noTraducir style={e.platCuenta} accessibilityLiveRegion="polite">
+                    <Text noTraducir style={e.platCuentaCifra}>{visibles.length}</Text>
+                    {' '}{traducir(`de ${radar.length} plataformas · última revisión ${ultimaRevisionPlataformas}`)}
+                  </Text>
                 </View>
               }
               renderItem={({ item }) => (
@@ -1020,7 +1050,6 @@ export default function App() {
                 <View onLayout={(ev) => { medidasPlataformas.current.pie = ev.nativeEvent.layout.height; bajarADescartadas(); }}>
                   <Descartadas fuera={fuera} />
                   <PiePrivacidad onAbrir={() => setPrivacidad(true)} />
-                  <View style={{ paddingHorizontal: UI.margen }}><Colaboradoras onAbrirEnlace={abrirEnlace} /></View>
                 </View>
               }
             />
@@ -1728,6 +1757,23 @@ function Chip({ texto, color, activo, onPress }) {
   );
 }
 
+/* Categoría con su recuento en gris, como los chips de la web del móvil. */
+function ChipCategoria({ nombre, total, color, activo, onPress }) {
+  return (
+    <Pressable onPress={onPress} style={e.platChipDiana} accessibilityRole="button"
+      accessibilityState={{ selected: activo }} noTraducir
+      accessibilityLabel={`${traducir(nombre)}, ${total}`}>
+      {({ pressed }) => (
+        <View style={[e.chip, e.platChip, activo && e.chipOn, pressed && e.pulsado]}>
+          {color ? <View style={[e.punto, { backgroundColor: color }]} /> : null}
+          <Text style={[e.chipTxt, e.platChipTxt, activo && e.chipTxtOn]} numberOfLines={1}>{nombre}</Text>
+          <Text noTraducir style={[e.platChipTotal, activo && e.platChipTotalOn]}>{total}</Text>
+        </View>
+      )}
+    </Pressable>
+  );
+}
+
 function SegmentoOferta({ texto, activo, onPress }) {
   const [, nombreSegmento, cuentaSegmento] = String(texto).match(/^(.*?)(?: (\d+))?$/);
   return (
@@ -2365,6 +2411,31 @@ const e = StyleSheet.create({
   contador: { ...T.dato, fontSize: 12, color: C.tx3 },
   filaOfertas: { gap: 12 },
   filaPlataformas: { gap: HUECO_TARJETAS },
+  platTitulo: { ...T.titular, fontSize: 24, lineHeight: 29, color: C.tx, marginTop: 6 },
+  platColaboradoras: { marginTop: -10, marginBottom: 4 },
+  radarFranja: {
+    flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, marginBottom: 12,
+    backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd, borderRadius: R.l,
+  },
+  radarFranjaMini: { width: 56, height: 56, borderRadius: R.p, backgroundColor: C.senal10, alignItems: 'center', justifyContent: 'center' },
+  radarFranjaTexto: { flex: 1, gap: 2 },
+  radarFranjaEtiqueta: { ...T.etiqueta, color: C.tx3 },
+  radarFranjaTit: { fontFamily: F.negrita, fontSize: 15, lineHeight: 20, color: C.tx },
+  radarFranjaCero: { ...T.menor, fontSize: 12.5, lineHeight: 18, color: C.tx2 },
+  radarFranjaCeroCifra: { fontFamily: F.negrita, color: C.aviso },
+  radarFranjaBoton: {
+    minHeight: UI.tactil, paddingHorizontal: 14, borderRadius: R.m, backgroundColor: C.ton,
+    alignItems: 'center', justifyContent: 'center',
+  },
+  radarFranjaBotonTxt: { fontFamily: F.semi, fontSize: 14, lineHeight: 19, color: C.tx },
+  platChips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginBottom: 12 },
+  platChipDiana: { minHeight: 40, justifyContent: 'center' },
+  platChip: { marginRight: 0, minHeight: 40, paddingHorizontal: 14 },
+  platChipTxt: { fontSize: 14, lineHeight: 19 },
+  platChipTotal: { ...T.dato, fontSize: 13, color: C.tx3 },
+  platChipTotalOn: { color: C.s3 },
+  platCuenta: { ...T.menor, fontSize: 13.5, lineHeight: 19, color: C.tx2, marginBottom: 12 },
+  platCuentaCifra: { fontFamily: F.negrita, color: C.senal },
   bloqueOfertasCab: { paddingTop: 14, paddingBottom: 6 },
   bloqueOfertasTit: { ...T.cuerpoFte, fontFamily: F.semi, fontSize: 15, lineHeight: 21, color: C.tx },
   bloqueOfertasMarca: { color: C.senal },

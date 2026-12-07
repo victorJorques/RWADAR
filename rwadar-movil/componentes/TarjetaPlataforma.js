@@ -17,6 +17,8 @@ const CORTO = {
   'Crédito privado': 'Crédito', 'Tesoro y fondos': 'Tesoro', 'Acciones y capital privado': 'Acciones',
 };
 
+export const categoriaCorta = (categoria) => CORTO[categoria] || categoria;
+
 /* La portada de cada plataforma es la de la web: /plataformas/<nombre>.webp,
    con el nombre pasado a minúsculas, sin tildes y con guiones (como renderGrid
    de rwadar-20260820.js). Devuelve null si el nombre no da un archivo válido. */
@@ -42,7 +44,7 @@ export default function TarjetaPlataforma({ p, ancho, sigue, onAbrir, onSeguir, 
   const revision = verificacion
     ? `${traducir('Revisión editorial')}: ${fechaVerificacionLocalVisible(verificacion.verificadoEl)}`
     : traducir('Revisión editorial');
-  const categoria = traducir(CORTO[p.categoria] || p.categoria);
+  const categoria = traducir(categoriaCorta(p.categoria));
   return (
     <View style={[e.tarjeta, { width: ancho }]}>
       <Pressable onPress={onAbrir}
