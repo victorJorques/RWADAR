@@ -172,7 +172,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "bondea-laisves-59-tramo-ii": {
-    "verificadaEl": "2026-12-06",
+    "verificadaEl": "2026-12-07",
     "anadidaEl": "2026-12-06",
     "supervisada": {
       "cumple": false,
@@ -181,7 +181,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Bondea · preguntas frecuentes",
         "url": "https://bondea.lt/lt/duk"
       },
-      "consultadaEl": "2026-12-06"
+      "consultadaEl": "2026-12-07"
     },
     "documentoEspana": {
       "cumple": false,
@@ -190,7 +190,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Bondea · ficha del proyecto Laisvės 59 (tramo II)",
         "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche"
       },
-      "consultadaEl": "2026-12-06"
+      "consultadaEl": "2026-12-07"
     },
     "minimoCorto": "500 €",
     "salidaCorta": "Al vencimiento (23 meses)",
@@ -987,7 +987,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-dolar": {
-    "verificadaEl": "2026-12-03",
+    "verificadaEl": "2026-12-07",
     "anadidaEl": "2026-11-02",
     "supervisada": {
       "cumple": true,
@@ -996,7 +996,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-03"
+      "consultadaEl": "2026-12-07"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1005,7 +1005,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-03"
+      "consultadaEl": "2026-12-07"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario",
@@ -1561,7 +1561,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "vivienda-stallhofstra-e-28-gratwein": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-07",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1570,7 +1570,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-07"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1579,15 +1579,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2WCD0)",
         "url": "https://cdn.brickwise.at/4f7737ce-d8b6-45e2-88ef-d6f6d6acafee.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-07"
     },
-    "minimoCorto": "Desde 70 € la participación (02/12)",
+    "minimoCorto": "Desde 69,90 € la participación (07/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (07/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }

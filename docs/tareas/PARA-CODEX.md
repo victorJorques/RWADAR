@@ -6,6 +6,25 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 7 de diciembre de 2026 (85) · Claude · Catálogo 2026-12-07.2 y noticias del 07/12; avisos a la cola
+
+- **Orden de Víctor:** «Sí, haz el ciclo entero» (paquete del barrido del 07/12) y «que las noticias, ofertas,
+  gráfico y plataformas, la notificación se divida cada 2 horas y con gancho para que entren en RWAdar».
+- **Entrega 2026-12-07.2** (revisión `e6f86ab2`, sobre la `8b131e7f`; 124 plataformas, 49 ofertas 32/13/4):
+  Bondea Laisvės 59 II a principales (en financiación, 9.000 € de 1.580.000 €, quedan 25 días el 07/12; sin
+  comprobar si admite residentes en España); Spiko USTBL 3,78 → 3,74 % (VL 07/12); Brickwise Stallhofstraße desde
+  69,90 €. Cartagena 16 y Hausera, intactas y las primeras. Carpeta `rwadar-app/data/verificaciones/2026-12-07.2-v2/`
+  (montada a mano, como la 2026-12-07); PGlite 16 pruebas + 6 casos de fallo; gitleaks sin fugas.
+- **Noticias del 07/12:** las 8 del paquete; Hanwha cita el comunicado de Securitize (Yonhap daba 403);
+  `edicionSha256` rehecho tras cambiar la fuente; `validar --publicada` 14 reglas bien.
+- **Publicado:** PR #348 (catálogo y noticias); vigía antes de aplicar (sin cambios en lo que entra); «Aplicar
+  catálogo» 47854457344; lectura de visitante: revisión `e6f86ab2`, 124/49 (32/13/4). Sincronizado, 30 frases
+  traducidas, fichas y sello en este PR; después «Publicar web» y OTA Android (cambia la transparencia de la app).
+- **Avisos:** cinco a la cola con `encolar-avisos.mjs` (uno cada 2 horas de 09:00 a 22:00): gráfico (crédito privado
+  frente a inmuebles), Clearstream y Euroclear, Bondea, Lloyds y las 124 plataformas.
+- **No entró (vigía):** EUTBL y eurSAFO con VL del 07/12 (fichas válidas); mTBILL 3,68 % (04/12, su web da 403);
+  Boss Info 7,30 ZCHF (PDF vacío o 405); candidatas del paquete en vigilancia.
+
 ## 7 de diciembre de 2026 (84) · Claude · Avisos: una notificación cada 2 horas, no todas de golpe
 
 - **Orden de Víctor:** «quiero que cambiemos que las notificaciones se envíen de una… dividas todo lo que salga en
