@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-07: Nomura Landport a principales (hasta el 18/12)",
+  "nota": "Catálogo 2026-12-07.2 (Bondea Laisvės 59 II a principales) y noticias del 07/12",
   "revisionAprobada": {
-    "commit": "7b33b3661285c7ee2867eb181622c24f60f1cb36",
-    "contenidoSha256": "sha256:5fb365d6cd6ecbe2f55f8326c259741d1bf0bbd5df890d397560040c2e0cad55",
+    "commit": "8c7d2b14c9a1981bf1b9ac9de8bfb94937930bf5",
+    "contenidoSha256": "sha256:c0b68e2e41e2d7d7d40659bef677ad9098caacd93ddfff262ad119c9234ca888",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
