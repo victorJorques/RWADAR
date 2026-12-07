@@ -54,6 +54,7 @@ import { cambiosNoVistos, ultimoCambio } from './lib/campana-avisos';
 import { destinoAviso } from './lib/avisos-cuenta';
 import { LECCIONES } from './lib/academy-contenido';
 import Radar from './componentes/Radar';
+import TarjetaPlataforma, { anchoTarjetaPlataforma, HUECO_TARJETAS } from './componentes/TarjetaPlataforma';
 import Marca from './componentes/Marca';
 import Navegacion, { Icono } from './componentes/Navegacion';
 import useTransicionFicha from './componentes/useTransicionFicha';
@@ -603,6 +604,9 @@ export default function App() {
     return ordenOfertas === 'nuevas' ? ordenarMasNuevas(lista) : lista;
   }, [ofertasDelGrupo, busquedaOfertas, tipoOferta, proveedorOferta, ordenOfertas, pais.version]);
   const columnasOfertas = anchoPantalla >= 1120 ? 3 : anchoPantalla >= 720 ? 2 : 1;
+  /* Plataformas: tarjetas con foto, dos por fila en el móvil (como la web). */
+  const columnasPlataformas = anchoPantalla >= 1120 ? 4 : anchoPantalla >= 720 ? 3 : 2;
+  const anchoTarjeta = anchoTarjetaPlataforma(anchoPantalla - 2 * UI.margen, columnasPlataformas);
   const separacionOfertas = 12;
   const anchoCeldaOferta = (anchoPantalla - (UI.margen * 2)
     - (separacionOfertas * (columnasOfertas - 1))) / columnasOfertas;
@@ -938,8 +942,11 @@ export default function App() {
             <FlatList
               ref={listaPlataformas}
               onContentSizeChange={(_, alto) => { medidasPlataformas.current.alto = alto; bajarADescartadas(); }}
+              key={`plataformas-${columnasPlataformas}`}
               data={visibles}
               keyExtractor={(p) => p.slug}
+              numColumns={columnasPlataformas}
+              columnWrapperStyle={e.filaPlataformas}
               contentContainerStyle={e.lista}
               keyboardShouldPersistTaps="handled"
               refreshControl={<RefreshControl refreshing={refrescando} onRefresh={refrescar} tintColor={C.senal} />}
@@ -998,7 +1005,7 @@ export default function App() {
                 </View>
               }
               renderItem={({ item }) => (
-                <Ficha p={item} sigue={sigo.includes(item.slug)}
+                <TarjetaPlataforma p={item} ancho={anchoTarjeta} sigue={sigo.includes(item.slug)}
                   onAbrir={() => abrir(item)} onSeguir={() => alternar(item)}
                   deshabilitado={procesandoSeguimiento} />
               )}
@@ -2357,6 +2364,7 @@ const e = StyleSheet.create({
   resultadoTit: { ...T.etiqueta, color: C.tx3 },
   contador: { ...T.dato, fontSize: 12, color: C.tx3 },
   filaOfertas: { gap: 12 },
+  filaPlataformas: { gap: HUECO_TARJETAS },
   bloqueOfertasCab: { paddingTop: 14, paddingBottom: 6 },
   bloqueOfertasTit: { ...T.cuerpoFte, fontFamily: F.semi, fontSize: 15, lineHeight: 21, color: C.tx },
   bloqueOfertasMarca: { color: C.senal },

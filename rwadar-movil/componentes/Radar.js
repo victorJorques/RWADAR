@@ -3,7 +3,7 @@ import { AccessibilityInfo, Animated, Easing, StyleSheet, useWindowDimensions } 
 import { Pressable, Text, View, useIdioma } from './Idioma';
 import { traducir } from '../lib/idioma';
 import Svg, {
-  Circle, Defs, G, Line, Path, RadialGradient, Stop, Text as SvgText,
+  Circle, G, Line, Path, Text as SvgText,
 } from 'react-native-svg';
 import { C, COLOR_CATEGORIA, T, F, R, UI, MOV } from '../lib/tema';
 import { etiquetaEstadoVerificacionLocal } from '../lib/verificacion-local';
@@ -46,6 +46,9 @@ export const SEPARACION_RADAR = (13 * RMAX) / 136;
 const RADIO_CENTRO_MAX = RMAX - RADIO_HALO - TRAZO_HALO / 2 - MARGEN_PUNTO;
 export const GEOMETRIA_RADAR = Object.freeze({cx:CX,cy:CY,radio:RMAX,
   radioPunto:RADIO_PUNTO,radioHalo:RADIO_HALO,trazoHalo:TRAZO_HALO,margen:MARGEN_PUNTO});
+/* Rótulos de los lados en el radar de Plataformas: a 6 del borde del lienzo y
+   a la altura donde el círculo ya se ha estrechado (124 de 136 en la web). */
+const ROTULO_BORDE = 6, ROTULO_ESQUINA = (124 * RMAX) / 136;
 const VUELTA = 8000;              // lo que tarda el barrido en dar la vuelta
 const TAMANO_DIANA = 44;           // caja nominal; las cajas se pueden solapar
 const RADIO_ACCESO = { Minorista: 0.40, Acreditado: 0.60, Empresas: 0.76, Institucional: 0.90 };
@@ -316,8 +319,9 @@ export function resolverPuntoRadar(puntos, puntoReceptor, evento, escala) {
    bloque se queda en 124 de alto. Tocar un punto sigue abriendo su ficha. */
 export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, portada = false, compacta = false, sinCifras = false }) {
   const idiomaActual=useIdioma();
-  // «Reducir movimiento» del sistema: en la portada el barrido se queda quieto.
-  const [quieto, setQuieto] = useState(() => portada && MOV.reducir === true);
+  // «Reducir movimiento» del sistema: el barrido se queda quieto y no hay ecos,
+  // en Inicio y, desde el 07/12/2026, también en Plataformas.
+  const [quieto, setQuieto] = useState(() => MOV.reducir === true);
   const giro = useRef(new Animated.Value(quieto ? GIRO_QUIETO : 0)).current;
   const [leido, setLeido] = useState(null);
   const cats = Object.keys(COLOR_CATEGORIA);
@@ -349,14 +353,13 @@ export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, port
   const caja = `${vista.x} ${vista.y} ${vista.lado} ${vista.lado}`;
 
   useEffect(() => {
-    if (!portada) return undefined;
     let vivo = true;
     try {
       AccessibilityInfo?.isReduceMotionEnabled?.()?.then?.((v) => { if (vivo) setQuieto(Boolean(v)); })?.catch?.(() => {});
     } catch { /* sin accesibilidad: sigue girando */ }
     const escucha = AccessibilityInfo?.addEventListener?.('reduceMotionChanged', (v) => setQuieto(Boolean(v)));
     return () => { vivo = false; escucha?.remove?.(); };
-  }, [portada]);
+  }, []);
 
   useEffect(() => {
     if (quieto) { giro.setValue(GIRO_QUIETO); return undefined; }
@@ -376,12 +379,13 @@ export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, port
   const puntos = useMemo(() => puntosRadarVisibles(datos || []), [datos]);
 
   const rotacion = giro.interpolate({ inputRange: [0, 1], outputRange: ['0deg', '360deg'] });
-  const ecos = useMemo(() => (portada ? puntos.map(({ p, x, y, color }) => {
+  // Los ecos, en los dos radares (07/12/2026, Víctor: Plataformas como Inicio).
+  const ecos = useMemo(() => (puntos.map(({ p, x, y, color }) => {
     const r = rangosEco(faseEco(x, y));
     return { p, x, y, color,
       opacidad: giro.interpolate({ inputRange: r.inputRange, outputRange: r.opacidad, extrapolate: 'clamp' }),
       escala: giro.interpolate({ inputRange: r.inputRange, outputRange: r.escala, extrapolate: 'clamp' }) };
-  }) : []), [portada, puntos, giro]);
+  })), [puntos, giro]);
   const tamanoEco = 2 * ECO_MAX * k;
 
   return (
@@ -389,7 +393,7 @@ export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, port
       <View style={[e.lienzo, { width: lado, height: lado }]}>
         {/* Los ecos, debajo del dibujo (que es transparente): así el punto
             queda encima de su eco, como en la web. Sin toques. */}
-        {quieto ? null : ecos.map((eco) => (
+        {quieto ? null : ecos.filter((eco) => !categoriaActiva || categoriaActiva === eco.p.categoria).map((eco) => (
           <Animated.View key={'eco-' + eco.p.slug} pointerEvents="none"
             style={[e.eco, {
               left: (eco.x - vista.x) * k - tamanoEco / 2, top: (eco.y - vista.y) * k - tamanoEco / 2,
@@ -426,14 +430,20 @@ export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, port
               stroke={C.senal} strokeWidth={0.7} opacity={0.10} />;
           })}
           {/* En la portada, ningún texto dentro del dibujo: los nombres van
-              en la leyenda de al lado. */}
+              en la leyenda de al lado. En Plataformas, los de arriba y abajo
+              centrados y los cuatro de los lados en las esquinas de su sector,
+              pegados al borde del lienzo (07/12/2026, como la web): antes
+              «Infraestructura», «Materias», «Crédito» y «Tesoro» pisaban el aro
+              y algún punto. */}
           {portada ? null : cats.map((c, i) => {
-            const angulo = -90 + i * 60;
             const opacidad = categoriaActiva && categoriaActiva !== c ? 0.35 : 1;
-            const [tx, ty] = pol(angulo, RMAX + 16);
+            const centrado = i % 3 === 0, derecha = i < 3, arriba = i === 0 || i === 1 || i === 5;
+            const tx = centrado ? CX : derecha ? LADO - ROTULO_BORDE : ROTULO_BORDE;
+            const ty = centrado ? (arriba ? CY - RMAX - 16 : CY + RMAX + 23)
+              : (arriba ? CY - ROTULO_ESQUINA : CY + ROTULO_ESQUINA + 8);
             return (
               <SvgText key={c} x={tx} y={ty} fill={COLOR_CATEGORIA[c]}
-                fontSize={11} fontFamily={F.semi} textAnchor="middle" opacity={opacidad}>
+                fontSize={11} fontFamily={F.semi} textAnchor={centrado ? 'middle' : derecha ? 'end' : 'start'} opacity={opacidad}>
                 {traducir(CORTO[c] || c)}
               </SvgText>
             );
@@ -448,9 +458,8 @@ export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, port
             </G>
           ))}
 
-          {portada
-            ? <Path d={HEXAGONO} fill={C.senal} stroke={C.noche} strokeWidth={1.4} />
-            : <Circle cx={CX} cy={CY} r={2.6} fill={C.senal} />}
+          {/* En el centro, el hexágono de la marca, en los dos radares. */}
+          <Path d={HEXAGONO} fill={C.senal} stroke={C.noche} strokeWidth={1.4} />
         </Svg>
 
         {/* El barrido, en su propia capa: una cola que se apaga, no una
@@ -462,26 +471,13 @@ export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, port
           pointerEvents="none" renderToHardwareTextureAndroid shouldRasterizeIOS
           style={[StyleSheet.absoluteFill, { transform: [{ rotate: rotacion }] }]}>
           <Svg width={lado} height={lado} viewBox={caja}>
-            <Defs>
-              <RadialGradient id="barrido" cx="0" cy="0.5" r="1">
-                <Stop offset="0" stopColor={C.senal} stopOpacity="0.26" />
-                <Stop offset="0.55" stopColor={C.senal} stopOpacity="0.07" />
-                <Stop offset="1" stopColor={C.senal} stopOpacity="0" />
-              </RadialGradient>
-            </Defs>
-            {/* En la portada de Inicio, sin la cola (27/11/2026): sombreaba la parte de arriba. */}
-            {portada ? null : (
-              <Path
-                d={`M${CX} ${CY} L${CX + RMAX} ${CY} A${RMAX} ${RMAX} 0 0 0 ${
-                  (CX + RMAX * Math.cos((-88 * Math.PI) / 180)).toFixed(1)} ${
-                  (CY + RMAX * Math.sin((-88 * Math.PI) / 180)).toFixed(1)} Z`}
-                fill="url(#barrido)" />
-            )}
+            {/* Sin la cuña verde en ninguno de los dos (Inicio, 27/11/2026;
+                Plataformas, 07/12/2026): sombreaba el dibujo. Queda la línea. */}
             {/* Un brillo fino debajo y la línea nítida encima, con la punta
-                redonda. En la portada sale del borde del hexágono, no lo cruza. */}
-            <Line x1={CX + (portada ? 14 : 0)} y1={CY} x2={CX + RMAX} y2={CY}
+                redonda. Sale del borde del hexágono, no lo cruza. */}
+            <Line x1={CX + 14} y1={CY} x2={CX + RMAX} y2={CY}
               stroke={C.senal} strokeWidth={4.5} opacity={0.12} strokeLinecap="round" />
-            <Line x1={CX + (portada ? 14 : 0)} y1={CY} x2={CX + RMAX} y2={CY}
+            <Line x1={CX + 14} y1={CY} x2={CX + RMAX} y2={CY}
               stroke={C.senal} strokeWidth={1.5} opacity={0.85} strokeLinecap="round" />
           </Svg>
         </Animated.View>
