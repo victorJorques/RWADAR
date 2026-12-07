@@ -459,9 +459,25 @@ test('los ecos: uno por punto, en su sitio, sin toques, y se encienden cuando pa
   assert.equal(ui.faseEco(170 + 10, 170), 0);
   assert.equal(ui.faseEco(170, 170 + 10), 0.25);
   assert.equal(ui.faseEco(170, 170 - 10), 0.75);
-  // En el radar de Plataformas, sin ecos.
+  // En el radar de Plataformas, los mismos ecos desde el 07/12/2026 (Víctor: Plataformas como Inicio);
+  // con una categoría elegida, solo los de esa categoría. Y sin la cuña verde ni rótulos que pisen el aro.
+  const esEco = (n) => n.type === 'AnimatedView' && n.props.pointerEvents === 'none' && plano(n.props.style).position === 'absolute' && plano(n.props.style).backgroundColor;
   const grande = nodos(radar().default({ datos: DATOS, onAbrir() {}, onFiltrar() {} }));
-  assert.equal(grande.filter((n) => n.type === 'AnimatedView' && n.props.pointerEvents === 'none' && plano(n.props.style).position === 'absolute').length, 0);
+  assert.equal(grande.filter(esEco).length, puntos.length);
+  const unaCategoria = puntos[0].p.categoria;
+  const filtrado = nodos(radar().default({ datos: DATOS, onAbrir() {}, onFiltrar() {}, categoriaActiva: unaCategoria }));
+  assert.equal(filtrado.filter(esEco).length, puntos.filter((q) => q.p.categoria === unaCategoria).length);
+  assert.equal(grande.filter((n) => n.type === 'SvgPath' && /A119 119/.test(n.props.d || '')).length, 0, 'sin cuña');
+  const rotulos = grande.filter((n) => n.type === 'SvgText');
+  assert.equal(rotulos.length, 6);
+  for (const t of rotulos) {
+    const { x, y, textAnchor } = t.props;
+    if (textAnchor === 'middle') { assert.equal(x, 170); assert.ok(Math.abs(y - 170) > 119 + 7, 'fuera del aro y de sus marcas'); continue; }
+    // Los de los lados: pegados al borde del lienzo y a una altura donde el círculo, con sus marcas, queda lejos.
+    assert.ok((textAnchor === 'start' && x === 6) || (textAnchor === 'end' && x === 334));
+    const medioAncho = Math.sqrt(Math.max(0, 126 * 126 - Math.min(Math.abs(y - 170), Math.abs(y - 11 - 170)) ** 2));
+    assert.ok(170 - medioAncho - 6 >= 85, `sitio para el rótulo: ${170 - medioAncho - 6}`);
+  }
 });
 
 test('Inicio pinta el radar con su leyenda: sin rótulos dentro ni tamaños 120/176 a mano', () => {
