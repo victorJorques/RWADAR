@@ -1,0 +1,33 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "8b131e7f-9680-e35f-1e91-d2263dafa301",
+  "hash": "8b131e7f9680e35f1e91d2263dafa30171fb4dd159229bfa780930111965fca8",
+  "revisionAnterior": "3f31209f-1874-6668-169c-228f7837c821",
+  "hashRevisionAnterior": "3f31209f18746668169c228f7837c821d5da6cd020bed743d2fb245b8a21e3c6",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-07-v2/lectura-publica/",
+  "etiqueta": "2026-12-07",
+  "fechaRadar": "2026-12-07",
+  "revisionDocumental": "2026-12-07",
+  "plataformas": 124,
+  "ofertas": 49,
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 5
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-08",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [
+    "nomura-landport-tokai-obu-yokohama-sugita"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

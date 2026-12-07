@@ -1,0 +1,29 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-07",
+  "etiqueta": "2026-12-07",
+  "revisionAnterior": "3f31209f-1874-6668-169c-228f7837c821",
+  "revisionNueva": "8b131e7f-9680-e35f-1e91-d2263dafa301",
+  "decision": "Tarea programada con permiso de la dirección del 02/12/2026 («haz lo que quede»): Nomura Landport abre hoy sus solicitudes (su web la pone a la venta, con el botón de solicitud, y ya no anuncia la apertura); pasa de «en camino» a principales y vale hasta su cierre del 18/12. Kioicho sigue con solicitudes hasta el 08/12 (no se retira; caduca sola). El radar no cambia. Cartagena 16 y Hausera, idénticas y las primeras.",
+  "archivos": {
+    "altas.json": "3dbb0c369b14d543ace12f231e0e833efa690526ac6f707c66af499a0d95a219",
+    "fuentes/lecturas-2026-12-07.json": "5e1ab46b60027bd878e1bfe135ed463acd6fb7dabe0db2c2bf284b49eff2fab8"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "nomura-landport-tokai-obu-yokohama-sugita"
+  ],
+  "retiradas": [],
+  "cambiosRadar": [],
+  "lecturasNoValidas": [],
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 5
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-07T07:40:07Z – 2026-12-07T07:40:11Z"
+}
