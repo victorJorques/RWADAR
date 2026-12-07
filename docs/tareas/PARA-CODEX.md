@@ -29,8 +29,7 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   16/12); Brickwise: Pottendorfer mejor oferta 65 → 19 €, Stallhofstraße mínimo 70 → 69,90 €.
 - **Próximas tareas programadas:** 09/12 retirar Kioicho; 14/12 Touchstone Sapporo a principales (cierre 23/12).
   CONDA devolo vale hasta el 10/12; Liqi y mTBILL hasta el 16/12; lo destacado (Cartagena 16 y Hausera) hasta el 23/12.
-- El aviso de las listas /ofertas/ y /plataformas/ previsto para la mañana del 07/12 (entrada 80) no ha salido: el
-  de hoy es el 47 (Nomura).
+- El aviso de las listas /ofertas/ y /plataformas/ (entrada 80) salió después, a las 09:41 UTC: anuncio 48.
 
 ## 6 de diciembre de 2026 (81) · Claude · Google Play: cuenta creada, AAB y guía de Play Console · EN CURSO
 
@@ -73,8 +72,9 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   inglés), uno por plataforma con dirección pública de contacto o prensa: enlace a su ficha, «si algo está mal,
   respondednos con la fuente oficial», gratis y sin pago, y el código del sello (no es certificación ni aval). Las
   respuestas, a rwadares@gmail.com. Los envía Víctor.
-- **Aviso de las listas /ofertas/ y /plataformas/:** no salió hoy porque ya iban 3 avisos el 06/12; queda programado
-  para la mañana del 07/12 (ver la entrada siguiente si cambia).
+- **Aviso de las listas /ofertas/ y /plataformas/:** no salió el 06/12 porque ya iban 3 avisos ese día. Salió el 07/12 a
+  las 09:41 UTC: «Avisar novedad» 47792474469, **anuncio 48**, «124 plataformas de RWA en una sola página. ¿A cuántas
+  conoces?», con enlace a /plataformas/ (el 47, de Nomura, es de otro tema).
 
 ## 6 de diciembre de 2026 (79) · Claude · Sello «Ficha en RWAdar» para que las plataformas enlacen · PUBLICADO
 
