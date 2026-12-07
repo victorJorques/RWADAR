@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "fecha": "2026-12-07",
+  "generado": "2026-12-07T14:37:12.751Z",
+  "fuentes": [
+    {
+      "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
+      "http": 200,
+      "tipo": "text/html;charset=UTF-8",
+      "bytes": 100989,
+      "sha256": "94963351431a51d721eaba3421d18a222a04991284fe54a99151536d064698dd",
+      "horaUtc": "2026-12-07T14:37:09.912Z",
+      "error": null
+    },
+    {
+      "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 322747,
+      "sha256": "baa0fcc7688e7609cbdbf0228b41b3c9a997ce7e375371a6cd71e9ac1ac1cb15",
+      "horaUtc": "2026-12-07T14:37:09.925Z",
+      "error": null
+    },
+    {
+      "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 81031,
+      "sha256": "824244e59dcfc86d5abb0cdc123c890823814ab3ac02905298cdd8c7646c84dc",
+      "horaUtc": "2026-12-07T14:37:09.927Z",
+      "error": null
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/securitize-and-hanwha-asset-management-sign-tokenization-mou-302958636.html",
+      "http": 200,
+      "tipo": "text/html",
+      "bytes": 183010,
+      "sha256": "cb7a2e63a4ca4d50846747b9bd5e9accc119f3d3d527b96da15abf08a8537cec",
+      "horaUtc": "2026-12-07T15:23:32.000Z",
+      "error": null
+    },
+    {
+      "url": "https://www.lseg.com/en/media-centre/press-releases/lch/2026/lch-advances-tokenised-collateral-with-new-cash-and-non-cash-pilots",
+      "http": 200,
+      "tipo": "text/html;charset=utf-8",
+      "bytes": 85999,
+      "sha256": "975fe7ce5d2bf3956ccc14d5aab6160dd35167f69a784a33ef1edb2b391137ef",
+      "horaUtc": "2026-12-07T14:37:09.929Z",
+      "error": null
+    },
+    {
+      "url": "https://seturionx.com/en/nine-leading-global-financial-institutions-invest-in-seturion/",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 221303,
+      "sha256": "6ed927fab1e42bd297c8d2ec3f08f41ce9d38194ccdfc2104e737f1e92bcd79e",
+      "horaUtc": "2026-12-07T14:37:09.930Z",
+      "error": null
+    },
+    {
+      "url": "https://feeds.dfm.ae/documents/efsah/2026/Dec/07/d2110960-53d6-4564-b8fa-56f6f1bd376b/SHUAA%20PR%20E%2007%2012%202026.Pdf.pdf",
+      "http": 200,
+      "tipo": "application/pdf",
+      "bytes": 46662,
+      "sha256": "7a63ee818447f9931368c1410d2f4bb23bf380d35bc58cf02b37f8bcf958ea8b",
+      "horaUtc": "2026-12-07T14:37:09.932Z",
+      "error": null
+    },
+    {
+      "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
+      "http": 200,
+      "tipo": "text/html;charset=utf-8",
+      "bytes": 318536,
+      "sha256": "a39e91cfab7feee331eae2c49afb804f2294982313047c56dbf939d9a0a45260",
+      "horaUtc": "2026-12-07T14:37:09.933Z",
+      "error": null
+    }
+  ]
+}

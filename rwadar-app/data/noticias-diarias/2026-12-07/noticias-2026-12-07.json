@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "actualizadoEl": "2026-12-07",
+  "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
+  "noticias": [
+    {
+      "id": "clearstream-euroclear-red-eurobonos",
+      "fecha": "2026-12-07",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "UE",
+      "titulo": "Clearstream y Euroclear preparan una red para eurobonos",
+      "resumen": "Los dos depositarios anunciaron el 07/12 que quieren conectar sus plataformas mediante una red europea para valores digitales. Su primer caso de uso serían los eurobonos tokenizados.",
+      "porQueImporta": "La primera fase se prevé para 2028 y el proyecto está sujeto a las autorizaciones legales y regulatorias pertinentes. La idea es que otros operadores puedan conectarse después.",
+      "en": {
+        "titulo": "Clearstream and Euroclear plan a network for Eurobonds",
+        "resumen": "The two securities depositories announced on 07/12 that they plan to connect their platforms through a European network for digital securities. Tokenised Eurobonds would be the first use case.",
+        "porQueImporta": "The first phase is targeted for 2028 and the project is subject to the relevant legal and regulatory approvals. Other market operators could connect later.",
+        "tituloInformativo": "Clearstream and Euroclear announced plans on 07/12 for a European digital asset network with Eurobonds as the initial use case"
+      },
+      "fuente": {
+        "nombre": "Deutsche Börse Group, comunicado conjunto (07/12/2026)",
+        "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "Clearstream y Euroclear anuncian el 07/12 una futura red europea de activos digitales, con los eurobonos como primer caso de uso",
+      "imagen": "real-bolsa-francfort-toro-oso"
+    },
+    {
+      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
+      "fecha": "2026-12-07",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "DTCC prepara el voto en acciones tokenizadas",
+      "resumen": "DTCC y Broadridge anunciaron el 07/12 que preparan un servicio de voto por representación para las acciones que se tokenicen mediante el servicio DTS. Broadridge ya ha probado sus contratos en el entorno de pruebas de DTCC.",
+      "porQueImporta": "El objetivo es abrir el servicio en el primer semestre de 2027, sujeto a las revisiones y autorizaciones regulatorias que correspondan.",
+      "en": {
+        "titulo": "DTCC plans voting for tokenised equities",
+        "resumen": "On 07/12, DTCC and Broadridge said they are developing proxy voting for equities tokenised through DTS. Broadridge has tested its smart contracts in DTCC’s test environment.",
+        "porQueImporta": "The target is to launch in the first half of 2027, subject to any necessary regulatory review and approval.",
+        "tituloInformativo": "DTCC and Broadridge announce tokenised equity voting plans, targeting the first half of 2027"
+      },
+      "fuente": {
+        "nombre": "DTCC y Broadridge, comunicado conjunto (07/12/2026)",
+        "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "DTCC y Broadridge anuncian un servicio de voto para acciones tokenizadas y apuntan al primer semestre de 2027",
+      "imagen": "real-bolsa-nueva-york-fachada"
+    },
+    {
+      "id": "reino-unido-sandbox-valores-2032",
+      "fecha": "2026-12-07",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Reino Unido amplía su sandbox de valores hasta 2032",
+      "resumen": "El Tesoro británico anunció el 07/12 que ampliará hasta 2032 el entorno de pruebas de valores digitales. El Banco de Inglaterra prevé una vía para comenzar actividad real con controles proporcionados a su escala.",
+      "porQueImporta": "El anuncio acompaña la hoja de ruta de tokenización del Banco de Inglaterra y la FCA para el mercado mayorista.",
+      "en": {
+        "titulo": "UK extends its digital securities sandbox to 2032",
+        "resumen": "On 07/12, the UK Treasury announced that the Digital Securities Sandbox will run until 2032. The Bank of England plans a route for earlier live activity with controls scaled to its size.",
+        "porQueImporta": "The announcement accompanies the Bank of England and FCA’s tokenisation roadmap for wholesale markets.",
+        "tituloInformativo": "The UK Treasury announces on 07/12 that it will extend the Digital Securities Sandbox to 2032"
+      },
+      "fuente": {
+        "nombre": "HM Treasury, comunicado oficial (07/12/2026)",
+        "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "El Tesoro británico anuncia el 07/12 la ampliación hasta 2032 del entorno de pruebas de valores digitales",
+      "imagen": "banco-sala"
+    },
+    {
+      "id": "hanwha-securitize-etf-tokenizados",
+      "fecha": "2026-12-07",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Hanwha y Securitize estudian tokenizar ETF",
+      "resumen": "Hanwha Asset Management y Securitize firmaron un memorando para estudiar la tokenización de productos financieros y su distribución en cadena. La primera línea de trabajo son los ETF de cotización estadounidense.",
+      "porQueImporta": "También estudiarán fondos monetarios en won y ETF coreanos. El acuerdo deja para más adelante los productos concretos y las condiciones de distribución.",
+      "en": {
+        "titulo": "Hanwha and Securitize explore tokenised ETFs",
+        "resumen": "Hanwha Asset Management and Securitize signed a memorandum to explore tokenising financial products and distributing them on-chain. The first area of focus is US-listed ETFs.",
+        "porQueImporta": "They also plan to explore Korean-won money market funds and Korean ETFs. Specific products and distribution terms will come later.",
+        "tituloInformativo": "Hanwha Asset Management and Securitize announce a memorandum to explore tokenising ETFs and other products"
+      },
+      "fuente": {
+        "nombre": "Securitize, comunicado con Hanwha Asset Management (07/12/2026)",
+        "url": "https://www.prnewswire.com/news-releases/securitize-and-hanwha-asset-management-sign-tokenization-mou-302958636.html",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "Hanwha Asset Management y Securitize anuncian un memorando para explorar la tokenización de ETF y otros productos",
+      "imagen": "acciones-movil"
+    },
+    {
+      "id": "lch-tres-pilotos-garantias-tokenizadas",
+      "fecha": "2026-12-07",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "LCH completa tres pruebas de garantías digitales",
+      "resumen": "LCH completó dos pruebas de movimiento y custodia de deuda pública tokenizada fuera del horario ordinario, con Euroclear y la red de J.P. Morgan. En una tercera prueba usó dinero de banco central tokenizado en Pontes.",
+      "porQueImporta": "Las pruebas midieron cómo mover garantías fuera de horario y liquidar en dinero del banco central. LCH presenta los resultados como base para futuros servicios.",
+      "en": {
+        "titulo": "LCH completes three digital collateral trials",
+        "resumen": "LCH completed two out-of-hours tests for moving and holding tokenised government bonds, using Euroclear and J.P. Morgan’s network. Its third trial used tokenised central bank money on Pontes.",
+        "porQueImporta": "The trials explored how to move collateral outside settlement hours and settle in central bank money. LCH presents the findings as groundwork for future services.",
+        "tituloInformativo": "LCH reports three digital collateral and settlement pilots with Euroclear, Kinexys and Pontes"
+      },
+      "fuente": {
+        "nombre": "LSEG, comunicado de LCH (07/12/2026)",
+        "url": "https://www.lseg.com/en/media-centre/press-releases/lch/2026/lch-advances-tokenised-collateral-with-new-cash-and-non-cash-pilots",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "LCH comunica tres pilotos de garantías y liquidación digital con Euroclear, Kinexys y Pontes",
+      "imagen": "real-servidores-cables"
+    },
+    {
+      "id": "seturion-ronda-liquidacion-europa",
+      "fecha": "2026-12-07",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "UE",
+      "titulo": "Nueve instituciones invierten en Seturion",
+      "resumen": "La plataforma de liquidación digital creada por Börse Stuttgart cerró una ronda liderada por Nasdaq Ventures. También participaron SBI, BNY, BNP Paribas, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley y Société Générale.",
+      "porQueImporta": "La financiación se destina al despliegue europeo de la infraestructura de liquidación. La ronda pertenece a la empresa que desarrolla la plataforma.",
+      "en": {
+        "titulo": "Nine institutions invest in Seturion",
+        "resumen": "The digital settlement platform founded by Börse Stuttgart closed a round led by Nasdaq Ventures. SBI, BNY, BNP Paribas, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley and Société Générale also took part.",
+        "porQueImporta": "The investment will support the roll-out of the settlement infrastructure across Europe. The round concerns the company building the platform.",
+        "tituloInformativo": "Seturion reports a funding round with nine institutions to deploy its European digital settlement infrastructure"
+      },
+      "fuente": {
+        "nombre": "SeturionX, anuncio de la ronda (07/12/2026)",
+        "url": "https://seturionx.com/en/nine-leading-global-financial-institutions-invest-in-seturion/",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "Seturion comunica una ronda de nueve instituciones para desplegar su infraestructura europea de liquidación digital",
+      "imagen": "real-sala-servidores-bastidores"
+    },
+    {
+      "id": "shuaa-acuerdos-infraestructura-tokenizacion",
+      "fecha": "2026-12-07",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "SHUAA prepara acuerdos para tokenizar inversiones",
+      "resumen": "SHUAA anunció que firmará memorandos con socios tecnológicos y de mercado durante Abu Dhabi Finance Week. El diseño estudia distribuir productos regulados, incluidos mandatos conformes con la sharía, a institucionales y cualificados.",
+      "porQueImporta": "La posible estructura incluye una filial en Caimán sujeta a requisitos legales y regulatorios. Los memorandos definen la colaboración prevista.",
+      "en": {
+        "titulo": "SHUAA plans deals to tokenise investment products",
+        "resumen": "SHUAA said it will sign memoranda with technology and market partners during Abu Dhabi Finance Week. The plan explores regulated products, including Sharia-compliant strategies, for institutional and qualified investors.",
+        "porQueImporta": "The proposed model includes a Cayman subsidiary subject to legal and regulatory requirements. The memoranda set out the intended collaboration.",
+        "tituloInformativo": "SHUAA announces planned agreements to explore distributing tokenised products to eligible investors"
+      },
+      "fuente": {
+        "nombre": "SHUAA Capital, comunicado presentado en DFM (07/12/2026)",
+        "url": "https://feeds.dfm.ae/documents/efsah/2026/Dec/07/d2110960-53d6-4564-b8fa-56f6f1bd376b/SHUAA%20PR%20E%2007%2012%202026.Pdf.pdf",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "SHUAA comunica acuerdos previstos para explorar la distribución de productos tokenizados a inversores elegibles",
+      "imagen": "moneda-digital"
+    },
+    {
+      "id": "lloyds-cartera-depositos-tokenizados",
+      "fecha": "2026-12-07",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Lloyds abre su cartera de depósitos tokenizados",
+      "resumen": "Lloyds lanzó el 07/12 una cartera para que clientes corporativos e institucionales seleccionados conviertan depósitos bancarios en depósitos tokenizados. Desde la cartera pueden operar con fondos monetarios tokenizados.",
+      "porQueImporta": "El pago y la entrega del activo se ejecutan juntos. El acceso inicial cubre a un grupo reducido de clientes y está prevista su ampliación en 2027.",
+      "en": {
+        "titulo": "Lloyds launches its tokenised deposit wallet",
+        "resumen": "Lloyds launched a wallet on 07/12 that lets selected corporate and institutional clients convert bank deposits into tokenised deposits. The wallet lets them trade tokenised money market funds.",
+        "porQueImporta": "Payment and delivery of the asset take place together. Access is initially limited to a select group of customers, with a broader rollout planned for 2027.",
+        "tituloInformativo": "Lloyds launched a wallet for tokenised deposits and money market fund transactions for selected business clients on 07/12"
+      },
+      "fuente": {
+        "nombre": "Lloyds Banking Group, comunicado (07/12/2026)",
+        "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "Lloyds lanzó el 07/12 una cartera de depósitos tokenizados para determinados clientes corporativos e institucionales",
+      "imagen": "real-cajero-teclado"
+    }
+  ]
+}

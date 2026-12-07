@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "fecha": "2026-12-07",
+  "guia": {
+    "ruta": "rwadar-editorial-source/noticias/GUIA-TITULARES.md",
+    "sha256": "728b4c59aa61ee47b0e3eaabc1a30e826866c9859f3c40e4777a675b4a57de6f"
+  },
+  "noticias": [
+    {
+      "id": "clearstream-euroclear-red-eurobonos",
+      "propuestas": {
+        "es": [
+          "Clearstream y Euroclear preparan una red para eurobonos",
+          "Una red europea para eurobonos, con 2028 en el horizonte",
+          "Dos depositarios preparan una red para eurobonos"
+        ],
+        "en": [
+          "Clearstream and Euroclear plan a network for Eurobonds",
+          "A European network for Eurobonds aims for 2028",
+          "Two depositories plan a network for Eurobonds"
+        ]
+      },
+      "elegido": {
+        "es": "Clearstream y Euroclear preparan una red para eurobonos",
+        "en": "Clearstream and Euroclear plan a network for Eurobonds"
+      },
+      "motivo": "Identifica los operadores y el primer caso de uso. La fecha es un objetivo.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-bolsa-francfort-toro-oso",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
+      "propuestas": {
+        "es": [
+          "DTCC prepara el voto en acciones tokenizadas",
+          "El voto de acciones tokenizadas, a prueba en DTCC",
+          "DTCC y Broadridge prueban el voto en cadena"
+        ],
+        "en": [
+          "DTCC plans voting for tokenised equities",
+          "DTCC and Broadridge test on-chain voting",
+          "Tokenised equity voting goes on trial at DTCC"
+        ]
+      },
+      "elegido": {
+        "es": "DTCC prepara el voto en acciones tokenizadas",
+        "en": "DTCC plans voting for tokenised equities"
+      },
+      "motivo": "Reúne el servicio concreto y el emisor del anuncio.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-bolsa-nueva-york-fachada",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "reino-unido-sandbox-valores-2032",
+      "propuestas": {
+        "es": [
+          "Reino Unido amplía su sandbox de valores hasta 2032",
+          "Los valores digitales tendrán más tiempo de prueba",
+          "El sandbox británico de valores seguirá hasta 2032"
+        ],
+        "en": [
+          "UK extends its digital securities sandbox to 2032",
+          "More time for UK digital securities trials",
+          "UK securities trials will run until 2032"
+        ]
+      },
+      "elegido": {
+        "es": "Reino Unido amplía su sandbox de valores hasta 2032",
+        "en": "UK extends its digital securities sandbox to 2032"
+      },
+      "motivo": "Da la medida nueva y su horizonte con una fuente pública que respondió.",
+      "heredado": null,
+      "foto": {
+        "clave": "banco-sala",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "hanwha-securitize-etf-tokenizados",
+      "propuestas": {
+        "es": [
+          "Hanwha y Securitize estudian tokenizar ETF",
+          "Los ETF de Hanwha entran en estudio para tokenización",
+          "Corea y EE. UU. amplían su colaboración en tokenización"
+        ],
+        "en": [
+          "Hanwha and Securitize explore tokenised ETFs",
+          "Hanwha signs tokenisation deal with Securitize",
+          "US-listed ETFs lead Hanwha tokenisation plans"
+        ]
+      },
+      "elegido": {
+        "es": "Hanwha y Securitize estudian tokenizar ETF",
+        "en": "Hanwha and Securitize explore tokenised ETFs"
+      },
+      "motivo": "El verbo estudiar refleja el memorando y la foto identifica la clase de instrumento.",
+      "heredado": null,
+      "foto": {
+        "clave": "acciones-movil",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "lch-tres-pilotos-garantias-tokenizadas",
+      "propuestas": {
+        "es": [
+          "LCH completa tres pruebas de garantías digitales",
+          "LCH prueba garantías tokenizadas fuera de horario",
+          "Euroclear y Pontes participan en pruebas de LCH"
+        ],
+        "en": [
+          "LCH completes three digital collateral trials",
+          "LCH tests tokenised collateral outside market hours",
+          "LCH tests collateral with Euroclear and Pontes"
+        ]
+      },
+      "elegido": {
+        "es": "LCH completa tres pruebas de garantías digitales",
+        "en": "LCH completes three digital collateral trials"
+      },
+      "motivo": "Distingue pruebas completadas del despliegue comercial.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-servidores-cables",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "seturion-ronda-liquidacion-europa",
+      "propuestas": {
+        "es": [
+          "Nueve instituciones invierten en Seturion",
+          "Nasdaq lidera una ronda para la liquidación europea",
+          "SBI y Nasdaq se suman al despliegue de Seturion"
+        ],
+        "en": [
+          "Nine institutions invest in Seturion",
+          "Nasdaq leads funding for European digital settlement",
+          "SBI and Nasdaq join Seturion funding round"
+        ]
+      },
+      "elegido": {
+        "es": "Nueve instituciones invierten en Seturion",
+        "en": "Nine institutions invest in Seturion"
+      },
+      "motivo": "Aclara quién invierte y qué infraestructura se financia.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-sala-servidores-bastidores",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "shuaa-acuerdos-infraestructura-tokenizacion",
+      "propuestas": {
+        "es": [
+          "SHUAA prepara acuerdos para tokenizar inversiones",
+          "SHUAA estudia inversiones tokenizadas en Abu Dabi",
+          "SHUAA reúne socios para distribuir activos tokenizados"
+        ],
+        "en": [
+          "SHUAA plans deals to tokenise investment products",
+          "SHUAA explores tokenised products in Abu Dhabi",
+          "SHUAA lines up partners for tokenised distribution"
+        ]
+      },
+      "elegido": {
+        "es": "SHUAA prepara acuerdos para tokenizar inversiones",
+        "en": "SHUAA plans deals to tokenise investment products"
+      },
+      "motivo": "Distingue el anuncio de los acuerdos de los productos que se estudian.",
+      "heredado": null,
+      "foto": {
+        "clave": "moneda-digital",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "lloyds-cartera-depositos-tokenizados",
+      "propuestas": {
+        "es": [
+          "Lloyds abre su cartera de depósitos tokenizados",
+          "Lloyds lleva los depósitos tokenizados a sus empresas",
+          "Lloyds permite comprar fondos con depósitos tokenizados"
+        ],
+        "en": [
+          "Lloyds launches its tokenised deposit wallet",
+          "Lloyds brings tokenised deposits to business customers",
+          "Lloyds wallet pairs tokenised deposits and money funds"
+        ]
+      },
+      "elegido": {
+        "es": "Lloyds abre su cartera de depósitos tokenizados",
+        "en": "Lloyds launches its tokenised deposit wallet"
+      },
+      "motivo": "Identifica el lanzamiento y deja el acceso inicial limitado en el cuerpo de la noticia.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-cajero-teclado",
+        "encaje": "propia",
+        "alternativas": [
+          "banco-sala",
+          "real-datafono-tarjeta"
+        ],
+        "faltaria": null
+      }
+    }
+  ]
+}
