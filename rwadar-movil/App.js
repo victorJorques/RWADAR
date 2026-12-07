@@ -61,6 +61,8 @@ import Navegacion, { Icono } from './componentes/Navegacion';
 import useTransicionFicha from './componentes/useTransicionFicha';
 import MisInversiones from './componentes/MisInversiones';
 import { crearCarteraCuenta } from './lib/cartera-cuenta';
+// «Atrás» de Android cierra la cuenta abierta desde Perfil (07/12/2026).
+import { BackHandler } from 'react-native';
 import {
   DetalleOferta, ExclusionesOfertas, FichaOferta, FichaGrupoOfertas,
   agruparOfertasLectura, ordenarOfertasLectura,
@@ -1291,7 +1293,9 @@ export default function App() {
                 <PanelAvisosNovedades estado={novedadesCuenta} onAlternarNovedades={novedadesCuenta.alternarNovedades}
                   onAlternarMovil={novedadesCuenta.alternarMovil} onAjustes={abrirAjustes}
                   onReintentar={novedadesCuenta.recargar} onPrivacidad={() => abrirEnlace(URL_PRIVACIDAD_AVISOS)}
-                  onDesactivarSinCuenta={novedadesCuenta.desactivarSinCuenta} />
+                  onDesactivarSinCuenta={novedadesCuenta.desactivarSinCuenta}
+                  /* La campana de la tarjeta «Correo y móvil · Avisos de novedades» de la web (07/12/2026). */
+                  icono={<Icono nombre="avisos" color={C.senal} tamano={22} />} />
               ) : null}
             />
           ) : null}
@@ -1405,10 +1409,8 @@ function Cabecera({ pestana, vistaBuscar, guardados, sinConexion, onAyuda, campa
       titulo: 'Ofertas',
       subtitulo: sinConexion ? 'Copia sin conexión' : '',
     },
-    perfil: {
-      titulo: 'Perfil',
-      subtitulo: guardados ? `${guardados} ${guardados === 1 ? 'guardado' : 'guardados'} en este dispositivo` : 'Lo que guardas, avisos y privacidad',
-    },
+    // Como la web del móvil (07/12/2026): solo «Perfil». Los guardados se cuentan en la tarjeta «Tu perfil».
+    perfil: { titulo: 'Perfil', subtitulo: '' },
   };
   const clave = pestana === 'buscar' ? (vistaBuscar === 'ofertas' ? 'ofertas' : 'radar') : pestana;
   const actual = textos[clave] || textos.inicio;
@@ -1503,7 +1505,21 @@ function PreparandoAcceso({ ocupado, mensaje, onReintentar, onSalir, aviso = nul
 }
 
 /* Perfil: cuenta opcional, vigilancia de la cuenta y favoritos locales.
-   El registro nunca se mezcla con el seguimiento de instalaciones antiguo. */
+   El registro nunca se mezcla con el seguimiento de instalaciones antiguo.
+
+   Como el panel «Perfil» de la web del móvil (07/12/2026, Víctor: «usa la
+   versión de mi iPhone y pon todas las versiones móviles como está»; «toda
+   la app, no dejes ninguna pestaña ni ninguna parte por copiar»). El mismo
+   orden que #movilPanelMas con la sesión abierta: la tarjeta «Tu perfil»
+   (nombre y guardados), el botón verde «Ver mis inversiones», la nota de los
+   favoritos, «Empresas guardadas», «Ofertas guardadas», «Avisos»,
+   «Novedades», «Privacidad y preferencias», «Datos y contacto», Colabora, la
+   nota final y las colaboradoras. «Ver mis inversiones» abre la cuenta, como
+   en la web: Mis inversiones, «Cuenta y plataformas que sigues», cerrar
+   sesión y borrar la cuenta. Solo cambian el orden y el aspecto: la cuenta,
+   la cartera, los avisos y el borrado hacen lo mismo que antes. Lo que la web
+   no tiene y la app sí (actualizar el catálogo, la explicación animada, la
+   versión de la app, «Datos de esta app») se queda en el grupo que le toca. */
 function PantallaPerfil({
   cuenta, estadoCuenta, seguridad, plataformas = [], onAbrirEnlace,
   seguidas, ofertasGuardadas, guardadasRetiradas = 0, sinConexion, estadoAvisos, procesandoAvisos,
@@ -1517,8 +1533,16 @@ function PantallaPerfil({
      mide (lo de arriba, como Mis inversiones, puede crecer al cargar) hasta
      que la persona desliza o pasa un momento. */
   const desplazamiento = useRef(null);
+  /* «Ver mis inversiones» abre la cuenta en la misma pestaña, como la hoja de
+     la web. «Registrar inversión» desde una oferta llega con ella abierta. */
+  const [cuentaAbierta, setCuentaAbierta] = useState(Boolean(inversionInicial));
+  // Se abre una vez por cada oferta que llega, para que «Volver» siempre cierre.
+  const inversionVista = useRef(inversionInicial || null);
+  if (!inversionInicial) inversionVista.current = null;
+  else if (inversionVista.current !== inversionInicial) { inversionVista.current = inversionInicial; setCuentaAbierta(true); }
   useEffect(() => {
     if (!enfocarAvisos) return undefined;
+    setCuentaAbierta(false); // Avisos está en el panel, no en la cuenta
     const reloj = setTimeout(() => onAvisosEnfocados?.(), 1500);
     return () => clearTimeout(reloj);
   }, [enfocarAvisos]);
@@ -1536,62 +1560,128 @@ function PantallaPerfil({
     setCarteraRemota({ usuarioId: usuarioCartera, adaptador });
     return () => adaptador.destruir();
   }, [cuenta, usuarioCartera]);
+  const autenticada = estadoCuenta?.estado === 'autenticada' && Boolean(estadoCuenta.usuario?.id);
+  // La cuenta abierta solo existe con la sesión confirmada (en la app, siempre).
+  const verCuenta = autenticada && Boolean(cuenta) && cuentaAbierta;
+  useEffect(() => {
+    if (!verCuenta) return undefined;
+    const atras = BackHandler.addEventListener('hardwareBackPress', () => { setCuentaAbierta(false); return true; });
+    return () => atras.remove();
+  }, [verCuenta]);
+  // El título de la tarjeta, como la web: el nombre, lo de antes de la @ o «Tu cuenta».
+  const nombrePerfil = autenticada
+    ? (estadoCuenta.perfil?.nombre || String(estadoCuenta.usuario?.correo || '').split('@')[0]) : '';
+  /* La cuenta de siempre (componentes/Cuenta.js). Con sesión lleva dentro
+     Mis inversiones, entre el nombre y «Cuenta y plataformas que sigues»,
+     como la hoja de la web. Sin sesión es el formulario de entrar. */
+  const tarjetaCuenta = cuenta ? (
+    <Cuenta controlador={cuenta} estado={estadoCuenta} seguridad={seguridad} plataformas={plataformas}
+      onAbrirEmpresa={onAbrirEmpresa} onAbrirEnlace={onAbrirEnlace} avisosNovedades={casillaAlta === true}>
+      {autenticada ? (
+        !carteraCuenta ? <ActivityIndicator color={C.senal} accessibilityLabel="Preparando mis inversiones" /> :
+          <MisInversiones usuarioId={estadoCuenta.usuario.id} ofertaInicial={inversionInicial}
+            onConsumirOferta={onConsumirInversion} cargar={carteraCuenta?.cargar} guardar={carteraCuenta?.guardar} />
+      ) : null}
+    </Cuenta>
+  ) : null;
   return (
     <ScrollView
+      key={verCuenta ? 'cuenta' : 'perfil'}
       ref={desplazamiento}
       contentContainerStyle={e.masCuerpo}
       keyboardShouldPersistTaps="handled" keyboardDismissMode="on-drag"
       onScrollBeginDrag={enfocarAvisos ? onAvisosEnfocados : undefined}
       refreshControl={<RefreshControl refreshing={refrescando} onRefresh={onActualizar} tintColor={C.senal} />}
     >
-      {estadoCuenta?.estado === 'autenticada' && estadoCuenta.usuario?.id ? (
-        cuenta && !carteraCuenta ? <ActivityIndicator color={C.senal} accessibilityLabel="Preparando mis inversiones" /> :
-          <MisInversiones usuarioId={estadoCuenta.usuario.id} ofertaInicial={inversionInicial}
-            onConsumirOferta={onConsumirInversion} cargar={carteraCuenta?.cargar} guardar={carteraCuenta?.guardar} />
-      ) : null}
-      {cuenta ? <Cuenta controlador={cuenta} estado={estadoCuenta} seguridad={seguridad} plataformas={plataformas}
-        onAbrirEmpresa={onAbrirEmpresa} onAbrirEnlace={onAbrirEnlace} avisosNovedades={casillaAlta === true} /> : (
+      {verCuenta ? (
+      <>
+        {/* La cuenta abierta: volver arriba y, debajo, lo mismo que la hoja «Tu cuenta» de la web. */}
+        <View style={e.subvistaCab}>
+          <Pressable onPress={() => setCuentaAbierta(false)} accessibilityRole="button" accessibilityLabel="Volver"
+            hitSlop={4} style={({ pressed }) => [e.subvistaVolver, pressed && e.accionCabeceraPulsada]}>
+            <View style={e.subvistaFlecha}><Icono nombre="flecha" color={C.tx} tamano={20} /></View>
+          </Pressable>
+          <Text style={e.subvistaTitulo} accessibilityRole="header" numberOfLines={1}>Tu cuenta</Text>
+        </View>
+        {tarjetaCuenta}
+      </>
+      ) : (
+      <>
+      {cuenta && autenticada ? (
+        <>
+          <View style={e.resumenDispositivo}>
+            <Marca tamano={46} />
+            <View style={e.perfilCuerpo}>
+              <Text style={e.perfilEtiqueta}>Tu perfil</Text>
+              <Text noTraducir={Boolean(nombrePerfil)} idiomaOriginal="es-ES" style={e.perfilTitulo}
+                accessibilityRole="header" numberOfLines={2}>{nombrePerfil || 'Tu cuenta'}</Text>
+              <Text style={e.perfilTexto}>
+                Tu registro manual de compras, valoraciones y cobros, compartido entre la web y la app con tu cuenta.
+              </Text>
+            </View>
+            <View style={e.resumenNumero}>
+              <Text noTraducir style={e.resumenNumeroValor}>{total}</Text>
+              <Text style={e.resumenNumeroEtiqueta}>Guardados</Text>
+            </View>
+          </View>
+          <Pressable onPress={() => { tacto.abrir(); setCuentaAbierta(true); }} accessibilityRole="button"
+            accessibilityLabel="Ver mis inversiones"
+            style={({ pressed }) => [e.perfilBoton, pressed && e.pulsadoVerde]}>
+            <Text style={e.perfilBotonTxt}>Ver mis inversiones</Text>
+          </Pressable>
+        </>
+      ) : cuenta ? tarjetaCuenta : (
       <View style={e.resumenDispositivo}>
-        <View style={e.resumenMarca}><Marca tamano={48} /></View>
-        <View style={{ flex: 1 }}>
-          <Text style={e.resumenEtiqueta}>Tu perfil</Text>
-          <Text style={e.resumenTitulo}>Sin cuenta, por ahora</Text>
-          <Text style={e.resumenTexto}>
+        <Marca tamano={46} />
+        <View style={e.perfilCuerpo}>
+          <Text style={e.perfilEtiqueta}>Tu perfil</Text>
+          <Text style={e.perfilTitulo}>Sin cuenta, por ahora</Text>
+          <Text style={e.perfilTexto}>
             {USUARIO_LOCAL
               ? 'Las cuentas llegarán a la app en una próxima actualización. Lo que guardas se queda en este dispositivo.'
               : 'Lo que guardas se sincroniza con esta instalación.'}
           </Text>
         </View>
         <View style={e.resumenNumero}>
-          <Text style={e.resumenNumeroValor}>{total}</Text>
+          <Text noTraducir style={e.resumenNumeroValor}>{total}</Text>
           <Text style={e.resumenNumeroEtiqueta}>Guardados</Text>
         </View>
       </View>
       )}
 
+      {/* La nota de la web («…en este navegador») sería falsa aquí: se queda la de la app. */}
       {estadoCuenta?.disponible ? <Text style={e.notaFavoritosLocales}>
         Los siguientes favoritos se guardan solo en este dispositivo. Son distintos de la lista de seguimiento de tu cuenta.
       </Text> : null}
 
-      <GrupoMenu titulo={`Plataformas guardadas · ${seguidas.length}`}>
-        {seguidas.length ? seguidas.map((p, i) => (
-          <FilaMenu key={p.slug} icono="radar" titulo={p.nombre}
-            subtitulo={[p.categoria, p.region].filter(Boolean).join(' · ')}
-            onPress={() => onAbrirEmpresa(p)} ultima={i === seguidas.length - 1} />
+      {/* Cada guardada en su tarjeta, como .movil-seguida y .perfil-oferta; sin
+          ninguna, la tarjeta gris de la web con la frase de la app (aquí se
+          sigue con «+ Seguir» y se guarda con la estrella). */}
+      <GrupoMenu titulo="Empresas guardadas" cuenta={seguidas.length} suelto>
+        {seguidas.length ? seguidas.map((p) => (
+          <FilaGuardada key={p.slug} sigla={iniciales(p.nombre)} colorSigla={COLOR_CATEGORIA[p.categoria]}
+            titulo={p.nombre} detalle={[p.actor || p.categoria, p.region].filter(Boolean)}
+            etiqueta={`Abrir la ficha de ${p.nombre}`} onPress={() => onAbrirEmpresa(p)} />
         )) : (
-          <FilaMenu icono="buscar" titulo="Todavía no sigues ninguna"
-            subtitulo="Abre Buscar y pulsa «+ Seguir» en una empresa" onPress={onExplorar} ultima />
+          <Pressable onPress={onExplorar} accessibilityRole="button"
+            accessibilityLabel="Abre Buscar y pulsa «+ Seguir» en una empresa"
+            style={({ pressed }) => [e.perfilVacio, pressed && e.pulsadoSuave]}>
+            <Text style={e.perfilVacioTxt}>Abre Buscar y pulsa «+ Seguir» en una empresa</Text>
+          </Pressable>
         )}
       </GrupoMenu>
 
-      <GrupoMenu titulo={`Ofertas guardadas · ${ofertasGuardadas.length}`}>
-        {ofertasGuardadas.length ? ofertasGuardadas.map((o, i) => (
-          <FilaMenu key={o.slug} icono="guardada" titulo={o.titulo}
-            subtitulo={[o.plataformaNombre, o.categoria].filter(Boolean).join(' · ')}
-            onPress={() => onAbrirOferta(o)} ultima={i === ofertasGuardadas.length - 1} />
+      <GrupoMenu titulo="Ofertas guardadas" cuenta={ofertasGuardadas.length} suelto>
+        {ofertasGuardadas.length ? ofertasGuardadas.map((o) => (
+          <FilaGuardada key={o.slug} titulo={o.titulo} original={o.plataformaNombre}
+            detalle={[o.categoria].filter(Boolean)} accion="Ver ficha"
+            etiqueta={`Ver ficha de ${o.titulo}`} onPress={() => onAbrirOferta(o)} />
         )) : (
-          <FilaMenu icono="ofertas" titulo="Todavía no has guardado ninguna"
-            subtitulo="Abre una oferta y pulsa la estrella. Guardar no es invertir." onPress={onExplorar} ultima />
+          <Pressable onPress={onExplorar} accessibilityRole="button"
+            accessibilityLabel="Abre una oferta y pulsa la estrella. Guardar no es invertir."
+            style={({ pressed }) => [e.perfilVacio, pressed && e.pulsadoSuave]}>
+            <Text style={e.perfilVacioTxt}>Abre una oferta y pulsa la estrella. Guardar no es invertir.</Text>
+          </Pressable>
         )}
       </GrupoMenu>
       {guardadasRetiradas > 0 ? (
@@ -1605,20 +1695,23 @@ function PantallaPerfil({
           de la cuenta; sin él, la tarjeta «Próximamente» de siempre. */}
       {panelNovedades ? (
         <View style={e.grupoSeccion} onLayout={medirAvisos}>
-          <Text style={e.grupoTitulo}>Avisos</Text>
+          <View style={e.grupoCab}><Text style={e.grupoTitulo} accessibilityRole="header">Avisos</Text></View>
           {panelNovedades}
         </View>
       ) : (
       <View style={e.grupoSeccion}>
-        <Text style={e.grupoTitulo}>Avisos</Text>
+        <View style={e.grupoCab}><Text style={e.grupoTitulo} accessibilityRole="header">Avisos</Text></View>
         {USUARIO_LOCAL ? (
           <View style={e.avisoProximo}>
-            <View style={e.avisoProximoIcono}><Icono nombre="avisos" color={C.senal} tamano={22} /></View>
-            <View style={{ flex: 1 }}>
-              <Text style={e.resumenEtiqueta}>Próximamente</Text>
-              <Text style={e.avisoProximoTit}>Avisos de cambios</Text>
-              <Text style={e.resumenTexto}>Los avisos llegarán a la app en una próxima actualización.</Text>
+            {/* Como .movil-estado: icono, rótulo y título arriba; el texto, debajo a todo el ancho. */}
+            <View style={e.avisoProximoCab}>
+              <View style={e.avisoProximoIcono}><Icono nombre="avisos" color={C.senal} tamano={22} /></View>
+              <View style={{ flex: 1 }}>
+                <Text style={e.perfilEtiqueta}>Próximamente</Text>
+                <Text style={e.avisoProximoTit}>Avisos de cambios</Text>
+              </View>
             </View>
+            <Text style={e.perfilTexto}>Los avisos llegarán a la app en una próxima actualización.</Text>
           </View>
         ) : (
           <PanelAvisos estado={estadoAvisos} tieneSeguimientos={seguidas.length > 0}
@@ -1627,31 +1720,16 @@ function PantallaPerfil({
       </View>
       )}
 
-      <GrupoMenu titulo="Entender RWAdar">
-        <FilaMenu
-          icono="ayuda"
-          titulo="Cómo funciona la tokenización"
-          subtitulo="Abrir la explicación animada en 3D"
-          onPress={onExplicar}
-        />
+      {/* «Novedades» de la web; debajo, lo nuevo de la propia app (su versión), que la web no tiene. */}
+      <GrupoMenu titulo="Novedades">
         <FilaMenu
           icono="comunidad"
           titulo="Novedades de RWAdar"
           subtitulo={ultimaNovedad || 'Lo último de la web y la app'}
           onPress={onNovedades}
+          ultima={!textosVersion}
         />
-        <FilaMenu
-          icono="actualizar"
-          titulo="Actualizar catálogo"
-          subtitulo={sinConexion ? 'Volver a intentar la conexión' : 'Descargar los últimos datos verificados'}
-          onPress={onActualizar}
-          cargando={refrescando}
-          ultima
-        />
-      </GrupoMenu>
-
-      {textosVersion ? (
-        <GrupoMenu titulo={idioma === 'en' ? 'App version' : 'Versión de la app'}>
+        {textosVersion ? (
           <FilaMenu
             icono="actualizar"
             titulo={textosVersion.titulo}
@@ -1660,27 +1738,24 @@ function PantallaPerfil({
             cargando={comprobandoVersion}
             ultima
           />
-        </GrupoMenu>
-      ) : null}
+        ) : null}
+      </GrupoMenu>
 
-      <GrupoMenu titulo="Privacidad y datos">
+      {/* «Privacidad y preferencias»: la política, los datos de la app (aquí en
+          lugar de «Datos de una cuenta anterior») y el borrado, en coral como
+          «Borrar lo guardado aquí». La app no tiene el ajuste de sonido de la web. */}
+      <GrupoMenu titulo="Privacidad y preferencias">
         <FilaMenu
           icono="privacidad"
-          titulo="Datos de esta app"
-          subtitulo="Qué se guarda y cómo eliminarlo"
-          onPress={onPrivacidad}
-        />
-        <FilaMenu
-          icono="enlace"
           titulo="Política de privacidad"
-          subtitulo="Abrir la política completa"
+          subtitulo="Qué se guarda y cómo ejercer tus derechos"
           onPress={onPolitica}
         />
         <FilaMenu
-          icono="correo"
-          titulo="Contactar sobre mis datos"
-          subtitulo="Datos y privacidad · rwadares@gmail.com"
-          onPress={onContacto}
+          icono="perfil"
+          titulo="Datos de esta app"
+          subtitulo="Qué se guarda y cómo eliminarlo"
+          onPress={onPrivacidad}
         />
         <FilaMenu
           icono="borrar"
@@ -1693,31 +1768,96 @@ function PantallaPerfil({
         />
       </GrupoMenu>
 
+      {/* «Datos y contacto»: donde la web descarga el registro, la app actualiza
+          el catálogo; después, la explicación animada (solo en la app) y el contacto. */}
+      <GrupoMenu titulo="Datos y contacto">
+        <FilaMenu
+          icono="actualizar"
+          titulo="Actualizar catálogo"
+          subtitulo={sinConexion ? 'Volver a intentar la conexión' : 'Descargar los últimos datos verificados'}
+          onPress={onActualizar}
+          cargando={refrescando}
+        />
+        <FilaMenu
+          icono="ayuda"
+          titulo="Cómo funciona la tokenización"
+          subtitulo="Abrir la explicación animada en 3D"
+          onPress={onExplicar}
+        />
+        <FilaMenu
+          icono="correo"
+          titulo="Contactar"
+          subtitulo="Datos y privacidad · rwadares@gmail.com"
+          onPress={onContacto}
+          ultima
+        />
+      </GrupoMenu>
+
       {/* ¿Quieres colaborar con nosotros? (12/11/2026): el mismo bloque que al final de Inicio. */}
       <Colabora enPerfil />
 
       <Text style={e.notaMas}>
-        RWAdar no pide datos bancarios, claves de monedero ni frases de recuperación. Esto no es asesoramiento financiero.
+        RWAdar no pide datos bancarios, claves de monedero ni frases de recuperación. No es asesoramiento financiero.
       </Text>
 
       {/* Empresas colaboradoras (01/12/2026), al final de cada pestaña. */}
       <Colaboradoras onAbrirEnlace={onAbrirEnlace} />
+      </>
+      )}
     </ScrollView>
   );
 }
 
-function GrupoMenu({ titulo, children }) {
+/* Un grupo de Perfil, como .movil-menu-grupo: el título (con su cifra en una
+   pastilla, como .perfil-cuenta-n) y, debajo, las filas en una sola tarjeta o
+   —`suelto`— cada cosa en la suya (07/12/2026). */
+function GrupoMenu({ titulo, cuenta, suelto = false, children }) {
   return (
     <View style={e.grupoSeccion}>
-      <Text style={e.grupoTitulo}>{titulo}</Text>
-      <View style={e.grupo}>{children}</View>
+      <View style={e.grupoCab}>
+        <Text style={e.grupoTitulo} accessibilityRole="header">{titulo}</Text>
+        {cuenta == null ? null : (
+          <View style={e.grupoCuenta}><Text noTraducir style={e.grupoCuentaTxt}>{cuenta}</Text></View>
+        )}
+      </View>
+      <View style={suelto ? e.grupoSuelto : e.grupo}>{children}</View>
     </View>
   );
 }
 
+/* Una empresa o una oferta guardada en su tarjeta, como .movil-seguida y
+   .perfil-oferta de la web (07/12/2026): la sigla con el color de la
+   categoría, el nombre, una línea de detalle y la flecha (o «Ver ficha»).
+   Toda la tarjeta abre la ficha. */
+function FilaGuardada({ sigla, colorSigla, titulo, original, detalle = [], accion, etiqueta, onPress }) {
+  return (
+    <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={etiqueta}
+      style={({ pressed }) => [e.guardada, pressed && e.pulsadoSuave]}>
+      {sigla ? (
+        <View style={[e.guardadaSigla, { backgroundColor: colorSigla || C.sup3 }]}>
+          <Text noTraducir style={e.monoTxt}>{sigla}</Text>
+        </View>
+      ) : null}
+      <View style={e.guardadaCuerpo}>
+        <Text noTraducir idiomaOriginal="es-ES" style={e.guardadaTitulo} numberOfLines={2}>{titulo}</Text>
+        {original || detalle.length ? (
+          <Text style={e.guardadaSub} numberOfLines={2}>
+            {original ? <Text noTraducir idiomaOriginal="es-ES">{original}</Text> : null}
+            {detalle.map((dato, i) => [(original || i) ? ' · ' : '', dato])}
+          </Text>
+        ) : null}
+      </View>
+      {accion ? <Text style={e.guardadaAccion}>{accion}</Text>
+        : <View style={e.guardadaFlecha}><Icono nombre="flecha" color={C.tx} tamano={18} /></View>}
+    </Pressable>
+  );
+}
+
+/* Una fila de menú, como .movil-menu-fila: el icono en verde (coral si borra)
+   sobre su cuadro tonal, el título, una línea gris y la flecha. */
 function FilaMenu({ icono, titulo, subtitulo, onPress, ultima, peligro, cargando }) {
   useIdioma();
-  const color = peligro ? C.coral : C.tx;
+  const color = peligro ? C.coral : C.senal;
   return (
     <Pressable
       onPress={onPress}
@@ -1727,11 +1867,11 @@ function FilaMenu({ icono, titulo, subtitulo, onPress, ultima, peligro, cargando
       accessibilityLabel={`${traducir(titulo)}. ${traducir(subtitulo)}`}
       accessibilityState={{ disabled: !!cargando, busy: !!cargando }}
     >
-      <View style={[e.filaIcono, peligro && e.filaIconoPeligro]}>
+      <View style={e.filaIcono}>
         <Icono nombre={icono} color={color} tamano={22} />
       </View>
       <View style={{ flex: 1 }}>
-        <Text style={[e.filaTitulo, peligro && e.filaTituloPeligro]}>{titulo}</Text>
+        <Text style={e.filaTitulo}>{titulo}</Text>
         <Text style={e.filaSub}>{subtitulo}</Text>
       </View>
       {cargando ? <ActivityIndicator size="small" color={color} /> : <Icono nombre="flecha" color={C.tx3} tamano={18} />}
@@ -2607,50 +2747,89 @@ const e = StyleSheet.create({
   },
   panelAvisosBotonTxt: { fontFamily: F.semi, fontSize: 15, lineHeight: 20, color: C.enSenal },
 
-  masCuerpo: { padding: UI.margen, paddingBottom: 32 },
+  /* Perfil, con las medidas del panel «Perfil» de la web del móvil
+     (07/12/2026): .movil-mas-cuerpo, .movil-resumen, .movil-boton-principal,
+     .perfil-nota, .movil-menu-grupo, .perfil-vacio, .movil-seguida,
+     .perfil-oferta, .movil-estado, .movil-menu-fila y .movil-nota-final. */
+  masCuerpo: { paddingHorizontal: UI.margen, paddingTop: 18, paddingBottom: 38 },
   resumenDispositivo: {
-    minHeight: 120, flexDirection: 'row', alignItems: 'center', gap: 13,
+    flexDirection: 'row', alignItems: 'center', gap: 13,
     backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd,
-    borderRadius: R.l, padding: 16, marginBottom: 28,
+    borderRadius: R.l, padding: 18,
   },
-  resumenMarca: {
-    width: 56, height: 56, borderRadius: R.p, alignItems: 'center', justifyContent: 'center',
-    backgroundColor: C.ton,
+  perfilCuerpo: { flex: 1, minWidth: 0 },
+  perfilEtiqueta: { ...T.etiqueta, color: C.tx3, marginBottom: 3 },
+  perfilTitulo: { fontFamily: F.negrita, fontSize: 17, lineHeight: 22, letterSpacing: -0.2, color: C.tx },
+  perfilTexto: { ...T.menor, fontSize: 13, lineHeight: 20, color: C.tx2, marginTop: 5 },
+  resumenNumero: { alignItems: 'center', paddingLeft: 4 },
+  resumenNumeroValor: { fontFamily: F.semi, fontSize: 28, lineHeight: 30, color: C.tx, fontVariant: ['tabular-nums'] },
+  resumenNumeroEtiqueta: { ...T.etiqueta, color: C.tx3, marginTop: 6 },
+  perfilBoton: {
+    minHeight: UI.boton, marginTop: 12, paddingHorizontal: 20, borderRadius: R.m,
+    alignItems: 'center', justifyContent: 'center', backgroundColor: C.senal,
   },
-  resumenNumero: { alignItems: 'center', paddingLeft: 8 },
-  resumenNumeroValor: { fontFamily: F.negrita, fontSize: 28, lineHeight: 32, color: C.tx, fontVariant: ['tabular-nums'] },
-  resumenNumeroEtiqueta: { ...T.etiqueta, color: C.tx3, marginTop: 2 },
-  grupoSeccion: { marginBottom: 25 },
-  notaFavoritosLocales: { ...T.menor, fontSize: 12, color: C.tx3, marginTop: 16, marginBottom: 22, paddingHorizontal: 4 },
-  notaGuardadas: { ...T.menor, fontSize: 12, color: C.tx3, marginTop: -14, marginBottom: 22, paddingHorizontal: 4 },
+  perfilBotonTxt: { fontFamily: F.semi, fontSize: 15, lineHeight: 20, color: C.enSenal, textAlign: 'center' },
+  /* Los grupos se separan por arriba (26), como en la web; antes era por abajo. */
+  grupoSeccion: { marginTop: 26 },
+  notaFavoritosLocales: { ...T.menor, color: C.tx3, marginTop: 14 },
+  notaGuardadas: { ...T.menor, fontSize: 12, lineHeight: 18, color: C.tx3, marginTop: 10, paddingHorizontal: 4 },
   avisoProximo: {
-    flexDirection: 'row', gap: 12, padding: 16, backgroundColor: C.s1, borderRadius: R.l,
+    padding: 18, backgroundColor: C.s1, borderRadius: R.l,
     borderWidth: 1, borderColor: C.bd,
   },
+  avisoProximoCab: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   avisoProximoIcono: {
-    width: 40, height: 40, borderRadius: R.m, alignItems: 'center', justifyContent: 'center',
+    width: 48, height: 48, borderRadius: R.m, alignItems: 'center', justifyContent: 'center',
     backgroundColor: C.senalT,
   },
-  avisoProximoTit: { ...T.ficha, fontSize: 15, lineHeight: 20, color: C.tx, marginBottom: 2 },
-  grupoTitulo: { ...T.seccion, fontSize: 17, lineHeight: 22, color: C.tx, marginBottom: 10 },
+  avisoProximoTit: { fontFamily: F.negrita, fontSize: 17, lineHeight: 22, letterSpacing: -0.2, color: C.tx },
+  grupoCab: { flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 10, marginLeft: 3 },
+  grupoTitulo: { ...T.seccion, fontSize: 17, lineHeight: 22, color: C.tx, flexShrink: 1 },
+  grupoCuenta: { borderRadius: R.s, backgroundColor: C.ton, paddingHorizontal: 8, paddingVertical: 2 },
+  grupoCuentaTxt: { fontFamily: F.semi, fontSize: 12, lineHeight: 18, color: C.tx2, fontVariant: ['tabular-nums'] },
   grupo: {
     backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd,
     borderRadius: R.l, overflow: 'hidden',
   },
+  grupoSuelto: { gap: 10 },
+  perfilVacio: { borderRadius: R.l, backgroundColor: C.s1, paddingHorizontal: 16, paddingVertical: 14, overflow: 'hidden' },
+  perfilVacioTxt: { ...T.menor, fontSize: 13, lineHeight: 20, color: C.tx3 },
+  guardada: {
+    minHeight: 72, flexDirection: 'row', alignItems: 'center', gap: 11, padding: 12,
+    backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd, borderRadius: R.l, overflow: 'hidden',
+  },
+  guardadaSigla: { width: 44, height: 44, borderRadius: R.m, alignItems: 'center', justifyContent: 'center' },
+  guardadaCuerpo: { flex: 1, minWidth: 0 },
+  guardadaTitulo: { fontFamily: F.negrita, fontSize: 15, lineHeight: 19, letterSpacing: -0.1, color: C.tx },
+  guardadaSub: { ...T.menor, fontSize: 12, lineHeight: 16, color: C.tx2, marginTop: 3 },
+  guardadaFlecha: {
+    width: 44, height: 44, borderRadius: R.p, alignItems: 'center', justifyContent: 'center',
+    backgroundColor: C.ton,
+  },
+  guardadaAccion: { fontFamily: F.semi, fontSize: 13, lineHeight: 18, color: C.senal, paddingHorizontal: 8 },
   filaMenu: {
-    minHeight: 64, flexDirection: 'row', alignItems: 'center', gap: 12,
-    paddingHorizontal: 14, paddingVertical: 12,
+    minHeight: 70, flexDirection: 'row', alignItems: 'center', gap: 10,
+    paddingHorizontal: 14, paddingVertical: 11,
   },
   filaMenuBorde: { borderBottomWidth: 1, borderBottomColor: C.bd },
   filaIcono: {
     width: 40, height: 40, borderRadius: R.m, alignItems: 'center', justifyContent: 'center',
     backgroundColor: C.ton,
   },
-  filaIconoPeligro: { backgroundColor: C.alarmaT },
-  filaTitulo: { ...T.cuerpoFte, fontFamily: F.semi, fontSize: 15, lineHeight: 20, color: C.tx },
-  filaTituloPeligro: { color: C.alarma },
-  filaSub: { ...T.menor, fontSize: 13, lineHeight: 18, color: C.tx3, marginTop: 2 },
-  notaMas: { ...T.menor, fontSize: 12, lineHeight: 18, color: C.tx3, textAlign: 'center', paddingHorizontal: 14 },
+  filaTitulo: { fontFamily: F.negrita, fontSize: 15, lineHeight: 19, color: C.tx },
+  filaSub: { ...T.menor, fontSize: 12, lineHeight: 16, color: C.tx3, marginTop: 3 },
+  notaMas: {
+    ...T.menor, fontSize: 12, lineHeight: 18, color: C.tx3, textAlign: 'center',
+    maxWidth: 302, alignSelf: 'center', marginTop: 28,
+  },
+  /* La cuenta abierta desde «Ver mis inversiones»: volver (como .movil-subvista-volver) y su título. */
+  subvistaCab: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 18 },
+  subvistaVolver: {
+    width: 44, height: 44, borderRadius: R.p, alignItems: 'center', justifyContent: 'center',
+    backgroundColor: C.ton,
+  },
+  subvistaFlecha: { transform: [{ rotate: '180deg' }] },
+  subvistaTitulo: { ...T.seccion, fontSize: 17, lineHeight: 22, color: C.tx, flex: 1 },
 
   fueraCaja: { marginTop: 28 },
   fueraTitulo: { ...T.seccion, color: C.tx, marginBottom: 6 },

@@ -110,8 +110,9 @@ test('el aviso de catálogo se desplaza dentro de las listas de Buscar sin ocult
 
 test('Perfil reúne lo guardado y anuncia los avisos como próximamente', () => {
   const codigo = leer('App.js');
-  assert.match(codigo, /Plataformas guardadas · \$\{seguidas\.length\}/);
-  assert.match(codigo, /Ofertas guardadas · \$\{ofertasGuardadas\.length\}/);
+  // Los dos grupos de guardados, con su número al lado, como en la web del móvil (07/12/2026).
+  assert.match(codigo, /<GrupoMenu titulo="Empresas guardadas" cuenta=\{seguidas\.length\} suelto>/);
+  assert.match(codigo, /<GrupoMenu titulo="Ofertas guardadas" cuenta=\{ofertasGuardadas\.length\} suelto>/);
   assert.match(codigo, /Los avisos llegarán a la app en una próxima actualización\./);
   assert.match(codigo, /\{USUARIO_LOCAL \? \(\s*<View style=\{e\.avisoProximo\}>/);
   assert.match(codigo, /guardada=\{!!ofertaAbierta && guardadas\.includes\(ofertaAbierta\.slug\)\}/);
