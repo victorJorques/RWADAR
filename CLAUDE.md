@@ -41,6 +41,15 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
   antiguo cada 2 horas, de 09:00 a 22:00 en España: caben 7 al día y lo que
   sobra sale al día siguiente (un aviso con más de 48 h en la cola ya no sale).
   `accion: anunciar` (al momento) solo para lo que no puede esperar.
+  **El documento de la mañana se convierte en avisos** (Víctor, 07/12/2026:
+  «todas las noticias y todo lo que te pasa ChatGPT lo organices y envíes
+  notificación cada 2 horas»): de cada paquete del día que pasa Víctor salen
+  avisos separados, uno por cosa que lo merezca (cada noticia, cada oferta que
+  cambia o abre, las plataformas, el gráfico del mercado), en el orden en que
+  conviene que salgan, y todos a la cola en cuanto lo publicado los respalda.
+  Con 7 huecos al día, lo que sobra se encola al día siguiente. «Avisar
+  novedad» despierta a «Soltar avisos» al encolar, y este sigue vivo mientras
+  haya cola: no depende del reloj de GitHub, que llegaba con 10-13 h de retraso.
 - **Avisos con gancho** (orden permanente de Víctor del 27/11/2026: «acuérdate
   de escribir con gancho la notificación a la gente para que entren a la app y
   la web»). El título y el texto de cada aviso se escriben para que den ganas de

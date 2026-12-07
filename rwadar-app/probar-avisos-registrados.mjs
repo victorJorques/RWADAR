@@ -296,12 +296,19 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
     && /tipo:\n(?: {8}.*\n)*? {8}type: choice\n {8}options:\n {10}- novedad\n {10}- actualizacion\n/.test(FLUJO));
   // Desde la migración 33 las notificaciones web las manda Supabase: el flujo
   // ya no lanza «Notificaciones web» (GitHub no ve las suscripciones).
-  paso('un solo trabajo (el anuncio; ya no lanza «Notificaciones web»), permissions: {} y solo contents: read',
-    isDeepStrictEqual(trabajos, ['  avisar:']) && /^permissions: \{\}$/m.test(FLUJO)
-    && (FLUJO.match(/permissions:/g) || []).length === 2
+  // 07/12/2026 (noche): un segundo trabajo, «despertar», solo al encolar y solo
+  // para lanzar «Soltar avisos» (el reloj de GitHub llegaba con horas de retraso).
+  const despertar = FLUJO.slice(FLUJO.indexOf('\n  despertar:\n'));
+  paso('dos trabajos: el anuncio (contents: read) y «despertar» (solo al encolar; actions: write, solo para lanzar soltar-avisos.yml); permissions: {} arriba',
+    isDeepStrictEqual(trabajos, ['  avisar:', '  despertar:']) && /^permissions: \{\}$/m.test(FLUJO)
+    && (FLUJO.match(/permissions:/g) || []).length === 3
     && (FLUJO.match(/^ {4}permissions:\n {6}contents: read\n/gm) || []).length === 1
     && !/notificaciones-web|^\s+uses: \.\//m.test(FLUJO.replace(/^\s*#.*$/gm, ''))
-    && !/write/.test(FLUJO.replace(/^\s*#.*$/gm, '')));
+    && (FLUJO.replace(/^\s*#.*$/gm, '').match(/write/g) || []).length === 1
+    && /^ {4}needs: avisar\n {4}if: inputs\.accion == 'encolar'\n(?: {4}.*\n)*? {4}permissions:\n {6}actions: write\n/m.test(despertar)
+    && !/secrets\.|uses:|checkout/.test(despertar)
+    && (despertar.match(/gh api /g) || []).length === 1
+    && /gh api -X POST "repos\/\$\{GITHUB_REPOSITORY\}\/actions\/workflows\/soltar-avisos\.yml\/dispatches" -f ref=main\n/.test(despertar));
   paso('sin npm ni node; instala solo psql como «Aplicar catálogo»',
     !runs.some((r) => /\b(npm|npx|node)\b/.test(r)) && !/setup-node/.test(FLUJO)
     && /apt-get install -y -qq postgresql-client-17/.test(FLUJO));
@@ -349,36 +356,33 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
   }
 }
 
-// Flujo «Soltar avisos» (Víctor, 07/12/2026: uno cada 2 horas): reloj de
-// día, sin entradas, sin npm, el secreto solo en psql.
+// Flujo «Soltar avisos» (Víctor, 07/12/2026: uno cada 2 horas): sigue vivo
+// mientras haya cola (el reloj de GitHub llegaba con horas de retraso), mira
+// cada 5 min, de día suelta, se relanza antes de las 6 h; el secreto solo en
+// psql y actions: write solo en el trabajo que se relanza.
 {
   const runs = [...FLUJO_SOLTAR.matchAll(/^( +)run: \|\n((?:\1 {2}.*\n|\s*\n)*)/gm)].map((m) => m[2]);
-  const psql = pasoDe(FLUJO_SOLTAR, 'Soltar el siguiente aviso');
-  paso('«Soltar avisos»: reloj de día (:07 y :37 de 07 a 21 UTC) o a mano, sin entradas',
+  const bucle = pasoDe(FLUJO_SOLTAR, 'Soltar la cola de uno en uno') || '';
+  const seguir = FLUJO_SOLTAR.slice(FLUJO_SOLTAR.indexOf('\n  seguir:\n'));
+  const sinComent = FLUJO_SOLTAR.replace(/^\s*#.*$/gm, '');
+  paso('«Soltar avisos»: reloj de respaldo (:07 y :37 de 07 a 21 UTC) o a mano, sin entradas',
     /^on:\n {2}schedule:\n {4}- cron: '7,37 7-21 \* \* \*'\n {2}workflow_dispatch:\n\n/m.test(FLUJO_SOLTAR)
     && !/inputs/.test(FLUJO_SOLTAR) && !/^ {2}(push|pull_request|workflow_run):/m.test(FLUJO_SOLTAR));
-  paso('«Soltar avisos»: permissions: {} y solo contents: read; sin npm ni node; ningún ${{ }} dentro de run:',
+  paso('«Soltar avisos»: permissions: {}; contents: read en el que suelta y actions: write solo en «seguir»; sin npm ni node; ningún ${{ }} dentro de run:',
     /^permissions: \{\}$/m.test(FLUJO_SOLTAR) && (FLUJO_SOLTAR.match(/^ {4}permissions:\n {6}contents: read\n/gm) || []).length === 1
-    && !/write/.test(FLUJO_SOLTAR.replace(/^\s*#.*$/gm, '')) && !runs.some((r) => /\b(npm|npx|node)\b/.test(r))
-    && runs.every((r) => !r.includes('${{')));
-  paso('«Soltar avisos»: SUPABASE_DB_URL solo en el paso de psql, que corre soltar_aviso.sql con ahora vacío',
-    (FLUJO_SOLTAR.match(/secrets\./g) || []).length === 1 && psql?.includes('secrets.SUPABASE_DB_URL')
-    && /psql "\$SUPABASE_DB_URL" -X -v ON_ERROR_STOP=1 -v ahora= \\\n\s+-f rwadar-app\/db\/soltar_aviso\.sql\s*$/.test(psql || ''));
-  if (hayBash) {
-    const hora = scriptDe(pasoDe(FLUJO_SOLTAR, 'Mirar la hora en España') || '');
-    const toca = (fecha) => {
-      const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'rwadar-soltar-'));
-      fs.writeFileSync(path.join(dir, 'date'), `#!/usr/bin/env bash\nexec ${spawnSync('bash', ['-c', 'command -v date'], { encoding: 'utf8' }).stdout.trim()} -d '${fecha}' "$@"\n`, { mode: 0o755 });
-      const salida = path.join(dir, 'salida');
-      fs.writeFileSync(salida, '');
-      spawnSync('bash', ['-c', hora], { encoding: 'utf8', env: { PATH: `${dir}:${process.env.PATH}`, GITHUB_OUTPUT: salida } });
-      return fs.readFileSync(salida, 'utf8').trim();
-    };
-    paso('«Soltar avisos» mira la cola de 09:00 a 21:59 en España (invierno y verano) y de noche no instala nada',
-      toca('2026-12-07T08:07:00Z') === 'toca=si' && toca('2026-12-07T07:37:00Z') === 'toca=no'
-      && toca('2026-12-07T20:37:00Z') === 'toca=si' && toca('2026-12-07T21:07:00Z') === 'toca=no'
-      && toca('2026-07-07T07:07:00Z') === 'toca=si' && toca('2026-07-07T20:07:00Z') === 'toca=no');
-  }
+    && (sinComent.match(/write/g) || []).length === 1 && /^ {4}permissions:\n {6}actions: write\n/m.test(seguir)
+    && !runs.some((r) => /\b(npm|npx|node)\b/.test(r)) && runs.every((r) => !r.includes('${{')));
+  paso('«Soltar avisos»: SUPABASE_DB_URL solo en el bucle, que corre soltar_aviso.sql con ahora vacío de 09 a 21 h en España',
+    (FLUJO_SOLTAR.match(/secrets\./g) || []).length === 1 && bucle.includes('secrets.SUPABASE_DB_URL')
+    && /psql "\$SUPABASE_DB_URL" -X -q -v ON_ERROR_STOP=1 -v ahora= \\\n\s+-f rwadar-app\/db\/soltar_aviso\.sql\n/.test(bucle)
+    && /hora=\$\(TZ=Europe\/Madrid date \+%-H\)\n\s+if \(\( hora >= 9 && hora < 22 \)\); then\n\s+psql/.test(bucle));
+  paso('«Soltar avisos»: termina con la cola vacía, mira cada 5 min y antes de las 6 h pide relanzarse; «seguir» solo lanza este flujo',
+    /if \[\[ "\$quedan" == "0" \]\]; then\n(?:.*\n){1,2}\s+echo "seguir=no" >> "\$GITHUB_OUTPUT"\n\s+exit 0/.test(bucle)
+    && /sleep 300\n/.test(bucle) && /fin=\$\(\( \$\(date \+%s\) \+ 340 \* 60 \)\)/.test(bucle)
+    && /timeout-minutes: 355/.test(FLUJO_SOLTAR)
+    && /^ {4}needs: soltar\n {4}if: needs\.soltar\.outputs\.seguir == 'si'\n/m.test(seguir)
+    && !/secrets\.|uses:/.test(seguir) && (seguir.match(/gh api /g) || []).length === 1
+    && /gh api -X POST "repos\/\$\{GITHUB_REPOSITORY\}\/actions\/workflows\/soltar-avisos\.yml\/dispatches" -f ref=main\n/.test(seguir));
 }
 
 // Flujo «Avisos a registrados (base)»: acciones de la 31 y guardar-correo.

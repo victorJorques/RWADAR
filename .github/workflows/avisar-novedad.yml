@@ -163,3 +163,22 @@ jobs:
             -v accion="$ACCION" -v tipo="$TIPO" -v titulo="$TITULO" \
             -v texto="$TEXTO" -v enlace="$ENLACE" -v id="$ID" \
             -f rwadar-app/db/anunciar.sql
+
+  # Desde el 07/12/2026 (noche): al encolar, despierta «Soltar avisos», que
+  # suelta la cola de uno en uno cada 2 horas sin esperar al reloj de GitHub
+  # (llegaba con 10-13 h de retraso). Solo lanza ese flujo.
+  despertar:
+    needs: avisar
+    if: inputs.accion == 'encolar'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Despertar «Soltar avisos»
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/soltar-avisos.yml/dispatches" -f ref=main
+          echo "«Soltar avisos» despierto: suelta la cola de uno en uno cada 2 horas."
