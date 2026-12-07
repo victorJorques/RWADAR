@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-06",
+  "actualizadoEl": "2026-12-07",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "sello en inglés Listed on RWAdar",
+  "nota": "Catálogo 2026-12-07: Nomura Landport a principales (hasta el 18/12)",
   "revisionAprobada": {
-    "commit": "0515b7e2cc9022f8b1051361d021c63d971a83fa",
-    "contenidoSha256": "sha256:916dcff30dab8890ad736d07bda71fc444ccb94a0267be425e7c159f71f47811",
+    "commit": "7b33b3661285c7ee2867eb181622c24f60f1cb36",
+    "contenidoSha256": "sha256:5fb365d6cd6ecbe2f55f8326c259741d1bf0bbd5df890d397560040c2e0cad55",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
