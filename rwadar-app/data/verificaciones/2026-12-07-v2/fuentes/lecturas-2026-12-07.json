@@ -1,0 +1,26 @@
+{
+ "daiwa-kioicho": {
+  "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+  "horaUtc": "2026-12-07T07:40:34Z",
+  "http": 200,
+  "archivo": "fuentes/daiwa-kioicho.txt",
+  "sha256": "a99077141b49e06a03378781045a1ac7f4609e6a2ce6f6531f26931fcc97387e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-st12": {
+  "url": "https://www.nomura.co.jp/sto/st12/",
+  "horaUtc": "2026-12-07T07:40:21Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-st12.txt",
+  "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-sto": {
+  "url": "https://www.nomura.co.jp/sto/",
+  "horaUtc": "2026-12-07T07:40:28Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-sto.txt",
+  "sha256": "79df97b636ee0188e5fb5ae816c897fcc2790f1e21f8b2874443bfdd5a134a95",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

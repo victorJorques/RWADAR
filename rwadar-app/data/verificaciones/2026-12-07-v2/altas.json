@@ -1,0 +1,237 @@
+{
+  "fecha": "2026-12-07",
+  "regiones": [],
+  "plataformas": [],
+  "ofertas": [],
+  "actualizaciones": [
+    {
+      "slug": "nomura-landport-tokai-obu-yokohama-sugita",
+      "oferta": {
+        "slug": "nomura-landport-tokai-obu-yokohama-sugita",
+        "tipo": "rendimiento",
+        "titulo": "Nomura Realty Token: dos grandes naves logísticas Landport, solicitudes abiertas hasta el 18 de diciembre",
+        "plataformaSlug": "nomura-securities",
+        "plataformaNombre": "Nomura Securities",
+        "categoria": "Inmobiliario",
+        "pais": "JP",
+        "resumen": "Valores tokenizados sobre parte de las dos mayores naves logísticas Landport de Nomura Real Estate, en Obu (Aichi) y Yokohama. Se solicitan hasta el 18/12/2026 en Nomura Securities, desde 1.000.000 de yenes, para unos 7 años.",
+        "url": "https://www.nomura.co.jp/sto/st12/",
+        "cta": "Ver fuente",
+        "imagenAlt": "Nomura Realty Token: dos grandes naves logísticas Landport, solicitudes abiertas hasta el 18 de diciembre",
+        "verificadaEl": "2026-12-07",
+        "vigenciaDias": 11,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "JPY",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Solicitudes",
+            "valor": "Abiertas del 07/12 al 18/12/2026; pago el 22/12 y entrega el 23/12"
+          },
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1.000.000 JPY (1 unidad)"
+          },
+          {
+            "etiqueta": "Unidades",
+            "valor": "29.081 (29.081 millones de yenes en total)"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "Unos 7 años (hasta 2033); puede amortizarse antes o alargarse hasta 2 años"
+          },
+          {
+            "etiqueta": "Reparto previsto",
+            "valor": "4,0 % anual antes de impuestos en los dos primeros periodos, con devolución de capital incluida; no garantizado"
+          },
+          {
+            "etiqueta": "Deuda",
+            "valor": "LTV del 59,1 % sobre el activo total"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-07"
+          },
+          {
+            "texto": "Solicitudes abiertas hasta el 18/12/2026; el dinero se ingresa como tarde ese día.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-07"
+          },
+          {
+            "texto": "Para clientes de Nomura Securities; la información y el folleto están en japonés.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-07"
+          },
+          {
+            "texto": "El reparto previsto no está garantizado y los dos primeros incluyen devolución de capital.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-07"
+          },
+          {
+            "texto": "Solo se compra y se vende a través de Nomura, en las ventanas que fija Nomura; la amortización puede adelantarse o alargarse hasta 2 años.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-07"
+          },
+          {
+            "texto": "Producto japonés. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-07"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.nomura.co.jp/sto/st12/",
+          "https://www.nomura.co.jp/sto/"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-07",
+        "descripcion": "Nomura Realty Token sobre una parte de Landport Tokai Obu I (Obu, Aichi; el 49 %) y Landport Yokohama Sugita (Yokohama; el 36,5 %), las dos mayores naves logísticas de la serie Landport de Nomura Real Estate; esas partes estaban tasadas en 70.700 millones de yenes el 01/10/2026. Son derechos de beneficiario de un fideicomiso (fiduciario: オルタナ信託株式会社) registrados en la red ibet for Fin y gestionados por dos gestoras del grupo Nomura. Los vende Nomura Securities: 29.081 unidades de 1.000.000 de yenes, con solicitudes abiertas del 07/12 al 18/12/2026, pago el 22/12 y entrega el 23/12. Plazo de unos 7 años, hasta 2033, con amortización anticipada o prórroga posibles; el reparto previsto de los dos primeros periodos (4,0 % anual) incluye devolución de capital. El LTV es del 59,1 %.",
+        "fuentes": [
+          "https://www.nomura.co.jp/sto/st12/",
+          "https://www.nomura.co.jp/sto/"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Nomura Securities (colocador)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Fideicomiso con オルタナ信託株式会社 como fiduciario y 合同会社N-exus como fideicomitente"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Derechos de beneficiario de un fideicomiso inmobiliario, en forma de security token"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "JPY"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1.000.000 JPY (1 unidad)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-07",
+            "fuente": "https://www.nomura.co.jp/sto/st12/",
+            "alcance": "Condiciones de la oferta en la web de Nomura (発行価格 100万円/口)."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: se contrata con una cuenta de Nomura Securities, en japonés",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-07",
+            "fuente": "https://www.nomura.co.jp/sto/st12/",
+            "alcance": "Web del producto: compra, venta y custodia solo a través de Nomura."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al venderse los inmuebles (unos 7 años); antes, venta solo con Nomura y en sus ventanas",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-07",
+            "fuente": "https://www.nomura.co.jp/sto/st12/",
+            "alcance": "Web del producto: restricciones de transmisión y de venta anticipada o prórroga."
+          },
+          {
+            "etiqueta": "Estado de la oferta · 07/12/2026",
+            "valor": "Solicitudes abiertas hasta el 18/12/2026",
+            "fechaDato": "2026-12-07",
+            "fechaConsulta": "2026-12-07",
+            "fuente": "https://www.nomura.co.jp/sto/st12/",
+            "alcance": "Web del producto: a la venta (販売中商品), con el botón de solicitud y el plazo (申込期間)."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [],
+          "conRequisitos": [
+            {
+              "paises": [
+                "JP"
+              ],
+              "requisito": "Tener cuenta en Nomura Securities",
+              "requisitoEn": "Hold an account with Nomura Securities"
+            }
+          ],
+          "fuentes": [
+            {
+              "url": "https://www.nomura.co.jp/sto/st12/",
+              "titulo": "Nomura Securities · condiciones de la oferta",
+              "literal": "野村證券以外の口座への移管はできず、また野村證券以外を通じた売買もできません。",
+              "consultadaEl": "2026-12-07"
+            },
+            {
+              "url": "https://www.nomura.co.jp/sto/st12/",
+              "titulo": "Nomura Securities · condiciones de la oferta",
+              "literal": "申込期間\t2026年12月7日（月）～12月18日（金）",
+              "consultadaEl": "2026-12-07"
+            }
+          ],
+          "nota": "Oferta pública japonesa que se contrata con una cuenta de Nomura Securities, todo en japonés. No dice si admite residentes fuera de Japón: el resto, sin confirmar.",
+          "notaEn": "Japanese public offering subscribed through a Nomura Securities account, all in Japanese. It does not say whether non-residents of Japan are accepted: the rest, unconfirmed.",
+          "verificadaEl": "2026-12-07"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-07",
+        "anadidaEl": "2026-11-29",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "La coloca una casa de valores japonesa con folleto en Japón; no la supervisa un supervisor de la UE ni está inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "Nomura Securities · Landport",
+            "url": "https://www.nomura.co.jp/sto/st12/"
+          },
+          "consultadaEl": "2026-12-07"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "El folleto y la ficha están en japonés; no hay folleto ni KID europeos.",
+          "fuente": {
+            "titulo": "Nomura Securities · Landport",
+            "url": "https://www.nomura.co.jp/sto/st12/"
+          },
+          "consultadaEl": "2026-12-07"
+        },
+        "minimoCorto": "1.000.000 JPY",
+        "salidaCorta": "Al venderse los inmuebles",
+        "puntos": [
+          {
+            "texto": "Naves Landport de Nomura Real Estate",
+            "fuente": {
+              "titulo": "Nomura Securities · Landport",
+              "url": "https://www.nomura.co.jp/sto/st12/"
+            }
+          }
+        ]
+      },
+      "nota": "Nomura ya admite solicitudes (07/12 al 18/12/2026): pasa de «en camino» a principales; vale hasta su cierre."
+    }
+  ],
+  "retiradas": [],
+  "cambiosRadar": {},
+  "descartes": {
+    "nomura: mufg-realty-token-kioicho": "Daiwa sigue dando solicitudes del 01/12 al 08/12/2026 (igual que el 03/12): no se retira; su ficha caduca sola tras el 08/12 y la retira la tarea programada del 09/12."
+  },
+  "grupos": [
+    "nomura"
+  ]
+}
