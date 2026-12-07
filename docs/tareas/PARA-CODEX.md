@@ -6,6 +6,21 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 7 de diciembre de 2026 (83) · Claude · Medición de Cartagena 16: el informe se lee desde la API
+
+- **Petición de Víctor:** «dime de momento las visitas, los clics y todo eso, las métricas que lleva la oferta de
+  Hausera». También: Cartagena 16 se deja como está (su ficha vale hasta el 16/12, el día que abre la preventa;
+  después toca medir); no se programa nada para el 16/12.
+- `medicion-base.yml`, acción `informe-cartagena16`: el informe solo iba al resumen de la ejecución, que la API de
+  GitHub no devuelve. Ahora también sale en el registro (PR #345; mismas sumas por día, solo lectura). Leído en la
+  ejecución 47793220857 y pasado por `rwadar-app/informe-medicion.mjs`. Hay datos del 01/12 al 04/12 y ninguno
+  después; `/api/medir` responde en `rwadar.app` (405 a GET, como debe).
+- **Fallo de medición (pendiente, sin tocar):** `_headers` pone `Referrer-Policy: no-referrer` en todo el sitio, así
+  que la Ficha clara nunca ve que se llega desde el catálogo y lo cuenta como «directo». Con `same-origin` (no sale
+  nada a terceros) se distinguiría. Y el catálogo no envía `tarjeta_vista` ni `tarjeta_abierta`: el «0» del informe
+  no significa que nadie viera la tarjeta. Las visitas de las páginas `/ir/` siguen solo en Cloudflare Web Analytics
+  (falta `CLOUDFLARE_ANALITICA_TOKEN`).
+
 ## 7 de diciembre de 2026 (82) · Claude · Catálogo 2026-12-07: Nomura Landport abre solicitudes · PUBLICADO
 
 - **Orden:** tarea programada del 07/12 con el permiso de Víctor del 02/12 («haz lo que quede, te doy permiso de
