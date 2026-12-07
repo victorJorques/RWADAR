@@ -181,6 +181,7 @@ jobs:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
         run: |
           set -euo pipefail
+          INFORME_MD="$RUNNER_TEMP/informe-cartagena16.md"
           {
             echo "## Medición · Cartagena 16"
             echo
@@ -189,4 +190,8 @@ jobs:
             echo '```'
             psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -P pager=off -c "begin transaction read only; select accion, variante, sum(n) as total from rwadar_medicion.recuentos where campana = 'cartagena16' group by accion, variante order by accion, variante; select dia, accion, variante, detalle, n from rwadar_medicion.recuentos where campana = 'cartagena16' order by dia, accion, variante, detalle; rollback;"
             echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
+          } > "$INFORME_MD"
+          # También en el registro de la ejecución: la API de GitHub no da el resumen y así se lee sin abrir la
+          # web (son las mismas sumas por día, sin datos de personas).
+          cat "$INFORME_MD"
+          cat "$INFORME_MD" >> "$GITHUB_STEP_SUMMARY"
