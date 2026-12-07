@@ -267,7 +267,28 @@ export function lugarConPais(lugar) {
    avisos ordinarios y las fechas siguen en la ficha. Toda la tarjeta es un
    único botón, «Ver ficha de <título> en <plataforma>», que abre la ficha; el
    «›» lo indica y el lector de pantalla no lo repite. */
-export function FichaOferta({ oferta: ofertaOriginal, onAbrir, catalogoCaducado = false, nueva = false }) {
+/* La estrella de guardar encima de la foto, como en la web móvil
+   (.oferta-guardar): círculo oscuro de 30 px arriba a la derecha de la
+   miniatura, verde y rellena si ya está guardada. Va aparte de la fila (un
+   botón dentro de otro no se puede pulsar ni leer bien) y su zona táctil
+   llega a 48 px. Guardar no es invertir: solo la deja a mano en Perfil. */
+function BotonGuardarOferta({ titulo, guardada, onGuardar }) {
+  return (
+    <Pressable onPress={onGuardar} hitSlop={9}
+      style={({ pressed }) => [e.guardarFicha, pressed && e.guardarFichaPulsada]}
+      accessibilityRole="button" accessibilityState={{ selected: guardada }}
+      accessibilityLabel={guardada ? `Quitar de guardadas: ${titulo}` : `Guardar: ${titulo}`}>
+      <Icono nombre={guardada ? 'guardada' : 'guardar'} color={guardada ? C.senal : C.tx} tamano={16} />
+    </Pressable>
+  );
+}
+
+/* 07/12/2026 · Víctor: «usa la versión de mi iPhone y pon todas las versiones
+   móviles como está». La fila ya seguía a la web; se le suman la estrella de
+   guardar sobre la foto (solo si llega onGuardar), las medidas de la web para
+   las marcas, los rótulos y las alertas, el lugar en su propia línea cuando no
+   cabe junto al proveedor y el aviso bloqueante con raya a la izquierda. */
+export function FichaOferta({ oferta: ofertaOriginal, onAbrir, catalogoCaducado = false, nueva = false, guardada = false, onGuardar }) {
   const idiomaActual = useIdioma();
   const ahora = useFechaOferta();
   const oferta = ofertaConCifrasVigentes(ofertaOriginal, ahora);
@@ -292,7 +313,7 @@ export function FichaOferta({ oferta: ofertaOriginal, onAbrir, catalogoCaducado 
     revision ? traducirEstado(revision) : null,
     bloqueo ? `${traducir('Aviso bloqueante')}: ${bloqueo.texto}` : null,
   ].filter(Boolean).join('. ');
-  return (
+  const fila = (
     <Pressable
       onPress={onAbrir}
       style={({ pressed }) => [e.ficha, pressed && e.fichaPulsada]}
@@ -314,10 +335,22 @@ export function FichaOferta({ oferta: ofertaOriginal, onAbrir, catalogoCaducado 
             </View>
           ) : null}
           <Text noTraducir idiomaOriginal="es-ES" style={e.titulo} numberOfLines={2}>{oferta.titulo}</Text>
-          <Text style={e.plataforma} numberOfLines={1}>
-            <Text noTraducir idiomaOriginal="es-ES" style={e.plataformaNombre}>{oferta.plataformaNombre}</Text>
-            {lugar ? <Text noTraducir idiomaOriginal="es-ES" style={e.lugarTxt}>{` · ${lugar}`}</Text> : null}
-          </Text>
+          {/* Proveedor · lugar. Si el lugar no cabe, baja entero a su línea y
+              el marco recorta su «·», igual que en la línea de datos. */}
+          <View style={e.procedenciaMarco}>
+            <View style={e.procedencia}>
+              <View style={e.procedenciaDato}>
+                <Text style={e.procedenciaPunto} accessible={false} importantForAccessibility="no">·</Text>
+                <Text noTraducir idiomaOriginal="es-ES" style={[e.plataforma, e.plataformaNombre]} numberOfLines={1}>{oferta.plataformaNombre}</Text>
+              </View>
+              {lugar ? (
+                <View style={e.procedenciaDato}>
+                  <Text style={e.procedenciaPunto} accessible={false} importantForAccessibility="no">·</Text>
+                  <Text noTraducir idiomaOriginal="es-ES" style={[e.plataforma, e.lugarTxt]} numberOfLines={1}>{lugar}</Text>
+                </View>
+              ) : null}
+            </View>
+          </View>
           {/* Mínimo · España en una línea. Cada dato lleva delante su «·» y el
               marco recorta la franja de la izquierda, como la web: si el
               segundo baja de línea, no empieza por «·». */}
@@ -345,20 +378,28 @@ export function FichaOferta({ oferta: ofertaOriginal, onAbrir, catalogoCaducado 
       </View>
       {bloqueo ? (
         <View style={[e.avisoFicha, e.avisoFichaStop]}>
-          <Text style={[e.avisoFichaTxt, e.avisoTxtStop]}>
-            Importante · <Text noTraducir idiomaOriginal="es-ES">{bloqueo.texto}</Text>
+          <Text style={e.avisoFichaTxt}>
+            <Text style={e.avisoFichaMarca}>Importante</Text> · <Text noTraducir idiomaOriginal="es-ES">{bloqueo.texto}</Text>
           </Text>
         </View>
       ) : null}
     </Pressable>
   );
+  // Sin onGuardar la tarjeta sigue siendo un único botón (carruseles y pruebas de siempre).
+  if (!onGuardar) return fila;
+  return (
+    <View style={e.fichaMarco}>
+      {fila}
+      <BotonGuardarOferta titulo={oferta.titulo} guardada={guardada} onGuardar={onGuardar} />
+    </View>
+  );
 }
 
 function FilaMetrica({ etiqueta, valor, original=false, etiquetaOriginal=false }) {
   return (
-    <View style={e.filaMetrica}>
-      <Text noTraducir={etiquetaOriginal} idiomaOriginal="es-ES" style={e.metricaEtiqueta}>{etiqueta}</Text>
-      <Text noTraducir={original} idiomaOriginal="es-ES" style={e.metricaValor}>{valor}</Text>
+    <View style={e.metrica}>
+      <Text noTraducir={original} idiomaOriginal="es-ES" style={e.metricaDato}>{valor}</Text>
+      <Text noTraducir={etiquetaOriginal} idiomaOriginal="es-ES" style={e.metricaRotulo}>{etiqueta}</Text>
     </View>
   );
 }
@@ -521,7 +562,11 @@ export function DetalleOferta({
         <Animated.View style={[e.modal, transicion.estilo]}>
         <SafeAreaView style={e.modal} edges={['top', 'right', 'bottom', 'left']} accessibilityViewIsModal>
           <View style={e.cabeceraModal}>
-            <Text style={e.cabeceraEtiqueta}>Ficha de la oferta</Text>
+            {/* 07/12/2026 · como la ficha de la web móvil: la cabecera dice qué tipo
+                de oferta es («Oferta principal», «Reventa entre inversores»,
+                «Próxima»). El título sigue entero dentro del desplazamiento. */}
+            <Text style={e.cabeceraEtiqueta}>{oferta.coleccion === 'en_camino' ? 'Próxima'
+              : oferta.coleccion === 'secundario' || oferta.tipo === 'secundario' ? 'Reventa entre inversores' : 'Oferta principal'}</Text>
             {/* Guardar no es invertir: solo la deja a mano en Perfil, en este dispositivo. */}
             {onGuardar ? (
               <Pressable onPress={onGuardar} style={({ pressed }) => [e.cerrar, guardada && e.guardarOn, pressed && e.pulsado]}
@@ -539,8 +584,6 @@ export function DetalleOferta({
           </View>
           <ScrollView key={oferta.slug} style={e.modalDesplazamiento}
             contentContainerStyle={e.modalCuerpo} contentInsetAdjustmentBehavior="never">
-            <Text style={e.supra}>{oferta.coleccion === 'en_camino' ? 'Próxima'
-              : oferta.coleccion === 'secundario' || oferta.tipo === 'secundario' ? 'Reventa entre inversores' : 'Oferta principal'}</Text>
             <FuenteOriginal idiomaOriginal="es-ES" />
             <Text noTraducir idiomaOriginal="es-ES" style={e.modalTitulo} accessibilityRole="header">{oferta.titulo}</Text>
             {/* Compartir, lo primero al abrir la ficha (01/12/2026, petición de Víctor). */}
@@ -586,7 +629,6 @@ export function DetalleOferta({
                     <FuenteOriginal aviso={false} idiomaOriginal="es-ES" style={[
                       e.aviso,
                       aviso.tono === 'stop' && e.avisoTxtStop,
-                      aviso.tono === 'warn' && e.avisoTxtWarn,
                     ]}>{aviso.texto}</FuenteOriginal>
                   </View>
                 ))}
@@ -648,10 +690,12 @@ export function DetalleOferta({
               </Pressable> : null}
             </View>
 
+            {/* 07/12/2026 · «Disponibilidad por país» va abierta, como en la web
+                móvil: la tarjeta de tu país, los países en pastillas y las
+                fuentes plegadas. Lo demás sigue plegado debajo. */}
+            <DisponibilidadPais oferta={ofertaOriginal} idioma={idiomaActual} onAbrirEnlace={onAbrirEnlace} />
+
             <View style={e.plegables}>
-              <Plegable titulo="Disponibilidad por país">
-                <DisponibilidadPais oferta={ofertaOriginal} idioma={idiomaActual} onAbrirEnlace={onAbrirEnlace} />
-              </Plegable>
               <Plegable titulo="Lo que hemos comprobado">
                 <Transparencia oferta={ofertaOriginal} resumen={resumen} ahora={ahora}
                   catalogoCaducado={catalogoCaducado} onAbrirEnlace={onAbrirEnlace} />
@@ -691,7 +735,7 @@ export function DetalleOferta({
                   {documentacion.caracteristicas.length ? (
                     <View>
                       <Text style={e.subtituloPlegable}>Características</Text>
-                      <View style={e.tabla}>
+                      <View style={e.metricas}>
                         {documentacion.caracteristicas.map((caracteristica, indice) => (
                           <FilaMetrica key={`documentacion-${indice}`} {...caracteristica} original etiquetaOriginal />
                         ))}
@@ -729,7 +773,7 @@ export function DetalleOferta({
 
               {oferta.metricas.length || rentabilidadSec ? (
                 <Plegable titulo="Datos publicados" detalle={String(oferta.metricas.length + (rentabilidadSec ? 1 : 0))}>
-                  <View style={e.tabla}>
+                  <View style={e.metricas}>
                     {rentabilidadSec ? <FilaMetrica etiqueta="Rentabilidad ajustada / publicada" valor={rentabilidadSec} original /> : null}
                     {oferta.metricas.map((metrica, indice) => (
                       <FilaMetrica key={`${metrica.etiqueta}-${indice}`} {...metrica} original etiquetaOriginal />
@@ -765,46 +809,75 @@ export function DetalleOferta({
 }
 
 /* «Disponibilidad por país» (27/11/2026), como la ficha de la web: el estado en el país elegido y
-   lo que documentan las fuentes para todos los países. Lo que no consta, sin confirmar. */
-function DisponibilidadPais({ oferta, idioma, onAbrirEnlace }) {
-  const d = detallePaisOferta(oferta, idioma);
-  const lista = (titulo, nombres) => nombres.length ? (
-    <View style={e.dispBloque}>
-      <Text style={e.dispTitulo}>{titulo}</Text>
-      <Text style={e.esencialValor}>{nombres.map((n, i) => <Text key={n}>{i ? ' · ' : ''}<Text>{n}</Text></Text>)}</Text>
-    </View>) : null;
+   lo que documentan las fuentes para todos los países. Lo que no consta, sin confirmar.
+   07/12/2026 · con el dibujo de la web móvil (.disp-pais): tarjeta de tu país con su raya de color y
+   su pastilla de estado, los países de cada grupo en pastillas y «Ver fuentes N» plegado. */
+function PastillasPaises({ titulo, nombres, tono }) {
+  if (!nombres.length) return null;
   return (
-    <View style={e.transparencia}>
-      <View style={e.dispEstado}>
-        <Text style={e.esencialValor}>{d.nombre}</Text>
-        <Text style={[e.dispEtiqueta, e[`disp_${d.estado}`]]}>{d.texto}</Text>
+    <View>
+      <Text style={e.dispGrupoTit}>{titulo}</Text>
+      <View style={e.dispChips}>
+        {nombres.map((n) => (
+          <View key={n} style={[e.dispChip, tono === 'si' && e.dispChipSi, tono === 'req' && e.dispChipReq]}>
+            <Text style={[e.dispChipTxt, tono === 'no' && e.dispChipTxtNo]}>{n}</Text>
+          </View>
+        ))}
       </View>
-      {d.requisito ? <Text style={e.referencia}>Requisito: <Text noTraducir>{d.requisito}</Text></Text> : null}
-      {d.estado === 'sin_confirmar' ? <Text style={e.referencia}>No hay información oficial suficiente para tu país. No suponemos que esté disponible solo porque no aparezca excluido.</Text> : null}
+    </View>
+  );
+}
+
+function DisponibilidadPais({ oferta, idioma, onAbrirEnlace }) {
+  const [fuentesAbiertas, setFuentesAbiertas] = useState(false);
+  const d = detallePaisOferta(oferta, idioma);
+  return (
+    <View style={e.dispPais}>
+      <Text style={e.seccionFicha} accessibilityRole="header">Disponibilidad por país</Text>
+      <View style={[e.dispTarjeta, e[`dispBorde_${d.estado}`]]}>
+        <View style={e.dispEstado}>
+          <Text style={e.dispTarjetaPais}>{d.nombre}</Text>
+          <Text style={[e.dispEtiqueta, e[`disp_${d.estado}`]]}>{d.texto}</Text>
+        </View>
+        {d.requisito ? <Text style={e.dispTarjetaTxt}>Requisito: <Text noTraducir>{d.requisito}</Text></Text> : null}
+        {d.estado === 'sin_confirmar' ? <Text style={e.dispTarjetaTxt}>No hay información oficial suficiente para tu país. No suponemos que esté disponible solo porque no aparezca excluido.</Text> : null}
+      </View>
       {d.conReglas ? (
         <View>
-          {d.nota ? <Text noTraducir style={[e.esencialValor, e.dispNota]}>{d.nota}</Text> : null}
-          {lista('Países admitidos', d.admitidos)}
-          {lista('Países excluidos', d.excluidos)}
-          {d.conRequisitos.map((r, i) => (
-            <View key={i}>
-              {lista('Con requisitos', r.paises)}
-              <Text noTraducir style={e.referencia}>{r.requisito}</Text>
-            </View>
-          ))}
-          {d.fuentes.map((f, i) => (
-            <View key={`${f.url}-${i}`} style={e.comprobacionFuente}>
-              <Pressable onPress={() => onAbrirEnlace(f.url)} style={({ pressed }) => [e.enlaceFuente, pressed && e.enlaceFuentePulsado]}
-                accessibilityRole="link" noTraducir accessibilityLabel={`${f.titulo} · ${traducir('Fuentes de la disponibilidad')}`}>
-                <Text noTraducir idiomaOriginal="es-ES" style={e.enlaceFuenteTxt}>{f.titulo} ↗</Text>
+          {d.nota ? <Text noTraducir style={e.dispNota}>{d.nota}</Text> : null}
+          <View style={e.dispGrupos}>
+            <PastillasPaises titulo="Países admitidos" nombres={d.admitidos} tono="si" />
+            {d.conRequisitos.map((r, i) => (
+              <View key={i}>
+                <PastillasPaises titulo="Con requisitos" nombres={r.paises} tono="req" />
+                {r.requisito && r.requisito !== d.requisito ? <Text noTraducir style={e.dispGrupoTxt}>{r.requisito}</Text> : null}
+              </View>
+            ))}
+            <PastillasPaises titulo="Países excluidos" nombres={d.excluidos} tono="no" />
+          </View>
+          {d.fuentes.length ? (
+            <View style={e.dispFuentes}>
+              <Pressable onPress={() => setFuentesAbiertas((valor) => !valor)}
+                style={({ pressed }) => [e.dispFuentesBoton, pressed && e.enlaceFuentePulsado]}
+                accessibilityRole="button" accessibilityState={{ expanded: fuentesAbiertas }}>
+                <Text style={e.dispFuentesTit}>Ver fuentes</Text>
+                <Text noTraducir style={e.dispNum}>{d.fuentes.length}</Text>
               </Pressable>
-              <Text noTraducir style={[e.referencia, e.dispCita]}>«{f.literal}»</Text>
-              {f.consultadaEl ? <Text style={[e.referencia, e.referenciaFila]}>Consultada el {fechaES(f.consultadaEl)}</Text> : null}
+              {fuentesAbiertas ? d.fuentes.map((f, i) => (
+                <View key={`${f.url}-${i}`} style={e.dispFuente}>
+                  <Pressable onPress={() => onAbrirEnlace(f.url)} style={({ pressed }) => [e.enlaceFuente, pressed && e.enlaceFuentePulsado]}
+                    accessibilityRole="link" noTraducir accessibilityLabel={`${f.titulo} · ${traducir('Fuentes de la disponibilidad')}`}>
+                    <Text noTraducir idiomaOriginal="es-ES" style={e.dispFuenteTit}>{f.titulo} ↗</Text>
+                  </Pressable>
+                  {f.consultadaEl ? <Text style={e.dispFecha}>Consultada el {fechaES(f.consultadaEl)}</Text> : null}
+                  <Text noTraducir style={e.dispCita} numberOfLines={4}>{f.literal}</Text>
+                </View>
+              )) : null}
             </View>
-          ))}
+          ) : null}
         </View>
-      ) : <Text style={e.referencia}>Esta oferta todavía no tiene la comprobación por país.</Text>}
-      <Text style={e.referencia}>La disponibilidad depende de tu país de residencia, no de dónde te conectes. Compruébala siempre en la fuente antes de decidir.</Text>
+      ) : <Text style={e.dispNota}>Esta oferta todavía no tiene la comprobación por país.</Text>}
+      <Text style={e.dispAviso}>La disponibilidad depende de tu país de residencia, no de dónde te conectes. Compruébala siempre en la fuente antes de decidir.</Text>
     </View>
   );
 }
@@ -917,6 +990,14 @@ const e = StyleSheet.create({
     paddingVertical: 14, borderBottomWidth: 1, borderBottomColor: C.bd,
   },
   fichaPulsada: { backgroundColor: C.ton },
+  /* La estrella de guardar (web: .oferta-guardar, top 7 · right 7 sobre la
+     foto de 80 px; la fila tiene 14 px de aire arriba). */
+  fichaMarco: { position: 'relative' },
+  guardarFicha: {
+    position: 'absolute', top: 21, left: 43, width: 30, height: 30, borderRadius: 15,
+    alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(11,10,10,0.66)',
+  },
+  guardarFichaPulsada: { backgroundColor: 'rgba(11,10,10,0.9)' },
   filaSuperior: { flexDirection: 'row', alignItems: 'flex-start', gap: 12 },
   // «›»: la fila entera es el botón; la flecha solo lo indica.
   flechaFicha: { fontFamily: F.regular, fontSize: 22, lineHeight: 26, color: C.tx3, alignSelf: 'center' },
@@ -926,26 +1007,54 @@ const e = StyleSheet.create({
   imagenEditorial: { width: '100%', height: '100%' },
   imagenFicha: { width: 80, aspectRatio: 1, borderRadius: R.m, overflow: 'hidden', backgroundColor: C.sup3 },
   imagenEnFicha: { height: '100%' },
-  imagenGrande: { aspectRatio: 960 / 660, borderRadius: R.l },
+  imagenGrande: { aspectRatio: 960 / 660, borderRadius: R.m },
   imagenFallback: { alignItems: 'center', justifyContent: 'center' },
   imagenFallbackTxt: { fontFamily: F.negrita, fontSize: 34, color: C.noche },
   imagenFallbackTxtPeq: { fontSize: 20 },
   marcas: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 6, marginBottom: 4 },
-  etiquetaNueva: { ...T.etiqueta, color: C.senal, backgroundColor: C.senalT, borderRadius: R.s, paddingHorizontal: 8, paddingVertical: 2, overflow: 'hidden' },
-  noDisponible: { ...T.menor, fontSize: 13, lineHeight: 18, color: C.aviso },
-  dispEstado: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 6 },
-  dispEtiqueta: { ...T.menor, fontSize: 13, lineHeight: 18, paddingHorizontal: 10, paddingVertical: 2, borderRadius: R.p, overflow: 'hidden', borderWidth: 1, borderColor: C.linea, color: C.tx },
-  disp_disponible: { backgroundColor: C.senalT, borderColor: C.senalT, color: C.senal },
-  disp_con_requisitos: { backgroundColor: C.avisoT, borderColor: C.avisoT, color: C.aviso },
-  disp_no_disponible: { backgroundColor: C.avisoT, borderColor: C.avisoT, color: C.aviso },
+  // Marcas con 1 × 7 de relleno y esquina de 8, como .emi-nueva de la web (allí 11 px; aquí 12, el mínimo legible de la app).
+  etiquetaNueva: { ...T.etiqueta, fontSize: 12, lineHeight: 16, color: C.senal, backgroundColor: C.senalT, borderRadius: R.s, paddingHorizontal: 7, paddingVertical: 1, overflow: 'hidden' },
+  noDisponible: { ...T.menor, fontSize: 12, lineHeight: 17, color: C.aviso },
+  /* «Disponibilidad por país», con las medidas de .disp-* de la web (07/12/2026). */
+  dispPais: { marginTop: 0 },
+  dispTarjeta: {
+    paddingVertical: 14, paddingHorizontal: 16, borderRadius: R.m, backgroundColor: C.s2,
+    borderWidth: 1, borderColor: C.bd, borderLeftWidth: 3, borderLeftColor: C.tx3,
+  },
+  dispBorde_disponible: { borderLeftColor: C.senal },
+  dispBorde_con_requisitos: { borderLeftColor: C.aviso },
+  dispBorde_no_disponible: { borderLeftColor: C.aviso },
+  dispBorde_sin_confirmar: {},
+  dispEstado: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 },
+  dispTarjetaPais: { ...T.menor, fontFamily: F.negrita, fontSize: 17, lineHeight: 23, color: C.tx, flexShrink: 1 },
+  dispEtiqueta: { ...T.menor, fontFamily: F.semi, fontSize: 12.5, lineHeight: 18, paddingHorizontal: 12, paddingVertical: 3, borderRadius: R.p, overflow: 'hidden', borderWidth: 1, borderColor: C.tx3, color: C.tx2 },
+  disp_disponible: { backgroundColor: C.senalT, borderColor: 'transparent', color: C.senal },
+  disp_con_requisitos: { backgroundColor: C.avisoT, borderColor: 'transparent', color: C.aviso },
+  disp_no_disponible: { backgroundColor: C.avisoT, borderColor: 'transparent', color: C.aviso },
   disp_sin_confirmar: {},
-  dispBloque: { marginTop: 10 },
-  dispTitulo: { ...T.menor, fontSize: 12, lineHeight: 16, color: C.tx2, marginBottom: 2 },
-  dispNota: { marginTop: 4 },
-  dispCita: { fontStyle: 'italic' },
+  dispTarjetaTxt: { ...T.menor, fontSize: 14, lineHeight: 21, color: C.tx2, marginTop: 8 },
+  dispNota: { ...T.menor, fontSize: 14, lineHeight: 22, color: C.tx2, marginTop: 12 },
+  dispGrupos: { gap: 14, marginTop: 16 },
+  dispGrupoTit: { ...T.etiqueta, fontFamily: F.semi, fontSize: 12, lineHeight: 18, letterSpacing: 0.46, textTransform: 'uppercase', color: C.tx3, marginBottom: 6 },
+  dispChips: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
+  dispChip: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: R.p, backgroundColor: C.s2, borderWidth: 1, borderColor: 'transparent' },
+  dispChipSi: { borderColor: 'rgba(37,227,154,0.4)' },
+  dispChipReq: { borderColor: 'rgba(255,180,84,0.4)' },
+  dispChipTxt: { ...T.menor, fontSize: 13, lineHeight: 20, color: C.tx },
+  dispChipTxtNo: { color: C.tx2 },
+  dispGrupoTxt: { ...T.menor, fontSize: 13, lineHeight: 19, color: C.tx2, marginTop: 6 },
+  dispFuentes: { marginTop: 16, paddingTop: 10, borderTopWidth: 1, borderTopColor: C.bd },
+  dispFuentesBoton: { minHeight: UI.tactil, flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', gap: 6, borderRadius: R.m },
+  dispFuentesTit: { ...T.menor, fontFamily: F.semi, fontSize: 13.5, lineHeight: 20, color: C.senal },
+  dispNum: { ...T.menor, fontFamily: F.semi, fontSize: 12, lineHeight: 20, minWidth: 20, height: 20, paddingHorizontal: 6, borderRadius: 10, overflow: 'hidden', textAlign: 'center', backgroundColor: C.senalT, color: C.senal },
+  dispFuente: { marginTop: 4 },
+  dispFuenteTit: { ...T.menor, fontFamily: F.semi, fontSize: 13, lineHeight: 19, color: C.tx },
+  dispFecha: { ...T.menor, fontSize: 12, lineHeight: 17, color: C.tx3 },
+  dispCita: { ...T.menor, fontSize: 12.5, lineHeight: 19, color: C.tx3, marginTop: 6, paddingLeft: 10, borderLeftWidth: 2, borderLeftColor: C.tx3 },
+  dispAviso: { ...T.menor, fontSize: 12, lineHeight: 18, color: C.tx3, marginTop: 14 },
   // Solo si la revisión tiene un problema; en ámbar, como la web (.caducado).
   alertas: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: 10, rowGap: 2, marginTop: 6 },
-  alertaRevision: { ...T.menor, fontFamily: F.semi, fontSize: 13, lineHeight: 18, color: C.aviso },
+  alertaRevision: { ...T.menor, fontFamily: F.semi, fontSize: 12, lineHeight: 17, color: C.aviso },
   // Sin cifras vigentes, en ámbar en la fila y en la ficha, como la web (.caducado).
   estadoCaducado: { color: C.aviso },
   cuerpoFicha: { flex: 1, minWidth: 0 },
@@ -953,10 +1062,14 @@ const e = StyleSheet.create({
   grupoNumero: { ...T.dato, fontSize: 20, lineHeight: 27, color: C.tx },
   abrirGrupo: { ...T.menor, fontFamily: F.semi, color: C.senal, fontSize: 14, lineHeight: 20, marginTop: 8 },
   patrocinada: {
-    ...T.etiqueta, alignSelf: 'flex-start', color: C.tx2, backgroundColor: C.ton,
-    borderRadius: R.s, paddingHorizontal: 8, paddingVertical: 2, overflow: 'hidden',
+    ...T.etiqueta, fontSize: 12, lineHeight: 16, alignSelf: 'flex-start', color: C.tx2, backgroundColor: C.ton2,
+    borderRadius: R.s, paddingHorizontal: 7, paddingVertical: 1, overflow: 'hidden',
   },
-  plataforma: { ...T.menor, fontFamily: F.regular, color: C.tx3, fontSize: 13, lineHeight: 18, marginTop: 3 },
+  procedenciaMarco: { overflow: 'hidden', marginTop: 3 },
+  procedencia: { flexDirection: 'row', flexWrap: 'wrap', marginLeft: -14 },
+  procedenciaDato: { flexDirection: 'row', alignItems: 'baseline', flexShrink: 1, maxWidth: '100%' },
+  procedenciaPunto: { ...T.menor, width: 14, fontSize: 13, lineHeight: 18, color: C.tx3, textAlign: 'center' },
+  plataforma: { ...T.menor, fontFamily: F.regular, color: C.tx3, fontSize: 13, lineHeight: 18, flexShrink: 1 },
   plataformaNombre: { fontFamily: F.semi, color: C.tx2 },
   lugarTxt: { color: C.tx3 },
   titulo: { ...T.ficha, color: C.tx, fontSize: 16, lineHeight: 20, letterSpacing: -0.16 },
@@ -966,15 +1079,17 @@ const e = StyleSheet.create({
   datosLinea: { flexDirection: 'row', flexWrap: 'wrap', marginLeft: -16 },
   datoTarjeta: { flexDirection: 'row', alignItems: 'baseline', flexShrink: 1, maxWidth: '100%' },
   datoPunto: { ...T.menor, width: 16, fontSize: 13, lineHeight: 18, color: C.tx3, textAlign: 'center' },
-  datoTarjetaEtiqueta: { ...T.menor, fontFamily: F.media, fontSize: 13, lineHeight: 18, color: C.tx3, marginRight: 4 },
+  datoTarjetaEtiqueta: { ...T.menor, fontFamily: F.media, fontSize: 12, lineHeight: 18, color: C.tx3, marginRight: 3 },
   datoTarjetaValor: { ...T.menor, fontFamily: F.semi, fontSize: 13, lineHeight: 18, color: C.tx, flexShrink: 1 },
   punto: { ...T.menor, fontSize: 13, lineHeight: 18, color: C.tx2 },
   puntoMarca: { fontFamily: F.semi, color: C.senal },
+  // Sin caja: raya roja a la izquierda, como el aviso de la lista en la web móvil.
   avisoFicha: {
-    borderRadius: R.s, paddingHorizontal: 8, paddingVertical: 4, marginTop: 10,
+    borderLeftWidth: 2, paddingLeft: 9, paddingVertical: 2, marginTop: 10,
   },
-  avisoFichaStop: { backgroundColor: C.alarmaT },
-  avisoFichaTxt: { ...T.menor, fontFamily: F.media, fontSize: 13, lineHeight: 19 },
+  avisoFichaStop: { borderLeftColor: C.alarma },
+  avisoFichaTxt: { ...T.menor, fontFamily: F.regular, fontSize: 13, lineHeight: 19, color: C.tx2 },
+  avisoFichaMarca: { fontFamily: F.negrita, color: C.alarma },
   avisoTxtStop: { color: C.alarma },
   avisoTxtWarn: { color: C.aviso },
   datoEtiqueta: { ...T.etiqueta, color: C.tx2, lineHeight: 16, marginBottom: 4 },
@@ -985,9 +1100,10 @@ const e = StyleSheet.create({
     flexDirection: 'row', alignItems: 'center', flexShrink: 0, gap: 12, paddingHorizontal: 16,
     paddingVertical: 10, backgroundColor: C.s1, borderBottomWidth: 1, borderBottomColor: C.bd,
   },
-  cabeceraEtiqueta: { ...T.menor, color: C.tx2, flex: 1, minWidth: 0 },
-  supra: { ...T.etiqueta, color: C.tx3, marginBottom: 5 },
-  modalTitulo: { ...T.ficha, color: C.tx, fontSize: 22, lineHeight: 29, marginBottom: 16 },
+  /* Ficha con las medidas de la web móvil (07/12/2026): rótulo de 12 px,
+     título de 19,5/22,4 y secciones de 15 px en negrita. */
+  cabeceraEtiqueta: { ...T.etiqueta, fontFamily: F.semi, fontSize: 12, lineHeight: 17, color: C.tx3, flex: 1, minWidth: 0 },
+  modalTitulo: { ...T.ficha, fontFamily: F.negrita, color: C.tx, fontSize: 19.5, lineHeight: 23, letterSpacing: -0.39, marginBottom: 12 },
   guardarOn: { backgroundColor: C.senalT },
   cerrar: {
     width: UI.tactil, height: UI.tactil, flexShrink: 0, alignItems: 'center', justifyContent: 'center',
@@ -995,7 +1111,7 @@ const e = StyleSheet.create({
   },
   cerrarTxt: { color: C.tx, fontSize: 18 },
   modalDesplazamiento: { flex: 1, minHeight: 0 },
-  modalCuerpo: { padding: 16, paddingBottom: 34 },
+  modalCuerpo: { paddingHorizontal: 16, paddingTop: 14, paddingBottom: 34 },
   proveedorNombre: { ...T.ficha, color: C.tx },
   patrocinioAviso: { ...T.menor, color: C.tx2, marginTop: 7 },
   estadoTexto: { ...T.menor, color: C.tx2 },
@@ -1009,17 +1125,23 @@ const e = StyleSheet.create({
   },
   metricaEtiqueta: { ...T.menor, fontFamily: F.media, color: C.tx2 },
   metricaValor: { ...T.cuerpo, color: C.tx, lineHeight: 21 },
+  // «Datos publicados» y «Características»: una caja por dato (web: .escaparate-dialogo-metricas).
+  metricas: { gap: 7, marginTop: 5 },
+  metrica: { borderWidth: 1, borderColor: C.bd, borderRadius: R.m, paddingHorizontal: 11, paddingVertical: 10 },
+  metricaDato: { ...T.menor, fontFamily: F.semi, fontSize: 14, lineHeight: 21, color: C.tx },
+  metricaRotulo: { ...T.menor, fontFamily: F.media, fontSize: 13, lineHeight: 18, color: C.tx3, marginTop: 5 },
   avisos: { backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd, borderRadius: R.l, padding: 14, marginTop: 14 },
   avisosTitulo: { ...T.etiqueta, color: C.tx3, marginBottom: 8 },
+  // Web: .escaparate-dialogo-avisos li (fondo ámbar suave, 9 × 11, esquina de 12, texto gris claro).
   avisoFila: {
-    borderRadius: R.s, backgroundColor: C.ton, paddingHorizontal: 10, paddingVertical: 8, marginTop: 6,
+    borderRadius: R.m, backgroundColor: C.avisoT, paddingHorizontal: 11, paddingVertical: 9, marginTop: 7,
   },
   avisoFilaStop: { backgroundColor: C.alarmaT },
   avisoFilaWarn: { backgroundColor: C.avisoT },
-  aviso: { ...T.menor, color: C.tx2 },
+  aviso: { ...T.menor, fontSize: 13.5, lineHeight: 21.5, color: C.tx2 },
   enlace: {
-    minHeight: 48, backgroundColor: C.ton, borderRadius: R.m, marginTop: 18,
-    alignItems: 'center', justifyContent: 'center', paddingHorizontal: 20,
+    minHeight: 48, backgroundColor: C.ton, borderRadius: R.m, marginTop: 16,
+    alignItems: 'center', justifyContent: 'center', paddingHorizontal: 16,
   },
   enlaceTxt: { fontFamily: F.semi, color: C.tx, fontSize: 15, lineHeight: 20 },
   enlaceSecundario: {
@@ -1031,39 +1153,41 @@ const e = StyleSheet.create({
   notaLegal: { ...T.menor, color: C.tx3, textAlign: 'center', marginTop: 16 },
   /* La ficha de la web final (04/11/2026): «Lo esencial» como tabla de dos
      columnas, avisos, «Antes de invertir», el pie con el botón y los plegables. */
-  seccionFicha: { ...T.seccion, color: C.tx, marginTop: 22, marginBottom: 6 },
-  esencial: { borderBottomWidth: 1, borderBottomColor: C.linea2 },
-  esencialFila: { flexDirection: 'row', gap: 14, paddingVertical: 11, borderTopWidth: 1, borderTopColor: C.linea2 },
-  esencialEtiqueta: { ...T.menor, color: C.tx3, width: '32%', flexShrink: 0 },
+  seccionFicha: { ...T.seccion, fontFamily: F.negrita, fontSize: 15, lineHeight: 20, letterSpacing: 0, color: C.tx, marginTop: 18, marginBottom: 10 },
+  esencial: { borderBottomWidth: 1, borderBottomColor: C.bd },
+  esencialFila: { flexDirection: 'row', gap: 12, paddingVertical: 10, borderTopWidth: 1, borderTopColor: C.bd },
+  esencialEtiqueta: { ...T.menor, fontFamily: F.media, fontSize: 13, lineHeight: 19, color: C.tx3, width: '32%', flexShrink: 0 },
   esencialDato: { flex: 1, minWidth: 0 },
   esencialValor: { ...T.menor, fontSize: 15, lineHeight: 22, color: C.tx },
-  esencialCifra: { fontFamily: F.semi },
+  esencialCifra: { fontFamily: F.semi, fontSize: 17, lineHeight: 23 },
   esencialNota: { ...T.menor, fontSize: 13, lineHeight: 19, color: C.tx2, marginTop: 4 },
-  imagenDetalle: { marginTop: 22 },
-  notaImagen: { ...T.menor, fontSize: 12, lineHeight: 17, color: C.tx3, marginTop: 8 },
+  imagenDetalle: { marginTop: 18 },
+  notaImagen: { ...T.menor, fontSize: 12, lineHeight: 17, color: C.tx3, marginTop: 6 },
   fichaPermanente: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 12 },
-  antesCaja: { backgroundColor: C.ton, borderRadius: R.l, padding: 14, marginTop: 16, gap: 6 },
-  antesTitulo: { ...T.ficha, fontSize: 17, lineHeight: 23, color: C.tx, marginBottom: 2 },
+  antesCaja: { backgroundColor: C.ton, borderRadius: R.m, paddingVertical: 12, paddingHorizontal: 16, marginTop: 18, gap: 2 },
+  antesTitulo: { ...T.ficha, fontFamily: F.negrita, fontSize: 15, lineHeight: 20, color: C.tx, marginBottom: 6 },
   antesFila: { flexDirection: 'row', gap: 8 },
-  antesMarca: { ...T.menor, color: C.tx3 },
-  antesTxt: { ...T.menor, color: C.tx2, flex: 1 },
-  pieDetalle: { marginTop: 18, paddingTop: 16, borderTopWidth: 1, borderTopColor: C.bd },
-  pieDetalleTxt: { ...T.menor, fontSize: 15, lineHeight: 22, color: C.tx2 },
-  plegables: { marginTop: 18, gap: 10 },
-  plegable: { borderWidth: 1, borderColor: C.bd, borderRadius: R.l, overflow: 'hidden' },
-  plegableBoton: { minHeight: UI.tactil, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 14, paddingVertical: 12 },
-  plegableTit: { ...T.cuerpoFte, fontFamily: F.semi, fontSize: 15, lineHeight: 21, color: C.tx, flex: 1 },
-  plegableDetalle: { fontFamily: F.regular, color: C.tx3 },
+  antesMarca: { ...T.menor, fontSize: 13.5, lineHeight: 21.5, color: C.tx3 },
+  antesTxt: { ...T.menor, fontSize: 13.5, lineHeight: 21.5, color: C.tx2, flex: 1 },
+  pieDetalle: { marginTop: 20, paddingTop: 14, borderTopWidth: 1, borderTopColor: C.bd },
+  pieDetalleTxt: { ...T.menor, fontSize: 14, lineHeight: 21, color: C.tx2 },
+  // Plegables de la web: borde fino, esquina de 12, título de 14 px en gris claro y «+» verde.
+  plegables: { marginTop: 14, gap: 14 },
+  plegable: { borderWidth: 1, borderColor: C.bd, borderRadius: R.m, overflow: 'hidden' },
+  plegableBoton: { minHeight: UI.tactil, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 13, paddingVertical: 10 },
+  plegableTit: { ...T.cuerpoFte, fontFamily: F.semi, fontSize: 14, lineHeight: 20, color: C.tx2, flex: 1 },
+  plegableDetalle: { fontFamily: F.regular, fontSize: 12, color: C.tx3 },
   plegableSigno: { fontFamily: F.semi, fontSize: 20, lineHeight: 22, color: C.senal },
-  plegableCuerpo: { paddingHorizontal: 14, paddingBottom: 14 },
+  plegableCuerpo: { paddingHorizontal: 13, paddingBottom: 13 },
   subtituloPlegable: { ...T.etiqueta, color: C.tx3, marginTop: 14, marginBottom: 8 },
   transparencia: { marginTop: 2 },
-  comprobacion: { flexDirection: 'row', gap: 10, paddingVertical: 12, borderBottomWidth: 1, borderBottomColor: C.bd },
-  comprobacionMarca: { width: 20, fontFamily: F.semi, fontSize: 16, lineHeight: 22, textAlign: 'center' },
-  comprobacionSi: { color: C.senal },
-  comprobacionNo: { color: C.alarma },
-  comprobacionTit: { ...T.cuerpoFte, fontFamily: F.semi, fontSize: 15, lineHeight: 21, color: C.tx },
-  comprobacionMotivo: { ...T.menor, color: C.tx2, marginTop: 3 },
+  // Cada comprobación en su caja, con la marca en un círculo (web: .escaparate-comprobaciones li).
+  comprobacion: { flexDirection: 'row', gap: 8, paddingHorizontal: 11, paddingVertical: 10, marginTop: 8, borderWidth: 1, borderColor: C.bd, borderRadius: R.m },
+  comprobacionMarca: { width: 24, height: 24, borderRadius: 12, overflow: 'hidden', fontFamily: F.negrita, fontSize: 14, lineHeight: 24, textAlign: 'center' },
+  comprobacionSi: { color: C.senal, backgroundColor: C.senalT },
+  comprobacionNo: { color: C.aviso, backgroundColor: C.avisoT },
+  comprobacionTit: { ...T.cuerpoFte, fontFamily: F.negrita, fontSize: 14, lineHeight: 19, color: C.tx },
+  comprobacionMotivo: { ...T.menor, fontSize: 13, lineHeight: 19.5, color: C.tx2, marginTop: 3 },
   comprobacionDato: { fontFamily: F.semi, color: C.tx },
   /* Enlace y fecha en la misma fila si caben: sin huecos de 44 px apilados. */
   comprobacionFuente: { marginTop: 2, flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: 10 },

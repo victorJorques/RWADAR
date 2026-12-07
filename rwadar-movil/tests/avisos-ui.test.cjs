@@ -930,7 +930,7 @@ test('App: solo con el interruptor se observan las novedades y se pinta la campa
 test('App: tocar una notificación lleva a inicio, a ofertas nuevas o a la Academy, y espera a la cuenta', () => {
   const crear = new Function('destinoAvisoPendiente', 'cargando', 'usuarioAdmitido', 'setters', 'avisosCampana', 'campana',
     `const { setAbierta, setOfertaAbierta, setExplicando, setPrivacidad, setLeccion, setPestana, setOrdenOfertas,
-      setGrupoOfertas, setTipoOferta, setProveedorOferta, setGrupoProveedorAbierto, setBusquedaOfertas, setVistaBuscar,
+      setGrupoOfertas, setCategoriaOferta, setProveedorOferta, setGrupoProveedorAbierto, setBusquedaOfertas, setVistaBuscar,
       setDestinoAvisoPendiente, setBajaNotificacion } = setters; return (${efectoApp('destinoAvisoPendiente || cargando')});`);
   function ejecutar(destino, { cargando = false, usuario = UID } = {}) {
     const cambios = {}, recargas = [], aperturas = [];

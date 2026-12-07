@@ -41,7 +41,11 @@ import Explicador from './componentes/Explicador';
 import FichaPropia from './componentes/FichaPropia';
 import Compartir, { ORIGEN_WEB as ORIGEN_COMPARTIR } from './componentes/Compartir';
 import Colaboradoras from './componentes/Colaboradoras';
-import { fichaPropia } from './lib/destacadas';
+import { fichaPropia, ofertaDestacada } from './lib/destacadas';
+import {
+  CabeceraColeccionOfertas, CategoriasOferta, IntroOfertas, NotaDestacada, OrdenOfertas, SinOfertas, TituloBloqueOfertas,
+  categoriasDeOfertas,
+} from './componentes/OfertasMandos';
 import Academy from './componentes/Academy';
 import Inicio from './componentes/Inicio';
 import Cuenta from './componentes/Cuenta';
@@ -178,10 +182,10 @@ export default function App() {
   // Orden de Ofertas, como el selector de la web: «aldia» o «nuevas».
   // Por defecto, las más nuevas primero (26/11/2026, como la web).
   const [ordenOfertas, setOrdenOfertas] = useState('nuevas');
-  const [tipoOferta, setTipoOferta] = useState('');
+  // Categoría elegida en las pastillas de Ofertas («» = Todas), como #emiFiltros de la web (07/12/2026).
+  const [categoriaOferta, setCategoriaOferta] = useState('');
   const [proveedorOferta, setProveedorOferta] = useState('');
   const [grupoProveedorAbierto, setGrupoProveedorAbierto] = useState('');
-  const [filtrosOfertasAbiertos, setFiltrosOfertasAbiertos] = useState(false);
   const [criteriosOfertasAbiertos, setCriteriosOfertasAbiertos] = useState(false);
   const [abierta, setAbierta] = useState(null);
   const [ofertaAbierta, setOfertaAbiertaBase] = useState(null);
@@ -486,7 +490,7 @@ export default function App() {
       // Ofertas nuevas: «Más nuevas primero», sin filtros, como «Ver todas las ofertas nuevas».
       if (tipo === 'ofertas') {
         setOrdenOfertas('nuevas'); setGrupoOfertas('principales');
-        setTipoOferta(''); setProveedorOferta(''); setGrupoProveedorAbierto(''); setBusquedaOfertas('');
+        setCategoriaOferta(''); setProveedorOferta(''); setGrupoProveedorAbierto(''); setBusquedaOfertas('');
       }
       setVistaBuscar('ofertas'); setPestana('buscar');
     } else {
@@ -595,19 +599,26 @@ export default function App() {
   const proveedoresOferta = useMemo(() => proveedoresDeOfertas(
     ofertasDelGrupo
   ), [ofertasDelGrupo]);
-  const ofertasVisibles = useMemo(() => {
+  /* La categoría, el país y la búsqueda valen igual para la lista y para la
+     oferta destacada de arriba (07/12/2026, como la web). */
+  const pasaFiltrosOferta = useCallback((oferta) => {
     const q = busquedaOfertas.trim().toLocaleLowerCase('es');
+    if (categoriaOferta && oferta.categoria !== categoriaOferta) return false;
+    if (pais.solo && !accesibleEnPais(oferta, pais.codigo)) return false;
+    // El ejemplo del buscador en inglés es «Switzerland»: se busca también
+    // por el país y la categoría en inglés (prueba en móvil, 04/11/2026).
+    return !q || textoBusquedaOferta(oferta).includes(q) ||
+      [paisInglesOferta(oferta), traducir(oferta.categoria, 'en')].join(' ').toLocaleLowerCase('es').includes(q);
+  }, [busquedaOfertas, categoriaOferta, pais.solo, pais.codigo]);
+  const ofertasVisibles = useMemo(() => {
     const lista = ordenarOfertasLectura(ofertasDelGrupo.filter((oferta) => {
-      if (tipoOferta && oferta.tipo !== tipoOferta) return false;
       if (proveedorOferta && oferta.plataformaSlug !== proveedorOferta) return false;
-      if (pais.solo && !accesibleEnPais(oferta, pais.codigo)) return false;
-      // El ejemplo del buscador en inglés es «Switzerland»: se busca también
-      // por el país y la categoría en inglés (prueba en móvil, 04/11/2026).
-      return !q || textoBusquedaOferta(oferta).includes(q) ||
-        [paisInglesOferta(oferta), traducir(oferta.categoria, 'en')].join(' ').toLocaleLowerCase('es').includes(q);
+      return pasaFiltrosOferta(oferta);
     }));
     return ordenOfertas === 'nuevas' ? ordenarMasNuevas(lista) : lista;
-  }, [ofertasDelGrupo, busquedaOfertas, tipoOferta, proveedorOferta, ordenOfertas, pais.version]);
+  }, [ofertasDelGrupo, pasaFiltrosOferta, proveedorOferta, ordenOfertas, pais.version]);
+  // Las pastillas de categoría salen de todo el catálogo: no cambian al pasar de Principales a Reventa.
+  const categoriasOferta = useMemo(() => categoriasDeOfertas(todasOfertas), [todasOfertas]);
   const columnasOfertas = anchoPantalla >= 1120 ? 3 : anchoPantalla >= 720 ? 2 : 1;
   /* La fecha de la revisión más reciente entre las plataformas, como ultimaRevision() de la web. */
   const ultimaRevisionPlataformas = useMemo(() => {
@@ -620,9 +631,15 @@ export default function App() {
   const separacionOfertas = 12;
   const anchoCeldaOferta = (anchoPantalla - (UI.margen * 2)
     - (separacionOfertas * (columnasOfertas - 1))) / columnasOfertas;
-  const filtrosOfertasActivos = Number(!!tipoOferta) + Number(!!proveedorOferta);
-  const hayRestriccionesOfertas = !!(busquedaOfertas || tipoOferta || proveedorOferta);
+  const hayRestriccionesOfertas = !!(busquedaOfertas || categoriaOferta || proveedorOferta);
   const catalogoCaducado = fechaCatalogo?.caducado === true;
+  /* «Destacada», encima de la lista en las tres colecciones, como la web
+     (destacadaOfertasHtml): solo si sigue en el catálogo y en plazo
+     (lib/destacadas.js) y pasa la categoría, el país y la búsqueda. */
+  const destacadaOfertas = useMemo(() => {
+    const oferta = grupoProveedorAbierto ? null : ofertaDestacada(todasOfertas, { catalogoCaducado });
+    return oferta && pasaFiltrosOferta(oferta) ? oferta : null;
+  }, [todasOfertas, catalogoCaducado, grupoProveedorAbierto, pasaFiltrosOferta]);
   /* En el móvil, como en la web: filas sueltas, sin grupos por proveedor, y
      arriba la Selección RWAdar (las que pasan las cinco comprobaciones de
      transparencia; falla cerrado). Con dos o tres columnas siguen los grupos. */
@@ -645,7 +662,6 @@ export default function App() {
     setGrupoOfertas(grupo);
     setGrupoProveedorAbierto('');
     setProveedorOferta('');
-    if (grupo !== 'principales') setTipoOferta('');
   };
 
   const seguidas = useMemo(() => radar.filter((p) => sigo.includes(p.slug)), [radar, sigo]);
@@ -773,7 +789,7 @@ export default function App() {
       // Sin los filtros ni la búsqueda de antes, para que se vean todas las nuevas.
       if (destino === 'ofertas-nuevas') {
         setOrdenOfertas('nuevas'); setGrupoOfertas('principales');
-        setTipoOferta(''); setProveedorOferta(''); setGrupoProveedorAbierto(''); setBusquedaOfertas('');
+        setCategoriaOferta(''); setProveedorOferta(''); setGrupoProveedorAbierto(''); setBusquedaOfertas('');
       }
       setVistaBuscar(destino === 'ofertas' || destino === 'ofertas-nuevas' ? 'ofertas' : 'empresas');
       setPestana('buscar');
@@ -1063,7 +1079,7 @@ export default function App() {
             <FlatList
               key={`ofertas-${columnasOfertas}-${grupoOfertas}-${grupoProveedorAbierto || 'lista'}`}
               data={filasOfertas}
-              extraData={pais.version}
+              extraData={`${pais.version}:${guardadas.join('|')}`}
               keyExtractor={(fila) => fila.slug}
               numColumns={columnasOfertas}
               columnWrapperStyle={columnasOfertas > 1 ? e.filaOfertas : null}
@@ -1071,8 +1087,51 @@ export default function App() {
               keyboardShouldPersistTaps="handled"
               refreshControl={<RefreshControl refreshing={refrescando} onRefresh={refrescar} tintColor={C.senal} />}
               ListHeaderComponent={
+                /* 07/12/2026 · Víctor: «usa la versión de mi iPhone y pon todas las
+                   versiones móviles como está». La cabecera sigue el orden de la
+                   web móvil (#emisiones): la línea de entrada, «Ordenar por» en
+                   desplegable con «¿Cómo ordenamos?», el buscador, tu país y
+                   «Solo las disponibles en tu país», Principales/Reventa/Próximas,
+                   las categorías, el aviso y la oferta destacada. Los mandos
+                   nuevos están en componentes/OfertasMandos.js. El mapa de la
+                   web no está en la app, así que el buscador ocupa toda la fila;
+                   y «Filtros ↓» (tipo y proveedor) desaparece, como en la web. */
                 <View style={e.panelOfertasCompacto}>
+                  <IntroOfertas />
                   {avisoCatalogo}
+                  <OrdenOfertas orden={ordenOfertas}
+                    onCambiar={(valor) => { tacto.eleccion(); setOrdenOfertas(valor); }}
+                    criteriosAbiertos={criteriosOfertasAbiertos}
+                    onAlternarCriterios={() => setCriteriosOfertasAbiertos(actual => !actual)}
+                    explicacion={ordenOfertas === 'nuevas'
+                      ? 'Primero, las que hemos añadido al radar más recientemente. El orden no depende de pagos ni de rentabilidades.'
+                      : filasOfertas[0]?.seleccion
+                      ? 'Arriba, la Selección RWAdar: las que pasan las 5 comprobaciones de transparencia. Después, las referencias con cifras comprobables y luego las pendientes o con conflicto. El orden no depende de pagos ni de rentabilidades.'
+                      : 'Primero, las referencias con cifras comprobables y luego las pendientes o con conflicto. El orden no depende de pagos ni de rentabilidades.'} />
+                  <View style={[e.busquedaFila, e.busquedaFilaOfertas]}>
+                    <Icono nombre="buscar" color={C.senal} tamano={18} />
+                    <TextInput
+                      style={e.buscador}
+                      placeholder="Ej.: Spiko, Suiza…"
+                      placeholderTextColor={C.tx3}
+                      value={busquedaOfertas}
+                      onChangeText={setBusquedaOfertas}
+                      returnKeyType="search"
+                      accessibilityLabel="Buscar por oferta, empresa, país o activo"
+                    />
+                    {busquedaOfertas || proveedorOferta ? (
+                      <Pressable
+                        onPress={() => { setBusquedaOfertas(''); setProveedorOferta(''); setGrupoProveedorAbierto(''); }}
+                        style={({ pressed }) => [e.limpiar, pressed && e.pulsadoSuave]}
+                        accessibilityRole="button"
+                        accessibilityLabel="Limpiar búsqueda y filtros de ofertas"
+                        hitSlop={8}
+                      >
+                        <Text style={e.limpiarTxt}>✕</Text>
+                      </Pressable>
+                    ) : null}
+                  </View>
+                  <SelectorPais pais={pais} pildoras />
                   <View style={e.selectorOfertas} accessibilityRole="tablist"
                     accessibilityLabel="Seleccionar grupo de ofertas">
                     <SegmentoOferta texto={`Principales ${ofertas.length}`} activo={grupoOfertas === 'principales'}
@@ -1084,7 +1143,7 @@ export default function App() {
                   </View>
                   {grupoProveedorAbierto ? (
                     <View>
-                      <Text style={e.resultadoCompacto}>Referencias de {proveedoresOferta.find(p => p.slug === grupoProveedorAbierto)?.nombre || 'este proveedor'}. La búsqueda se aplica a este grupo.</Text>
+                      <Text style={e.resultadoCompacto}>Referencias de {proveedoresOferta.find(proveedor => proveedor.slug === grupoProveedorAbierto)?.nombre || 'este proveedor'}. La búsqueda se aplica a este grupo.</Text>
                       <Pressable onPress={() => { setProveedorOferta(''); setGrupoProveedorAbierto(''); }}
                         style={({pressed}) => [e.botonBorde, pressed && e.pulsadoSuave]}
                         accessibilityRole="button" accessibilityLabel="Volver a la colección completa de ofertas">
@@ -1092,116 +1151,35 @@ export default function App() {
                       </Pressable>
                     </View>
                   ) : null}
-                  <View style={e.panelBusquedaOfertas}>
-                    <View style={[e.busquedaFila, e.busquedaFilaOfertas]}>
-                      <Icono nombre="buscar" color={C.tx2} tamano={23} />
-                      <TextInput
-                        style={e.buscador}
-                        placeholder="Ej.: Spiko, Suiza…"
-                        placeholderTextColor={C.tx3}
-                        value={busquedaOfertas}
-                        onChangeText={setBusquedaOfertas}
-                        returnKeyType="search"
-                        accessibilityLabel="Buscar por oferta, empresa, país o activo"
-                      />
-                      {hayRestriccionesOfertas ? (
-                        <Pressable
-                          onPress={() => { setBusquedaOfertas(''); setTipoOferta(''); setProveedorOferta(''); setGrupoProveedorAbierto(''); }}
-                          style={({ pressed }) => [e.limpiar, pressed && e.pulsadoSuave]}
-                          accessibilityRole="button"
-                          accessibilityLabel="Limpiar búsqueda y filtros de ofertas"
-                          hitSlop={8}
-                        >
-                          <Text style={e.limpiarTxt}>✕</Text>
-                        </Pressable>
-                      ) : null}
-                    </View>
-                    <View style={e.barraFiltrosOfertas}>
-                      <Pressable onPress={() => setCriteriosOfertasAbiertos(actual => !actual)}
-                        style={({ pressed }) => [e.criteriosOrden, pressed && e.b3Pulsado]}
-                        accessibilityRole="button" accessibilityLabel="¿Cómo ordenamos?"
-                        accessibilityState={{ expanded: criteriosOfertasAbiertos }}>
-                        <Text style={e.b3Txt}>¿Cómo ordenamos? {criteriosOfertasAbiertos ? '−' : '+'}</Text>
-                      </Pressable>
-                      <Pressable
-                        onPress={() => setFiltrosOfertasAbiertos((abiertos) => !abiertos)}
-                        style={({ pressed }) => [e.botonFiltrosOfertas, filtrosOfertasAbiertos && e.botonFiltrosOfertasOn,
-                          pressed && e.pulsadoSuave]}
-                        accessibilityRole="button"
-                        accessibilityState={{ expanded: filtrosOfertasAbiertos }}
-                        accessibilityLabel={`Filtros adicionales${filtrosOfertasActivos ? `, ${filtrosOfertasActivos} activos` : ''}`}
-                      >
-                        <Text style={[e.botonFiltrosOfertasTxt, filtrosOfertasAbiertos && e.botonFiltrosOfertasTxtOn]}>
-                          Filtros{filtrosOfertasActivos ? ` · ${filtrosOfertasActivos}` : ''} {filtrosOfertasAbiertos ? '↑' : '↓'}
-                        </Text>
-                      </Pressable>
-                    </View>
-                    {/* Ordenar por, como el selector de la web. La diana de cada chip
-                        mide 48 px; el chip se ve de 36, como los demás. */}
-                    <View style={e.ordenOfertas} accessibilityRole="radiogroup" accessibilityLabel="Ordenar por">
-                      <Text style={e.ordenOfertasEtiqueta}>Ordenar por</Text>
-                      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={e.ordenOfertasChips}>
-                        {[['nuevas', 'Más nuevas primero'], ['aldia', 'Las más al día primero']].map(([valor, texto]) => (
-                          <Pressable key={valor} onPress={() => { tacto.eleccion(); setOrdenOfertas(valor); }} style={e.chipOrden}
-                            accessibilityRole="radio" accessibilityState={{ checked: ordenOfertas === valor }} accessibilityLabel={texto}>
-                            {({ pressed }) => (
-                              <View style={[e.chip, e.chipOrdenCara, ordenOfertas === valor && e.chipOn, pressed && e.pulsado]}>
-                                <Text style={[e.chipTxt, ordenOfertas === valor && e.chipTxtOn]} numberOfLines={1}>{texto}</Text>
-                              </View>
-                            )}
-                          </Pressable>
-                        ))}
-                      </ScrollView>
-                    </View>
-                    <SelectorPais pais={pais} />
-                    {/* La frase de la Selección, solo cuando la lista la lleva arriba. */}
-                    {criteriosOfertasAbiertos ? <Text style={e.resultadoCompacto}>{ordenOfertas === 'nuevas'
-                      ? 'Primero, las que hemos añadido al radar más recientemente. El orden no depende de pagos ni de rentabilidades.'
-                      : filasOfertas[0]?.seleccion
-                      ? 'Arriba, la Selección RWAdar: las que pasan las 5 comprobaciones de transparencia. Después, las referencias con cifras comprobables y luego las pendientes o con conflicto. El orden no depende de pagos ni de rentabilidades.'
-                      : 'Primero, las referencias con cifras comprobables y luego las pendientes o con conflicto. El orden no depende de pagos ni de rentabilidades.'}</Text> : null}
-                    <Text style={e.resultadoCompacto} accessibilityLiveRegion="polite">
-                      {ofertasVisibles.length} de {ofertasDelGrupo.length} {ofertasDelGrupo.length === 1 ? 'ficha' : 'fichas'} · {todasOfertas.length} en el catálogo
+                  <CategoriasOferta categorias={categoriasOferta} elegida={categoriaOferta}
+                    onElegir={(valor) => { tacto.eleccion(); setCategoriaOferta(valor); }} />
+                  {/* Con una categoría o una búsqueda, cuántas quedan («12 de 32 principales»). */}
+                  {categoriaOferta || busquedaOfertas.trim() ? (
+                    <Text style={e.recuentoOfertas} accessibilityLiveRegion="polite">
+                      {`${ofertasVisibles.length} de ${ofertasDelGrupo.length} ${grupoOfertas === 'secundario' ? 'en reventa'
+                        : grupoOfertas === 'en_camino' ? 'próximas' : 'principales'}`}
                     </Text>
-                    {/* Un solo aviso para todo el grupo, en vez de repetirlo en cada tarjeta. */}
-                    <Text style={e.resultadoCompacto}>{grupoOfertas === 'secundario'
-                      ? 'Ofertas de reventa entre inversores, tal como aparecen en su fuente. No confirman el precio de hoy, que se pueda comprar o vender ni que sigan disponibles.'
-                      : grupoOfertas === 'en_camino'
-                        ? 'Ofertas anunciadas en su fuente. No confirman que vayan a abrir, cuándo lo harán ni que puedas invertir.'
-                        : 'No es una recomendación de inversión · RWAdar no recibe dinero de las inversiones.'}</Text>
-                  </View>
-                  {filtrosOfertasAbiertos ? (
-                    <View style={e.filtrosOfertasDesplegados}>
-                      {grupoOfertas === 'principales' ? (
-                        <View>
-                          <Text style={e.filtroGrupoEtiqueta}>Tipo de oferta principal</Text>
-                          <ScrollView horizontal showsHorizontalScrollIndicator={false}
-                            style={e.chipsOfertas} contentContainerStyle={e.chipsContenidoCompacto}>
-                            <Chip texto="Cualquier tipo" activo={!tipoOferta}
-                              onPress={() => { tacto.eleccion(); setTipoOferta(''); }} />
-                            <Chip texto={`Rendimiento ${ofertas.filter((o) => o.tipo === 'rendimiento').length}`}
-                              activo={tipoOferta === 'rendimiento'}
-                              onPress={() => { tacto.eleccion(); setTipoOferta(tipoOferta === 'rendimiento' ? '' : 'rendimiento'); }} />
-                            <Chip texto={`Valor ${ofertas.filter((o) => o.tipo === 'valor').length}`}
-                              activo={tipoOferta === 'valor'}
-                              onPress={() => { tacto.eleccion(); setTipoOferta(tipoOferta === 'valor' ? '' : 'valor'); }} />
-                          </ScrollView>
-                        </View>
-                      ) : null}
-                      <Text style={e.filtroGrupoEtiqueta}>Proveedor</Text>
-                      <ScrollView horizontal showsHorizontalScrollIndicator={false}
-                        style={e.chipsOfertas} contentContainerStyle={e.chipsContenidoCompacto}>
-                        <Chip texto="Todos" activo={!proveedorOferta}
-                          onPress={() => { tacto.eleccion(); setProveedorOferta(''); setGrupoProveedorAbierto(''); }} />
-                        {proveedoresOferta.map((proveedor) => (
-                          <Chip key={proveedor.slug} texto={proveedor.nombre} activo={proveedorOferta === proveedor.slug}
-                            onPress={() => {
-                              tacto.eleccion();
-                              setGrupoProveedorAbierto('');
-                              setProveedorOferta(proveedorOferta === proveedor.slug ? '' : proveedor.slug);
-                            }} />
-                        ))}
-                      </ScrollView>
+                  ) : null}
+                  <Text style={e.notaOfertas}>No es una recomendación de inversión · RWAdar no recibe dinero de las inversiones.</Text>
+                  {destacadaOfertas ? (
+                    <View>
+                      <TituloBloqueOfertas tipo="destacada" />
+                      <FichaOferta oferta={destacadaOfertas} catalogoCaducado={catalogoCaducado}
+                        nueva={esNueva(destacadaOfertas, { catalogoCaducado })}
+                        guardada={guardadas.includes(destacadaOfertas.slug)} onGuardar={() => alternarGuardada(destacadaOfertas)}
+                        onAbrir={() => { tacto.abrir(); setOfertaAbierta(destacadaOfertas); }} />
+                      <NotaDestacada onAbrirEnlace={abrirEnlace} />
+                    </View>
+                  ) : null}
+                  {/* Reventa y Próximas: su nombre, cuántas se ven y un solo aviso
+                      para todo el grupo, en vez de repetirlo en cada tarjeta. */}
+                  {grupoOfertas !== 'principales' ? (
+                    <View style={e.coleccionOfertas}>
+                      <CabeceraColeccionOfertas titulo={grupoOfertas === 'secundario' ? 'Reventa entre inversores' : 'Próximas ofertas'}
+                        visibles={ofertasVisibles.length} total={ofertasDelGrupo.length} />
+                      <Text style={e.coleccionOfertasTxt}>{grupoOfertas === 'secundario'
+                        ? 'Ofertas de reventa entre inversores, tal como aparecen en su fuente. No confirman el precio de hoy, que se pueda comprar o vender ni que sigan disponibles.'
+                        : 'Ofertas anunciadas en su fuente. No confirman que vayan a abrir, cuándo lo harán ni que puedas invertir.'}</Text>
                     </View>
                   ) : null}
                 </View>
@@ -1209,27 +1187,23 @@ export default function App() {
               renderItem={({ item }) => (
                 <View style={{ width: columnasOfertas > 1 ? anchoCeldaOferta : '100%' }}>
                   {item.tipo === 'cabecera' ? (
-                    <View style={e.bloqueOfertasCab} accessibilityRole="header">
-                      {item.seleccion ? <>
-                        {/* «No es una recomendación…» va una vez encima de la lista (05/11/2026). */}
-                        <Text style={e.bloqueOfertasTit}><Text style={e.bloqueOfertasMarca}>Selección RWAdar</Text> · pasan nuestras 5 comprobaciones</Text>
-                      </> : <Text style={e.bloqueOfertasTit}>Otras ofertas principales</Text>}
-                    </View>
+                    /* «No es una recomendación…» va una vez encima de la lista (05/11/2026). */
+                    <TituloBloqueOfertas tipo={item.seleccion ? 'seleccion' : 'resto'} />
                   ) : item.tipo === 'grupo'
                     ? <FichaGrupoOfertas grupo={item} onAbrir={() => {
                       tacto.abrir(); setProveedorOferta(item.proveedorSlug); setGrupoProveedorAbierto(item.proveedorSlug);
                     }} />
                     : <FichaOferta oferta={item.oferta} plataforma={radar.find(p => p.slug === item.oferta.plataformaSlug)}
                       catalogoCaducado={catalogoCaducado} nueva={esNueva(item.oferta, { catalogoCaducado })}
+                      guardada={guardadas.includes(item.oferta.slug)} onGuardar={() => alternarGuardada(item.oferta)}
                       onAbrir={() => { tacto.abrir(); setOfertaAbierta(item.oferta); }} />}
                 </View>
               )}
               ListEmptyComponent={
-                <EstadoVacioResultados
-                  texto={todasOfertas.length ? 'No hay ofertas que coincidan con esos filtros.'
-                    : 'No hay un catálogo de ofertas vigente disponible. Desliza hacia abajo para reintentar.'}
-                  sePuedeLimpiar={todasOfertas.length > 0 && !!(busquedaOfertas || tipoOferta || proveedorOferta)}
-                  onLimpiar={() => { setBusquedaOfertas(''); setTipoOferta(''); setProveedorOferta(''); setGrupoProveedorAbierto(''); }}
+                <SinOfertas
+                  busqueda={todasOfertas.length ? busquedaOfertas : ''}
+                  texto={todasOfertas.length ? '' : 'No hay un catálogo de ofertas vigente disponible. Desliza hacia abajo para reintentar.'}
+                  onBorrarBusqueda={() => setBusquedaOfertas('')}
                 />
               }
               ListFooterComponent={<View>
@@ -2460,9 +2434,6 @@ function Detalle({ p, sigue, onCerrar, onSeguir, deshabilitado }) {
 }
 
 const e = StyleSheet.create({
-  criteriosOrden: { minHeight: UI.tactil, flexDirection: 'row', alignItems: 'center', borderRadius: R.m, paddingHorizontal: 8, marginLeft: -8 },
-  b3Txt: { fontFamily: F.semi, fontSize: 15, lineHeight: 20, color: C.senal },
-  b3Pulsado: { backgroundColor: C.senalT },
   pantalla: { flex: 1, backgroundColor: C.noche },
   centro: { alignItems: 'center', justifyContent: 'center' },
   cargandoTxt: { ...T.cuerpo, marginTop: 14, color: C.tx2 },
@@ -2579,43 +2550,30 @@ const e = StyleSheet.create({
   platChipTotalOn: { color: C.s3 },
   platCuenta: { ...T.menor, fontSize: 13.5, lineHeight: 19, color: C.tx2, marginBottom: 12 },
   platCuentaCifra: { fontFamily: F.negrita, color: C.senal },
-  bloqueOfertasCab: { paddingTop: 14, paddingBottom: 6 },
-  bloqueOfertasTit: { ...T.cuerpoFte, fontFamily: F.semi, fontSize: 15, lineHeight: 21, color: C.tx },
-  bloqueOfertasMarca: { color: C.senal },
   notaImagenes: { ...T.menor, fontSize: 12, lineHeight: 17, color: C.tx3, marginTop: 12, marginBottom: 8 },
-  panelOfertasCompacto: { marginBottom: 12 },
+  panelOfertasCompacto: { marginBottom: 0 },
+  /* Ofertas con las medidas de la web móvil (07/12/2026): el segmento va
+     debajo del país, con 6 px de aire, y sus botones con esquina de 10. */
   selectorOfertas: {
     minHeight: UI.tactil + 6, flexDirection: 'row', gap: 2, padding: 3,
-    backgroundColor: C.ton, borderRadius: R.m,
+    backgroundColor: C.ton, borderRadius: R.m, marginTop: 6,
   },
   segmentoOferta: {
     flex: 1, minHeight: UI.tactil, alignItems: 'center', justifyContent: 'center',
-    borderRadius: R.s, paddingHorizontal: 7,
+    borderRadius: 10, paddingHorizontal: 7,
   },
   segmentoOfertaOn: { backgroundColor: C.s3 },
   segmentoOfertaTxt: { ...T.menor, fontSize: 13, lineHeight: 18, fontFamily: F.media, color: C.tx2, textAlign: 'center' },
   segmentoOfertaTxtOn: { color: C.tx, fontFamily: F.semi },
-  panelBusquedaOfertas: { marginTop: 10 },
-  busquedaFilaOfertas: { minHeight: 48 },
-  barraFiltrosOfertas: {
-    minHeight: 44, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 4,
-  },
+  // El buscador de Ofertas: lupa verde de 18 px y 12 px de margen, como #emiBuscar.
+  busquedaFilaOfertas: { minHeight: 48, marginTop: 6, paddingHorizontal: 12, gap: 9 },
   resultadoCompacto: { ...T.menor, fontSize: 13, lineHeight: 19, color: C.tx3, marginTop: 6 },
-  botonFiltrosOfertas: {
-    minHeight: UI.tactil, justifyContent: 'center', borderRadius: R.p,
-    backgroundColor: C.ton, paddingHorizontal: 14,
-  },
-  botonFiltrosOfertasOn: { backgroundColor: C.tx },
-  botonFiltrosOfertasTxt: { ...T.menor, fontSize: 13, lineHeight: 18, fontFamily: F.semi, color: C.tx2 },
-  botonFiltrosOfertasTxtOn: { color: C.s0 },
-  filtrosOfertasDesplegados: { marginTop: 8, paddingTop: 4 },
-  filtroGrupoEtiqueta: { ...T.etiqueta, color: C.tx3, marginTop: 4, marginBottom: 2 },
-  chipsOfertas: { maxHeight: 50 },
-  chipsContenidoCompacto: { paddingTop: 1, paddingBottom: 1 },
-  ordenOfertas: { marginTop: 4 },
-  ordenOfertasEtiqueta: { ...T.etiqueta, color: C.tx3, marginBottom: 2 },
-  ordenOfertasChips: { maxHeight: 50 },
-  chipOrden: { minHeight: UI.tactil, justifyContent: 'center', marginRight: 8 },
+  // «12 de 32 principales» (.catalogo-recuento) y el aviso de la lista (.catalogo-nota-movil).
+  recuentoOfertas: { ...T.menor, fontFamily: F.semi, fontSize: 13, lineHeight: 18, color: C.senal, marginTop: 8 },
+  notaOfertas: { ...T.menor, fontSize: 12, lineHeight: 17, color: C.tx3, marginTop: 6 },
+  // Reventa y Próximas: el aviso del grupo, con la raya de debajo (.catalogo-referencias > p).
+  coleccionOfertas: { borderBottomWidth: 1, borderBottomColor: C.bd, paddingBottom: 8 },
+  coleccionOfertasTxt: { ...T.menor, fontSize: 12, lineHeight: 17.5, color: C.tx3 },
   chipDiana: { minHeight: UI.tactil, minWidth: UI.tactil, justifyContent: 'center', marginRight: 8 },
   chipOrdenCara: { marginRight: 0, justifyContent: 'center' },
 
