@@ -61,6 +61,7 @@ function radar({ ancho = 390, alto = 844, fontScale = 1, efectos = false, react 
     'react-native': nativo,
     'react-native-svg': { __esModule: true, ...Object.fromEntries(['default', 'Circle', 'Defs', 'G', 'Line', 'Path', 'RadialGradient', 'Stop', 'Text'].map((x) => [x, 'Svg' + x])) },
     '../lib/tema': tema, '../lib/verificacion-local': { etiquetaEstadoVerificacionLocal: () => 'Sin comprobar' },
+    '../lib/altas-plataformas-contenido': cargar('lib/altas-plataformas-contenido.js', {}),
   });
   return { ...r, estilos, giro };
 }
@@ -315,19 +316,20 @@ test('las dianas de la portada caen sobre su punto y cada toque abre su platafor
       let abierta;
       const arbol = ui.default({ datos: DATOS, portada: true, compacta, onAbrir: (p) => { abierta = p; }, onFiltrar() {} });
       const dianas = nodos(arbol).filter((n) => n.type === 'Pressable' && n.props.style?.[0] === ui.estilos.diana);
-      assert.equal(dianas.length, DATOS.length);
+      // Una diana por punto dibujado (07/12/2026: se dibujan los que caben sin pisarse, como en la web).
+      const puntos = ui.puntosRadarVisibles(DATOS);
+      assert.equal(dianas.length, puntos.length);
       const lado = todos.find((n) => n.type === 'Svgdefault').props.width;
       const k = lado / 254;
-      const puntos = ui.puntosRadar(DATOS);
       dianas.forEach((d, i) => {
         const { left, top } = d.props.style[1];
         const cx = left + 22, cy = top + 22;
         // El centro de la diana es el punto pintado (el lienzo empieza en 43, 43 del viewBox).
-        assert.ok(Math.abs(cx - (puntos[i].x - 43) * k) < 1e-9 && Math.abs(cy - (puntos[i].y - 43) * k) < 1e-9, `${ancho}: ${DATOS[i].slug}`);
+        assert.ok(Math.abs(cx - (puntos[i].x - 43) * k) < 1e-9 && Math.abs(cy - (puntos[i].y - 43) * k) < 1e-9, `${ancho}: ${puntos[i].p.slug}`);
         assert.ok(cx > 0 && cx < lado && cy > 0 && cy < lado, 'el punto está dentro del lienzo');
         const nativeEvent = { locationX: 22, locationY: 22, changedTouches: [{ identifier: 1 }], touches: [] };
         d.props.onPress({ type: 'responderRelease', nativeEvent });
-        assert.equal(abierta.slug, DATOS[i].slug);
+        assert.equal(abierta.slug, puntos[i].p.slug);
       });
     }
   }
@@ -391,10 +393,11 @@ test('al quitar «reducir movimiento» con la app abierta el barrido vuelve a da
     const r = reactConEstado();
     const ui = radar({ react: r.react, accesibilidad });
     const props = { datos: DATOS, portada: true, onAbrir() {}, onFiltrar() {} };
+    const VISIBLES = ui.puntosRadarVisibles(DATOS).length;
     const ecos = (arbol) => nodos(arbol).filter((n) => n.type === 'AnimatedView' && n.props.pointerEvents === 'none' && plano(n.props.style).position === 'absolute');
     let arbol = r.pintar(ui.default, props);
     assert.deepEqual(ui.giro.registro, [['fijo', 0], ['arranque', 0]], 'sin reducir movimiento, gira desde 0');
-    assert.equal(ecos(arbol).length, DATOS.length, 'un eco por punto');
+    assert.equal(ecos(arbol).length, VISIBLES, 'un eco por punto');
     // El sistema contesta que sí: se para y se queda quieto a -38°, sin ecos.
     await new Promise((listo) => setImmediate(listo));
     arbol = r.pintar(ui.default, props);
@@ -406,7 +409,7 @@ test('al quitar «reducir movimiento» con la app abierta el barrido vuelve a da
     oyente(false);
     arbol = r.pintar(ui.default, props);
     assert.deepEqual(ui.giro.registro.slice(4), [['fijo', 0], ['arranque', 0]]);
-    assert.equal(ecos(arbol).length, DATOS.length);
+    assert.equal(ecos(arbol).length, VISIBLES);
     // Y si lo vuelve a poner, se para otra vez.
     oyente(true);
     r.pintar(ui.default, props);
@@ -417,9 +420,10 @@ test('al quitar «reducir movimiento» con la app abierta el barrido vuelve a da
 test('los ecos: uno por punto, en su sitio, sin toques, y se encienden cuando pasa el barrido (como en la web)', () => {
   const { todos, ui } = portada();
   const lado = todos.find((n) => n.type === 'Svgdefault').props.width, k = lado / 254;
-  const puntos = ui.puntosRadar(DATOS);
+  const puntos = ui.puntosRadarVisibles(DATOS);
   const ecos = todos.filter((n) => n.type === 'AnimatedView' && plano(n.props.style).position === 'absolute' && n.props.pointerEvents === 'none');
-  assert.equal(ecos.length, DATOS.length);
+  assert.equal(ecos.length, puntos.length);
+  assert.ok(puntos.length > 20 && puntos.length <= DATOS.length);
   // Van antes del dibujo (debajo): el punto queda encima de su eco.
   const lienzo = todos.find((n) => n.type === 'View' && n.children.flat(Infinity).some((x) => x && x.type === 'Svgdefault'));
   const hijos = lienzo.children.flat(Infinity).filter(Boolean);
@@ -434,6 +438,10 @@ test('los ecos: uno por punto, en su sitio, sin toques, y se encienden cuando pa
     assert.deepEqual(st.opacity.interpolacion.inputRange, ui.rangosEco(ui.faseEco(puntos[i].x, puntos[i].y)).inputRange);
   });
   // El tramo: apagado hasta que pasa el barrido; entonces 0,8 y 4,4/13,1 de escala; a 0 tras el 20 % de la vuelta.
+  // Desde el 07/12/2026 sale deprisa y frena (la curva de la web), no a velocidad constante.
+  assert.equal(ui.avanceEco(0), 0); assert.equal(ui.avanceEco(0.2), 1); assert.equal(ui.avanceEco(0.5), 1);
+  assert.ok(ui.avanceEco(0.1) > 0.75 && ui.avanceEco(0.1) < 0.9, 'a media vida ya ha hecho casi todo el recorrido');
+  for (let a = 0.001; a <= 0.2; a += 0.001) assert.ok(ui.avanceEco(a) >= ui.avanceEco(a - 0.001), 'nunca retrocede');
   const valor = (r, salida, g) => { const x = r.inputRange; for (let j = 1; j < x.length; j++) if (g <= x[j]) return salida[j - 1] + ((g - x[j - 1]) / (x[j] - x[j - 1])) * (salida[j] - salida[j - 1]); return salida.at(-1); };
   for (const f of [0, 0.25, 0.5, 0.79, 0.8, 0.9, 0.999]) {
     const r = ui.rangosEco(f);
@@ -442,9 +450,9 @@ test('los ecos: uno por punto, en su sitio, sin toques, y se encienden cuando pa
     for (let g = 0; g <= 1; g += 0.001) {
       const edad = (((g - f) % 1) + 1) % 1;
       if (Math.min(Math.abs(g - f), 1 - Math.abs(g - f)) < 0.001) continue; // el salto de 4 ms
-      const esperada = edad < 0.2 ? 0.8 * (1 - edad / 0.2) : 0;
+      const esperada = edad < 0.2 ? 0.8 * (1 - ui.avanceEco(edad)) : 0;
       assert.ok(Math.abs(valor(r, r.opacidad, g) - esperada) < 1e-6, `${f} a ${g.toFixed(3)}: opacidad ${valor(r, r.opacidad, g)} y no ${esperada}`);
-      if (edad < 0.2) assert.ok(Math.abs(valor(r, r.escala, g) - (4.4 + 8.7 * edad / 0.2) / 13.1) < 1e-6, `${f} a ${g.toFixed(3)}: escala`);
+      if (edad < 0.2) assert.ok(Math.abs(valor(r, r.escala, g) - (4.4 + 8.7 * ui.avanceEco(edad)) / 13.1) < 1e-6, `${f} a ${g.toFixed(3)}: escala`);
     }
   }
   // La fase es el ángulo del punto en la pantalla: el barrido empieza a la derecha y gira como las agujas.

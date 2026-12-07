@@ -6,6 +6,28 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 7 de diciembre de 2026 (86) · Claude · App: el radar, como la portada de la web (aro verde, puntos sin pisarse, animación suave) · OTA PENDIENTE DE PERMISO
+
+- **Orden de Víctor** (con la captura de la portada de la web en su iPhone): «el radar hacerlo bien marcando bien
+  el círculo con el color verde y que quede bien limpio ya que se montan unas a otras», «me gusta este» y «que
+  tenga la animación bien, limpia, fluida y profesional». Probé por el camino una versión en filas ordenadas sobre
+  los anillos y la descartó («lo veo soso»): **no volver a proponerla**.
+- **Qué cambia** (`rwadar-movil/componentes/Radar.js`, portada de Inicio y radar de Plataformas):
+  - `puntosRadarVisibles(datos)`: la misma regla que `puntosRadar` de la web. La colocación es la de siempre; si
+    no caben todas con 13/136 del radio entre centros (`SEPARACION_RADAR`), se dibujan las que caben por este orden:
+    la destacada mientras dure (hausera, hasta el 23/12), las altas más recientes (`ALTA_PLATAFORMA_POR_SLUG`) y por
+    nombre. Con el catálogo de hoy: 50 de 124. Las cifras de la leyenda y la lista siguen contando todas.
+    `puntosRadar` sigue devolviendo todas (lo usan las pruebas) y ahora cuenta los puestos una sola vez.
+  - Proporciones de la web: punto de 4,9 con borde oscuro de 1,4 y **sin aro alrededor**; el aro de fuera en verde,
+    con 1,6 px en pantalla aunque el radar se encoja; anillos, sectores y 72 marcas en verde tenue.
+  - Animación: el eco sale deprisa y frena (la curva de la web, `avanceEco`, troceada para `interpolate`); la capa
+    del barrido va en textura de la tarjeta gráfica (`renderToHardwareTextureAndroid`); la línea, con un brillo
+    fino y la punta redonda, sale del borde del hexágono. Sigue habiendo un solo bucle y «reducir movimiento» manda.
+- **Pruebas:** `npm test` en `rwadar-movil`, 711 de 711. Nuevas: el catálogo real de 124 no deja dos puntos a menos
+  de la separación ni saca ninguno de su sector; el eco sigue la curva.
+- **Pendiente:** enviar la OTA (`ota-android.yml`, base `fa30779f7d1d671f56b5f711cde9cac9eb090310`) cuando Víctor
+  diga que le gusta la vista previa. Es solo JS: no hace falta compilar. El AAB de Play (81) no cambia.
+
 ## 7 de diciembre de 2026 (85) · Claude · Catálogo 2026-12-07.2 y noticias del 07/12; avisos a la cola
 
 - **Orden de Víctor:** «Sí, haz el ciclo entero» (paquete del barrido del 07/12) y «que las noticias, ofertas,

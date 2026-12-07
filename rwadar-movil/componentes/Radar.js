@@ -7,6 +7,7 @@ import Svg, {
 } from 'react-native-svg';
 import { C, COLOR_CATEGORIA, T, F, R, UI, MOV } from '../lib/tema';
 import { etiquetaEstadoVerificacionLocal } from '../lib/verificacion-local';
+import { ALTA_PLATAFORMA_POR_SLUG } from '../lib/altas-plataformas-contenido';
 
 /* ---------------------------------------------------------------------
    El radar de portada
@@ -34,7 +35,14 @@ import { etiquetaEstadoVerificacionLocal } from '../lib/verificacion-local';
 
 const LADO = 340;
 const CX = 170, CY = 170, RMAX = 119;
-const RADIO_PUNTO = 4.2, RADIO_HALO = 8, TRAZO_HALO = 1, MARGEN_PUNTO = 2;
+/* 07/12/2026 (Víctor, con la portada de la web delante: «me gusta este»):
+   las mismas proporciones que la web, llevadas de su radar de 136 al de 119.
+   El punto, sin aro alrededor: 5,6 → 4,9 con un borde oscuro de 1,6 → 1,4.
+   RADIO_HALO ya no es un aro: es el sitio que se reserva hasta el borde, para
+   que el centro más alejado quede donde en la web (122 de 136 → 106,75). */
+const RADIO_PUNTO = 4.9, TRAZO_PUNTO = 1.4, RADIO_HALO = 9.75, TRAZO_HALO = 1, MARGEN_PUNTO = 2;
+/* Separación mínima entre dos centros, la de la portada de la web (13 de 136). */
+export const SEPARACION_RADAR = (13 * RMAX) / 136;
 const RADIO_CENTRO_MAX = RMAX - RADIO_HALO - TRAZO_HALO / 2 - MARGEN_PUNTO;
 export const GEOMETRIA_RADAR = Object.freeze({cx:CX,cy:CY,radio:RMAX,
   radioPunto:RADIO_PUNTO,radioHalo:RADIO_HALO,trazoHalo:TRAZO_HALO,margen:MARGEN_PUNTO});
@@ -169,15 +177,41 @@ export function faseEco(x, y) {
    rectos para `interpolate`: entradas estrictamente crecientes de 0 a 1, sin
    repetir (el driver nativo no admite tramos de ancho cero en todas las
    plataformas). Edad del eco = cuánto ha girado el barrido desde el punto. */
+/* 07/12/2026 (Víctor: «que tenga la animación bien, limpia, fluida y
+   profesional»): el eco ya no crece a velocidad constante. Sale deprisa y
+   frena al final, con la misma curva que la web (cubic-bezier(.22,.61,.36,1)),
+   troceada en tramos rectos porque `interpolate` no admite curvas. */
+const CURVA_ECO = (() => {
+  const B = (t, a, b) => 3 * (1 - t) * (1 - t) * t * a + 3 * (1 - t) * t * t * b + t * t * t;
+  const y = (x) => {
+    let lo = 0, hi = 1;
+    for (let i = 0; i < 40; i++) { const m = (lo + hi) / 2; if (B(m, 0.22, 0.36) < x) lo = m; else hi = m; }
+    return B((lo + hi) / 2, 0.61, 1);
+  };
+  return [0, 0.06, 0.14, 0.24, 0.36, 0.5, 0.66, 0.83, 1].map((x) => [x, x === 0 ? 0 : x === 1 ? 1 : y(x)]);
+})();
+/* Avance del eco (0 a 1) según su edad, por tramos rectos entre los puntos de la curva. */
+export function avanceEco(edad) {
+  const x = edad / ECO_TRAMO;
+  if (!(x > 0)) return 0;
+  if (x >= 1) return 1;
+  for (let j = 1; j < CURVA_ECO.length; j++) {
+    const [x0, y0] = CURVA_ECO[j - 1], [x1, y1] = CURVA_ECO[j];
+    if (x <= x1) return y0 + ((x - x0) / (x1 - x0)) * (y1 - y0);
+  }
+  return 1;
+}
 export function rangosEco(fase) {
   const bruta = Number.isFinite(fase) ? (((fase % 1) + 1) % 1) : 0;
   const f = bruta < 1e-6 || bruta > 1 - 1e-6 ? 0 : bruta;
   const edad = (g) => (((g - f) % 1) + 1) % 1;
-  const opacidad = (a) => (a < ECO_TRAMO ? ECO_OPACIDAD * (1 - a / ECO_TRAMO) : 0);
-  const escala = (a) => (a < ECO_TRAMO ? (ECO_MIN + (ECO_MAX - ECO_MIN) * (a / ECO_TRAMO)) / ECO_MAX : 1);
-  // Por dentro: justo antes de que pase el barrido (apagado), cuando pasa y
-  // cuando se apaga, cada uno con su edad. Los extremos 0 y 1 van siempre.
-  const dentro = [[(f - ECO_SALTO + 1) % 1, 1 - ECO_SALTO], [f, 0], [(f + ECO_TRAMO) % 1, ECO_TRAMO]]
+  const opacidad = (a) => (a < ECO_TRAMO ? ECO_OPACIDAD * (1 - avanceEco(a)) : 0);
+  const escala = (a) => (a < ECO_TRAMO ? (ECO_MIN + (ECO_MAX - ECO_MIN) * avanceEco(a)) / ECO_MAX : 1);
+  // Por dentro: justo antes de que pase el barrido (apagado), cuando pasa,
+  // cada punto de la curva y cuando se apaga, cada uno con su edad. Los
+  // extremos 0 y 1 van siempre.
+  const dentro = [[(f - ECO_SALTO + 1) % 1, 1 - ECO_SALTO],
+    ...CURVA_ECO.map(([x]) => [(f + x * ECO_TRAMO) % 1, x * ECO_TRAMO])]
     .filter(([g]) => g > 1e-6 && g < 1 - 1e-6)
     .sort((x, y) => x[0] - y[0]);
   const puntos = [[0, edad(0)], ...dentro, [1, edad(1)]];
@@ -199,23 +233,61 @@ const pol = (ang, rad) => [
 
 export function puntosRadar(datos = []) {
   const cats = Object.keys(COLOR_CATEGORIA);
-  return datos.map((p) => {
+  const accesoDe = (x) => (x.verificacionLocal?.acceso?.estado === 'no_verificable' ? '__no_verificable' : x.acceso);
+  // Cada plataforma, con su puesto dentro de su categoría y dentro de las de
+  // su categoría con el mismo acceso (contadas una vez, no por cada punto).
+  const deCategoria = new Map(), delAcceso = new Map();
+  const puestos = datos.map((p) => {
+    const acceso = accesoDe(p), claveAcceso = p.categoria + '\u0000' + acceso;
+    const k = deCategoria.get(p.categoria) || 0, kk = delAcceso.get(claveAcceso) || 0;
+    deCategoria.set(p.categoria, k + 1); delAcceso.set(claveAcceso, kk + 1);
+    return { acceso, claveAcceso, k, kk };
+  });
+  return datos.map((p, i) => {
+    const { acceso: accesoRadar, claveAcceso, k, kk } = puestos[i];
     const ci = Math.max(0, cats.indexOf(p.categoria));
-    const mismaCat = datos.filter((x) => x.categoria === p.categoria);
-    const k = mismaCat.indexOf(p);
-    const ang = -90 + ci * 60 + (((k + 0.5) / Math.max(mismaCat.length, 1)) - 0.5) * 56;
-    const accesoRadar = p.verificacionLocal?.acceso?.estado === 'no_verificable' ? '__no_verificable' : p.acceso;
+    const ang = -90 + ci * 60 + (((k + 0.5) / Math.max(deCategoria.get(p.categoria), 1)) - 0.5) * 56;
     const base = accesoRadar === '__no_verificable' ? 0.98 : (RADIO_ACCESO[accesoRadar] ?? 0.7);
-    const mismos = datos.filter(x => x.categoria === p.categoria &&
-      (x.verificacionLocal?.acceso?.estado === 'no_verificable' ? '__no_verificable' : x.acceso) === accesoRadar);
-    const kk = mismos.indexOf(p);
-    const escalon = mismos.length > 1 ? ((kk / (mismos.length - 1)) - 0.5) * 0.115 : 0;
-    // El perímetro incluye el halo y su trazo, no solo el centro. El acceso
+    const mismos = delAcceso.get(claveAcceso);
+    const escalon = mismos > 1 ? ((kk / (mismos - 1)) - 0.5) * 0.115 : 0;
+    // El perímetro reserva sitio hasta el borde, no solo el centro. El acceso
     // desconocido permanece fuera de los anillos comprobados, dentro del radar.
     const radio = Math.max(0, Math.min(RADIO_CENTRO_MAX, RMAX * (base + escalon)));
     const [x,y] = pol(ang,radio);
     return {p,x,y,color:COLOR_CATEGORIA[p.categoria] || C.tx3};
   });
+}
+
+/* Como la portada de la web (puntosRadar de rwadar-20260820.js), 07/12/2026,
+   Víctor: «me gusta este». La colocación es la de siempre; solo cambia QUIÉN
+   se dibuja: si todas caben con SEPARACION_RADAR entre centros, van todas. Si
+   no, se van añadiendo por este orden (la destacada mientras dure, las más
+   nuevas en el radar y por nombre) y la que dejaría dos puntos demasiado
+   juntos no entra. Las demás siguen en la lista de debajo del radar. */
+const DESTACADA_RADAR = Object.freeze({ slug: 'hausera', hasta: '2026-12-23' });
+const separacionMinima = (pts) => {
+  let m = Infinity;
+  for (let a = 0; a < pts.length; a++) for (let b = a + 1; b < pts.length; b++)
+    m = Math.min(m, Math.hypot(pts[a].x - pts[b].x, pts[a].y - pts[b].y));
+  return m;
+};
+export function puntosRadarVisibles(datos = [], { separacion = SEPARACION_RADAR, ahora = new Date() } = {}) {
+  const lista = Array.isArray(datos) ? datos : [];
+  const todos = puntosRadar(lista);
+  if (separacionMinima(todos) >= separacion) return todos;
+  const hoy = ahora.toISOString().slice(0, 10);
+  const destacada = (p) => (p.slug === DESTACADA_RADAR.slug && hoy <= DESTACADA_RADAR.hasta ? 1 : 0);
+  const alta = (p) => ALTA_PLATAFORMA_POR_SLUG[p.slug] || '';
+  const indice = new Map(lista.map((p, i) => [p, i]));
+  const orden = lista.slice().sort((a, b) => (destacada(b) - destacada(a)) ||
+    (alta(a) < alta(b) ? 1 : alta(a) > alta(b) ? -1 : 0) || String(a.nombre).localeCompare(String(b.nombre), 'es'));
+  let dentro = [];
+  for (const p of orden) {
+    // En el orden de la lista, para que cada una caiga donde caería con la lista entera.
+    const prueba = dentro.concat([p]).sort((a, b) => indice.get(a) - indice.get(b));
+    if (separacionMinima(puntosRadar(prueba)) >= separacion) dentro = prueba;
+  }
+  return puntosRadar(dentro);
 }
 
 export function resolverPuntoRadar(puntos, puntoReceptor, evento, escala) {
@@ -301,7 +373,7 @@ export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, port
     return () => bucle.stop();
   }, [giro, quieto]);
 
-  const puntos = useMemo(() => puntosRadar(datos || []), [datos]);
+  const puntos = useMemo(() => puntosRadarVisibles(datos || []), [datos]);
 
   const rotacion = giro.interpolate({ inputRange: [0, 1], outputRange: ['0deg', '360deg'] });
   const ecos = useMemo(() => (portada ? puntos.map(({ p, x, y, color }) => {
@@ -330,26 +402,28 @@ export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, port
               nombres caían justo encima de los puntos del sector de arriba. */}
           {[0.40, 0.60, 0.76, 0.90].map((f) => (
             <Circle key={f} cx={CX} cy={CY} r={RMAX * f}
-              stroke={C.linea2} strokeWidth={1} fill="none" opacity={0.55} />
+              stroke={C.senal} strokeWidth={0.8} fill="none" opacity={0.16} />
           ))}
-          <Circle cx={CX} cy={CY} r={RMAX} stroke={C.linea2} strokeWidth={1.4} fill="none" />
+          {/* El aro de fuera, bien marcado en el verde de la marca (07/12/2026),
+              con el mismo grosor en pantalla aunque el radar se encoja. */}
+          <Circle cx={CX} cy={CY} r={RMAX} stroke={C.senal} strokeWidth={1.6 / k} fill="none" opacity={0.78} />
 
-          {/* Marcas de grado. No informan de nada, pero sin ellas el círculo
-              parece un gráfico y con ellas parece un aparato. */}
-          {Array.from({ length: 36 }, (_, g) => {
-            const a = g * 10, largo = g % 3 === 0 ? 6 : 3;
+          {/* Marcas de grado, como en la web: una cada 5°, más largas cada 30°
+              y más fuertes en los cuatro puntos cardinales. No informan de
+              nada, pero con ellas el círculo parece un aparato. */}
+          {Array.from({ length: 72 }, (_, g) => {
+            const a = g * 5, largo = g % 6 === 0 ? 7 : g % 2 === 0 ? 3.5 : 2.2;
             const [x1, y1] = pol(a, RMAX), [x2, y2] = pol(a, RMAX + largo);
             return <Line key={g} x1={x1} y1={y1} x2={x2} y2={y2}
-              stroke={C.linea2} strokeWidth={g % 6 === 0 ? 1.4 : 1}
-              opacity={g % 6 === 0 ? 0.9 : 0.5} />;
+              stroke={C.senal} strokeWidth={g % 18 === 0 ? 1 : 0.8}
+              opacity={g % 18 === 0 ? 0.32 : 0.16} />;
           })}
 
-          {/* Los seis sectores. El rótulo va del color de su categoría, y con
-              eso el radar gana la leyenda que le faltaba. */}
+          {/* Los seis sectores, apenas insinuados. */}
           {cats.map((c, i) => {
             const [x, y] = pol(-90 + i * 60 - 30, RMAX);
             return <Line key={c} x1={CX} y1={CY} x2={x} y2={y}
-              stroke={C.linea} strokeWidth={1} opacity={0.8} />;
+              stroke={C.senal} strokeWidth={0.7} opacity={0.10} />;
           })}
           {/* En la portada, ningún texto dentro del dibujo: los nombres van
               en la leyenda de al lado. */}
@@ -367,10 +441,9 @@ export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, port
 
           {puntos.map(({ p, x, y, color }) => (
             <G key={p.slug}>
-              <Circle cx={x} cy={y} r={RADIO_HALO} fill="none" stroke={color} strokeWidth={TRAZO_HALO} opacity={0.30} />
-              {/* El borde oscuro separa dos puntos que se rocen: sin él, dos
-                  colores contiguos se funden en una mancha. */}
-              <Circle cx={x} cy={y} r={RADIO_PUNTO} fill={color} stroke={C.noche} strokeWidth={1.3}
+              {/* Sin aro alrededor (07/12/2026): el punto limpio, con un borde
+                  oscuro que lo separa del de al lado, como en la web. */}
+              <Circle cx={x} cy={y} r={RADIO_PUNTO} fill={color} stroke={C.noche} strokeWidth={TRAZO_PUNTO}
                 opacity={categoriaActiva && categoriaActiva !== p.categoria ? 0.25 : 1} />
             </G>
           ))}
@@ -383,8 +456,10 @@ export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, port
         {/* El barrido, en su propia capa: una cola que se apaga, no una
             porción de tarta. Un radar deja estela de fósforo; el borde duro
             delataba el truco. */}
+        {/* La capa del barrido se dibuja una vez y la gira la tarjeta gráfica
+            (07/12/2026): así no se repinta en cada fotograma y va fluida. */}
         <Animated.View
-          pointerEvents="none"
+          pointerEvents="none" renderToHardwareTextureAndroid shouldRasterizeIOS
           style={[StyleSheet.absoluteFill, { transform: [{ rotate: rotacion }] }]}>
           <Svg width={lado} height={lado} viewBox={caja}>
             <Defs>
@@ -402,8 +477,12 @@ export default function Radar({ datos, onAbrir, onFiltrar, categoriaActiva, port
                   (CY + RMAX * Math.sin((-88 * Math.PI) / 180)).toFixed(1)} Z`}
                 fill="url(#barrido)" />
             )}
-            <Line x1={CX} y1={CY} x2={CX + RMAX} y2={CY}
-              stroke={C.senal} strokeWidth={1.3} opacity={0.75} />
+            {/* Un brillo fino debajo y la línea nítida encima, con la punta
+                redonda. En la portada sale del borde del hexágono, no lo cruza. */}
+            <Line x1={CX + (portada ? 14 : 0)} y1={CY} x2={CX + RMAX} y2={CY}
+              stroke={C.senal} strokeWidth={4.5} opacity={0.12} strokeLinecap="round" />
+            <Line x1={CX + (portada ? 14 : 0)} y1={CY} x2={CX + RMAX} y2={CY}
+              stroke={C.senal} strokeWidth={1.5} opacity={0.85} strokeLinecap="round" />
           </Svg>
         </Animated.View>
 
