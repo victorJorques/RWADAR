@@ -180,6 +180,33 @@ test('la tarjeta de la lista enseña título, proveedor y Mínimo · España; lo
 // Las ofertas del catálogo publicado (la lectura en línea de la revisión que lleva la web), todas,
 // por el mismo camino que la app (adaptarCatalogoV2), dos días después de su revisión. Cuántas son lo
 // dice el propio lote (24 hasta la entrega 2026-11-05; 22 desde la 2026-11-05.2, sin BILLA ni Casa de Outeiro).
+/* 07/12/2026 · la estrella de guardar sobre la foto, como en la web móvil. */
+test('con onGuardar la tarjeta suma la estrella de guardar, aparte del botón que abre la ficha', () => {
+  const ui = componentes();
+  let abiertas = 0, guardados = 0;
+  const sola = ui.FichaOferta({ oferta: dato(), onAbrir: () => { abiertas += 1; } });
+  assert.equal(sola.tipo, 'Pressable', 'sin onGuardar sigue siendo un único botón');
+  const tarjeta = ui.FichaOferta({ oferta: dato(), onAbrir: () => { abiertas += 1; }, onGuardar: () => { guardados += 1; } });
+  assert.equal(tarjeta.tipo, 'View');
+  const [fila, estrella] = tarjeta.children.filter(Boolean);
+  assert.equal(fila.tipo, 'Pressable');
+  assert.match(fila.props.accessibilityLabel, /^Ver ficha de Fondo de prueba/);
+  fila.props.onPress();
+  assert.equal(estrella.tipo, 'BotonGuardarOferta');
+  const boton = estrella.componente(estrella.props);
+  assert.equal(boton.tipo, 'Pressable');
+  assert.equal(boton.props.accessibilityRole, 'button');
+  assert.equal(boton.props.accessibilityLabel, 'Guardar: Fondo de prueba');
+  assert.deepEqual(boton.props.accessibilityState, { selected: false });
+  assert.ok(ui.estilos.guardarFicha.width + 2 * boton.props.hitSlop >= 44, 'la zona táctil llega al mínimo');
+  boton.props.onPress();
+  assert.deepEqual([abiertas, guardados], [1, 1]);
+  const guardada = ui.FichaOferta({ oferta: dato(), onAbrir() {}, onGuardar() {}, guardada: true });
+  const quitar = guardada.children[1].componente(guardada.children[1].props);
+  assert.equal(quitar.props.accessibilityLabel, 'Quitar de guardadas: Fondo de prueba');
+  assert.deepEqual(quitar.props.accessibilityState, { selected: true });
+});
+
 test('las ofertas reales publicadas: la tarjeta lleva solo Mínimo y España, de la misma función que la ficha, que lo conserva todo', async () => {
   assert.ok(DOC_ACTUAL, `sin lectura en línea de la revisión ${REVISION_WEB}`);
   // El día del lote (01/12/2026: la primera oferta leída puede ser de antes del lote; «ahora» no puede ir antes del lote).

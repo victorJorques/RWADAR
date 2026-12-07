@@ -7,7 +7,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Modal, StyleSheet } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Pressable, ScrollView, Text, TextInput, View, useIdioma } from './Idioma';
-import { C, R, T, UI } from '../lib/tema';
+import { C, F, R, T, UI } from '../lib/tema';
 import { estadoEnPais, listaPaises, nombrePais } from '../lib/disponibilidad-pais';
 import { cargarPais, elegirPais, obtenerPais, origenPais, ponerSoloAccesibles, soloAccesibles, suscribirPais } from '../lib/pais-usuario';
 
@@ -25,7 +25,12 @@ export function usePais() {
 
 const sinTildes = (v) => String(v || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
-export function SelectorPais({ pais, sinFiltro = false, textoBoton = 'Tu país de residencia', compacto = false }) {
+/* «pildoras» (07/12/2026 · Víctor: «usa la versión de mi iPhone y pon todas las
+   versiones móviles como está»): la fila de Ofertas de la web móvil, dos
+   píldoras a partes iguales. A la izquierda el país («◎ España ▾», borde
+   verde); a la derecha el interruptor «Solo las disponibles en tu país». Las
+   otras dos formas (botón con rótulo y «Cambiar ▾» de Inicio) no cambian. */
+export function SelectorPais({ pais, sinFiltro = false, textoBoton = 'Tu país de residencia', compacto = false, pildoras = false }) {
   const idioma = useIdioma();
   const [abierto, setAbierto] = useState(false);
   const [busqueda, setBusqueda] = useState('');
@@ -34,7 +39,7 @@ export function SelectorPais({ pais, sinFiltro = false, textoBoton = 'Tu país d
   const visibles = q ? paises.filter((p) => sinTildes(p.nombre).includes(q) || p.codigo.toLowerCase() === q) : paises;
   const elegir = (codigo) => { elegirPais(codigo, AsyncStorage); setAbierto(false); setBusqueda(''); };
   return (
-    <View style={compacto ? null : e.caja}>
+    <View style={compacto ? null : pildoras ? e.cajaPildoras : e.caja}>
       {/* Compacto (Inicio, 27/11/2026): solo «Cambiar ▾». */}
       {compacto ? (
         <Pressable onPress={() => setAbierto(true)} style={({ pressed }) => [e.cambiar, pressed && e.pulsado]} hitSlop={4}
@@ -43,7 +48,22 @@ export function SelectorPais({ pais, sinFiltro = false, textoBoton = 'Tu país d
           <Text noTraducir style={e.cambiarFlecha}>▾</Text>
         </Pressable>
       ) : null}
-      {compacto ? null : <View style={e.fila}>
+      {pildoras ? <View style={e.filaPildoras}>
+        <Pressable onPress={() => setAbierto(true)} style={({ pressed }) => [e.pildoraPais, pressed && e.pulsado]}
+          accessibilityRole="button" accessibilityLabel={`Tu país de residencia: ${pais.nombre}`} accessibilityHint="Cambia el país para ver la disponibilidad de cada oferta">
+          <Text noTraducir style={e.pildoraMarca} accessible={false} importantForAccessibility="no">◎</Text>
+          <Text style={e.pildoraNombre} numberOfLines={1}>{pais.nombre}</Text>
+          <Text noTraducir style={e.pildoraFlecha} accessible={false} importantForAccessibility="no">▾</Text>
+        </Pressable>
+        <Pressable onPress={() => ponerSoloAccesibles(!pais.solo)} style={({ pressed }) => [e.pildoraSolo, pais.solo && e.pildoraSoloOn, pressed && e.pulsado]}
+          accessibilityRole="switch" accessibilityState={{ checked: pais.solo }} accessibilityLabel="Solo las disponibles en tu país">
+          <View style={[e.interruptor, pais.solo && e.interruptorOn]}>
+            <View style={[e.interruptorBola, pais.solo && e.interruptorBolaOn]} />
+          </View>
+          <Text style={[e.pildoraSoloTxt, pais.solo && e.pildoraSoloTxtOn]}>Solo las disponibles en tu país</Text>
+        </Pressable>
+      </View> : null}
+      {compacto || pildoras ? null : <View style={e.fila}>
         <Pressable onPress={() => setAbierto(true)} style={({ pressed }) => [e.boton, pressed && e.pulsado]}
           accessibilityRole="button" accessibilityLabel={`Tu país de residencia: ${pais.nombre}`} accessibilityHint="Cambia el país para ver la disponibilidad de cada oferta">
           <Text style={e.etiqueta}>{textoBoton}</Text>
@@ -54,7 +74,7 @@ export function SelectorPais({ pais, sinFiltro = false, textoBoton = 'Tu país d
           <Text style={[e.chipTxt, pais.solo && e.chipTxtOn]}>{pais.solo ? '✓ ' : ''}Solo las disponibles en tu país</Text>
         </Pressable>}
       </View>}
-      {!compacto && pais.origen === 'detectado' ? <Text style={e.nota}>Detectado por tu conexión. Si resides en otro país, cámbialo.</Text> : null}
+      {!compacto && pais.origen === 'detectado' ? <Text style={[e.nota, pildoras && e.notaPildoras]}>Detectado por tu conexión. Si resides en otro país, cámbialo.</Text> : null}
       <Modal visible={abierto} animationType="slide" transparent onRequestClose={() => setAbierto(false)}>
         <View style={e.fondo}>
           <View style={e.hoja}>
@@ -175,6 +195,29 @@ const e = StyleSheet.create({
   cambiarTxt: { fontSize: 13, lineHeight: 17, fontWeight: '600', color: C.tx },
   cambiarFlecha: { fontSize: 12, lineHeight: 17, color: C.senal },
   caja: { marginTop: 10 },
+  /* La fila de dos píldoras de Ofertas, con las medidas de la web móvil
+     (#emiPaisCaja): 48 px de alto, a partes iguales y 8 px entre ellas. */
+  cajaPildoras: { marginTop: 10 },
+  filaPildoras: { flexDirection: 'row', alignItems: 'stretch', gap: 8 },
+  pildoraPais: {
+    flex: 1, minWidth: 0, minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: 8, paddingLeft: 12, paddingRight: 12,
+    borderRadius: R.p, backgroundColor: C.s2, borderWidth: 1, borderColor: 'rgba(37,227,154,0.4)',
+  },
+  pildoraMarca: { fontSize: 16, lineHeight: 20, color: C.senal },
+  pildoraNombre: { flex: 1, minWidth: 0, fontFamily: F.semi, fontSize: 16, lineHeight: 22, color: C.tx },
+  pildoraFlecha: { fontSize: 13, lineHeight: 18, color: C.senal },
+  pildoraSolo: {
+    flex: 1, minWidth: 0, minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 12, paddingVertical: 6,
+    borderRadius: R.p, backgroundColor: C.ton, borderWidth: 1, borderColor: 'rgba(255,255,255,0.1)',
+  },
+  pildoraSoloOn: { backgroundColor: C.senalT, borderColor: 'rgba(37,227,154,0.6)' },
+  pildoraSoloTxt: { flex: 1, minWidth: 0, fontFamily: F.media, fontSize: 13, lineHeight: 16, color: C.tx2 },
+  pildoraSoloTxtOn: { color: C.tx },
+  interruptor: { width: 30, height: 18, borderRadius: 9, backgroundColor: C.s3, justifyContent: 'center', paddingHorizontal: 3 },
+  interruptorOn: { backgroundColor: C.senal },
+  interruptorBola: { width: 12, height: 12, borderRadius: 6, backgroundColor: C.tx2 },
+  interruptorBolaOn: { backgroundColor: C.s0, transform: [{ translateX: 12 }] },
+  notaPildoras: { color: C.tx3, marginLeft: 4 },
   fila: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, alignItems: 'stretch' },
   boton: { flexGrow: 1, minHeight: 48, paddingHorizontal: 14, paddingVertical: 8, borderRadius: R.m, borderWidth: 1, borderColor: C.linea, backgroundColor: C.sup || 'transparent', justifyContent: 'center' },
   etiqueta: { ...T.menor, fontSize: 12, lineHeight: 16, color: C.tx2 },
