@@ -1,199 +1,199 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-06",
+  "actualizadoEl": "2026-12-07",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
-      "id": "axiology-consorcio-appia-eurosistema",
-      "fecha": "2026-12-06",
+      "id": "clearstream-euroclear-red-eurobonos",
+      "fecha": "2026-12-07",
       "seccion": "hoy",
       "categoria": "mercado",
       "ambito": "UE",
-      "titulo": "Axiology busca socios para las pruebas del Eurosistema",
-      "resumen": "Axiology, que opera un sistema de valores tokenizados bajo el régimen piloto de la UE, llamó el 06/12 a bancos y gestoras a formar un grupo para Appia, la iniciativa con la que el Eurosistema diseña cómo liquidarlos con dinero de banco central. Quiere probar a vender fondos monetarios tokenizados fuera de horario.",
-      "porQueImporta": "No es un producto ni una selección oficial: es una empresa que busca socios para presentarse. La primera ronda del Eurosistema cierra el 11/12; Axiology atiende a interesados hasta el 20/12. El Eurosistema quiere terminar el diseño en 2028.",
+      "titulo": "Clearstream y Euroclear preparan una red para eurobonos",
+      "resumen": "Los dos depositarios anunciaron el 07/12 que quieren conectar sus plataformas mediante una red europea para valores digitales. Su primer caso de uso serían los eurobonos tokenizados.",
+      "porQueImporta": "La primera fase se prevé para 2028 y el proyecto está sujeto a las autorizaciones legales y regulatorias pertinentes. La idea es que otros operadores puedan conectarse después.",
       "en": {
-        "titulo": "Axiology seeks partners for Eurosystem tokenisation work",
-        "resumen": "Axiology, which runs a tokenised securities system under the EU pilot regime, called on 06/12 on banks, fund managers and custodians to form a group for Appia, the Eurosystem initiative to design how to settle them in central bank money. It wants to test selling tokenised money market funds outside dealing hours.",
-        "porQueImporta": "It is not a product or an official selection: it is one company looking for partners to apply with. The Eurosystem's first round closes on 11/12; Axiology takes interested firms until 20/12. The Eurosystem aims to finish the design by 2028.",
-        "tituloInformativo": "Axiology (06/12) invites partners to form a consortium for the tokenised securities stream of the Eurosystem's Appia work"
+        "titulo": "Clearstream and Euroclear plan a network for Eurobonds",
+        "resumen": "The two securities depositories announced on 07/12 that they plan to connect their platforms through a European network for digital securities. Tokenised Eurobonds would be the first use case.",
+        "porQueImporta": "The first phase is targeted for 2028 and the project is subject to the relevant legal and regulatory approvals. Other market operators could connect later.",
+        "tituloInformativo": "Clearstream and Euroclear announced plans on 07/12 for a European digital asset network with Eurobonds as the initial use case"
       },
       "fuente": {
-        "nombre": "Axiology, «Join the Eurosystem's Appia work on tokenised securities with Axiology» (06/12/2026)",
-        "url": "https://www.axiologyfinance.com/post/join-appia-tokenised-securities-consortium",
+        "nombre": "Deutsche Börse Group, comunicado conjunto (07/12/2026)",
+        "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-06",
-      "tituloInformativo": "Axiology (06/12) invita a formar un consorcio para la línea de valores tokenizados de Appia, la iniciativa del Eurosistema",
-      "imagen": "real-monedas-euro-bandera"
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "Clearstream y Euroclear anuncian el 07/12 una futura red europea de activos digitales, con los eurobonos como primer caso de uso",
+      "imagen": "real-bolsa-francfort-toro-oso"
     },
     {
-      "id": "bermudas-proyecto-pagar-impuestos-monedas-estables",
-      "fecha": "2026-12-04",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "Pagar impuestos con monedas estables: el plan de Bermudas",
-      "resumen": "En la Cámara de Bermudas se presentó el 04/12 un proyecto de ley que permitiría pagar impuestos, tasas y otras deudas con el Gobierno con monedas estables u otros activos digitales que apruebe el ministro, tras consultar al supervisor. Quedan fuera las monedas estables algorítmicas y las respaldadas con criptomonedas.",
-      "porQueImporta": "Todavía no se puede pagar así: el proyecto tiene que terminar su trámite y entraría en vigor el día que fije el ministro. También crea monederos del Gobierno para recibir esos activos y permite cambiarlos después a dinero corriente.",
-      "en": {
-        "titulo": "Paying taxes in stablecoins: Bermuda's plan",
-        "resumen": "A bill tabled in Bermuda's House of Assembly on 04/12 would allow taxes, fees and other debts owed to the Government to be paid with stablecoins or other digital assets approved by the Minister, after consulting the financial supervisor. Algorithmic and crypto-collateralised stablecoins are excluded.",
-        "porQueImporta": "It cannot be done yet: the bill has to complete its passage and would come into force on a day set by the Minister. It also sets up government wallets to receive those assets and allows them to be redeemed into ordinary money afterwards.",
-        "tituloInformativo": "Bermuda: the Digital Finance (Public Funds and Payments) Miscellaneous Amendments Act 2026 was tabled in the House of Assembly on 04/12"
-      },
-      "fuente": {
-        "nombre": "Parlamento de Bermudas, proyecto «Digital Finance (Public Funds and Payments) Miscellaneous Amendments Act 2026» (presentado el 04/12/2026)",
-        "url": "https://www.parliament.bm/admin/uploads/bill/f0dba1fa5e4e4cc422e2ffff853a13ef.pdf",
-        "tipo": "organismo"
-      },
-      "consultadaEl": "2026-12-06",
-      "tituloInformativo": "Bermudas: el proyecto Digital Finance (Public Funds and Payments) Miscellaneous Amendments Act 2026 se presentó en la Cámara el 04/12",
-      "imagen": "moneda-digital"
-    },
-    {
-      "id": "eba-bancos-criptografia-poscuantica-2030",
-      "fecha": "2026-12-03",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "UE",
-      "titulo": "La banca europea, a blindarse ante el ordenador cuántico",
-      "resumen": "La Autoridad Bancaria Europea (EBA) avisó el 03/12 de que un ordenador cuántico lo bastante potente podría romper la criptografía que hoy protege comunicaciones y firmas digitales. Pide a los bancos pasarse a la criptografía poscuántica: antes de 2030 en los usos de riesgo alto y de 2035 en los de riesgo medio.",
-      "porQueImporta": "Los activos tokenizados también dependen de firmas digitales. La EBA no habla de un peligro inmediato: da plazos para prepararse. El mismo informe dice que el 28 % de los bancos europeos espera ofrecer depósitos tokenizados.",
-      "en": {
-        "titulo": "European banks told to shield up against quantum computers",
-        "resumen": "The European Banking Authority (EBA) warned on 03/12 that a powerful enough quantum computer could break the cryptography that protects communications and digital signatures today. It asks banks to move to post-quantum cryptography: by 2030 for high-risk uses and by 2035 for medium-risk ones.",
-        "porQueImporta": "Tokenised assets also rely on digital signatures. The EBA does not speak of an immediate danger: it sets deadlines to prepare. The same report says 28% of European banks expect to offer tokenised deposits.",
-        "tituloInformativo": "EBA innovation trends factsheet (03/12): banks should prepare the move to post-quantum cryptography by 2030 for high-risk uses"
-      },
-      "fuente": {
-        "nombre": "Autoridad Bancaria Europea (EBA), «EBA innovation trends factsheet 2026» (03/12/2026)",
-        "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-12-06",
-      "tituloInformativo": "La EBA (03/12) pide a los bancos preparar el paso a la criptografía poscuántica antes de 2030 en los usos de riesgo alto",
-      "imagen": "real-sala-servidores-bastidores"
-    },
-    {
-      "id": "obligate-supera-1000-millones-emitidos",
-      "fecha": "2026-12-03",
-      "seccion": "importante",
+      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
+      "fecha": "2026-12-07",
+      "seccion": "hoy",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "Obligate pasa de 1.000 millones en bonos digitales emitidos",
-      "resumen": "Obligate, la plataforma suiza de bonos y pagarés digitales (eNotes) para empresas e inversores profesionales, anunció el 03/12 que ha superado los 1.000 millones de dólares de volumen en su plataforma. Su portada dice que se han emitido en ella más de 1.000 millones.",
-      "porQueImporta": "Es una cifra acumulada desde el inicio y la da la propia empresa: no es lo que hay invertido hoy ni dice cómo van esos bonos. Obligate está en el radar de RWAdar.",
+      "titulo": "DTCC prepara el voto en acciones tokenizadas",
+      "resumen": "DTCC y Broadridge anunciaron el 07/12 que preparan un servicio de voto por representación para las acciones que se tokenicen mediante el servicio DTS. Broadridge ya ha probado sus contratos en el entorno de pruebas de DTCC.",
+      "porQueImporta": "El objetivo es abrir el servicio en el primer semestre de 2027, sujeto a las revisiones y autorizaciones regulatorias que correspondan.",
       "en": {
-        "titulo": "Obligate passes 1 billion in digital bonds issued",
-        "resumen": "Obligate, the Swiss platform for digital bonds and notes (eNotes) for companies and professional investors, announced on 03/12 that it has passed $1 billion in platform volume. Its home page says more than 1 billion has been issued on it.",
-        "porQueImporta": "It is a cumulative figure since launch and comes from the company itself: it is not what is invested today and says nothing about how those bonds are doing. Obligate is on the RWAdar radar.",
-        "tituloInformativo": "Obligate says it passed $1 billion in platform volume on 03/12"
+        "titulo": "DTCC plans voting for tokenised equities",
+        "resumen": "On 07/12, DTCC and Broadridge said they are developing proxy voting for equities tokenised through DTS. Broadridge has tested its smart contracts in DTCC’s test environment.",
+        "porQueImporta": "The target is to launch in the first half of 2027, subject to any necessary regulatory review and approval.",
+        "tituloInformativo": "DTCC and Broadridge announce tokenised equity voting plans, targeting the first half of 2027"
       },
       "fuente": {
-        "nombre": "Obligate, portada (anuncio del 03/12/2026: «Obligate Surpasses $1 Billion in Platform Volume»)",
-        "url": "https://www.obligate.com/",
+        "nombre": "DTCC y Broadridge, comunicado conjunto (07/12/2026)",
+        "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-06",
-      "tituloInformativo": "Obligate anuncia el 03/12 que supera los 1.000 millones de dólares de volumen en su plataforma",
-      "imagen": "red-europea"
-    },
-    {
-      "id": "alpaca-finra-custodia-acciones-tokenizadas",
-      "fecha": "2026-12-02",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "El bróker del 90 % de las acciones en token, con sí de FINRA",
-      "resumen": "Alpaca, bróker estadounidense que custodia las acciones que respaldan más del 90 % de las acciones tokenizadas (de emisores como Ondo, xStocks o Binance), anuncia el 02/12 que FINRA le permite custodiar, compensar y negociar también los propios valores en token, dentro de su sociedad de valores regulada.",
-      "porQueImporta": "Hasta ahora guardaba la acción de verdad y el token estaba en otro sitio. Dice que sus más de 300 brókeres asociados podrán ofrecer acciones tokenizadas a sus clientes, según las normas de cada país; no da fechas ni lista de países.",
-      "en": {
-        "titulo": "The broker behind 90% of tokenised stocks gets FINRA nod",
-        "resumen": "Alpaca, a US broker that holds the shares backing more than 90% of tokenised stocks (from issuers such as Ondo, xStocks or Binance), announces on 02/12 that FINRA allows it to hold, clear and trade the tokenised securities themselves too, within its regulated broker-dealer.",
-        "porQueImporta": "Until now it held the real share while the token sat elsewhere. It says its more than 300 partner brokers will be able to offer tokenised stocks to their clients, subject to each country’s rules; it gives no dates or list of countries.",
-        "tituloInformativo": "FINRA approves Alpaca Clearing’s application to custody, clear and trade digital asset securities, including tokenised stocks"
-      },
-      "fuente": {
-        "nombre": "Alpaca, comunicado del 02/12/2026 sobre la aprobación de FINRA para custodiar y compensar valores digitales",
-        "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-06",
-      "tituloInformativo": "FINRA aprueba que Alpaca Clearing custodie, compense y negocie valores digitales, incluidas las acciones tokenizadas",
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "DTCC y Broadridge anuncian un servicio de voto para acciones tokenizadas y apuntan al primer semestre de 2027",
       "imagen": "real-bolsa-nueva-york-fachada"
     },
     {
-      "id": "bce-valores-tokenizados-garantia-2027",
-      "fecha": "2026-11-23",
-      "seccion": "importante",
+      "id": "reino-unido-sandbox-valores-2032",
+      "fecha": "2026-12-07",
+      "seccion": "hoy",
       "categoria": "regulacion",
-      "ambito": "UE",
-      "titulo": "El BCE aceptará ciertos valores tokenizados en garantía",
-      "resumen": "El BCE ha aprobado que ciertos valores negociables emitidos en plataformas autorizadas bajo el régimen piloto DLT de la UE puedan servir de garantía en operaciones de crédito del Eurosistema. La aplicación está prevista para junio de 2027.",
-      "porQueImporta": "Las entidades que se financian con el Eurosistema podrán aportar esos valores como respaldo si cumplen los criterios habituales y los requisitos específicos. El sistema de liquidación tendrá que ofrecer acceso a TARGET2-Securities.",
+      "ambito": "Mundo",
+      "titulo": "Reino Unido amplía su sandbox de valores hasta 2032",
+      "resumen": "El Tesoro británico anunció el 07/12 que ampliará hasta 2032 el entorno de pruebas de valores digitales. El Banco de Inglaterra prevé una vía para comenzar actividad real con controles proporcionados a su escala.",
+      "porQueImporta": "El anuncio acompaña la hoja de ruta de tokenización del Banco de Inglaterra y la FCA para el mercado mayorista.",
       "en": {
-        "titulo": "ECB to accept some tokenised securities as collateral",
-        "resumen": "The ECB has approved the use of certain marketable securities issued on platforms authorised under the EU DLT Pilot Regime as collateral in Eurosystem credit operations. Implementation is planned for June 2027.",
-        "porQueImporta": "Institutions borrowing from the Eurosystem will be able to pledge those securities if they meet standard and specific requirements. Their settlement system must offer settlement in TARGET2-Securities.",
-        "tituloInformativo": "The ECB expands eligible Eurosystem collateral to certain marketable securities issued on authorised DLT platforms"
+        "titulo": "UK extends its digital securities sandbox to 2032",
+        "resumen": "On 07/12, the UK Treasury announced that the Digital Securities Sandbox will run until 2032. The Bank of England plans a route for earlier live activity with controls scaled to its size.",
+        "porQueImporta": "The announcement accompanies the Bank of England and FCA’s tokenisation roadmap for wholesale markets.",
+        "tituloInformativo": "The UK Treasury announces on 07/12 that it will extend the Digital Securities Sandbox to 2032"
       },
       "fuente": {
-        "nombre": "Banco Central Europeo, comunicado del 23/11/2026 sobre activos basados en DLT como garantía",
-        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+        "nombre": "HM Treasury, comunicado oficial (07/12/2026)",
+        "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-12-06",
-      "tituloInformativo": "El BCE amplía las garantías admisibles del Eurosistema a ciertos valores negociables emitidos en plataformas DLT autorizadas",
-      "imagen": "real-bce-francfort"
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "El Tesoro británico anuncia el 07/12 la ampliación hasta 2032 del entorno de pruebas de valores digitales",
+      "imagen": "banco-sala"
     },
     {
-      "id": "colombia-piloto-bono-soberano-tokenizado",
-      "fecha": "2026-11-19",
+      "id": "hanwha-securitize-etf-tokenizados",
+      "fecha": "2026-12-07",
       "seccion": "importante",
-      "categoria": "producto",
+      "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "Colombia prepara su primer bono soberano tokenizado",
-      "resumen": "El Ministerio de Hacienda de Colombia comunicó el 19/11 que trabaja en la emisión del primer piloto de un bono de deuda pública tokenizado, dentro de un plan para su mercado de deuda. Lo describe como un bono que existe como registro digital en cadena de bloques y pone de referencia las emisiones de Hong Kong.",
-      "porQueImporta": "No hay fecha ni importe: es un piloto para probar la tecnología en el mercado colombiano antes de usarla a mayor escala, no una subasta abierta a la que puedas acudir.",
+      "titulo": "Hanwha y Securitize estudian tokenizar ETF",
+      "resumen": "Hanwha Asset Management y Securitize firmaron un memorando para estudiar la tokenización de productos financieros y su distribución en cadena. La primera línea de trabajo son los ETF de cotización estadounidense.",
+      "porQueImporta": "También estudiarán fondos monetarios en won y ETF coreanos. El acuerdo deja para más adelante los productos concretos y las condiciones de distribución.",
       "en": {
-        "titulo": "Colombia prepares its first tokenised sovereign bond",
-        "resumen": "Colombia's Ministry of Finance said on 19/11 that it is working on issuing the first pilot of a tokenised public debt bond, as part of a three-measure plan for its debt market. It describes it as a bond that exists as a digital record on a blockchain and points to Hong Kong's issues as the reference.",
-        "porQueImporta": "There is no date or amount: it is a pilot to test the technology in the Colombian market before using it at a larger scale, not an open auction you can take part in.",
-        "tituloInformativo": "Colombia's Ministry of Finance (19/11) says it is working on the first pilot of a tokenised public debt bond"
+        "titulo": "Hanwha and Securitize explore tokenised ETFs",
+        "resumen": "Hanwha Asset Management and Securitize signed a memorandum to explore tokenising financial products and distributing them on-chain. The first area of focus is US-listed ETFs.",
+        "porQueImporta": "They also plan to explore Korean-won money market funds and Korean ETFs. Specific products and distribution terms will come later.",
+        "tituloInformativo": "Hanwha Asset Management and Securitize announce a memorandum to explore tokenising ETFs and other products"
       },
       "fuente": {
-        "nombre": "Ministerio de Hacienda y Crédito Público de Colombia, comunicado del 19/11/2026 sobre el plan para el mercado de deuda pública",
-        "url": "https://www.pte.gov.co/documents/d/portal/comunicado-minhacienda-impulsa-mercado-deuda-publica-colombia?download=true",
-        "tipo": "organismo"
+        "nombre": "Securitize, comunicado con Hanwha Asset Management (07/12/2026)",
+        "url": "https://www.prnewswire.com/news-releases/securitize-and-hanwha-asset-management-sign-tokenization-mou-302958636.html",
+        "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-06",
-      "tituloInformativo": "El Ministerio de Hacienda de Colombia (19/11) dice que trabaja en el primer piloto de un bono de deuda pública tokenizado",
-      "imagen": "bonos-emision"
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "Hanwha Asset Management y Securitize anuncian un memorando para explorar la tokenización de ETF y otros productos",
+      "imagen": "acciones-movil"
     },
     {
-      "id": "cnb-primer-bono-tokenizado-banco-central-checo",
-      "fecha": "2026-11-10",
+      "id": "lch-tres-pilotos-garantias-tokenizadas",
+      "fecha": "2026-12-07",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "LCH completa tres pruebas de garantías digitales",
+      "resumen": "LCH completó dos pruebas de movimiento y custodia de deuda pública tokenizada fuera del horario ordinario, con Euroclear y la red de J.P. Morgan. En una tercera prueba usó dinero de banco central tokenizado en Pontes.",
+      "porQueImporta": "Las pruebas midieron cómo mover garantías fuera de horario y liquidar en dinero del banco central. LCH presenta los resultados como base para futuros servicios.",
+      "en": {
+        "titulo": "LCH completes three digital collateral trials",
+        "resumen": "LCH completed two out-of-hours tests for moving and holding tokenised government bonds, using Euroclear and J.P. Morgan’s network. Its third trial used tokenised central bank money on Pontes.",
+        "porQueImporta": "The trials explored how to move collateral outside settlement hours and settle in central bank money. LCH presents the findings as groundwork for future services.",
+        "tituloInformativo": "LCH reports three digital collateral and settlement pilots with Euroclear, Kinexys and Pontes"
+      },
+      "fuente": {
+        "nombre": "LSEG, comunicado de LCH (07/12/2026)",
+        "url": "https://www.lseg.com/en/media-centre/press-releases/lch/2026/lch-advances-tokenised-collateral-with-new-cash-and-non-cash-pilots",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "LCH comunica tres pilotos de garantías y liquidación digital con Euroclear, Kinexys y Pontes",
+      "imagen": "real-servidores-cables"
+    },
+    {
+      "id": "seturion-ronda-liquidacion-europa",
+      "fecha": "2026-12-07",
       "seccion": "importante",
       "categoria": "mercado",
       "ambito": "UE",
-      "titulo": "El banco central checo emite su primer bono tokenizado",
-      "resumen": "El Banco Nacional Checo (ČNB) comunicó el 10/11 que ha emitido por primera vez sus bonos en forma tokenizada, en coronas, sobre la infraestructura del depositario central de valores. Probó traspasos, compraventas contra pago y operaciones repo con un banco comercial del país; la liquidación fue casi instantánea.",
-      "porQueImporta": "Fue una prueba: operaciones de decenas de miles de coronas hechas en octubre y noviembre, no una oferta para particulares. El banco añade que hace poco invirtió en un bono público en euros que solo existe en esa tecnología.",
+      "titulo": "Nueve instituciones invierten en Seturion",
+      "resumen": "La plataforma de liquidación digital creada por Börse Stuttgart cerró una ronda liderada por Nasdaq Ventures. También participaron SBI, BNY, BNP Paribas, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley y Société Générale.",
+      "porQueImporta": "La financiación se destina al despliegue europeo de la infraestructura de liquidación. La ronda pertenece a la empresa que desarrolla la plataforma.",
       "en": {
-        "titulo": "Czech central bank issues its first tokenised bond",
-        "resumen": "The Czech National Bank (CNB) said on 10/11 that it has issued its bonds in tokenised form for the first time, in koruna, on the infrastructure of the central securities depository. It tested transfers, sales against payment and repos with a domestic commercial bank; settlement was almost instantaneous.",
-        "porQueImporta": "It was a test: transactions in the tens of thousands of koruna carried out in October and November, not an offer for retail investors. The bank adds that it recently invested in a euro government bond that exists only on that technology.",
-        "tituloInformativo": "The Czech National Bank (10/11) issues its bonds in tokenised form on DLT for the first time, in a test"
+        "titulo": "Nine institutions invest in Seturion",
+        "resumen": "The digital settlement platform founded by Börse Stuttgart closed a round led by Nasdaq Ventures. SBI, BNY, BNP Paribas, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley and Société Générale also took part.",
+        "porQueImporta": "The investment will support the roll-out of the settlement infrastructure across Europe. The round concerns the company building the platform.",
+        "tituloInformativo": "Seturion reports a funding round with nine institutions to deploy its European digital settlement infrastructure"
       },
       "fuente": {
-        "nombre": "Banco Nacional Checo (ČNB), comunicado «CNB issues its first DLT bond» (10/11/2026)",
-        "url": "https://www.cnb.cz/en/cnb-news/press-releases/CNB-issues-its-first-DLT-bond/",
-        "tipo": "regulador"
+        "nombre": "SeturionX, anuncio de la ronda (07/12/2026)",
+        "url": "https://seturionx.com/en/nine-leading-global-financial-institutions-invest-in-seturion/",
+        "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-06",
-      "tituloInformativo": "El Banco Nacional Checo (10/11) emite por primera vez sus bonos en forma tokenizada sobre DLT, en una prueba",
-      "imagen": "banco-sala"
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "Seturion comunica una ronda de nueve instituciones para desplegar su infraestructura europea de liquidación digital",
+      "imagen": "real-sala-servidores-bastidores"
+    },
+    {
+      "id": "shuaa-acuerdos-infraestructura-tokenizacion",
+      "fecha": "2026-12-07",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "SHUAA prepara acuerdos para tokenizar inversiones",
+      "resumen": "SHUAA anunció que firmará memorandos con socios tecnológicos y de mercado durante Abu Dhabi Finance Week. El diseño estudia distribuir productos regulados, incluidos mandatos conformes con la sharía, a institucionales y cualificados.",
+      "porQueImporta": "La posible estructura incluye una filial en Caimán sujeta a requisitos legales y regulatorios. Los memorandos definen la colaboración prevista.",
+      "en": {
+        "titulo": "SHUAA plans deals to tokenise investment products",
+        "resumen": "SHUAA said it will sign memoranda with technology and market partners during Abu Dhabi Finance Week. The plan explores regulated products, including Sharia-compliant strategies, for institutional and qualified investors.",
+        "porQueImporta": "The proposed model includes a Cayman subsidiary subject to legal and regulatory requirements. The memoranda set out the intended collaboration.",
+        "tituloInformativo": "SHUAA announces planned agreements to explore distributing tokenised products to eligible investors"
+      },
+      "fuente": {
+        "nombre": "SHUAA Capital, comunicado presentado en DFM (07/12/2026)",
+        "url": "https://feeds.dfm.ae/documents/efsah/2026/Dec/07/d2110960-53d6-4564-b8fa-56f6f1bd376b/SHUAA%20PR%20E%2007%2012%202026.Pdf.pdf",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "SHUAA comunica acuerdos previstos para explorar la distribución de productos tokenizados a inversores elegibles",
+      "imagen": "moneda-digital"
+    },
+    {
+      "id": "lloyds-cartera-depositos-tokenizados",
+      "fecha": "2026-12-07",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Lloyds abre su cartera de depósitos tokenizados",
+      "resumen": "Lloyds lanzó el 07/12 una cartera para que clientes corporativos e institucionales seleccionados conviertan depósitos bancarios en depósitos tokenizados. Desde la cartera pueden operar con fondos monetarios tokenizados.",
+      "porQueImporta": "El pago y la entrega del activo se ejecutan juntos. El acceso inicial cubre a un grupo reducido de clientes y está prevista su ampliación en 2027.",
+      "en": {
+        "titulo": "Lloyds launches its tokenised deposit wallet",
+        "resumen": "Lloyds launched a wallet on 07/12 that lets selected corporate and institutional clients convert bank deposits into tokenised deposits. The wallet lets them trade tokenised money market funds.",
+        "porQueImporta": "Payment and delivery of the asset take place together. Access is initially limited to a select group of customers, with a broader rollout planned for 2027.",
+        "tituloInformativo": "Lloyds launched a wallet for tokenised deposits and money market fund transactions for selected business clients on 07/12"
+      },
+      "fuente": {
+        "nombre": "Lloyds Banking Group, comunicado (07/12/2026)",
+        "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-07",
+      "tituloInformativo": "Lloyds lanzó el 07/12 una cartera de depósitos tokenizados para determinados clientes corporativos e institucionales",
+      "imagen": "real-cajero-teclado"
     }
   ]
 }

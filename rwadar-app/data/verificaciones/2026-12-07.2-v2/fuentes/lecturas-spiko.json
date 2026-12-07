@@ -1,0 +1,98 @@
+{
+ "amf-geco-ustbl": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c79398",
+  "horaUtc": "2026-12-07T15:17:41Z",
+  "http": 200,
+  "archivo": "fuentes/amf-geco-ustbl.txt",
+  "sha256": "c448c2a9c92cf8943acb7c8f918e893f5868e9f777e2a6f1e52f37afdb80cf9d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-finance-clp": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
+  "horaUtc": "2026-12-07T15:17:59Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-finance-clp.txt",
+  "sha256": "bd0c8d569ada953fd4b00d7210ce594d87e5161be3b37cd5ad89266ad6f71c04",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-sicav": {
+  "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+  "horaUtc": "2026-12-07T15:17:48Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-sicav.txt",
+  "sha256": "c6f73c81433a72e9f5bb5a56e82624f2c9ea673dbcf082038868317341cee283",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-api-ustbl-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/USTBL/latest",
+  "horaUtc": "2026-12-07T15:18:04Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-ustbl-nav.txt",
+  "sha256": "ac98ccd7fadab6be937c68a50302171db08560c225474a11c2caf31025397ca2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-api-ustbl-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/USTBL/yield",
+  "horaUtc": "2026-12-07T15:18:08Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-ustbl-yield.txt",
+  "sha256": "7adc936b636429741ba9d90a3fc305fc38c0b339f7e075de8e0e6e0408887713",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-fund-availability": {
+  "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+  "horaUtc": "2026-12-07T15:17:35Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-fund-availability.txt",
+  "sha256": "f158b2d98ef3d9951fdc142afd1f8fb20662a4c1e039cdd586e0fc5e6c900783",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-onboarding-restrictions": {
+  "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+  "horaUtc": "2026-12-07T15:17:53Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-onboarding-restrictions.txt",
+  "sha256": "8ed7b1d84cf65590c43e1c2d522de11ca6dc19cbc4f24d718bf8d262b52145f1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-prospectus-en": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+  "horaUtc": "2026-12-07T15:17:49Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-prospectus-en.txt",
+  "sha256": "b4fae236651548792a07159b3533b39406c00782ff5dd9d6b2f2f160e6cae6ba",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "spiko-ustbl-data": {
+  "url": "https://data.spiko.io/ustbl/",
+  "horaUtc": "2026-12-07T15:17:28Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-ustbl-data.txt",
+  "sha256": "fbd497af27aee350ae5ad0ae0554b80f0cfa0145615b34f16fcc70328632c8bd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-ustbl-kid-es": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+  "horaUtc": "2026-12-07T15:17:29Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-ustbl-kid-es.txt",
+  "sha256": "5ae3e9c846ce8ab43a91232f27814dca6e4126d6abf0ceed31359c997593cf02",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "spiko-ustbl-kid-es-texto": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+  "horaUtc": "2026-12-07T15:18:54Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-ustbl-kid-es-texto.txt",
+  "sha256": "c30f7d50f5055966c013d5eebd54bb45bb7545e43265c18eb0e46b8c4c5108c2",
+  "nota": "PDF público, texto con pdftotext en orden de lectura (sin -layout)"
+ },
+ "spiko-ustbl-web": {
+  "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-dollar",
+  "horaUtc": "2026-12-07T15:17:23Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-ustbl-web.txt",
+  "sha256": "91dcfe49b732574d3ceba43e7c584416824117432195908be3274e98511512b6",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

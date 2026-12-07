@@ -1,0 +1,54 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-07",
+  "etiqueta": "2026-12-07.2",
+  "revisionAnterior": "8b131e7f-9680-e35f-1e91-d2263dafa301",
+  "revisionNueva": "e6f86ab2-06fa-31cf-75fd-1a848ad0d945",
+  "decision": "Orden de la dirección del 07/12/2026 («Sí, haz el ciclo entero», con el paquete del último barrido): Bondea Laisvės 59 (tramo II) ya está en financiación (9.000 € de 1.580.000 €, quedan 25 días) y pasa de «en camino» a principales; Spiko US T-Bills baja de 3,78 % a 3,74 % (VL del 07/12); Stallhofstraße 28 tiene una venta a 69,90 €. mTBILL y Boss Info no se pudieron releer (403/405): conservan su comprobación. El radar no cambia. Cartagena 16 y Hausera, idénticas y las primeras.",
+  "archivos": {
+    "altas.json": "30617151994a1b7259fb8bcfd22c82a9b381251f96090676b58424262dc96cfd",
+    "fuentes/lecturas-bondea.json": "161c380704c8958fdf096efedc66ae736692c1cbe13346c59efd7bfdc8d17dcb",
+    "fuentes/lecturas-boss.json": "ea7bc97f8f157987b83ab98f556b7d9c31b74183e156c1bf26b3c6288a9793cb",
+    "fuentes/lecturas-brickwise.json": "4e9bd25cbe4c4efcb3b2198996570b580b608258cbe5720236972c7a4a748cdd",
+    "fuentes/lecturas-mtbill.json": "56797ba9bb065064a11838f5065176807e663430300c5caab923ce38ddf8133b",
+    "fuentes/lecturas-spiko.json": "1c5d09121dff6e796bdb677a50eab1786a2602984b49f0deae34abb429ccd6c5"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "bondea-laisves-59-tramo-ii",
+    "vivienda-stallhofstra-e-28-gratwein",
+    "spiko-letras-del-tesoro-dolar"
+  ],
+  "retiradas": [],
+  "cambiosRadar": [],
+  "lecturasNoValidas": [
+    {
+      "id": "boss-api-trades",
+      "url": "https://shares.bossinfo.com/api/secondarymarkets/getTrades",
+      "http": 405,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "midas-docs-mtbill",
+      "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "midas-mtbill",
+      "url": "https://midas.app/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 32,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-07T15:15:39Z – 2026-12-07T15:15:43Z"
+}

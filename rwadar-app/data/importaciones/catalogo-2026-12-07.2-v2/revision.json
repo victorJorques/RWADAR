@@ -1,0 +1,35 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "e6f86ab2-06fa-31cf-75fd-1a848ad0d945",
+  "hash": "e6f86ab206fa31cf75fd1a848ad0d94582fd164908de27e78e36a09bf0796d09",
+  "revisionAnterior": "8b131e7f-9680-e35f-1e91-d2263dafa301",
+  "hashRevisionAnterior": "8b131e7f9680e35f1e91d2263dafa30171fb4dd159229bfa780930111965fca8",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-07.2-v2/lectura-publica/",
+  "etiqueta": "2026-12-07.2",
+  "fechaRadar": "2026-12-07",
+  "revisionDocumental": "2026-12-07",
+  "plataformas": 124,
+  "ofertas": 49,
+  "colecciones": {
+    "principales": 32,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-08",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [
+    "bondea-laisves-59-tramo-ii",
+    "vivienda-stallhofstra-e-28-gratwein",
+    "spiko-letras-del-tesoro-dolar"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}
