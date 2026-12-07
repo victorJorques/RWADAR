@@ -27,7 +27,9 @@ const EMI = (() => {
   vm.runInContext(fs.readFileSync(path.join(RAIZ, 'rwadar-site/assets/catalogo-publico-20261022.js'), 'utf8') + ';globalThis.__EMI=EMI;', ctx);
   return JSON.parse(JSON.stringify(ctx.__EMI));
 })();
-const VERIFICADA = EMI.find(o => o.coleccion === 'principales' && o.estadoRevision === 'actual').verificadaEl;
+// La última comprobación de una oferta (no la de la primera de la lista: desde la entrega documental del 07/12/2026
+// una ficha puede ser más nueva que el lote, y con el reloj antes de su fecha la web bloquea el catálogo incrustado).
+const VERIFICADA = EMI.map(o => o.verificadaEl).filter(Boolean).sort().at(-1);
 // El reloj, el día de la última revisión: la de las ofertas o la del lote, si es posterior (el 27/11/2026 solo se
 // comprobó el radar y el lote es un día más nuevo que las ofertas).
 const LOTE = EMI.map(o => o.verificado_lote_el).filter(Boolean).sort().at(-1) || VERIFICADA;

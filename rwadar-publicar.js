@@ -44,6 +44,7 @@ const {
   ARCHIVOS_PUBLICABLES,
   PAGINAS_ACADEMY,
   PAGINAS_SECCIONES,
+  ORIGEN_PUBLICO,
   PROYECTO_CLOUDFLARE,
   comprobarConfiguracionAuth,
   comprobarEstadoLegalPublicacion,
@@ -559,9 +560,13 @@ html = html.replace(/"dateModified":"\d{4}-\d{2}-\d{2}"/g, `"dateModified":"${fe
   .replace(/"version":"\d{4}-\d{2}-\d{2}"/g, `"version":"${fechaDatos}"`);
 const rutaSitemap = path.join(DIR, 'sitemap.xml');
 const sitemapAntes = fs.readFileSync(rutaSitemap, 'utf8');
+// La portada del mapa del sitio va con la dirección pública (rwadar.app desde el 06/12/2026; antes se buscaba
+// rwadar.pages.dev y la fecha se quedaba atrás cuando una ficha era más nueva que el radar).
+const locPortada = `${ORIGEN_PUBLICO}/`.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
 const sitemapAhora = sitemapAntes.replace(
-  /(<loc>https:\/\/rwadar\.pages\.dev\/<\/loc>\s*<lastmod>)[^<]+(<\/lastmod>)/,
+  new RegExp(`(<loc>${locPortada}<\\/loc>\\s*<lastmod>)[^<]+(<\\/lastmod>)`),
   `$1${fechaDatos}$2`);
+if (!new RegExp(`<loc>${locPortada}<\\/loc>`).test(sitemapAntes)) throw new Error(`sitemap.xml sin la portada ${ORIGEN_PUBLICO}/`);
 if (sitemapAhora !== sitemapAntes) fs.writeFileSync(rutaSitemap, sitemapAhora, 'utf8');
 try { validaMarcadoEstricto('index.html pre-renderizado', html); }
 catch (e) { console.error('ERROR CSP:', e.message); process.exit(1); }

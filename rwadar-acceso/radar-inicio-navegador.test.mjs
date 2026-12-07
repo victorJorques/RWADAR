@@ -38,15 +38,17 @@ const CAPTURAS = process.env.RWADAR_CAPTURAS || '';
 const INGLES = require(path.join(RAIZ, 'rwadar-site', 'assets', 'idioma-en-20261022.js'));
 
 /* El catálogo que publica la web: cuántas plataformas hay de cada tipo y el día de la revisión. */
-const P = (() => {
+const { P, EMI } = (() => {
   const ctx = {}; vm.createContext(ctx);
-  vm.runInContext(fs.readFileSync(path.join(RAIZ, 'rwadar-site/assets/catalogo-publico-20261022.js'), 'utf8') + ';globalThis.__P=P;', ctx);
-  return JSON.parse(JSON.stringify(ctx.__P));
+  vm.runInContext(fs.readFileSync(path.join(RAIZ, 'rwadar-site/assets/catalogo-publico-20261022.js'), 'utf8') + ';globalThis.__P=P;globalThis.__EMI=EMI;', ctx);
+  return JSON.parse(JSON.stringify({ P: ctx.__P, EMI: ctx.__EMI }));
 })();
 const CATEGORIAS = ['Inmobiliario', 'Crédito privado', 'Tesoro y fondos', 'Acciones y capital privado', 'Materias primas', 'Infraestructura'];
 const CORTOS = ['Inmobiliario', 'Crédito', 'Tesoro', 'Acciones', 'Materias primas', 'Infraestructura'];
 const CUENTAS = CATEGORIAS.map(c => P.filter(p => p.cat === c).length);
-const RELOJ = new Date(P[0].verificado_lote_el + 'T12:00:00Z');
+// El reloj, el día de la última revisión: la del lote o la de la oferta comprobada más tarde, si es posterior (entrega
+// documental del 07/12/2026: con el reloj antes de la fecha de una ficha, la web bloquea el catálogo incrustado).
+const RELOJ = new Date([P[0].verificado_lote_el, ...EMI.map(o => o.verificadaEl)].filter(Boolean).sort().at(-1) + 'T12:00:00Z');
 /* Con móviles estrechos de alto normal (320 × 720, 360 × 780 y 360 × 800): ahí la caja
    del radar ensanchaba la cabecera y la página se salía a lo ancho. */
 const MOVIL = [[320, 568], [320, 720], [360, 640], [360, 780], [360, 800], [375, 667], [390, 664], [390, 844], [412, 915], [430, 932]];

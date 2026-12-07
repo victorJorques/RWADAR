@@ -1,9 +1,9 @@
 {
   "versionEsquema": 1,
   "nota": "Datos editoriales de RWAdar para la tarjeta y la ficha: puntos fuertes comprobados, textos cortos y dos de las cinco comprobaciones de transparencia (las otras tres se calculan con el catálogo). No es una recomendación de inversión. Se revisa en cada ciclo del catálogo: una oferta cuya verificadaEl no coincida con la del catálogo no enseña nada de esto.",
-  "revisadoEl": "2026-12-06",
-  "lote": "2026-12-06",
-  "revisionCatalogo": "3f31209f-1874-6668-169c-228f7837c821",
+  "revisadoEl": "2026-12-07",
+  "lote": "2026-12-07",
+  "revisionCatalogo": "8b131e7f-9680-e35f-1e91-d2263dafa301",
   "revision": {
     "evaluacion": "workflow «criterios-documentacion» (2 evaluadores y 1 escéptico por oferta con algún sí, 03/11/2026)",
     "decision": "Claude como CEO, con Víctor (03/11/2026)"
@@ -1436,7 +1436,7 @@
       ]
     },
     "nomura-landport-tokai-obu-yokohama-sugita": {
-      "verificadaEl": "2026-12-02",
+      "verificadaEl": "2026-12-07",
       "anadidaEl": "2026-11-29",
       "supervisada": {
         "cumple": false,
@@ -1445,7 +1445,7 @@
           "titulo": "Nomura Securities · Landport",
           "url": "https://www.nomura.co.jp/sto/st12/"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-07"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1454,7 +1454,7 @@
           "titulo": "Nomura Securities · Landport",
           "url": "https://www.nomura.co.jp/sto/st12/"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-07"
       },
       "minimoCorto": "1.000.000 JPY",
       "salidaCorta": "Al venderse los inmuebles",
