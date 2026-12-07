@@ -20,11 +20,28 @@ import * as Haptics from 'expo-haptics';
 
 const puede = Platform.OS === 'ios' || Platform.OS === 'android';
 
+/* «Sonido y respuesta táctil» del Perfil (07/12/2026, como la fila de la
+   web): la persona puede apagar la respuesta táctil de toda la app. La app
+   no tiene sonidos, así que el ajuste gobierna solo la vibración. Encendida
+   de fábrica, como hasta ahora. */
+const CLAVE_TACTO = 'rwadar:tacto:v1';
+let activo = true;
+export const tactoActivo = () => activo;
+export async function cargarTacto(almacen) {
+  try { activo = (await almacen.getItem(CLAVE_TACTO)) !== 'no'; } catch { /* sin almacén: encendida */ }
+  return activo;
+}
+export async function ponerTacto(valor, almacen) {
+  activo = Boolean(valor);
+  try { await almacen?.setItem(CLAVE_TACTO, activo ? 'si' : 'no'); } catch { /* vale para esta sesión */ }
+  return activo;
+}
+
 /* Expo devuelve promesas. El `try` cubre fallos síncronos y el `catch` de la
    promesa absorbe rechazos posteriores: ninguna vibración opcional puede
    convertirse en un `unhandledRejection` ni romper el gesto principal. */
 const seguro = (fn) => {
-  if (!puede) return Promise.resolve();
+  if (!puede || !activo) return Promise.resolve();
   try {
     return Promise.resolve(fn()).catch(() => undefined);
   } catch {

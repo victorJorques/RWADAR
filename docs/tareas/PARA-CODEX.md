@@ -6,6 +6,44 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 7 de diciembre de 2026 (89) · Claude · App: lo que quedaba por igualar (filtros y tabla, mapa y órdenes, ajustes del Perfil)
+
+- **Orden de Víctor:** «primero acaba el trabajo» (cerrar la lista de «lo que NO está igualado» de la entrada 88) y
+  «no uses agentes, usa solo tu uso»: **en esta sesión no se lanzan subagentes** (los cuatro que arrancaron se
+  cortaron por el límite de uso sin dejar nada; todo esto está hecho a mano en la sesión principal).
+- **Plataformas** (`lib/filtros-plataformas.js`, `componentes/PlataformasMandos.js`, `App.js`):
+  - Segmentado «Fichas | Tabla» junto al título. «Tabla» es la matriz de la web: tipo de activo × quién puede
+    entrar (Minorista, Acreditado, Institucional, Empresas, Sin comprobar), se mueve de lado y abre la ficha.
+  - Botón «Filtros» junto al buscador (en verde y con la cifra si hay alguno puesto) y su panel: región (sale del
+    catálogo), tipo de inversor, mínimo, orden («Más nuevas primero» / «Por nombre (A-Z)») y «Limpiar filtros».
+    Misma regla que `filtered()` de la web; «sin comprobar» no cuenta como su tipo de inversor.
+  - La nota «Portadas ilustrativas, no logotipos ni fotos de la empresa» sobre la rejilla.
+- **Ofertas** (`componentes/OfertasMapa.js`, `lib/mapa-ofertas.js`, `lib/leaflet-incrustado.js`, `Ofertas.js`,
+  `OfertasMandos.js`, `App.js`):
+  - Los cinco órdenes de la web: se añaden «Rentabilidad publicada (mayor primero)», «Mínimo en euros (menor
+    primero)» y «Empresa (A-Z)» (`ordenarOfertasPor`, copia de `ordenarOfertasLocales`). **Ojo:** hasta hoy la app
+    no ordenaba por rentabilidad a propósito; ahora sí, porque la web lo tiene y la orden es que sean iguales.
+  - Segmentado «Lista | Mapa». En «Mapa»: tarjeta «Dónde están los activos» con «Cargar mapa» (hasta pulsarlo no
+    se pide nada a OpenStreetMap), buscador por zona, «Todas/Principales/Reventa/Próximas», «Ver todo», «Buscar
+    aquí», el mapa, la leyenda, la lista con fuente y «Ver ficha» y «Volver a Lista».
+  - El mapa es un WebView (`react-native-webview` ya iba en el binario) con una página propia. **Leaflet 1.9.4 va
+    dentro de la app** (`lib/leaflet-incrustado.js`, copia literal generada desde `rwadar-site/assets/`; una prueba
+    exige que sigan idénticos): la web publica sus ficheros con huella en el nombre y no se puede depender de él.
+    Los puntos salen del mismo `assets/mapa-ubicaciones-20261027.json` de la web. La página no puede navegar fuera.
+  - **No está:** «Usar mi ubicación» (pide un permiso de localización que el binario 1.4.2 no lleva; haría falta
+    compilación nueva) ni la ordenación por distancia.
+- **Perfil** (`App.js`, `lib/tacto.js`, `componentes/Navegacion.js`): fila «Sonido y respuesta táctil» (enciende y
+  apaga la vibración de toda la app y lo recuerda; la app no tiene sonidos), fila «Descargar plataformas» (abre
+  `rwadar.csv`) y, en cada empresa u oferta guardada, «Detalles» y «Quitar».
+- **Academy:** sin cambios. El índice de la app ya lista todas las lecciones y se leen dentro; «Ver todas las
+  lecciones ↗» abre la página `/academy/`, igual que en la web.
+- **Sigue distinto de la web (a sabiendas):** las filas propias de la app en Perfil («Datos de esta app», «Borrar
+  datos del dispositivo», «Actualizar catálogo», «Cómo funciona la tokenización»); el botón de instalar de la
+  cabecera de la web (no tiene sentido en una app instalada); el «+» de la tarjeta de plataforma sigue («+ Seguir»)
+  donde la web compara.
+- **Pruebas:** `npm test` en `rwadar-movil`, 731 de 731 (nuevas: `filtros-plataformas`, `ofertas-mapa-orden`). La
+  página del mapa se probó en Chromium con las ubicaciones reales (teselas, puntos, agrupaciones y mensajes).
+
 ## 7 de diciembre de 2026 (88) · Claude · App: Ofertas, Plataformas (cabecera), Academy y Perfil, como la web del móvil
 
 - **Orden de Víctor:** «toda la app, no dejes ninguna pestaña ni ninguna parte por copiar» y, el mismo día, **la

@@ -79,6 +79,13 @@ export function Icono({ nombre, color = C.tx2, tamano = UI.icono }) {
           <Circle cx="12" cy="17" r="1" fill={color} stroke="none" />
         </>
       ) : null}
+      {nombre === 'sonido' ? (
+        <>
+          <Path d="M4 9v6h4l5 4V5L8 9z" {...comun} />
+          <Path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11" {...comun} />
+        </>
+      ) : null}
+      {nombre === 'descargar' ? <Path d="M12 4v12M7 11l5 5 5-5M5 20h14" {...comun} /> : null}
       {nombre === 'actualizar' ? (
         <>
           <Path d="M19 8a7.5 7.5 0 1 0 .2 7.5" {...comun} />

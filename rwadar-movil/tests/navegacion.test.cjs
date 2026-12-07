@@ -253,9 +253,10 @@ test('Ofertas: la cabecera sigue el orden de la web móvil y la lista lleva la d
   assert.match(lista, /<SinOfertas/);
 
   const mandos = leer('componentes', 'OfertasMandos.js');
-  // Los dos órdenes que la app tiene; ninguno por rentabilidad.
-  assert.match(mandos, /\['nuevas', 'Más nuevas primero'\],\s*\['aldia', 'Las más al día primero'\],\s*\]\);/);
-  assert.doesNotMatch(mandos, /[Rr]entabilidad/);
+  // Los cinco órdenes del selector de la web, con su texto (07/12/2026: «toda la app, no dejes ninguna parte por
+  // copiar»); abre con «Más nuevas primero».
+  assert.match(mandos, /\['nuevas', 'Más nuevas primero'\],\s*\['aldia', 'Las más al día primero'\],\s*\['rent', 'Rentabilidad publicada \(mayor primero\)'\],\s*\['min', 'Mínimo en euros \(menor primero\)'\],\s*\['az', 'Empresa \(A-Z\)'\],\s*\]\);/);
+  assert.match(app, /const \[ordenOfertas, setOrdenOfertas\] = useState\('nuevas'\);/);
   assert.match(mandos, /accessibilityRole="radio" accessibilityState=\{\{ checked: valor === orden \}\}/);
   assert.match(mandos, /accessibilityLabel="¿Cómo ordenamos\?" accessibilityState=\{\{ expanded: criteriosAbiertos \}\}/);
   assert.match(mandos, /accessibilityState=\{\{ selected: activo \}\} accessibilityLabel=\{`Filtrar por \$\{texto\}`\}/);

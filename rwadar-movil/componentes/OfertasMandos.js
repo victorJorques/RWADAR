@@ -25,11 +25,17 @@ import { OFERTA_DESTACADA } from '../lib/destacadas';
 import { textosInicio } from '../lib/inicio-contenido';
 import { URL_COLABORADORAS } from './Colaboradoras';
 
-/* Los dos órdenes que la app tiene, con el texto del selector de la web. */
+/* Los cinco órdenes del selector de la web, con su mismo texto. */
 export const ORDENES_OFERTAS = Object.freeze([
   ['nuevas', 'Más nuevas primero'],
   ['aldia', 'Las más al día primero'],
+  ['rent', 'Rentabilidad publicada (mayor primero)'],
+  ['min', 'Mínimo en euros (menor primero)'],
+  ['az', 'Empresa (A-Z)'],
 ]);
+
+/* «¿Cómo ordenamos?», tal cual lo dice la web. */
+export const COMO_ORDENAMOS = 'El orden inicial prioriza las referencias con condiciones actuales documentadas; después, las fuentes en conflicto, las que no se pudieron confirmar y las pendientes de revisión. Dentro de cada grupo usamos la fecha de consulta de la fuente y el nombre. Los pagos no influyen en el orden. Un precio por token no equivale al mínimo para entrar.';
 
 /* Nombres cortos de las pastillas, los mismos de la web y de Plataformas. */
 const CATEGORIA_CORTA = Object.freeze({

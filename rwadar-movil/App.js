@@ -10,7 +10,8 @@ import {
 import { GeistMono_500Medium } from '@expo-google-fonts/geist-mono';
 
 import { C, COLOR_CATEGORIA, iniciales, T, E, R, F, UI } from './lib/tema';
-import { tacto } from './lib/tacto';
+import { tacto, tactoActivo, cargarTacto, ponerTacto } from './lib/tacto';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
   cargarCatalogo, cargarFuera, siguiendo, alternarSeguimiento, novedades, configurarAccesoCatalogo,
   sincronizarSeguimientoPendiente, borrarDatosDispositivo,
@@ -43,7 +44,7 @@ import Compartir, { ORIGEN_WEB as ORIGEN_COMPARTIR } from './componentes/Compart
 import Colaboradoras from './componentes/Colaboradoras';
 import { fichaPropia, ofertaDestacada } from './lib/destacadas';
 import {
-  CabeceraColeccionOfertas, CategoriasOferta, IntroOfertas, NotaDestacada, OrdenOfertas, SinOfertas, TituloBloqueOfertas,
+  CabeceraColeccionOfertas, CategoriasOferta, COMO_ORDENAMOS, IntroOfertas, NotaDestacada, OrdenOfertas, SinOfertas, TituloBloqueOfertas,
   categoriasDeOfertas,
 } from './componentes/OfertasMandos';
 import Academy from './componentes/Academy';
@@ -69,19 +70,23 @@ import { crearCarteraCuenta } from './lib/cartera-cuenta';
 import { BackHandler } from 'react-native';
 import {
   DetalleOferta, ExclusionesOfertas, FichaOferta, FichaGrupoOfertas,
-  agruparOfertasLectura, ordenarOfertasLectura,
+  agruparOfertasLectura, ordenarOfertasLectura, ordenarOfertasPor,
 } from './componentes/Ofertas';
 import { imagenEditorialOferta } from './fixtures/imagenes-editoriales';
 import { resumenOferta } from './lib/ficha-editorial';
 import { enSeleccionOferta } from './lib/transparencia';
 import { accesibleEnPais } from './lib/disponibilidad-pais';
 import { SelectorPais, usePais } from './componentes/Pais';
-import { ordenarPlataformasMasNuevas } from './lib/orden-plataformas';
+import { FILTROS_VACIOS, cumpleFiltros, filtrosActivos, ordenarPlataformas, regionesDe } from './lib/filtros-plataformas';
+import { BotonFiltros, PanelFiltrosPlataformas, TablaPlataformas, VistaPlataformas } from './componentes/PlataformasMandos';
+import OfertasMapa, { VistaOfertas } from './componentes/OfertasMapa';
 import { esNueva, ordenarMasNuevas } from './lib/recien-anadidas';
 import { PantallaNovedades, VentanaAvisos, VentanaNovedades, useNovedadesRwadar } from './componentes/NovedadesRwadar';
 import { estadoAvisosMovil, textosNovedades } from './lib/novedades-rwadar';
 
 const URL_PRIVACIDAD = 'https://rwadar.pages.dev/privacidad';
+// El registro público que la web descarga en «Descargar plataformas».
+const URL_REGISTRO_CSV = 'https://rwadar.pages.dev/rwadar.csv';
 const URL_PRIVACIDAD_AVISOS = `${URL_PRIVACIDAD}#avisos-novedades`;
 // Las novedades de RWAdar salieron de Inicio con el rediseño del 10/11/2026.
 // Desde el 12/11/2026 salen en una ventana al abrir la app y en Perfil, con
@@ -177,11 +182,22 @@ export default function App() {
   const [categoria, setCategoria] = useState('');
   // Plataformas: el radar va plegado, como en la web del móvil; «Ver el radar» lo abre.
   const [radarAbierto, setRadarAbierto] = useState(false);
+  // Plataformas, como la web: «Fichas | Tabla», el panel de filtros y el orden.
+  const [vistaPlataformas, setVistaPlataformas] = useState('fichas');
+  const [filtrosPlataformasAbiertos, setFiltrosPlataformasAbiertos] = useState(false);
+  const [filtrosPlataformas, setFiltrosPlataformas] = useState(FILTROS_VACIOS);
+  const [ordenPlataformas, setOrdenPlataformas] = useState('nuevas');
   const [busquedaOfertas, setBusquedaOfertas] = useState('');
   const [grupoOfertas, setGrupoOfertas] = useState('principales');
   // Orden de Ofertas, como el selector de la web: «aldia» o «nuevas».
   // Por defecto, las más nuevas primero (26/11/2026, como la web).
   const [ordenOfertas, setOrdenOfertas] = useState('nuevas');
+  // «Lista | Mapa», como la web: el mapa sitúa las ofertas con ubicación documentada.
+  const [vistaOfertas, setVistaOfertas] = useState('lista');
+  const [tocandoMapa, setTocandoMapa] = useState(false);
+  // «Sonido y respuesta táctil» del Perfil: la vibración de toda la app, recordada en el teléfono.
+  const [conTacto, setConTacto] = useState(tactoActivo());
+  useEffect(() => { let vivo = true; cargarTacto(AsyncStorage).then((v) => { if (vivo) setConTacto(v); }); return () => { vivo = false; }; }, []);
   // Categoría elegida en las pastillas de Ofertas («» = Todas), como #emiFiltros de la web (07/12/2026).
   const [categoriaOferta, setCategoriaOferta] = useState('');
   const [proveedorOferta, setProveedorOferta] = useState('');
@@ -571,8 +587,10 @@ export default function App() {
   const visibles = useMemo(() => {
     const q = busqueda.trim().toLowerCase();
     // Las más nuevas primero (27/11/2026), como la web; sin fecha, al final y por nombre.
-    return ordenarPlataformasMasNuevas(radar.filter((p) => {
+    // Desde el 07/12/2026, también por nombre y con los filtros de la web.
+    return ordenarPlataformas(radar.filter((p) => {
       if (categoria && p.categoria !== categoria) return false;
+      if (!cumpleFiltros(p, filtrosPlataformas)) return false;
       if (!q) return true;
       const verificacion = p.verificacionLocal;
       const textoVerificado = verificacion ? [
@@ -586,8 +604,12 @@ export default function App() {
       return [p.nombre, p.categoria, p.region, p.cadenas, ...textoVerificado,
         traducir(p.region, 'en'), traducir(p.categoria, 'en'), traducir(p.actor, 'en')]
         .join(' ').toLowerCase().includes(q);
-    }));
-  }, [radar, busqueda, categoria]);
+    }), ordenPlataformas);
+  }, [radar, busqueda, categoria, filtrosPlataformas, ordenPlataformas]);
+  const regionesPlataformas = useMemo(() => regionesDe(radar), [radar]);
+  const hayFiltroPlataformas = !!(busqueda || categoria || filtrosActivos(filtrosPlataformas));
+  // «Limpiar filtros» de la web (resetAll): todo menos la vista y el orden.
+  const limpiarPlataformas = () => { setBusqueda(''); setFiltrosPlataformas(FILTROS_VACIOS); filtrar(''); };
 
   // País de residencia (27/11/2026): la disponibilidad de cada oferta y el filtro «Solo las disponibles en tu país».
   const pais = usePais();
@@ -615,8 +637,13 @@ export default function App() {
       if (proveedorOferta && oferta.plataformaSlug !== proveedorOferta) return false;
       return pasaFiltrosOferta(oferta);
     }));
-    return ordenOfertas === 'nuevas' ? ordenarMasNuevas(lista) : lista;
+    return ordenOfertas === 'nuevas' ? ordenarMasNuevas(lista) : ordenarOfertasPor(lista, ordenOfertas);
   }, [ofertasDelGrupo, pasaFiltrosOferta, proveedorOferta, ordenOfertas, pais.version]);
+  // El mapa enseña las tres colecciones a la vez, con la categoría, el país y la búsqueda puestos.
+  const coleccionesMapa = useMemo(() => ({
+    principales: ofertas.filter(pasaFiltrosOferta), secundario: secundario.filter(pasaFiltrosOferta),
+    en_camino: enCamino.filter(pasaFiltrosOferta),
+  }), [ofertas, secundario, enCamino, pasaFiltrosOferta, pais.version]);
   // Las pastillas de categoría salen de todo el catálogo: no cambian al pasar de Principales a Reventa.
   const categoriasOferta = useMemo(() => categoriasDeOfertas(todasOfertas), [todasOfertas]);
   const columnasOfertas = anchoPantalla >= 1120 ? 3 : anchoPantalla >= 720 ? 2 : 1;
@@ -971,7 +998,7 @@ export default function App() {
               ref={listaPlataformas}
               onContentSizeChange={(_, alto) => { medidasPlataformas.current.alto = alto; bajarADescartadas(); }}
               key={`plataformas-${columnasPlataformas}`}
-              data={visibles}
+              data={vistaPlataformas === 'tabla' ? [] : visibles}
               keyExtractor={(p) => p.slug}
               numColumns={columnasPlataformas}
               columnWrapperStyle={e.filaPlataformas}
@@ -987,11 +1014,15 @@ export default function App() {
                       franja del radar (plegado; «Ver el radar» lo abre con toda su
                       animación, lectura, puntos y filtros), las categorías con su
                       recuento y la línea de resultados. */}
-                  <Text style={e.platTitulo} accessibilityRole="header">Explorar plataformas</Text>
+                  <View style={e.platCab}>
+                    <Text style={e.platTitulo} accessibilityRole="header">Explorar plataformas</Text>
+                    <VistaPlataformas vista={vistaPlataformas}
+                      onCambiar={(v) => { tacto.eleccion(); setVistaPlataformas(v); }} />
+                  </View>
                   <View style={e.platColaboradoras}><Colaboradoras onAbrirEnlace={abrirEnlace} /></View>
 
-                  <View style={e.panelBusqueda}>
-                    <View style={e.busquedaFila}>
+                  <View style={[e.panelBusqueda, e.platBusqueda]}>
+                    <View style={[e.busquedaFila, e.platBusquedaCampo]}>
                       <Icono nombre="buscar" color={C.tx2} tamano={23} />
                       <TextInput
                         style={e.buscador}
@@ -1002,9 +1033,9 @@ export default function App() {
                         returnKeyType="search"
                         accessibilityLabel="Buscar plataforma o palabra clave"
                       />
-                      {busqueda || categoria ? (
+                      {hayFiltroPlataformas ? (
                         <Pressable
-                          onPress={() => { setBusqueda(''); filtrar(''); }}
+                          onPress={limpiarPlataformas}
                           style={({ pressed }) => [e.limpiar, pressed && e.pulsadoSuave]}
                           accessibilityRole="button"
                           accessibilityLabel="Limpiar búsqueda y filtros"
@@ -1014,7 +1045,15 @@ export default function App() {
                         </Pressable>
                       ) : null}
                     </View>
+                    <BotonFiltros abierto={filtrosPlataformasAbiertos} filtros={filtrosPlataformas}
+                      onPress={() => { tacto.abrir(); setFiltrosPlataformasAbiertos((v) => !v); }} />
                   </View>
+                  {filtrosPlataformasAbiertos ? (
+                    <PanelFiltrosPlataformas filtros={filtrosPlataformas} orden={ordenPlataformas} regiones={regionesPlataformas}
+                      onFiltros={(f) => { tacto.eleccion(); setFiltrosPlataformas(f); }}
+                      onOrden={(o) => { tacto.eleccion(); setOrdenPlataformas(o === 'nombre' ? 'nombre' : 'nuevas'); }}
+                      onLimpiar={limpiarPlataformas} />
+                  ) : null}
 
                   <View style={e.radarFranja}>
                     <View style={e.radarFranjaMini}><RadarMini datos={radar} lado={56} /></View>
@@ -1052,6 +1091,12 @@ export default function App() {
                     <Text noTraducir style={e.platCuentaCifra}>{visibles.length}</Text>
                     {' '}{traducir(`de ${radar.length} plataformas · última revisión ${ultimaRevisionPlataformas}`)}
                   </Text>
+                  {visibles.length ? (
+                    <Text style={e.platNotaPortadas}>Portadas ilustrativas, no logotipos ni fotos de la empresa</Text>
+                  ) : null}
+                  {vistaPlataformas === 'tabla' && visibles.length ? (
+                    <TablaPlataformas plataformas={visibles} onAbrir={(p) => abrir(p)} />
+                  ) : null}
                 </View>
               }
               renderItem={({ item }) => (
@@ -1059,13 +1104,13 @@ export default function App() {
                   onAbrir={() => abrir(item)} onSeguir={() => alternar(item)}
                   deshabilitado={procesandoSeguimiento} />
               )}
-              ListEmptyComponent={
+              ListEmptyComponent={vistaPlataformas === 'tabla' && visibles.length ? null : (
                 <EstadoVacioResultados
                   texto={nadaQueVer}
-                  sePuedeLimpiar={radar.length > 0 && !!(busqueda || categoria)}
-                  onLimpiar={() => { setBusqueda(''); filtrar(''); }}
+                  sePuedeLimpiar={radar.length > 0 && hayFiltroPlataformas}
+                  onLimpiar={limpiarPlataformas}
                 />
-              }
+              )}
               ListFooterComponent={
                 <View onLayout={(ev) => { medidasPlataformas.current.pie = ev.nativeEvent.layout.height; bajarADescartadas(); }}>
                   <Descartadas fuera={fuera} />
@@ -1078,7 +1123,8 @@ export default function App() {
           {pestana === 'buscar' && vistaBuscar === 'ofertas' ? (
             <FlatList
               key={`ofertas-${columnasOfertas}-${grupoOfertas}-${grupoProveedorAbierto || 'lista'}`}
-              data={filasOfertas}
+              data={vistaOfertas === 'mapa' ? [] : filasOfertas}
+              scrollEnabled={!(vistaOfertas === 'mapa' && tocandoMapa)}
               extraData={`${pais.version}:${guardadas.join('|')}`}
               keyExtractor={(fila) => fila.slug}
               numColumns={columnasOfertas}
@@ -1105,10 +1151,12 @@ export default function App() {
                     onAlternarCriterios={() => setCriteriosOfertasAbiertos(actual => !actual)}
                     explicacion={ordenOfertas === 'nuevas'
                       ? 'Primero, las que hemos añadido al radar más recientemente. El orden no depende de pagos ni de rentabilidades.'
+                      : ['rent', 'min', 'az'].includes(ordenOfertas) ? COMO_ORDENAMOS
                       : filasOfertas[0]?.seleccion
                       ? 'Arriba, la Selección RWAdar: las que pasan las 5 comprobaciones de transparencia. Después, las referencias con cifras comprobables y luego las pendientes o con conflicto. El orden no depende de pagos ni de rentabilidades.'
                       : 'Primero, las referencias con cifras comprobables y luego las pendientes o con conflicto. El orden no depende de pagos ni de rentabilidades.'} />
-                  <View style={[e.busquedaFila, e.busquedaFilaOfertas]}>
+                  <View style={e.ofertasBusqueda}>
+                  <View style={[e.busquedaFila, e.busquedaFilaOfertas, e.ofertasBusquedaCampo]}>
                     <Icono nombre="buscar" color={C.senal} tamano={18} />
                     <TextInput
                       style={e.buscador}
@@ -1131,7 +1179,12 @@ export default function App() {
                       </Pressable>
                     ) : null}
                   </View>
+                  <VistaOfertas vista={vistaOfertas} onCambiar={(v) => { tacto.eleccion(); setVistaOfertas(v); }} />
+                  </View>
                   <SelectorPais pais={pais} pildoras />
+                  {/* En «Mapa», como la web: sin las pestañas de colección ni la lista;
+                      las categorías y, debajo, el mapa con sus ofertas situadas. */}
+                  {vistaOfertas !== 'mapa' ? <View>
                   <View style={e.selectorOfertas} accessibilityRole="tablist"
                     accessibilityLabel="Seleccionar grupo de ofertas">
                     <SegmentoOferta texto={`Principales ${ofertas.length}`} activo={grupoOfertas === 'principales'}
@@ -1182,6 +1235,16 @@ export default function App() {
                         : 'Ofertas anunciadas en su fuente. No confirman que vayan a abrir, cuándo lo harán ni que puedas invertir.'}</Text>
                     </View>
                   ) : null}
+                  </View> : (
+                    <View>
+                      <CategoriasOferta categorias={categoriasOferta} elegida={categoriaOferta}
+                        onElegir={(valor) => { tacto.eleccion(); setCategoriaOferta(valor); }} />
+                      <OfertasMapa colecciones={coleccionesMapa} onAbrirEnlace={abrirEnlace}
+                        onAbrirOferta={(oferta) => { tacto.abrir(); setOfertaAbierta(oferta); }}
+                        onTocarMapa={setTocandoMapa}
+                        onVolverLista={() => { tacto.eleccion(); setTocandoMapa(false); setVistaOfertas('lista'); }} />
+                    </View>
+                  )}
                 </View>
               }
               renderItem={({ item }) => (
@@ -1199,7 +1262,7 @@ export default function App() {
                       onAbrir={() => { tacto.abrir(); setOfertaAbierta(item.oferta); }} />}
                 </View>
               )}
-              ListEmptyComponent={
+              ListEmptyComponent={vistaOfertas === 'mapa' ? null :
                 <SinOfertas
                   busqueda={todasOfertas.length ? busquedaOfertas : ''}
                   texto={todasOfertas.length ? '' : 'No hay un catálogo de ofertas vigente disponible. Desliza hacia abajo para reintentar.'}
@@ -1207,7 +1270,7 @@ export default function App() {
                 />
               }
               ListFooterComponent={<View>
-                {filasOfertas.length ? <Text style={e.notaImagenes}>Imágenes ilustrativas, no fotos del activo</Text> : null}
+                {filasOfertas.length && vistaOfertas !== 'mapa' ? <Text style={e.notaImagenes}>Imágenes ilustrativas, no fotos del activo</Text> : null}
                 <ExclusionesOfertas datos={exclusionesOfertas} onAbrirEnlace={abrirEnlace} />
                 <View style={{ paddingHorizontal: UI.margen }}><Colaboradoras onAbrirEnlace={abrirEnlace} /></View>
               </View>}
@@ -1253,6 +1316,14 @@ export default function App() {
               onNovedades={() => { tacto.abrir(); novedadesRwadar.verDetalle(); }}
               onContacto={() => abrirEnlace('mailto:rwadares@gmail.com')}
               onBorrar={confirmarBorrado}
+              onQuitarEmpresa={(p) => alternar(p)}
+              onQuitarOferta={(oferta) => alternarGuardada(oferta)}
+              conTacto={conTacto}
+              onAlternarTacto={() => {
+                const nuevo = !conTacto; setConTacto(nuevo);
+                ponerTacto(nuevo, AsyncStorage).then(() => { if (nuevo) tacto.seguir(); });
+              }}
+              onDescargarRegistro={() => abrirEnlace(URL_REGISTRO_CSV)}
               inversionInicial={inversionInicial}
               onConsumirInversion={() => setInversionInicial(null)}
               enfocarAvisos={enfocarAvisosPerfil}
@@ -1499,6 +1570,7 @@ function PantallaPerfil({
   seguidas, ofertasGuardadas, guardadasRetiradas = 0, sinConexion, estadoAvisos, procesandoAvisos,
   refrescando, borrando, onActualizar, onAbrirEmpresa, onAbrirOferta, onExplorar, onActivarAvisos, onAjustes,
   onExplicar, onPrivacidad, onPolitica, onContacto, onBorrar, inversionInicial, onConsumirInversion,
+  onQuitarEmpresa, onQuitarOferta, conTacto = true, onAlternarTacto, onDescargarRegistro,
   idioma, textosVersion, comprobandoVersion, onActualizarApp, avisosNovedades = false, casillaAlta = false, panelNovedades = null,
   enfocarAvisos = false, onAvisosEnfocados, ultimaNovedad = '', onNovedades,
 }) {
@@ -1635,7 +1707,8 @@ function PantallaPerfil({
         {seguidas.length ? seguidas.map((p) => (
           <FilaGuardada key={p.slug} sigla={iniciales(p.nombre)} colorSigla={COLOR_CATEGORIA[p.categoria]}
             titulo={p.nombre} detalle={[p.actor || p.categoria, p.region].filter(Boolean)}
-            etiqueta={`Abrir la ficha de ${p.nombre}`} onPress={() => onAbrirEmpresa(p)} />
+            etiqueta={`Abrir la ficha de ${p.nombre}`} onPress={() => onAbrirEmpresa(p)}
+            onQuitar={onQuitarEmpresa ? () => onQuitarEmpresa(p) : undefined} />
         )) : (
           <Pressable onPress={onExplorar} accessibilityRole="button"
             accessibilityLabel="Abre Buscar y pulsa «+ Seguir» en una empresa"
@@ -1649,7 +1722,8 @@ function PantallaPerfil({
         {ofertasGuardadas.length ? ofertasGuardadas.map((o) => (
           <FilaGuardada key={o.slug} titulo={o.titulo} original={o.plataformaNombre}
             detalle={[o.categoria].filter(Boolean)} accion="Ver ficha"
-            etiqueta={`Ver ficha de ${o.titulo}`} onPress={() => onAbrirOferta(o)} />
+            etiqueta={`Ver ficha de ${o.titulo}`} onPress={() => onAbrirOferta(o)}
+            onQuitar={onQuitarOferta ? () => onQuitarOferta(o) : undefined} />
         )) : (
           <Pressable onPress={onExplorar} accessibilityRole="button"
             accessibilityLabel="Abre una oferta y pulsa la estrella. Guardar no es invertir."
@@ -1716,8 +1790,9 @@ function PantallaPerfil({
       </GrupoMenu>
 
       {/* «Privacidad y preferencias»: la política, los datos de la app (aquí en
-          lugar de «Datos de una cuenta anterior») y el borrado, en coral como
-          «Borrar lo guardado aquí». La app no tiene el ajuste de sonido de la web. */}
+          lugar de «Datos de una cuenta anterior»), «Sonido y respuesta táctil»
+          (enciende y apaga la vibración de toda la app; la app no tiene
+          sonidos) y el borrado, en coral como «Borrar lo guardado aquí». */}
       <GrupoMenu titulo="Privacidad y preferencias">
         <FilaMenu
           icono="privacidad"
@@ -1730,6 +1805,12 @@ function PantallaPerfil({
           titulo="Datos de esta app"
           subtitulo="Qué se guarda y cómo eliminarlo"
           onPress={onPrivacidad}
+        />
+        <FilaMenu
+          icono="sonido"
+          titulo="Sonido y respuesta táctil"
+          subtitulo={conTacto ? 'Activado' : 'Desactivado'}
+          onPress={onAlternarTacto}
         />
         <FilaMenu
           icono="borrar"
@@ -1751,6 +1832,12 @@ function PantallaPerfil({
           subtitulo={sinConexion ? 'Volver a intentar la conexión' : 'Descargar los últimos datos verificados'}
           onPress={onActualizar}
           cargando={refrescando}
+        />
+        <FilaMenu
+          icono="descargar"
+          titulo="Descargar plataformas"
+          subtitulo="Registro público en formato CSV"
+          onPress={onDescargarRegistro}
         />
         <FilaMenu
           icono="ayuda"
@@ -1803,10 +1890,10 @@ function GrupoMenu({ titulo, cuenta, suelto = false, children }) {
    .perfil-oferta de la web (07/12/2026): la sigla con el color de la
    categoría, el nombre, una línea de detalle y la flecha (o «Ver ficha»).
    Toda la tarjeta abre la ficha. */
-function FilaGuardada({ sigla, colorSigla, titulo, original, detalle = [], accion, etiqueta, onPress }) {
-  return (
+function FilaGuardada({ sigla, colorSigla, titulo, original, detalle = [], accion, etiqueta, onPress, onQuitar }) {
+  const fila = (
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={etiqueta}
-      style={({ pressed }) => [e.guardada, pressed && e.pulsadoSuave]}>
+      style={({ pressed }) => [e.guardada, onQuitar && e.guardadaConPie, pressed && e.pulsadoSuave]}>
       {sigla ? (
         <View style={[e.guardadaSigla, { backgroundColor: colorSigla || C.sup3 }]}>
           <Text noTraducir style={e.monoTxt}>{sigla}</Text>
@@ -1824,6 +1911,23 @@ function FilaGuardada({ sigla, colorSigla, titulo, original, detalle = [], accio
       {accion ? <Text style={e.guardadaAccion}>{accion}</Text>
         : <View style={e.guardadaFlecha}><Icono nombre="flecha" color={C.tx} tamano={18} /></View>}
     </Pressable>
+  );
+  if (!onQuitar) return fila;
+  /* Como .perfil-oferta de la web: debajo, «Detalles» y «Quitar». */
+  return (
+    <View style={e.guardadaCaja}>
+      {fila}
+      <View style={e.guardadaPie}>
+        <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={etiqueta}
+          style={({ pressed }) => [e.guardadaBoton, pressed && e.pulsadoSuave]}>
+          <Text style={e.guardadaBotonTxt}>Detalles</Text>
+        </Pressable>
+        <Pressable onPress={onQuitar} accessibilityRole="button" accessibilityLabel={`${traducir('Quitar')}: ${titulo}`}
+          style={({ pressed }) => [e.guardadaBoton, pressed && e.pulsadoSuave]}>
+          <Text style={e.guardadaBotonTxt}>Quitar</Text>
+        </Pressable>
+      </View>
+    </View>
   );
 }
 
@@ -2525,7 +2629,11 @@ const e = StyleSheet.create({
   contador: { ...T.dato, fontSize: 12, color: C.tx3 },
   filaOfertas: { gap: 12 },
   filaPlataformas: { gap: HUECO_TARJETAS },
-  platTitulo: { ...T.titular, fontSize: 24, lineHeight: 29, color: C.tx, marginTop: 6 },
+  platCab: { flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between', gap: 12, marginTop: 6 },
+  platTitulo: { ...T.titular, flex: 1, minWidth: 0, fontSize: 24, lineHeight: 29, color: C.tx },
+  platBusqueda: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  platBusquedaCampo: { flex: 1, minWidth: 0 },
+  platNotaPortadas: { ...T.menor, fontSize: 12, lineHeight: 17, color: C.tx3, marginBottom: 8 },
   platColaboradoras: { marginTop: -10, marginBottom: 4 },
   radarFranja: {
     flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, marginBottom: 12,
@@ -2567,6 +2675,8 @@ const e = StyleSheet.create({
   segmentoOfertaTxtOn: { color: C.tx, fontFamily: F.semi },
   // El buscador de Ofertas: lupa verde de 18 px y 12 px de margen, como #emiBuscar.
   busquedaFilaOfertas: { minHeight: 48, marginTop: 6, paddingHorizontal: 12, gap: 9 },
+  ofertasBusqueda: { flexDirection: 'row', alignItems: 'flex-end', gap: 8 },
+  ofertasBusquedaCampo: { flex: 1, minWidth: 0 },
   resultadoCompacto: { ...T.menor, fontSize: 13, lineHeight: 19, color: C.tx3, marginTop: 6 },
   // «12 de 32 principales» (.catalogo-recuento) y el aviso de la lista (.catalogo-nota-movil).
   recuentoOfertas: { ...T.menor, fontFamily: F.semi, fontSize: 13, lineHeight: 18, color: C.senal, marginTop: 8 },
@@ -2765,6 +2875,11 @@ const e = StyleSheet.create({
     backgroundColor: C.ton,
   },
   guardadaAccion: { fontFamily: F.semi, fontSize: 13, lineHeight: 18, color: C.senal, paddingHorizontal: 8 },
+  guardadaCaja: { backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd, borderRadius: R.l, overflow: 'hidden' },
+  guardadaConPie: { borderWidth: 0, borderRadius: 0, backgroundColor: 'transparent' },
+  guardadaPie: { flexDirection: 'row', gap: 8, paddingHorizontal: 12, paddingBottom: 12 },
+  guardadaBoton: { flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center', borderRadius: R.m, backgroundColor: C.ton },
+  guardadaBotonTxt: { fontFamily: F.semi, fontSize: 13.5, lineHeight: 18, color: C.tx },
   filaMenu: {
     minHeight: 70, flexDirection: 'row', alignItems: 'center', gap: 10,
     paddingHorizontal: 14, paddingVertical: 11,
