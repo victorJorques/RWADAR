@@ -13,8 +13,9 @@
      de OpenStreetMap), que solo se abre cuando la persona pulsa «Cargar
      mapa»: hasta entonces no se pide nada a OpenStreetMap.
 
-   La app no pide la ubicación del teléfono: «Usar mi ubicación» de la web
-   necesita un permiso que este binario no lleva.
+   «Usar mi ubicación» (desde la 1.4.3, lib/ubicacion.js) pide el permiso
+   solo al pulsarlo, usa la posición una vez para ordenar por distancia y
+   no la guarda: aquí están la distancia y el orden, los de la web.
    --------------------------------------------------------------------- */
 import { COLOR_CATEGORIA } from './tema';
 import { LEAFLET_CSS, LEAFLET_JS } from './leaflet-incrustado';
@@ -89,6 +90,31 @@ export function dentroDeLimites(filas = [], limites = null) {
   return filas.filter(({ ubicacion: p }) => p.lat >= sur && p.lat <= norte && p.lng >= oeste && p.lng <= este);
 }
 
+/* Distancia en línea recta, en km (la misma fórmula de la web). */
+export function distanciaKm(a, b) {
+  if (!conCoordenadas(a) || !conCoordenadas(b)) return null;
+  const r = Math.PI / 180, dLat = (b.lat - a.lat) * r, dLng = (b.lng - a.lng) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLng / 2) ** 2;
+  return 6371.0088 * 2 * Math.atan2(Math.sqrt(Math.min(1, h)), Math.sqrt(Math.max(0, 1 - h)));
+}
+
+/* Con un origen (tu ubicación o el centro de la zona), lo más cercano primero. */
+export function ordenarPorDistancia(filas = [], origen = null) {
+  return filas.map((f) => ({ ...f, distanciaKm: distanciaKm(origen, f.ubicacion) })).sort((a, b) =>
+    (a.distanciaKm ?? Infinity) - (b.distanciaKm ?? Infinity) ||
+    String(a.oferta.titulo).localeCompare(String(b.oferta.titulo), 'es'));
+}
+
+export const textoKm = (d) => (d < 1 ? '< 1 km' : `${new Intl.NumberFormat('es-ES').format(Math.round(d))} km`);
+
+/* El centro de la zona buscada: el de la caja que contiene sus puntos. */
+export function centroDe(filas = []) {
+  const puntos = filas.map((f) => f.ubicacion).filter(conCoordenadas);
+  if (!puntos.length) return null;
+  const lats = puntos.map((p) => p.lat), lngs = puntos.map((p) => p.lng);
+  return { lat: (Math.min(...lats) + Math.max(...lats)) / 2, lng: (Math.min(...lngs) + Math.max(...lngs)) / 2 };
+}
+
 export const fechaMapa = (iso) => String(iso || '').split('-').reverse().join('/');
 
 /* Lo mínimo que la página del mapa necesita de cada punto. */
@@ -107,7 +133,9 @@ export const jsonSeguro = (valor) => JSON.stringify(valor)
 
 /* La página del mapa. Leaflet va dentro; las teselas salen de OpenStreetMap.
    Habla con la app por mensajes: «puntos» al tocar un marcador, «limites» al
-   mover el mapa y «teselas» si el mapa base no carga. */
+   mover el mapa y «teselas» si el mapa base no carga. La app le pasa tu
+   posición con `ubicar` (un punto azul) y la retira con `quitarUbicacion`:
+   la página no la pide ni la envía a ningún sitio. */
 export function htmlMapa(puntos = [], { js = LEAFLET_JS, css = LEAFLET_CSS } = {}) {
   const sinCierre = (codigo) => String(codigo).replace(/<\/(script|style)/gi, '<\\/$1');
   return `<!doctype html><html lang="es"><head><meta charset="utf-8">
@@ -131,7 +159,7 @@ html,body,#m{height:100%;margin:0;background:#171614}
  if(typeof L==='undefined'){enviar({tipo:'error'});return;}
  var mapa=L.map('m',{zoomControl:false,worldCopyJump:true,maxZoom:TOPE}).setView([47.5,14.5],5);
  L.control.zoom({position:'bottomright'}).addTo(mapa);
- var capa=L.layerGroup().addTo(mapa),mal=0,bien=0;
+ var capa=L.layerGroup().addTo(mapa),mal=0,bien=0,yo=null;
  function agrupar(){
   var grupos=[];
   puntos.forEach(function(p){
@@ -167,6 +195,15 @@ html,body,#m{height:100%;margin:0;background:#171614}
   dibujar();
  };
  window.reintentar=function(){mal=0;bien=0;teselas.redraw();};
+ window.ubicar=function(lat,lng,cerca){
+  if(typeof lat!=='number'||typeof lng!=='number'||!isFinite(lat)||!isFinite(lng))return;
+  if(yo)mapa.removeLayer(yo);
+  yo=L.circleMarker([lat,lng],{radius:8,color:'#fff',weight:3,fillColor:'#2463cf',fillOpacity:1,interactive:false}).addTo(mapa);
+  var c=Array.isArray(cerca)?cerca.filter(function(p){return Array.isArray(p)&&isFinite(p[0])&&isFinite(p[1]);}):[];
+  if(c.length)mapa.fitBounds(L.latLngBounds([[lat,lng]].concat(c)),{padding:[48,48],maxZoom:13,animate:false});
+  else mapa.setView([lat,lng],10,{animate:false});
+ };
+ window.quitarUbicacion=function(){if(yo){mapa.removeLayer(yo);yo=null;}};
  mapa.on('zoomend',dibujar);mapa.on('moveend',limites);
  window.pintar(puntos,true);
  var teselas=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,

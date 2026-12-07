@@ -59,14 +59,14 @@ test('google-services.json no está en el repositorio ni se le puede referenciar
   assert.match(fs.readFileSync(path.join(RAIZ, '..', '.easignore'), 'utf8'), /^google-services\.json$/m);
 });
 
-test('el runtime resuelto con app.config.js es 1.4.2(24), con y sin la variable', async () => {
+test('el runtime resuelto con app.config.js es 1.4.3(25), con y sin la variable', async () => {
   const { getConfig } = require('@expo/config');
   const { getRuntimeVersionAsync } = require('@expo/config-plugins/build/utils/Updates');
   for (const variables of [{}, { GOOGLE_SERVICES_JSON: '/tmp/x.json' }]) {
     const { exp, dynamicConfigPath } = conEntorno(variables, () => getConfig(RAIZ, { skipSDKVersionRequirement: true }));
     assert.equal(dynamicConfigPath, path.join(RAIZ, 'app.config.js'));
     assert.equal(exp.android.googleServicesFile, variables.GOOGLE_SERVICES_JSON);
-    assert.equal(await getRuntimeVersionAsync(RAIZ, exp, 'android'), '1.4.2(24)');
+    assert.equal(await getRuntimeVersionAsync(RAIZ, exp, 'android'), '1.4.3(25)');
     assert.ok(!exp.android.blockedPermissions.includes('android.permission.POST_NOTIFICATIONS'));
   }
 });

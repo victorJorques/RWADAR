@@ -13,8 +13,9 @@
 
    El mapa es una página dentro de la app (lib/mapa-ofertas.js) que no puede
    salir a ningún otro sitio: los enlaces se abren fuera, en el navegador.
-   La app no usa la ubicación del teléfono: «Usar mi ubicación» de la web no
-   está (este binario no lleva ese permiso).
+   «Usar mi ubicación» (1.4.3) hace lo mismo que en la web: pide el permiso
+   solo al pulsarlo, usa la posición una vez para ordenar por distancia y no
+   la guarda (lib/ubicacion.js). «Quitar mi ubicación» la retira.
    --------------------------------------------------------------------- */
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Modal, StyleSheet } from 'react-native';
@@ -27,8 +28,10 @@ import { ImagenOferta } from './Ofertas';
 import { nombreCortoCategoria } from './OfertasMandos';
 import {
   COLECCIONES_MAPA, NOMBRE_COLECCION, ORIGEN_MAPA, PRECISION_MAPA, URL_PRIVACIDAD_MAPA, URL_PRIVACIDAD_OSM, URL_UBICACIONES,
-  buscarEnZona, dentroDeLimites, fechaMapa, htmlMapa, jsonSeguro, puntosParaMapa, unirOfertas, validarUbicaciones,
+  buscarEnZona, centroDe, dentroDeLimites, fechaMapa, htmlMapa, jsonSeguro, ordenarPorDistancia, puntosParaMapa, textoKm,
+  unirOfertas, validarUbicaciones,
 } from '../lib/mapa-ofertas';
+import { TEXTO_UBICACION, pedirUbicacionUnaVez } from '../lib/ubicacion';
 
 const NOMBRE_CORTO_COLECCION = { principales: 'Principal', secundario: 'Reventa', en_camino: 'Próxima' };
 const cuantas = (n) => `${n} ${traducir(n === 1 ? 'oferta' : 'ofertas')}`;
@@ -53,6 +56,10 @@ export default function OfertasMapa({ colecciones = {}, onAbrirOferta, onAbrirEn
   const [limites, setLimites] = useState(null);            // «Buscar aquí»
   const [elegidos, setElegidos] = useState(null);          // lo tocado en el mapa
   const [sinTeselas, setSinTeselas] = useState(false);
+  const [origen, setOrigen] = useState(null);              // { lat, lng, tipo: 'ubicacion' | 'zona' }: solo en memoria
+  const [pidiendo, setPidiendo] = useState(false);
+  const [estado, setEstado] = useState('');                // el aviso de la web (role=status)
+  const peticion = useRef(0);
   const web = useRef(null);
   const vista = useRef(null);
   const encuadrar = useRef(true);
@@ -72,9 +79,11 @@ export default function OfertasMapa({ colecciones = {}, onAbrirOferta, onAbrirEn
     .flatMap(([valor]) => (colecciones[valor] || []).map((oferta) => ({ ...oferta, coleccionMapa: valor }))),
   [colecciones, coleccion]);
   const conPunto = useMemo(() => (Array.isArray(ubicaciones) ? unirOfertas(elegibles, ubicaciones) : []), [elegibles, ubicaciones]);
-  const filas = useMemo(() => dentroDeLimites(buscarEnZona(conPunto, zona), limites)
-    .slice().sort((a, b) => String(a.oferta.titulo).localeCompare(String(b.oferta.titulo), 'es')),
-  [conPunto, zona, limites]);
+  const filas = useMemo(() => {
+    const visibles = dentroDeLimites(buscarEnZona(conPunto, zona), limites);
+    return origen ? ordenarPorDistancia(visibles, origen)
+      : visibles.slice().sort((a, b) => String(a.oferta.titulo).localeCompare(String(b.oferta.titulo), 'es'));
+  }, [conPunto, zona, limites, origen]);
   const enLista = elegidos ? filas.filter((f) => elegidos.includes(f.oferta.slug)) : filas;
   const huella = filas.map((f) => f.oferta.slug).join(',');
 
@@ -102,7 +111,39 @@ export default function OfertasMapa({ colecciones = {}, onAbrirOferta, onAbrirEn
     return false;
   };
 
-  const verTodo = () => { setZona(''); setLimites(null); setElegidos(null); setColeccion('todas'); };
+  const verTodo = () => {
+    setZona(''); setLimites(null); setElegidos(null); setColeccion('todas');
+    setOrigen((o) => (o?.tipo === 'zona' ? null : o));
+  };
+  /* «Usar mi ubicación»: el permiso se pide aquí, al pulsar, y en ningún otro sitio. */
+  const usarUbicacion = async () => {
+    if (pidiendo) return;
+    const solicitud = ++peticion.current;
+    setPidiendo(true); setEstado(TEXTO_UBICACION.esperando);
+    const r = await pedirUbicacionUnaVez();
+    if (solicitud !== peticion.current) return;
+    setPidiendo(false);
+    if (!r.ok) { setEstado(TEXTO_UBICACION[r.motivo] || TEXTO_UBICACION.error); return; }
+    const punto = { ...r.punto, tipo: 'ubicacion' };
+    // La vista incluye tu punto y las tres ofertas más cercanas, como en la web.
+    const cerca = ordenarPorDistancia(buscarEnZona(conPunto, ''), punto).slice(0, 3).map((f) => [f.ubicacion.lat, f.ubicacion.lng]);
+    encuadrar.current = false;
+    setZona(''); setLimites(null); setElegidos(null); setOrigen(punto);
+    web.current?.injectJavaScript?.(`window.ubicar&&window.ubicar(${Number(punto.lat)},${Number(punto.lng)},${jsonSeguro(cerca)});true;`);
+    setEstado(TEXTO_UBICACION.usada);
+  };
+  const quitarUbicacion = () => {
+    ++peticion.current; setPidiendo(false); setOrigen(null);
+    web.current?.injectJavaScript?.('window.quitarUbicacion&&window.quitarUbicacion();true;');
+    setEstado(TEXTO_UBICACION.quitada);
+  };
+  /* Buscar una zona y pulsar «ir»: las distancias parten de su centro (como la web). */
+  const irAZona = () => {
+    const centro = zona.trim() ? centroDe(buscarEnZona(conPunto, zona)) : null;
+    if (!centro) return;
+    setOrigen((o) => (o?.tipo === 'ubicacion' ? o : { ...centro, tipo: 'zona' }));
+    setEstado('Zona encontrada en las ubicaciones documentadas. Las distancias parten de su centro.');
+  };
   const buscarAqui = () => { if (!vista.current) return; encuadrar.current = false; setElegidos(null); setLimites({ ...vista.current }); };
   const categorias = Object.keys(COLOR_CATEGORIA).filter((c) => filas.some((f) => f.oferta.categoria === c));
   const sinPunto = elegibles.length - conPunto.length;
@@ -134,6 +175,7 @@ export default function OfertasMapa({ colecciones = {}, onAbrirOferta, onAbrirEn
         {masInfo ? (
           <View style={e.masCaja}>
             <Text style={e.masParrafo}>OpenStreetMap recibe tu IP y la zona del mapa que miras para servir la cartografía. La búsqueda por zona se hace en tu navegador. RWAdar no recibe ni guarda tu ubicación.</Text>
+            <Text style={e.masParrafo}>«Usar mi ubicación» pide permiso por separado, la usa una sola vez y no la guarda.</Text>
             <Text style={e.masParrafo}>Solo situamos activos con ubicación documentada. Distinguimos la ciudad aproximada del punto indicado por el proveedor.</Text>
             <View style={e.masEnlaces}>
               <Text style={e.enlace} accessibilityRole="link" onPress={() => onAbrirEnlace?.(URL_PRIVACIDAD_MAPA)}>Privacidad del mapa</Text>
@@ -155,8 +197,20 @@ export default function OfertasMapa({ colecciones = {}, onAbrirOferta, onAbrirEn
         </Svg>
         <TextInput style={e.zonaCampo} value={zona} placeholder="Ciudad, país o dirección" placeholderTextColor={C.tx3}
           onChangeText={(t) => { setElegidos(null); setLimites(null); setZona(t); }} returnKeyType="search"
+          onSubmitEditing={irAZona}
           accessibilityLabel="Localidad, país o dirección documentada" />
+        <Pressable onPress={usarUbicacion} disabled={pidiendo} hitSlop={4}
+          style={({ pressed }) => [e.ubicacion, origen?.tipo === 'ubicacion' && e.ubicacionOn, pidiendo && e.cargarOff, pressed && e.pulsado]}
+          accessibilityRole="button" accessibilityLabel="Usar mi ubicación"
+          accessibilityState={{ disabled: pidiendo, selected: origen?.tipo === 'ubicacion' }}>
+          <Svg width={20} height={20} viewBox="0 0 24 24" fill="none" accessible={false}>
+            <Circle cx={12} cy={12} r={3.2} stroke={origen?.tipo === 'ubicacion' ? C.s0 : C.tx} strokeWidth={1.75} />
+            <Path d="M12 2.5v3.3M12 18.2v3.3M2.5 12h3.3M18.2 12h3.3" stroke={origen?.tipo === 'ubicacion' ? C.s0 : C.tx} strokeWidth={1.75} strokeLinecap="round" />
+            <Circle cx={12} cy={12} r={7} stroke={origen?.tipo === 'ubicacion' ? C.s0 : C.tx} strokeWidth={1.75} />
+          </Svg>
+        </Pressable>
       </View>
+      {estado ? <Text style={e.estado} accessibilityRole="alert" accessibilityLiveRegion="polite">{estado}</Text> : null}
       <View style={e.chips}>
         <Pressable onPress={() => setSelector(true)} style={({ pressed }) => [e.chip, pressed && e.pulsado]}
           accessibilityRole="button" accessibilityLabel="Qué ofertas ver" accessibilityValue={{ text: nombreColeccion }}>
@@ -208,14 +262,26 @@ export default function OfertasMapa({ colecciones = {}, onAbrirOferta, onAbrirEn
       </View>
 
       <Text noTraducir style={e.resultadosTit} accessibilityRole="header" accessibilityLiveRegion="polite">
-        {`${cuantas(enLista.length)} ${traducir(limites || zona.trim() ? 'en esta zona' : 'en el mapa')}`}
+        {origen?.tipo === 'ubicacion' ? `${cuantas(enLista.length)}${traducir(', por distancia a tu ubicación')}`
+          : `${cuantas(enLista.length)} ${traducir(limites || zona.trim() ? 'en esta zona' : 'en el mapa')}`}
       </Text>
+      {origen ? (
+        <Text style={e.origen}>
+          {origen.tipo === 'ubicacion' ? 'Distancias en línea recta desde tu ubicación, que no se guarda.'
+            : 'Distancias en línea recta desde el centro de la zona.'}
+        </Text>
+      ) : null}
+      {origen?.tipo === 'ubicacion' ? (
+        <Pressable onPress={quitarUbicacion} style={({ pressed }) => [e.chip, e.chipSuelto, pressed && e.pulsado]} accessibilityRole="button">
+          <Text style={e.chipTxt}>Quitar mi ubicación</Text>
+        </Pressable>
+      ) : null}
       {elegidos ? (
         <Pressable onPress={() => setElegidos(null)} style={({ pressed }) => [e.chip, e.chipSuelto, pressed && e.pulsado]} accessibilityRole="button">
           <Text style={e.chipTxt}>Ver todo</Text>
         </Pressable>
       ) : null}
-      {enLista.map(({ oferta, ubicacion }) => (
+      {enLista.map(({ oferta, ubicacion, distanciaKm }) => (
         <View key={oferta.slug} style={e.fila}>
           <View style={e.filaCab}>
             <ImagenOferta oferta={oferta} decorativa estilo={e.filaImg} />
@@ -226,6 +292,7 @@ export default function OfertasMapa({ colecciones = {}, onAbrirOferta, onAbrirEn
                 <Text style={e.filaTipo}>{oferta.categoria}</Text>
                 <Text noTraducir style={e.filaTipo}> · </Text>
                 <Text style={e.filaTipo}>{NOMBRE_CORTO_COLECCION[oferta.coleccionMapa] || NOMBRE_COLECCION[oferta.coleccionMapa]}</Text>
+                {Number.isFinite(distanciaKm) ? <Text noTraducir style={e.filaTipo}>{` · ≈ ${textoKm(distanciaKm)}`}</Text> : null}
               </View>
               <View style={e.filaLinea}>
                 <IconoLugar color={C.tx3} tamano={13} />
@@ -329,6 +396,11 @@ const e = StyleSheet.create({
   // .mapa-mandos: buscador por zona y las tres pastillas.
   zona: { minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 14, borderRadius: R.m, backgroundColor: C.ton, marginTop: 4 },
   zonaCampo: { ...T.cuerpo, flex: 1, color: C.tx, paddingVertical: 10 },
+  // .mapa-ubicacion: el botón redondo de «Usar mi ubicación», dentro del buscador.
+  ubicacion: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', marginRight: -6, backgroundColor: C.s3 },
+  ubicacionOn: { backgroundColor: C.senal },
+  estado: { ...T.menor, fontSize: 13.5, lineHeight: 19, color: C.tx2, marginTop: 8 },
+  origen: { ...T.menor, fontSize: 13, lineHeight: 19, color: C.tx2, marginBottom: 8 },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 8, marginBottom: 12 },
   chip: { minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, borderRadius: R.p, backgroundColor: C.ton },
   chipSuelto: { alignSelf: 'flex-start', marginBottom: 8 },

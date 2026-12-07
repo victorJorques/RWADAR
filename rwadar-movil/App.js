@@ -2376,6 +2376,13 @@ function Privacidad({ visible, onCerrar, onBorrar, borrando, estadoCuenta, idiom
               </>
             )}
 
+            {/* 1.4.3 (07/12/2026): el mapa de Ofertas y «Usar mi ubicación». Con las
+                mismas frases del mapa: nada se conecta hasta «Cargar mapa» y la
+                ubicación solo se pide al pulsar su botón, una vez, sin guardarla. */}
+            <Text style={e.privacidadTit}>Privacidad del mapa</Text>
+            <Text style={e.privacidadParrafo}>Al cargarlo, OpenStreetMap recibe tu IP. RWAdar no guarda tu ubicación.</Text>
+            <Text style={e.privacidadParrafo}>«Usar mi ubicación» pide permiso por separado, la usa una sola vez y no la guarda.</Text>
+
             {/* El «latido» de Firebase (docs/tareas/APK-1.4.2-NOTIFICACIONES.md, «Al día
                 06/11/2026, tarde», punto 3): ocurre ya en la 1.4.2 aunque el push esté
                 apagado. Mientras el botón siga oculto, no se promete nada que no exista. */}

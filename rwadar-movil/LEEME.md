@@ -53,7 +53,7 @@ de apoyo, pero no sustituye probar el APK en un móvil real.
 ## La OTA y su guardián
 
 La app recibe mejoras por OTA (Expo Updates): `updates.enabled` es `true` y la
-runtime usa la política `nativeVersion`, que hoy resuelve Android `1.4.2(24)`
+runtime usa la política `nativeVersion`, que hoy resuelve Android `1.4.3(25)` (la 1.4.2 era `1.4.2(24)`)
 en el canal `production`. Una OTA solo puede llevar JavaScript y activos.
 
 Antes de enviar una OTA, el guardián comprueba que no ha cambiado nada nativo
