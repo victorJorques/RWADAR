@@ -31,6 +31,7 @@ function radar(width=360) {
     react:{createElement,useRef:v=>({current:v}),useState:v=>[v,()=>{}],useEffect(){},useMemo:fn=>fn()},
     'react-native':native,'react-native-svg':Object.fromEntries(['default','Circle','Defs','G','Line','Path','RadialGradient','Stop','Text'].map(x=>[x,x])),
     '../lib/tema':tema,'../lib/verificacion-local':{etiquetaEstadoVerificacionLocal:()=> 'Sin comprobar'},
+    '../lib/altas-plataformas-contenido':cargar('lib/altas-plataformas-contenido.js',{}),
   },{info:(prefix,data)=>{assert.equal(prefix,'RWADAR_RADAR_TOUCH');trazas.push(JSON.parse(data));}});
   return {...r,styles,trazas};
 }
@@ -123,4 +124,38 @@ test('la escala de lectura crece sin bloquear fuente del sistema ni fijar altura
   // Cinco botones: el rótulo baja a 11 px (GUIA-ACABADOS §6; ESPEC-INICIO §4) y sigue sin altura fija.
   assert.match(nav,/fontSize: 11, lineHeight: 15/);
   assert.doesNotMatch(nav,/e\.etiqueta[^\n]*numberOfLines/);
+});
+
+test('con el catálogo real (124 plataformas) el radar dibuja solo las que caben sin pisarse, como la web (07/12/2026)',()=>{
+  const ui = radar();
+  const g = ui.GEOMETRIA_RADAR;
+  const lista = JSON.parse(fs.readFileSync(path.join(ROOT,'..','rwadar-app','data','verificaciones','2026-12-07-v2','lectura-despues-de-aplicar','plataformas-v2.json'),'utf8'));
+  const datos124 = lista.map(p=>({slug:p.slug,nombre:p.nombre,categoria:p.categoria,acceso:p.acceso,
+    verificacionLocal:p.verificacion_local?{acceso:p.verificacion_local.acceso}:null}));
+  assert.equal(datos124.length,124);
+  const puntos = ui.puntosRadarVisibles(datos124,{ahora:new Date('2026-12-07T12:00:00Z')});
+  assert.ok(puntos.length>=40 && puntos.length<124,'dibuja '+puntos.length);
+  // La destacada entra la primera mientras dura; pasada su fecha, ya no tiene preferencia.
+  assert.ok(puntos.some(q=>q.p.slug==='hausera'));
+  // Cada punto es una plataforma del catálogo, sin repetir y en el orden de la lista.
+  const orden = puntos.map(q=>datos124.indexOf(q.p));
+  assert.ok(orden.every((i,n)=>i>=0 && (n===0 || i>orden[n-1])));
+  const cats = Object.keys(tema.COLOR_CATEGORIA);
+  for(let i=0;i<puntos.length;i++) {
+    const a=puntos[i];
+    assert.ok(Math.hypot(a.x-g.cx,a.y-g.cy)+g.radioHalo+g.trazoHalo/2<=g.radio-g.margen+1e-9,a.p.slug);
+    const centro=-90+cats.indexOf(a.p.categoria)*60;
+    let ang=Math.atan2(a.y-g.cy,a.x-g.cx)*180/Math.PI;
+    while(ang-centro>180)ang-=360; while(ang-centro<-180)ang+=360;
+    assert.ok(Math.abs(ang-centro)<=28+1e-6,a.p.slug+' fuera de su sector');
+    for(let j=i+1;j<puntos.length;j++) {
+      const b=puntos[j];
+      assert.ok(Math.hypot(a.x-b.x,a.y-b.y)>=ui.SEPARACION_RADAR,`${a.p.slug} pisa a ${b.p.slug}`);
+    }
+  }
+  // Entre dos puntos queda hueco: la separación (la de la web, 13 de 136) es mayor que el punto con su borde.
+  assert.ok(Math.abs(ui.SEPARACION_RADAR-13*119/136)<1e-9 && ui.SEPARACION_RADAR>2*g.radioPunto+1.4);
+  // Una lista corta que ya cabe se dibuja entera, en el mismo sitio que antes.
+  const pocas = datos124.filter((p,i)=>i%12===0);
+  assert.deepEqual(ui.puntosRadarVisibles(pocas).map(q=>[q.p.slug,q.x,q.y]),ui.puntosRadar(pocas).map(q=>[q.p.slug,q.x,q.y]));
 });
