@@ -162,9 +162,11 @@ test('app · Colabora: enlace a la transparencia comercial y la fila de Perfil d
   await new Promise((r) => setImmediate(r));
 
   const app = leer('App.js');
-  assert.match(app, /titulo="Contactar sobre mis datos"\s*subtitulo="Datos y privacidad · rwadares@gmail\.com"/);
+  // Como en la web del móvil (07/12/2026): «Contactar» y, debajo, para qué es y a qué correo.
+  assert.match(app, /titulo="Contactar"\s*subtitulo="Datos y privacidad · rwadares@gmail\.com"/);
+  assert.equal(en.Contactar, 'Contact');
   assert.equal(en['Datos y privacidad · rwadares@gmail.com'], 'Data and privacy · rwadares@gmail.com');
-  // abrirEnlace() deja abrir el mailto nuevo, y es el que usan «Contactar sobre mis datos».
+  // abrirEnlace() deja abrir el mailto nuevo, y es el que usa «Contactar».
   assert.match(app, /let permitido = valor === 'mailto:rwadares@gmail\.com';/);
   assert.ok((app.match(/abrirEnlace\('mailto:rwadares@gmail\.com'\)/g) || []).length >= 2);
   for (const f of ['App.js', 'lib/idioma-en.js', 'componentes/Colabora.js', 'componentes/Cuenta.js'])

@@ -198,8 +198,18 @@ test('entrar no conserva la contraseña escrita mientras se procesa ni al cambia
 
 test('lista remota, abrir ficha, selector y quitar no confunden los favoritos locales', async () => {
   const p = pantalla(autenticada);
+  // Como la hoja «Tu cuenta» de la web del móvil (07/12/2026): la lista vive en
+  // el desplegable «Cuenta y plataformas que sigues», cerrado al entrar.
+  const DESPLEGABLE = 'Cuenta y plataformas que sigues';
+  assert.deepEqual(p.boton(DESPLEGABLE).props.accessibilityState, { expanded: false });
+  assert.doesNotMatch(p.texto(), /Estas empresas se sincronizan con tu cuenta|Lista de seguimiento/);
+  assert.equal(p.boton('Ver Empresa Uno'), undefined);
+  assert.ok(p.boton('Cerrar sesión') && p.boton('Borrar mi cuenta'), 'salir y borrar quedan a la vista, al pie');
+  await p.pulsar(DESPLEGABLE);
+  assert.deepEqual(p.boton(DESPLEGABLE).props.accessibilityState, { expanded: true });
   assert.match(p.texto(), /Tu cuenta · web y app/);
   assert.match(p.texto(), /Estas empresas se sincronizan con tu cuenta/);
+  assert.match(p.texto(), /Lista de seguimiento/);
   assert.doesNotMatch(p.texto(), /token|monedero/);
   await p.pulsar('Ver Empresa Uno'); assert.ok(p.llamadas.some(([n, dato]) => n === 'abrir' && dato === 'uno'));
   await p.pulsar('Añadir una empresa');
@@ -211,7 +221,7 @@ test('lista remota, abrir ficha, selector y quitar no confunden los favoritos lo
 });
 
 test('editar nombre y actualizar la lista tienen acciones reales y explícitas', async () => {
-  const p = pantalla(autenticada); await p.pulsar('Editar nombre');
+  const p = pantalla(autenticada); await p.pulsar('Cuenta y plataformas que sigues'); await p.pulsar('Editar nombre');
   p.campo('Nombre (opcional)', 'Ana Local'); await p.pulsar('Guardar nombre');
   assert.deepEqual(p.llamadas.find(([n]) => n === 'guardarPerfil')[1], { nombre: 'Ana Local' });
   await p.pulsar('Actualizar mi lista'); assert.ok(p.llamadas.some(([n]) => n === 'refrescar'));
@@ -274,9 +284,11 @@ test('los enlaces legales no llevan contraseñas, tokens ni parámetros de sesi�
   assert.doesNotMatch(fs.readFileSync(ARCHIVO, 'utf8'), /pages\.dev\/condiciones/);
 });
 
-test('todos los botones reales tienen diana mínima de 48 y etiquetas accesibles', () => {
-  for (const estado of [{}, autenticada]) {
+test('todos los botones reales tienen diana mínima de 48 y etiquetas accesibles', async () => {
+  // Con sesión, también con «Cuenta y plataformas que sigues» abierto (07/12/2026).
+  for (const [estado, abrir] of [[{}, false], [autenticada, false], [autenticada, true]]) {
     const p = pantalla(estado);
+    if (abrir) await p.pulsar('Cuenta y plataformas que sigues');
     for (const n of nodos(p.pintar()).filter((n) => n.type === 'Pressable')) {
       assert.ok(n.props.accessibilityLabel);
       const estilos = typeof n.props.style === 'function' ? n.props.style({ pressed: false }) : [n.props.style];
@@ -293,10 +305,15 @@ test('el componente nativo se renderiza también con react-native-web, sin Auth 
   for (const estado of [{ disponible: false }, { disponible: true, estado: 'sin-sesion' }, { disponible: true, ...autenticada }]) {
     const html = renderToStaticMarkup(React.createElement(Cuenta, { controlador, estado, plataformas: [],
       onAbrirEmpresa() {}, onAbrirEnlace() {} }));
-    assert.match(html, /Cuentas en preparación|Entra en tu cuenta|Tu perfil/);
+    assert.match(html, /Cuentas en preparación|Entra en tu cuenta|Cuenta y plataformas que sigues/);
     assert.doesNotMatch(html, /undefined|access_token|refresh_token/);
     if (estado.estado === 'sin-sesion') assert.match(html, /type="password"/);
-    if (estado.estado === 'autenticada') assert.match(html, /Lista de seguimiento/);
+    // Con sesión: el nombre y el correo arriba, el desplegable cerrado y los dos botones del pie.
+    if (estado.estado === 'autenticada') {
+      assert.match(html, /Ana/); assert.match(html, /ana@ejemplo\.test/);
+      assert.match(html, /Cerrar sesión/); assert.match(html, /Borrar mi cuenta/);
+      assert.doesNotMatch(html, /Lista de seguimiento/);
+    }
   }
 });
 
@@ -333,39 +350,126 @@ function seccionesPerfil() {
     useState: inicial => [typeof inicial === 'function' ? inicial() : inicial, () => {}],
     useEffect() {}, useRef: inicial => ({ current: inicial }),
     StyleSheet: { create: (s) => s }, T: tema.T, C: colores, USUARIO_LOCAL: true,
+    iniciales: (nombre) => String(nombre).slice(0, 2).toUpperCase(), COLOR_CATEGORIA: {},
   };
   for (const nombre of ['View', 'Text', 'ScrollView', 'RefreshControl', 'Pressable', 'Marca', 'Icono',
-    'Cuenta', 'GrupoMenu', 'FilaMenu', 'PanelAvisos', 'SafeAreaView', 'ActivityIndicator', 'Colabora', 'Colaboradoras']) entorno[nombre] = nombre;
+    'Cuenta', 'GrupoMenu', 'FilaMenu', 'FilaGuardada', 'MisInversiones', 'PanelAvisos', 'SafeAreaView', 'ActivityIndicator', 'Colabora', 'Colaboradoras']) entorno[nombre] = nombre;
   return new Function(...Object.keys(entorno), `${js}; return { PantallaPerfil, Cabecera, PreparandoAcceso, e };`)(...Object.values(entorno));
 }
+
+/* Los hijos directos del panel de Perfil, en orden. Los fragmentos (<>…</>)
+   llegan sin tipo en este entorno de prueba y se abren. */
+function hijosPerfil(perfil) {
+  const abrir = (lista) => lista.flat(Infinity).filter((n) => n && typeof n === 'object')
+    .flatMap((n) => (n.type === undefined ? abrir(n.children || []) : [n]));
+  return abrir(perfil.children || []);
+}
+const sesionPerfil = { disponible: true, estado: 'autenticada',
+  usuario: { id: 'usuaria-local', correo: 'ana@ejemplo.test' }, perfil: { nombre: 'Ana' } };
 
 test('la nota después de Cuenta queda separada y no hereda el margen negativo de ofertas retiradas', () => {
   const ui = seccionesPerfil();
   const perfil = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: { disponible: true },
     seguidas: [], ofertasGuardadas: [], guardadasRetiradas: 1 });
-  const hijos = perfil.children.flat(Infinity).filter((n) => n && typeof n === 'object');
+  const hijos = hijosPerfil(perfil);
   const posicionCuenta = hijos.findIndex((n) => n.type === 'Cuenta');
   assert.ok(posicionCuenta >= 0);
   const nota = hijos[posicionCuenta + 1];
   assert.equal(nota.type, 'Text');
   assert.match(texto(nota), /Los siguientes favoritos se guardan solo en este dispositivo/);
   assert.equal(nota.props.style, ui.e.notaFavoritosLocales);
-  assert.equal(nota.props.style.marginTop, 16, 'la nota debe empezar debajo del borde de la tarjeta');
-  assert.equal(nota.props.style.marginBottom, 22);
+  // Como la nota de la web del móvil (07/12/2026): 14 por encima y, debajo, el margen del primer grupo.
+  assert.equal(nota.props.style.marginTop, 14, 'la nota debe empezar debajo del borde de la tarjeta');
+  assert.equal(nota.props.style.marginBottom, undefined);
   assert.notEqual(nota.props.style, ui.e.notaGuardadas);
   const historica = hijos.find((n) => n.type === 'Text' && texto(n).includes('Una oferta guardada'));
   assert.equal(historica.props.style, ui.e.notaGuardadas);
-  assert.equal(historica.props.style.marginTop, -14);
-  assert.equal(ui.e.grupoSeccion.marginBottom, 25, 'el margen histórico compensa el negativo de la nota de retiradas');
+  assert.ok(historica.props.style.marginTop > 0, 'la nota de retiradas ya no sube con un margen negativo');
+  assert.equal(ui.e.grupoSeccion.marginTop, 26, 'cada grupo se separa por arriba, como .movil-menu-grupo');
+  assert.equal(ui.e.grupoSeccion.marginBottom, undefined, 'sin el margen histórico que compensaba el negativo');
 });
 
-test('la cabecera de Perfil distingue cero, un guardado y varios guardados', () => {
+test('Perfil con sesión: tarjeta «Tu perfil», «Ver mis inversiones» y los grupos en el orden de la web del móvil', () => {
   const ui = seccionesPerfil();
-  for (const [guardados, esperado] of [[0, 'Lo que guardas, avisos y privacidad'],
-    [1, '1 guardado en este dispositivo'], [2, '2 guardados en este dispositivo']]) {
+  const perfil = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: sesionPerfil,
+    seguidas: [{ slug: 'uno', nombre: 'Empresa Uno', categoria: 'Inmobiliario', region: 'España' }],
+    ofertasGuardadas: [{ slug: 'o1', titulo: 'Oferta Uno', plataformaNombre: 'Empresa Uno', categoria: 'Inmobiliario' },
+      { slug: 'o2', titulo: 'Oferta Dos', plataformaNombre: 'Empresa Dos' }] });
+  const hijos = hijosPerfil(perfil);
+  // 1. La tarjeta: rótulo, el nombre tal cual (es un dato), la frase de la web y los guardados.
+  const tarjeta = hijos[0];
+  assert.equal(tarjeta.type, 'View');
+  assert.match(texto(tarjeta), /Tu perfil/);
+  assert.match(texto(tarjeta), /Tu registro manual de compras, valoraciones y cobros, compartido entre la web y la app con tu cuenta\./);
+  const nombre = nodos(tarjeta).find((n) => n.type === 'Text' && texto(n) === 'Ana');
+  assert.equal(nombre.props.noTraducir, true); assert.equal(nombre.props.accessibilityRole, 'header');
+  const cifra = nodos(tarjeta).find((n) => n.type === 'Text' && (n.children || []).includes(3));
+  assert.ok(cifra, 'la tarjeta cuenta 1 empresa + 2 ofertas guardadas');
+  assert.match(texto(tarjeta), /Guardados/);
+  // 2. El botón verde y, después, la nota de los favoritos del dispositivo.
+  assert.equal(hijos[1].type, 'Pressable');
+  assert.equal(hijos[1].props.accessibilityLabel, 'Ver mis inversiones');
+  assert.equal(hijos[1].props.accessibilityRole, 'button');
+  assert.equal(hijos[2].props.style, ui.e.notaFavoritosLocales);
+  // La cuenta (nombre, Mis inversiones, lista, salir, borrar) no se pinta hasta abrirla.
+  assert.equal(nodos(perfil).some((n) => n.type === 'Cuenta' || n.type === 'MisInversiones'), false);
+  // 3. Los grupos, en el orden de la web; Colabora y la nota final cierran.
+  const orden = hijos.map((n) => n.type === 'GrupoMenu' ? n.props.titulo
+    : n.type === 'Colabora' ? 'Colabora' : n.type === 'Colaboradoras' ? 'Colaboradoras'
+      : nodos(n).some((h) => h.type === 'Text' && h.props.accessibilityRole === 'header' && texto(h) === 'Avisos') ? 'Avisos'
+        : n.type === 'Text' && /No es asesoramiento financiero/.test(texto(n)) ? 'nota' : null).filter(Boolean);
+  assert.deepEqual(orden, ['Empresas guardadas', 'Ofertas guardadas', 'Avisos', 'Novedades',
+    'Privacidad y preferencias', 'Datos y contacto', 'Colabora', 'nota', 'Colaboradoras']);
+  const grupos = hijos.filter((n) => n.type === 'GrupoMenu');
+  assert.deepEqual(grupos.slice(0, 2).map((g) => [g.props.cuenta, g.props.suelto]), [[1, true], [2, true]]);
+  // Cada guardada abre su ficha con una etiqueta que la nombra.
+  assert.deepEqual(nodos(grupos.slice(0, 2)).filter((n) => n.type === 'FilaGuardada').map((n) => n.props.etiqueta),
+    ['Abrir la ficha de Empresa Uno', 'Ver ficha de Oferta Uno', 'Ver ficha de Oferta Dos']);
+  // Nada de lo que había se pierde: todas las filas de siempre siguen en algún grupo.
+  const filas = nodos(grupos).filter((n) => n.type === 'FilaMenu').map((n) => n.props.titulo);
+  assert.deepEqual(filas, ['Novedades de RWAdar', 'Política de privacidad', 'Datos de esta app',
+    'Borrar datos del dispositivo', 'Actualizar catálogo', 'Cómo funciona la tokenización', 'Contactar']);
+  // Sin nombre guardado, lo de antes de la @; ese texto también es un dato.
+  const sinNombre = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: { ...sesionPerfil, perfil: null }, seguidas: [], ofertasGuardadas: [] });
+  const titulo = nodos(hijosPerfil(sinNombre)[0]).find((n) => n.type === 'Text' && n.props.accessibilityRole === 'header');
+  assert.equal(texto(titulo), 'ana'); assert.equal(titulo.props.noTraducir, true);
+});
+
+test('«Registrar inversión» desde una oferta abre la cuenta: volver, y dentro Mis inversiones', () => {
+  const ui = seccionesPerfil();
+  const perfil = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: sesionPerfil, seguidas: [], ofertasGuardadas: [],
+    inversionInicial: { slug: 'o1', titulo: 'Oferta Uno' } });
+  const hijos = hijosPerfil(perfil);
+  const volver = nodos(hijos[0]).find((n) => n.type === 'Pressable');
+  assert.equal(volver.props.accessibilityLabel, 'Volver'); assert.equal(volver.props.accessibilityRole, 'button');
+  assert.match(texto(hijos[0]), /Tu cuenta/);
+  assert.equal(hijos[1].type, 'Cuenta');
+  assert.equal(hijos.length, 2, 'con la cuenta abierta no se repite el resto de Perfil');
+  // Mientras se prepara el registro, el indicador; después, Mis inversiones (dentro de Cuenta).
+  const dentro = nodos(hijos[1].children);
+  assert.ok(dentro.some((n) => n.type === 'ActivityIndicator' && n.props.accessibilityLabel === 'Preparando mis inversiones'));
+  // Sin sesión confirmada no hay cuenta abierta que valga: se ve el formulario de entrar.
+  const sinSesion = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: { disponible: true }, seguidas: [], ofertasGuardadas: [],
+    inversionInicial: { slug: 'o1' } });
+  assert.equal(nodos(sinSesion).some((n) => n.type === 'Pressable' && n.props.accessibilityLabel === 'Volver'), false);
+  assert.equal(hijosPerfil(sinSesion)[0].type, 'Cuenta');
+});
+
+test('la cabecera de Perfil dice solo «Perfil»; los guardados se cuentan en la tarjeta', () => {
+  const ui = seccionesPerfil();
+  // Como la web del móvil (07/12/2026): sin la línea «N guardados en este dispositivo».
+  for (const guardados of [0, 1, 2]) {
     const cabecera = ui.Cabecera({ pestana: 'perfil', guardados });
-    assert.ok(nodos(cabecera).some((n) => n.type === 'Text' && texto(n) === esperado), esperado);
-    assert.doesNotMatch(texto(cabecera), /1 guardados/);
+    assert.ok(nodos(cabecera).some((n) => n.type === 'Text' && texto(n) === 'Perfil'));
+    assert.doesNotMatch(texto(cabecera), /guardado|Lo que guardas/);
+  }
+  // Cero, uno y varios siguen distinguiéndose: la cifra va en la tarjeta «Tu perfil».
+  for (const [seguidas, ofertas, esperado] of [[0, 0, 0], [1, 0, 1], [1, 1, 2]]) {
+    const perfil = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: sesionPerfil,
+      seguidas: Array.from({ length: seguidas }, (_, i) => ({ slug: `p${i}`, nombre: `Empresa ${i}` })),
+      ofertasGuardadas: Array.from({ length: ofertas }, (_, i) => ({ slug: `o${i}`, titulo: `Oferta ${i}` })) });
+    const tarjeta = hijosPerfil(perfil)[0];
+    assert.ok(nodos(tarjeta).some((n) => n.type === 'Text' && (n.children || []).includes(esperado)), `faltan ${esperado} guardados`);
   }
 });
 
@@ -437,6 +541,9 @@ test('perfil ofrece una sola opción de seguridad del móvil, refleja su estado 
     activar:async(valor)=>{cambios.push(valor);seguridad.activado=valor;return {ok:true};}};
   const p=pantalla(autenticada,{},seguridad);
   const etiqueta='Desbloquear con la seguridad del móvil';
+  // La opción está dentro de «Cuenta y plataformas que sigues» (07/12/2026); cerrado no hay interruptor.
+  assert.equal(nodos(p.pintar()).filter(n=>n.props?.accessibilityRole==='switch').length,0);
+  await p.pulsar('Cuenta y plataformas que sigues');
   assert.equal(nodos(p.pintar()).filter(n=>n.props?.accessibilityRole==='switch').length,1);
   assert.equal(p.boton(etiqueta).props.accessibilityState.checked,false);
   assert.match(p.texto(),/PIN que ya tengas en el móvil/);
