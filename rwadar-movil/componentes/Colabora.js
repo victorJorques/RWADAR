@@ -73,7 +73,8 @@ export default function Colabora({ enPerfil = false, abrirCorreo = (url) => Link
 const e = StyleSheet.create({
   /* El mismo ritmo que los bloques de Inicio: raya, título y aire. */
   bloque: { marginTop: 36, paddingTop: 32, borderTopWidth: 1, borderTopColor: C.bd },
-  bloquePerfil: { marginTop: 28, paddingTop: 24 },
+  // Como en el panel «Perfil» de la web del móvil (07/12/2026): 32 de aire y 28 bajo la raya.
+  bloquePerfil: { marginTop: 32, paddingTop: 28 },
   titulo: { fontFamily: F.negrita, fontSize: 24, lineHeight: 29, letterSpacing: -0.4, color: C.tx },
   tituloPerfil: { fontSize: 20, lineHeight: 25, letterSpacing: -0.3 },
   texto: { ...T.menor, fontSize: 16, lineHeight: 23, color: C.tx2, marginTop: 6 },

@@ -184,7 +184,8 @@ test('la Academy se pinta: índice y todas las lecciones publicadas', () => {
   // Con las nueve publicadas, el índice ya no tiene ninguna tarjeta «Próximamente».
   assert.equal((indice.match(/>Próximamente</g) || []).length, contenido.LECCIONES.length - publicadas.length);
   assert.equal(contenido.LECCIONES.length - publicadas.length, 0);
-  assert.match(indice, /0<\/span>|>0</);
+  // 07/12/2026: la pestaña, como la de la web del móvil. La tarjeta del libro dice cuántas llevas.
+  assert.ok(indice.includes('0 de 9 lecciones leídas'));
 
   for (const l of publicadas) {
     const html = renderToStaticMarkup(React.createElement(Academy, { ...props, slug: l.slug }));
@@ -210,4 +211,87 @@ test('la Academy se pinta: índice y todas las lecciones publicadas', () => {
   // Una lección que no existe nunca es un botón: «Próximamente».
   assert.equal(academy.resolverDestino('leccion:inventada').estado, 'proximamente');
   assert.equal(academy.resolverDestino('checklist-expediente').estado, 'proximamente');
+});
+
+/* 07/12/2026 · Víctor: «usa la versión de mi iPhone y pon todas las versiones
+   móviles como está». La pestaña Academy tiene los bloques de la web del móvil
+   (#movilPanelAcademy) y en su orden; la lección, los de su página. */
+test('la pestaña Academy sigue a la web del móvil: mismos bloques, mismo orden y sin frases de navegador', () => {
+  const React = require('react');
+  const { renderToStaticMarkup } = require('react-dom/server');
+  const rnw = require('react-native-web');
+  const progresoGuardado = { leidas: [], tests: {} };
+  const academy = cargar('componentes/Academy.js', {
+    'react-native': rnw,
+    '../lib/tacto': { tacto: new Proxy({}, { get: () => () => Promise.resolve() }) },
+    './Navegacion': { Icono: ({ nombre }) => React.createElement('i', { 'data-icono': nombre }) },
+    '../lib/datos': { leerProgresoAcademy: async () => progresoGuardado, guardarProgresoAcademy: async (p) => p },
+  });
+  // Como pestaña (sin onCerrar), igual que la monta App.js.
+  const props = { onAbrirLeccion() {}, onVolver() {}, onAccion() {}, onExplicar() {} };
+  const pestana = renderToStaticMarkup(React.createElement(academy.default, { ...props, slug: null }));
+
+  const orden = [
+    'data-icono="academy"', 'RWAdar Academy', '0 de 9 lecciones leídas',
+    'Empezar tutorial 3D', 'Lección en 3D: qué es tokenizar · Cuatro pasos, a tu ritmo', 'data-icono="flecha"',
+    'Lecciones desbloqueadas', '9 de 9 lecciones disponibles', 'Cada nivel responde a una pregunta. Ya puedes abrir todas las lecciones',
+    'Nivel 1 · Entender', 'Principiante', '¿Qué es esto y me afecta?', '>01<', 'Fundamentos · 10 min',
+    'Nivel 2 · Decidir', 'Intermedio', '>04<', 'Nivel 3 · Ponerlo en marcha', 'Avanzado', '>09<', 'Post-emisión · 17 min',
+    'Ver todas las lecciones', 'Las lecciones son de texto. De momento no hay vídeos.', 'Aviso importante',
+  ];
+  let desde = 0;
+  for (const pieza of orden) {
+    const sitio = pestana.indexOf(pieza, desde);
+    assert.ok(sitio >= 0, `falta «${pieza}» o va antes de tiempo`);
+    desde = sitio + pieza.length;
+  }
+  // La cabecera es la de la app: la pestaña ya no pinta la suya ni el diseño anterior.
+  for (const viejo of ['Volver a las lecciones', '>Lecciones<', 'Entiende la tokenización antes de decidir',
+    'Mira cómo se tokeniza un edificio', 'tutorial guiado']) {
+    assert.ok(!pestana.includes(viejo), `sigue «${viejo}»`);
+  }
+  // En la app se entra con cuenta y el progreso vive en el dispositivo: nada de «este navegador».
+  for (const falso of ['este navegador', 'Crea tu cuenta gratis', 'Gratis con tu cuenta']) {
+    assert.ok(!pestana.includes(falso), `la app dice «${falso}»`);
+  }
+  assert.ok(pestana.includes('Tu progreso se guarda solo en este dispositivo, separado por cuenta'));
+  assert.ok(pestana.includes('de 9 lecciones leídas en este dispositivo'));
+  assert.ok(!pestana.includes('undefined'));
+
+  const codigo = leer('componentes', 'Academy.js');
+  // «Ver todas las lecciones» abre el índice de la web por el mismo camino que «Abrir esta lección en la web».
+  assert.match(codigo, /const URL_INDICE = \(PUBLICADAS\[0\] \|\| LECCIONES\[0\] \|\| \{ url: '' \}\)\.url\.replace\(\/\[\^\/\]\+\$\/, ''\);/);
+  assert.match(codigo, /onAccion\?\.\(\{ app: 'web', url: URL_INDICE \}\)/);
+  assert.equal(publicadas[0].url.replace(/[^/]+$/, ''), 'https://rwadar.app/academy/');
+  // El tutorial 3D sigue entrando por onExplicar, con su etiqueta accesible.
+  assert.match(codigo, /onPress=\{\(\) => \{ tacto\.abrir\(\); onExplicar\(\); \}\}[\s\S]{0,200}accessibilityLabel="Empezar tutorial 3D"/);
+
+  // Con progreso, el título lo cuenta y cada fila lo dice.
+  // (El progreso se lee al montar; la primera pintura estática parte de cero: se comprueba el código.)
+  assert.match(codigo, /\{`\$\{leidas\} de \$\{PUBLICADAS\.length\} lecciones leídas`\}/);
+  assert.match(codigo, /leida \? '✓ Leída' : ''/);
+
+  // La lección: sobrelínea de la web, los cinco datos, los atajos y «En esta lección».
+  const leccion = renderToStaticMarkup(React.createElement(academy.default, { ...props, slug: 'quien-es-quien-actores-tokenizacion' }));
+  let sitio = 0;
+  for (const pieza of ['Volver a las lecciones', 'Lección 2 de 9 · Nivel 1 · Entender', 'Quién es quién en una tokenización',
+    '>Nivel<', '>Lectura<', '>Categoría<', '>Última revisión legal<', '>Jurisdicción<',
+    'En 30 segundos', '¿Con esto te basta? Ve directo al', 'test de 3 preguntas', 'siguiente paso', 'En esta lección',
+    'Glosario', 'Comprueba lo que has aprendido', 'Da el siguiente paso', 'Marcar como leída',
+    'Tu progreso se guarda solo en este dispositivo', '← Anterior · Lección 1', 'Siguiente → · Lección 3', 'Aviso importante']) {
+    const encontrado = leccion.indexOf(pieza, sitio);
+    assert.ok(encontrado >= 0, `la lección no tiene «${pieza}» en su sitio`);
+    sitio = encontrado + pieza.length;
+  }
+  assert.ok(!leccion.includes('este navegador'));
+  // El índice de la lección nace plegado; sus atajos bajan con el desplazamiento de la pantalla.
+  assert.match(codigo, /const \[indiceAbierto, setIndiceAbierto\] = useState\(false\);/);
+  assert.match(codigo, /desplazamiento\.current\?\.scrollTo\?\.\(\{ y: Math\.max\(0, y\), animated: true \}\)/);
+});
+
+test('App: la pestaña Academy lleva la cabecera de la app; dentro de una lección, la de la Academy', () => {
+  const app = leer('App.js');
+  assert.match(app, /\{pestana !== 'academy' \|\| !LECCIONES\.some\(\(l\) => l\.publicado && l\.slug === leccion\) \? \(\s*<Cabecera/);
+  assert.match(app, /academy: \{ titulo: 'Academy', subtitulo: '' \},/);
+  assert.match(leer('componentes', 'Academy.js'), /\{leccion \|\| onCerrar \? \(\s*<View style=\{e\.cab\}>/);
 });

@@ -34,7 +34,7 @@ function Campo({ etiqueta, valor, onChangeText, decimal: esDecimal = false, ...p
 }
 
 function Dato({ etiqueta, valor, destacado = false }) {
-  return <View style={e.dato}><Text style={e.etiqueta}>{etiqueta}</Text>
+  return <View style={e.dato}><Text style={e.datoEtiqueta}>{etiqueta}</Text>
     <Text noTraducir={/\d/.test(String(valor))} style={[e.valor, destacado && e.valorPrincipal]}>{valor}</Text></View>;
 }
 
@@ -263,18 +263,24 @@ export function CarteraUsuario({ usuarioId, ofertaInicial = null, onConsumirOfer
   </View>;
 }
 
+/* Las medidas del registro de la web del móvil (cartera-cuenta-ui, 07/12/2026:
+   «pon todas las versiones móviles como está»): título grande, resumen y
+   formulario en tarjetas del mismo fondo, cifras en negrita con su rótulo
+   gris y campos tonales sin borde. */
 const e = StyleSheet.create({
-  seccion: { marginBottom: 24 }, titulo: { ...T.seccion, color: C.tx, marginBottom: 8 },
+  seccion: { marginTop: 8, marginBottom: 12 },
+  titulo: { fontFamily: F.negrita, fontSize: 24, lineHeight: 30, letterSpacing: -0.6, color: C.tx, marginBottom: 8 },
   subtitulo: { ...T.ficha, color: C.tx, marginBottom: 8 }, nombre: { ...T.ficha, color: C.tx },
   nota: { ...T.menor, color: C.tx2, marginVertical: 5 }, vacio: { ...T.cuerpo, color: C.tx2, marginVertical: 12 },
   unidades: { ...T.cuerpoFte, color: C.senal, marginTop: 8 },
   tarjeta: { padding: 16, backgroundColor: C.sup, borderRadius: R.l, borderWidth: 1, borderColor: C.linea, marginTop: 14 },
-  resumen: { padding: 16, backgroundColor: C.sup2, borderRadius: R.l, borderWidth: 1, borderColor: C.senal34, marginTop: 12 },
+  resumen: { padding: 16, backgroundColor: C.sup, borderRadius: R.l, borderWidth: 1, borderColor: C.linea, marginTop: 12 },
   rejilla: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 12, rowGap: 16, marginVertical: 18 },
   dato: { flexBasis: '45%', flexGrow: 1, minWidth: 100 }, etiqueta: { ...T.menor, color: C.tx2, marginBottom: 4 },
-  valor: { ...T.cuerpoFte, fontFamily: F.semi, color: C.tx }, valorPrincipal: { fontSize: 20, lineHeight: 27 },
-  formulario: { padding: 14, marginVertical: 12, borderRadius: R.l, backgroundColor: C.sup2 }, campo: { marginVertical: 7 },
-  entrada: { ...T.cuerpo, minHeight: UI.boton, padding: 12, color: C.tx, borderWidth: 1, borderColor: C.linea2, borderRadius: R.m, backgroundColor: C.noche2 },
+  datoEtiqueta: { ...T.menor, fontSize: 13, lineHeight: 18, color: C.tx3, marginBottom: 5 },
+  valor: { ...T.cuerpoFte, fontFamily: F.negrita, fontSize: 19, lineHeight: 26, color: C.tx }, valorPrincipal: { fontSize: 19, lineHeight: 26 },
+  formulario: { padding: 16, marginVertical: 12, borderRadius: R.l, backgroundColor: C.sup, borderWidth: 1, borderColor: C.linea }, campo: { marginVertical: 7 },
+  entrada: { ...T.cuerpo, minHeight: UI.boton, padding: 12, color: C.tx, borderRadius: R.m, backgroundColor: C.ton },
   opciones: { flexDirection: 'row', flexWrap: 'wrap', gap: 7, marginVertical: 7 },
   opcion: { minHeight: UI.tactil, minWidth: UI.tactil, justifyContent: 'center', paddingHorizontal: 12, borderWidth: 1, borderColor: C.linea2, borderRadius: R.m },
   opcionActiva: { backgroundColor: C.senal10, borderColor: C.senal }, opcionTexto: { ...T.menor, color: C.tx },

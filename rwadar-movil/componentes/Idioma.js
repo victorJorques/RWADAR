@@ -30,9 +30,12 @@ export function SelectorIdioma(){
     setError(false);
     try{await idioma.cambiarIdioma(valor);}catch{setError(true);}
   }
+  // Como la fila de la web del móvil (.idioma-selector, 07/12/2026): «Idioma»
+  // en gris y las dos opciones, centradas, con una raya fina debajo.
   return <Native.View style={e.contenedor}>
     <Native.View style={e.fila} accessibilityRole="radiogroup"
       accessibilityLabel={idioma.traducir('Elige idioma')}>
+      <Text style={e.rotulo} accessible={false} importantForAccessibility="no">Idioma</Text>
       {['es','en'].map(valor=><Native.Pressable key={valor} onPress={()=>elegir(valor)}
         accessibilityRole="radio" accessibilityState={{checked:actual===valor}}
         accessibilityLabel={valor==='es'?'Español':'English'}
@@ -44,11 +47,12 @@ export function SelectorIdioma(){
   </Native.View>;
 }
 const e=Native.StyleSheet.create({
-  contenedor:{paddingHorizontal:16,paddingVertical:8,backgroundColor:C.s0},
-  fila:{flexDirection:'row',alignSelf:'flex-end',gap:4,flexWrap:'wrap'},
+  contenedor:{paddingHorizontal:12,paddingVertical:6,backgroundColor:C.s0,borderBottomWidth:1,borderBottomColor:C.bd},
+  fila:{flexDirection:'row',alignSelf:'center',alignItems:'center',gap:4,flexWrap:'wrap'},
+  rotulo:{fontFamily:F.media,fontSize:13,lineHeight:18,color:C.tx3,marginRight:8},
   // Como el segmentado de la web (GUIA-ACABADOS §7): sin borde, la opción
   // elegida en relieve tonal y nunca rellena de verde.
-  boton:{minWidth:80,minHeight:UI.tactil||44,justifyContent:'center',alignItems:'center',
+  boton:{minWidth:84,minHeight:UI.tactil||44,justifyContent:'center',alignItems:'center',
     paddingHorizontal:12,borderRadius:R.m||12},
   activo:{backgroundColor:C.ton2},pulsado:{backgroundColor:C.ton},
   texto:{fontFamily:F.media,fontSize:14,lineHeight:20,color:C.tx2},

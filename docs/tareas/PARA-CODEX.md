@@ -6,6 +6,43 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 7 de diciembre de 2026 (88) · Claude · App: Ofertas, Plataformas (cabecera), Academy y Perfil, como la web del móvil
+
+- **Orden de Víctor:** «toda la app, no dejes ninguna pestaña ni ninguna parte por copiar» y, el mismo día, **la
+  regla que queda**: «cuando una se actualice o modifique, las 3 por igual: web, Apple móvil y Google móvil; la web
+  tendrá su versión para PC como ya está, pero que se actualice toda la información por igual».
+- **Cómo se cumple la regla (decisión):**
+  - **Android y iPhone son la misma app** (`rwadar-movil/`, un solo código): lo que cambia en una cambia en la otra.
+    No se hace una app «web empaquetada»: Apple rechaza las apps que son solo una web dentro (norma 4.2) y Víctor
+    quiere los menos problemas posibles. La idea de «la web dentro de la app» queda **descartada**.
+  - **La información** (ofertas, plataformas, noticias, cifras) sale de la misma base de datos para las tres: se
+    actualiza a la vez. Lo que va dentro de la app (lecciones, textos de Inicio, altas) viaja por OTA en el mismo
+    ciclo que publica la web.
+  - **El diseño:** la referencia es la web a 390 px. **Todo cambio en la web del móvil se copia en la app en el mismo
+    trabajo** (mismo PR si se puede) y sale por OTA al publicar la web. Un cambio solo de la versión de PC no toca
+    la app.
+- **Qué cambia en la app:**
+  - **Plataformas:** cabecera en el orden de la web: título «Explorar plataformas», colaboradoras arriba, buscador,
+    franja del radar plegada (`RadarMini` + «Ver el radar»/«Ocultar el radar»), categorías en píldoras con su
+    cifra y la línea «N de 124 plataformas · última revisión F».
+  - **Ofertas:** `componentes/OfertasMandos.js` (nuevo), `Ofertas.js`, `Pais.js` (`SelectorPais` en píldoras). Fuera el
+    panel «Filtros ↓»; los mandos van como en la web.
+  - **Academy:** `componentes/Academy.js` y `tests/academy.test.cjs`.
+  - **Perfil:** `Cuenta.js`, `AvisosNovedades.js`, `Idioma.js` (el selector lleva la etiqueta «Idioma»), `Colabora.js`,
+    `MisInversiones.js`.
+- **Lo que NO está igualado todavía** (la web lo tiene y la app no):
+  - Plataformas: la vista «Tabla» y el filtro avanzado.
+  - Ofertas: el interruptor Lista/Mapa (la app no tiene mapa), tres órdenes más, el diálogo flotante.
+  - Perfil: «Sonido y respuesta táctil», «Descargar plataformas», los botones «Detalles»/«Quitar» de las ofertas
+    guardadas y la lista de avisos recibidos.
+  - Academy: «Ver todas las lecciones» abre la web en el navegador; los textos dicen «la app» donde la web dice
+    «este navegador».
+  - `Ficha` en `App.js` sigue sin uso (se puede borrar).
+- **Tienda:** `docs/tienda-play/capturas/01-plataformas.png` y la imagen destacada enseñan la pantalla antigua: hay
+  que rehacerlas con una captura nueva del teléfono de Víctor antes de subirlas a Google Play.
+- **Pruebas:** `npm test` en `rwadar-movil`, 717 de 717. No se ha podido ver en un teléfono desde la sesión: el que
+  lo comprueba es Víctor en su Android.
+
 ## 7 de diciembre de 2026 (87) · Claude · App: Plataformas como en la web del móvil (tarjetas con foto y radar igual que Inicio)
 
 - **Orden de Víctor** (con capturas de la web en su iPhone): «las plataformas me gustaría que se vieran así,

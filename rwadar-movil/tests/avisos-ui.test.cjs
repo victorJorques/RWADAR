@@ -143,7 +143,9 @@ test('alta con el interruptor apagado: casilla de 18 años, sin casilla de aviso
     await p.pulsar(EDAD);
     await p.pulsar('Crear cuenta');
     assert.deepEqual(p.llamadas, [{ correo: 'ana@ejemplo.test', clave: 'clave de prueba local', nombre: '', aceptaCondiciones: true }]);
-    assert.match(texto(p.autenticar()), /ni activan avisos por correo/);
+    // Con sesión, la lista está en el desplegable «Cuenta y plataformas que sigues» (cerrado al entrar, como en la web).
+    assert.doesNotMatch(texto(p.autenticar()), /ni activan avisos/);
+    assert.match(texto(await p.pulsar('Cuenta y plataformas que sigues')), /ni activan avisos por correo/);
   }
 });
 
@@ -176,7 +178,8 @@ test('alta con el interruptor encendido: casilla opcional, sin marcar, con el te
     // El idioma en que se ve la casilla viaja con el alta (avisos_idioma).
     assert.deepEqual(p.llamadas, [{ correo: 'ana@ejemplo.test', clave: 'clave de prueba local', nombre: '',
       aceptaCondiciones: true, avisosNovedades: marcar, idioma: idiomaApp }]);
-    assert.match(texto(p.autenticar()), /ni activan avisos sobre cada empresa/);
+    p.autenticar();
+    assert.match(texto(await p.pulsar('Cuenta y plataformas que sigues')), /ni activan avisos sobre cada empresa/);
   }
   await idioma.cambiarIdioma('es');
 });
@@ -863,7 +866,8 @@ test('App: el enlace de baja de la campana abre Perfil y Perfil baja hasta Aviso
       assert.deepEqual(desplazados, [{ y: 888, animated: false }, { y: 1288, animated: false }], 'cada vez que se mide');
       scroll.props.onScrollBeginDrag();
       assert.equal(consumidos.length, 1, 'deslizar la consume');
-      assert.equal(efectos.length, 2, 'y un plazo corto, por si nadie desliza');
+      // Tres efectos: el plazo corto (por si nadie desliza), la cartera y el «atrás» de la cuenta abierta.
+      assert.equal(efectos.length, 3, 'y un plazo corto, por si nadie desliza');
     } else {
       assert.deepEqual(desplazados, [], 'sin petición no se mueve');
       assert.equal(scroll.props.onScrollBeginDrag, undefined);
@@ -899,7 +903,8 @@ test('App: solo con el interruptor se observan las novedades y se pinta la campa
   assert.match(APP, /const CASILLA_ALTA_ACTIVA = AVISOS_NOVEDADES_ACTIVOS && AVISOS_CASILLA_ALTA_REMOTA === true;/);
   assert.match(APP, /<AccesoObligatorio[^>]*avisosNovedades=\{CASILLA_ALTA_ACTIVA\}/);
   assert.match(APP, /avisosNovedades: CASILLA_ALTA_ACTIVA,/);
-  assert.match(APP, /onAbrirEnlace=\{onAbrirEnlace\} avisosNovedades=\{casillaAlta === true\} \/>/);
+  // Desde el 07/12/2026 Cuenta lleva dentro «Mis inversiones» (la hoja «Tu cuenta» de la web del móvil).
+  assert.match(APP, /onAbrirEnlace=\{onAbrirEnlace\} avisosNovedades=\{casillaAlta === true\}>/);
   assert.match(APP, /antesDeSalir: AVISOS_NOVEDADES_REMOTOS === true \? quitarPushAlSalir : null/);
   // El «1» se recalcula al volver a la app y al llegar un aviso con la app abierta.
   assert.match(APP, /AppState\.addEventListener\('change', \(estado\) => \{ if \(estado === 'active'\) recargarAvisos\(\); \}\)/);
@@ -925,7 +930,7 @@ test('App: solo con el interruptor se observan las novedades y se pinta la campa
 test('App: tocar una notificación lleva a inicio, a ofertas nuevas o a la Academy, y espera a la cuenta', () => {
   const crear = new Function('destinoAvisoPendiente', 'cargando', 'usuarioAdmitido', 'setters', 'avisosCampana', 'campana',
     `const { setAbierta, setOfertaAbierta, setExplicando, setPrivacidad, setLeccion, setPestana, setOrdenOfertas,
-      setGrupoOfertas, setTipoOferta, setProveedorOferta, setGrupoProveedorAbierto, setBusquedaOfertas, setVistaBuscar,
+      setGrupoOfertas, setCategoriaOferta, setProveedorOferta, setGrupoProveedorAbierto, setBusquedaOfertas, setVistaBuscar,
       setDestinoAvisoPendiente, setBajaNotificacion } = setters; return (${efectoApp('destinoAvisoPendiente || cargando')});`);
   function ejecutar(destino, { cargando = false, usuario = UID } = {}) {
     const cambios = {}, recargas = [], aperturas = [];

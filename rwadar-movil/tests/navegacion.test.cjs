@@ -110,8 +110,9 @@ test('el aviso de catálogo se desplaza dentro de las listas de Buscar sin ocult
 
 test('Perfil reúne lo guardado y anuncia los avisos como próximamente', () => {
   const codigo = leer('App.js');
-  assert.match(codigo, /Plataformas guardadas · \$\{seguidas\.length\}/);
-  assert.match(codigo, /Ofertas guardadas · \$\{ofertasGuardadas\.length\}/);
+  // Los dos grupos de guardados, con su número al lado, como en la web del móvil (07/12/2026).
+  assert.match(codigo, /<GrupoMenu titulo="Empresas guardadas" cuenta=\{seguidas\.length\} suelto>/);
+  assert.match(codigo, /<GrupoMenu titulo="Ofertas guardadas" cuenta=\{ofertasGuardadas\.length\} suelto>/);
   assert.match(codigo, /Los avisos llegarán a la app en una próxima actualización\./);
   assert.match(codigo, /\{USUARIO_LOCAL \? \(\s*<View style=\{e\.avisoProximo\}>/);
   assert.match(codigo, /guardada=\{!!ofertaAbierta && guardadas\.includes\(ofertaAbierta\.slug\)\}/);
@@ -215,7 +216,58 @@ test('ofertas separa tres colecciones y adapta una, dos o tres columnas al ancho
   assert.match(app, /numColumns=\{columnasOfertas\}/);
   assert.match(app, /columnWrapperStyle=\{columnasOfertas > 1 \? e\.filaOfertas : null\}/);
   assert.match(app, /width: columnasOfertas > 1 \? anchoCeldaOferta : '100%'/);
-  assert.match(app, /filtrosOfertasAbiertos \? \(/);
+  // 07/12/2026: sin «Filtros ↓» (tipo y proveedor), como la web móvil; las categorías van en pastillas.
+  assert.doesNotMatch(app, /filtrosOfertasAbiertos|tipoOferta|Filtros adicionales/);
+  assert.match(app, /const \[categoriaOferta, setCategoriaOferta\] = useState\(''\)/);
+  assert.match(app, /if \(categoriaOferta && oferta\.categoria !== categoriaOferta\) return false;/);
+});
+
+/* 07/12/2026 · Víctor: «usa la versión de mi iPhone y pon todas las versiones
+   móviles como está». La cabecera de Ofertas sigue el orden de la web móvil. */
+test('Ofertas: la cabecera sigue el orden de la web móvil y la lista lleva la destacada y la estrella de guardar', () => {
+  const app = leer('App.js');
+  const lista = app.slice(app.indexOf("pestana === 'buscar' && vistaBuscar === 'ofertas' ? ("), app.indexOf("pestana === 'academy' ? ("));
+  const orden = [
+    '<IntroOfertas />',
+    '{avisoCatalogo}',
+    '<OrdenOfertas orden={ordenOfertas}',
+    'accessibilityLabel="Buscar por oferta, empresa, país o activo"',
+    '<SelectorPais pais={pais} pildoras />',
+    'accessibilityLabel="Seleccionar grupo de ofertas"',
+    '<CategoriasOferta categorias={categoriasOferta} elegida={categoriaOferta}',
+    "'en reventa'",
+    'No es una recomendación de inversión · RWAdar no recibe dinero de las inversiones.',
+    '<TituloBloqueOfertas tipo="destacada" />',
+    '<NotaDestacada onAbrirEnlace={abrirEnlace} />',
+    '<CabeceraColeccionOfertas titulo=',
+    'renderItem=',
+  ].map((trozo) => [trozo, lista.indexOf(trozo)]);
+  for (const [trozo, posicion] of orden) assert.ok(posicion >= 0, `falta en Ofertas: ${trozo}`);
+  for (let i = 1; i < orden.length; i += 1) assert.ok(orden[i - 1][1] < orden[i][1], `${orden[i - 1][0]} va antes que ${orden[i][0]}`);
+  // La destacada sale de lib/destacadas.js y pasa los mismos filtros que la lista.
+  assert.match(app, /ofertaDestacada\(todasOfertas, \{ catalogoCaducado \}\)/);
+  assert.match(app, /return oferta && pasaFiltrosOferta\(oferta\) \? oferta : null;/);
+  // Cada fila puede guardarse sin abrir la ficha, y la lista se repinta al guardar.
+  assert.match(lista, /guardada=\{guardadas\.includes\(item\.oferta\.slug\)\} onGuardar=\{\(\) => alternarGuardada\(item\.oferta\)\}/);
+  assert.match(lista, /extraData=\{`\$\{pais\.version\}:\$\{guardadas\.join\('\|'\)\}`\}/);
+  assert.match(lista, /<SinOfertas/);
+
+  const mandos = leer('componentes', 'OfertasMandos.js');
+  // Los dos órdenes que la app tiene; ninguno por rentabilidad.
+  assert.match(mandos, /\['nuevas', 'Más nuevas primero'\],\s*\['aldia', 'Las más al día primero'\],\s*\]\);/);
+  assert.doesNotMatch(mandos, /[Rr]entabilidad/);
+  assert.match(mandos, /accessibilityRole="radio" accessibilityState=\{\{ checked: valor === orden \}\}/);
+  assert.match(mandos, /accessibilityLabel="¿Cómo ordenamos\?" accessibilityState=\{\{ expanded: criteriosAbiertos \}\}/);
+  assert.match(mandos, /accessibilityState=\{\{ selected: activo \}\} accessibilityLabel=\{`Filtrar por \$\{texto\}`\}/);
+  assert.match(mandos, /· nueva en RWAdar; no es una recomendación/);
+  assert.match(mandos, /OFERTA_DESTACADA\.colabora/);
+  assert.match(mandos, /Ninguna oferta coincide con «\$\{q\}»/);
+
+  const pais = leer('componentes', 'Pais.js');
+  assert.match(pais, /pildoras = false/);
+  assert.match(pais, /accessibilityRole="switch" accessibilityState=\{\{ checked: pais\.solo \}\} accessibilityLabel="Solo las disponibles en tu país">\s*<View style=\{\[e\.interruptor/);
+  assert.match(pais, /pildoraPais: \{[^}]*minHeight: 48/);
+  assert.match(pais, /pildoraSolo: \{[^}]*minHeight: 48/);
 });
 
 test('la ficha compacta prioriza imagen y una parada accesible, y las exclusiones nacen cerradas', () => {
@@ -252,6 +304,12 @@ test('la ficha compacta prioriza imagen y una parada accesible, y las exclusione
   assert.equal((ficha.match(/<Pressable\b/g) || []).length, 1);
   assert.doesNotMatch(ficha, /vigenciaSobreImagen|datoCompactoSecundario/);
   assert.match(detalle, /<ImagenOferta oferta=\{oferta\} grande \/>/);
+  // 07/12/2026: «Disponibilidad por país» va abierta, antes de los plegables, como en la web móvil.
+  assert.doesNotMatch(detalle, /<Plegable titulo="Disponibilidad por país">/);
+  assert.ok(detalle.indexOf('<DisponibilidadPais oferta={ofertaOriginal}') > 0 &&
+    detalle.indexOf('<DisponibilidadPais oferta={ofertaOriginal}') < detalle.indexOf('<View style={e.plegables}>'));
+  assert.match(detalle, /<PastillasPaises titulo="Países admitidos" nombres=\{d\.admitidos\} tono="si" \/>/);
+  assert.match(detalle, /accessibilityState=\{\{ expanded: fuentesAbiertas \}\}/);
 
   assert.match(exclusiones, /const \[abiertas, setAbiertas\] = useState\(false\)/);
   assert.match(exclusiones, /accessibilityState=\{\{ expanded: abiertas \}\}/);
@@ -273,7 +331,12 @@ test('las dianas y acciones principales comparten mínimos táctiles suficientes
   assert.match(app, /minHeight: UI\.tactil/);
   assert.match(app, /selectorOfertas:\s*\{\s*minHeight: UI\.tactil \+ 6/);
   assert.match(app, /segmentoOferta:\s*\{\s*flex: 1, minHeight: UI\.tactil/);
-  assert.match(app, /botonFiltrosOfertas:\s*\{\s*minHeight: UI\.tactil/);
+  // 07/12/2026: «Filtros ↓» ya no existe; los mandos nuevos de Ofertas conservan la diana.
+  const mandosOfertas = leer('componentes', 'OfertasMandos.js');
+  assert.match(mandosOfertas, /criterios: \{ minHeight: UI\.tactil/);
+  assert.match(mandosOfertas, /ordenBoton: \{\s*flex: 1, minWidth: 0, minHeight: 48/);
+  assert.match(mandosOfertas, /catDiana: \{ minHeight: 46/);
+  assert.match(mandosOfertas, /hitSlop=\{\{ top: 1, bottom: 1 \}\}/);
   assert.match(app, /minHeight: UI\.boton/);
 });
 

@@ -313,6 +313,27 @@ export function resolverPuntoRadar(puntos, puntoReceptor, evento, escala) {
   return elegido.p;
 }
 
+/* Miniatura quieta del radar para la franja plegada de Plataformas, como
+   radarMiniSvg de la web (07/12/2026): los mismos puntos, más separados y más
+   gordos, sin rótulos ni barrido. Es un adorno: no se toca ni se lee. */
+export function RadarMini({ datos, lado = 56 }) {
+  const puntos = useMemo(() => puntosRadarVisibles(datos || [], { separacion: (18.5 * RMAX) / 136 }), [datos]);
+  const m = 5;
+  return (
+    <Svg width={lado} height={lado} viewBox={`${CX - RMAX - m} ${CY - RMAX - m} ${2 * (RMAX + m)} ${2 * (RMAX + m)}`}
+      accessible={false} importantForAccessibility="no-hide-descendants">
+      <Circle cx={CX} cy={CY} r={RMAX} stroke={C.senal} strokeWidth={5} fill="none" opacity={0.45} />
+      {[0.40, 0.60, 0.76, 0.90].map((f) => (
+        <Circle key={f} cx={CX} cy={CY} r={RMAX * f} stroke={C.senal} strokeWidth={3.5} fill="none" opacity={0.22} />
+      ))}
+      <Path d={`M${CX} ${CY} L${CX + RMAX} ${CY} A${RMAX} ${RMAX} 0 0 0 ${
+        (CX + RMAX * Math.cos((-88 * Math.PI) / 180)).toFixed(1)} ${
+        (CY + RMAX * Math.sin((-88 * Math.PI) / 180)).toFixed(1)} Z`} fill={C.senal} opacity={0.16} />
+      {puntos.map(({ p, x, y, color }) => <Circle key={p.slug} cx={x} cy={y} r={7.9} fill={color} />)}
+    </Svg>
+  );
+}
+
 /* `portada`: el radar vivo de Inicio (ESPEC-INICIO §2.0). Sin caja ni
    lectura; el dibujo sin texto y, al lado, la leyenda de los seis tipos con
    su recuento (sin recuento con `sinCifras`). `compacta`: pantalla baja, el

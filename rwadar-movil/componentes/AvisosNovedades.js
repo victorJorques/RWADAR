@@ -344,17 +344,32 @@ function Boton({ texto, onPress }) {
   );
 }
 
+/* La cabecera de la tarjeta, como la de la web del móvil (.movil-estado-cab,
+   07/12/2026: «pon todas las versiones móviles como está»): el icono en su
+   cuadro verde tenue, el rótulo «Correo y móvil» y el título «Avisos de
+   novedades». `icono` lo pone quien pinta el panel (App: la campana). */
+function CabeceraPanel({ icono }) {
+  return (
+    <View style={s.panelCab}>
+      {icono ? <View style={s.panelIcono}>{icono}</View> : null}
+      <View style={s.panelCabTexto}>
+        <Text style={s.panelEtiqueta}>Correo y móvil</Text>
+        <Text style={s.panelTitulo} accessibilityRole="header">Avisos de novedades</Text>
+      </View>
+    </View>
+  );
+}
+
 /* Perfil › Avisos. `estado` es lo que devuelve useAvisosNovedades.
    `onPrivacidad`, si llega, abre la privacidad (segunda capa de la
    información básica). */
-export function PanelAvisosNovedades({ estado, onAlternarNovedades, onAlternarMovil, onAjustes, onReintentar, onPrivacidad, onDesactivarSinCuenta }) {
+export function PanelAvisosNovedades({ estado, onAlternarNovedades, onAlternarMovil, onAjustes, onReintentar, onPrivacidad, onDesactivarSinCuenta, icono = null }) {
   const servidor = estado?.servidor, movil = estado?.movil;
   const procesando = estado?.procesando || '';
   if (!servidor) {
     return (
       <View style={s.panel} accessibilityLiveRegion="polite">
-        <Text style={s.panelEtiqueta}>Tu cuenta</Text>
-        <Text style={s.panelTitulo}>Avisos de novedades</Text>
+        <CabeceraPanel icono={icono} />
         {estado?.errorCarga ? <>
           <Text style={s.error} accessibilityRole="alert">{estado.errorCarga}</Text>
           {onReintentar ? <Boton texto="Reintentar" onPress={onReintentar} /> : null}
@@ -366,7 +381,7 @@ export function PanelAvisosNovedades({ estado, onAlternarNovedades, onAlternarMo
   const notaMovil = textoMovil(movil, servidor);
   return (
     <View style={s.panel} accessibilityLiveRegion="polite">
-      <Text style={s.panelEtiqueta}>Tu cuenta</Text>
+      <CabeceraPanel icono={icono} />
       <Interruptor etiqueta="Avisos de novedades (correo y móvil)" activo={servidor.novedades}
         deshabilitado={!!procesando || (!servidor.novedades && !servidor.textoVigente)}
         ocupado={procesando === 'novedades'} onPress={onAlternarNovedades} />
@@ -423,9 +438,13 @@ export function AvisoBajaNotificacion({ onDesactivar, onOcultar }) {
 }
 
 const s = StyleSheet.create({
-  panel: { borderRadius: R.l, backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd, padding: 16, gap: 10 },
-  panelEtiqueta: { ...T.etiqueta, color: C.tx3 },
-  panelTitulo: { ...T.cuerpoFte, color: C.tx },
+  panel: { borderRadius: R.l, backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd, padding: 18, gap: 10 },
+  // Como .movil-estado-cab de la web: icono de 48 en verde tenue, rótulo y título.
+  panelCab: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  panelIcono: { width: 48, height: 48, borderRadius: R.m, alignItems: 'center', justifyContent: 'center', backgroundColor: C.senal10 },
+  panelCabTexto: { flex: 1, minWidth: 0 },
+  panelEtiqueta: { ...T.etiqueta, color: C.tx3, marginBottom: 3 },
+  panelTitulo: { fontFamily: F.negrita, fontSize: 17, lineHeight: 22, color: C.tx },
   interruptor: { minHeight: UI.tactil, flexDirection: 'row', alignItems: 'center', gap: 12 },
   interruptorTexto: { ...T.cuerpoFte, color: C.tx, flex: 1 },
   casilla: { width: 25, height: 25, borderRadius: R.s, borderWidth: 1, borderColor: C.tx3, alignItems: 'center', justifyContent: 'center' },
