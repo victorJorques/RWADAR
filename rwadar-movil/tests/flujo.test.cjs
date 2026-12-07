@@ -534,7 +534,9 @@ test('la configuración conserva el producto nuevo y falla cerrado', () => {
   assert.match(codigo, /observarAperturasAvisos/);
   assert.match(codigo, /p\.slug === slugAvisoPendiente/);
   assert.doesNotMatch(codigo, /useEffect\(\(\) => \{\s*registrarParaAvisos\(/);
-  assert.match(codigo, /Seguir esta plataforma/);
+  // 07/12/2026: el botón de la ficha dice lo mismo que la web.
+  assert.match(codigo, /☆ Guardar en favoritos/);
+  assert.match(codigo, /★ Guardada en favoritos/);
   assert.doesNotMatch(codigo, /Seguir y recibir avisos/);
   assert.match(codigo, /destino\.protocol === 'https:'/);
   assert.match(codigo, /!destino\.username && !destino\.password/);

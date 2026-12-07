@@ -79,6 +79,7 @@ import { accesibleEnPais } from './lib/disponibilidad-pais';
 import { SelectorPais, usePais } from './componentes/Pais';
 import { FILTROS_VACIOS, cumpleFiltros, filtrosActivos, ordenarPlataformas, regionesDe } from './lib/filtros-plataformas';
 import { BotonFiltros, PanelFiltrosPlataformas, TablaPlataformas, VistaPlataformas } from './componentes/PlataformasMandos';
+import { AVISO_TOPE_COMPARAR, BarraComparar, Comparativa, alternarComparada } from './componentes/Comparador';
 import OfertasMapa, { VistaOfertas } from './componentes/OfertasMapa';
 import { esNueva, ordenarMasNuevas } from './lib/recien-anadidas';
 import { PantallaNovedades, VentanaAvisos, VentanaNovedades, useNovedadesRwadar } from './componentes/NovedadesRwadar';
@@ -184,6 +185,9 @@ export default function App() {
   const [radarAbierto, setRadarAbierto] = useState(false);
   // Plataformas, como la web: «Fichas | Tabla», el panel de filtros y el orden.
   const [vistaPlataformas, setVistaPlataformas] = useState('fichas');
+  /* El comparador de la web (07/12/2026): hasta tres plataformas, elegidas con el «+». */
+  const [comparadas, setComparadas] = useState([]);
+  const [comparativaAbierta, setComparativaAbierta] = useState(false);
   const [filtrosPlataformasAbiertos, setFiltrosPlataformasAbiertos] = useState(false);
   const [filtrosPlataformas, setFiltrosPlataformas] = useState(FILTROS_VACIOS);
   const [ordenPlataformas, setOrdenPlataformas] = useState('nuevas');
@@ -693,6 +697,14 @@ export default function App() {
 
   const seguidas = useMemo(() => radar.filter((p) => sigo.includes(p.slug)), [radar, sigo]);
 
+  const plataformasComparadas = useMemo(
+    () => comparadas.map((slug) => radar.find((p) => p.slug === slug)).filter(Boolean), [comparadas, radar]);
+  const alternarComparar = (p) => {
+    const resultado = alternarComparada(comparadas, p.slug);
+    if (resultado.lleno) { Alert.alert(traducir(AVISO_TOPE_COMPARAR)); return; }
+    tacto.eleccion();
+    setComparadas(resultado.elegidas);
+  };
   const alternar = async (p) => {
     if (procesandoSeguimiento) return;
     setProcesandoSeguimiento(true);
@@ -999,10 +1011,11 @@ export default function App() {
               onContentSizeChange={(_, alto) => { medidasPlataformas.current.alto = alto; bajarADescartadas(); }}
               key={`plataformas-${columnasPlataformas}`}
               data={vistaPlataformas === 'tabla' ? [] : visibles}
+              extraData={comparadas.join('|')}
               keyExtractor={(p) => p.slug}
               numColumns={columnasPlataformas}
               columnWrapperStyle={e.filaPlataformas}
-              contentContainerStyle={e.lista}
+              contentContainerStyle={comparadas.length ? [e.lista, e.listaConBarra] : e.lista}
               keyboardShouldPersistTaps="handled"
               refreshControl={<RefreshControl refreshing={refrescando} onRefresh={refrescar} tintColor={C.senal} />}
               ListHeaderComponent={
@@ -1100,9 +1113,8 @@ export default function App() {
                 </View>
               }
               renderItem={({ item }) => (
-                <TarjetaPlataforma p={item} ancho={anchoTarjeta} sigue={sigo.includes(item.slug)}
-                  onAbrir={() => abrir(item)} onSeguir={() => alternar(item)}
-                  deshabilitado={procesandoSeguimiento} />
+                <TarjetaPlataforma p={item} ancho={anchoTarjeta} comparada={comparadas.includes(item.slug)}
+                  onAbrir={() => abrir(item)} onComparar={() => alternarComparar(item)} />
               )}
               ListEmptyComponent={vistaPlataformas === 'tabla' && visibles.length ? null : (
                 <EstadoVacioResultados
@@ -1344,7 +1356,18 @@ export default function App() {
               ) : null}
             />
           ) : null}
+
+          {/* La barra de comparar de la web (#cmpbar): flota sobre la lista de Plataformas. */}
+          {pestana === 'buscar' && vistaBuscar === 'empresas' ? (
+            <BarraComparar plataformas={plataformasComparadas}
+              onComparar={() => { tacto.eleccion(); setComparativaAbierta(true); }}
+              onVaciar={() => { tacto.eleccion(); setComparadas([]); }} />
+          ) : null}
         </View>
+
+        <Comparativa visible={comparativaAbierta && plataformasComparadas.length >= 2}
+          plataformas={plataformasComparadas} ofertas={todasOfertas}
+          onCerrar={() => setComparativaAbierta(false)} onAbrirEnlace={abrirEnlace} />
 
         <Navegacion
           activa={destinoBarra}
@@ -1562,9 +1585,8 @@ function PreparandoAcceso({ ocupado, mensaje, onReintentar, onSalir, aviso = nul
    nota final y las colaboradoras. «Ver mis inversiones» abre la cuenta, como
    en la web: Mis inversiones, «Cuenta y plataformas que sigues», cerrar
    sesión y borrar la cuenta. Solo cambian el orden y el aspecto: la cuenta,
-   la cartera, los avisos y el borrado hacen lo mismo que antes. Lo que la web
-   no tiene y la app sí (actualizar el catálogo, la explicación animada, la
-   versión de la app, «Datos de esta app») se queda en el grupo que le toca. */
+   la cartera, los avisos y el borrado hacen lo mismo que antes. Las filas de
+   los menús son las de la web; lo único de más es la versión de la app. */
 function PantallaPerfil({
   cuenta, estadoCuenta, seguridad, plataformas = [], onAbrirEnlace,
   seguidas, ofertasGuardadas, guardadasRetiradas = 0, sinConexion, estadoAvisos, procesandoAvisos,
@@ -1701,8 +1723,7 @@ function PantallaPerfil({
       </Text> : null}
 
       {/* Cada guardada en su tarjeta, como .movil-seguida y .perfil-oferta; sin
-          ninguna, la tarjeta gris de la web con la frase de la app (aquí se
-          sigue con «+ Seguir» y se guarda con la estrella). */}
+          ninguna, la tarjeta gris de la web con su misma frase. */}
       <GrupoMenu titulo="Empresas guardadas" cuenta={seguidas.length} suelto>
         {seguidas.length ? seguidas.map((p) => (
           <FilaGuardada key={p.slug} sigla={iniciales(p.nombre)} colorSigla={COLOR_CATEGORIA[p.categoria]}
@@ -1711,9 +1732,9 @@ function PantallaPerfil({
             onQuitar={onQuitarEmpresa ? () => onQuitarEmpresa(p) : undefined} />
         )) : (
           <Pressable onPress={onExplorar} accessibilityRole="button"
-            accessibilityLabel="Abre Buscar y pulsa «+ Seguir» en una empresa"
+            accessibilityLabel="Abre la ficha de una plataforma en Plataformas y pulsa «Guardar en favoritos»."
             style={({ pressed }) => [e.perfilVacio, pressed && e.pulsadoSuave]}>
-            <Text style={e.perfilVacioTxt}>Abre Buscar y pulsa «+ Seguir» en una empresa</Text>
+            <Text style={e.perfilVacioTxt}>Abre la ficha de una plataforma en Plataformas y pulsa «Guardar en favoritos».</Text>
           </Pressable>
         )}
       </GrupoMenu>
@@ -1789,10 +1810,13 @@ function PantallaPerfil({
         ) : null}
       </GrupoMenu>
 
-      {/* «Privacidad y preferencias»: la política, los datos de la app (aquí en
-          lugar de «Datos de una cuenta anterior»), «Sonido y respuesta táctil»
-          (enciende y apaga la vibración de toda la app; la app no tiene
-          sonidos) y el borrado, en coral como «Borrar lo guardado aquí». */}
+      {/* «Privacidad y preferencias» y «Datos y contacto», fila por fila como la
+          web (07/12/2026, Víctor: «exactamente iguales»): la política, «Datos de
+          una cuenta anterior», «Sonido y respuesta táctil» (la vibración de toda
+          la app) y el borrado en coral; después, el registro en CSV y el
+          contacto. Lo único que cambia es una palabra que aquí sería falsa:
+          «de este navegador». El catálogo se actualiza deslizando hacia abajo y
+          la explicación animada está en la «?» de la cabecera, como en la web. */}
       <GrupoMenu titulo="Privacidad y preferencias">
         <FilaMenu
           icono="privacidad"
@@ -1802,8 +1826,8 @@ function PantallaPerfil({
         />
         <FilaMenu
           icono="perfil"
-          titulo="Datos de esta app"
-          subtitulo="Qué se guarda y cómo eliminarlo"
+          titulo="Datos de una cuenta anterior"
+          subtitulo="Cómo consultarlos o borrarlos"
           onPress={onPrivacidad}
         />
         <FilaMenu
@@ -1814,7 +1838,7 @@ function PantallaPerfil({
         />
         <FilaMenu
           icono="borrar"
-          titulo="Borrar datos del dispositivo"
+          titulo="Borrar lo guardado aquí"
           subtitulo={USUARIO_LOCAL ? 'Guardados, progreso y cachés de esta versión' : 'Instalación, seguimientos, token y cachés'}
           onPress={onBorrar}
           cargando={borrando}
@@ -1823,27 +1847,12 @@ function PantallaPerfil({
         />
       </GrupoMenu>
 
-      {/* «Datos y contacto»: donde la web descarga el registro, la app actualiza
-          el catálogo; después, la explicación animada (solo en la app) y el contacto. */}
       <GrupoMenu titulo="Datos y contacto">
-        <FilaMenu
-          icono="actualizar"
-          titulo="Actualizar catálogo"
-          subtitulo={sinConexion ? 'Volver a intentar la conexión' : 'Descargar los últimos datos verificados'}
-          onPress={onActualizar}
-          cargando={refrescando}
-        />
         <FilaMenu
           icono="descargar"
           titulo="Descargar plataformas"
           subtitulo="Registro público en formato CSV"
           onPress={onDescargarRegistro}
-        />
-        <FilaMenu
-          icono="ayuda"
-          titulo="Cómo funciona la tokenización"
-          subtitulo="Abrir la explicación animada en 3D"
-          onPress={onExplicar}
         />
         <FilaMenu
           icono="correo"
@@ -2516,7 +2525,7 @@ function Detalle({ p, sigue, onCerrar, onSeguir, deshabilitado }) {
               accessibilityRole="button"
               accessibilityState={{ selected: sigue, disabled: deshabilitado }}>
               <Text style={[e.botonTxt, sigue && { color: C.senal }]}>
-                {sigue ? '✓ Siguiendo esta plataforma' : 'Seguir esta plataforma'}
+                {sigue ? '★ Guardada en favoritos' : '☆ Guardar en favoritos'}
               </Text>
             </Pressable>
             <Pressable onPress={() => { tacto.eleccion(); p.web && abrirEnlace(p.web); }}
@@ -2587,6 +2596,7 @@ const e = StyleSheet.create({
   },
 
   lista: { padding: UI.margen, paddingBottom: 26 },
+  listaConBarra: { paddingBottom: 96 },
   listaVacia: { flexGrow: 1 },
 
   banner: {
