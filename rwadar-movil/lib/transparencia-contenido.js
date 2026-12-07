@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-06";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-07";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -709,7 +709,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "nomura-landport-tokai-obu-yokohama-sugita": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-07",
     "anadidaEl": "2026-11-29",
     "supervisada": {
       "cumple": false,
@@ -718,7 +718,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Nomura Securities · Landport",
         "url": "https://www.nomura.co.jp/sto/st12/"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-07"
     },
     "documentoEspana": {
       "cumple": false,
@@ -727,7 +727,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Nomura Securities · Landport",
         "url": "https://www.nomura.co.jp/sto/st12/"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-07"
     },
     "minimoCorto": "1.000.000 JPY",
     "salidaCorta": "Al venderse los inmuebles",
