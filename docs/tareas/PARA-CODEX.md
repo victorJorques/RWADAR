@@ -19,9 +19,13 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   `edicionSha256` rehecho tras cambiar la fuente; `validar --publicada` 14 reglas bien.
 - **Publicado:** PR #348 (catálogo y noticias); vigía antes de aplicar (sin cambios en lo que entra); «Aplicar
   catálogo» 47854457344; lectura de visitante: revisión `e6f86ab2`, 124/49 (32/13/4). Sincronizado, 30 frases
-  traducidas, fichas y sello en este PR; después «Publicar web» y OTA Android (cambia la transparencia de la app).
+  traducidas, fichas y sello (PR #349); portada pre-renderizada y sello (PR #350: la primera revisión,
+  47857276666, se paró sin publicar por «árbol sucio» porque `index.html` llevaba el catálogo anterior; hay que
+  correr `rwadar-publicar.js --local` antes de sellar). «Publicar web» revisión 47858080634 y producción 47860049342
+  (714 correctas); Chromium a 390 y 1366 px sin errores; OTA Android 47860596979, grupo `11de1392` (1.4.2(24)).
 - **Avisos:** cinco a la cola con `encolar-avisos.mjs` (uno cada 2 horas de 09:00 a 22:00): gráfico (crédito privado
-  frente a inmuebles), Clearstream y Euroclear, Bondea, Lloyds y las 124 plataformas.
+  frente a inmuebles), Clearstream y Euroclear, Bondea, Lloyds y las 124 plataformas (anuncios 49–53). «Soltar
+  avisos» lanzado a mano (47861874236) publicó el 49 a las 16:04 UTC; los demás, a partir de 2 horas después.
 - **No entró (vigía):** EUTBL y eurSAFO con VL del 07/12 (fichas válidas); mTBILL 3,68 % (04/12, su web da 403);
   Boss Info 7,30 ZCHF (PDF vacío o 405); candidatas del paquete en vigilancia.
 
