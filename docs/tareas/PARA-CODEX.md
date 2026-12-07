@@ -6,6 +6,25 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 7 de diciembre de 2026 (87) · Claude · App: Plataformas como en la web del móvil (tarjetas con foto y radar igual que Inicio)
+
+- **Orden de Víctor** (con capturas de la web en su iPhone): «las plataformas me gustaría que se vieran así,
+  tarjetas muy visuales y pequeñas» y «usa la versión de mi iPhone y pon todas las versiones móviles como está,
+  tanto para Google Play como Apple Store». **La referencia de diseño es la web en el móvil**; la app nativa se
+  va igualando pantalla a pantalla. Hecho: Inicio (ya coincidía) y Plataformas. **Pendiente de igualar:** Ofertas,
+  Academy y Perfil (comparar con la web a 390 px antes de tocar).
+- **Qué cambia:**
+  - `rwadar-movil/componentes/TarjetaPlataforma.js` (nuevo): foto de la web (`/plataformas/<nombre>.webp`, las 124
+    existen), «+» de seguir encima de la foto (✓ en verde si ya se sigue), tipo de activo, nombre, qué es y fecha de
+    revisión. Si la foto falla, el color de la categoría con las iniciales.
+  - `App.js`: la lista de Plataformas pasa a `numColumns` (2 en el móvil, 3 desde 720, 4 desde 1120). La función
+    `Ficha` antigua (fila con nota y panel de verificación) queda sin uso: el detalle está en la ficha al tocar.
+  - `Radar.js`: el radar de Plataformas, como el de Inicio: sin la cuña verde, con el hexágono, con ecos, rótulos de
+    los lados en las esquinas (ya no pisan el aro) y «reducir movimiento» también aquí.
+  - Sin textos nuevos: `lib/idioma-en.js` tiene que seguir idéntico al diccionario de la web (lo comprueban dos
+    pruebas).
+- **Pruebas:** `npm test` en `rwadar-movil`, 711 de 711.
+
 ## 7 de diciembre de 2026 (86) · Claude · App: el radar, como la portada de la web (aro verde, puntos sin pisarse, animación suave) · PUBLICADO
 
 - **Orden de Víctor** (con la captura de la portada de la web en su iPhone): «el radar hacerlo bien marcando bien
