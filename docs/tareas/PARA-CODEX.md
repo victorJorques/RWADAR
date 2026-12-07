@@ -6,6 +6,32 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 7 de diciembre de 2026 (82) · Claude · Catálogo 2026-12-07: Nomura Landport abre solicitudes · PUBLICADO
+
+- **Orden:** tarea programada del 07/12 con el permiso de Víctor del 02/12 («haz lo que quede, te doy permiso de
+  todo») y su regla «que cada oferta caduque cuando ponga su web». Sin agentes (orden «Para los agentes, solo tu uso»).
+- **Fuente (leída hoy como visitante, copia con SHA-256):** la ficha de Nomura está en «販売中商品» con el botón de
+  solicitud; ya no dice «2026年12月7日(月)からネット注文開始»; 申込期間 07/12–18/12. Kioicho (Daiwa) sigue abierta hasta
+  el 08/12: no se retira hoy.
+- **Entrega 2026-12-07** (documental, sobre el lote del 06/12; revisión `8b131e7f`, 124 plataformas, 49 ofertas
+  31/13/5): Nomura Landport a principales, «actual», vigencia 11 días (hasta su cierre del 18/12), textos al día, sin
+  rentabilidad en la tarjeta. Radar, plataformas y orden idénticos. Cartagena 16 y Hausera, intactas y las primeras.
+  Carpeta `rwadar-app/data/verificaciones/2026-12-07-v2/`; PGlite 16 pruebas + 6 casos de fallo.
+- **Dos arreglos** (primera entrega con una ficha más nueva que el lote): `rwadar-publicar.js` buscaba la portada del
+  mapa del sitio en `rwadar.pages.dev` y no actualizaba su fecha desde la mudanza (ahora `ORIGEN_PUBLICO` y error si
+  falta); las pruebas de navegador `calculadora` y `radar-inicio-navegador` fijaban el reloj en el lote y la web
+  bloqueaba el catálogo incrustado (ahora, la última fecha entre lote y ofertas).
+- **Publicado:** PR #341 y #342; «Aplicar catálogo» 47775830763; «Publicar web» revisión 47780256310 y producción
+  47780815099 (714 comprobaciones; Chromium a 390 y 1366 px: Cartagena 16 «Destacada» y primera, Hausera primera en
+  Plataformas, ficha de Nomura y su página en inglés al día); OTA Android grupo `997d8fcc`; aviso 47.
+- **Pendiente (del vigía, no entró hoy; las fichas siguen válidas con su fecha):** Spiko EUTBL con VL del 06/12
+  (2,43 → 2,42 %), USTBL y eurSAFO con fecha nueva (valen hasta el 18/12); mTBILL 3,42 → 3,68 % (04/12; vale hasta el
+  16/12); Brickwise: Pottendorfer mejor oferta 65 → 19 €, Stallhofstraße mínimo 70 → 69,90 €.
+- **Próximas tareas programadas:** 09/12 retirar Kioicho; 14/12 Touchstone Sapporo a principales (cierre 23/12).
+  CONDA devolo vale hasta el 10/12; Liqi y mTBILL hasta el 16/12; lo destacado (Cartagena 16 y Hausera) hasta el 23/12.
+- El aviso de las listas /ofertas/ y /plataformas/ previsto para la mañana del 07/12 (entrada 80) no ha salido: el
+  de hoy es el 47 (Nomura).
+
 ## 6 de diciembre de 2026 (81) · Claude · Google Play: cuenta creada, AAB y guía de Play Console · EN CURSO
 
 - **Orden de Víctor:** «Tú arranca ya» (tras crear él la cuenta de desarrollador de Google Play, personal, «No soy
