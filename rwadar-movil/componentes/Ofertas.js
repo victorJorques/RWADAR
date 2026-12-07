@@ -115,6 +115,46 @@ export function ordenarOfertasLectura(ofertas, ahora = new Date()) {
     .sort((a, b) => a.prioridad - b.prioridad || a.indice - b.indice).map(fila => fila.oferta);
 }
 
+/* Los otros tres órdenes del selector de la web (07/12/2026; Víctor: «toda la
+   app, no dejes ninguna parte por copiar»). Es `ordenarOfertasLocales` de
+   rwadar-site/assets/rwadar-20260820.js: la rentabilidad que publica la
+   fuente (mayor primero), el mínimo en euros (menor primero) o la empresa de
+   la A a la Z. Una oferta sin cifras vigentes no compite por rentabilidad y
+   va detrás a igual mínimo. Parte del orden de lectura, que desempata. */
+function numeroPublicado(valor) {
+  let literal = valor;
+  if (valor && typeof valor === 'object') {
+    literal = ['mostrado', 'mostrada', 'display', 'valor', 'texto', 'literal', 'importe']
+      .map((clave) => valor[clave]).find((v) => v != null && String(v).trim());
+  }
+  if (literal == null) return null;
+  const cifra = String(literal).replace(/\./g, '').replace(',', '.').match(/-?\d+(?:\.\d+)?/);
+  const numero = cifra ? Number(cifra[0]) : NaN;
+  return Number.isFinite(numero) ? numero : null;
+}
+const comparar = (a, b) => (a === b ? 0 : a < b ? -1 : 1);
+
+export function ordenarOfertasPor(ofertas, orden, ahora = new Date()) {
+  const lista = ordenarOfertasLectura(Array.isArray(ofertas) ? ofertas : [], ahora);
+  if (!['rent', 'min', 'az'].includes(orden)) return lista;
+  const filas = lista.map((oferta, indice) => {
+    const resumen = resumenOferta(oferta, [], ahora);
+    const sinCifras = resumen.cifrasVigentes ? 0 : 1;
+    return {
+      oferta, indice, sinCifras,
+      rentabilidad: sinCifras ? -Infinity : (numeroPublicado(oferta.rentabilidad) ?? -Infinity),
+      minimo: resumen.minimo?.euros ?? Infinity,
+      empresa: String(oferta.plataformaNombre || ''), titulo: String(oferta.titulo || ''),
+    };
+  });
+  const regla = {
+    rent: (a, b) => comparar(b.rentabilidad, a.rentabilidad),
+    min: (a, b) => comparar(a.minimo, b.minimo) || a.sinCifras - b.sinCifras,
+    az: (a, b) => a.empresa.localeCompare(b.empresa, 'es') || a.titulo.localeCompare(b.titulo, 'es'),
+  }[orden];
+  return filas.sort((a, b) => regla(a, b) || a.indice - b.indice).map((fila) => fila.oferta);
+}
+
 export function agruparOfertasLectura(ofertas, agrupar = true) {
   const nombres = new Map(proveedoresDeOfertas(ofertas).map(p => [p.slug,p.nombre]));
   const porProveedor = new Map();

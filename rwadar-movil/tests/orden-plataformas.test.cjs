@@ -56,8 +56,13 @@ test('la tabla de la app es la de altas.json y pone primero las altas del 27/11'
 
 test('la lista de plataformas de la app usa ese orden', () => {
   const app = fs.readFileSync(path.join(RAIZ, 'App.js'), 'utf8');
-  assert.match(app, /import \{ ordenarPlataformasMasNuevas \} from '\.\/lib\/orden-plataformas';/);
-  assert.match(app, /const visibles = useMemo\(\(\) => \{[\s\S]{0,200}return ordenarPlataformasMasNuevas\(radar\.filter\(/);
+  // Desde el 07/12/2026 la lista pasa por lib/filtros-plataformas.js (filtros y «Por nombre (A-Z)» de la web):
+  // «Más nuevas primero» sigue siendo el orden con que abre y lo da la misma función.
+  assert.match(app, /const \[ordenPlataformas, setOrdenPlataformas\] = useState\('nuevas'\);/);
+  assert.match(app, /const visibles = useMemo\(\(\) => \{[\s\S]{0,320}return ordenarPlataformas\(radar\.filter\(/);
+  const filtros = fs.readFileSync(path.join(RAIZ, 'lib', 'filtros-plataformas.js'), 'utf8');
+  assert.match(filtros, /import \{ ordenarPlataformasMasNuevas \} from '\.\/orden-plataformas';/);
+  assert.match(filtros, /orden === 'nombre'[\s\S]{0,160}: ordenarPlataformasMasNuevas\(plataformas\)/);
 });
 
 test('Hausera, la primera hasta el 23/12/2026 aunque entren otras el mismo día (después, el orden normal)', () => {
