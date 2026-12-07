@@ -1,0 +1,135 @@
+Log in
+Sign up
+All products
+Smart Cash EUR
+Smart Cash USD
+Smart Cash GBP
+Smart Cash CHF
+EU T-Bills
+US T-Bills
+UK T-Bills
+Cash & Carry EUR
+Cash & Carry USD
+USD
+ISIN FR001400ODM9
+Spiko US T-Bills Money Market Fund
+
+USD short-term variable net asset value money market fund
+
+Learn more about Spiko US T-Bills Money Market Fund on spiko.io.
+
+AUM
+$180.19M
+$180,193,412
+USERS
+894
+1D YIELD
+4.04%
+Annualised
+7D YIELD
+3.92%
+Annualised
+30D YIELD
+3.78%
+Annualised
+LATEST NAV
+1.1052
+2026-12-04
+NAV, last 2 months
+
+Daily net asset value per share, in USD.
+
+2026-10-15
+2026-10-21
+2026-10-27
+2026-11-02
+2026-11-06
+2026-11-13
+2026-11-19
+2026-11-25
+2026-12-04
+1.0984
+1.1004
+1.1024
+1.1055
+AUM, last 2 months
+
+Total AUM in this product, in USD.
+
+2026-10-15
+2026-10-27
+2026-11-06
+2026-11-19
+2026-12-04
+0
+50M
+100M
+150M
+Users, last 2 months
+
+Number of users holding this product.
+
+2026-10-15
+2026-10-27
+2026-11-06
+2026-11-19
+2026-12-04
+0
+200
+400
+600
+800
+Cumulative interest accrued
+
+Total interest accrued since the product's launch, in USD.
+
+2026-10-09
+2026-10-16
+2026-10-22
+2026-10-28
+2026-11-03
+2026-11-09
+2026-11-16
+2026-11-20
+2026-11-30
+2026-12-04
+9.4M
+9.6M
+9.8M
+10M
+10.2M
+10.4M
+Share class details
+ISIN
+FR001400ODM9
+CURRENCY
+USD
+AMF CLASSIFICATION
+Short-term VNAV MMF
+REFERENCE INDEX
+Capitalized EFFR
+USE OF INCOME
+Accumulating
+MANAGEMENT FEES
+0.25%
+SUBSCRIPTION FEES
+0.00%
+REDEMPTION FEES
+0.00%
+MINIMUM INITIAL SUBSCRIPTION
+1 USD
+NAV DECIMALS
+6
+SHARE DECIMALS
+5
+
+Total interest accrued since launch: $10.47M ($10,470,803).
+
+Source: Spiko Public API v0 · cached server-side
+
+© Spiko 2026
+Legal Notice
+Terms of Use
+Privacy
+Dune workspace ↗
+9.4M

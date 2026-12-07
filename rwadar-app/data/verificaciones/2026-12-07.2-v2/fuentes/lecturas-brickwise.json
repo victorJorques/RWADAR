@@ -1,0 +1,98 @@
+{
+ "bw-api-v1": {
+  "url": "https://api.app.brickwise.at/api/v1/assets",
+  "horaUtc": "2026-12-07T15:18:39Z",
+  "http": 200,
+  "archivo": "fuentes/bw-api-v1.txt",
+  "sha256": "1d9f6eec0b96127b8f872d1a94b1d9f2af5ceeaa789dfdc8b42a417204a26793",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-api-v2": {
+  "url": "https://api.app.brickwise.at/api/v2/assets",
+  "horaUtc": "2026-12-07T15:18:52Z",
+  "http": 200,
+  "archivo": "fuentes/bw-api-v2.txt",
+  "sha256": "0607aff271b1a733804149a80c04389a93b94ad31f319cb7e6e50c871a115172",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-imprint": {
+  "url": "https://www.brickwise.at/imprint",
+  "horaUtc": "2026-12-07T15:18:48Z",
+  "http": 200,
+  "archivo": "fuentes/bw-imprint.txt",
+  "sha256": "e7a8aa0208f0b04669c54ae68cfb22978d6878925729f0a708942bf9a20f4ae5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-kosten": {
+  "url": "https://cdn.brickwise.at/legal/Kosteninformationen_Brickwise.pdf",
+  "horaUtc": "2026-12-07T15:18:39Z",
+  "http": 200,
+  "archivo": "fuentes/bw-kosten.txt",
+  "sha256": "6a85daaead9b886735193c579760d3d78e6890154d086b02a311989f4e22d594",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bw-land": {
+  "url": "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+  "horaUtc": "2026-12-07T15:18:43Z",
+  "http": 200,
+  "archivo": "fuentes/bw-land.txt",
+  "sha256": "b729750cbb8618b64539f4ba0865229d40856604b97079eb344711df5c3db391",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-marketplace": {
+  "url": "https://app.brickwise.at/desktopWeb/marketplace",
+  "horaUtc": "2026-12-07T15:18:29Z",
+  "http": 200,
+  "archivo": "fuentes/bw-marketplace.txt",
+  "sha256": "970741e2b7ef70fabde01a165b2f015db35a6b8ff4528b7af73d80cc52a92470",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-stall": {
+  "url": "https://www.brickwise.at/assets/at0000a2wcd0",
+  "horaUtc": "2026-12-07T15:18:33Z",
+  "http": 200,
+  "archivo": "fuentes/bw-stall.txt",
+  "sha256": "4790dbf07423fe9c31558864e0270440ee0ce4c976d81c835cfd72aec750dc4b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-stall-pdf1": {
+  "url": "https://cdn.brickwise.at/bb85e799-705d-49a3-ab69-5104a8d90ea6.pdf",
+  "horaUtc": "2026-12-07T15:18:34Z",
+  "http": 200,
+  "archivo": "fuentes/bw-stall-pdf1.txt",
+  "sha256": "420dbc1fb395f7b3cceed64b2223fb07a246dfb4bebe6e519dbbb9ab5659f01c",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bw-stall-pdf2": {
+  "url": "https://cdn.brickwise.at/4f7737ce-d8b6-45e2-88ef-d6f6d6acafee.pdf",
+  "horaUtc": "2026-12-07T15:18:34Z",
+  "http": 200,
+  "archivo": "fuentes/bw-stall-pdf2.txt",
+  "sha256": "8f555001cd59edf15fedc41f1a63331af645287145a3fcf08571e4786d9a64b1",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bw-stall-rueck": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2WCD0/AT0000A2WCD0_Ruecktrittsbelehrung.pdf",
+  "horaUtc": "2026-12-07T15:18:53Z",
+  "http": 200,
+  "archivo": "fuentes/bw-stall-rueck.txt",
+  "sha256": "ae2167c21d4f7792c3901fb4f030ccb4c6c5c20a1b3e2573102c43fa0d6aa54c",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bw-steuer": {
+  "url": "https://www.brickwise.at/support/wie-sind-die-ertrage-zu-versteuern-2",
+  "horaUtc": "2026-12-07T15:18:57Z",
+  "http": 200,
+  "archivo": "fuentes/bw-steuer.txt",
+  "sha256": "9818c197ed46c077a240407b2bd19c0e3e6e86a5059908631ce68a4c951630f9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-brickwise": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8",
+  "horaUtc": "2026-12-07T15:19:03Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-brickwise.txt",
+  "sha256": "3ce091a648637d9557eaf7f2367e7b3a9f3259bcec90bcd12270e77bf618185d",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

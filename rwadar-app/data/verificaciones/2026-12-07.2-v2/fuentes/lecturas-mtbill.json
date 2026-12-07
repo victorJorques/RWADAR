@@ -1,0 +1,18 @@
+{
+ "midas-docs-mtbill": {
+  "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+  "horaUtc": "2026-12-07T15:19:49Z",
+  "http": 403,
+  "archivo": "fuentes/midas-docs-mtbill.txt",
+  "sha256": "22edbdd5b79d3e01a5fe26a4e6924f6c330fc141d21149e496bebf7d6420eea5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-mtbill": {
+  "url": "https://midas.app/mtbill",
+  "horaUtc": "2026-12-07T15:19:44Z",
+  "http": 403,
+  "archivo": "fuentes/midas-mtbill.txt",
+  "sha256": "bf56b7b3ebeac358c3f45da6c13ab6281d8af5a84eef85be722908e9c80db96d",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}
