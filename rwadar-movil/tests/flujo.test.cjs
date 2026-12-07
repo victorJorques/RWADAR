@@ -472,7 +472,22 @@ test('la configuración conserva el producto nuevo y falla cerrado', () => {
 
   assert.equal(app.extra.rwadar.pushDeliveryEnabled, true, 'la 1.4.2 lleva FCM y puede entregar push');
   assert.equal(app.runtimeVersion.policy, 'nativeVersion');
-  assert.equal(app.version, '1.4.2');
+  assert.equal(app.version, '1.4.3');
+  // 1.4.3 (07/12/2026): «Usar mi ubicación» del mapa. Solo la ubicación
+  // aproximada y solo mientras se usa: la exacta, la de segundo plano y el
+  // servicio en primer plano quedan bloqueados, y en iOS solo hay un texto.
+  for (const permiso of ['android.permission.ACCESS_FINE_LOCATION', 'android.permission.ACCESS_BACKGROUND_LOCATION',
+    'android.permission.FOREGROUND_SERVICE_LOCATION']) {
+    assert.ok(app.android.blockedPermissions.includes(permiso), `${permiso} tiene que seguir bloqueado`);
+  }
+  assert.ok(!app.android.blockedPermissions.includes('android.permission.ACCESS_COARSE_LOCATION'));
+  const ubicacion = app.plugins.find((p) => Array.isArray(p) && p[0] === 'expo-location');
+  assert.ok(ubicacion, 'falta el plugin de ubicación');
+  assert.match(ubicacion[1].locationWhenInUsePermission, /una sola vez.*No la guarda ni la envía/);
+  for (const clave of ['locationAlwaysAndWhenInUsePermission', 'locationAlwaysPermission', 'motionUsagePermission',
+    'isIosBackgroundLocationEnabled', 'isAndroidBackgroundLocationEnabled', 'isAndroidForegroundServiceEnabled']) {
+    assert.equal(ubicacion[1][clave], false, `${clave} tiene que ir apagado`);
+  }
   assert.ok(app.updates.url.startsWith('https://u.expo.dev/'));
   assert.equal(app.updates.enabled, true, 'las actualizaciones compatibles se descargan sin reiniciar la pantalla');
   assert.equal(app.android.allowBackup, false);

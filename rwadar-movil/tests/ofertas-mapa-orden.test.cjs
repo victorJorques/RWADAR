@@ -128,3 +128,65 @@ test('los tres órdenes nuevos: rentabilidad publicada, mínimo en euros y empre
   assert.deepEqual(slugs('aldia'), ['a', 'b', 'c', 'd'], 'los otros órdenes no pasan por aquí');
   assert.equal(lista[0].slug, 'a', 'no cambia la lista');
 });
+
+/* 1.4.3 · «Usar mi ubicación» (07/12/2026, Víctor: «compila para el permiso de
+   ubicación»): se pide solo al pulsar, una vez, y no se guarda. */
+test('ubicación: distancia, orden por cercanía y textos de la web', () => {
+  const m = cargar('lib/mapa-ofertas.js', { './tema': { COLOR_CATEGORIA: {} }, './leaflet-incrustado': { LEAFLET_JS: '', LEAFLET_CSS: '' } });
+  const madrid = { lat: 40.4168, lng: -3.7038 }, viena = { lat: 48.2082, lng: 16.3738 }, graz = { lat: 47.0707, lng: 15.4395 };
+  assert.ok(Math.abs(m.distanciaKm(madrid, viena) - 1809) < 15, 'Madrid–Viena ronda los 1.809 km');
+  assert.equal(m.distanciaKm(madrid, { lat: 'x', lng: 1 }), null);
+  const filas = [
+    { oferta: { slug: 'v', titulo: 'Viena' }, ubicacion: viena },
+    { oferta: { slug: 'g', titulo: 'Graz' }, ubicacion: graz },
+  ];
+  assert.deepEqual(m.ordenarPorDistancia(filas, viena).map((f) => f.oferta.slug), ['v', 'g']);
+  assert.deepEqual(m.ordenarPorDistancia(filas, graz).map((f) => f.oferta.slug), ['g', 'v']);
+  assert.equal(m.textoKm(0.4), '< 1 km');
+  assert.match(m.textoKm(1809.4), /^1\.?809 km$/);
+  const centro = m.centroDe(filas);
+  assert.ok(Math.abs(centro.lat - (viena.lat + graz.lat) / 2) < 1e-9);
+  assert.equal(m.centroDe([]), null);
+  // La página del mapa recibe el punto de la app; ella no pide la ubicación.
+  const html = m.htmlMapa([]);
+  assert.match(html, /window\.ubicar=function/);
+  assert.match(html, /window\.quitarUbicacion=function/);
+  assert.doesNotMatch(html, /navigator\.geolocation/);
+});
+
+test('ubicación: se pide al pulsar, una vez, con tope de tiempo, y nunca lanza', async () => {
+  const u = cargar('lib/ubicacion.js', {});
+  const modulo = (permiso, posicion) => {
+    const llamadas = [];
+    return { llamadas, Accuracy: { Low: 2 },
+      requestForegroundPermissionsAsync: async () => { llamadas.push('permiso'); return permiso; },
+      getCurrentPositionAsync: async (o) => { llamadas.push(['posicion', o]); return typeof posicion === 'function' ? posicion() : posicion; } };
+  };
+  const bien = modulo({ granted: true }, { coords: { latitude: 39.47, longitude: -0.38 } });
+  assert.deepEqual(await u.pedirUbicacionUnaVez({ modulo: bien }), { ok: true, punto: { lat: 39.47, lng: -0.38 } });
+  assert.deepEqual(bien.llamadas, ['permiso', ['posicion', { accuracy: 2 }]], 'precisión baja, una sola lectura');
+  const negado = modulo({ granted: false }, null);
+  assert.deepEqual(await u.pedirUbicacionUnaVez({ modulo: negado }), { ok: false, motivo: 'permiso' });
+  assert.deepEqual(negado.llamadas, ['permiso'], 'sin permiso no se lee la posición');
+  assert.deepEqual(await u.pedirUbicacionUnaVez({ modulo: modulo({ granted: true }, { coords: { latitude: 999, longitude: 0 } }) }), { ok: false, motivo: 'invalida' });
+  assert.deepEqual(await u.pedirUbicacionUnaVez({ modulo: modulo({ granted: true }, () => new Promise(() => {})), espera: 20 }), { ok: false, motivo: 'tiempo' });
+  assert.deepEqual(await u.pedirUbicacionUnaVez({ modulo: modulo({ granted: true }, () => { throw new Error('x'); }) }), { ok: false, motivo: 'error' });
+  assert.deepEqual(await u.pedirUbicacionUnaVez({ modulo: null }), { ok: false, motivo: 'error' }, 'sin el módulo nativo (binario antiguo) no hay ubicación');
+  assert.equal(u.TEXTO_UBICACION.usada, 'Ubicación usada una vez. Mostramos las fichas ordenadas por distancia; la posición no se guarda.');
+  const codigo = fs.readFileSync(path.join(RAIZ, 'lib/ubicacion.js'), 'utf8');
+  assert.doesNotMatch(codigo, /AsyncStorage|SecureStore|fetch\(|watchPositionAsync|startLocationUpdatesAsync|Background/, 'ni se guarda, ni se envía, ni se sigue');
+});
+
+test('ubicación: el botón está en el mapa y solo él pide el permiso', () => {
+  const mapa = fs.readFileSync(path.join(RAIZ, 'componentes/OfertasMapa.js'), 'utf8');
+  assert.match(mapa, /onPress=\{usarUbicacion\}[^>]*>/);
+  assert.match(mapa, /accessibilityLabel="Usar mi ubicación"/);
+  assert.match(mapa, /Quitar mi ubicación/);
+  assert.match(mapa, /', por distancia a tu ubicación'/);
+  assert.match(mapa, /Distancias en línea recta desde tu ubicación, que no se guarda\./);
+  assert.equal((mapa.match(/pedirUbicacionUnaVez\(/g) || []).length, 1, 'un solo sitio pide la ubicación');
+  assert.match(mapa, /geolocationEnabled=\{false\}/, 'la página del mapa sigue sin acceso a la ubicación');
+  // Nadie más en la app importa el módulo de ubicación.
+  const app = fs.readFileSync(path.join(RAIZ, 'App.js'), 'utf8');
+  assert.doesNotMatch(app, /expo-location|pedirUbicacionUnaVez/);
+});

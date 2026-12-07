@@ -6,6 +6,43 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 7 de diciembre de 2026 (91) · Claude · App 1.4.3: «Usar mi ubicación» en el mapa (cambio NATIVO, APK nuevo)
+
+- **Orden de Víctor:** «ya se ve bien en Android, ahora compila para el permiso de ubicación». Es el permiso expreso
+  para esta compilación de EAS. **No** cubre publicar el APK ni subirlo a Google Play.
+- **Qué lleva** (un solo cambio nativo: el módulo `expo-location ~57.0.24`, instalado con `npx expo install`):
+  - `rwadar-movil/app.json`: **1.4.3, código 25** (runtime `1.4.3(25)`), plugin `expo-location` con un solo texto
+    de iOS («…una sola vez… No la guarda ni la envía») y todo lo demás apagado. Android declara **solo
+    `ACCESS_COARSE_LOCATION`** (aproximada); la exacta, la de segundo plano y el servicio en primer plano van en
+    `blockedPermissions`. Comprobado con `expo config --type introspect`.
+  - `lib/ubicacion.js` (nuevo): `pedirUbicacionUnaVez()`. El permiso se pide **solo al pulsar el botón**, una
+    lectura de precisión baja con tope de 10 s, en memoria. Ni se guarda ni se envía ni hay seguimiento.
+  - `lib/mapa-ofertas.js`: `distanciaKm`, `ordenarPorDistancia`, `textoKm`, `centroDe` (copias de la web) y, en la
+    página del mapa, `window.ubicar` (punto azul) y `window.quitarUbicacion`. El WebView sigue con
+    `geolocationEnabled={false}`: la página no pide nada.
+  - `componentes/OfertasMapa.js`: el botón redondo «Usar mi ubicación» en el buscador, el aviso de estado, «N
+    ofertas, por distancia a tu ubicación», «≈ N km» en cada fila y «Quitar mi ubicación». Buscar una zona y pulsar
+    «ir» ordena por distancia a su centro, como la web. Textos de la web, todos ya en el diccionario.
+  - Privacidad dentro de la app: apartado «Privacidad del mapa» con las dos frases del mapa.
+- **Pruebas:** `npm test` 736 en verde (tres nuevas de ubicación; `flujo`, `actualizaciones-app` y `app-config`
+  pasan a 1.4.3/25 y fijan los permisos bloqueados).
+- **OJO, transición de las OTA (igual que con la 1.4.2):** desde este cambio el guardián rechaza las OTA con la base
+  `fa30779f` («Requiere revisión nativa y otro APK»). **Los móviles con la 1.4.2 no reciben más OTA** hasta instalar
+  la 1.4.3. Hasta que se publique el APK y se cambie la base, **no se envía ninguna OTA desde `main`**.
+- **Falta, por este orden (cada paso con permiso de Víctor salvo el 1):**
+  1. «Compilar app Android» (`compilar-app.yml`), perfil `editorial`, desde `main`. Apuntar aquí el **commit
+     completo** de la compilación: será la base de las OTA de la 1.4.3.
+  2. Víctor instala el APK encima de la 1.4.2 en su Android y prueba: Ofertas › Mapa › «Cargar mapa» › botón de
+     ubicación (pide permiso solo ahí; con «No permitir» sale el aviso y todo sigue), Perfil › versión 1.4.3 y que
+     las notificaciones siguen llegando.
+  3. Publicar en `RWAdar-downloads` la release `v1.4.3` con `RWAdar.apk` y `version-android.json`
+     (`{"plataforma":"android","version":"1.4.3","versionCode":25,"apk":"https://github.com/victorJorques/RWAdar-downloads/releases/download/v1.4.3/RWAdar.apk"}`).
+  4. Cambiar `inputs.base.default` de `ota-android.yml` al commit del paso 1.
+  5. Web: una frase en `privacidad.html#mapa-ubicacion` para la app (el permiso lo pide el teléfono y es la
+     ubicación aproximada) y `README.md`/`cambios.html` con la 1.4.3. Para Google Play: en «Seguridad de los datos»
+     se declara ubicación aproximada, opcional, no recogida ni compartida (se procesa en el teléfono).
+  6. El AAB de Google Play sale del mismo commit con el perfil `production`.
+
 ## 7 de diciembre de 2026 (90) · Claude · App: fuera las diferencias «a sabiendas» (comparador de plataformas y Perfil fila por fila)
 
 - **Orden de Víctor:** «¿Y por qué hay cosas distintas? Si te he pedido que sean exactamente iguales todas…
