@@ -883,8 +883,10 @@ export default function App() {
     <SafeAreaProvider>
       <StatusBar barStyle="light-content" backgroundColor={C.noche2} />
       <SafeAreaView style={e.pantalla} edges={['top']}>
-        {/* La Academy trae su propia cabecera (con «volver» dentro de una lección). */}
-        {pestana !== 'academy' ? (
+        {/* La pestaña Academy lleva la cabecera de la app, como en la web del móvil
+            (07/12/2026, Víctor: «toda la app, no dejes ninguna pestaña ni ninguna
+            parte por copiar»). Dentro de una lección, la Academy pone la suya, con «volver». */}
+        {pestana !== 'academy' || !LECCIONES.some((l) => l.publicado && l.slug === leccion) ? (
           <Cabecera
             pestana={pestana}
             vistaBuscar={vistaBuscar}
@@ -1363,6 +1365,7 @@ function IdiomaCabecera() {
 function Cabecera({ pestana, vistaBuscar, guardados, sinConexion, onAyuda, campana = null }) {
   const textos = {
     inicio: { titulo: 'Inicio', subtitulo: '' },
+    academy: { titulo: 'Academy', subtitulo: '' },
     // Ofertas y Plataformas ya enseñan sus recuentos en el segmentado y los
     // chips; la cabecera solo avisa si es una copia sin conexión.
     radar: {
