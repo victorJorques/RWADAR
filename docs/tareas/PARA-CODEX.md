@@ -6,6 +6,27 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 7 de diciembre de 2026 (84) · Claude · Avisos: una notificación cada 2 horas, no todas de golpe
+
+- **Orden de Víctor:** «quiero que cambiemos que las notificaciones se envíen de una… dividas todo lo que salga en
+  el día para que cada 2 horas salga una notificación». Orden permanente: anotada en `CLAUDE.md`, `AGENTS.md`, las
+  dos skills, `noticias-auto.mjs`, `docs/INTERNO.md` y `rwadar-app/LEEME.md`.
+- **Cómo (sin cambios de esquema en Supabase):**
+  - «Avisar novedad» tiene una acción nueva, `encolar`, que es la de por omisión: el anuncio queda **retenido**
+    (no se ve ni se envía) con clave `cola:<tipo>:<fecha>:<huella>`, con las mismas reglas de la base (longitudes,
+    enlace, palabras vetadas). `anunciar` (al momento) se queda para lo que no puede esperar.
+  - Flujo programado nuevo **«Soltar avisos»** (`soltar-avisos.yml`, a los :07 y :37 de 07 a 21 UTC) con
+    `rwadar-app/db/soltar_aviso.sql`: publica el más antiguo de la cola si el último anuncio (de cualquier tipo)
+    salió hace 1 h 55 min o más, de 09:00 a 21:59 en España, y si lleva menos de 48 h en la cola. Caben 7 al día;
+    lo demás sale al día siguiente. Los retenidos de ofertas (`ofertas:…`) no son de la cola.
+  - `node rwadar-app/encolar-avisos.mjs avisos.json [--ensayo]`: comprueba todos los avisos antes y los lanza de
+    uno en uno esperando a cada ejecución (GitHub solo guarda una en espera por grupo: lanzarlas seguidas perdería
+    avisos).
+- **Pruebas:** `probar-avisos-registrados.mjs` (encolar y soltar en PGlite: noche, espera de 2 h, orden, 48 h,
+  ofertas, cola vacía; el flujo y la hora en invierno y verano), `.github/encolar-avisos.test.mjs`,
+  `flujos.test.mjs` (TLS) y `npm test`.
+- **Pendiente:** que «Soltar avisos» esté en `main` (los relojes de GitHub solo corren desde la rama por omisión).
+
 ## 7 de diciembre de 2026 (83) · Claude · Medición de Cartagena 16: el informe se lee desde la API
 
 - **Petición de Víctor:** «dime de momento las visitas, los clics y todo eso, las métricas que lleva la oferta de

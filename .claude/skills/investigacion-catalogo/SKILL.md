@@ -135,7 +135,10 @@ se copia a `rwadar-site/datos/noticias.json` (lo valida `rwadar-publicar.js`)
 y sale con «Publicar web»; la app lo lee de la web. Sin nombres de personas;
 PDF y HTML de las fuentes, fuera de Git. Si la edición publicada trae noticias
 nuevas, se avisa a los usuarios como en el paso 12 bis de `noticias-automaticas`
-(`noticias-auto.mjs aviso-usuarios`; una vez al día como mucho).
+(`noticias-auto.mjs aviso-usuarios`). Desde el 07/12/2026 los avisos del día no
+salen de golpe: se reparten en varios con gancho (plataformas, ofertas, cada
+noticia que lo merezca) y se encolan con `node rwadar-app/encolar-avisos.mjs
+avisos.json`; «Soltar avisos» publica uno cada 2 horas de 09:00 a 22:00.
 
 **La tokenización en el mundo** (Inicio) no necesita nada del ciclo: el flujo
 «Tokenización diaria» guarda una foto de CoinGecko cada día en la rama

@@ -26,10 +26,21 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
   app, un ciclo del catálogo con cambios o, desde el 21/11/2026, noticias
   nuevas del sector: una vez al día como mucho y nunca si solo se volvieron a
   comprobar, con lo que da `noticias-auto.mjs aviso-usuarios`), al terminar se lanza «Avisar
-  novedad» (`avisar-novedad.yml`, acción `anunciar`, tipo `novedad`, título y
+  novedad» (`avisar-novedad.yml`, acción `encolar`, tipo `novedad`, título y
   texto en llano sin «oportunidad», «rentabilidad», «garantiz…» ni %, enlace a
   la página donde se ve, confirmación `ENVIAR`). Esta orden es el permiso para
   ese aviso; no hace falta pedirlo cada vez.
+- **Una notificación cada 2 horas, no todas de golpe** (orden permanente de
+  Víctor del 07/12/2026: «que dividas todo lo que salga en el día para que cada
+  2 horas salga una notificación»). Lo nuevo del día se reparte en varios
+  avisos (p. ej., uno por las plataformas nuevas, otro por las ofertas, uno por
+  cada noticia que lo merezca), cada uno con su gancho, y se meten en la cola:
+  «Avisar novedad» con `accion: encolar` (para varios, `node
+  rwadar-app/encolar-avisos.mjs avisos.json`, que los comprueba y los lanza de
+  uno en uno). «Soltar avisos» (`soltar-avisos.yml`, solo) publica el más
+  antiguo cada 2 horas, de 09:00 a 22:00 en España: caben 7 al día y lo que
+  sobra sale al día siguiente (un aviso con más de 48 h en la cola ya no sale).
+  `accion: anunciar` (al momento) solo para lo que no puede esperar.
 - **Avisos con gancho** (orden permanente de Víctor del 27/11/2026: «acuérdate
   de escribir con gancho la notificación a la gente para que entren a la app y
   la web»). El título y el texto de cada aviso se escriben para que den ganas de

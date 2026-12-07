@@ -6,7 +6,14 @@ name: Avisar novedad
 # ENVIAR y SIEMPRE con orden expresa de Víctor (AGENTS.md), igual que los
 # scripts de activación.
 #
-#   anunciar           → crea un anuncio `actualizacion` o `novedad` ya publicado.
+#   encolar            → lo deja en la cola, retenido: no se ve ni se envía
+#                        hasta que «Soltar avisos» (soltar-avisos.yml) lo
+#                        publica, uno cada 2 horas de 09:00 a 22:00 en España
+#                        (Víctor, 07/12/2026). Es lo normal. Varios avisos:
+#                        uno por ejecución, esperando a que acabe la anterior
+#                        (rwadar-app/encolar-avisos.mjs lo hace solo).
+#   anunciar           → crea un anuncio `actualizacion` o `novedad` ya
+#                        publicado, sin esperar a la cola.
 #   publicar-retenido  → publica el anuncio de ofertas retenido con ese id.
 #
 # El anuncio se ve en la app al momento. El correo, el push de Expo y las
@@ -30,11 +37,12 @@ on:
         required: true
         type: choice
         options:
+          - encolar
           - anunciar
           - publicar-retenido
-        default: anunciar
+        default: encolar
       tipo:
-        description: 'Tipo de anuncio (solo para anunciar)'
+        description: 'Tipo de anuncio (para encolar y anunciar)'
         required: true
         type: choice
         options:
@@ -105,7 +113,7 @@ jobs:
           export LC_ALL=C.UTF-8
           [[ "$CONFIRMACION" == "ENVIAR" ]] || { echo "Para enviar hay que escribir ENVIAR."; exit 1; }
           case "$ACCION" in
-            anunciar)
+            encolar|anunciar)
               [[ "$TIPO" == "actualizacion" || "$TIPO" == "novedad" ]] || { echo "Tipo no válido."; exit 1; }
               (( ${#TITULO} >= 3 && ${#TITULO} <= 90 )) || { echo "El título debe tener entre 3 y 90 caracteres."; exit 1; }
               (( ${#TEXTO} >= 3 && ${#TEXTO} <= 400 )) || { echo "El texto debe tener entre 3 y 400 caracteres."; exit 1; }
