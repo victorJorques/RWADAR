@@ -42,7 +42,7 @@ function IconoLugar({ color = C.tx2, tamano = 20 }) {
   );
 }
 
-export default function OfertasMapa({ colecciones = {}, onAbrirOferta, onAbrirEnlace, onVolverLista }) {
+export default function OfertasMapa({ colecciones = {}, onAbrirOferta, onAbrirEnlace, onVolverLista, onTocarMapa }) {
   useIdioma();
   const [ubicaciones, setUbicaciones] = useState(null);   // null: pidiéndolas · 'error' · lista
   const [html, setHtml] = useState('');                    // '' hasta «Cargar mapa»
@@ -172,7 +172,10 @@ export default function OfertasMapa({ colecciones = {}, onAbrirOferta, onAbrirEn
         </Pressable>
       </View>
 
-      <View style={e.marco}>
+      {/* Mientras el dedo está en el mapa, la lista de fuera no se mueve: así se
+          puede arrastrar el mapa hacia arriba y hacia abajo. */}
+      <View style={e.marco} onTouchStart={() => onTocarMapa?.(true)}
+        onTouchEnd={() => onTocarMapa?.(false)} onTouchCancel={() => onTocarMapa?.(false)}>
         <WebView ref={web} source={{ html, baseUrl: `${ORIGEN_MAPA}/` }} style={e.lienzo}
           originWhitelist={['*']} onMessage={alMensaje} onShouldStartLoadWithRequest={alNavegar}
           setSupportMultipleWindows={false} javaScriptEnabled domStorageEnabled={false} thirdPartyCookiesEnabled={false}

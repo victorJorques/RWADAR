@@ -427,8 +427,14 @@ test('Perfil con sesión: tarjeta «Tu perfil», «Ver mis inversiones» y los g
     ['Abrir la ficha de Empresa Uno', 'Ver ficha de Oferta Uno', 'Ver ficha de Oferta Dos']);
   // Nada de lo que había se pierde: todas las filas de siempre siguen en algún grupo.
   const filas = nodos(grupos).filter((n) => n.type === 'FilaMenu').map((n) => n.props.titulo);
-  assert.deepEqual(filas, ['Novedades de RWAdar', 'Política de privacidad', 'Datos de esta app',
-    'Borrar datos del dispositivo', 'Actualizar catálogo', 'Cómo funciona la tokenización', 'Contactar']);
+  // Desde el 07/12/2026, también las dos de la web que faltaban: «Sonido y respuesta táctil» y «Descargar plataformas».
+  assert.deepEqual(filas, ['Novedades de RWAdar', 'Política de privacidad', 'Datos de esta app', 'Sonido y respuesta táctil',
+    'Borrar datos del dispositivo', 'Actualizar catálogo', 'Descargar plataformas', 'Cómo funciona la tokenización', 'Contactar']);
+  const fila = (titulo) => nodos(grupos).find((n) => n.type === 'FilaMenu' && n.props.titulo === titulo);
+  assert.equal(fila('Sonido y respuesta táctil').props.subtitulo, 'Activado');
+  assert.equal(fila('Descargar plataformas').props.subtitulo, 'Registro público en formato CSV');
+  const apagado = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: sesionPerfil, seguidas: [], ofertasGuardadas: [], conTacto: false });
+  assert.equal(nodos(hijosPerfil(apagado)).find((n) => n.type === 'FilaMenu' && n.props.titulo === 'Sonido y respuesta táctil').props.subtitulo, 'Desactivado');
   // Sin nombre guardado, lo de antes de la @; ese texto también es un dato.
   const sinNombre = ui.PantallaPerfil({ cuenta: {}, estadoCuenta: { ...sesionPerfil, perfil: null }, seguidas: [], ofertasGuardadas: [] });
   const titulo = nodos(hijosPerfil(sinNombre)[0]).find((n) => n.type === 'Text' && n.props.accessibilityRole === 'header');

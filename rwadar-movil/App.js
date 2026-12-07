@@ -10,7 +10,8 @@ import {
 import { GeistMono_500Medium } from '@expo-google-fonts/geist-mono';
 
 import { C, COLOR_CATEGORIA, iniciales, T, E, R, F, UI } from './lib/tema';
-import { tacto } from './lib/tacto';
+import { tacto, tactoActivo, cargarTacto, ponerTacto } from './lib/tacto';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
   cargarCatalogo, cargarFuera, siguiendo, alternarSeguimiento, novedades, configurarAccesoCatalogo,
   sincronizarSeguimientoPendiente, borrarDatosDispositivo,
@@ -84,6 +85,8 @@ import { PantallaNovedades, VentanaAvisos, VentanaNovedades, useNovedadesRwadar 
 import { estadoAvisosMovil, textosNovedades } from './lib/novedades-rwadar';
 
 const URL_PRIVACIDAD = 'https://rwadar.pages.dev/privacidad';
+// El registro público que la web descarga en «Descargar plataformas».
+const URL_REGISTRO_CSV = 'https://rwadar.pages.dev/rwadar.csv';
 const URL_PRIVACIDAD_AVISOS = `${URL_PRIVACIDAD}#avisos-novedades`;
 // Las novedades de RWAdar salieron de Inicio con el rediseño del 10/11/2026.
 // Desde el 12/11/2026 salen en una ventana al abrir la app y en Perfil, con
@@ -191,6 +194,10 @@ export default function App() {
   const [ordenOfertas, setOrdenOfertas] = useState('nuevas');
   // «Lista | Mapa», como la web: el mapa sitúa las ofertas con ubicación documentada.
   const [vistaOfertas, setVistaOfertas] = useState('lista');
+  const [tocandoMapa, setTocandoMapa] = useState(false);
+  // «Sonido y respuesta táctil» del Perfil: la vibración de toda la app, recordada en el teléfono.
+  const [conTacto, setConTacto] = useState(tactoActivo());
+  useEffect(() => { let vivo = true; cargarTacto(AsyncStorage).then((v) => { if (vivo) setConTacto(v); }); return () => { vivo = false; }; }, []);
   // Categoría elegida en las pastillas de Ofertas («» = Todas), como #emiFiltros de la web (07/12/2026).
   const [categoriaOferta, setCategoriaOferta] = useState('');
   const [proveedorOferta, setProveedorOferta] = useState('');
@@ -1117,6 +1124,7 @@ export default function App() {
             <FlatList
               key={`ofertas-${columnasOfertas}-${grupoOfertas}-${grupoProveedorAbierto || 'lista'}`}
               data={vistaOfertas === 'mapa' ? [] : filasOfertas}
+              scrollEnabled={!(vistaOfertas === 'mapa' && tocandoMapa)}
               extraData={`${pais.version}:${guardadas.join('|')}`}
               keyExtractor={(fila) => fila.slug}
               numColumns={columnasOfertas}
@@ -1233,7 +1241,8 @@ export default function App() {
                         onElegir={(valor) => { tacto.eleccion(); setCategoriaOferta(valor); }} />
                       <OfertasMapa colecciones={coleccionesMapa} onAbrirEnlace={abrirEnlace}
                         onAbrirOferta={(oferta) => { tacto.abrir(); setOfertaAbierta(oferta); }}
-                        onVolverLista={() => { tacto.eleccion(); setVistaOfertas('lista'); }} />
+                        onTocarMapa={setTocandoMapa}
+                        onVolverLista={() => { tacto.eleccion(); setTocandoMapa(false); setVistaOfertas('lista'); }} />
                     </View>
                   )}
                 </View>
@@ -1307,6 +1316,14 @@ export default function App() {
               onNovedades={() => { tacto.abrir(); novedadesRwadar.verDetalle(); }}
               onContacto={() => abrirEnlace('mailto:rwadares@gmail.com')}
               onBorrar={confirmarBorrado}
+              onQuitarEmpresa={(p) => alternar(p)}
+              onQuitarOferta={(oferta) => alternarGuardada(oferta)}
+              conTacto={conTacto}
+              onAlternarTacto={() => {
+                const nuevo = !conTacto; setConTacto(nuevo);
+                ponerTacto(nuevo, AsyncStorage).then(() => { if (nuevo) tacto.seguir(); });
+              }}
+              onDescargarRegistro={() => abrirEnlace(URL_REGISTRO_CSV)}
               inversionInicial={inversionInicial}
               onConsumirInversion={() => setInversionInicial(null)}
               enfocarAvisos={enfocarAvisosPerfil}
@@ -1553,6 +1570,7 @@ function PantallaPerfil({
   seguidas, ofertasGuardadas, guardadasRetiradas = 0, sinConexion, estadoAvisos, procesandoAvisos,
   refrescando, borrando, onActualizar, onAbrirEmpresa, onAbrirOferta, onExplorar, onActivarAvisos, onAjustes,
   onExplicar, onPrivacidad, onPolitica, onContacto, onBorrar, inversionInicial, onConsumirInversion,
+  onQuitarEmpresa, onQuitarOferta, conTacto = true, onAlternarTacto, onDescargarRegistro,
   idioma, textosVersion, comprobandoVersion, onActualizarApp, avisosNovedades = false, casillaAlta = false, panelNovedades = null,
   enfocarAvisos = false, onAvisosEnfocados, ultimaNovedad = '', onNovedades,
 }) {
@@ -1689,7 +1707,8 @@ function PantallaPerfil({
         {seguidas.length ? seguidas.map((p) => (
           <FilaGuardada key={p.slug} sigla={iniciales(p.nombre)} colorSigla={COLOR_CATEGORIA[p.categoria]}
             titulo={p.nombre} detalle={[p.actor || p.categoria, p.region].filter(Boolean)}
-            etiqueta={`Abrir la ficha de ${p.nombre}`} onPress={() => onAbrirEmpresa(p)} />
+            etiqueta={`Abrir la ficha de ${p.nombre}`} onPress={() => onAbrirEmpresa(p)}
+            onQuitar={onQuitarEmpresa ? () => onQuitarEmpresa(p) : undefined} />
         )) : (
           <Pressable onPress={onExplorar} accessibilityRole="button"
             accessibilityLabel="Abre Buscar y pulsa «+ Seguir» en una empresa"
@@ -1703,7 +1722,8 @@ function PantallaPerfil({
         {ofertasGuardadas.length ? ofertasGuardadas.map((o) => (
           <FilaGuardada key={o.slug} titulo={o.titulo} original={o.plataformaNombre}
             detalle={[o.categoria].filter(Boolean)} accion="Ver ficha"
-            etiqueta={`Ver ficha de ${o.titulo}`} onPress={() => onAbrirOferta(o)} />
+            etiqueta={`Ver ficha de ${o.titulo}`} onPress={() => onAbrirOferta(o)}
+            onQuitar={onQuitarOferta ? () => onQuitarOferta(o) : undefined} />
         )) : (
           <Pressable onPress={onExplorar} accessibilityRole="button"
             accessibilityLabel="Abre una oferta y pulsa la estrella. Guardar no es invertir."
@@ -1770,8 +1790,9 @@ function PantallaPerfil({
       </GrupoMenu>
 
       {/* «Privacidad y preferencias»: la política, los datos de la app (aquí en
-          lugar de «Datos de una cuenta anterior») y el borrado, en coral como
-          «Borrar lo guardado aquí». La app no tiene el ajuste de sonido de la web. */}
+          lugar de «Datos de una cuenta anterior»), «Sonido y respuesta táctil»
+          (enciende y apaga la vibración de toda la app; la app no tiene
+          sonidos) y el borrado, en coral como «Borrar lo guardado aquí». */}
       <GrupoMenu titulo="Privacidad y preferencias">
         <FilaMenu
           icono="privacidad"
@@ -1784,6 +1805,12 @@ function PantallaPerfil({
           titulo="Datos de esta app"
           subtitulo="Qué se guarda y cómo eliminarlo"
           onPress={onPrivacidad}
+        />
+        <FilaMenu
+          icono="sonido"
+          titulo="Sonido y respuesta táctil"
+          subtitulo={conTacto ? 'Activado' : 'Desactivado'}
+          onPress={onAlternarTacto}
         />
         <FilaMenu
           icono="borrar"
@@ -1805,6 +1832,12 @@ function PantallaPerfil({
           subtitulo={sinConexion ? 'Volver a intentar la conexión' : 'Descargar los últimos datos verificados'}
           onPress={onActualizar}
           cargando={refrescando}
+        />
+        <FilaMenu
+          icono="descargar"
+          titulo="Descargar plataformas"
+          subtitulo="Registro público en formato CSV"
+          onPress={onDescargarRegistro}
         />
         <FilaMenu
           icono="ayuda"
@@ -1857,10 +1890,10 @@ function GrupoMenu({ titulo, cuenta, suelto = false, children }) {
    .perfil-oferta de la web (07/12/2026): la sigla con el color de la
    categoría, el nombre, una línea de detalle y la flecha (o «Ver ficha»).
    Toda la tarjeta abre la ficha. */
-function FilaGuardada({ sigla, colorSigla, titulo, original, detalle = [], accion, etiqueta, onPress }) {
-  return (
+function FilaGuardada({ sigla, colorSigla, titulo, original, detalle = [], accion, etiqueta, onPress, onQuitar }) {
+  const fila = (
     <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={etiqueta}
-      style={({ pressed }) => [e.guardada, pressed && e.pulsadoSuave]}>
+      style={({ pressed }) => [e.guardada, onQuitar && e.guardadaConPie, pressed && e.pulsadoSuave]}>
       {sigla ? (
         <View style={[e.guardadaSigla, { backgroundColor: colorSigla || C.sup3 }]}>
           <Text noTraducir style={e.monoTxt}>{sigla}</Text>
@@ -1878,6 +1911,23 @@ function FilaGuardada({ sigla, colorSigla, titulo, original, detalle = [], accio
       {accion ? <Text style={e.guardadaAccion}>{accion}</Text>
         : <View style={e.guardadaFlecha}><Icono nombre="flecha" color={C.tx} tamano={18} /></View>}
     </Pressable>
+  );
+  if (!onQuitar) return fila;
+  /* Como .perfil-oferta de la web: debajo, «Detalles» y «Quitar». */
+  return (
+    <View style={e.guardadaCaja}>
+      {fila}
+      <View style={e.guardadaPie}>
+        <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel={etiqueta}
+          style={({ pressed }) => [e.guardadaBoton, pressed && e.pulsadoSuave]}>
+          <Text style={e.guardadaBotonTxt}>Detalles</Text>
+        </Pressable>
+        <Pressable onPress={onQuitar} accessibilityRole="button" accessibilityLabel={`${traducir('Quitar')}: ${titulo}`}
+          style={({ pressed }) => [e.guardadaBoton, pressed && e.pulsadoSuave]}>
+          <Text style={e.guardadaBotonTxt}>Quitar</Text>
+        </Pressable>
+      </View>
+    </View>
   );
 }
 
@@ -2825,6 +2875,11 @@ const e = StyleSheet.create({
     backgroundColor: C.ton,
   },
   guardadaAccion: { fontFamily: F.semi, fontSize: 13, lineHeight: 18, color: C.senal, paddingHorizontal: 8 },
+  guardadaCaja: { backgroundColor: C.s1, borderWidth: 1, borderColor: C.bd, borderRadius: R.l, overflow: 'hidden' },
+  guardadaConPie: { borderWidth: 0, borderRadius: 0, backgroundColor: 'transparent' },
+  guardadaPie: { flexDirection: 'row', gap: 8, paddingHorizontal: 12, paddingBottom: 12 },
+  guardadaBoton: { flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center', borderRadius: R.m, backgroundColor: C.ton },
+  guardadaBotonTxt: { fontFamily: F.semi, fontSize: 13.5, lineHeight: 18, color: C.tx },
   filaMenu: {
     minHeight: 70, flexDirection: 'row', alignItems: 'center', gap: 10,
     paddingHorizontal: 14, paddingVertical: 11,

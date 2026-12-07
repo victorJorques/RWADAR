@@ -93,3 +93,27 @@ test('la pantalla de Plataformas usa los mandos y la regla nuevos', () => {
     assert.ok(mandos.includes(texto), texto);
   }
 });
+
+test('la respuesta táctil se puede apagar desde el Perfil y se recuerda', async () => {
+  const llamadas = [];
+  const Haptics = {
+    selectionAsync: () => { llamadas.push('eleccion'); return Promise.resolve(); },
+    impactAsync: () => { llamadas.push('impacto'); return Promise.resolve(); },
+    notificationAsync: () => Promise.resolve(),
+    ImpactFeedbackStyle: { Light: 1, Rigid: 2, Soft: 3 }, NotificationFeedbackType: { Success: 1 },
+  };
+  const t = cargar('lib/tacto.js', { 'react-native': { Platform: { OS: 'android' } }, 'expo-haptics': Haptics });
+  const guardado = new Map();
+  const almacen = { getItem: async (k) => guardado.get(k) ?? null, setItem: async (k, v) => { guardado.set(k, v); } };
+  assert.equal(t.tactoActivo(), true, 'encendida de fábrica');
+  await t.tacto.eleccion();
+  assert.deepEqual(llamadas, ['eleccion']);
+  assert.equal(await t.ponerTacto(false, almacen), false);
+  await t.tacto.eleccion(); await t.tacto.abrir();
+  assert.deepEqual(llamadas, ['eleccion'], 'apagada, no vibra nada');
+  assert.equal(await t.cargarTacto(almacen), false, 'lo recuerda');
+  await t.ponerTacto(true, almacen);
+  await t.tacto.abrir();
+  assert.deepEqual(llamadas, ['eleccion', 'impacto']);
+  assert.equal(await t.cargarTacto({ getItem: async () => { throw new Error('sin almacén'); } }), true);
+});
