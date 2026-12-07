@@ -30,11 +30,19 @@ Lo de `docs/archive/` es histórico y no describe el estado vigente.
   **Excepción permanente (Víctor, 14/11/2026: «pon las novedades como
   notificación, acuérdate eso siempre»):** cada vez que se publique algo nuevo
   para el usuario (mejoras de la web o la app, o un ciclo del catálogo con
-  cambios), se lanza «Avisar novedad» (`anunciar`, tipo `novedad`) sin pedir
-  otra orden. **Noticias nuevas del sector (Víctor, 21/11/2026: «Sii vale»):**
+  cambios), se lanza «Avisar novedad» (`encolar`, tipo `novedad`) sin pedir
+  otra orden. **Cada 2 horas, no de golpe (Víctor, 07/12/2026: «que dividas
+  todo lo que salga en el día para que cada 2 horas salga una notificación»):**
+  lo nuevo del día se reparte en varios avisos con gancho (plataformas,
+  ofertas, cada noticia que lo merezca…) y se encolan
+  (`node rwadar-app/encolar-avisos.mjs avisos.json`); el flujo programado
+  «Soltar avisos» publica uno cada 2 horas de 09:00 a 22:00 en España (7 al
+  día; lo que sobra, al día siguiente; con más de 48 h en la cola ya no sale).
+  `anunciar` (al momento) queda para lo que no puede esperar. **Noticias nuevas del sector (Víctor, 21/11/2026: «Sii vale»):**
   también se avisa cuando una edición de noticias publicada trae alguna noticia
   que no estaba (`noticias-auto.mjs aviso-usuarios` da el título, el texto y el
-  enlace), una vez al día como mucho y nunca si solo se volvieron a comprobar.
+  enlace), nunca si solo se volvieron a comprobar; desde el 07/12 puede ir en
+  varios avisos encolados (uno por noticia que lo merezca).
   **Con gancho (Víctor, 27/11/2026: «escribir con gancho la notificación a la
   gente para que entren a la app y la web»):** título y texto que den ganas de
   abrir el aviso (lo más llamativo y concreto primero, una invitación a

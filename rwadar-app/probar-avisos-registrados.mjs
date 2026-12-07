@@ -95,6 +95,8 @@ const SQL34 = leer('db/34_pie_sin_nombre.sql');
 const BASE = leer('../.github/workflows/avisos-base.yml');
 const FALLO_CERRADO = leer('db/fallo_cerrado.sql');
 const FLUJO = leer('../.github/workflows/avisar-novedad.yml');
+const SOLTAR = leer('db/soltar_aviso.sql');
+const FLUJO_SOLTAR = leer('../.github/workflows/soltar-avisos.yml');
 const PLANTILLA = leer('plantillas-auth/confirmar-alta.html');
 const PLANTILLA_RECUPERAR = leer('plantillas-auth/recuperar-acceso.html');
 
@@ -289,8 +291,8 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
   paso('el flujo solo se lanza a mano y escribiendo ENVIAR',
     /^on:\n {2}workflow_dispatch:\n/m.test(FLUJO) && !/^ {2}(push|pull_request|schedule|workflow_run):/m.test(FLUJO)
     && /\[\[ "\$CONFIRMACION" == "ENVIAR" \]\]/.test(FLUJO));
-  paso('accion (anunciar / publicar-retenido) y tipo (actualizacion / novedad) son listas cerradas',
-    /accion:\n(?: {8}.*\n)*? {8}type: choice\n {8}options:\n {10}- anunciar\n {10}- publicar-retenido\n/.test(FLUJO)
+  paso('accion (encolar, por omisión / anunciar / publicar-retenido) y tipo (actualizacion / novedad) son listas cerradas',
+    /accion:\n(?: {8}.*\n)*? {8}type: choice\n {8}options:\n {10}- encolar\n {10}- anunciar\n {10}- publicar-retenido\n {8}default: encolar\n/.test(FLUJO)
     && /tipo:\n(?: {8}.*\n)*? {8}type: choice\n {8}options:\n {10}- novedad\n {10}- actualizacion\n/.test(FLUJO));
   // Desde la migración 33 las notificaciones web las manda Supabase: el flujo
   // ya no lanza «Notificaciones web» (GitHub no ve las suscripciones).
@@ -324,7 +326,7 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
         TEXTO: 'Ahora puedes activar los avisos en Perfil.', ENLACE: 'https://rwadar.pages.dev/academy/', ID: '',
         CONFIRMACION: 'ENVIAR', ...entradas },
     }).status;
-    const buenos = [{}, { TIPO: 'actualizacion', ENLACE: 'https://rwadar.pages.dev/' },
+    const buenos = [{}, { ACCION: 'encolar' }, { TIPO: 'actualizacion', ENLACE: 'https://rwadar.pages.dev/' },
       { ACCION: 'publicar-retenido', ID: '42', TITULO: '', TEXTO: '' }, { TITULO: 'Ñandú y acentos: áéíóú' },
       { TITULO: 'á'.repeat(90) }]; // 90 caracteres (180 bytes): cuenta caracteres, como la base
     const malos = [{ CONFIRMACION: 'enviar' }, { CONFIRMACION: '' }, { ACCION: 'borrar' }, { TIPO: 'ofertas' },
@@ -334,7 +336,9 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
       { ENLACE: 'https://rwadar.pages.dev.evil.example/' }, { ENLACE: 'https://rwadar.pages.dev@evil.example/' },
       { ENLACE: 'https://evil.example/?https://rwadar.pages.dev/' }, { ENLACE: `https://rwadar.pages.dev/${'a'.repeat(200)}` },
       { ENLACE: 'https://rwadar.pages.dev/"><script>' }, { ACCION: 'publicar-retenido', ID: '0' },
-      { ACCION: 'publicar-retenido', ID: '1; drop table x' }, { ACCION: 'publicar-retenido', ID: '' }];
+      { ACCION: 'publicar-retenido', ID: '1; drop table x' }, { ACCION: 'publicar-retenido', ID: '' },
+      { ACCION: 'encolar', TITULO: 'Una gran oportunidad' }, { ACCION: 'encolar', TIPO: 'ofertas' },
+      { ACCION: 'encolar', ENLACE: 'https://evil.example/' }];
     paso(`la validación en bash del flujo acepta ${buenos.length} entradas buenas`, buenos.every((e) => corre(e) === 0));
     paso(`y rechaza ${malos.length} malas (ENVIAR, listas, longitudes, palabras, %, saltos, enlaces e id)`,
       malos.every((e) => corre(e) !== 0));
@@ -342,6 +346,38 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
       validar.includes(ENLACE_VALIDO.source.replace(/\\\//g, '/')) && SQL30.includes(ENLACE_VALIDO.source.replace(/\\\//g, '/')));
   } else {
     console.log('  (sin bash en este equipo: la validación del flujo se comprueba en CI)');
+  }
+}
+
+// Flujo «Soltar avisos» (Víctor, 07/12/2026: uno cada 2 horas): reloj de
+// día, sin entradas, sin npm, el secreto solo en psql.
+{
+  const runs = [...FLUJO_SOLTAR.matchAll(/^( +)run: \|\n((?:\1 {2}.*\n|\s*\n)*)/gm)].map((m) => m[2]);
+  const psql = pasoDe(FLUJO_SOLTAR, 'Soltar el siguiente aviso');
+  paso('«Soltar avisos»: reloj de día (:07 y :37 de 07 a 21 UTC) o a mano, sin entradas',
+    /^on:\n {2}schedule:\n {4}- cron: '7,37 7-21 \* \* \*'\n {2}workflow_dispatch:\n\n/m.test(FLUJO_SOLTAR)
+    && !/inputs/.test(FLUJO_SOLTAR) && !/^ {2}(push|pull_request|workflow_run):/m.test(FLUJO_SOLTAR));
+  paso('«Soltar avisos»: permissions: {} y solo contents: read; sin npm ni node; ningún ${{ }} dentro de run:',
+    /^permissions: \{\}$/m.test(FLUJO_SOLTAR) && (FLUJO_SOLTAR.match(/^ {4}permissions:\n {6}contents: read\n/gm) || []).length === 1
+    && !/write/.test(FLUJO_SOLTAR.replace(/^\s*#.*$/gm, '')) && !runs.some((r) => /\b(npm|npx|node)\b/.test(r))
+    && runs.every((r) => !r.includes('${{')));
+  paso('«Soltar avisos»: SUPABASE_DB_URL solo en el paso de psql, que corre soltar_aviso.sql con ahora vacío',
+    (FLUJO_SOLTAR.match(/secrets\./g) || []).length === 1 && psql?.includes('secrets.SUPABASE_DB_URL')
+    && /psql "\$SUPABASE_DB_URL" -X -v ON_ERROR_STOP=1 -v ahora= \\\n\s+-f rwadar-app\/db\/soltar_aviso\.sql\s*$/.test(psql || ''));
+  if (hayBash) {
+    const hora = scriptDe(pasoDe(FLUJO_SOLTAR, 'Mirar la hora en España') || '');
+    const toca = (fecha) => {
+      const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'rwadar-soltar-'));
+      fs.writeFileSync(path.join(dir, 'date'), `#!/usr/bin/env bash\nexec ${spawnSync('bash', ['-c', 'command -v date'], { encoding: 'utf8' }).stdout.trim()} -d '${fecha}' "$@"\n`, { mode: 0o755 });
+      const salida = path.join(dir, 'salida');
+      fs.writeFileSync(salida, '');
+      spawnSync('bash', ['-c', hora], { encoding: 'utf8', env: { PATH: `${dir}:${process.env.PATH}`, GITHUB_OUTPUT: salida } });
+      return fs.readFileSync(salida, 'utf8').trim();
+    };
+    paso('«Soltar avisos» mira la cola de 09:00 a 21:59 en España (invierno y verano) y de noche no instala nada',
+      toca('2026-12-07T08:07:00Z') === 'toca=si' && toca('2026-12-07T07:37:00Z') === 'toca=no'
+      && toca('2026-12-07T20:37:00Z') === 'toca=si' && toca('2026-12-07T21:07:00Z') === 'toca=no'
+      && toca('2026-07-07T07:07:00Z') === 'toca=si' && toca('2026-07-07T20:07:00Z') === 'toca=no');
   }
 }
 
@@ -1518,6 +1554,78 @@ const correAnunciar = async (variables) => {
   paso('anunciar.sql rechaza una acción desconocida, un id no numérico o un texto vetado y no deja nada',
     r3.e?.code === '22023' && r4.e?.code === '22023' && r5.e?.code === '23514'
     && await numero(db, "select count(*) from rwadar_novedades.anuncios where titulo = 'Una oportunidad'") === 0);
+}
+
+/* ---------------------------------------------------------------------
+   6 bis · Cola de avisos: encolar (anunciar.sql) y soltar_aviso.sql
+   (Víctor, 07/12/2026: «que cada 2 horas salga una notificación»)
+   --------------------------------------------------------------------- */
+const correSoltar = async (ahora) => {
+  await sesion(db);
+  const avisos = [];
+  const e = await error(() => db.exec(conVariablesPsql(SOLTAR, { ahora: ahora ? ahora.toISOString() : '' }),
+    { onNotice: (n) => avisos.push(n.message) }));
+  if (e) await db.exec('rollback');
+  return { e, avisos };
+};
+{
+  const enCola = async () => { await sesion(db); return filas(db, "select * from rwadar_novedades.anuncios where clave like 'cola:%' order by id"); };
+  const textos = [['Hoy han cambiado 6 cosas en tu radar. ¿Cuántas has visto?', 'Te lo contamos en la app.', 'https://rwadar.pages.dev/'],
+    ['De Hong Kong a Bermudas: 8 plataformas que no estaban en tu radar', 'Míralo en RWAdar.', 'https://rwadar.pages.dev/plataformas/'],
+    ['Las catástrofes ya tienen token. Y 7 sorpresas más', 'Te lo explicamos en RWAdar.', 'https://rwadar.pages.dev/#noticias']];
+  const r = [];
+  for (const [titulo, texto, enlace] of textos) r.push(await correAnunciar({ accion: 'encolar', titulo, texto, enlace }));
+  const cola = await enCola();
+  paso('encolar deja cada aviso RETENIDO (no se ve ni se envía), con clave cola:<tipo>:<fecha>:<huella>, en el orden en que entra',
+    r.every((x) => !x.e && x.avisos.some((a) => /en la cola/.test(a))) && cola.length === 3
+    && cola.every((a, i) => a.estado === 'retenido' && a.publicado_el === null && a.titulo === textos[i][0]
+      && /^cola:novedad:\d{4}-\d{2}-\d{2}:[0-9a-f]{12}$/.test(a.clave)));
+  const repetido = await correAnunciar({ accion: 'encolar', titulo: textos[0][0], texto: textos[0][1], enlace: textos[0][2] });
+  const vetado = await correAnunciar({ accion: 'encolar', titulo: 'Una oportunidad única', texto: 'Texto' });
+  const ofertas = await correAnunciar({ accion: 'encolar', tipo: 'ofertas', titulo: 'Fichas nuevas', texto: 'Texto' });
+  const enlaceMalo = await correAnunciar({ accion: 'encolar', titulo: 'Otro aviso', texto: 'Texto', enlace: 'https://evil.example/' });
+  paso('encolar no repite un aviso que ya está en la cola (23505) y aplica las reglas de la base: palabras (23514), tipo (22023) y enlace (23514)',
+    repetido.e?.code === '23505' && vetado.e?.code === '23514' && ofertas.e?.code === '22023' && enlaceMalo.e?.code === '23514'
+    && (await enCola()).length === 3);
+
+  // Un retenido de ofertas (del catálogo) nunca sale por la cola.
+  await sesion(db);
+  await db.query(`insert into rwadar_novedades.anuncios (tipo, clave, estado, titulo, texto, enlace)
+    values ('ofertas', 'ofertas:prueba-no-cola', 'retenido', '2 fichas nuevas en el radar de RWAdar', 'Texto fijo', 'https://rwadar.pages.dev/#emisiones')`);
+  // Horas fijas para no depender del reloj: mañana a las 12:00 en España (11:00 UTC en invierno, 10:00 en verano).
+  const manana = new Date(Date.now() + 24 * 3600 * 1000);
+  const mediodia = new Date(Date.UTC(manana.getUTCFullYear(), manana.getUTCMonth(), manana.getUTCDate(), 10, 30));
+  const noche = new Date(mediodia.getTime() + 13 * 3600 * 1000);
+  const publicados = async () => (await enCola()).filter((a) => a.estado === 'publicado').map((a) => a.titulo);
+
+  const s0 = await correSoltar(noche);
+  paso('de noche en España no sale nada aunque haya cola', !s0.e && s0.avisos.some((a) => /De noche/.test(a)) && (await publicados()).length === 0);
+  const s1 = await correSoltar(mediodia);
+  paso('de día, con el último aviso hace más de 2 h, sale el más antiguo de la cola (y solo uno)',
+    !s1.e && isDeepStrictEqual(await publicados(), [textos[0][0]]) && s1.avisos.some((a) => /publicado desde la cola/.test(a)));
+  // El soltado sale con now(): lo ponemos 30 min antes del «mediodía» de la prueba.
+  await db.query("update rwadar_novedades.anuncios set publicado_el = $1 where clave like 'cola:%' and estado = 'publicado'",
+    [new Date(mediodia.getTime() - 30 * 60 * 1000)]);
+  const s2 = await correSoltar(mediodia);
+  const s3 = await correSoltar(new Date(mediodia.getTime() + 80 * 60 * 1000)); // 1 h 50 min después del último
+  paso('si el último salió hace menos de 1 h 55 min, espera (y dice a partir de qué hora sale el siguiente)',
+    !s2.e && !s3.e && s2.avisos.some((a) => /el siguiente, a partir de las/.test(a)) && (await publicados()).length === 1);
+  const s4 = await correSoltar(new Date(mediodia.getTime() + 90 * 60 * 1000)); // 2 h después del último
+  paso('pasadas 2 h sale el segundo, en orden de entrada',
+    !s4.e && isDeepStrictEqual(await publicados(), [textos[0][0], textos[1][0]]));
+  const s5 = await correSoltar(new Date(mediodia.getTime() + 3 * 24 * 3600 * 1000));
+  paso('un aviso que lleva más de 48 h en la cola ya no sale (sigue retenido y se avisa en el registro)',
+    !s5.e && s5.avisos.some((a) => /más de 48 h/.test(a)) && (await publicados()).length === 2);
+  await sesion(db);
+  paso('los retenidos de ofertas no son de la cola: siguen retenidos',
+    (await una(db, "select estado from rwadar_novedades.anuncios where clave = 'ofertas:prueba-no-cola'")).estado === 'retenido');
+  await db.exec("update rwadar_novedades.anuncios set publicado_el = now() - interval '3 hours' where clave like 'cola:%' and estado = 'publicado'");
+  const vacia = async () => { await db.exec("delete from rwadar_novedades.anuncios where clave like 'cola:%' and estado = 'retenido'"); return correSoltar(mediodia); };
+  const s6 = await vacia();
+  paso('con la cola vacía no publica nada', !s6.e && s6.avisos.some((a) => /cola está vacía/.test(a)));
+  // Lo de esta prueba no sigue: el resto del archivo cuenta los anuncios.
+  await sesion(db);
+  await db.exec("delete from rwadar_novedades.anuncios where clave like 'cola:%' or clave = 'ofertas:prueba-no-cola'");
 }
 
 /* =====================================================================

@@ -12,6 +12,12 @@
 --                               ya publicado (rwadar_novedades.anunciar).
 -- accion = publicar-retenido  → publica el anuncio retenido `id`
 --                               (rwadar_novedades.publicar_anuncio).
+-- accion = encolar            → lo deja RETENIDO en la cola de avisos (clave
+--                               `cola:…`): no se ve ni se envía hasta que
+--                               «Soltar avisos» (soltar_aviso.sql) lo publica,
+--                               uno cada 2 horas (Víctor, 07/12/2026: «que cada
+--                               2 horas salga una notificación»). Es lo normal;
+--                               `anunciar` queda para lo que no puede esperar.
 --
 -- Las entradas llegan como variables de psql y se usan SOLO como literales
 -- (`:'variable'`, que psql escapa): nunca se pegan en el SQL. psql no
@@ -56,6 +62,35 @@ begin
                     || coalesce(e.enlace, '')), 12),
       e.titulo, e.texto, e.enlace);
     raise notice 'Anuncio % publicado. El correo y el push salen solo si están encendidos.', v_id;
+  elsif e.accion = 'encolar' then
+    -- Mismas reglas que anunciar() (tipo, clave única y las restricciones de
+    -- la tabla: longitudes, enlace y palabras vetadas), pero retenido.
+    if e.tipo is null or e.tipo not in ('actualizacion', 'novedad') then
+      raise exception using errcode = '22023',
+        message = 'tipo de anuncio no válido: solo actualizacion o novedad';
+    end if;
+    if exists (select 1 from rwadar_novedades.anuncios a
+                where a.estado = 'retenido' and a.clave like 'cola:%'
+                  and a.titulo = btrim(e.titulo) and a.texto = btrim(e.texto)
+                  and a.enlace = btrim(e.enlace)) then
+      raise exception using errcode = '23505',
+        message = 'ese aviso ya está en la cola: no se repite';
+    end if;
+    insert into rwadar_novedades.anuncios (tipo, clave, estado, titulo, texto, enlace)
+    values (e.tipo,
+            'cola:' || e.tipo || ':' || to_char(current_date, 'YYYY-MM-DD') || ':'
+              || left(md5(coalesce(e.titulo, '') || E'\n' || coalesce(e.texto, '') || E'\n'
+                          || coalesce(e.enlace, '')), 12),
+            'retenido', btrim(e.titulo), btrim(e.texto), btrim(e.enlace))
+    on conflict (clave) do nothing
+    returning id into v_id;
+    if v_id is null then
+      raise exception using errcode = '23505',
+        message = 'ya existe un anuncio con esa clave: no se repite';
+    end if;
+    raise notice 'Anuncio % en la cola (% por salir). Sale con «Soltar avisos», uno cada 2 horas.', v_id,
+      (select count(*) from rwadar_novedades.anuncios a
+        where a.estado = 'retenido' and a.clave like 'cola:%');
   elsif e.accion = 'publicar-retenido' then
     if e.id is null or e.id !~ '^[1-9][0-9]{0,17}$' then
       raise exception using errcode = '22023', message = 'id de anuncio no válido';
@@ -66,7 +101,7 @@ begin
       raise notice 'El anuncio % ya estaba publicado: no cambia nada.', e.id;
     end if;
   else
-    raise exception using errcode = '22023', message = 'acción no válida: anunciar o publicar-retenido';
+    raise exception using errcode = '22023', message = 'acción no válida: encolar, anunciar o publicar-retenido';
   end if;
 end
 $flujo$;

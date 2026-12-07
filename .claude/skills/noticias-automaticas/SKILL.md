@@ -242,9 +242,9 @@ y `NA aviso-usuarios --fecha <fecha> --recientes <trabajo>/recientes.json`.
 Compara la edición publicada con la que había en producción al empezar (la
 del cerrojo): **3 → no se avisa** (ninguna noticia nueva, solo se volvieron a
 comprobar, o ya se avisó hoy de noticias). **0 →** lanza «Avisar novedad»
-(`avisar-novedad.yml`: `accion: anunciar`, `tipo: novedad`, y el `titulo`, el
+(`avisar-novedad.yml`: `accion: encolar`, `tipo: novedad`, y el `titulo`, el
 `texto` y el `enlace` exactos que da, `confirmacion: ENVIAR`) y espera a que
-acabe en verde. Si falla, no se reintenta: dilo en el resumen.
+acabe en verde. Sale con «Soltar avisos», uno cada 2 horas (Víctor, 07/12/2026). Si falla, no se reintenta: dilo en el resumen.
 
 ## Paso 13 · Cerrar
 

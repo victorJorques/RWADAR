@@ -300,6 +300,14 @@ por eso ya no se edita: cualquier cambio va en una migración nueva, como la
   crea un anuncio al día, **retenido**. Solo sale con el flujo «Avisar novedad»
   (`.github/workflows/avisar-novedad.yml`, que ejecuta `db/anunciar.sql`) y
   con orden de Víctor; el mismo flujo anuncia actualizaciones y novedades.
+- **Cola de avisos (07/12/2026, orden de Víctor: «que cada 2 horas salga una
+  notificación»).** «Avisar novedad» con `accion: encolar` (la de por omisión)
+  deja el anuncio retenido con clave `cola:…`; el flujo programado «Soltar
+  avisos» (`.github/workflows/soltar-avisos.yml`, `db/soltar_aviso.sql`)
+  publica el más antiguo si el último anuncio salió hace 1 h 55 min o más, de
+  09:00 a 21:59 en España y si lleva menos de 48 h en la cola. Varios avisos:
+  `node rwadar-app/encolar-avisos.mjs avisos.json` (comprueba todos antes y
+  los lanza de uno en uno). Sin cambios de esquema.
 - Plantillas de Auth (confirmación de cuenta y recuperación de contraseña): [`plantillas-auth/`](plantillas-auth/LEEME.md).
 - **31 · el correo sale por Lettermint** (`db/31_correo_lettermint.sql`, copia
   idéntica en `supabase/migrations/20261106120000_correo_lettermint.sql`). La
