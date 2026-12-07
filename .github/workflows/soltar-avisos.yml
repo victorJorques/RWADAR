@@ -5,14 +5,22 @@ name: Soltar avisos
 # hace 1 h 55 min o más y es de día en España (09:00-21:59). Orden de Víctor
 # del 07/12/2026: «que dividas todo lo que salga en el día para que cada 2
 # horas salga una notificación». Toda la lógica está en
-# rwadar-app/db/soltar_aviso.sql; si la cola está vacía no hace nada.
+# rwadar-app/db/soltar_aviso.sql.
 #
-# El reloj pasa a los :07 y :37 de 07 a 21 UTC (de 08 a 23 en España según
-# la época del año); fuera de 09-22 h en Madrid termina sin instalar nada.
-# Lanzarlo a mano solo adelanta la comprobación: las reglas son las mismas.
+# Cómo se despierta (07/12/2026, noche): el reloj de GitHub llegaba con 10 a
+# 13 horas de retraso en este repositorio (el vigilante de las 05:17 UTC salió
+# a las 17:11) y ese día no soltó ninguno. Por eso:
+#   · «Avisar novedad» lo lanza en cuanto encola algo;
+#   · mientras quede algo en la cola, esta ejecución sigue viva y mira cada
+#     5 minutos (de noche no suelta nada; solo espera a las 09:00);
+#   · antes del límite de 6 horas de GitHub se relanza a sí misma; con la
+#     cola vacía termina y no se relanza;
+#   · el reloj se queda como respaldo.
+# Lanzarlo a mano hace lo mismo: las reglas son las del SQL.
 #
 # Seguridad: sin entradas, sin npm, en máquina nueva. El secreto
-# SUPABASE_DB_URL, solo en el paso de psql.
+# SUPABASE_DB_URL, solo en el paso de psql; el permiso actions: write, solo
+# en el trabajo que se relanza (y solo para lanzar este mismo flujo).
 
 on:
   schedule:
@@ -32,32 +40,19 @@ env:
 jobs:
   soltar:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 355
     permissions:
       contents: read
+    outputs:
+      seguir: ${{ steps.cola.outputs.seguir }}
     steps:
-      - name: Mirar la hora en España
-        id: hora
-        run: |
-          set -euo pipefail
-          hora=$(TZ=Europe/Madrid date +%-H)
-          if (( hora >= 9 && hora < 22 )); then
-            echo "toca=si" >> "$GITHUB_OUTPUT"
-            echo "Son las ${hora} h en España: se mira la cola."
-          else
-            echo "toca=no" >> "$GITHUB_OUTPUT"
-            echo "Son las ${hora} h en España: de noche no sale ningún aviso."
-          fi
-
       - name: Descargar el código
-        if: steps.hora.outputs.toca == 'si'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
           sparse-checkout: rwadar-app/db
 
       - name: Instalar psql 17 (misma versión que Supabase)
-        if: steps.hora.outputs.toca == 'si'
         run: |
           set -euo pipefail
           sudo apt-get update -qq
@@ -66,11 +61,47 @@ jobs:
           sudo apt-get install -y -qq postgresql-client-17
           echo "/usr/lib/postgresql/17/bin" >> "$GITHUB_PATH"
 
-      - name: Soltar el siguiente aviso
-        if: steps.hora.outputs.toca == 'si'
+      - name: Soltar la cola de uno en uno
+        id: cola
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
         run: |
           set -euo pipefail
-          psql "$SUPABASE_DB_URL" -X -v ON_ERROR_STOP=1 -v ahora= \
-            -f rwadar-app/db/soltar_aviso.sql
+          fin=$(( $(date +%s) + 340 * 60 ))
+          while :; do
+            hora=$(TZ=Europe/Madrid date +%-H)
+            if (( hora >= 9 && hora < 22 )); then
+              psql "$SUPABASE_DB_URL" -X -q -v ON_ERROR_STOP=1 -v ahora= \
+                -f rwadar-app/db/soltar_aviso.sql
+            fi
+            quedan=$(psql "$SUPABASE_DB_URL" -X -tA -v ON_ERROR_STOP=1 -c \
+              "select count(*) from rwadar_novedades.anuncios where estado = 'retenido' and clave like 'cola:%' and creado_el >= now() - interval '48 hours'")
+            if [[ "$quedan" == "0" ]]; then
+              echo "La cola está vacía: termino."
+              echo "seguir=no" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            if (( $(date +%s) + 300 > fin )); then
+              echo "Quedan ${quedan} en la cola: sigo en otra ejecución."
+              echo "seguir=si" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "$(TZ=Europe/Madrid date +%H:%M) en España: quedan ${quedan} en la cola; vuelvo a mirar en 5 minutos."
+            sleep 300
+          done
+
+  seguir:
+    needs: soltar
+    if: needs.soltar.outputs.seguir == 'si'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Relanzar «Soltar avisos»
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/workflows/soltar-avisos.yml/dispatches" -f ref=main
+          echo "Relanzado: la cola sigue."

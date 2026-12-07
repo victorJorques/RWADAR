@@ -38,7 +38,10 @@ Lo de `docs/archive/` es histórico y no describe el estado vigente.
   (`node rwadar-app/encolar-avisos.mjs avisos.json`); el flujo programado
   «Soltar avisos» publica uno cada 2 horas de 09:00 a 22:00 en España (7 al
   día; lo que sobra, al día siguiente; con más de 48 h en la cola ya no sale).
-  `anunciar` (al momento) queda para lo que no puede esperar. **Noticias nuevas del sector (Víctor, 21/11/2026: «Sii vale»):**
+  `anunciar` (al momento) queda para lo que no puede esperar. Del documento de la mañana que pasa Víctor (el
+  paquete de ChatGPT) salen avisos separados: cada noticia, cada oferta que cambia, las plataformas y el gráfico
+  (Víctor, 07/12/2026). «Avisar novedad» despierta a «Soltar avisos» al encolar y este sigue vivo mientras haya
+  cola (el reloj de GitHub llegaba con 10-13 h de retraso). **Noticias nuevas del sector (Víctor, 21/11/2026: «Sii vale»):**
   también se avisa cuando una edición de noticias publicada trae alguna noticia
   que no estaba (`noticias-auto.mjs aviso-usuarios` da el título, el texto y el
   enlace), nunca si solo se volvieron a comprobar; desde el 07/12 puede ir en

@@ -946,8 +946,8 @@ if (hayBash) {
 }
 {
   const trabajos = AVISAR.slice(AVISAR.indexOf('\njobs:\n') + 7).match(/^ {2}[a-z][a-z0-9-]*:$/gm) || [];
-  paso('«Avisar novedad» ya no lanza «Notificaciones web»: un solo trabajo (el anuncio), ningún uses: de otro flujo y SUPABASE_DB_URL solo en su paso de psql',
-    isDeepStrictEqual(trabajos, ['  avisar:']) && !/notificaciones-web/.test(sinAlmohadillas(AVISAR))
+  paso('«Avisar novedad» ya no lanza «Notificaciones web»: el anuncio y «despertar» (lanza «Soltar avisos», 07/12/2026), ningún uses: de otro flujo y SUPABASE_DB_URL solo en su paso de psql',
+    isDeepStrictEqual(trabajos, ['  avisar:', '  despertar:']) && !/notificaciones-web/.test(sinAlmohadillas(AVISAR))
     && !/^\s+uses: \.\//m.test(AVISAR) && (AVISAR.match(/secrets\.SUPABASE_DB_URL/g) || []).length === 1);
   const flujos = fs.readdirSync(path.join(raizRepo, '.github/workflows')).map((n) => [n, fs.readFileSync(path.join(raizRepo, '.github/workflows', n), 'utf8')]);
   paso('ningún flujo llama a «Notificaciones web» ni saca de la base los envíos de todos (webpush_pendientes)',
