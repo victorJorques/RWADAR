@@ -1,0 +1,113 @@
+# Catálogo 2026-12-08 · sale Kioicho, Spiko admite Bulgaria, Brickwise releída
+
+Ciclo del 08/12/2026 con la orden de Víctor «Actualiza la app y la web de RWAdar… con la información del
+documento» (documento «RWAdar | Investigación internacional — 2026-12-08») y la noticia que él mismo pegó sobre la
+criptografía poscuántica. Hecho por la sesión principal, con una sola revisión. Entrega montada a mano sobre la
+publicada `2026-12-07.2` (revisión `e6f86ab2`).
+
+## Qué dice hoy la fuente
+
+Leídas hoy como visitante con `leer.mjs` (copias con hora y SHA-256 en
+`rwadar-app/data/verificaciones/2026-12-08-v2/fuentes/`):
+
+- **MUFG · Tokyo Garden Terrace Kioicho** (O03): Japan-ST da la emisión para el 09/12/2026 y la página de Daiwa de
+  esta oferta responde 404; su listado ya no la nombra. El plazo de solicitudes acababa hoy: **se retira**.
+- **Spiko** (EUTBL, eurSAFO y USTBL): su página de restricciones ya no excluye **Bulgaria** (ahora «Europe:
+  Belarus, Monaco, Russia, Ukraine»). La API pública da el 07/12: EUTBL 1,064555 €; eurSAFO 1,019058 €; USTBL
+  1,105567 $. Se actualizan las tres fichas y su disponibilidad por país.
+- **Brickwise**: seis fichas de reventa que llevaban fecha del 02/12 releídas en su libro de órdenes público
+  (Sonnleithnergasse: desde 88 € la participación, 100 a la venta; las otras cinco, sin orden de venta hoy).
+- **Cartagena 16 (Hausera)**: control, **no se toca**. Su web dice hoy lo mismo que la ficha publicada: preventa el
+  16/12/2026 a las 09:00, 7.924.000 €, 23/08/2028. Sigue idéntica y la primera.
+
+## Qué cambia
+
+**Entrega 2026-12-08** (revisión `41fcbe34`, sobre la `e6f86ab2`): 124 plataformas y **48 ofertas** (31
+principales, 13 de reventa y 4 en camino; antes 32/13/4). 9 fichas releídas, 1 retirada, 0 altas.
+
+## Informe por filas del documento
+
+Acciones: `UPDATE`, `NOOP_DUPLICADO`, `ARCHIVAR`, `VIGILANCIA`, `BLOQUEADO`. No hay ningún `INSERT` hoy.
+
+### Ofertas
+
+| Fila | Qué | Acción | Motivo y estado final |
+|---|---|---|---|
+| O01 | Nomura · Landport Tokai Obu / Yokohama Sugita | NOOP_DUPLICADO | Ya publicada desde el 07/12, con su ventana hasta el 18/12. Sigue igual. |
+| O02 | DOMO-LOR-1 (Domoblock, Lorca) | BLOQUEADO | Documentación tras el registro; no consta instrumento, tokenización ni acceso. Domoblock sigue como plataforma descartada del radar. |
+| O03 | Tokyo Garden Terrace Kioicho | ARCHIVAR | El plazo acababa hoy y la página del distribuidor ya no existe. Retirada de las ofertas. |
+| O04 | Brasil, 21 operaciones | VIGILANCIA | La fuente es un agregador; sin el documento de cada emisión en el distribuidor no entra ninguna. |
+| O05 | Lofty (reventa, EE. UU.) | VIGILANCIA | Precios de listado, no ejecutables. Lofty sigue en el radar con su alerta. |
+| O06 | HSBC RedCoin | NOOP_DUPLICADO | La clase SD ya está publicada; hoy no hay oferta nueva. |
+| O07 | Ondo Prime | VIGILANCIA | ondo.finance bloquea por país; sin fuente abierta no se publica nada. Ondo ya está en el radar. |
+| O08 | PRYPCO Mint | VIGILANCIA | Sin oferta nueva concreta. Ya en el radar. |
+| O09 | Caliber | VIGILANCIA | Objetivo de captación anunciado, no apertura comprobada. Ya en el radar. |
+| O10 | Reental | NOOP_DUPLICADO | Proyectos financiados o en reforma: no se reabren como captación. |
+| O11 | USDM1 / Islas Marshall | BLOQUEADO | sec.gov responde 403 al lector; sin el expediente no se publica. |
+| Control | Cartagena 16 (Hausera) | NOOP (protegida) | Idéntica y primera destacada. |
+| Vigía | Spiko EUTBL, eurSAFO, USTBL | UPDATE | Valor liquidativo del 07/12 y Bulgaria admitida. |
+| Vigía | Brickwise, 6 fichas de reventa | UPDATE | Releídas hoy en el libro de órdenes. |
+| Vigía | mTBILL, Boss Info | VIGILANCIA | Su web no se deja leer como visitante; valen hasta el 15/12. |
+
+### Plataformas
+
+| Fila | Qué | Acción | Motivo |
+|---|---|---|---|
+| P01 Nomura, P02 Daiwa, P03 Liqi, P05 Backpack, P06 Alpaca, P07 Caliber, P08 Estating, P09 Bloktok, P10 Bit2Me STX, P13 HSBC, P14 PRYPCO Mint, P15 Ondo | | NOOP_DUPLICADO | Ya están en el radar (124 plataformas). |
+| P04 | Mercado Bitcoin | VIGILANCIA | No está en el radar; entra cuando se relea su regulación en fuente primaria. |
+| P11 | Hanwha Asset Management | VIGILANCIA | Solo un memorando con Securitize; sin producto. |
+| P12 | STRAN | BLOQUEADO | Sin oferta ni autorización identificadas. |
+
+### Noticias
+
+Edición del 08/12: ocho noticias (dos de «Hoy», seis de «Lo más importante»), con cada fuente abierta hoy.
+
+| Fila | Qué | Acción |
+|---|---|---|
+| N01 | Reino Unido: hoja de ruta FCA y Banco de Inglaterra | INSERT («Hoy») |
+| N02 | Hanwha y Securitize | NOOP_DUPLICADO (publicada el 07/12; sale hoy de la portada) |
+| N03 | Wintermute en la red de Alpaca | INSERT |
+| N04 | SEC, posible propuesta | BLOQUEADO (sec.gov 403) |
+| N05, N14 | EBA | VIGILANCIA (no entran en las ocho) |
+| N06 | Broadridge, récord de repos | INSERT |
+| N07 | Comité de Basilea | INSERT |
+| N08 | HKEX, créditos de carbono | INSERT |
+| N09, N10, N12, N13 | Hong Kong, Alpaca–FINRA, Circle–Luno, CFTC | VIGILANCIA (no entran en las ocho) |
+| N11 | Ondo Prime | BLOQUEADO (bloqueo por país) |
+| N15 | MAS, letras tokenizadas | BLOQUEADO (la web no abre al lector) |
+| N16 | Islas Marshall / USDM1 | BLOQUEADO (sec.gov 403) |
+| N17 | Nomura abre su ventana | NOOP_DUPLICADO (es la oferta ya publicada) |
+| Víctor | Criptografía poscuántica en Bitcoin | INSERT («Hoy», portada) |
+
+La noticia de Víctor se cuenta con la fuente primaria (foro Delving Bitcoin, 07/12): diez desarrolladores publican
+un diseño de alto nivel; es una propuesta y los borradores se esperan para finales de enero de 2027. Del artículo
+**no** se publican las fechas de Ethereum, Solana y BNB: no se localizó fuente primaria (la de Ethereum para 2028
+es una propuesta; su objetivo oficial es 2029).
+
+### Gráfico
+
+| Qué | Acción | Motivo |
+|---|---|---|
+| Serie propia «La tokenización en el mundo» | NOOP | La actualiza sola «Tokenización diaria» con su cesta; no se toca la composición. |
+| Foto de RWA.xyz del 08/12 | VIGILANCIA | RWAdar no tiene un panel macro de RWA.xyz donde ponerla; no se mezcla con la serie propia. |
+| CoinGecko, categoría RWA (+71 % en 24 h) | BLOQUEADO (cuarentena) | Anomalía: no se importa. |
+| DefiLlama, RWA Tracker, RWAWeekly, RWA Pipe | VIGILANCIA | Universos distintos: no se fusionan. |
+
+## Relojes (orden de Víctor del 08/12: «que el reloj de GitHub y todos los sitios cuadre con el mío»)
+
+- **Avisos**: los suelta la base, no GitHub. Mira el reloj cada hora en punto y decide con la hora de España
+  (`Europe/Madrid`): 9, 11, 13, 15, 17, 19 y 21 h, también con el cambio de hora.
+- **GitHub** solo entiende UTC. Sus tareas programadas (copia, vigilante, tokenización, números) corren de
+  madrugada o a primera hora, cuando en España es el mismo día. Desde hoy una prueba (`.github/relojes.test.mjs`)
+  falla si alguien programa una tarea a una hora en que en España ya sea otro día, o si el reloj de los avisos
+  deja de usar la hora de España.
+- **`encolar-avisos.mjs`** dice ahora a qué hora de España le toca a cada aviso y avisa si alguno caducaría (48 h)
+  antes de salir (`--ensayo --cola N` para verlo antes de lanzar).
+- **Pendiente de decidir**: el catálogo (base, web y app) cuenta el día en UTC, todos igual: el día cambia a la
+  1:00 de España en invierno y a las 2:00 en verano. Pasarlo a la hora de España toca funciones de la base y
+  necesita el permiso de Víctor.
+
+## Pendiente
+
+- Varias fichas valen hasta el 15–16/12: hay que releerlas antes (objetivo, 15 días por delante).
+- CONDA devolo cierra el 10/12: retirarla o releerla ese día.

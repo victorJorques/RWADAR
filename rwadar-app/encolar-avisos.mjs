@@ -6,6 +6,8 @@
  *
  *   node rwadar-app/encolar-avisos.mjs avisos.json            # encola
  *   node rwadar-app/encolar-avisos.mjs avisos.json --ensayo   # solo comprueba
+ *   node rwadar-app/encolar-avisos.mjs avisos.json --ensayo --cola 10
+ *                       # con 10 ya por salir, a qué hora de España saldría cada uno
  *
  * avisos.json es una lista, en el orden en que deben salir:
  *
@@ -51,8 +53,59 @@ export function comprobarAviso(a, i = 0) {
   return fallos;
 }
 
+/* ---- El reloj: siempre la hora de España (Europe/Madrid), como el de la base ----
+ * Víctor, 08/12/2026: «que el reloj de GitHub y todos los sitios cuadre con el
+ * mío». GitHub y esta máquina van en UTC; la base decide con la hora de
+ * España (migración 44). Aquí se calcula igual, para decir de antemano a qué
+ * hora sale cada aviso y avisar si alguno caducaría (48 h) antes de salir. */
+export const HORAS_AVISO = Object.freeze([9, 11, 13, 15, 17, 19, 21]);
+export const CADUCA_HORAS = 48;
+const PARTES_ES = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hourCycle: 'h23',
+  weekday: 'short', day: '2-digit', month: '2-digit', hour: '2-digit' });
+const DIAS = { Mon: 'lun', Tue: 'mar', Wed: 'mié', Thu: 'jue', Fri: 'vie', Sat: 'sáb', Sun: 'dom' };
+const partesEspana = (instante) => Object.fromEntries(PARTES_ES.formatToParts(instante).map((x) => [x.type, x.value]));
+export const horaEspana = (instante) => Number(partesEspana(instante).hour);
+export function enEspana(instante) {
+  const x = partesEspana(instante);
+  return `${DIAS[x.weekday]} ${x.day}/${x.month} a las ${Number(x.hour)} h`;
+}
+// Los próximos `cuantos` turnos después de `ahora`. España va siempre a horas
+// enteras de UTC, así que basta mirar cada hora en punto; vale en invierno,
+// en verano y el día del cambio de hora.
+export function turnosPrevistos(ahora, cuantos) {
+  const turnos = [];
+  let t = Math.floor(new Date(ahora).getTime() / 3600000) * 3600000;
+  while (turnos.length < cuantos) {
+    t += 3600000;
+    if (HORAS_AVISO.includes(horaEspana(new Date(t)))) turnos.push(new Date(t));
+  }
+  return turnos;
+}
+// Con `porSalir` avisos en la cola (este incluido), cuándo sale el último y si
+// para entonces habría caducado.
+export function turnoDelUltimo(ahora, porSalir) {
+  const sale = turnosPrevistos(ahora, porSalir).at(-1);
+  return { sale, caduca: sale.getTime() - new Date(ahora).getTime() > CADUCA_HORAS * 3600000 };
+}
+export function fraseTurno(ahora, porSalir) {
+  const { sale, caduca } = turnoDelUltimo(ahora, porSalir);
+  return caduca
+    ? `OJO: con ${porSalir} por salir le tocaría el ${enEspana(sale)} (hora de España), más de ${CADUCA_HORAS} h después: NO saldría.`
+    : `le toca el ${enEspana(sale)} (hora de España), si no se salta ningún turno`;
+}
+
 const gh = (args) => execFileSync('gh', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] });
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// La base dice cuántos quedan por salir («Anuncio N en la cola (M por salir)»).
+// Si el registro no se puede leer, el aviso ya está encolado igual.
+function porSalirSegunElRegistro(idEjecucion) {
+  try {
+    const trabajo = JSON.parse(gh(['api', `repos/${REPO}/actions/runs/${idEjecucion}/jobs`])).jobs[0].id;
+    const m = gh(['api', `repos/${REPO}/actions/jobs/${trabajo}/logs`]).match(/en la cola \((\d+) por salir\)/);
+    return m ? Number(m[1]) : null;
+  } catch { return null; }
+}
 
 async function encolarUno(a, i) {
   const desde = Date.now() - 5000;
@@ -71,7 +124,9 @@ async function encolarUno(a, i) {
     if (run.status === 'completed') {
       if (run.conclusion !== 'success') throw new Error(`aviso ${i + 1}: la ejecución ${run.html_url} acabó en ${run.conclusion}`);
       console.log(`aviso ${i + 1} en la cola: ${run.html_url}`);
-      return;
+      const porSalir = porSalirSegunElRegistro(run.id);
+      if (porSalir) console.log(`  ${porSalir} por salir; ${fraseTurno(new Date(), porSalir)}`);
+      return porSalir;
     }
   }
   throw new Error(`aviso ${i + 1}: la ejecución no acabó en 10 minutos`);
@@ -80,7 +135,7 @@ async function encolarUno(a, i) {
 async function main() {
   const [archivo, ...resto] = process.argv.slice(2);
   if (!archivo) {
-    console.error('Uso: node rwadar-app/encolar-avisos.mjs avisos.json [--ensayo]');
+    console.error('Uso: node rwadar-app/encolar-avisos.mjs avisos.json [--ensayo] [--cola N]');
     process.exit(2);
   }
   const avisos = JSON.parse(fs.readFileSync(archivo, 'utf8'));
@@ -92,13 +147,30 @@ async function main() {
     process.exit(1);
   }
   if (avisos.length > 7) console.log(`Ojo: ${avisos.length} avisos; caben 7 al día (09-22 h, uno cada 2 h): el resto sale mañana.`);
+  // --cola N: cuántos avisos hay ya por salir (lo dice el último «Avisar
+  // novedad»). Con eso se ve a qué hora de España saldría cada uno.
+  const iCola = resto.indexOf('--cola');
+  const yaEnCola = iCola >= 0 ? Number(resto[iCola + 1]) : null;
+  if (iCola >= 0 && !(Number.isInteger(yaEnCola) && yaEnCola >= 0)) throw new Error('--cola necesita un número (cuántos hay ya por salir)');
+  const ahora = new Date();
+  if (yaEnCola != null) {
+    avisos.forEach((a, i) => console.log(`${i + 1}. ${a.titulo.trim()}\n   ${fraseTurno(ahora, yaEnCola + i + 1)}`));
+    if (turnoDelUltimo(ahora, yaEnCola + avisos.length).caduca && !resto.includes('--ensayo')) {
+      throw new Error(`Alguno caducaría (${CADUCA_HORAS} h) antes de salir. No se ha encolado nada: quita avisos o espera a que la cola baje.`);
+    }
+  }
   if (resto.includes('--ensayo')) {
-    avisos.forEach((a, i) => console.log(`${i + 1}. ${a.titulo.trim()} → ${a.enlace.trim()}`));
+    if (yaEnCola == null) avisos.forEach((a, i) => console.log(`${i + 1}. ${a.titulo.trim()} → ${a.enlace.trim()}`));
     console.log(`Ensayo: ${avisos.length} aviso(s) correctos. No se ha lanzado nada.`);
     return;
   }
-  for (const [i, a] of avisos.entries()) await encolarUno(a, i);
+  let ultimo = null;
+  for (const [i, a] of avisos.entries()) ultimo = await encolarUno(a, i);
   console.log(`${avisos.length} aviso(s) en la cola. Salen uno cada 2 horas: a las 9, 11, 13, 15, 17, 19 y 21 h (España).`);
+  if (ultimo && turnoDelUltimo(new Date(), ultimo).caduca) {
+    console.error(`OJO: hay ${ultimo} por salir y el último no llegaría a tiempo (caduca a las ${CADUCA_HORAS} h). Díselo a Víctor.`);
+    process.exitCode = 3;
+  }
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
