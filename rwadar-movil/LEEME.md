@@ -91,7 +91,7 @@ Cada versión Android nueva sube a su release de RWAdar-downloads un
 hay una versión nueva (sin él, las OTA siguen llegando igual):
 
 ```json
-{"plataforma":"android","version":"1.4.2","versionCode":24,"apk":"https://github.com/victorJorques/RWAdar-downloads/releases/download/v1.4.2/RWAdar.apk"}
+{"plataforma":"android","version":"1.4.3","versionCode":25,"apk":"https://github.com/victorJorques/RWAdar-downloads/releases/download/v1.4.3/RWAdar.apk"}
 ```
 
 ## Interruptores (`lib/modo-local.js`)

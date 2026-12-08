@@ -429,8 +429,9 @@ test('Perfil con sesión: tarjeta «Tu perfil», «Ver mis inversiones» y los g
   const filas = nodos(grupos).filter((n) => n.type === 'FilaMenu').map((n) => n.props.titulo);
   // Desde el 07/12/2026, también las dos de la web que faltaban: «Sonido y respuesta táctil» y «Descargar plataformas».
   // 07/12/2026: las mismas filas que la web del móvil, ni una más.
+  // «Borrar datos del dispositivo» conserva su nombre: la política de privacidad lo cita así.
   assert.deepEqual(filas, ['Novedades de RWAdar', 'Política de privacidad', 'Datos de una cuenta anterior', 'Sonido y respuesta táctil',
-    'Borrar lo guardado aquí', 'Descargar plataformas', 'Contactar']);
+    'Borrar datos del dispositivo', 'Descargar plataformas', 'Contactar']);
   const fila = (titulo) => nodos(grupos).find((n) => n.type === 'FilaMenu' && n.props.titulo === titulo);
   assert.equal(fila('Sonido y respuesta táctil').props.subtitulo, 'Activado');
   assert.equal(fila('Descargar plataformas').props.subtitulo, 'Registro público en formato CSV');

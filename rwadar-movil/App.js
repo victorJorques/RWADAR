@@ -1814,8 +1814,11 @@ function PantallaPerfil({
           web (07/12/2026, Víctor: «exactamente iguales»): la política, «Datos de
           una cuenta anterior», «Sonido y respuesta táctil» (la vibración de toda
           la app) y el borrado en coral; después, el registro en CSV y el
-          contacto. Lo único que cambia es una palabra que aquí sería falsa:
-          «de este navegador». El catálogo se actualiza deslizando hacia abajo y
+          contacto. Lo único que cambia es el botón de borrar: aquí se llama
+          «Borrar datos del dispositivo», porque así lo nombran la política de
+          privacidad y la hoja de datos de la app (en la web es «Borrar lo
+          guardado aquí · Favoritos de este navegador», que aquí sería falso).
+          El catálogo se actualiza deslizando hacia abajo y
           la explicación animada está en la «?» de la cabecera, como en la web. */}
       <GrupoMenu titulo="Privacidad y preferencias">
         <FilaMenu
@@ -1838,7 +1841,7 @@ function PantallaPerfil({
         />
         <FilaMenu
           icono="borrar"
-          titulo="Borrar lo guardado aquí"
+          titulo="Borrar datos del dispositivo"
           subtitulo={USUARIO_LOCAL ? 'Guardados, progreso y cachés de esta versión' : 'Instalación, seguimientos, token y cachés'}
           onPress={onBorrar}
           cargando={borrando}

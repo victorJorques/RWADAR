@@ -6,6 +6,27 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 8 de diciembre de 2026 (93) · Claude · App 1.4.3 PUBLICADA (orden de Víctor: «Publica.»)
+
+- **Publicada:** versión [v1.4.3](https://github.com/victorJorques/RWAdar-downloads/releases/tag/v1.4.3) en
+  `RWAdar-downloads` (08/12 00:27 UTC). La hizo el flujo nuevo `android-143.yml` de ese repositorio (su PR #7,
+  ejecución 47952951790): descarga el APK de EAS, comprueba SHA-256 `688019e4…16fa39` y 91176949 bytes, manifiesto
+  (1.4.3, código 25, los permisos de la 1.4.2 más **solo** `ACCESS_COARSE_LOCATION`), misma firma, y prueba en emulador:
+  1.4.2 instalada, 1.4.3 encima, dos arranques en frío sin cierres, ningún permiso concedido sin pulsar, ninguna
+  conexión a Firebase ni a OpenStreetMap. `releases/latest/download/version-android.json` ya anuncia la 1.4.3:
+  los móviles con la 1.4.2 ven «Nueva versión 1.4.3».
+- **Este PR:** la base de las OTA pasa a la 1.4.3 (`ota-android.yml`: `c93c627e3572cc2ca8c7dfc0200ca4b0f439de34`; la
+  de la 1.4.2 ya no vale desde main, la compuerta la rechaza); `privacidad.html` cuenta la ubicación en la app
+  (aproximada, solo al pulsar, no se guarda ni se envía); en la app, la fila de Perfil vuelve a llamarse «Borrar datos
+  del dispositivo» (los textos de privacidad de la app y la web citan ese nombre); README, INTERNO y LEEME a 1.4.3.
+- **Después de unir (cada cosa por separado):** «Publicar web» revisión y producción; OTA a `1.4.3(25)` con la base
+  nueva; «Compilar app» con `production` (el AAB para Google Play); aviso a la cola. El resultado, en la entrada
+  siguiente si algo falla.
+- **Sin comprobar:** el botón «Usar mi ubicación» con una posición real en un teléfono (en emulador solo se vio que
+  arranca y que no pide nada sin pulsar).
+- **Google Play, cuando toque:** en «Seguridad de los datos» hay que declarar ubicación aproximada, opcional, que
+  no se recoge ni se comparte (se usa en el teléfono y se descarta).
+
 ## 8 de diciembre de 2026 (92) · Claude · «Soltar avisos» ya no depende del reloj de GitHub
 
 - **Problema:** Víctor no vio las notificaciones cada 2 horas. El reloj de GitHub llegaba con 10-13 h de retraso en
