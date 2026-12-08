@@ -14,11 +14,12 @@
 //                                         primer fallo, como «&&»)
 //
 // Partes:
-//   bateria-1 … bateria-6  las pruebas de rwadar-app (npm run test:db), una
+//   bateria-1 … bateria-7  las pruebas de rwadar-app (npm run test:db), una
 //       a una, y el bloque web (test:web, test:qr, test:tools y test:acceso,
 //       juntos y en su orden: las de acceso y probar-orden leen el
 //       rwadar-publicado/ que genera test:web). Se reparten por lo que tarda
-//       cada una (PESOS) para que las seis acaben a la vez. Son seis (desde el 14/11/2026, con el directo y las noticias automáticas) para
+//       cada una (PESOS) para que todas acaben a la vez. Son siete (seis desde el 14/11/2026, con el directo y las noticias automáticas; siete desde el
+//       08/12/2026, con la prueba del día de España: las seis ya iban a 39,6 s de los 40 que caben) para
 //       que cada parte quede bien por debajo del minuto (GitHub cobra cada
 //       trabajo por minutos enteros).
 //   movil   npm run test:mobile (lleva sus propias dependencias).
@@ -34,7 +35,7 @@ import { fileURLToPath } from 'node:url';
 
 const RAIZ = fileURLToPath(new URL('..', import.meta.url));
 
-export const PARTES_BATERIA = ['bateria-1', 'bateria-2', 'bateria-3', 'bateria-4', 'bateria-5', 'bateria-6'];
+export const PARTES_BATERIA = ['bateria-1', 'bateria-2', 'bateria-3', 'bateria-4', 'bateria-5', 'bateria-6', 'bateria-7'];
 
 // Segundos que tarda cada orden en GitHub (estimados el 13/11/2026: lo medido
 // en local sin Chromium, como en CI, por 1,1; el bloque web, medido en CI).
@@ -66,6 +67,7 @@ export const PESOS = Object.freeze({
   'node probar-documentacion-ofertas.mjs': 3,
   'node probar-catalogo-v2.mjs': 4,
   'node probar-catalogo-siempre-disponible.mjs': 3.5,
+  'node probar-dia-espana.mjs': 4,
   'node probar-transparencia-comercial.mjs': 0.1,
   'node probar-para-empresas.mjs': 0.1,
   'node probar-cobro-seguro.mjs': 0.1,

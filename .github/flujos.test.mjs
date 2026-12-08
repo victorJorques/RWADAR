@@ -649,6 +649,61 @@ test('medicion-base.yml: acciones fijas de la 40, solo desde main, en la cola de
   assert.match(flujo, /begin transaction read only; select accion, variante, sum\(n\)/, 'el informe solo lee');
 });
 
+/* ---------- vigencia-base.yml: la 41 y la 45 (el día de España), con las garantías de los demás (08/12/2026) ---------- */
+test('vigencia-base.yml: acciones fijas de la 41 y la 45, solo desde main, en la cola del catálogo, VIGENCIA y copia antes de aplicar', () => {
+  const flujo = leer('.github/workflows/vigencia-base.yml');
+  assert.match(flujo, /^name: Vigencia del catálogo \(base\)$/m);
+  const opciones = flujo.match(/ {6}accion:\n(?: {8}.*\n)*? {8}options:\n((?: {10}- .*\n)+)/)?.[1].trim().split('\n').map(l => l.trim().slice(2));
+  assert.deepEqual(opciones, ['ensayo-41', 'verificar-41', 'aplicar-41', 'ensayo-45', 'verificar-45', 'aplicar-45']);
+  const casos = [...flujo.matchAll(/^ {12}([a-z0-9-]+)\)\s+SQL="([^"]+)";\s+CAMBIA=(si|no)(.*)$/gm)]
+    .map(m => ({ accion: m[1], sql: m[2], cambia: m[3], resto: m[4] }));
+  assert.deepEqual(casos.map(c => [c.accion, c.sql, c.cambia]), [
+    ['ensayo-41', '$D/41_vigencia_catalogo.sql', 'no'],
+    ['verificar-41', '$V41', 'no'],
+    ['aplicar-41', '$D/41_vigencia_catalogo.sql', 'si'],
+    ['ensayo-45', '$D/45_dia_espana.sql', 'no'],
+    ['verificar-45', '$V45', 'no'],
+    ['aplicar-45', '$D/45_dia_espana.sql', 'si']]);
+  assert.match(casos[0].resto, /ENSAYO=si/, 'ensayo-41 se deshace');
+  assert.match(casos[3].resto, /ENSAYO=si/, 'ensayo-45 se deshace');
+  assert.match(casos[2].resto, /COPIA=si/, 'aplicar-41 hace la copia cifrada antes');
+  assert.match(casos[5].resto, /COPIA=si/, 'aplicar-45 hace la copia cifrada antes');
+  // Cada acción de la 45 se comprueba con el verificador de la 45 y sabe que trae su propia transacción; las de la 41, con
+  // el suyo (el de partida) y dentro de la transacción que pone el flujo.
+  assert.ok(casos.slice(3).every(c => /VER="\$V45"; PROPIA=si/.test(c.resto)) && casos.slice(0, 3).every(c => !/VER=|PROPIA=/.test(c.resto)));
+  assert.match(flujo, /^ {10}ENSAYO=no; COPIA=no; SQL=""; VER="\$V41"; PROPIA=no$/m);
+  assert.match(flujo, /^ {10}V41="\$D\/41_vigencia_catalogo_verificar\.sql"$/m);
+  assert.match(flujo, /^ {10}V45="\$D\/45_dia_espana_verificar\.sql"$/m);
+  for (const f of ['41_vigencia_catalogo.sql', '41_vigencia_catalogo_verificar.sql', '45_dia_espana.sql', '45_dia_espana_verificar.sql']) {
+    assert.ok(fs.existsSync(path.join(raiz, 'rwadar-app/db', f)), f);
+  }
+  // Las dos copias de la 45 (SQL Editor y CLI) son la misma, y el flujo lo comprueba antes de nada.
+  assert.equal(leer('rwadar-app/db/45_dia_espana.sql'), leer('rwadar-app/supabase/migrations/20261208130000_dia_espana.sql'));
+  assert.match(flujo, /cmp -s "\$D\/45_dia_espana\.sql" rwadar-app\/supabase\/migrations\/20261208130000_dia_espana\.sql/);
+  // El ensayo de la 45 quita su commit final, le pega su verificador sin transacción propia y lo deshace todo.
+  const ensayo = flujo.slice(flujo.indexOf('- name: Ensayo'), flujo.indexOf('- name: Aplicar'));
+  assert.match(ensayo, /if: env\.ENSAYO == 'si'/);
+  assert.match(ensayo, /head -n -1 "\$SQL" > "\$ENSAYO_SQL"\n\s+grep -v '\^begin transaction read only;\$' "\$VER" \| head -n -1 >> "\$ENSAYO_SQL"\n\s+echo 'rollback;' >> "\$ENSAYO_SQL"/);
+  assert.match(ensayo, /\{ echo 'begin;'; cat "\$SQL" "\$VER"; echo 'rollback;'; \} > "\$ENSAYO_SQL"/, 'la 41 se ensaya como siempre');
+  // El ensayo solo ejecuta el archivo que ha montado (el que acaba en rollback), nunca el SQL tal cual.
+  assert.deepEqual([...ensayo.matchAll(/psql [^\n]*-f "\$(\w+)"/g)].map(m => m[1]), ['ENSAYO_SQL']);
+  assert.doesNotMatch(ensayo, /echo 'commit;?'/, 'el ensayo nunca confirma');
+  const sql45 = leer('rwadar-app/db/45_dia_espana.sql'), ver45 = leer('rwadar-app/db/45_dia_espana_verificar.sql');
+  assert.ok((sql45.match(/^begin;$/gm) || []).length === 1 && (sql45.match(/^commit;$/gm) || []).length === 1 && sql45.endsWith('\ncommit;\n'));
+  assert.ok((ver45.match(/^begin transaction read only;$/gm) || []).length === 1 && ver45.endsWith('\nrollback;\n'));
+  assert.match(flujo, /psql "\$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "\$VER"/);
+  assert.match(flujo, /if \[ "\$CAMBIA" = si \] && \[ "\$CONFIRMAR" != "VIGENCIA" \]; then/);
+  assert.match(flujo, /- name: Solo desde main\n {8}if: github\.ref != 'refs\/heads\/main'\n/);
+  assert.match(flujo, /^concurrency:\n {2}group: rwadar-aplicar-catalogo\n {2}cancel-in-progress: false$/m);
+  assert.match(flujo, /^permissions:\n {2}contents: read$/m);
+  // La copia va antes de aplicar, y con la clave de cifrado.
+  const copia = flujo.indexOf('- name: Copia de seguridad antes de cambiar nada');
+  const aplicar = flujo.indexOf('- name: Aplicar');
+  assert.ok(copia > 0 && aplicar > copia, 'la copia, antes de aplicar');
+  assert.match(flujo.slice(copia, aplicar), /if: env\.COPIA == 'si'[\s\S]*COPIA_CLAVE: \$\{\{ secrets\.COPIA_CLAVE \}\}[\s\S]*copia-seguridad\.sh/);
+  assert.doesNotMatch(sinComentarios(flujo), /inputs\.(archivo|sql|fichero)/, 'no se puede pasar un archivo cualquiera');
+});
+
 /* ---------- ensayo de restauración ---------- */
 test('ensayo-restauracion.yml: un fallo de gh al listar las copias no se confunde con «no hay copias»', () => {
   const flujo = leer('.github/workflows/ensayo-restauracion.yml');

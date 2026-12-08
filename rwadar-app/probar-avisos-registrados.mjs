@@ -1714,7 +1714,11 @@ const aprobar = async (lote, avisos = []) => {
   { onNotice: (n) => avisos.push(n) });
   return (await una(db, 'select revision_id from rwadar_catalogo.publicacion_v2')).revision_id;
 };
-const HOY = (await una(db, "select to_char(current_date, 'YYYY-MM-DD') d")).d;
+// «Hoy» es el día de España (Europe/Madrid): la clave del anuncio de ofertas lo lleva desde el 08/12/2026.
+const HOY = (await una(db, "select to_char((now() at time zone 'Europe/Madrid')::date, 'YYYY-MM-DD') d")).d;
+// Una zona de sesión donde ahora mismo es otro día que en España (siempre hay una: UTC+14 o UTC−12).
+const ZONA_OTRO_DIA = (await una(db, `select z from (values ('Pacific/Kiritimati'), ('Etc/GMT+12')) v(z)
+  where (now() at time zone z)::date <> (now() at time zone 'Europe/Madrid')::date limit 1`)).z;
 {
   // Una aprobación con fecha antigua no pasa a ser la publicada: no se anuncia.
   const vieja = loteInventado(['oferta-inventada-vieja']);
@@ -1727,9 +1731,15 @@ const HOY = (await una(db, "select to_char(current_date, 'YYYY-MM-DD') d")).d;
     && (await anunciosOfertas()).length === 0);
 }
 {
+  // Se aprueba con la sesión de la base en una zona donde es otro día: la clave lleva el día de España igualmente
+  // (la sesión de Supabase va en UTC; antes del 08/12/2026 la clave salía con el día de la sesión).
+  await db.exec(`set time zone '${ZONA_OTRO_DIA}'`);
   const puntero = await aprobar(loteInventado(['oferta-inventada-uno']));
+  const diaDeLaSesion = (await una(db, "select to_char(current_date, 'YYYY-MM-DD') d")).d;
+  await db.exec("set time zone 'Europe/Madrid'");
+  if (diaDeLaSesion === HOY) throw new Error('la sesión tenía que estar en otro día');
   const [anuncio] = await anunciosOfertas();
-  paso('un lote inventado con una oferta nueva crea 1 anuncio de ofertas, retenido, con la clave del día',
+  paso('un lote inventado con una oferta nueva crea 1 anuncio de ofertas, retenido, con la clave del día de España (aunque la sesión de la base esté en otro día)',
     (await anunciosOfertas()).length === 1 && anuncio.estado === 'retenido' && anuncio.clave === `ofertas:${HOY}`
     && anuncio.publicado_el === null && puntero === anuncio.revision_id);
   paso('plantilla cerrada: «1 ficha nueva en el radar de RWAdar», enlace a #emisiones y el aviso fijo nuevo, con el riesgo delante, sin nombres de productos',

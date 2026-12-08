@@ -112,10 +112,14 @@ export const cuentaSeed = (seed = fs.readFileSync(path.join('db', '02_seed.sql')
 
 export const baseConMigraciones = async (migraciones = MIGRACIONES) => {
   const db = await new PGlite();
-  // Supabase y los lectores web y móvil fechan en UTC. Con la zona local,
-  // entre la medianoche española y la de UTC current_date iba un día por
-  // delante y las pruebas del catálogo veían revisiones «del futuro».
-  await db.exec("set time zone 'UTC'");
+  // «Hoy» es el día de España (Europe/Madrid) en la base (migración 45), la
+  // web y la app. Las pruebas fechan sus lotes con current_date: con la
+  // sesión en la zona de España, current_date es ese mismo día a cualquier
+  // hora, también en las suites que prueban migraciones anteriores a la 45
+  // (hasta el 08/12/2026 la sesión iba en UTC, como los lectores de entonces).
+  // Que la 45 no depende de la zona de la sesión (la de Supabase es UTC) lo
+  // comprueba probar-dia-espana.mjs.
+  await db.exec("set time zone 'Europe/Madrid'");
   await preparaSupabase(db);
   for (const nombre of migraciones) {
     await db.exec(sqlMigracion(nombre));
@@ -124,6 +128,23 @@ export const baseConMigraciones = async (migraciones = MIGRACIONES) => {
 };
 
 export const baseCompleta = async () => baseConMigraciones();
+
+/* La migración 45 (el día del catálogo es el día de España) tal cual, sobre una
+   base que ya tiene el catálogo V1 y V2. La 45 exige la función del anuncio de
+   ofertas de la 30; en una base de pruebas que solo tiene el catálogo se
+   instala antes esa función sola (el cuerpo de la 30, sin su disparador ni
+   sus tablas: no hace nada), para aplicar la 45 entera y sin tocarla. */
+export const HOY_ESPANA_SQL = "(now() at time zone 'Europe/Madrid')::date";
+export const funcionAvisarOfertas = (sql30 = fs.readFileSync(path.join('db', '30_avisos_registrados.sql'), 'utf8')) => {
+  const m = /^create or replace function rwadar_novedades\.avisar_ofertas_nuevas\(\)\n[\s\S]*?^\$funcion\$;$/m.exec(sql30);
+  if (!m) throw new Error('no encuentro avisar_ofertas_nuevas en la 30');
+  return m[0];
+};
+export const aplicarDiaEspana = async (db) => {
+  const [{ hay }] = (await db.query("select to_regprocedure('rwadar_novedades.avisar_ofertas_nuevas()') is not null as hay")).rows;
+  if (!hay) await db.exec('create schema if not exists rwadar_novedades;\n' + funcionAvisarOfertas());
+  await db.exec(fs.readFileSync(path.join('db', '45_dia_espana.sql'), 'utf8'));
+};
 
 /* Para las pruebas que importan lotes del catálogo de antes del 04/11/2026 (llevan a ARTEX
    en el radar): la misma instalación, pero con la copia fija de 02_seed.sql de entonces

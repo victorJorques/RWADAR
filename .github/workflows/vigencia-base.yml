@@ -11,7 +11,17 @@ name: Vigencia del catálogo (base)
 #   aplicar-41    con copia cifrada antes (35 días).
 #   verificar-41  solo lee.
 #
-# aplicar-41 pide VIGENCIA en «confirmar». Usa los secretos de la copia de seguridad: SUPABASE_DB_URL y COPIA_CLAVE.
+# Desde el 08/12/2026, también la migración 45 (rwadar-app/db/45_dia_espana.sql): el día del catálogo es el día de
+# España (Europe/Madrid) y no el de UTC. Orden expresa de Víctor: «el día del catálogo se queda en hora universal, no en
+# la de España… cámbialo, que sea a la misma hora». Solo cambia cómo cuentan «hoy» 4 vistas, 14 políticas y la clave
+# del anuncio de ofertas; ninguna fila, columna ni permiso.
+#
+#   ensayo-45     la 45 y su verificador en una transacción que se deshace.
+#   aplicar-45    con copia cifrada antes (35 días).
+#   verificar-45  solo lee.
+#
+# aplicar-41 y aplicar-45 piden VIGENCIA en «confirmar». Usa los secretos de la copia de seguridad: SUPABASE_DB_URL y
+# COPIA_CLAVE.
 
 on:
   workflow_dispatch:
@@ -24,8 +34,11 @@ on:
           - ensayo-41
           - verificar-41
           - aplicar-41
+          - ensayo-45
+          - verificar-45
+          - aplicar-45
       confirmar:
-        description: 'Escribe VIGENCIA para aplicar-41'
+        description: 'Escribe VIGENCIA para aplicar-41 o aplicar-45 (no hace falta para los ensayos ni para verificar)'
         required: false
         type: string
 
@@ -49,7 +62,7 @@ jobs:
       - name: Solo desde main
         if: github.ref != 'refs/heads/main'
         run: |
-          echo "La 41 solo se aplica desde main (se pidió desde ${GITHUB_REF})."
+          echo "La 41 y la 45 solo se aplican desde main (se pidió desde ${GITHUB_REF})."
           exit 1
 
       - name: Descargar el código
@@ -66,18 +79,26 @@ jobs:
           export LC_ALL=C
           D=rwadar-app/db
           V41="$D/41_vigencia_catalogo_verificar.sql"
-          ENSAYO=no; COPIA=no; SQL=""
+          V45="$D/45_dia_espana_verificar.sql"
+          # VER: el verificador de la acción. PROPIA=si: el SQL trae su propia transacción (begin; … commit;), como la 45.
+          ENSAYO=no; COPIA=no; SQL=""; VER="$V41"; PROPIA=no
           case "$ACCION" in
             ensayo-41)    SQL="$D/41_vigencia_catalogo.sql"; CAMBIA=no; ENSAYO=si ;;
             verificar-41) SQL="$V41"; CAMBIA=no ;;
             aplicar-41)   SQL="$D/41_vigencia_catalogo.sql"; CAMBIA=si; COPIA=si ;;
+            ensayo-45)    SQL="$D/45_dia_espana.sql"; CAMBIA=no; ENSAYO=si; VER="$V45"; PROPIA=si ;;
+            verificar-45) SQL="$V45"; CAMBIA=no; VER="$V45"; PROPIA=si ;;
+            aplicar-45)   SQL="$D/45_dia_espana.sql"; CAMBIA=si; COPIA=si; VER="$V45"; PROPIA=si ;;
             *) echo "Acción no válida: $ACCION"; exit 1 ;;
           esac
-          for f in "$SQL" "$V41"; do test -f "$f" || { echo "No existe $f"; exit 1; }; done
+          for f in "$SQL" "$VER"; do test -f "$f" || { echo "No existe $f"; exit 1; }; done
           if [ "$CAMBIA" = si ] && [ "$CONFIRMAR" != "VIGENCIA" ]; then
             echo "Esta acción cambia la base: escribe VIGENCIA en «confirmar»."; exit 1
           fi
-          { echo "ACCION=$ACCION"; echo "SQL=$SQL"; echo "CAMBIA=$CAMBIA"; echo "ENSAYO=$ENSAYO"; echo "COPIA=$COPIA"; echo "V41=$V41"; } >> "$GITHUB_ENV"
+          # Las dos copias de la 45 deben ser idénticas (la del SQL Editor y la del CLI).
+          cmp -s "$D/45_dia_espana.sql" rwadar-app/supabase/migrations/20261208130000_dia_espana.sql \
+            || { echo "Las dos copias de la 45 no coinciden"; exit 1; }
+          { echo "ACCION=$ACCION"; echo "SQL=$SQL"; echo "CAMBIA=$CAMBIA"; echo "ENSAYO=$ENSAYO"; echo "COPIA=$COPIA"; echo "VER=$VER"; echo "PROPIA=$PROPIA"; } >> "$GITHUB_ENV"
 
       - name: Instalar psql y pg_dump 17 (misma versión que Supabase)
         run: |
@@ -112,9 +133,21 @@ jobs:
         run: |
           set -euo pipefail
           ENSAYO_SQL="$(mktemp)"
-          { echo 'begin;'; cat "$SQL" "$V41"; echo 'rollback;'; } > "$ENSAYO_SQL"
+          if [ "$PROPIA" = si ]; then
+            # La 45 es una sola transacción (begin; … commit;). Se cambia su commit final por su verificador (sin su
+            # propia transacción) y un rollback.
+            [ "$(grep -c '^begin;$' "$SQL")" = 1 ] && [ "$(grep -c '^commit;$' "$SQL")" = 1 ] && [ "$(tail -n 1 "$SQL")" = "commit;" ] \
+              || { echo "$SQL no es una única transacción que termina en commit;"; exit 1; }
+            [ "$(grep -c '^begin transaction read only;$' "$VER")" = 1 ] && [ "$(grep -c '^rollback;$' "$VER")" = 1 ] && [ "$(tail -n 1 "$VER")" = "rollback;" ] \
+              || { echo "El verificador $VER no tiene la forma esperada"; exit 1; }
+            head -n -1 "$SQL" > "$ENSAYO_SQL"
+            grep -v '^begin transaction read only;$' "$VER" | head -n -1 >> "$ENSAYO_SQL"
+            echo 'rollback;' >> "$ENSAYO_SQL"
+          else
+            { echo 'begin;'; cat "$SQL" "$VER"; echo 'rollback;'; } > "$ENSAYO_SQL"
+          fi
           psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$ENSAYO_SQL"
-          echo "ENSAYO CORRECTO: la 41 y su verificador pasan en producción. No se ha cambiado nada (rollback)."
+          echo "ENSAYO CORRECTO: $(basename "$SQL") y su verificador pasan en producción. No se ha cambiado nada (rollback)."
 
       - name: Aplicar
         if: env.CAMBIA == 'si'
@@ -122,7 +155,11 @@ jobs:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
         run: |
           set -euo pipefail
-          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X --single-transaction -f "$SQL"
+          if [ "$PROPIA" = si ]; then
+            psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$SQL"
+          else
+            psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X --single-transaction -f "$SQL"
+          fi
 
       - name: Verificar
         if: env.ENSAYO != 'si'
@@ -130,4 +167,4 @@ jobs:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
         run: |
           set -euo pipefail
-          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$V41"
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -X -f "$VER"

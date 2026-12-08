@@ -58,7 +58,7 @@ begin
   if e.accion = 'anunciar' then
     v_id := rwadar_novedades.anunciar(
       e.tipo,
-      e.tipo || ':' || to_char(current_date, 'YYYY-MM-DD') || ':'
+      e.tipo || ':' || to_char((now() at time zone 'Europe/Madrid')::date, 'YYYY-MM-DD') || ':'
         || left(md5(coalesce(e.titulo, '') || E'\n' || coalesce(e.texto, '') || E'\n'
                     || coalesce(e.enlace, '')), 12),
       e.titulo, e.texto, e.enlace);
@@ -81,7 +81,7 @@ begin
     end if;
     insert into rwadar_novedades.anuncios (tipo, clave, estado, titulo, texto, enlace)
     values (e.tipo,
-            'cola:' || e.tipo || ':' || to_char(current_date, 'YYYY-MM-DD') || ':'
+            'cola:' || e.tipo || ':' || to_char((now() at time zone 'Europe/Madrid')::date, 'YYYY-MM-DD') || ':'
               || left(md5(coalesce(e.titulo, '') || E'\n' || coalesce(e.texto, '') || E'\n'
                           || coalesce(e.enlace, '')), 12),
             'retenido', btrim(e.titulo), btrim(e.texto), btrim(e.enlace))
