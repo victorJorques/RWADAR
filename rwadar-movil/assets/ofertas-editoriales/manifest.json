@@ -507,6 +507,26 @@
       "revisadoEl": "2026-11-26"
     },
     {
+      "slug": "mufg-realty-token-kioicho",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-mufg-realty-token-kioicho.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 84070,
+      "hashSha256": "2e81e03659ef9186768969ea5e8a2a73f811525cb3de96227c0ddaecd8897ffe",
+      "alt": "Ilustración editorial de torres de oficinas junto a un foso arbolado de Tokio, no el edificio del producto, imagen generada con IA. Pasos: lo pides en Daiwa; cobras el reparto cada semestre; se vende el inmueble al final. No es una foto del activo real.",
+      "concepto": "torres de oficinas junto a un foso arbolado de Tokio, no el edificio del producto",
+      "pasos": [
+        "Lo pides en Daiwa",
+        "Cobras el reparto cada semestre",
+        "Se vende el inmueble al final"
+      ],
+      "lugar": "Tokio · Japón",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-11-26"
+    },
+    {
       "slug": "nomura-landport-tokai-obu-yokohama-sugita",
       "categoria": "Inmobiliario",
       "archivo": "oferta-nomura-landport-tokai-obu-yokohama-sugita.webp",
