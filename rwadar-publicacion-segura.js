@@ -5,6 +5,8 @@ const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 const PAGINAS_FICHAS = require('./rwadar-fichas-manifiesto');
+// «Hoy» es el día de España (Europe/Madrid), como en la base, la web y la app.
+const { diaEspanaMs } = require('./rwadar-movil/lib/dia-espana');
 // Fichas en inglés: solo las que rwadar-fichas.js generó completas (rwadar-fichas-en.js).
 const PAGINAS_INGLES = require('./rwadar-fichas-en').leerManifiesto();
 
@@ -87,6 +89,8 @@ const RUTAS_CONTENIDO_APROBADO = Object.freeze([
   'rwadar-app/sincronizar.js',
   'rwadar-app/catalogo-publico.js',
   'rwadar-movil/lib/contrato-catalogo.js',
+  // El día de España (08/12/2026): lo usan el contrato, la web y las herramientas que publican.
+  'rwadar-movil/lib/dia-espana.js',
   'rwadar-movil/lib/cartera.js',
   // Motor de «La tokenización en el mundo» (10/11/2026): lo usan la web, el worker y la app.
   'rwadar-movil/lib/tokenizacion.js',
@@ -675,8 +679,8 @@ function evaluarPreparacionRelanzamiento(manifiesto, {
   }
 
   const actualizadoMs = fechaISOaMs(estado.actualizadoEl);
-  const hoyMs = Date.UTC(
-    instanteActual.getUTCFullYear(), instanteActual.getUTCMonth(), instanteActual.getUTCDate());
+  // El sello se fecha con el día de España (sellar.cjs) y se compara con el día de España.
+  const hoyMs = diaEspanaMs(instanteActual);
   if (actualizadoMs === null) {
     fallos.push(fallo('FECHA_MANIFIESTO_INVALIDA', 'actualizadoEl debe ser una fecha ISO real YYYY-MM-DD'));
   } else if (actualizadoMs > hoyMs) {

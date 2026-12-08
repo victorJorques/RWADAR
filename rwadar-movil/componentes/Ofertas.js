@@ -14,6 +14,7 @@ import {
 import { C, COLOR_CATEGORIA, F, R, T, UI, iniciales } from '../lib/tema';
 import { Icono } from './Navegacion';
 import useTransicionFicha from './useTransicionFicha';
+import { hoyEspana, msHastaCambioDeDia } from '../lib/dia-espana';
 
 const IDIOMA_CITA = { en: 'en-US', fr: 'fr-FR', de: 'de-DE' };
 const NOTA_CITA = {
@@ -22,6 +23,8 @@ const NOTA_CITA = {
   de: 'Cita literal de la fuente, en alemán.',
 };
 
+/* La hora con que se pintan las ofertas. Se renueva al cambiar el día en
+   España (00:00 de Europe/Madrid, como en la base) y al volver a la app. */
 function useFechaOferta() {
   const [ahora, setAhora] = useState(() => new Date());
   useEffect(() => {
@@ -29,10 +32,8 @@ function useFechaOferta() {
     const actualizar = () => {
       const fecha = new Date();
       setAhora(fecha);
-      const siguienteDia = new Date(fecha);
-      siguienteDia.setUTCHours(24, 0, 0, 100);
       clearTimeout(temporizador);
-      temporizador = setTimeout(actualizar, siguienteDia.getTime() - fecha.getTime());
+      temporizador = setTimeout(actualizar, msHastaCambioDeDia(fecha) + 100);
     };
     actualizar();
     const escucha = AppState.addEventListener('change', (estado) => {
@@ -197,7 +198,9 @@ function registroProveedor(plataforma, ahora) {
   const registro = verificacion?.licenciaRegistro;
   const fecha = verificacion?.verificadoEl;
   const dia = /^\d{4}-\d{2}-\d{2}$/.test(fecha || '') ? new Date(`${fecha}T00:00:00Z`) : null;
-  if (!dia || !Number.isFinite(dia.getTime()) || dia.toISOString().slice(0, 10) !== fecha || dia > ahora ||
+  // Una fecha posterior al día de España de hoy no vale (lib/dia-espana.js).
+  const hoy = hoyEspana(ahora);
+  if (!dia || !Number.isFinite(dia.getTime()) || dia.toISOString().slice(0, 10) !== fecha || !hoy || fecha > hoy ||
       !registro?.estado || !Array.isArray(registro.fuentes) || !registro.fuentes.length ||
       !registro.fuentes.every(f => {
         try { const u = new URL(f.url); return u.protocol === 'https:' && !u.username && !u.password && f.primaria === true && f.consultadaEl === fecha; }

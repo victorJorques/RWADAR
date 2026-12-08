@@ -1,4 +1,5 @@
 import { validarDocumentacionOferta } from './contrato-catalogo';
+import { diaEspanaMs } from './dia-espana';
 
 export const FECHA_VERIFICACION_LOCAL = '2026-09-21';
 
@@ -116,7 +117,7 @@ export function documentacionOferta(oferta, ahora = new Date()) {
     const base = Date.parse(`${fecha}T00:00:00Z`);
     return fechaValida(fecha) && Number.isFinite(base) &&
       new Date(base).toISOString().slice(0, 10) === fecha &&
-      Number.isFinite(ahora.getTime()) && base <= ahora.getTime();
+      Number.isFinite(ahora.getTime()) && base <= diaEspanaMs(ahora);
   };
   const esFuente = (valor) => {
     if (typeof valor !== 'string') return false;
@@ -142,7 +143,8 @@ export function documentacionOferta(oferta, ahora = new Date()) {
 }
 
 /* El TTL pertenece a la oferta, no al lote del catálogo. Se evalúa al pintar,
-   incluso si la oferta procede de una caché cargada cuando aún era vigente. */
+   incluso si la oferta procede de una caché cargada cuando aún era vigente.
+   Los días se cuentan en el día de España (lib/dia-espana.js), como en la base. */
 export function revisionTemporalOferta(oferta, ahora = new Date()) {
   if (oferta?.coleccion != null && oferta.coleccion !== 'principales') return null;
   if (!oferta || (oferta.estadoRevision != null && oferta.estadoRevision !== 'actual')) return null;
@@ -152,7 +154,7 @@ export function revisionTemporalOferta(oferta, ahora = new Date()) {
   if (!fechaValida(fecha) || !Number.isFinite(base) ||
       new Date(base).toISOString().slice(0, 10) !== fecha ||
       !Number.isInteger(ttl) || ttl < 1 || !Number.isFinite(ahora.getTime())) return null;
-  const hoy = Date.UTC(ahora.getUTCFullYear(), ahora.getUTCMonth(), ahora.getUTCDate());
+  const hoy = diaEspanaMs(ahora);
   const vence = new Date(base + ttl * 86400000);
   if (base > hoy || !Number.isFinite(vence.getTime())) return null;
   return { venceEl: vence.toISOString(), dias: Math.floor((vence.getTime() - hoy) / 86400000) };

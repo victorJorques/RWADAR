@@ -28,7 +28,8 @@ const rechaza = async (promesa, nombre) => {
 // Extraemos declaraciones concretas por AST; no arrancamos la web ni su red.
 const web = fs.readFileSync('../rwadar-site/assets/rwadar-20260820.js', 'utf8');
 const astWeb = parse(web, { ecmaVersion: 2024, sourceType: 'script' });
-const dependencias = ['CATMETA', 'urlHttps', 'textoDato', 'numeroRemoto',
+// Las cuatro primeras son el día de España de la web (el núcleo de rwadar-movil/lib/dia-espana.js): «hoy» sale de ahí.
+const dependencias = ['ultimoDomingoEspanaUTC', 'desfaseEspanaMs', 'hoyEspana', 'diaEspanaMs', 'CATMETA', 'urlHttps', 'textoDato', 'numeroRemoto',
   'booleanoOpcional', 'cifraCatalogoRemota', 'ofertaCatalogoRemota', 'fechaLocalValida',
   'fechaOfertaPublicaValida', 'validarRevisionCatalogo',
   'metadatosCatalogoV2', 'validarManifiestoCatalogoV2',
@@ -47,7 +48,8 @@ const normalizarCliente = vm.runInNewContext(`${lector}\nofertaCatalogoRemota;`,
 /* El lector V1 de la web (validarLoteCatalogoRemoto: 26 plataformas y 28 ofertas) ya no está en
    rwadar-20260820.js: la web valida con validarLoteCatalogoRemotoV2, que exige el manifiesto V2
    (limpieza de la web, 13/11/2026). Para seguir comprobando el lote histórico del importador v1,
-   la prueba conserva aquí su copia, con las mismas funciones del cliente que usaba. */
+   la prueba conserva aquí su copia, con las mismas funciones del cliente que usaba (y, desde el
+   08/12/2026, con el día de España, como el resto de la web). */
 const LECTOR_V1 = String.raw`function validarLoteCatalogoRemoto(plataformas,ofertas){
  if(!Array.isArray(plataformas)||plataformas.length!==26||
     !Array.isArray(ofertas)||ofertas.length!==28)throw new Error('lote público incompleto');
@@ -58,8 +60,8 @@ const LECTOR_V1 = String.raw`function validarLoteCatalogoRemoto(plataformas,ofer
  if(fechas.size!==1)throw new Error('lote público con fechas mezcladas');
  const fecha=[...fechas][0];
  if(!fechaLocalValida(fecha))throw new Error('fecha de lote inválida');
- const base=Date.parse(fecha+'T00:00:00Z'),hoy=new Date(),hoyUTC=Date.UTC(hoy.getUTCFullYear(),hoy.getUTCMonth(),hoy.getUTCDate());
- const edad=Math.floor((hoyUTC-base)/86400000);
+ const base=Date.parse(fecha+'T00:00:00Z');
+ const edad=Math.floor((diaEspanaMs()-base)/86400000);
  if(!Number.isFinite(base)||edad<0||edad>7)throw new Error('lote público futuro o caducado');
  if(!ofertas.every(o=>fechaOfertaPublicaValida(o.verificada_el,fecha)))throw new Error('fecha individual de oferta inválida');
  return fecha;

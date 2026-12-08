@@ -17,7 +17,7 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import { sellar, simularUnion } from '../lib/flujo.mjs';
 import { cambiosDelSello, CAMBIOS_SELLO_PERMITIDOS } from '../lib/validar.mjs';
-import { enlazarDependencias, Freno, RUTAS } from '../lib/comun.mjs';
+import { enlazarDependencias, Freno, RUTAS, fechaEspana, sumarDias } from '../lib/comun.mjs';
 import { RAIZ, GUIA, FECHA, BASE, tmp, montarDia, programa, gitEn, escribir } from './ayuda.mjs';
 import { fileURLToPath } from 'node:url';
 
@@ -26,8 +26,8 @@ const ESTADO = RUTAS.sello;
 // Un sello revisado de verdad (copia del estado.json del 14/11/2026). Si la
 // compuerta cambia lo que pide a estado.json, cópialo otra vez del repositorio.
 const ESTADO_FIJO = fileURLToPath(new URL('./fijos/estado.json', import.meta.url));
-// El sello revisado de la copia es de ayer: así se ve si el sello automático cambiara «actualizadoEl».
-const ayerUTC = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+// El sello revisado de la copia es de ayer (día de España, como el sello de verdad): así se ve si el sello automático cambiara «actualizadoEl».
+const ayer = sumarDias(fechaEspana(), -1);
 
 let c;
 before(() => {
@@ -44,7 +44,7 @@ before(() => {
   git('add', '-A'); git('commit', '-q', '-m', 'guía fija de prueba');
   const { huellaContenidoAprobado } = require(path.join(wt, 'rwadar-publicacion-segura.js'));
   const e = JSON.parse(fs.readFileSync(ESTADO_FIJO, 'utf8'));
-  e.actualizadoEl = ayerUTC; e.nota = 'Sello revisado de prueba para la copia de usar y tirar de las pruebas';
+  e.actualizadoEl = ayer; e.nota = 'Sello revisado de prueba para la copia de usar y tirar de las pruebas';
   e.revisionAprobada.commit = git('rev-parse', 'HEAD'); e.revisionAprobada.contenidoSha256 = huellaContenidoAprobado(wt);
   fs.writeFileSync(path.join(wt, ESTADO), JSON.stringify(e, null, 2) + '\n');
   git('add', '-A'); git('commit', '-q', '-m', 'sello revisado de prueba');

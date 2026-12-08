@@ -167,6 +167,34 @@ la app siguen enseñando la última copia completa con un aviso de «revisión
 pendiente» y sin cifras caducadas. Una revisión incompleta, futura o retirada
 nunca se publica, y nunca se vuelve a una anterior.
 
+**El día del catálogo es el de España** (orden de Víctor del 08/12/2026: «que
+sea a la misma hora y así evitaremos problemas futuros»). Una ficha «válida
+hasta el 10/12 incluido» deja de enseñar cifras a las 00:00 de España del
+11/12, a la vez en la base, en la web y en la app, sea invierno o verano y
+esté donde esté el móvil. Antes se contaba en hora universal y el cambio
+llegaba a la 01:00 (a las 02:00 en verano). La web, la app y las herramientas
+lo calculan con un solo ayudante, `rwadar-movil/lib/dia-espana.js`; la base,
+con la migración 45 (`rwadar-app/db/45_dia_espana.sql`). Una entrega fechada
+hoy se puede aplicar desde las 00:00 de España.
+
+La 45 se aplica con el flujo «Vigencia del catálogo (base)»
+(`.github/workflows/vigencia-base.yml`), palabra de confirmación `VIGENCIA`,
+en este orden y **solo con orden de Víctor**:
+
+1. `ensayo-45`: la aplica dentro de una transacción, pasa su comprobador y lo
+   deshace todo. No cambia nada.
+2. `aplicar-45`: hace copia de seguridad, la aplica y pasa el comprobador.
+3. `verificar-45`: solo lee; sirve para volver a mirar cuando se quiera.
+
+La 45 no toca datos: vuelve a crear las 4 vistas, las 14 reglas de lectura y
+la función del aviso de ofertas con el día de España, y se niega a aplicarse si
+al terminar algo más ha cambiado. Conviene publicar la web y enviar la OTA el
+mismo día: una web o una app sin actualizar siguen contando el día en hora
+universal y, entre las 00:00 y la 01:00 de España (02:00 en verano), darían
+por «futuro» un catálogo aplicado en esa hora y seguirían con la copia que ya
+tenían. Mientras haya móviles sin actualizar, mejor no aplicar un catálogo en
+esa hora.
+
 ### Retirar el catálogo (solo por orden de Víctor)
 
 En el editor SQL de Supabase:

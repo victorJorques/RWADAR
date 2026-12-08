@@ -10,6 +10,7 @@
    final, por nombre.
    --------------------------------------------------------------------- */
 import { ALTA_PLATAFORMA_POR_SLUG } from './altas-plataformas-contenido';
+import { hoyEspana } from './dia-espana';
 
 const dia = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -26,8 +27,8 @@ export function altaPlataforma(plataforma, tabla = ALTA_PLATAFORMA_POR_SLUG) {
 export const PLATAFORMA_DESTACADA = Object.freeze({ slug: 'hausera', hasta: '2026-12-23' });
 
 export function destacadaPrimero(a, b, ahora = new Date()) {
-  const d = new Date(ahora);
-  if (!Number.isFinite(d.getTime()) || d.toISOString().slice(0, 10) > PLATAFORMA_DESTACADA.hasta) return 0;
+  const hoy = hoyEspana(ahora); // el día de España, como la oferta destacada
+  if (!hoy || hoy > PLATAFORMA_DESTACADA.hasta) return 0;
   return (b?.slug === PLATAFORMA_DESTACADA.slug ? 1 : 0) - (a?.slug === PLATAFORMA_DESTACADA.slug ? 1 : 0);
 }
 

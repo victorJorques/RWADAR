@@ -18,6 +18,7 @@ function cargar(ruta, mocks = {}) {
   }).code;
   const salida = { exports: {} };
   new Function('module', 'exports', 'require', codigo)(salida, salida.exports, (d) => {
+    if (d === './dia-espana' || d === '../lib/dia-espana') return require('../lib/dia-espana'); // el día de España: el módulo de verdad (no tiene dependencias)
     if (Object.hasOwn(mocks, d)) return mocks[d];
     throw new Error(`Dependencia inesperada: ${d}`);
   });

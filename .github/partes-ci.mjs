@@ -18,7 +18,8 @@
 //       a una, y el bloque web (test:web, test:qr, test:tools y test:acceso,
 //       juntos y en su orden: las de acceso y probar-orden leen el
 //       rwadar-publicado/ que genera test:web). Se reparten por lo que tarda
-//       cada una (PESOS) para que las seis acaben a la vez. Son seis (desde el 14/11/2026, con el directo y las noticias automáticas) para
+//       cada una (PESOS) para que todas acaben a la vez. Son siete (seis desde el 14/11/2026, con el directo y las noticias automáticas; siete desde el
+//       08/12/2026, con las pruebas de la migración 46 y del día de España: en seis ya no cabían en los 40 s) para
 //       que cada parte quede bien por debajo del minuto (GitHub cobra cada
 //       trabajo por minutos enteros).
 //   movil   npm run test:mobile (lleva sus propias dependencias).
@@ -66,6 +67,7 @@ export const PESOS = Object.freeze({
   'node probar-documentacion-ofertas.mjs': 3,
   'node probar-catalogo-v2.mjs': 4,
   'node probar-catalogo-siempre-disponible.mjs': 3.5,
+  'node probar-dia-espana.mjs': 4,
   'node probar-transparencia-comercial.mjs': 0.1,
   'node probar-para-empresas.mjs': 0.1,
   'node probar-cobro-seguro.mjs': 0.1,

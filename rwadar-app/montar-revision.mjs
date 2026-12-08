@@ -149,8 +149,8 @@ const aprobacion = `
 do $$
 declare v uuid := '${nueva.revisionId}';
 begin
-  if current_date < date '${fecha}' then
-    raise exception 'En Supabase (hora UTC) todavía no es ${fecha}: espera a las 02:00 de España y vuelve a ejecutarlo.';
+  if (now() at time zone 'Europe/Madrid')::date < date '${fecha}' then
+    raise exception 'En España todavía no es ${fecha}: espera a las 00:00 de España y vuelve a ejecutarlo.';
   end if;
   if (select count(*) from rwadar_catalogo.plataformas where revision_id = v) <> ${manifiesto.plataformas_esperadas} then
     raise exception 'El lote no tiene las ${manifiesto.plataformas_esperadas} plataformas.';
@@ -173,7 +173,7 @@ const importaciones = path.join(APP, 'data', 'importaciones', `catalogo-${etique
 escribir(path.join(importaciones, 'catalogo.sql'), nueva.sql);
 escribir(path.join(importaciones, 'aplicar-y-aprobar.sql'),
   `-- Revisión del catálogo del ${fechaEs}: importar y aprobar en un solo paso.\n` +
-  '-- Pegar entero en Supabase > SQL Editor > Run, después de las 02:00 de España.\n' +
+  '-- Pegar entero en Supabase > SQL Editor > Run, a partir de las 00:00 de España de ese día (el día del catálogo es el de España).\n' +
   nueva.sql.slice(0, -'commit;\n'.length).replace('-- El lote entra como BORRADOR. Este fichero nunca lo aprueba ni lo publica.',
     '-- El lote entra como borrador y este mismo archivo lo aprueba al final.') +
   aprobacion.slice(1) + 'commit;\n');

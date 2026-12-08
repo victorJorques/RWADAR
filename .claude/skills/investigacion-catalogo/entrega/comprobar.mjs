@@ -20,9 +20,11 @@ import crypto from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 import { RAIZ_REPO, require, CANONICA, leer, cargarDecisiones, contexto, fechaLarga, vigenciaDe, masDias } from './comun.mjs';
-import { inventario, cuentaPorTabla } from './sql.mjs';
+import { inventario, cuentaPorTabla, hoyDeLaGuarda, HOY_EN_GUARDA } from './sql.mjs';
 
-const hoyReal = () => new Date().toISOString().slice(0, 10);
+// Hoy: el día de España (Europe/Madrid), como la guarda del SQL, la base, la web y la app.
+const { hoyEspana } = require(path.join(RAIZ_REPO, 'rwadar-movil/lib/dia-espana.js'));
+const hoyReal = () => hoyEspana();
 
 export async function comprobar(opciones = {}) {
   const raiz = path.resolve(opciones.raiz || RAIZ_REPO);
@@ -36,7 +38,7 @@ export async function comprobar(opciones = {}) {
   process.chdir(APP); // pruebas-soporte.mjs lee db/… con rutas relativas
   const log = opciones.silencio ? () => {} : console.log;
   try {
-    const { baseCatalogoHistorico, filas, sesion } = await import(pathToFileURL(path.join(APP, 'pruebas-soporte.mjs')).href);
+    const { baseCatalogoHistorico, aplicarDiaEspana, filas, sesion } = await import(pathToFileURL(path.join(APP, 'pruebas-soporte.mjs')).href);
     const { cargarFuentesLocales, construirSqlImportacion, validarLotePublicoV2, MANIFIESTO_CATALOGO_V2 } = require(path.join(APP, 'catalogo-publico.js'));
     const { sincronizar } = require(path.join(APP, 'sincronizar.js'));
     const { resumenOferta, idiomaCita } = require(path.join(raiz, 'rwadar-site/assets/ficha-editorial-20261022.js'));
@@ -55,9 +57,11 @@ export async function comprobar(opciones = {}) {
     const lote = path.join(salida, `rwadar-app/data/importaciones/catalogo-${ETIQUETA}-v2`);
     const SQL_REAL = fs.readFileSync(path.join(lote, 'aplicar-y-aprobar.sql'), 'utf8');
     const SHA = crypto.createHash('sha256').update(SQL_REAL).digest('hex');
+    // Cómo cuenta «hoy» la guarda de esta entrega: el día de España; current_date en las de hasta el 08/12/2026.
+    const HOY_GUARDA = hoyDeLaGuarda(SQL_REAL);
     const enElDia = sql => { if (!relojSimulado) return sql;
-      const n = sql.split('current_date').length - 1; assert.equal(n, 2, 'la guarda usa current_date dos veces');
-      return sql.split('current_date').join(`date '${HOY}'`); };
+      const n = sql.split(HOY_GUARDA).length - 1; assert.equal(n, 2, `la guarda usa ${HOY_GUARDA} dos veces`);
+      return sql.split(HOY_GUARDA).join(`date '${HOY}'`); };
     const SQL = enElDia(SQL_REAL);
     const revision = leer(path.join(lote, 'revision.json'));
     const PREVIA = revision.revisionAnterior, NUEVA = revision.revisionId, HASH_PREVIA = revision.hashRevisionAnterior;
@@ -92,7 +96,7 @@ export async function comprobar(opciones = {}) {
     informe.inventario = cuenta;
     informe.sentencias = { total: sentencias.length + bloques.length, inserts: inv.inserts, bloquesDo: bloques.map(b => b[1]), otras: ['begin isolation level serializable;', 'commit;'] };
     ok(`inventario: ${informe.sentencias.total} sentencias en una transacción serializable (begin, guarda, ${inv.inserts} inserts, aprobación, commit); guarda (publicada ${PREVIA.slice(0, 8)} con su huella ${HASH_PREVIA.slice(0, 12)}…, catálogo no retirado, fecha del ${CORTA} al ${fechaLarga(ULTIMO).slice(0, 5)}, destino sin otra identidad); solo inserts en rwadar_catalogo (${Object.entries(cuenta).map(([k, v]) => `${v} en ${k.split('.')[1]}`).join(', ')}; las mismas filas por tabla que la ${DESDE}), todos idempotentes y de la revisión nueva; la aprobación solo cambia rwadar_catalogo.revisiones; sin DDL, borrados, permisos, Auth ni funciones; nada en public.*`);
-    if (relojSimulado) ok(`reloj simulado: la guarda del SQL se evalúa el ${fechaLarga(HOY)} (current_date → date '${HOY}'), como los lotes de la cadena; el SQL de la entrega no se toca`);
+    if (relojSimulado) ok(`reloj simulado: la guarda del SQL se evalúa el ${fechaLarga(HOY)} (${HOY_GUARDA} → date '${HOY}'), como los lotes de la cadena; el SQL de la entrega no se toca`);
 
     // ------------------------------------------------------------ base como producción
     // Migraciones de public.plataformas que producción tiene después de un lote de la cadena (textos del radar de la tabla
@@ -108,10 +112,12 @@ export async function comprobar(opciones = {}) {
       // Cada lote de la cadena se aplica con su tope de vigencia evaluado en su propio día.
       for (const f of LOTES) {
         const sql = fs.readFileSync(`data/importaciones/catalogo-${f}-v2/aplicar-y-aprobar.sql`, 'utf8');
-        await db.exec(sql.replace(/current_date > date '(\d{4}-\d{2}-\d{2})'/g, `date '${f.slice(0, 10)}' > date '$1'`));
+        await db.exec(sql.replace(new RegExp(HOY_EN_GUARDA.source + " > date '(\\d{4}-\\d{2}-\\d{2})'", 'g'), `date '${f.slice(0, 10)}' > date '$1'`));
         // Migraciones de la tabla base public.plataformas aplicadas en producción después de ese lote.
         for (const m of MIGRACIONES_TRAS_LOTE[f] || []) await db.exec(fs.readFileSync(m, 'utf8'));
       }
+      // La 45 (08/12/2026): la base cuenta el día en España. No cambia filas, columnas ni permisos.
+      await aplicarDiaEspana(db);
       return db;
     }
     // Como lo devuelve PostgREST: fechas en texto y numeric como número.
@@ -453,7 +459,7 @@ export async function comprobar(opciones = {}) {
       /otra identidad/);
     // Aplicada después del último día vigente: la misma guarda con el último día movido al día anterior al del ensayo.
     {
-      const TOPE = `  if ${relojSimulado ? `date '${HOY}'` : 'current_date'} > date '${ULTIMO}' then\n    raise exception 'Lote caducado`;
+      const TOPE = `  if ${relojSimulado ? `date '${HOY}'` : HOY_GUARDA} > date '${ULTIMO}' then\n    raise exception 'Lote caducado`;
       assert.equal(SQL.split(TOPE).length, 2, `la guarda tiene la fecha tope del ${fechaLarga(ULTIMO)}`);
       const caducado = SQL.replace(TOPE, TOPE.replace(`'${ULTIMO}'`, `'${AYER}'`));
       assert.notEqual(caducado, SQL);

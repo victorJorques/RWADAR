@@ -397,6 +397,12 @@ test('las ofertas se normalizan sin perder métricas y calculan su TTL', () => {
     estado: 'proxima', etiqueta: 'Cifras válidas hasta hoy',
     venceEl: '2026-09-01T00:00:00.000Z', dias: 0,
   });
+  // Los días son los de España (Europe/Madrid): en verano el día cambia a las 22:00 UTC, no a las 00:00 UTC.
+  assert.equal(datos.vigenciaOferta(oferta, new Date('2026-08-30T21:59:59Z')).dias, 2);
+  assert.equal(datos.vigenciaOferta(oferta, new Date('2026-08-30T22:00:00Z')).dias, 1);
+  assert.equal(datos.vigenciaOferta(oferta, new Date('2026-09-01T21:59:59Z')).etiqueta, 'Cifras válidas hasta hoy');
+  assert.deepEqual([datos.vigenciaOferta(oferta, new Date('2026-09-01T22:00:00Z')).dias,
+    datos.vigenciaOferta(oferta, new Date('2026-09-01T22:00:00Z')).etiqueta], [-1, 'Cifras por actualizar']);
   const comercial = datos.normalizarOferta({
     slug: 'patrocinada', disponibleEs: false, patrocinada: true,
   });

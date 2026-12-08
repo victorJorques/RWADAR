@@ -1274,6 +1274,36 @@ function colocarRadar(lista,CX,CY,RMAX){
   return {p,i,x,y,ang,col};
  });
 }
+/* «Hoy» es el día de España (Europe/Madrid) en la base, la app y la web (orden de Víctor del 08/12/2026: «el día
+   del catálogo se queda en hora universal, no en la de España… cámbialo, que sea a la misma hora»). Una ficha «válida
+   hasta el 10/12 incluido» deja de enseñar cifras a las 00:00 de España del 11/12, igual que en la base (migración 45).
+   Este archivo se edita a mano y no puede hacer require: lleva una copia exacta del núcleo de
+   rwadar-movil/lib/dia-espana.js (sin Intl, con la regla de la UE). No editar la copia: rwadar-movil/tests/dia-espana.test.cjs
+   comprueba que es idéntica y que da el mismo día que Intl hora a hora de 2026 a 2030. */
+/* dia-espana:nucleo:ini */
+function ultimoDomingoEspanaUTC(anio, mes) {
+  const fin = new Date(Date.UTC(anio, mes + 1, 0));
+  return Date.UTC(anio, mes, fin.getUTCDate() - fin.getUTCDay(), 1);
+}
+function desfaseEspanaMs(ms) {
+  const anio = new Date(ms).getUTCFullYear();
+  return (ms >= ultimoDomingoEspanaUTC(anio, 2) && ms < ultimoDomingoEspanaUTC(anio, 9) ? 2 : 1) * 3600000;
+}
+/* El día de España ('AAAA-MM-DD') de un instante (Date, ms o texto ISO; sin
+   nada, ahora). null si el instante no es válido. */
+function hoyEspana(ahora) {
+  const ms = ahora == null ? Date.now() : new Date(ahora).getTime();
+  return Number.isFinite(ms) && Math.abs(ms) < 8.6e15 ? new Date(ms + desfaseEspanaMs(ms)).toISOString().slice(0, 10) : null;
+}
+/* dia-espana:nucleo:fin */
+/* El día de España como número, para restar fechas del catálogo (los ms de las 00:00 UTC de esa fecha de calendario). */
+function diaEspanaMs(ahora){const h=hoyEspana(ahora);return h?Date.parse(h+'T00:00:00Z'):NaN}
+/* Milisegundos hasta las 00:00 de España del día siguiente (días de 23, 24 y 25 horas), como msHastaCambioDeDia de la app. */
+function msHastaCambioDeDiaEspana(ahora){
+ const ms=ahora==null?Date.now():new Date(ahora).getTime(),manana=diaEspanaMs(ms)+86400000;
+ return manana-desfaseEspanaMs(manana-3600000)-ms;
+}
+/* dia-espana:web:fin */
 /* 04/12/2026 (Víctor, con 123 plataformas: «arregla los puntos del radar
    porque se ve mal… si no caben solo pon las más recientes de cada
    sector… no cambies el estilo ni la distribución»). La colocación es la
@@ -1285,7 +1315,7 @@ function puntosRadar(CX,CY,RMAX,D){
  D=D||11;
  const alta=p=>(typeof ALTA_PLATAFORMA_POR_SLUG!=='undefined'&&Object.prototype.hasOwnProperty.call(ALTA_PLATAFORMA_POR_SLUG,p.slug))?ALTA_PLATAFORMA_POR_SLUG[p.slug]:'';
  const destacada=p=>typeof PLATAFORMA_DESTACADA!=='undefined'&&p.slug===PLATAFORMA_DESTACADA.slug&&
-  new Date().toISOString().slice(0,10)<=PLATAFORMA_DESTACADA.hasta;
+  hoyEspana()<=PLATAFORMA_DESTACADA.hasta;
  const todas=P.map((p,i)=>({p,i}));
  const sepMin=pts=>{let m=Infinity;for(let a=0;a<pts.length;a++)for(let b=a+1;b<pts.length;b++)m=Math.min(m,Math.hypot(pts[a].x-pts[b].x,pts[a].y-pts[b].y));return m};
  const todos=colocarRadar(todas,CX,CY,RMAX);
@@ -1565,7 +1595,7 @@ function plataformasPorNombre(a,b){return String(a.n).localeCompare(String(b.n),
    (lib/orden-plataformas.js). */
 const PLATAFORMA_DESTACADA=Object.freeze({slug:'hausera',hasta:'2026-12-23'});
 function plataformaDestacadaPrimero(a,b){
- if(new Date().toISOString().slice(0,10)>PLATAFORMA_DESTACADA.hasta)return 0;
+ if(hoyEspana()>PLATAFORMA_DESTACADA.hasta)return 0;
  return (b&&b.slug===PLATAFORMA_DESTACADA.slug?1:0)-(a&&a.slug===PLATAFORMA_DESTACADA.slug?1:0)}
 function plataformasMasNuevasPrimero(a,b){return plataformaDestacadaPrimero(a,b)||altaPlataforma(b).localeCompare(altaPlataforma(a))||plataformasPorNombre(a,b)}
 function setView(v){S2.view=v;['vGrid','vMat'].forEach((id,i)=>{const b=document.getElementById(id),on=(i===0)===(v==='grid');b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false')});render();llevaAResultados({soloMovil:true})}
@@ -2057,7 +2087,7 @@ const OFERTA_DESTACADA=Object.freeze({slug:'hausera-cartagena-16',hasta:'2026-12
  colabora:'Hausera colabora con RWAdar facilitando su documentación oficial. No hay pago: RWAdar no cobra por la ficha ni recibe dinero de las inversiones.'});
 const FICHAS_PROPIAS=new Map([['hausera-cartagena-16','/campanas/cartagena-16/']]);
 function ofertaDestacadaLocal(lista){
- const hoy=new Date().toISOString().slice(0,10);
+ const hoy=hoyEspana();
  if(inicioSinCifras()||hoy>OFERTA_DESTACADA.hasta)return null;
  return (lista||ofertasCatalogoInicio()).find(o=>o&&o.slug===OFERTA_DESTACADA.slug)||null;
 }
@@ -2236,7 +2266,7 @@ function ofertasInicio(c){
    ninguna. La app hace lo mismo (fechaTarjeta de lib/recien-anadidas.js). */
 function fechaTarjetaInicio(o){
  if(catalogoSinCifrasLocal()||!o)return null;
- const hoy=new Date().toISOString().slice(0,10);
+ const hoy=hoyEspana();
  const verif=o.estadoRevision==='actual'&&fechaLocalValida(o.verificadaEl)&&o.verificadaEl<=hoy?o.verificadaEl:'';
  const d=o.documentacion!=null?documentacionOfertaLocal(o):null;
  let mejor=null;
@@ -2503,9 +2533,9 @@ function estadoVigenciaLocal(o,ahora=new Date()){
  if(!fechaLocalValida(o.verificadaEl)||!Number.isFinite(base)||new Date(base).toISOString().slice(0,10)!==o.verificadaEl||
     !Number.isInteger(ttl)||ttl<1||!Number.isFinite(new Date(base+ttl*86400000).getTime())||!Number.isFinite(ahora.getTime())||
     (o.estadoRevision!=null&&o.estadoRevision!=='actual'))return {clase:'caducado',texto:'sin fecha de validez'};
- const hoyUTC=Date.UTC(ahora.getUTCFullYear(),ahora.getUTCMonth(),ahora.getUTCDate());
- if(base>hoyUTC)return {clase:'caducado',texto:'fecha de revisión errónea'};
- const resta=Math.floor((base+ttl*86400000-hoyUTC)/86400000);
+ const hoyDia=diaEspanaMs(ahora); /* el día de España, como cifras_vigentes en la base */
+ if(base>hoyDia)return {clase:'caducado',texto:'fecha de revisión errónea'};
+ const resta=Math.floor((base+ttl*86400000-hoyDia)/86400000);
  if(resta<0)return {clase:'caducado',texto:'cifras por actualizar'};
  /* Dicen hasta cuándo valen las cifras, en días enteros (LISTA-FINAL fila 14). */
  const texto=resta===0?'cifras válidas hasta hoy':'cifras válidas '+resta+(resta===1?' día más':' días más');
@@ -2515,7 +2545,7 @@ function estadoVigenciaLocal(o,ahora=new Date()){
 // confirma apertura. Mantener la semántica de validarDocumentacionOferta del
 // contrato compartido; las pruebas comparan ambos validadores sin añadir un bundle.
 function documentacionOfertaLocal(o,ahora=new Date()){
- const d=o&&o.documentacion,hoy=Number.isFinite(ahora.getTime())?ahora.toISOString().slice(0,10):'';
+ const d=o&&o.documentacion,hoy=hoyEspana(ahora)||'';
  const texto=(v,min=1,max=Infinity)=>typeof v==='string'&&v.trim().length>=min&&v.trim().length<=max;
  const fuente=v=>{try{const u=new URL(v);return typeof v==='string'&&u.protocol==='https:'&&!u.username&&!u.password}catch{return false}};
  const fecha=v=>fechaLocalValida(v)&&v<=hoy;
@@ -2760,8 +2790,8 @@ function transparenciaOferta(o){
    catálogo caducado no sale nada. La app copia esto en lib/recien-anadidas.js. */
 function altaOferta(o){const t=typeof TRANSPARENCIA_POR_SLUG!=='undefined'&&TRANSPARENCIA_POR_SLUG,e=t&&o&&typeof o.slug==='string'&&Object.hasOwn(t,o.slug)?t[o.slug]:null;
  return e&&fechaLocalValida(e.anadidaEl)?e.anadidaEl:''}
-function ofertaNueva(o,dias=14){const f=altaOferta(o),h=new Date();if(!f||catalogoSinCifrasLocal())return false;
- const d=Math.round((Date.UTC(h.getFullYear(),h.getMonth(),h.getDate())-Date.parse(f+'T00:00:00Z'))/86400000);return d>=0&&d<dias}
+function ofertaNueva(o,dias=14){const f=altaOferta(o);if(!f||catalogoSinCifrasLocal())return false;
+ const d=Math.round((diaEspanaMs()-Date.parse(f+'T00:00:00Z'))/86400000);return d>=0&&d<dias}
 function masNuevasPrimero(a,b){return altaOferta(b).localeCompare(altaOferta(a))||String(a.plataformaNombre||'').localeCompare(String(b.plataformaNombre||''),'es')||
  String(a.titulo||'').localeCompare(String(b.titulo||''),'es')}
 function catalogoSinCifrasLocal(){
@@ -3714,7 +3744,7 @@ function ofertaCatalogoRemota(e,fecha){
    La misma que la base (migración 41) y que rwadar-movil/lib/contrato-catalogo.js; va escrita como 21 donde se usa. */
 function fechaOfertaPublicaValida(fecha,fechaRadar){
  return fechaLocalValida(fecha)&&fechaLocalValida(fechaRadar)&&
-  fecha<=new Date().toISOString().slice(0,10)&&
+  fecha<=hoyEspana()&&
   Date.parse(fecha+'T00:00:00Z')<=Date.parse(fechaRadar+'T00:00:00Z')+7*86400000;
 }
 function validarRevisionCatalogo(revisiones){
@@ -3754,8 +3784,7 @@ function validarManifiestoCatalogoV2(plataformas,ofertas){
   throw new Error('V2: metadatos mezclados o ajenos al manifiesto');
  if(!Object.keys(esperadas).every(c=>ofertas.filter(o=>o.coleccion===c).length===esperadas[c]))
   throw new Error('V2: colección incompleta');
- const hoy=new Date(),edad=Math.floor((Date.UTC(hoy.getUTCFullYear(),hoy.getUTCMonth(),hoy.getUTCDate())-
-  Date.parse(fecha+'T00:00:00Z'))/86400000);
+ const edad=Math.floor((diaEspanaMs()-Date.parse(fecha+'T00:00:00Z'))/86400000);
  if(!Number.isFinite(edad)||edad<0)throw new Error('V2: lote fechado en el futuro');
  return fecha;
 }
@@ -3764,9 +3793,9 @@ function recordarManifiestoCatalogoV2(plataformas){
  MANIFIESTO_CATALOGO_V2_ACEPTADO={plataformas:p.plataformas_esperadas,ofertas:p.ofertas_esperadas,
   colecciones:{...p.colecciones_esperadas}};
 }
+/* Días enteros desde la fecha del lote, contados en el día de España (como la base y la app). */
 function edadLoteDias(fecha){
- const hoy=new Date();
- return Math.floor((Date.UTC(hoy.getUTCFullYear(),hoy.getUTCMonth(),hoy.getUTCDate())-Date.parse(fecha+'T00:00:00Z'))/86400000);
+ return Math.floor((diaEspanaMs()-Date.parse(fecha+'T00:00:00Z'))/86400000);
 }
 function validarLoteCatalogoRemotoV2(plataformas,ofertas){
  const fecha=validarManifiestoCatalogoV2(plataformas,ofertas);
@@ -3791,9 +3820,8 @@ function comprobarCatalogoEmbebido(){
   const fechas=new Set(P.map(p=>p.verificacionLocal&&p.verificacionLocal.verificadoEl));
   if(fechas.size!==1)throw new Error('fechas embebidas mezcladas');
   if([...fechas][0]!==fecha)throw new Error('fecha de revisión distinta del manifiesto');
-  const base=Date.parse(fecha+'T00:00:00Z'),hoy=new Date();
-  const hoyUTC=Date.UTC(hoy.getUTCFullYear(),hoy.getUTCMonth(),hoy.getUTCDate());
-  const edad=Math.floor((hoyUTC-base)/86400000);
+  const base=Date.parse(fecha+'T00:00:00Z');
+  const edad=Math.floor((diaEspanaMs()-base)/86400000);
   if(!fechaLocalValida(fecha)||!Number.isFinite(base)||edad<0)
    throw new Error('lote embebido fechado en el futuro');
   P.forEach(p=>validarVerificacionLocal(p.verificacionLocal,fecha));
@@ -4079,12 +4107,12 @@ function refrescarVigenciaOfertas(){
  }
  refrescarDetalleOfertaAbierto();
 }
-/* No basta con comprobar al descargar: una pestaña puede cruzar medianoche
-   o volver de suspensión sin que el catálogo remoto haya cambiado. */
+/* No basta con comprobar al descargar: una pestaña puede cruzar la medianoche
+   de España (cuando cambia el día del catálogo) o volver de suspensión sin
+   que el catálogo remoto haya cambiado. */
 function programarRevisionVigenciaOfertas(){
- const ahora=new Date(),siguienteDia=new Date(ahora);
- siguienteDia.setUTCHours(24,0,0,100);
- setTimeout(()=>{refrescarVigenciaOfertas();programarRevisionVigenciaOfertas()},siguienteDia-ahora);
+ const falta=msHastaCambioDeDiaEspana();
+ setTimeout(()=>{refrescarVigenciaOfertas();programarRevisionVigenciaOfertas()},(Number.isFinite(falta)&&falta>0?falta:3600000)+100);
 }
 programarRevisionVigenciaOfertas();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refrescarVigenciaOfertas()});

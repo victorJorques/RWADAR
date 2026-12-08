@@ -448,7 +448,27 @@ function descripcionBarras(res, idioma = 'es') {
    Las ofertas del catálogo con rentabilidad publicada y vigente: la misma
    regla que la vigencia de la web (estadoVigenciaLocal) y la app
    (transparencia.js): solo principales, revisión «actual» y dentro de su
-   plazo en días UTC. El orden es el del catálogo: nunca por rentabilidad. */
+   plazo, contado en días de España (Europe/Madrid), como en la base desde la
+   migración 45. El orden es el del catálogo: nunca por rentabilidad.
+   Este archivo se sirve entero en la web y no puede hacer require: lleva una
+   copia exacta del núcleo de lib/dia-espana.js (lo comprueba
+   rwadar-movil/tests/dia-espana.test.cjs). No editar la copia. */
+/* dia-espana:nucleo:ini */
+function ultimoDomingoEspanaUTC(anio, mes) {
+  const fin = new Date(Date.UTC(anio, mes + 1, 0));
+  return Date.UTC(anio, mes, fin.getUTCDate() - fin.getUTCDay(), 1);
+}
+function desfaseEspanaMs(ms) {
+  const anio = new Date(ms).getUTCFullYear();
+  return (ms >= ultimoDomingoEspanaUTC(anio, 2) && ms < ultimoDomingoEspanaUTC(anio, 9) ? 2 : 1) * 3600000;
+}
+/* El día de España ('AAAA-MM-DD') de un instante (Date, ms o texto ISO; sin
+   nada, ahora). null si el instante no es válido. */
+function hoyEspana(ahora) {
+  const ms = ahora == null ? Date.now() : new Date(ahora).getTime();
+  return Number.isFinite(ms) && Math.abs(ms) < 8.6e15 ? new Date(ms + desfaseEspanaMs(ms)).toISOString().slice(0, 10) : null;
+}
+/* dia-espana:nucleo:fin */
 function fechaIsoValida(s) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(s || '')) return false;
   const d = new Date(s + 'T00:00:00Z');
@@ -496,7 +516,7 @@ function vigente(o, ahora) {
   const ttl = Number(o.vigenciaDias), reloj = new Date(ahora);
   if (!Number.isInteger(ttl) || ttl < 1 || !Number.isFinite(reloj.getTime())) return false;
   const base = Date.parse(o.verificadaEl + 'T00:00:00Z');
-  const hoy = Date.UTC(reloj.getUTCFullYear(), reloj.getUTCMonth(), reloj.getUTCDate());
+  const hoy = Date.parse(hoyEspana(reloj) + 'T00:00:00Z');
   return base <= hoy && Math.floor((base + ttl * 86400000 - hoy) / 86400000) >= 0;
 }
 function ofertasConRentabilidad(ofertas, { ahora = new Date(), catalogoVigente = true } = {}) {
@@ -507,7 +527,7 @@ function ofertasConRentabilidad(ofertas, { ahora = new Date(), catalogoVigente =
     if (!vigente(o, ahora) || !o.rentabilidad) continue;
     const valor = leerPorcentajePublicado(o.rentabilidad.mostrada);
     const fecha = fechaRentabilidad(o);
-    if (valor == null || !fecha || fecha > new Date(ahora).toISOString().slice(0, 10)) continue;
+    if (valor == null || !fecha || fecha > hoyEspana(ahora)) continue;
     vistos.add(o.slug);
     const moneda = monedaOferta(o), extranjera = !!moneda && moneda !== 'EUR';
     lista.push({ slug: o.slug, nombre: nombreCorto(o.titulo), titulo: String(o.titulo), plataforma: String(o.plataformaNombre || ''),

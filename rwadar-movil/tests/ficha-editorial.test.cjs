@@ -74,7 +74,10 @@ test('una ficha que vence ya abierta oculta mínimos, costes y elegibilidad sin 
   const o = oferta([referencia('Entrada mínima','100 EUR'),referencia('Comisión','0,25 %'),
     referencia('Reembolso','2 días'),referencia('Acceso desde España','Sí')],{disponibleEs:true,vigenciaDias:1});
   const antes = structuredClone(o);
-  const s = resumenOferta(o,[],new Date('2026-10-23T00:00:00Z'));
+  // Revisada el 21/10 con un día de vigencia: vale hasta el 22/10 de España incluido. El 23/10 de España empieza a
+  // las 22:00 UTC del 22/10 (verano, UTC+2), no a las 00:00 UTC.
+  assert.equal(resumenOferta(o,[],new Date('2026-10-22T21:59:59Z')).vencida,false);
+  const s = resumenOferta(o,[],new Date('2026-10-22T22:00:00Z'));
   assert.equal(s.vencida,true);
   assert.equal(s.minimo.euros,undefined);
   assert.equal(s.accesoEspana.estado,'sin_comprobar');
@@ -118,7 +121,10 @@ test('reventa y próximas enseñan mínimo, acceso y salida documentados mientra
     assert.equal(s.accesoEspana.estado,'si');
     assert.equal(s.salida.texto,'Salida: Vendes a otro inversor en el mercado si hay comprador');
     assert.deepEqual(o,antes);
-    const vencida = resumenOferta(o,[],new Date('2026-10-29T00:00:00Z'));
+    // Revisada el 21/10 con 7 días: vale hasta el 28/10 de España incluido; el 29/10 empieza a las 23:00 UTC del 28/10
+    // (ya en horario de invierno: el plazo pasa por el cambio de hora del 25/10).
+    assert.equal(resumenOferta(o,[],new Date('2026-10-28T22:59:59Z')).vencida,false);
+    const vencida = resumenOferta(o,[],new Date('2026-10-28T23:00:00Z'));
     assert.equal(vencida.vencida,true);
     assert.equal(vencida.minimo.unidadDocumentada,undefined);
     assert.equal(vencida.accesoEspana.estado,'sin_comprobar');

@@ -18,6 +18,7 @@ function cargar(ruta, mocks = {}) {
   }).code;
   const salida = { exports: {} };
   new Function('module', 'exports', 'require', codigo)(salida, salida.exports, (d) => {
+    if (d === './dia-espana' || d === '../lib/dia-espana') return require('../lib/dia-espana'); // el día de España: el módulo de verdad (no tiene dependencias)
     if (Object.hasOwn(mocks, d)) return mocks[d];
     throw new Error(`Dependencia inesperada: ${d}`);
   });
@@ -46,6 +47,26 @@ function oferta(cambios = {}) {
 }
 const hoy = new Date(`${contenido.TRANSPARENCIA_REVISADA_EL}T12:00:00Z`);
 const r = (o, ahora = hoy) => resumenOferta(o, [], ahora);
+
+test('estadoVigencia cuenta los días en España (Europe/Madrid): el día empieza y acaba a las 00:00 de España', () => {
+  const o = { coleccion: 'principales', estadoRevision: 'actual', vigenciaDias: 1 };
+  // Verano (UTC+2): revisada el 09/07, vale el 09 y el 10 de julio de España.
+  const verano = { ...o, verificadaEl: '2026-07-09' };
+  assert.equal(t.estadoVigencia(verano, new Date('2026-07-08T21:59:59Z')).texto, 'fecha de revisión errónea');
+  assert.equal(t.estadoVigencia(verano, new Date('2026-07-08T22:00:00Z')).texto, 'cifras válidas 1 día más');
+  assert.equal(t.estadoVigencia(verano, new Date('2026-07-10T21:59:59Z')).texto, 'cifras válidas hasta hoy');
+  assert.deepEqual(t.estadoVigencia(verano, new Date('2026-07-10T22:00:00Z')), { caducado: true, texto: 'cifras por actualizar' });
+  // Invierno (UTC+1): «válida hasta el 10/12 incluido» deja de valer a las 00:00 de España del 11/12 (23:00 UTC).
+  const invierno = { ...o, verificadaEl: '2026-12-09' };
+  assert.equal(t.estadoVigencia(invierno, new Date('2026-12-08T22:59:59Z')).texto, 'fecha de revisión errónea');
+  assert.equal(t.estadoVigencia(invierno, new Date('2026-12-08T23:00:00Z')).caducado, false);
+  assert.equal(t.estadoVigencia(invierno, new Date('2026-12-10T22:59:59Z')).texto, 'cifras válidas hasta hoy');
+  assert.equal(t.estadoVigencia(invierno, new Date('2026-12-10T23:00:00Z')).caducado, true);
+  // El día del cambio de hora (29/03/2026, 23 horas): empieza a las 23:00 UTC del 28 y acaba a las 22:00 UTC del 29.
+  const cambio = { ...o, verificadaEl: '2026-03-28' };
+  assert.equal(t.estadoVigencia(cambio, new Date('2026-03-29T21:59:59Z')).caducado, false);
+  assert.equal(t.estadoVigencia(cambio, new Date('2026-03-29T22:00:00Z')).caducado, true);
+});
 
 test('una oferta documentada pasa las cinco comprobaciones y enseña sus puntos fuertes', () => {
   const o = oferta();

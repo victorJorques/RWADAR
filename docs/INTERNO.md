@@ -55,6 +55,18 @@ investigación». Procedimiento:
 [`tareas/CICLO-DIARIO-CATALOGO.md`](tareas/CICLO-DIARIO-CATALOGO.md) y la
 skill `investigacion-catalogo`.
 
+**El día del catálogo es el de España** (orden de Víctor del 08/12/2026). Lo
+que vale «hasta el día 10 incluido» deja de enseñar cifras a las 00:00 de
+España del 11, igual en la base, la web y la app; antes era a las 00:00 en hora
+universal (la 01:00 de España, las 02:00 en verano). El código está en la rama
+`claude/dia-espana-2026-12-08`: un solo ayudante
+(`rwadar-movil/lib/dia-espana.js`) para la web, la app y las herramientas, y la
+migración 45 (`rwadar-app/db/45_dia_espana.sql`) para la base. **La 45 no está
+aplicada todavía:** se aplica con el flujo «Vigencia del catálogo (base)»
+(`ensayo-45`, `aplicar-45`, `verificar-45`, palabra `VIGENCIA`) cuando Víctor
+lo ordene, y ese mismo día se publica la web y se envía la OTA. Pasos y
+cuidados: [`RUNBOOK.md`](RUNBOOK.md), «Catálogo».
+
 **En pausa:** opiniones y comunidad. **Desactivado:** publicidad, comisiones y
 cobros (hay una cuenta de AdMob con dos fichas de prueba, sin conectar a la
 app). **Sin publicar:** el vídeo promocional del 28/10, pendiente de valoración

@@ -14,6 +14,7 @@
    --------------------------------------------------------------------- */
 import { TRANSPARENCIA_POR_SLUG } from './transparencia-contenido';
 import { ofertaDestacada } from './destacadas';
+import { hoyEspana, diaEspanaMs } from './dia-espana';
 
 export const DIAS_RECIEN = 30;
 export const DIAS_NUEVA = 14;
@@ -38,9 +39,8 @@ export function fechaAlta(oferta, tabla = TRANSPARENCIA_POR_SLUG) {
    documentación ('actualizada'). A igual fecha, en ese orden. Con el catálogo
    caducado, o sin ninguna fecha válida, null. */
 export function fechaTarjeta(oferta, { ahora = new Date(), catalogoCaducado = false, tabla = TRANSPARENCIA_POR_SLUG } = {}) {
-  const h = new Date(ahora);
-  if (catalogoCaducado || !oferta || !Number.isFinite(h.getTime())) return null;
-  const hoy = h.toISOString().slice(0, 10);
+  const hoy = hoyEspana(ahora); // el día de España, como en la base
+  if (catalogoCaducado || !oferta || !hoy) return null;
   const valida = (f) => (fechaValida(f) && f <= hoy ? f : '');
   const candidatas = [['anadida', fechaAlta(oferta, tabla)],
     ['verificada', oferta.estadoRevision === 'actual' ? valida(oferta.verificadaEl) : ''],
@@ -50,11 +50,12 @@ export function fechaTarjeta(oferta, { ahora = new Date(), catalogoCaducado = fa
   return mejor;
 }
 
-/* Añadida hace menos de `dias` días, contados en el día del teléfono. */
+/* Añadida hace menos de `dias` días, contados en el día de España (hasta el
+   08/12/2026, en el día del teléfono). */
 export function esNueva(oferta, { ahora = new Date(), catalogoCaducado = false, dias = DIAS_NUEVA, tabla = TRANSPARENCIA_POR_SLUG } = {}) {
-  const f = fechaAlta(oferta, tabla), h = new Date(ahora);
-  if (!f || catalogoCaducado || !Number.isFinite(h.getTime())) return false;
-  const d = Math.round((Date.UTC(h.getFullYear(), h.getMonth(), h.getDate()) - Date.parse(`${f}T00:00:00Z`)) / 86400000);
+  const f = fechaAlta(oferta, tabla), hoy = diaEspanaMs(ahora);
+  if (!f || catalogoCaducado || !Number.isFinite(hoy)) return false;
+  const d = Math.round((hoy - Date.parse(`${f}T00:00:00Z`)) / 86400000);
   return d >= 0 && d < dias;
 }
 

@@ -19,6 +19,7 @@ function cargar(ruta, mocks = {}) {
   }).code;
   const salida = { exports: {} };
   new Function('module', 'exports', 'require', codigo)(salida, salida.exports, (d) => {
+    if (d === './dia-espana' || d === '../lib/dia-espana') return require('../lib/dia-espana'); // el día de España: el módulo de verdad (no tiene dependencias)
     if (Object.hasOwn(mocks, d)) return mocks[d];
     throw new Error(`Dependencia inesperada: ${d}`);
   });
@@ -71,7 +72,10 @@ test('Hausera, la primera hasta el 23/12/2026 aunque entren otras el mismo día 
     { slug: 'hausera', nombre: 'Hausera' }];
   assert.deepEqual(o.ordenarPlataformasMasNuevas(lista, tabla, new Date('2026-12-01T10:00:00Z')).map((p) => p.slug),
     ['hausera', 'alfa', 'binance', 'vieja']);
-  assert.deepEqual(o.ordenarPlataformasMasNuevas(lista, tabla, new Date('2026-12-23T22:00:00Z')).map((p) => p.slug)[0], 'hausera');
+  // «Hasta el 23/12» es el día de España: acaba a las 00:00 de España del 24/12 (las 23:00 UTC del 23/12).
+  assert.deepEqual(o.ordenarPlataformasMasNuevas(lista, tabla, new Date('2026-12-23T22:59:59Z')).map((p) => p.slug)[0], 'hausera');
+  assert.deepEqual(o.ordenarPlataformasMasNuevas(lista, tabla, new Date('2026-12-23T23:00:00Z')).map((p) => p.slug),
+    ['alfa', 'binance', 'hausera', 'vieja']);
   assert.deepEqual(o.ordenarPlataformasMasNuevas(lista, tabla, new Date('2026-12-24T08:00:00Z')).map((p) => p.slug),
     ['alfa', 'binance', 'hausera', 'vieja']);
   const web = fs.readFileSync(path.join(RAIZ, '..', 'rwadar-site', 'assets', 'rwadar-20260820.js'), 'utf8');

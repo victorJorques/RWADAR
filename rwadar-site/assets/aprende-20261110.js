@@ -76,16 +76,35 @@
        el…»). /aprende/ no carga el catálogo: rwadar-publicar.js escribe sus
        cifras en <main> (data-catalogo-ofertas, -minimos, -usd, -revisado y
        -hasta) al publicar. Como en Inicio, solo se enseñan mientras la
-       revisión siga vigente (hasta data-catalogo-hasta incluido, en UTC); sin
-       cifras o caducadas, las frases se esconden. */
+       revisión siga vigente (hasta data-catalogo-hasta incluido, en el día de
+       España —Europe/Madrid—, como la base, la app y el resto de la web); sin
+       cifras o caducadas, las frases se esconden. Copia exacta del núcleo de
+       rwadar-movil/lib/dia-espana.js (la comprueba
+       rwadar-movil/tests/dia-espana.test.cjs): no editar. */
+    /* dia-espana:nucleo:ini */
+    function ultimoDomingoEspanaUTC(anio, mes) {
+      const fin = new Date(Date.UTC(anio, mes + 1, 0));
+      return Date.UTC(anio, mes, fin.getUTCDate() - fin.getUTCDay(), 1);
+    }
+    function desfaseEspanaMs(ms) {
+      const anio = new Date(ms).getUTCFullYear();
+      return (ms >= ultimoDomingoEspanaUTC(anio, 2) && ms < ultimoDomingoEspanaUTC(anio, 9) ? 2 : 1) * 3600000;
+    }
+    /* El día de España ('AAAA-MM-DD') de un instante (Date, ms o texto ISO; sin
+       nada, ahora). null si el instante no es válido. */
+    function hoyEspana(ahora) {
+      const ms = ahora == null ? Date.now() : new Date(ahora).getTime();
+      return Number.isFinite(ms) && Math.abs(ms) < 8.6e15 ? new Date(ms + desfaseEspanaMs(ms)).toISOString().slice(0, 10) : null;
+    }
+    /* dia-espana:nucleo:fin */
     const fecha = iso => { const p = String(iso || '').split('-'); return p.length === 3 ? `${p[2]}/${p[1]}/${p[0]}` : ''; };
     const esFecha = iso => /^\d{4}-\d\d-\d\d$/.test(iso || '') && Number.isFinite(Date.parse(iso + 'T00:00:00Z'));
     const entero = v => (/^\d{1,4}$/.test(v || '') ? Number(v) : NaN);
     function cifras() {
       const d = raiz.dataset, ofertas = entero(d.catalogoOfertas), minimos = entero(d.catalogoMinimos), usd = entero(d.catalogoUsd);
-      const hoy = new Date(), hoyUTC = Date.UTC(hoy.getUTCFullYear(), hoy.getUTCMonth(), hoy.getUTCDate());
+      const hoy = hoyEspana();
       const vigente = esFecha(d.catalogoRevisado) && esFecha(d.catalogoHasta) && d.catalogoRevisado <= d.catalogoHasta &&
-        hoyUTC <= Date.parse(d.catalogoHasta + 'T00:00:00Z') && ofertas > 0;
+        hoy <= d.catalogoHasta && ofertas > 0;
       return { vigente, ofertas, minimos: minimos > 0 && minimos <= ofertas ? minimos : 0, usd: usd >= 0 && usd <= minimos ? usd : 0,
         revisado: fecha(d.catalogoRevisado), hasta: fecha(d.catalogoHasta) };
     }

@@ -16,6 +16,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const { hoyEspana } = require('./rwadar-movil/lib/dia-espana');
 
 const RAIZ = __dirname;
 const FUENTE = path.join(RAIZ, 'rwadar-noticias', 'noticias.json');
@@ -53,7 +54,8 @@ function texto(valor, donde, campo, max) {
   return limpio;
 }
 
-function cargarNoticias(hoy = new Date().toISOString().slice(0, 10)) {
+/* «hoy» es el día de España (Europe/Madrid), como en el catálogo: una noticia fechada hoy vale desde las 00:00 de España. */
+function cargarNoticias(hoy = hoyEspana()) {
   let datos;
   try { datos = JSON.parse(fs.readFileSync(FUENTE, 'utf8')); }
   catch (e) { falla('rwadar-noticias/noticias.json', `no se puede leer: ${e.message}`); }

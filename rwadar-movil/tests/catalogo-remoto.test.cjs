@@ -199,13 +199,14 @@ test('la copia sin conexión conserva su fecha real, sigue disponible al caducar
   assert.equal(e.mapa.has('rwadar.cache.radar'), true);
 });
 
-test('cada oferta caduca en UTC incluso dentro de un lote aún vigente y sin red', async () => {
+test('cada oferta caduca a las 00:00 de España (no de UTC) incluso dentro de un lote aún vigente y sin red', async () => {
   const lote = lotePrueba('2026-09-27');
-  const e = entorno({ cache: lote, ahora: new Date('2026-09-28T23:59:59Z') });
+  // Verano (UTC+2): el 28/09 de España acaba a las 21:59:59 UTC.
+  const e = entorno({ cache: lote, ahora: new Date('2026-09-28T21:59:59Z') });
   const original = structuredClone(lote);
   const ultimo = await e.lector.cargar({ soloCache: true });
   assert.ok(ultimo.ofertas.some(o => o.rentabilidad || o.precio));
-  e.estado.ahora = new Date('2026-09-29T00:00:00Z');
+  e.estado.ahora = new Date('2026-09-28T22:00:00Z');
   const despues = await e.lector.cargar({ soloCache: true });
   assert.equal(despues.plataformas.length, 26);
   assert.ok(despues.ofertas.every(o => !o.precio && !o.rentabilidad && !o.resumen &&
@@ -291,6 +292,26 @@ test('la copia corrupta, de otra versión o con revisión futura también falla 
   assert.equal((await e.lector.cargar({ soloCache: true })).plataformas.length, 0);
 });
 
+test('un lote fechado mañana en España no se acepta hasta las 00:00 de España (invierno y verano), ni en la app ni en el contrato compartido', () => {
+  // [fecha del lote, último instante en que aún es «futuro», primer instante en que ya vale]
+  for (const [fecha, antes, desde] of [
+    ['2026-09-28', '2026-09-27T21:59:59Z', '2026-09-27T22:00:00Z'], // verano: España va dos horas por delante de UTC
+    ['2026-12-11', '2026-12-10T22:59:59Z', '2026-12-10T23:00:00Z'], // invierno: una hora
+    ['2026-03-29', '2026-03-28T22:59:59Z', '2026-03-28T23:00:00Z'], // el día del cambio a verano empieza en invierno
+    ['2026-10-26', '2026-10-25T22:59:59Z', '2026-10-25T23:00:00Z'], // el día siguiente al de 25 horas
+  ]) {
+    // El lote de prueba es de septiembre: para las otras fechas se mueven todas sus fechas los mismos días.
+    const dias = Math.round((Date.parse(fecha) - Date.parse('2026-09-28')) / 864e5);
+    const lote = JSON.parse(JSON.stringify(lotePrueba('2026-09-28')).replace(/\b2026-09-\d{2}\b/g,
+      f => new Date(Date.parse(f) + dias * 864e5).toISOString().slice(0, 10)));
+    assert.equal(lote.ofertas[0].verificado_lote_el, fecha);
+    assert.throws(() => adaptarCatalogoV2(lote, new Date(antes)), undefined, `${fecha}: todavía no es ese día en España (${antes})`);
+    const r = adaptarCatalogoV2(lote, new Date(desde));
+    assert.equal(r.fecha, fecha); assert.equal(r.caducado, false, `${fecha}: vigente desde las 00:00 de España (${desde})`);
+    assert.equal(r.ofertas.length, 49);
+  }
+});
+
 test('un error de permisos o de vista conserva la copia guardada y avisa; un 503 también', async () => {
   for (const fallo of [401, 403, 404]) {
     const e = entorno({ fallo, cache: lotePrueba() });
@@ -371,7 +392,8 @@ test('un lote remoto completo y caducado se publica marcado, sin cifras vencidas
 });
 
 test('con el lote caducado se refresca una vez por cambio de día, por temporizador o al volver', () => {
-  let instante = Date.parse('2026-10-10T22:00:00Z'), temporizador, espera, reactivar, cambios = 0, limpia = false;
+  // Las 22:00 de España del 10/10 (verano, UTC+2): faltan dos horas para el cambio de día de España.
+  let instante = Date.parse('2026-10-10T20:00:00Z'), temporizador, espera, reactivar, cambios = 0, limpia = false;
   const detener = programarRevisionDiaria({ ahora: () => instante, alCambiarDia: () => { cambios += 1; },
     programar(fn, ms) { temporizador = fn; espera = ms; return 1; }, cancelar() {},
     appState: { addEventListener(tipo, fn) { assert.equal(tipo, 'change'); reactivar = fn;
@@ -379,7 +401,7 @@ test('con el lote caducado se refresca una vez por cambio de día, por temporiza
   assert.equal(espera, 2 * 3600 * 1000 + 100);
   reactivar('active');
   assert.equal(cambios, 0);
-  instante = Date.parse('2026-10-11T00:00:01Z');
+  instante = Date.parse('2026-10-10T22:00:01Z'); // las 00:00:01 de España del 11/10
   temporizador();
   assert.equal(cambios, 1);
   reactivar('active');
@@ -388,6 +410,14 @@ test('con el lote caducado se refresca una vez por cambio de día, por temporiza
   reactivar('active');
   assert.equal(cambios, 2);
   detener(); assert.equal(limpia, true);
+  // El temporizador espera hasta las 00:00 de España: en invierno son las 23:00 UTC; la noche del cambio de hora de
+  // octubre el día tiene 25 horas y la de marzo, 23.
+  const esperaDesde = (iso) => { let ms; programarRevisionDiaria({ ahora: () => Date.parse(iso), alCambiarDia() {},
+    programar(fn, t) { ms = t; return 1; }, cancelar() {}, appState: { addEventListener() { return { remove() {} }; } } })(); return ms; };
+  assert.equal(esperaDesde('2026-12-10T21:00:00Z'), 2 * 3600 * 1000 + 100, 'invierno: de las 22:00 de España a las 00:00');
+  assert.equal(esperaDesde('2026-12-10T23:00:00Z'), 24 * 3600 * 1000 + 100, 'a las 00:00 de España, un día entero');
+  assert.equal(esperaDesde('2026-10-24T22:00:00Z'), 25 * 3600 * 1000 + 100, 'el 25/10 dura 25 horas');
+  assert.equal(esperaDesde('2026-03-28T23:00:00Z'), 23 * 3600 * 1000 + 100, 'el 29/03 dura 23 horas');
 });
 
 test('la adaptación V2 no cambia fuentes, fechas, evidencia original ni pertenencia al radar', () => {
@@ -401,16 +431,25 @@ test('la adaptación V2 no cambia fuentes, fechas, evidencia original ni pertene
 });
 
 test('una app abierta o suspendida retira el catálogo completo al vencer sin consultar la red', () => {
-  for (const evento of ['temporizador', 'reactivacion']) {
-    let instante = Date.parse('2026-09-28T23:59:59Z'), temporizador, reactivar, retiradas = 0, limpia = false;
-    const detener = vigilarCaducidadCatalogo({ fecha: '2026-09-21', ahora: () => instante,
+  // El lote vale hasta su día 7 incluido y se retira a las 00:00 de España del día 8: las 22:00 UTC de la víspera en
+  // verano y las 23:00 UTC en invierno.
+  for (const [evento, fecha, ultimoSegundo, vence] of [
+    ['temporizador', '2026-09-21', '2026-09-28T21:59:59Z', '2026-09-28T22:00:00Z'],
+    ['reactivacion', '2026-09-21', '2026-09-28T21:59:59Z', '2026-09-28T22:00:00Z'],
+    ['temporizador', '2026-12-02', '2026-12-09T22:59:59Z', '2026-12-09T23:00:00Z'],
+    ['reactivacion', '2026-12-02', '2026-12-09T22:59:59Z', '2026-12-09T23:00:00Z'],
+    // El plazo pasa por el cambio de hora: del 23/10 (verano) al 31/10 a las 00:00 de España (ya invierno).
+    ['temporizador', '2026-10-23', '2026-10-30T22:59:59Z', '2026-10-30T23:00:00Z'],
+  ]) {
+    let instante = Date.parse(ultimoSegundo), temporizador, reactivar, retiradas = 0, limpia = false;
+    const detener = vigilarCaducidadCatalogo({ fecha, ahora: () => instante,
       alCaducar: () => { retiradas += 1; },
       programar(fn, ms) { assert.equal(ms, 1000); temporizador = fn; return 1; }, cancelar() {},
       appState: { addEventListener(tipo, fn) { assert.equal(tipo, 'change'); reactivar = fn;
         return { remove() { limpia = true; } }; } },
     });
     assert.equal(retiradas, 0);
-    instante = Date.parse('2026-09-29T00:00:00Z');
+    instante = Date.parse(vence);
     if (evento === 'temporizador') temporizador(); else reactivar('active');
     assert.equal(retiradas, 1);
     reactivar('active');
@@ -463,7 +502,7 @@ test('V2 conserva documentación secundaria pero elimina toda cifra actual en re
 test('la app abierta respeta también una revisión con un plazo menor de siete días', () => {
   let retirada = 0;
   const detener = vigilarCaducidadCatalogo({ fecha: '2026-09-27', vigenciaDias: 1,
-    ahora: () => Date.parse('2026-09-29T00:00:00Z'), alCaducar: () => { retirada++; },
+    ahora: () => Date.parse('2026-09-28T22:00:00Z'), alCaducar: () => { retirada++; }, // las 00:00 de España del 29/09
     cancelar() {}, programar() { assert.fail('No debe esperar al plazo de siete días'); },
     appState: { addEventListener() { return { remove() {} }; } },
   });

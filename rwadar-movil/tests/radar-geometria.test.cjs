@@ -15,6 +15,7 @@ function cargar(file,mocks,diagnostico={info(){}}) {
   new Function('module','exports','require','console',source)(module,module.exports,n=>{
     if(n==='./Idioma')return soporteIdioma(mocks.react,mocks['react-native']);
     if(n==='../lib/idioma')return require('../lib/idioma');
+    if (n === './dia-espana' || n === '../lib/dia-espana') return require('../lib/dia-espana'); // el día de España: el módulo de verdad (no tiene dependencias)
     assert.ok(Object.hasOwn(mocks,n),'Unexpected dependency: '+n); return mocks[n];
   },diagnostico);
   return module.exports;

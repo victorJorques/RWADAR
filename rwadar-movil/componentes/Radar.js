@@ -8,6 +8,7 @@ import Svg, {
 import { C, COLOR_CATEGORIA, T, F, R, UI, MOV } from '../lib/tema';
 import { etiquetaEstadoVerificacionLocal } from '../lib/verificacion-local';
 import { ALTA_PLATAFORMA_POR_SLUG } from '../lib/altas-plataformas-contenido';
+import { hoyEspana } from '../lib/dia-espana';
 
 /* ---------------------------------------------------------------------
    El radar de portada
@@ -278,8 +279,8 @@ export function puntosRadarVisibles(datos = [], { separacion = SEPARACION_RADAR,
   const lista = Array.isArray(datos) ? datos : [];
   const todos = puntosRadar(lista);
   if (separacionMinima(todos) >= separacion) return todos;
-  const hoy = ahora.toISOString().slice(0, 10);
-  const destacada = (p) => (p.slug === DESTACADA_RADAR.slug && hoy <= DESTACADA_RADAR.hasta ? 1 : 0);
+  const hoy = hoyEspana(ahora); // el día de España, como la oferta destacada
+  const destacada = (p) => (p.slug === DESTACADA_RADAR.slug && !!hoy && hoy <= DESTACADA_RADAR.hasta ? 1 : 0);
   const alta = (p) => ALTA_PLATAFORMA_POR_SLUG[p.slug] || '';
   const indice = new Map(lista.map((p, i) => [p, i]));
   const orden = lista.slice().sort((a, b) => (destacada(b) - destacada(a)) ||

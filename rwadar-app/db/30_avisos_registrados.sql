@@ -675,8 +675,9 @@ create trigger historial_solo_anadir
 -- `avisar_ofertas_nuevas` va antes que `fijar_publicacion_v2` en orden
 -- alfabético, así que todavía ve el puntero viejo. Compara los slug de la
 -- revisión V2 recién aprobada con los de la publicada. Sin puntero o sin
--- altas, no hace nada. Con altas, un anuncio por día (`ofertas:AAAA-MM-DD`),
--- retenido salvo `ofertas_automaticas`. NO reparte nada.
+-- altas, no hace nada. Con altas, un anuncio por día (`ofertas:AAAA-MM-DD`,
+-- el día de España desde el 08/12/2026: la migración 45 lleva este mismo
+-- cuerpo), retenido salvo `ofertas_automaticas`. NO reparte nada.
 create or replace function rwadar_novedades.avisar_ofertas_nuevas()
 returns trigger
 language plpgsql security definer set search_path = ''
@@ -719,7 +720,7 @@ begin
     insert into rwadar_novedades.anuncios
       (tipo, clave, estado, titulo, texto, enlace, revision_id, publicado_el)
     values ('ofertas',
-            'ofertas:' || to_char(current_date, 'YYYY-MM-DD'),
+            'ofertas:' || to_char((now() at time zone 'Europe/Madrid')::date, 'YYYY-MM-DD'),
             case when v_automaticas then 'publicado' else 'retenido' end,
             case when v_altas = 1 then '1 ficha nueva en el radar de RWAdar'
                  else v_altas::text || ' fichas nuevas en el radar de RWAdar' end,
