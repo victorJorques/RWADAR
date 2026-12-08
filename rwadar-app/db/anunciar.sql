@@ -14,9 +14,9 @@
 --                               (rwadar_novedades.publicar_anuncio).
 -- accion = encolar            → lo deja RETENIDO en la cola de avisos (clave
 --                               `cola:…`): no se ve ni se envía hasta que
---                               «Soltar avisos» (soltar_aviso.sql) lo publica,
---                               uno cada 2 horas (Víctor, 07/12/2026: «que cada
---                               2 horas salga una notificación»). Es lo normal;
+--                               el reloj de la base (44, rwadar_cola.soltar) lo
+--                               publica, uno cada 2 horas (Víctor, 07/12/2026:
+--                               «que cada 2 horas salga una notificación»). Es lo normal;
 --                               `anunciar` queda para lo que no puede esperar.
 --
 -- Las entradas llegan como variables de psql y se usan SOLO como literales
@@ -88,7 +88,7 @@ begin
       raise exception using errcode = '23505',
         message = 'ya existe un anuncio con esa clave: no se repite';
     end if;
-    raise notice 'Anuncio % en la cola (% por salir). Sale con «Soltar avisos», uno cada 2 horas.', v_id,
+    raise notice 'Anuncio % en la cola (% por salir). Sale a las 9, 11, 13, 15, 17, 19 o 21 h (uno cada 2 horas).', v_id,
       (select count(*) from rwadar_novedades.anuncios a
         where a.estado = 'retenido' and a.clave like 'cola:%');
   elsif e.accion = 'publicar-retenido' then

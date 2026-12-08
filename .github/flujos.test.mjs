@@ -30,7 +30,7 @@ test('todo flujo que usa SUPABASE_DB_URL exige TLS con PGSSLMODE=require para to
   const conBase = fs.readdirSync(FLUJOS).filter(n => /\.ya?ml$/.test(n))
     .filter(n => /secrets\.SUPABASE_DB_URL/.test(fs.readFileSync(path.join(FLUJOS, n), 'utf8'))).sort();
   assert.deepEqual(conBase, ['aplicar-catalogo.yml', 'avisar-novedad.yml', 'avisos-base.yml', 'copia-seguridad.yml',
-    'correo-lettermint.yml', 'dominio-correo.yml', 'medicion-base.yml', 'mercado-directo-base.yml', 'notificaciones-web.yml', 'numeros.yml', 'soltar-avisos.yml',
+    'correo-lettermint.yml', 'dominio-correo.yml', 'medicion-base.yml', 'mercado-directo-base.yml', 'notificaciones-web.yml', 'numeros.yml',
     'textos-radar-base.yml', 'vigencia-base.yml', 'vigilante.yml'],
     'si se añade un flujo con la base, que entre en esta regla');
   for (const n of conBase) {
@@ -571,9 +571,9 @@ test('avisos-base.yml: cada acción de la lista tiene su caso con un SQL que exi
   const casos = [...flujo.matchAll(/^ {12}([a-z0-9-]+)\)\s+SQL="([^"]+)";\s+CAMBIA=(si|no)/gm)].map(m => ({ accion: m[1], sql: m[2], cambia: m[3] }));
   assert.deepEqual(casos.map(c => c.accion).sort(), [...opciones].sort(), 'las mismas acciones en la lista y en «Comprobar la acción»');
   const D = 'rwadar-app/db';
-  const variables = Object.fromEntries([...flujo.matchAll(/^ {10}(V3[0-9])="\$D\/([^"]+)"$/gm)].map(m => [m[1], `${D}/${m[2]}`]));
+  const variables = Object.fromEntries([...flujo.matchAll(/^ {10}(V[0-9]{2})="\$D\/([^"]+)"$/gm)].map(m => [m[1], `${D}/${m[2]}`]));
   for (const c of casos) {
-    const ruta = c.sql.replace(/^\$D\//, D + '/').replace(/^\$(V3[0-9])$/, (_, v) => variables[v]);
+    const ruta = c.sql.replace(/^\$D\//, D + '/').replace(/^\$(V[0-9]{2})$/, (_, v) => variables[v]);
     assert.ok(fs.existsSync(path.join(raiz, ruta)), `${c.accion}: no existe ${ruta}`);
   }
   // Las de la 36 (notificaciones sin cuenta): aplicar, activar y apagar cambian la base; la prueba pide AVISOS sin copia.

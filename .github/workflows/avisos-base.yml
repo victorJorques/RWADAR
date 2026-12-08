@@ -4,7 +4,8 @@ name: Avisos a registrados (base)
 # la 31 (el correo sale por Lettermint), la 32 (notificaciones: push de Expo
 # con prioridad alta y notificaciones web), la 33 (las notificaciones web
 # salen desde Supabase), la 34 (el pie de los correos, sin el nombre del
-# titular), la 36 (notificaciones sin cuenta) y sus scripts, con las mismas
+# titular), la 36 (notificaciones sin cuenta), la 44 (cola de avisos: uno
+# cada 2 horas) y sus scripts, con las mismas
 # garantías que
 # «Aplicar catálogo»: solo desde main, copia cifrada de la base antes de
 # cambiar nada, cada SQL en su propia transacción y los verificadores al
@@ -12,7 +13,7 @@ name: Avisos a registrados (base)
 #
 # Cada acción que cambia la base necesita orden expresa de Víctor (AGENTS.md)
 # y escribir AVISOS en «confirmar». Los ensayos («ensayo-30», «ensayo-31»,
-# «ensayo-32», «ensayo-33», «ensayo-34», «ensayo-36»), las verificaciones y «diagnostico-30» no
+# «ensayo-32», «ensayo-33», «ensayo-34», «ensayo-36», «ensayo-44»), las verificaciones y «diagnostico-30» no
 # cambian nada: un ensayo aplica su migración y sus verificadores dentro de
 # una transacción que se deshace al final, para saber si entra en producción
 # antes de aplicarla.
@@ -54,6 +55,12 @@ name: Avisos a registrados (base)
 # de esas cuentas), así que no hace copia. Espera unos segundos a que pg_net
 # responda y solo enseña cuentas y códigos.
 #
+# Cola de avisos (migración 44, 08/12/2026): «aplicar-44» crea
+# rwadar_cola.soltar() y el reloj de la base rwadar-cola-avisos, que publica
+# el aviso más antiguo de la cola a las 9, 11, 13, 15, 17, 19 y 21 h de
+# España (orden de Víctor: «cada 2 horas le salte notificación a la gente»).
+# Sustituye al flujo «Soltar avisos» de GitHub, cuyo reloj llegaba tarde.
+#
 # Usa los secretos de la copia de seguridad: SUPABASE_DB_URL y COPIA_CLAVE;
 # y, solo en guardar-correo, LETTERMINT_API_TOKEN.
 # Contrato: docs/tareas/AVISOS-Y-ACADEMY-REGISTRO-2026-11-05.md.
@@ -92,6 +99,9 @@ on:
           - activar-sin-cuenta
           - apagar-sin-cuenta
           - prueba-sin-cuenta
+          - ensayo-44
+          - verificar-44
+          - aplicar-44
           - activar-casilla
           - activar-correo
           - activar-push
@@ -158,6 +168,7 @@ jobs:
           V33="$D/33_webpush_supabase_verificar.sql"
           V34="$D/34_pie_sin_nombre_verificar.sql"
           V36="$D/36_avisos_sin_cuenta_verificar.sql"
+          V44="$D/44_cola_avisos_verificar.sql"
           # VERIFICADORES: los que se pasan al final (o dentro del ensayo).
           ENSAYO=no
           VERIFICADORES="$V30"
@@ -193,6 +204,10 @@ jobs:
             # Envía (solo con 5 suscripciones sin cuenta o menos) pero no cambia
             # la base: sin copia, con AVISOS (abajo) y los verificadores al final.
             prueba-sin-cuenta)  SQL="$D/36_avisos_sin_cuenta_prueba.sql";       CAMBIA=no; VERIFICADORES="$V30 $V32 $V33 $V36" ;;
+            # Cola de avisos (44): uno cada 2 horas, con el reloj de la base.
+            ensayo-44)       SQL="$D/44_cola_avisos.sql";                       CAMBIA=no; ENSAYO=si; VERIFICADORES="$V30 $V44" ;;
+            verificar-44)    SQL="$V44";                                         CAMBIA=no; VERIFICADORES="$V30 $V44" ;;
+            aplicar-44)      SQL="$D/44_cola_avisos.sql";                       CAMBIA=si; VERIFICADORES="$V30 $V44" ;;
             activar-casilla) SQL="$D/30_avisos_registrados_activar_casilla.sql"; CAMBIA=si ;;
             activar-correo)  SQL="$D/30_avisos_registrados_activar_correo.sql";  CAMBIA=si; VERIFICADORES="$V30 $V31 $V34" ;;
             activar-push)    SQL="$D/30_avisos_registrados_activar_push.sql";    CAMBIA=si ;;
@@ -238,6 +253,8 @@ jobs:
             || { echo "Las dos copias de la 34 no coinciden"; exit 1; }
           cmp -s "$D/36_avisos_sin_cuenta.sql" rwadar-app/supabase/migrations/20261114180000_avisos_sin_cuenta.sql \
             || { echo "Las dos copias de la 36 no coinciden"; exit 1; }
+          cmp -s "$D/44_cola_avisos.sql" rwadar-app/supabase/migrations/20261208090000_cola_avisos.sql \
+            || { echo "Las dos copias de la 44 no coinciden"; exit 1; }
           { echo "SQL=$SQL"; echo "CAMBIA=$CAMBIA"; echo "ENSAYO=$ENSAYO"; echo "VERIFICADORES=$VERIFICADORES"; } >> "$GITHUB_ENV"
 
       - name: Instalar psql y pg_dump 17 (misma versión que Supabase)

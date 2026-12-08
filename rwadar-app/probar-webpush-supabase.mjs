@@ -868,7 +868,7 @@ const resultadoPrueba = async (p) => { await sesion(db); return (await una(db, '
   paso('avisos-base.yml añade ensayo-33, verificar-33, aplicar-33 y prueba-webpush tras rotar-vapid y conserva las demás (las de la 34 las mira probar-pie-sin-nombre.mjs y las de la 36, probar-avisos-sin-cuenta.mjs)',
     isDeepStrictEqual(opciones, ['ensayo-30', 'verificar-30', 'diagnostico-30', 'aplicar-30', 'ensayo-31', 'verificar-31', 'aplicar-31',
       'guardar-correo', 'ensayo-32', 'verificar-32', 'aplicar-32', 'crear-vapid', 'rotar-vapid', 'ensayo-33', 'verificar-33', 'aplicar-33',
-      'prueba-webpush', 'ensayo-34', 'verificar-34', 'aplicar-34', 'ensayo-36', 'verificar-36', 'aplicar-36', 'activar-sin-cuenta', 'apagar-sin-cuenta', 'prueba-sin-cuenta', 'activar-casilla', 'activar-correo', 'activar-push', 'apagar',
+      'prueba-webpush', 'ensayo-34', 'verificar-34', 'aplicar-34', 'ensayo-36', 'verificar-36', 'aplicar-36', 'activar-sin-cuenta', 'apagar-sin-cuenta', 'prueba-sin-cuenta', 'ensayo-44', 'verificar-44', 'aplicar-44', 'activar-casilla', 'activar-correo', 'activar-push', 'apagar',
       'apagar-casilla', 'hacer-admin']));
   paso('el flujo comprueba que las dos copias de la 33 son idénticas',
     BASE.includes('cmp -s "$D/33_webpush_supabase.sql" rwadar-app/supabase/migrations/20261112170000_webpush_supabase.sql'));
@@ -946,8 +946,8 @@ if (hayBash) {
 }
 {
   const trabajos = AVISAR.slice(AVISAR.indexOf('\njobs:\n') + 7).match(/^ {2}[a-z][a-z0-9-]*:$/gm) || [];
-  paso('«Avisar novedad» ya no lanza «Notificaciones web»: el anuncio y «despertar» (lanza «Soltar avisos», 07/12/2026), ningún uses: de otro flujo y SUPABASE_DB_URL solo en su paso de psql',
-    isDeepStrictEqual(trabajos, ['  avisar:', '  despertar:']) && !/notificaciones-web/.test(sinAlmohadillas(AVISAR))
+  paso('«Avisar novedad» ya no lanza «Notificaciones web»: un solo trabajo (el anuncio), ningún uses: de otro flujo y SUPABASE_DB_URL solo en su paso de psql',
+    isDeepStrictEqual(trabajos, ['  avisar:']) && !/notificaciones-web/.test(sinAlmohadillas(AVISAR))
     && !/^\s+uses: \.\//m.test(AVISAR) && (AVISAR.match(/secrets\.SUPABASE_DB_URL/g) || []).length === 1);
   const flujos = fs.readdirSync(path.join(raizRepo, '.github/workflows')).map((n) => [n, fs.readFileSync(path.join(raizRepo, '.github/workflows', n), 'utf8')]);
   paso('ningún flujo llama a «Notificaciones web» ni saca de la base los envíos de todos (webpush_pendientes)',

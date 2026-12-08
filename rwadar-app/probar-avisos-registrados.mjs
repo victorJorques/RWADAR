@@ -95,8 +95,8 @@ const SQL34 = leer('db/34_pie_sin_nombre.sql');
 const BASE = leer('../.github/workflows/avisos-base.yml');
 const FALLO_CERRADO = leer('db/fallo_cerrado.sql');
 const FLUJO = leer('../.github/workflows/avisar-novedad.yml');
-const SOLTAR = leer('db/soltar_aviso.sql');
-const FLUJO_SOLTAR = leer('../.github/workflows/soltar-avisos.yml');
+const COLA44 = leer('db/44_cola_avisos.sql');
+const VERIFICAR44 = leer('db/44_cola_avisos_verificar.sql');
 const PLANTILLA = leer('plantillas-auth/confirmar-alta.html');
 const PLANTILLA_RECUPERAR = leer('plantillas-auth/recuperar-acceso.html');
 
@@ -296,19 +296,12 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
     && /tipo:\n(?: {8}.*\n)*? {8}type: choice\n {8}options:\n {10}- novedad\n {10}- actualizacion\n/.test(FLUJO));
   // Desde la migración 33 las notificaciones web las manda Supabase: el flujo
   // ya no lanza «Notificaciones web» (GitHub no ve las suscripciones).
-  // 07/12/2026 (noche): un segundo trabajo, «despertar», solo al encolar y solo
-  // para lanzar «Soltar avisos» (el reloj de GitHub llegaba con horas de retraso).
-  const despertar = FLUJO.slice(FLUJO.indexOf('\n  despertar:\n'));
-  paso('dos trabajos: el anuncio (contents: read) y «despertar» (solo al encolar; actions: write, solo para lanzar soltar-avisos.yml); permissions: {} arriba',
-    isDeepStrictEqual(trabajos, ['  avisar:', '  despertar:']) && /^permissions: \{\}$/m.test(FLUJO)
-    && (FLUJO.match(/permissions:/g) || []).length === 3
+  paso('un solo trabajo (el anuncio; ya no lanza «Notificaciones web» ni otro flujo), permissions: {} y solo contents: read',
+    isDeepStrictEqual(trabajos, ['  avisar:']) && /^permissions: \{\}$/m.test(FLUJO)
+    && (FLUJO.match(/permissions:/g) || []).length === 2
     && (FLUJO.match(/^ {4}permissions:\n {6}contents: read\n/gm) || []).length === 1
     && !/notificaciones-web|^\s+uses: \.\//m.test(FLUJO.replace(/^\s*#.*$/gm, ''))
-    && (FLUJO.replace(/^\s*#.*$/gm, '').match(/write/g) || []).length === 1
-    && /^ {4}needs: avisar\n {4}if: inputs\.accion == 'encolar'\n(?: {4}.*\n)*? {4}permissions:\n {6}actions: write\n/m.test(despertar)
-    && !/secrets\.|uses:|checkout/.test(despertar)
-    && (despertar.match(/gh api /g) || []).length === 1
-    && /gh api -X POST "repos\/\$\{GITHUB_REPOSITORY\}\/actions\/workflows\/soltar-avisos\.yml\/dispatches" -f ref=main\n/.test(despertar));
+    && !/write/.test(FLUJO.replace(/^\s*#.*$/gm, '')));
   paso('sin npm ni node; instala solo psql como «Aplicar catálogo»',
     !runs.some((r) => /\b(npm|npx|node)\b/.test(r)) && !/setup-node/.test(FLUJO)
     && /apt-get install -y -qq postgresql-client-17/.test(FLUJO));
@@ -356,34 +349,11 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
   }
 }
 
-// Flujo «Soltar avisos» (Víctor, 07/12/2026: uno cada 2 horas): sigue vivo
-// mientras haya cola (el reloj de GitHub llegaba con horas de retraso), mira
-// cada 5 min, de día suelta, se relanza antes de las 6 h; el secreto solo en
-// psql y actions: write solo en el trabajo que se relanza.
-{
-  const runs = [...FLUJO_SOLTAR.matchAll(/^( +)run: \|\n((?:\1 {2}.*\n|\s*\n)*)/gm)].map((m) => m[2]);
-  const bucle = pasoDe(FLUJO_SOLTAR, 'Soltar la cola de uno en uno') || '';
-  const seguir = FLUJO_SOLTAR.slice(FLUJO_SOLTAR.indexOf('\n  seguir:\n'));
-  const sinComent = FLUJO_SOLTAR.replace(/^\s*#.*$/gm, '');
-  paso('«Soltar avisos»: reloj de respaldo (:07 y :37 de 07 a 21 UTC) o a mano, sin entradas',
-    /^on:\n {2}schedule:\n {4}- cron: '7,37 7-21 \* \* \*'\n {2}workflow_dispatch:\n\n/m.test(FLUJO_SOLTAR)
-    && !/inputs/.test(FLUJO_SOLTAR) && !/^ {2}(push|pull_request|workflow_run):/m.test(FLUJO_SOLTAR));
-  paso('«Soltar avisos»: permissions: {}; contents: read en el que suelta y actions: write solo en «seguir»; sin npm ni node; ningún ${{ }} dentro de run:',
-    /^permissions: \{\}$/m.test(FLUJO_SOLTAR) && (FLUJO_SOLTAR.match(/^ {4}permissions:\n {6}contents: read\n/gm) || []).length === 1
-    && (sinComent.match(/write/g) || []).length === 1 && /^ {4}permissions:\n {6}actions: write\n/m.test(seguir)
-    && !runs.some((r) => /\b(npm|npx|node)\b/.test(r)) && runs.every((r) => !r.includes('${{')));
-  paso('«Soltar avisos»: SUPABASE_DB_URL solo en el bucle, que corre soltar_aviso.sql con ahora vacío de 09 a 21 h en España',
-    (FLUJO_SOLTAR.match(/secrets\./g) || []).length === 1 && bucle.includes('secrets.SUPABASE_DB_URL')
-    && /psql "\$SUPABASE_DB_URL" -X -q -v ON_ERROR_STOP=1 -v ahora= \\\n\s+-f rwadar-app\/db\/soltar_aviso\.sql\n/.test(bucle)
-    && /hora=\$\(TZ=Europe\/Madrid date \+%-H\)\n\s+if \(\( hora >= 9 && hora < 22 \)\); then\n\s+psql/.test(bucle));
-  paso('«Soltar avisos»: termina con la cola vacía, mira cada 5 min y antes de las 6 h pide relanzarse; «seguir» solo lanza este flujo',
-    /if \[\[ "\$quedan" == "0" \]\]; then\n(?:.*\n){1,2}\s+echo "seguir=no" >> "\$GITHUB_OUTPUT"\n\s+exit 0/.test(bucle)
-    && /sleep 300\n/.test(bucle) && /fin=\$\(\( \$\(date \+%s\) \+ 340 \* 60 \)\)/.test(bucle)
-    && /timeout-minutes: 355/.test(FLUJO_SOLTAR)
-    && /^ {4}needs: soltar\n {4}if: needs\.soltar\.outputs\.seguir == 'si'\n/m.test(seguir)
-    && !/secrets\.|uses:/.test(seguir) && (seguir.match(/gh api /g) || []).length === 1
-    && /gh api -X POST "repos\/\$\{GITHUB_REPOSITORY\}\/actions\/workflows\/soltar-avisos\.yml\/dispatches" -f ref=main\n/.test(seguir));
-}
+// «Soltar avisos» de GitHub ya no existe (08/12/2026): su reloj llegaba con
+// 10-13 h de retraso. La cola la suelta el reloj de la base (migración 44).
+paso('ya no hay flujo «Soltar avisos» ni soltar_aviso.sql: la cola la suelta el reloj de la base (44)',
+  !fs.existsSync(path.join(raiz, '../.github/workflows/soltar-avisos.yml'))
+  && !fs.existsSync(path.join(raiz, 'db/soltar_aviso.sql')));
 
 // Flujo «Avisos a registrados (base)»: acciones de la 31 y guardar-correo.
 {
@@ -395,7 +365,7 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
       'aplicar-31', 'guardar-correo', 'ensayo-32', 'verificar-32', 'aplicar-32', 'crear-vapid', 'rotar-vapid',
       'ensayo-33', 'verificar-33', 'aplicar-33', 'prueba-webpush', 'ensayo-34', 'verificar-34', 'aplicar-34',
       'ensayo-36', 'verificar-36', 'aplicar-36', 'activar-sin-cuenta', 'apagar-sin-cuenta', 'prueba-sin-cuenta',
-      'activar-casilla', 'activar-correo', 'activar-push', 'apagar', 'apagar-casilla', 'hacer-admin'])
+      'ensayo-44', 'verificar-44', 'aplicar-44', 'activar-casilla', 'activar-correo', 'activar-push', 'apagar', 'apagar-casilla', 'hacer-admin'])
     && /^ {6}remitente:\n {8}description: .*\n {8}required: false\n {8}type: string$/m.test(BASE));
   const guardar = pasoDe(BASE, 'Guardar en Vault el token de Lettermint y el remitente') || '';
   paso('nunca ${{ … }} dentro de run:; el secreto LETTERMINT_API_TOKEN solo llega, por env:, al paso que guarda; ni set -x ni echo del token',
@@ -1561,16 +1531,43 @@ const correAnunciar = async (variables) => {
 }
 
 /* ---------------------------------------------------------------------
-   6 bis · Cola de avisos: encolar (anunciar.sql) y soltar_aviso.sql
-   (Víctor, 07/12/2026: «que cada 2 horas salga una notificación»)
+   6 bis · Cola de avisos: encolar (anunciar.sql) y el reloj de la base (44)
+   (Víctor, 07/12 y 08/12/2026: «cada 2 horas le salte notificación a la gente»)
    --------------------------------------------------------------------- */
+// Una hora de España (9, 10, 11…) de un día dado, en UTC, sea invierno o verano.
+const horaMadrid = (d) => Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hour: '2-digit', hourCycle: 'h23' }).format(d));
+const enMadrid = (dia, hora, minutos = 0) => {
+  for (const desfase of [1, 2]) {
+    const d = new Date(Date.UTC(dia.getUTCFullYear(), dia.getUTCMonth(), dia.getUTCDate(), hora - desfase, minutos));
+    if (horaMadrid(d) === hora) return d;
+  }
+  throw new Error(`sin hora ${hora} en España`);
+};
+{
+  // La migración 44 entra sobre la 30 (en PGlite, con el cron de prueba) y su verificador pasa.
+  await sesion(db);
+  const aplicar44 = await error(() => db.exec(COLA44));
+  const verificar44 = await error(() => db.exec(VERIFICAR44));
+  const reloj = await filas(db, "select jobname, schedule, command, active from cron.job where jobname = 'rwadar-cola-avisos' or command ilike '%rwadar_cola.%'");
+  paso('la 44 crea rwadar_cola.soltar() y un solo reloj rwadar-cola-avisos a cada hora en punto; su verificador pasa',
+    !aplicar44 && !verificar44 && reloj.length === 1 && reloj[0].schedule === '0 * * * *'
+    && reloj[0].command === 'select rwadar_cola.soltar()' && reloj[0].active);
+  const otraVez = await error(() => db.exec(COLA44));
+  paso('la 44 se puede repetir: sigue habiendo un solo reloj',
+    !otraVez && (await filas(db, "select 1 from cron.job where jobname = 'rwadar-cola-avisos'")).length === 1);
+  paso('el reloj de la cola no cuenta como reloj de envío de la 30 (no llama a rwadar_novedades.)',
+    !/rwadar_novedades\./.test(reloj[0].command));
+  await sesion(db, null, 'anon');
+  const anonimo = await error(() => db.query('select rwadar_cola.soltar()'));
+  await sesion(db, null, 'authenticated');
+  const cuenta = await error(() => db.query('select rwadar_cola.soltar()'));
+  paso('ni anon ni authenticated pueden llamar a rwadar_cola.soltar() (42501)',
+    anonimo?.code === '42501' && cuenta?.code === '42501');
+  if (anonimo || cuenta) await db.exec('rollback').catch(() => {});
+}
 const correSoltar = async (ahora) => {
   await sesion(db);
-  const avisos = [];
-  const e = await error(() => db.exec(conVariablesPsql(SOLTAR, { ahora: ahora ? ahora.toISOString() : '' }),
-    { onNotice: (n) => avisos.push(n.message) }));
-  if (e) await db.exec('rollback');
-  return { e, avisos };
+  try { return { e: null, r: (await una(db, 'select rwadar_cola.soltar($1) as r', [ahora])).r }; } catch (e) { return { e, r: '' }; }
 };
 {
   const enCola = async () => { await sesion(db); return filas(db, "select * from rwadar_novedades.anuncios where clave like 'cola:%' order by id"); };
@@ -1596,40 +1593,46 @@ const correSoltar = async (ahora) => {
   await sesion(db);
   await db.query(`insert into rwadar_novedades.anuncios (tipo, clave, estado, titulo, texto, enlace)
     values ('ofertas', 'ofertas:prueba-no-cola', 'retenido', '2 fichas nuevas en el radar de RWAdar', 'Texto fijo', 'https://rwadar.pages.dev/#emisiones')`);
-  // Horas fijas para no depender del reloj: mañana a las 12:00 en España (11:00 UTC en invierno, 10:00 en verano).
+  // Mañana, a horas fijas de España (vale en invierno y en verano).
   const manana = new Date(Date.now() + 24 * 3600 * 1000);
-  const mediodia = new Date(Date.UTC(manana.getUTCFullYear(), manana.getUTCMonth(), manana.getUTCDate(), 10, 30));
-  const noche = new Date(mediodia.getTime() + 13 * 3600 * 1000);
-  const publicados = async () => (await enCola()).filter((a) => a.estado === 'publicado').map((a) => a.titulo);
+  const a = (hora, minutos = 0) => enMadrid(manana, hora, minutos);
+  const publicados = async () => (await enCola()).filter((x) => x.estado === 'publicado').map((x) => x.titulo);
+  // Solo los de esta prueba: el resto del archivo cuenta los anuncios publicados.
+  const fijarUltimo = (d) => db.query("update rwadar_novedades.anuncios set publicado_el = $1 where estado = 'publicado' and clave like 'cola:%'", [d]);
 
-  const s0 = await correSoltar(noche);
-  paso('de noche en España no sale nada aunque haya cola', !s0.e && s0.avisos.some((a) => /De noche/.test(a)) && (await publicados()).length === 0);
-  const s1 = await correSoltar(mediodia);
-  paso('de día, con el último aviso hace más de 2 h, sale el más antiguo de la cola (y solo uno)',
-    !s1.e && isDeepStrictEqual(await publicados(), [textos[0][0]]) && s1.avisos.some((a) => /publicado desde la cola/.test(a)));
-  // El soltado sale con now(): lo ponemos 30 min antes del «mediodía» de la prueba.
-  await db.query("update rwadar_novedades.anuncios set publicado_el = $1 where clave like 'cola:%' and estado = 'publicado'",
-    [new Date(mediodia.getTime() - 30 * 60 * 1000)]);
-  const s2 = await correSoltar(mediodia);
-  const s3 = await correSoltar(new Date(mediodia.getTime() + 80 * 60 * 1000)); // 1 h 50 min después del último
-  paso('si el último salió hace menos de 1 h 55 min, espera (y dice a partir de qué hora sale el siguiente)',
-    !s2.e && !s3.e && s2.avisos.some((a) => /el siguiente, a partir de las/.test(a)) && (await publicados()).length === 1);
-  const s4 = await correSoltar(new Date(mediodia.getTime() + 90 * 60 * 1000)); // 2 h después del último
-  paso('pasadas 2 h sale el segundo, en orden de entrada',
-    !s4.e && isDeepStrictEqual(await publicados(), [textos[0][0], textos[1][0]]));
-  const s5 = await correSoltar(new Date(mediodia.getTime() + 3 * 24 * 3600 * 1000));
-  paso('un aviso que lleva más de 48 h en la cola ya no sale (sigue retenido y se avisa en el registro)',
-    !s5.e && s5.avisos.some((a) => /más de 48 h/.test(a)) && (await publicados()).length === 2);
+  const pares = [];
+  for (const h of [8, 10, 12, 22, 23, 0]) pares.push(await correSoltar(a(h)));
+  paso('fuera de las 9, 11, 13, 15, 17, 19 y 21 h de España no sale nada (ni a las 8, 10, 12, 22, 23 o 0 h)',
+    pares.every((x) => !x.e && /No es hora de aviso/.test(x.r)) && (await publicados()).length === 0);
+  const s1 = await correSoltar(a(9));
+  paso('a las 9:00, con el último aviso de hace días, sale el más antiguo de la cola (y solo uno)',
+    !s1.e && /publicado desde la cola/.test(s1.r) && isDeepStrictEqual(await publicados(), [textos[0][0]]));
+  await sesion(db);
+  await fijarUltimo(a(10, 30)); // un aviso urgente (anunciar) a las 10:30
+  const s2 = await correSoltar(a(11));
+  paso('si otro aviso salió hace menos de 1 h 55 min (un urgente a las 10:30), el turno de las 11:00 se salta',
+    !s2.e && /este turno se salta/.test(s2.r) && (await publicados()).length === 1);
+  await sesion(db);
+  await fijarUltimo(a(11));
+  const s3 = await correSoltar(a(13));
+  paso('a las 13:00, 2 h después del último, sale el segundo, en orden de entrada',
+    !s3.e && isDeepStrictEqual(await publicados(), [textos[0][0], textos[1][0]]));
+  await sesion(db);
+  await fijarUltimo(a(13));
+  const tresDias = new Date(a(15).getTime() + 3 * 24 * 3600 * 1000);
+  const s4 = await correSoltar(enMadrid(tresDias, 15));
+  paso('un aviso que lleva más de 48 h en la cola ya no sale (sigue retenido)',
+    !s4.e && /cola está vacía/.test(s4.r) && (await publicados()).length === 2);
   await sesion(db);
   paso('los retenidos de ofertas no son de la cola: siguen retenidos',
     (await una(db, "select estado from rwadar_novedades.anuncios where clave = 'ofertas:prueba-no-cola'")).estado === 'retenido');
-  await db.exec("update rwadar_novedades.anuncios set publicado_el = now() - interval '3 hours' where clave like 'cola:%' and estado = 'publicado'");
-  const vacia = async () => { await db.exec("delete from rwadar_novedades.anuncios where clave like 'cola:%' and estado = 'retenido'"); return correSoltar(mediodia); };
-  const s6 = await vacia();
-  paso('con la cola vacía no publica nada', !s6.e && s6.avisos.some((a) => /cola está vacía/.test(a)));
-  // Lo de esta prueba no sigue: el resto del archivo cuenta los anuncios.
+  await db.exec("delete from rwadar_novedades.anuncios where clave like 'cola:%' and estado = 'retenido'");
+  const s5 = await correSoltar(a(17));
+  paso('con la cola vacía no publica nada', !s5.e && /cola está vacía/.test(s5.r));
+  // Lo de esta prueba no sigue: el resto del archivo cuenta los anuncios y los relojes.
   await sesion(db);
-  await db.exec("delete from rwadar_novedades.anuncios where clave like 'cola:%' or clave = 'ofertas:prueba-no-cola'");
+  await db.exec(`delete from rwadar_novedades.anuncios where clave like 'cola:%' or clave = 'ofertas:prueba-no-cola';
+    select cron.unschedule('rwadar-cola-avisos'); drop schema rwadar_cola cascade;`);
 }
 
 /* =====================================================================

@@ -6,6 +6,26 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 8 de diciembre de 2026 (94) · Claude · Avisos: el reloj pasa a Supabase (migración 44), a las 9, 11, 13, 15, 17, 19 y 21 h
+
+- **Orden de Víctor (08/12):** «arregla lo del reloj y déjalo organizado lo más sencillo, limpio y profesional
+  posible», «quiero que cada 2 horas le salte notificación a la gente en el móvil», «Sí, pásalo a Supabase», y «que
+  parezca que estamos todo el día trabajando buscando ofertas y noticias, porque no todo sale a la vez».
+- **Migración 44** (`rwadar-app/db/44_cola_avisos.sql`, copia en `supabase/migrations/20261208090000_cola_avisos.sql`,
+  verificador `44_cola_avisos_verificar.sql`): esquema propio `rwadar_cola` con `soltar(p_ahora)` (security definer,
+  search_path vacío, cerrada a public, anon y authenticated) y el reloj de pg_cron `rwadar-cola-avisos` a cada hora en
+  punto. La función solo publica a las 9, 11, 13, 15, 17, 19 y 21 h de España, el más antiguo de la cola, si el último
+  anuncio salió hace 1 h 55 min o más y si lleva menos de 48 h en la cola. Al estar fuera de `rwadar_novedades`, los
+  scripts de encender, apagar y verificar de la 30 no lo cuentan ni lo quitan. Apagar:
+  `select cron.unschedule('rwadar-cola-avisos')`. Se aplica con «Avisos a registrados (base)»: `ensayo-44`,
+  `aplicar-44` y `verificar-44`.
+- **Fuera:** el flujo «Soltar avisos» de GitHub, `soltar_aviso.sql` y el trabajo `despertar` de «Avisar novedad»
+  (entrada 92): el reloj de GitHub llegaba con 10-13 h de retraso.
+- **Norma (CLAUDE.md, AGENTS.md y skills):** el documento de cada mañana se convierte en los avisos del día, uno por
+  cosa, con gancho y repartidos para que RWAdar se note activo de la mañana a la noche.
+- **Pruebas:** `probar-avisos-registrados.mjs` 291/291 (la 44 en PGlite: horas fijas, salto si hubo un urgente, 48 h,
+  repetible, sin permisos para anon/authenticated); `.github/*.test.mjs` 136/136; `npm test` exit 0.
+
 ## 8 de diciembre de 2026 (93) · Claude · App 1.4.3 PUBLICADA (orden de Víctor: «Publica.»)
 
 - **Publicada:** versión [v1.4.3](https://github.com/victorJorques/RWAdar-downloads/releases/tag/v1.4.3) en
