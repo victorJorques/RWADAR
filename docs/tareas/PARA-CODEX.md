@@ -6,6 +6,22 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 8 de diciembre de 2026 (92) · Claude · «Soltar avisos» ya no depende del reloj de GitHub
+
+- **Problema:** Víctor no vio las notificaciones cada 2 horas. El reloj de GitHub llegaba con 10-13 h de retraso en
+  este repositorio (vigilante 05:17 → 17:11 UTC; copia 02:43 → 12:07) y «Soltar avisos» no arrancó nunca solo; solo
+  salió el anuncio 49, lanzado a mano.
+- **Arreglo (PR #359):** «Avisar novedad» con `encolar` tiene un trabajo `despertar` (solo `actions: write`) que lanza
+  «Soltar avisos». Este sigue vivo mientras quede cola: cada 5 min, de 09 a 21 h en España, corre `soltar_aviso.sql`
+  (mismas reglas: 1 h 55 min desde el último, 48 h de cola); con la cola vacía termina; antes de las 6 h se relanza
+  (trabajo `seguir`). El reloj queda de respaldo. Sin cambios en Supabase.
+- **Norma (CLAUDE.md, AGENTS.md, skill):** del documento de la mañana que pasa Víctor (paquete de ChatGPT) salen todos
+  los avisos del día, uno por cosa (cada noticia, cada oferta que cambia, plataformas, gráfico).
+- **Cola a las 00:50 del 08/12 (España):** 11 avisos (50-60): los 4 del ciclo 2026-12-07.2, 4 encolados por otra
+  sesión por la tarde (radar, app, mapa, comparar plataformas) y 3 más del documento del 07/12 (DTCC, Reino Unido
+  2032, Hanwha). Salen 7 el 08/12 (09:00 a 21:00) y 4 el 09/12 por la mañana, todos dentro de sus 48 h.
+- **Por comprobar:** que el 08/12 hacia las 09:05 salga el anuncio 50 y la ejecución de «Soltar avisos» siga viva.
+
 ## 7 de diciembre de 2026 (91) · Claude · App 1.4.3: «Usar mi ubicación» en el mapa (cambio NATIVO, APK nuevo)
 
 - **Orden de Víctor:** «ya se ve bien en Android, ahora compila para el permiso de ubicación». Es el permiso expreso
