@@ -2,6 +2,9 @@
 
 // Contrato puro compartido por el importador, el sincronizador y la app móvil.
 // Sin Node, red, almacenamiento ni lectura del fixture; apto para Metro.
+// «Hoy» es el día de España (Europe/Madrid), como en la base desde la
+// migración 45: ver lib/dia-espana.js.
+const { hoyEspana } = require('./dia-espana');
 const CUENTA_PLATAFORMAS = 26;
 const CUENTA_OFERTAS = 28;
 const COLECCIONES_OFERTA = Object.freeze(['principales', 'secundario', 'en_camino']);
@@ -54,6 +57,9 @@ const asegurar = (condicion, mensaje) => {
 };
 const fechaIso = valor => valor instanceof Date
   ? valor.toISOString().slice(0, 10) : String(valor || '');
+// El día de ejecución: de un instante, su día de España; una fecha ya escrita
+// ('AAAA-MM-DD') se respeta tal cual.
+const diaDeHoy = valor => valor instanceof Date ? (hoyEspana(valor) || '') : String(valor || '');
 const diasEntre = (inicio, fin) => Math.floor(
   (Date.parse(`${fin}T00:00:00Z`) - Date.parse(`${inicio}T00:00:00Z`)) / 86400000,
 );
@@ -107,7 +113,7 @@ function validarDocumentacionOferta(documentacion, contexto, { hoy = new Date() 
   // Ausente en APK8 y en los lotes anteriores. Una sección presente se valida
   // por separado de las cifras comerciales y nunca amplía su vigencia.
   if (documentacion == null) return null;
-  const hoyIso = fechaIso(hoy);
+  const hoyIso = diaDeHoy(hoy);
   asegurar(esFecha(hoyIso), `${contexto}: fecha de ejecución inválida`);
   asegurar(typeof documentacion === 'object' && !Array.isArray(documentacion),
     `${contexto}: documentación inválida`);
@@ -195,7 +201,7 @@ function validarLotePublico(plataformas, ofertas, { hoy = new Date() } = {}) {
   asegurar(fechas.size === 1, 'el radar mezcla fechas de revisión');
   const [fecha] = fechas;
   asegurar(esFecha(fecha), 'la fecha del lote no es válida');
-  const hoyIso = fechaIso(hoy);
+  const hoyIso = diaDeHoy(hoy);
   asegurar(esFecha(hoyIso), 'la fecha de ejecución no es válida');
   const edad = diasEntre(fecha, hoyIso);
   asegurar(edad >= 0, 'la revisión está fechada en el futuro');
@@ -299,7 +305,7 @@ function validarLotePublicoV2(plataformas, ofertas, {
       COLECCIONES_OFERTA.every(c => fila.colecciones_esperadas[c] === manifiesto.coleccionesEsperadas[c]),
       'V2: metadatos de revisión ausentes, distintos o ajenos al manifiesto');
   }
-  const hoyIso = fechaIso(hoy);
+  const hoyIso = diaDeHoy(hoy);
   asegurar(esFecha(hoyIso), 'V2: fecha de ejecución inválida');
   const edad = diasEntre(fecha, hoyIso);
   const caducado = edad > vigencia;

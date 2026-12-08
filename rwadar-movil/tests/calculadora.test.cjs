@@ -388,6 +388,18 @@ test('25 · las ofertas con rentabilidad publicada y vigente, del catálogo: nom
   assert.match(c.notaOferta(brl, 'en'), /Brazilian reais \(BRL\), not euros/);
   // El catálogo caducado (o sin comprobar) no da ninguna: el bloque no sale.
   eq(c.ofertasConRentabilidad(lista, { ahora: new Date('2026-11-18T00:00:00Z') }), []);
+  // Los días son los de España: cada oferta deja de salir a las 00:00 de España del día siguiente al último válido
+  // (23:00 UTC de ese último día en invierno), no a las 00:00 UTC.
+  {
+    const una = lista.filter((o) => c.ofertasConRentabilidad([o], { ahora }).length === 1)[0];
+    const ultimo = new Date(Date.parse(una.verificadaEl + 'T00:00:00Z') + una.vigenciaDias * 864e5).toISOString().slice(0, 10);
+    eq(c.ofertasConRentabilidad([una], { ahora: new Date(ultimo + 'T22:59:59Z') }).length, 1, 'el último día de España aún sale');
+    eq(c.ofertasConRentabilidad([una], { ahora: new Date(ultimo + 'T23:00:00Z') }), [], 'a las 00:00 de España del día siguiente, no');
+    // Y no sale antes de su día: a las 22:59:59 UTC de la víspera en España aún es la víspera.
+    const vispera = new Date(Date.parse(una.verificadaEl + 'T00:00:00Z') - 864e5).toISOString().slice(0, 10);
+    eq(c.ofertasConRentabilidad([una], { ahora: new Date(vispera + 'T22:59:59Z') }), [], 'una revisión de mañana (en España) no cuenta');
+    eq(c.ofertasConRentabilidad([una], { ahora: new Date(vispera + 'T23:00:00Z') }).length, 1);
+  }
   eq(c.ofertasConRentabilidad(lista, { ahora, catalogoVigente: false }), []);
   eq(c.ofertasConRentabilidad(null, { ahora }), []);
   eq(c.ofertasConRentabilidad('x', { ahora }), []);

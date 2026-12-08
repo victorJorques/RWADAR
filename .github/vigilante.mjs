@@ -19,8 +19,9 @@
       los mismos que usa la web: verificado_lote_el y vigencia_lote_dias de la
       vista pública catalogo_plataformas_publicas_v2, leída por la pasarela
       pública de la web (/api/acceso/catalogo/…), sin clave ni cuenta. La web
-      lo da por caducado cuando la edad del lote en días (UTC) supera el plazo,
-      o sea, desde las 00:00 UTC del día fecha + plazo + 1.
+      lo da por caducado cuando la edad del lote en días de España
+      (Europe/Madrid, como la base y la app) supera el plazo, o sea, desde las
+      00:00 de España del día fecha + plazo + 1.
    6. security.txt no caduca en menos de 30 días.
    7. Ningún trabajo de pg_cron que terminó en «failed» en las últimas 48 h
       sigue fallando: si su última ejecución ya fue bien, se enseña como «ya
@@ -88,6 +89,34 @@ export const fechaES = ms => {
 export const fechaHoraES = ms => {
   const d = new Date(ms);
   return `${fechaES(ms)} a las ${DOS(d.getUTCHours())}:${DOS(d.getUTCMinutes())} UTC`;
+};
+
+/* El día del catálogo es el de España (Europe/Madrid), como en la base
+   (migración 45), la web y la app. El vigilante se descarga solo
+   (sparse-checkout), así que lleva una copia literal del núcleo de
+   rwadar-movil/lib/dia-espana.js; que sea idéntica y dé lo mismo lo comprueba
+   rwadar-movil/tests/dia-espana.test.cjs. */
+/* dia-espana:nucleo:ini */
+function ultimoDomingoEspanaUTC(anio, mes) {
+  const fin = new Date(Date.UTC(anio, mes + 1, 0));
+  return Date.UTC(anio, mes, fin.getUTCDate() - fin.getUTCDay(), 1);
+}
+function desfaseEspanaMs(ms) {
+  const anio = new Date(ms).getUTCFullYear();
+  return (ms >= ultimoDomingoEspanaUTC(anio, 2) && ms < ultimoDomingoEspanaUTC(anio, 9) ? 2 : 1) * 3600000;
+}
+/* El día de España ('AAAA-MM-DD') de un instante (Date, ms o texto ISO; sin
+   nada, ahora). null si el instante no es válido. */
+function hoyEspana(ahora) {
+  const ms = ahora == null ? Date.now() : new Date(ahora).getTime();
+  return Number.isFinite(ms) && Math.abs(ms) < 8.6e15 ? new Date(ms + desfaseEspanaMs(ms)).toISOString().slice(0, 10) : null;
+}
+/* dia-espana:nucleo:fin */
+/* Las 00:00 de España del día cuya medianoche UTC es «utc» (ms). */
+const medianocheEspana = utc => utc - desfaseEspanaMs(utc - HORA);
+export const fechaHoraEspana = (ms) => {
+  const d = new Date(ms + desfaseEspanaMs(ms));
+  return `${fechaES(d.getTime())} a las ${DOS(d.getUTCHours())}:${DOS(d.getUTCMinutes())} de España`;
 };
 
 /* Tapa lo que pudiera ser de un usuario o un secreto en un mensaje de error
@@ -240,7 +269,9 @@ async function comprobarVersionAndroid(pedir) {
 }
 
 /* Lo mismo que la web: todas las filas con la misma fecha y plazo, tantas como
-   dice el lote, plazo de 1 a 7 días y fecha que no esté en el futuro. */
+   dice el lote, plazo de 1 a 21 días y fecha que no esté en el futuro. Los días
+   son los de España: el lote caduca a las 00:00 de España del día fecha +
+   plazo + 1 (las 23:00 UTC de la víspera en invierno, las 22:00 en verano). */
 export function vigenciaCatalogo(filas, ahora) {
   if (!Array.isArray(filas) || !filas.length) return { error: 'la vista pública no devuelve ninguna fila' };
   const { verificado_lote_el: fecha, vigencia_lote_dias: plazo, plataformas_esperadas: esperadas } = filas[0] || {};
@@ -257,8 +288,8 @@ export function vigenciaCatalogo(filas, ahora) {
   if (!Number.isInteger(plazo) || plazo < 1 || plazo > 21) { // 21 desde el 01/12/2026 (migración 41)
     return { error: `el plazo de vigencia no es válido: ${taparDatos(JSON.stringify(plazo), 40)}` };
   }
-  if (base > ahora) return { error: `la fecha de revisión (${fechaES(base)}) está en el futuro` };
-  const caducaEl = base + (plazo + 1) * DIA;
+  if (fecha > hoyEspana(ahora)) return { error: `la fecha de revisión (${fechaES(base)}) está en el futuro` };
+  const caducaEl = medianocheEspana(base + (plazo + 1) * DIA);
   const restante = caducaEl - ahora;
   return { fecha: base, plazo, caducaEl, caducado: restante <= 0,
     horas: Math.floor(Math.abs(restante) / HORA) };
@@ -281,7 +312,7 @@ async function comprobarCatalogo(pedir, ahora) {
     return fallido(nombre, v.error, 'La web enseña la última copia completa con el aviso de revisión pendiente. ' +
       `${renovar}, o que mire por qué la vista pública no da un lote completo.`);
   }
-  const resumen = `revisión del ${fechaES(v.fecha)}, plazo ${v.plazo} días: caduca el ${fechaHoraES(v.caducaEl)}`;
+  const resumen = `revisión del ${fechaES(v.fecha)}, plazo ${v.plazo} días: caduca el ${fechaHoraEspana(v.caducaEl)}`;
   if (v.caducado) {
     return fallido(nombre, `ya caducó: ${resumen.replace('caduca el', 'caducó el')} (hace ${v.horas} h)`,
       'La web ya enseña el catálogo con el aviso «pendiente de renovar» y sin cifras. ' + `${renovar} cuanto antes.`);

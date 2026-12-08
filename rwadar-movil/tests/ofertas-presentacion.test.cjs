@@ -28,6 +28,7 @@ function modulo(ruta, mocks, contexto = {}) {
     if (dependencia === './avisos-cuenta') return require('../lib/avisos-cuenta');
     if (dependencia === './avisos-sin-cuenta') return require('../lib/avisos-sin-cuenta');
     if (dependencia === './novedades-rwadar') return require('../lib/novedades-rwadar');
+    if (dependencia === './dia-espana' || dependencia === '../lib/dia-espana') return require('../lib/dia-espana'); // el día de España: el módulo de verdad (no tiene dependencias)
     assert.ok(Object.hasOwn(mocks, dependencia), `Dependencia inesperada: ${dependencia}`);
     return mocks[dependencia];
   }, ...Object.values(contexto));

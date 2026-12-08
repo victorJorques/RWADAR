@@ -23,6 +23,7 @@ function cargarModulo(ruta, mocks = {}, contexto = {}) {
     if (nombre === './avisos-cuenta') return require('../lib/avisos-cuenta');
     if (nombre === './avisos-sin-cuenta') return require('../lib/avisos-sin-cuenta');
     if (nombre === './novedades-rwadar') return require('../lib/novedades-rwadar');
+    if (nombre === './dia-espana' || nombre === '../lib/dia-espana') return require('../lib/dia-espana'); // el día de España: el módulo de verdad (no tiene dependencias)
     assert.ok(Object.hasOwn(mocks, nombre), `Dependencia inesperada: ${nombre}`);
     return mocks[nombre];
   }, ...Object.values(contexto));
@@ -50,9 +51,18 @@ const oferta = {
   metricas: [{ etiqueta: 'Entrada', valor: 'Desde 1234 €' }],
   resumen: 'Precio en resumen 4455 €', avisos: [],
 };
-// El catálogo y las dos interfaces usan días UTC, también fuera de España.
-const ultimoDia = new Date('2026-09-22T23:59:59Z');
-const caducada = new Date('2026-09-23T00:00:00Z');
+// El catálogo y las dos interfaces usan días de España (Europe/Madrid), también fuera de España y sea cual sea la
+// zona del dispositivo: el 22/09 (verano, UTC+2) acaba a las 21:59:59 UTC y el 23/09 empieza a las 22:00:00 UTC.
+const ultimoDia = new Date('2026-09-22T21:59:59Z');
+const caducada = new Date('2026-09-22T22:00:00Z');
+// El día de España de la web (el núcleo de lib/dia-espana.js y sus dos funciones derivadas) va en el mismo archivo,
+// fuera de los fragmentos que cargan estas pruebas: se carga antes que ellos, tal cual.
+const DIA_ESPANA_WEB = (() => {
+  const codigo = fs.readFileSync(path.join(RAIZ, '..', 'rwadar-site', 'assets', 'rwadar-20260820.js'), 'utf8');
+  const inicio = codigo.indexOf('/* dia-espana:nucleo:ini */'), fin = codigo.indexOf('/* dia-espana:web:fin */', inicio);
+  assert.ok(inicio > 0 && fin > inicio, 'la web lleva su bloque del día de España');
+  return codigo.slice(inicio, fin);
+})();
 const centinelas = /97,13|9876|1234|4455/;
 
 function cargarWeb(ahora) {
@@ -91,6 +101,7 @@ function cargarWeb(ahora) {
     return respuesta.json();
   } } };
   vm.createContext(contexto);
+  vm.runInContext(DIA_ESPANA_WEB, contexto);
   vm.runInContext(codigo.slice(inicio, fin), contexto);
   return { contexto, dialogo };
 }
@@ -162,6 +173,28 @@ test('ambas superficies rechazan revisiones futuras, imposibles, sin TTL o con c
     assert.equal(movil.cifrasOfertaVigentes(dato, ultimoDia), false, JSON.stringify(cambio));
     assert.equal(contexto.estadoVigenciaLocal(dato).clase, 'caducado', JSON.stringify(cambio));
     assert.doesNotMatch(contexto.tarjetaOfertaLocal(dato), centinelas);
+  }
+});
+
+test('el día del catálogo es el de España: empieza y acaba a las 00:00 de España (23:00 UTC en invierno, 22:00 UTC en verano), también los días del cambio de hora, en web y móvil', () => {
+  // La oferta vale el día de su revisión y el siguiente (vigenciaDias: 1).
+  // [caso, fecha de la revisión, primer instante en que vale, último instante en que vale]
+  const casos = [
+    ['invierno', '2026-12-09', '2026-12-08T23:00:00Z', '2026-12-10T22:59:59Z'],
+    ['verano', '2026-07-09', '2026-07-08T22:00:00Z', '2026-07-10T21:59:59Z'],
+    ['acaba el día de 23 horas (29/03, empieza el horario de verano)', '2026-03-28', '2026-03-27T23:00:00Z', '2026-03-29T21:59:59Z'],
+    ['empieza el día de 23 horas', '2026-03-29', '2026-03-28T23:00:00Z', '2026-03-30T21:59:59Z'],
+    ['acaba el día de 25 horas (25/10, vuelve el horario de invierno)', '2026-10-24', '2026-10-23T22:00:00Z', '2026-10-25T22:59:59Z'],
+    ['empieza el día de 25 horas', '2026-10-25', '2026-10-24T22:00:00Z', '2026-10-26T22:59:59Z'],
+  ];
+  for (const [caso, verificadaEl, primero, ultimo] of casos) {
+    const dato = { ...oferta, verificadaEl, catalogo: true };
+    const unSegundo = (iso, signo) => new Date(Date.parse(iso) + signo * 1000);
+    for (const [ahora, vale] of [[unSegundo(primero, -1), false], [new Date(primero), true], [new Date(ultimo), true], [unSegundo(ultimo, 1), false]]) {
+      const donde = `${caso}, ${ahora.toISOString()}`;
+      assert.equal(movil.cifrasOfertaVigentes(dato, ahora), vale, `app: ${donde}`);
+      assert.equal(cargarWeb(ahora).contexto.estadoVigenciaLocal(dato).clase !== 'caducado', vale, `web: ${donde}`);
+    }
   }
 });
 

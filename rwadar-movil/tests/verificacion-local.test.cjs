@@ -18,6 +18,7 @@ function cargarVerificacionLocal() {
   }).code;
   const modulo = { exports: {} };
   new Function('module', 'exports', 'require', codigo)(modulo, modulo.exports, (nombre) => {
+    if (nombre === './dia-espana' || nombre === '../lib/dia-espana') return require('../lib/dia-espana'); // el día de España: el módulo de verdad (no tiene dependencias)
     assert.equal(nombre, './contrato-catalogo');
     return require('../lib/contrato-catalogo');
   });

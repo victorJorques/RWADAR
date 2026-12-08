@@ -15,6 +15,7 @@
 import { CRITERIOS_TRANSPARENCIA, TRANSPARENCIA_POR_SLUG } from './transparencia-contenido';
 import { detalleDisponibilidad, disponibilidadDe, estadoEnPais, nombrePais } from './disponibilidad-pais';
 import { obtenerPais } from './pais-usuario';
+import { diaEspanaMs } from './dia-espana';
 
 /* País de residencia (27/11/2026), como la web: lo que decía «España» lo dice el país
    elegido. Sin reglas por país y con España: la referencia «Acceso desde España». */
@@ -90,7 +91,8 @@ export function transparenciaOferta(oferta, tabla = TRANSPARENCIA_POR_SLUG) {
 }
 
 /* Igual que `estadoVigenciaLocal` de la web: lo que no es una principal
-   vigente cuenta como «caducado» a efectos de afirmar algo sobre hoy. */
+   vigente cuenta como «caducado» a efectos de afirmar algo sobre hoy.
+   «Hoy» es el día de España (lib/dia-espana.js), como en la base. */
 export function estadoVigencia(oferta, ahora = new Date()) {
   const o = oferta || {};
   if (o.coleccion != null && o.coleccion !== 'principales') {
@@ -103,7 +105,7 @@ export function estadoVigencia(oferta, ahora = new Date()) {
   const reloj = new Date(ahora);
   if (!fechaValida(o.verificadaEl) || !Number.isInteger(ttl) || ttl < 1 || !Number.isFinite(reloj.getTime()) ||
       (o.estadoRevision != null && o.estadoRevision !== 'actual')) return { caducado: true, texto: 'sin fecha de validez' };
-  const hoy = Date.UTC(reloj.getUTCFullYear(), reloj.getUTCMonth(), reloj.getUTCDate());
+  const hoy = diaEspanaMs(reloj);
   if (base > hoy) return { caducado: true, texto: 'fecha de revisión errónea' };
   const resta = Math.floor((base + ttl * 86400000 - hoy) / 86400000);
   if (resta < 0) return { caducado: true, texto: 'cifras por actualizar' };

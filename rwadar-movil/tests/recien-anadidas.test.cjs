@@ -19,6 +19,7 @@ function cargar(ruta, mocks = {}) {
   }).code;
   const salida = { exports: {} };
   new Function('module', 'exports', 'require', codigo)(salida, salida.exports, (d) => {
+    if (d === './dia-espana' || d === '../lib/dia-espana') return require('../lib/dia-espana'); // el día de España: el módulo de verdad (no tiene dependencias)
     if (Object.hasOwn(mocks, d)) return mocks[d];
     throw new Error(`Dependencia inesperada: ${d}`);
   });
@@ -28,7 +29,8 @@ function cargar(ruta, mocks = {}) {
 const contenido = cargar('lib/transparencia-contenido.js');
 const destacadas = cargar('lib/destacadas.js');
 const r = cargar('lib/recien-anadidas.js', { './transparencia-contenido': contenido, './destacadas': destacadas });
-const dia = (iso) => new Date(`${iso}T12:00:00`);
+// El mediodía UTC de un día: en España es ese mismo día (las 13:00 o las 14:00).
+const dia = (iso) => new Date(`${iso}T12:00:00Z`);
 const oferta = (slug, plataformaNombre = 'P', titulo = slug) => ({ slug, plataformaNombre, titulo });
 
 test('salen las altas de los últimos 30 días, de la más nueva a la más antigua y 6 como mucho', () => {
@@ -55,6 +57,38 @@ test('salen las altas de los últimos 30 días, de la más nueva a la más antig
   assert.deepEqual(r.ordenarMasNuevas(ofertas, tabla).slice(-2).map((o) => o.slug).sort(), ['j', 'k']);
 });
 
+test('los días se cuentan en España (Europe/Madrid), no en UTC ni en la zona del teléfono', () => {
+  const tabla = { a: { anadidaEl: '2026-11-21' }, v: { anadidaEl: '2026-07-01' } };
+  const a = oferta('a'), v = oferta('v');
+  // Invierno (UTC+1). Un alta del 21/11 no existe hasta las 00:00 de España del 21/11 (23:00 UTC del 20/11)…
+  assert.equal(r.esNueva(a, { ahora: new Date('2026-11-20T22:59:59Z'), tabla }), false);
+  assert.equal(r.esNueva(a, { ahora: new Date('2026-11-20T23:00:00Z'), tabla }), true);
+  // …es «nueva» 14 días (hasta el 04/12 de España incluido) y «reciente» 30 (hasta el 20/12 incluido).
+  assert.equal(r.esNueva(a, { ahora: new Date('2026-12-04T22:59:59Z'), tabla }), true);
+  assert.equal(r.esNueva(a, { ahora: new Date('2026-12-04T23:00:00Z'), tabla }), false);
+  assert.equal(r.recienAnadidas([a], { ahora: new Date('2026-12-20T22:59:59Z'), tabla }).length, 1);
+  assert.equal(r.recienAnadidas([a], { ahora: new Date('2026-12-20T23:00:00Z'), tabla }).length, 0);
+  // Verano (UTC+2): el día cambia a las 22:00 UTC.
+  assert.equal(r.esNueva(v, { ahora: new Date('2026-06-30T21:59:59Z'), tabla }), false);
+  assert.equal(r.esNueva(v, { ahora: new Date('2026-06-30T22:00:00Z'), tabla }), true);
+  assert.equal(r.esNueva(v, { ahora: new Date('2026-07-14T21:59:59Z'), tabla }), true);
+  assert.equal(r.esNueva(v, { ahora: new Date('2026-07-14T22:00:00Z'), tabla }), false);
+  // La fecha de la tarjeta sigue el mismo día: una revisión del 21/11 no se enseña hasta las 00:00 de España del 21/11.
+  const revisada = { slug: 'x', estadoRevision: 'actual', verificadaEl: '2026-11-21' };
+  assert.equal(r.fechaTarjeta(revisada, { ahora: new Date('2026-11-20T22:59:59Z'), tabla: {} }), null);
+  assert.deepEqual(r.fechaTarjeta(revisada, { ahora: new Date('2026-11-20T23:00:00Z'), tabla: {} }), { tipo: 'verificada', fecha: '2026-11-21' });
+});
+
+test('la oferta destacada lo es hasta su último día de España incluido: deja de serlo a las 00:00 de España del día siguiente', () => {
+  const { OFERTA_DESTACADA, ofertaDestacada } = destacadas;
+  const lista = [oferta('otra'), oferta(OFERTA_DESTACADA.slug)];
+  assert.equal(OFERTA_DESTACADA.hasta, '2026-12-23');
+  // Invierno: el 23/12 de España acaba a las 22:59:59 UTC (antes, la app la quitaba a las 00:00 UTC del 24/12).
+  assert.equal(ofertaDestacada(lista, { ahora: new Date('2026-12-23T22:59:59Z') })?.slug, OFERTA_DESTACADA.slug);
+  assert.equal(ofertaDestacada(lista, { ahora: new Date('2026-12-23T23:00:00Z') }), null);
+  assert.equal(ofertaDestacada(lista, { ahora: new Date('no es una fecha') }), null);
+});
+
 test('sin altas recientes o con el catálogo caducado, el carrusel no sale', () => {
   const tabla = { a: { anadidaEl: '2026-09-30' } };
   assert.deepEqual(r.recienAnadidas([oferta('a')], { ahora: dia('2026-11-04'), tabla }), []);
@@ -76,7 +110,7 @@ test('con el catálogo publicado, las altas recientes son las de transparencia.j
   const tabla = contenido.TRANSPARENCIA_POR_SLUG;
   const esperadas = EMI.filter((o) => o.coleccion === 'principales').filter((o) => {
     const f = tabla[o.slug]?.anadidaEl;
-    const d = f ? Math.round((Date.UTC(ahora.getFullYear(), ahora.getMonth(), ahora.getDate()) - Date.parse(`${f}T00:00:00Z`)) / 86400000) : -1;
+    const d = f ? Math.round((Date.parse(`${EMI[0].verificado_lote_el}T00:00:00Z`) - Date.parse(`${f}T00:00:00Z`)) / 86400000) : -1;
     return d >= 0 && d < 30;
   }).map((o) => [tabla[o.slug].anadidaEl, o.plataformaNombre, o.titulo, o.slug])
     .sort((a, b) => b[0].localeCompare(a[0]) || a[1].localeCompare(b[1], 'es') || a[2].localeCompare(b[2], 'es'))

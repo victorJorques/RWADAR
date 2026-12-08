@@ -2,6 +2,8 @@
 
 const { validarLotePublico, validarLotePublicoV2, MANIFIESTO_CATALOGO_V2, MAX_VIGENCIA_DIAS,
   LIMITES_CATALOGO_V2, esFecha } = require('./contrato-catalogo');
+// «Hoy» y la medianoche son los de España (Europe/Madrid), como en la base.
+const { hoyEspana, inicioDelDiaEspana, msHastaCambioDeDia, sumarDias } = require('./dia-espana');
 
 // Una sola entrada: nunca combinar el radar antiguo con ofertas de otra revisión.
 const CACHE_CATALOGO = 'rwadar.cache.catalogo.v2';
@@ -43,12 +45,12 @@ function adaptarFilas(lote, revision, ahora) {
       verificada_el: texto(p.verificada_el), verificacionLocal: p.verificacion_local,
     };
   });
-  const hoy = ahora.toISOString().slice(0, 10);
+  const hoy = hoyEspana(ahora);
   const ofertas = lote.ofertas.map(o => {
     const vence = new Date(Date.parse(`${o.verificada_el}T00:00:00Z`) +
       o.vigencia_dias * 86400000).toISOString().slice(0, 10);
     const coleccion = lote.version === 2 ? o.coleccion : 'principales';
-    const vigente = coleccion === 'principales' && o.estado_revision === 'actual' && hoy <= vence;
+    const vigente = coleccion === 'principales' && o.estado_revision === 'actual' && !!hoy && hoy <= vence;
     return {
       catalogo: true, revisionId: o.revision_id, slug: o.slug, tipo: o.tipo, coleccion,
       titulo: o.titulo, plataformaSlug: o.plataforma_slug,
@@ -173,12 +175,15 @@ function crearLectorCatalogo({ almacenamiento, clientePublico, ahora = () => new
 }
 
 // Invalida también una app que permanece abierta o vuelve de suspensión.
+// El lote vale desde las 00:00 de España de su fecha hasta las 00:00 de
+// España del día siguiente al último de su plazo (días de 23, 24 o 25 horas).
 function vigilarCaducidadCatalogo({ fecha, vigenciaDias = 7, alCaducar, appState,
   ahora = () => Date.now(), programar = setTimeout, cancelar = clearTimeout }) {
-  const inicio = esFecha(fecha) ? Date.parse(`${fecha}T00:00:00Z`) : NaN;
+  const inicio = esFecha(fecha) ? inicioDelDiaEspana(fecha).getTime() : NaN;
   const plazo = Number.isInteger(vigenciaDias) && vigenciaDias >= 1 && vigenciaDias <= MAX_VIGENCIA_DIAS
     ? vigenciaDias : NaN;
-  const vence = inicio + (plazo + 1) * 86400000;
+  const vence = Number.isFinite(inicio) && Number.isFinite(plazo)
+    ? inicioDelDiaEspana(sumarDias(fecha, plazo + 1)).getTime() : NaN;
   let temporizador, cerrada = false;
   const revisar = () => {
     cancelar(temporizador);
@@ -200,17 +205,17 @@ function vigilarCaducidadCatalogo({ fecha, vigenciaDias = 7, alCaducar, appState
 
 // Con el lote ya caducado no hay vencimiento que vigilar, pero las cifras de
 // cada oferta siguen venciendo en su propia fecha: se vuelve a cargar al
-// cambiar de día (medianoche UTC o al volver a la app otro día).
+// cambiar de día (medianoche de España o al volver a la app otro día).
 function programarRevisionDiaria({ alCambiarDia, appState, ahora = () => Date.now(),
   programar = setTimeout, cancelar = clearTimeout }) {
-  const dia = instante => new Date(instante).toISOString().slice(0, 10);
+  const dia = instante => hoyEspana(instante);
   let actual = dia(ahora()), temporizador, cerrada = false;
   const siguiente = () => {
     cancelar(temporizador);
     if (cerrada) return;
-    const instante = ahora();
-    const medianoche = Date.parse(`${dia(instante)}T00:00:00Z`) + 86400000;
-    temporizador = programar(revisar, medianoche - instante + 100);
+    const falta = msHastaCambioDeDia(ahora());
+    // Con un reloj ilegible se vuelve a mirar en una hora, sin bucles.
+    temporizador = programar(revisar, Number.isFinite(falta) ? falta + 100 : 3600000);
   };
   const revisar = () => {
     if (cerrada) return;

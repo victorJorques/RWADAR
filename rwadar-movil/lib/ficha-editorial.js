@@ -2,6 +2,26 @@
    cotizaciones, dependencias de Node ni datos añadidos por slug/proveedor. */
 (function publicarFichaEditorial(raiz) {
   'use strict';
+  /* «Hoy» es el día de España (Europe/Madrid), como en la base desde la
+     migración 45. Este archivo se sirve entero en la web y no puede hacer
+     require: lleva una copia exacta del núcleo de lib/dia-espana.js (lo
+     comprueba rwadar-movil/tests/dia-espana.test.cjs). No editar la copia. */
+  /* dia-espana:nucleo:ini */
+  function ultimoDomingoEspanaUTC(anio, mes) {
+    const fin = new Date(Date.UTC(anio, mes + 1, 0));
+    return Date.UTC(anio, mes, fin.getUTCDate() - fin.getUTCDay(), 1);
+  }
+  function desfaseEspanaMs(ms) {
+    const anio = new Date(ms).getUTCFullYear();
+    return (ms >= ultimoDomingoEspanaUTC(anio, 2) && ms < ultimoDomingoEspanaUTC(anio, 9) ? 2 : 1) * 3600000;
+  }
+  /* El día de España ('AAAA-MM-DD') de un instante (Date, ms o texto ISO; sin
+     nada, ahora). null si el instante no es válido. */
+  function hoyEspana(ahora) {
+    const ms = ahora == null ? Date.now() : new Date(ahora).getTime();
+    return Number.isFinite(ms) && Math.abs(ms) < 8.6e15 ? new Date(ms + desfaseEspanaMs(ms)).toISOString().slice(0, 10) : null;
+  }
+  /* dia-espana:nucleo:fin */
   const texto = valor => typeof valor === 'string' ? valor.trim() : '';
   const normal = valor => texto(valor).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   function fecha(valor, limite) {
@@ -93,7 +113,7 @@
   function resumenOferta(entrada, plataformas = [], ahora = new Date()) {
     const oferta = entrada && typeof entrada === 'object' ? entrada : {};
     const reloj = ahora === Date ? new Date() : new Date(ahora);
-    const hoy = Number.isFinite(reloj.getTime()) ? reloj.toISOString().slice(0,10) : null;
+    const hoy = hoyEspana(reloj);
     const referencias = hoy ? referenciasDe(oferta,hoy) : [];
     const revisadaEl = fecha(oferta.documentacion?.revisadaEl, hoy) || fecha(oferta.verificadaEl,hoy);
     const revisionCifras = fecha(oferta.verificadaEl,hoy);

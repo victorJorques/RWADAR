@@ -66,7 +66,7 @@ test('todo bien: siete comprobaciones correctas, sin cookies y la Academy pedida
   assert.deepEqual(fallidas(resultados), []);
   const texto = informe(resultados, AHORA);
   assert.match(texto, /7 correctas, 0 fallidas/);
-  assert.match(texto, /revisión del 05\/11\/2026, plazo 7 días: caduca el 13\/11\/2026 a las 00:00 UTC \(quedan 138 h\)/);
+  assert.match(texto, /revisión del 05\/11\/2026, plazo 7 días: caduca el 13\/11\/2026 a las 00:00 de España \(quedan 137 h\)/);
   assert.match(texto, /security\.txt .*caduca el 22\/08\/2027 \(quedan 287 días\)/);
   assert.match(texto, /versión 1\.4\.2 \(código 24\)/);
   for (const { opciones } of registro) {
@@ -207,32 +207,51 @@ test('version-android.json: la regla es la misma que la de la app', () => {
 });
 
 test('catálogo: avisa con menos de 48 h y falla si ya caducó', async () => {
-  const quedan30 = buscar(await correr({ ahora: Date.parse('2026-11-11T18:00:00Z') }), 'catálogo');
+  // El lote del 05/11 con 7 días caduca a las 00:00 de España del 13/11: las 23:00 UTC del 12/11 (invierno).
+  const quedan30 = buscar(await correr({ ahora: Date.parse('2026-11-11T17:00:00Z') }), 'catálogo');
   assert.equal(quedan30.ok, false);
-  assert.match(quedan30.detalle, /caduca el 13\/11\/2026 a las 00:00 UTC: quedan 30 h/);
+  assert.match(quedan30.detalle, /caduca el 13\/11\/2026 a las 00:00 de España: quedan 30 h/);
   assert.match(quedan30.queHacer, /haz la investigación/);
-  const justo48 = buscar(await correr({ ahora: Date.parse('2026-11-11T00:00:00Z') }), 'catálogo');
+  const justo48 = buscar(await correr({ ahora: Date.parse('2026-11-10T23:00:00Z') }), 'catálogo');
   assert.equal(justo48.ok, true, 'con 48 h justas todavía no avisa');
-  const caducado = buscar(await correr({ ahora: Date.parse('2026-11-14T06:00:00Z') }), 'catálogo');
+  const caducado = buscar(await correr({ ahora: Date.parse('2026-11-14T05:00:00Z') }), 'catálogo');
   assert.equal(caducado.ok, false);
-  assert.match(caducado.detalle, /ya caducó: revisión del 05\/11\/2026, plazo 7 días: caducó el 13\/11\/2026 a las 00:00 UTC \(hace 30 h\)/);
+  assert.match(caducado.detalle, /ya caducó: revisión del 05\/11\/2026, plazo 7 días: caducó el 13\/11\/2026 a las 00:00 de España \(hace 30 h\)/);
+  // El límite, al segundo: a las 22:59:59 UTC del 12/11 aún vale; a las 23:00:00 UTC (00:00 de España del 13/11), no.
+  assert.equal(vigenciaCatalogo(lote(3), Date.parse('2026-11-12T22:59:59Z')).caducado, false);
+  assert.equal(vigenciaCatalogo(lote(3), Date.parse('2026-11-12T23:00:00Z')).caducado, true);
+  // En verano España va dos horas por delante de UTC: el límite es a las 22:00 UTC.
+  const verano = lote(3, { verificado_lote_el: '2026-07-03' });
+  assert.equal(vigenciaCatalogo(verano, Date.parse('2026-07-10T21:59:59Z')).caducado, false);
+  assert.equal(vigenciaCatalogo(verano, Date.parse('2026-07-10T22:00:00Z')).caducado, true);
+  assert.equal(vigenciaCatalogo(verano, Date.parse('2026-07-10T21:00:00Z')).caducaEl, Date.parse('2026-07-10T22:00:00Z'));
+  // Y un lote fechado mañana en España no está «en el futuro» desde las 00:00 de España (antes, desde las 00:00 UTC).
+  assert.match(vigenciaCatalogo(lote(3, { verificado_lote_el: '2026-11-06' }), Date.parse('2026-11-05T22:59:59Z')).error, /está en el futuro/);
+  assert.equal(vigenciaCatalogo(lote(3, { verificado_lote_el: '2026-11-06' }), Date.parse('2026-11-05T23:00:00Z')).error, undefined);
   assert.match(caducado.queHacer, /pendiente de renovar/);
 });
 
 test('catálogo: caduca exactamente cuando la web lo da por caducado', () => {
-  // La misma cuenta que edadLoteDias() y CATALOGO_CADUCADO de rwadar-site/assets/rwadar-20260820.js.
+  // La misma cuenta que edadLoteDias() y CATALOGO_CADUCADO de rwadar-site/assets/rwadar-20260820.js: días de España
+  // (Europe/Madrid). Aquí el día de España sale de Intl, que es otra cuenta distinta de la del vigilante y la web.
+  const diaEspana = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
   const web = (fecha, plazo, ahora) => {
-    const hoy = new Date(ahora);
-    const edad = Math.floor((Date.UTC(hoy.getUTCFullYear(), hoy.getUTCMonth(), hoy.getUTCDate()) - Date.parse(fecha + 'T00:00:00Z')) / 86400000);
+    const edad = Math.floor((Date.parse(diaEspana.format(new Date(ahora)) + 'T00:00:00Z') - Date.parse(fecha + 'T00:00:00Z')) / 86400000);
     return edad > plazo;
   };
   const fuente = fs.readFileSync(path.join(raiz, 'rwadar-site/assets/rwadar-20260820.js'), 'utf8');
   assert.match(fuente, /CATALOGO_CADUCADO=edadLoteDias\(d\.fecha\)>d\.plataformas\[0\]\.vigencia_lote_dias/);
-  assert.match(fuente, /return Math\.floor\(\(Date\.UTC\(hoy\.getUTCFullYear\(\),hoy\.getUTCMonth\(\),hoy\.getUTCDate\(\)\)-Date\.parse\(fecha\+'T00:00:00Z'\)\)\/86400000\);/);
-  for (const plazo of [1, 3, 7]) {
-    for (let t = Date.parse('2026-11-05T00:00:00Z'); t < Date.parse('2026-11-15T00:00:00Z'); t += 30 * 60 * 1000) {
-      const v = vigenciaCatalogo(lote(3, { vigencia_lote_dias: plazo }), t);
-      assert.equal(v.caducado, web('2026-11-05', plazo, t), `${plazo} días, ${new Date(t).toISOString()}`);
+  assert.match(fuente, /function edadLoteDias\(fecha\)\{\n return Math\.floor\(\(diaEspanaMs\(\)-Date\.parse\(fecha\+'T00:00:00Z'\)\)\/86400000\);\n\}/);
+  assert.match(fuente, /function diaEspanaMs\(ahora\)\{const h=hoyEspana\(ahora\);return h\?Date\.parse\(h\+'T00:00:00Z'\):NaN\}/);
+  // Invierno, verano y las dos semanas de los cambios de hora de 2026 (29/03 y 25/10), cada media hora.
+  for (const fecha of ['2026-11-05', '2026-07-03', '2026-03-24', '2026-10-20']) {
+    const desde = Date.parse(fecha + 'T00:00:00Z') - 2 * 3600 * 1000;
+    for (const plazo of [1, 3, 7]) {
+      for (let t = desde; t < desde + 10 * 86400000; t += 30 * 60 * 1000) {
+        const v = vigenciaCatalogo(lote(3, { verificado_lote_el: fecha, vigencia_lote_dias: plazo }), t);
+        if (v.error) { assert.ok(diaEspana.format(new Date(t)) < fecha, `${fecha}: solo es futuro antes de las 00:00 de España (${new Date(t).toISOString()})`); continue; }
+        assert.equal(v.caducado, web(fecha, plazo, t), `${fecha}, ${plazo} días, ${new Date(t).toISOString()}`);
+      }
     }
   }
 });
