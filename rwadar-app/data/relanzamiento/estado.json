@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-07",
+  "actualizadoEl": "2026-12-08",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-07.2 (Bondea Laisvės 59 II a principales) y noticias del 07/12",
+  "nota": "Privacidad: «Usar mi ubicación» en la app de Android 1.4.3",
   "revisionAprobada": {
-    "commit": "1315a7f20714c33d86137e37a65abcdcb6cbdd01",
-    "contenidoSha256": "sha256:890d3ed38df113d32b4e473943c96e1c720e84517cc0bd3dbb15d30512cc1a8a",
+    "commit": "27255184c8c62815dca2a3889b75bdcbc7c27346",
+    "contenidoSha256": "sha256:472fbd5d5f4e2e65d0ec14c38c32e58d7a2d97ef04741f342d178202bc834f4a",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
