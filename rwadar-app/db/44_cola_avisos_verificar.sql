@@ -40,7 +40,11 @@ begin
           and lower(btrim(command)) = 'select rwadar_cola.soltar()') then
     raise exception '44: debe haber un solo reloj rwadar-cola-avisos, a cada hora en punto y encendido';
   end if;
-  raise notice 'RWAdar 44 OK: un aviso de la cola a las 9, 11, 13, 15, 17, 19 y 21 h de España.';
+  -- Las horas de la función instalada son las de hoy (10 a 22, cada 2 horas).
+  if position('(10, 12, 14, 16, 18, 20, 22)' in pg_get_functiondef('rwadar_cola.soltar(timestamptz)'::regprocedure)) = 0 then
+    raise exception '44: rwadar_cola.soltar no tiene las horas 10, 12, 14, 16, 18, 20 y 22 (aplicar-44)';
+  end if;
+  raise notice 'RWAdar 44 OK: un aviso de la cola a las 10, 12, 14, 16, 18, 20 y 22 h de España.';
 end
 $verificar$;
 

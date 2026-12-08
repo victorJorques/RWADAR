@@ -20,7 +20,7 @@
  * aviso y espera a que cada ejecución acabe en verde antes de lanzar la
  * siguiente (GitHub solo guarda una ejecución en espera por grupo: lanzarlas
  * seguidas perdería avisos). El reloj de la base (migración 44) los publica
- * uno cada 2 horas: a las 9, 11, 13, 15, 17, 19 y 21 h de España.
+ * uno cada 2 horas: a las 10, 12, 14, 16, 18, 20 y 22 h de España.
  */
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -58,7 +58,7 @@ export function comprobarAviso(a, i = 0) {
  * mío». GitHub y esta máquina van en UTC; la base decide con la hora de
  * España (migración 44). Aquí se calcula igual, para decir de antemano a qué
  * hora sale cada aviso y avisar si alguno caducaría (48 h) antes de salir. */
-export const HORAS_AVISO = Object.freeze([9, 11, 13, 15, 17, 19, 21]);
+export const HORAS_AVISO = Object.freeze([10, 12, 14, 16, 18, 20, 22]);
 export const CADUCA_HORAS = 48;
 const PARTES_ES = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hourCycle: 'h23',
   weekday: 'short', day: '2-digit', month: '2-digit', hour: '2-digit' });
@@ -146,7 +146,7 @@ async function main() {
     console.error('No se ha encolado nada.');
     process.exit(1);
   }
-  if (avisos.length > 7) console.log(`Ojo: ${avisos.length} avisos; caben 7 al día (09-22 h, uno cada 2 h): el resto sale mañana.`);
+  if (avisos.length > 7) console.log(`Ojo: ${avisos.length} avisos; caben 7 al día (de 10 a 22 h, uno cada 2 h): el resto sale mañana.`);
   // --cola N: cuántos avisos hay ya por salir (lo dice el último «Avisar
   // novedad»). Con eso se ve a qué hora de España saldría cada uno.
   const iCola = resto.indexOf('--cola');
@@ -166,7 +166,7 @@ async function main() {
   }
   let ultimo = null;
   for (const [i, a] of avisos.entries()) ultimo = await encolarUno(a, i);
-  console.log(`${avisos.length} aviso(s) en la cola. Salen uno cada 2 horas: a las 9, 11, 13, 15, 17, 19 y 21 h (España).`);
+  console.log(`${avisos.length} aviso(s) en la cola. Salen uno cada 2 horas: a las 10, 12, 14, 16, 18, 20 y 22 h (España).`);
   if (ultimo && turnoDelUltimo(new Date(), ultimo).caduca) {
     console.error(`OJO: hay ${ultimo} por salir y el último no llegaría a tiempo (caduca a las ${CADUCA_HORAS} h). Díselo a Víctor.`);
     process.exitCode = 3;

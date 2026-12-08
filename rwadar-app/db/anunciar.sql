@@ -88,7 +88,7 @@ begin
       raise exception using errcode = '23505',
         message = 'ya existe un anuncio con esa clave: no se repite';
     end if;
-    raise notice 'Anuncio % en la cola (% por salir). Sale a las 9, 11, 13, 15, 17, 19 o 21 h (uno cada 2 horas).', v_id,
+    raise notice 'Anuncio % en la cola (% por salir). Sale a las 10, 12, 14, 16, 18, 20 o 22 h (uno cada 2 horas).', v_id,
       (select count(*) from rwadar_novedades.anuncios a
         where a.estado = 'retenido' and a.clave like 'cola:%');
   elsif e.accion = 'publicar-retenido' then

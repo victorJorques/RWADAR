@@ -8,7 +8,7 @@ name: Avisar novedad
 #
 #   encolar            → lo deja en la cola, retenido: no se ve ni se envía
 #                        hasta que el reloj de la base (migración 44) lo
-#                        publica, a las 9, 11, 13, 15, 17, 19 o 21 h de España
+#                        publica, a las 10, 12, 14, 16, 18, 20 o 22 h de España
 #                        (Víctor, 07/12/2026). Es lo normal. Varios avisos:
 #                        uno por ejecución, esperando a que acabe la anterior
 #                        (rwadar-app/encolar-avisos.mjs lo hace solo).

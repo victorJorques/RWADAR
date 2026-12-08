@@ -6,7 +6,7 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
-## 8 de diciembre de 2026 (95) · Claude · Catálogo 2026-12-08, noticias del día y relojes con la hora de España
+## 8 de diciembre de 2026 (95) · Claude · Catálogo 2026-12-08, noticias del día, relojes con la hora de España y avisos de 10 a 22 h
 
 - **Orden de Víctor (08/12):** «Actualiza la app y la web de RWAdar… con la información del documento» (investigación
   internacional del 08/12) y una noticia que pegó él sobre la criptografía poscuántica. Después: «Acuérdate de
@@ -32,6 +32,20 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   ilustraciones generadas, `rwadar-site/assets/rwadar-20260820.js` y las páginas de la ficha se quitan después de
   aplicar (`generar.mjs`, `despues-de-aplicar.mjs`, `git rm` de las dos páginas). Si no, falla `generar.mjs
   --comprobar` o `probar-web.mjs`.
+- **Publicado:** PR #368 (catálogo, noticias y relojes) y #369 (después de aplicar y sello), CI en verde. «Aplicar
+  catálogo» en verde; «Publicar web» en revisión y en producción (https://rwadar.app: noticias del 08/12, revisión
+  `41fcbe34`, la ficha de Kioicho da 404, Cartagena 16 la primera; visto a 390 y 1366 px); «OTA Android» sobre la
+  1.4.3, publicada (cambian la transparencia y las ilustraciones). `npm test` en verde.
+- **Avisos:** a las 01:57 (España) había 12 en la cola; a las 12:43, 10: el reloj de la base soltó uno a las 9 y otro
+  a las 11. Encolados cinco (Bitcoin, catálogo, Broadridge, HKEX y Londres 2028): les toca del 09/12 a las 19 h al
+  10/12. El quinto (Londres 2028) caducaría minutos antes de su turno: se vuelve a encolar pasadas las 14:00 para que
+  salga el 10/12 a las 14 h (la primera copia queda retenida y ya no sale). **La cola está llena hasta el 10/12 a las
+  14 h**: lo que se encole el 09/12 sale desde el 10/12 a las 16 h.
+- **Horas de los avisos (orden de Víctor del 08/12, «Última noticia del día que se lanza a las 10… de la noche»;
+  eligió «10 a 22»):** el reloj de la base pasa a las **10, 12, 14, 16, 18, 20 y 22 h de España** (antes, de 9 a 21).
+  Cambiada la 44 en sus dos copias (se puede repetir: `ensayo-44`, `aplicar-44`, `verificar-44`), su verificador (ahora
+  comprueba las horas de la función instalada), `anunciar.sql`, `encolar-avisos.mjs`, las pruebas y los documentos
+  (CLAUDE.md, AGENTS.md, skills, LEEME, INTERNO). `probar-avisos-registrados.mjs` 291/291.
 - **Pendiente:** la plataforma Daiwa Securities del radar sigue citando la página de Kioicho (404): cambio del radar
   en la próxima entrega. CONDA devolo cierra el 10/12. Varias fichas valen hasta el 15–16/12. La cola de avisos va
   con día y medio de retraso: encolar pocos (5 o menos) hasta que baje.

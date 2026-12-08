@@ -138,8 +138,8 @@ nuevas, se avisa a los usuarios como en el paso 12 bis de `noticias-automaticas`
 (`noticias-auto.mjs aviso-usuarios`). Desde el 07/12/2026 los avisos del día no
 salen de golpe: se reparten en varios con gancho (plataformas, ofertas, cada
 noticia que lo merezca) y se encolan con `node rwadar-app/encolar-avisos.mjs
-avisos.json`; el reloj de la base (migración 44) publica uno a las 9, 11, 13,
-15, 17, 19 y 21 h de España. Del documento de la mañana salen todos: cada
+avisos.json`; el reloj de la base (migración 44) publica uno a las 10, 12,
+14, 16, 18, 20 y 22 h de España. Del documento de la mañana salen todos: cada
 noticia, cada oferta que cambia, las plataformas y el gráfico, cada uno con su
 gancho, para que RWAdar se note activo todo el día (lo que no cabe en los 7
 huecos del día, al día siguiente).

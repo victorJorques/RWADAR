@@ -304,8 +304,8 @@ por eso ya no se edita: cualquier cambio va en una migración nueva, como la
   notificación»).** «Avisar novedad» con `accion: encolar` (la de por omisión)
   deja el anuncio retenido con clave `cola:…`; el reloj de la base
   `rwadar-cola-avisos` (migración 44, `db/44_cola_avisos.sql`, función
-  `rwadar_cola.soltar()`) publica el más antiguo a las 9, 11, 13, 15, 17, 19 y
-  21 h de España, si el último anuncio salió hace 1 h 55 min o más y si lleva
+  `rwadar_cola.soltar()`) publica el más antiguo a las 10, 12, 14, 16, 18, 20 y
+  22 h de España, si el último anuncio salió hace 1 h 55 min o más y si lleva
   menos de 48 h en la cola. Varios avisos: `node rwadar-app/encolar-avisos.mjs
   avisos.json` (comprueba todos antes y los lanza de uno en uno). Se aplica
   con «Avisos a registrados (base)» (`ensayo-44`, `aplicar-44`,
