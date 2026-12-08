@@ -103,18 +103,26 @@ es una propuesta; su objetivo oficial es 2029).
   deja de usar la hora de España.
 - **`encolar-avisos.mjs`** dice ahora a qué hora de España le toca a cada aviso y avisa si alguno caducaría (48 h)
   antes de salir (`--ensayo --cola N` para verlo antes de lanzar).
-- **Pendiente de decidir**: el catálogo (base, web y app) cuenta el día en UTC, todos igual: el día cambia a la
-  1:00 de España en invierno y a las 2:00 en verano. Pasarlo a la hora de España toca funciones de la base y
-  necesita el permiso de Víctor.
+- **El día del catálogo, también en hora de España** (orden de Víctor de la tarde: «cámbialo, que sea a la misma
+  hora y así evitaremos problemas futuros»). Hasta hoy la base, la web y la app contaban el día en hora universal: el
+  catálogo cambiaba de día a la 1:00 de España en invierno y a las 2:00 en verano. Desde la migración 45 (aplicada el
+  08/12) cambia a las 00:00 de España en los tres sitios. La 45 solo cambia cómo se cuenta «hoy» en 4 vistas, 14
+  reglas de lectura y la clave del aviso de ofertas; no toca datos, columnas ni permisos.
 
 ## Pendiente
 
-- **Daiwa Securities (plataforma del radar)**: su ficha sigue enlazando la página de Kioicho, que desde hoy da 404,
-  y dice «su web anuncia el MUFG Realty Token… con solicitudes del 01/12 al 08/12/2026». Es un cambio del radar
-  (web, fuente y texto) que no cabía en esta entrega documental: va en la siguiente.
-
-- Varias fichas valen hasta el 15–16/12: hay que releerlas antes (objetivo, 15 días por delante).
-- CONDA devolo cierra el 10/12: retirarla o releerla ese día.
+- **Daiwa Securities (plataforma del radar)**: arreglado por la tarde lo que se ve primero (migración 46 de «Textos
+  del radar»): el enlace va a `https://www.daiwa.jp/products/securitytoken/` y la descripción ya no habla de Kioicho
+  («El 08/12/2026 su web decía que no tenía ninguna emisión abierta»). **Queda** el radar verificado de su ficha
+  (estado operativo, registro, acceso y alerta), que sigue citando como fuente la página de Kioicho (404) y diciendo
+  «su web anuncia el MUFG Realty Token… con solicitudes del 01/12 al 08/12/2026». El contrato del catálogo exige que
+  todas las fuentes del radar lleven la fecha del radar, así que cambiar una obliga a comprobar el radar entero: va lo
+  primero en el próximo ciclo.
+- **Fichas que vencen**: 19 el 16/12, 9 el 17/12, 2 el 18/12 y 4 el 19/12 (comprobadas entre el 26/11 y el 04/12).
+  Releerlas en el próximo ciclo (objetivo, 15 días por delante).
+- **CONDA devolo** cierra el 10/12 (leída el 08/12 a las 12:41 UTC: «2 Tage», 387.250 € de 500.000 €, 75 inversores).
+  Su tarjeta deja de enseñar cifras sola el 11/12 a las 00:00 de España; retirarla en el ciclo del 11/12. Su aviso
+  («…La campaña de devolo acaba el 10/12») está en la cola.
 
 ## Pruebas y publicación
 
@@ -127,11 +135,16 @@ es una propuesta; su objetivo oficial es 2029).
 
 ## Avisos
 
-La cola tenía 12 avisos esperando a la 01:57 (hora de España) del 08/12, así que los de este ciclo salen a partir
-del 09/12. Se encolan cinco, sin la palabra «hoy»: el diseño de firmas para Bitcoin, los cambios del catálogo
-(Kioicho y Bulgaria), el récord de Broadridge, el piloto de HKEX y la hoja de ruta británica. Les toca del 09/12 por
-la tarde al 10/12 a las 14 h (hora de España). El quinto caducaría minutos antes de su turno: se vuelve a encolar
-pasadas las 14:00 para que salga en ese turno.
+La cola tenía 12 avisos esperando a la 01:57 (hora de España) del 08/12 y los cinco de este ciclo habrían salido
+entre el 09/12 y el 10/12. Víctor lo cortó por la tarde: «empieza de los de hoy. Si los de ayer se pasaron, pues ya
+están pasados… Quita los de la cola y empieza a partir de hoy». Hecho: los 10 de ayer que aún esperaban (52 a 61) se
+retiraron con la acción nueva `vaciar-cola`, y los cinco de hoy salen hoy: Bitcoin a las 14 h (comprobado: salió a
+las 14:00:00), el catálogo (Kioicho y Bulgaria) a las 16 h, Broadridge a las 18 h, HKEX a las 20 h y Londres 2028 a
+las 22 h. El sexto (el plazo de CONDA devolo) sale el 09/12 a las 10 h si para entonces no hay avisos nuevos.
+
+**Regla que queda** (migración 44, aplicada de nuevo): cada día salen primero los avisos encolados ese día; lo que
+quedó de ayer solo puede salir a las 10 y a las 12 y solo si no hay nuevos; lo anterior no sale. `encolar-avisos.mjs`
+no deja encolar más de los turnos que quedan hoy más dos.
 
 Por la tarde, por orden de Víctor («Última noticia del día que se lanza a las 10… de la noche»), los avisos pasan a
 salir a las 10, 12, 14, 16, 18, 20 y 22 h de España (antes, de 9 a 21).

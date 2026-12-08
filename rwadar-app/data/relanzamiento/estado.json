@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-08 (revisión 41fcbe34): sale Kioicho, Spiko admite Bulgaria, Brickwise releída; noticias del 08/12",
+  "nota": "Web del 08/12/2026 (tarde): el día del catálogo es el de España (migración 45), Daiwa enlaza su página de valores tokenizados (46) y avisos «cada día lo de hoy»",
   "revisionAprobada": {
-    "commit": "5fbc66a36993cf8f240e8cdcba42219a78c26e9f",
-    "contenidoSha256": "sha256:b340ab274d1c66f3f20f670b8004a68742774d671a59750b25486cd927a99903",
+    "commit": "319b6632c340ae5fabbcd9506fe7d7e75d73b0c3",
+    "contenidoSha256": "sha256:06423adf218db5299f8738367d063eface93efb8bc8b771cbc4cbbd6f888b6c7",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

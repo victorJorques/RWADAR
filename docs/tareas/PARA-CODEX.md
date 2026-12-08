@@ -6,6 +6,65 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 8 de diciembre de 2026 (96) · Claude · Avisos «cada día lo de hoy», el día del catálogo en hora de España (45) y Daiwa (46)
+
+- **Órdenes de Víctor (08/12, por la tarde):** «empieza de los de hoy. Si los de ayer se pasaron, pues ya están
+  pasados… Quita los de la cola y empieza a partir de hoy. Hazlo bien… y que ya se quede bien»; «el día del catálogo
+  se queda en hora universal, no en la de España… Sí, eso cámbialo, que sea a la misma hora»; «el radar todavía cita
+  la página que ya no existe»; y, sobre CONDA y las fichas que vencen, «hazlo como tú consideres que es lo mejor… En
+  la app necesitamos seguir generando tráfico».
+- **Corrige la entrada 95:** el aviso de Londres 2028 **no** se volvió a encolar y la cola **no** va con retraso. Los
+  10 avisos de ayer que esperaban (52–61) se retiraron y los de hoy salen hoy.
+- **Avisos, regla que queda** (PR #371 y #372; migración 44 aplicada otra vez: `ensayo-44`, `aplicar-44`,
+  `verificar-44`):
+  - `rwadar_cola.soltar` publica primero lo encolado **hoy** (día de España). Si no hay nada de hoy, **solo a las 10 y
+    a las 12** puede salir lo que quedó de ayer; lo anterior no sale nunca. Ya no hay caducidad de 48 h.
+  - Acción nueva de «Avisar novedad»: `vaciar-cola` con el `id` del último aviso que se retira. No borra: cambia la
+    clave a `descartado:cola:…`.
+  - `encolar-avisos.mjs` no deja encolar más de los turnos que quedan hoy más dos, dice «hoy a las N h» o «mañana a
+    las 10/12 h, solo si no hay avisos nuevos», y para (código 3) si la cola real está más llena de lo que creía.
+    `--cola N` = los de hoy que ya esperan.
+  - Comprobado en producción: el 62 (Bitcoin) salió a las 14:00:00 de España. En cola: 63 (16 h), 64 (18 h), 65
+    (20 h), 66 (22 h) y 67 (CONDA devolo: 09/12 a las 10 h si no hay avisos nuevos antes; si los hay, entra en la
+    lista de mañana porque el plazo es del 10/12).
+  - `probar-avisos-registrados.mjs` 296/296.
+- **El día del catálogo es el de España** (PR #375; migración 45 **aplicada**: «Vigencia del catálogo (base)»,
+  `ensayo-45`, `aplicar-45` con `VIGENCIA` y copia `copia-antes-vigencia-4`, `verificar-45` → «RWAdar 45 OK: 4 vistas,
+  14 políticas y el anuncio de ofertas cuentan el día en España»):
+  - Base: `(now() at time zone 'Europe/Madrid')::date` en las 14 reglas de lectura (7 de V1 y 7 de V2), las 4 vistas y
+    la clave del aviso de ofertas. No toca datos, columnas, roles ni permisos, y se niega a aplicarse si la base
+    difiere en algo más que esa expresión.
+  - Web, app y herramientas: un solo módulo, `rwadar-movil/lib/dia-espana.js` (sin Intl). Su núcleo va copiado entre
+    marcas `dia-espana:nucleo` en `rwadar-site/assets/rwadar-20260820.js`, `aprende-20261110.js`, `ficha-editorial`,
+    `calculadora` y `.github/vigilante.mjs`; `rwadar-movil/tests/dia-espana.test.cjs` comprueba que son idénticas y
+    que dan lo mismo que Intl hora a hora de 2026 a 2030. **No editar las copias.**
+  - Motor de entregas: las entregas fechadas hasta el 08/12 se regeneran igual (con `current_date`); desde el 09/12 la
+    guarda del SQL cuenta el día en España y el inventario rechaza `current_date`. **Si un ciclo se monta a mano
+    copiando `preparar-entrega.mjs`/`comprobar-entrega.mjs` del 08/12, cambia `current_date` por
+    `(now() at time zone 'Europe/Madrid')::date` en la guarda.**
+  - `.github/relojes.test.mjs` falla si algo vuelve a contar el día del catálogo en UTC.
+  - Transición: un móvil con la app sin actualizar rechaza por «futuro», solo entre las 00:00 y la 01:00 de España,
+    un catálogo fechado ese mismo día (se queda con la copia que tenía). No aplicar catálogos en esa hora.
+  - Sin tocar a propósito: el mercado y las noticias («hoy/ayer» del aparato), `tokenizacion.js` (su propio
+    `horaEspana`), los `default current_date` de `01_schema.sql` y las migraciones históricas.
+  - Ya fallaba antes y no es de esto: `entrega/pglite.test.mjs` (no está en `npm test` ni en la CI) no arranca en un
+    clon superficial y, rehecho a mano, falla igual en `0b13971`.
+- **Daiwa** (PR #373 y #374; migración 46 de «Textos del radar» aplicada, copia `copia-antes-textos-radar-6`): web →
+  `https://www.daiwa.jp/products/securitytoken/`, y `aval` y `nota` sin Kioicho. Sincronizado (seed, CSV, catálogo
+  público, páginas en castellano e inglés). La CI pasa a **7 partes** de batería (`.github/partes-ci.mjs` y la matriz
+  de `ci.yml`).
+- **Publicado:** web en producción y OTA Android sobre la 1.4.3 (ver abajo el resultado). `npm test` en verde.
+- **LO PRIMERO DEL PRÓXIMO CICLO:**
+  1. **Radar verificado de Daiwa.** En `radar-canonico` su estado operativo («Su web anuncia el MUFG Realty Token…
+     con solicitudes del 01/12 al 08/12/2026»), registro, acceso y alerta citan la fuente `daiwa-mufg` (la página de
+     Kioicho, 404). Sustituirla por `https://www.daiwa.jp/products/securitytoken/` y reescribir el estado operativo.
+     `contrato-catalogo.js` exige que todas las fuentes del radar lleven la fecha del radar: hace falta comprobar el
+     radar entero (ciclo con `cambios-radar.json`, como el del 06/12), no una entrega documental.
+  2. **Fichas que vencen:** 19 el 16/12, 9 el 17/12, 2 el 18/12 y 4 el 19/12. Releerlas y re-fecharlas.
+  3. **CONDA devolo** cierra el 10/12: retirarla en el ciclo del 11/12 (su tarjeta oculta las cifras sola desde las
+     00:00 de España del 11/12).
+  4. Sigue pendiente: la foto de RWA.xyz sin importar y la anomalía de CoinGecko en cuarentena.
+
 ## 8 de diciembre de 2026 (95) · Claude · Catálogo 2026-12-08, noticias del día, relojes con la hora de España y avisos de 10 a 22 h
 
 - **Orden de Víctor (08/12):** «Actualiza la app y la web de RWAdar… con la información del documento» (investigación
