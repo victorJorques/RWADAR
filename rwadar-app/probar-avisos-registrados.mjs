@@ -1601,6 +1601,10 @@ const correSoltar = async (ahora) => {
   const publicados = async () => (await enCola()).filter((x) => x.estado === 'publicado').map((x) => x.titulo);
   // Solo los de esta prueba: el resto del archivo cuenta los anuncios publicados.
   const fijarUltimo = (d) => db.query("update rwadar_novedades.anuncios set publicado_el = $1 where estado = 'publicado' and clave like 'cola:%'", [d]);
+  // Cada día empieza con lo de ese día (día de España): los tres avisos entran «mañana» a las 9:00.
+  const entraEl = (d, donde = "clave like 'cola:%'") => db.query(`update rwadar_novedades.anuncios set creado_el = $1 where estado = 'retenido' and ${donde}`, [d]);
+  await sesion(db);
+  await entraEl(a(9));
 
   const pares = [];
   for (const h of [8, 9, 11, 13, 21, 23, 0]) pares.push(await correSoltar(a(h)));
@@ -1621,10 +1625,30 @@ const correSoltar = async (ahora) => {
     !s3.e && isDeepStrictEqual(await publicados(), [textos[0][0], textos[1][0]]));
   await sesion(db);
   await fijarUltimo(a(14));
-  const tresDias = new Date(a(16).getTime() + 3 * 24 * 3600 * 1000);
-  const s4 = await correSoltar(enMadrid(tresDias, 16));
-  paso('un aviso que lleva más de 48 h en la cola ya no sale (sigue retenido)',
+  // El tercero no cupo: es «lo que quedó de ayer» al día siguiente.
+  const otro = new Date(a(12).getTime() + 24 * 3600 * 1000);
+  const b = (hora) => enMadrid(otro, hora);
+  const s4 = await correSoltar(b(14));
+  paso('lo que quedó de ayer ya no sale desde las 14 h (Víctor, 08/12/2026: «si los de ayer se pasaron, ya están pasados»)',
     !s4.e && /cola está vacía/.test(s4.r) && (await publicados()).length === 2);
+  const delDia = await correAnunciar({ accion: 'encolar', titulo: 'Lo nuevo del día siguiente', texto: 'Míralo en RWAdar.' });
+  await sesion(db);
+  await entraEl(b(9), "titulo = 'Lo nuevo del día siguiente'");
+  const s4a = await correSoltar(b(10));
+  paso('una cola atrasada no retrasa lo de hoy: a las 10:00 sale primero el aviso del día, no el que quedó de ayer',
+    !delDia.e && !s4a.e && (await publicados()).at(-1) === 'Lo nuevo del día siguiente' && (await publicados()).length === 3);
+  await sesion(db);
+  await fijarUltimo(b(10));
+  const s4b = await correSoltar(b(12));
+  paso('sin nada de hoy esperando, a las 12:00 sale lo que quedó de ayer (solo a las 10 y a las 12)',
+    !s4b.e && /quedó de ayer/.test(s4b.r) && (await publicados()).includes(textos[2][0]) && (await publicados()).length === 4);
+  const viejo = await correAnunciar({ accion: 'encolar', titulo: 'Aviso de anteayer', texto: 'Míralo en RWAdar.' });
+  await sesion(db);
+  await entraEl(new Date(a(20).getTime() - 24 * 3600 * 1000), "titulo = 'Aviso de anteayer'");
+  await fijarUltimo(a(14));
+  const s4c = await correSoltar(b(10));
+  paso('un aviso de anteayer no sale nunca (sigue retenido)',
+    !viejo.e && !s4c.e && /cola está vacía/.test(s4c.r) && (await publicados()).length === 4);
   await sesion(db);
   paso('los retenidos de ofertas no son de la cola: siguen retenidos',
     (await una(db, "select estado from rwadar_novedades.anuncios where clave = 'ofertas:prueba-no-cola'")).estado === 'retenido');
@@ -1636,12 +1660,14 @@ const correSoltar = async (ahora) => {
   const vaciar = await correAnunciar({ accion: 'vaciar-cola', id: String(idsCola[1]) });
   await sesion(db);
   const trasVaciar = await filas(db, "select titulo, estado, clave from rwadar_novedades.anuncios where titulo like 'Aviso de %' order by id");
-  const s4b = await correSoltar(a(18));
+  await entraEl(a(9));
+  await fijarUltimo(a(14));
+  const s4d = await correSoltar(a(18));
   paso('vaciar-cola retira de la cola los avisos hasta ese id (siguen guardados y retenidos, sin borrarse) y el reloj saca el siguiente',
     malId.e?.code === '22023' && !vaciar.e && vaciar.avisos.some((x) => /2 aviso\(s\) retirado\(s\) de la cola .* Quedan 1 por salir/.test(x))
     && trasVaciar.length === 3 && trasVaciar.every((x) => x.estado === 'retenido')
     && isDeepStrictEqual(trasVaciar.map((x) => x.clave.split(':')[0]), ['descartado', 'descartado', 'cola'])
-    && !s4b.e && (await publicados()).at(-1) === 'Aviso de hoy');
+    && !s4d.e && (await publicados()).at(-1) === 'Aviso de hoy');
   const otraVez = await correAnunciar({ accion: 'encolar', titulo: 'Aviso de ayer uno', texto: 'Míralo en RWAdar.' });
   paso('un aviso retirado se puede volver a encolar', !otraVez.e);
   await sesion(db);

@@ -14,8 +14,14 @@
 -- día salían a las 9, 11, 13, 15, 17, 19 y 21), si:
 --   · el último anuncio publicado (de cualquier tipo) salió hace 1 h 55 min
 --     o más (un aviso urgente con `anunciar` corre el turno al siguiente);
---   · el aviso entró en la cola hace menos de 48 h (uno más viejo ya no es
---     «lo de hoy»: se queda retenido).
+--   · el aviso es DE HOY (entró en la cola hoy, día de España). Cada día
+--     empieza con lo de ese día (Víctor, 08/12/2026: «si los de ayer se
+--     pasaron, pues ya están pasados… empieza a partir de hoy»): una cola
+--     atrasada ya no retrasa las noticias del día. Lo que no cupo ayer solo
+--     puede salir a las 10 y a las 12, y solo mientras no haya nada de hoy
+--     esperando; desde las 14 h, lo de ayer ya no sale (se queda retenido).
+--     Hasta el 08/12 valía cualquier aviso con menos de 48 h y la cola llegó
+--     a ir con día y medio de retraso.
 -- Publicar es lo mismo que «publicar-retenido» (publicar_anuncio): la app
 -- lo ve al momento y el push, la web y el correo salen con procesar(), el
 -- reloj de envío de la 30 (cada 5 min). Los retenidos de ofertas
@@ -56,6 +62,7 @@ as $funcion$
 declare
   v_ahora timestamptz := coalesce(p_ahora, now());
   v_hora integer := extract(hour from v_ahora at time zone 'Europe/Madrid')::integer;
+  v_hoy date := (v_ahora at time zone 'Europe/Madrid')::date;
   v_ultimo timestamptz;
   v_id bigint;
 begin
@@ -74,20 +81,37 @@ begin
                   to_char(v_ultimo at time zone 'Europe/Madrid', 'HH24:MI'));
   end if;
 
+  -- Primero lo de hoy (día de España), en el orden en que entró.
   select a.id into v_id
     from rwadar_novedades.anuncios a
    where a.estado = 'retenido' and a.clave like 'cola:%'
      and a.tipo in ('novedad', 'actualizacion')
-     and a.creado_el >= v_ahora - interval '48 hours'
+     and (a.creado_el at time zone 'Europe/Madrid')::date = v_hoy
    order by a.creado_el, a.id
    limit 1
    for update skip locked;
-  if v_id is null then
-    return 'La cola está vacía.';
+  if v_id is not null then
+    perform rwadar_novedades.publicar_anuncio(v_id);
+    return format('Anuncio %s publicado desde la cola.', v_id);
   end if;
 
-  perform rwadar_novedades.publicar_anuncio(v_id);
-  return format('Anuncio %s publicado desde la cola.', v_id);
+  -- Sin nada de hoy: a las 10 y a las 12 sale lo que no cupo ayer. Después,
+  -- lo de ayer ya está pasado.
+  if v_hora in (10, 12) then
+    select a.id into v_id
+      from rwadar_novedades.anuncios a
+     where a.estado = 'retenido' and a.clave like 'cola:%'
+       and a.tipo in ('novedad', 'actualizacion')
+       and (a.creado_el at time zone 'Europe/Madrid')::date = v_hoy - 1
+     order by a.creado_el, a.id
+     limit 1
+     for update skip locked;
+    if v_id is not null then
+      perform rwadar_novedades.publicar_anuncio(v_id);
+      return format('Anuncio %s publicado desde la cola (quedó de ayer).', v_id);
+    end if;
+  end if;
+  return 'La cola está vacía.';
 end
 $funcion$;
 

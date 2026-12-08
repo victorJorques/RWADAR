@@ -305,8 +305,11 @@ por eso ya no se edita: cualquier cambio va en una migración nueva, como la
   deja el anuncio retenido con clave `cola:…`; el reloj de la base
   `rwadar-cola-avisos` (migración 44, `db/44_cola_avisos.sql`, función
   `rwadar_cola.soltar()`) publica el más antiguo a las 10, 12, 14, 16, 18, 20 y
-  22 h de España, si el último anuncio salió hace 1 h 55 min o más y si lleva
-  menos de 48 h en la cola. Varios avisos: `node rwadar-app/encolar-avisos.mjs
+  22 h de España, si el último anuncio salió hace 1 h 55 min o más. Cada día
+  empieza con lo de ese día (08/12/2026): primero los encolados hoy (día de
+  España); lo que quedó de ayer solo sale a las 10 y a las 12 si no hay nada
+  de hoy esperando, y lo más viejo nunca. `accion: vaciar-cola` con un `id`
+  retira de la cola los avisos hasta ese (no los borra). Varios avisos: `node rwadar-app/encolar-avisos.mjs
   avisos.json` (comprueba todos antes y los lanza de uno en uno). Se aplica
   con «Avisos a registrados (base)» (`ensayo-44`, `aplicar-44`,
   `verificar-44`). Apagarlo: `select cron.unschedule('rwadar-cola-avisos')`.
