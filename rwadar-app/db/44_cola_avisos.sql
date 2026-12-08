@@ -8,8 +8,10 @@
 -- retraso y el 07/12 no soltó ninguno.
 --
 -- «Avisar novedad» (acción `encolar`) deja los avisos RETENIDOS con clave
--- `cola:…`. Esta función publica el más antiguo a las 09:00, 11:00, 13:00,
--- 15:00, 17:00, 19:00 y 21:00 de España, si:
+-- `cola:…`. Esta función publica el más antiguo a las 10:00, 12:00, 14:00,
+-- 16:00, 18:00, 20:00 y 22:00 de España (orden de Víctor del 08/12/2026:
+-- «Última noticia del día que se lanza a las 10… de la noche»; hasta ese
+-- día salían a las 9, 11, 13, 15, 17, 19 y 21), si:
 --   · el último anuncio publicado (de cualquier tipo) salió hace 1 h 55 min
 --     o más (un aviso urgente con `anunciar` corre el turno al siguiente);
 --   · el aviso entró en la cola hace menos de 48 h (uno más viejo ya no es
@@ -60,8 +62,8 @@ begin
   -- Dos llamadas a la vez no sueltan dos avisos.
   perform pg_advisory_xact_lock(hashtext('rwadar-cola-avisos'));
 
-  if v_hora not in (9, 11, 13, 15, 17, 19, 21) then
-    return format('No es hora de aviso (%s h en España): salen a las 9, 11, 13, 15, 17, 19 y 21.', v_hora);
+  if v_hora not in (10, 12, 14, 16, 18, 20, 22) then
+    return format('No es hora de aviso (%s h en España): salen a las 10, 12, 14, 16, 18, 20 y 22.', v_hora);
   end if;
 
   select max(a.publicado_el) into v_ultimo

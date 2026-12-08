@@ -96,7 +96,7 @@ es una propuesta; su objetivo oficial es 2029).
 ## Relojes (orden de Víctor del 08/12: «que el reloj de GitHub y todos los sitios cuadre con el mío»)
 
 - **Avisos**: los suelta la base, no GitHub. Mira el reloj cada hora en punto y decide con la hora de España
-  (`Europe/Madrid`): 9, 11, 13, 15, 17, 19 y 21 h, también con el cambio de hora.
+  (`Europe/Madrid`): 10, 12, 14, 16, 18, 20 y 22 h desde esta tarde (antes, de 9 a 21), también con el cambio de hora.
 - **GitHub** solo entiende UTC. Sus tareas programadas (copia, vigilante, tokenización, números) corren de
   madrugada o a primera hora, cuando en España es el mismo día. Desde hoy una prueba (`.github/relojes.test.mjs`)
   falla si alguien programa una tarea a una hora en que en España ya sea otro día, o si el reloj de los avisos
@@ -129,4 +129,18 @@ es una propuesta; su objetivo oficial es 2029).
 
 La cola tenía 12 avisos esperando a la 01:57 (hora de España) del 08/12, así que los de este ciclo salen a partir
 del 09/12. Se encolan cinco, sin la palabra «hoy»: el diseño de firmas para Bitcoin, los cambios del catálogo
-(Kioicho y Bulgaria), el récord de Broadridge, el piloto de HKEX y la hoja de ruta británica.
+(Kioicho y Bulgaria), el récord de Broadridge, el piloto de HKEX y la hoja de ruta británica. Les toca del 09/12 por
+la tarde al 10/12 a las 14 h (hora de España). El quinto caducaría minutos antes de su turno: se vuelve a encolar
+pasadas las 14:00 para que salga en ese turno.
+
+Por la tarde, por orden de Víctor («Última noticia del día que se lanza a las 10… de la noche»), los avisos pasan a
+salir a las 10, 12, 14, 16, 18, 20 y 22 h de España (antes, de 9 a 21).
+
+Comprobado de paso que el reloj cuadra: de los 12 avisos que esperaban de madrugada quedaban 10 a las 12:43, es
+decir, salió uno a las 9 y otro a las 11, hora de España.
+
+## Publicación
+
+PR #369 (después de aplicar y sello), CI en verde. «Publicar web» en revisión y en producción: https://rwadar.app
+sirve las noticias del 08/12 y la revisión `41fcbe34`; la ficha de Kioicho da 404; Cartagena 16 sigue la primera
+(visto a 390 y 1366 px). «OTA Android» sobre la 1.4.3, publicada.

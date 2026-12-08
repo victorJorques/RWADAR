@@ -26,24 +26,25 @@ test('rechaza lo que la base rechazaría', () => {
 
 // El reloj de los avisos es el de España, no el de GitHub ni el de la máquina (UTC).
 test('los turnos se calculan con la hora de España, en invierno y en verano', () => {
-  // Invierno: 11:56 en España (10:56 UTC). Siguiente turno, las 13 h = 12:00 UTC.
+  // Invierno: 11:56 en España (10:56 UTC). Siguiente turno, las 12 h = 11:00 UTC.
   const invierno = turnosPrevistos('2026-12-08T10:56:00Z', 8).map((d) => d.toISOString());
-  assert.deepEqual(invierno.slice(0, 5), ['2026-12-08T12:00:00.000Z', '2026-12-08T14:00:00.000Z', '2026-12-08T16:00:00.000Z',
-    '2026-12-08T18:00:00.000Z', '2026-12-08T20:00:00.000Z']);
-  assert.equal(invierno[5], '2026-12-09T08:00:00.000Z'); // las 9 h del día siguiente
-  // Verano: las 9 h de España son las 07:00 UTC.
-  assert.equal(turnosPrevistos('2027-07-01T00:00:00Z', 1)[0].toISOString(), '2027-07-01T07:00:00.000Z');
+  assert.deepEqual(invierno.slice(0, 6), ['2026-12-08T11:00:00.000Z', '2026-12-08T13:00:00.000Z', '2026-12-08T15:00:00.000Z',
+    '2026-12-08T17:00:00.000Z', '2026-12-08T19:00:00.000Z', '2026-12-08T21:00:00.000Z']); // el último, a las 22 h
+  assert.equal(invierno[6], '2026-12-09T09:00:00.000Z'); // las 10 h del día siguiente
+  // Verano: las 10 h de España son las 08:00 UTC.
+  assert.equal(turnosPrevistos('2027-07-01T00:00:00Z', 1)[0].toISOString(), '2027-07-01T08:00:00.000Z');
   // El día del cambio de hora (28/03/2027) siguen siendo 7 turnos, a las mismas horas de España.
   const cambio = turnosPrevistos('2027-03-27T21:30:00Z', 7);
   assert.deepEqual(cambio.map((d) => enEspana(d)), HORAS_AVISO.map((h) => `dom 28/03 a las ${h} h`));
-  assert.equal(enEspana(new Date('2026-12-08T12:00:00Z')), 'mar 08/12 a las 13 h');
+  assert.deepEqual([...HORAS_AVISO], [10, 12, 14, 16, 18, 20, 22]);
+  assert.equal(enEspana(new Date('2026-12-08T21:00:00Z')), 'mar 08/12 a las 22 h');
 });
 
 test('avisa si un aviso caducaría (48 h) antes de que le toque', () => {
-  const ahora = '2026-12-08T13:00:00Z'; // 14:00 en España; quedan hoy 15, 17, 19 y 21
-  assert.equal(turnoDelUltimo(ahora, 4).sale.toISOString(), '2026-12-08T20:00:00.000Z');
-  assert.equal(turnoDelUltimo(ahora, 14).caduca, false); // 4 hoy + 7 mañana + 3 pasado: sale a las 13 h, a las 47 h
-  assert.equal(turnoDelUltimo(ahora, 15).caduca, true); // le tocaría a las 15 h de pasado mañana: 49 h
+  const ahora = '2026-12-08T13:30:00Z'; // 14:30 en España; quedan hoy 16, 18, 20 y 22
+  assert.equal(turnoDelUltimo(ahora, 4).sale.toISOString(), '2026-12-08T21:00:00.000Z');
+  assert.equal(turnoDelUltimo(ahora, 14).caduca, false); // 4 hoy + 7 mañana + 3 pasado: sale a las 14 h, a las 47 h 30 min
+  assert.equal(turnoDelUltimo(ahora, 15).caduca, true); // le tocaría a las 16 h de pasado mañana: 49 h 30 min
   assert.match(fraseTurno(ahora, 16), /NO saldría/);
-  assert.match(fraseTurno(ahora, 5), /mié 09\/12 a las 9 h \(hora de España\)/);
+  assert.match(fraseTurno(ahora, 5), /mié 09\/12 a las 10 h \(hora de España\)/);
 });

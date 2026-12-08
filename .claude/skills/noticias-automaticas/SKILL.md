@@ -244,7 +244,7 @@ del cerrojo): **3 → no se avisa** (ninguna noticia nueva, solo se volvieron a
 comprobar, o ya se avisó hoy de noticias). **0 →** lanza «Avisar novedad»
 (`avisar-novedad.yml`: `accion: encolar`, `tipo: novedad`, y el `titulo`, el
 `texto` y el `enlace` exactos que da, `confirmacion: ENVIAR`) y espera a que
-acabe en verde. Sale con el reloj de la base (migración 44), a las 9, 11, 13, 15, 17, 19 o 21 h (Víctor, 07/12/2026). Si falla, no se reintenta: dilo en el resumen.
+acabe en verde. Sale con el reloj de la base (migración 44), a las 10, 12, 14, 16, 18, 20 o 22 h (Víctor, 08/12/2026). Si falla, no se reintenta: dilo en el resumen.
 
 ## Paso 13 · Cerrar
 

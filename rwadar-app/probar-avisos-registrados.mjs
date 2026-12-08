@@ -1601,33 +1601,33 @@ const correSoltar = async (ahora) => {
   const fijarUltimo = (d) => db.query("update rwadar_novedades.anuncios set publicado_el = $1 where estado = 'publicado' and clave like 'cola:%'", [d]);
 
   const pares = [];
-  for (const h of [8, 10, 12, 22, 23, 0]) pares.push(await correSoltar(a(h)));
-  paso('fuera de las 9, 11, 13, 15, 17, 19 y 21 h de España no sale nada (ni a las 8, 10, 12, 22, 23 o 0 h)',
+  for (const h of [8, 9, 11, 13, 21, 23, 0]) pares.push(await correSoltar(a(h)));
+  paso('fuera de las 10, 12, 14, 16, 18, 20 y 22 h de España no sale nada (ni a las 8, 9, 11, 13, 21, 23 o 0 h)',
     pares.every((x) => !x.e && /No es hora de aviso/.test(x.r)) && (await publicados()).length === 0);
-  const s1 = await correSoltar(a(9));
-  paso('a las 9:00, con el último aviso de hace días, sale el más antiguo de la cola (y solo uno)',
+  const s1 = await correSoltar(a(10));
+  paso('a las 10:00, con el último aviso de hace días, sale el más antiguo de la cola (y solo uno)',
     !s1.e && /publicado desde la cola/.test(s1.r) && isDeepStrictEqual(await publicados(), [textos[0][0]]));
   await sesion(db);
-  await fijarUltimo(a(10, 30)); // un aviso urgente (anunciar) a las 10:30
-  const s2 = await correSoltar(a(11));
-  paso('si otro aviso salió hace menos de 1 h 55 min (un urgente a las 10:30), el turno de las 11:00 se salta',
+  await fijarUltimo(a(11, 30)); // un aviso urgente (anunciar) a las 11:30
+  const s2 = await correSoltar(a(12));
+  paso('si otro aviso salió hace menos de 1 h 55 min (un urgente a las 11:30), el turno de las 12:00 se salta',
     !s2.e && /este turno se salta/.test(s2.r) && (await publicados()).length === 1);
   await sesion(db);
-  await fijarUltimo(a(11));
-  const s3 = await correSoltar(a(13));
-  paso('a las 13:00, 2 h después del último, sale el segundo, en orden de entrada',
+  await fijarUltimo(a(12));
+  const s3 = await correSoltar(a(14));
+  paso('a las 14:00, 2 h después del último, sale el segundo, en orden de entrada',
     !s3.e && isDeepStrictEqual(await publicados(), [textos[0][0], textos[1][0]]));
   await sesion(db);
-  await fijarUltimo(a(13));
-  const tresDias = new Date(a(15).getTime() + 3 * 24 * 3600 * 1000);
-  const s4 = await correSoltar(enMadrid(tresDias, 15));
+  await fijarUltimo(a(14));
+  const tresDias = new Date(a(16).getTime() + 3 * 24 * 3600 * 1000);
+  const s4 = await correSoltar(enMadrid(tresDias, 16));
   paso('un aviso que lleva más de 48 h en la cola ya no sale (sigue retenido)',
     !s4.e && /cola está vacía/.test(s4.r) && (await publicados()).length === 2);
   await sesion(db);
   paso('los retenidos de ofertas no son de la cola: siguen retenidos',
     (await una(db, "select estado from rwadar_novedades.anuncios where clave = 'ofertas:prueba-no-cola'")).estado === 'retenido');
   await db.exec("delete from rwadar_novedades.anuncios where clave like 'cola:%' and estado = 'retenido'");
-  const s5 = await correSoltar(a(17));
+  const s5 = await correSoltar(a(22));
   paso('con la cola vacía no publica nada', !s5.e && /cola está vacía/.test(s5.r));
   // Lo de esta prueba no sigue: el resto del archivo cuenta los anuncios y los relojes.
   await sesion(db);

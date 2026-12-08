@@ -44,7 +44,8 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
   rwadar-app/encolar-avisos.mjs avisos.json` (comprueba todos y lanza «Avisar
   novedad» con `accion: encolar`, de uno en uno). **El reloj de la base**
   (migración 44, reloj `rwadar-cola-avisos` de Supabase) publica el más
-  antiguo a las **9, 11, 13, 15, 17, 19 y 21 h de España**: 7 al día; lo que
+  antiguo a las **10, 12, 14, 16, 18, 20 y 22 h de España** (Víctor, 08/12/2026:
+  «Última noticia del día que se lanza a las 10… de la noche»): 7 al día; lo que
   sobra sale al día siguiente y un aviso con más de 48 h en la cola ya no
   sale. Si salió otro aviso hace menos de 1 h 55 min, ese turno se salta.
   `accion: anunciar` (al momento) solo para lo que no puede esperar.

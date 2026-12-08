@@ -57,7 +57,7 @@ name: Avisos a registrados (base)
 #
 # Cola de avisos (migración 44, 08/12/2026): «aplicar-44» crea
 # rwadar_cola.soltar() y el reloj de la base rwadar-cola-avisos, que publica
-# el aviso más antiguo de la cola a las 9, 11, 13, 15, 17, 19 y 21 h de
+# el aviso más antiguo de la cola a las 10, 12, 14, 16, 18, 20 y 22 h de
 # España (orden de Víctor: «cada 2 horas le salte notificación a la gente»).
 # Sustituye al flujo «Soltar avisos» de GitHub, cuyo reloj llegaba tarde.
 #

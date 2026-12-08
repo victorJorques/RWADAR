@@ -36,8 +36,8 @@ Lo de `docs/archive/` es histórico y no describe el estado vigente.
   lo nuevo del día se reparte en varios avisos con gancho (plataformas,
   ofertas, cada noticia que lo merezca…) y se encolan
   (`node rwadar-app/encolar-avisos.mjs avisos.json`); el reloj de la base
-  (migración 44, `rwadar-cola-avisos`) publica uno a las 9, 11, 13, 15, 17, 19
-  y 21 h de España (7 al día; lo que sobra, al día siguiente; con más de 48 h
+  (migración 44, `rwadar-cola-avisos`) publica uno a las 10, 12, 14, 16, 18, 20
+  y 22 h de España (desde el 08/12/2026: «la última del día, a las 10 de la noche») (7 al día; lo que sobra, al día siguiente; con más de 48 h
   en la cola ya no sale).
   `anunciar` (al momento) queda para lo que no puede esperar. Del documento de la mañana que pasa Víctor (el
   paquete de ChatGPT) salen avisos separados: cada noticia, cada oferta que cambia, las plataformas y el gráfico
