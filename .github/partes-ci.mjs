@@ -19,7 +19,7 @@
 //       juntos y en su orden: las de acceso y probar-orden leen el
 //       rwadar-publicado/ que genera test:web). Se reparten por lo que tarda
 //       cada una (PESOS) para que todas acaben a la vez. Son siete (seis desde el 14/11/2026, con el directo y las noticias automáticas; siete desde el
-//       08/12/2026, con la prueba del día de España: las seis ya iban a 39,6 s de los 40 que caben) para
+//       08/12/2026, con las pruebas de la migración 46 y del día de España: en seis ya no cabían en los 40 s) para
 //       que cada parte quede bien por debajo del minuto (GitHub cobra cada
 //       trabajo por minutos enteros).
 //   movil   npm run test:mobile (lleva sus propias dependencias).
@@ -88,6 +88,8 @@ export const PESOS = Object.freeze({
   'node probar-textos-radar.mjs': 9,
   // Textos del radar desfasados (migración 43, 06/12/2026): una sola base.
   'node probar-textos-radar-43.mjs': 3.5,
+  // Textos del radar de Daiwa Securities (migración 46, 08/12/2026): una sola base.
+  'node probar-textos-radar-46.mjs': 3.5,
   // La secuencia de tokens (migración 37, 20/11/2026).
   'node probar-mercado-directo-secuencia.mjs': 9,
   'node --test probar-mapa-buscar.test.cjs': 0.2,

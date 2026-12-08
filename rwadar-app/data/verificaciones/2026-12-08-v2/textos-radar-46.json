@@ -1,0 +1,24 @@
+{
+ "fecha": "2026-12-08",
+ "nota": "Textos base del radar (public.plataformas) de Daiwa Securities. Orden de Víctor del 08/12/2026 («el radar todavía cita la página que ya no existe. Pues si ya no existe…»): su web, su aval y su nota salían de la página del MUFG Realty Token Kioicho, que desde el 08/12/2026 responde 404 (solicitudes cerradas; la oferta salió del catálogo ese día). Antes = lo que servía producción el 08/12 (lectura-despues-de-aplicar/plataformas-v2.json); ahora = lo leído ese día en la página de valores tokenizados de Daiwa (fuentes/daiwa-st.txt, con hora y SHA-256 en fuentes/lecturas-kioicho.json).",
+ "plataformas": {
+  "daiwa-securities": {
+   "web": {
+    "antes": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+    "ahora": "https://www.daiwa.jp/products/securitytoken/"
+   },
+   "aval": {
+    "antes": "Casa de valores japonesa; es la entidad que coloca el MUFG Realty Token, con Mitsubishi UFJ Trust and Banking como fiduciario.",
+    "ahora": "Casa de valores japonesa. Su web da su registro como operador de instrumentos financieros (Kanto, n.º 108), que no hemos comprobado en el supervisor japonés."
+   },
+   "nota": {
+    "antes": "Vende en Japón valores inmobiliarios tokenizados (security tokens) desde 100.000 yenes, con solicitud en línea para sus clientes.",
+    "ahora": "Vende en Japón valores inmobiliarios tokenizados (security tokens), con solicitud en línea para sus clientes. El 08/12/2026 su web decía que no tenía ninguna emisión abierta."
+   },
+   "fuentes": [
+    "https://www.daiwa.jp/products/securitytoken/ · «ただいまお取扱いしている銘柄はございません。» (ahora no hay ninguna emisión en curso), «新発不動産ST オンライントレードでのお申込方法» (solicitud en línea de los valores inmobiliarios tokenizados nuevos), «大和証券株式会社 金融商品取引業者 関東財務局長（金商）第108号» · 08/12/2026 10:44 UTC (fuentes/daiwa-st.txt, SHA-256 378420887bb35a895172bda6bda0b6656c793f6cac3736afbd33a3d1373918ff)",
+    "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/ · HTTP 404 («お探しのページは見つかりませんでした») · 08/12/2026 10:44 UTC (fuentes/daiwa-kioicho.txt)"
+   ]
+  }
+ }
+}

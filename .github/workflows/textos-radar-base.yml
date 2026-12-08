@@ -27,6 +27,12 @@ name: Textos del radar (base)
 # (orden de la dirección del 06/12/2026). Antes, ahora y fuente:
 # rwadar-app/data/verificaciones/2026-12-06-v2/textos-radar-43.json.
 #
+# Desde el 08/12/2026, también la 46 (ensayo-46, verificar-46, aplicar-46):
+# la web, el aval y la nota de Daiwa Securities, que salían de la página del
+# MUFG Realty Token Kioicho, ya retirada (orden de Víctor del 08/12/2026).
+# Antes, ahora y fuente:
+# rwadar-app/data/verificaciones/2026-12-08-v2/textos-radar-46.json.
+#
 # Usa los secretos de la copia de seguridad: SUPABASE_DB_URL y COPIA_CLAVE.
 
 on:
@@ -43,8 +49,11 @@ on:
           - ensayo-43
           - verificar-43
           - aplicar-43
+          - ensayo-46
+          - verificar-46
+          - aplicar-46
       confirmar:
-        description: 'Escribe TEXTOS para aplicar-38 o aplicar-43 (no hace falta para los ensayos ni para verificar)'
+        description: 'Escribe TEXTOS para aplicar-38, aplicar-43 o aplicar-46 (no hace falta para los ensayos ni para verificar)'
         required: false
         type: string
 
@@ -86,6 +95,7 @@ jobs:
           D=rwadar-app/db
           V38="$D/38_textos_radar_verificar.sql"
           V43="$D/43_textos_radar_verificar.sql"
+          V46="$D/46_textos_radar_verificar.sql"
           ENSAYO=no; COPIA=no; SQL=""; VER="$V38"
           case "$ACCION" in
             ensayo-38)    SQL="$D/38_textos_radar.sql"; CAMBIA=no; ENSAYO=si ;;
@@ -94,6 +104,9 @@ jobs:
             ensayo-43)    SQL="$D/43_textos_radar.sql"; CAMBIA=no; ENSAYO=si; VER="$V43" ;;
             verificar-43) SQL="$V43";                   CAMBIA=no; VER="$V43" ;;
             aplicar-43)   SQL="$D/43_textos_radar.sql"; CAMBIA=si; COPIA=si; VER="$V43" ;;
+            ensayo-46)    SQL="$D/46_textos_radar.sql"; CAMBIA=no; ENSAYO=si; VER="$V46" ;;
+            verificar-46) SQL="$V46";                   CAMBIA=no; VER="$V46" ;;
+            aplicar-46)   SQL="$D/46_textos_radar.sql"; CAMBIA=si; COPIA=si; VER="$V46" ;;
             *) echo "Acción no válida: $ACCION"; exit 1 ;;
           esac
           test -f "$SQL" || { echo "No existe $SQL"; exit 1; }
