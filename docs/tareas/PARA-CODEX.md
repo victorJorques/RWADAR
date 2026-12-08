@@ -51,8 +51,11 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
     Iba el 12.º: sale el 09/12.
 - **Sin comprobar:** el botón «Usar mi ubicación» con una posición real en un teléfono (en emulador solo se vio que
   arranca y que no pide nada sin pulsar).
-- **Google Play, cuando toque:** en «Seguridad de los datos» hay que declarar ubicación aproximada, opcional, que
-  no se recoge ni se comparte (se usa en el teléfono y se descarta).
+- **Google Play, cuando toque:** `docs/tienda-play/PASO-A-PASO.md` está al día con la 1.4.3 (25) y el enlace del
+  AAB. En «Seguridad de los datos» la ubicación **no se marca** (se usa en el teléfono y no sale de él; para Google
+  eso no es «recoger»); la guía lo explica. La app «Play Console» del móvil no sirve para crear la app: es en el
+  navegador. El 08/12 no se pudo comprobar si Google ha aceptado la verificación de identidad de Víctor (no hay
+  correos de Play Console en el Gmail conectado).
 
 ## 8 de diciembre de 2026 (92) · Claude · «Soltar avisos» ya no depende del reloj de GitHub
 
