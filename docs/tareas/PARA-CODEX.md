@@ -39,9 +39,16 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   de la 1.4.2 ya no vale desde main, la compuerta la rechaza); `privacidad.html` cuenta la ubicación en la app
   (aproximada, solo al pulsar, no se guarda ni se envía); en la app, la fila de Perfil vuelve a llamarse «Borrar datos
   del dispositivo» (los textos de privacidad de la app y la web citan ese nombre); README, INTERNO y LEEME a 1.4.3.
-- **Después de unir (cada cosa por separado):** «Publicar web» revisión y producción; OTA a `1.4.3(25)` con la base
-  nueva; «Compilar app» con `production` (el AAB para Google Play); aviso a la cola. El resultado, en la entrada
-  siguiente si algo falla.
+- **Hecho después de unir (PR #363 y sello #365):**
+  - **Web:** «Publicar web» revisión (47958057040) y producción (47958296223), las dos en verde; el párrafo nuevo se
+    lee en `https://rwadar.app/privacidad`. El primer intento falló por la compuerta del sello (cambió
+    `privacidad.html`): se selló con `sellar.cjs` y se repitió.
+  - **OTA** a `1.4.3(25)` con la base nueva (47954905393, correcta).
+  - **AAB para Google Play:** «Compilar app» `production` (47954922298): 1.4.3, código 25,
+    SHA-256 `792b9737…9deb44`, artefacto `rwadar-production` (caduca en GitHub; el original está en expo.dev,
+    compilación `777f0306-bcc2-4a3b-86e6-da3e456a9db5`). **No** se ha subido a Google Play.
+  - **Aviso 61** en la cola: «¿Qué oferta te pilla más cerca? El mapa de la app ya te lo dice» → `/android`.
+    Iba el 12.º: sale el 09/12.
 - **Sin comprobar:** el botón «Usar mi ubicación» con una posición real en un teléfono (en emulador solo se vio que
   arranca y que no pide nada sin pulsar).
 - **Google Play, cuando toque:** en «Seguridad de los datos» hay que declarar ubicación aproximada, opcional, que
