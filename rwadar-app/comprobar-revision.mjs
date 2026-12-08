@@ -10,7 +10,7 @@ import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
 process.chdir(path.dirname(fileURLToPath(import.meta.url)));
-const { baseCompleta, filas, sesion } = await import('./pruebas-soporte.mjs');
+const { baseCompleta, aplicarDiaEspana, filas, sesion } = await import('./pruebas-soporte.mjs');
 const require = createRequire(import.meta.url);
 const { cargarFuentesLocales, construirSqlImportacion, validarLotePublicoV2,
   MANIFIESTO_CATALOGO_V2, esRevisionLocal, ordenRevisionLocal } = require('./catalogo-publico.js');
@@ -33,6 +33,8 @@ for (const archivo of ['db/24_catalogo_publico_verificado.sql', 'db/25_servicios
   'supabase/migrations/20261001150000_catalogo_siempre_disponible.sql']) {
   await db.exec(fs.readFileSync(archivo, 'utf8'));
 }
+// La 45 (08/12/2026): el día del catálogo es el de España (Europe/Madrid), como en producción.
+await aplicarDiaEspana(db);
 const leerVistas = async () => {
   await sesion(db, null, 'anon');
   const api = o => JSON.parse(JSON.stringify(o), (k, v) =>

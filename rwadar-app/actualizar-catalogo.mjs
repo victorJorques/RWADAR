@@ -606,7 +606,7 @@ const md = `# Revisión del catálogo del ${FES} (entrega ${ETIQUETA})\n\n` +
   `- Radar: ${fuentesOk} de ${radar.fuentes.length} fuentes leídas y con su texto de respaldo.\n` +
   (lote ? `- ${lote.split('\n').at(-1)}\n` : '') + (comprobacion ? `- PGlite: ${comprobacion}\n` : '') +
   (bloqueos.length ? '' : `- Siguiente: revisión independiente de la entrega; si la aprueba, flujo «Aplicar catálogo» con fecha \`${ETIQUETA}\` ` +
-    `(a partir de las 02:00 de España del ${FES}) y «Publicar web», dentro de la orden de Víctor para este ciclo ` +
+    `(a partir de las 00:00 de España del ${FES}: el día del catálogo es el de España) y «Publicar web», dentro de la orden de Víctor para este ciclo ` +
     `(docs/tareas/CICLO-DIARIO-CATALOGO.md).\n`) +
   lista('Bloqueos (hay que resolverlos a mano)', bloqueos) +
   lista('Cifras que cambian', informe.cifras) +

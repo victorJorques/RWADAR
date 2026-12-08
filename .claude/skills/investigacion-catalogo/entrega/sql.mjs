@@ -1,9 +1,21 @@
 // Motor de la entrega · el SQL: guarda, aprobación, inventario de sentencias y diff normalizado.
 import assert from 'node:assert/strict';
 
+// «Hoy» en la guarda del SQL: el día de España (Europe/Madrid), el mismo que cuentan la base (migración 45), la web y
+// la app (rwadar-movil/lib/dia-espana.js). Orden de Víctor del 08/12/2026. Las entregas fechadas hasta ese día llevan
+// current_date (el día de la sesión: UTC en Supabase) y no se tocan: el motor las rehace byte a byte como se aprobaron
+// (por eso la forma depende de la fecha de la entrega) y lo que las lee acepta las dos formas. Toda entrega fechada
+// desde el 09/12/2026 cuenta el día en España, y el inventario no admite otra cosa.
+export const HOY_SQL = "(now() at time zone 'Europe/Madrid')::date";
+export const HOY_SQL_ANTIGUO = 'current_date';
+export const ULTIMA_FECHA_CON_DIA_UTC = '2026-12-08';
+export const hoyDeLaGuarda = sql => (String(sql).includes(HOY_SQL) ? HOY_SQL : HOY_SQL_ANTIGUO);
+export const HOY_EN_GUARDA = /(?:current_date|\(now\(\) at time zone 'Europe\/Madrid'\)::date)/g;
+
 // Guarda al principio de la transacción: la publicada exacta y su huella, el catálogo no retirado, la fecha de
-// hoy al último día vigente y el destino sin otra identidad. Si algo no cuadra, falla y no deja nada.
+// hoy (día de España) al último día vigente y el destino sin otra identidad. Si algo no cuadra, falla y no deja nada.
 export function guarda({ PREVIA, HASH_PREVIA, NUEVA, HASH_NUEVA, FECHA, ULTIMO }) {
+  const HOY = FECHA > ULTIMA_FECHA_CON_DIA_UTC ? HOY_SQL : HOY_SQL_ANTIGUO;
   return `do $guarda$
 declare actual uuid; retirada boolean;
 begin
@@ -19,8 +31,8 @@ begin
   if retirada is distinct from false then
     raise exception 'Catálogo retirado o control ausente: este lote no autoriza reactivarlo.';
   end if;
-  if current_date < date '${FECHA}' then raise exception 'Revisión futura'; end if;
-  if current_date > date '${ULTIMO}' then
+  if ${HOY} < date '${FECHA}' then raise exception 'Revisión futura'; end if;
+  if ${HOY} > date '${ULTIMO}' then
     raise exception 'Lote caducado: sus fichas valían hasta el ${ULTIMO.split('-').reverse().join('/')}. No aplicar este lote.';
   end if;
   if exists (select 1 from rwadar_catalogo.revisiones where id = '${NUEVA}'::uuid
@@ -102,8 +114,13 @@ export function inventario(SQL, esperado = null) {
     assert.ok(g.includes(`contenido_sha256 = '${hashPrevia}' and estado = 'aprobada'`), 'la guarda exige la huella de la publicada');
     assert.ok(g.includes(`actual not in ('${previa}'::uuid, '${nueva}'::uuid)`), 'la guarda exige la publicada exacta');
     assert.ok(g.includes('select retirado into retirada from public.catalogo_publicacion where unica for update'), 'la guarda mira si el catálogo está retirado');
-    assert.ok(g.includes(`if current_date < date '${fecha}' then raise exception 'Revisión futura'`), 'la guarda no deja aplicarla antes de su fecha');
-    assert.equal(g.split(`  if current_date > date '${ultimo}' then\n    raise exception 'Lote caducado`).length, 2, `la guarda tiene la fecha tope del ${ultimo}`);
+    // El día de la guarda: el de España. Solo las entregas de hasta el 08/12/2026 pueden llevar current_date.
+    const hoy = hoyDeLaGuarda(g);
+    assert.equal((g.match(HOY_EN_GUARDA) || []).filter(x => x === hoy).length, 2, 'la guarda mira el día dos veces y de una sola forma');
+    assert.equal((g.match(HOY_EN_GUARDA) || []).length, 2, 'la guarda no mezcla current_date con el día de España');
+    if (fecha > ULTIMA_FECHA_CON_DIA_UTC) assert.equal(hoy, HOY_SQL, 'la guarda cuenta el día en España (Europe/Madrid), no con current_date');
+    assert.ok(g.includes(`if ${hoy} < date '${fecha}' then raise exception 'Revisión futura'`), 'la guarda no deja aplicarla antes de su fecha');
+    assert.equal(g.split(`  if ${hoy} > date '${ultimo}' then\n    raise exception 'Lote caducado`).length, 2, `la guarda tiene la fecha tope del ${ultimo}`);
     assert.ok(g.includes(`where id = '${nueva}'::uuid\n    and (contenido_sha256 <> `), 'la guarda mira el destino');
     for (const c of ['principales', 'secundario', 'en_camino'])
       assert.ok(a.includes(`coleccion = '${c}') <> ${colecciones[c]}`), `la aprobación exige ${colecciones[c]} en ${c}`);

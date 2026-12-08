@@ -18,7 +18,7 @@ const CICLO = path.join(RAIZ, 'rwadar-app/data/verificaciones/2026-11-12-v2');
 const { preparar } = await import('./preparar.mjs');
 const { despues } = await import('./despues.mjs');
 const { auditar, diffSql, diffPalabras, resumenRevision } = await import('./revisar.mjs');
-const { inventario } = await import('./sql.mjs');
+const { inventario, guarda, HOY_SQL } = await import('./sql.mjs');
 const { escribirGuiones, principal } = await import('./motor.mjs');
 const { comprobarCalculo, consultasDeHoy, inicioCiclo, resolverPrueba } = await import('./comun.mjs');
 
@@ -245,6 +245,31 @@ test('inventario del SQL: solo inserts en rwadar_catalogo con la guarda y la apr
     ['sin la fecha tope', SQL.replace("current_date > date '2026-11-19'", "current_date > date '2026-12-31'"), /fecha tope/],
   ]) assert.throws(() => inventario(sql, esperado), rx, nombre);
   assert.throws(() => inventario(SQL, { ...esperado, previa: '00000000-0000-0000-0000-000000000000' }), /publicada exacta/);
+});
+
+// El día de la guarda es el de España (orden de Víctor del 08/12/2026): toda entrega fechada desde el 09/12/2026.
+test('guarda: «hoy» es el día de España (Europe/Madrid) y no current_date; las entregas de hasta el 08/12/2026 se rehacen como eran', () => {
+  const datos = { PREVIA: '24b5f7de-2834-3e15-6ae4-62a6d9565161', HASH_PREVIA: 'a'.repeat(64), NUEVA: 'a58dd22d-98a3-f94e-ba66-46898162215a', HASH_NUEVA: 'b'.repeat(64) };
+  for (const [FECHA, ULTIMO] of [['2026-12-09', '2026-12-16'], ['2027-03-28', '2027-04-04'], ['2027-07-01', '2027-07-08']]) {
+    const g = guarda({ ...datos, FECHA, ULTIMO });
+    assert.doesNotMatch(g, /current_date/i, `${FECHA}: sin current_date`);
+    assert.ok(g.includes(`  if (now() at time zone 'Europe/Madrid')::date < date '${FECHA}' then raise exception 'Revisión futura'; end if;\n`), FECHA);
+    assert.ok(g.includes(`  if (now() at time zone 'Europe/Madrid')::date > date '${ULTIMO}' then\n    raise exception 'Lote caducado`), FECHA);
+    assert.equal(g.split(HOY_SQL).length - 1, 2);
+  }
+  // Las de antes no se tocan: se rehacen byte a byte (la del 12/11, arriba) con la guarda que se aprobó.
+  const antigua = guarda({ ...datos, FECHA: '2026-12-08', ULTIMO: '2026-12-15' });
+  assert.equal(antigua.split('current_date').length - 1, 2);
+  assert.doesNotMatch(antigua, /Europe\/Madrid/);
+  // El inventario no admite current_date en una entrega fechada desde el 09/12/2026, ni mezclar las dos formas.
+  const SQL_1211 = fs.readFileSync(path.join(RAIZ, SALIDAS[6]), 'utf8');
+  const esperado = { nueva: 'a58dd22d-98a3-f94e-ba66-46898162215a', previa: '24b5f7de-2834-3e15-6ae4-62a6d9565161',
+    hashPrevia: '24b5f7de28343e156ae462a6d9565161d49d251cb45b9422b208c0fb0bceec22', fecha: '2026-12-09', ultimo: '2026-12-16', colecciones: { principales: 8, secundario: 13, en_camino: 1 } };
+  const refechado = SQL_1211.split("date '2026-11-12'").join("date '2026-12-09'").split("date '2026-11-19'").join("date '2026-12-16'");
+  assert.throws(() => inventario(refechado, esperado), /cuenta el día en España/);
+  const enEspana = refechado.split('current_date').join(HOY_SQL);
+  assert.equal(inventario(enEspana, esperado).total, 288);
+  assert.throws(() => inventario(enEspana.replace(`${HOY_SQL} > date`, 'current_date > date'), esperado), /no mezcla|de una sola forma/);
 });
 
 test('diff normalizado del SQL y diff de palabras', () => {

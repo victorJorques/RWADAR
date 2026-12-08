@@ -25,7 +25,7 @@ import path from 'node:path';
 import { execFileSync, spawn, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
-import { enlazarDependencias, leerArgumentos, sha256 } from './lib/comun.mjs';
+import { enlazarDependencias, leerArgumentos, sha256, fechaEspana } from './lib/comun.mjs';
 import { FECHA, BASE, GUIA, edicionBuena, noticiaDeHoy, titularesDe, inventarioDe, verificacionDe, escribir, servidor, copia } from './pruebas/ayuda.mjs';
 
 const require = createRequire(import.meta.url);
@@ -98,7 +98,7 @@ function sellarComoPersona(nota) {
   const { huellaContenidoAprobado } = require(path.join(REPO, 'rwadar-publicacion-segura.js'));
   const ruta = path.join(REPO, 'rwadar-app/data/relanzamiento/estado.json');
   const e = JSON.parse(fs.readFileSync(ruta, 'utf8'));
-  e.actualizadoEl = new Date().toISOString().slice(0, 10); e.nota = nota;
+  e.actualizadoEl = fechaEspana(); e.nota = nota; // el día de España, como sellar.cjs y la compuerta
   e.revisionAprobada.commit = g('rev-parse', 'HEAD'); e.revisionAprobada.contenidoSha256 = huellaContenidoAprobado(REPO);
   fs.writeFileSync(ruta, JSON.stringify(e, null, 2) + '\n');
   g('add', '-A'); g('commit', '-q', '-m', 'Ensayo: sello revisado');

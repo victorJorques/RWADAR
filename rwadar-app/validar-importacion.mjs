@@ -3,8 +3,10 @@ import fs from 'node:fs/promises';
 import net from 'node:net';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
+const { hoyEspana } = createRequire(import.meta.url)('../rwadar-movil/lib/dia-espana.js');
 const RAIZ = path.resolve(AQUI, '..');
 const LOTE_PREDETERMINADO = path.join(
   AQUI, 'data', 'importaciones', 'escaparate-2026-08-27', 'lote.json'
@@ -166,8 +168,9 @@ export function validarContenido({ lote, catalogo, manifiestoImagenes, proveedor
   }
   validarFuenteSegura(lote.fuente?.url, 'lote.fuente.url', errores);
 
-  const hoyFecha = hoy instanceof Date ? hoy : new Date(`${hoy}T00:00:00Z`);
-  const hoyDia = new Date(Date.UTC(hoyFecha.getUTCFullYear(), hoyFecha.getUTCMonth(), hoyFecha.getUTCDate()));
+  // «Hoy» es el día de España (Europe/Madrid), como en la base, la web y la app: un instante se pasa a su día de
+  // España; un texto 'AAAA-MM-DD' ya es un día.
+  const hoyDia = new Date(`${hoy instanceof Date ? hoyEspana(hoy) : hoy}T00:00:00Z`);
   const barrido = fechaUTC(lote.fuente?.barridoEl);
   if (!barrido) {
     errores.push(error('FECHA_INVALIDA', 'La fecha de barrido no es válida.', 'lote.fuente.barridoEl'));

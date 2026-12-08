@@ -7,9 +7,13 @@
    bien. Si la copia incrustada ha caducado, las pruebas corren con el reloj
    en el día siguiente a su lote y lo dicen; si está vigente, no se toca nada.
    La frescura de lo publicado la vigilan la compuerta de publicación y
-   .github/comprobar-publicado.mjs, no estas pruebas. */
+   .github/comprobar-publicado.mjs, no estas pruebas.
+
+   Los días son los de España (Europe/Madrid), como en la base, la web y la
+   app: el plazo se cumple a las 00:00 de España, no a las 00:00 UTC. */
 const fs = require('fs');
 const path = require('path');
+const { inicioDelDiaEspana, sumarDias } = require('../rwadar-movil/lib/dia-espana.js');
 
 const JS = path.join(__dirname, '..', 'rwadar-site', 'assets', 'catalogo-publico-20261022.js');
 const fuente = fs.readFileSync(JS, 'utf8');
@@ -19,7 +23,7 @@ if (lote) {
   const DIA = 86400000;
   const desde = Date.parse(`${lote[1]}T00:00:00Z`);
   const ahora = Date.now();
-  if (ahora >= desde + vigencia * DIA) {
+  if (ahora >= inicioDelDiaEspana(sumarDias(lote[1], vigencia)).getTime()) {
     const destino = desde + DIA + 10 * 3600000;
     const delta = destino - ahora;
     const Real = Date;
