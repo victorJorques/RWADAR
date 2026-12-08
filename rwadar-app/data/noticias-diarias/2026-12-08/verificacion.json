@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "pase": 1,
+  "fecha": "2026-12-08",
+  "edicionSha256": "b89b993ffa142566d452b1f1e011e64bd1b9afcb9cb8acb1912393496440c1ad",
+  "veredicto": "con_cambios",
+  "noticias": [
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "veredicto": "corregir",
+      "fuente": {
+        "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+        "http": 200,
+        "horaUtc": "2026-12-08T11:00:11Z",
+        "sha256": "9bd867f4d3e351c677441c513ab56d5cbef9c889cf224c32ddbd3d14d0b17af3",
+        "caida": false
+      },
+      "literal": "Thus, we propose a Merkle tree of Tapscript-like Scripts (like P2MR), with SHRINCS as a cornerstone, and a P-521 (secp521r1) option to ease adoption.",
+      "titularRespaldado": false,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true,
+      "motivo": "El titular da por hecho de Bitcoin lo que es la propuesta de diez desarrolladores, y «por qué importa» da un plazo (enero de 2027) y una afirmación (la adopción dependerá de los usuarios) que no están en la fuente."
+    },
+    {
+      "id": "reino-unido-hoja-ruta-tokenizacion-2028",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+        "http": 200,
+        "horaUtc": "2026-12-08T11:00:11Z",
+        "sha256": "51d14bb85ba4cf8f932c6b5137ba81355f857c3a9ffe59cce7bfc6d2346e434c",
+        "caida": false
+      },
+      "literal": "UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the FCA and the Bank of England (The Bank). […] Issuance: a permanent regime for issuing and settling tokenised securities by mid-2028.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "clearstream-euroclear-red-eurobonos",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
+        "http": 200,
+        "horaUtc": "2026-12-08T11:00:12Z",
+        "sha256": "29bbcc00eb177131538311f7cb035f9e05748653a614923fcccc04123876c4cc",
+        "caida": false
+      },
+      "literal": "Clearstream and Euroclear today announce plans to jointly develop a European network for digitally native and tokenized assets. […] The first phase of the network is targeted to become operational in 2028.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
+        "http": 200,
+        "horaUtc": "2026-12-08T11:00:13Z",
+        "sha256": "4d3200c74de4173eb41008e54a5c236789fbd5fc94a336ec65a9896f6522a5b5",
+        "caida": false
+      },
+      "literal": "The firms plan to launch proxy voting capabilities in the first half of 2027, pending any necessary regulatory review and approval",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "broadridge-repo-tokenizado-record-noviembre",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november",
+        "http": 200,
+        "horaUtc": "2026-12-08T11:00:13Z",
+        "sha256": "e3acd39dc449dcfb9d9d1104e82667235b5a7e951cee864b830dded26fd2bc67",
+        "caida": false
+      },
+      "literal": "its Distributed Ledger Repo (DLR) solution processed a record $397 billion in average daily repo volume in November, up 8% from a year earlier. Total settled volume reached $7.7 trillion.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "basilea-revisa-norma-cripto-bancos",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+        "http": 200,
+        "horaUtc": "2026-12-08T11:00:14Z",
+        "sha256": "bd327b60a59ecefadb1428a80f20cebad171747b4174878176ac06612f4c9576",
+        "caida": false
+      },
+      "literal": "The Basel Committee is continuing its review of targeted elements of its prudential standard for banks’ exposures to cryptoassets. An update on this work will be provided in the first quarter of 2027.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "wintermute-alpaca-acciones-tokenizadas-24-7",
+      "veredicto": "corregir",
+      "fuente": {
+        "url": "https://alpaca.markets/blog/wintermute-joins-alpacas-instant-tokenization-network-to-expand-liquidity-for-tokenized-us-equities/",
+        "http": 200,
+        "horaUtc": "2026-12-08T11:00:16Z",
+        "sha256": "2fe59d7b98a7a2e8f295cc7ce9fa6de8fae3c3090ff9c69b69dbf4b450435844",
+        "caida": false
+      },
+      "literal": "The integration enables Wintermute to mint and redeem supported tokenized US equities in kind, 24/7, against the underlying shares held in custody at Alpaca",
+      "titularRespaldado": false,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true,
+      "motivo": "El titular no dice quién puede canjear: según la fuente es Wintermute, como proveedor de liquidez."
+    },
+    {
+      "id": "hkex-piloto-creditos-carbono-tokenizados",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.hkex.com.hk/news/news-release/2026/261202news?sc_lang=en",
+        "http": 200,
+        "horaUtc": "2026-12-08T11:00:16Z",
+        "sha256": "c104ef014c953489beb5cd87d8c8195a925a5be197c1c4d1f7d5baf0a5ac5f31",
+        "caida": false
+      },
+      "literal": "The pilot put tokenised carbon credit settlement into practice through an over-the-counter (OTC) transaction between two Core Climate users",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    }
+  ],
+  "hoyCorrecto": true,
+  "faltaAlgo": [],
+  "correcciones": [
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "campo": "titulo",
+      "antes": "Bitcoin ya tiene diseño para cambiar su criptografía",
+      "despues": "Diez desarrolladores proponen nuevas firmas para Bitcoin",
+      "motivo": "La fuente es la propuesta de diez desarrolladores en un foro («we propose»), sin aprobar y en discusión: «Bitcoin ya tiene diseño» suena a hecho de toda la red (guía § 1, reglas 2 y 6). Se pone la segunda propuesta del editor."
+    },
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "campo": "en.titulo",
+      "antes": "Bitcoin now has a design to change its cryptography",
+      "despues": "Ten developers propose new signatures for Bitcoin",
+      "motivo": "Lo mismo en inglés: el sujeto exacto son diez desarrolladores que proponen («we propose»), no Bitcoin."
+    },
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "campo": "resumen",
+      "antes": "Diez desarrolladores de Bitcoin publicaron el 07/12 un diseño de alto nivel para pasar a una criptografía más segura: un nuevo tipo de dirección con firmas basadas en funciones hash (SHRINCS) y una curva elíptica más grande (P-521).",
+      "despues": "Diez desarrolladores de Bitcoin publicaron el 07/12 un diseño de alto nivel para pasar a una criptografía más conservadora: un nuevo tipo de dirección con firmas basadas en funciones hash (SHRINCS) y una curva elíptica más grande (P-521).",
+      "motivo": "La fuente dice «more conservative cryptographic assumptions» (como ya pone la versión inglesa), no que sea más segura."
+    },
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "campo": "porQueImporta",
+      "antes": "Es una propuesta, no un cambio aprobado: el grupo prevé tener sus borradores (BIP) antes de finales de enero de 2027 y su adopción dependerá de los usuarios. No toma postura sobre las monedas que no se muevan a las direcciones nuevas.",
+      "despues": "Es una propuesta, no un cambio aprobado: el grupo dice que trabaja para presentar borradores (BIP) con código. Como grupo, no toma postura sobre congelar o quemar las monedas vulnerables.",
+      "motivo": "La fuente no da ninguna fecha para los borradores (no menciona enero de 2027) ni dice que la adopción dependa de los usuarios. Dice «with the intention of producing BIP drafts (with code)» y «We do not take a stance as a group on the orthogonal question of “freezing” or burning vulnerable coins»."
+    },
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "campo": "en.porQueImporta",
+      "antes": "It is a proposal, not an approved change: the group plans to have its draft BIPs by the end of January 2027 and adoption will depend on users. It takes no position on coins that are not moved to the new addresses.",
+      "despues": "It is a proposal, not an approved change: the group says it is working towards draft BIPs with code. As a group, it takes no stance on freezing or burning vulnerable coins.",
+      "motivo": "Lo mismo en inglés: la fuente no da fecha para los borradores ni dice que la adopción dependa de los usuarios; sobre las monedas dice «“freezing” or burning vulnerable coins»."
+    },
+    {
+      "id": "wintermute-alpaca-acciones-tokenizadas-24-7",
+      "campo": "titulo",
+      "antes": "Acciones de EE. UU. en token, canjeables a cualquier hora",
+      "despues": "Wintermute puede canjear acciones en token a cualquier hora",
+      "motivo": "Según la fuente, quien puede crear y canjear a cualquier hora es Wintermute como proveedor de liquidez («enables Wintermute to mint and redeem… 24/7»), no cualquier titular: «canjeables» sin sujeto da a entender que puede el lector (guía § 1, regla 2)."
+    },
+    {
+      "id": "wintermute-alpaca-acciones-tokenizadas-24-7",
+      "campo": "en.titulo",
+      "antes": "US shares on-chain, minted and redeemed at any hour",
+      "despues": "Wintermute can now mint and redeem tokenized US shares 24/7",
+      "motivo": "Lo mismo en inglés: el sujeto exacto es Wintermute; la cifra 24/7 está en el resumen."
+    }
+  ]
+}

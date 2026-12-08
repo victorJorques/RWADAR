@@ -1,12 +1,60 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-07",
+  "actualizadoEl": "2026-12-08",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
-      "id": "clearstream-euroclear-red-eurobonos",
+      "id": "bitcoin-diseno-firmas-poscuanticas",
       "fecha": "2026-12-07",
       "seccion": "hoy",
+      "categoria": "riesgo",
+      "ambito": "Mundo",
+      "titulo": "Diez desarrolladores proponen nuevas firmas para Bitcoin",
+      "resumen": "Diez desarrolladores de Bitcoin publicaron el 07/12 un diseño de alto nivel para pasar a una criptografía más conservadora: un nuevo tipo de dirección con firmas basadas en funciones hash (SHRINCS) y una curva elíptica más grande (P-521).",
+      "porQueImporta": "Es una propuesta, no un cambio aprobado: el grupo dice que trabaja para presentar borradores (BIP) con código. Como grupo, no toma postura sobre congelar o quemar las monedas vulnerables.",
+      "en": {
+        "titulo": "Ten developers propose new signatures for Bitcoin",
+        "resumen": "On 07/12, ten Bitcoin developers published a high-level design for moving to more conservative cryptography: a new output type with hash-based signatures (SHRINCS) and a larger elliptic curve (P-521).",
+        "porQueImporta": "It is a proposal, not an approved change: the group says it is working towards draft BIPs with code. As a group, it takes no stance on freezing or burning vulnerable coins.",
+        "tituloInformativo": "Ten Bitcoin developers publish on 07/12 a design for a new output type with SHRINCS and P-521 signatures"
+      },
+      "fuente": {
+        "nombre": "Delving Bitcoin, foro técnico de los desarrolladores de Bitcoin (07/12/2026)",
+        "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-08",
+      "tituloInformativo": "Diez desarrolladores de Bitcoin publican el 07/12 un diseño con firmas SHRINCS y P-521 para un nuevo tipo de dirección",
+      "imagen": "real-sala-servidores-bastidores"
+    },
+    {
+      "id": "reino-unido-hoja-ruta-tokenizacion-2028",
+      "fecha": "2026-12-07",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Reino Unido fija 2028 para su régimen de valores tokenizados",
+      "resumen": "La FCA y el Banco de Inglaterra publicaron el 07/12 una hoja de ruta con 18 medidas para la tokenización en los mercados mayoristas. Incluye un régimen permanente para emitir y liquidar valores tokenizados a mediados de 2028.",
+      "porQueImporta": "Es un calendario, no una norma ya en vigor. Mientras tanto, las empresas pueden emitir, negociar y liquidar valores digitales en el entorno de pruebas (Digital Securities Sandbox).",
+      "en": {
+        "titulo": "UK sets 2028 for its tokenised securities regime",
+        "resumen": "On 07/12, the FCA and the Bank of England published a roadmap of 18 initiatives for tokenisation in wholesale markets. It includes a permanent regime for issuing and settling tokenised securities by mid-2028.",
+        "porQueImporta": "It is a timetable, not a rule already in force. In the meantime, firms can issue, trade and settle digital securities in the Digital Securities Sandbox.",
+        "tituloInformativo": "FCA and Bank of England publish on 07/12 a tokenisation roadmap with 18 initiatives and a permanent regime by mid-2028"
+      },
+      "fuente": {
+        "nombre": "FCA, comunicado (07/12/2026)",
+        "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-08",
+      "tituloInformativo": "La FCA y el Banco de Inglaterra publican el 07/12 una hoja de ruta con 18 medidas y un régimen permanente a mediados de 2028",
+      "imagen": "real-servidores-cables"
+    },
+    {
+      "id": "clearstream-euroclear-red-eurobonos",
+      "fecha": "2026-12-07",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "UE",
       "titulo": "Clearstream y Euroclear preparan una red para eurobonos",
@@ -23,14 +71,14 @@
         "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-07",
+      "consultadaEl": "2026-12-08",
       "tituloInformativo": "Clearstream y Euroclear anuncian el 07/12 una futura red europea de activos digitales, con los eurobonos como primer caso de uso",
       "imagen": "real-bolsa-francfort-toro-oso"
     },
     {
       "id": "dtcc-broadridge-voto-acciones-tokenizadas",
       "fecha": "2026-12-07",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "DTCC prepara el voto en acciones tokenizadas",
@@ -47,153 +95,105 @@
         "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-07",
+      "consultadaEl": "2026-12-08",
       "tituloInformativo": "DTCC y Broadridge anuncian un servicio de voto para acciones tokenizadas y apuntan al primer semestre de 2027",
       "imagen": "real-bolsa-nueva-york-fachada"
     },
     {
-      "id": "reino-unido-sandbox-valores-2032",
-      "fecha": "2026-12-07",
-      "seccion": "hoy",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "Reino Unido amplía su sandbox de valores hasta 2032",
-      "resumen": "El Tesoro británico anunció el 07/12 que ampliará hasta 2032 el entorno de pruebas de valores digitales. El Banco de Inglaterra prevé una vía para comenzar actividad real con controles proporcionados a su escala.",
-      "porQueImporta": "El anuncio acompaña la hoja de ruta de tokenización del Banco de Inglaterra y la FCA para el mercado mayorista.",
-      "en": {
-        "titulo": "UK extends its digital securities sandbox to 2032",
-        "resumen": "On 07/12, the UK Treasury announced that the Digital Securities Sandbox will run until 2032. The Bank of England plans a route for earlier live activity with controls scaled to its size.",
-        "porQueImporta": "The announcement accompanies the Bank of England and FCA’s tokenisation roadmap for wholesale markets.",
-        "tituloInformativo": "The UK Treasury announces on 07/12 that it will extend the Digital Securities Sandbox to 2032"
-      },
-      "fuente": {
-        "nombre": "HM Treasury, comunicado oficial (07/12/2026)",
-        "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-12-07",
-      "tituloInformativo": "El Tesoro británico anuncia el 07/12 la ampliación hasta 2032 del entorno de pruebas de valores digitales",
-      "imagen": "banco-sala"
-    },
-    {
-      "id": "hanwha-securitize-etf-tokenizados",
-      "fecha": "2026-12-07",
+      "id": "broadridge-repo-tokenizado-record-noviembre",
+      "fecha": "2026-12-03",
       "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "Hanwha y Securitize estudian tokenizar ETF",
-      "resumen": "Hanwha Asset Management y Securitize firmaron un memorando para estudiar la tokenización de productos financieros y su distribución en cadena. La primera línea de trabajo son los ETF de cotización estadounidense.",
-      "porQueImporta": "También estudiarán fondos monetarios en won y ETF coreanos. El acuerdo deja para más adelante los productos concretos y las condiciones de distribución.",
+      "titulo": "Broadridge: 397.000 millones de dólares al día en repos",
+      "resumen": "Broadridge comunicó el 03/12 que su plataforma de repos en registro distribuido (DLR) procesó en noviembre una media récord de 397.000 millones de dólares al día, un 8 % más que un año antes. En el mes liquidó 7,7 billones de dólares.",
+      "porQueImporta": "Es volumen de operaciones de financiación entre instituciones, no el valor de los activos tokenizados ni algo que pueda contratar un particular.",
       "en": {
-        "titulo": "Hanwha and Securitize explore tokenised ETFs",
-        "resumen": "Hanwha Asset Management and Securitize signed a memorandum to explore tokenising financial products and distributing them on-chain. The first area of focus is US-listed ETFs.",
-        "porQueImporta": "They also plan to explore Korean-won money market funds and Korean ETFs. Specific products and distribution terms will come later.",
-        "tituloInformativo": "Hanwha Asset Management and Securitize announce a memorandum to explore tokenising ETFs and other products"
+        "titulo": "Broadridge handles $397 billion a day in tokenised repo",
+        "resumen": "On 03/12, Broadridge said its Distributed Ledger Repo (DLR) platform processed a record average of $397 billion a day in November, up 8% from a year earlier. Total settled volume in the month was $7.7 trillion.",
+        "porQueImporta": "This is trading volume in institutional financing, not the value of tokenised assets, and not something a retail investor can access.",
+        "tituloInformativo": "Broadridge reports on 03/12 a record $397 billion in average daily repo volume on DLR in November"
       },
       "fuente": {
-        "nombre": "Securitize, comunicado con Hanwha Asset Management (07/12/2026)",
-        "url": "https://www.prnewswire.com/news-releases/securitize-and-hanwha-asset-management-sign-tokenization-mou-302958636.html",
+        "nombre": "Broadridge, comunicado (03/12/2026)",
+        "url": "https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-07",
-      "tituloInformativo": "Hanwha Asset Management y Securitize anuncian un memorando para explorar la tokenización de ETF y otros productos",
+      "consultadaEl": "2026-12-08",
+      "tituloInformativo": "Broadridge comunica el 03/12 un récord de 397.000 millones de dólares diarios en repos con DLR en noviembre",
+      "imagen": "real-pantalla-cotizaciones-grafico"
+    },
+    {
+      "id": "basilea-revisa-norma-cripto-bancos",
+      "fecha": "2026-12-03",
+      "seccion": "importante",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Basilea revisa cómo cuentan los bancos sus criptoactivos",
+      "resumen": "El Comité de Basilea informó el 03/12 de que sigue revisando partes concretas de su norma sobre las exposiciones de los bancos a criptoactivos. Dará una actualización en el primer trimestre de 2027.",
+      "porQueImporta": "Es una revisión en marcha, no un cambio de requisitos. El Comité fija estándares para los bancos, pero sus decisiones no tienen fuerza legal: las aplica cada país.",
+      "en": {
+        "titulo": "Basel reviews how banks treat cryptoassets",
+        "resumen": "On 03/12, the Basel Committee said it is continuing its review of targeted elements of its prudential standard for banks’ cryptoasset exposures. It will give an update in the first quarter of 2027.",
+        "porQueImporta": "It is an ongoing review, not a change in requirements. The Committee sets standards for banks, but its decisions have no legal force: each country applies them.",
+        "tituloInformativo": "The Basel Committee says on 03/12 it continues reviewing its cryptoasset standard and will update in Q1 2027"
+      },
+      "fuente": {
+        "nombre": "Banco de Pagos Internacionales (BIS), comunicado del Comité de Basilea (03/12/2026)",
+        "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-08",
+      "tituloInformativo": "El Comité de Basilea sigue revisando su norma de criptoactivos para bancos y dará novedades en el primer trimestre de 2027",
+      "imagen": "real-cajero-teclado"
+    },
+    {
+      "id": "wintermute-alpaca-acciones-tokenizadas-24-7",
+      "fecha": "2026-12-03",
+      "seccion": "importante",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Wintermute puede canjear acciones en token a cualquier hora",
+      "resumen": "Alpaca anunció el 03/12 que Wintermute ya actúa en su red de tokenización como proveedor de liquidez: puede crear y canjear tokens de acciones estadounidenses compatibles contra las acciones reales, a cualquier hora y cualquier día.",
+      "porQueImporta": "Alpaca custodia las acciones, no el token. El acuerdo es entre instituciones: no abre por sí mismo la compra de estos tokens a particulares ni elimina sus riesgos.",
+      "en": {
+        "titulo": "Wintermute can now mint and redeem tokenized US shares 24/7",
+        "resumen": "On 03/12, Alpaca announced that Wintermute is now live as a liquidity provider on its tokenization network: it can mint and redeem supported tokenized US equities against the underlying shares, 24/7.",
+        "porQueImporta": "Alpaca holds the shares, not the token. The arrangement is between institutions: on its own it does not open these tokens to retail investors or remove their risks.",
+        "tituloInformativo": "Alpaca announces on 03/12 that Wintermute can mint and redeem tokenized US equities 24/7 on its network"
+      },
+      "fuente": {
+        "nombre": "Alpaca, blog (03/12/2026)",
+        "url": "https://alpaca.markets/blog/wintermute-joins-alpacas-instant-tokenization-network-to-expand-liquidity-for-tokenized-us-equities/",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-08",
+      "tituloInformativo": "Alpaca anuncia el 03/12 que Wintermute puede crear y canjear tokens de acciones de EE. UU. a cualquier hora",
       "imagen": "acciones-movil"
     },
     {
-      "id": "lch-tres-pilotos-garantias-tokenizadas",
-      "fecha": "2026-12-07",
+      "id": "hkex-piloto-creditos-carbono-tokenizados",
+      "fecha": "2026-12-02",
       "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "LCH completa tres pruebas de garantías digitales",
-      "resumen": "LCH completó dos pruebas de movimiento y custodia de deuda pública tokenizada fuera del horario ordinario, con Euroclear y la red de J.P. Morgan. En una tercera prueba usó dinero de banco central tokenizado en Pontes.",
-      "porQueImporta": "Las pruebas midieron cómo mover garantías fuera de horario y liquidar en dinero del banco central. LCH presenta los resultados como base para futuros servicios.",
+      "titulo": "La bolsa de Hong Kong prueba créditos de carbono en token",
+      "resumen": "HKEX completó el 02/12 una prueba de liquidación de créditos de carbono tokenizados en su mercado Core Climate, con una operación entre dos usuarios fuera de mercado. En 2027 quiere probar recibos de almacén de materias primas.",
+      "porQueImporta": "Es un piloto para su futura plataforma de tokenización, no un mercado abierto: no hay créditos de carbono tokenizados a la venta para el público por este anuncio.",
       "en": {
-        "titulo": "LCH completes three digital collateral trials",
-        "resumen": "LCH completed two out-of-hours tests for moving and holding tokenised government bonds, using Euroclear and J.P. Morgan’s network. Its third trial used tokenised central bank money on Pontes.",
-        "porQueImporta": "The trials explored how to move collateral outside settlement hours and settle in central bank money. LCH presents the findings as groundwork for future services.",
-        "tituloInformativo": "LCH reports three digital collateral and settlement pilots with Euroclear, Kinexys and Pontes"
+        "titulo": "Hong Kong’s exchange tests tokenised carbon credits",
+        "resumen": "On 02/12, HKEX completed a pilot settling tokenised carbon credits on its Core Climate marketplace, through an over-the-counter trade between two users. In 2027 it plans a pilot with commodity warehouse receipts.",
+        "porQueImporta": "It is a pilot for its future tokenisation platform, not an open market: this announcement does not put tokenised carbon credits on sale to the public.",
+        "tituloInformativo": "HKEX completes on 02/12 a tokenised carbon credit settlement pilot on Core Climate"
       },
       "fuente": {
-        "nombre": "LSEG, comunicado de LCH (07/12/2026)",
-        "url": "https://www.lseg.com/en/media-centre/press-releases/lch/2026/lch-advances-tokenised-collateral-with-new-cash-and-non-cash-pilots",
+        "nombre": "HKEX, comunicado (02/12/2026)",
+        "url": "https://www.hkex.com.hk/news/news-release/2026/261202news?sc_lang=en",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-07",
-      "tituloInformativo": "LCH comunica tres pilotos de garantías y liquidación digital con Euroclear, Kinexys y Pontes",
-      "imagen": "real-servidores-cables"
-    },
-    {
-      "id": "seturion-ronda-liquidacion-europa",
-      "fecha": "2026-12-07",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "UE",
-      "titulo": "Nueve instituciones invierten en Seturion",
-      "resumen": "La plataforma de liquidación digital creada por Börse Stuttgart cerró una ronda liderada por Nasdaq Ventures. También participaron SBI, BNY, BNP Paribas, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley y Société Générale.",
-      "porQueImporta": "La financiación se destina al despliegue europeo de la infraestructura de liquidación. La ronda pertenece a la empresa que desarrolla la plataforma.",
-      "en": {
-        "titulo": "Nine institutions invest in Seturion",
-        "resumen": "The digital settlement platform founded by Börse Stuttgart closed a round led by Nasdaq Ventures. SBI, BNY, BNP Paribas, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley and Société Générale also took part.",
-        "porQueImporta": "The investment will support the roll-out of the settlement infrastructure across Europe. The round concerns the company building the platform.",
-        "tituloInformativo": "Seturion reports a funding round with nine institutions to deploy its European digital settlement infrastructure"
-      },
-      "fuente": {
-        "nombre": "SeturionX, anuncio de la ronda (07/12/2026)",
-        "url": "https://seturionx.com/en/nine-leading-global-financial-institutions-invest-in-seturion/",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-07",
-      "tituloInformativo": "Seturion comunica una ronda de nueve instituciones para desplegar su infraestructura europea de liquidación digital",
-      "imagen": "real-sala-servidores-bastidores"
-    },
-    {
-      "id": "shuaa-acuerdos-infraestructura-tokenizacion",
-      "fecha": "2026-12-07",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "SHUAA prepara acuerdos para tokenizar inversiones",
-      "resumen": "SHUAA anunció que firmará memorandos con socios tecnológicos y de mercado durante Abu Dhabi Finance Week. El diseño estudia distribuir productos regulados, incluidos mandatos conformes con la sharía, a institucionales y cualificados.",
-      "porQueImporta": "La posible estructura incluye una filial en Caimán sujeta a requisitos legales y regulatorios. Los memorandos definen la colaboración prevista.",
-      "en": {
-        "titulo": "SHUAA plans deals to tokenise investment products",
-        "resumen": "SHUAA said it will sign memoranda with technology and market partners during Abu Dhabi Finance Week. The plan explores regulated products, including Sharia-compliant strategies, for institutional and qualified investors.",
-        "porQueImporta": "The proposed model includes a Cayman subsidiary subject to legal and regulatory requirements. The memoranda set out the intended collaboration.",
-        "tituloInformativo": "SHUAA announces planned agreements to explore distributing tokenised products to eligible investors"
-      },
-      "fuente": {
-        "nombre": "SHUAA Capital, comunicado presentado en DFM (07/12/2026)",
-        "url": "https://feeds.dfm.ae/documents/efsah/2026/Dec/07/d2110960-53d6-4564-b8fa-56f6f1bd376b/SHUAA%20PR%20E%2007%2012%202026.Pdf.pdf",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-07",
-      "tituloInformativo": "SHUAA comunica acuerdos previstos para explorar la distribución de productos tokenizados a inversores elegibles",
-      "imagen": "moneda-digital"
-    },
-    {
-      "id": "lloyds-cartera-depositos-tokenizados",
-      "fecha": "2026-12-07",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Lloyds abre su cartera de depósitos tokenizados",
-      "resumen": "Lloyds lanzó el 07/12 una cartera para que clientes corporativos e institucionales seleccionados conviertan depósitos bancarios en depósitos tokenizados. Desde la cartera pueden operar con fondos monetarios tokenizados.",
-      "porQueImporta": "El pago y la entrega del activo se ejecutan juntos. El acceso inicial cubre a un grupo reducido de clientes y está prevista su ampliación en 2027.",
-      "en": {
-        "titulo": "Lloyds launches its tokenised deposit wallet",
-        "resumen": "Lloyds launched a wallet on 07/12 that lets selected corporate and institutional clients convert bank deposits into tokenised deposits. The wallet lets them trade tokenised money market funds.",
-        "porQueImporta": "Payment and delivery of the asset take place together. Access is initially limited to a select group of customers, with a broader rollout planned for 2027.",
-        "tituloInformativo": "Lloyds launched a wallet for tokenised deposits and money market fund transactions for selected business clients on 07/12"
-      },
-      "fuente": {
-        "nombre": "Lloyds Banking Group, comunicado (07/12/2026)",
-        "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-07",
-      "tituloInformativo": "Lloyds lanzó el 07/12 una cartera de depósitos tokenizados para determinados clientes corporativos e institucionales",
-      "imagen": "real-cajero-teclado"
+      "consultadaEl": "2026-12-08",
+      "tituloInformativo": "HKEX completa el 02/12 un piloto de liquidación de créditos de carbono tokenizados en Core Climate",
+      "imagen": "planeta-noche"
     }
   ]
 }

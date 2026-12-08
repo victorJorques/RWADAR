@@ -1,0 +1,57 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-08",
+  "etiqueta": "2026-12-08",
+  "revisionAnterior": "e6f86ab2-06fa-31cf-75fd-1a848ad0d945",
+  "revisionNueva": "41fcbe34-eb5d-d913-9c70-c270058bfd95",
+  "decision": "Orden de la dirección del 08/12/2026 («Actualiza la app y la web», con el documento de investigación del día): sale MUFG Realty Token Kioicho, cuyas solicitudes terminan hoy (la ficha de Daiwa da 404 y la emisión es el 09/12); Spiko ya no excluye a Bulgaria y se releen EUTBL, USTBL y Smart Cash Euro (VL del 07/12, mismas rentabilidades); se releen seis fichas de reventa de Brickwise (Sonnleithnergasse: orden de venta de menor importe 100 € → 88 €). mTBILL y Boss Info no se pudieron releer: conservan su comprobación. El radar no cambia. Cartagena 16 y Hausera, idénticas y las primeras.",
+  "archivos": {
+    "altas.json": "8f07864adc8446e4f2f710f2e35ddde8767cf1e12a246f352b2c1329069c59bd",
+    "fuentes/lecturas-brickwise.json": "5e5cd7bf044e683d5f76a106c6b237c9c523280775f927f8b993f56643e3b0ac",
+    "fuentes/lecturas-control-hausera.json": "523e3f1f21fa0f071437412c75886eedf5c70d5d33eba8f95b79e43f91f660ea",
+    "fuentes/lecturas-kioicho.json": "2d9065921a91523f525df689acffd33e1d1b147309e69e826572d71bdf47b099",
+    "fuentes/lecturas-spiko.json": "d9d6261e8956bb2dfccc19def0d7dc23356da3806b737960de3edf93de12e193"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "vivienda-sonnleithnergasse-2-viena",
+    "apartamento-vacacional-hinterstoder-50",
+    "drautalresidenz-paternion",
+    "fotovoltaica-cohotel",
+    "fotovoltaica-greenpoint",
+    "vivienda-pluddemanngasse-101-graz",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-smart-cash-euro",
+    "spiko-letras-del-tesoro-dolar"
+  ],
+  "retiradas": [
+    {
+      "slug": "mufg-realty-token-kioicho",
+      "url": "https://japan-st.jp/issues/2026-12-muream-118-tokyo-garden-terrace-kioicho/",
+      "literales": [
+        "発行前（2026-12-09 発行予定）",
+        "発行日 2026-12-09"
+      ],
+      "motivo": "Solicitudes cerradas: el plazo terminaba hoy, 08/12/2026 (en línea, el 03/12), y la emisión es el 09/12/2026 según el registro de japan-st.jp; la ficha de Daiwa responde hoy 404 y su listado de valores tokenizados ya no la incluye. Sale del escaparate; queda en las revisiones anteriores."
+    }
+  ],
+  "cambiosRadar": [],
+  "lecturasNoValidas": [
+    {
+      "id": "daiwa-kioicho",
+      "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-08T10:39:49Z – 2026-12-08T10:39:53Z"
+}

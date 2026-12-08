@@ -1,0 +1,10 @@
+{
+ "hausera-cartagena16": {
+  "url": "https://hausera.io/propiedad/cartagena_16/",
+  "horaUtc": "2026-12-08T10:48:45Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-cartagena16.txt",
+  "sha256": "1389ba146b56ebe3ac863b09d77bbc47ad691b7159dd9e0760b9ec33b4172dd9",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

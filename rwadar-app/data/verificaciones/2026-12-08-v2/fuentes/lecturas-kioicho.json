@@ -1,0 +1,26 @@
+{
+ "daiwa-kioicho": {
+  "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/",
+  "horaUtc": "2026-12-08T10:44:49Z",
+  "http": 404,
+  "archivo": "fuentes/daiwa-kioicho.txt",
+  "sha256": "4ac76e97ff9581e2ef43730d497c31a667a2e3cda0378abbbd9f1e6047b8c26d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "daiwa-st": {
+  "url": "https://www.daiwa.jp/products/securitytoken/",
+  "horaUtc": "2026-12-08T10:44:55Z",
+  "http": 200,
+  "archivo": "fuentes/daiwa-st.txt",
+  "sha256": "378420887bb35a895172bda6bda0b6656c793f6cac3736afbd33a3d1373918ff",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "japanst-kioicho": {
+  "url": "https://japan-st.jp/issues/2026-12-muream-118-tokyo-garden-terrace-kioicho/",
+  "horaUtc": "2026-12-08T10:45:01Z",
+  "http": 200,
+  "archivo": "fuentes/japanst-kioicho.txt",
+  "sha256": "d4f33e87ffc5e301a8e7276d5f7a9d61871a0bdbe2ba5fdcb09f3026d2036164",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

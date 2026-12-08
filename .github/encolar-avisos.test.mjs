@@ -3,7 +3,7 @@
 // Uso: node --test .github/encolar-avisos.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { comprobarAviso } from '../rwadar-app/encolar-avisos.mjs';
+import { comprobarAviso, turnosPrevistos, turnoDelUltimo, enEspana, fraseTurno, HORAS_AVISO } from '../rwadar-app/encolar-avisos.mjs';
 
 const bueno = { titulo: 'Hay un token de Tesla que no te hace dueño de nada. ¿Sabías cuál?', texto: 'Te lo contamos en la app.',
   enlace: 'https://rwadar.pages.dev/' };
@@ -22,4 +22,28 @@ test('rechaza lo que la base rechazaría', () => {
     { ...bueno, titulo: 'x'.repeat(91) }, { ...bueno, texto: 'Dos\nlíneas' }, { ...bueno, enlace: 'https://evil.example/' },
     { ...bueno, enlace: 'https://rwadar.app/' }, { ...bueno, tipo: 'ofertas' }, null,
   ]) assert.notDeepEqual(comprobarAviso(malo), [], JSON.stringify(malo));
+});
+
+// El reloj de los avisos es el de España, no el de GitHub ni el de la máquina (UTC).
+test('los turnos se calculan con la hora de España, en invierno y en verano', () => {
+  // Invierno: 11:56 en España (10:56 UTC). Siguiente turno, las 13 h = 12:00 UTC.
+  const invierno = turnosPrevistos('2026-12-08T10:56:00Z', 8).map((d) => d.toISOString());
+  assert.deepEqual(invierno.slice(0, 5), ['2026-12-08T12:00:00.000Z', '2026-12-08T14:00:00.000Z', '2026-12-08T16:00:00.000Z',
+    '2026-12-08T18:00:00.000Z', '2026-12-08T20:00:00.000Z']);
+  assert.equal(invierno[5], '2026-12-09T08:00:00.000Z'); // las 9 h del día siguiente
+  // Verano: las 9 h de España son las 07:00 UTC.
+  assert.equal(turnosPrevistos('2027-07-01T00:00:00Z', 1)[0].toISOString(), '2027-07-01T07:00:00.000Z');
+  // El día del cambio de hora (28/03/2027) siguen siendo 7 turnos, a las mismas horas de España.
+  const cambio = turnosPrevistos('2027-03-27T21:30:00Z', 7);
+  assert.deepEqual(cambio.map((d) => enEspana(d)), HORAS_AVISO.map((h) => `dom 28/03 a las ${h} h`));
+  assert.equal(enEspana(new Date('2026-12-08T12:00:00Z')), 'mar 08/12 a las 13 h');
+});
+
+test('avisa si un aviso caducaría (48 h) antes de que le toque', () => {
+  const ahora = '2026-12-08T13:00:00Z'; // 14:00 en España; quedan hoy 15, 17, 19 y 21
+  assert.equal(turnoDelUltimo(ahora, 4).sale.toISOString(), '2026-12-08T20:00:00.000Z');
+  assert.equal(turnoDelUltimo(ahora, 14).caduca, false); // 4 hoy + 7 mañana + 3 pasado: sale a las 13 h, a las 47 h
+  assert.equal(turnoDelUltimo(ahora, 15).caduca, true); // le tocaría a las 15 h de pasado mañana: 49 h
+  assert.match(fraseTurno(ahora, 16), /NO saldría/);
+  assert.match(fraseTurno(ahora, 5), /mié 09\/12 a las 9 h \(hora de España\)/);
 });
