@@ -17,7 +17,8 @@
  * ninguno. Después lanza «Avisar novedad» con `accion: encolar` una vez por
  * aviso y espera a que cada ejecución acabe en verde antes de lanzar la
  * siguiente (GitHub solo guarda una ejecución en espera por grupo: lanzarlas
- * seguidas perdería avisos). «Soltar avisos» los publica uno cada 2 horas.
+ * seguidas perdería avisos). El reloj de la base (migración 44) los publica
+ * uno cada 2 horas: a las 9, 11, 13, 15, 17, 19 y 21 h de España.
  */
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -97,7 +98,7 @@ async function main() {
     return;
   }
   for (const [i, a] of avisos.entries()) await encolarUno(a, i);
-  console.log(`${avisos.length} aviso(s) en la cola. «Soltar avisos» publica uno cada 2 horas de 09:00 a 22:00 (España).`);
+  console.log(`${avisos.length} aviso(s) en la cola. Salen uno cada 2 horas: a las 9, 11, 13, 15, 17, 19 y 21 h (España).`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

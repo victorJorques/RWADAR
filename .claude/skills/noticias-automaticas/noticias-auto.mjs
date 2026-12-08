@@ -339,7 +339,7 @@ const ORDENES = {
     const r = avisoNoticiasNuevas({ antes, ahora, fecha, recientes });
     escribirJSON(path.join(trabajo, 'aviso-usuarios.json'), { fecha, ...r });
     if (!r.aviso) throw new Nada(r.motivo);
-    return { mensaje: `Noticias nuevas: ${r.nuevas.length}. Encola con «Avisar novedad» (encolar, novedad, ENVIAR; sale con «Soltar avisos», uno cada 2 h):
+    return { mensaje: `Noticias nuevas: ${r.nuevas.length}. Encola con «Avisar novedad» (encolar, novedad, ENVIAR; sale con el reloj de la base, uno cada 2 h):
   título: ${r.aviso.titulo}
   texto: ${r.aviso.texto}
   enlace: ${r.aviso.enlace}`, datos: r };

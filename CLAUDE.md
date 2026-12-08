@@ -30,26 +30,24 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
   texto en llano sin «oportunidad», «rentabilidad», «garantiz…» ni %, enlace a
   la página donde se ve, confirmación `ENVIAR`). Esta orden es el permiso para
   ese aviso; no hace falta pedirlo cada vez.
-- **Una notificación cada 2 horas, no todas de golpe** (orden permanente de
-  Víctor del 07/12/2026: «que dividas todo lo que salga en el día para que cada
-  2 horas salga una notificación»). Lo nuevo del día se reparte en varios
-  avisos (p. ej., uno por las plataformas nuevas, otro por las ofertas, uno por
-  cada noticia que lo merezca), cada uno con su gancho, y se meten en la cola:
-  «Avisar novedad» con `accion: encolar` (para varios, `node
-  rwadar-app/encolar-avisos.mjs avisos.json`, que los comprueba y los lanza de
-  uno en uno). «Soltar avisos» (`soltar-avisos.yml`, solo) publica el más
-  antiguo cada 2 horas, de 09:00 a 22:00 en España: caben 7 al día y lo que
-  sobra sale al día siguiente (un aviso con más de 48 h en la cola ya no sale).
+- **Una notificación cada 2 horas, todo el día** (órdenes permanentes de
+  Víctor del 07/12/2026 y del 08/12/2026: «que dividas todo lo que salga en el
+  día para que cada 2 horas salga una notificación», «todas las noticias y
+  todo lo que te pasa ChatGPT lo organices y envíes notificación cada 2 horas»,
+  «que parezca que estamos todo el día trabajando buscando ofertas y noticias,
+  porque no todo sale a la vez»). **El documento que pasa Víctor cada mañana se
+  convierte en los avisos del día:** uno por cosa que lo merezca (cada
+  noticia, cada oferta que cambia o abre, las plataformas, el gráfico del
+  mercado), cada uno con su gancho y en el orden en que conviene que salgan,
+  repartidos para que RWAdar se note activo de la mañana a la noche. Se meten
+  en la cola en cuanto lo publicado los respalda: `node
+  rwadar-app/encolar-avisos.mjs avisos.json` (comprueba todos y lanza «Avisar
+  novedad» con `accion: encolar`, de uno en uno). **El reloj de la base**
+  (migración 44, reloj `rwadar-cola-avisos` de Supabase) publica el más
+  antiguo a las **9, 11, 13, 15, 17, 19 y 21 h de España**: 7 al día; lo que
+  sobra sale al día siguiente y un aviso con más de 48 h en la cola ya no
+  sale. Si salió otro aviso hace menos de 1 h 55 min, ese turno se salta.
   `accion: anunciar` (al momento) solo para lo que no puede esperar.
-  **El documento de la mañana se convierte en avisos** (Víctor, 07/12/2026:
-  «todas las noticias y todo lo que te pasa ChatGPT lo organices y envíes
-  notificación cada 2 horas»): de cada paquete del día que pasa Víctor salen
-  avisos separados, uno por cosa que lo merezca (cada noticia, cada oferta que
-  cambia o abre, las plataformas, el gráfico del mercado), en el orden en que
-  conviene que salgan, y todos a la cola en cuanto lo publicado los respalda.
-  Con 7 huecos al día, lo que sobra se encola al día siguiente. «Avisar
-  novedad» despierta a «Soltar avisos» al encolar, y este sigue vivo mientras
-  haya cola: no depende del reloj de GitHub, que llegaba con 10-13 h de retraso.
 - **Avisos con gancho** (orden permanente de Víctor del 27/11/2026: «acuérdate
   de escribir con gancho la notificación a la gente para que entren a la app y
   la web»). El título y el texto de cada aviso se escriben para que den ganas de
