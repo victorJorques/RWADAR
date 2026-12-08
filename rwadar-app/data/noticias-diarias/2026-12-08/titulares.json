@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "fecha": "2026-12-08",
+  "guia": {
+    "ruta": "rwadar-editorial-source/noticias/GUIA-TITULARES.md",
+    "sha256": "728b4c59aa61ee47b0e3eaabc1a30e826866c9859f3c40e4777a675b4a57de6f"
+  },
+  "noticias": [
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "propuestas": {
+        "es": [
+          "Bitcoin ya tiene diseño para cambiar su criptografía",
+          "Diez desarrolladores proponen nuevas firmas para Bitcoin",
+          "Bitcoin estudia firmas que resistan al ordenador cuántico"
+        ],
+        "en": [
+          "Bitcoin now has a design to change its cryptography",
+          "Ten developers propose new signatures for Bitcoin",
+          "Bitcoin weighs signatures built to resist quantum computers"
+        ]
+      },
+      "elegido": {
+        "es": "Diez desarrolladores proponen nuevas firmas para Bitcoin",
+        "en": "Ten developers propose new signatures for Bitcoin"
+      },
+      "motivo": "Dice lo que hay de nuevo (un diseño concreto) sin darlo por aprobado; el detalle aclara que es una propuesta. (titular corregido por el verificador) (titular corregido por el verificador)",
+      "heredado": null,
+      "foto": {
+        "clave": "real-sala-servidores-bastidores",
+        "encaje": "propia",
+        "alternativas": [
+          "real-servidores-cables"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "reino-unido-hoja-ruta-tokenizacion-2028",
+      "propuestas": {
+        "es": [
+          "Reino Unido fija 2028 para su régimen de valores tokenizados",
+          "Londres pone fecha a su mercado de valores en token: 2028",
+          "18 medidas y una fecha: el plan británico para tokenizar"
+        ],
+        "en": [
+          "UK sets 2028 for its tokenised securities regime",
+          "London puts a date on tokenised securities: 2028",
+          "18 initiatives and a date: the UK plan for tokenisation"
+        ]
+      },
+      "elegido": {
+        "es": "Reino Unido fija 2028 para su régimen de valores tokenizados",
+        "en": "UK sets 2028 for its tokenised securities regime"
+      },
+      "motivo": "País, fecha y de qué se trata en una línea; es el dato que cambia para el lector.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-servidores-cables",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "clearstream-euroclear-red-eurobonos",
+      "propuestas": {
+        "es": [
+          "Clearstream y Euroclear preparan una red para eurobonos",
+          "Una red europea para eurobonos, con 2028 en el horizonte",
+          "Dos depositarios preparan una red para eurobonos"
+        ],
+        "en": [
+          "Clearstream and Euroclear plan a network for Eurobonds",
+          "A European network for Eurobonds aims for 2028",
+          "Two depositories plan a network for Eurobonds"
+        ]
+      },
+      "elegido": {
+        "es": "Clearstream y Euroclear preparan una red para eurobonos",
+        "en": "Clearstream and Euroclear plan a network for Eurobonds"
+      },
+      "motivo": "Identifica los operadores y el primer caso de uso. La fecha es un objetivo.",
+      "heredado": "2026-12-07",
+      "foto": {
+        "clave": "real-bolsa-francfort-toro-oso",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
+      "propuestas": {
+        "es": [
+          "DTCC prepara el voto en acciones tokenizadas",
+          "El voto de acciones tokenizadas, a prueba en DTCC",
+          "DTCC y Broadridge prueban el voto en cadena"
+        ],
+        "en": [
+          "DTCC plans voting for tokenised equities",
+          "DTCC and Broadridge test on-chain voting",
+          "Tokenised equity voting goes on trial at DTCC"
+        ]
+      },
+      "elegido": {
+        "es": "DTCC prepara el voto en acciones tokenizadas",
+        "en": "DTCC plans voting for tokenised equities"
+      },
+      "motivo": "Reúne el servicio concreto y el emisor del anuncio.",
+      "heredado": "2026-12-07",
+      "foto": {
+        "clave": "real-bolsa-nueva-york-fachada",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "broadridge-repo-tokenizado-record-noviembre",
+      "propuestas": {
+        "es": [
+          "Broadridge: 397.000 millones de dólares al día en repos",
+          "Récord en repos con token: 397.000 millones al día",
+          "397.000 millones de dólares al día: récord de Broadridge"
+        ],
+        "en": [
+          "Broadridge handles $397 billion a day in tokenised repo",
+          "Tokenised repo hits a record $397 billion a day",
+          "$397 billion a day: Broadridge’s record month"
+        ]
+      },
+      "elegido": {
+        "es": "Broadridge: 397.000 millones de dólares al día en repos",
+        "en": "Broadridge handles $397 billion a day in tokenised repo"
+      },
+      "motivo": "La cifra de la fuente y quién la da; el detalle aclara que es volumen entre instituciones.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-pantalla-cotizaciones-grafico",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "basilea-revisa-norma-cripto-bancos",
+      "propuestas": {
+        "es": [
+          "Basilea revisa cómo cuentan los bancos sus criptoactivos",
+          "Basilea sigue revisando su norma de criptoactivos",
+          "Bancos y criptoactivos: Basilea dará novedades en 2027"
+        ],
+        "en": [
+          "Basel reviews how banks treat cryptoassets",
+          "The Basel Committee keeps reviewing its cryptoasset standard",
+          "Banks and cryptoassets: Basel to update in 2027"
+        ]
+      },
+      "elegido": {
+        "es": "Basilea revisa cómo cuentan los bancos sus criptoactivos",
+        "en": "Basel reviews how banks treat cryptoassets"
+      },
+      "motivo": "Llano y exacto: es una revisión, no un cambio de norma.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-cajero-teclado",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "wintermute-alpaca-acciones-tokenizadas-24-7",
+      "propuestas": {
+        "es": [
+          "Acciones de EE. UU. en token, canjeables a cualquier hora",
+          "Wintermute crea y canjea acciones en token con Alpaca",
+          "Acciones en token: crear y canjear sin esperar a la bolsa",
+          "Wintermute puede canjear acciones en token a cualquier hora"
+        ],
+        "en": [
+          "US shares on-chain, minted and redeemed at any hour",
+          "Wintermute now mints and redeems tokenized shares on Alpaca",
+          "Tokenized shares: minting without waiting for the bell",
+          "Wintermute can now mint and redeem tokenized US shares 24/7"
+        ]
+      },
+      "elegido": {
+        "es": "Wintermute puede canjear acciones en token a cualquier hora",
+        "en": "Wintermute can now mint and redeem tokenized US shares 24/7"
+      },
+      "motivo": "Lo que cambia (a cualquier hora) antes que los nombres, poco conocidos para el lector. (titular corregido por el verificador) (titular corregido por el verificador)",
+      "heredado": null,
+      "foto": {
+        "clave": "acciones-movil",
+        "encaje": "propia",
+        "alternativas": [
+          "real-pantalla-cotizaciones-grafico"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "hkex-piloto-creditos-carbono-tokenizados",
+      "propuestas": {
+        "es": [
+          "La bolsa de Hong Kong prueba créditos de carbono en token",
+          "Hong Kong liquida en una prueba créditos de carbono en token",
+          "Créditos de carbono en token: la prueba de Hong Kong"
+        ],
+        "en": [
+          "Hong Kong’s exchange tests tokenised carbon credits",
+          "HKEX settles tokenised carbon credits in a pilot",
+          "Tokenised carbon credits: the Hong Kong exchange’s pilot"
+        ]
+      },
+      "elegido": {
+        "es": "La bolsa de Hong Kong prueba créditos de carbono en token",
+        "en": "Hong Kong’s exchange tests tokenised carbon credits"
+      },
+      "motivo": "Quién y qué, con «prueba» para no dar a entender un mercado abierto.",
+      "heredado": null,
+      "foto": {
+        "clave": "planeta-noche",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    }
+  ]
+}

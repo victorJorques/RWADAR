@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "fecha": "2026-12-08",
+  "generado": "2026-12-08T10:59:10.224Z",
+  "fuentes": [
+    {
+      "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 73218,
+      "sha256": "f951b5784484b447b484c4277ce0f6610b8950009f77fd527aafa513cbd66249",
+      "horaUtc": "2026-12-08T10:59:08.387Z",
+      "error": null
+    },
+    {
+      "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 181446,
+      "sha256": "1328579c2def09487410c066c95af145d9b652ac8a1e034cb5277d0b660c2a94",
+      "horaUtc": "2026-12-08T10:59:08.431Z",
+      "error": null
+    },
+    {
+      "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
+      "http": 200,
+      "tipo": "text/html;charset=UTF-8",
+      "bytes": 100991,
+      "sha256": "d50ebdf7b3556518aa38dad5f5d7846d92d02ac2e9b3e451ef11c22d87deb4de",
+      "horaUtc": "2026-12-08T10:59:08.432Z",
+      "error": null
+    },
+    {
+      "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 324197,
+      "sha256": "4d3200c74de4173eb41008e54a5c236789fbd5fc94a336ec65a9896f6522a5b5",
+      "horaUtc": "2026-12-08T10:59:08.433Z",
+      "error": null
+    },
+    {
+      "url": "https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november",
+      "http": 200,
+      "tipo": "text/html;charset=UTF-8",
+      "bytes": 222688,
+      "sha256": "e3acd39dc449dcfb9d9d1104e82667235b5a7e951cee864b830dded26fd2bc67",
+      "horaUtc": "2026-12-08T10:59:08.434Z",
+      "error": null
+    },
+    {
+      "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 120584,
+      "sha256": "bd327b60a59ecefadb1428a80f20cebad171747b4174878176ac06612f4c9576",
+      "horaUtc": "2026-12-08T10:59:08.435Z",
+      "error": null
+    },
+    {
+      "url": "https://alpaca.markets/blog/wintermute-joins-alpacas-instant-tokenization-network-to-expand-liquidity-for-tokenized-us-equities/",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 125766,
+      "sha256": "e73aa4bf7d4910520904b1223bea72699cb0e7402997fb18bbfea4c8aabfe724",
+      "horaUtc": "2026-12-08T10:59:08.436Z",
+      "error": null
+    },
+    {
+      "url": "https://www.hkex.com.hk/news/news-release/2026/261202news?sc_lang=en",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 240324,
+      "sha256": "c7dee966eef419dc75c983355e560e2584a1f54ae04efbf142a33963cc752d1d",
+      "horaUtc": "2026-12-08T10:59:08.436Z",
+      "error": null
+    }
+  ]
+}

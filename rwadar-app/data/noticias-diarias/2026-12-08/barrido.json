@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "fecha": "2026-12-08",
+  "inicioUtc": "2026-12-08T10:59:04.475Z",
+  "finUtc": "2026-12-08T10:59:06.147Z",
+  "desde": "2026-12-07",
+  "fuentes": [
+    {
+      "id": "cnmv-notas",
+      "nombre": "CNMV, notas de prensa",
+      "url": "https://www.cnmv.es/portal/aldia/notasprensa",
+      "critica": true,
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 242428,
+      "sha256": "4eafd6587377c68c42050422243a45aa75d7b774193b27cc13dc521aea9d0dd5",
+      "horaUtc": "2026-12-08T10:59:04.475Z",
+      "error": null,
+      "cambia": false,
+      "leidos": 10,
+      "fueraDelSector": 0,
+      "omitidosPorNombre": 0,
+      "elementos": [
+        {
+          "fecha": "2026-12-05",
+          "hora": "09:22",
+          "titulo": "La CNMV aprueba la Circular que simplifica la normativa de gestoras de fondos y empresas de servicios de inversión",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b8ff10e30-d6a8-48b9-ad47-1fa002aa898d%7d"
+        },
+        {
+          "fecha": "2026-12-05",
+          "hora": "09:20",
+          "titulo": "Nueva Circular sobre informes financieros semestrales a remitir por los emisores de valores admitidos a negociación",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b8c859bbf-b16a-4471-bac3-a156cdf8133e%7d"
+        },
+        {
+          "fecha": "2026-12-02",
+          "hora": "16:10",
+          "titulo": "Advertencias de entidades no registradas en supervisores internacionales",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b724f0754-60f8-4049-9c4e-3df02c9b3308%7d"
+        },
+        {
+          "fecha": "2026-12-02",
+          "hora": "11:00",
+          "titulo": "La CNMV publica una guía para ayudar a identificar y prevenir las estafas relacionadas con criptoactivos",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be82fba09-0506-4ad8-adc3-b3986edda929%7d"
+        },
+        {
+          "fecha": "2026-12-01",
+          "hora": "14:50",
+          "titulo": "La CNMV convoca la décima edición del Premio de periodismo Antonio Moreno Espejo",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b43aa6b27-bac9-4ccd-9af5-ffa4cebacba4%7d"
+        },
+        {
+          "fecha": "2026-11-30",
+          "hora": "11:20",
+          "titulo": "Advertencias de la CNMV de entidades no registradas",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b00aa8e43-ff46-4c99-81af-ffc4b6ffbba4%7d"
+        },
+        {
+          "fecha": "2026-11-25",
+          "hora": "18:23",
+          "titulo": "Nuevo sistema organizado de contratación en España: Braemar OTF",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b21ccb4f1-bd97-483c-9b8e-8e3d099cce21%7d"
+        },
+        {
+          "fecha": "2026-11-25",
+          "hora": "18:05",
+          "titulo": "La CNMV autoriza la oferta pública voluntaria de adquisición de acciones de Azkoyen presentada por Ohmnia",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b806f32fc-34c0-4b0f-b401-31b2d7cf64f4%7d"
+        },
+        {
+          "fecha": "2026-11-25",
+          "hora": "14:15",
+          "titulo": "Advertencias de entidades no registradas en supervisores internacionales",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b4a2ff209-394f-4d63-8170-a9ed63e761b3%7d"
+        },
+        {
+          "fecha": "2026-11-23",
+          "hora": "12:05",
+          "titulo": "Advertencias de la CNMV de entidades no registradas",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b65e67674-78a5-4888-a025-ad85ecc74493%7d"
+        }
+      ],
+      "nuevos": []
+    },
+    {
+      "id": "esma-rss",
+      "nombre": "ESMA, noticias (RSS)",
+      "url": "https://www.esma.europa.eu/rss.xml",
+      "critica": true,
+      "http": 200,
+      "tipo": "application/rss+xml; charset=utf-8",
+      "bytes": 49731,
+      "sha256": "d79984b74952b98bc495932f832fefb13478cb8297456103bb79374265e0160e",
+      "horaUtc": "2026-12-08T10:59:04.519Z",
+      "error": null,
+      "cambia": false,
+      "leidos": 10,
+      "fueraDelSector": 2,
+      "omitidosPorNombre": 0,
+      "elementos": [
+        {
+          "fecha": "2026-12-01",
+          "hora": "09:37",
+          "titulo": "ESMA and national authorities to examine the use of AI in investment services",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services"
+        },
+        {
+          "fecha": "2026-11-18",
+          "hora": "09:51",
+          "titulo": "DRSP supervisory responsibilities remain unchanged following ESMA assessment",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/drsp-supervisory-responsibilities-remain-unchanged-following-esma-assessment"
+        },
+        {
+          "fecha": "2026-11-09",
+          "hora": "09:54",
+          "titulo": "EU seeks nominations for stakeholder group on tokenisation standards in finance",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance"
+        },
+        {
+          "fecha": "2026-10-29",
+          "hora": "14:26",
+          "titulo": "ESMA publishes latest edition of its newsletter",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-latest-edition-its-newsletter-45"
+        },
+        {
+          "fecha": "2026-10-29",
+          "hora": "10:05",
+          "titulo": "ESMA proposes simpler EU Taxonomy reporting",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-proposes-simpler-eu-taxonomy-reporting"
+        },
+        {
+          "fecha": "2026-10-22",
+          "hora": "16:51",
+          "titulo": "ESMA streamlines several Q&As as part of simplification efforts",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-streamlines-several-qas-part-simplification-efforts"
+        },
+        {
+          "fecha": "2026-10-20",
+          "hora": "14:34",
+          "titulo": "ESMA specifies requirements to facilitate safe use of post-trade risk reduction services",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-specifies-requirements-facilitate-safe-use-post-trade-risk-reduction"
+        },
+        {
+          "fecha": "2026-10-16",
+          "hora": "12:21",
+          "titulo": "ESMA finalises the review of guidelines on the delay in disclosure of inside information",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-finalises-review-guidelines-delay-disclosure-inside-information"
+        }
+      ],
+      "nuevos": []
+    },
+    {
+      "id": "boe-sumario",
+      "nombre": "BOE, sumario del día (API de datos abiertos)",
+      "url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261208",
+      "critica": false,
+      "http": 200,
+      "tipo": "application/xml",
+      "bytes": 70470,
+      "sha256": "82c2441467c9c798ff9014a2a67fb5ad0c76801cdc67f10dbc1b06d9d063c754",
+      "horaUtc": "2026-12-08T10:59:04.520Z",
+      "error": null,
+      "sinEdicion": false,
+      "cambia": true,
+      "leidos": 83,
+      "fueraDelSector": 83,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    },
+    {
+      "id": "consejo-rss",
+      "nombre": "Consejo de la UE, comunicados (RSS)",
+      "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+      "critica": false,
+      "http": 200,
+      "tipo": "text/xml; charset=utf-8",
+      "bytes": 12808,
+      "sha256": "cb3e3b1a495132cef343529f64556b27775fbfd0627cda2743510c21610a76b0",
+      "horaUtc": "2026-12-08T10:59:04.521Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 20,
+      "fueraDelSector": 20,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    },
+    {
+      "id": "bce-rss",
+      "nombre": "BCE, prensa (RSS)",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "critica": false,
+      "http": 200,
+      "tipo": "application/rss+xml",
+      "bytes": 5704,
+      "sha256": "e1a00d03a608bf251d1acaa4e35abdafc7ea0922fd2289c8a5ff2ff4abb2cb29",
+      "horaUtc": "2026-12-08T10:59:04.522Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 15,
+      "fueraDelSector": 15,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    },
+    {
+      "id": "eba-rss",
+      "nombre": "EBA, noticias (RSS)",
+      "url": "https://www.eba.europa.eu/rss.xml",
+      "critica": false,
+      "http": 200,
+      "tipo": "application/rss+xml; charset=utf-8",
+      "bytes": 17420,
+      "sha256": "890308440ef937d8817a30ad98209e50806d34b34ea80002df8cab5496953f23",
+      "horaUtc": "2026-12-08T10:59:04.523Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 10,
+      "fueraDelSector": 10,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    },
+    {
+      "id": "comision-fisma",
+      "nombre": "Comisión Europea, noticias de finanzas (DG FISMA)",
+      "url": "https://finance.ec.europa.eu/finance-news_en",
+      "critica": false,
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 174260,
+      "sha256": "c140696ee9a42ffddc2e0d63246e4295c325492a22a7e00798576c46484092a2",
+      "horaUtc": "2026-12-08T10:59:04.524Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 0,
+      "fueraDelSector": 0,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    }
+  ],
+  "deNoticias": [
+    {
+      "id": "clearstream-euroclear-red-eurobonos",
+      "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
+      "http": 200,
+      "tipo": "text/html;charset=UTF-8",
+      "bytes": 100990,
+      "sha256": "29bbcc00eb177131538311f7cb035f9e05748653a614923fcccc04123876c4cc",
+      "horaUtc": "2026-12-08T10:59:04.525Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
+      "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 324197,
+      "sha256": "4d3200c74de4173eb41008e54a5c236789fbd5fc94a336ec65a9896f6522a5b5",
+      "horaUtc": "2026-12-08T10:59:04.526Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "reino-unido-sandbox-valores-2032",
+      "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 81031,
+      "sha256": "82fdcd2f35ea64fbf46256bb8f8ad2946c608aed4150faa9b4bf92aae715fe05",
+      "horaUtc": "2026-12-08T10:59:04.530Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "hanwha-securitize-etf-tokenizados",
+      "url": "https://www.prnewswire.com/news-releases/securitize-and-hanwha-asset-management-sign-tokenization-mou-302958636.html",
+      "http": 200,
+      "tipo": "text/html",
+      "bytes": 183010,
+      "sha256": "6bd78011ff3f840bcd2fd56d07271b8a50368405096fd25751b444ac8cc0d6a9",
+      "horaUtc": "2026-12-08T10:59:04.532Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "lch-tres-pilotos-garantias-tokenizadas",
+      "url": "https://www.lseg.com/en/media-centre/press-releases/lch/2026/lch-advances-tokenised-collateral-with-new-cash-and-non-cash-pilots",
+      "http": 200,
+      "tipo": "text/html;charset=utf-8",
+      "bytes": 85999,
+      "sha256": "975fe7ce5d2bf3956ccc14d5aab6160dd35167f69a784a33ef1edb2b391137ef",
+      "horaUtc": "2026-12-08T10:59:04.533Z",
+      "error": null,
+      "igualQuePublicada": true
+    },
+    {
+      "id": "seturion-ronda-liquidacion-europa",
+      "url": "https://seturionx.com/en/nine-leading-global-financial-institutions-invest-in-seturion/",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 221303,
+      "sha256": "febdd97d7ada323a2d78aa8acd0a62a133398235b59a0309bda7e7889a114573",
+      "horaUtc": "2026-12-08T10:59:04.534Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "shuaa-acuerdos-infraestructura-tokenizacion",
+      "url": "https://feeds.dfm.ae/documents/efsah/2026/Dec/07/d2110960-53d6-4564-b8fa-56f6f1bd376b/SHUAA%20PR%20E%2007%2012%202026.Pdf.pdf",
+      "http": 200,
+      "tipo": "application/pdf",
+      "bytes": 46662,
+      "sha256": "7a63ee818447f9931368c1410d2f4bb23bf380d35bc58cf02b37f8bcf958ea8b",
+      "horaUtc": "2026-12-08T10:59:04.534Z",
+      "error": null,
+      "igualQuePublicada": true
+    },
+    {
+      "id": "lloyds-cartera-depositos-tokenizados",
+      "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
+      "http": 200,
+      "tipo": "text/html",
+      "bytes": 24065,
+      "sha256": "5a66774fc8a9fdc93cdb7cdd87966fea737292c83251ea4a5dc229c0778e2cc4",
+      "horaUtc": "2026-12-08T10:59:04.537Z",
+      "error": null,
+      "igualQuePublicada": false
+    }
+  ],
+  "caidas": [],
+  "criticasCaidas": []
+}

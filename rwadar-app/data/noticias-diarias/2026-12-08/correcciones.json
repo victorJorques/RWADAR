@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "verificacionSha256": "fdc2c3e0eaf8aef5dd578b13a09eba581a0df7574c0434759624b82586c25ce3",
+  "aplicadas": [
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "campo": "titulo",
+      "antes": "Bitcoin ya tiene diseño para cambiar su criptografía",
+      "despues": "Diez desarrolladores proponen nuevas firmas para Bitcoin",
+      "motivo": "La fuente es la propuesta de diez desarrolladores en un foro («we propose»), sin aprobar y en discusión: «Bitcoin ya tiene diseño» suena a hecho de toda la red (guía § 1, reglas 2 y 6). Se pone la segunda propuesta del editor."
+    },
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "campo": "en.titulo",
+      "antes": "Bitcoin now has a design to change its cryptography",
+      "despues": "Ten developers propose new signatures for Bitcoin",
+      "motivo": "Lo mismo en inglés: el sujeto exacto son diez desarrolladores que proponen («we propose»), no Bitcoin."
+    },
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "campo": "resumen",
+      "antes": "Diez desarrolladores de Bitcoin publicaron el 07/12 un diseño de alto nivel para pasar a una criptografía más segura: un nuevo tipo de dirección con firmas basadas en funciones hash (SHRINCS) y una curva elíptica más grande (P-521).",
+      "despues": "Diez desarrolladores de Bitcoin publicaron el 07/12 un diseño de alto nivel para pasar a una criptografía más conservadora: un nuevo tipo de dirección con firmas basadas en funciones hash (SHRINCS) y una curva elíptica más grande (P-521).",
+      "motivo": "La fuente dice «more conservative cryptographic assumptions» (como ya pone la versión inglesa), no que sea más segura."
+    },
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "campo": "porQueImporta",
+      "antes": "Es una propuesta, no un cambio aprobado: el grupo prevé tener sus borradores (BIP) antes de finales de enero de 2027 y su adopción dependerá de los usuarios. No toma postura sobre las monedas que no se muevan a las direcciones nuevas.",
+      "despues": "Es una propuesta, no un cambio aprobado: el grupo dice que trabaja para presentar borradores (BIP) con código. Como grupo, no toma postura sobre congelar o quemar las monedas vulnerables.",
+      "motivo": "La fuente no da ninguna fecha para los borradores (no menciona enero de 2027) ni dice que la adopción dependa de los usuarios. Dice «with the intention of producing BIP drafts (with code)» y «We do not take a stance as a group on the orthogonal question of “freezing” or burning vulnerable coins»."
+    },
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "campo": "en.porQueImporta",
+      "antes": "It is a proposal, not an approved change: the group plans to have its draft BIPs by the end of January 2027 and adoption will depend on users. It takes no position on coins that are not moved to the new addresses.",
+      "despues": "It is a proposal, not an approved change: the group says it is working towards draft BIPs with code. As a group, it takes no stance on freezing or burning vulnerable coins.",
+      "motivo": "Lo mismo en inglés: la fuente no da fecha para los borradores ni dice que la adopción dependa de los usuarios; sobre las monedas dice «“freezing” or burning vulnerable coins»."
+    },
+    {
+      "id": "wintermute-alpaca-acciones-tokenizadas-24-7",
+      "campo": "titulo",
+      "antes": "Acciones de EE. UU. en token, canjeables a cualquier hora",
+      "despues": "Wintermute puede canjear acciones en token a cualquier hora",
+      "motivo": "Según la fuente, quien puede crear y canjear a cualquier hora es Wintermute como proveedor de liquidez («enables Wintermute to mint and redeem… 24/7»), no cualquier titular: «canjeables» sin sujeto da a entender que puede el lector (guía § 1, regla 2)."
+    },
+    {
+      "id": "wintermute-alpaca-acciones-tokenizadas-24-7",
+      "campo": "en.titulo",
+      "antes": "US shares on-chain, minted and redeemed at any hour",
+      "despues": "Wintermute can now mint and redeem tokenized US shares 24/7",
+      "motivo": "Lo mismo en inglés: el sujeto exacto es Wintermute; la cifra 24/7 está en el resumen."
+    }
+  ]
+}
