@@ -15,6 +15,10 @@ name: Avisar novedad
 #   anunciar           → crea un anuncio `actualizacion` o `novedad` ya
 #                        publicado, sin esperar a la cola.
 #   publicar-retenido  → publica el anuncio de ofertas retenido con ese id.
+#   vaciar-cola        → retira de la cola los avisos que esperan, hasta ese id
+#                        incluido: no se borran, pero ya no salen (Víctor,
+#                        08/12/2026: «si los de ayer se pasaron, ya están
+#                        pasados»).
 #
 # El anuncio se ve en la app al momento. El correo, el push de Expo y las
 # notificaciones web salen solo si están encendidos
@@ -40,6 +44,7 @@ on:
           - encolar
           - anunciar
           - publicar-retenido
+          - vaciar-cola
         default: encolar
       tipo:
         description: 'Tipo de anuncio (para encolar y anunciar)'
@@ -63,7 +68,7 @@ on:
         type: string
         default: 'https://rwadar.pages.dev/'
       id:
-        description: 'Id del anuncio retenido (solo para publicar-retenido)'
+        description: 'Id del anuncio (publicar-retenido: el que se publica; vaciar-cola: el último que se retira)'
         required: false
         type: string
       confirmacion:
@@ -124,7 +129,7 @@ jobs:
               ENLACE_VALIDO='^https://rwadar\.pages\.dev(/[A-Za-z0-9._~%-]+)*/?([?#][A-Za-z0-9._~%=&-]*)?$'
               (( ${#ENLACE} <= 200 )) && [[ "$ENLACE" =~ $ENLACE_VALIDO ]] || { echo "El enlace debe ser de https://rwadar.pages.dev."; exit 1; }
               ;;
-            publicar-retenido)
+            publicar-retenido|vaciar-cola)
               [[ "$ID" =~ ^[1-9][0-9]{0,17}$ ]] || { echo "Id de anuncio no válido."; exit 1; }
               ;;
             *)

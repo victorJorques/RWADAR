@@ -291,8 +291,8 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
   paso('el flujo solo se lanza a mano y escribiendo ENVIAR',
     /^on:\n {2}workflow_dispatch:\n/m.test(FLUJO) && !/^ {2}(push|pull_request|schedule|workflow_run):/m.test(FLUJO)
     && /\[\[ "\$CONFIRMACION" == "ENVIAR" \]\]/.test(FLUJO));
-  paso('accion (encolar, por omisión / anunciar / publicar-retenido) y tipo (actualizacion / novedad) son listas cerradas',
-    /accion:\n(?: {8}.*\n)*? {8}type: choice\n {8}options:\n {10}- encolar\n {10}- anunciar\n {10}- publicar-retenido\n {8}default: encolar\n/.test(FLUJO)
+  paso('accion (encolar, por omisión / anunciar / publicar-retenido / vaciar-cola) y tipo (actualizacion / novedad) son listas cerradas',
+    /accion:\n(?: {8}.*\n)*? {8}type: choice\n {8}options:\n {10}- encolar\n {10}- anunciar\n {10}- publicar-retenido\n {10}- vaciar-cola\n {8}default: encolar\n/.test(FLUJO)
     && /tipo:\n(?: {8}.*\n)*? {8}type: choice\n {8}options:\n {10}- novedad\n {10}- actualizacion\n/.test(FLUJO));
   // Desde la migración 33 las notificaciones web las manda Supabase: el flujo
   // ya no lanza «Notificaciones web» (GitHub no ve las suscripciones).
@@ -328,6 +328,7 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
     }).status;
     const buenos = [{}, { ACCION: 'encolar' }, { TIPO: 'actualizacion', ENLACE: 'https://rwadar.pages.dev/' },
       { ACCION: 'publicar-retenido', ID: '42', TITULO: '', TEXTO: '' }, { TITULO: 'Ñandú y acentos: áéíóú' },
+      { ACCION: 'vaciar-cola', ID: '61', TITULO: '', TEXTO: '' },
       { TITULO: 'á'.repeat(90) }]; // 90 caracteres (180 bytes): cuenta caracteres, como la base
     const malos = [{ CONFIRMACION: 'enviar' }, { CONFIRMACION: '' }, { ACCION: 'borrar' }, { TIPO: 'ofertas' },
       { TITULO: 'Hi' }, { TITULO: 'x'.repeat(91) }, { TEXTO: 'x'.repeat(401) },
@@ -337,6 +338,7 @@ const TOKEN_LM = ['lm', 'ficticio', 'solo', 'para', 'esta', 'prueba', 'local'].j
       { ENLACE: 'https://evil.example/?https://rwadar.pages.dev/' }, { ENLACE: `https://rwadar.pages.dev/${'a'.repeat(200)}` },
       { ENLACE: 'https://rwadar.pages.dev/"><script>' }, { ACCION: 'publicar-retenido', ID: '0' },
       { ACCION: 'publicar-retenido', ID: '1; drop table x' }, { ACCION: 'publicar-retenido', ID: '' },
+      { ACCION: 'vaciar-cola', ID: '' }, { ACCION: 'vaciar-cola', ID: '0' }, { ACCION: 'vaciar-cola', ID: 'todos' },
       { ACCION: 'encolar', TITULO: 'Una gran oportunidad' }, { ACCION: 'encolar', TIPO: 'ofertas' },
       { ACCION: 'encolar', ENLACE: 'https://evil.example/' }];
     paso(`la validación en bash del flujo acepta ${buenos.length} entradas buenas`, buenos.every((e) => corre(e) === 0));
@@ -1626,12 +1628,29 @@ const correSoltar = async (ahora) => {
   await sesion(db);
   paso('los retenidos de ofertas no son de la cola: siguen retenidos',
     (await una(db, "select estado from rwadar_novedades.anuncios where clave = 'ofertas:prueba-no-cola'")).estado === 'retenido');
+  // Vaciar la cola (Víctor, 08/12/2026: «quita los de la cola y empieza a partir de hoy»).
   await db.exec("delete from rwadar_novedades.anuncios where clave like 'cola:%' and estado = 'retenido'");
+  for (const t of ['Aviso de ayer uno', 'Aviso de ayer dos', 'Aviso de hoy']) await correAnunciar({ accion: 'encolar', titulo: t, texto: 'Míralo en RWAdar.' });
+  const idsCola = (await enCola()).filter((x) => x.estado === 'retenido').map((x) => Number(x.id));
+  const malId = await correAnunciar({ accion: 'vaciar-cola', id: 'todos' });
+  const vaciar = await correAnunciar({ accion: 'vaciar-cola', id: String(idsCola[1]) });
+  await sesion(db);
+  const trasVaciar = await filas(db, "select titulo, estado, clave from rwadar_novedades.anuncios where titulo like 'Aviso de %' order by id");
+  const s4b = await correSoltar(a(18));
+  paso('vaciar-cola retira de la cola los avisos hasta ese id (siguen guardados y retenidos, sin borrarse) y el reloj saca el siguiente',
+    malId.e?.code === '22023' && !vaciar.e && vaciar.avisos.some((x) => /2 aviso\(s\) retirado\(s\) de la cola .* Quedan 1 por salir/.test(x))
+    && trasVaciar.length === 3 && trasVaciar.every((x) => x.estado === 'retenido')
+    && isDeepStrictEqual(trasVaciar.map((x) => x.clave.split(':')[0]), ['descartado', 'descartado', 'cola'])
+    && !s4b.e && (await publicados()).at(-1) === 'Aviso de hoy');
+  const otraVez = await correAnunciar({ accion: 'encolar', titulo: 'Aviso de ayer uno', texto: 'Míralo en RWAdar.' });
+  paso('un aviso retirado se puede volver a encolar', !otraVez.e);
+  await sesion(db);
+  await db.exec("delete from rwadar_novedades.anuncios where titulo like 'Aviso de %'");
   const s5 = await correSoltar(a(22));
   paso('con la cola vacía no publica nada', !s5.e && /cola está vacía/.test(s5.r));
   // Lo de esta prueba no sigue: el resto del archivo cuenta los anuncios y los relojes.
   await sesion(db);
-  await db.exec(`delete from rwadar_novedades.anuncios where clave like 'cola:%' or clave = 'ofertas:prueba-no-cola';
+  await db.exec(`delete from rwadar_novedades.anuncios where clave like 'cola:%' or clave like 'descartado:%' or clave = 'ofertas:prueba-no-cola';
     select cron.unschedule('rwadar-cola-avisos'); drop schema rwadar_cola cascade;`);
 }
 
