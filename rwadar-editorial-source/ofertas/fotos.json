@@ -282,13 +282,6 @@
    "concepto": "rascacielos del distrito Central de Hong Kong vistos desde arriba, no la sede del banco",
    "prompt": "aerial view over the skyscrapers of Central district in Hong Kong in morning haze, green hills behind"
   },
-  "mufg-realty-token-kioicho": {
-   "modelo": "realvisxl",
-   "semilla": 923,
-   "encuadre": "70% 55%",
-   "concepto": "torres de oficinas junto a un foso arbolado de Tokio, no el edificio del producto",
-   "prompt": "modern office towers beside a tree-lined moat in central Tokyo, autumn leaves, calm water, clear morning"
-  },
   "exio-ustnt-bonos-tesoro-eeuu": {
    "modelo": "realvisxl",
    "semilla": 947,

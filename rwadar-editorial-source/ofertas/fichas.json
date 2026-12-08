@@ -488,20 +488,6 @@
    "concepto": "el distrito financiero de Hong Kong"
   },
   {
-   "slug": "mufg-realty-token-kioicho",
-   "escena": "empresa",
-   "op": {
-    "forma": "torre"
-   },
-   "lugar": "Tokio · Japón",
-   "pasos": [
-    "Lo pides en Daiwa",
-    "Cobras el reparto cada semestre",
-    "Se vende el inmueble al final"
-   ],
-   "concepto": "oficinas en Tokio"
-  },
-  {
    "slug": "exio-ustnt-bonos-tesoro-eeuu",
    "escena": "tesoro",
    "lugar": "Hong Kong",
