@@ -1,0 +1,51 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "5bf4a476-06a0-8bb6-07b1-4e938584a9b1",
+  "hash": "5bf4a47606a08bb607b14e938584a9b152306a92769f4a5cf215df032bf0820d",
+  "revisionAnterior": "41fcbe34-eb5d-d913-9c70-c270058bfd95",
+  "hashRevisionAnterior": "41fcbe34eb5dd9139c70c270058bfd95e51a9c5af8f2ff39efd223f221c44599",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-08.2-v2/lectura-publica/",
+  "etiqueta": "2026-12-08.2",
+  "fechaRadar": "2026-12-08",
+  "revisionDocumental": "2026-12-08",
+  "plataformas": 124,
+  "ofertas": 48,
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-10",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cambiosRadar": [
+    "daiwa-securities",
+    "panthertrade",
+    "plume",
+    "bitwise-onchain",
+    "chinaamc-hk",
+    "nexbridge",
+    "bondea",
+    "ondo-finance"
+  ],
+  "fuentesSustituidas": [
+    {
+      "antes": "daiwa-mufg",
+      "ahora": "daiwa-st"
+    }
+  ],
+  "fuentesNuevas": [
+    "ondo-stocks-eligibility"
+  ],
+  "fuentesRadar": 266,
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

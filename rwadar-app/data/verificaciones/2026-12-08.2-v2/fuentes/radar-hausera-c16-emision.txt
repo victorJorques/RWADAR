@@ -1,0 +1,323 @@
+Whitepaper - Cartagena 16.pdf
+Archivo
+Ver
+Herramientas
+Ayuda
+Más
+Iniciar sesión
+Página
+/
+27
+Descargar
+Imprimir
+Pantalla completa
+Reducir
+Control de zoom de página
+Ampliar
+Ocultar encabezado del archivo
+Ocultar miniaturas
+Mostrar esquema
+Ocultar panel de navegación
+1
+2
+3
+4
+5
+6
+Página 1 de 27
+
+DOCUMENTO DE EMISIÓN DE OBLIGACIONES POR PARTE DE
+
+HAUSERA PROPERTY MANAGER SPV 13, S.A CON NOMBRE COMERCIAL “HAUSERA”
+
+Denominación del valor con tecnología DLT: CARTAGENA 16
+
+Emisor
+
+Tipo de valor emitido:
+
+HAUSERA PROPERTY MANAGER SPV 13, S.A
+
+Obligaciones
+
+Plazo de vencimiento de emisión:
+
+Número de valores:
+
+Valor nominal de cada valor:
+
+23/08/2028
+
+79.240
+
+100 €
+
+Entidad de Servicios de Inversión interviniente: [nombre retirado] EAFN. (no Registro 21)
+
+Entidad Responsable Inscripción y Registro (ERIR) Ursus-3 Capital AV, S.A (no Registro 251)
+
+Comisario Sindicato de Obligacionistas D. [nombre retirado]
+
+Dirección del Smart Contract (Polygon): 0xc3e3f25fbba68f360c33b9DFB9C08effc6079a95
+
+Información sobre la Inversión:
+
+La emisión de los derechos y obligaciones de instrumentos financieros con tecnología DLT por parte de
+
+HAUSERA PROPERTY MANAGER SPV 13, S.A., se realiza al amparo de lo dispuesto en la ley 6/2023 de los
+
+Mercados de Valores y de los Servicios de Inversión.
+
+El presente documento no es considerado un folleto informativo ni ha sido revisado por parte de la Comisión
+
+del Mercado de Valores ni ninguna otra autoridad competente o administrativa, según lo establecido en el
+
+artículo 35.2 de la Ley de Mercado de Valores y Empresas de Servicios de Inversión (LMVSI). El emisor del
+
+instrumento financiero es el único responsable del contenido de este documento. La emisión de los derechos
+
+y obligaciones de los instrumentos financieros con tecnología DLT se realizará en la infraestructura propia de
+
+HAUSERA PROPERTY MANAGER SPV 13, S.A.
+
+La presente oferta está exenta de la obligación de publicar un folleto informativo conforme al artículo 35 de la
+
+Ley 6/2023, de 17 de marzo, de los Mercados de Valores y de los Servicios de Inversión, en relación con el
+
+artículo 3.2, letras a) y b), del Reglamento (UE) 2017/1129, en la redacción dada por el artículo 1, apartado 3, del
+
+Reglamento (UE) 2024/2809 del Parlamento Europeo y del Consejo, de 23 de octubre de 2024, al no estar
+
+sujeta a notificación de conformidad con el artículo 25 del Reglamento (UE) 2017/1129 y ser el importe
+
+agregado total en la Unión de los valores ofertados inferior a doce millones de euros por emisor u oferente,
+
+calculado sobre un período de doce meses conforme a las reglas de cómputo establecidas en el artículo 3.2
+
+quater del citado Reglamento. Esta exención de la obligación de publicar un folleto informativo no excluye la
+
+consideración de la oferta como oferta pública de valores..
+
+El presente documento ha sido validado por una entidad autorizada para la prestación de servicios de
+
+inversión, e igualmente el proceso de comercialización de los valores con tecnología DLT va a ser supervisado
+
+por dicha entidad autorizada. La validación del presente documento por parte de la empresa de servicios de
+
+inversión se ha realizado sobre la información a entregar a los inversores, que deberá ser clara, imparcial y no
+
+engañosa y referirse a las características y riesgos de los valores emitidos, así como a la situación jurídica y
+
+económico-financiera del emisor de una manera suficientemente detallada para permitir que el inversor
+
+pueda tomar una decisión de inversión. Las inversiones que se describen en el presente documento de oferta
+
+de emisión de valores con tecnología DLT (en adelante, el “Documento de Oferta” y la “Oferta”
+
+respectivamente) pueden conllevar una pérdida de las cantidades invertidas.
+
+El contenido del Documento de Oferta y el mecanismo de inversión cumplen con los requerimientos vigentes
+
+de la legislación nacional. Es responsabilidad de los inversores potenciales fuera de la jurisdicción española
+
+verificar que este instrumento no infringe ninguna normativa local en su país de residencia antes de la
+
+formalización del presente acuerdo. Asimismo, HAUSERA PROPERTY MANAGER SPV 13, S.A. asume la
+
+responsabilidad de eximir de cualquier sanción, multa o penalidad a [nombre retirado] EAFN.
+
+Página 2 de 27
+
+1. RESUMEN EJECUTIVO. 3
+
+2. INFORMACIÓN GENERAL. 3
+
+2.1. Responsabilidad por el contenido del presente documento. 3
+
+2.2. ¿Quién es el Emisor de los valores con tecnología DLT? 4
+
+2.2.1. Identidad y datos de contacto del Emisor. 4
+
+2.2.2. Origen y actividades principales del Emisor. 4
+
+2.2.3. Estructura societaria. 4
+
+2.2.4. Principales riesgos específicos del Emisor 5
+
+2.3. Características de los valores con tecnología DLT emitidos 5
+
+2.3.1. Naturaleza de las Obligaciones DLT 5
+
+2.3.2. Retribución 7
+
+2.3.3. Derechos políticos y económicos asociados a los valores 7
+
+2.3.4. Retribución a los inversores y forma de pago 7
+
+2.3.5. Duración de la Inversión. 8
+
+2.3.6. Nacimiento de la obligación y devengo 8
+
+2.3.7. Amortización del principal y liquidación condicionada a la venta del inmueble. 8
+
+3. PLAN DE NEGOCIO 9
+
+3.1. Introducción. 9
+
+3.2. Productos y servicios ofertados. 9
+
+3.3. Descripción del mercado. 9
+
+3.4. Descripción de la operativa de negocio y proyecciones financieras. 10
+
+3.5. Rendimientos asociados al proyecto 11
+
+4. DERECHOS DE INFORMACIÓN DE LOS INVERSORES. 12
+
+5. COMERCIALIZACIÓN DE LOS VALORES EMITIDOS CON TECNOLOGÍA DLT. 13
+
+5.1. Procedimiento de comercialización 13
+
+5.2. Identificación de la ERIR y sus funciones 13
+
+5.2.1. Identificación de la ERIR: 13
+
+5.2.2. Funciones de la ERIR 13
+
+5.3. Identificación de la ESI y sus funciones en la presente emisión 13
+
+5.3.1. Identificación de la ESI que intervendrá en el proceso de emisión: 13
+
+5.3.2. Funciones de la ESI 14
+
+5.4. Sindicato de Obligacionistas y Representación Colectiva 14
+
+5.5. Dirección y Gestión del Proyecto 15
+
+5.6. Comercialización y colocación de los instrumentos financieros con tecnología DLT a
+
+inversores 15
+
+5.7. Tipos de inversores a los que va dirigida la Emisión 15
+
+5.8. Suscripción de los instrumentos financieros con tecnología DLT 16
+
+5.9. Período de Suscripción 16
+
+5.10. Divisas aceptadas 16
+
+5.11. Precio de los instrumentos financieros con tecnología DLT 16
+
+5.12. Distribución de los instrumentos financieros con tecnología DLT 16
+
+6. TRANSMISIBILIDAD DE LOS INSTRUMENTOS FINANCIEROS CON TECNOLOGÍA DLT 16
+
+7. FISCALIDAD 17
+
+7.1. Emisor 17
+
+7.2. Inversor 17
+
+8. FACTORES DE RIESGO DE LA INVERSIÓN 17
+
+8.1. Riesgo sobre información que afecte a la evolución financiera del proyecto 18
+
+8.2. Riesgo asociado al mercado inmobiliario 18
+
+8.3. Riesgo urbanístico, administrativo y de licencias 18
+
+8.4. Riesgo de ejecución y costes imprevistos 19
+
+8.5. Riesgo en los rendimientos 19
+
+8.6. Riesgo de Iliquidez de los Valores con Tecnología DLT 19
+
+8.7. Riesgo de Insolvencia del Emisor 19
+
+8.8. Riesgo de Impacto Macroeconómico y Geopolítico 19
+
+Página 3 de 27
+
+1. RESUMEN EJECUTIVO
+
+El presente documento, entre otros aspectos, describe la emisión de obligaciones representadas
+
+mediante tecnología DLT realizada por la sociedad HAUSERA PROPERTY MANAGER SPV 13, S.A, cuyos
+
+datos registrales figuran en la Cláusula 2 del presente documento (en adelante, el “Emisor”).
+
+En concreto, el presente documento contiene información descriptiva del proyecto a desarrollar por el
+
+Emisor tal y como se define más adelante, el mercado potencial en el que operarán ambos, las
+
+proyecciones financieras del negocio que ocupa el presente documento y el sistema de adquisición de
+
+los valores con tecnología DLT a emitir por el Emisor (en adelante, la “Información”).
+
+La emisión está vinculada exclusivamente a una operación inmobiliaria concreta, desarrollada a través
+
+de una sociedad vehículo (SPV) creada para tal fin, cuyos activos y actividad se limitan a dicho
+
+proyecto. Por tanto, los potenciales rendimientos para los inversores dependen de los resultados de
+
+esta operación y no de otras actividades o proyectos inmobiliarios ajenos a la misma. Esta estructura
+
+permite aislar económicamente el proyecto de las demás operaciones y emisiones realizadas por
+
+Hausera.
+
+Estructura del Proyecto de Inversión:
+
+● A través del presente documento, el Emisor captará fondos mediante la emisión de
+
+obligaciones basadas en tecnología DLT, dirigidos a inversores interesados en financiar el
+
+desarrollo del proyecto inmobiliario CARTAGENA 16.
+
+● Cada inversor recibirá dichas obligaciones con tecnología DLT, representativas de su
+
+aportación, conforme al procedimiento de suscripción previsto en el presente documento.
+
+● La inversión no garantiza la devolución del capital ni la obtención de rentabilidad, quedando
+
+ambas condicionadas al resultado económico del proyecto y a la venta del inmueble.
+
+● La rentabilidad que, en su caso, se genere como consecuencia de la venta del inmueble podrá
+
+alcanzar hasta un máximo del 22% sobre el capital aportado por cada inversor. La rentabilidad
+
+máxima del 22% corresponde al rendimiento total estimado del proyecto y no a una
+
+rentabilidad anual garantizada ni a un compromiso de resultado. Dicha rentabilidad equivale a
+
+un 13,20% anualizado simple en caso de cumplirse el plazo estimado de duración de la
+
+inversión.
+
+● Si la rentabilidad generada excede este porcentaje, la diferencia será percibida por el Emisor.
+
+● El capital, y en su caso, la rentabilidad generada serán abonados en euros (€) una vez
+
+producida la venta efectiva del inmueble y determinada la liquidación final del proyecto.
+
+El inversor deberá basar su decisión de participar en el proyecto que llevará a cabo el Emisor a
+
+través de su inversión teniendo en consideración la totalidad de la información contenida en el
+
+presente documento, incluidos los factores de riesgo.
+
+2. INFORMACIÓN GENERAL
+
+2.1. Responsabilidad por el contenido del presente documento
+
+El Emisor acepta la responsabilidad por el contenido del presente documento y declara que, según
+
+su leal saber y entender, la información expuesta es precisa y que no se han omitido datos o
+
+informaciones relevantes.
+
+A este respecto, sobre cualquier discrepancia o error de traducción entre diferentes informaciones,
+
+será el documento publicado en castellano el que prevalecerá respecto a otros idiomas.
+
+Página 1 de 27

@@ -1,0 +1,58 @@
+{
+  "tipo": "radar",
+  "fecha": "2026-12-08",
+  "etiqueta": "2026-12-08.2",
+  "revisionAnterior": "41fcbe34-eb5d-d913-9c70-c270058bfd95",
+  "revisionNueva": "5bf4a476-06a0-8bb6-07b1-4e938584a9b1",
+  "decision": "Orden de la dirección del 08/12/2026: «el radar todavía cita la página que ya no existe. Pues si ya no existe...». Entrega solo del radar: se comprueba entero hoy (sus fuentes y sus plataformas pasan al 08/12/2026) y Daiwa Securities deja de citar la página del MUFG Realty Token Kioicho, que responde 404, y cita su página de valores tokenizados, leída hoy, con el texto que esa página respalda. Los textos del radar con una cifra del día se ponen al día solo donde su comprobación ya no cuadraba. Las ofertas no cambian (datos, fechas, orden y documentación idénticos); no hay altas ni retiradas. Cartagena 16 y Hausera, idénticas y las primeras.",
+  "archivos": {
+    "radar-contraste-2026-12-08.json": "1d4b951cb397bda6da818a2fd81a6ac6c2a467c335eb8370cbc0f7829c75854f",
+    "cambios-radar.json": "0cceafecc2e5e6a5fbcfa4ca6897cf305327695736669c63d8d70e103aa24ac5",
+    "fuentes/lecturas-radar-2026-12-08.json": "55069f31bda6b2f274491ffcbfd45525d0263424e1c99cebec39ec509c17df9d"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": []
+  },
+  "actualizaciones": [],
+  "retiradas": [],
+  "cambiosRadar": [
+    "daiwa-securities",
+    "panthertrade",
+    "plume",
+    "bitwise-onchain",
+    "chinaamc-hk",
+    "nexbridge",
+    "bondea",
+    "ondo-finance"
+  ],
+  "fuentesSustituidas": [
+    {
+      "antes": "daiwa-mufg",
+      "ahora": "daiwa-st"
+    }
+  ],
+  "fuentesNuevas": [
+    "ondo-stocks-eligibility"
+  ],
+  "comprobacionesCambiadas": [
+    "bitfinex-securities-web",
+    "bitwise-pplus",
+    "bondea-proyectos",
+    "chinaamc-fondo-usd",
+    "etherfuse-web",
+    "nexbridge-emisiones",
+    "ondo-usdy-access",
+    "panthertrade-camff",
+    "panthertrade-cumfu",
+    "plume-vaults"
+  ],
+  "lecturasAMano": 11,
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-08T13:51:07Z – 2026-12-08T13:51:11Z"
+}
