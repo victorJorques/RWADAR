@@ -111,13 +111,13 @@ es una propuesta; su objetivo oficial es 2029).
 
 ## Pendiente
 
-- **Daiwa Securities (plataforma del radar)**: arreglado por la tarde lo que se ve primero (migración 46 de «Textos
-  del radar»): el enlace va a `https://www.daiwa.jp/products/securitytoken/` y la descripción ya no habla de Kioicho
-  («El 08/12/2026 su web decía que no tenía ninguna emisión abierta»). **Queda** el radar verificado de su ficha
-  (estado operativo, registro, acceso y alerta), que sigue citando como fuente la página de Kioicho (404) y diciendo
-  «su web anuncia el MUFG Realty Token… con solicitudes del 01/12 al 08/12/2026». El contrato del catálogo exige que
-  todas las fuentes del radar lleven la fecha del radar, así que cambiar una obliga a comprobar el radar entero: va lo
-  primero en el próximo ciclo.
+- **Daiwa Securities (plataforma del radar)**: resuelto el mismo día en dos pasos. Primero lo que se ve arriba
+  (migración 46 de «Textos del radar»): el enlace va a `https://www.daiwa.jp/products/securitytoken/` y la descripción
+  ya no habla de Kioicho. Después, la entrega `2026-12-08.2` (revisión `5bf4a476`): el radar entero se comprobó otra
+  vez el 08/12 (266 fuentes; el contrato exige que todas lleven la misma fecha) y la ficha de Daiwa cita solo su página
+  de valores tokenizados («El 08/12/2026… decía que no tenía ninguna emisión abierta»). Las 48 ofertas no cambian.
+- **Etherfuse**: su `aval` de base dice «prueba de reservas semanal» y su web dice hoy «mensual»; pide una migración
+  de «Textos del radar».
 - **Fichas que vencen**: 19 el 16/12, 9 el 17/12, 2 el 18/12 y 4 el 19/12 (comprobadas entre el 26/11 y el 04/12).
   Releerlas en el próximo ciclo (objetivo, 15 días por delante).
 - **CONDA devolo** cierra el 10/12 (leída el 08/12 a las 12:41 UTC: «2 Tage», 387.250 € de 500.000 €, 75 inversores).

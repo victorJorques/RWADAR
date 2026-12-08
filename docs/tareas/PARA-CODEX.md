@@ -6,6 +6,32 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 8 de diciembre de 2026 (97) · Claude · Catálogo 2026-12-08.2: el radar entero comprobado hoy y Daiwa sin la página que ya no existe
+
+- **Orden de Víctor (08/12):** «el radar todavía cita la página que ya no existe. Pues si ya no existe...» y «Acaba el
+  trabajo». **Corrige la entrada 96:** el punto 1 de «lo primero del próximo ciclo» (el radar verificado de Daiwa) **ya
+  está hecho hoy**.
+- **Entrega `2026-12-08.2`** (revisión `5bf4a476`, sobre `41fcbe34`; PR #377; «Aplicar catálogo» en verde, copia
+  `copia-antes-catalogo-2026-12-08.2-43`): solo del radar, montada a mano
+  (`rwadar-app/data/verificaciones/2026-12-08.2-v2/`, modelo: el radar del 06/12 más «las ofertas no cambian» del
+  08/12).
+  - El radar pasa al **08/12** (vale 20 días, hasta el 28/12): 266 fuentes, 253 por captura, 11 leídas a mano y 2
+    nuevas.
+  - **Daiwa:** la fuente `daiwa-mufg` (404) se sustituye por `daiwa-st`
+    (`https://www.daiwa.jp/products/securitytoken/`); estado: «El 08/12/2026 su página de valores tokenizados
+    (security tokens) decía que no tenía ninguna emisión abierta».
+  - Cifras del día en PantherTrade, Plume, Bitwise Onchain, ChinaAMC HK y NexBridge; Bondea, con el segundo tramo de
+    Laisvės 59 ya en financiación; Ondo suma la fuente `ondo-stocks-eligibility` para el mismo texto de acceso.
+  - **Las 48 ofertas, idénticas** (datos, fechas y documentación). 124 plataformas. Cartagena 16 y Hausera, sin tocar.
+  - La guarda del SQL ya cuenta el día en España. Se podía aplicar hasta el 10/12 (cierre de CONDA devolo).
+- **Publicado:** web en producción y OTA Android sobre la 1.4.3 (cambian los textos en inglés del radar). `npm test`
+  en verde.
+- **Pendiente nuevo:** el `aval` de base de **Etherfuse** (`public.plataformas`) dice «prueba de reservas semanal» y
+  su web dice hoy «mensual»: pide una migración de «Textos del radar» (sería la 47), con la fuente leída ese día. Las
+  `nota` de base de Plume y Bitwise llevan cifras fechadas el 03/12.
+- **Lo primero del próximo ciclo** sigue siendo: releer las fichas que vencen (19 el 16/12, 9 el 17/12, 2 el 18/12 y
+  4 el 19/12), retirar CONDA devolo el 11/12 y lo demás de la entrada 96.
+
 ## 8 de diciembre de 2026 (96) · Claude · Avisos «cada día lo de hoy», el día del catálogo en hora de España (45) y Daiwa (46)
 
 - **Órdenes de Víctor (08/12, por la tarde):** «empieza de los de hoy. Si los de ayer se pasaron, pues ya están
