@@ -22,8 +22,8 @@ La web y la app de Android están **publicadas** desde el 28 de septiembre de
   las cifras vencidas.
 - **Cuentas** abiertas y gratis. Las 9 lecciones de RWAdar Academy se leen con
   una cuenta; el índice y el tutorial 3D, sin ella.
-- **App Android 1.4.2**, publicada el 06/11/2026. No hay app de iPhone ni
-  está en las tiendas.
+- **App Android 1.4.3**, publicada el 08/12/2026 (lleva «Usar mi ubicación»
+  en el mapa). No hay app de iPhone ni está en las tiendas.
 - **Notificaciones** encendidas en la web y en Android, también sin cuenta. El
   correo de los avisos sigue apagado. Opiniones y comunidad, en pausa.
 

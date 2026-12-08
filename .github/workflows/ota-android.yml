@@ -18,9 +18,9 @@ on:
         required: true
         type: string
       base:
-        description: 'Commit completo del APK instalado (1.4.2 = fa30779…)'
+        description: 'Commit completo del APK instalado (1.4.3 = c93c627…)'
         required: true
-        default: fa30779f7d1d671f56b5f711cde9cac9eb090310
+        default: c93c627e3572cc2ca8c7dfc0200ca4b0f439de34
         type: string
 
 permissions:
