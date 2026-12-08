@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-07";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-08";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -114,7 +114,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "apartamento-vacacional-hinterstoder-50": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-08",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -123,7 +123,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
     "documentoEspana": {
       "cumple": false,
@@ -132,15 +132,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A31KP7)",
         "url": "https://cdn.brickwise.at/3aa9bf9c-ae7d-4dde-ab03-f6169dc9327a.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
-    "minimoCorto": "Desde 77 € la participación (02/12)",
+    "minimoCorto": "Desde 77 € la participación (08/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (08/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -255,7 +255,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "drautalresidenz-paternion": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-08",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -264,7 +264,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
     "documentoEspana": {
       "cumple": false,
@@ -273,15 +273,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2YPQ0)",
         "url": "https://cdn.brickwise.at/2dcc086d-98b7-4707-8281-4ff3fa354109.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
-    "minimoCorto": "Desde 70 € la participación (02/12)",
+    "minimoCorto": "Desde 70 € la participación (08/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (08/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -346,7 +346,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "fotovoltaica-cohotel": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-08",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -355,7 +355,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
     "documentoEspana": {
       "cumple": false,
@@ -364,22 +364,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A38J40)",
         "url": "https://cdn.brickwise.at/da8e1df3-d334-4075-9311-299f93c8563e.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
-    "minimoCorto": "Desde 110 € la participación (02/12)",
+    "minimoCorto": "Desde 110 € la participación (08/12)",
     "salidaCorta": "Nominal en 2038; antes, reventa",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (08/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "fotovoltaica-greenpoint": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-08",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -388,7 +388,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
     "documentoEspana": {
       "cumple": false,
@@ -397,15 +397,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A38J32)",
         "url": "https://cdn.brickwise.at/f6c7c7ff-f2f1-4272-86dd-39e02432868c.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
-    "minimoCorto": "Desde 102 € la participación (02/12)",
+    "minimoCorto": "Desde 102 € la participación (08/12)",
     "salidaCorta": "Nominal en 2038; antes, reventa",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (08/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -682,31 +682,6 @@ export const TRANSPARENCIA_POR_SLUG = {
         }
       }
     ]
-  },
-  "mufg-realty-token-kioicho": {
-    "verificadaEl": "2026-12-03",
-    "anadidaEl": "2026-11-27",
-    "supervisada": {
-      "cumple": false,
-      "motivo": "Lo coloca una casa de valores japonesa; no está autorizado por un supervisor de la UE ni inscrito en la CNMV.",
-      "fuente": {
-        "titulo": "Daiwa Securities · MUFG Realty Token",
-        "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
-      },
-      "consultadaEl": "2026-12-03"
-    },
-    "documentoEspana": {
-      "cumple": false,
-      "motivo": "Folleto japonés; no hay folleto ni KID europeos.",
-      "fuente": {
-        "titulo": "Daiwa Securities · MUFG Realty Token",
-        "url": "https://www.daiwa.jp/products/securitytoken/info/mufg_kioicho/"
-      },
-      "consultadaEl": "2026-12-03"
-    },
-    "minimoCorto": "100.000 JPY",
-    "salidaCorta": "Venta del inmueble (~5 años)",
-    "puntos": []
   },
   "nomura-landport-tokai-obu-yokohama-sugita": {
     "verificadaEl": "2026-12-07",
@@ -987,7 +962,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-dolar": {
-    "verificadaEl": "2026-12-07",
+    "verificadaEl": "2026-12-08",
     "anadidaEl": "2026-11-02",
     "supervisada": {
       "cumple": true,
@@ -996,7 +971,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-07"
+      "consultadaEl": "2026-12-08"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1005,7 +980,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-07"
+      "consultadaEl": "2026-12-08"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario",
@@ -1027,7 +1002,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-euro": {
-    "verificadaEl": "2026-12-03",
+    "verificadaEl": "2026-12-08",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": true,
@@ -1036,7 +1011,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-03"
+      "consultadaEl": "2026-12-08"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1045,7 +1020,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-03"
+      "consultadaEl": "2026-12-08"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario",
@@ -1107,7 +1082,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-euro": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-08",
     "anadidaEl": "2026-11-03",
     "supervisada": {
       "cumple": true,
@@ -1116,7 +1091,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1125,7 +1100,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos uno a uno)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario, con límites",
@@ -1429,7 +1404,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "vivienda-pluddemanngasse-101-graz": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-08",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1438,7 +1413,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1447,15 +1422,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2RAH5)",
         "url": "https://cdn.brickwise.at/f96b7e13-f9cb-4e13-a3f8-10974353ec4e.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
-    "minimoCorto": "Desde 75 € la participación (02/12)",
+    "minimoCorto": "Desde 75 € la participación (08/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (08/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -1528,7 +1503,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "vivienda-sonnleithnergasse-2-viena": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-08",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1537,7 +1512,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1546,15 +1521,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2T4D7)",
         "url": "https://cdn.brickwise.at/8d71cb16-1152-4535-8c36-d41c07e5ec05.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-08"
     },
-    "minimoCorto": "Desde 75 € la participación (02/12)",
+    "minimoCorto": "Desde 75 € la participación (08/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (02/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (08/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }

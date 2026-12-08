@@ -109,5 +109,24 @@ es una propuesta; su objetivo oficial es 2029).
 
 ## Pendiente
 
+- **Daiwa Securities (plataforma del radar)**: su ficha sigue enlazando la página de Kioicho, que desde hoy da 404,
+  y dice «su web anuncia el MUFG Realty Token… con solicitudes del 01/12 al 08/12/2026». Es un cambio del radar
+  (web, fuente y texto) que no cabía en esta entrega documental: va en la siguiente.
+
 - Varias fichas valen hasta el 15–16/12: hay que releerlas antes (objetivo, 15 días por delante).
 - CONDA devolo cierra el 10/12: retirarla o releerla ese día.
+
+## Pruebas y publicación
+
+- Ensayo local (PGlite): 16 pruebas y 6 casos de fallo, correcto. gitleaks 8.30.1: sin fugas. `npm test`: exit 0.
+- Vigía antes de aplicar: solo mTBILL y Boss Info (ya anotadas) y una orden de compra de Brickwise al mismo precio.
+- PR #368 (catálogo, noticias y relojes), CI en verde, unido. «Aplicar catálogo» en verde; lectura como visitante
+  después: revisión `41fcbe34`, 124 plataformas y 48 ofertas (31/13/4).
+- Una retirada no borra antes de aplicar las ilustraciones generadas ni las páginas de la ficha: en el primer PR
+  salen solo `fichas.json`, `fotos.json` y la foto; lo demás, después de aplicar (como el 02/12).
+
+## Avisos
+
+La cola tenía 12 avisos esperando a la 01:57 (hora de España) del 08/12, así que los de este ciclo salen a partir
+del 09/12. Se encolan cinco, sin la palabra «hoy»: el diseño de firmas para Bitcoin, los cambios del catálogo
+(Kioicho y Bulgaria), el récord de Broadridge, el piloto de HKEX y la hoja de ruta británica.
