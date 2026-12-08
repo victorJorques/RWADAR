@@ -29,9 +29,16 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **OJO, transición de las OTA (igual que con la 1.4.2):** desde este cambio el guardián rechaza las OTA con la base
   `fa30779f` («Requiere revisión nativa y otro APK»). **Los móviles con la 1.4.2 no reciben más OTA** hasta instalar
   la 1.4.3. Hasta que se publique el APK y se cambie la base, **no se envía ninguna OTA desde `main`**.
-- **Falta, por este orden (cada paso con permiso de Víctor salvo el 1):**
-  1. «Compilar app Android» (`compilar-app.yml`), perfil `editorial`, desde `main`. Apuntar aquí el **commit
-     completo** de la compilación: será la base de las OTA de la 1.4.3.
+- **COMPILADA (08/12/2026, 00:01 UTC):** «Compilar app Android» n.º `47948501221`, perfil `editorial`, desde `main`
+  en el commit **`c93c627e3572cc2ca8c7dfc0200ca4b0f439de34`** (esta es la base de las OTA de la 1.4.3).
+  - APK: `rwadar-editorial.apk`, 91 MB, SHA-256 `688019e4adcd7f4bb294a3fc6291c44c6128fa156fd5c2af6179754ed016fa39`
+    (artefacto `rwadar-editorial` del flujo, 30 días).
+  - Manifiesto del APK leído con androguard: `com.rwadar.app` **1.4.3 (25)**; de ubicación solo
+    `ACCESS_COARSE_LOCATION` (ni `FINE` ni `BACKGROUND` ni `FOREGROUND_SERVICE*`); `firebase_messaging_auto_init_enabled`
+    y `firebase_analytics_collection_enabled` en `false`; los demás permisos, los de la 1.4.2.
+  - **No está publicado** ni probado en un móvil. La base de `ota-android.yml` sigue siendo la de la 1.4.2.
+- **Falta, por este orden (cada paso con permiso de Víctor):**
+  1. ~~Compilar~~ hecho (arriba).
   2. Víctor instala el APK encima de la 1.4.2 en su Android y prueba: Ofertas › Mapa › «Cargar mapa» › botón de
      ubicación (pide permiso solo ahí; con «No permitir» sale el aviso y todo sigue), Perfil › versión 1.4.3 y que
      las notificaciones siguen llegando.
