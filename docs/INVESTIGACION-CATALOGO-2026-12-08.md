@@ -80,7 +80,7 @@ Edición del 08/12: ocho noticias (dos de «Hoy», seis de «Lo más importante�
 | Víctor | Criptografía poscuántica en Bitcoin | INSERT («Hoy», portada) |
 
 La noticia de Víctor se cuenta con la fuente primaria (foro Delving Bitcoin, 07/12): diez desarrolladores publican
-un diseño de alto nivel; es una propuesta y los borradores se esperan para finales de enero de 2027. Del artículo
+un diseño de alto nivel; es una propuesta, sin aprobar, y el grupo no toma postura sobre las monedas vulnerables. Del artículo
 **no** se publican las fechas de Ethereum, Solana y BNB: no se localizó fuente primaria (la de Ethereum para 2028
 es una propuesta; su objetivo oficial es 2029).
 
