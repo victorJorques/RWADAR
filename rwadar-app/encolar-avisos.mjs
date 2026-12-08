@@ -6,8 +6,8 @@
  *
  *   node rwadar-app/encolar-avisos.mjs avisos.json            # encola
  *   node rwadar-app/encolar-avisos.mjs avisos.json --ensayo   # solo comprueba
- *   node rwadar-app/encolar-avisos.mjs avisos.json --ensayo --cola 10
- *                       # con 10 ya por salir, a qué hora de España saldría cada uno
+ *   node rwadar-app/encolar-avisos.mjs avisos.json --ensayo --cola 2
+ *                       # con 2 de hoy ya esperando, a qué hora de España saldría cada uno
  *
  * avisos.json es una lista, en el orden en que deben salir:
  *
@@ -21,6 +21,9 @@
  * siguiente (GitHub solo guarda una ejecución en espera por grupo: lanzarlas
  * seguidas perdería avisos). El reloj de la base (migración 44) los publica
  * uno cada 2 horas: a las 10, 12, 14, 16, 18, 20 y 22 h de España.
+ *
+ * Cada día empieza con lo de ese día: no encola avisos que no vayan a salir
+ * (más de los turnos que quedan hoy más los dos de mañana a las 10 y a las 12).
  */
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -57,14 +60,24 @@ export function comprobarAviso(a, i = 0) {
  * Víctor, 08/12/2026: «que el reloj de GitHub y todos los sitios cuadre con el
  * mío». GitHub y esta máquina van en UTC; la base decide con la hora de
  * España (migración 44). Aquí se calcula igual, para decir de antemano a qué
- * hora sale cada aviso y avisar si alguno caducaría (48 h) antes de salir. */
+ * hora sale cada aviso y no encolar ninguno que no vaya a salir.
+ *
+ * Cada día empieza con lo de ese día (Víctor, 08/12/2026: «si los de ayer se
+ * pasaron, pues ya están pasados… empieza a partir de hoy»): un aviso sale en
+ * los turnos que quedan HOY; lo que no quepa solo puede salir mañana a las 10
+ * y a las 12, y solo si para entonces no hay avisos nuevos esperando. Lo
+ * demás no saldría nunca: no se encola. */
 export const HORAS_AVISO = Object.freeze([10, 12, 14, 16, 18, 20, 22]);
-export const CADUCA_HORAS = 48;
+export const HORAS_DE_AYER = Object.freeze([10, 12]);
 const PARTES_ES = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hourCycle: 'h23',
-  weekday: 'short', day: '2-digit', month: '2-digit', hour: '2-digit' });
+  weekday: 'short', year: 'numeric', day: '2-digit', month: '2-digit', hour: '2-digit' });
 const DIAS = { Mon: 'lun', Tue: 'mar', Wed: 'mié', Thu: 'jue', Fri: 'vie', Sat: 'sáb', Sun: 'dom' };
-const partesEspana = (instante) => Object.fromEntries(PARTES_ES.formatToParts(instante).map((x) => [x.type, x.value]));
+const partesEspana = (instante) => Object.fromEntries(PARTES_ES.formatToParts(new Date(instante)).map((x) => [x.type, x.value]));
 export const horaEspana = (instante) => Number(partesEspana(instante).hour);
+export function diaEspana(instante) {
+  const x = partesEspana(instante);
+  return `${x.year}-${x.month}-${x.day}`;
+}
 export function enEspana(instante) {
   const x = partesEspana(instante);
   return `${DIAS[x.weekday]} ${x.day}/${x.month} a las ${Number(x.hour)} h`;
@@ -81,24 +94,41 @@ export function turnosPrevistos(ahora, cuantos) {
   }
   return turnos;
 }
-// Con `porSalir` avisos en la cola (este incluido), cuándo sale el último y si
-// para entonces habría caducado.
-export function turnoDelUltimo(ahora, porSalir) {
-  const sale = turnosPrevistos(ahora, porSalir).at(-1);
-  return { sale, caduca: sale.getTime() - new Date(ahora).getTime() > CADUCA_HORAS * 3600000 };
+// Los turnos que quedan hoy (día de España) y los dos de mañana por la mañana
+// en los que aún puede salir lo que no cupo hoy.
+export function turnosDeHoy(ahora) {
+  const hoy = diaEspana(ahora);
+  return turnosPrevistos(ahora, HORAS_AVISO.length).filter((t) => diaEspana(t) === hoy);
 }
-export function fraseTurno(ahora, porSalir) {
-  const { sale, caduca } = turnoDelUltimo(ahora, porSalir);
-  return caduca
-    ? `OJO: con ${porSalir} por salir le tocaría el ${enEspana(sale)} (hora de España), más de ${CADUCA_HORAS} h después: NO saldría.`
-    : `le toca el ${enEspana(sale)} (hora de España), si no se salta ningún turno`;
+export function turnosDeManana(ahora) {
+  const hoy = diaEspana(ahora);
+  const proximos = turnosPrevistos(ahora, HORAS_AVISO.length * 2).filter((t) => diaEspana(t) !== hoy);
+  const manana = diaEspana(proximos[0]);
+  return proximos.filter((t) => diaEspana(t) === manana && HORAS_DE_AYER.includes(horaEspana(t)));
+}
+// El aviso que ocupa el `puesto` (1 = el primero) entre los de hoy que esperan:
+// cuándo sale. `sale: null` = no saldría (ni hoy ni mañana por la mañana).
+export function turnoDe(ahora, puesto) {
+  const hoy = turnosDeHoy(ahora);
+  if (puesto <= hoy.length) return { sale: hoy[puesto - 1], cuando: 'hoy' };
+  const manana = turnosDeManana(ahora);
+  const resto = puesto - hoy.length;
+  return resto <= manana.length ? { sale: manana[resto - 1], cuando: 'manana' } : { sale: null, cuando: null };
+}
+export function fraseTurno(ahora, puesto) {
+  const { sale, cuando } = turnoDe(ahora, puesto);
+  if (!sale) return `OJO: es el ${puesto}.º de hoy y ya no quedan turnos (hoy quedan ${turnosDeHoy(ahora).length} y mañana solo las 10 y las 12 h): NO saldría.`;
+  return cuando === 'hoy'
+    ? `le toca el ${enEspana(sale)} (hora de España), si no se salta ningún turno`
+    : `no cabe hoy: saldría el ${enEspana(sale)} (hora de España), solo si para entonces no hay avisos nuevos esperando`;
 }
 
 const gh = (args) => execFileSync('gh', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] });
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// La base dice cuántos quedan por salir («Anuncio N en la cola (M por salir)»).
-// Si el registro no se puede leer, el aviso ya está encolado igual.
+// La base dice cuántos avisos de hoy esperan, este incluido («Anuncio N en la
+// cola (M por salir)»): es su puesto. Si el registro no se puede leer, el
+// aviso ya está encolado igual.
 function porSalirSegunElRegistro(idEjecucion) {
   try {
     const trabajo = JSON.parse(gh(['api', `repos/${REPO}/actions/runs/${idEjecucion}/jobs`])).jobs[0].id;
@@ -125,7 +155,7 @@ async function encolarUno(a, i) {
       if (run.conclusion !== 'success') throw new Error(`aviso ${i + 1}: la ejecución ${run.html_url} acabó en ${run.conclusion}`);
       console.log(`aviso ${i + 1} en la cola: ${run.html_url}`);
       const porSalir = porSalirSegunElRegistro(run.id);
-      if (porSalir) console.log(`  ${porSalir} por salir; ${fraseTurno(new Date(), porSalir)}`);
+      if (porSalir) console.log(`  ${porSalir} de hoy por salir; ${fraseTurno(new Date(), porSalir)}`);
       return porSalir;
     }
   }
@@ -146,29 +176,35 @@ async function main() {
     console.error('No se ha encolado nada.');
     process.exit(1);
   }
-  if (avisos.length > 7) console.log(`Ojo: ${avisos.length} avisos; caben 7 al día (de 10 a 22 h, uno cada 2 h): el resto sale mañana.`);
-  // --cola N: cuántos avisos hay ya por salir (lo dice el último «Avisar
-  // novedad»). Con eso se ve a qué hora de España saldría cada uno.
+  // --cola N: cuántos avisos de hoy esperan ya (lo dice el último «Avisar
+  // novedad» o «verificar-44»). Sin él se cuenta con que no hay ninguno.
   const iCola = resto.indexOf('--cola');
-  const yaEnCola = iCola >= 0 ? Number(resto[iCola + 1]) : null;
-  if (iCola >= 0 && !(Number.isInteger(yaEnCola) && yaEnCola >= 0)) throw new Error('--cola necesita un número (cuántos hay ya por salir)');
+  const yaEnCola = iCola >= 0 ? Number(resto[iCola + 1]) : 0;
+  if (iCola >= 0 && !(Number.isInteger(yaEnCola) && yaEnCola >= 0)) throw new Error('--cola necesita un número (cuántos avisos de hoy esperan ya)');
+  const ensayo = resto.includes('--ensayo');
   const ahora = new Date();
-  if (yaEnCola != null) {
-    avisos.forEach((a, i) => console.log(`${i + 1}. ${a.titulo.trim()}\n   ${fraseTurno(ahora, yaEnCola + i + 1)}`));
-    if (turnoDelUltimo(ahora, yaEnCola + avisos.length).caduca && !resto.includes('--ensayo')) {
-      throw new Error(`Alguno caducaría (${CADUCA_HORAS} h) antes de salir. No se ha encolado nada: quita avisos o espera a que la cola baje.`);
-    }
-  }
-  if (resto.includes('--ensayo')) {
-    if (yaEnCola == null) avisos.forEach((a, i) => console.log(`${i + 1}. ${a.titulo.trim()} → ${a.enlace.trim()}`));
-    console.log(`Ensayo: ${avisos.length} aviso(s) correctos. No se ha lanzado nada.`);
+  console.log(`Ahora en España: ${enEspana(ahora)}. Turnos que quedan hoy: ${turnosDeHoy(ahora).length}${iCola >= 0 ? `; ya esperan ${yaEnCola}` : ' (contando con que no espera ninguno de hoy)'}.`);
+  avisos.forEach((a, i) => console.log(`${i + 1}. ${a.titulo.trim()}\n   ${fraseTurno(ahora, yaEnCola + i + 1)}`));
+  const sinTurno = avisos.filter((_, i) => !turnoDe(ahora, yaEnCola + i + 1).sale).length;
+  if (ensayo) {
+    console.log(`Ensayo: ${avisos.length} aviso(s) correctos${sinTurno ? `, pero ${sinTurno} no saldría(n): quítalos o déjalos para mañana` : ''}. No se ha lanzado nada.`);
     return;
   }
-  let ultimo = null;
-  for (const [i, a] of avisos.entries()) ultimo = await encolarUno(a, i);
-  console.log(`${avisos.length} aviso(s) en la cola. Salen uno cada 2 horas: a las 10, 12, 14, 16, 18, 20 y 22 h (España).`);
-  if (ultimo && turnoDelUltimo(new Date(), ultimo).caduca) {
-    console.error(`OJO: hay ${ultimo} por salir y el último no llegaría a tiempo (caduca a las ${CADUCA_HORAS} h). Díselo a Víctor.`);
+  if (sinTurno) {
+    throw new Error(`${sinTurno} aviso(s) no saldrían: cada día empieza con lo de ese día. No se ha encolado nada: deja los ${avisos.length - sinTurno} mejores y guarda el resto para mañana.`);
+  }
+  let hechos = 0;
+  let puesto = null;
+  for (const [i, a] of avisos.entries()) {
+    // La cola real puede ir más llena de lo previsto: si el siguiente ya no saldría, se para aquí.
+    if (puesto && !turnoDe(new Date(), puesto + 1).sale) break;
+    puesto = await encolarUno(a, i);
+    hechos += 1;
+  }
+  console.log(`${hechos} aviso(s) en la cola. Salen uno cada 2 horas: a las 10, 12, 14, 16, 18, 20 y 22 h (España).`);
+  if (hechos < avisos.length) {
+    console.error(`OJO: ${avisos.length - hechos} aviso(s) NO se han encolado porque ya no quedaban turnos (la cola de hoy iba más llena):`);
+    avisos.slice(hechos).forEach((a) => console.error(`  · ${a.titulo.trim()}`));
     process.exitCode = 3;
   }
 }

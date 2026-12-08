@@ -16,7 +16,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { HORAS_AVISO, CADUCA_HORAS } from '../rwadar-app/encolar-avisos.mjs';
+import { HORAS_AVISO, HORAS_DE_AYER } from '../rwadar-app/encolar-avisos.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const leer = (r) => fs.readFileSync(path.join(raiz, r), 'utf8');
@@ -29,7 +29,12 @@ test('el reloj de los avisos decide con la hora de España y se mira cada hora',
     const horas = sql.match(/v_hora not in \(([\d, ]+)\)/);
     assert.ok(horas, `${ruta}: no encuentro las horas de aviso`);
     assert.deepEqual(horas[1].split(',').map(Number), [...HORAS_AVISO], `${ruta}: las horas no son las de encolar-avisos.mjs`);
-    assert.match(sql, new RegExp(`interval '${CADUCA_HORAS} hours'`), `${ruta}: la caducidad no es la de encolar-avisos.mjs`);
+    // Cada día empieza con lo de ese día (día de España); lo de ayer, solo a las 10 y a las 12.
+    assert.match(sql, /v_hoy date := \(v_ahora at time zone 'Europe\/Madrid'\)::date/, `${ruta}: «hoy» debe ser el día de España`);
+    const deAyer = sql.match(/if v_hora in \(([\d, ]+)\) then/);
+    assert.ok(deAyer, `${ruta}: no encuentro las horas en que aún sale lo de ayer`);
+    assert.deepEqual(deAyer[1].split(',').map(Number), [...HORAS_DE_AYER], `${ruta}: las horas de «lo de ayer» no son las de encolar-avisos.mjs`);
+    assert.doesNotMatch(sql, /interval '48 hours'/, `${ruta}: ya no hay caducidad de 48 h`);
   }
 });
 

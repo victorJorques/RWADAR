@@ -141,8 +141,10 @@ noticia que lo merezca) y se encolan con `node rwadar-app/encolar-avisos.mjs
 avisos.json`; el reloj de la base (migración 44) publica uno a las 10, 12,
 14, 16, 18, 20 y 22 h de España. Del documento de la mañana salen todos: cada
 noticia, cada oferta que cambia, las plataformas y el gráfico, cada uno con su
-gancho, para que RWAdar se note activo todo el día (lo que no cabe en los 7
-huecos del día, al día siguiente).
+gancho, para que RWAdar se note activo todo el día (desde el 08/12/2026 cada día
+empieza con lo de ese día: se encolan como mucho los turnos que quedan hoy más
+dos, que saldrían mañana a las 10 y a las 12 si aún no hay avisos nuevos; el
+resto no saldría y `encolar-avisos.mjs` no lo encola).
 
 **La tokenización en el mundo** (Inicio) no necesita nada del ciclo: el flujo
 «Tokenización diaria» guarda una foto de CoinGecko cada día en la rama

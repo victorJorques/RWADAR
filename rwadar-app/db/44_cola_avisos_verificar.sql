@@ -44,14 +44,23 @@ begin
   if position('(10, 12, 14, 16, 18, 20, 22)' in pg_get_functiondef('rwadar_cola.soltar(timestamptz)'::regprocedure)) = 0 then
     raise exception '44: rwadar_cola.soltar no tiene las horas 10, 12, 14, 16, 18, 20 y 22 (aplicar-44)';
   end if;
-  raise notice 'RWAdar 44 OK: un aviso de la cola a las 10, 12, 14, 16, 18, 20 y 22 h de España.';
+  -- Y cada día empieza con lo de ese día (día de España), no con una cola atrasada.
+  if position('v_hoy - 1' in pg_get_functiondef('rwadar_cola.soltar(timestamptz)'::regprocedure)) = 0
+     or position('48 hours' in pg_get_functiondef('rwadar_cola.soltar(timestamptz)'::regprocedure)) > 0 then
+    raise exception '44: rwadar_cola.soltar no tiene la regla «primero lo de hoy» (aplicar-44)';
+  end if;
+  raise notice 'RWAdar 44 OK: un aviso de la cola a las 10, 12, 14, 16, 18, 20 y 22 h de España; primero lo de hoy.';
 end
 $verificar$;
 
-select id, tipo, titulo, creado_el
+-- La cola viva: lo de hoy y, hasta las 12 h, lo que quedó de ayer (día de España).
+select id, tipo, titulo, creado_el,
+       case when (creado_el at time zone 'Europe/Madrid')::date = (now() at time zone 'Europe/Madrid')::date
+            then 'hoy' else 'quedó de ayer' end as de
   from rwadar_novedades.anuncios
  where estado = 'retenido' and clave like 'cola:%'
- order by creado_el, id;
+   and (creado_el at time zone 'Europe/Madrid')::date >= (now() at time zone 'Europe/Madrid')::date - 1
+ order by (creado_el at time zone 'Europe/Madrid')::date desc, creado_el, id;
 
 select id, tipo, titulo, publicado_el
   from rwadar_novedades.anuncios
