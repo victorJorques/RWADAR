@@ -14,7 +14,7 @@
 //                                         primer fallo, como «&&»)
 //
 // Partes:
-//   bateria-1 … bateria-6  las pruebas de rwadar-app (npm run test:db), una
+//   bateria-1 … bateria-7  las pruebas de rwadar-app (npm run test:db), una
 //       a una, y el bloque web (test:web, test:qr, test:tools y test:acceso,
 //       juntos y en su orden: las de acceso y probar-orden leen el
 //       rwadar-publicado/ que genera test:web). Se reparten por lo que tarda
@@ -34,7 +34,7 @@ import { fileURLToPath } from 'node:url';
 
 const RAIZ = fileURLToPath(new URL('..', import.meta.url));
 
-export const PARTES_BATERIA = ['bateria-1', 'bateria-2', 'bateria-3', 'bateria-4', 'bateria-5', 'bateria-6'];
+export const PARTES_BATERIA = ['bateria-1', 'bateria-2', 'bateria-3', 'bateria-4', 'bateria-5', 'bateria-6', 'bateria-7'];
 
 // Segundos que tarda cada orden en GitHub (estimados el 13/11/2026: lo medido
 // en local sin Chromium, como en CI, por 1,1; el bloque web, medido en CI).
@@ -86,6 +86,8 @@ export const PESOS = Object.freeze({
   'node probar-textos-radar.mjs': 9,
   // Textos del radar desfasados (migración 43, 06/12/2026): una sola base.
   'node probar-textos-radar-43.mjs': 3.5,
+  // Textos del radar de Daiwa Securities (migración 46, 08/12/2026): una sola base.
+  'node probar-textos-radar-46.mjs': 3.5,
   // La secuencia de tokens (migración 37, 20/11/2026).
   'node probar-mercado-directo-secuencia.mjs': 9,
   'node --test probar-mapa-buscar.test.cjs': 0.2,
