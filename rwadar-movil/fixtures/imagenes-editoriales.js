@@ -36,7 +36,6 @@ const FUENTES_POR_FICHA = Object.freeze({
   'oferta-liqi-creditos-empresas.webp': require('../assets/ofertas-editoriales/oferta-liqi-creditos-empresas.webp'),
   'oferta-local-de-estanco-klagenfurt.webp': require('../assets/ofertas-editoriales/oferta-local-de-estanco-klagenfurt.webp'),
   'oferta-mtbill.webp': require('../assets/ofertas-editoriales/oferta-mtbill.webp'),
-  'oferta-mufg-realty-token-kioicho.webp': require('../assets/ofertas-editoriales/oferta-mufg-realty-token-kioicho.webp'),
   'oferta-nomura-landport-tokai-obu-yokohama-sugita.webp': require('../assets/ofertas-editoriales/oferta-nomura-landport-tokai-obu-yokohama-sugita.webp'),
   'oferta-osl-taikang-kaitai-usd-mmf.webp': require('../assets/ofertas-editoriales/oferta-osl-taikang-kaitai-usd-mmf.webp'),
   'oferta-prosegur-digital-gold.webp': require('../assets/ofertas-editoriales/oferta-prosegur-digital-gold.webp'),

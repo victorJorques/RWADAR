@@ -34,7 +34,6 @@ module.exports = Object.freeze([
   "ofertas/liqi-creditos-empresas.html",
   "ofertas/local-de-estanco-klagenfurt.html",
   "ofertas/mtbill.html",
-  "ofertas/mufg-realty-token-kioicho.html",
   "ofertas/nomura-landport-tokai-obu-yokohama-sugita.html",
   "ofertas/osl-taikang-kaitai-usd-mmf.html",
   "ofertas/prosegur-digital-gold.html",

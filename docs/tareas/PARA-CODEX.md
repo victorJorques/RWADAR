@@ -6,6 +6,36 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 8 de diciembre de 2026 (95) · Claude · Catálogo 2026-12-08, noticias del día y relojes con la hora de España
+
+- **Orden de Víctor (08/12):** «Actualiza la app y la web de RWAdar… con la información del documento» (investigación
+  internacional del 08/12) y una noticia que pegó él sobre la criptografía poscuántica. Después: «Acuérdate de
+  notificaciones cada dos horas… y que el reloj de GitHub y todos los sitios cuadre con el mío».
+- **Catálogo `2026-12-08`** (revisión `41fcbe34`, sobre `e6f86ab2`): 124 plataformas y 48 ofertas (31/13/4). Sale
+  Kioicho (cerraba hoy; la página de Daiwa da 404), Spiko admite Bulgaria (tres fichas, con el valor del 07/12) y
+  seis fichas de reventa de Brickwise releídas. Cartagena 16 y Hausera, sin tocar. Montada a mano
+  (`rwadar-app/data/verificaciones/2026-12-08-v2/`). Informe por filas del documento:
+  `docs/INVESTIGACION-CATALOGO-2026-12-08.md`.
+- **Noticias del 08/12:** ocho (dos de «Hoy»): diez desarrolladores proponen nuevas firmas para Bitcoin (fuente:
+  Delving Bitcoin) y la hoja de ruta británica (FCA). El verificador pidió 7 correcciones (aplicadas) y dio
+  «conforme» en el segundo pase. No se publican las fechas de Ethereum, Solana y BNB del artículo: sin fuente primaria.
+  Para `barrido` en un ciclo del catálogo hay que dejar antes la edición publicada en
+  `<trabajo>/cerrojo/produccion-noticias-v2.json`, y `preparar` va con `--base HEAD` (si no, la regla V-16 cuenta los
+  archivos del catálogo).
+- **Relojes:** `rwadar-app/encolar-avisos.mjs` calcula los turnos con la hora de España (`turnosPrevistos`,
+  `turnoDelUltimo`), dice a qué hora le toca a cada aviso y para si alguno caducaría (48 h) antes de salir
+  (`--ensayo --cola N` para verlo antes). Prueba nueva `.github/relojes.test.mjs`: el reloj de los avisos decide con
+  `Europe/Madrid` y se mira cada hora, y ninguna tarea programada de GitHub cae en una hora en que en España sea otro
+  día (0–21 UTC). **Sin decidir:** el catálogo (base, web y app) cuenta el día en UTC; pasarlo a la hora de España
+  toca funciones de la base y necesita permiso de Víctor.
+- **Retiradas (aprendido):** antes de aplicar solo salen `fichas.json`, `fotos.json` y la foto fuente; las
+  ilustraciones generadas, `rwadar-site/assets/rwadar-20260820.js` y las páginas de la ficha se quitan después de
+  aplicar (`generar.mjs`, `despues-de-aplicar.mjs`, `git rm` de las dos páginas). Si no, falla `generar.mjs
+  --comprobar` o `probar-web.mjs`.
+- **Pendiente:** la plataforma Daiwa Securities del radar sigue citando la página de Kioicho (404): cambio del radar
+  en la próxima entrega. CONDA devolo cierra el 10/12. Varias fichas valen hasta el 15–16/12. La cola de avisos va
+  con día y medio de retraso: encolar pocos (5 o menos) hasta que baje.
+
 ## 8 de diciembre de 2026 (94) · Claude · Avisos: el reloj pasa a Supabase (migración 44), a las 9, 11, 13, 15, 17, 19 y 21 h
 
 - **Orden de Víctor (08/12):** «arregla lo del reloj y déjalo organizado lo más sencillo, limpio y profesional
