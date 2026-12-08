@@ -1,0 +1,43 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "41fcbe34-eb5d-d913-9c70-c270058bfd95",
+  "hash": "41fcbe34eb5dd9139c70c270058bfd95e51a9c5af8f2ff39efd223f221c44599",
+  "revisionAnterior": "e6f86ab2-06fa-31cf-75fd-1a848ad0d945",
+  "hashRevisionAnterior": "e6f86ab206fa31cf75fd1a848ad0d94582fd164908de27e78e36a09bf0796d09",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-08-v2/lectura-publica/",
+  "etiqueta": "2026-12-08",
+  "fechaRadar": "2026-12-08",
+  "revisionDocumental": "2026-12-08",
+  "plataformas": 124,
+  "ofertas": 48,
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-10",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [
+    "vivienda-sonnleithnergasse-2-viena",
+    "apartamento-vacacional-hinterstoder-50",
+    "drautalresidenz-paternion",
+    "fotovoltaica-cohotel",
+    "fotovoltaica-greenpoint",
+    "vivienda-pluddemanngasse-101-graz",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-smart-cash-euro",
+    "spiko-letras-del-tesoro-dolar"
+  ],
+  "retiradas": 1,
+  "ofertasRetiradas": [
+    "mufg-realty-token-kioicho"
+  ],
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

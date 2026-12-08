@@ -1,0 +1,13 @@
+# Entrega 2026-12-08 · copias que se quedan en disco (con su SHA-256 en fuentes/lecturas-*.json) y no van a Git:
+# respuestas de API con identificadores que el escáner de secretos confunde con claves, documentos largos o con nombres
+# de personas, las lecturas que no valen (404) y lo crudo del vigía.
+vigia-crudo/
+fuentes/bw-api-v1.txt
+fuentes/bw-api-v2.txt
+fuentes/bw-imprint.txt
+fuentes/bw-pdf-*.txt
+fuentes/bwre-*.txt
+fuentes/spiko-prospectus-en.txt
+fuentes/spiko-terms.txt
+fuentes/amf-cert-safo.txt
+fuentes/daiwa-kioicho.txt
