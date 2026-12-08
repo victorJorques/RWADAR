@@ -52,6 +52,7 @@ do $flujo$
 declare
   e record;
   v_id bigint;
+  v_n integer;
 begin
   select * into e from pg_temp.avisar_entrada;
   if e.accion = 'anunciar' then
@@ -100,8 +101,24 @@ begin
     else
       raise notice 'El anuncio % ya estaba publicado: no cambia nada.', e.id;
     end if;
+  elsif e.accion = 'vaciar-cola' then
+    -- Retira de la cola los avisos que esperan, hasta ese id incluido (Víctor,
+    -- 08/12/2026: «si los de ayer se pasaron, pues ya están pasados… quita
+    -- los de la cola y empieza a partir de hoy»). No se borra nada: siguen
+    -- guardados y retenidos, con la clave marcada, y el reloj ya no los ve.
+    if e.id is null or e.id !~ '^[1-9][0-9]{0,17}$' then
+      raise exception using errcode = '22023', message = 'id de anuncio no válido';
+    end if;
+    update rwadar_novedades.anuncios a
+       set clave = 'descartado:' || a.clave
+     where a.estado = 'retenido' and a.clave like 'cola:%' and a.id <= e.id::bigint;
+    get diagnostics v_n = row_count;
+    raise notice '% aviso(s) retirado(s) de la cola (hasta el %). Quedan % por salir.', v_n, e.id,
+      (select count(*) from rwadar_novedades.anuncios a
+        where a.estado = 'retenido' and a.clave like 'cola:%');
   else
-    raise exception using errcode = '22023', message = 'acción no válida: encolar, anunciar o publicar-retenido';
+    raise exception using errcode = '22023',
+      message = 'acción no válida: encolar, anunciar, publicar-retenido o vaciar-cola';
   end if;
 end
 $flujo$;
@@ -111,5 +128,11 @@ select id, tipo, estado, titulo, enlace, creado_el, publicado_el
   from rwadar_novedades.anuncios
  order by id desc
  limit 3;
+
+-- La cola, en el orden en que sale.
+select id, titulo, creado_el
+  from rwadar_novedades.anuncios
+ where estado = 'retenido' and clave like 'cola:%'
+ order by creado_el, id;
 
 commit;
