@@ -232,6 +232,31 @@ comando haya superado los verificadores 14, 15, 22 y la paridad 26/4. Aplicar
 El resultado deliberado es API reparada, retención diaria activa y correo/push
 apagados, bloqueados y sin cron.
 
+## El día del catálogo es el de España (45)
+
+`db/45_dia_espana.sql` (y su copia idéntica
+`supabase/migrations/20261208130000_dia_espana.sql`) hace que la base cuente
+«hoy» con `(now() at time zone 'Europe/Madrid')::date` en lugar de
+`current_date`, que en Supabase es la hora universal. Vuelve a crear, sin tocar
+datos, las 4 vistas públicas del catálogo, sus 14 reglas de lectura y la función
+`avisos.avisar_ofertas_de_revision` (la clave del aviso del día). Así una ficha
+vence a las 00:00 de España, a la vez que en la web y en la app, que usan
+`rwadar-movil/lib/dia-espana.js`.
+
+- Lleva su propia transacción y un bloque final que compara cada objeto con el
+  de antes: si cambia algo que no sea la forma de contar el día, no se aplica.
+- `db/45_dia_espana_verificar.sql` solo lee: falla si queda algún
+  `current_date` en esos objetos o si falta alguno.
+- Se aplica con el flujo «Vigencia del catálogo (base)»
+  (`.github/workflows/vigencia-base.yml`): `ensayo-45`, `aplicar-45` y
+  `verificar-45`, con la palabra `VIGENCIA` y orden de Víctor.
+- Pruebas locales: `node probar-dia-espana.mjs` (dentro de `npm test`). Las
+  migraciones antiguas (24 y las dos del catálogo siempre disponible) conservan
+  `current_date` porque son historia; la 45 va detrás y manda.
+- El motor de entregas escribe la guarda del SQL con el día de España en las
+  entregas fechadas desde el 09/12/2026; las anteriores se regeneran como
+  salieron.
+
 ## Avisos a registrados (30 y 31)
 
 La 30 está **aplicada** en producción desde el 06/11/2026, con todo apagado;
