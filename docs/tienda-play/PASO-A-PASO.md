@@ -1,11 +1,16 @@
 # Google Play · paso a paso para Víctor
 
 Todo está listo para copiar y pegar. Lo que va entre comillas angulares (« ») se escribe tal cual.
-Preparado el 06/12/2026 con la app 1.4.2 (código 24), la misma que ya recibe las OTA.
+Preparado el 06/12/2026 y puesto al día el 08/12/2026 con la app 1.4.3 (código 25), la misma que ya recibe las OTA.
+
+> **Ojo:** la app «Play Console» del móvil solo enseña apps ya publicadas («No tienes apps publicadas en esta
+> cuenta»). Crear la app y subir el archivo se hace en el navegador: https://play.google.com/console
 
 ## 0. Antes de empezar
 
-- **Archivo de la app:** `rwadar-production.aab` (te paso el enlace cuando termine la compilación).
+- **Archivo de la app:** `rwadar-production.aab` (1.4.3, código 25), compilado el 08/12/2026:
+  https://expo.dev/artifacts/eas/DrfNbVUfPbdoayrTUVMpltElPLuwpC6lkgdNHVMW7U8.aab
+  (si el enlace ya no baja, pide otro: se vuelve a compilar en un cuarto de hora).
 - **Cuenta de prueba para los revisores de Google.** La app pide entrar con una cuenta. Crea una en
   https://rwadar.app con un correo tuyo de prueba (por ejemplo `rwadares+revision@gmail.com`, que llega a
   rwadares@gmail.com), confírmala y apunta el correo y la contraseña. Solo los verá Google.
@@ -33,7 +38,7 @@ Menú › Probar y publicar › Pruebas › **Prueba cerrada** › Crear canal (
    - Te preguntará por la **firma de la app**: deja **«Usar la clave de firma generada por Google»**
      (lo recomendado). Así Google guarda la llave de la app.
    - Sube `rwadar-production.aab`.
-   - Nombre de la versión: «1.4.2 (24)».
+   - Nombre de la versión: «1.4.3 (25)».
    - Notas de la versión: «Primera versión de RWAdar en Google Play.»
 3. **Revisar versión › Iniciar lanzamiento en prueba cerrada.**
 4. Copia el **enlace para unirse a la prueba** y mándaselo a los 12. Cada uno lo abre con su Gmail,
@@ -90,8 +95,13 @@ proveedores que trabajan por encargo, eso no cuenta como «compartir») · **Tra
 | Dispositivo u otros identificadores › **Dispositivo u otros identificadores** (identificador para enviar notificaciones) | Opcional | Funcionalidad de la app |
 
 No marques: ubicación, contactos, fotos, audio, archivos, calendario, salud, mensajes, historial web,
-identificadores de publicidad. La app no los usa (el mapa solo usa la ubicación si se pulsa «Usar mi
-ubicación», en memoria y sin enviarla a RWAdar).
+identificadores de publicidad. La app no los recoge.
+
+**Ubicación (desde la 1.4.3):** la app tiene el permiso de ubicación **aproximada** y Google lo verá en el
+archivo. Aun así **no se marca** en este formulario: para Google «recoger» es sacar el dato del teléfono, y
+aquí la posición se usa una vez en el propio teléfono, al pulsar «Usar mi ubicación», para ordenar las ofertas
+por distancia; no se guarda ni se envía. Si Google pregunta por el permiso, esa es la respuesta. No hay
+ubicación exacta ni en segundo plano, así que no sale el formulario de «Permisos de ubicación».
 
 ### Funciones financieras
 Marca **«Otro»** y pega:
