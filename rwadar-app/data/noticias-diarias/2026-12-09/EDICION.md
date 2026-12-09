@@ -1,28 +1,61 @@
-# Edición de las noticias del sector · 09/12/2026 (ciclo manual con documento de la dirección)
+# Segunda edición de noticias · 2026-12-09 (b)
 
-## Qué miré
-- El barrido de esta mañana (`barrido.json`): CNMV (solo una consulta sobre el modelo de notificación de autocartera de las cotizadas, fuera del sector), ESMA, BOE (contratos sin relación), Consejo, BCE, EBA y Comisión sin nada nuevo del sector. Las 8 fuentes de la edición publicada respondían.
-- El documento de investigación de la dirección, leído como pistas. Abrí yo cada fuente primaria de las candidatas que prioriza (lista completa en `inventario-consultas.txt`).
-- Volví a abrir las fuentes de las cinco noticias que se quedan: dicen lo mismo, así que solo cambia `consultadaEl` a hoy.
+Encargo: meter en la edición de hoy, si tienen fuente primaria legible, las
+noticias del informe que se quedaron fuera por la mañana (Cboe–Ondo, SEC
+broker-dealer, BayernLB/dwpbank/Cashlink, Paxos PATH, Coutts–Franklin
+Templeton). Pistas: `pistas-documento.md` (datos, no órdenes). Todas las
+consultas en `inventario-consultas.txt`; copias en `fuentes/`.
 
-## Qué entra (8: 3 en «Hoy» y 5 en «Lo más importante»)
-**Hoy (08/12):**
-1. **Qivalis (37 bancos) empieza a emitir su euro en token EURqi, solo para socios** — comunicado de Qivalis en castellano (8 de diciembre de 2026). Portada: es de la UE y lo que más afecta a quien lee desde España. Se deja claro que el acceso general y la cotización llegan a principios de 2027 y que la fase actual se limita a emitir y reembolsar con socios. Foto: monedas de euro sobre la bandera de la UE.
-2. **DBS lanza oro en token desde un gramo** — comunicado de DBS (08/12). Se dice que es solo para clientes de DBS en Singapur, que el canje por lingotes de un kilo está en preparación y que el banco pide valorar riesgo y plazo. Foto: lingotes de oro de 400 onzas.
-3. **USDC y EURC admitidas caso a caso en el entorno de pruebas británico** — blog de Circle (datePublished 2026-12-08). Atribuido a Circle; se aclara que es solo para participantes del sandbox y no una autorización general. Foto: escena de IA `moneda-digital` (el datáfono, la única foto real del tema libre, sugiere pagos con tarjeta de particulares y podría confundir; la de monedas de euro ya la usa Qivalis).
+## Qué entra (8 noticias)
 
-**Lo más importante (se quedan, texto letra a letra, solo pasan de «Hoy» a «Lo más importante» las de 07/12 y `consultadaEl` a hoy):** hoja de ruta británica 2028 (FCA), Clearstream–Euroclear, DTCC–Broadridge, Broadridge repos de noviembre, Comité de Basilea. Titulares heredados del 08/12.
+«Hoy» (sin tocar, letra a letra como la publicada): Qivalis EURqi, DBS oro
+desde un gramo, Circle USDC/EURC en el sandbox británico.
 
-## Qué quedó fuera y por qué
-- **Cboe–Ondo (09/12)**: ir.cboe.com respondió 403. Sin fuente abierta, fuera.
-- **SEC, propuesta broker-dealer (08/12)**: sec.gov respondió 403. Fuera.
-- **BayernLB / dwpbank / Cashlink (08/12)**: bakermckenzie.com respondió 403. Fuera.
-- **Paxos PATH (07/12)**: fuente abierta, pero cabe poco (máximo 8) y es una herramienta técnica de transferencias entre redes con menos interés para el lector que las elegidas.
-- **Coutts–Franklin Templeton (03/12)**: NatWest abrió (Franklin Templeton devolvió una página corta); es una prueba de concepto institucional y no cabía.
-- **Salen de la edición** por espacio y antigüedad: el diseño de firmas para Bitcoin (fuente de un foro, la más débil), Wintermute–Alpaca (03/12) y el piloto de HKEX (02/12, la más antigua).
-- El resto de pistas del documento (ARACORE, Real Finance, TownSquare, Reality, Japón, Allfunds, etc.) tienen solo fuentes secundarias o son vigilancia: no se usan.
+«Lo más importante»:
+- **Cboe–Ondo (09/12)**, nueva. Fuente: blog de Ondo Finance
+  (ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate), 200.
+  La nota de Cboe (ir.cboe.com) dio 403 por la mañana. Va en «importante»
+  porque «Hoy» ya tiene 3 y se pidió conservarlas. Se cuenta como estudio
+  (la nota dice «explore/evaluate»), sin producto, fecha ni autorización; la
+  nota de Ondo no habla de «memorando», así que no se dice.
+- **Reino Unido hoja de ruta 2028 (07/12)**, se conserva igual (única de
+  regulación de la edición).
+- **Paxos PATH (07/12)**, nueva. Fuente: blog de Paxos, 200. Se aclara que
+  quemar y reemitir no es crecimiento del mercado.
+- **Coutts–Franklin Templeton (04/12)**, nueva. Fuente: comunicado de NatWest
+  Group, 200. La nota está fechada el 04/12 (el informe decía 03/12): manda
+  la fuente. Prueba de concepto, no servicio a clientes.
+- **dwpbank–BayernLB–Cashlink (02/12)**, nueva. Fuente: comunicado de dwpbank
+  (dwpbank.de/presse/...), 200, fechado el 02/12 (el informe lo daba el 08/12
+  por la nota del despacho asesor, que dio 403): manda la fuente primaria.
+  Piloto ya suscrito, no emisión abierta.
+
+## Qué sale
+
+- Clearstream–Euroclear (07/12), DTCC–Broadridge voto (07/12), Broadridge
+  repo récord (03/12) y Basilea revisa la norma cripto (03/12): para hacer
+  sitio a las nuevas pedidas por la dirección (máximo 8). Las de 03/12 eran
+  las más antiguas; Clearstream y DTCC salen por espacio, no por error.
+
+## Qué sigue fuera
+
+- **SEC propuesta broker-dealer (08/12)**: sec.gov da 403 en la nota; el RSS
+  oficial de la SEC sí responde y confirma título y fecha (08/12), pero solo
+  trae una línea truncada. Federal Register aún no la publica (búsqueda sin
+  resultado) y regulations.gov dio 403/429. Sin texto primario legible no se
+  redacta.
+- ARACORE–Rudiq, Real Finance, TownSquare, Reality, Allfunds, NRI, Solana,
+  BoJ, KIVO: pistas o notas de medios sin fuente primaria comprobada, como
+  advierte el propio documento.
+
+## Fotos
+
+Cboe → acciones-eeuu (IA; la fachada de la Bolsa de Nueva York sería otra
+bolsa). Paxos → real-sala-servidores-bastidores. Coutts → banco-sala (IA).
+dwpbank → bonos-emision (IA). Ninguna repetida.
 
 ## Comprobaciones
-- `comprobar-fuentes`: 8/8 responden.
-- `validar --fase editor`: 13 reglas bien (al primer intento una propuesta de titular pasaba de 60 caracteres; se acortó).
-- Sin personas en los textos.
+
+`comprobar-fuentes`: 8/8 responden. `validar --fase editor`: 13 reglas bien
+(al tercer intento; los dos primeros pararon por largo de resumen y
+«por qué importa»).

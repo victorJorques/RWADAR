@@ -1,16 +1,22 @@
-# hora UTC	HTTP	tipo	SHA-256	URL (copias en fuentes/)
-2026-12-09T12:26:13Z	200	text/html; charset=utf-8	af522fcf5c8d73559306237b17d9329720ff549bdc83738d34b7052a874bb256	https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement
-2026-12-09T12:26:13Z	403	text/html	70b9c07a1ec4ca9a8c14c03488c66af02963ed492069749ddc449cd1594783d7	https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets
-2026-12-09T12:26:13Z	200	text/html	920c831797a5d74b7f6e4507c87a75ab97e24535cbe5603568a719ba70e51fc4	https://www.franklintempleton.co.uk/press-releases/news-room/2026/coutts-and-franklin-templeton-complete-innovative-tokenised-money-market-investment-using-tokenised-deposits
-2026-12-09T12:26:13Z	403	text/html; charset=UTF-8	e547c4dc4369483fa3bb5abafb17a5cc4094f3879754942db568141473adb8e1	https://www.bakermckenzie.com/en/newsroom/2026/12/baker-mckenzie-advises-bayernlb-on-tokenized-bond-pilot-project
-2026-12-09T12:26:13Z	200	text/html	1df979ac138b4a09b47ebbc10a0dabc90facd28a8e9ae57c6679f3b7606fbdf6	https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram
-2026-12-09T12:26:13Z	200	text/html	0c481b54776e4b63441582f77fcc491bab4dcff905907edd077522640be80318	https://www.paxos.com/blog/introducing-path-native-cross-chain-transfers-for-paxos-assets
-2026-12-09T12:26:13Z	403	text/html; charset=UTF-8	8546e61f110389be2abc1d6c8f0e1f46a82e6a8139320046e1f94e0a6766c38f	https://ir.cboe.com/news/news-details/2026/Cboe-and-Ondo-Finance-to-Explore-Expanding-Global-Access-to-Tokenized-Securities/default.aspx
-2026-12-09T12:26:13Z	200	text/html	f3d4d4ffee8b06d0ffbf8176b178bf01c2f79cd8631f661e08c478f161575f94	https://qivalis.eu/press/news/qivalis-begins-phased-rollout-of-its-euro-denominated-e-money-token
-2026-12-09T12:26:13Z	200	text/html	e8d4ae901941bf50303f808db9aa048566fef834fea1686c45b4bf000d5bd999	https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros
-2026-12-09T12:26:13Z	200	text/html; charset=UTF-8	638a3f50214215426ca1744ee2c98caa37a74d2c36934bbed37a25e1b54e0f76	https://www.natwestgroup.com/news-and-insights/news-room/press-releases/2026/coutts-and-franklin-templeton-complete-innovative-tokenised-mone.html
-2026-12-09T12:26:31Z	200	text/html; charset=UTF-8	bd9a8d2c0ae854f100e81997741f0e6879f02b15e1c390bb3b2cd3c6cf234bb0	https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation
-2026-12-09T12:26:31Z	200	text/html; charset=utf-8	4d3200c74de4173eb41008e54a5c236789fbd5fc94a336ec65a9896f6522a5b5	https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance
-2026-12-09T12:26:31Z	200	text/html;charset=UTF-8	e3acd39dc449dcfb9d9d1104e82667235b5a7e951cee864b830dded26fd2bc67	https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november
-2026-12-09T12:26:31Z	200	text/html; charset=utf-8	bd327b60a59ecefadb1428a80f20cebad171747b4174878176ac06612f4c9576	https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures
-2026-12-09T12:26:31Z	200	text/html;charset=UTF-8	1edd42ad93b467c3bd28256d38ba48575ac4606723da232b078326032ad4208e	https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676
+2026-12-09T15:26:41Z 200 text/html 0c481b54776e4b63441582f77fcc491bab4dcff905907edd077522640be80318 https://www.paxos.com/blog/introducing-path-native-cross-chain-transfers-for-paxos-assets
+2026-12-09T15:26:42Z 200 text/html; charset=UTF-8 5d4109140f1bd6d4fa0d1c84ddbaf28e57a76bd936d403627f3b400abc7bb8ab https://www.natwestgroup.com/news-and-insights/news-room/press-releases/2026/coutts-and-franklin-templeton-complete-innovative-tokenised-mone.html
+2026-12-09T15:26:43Z 200 text/html 920c831797a5d74b7f6e4507c87a75ab97e24535cbe5603568a719ba70e51fc4 https://www.franklintempleton.co.uk/press-releases/news-room/2026/coutts-and-franklin-templeton-complete-innovative-tokenised-money-market-investment-using-tokenised-deposits
+2026-12-09T15:26:43Z 200 text/html; charset=utf-8 46e8a0eb953c9b60bf778d63dc8f99b3d3e180508576d96b6c4bcc751976d88f https://ondo.finance/blog
+2026-12-09T15:26:44Z 200 application/json; charset=utf-8 72df77c3b07455056be87dfde705c799243b979fc63fe167f2718f5179a68a17 https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=broker-dealer+financial+responsibility+crypto&conditions%5Bagencies%5D%5B%5D=securities-and-exchange-commission&order=newest
+2026-12-09T15:26:45Z 404 text/html; charset=UTF-8 c8e8054f8f382fbb3cec93be34709c4ce24deafa465b9c6142e43d7bdbce336d https://cashlink.de/en/news/
+2026-12-09T15:26:47Z 404 text/html d25f5deaf9e67dbcd11bf5d910f61ac487ca50b6d9927c0f8d65d76b5c33391c https://www.bayernlb.com/internet/en/blb/resp/press/press_releases/index.jsp
+2026-12-09T15:26:56Z 200 text/html; charset=utf-8 4f0aca11244b9414302eae419cf8e195bdf79aef05438d1c09e56353630f0642 https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate
+2026-12-09T15:26:56Z 200 application/json; charset=utf-8 9f5c8e351c0be4f42e39983bb8e85db862ac7e37bc68876c5fa96212fd148a9f https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=crypto+assets+financial+responsibility&order=newest&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-01
+2026-12-09T15:26:56Z 403 text/html 7af18f65775ca95ac3b4a731028c68df07541c912614140260dafa41fbc4b5a9 https://www.regulations.gov/docket/SEC-2026-41
+2026-12-09T15:26:58Z 404 text/html; charset=UTF-8 9b973e41094b5b253ed982e39ffe0e4359c706c8b286c9a7f98569dd13717f74 https://www.dwpbank.de/en/press
+2026-12-09T15:27:00Z 200 text/html; charset=UTF-8 c55f430205f54af6a88f5ff852aeec81468259a5934f55c53da3f01c503f7af3 https://cashlink.de/en/
+2026-12-09T15:27:01Z 404 text/html d89e092c2f1af9fe0a7e6e1d876c8f8654f0b2243aee13c9437ccc103548d8b5 https://www.bayernlb.de/internet/de/blb/resp/presse/pressemitteilungen/index.jsp
+2026-12-09T15:27:16Z 403 text/html 5e6be55030f7122a5ca6cfe084e16f7a20b8ea3b725cb20a8ac228e866489648 https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets
+2026-12-09T15:27:16Z 200 application/rss+xml; charset=utf-8 2549d6f4e3b346555badb6c3749fb19417df995471f05f7348204de85fbcb3e1 https://www.sec.gov/news/pressreleases.rss
+2026-12-09T15:27:17Z 429 application/json ea505a9bfe2e7c6666f60b9698530989c7c7e7f526ba3f18b13e755ca9031fc4 https://api.regulations.gov/v4/documents?filter%5BdocketId%5D=SEC-2026-41&api_key=DEMO_KEY
+2026-12-09T15:27:26Z 200 text/html; charset=UTF-8 7403bfaf8baac4a842f08247dd8c1d0556db9e9d4728793c8334b267d76e600e https://cashlink.de/en/press/
+2026-12-09T15:27:28Z 200 text/html; charset=UTF-8 c6b45fa42553faaf6125d629257a4af44850c11e7fd8f8af8d360654692f82d7 https://cashlink.de/en/blog/
+2026-12-09T15:27:30Z 200 application/rss+xml; charset=UTF-8 dec255e5fa3726f41088df10a8a43c225a6c761ebb99077abc3d214a7dc0aac2 https://cashlink.de/en/feed/
+2026-12-09T15:27:31Z 200 text/html;charset=utf-8 bb175dd804ada3591e532ea03a3883638b25efee04fd7124a9ed5610675c4f1d https://www.bayernlb.com/
+2026-12-09T15:27:39Z 200 text/html; charset=UTF-8 8a66ff19b075cd63b6cb6f45e8590011c673c1c55c626f15acd7bddc61613c4f https://www.dwpbank.de/
+2026-12-09T15:27:44Z 200 text/html; charset=UTF-8 5a9003eefed59f1217c7e9d32425a3b3062f193b68dbeb3094db3ddecc7e8c6e https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/

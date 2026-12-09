@@ -142,6 +142,10 @@
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27.2-v2"
     },
+    "dbs": {
+      "anadidaEl": "2026-12-09",
+      "lote": "2026-12-09.3-v2"
+    },
     "digift": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
@@ -285,6 +289,10 @@
     "nomura-securities": {
       "anadidaEl": "2026-11-29",
       "lote": "2026-11-29-v2"
+    },
+    "norvault": {
+      "anadidaEl": "2026-12-09",
+      "lote": "2026-12-09.3-v2"
     },
     "nuva": {
       "anadidaEl": "2026-12-04",

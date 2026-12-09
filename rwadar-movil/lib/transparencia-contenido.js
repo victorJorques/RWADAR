@@ -229,30 +229,38 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
-  "conda-devolo-bono-2026": {
-    "verificadaEl": "2026-12-02",
-    "anadidaEl": "2026-11-27",
+  "dbs-oro-fisico-tokenizado": {
+    "verificadaEl": "2026-12-09",
+    "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": false,
-      "motivo": "Según su web, CONDA está autorizada en la UE como plataforma de financiación participativa (no lo hemos comprobado); el bono no se ofrece en España ni está inscrito en la CNMV.",
+      "motivo": "Lo emite y vende DBS Bank, banco supervisado por la MAS de Singapur; no lo supervisa un supervisor de la UE ni está inscrito en la CNMV.",
       "fuente": {
-        "titulo": "CONDA · devolo solutions GmbH – Anleihe",
-        "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/"
+        "titulo": "MAS · Financial Institutions Directory · DBS Bank Ltd.",
+        "url": "https://eservices.mas.gov.sg/fid/institution/detail/166-DBS-BANK-LTD"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-09"
     },
     "documentoEspana": {
       "cumple": false,
-      "motivo": "La documentación de la campaña está en alemán y no se ofrece en España.",
+      "motivo": "No hay folleto ni KID europeos; las condiciones están en inglés en la web de DBS Singapur.",
       "fuente": {
-        "titulo": "CONDA · devolo solutions GmbH – Anleihe",
-        "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/"
+        "titulo": "DBS · Physical Gold Token Terms and Conditions",
+        "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-09"
     },
-    "minimoCorto": "250 €",
-    "salidaCorta": "Al vencimiento (2029)",
-    "puntos": []
+    "minimoCorto": "1 gramo de oro",
+    "salidaCorta": "Venta a DBS en la app, 24/7",
+    "puntos": [
+      {
+        "texto": "Oro en una cámara de DBS en Singapur",
+        "fuente": {
+          "titulo": "DBS · Nota de prensa del 08/12/2026",
+          "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram"
+        }
+      }
+    ]
   },
   "drautalresidenz-paternion": {
     "verificadaEl": "2026-12-09",
@@ -459,6 +467,56 @@ export const TRANSPARENCIA_POR_SLUG = {
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Sin salida publicada",
+    "puntos": []
+  },
+  "hashkey-grbenji": {
+    "verificadaEl": "2026-12-09",
+    "anadidaEl": "2026-12-09",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lo distribuye una plataforma con licencias de la SFC de Hong Kong; no está autorizado en la UE ni inscrito en la CNMV.",
+      "fuente": {
+        "titulo": "HashKey · comunicado con Franklin Templeton (24/08/2026)",
+        "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "HashKey · comunicado con Franklin Templeton (24/08/2026)",
+        "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "minimoCorto": "Sin leer",
+    "salidaCorta": "Reembolso en HashKey Earn",
+    "puntos": []
+  },
+  "hashkey-jx-sbi-dividendo-japon": {
+    "verificadaEl": "2026-12-09",
+    "anadidaEl": "2026-12-09",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lo distribuye una plataforma con licencias de la SFC de Hong Kong y lo tokeniza una sociedad de Singapur; no está autorizado en la UE ni inscrito en la CNMV.",
+      "fuente": {
+        "titulo": "SBI Global Asset Management · comunicado del 05/11/2026",
+        "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "SBI Global Asset Management · comunicado del 05/11/2026",
+        "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "minimoCorto": "Sin leer",
+    "salidaCorta": "Reembolso en USDC en HashKey Earn",
     "puntos": []
   },
   "hausera-cartagena-16": {
@@ -712,6 +770,39 @@ export const TRANSPARENCIA_POR_SLUG = {
         "fuente": {
           "titulo": "Nomura Securities · Landport",
           "url": "https://www.nomura.co.jp/sto/st12/"
+        }
+      }
+    ]
+  },
+  "norvault-bacon-series-001": {
+    "verificadaEl": "2026-12-09",
+    "anadidaEl": "2026-12-09",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "El emisor no dice tener licencia y ni la BaFin ni la FMA han aprobado las notas; el distribuidor actúa bajo BMCP GmbH, inscrita en la BaFin. No está inscrita en la CNMV.",
+      "fuente": {
+        "titulo": "NORVAULT AG · comunicado del 20/11/2026",
+        "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto aprobado; el emisor anuncia un KID en alemán que no hemos podido leer, y no hay documento en castellano.",
+      "fuente": {
+        "titulo": "NORVAULT AG · comunicado del 20/11/2026",
+        "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "minimoCorto": "Sin publicar (nota a 73,50 €)",
+    "salidaCorta": "Sin mercado ni vencimiento fijo",
+    "puntos": [
+      {
+        "texto": "Distribuye BMCP, inscrita en la BaFin",
+        "fuente": {
+          "titulo": "BaFin · BMCP GmbH",
+          "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=155626"
         }
       }
     ]
@@ -1081,6 +1172,39 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
+  "spiko-smart-cash-dolar": {
+    "verificadaEl": "2026-12-09",
+    "anadidaEl": "2026-12-09",
+    "supervisada": {
+      "cumple": true,
+      "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+      "fuente": {
+        "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+        "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Hay KID en español de esta clase en dólares, pero ningún registro público de la CNMV ni de la AMF muestra que esté dada de alta en España.",
+      "fuente": {
+        "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
+        "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "minimoCorto": "1 USD",
+    "salidaCorta": "Reembolso diario, con límites",
+    "puntos": [
+      {
+        "texto": "Inscrita en la CNMV (UE)",
+        "fuente": {
+          "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+          "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+        }
+      }
+    ]
+  },
   "spiko-smart-cash-euro": {
     "verificadaEl": "2026-12-09",
     "anadidaEl": "2026-11-03",
@@ -1103,6 +1227,72 @@ export const TRANSPARENCIA_POR_SLUG = {
       "consultadaEl": "2026-12-09"
     },
     "minimoCorto": "1 €",
+    "salidaCorta": "Reembolso diario, con límites",
+    "puntos": [
+      {
+        "texto": "Inscrita en la CNMV (UE)",
+        "fuente": {
+          "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+          "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+        }
+      }
+    ]
+  },
+  "spiko-smart-cash-franco-suizo": {
+    "verificadaEl": "2026-12-09",
+    "anadidaEl": "2026-12-09",
+    "supervisada": {
+      "cumple": true,
+      "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+      "fuente": {
+        "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+        "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Hay KID en español de esta clase en francos suizos, pero ningún registro público de la CNMV ni de la AMF muestra que esté dada de alta en España.",
+      "fuente": {
+        "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
+        "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "minimoCorto": "1 CHF",
+    "salidaCorta": "Reembolso diario, con límites",
+    "puntos": [
+      {
+        "texto": "Inscrita en la CNMV (UE)",
+        "fuente": {
+          "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+          "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+        }
+      }
+    ]
+  },
+  "spiko-smart-cash-libra": {
+    "verificadaEl": "2026-12-09",
+    "anadidaEl": "2026-12-09",
+    "supervisada": {
+      "cumple": true,
+      "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+      "fuente": {
+        "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+        "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Hay KID en español de esta clase en libras, pero ningún registro público de la CNMV ni de la AMF muestra que esté dada de alta en España.",
+      "fuente": {
+        "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
+        "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+      },
+      "consultadaEl": "2026-12-09"
+    },
+    "minimoCorto": "1 GBP",
     "salidaCorta": "Reembolso diario, con límites",
     "puntos": [
       {

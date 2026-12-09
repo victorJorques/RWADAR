@@ -723,6 +723,26 @@
       "revisionPortada": 6
     },
     {
+      "empresa": "DBS",
+      "archivo": "plataformas/dbs.webp",
+      "pagina": null,
+      "paginaReferencia": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+      "imagenOrigen": null,
+      "creador": "RWAdar",
+      "herramienta": "Escena vectorial propia de RWAdar (motor de las ilustraciones de las fichas; sin foto generada)",
+      "capturada": "2026-12-09T12:00:00.000Z",
+      "sha256": "fc8f95dc54d1ca01534936f3cd6647d0d62bd9aea5bb1bf658c58dd60ad1e045",
+      "bytes": 16580,
+      "metodo": "Representación editorial generada para RWAdar y optimizada localmente sin metadatos.",
+      "tipoVisual": "Representación editorial generada",
+      "descripcionVisual": "Dibujo isométrico de lingotes de oro sin marca junto a la puerta de una cámara acorazada, por el token de oro físico del banco de Singapur; no es su cámara ni su oro.",
+      "encuadre": "cover",
+      "foco": "50% 50%",
+      "origenVisual": "representacion-editorial-generada",
+      "uso": "Representación editorial creada por RWAdar para explicar materias primas. No muestra un activo concreto de DBS ni implica afiliación, patrocinio o recomendación de inversión.",
+      "revisionPortada": 6
+    },
+    {
       "empresa": "DigiFT",
       "archivo": "plataformas/digift.webp",
       "pagina": null,
@@ -1440,6 +1460,26 @@
       "foco": "50% 50%",
       "origenVisual": "representacion-editorial-generada",
       "uso": "Representación editorial creada por RWAdar para explicar inmobiliario. No muestra un activo concreto de Nomura Securities ni implica afiliación, patrocinio o recomendación de inversión.",
+      "revisionPortada": 6
+    },
+    {
+      "empresa": "NORVAULT",
+      "archivo": "plataformas/norvault.webp",
+      "pagina": null,
+      "paginaReferencia": "https://www.cantra.io/",
+      "imagenOrigen": null,
+      "creador": "RWAdar",
+      "herramienta": "Escena vectorial propia de RWAdar (motor de las ilustraciones de las fichas; sin foto generada)",
+      "capturada": "2026-12-09T12:00:00.000Z",
+      "sha256": "10e4beaa4e203e8a023e4a88e99cfdd69deda095574e52733a9092f5368913fd",
+      "bytes": 17026,
+      "metodo": "Representación editorial generada para RWAdar y optimizada localmente sin metadatos.",
+      "tipoVisual": "Representación editorial generada",
+      "descripcionVisual": "Dibujo isométrico de un edificio de oficinas sobre una plataforma, por el emisor de Liechtenstein de notas tokenizadas ligadas a arte; no es su sede ni la obra.",
+      "encuadre": "cover",
+      "foco": "50% 50%",
+      "origenVisual": "representacion-editorial-generada",
+      "uso": "Representación editorial creada por RWAdar para explicar materias primas. No muestra un activo concreto de NORVAULT ni implica afiliación, patrocinio o recomendación de inversión.",
       "revisionPortada": 6
     },
     {
