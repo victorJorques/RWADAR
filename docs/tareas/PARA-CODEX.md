@@ -6,6 +6,21 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (99) · Claude · RWA-03: la preventa de Cartagena 16 sin agotamiento seguro (sustituye al PR #301)
+
+- **Qué:** en el calendario de la Ficha clara, la preventa decía «Si esperas al 23/12, no podrás participar porque ya
+  se habrá reservado todo el día 16». Hasta el 16/12: «Desde las 09:00 (hora de España) se puede hacer la reserva.
+  Hausera dice que es el día en que normalmente se agotan los tickets, pero no es seguro: si quedan, se podrá
+  participar desde el 23/12». Desde el 17/12 (`etapa()` ya no es `antes` ni `preventa`), en pasado y sin dar nada
+  por hecho: «La preventa abrió el 16/12 a las 09:00. Si quedaron tickets, se puede participar en la suscripción
+  desde el 23/12, en hausera.io». La hora, de hausera.io leída hoy («Preventa: 16/12/2026 09:00h»).
+- Nada más de Cartagena 16 cambia. Comprobado con Chromium y reloj falso (09/12 y 18/12), sin errores de página.
+- **El PR #301 queda superado:** tenía conflictos con `main` (6 días atrás) y mezclaba RWA-08 (enlace a
+  `rwadar.pages.dev`, que ya no es la web: ahora es `rwadar.app`) y la regla RWA-10 de `AGENTS.md`; esas dos no van
+  aquí.
+- **Pendiente:** respuesta de Hausera (¿se agotó en la preventa? ¿punto del mapa?). Con ella se cambia el texto del
+  17/12 en adelante. Quitar la Destacada después del 23/12 y decidir qué se dice desde el 30/12 (70 % o devolución).
+
 ## 9 de diciembre de 2026 (98) · Claude · Tarea programada «retirar Kioicho»: ya estaba hecha, hoy no se publica nada
 
 - **Tarea:** la programada del 02/12 (permiso de Víctor «haz lo que quede»): retirar MUFG Realty Token Kioicho tras su
