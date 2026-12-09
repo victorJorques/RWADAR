@@ -13,8 +13,8 @@
   "comisionVariableSobreInversion": false,
   "nota": "Cartagena 16: la página normal de oferta lleva a la Ficha clara",
   "revisionAprobada": {
-    "commit": "05840f743ce7fa16a755126d6a6002341c76685c",
-    "contenidoSha256": "sha256:e142d1c115470618f0bf67d1a899cc4b12a37a2693d7038317c3991779579881",
+    "commit": "d8e36dc976ed9f3f9201b663d29277fc943085c6",
+    "contenidoSha256": "sha256:3393506b6401f1071ee1f346941684766d08d433faa3744dac8e0d2846d8d604",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
