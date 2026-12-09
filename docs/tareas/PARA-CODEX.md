@@ -6,6 +6,34 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (103) · Claude · Ciclo del 09/12: noticias, catálogo 2026-12-09, gráfico y avisos hasta las 22 h
+
+- **Orden de Víctor (09/12):** el documento de investigación del día (dos barridos) y «acuérdate de los avisos cada 2
+  horas y que a las 10 de la noche ya se envíe el último aviso y no quede ninguna notificación pendiente»; «mantener a
+  Cartagena 16 en primera portada… actualizar todas las versiones… lo que esté caducado, quitarlo».
+- **Noticias del 09/12** (PR #388; editor y verificador independientes, 2 correcciones y «conforme» en el segundo
+  pase): entran Qivalis EURqi (37 bancos, solo socios hasta 2027), DBS oro en token desde un gramo (solo Singapur) y
+  Circle USDC/EURC en el sandbox británico; se quedan cinco. Fuera por 403 (sin eludir): Cboe–Ondo, SEC y BayernLB.
+  Para `preparar` en un ciclo manual la carpeta del ciclo tiene que estar fuera del árbol (V-16), y el sello es el del
+  ciclo (`sellar.cjs`), no `NA sellar` (pide el cerrojo de la mañana).
+- **Catálogo `2026-12-09`** (revisión `6ba6941a`, sobre `5bf4a476`; PR #389 y #390; «Aplicar catálogo» en verde):
+  entrega documental, 16 fichas releídas hoy (10 con cifras nuevas: Spiko EUTBL 2,42 % y USTBL 3,71 % con VL del
+  08/12, Boss Info, Switzerlend y seis de Brickwise; 6 re-fechadas). Radar y 124 plataformas sin cambios; 48 ofertas
+  (31/13/4). Cartagena 16 y Hausera idénticas y la primera. Una revisión independiente (orden «una sola vez»): solo
+  un falso positivo de gitleaks (`lecturas-apis.json` → `lecturas-curl.json`). 81 frases nuevas de fichas en inglés.
+  No se tocaron: mTBILL (midas.app 403), Aktionariat (operación del 06/12 sin recoger) y CONDA devolo.
+- **CONDA devolo:** la cuenta atrás de su página acaba hacia las 00:00 del 10/12 (España); la ficha vale hasta el
+  10/12. **Retirarla en el próximo ciclo.** Altas del documento (Spiko Smart Cash USD/GBP/CHF, HashKey, NORVAULT, DBS)
+  no entran hoy: sin tiempo con calidad. Pendientes del documento: Liqi (7 emisiones en la ficha frente a 6 en el
+  agregador), conflicto de Bulgaria en Spiko y el `aval` de Etherfuse (semanal → mensual, migración 47).
+- **Gráfico:** «Tokenización diaria» lanzada a mano (la programada suele llegar por la tarde): foto del 09/12 en
+  `datos-tokenizacion` (51.733 M$).
+- **Publicado:** «Publicar web» revisión y producción (dos veces: noticias y catálogo), comprobado en vivo en
+  rwadar.app; «OTA Android» sobre la 1.4.3 (cambian transparencia y fichas). iPhone: aún no está en la App Store.
+- **Avisos de hoy** (4, de 16 a 22 h): DBS oro, Qivalis, Circle + gráfico y «10 cifras en tu radar». El de las 14 h
+  no salió (la cola estaba vacía a esa hora). **La migración 44 nueva (cierre a las 22 h) NO está aplicada:** solo
+  `ensayo-44` (09:19 UTC, correcto). `aplicar-44` espera el sí de Víctor.
+
 ## 9 de diciembre de 2026 (102) · Claude · Cartagena 16: su página normal de oferta lleva a la Ficha clara
 
 - **Entrada 101 publicada** (PR #385, con el sí de Víctor en la tarjeta; «Publicar web» revisión 48281045297 y
