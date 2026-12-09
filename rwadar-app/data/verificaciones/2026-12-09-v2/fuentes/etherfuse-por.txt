@@ -1,0 +1,271 @@
+Productos
+Mercados
+Recursos
+Compañía
+EN
+ES
+Iniciar sesión
+Comenzar
+TRANSPARENCIA
+Prueba de Reservas
+
+Una firma independiente verifica nuestras reservas de forma periódica. Cada reporte muestra que los fondos que Etherfuse mantiene coinciden con los fondos que se deben a los tenedores de tokens. Abajo están las cifras más recientes de cada Stablebond, las instituciones que custodian sus reservas y todos los reportes que hemos publicado.
+
+Reporte más reciente por Stablebond
+CETES
+
+Etherfuse CETES
+
+EN CIRCULACIÓN
+79.465.425 MXN
+VERIFICADO
+82.960.132 MXN
+COBERTURA
+104%
+
+Reportado el 25 de noviembre de 2026
+Ver PDF
+
+Reportes anteriores (39)
+RESERVAS EN CUSTODIA DE
+
+Banco Bilbao Vizcaya Argentaria, S.A.
+
+54.141.641 MXN
+
+Custodian
+Grupo Financiero BBVA México
+Asset Credit Rating
+BBB-
+Covenants
+CETES Covenants
+Tax Info
+Tax Info
+
+Casa de Bolsa BASE
+
+4.762.251 MXN
+
+Grupo Financiero Actinver, S.A. de C.V.
+
+1.348.627 MXN
+
+Custodian
+INDEVAL
+Asset Credit Rating
+BBB-
+Covenants
+CETES Covenants
+Tax Info
+Tax Info
+EUROB
+
+Etherfuse EUROB
+
+EN CIRCULACIÓN
+505 €
+VERIFICADO
+7752 €
+COBERTURA
+>125%
+
+Reportado el 25 de noviembre de 2026
+Ver PDF
+
+Reportes anteriores (27)
+RESERVAS EN CUSTODIA DE
+
+Spiko
+
+7760 €
+
+Custodian
+CACEIS
+Asset Credit Rating
+AAA
+Tax Info
+Tax Info
+GILTS
+
+Etherfuse GILTS
+
+EN CIRCULACIÓN
+52.996 GBP
+VERIFICADO
+92.274 GBP
+COBERTURA
+>125%
+
+Reportado el 25 de noviembre de 2026
+Ver PDF
+
+Reportes anteriores (30)
+RESERVAS EN CUSTODIA DE
+
+Archax
+
+92.557 GBP
+
+TESOURO
+
+Etherfuse TESOURO
+
+EN CIRCULACIÓN
+2.691.304 BRL
+VERIFICADO
+2.710.161 BRL
+COBERTURA
+101%
+
+Reportado el 25 de noviembre de 2026
+Ver PDF
+
+Reportes anteriores (25)
+RESERVAS EN CUSTODIA DE
+
+B3 SA Brasil Bolsa Balcao
+
+2.764.527 BRL
+
+Custodian
+Banco Central do Brasil
+Covenants
+LTN Covenants
+Tax Info
+Tax Info
+USTRY
+
+Etherfuse USTRY
+
+EN CIRCULACIÓN
+12.456.724 US$
+VERIFICADO
+12.481.298 US$
+COBERTURA
+100%
+
+Reportado el 25 de noviembre de 2026
+Ver PDF
+
+Reportes anteriores (37)
+RESERVAS EN CUSTODIA DE
+
+Spiko
+
+11.257.143 US$
+
+Custodian
+CACEIS and BNY Mellon
+Asset Credit Rating
+AA+
+Covenants
+USTRY Covenants
+Tax Info
+Tax Info
+
+Surus Trust Company, LLC
+
+868.647 US$
+
+Principal tokens
+
+Cada principal token está respaldado por su Stablebond, guardado en un escrow onchain que cualquiera puede revisar.
+
+MEXe
+
+MEXe envuelve el Stablebond CETES.
+
+EN CIRCULACIÓN
+185.137 MXN
+EN CUSTODIA
+188.656 MXN
+COBERTURA
+102%
+
+Reportado el 9 de diciembre de 2026
+Ver la cuenta de custodia
+
+Todos los reportes
+FECHA	STABLEBONDS VERIFICADOS	REPORTE
+25 de noviembre de 2026	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+26 de octubre de 2026	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+29 de septiembre de 2026	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+24 de agosto de 2026	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+24 de julio de 2026	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+26 de junio de 2026	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+26 de mayo de 2026	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+29 de abril de 2026	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+20 de marzo de 2026	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+23 de febrero de 2026	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+23 de enero de 2026	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+26 de diciembre de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+25 de noviembre de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+24 de octubre de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+19 de septiembre de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+25 de agosto de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+18 de julio de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+18 de julio de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+21 de junio de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+27 de mayo de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+25 de abril de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+28 de marzo de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+1 de marzo de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+17 de febrero de 2025	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+20 de diciembre de 2024	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+29 de noviembre de 2024	CETES, EUROB, GILTS, TESOURO, USTRY	PDF
+21 de noviembre de 2024	CETES, EUROB, GILTS, USTRY	PDF
+13 de noviembre de 2024	CETES, EUROB, GILTS, USTRY	PDF
+5 de noviembre de 2024	CETES, GILTS, USTRY	PDF
+31 de octubre de 2024	CETES, GILTS, USTRY	PDF
+25 de octubre de 2024	CETES, GILTS, USTRY	PDF
+17 de octubre de 2024	CETES, USTRY	PDF
+12 de octubre de 2024	CETES, USTRY	PDF
+6 de octubre de 2024	CETES, USTRY	PDF
+30 de septiembre de 2024	CETES, USTRY	PDF
+22 de septiembre de 2024	CETES, USTRY	PDF
+14 de septiembre de 2024	CETES, USTRY	PDF
+6 de septiembre de 2024	CETES, USTRY	PDF
+30 de agosto de 2024	CETES	PDF
+23 de agosto de 2024	CETES	PDF
+
+Activos soberanos tokenizados para el sistema financiero moderno.
+
+EN
+ES
+PRODUCTOS
+Stablebonds
+Principal Token
+Yield
+FX
+MERCADOS
+México
+Unión Europea
+Estados Unidos
+Brasil
+Reino Unido
+Kazajistán
+Filipinas
+Colombia
+RECURSOS
+Artículos
+Documentación de API
+Centro de ayuda
+Centro de confianza
+Prueba de reservas
+COMPAÑÍA
+Nosotros
+Marca
+Eventos
+Iniciar sesión
+Comenzar
+Contactar ventas
+LEGAL
+Acuerdo del cliente
+Términos y condiciones
+Cumplimiento y auditorías
+Seguridad de activos
+Preguntas legales
+Aviso de privacidad
+Términos de SMS
+Privacidad de SMS
+© 2026 Etherfuse. Todos los derechos reservados.
