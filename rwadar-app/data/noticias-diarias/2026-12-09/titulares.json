@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "fecha": "2026-12-09",
+  "guia": {
+    "ruta": "rwadar-editorial-source/noticias/GUIA-TITULARES.md",
+    "sha256": "728b4c59aa61ee47b0e3eaabc1a30e826866c9859f3c40e4777a675b4a57de6f"
+  },
+  "noticias": [
+    {
+      "id": "qivalis-eurqi-37-bancos-socios",
+      "propuestas": {
+        "es": [
+          "El euro en token de 37 bancos, solo para socios hasta 2027",
+          "37 bancos europeos empiezan a emitir su euro en token",
+          "Qivalis emite su euro en token, aún sin cotizar hasta 2027"
+        ],
+        "en": [
+          "37-bank euro token is for partners only until 2027",
+          "37 European banks start issuing their euro token",
+          "Qivalis issues its euro token, with listings due in 2027"
+        ]
+      },
+      "elegido": {
+        "es": "El euro en token de 37 bancos, solo para socios hasta 2027",
+        "en": "37-bank euro token is for partners only until 2027"
+      },
+      "motivo": "Dice primero lo que cambia para el lector (aún no puede usarlo; se abre a principios de 2027) con la cifra de 37 bancos, sin dar por hecho el acceso general.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-monedas-euro-bandera",
+        "encaje": "propia",
+        "alternativas": [
+          "moneda-digital",
+          "pago-online"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "dbs-oro-tokenizado-un-gramo-singapur",
+      "propuestas": {
+        "es": [
+          "DBS vende oro en token desde un gramo, solo en Singapur",
+          "Oro físico desde 160 dólares de Singapur con el token de DBS",
+          "Un banco de Singapur tokeniza oro desde un solo gramo"
+        ],
+        "en": [
+          "DBS sells gold tokens from one gram, in Singapore only",
+          "Physical gold from about SGD 160 with DBS's token",
+          "A Singapore bank tokenises gold from a single gram"
+        ]
+      },
+      "elegido": {
+        "es": "DBS vende oro en token desde un gramo, solo en Singapur",
+        "en": "DBS sells gold tokens from one gram, in Singapore only"
+      },
+      "motivo": "Da el hecho con la cifra (un gramo) y avisa enseguida de que solo es para Singapur, para que nadie en España crea que puede comprarlo.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-lingotes-oro-400oz",
+        "encaje": "propia",
+        "alternativas": [
+          "real-lingote-oro-terciopelo",
+          "oro-pepitas"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "circle-usdc-eurc-pruebas-reino-unido",
+      "propuestas": {
+        "es": [
+          "USDC y EURC, admitidas caso a caso en las pruebas británicas",
+          "Circle: Reino Unido deja liquidar con USDC y EURC en pruebas",
+          "Las monedas de Circle entran en las pruebas británicas"
+        ],
+        "en": [
+          "USDC and EURC cleared case by case in UK sandbox",
+          "Circle: UK lets sandbox firms settle in USDC and EURC",
+          "Circle's stablecoins enter the UK securities sandbox"
+        ]
+      },
+      "elegido": {
+        "es": "USDC y EURC, admitidas caso a caso en las pruebas británicas",
+        "en": "USDC and EURC cleared case by case in UK sandbox"
+      },
+      "motivo": "Recoge el límite clave de la fuente (caso a caso, solo en el entorno de pruebas) en lugar de sugerir una autorización general.",
+      "heredado": null,
+      "foto": {
+        "clave": "moneda-digital",
+        "encaje": "propia",
+        "alternativas": [
+          "real-datafono-tarjeta",
+          "pago-online"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "reino-unido-hoja-ruta-tokenizacion-2028",
+      "propuestas": null,
+      "elegido": {
+        "es": "Reino Unido fija 2028 para su régimen de valores tokenizados",
+        "en": "UK sets 2028 for its tokenised securities regime"
+      },
+      "motivo": "Titular ya publicado; la fuente dice lo mismo hoy.",
+      "heredado": "2026-12-08",
+      "foto": {
+        "clave": "real-servidores-cables",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "clearstream-euroclear-red-eurobonos",
+      "propuestas": null,
+      "elegido": {
+        "es": "Clearstream y Euroclear preparan una red para eurobonos",
+        "en": "Clearstream and Euroclear plan a network for Eurobonds"
+      },
+      "motivo": "Titular ya publicado; la fuente dice lo mismo hoy.",
+      "heredado": "2026-12-08",
+      "foto": {
+        "clave": "real-bolsa-francfort-toro-oso",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
+      "propuestas": null,
+      "elegido": {
+        "es": "DTCC prepara el voto en acciones tokenizadas",
+        "en": "DTCC plans voting for tokenised equities"
+      },
+      "motivo": "Titular ya publicado; la fuente dice lo mismo hoy.",
+      "heredado": "2026-12-08",
+      "foto": {
+        "clave": "real-bolsa-nueva-york-fachada",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "broadridge-repo-tokenizado-record-noviembre",
+      "propuestas": null,
+      "elegido": {
+        "es": "Broadridge: 397.000 millones de dólares al día en repos",
+        "en": "Broadridge handles $397 billion a day in tokenised repo"
+      },
+      "motivo": "Titular ya publicado; la fuente dice lo mismo hoy.",
+      "heredado": "2026-12-08",
+      "foto": {
+        "clave": "real-pantalla-cotizaciones-grafico",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "basilea-revisa-norma-cripto-bancos",
+      "propuestas": null,
+      "elegido": {
+        "es": "Basilea revisa cómo cuentan los bancos sus criptoactivos",
+        "en": "Basel reviews how banks treat cryptoassets"
+      },
+      "motivo": "Titular ya publicado; la fuente dice lo mismo hoy.",
+      "heredado": "2026-12-08",
+      "foto": {
+        "clave": "real-cajero-teclado",
+        "encaje": "propia",
+        "alternativas": [],
+        "faltaria": null
+      }
+    }
+  ]
+}

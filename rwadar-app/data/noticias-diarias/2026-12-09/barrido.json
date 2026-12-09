@@ -1,0 +1,407 @@
+{
+  "version": 1,
+  "fecha": "2026-12-09",
+  "inicioUtc": "2026-12-09T12:25:24.592Z",
+  "finUtc": "2026-12-09T12:25:27.392Z",
+  "desde": "2026-12-08",
+  "fuentes": [
+    {
+      "id": "cnmv-notas",
+      "nombre": "CNMV, notas de prensa",
+      "url": "https://www.cnmv.es/portal/aldia/notasprensa",
+      "critica": true,
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 242659,
+      "sha256": "034e5c57b68cdd48c7841f7091b220fa52353d11efa9bf45103b526ea915dbaa",
+      "horaUtc": "2026-12-09T12:25:24.592Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 10,
+      "fueraDelSector": 0,
+      "omitidosPorNombre": 0,
+      "elementos": [
+        {
+          "fecha": "2026-12-09",
+          "hora": "11:00",
+          "titulo": "Consulta pública del proyecto de Circular que modifica el modelo de notificación de autocartera de las cotizadas",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7ba4eb7dc3-2cef-4eff-9631-e900b4b395f8%7d"
+        },
+        {
+          "fecha": "2026-12-05",
+          "hora": "09:22",
+          "titulo": "La CNMV aprueba la Circular que simplifica la normativa de gestoras de fondos y empresas de servicios de inversión",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b8ff10e30-d6a8-48b9-ad47-1fa002aa898d%7d"
+        },
+        {
+          "fecha": "2026-12-05",
+          "hora": "09:20",
+          "titulo": "Nueva Circular sobre informes financieros semestrales a remitir por los emisores de valores admitidos a negociación",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b8c859bbf-b16a-4471-bac3-a156cdf8133e%7d"
+        },
+        {
+          "fecha": "2026-12-02",
+          "hora": "16:10",
+          "titulo": "Advertencias de entidades no registradas en supervisores internacionales",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b724f0754-60f8-4049-9c4e-3df02c9b3308%7d"
+        },
+        {
+          "fecha": "2026-12-02",
+          "hora": "11:00",
+          "titulo": "La CNMV publica una guía para ayudar a identificar y prevenir las estafas relacionadas con criptoactivos",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be82fba09-0506-4ad8-adc3-b3986edda929%7d"
+        },
+        {
+          "fecha": "2026-12-01",
+          "hora": "14:50",
+          "titulo": "La CNMV convoca la décima edición del Premio de periodismo Antonio Moreno Espejo",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b43aa6b27-bac9-4ccd-9af5-ffa4cebacba4%7d"
+        },
+        {
+          "fecha": "2026-11-30",
+          "hora": "11:20",
+          "titulo": "Advertencias de la CNMV de entidades no registradas",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b00aa8e43-ff46-4c99-81af-ffc4b6ffbba4%7d"
+        },
+        {
+          "fecha": "2026-11-25",
+          "hora": "18:23",
+          "titulo": "Nuevo sistema organizado de contratación en España: Braemar OTF",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b21ccb4f1-bd97-483c-9b8e-8e3d099cce21%7d"
+        },
+        {
+          "fecha": "2026-11-25",
+          "hora": "18:05",
+          "titulo": "La CNMV autoriza la oferta pública voluntaria de adquisición de acciones de Azkoyen presentada por Ohmnia",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b806f32fc-34c0-4b0f-b401-31b2d7cf64f4%7d"
+        },
+        {
+          "fecha": "2026-11-25",
+          "hora": "14:15",
+          "titulo": "Advertencias de entidades no registradas en supervisores internacionales",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b4a2ff209-394f-4d63-8170-a9ed63e761b3%7d"
+        }
+      ],
+      "nuevos": [
+        {
+          "fecha": "2026-12-09",
+          "hora": "11:00",
+          "titulo": "Consulta pública del proyecto de Circular que modifica el modelo de notificación de autocartera de las cotizadas",
+          "enlace": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7ba4eb7dc3-2cef-4eff-9631-e900b4b395f8%7d"
+        }
+      ]
+    },
+    {
+      "id": "esma-rss",
+      "nombre": "ESMA, noticias (RSS)",
+      "url": "https://www.esma.europa.eu/rss.xml",
+      "critica": true,
+      "http": 200,
+      "tipo": "application/rss+xml; charset=utf-8",
+      "bytes": 49731,
+      "sha256": "d79984b74952b98bc495932f832fefb13478cb8297456103bb79374265e0160e",
+      "horaUtc": "2026-12-09T12:25:24.624Z",
+      "error": null,
+      "cambia": false,
+      "leidos": 10,
+      "fueraDelSector": 2,
+      "omitidosPorNombre": 0,
+      "elementos": [
+        {
+          "fecha": "2026-12-01",
+          "hora": "09:37",
+          "titulo": "ESMA and national authorities to examine the use of AI in investment services",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services"
+        },
+        {
+          "fecha": "2026-11-18",
+          "hora": "09:51",
+          "titulo": "DRSP supervisory responsibilities remain unchanged following ESMA assessment",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/drsp-supervisory-responsibilities-remain-unchanged-following-esma-assessment"
+        },
+        {
+          "fecha": "2026-11-09",
+          "hora": "09:54",
+          "titulo": "EU seeks nominations for stakeholder group on tokenisation standards in finance",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/eu-seeks-nominations-stakeholder-group-tokenisation-standards-finance"
+        },
+        {
+          "fecha": "2026-10-29",
+          "hora": "14:26",
+          "titulo": "ESMA publishes latest edition of its newsletter",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-publishes-latest-edition-its-newsletter-45"
+        },
+        {
+          "fecha": "2026-10-29",
+          "hora": "10:05",
+          "titulo": "ESMA proposes simpler EU Taxonomy reporting",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-proposes-simpler-eu-taxonomy-reporting"
+        },
+        {
+          "fecha": "2026-10-22",
+          "hora": "16:51",
+          "titulo": "ESMA streamlines several Q&As as part of simplification efforts",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-streamlines-several-qas-part-simplification-efforts"
+        },
+        {
+          "fecha": "2026-10-20",
+          "hora": "14:34",
+          "titulo": "ESMA specifies requirements to facilitate safe use of post-trade risk reduction services",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-specifies-requirements-facilitate-safe-use-post-trade-risk-reduction"
+        },
+        {
+          "fecha": "2026-10-16",
+          "hora": "12:21",
+          "titulo": "ESMA finalises the review of guidelines on the delay in disclosure of inside information",
+          "enlace": "https://www.esma.europa.eu/press-news/esma-news/esma-finalises-review-guidelines-delay-disclosure-inside-information"
+        }
+      ],
+      "nuevos": []
+    },
+    {
+      "id": "boe-sumario",
+      "nombre": "BOE, sumario del día (API de datos abiertos)",
+      "url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261209",
+      "critica": false,
+      "http": 200,
+      "tipo": "application/xml",
+      "bytes": 166557,
+      "sha256": "c8690df2ed57e87fa611448e1d123aa474a7dbcec934710533bfdc0109adebb0",
+      "horaUtc": "2026-12-09T12:25:24.625Z",
+      "error": null,
+      "sinEdicion": false,
+      "cambia": true,
+      "leidos": 204,
+      "fueraDelSector": 199,
+      "omitidosPorNombre": 0,
+      "elementos": [
+        {
+          "fecha": "2026-12-09",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada. Objeto: Suministro de efectos reparaciones firmes y apuntalamiento. Expediente: 2026/AR40U/00001005E.",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40294"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada. Objeto: Contrato de servicios de consultoría para la redacción del Anteproyecto alternativa seleccionada para la amplia",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40301"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada. Objeto: AM de suministro de repuestos de los Sistemas Indra operativos en distintas Plataformas Navales. Expediente: 20",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40303"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección del Servicio de Gestión Económica de la Agencia Estatal de la Administración Tributaria. Objeto: Suministro de pantalones con peto para personal marítimo embarcado de Vigilancia Aduanera. ",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40312"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: División Económica y Técnica (Cuerpo Nacional de Policía). Objeto: Adquisición de 18 carpas plegables serigrafiadas y sus complementos para dispositivos y eventos exteriores de la DGP. Expediente: Z",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40314"
+        }
+      ],
+      "nuevos": [
+        {
+          "fecha": "2026-12-09",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada. Objeto: Suministro de efectos reparaciones firmes y apuntalamiento. Expediente: 2026/AR40U/00001005E.",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40294"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada. Objeto: Contrato de servicios de consultoría para la redacción del Anteproyecto alternativa seleccionada para la amplia",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40301"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada. Objeto: AM de suministro de repuestos de los Sistemas Indra operativos en distintas Plataformas Navales. Expediente: 20",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40303"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: Dirección del Servicio de Gestión Económica de la Agencia Estatal de la Administración Tributaria. Objeto: Suministro de pantalones con peto para personal marítimo embarcado de Vigilancia Aduanera. ",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40312"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hora": null,
+          "titulo": "Anuncio de formalización de contratos de: División Económica y Técnica (Cuerpo Nacional de Policía). Objeto: Adquisición de 18 carpas plegables serigrafiadas y sus complementos para dispositivos y eventos exteriores de la DGP. Expediente: Z",
+          "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40314"
+        }
+      ]
+    },
+    {
+      "id": "consejo-rss",
+      "nombre": "Consejo de la UE, comunicados (RSS)",
+      "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+      "critica": false,
+      "http": 200,
+      "tipo": "text/xml; charset=utf-8",
+      "bytes": 13749,
+      "sha256": "ef60ab7a45388b78cf28f3ea79acc002c20f10809a32b4cfcefc5376a84b18de",
+      "horaUtc": "2026-12-09T12:25:24.626Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 20,
+      "fueraDelSector": 20,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    },
+    {
+      "id": "bce-rss",
+      "nombre": "BCE, prensa (RSS)",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "critica": false,
+      "http": 200,
+      "tipo": "application/rss+xml",
+      "bytes": 5704,
+      "sha256": "8a6ac4ec60dcea4a4bc89443871faec7668fe3b15660dc01d4ebfa78371aa700",
+      "horaUtc": "2026-12-09T12:25:24.627Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 15,
+      "fueraDelSector": 15,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    },
+    {
+      "id": "eba-rss",
+      "nombre": "EBA, noticias (RSS)",
+      "url": "https://www.eba.europa.eu/rss.xml",
+      "critica": false,
+      "http": 200,
+      "tipo": "application/rss+xml; charset=utf-8",
+      "bytes": 17513,
+      "sha256": "147529f4454425e5485ab3ca4723b04a1a74b68258f52a82037537dfb2133fb9",
+      "horaUtc": "2026-12-09T12:25:24.628Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 10,
+      "fueraDelSector": 10,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    },
+    {
+      "id": "comision-fisma",
+      "nombre": "Comisión Europea, noticias de finanzas (DG FISMA)",
+      "url": "https://finance.ec.europa.eu/finance-news_en",
+      "critica": false,
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 174261,
+      "sha256": "ffba38557edc1032fd4f35891ea7a97d6f303e6ee816b52c2dac9ef46bf02c6a",
+      "horaUtc": "2026-12-09T12:25:24.629Z",
+      "error": null,
+      "cambia": true,
+      "leidos": 0,
+      "fueraDelSector": 0,
+      "omitidosPorNombre": 0,
+      "elementos": [],
+      "nuevos": []
+    }
+  ],
+  "deNoticias": [
+    {
+      "id": "bitcoin-diseno-firmas-poscuanticas",
+      "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 74268,
+      "sha256": "7c2c7986276da23c0a2f4cd78eb7488a0a00f69d09603a1e45b284268e8fb28c",
+      "horaUtc": "2026-12-09T12:25:24.630Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "reino-unido-hoja-ruta-tokenizacion-2028",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+      "http": 200,
+      "tipo": "text/html; charset=UTF-8",
+      "bytes": 181445,
+      "sha256": "d1448d897fb57c8f77f25a2d4177bf86c6f8c6c1d279734e88f6db60fc792149",
+      "horaUtc": "2026-12-09T12:25:24.631Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "clearstream-euroclear-red-eurobonos",
+      "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
+      "http": 200,
+      "tipo": "text/html;charset=UTF-8",
+      "bytes": 100991,
+      "sha256": "1dd74632ed4aba732fab3d3661540052f8dcd41a9037ad4e0daf881cccc03f26",
+      "horaUtc": "2026-12-09T12:25:24.632Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
+      "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 324197,
+      "sha256": "4d3200c74de4173eb41008e54a5c236789fbd5fc94a336ec65a9896f6522a5b5",
+      "horaUtc": "2026-12-09T12:25:24.633Z",
+      "error": null,
+      "igualQuePublicada": true
+    },
+    {
+      "id": "broadridge-repo-tokenizado-record-noviembre",
+      "url": "https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november",
+      "http": 200,
+      "tipo": "text/html;charset=UTF-8",
+      "bytes": 222688,
+      "sha256": "e3acd39dc449dcfb9d9d1104e82667235b5a7e951cee864b830dded26fd2bc67",
+      "horaUtc": "2026-12-09T12:25:24.633Z",
+      "error": null,
+      "igualQuePublicada": true
+    },
+    {
+      "id": "basilea-revisa-norma-cripto-bancos",
+      "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 120584,
+      "sha256": "bd327b60a59ecefadb1428a80f20cebad171747b4174878176ac06612f4c9576",
+      "horaUtc": "2026-12-09T12:25:24.634Z",
+      "error": null,
+      "igualQuePublicada": true
+    },
+    {
+      "id": "wintermute-alpaca-acciones-tokenizadas-24-7",
+      "url": "https://alpaca.markets/blog/wintermute-joins-alpacas-instant-tokenization-network-to-expand-liquidity-for-tokenized-us-equities/",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 125766,
+      "sha256": "965afb34eae51cfbede13c52f0144f83af9a5d000e82f4408e410ceb10c5671e",
+      "horaUtc": "2026-12-09T12:25:24.634Z",
+      "error": null,
+      "igualQuePublicada": false
+    },
+    {
+      "id": "hkex-piloto-creditos-carbono-tokenizados",
+      "url": "https://www.hkex.com.hk/news/news-release/2026/261202news?sc_lang=en",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 240327,
+      "sha256": "19b794a8834546bd4d6eb6bffdcc29f6c61c71b933951640ae586fa70e76a5b0",
+      "horaUtc": "2026-12-09T12:25:24.636Z",
+      "error": null,
+      "igualQuePublicada": false
+    }
+  ],
+  "caidas": [],
+  "criticasCaidas": []
+}
