@@ -6,6 +6,28 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (105) · Claude · Todas las imágenes de hoy, realistas; titulares y avisos con más gancho
+
+- **Orden de Víctor (09/12, tarde):** «Revisa todas imágenes que has creado hoy y cámbialas por versiones realistas…
+  tanto de las ofertas como plataformas como noticias y revisa los textos y dales gancho»; «Que todas las imágenes sean
+  realistas».
+- **Ofertas:** las 7 altas de la 2026-12-09.3 salían con la escena vectorial (no había modelo). Ahora tienen foto
+  RealVisXL en `ofertas/fotos/` y su encargo en `fotos.json` (DBS: puerta de cámara acorazada, porque los lingotes salían
+  con letras falsas; NORVAULT: galería de arte; Spiko USD/GBP/CHF: Hudson desde Hoboken, Canary Wharf, chorro de
+  Ginebra; HashKey: Wan Chai y Nihonbashi). `generar.mjs`: 54 fichas, 54 con foto.
+- **Plataformas:** DBS (río Singapur; un rótulo en lo alto de una torre, desenfocado y anotado en `retoque`) y NORVAULT
+  (Vaduz), 1024 → 720, `fuentes.json` con RealVisXL y `revisionPortada` 7.
+- **Noticias:** Wikimedia Commons respondía 429 (no se elude), así que las 4 noticias de hoy con escena nocturna de IA
+  llevan escenas nuevas con el estilo documental de las ofertas: modelo nuevo `realvisxl-documental` en
+  `noticias/fotos.json` (`fotografiar.py` ya usa el modelo de cada foto). Claves nuevas (añadidas a `FOTOS_IA` en web y
+  app, y a la tabla de `GUIA-TITULARES.md`): `londres-city-piedra` (Circle), `chicago-rio-amanecer` (Cboe–Ondo),
+  `londres-casas-georgianas` (Coutts) y `munich-tejados` (dwpbank). Titulares nuevos: «37 bancos ya emiten su euro en
+  token: solo socios hasta 2027», «La bolsa del VIX estudia con Ondo llevar sus ETF a token» y «Depósitos en token para
+  comprar un fondo: Coutts lo prueba» (y en inglés).
+- **Avisos:** retirados de la cola los 69–71 y encolados 3 con más gancho que cubren también la 2.ª edición y las 7 altas
+  (18 h: Qivalis + Cboe; 20 h: Coutts, Circle, dwpbank, Paxos y gráfico; 22 h: NORVAULT y las 6 altas + 10 cifras).
+- **Pruebas:** `test:db`, `test:web`, `test:qr`, `test:mobile`, `test:tools` y `test:acceso` en verde.
+
 ## 9 de diciembre de 2026 (104) · Claude · El informe entero del 09/12: entregas 2026-12-09.2 y .3, migraciones 44 y 47, noticias (2.ª edición)
 
 - **Orden de Víctor (09/12, tarde):** «la actualización es de todo lo nuevo que te he pasado» (ofertas, plataformas,

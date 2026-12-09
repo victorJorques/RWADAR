@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-09.3 y noticias del 09/12 (segunda edición)",
+  "nota": "Imágenes realistas de las altas del 09/12 y noticias con gancho",
   "revisionAprobada": {
-    "commit": "54723ad7b0ab4bc63fc291183032e9471cafb4d0",
-    "contenidoSha256": "sha256:855ca3fae90cdb00289e072398abd18da26ed8a122a57047da361c0e37e17eb6",
+    "commit": "c7778faf347969bc91b18bbec5b09e7629180160",
+    "contenidoSha256": "sha256:e399dc73eb38f07939116d24747bd3aeffc0078561dbabcac3fccc4d6fa4baad",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

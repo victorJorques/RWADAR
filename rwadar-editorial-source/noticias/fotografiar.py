@@ -32,6 +32,12 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RUTA_SPEC = os.path.join(AQUI, 'fotos.json')
 spec = json.load(open(RUTA_SPEC, encoding='utf-8'))
 modelo = spec['modelos']['realvisxl']
+
+
+def modelo_de(f):
+    """El modelo de cada escena: «realvisxl» (el estilo nocturno de revista de siempre) o, desde el 09/12/2026
+    («que todas las imágenes sean realistas»), «realvisxl-documental» (el estilo de foto documental de las ofertas)."""
+    return spec['modelos'][f['modelo']]
 salida = spec['salida']
 MAESTRAS = os.environ.get('RWADAR_MAESTRAS') or os.path.join(tempfile.gettempdir(), 'rwadar-noticias-maestras')
 os.makedirs(MAESTRAS, exist_ok=True)
@@ -50,7 +56,8 @@ if desconocidas:
 def maestra(clave, s):
     """La toma depende de la clave, la semilla y la descripción: si cambia el prompt, es otra toma."""
     f = spec['fotos'][clave]
-    huella = hashlib.sha256(f"{f['prompt']}|{modelo['estilo']}|{modelo['negativo']}|{json.dumps(modelo['ajustes'], sort_keys=True)}".encode()).hexdigest()[:8]
+    m = modelo_de(f)
+    huella = hashlib.sha256(f"{f['prompt']}|{m['estilo']}|{m['negativo']}|{json.dumps(m['ajustes'], sort_keys=True)}".encode()).hexdigest()[:8]
     return os.path.join(MAESTRAS, f'{clave}-{s}-{huella}.png')
 
 
@@ -119,7 +126,7 @@ def guardar_spec():
 tomas = []  # (clave, f, semilla)
 for clave, f in spec['fotos'].items():
     # Las fotos reales («origen»: "foto", de importar-foto.py) no se generan ni se recortan aquí.
-    if f.get('origen') == 'foto' or f.get('modelo') != 'realvisxl' or (solo and clave not in solo):
+    if f.get('origen') == 'foto' or not str(f.get('modelo', '')).startswith('realvisxl') or (solo and clave not in solo):
         continue
     if candidatas:
         tomas += [(clave, f, s) for s in candidatas]
@@ -145,16 +152,16 @@ if faltan:
     pipe.set_progress_bar_config(disable=True)
     a = modelo['ajustes']
     # CLIP solo lee 77 fichas: lo que pase de ahí se pierde sin avisar en la imagen.
-    if len(pipe.tokenizer(modelo['negativo']).input_ids) > 77:
-        sys.exit('la lista negativa pasa de 77 fichas de CLIP: acórtala')
     for clave, f, s in faltan:
-        n = len(pipe.tokenizer(f"{f['prompt']}, {modelo['estilo']}").input_ids)
+        if len(pipe.tokenizer(modelo_de(f)['negativo']).input_ids) > 77:
+            sys.exit(f'{clave}: la lista negativa pasa de 77 fichas de CLIP: acórtala')
+        n = len(pipe.tokenizer(f"{f['prompt']}, {modelo_de(f)['estilo']}").input_ids)
         if n > 77:
             sys.exit(f'{clave}: el prompt con el estilo ocupa {n} fichas de CLIP (máximo 77): acórtalo')
     for clave, f, s in faltan:
         t0 = time.time()
         with torch.inference_mode():
-            img = pipe(prompt=f"{f['prompt']}, {modelo['estilo']}", negative_prompt=modelo['negativo'],
+            img = pipe(prompt=f"{f['prompt']}, {modelo_de(f)['estilo']}", negative_prompt=modelo_de(f)['negativo'],
                        width=a['ancho'], height=a['alto'], num_inference_steps=a['pasos'], guidance_scale=a['cfg'],
                        generator=torch.Generator('cpu').manual_seed(s)).images[0]
         img.save(maestra(clave, s))

@@ -9,11 +9,11 @@
       "seccion": "hoy",
       "categoria": "producto",
       "ambito": "UE",
-      "titulo": "El euro en token de 37 bancos, solo para socios hasta 2027",
+      "titulo": "37 bancos ya emiten su euro en token: solo socios hasta 2027",
       "resumen": "Qivalis, emisor propiedad de 37 bancos europeos de 15 países, empezó el 08/12 a emitir EURqi, su token de dinero electrónico en euros, en Ethereum para socios seleccionados. También publicó su libro blanco conforme al reglamento europeo MiCA.",
       "porQueImporta": "Es la primera fase: la actividad se limita a emitir y reembolsar entre Qivalis y sus socios. La cotización en plataformas de criptoactivos está prevista para principios de 2027. El banco central neerlandés la autorizó en octubre.",
       "en": {
-        "titulo": "37-bank euro token is for partners only until 2027",
+        "titulo": "37 banks now issue their euro token: members only until 2027",
         "resumen": "On 08/12, Qivalis, an issuer owned by 37 European banks from 15 countries, began issuing EURqi, its euro e-money token, on Ethereum to selected partners. It also published its white paper under the EU's MiCA regulation.",
         "porQueImporta": "This is the first phase: activity is limited to issuance and redemption between Qivalis and its partners. Listing on crypto-asset exchanges is planned for early 2027. The Dutch central bank authorised it in October.",
         "tituloInformativo": "Qivalis, owned by 37 European banks, begins on 08/12 a phased rollout of its EURqi euro e-money token to selected partners"
@@ -78,11 +78,11 @@
       "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "Cboe y Ondo estudian llevar ETF de su bolsa a blockchain",
+      "titulo": "La bolsa del VIX estudia con Ondo llevar sus ETF a token",
       "resumen": "Ondo Finance anunció el 09/12 que estudiará con Cboe Global Markets, operador de bolsas y del índice VIX, la emisión, negociación y compensación de acciones, ETF y derivados tokenizados. Empezarían por ETF cotizados en Cboe, como tokens de Ondo para inversores elegibles fuera de EE. UU.",
       "porQueImporta": "Es un estudio: no hay producto, fecha ni autorización. También mirarán un mercado en EE. UU. para acciones tokenizadas y el uso de índices de Cboe, con licencia aparte. Lo dice Ondo; no consta que vaya a llegar a inversores en España.",
       "en": {
-        "titulo": "Cboe and Ondo explore putting Cboe-listed ETFs onchain",
+        "titulo": "The VIX exchange explores tokenised ETFs with Ondo",
         "resumen": "On 09/12, Ondo Finance said it will explore with Cboe Global Markets, the exchange operator behind the VIX Index, issuance, trading and clearing of tokenized stocks, ETFs and derivatives. It would start with Cboe-listed ETFs, as Ondo tokens for eligible investors outside the US.",
         "porQueImporta": "It is an exploration: no product, date or approval. They will also look at a US venue for tokenized equities and at using Cboe indices, under separate licences. It is reported by Ondo; nothing says it will reach investors in Spain.",
         "tituloInformativo": "Ondo Finance announces on 09/12 that it will explore with Cboe Global Markets the tokenization of Cboe-listed ETFs, stocks and derivatives"
@@ -147,11 +147,11 @@
       "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "Coutts compra un fondo monetario con depósitos en token",
+      "titulo": "Depósitos en token para comprar un fondo: Coutts lo prueba",
       "resumen": "Coutts, banca privada del grupo NatWest, ejecutó con Franklin Templeton la primera compra en Reino Unido de un fondo monetario tokenizado de esta gestora. La pagó con depósitos bancarios tokenizados de Coutts en una cadena de bloques pública, a través de la plataforma Benji y con apoyo de Archax.",
       "porQueImporta": "Es una prueba de concepto, no un servicio abierto a clientes. Hoy pasar dinero de depósitos a inversiones puede tardar varios días hábiles; la prueba busca acortar ese tiempo. NatWest lo comunicó el 04/12.",
       "en": {
-        "titulo": "Coutts buys a tokenised money fund with tokenised deposits",
+        "titulo": "Tokenised deposits buy a money fund: Coutts tests it",
         "resumen": "Coutts, NatWest Group's private bank, executed with Franklin Templeton the first trade in the UK of this manager's tokenised money market fund. It paid with Coutts tokenised bank deposits on a public blockchain, through the Benji platform and with support from Archax.",
         "porQueImporta": "It is a proof of concept, not a service open to clients. Moving money from deposits into investments can currently take several working days; the test aims to shorten that. NatWest announced it on 04/12.",
         "tituloInformativo": "NatWest announces on 04/12 that Coutts used tokenised deposits to buy a Franklin Templeton tokenised money market fund in a proof of concept"

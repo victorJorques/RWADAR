@@ -17,6 +17,23 @@
    "estilo": "editorial magazine photo, cinematic night lighting, deep dark shadows, emerald and teal accents, sharp focus, highly detailed",
    "negativo": "text, letters, words, numbers, watermark, logo, brand, signage, flag, people, person, face, hands, crowd, cartoon, illustration, 3d render, blurry, lowres, deformed, distorted, oversaturated, frame",
    "entorno": "Python 3.13, torch 2.15.0+cpu, diffusers 0.42.1, transformers 5.22.2 (con otras versiones o en GPU, la misma semilla puede dar otra toma)"
+  },
+  "realvisxl-documental": {
+   "nombre": "RealVisXL V5.0 Lightning (SG161222)",
+   "licencia": "CreativeML Open RAIL++-M",
+   "fuente": "https://huggingface.co/SG161222/RealVisXL_V5.0_Lightning",
+   "ajustes": {
+    "ancho": 1344,
+    "alto": 768,
+    "pasos": 6,
+    "cfg": 1.5,
+    "muestreador": "DPM++ SDE Karras",
+    "precision": "bfloat16 en CPU"
+   },
+   "estilo": "RAW documentary photo, 35mm camera, natural daylight, true-to-life muted colors, realistic textures, sharp focus",
+   "negativo": "text, letters, words, numbers, watermark, logo, brand, signage, flag, people, person, face, hands, crowd, cartoon, illustration, 3d render, cgi, blurry, lowres, deformed, oversaturated, HDR, neon, glow, frame",
+   "entorno": "Python 3.13, torch 2.15.0+cpu, diffusers 0.42.1, transformers 5.22.2 (con otras versiones o en GPU, la misma semilla puede dar otra toma)",
+   "nota": "Desde el 09/12/2026, por orden de Víctor («que todas las imágenes sean realistas»): el mismo modelo con el estilo de foto documental de las ofertas, en lugar del nocturno de revista."
   }
  },
  "salida": {
@@ -1573,6 +1590,105 @@
     "960": {
      "bytes": 104010,
      "sha256": "6deeb682514e9d4a3914ac16f8cce12c2b69fcc5f339834f531fe94ae71024dd"
+    }
+   }
+  },
+  "londres-city-piedra": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "edificios clásicos de piedra con columnas en una calle tranquila de la City de Londres, una mañana nublada con el suelo mojado",
+   "prompt": "Classical stone bank buildings with tall columns on a quiet street in the City of London, overcast morning, wet pavement, empty street",
+   "semilla": 3101,
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "pagos-stablecoins"
+   ],
+   "bytes": 112702,
+   "sha256": "417b9418761801aa7f59d063df501949feebff189a1c90cafd3a3acc087f83a8",
+   "variantes": {
+    "480": {
+     "bytes": 23110,
+     "sha256": "4cc70d97722b011a19264de2cc76b03adac426ac3cc34d3a1863ab756fd9d217"
+    },
+    "960": {
+     "bytes": 59624,
+     "sha256": "ae252e8714ff779fa9bd40450339c26210e0e2ae1fa4a7e6ccd2489ded7b3389"
+    }
+   }
+  },
+  "chicago-rio-amanecer": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "el río Chicago con sus puentes de acero y rascacielos a los dos lados, al amanecer",
+   "prompt": "Chicago River with steel bridges and skyscrapers on both banks at dawn, calm water, empty riverwalk",
+   "semilla": 3111,
+   "encuadre": "50% 50%",
+   "temas": [
+    "acciones-tokenizadas",
+    "bolsas-mercados",
+    "internacional"
+   ],
+   "bytes": 133358,
+   "sha256": "682d8b0a4b7a8701f9b4b9918a89c9a49711acec35dcc871711beef7beb1f04e",
+   "variantes": {
+    "480": {
+     "bytes": 25546,
+     "sha256": "33e50417bca2b6e5b17c6a7744a6cc98a947b0f5a88f66b2d56b794990207f8e"
+    },
+    "960": {
+     "bytes": 66788,
+     "sha256": "7e4fe8e307885a75b5bab3504fa901c21e2c80028daff36266ae6c17c21e3106"
+    }
+   }
+  },
+  "londres-casas-georgianas": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una hilera de casas georgianas de piedra con verjas negras en una calle tranquila del centro de Londres, con luz suave de mañana",
+   "prompt": "Row of elegant Georgian stone townhouses with black iron railings on a quiet street in central London, soft morning light, empty pavement",
+   "semilla": 3121,
+   "encuadre": "50% 50%",
+   "temas": [
+    "bancos",
+    "fondos-monetarios",
+    "internacional"
+   ],
+   "bytes": 140974,
+   "sha256": "8b3254a6bc0ba799609cff91085ea526c1218cd2842d4fdb759f1f68fa2dbbf4",
+   "variantes": {
+    "480": {
+     "bytes": 30340,
+     "sha256": "0d84797d92757dbc9c4e37d6f36935e0ffce7504e5cb5494d30402a0e8d33445"
+    },
+    "960": {
+     "bytes": 77158,
+     "sha256": "9d7571359eb7572e1040e9bd88b9872d14d186b547e90faa082c680897517d13"
+    }
+   }
+  },
+  "munich-tejados": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "los tejados y las torres de iglesia del centro antiguo de una ciudad bávara vistos desde lo alto, una mañana clara de otoño",
+   "prompt": "Rooftops and church towers of an old Bavarian city centre seen from above on a clear autumn morning, Alps faint on the horizon",
+   "semilla": 3131,
+   "encuadre": "50% 50%",
+   "temas": [
+    "bonos-deuda",
+    "bancos",
+    "internacional"
+   ],
+   "bytes": 124232,
+   "sha256": "0bed3af8a26a3f823e828c2506a04ba730fdf9d419d31aa38f921661a5a5e40c",
+   "variantes": {
+    "480": {
+     "bytes": 24136,
+     "sha256": "622444b8f3c85b102fcf39d385c495bfe38bee234f2d765939a53742dd6ba304"
+    },
+    "960": {
+     "bytes": 63446,
+     "sha256": "4787f36a617e440e32bb00d21a38ff3d8db302e52d77e98e3f99605c42ea2851"
     }
    }
   }

@@ -356,6 +356,55 @@
    "encuadre": "70% 55%",
    "concepto": "unos bloques nuevos de ladrillo de pocas plantas junto a una avenida de una ciudad báltica, imagen genérica; no el proyecto real",
    "prompt": "new development of five-storey brick and pale pink blocks beside a wide tree-lined avenue in a Baltic city residential district, older panel housing blocks behind, autumn trees, clear daylight, no signs, no logos, no people"
+  },
+  "dbs-oro-fisico-tokenizado": {
+   "modelo": "realvisxl",
+   "semilla": 1602,
+   "encuadre": "70% 55%",
+   "concepto": "la puerta redonda de acero de una cámara acorazada, abierta, imagen genérica; no la cámara del banco",
+   "prompt": "a heavy round polished steel bank vault door standing open in a clean modern vault, warm light inside, metal shelves with closed safe deposit drawers, no text, no people"
+  },
+  "hashkey-grbenji": {
+   "modelo": "realvisxl",
+   "semilla": 1423,
+   "encuadre": "70% 55%",
+   "concepto": "el paseo marítimo de Wan Chai, en Hong Kong, con la bahía y las torres de Kowloon al otro lado, imagen genérica; no la sede de la plataforma ni de la gestora",
+   "prompt": "empty harbourfront promenade in Wan Chai, Hong Kong, at dawn, calm water of Victoria Harbour and the towers of Kowloon across the bay, green hills behind, no signs, no people"
+  },
+  "hashkey-jx-sbi-dividendo-japon": {
+   "modelo": "realvisxl",
+   "semilla": 1433,
+   "encuadre": "70% 55%",
+   "concepto": "el puente de piedra de Nihonbashi, en Tokio, bajo la autopista elevada, con edificios de oficinas detrás, imagen genérica; no una empresa del fondo",
+   "prompt": "the old stone arch bridge of Nihonbashi in Tokyo over a quiet canal under an elevated expressway, office buildings behind, early morning light, no signs, no people"
+  },
+  "norvault-bacon-series-001": {
+   "modelo": "realvisxl",
+   "semilla": 1631,
+   "encuadre": "70% 55%",
+   "concepto": "una galería de arte vacía de paredes blancas con cuadros abstractos colgados, imagen genérica; no la obra de la nota",
+   "prompt": "an empty contemporary art gallery with white walls, light wooden floor and three large abstract paintings in muted colours hanging on the walls, soft daylight from skylights, no text, no people"
+  },
+  "spiko-smart-cash-dolar": {
+   "modelo": "realvisxl",
+   "semilla": 1451,
+   "encuadre": "70% 55%",
+   "concepto": "el río Hudson y los rascacielos de Manhattan desde un muelle vacío de Hoboken al amanecer, imagen genérica de Estados Unidos",
+   "prompt": "the Hudson River and the Manhattan skyline seen from an empty wooden pier in Hoboken at dawn, calm water, soft pastel sky, nobody around, no signs"
+  },
+  "spiko-smart-cash-libra": {
+   "modelo": "realvisxl",
+   "semilla": 1459,
+   "encuadre": "70% 55%",
+   "concepto": "las torres de Canary Wharf reflejadas en el agua quieta de los antiguos muelles de Londres, imagen genérica del Reino Unido",
+   "prompt": "office towers of Canary Wharf in London reflected in the still water of the old West India Docks, early morning, overcast sky, empty quayside, no signs, no people"
+  },
+  "spiko-smart-cash-franco-suizo": {
+   "modelo": "realvisxl",
+   "semilla": 1622,
+   "encuadre": "70% 55%",
+   "concepto": "el chorro de agua del lago de Ginebra con montañas nevadas al fondo, imagen genérica de Suiza",
+   "prompt": "the tall white plume of the Jet d'Eau fountain rising from Lake Geneva, the stone jetty and the old town on the hillside behind, snowy mountains far away, clear morning, no signs, no people"
   }
  }
 }
