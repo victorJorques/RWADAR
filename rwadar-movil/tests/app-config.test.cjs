@@ -11,7 +11,7 @@ const appConfig = require(path.join(RAIZ, 'app.config.js'));
 const { expo } = JSON.parse(fs.readFileSync(path.join(RAIZ, 'app.json'), 'utf8'));
 
 function conEntorno(variables, fn) {
-  const claves = ['GOOGLE_SERVICES_JSON', 'EAS_BUILD'];
+  const claves = ['GOOGLE_SERVICES_JSON', 'EAS_BUILD', 'EAS_BUILD_PLATFORM'];
   const guardado = Object.fromEntries(claves.map((c) => [c, process.env[c]]));
   for (const clave of claves) {
     if (variables[clave] === undefined) delete process.env[clave]; else process.env[clave] = variables[clave];
@@ -50,6 +50,15 @@ test('en EAS Build sin la variable falla: un APK sin FCM no entregaría notifica
     /Falta GOOGLE_SERVICES_JSON \(variable de EAS de tipo archivo, entorno production\)\./);
   // Fuera de EAS Build (EAS_BUILD distinto de 'true'), no falla.
   assert.doesNotThrow(() => conEntorno({ EAS_BUILD: 'false' }, () => appConfig({ config: copia() })));
+  // También falla si EAS dice que compila Android.
+  assert.throws(() => conEntorno({ EAS_BUILD: 'true', EAS_BUILD_PLATFORM: 'android' }, () => appConfig({ config: copia() })),
+    /Falta GOOGLE_SERVICES_JSON/);
+});
+
+test('en EAS Build para iPhone no pide Firebase: los avisos van por APNs', () => {
+  const salida = conEntorno({ EAS_BUILD: 'true', EAS_BUILD_PLATFORM: 'ios' }, () => appConfig({ config: copia() }));
+  assert.deepEqual(salida, expo);
+  assert.equal(salida.android.googleServicesFile, undefined);
 });
 
 test('google-services.json no está en el repositorio ni se le puede referenciar desde app.json', () => {
