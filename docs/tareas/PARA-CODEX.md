@@ -27,6 +27,13 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Avisos:** retirados de la cola los 69–71 y encolados 3 con más gancho que cubren también la 2.ª edición y las 7 altas
   (18 h: Qivalis + Cboe; 20 h: Coutts, Circle, dwpbank, Paxos y gráfico; 22 h: NORVAULT y las 6 altas + 10 cifras).
 - **Pruebas:** `test:db`, `test:web`, `test:qr`, `test:mobile`, `test:tools` y `test:acceso` en verde.
+- **Publicado** con el sí de Víctor: PR #397 unido (`61136445`), «Publicar web» revisión (48356242076) y producción
+  (48356914539), «OTA Android» sobre la 1.4.3 (48358324762). Comprobado en rwadar.app: portadas y foto de DBS con la
+  misma huella que el repositorio; en /mercado/ salen los titulares y las 4 fotos nuevas.
+- **«No veo las noticias de hoy» (Víctor, después):** los datos estaban bien (la app instalada y la nueva validan las 8),
+  pero la etiqueta «Hoy» solo sale con `seccion: hoy` y `fecha` de hoy, y las tres de «Hoy» eran del 08/12 («Ayer»);
+  la única del 09/12 (Cboe–Ondo) estaba en «importante». Cboe–Ondo pasa a «Hoy» y abre la edición. **Para las
+  próximas ediciones: la noticia fechada hoy va en «Hoy» y la primera.** La SEC (08/12) sigue en 403: fuera.
 
 ## 9 de diciembre de 2026 (104) · Claude · El informe entero del 09/12: entregas 2026-12-09.2 y .3, migraciones 44 y 47, noticias (2.ª edición)
 

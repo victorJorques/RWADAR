@@ -4,6 +4,30 @@
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
+      "id": "cboe-ondo-etf-tokenizados",
+      "fecha": "2026-12-09",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "La bolsa del VIX estudia con Ondo llevar sus ETF a token",
+      "resumen": "Ondo Finance anunció el 09/12 que estudiará con Cboe Global Markets, operador de bolsas y del índice VIX, la emisión, negociación y compensación de acciones, ETF y derivados tokenizados. Empezarían por ETF cotizados en Cboe, como tokens de Ondo para inversores elegibles fuera de EE. UU.",
+      "porQueImporta": "Es un estudio: no hay producto, fecha ni autorización. También mirarán un mercado en EE. UU. para acciones tokenizadas y el uso de índices de Cboe, con licencia aparte. Lo dice Ondo; no consta que vaya a llegar a inversores en España.",
+      "en": {
+        "titulo": "The VIX exchange explores tokenised ETFs with Ondo",
+        "resumen": "On 09/12, Ondo Finance said it will explore with Cboe Global Markets, the exchange operator behind the VIX Index, issuance, trading and clearing of tokenized stocks, ETFs and derivatives. It would start with Cboe-listed ETFs, as Ondo tokens for eligible investors outside the US.",
+        "porQueImporta": "It is an exploration: no product, date or approval. They will also look at a US venue for tokenized equities and at using Cboe indices, under separate licences. It is reported by Ondo; nothing says it will reach investors in Spain.",
+        "tituloInformativo": "Ondo Finance announces on 09/12 that it will explore with Cboe Global Markets the tokenization of Cboe-listed ETFs, stocks and derivatives"
+      },
+      "fuente": {
+        "nombre": "Ondo Finance, blog (09/12/2026)",
+        "url": "https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-09",
+      "tituloInformativo": "Ondo Finance anuncia el 09/12 que explorará con Cboe Global Markets la tokenización de ETF, acciones y derivados cotizados en Cboe",
+      "imagen": "chicago-rio-amanecer"
+    },
+    {
       "id": "qivalis-eurqi-37-bancos-socios",
       "fecha": "2026-12-08",
       "seccion": "hoy",
@@ -74,30 +98,6 @@
       "consultadaEl": "2026-12-09",
       "tituloInformativo": "Circle comunica el 08/12 que los reguladores británicos admiten, caso a caso, USDC y EURC para liquidar en su entorno de pruebas",
       "imagen": "londres-city-piedra"
-    },
-    {
-      "id": "cboe-ondo-etf-tokenizados",
-      "fecha": "2026-12-09",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "La bolsa del VIX estudia con Ondo llevar sus ETF a token",
-      "resumen": "Ondo Finance anunció el 09/12 que estudiará con Cboe Global Markets, operador de bolsas y del índice VIX, la emisión, negociación y compensación de acciones, ETF y derivados tokenizados. Empezarían por ETF cotizados en Cboe, como tokens de Ondo para inversores elegibles fuera de EE. UU.",
-      "porQueImporta": "Es un estudio: no hay producto, fecha ni autorización. También mirarán un mercado en EE. UU. para acciones tokenizadas y el uso de índices de Cboe, con licencia aparte. Lo dice Ondo; no consta que vaya a llegar a inversores en España.",
-      "en": {
-        "titulo": "The VIX exchange explores tokenised ETFs with Ondo",
-        "resumen": "On 09/12, Ondo Finance said it will explore with Cboe Global Markets, the exchange operator behind the VIX Index, issuance, trading and clearing of tokenized stocks, ETFs and derivatives. It would start with Cboe-listed ETFs, as Ondo tokens for eligible investors outside the US.",
-        "porQueImporta": "It is an exploration: no product, date or approval. They will also look at a US venue for tokenized equities and at using Cboe indices, under separate licences. It is reported by Ondo; nothing says it will reach investors in Spain.",
-        "tituloInformativo": "Ondo Finance announces on 09/12 that it will explore with Cboe Global Markets the tokenization of Cboe-listed ETFs, stocks and derivatives"
-      },
-      "fuente": {
-        "nombre": "Ondo Finance, blog (09/12/2026)",
-        "url": "https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-09",
-      "tituloInformativo": "Ondo Finance anuncia el 09/12 que explorará con Cboe Global Markets la tokenización de ETF, acciones y derivados cotizados en Cboe",
-      "imagen": "chicago-rio-amanecer"
     },
     {
       "id": "reino-unido-hoja-ruta-tokenizacion-2028",
