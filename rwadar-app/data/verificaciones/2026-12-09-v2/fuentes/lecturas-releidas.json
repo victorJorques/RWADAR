@@ -1,0 +1,474 @@
+{
+ "amf-geco-eutbl": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c79399",
+  "horaUtc": "2026-12-09T12:38:35Z",
+  "http": 200,
+  "archivo": "fuentes/amf-geco-eutbl.txt",
+  "sha256": "1a50f064a40b6e7d0830ddf8f677e65e165fca1ede094e65ba921061fe46193d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "amf-geco-safo": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c124199",
+  "horaUtc": "2026-12-09T12:38:26Z",
+  "http": 200,
+  "archivo": "fuentes/amf-geco-safo.txt",
+  "sha256": "78c6da5672eb5ca4e17d05c591097e2a304fefc150941b5d436e75785bea09bc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "amf-geco-ustbl": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c79398",
+  "horaUtc": "2026-12-09T12:38:30Z",
+  "http": 200,
+  "archivo": "fuentes/amf-geco-ustbl.txt",
+  "sha256": "c448c2a9c92cf8943acb7c8f918e893f5868e9f777e2a6f1e52f37afdb80cf9d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bafin-busqueda-midas": {
+  "url": "https://portal.mvp.bafin.de/database/InstInfo/sucheForm.do?institutName=Midas&sucheButtonInstitut=Suche",
+  "horaUtc": "2026-12-09T12:38:46Z",
+  "http": 200,
+  "archivo": "fuentes/bafin-busqueda-midas.txt",
+  "sha256": "26450bb40b41facd31a2ccd88390407e9b706808abad95f212493ae628c73fd9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "boss-home": {
+  "url": "https://shares.bossinfo.com/",
+  "horaUtc": "2026-12-09T12:39:28Z",
+  "http": 200,
+  "archivo": "fuentes/boss-home.txt",
+  "sha256": "8234812d78694d8298f2757062af79e3e5f8fbbe9fa66b5644c5627566926eb8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "boss-home2": {
+  "url": "https://shares.bossinfo.com",
+  "horaUtc": "2026-12-09T12:39:23Z",
+  "http": 200,
+  "archivo": "fuentes/boss-home2.txt",
+  "sha256": "8234812d78694d8298f2757062af79e3e5f8fbbe9fa66b5644c5627566926eb8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "boss-invest": {
+  "url": "https://shares.bossinfo.com/invest",
+  "horaUtc": "2026-12-09T12:39:33Z",
+  "http": 200,
+  "archivo": "fuentes/boss-invest.txt",
+  "sha256": "eb0735d7c3ff58bf5f7fb6b7cc6bb28c8c02bc6de05987462814d26be7b88918",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "boss-terms": {
+  "url": "https://shares.bossinfo.com/investor-page-terms",
+  "horaUtc": "2026-12-09T12:39:37Z",
+  "http": 200,
+  "archivo": "fuentes/boss-terms.txt",
+  "sha256": "32a9bdd547ee38d548f5dfa86b2ca8ab5ddcf93cebdf6f308800ff797377a647",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "boss-trade": {
+  "url": "https://shares.bossinfo.com/trade",
+  "horaUtc": "2026-12-09T12:39:42Z",
+  "http": 200,
+  "archivo": "fuentes/boss-trade.txt",
+  "sha256": "9eab9e8cf4826812f004a69680007eec731a68aa2f335025e752d386c540ce3c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-asset-2rah5": {
+  "url": "https://www.brickwise.at/assets/at0000a2rah5",
+  "horaUtc": "2026-12-09T12:40:20Z",
+  "http": 200,
+  "archivo": "fuentes/bw-asset-2rah5.txt",
+  "sha256": "d30256f8b23947683e8d76f7aab694dc245519fb295fa2d448f74a623460923d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-asset-2t4d7": {
+  "url": "https://www.brickwise.at/assets/at0000a2t4d7",
+  "horaUtc": "2026-12-09T12:40:25Z",
+  "http": 200,
+  "archivo": "fuentes/bw-asset-2t4d7.txt",
+  "sha256": "1acb8ff9c5ffe3dcebee6fb2cb42deea8b404de500524a37f8662d1d5cf6188f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-asset-2ypq0": {
+  "url": "https://www.brickwise.at/assets/at0000a2ypq0",
+  "horaUtc": "2026-12-09T12:40:44Z",
+  "http": 200,
+  "archivo": "fuentes/bw-asset-2ypq0.txt",
+  "sha256": "4ee3f3b1612d30023cfc2594eae25c8838273c2f8e67044cdc5e14057d98e8aa",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-asset-31kp7": {
+  "url": "https://www.brickwise.at/assets/at0000a31kp7",
+  "horaUtc": "2026-12-09T12:40:52Z",
+  "http": 200,
+  "archivo": "fuentes/bw-asset-31kp7.txt",
+  "sha256": "68d587cef7953fd1d777bdc165b36d18a0efbb75bb28b8b2adf24f6a376d4440",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-imprint": {
+  "url": "https://www.brickwise.at/imprint",
+  "horaUtc": "2026-12-09T12:41:01Z",
+  "http": 200,
+  "archivo": "fuentes/bw-imprint.txt",
+  "sha256": "e7a8aa0208f0b04669c54ae68cfb22978d6878925729f0a708942bf9a20f4ae5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-land": {
+  "url": "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+  "horaUtc": "2026-12-09T12:41:10Z",
+  "http": 200,
+  "archivo": "fuentes/bw-land.txt",
+  "sha256": "b729750cbb8618b64539f4ba0865229d40856604b97079eb344711df5c3db391",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-marketplace": {
+  "url": "https://app.brickwise.at/desktopWeb/marketplace",
+  "horaUtc": "2026-12-09T12:37:34Z",
+  "http": 200,
+  "archivo": "fuentes/bw-marketplace.txt",
+  "sha256": "8ec264c0f10810e4dd7438f859c4bf8aa223fee59a91a2ea7d4992fae2a89945",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-stall": {
+  "url": "https://www.brickwise.at/assets/at0000a2wcd0",
+  "horaUtc": "2026-12-09T12:40:34Z",
+  "http": 200,
+  "archivo": "fuentes/bw-stall.txt",
+  "sha256": "e8483d40c742547bd5231c15c2b4408a75b2dbc35587f1f577c83599c2e4c21e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-steuer": {
+  "url": "https://www.brickwise.at/support/wie-sind-die-ertrage-zu-versteuern-2",
+  "horaUtc": "2026-12-09T12:41:14Z",
+  "http": 200,
+  "archivo": "fuentes/bw-steuer.txt",
+  "sha256": "9818c197ed46c077a240407b2bd19c0e3e6e86a5059908631ce68a4c951630f9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-web-marketplace": {
+  "url": "https://www.brickwise.at/marketplace",
+  "horaUtc": "2026-12-09T12:41:06Z",
+  "http": 200,
+  "archivo": "fuentes/bw-web-marketplace.txt",
+  "sha256": "6778202d5348832f1ce3510341ff2fc014f51ed31bb4b0a9cca20d916d1e63a1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bwre-j32": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A38J32",
+  "horaUtc": "2026-12-09T12:37:38Z",
+  "http": 200,
+  "archivo": "fuentes/bwre-j32.txt",
+  "sha256": "5895a2d2cefe895e19b9d3fcf31432c5cd030adf656717cfabe75fa3de0bbcb1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bwre-j40": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A38J40",
+  "horaUtc": "2026-12-09T12:37:42Z",
+  "http": 200,
+  "archivo": "fuentes/bwre-j40.txt",
+  "sha256": "2c8fd900f16d04b893cef403d1319716e893c4effe41c3ce0f1188289423206e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-disclaimer": {
+  "url": "https://www.aktionariat.com/disclaimer",
+  "horaUtc": "2026-12-09T12:40:11Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-disclaimer.txt",
+  "sha256": "562e2043f7176fa2692144745df7eb452666efb85d102b93432a63363ebb30a9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-invest": {
+  "url": "https://shares.aktionariat.com/invest",
+  "horaUtc": "2026-12-09T12:39:07Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-invest.txt",
+  "sha256": "5c26261c797d8534cacd0c4c2e43032fba21414c84271c35fc2a1d84ae7656a9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-portal": {
+  "url": "https://shares.aktionariat.com/",
+  "horaUtc": "2026-12-09T12:39:02Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-portal.txt",
+  "sha256": "5f471a6274a4ebae48334950f5a58ed34539bac24a957da1c2fc1835ae277467",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-portal-sin-barra": {
+  "url": "https://shares.aktionariat.com",
+  "horaUtc": "2026-12-09T12:38:57Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-portal-sin-barra.txt",
+  "sha256": "5f471a6274a4ebae48334950f5a58ed34539bac24a957da1c2fc1835ae277467",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-terms": {
+  "url": "https://shares.aktionariat.com/investor-page-terms",
+  "horaUtc": "2026-12-09T12:39:11Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-terms.txt",
+  "sha256": "32a9bdd547ee38d548f5dfa86b2ca8ab5ddcf93cebdf6f308800ff797377a647",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-terms-of-service": {
+  "url": "https://www.aktionariat.com/terms-of-service",
+  "horaUtc": "2026-12-09T12:40:15Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-terms-of-service.txt",
+  "sha256": "df79dc8ab096e37fc95f223f6bbf82720de1a317e20b7bc141b1a359e0d26124",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-aktionariat-trade": {
+  "url": "https://shares.aktionariat.com/trade",
+  "horaUtc": "2026-12-09T12:39:16Z",
+  "http": 200,
+  "archivo": "fuentes/bws-aktionariat-trade.txt",
+  "sha256": "c8c4744f86de24dbb2811be1bf7aeddb84772cbc18e7c1e5762afb1750593f56",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2u5v3": {
+  "url": "https://www.brickwise.at/assets/at0000a2u5v3",
+  "horaUtc": "2026-12-09T12:40:29Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2u5v3.txt",
+  "sha256": "4fcc979e6b8401ff24841731b44c95798f935161d85ecc5b0c0c32383e080479",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2wce8": {
+  "url": "https://www.brickwise.at/assets/at0000a2wce8",
+  "horaUtc": "2026-12-09T12:40:39Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2wce8.txt",
+  "sha256": "6000726e9efa37d1409f84736b20a71b89293f0f2e68cb74a1e19b882c1216af",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2zt84": {
+  "url": "https://www.brickwise.at/assets/at0000a2zt84",
+  "horaUtc": "2026-12-09T12:40:48Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2zt84.txt",
+  "sha256": "e713af6dea3a2779e33571c71482da85a6692f368034aff4379baf9f64e8d24c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a324b4": {
+  "url": "https://www.brickwise.at/assets/at0000a324b4",
+  "horaUtc": "2026-12-09T12:40:57Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a324b4.txt",
+  "sha256": "92888a373403e4615b5f372dcc04ffc46e4c76b41e361cceebd314b68a5e9903",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-finma-autorizados": {
+  "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/",
+  "horaUtc": "2026-12-09T12:42:03Z",
+  "http": 200,
+  "archivo": "fuentes/bws-finma-autorizados.txt",
+  "sha256": "fb0ca03949cba72a13b9e9bada4ed140ff697e82741b3f3f913b96ff101c13c7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-invest": {
+  "url": "https://shares.lend.ch/invest",
+  "horaUtc": "2026-12-09T12:39:57Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-invest.txt",
+  "sha256": "ecbdee26cf10a7ee20a396f8dc18cc85a92908e339062d4211ca120d99b591b6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-investor-relations": {
+  "url": "https://www.lend.ch/de/investor-relations",
+  "horaUtc": "2026-12-09T12:42:09Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-investor-relations.txt",
+  "sha256": "ccf8501c734a5aa76f2c8c534098f5328fa1f099e610b2f6f15f8b9d9733bfb8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-portal": {
+  "url": "https://shares.lend.ch/",
+  "horaUtc": "2026-12-09T12:39:52Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-portal.txt",
+  "sha256": "2b7dded547c5ccd169f449eb480336c83f6353aa2a16bdf5d08a04e4d312497c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-portal-sin-barra": {
+  "url": "https://shares.lend.ch",
+  "horaUtc": "2026-12-09T12:39:47Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-portal-sin-barra.txt",
+  "sha256": "2b7dded547c5ccd169f449eb480336c83f6353aa2a16bdf5d08a04e4d312497c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-terms": {
+  "url": "https://shares.lend.ch/investor-page-terms",
+  "horaUtc": "2026-12-09T12:40:01Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-terms.txt",
+  "sha256": "32a9bdd547ee38d548f5dfa86b2ca8ab5ddcf93cebdf6f308800ff797377a647",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-lend-trade": {
+  "url": "https://shares.lend.ch/trade",
+  "horaUtc": "2026-12-09T12:40:06Z",
+  "http": 200,
+  "archivo": "fuentes/bws-lend-trade.txt",
+  "sha256": "1f3ab4b815ad1bfb3533691693bfcd871b7f2ac740e566e5663bf60a93d0beba",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-brickwise": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8",
+  "horaUtc": "2026-12-09T12:41:29Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-brickwise.txt",
+  "sha256": "3ce091a648637d9557eaf7f2367e7b3a9f3259bcec90bcd12270e77bf618185d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-clp-v17": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&vista=17&lang=es",
+  "horaUtc": "2026-12-09T12:41:49Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-clp-v17.txt",
+  "sha256": "73f74cf77f323a367b1748eda3895dba648ffaa9046eb5d369cfb5d2109ca693",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-finance-clp": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
+  "horaUtc": "2026-12-09T12:41:40Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-finance-clp.txt",
+  "sha256": "bd0c8d569ada953fd4b00d7210ce594d87e5161be3b37cd5ad89266ad6f71c04",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-sicav": {
+  "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+  "horaUtc": "2026-12-09T12:41:55Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-sicav.txt",
+  "sha256": "c6f73c81433a72e9f5bb5a56e82624f2c9ea673dbcf082038868317341cee283",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "conda-devolo": {
+  "url": "https://conda-capital.com/kampagnen/devolo-solutions-gmbh-anleihe",
+  "horaUtc": "2026-12-09T12:42:35Z",
+  "http": 200,
+  "archivo": "fuentes/conda-devolo.txt",
+  "sha256": "02a988d2709c712c6e20a2f8fdb832ab439e7cbee8363a1637fe331e27f79d0c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "esma-registro-priii": {
+  "url": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_priii_documents",
+  "horaUtc": "2026-12-09T12:38:52Z",
+  "http": 200,
+  "archivo": "fuentes/esma-registro-priii.txt",
+  "sha256": "6740525cfaf7acd1b9744939566fed36fd46532f4fb4c0c4d820cab72d413eaa",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-docs-llms-full": {
+  "url": "https://docs.midas.app/llms-full.txt",
+  "horaUtc": "2026-12-09T12:38:01Z",
+  "http": 200,
+  "archivo": "fuentes/midas-docs-llms-full.txt",
+  "sha256": "59859d07a7c4c4386a9dc16a513ba7df5099c8b29c40d2d9666a7225f01f15ed",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-docs-mtbill": {
+  "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+  "horaUtc": "2026-12-09T12:38:05Z",
+  "http": 403,
+  "archivo": "fuentes/midas-docs-mtbill.txt",
+  "sha256": "cc9c9399bf5d12a4bc0dac6e382cceec5ec80f59e79ae60aea7ac24d7b162986",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-mtbill": {
+  "url": "https://midas.app/mtbill",
+  "horaUtc": "2026-12-09T12:38:39Z",
+  "http": 403,
+  "archivo": "fuentes/midas-mtbill.txt",
+  "sha256": "0624c44fcaec051185582cdc5f11db49628bf0c36da79da8a03b8e353e633764",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-mtbill-kid-es": {
+  "url": "https://3475141875-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMndxFHqGeA4nzBBeKDTV%2Fuploads%2Fo0H3P2VXZM3GM2QeIOa2%2FKID_mTBILL%20es.pdf?alt=media",
+  "horaUtc": "2026-12-09T12:37:28Z",
+  "http": 200,
+  "archivo": "fuentes/midas-mtbill-kid-es.txt",
+  "sha256": "37364b1ee2aa6cf2a010c00fb1304353428337a64eaae4e99af1c81d395b5808",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "spiko-data-eutbl": {
+  "url": "https://data.spiko.io/eutbl/",
+  "horaUtc": "2026-12-09T12:37:48Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-eutbl.txt",
+  "sha256": "167e12905bc37c4bc16268b4b86e88a2770ef8764ef91762ce01403966cdc40a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-safo": {
+  "url": "https://data.spiko.io/safo-eur",
+  "horaUtc": "2026-12-09T12:37:52Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-safo.txt",
+  "sha256": "a7d6f4c289c356c970a289241942af4342a844a5f0cabb50aa854004fb4d819a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-ustbl": {
+  "url": "https://data.spiko.io/ustbl/",
+  "horaUtc": "2026-12-09T12:37:57Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-ustbl.txt",
+  "sha256": "a97883f686d1d3363bd3e1cbcff642395ad79f859429f10958992220e5f76ffc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-deposits": {
+  "url": "https://docs.spiko.io/documentation/account_management/deposits_withdrawals",
+  "horaUtc": "2026-12-09T12:38:11Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-deposits.txt",
+  "sha256": "f0d113407a887268ef9dc2e523e94f345c33f99fe7e9d16ddd7dba1ff5044b34",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-fund-availability": {
+  "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+  "horaUtc": "2026-12-09T12:38:15Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-fund-availability.txt",
+  "sha256": "b1ba9276e5462678372afb7ba2cabb4d7fd788d897dce8f58c8da1369e566d4a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-onboarding-restrictions": {
+  "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+  "horaUtc": "2026-12-09T12:38:20Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-onboarding-restrictions.txt",
+  "sha256": "7baf4f6ad40265b8b59df9a7b5c3c666b0e7499117ac9c0825eab21413629234",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-euro": {
+  "url": "https://www.spiko.io/es/spiko-euro",
+  "horaUtc": "2026-12-09T12:42:14Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-euro.txt",
+  "sha256": "f0f02a352379e989943ed85c87cfd058e0240a1b4bad59f47f467bca98ea3b09",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-eutbl": {
+  "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+  "horaUtc": "2026-12-09T12:42:24Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-eutbl.txt",
+  "sha256": "8edd6cc5df2b355d5cc030a550749cee95e7e24ffc6371a92502fdacc615c364",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-particulares": {
+  "url": "https://www.spiko.io/es/usos-principales/particulares",
+  "horaUtc": "2026-12-09T12:42:28Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-particulares.txt",
+  "sha256": "3f7c5b31c119b99c189b9f1180cb369d769308a807b73d62d5cc013aab73d182",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-ustbl": {
+  "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-dollar",
+  "horaUtc": "2026-12-09T12:42:19Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-ustbl.txt",
+  "sha256": "13e738b3e86d45c4265559b192ef30e52c2025ff1f0efacb0fe4c006c0ac5a9a",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

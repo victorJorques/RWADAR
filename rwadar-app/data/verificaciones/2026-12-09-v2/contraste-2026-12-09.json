@@ -1,0 +1,85 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-09",
+  "etiqueta": "2026-12-09",
+  "revisionAnterior": "5bf4a476-06a0-8bb6-07b1-4e938584a9b1",
+  "revisionNueva": "6ba6941a-3682-517f-7a4c-afa66aaed2ca",
+  "decision": "Orden de la dirección del 09/12/2026 (entrega documental sobre la 2026-12-08.2): se releen en su fuente las fichas que el vigía de las 12:32 UTC da como «cambia» (Spiko EUTBL 2,43 → 2,42 % y USTBL 3,74 → 3,71 %, VL del 08/12 en las tres de Spiko; Boss Info, última operación 7,30 ZCHF el 07/12; Switzerlend, venta más barata 60,00 ZCHF; Brickwise: Plüddemanngasse, Stallhofstraße, Schwarzer Weg, Hinterstoder, Pottendorfer y Cohotel) y se re-fechan las otras cinco de Brickwise, sin cambio de cifras. mTBILL (web con 403) y Aktionariat (operación del 06/12 que la ficha no recoge) conservan su comprobación. El radar no cambia. Cartagena 16 y Hausera, idénticas byte a byte y Cartagena 16 la primera.",
+  "archivos": {
+    "altas.json": "a902905c963e96e49adc523a6032fbd14367b1f75b0ef94ee40788abaac9aa24",
+    "fuentes/lecturas-completo.json": "c68f154dac4fb6f5cf2f610e0504202efaaa6b6deb7b44580de22f0cb7a79be1",
+    "fuentes/lecturas-curl.json": "5923f18c2f74795b81786b5f2afdd0dc5ce7fbc0c838ef475640ce925ac06b8a",
+    "fuentes/lecturas-pdf-texto.json": "b2dafce1b74707fbfa7ff5020db75bf118eb408e6d5bf7b90c91455c070fc5ff",
+    "fuentes/lecturas-pdf.json": "d780bbd25b9fc2883d8774d45c46199387ab2cc200606eddd952d7b6a3e1a78f",
+    "fuentes/lecturas-releidas.json": "88976a8cade1acd75aaf9626e84208289dd799d1870ce19d94859d2e5adb20fb",
+    "fuentes/lecturas-vigia.json": "082c4e50cff11a00e9bbd77c87c479983a40e0604df4a8d6ee0e1f9625042faf"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "vivienda-pluddemanngasse-101-graz",
+    "vivienda-sonnleithnergasse-2-viena",
+    "local-de-estanco-klagenfurt",
+    "vivienda-stallhofstra-e-28-gratwein",
+    "vivienda-schwarzer-weg-18-graz",
+    "drautalresidenz-paternion",
+    "randhartingergasse-9-viena",
+    "apartamento-vacacional-hinterstoder-50",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+    "fotovoltaica-greenpoint",
+    "fotovoltaica-cohotel",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-smart-cash-euro",
+    "boss-info",
+    "switzerlend"
+  ],
+  "notas": {
+    "vivienda-pluddemanngasse-101-graz": "Releída hoy; mínimo de la tarjeta: 75 € → 80 €; venta más barata: 75,00 € por participación (2 a ese precio, orden del 04/11/2026) → 80,00 € por participación (2 a ese precio, orden del 28/09/2026); participaciones en venta: 335 → 333",
+    "vivienda-sonnleithnergasse-2-viena": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "local-de-estanco-klagenfurt": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "vivienda-stallhofstra-e-28-gratwein": "Releída hoy; mínimo de la tarjeta: 69,90 € → 69 €; venta más barata: 69,90 € por participación (1 a ese precio, orden del 07/12/2026) → 69,00 € por participación (10 a ese precio, orden del 08/12/2026); participaciones en venta: 311 → 321",
+    "vivienda-schwarzer-weg-18-graz": "Releída hoy; mínimo de la tarjeta: 71 € → 71,90 €; venta más barata: 71,00 € por participación (1 a ese precio, orden del 21/11/2026) → 71,90 € por participación (1 a ese precio, orden del 18/09/2026); orden de venta de menor importe: 1 participación a 71,00 € (72,07 € con el 1,5 %) → 1 participación a 71,90 € (72,98 € con el 1,5 %); participaciones en venta: 288 → 287",
+    "drautalresidenz-paternion": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "randhartingergasse-9-viena": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "apartamento-vacacional-hinterstoder-50": "Releída hoy; mínimo de la tarjeta: 77 € → 75 €; venta más barata: 77,00 € por participación (5 a ese precio, orden del 03/10/2026) → 75,00 € por participación (25 a ese precio, en 2 órdenes de 10, 15); participaciones en venta: 247 → 347",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt": "Releída hoy; mejor oferta de compra: 65,00 € (1 participación, orden del 05/12/2026) → 65,00 € (1 participación, orden del 07/12/2026)",
+    "fotovoltaica-greenpoint": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "fotovoltaica-cohotel": "Releída hoy; participaciones en venta: 59 → 60",
+    "spiko-letras-del-tesoro-euro": "Rentabilidad a 31 días 2,43 % → 2,42 %, con el valor liquidativo del 07/12 (1,064555 €) → 08/12/2026 (1,064621 €), API pública de Spiko.",
+    "spiko-letras-del-tesoro-dolar": "Rentabilidad a 31 días en dólares 3,74 % → 3,71 %, con el valor liquidativo del 07/12 (1,105567 $) → 08/12/2026 (1,105649 $), API pública de Spiko.",
+    "spiko-smart-cash-euro": "Rendimiento neto sin cambios (2,84 %), con el valor liquidativo del 07/12 → 08/12/2026 (1,019136 €), API pública de Spiko.",
+    "boss-info": "Última operación 8,40 ZCHF (1 acción, 05/11/2026) → 7,30 ZCHF (1.000 acciones, 07/12/2026); mejor compra entre accionistas 7,30 → 7,00 ZCHF; accionistas 155 → 154. Precio del emisor (8,50 CHF) y venta más barata (8,40 ZCHF), igual.",
+    "switzerlend": "Venta más barata entre accionistas 66,99 → 60,00 ZCHF (5 acciones); aparece una orden de compra (5 acciones a 50,00 ZCHF). Precio del emisor (68,01 CHF), accionistas (286) y última operación, igual."
+  },
+  "descartes": {
+    "descartes: mtbill": "El vigía (oráculo en cadena) da 3,83 % hasta el 08/12/2026 y 1,0808 USD, pero su web (midas.app/mtbill) y su documentación (docs.midas.app) responden 403 a una lectura normal (leer.mjs, 12:39 UTC): no se dejan leer como visitante y no se re-fecha. Conserva su comprobación del 26/11 (vale hasta el 16/12/2026).",
+    "descartes: aktionariat": "El vigía no ve cambios en sus cifras (precio del emisor 7,25 CHF, venta más barata 6,20 ZCHF, recompra desactivada), pero su portal enseña hoy «Last trade • 6 Dec 2026, 16:01», una operación que la ficha no recoge (dice que la última venta fue la del 21/11/2026). No se re-fecha a ciegas: conserva su comprobación del 27/11 (vale hasta el 16/12/2026) y se relee a mano en el próximo ciclo.",
+    "descartes: conda-devolo-bono-2026": "No se toca (vale hasta el 10/12/2026 por su web). Su página (12:42 UTC) no da fecha de cierre escrita; su cuenta atrás marcaba 10:16:24, que termina hacia las 23:00 UTC del 09/12 (medianoche del 10/12 en España)."
+  },
+  "retiradas": [],
+  "cambiosRadar": [],
+  "lecturasNoValidas": [
+    {
+      "id": "midas-docs-mtbill",
+      "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "midas-mtbill",
+      "url": "https://midas.app/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-09T12:32:06Z – 2026-12-09T12:32:09Z"
+}
