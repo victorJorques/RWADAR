@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Web del 08/12/2026 (catálogo 2026-12-08.2): el radar entero comprobado el 08/12 y Daiwa sin la página que ya no existe",
+  "nota": "RWA-03: Ficha clara de Cartagena 16, texto de la preventa",
   "revisionAprobada": {
-    "commit": "bb01138218b57683369d5d5ef4d944b3d773c0bd",
-    "contenidoSha256": "sha256:aa4ad2eb4cffaa5d62572d14c60b1d1196a13de0ad0d35c0628be1a10c15ba24",
+    "commit": "9db4829c4b22a877c2ebb6be7d378eb8f6232c16",
+    "contenidoSha256": "sha256:51cf2a24cce17468c6d0a4b43c1049f6393f17fcb114b022871d6a7ffb2f12a9",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

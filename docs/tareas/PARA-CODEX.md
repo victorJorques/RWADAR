@@ -6,7 +6,7 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
-## 9 de diciembre de 2026 (99) · Claude · La cola de avisos cierra el día a las 22 h: nada pasa al día siguiente
+## 9 de diciembre de 2026 (100) · Claude · La cola de avisos cierra el día a las 22 h: nada pasa al día siguiente
 
 - **Orden de Víctor (09/12):** «desde que te doy el informe hasta las 10 de la noche tienen que salir todas las
   noticias cada 2 horas y tú agrúpatelo como quieras. Después de las 10 no tiene que quedar ni una»; «que no se
@@ -26,6 +26,21 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   nueva: todo el documento del día se reparte en los turnos que quedan hasta las 22 h, agrupando si no cabe.
 - **Para aplicarlo en la base:** «Avisos a registrados (base)» (`avisos-base.yml`): `ensayo-44`, `aplicar-44`
   (confirmación `AVISOS`) y `verificar-44`.
+
+## 9 de diciembre de 2026 (99) · Claude · RWA-03: la preventa de Cartagena 16 sin agotamiento seguro (sustituye al PR #301)
+
+- **Qué:** en el calendario de la Ficha clara, la preventa decía «Si esperas al 23/12, no podrás participar porque ya
+  se habrá reservado todo el día 16». Hasta el 16/12: «Desde las 09:00 (hora de España) se puede hacer la reserva.
+  Hausera dice que es el día en que normalmente se agotan los tickets, pero no es seguro: si quedan, se podrá
+  participar desde el 23/12». Desde el 17/12 (`etapa()` ya no es `antes` ni `preventa`), en pasado y sin dar nada
+  por hecho: «La preventa abrió el 16/12 a las 09:00. Si quedaron tickets, se puede participar en la suscripción
+  desde el 23/12, en hausera.io». La hora, de hausera.io leída hoy («Preventa: 16/12/2026 09:00h»).
+- Nada más de Cartagena 16 cambia. Comprobado con Chromium y reloj falso (09/12 y 18/12), sin errores de página.
+- **El PR #301 queda superado:** tenía conflictos con `main` (6 días atrás) y mezclaba RWA-08 (enlace a
+  `rwadar.pages.dev`, que ya no es la web: ahora es `rwadar.app`) y la regla RWA-10 de `AGENTS.md`; esas dos no van
+  aquí.
+- **Pendiente:** respuesta de Hausera (¿se agotó en la preventa? ¿punto del mapa?). Con ella se cambia el texto del
+  17/12 en adelante. Quitar la Destacada después del 23/12 y decidir qué se dice desde el 30/12 (70 % o devolución).
 
 ## 9 de diciembre de 2026 (98) · Claude · Tarea programada «retirar Kioicho»: ya estaba hecha, hoy no se publica nada
 
