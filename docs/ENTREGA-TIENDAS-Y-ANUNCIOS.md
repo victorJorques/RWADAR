@@ -9,7 +9,7 @@ comprobación, con horas y capturas, está en
 | | Dónde estamos | Siguiente paso |
 |---|---|---|
 | **Google Play** | La cuenta de desarrollador **no está creada**: ni contrato aceptado ni pago. El paquete de la app (AAB 1.1.2) y los gráficos están listos. | Esperar la respuesta de soporte de Google sobre el alta como persona física. Después, Víctor crea la cuenta (25 $, un solo pago). |
-| **App Store** | Víctor tiene Apple Account, pero **no hay membresía** de Apple Developer. | Esperar la respuesta de Apple a la consulta enviada. Después, Víctor se inscribe (99 $ al año). |
+| **App Store** | Víctor tiene Apple Account, pero **no hay membresía** de Apple Developer. Desde el 09/12/2026 la app compila para iPhone y la ficha está lista. | Víctor se inscribe (99 $ al año) y sigue [`tienda-apple/PASO-A-PASO.md`](tienda-apple/PASO-A-PASO.md). |
 | **AdMob** | Cuenta creada, con dos fichas de prueba (Android e iOS). Perfil de pagos incompleto. **Nada conectado a la app.** | Decidir si se quieren anuncios (ver más abajo) y, en su caso, completar el perfil de pagos. |
 
 Las dos consultas de soporte (Apple y Google) **ya están enviadas: no hay que

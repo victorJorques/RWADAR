@@ -6,6 +6,21 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (103) · Claude · App de iPhone lista para compilar y subir a la App Store
+
+- **Orden de Víctor (09/12):** «encárgate tú de todo» para Google Play y la App Store. Falta su alta en Apple
+  Developer (persona física, 99 $/año): no se puede hacer por él.
+- **Fallo arreglado:** `app.config.js` exigía `GOOGLE_SERVICES_JSON` en cualquier compilación de EAS, así que la de
+  iPhone fallaba siempre. Ahora solo en Android (`EAS_BUILD_PLATFORM !== 'ios'`); prueba nueva en `app-config.test.cjs`.
+- **`app.json` (ios):** `buildNumber` «1», `supportsTablet: false` (sin capturas ni revisión de iPad) y manifiesto
+  de privacidad. Android no cambia (misma `runtimeVersion`, las OTA siguen valiendo). `expo prebuild --platform ios`
+  en Linux: Info.plist correcto (Face ID, ubicación al usarse, cifrado, 1.4.3 (1)).
+- **`rwadar-movil/subir-iphone.cmd`:** la primera compilación de iPhone + envío a TestFlight, en el PC de Víctor
+  (tiene que ser interactiva: EAS crea el certificado y la clave de APNs con su cuenta de Apple).
+- **Pasos de Víctor y ficha:** [`docs/tienda-apple/PASO-A-PASO.md`](../tienda-apple/PASO-A-PASO.md).
+- **Pendiente:** cuando la app esté en la tienda, `ota-android.yml` tiene que publicar también para iOS; riesgo de
+  revisión por la cuenta obligatoria (norma 5.1.1), anotado en el paso a paso. `npm test` de la app: 753 en verde.
+
 ## 9 de diciembre de 2026 (102) · Claude · Cartagena 16: su página normal de oferta lleva a la Ficha clara
 
 - **Entrada 101 publicada** (PR #385, con el sí de Víctor en la tarjeta; «Publicar web» revisión 48281045297 y
