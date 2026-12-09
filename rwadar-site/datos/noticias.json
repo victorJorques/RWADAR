@@ -73,6 +73,29 @@
       "tituloInformativo": "Circle comunica el 08/12 que los reguladores británicos admiten, caso a caso, USDC y EURC para liquidar en su entorno de pruebas"
     },
     {
+      "id": "cboe-ondo-etf-tokenizados",
+      "fecha": "2026-12-09",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Cboe y Ondo estudian llevar ETF de su bolsa a blockchain",
+      "resumen": "Ondo Finance anunció el 09/12 que estudiará con Cboe Global Markets, operador de bolsas y del índice VIX, la emisión, negociación y compensación de acciones, ETF y derivados tokenizados. Empezarían por ETF cotizados en Cboe, como tokens de Ondo para inversores elegibles fuera de EE. UU.",
+      "porQueImporta": "Es un estudio: no hay producto, fecha ni autorización. También mirarán un mercado en EE. UU. para acciones tokenizadas y el uso de índices de Cboe, con licencia aparte. Lo dice Ondo; no consta que vaya a llegar a inversores en España.",
+      "en": {
+        "titulo": "Cboe and Ondo explore putting Cboe-listed ETFs onchain",
+        "resumen": "On 09/12, Ondo Finance said it will explore with Cboe Global Markets, the exchange operator behind the VIX Index, issuance, trading and clearing of tokenized stocks, ETFs and derivatives. It would start with Cboe-listed ETFs, as Ondo tokens for eligible investors outside the US.",
+        "porQueImporta": "It is an exploration: no product, date or approval. They will also look at a US venue for tokenized equities and at using Cboe indices, under separate licences. It is reported by Ondo; nothing says it will reach investors in Spain.",
+        "tituloInformativo": "Ondo Finance announces on 09/12 that it will explore with Cboe Global Markets the tokenization of Cboe-listed ETFs, stocks and derivatives"
+      },
+      "fuente": {
+        "nombre": "Ondo Finance, blog (09/12/2026)",
+        "url": "https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-09",
+      "tituloInformativo": "Ondo Finance anuncia el 09/12 que explorará con Cboe Global Markets la tokenización de ETF, acciones y derivados cotizados en Cboe"
+    },
+    {
       "id": "reino-unido-hoja-ruta-tokenizacion-2028",
       "fecha": "2026-12-07",
       "seccion": "importante",
@@ -96,96 +119,73 @@
       "tituloInformativo": "La FCA y el Banco de Inglaterra publican el 07/12 una hoja de ruta con 18 medidas y un régimen permanente a mediados de 2028"
     },
     {
-      "id": "clearstream-euroclear-red-eurobonos",
+      "id": "paxos-path-paxg-usdg-entre-redes",
       "fecha": "2026-12-07",
+      "seccion": "importante",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Paxos mueve su oro PAXG entre redes sin puentes de terceros",
+      "resumen": "Paxos presentó el 07/12 PATH, para mover su token de oro PAXG y su moneda estable USDG entre las redes en las que los emite: comprueba que el token se quema en la red de origen y emite el mismo en la de destino, sin puentes de terceros ni tokens envueltos. Está abierto a cualquiera, con o sin cuenta en Paxos.",
+      "porQueImporta": "La cantidad en circulación no cambia: lo que se quema en una red se crea en otra, así que no es crecimiento del mercado. Según Paxos, solo se pagan las comisiones de la red. Vale para sus activos y redes compatibles, con sus condiciones.",
+      "en": {
+        "titulo": "Paxos moves PAXG gold across chains without outside bridges",
+        "resumen": "On 07/12, Paxos introduced PATH, to move its PAXG gold token and USDG stablecoin between the chains where it issues them: it verifies the burn on the source chain and mints the same asset on the destination chain, with no third-party bridge or wrapped tokens. It is open to anyone, with or without a Paxos account.",
+        "porQueImporta": "Supply does not change: what is burned on one chain is minted on another, so it is not market growth. According to Paxos, users only pay network fees. It works only with its supported assets and chains and under its terms.",
+        "tituloInformativo": "Paxos introduces on 07/12 PATH, a burn-and-mint system to move PAXG and USDG natively between the chains where it issues them"
+      },
+      "fuente": {
+        "nombre": "Paxos, blog (07/12/2026)",
+        "url": "https://www.paxos.com/blog/introducing-path-native-cross-chain-transfers-for-paxos-assets",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-09",
+      "tituloInformativo": "Paxos presenta el 07/12 PATH, que quema y vuelve a emitir PAXG y USDG para moverlos entre las redes donde los emite"
+    },
+    {
+      "id": "coutts-franklin-fondo-monetario-depositos-token",
+      "fecha": "2026-12-04",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Coutts compra un fondo monetario con depósitos en token",
+      "resumen": "Coutts, banca privada del grupo NatWest, ejecutó con Franklin Templeton la primera compra en Reino Unido de un fondo monetario tokenizado de esta gestora. La pagó con depósitos bancarios tokenizados de Coutts en una cadena de bloques pública, a través de la plataforma Benji y con apoyo de Archax.",
+      "porQueImporta": "Es una prueba de concepto, no un servicio abierto a clientes. Hoy pasar dinero de depósitos a inversiones puede tardar varios días hábiles; la prueba busca acortar ese tiempo. NatWest lo comunicó el 04/12.",
+      "en": {
+        "titulo": "Coutts buys a tokenised money fund with tokenised deposits",
+        "resumen": "Coutts, NatWest Group's private bank, executed with Franklin Templeton the first trade in the UK of this manager's tokenised money market fund. It paid with Coutts tokenised bank deposits on a public blockchain, through the Benji platform and with support from Archax.",
+        "porQueImporta": "It is a proof of concept, not a service open to clients. Moving money from deposits into investments can currently take several working days; the test aims to shorten that. NatWest announced it on 04/12.",
+        "tituloInformativo": "NatWest announces on 04/12 that Coutts used tokenised deposits to buy a Franklin Templeton tokenised money market fund in a proof of concept"
+      },
+      "fuente": {
+        "nombre": "NatWest Group, comunicado (04/12/2026)",
+        "url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/2026/coutts-and-franklin-templeton-complete-innovative-tokenised-mone.html",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-09",
+      "tituloInformativo": "NatWest comunica el 04/12 que Coutts usó depósitos tokenizados para comprar un fondo monetario tokenizado de Franklin Templeton, como prueba"
+    },
+    {
+      "id": "dwpbank-bayernlb-bono-token-deposito",
+      "fecha": "2026-12-02",
       "seccion": "importante",
       "categoria": "mercado",
       "ambito": "UE",
-      "titulo": "Clearstream y Euroclear preparan una red para eurobonos",
-      "resumen": "Los dos depositarios anunciaron el 07/12 que quieren conectar sus plataformas mediante una red europea para valores digitales. Su primer caso de uso serían los eurobonos tokenizados.",
-      "porQueImporta": "La primera fase se prevé para 2028 y el proyecto está sujeto a las autorizaciones legales y regulatorias pertinentes. La idea es que otros operadores puedan conectarse después.",
+      "titulo": "Un bono en token ya aparece en el depósito de siempre",
+      "resumen": "La dwpbank comunicó el 02/12 un piloto con la BayernLB (emisora) y Cashlink (registro en blockchain): un bono tokenizado a dos meses según la ley alemana de valores electrónicos (eWpG). Lo suscribió a principios de octubre un grupo escogido de clientes particulares de dos cajas de ahorros de Múnich y de MLP Banking.",
+      "porQueImporta": "Es un piloto ya suscrito, no una emisión abierta. El bono sale en el depósito habitual del cliente, sin monedero cripto, y la dwpbank lo custodia sin depositario central. Sirve a unos 1.000 bancos y cajas alemanes. Se usó Polygon.",
       "en": {
-        "titulo": "Clearstream and Euroclear plan a network for Eurobonds",
-        "resumen": "The two securities depositories announced on 07/12 that they plan to connect their platforms through a European network for digital securities. Tokenised Eurobonds would be the first use case.",
-        "porQueImporta": "The first phase is targeted for 2028 and the project is subject to the relevant legal and regulatory approvals. Other market operators could connect later.",
-        "tituloInformativo": "Clearstream and Euroclear announced plans on 07/12 for a European digital asset network with Eurobonds as the initial use case"
+        "titulo": "A tokenised bond now sits in an ordinary securities account",
+        "resumen": "On 02/12, dwpbank announced a pilot with BayernLB (issuer) and Cashlink (blockchain register): a two-month tokenised bond under Germany's electronic securities act (eWpG). It was subscribed in early October by a selected group of retail clients of two Munich savings banks and of MLP Banking.",
+        "porQueImporta": "It is a pilot already subscribed, not an open issue. The bond shows in the client's usual securities account, with no crypto wallet, and dwpbank holds it without a central depository. It serves about 1,000 German banks. Polygon was used.",
+        "tituloInformativo": "dwpbank announces on 02/12 a pilot with BayernLB and Cashlink in which a tokenised eWpG bond is held in ordinary securities accounts"
       },
       "fuente": {
-        "nombre": "Deutsche Börse Group, comunicado conjunto (07/12/2026)",
-        "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
+        "nombre": "dwpbank, comunicado (02/12/2026)",
+        "url": "https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/",
         "tipo": "empresa"
       },
       "consultadaEl": "2026-12-09",
-      "tituloInformativo": "Clearstream y Euroclear anuncian el 07/12 una futura red europea de activos digitales, con los eurobonos como primer caso de uso"
-    },
-    {
-      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
-      "fecha": "2026-12-07",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "DTCC prepara el voto en acciones tokenizadas",
-      "resumen": "DTCC y Broadridge anunciaron el 07/12 que preparan un servicio de voto por representación para las acciones que se tokenicen mediante el servicio DTS. Broadridge ya ha probado sus contratos en el entorno de pruebas de DTCC.",
-      "porQueImporta": "El objetivo es abrir el servicio en el primer semestre de 2027, sujeto a las revisiones y autorizaciones regulatorias que correspondan.",
-      "en": {
-        "titulo": "DTCC plans voting for tokenised equities",
-        "resumen": "On 07/12, DTCC and Broadridge said they are developing proxy voting for equities tokenised through DTS. Broadridge has tested its smart contracts in DTCC’s test environment.",
-        "porQueImporta": "The target is to launch in the first half of 2027, subject to any necessary regulatory review and approval.",
-        "tituloInformativo": "DTCC and Broadridge announce tokenised equity voting plans, targeting the first half of 2027"
-      },
-      "fuente": {
-        "nombre": "DTCC y Broadridge, comunicado conjunto (07/12/2026)",
-        "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-09",
-      "tituloInformativo": "DTCC y Broadridge anuncian un servicio de voto para acciones tokenizadas y apuntan al primer semestre de 2027"
-    },
-    {
-      "id": "broadridge-repo-tokenizado-record-noviembre",
-      "fecha": "2026-12-03",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Broadridge: 397.000 millones de dólares al día en repos",
-      "resumen": "Broadridge comunicó el 03/12 que su plataforma de repos en registro distribuido (DLR) procesó en noviembre una media récord de 397.000 millones de dólares al día, un 8 % más que un año antes. En el mes liquidó 7,7 billones de dólares.",
-      "porQueImporta": "Es volumen de operaciones de financiación entre instituciones, no el valor de los activos tokenizados ni algo que pueda contratar un particular.",
-      "en": {
-        "titulo": "Broadridge handles $397 billion a day in tokenised repo",
-        "resumen": "On 03/12, Broadridge said its Distributed Ledger Repo (DLR) platform processed a record average of $397 billion a day in November, up 8% from a year earlier. Total settled volume in the month was $7.7 trillion.",
-        "porQueImporta": "This is trading volume in institutional financing, not the value of tokenised assets, and not something a retail investor can access.",
-        "tituloInformativo": "Broadridge reports on 03/12 a record $397 billion in average daily repo volume on DLR in November"
-      },
-      "fuente": {
-        "nombre": "Broadridge, comunicado (03/12/2026)",
-        "url": "https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-09",
-      "tituloInformativo": "Broadridge comunica el 03/12 un récord de 397.000 millones de dólares diarios en repos con DLR en noviembre"
-    },
-    {
-      "id": "basilea-revisa-norma-cripto-bancos",
-      "fecha": "2026-12-03",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "Basilea revisa cómo cuentan los bancos sus criptoactivos",
-      "resumen": "El Comité de Basilea informó el 03/12 de que sigue revisando partes concretas de su norma sobre las exposiciones de los bancos a criptoactivos. Dará una actualización en el primer trimestre de 2027.",
-      "porQueImporta": "Es una revisión en marcha, no un cambio de requisitos. El Comité fija estándares para los bancos, pero sus decisiones no tienen fuerza legal: las aplica cada país.",
-      "en": {
-        "titulo": "Basel reviews how banks treat cryptoassets",
-        "resumen": "On 03/12, the Basel Committee said it is continuing its review of targeted elements of its prudential standard for banks’ cryptoasset exposures. It will give an update in the first quarter of 2027.",
-        "porQueImporta": "It is an ongoing review, not a change in requirements. The Committee sets standards for banks, but its decisions have no legal force: each country applies them.",
-        "tituloInformativo": "The Basel Committee says on 03/12 it continues reviewing its cryptoasset standard and will update in Q1 2027"
-      },
-      "fuente": {
-        "nombre": "Banco de Pagos Internacionales (BIS), comunicado del Comité de Basilea (03/12/2026)",
-        "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-12-09",
-      "tituloInformativo": "El Comité de Basilea sigue revisando su norma de criptoactivos para bancos y dará novedades en el primer trimestre de 2027"
+      "tituloInformativo": "La dwpbank comunica el 02/12 un piloto con BayernLB y Cashlink en el que un bono tokenizado según la eWpG se guarda en el depósito habitual"
     }
   ]
 }

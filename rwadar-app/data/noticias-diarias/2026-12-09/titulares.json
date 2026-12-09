@@ -97,6 +97,36 @@
       }
     },
     {
+      "id": "cboe-ondo-etf-tokenizados",
+      "propuestas": {
+        "es": [
+          "Cboe y Ondo estudian llevar ETF de su bolsa a blockchain",
+          "La bolsa del VIX explora tokens con Ondo, empezando por ETF",
+          "ETF de Cboe en token fuera de EE. UU.: Ondo lo estudia"
+        ],
+        "en": [
+          "Cboe and Ondo explore putting Cboe-listed ETFs onchain",
+          "VIX exchange operator explores tokens with Ondo, ETFs first",
+          "Cboe ETFs as tokens outside the US: Ondo explores it"
+        ]
+      },
+      "elegido": {
+        "es": "Cboe y Ondo estudian llevar ETF de su bolsa a blockchain",
+        "en": "Cboe and Ondo explore putting Cboe-listed ETFs onchain"
+      },
+      "motivo": "Dice quién, qué y que es un estudio, no un lanzamiento; las otras sugieren más de lo que el comunicado respalda.",
+      "heredado": null,
+      "foto": {
+        "clave": "acciones-eeuu",
+        "encaje": "propia",
+        "alternativas": [
+          "real-pantalla-cotizaciones-grafico",
+          "real-bolsa-nueva-york-fachada"
+        ],
+        "faltaria": null
+      }
+    },
+    {
       "id": "reino-unido-hoja-ruta-tokenizacion-2028",
       "propuestas": null,
       "elegido": {
@@ -113,66 +143,91 @@
       }
     },
     {
-      "id": "clearstream-euroclear-red-eurobonos",
-      "propuestas": null,
-      "elegido": {
-        "es": "Clearstream y Euroclear preparan una red para eurobonos",
-        "en": "Clearstream and Euroclear plan a network for Eurobonds"
+      "id": "paxos-path-paxg-usdg-entre-redes",
+      "propuestas": {
+        "es": [
+          "Paxos mueve su oro PAXG entre redes sin puentes de terceros",
+          "PAXG y USDG ya pasan de red en red sin tokens envueltos",
+          "Paxos quema y reemite PAXG para moverlo entre redes"
+        ],
+        "en": [
+          "Paxos moves PAXG gold across chains without outside bridges",
+          "PAXG and USDG now move across chains without wrapped tokens",
+          "Paxos burns and remints PAXG to move it between chains"
+        ]
       },
-      "motivo": "Titular ya publicado; la fuente dice lo mismo hoy.",
-      "heredado": "2026-12-08",
+      "elegido": {
+        "es": "Paxos mueve su oro PAXG entre redes sin puentes de terceros",
+        "en": "Paxos moves PAXG gold across chains without outside bridges"
+      },
+      "motivo": "Pone delante el token de oro que conoce el lector y lo que cambia (sin puentes de terceros), que es lo que dice la fuente.",
+      "heredado": null,
       "foto": {
-        "clave": "real-bolsa-francfort-toro-oso",
+        "clave": "real-sala-servidores-bastidores",
         "encaje": "propia",
-        "alternativas": [],
+        "alternativas": [
+          "real-servidores-cables",
+          "real-lingote-oro-terciopelo"
+        ],
         "faltaria": null
       }
     },
     {
-      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
-      "propuestas": null,
-      "elegido": {
-        "es": "DTCC prepara el voto en acciones tokenizadas",
-        "en": "DTCC plans voting for tokenised equities"
+      "id": "coutts-franklin-fondo-monetario-depositos-token",
+      "propuestas": {
+        "es": [
+          "Coutts compra un fondo monetario con depósitos en token",
+          "Depósitos en token pagan un fondo monetario en una prueba",
+          "Coutts y Franklin Templeton unen depósitos y fondos en token"
+        ],
+        "en": [
+          "Coutts buys a tokenised money fund with tokenised deposits",
+          "Tokenised deposits pay for a money fund in a Coutts test",
+          "Coutts and Franklin Templeton pair deposit and fund tokens"
+        ]
       },
-      "motivo": "Titular ya publicado; la fuente dice lo mismo hoy.",
-      "heredado": "2026-12-08",
+      "elegido": {
+        "es": "Coutts compra un fondo monetario con depósitos en token",
+        "en": "Coutts buys a tokenised money fund with tokenised deposits"
+      },
+      "motivo": "Dice el hecho con sujeto y verbo exactos; la segunda remarca la prueba, que ya va en el texto.",
+      "heredado": null,
       "foto": {
-        "clave": "real-bolsa-nueva-york-fachada",
+        "clave": "banco-sala",
         "encaje": "propia",
-        "alternativas": [],
+        "alternativas": [
+          "fondos-liquidez"
+        ],
         "faltaria": null
       }
     },
     {
-      "id": "broadridge-repo-tokenizado-record-noviembre",
-      "propuestas": null,
-      "elegido": {
-        "es": "Broadridge: 397.000 millones de dólares al día en repos",
-        "en": "Broadridge handles $397 billion a day in tokenised repo"
+      "id": "dwpbank-bayernlb-bono-token-deposito",
+      "propuestas": {
+        "es": [
+          "Un bono en token ya aparece en el depósito de siempre",
+          "BayernLB prueba un bono en token sin monedero cripto",
+          "1.000 bancos alemanes podrían guardar bonos en token"
+        ],
+        "en": [
+          "A tokenised bond now sits in an ordinary securities account",
+          "BayernLB tests a tokenised bond with no crypto wallet needed",
+          "1,000 German banks could hold tokenised bonds"
+        ]
       },
-      "motivo": "Titular ya publicado; la fuente dice lo mismo hoy.",
-      "heredado": "2026-12-08",
-      "foto": {
-        "clave": "real-pantalla-cotizaciones-grafico",
-        "encaje": "propia",
-        "alternativas": [],
-        "faltaria": null
-      }
-    },
-    {
-      "id": "basilea-revisa-norma-cripto-bancos",
-      "propuestas": null,
       "elegido": {
-        "es": "Basilea revisa cómo cuentan los bancos sus criptoactivos",
-        "en": "Basel reviews how banks treat cryptoassets"
+        "es": "Un bono en token ya aparece en el depósito de siempre",
+        "en": "A tokenised bond now sits in an ordinary securities account"
       },
-      "motivo": "Titular ya publicado; la fuente dice lo mismo hoy.",
-      "heredado": "2026-12-08",
+      "motivo": "Cuenta lo que cambia para el ahorrador (lo ve en su depósito habitual) sin exagerar; la tercera dice más de lo que es un piloto.",
+      "heredado": null,
       "foto": {
-        "clave": "real-cajero-teclado",
+        "clave": "bonos-emision",
         "encaje": "propia",
-        "alternativas": [],
+        "alternativas": [
+          "real-bolsa-francfort-toro-oso",
+          "pagares-deuda"
+        ],
         "faltaria": null
       }
     }

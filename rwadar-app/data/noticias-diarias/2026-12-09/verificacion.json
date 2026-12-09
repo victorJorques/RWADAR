@@ -2,8 +2,8 @@
   "version": 1,
   "pase": 1,
   "fecha": "2026-12-09",
-  "edicionSha256": "4eeccabc81f8d69642f8a32694f850475dd800c477cb1071c2750943ffb83a2f",
-  "veredicto": "con_cambios",
+  "edicionSha256": "0c6b8410e5ede2dce79effa393514b3f620eeeeb7fe805d623cedbc4ff7bcde6",
+  "veredicto": "conforme",
   "noticias": [
     {
       "id": "qivalis-eurqi-37-bancos-socios",
@@ -11,11 +11,11 @@
       "fuente": {
         "url": "https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros",
         "http": 200,
-        "horaUtc": "2026-12-09T12:29:04Z",
-        "sha256": "e8d4ae901941bf50303f808db9aa048566fef834fea1686c45b4bf000d5bd999",
+        "horaUtc": "2026-12-09T15:32:33Z",
+        "sha256": "563972377a35624e96d298e5d05e2d2162d0fde648235dbfe2e96fc8feeb9b5e",
         "caida": false
       },
-      "literal": "Emisión de los primeros tokens de dinero electrónico, qivalis EUR (EURqi), en Ethereum para socios seleccionados, como parte de un despliegue gradual. La ampliación del acceso al mercado, con cotización en bolsas de criptoactivos, está prevista para principios de 2027.",
+      "literal": "Qivalis, el emisor europeo de stablecoins propiedad conjunta de 37 bancos europeos de referencia en 15 países, ha publicado hoy su Libro Blanco sobre criptoactivos [...] y comenzará a emitir qivalis EUR (EURqi) a socios seleccionados en Ethereum. [...] La ampliación del acceso al mercado, con cotización en bolsas de criptoactivos, está prevista para principios de 2027.",
       "titularRespaldado": true,
       "fotoAdecuada": true,
       "personas": false,
@@ -23,11 +23,11 @@
     },
     {
       "id": "dbs-oro-tokenizado-un-gramo-singapur",
-      "veredicto": "corregir",
+      "veredicto": "confirmada",
       "fuente": {
         "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
         "http": 200,
-        "horaUtc": "2026-12-09T12:29:04Z",
+        "horaUtc": "2026-12-09T15:32:34Z",
         "sha256": "1df979ac138b4a09b47ebbc10a0dabc90facd28a8e9ae57c6679f3b7606fbdf6",
         "caida": false
       },
@@ -43,11 +43,27 @@
       "fuente": {
         "url": "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement",
         "http": 200,
-        "horaUtc": "2026-12-09T12:29:05Z",
+        "horaUtc": "2026-12-09T15:32:34Z",
         "sha256": "af522fcf5c8d73559306237b17d9329720ff549bdc83738d34b7052a874bb256",
         "caida": false
       },
       "literal": "The Bank of England and the Financial Conduct Authority (FCA) have approved the use of USDC and EURC as settlement assets by participants in the United Kingdom's Digital Securities Sandbox. Approvals are on a case-by-case basis determined by participants' proposed use cases.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "cboe-ondo-etf-tokenizados",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate",
+        "http": 200,
+        "horaUtc": "2026-12-09T15:32:34Z",
+        "sha256": "13564f79800a29ccb91a07b5a8697ec0722c9bf1f8e378beeeea784aaff791ff",
+        "caida": false
+      },
+      "literal": "The collaboration will explore building infrastructure for the issuance, delivery, trading, and clearing of tokenized stocks, ETFs, and derivatives. It will start with Cboe-listed ETFs, and over time expand to explore trading tokenized stocks, as well as bringing 24/7 derivatives onchain.",
       "titularRespaldado": true,
       "fotoAdecuada": true,
       "personas": false,
@@ -59,75 +75,59 @@
       "fuente": {
         "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
         "http": 200,
-        "horaUtc": "2026-12-09T12:29:05Z",
-        "sha256": "b5eda54288ac7ecc1029e2a228deb4bb1d0b7a019b6dd5da73700fd97562b78b",
+        "horaUtc": "2026-12-09T15:32:35Z",
+        "sha256": "f229ee339310bcf0fee4ebbf2136768cde0b20b1fb48dd08ae0c02d20d0caba5",
         "caida": false
       },
-      "literal": "UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the FCA and the Bank of England (The Bank). [...] a permanent regime for issuing and settling tokenised securities by mid-2028.",
+      "literal": "UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the FCA and the Bank of England (The Bank). [...] Issuance: a permanent regime for issuing and settling tokenised securities by mid-2028.",
       "titularRespaldado": true,
       "fotoAdecuada": true,
       "personas": false,
       "fechaCorrecta": true
     },
     {
-      "id": "clearstream-euroclear-red-eurobonos",
+      "id": "paxos-path-paxg-usdg-entre-redes",
       "veredicto": "confirmada",
       "fuente": {
-        "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
+        "url": "https://www.paxos.com/blog/introducing-path-native-cross-chain-transfers-for-paxos-assets",
         "http": 200,
-        "horaUtc": "2026-12-09T12:29:05Z",
-        "sha256": "1edd42ad93b467c3bd28256d38ba48575ac4606723da232b078326032ad4208e",
+        "horaUtc": "2026-12-09T15:32:35Z",
+        "sha256": "0c481b54776e4b63441582f77fcc491bab4dcff905907edd077522640be80318",
         "caida": false
       },
-      "literal": "Clearstream and Euroclear today announce plans to jointly develop a European network for digitally native and tokenized assets. [...] It is subject to the relevant regulatory and legal approvals. [...] The first phase of the network is targeted to become operational in 2028.",
+      "literal": "Today Paxos is introducing Paxos Asset Transfer Hub (PATH), a burn-and-mint protocol that moves USDG and PAXG natively between every chain they are issued on, open to anyone with or without a Paxos account. No third-party bridge, no wrapped token, no pooled funds.",
       "titularRespaldado": true,
       "fotoAdecuada": true,
       "personas": false,
       "fechaCorrecta": true
     },
     {
-      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
+      "id": "coutts-franklin-fondo-monetario-depositos-token",
       "veredicto": "confirmada",
       "fuente": {
-        "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
+        "url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/2026/coutts-and-franklin-templeton-complete-innovative-tokenised-mone.html",
         "http": 200,
-        "horaUtc": "2026-12-09T12:29:06Z",
-        "sha256": "4d3200c74de4173eb41008e54a5c236789fbd5fc94a336ec65a9896f6522a5b5",
+        "horaUtc": "2026-12-09T15:32:35Z",
+        "sha256": "d2db7d7edc4b562978c1d42d9869f8db9f3afd102bd21c751b992838f56adbb5",
         "caida": false
       },
-      "literal": "The firms plan to launch proxy voting capabilities in the first half of 2027, pending any necessary regulatory review and approval",
+      "literal": "Coutts has executed the first Franklin Templeton tokenised money market fund trade in the UK. The proof-of-concept used Coutts tokenised bank deposits to subscribe to the fund on a public blockchain, demonstrating how these technologies could support more seamless and efficient liquidity management.",
       "titularRespaldado": true,
       "fotoAdecuada": true,
       "personas": false,
       "fechaCorrecta": true
     },
     {
-      "id": "broadridge-repo-tokenizado-record-noviembre",
+      "id": "dwpbank-bayernlb-bono-token-deposito",
       "veredicto": "confirmada",
       "fuente": {
-        "url": "https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november",
+        "url": "https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/",
         "http": 200,
-        "horaUtc": "2026-12-09T12:29:07Z",
-        "sha256": "e3acd39dc449dcfb9d9d1104e82667235b5a7e951cee864b830dded26fd2bc67",
+        "horaUtc": "2026-12-09T15:32:36Z",
+        "sha256": "5a9003eefed59f1217c7e9d32425a3b3062f193b68dbeb3094db3ddecc7e8c6e",
         "caida": false
       },
-      "literal": "processed a record $397 billion in average daily repo volume in November, up 8% from a year earlier. Total settled volume reached $7.7 trillion.",
-      "titularRespaldado": true,
-      "fotoAdecuada": true,
-      "personas": false,
-      "fechaCorrecta": true
-    },
-    {
-      "id": "basilea-revisa-norma-cripto-bancos",
-      "veredicto": "confirmada",
-      "fuente": {
-        "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
-        "http": 200,
-        "horaUtc": "2026-12-09T12:29:07Z",
-        "sha256": "bd327b60a59ecefadb1428a80f20cebad171747b4174878176ac06612f4c9576",
-        "caida": false
-      },
-      "literal": "An update on this work will be provided in the first quarter of 2027. [...] The Committee has no formal supranational authority, and its decisions have no legal force.",
+      "literal": "Die zweimonatige Anleihe wurde Anfang Oktober von einem ausgewählten Kreis von Privatkundinnen und -kunden der Stadtsparkasse München [...] gezeichnet. [...] Die Anleihe erscheint damit im Depot der Anlegerinnen und Anleger neben ihren übrigen Wertpapieren.",
       "titularRespaldado": true,
       "fotoAdecuada": true,
       "personas": false,
@@ -135,24 +135,6 @@
     }
   ],
   "hoyCorrecto": true,
-  "faltaAlgo": [
-    "Nada de hoy o de ayer en barrido.json más importante que lo elegido: lo único nuevo es una consulta de la CNMV sobre el modelo de notificación de autocartera de las cotizadas (09/12), ajena a los activos tokenizados, y anuncios de contratación del BOE fuera del sector.",
-    "Foto de la noticia de Circle: se eligió la escena de IA «moneda-digital». La única foto real libre del tema de pagos y monedas estables es «real-datafono-tarjeta» (un datáfono con tarjeta), que sugiere pagos con tarjeta y no la liquidación de valores; la escena de IA es aceptable."
-  ],
-  "correcciones": [
-    {
-      "id": "dbs-oro-tokenizado-un-gramo-singapur",
-      "campo": "porQueImporta",
-      "antes": "Es para clientes de DBS en Singapur, no se ofrece desde España. El canje por lingotes de un kilo aún está en preparación. El propio banco pide valorar el riesgo y el plazo antes de comprar.",
-      "despues": "Es para clientes de DBS en Singapur; no hemos hallado que se ofrezca desde España. El canje por lingotes de un kilo aún está en preparación. El propio banco pide valorar el riesgo y el plazo antes de comprar.",
-      "motivo": "La fuente dice que es para clientes de DBS en Singapur, pero no dice que no se ofrezca desde España: «no se ofrece» no se puede probar con ella; regla 3, «no hemos hallado»."
-    },
-    {
-      "id": "dbs-oro-tokenizado-un-gramo-singapur",
-      "campo": "en.porQueImporta",
-      "antes": "It is for DBS customers in Singapore and is not offered from Spain. Redemption for one-kilogram bars is still being prepared. The bank itself asks customers to consider risk and horizon before buying.",
-      "despues": "It is for DBS customers in Singapore; we have not found it offered from Spain. Redemption for one-kilogram bars is still being prepared. The bank itself asks customers to consider risk and horizon before buying.",
-      "motivo": "Lo mismo en inglés: la fuente no prueba que no se ofrezca desde España."
-    }
-  ]
+  "faltaAlgo": [],
+  "correcciones": []
 }

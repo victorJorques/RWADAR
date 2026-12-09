@@ -1,97 +1,91 @@
-# Verificación de las noticias del 09/12/2026 (pase 1)
+# Verificación de las noticias del 2026-12-09 (segunda edición, pase 1)
 
-Edición verificada: `noticias-2026-12-09.json`, SHA-256 `4eeccabc81f8d69642f8a32694f850475dd800c477cb1071c2750943ffb83a2f`.
+Edición verificada: `editor/noticias-2026-12-09.json`, SHA-256 `0c6b8410e5ede2dce79effa393514b3f620eeeeb7fe805d623cedbc4ff7bcde6`.
 
-**Veredicto: con cambios.** Las ocho noticias se sostienen con su fuente, sin personas en ningún texto y con su foto bien elegida y con el crédito de la biblioteca. Hay que cambiar una frase de la noticia de DBS (en castellano y en inglés): afirma que el producto «no se ofrece desde España», y la fuente no lo dice; se cambia por «no hemos hallado que se ofrezca desde España».
+**Veredicto: conforme.** Las 8 noticias se confirman tal cual; no hay correcciones.
 
-| Noticia | Fecha | Sección | Foto | Veredicto |
+| # | Noticia | Sección | Fecha | Veredicto |
 | --- | --- | --- | --- | --- |
-| El euro en token de 37 bancos, solo para socios hasta 2027 | 2026-12-08 | hoy | `real-monedas-euro-bandera` | confirmada |
-| DBS vende oro en token desde un gramo, solo en Singapur | 2026-12-08 | hoy | `real-lingotes-oro-400oz` | corregir |
-| USDC y EURC, admitidas caso a caso en las pruebas británicas | 2026-12-08 | hoy | `moneda-digital` | confirmada |
-| Reino Unido fija 2028 para su régimen de valores tokenizados | 2026-12-07 | importante | `real-servidores-cables` | confirmada |
-| Clearstream y Euroclear preparan una red para eurobonos | 2026-12-07 | importante | `real-bolsa-francfort-toro-oso` | confirmada |
-| DTCC prepara el voto en acciones tokenizadas | 2026-12-07 | importante | `real-bolsa-nueva-york-fachada` | confirmada |
-| Broadridge: 397.000 millones de dólares al día en repos | 2026-12-03 | importante | `real-pantalla-cotizaciones-grafico` | confirmada |
-| Basilea revisa cómo cuentan los bancos sus criptoactivos | 2026-12-03 | importante | `real-cajero-teclado` | confirmada |
+| 1 | El euro en token de 37 bancos, solo para socios hasta 2027 | hoy | 2026-12-08 | confirmada |
+| 2 | DBS vende oro en token desde un gramo, solo en Singapur | hoy | 2026-12-08 | confirmada |
+| 3 | USDC y EURC, admitidas caso a caso en las pruebas británicas | hoy | 2026-12-08 | confirmada |
+| 4 | Cboe y Ondo estudian llevar ETF de su bolsa a blockchain | importante | 2026-12-09 | confirmada |
+| 5 | Reino Unido fija 2028 para su régimen de valores tokenizados | importante | 2026-12-07 | confirmada |
+| 6 | Paxos mueve su oro PAXG entre redes sin puentes de terceros | importante | 2026-12-07 | confirmada |
+| 7 | Coutts compra un fondo monetario con depósitos en token | importante | 2026-12-04 | confirmada |
+| 8 | Un bono en token ya aparece en el depósito de siempre | importante | 2026-12-02 | confirmada |
 
-## Fuentes abiertas
+## Detalle por noticia
 
-Todas respondieron (HTTP 200). Las de la FCA y Deutsche Börse dan otra huella que en el barrido porque la página cambia en cada carga (el texto de la nota es el mismo).
+### 1. El euro en token de 37 bancos, solo para socios hasta 2027
 
-### qivalis-eurqi-37-bancos-socios
+- Fuente: https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros
+- Hora (UTC): 2026-12-09T15:32:33Z · HTTP 200
+- SHA-256: `563972377a35624e96d298e5d05e2d2162d0fde648235dbfe2e96fc8feeb9b5e`
+- Cita: «Qivalis, el emisor europeo de stablecoins propiedad conjunta de 37 bancos europeos de referencia en 15 países, ha publicado hoy su Libro Blanco sobre criptoactivos [...] y comenzará a emitir qivalis EUR (EURqi) a socios seleccionados en Ethereum. [...] La ampliación del acceso al mercado, con cotización en bolsas de criptoactivos, está prevista para principios de 2027.»
+- Foto: `real-monedas-euro-bandera`: encaja y no se repite; sin personas.
 
-- URL: https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros
-- Hora (UTC): 2026-12-09T12:29:04Z · HTTP 200
-- SHA-256: `e8d4ae901941bf50303f808db9aa048566fef834fea1686c45b4bf000d5bd999`
-- Cita: «Emisión de los primeros tokens de dinero electrónico, qivalis EUR (EURqi), en Ethereum para socios seleccionados, como parte de un despliegue gradual. La ampliación del acceso al mercado, con cotización en bolsas de criptoactivos, está prevista para principios de 2027.»
-- Sin personas. Fecha de la fuente: 2026-12-08, correcta.
+### 2. DBS vende oro en token desde un gramo, solo en Singapur
 
-### dbs-oro-tokenizado-un-gramo-singapur
-
-- URL: https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram
-- Hora (UTC): 2026-12-09T12:29:04Z · HTTP 200
+- Fuente: https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram
+- Hora (UTC): 2026-12-09T15:32:34Z · HTTP 200
 - SHA-256: `1df979ac138b4a09b47ebbc10a0dabc90facd28a8e9ae57c6679f3b7606fbdf6`
 - Cita: «Customers, including those in the retail and wealth segments, can now buy and sell PGT from as little as one gram (~SGD 160 as of 8 Dec 2026). Each PGT is backed by one gram of physical gold held in a dedicated DBS vault in Singapore.»
-- Sin personas. Fecha de la fuente: 2026-12-08, correcta.
+- Foto: `real-lingotes-oro-400oz`: encaja y no se repite; sin personas.
 
-### circle-usdc-eurc-pruebas-reino-unido
+### 3. USDC y EURC, admitidas caso a caso en las pruebas británicas
 
-- URL: https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement
-- Hora (UTC): 2026-12-09T12:29:05Z · HTTP 200
+- Fuente: https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement
+- Hora (UTC): 2026-12-09T15:32:34Z · HTTP 200
 - SHA-256: `af522fcf5c8d73559306237b17d9329720ff549bdc83738d34b7052a874bb256`
 - Cita: «The Bank of England and the Financial Conduct Authority (FCA) have approved the use of USDC and EURC as settlement assets by participants in the United Kingdom's Digital Securities Sandbox. Approvals are on a case-by-case basis determined by participants' proposed use cases.»
-- Sin personas. Fecha de la fuente: 2026-12-08, correcta.
+- Foto: `moneda-digital`: encaja y no se repite; sin personas.
 
-### reino-unido-hoja-ruta-tokenizacion-2028
+### 4. Cboe y Ondo estudian llevar ETF de su bolsa a blockchain
 
-- URL: https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation
-- Hora (UTC): 2026-12-09T12:29:05Z · HTTP 200
-- SHA-256: `b5eda54288ac7ecc1029e2a228deb4bb1d0b7a019b6dd5da73700fd97562b78b`
-- Cita: «UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the FCA and the Bank of England (The Bank). [...] a permanent regime for issuing and settling tokenised securities by mid-2028.»
-- Sin personas. Fecha de la fuente: 2026-12-07, correcta.
+- Fuente: https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate
+- Hora (UTC): 2026-12-09T15:32:34Z · HTTP 200
+- SHA-256: `13564f79800a29ccb91a07b5a8697ec0722c9bf1f8e378beeeea784aaff791ff`
+- Cita: «The collaboration will explore building infrastructure for the issuance, delivery, trading, and clearing of tokenized stocks, ETFs, and derivatives. It will start with Cboe-listed ETFs, and over time expand to explore trading tokenized stocks, as well as bringing 24/7 derivatives onchain.»
+- Foto: `acciones-eeuu`: encaja y no se repite; sin personas.
 
-### clearstream-euroclear-red-eurobonos
+### 5. Reino Unido fija 2028 para su régimen de valores tokenizados
 
-- URL: https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676
-- Hora (UTC): 2026-12-09T12:29:05Z · HTTP 200
-- SHA-256: `1edd42ad93b467c3bd28256d38ba48575ac4606723da232b078326032ad4208e`
-- Cita: «Clearstream and Euroclear today announce plans to jointly develop a European network for digitally native and tokenized assets. [...] It is subject to the relevant regulatory and legal approvals. [...] The first phase of the network is targeted to become operational in 2028.»
-- Sin personas. Fecha de la fuente: 2026-12-07, correcta.
+- Fuente: https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation
+- Hora (UTC): 2026-12-09T15:32:35Z · HTTP 200
+- SHA-256: `f229ee339310bcf0fee4ebbf2136768cde0b20b1fb48dd08ae0c02d20d0caba5`
+- Cita: «UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the FCA and the Bank of England (The Bank). [...] Issuance: a permanent regime for issuing and settling tokenised securities by mid-2028.»
+- Foto: `real-servidores-cables`: encaja y no se repite; sin personas.
 
-### dtcc-broadridge-voto-acciones-tokenizadas
+### 6. Paxos mueve su oro PAXG entre redes sin puentes de terceros
 
-- URL: https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance
-- Hora (UTC): 2026-12-09T12:29:06Z · HTTP 200
-- SHA-256: `4d3200c74de4173eb41008e54a5c236789fbd5fc94a336ec65a9896f6522a5b5`
-- Cita: «The firms plan to launch proxy voting capabilities in the first half of 2027, pending any necessary regulatory review and approval»
-- Sin personas. Fecha de la fuente: 2026-12-07, correcta.
+- Fuente: https://www.paxos.com/blog/introducing-path-native-cross-chain-transfers-for-paxos-assets
+- Hora (UTC): 2026-12-09T15:32:35Z · HTTP 200
+- SHA-256: `0c481b54776e4b63441582f77fcc491bab4dcff905907edd077522640be80318`
+- Cita: «Today Paxos is introducing Paxos Asset Transfer Hub (PATH), a burn-and-mint protocol that moves USDG and PAXG natively between every chain they are issued on, open to anyone with or without a Paxos account. No third-party bridge, no wrapped token, no pooled funds.»
+- Foto: `real-sala-servidores-bastidores`: encaja y no se repite; sin personas.
 
-### broadridge-repo-tokenizado-record-noviembre
+### 7. Coutts compra un fondo monetario con depósitos en token
 
-- URL: https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november
-- Hora (UTC): 2026-12-09T12:29:07Z · HTTP 200
-- SHA-256: `e3acd39dc449dcfb9d9d1104e82667235b5a7e951cee864b830dded26fd2bc67`
-- Cita: «processed a record $397 billion in average daily repo volume in November, up 8% from a year earlier. Total settled volume reached $7.7 trillion.»
-- Sin personas. Fecha de la fuente: 2026-12-03, correcta.
+- Fuente: https://www.natwestgroup.com/news-and-insights/news-room/press-releases/2026/coutts-and-franklin-templeton-complete-innovative-tokenised-mone.html
+- Hora (UTC): 2026-12-09T15:32:35Z · HTTP 200
+- SHA-256: `d2db7d7edc4b562978c1d42d9869f8db9f3afd102bd21c751b992838f56adbb5`
+- Cita: «Coutts has executed the first Franklin Templeton tokenised money market fund trade in the UK. The proof-of-concept used Coutts tokenised bank deposits to subscribe to the fund on a public blockchain, demonstrating how these technologies could support more seamless and efficient liquidity management.»
+- Foto: `banco-sala`: encaja y no se repite; sin personas.
 
-### basilea-revisa-norma-cripto-bancos
+### 8. Un bono en token ya aparece en el depósito de siempre
 
-- URL: https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures
-- Hora (UTC): 2026-12-09T12:29:07Z · HTTP 200
-- SHA-256: `bd327b60a59ecefadb1428a80f20cebad171747b4174878176ac06612f4c9576`
-- Cita: «An update on this work will be provided in the first quarter of 2027. [...] The Committee has no formal supranational authority, and its decisions have no legal force.»
-- Sin personas. Fecha de la fuente: 2026-12-03, correcta.
+- Fuente: https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/
+- Hora (UTC): 2026-12-09T15:32:36Z · HTTP 200
+- SHA-256: `5a9003eefed59f1217c7e9d32425a3b3062f193b68dbeb3094db3ddecc7e8c6e`
+- Cita: «Die zweimonatige Anleihe wurde Anfang Oktober von einem ausgewählten Kreis von Privatkundinnen und -kunden der Stadtsparkasse München [...] gezeichnet. [...] Die Anleihe erscheint damit im Depot der Anlegerinnen und Anleger neben ihren übrigen Wertpapieren.»
+- Foto: `bonos-emision`: encaja y no se repite; sin personas.
 
-## Corrección
+## Notas
 
-- DBS, «Por qué te importa» (castellano): «…en Singapur, no se ofrece desde España.» pasa a «…en Singapur; no hemos hallado que se ofrezca desde España.»
-- DBS, «Why it matters» (inglés): «…and is not offered from Spain.» pasa a «…; we have not found it offered from Spain.»
-
-## Otras comprobaciones
-
-- Sección «Hoy»: solo las tres noticias del 08/12 (Qivalis, DBS y Circle). La hoja de ruta británica (07/12) pasa bien a «Importante».
-- Las cinco noticias que siguen de ayer son iguales a las publicadas salvo la fecha de consulta (y la sección de la británica).
-- Titulares de 60 caracteres o menos en las dos lenguas; sin promesas ni exageraciones.
-- Fotos: ninguna se repite; las siete reales tienen el mismo autor, licencia y página de Commons en `fotos.json` y en `fotos-noticias.json`, y su descripción encaja con la noticia (monedas de euro para el euro en token, lingotes para el oro, bolsas para mercados, servidores para infraestructura, cajero para bancos). Ningún texto las presenta como foto del hecho.
-- Lo que falta: nada más importante de hoy o de ayer en el barrido (solo una consulta de la CNMV sobre autocartera, ajena a la tokenización).
+- Las 8 fuentes responden (HTTP 200). Seis coinciden byte a byte con el inventario del programa; las páginas de la FCA y de NatWest dan otra huella (partes dinámicas de la página), pero el texto de la nota es el mismo.
+- Las cuatro primeras noticias de la lista (Qivalis, DBS, Circle y la hoja de ruta británica) son idénticas a las ya publicadas.
+- «Hoy» lleva solo noticias del 08/12 (ayer). La de Cboe y Ondo es del 09/12 y va en «importante», lo cual también vale.
+- Fotos reales (euros, lingotes, servidores) con autor, licencia y página de Commons iguales en `fotos.json` y en `rwadar-site/datos/fotos-noticias.json`. Ninguna se presenta como foto del hecho. Las escenas de IA (moneda digital, mesa de bolsa, vestíbulo de banco, pergaminos) encajan; la pantalla real disponible es de la Bolsa de Taiwán y no encajaría con Cboe.
+- Sin personas: se han leído enteros titulares, resúmenes, «por qué importa» y títulos informativos en los dos idiomas.
+- El barrido no trae nada de hoy o de ayer más importante (la CNMV solo publica una consulta sobre autocartera de cotizadas; el BOE, contratos públicos ajenos al sector).
