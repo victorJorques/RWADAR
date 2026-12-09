@@ -3056,7 +3056,7 @@ function dialogoOfertaLocal(){
  document.body.appendChild(d);return d;
 }
 function abrirDetalleOfertaLocal(slug){
- if(typeof FICHAS_PROPIAS!=='undefined'&&FICHAS_PROPIAS.has(slug)&&typeof location!=='undefined'&&typeof location.assign==='function'){location.assign(FICHAS_PROPIAS.get(slug));return;}
+ if(typeof FICHAS_PROPIAS!=='undefined'&&FICHAS_PROPIAS.has(slug)&&typeof location!=='undefined'&&typeof location.assign==='function'){location.assign(FICHAS_PROPIAS.get(slug)+'?desde=catalogo');return;}
  const o=ofertaDetalleLocalPorSlug(slug);
  if(!o){
   const anterior=document.getElementById('escaparateDetalleLocal');
