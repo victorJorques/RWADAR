@@ -1,0 +1,84 @@
+{
+  "tipo": "ensayo_local_pglite",
+  "ejecutadoEl": "2026-12-09T13:39:44.987Z",
+  "etiqueta": "2026-12-09.2",
+  "revisionAnterior": "6ba6941a-3682-517f-7a4c-afa66aaed2ca",
+  "revisionNueva": "9b14f6b0-0017-cb30-1d14-91a35b28a160",
+  "sha256AplicarYAprobar": "b4ba356bd0596e2db7c4d1adee24e2a4a951e29c7cecec3d2f38c2fbf693989e",
+  "pruebas": [
+    "inventario: una transacción serializable; guarda (publicada 6ba6941a con su huella 6ba6941a3682…, catálogo no retirado, día de España del 09/12 al 2026-12-10 (el cierre más próximo), destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 0 plataformas, con guarda y comprobación de que quedan exactas); inserts idempotentes en rwadar_catalogo (1 en revisiones, 266 en fuentes, 124 en plataformas, 489 en plataforma_fuentes, 172 en alertas, 191 en alerta_fuentes, 48 en ofertas); aprobación al final; sin DDL, borrados, updates en public, permisos, Auth ni funciones",
+    "cadena de producción (seed antes de ARTEX + 44 lotes, del 2026-10-22 a la 2026-12-09): la publicada es la 6ba6941a",
+    "antes de aplicar, PGlite enseña la 2026-12-09 local (124 plataformas, 48 ofertas 31/13/4, documentación idéntica; migraciones 46 y 45 aplicadas tras la 2026-12-08) y lo leído como visitante en lectura-publica/",
+    "idempotente: aplicarla dos veces da lo mismo",
+    "public.plataformas: las 129 de antes, idénticas, y las 0 nuevas exactas (124 en el radar y 5 descartadas); regiones, igual; public.fuentes, cambios de estado, avisos y emisiones, intactos (dar de alta no avisa a nadie); las revisiones anteriores se conservan y la nueva queda aprobada",
+    "Spiko, publicada: en sus 4 ofertas la métrica y la referencia de la rentabilidad publicada dicen lo mismo que la rentabilidad mostrada (Letras del Tesoro euro 2,43 → 2,42 % y dólar 3,74 → 3,71 %); en las dos corregidas no cambia nada más",
+    "publicada la revisión nueva: 124 plataformas y 48 ofertas (31 principales, 13 de reventa y 4 en camino); 2 corregidas (Spiko Letras del Tesoro euro y dólar: métrica y referencia de la rentabilidad publicada) y 0 retiradas; Cartagena 16 y Hausera idénticas byte a byte; las 0 plataformas y las 0 ofertas nuevas, con sus datos de altas.json; las demás ofertas y plataformas, iguales a la 2026-12-09 salvo la revisión, el manifiesto del lote y las fechas de consulta del radar (0 plataformas con texto del radar cambiado); las 5 descartadas, iguales",
+    "lector de la web (validarLotePublicoV2) y de la app (adaptarCatalogoV2): aceptan 124 plataformas y 48 ofertas con 4 en camino; el lote sigue valiendo del 08/12 al 28/12 y caduca el 29/12; cada tarjeta vale como mínimo hasta el 2026-12-10; las tarjetas que no se corrigen no cambian",
+    "sincronizador real con estas vistas: 124 plataformas, 48 ofertas y 5 descartadas (CSV de 129 filas); con la lista nueva salen 177 páginas, las 0 nuevas incluidas y en el sitemap",
+    "worker con la lista nueva: las 0 fichas nuevas (ofertas y plataformas) se sirven",
+    "si la revisión nueva y sus plataformas ya estaban dentro, el aplicador la aprueba y la publica sin duplicar ni cambiar filas",
+    "falla y no deja nada: la publicada no es la 2026-12-09 (es la 2026-12-02.2, c298f792) → Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+    "falla y no deja nada: la revisión publicada con otra huella → La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+    "falla y no deja nada: el catálogo está retirado → Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+    "falla y no deja nada: la revisión destino ya existe con otra huella → La revisión destino existe con otra identidad o está retirada",
+    "falla y no deja nada: aplicada después del último día vigente (lote caducado) → Lote caducado: sus fichas valían hasta el 10/12/2026. No aplicar este lote.",
+    "falla y no deja nada: una plataforma del radar no está en public.plataformas (catálogo incompleto) → Catálogo incompleto: se conserva el lote anterior"
+  ],
+  "casos": [
+    {
+      "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
+      "falla": false,
+      "publicada": "9b14f6b0-0017-cb30-1d14-91a35b28a160"
+    },
+    {
+      "caso": "la publicada no es la 2026-12-09 (es la 2026-12-02.2, c298f792)",
+      "falla": true,
+      "error": "Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión publicada con otra huella",
+      "falla": true,
+      "error": "La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el catálogo está retirado",
+      "falla": true,
+      "error": "Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión destino ya existe con otra huella",
+      "falla": true,
+      "error": "La revisión destino existe con otra identidad o está retirada",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada después del último día vigente (lote caducado)",
+      "falla": true,
+      "error": "Lote caducado: sus fichas valían hasta el 10/12/2026. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma del radar no está en public.plataformas (catálogo incompleto)",
+      "falla": true,
+      "error": "Catálogo incompleto: se conserva el lote anterior",
+      "todoIgual": true
+    }
+  ],
+  "inventario": {
+    "rwadar_catalogo.revisiones": 1,
+    "rwadar_catalogo.fuentes": 266,
+    "rwadar_catalogo.plataformas": 124,
+    "rwadar_catalogo.plataforma_fuentes": 489,
+    "rwadar_catalogo.alertas": 172,
+    "rwadar_catalogo.alerta_fuentes": 191,
+    "rwadar_catalogo.ofertas": 48,
+    "public.regiones": 0,
+    "public.plataformas": 0
+  },
+  "lecturaPublica": true,
+  "tarjetasNuevas": {},
+  "resultado": "correcto"
+}

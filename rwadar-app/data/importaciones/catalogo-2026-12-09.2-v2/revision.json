@@ -1,0 +1,61 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "9b14f6b0-0017-cb30-1d14-91a35b28a160",
+  "hash": "9b14f6b00017cb301d1491a35b28a1608a09b94069de21f000a63ccd0520e272",
+  "revisionAnterior": "6ba6941a-3682-517f-7a4c-afa66aaed2ca",
+  "hashRevisionAnterior": "6ba6941a3682517f7a4cafa66aaed2caacd856115da2c1ffc8457fdee258444b",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-09.2-v2/lectura-publica/",
+  "etiqueta": "2026-12-09.2",
+  "fechaRadar": "2026-12-09",
+  "revisionDocumental": "2026-12-09",
+  "plataformas": 124,
+  "ofertas": 48,
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-10",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [],
+  "ofertasCorregidas": [
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar"
+  ],
+  "valoresCorregidos": [
+    {
+      "slug": "spiko-letras-del-tesoro-euro",
+      "campo": "oferta.metricas[«Rentabilidad publicada · 31 días · 08/12/2026»].valor",
+      "antes": "2,43 %",
+      "ahora": "2,42 %"
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-euro",
+      "campo": "documentacion.referencias[«Rentabilidad publicada · 31 días»].valor",
+      "antes": "2,43 %",
+      "ahora": "2,42 %"
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-dolar",
+      "campo": "oferta.metricas[«Rentabilidad publicada · 31 días · 08/12/2026 · en USD»].valor",
+      "antes": "3,74 %",
+      "ahora": "3,71 %"
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-dolar",
+      "campo": "documentacion.referencias[«Rentabilidad publicada · 31 días»].valor",
+      "antes": "3,74 %",
+      "ahora": "3,71 %"
+    }
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

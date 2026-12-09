@@ -1,0 +1,87 @@
+{
+  "tipo": "correccion",
+  "fecha": "2026-12-09",
+  "etiqueta": "2026-12-09.2",
+  "revisionAnterior": "6ba6941a-3682-517f-7a4c-afa66aaed2ca",
+  "revisionNueva": "9b14f6b0-0017-cb30-1d14-91a35b28a160",
+  "decision": "Corrección sobre la 2026-12-09 publicada: en Spiko Letras del Tesoro euro y dólar la 2026-12-09 puso al día la rentabilidad mostrada (2,42 % y 3,71 %, valor liquidativo del 08/12) pero dejó la cifra anterior (2,43 % y 3,74 %) con la fecha nueva en la métrica «Rentabilidad publicada · 31 días · 08/12/2026» y en la referencia «Rentabilidad publicada · 31 días» de la documentación. Se cambian solo esos cuatro valores, con las lecturas de la API pública y de la página de Spiko del 09/12/2026 (las de la 2026-12-09, sin volver a leer). Lo demás, idéntico; Cartagena 16 y Hausera, idénticas byte a byte y Cartagena 16 la primera.",
+  "lecturas": {
+    "spiko-api-eutbl-yield": {
+      "url": "https://public-api.spiko.io/v0/share-classes/EUTBL/yield",
+      "horaUtc": "2026-12-09T12:39:30Z",
+      "http": 200,
+      "archivo": "../2026-12-09-v2/fuentes/spiko-api-eutbl-yield.txt",
+      "sha256": "b2668332da7c932704271345a070be84de04ebaa2cde77f175978c375983f250"
+    },
+    "spiko-data-eutbl": {
+      "url": "https://data.spiko.io/eutbl/",
+      "horaUtc": "2026-12-09T12:37:48Z",
+      "http": 200,
+      "archivo": "../2026-12-09-v2/fuentes/spiko-data-eutbl.txt",
+      "sha256": "167e12905bc37c4bc16268b4b86e88a2770ef8764ef91762ce01403966cdc40a"
+    },
+    "spiko-api-ustbl-yield": {
+      "url": "https://public-api.spiko.io/v0/share-classes/USTBL/yield",
+      "horaUtc": "2026-12-09T12:39:31Z",
+      "http": 200,
+      "archivo": "../2026-12-09-v2/fuentes/spiko-api-ustbl-yield.txt",
+      "sha256": "04fa9ec36655251954450134d931825ba61ea94af189e9b26b5df9658cfbafc3"
+    },
+    "spiko-data-ustbl": {
+      "url": "https://data.spiko.io/ustbl/",
+      "horaUtc": "2026-12-09T12:37:57Z",
+      "http": 200,
+      "archivo": "../2026-12-09-v2/fuentes/spiko-data-ustbl.txt",
+      "sha256": "a97883f686d1d3363bd3e1cbcff642395ad79f859429f10958992220e5f76ffc"
+    }
+  },
+  "archivos": {
+    "correcciones.json": "6bc9fd03bcd25a8456a62a5da8f7d6f97d8409f99f08210d0a23ff9bb34c6672",
+    "../2026-12-09-v2/fuentes/lecturas-curl.json": "5923f18c2f74795b81786b5f2afdd0dc5ce7fbc0c838ef475640ce925ac06b8a",
+    "../2026-12-09-v2/fuentes/lecturas-releidas.json": "88976a8cade1acd75aaf9626e84208289dd799d1870ce19d94859d2e5adb20fb"
+  },
+  "cambios": [
+    {
+      "slug": "spiko-letras-del-tesoro-euro",
+      "campo": "oferta.metricas[«Rentabilidad publicada · 31 días · 08/12/2026»].valor",
+      "antes": "2,43 %",
+      "ahora": "2,42 %"
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-euro",
+      "campo": "documentacion.referencias[«Rentabilidad publicada · 31 días»].valor",
+      "antes": "2,43 %",
+      "ahora": "2,42 %"
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-dolar",
+      "campo": "oferta.metricas[«Rentabilidad publicada · 31 días · 08/12/2026 · en USD»].valor",
+      "antes": "3,74 %",
+      "ahora": "3,71 %"
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-dolar",
+      "campo": "documentacion.referencias[«Rentabilidad publicada · 31 días»].valor",
+      "antes": "3,74 %",
+      "ahora": "3,71 %"
+    }
+  ],
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": []
+  },
+  "actualizaciones": [],
+  "correcciones": [
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar"
+  ],
+  "retiradas": [],
+  "cambiosRadar": [],
+  "colecciones": {
+    "principales": 31,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-09T13:37:03Z – 2026-12-09T13:37:08Z"
+}
