@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Noticias del sector del 09/12/2026",
+  "nota": "Catálogo 2026-12-09 aplicado",
   "revisionAprobada": {
-    "commit": "de0c4ebc5a76b0c089f90103d221baeafabc246f",
-    "contenidoSha256": "sha256:e05c7b7b2b5294e0f095a2fd4165e31ca024f4b5f4319f5111b8094f57de4e0e",
+    "commit": "f9e3f3cbd8ccb0efdf90c1966dc34b7ed21ce5bb",
+    "contenidoSha256": "sha256:59c32cce7be7e2a7ed4a862d7964bac3aef65f3f987575c5ce81bd846ad32b80",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
