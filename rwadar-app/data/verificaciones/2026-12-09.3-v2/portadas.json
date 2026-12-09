@@ -1,38 +1,52 @@
 {
- "nota": "Portadas de las plataformas nuevas de la entrega 2026-12-09.3. Hoy no se generan fotos: la portada es la escena vectorial propia de RWAdar (la de reserva de las fichas, escenas.mjs), sin texto, en 1024×1024 (portadas.mjs). «foto» guarda el encargo para cuando se genere con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json.",
+ "nota": "Portadas de las plataformas nuevas de la entrega 2026-12-09.3: el 09/12 por la mañana salieron como escena vectorial (no había modelo); por la tarde, por orden de Víctor («que todas las imágenes sean realistas»), se generan con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (1024×1024, mismo estilo realista y sin texto).",
  "portadas": [
   {
    "empresa": "DBS",
    "maestro": "dbs.webp",
-   "escena": {
-    "nombre": "oro",
-    "op": {},
-    "categoria": "Materias primas"
-   },
-   "herramienta": "Escena vectorial propia de RWAdar (motor de las ilustraciones de las fichas; sin foto generada)",
-   "descripcionVisual": "Dibujo isométrico de lingotes de oro sin marca junto a la puerta de una cámara acorazada, por el token de oro físico del banco de Singapur; no es su cámara ni su oro.",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "El río Singapur con casas bajas antiguas en las orillas y las torres de oficinas del centro detrás, por el banco de Singapur; no es su sede.",
    "paginaReferencia": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
    "foto": {
-    "semilla": 1209,
-    "prompt": "stack of plain unmarked gold bars on a steel shelf inside a bank vault, soft even light, no signs or logos, no people"
+    "semilla": 1542,
+    "prompt": "the Singapore River at Boat Quay in the early morning, low old shophouses along the water and modern office towers behind, calm water, plain facades, no signs, no people",
+    "retoque": {
+     "difuminar": [
+      {
+       "puntos": [
+        [
+         636,
+         4
+        ],
+        [
+         708,
+         4
+        ],
+        [
+         708,
+         58
+        ],
+        [
+         636,
+         58
+        ]
+       ],
+       "radio": 14,
+       "motivo": "un rótulo de color en lo alto de una torre, para que no parezca un logotipo"
+      }
+     ]
+    }
    }
   },
   {
    "empresa": "NORVAULT",
    "maestro": "norvault.webp",
-   "escena": {
-    "nombre": "empresa",
-    "op": {
-     "forma": "oficina"
-    },
-    "categoria": "Materias primas"
-   },
-   "herramienta": "Escena vectorial propia de RWAdar (motor de las ilustraciones de las fichas; sin foto generada)",
-   "descripcionVisual": "Dibujo isométrico de un edificio de oficinas sobre una plataforma, por el emisor de Liechtenstein de notas tokenizadas ligadas a arte; no es su sede ni la obra.",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Vaduz, en Liechtenstein, con un castillo en la ladera sobre los tejados y los Alpes detrás, por el emisor de Liechtenstein de notas en token ligadas a arte; no es su sede ni la obra.",
    "paginaReferencia": "https://www.cantra.io/",
    "foto": {
-    "semilla": 1219,
-    "prompt": "an empty museum gallery room with blank canvases on white walls, soft daylight from skylights, no signs or logos, no people"
+    "semilla": 1523,
+    "prompt": "the small town of Vaduz in Liechtenstein with a castle on a wooded hillside above the rooftops and the Alps behind, clear autumn morning, no signs, no people"
    }
   }
  ]
