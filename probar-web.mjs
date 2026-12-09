@@ -3643,7 +3643,7 @@ prueba('privacidad: los avisos de novedades se explican, ya se activan en Perfil
     privacidadLineal.indexOf('<p id="firebase-android">') < privacidadLineal.indexOf('<h2>6 · Correos de servicio</h2>') &&
     privacidadLineal.includes('<a href="#firebase-android">apartado 5</a>') &&
     // 14/11/2026: notificaciones sin cuenta (§6 «Notificaciones sin cuenta»). 21/11/2026: la campana sin cuenta.
-    privacidad.includes('Versión revisada el <time datetime="2026-11-21">21 de noviembre de 2026</time>'));
+    privacidad.includes('Versión revisada el <time datetime="2026-12-09">9 de diciembre de 2026</time>'));
 }
 // Revisión legal del 06/11/2026: lo que ya es cierto con los avisos todavía apagados.
 const seccionAvisos =privacidadLineal.slice(privacidadLineal.indexOf('<h3 id="avisos-novedades">'), privacidadLineal.indexOf('<h2 id="consultas-b2b">'));
@@ -3671,9 +3671,10 @@ prueba('privacidad: baja, retirada, conservación bloqueada y Lettermint (UE, si
   /recibiría tu dirección de correo y el contenido del mensaje, no tu nombre/.test(seccionAvisos) &&
   !/el nombre si existe/.test(privacidadLineal) &&
   /guarda y trata esos datos en la UE\./.test(seccionAvisos) &&
-  privacidadLineal.includes('<li><b>Lettermint</b> (Países Bajos) — solo si se activa en el futuro el envío de avisos por correo; ' +
-    'enviaría esos correos y recibiría tu dirección de correo y el contenido del mensaje necesario para entregarlo, no tu nombre. ' +
-    'Los correos irían sin píxel de apertura ni seguimiento de clics. Lettermint guarda y trata en la UE los datos de los correos, ' +
+  privacidadLineal.includes('<li><b>Lettermint</b> (Países Bajos) — envía los correos de confirmación y de recuperación de la contraseña (apartado 6) y, ' +
+    'solo si se activa en el futuro el envío de avisos por correo, también esos avisos. ' +
+    'Recibe tu dirección de correo y el contenido del mensaje necesario para entregarlo, no tu nombre. ' +
+    'Los correos van sin píxel de apertura ni seguimiento de clics. Lettermint guarda y trata en la UE los datos de los correos, ' +
     'y su contrato de encargo del tratamiento forma parte de sus condiciones. Consulta su ' +
     '<a href="https://lettermint.co/privacy-policy" rel="noopener">política de privacidad</a> y su ' +
     '<a href="https://lettermint.co/dpa" rel="noopener">contrato de encargo</a>.</li>') &&
@@ -3723,7 +3724,7 @@ prueba('privacidad: los datos locales cuentan la vuelta a la lección de 24 hora
   /\n  limpiarVolver\(\);\n/.test(accesoJS));
 // Texto versionado v2 y la información básica (fuera de la versión), en /acceso y en Perfil.
 const TEXTO_AVISOS_V2 = 'Quiero recibir avisos de RWAdar por correo y, si los activo en mi móvil, como notificaciones: fichas nuevas en el radar y novedades de la web y la app. Es opcional: la Academy se desbloquea igual. Puedes darte de baja en Perfil o con el enlace de cada correo; las notificaciones también se quitan en los ajustes del móvil. Más información en ';
-const INFO_DATOS = 'Información básica sobre tus datos. Responsable: el titular de RWAdar (persona física), identificado con nombre, NIF y domicilio en el aviso legal. Datos: tu correo, tu contraseña y, si lo das, tu nombre; con los avisos, además, tu permiso y, si activas las notificaciones, un identificador de entrega de tu móvil. Para qué: tu cuenta, con la que también abres la Academy, y, solo si marcas la casilla de avisos, enviarte esos avisos. Base: el servicio que pides (cuenta) y tu consentimiento (avisos), que puedes retirar cuando quieras sin que afecte a lo anterior. Proveedores: Supabase, Cloudflare y Google; para los avisos, Lettermint y Expo. Algunos tratan datos fuera de la UE con garantías. Derechos: acceso, rectificación, supresión, oposición, limitación y portabilidad, en Perfil o en rwadares@gmail.com; también puedes reclamar ante la AEPD. Más información en ';
+const INFO_DATOS = 'Información básica sobre tus datos. Responsable: el titular de RWAdar (persona física), identificado con nombre, NIF y domicilio en el aviso legal. Datos: tu correo, tu contraseña y, si lo das, tu nombre; con los avisos, además, tu permiso y, si activas las notificaciones, un identificador de entrega de tu móvil. Para qué: tu cuenta, con la que también abres la Academy, y, solo si marcas la casilla de avisos, enviarte esos avisos. Base: el servicio que pides (cuenta) y tu consentimiento (avisos), que puedes retirar cuando quieras sin que afecte a lo anterior. Proveedores: Supabase, Cloudflare, Google y Lettermint; para los avisos, además, Expo. Algunos tratan datos fuera de la UE con garantías. Derechos: acceso, rectificación, supresión, oposición, limitación y portabilidad, en Perfil o en rwadares@gmail.com; también puedes reclamar ante la AEPD. Más información en ';
 // 12/11/2026: el nombre del titular ya no sale en la información básica (petición de Víctor); en la web,
 // «aviso legal» enlaza a sus datos (/privacidad#aviso-legal), que son lo único que lo identifica.
 const INFO_DATOS_HTML = INFO_DATOS.replace(' domicilio en el aviso legal.', ' domicilio en el <a href="/privacidad#aviso-legal">aviso legal</a>.');

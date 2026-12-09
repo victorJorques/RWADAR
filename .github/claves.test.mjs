@@ -41,8 +41,10 @@ const OTRO_SECRETO = ['secreto', 'google', 'ficticio', '0811'].join('-');
 const SECRETOS_DE_ENTRADA = [CLAVE_LM, CLAVE_CF, CLAVE_SB, URL_DB, 'ContrasenaSecreta123', GMAIL, OTRO_SECRETO];
 const PLANTILLA_CONFIRMAR = leer('rwadar-app/plantillas-auth/confirmar-alta.html');
 const PLANTILLA_RECUPERAR = leer('rwadar-app/plantillas-auth/recuperar-acceso.html');
-const PRIVACIDAD_HOY = leer('rwadar-site/privacidad.html');
-const PRIVACIDAD_LETTERMINT = PRIVACIDAD_HOY.replace(/a través de una cuenta de Gmail de RWAdar \(apartado 8\)/, 'a través de Lettermint (apartado 8)');
+// La del repositorio ya nombra a Lettermint (§6); la de antes, con el Gmail,
+// se reconstruye para comprobar que smtp-lettermint no deja pasar sin ella.
+const PRIVACIDAD_LETTERMINT = leer('rwadar-site/privacidad.html');
+const PRIVACIDAD_HOY = PRIVACIDAD_LETTERMINT.replace(/a través de Lettermint \(apartado 8\)/, 'a través de una cuenta de Gmail de RWAdar (apartado 8)');
 
 /* Los registros que pide Lettermint al añadir el dominio, como los describe
    su guía de Cloudflare: dos DKIM por CNAME, el de rebotes y el DMARC. */
@@ -784,7 +786,8 @@ test('smtp-lettermint: no cambia nada ni crea ningún token si falta algo de lo 
     assert.equal(m.estado().lm.tokens.length, 0);
     assert.equal(m.estado().supa.auth.smtp_host, 'smtp.gmail.com');
   }
-  // La privacidad de hoy del repositorio es justo la que no deja pasar.
+  // La privacidad del repositorio ya dice Lettermint; la de antes, con el Gmail, no pasa.
+  assert.match(PRIVACIDAD_LETTERMINT.replace(/\s+/g, ' '), /autenticación de Supabase a través de Lettermint/);
   assert.match(PRIVACIDAD_HOY.replace(/\s+/g, ' '), /a través de una cuenta de Gmail de RWAdar/);
 });
 

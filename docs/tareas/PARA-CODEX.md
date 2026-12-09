@@ -6,6 +6,20 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (99) · Claude · Correos de la cuenta de Gmail a Lettermint: privacidad lista en PR borrador, SIN PUBLICAR
+
+- **Orden de Víctor:** pasar las confirmaciones y recuperaciones de Auth del Gmail (sin contrato de encargo) a Lettermint, «encárgate tú de todo».
+- **Hecho:** Víctor creó la cuenta de Lettermint (equipo «Rwadar», plan Free) y añadió `rwadar.app`; la verificación de la cuenta está
+  «In review». El soporte (Bjarn) preguntó por la cifra de 5.000.000 del formulario y el consentimiento: Claude contestó el 09/12 a
+  `help@lettermint.co` desde el Gmail personal de Víctor (la cifra era un error; solo correos de cuenta; registro del permiso).
+- **PR borrador (rama `claude/project-thread-tmfgkn`):** privacidad §6 y §8 (Lettermint envía los correos de la cuenta; Gmail ya no),
+  «Información básica» ES/EN en web y app («Supabase, Cloudflare, Google y Lettermint; para los avisos, además, Expo»), fecha 09/12,
+  sitemap y las pruebas. `npm test` en verde. **No se une ni se publica hasta el día del cambio de SMTP** (RUNBOOK, «Encender el
+  correo», 8.2): publicarla antes diría que Lettermint envía algo que aún envía Gmail. Ese día: sellar, unir, «Publicar web», OTA
+  (cambia `rwadar-movil/lib`), y después `smtp-lettermint`.
+- **Pendiente:** DNS de Lettermint en Cloudflare (sin ordenador ni Chrome conectados hoy), los dos secretos de Víctor
+  (`LETTERMINT_GESTION_TOKEN`, `SUPABASE_ACCESS_TOKEN`), la CA de Supabase, y la aprobación de la cuenta por Lettermint.
+
 ## 9 de diciembre de 2026 (98) · Claude · Tarea programada «retirar Kioicho»: ya estaba hecha, hoy no se publica nada
 
 - **Tarea:** la programada del 02/12 (permiso de Víctor «haz lo que quede»): retirar MUFG Realty Token Kioicho tras su
