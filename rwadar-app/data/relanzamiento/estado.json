@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Medición de Cartagena 16: origen «catalogo»",
+  "nota": "Cartagena 16: la página normal de oferta lleva a la Ficha clara",
   "revisionAprobada": {
-    "commit": "da6ff252d850d31dcb4f78b938a453d56fc2c32c",
-    "contenidoSha256": "sha256:f6f84f655f1f2f6df633b4d55bd9d21c6b58ed0ea8ebe3866572eb826dfa0362",
+    "commit": "d8e36dc976ed9f3f9201b663d29277fc943085c6",
+    "contenidoSha256": "sha256:3393506b6401f1071ee1f346941684766d08d433faa3744dac8e0d2846d8d604",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

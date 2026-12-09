@@ -420,6 +420,12 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas, sinIngles =
   validarRutasCatalogo(c,paginasPermitidas);
   const fotos = new Map(cargarActivosEditoriales(RAIZ).fichas.map(f=>[f.slug,f]));
   const salidas = new Map();
+  /* 09/12/2026: una oferta con ficha propia (la Ficha clara de Cartagena 16) lleva allí desde su página normal en castellano:
+     esa es la que mide las visitas y los clics a la empresa. Sin JavaScript (un refresco), y la misma lista que
+     FICHAS_PROPIAS de assets/rwadar-20260820.js. */
+  const FICHAS_PROPIAS = new Map([['hausera-cartagena-16','/campanas/cartagena-16/']]);
+  const conFichaPropia = (o,html) => FICHAS_PROPIAS.has(o.slug)
+    ? html.replace('<head><meta charset="utf-8">\n','<head><meta charset="utf-8">\n<meta http-equiv="refresh" content="0;url='+FICHAS_PROPIAS.get(o.slug)+'">\n') : html;
   for (const o of c.ofertas) salidas.set('ofertas/'+o.slug+'.html',paginaOferta(o,c,fotos.get(o.slug)));
   for (const p of c.plataformas) salidas.set('plataformas/'+p.slug+'.html',paginaPlataforma(p,c));
   for (const f of c.fuera) {
@@ -447,6 +453,8 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas, sinIngles =
     for (const [nombre,html] of en.espanol) salidas.set(nombre,html);
     for (const [nombre,html] of en.paginas) salidas.set(nombre,html);
   }
+  // Solo la página en castellano: la Ficha clara no está traducida y la versión en inglés se queda como está.
+  for (const o of c.ofertas) { const n='ofertas/'+o.slug+'.html'; salidas.set(n,conFichaPropia(o,salidas.get(n))); }
   salidas.set(COMPARTIDO,fs.readFileSync(path.join(RAIZ,'rwadar-movil/lib/ficha-editorial.js'),'utf8'));
   const originales=fs.readFileSync(path.join(SITIO,'sitemap.xml'),'utf8').replace(/\s*<!--fichas:ini-->[\s\S]*?<!--fichas:fin-->/,'');
   const urls=[...salidas.keys()].filter(n=>n.endsWith('.html')).map(n=>'<url><loc>'+ORIGEN+'/'+n.slice(0,-5).replace(/(^|\/)index$/,'$1')+'</loc><lastmod>'+c.revision+'</lastmod></url>').join('\n');
