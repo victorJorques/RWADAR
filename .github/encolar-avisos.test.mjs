@@ -3,7 +3,8 @@
 // Uso: node --test .github/encolar-avisos.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { comprobarAviso, turnosPrevistos, turnosDeHoy, turnosDeManana, turnoDe, diaEspana, enEspana, fraseTurno, HORAS_AVISO } from '../rwadar-app/encolar-avisos.mjs';
+import { comprobarAviso, turnosPrevistos, turnosDeHoy, turnoDe, diaEspana, enEspana, fraseTurno, HORAS_AVISO } from '../rwadar-app/encolar-avisos.mjs';
+import * as encolar from '../rwadar-app/encolar-avisos.mjs';
 
 const bueno = { titulo: 'Hay un token de Tesla que no te hace dueño de nada. ¿Sabías cuál?', texto: 'Te lo contamos en la app.',
   enlace: 'https://rwadar.pages.dev/' };
@@ -40,25 +41,24 @@ test('los turnos se calculan con la hora de España, en invierno y en verano', (
   assert.equal(enEspana(new Date('2026-12-08T21:00:00Z')), 'mar 08/12 a las 22 h');
 });
 
-// Víctor, 08/12/2026: «si los de ayer se pasaron, pues ya están pasados… empieza a partir de hoy».
-test('cada día empieza con lo de ese día: hoy, mañana a las 10 y a las 12, o no sale', () => {
+// Víctor, 09/12/2026: «desde que te doy el informe hasta las 10 de la noche tienen que salir todas las noticias
+// cada 2 horas… Después de las 10 no tiene que quedar ni una».
+test('el día se cierra a las 22 h: lo que no cabe hoy no sale (ni mañana)', () => {
   const ahora = '2026-12-08T13:30:00Z'; // 14:30 en España; quedan hoy 16, 18, 20 y 22
   assert.deepEqual(turnosDeHoy(ahora).map((d) => enEspana(d)), [16, 18, 20, 22].map((h) => `mar 08/12 a las ${h} h`));
-  assert.deepEqual(turnosDeManana(ahora).map((d) => enEspana(d)), ['mié 09/12 a las 10 h', 'mié 09/12 a las 12 h']);
-  assert.equal(turnoDe(ahora, 4).sale.toISOString(), '2026-12-08T21:00:00.000Z');
-  assert.deepEqual(turnoDe(ahora, 5), { sale: new Date('2026-12-09T09:00:00Z'), cuando: 'manana' });
-  assert.equal(turnoDe(ahora, 6).cuando, 'manana');
-  assert.deepEqual(turnoDe(ahora, 7), { sale: null, cuando: null }); // el 7.º ya no saldría
+  assert.equal(turnoDe(ahora, 4).sale.toISOString(), '2026-12-08T21:00:00.000Z'); // el último, a las 22 h
+  assert.deepEqual(turnoDe(ahora, 5), { sale: null, cuando: null }); // el 5.º ya no saldría: ni mañana a las 10
   assert.match(fraseTurno(ahora, 1), /mar 08\/12 a las 16 h \(hora de España\)/);
-  assert.match(fraseTurno(ahora, 5), /no cabe hoy: saldría el mié 09\/12 a las 10 h/);
-  assert.match(fraseTurno(ahora, 7), /NO saldría/);
+  assert.match(fraseTurno(ahora, 5), /NO saldría\. Agrúpalo con otro\./);
+  assert.equal(encolar.turnosDeManana, undefined, 'ya no hay turnos de «lo que quedó de ayer»');
+  assert.equal(encolar.HORAS_DE_AYER, undefined);
   // De madrugada (00:30 en España, 23:30 UTC del día anterior) caben los 7 del día.
   assert.equal(turnosDeHoy('2026-12-08T23:30:00Z').length, 7);
   assert.equal(diaEspana('2026-12-08T23:30:00Z'), '2026-12-09');
-  // Después del último turno (22:30 en España) hoy no cabe nada: solo mañana a las 10 y a las 12.
+  // Después del último turno (22:30 en España) hoy no cabe nada, y nada pasa a mañana.
   assert.equal(turnosDeHoy('2026-12-08T21:30:00Z').length, 0);
-  assert.equal(enEspana(turnoDe('2026-12-08T21:30:00Z', 2).sale), 'mié 09/12 a las 12 h');
-  assert.equal(turnoDe('2026-12-08T21:30:00Z', 3).sale, null);
+  assert.equal(turnoDe('2026-12-08T21:30:00Z', 1).sale, null);
   // En verano igual (España = UTC+2): a las 15:30 de España quedan 16, 18, 20 y 22.
   assert.equal(turnosDeHoy('2027-07-01T13:30:00Z').length, 4);
+  assert.equal(turnoDe('2027-07-01T13:30:00Z', 5).sale, null);
 });

@@ -37,10 +37,11 @@ Lo de `docs/archive/` es histórico y no describe el estado vigente.
   ofertas, cada noticia que lo merezca…) y se encolan
   (`node rwadar-app/encolar-avisos.mjs avisos.json`); el reloj de la base
   (migración 44, `rwadar-cola-avisos`) publica uno a las 10, 12, 14, 16, 18, 20
-  y 22 h de España (desde el 08/12/2026: «la última del día, a las 10 de la noche») (7 al día). Cada día empieza con lo de ese día (Víctor, 08/12/2026: «si los de ayer se pasaron, pues ya están
-  pasados… empieza a partir de hoy»): primero los avisos encolados hoy (día de España); lo que no quepa solo sale
-  mañana a las 10 y a las 12 si aún no hay avisos nuevos, y después ya no sale. Se encolan como mucho los turnos que
-  quedan hoy más dos. Para retirar avisos que esperan: `accion: vaciar-cola` con el `id` del último.
+  y 22 h de España (desde el 08/12/2026: «la última del día, a las 10 de la noche») (7 al día). El día se cierra a las 22 h (Víctor, 09/12/2026: «desde que te doy el informe hasta las 10 de la noche tienen
+  que salir todas las noticias cada 2 horas y tú agrúpatelo como quieras. Después de las 10 no tiene que quedar ni
+  una»): solo salen los avisos encolados hoy (día de España); a las 22 h sale el último y la base retira lo que
+  quede; nada pasa al día siguiente. Todo el documento se reparte en los turnos que quedan hoy, agrupando varias
+  noticias en un aviso si no caben. Para retirar avisos que esperan: `accion: vaciar-cola` con el `id` del último.
   `anunciar` (al momento) queda para lo que no puede esperar. Del documento de la mañana que pasa Víctor (el
   paquete de ChatGPT) salen avisos separados: cada noticia, cada oferta que cambia, las plataformas y el gráfico
   (Víctor, 07/12/2026), repartidos para que RWAdar se note activo todo el día (Víctor, 08/12/2026). **Noticias nuevas del sector (Víctor, 21/11/2026: «Sii vale»):**

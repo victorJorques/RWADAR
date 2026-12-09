@@ -22,8 +22,11 @@
  * seguidas perdería avisos). El reloj de la base (migración 44) los publica
  * uno cada 2 horas: a las 10, 12, 14, 16, 18, 20 y 22 h de España.
  *
- * Cada día empieza con lo de ese día: no encola avisos que no vayan a salir
- * (más de los turnos que quedan hoy más los dos de mañana a las 10 y a las 12).
+ * El día se cierra a las 22 h (Víctor, 09/12/2026: «desde que te doy el
+ * informe hasta las 10 de la noche tienen que salir todas las noticias cada 2
+ * horas y tú agrúpatelo como quieras. Después de las 10 no tiene que quedar
+ * ni una»): no encola más avisos que turnos quedan HOY. Si hay más cosas que
+ * turnos, se agrupan (varias noticias en un aviso) antes de llamar a esto.
  */
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -62,13 +65,10 @@ export function comprobarAviso(a, i = 0) {
  * España (migración 44). Aquí se calcula igual, para decir de antemano a qué
  * hora sale cada aviso y no encolar ninguno que no vaya a salir.
  *
- * Cada día empieza con lo de ese día (Víctor, 08/12/2026: «si los de ayer se
- * pasaron, pues ya están pasados… empieza a partir de hoy»): un aviso sale en
- * los turnos que quedan HOY; lo que no quepa solo puede salir mañana a las 10
- * y a las 12, y solo si para entonces no hay avisos nuevos esperando. Lo
- * demás no saldría nunca: no se encola. */
+ * Cada aviso sale en los turnos que quedan HOY. A las 22 h, después del
+ * último, la base retira lo que quede, y lo que entró otro día no sale nunca
+ * (Víctor, 09/12/2026: «que no se mantengan las noticias pasadas»). */
 export const HORAS_AVISO = Object.freeze([10, 12, 14, 16, 18, 20, 22]);
-export const HORAS_DE_AYER = Object.freeze([10, 12]);
 const PARTES_ES = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hourCycle: 'h23',
   weekday: 'short', year: 'numeric', day: '2-digit', month: '2-digit', hour: '2-digit' });
 const DIAS = { Mon: 'lun', Tue: 'mar', Wed: 'mié', Thu: 'jue', Fri: 'vie', Sat: 'sáb', Sun: 'dom' };
@@ -94,33 +94,21 @@ export function turnosPrevistos(ahora, cuantos) {
   }
   return turnos;
 }
-// Los turnos que quedan hoy (día de España) y los dos de mañana por la mañana
-// en los que aún puede salir lo que no cupo hoy.
+// Los turnos que quedan hoy (día de España); el último, a las 22 h.
 export function turnosDeHoy(ahora) {
   const hoy = diaEspana(ahora);
   return turnosPrevistos(ahora, HORAS_AVISO.length).filter((t) => diaEspana(t) === hoy);
 }
-export function turnosDeManana(ahora) {
-  const hoy = diaEspana(ahora);
-  const proximos = turnosPrevistos(ahora, HORAS_AVISO.length * 2).filter((t) => diaEspana(t) !== hoy);
-  const manana = diaEspana(proximos[0]);
-  return proximos.filter((t) => diaEspana(t) === manana && HORAS_DE_AYER.includes(horaEspana(t)));
-}
 // El aviso que ocupa el `puesto` (1 = el primero) entre los de hoy que esperan:
-// cuándo sale. `sale: null` = no saldría (ni hoy ni mañana por la mañana).
+// cuándo sale. `sale: null` = no saldría (no quedan turnos hoy).
 export function turnoDe(ahora, puesto) {
   const hoy = turnosDeHoy(ahora);
-  if (puesto <= hoy.length) return { sale: hoy[puesto - 1], cuando: 'hoy' };
-  const manana = turnosDeManana(ahora);
-  const resto = puesto - hoy.length;
-  return resto <= manana.length ? { sale: manana[resto - 1], cuando: 'manana' } : { sale: null, cuando: null };
+  return puesto <= hoy.length ? { sale: hoy[puesto - 1], cuando: 'hoy' } : { sale: null, cuando: null };
 }
 export function fraseTurno(ahora, puesto) {
-  const { sale, cuando } = turnoDe(ahora, puesto);
-  if (!sale) return `OJO: es el ${puesto}.º de hoy y ya no quedan turnos (hoy quedan ${turnosDeHoy(ahora).length} y mañana solo las 10 y las 12 h): NO saldría.`;
-  return cuando === 'hoy'
-    ? `le toca el ${enEspana(sale)} (hora de España), si no se salta ningún turno`
-    : `no cabe hoy: saldría el ${enEspana(sale)} (hora de España), solo si para entonces no hay avisos nuevos esperando`;
+  const { sale } = turnoDe(ahora, puesto);
+  if (!sale) return `OJO: es el ${puesto}.º de hoy y hoy solo quedan ${turnosDeHoy(ahora).length} turno(s) (el último, a las 22 h): NO saldría. Agrúpalo con otro.`;
+  return `le toca el ${enEspana(sale)} (hora de España), si no se salta ningún turno`;
 }
 
 const gh = (args) => execFileSync('gh', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] });
@@ -187,11 +175,11 @@ async function main() {
   avisos.forEach((a, i) => console.log(`${i + 1}. ${a.titulo.trim()}\n   ${fraseTurno(ahora, yaEnCola + i + 1)}`));
   const sinTurno = avisos.filter((_, i) => !turnoDe(ahora, yaEnCola + i + 1).sale).length;
   if (ensayo) {
-    console.log(`Ensayo: ${avisos.length} aviso(s) correctos${sinTurno ? `, pero ${sinTurno} no saldría(n): quítalos o déjalos para mañana` : ''}. No se ha lanzado nada.`);
+    console.log(`Ensayo: ${avisos.length} aviso(s) correctos${sinTurno ? `, pero ${sinTurno} no saldría(n): agrúpalos hasta que quepan en los turnos de hoy` : ''}. No se ha lanzado nada.`);
     return;
   }
   if (sinTurno) {
-    throw new Error(`${sinTurno} aviso(s) no saldrían: cada día empieza con lo de ese día. No se ha encolado nada: deja los ${avisos.length - sinTurno} mejores y guarda el resto para mañana.`);
+    throw new Error(`${sinTurno} aviso(s) no saldrían: hoy quedan ${turnosDeHoy(ahora).length - yaEnCola} turno(s) libres y a las 22 h se retira lo que quede. No se ha encolado nada: agrupa (varias noticias en un aviso) hasta tener ${avisos.length - sinTurno} o menos.`);
   }
   let hechos = 0;
   let puesto = null;
@@ -201,7 +189,7 @@ async function main() {
     puesto = await encolarUno(a, i);
     hechos += 1;
   }
-  console.log(`${hechos} aviso(s) en la cola. Salen uno cada 2 horas: a las 10, 12, 14, 16, 18, 20 y 22 h (España).`);
+  console.log(`${hechos} aviso(s) en la cola. Salen uno cada 2 horas: a las 10, 12, 14, 16, 18, 20 y 22 h (España); el de las 22 h es el último del día.`);
   if (hechos < avisos.length) {
     console.error(`OJO: ${avisos.length - hechos} aviso(s) NO se han encolado porque ya no quedaban turnos (la cola de hoy iba más llena):`);
     avisos.slice(hechos).forEach((a) => console.error(`  · ${a.titulo.trim()}`));

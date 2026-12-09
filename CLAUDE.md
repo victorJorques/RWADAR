@@ -46,14 +46,16 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
   (migración 44, reloj `rwadar-cola-avisos` de Supabase) publica el más
   antiguo a las **10, 12, 14, 16, 18, 20 y 22 h de España** (Víctor, 08/12/2026:
   «Última noticia del día que se lanza a las 10… de la noche»): 7 al día.
-  **Cada día empieza con lo de ese día** (Víctor, 08/12/2026: «si los de ayer
-  se pasaron, pues ya están pasados… quita los de la cola y empieza a partir de
-  hoy»): salen primero los avisos encolados hoy (día de España); lo que no
-  quepa solo puede salir mañana a las 10 y a las 12, y solo si aún no hay
-  avisos nuevos; después ya no sale. Por eso se encolan como mucho los turnos
-  que quedan hoy más dos (`encolar-avisos.mjs` no deja pasar de ahí: se eligen
-  los mejores) y los dos últimos de la lista deben seguir valiendo mañana. Para
-  quitar avisos que esperan: «Avisar novedad» con `accion: vaciar-cola` y el
+  **El día se cierra a las 22 h** (Víctor, 09/12/2026: «desde que te doy el
+  informe hasta las 10 de la noche tienen que salir todas las noticias cada 2
+  horas y tú agrúpatelo como quieras. Después de las 10 no tiene que quedar ni
+  una»; «que no se mantengan las noticias pasadas»): solo salen los avisos
+  encolados hoy (día de España); a las 22 h sale el último y la base retira lo
+  que quede, y nada pasa al día siguiente. Por eso, desde que llega el documento
+  hasta las 22 h, **todo lo del documento se reparte en los turnos que quedan
+  hoy**: si hay más cosas que turnos, se agrupan (varias noticias en un aviso,
+  con gancho) hasta que quepan. `encolar-avisos.mjs` no encola más avisos que
+  turnos quedan hoy. Para quitar avisos que esperan: «Avisar novedad» con `accion: vaciar-cola` y el
   `id` del último que se retira. Si salió otro aviso hace menos de 1 h 55 min,
   ese turno se salta.
   `accion: anunciar` (al momento) solo para lo que no puede esperar.
