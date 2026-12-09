@@ -1607,8 +1607,8 @@ const correSoltar = async (ahora) => {
   await entraEl(a(9));
 
   const pares = [];
-  for (const h of [8, 9, 11, 13, 21, 23, 0]) pares.push(await correSoltar(a(h)));
-  paso('fuera de las 10, 12, 14, 16, 18, 20 y 22 h de España no sale nada (ni a las 8, 9, 11, 13, 21, 23 o 0 h)',
+  for (const h of [8, 9, 11, 13, 21, 0]) pares.push(await correSoltar(a(h)));
+  paso('fuera de las 10, 12, 14, 16, 18, 20 y 22 h de España no sale nada (ni a las 8, 9, 11, 13, 21 o 0 h)',
     pares.every((x) => !x.e && /No es hora de aviso/.test(x.r)) && (await publicados()).length === 0);
   const s1 = await correSoltar(a(10));
   paso('a las 10:00, con el último aviso de hace días, sale el más antiguo de la cola (y solo uno)',
@@ -1623,32 +1623,41 @@ const correSoltar = async (ahora) => {
   const s3 = await correSoltar(a(14));
   paso('a las 14:00, 2 h después del último, sale el segundo, en orden de entrada',
     !s3.e && isDeepStrictEqual(await publicados(), [textos[0][0], textos[1][0]]));
+  // El día se cierra a las 22 h (Víctor, 09/12/2026: «A las 10 de la noche que sea lo último… Después de las 10 no
+  // tiene que quedar ni una»): sale el siguiente y lo que queda de hoy se retira (no se borra).
+  for (const t of ['Cuarto del día', 'Quinto del día']) await correAnunciar({ accion: 'encolar', titulo: t, texto: 'Míralo en RWAdar.' });
   await sesion(db);
-  await fijarUltimo(a(14));
-  // El tercero no cupo: es «lo que quedó de ayer» al día siguiente.
+  await entraEl(a(9));
+  await fijarUltimo(a(20));
+  const s22 = await correSoltar(a(22));
+  await sesion(db);
+  const retirados = await filas(db, "select titulo, estado, clave from rwadar_novedades.anuncios where titulo in ('Cuarto del día', 'Quinto del día') order by id");
+  paso('a las 22:00 sale el último del día y lo que queda de hoy se retira de la cola (sigue guardado y retenido)',
+    !s22.e && /publicado desde la cola\. Retirados de la cola: 2/.test(s22.r)
+    && (await publicados()).at(-1) === textos[2][0] && (await publicados()).length === 3
+    && retirados.length === 2 && retirados.every((x) => x.estado === 'retenido' && /^descartado:\d+:cola:novedad:/.test(x.clave)));
+  // Al día siguiente no sale nada del anterior, aunque el reloj se hubiera saltado las 22 h.
   const otro = new Date(a(12).getTime() + 24 * 3600 * 1000);
-  const b = (hora) => enMadrid(otro, hora);
-  const s4 = await correSoltar(b(14));
-  paso('lo que quedó de ayer ya no sale desde las 14 h (Víctor, 08/12/2026: «si los de ayer se pasaron, ya están pasados»)',
-    !s4.e && /cola está vacía/.test(s4.r) && (await publicados()).length === 2);
+  const b = (hora, minutos = 0) => enMadrid(otro, hora, minutos);
+  const viejo = await correAnunciar({ accion: 'encolar', titulo: 'Del día anterior', texto: 'Míralo en RWAdar.' });
   const delDia = await correAnunciar({ accion: 'encolar', titulo: 'Lo nuevo del día siguiente', texto: 'Míralo en RWAdar.' });
   await sesion(db);
+  await entraEl(a(20), "titulo = 'Del día anterior'");
   await entraEl(b(9), "titulo = 'Lo nuevo del día siguiente'");
-  const s4a = await correSoltar(b(10));
-  paso('una cola atrasada no retrasa lo de hoy: a las 10:00 sale primero el aviso del día, no el que quedó de ayer',
-    !delDia.e && !s4a.e && (await publicados()).at(-1) === 'Lo nuevo del día siguiente' && (await publicados()).length === 3);
+  await fijarUltimo(a(22));
+  const s4 = await correSoltar(b(10));
   await sesion(db);
-  await fijarUltimo(b(10));
-  const s4b = await correSoltar(b(12));
-  paso('sin nada de hoy esperando, a las 12:00 sale lo que quedó de ayer (solo a las 10 y a las 12)',
-    !s4b.e && /quedó de ayer/.test(s4b.r) && (await publicados()).includes(textos[2][0]) && (await publicados()).length === 4);
-  const viejo = await correAnunciar({ accion: 'encolar', titulo: 'Aviso de anteayer', texto: 'Míralo en RWAdar.' });
+  const deAyer = await una(db, "select estado, clave from rwadar_novedades.anuncios where titulo = 'Del día anterior'");
+  paso('al día siguiente, a las 10:00, sale lo del día y lo de ayer se retira: nunca sale (Víctor: «que no se mantengan las noticias pasadas»)',
+    !viejo.e && !delDia.e && !s4.e && /publicado desde la cola\. Retirados de la cola: 1/.test(s4.r)
+    && (await publicados()).at(-1) === 'Lo nuevo del día siguiente' && (await publicados()).length === 4
+    && deAyer.estado === 'retenido' && /^descartado:\d+:cola:/.test(deAyer.clave));
+  const tarde = await correAnunciar({ accion: 'encolar', titulo: 'Llega después de las 22', texto: 'Míralo en RWAdar.' });
   await sesion(db);
-  await entraEl(new Date(a(20).getTime() - 24 * 3600 * 1000), "titulo = 'Aviso de anteayer'");
-  await fijarUltimo(a(14));
-  const s4c = await correSoltar(b(10));
-  paso('un aviso de anteayer no sale nunca (sigue retenido)',
-    !viejo.e && !s4c.e && /cola está vacía/.test(s4c.r) && (await publicados()).length === 4);
+  await entraEl(b(22, 30), "titulo = 'Llega después de las 22'");
+  const s4b = await correSoltar(b(23));
+  paso('lo que entra después de las 22 h no espera al día siguiente: a las 23:00 se retira',
+    !tarde.e && !s4b.e && /No es hora de aviso.*Retirados de la cola: 1/.test(s4b.r) && (await publicados()).length === 4);
   await sesion(db);
   paso('los retenidos de ofertas no son de la cola: siguen retenidos',
     (await una(db, "select estado from rwadar_novedades.anuncios where clave = 'ofertas:prueba-no-cola'")).estado === 'retenido');
@@ -1670,6 +1679,14 @@ const correSoltar = async (ahora) => {
     && !s4d.e && (await publicados()).at(-1) === 'Aviso de hoy');
   const otraVez = await correAnunciar({ accion: 'encolar', titulo: 'Aviso de ayer uno', texto: 'Míralo en RWAdar.' });
   paso('un aviso retirado se puede volver a encolar', !otraVez.e);
+  await sesion(db);
+  const idOtraVez = Number((await una(db, "select id from rwadar_novedades.anuncios where titulo = 'Aviso de ayer uno' and clave like 'cola:%'")).id);
+  const vaciarOtraVez = await correAnunciar({ accion: 'vaciar-cola', id: String(idOtraVez) });
+  await sesion(db);
+  const dosVeces = await filas(db, "select clave from rwadar_novedades.anuncios where titulo = 'Aviso de ayer uno' order by id");
+  paso('retirar dos veces el mismo aviso no choca: cada retirada lleva su id (descartado:<id>:cola:…)',
+    !vaciarOtraVez.e && dosVeces.length === 2 && dosVeces.every((x) => /^descartado:\d+:cola:/.test(x.clave))
+    && dosVeces[0].clave !== dosVeces[1].clave);
   await sesion(db);
   await db.exec("delete from rwadar_novedades.anuncios where titulo like 'Aviso de %'");
   const s5 = await correSoltar(a(22));

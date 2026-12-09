@@ -14,14 +14,15 @@
 -- día salían a las 9, 11, 13, 15, 17, 19 y 21), si:
 --   · el último anuncio publicado (de cualquier tipo) salió hace 1 h 55 min
 --     o más (un aviso urgente con `anunciar` corre el turno al siguiente);
---   · el aviso es DE HOY (entró en la cola hoy, día de España). Cada día
---     empieza con lo de ese día (Víctor, 08/12/2026: «si los de ayer se
---     pasaron, pues ya están pasados… empieza a partir de hoy»): una cola
---     atrasada ya no retrasa las noticias del día. Lo que no cupo ayer solo
---     puede salir a las 10 y a las 12, y solo mientras no haya nada de hoy
---     esperando; desde las 14 h, lo de ayer ya no sale (se queda retenido).
---     Hasta el 08/12 valía cualquier aviso con menos de 48 h y la cola llegó
---     a ir con día y medio de retraso.
+--   · el aviso es DE HOY (entró en la cola hoy, día de España).
+-- Cada día se cierra a las 22 h (Víctor, 09/12/2026: «A las 10 de la noche
+-- que sea lo último y ya que se haya dicho todo… Después de las 10 no tiene
+-- que quedar ni una»; «que no se mantengan las noticias pasadas»): en el
+-- turno de las 22 h, después de soltar el último, lo que quede de hoy se
+-- retira de la cola, y en cualquier llamada se retira lo que entró otro día.
+-- Retirar no borra: la clave pasa a `descartado:<id>:cola:…`, como «vaciar-cola».
+-- Hasta el 09/12, lo que no cabía salía al día siguiente a las 10 y a las
+-- 12 (y hasta el 08/12 valía cualquier aviso con menos de 48 h).
 -- Publicar es lo mismo que «publicar-retenido» (publicar_anuncio): la app
 -- lo ve al momento y el push, la web y el correo salen con procesar(), el
 -- reloj de envío de la 30 (cada 5 min). Los retenidos de ofertas
@@ -65,53 +66,61 @@ declare
   v_hoy date := (v_ahora at time zone 'Europe/Madrid')::date;
   v_ultimo timestamptz;
   v_id bigint;
+  v_pasados integer := 0;
+  v_resto integer := 0;
+  v_hecho text;
 begin
   -- Dos llamadas a la vez no sueltan dos avisos.
   perform pg_advisory_xact_lock(hashtext('rwadar-cola-avisos'));
 
-  if v_hora not in (10, 12, 14, 16, 18, 20, 22) then
-    return format('No es hora de aviso (%s h en España): salen a las 10, 12, 14, 16, 18, 20 y 22.', v_hora);
-  end if;
-
-  select max(a.publicado_el) into v_ultimo
-    from rwadar_novedades.anuncios a
-   where a.estado = 'publicado';
-  if v_ultimo is not null and v_ultimo > v_ahora - interval '115 minutes' then
-    return format('El último aviso salió a las %s: este turno se salta.',
-                  to_char(v_ultimo at time zone 'Europe/Madrid', 'HH24:MI'));
-  end if;
-
-  -- Primero lo de hoy (día de España), en el orden en que entró.
-  select a.id into v_id
-    from rwadar_novedades.anuncios a
+  -- Lo que entró en la cola otro día (día de España) ya no sale nunca.
+  update rwadar_novedades.anuncios a
+     set clave = 'descartado:' || a.id || ':' || a.clave
    where a.estado = 'retenido' and a.clave like 'cola:%'
-     and a.tipo in ('novedad', 'actualizacion')
-     and (a.creado_el at time zone 'Europe/Madrid')::date = v_hoy
-   order by a.creado_el, a.id
-   limit 1
-   for update skip locked;
-  if v_id is not null then
-    perform rwadar_novedades.publicar_anuncio(v_id);
-    return format('Anuncio %s publicado desde la cola.', v_id);
-  end if;
+     and (a.creado_el at time zone 'Europe/Madrid')::date < v_hoy;
+  get diagnostics v_pasados = row_count;
 
-  -- Sin nada de hoy: a las 10 y a las 12 sale lo que no cupo ayer. Después,
-  -- lo de ayer ya está pasado.
-  if v_hora in (10, 12) then
-    select a.id into v_id
+  if v_hora not in (10, 12, 14, 16, 18, 20, 22) then
+    v_hecho := format('No es hora de aviso (%s h en España): salen a las 10, 12, 14, 16, 18, 20 y 22.', v_hora);
+  else
+    select max(a.publicado_el) into v_ultimo
       from rwadar_novedades.anuncios a
-     where a.estado = 'retenido' and a.clave like 'cola:%'
-       and a.tipo in ('novedad', 'actualizacion')
-       and (a.creado_el at time zone 'Europe/Madrid')::date = v_hoy - 1
-     order by a.creado_el, a.id
-     limit 1
-     for update skip locked;
-    if v_id is not null then
-      perform rwadar_novedades.publicar_anuncio(v_id);
-      return format('Anuncio %s publicado desde la cola (quedó de ayer).', v_id);
+     where a.estado = 'publicado';
+    if v_ultimo is not null and v_ultimo > v_ahora - interval '115 minutes' then
+      v_hecho := format('El último aviso salió a las %s: este turno se salta.',
+                        to_char(v_ultimo at time zone 'Europe/Madrid', 'HH24:MI'));
+    else
+      -- Lo de hoy (día de España), en el orden en que entró.
+      select a.id into v_id
+        from rwadar_novedades.anuncios a
+       where a.estado = 'retenido' and a.clave like 'cola:%'
+         and a.tipo in ('novedad', 'actualizacion')
+         and (a.creado_el at time zone 'Europe/Madrid')::date = v_hoy
+       order by a.creado_el, a.id
+       limit 1
+       for update skip locked;
+      if v_id is not null then
+        perform rwadar_novedades.publicar_anuncio(v_id);
+        v_hecho := format('Anuncio %s publicado desde la cola.', v_id);
+      else
+        v_hecho := 'La cola está vacía.';
+      end if;
     end if;
   end if;
-  return 'La cola está vacía.';
+
+  -- Las 22 h son el último turno: lo que quede de hoy ya no sale.
+  if v_hora >= 22 then
+    update rwadar_novedades.anuncios a
+       set clave = 'descartado:' || a.id || ':' || a.clave
+     where a.estado = 'retenido' and a.clave like 'cola:%'
+       and (a.creado_el at time zone 'Europe/Madrid')::date = v_hoy;
+    get diagnostics v_resto = row_count;
+  end if;
+  if v_pasados + v_resto > 0 then
+    v_hecho := v_hecho || format(' Retirados de la cola: %s (el día se cierra a las 22 h; lo que no sale ese día ya no sale).',
+                                 v_pasados + v_resto);
+  end if;
+  return v_hecho;
 end
 $funcion$;
 

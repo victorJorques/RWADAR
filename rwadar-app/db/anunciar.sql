@@ -93,7 +93,7 @@ begin
     end if;
     -- «Por salir» = los de hoy (día de España) que esperan, este incluido:
     -- es su puesto en la cola del día (encolar-avisos.mjs lo lee).
-    raise notice 'Anuncio % en la cola (% por salir). Sale a las 10, 12, 14, 16, 18, 20 o 22 h (uno cada 2 horas).', v_id,
+    raise notice 'Anuncio % en la cola (% por salir). Sale a las 10, 12, 14, 16, 18, 20 o 22 h (uno cada 2 horas); lo que no salga hoy se retira a las 22 h.', v_id,
       (select count(*) from rwadar_novedades.anuncios a
         where a.estado = 'retenido' and a.clave like 'cola:%'
           and (a.creado_el at time zone 'Europe/Madrid')::date
@@ -111,12 +111,14 @@ begin
     -- Retira de la cola los avisos que esperan, hasta ese id incluido (Víctor,
     -- 08/12/2026: «si los de ayer se pasaron, pues ya están pasados… quita
     -- los de la cola y empieza a partir de hoy»). No se borra nada: siguen
-    -- guardados y retenidos, con la clave marcada, y el reloj ya no los ve.
+    -- guardados y retenidos, con la clave marcada (descartado:<id>:cola:…, el
+    -- id para que retirar dos veces el mismo aviso no choque), y el reloj ya
+    -- no los ve.
     if e.id is null or e.id !~ '^[1-9][0-9]{0,17}$' then
       raise exception using errcode = '22023', message = 'id de anuncio no válido';
     end if;
     update rwadar_novedades.anuncios a
-       set clave = 'descartado:' || a.clave
+       set clave = 'descartado:' || a.id || ':' || a.clave
      where a.estado = 'retenido' and a.clave like 'cola:%' and a.id <= e.id::bigint;
     get diagnostics v_n = row_count;
     raise notice '% aviso(s) retirado(s) de la cola (hasta el %). Quedan % por salir.', v_n, e.id,

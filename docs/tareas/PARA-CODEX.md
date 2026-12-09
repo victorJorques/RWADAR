@@ -6,6 +6,27 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (100) · Claude · La cola de avisos cierra el día a las 22 h: nada pasa al día siguiente
+
+- **Orden de Víctor (09/12):** «desde que te doy el informe hasta las 10 de la noche tienen que salir todas las
+  noticias cada 2 horas y tú agrúpatelo como quieras. Después de las 10 no tiene que quedar ni una»; «que no se
+  mantengan las noticias pasadas».
+- **Reloj de la base (migración 44, las dos copias):** `rwadar_cola.soltar()` solo suelta avisos encolados **hoy** (día
+  de España). En cada llamada retira lo que entró otro día; en el turno de las 22 h, después de soltar el último,
+  retira lo que quede de hoy. Retirar no borra: la clave pasa a `descartado:<id>:cola:…` (con el id, para que retirar
+  dos veces el mismo no choque con la clave única y no pare el reloj). Fuera: «lo de ayer a las 10 y a las 12» y las 48 h.
+- **`anunciar.sql`:** `vaciar-cola` usa la misma clave con id; el aviso de `encolar` dice que lo que no salga hoy se
+  retira a las 22 h. **`encolar-avisos.mjs`:** ya no cuenta «turnos de mañana»: no encola más avisos que turnos quedan
+  hoy y, si no caben, pide agruparlos. **Verificador 44:** falla si queda `v_hoy - 1` o `48 hours`, o si falta el
+  cierre de las 22 h; lista además los que esperan de otros días (debe ser 0).
+- **Pruebas:** `probar-avisos-registrados.mjs` 296/296 (nuevas: a las 22 h sale el último y se retiran 2; al día
+  siguiente a las 10 sale lo nuevo y se retira lo de ayer; lo que llega a las 23 h se retira; retirar dos veces no
+  choca); `npm run test:db` entero en verde; `.github/*.test.mjs` 146/146.
+- **Normas:** CLAUDE.md, AGENTS.md, SKILL de investigación, `rwadar-app/LEEME.md` e INTERNO cambiados a la regla
+  nueva: todo el documento del día se reparte en los turnos que quedan hasta las 22 h, agrupando si no cabe.
+- **Para aplicarlo en la base:** «Avisos a registrados (base)» (`avisos-base.yml`): `ensayo-44`, `aplicar-44`
+  (confirmación `AVISOS`) y `verificar-44`.
+
 ## 9 de diciembre de 2026 (99) · Claude · RWA-03: la preventa de Cartagena 16 sin agotamiento seguro (sustituye al PR #301)
 
 - **Qué:** en el calendario de la Ficha clara, la preventa decía «Si esperas al 23/12, no podrás participar porque ya
