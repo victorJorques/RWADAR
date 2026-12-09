@@ -1,0 +1,188 @@
+{
+  "_curl-soporte-hashkey": {
+    "url": "https://support.hashkey.com/hc/en-gb/articles/{63939550989593,63877893295385,62089604751769,61275900958105}",
+    "horaUtc": "2026-12-09T13:51:00Z",
+    "http": 403,
+    "archivo": null,
+    "sha256": null,
+    "nota": "curl con su agente por defecto: 403 en los cuatro artículos; no se guardó cuerpo. No se probó ninguna otra vía sobre ese dominio."
+  },
+  "bw-wt-onchain": {
+    "url": "https://www.businesswire.com/news/home/20260929951922/en/WisdomTree-Introduces-WisdomTree-Onchain-as-Tokenized-Fund-Assets-Surpass-%241.2-Billion",
+    "horaUtc": "2026-12-09T13:53:20Z",
+    "http": 502,
+    "archivo": "fuentes/bw-wt-onchain.txt",
+    "sha256": "53bf0093ee81e5a202402de8b0b06bfa46b6ba796ebfe1606722b05a42172181",
+    "nota": "texto visible con Chromium, sin sesión · 502 con Chromium; con curl por defecto, 403 (no guardado)"
+  },
+  "circle-usyc": {
+    "url": "https://www.circle.com/usyc",
+    "horaUtc": "2026-12-09T13:51:39Z",
+    "http": 403,
+    "archivo": "fuentes/circle-usyc.txt",
+    "sha256": "32038eb85b021b8b284cb0a2ae18b882c20896c1e6118d69292b5f3974a373c7",
+    "nota": "texto visible con Chromium, sin sesión · bloqueado (403)"
+  },
+  "digift-jx": {
+    "url": "https://insights.digift.io/sbi-global-asset-management-and-digift-launch-jx-bringing-a-japanese-asset-managers-equity-strategy-on-chain-for-the-first-time/",
+    "horaUtc": "2026-12-09T13:50:38Z",
+    "http": 403,
+    "archivo": "fuentes/digift-jx.txt",
+    "sha256": "6aa8199acd16d6a774760f1e06dd20651f5b656ba9e1fd1c4c8bdf0b2e9b2d4f",
+    "nota": "texto visible con Chromium, sin sesión · Cloudflare «Sorry, you have been blocked»"
+  },
+  "ft-benji": {
+    "url": "https://www.franklintempleton.com/investments/capabilities/blockchain",
+    "horaUtc": "2026-12-09T13:51:44Z",
+    "http": 200,
+    "archivo": "fuentes/ft-benji.txt",
+    "sha256": "1b61caff0681e8058c9001e9fec41bef480b91f66ecc5abfc457d54de38c31ef",
+    "nota": "texto visible con Chromium, sin sesión · HTTP 200 pero la página dice «Page Not Found» (404 de Franklin Templeton): sin dato"
+  },
+  "hk-exchange-earn": {
+    "url": "https://www.hashkey.com/en-US/earn",
+    "horaUtc": "2026-12-09T13:51:26Z",
+    "http": 200,
+    "archivo": "fuentes/hk-exchange-earn.txt",
+    "sha256": "a65bdc80dc25d45aff8bb9abcc22325a9ac16f53cd466d1d95d854afe2a0c58c",
+    "nota": "texto visible con Chromium, sin sesión · HTTP 200 pero «Access to HashKey is restricted due to your location»: bloqueo por país, sin dato"
+  },
+  "hk-grbenji": {
+    "url": "https://support.hashkey.com/hc/en-gb/articles/61275900958105-HashKey-Earn-Channel-Lists-Franklin-OnChain-U-S-Government-Liquidity-Fund-grBENJI",
+    "horaUtc": "2026-12-09T13:50:51Z",
+    "http": 403,
+    "archivo": "fuentes/hk-grbenji.txt",
+    "sha256": "4d20e33cd5f7cb5d18b020bf907cca669bf986a87ac7df5fca957535fb26f46b",
+    "nota": "texto visible con Chromium, sin sesión · Cloudflare «Verificación de seguridad en curso»: se anota y no se insiste"
+  },
+  "hk-group-news": {
+    "url": "https://group.hashkey.com/en/news",
+    "horaUtc": "2026-12-09T13:51:20Z",
+    "http": 404,
+    "archivo": "fuentes/hk-group-news.txt",
+    "sha256": "22258efce1927a998b5ab43a18ad1f47892e53a17f03ffc3aa3db39b1a134b91",
+    "nota": "texto visible con Chromium, sin sesión · 404"
+  },
+  "hk-jx": {
+    "url": "https://support.hashkey.com/hc/en-gb/articles/63939550989593-HashKey-Earn-Channel-Lists-SBI-Japan-High-Dividend-Equity-Strategy-Token-JX",
+    "horaUtc": "2026-12-09T13:50:28Z",
+    "http": 403,
+    "archivo": "fuentes/hk-jx.txt",
+    "sha256": "597251e2ad6885705a22c7219a22ec4b60c03848c28e9c4233ff51fa8795b601",
+    "nota": "texto visible con Chromium, sin sesión · Cloudflare «Verificación de seguridad en curso»: se anota y no se insiste"
+  },
+  "hk-usyc": {
+    "url": "https://support.hashkey.com/hc/en-gb/articles/62089604751769-HashKey-Earn-Channel-Lists-US-Yield-Coin-USYC",
+    "horaUtc": "2026-12-09T13:50:47Z",
+    "http": 403,
+    "archivo": "fuentes/hk-usyc.txt",
+    "sha256": "c2c561257934bcd285882e38b0fca88b82a63fd02fb4ff5bef921265e8d2d6e8",
+    "nota": "texto visible con Chromium, sin sesión · Cloudflare «Verificación de seguridad en curso»: se anota y no se insiste"
+  },
+  "hk-wisdomtree": {
+    "url": "https://support.hashkey.com/hc/en-gb/articles/63877893295385-HashKey-Earn-Channel-Lists-Three-WisdomTree-U-S-Treasury-Digital-Funds-WTSYX-WTTSX-WTSTX",
+    "horaUtc": "2026-12-09T13:50:43Z",
+    "http": 403,
+    "archivo": "fuentes/hk-wisdomtree.txt",
+    "sha256": "651acd6aa6cb85ae687438df1fb657ed26364f6a4c9c4ad63a877c96b595ae4d",
+    "nota": "texto visible con Chromium, sin sesión · Cloudflare «Verificación de seguridad en curso»: se anota y no se insiste"
+  },
+  "hkg-grbenji": {
+    "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/",
+    "horaUtc": "2026-12-09T13:52:23Z",
+    "http": 200,
+    "archivo": "fuentes/hkg-grbenji.txt",
+    "sha256": "f54c045001bb6fd699f9fcd0c4c1c70ccb6b43f86252cd9ef7f37a3793c72b4c",
+    "nota": "texto visible con Chromium, sin sesión · Copia con los nombres de personas (y su correo) recortados antes de Git: sha256 es el de esta copia; sha256Lectura, el de lo leído.",
+    "sha256Lectura": "b0bd35df3ff408d6fa399cc594c77a326a061ca8f45844aa84f37767144655d0"
+  },
+  "hkg-news": {
+    "url": "https://group.hashkey.com/en/category/blog/news/",
+    "horaUtc": "2026-12-09T13:53:35Z",
+    "http": 200,
+    "archivo": "fuentes/hkg-news.txt",
+    "sha256": "3b6987d287e0700b7bbfb61291556850f6642fb2ee7a8b69724d8799b48bca94",
+    "nota": "texto visible con Chromium, sin sesión"
+  },
+  "hkg-sitemap": {
+    "url": "https://group.hashkey.com/sitemap.xml",
+    "horaUtc": "2026-12-09T13:53:40Z",
+    "http": 200,
+    "archivo": "fuentes/hkg-sitemap.txt",
+    "sha256": "4e83faefd9aa0ca87fbd2a8533fa730c8033062e984d7f137883c7692f606bfe",
+    "nota": "texto visible con Chromium, sin sesión"
+  },
+  "hkg-sitemap-posts": {
+    "url": "https://group.hashkey.com/wp-sitemap-posts-post-1.xml",
+    "horaUtc": "2026-12-09T13:53:48Z",
+    "http": 200,
+    "archivo": "fuentes/hkg-sitemap-posts.txt",
+    "sha256": "9baa15e3abe9fb70242730f21b0d5fac24d741877d571bddf07e262049d7fa43",
+    "nota": "texto visible con Chromium, sin sesión"
+  },
+  "prn-grbenji": {
+    "url": "https://www.prnewswire.com/news-releases/hashkey-exchange-and-franklin-templeton-to-bring-onchain-us-government-liquidity-fund-to-asia-302859057.html",
+    "horaUtc": "2026-12-09T13:52:28Z",
+    "http": 200,
+    "archivo": "fuentes/prn-grbenji.txt",
+    "sha256": "04a5fe2bf706faee32e7834bb0daa7a5d058ac926b45fc2bad292b60cea18c1b",
+    "nota": "texto visible con Chromium, sin sesión · Copia con los nombres de personas (y su correo) recortados antes de Git: sha256 es el de esta copia; sha256Lectura, el de lo leído.",
+    "sha256Lectura": "f7ab87697544aded3bdbce2222be087645be570ab27ac3668f6d027b568b6f14"
+  },
+  "sbi-jx": {
+    "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html",
+    "horaUtc": "2026-12-09T13:50:34Z",
+    "http": 200,
+    "archivo": "fuentes/sbi-jx.txt",
+    "sha256": "8c4f5f9180c0641c225b6d87043daa45b835c84561a431b55a7c0525bb65a084",
+    "nota": "texto visible con Chromium, sin sesión"
+  },
+  "wt-connect-funds": {
+    "url": "https://www.wisdomtreeconnect.com/funds",
+    "horaUtc": "2026-12-09T13:51:30Z",
+    "http": 403,
+    "archivo": "fuentes/wt-connect-funds.txt",
+    "sha256": "b245bcc0f34522ce911003e03d003a2bd3f7f0a842b90612402f72104e339d4d",
+    "nota": "texto visible con Chromium, sin sesión · Cloudflare: bloqueado"
+  },
+  "wt-prime-funds": {
+    "url": "https://www.wisdomtreeprime.com/funds",
+    "horaUtc": "2026-12-09T13:51:35Z",
+    "http": 403,
+    "archivo": "fuentes/wt-prime-funds.txt",
+    "sha256": "0254491cb056f6f0ab5babbda107a52b18457b0a11ea0aa703a615a070769e7f",
+    "nota": "texto visible con Chromium, sin sesión · Cloudflare «Sorry, you have been blocked»"
+  },
+  "wt-tokenized": {
+    "url": "https://www.wisdomtree.com/onchain/tokenized-funds",
+    "horaUtc": "2026-12-09T13:52:32Z",
+    "http": 403,
+    "archivo": "fuentes/wt-tokenized.txt",
+    "sha256": "c1eced2e5dac48f1009e98832ea901cd11f166ffda62fddb78619c4c1697ac93",
+    "nota": "texto visible con Chromium, sin sesión · Cloudflare: bloqueado"
+  },
+  "wt-wtstx": {
+    "url": "https://www.wisdomtree.com/onchain/tokenized-funds/wtstx",
+    "horaUtc": "2026-12-09T13:52:45Z",
+    "http": 403,
+    "archivo": "fuentes/wt-wtstx.txt",
+    "sha256": "974b297a5507fe8b7f78795c8cd9e902385cbaace9b15ea570baced42d9d6b36",
+    "nota": "texto visible con Chromium, sin sesión · Cloudflare: bloqueado"
+  },
+  "wt-wtsyx": {
+    "url": "https://www.wisdomtree.com/onchain/tokenized-funds/wtsyx",
+    "horaUtc": "2026-12-09T13:52:36Z",
+    "http": 403,
+    "archivo": "fuentes/wt-wtsyx.txt",
+    "sha256": "caf4172074c47eb3a145ba286724688f2b844ce4dba292e946bce7e9992ad792",
+    "nota": "texto visible con Chromium, sin sesión · Cloudflare: bloqueado"
+  },
+  "wt-wttsx": {
+    "url": "https://www.wisdomtree.com/onchain/tokenized-funds/wttsx",
+    "horaUtc": "2026-12-09T13:52:41Z",
+    "http": 403,
+    "archivo": "fuentes/wt-wttsx.txt",
+    "sha256": "4e9956e1b9a3061d6ca8a5f1d124745f040fc281d5e858978c80ded11f5779bc",
+    "nota": "texto visible con Chromium, sin sesión · Cloudflare: bloqueado"
+  }
+}

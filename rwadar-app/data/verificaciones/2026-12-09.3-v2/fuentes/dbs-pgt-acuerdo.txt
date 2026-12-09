@@ -1,0 +1,1326 @@
+                         DBS Physical Gold Token
+                                  Terms and Conditions
+
+
+
+
+                                  Table of Contents
+
+Terms and Conditions Governing Investments in Physical Gold Tokens    1
+
+Schedule 1 - Appendix                                                15
+
+Schedule 2 - DBS Gold Token Terms and Conditions                     16
+                Terms and Conditions Governing Investments in Physical Gold Tokens
+
+The Physical Gold Tokens are permissioned tokens on the Ethereum blockchain that represent legal title to
+and beneficial interest in one gram of gold that is part of a bulk. These Physical Gold Token Investment Terms
+and Conditions, together with the Terms and Conditions Governing Accounts and the Gold Token Terms and
+Conditions of the Issuer (collectively, this “Agreement”), shall apply and govern transactions you enter into
+with DBS Bank Ltd (“DBS”) involving Physical Gold Tokens and the holding of Physical Gold Tokens by DBS
+as custodian for you. In the event of any conflict or inconsistency between these Physical Gold Token
+Investment Terms and Conditions (on the one hand) and the Terms and Conditions Governing Accounts or
+the Gold Token Terms and Conditions of the Issuer (on the other hand), these Physical Gold Token Investment
+Terms and Conditions shall prevail to the extent of such conflict or inconsistency.
+
+1.      General
+
+1.1     You must read, understand and agree to the Gold Token Terms and Conditions of the Issuer
+        before investing in any Physical Gold Tokens. The terms governing the issuance, transfer and
+        redemption of Physical Gold Tokens, and the custody and withdrawal of the Underlying Gold are set
+        out in the Gold Token Terms and Conditions of the Issuer.
+
+1.2     There are risks involved in investments in Physical Gold Tokens. Some of the key risks are
+        described hereafter.
+
+1.3     Your Physical Gold Token Investments will be held in the custody of DBS. Please read and
+        understand the terms that govern the custody of your Physical Gold Tokens.
+
+1.4     You will be charged a custody fee for DBS holding the Physical Gold Tokens as your custodian.
+        Please refer to the Appendix for the applicable fees.
+
+2.      Definitions and Interpretation
+
+        “Agent” means any agent, correspondent, broker, dealer, counterparty, adviser, bank, attorney,
+        custodian, sub-custodian, depository, depository agent, manager, assayer, refiner, service provider or
+        nominee selected or used by us, whether in Singapore or elsewhere.
+
+        “Applicable Laws” means all relevant laws (including statutory enactments and judgments of any
+        legal court or tribunal, directions and guidelines of any governmental, regulatory or law enforcement
+        authority or agency and any form of unwritten or uncodified laws) or regulations of Singapore or any
+        other jurisdiction.
+
+        “Bank Account” means a savings, current or other account that you have opened and maintain with
+        DBS that is used for the debiting or crediting of your monies in connection with Physical Gold Token
+        Investments, with such account being governed by the Terms and Conditions Governing Accounts.
+
+        “Business Day” means any day (other than a Saturday, Sunday or public holiday) on which banks in
+        Singapore are open for business.
+
+        “Corresponding Underlying Gold” has the meaning given to the term “Corresponding Custodied
+        Gold” in the Gold Token Terms and Conditions of the Issuer. It refers broadly to the physical gold that
+        corresponds to each Physical Gold Token.
+
+        “DBS Privacy Policy” means such data policies, notices and/or other communications issued by us
+        from time to time in relation to personal data provided by you or otherwise collected by DBS.
+
+
+
+                                                                                                              1
+“Gold Token Terms and Conditions” means the terms and conditions published by the Issuer
+governing the Physical Gold Tokens, as the same may be amended, revised, supplemented or
+updated by the Issuer from time to time.
+
+“Holder” has the meaning given to such term in the Gold Token Terms and Conditions of the Issuer.
+It refers broadly to the person recorded on the Ethereum blockchain as the holder of the Physical Gold
+Token, which typically would be your custodian or nominee holder.
+
+“Issuer” means DBS in its capacity as the issuer of the Physical Gold Tokens.
+
+“Kilobar” has the meaning given to such term in the Gold Token Terms and Conditions of the Issuer.
+
+“Physical Gold Token Account” means a custody account opened and maintained by us for you for
+the purposes of the holding of your Physical Gold Tokens.
+
+“Physical Gold Token Investment” means an investment in Physical Gold Tokens that you enter into
+with DBS under this Agreement.
+
+“Physical Gold Tokens” means the tokens issued by DBS in the form of permissioned tokens on the
+Ethereum blockchain in respect of gold in bulk with minimum fineness of 999.9 parts per thousand fine
+gold in the form of gold bars that meet the specifications for a 1kg 9999 gold bar as endorsed by the
+London Bullion Market Association and the Shanghai Gold Exchange and issued on 1 July 2015 that
+are held by the Issuer as custodian.
+
+“Redemption Instruction” means an instruction you give to us for the redemption of Physical Gold
+Tokens in your Physical Gold Token Account.
+
+“Redemption Terms” means the terms governing the redemption of Physical Gold Tokens and the
+withdrawal of Underlying Gold in the Gold Token Terms and Conditions of the Issuer, and any other
+procedures, conditions or requirements prescribed by the Issuer or DBS as custodian of the Physical
+Gold Tokens from time to time for the redemption of Physical Gold Tokens or the withdrawal of
+Underlying Gold.
+
+“Redemption Terms Effective Date” has the meaning given to the term in the Gold Token Terms
+and Conditions of the Issuer.
+
+“Statements” means statements of account, statements, confirmation notes, confirmation notices,
+transaction advices or other documents or records that DBS issues to you.
+
+“Underlying Gold” has the meaning given to the term “Custodied Gold” in the Gold Token Terms and
+Conditions of the Issuer. It refers broadly to the physical gold Kilobars that corresponds to the Physical
+Gold Tokens issued by the Issuer.
+
+“US Person” means (i) a citizen and/or resident individual of the United States of America (“US”) or
+(ii) a partnership or corporation organized in the US or under the laws of the US or any State thereof
+or (iii) any trust if a court within the US would have authority under applicable law to render orders or
+judgments concerning substantially all issues regarding administration of the trust, and one or more
+US persons have the authority to control all substantial decisions of the trust, or an estate or a
+decedent that is a citizen or resident of the US.
+
+“We”, “our”, “us”, “DBS” and “DBS Bank” mean DBS Bank Ltd.
+
+
+
+
+                                                                                                         2
+      References to a person include natural persons or legal persons, including any company, corporation,
+      body corporate, partnership, association or group or body of persons, corporate or unincorporate.
+      Words in the singular include the plural and words in the plural include the singular. Words referring
+      to the masculine gender include the feminine gender and words referring to the feminine gender
+      include the masculine gender.
+
+3.    Information about the Physical Gold Tokens
+
+3.1   The Physical Gold Tokens are issued by the Issuer, and are also subject to and governed by the Gold
+      Token Terms and Conditions of the Issuer, which are incorporated by reference into and form part of
+      this Agreement. The issuance, transfer and redemption of the Physical Gold Tokens, and the custody
+      and withdrawal of the Underlying Gold, are subject to and governed by the Gold Token Terms and
+      Conditions of the Issuer.
+
+3.2   Under the Gold Token Terms and Conditions of the Issuer, each Physical Gold Token represents the
+      legal title to and beneficial interest in the Corresponding Underlying Gold (in the form of property in an
+      undivided share in the Underlying Gold). Each Physical Gold Token represents and is conclusive
+      irrefutable evidence of the legal title to and beneficial interest in the Corresponding Underlying Gold,
+      absolutely and beneficially. Withdrawal of the Corresponding Underlying Gold is subject to the
+      requirement to redeem a positive integral number of lots of one thousand Physical Gold Tokens. For
+      the avoidance of doubt, while each Physical Gold Token represents legal title to and beneficial interest
+      in an undivided share of the Underlying Gold, you do not have any right, title or interest in any particular
+      Kilobar or any specifically identified portion of a Kilobar.
+
+3.3   Where you have purchased Physical Gold Tokens from us under this Agreement, you will have the
+      rights, obligations and liabilities of a Holder under the Gold Token Terms and Conditions of the Issuer,
+      and you agree to be bound by and subject to the Gold Token Terms and Conditions of the Issuer, as
+      if you are a Holder. You shall be deemed, for the purposes of the Gold Token Terms and Conditions
+      of the Issuer, to be the Holder of the Physical Gold Tokens purchased by you from us under this
+      Agreement, notwithstanding that you may not be the person recorded on the Ethereum blockchain as
+      the holder of the relevant Physical Gold Tokens, and notwithstanding the provisions of the Gold Token
+      Terms and Conditions of the Issuer.
+
+3.4   You must read carefully and understand the Gold Token Terms and Conditions of the Issuer. The Gold
+      Token Terms and Conditions of the Issuer, and changes to the Gold Token Terms and Conditions of
+      the Issuer, are published on DBS’ website. Changes to the Gold Token Terms and Conditions of the
+      Issuer may be made without any notification to you other than publishing on DBS’ website, and
+      changes may take effect immediately upon publication on DBS’ website.
+
+4.    Your Instructions
+
+4.1   You may submit an instruction to DBS via electronic means or such other means as we may accept
+      from time to time, as determined by us at our discretion. If you choose to submit an instruction via
+      electronic means, the Terms and Conditions Governing Electronic Services will also apply. Such
+      instructions submitted to DBS are irrevocable.
+
+4.2   DBS may impose restrictions and requirements from time to time on how you should submit an
+      instruction.
+
+4.3   DBS may set cut-off times by which instructions must be received on a Business Day in order for
+      processing on the same Business Day. There may be different cut-off times for different means of
+      submitting instructions.
+
+
+                                                                                                                3
+4.4   Before DBS acts on an instruction, DBS may (but is not obliged to) take steps to check that the
+      instruction is clear, is given by you or on your behalf and meets any specific requirements, which may
+      include performing a call back to you.
+
+4.5   DBS will treat an instruction as genuine if we believe in good faith that the instruction is from you or
+      any authorised person and there are no circumstances we are, or should reasonably be, aware of that
+      cast doubt on the authenticity of the instruction.
+
+4.6   DBS will start processing your instruction once we receive it and we may not be able to stop or change
+      it. A fee may be imposed in the event that the instruction is stopped or cancelled in our absolute
+      discretion.
+
+4.7   While DBS will try to execute your instructions in a timely manner, DBS may not always be able to
+      execute your instruction at any specific time or on the same Business Day, even if your instruction is
+      submitted by the applicable cut-off time or reflected as accepted by the system. This may be due to
+      various constraints including, but not limited to, any requirement under Applicable Laws relating to the
+      prevention of fraud, money laundering, terrorism financing and the provision of financial or other
+      services to any person or entity which may be subjected to sanctions.
+
+4.8   DBS can refuse or delay to act on any instruction received if we reasonably believe:
+
+      (a)     the instruction is not clear or conflicts with instructions given to DBS;
+
+      (b)     the instruction was not given by you or an authorised person;
+
+      (c)     you are, or appear unable to or unwilling to provide DBS with information or documents or
+              assistance that may be reasonably required;
+
+      (d)     you are not capable, whether mentally or otherwise, of managing your Physical Gold Token
+              Investments;
+
+      (e)     by carrying out the instruction, DBS may contravene any Applicable Laws, or if the instruction
+              is contrary to or inconsistent with any Applicable Laws;
+
+      (f)     you are a national and/or a resident of a jurisdiction which is prohibited from any transaction
+              in the Physical Gold Tokens; or
+
+      (g)     there are any other appropriate reasons for us to do so, and
+
+      DBS shall not be liable as a result of such refusal or delay to act, including loss of investment
+      opportunity which you may suffer or incur as a result of any refusal or delay in acting on your instruction.
+
+4.9   If DBS rejects any instruction for the making of a Physical Gold Token Investment, the investment
+      amount shall be refunded without interest to you within a reasonable time as determined by DBS.
+
+5.    Physical Gold Token Investments
+
+5.1   You may give us instructions for the purchase of Physical Gold Tokens or the sale of any Physical
+      Gold Tokens held in your Physical Gold Token Account. All purchases and sales of Physical Gold
+      Tokens are subject to the minimum number of units, and any other conditions, procedures or
+      requirements, as specified by DBS from time to time, which form part of this Agreement. You must
+      ensure that you have sufficient funds in your Bank Account before you submit an instruction to
+
+
+
+                                                                                                                4
+      purchase Physical Gold Tokens, and that you have the sufficient number of Physical Gold Tokens in
+      your Physical Gold Token Account before you submit an instruction to sell Physical Gold Tokens.
+
+5.2   You acknowledge and agree that:
+
+      (a)    unless otherwise indicated by us, all transactions for the purchase or sale of Physical Gold
+             Tokens under this Agreement are entered into between you and us, each acting as principal,
+             and not as trustee, agent or otherwise on behalf of any other person. We, including through
+             different business divisions or units, may take on various roles in relation to the Physical Gold
+             Tokens, including as issuer of the Physical Gold Tokens or custodian of the Underlying Gold,
+             and we (or each such business division or unit) may earn a spread, profit or remuneration on
+             such transactions, and you acknowledge, agree and consent irrevocably to our earning and
+             retaining any and all such spread, profit or remuneration and we are not required to account
+             to you for any such spread, profit or remuneration;
+
+      (b)    the price quoted to you for transactions for the purchase or sale of Physical Gold Tokens may
+             differ from the price available on other platforms operated or maintained by DBS through which
+             Physical Gold Tokens are traded or through which the Physical Gold Tokens are available, as
+             the price on such other platforms or venues may be affected by other factors, including and
+             not limited to liquidity and timeliness of quotes by market makers on those other platforms or
+             venues. This is also the case where such other platforms or venues through which Physical
+             Gold Tokens are traded or available are operated or maintained by DBS, or where DBS is one
+             of such mentioned market makers;
+
+      (c)    we have absolute discretion in determining whether to enter into any transaction for the
+             purchase or sale of Physical Gold Tokens with you, and sale to you of Physical Gold Tokens
+             depends on the availability of Physical Gold Tokens for sale and other relevant factors;
+
+      (d)    a purchase or sale of Physical Gold Tokens by you shall be effected by way of a transfer of
+             legal title to and beneficial interest in the relevant Physical Gold Tokens to or from you, by
+             such means as DBS may determine in our discretion, notwithstanding that the relevant
+             Physical Gold Tokens may not be transferred from one blockchain address or wallet to another
+             blockchain address or wallet, there may not be any change to the holder of the Physical Gold
+             Token as recorded on the Ethereum blockchain and notwithstanding the provisions of the
+             Gold Token Terms and Conditions of the Issuer; and
+
+      (e)    a transfer of Physical Gold Tokens pursuant to a transaction for the purchase or sale of
+             Physical Gold Tokens under this Agreement (but not including a transfer pursuant to any
+             Redemption Instruction), shall concurrently and automatically constitute a contract for the sale
+             of the Corresponding Underlying Gold from us to you (in the case of a purchase of Physical
+             Gold Tokens by you) or from you to us (in the case of a sale of Physical Gold Tokens by you),
+             and therefore concurrently transfer legal title to and beneficial interest in the Corresponding
+             Underlying Gold (in the form of property in an undivided share in the Underlying Gold) from
+             us to you (in the case of a purchase of Physical Gold Tokens by you) or from you to us (in the
+             case of a sale of Physical Gold Tokens by you).
+
+5.3   You are responsible for your decisions relating to Physical Gold Token Investments, and whether to
+      purchase or sell any Physical Gold Tokens. We do not provide any financial, tax or legal advice in
+      relation to the Physical Gold Tokens, and you should obtain your own independent and professional
+      financial, tax or legal advice in relation to the Physical Gold Tokens if needed. Unless we agree
+      otherwise, we do not, and will not:
+
+
+
+                                                                                                            5
+      (a)     advise or make any recommendation for any transaction in relation to the sale or purchase of
+              Physical Gold Tokens;
+
+      (b)     assess the suitability of any transaction involving Physical Gold Tokens; or
+
+      (c)     supervise or monitor any of your investments or transactions involving Physical Gold Tokens.
+
+5.4   Cancellation of instructions
+
+      If there are insufficient monies in your Bank Account or your Physical Gold Token Account does not
+      have sufficient freely available Physical Gold Tokens, or where payment cannot be completed (in the
+      case of an instruction for the purchase of Physical Gold Tokens by you), we will consider your
+      instructions as having been cancelled. We reserve the right to recover from you any losses incurred
+      by us due to such cancellation.
+
+5.5   Amendment or withdrawal of instructions
+
+      If you request to amend or withdraw any instructions, and this is agreed to by DBS, we reserve the
+      right to charge you a fee, which may be deducted from any monies paid or to be paid to you under
+      this Agreement, or from your Bank Account.
+
+5.6   DBS may, in our absolute discretion, without giving any reason and without notice to you, at any time
+      and from time to time, impose any limits, including without limitation, position limits and limits on
+      contract size in respect of your Physical Gold Token Investments and you shall not exceed any such
+      limits. Any limits imposed by DBS may be reviewed by DBS from time to time.
+
+6.    Custody of your Physical Gold Tokens
+
+6.1   Your Physical Gold Tokens will be deposited into your Physical Gold Token Account. The Physical
+      Gold Token Account will be in your name and the Physical Gold Tokens in your Physical Gold Token
+      Account belong to you legally and beneficially.
+
+6.2   DBS opens and maintains the Physical Gold Token Account to safekeep and administer your Physical
+      Gold Tokens. Your Physical Gold Tokens must be held and custodised with and through DBS. DBS
+      will keep records to ensure that your Physical Gold Tokens are held on your behalf, and to make clear
+      that your Physical Gold Tokens do not belong to us or any other person. As custodian of your Physical
+      Gold Tokens, DBS shall have only those obligations expressly set out in this Agreement or as
+      otherwise agreed in writing with you. DBS is not a trustee, and shall have no trust, fiduciary or other
+      obligations in respect of your Physical Gold Tokens.
+
+6.3   Your Physical Gold Tokens may be held together with Physical Gold Tokens or other digital tokens
+      belonging to our other customers in an omnibus custody account, or in one or more blockchain
+      addresses or wallets, in the name of DBS as custodian or otherwise. This is known as co-mingling.
+      Co-mingling comes with certain risks, which you understand and agree to:
+
+      (a)     While we will maintain records of your interests in the pooled Physical Gold Tokens or digital
+              tokens, your legal title to and beneficial interest in your Physical Gold Tokens may not be
+              separately identifiable on the Ethereum blockchain or in any dedicated wallet address.
+
+      (b)     If we or our Agent defaults or becomes insolvent, you may not receive your full entitlement of
+              Physical Gold Tokens. Any shortfall in relation to the value of pooled Physical Gold Tokens
+              may be apportioned between you and other customers. Delays in identifying individual
+              investments in such situations may result in an increased risk of loss.
+
+
+                                                                                                           6
+6.4   In order to enable us to perform our obligations under this Agreement or to comply with Applicable
+      Laws, you authorise us to:
+
+      (a)     hold and safekeep the Physical Gold Tokens in such manner and in such blockchain
+              addresses, wallets or locations as we deem fit in our absolute discretion;
+
+      (b)     take any action needed to comply with Applicable Laws, including withdrawing and
+              transferring Physical Gold Tokens for any purposes; and
+
+      (c)     take any other action we think reasonable or appropriate.
+
+6.5   You authorise us to appoint Agents to perform any aspect of our obligations under this Agreement
+      and, where needed, authorise such Agents to do the same. We will follow Applicable Laws in doing
+      so. Provided that we have acted in good faith and used reasonable care in the selection and continued
+      appointment of any Agent, you agree that we are not responsible for any act, omission, default or
+      insolvency of such Agent.
+
+6.6   You do not have any right, and are not entitled to, sell, assign, transfer, trade or otherwise deal with,
+      dispose of, or encumber any of your Physical Gold Tokens or the Corresponding Underlying Gold,
+      other than to sell your Physical Gold Tokens to DBS under this Agreement or unless otherwise agreed
+      with us in writing.
+
+6.7   You may not be able to redeem or withdraw your Physical Gold Tokens or the Corresponding
+      Underlying Gold, or may lose some, or even all your Physical Gold Tokens or the Corresponding
+      Underlying Gold, if we or our Agents become insolvent.
+
+7.    Redemption of Physical Gold Tokens and Withdrawal of Corresponding Underlying Gold
+
+7.1   You may give us Redemption Instructions to redeem a positive integral number of lots of one thousand
+      Physical Gold Tokens (for example, one thousand, two thousand, three thousand, etc.) and withdraw
+      a positive integral number (for example, one, two, three, etc.) of Kilobars, in such manner and
+      containing such information as we may prescribe from time to time, subject to the rest of the provisions
+      of this clause.
+
+7.2   You agree and acknowledge that:
+
+      (a)     the redemption of your Physical Gold Tokens and withdrawal of the Corresponding Underlying
+              Gold will be subject to the Redemption Terms;
+
+      (b)     DBS will accept and process your Redemption Instruction only if (i) your Physical Gold Token
+              Account has sufficient freely available Physical Gold Tokens in a positive integral multiple of
+              one thousand, and (ii) DBS has determined in its absolute discretion that you have complied,
+              and will be in compliance with, the Redemption Terms;
+
+      (c)     you are solely responsible for ensuring that you are familiar with and have complied, and will
+              be in compliance, with the Redemption Terms;
+
+      (d)     the receipt by us of any Redemption Instruction will not necessarily result in its acceptance or
+              execution. Without prejudice to the rest of this clause or the other provisions of this Agreement,
+              your Redemption Instruction may not be accepted or executed if, without limitation, such
+              Redemption Instruction is contrary to or inconsistent with any Applicable Laws (including those
+              relating to the prevention of fraud, money laundering, terrorism financing and the provision of
+              financial or other services to any person or entity which may be subjected to sanctions). If we
+
+
+                                                                                                              7
+              are unable to accept or execute any Redemption Instruction, we will inform you as soon as
+              reasonably practicable, whereupon the Redemption Instruction shall expire, subject to
+              Applicable Laws. You acknowledge and agree that we shall not be responsible or liable to you
+              for any losses you may suffer arising from any delay or omission in connection with the receipt,
+              transmission or execution of any Redemption Instruction, except where such losses are
+              directly caused by our gross negligence, fraud or wilful default;
+
+      (e)     Redemption Instructions are irrevocable once they have been submitted to us; and
+
+      (f)     you are solely responsible for making all arrangements for and bearing all costs and expenses
+              of or associated with the receipt of delivery of the withdrawn Corresponding Underlying Gold,
+              including any costs of transportation and any taxes, duties, levies or charges in connection
+              with the delivery, receipt, ownership, holding, export or use of the withdrawn Corresponding
+              Underlying Gold, and compliance with all Applicable Laws in connection therewith.
+
+7.3   The redemption of Physical Gold Tokens and withdrawal of the Corresponding Underlying Gold shall
+      take effect only on and from the Redemption Terms Effective Date.
+
+8.    Fees and Charges
+
+8.1   DBS may impose fees and charges in connection with your Physical Gold Token Investments,
+      including but not limited to fees and charges for each and every Physical Gold Token transaction, as
+      set out in the Appendix. Such fees and charges are determined by DBS from time to time.
+
+8.2   In addition, you are liable for any costs and out-of-pocket expenses incurred by DBS under and in
+      connection with this Agreement.
+
+8.3   We may deduct from your Bank Account with us for the full amount or any part of any fees or charges
+      payable by you, or liabilities owed to us, under or in connection with this Agreement.
+
+8.4   Without prejudice and in addition to any other rights that we may have, under this Agreement, any
+      other agreement or under law, DBS shall have a general lien, right of lien, right of retention, pledge
+      and security interest over your Physical Gold Tokens and the Corresponding Underlying Gold, and
+      DBS has a right to retain or, not permit the redemption of any of your Physical Gold Tokens, or the
+      withdrawal of any Kilobar forming part of the Corresponding Underlying Gold until the satisfaction of
+      all fees, charges or any other amounts that you owe to DBS under and in connection with this
+      Agreement, and DBS has a right of sale over your Physical Gold Tokens and the Corresponding
+      Underlying Gold, and may sell your Physical Gold Tokens and the Corresponding Underlying Gold
+      and set off any fees, charges or any other amounts that you owe to DBS under or in connection with
+      this Agreement against the proceeds of such sale.
+
+8.5   Where necessary, we will effect any currency conversion at the prevailing exchange rate. We shall not
+      be liable for any losses arising from the settlement of such liabilities or the failure to do so.
+
+9.    Your Representations and Warranties
+
+9.1   You represent and warrant that:
+
+      (a)     you have the power and the capacity to enter into, exercise your rights and to perform and
+              comply with your obligations under this Agreement and such power and capacity is not limited
+              by any bankruptcy or similar situation;
+
+
+
+
+                                                                                                             8
+       (b)     you are not a US Person, and you are not a resident of or located in any jurisdiction where
+               you are not permitted to purchase the Physical Gold Tokens;
+
+       (c)     you have complied with and will continue to comply with all Applicable Laws by which you are
+               bound, whether in Singapore or otherwise, or to which you are subject in connection with the
+               execution and performance of this Agreement; and
+
+       (d)     you have the experience necessary to evaluate and understand the financial, investment and
+               other risks involved in investment in the Physical Gold Tokens.
+
+9.2    You shall notify DBS immediately if any of the representations and warranties set out above or
+       elsewhere in this Agreement are no longer true, accurate or correct.
+
+9.3    DBS has the right to take any action in relation to your Physical Gold Tokens, including freezing or
+       reversing any purchase or sale of Physical Gold Tokens, if any representation or warranty you give
+       under or in connection with this Agreement turns out to be not true, accurate or correct.
+
+10.    Disclosure of Information and Data Privacy
+
+10.1   The DBS Privacy Policy, as may be amended, supplemented and/or substituted from time to time, is
+       incorporated by reference into and forms part of this Agreement and shall apply to all personal data
+       that you provide to DBS or that DBS has obtained from any other sources or that arises from your
+       relationship with DBS and its affiliates. The DBS Privacy Policy is available at
+       http://www.dbs.com/privacy.
+
+10.2   You hereby consent to DBS’ collection, use, disclosure and processing of your personal data in
+       accordance with the DBS Privacy Policy and this Agreement.
+
+10.3   If you provide DBS with the personal data of any individual, you consent on behalf of that individual
+       whose personal data you provided to DBS’ collection, use, disclosure and processing of personal data
+       in accordance with the DBS Privacy Policy and this Agreement. You warrant that you have obtained
+       that individual’s prior consent to such collection, use, disclosure and processing of his/her personal
+       data by DBS and that the personal data that you provide to DBS is true, accurate and complete.
+
+10.4   In the event of any conflict or inconsistency between this Agreement and the DBS Privacy Policy, this
+       Agreement shall prevail to the extent of such conflict or inconsistency.
+
+10.5   Any consent given by you pursuant to this Agreement in relation to personal data shall survive your
+       death, incapacity, bankruptcy or insolvency, as the case may be, and the termination of this Agreement.
+
+11.    Death
+
+11.1   In the event of your death, DBS will suspend its performance of its role(s) under this Agreement in
+       relation to the Physical Gold Tokens that you hold with us, once notified of your death, until further
+       instructed by your executor(s) or the administrator(s). DBS shall act on the requests, applications or
+       instructions of your executor(s) or the administrator(s), who shall be similarly bound by the terms of
+       this Agreement, and in so acting DBS shall be entitled to be reimbursed for any costs and expenses
+       incurred in complying with the requests, applications or instructions of such executor(s) or
+       administrator(s) and shall not be liable for any claims or demands whatsoever by your heirs.
+
+11.2   DBS shall not, in the absence of fraud or wilful default on the part of DBS, be liable to you, your
+       executor(s) or administrator(s) for any losses incurred as a result or in the course of the suspension
+       pursuant to this clause.
+
+
+                                                                                                            9
+11.3   Your executor(s) or the administrator(s) shall be the only persons recognised by DBS as having title
+       to the Physical Gold Token Investments.
+
+12.    Exclusion of Liabilities and Indemnity
+
+12.1   You agree to indemnify DBS from and against (and will not hold DBS liable for) any and all liabilities,
+       obligations, losses, damages, penalties, actions, judgments, suits, costs, expenses or disbursements
+       of any kind or nature whatsoever (other than those resulting from fraud or wilful default on the part of
+       DBS) which may be imposed on, suffered or incurred by or asserted against DBS in our performance
+       of our obligations or duties under this Agreement.
+
+12.2   DBS shall not, in the absence of fraud or wilful default on the part of DBS, be liable to you for any act
+       or omission in the course of or in connection with the services provided by us under this Agreement,
+       or for any loss or damage which you may suffer or incur as a result or in connection with this Agreement,
+       including without limitation any loss or damage arising from or in connection with:
+
+       (a)     any Physical Gold Token transactions that you may enter into under this Agreement;
+
+       (b)     volatility or fluctuations in the price or value of the Physical Gold Tokens or the Underlying
+               Gold;
+
+       (c)     any delay, inability or failure to execute any Redemption Instruction due to any reason
+               whatsoever, including you having insufficient freely available Physical Gold Tokens in your
+               Physical Gold Token Account or your failure to comply with the Redemption Terms;
+
+       (d)     any change in the Redemption Terms (including, without limitation, any minimum or maximum
+               redemption amounts in respect of the Physical Gold Tokens);
+
+       (e)     in relation to any redemption of Physical Gold Tokens, any costs and expenses of or
+               associated with the receipt of delivery of the withdrawn Corresponding Underlying Gold,
+               including any costs of transportation and any taxes, duties, levies or charges in connection
+               with the delivery, receipt, ownership, holding, export or use of the withdrawn Corresponding
+               Underlying Gold; and
+
+       (f)     in relation to any redemption of Physical Gold Tokens, any depreciation, deterioration, loss,
+               damage or shortfall in the quantity of any Corresponding Underlying Gold delivered to you.
+
+12.3   DBS shall be entitled to receive and act upon any advice of counsel and shall not be liable for any
+       action taken or thing done in good faith in reliance upon such advice.
+
+12.4   The above are without prejudice and in addition to any and all exclusions of liabilities and indemnities
+       in favour of the Issuer under the Gold Token Terms and Conditions of the Issuer.
+
+13.    General Risk Disclosure
+
+13.1   All investments come with risks and you can lose your entire investment amount. Physical Gold
+       Token Investments should not be treated as bank deposits or as identical to investments in
+       physical gold bars or physical gold coins. The price of Physical Gold Tokens may not be identical
+       to the price of gold.
+
+13.2   Past performance of an investment is not necessarily a guide as to its future performance. The value
+       of investments can go up or down.
+
+
+
+                                                                                                             10
+13.3   If you undertake any Physical Gold Token transaction that is not recommended or where no advice is
+       provided by us, you agree that:
+
+       (a)     your instruction to purchase or sell the Physical Gold Tokens was initiated by you without any
+               form of solicitation by us; and
+
+       (b)     we shall not be responsible for the suitability of the Physical Gold Token transaction entered
+               into by you.
+
+13.4   Before making any investment decision, ensure that you fully understand:
+
+       (a)     how the Physical Gold Tokens work and the terms and conditions applicable to the issuance,
+               transfer and (once available) redemption of the Physical Gold Tokens set out in the Gold
+               Token Terms and Conditions of the Issuer (in particular, but without limitation, that a Physical
+               Gold Token is separate from the Corresponding Underlying Gold and that the Corresponding
+               Underlying Gold may be in the form of a fractional interest in a Kilobar where fractional
+               interests can never be redeemed in physical form);
+
+       (b)     this Agreement and any other applicable terms and conditions that may apply to your Physical
+               Gold Token Investments, and be clear on your rights and obligations; and
+
+       (c)     all relevant risks, which may include legal and tax risks that you may need to seek independent
+               and professional advice for.
+
+13.5   DBS is acting as principal in the Physical Gold Token transactions entered into with you, and may
+       earn and retain a spread, profit or other remuneration in the transaction entered into with you. You
+       acknowledge, agree and consent irrevocably to DBS earning and retaining such spread, profit or other
+       remuneration. The price of a Physical Gold Token may be different from the price quoted or that you
+       may be able to obtain for an equivalent amount of gold bullion from another dealer or broker.
+
+13.6   Your Physical Gold Token Investments are subject to investment risks including the risk of a fall in the
+       price of gold, and there may be possible delays in payment of monies on the sale of Physical Gold
+       Tokens that are held in your Physical Gold Token Account.
+
+13.7   The Underlying Gold may be held with or by a third party vault operator or such other third party agent,
+       service provider or contractor. There may be defects in the Underlying Gold, or theft, destruction or
+       other damage to the Underlying Gold, in the course of storage, transportation or otherwise of the
+       Underlying Gold. Your Physical Gold Token Investments may be subject to risk of loss or damage
+       arising from such risks, and you acknowledge and agree that you will bear such risks. The Issuer is
+       not obliged to maintain any insurance coverage in respect of the Underlying Gold.
+
+13.8   Physical Gold Tokens
+
+       (a)     As the Physical Gold Tokens are digital tokens, you will be subject to the general risks
+               associated with ownership of digital assets if you make any Physical Gold Token Investments.
+               The prices of digital tokens are subject to supply and demand and can fluctuate greatly within
+               a short period of time in response to other factors, including security concerns, technological
+               developments and negative publicity. Psychological market risks may have a particular effect
+               on digital assets and their prices may be adversely affected by global or local economic,
+               political, environmental or other factors.
+
+
+
+
+                                                                                                            11
+(b)   Changes or uncertainty in the legal or regulatory framework relating to blockchain technology
+      and/or digital assets may adversely impact the returns on your investment or even render a
+      previously accepted investment illegal.
+
+(c)   The tax treatment and accounting of digital tokens is uncertain and may vary amongst
+      jurisdictions. You should seek your own tax advice in connection with purchasing, holding and
+      selling the Physical Gold Tokens, which may result in adverse tax consequences. Changes
+      to tax laws and regulations may also have a large impact on the profitability of your Physical
+      Gold Token Investments.
+
+(d)   Cryptographic tokens are a new and relatively untested technology. In addition to the risks
+      noted herein, there may be other risks associated with the Physical Gold Tokens, including
+      your purchase, holding and sale of the Physical Gold Tokens, that DBS cannot anticipate.
+      Such risks may have a material adverse effect on the value of the Physical Gold Tokens, and
+      may further materialise as unanticipated variations or combinations of the risks set out herein.
+      Risks described herein are not exhaustive.
+
+(e)   The Physical Gold Tokens are issued in the form of permissioned tokens on the Ethereum
+      blockchain. Distributed ledger technology generally is still in a relatively early development
+      stage and is unproven. Any malfunction, flaws, breakdown or abandonment of the Ethereum
+      blockchain may prevent access to or have a material adverse effect on your Physical Gold
+      Tokens. Furthermore, developments in cryptographic technologies and techniques or
+      changes in consensus protocol or algorithms could present risks to the Physical Gold Tokens,
+      including the value or transferability of the Physical Gold Tokens by rendering ineffective the
+      cryptographic consensus mechanism that the Ethereum blockchain uses. There are a variety
+      of possible cryptographic consensus mechanisms, such as “proof of work” and “proof of stake”
+      or alternative models which may be used either now or in the future. Additional mechanisms
+      should be expected to be developed, and existing consensus mechanisms will continue
+      development. Risks may arise if there is any improper implementation of such consensus
+      mechanisms, potential security vulnerabilities, and if there are transfers of Physical Gold
+      Tokens between blockchains using different consensus mechanisms, and additionally
+      unanticipated adverse effects may arise from use of consensus mechanisms or from
+      modifications to such mechanisms. Any malfunction, breakdown or flaws in distributed ledger
+      technology used by the Issuer could have a material impact on its ability to execute or settle
+      trades of the Physical Gold Tokens, to maintain accurate records of the ownership of the
+      Physical Gold Tokens and could in turn have a material adverse effect on you.
+
+(f)   The Ethereum blockchain or associated information technology systems used in its hosting,
+      operation and/or maintenance may be prone to attacks (for example by hackers, individuals,
+      other malicious groups or organisations seeking to exploit vulnerabilities in the network) on its
+      infrastructure intended to steal information about its technology, financial data or user
+      information or to otherwise disrupt or interfere with the operation of such blockchain, or the
+      information technology systems they are run on or reliant upon, in a variety of ways, including
+      malware attacks, cryptojacking, denial of service attacks, ransomware attacks, phishing
+      attacks, rootkits, viruses, worms, consensus-based attacks, smurfing, hacking and spoofing.
+      Any significant breach of intended security measures or other disruptions resulting in a
+      compromise of the usability, stability and security of the Ethereum blockchain may adversely
+      affect the trading price of the Physical Gold Tokens. System failures may also prevent the
+      making of markets for the Physical Gold Tokens, which may potentially impact on the liquidity
+      for the Physical Gold Tokens. Different blockchains may present varying degrees of
+      susceptibility to such risks, depending on their security protocols, governance structures, and
+      the extent of decentralisation in their validation processes. You should be aware that certain
+
+                                                                                                    12
+               blockchains may be more prone to centralisation, governance disputes, or other factors that
+               could heighten security vulnerabilities.
+
+       (g)     While general technology developments (for example, if quantum computers are successfully
+               manufactured at scale), developments in cryptographic technologies and techniques (for
+               example “post-quantum” cryptographic layers) and changes (or even flaws) in consensus
+               protocols, systems or algorithms (for example “proof of work”, “proof of stake”, “bonded proof
+               of stake”, Istanbul BFT or federated agreements) may improve the security and immutability
+               of the relevant blockchain, they could still present risks or introduce new risks that may
+               adversely affect the value, security or performance of the Physical Gold Tokens, including the
+               risk of partial or total loss.
+
+       (h)     Redemption of Physical Gold Tokens
+
+               Once available, redemption of Physical Gold Tokens for Underlying Gold is governed by the
+               Gold Token Terms and Conditions of the Issuer and the Redemption Terms, which may be
+               amended by the Issuer or DBS at any time. Such amendments may include, without limitation,
+               changes to the redemption procedures, eligibility requirements, minimum or maximum
+               redemption amounts, and the circumstances in which the Issuer may suspend or refuse
+               redemptions. This may adversely affect redemption of the Physical Gold Tokens. We are
+               under no obligation to notify you of any amendment to the Gold Token Terms and Conditions
+               of the Issuer prior to its taking effect.
+
+               If you elect to redeem your Physical Gold Tokens and to receive the delivery of the
+               Corresponding Underlying Gold, you are solely responsible for making all arrangements for
+               and bearing all costs and expenses of or associated with the receipt of delivery of the
+               withdrawn Corresponding Underlying Gold, including any costs of transportation and any
+               taxes, duties, levies or charges in connection with the delivery, receipt, ownership, holding,
+               export or use of the withdrawn Corresponding Underlying Gold, and compliance with all
+               Applicable Laws in connection therewith.
+
+13.9   You should not take the risk disclosures set out herein as exhaustive and/or as business, legal, tax,
+       accounting or other advice or as modifying any Applicable Laws. These risk disclosures cannot
+       disclose all the risks and other significant aspects arising from investments in the Physical Gold
+       Tokens.
+
+14.    Amendment of Terms and Conditions
+
+       DBS may amend, change, revise or supplement the terms of this Agreement at any time by giving you
+       notice. The notice may be given to you by publishing such notice of the amendments or making
+       available a set of the revised Agreement on our website. Such amendment, change, revision or
+       supplement shall take effect from the date specified in such notice. Your continued holding of the
+       Physical Gold Tokens or your entering into of any Physical Gold Token transaction shall be deemed
+       as your acceptance of the amendment or revised terms and conditions.
+
+15.    General
+
+15.1   Your Physical Gold Token transactions will be confirmed to you in various modes such as transaction
+       confirmations or periodic statements for your Physical Gold Token Account. You are responsible for
+       checking the details of your Statements, and you must inform us within 14 days of the date of the
+       Statement of any error in the Statement. If you do not inform us of any error within 14 days of the date
+
+
+
+
+                                                                                                            13
+       of the Statement, you shall be deemed to have accepted the Statement and the Statement shall be
+       binding on you.
+
+15.2   DBS may send any Statements, notices, or any communication to you by hand, by mail or through
+       any other means as determined by DBS. Such Statements, notices or other communication will be
+       deemed to have been received by you on the day following such mailing, and on the date of publication,
+       broadcast or sending by electronic means (including by publication on DBS’ website or sending by
+       electronic mail).
+
+15.3   You may not assign or transfer any or all rights, obligations or benefits under this Agreement to any
+       other person without the prior written consent of DBS.
+
+15.4   DBS does not have a fiduciary relationship with you under this Agreement.
+
+15.5   Without prejudice to the other provisions of this Agreement, DBS has the rights to, in our sole and
+       absolute discretion:
+
+       (a)     freeze or suspend the purchase, sale or redemption of Physical Gold Tokens;
+
+       (b)     dispose of any Physical Gold Tokens that are held in your Physical Gold Token Account
+               without giving any reason with 7 days’ written notice, or immediately upon issuing a written
+               notice to you where we deem fit. Subject to DBS’ right of set off against the disposal proceeds
+               against any liabilities or other amounts that you may owe to DBS, any proceeds arising from
+               the disposal of the Physical Gold Tokens shall be paid in a manner DBS deems fit and shall
+               be considered as good and sufficient discharge of our obligations to you; or
+
+       (c)     take any other action for the purposes of or in connection with this Agreement that we deem
+               reasonable or appropriate.
+
+16.    Governing Law
+
+       This Agreement is subject to the laws of Singapore. You agree to submit to the non-exclusive
+       jurisdiction of the courts of Singapore for the settlement of any dispute in relation to this Agreement.
+
+
+
+
+                                                                                                            14
+                                   Schedule 1 - Appendix
+                                     Fees and Charges
+
+
+Physical Gold Token Spread         Up to 3% of prevailing XAU rate
+
+
+                                   Waived for Personal Banking (DBS/POSB), DBS Treasures, DBS
+                                   Treasures Private Client, and DBS Private Bank customers.
+                                   Promotional period valid until the end of December 2027.
+Physical Gold Token Account Fees
+                                   Thereafter, DBS may apply account fees to your Physical Gold Token
+                                   investments. We will notify you of any changes by publishing a notice
+                                   or updated Terms and Conditions on our website, or through other
+                                   appropriate channels.
+
+
+
+
+                                                                                                    15
+                                            Schedule 2
+                                DBS Gold Token Terms and Conditions
+
+DBS Bank Ltd. (the “Bank”, “we”, “us” or “our”) is the issuer of tokens (the “Gold Tokens”) in respect of gold
+in bulk with minimum fineness of 999.9 parts per thousand fine gold in the form of gold bars that meet the
+specifications for a 1kg 9999 gold bar as endorsed by the London Bullion Market Association and the Shanghai
+Gold Exchange and issued on 1 July 2015 (“Kilobars”) and that are held by the Bank as custodian on an
+allocated basis (the “Custodied Gold”), in accordance with these Gold Token Terms and Conditions (the
+“Gold Token Terms”). The Gold Tokens are issued in the form of permissioned tokens on the Ethereum
+blockchain (the “Blockchain”), and the holder of each Gold Token (the “Holder” or “you”) is the person
+recorded on the Blockchain as the holder for the time being of the relevant Gold Token, subject to these Gold
+Token Terms and Conditions and any other account terms, agreement, contract or document entered into
+between the Bank and you relating specifically to the Gold Tokens (the “Relevant Terms”). The Bank as the
+issuer of the Gold Tokens is responsible for the minting, issuance, redemption and burning of the Gold Tokens,
+and the operation of the relevant smart contracts underlying the Gold Tokens.
+
+These Gold Token Terms govern the Gold Tokens, the Custodied Gold and the relationship between the Bank
+as the issuer of the Gold Tokens and the custodian of the Custodied Gold (on the one hand) and the Holders
+(on the other hand). These Gold Token Terms shall operate as a binding contract between the Bank and each
+Holder.
+
+By purchasing, acquiring, receiving, taking, holding or otherwise dealing in any Gold Token, directly or
+indirectly, you agree, acknowledge and confirm that you have read, understood and agree to be bound by
+these Gold Token Terms. If you do not accept these Gold Token Terms, you must not purchase, acquire,
+receive, take, hold or otherwise deal in any manner, directly or indirectly, in any Gold Tokens.
+
+The Bank may from time to time amend, revise, supplement or update these Gold Token Terms in our sole
+and absolute discretion as appropriate. Such changes will be published on the Bank’s website and effective
+and binding on you upon publication or such other timing as the Bank may specify in writing. Please check
+these Gold Token Terms regularly. You agree that any notification of amendments, revisions, supplements or
+updates by publication on the Bank’s website shall be sufficient notice to you, and your continued holding, or
+purchasing, acquisition, receipt, taking or other dealing, direct or indirect, in any Gold Token shall constitute
+your acknowledgement of, and agreement to, the amendments, revisions, supplements and updates and your
+acceptance of the revised Gold Token Terms.
+
+Holders must have an account with the Bank or be a member of the Exchange, or otherwise have entered into
+an agreement with the Bank to obtain products and services from the Bank. These Gold Token Terms are in
+addition and without prejudice to any other provisions in any other account terms, agreement, contract or
+document entered into between the Bank and you, including the Relevant Terms. In the event of any conflict
+or inconsistency between the provisions in these Gold Token Terms (on the one hand) and the provisions in
+any other account terms, agreement, contract or document (on the other hand), the provisions in the Relevant
+Terms shall prevail over these Gold Token Terms to the extent of such conflict or inconsistency, whereas the
+provisions in these Gold Token Terms shall prevail over the provisions in any other account terms, agreement,
+contract or document that are not Relevant Terms to the extent of such conflict or inconsistency.
+
+1.      Gold Tokens
+
+1.1     Upon the placement of a Kilobar that is absolutely and beneficially owned by the Bank in the Custodied
+        Gold Location as Custodied Gold in accordance with Clause 2 of these Gold Token Terms, the Bank
+        shall issue to itself one thousand Gold Tokens, and be the initial Holder of each newly issued Gold
+        Token. Each Kilobar so placed in the Custodied Gold Location shall immediately become and form
+        part of the bulk constituting the Custodied Gold. There will therefore be, at any given time, one
+        thousand issued Gold Tokens in circulation for each Kilobar forming part of the Custodied Gold. Each
+        Gold Token shall be capable of being divided into parts or fraction. For this purpose, references to
+
+
+                                                                                                              16
+      “Gold Token” in these Gold Token Terms shall include references to any fraction or part of a Gold
+      Token, and references to “Holder” in these Gold Token Terms shall include references to any Holder
+      of a fraction or part of a Gold Token.
+
+1.2   Upon the first sale and transfer of any Gold Token from the Bank as the initial Holder to a new Holder
+      pursuant to Clause 3 of these Gold Token Terms or any Relevant Terms (which would also constitute
+      a sale of the Corresponding Custodied Gold by the Bank to the new Holder), the legal title to and
+      beneficial interest in the Corresponding Custodied Gold (in the form of property in an undivided share
+      in the Custodied Gold) shall be transferred absolutely to the new Holder from the Bank. The new
+      Holder shall thus be an owner in common of the Custodied Gold in respect of the Corresponding
+      Custodied Gold. Accordingly, any Gold Token represents and is conclusive irrefutable evidence of the
+      legal title to and beneficial interest in the Corresponding Custodied Gold, absolutely and beneficially,
+      and not on trust, as agent or otherwise on behalf of any other person.
+
+1.3   The Holder of each Gold Token shall be the person recorded on the Blockchain as the holder for the
+      time being of the relevant Gold Token, subject to the Relevant Terms and Clause 5 of these Gold
+      Token Terms. The Holder of each Gold Token shall be deemed to be the sole absolute and beneficial
+      owner of the Gold Token and absolutely and beneficially for the purposes of these Gold Token Terms,
+      and not on trust, as agent or otherwise on behalf of any other person. The Holder of each Gold Token
+      shall not create, or permit to be created, any charge, pledge, mortgage, security interest, encumbrance,
+      lien or other right or claim in respect of the Gold Token or the Corresponding Custodied Gold
+      absolutely and beneficially owned by such Holder in favour of any other person, other than as
+      expressly permitted under these Gold Token Terms or otherwise by the Bank in writing. The Bank
+      shall be entitled to deal with the Gold Tokens and Holders as such and on this basis, and shall not be
+      required to recognise, act on, give effect to or otherwise be bound by any other interest in any Gold
+      Token or in the Custodied Gold or deal with any person who may claim to have any interest in any
+      Gold Token or in the Custodied Gold, through a Holder or otherwise, and regardless whether and even
+      if the Bank has notice of any other interest in any Gold Token or in the Custodied Gold.
+
+1.4   The Gold Tokens shall at all times rank pari passu and without any preference among themselves.
+
+1.5   The Gold Tokens do not confer on Holders any rights or interests, in respect of the Custodied Gold or
+      otherwise, other than as expressly stated in these Gold Token Terms. No yield, interest, income or
+      other benefit is generated or payable on the Gold Tokens or the Custodied Gold, whether by the Bank
+      or otherwise.
+
+2.    Custodied Gold
+
+2.1   Each Holder acknowledges and agrees that any quantity of the gold comprising the Custodied Gold
+      is fully interchangeable with any other gold comprising the Custodied Gold of the same quantity.
+
+2.2   The Bank holds and safekeeps the Custodied Gold for Holders as custodian in accordance with the
+      provisions of these Gold Token Terms.
+
+2.3   The Bank will hold and store the Custodied Gold at such specified location(s), being a defined space
+      or area (each a “Specified Location”), which may include but is otherwise not limited to designated
+      vault(s) or part thereof, in such manner as we may determine in our sole and absolute discretion and
+      as made known to the Holders from time to time (the “Custodied Gold Location”). The Bank shall
+      have absolute discretion in designating any Specified Location(s) as the Custodied Gold Location.
+
+      (a)     The Bank may transfer the Custodied Gold or any part thereof from any Specified Location
+              where the Custodied Gold or any part thereof is being held and stored (the “Current Location”)
+              to any other Specified Location (the “New Location”). The Current Location shall continue to
+              be part of the Custodied Gold Location for as long as the Bank continues to hold and store
+              any Custodied Gold in the same, and the New Location shall form part of the Custodied Gold
+              Location (if not already part of the Custodied Gold Location) immediately upon the Bank
+
+                                                                                                           17
+              holding and storing any Custodied Gold therein. A Specified Location shall cease to form part
+              of the Custodied Gold Location upon the Bank ceasing to hold and store any Custodied Gold
+              therein, and the Bank ceasing to designate the Specified Location as part of the Custodied
+              Gold Location. The Bank is not responsible or liable for any Losses that may arise, or that the
+              Holders may suffer or incur, in connection with the transfer of any Custodied Gold from any
+              Specified Location to any other Specified Location, unless such Loss is directly caused by the
+              Bank’s gross negligence, wilful misconduct or fraud.
+
+      (b)     The Bank shall not be obliged to, but may in its absolute discretion, hold or store the Custodied
+              Gold on a segregated basis. The Custodied Gold or any part thereof may be held and stored
+              in the same location or vault as other gold which do not form part of the Custodied Gold. Such
+              other gold in the same location or vault that do not form part of the Custodied Gold shall not
+              in any way be deemed or treated to be part of the Custodied Gold.
+
+2.4   The Bank shall safekeep the Custodied Gold by recording the total quantity of Custodied Gold, the
+      number of Kilobars which form part of the Custodied Gold, identifying (by serial number or otherwise)
+      and maintaining records of the Kilobars forming part of the Custodied Gold and maintaining records
+      of the Custodied Gold Location.
+
+2.5   The Bank is not obliged to, but shall not be precluded from maintaining any insurance coverage over
+      or in connection with the Custodied Gold.
+
+2.6   The Bank shall have no trust, fiduciary or other non-contractual obligations in respect of the Custodied
+      Gold or to Holders. The Bank holds the Custodied Gold as custodian for Holders only in accordance
+      with the duties and obligations that are expressly set out in these Gold Token Terms.
+
+2.7   The Bank may, without any prior notice to or approval from the Holders, engage a third party vault
+      operator and store the Custodied Gold or any part thereof with such third party vault operator, or
+      appoint or engage any other third party agent, service provider or sub-contractor (any such third party
+      vault operator or other third party agent, service provider or sub-contractor, a “Third Party Service
+      Provider”) to hold and safekeep the Custodied Gold or any part thereof, or otherwise in connection
+      with these Gold Token Terms. The Bank shall not be responsible or liable for any acts or omissions of
+      any Third Party Service Provider, or any Losses that may arise or that the Holders may suffer or incur
+      as a result of any acts or omissions of any such Third Party Service Provider, unless such Loss is
+      directly caused by the Bank’s gross negligence, wilful misconduct or fraud. In addition:
+
+      (a)     each Holder agrees to be bound by, the administrative and such other procedures of any Third
+              Party Service Provider that the Custodied Gold or any part thereof is stored with and the
+              relevant provisions of any agreement between the Bank and such Third Party Service Provider;
+
+      (b)     each Holder acknowledges, understands and agrees that any arrangement that the Bank may
+              have with a Third Party Service Provider may be subject to terms and conditions which may
+              include limitations and exclusions for the benefit of such Third Party Service Provider;
+
+      (c)     each Holder acknowledges, understands and agrees that the Holder has no direct contractual
+              relationship with any Third Party Service Provider and shall not have any right of recourse
+              against any Third Party Service Provider; and
+
+      (d)     each Holder acknowledges, understands and agrees that the Bank shall not be liable for the
+              performance or any act or omission of any such Third Party Service Provider (other than a
+              Third Party Service Provider that is an Affiliate of the Bank), including where there is fraud,
+              misconduct, negligence or insolvency on the part of any such Third Party Service Provider,
+              provided that the Bank has acted in good faith and exercised reasonable care in the selection
+              and appointment of any such Third Party Service Provider.
+
+
+
+                                                                                                            18
+3.    Concurrent Transfer of Gold Tokens and Custodied Gold
+
+3.1   The Gold Tokens may be transferred only on the Blockchain (via the creation and addition of blocks
+      to the Blockchain or otherwise) for value, and transfers and all other transactions in respect of the
+      Gold Tokens will be recorded on the Blockchain, unless expressly permitted otherwise by the Bank in
+      writing. The records on the Blockchain constitute conclusive irrefutable evidence of all transfers of and
+      other transactions involving the Gold Tokens, subject to the Relevant Terms and Clause 5 of these
+      Gold Token Terms.
+
+3.2   A transfer of any Gold Token on the Blockchain pursuant to and in compliance with these Gold Token
+      Terms or the Relevant Terms shall concurrently and automatically constitute a contract for the sale of
+      the Corresponding Custodied Gold by the transferor to the transferee and therefore concurrently
+      transfer legal title to and beneficial interest in the Corresponding Custodied Gold (in the form of
+      property in an undivided share in the Custodied Gold) from the transferor to the transferee, such that
+      the transferee of the Gold Token is an owner in common of the Custodied Gold in respect of the
+      Corresponding Custodied Gold so transferred. However, the transfer of Gold Tokens to the Bank in
+      connection with a withdrawal of Custodied Gold and redemption of Gold Tokens pursuant to Clause 4
+      of these Gold Token Terms shall not concurrently and automatically constitute any contract of sale of
+      the Corresponding Custodied Gold.
+
+3.3   The Gold Tokens may only be purchased, sold, or otherwise traded for value or held by persons who
+      are customers of the Bank, members of the Exchange or have otherwise entered into any agreement
+      with the Bank to obtain products and services from the Bank. The Gold Tokens may only be purchased,
+      sold, or otherwise traded for value or transferred through the Bank, the Exchange or such other
+      platform operated or maintained by the Bank or any of its Affiliates, and all purchases, sales, trades
+      or transfers of the Gold Tokens shall be subject to the Relevant Terms.
+
+3.4   Each Holder does not have any right or entitlement to sell, assign, transfer, trade or otherwise deal
+      with, dispose of or encumber their interest in any part of the Custodied Gold except pursuant to, and
+      contemporaneously with, a valid transfer of the corresponding Gold Tokens on the Blockchain which
+      is effected in accordance with these Gold Token Terms and the Relevant Terms, or where the Bank
+      has otherwise expressly permitted in writing.
+
+4.    Withdrawal of Custodied Gold and redemption of Gold Tokens
+
+4.1   Each Holder shall be entitled to submit requests for the withdrawal and obtain delivery of one Kilobar
+      forming part of the Custodied Gold by redeeming one lot of one thousand Gold Tokens (the “Minimum
+      Redemption Multiple”). For the avoidance of doubt, each Holder is entitled to submit requests for
+      withdrawal and obtain delivery of any positive integral number of Kilobars by redeeming the
+      corresponding positive integral number of lots of one thousand Gold Tokens. Withdrawals of a fraction
+      or part of any Kilobar forming part of the Custodied Gold or redemptions of a number of Gold Tokens
+      that is not a positive integral multiple of the Minimum Redemption Multiple shall not be permitted. The
+      Bank may refuse to accept or process any withdrawal or redemption request that does not comply
+      with this Clause 4.1. For the avoidance of doubt, this Clause 4.1 shall not affect or otherwise prejudice
+      a Holder’s right or entitlement to trade or transfer any number of Gold Tokens that is not a positive
+      integral multiple of the Minimum Redemption Multiple.
+
+4.2   Upon the Bank’s receipt and acceptance of a Holder’s withdrawal and redemption request in
+      accordance with Clause 4.1 of these Gold Token Terms and the transfer of the relevant number of
+      Gold Tokens to the Bank, upon which such Gold Tokens shall no longer represent or be conclusive
+      irrefutable evidence of legal title to or beneficial interest in the Corresponding Custodied Gold, the
+      Bank shall:
+
+      (a)     identify and designate the relevant Kilobar(s) to be withdrawn from the Custodied Gold and
+              delivered to the Holder (the “Withdrawn Kilobar(s)”);
+
+
+                                                                                                            19
+      (b)     if necessary, update the Specified Location(s) in the Custodied Gold Location;
+
+      (c)     burn the relevant number of Gold Tokens which have been transferred to the Bank and are
+              being redeemed by the Holder; and
+
+      (d)     provide the Holder with written instructions for the receipt of delivery of the Withdrawn
+              Kilobar(s).
+
+4.3   The Bank shall be entitled, in our sole and absolute discretion, to prescribe from time to time such
+      procedures, conditions and requirements as it considers appropriate in connection with the withdrawal
+      of Custodied Gold and redemption of Gold Tokens under these Gold Token Terms, which shall be
+      published on the Bank’s website or separately notified to Holders. The Bank may refuse to accept or
+      process any withdrawal or redemption request that does not comply with such procedures, conditions
+      or requirements.
+
+4.4   The withdrawing and redeeming Holder shall pay to the Bank any administrative or other fees or
+      charges imposed on the withdrawal of Custodied Gold and redemption of Gold Tokens, and shall bear
+      all costs and expenses of or associated with the receipt of delivery of the Withdrawn Kilobar(s),
+      including any costs of transportation and any taxes, duties, levies or charges in connection with the
+      delivery, receipt, ownership, holding, export or use of the Withdrawn Kilobar(s).
+
+4.5   Each Kilobar may weigh more than one thousand grams. In the event that a Withdrawn Kilobar weighs
+      more than one thousand grams (such weight that is in excess of one thousand grams, the “Excess
+      Weight”), the delivery of the Withdrawn Kilobar to the withdrawing and redeeming Holder constitutes,
+      and shall be deemed to constitute, a transfer of the Bank’s legal title to and beneficial interest in the
+      Excess Weight of the Kilobar to the redeeming and withdrawing Holder upon the Bank’s receipt of the
+      payment of the fees and charges payable by the withdrawing and redeeming Holder.
+
+4.6   The provisions of this Clause 4 shall take effect only on and from the Redemption Terms Effective
+      Date.
+
+5.    Rights of the Bank
+
+5.1   Each Holder irrevocably appoints the Bank to be the Holder’s attorney and on the Holder’s behalf and
+      in the Holder’s name or otherwise to execute and do all such assurances, deeds, acts and things
+      which may or ought to be done in the name of the Holder and on the Holder’s behalf to exercise all or
+      any of the rights, powers, authorities and discretions conferred by these Gold Token Terms on the
+      Bank to seal and deliver and otherwise perfect any deed, assurance, agreement, instrument or act
+      which we may deem proper in or for the purpose of exercise any of such rights, powers, authorities
+      and discretions and each Holder hereby ratifies and confirms and agrees to ratify and confirm
+      whatsoever the Bank as attorney shall do or purport to do by virtue of these Gold Token Terms.
+
+5.2   The Bank is entitled to, in our sole and absolute discretion:
+
+      (a)     carry on any checks before accepting or processing any transfers of Gold Tokens, which may
+              result in delays in any transfers of Gold Tokens;
+
+      (b)     disclose or report any information relating to your holding of, purchase, sale or trading of Gold
+              Tokens to any Relevant Authority;
+
+      (c)     refuse to accept or process any transfers of Gold Tokens;
+
+      (d)     reverse any transfers of Gold Tokens;
+
+
+
+
+                                                                                                             20
+      (e)     rectify the Bank’s separate off-chain records, as maintained by the Bank under Clause 5.3 of
+              these Gold Token Terms;
+
+      (f)     freeze or suspend withdrawals of Custodied Gold or redemptions of Gold Tokens; or
+
+      (g)     take any other action for the purposes or in connection with these Gold Token Terms that we
+              deem reasonable or appropriate,
+
+      and in each case including for:
+
+      (i)     compliance with any Relevant Law or the directions or requests of any Relevant Authority,
+              including any Relevant Law or any such direction or request that relates to anti-money
+              laundering, countering the financing of terrorism, countering proliferation financing, sanctions,
+              fraud or financial crime;
+
+      (ii)    protecting the integrity of the Gold Tokens or the interests of Holders, including in the event
+              that any Holder has lost control of any wallet holding any Gold Token or of any disruption to
+              or malfunction of the Blockchain; or
+
+      (iii)   any other reason that the Bank deems appropriate in our sole and absolute discretion.
+
+      The Bank shall not be responsible or liable for any Losses arising out of any such action taken, unless
+      any such Losses are directly caused by the Bank’s gross negligence, wilful misconduct or fraud.
+
+5.3   The Bank will maintain separate off-chain records of the ownership of the Gold Tokens and the
+      Corresponding Custodied Gold, and of transfers and other transactions in respect of the Gold Tokens
+      and the Corresponding Custodied Gold. The off-chain records shall prevail over the records on the
+      Blockchain in the event of any inconsistency and the off-chain records shall be the definitive records
+      and conclusive irrefutable evidence of the ownership of the Gold Tokens and the Corresponding
+      Custodied Gold, and of transfers and all other transactions in respect of the Gold Tokens and the
+      Corresponding Custodied Gold, notwithstanding any other provision of these Gold Token Terms.
+
+6.    Fees and Charges
+
+6.1   A Holder shall pay such fees and charges (including any third party fees, taxes, duties, costs or
+      expenses) as specified in our published fee schedule or otherwise notified to you. We may revise our
+      fee and charges from time to time and will notify you in advance of any such revisions or changes.
+
+6.2   The Bank shall have no responsibility or liability whatsoever for any taxes, duties, levies, fees, charges
+      or other costs or expenses that may be imposed on or incurred by the Holder in connection with the
+      purchase, sale, holding or dealing in the Gold Tokens or the ownership or the withdrawal or receipt of
+      delivery of the Withdrawn Kilobar(s). Each Holder shall be liable for and shall bear all such taxes,
+      duties, levies, fees, charges or other costs or expenses.
+
+6.3   Without prejudice and in addition to any rights the Bank may have under these Gold Token Terms or
+      any agreement or under law, the Bank shall have a general lien, right of lien, right of retention, pledge
+      and security interest over the Custodied Gold, and the Bank has a right to retain or, in relation to a
+      Holder, not permit the withdrawal of any Kilobar forming part of the Custodied Gold or the redemption
+      of any Gold Tokens until the satisfaction of all fees, charges, costs, expenses, liabilities or any other
+      amounts that the Holder owes to the Bank under these Gold Token Terms.
+
+7.    Exclusion and Limitation of Liability
+
+7.1   The Bank shall not be responsible or liable under any circumstance whatsoever for any Losses that
+      may arise, or that the Holders may suffer or incur arising from or in connection with these Gold Token
+      Terms, including any defects, damage, theft, destruction, confiscation, seizure or requisition of the
+      Custodied Gold, unless such Losses are directly caused by the Bank’s gross negligence, wilful
+
+
+
+                                                                                                             21
+      misconduct or fraud. Without prejudice to the generality of the above, the Bank is not responsible or
+      liable for any Losses that each Holder may suffer or incur because of:
+
+      (a)     any of the Holder’s acts or omissions or the acts or omissions of any of the Holder’s agents;
+
+      (b)     the Bank’s exercise of our rights to not carry out any of the Holder’s instructions or requests
+              or any of the Bank’s other rights, powers or discretions;
+
+      (c)     any action that the Bank may take that we deem necessary or appropriate in our sole and
+              absolute discretion for the purposes of complying with Relevant Laws;
+
+      (d)     any ordinary leakage, ordinary loss in weight or volume, shrinkage, or ordinary wear and tear;
+
+      (e)     any changes or movements in the market price of gold;
+
+      (f)     any transportation of the Kilobars;
+
+      (g)     any confiscation, seizure or other governmental actions;
+
+      (h)     any nuclear, chemical, biological or other contamination;
+
+      (i)     any:
+
+              (i)     unauthorised access to, or use of, the Bank’s or any Third Party Service Provider’s
+                      systems, networks, software or data, including by way of hacking, phishing, social
+                      engineering, credential theft, or the deployment of malicious code;
+
+              (ii)    ransomware attack, malware infection, or other destructive software event affecting
+                      the systems of the Bank or those of any Third Party Service Provider;
+
+              (iii)   use or operation of any computer, computer system, computer software program,
+                      malicious code, computer virus or computer process or any other electronic system
+                      as a means of inflicting harm on the Bank or any Third Party Service Provider; or
+
+              (iv)    any analogous event involving unauthorised third party interference with the systems
+                      of the Bank or those of any Third Party Service Provider; or
+
+      (j)     any Force Majeure Event.
+
+7.2   The Bank shall not be liable under any circumstance whatsoever for any indirect, consequential or
+      special Losses, including loss of profits, revenue, business opportunity or reputation, business
+      interruption, loss of market, whether or not caused by our fault or neglect and whether or not we had
+      knowledge that such Losses might be incurred.
+
+7.3   Without prejudice to and in addition to any other provision of these Gold Token Terms, where the Bank
+      is liable for any Losses that a Holder may suffer or incur, the Bank’s liability shall be limited to the
+      market value of the Holder’s Gold Tokens at the time of the Loss, or where the Loss is caused by the
+      performance or any act or omission of any Third Party Service Provider, the lower of (a) the maximum
+      amount that the Bank may recover from such Third Party Service Provider under any back-to-back
+      arrangement that the Bank may have with such Third Party Service Provider in connection with these
+      Gold Token Terms or (notwithstanding Clause 2.5 of these Gold Token Terms) any insurer from whom
+      the Bank may have obtained insurance coverage over the Gold Tokens or the Custodied Gold, and
+      (b) the market value of the Holder’s Gold Tokens at the time of the Loss. Where any amount recovered
+      from a Third Party Service Provider under a back-to-back arrangement or any insurer is referable to
+
+
+                                                                                                           22
+      the Losses of more than one Holder, such recovered amount shall be pro-rated amongst the affected
+      Holders in such manner as the Bank deems fit in its sole and absolute discretion.
+
+8.    Indemnity
+
+8.1   Each Holder shall promptly indemnify the Bank against any claim, demand, action or proceeding that
+      may be brought against us and all Losses which may be incurred or suffered by us or our Affiliates,
+      directors, officers, employees, servants, representatives, agents, or Third Party Service Providers as
+      a result of or arising from or otherwise in connection with:
+
+      (a)      the Holder’s breach of any provision of these Gold Token Terms;
+
+      (b)      our reasonable exercise, in good faith, of our rights pursuant to these Gold Token Terms; or
+
+      (c)      us properly acting in accordance with the provisions of these Gold Token Terms or the
+               Holder’s instructions.
+
+9.    Governing Law, Dispute Resolution and Others
+
+9.1   These Gold Token Terms shall be governed by and construed in accordance with Singapore law. You
+      irrevocably submit to the non-exclusive jurisdiction of the Singapore courts with respect to any dispute
+      arising out of or in connection with these Gold Token Terms, including any question regarding its
+      existence, validity or termination.
+
+9.2   Severability
+
+      If any provision of these Gold Token Terms or part thereof is rendered void, invalid, illegal or
+      unenforceable, it shall be rendered void, invalid, illegal or unenforceable only to that extent and it shall
+      in no way affect or prejudice the enforceability of the remainder of such provision or the other
+      provisions of these Gold Token Terms. Such provision shall be struck and severed from these Gold
+      Token Terms to the extent it is void, invalid, illegal or unenforceable, and the remaining provisions of
+      these Gold Token Terms shall not be affected thereby.
+
+9.3   Waiver
+
+      No failure or delay to exercise or enforce any of the Bank’s rights under these Gold Token Terms shall
+      be deemed to be a waiver of any such rights or operate so as to bar the exercise or enforcement
+      thereof at any subsequent time or times. Waiver of any right arising from a breach or non-performance
+      of these Gold Token Terms or arising upon default under these Gold Token Terms shall be in writing
+      and signed by the Bank.
+
+9.4   Rights of Third Parties
+
+      Unless expressly provided to the contrary in these Gold Token Terms, a person who is not a party to
+      these Gold Token Terms has no right under the Contracts (Rights of Third Parties) Act 2001 of
+      Singapore to enforce, or enjoy the benefit of, any provision in these Gold Token Terms.
+
+10.   Definitions
+
+      In these Gold Token Terms, unless the context requires otherwise, the following terms shall have the
+      meanings as set out below.
+
+      “Affiliate” means, in relation to the Bank, (a) any entity controlled, directly or indirectly by the Bank,
+      (b) any entity that controls, directly or indirectly the Bank or (c) any entity, directly or indirectly, under
+      common control with the Bank; and “control” of any entity or person means ownership of a majority of
+      the voting power of the entity or person.
+
+      “Corresponding Custodied Gold” means a mass of the Custodied Gold in the ratio of one gram to
+      one whole Gold Token. By way of illustration, the quantity of Corresponding Custodied Gold to 0.225
+
+
+
+                                                                                                                 23
+Gold Token would be 0.225 gram of Custodied Gold, and the quantity of Corresponding Custodied
+Gold to 2.668 Gold Tokens would be 2.668 grams of Custodied Gold.
+
+“Current Location” has the meaning given to it in Clause 2.3(a) of these Gold Token Terms.
+
+“Custodied Gold Location” has the meaning given to it in Clause 2.3 of these Gold Token Terms.
+
+“Excess Weight” has the meaning given to it in Clause 4.5 of these Gold Token Terms.
+
+“Exchange” means the trading system operated by or on behalf of DBS Digital Exchange Pte. Ltd..
+
+“Force Majeure Event” means any payment or communication system failure, power failure, computer
+breakdown, mechanical fault or failure, problem or fault in any hardware, software or
+telecommunication links, government restrictions, intervention, emergency procedures, suspension of
+trading, civil disorder, act or threatened act of terrorism, natural disaster, war, pandemic, epidemic,
+strike, a material change in monetary, political, financial or economic conditions or any other
+circumstances beyond the Bank’s control.
+
+“Losses” means all and any losses, whether direct or consequential (including physical loss, wrong
+delivery or destruction of, or damage to the Custodied Gold), damages, costs, expenses (including all
+taxes, duties or other levies and legal fees on a full indemnity basis), charges, penalties, actions, suits,
+proceedings, claims, demands and all other liabilities of whatsoever nature or description howsoever
+arising.
+
+“Minimum Redemption Multiple” has the meaning given to it in Clause 4.1 of these Gold Token
+Terms.
+
+“New Location” has the meaning given to it in Clause 2.3(a) of these Gold Token Terms.
+
+“Redemption Terms Effective Date” means the date designated by the Bank as the date on which
+the provisions of Clause 4 of these Gold Token Terms take effect.
+
+“Relevant Authority” means any governmental or regulatory authority, agency, department or body,
+any regulator or other regulatory body, any law enforcement agency, any court, tribunal or other judicial
+body, any central bank or any tax or revenue authority or any fiscal or monetary authority, any statutory
+body, any self-regulatory organisation, or any market, exchange, clearing house, trade repository,
+electronic trading platform, depository system or other market infrastructure, in any jurisdiction
+(whether in Singapore or elsewhere).
+
+“Relevant Laws” means all and any relevant laws (including statutory enactments and judgments of
+any court, tribunal or other judicial body, and any form of unwritten or uncodified laws) of Singapore
+or any other jurisdiction, rules, regulations, orders, rulings, directives, notices, circulars, decrees, bye-
+laws, policy statements, guidelines, practice notes, interpretations, standards, consultation papers,
+requirements, custom, usage or general commercial and regular banking practices (whether or not
+having the force of law) of any governmental or regulatory authority, agency, department or body, any
+regulatory or other regulatory body, any law enforcement agency, any central bank or any tax or
+revenue authority or any fiscal or monetary authority, any statutory body, any self-regulatory
+organisation, or any market, exchange, clearing house, trade repository, electronic trading platform,
+depository system or other market infrastructure, in any jurisdiction (whether in Singapore or
+elsewhere).
+
+“Specified Location” has the meaning given to it in Clause 2.3 of these Gold Token Terms.
+
+“Third Party Service Provider” has the meaning given to it in Clause 2.7 of these Gold Token Terms.
+
+“Withdrawn Kilobar(s)” has the meaning given to it in Clause 4.2(a) of these Gold Token Terms.
+
+
+
+
+                                                                                                          24
+

@@ -1,0 +1,10 @@
+{
+ "conda-devolo-0912": {
+  "url": "https://conda-capital.com/kampagnen/devolo-solutions-gmbh-anleihe",
+  "horaUtc": "2026-12-09T14:14:35Z",
+  "http": 200,
+  "archivo": "fuentes/conda-devolo-0912.txt",
+  "sha256": "6b0ef3fc000d0efb70990134ce9d407c5cdc3ad02b77543221115c809b633dcc",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

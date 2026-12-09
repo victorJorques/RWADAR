@@ -1,0 +1,162 @@
+{
+ "radar-bitfinex-securities-web": {
+  "url": "https://www.bitfinex.com/securities/",
+  "horaUtc": "2026-12-09T14:24:41Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bitfinex-securities-web.txt",
+  "sha256": "fb88e6772c5b0c7b8b04535ed4a381b1a763a8e30cd401fa0e7d151838bdc0cb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bitwise-pplus": {
+  "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+  "horaUtc": "2026-12-09T14:24:52Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bitwise-pplus.txt",
+  "sha256": "28e05f6278aa24f269d96ee50abf2a28e79518f9779e9b03a9c4f906016dd8d1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-09T14:25:58Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-duk.txt",
+  "sha256": "816a14fd8722d89c147ce1f3c499cf7e8bb31ceabe2d113410dfce1c8945d14b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-chinaamc-fondo-usd": {
+  "url": "https://www.chinaamc.com.hk/detail?fundId=FUSDDMMF&fundName=ChinaAMC-USD-Digital-Money-Market-Fund-%28Tokenized-Class-%28Primary-and-Secondary%29%29",
+  "horaUtc": "2026-12-09T14:24:57Z",
+  "http": 200,
+  "archivo": "fuentes/radar-chinaamc-fondo-usd.txt",
+  "sha256": "48ffba2e5ceda216a6d99c87eeaca5658b04f4000fb228914ce6bdbf74170233",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-colb-web": {
+  "url": "https://www.colb.finance/",
+  "horaUtc": "2026-12-09T14:26:18Z",
+  "http": 200,
+  "archivo": "fuentes/radar-colb-web.txt",
+  "sha256": "b7e3ca66a765032d2f31a1d86d047fab9bec56b35f7c6bcebec7c2a6a96dd43e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-edinet-dsquare-shinsapporo-registro": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "horaUtc": "2026-12-09T14:29:09Z",
+  "http": 200,
+  "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+  "sha256": "f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902",
+  "nota": "PDF público, texto con pdftotext; nombres de personas retirados"
+ },
+ "radar-hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-09T14:25:31Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-c16-emision.txt",
+  "sha256": "72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "radar-kucoin-anuncio-xstocks": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+  "horaUtc": "2026-12-09T14:25:14Z",
+  "http": 200,
+  "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+  "sha256": "9fea55923dcbd732d843cfb41358593daac1f656713a45b66c66ab8ccd5e7233",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados"
+ },
+ "radar-mesh-sobre": {
+  "url": "https://www.mesh.trade/about-us/",
+  "horaUtc": "2026-12-09T14:27:50Z",
+  "http": 200,
+  "archivo": "fuentes/radar-mesh-sobre.txt",
+  "sha256": "5cf8d21cb9932c01e8551c4a0fdbd6472da4d9bba011309df4189bc9f6ca5ee4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-nexbridge-emisiones": {
+  "url": "https://sv.nexbridge.finance/issuances",
+  "horaUtc": "2026-12-09T14:25:02Z",
+  "http": 200,
+  "archivo": "fuentes/radar-nexbridge-emisiones.txt",
+  "sha256": "b6486f599add7f28975af6f54032b0605d517a55b3136dfa158b30c242f9f0a8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-panthertrade-camff": {
+  "url": "https://www.panthertrade.com/en/markets/CAMFFHKD-CC/profile",
+  "horaUtc": "2026-12-09T14:24:37Z",
+  "http": 200,
+  "archivo": "fuentes/radar-panthertrade-camff.txt",
+  "sha256": "a7e35915498f3afd4e1e688949440886eca33753660bfb65ed16c467f11ca75b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-panthertrade-cumfu": {
+  "url": "https://www.panthertrade.com/en/markets/CUMFUUSD-CC/profile",
+  "horaUtc": "2026-12-09T14:24:30Z",
+  "http": 200,
+  "archivo": "fuentes/radar-panthertrade-cumfu.txt",
+  "sha256": "cac9a138a381fcecaffda2117f377d11ab10f055005b5f16a7695f473330137f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-paxg-occ": {
+  "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+  "horaUtc": "2026-12-09T14:25:31Z",
+  "http": 200,
+  "archivo": "fuentes/radar-paxg-occ.txt",
+  "sha256": "f21564dc5e73abee56adab8afd8d374932ae3b8e696d4326ff350dcea1d68239",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "radar-plume-vaults": {
+  "url": "https://app.plume.org/vaults",
+  "horaUtc": "2026-12-09T14:24:47Z",
+  "http": 200,
+  "archivo": "fuentes/radar-plume-vaults.txt",
+  "sha256": "029a46e52a215cc628b6fda3a9071a98926e17663bf10d1ae129f5af29e865c5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-shard-web": {
+  "url": "https://shard.africa/",
+  "horaUtc": "2026-12-09T14:28:43Z",
+  "http": 200,
+  "archivo": "fuentes/radar-shard-web.txt",
+  "sha256": "ea68002b6bb4fa05abe98607e475335489c266aae0183f7a31006a957a86eec8",
+  "nota": "HTML público leído con curl (agente por defecto, sin sesión); la copia es su texto, sin etiquetas, guiones ni estilos"
+ },
+ "radar-spiko-regafi-pasaporte-es": {
+  "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+  "horaUtc": "2026-12-09T14:28:41Z",
+  "http": 200,
+  "archivo": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+  "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "radar-stake-tokenized": {
+  "url": "https://getstake.com/tokenized",
+  "horaUtc": "2026-12-09T14:25:47Z",
+  "http": 200,
+  "archivo": "fuentes/radar-stake-tokenized.txt",
+  "sha256": "4132de1395ed34bd8772531f2d15b79d2ae87aede9b65a7c7884c9f6833209cb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-token-city-cnmv-erir": {
+  "url": "https://api.cnmv.es/portal/Consultas/esi/erir_esi?nif=A25988981",
+  "horaUtc": "2026-12-09T14:25:38Z",
+  "http": 200,
+  "archivo": "fuentes/radar-token-city-cnmv-erir.txt",
+  "sha256": "e339c5075615e29c559622dd3b110f239d37e50e5becc18fe3781beba6aa8275",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-token-city-exchange": {
+  "url": "https://exchange.token-city.com/es",
+  "horaUtc": "2026-12-09T14:36:04Z",
+  "http": 403,
+  "archivo": "fuentes/radar-token-city-exchange.txt",
+  "sha256": "71c31d96911f70364f334f3743a1ba06d7e0a8ff6594c3bf048f56dfa250248f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-tribe-web": {
+  "url": "https://tribeinvest.co/",
+  "horaUtc": "2026-12-09T14:25:53Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tribe-web.txt",
+  "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "nota": "Portadas de las plataformas nuevas de la entrega 2026-12-09.3. Hoy no se generan fotos: la portada es la escena vectorial propia de RWAdar (la de reserva de las fichas, escenas.mjs), sin texto, en 1024×1024 (portadas.mjs). «foto» guarda el encargo para cuando se genere con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json.",
+ "portadas": [
+  {
+   "empresa": "DBS",
+   "maestro": "dbs.webp",
+   "escena": {
+    "nombre": "oro",
+    "op": {},
+    "categoria": "Materias primas"
+   },
+   "herramienta": "Escena vectorial propia de RWAdar (motor de las ilustraciones de las fichas; sin foto generada)",
+   "descripcionVisual": "Dibujo isométrico de lingotes de oro sin marca junto a la puerta de una cámara acorazada, por el token de oro físico del banco de Singapur; no es su cámara ni su oro.",
+   "paginaReferencia": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+   "foto": {
+    "semilla": 1209,
+    "prompt": "stack of plain unmarked gold bars on a steel shelf inside a bank vault, soft even light, no signs or logos, no people"
+   }
+  },
+  {
+   "empresa": "NORVAULT",
+   "maestro": "norvault.webp",
+   "escena": {
+    "nombre": "empresa",
+    "op": {
+     "forma": "oficina"
+    },
+    "categoria": "Materias primas"
+   },
+   "herramienta": "Escena vectorial propia de RWAdar (motor de las ilustraciones de las fichas; sin foto generada)",
+   "descripcionVisual": "Dibujo isométrico de un edificio de oficinas sobre una plataforma, por el emisor de Liechtenstein de notas tokenizadas ligadas a arte; no es su sede ni la obra.",
+   "paginaReferencia": "https://www.cantra.io/",
+   "foto": {
+    "semilla": 1219,
+    "prompt": "an empty museum gallery room with blank canvases on white walls, soft daylight from skylights, no signs or logos, no people"
+   }
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+  "fecha": "2026-12-09",
+  "fuentesNuevas": 8,
+  "correctas": 8,
+  "contraste": [
+    {
+      "id": "dbs-pgt-nota",
+      "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+      "horaUtc": "2026-12-09T13:50:42Z",
+      "copia": "fuentes/dbs-pgt-nota.txt",
+      "sha256": "5e3c589c0772291dacf9bad4223b82c2abe054a6f595b70e92092d07d556460e",
+      "comprobaciones": [
+        "DBS has launched the Physical Gold Token \\(PGT\\), making it the first bank in Singapore to offer tokenised physical gold",
+        "Each PGT is backed by one gram of physical gold held in a dedicated DBS vault in Singapore",
+        "via the DBS digibank app",
+        "One gram, and in multiples of 0.01 gram thereafter"
+      ],
+      "ok": true
+    },
+    {
+      "id": "dbs-pgt-producto",
+      "url": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+      "horaUtc": "2026-12-09T13:51:22Z",
+      "copia": "fuentes/dbs-pgt-producto.txt",
+      "sha256": "b7c3dd136268f6bd436ac4960020e9223f52dd27bb66fb0f256cd8375dc910ba",
+      "comprobaciones": [
+        "Must hold an eligible DBS/POSB deposit account",
+        "Subject to residency and nationality eligibility requirements",
+        "Buy, sell and manage your gold holdings 24/7 on digibank"
+      ],
+      "ok": true
+    },
+    {
+      "id": "dbs-pgt-condiciones",
+      "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf",
+      "horaUtc": "2026-12-09T13:52:05Z",
+      "copia": "fuentes/dbs-pgt-acuerdo.txt",
+      "sha256": "45460b0abb60c1ac5cc0c52d0e118f7942fa03fe90593e29352e3aee8ce573b7",
+      "comprobaciones": [
+        "permissioned tokens on the Ethereum blockchain",
+        "DBS Bank Ltd. \\(the .Bank., .we., .us. or .our.\\) is the issuer of tokens",
+        "Up to 3% of prevailing XAU rate"
+      ],
+      "ok": true
+    },
+    {
+      "id": "dbs-mas",
+      "url": "https://eservices.mas.gov.sg/fid/institution/detail/166-DBS-BANK-LTD",
+      "horaUtc": "2026-12-09T13:52:05Z",
+      "copia": "fuentes/dbs-mas.txt",
+      "sha256": "8e41abb644d53f1d3880924ea25dd0bd9cb5dbe57916ffe6dd46104cbafcb44d",
+      "comprobaciones": [
+        "DBS BANK LTD\\.",
+        "Local Bank",
+        "Providing Custodial Services"
+      ],
+      "ok": true
+    },
+    {
+      "id": "norvault-ampliacion",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+      "horaUtc": "2026-12-09T13:53:43Z",
+      "copia": "fuentes/norvault-ampliacion-ritzau.txt",
+      "sha256": "4044d21982003a815dd6db6afd0b185ab80ca310127bf45ac670d07fb0a3b89f",
+      "comprobaciones": [
+        "the book now closing on Friday 11 December 2026",
+        "Retail offers of Notes, including exchange consideration, are made only in Germany and Liechtenstein",
+        "NORVAULT AG is a Liechtenstein special-purpose corporate issuer",
+        "Commercial Register no. FL-0002.761.173-3, with LEI 254900QHVFHX36BTQL05",
+        "CanTra GmbH is the coordinator under BMCP GmbH.s regulatory responsibility",
+        "Neither BaFin, the FMA nor another regulator has approved or endorsed the Notes"
+      ],
+      "ok": true
+    },
+    {
+      "id": "norvault-lanzamiento",
+      "url": "https://uk.finance.yahoo.com/news/norvault-ag-launches-bacon-series-060600347.html",
+      "horaUtc": "2026-12-09T13:52:55Z",
+      "copia": "fuentes/norvault-lanzamiento-yahoo.txt",
+      "sha256": "ed5f3ea55c321ba2300f7a9c29ab3e2707385f8f3ba2f77d56307fb4c85dd385",
+      "comprobaciones": [
+        "Note ISIN: LI1607214833",
+        "Investors acquire no ownership interest in the shares or artwork"
+      ],
+      "ok": true
+    },
+    {
+      "id": "norvault-gleif",
+      "url": "https://api.gleif.org/api/v1/lei-records/254900QHVFHX36BTQL05",
+      "horaUtc": "2026-12-09T13:54:30Z",
+      "copia": "fuentes/gleif-norvault.txt",
+      "sha256": "aa3b20af6936ae5b7399d068fd70aba7f91ae61c51749bd2fdb249e72a3d033f",
+      "comprobaciones": [
+        "254900QHVFHX36BTQL05",
+        "FL-0002.761.173-3",
+        "ACTIVE"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bafin-bmcp",
+      "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=155626",
+      "horaUtc": "2026-12-09T13:54:25Z",
+      "copia": "fuentes/bafin-bmcp.txt",
+      "sha256": "e61d527d9c2240391720ed6080ad1f435eaaa07f57104aa3e40bef1ca22ea5d3",
+      "comprobaciones": [
+        "BMCP GmbH",
+        "Wertpapierinstitut",
+        "10155626",
+        "Anlagevermittlung"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 265 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-09.json (comprobar-radar.mjs y cambios-radar.json)."
+}

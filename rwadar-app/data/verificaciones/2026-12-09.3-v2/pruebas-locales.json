@@ -1,0 +1,148 @@
+{
+  "tipo": "ensayo_local_pglite",
+  "ejecutadoEl": "2026-12-09T15:28:09.544Z",
+  "etiqueta": "2026-12-09.3",
+  "revisionAnterior": "9b14f6b0-0017-cb30-1d14-91a35b28a160",
+  "revisionNueva": "081cdb62-ee5f-b03b-c3e8-a2557d67d509",
+  "sha256AplicarYAprobar": "1accc4645a7335a92fff1aa019566d68e21533c365a6b1a8b2f31bff2f7a3f62",
+  "pruebas": [
+    "inventario: una transacción serializable; guarda (publicada 9b14f6b0 con su huella 9b14f6b00017…, catálogo no retirado, solo el día de España 09/12 (retira CONDA, que cierra ese día; las fichas valen como mínimo hasta el 2026-12-11), destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 2 plataformas, con guarda y comprobación de que quedan exactas); inserts idempotentes en rwadar_catalogo (1 en revisiones, 273 en fuentes, 126 en plataformas, 499 en plataforma_fuentes, 177 en alertas, 198 en alerta_fuentes, 54 en ofertas); aprobación al final; sin DDL, borrados, updates en public, permisos, Auth ni funciones",
+    "cadena de producción (seed antes de ARTEX + 45 lotes, del 2026-10-22 a la 2026-12-09.2): la publicada es la 9b14f6b0",
+    "antes de aplicar, PGlite enseña la 2026-12-09.2 local (124 plataformas, 48 ofertas 31/13/4, documentación idéntica; migraciones 46 y 45 aplicadas tras la 2026-12-08; la 47 aún no estaba aplicada en producción al leer) y lo leído como visitante en lectura-publica/",
+    "idempotente: aplicarla dos veces da lo mismo",
+    "public.plataformas: las 129 de antes, idénticas, y las 2 nuevas exactas (126 en el radar y 5 descartadas); regiones, igual; public.fuentes, cambios de estado, avisos y emisiones, intactos (dar de alta no avisa a nadie); las revisiones anteriores se conservan y la nueva queda aprobada",
+    "Spiko, publicada: en sus 7 ofertas la métrica y la referencia de la rentabilidad publicada dicen lo mismo que la rentabilidad mostrada; las 3 clases nuevas de Smart Cash dan España como la clase en euros («Disponible desde España según la fuente»)",
+    "NORVAULT, hasta el 11/12 incluido (su tarjeta oculta las cifras desde el 12/12); DBS, HashKey JX y grBENJI y NORVAULT, no disponibles en España: dbs «No disponible desde España según la fuente»; norvault «No disponible desde España según la fuente»; hashkey «No disponible desde España según la fuente»; hashkey «No disponible desde España según la fuente»",
+    "publicada la revisión nueva: 126 plataformas y 54 ofertas (37 principales, 13 de reventa y 4 en camino); 7 nuevas y 1 retirada (conda-devolo-bono-2026); Cartagena 16 idéntica byte a byte y Hausera, salvo la fecha de consulta de sus fuentes; las 2 plataformas y las 7 ofertas nuevas, con sus datos de altas.json; las demás ofertas y plataformas, iguales a la 2026-12-09.2 salvo la revisión, el manifiesto del lote y las fechas de consulta del radar (7 plataformas con texto del radar cambiado); las 5 descartadas, iguales",
+    "lector de la web (validarLotePublicoV2) y de la app (adaptarCatalogoV2): aceptan 126 plataformas y 54 ofertas con 4 en camino; el lote vale del 09/12 al 29/12 y caduca el 30/12; cada tarjeta vale como mínimo hasta el 2026-12-11; las tarjetas de antes no cambian",
+    "sincronizador real con estas vistas: 126 plataformas, 54 ofertas y 5 descartadas (CSV de 131 filas); sin añadir las 9 páginas nuevas a la lista cerrada las fichas no se generan; con la lista nueva salen 185 páginas, las 9 nuevas incluidas y en el sitemap",
+    "worker con la lista nueva: las 9 fichas nuevas (ofertas y plataformas) se sirven",
+    "si la revisión nueva y sus plataformas ya estaban dentro, el aplicador la aprueba y la publica sin duplicar ni cambiar filas",
+    "falla y no deja nada: la publicada no es la 2026-12-09.2 (es la 2026-12-02.2, c298f792) → Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+    "falla y no deja nada: la revisión publicada con otra huella → La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+    "falla y no deja nada: el catálogo está retirado → Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+    "falla y no deja nada: la revisión destino ya existe con otra huella → La revisión destino existe con otra identidad o está retirada",
+    "falla y no deja nada: aplicada después del último día vigente (lote caducado) → Lote caducado: sus fichas valían hasta el 11/12/2026. No aplicar este lote.",
+    "falla y no deja nada: una plataforma del radar no está en public.plataformas (catálogo incompleto) → Catálogo incompleto: se conserva el lote anterior",
+    "falla y no deja nada: aplicada otro día (el 10/12: CONDA ya cerró y las cifras son del 09/12) → Lote de otro día: retira CONDA devolo, cuya campaña terminaba el 09/12/2026, y lleva cifras de ese día. No aplicar este lote.",
+    "si la migración 47 (Etherfuse, «mensual») se aplica antes, el lote se aplica igual y no toca ese texto"
+  ],
+  "casos": [
+    {
+      "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
+      "falla": false,
+      "publicada": "081cdb62-ee5f-b03b-c3e8-a2557d67d509"
+    },
+    {
+      "caso": "la publicada no es la 2026-12-09.2 (es la 2026-12-02.2, c298f792)",
+      "falla": true,
+      "error": "Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión publicada con otra huella",
+      "falla": true,
+      "error": "La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el catálogo está retirado",
+      "falla": true,
+      "error": "Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión destino ya existe con otra huella",
+      "falla": true,
+      "error": "La revisión destino existe con otra identidad o está retirada",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada después del último día vigente (lote caducado)",
+      "falla": true,
+      "error": "Lote caducado: sus fichas valían hasta el 11/12/2026. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma del radar no está en public.plataformas (catálogo incompleto)",
+      "falla": true,
+      "error": "Catálogo incompleto: se conserva el lote anterior",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada otro día (el 10/12: CONDA ya cerró y las cifras son del 09/12)",
+      "falla": true,
+      "error": "Lote de otro día: retira CONDA devolo, cuya campaña terminaba el 09/12/2026, y lleva cifras de ese día. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "con la migración 47 (Etherfuse) aplicada antes en producción",
+      "falla": false,
+      "publicada": "081cdb62-ee5f-b03b-c3e8-a2557d67d509"
+    }
+  ],
+  "inventario": {
+    "rwadar_catalogo.revisiones": 1,
+    "rwadar_catalogo.fuentes": 273,
+    "rwadar_catalogo.plataformas": 126,
+    "rwadar_catalogo.plataforma_fuentes": 499,
+    "rwadar_catalogo.alertas": 177,
+    "rwadar_catalogo.alerta_fuentes": 198,
+    "rwadar_catalogo.ofertas": 54,
+    "public.regiones": 0,
+    "public.plataformas": 2
+  },
+  "lecturaPublica": true,
+  "tarjetasNuevas": {
+    "spiko-smart-cash-dolar": {
+      "minimo": "Desde 1 USD",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-smart-cash-libra": {
+      "minimo": "Desde 1 GBP",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-smart-cash-franco-suizo": {
+      "minimo": "Desde 1 CHF",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "dbs-oro-fisico-tokenizado": {
+      "minimo": "Desde 1 gramo de oro (unos 160 SGD el 08/12/2026, según DBS); después, de 0,01 en 0,01 gramos",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Salida: Venta a DBS en la app digibank, 24/7, con su margen; el canje por oro físico (lotes de 1 kg) aún no está disponible",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "norvault-bacon-series-001": {
+      "minimo": "El emisor no publica un mínimo; cada nota cuesta 73,50 € (70 € más 3,50 € de comisión)",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Salida: Sin vencimiento fijo ni mercado: las notas no cotizan y nadie se compromete a recomprarlas",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "hashkey-jx-sbi-dividendo-japon": {
+      "minimo": "Sin leer: la ficha de HashKey bloqueó la lectura el 09/12/2026",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Reembolso: Suscripción y reembolso en USDC en HashKey Earn; plazos sin leer",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "hashkey-grbenji": {
+      "minimo": "Sin leer: la ficha de HashKey bloqueó la lectura el 09/12/2026",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Reembolso: Sin leer: la ficha de HashKey con las condiciones de suscripción y reembolso bloqueó la lectura el 09/12/2026",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    }
+  },
+  "resultado": "correcto"
+}

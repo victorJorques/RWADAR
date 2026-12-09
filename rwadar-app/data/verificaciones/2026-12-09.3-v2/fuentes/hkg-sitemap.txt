@@ -1,0 +1,29 @@
+This document cannot be formatted as intended. It uses XSLT, which the browser does not support. You might be able to install a browser extension that allows you to view it.
+
+<?xml-stylesheet type="text/xsl" href="https://group.hashkey.com/wp-sitemap-index.xsl" ?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<sitemap>
+<loc>https://group.hashkey.com/wp-sitemap-posts-post-1.xml</loc>
+</sitemap>
+<sitemap>
+<loc>https://group.hashkey.com/wp-sitemap-posts-page-1.xml</loc>
+</sitemap>
+<sitemap>
+<loc>https://group.hashkey.com/wp-sitemap-posts-products-1.xml</loc>
+</sitemap>
+<sitemap>
+<loc>https://group.hashkey.com/wp-sitemap-taxonomies-category-1.xml</loc>
+</sitemap>
+<sitemap>
+<loc>https://group.hashkey.com/wp-sitemap-taxonomies-catalogues-1.xml</loc>
+</sitemap>
+<sitemap>
+<loc>https://group.hashkey.com/wp-sitemap-taxonomies-time-1.xml</loc>
+</sitemap>
+<sitemap>
+<loc>https://group.hashkey.com/wp-sitemap-taxonomies-tabs-1.xml</loc>
+</sitemap>
+<sitemap>
+<loc>https://group.hashkey.com/wp-sitemap-users-1.xml</loc>
+</sitemap>
+</sitemapindex>

@@ -56,6 +56,9 @@ export const SPIKO = {
   'spiko-letras-del-tesoro-euro': { clase: 'EUTBL', campo: 'monthlyYield' },
   'spiko-letras-del-tesoro-dolar': { clase: 'USTBL', campo: 'monthlyYield' },
   'spiko-smart-cash-euro': { clase: 'eurSAFO', campo: 'dailyYield' },
+  'spiko-smart-cash-dolar': { clase: 'SAFO', campo: 'dailyYield' },
+  'spiko-smart-cash-libra': { clase: 'gbpSAFO', campo: 'dailyYield' },
+  'spiko-smart-cash-franco-suizo': { clase: 'chfSAFO', campo: 'dailyYield' },
 };
 export const RPC = 'https://ethereum-rpc.publicnode.com';
 export const ORACULO_MTBILL = '0x056339c044055819e8db84e71f5f2e1f536b2e5b';

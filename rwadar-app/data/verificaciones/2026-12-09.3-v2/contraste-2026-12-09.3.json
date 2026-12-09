@@ -1,0 +1,237 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-09",
+  "etiqueta": "2026-12-09.3",
+  "revisionAnterior": "9b14f6b0-0017-cb30-1d14-91a35b28a160",
+  "revisionNueva": "081cdb62-ee5f-b03b-c3e8-a2557d67d509",
+  "decision": "Orden de la dirección del 09/12/2026: «lanza la actualización de todo el informe completo», con el documento de investigación del día (segundo barrido). Entra lo que pasa sus fuentes primarias leídas hoy, sin rellenar datos desconocidos: tres clases de Spiko Smart Cash (España, como en la clase en euros, con la misma prueba), el oro en token de DBS, NORVAULT Bacon Series 001 (con los avisos de lo no leído, hasta su cierre del 11/12) y dos productos de HashKey solo para profesionales; dos plataformas nuevas (DBS y NORVAULT). Sale CONDA devolo: su campaña termina esta medianoche. El radar se comprueba entero; sale la web de mercado de Token City, que no se dejó leer, y Token City queda con lo que dice la CNMV. Cartagena 16 queda idéntica y la primera; Hausera, idéntica.",
+  "archivos": {
+    "altas.json": "66cc8e5b05669a57fef1cf8a336f4489bf47e95a437bb75035042787f000f36e",
+    "radar-contraste-2026-12-09.json": "82c2586144a966b4f53da5f0b128146f3caaf818fafa2eeaa9862829f11be979",
+    "cambios-radar.json": "1d88aeeb5eaeb56c6ad4230d43511c00cf21a9a68e06c25071c493eaeda93b3a",
+    "fuentes/lecturas-conda.json": "92464e39fc05dbffb2e82820a3a32307f0dc0a9d86074eb36f5963026a06e3ef",
+    "fuentes/lecturas-dbs-norvault.json": "41155033fe1fb3d0edbbdc093271a6d8da46b83646def9553f100c112d55938e",
+    "fuentes/lecturas-hsk.json": "d484725db8654f74a9ebca8dda2b11e9fb6401bafa4c7ac57c21a5b027de1e43",
+    "fuentes/lecturas-radar-2026-12-09.json": "68eb24923b017b30fd752db15146e3c179ede7587072e2870f762e7ce128bfc2",
+    "fuentes/lecturas-spiko.json": "4e938631121d462215ee101c6719554774d4433ee6be34a68cfd000a0b0fa35d"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "dbs",
+      "norvault"
+    ],
+    "ofertas": [
+      "spiko-smart-cash-dolar",
+      "spiko-smart-cash-libra",
+      "spiko-smart-cash-franco-suizo",
+      "dbs-oro-fisico-tokenizado",
+      "norvault-bacon-series-001",
+      "hashkey-jx-sbi-dividendo-japon",
+      "hashkey-grbenji"
+    ]
+  },
+  "actualizaciones": [],
+  "retiradas": [
+    {
+      "slug": "conda-devolo-bono-2026",
+      "url": "https://conda-capital.com/kampagnen/devolo-solutions-gmbh-anleihe",
+      "literales": [
+        "devolo solutions GmbH - Anleihe",
+        "08:44:25",
+        "402.250 € investiert"
+      ],
+      "lectura": {
+        "id": "conda-devolo-0912",
+        "horaUtc": "2026-12-09T14:14:35Z",
+        "sha256": "6b0ef3fc000d0efb70990134ce9d407c5cdc3ad02b77543221115c809b633dcc"
+      },
+      "motivo": "Campaña que termina hoy: leída el 09/12/2026 a las 14:14:35 UTC (15:14:35 en España), la página de CONDA muestra una cuenta atrás de 08:44:25, que acaba hacia las 23:59 del 09/12 (España). Cierra hoy: no se re-fecha, se retira (regla del 02/12/2026). Sale del escaparate; queda en las revisiones anteriores."
+    }
+  ],
+  "cierres": {
+    "norvault-bacon-series-001": {
+      "fecha": "2026-12-11",
+      "prueba": {
+        "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+        "hora": "2026-12-09T13:53:43Z",
+        "literal": "the book now closing on Friday 11 December 2026",
+        "copia": {
+          "archivo": "fuentes/norvault-ampliacion-ritzau.txt",
+          "sha256": "4044d21982003a815dd6db6afd0b185ab80ca310127bf45ac670d07fb0a3b89f",
+          "contiene": [
+            "Cash and Canton Coin application deadline\t11 Dec 2026"
+          ],
+          "sha256Lectura": "6d5c834f271952fa58331340776a9059424ee8357d045b0970476e8effab1e4e"
+        }
+      }
+    }
+  },
+  "cambiosRadar": [
+    "bitwise-onchain",
+    "chinaamc-hk",
+    "nexbridge",
+    "panthertrade",
+    "plume",
+    "stake",
+    "token-city"
+  ],
+  "lecturasNoValidas": [
+    {
+      "id": "cantra-web",
+      "url": "https://www.cantra.io/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Cloudflare («Sorry, you have been blocked»), también con curl normal a las 13:51:05Z; no se elude. Documentos de la oferta (memorando, condiciones, KID) NO leídos"
+    },
+    {
+      "id": "norvault-ampliacion",
+      "url": "https://www.globenewswire.com/news-release/2026/11/20/3407273/0/en/norvault-ag-extends-the-bacon-series-001-offer-to-11-december-2026.html",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Akamai (AkamaiGHost) también con curl normal a las 13:51:04Z; no se elude. Mismo comunicado leído en la copia de Via Ritzau (norvault-ampliacion-ritzau) y MENAFN"
+    },
+    {
+      "id": "norvault-cierre-1110",
+      "url": "https://www.globenewswire.com/news-release/2026/11/10/3399276/0/en/bacon-series-001-secures-a-successful-close-as-norvault-ag-extends-the-offer-by-one-week.html",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Akamai; no se elude. No se usa"
+    },
+    {
+      "id": "norvault-io",
+      "url": "https://norvault.io/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Cloudflare; no se elude. Dominio tomado del correo de contacto del comunicado"
+    },
+    {
+      "id": "norvault-lanzamiento",
+      "url": "https://www.globenewswire.com/news-release/2026/10/05/3374181/0/en/norvault-ag-launches-bacon-series-001-a-tokenised-offering-linked-to-art-share-002-s-a.html",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Akamai; no se elude. Comunicado leído en la copia de Yahoo Finanzas (norvault-lanzamiento-yahoo, truncada tras el apartado de riesgos)"
+    },
+    {
+      "id": "norvault-lanzamiento-advfn",
+      "url": "https://uk.advfn.com/stock-market/share-news/NORVAULT-AG-launches-Bacon-Series-001-a-tokenised/99428615",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Cloudflare; no se elude. No se usa"
+    },
+    {
+      "id": "norvault-lanzamiento-manilatimes",
+      "url": "https://www.manilatimes.net/2026/10/05/tmt-newswire/globenewswire/norvault-ag-launches-bacon-series-001-a-tokenised-offering-linked-to-art-share-002-sa/2438746",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403; no se elude. No se usa"
+    },
+    {
+      "id": "_curl-soporte-hashkey",
+      "url": "https://support.hashkey.com/hc/en-gb/articles/{63939550989593,63877893295385,62089604751769,61275900958105}",
+      "http": 403,
+      "nota": "curl con su agente por defecto: 403 en los cuatro artículos; no se guardó cuerpo. No se probó ninguna otra vía sobre ese dominio."
+    },
+    {
+      "id": "bw-wt-onchain",
+      "url": "https://www.businesswire.com/news/home/20260929951922/en/WisdomTree-Introduces-WisdomTree-Onchain-as-Tokenized-Fund-Assets-Surpass-%241.2-Billion",
+      "http": 502,
+      "nota": "texto visible con Chromium, sin sesión · 502 con Chromium; con curl por defecto, 403 (no guardado)"
+    },
+    {
+      "id": "circle-usyc",
+      "url": "https://www.circle.com/usyc",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · bloqueado (403)"
+    },
+    {
+      "id": "digift-jx",
+      "url": "https://insights.digift.io/sbi-global-asset-management-and-digift-launch-jx-bringing-a-japanese-asset-managers-equity-strategy-on-chain-for-the-first-time/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · Cloudflare «Sorry, you have been blocked»"
+    },
+    {
+      "id": "hk-grbenji",
+      "url": "https://support.hashkey.com/hc/en-gb/articles/61275900958105-HashKey-Earn-Channel-Lists-Franklin-OnChain-U-S-Government-Liquidity-Fund-grBENJI",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · Cloudflare «Verificación de seguridad en curso»: se anota y no se insiste"
+    },
+    {
+      "id": "hk-group-news",
+      "url": "https://group.hashkey.com/en/news",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión · 404"
+    },
+    {
+      "id": "hk-jx",
+      "url": "https://support.hashkey.com/hc/en-gb/articles/63939550989593-HashKey-Earn-Channel-Lists-SBI-Japan-High-Dividend-Equity-Strategy-Token-JX",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · Cloudflare «Verificación de seguridad en curso»: se anota y no se insiste"
+    },
+    {
+      "id": "hk-usyc",
+      "url": "https://support.hashkey.com/hc/en-gb/articles/62089604751769-HashKey-Earn-Channel-Lists-US-Yield-Coin-USYC",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · Cloudflare «Verificación de seguridad en curso»: se anota y no se insiste"
+    },
+    {
+      "id": "hk-wisdomtree",
+      "url": "https://support.hashkey.com/hc/en-gb/articles/63877893295385-HashKey-Earn-Channel-Lists-Three-WisdomTree-U-S-Treasury-Digital-Funds-WTSYX-WTTSX-WTSTX",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · Cloudflare «Verificación de seguridad en curso»: se anota y no se insiste"
+    },
+    {
+      "id": "wt-connect-funds",
+      "url": "https://www.wisdomtreeconnect.com/funds",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · Cloudflare: bloqueado"
+    },
+    {
+      "id": "wt-prime-funds",
+      "url": "https://www.wisdomtreeprime.com/funds",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · Cloudflare «Sorry, you have been blocked»"
+    },
+    {
+      "id": "wt-tokenized",
+      "url": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · Cloudflare: bloqueado"
+    },
+    {
+      "id": "wt-wtstx",
+      "url": "https://www.wisdomtree.com/onchain/tokenized-funds/wtstx",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · Cloudflare: bloqueado"
+    },
+    {
+      "id": "wt-wtsyx",
+      "url": "https://www.wisdomtree.com/onchain/tokenized-funds/wtsyx",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · Cloudflare: bloqueado"
+    },
+    {
+      "id": "wt-wttsx",
+      "url": "https://www.wisdomtree.com/onchain/tokenized-funds/wttsx",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión · Cloudflare: bloqueado"
+    },
+    {
+      "id": "radar-token-city-exchange",
+      "url": "https://exchange.token-city.com/es",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "cnmv-busqueda-isin-usd",
+      "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LE1&lang=es",
+      "http": 400,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "spiko-kid-usdsafo-es",
+      "url": "https://cdn.spiko.finance/legal_docs/ES/KID_usdSAFO_ES.pdf",
+      "http": 403,
+      "nota": "error: Command failed: pdftotext -layout /tmp/altas-0912/spiko/fuentes/.spiko-kid-usdsafo-es.pdf -"
+    }
+  ],
+  "colecciones": {
+    "principales": 37,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-09T14:12:02Z – 2026-12-09T14:12:05Z"
+}

@@ -1,0 +1,218 @@
+{
+ "amf-geco-folleto-sicav": {
+  "url": "https://geco.amf-france.org/back-office/document/download/438274",
+  "horaUtc": "2026-12-09T13:54:10Z",
+  "http": 200,
+  "archivo": "fuentes/amf-geco-folleto-sicav.txt",
+  "sha256": "ea438854c9a42b9bac2f62e1fb313a46b7a1284d64cd5e54a6c83cc5bffaeb7d",
+  "nota": "PDF público descargado con curl (agente por defecto), texto con pdftotext; copia del PDF en fuentes/amf-geco-folleto-sicav.pdf (sha256 940559b4976a6837791e72725bc4ac3bf4c5faf579592bed7d36ac9d215f74fe). La lectura con Chromium falló (HTTP 0)."
+ },
+ "amf-geco-safo": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c124199",
+  "horaUtc": "2026-12-09T13:52:30Z",
+  "http": 200,
+  "archivo": "fuentes/amf-geco-safo.txt",
+  "sha256": "78c6da5672eb5ca4e17d05c591097e2a304fefc150941b5d436e75785bea09bc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-busqueda-isin-usd": {
+  "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LE1&lang=es",
+  "horaUtc": "2026-12-09T13:51:57Z",
+  "http": 400,
+  "archivo": "fuentes/cnmv-busqueda-isin-usd.txt",
+  "sha256": "75f7b6edbb423ff083d626f4c290393a973cf451a78ddcb2872d8e5f2e7ca7a1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-clp-v17": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&vista=17&lang=es",
+  "horaUtc": "2026-12-09T13:53:40Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-clp-v17.txt",
+  "sha256": "73f74cf77f323a367b1748eda3895dba648ffaa9046eb5d369cfb5d2109ca693",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-finance-clp": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
+  "horaUtc": "2026-12-09T13:53:33Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-finance-clp.txt",
+  "sha256": "bd0c8d569ada953fd4b00d7210ce594d87e5161be3b37cd5ad89266ad6f71c04",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-sicav": {
+  "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+  "horaUtc": "2026-12-09T13:51:10Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-sicav.txt",
+  "sha256": "c6f73c81433a72e9f5bb5a56e82624f2c9ea673dbcf082038868317341cee283",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-sicav-completo": {
+  "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+  "horaUtc": "2026-12-09T13:51:47Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-sicav-completo.txt",
+  "sha256": "cda196515ad6039624a4b19510a502fb90c2cdc402b77f041133a83b7e683e75",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-amf-letter-safo": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+  "horaUtc": "2026-12-09T13:52:23Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-amf-letter-safo.txt",
+  "sha256": "706b32f71b3c5b354e68acb0e7769c0c7faca3d1f83251fa1289e1c16a39f3e7",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "spiko-api-SAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/SAFO/latest",
+  "horaUtc": "2026-12-09T13:50:30Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-nav.txt",
+  "sha256": "6a9ae5ae26fb3c77a14b14cf534b43e4a76c13d45289b18ac6da6631d82108f7",
+  "nota": "curl con su agente por defecto"
+ },
+ "spiko-api-SAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/SAFO/yield",
+  "horaUtc": "2026-12-09T13:50:29Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-yield.txt",
+  "sha256": "a97e15b0a29dfee8fd21d94dc27d6e0f74a4eb9af1801b36562991120ce0b09e",
+  "nota": "curl con su agente por defecto"
+ },
+ "spiko-api-chfSAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/chfSAFO/latest",
+  "horaUtc": "2026-12-09T13:50:31Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-chfSAFO-nav.txt",
+  "sha256": "7db5777aff05f7de1ea2ac2930a24a424308f312763c66e840e0dc792e28cf76",
+  "nota": "curl con su agente por defecto"
+ },
+ "spiko-api-chfSAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/chfSAFO/yield",
+  "horaUtc": "2026-12-09T13:50:31Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-chfSAFO-yield.txt",
+  "sha256": "667dd5e6ca9576aa6e52ba7eeb7f01d87b35398f974615ef1a34be9ae38c06a1",
+  "nota": "curl con su agente por defecto"
+ },
+ "spiko-api-gbpSAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/gbpSAFO/latest",
+  "horaUtc": "2026-12-09T13:50:31Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-gbpSAFO-nav.txt",
+  "sha256": "93c7d9a6262e8fe93876d2f676c8a493e604b0c043b5e732dcf94b89340cd63c",
+  "nota": "curl con su agente por defecto"
+ },
+ "spiko-api-gbpSAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/gbpSAFO/yield",
+  "horaUtc": "2026-12-09T13:50:30Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-gbpSAFO-yield.txt",
+  "sha256": "740855673b246e760bd1f5c9173f5d9443fcf4d215f18c8ca7d707135d11bbe0",
+  "nota": "curl con su agente por defecto"
+ },
+ "spiko-api-share-classes": {
+  "url": "https://public-api.spiko.io/v0/share-classes",
+  "horaUtc": "2026-12-09T13:50:29Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-share-classes.txt",
+  "sha256": "ff4149b8f74b98df147ebab9a2fb27630b491967035385ab02d706b08b90467b",
+  "nota": "curl con su agente por defecto"
+ },
+ "spiko-data-safo-chf": {
+  "url": "https://data.spiko.io/safo-chf/",
+  "horaUtc": "2026-12-09T13:50:53Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-safo-chf.txt",
+  "sha256": "f4a18cdbfb3a72eb83d90eab30741b9e473dc144f64203d7a108901d533bfeae",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-safo-gbp": {
+  "url": "https://data.spiko.io/safo-gbp/",
+  "horaUtc": "2026-12-09T13:50:49Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-safo-gbp.txt",
+  "sha256": "b66d0b768135db58f5808941833e951ab83e5a383d451f4554b581eb2d386dd7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-safo-usd": {
+  "url": "https://data.spiko.io/safo-usd/",
+  "horaUtc": "2026-12-09T13:50:45Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-safo-usd.txt",
+  "sha256": "018bb14fa767f2cbed317b1e77e965cd386083234da3309547d69a45f574ca2a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-fund-availability": {
+  "url": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+  "horaUtc": "2026-12-09T13:50:59Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-fund-availability.txt",
+  "sha256": "b1ba9276e5462678372afb7ba2cabb4d7fd788d897dce8f58c8da1369e566d4a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-kid-chf-es": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_chfSAFO_ES.pdf",
+  "horaUtc": "2026-12-09T13:51:13Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-kid-chf-es.txt",
+  "sha256": "990986c305a1865fb4a3b849fbb41528eafa3b904afca4370f6faeb872a4f64e",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "spiko-kid-gbp-es": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_gbpSAFO_ES.pdf",
+  "horaUtc": "2026-12-09T13:51:12Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-kid-gbp-es.txt",
+  "sha256": "afdfc0bfebdc5bad078533dda100b860a27b4b594103ba94642ba41158ae38ed",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "spiko-kid-usd-es": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+  "horaUtc": "2026-12-09T13:51:11Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-kid-usd-es.txt",
+  "sha256": "4854ba7c4d38bca0cb9dda0fa7addd57eafb544213f317bdc1a8fe6e42f92158",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "spiko-kid-usdsafo-es": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_usdSAFO_ES.pdf",
+  "horaUtc": "2026-12-09T13:51:11Z",
+  "http": 403,
+  "archivo": "fuentes/spiko-kid-usdsafo-es.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: Command failed: pdftotext -layout /tmp/altas-0912/spiko/fuentes/.spiko-kid-usdsafo-es.pdf -"
+ },
+ "spiko-onboarding-restrictions": {
+  "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions/",
+  "horaUtc": "2026-12-09T13:51:03Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-onboarding-restrictions.txt",
+  "sha256": "7baf4f6ad40265b8b59df9a7b5c3c666b0e7499117ac9c0825eab21413629234",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-dollar": {
+  "url": "https://www.spiko.io/es/spiko-dollar",
+  "horaUtc": "2026-12-09T13:51:19Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-dollar.txt",
+  "sha256": "73e181e1522d75fb413ac9f2f66f53fd2b79d90bb5b4f0c9d13a0b681c192d6c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-pound": {
+  "url": "https://www.spiko.io/es/spiko-pound",
+  "horaUtc": "2026-12-09T13:51:24Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-pound.txt",
+  "sha256": "cca3dc239b30ba5cbf099939049c9b7a4efd38197020fb658a62ebf94764e42d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-swiss": {
+  "url": "https://www.spiko.io/es/spiko-swiss-franc",
+  "horaUtc": "2026-12-09T13:51:28Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-swiss.txt",
+  "sha256": "d690cbf5332f09715ba44e745cfd39b862d58e5570cc3433c27677e963ff5413",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

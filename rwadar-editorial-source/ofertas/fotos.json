@@ -296,13 +296,6 @@
    "concepto": "el skyline de Kowloon visto desde el agua al atardecer, no la sede de la gestora",
    "prompt": "Kowloon waterfront skyline in Hong Kong seen from the water at sunset, calm sea, soft natural light"
   },
-  "conda-devolo-bono-2026": {
-   "modelo": "realvisxl",
-   "semilla": 959,
-   "encuadre": "70% 55%",
-   "concepto": "un aparato de red doméstica sin marca sobre una estantería de un salón, imagen genérica de los productos de la empresa",
-   "prompt": "plain white unbranded wifi router on a wooden shelf in a bright living room, soft daylight, shallow depth of field"
-  },
   "superstate-invesco-iroxx": {
    "modelo": "realvisxl",
    "semilla": 1101,
