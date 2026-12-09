@@ -1,0 +1,18 @@
+{
+ "etherfuse-por": {
+  "url": "https://etherfuse.com/resources/proof-of-reserves",
+  "horaUtc": "2026-12-09T14:00:22Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-por.txt",
+  "sha256": "8867e821395b83fa073b7dcd4f0a7b6066e2667c3679f6b55d2a13699b5730a5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "etherfuse-web": {
+  "url": "https://etherfuse.com/",
+  "horaUtc": "2026-12-09T14:00:26Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-web.txt",
+  "sha256": "60a7c9e8f78b01b405b741904f5e5c7118e186734b08fac5d24c481a85a0fc2f",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

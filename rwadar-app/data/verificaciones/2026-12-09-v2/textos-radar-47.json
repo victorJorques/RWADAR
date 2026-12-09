@@ -1,0 +1,16 @@
+{
+ "fecha": "2026-12-09",
+ "nota": "Textos base del radar (public.plataformas) de Etherfuse. Pendiente del documento de la dirección del 09/12/2026: el aval decía «prueba de reservas semanal» y su web, leída hoy, dice «mensual» («Prueba de reservas mensual, custodios regulados y contratos inteligentes auditados» y «PRUEBA DE RESERVAS INDEPENDIENTE CADA MES» en https://etherfuse.com/; su página de prueba de reservas lista los reportes mensuales desde diciembre de 2024, el último del 25/11/2026). Solo cambia la palabra; la nota no habla de la frecuencia y no se toca. Antes = lo que servía producción el 09/12 (lectura-despues-de-aplicar/plataformas-v2.json); ahora = lo leído hoy (fuentes/etherfuse-web.txt y fuentes/etherfuse-por.txt, con hora y SHA-256 en fuentes/lecturas-etherfuse.json).",
+ "plataformas": {
+  "etherfuse": {
+   "aval": {
+    "antes": "Emisor de bonos soberanos tokenizados (CETES de México, Tesouros de Brasil, letras de EE. UU., Eurobonos y gilts) con prueba de reservas semanal y custodios regulados, según su web.",
+    "ahora": "Emisor de bonos soberanos tokenizados (CETES de México, Tesouros de Brasil, letras de EE. UU., Eurobonos y gilts) con prueba de reservas mensual y custodios regulados, según su web."
+   },
+   "fuentes": [
+    "https://etherfuse.com/",
+    "https://etherfuse.com/resources/proof-of-reserves"
+   ]
+  }
+ }
+}
