@@ -420,7 +420,13 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas, sinIngles =
   validarRutasCatalogo(c,paginasPermitidas);
   const fotos = new Map(cargarActivosEditoriales(RAIZ).fichas.map(f=>[f.slug,f]));
   const salidas = new Map();
-  for (const o of c.ofertas) salidas.set('ofertas/'+o.slug+'.html',paginaOferta(o,c,fotos.get(o.slug)));
+  /* 09/12/2026: una oferta con ficha propia (la Ficha clara de Cartagena 16) lleva allí desde su página normal:
+     esa es la que mide las visitas y los clics a la empresa. Sin JavaScript (un refresco), y la misma lista que
+     FICHAS_PROPIAS de assets/rwadar-20260820.js. */
+  const FICHAS_PROPIAS = new Map([['hausera-cartagena-16','/campanas/cartagena-16/']]);
+  const conFichaPropia = (o,html) => FICHAS_PROPIAS.has(o.slug)
+    ? html.replace('<head><meta charset="utf-8">\n','<head><meta charset="utf-8">\n<meta http-equiv="refresh" content="0;url='+FICHAS_PROPIAS.get(o.slug)+'">\n') : html;
+  for (const o of c.ofertas) salidas.set('ofertas/'+o.slug+'.html',conFichaPropia(o,paginaOferta(o,c,fotos.get(o.slug))));
   for (const p of c.plataformas) salidas.set('plataformas/'+p.slug+'.html',paginaPlataforma(p,c));
   for (const f of c.fuera) {
     const ruta='/fuera-del-radar/'+slug(f.n);

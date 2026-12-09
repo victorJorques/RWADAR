@@ -6,6 +6,17 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (102) · Claude · Cartagena 16: su página normal de oferta lleva a la Ficha clara
+
+- **Entrada 101 publicada** (PR #385, con el sí de Víctor en la tarjeta; «Publicar web» revisión 48281045297 y
+  producción 48281261129). En vivo: desde Inicio, la ficha manda `ficha_vista · catalogo`.
+- **Hueco encontrado al probar:** `/ofertas/hausera-cartagena-16` (a la que llevan la lista `/ofertas/` y los
+  buscadores) no mide nada y sus botones van directos a hausera.io. Las 30 visitas y 7 clics del informe son un mínimo.
+- **Arreglo:** `rwadar-fichas.js` pone un refresco (`<meta http-equiv="refresh">`, sin JavaScript) hacia
+  `/campanas/cartagena-16/` en la página normal (es y en) de las ofertas con ficha propia. Se cuenta como «directo»
+  (la base no admite más orígenes sin migración). `test:web` y `test:tools` en verde.
+- Al retirar Cartagena 16 el 17/12, quitar también esta entrada de `FICHAS_PROPIAS` (aquí y en `rwadar-20260820.js`).
+
 ## 9 de diciembre de 2026 (101) · Claude · Medición de Cartagena 16: la llegada desde el catálogo ya se distingue
 
 - **Entrada 100 publicada** (PR #383; «Publicar web» producción 48271766200; leído en vivo). **Orden de Víctor
