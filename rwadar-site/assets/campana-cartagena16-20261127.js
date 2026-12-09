@@ -207,6 +207,9 @@
     if (canal === 'app') return 'app';
     const via = viaCompartida();
     if (via) return 'compartido-' + via;
+    // 09/12/2026: el sitio manda «Referrer-Policy: no-referrer», así que la llegada desde el catálogo no se veía
+    // (salía «directo»). El catálogo abre la ficha con ?desde=catalogo y aquí se lee; no se guarda nada.
+    if (new URLSearchParams(location.search).get('desde') === 'catalogo') return 'catalogo';
     let r = null; try { r = document.referrer ? new URL(document.referrer) : null; } catch (_) { r = null; }
     if (!r) return 'directo';
     if (r.origin === location.origin) return 'catalogo';
@@ -963,8 +966,8 @@
     window.C16.medirLectura(null, { canal, piloto });
     // La marca ?via= ya se contó: se quita de la barra de direcciones para que recargar o copiar la dirección no
     // vuelva a contar la visita como llegada por enlace compartido.
-    if (new URLSearchParams(location.search).has('via')) {
-      try { const u = new URL(location.href); u.searchParams.delete('via'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (_) { /* sin history */ }
+    if (new URLSearchParams(location.search).has('via') || new URLSearchParams(location.search).has('desde')) {
+      try { const u = new URL(location.href); u.searchParams.delete('via'); u.searchParams.delete('desde'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (_) { /* sin history */ }
     }
     // Migración 42: el botón Compartir (assets/compartir-20261201.js en la web; la cabecera de la app en su visor)
     // avisa con «rwadar:compartir» de por dónde se compartió. Solo esa suma.

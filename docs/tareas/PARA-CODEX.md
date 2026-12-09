@@ -6,6 +6,21 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (101) · Claude · Medición de Cartagena 16: la llegada desde el catálogo ya se distingue
+
+- **Entrada 100 publicada** (PR #383; «Publicar web» producción 48271766200; leído en vivo). **Orden de Víctor
+  (09/12): «El 17 se quita y tenemos que tener el informe de las métricas»**: el 17/12 se retira Cartagena 16 y se
+  entrega el informe (tarea programada en el hilo de Claude, 17/12 08:30).
+- **Informe de hoy** (`medicion-base.yml`, `informe-cartagena16`, ejecución 48279523382, solo lectura): del 01/12 al
+  09/12, 30 `ficha_vista` (todas `web-a`), 7 `clic_salida`, 8 llegadas por WhatsApp. Ninguna `app-a`.
+- **Arreglo (fallo de la entrada 83):** con `Referrer-Policy: no-referrer` la llegada desde el catálogo salía
+  «directo». El catálogo abre la ficha propia con `?desde=catalogo` (`rwadar-20260820.js`) y `origenVisita` lo lee
+  (`campana-cartagena16-20261127.js`); la marca se quita de la barra como `?via=`. No se toca la política de
+  referencia ni se guarda nada en el dispositivo. Probado con Chromium (catalogo / directo / compartido-whatsapp).
+- **App:** simulada con Chromium (agente de WebView y `ReactNativeWebView`): la página manda
+  `app-a · ficha_vista · app` a `/api/medir`. Falta una prueba en un teléfono real (pedida a Víctor).
+- DNS de `rwadar.app` para Lettermint: comprobados en público (lm1/lm2 `_domainkey`, `lm-bounces`, DMARC). Ya están.
+
 ## 9 de diciembre de 2026 (100) · Claude · Cartagena 16: la preventa, solo con lo que dijo Hausera · PUBLICADO
 
 - **La entrada 99 se publicó** (PR #381 unido con permiso de Víctor; «Publicar web» revisión 48268946457 y
