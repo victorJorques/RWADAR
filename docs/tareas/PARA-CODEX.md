@@ -6,6 +6,19 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (99) · Claude · Google Play: guía sencilla para Víctor (sin cambios de código)
+
+- **Encargo:** guía paso a paso muy sencilla para subir la app a Play Console y arrancar la prueba cerrada de 14 días,
+  con la ficha de tienda. Entregada como documento de Claude («RWAdar en Google Play: guía paso a paso»); el contenido
+  es el de `docs/tienda-play/PASO-A-PASO.md`, reordenado (antes de empezar › crear › contenido › ficha › prueba › 14
+  días › producción).
+- **Comprobado hoy:** el AAB de expo.dev baja (64 171 034 bytes) y su SHA-256 es `792b9737…9deb44`, el de la 1.4.3 (25).
+  Requisitos de Google vigentes: 12 probadores apuntados sin interrupción 14 días (cuentas personales) y API objetivo
+  36 para apps nuevas desde el 31/08/2026; la app ya apunta a 36. No hay correos de Play Console en el Gmail conectado:
+  no se sabe si la verificación de identidad está aprobada.
+- **Pendiente:** `capturas/01-plataformas.png` y la imagen destacada siguen con el radar antiguo. La guía dice subirlas
+  así para no frenar la prueba y rehacerlas cuando Víctor mande una captura nueva de Plataformas desde su Android.
+
 ## 9 de diciembre de 2026 (98) · Claude · Tarea programada «retirar Kioicho»: ya estaba hecha, hoy no se publica nada
 
 - **Tarea:** la programada del 02/12 (permiso de Víctor «haz lo que quede»): retirar MUFG Realty Token Kioicho tras su
