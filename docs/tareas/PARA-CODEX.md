@@ -6,6 +6,30 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (104) · Claude · El informe entero del 09/12: entregas 2026-12-09.2 y .3, migraciones 44 y 47, noticias (2.ª edición)
+
+- **Orden de Víctor (09/12, tarde):** «la actualización es de todo lo nuevo que te he pasado» (ofertas, plataformas,
+  noticias y gráfico, cada día y entero) y «la actualización se manda de una… solo tienes que enviar notificaciones
+  cada 2 horas». **Corrige la entrada 103:** las altas no se dejan para otro día.
+- **2026-12-09.2** (PR #392, `9b14f6b0`): las métricas y referencias de Spiko EUTBL/USTBL seguían con 2,43/3,74 %
+  (lo vio Codex en #389); aserción nueva: métrica = referencia = `rentabilidad.mostrada`.
+- **2026-12-09.3** (PR #394 y #395, `081cdb62`): 126 plataformas y 54 ofertas (37/13/4). Altas: Spiko Smart Cash
+  USD/GBP/CHF (España como la clase euro), DBS oro físico tokenizado (solo Singapur), NORVAULT Bacon Series 001
+  (minoristas solo DE/LI, cierra el 11/12: **retirarla el 12/12**), HashKey JX y grBENJI (solo profesionales).
+  Plataformas nuevas: DBS y NORVAULT (ilustraciones vectoriales: no había modelo de imagen). Sale CONDA devolo. Liqi
+  sin re-fechar (tokens.liqi.com.br 403; el agregador ya no lista Paysales): vence el 16/12. No entran: WisdomTree ×3
+  y USYC (fuentes 403), Spiko Cash & Carry (profesionales, estrategia cripto). Informe por fila del documento:
+  `rwadar-app/data/verificaciones/2026-12-09.3-v2/INFORME.md`. El vigía sigue ya SAFO, gbpSAFO y chfSAFO.
+- **Migración 47** (PR #393, «Textos del radar»): Etherfuse, prueba de reservas mensual. Aplicada (ensayo y aplicar).
+- **Migración 44 aplicada** con el sí de Víctor (tarjeta, 13:36 UTC; copia `copia-antes-avisos-aplicar-44-43`):
+  a las 22 h se retira lo que quede. `verificar-44` en verde.
+- **Noticias, 2.ª edición** (editor y verificador independientes, «conforme»): entran Cboe–Ondo (blog de Ondo),
+  Paxos PATH, Coutts–Franklin (NatWest, 04/12) y el bono de dwpbank/BayernLB/Cashlink (dwpbank, 02/12). La SEC sigue
+  fuera (403). Para rehacer la edición del día: borrar la carpeta del día y `preparar --trabajo <otra> --base HEAD`
+  con el árbol limpio (V-16).
+- **Publicado una sola vez** («Publicar web» revisión y producción; «OTA Android» sobre la 1.4.3). Comprobado en
+  rwadar.app: fichas nuevas 200, CONDA 404, Cartagena 16 la primera, 8 noticias. Capturas en la carpeta del proyecto.
+
 ## 9 de diciembre de 2026 (103) · Claude · Ciclo del 09/12: noticias, catálogo 2026-12-09, gráfico y avisos hasta las 22 h
 
 - **Orden de Víctor (09/12):** el documento de investigación del día (dos barridos) y «acuérdate de los avisos cada 2
