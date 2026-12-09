@@ -13,7 +13,8 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Hueco encontrado al probar:** `/ofertas/hausera-cartagena-16` (a la que llevan la lista `/ofertas/` y los
   buscadores) no mide nada y sus botones van directos a hausera.io. Las 30 visitas y 7 clics del informe son un mínimo.
 - **Arreglo:** `rwadar-fichas.js` pone un refresco (`<meta http-equiv="refresh">`, sin JavaScript) hacia
-  `/campanas/cartagena-16/` en la página normal (es y en) de las ofertas con ficha propia. Se cuenta como «directo»
+  `/campanas/cartagena-16/` en la página normal en castellano de las ofertas con ficha propia (la inglesa no
+  cambia: la Ficha clara no está traducida). Se cuenta como «directo»
   (la base no admite más orígenes sin migración). `test:web` y `test:tools` en verde.
 - Al retirar Cartagena 16 el 17/12, quitar también esta entrada de `FICHAS_PROPIAS` (aquí y en `rwadar-20260820.js`).
 
