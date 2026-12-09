@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Imágenes realistas de las altas del 09/12 y noticias con gancho",
+  "nota": "Noticias del 09/12: Cboe–Ondo en «Hoy»",
   "revisionAprobada": {
-    "commit": "c7778faf347969bc91b18bbec5b09e7629180160",
-    "contenidoSha256": "sha256:e399dc73eb38f07939116d24747bd3aeffc0078561dbabcac3fccc4d6fa4baad",
+    "commit": "7df9806a98b6719d80ce5ae82a44d98cd9012227",
+    "contenidoSha256": "sha256:59397d55285718f2ca6328ef1a358cfc4ad5030b443985c93be7e7f53889ffda",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
