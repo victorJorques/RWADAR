@@ -1,0 +1,11 @@
+Intento de acceso no autorizado
+
+Tu petición ha sido bloqueada por motivos de seguridad. Este intento ha quedado registrado.
+
+IP de origen
+160.79.106.147
+País
+United States (US)
+Fecha
+9/12/2026, 14:36:00
+Error 403 · Forbidden

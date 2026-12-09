@@ -1,0 +1,825 @@
+{
+ "plataformas": [
+  {
+   "slug": "dbs",
+   "nombre": "DBS",
+   "publica": {
+    "categoria_slug": "materias-primas",
+    "region_slug": "asia-pacifico",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "Ethereum (tokens con permisos)",
+    "web": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+    "aval": "DBS Bank Ltd. figura en el directorio de la MAS (Singapur) como banco local, con permisos para negociar y custodiar productos de los mercados de capitales. El banco emite los tokens de oro y guarda el oro como custodio.",
+    "nota": "Banco de Singapur que desde el 08/12/2026 vende a sus clientes allí el Physical Gold Token: tokens propios, cada uno respaldado por un gramo de oro guardado en una cámara de DBS en Singapur, que se compran y venden desde la app digibank."
+   },
+   "fuentes": [
+    {
+     "id": "dbs-pgt-nota",
+     "tipo": "empresa",
+     "titulo": "DBS · Nota de prensa: lanzamiento del Physical Gold Token (08/12/2026)",
+     "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+     "primaria": true,
+     "consultadaEl": "2026-12-09"
+    },
+    {
+     "id": "dbs-pgt-producto",
+     "tipo": "empresa",
+     "titulo": "DBS Singapur · Physical Gold Token",
+     "url": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+     "primaria": true,
+     "consultadaEl": "2026-12-09"
+    },
+    {
+     "id": "dbs-pgt-condiciones",
+     "tipo": "documento_legal",
+     "titulo": "DBS · Physical Gold Token Terms and Conditions (con las condiciones del emisor y la tabla de comisiones)",
+     "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf",
+     "primaria": true,
+     "consultadaEl": "2026-12-09"
+    },
+    {
+     "id": "dbs-mas",
+     "tipo": "regulador",
+     "titulo": "MAS · Financial Institutions Directory · DBS Bank Ltd.",
+     "url": "https://eservices.mas.gov.sg/fid/institution/detail/166-DBS-BANK-LTD",
+     "primaria": true,
+     "consultadaEl": "2026-12-09"
+    }
+   ],
+   "comprobaciones": {
+    "dbs-pgt-nota": [
+     "DBS has launched the Physical Gold Token \\(PGT\\), making it the first bank in Singapore to offer tokenised physical gold",
+     "Each PGT is backed by one gram of physical gold held in a dedicated DBS vault in Singapore",
+     "via the DBS digibank app",
+     "One gram, and in multiples of 0.01 gram thereafter"
+    ],
+    "dbs-pgt-producto": [
+     "Must hold an eligible DBS/POSB deposit account",
+     "Subject to residency and nationality eligibility requirements",
+     "Buy, sell and manage your gold holdings 24/7 on digibank"
+    ],
+    "dbs-pgt-condiciones": [
+     "permissioned tokens on the Ethereum blockchain",
+     "DBS Bank Ltd. \\(the .Bank., .we., .us. or .our.\\) is the issuer of tokens",
+     "Up to 3% of prevailing XAU rate"
+    ],
+    "dbs-mas": [
+     "DBS BANK LTD\\.",
+     "Local Bank",
+     "Providing Custodial Services"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Lanzó el 08/12/2026 el Physical Gold Token: tokens de un gramo de oro que sus clientes de banca personal y de patrimonios compran y venden en la app digibank, desde 1 gramo; los corporativos, por su gestor. Dice que prepara el canje por lingotes de 1 kg y listarlo en su mercado DBS Digital Exchange.",
+     "fuentes": [
+      "dbs-pgt-nota",
+      "dbs-pgt-producto"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "El directorio de la MAS inscribe a DBS Bank Ltd. como banco local y entidad exenta de servicios de mercados de capitales, con negociación de productos y custodia, entre otros permisos. La licencia es del banco, no un aval del producto.",
+     "fuentes": [
+      "dbs-mas"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Solo clientes de DBS en Singapur: mayores de 18 años, con una cuenta de depósito de DBS/POSB y sujetos a requisitos de residencia y nacionalidad; no para personas de EE. UU. Los tokens los guarda DBS y no se pueden pasar a una cartera propia.",
+     "fuentes": [
+      "dbs-pgt-producto",
+      "dbs-pgt-condiciones"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "oro_tokenizado",
+      "detalle": "Que esté respaldado por oro no significa que no tenga riesgo: DBS vende y recompra con un margen de hasta el 3 % sobre el precio del oro, y si DBS quebrara podrías no recibir todo lo tuyo.",
+      "fuentes": [
+       "dbs-pgt-condiciones"
+      ]
+     },
+     {
+      "codigo": "solo_algunos_paises",
+      "detalle": "Solo para clientes de DBS en Singapur: desde España no se puede contratar.",
+      "fuentes": [
+       "dbs-pgt-nota",
+       "dbs-pgt-producto"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Banco de Singapur. No tiene folleto ni KID europeos y la CNMV no lo supervisa: lo que ofrece se rige por la ley de su país.",
+      "fuentes": [
+       "dbs-mas"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "norvault",
+   "nombre": "NORVAULT",
+   "publica": {
+    "categoria_slug": "materias-primas",
+    "region_slug": "liechtenstein",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "Canton Network",
+    "web": "https://www.cantra.io/",
+    "aval": "NORVAULT AG es una sociedad de Liechtenstein (registro mercantil FL-0002.761.173-3, LEI activo en GLEIF) creada para emitir valores de deuda garantizados; no dice tener licencia financiera. Distribuye CanTra GmbH bajo la responsabilidad de BMCP GmbH, inscrita en la BaFin como Wertpapierinstitut.",
+    "nota": "Emisor de Liechtenstein de notas tokenizadas ligadas a activos de arte. Su primera serie, Bacon Series 001, da exposición indirecta a acciones de Art Share 002 S.A. y se vende en la plataforma CanTra a minoristas de Alemania y Liechtenstein hasta el 11/12/2026."
+   },
+   "fuentes": [
+    {
+     "id": "norvault-ampliacion",
+     "tipo": "empresa",
+     "titulo": "NORVAULT AG · comunicado del 20/11/2026: amplía la oferta de Bacon Series 001 hasta el 11/12/2026 (copia de GlobeNewswire en Via Ritzau)",
+     "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+     "primaria": true,
+     "consultadaEl": "2026-12-09"
+    },
+    {
+     "id": "norvault-lanzamiento",
+     "tipo": "empresa",
+     "titulo": "NORVAULT AG · comunicado del 05/10/2026: lanza Bacon Series 001 (copia de GlobeNewswire en Yahoo Finanzas)",
+     "url": "https://uk.finance.yahoo.com/news/norvault-ag-launches-bacon-series-060600347.html",
+     "primaria": true,
+     "consultadaEl": "2026-12-09"
+    },
+    {
+     "id": "norvault-gleif",
+     "tipo": "regulador",
+     "titulo": "GLEIF · registro LEI de Norvault AG (254900QHVFHX36BTQL05)",
+     "url": "https://api.gleif.org/api/v1/lei-records/254900QHVFHX36BTQL05",
+     "primaria": true,
+     "consultadaEl": "2026-12-09"
+    },
+    {
+     "id": "bafin-bmcp",
+     "tipo": "regulador",
+     "titulo": "BaFin · base de datos de empresas · BMCP GmbH (Wertpapierinstitut)",
+     "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=155626",
+     "primaria": true,
+     "consultadaEl": "2026-12-09"
+    }
+   ],
+   "comprobaciones": {
+    "norvault-ampliacion": [
+     "the book now closing on Friday 11 December 2026",
+     "Retail offers of Notes, including exchange consideration, are made only in Germany and Liechtenstein",
+     "NORVAULT AG is a Liechtenstein special-purpose corporate issuer",
+     "Commercial Register no. FL-0002.761.173-3, with LEI 254900QHVFHX36BTQL05",
+     "CanTra GmbH is the coordinator under BMCP GmbH.s regulatory responsibility",
+     "Neither BaFin, the FMA nor another regulator has approved or endorsed the Notes"
+    ],
+    "norvault-lanzamiento": [
+     "Note ISIN: LI1607214833",
+     "Investors acquire no ownership interest in the shares or artwork"
+    ],
+    "norvault-gleif": [
+     "254900QHVFHX36BTQL05",
+     "FL-0002.761.173-3",
+     "ACTIVE"
+    ],
+    "bafin-bmcp": [
+     "BMCP GmbH",
+     "Wertpapierinstitut",
+     "10155626",
+     "Anlagevermittlung"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Según sus comunicados, ofrece desde el 05/10/2026 Bacon Series 001 (ISIN LI1607214833), notas tokenizadas ligadas a acciones de Art Share 002 S.A., con solicitudes hasta el 11/12/2026, compromisos de más de 2 millones de euros y emisión prevista el 17/12/2026. Su web y la de CanTra no se dejan leer con herramientas automáticas.",
+     "fuentes": [
+      "norvault-ampliacion",
+      "norvault-lanzamiento"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "GLEIF confirma la sociedad (Norvault AG, Balzers, registro FL-0002.761.173-3, LEI activo). No dice tener licencia propia: el distribuidor CanTra actúa bajo la responsabilidad de BMCP GmbH, que la BaFin inscribe como Wertpapierinstitut con permiso de intermediación. Ni la BaFin ni la FMA han aprobado las notas y no hay folleto aprobado.",
+     "fuentes": [
+      "norvault-gleif",
+      "bafin-bmcp",
+      "norvault-ampliacion"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Oferta a minoristas solo en Alemania y Liechtenstein, por CanTra, con verificación de identidad, test de conveniencia y cartera aprobada; en otros países, solo inversores cualificados o profesionales por una colocación aparte. Nada en EE. UU.",
+     "fuentes": [
+      "norvault-ampliacion"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "sin_folleto",
+      "detalle": "Se ofrece sin folleto aprobado, con una exención; ni la BaFin ni la FMA han aprobado las notas.",
+      "fuentes": [
+       "norvault-ampliacion"
+      ]
+     },
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "Deuda con recurso limitado, sin intereses ni vencimiento fijo y sin mercado donde venderla: se puede perder todo.",
+      "fuentes": [
+       "norvault-ampliacion",
+       "norvault-lanzamiento"
+      ]
+     },
+     {
+      "codigo": "solo_alemania",
+      "detalle": "A minoristas solo se ofrece en Alemania y Liechtenstein; no a los de España.",
+      "fuentes": [
+       "norvault-ampliacion"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "dbs-oro-fisico-tokenizado",
+    "tipo": "valor",
+    "titulo": "Oro de verdad desde 1 gramo en la app de un banco: el token de oro de DBS (Singapur)",
+    "plataformaSlug": "dbs",
+    "plataformaNombre": "DBS",
+    "categoria": "Materias primas",
+    "pais": "SG",
+    "resumen": "DBS, banco de Singapur, vende desde el 08/12/2026 el Physical Gold Token: cada token representa un gramo de oro guardado en una cámara de DBS en Singapur. Sus clientes allí lo compran y venden 24/7 en la app digibank, desde 1 gramo (unos 160 SGD el 08/12, según DBS). Solo para clientes de DBS en Singapur.",
+    "url": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+    "cta": "Ver fuente",
+    "imagenAlt": "Oro de verdad desde 1 gramo en la app de un banco: el token de oro de DBS (Singapur)",
+    "verificadaEl": "2026-12-09",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "SGD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "1 gramo de oro; después, de 0,01 en 0,01 gramos"
+     },
+     {
+      "etiqueta": "Precio orientativo",
+      "valor": "Unos 160 SGD el gramo el 08/12/2026, según DBS (cambia con el oro)"
+     },
+     {
+      "etiqueta": "Activo",
+      "valor": "Cada token, un gramo de oro de lingotes de 1 kg guardados por DBS en Singapur"
+     },
+     {
+      "etiqueta": "Margen de compraventa",
+      "valor": "Hasta el 3 % sobre el precio del oro (XAU)"
+     },
+     {
+      "etiqueta": "Comisión de cuenta",
+      "valor": "Sin comisión de cuenta hasta el final de diciembre de 2027; después DBS puede cobrarla"
+     },
+     {
+      "etiqueta": "Registro",
+      "valor": "Tokens con permisos en Ethereum, emitidos y custodiados por DBS Bank"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Solo para clientes de DBS en Singapur, mayores de 18 años y con cuenta de DBS/POSB, sujetos a requisitos de residencia y nacionalidad; no para personas de EE. UU.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "DBS compra y vende como contraparte y se queda un margen de hasta el 3 % sobre el precio del oro; el precio del token puede no ser el del oro.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Los tokens los guarda DBS junto con los de otros clientes y no se pueden pasar a una cartera propia; si DBS quebrara, podrías no recibir todo lo tuyo.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Todavía no se puede canjear por oro físico: DBS lo prepara para lotes de 1.000 tokens (un lingote de 1 kg) y aún no ha dado fecha.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "No es un depósito bancario: si el oro baja, pierdes, y DBS no está obligado a asegurar el oro.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Producto de Singapur. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+     "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+     "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-09",
+    "descripcion": "DBS Bank lanzó el 08/12/2026 el Physical Gold Token (PGT), y dice ser el primer banco de Singapur que ofrece oro físico tokenizado. Cada token es un token con permisos en Ethereum que, según las condiciones, representa la titularidad de un gramo de oro de una masa de lingotes de 1 kg (finura mínima 999,9) que DBS guarda como custodio en una cámara en Singapur; no da derecho a un lingote concreto. Los clientes de banca personal (DBS/POSB) y de patrimonios (DBS Treasures, Treasures Private Client y Private Bank) lo compran y venden en la app digibank, desde 1 gramo y después de 0,01 en 0,01 gramos; los corporativos e institucionales, por su gestor. DBS emite el token, lo custodia y actúa de contraparte, con un margen de hasta el 3 % sobre el precio del oro. El canje por oro físico, en lotes de 1.000 tokens, aún no está disponible. DBS dice que también quiere listarlo en DBS Digital Exchange para institucionales.",
+    "fuentes": [
+     "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+     "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+     "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf",
+     "https://eservices.mas.gov.sg/fid/institution/detail/166-DBS-BANK-LTD"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "DBS Bank Ltd. (Singapur), por la app digibank"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "DBS Bank Ltd., que también custodia el oro y los tokens"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "La titularidad de una parte indivisa del oro guardado por DBS (1 gramo por token), en forma de token; no un lingote concreto"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "SGD"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 1 gramo de oro (unos 160 SGD el 08/12/2026, según DBS); después, de 0,01 en 0,01 gramos",
+      "fechaDato": "2026-12-08",
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+      "alcance": "Nota de prensa de DBS (Minimum investment: One gram, and in multiples of 0.01 gram thereafter; ~SGD 160 as of 8 Dec 2026)."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible desde España: solo clientes de DBS en Singapur con cuenta de DBS/POSB",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+      "alcance": "Página del producto en DBS Singapur (Eligibility: eligible DBS/POSB deposit account; residency and nationality requirements)."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Venta a DBS en la app digibank, 24/7, con su margen; el canje por oro físico (lotes de 1 kg) aún no está disponible",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+      "alcance": "Página del producto (Buy, sell and manage your gold holdings 24/7 on digibank) y nota de prensa (redemption in lots of one-kilogram bars: more details will be announced)."
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "Margen de hasta el 3 % sobre el precio del oro; sin comisión de cuenta hasta el final de diciembre de 2027",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf",
+      "alcance": "Condiciones del Physical Gold Token, apéndice de comisiones (Physical Gold Token Spread: Up to 3% of prevailing XAU rate; account fees waived until the end of December 2027)."
+     },
+     {
+      "etiqueta": "Licencia del banco",
+      "valor": "DBS Bank Ltd., banco local inscrito en el directorio de la MAS, con permisos de negociación y custodia",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://eservices.mas.gov.sg/fid/institution/detail/166-DBS-BANK-LTD",
+      "alcance": "Directorio de entidades financieras de la MAS: la licencia es del banco, no un aval del producto."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "*"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "SG"
+       ],
+       "requisito": "Ser cliente de DBS en Singapur: mayor de 18 años, con una cuenta de depósito de DBS/POSB y sujeto a sus requisitos de residencia y nacionalidad",
+       "requisitoEn": "Be a DBS customer in Singapore: aged 18+, with an eligible DBS/POSB deposit account and subject to its residency and nationality requirements"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+       "titulo": "DBS · Nota de prensa del 08/12/2026",
+       "literal": "DBS launches tokenised physical gold for customers in Singapore, from as little as one gram",
+       "consultadaEl": "2026-12-09"
+      },
+      {
+       "url": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+       "titulo": "DBS Singapur · Physical Gold Token · requisitos",
+       "literal": "Must hold an eligible DBS/POSB deposit account",
+       "consultadaEl": "2026-12-09"
+      },
+      {
+       "url": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+       "titulo": "DBS Singapur · Physical Gold Token · requisitos",
+       "literal": "Subject to residency and nationality eligibility requirements.",
+       "consultadaEl": "2026-12-09"
+      },
+      {
+       "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf",
+       "titulo": "DBS · condiciones del Physical Gold Token",
+       "literal": "you are not a US Person, and you are not a resident of or located in any jurisdiction where you are not permitted to purchase the Physical Gold Tokens",
+       "consultadaEl": "2026-12-09"
+      }
+     ],
+     "nota": "Producto de DBS para sus clientes en Singapur, que lo compran en la app digibank con una cuenta de DBS/POSB y según sus requisitos de residencia y nacionalidad. Desde España y el resto de países, no se puede.",
+     "notaEn": "A DBS product for its customers in Singapore, who buy it in the digibank app with a DBS/POSB account and subject to its residency and nationality requirements. It is not available from Spain or any other country.",
+     "verificadaEl": "2026-12-09"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-09",
+    "anadidaEl": "2026-12-09",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lo emite y vende DBS Bank, banco supervisado por la MAS de Singapur; no lo supervisa un supervisor de la UE ni está inscrito en la CNMV.",
+     "fuente": {
+      "titulo": "MAS · Financial Institutions Directory · DBS Bank Ltd.",
+      "url": "https://eservices.mas.gov.sg/fid/institution/detail/166-DBS-BANK-LTD"
+     },
+     "consultadaEl": "2026-12-09"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos; las condiciones están en inglés en la web de DBS Singapur.",
+     "fuente": {
+      "titulo": "DBS · Physical Gold Token Terms and Conditions",
+      "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf"
+     },
+     "consultadaEl": "2026-12-09"
+    },
+    "minimoCorto": "1 gramo de oro",
+    "salidaCorta": "Venta a DBS en la app, 24/7",
+    "puntos": [
+     {
+      "texto": "Oro guardado en una cámara de DBS en Singapur",
+      "fuente": {
+       "titulo": "DBS · Nota de prensa del 08/12/2026",
+       "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram"
+      }
+     }
+    ]
+   },
+   "editorial": {
+    "escena": "oro",
+    "op": {},
+    "lugar": "Singapur",
+    "pasos": [
+     "Compras gramos en la app",
+     "DBS guarda el oro",
+     "Vendes a DBS cuando quieras"
+    ],
+    "concepto": "lingotes de oro en una cámara acorazada",
+    "foto": {
+     "modelo": "realvisxl",
+     "semilla": 1209,
+     "encuadre": "70% 55%",
+     "concepto": "lingotes de oro apilados en una cámara acorazada, imagen genérica; no los de DBS",
+     "prompt": "stack of plain unmarked gold bars on a steel shelf inside a bank vault, warm soft light, shallow depth of field, no text, no logos, no people"
+    }
+   }
+  },
+  {
+   "oferta": {
+    "slug": "norvault-bacon-series-001",
+    "tipo": "valor",
+    "titulo": "Bacon Series 001: notas tokenizadas ligadas a una obra de arte, hasta el 11/12 (NORVAULT)",
+    "plataformaSlug": "norvault",
+    "plataformaNombre": "NORVAULT",
+    "categoria": "Materias primas",
+    "pais": "LI",
+    "resumen": "NORVAULT AG, emisor de Liechtenstein, vende en la plataforma CanTra Bacon Series 001: notas de deuda tokenizadas (ISIN LI1607214833) que siguen a acciones de Art Share 002 S.A., sociedad ligada a una obra de arte. A 73,50 € la nota, solicitudes hasta el 11/12/2026 y emisión prevista el 17/12. Solo minoristas de Alemania y Liechtenstein.",
+    "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+    "cta": "Ver fuente",
+    "imagenAlt": "Bacon Series 001: notas tokenizadas ligadas a una obra de arte, hasta el 11/12 (NORVAULT)",
+    "verificadaEl": "2026-12-09",
+    "vigenciaDias": 2,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": true,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "EUR",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Solicitudes",
+      "valor": "Hasta el 11/12/2026 (CET); pago hasta el 14/12 y emisión prevista el 17/12. Los intermediarios pueden cerrar antes"
+     },
+     {
+      "etiqueta": "Precio por nota",
+      "valor": "73,50 € (70 € de emisión más 3,50 € de comisión de suscripción)"
+     },
+     {
+      "etiqueta": "Mínimo",
+      "valor": "El emisor no publica un mínimo de notas"
+     },
+     {
+      "etiqueta": "Activo",
+      "valor": "Exposición indirecta a acciones de clase B de Art Share 002 S.A. (ISIN LU2583605592)"
+     },
+     {
+      "etiqueta": "Compromisos",
+      "valor": "Más de 2 millones de euros comprometidos, según el emisor (20/11/2026); máximo de 54.000 notas"
+     },
+     {
+      "etiqueta": "Registro",
+      "valor": "Cada nota, un token en Canton Network"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Solicitudes hasta el 11/12/2026: la ficha deja de valer ese día. Los intermediarios pueden cerrar antes.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "A minoristas, solo en Alemania y Liechtenstein, por CanTra; en otros países, incluida España, solo inversores cualificados o profesionales. Nada en EE. UU.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "No compras la obra de arte ni las acciones: es deuda de NORVAULT con recurso limitado, sin intereses ni vencimiento fijo. Puedes perder todo.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Las notas no cotizan en ningún mercado y nadie se compromete a recomprarlas: venderlas puede no ser posible.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Sin folleto aprobado: se ofrece con una exención y ni la BaFin ni la FMA han aprobado las notas.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "No hemos podido leer el memorando de la oferta, las condiciones ni el KID: la web de CanTra bloquea las lecturas automáticas. Lo que contamos sale de los comunicados del emisor.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     }
+    ],
+    "fuentesActuales": [
+     "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+     "https://uk.finance.yahoo.com/news/norvault-ag-launches-bacon-series-060600347.html",
+     "https://api.gleif.org/api/v1/lei-records/254900QHVFHX36BTQL05",
+     "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=155626"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-09",
+    "descripcion": "NORVAULT AG, sociedad de Liechtenstein creada para emitir valores de deuda garantizados con recurso limitado, ofrece desde el 05/10/2026 Bacon Series 001: notas en euros, tokenizadas y garantizadas (ISIN LI1607214833), que dan exposición económica indirecta a acciones de clase B de Art Share 002 S.A. (ISIN LU2583605592), sociedad ligada a una obra de arte. Cada nota se representa con un token en Canton Network y cuesta 73,50 € (70 € más 3,50 € de comisión); se puede pagar en euros o en Canton Coin. El 20/11/2026 el emisor amplió las solicitudes hasta el 11/12/2026, con pago hasta el 14/12 y emisión prevista el 17/12, y dijo tener compromisos por más de 2 millones de euros. Las notas no dan intereses, no tienen vencimiento fijo ni cotizan, y no dan la propiedad de las acciones ni de la obra. CanTra GmbH coordina la oferta bajo la responsabilidad de BMCP GmbH, inscrita en la BaFin.",
+    "fuentes": [
+     "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+     "https://uk.finance.yahoo.com/news/norvault-ag-launches-bacon-series-060600347.html",
+     "https://via.ritzau.dk/pressemeddelelse/15244152/norvault?publisherId=90446&lang=en",
+     "https://api.gleif.org/api/v1/lei-records/254900QHVFHX36BTQL05",
+     "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=155626"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "CanTra GmbH (plataforma), bajo la responsabilidad de BMCP GmbH (Múnich)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "NORVAULT AG (Balzers, Liechtenstein)"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Notas de deuda con recurso limitado, ligadas a acciones de Art Share 002 S.A.; no la obra ni las acciones"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "EUR"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "El emisor no publica un mínimo; cada nota cuesta 73,50 € (70 € más 3,50 € de comisión)",
+      "fechaDato": "2026-11-20",
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+      "alcance": "Comunicado del emisor del 20/11/2026 (price of EUR 73.50 per Note, comprising a EUR 70.00 base issue price and a EUR 3.50 subscriber fee)."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No para minoristas de España: a minoristas solo se ofrece en Alemania y Liechtenstein",
+      "fechaDato": "2026-11-20",
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+      "alcance": "Comunicado del emisor del 20/11/2026, restricciones de la oferta."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin vencimiento fijo ni mercado: las notas no cotizan y nadie garantiza recomprarlas",
+      "fechaDato": "2026-10-05",
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://uk.finance.yahoo.com/news/norvault-ag-launches-bacon-series-060600347.html",
+      "alcance": "Comunicado del emisor del 05/10/2026 (do not bear interest or have a fixed maturity date; not admitted to trading venue)."
+     },
+     {
+      "etiqueta": "Estado de la oferta · 09/12/2026",
+      "valor": "Solicitudes hasta el 11/12/2026; emisión prevista el 17/12/2026",
+      "fechaDato": "2026-11-20",
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+      "alcance": "Comunicado del emisor del 20/11/2026 (Cash and Canton Coin application deadline 11 Dec 2026; Scheduled Initial Closing / Issue Date 17 Dec 2026)."
+     },
+     {
+      "etiqueta": "Registro del emisor",
+      "valor": "Norvault AG, Balzers (Liechtenstein), registro FL-0002.761.173-3, LEI activo",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://api.gleif.org/api/v1/lei-records/254900QHVFHX36BTQL05",
+      "alcance": "Registro LEI de GLEIF."
+     },
+     {
+      "etiqueta": "Distribuidor",
+      "valor": "BMCP GmbH, inscrita en la BaFin como Wertpapierinstitut con permiso de intermediación",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=155626",
+      "alcance": "Base de datos de empresas de la BaFin (BaFin-ID 10155626)."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "US"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "DE",
+        "LI"
+       ],
+       "requisito": "Darse de alta en CanTra: verificación de identidad, test de conveniencia y cartera aprobada",
+       "requisitoEn": "Sign up on CanTra: identity checks, appropriateness test and an approved wallet"
+      },
+      {
+       "paises": [
+        "*"
+       ],
+       "requisito": "Solo inversores cualificados o profesionales, por una colocación privada aparte; no a minoristas",
+       "requisitoEn": "Qualified or professional investors only, through a separate private placement; not for retail investors"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+       "titulo": "NORVAULT AG · comunicado del 20/11/2026 · restricciones de la oferta",
+       "literal": "Retail offers of Notes, including exchange consideration, are made only in Germany and Liechtenstein, subject to eligibility and applicable distribution requirements.",
+       "consultadaEl": "2026-12-09"
+      },
+      {
+       "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+       "titulo": "NORVAULT AG · comunicado del 20/11/2026 · restricciones de la oferta",
+       "literal": "Elsewhere, offers of Notes are restricted to eligible qualified or professional investors under a separately documented lawful placement",
+       "consultadaEl": "2026-12-09"
+      },
+      {
+       "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+       "titulo": "NORVAULT AG · comunicado del 20/11/2026 · restricciones de la oferta",
+       "literal": "No offer of Notes is made in the United States or to US Persons.",
+       "consultadaEl": "2026-12-09"
+      },
+      {
+       "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+       "titulo": "NORVAULT AG · comunicado del 20/11/2026 · cómo se solicita",
+       "literal": "Applications may be submitted through www.cantra.io, subject to investor eligibility, completion of KYC and any applicable appropriateness checks, and approval of the investor’s wallet.",
+       "consultadaEl": "2026-12-09"
+      }
+     ],
+     "nota": "Según el emisor, a minoristas solo se ofrece en Alemania y Liechtenstein, por CanTra; en el resto de países, incluida España, solo a inversores cualificados o profesionales por una colocación aparte, y nada en EE. UU.",
+     "notaEn": "According to the issuer, it is offered to retail investors only in Germany and Liechtenstein, through CanTra; elsewhere, including Spain, only to qualified or professional investors through a separate placement, and not at all in the US.",
+     "verificadaEl": "2026-12-09"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-09",
+    "anadidaEl": "2026-12-09",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "El emisor no dice tener licencia y ni la BaFin ni la FMA han aprobado las notas; el distribuidor actúa bajo BMCP GmbH, inscrita en la BaFin. No está inscrita en la CNMV.",
+     "fuente": {
+      "titulo": "NORVAULT AG · comunicado del 20/11/2026",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en"
+     },
+     "consultadaEl": "2026-12-09"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto aprobado; el emisor anuncia un KID en alemán que no hemos podido leer, y no hay documento en castellano.",
+     "fuente": {
+      "titulo": "NORVAULT AG · comunicado del 20/11/2026",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en"
+     },
+     "consultadaEl": "2026-12-09"
+    },
+    "minimoCorto": "Sin publicar (nota a 73,50 €)",
+    "salidaCorta": "Sin mercado ni vencimiento fijo",
+    "puntos": [
+     {
+      "texto": "Distribuidor inscrito en la BaFin (BMCP GmbH)",
+      "fuente": {
+       "titulo": "BaFin · BMCP GmbH",
+       "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=155626"
+      }
+     }
+    ]
+   },
+   "editorial": {
+    "escena": "empresa",
+    "op": {
+     "forma": "oficina"
+    },
+    "lugar": "Vaduz · Liechtenstein",
+    "pasos": [
+     "Lo pides en CanTra",
+     "La nota sigue a las acciones",
+     "Sin vencimiento ni mercado"
+    ],
+    "concepto": "una sala de museo con obras de arte",
+    "foto": {
+     "modelo": "realvisxl",
+     "semilla": 1219,
+     "encuadre": "70% 55%",
+     "concepto": "una sala de museo vacía con lienzos sin motivo en las paredes, imagen genérica; no la obra del producto",
+     "prompt": "empty modern art museum room with white walls, three large blank framed canvases, polished concrete floor, soft skylight daylight, no text, no logos, no people"
+    }
+   }
+  }
+ ],
+ "cierres": {
+  "norvault-bacon-series-001": {
+   "fecha": "2026-12-11",
+   "prueba": {
+    "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+    "hora": "2026-12-09T13:53:43Z",
+    "literal": "the book now closing on Friday 11 December 2026",
+    "copia": {
+     "archivo": "fuentes/norvault-ampliacion-ritzau.txt",
+     "sha256": "6d5c834f271952fa58331340776a9059424ee8357d045b0970476e8effab1e4e",
+     "contiene": [
+      "Cash and Canton Coin application deadline\t11 Dec 2026"
+     ]
+    }
+   }
+  }
+ },
+ "notas": "Preparado el 09/12/2026 entre las 13:50 y las 14:00 UTC. Copias, hora, HTTP y SHA-256 en lecturas-dbs-norvault.json (fuentes/). Ni `dbs` ni `norvault` existen hoy en 02_seed.sql ni en la lectura pública: son altas.\n\nDBS (plataforma `dbs`, oferta `dbs-oro-fisico-tokenizado`): fuentes primarias completas y leídas hoy (nota de prensa del 08/12, página del producto, condiciones en PDF con la tabla de comisiones y las condiciones del emisor, directorio de la MAS). Disponibilidad: excluidos [\"*\"] y SG con requisitos (cliente de DBS con cuenta DBS/POSB, 18+, residencia y nacionalidad), con literales. Precio: `precio` null; solo una métrica «Precio orientativo» con el ~160 SGD fechado el 08/12 en la nota de DBS. Producto continuo: 15 días, sin cierre. Sin confirmar: la lista concreta de residencias/nacionalidades admitidas (la página dice «Subject to residency and nationality eligibility requirements» sin lista), y las preguntas frecuentes plegadas de la página (precios, horarios) no se leyeron. El canje por oro físico NO está disponible aún (DBS «is currently working on»), dicho en un aviso.\n\nNORVAULT (plataforma `norvault`, oferta `norvault-bacon-series-001`): NO hay documento primario del producto leído. GlobeNewswire (Akamai), cantra.io y norvault.io (Cloudflare) dan 403, también con curl normal; no se eludió nada. Memorando de la oferta (05/10/2026), condiciones y KID en alemán: solo en cantra.io, NO leídos. Lo publicado sale del comunicado del emisor PR/05 (20/11/2026) leído en la copia de GlobeNewswire en Via Ritzau (y contrastado con MENAFN), del PR/03 (23/10) en Via Ritzau y del de lanzamiento del 05/10 en Yahoo Finanzas (copia truncada tras los riesgos; de ahí el ISIN, el máximo de 54.000 notas y «no ownership interest in the shares or artwork»). Contraste independiente: GLEIF (Norvault AG, FL-0002.761.173-3, LEI 254900QHVFHX36BTQL05, ACTIVE) y BaFin (BMCP GmbH, Wertpapierinstitut, BaFin-ID 10155626, Anlage- y Abschlussvermittlung). CNMV (advertencias, no autorizadas): sin resultados para Norvault ni CanTra. No consultados: registro de la FMA/Handelsregister de Liechtenstein y la página de Art Share 002 (artsviewliechtenstein bloquea con BotStopper). El ISIN LI1607214833 solo consta en los comunicados del emisor, no en un registro. Propuesta: el comunicado del emisor basta para una ficha con avisos claros de lo no comprobado (un aviso dice que no hemos leído memorando, condiciones ni KID); si la coordinación exige documento primario del producto, va a `descartes` con ese motivo (o a vigilancia, P05). Cierre: `cierres` de este archivo = el formato del motor (`ofertas.<slug>.cierre` con `{fecha, prueba}`); en el montaje a mano, `CIERRES = {'norvault-bacon-series-001': '2026-12-11'}` en preparar-entrega.mjs y `cierre='2026-12-11'` en comun.py. Por eso `vigenciaDias` = 2 (09/12 + 2 = 11/12, incluido). Si la entrega se aplica el 11/12 o después, NO entra (cierra hoy o ya cerró). La «Mínimo» no se infiere del precio unitario: el emisor no publica mínimo.\n\nDecisiones que la coordinación puede querer cambiar: (1) categoría de NORVAULT `materias-primas`/«Materias primas», siguiendo a Courtyard (coleccionables físicos), la única plataforma de arte/coleccionables del radar; la alternativa es `acciones-y-capital-privado`, porque la nota sigue a acciones de Art Share 002. (2) `ticket` de NORVAULT = «No aplica», porque no hay mínimo publicado (con 73,50 € por nota sería «Bajo», pero sería inferirlo). (3) `publica.web` de NORVAULT = https://www.cantra.io/ (el «offer website» del comunicado); norvault.com es un dominio a la venta y no es suyo, y norvault.io (el del correo de contacto) bloquea. (4) Disponibilidad de NORVAULT: excluidos [\"US\"], DE y LI con requisitos (alta en CanTra), y [\"*\"] con requisitos «solo cualificados o profesionales, por colocación aparte; no a minoristas», literal del emisor; España queda «con requisitos» (profesionales), nunca disponible para minoristas, y `disponibleEs` false. Si se prefiere que España salga «no disponible», poner excluidos [\"*\"] y quitar esa regla. (5) `estadoRevision` «actual» y `coleccion` «principales» en las dos (están abiertas hoy).\n\nPara el radar: nada que tocar en otras plataformas. CanTra (P05) no se da de alta: es el canal de NORVAULT, va en la nota y el aval de `norvault`, sin licencia propia (actúa bajo BMCP). No se cita a ninguna persona en los textos; tres copias (nota de DBS, MAS, Via Ritzau) llevan nombres de directivos o de un contacto: recortarlos antes de cualquier commit. Fotos: semillas 1209 (DBS) y 1219 (NORVAULT), no usadas en fichas.json ni fotos.json; escena «oro» para DBS y «empresa» (oficina) para NORVAULT. Faltan, como en toda alta: textos en inglés del radar (textos-en.json) y de las fichas, y las fotos."
+}

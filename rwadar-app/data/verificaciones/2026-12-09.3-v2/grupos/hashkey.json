@@ -1,0 +1,465 @@
+{
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "hashkey-jx-sbi-dividendo-japon",
+    "tipo": "valor",
+    "titulo": "JX: dividendos de la bolsa japonesa en un token, en HashKey Earn (Hong Kong), solo profesionales",
+    "plataformaSlug": "hashkey-rwa",
+    "plataformaNombre": "HashKey",
+    "categoria": "Acciones y capital privado",
+    "pais": "HK",
+    "resumen": "Token que da exposición a una estrategia de acciones japonesas de alto dividendo que gestiona SBI Asset Management; lo tokeniza DigiFT (Singapur). Desde el 05/11/2026 se suscribe y se reembolsa en USDC en el canal Earn de HashKey Exchange (Hong Kong), solo inversores profesionales que cumplan los requisitos.",
+    "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html",
+    "cta": "Ver fuente",
+    "imagenAlt": "JX: dividendos de la bolsa japonesa en un token, en HashKey Earn (Hong Kong), solo profesionales",
+    "verificadaEl": "2026-12-09",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Quién puede invertir",
+      "valor": "Solo inversores profesionales que cumplan los requisitos"
+     },
+     {
+      "etiqueta": "Estrategia",
+      "valor": "Acciones japonesas de alto dividendo (fondo privado que usa la cartera madre del SBI Japan High Dividend Equity Fund)"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "SBI Asset Management; tokenización: DigiFT Tech Pte. Ltd. (Singapur)"
+     },
+     {
+      "etiqueta": "Suscripción y reembolso",
+      "valor": "En USDC, en HashKey Earn"
+     },
+     {
+      "etiqueta": "Dónde más se vende",
+      "valor": "DigiFT Exchange (Singapur), desde el 14/07/2026"
+     },
+     {
+      "etiqueta": "Mínimo y comisiones de HashKey",
+      "valor": "Sin leer: la ficha de soporte de HashKey nos bloqueó el 09/12/2026"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Solo para inversores profesionales que cumplan los requisitos de HashKey: no es para particulares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Son acciones japonesas: su valor sube y baja con la bolsa y el dividendo no está asegurado; puedes perder dinero.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Las acciones cotizan en yenes y el token se paga en USDC: riesgo de cambio y riesgo de la stablecoin.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Es un token de exposición a un fondo privado, no las acciones directamente.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "No hemos podido leer el mínimo, las comisiones ni los plazos de HashKey: la ficha de su centro de ayuda bloquea las lecturas automáticas.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Plataforma de Hong Kong. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.sbigroup.co.jp/news/2026/1105_16718.html"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-09",
+    "descripcion": "Según el comunicado de SBI Global Asset Management del 05/11/2026, el «SBI Japan High Dividend Equity Strategy Token (JX)» se empezó a ofrecer en HashKey Earn, el servicio de gestión de activos de HashKey Exchange (Hong Kong), después de DigiFT Exchange (Singapur), donde se ofrece desde el 14/07/2026. Da exposición a una estrategia de acciones japonesas que elige valores por dividendo, resultados, solidez financiera y valoración (un fondo privado que usa la cartera madre del SBI Japan High Dividend Equity Fund), gestionada por SBI Asset Management y tokenizada por DigiFT Tech Pte. Ltd. En HashKey Exchange, los inversores elegibles lo suscriben y reembolsan en USDC; está dirigido a inversores profesionales que cumplen los requisitos. Hash Blockchain Limited, que opera HashKey Exchange, tiene licencias de tipo 1 y 7 y de VASP de la SFC de Hong Kong, y no da servicio a residentes de China continental ni de EE. UU., entre otros.",
+    "fuentes": [
+     "https://www.sbigroup.co.jp/news/2026/1105_16718.html"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "HashKey Exchange · canal HashKey Earn (Hong Kong)"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "SBI Asset Management (grupo SBI)"
+     },
+     {
+      "etiqueta": "Tokenización",
+      "valor": "DigiFT Tech Pte. Ltd. (Singapur)"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Un token de exposición a un fondo privado de acciones japonesas; no las acciones"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USDC (activos en yenes)"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Sin leer: la ficha de HashKey bloqueó la lectura el 09/12/2026",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://support.hashkey.com/hc/en-gb/articles/63939550989593-HashKey-Earn-Channel-Lists-SBI-Japan-High-Dividend-Equity-Strategy-Token-JX",
+      "alcance": "Centro de ayuda de HashKey: Cloudflare («Verificación de seguridad en curso»), HTTP 403."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares: solo inversores profesionales que cumplan los requisitos; España sin confirmar",
+      "fechaDato": "2026-11-05",
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://www.sbigroup.co.jp/news/2026/1105_16718.html",
+      "alcance": "Comunicado de SBI: 対象投資家「所定の適格要件を満たすプロフェッショナル投資家」."
+     },
+     {
+      "etiqueta": "Suscripción y reembolso",
+      "valor": "En USDC en HashKey Earn; plazos sin leer",
+      "fechaDato": "2026-11-05",
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://www.sbigroup.co.jp/news/2026/1105_16718.html",
+      "alcance": "Comunicado de SBI: USDCを用いてJXの申込み・解約."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "CN",
+      "US"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "HK"
+       ],
+       "requisito": "Solo inversores profesionales que cumplan los requisitos de HashKey",
+       "requisitoEn": "Eligible professional investors only"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html",
+       "titulo": "SBI Global Asset Management · comunicado del 05/11/2026",
+       "literal": "対象投資家\t所定の適格要件を満たすプロフェッショナル投資家",
+       "consultadaEl": "2026-12-09"
+      },
+      {
+       "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html",
+       "titulo": "SBI Global Asset Management · comunicado del 05/11/2026",
+       "literal": "中国本土や米国などの居住者は、同取引所のサービスの対象外です。",
+       "consultadaEl": "2026-12-09"
+      }
+     ],
+     "nota": "En HashKey Exchange (Hong Kong), solo para inversores profesionales que cumplan los requisitos; la plataforma no da servicio a residentes de China continental ni de EE. UU., entre otros. No publica qué otros países admite: el resto, sin confirmar.",
+     "notaEn": "On HashKey Exchange (Hong Kong), eligible professional investors only; the platform does not serve residents of mainland China or the US, among others. It does not publish which other countries it accepts: the rest, unconfirmed.",
+     "verificadaEl": "2026-12-09"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-09",
+    "anadidaEl": "2026-12-09",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lo distribuye una plataforma con licencias de la SFC de Hong Kong y lo tokeniza una sociedad de Singapur; no está autorizado en la UE ni inscrito en la CNMV.",
+     "fuente": {
+      "titulo": "SBI Global Asset Management · comunicado del 05/11/2026",
+      "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html"
+     },
+     "consultadaEl": "2026-12-09"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos.",
+     "fuente": {
+      "titulo": "SBI Global Asset Management · comunicado del 05/11/2026",
+      "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html"
+     },
+     "consultadaEl": "2026-12-09"
+    },
+    "minimoCorto": "Sin leer",
+    "salidaCorta": "Reembolso en USDC en HashKey Earn",
+    "puntos": []
+   },
+   "editorial": {
+    "escena": "empresa",
+    "op": {
+     "forma": "torre"
+    },
+    "lugar": "Japón · Hong Kong",
+    "pasos": [
+     "Lo suscribes en USDC",
+     "Sigue a empresas japonesas que reparten dividendo",
+     "Reembolsas en USDC"
+    ],
+    "concepto": "empresas cotizadas de Japón",
+    "foto": {
+     "modelo": "realvisxl",
+     "semilla": 912,
+     "encuadre": "70% 55%",
+     "concepto": "el distrito financiero de Marunouchi en Tokio, imagen genérica de la bolsa japonesa; no tiene relación con la gestora",
+     "prompt": "office towers of the Marunouchi business district in Tokyo seen from a wide empty plaza, red brick historic station building in front, clear winter morning, no signs, no logos, no people"
+    }
+   }
+  },
+  {
+   "oferta": {
+    "slug": "hashkey-grbenji",
+    "tipo": "rendimiento",
+    "titulo": "grBENJI: el fondo monetario en dólares de Franklin Templeton, en HashKey Earn (Hong Kong), solo profesionales",
+    "plataformaSlug": "hashkey-rwa",
+    "plataformaNombre": "HashKey",
+    "categoria": "Tesoro y fondos",
+    "pais": "HK",
+    "resumen": "Fondo monetario tokenizado de Franklin Templeton que invierte sobre todo en instrumentos del mercado monetario del Gobierno de EE. UU. y efectivo en dólares. Desde el 24/08/2026 se ofrece en el canal Earn de HashKey Exchange (Hong Kong), solo a inversores profesionales: no está a la venta al público en Hong Kong.",
+    "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/",
+    "cta": "Ver fuente",
+    "imagenAlt": "grBENJI: el fondo monetario en dólares de Franklin Templeton, en HashKey Earn (Hong Kong), solo profesionales",
+    "verificadaEl": "2026-12-09",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Quién puede invertir",
+      "valor": "Solo inversores profesionales; no se ofrece al público en Hong Kong"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "Franklin Templeton"
+     },
+     {
+      "etiqueta": "En qué invierte",
+      "valor": "Sobre todo instrumentos del mercado monetario del Gobierno de EE. UU. y efectivo en dólares"
+     },
+     {
+      "etiqueta": "En HashKey desde",
+      "valor": "24/08/2026, canal HashKey Earn"
+     },
+     {
+      "etiqueta": "Mínimo y comisiones de HashKey",
+      "valor": "Sin leer: la ficha de soporte de HashKey nos bloqueó el 09/12/2026"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Solo para inversores profesionales: no se ofrece al público en Hong Kong ni es para particulares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Un fondo monetario no es un depósito: su valor puede bajar y no lo cubre ningún fondo de garantía.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "En dólares: riesgo de cambio para quien ahorra en euros.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "No es el fondo monetario en euros de Franklin Templeton que ya está en RWAdar: es otro fondo, en dólares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "No hemos podido leer el mínimo, las comisiones ni los plazos de HashKey: la ficha de su centro de ayuda bloquea las lecturas automáticas.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     },
+     {
+      "texto": "Plataforma de Hong Kong. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-09"
+     }
+    ],
+    "fuentesActuales": [
+     "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/",
+     "https://www.prnewswire.com/news-releases/hashkey-exchange-and-franklin-templeton-to-bring-onchain-us-government-liquidity-fund-to-asia-302859057.html"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-09",
+    "descripcion": "HashKey Exchange anunció el 24/08/2026 que distribuye en Asia el fondo monetario tokenizado de Franklin Templeton, Franklin OnChain U.S. Government Liquidity Fund (grBENJI), que ese día empezó a ofrecerse en su canal Earn. Según el comunicado, el fondo invierte sobre todo en instrumentos del mercado monetario del Gobierno de EE. UU. y en efectivo en dólares, y el producto es solo para inversores profesionales y no se ofrece al público en Hong Kong. HashKey Exchange (Hash Blockchain Limited) tiene licencias de tipo 1 y 7 de la SFC de Hong Kong y no da servicio a usuarios de China continental, EE. UU. y otros territorios. Es un fondo distinto del Franklin OnChain Euro Liquidity Fund (en euros) ya publicado en RWAdar.",
+    "fuentes": [
+     "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/",
+     "https://www.prnewswire.com/news-releases/hashkey-exchange-and-franklin-templeton-to-bring-onchain-us-government-liquidity-fund-to-asia-302859057.html"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "HashKey Exchange · canal HashKey Earn (Hong Kong)"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "Franklin Templeton"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones tokenizadas de un fondo monetario en dólares"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Sin leer: la ficha de HashKey bloqueó la lectura el 09/12/2026",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://support.hashkey.com/hc/en-gb/articles/61275900958105-HashKey-Earn-Channel-Lists-Franklin-OnChain-U-S-Government-Liquidity-Fund-grBENJI",
+      "alcance": "Centro de ayuda de HashKey: Cloudflare («Verificación de seguridad en curso»), HTTP 403."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares: solo inversores profesionales; España sin confirmar",
+      "fechaDato": "2026-08-24",
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/",
+      "alcance": "Comunicado de HashKey: «available to professional investors only»."
+     },
+     {
+      "etiqueta": "Inicio en HashKey Earn",
+      "valor": "24/08/2026",
+      "fechaDato": "2026-08-24",
+      "fechaConsulta": "2026-12-09",
+      "fuente": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/",
+      "alcance": "Comunicado de HashKey del 24/08/2026."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "CN",
+      "US"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "HK"
+       ],
+       "requisito": "Solo inversores profesionales; no se ofrece al público en Hong Kong",
+       "requisitoEn": "Professional investors only; not offered to the public in Hong Kong"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/",
+       "titulo": "HashKey · comunicado con Franklin Templeton (24/08/2026)",
+       "literal": "*This product is available to professional investors only and is not available for offering to the public in Hong Kong.",
+       "consultadaEl": "2026-12-09"
+      },
+      {
+       "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/",
+       "titulo": "HashKey · comunicado con Franklin Templeton (24/08/2026)",
+       "literal": "In compliance with laws and regulations, HashKey Exchange does not offer services to users in Mainland China, the United States, or certain other jurisdictions.",
+       "consultadaEl": "2026-12-09"
+      }
+     ],
+     "nota": "En HashKey Exchange (Hong Kong), solo para inversores profesionales; no da servicio a usuarios de China continental ni de EE. UU., entre otros. No publica qué otros países admite: el resto, sin confirmar.",
+     "notaEn": "On HashKey Exchange (Hong Kong), professional investors only; it does not serve users in mainland China or the US, among others. It does not publish which other countries it accepts: the rest, unconfirmed.",
+     "verificadaEl": "2026-12-09"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-09",
+    "anadidaEl": "2026-12-09",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lo distribuye una plataforma con licencias de la SFC de Hong Kong; no está autorizado en la UE ni inscrito en la CNMV.",
+     "fuente": {
+      "titulo": "HashKey · comunicado con Franklin Templeton (24/08/2026)",
+      "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/"
+     },
+     "consultadaEl": "2026-12-09"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos.",
+     "fuente": {
+      "titulo": "HashKey · comunicado con Franklin Templeton (24/08/2026)",
+      "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/"
+     },
+     "consultadaEl": "2026-12-09"
+    },
+    "minimoCorto": "Sin leer",
+    "salidaCorta": "Reembolso en HashKey Earn",
+    "puntos": []
+   },
+   "editorial": {
+    "escena": "tesoro",
+    "op": {},
+    "lugar": "Hong Kong",
+    "pasos": [
+     "Lo suscribes en HashKey Earn",
+     "El fondo invierte en deuda pública a muy corto plazo",
+     "Reembolsas en HashKey Earn"
+    ],
+    "concepto": "un fondo monetario genérico que invierte en deuda pública de EE. UU.",
+    "foto": {
+     "modelo": "realvisxl",
+     "semilla": 2408,
+     "encuadre": "70% 55%",
+     "concepto": "el puerto Victoria y los rascacielos de Hong Kong, imagen genérica; no tiene relación con la gestora",
+     "prompt": "Victoria Harbour in Hong Kong seen from an empty waterfront promenade, skyscrapers of Central on the far shore, calm water, soft morning light, no signs, no logos, no people"
+    }
+   }
+  }
+ ],
+ "notas": "Hay precedente de ofertas solo para profesionales en el catálogo publicado (exio-ustnt-bonos-tesoro-eeuu, securitize-hinc: conRequisitos con el requisito, aviso «Solo para inversores profesionales…», colección principales, disponibleEs false), así que no hay exclusión por reglas. Preparadas 2 de 6: hashkey-jx-sbi-dividendo-japon (fuente primaria: comunicado de SBI del 05/11/2026) y hashkey-grbenji (fuente primaria: comunicado de HashKey del 24/08/2026, copia en PR Newswire). Las dos llevan el mínimo y las comisiones de HashKey como «sin leer»: los cuatro artículos de support.hashkey.com dieron 403 de Cloudflare con el lector y con curl, y hashkey.com/earn bloquea por país. Las cifras de O24/O26 (5.000 USDC, 25 USD, 0,1 % de salida, corte 09:00 HKT, T+1/T+5) no se usan porque no las hemos leído; si el montador prefiere no dar de alta sin mínimo, que las deje fuera hoy. Descartadas hoy por falta de fuente primaria legible: hashkey-wisdomtree-wtsyx, hashkey-wisdomtree-wttsx, hashkey-wisdomtree-wtstx (soporte de HashKey, wisdomtree.com, wisdomtreeprime.com, wisdomtreeconnect.com y la nota de BusinessWire bloqueadas; no hay comunicado de HashKey en su sitemap) y hashkey-usyc (soporte de HashKey y circle.com/usyc bloqueados; sin comunicado de HashKey). grBENJI no duplica franklin-onchain-euro-liquidity (fondo UCITS en euros); en el escaparate 2026-12-09-v2 no hay otra ficha Franklin ni HashKey. JX: no se añadió canal DigiFT aparte (insights.digift.io bloqueado). Plataforma hashkey-rwa (ya en el radar) como plataformaSlug, con nombre «HashKey»; si el montador prefiere «HashKey Exchange» como nombre visible, cámbiese en las dos. Categoría de JX «Acciones y capital privado», tipo valor. Imágenes: solo prompt de foto genérica, falta generarlas."
+}

@@ -510,20 +510,6 @@
    "concepto": "depósitos bancarios en dólares"
   },
   {
-   "slug": "conda-devolo-bono-2026",
-   "escena": "empresa",
-   "op": {
-    "forma": "nave"
-   },
-   "lugar": "Aquisgrán · Alemania",
-   "pasos": [
-    "Suscribes el bono",
-    "Cobras interés cada año",
-    "Recuperas el nominal al final"
-   ],
-   "concepto": "una empresa de equipos de red"
-  },
-  {
    "slug": "superstate-invesco-iroxx",
    "escena": "tesoro",
    "lugar": "Nueva York · EE. UU.",
@@ -651,6 +637,94 @@
     "Recuperas el nominal al final"
    ],
    "concepto": "un conjunto de edificios nuevos en Vilna"
+  },
+  {
+   "slug": "spiko-smart-cash-dolar",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "París · Francia",
+   "pasos": [
+    "Abres cuenta con KYC",
+    "Transfieres dólares",
+    "Pides el reembolso"
+   ],
+   "concepto": "un fondo en dólares ligado al tipo a un día de esa moneda, representado por una vista genérica de París"
+  },
+  {
+   "slug": "spiko-smart-cash-libra",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "París · Francia",
+   "pasos": [
+    "Abres cuenta con KYC",
+    "Transfieres libras",
+    "Pides el reembolso"
+   ],
+   "concepto": "un fondo en libras ligado al tipo a un día de esa moneda, representado por una vista genérica de París"
+  },
+  {
+   "slug": "spiko-smart-cash-franco-suizo",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "París · Francia",
+   "pasos": [
+    "Abres cuenta con KYC",
+    "Transfieres francos",
+    "Pides el reembolso"
+   ],
+   "concepto": "un fondo en francos suizos ligado al tipo a un día de esa moneda, representado por una vista genérica de París"
+  },
+  {
+   "slug": "dbs-oro-fisico-tokenizado",
+   "escena": "oro",
+   "op": {},
+   "lugar": "Singapur",
+   "pasos": [
+    "Compras gramos",
+    "Lo guarda DBS",
+    "Vendes a DBS"
+   ],
+   "concepto": "lingotes de oro en una cámara acorazada"
+  },
+  {
+   "slug": "norvault-bacon-series-001",
+   "escena": "empresa",
+   "op": {
+    "forma": "oficina"
+   },
+   "lugar": "Vaduz · Liechtenstein",
+   "pasos": [
+    "Lo pides en CanTra",
+    "Sigue a las acciones",
+    "Sin plazo ni mercado"
+   ],
+   "concepto": "un edificio de oficinas genérico de una sociedad emisora, no el de NORVAULT ni la obra de arte"
+  },
+  {
+   "slug": "hashkey-jx-sbi-dividendo-japon",
+   "escena": "empresa",
+   "op": {
+    "forma": "torre"
+   },
+   "lugar": "Japón · Hong Kong",
+   "pasos": [
+    "Lo suscribes en USDC",
+    "Acciones japonesas",
+    "Reembolsas en USDC"
+   ],
+   "concepto": "un edificio de oficinas genérico de una empresa japonesa cotizada"
+  },
+  {
+   "slug": "hashkey-grbenji",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "Hong Kong",
+   "pasos": [
+    "Lo pides en HashKey",
+    "Compra deuda corta",
+    "Reembolsas en HashKey"
+   ],
+   "concepto": "un fondo monetario genérico que invierte en deuda pública estadounidense"
   }
  ]
 }

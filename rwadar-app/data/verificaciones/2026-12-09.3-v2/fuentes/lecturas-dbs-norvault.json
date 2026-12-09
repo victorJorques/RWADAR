@@ -1,0 +1,174 @@
+{
+  "artshare-artsview": {
+    "url": "https://www.artsviewliechtenstein.com/article/946937307-art-share-002-announces-third-party-tender-offer-by-norvault-ag-for-class-b-shares",
+    "horaUtc": "2026-12-09T13:53:08Z",
+    "http": 200,
+    "archivo": "fuentes/artshare-artsview.txt",
+    "sha256": "f637233de45c9fa1a9297e2791654572847d4df3f1b842f1fb11b344f5ce2f78",
+    "nota": "texto visible con Chromium, sin sesión. BLOQUEO: página de desafío BotStopper (HTTP 200 pero «Acceso denegado»); no se elude. No se usa"
+  },
+  "bafin-bmcp": {
+    "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=155626",
+    "horaUtc": "2026-12-09T13:54:25Z",
+    "http": 200,
+    "archivo": "fuentes/bafin-bmcp.txt",
+    "sha256": "e61d527d9c2240391720ed6080ad1f435eaaa07f57104aa3e40bef1ca22ea5d3",
+    "nota": "texto visible con Chromium, sin sesión"
+  },
+  "cantra-web": {
+    "url": "https://www.cantra.io/",
+    "horaUtc": "2026-12-09T13:50:55Z",
+    "http": 403,
+    "archivo": "fuentes/cantra-web.txt",
+    "sha256": "dbac4031c6985eeb4b7e04022a8a64eb7b18b082642018454741adb9d1830945",
+    "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Cloudflare («Sorry, you have been blocked»), también con curl normal a las 13:51:05Z; no se elude. Documentos de la oferta (memorando, condiciones, KID) NO leídos"
+  },
+  "cnmv-cantra": {
+    "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=CanTra",
+    "horaUtc": "2026-12-09T13:55:43Z",
+    "http": 200,
+    "archivo": "fuentes/cnmv-cantra.txt",
+    "sha256": "37009facc4ffb675afa363569d22584ba5a4fbe768de4d7babee04b8a667eab9",
+    "nota": "texto visible con Chromium, sin sesión. Buscador de advertencias de la CNMV (no autorizadas): «No hay datos disponibles»"
+  },
+  "cnmv-norvault": {
+    "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=Norvault",
+    "horaUtc": "2026-12-09T13:55:35Z",
+    "http": 200,
+    "archivo": "fuentes/cnmv-norvault.txt",
+    "sha256": "5356fbef714f4e2c1876c3498e0b60988b5bd586c3e0ec15381754608c46f096",
+    "nota": "texto visible con Chromium, sin sesión. Buscador de advertencias de la CNMV (no autorizadas): «No hay datos disponibles»"
+  },
+  "dbs-mas": {
+    "url": "https://eservices.mas.gov.sg/fid/institution/detail/166-DBS-BANK-LTD",
+    "horaUtc": "2026-12-09T13:52:05Z",
+    "http": 200,
+    "archivo": "fuentes/dbs-mas.txt",
+    "sha256": "8e41abb644d53f1d3880924ea25dd0bd9cb5dbe57916ffe6dd46104cbafcb44d",
+    "nota": "texto visible con Chromium, sin sesión. Directorio de la MAS; la copia lleva nombres de directivos: recortar antes de cualquier commit · Copia con los nombres de personas (y su correo) recortados antes de Git: sha256 es el de esta copia; sha256Lectura, el de lo leído.",
+    "sha256Lectura": "5b5497d67b1e3440d9f0f89209406820cc6c93cff573790e04ac27be81c5b685"
+  },
+  "dbs-pgt-acuerdo": {
+    "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf",
+    "horaUtc": "2026-12-09T13:52:05Z",
+    "http": 200,
+    "archivo": "fuentes/dbs-pgt-acuerdo.txt",
+    "sha256": "45460b0abb60c1ac5cc0c52d0e118f7942fa03fe90593e29352e3aee8ce573b7",
+    "nota": "PDF público, texto con pdftotext"
+  },
+  "dbs-pgt-nota": {
+    "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+    "horaUtc": "2026-12-09T13:50:42Z",
+    "http": 200,
+    "archivo": "fuentes/dbs-pgt-nota.txt",
+    "sha256": "5e3c589c0772291dacf9bad4223b82c2abe054a6f595b70e92092d07d556460e",
+    "nota": "texto visible con Chromium, sin sesión. Nota de prensa de DBS del 08/12/2026; lleva nombres de directivos: recortar antes de cualquier commit · Copia con los nombres de personas (y su correo) recortados antes de Git: sha256 es el de esta copia; sha256Lectura, el de lo leído.",
+    "sha256Lectura": "70522b07bf564dcca8608fb5b21294d467abd8316e5a7eb9780a1e18b331a6d6"
+  },
+  "dbs-pgt-producto": {
+    "url": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+    "horaUtc": "2026-12-09T13:51:22Z",
+    "http": 200,
+    "archivo": "fuentes/dbs-pgt-producto.txt",
+    "sha256": "b7c3dd136268f6bd436ac4960020e9223f52dd27bb66fb0f256cd8375dc910ba",
+    "nota": "texto visible con Chromium, sin sesión"
+  },
+  "gleif-norvault": {
+    "url": "https://api.gleif.org/api/v1/lei-records/254900QHVFHX36BTQL05",
+    "horaUtc": "2026-12-09T13:54:30Z",
+    "http": 200,
+    "archivo": "fuentes/gleif-norvault.txt",
+    "sha256": "aa3b20af6936ae5b7399d068fd70aba7f91ae61c51749bd2fdb249e72a3d033f",
+    "nota": "texto visible con Chromium, sin sesión. API pública de GLEIF (JSON), sin sesión"
+  },
+  "norvault-ampliacion": {
+    "url": "https://www.globenewswire.com/news-release/2026/11/20/3407273/0/en/norvault-ag-extends-the-bacon-series-001-offer-to-11-december-2026.html",
+    "horaUtc": "2026-12-09T13:50:47Z",
+    "http": 403,
+    "archivo": "fuentes/norvault-ampliacion.txt",
+    "sha256": "858a0b5e8b0d262318f48eb66a4525a4901d3bf5c22d820e6db31c01f54f1c97",
+    "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Akamai (AkamaiGHost) también con curl normal a las 13:51:04Z; no se elude. Mismo comunicado leído en la copia de Via Ritzau (norvault-ampliacion-ritzau) y MENAFN"
+  },
+  "norvault-ampliacion-menafn": {
+    "url": "https://menafn.com/1111994624/NORVAULT-AG-Extends-The-Bacon-Series-001-Offer-To-11-December-2026",
+    "horaUtc": "2026-12-09T13:53:53Z",
+    "http": 200,
+    "archivo": "fuentes/norvault-ampliacion-menafn.txt",
+    "sha256": "c52d8dff02f96a3320f31dc00488e3f6e72bb0f055032533c4169299f19888ae",
+    "nota": "texto visible con Chromium, sin sesión. Misma nota PR/05 2026, copia de MENAFN (contraste)"
+  },
+  "norvault-ampliacion-ritzau": {
+    "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+    "horaUtc": "2026-12-09T13:53:43Z",
+    "http": 200,
+    "archivo": "fuentes/norvault-ampliacion-ritzau.txt",
+    "sha256": "4044d21982003a815dd6db6afd0b185ab80ca310127bf45ac670d07fb0a3b89f",
+    "nota": "texto visible con Chromium, sin sesión. Comunicado del emisor (PR/05 2026) distribuido por GlobeNewswire, copia de Via Ritzau; lleva el nombre de un contacto de CanTra: recortar antes de cualquier commit · Copia con los nombres de personas (y su correo) recortados antes de Git: sha256 es el de esta copia; sha256Lectura, el de lo leído.",
+    "sha256Lectura": "6d5c834f271952fa58331340776a9059424ee8357d045b0970476e8effab1e4e"
+  },
+  "norvault-calendario-ritzau": {
+    "url": "https://via.ritzau.dk/pressemeddelelse/15244152/norvault?publisherId=90446&lang=en",
+    "horaUtc": "2026-12-09T13:53:47Z",
+    "http": 200,
+    "archivo": "fuentes/norvault-calendario-ritzau.txt",
+    "sha256": "0ba4989ac030b7c4f715c26cd5d1ba09db3336e2bdafe324eadcb57e3c7b7ea2",
+    "nota": "texto visible con Chromium, sin sesión. Comunicado del emisor (PR/03 2026, 23/10) distribuido por GlobeNewswire, copia de Via Ritzau; lleva el nombre de un contacto: recortar antes de cualquier commit · Copia con los nombres de personas (y su correo) recortados antes de Git: sha256 es el de esta copia; sha256Lectura, el de lo leído.",
+    "sha256Lectura": "11ad00bd865f1bdf2def1e9764120cadd39e15e076d6bc94369fb131e01ed832"
+  },
+  "norvault-cierre-1110": {
+    "url": "https://www.globenewswire.com/news-release/2026/11/10/3399276/0/en/bacon-series-001-secures-a-successful-close-as-norvault-ag-extends-the-offer-by-one-week.html",
+    "horaUtc": "2026-12-09T13:53:04Z",
+    "http": 403,
+    "archivo": "fuentes/norvault-cierre-1110.txt",
+    "sha256": "abd537ee62f57516d64bd26e33d3217c956578b376edc3e73e97e2e16e8d620a",
+    "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Akamai; no se elude. No se usa"
+  },
+  "norvault-io": {
+    "url": "https://norvault.io/",
+    "horaUtc": "2026-12-09T13:53:58Z",
+    "http": 403,
+    "archivo": "fuentes/norvault-io.txt",
+    "sha256": "dbd340deaf42c468ba3b3931d678e1fb178821e3b2f019fd0387d71d7cd9bdff",
+    "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Cloudflare; no se elude. Dominio tomado del correo de contacto del comunicado"
+  },
+  "norvault-lanzamiento": {
+    "url": "https://www.globenewswire.com/news-release/2026/10/05/3374181/0/en/norvault-ag-launches-bacon-series-001-a-tokenised-offering-linked-to-art-share-002-s-a.html",
+    "horaUtc": "2026-12-09T13:50:51Z",
+    "http": 403,
+    "archivo": "fuentes/norvault-lanzamiento.txt",
+    "sha256": "dc1f0efde3c70d926210860dde218c712a4aeafc64e79eb57337838bfd816e51",
+    "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Akamai; no se elude. Comunicado leído en la copia de Yahoo Finanzas (norvault-lanzamiento-yahoo, truncada tras el apartado de riesgos)"
+  },
+  "norvault-lanzamiento-advfn": {
+    "url": "https://uk.advfn.com/stock-market/share-news/NORVAULT-AG-launches-Bacon-Series-001-a-tokenised/99428615",
+    "horaUtc": "2026-12-09T13:53:00Z",
+    "http": 403,
+    "archivo": "fuentes/norvault-lanzamiento-advfn.txt",
+    "sha256": "1f56ddfbafb2a059ce77c9e38d262856c5935d092e273fdf1b20ddc104582598",
+    "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403 de Cloudflare; no se elude. No se usa"
+  },
+  "norvault-lanzamiento-manilatimes": {
+    "url": "https://www.manilatimes.net/2026/10/05/tmt-newswire/globenewswire/norvault-ag-launches-bacon-series-001-a-tokenised-offering-linked-to-art-share-002-sa/2438746",
+    "horaUtc": "2026-12-09T13:52:50Z",
+    "http": 403,
+    "archivo": "fuentes/norvault-lanzamiento-manilatimes.txt",
+    "sha256": "561fb94345ede24a528f9b033ac4c0343911189beb6f24858f2a0313fa2332af",
+    "nota": "texto visible con Chromium, sin sesión. BLOQUEO: 403; no se elude. No se usa"
+  },
+  "norvault-lanzamiento-yahoo": {
+    "url": "https://uk.finance.yahoo.com/news/norvault-ag-launches-bacon-series-060600347.html",
+    "horaUtc": "2026-12-09T13:52:55Z",
+    "http": 200,
+    "archivo": "fuentes/norvault-lanzamiento-yahoo.txt",
+    "sha256": "ed5f3ea55c321ba2300f7a9c29ab3e2707385f8f3ba2f77d56307fb4c85dd385",
+    "nota": "texto visible con Chromium, sin sesión"
+  },
+  "norvault-web": {
+    "url": "https://www.norvault.com/",
+    "horaUtc": "2026-12-09T13:51:26Z",
+    "http": 200,
+    "archivo": "fuentes/norvault-web.txt",
+    "sha256": "ab25596c05de31fb8ef12e316fd2567b63177a552b6489b689f266ff8be2e59e",
+    "nota": "texto visible con Chromium, sin sesión. norvault.com redirige a una página de venta del dominio (GoDaddy) que da «Access Denied»: no es la web del emisor. No se usa"
+  }
+}
