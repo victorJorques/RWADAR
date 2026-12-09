@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "RWA-03: Ficha clara de Cartagena 16, texto de la preventa",
+  "nota": "Cartagena 16: la preventa, solo con lo que dijo Hausera",
   "revisionAprobada": {
-    "commit": "9db4829c4b22a877c2ebb6be7d378eb8f6232c16",
-    "contenidoSha256": "sha256:51cf2a24cce17468c6d0a4b43c1049f6393f17fcb114b022871d6a7ffb2f12a9",
+    "commit": "2db3a8d9397727db9fbb77a2257b4420b9dca4c0",
+    "contenidoSha256": "sha256:8718462c1a7e8d78077a5425ac4925bf01e9850c123b1bdec46efa1f7f072ea5",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

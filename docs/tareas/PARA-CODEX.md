@@ -6,6 +6,18 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (100) · Claude · Cartagena 16: la preventa, solo con lo que dijo Hausera · PUBLICADO
+
+- **La entrada 99 se publicó** (PR #381 unido con permiso de Víctor; «Publicar web» revisión 48268946457 y
+  producción 48269228033; leído en vivo en `rwadar.app`). PR #301 cerrado.
+- **Orden de Víctor (09/12):** «A nosotros nos dijeron solo hasta el 16, pues vamos a hacer el trabajo que nos
+  dijeron. Vamos a ponerla solo hasta el día 16 y ya está». La frase «si quedan, se podrá participar desde el 23/12»
+  era deducción nuestra, no de Hausera: fuera. Ahora: «Desde las 09:00 (hora de España) se puede hacer la reserva.
+  Hausera dice que es el día en que normalmente se agotan los tickets». Desde el 17/12: «La preventa abrió el 16/12
+  a las 09:00».
+- **Pendiente:** Cartagena 16 se enseña solo hasta el 16/12: el 17/12 hay que retirarla (ficha, Destacada, que hoy
+  vale hasta el 23/12 en `rwadar-movil/lib/destacadas.js` y en la web, y primera posición), con confirmación de Víctor.
+
 ## 9 de diciembre de 2026 (100) · Claude · La cola de avisos cierra el día a las 22 h: nada pasa al día siguiente
 
 - **Orden de Víctor (09/12):** «desde que te doy el informe hasta las 10 de la noche tienen que salir todas las
