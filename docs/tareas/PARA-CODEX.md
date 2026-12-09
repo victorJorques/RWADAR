@@ -6,6 +6,29 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 9 de diciembre de 2026 (98) · Claude · Tarea programada «retirar Kioicho»: ya estaba hecha, hoy no se publica nada
+
+- **Tarea:** la programada del 02/12 (permiso de Víctor «haz lo que quede»): retirar MUFG Realty Token Kioicho tras su
+  cierre del 08/12 y, en la misma entrega, cualquier otra oferta que ya no admita inversores. El 07/12 se acordó con
+  Víctor sumar los cambios que había visto el vigía (Spiko, mTBILL y Brickwise).
+- **Ya estaba hecho:** Kioicho salió en la entrega `2026-12-08` (entrada 95), con Spiko y seis fichas de Brickwise
+  releídas. Lo publicado, leído hoy como visitante (`leer-publico.sh`, 07:38 UTC): revisión `5bf4a476`, 124
+  plataformas y 48 ofertas (31/13/4), sin Kioicho; la primera, Cartagena 16 «Destacada» (sin tocar).
+- **Prueba del cierre** (leer.mjs, sin agente falso, 09/12 07:39 UTC): la página de Kioicho da **404** (SHA-256
+  `4ac76e97…`); la de valores tokenizados de Daiwa dice «ただいまお取扱いしている銘柄はございません» (no tiene ninguna
+  emisión ahora; `378420887…`).
+- **Ninguna otra oferta ha cerrado hoy.** CONDA devolo sigue abierta (cuenta atrás de unas 15 h, `5a7386292…`); su
+  ficha vale hasta el 10/12 y desde el 11/12 deja de salir sola. Vigía (77 peticiones): solo cifras del día. Spiko
+  con VL del 08/12 (EUTBL 2,43 → 2,42 %, USTBL 3,74 → 3,71 %); mTBILL, según el oráculo, 3,83 % hasta el 08/12 (su
+  web sigue sin dejarse leer como visitante: no se re-fecha); Boss Info (última operación 7,30 ZCHF) y Switzerlend
+  (venta más barata 60,00 ZCHF); Brickwise, órdenes que se mueven (Stallhofstraße 69,00 €, Hinterstoder 75,00 €,
+  Plüddemanngasse 80,00 €, Schwarzer Weg 71,90 €; Pottendorfer, la misma mejor oferta de compra de 65 €). Todas esas
+  fichas llevan sus cifras con fecha y siguen en vigor: **no se monta entrega solo para esto.** (Los «documento sin
+  huella» del vigía son porque la base 2026-12-08.2 no trae huellas de documentos; no son cambios.)
+- **Para el ciclo del 14/12** (tarea programada de Touchstone Sapporo): releer y re-fechar ahí las fichas que vencen
+  (19 el 16/12, 9 el 17/12, 2 el 18/12 y 4 el 19/12), con las cifras del vigía de ese día, y retirar CONDA devolo con
+  su prueba. Cartagena 16 se deja como está (orden de Víctor del 07/12; su ficha vale hasta el 16/12).
+
 ## 8 de diciembre de 2026 (97) · Claude · Catálogo 2026-12-08.2: el radar entero comprobado hoy y Daiwa sin la página que ya no existe
 
 - **Orden de Víctor (08/12):** «el radar todavía cita la página que ya no existe. Pues si ya no existe...» y «Acaba el
