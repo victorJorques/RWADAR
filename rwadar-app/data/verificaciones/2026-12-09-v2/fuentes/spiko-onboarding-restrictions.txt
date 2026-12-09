@@ -1,0 +1,90 @@
+Skip to main content
+Products
+Spiko Direct
+Spiko Embedded
+API Reference
+Search
+K
+OUR PRODUCTS
+Overview
+Spiko T-Bills
+Spiko Smart Cash
+Spiko Cash & Carry
+Fund Availability
+Onboarding Restrictions
+ACCOUNT MANAGEMENT
+Account creation
+Multi-User Access Management
+Deposits and Withdrawals
+Currency Exchange
+Accounting and Tax Treatment
+TOKENIZATION
+Explaining Tokenization
+Transfers & Redemptions
+Addresses
+Security Audits
+NAV Data Feed
+LEGAL
+Legal Notice
+Regulatory Information
+Terms of Use
+Privacy Policy
+Our products
+Onboarding Restrictions
+Onboarding Restrictions
+
+For regulatory reasons, we can onboard clients from all countries except the following ones:
+
+Africa:
+
+North Africa: Algeria, Libya
+West Africa: Burkina Faso, Côte d'Ivoire, Mali, Nigeria
+East Africa: Kenya, Mozambique, Uganda, Somalia, Sudan, South Sudan, Tanzania, Zimbabwe
+Central Africa: Angola, Cameroon, Central African Republic, Democratic Republic of the Congo
+Southern Africa: Namibia, South Africa
+
+Americas:
+
+North America: United States
+Caribbean: Anguilla, Antigua and Barbuda, British Virgin Islands, Cuba, Haiti, Turks and Caicos Islands, Trinidad and Tobago, U.S. Virgin Islands
+Central America: Belize, Nicaragua, Panama
+South America: Bolivia, Venezuela
+
+Asia:
+
+East Asia: North Korea
+Middle East: Iran, Iraq, Lebanon, Palestine, Syria, Yemen
+South Asia: Afghanistan, Nepal
+Southeast Asia: Myanmar, Vietnam, Lao PDR
+
+Europe:
+
+Belarus, Monaco, Russia, Ukraine
+
+Oceania:
+
+Guam, Palau, American Samoa, Vanuatu
+PREVIOUS
+Fund Availability
+NEXT
+Individuals
+DOCUMENTATION
+Products
+Spiko Direct
+Spiko Embedded
+API Reference
+APIS
+Public API
+Investor API
+Distributor API
+LEGAL
+Legal notice
+Regulatory information
+Terms of use
+Privacy policy
+SPIKO
+spiko.io
+Spiko app
+Contact
+LinkedIn
+© 2026 Spiko. All rights reserved.

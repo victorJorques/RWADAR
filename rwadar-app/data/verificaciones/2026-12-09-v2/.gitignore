@@ -1,0 +1,18 @@
+# Entrega 2026-12-09 · copias que se quedan en disco (con su SHA-256 en fuentes/lecturas-*.json) y no van a Git: lo crudo del
+# vigía, respuestas de API con identificadores que el escáner de secretos confunde con claves o con datos de contacto de
+# personas, documentos largos o con nombres de personas y las lecturas que no valen (403).
+vigia-crudo/
+__pycache__/
+grupos/__pycache__/
+fuentes/bw-api-v1.txt
+fuentes/bw-api-v2.txt
+fuentes/bw-imprint.txt
+fuentes/bwre-*.txt
+fuentes/boss-api-*.txt
+fuentes/lend-api-*.txt
+fuentes/akt-api-*.txt
+fuentes/midas-*.txt
+fuentes/bws-lend-investor-relations.txt
+fuentes/bws-aktionariat-terms-of-service.txt
+fuentes/conda-devolo.txt
+fuentes/.*.pdf
