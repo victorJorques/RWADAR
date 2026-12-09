@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-08",
+  "actualizadoEl": "2026-12-09",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Cartagena 16: la página normal de oferta lleva a la Ficha clara",
+  "nota": "Noticias del sector del 09/12/2026",
   "revisionAprobada": {
-    "commit": "d8e36dc976ed9f3f9201b663d29277fc943085c6",
-    "contenidoSha256": "sha256:3393506b6401f1071ee1f346941684766d08d433faa3744dac8e0d2846d8d604",
+    "commit": "de0c4ebc5a76b0c089f90103d221baeafabc246f",
+    "contenidoSha256": "sha256:e05c7b7b2b5294e0f095a2fd4165e31ca024f4b5f4319f5111b8094f57de4e0e",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
