@@ -1,35 +1,81 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-08",
+  "actualizadoEl": "2026-12-09",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
-      "id": "bitcoin-diseno-firmas-poscuanticas",
-      "fecha": "2026-12-07",
+      "id": "qivalis-eurqi-37-bancos-socios",
+      "fecha": "2026-12-08",
       "seccion": "hoy",
-      "categoria": "riesgo",
-      "ambito": "Mundo",
-      "titulo": "Diez desarrolladores proponen nuevas firmas para Bitcoin",
-      "resumen": "Diez desarrolladores de Bitcoin publicaron el 07/12 un diseño de alto nivel para pasar a una criptografía más conservadora: un nuevo tipo de dirección con firmas basadas en funciones hash (SHRINCS) y una curva elíptica más grande (P-521).",
-      "porQueImporta": "Es una propuesta, no un cambio aprobado: el grupo dice que trabaja para presentar borradores (BIP) con código. Como grupo, no toma postura sobre congelar o quemar las monedas vulnerables.",
+      "categoria": "producto",
+      "ambito": "UE",
+      "titulo": "El euro en token de 37 bancos, solo para socios hasta 2027",
+      "resumen": "Qivalis, emisor propiedad de 37 bancos europeos de 15 países, empezó el 08/12 a emitir EURqi, su token de dinero electrónico en euros, en Ethereum para socios seleccionados. También publicó su libro blanco conforme al reglamento europeo MiCA.",
+      "porQueImporta": "Es la primera fase: la actividad se limita a emitir y reembolsar entre Qivalis y sus socios. La cotización en plataformas de criptoactivos está prevista para principios de 2027. El banco central neerlandés la autorizó en octubre.",
       "en": {
-        "titulo": "Ten developers propose new signatures for Bitcoin",
-        "resumen": "On 07/12, ten Bitcoin developers published a high-level design for moving to more conservative cryptography: a new output type with hash-based signatures (SHRINCS) and a larger elliptic curve (P-521).",
-        "porQueImporta": "It is a proposal, not an approved change: the group says it is working towards draft BIPs with code. As a group, it takes no stance on freezing or burning vulnerable coins.",
-        "tituloInformativo": "Ten Bitcoin developers publish on 07/12 a design for a new output type with SHRINCS and P-521 signatures"
+        "titulo": "37-bank euro token is for partners only until 2027",
+        "resumen": "On 08/12, Qivalis, an issuer owned by 37 European banks from 15 countries, began issuing EURqi, its euro e-money token, on Ethereum to selected partners. It also published its white paper under the EU's MiCA regulation.",
+        "porQueImporta": "This is the first phase: activity is limited to issuance and redemption between Qivalis and its partners. Listing on crypto-asset exchanges is planned for early 2027. The Dutch central bank authorised it in October.",
+        "tituloInformativo": "Qivalis, owned by 37 European banks, begins on 08/12 a phased rollout of its EURqi euro e-money token to selected partners"
       },
       "fuente": {
-        "nombre": "Delving Bitcoin, foro técnico de los desarrolladores de Bitcoin (07/12/2026)",
-        "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
-        "tipo": "medio"
+        "nombre": "Qivalis, comunicado (08/12/2026)",
+        "url": "https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros",
+        "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-08",
-      "tituloInformativo": "Diez desarrolladores de Bitcoin publican el 07/12 un diseño con firmas SHRINCS y P-521 para un nuevo tipo de dirección"
+      "consultadaEl": "2026-12-09",
+      "tituloInformativo": "Qivalis, propiedad de 37 bancos europeos, inicia el 08/12 el despliegue por fases de su token en euros EURqi para socios"
+    },
+    {
+      "id": "dbs-oro-tokenizado-un-gramo-singapur",
+      "fecha": "2026-12-08",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "DBS vende oro en token desde un gramo, solo en Singapur",
+      "resumen": "DBS lanzó el 08/12 su Physical Gold Token: cada token está respaldado por un gramo de oro físico guardado en una cámara del banco en Singapur. Sus clientes, también los particulares, pueden comprarlo y venderlo en su app desde un gramo (unos 160 dólares de Singapur el 08/12).",
+      "porQueImporta": "Es para clientes de DBS en Singapur; no hemos hallado que se ofrezca desde España. El canje por lingotes de un kilo aún está en preparación. El propio banco pide valorar el riesgo y el plazo antes de comprar.",
+      "en": {
+        "titulo": "DBS sells gold tokens from one gram, in Singapore only",
+        "resumen": "On 08/12, DBS launched its Physical Gold Token: each token is backed by one gram of physical gold held in a dedicated DBS vault in Singapore. Its customers, retail included, can buy and sell it in its app from one gram (about SGD 160 on 08/12).",
+        "porQueImporta": "It is for DBS customers in Singapore; we have not found it offered from Spain. Redemption for one-kilogram bars is still being prepared. The bank itself asks customers to consider risk and horizon before buying.",
+        "tituloInformativo": "DBS launches on 08/12 a Physical Gold Token backed by one gram of gold each, for its customers in Singapore"
+      },
+      "fuente": {
+        "nombre": "DBS, comunicado (08/12/2026)",
+        "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-09",
+      "tituloInformativo": "DBS lanza el 08/12 un token de oro físico, cada uno respaldado por un gramo, para sus clientes en Singapur"
+    },
+    {
+      "id": "circle-usdc-eurc-pruebas-reino-unido",
+      "fecha": "2026-12-08",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "USDC y EURC, admitidas caso a caso en las pruebas británicas",
+      "resumen": "Circle informó el 08/12 de que el Banco de Inglaterra y la FCA han aprobado que los participantes del Digital Securities Sandbox, el entorno de pruebas británico para valores digitales, usen USDC y EURC para liquidar. La aprobación es caso a caso, según el uso que proponga cada uno.",
+      "porQueImporta": "Solo afecta a las empresas de ese entorno de pruebas, no a particulares. Lo comunica Circle, emisor de las dos monedas estables; no es una autorización general de las monedas estables en Reino Unido.",
+      "en": {
+        "titulo": "USDC and EURC cleared case by case in UK sandbox",
+        "resumen": "On 08/12, Circle said the Bank of England and the FCA have approved the use of USDC and EURC as settlement assets by participants in the UK's Digital Securities Sandbox. Approvals are on a case-by-case basis, depending on each participant's proposed use.",
+        "porQueImporta": "It only affects firms in that sandbox, not retail investors. It is reported by Circle, the issuer of both stablecoins; it is not a general authorisation of stablecoins in the UK.",
+        "tituloInformativo": "Circle says on 08/12 that UK regulators approved USDC and EURC, case by case, for settlement in the Digital Securities Sandbox"
+      },
+      "fuente": {
+        "nombre": "Circle, blog (08/12/2026)",
+        "url": "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-09",
+      "tituloInformativo": "Circle comunica el 08/12 que los reguladores británicos admiten, caso a caso, USDC y EURC para liquidar en su entorno de pruebas"
     },
     {
       "id": "reino-unido-hoja-ruta-tokenizacion-2028",
       "fecha": "2026-12-07",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "regulacion",
       "ambito": "Mundo",
       "titulo": "Reino Unido fija 2028 para su régimen de valores tokenizados",
@@ -46,7 +92,7 @@
         "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-12-08",
+      "consultadaEl": "2026-12-09",
       "tituloInformativo": "La FCA y el Banco de Inglaterra publican el 07/12 una hoja de ruta con 18 medidas y un régimen permanente a mediados de 2028"
     },
     {
@@ -69,7 +115,7 @@
         "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-08",
+      "consultadaEl": "2026-12-09",
       "tituloInformativo": "Clearstream y Euroclear anuncian el 07/12 una futura red europea de activos digitales, con los eurobonos como primer caso de uso"
     },
     {
@@ -92,7 +138,7 @@
         "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-08",
+      "consultadaEl": "2026-12-09",
       "tituloInformativo": "DTCC y Broadridge anuncian un servicio de voto para acciones tokenizadas y apuntan al primer semestre de 2027"
     },
     {
@@ -115,7 +161,7 @@
         "url": "https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-08",
+      "consultadaEl": "2026-12-09",
       "tituloInformativo": "Broadridge comunica el 03/12 un récord de 397.000 millones de dólares diarios en repos con DLR en noviembre"
     },
     {
@@ -138,54 +184,8 @@
         "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-12-08",
+      "consultadaEl": "2026-12-09",
       "tituloInformativo": "El Comité de Basilea sigue revisando su norma de criptoactivos para bancos y dará novedades en el primer trimestre de 2027"
-    },
-    {
-      "id": "wintermute-alpaca-acciones-tokenizadas-24-7",
-      "fecha": "2026-12-03",
-      "seccion": "importante",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Wintermute puede canjear acciones en token a cualquier hora",
-      "resumen": "Alpaca anunció el 03/12 que Wintermute ya actúa en su red de tokenización como proveedor de liquidez: puede crear y canjear tokens de acciones estadounidenses compatibles contra las acciones reales, a cualquier hora y cualquier día.",
-      "porQueImporta": "Alpaca custodia las acciones, no el token. El acuerdo es entre instituciones: no abre por sí mismo la compra de estos tokens a particulares ni elimina sus riesgos.",
-      "en": {
-        "titulo": "Wintermute can now mint and redeem tokenized US shares 24/7",
-        "resumen": "On 03/12, Alpaca announced that Wintermute is now live as a liquidity provider on its tokenization network: it can mint and redeem supported tokenized US equities against the underlying shares, 24/7.",
-        "porQueImporta": "Alpaca holds the shares, not the token. The arrangement is between institutions: on its own it does not open these tokens to retail investors or remove their risks.",
-        "tituloInformativo": "Alpaca announces on 03/12 that Wintermute can mint and redeem tokenized US equities 24/7 on its network"
-      },
-      "fuente": {
-        "nombre": "Alpaca, blog (03/12/2026)",
-        "url": "https://alpaca.markets/blog/wintermute-joins-alpacas-instant-tokenization-network-to-expand-liquidity-for-tokenized-us-equities/",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-08",
-      "tituloInformativo": "Alpaca anuncia el 03/12 que Wintermute puede crear y canjear tokens de acciones de EE. UU. a cualquier hora"
-    },
-    {
-      "id": "hkex-piloto-creditos-carbono-tokenizados",
-      "fecha": "2026-12-02",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "La bolsa de Hong Kong prueba créditos de carbono en token",
-      "resumen": "HKEX completó el 02/12 una prueba de liquidación de créditos de carbono tokenizados en su mercado Core Climate, con una operación entre dos usuarios fuera de mercado. En 2027 quiere probar recibos de almacén de materias primas.",
-      "porQueImporta": "Es un piloto para su futura plataforma de tokenización, no un mercado abierto: no hay créditos de carbono tokenizados a la venta para el público por este anuncio.",
-      "en": {
-        "titulo": "Hong Kong’s exchange tests tokenised carbon credits",
-        "resumen": "On 02/12, HKEX completed a pilot settling tokenised carbon credits on its Core Climate marketplace, through an over-the-counter trade between two users. In 2027 it plans a pilot with commodity warehouse receipts.",
-        "porQueImporta": "It is a pilot for its future tokenisation platform, not an open market: this announcement does not put tokenised carbon credits on sale to the public.",
-        "tituloInformativo": "HKEX completes on 02/12 a tokenised carbon credit settlement pilot on Core Climate"
-      },
-      "fuente": {
-        "nombre": "HKEX, comunicado (02/12/2026)",
-        "url": "https://www.hkex.com.hk/news/news-release/2026/261202news?sc_lang=en",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-08",
-      "tituloInformativo": "HKEX completa el 02/12 un piloto de liquidación de créditos de carbono tokenizados en Core Climate"
     }
   ]
 }

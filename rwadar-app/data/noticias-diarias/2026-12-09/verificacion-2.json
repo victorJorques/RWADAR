@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "pase": 2,
+  "fecha": "2026-12-09",
+  "edicionSha256": "91053c7ae14796bc620d42a0594d441922f0c796c12d7ba413c8d59fecf95de3",
+  "veredicto": "conforme",
+  "noticias": [
+    {
+      "id": "qivalis-eurqi-37-bancos-socios",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros",
+        "http": 200,
+        "horaUtc": "2026-12-09T12:30:52Z",
+        "sha256": "e8d4ae901941bf50303f808db9aa048566fef834fea1686c45b4bf000d5bd999",
+        "caida": false
+      },
+      "literal": "Emisión de los primeros tokens de dinero electrónico, qivalis EUR (EURqi), en Ethereum para socios seleccionados, como parte de un despliegue gradual. [...] La ampliación del acceso al mercado, con cotización en bolsas de criptoactivos, está prevista para principios de 2027.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "dbs-oro-tokenizado-un-gramo-singapur",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+        "http": 200,
+        "horaUtc": "2026-12-09T12:30:53Z",
+        "sha256": "1df979ac138b4a09b47ebbc10a0dabc90facd28a8e9ae57c6679f3b7606fbdf6",
+        "caida": false
+      },
+      "literal": "Customers, including those in the retail and wealth segments, can now buy and sell PGT from as little as one gram (~SGD 160 as of 8 Dec 2026). Each PGT is backed by one gram of physical gold held in a dedicated DBS vault in Singapore.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "circle-usdc-eurc-pruebas-reino-unido",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement",
+        "http": 200,
+        "horaUtc": "2026-12-09T12:30:54Z",
+        "sha256": "af522fcf5c8d73559306237b17d9329720ff549bdc83738d34b7052a874bb256",
+        "caida": false
+      },
+      "literal": "The Bank of England and the Financial Conduct Authority (FCA) have approved the use of USDC and EURC as settlement assets by participants in the United Kingdom's Digital Securities Sandbox. Approvals are on a case-by-case basis determined by participants' proposed use cases.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "reino-unido-hoja-ruta-tokenizacion-2028",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+        "http": 200,
+        "horaUtc": "2026-12-09T12:30:54Z",
+        "sha256": "ce34e64beda71cb8bd8d825e39f7769ac38e76eb6301a9b6da2f57d25c568e21",
+        "caida": false
+      },
+      "literal": "a joint roadmap of 18 initiatives set out by the FCA and the Bank of England [...] Issuance : a permanent regime for issuing and settling tokenised securities by mid-2028.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "clearstream-euroclear-red-eurobonos",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
+        "http": 200,
+        "horaUtc": "2026-12-09T12:30:54Z",
+        "sha256": "8d914afbf1a598fd6c4ff4776a85ea4eb1426cb561eb9f227998335d115b46dd",
+        "caida": false
+      },
+      "literal": "Clearstream and Euroclear today announce plans to jointly develop a European network for digitally native and tokenized assets. [...] It is subject to the relevant regulatory and legal approvals. [...] The first phase of the network is targeted to become operational in 2028.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "dtcc-broadridge-voto-acciones-tokenizadas",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
+        "http": 200,
+        "horaUtc": "2026-12-09T12:30:55Z",
+        "sha256": "4d3200c74de4173eb41008e54a5c236789fbd5fc94a336ec65a9896f6522a5b5",
+        "caida": false
+      },
+      "literal": "The firms plan to launch proxy voting capabilities in the first half of 2027, pending any necessary regulatory review and approval [...] Broadridge has successfully integrated and tested its proxy voting smart contract capabilities within the DTCC Launchpad environment.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "broadridge-repo-tokenizado-record-noviembre",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.broadridge.com/press-release/2026/broadridges-distributed-ledger-repo-reaches-record-397-billion-in-november",
+        "http": 200,
+        "horaUtc": "2026-12-09T12:30:56Z",
+        "sha256": "e3acd39dc449dcfb9d9d1104e82667235b5a7e951cee864b830dded26fd2bc67",
+        "caida": false
+      },
+      "literal": "Broadridge (NYSE: BR) [...] today announced that its Distributed Ledger Repo (DLR) solution processed a record $397 billion in average daily repo volume in November, up 8% from a year earlier. Total settled volume reached $7.7 trillion.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "basilea-revisa-norma-cripto-bancos",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+        "http": 200,
+        "horaUtc": "2026-12-09T12:30:56Z",
+        "sha256": "bd327b60a59ecefadb1428a80f20cebad171747b4174878176ac06612f4c9576",
+        "caida": false
+      },
+      "literal": "The Basel Committee is continuing its review of targeted elements of its prudential standard for banks' exposures to cryptoassets. An update on this work will be provided in the first quarter of 2027. [...] its decisions have no legal force.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    }
+  ],
+  "hoyCorrecto": true,
+  "faltaAlgo": [
+    "Nada de hoy o de ayer en barrido.json más importante que lo elegido: lo nuevo es una consulta de la CNMV sobre el modelo de notificación de autocartera de las cotizadas (09/12), ajena a los activos tokenizados, y anuncios de contratación del BOE fuera del sector.",
+    "Noticia de Circle: lleva la escena de IA «moneda-digital»; la única foto real del tema de pagos y monedas estables es «real-datafono-tarjeta» (un datáfono con tarjeta), que sugiere pagos con tarjeta y no la liquidación de valores, así que la escena de IA es aceptable."
+  ],
+  "correcciones": [],
+  "comprobacionPase1": {
+    "aplicadas": true,
+    "detalle": "Las dos correcciones del pase 1 (porQueImporta y en.porQueImporta de dbs-oro-tokenizado-un-gramo-singapur, «no hemos hallado que se ofrezca desde España» / «we have not found it offered from Spain») están en la edición letra a letra. Las cinco noticias heredadas son iguales a las publicadas salvo consultadaEl (2026-12-09) y, en la de la hoja de ruta británica (fecha 07/12), la sección, que pasa de «hoy» a «importante» como corresponde."
+  }
+}
