@@ -1,0 +1,576 @@
+{
+ "fecha": "2026-12-10",
+ "aviso": "Copias de trabajo: algunas llevan nombres de portavoces de los comunicados o de los registros. No se publican y los textos propuestos no citan a ninguna persona.",
+ "lecturas": [
+  {
+   "id": "asetdigital-goro",
+   "url": "https://www.asetdigital.com/id/issuers/goro",
+   "archivo": "fuentes/asetdigital-goro.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:00Z",
+   "bytes": 3556,
+   "sha256": "3de6fced8f2f99b24ab8c5f04e32a00e588558123800d0fda03f4cf95002f064",
+   "nota": "texto visible con Chromium, sin sesión. Fuente SECUNDARIA (agregador de IDN Financials): solo orientación, no se cita"
+  },
+  {
+   "id": "asetdigital-plataformas",
+   "url": "https://asetdigital.com/id/platforms",
+   "archivo": "fuentes/asetdigital-plataformas.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:06Z",
+   "bytes": 2359,
+   "sha256": "90d676d9d0e7f9de528edd3acd072b709dd81e606de96a27b560cc6e9601bb52",
+   "nota": "texto visible con Chromium, sin sesión. Fuente SECUNDARIA (agregador de IDN Financials): solo orientación, no se cita"
+  },
+  {
+   "id": "bafin-busqueda-ecrop",
+   "url": "https://portal.mvp.bafin.de/database/InstInfo/sucheForm.do?institutName=ecrop&sucheButtonInstitut=Suche",
+   "archivo": "fuentes/bafin-busqueda-ecrop.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:42:08Z",
+   "bytes": 1712,
+   "sha256": "6a09df3f733ad9a2cf10d15d929e621483c81904dad88c931e17116294f64859",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "bafin-busqueda-tradevest",
+   "url": "https://portal.mvp.bafin.de/database/InstInfo/sucheForm.do?institutName=Tradevest&sucheButtonInstitut=Suche",
+   "archivo": "fuentes/bafin-busqueda-tradevest.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:42:02Z",
+   "bytes": 1977,
+   "sha256": "fbc817cbb31c40dd92e453e584077064d6f66bbb2fcdc3f42ba915b278dc086e",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "bafin-cashlink",
+   "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=160302",
+   "archivo": "fuentes/bafin-cashlink.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:41:51Z",
+   "bytes": 2323,
+   "sha256": "6497c0d06516a764cdc0cf683ec6a10a7fd69eb110038424d8302c6717ff21af",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "bafin-tangany",
+   "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=157349",
+   "archivo": "fuentes/bafin-tangany.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:41:57Z",
+   "bytes": 2718,
+   "sha256": "ad1e2fd87d601301e0d1a0e01db935a317841a1a079738b536ba74f1d63515b0",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "bafin-tradevest-digital-assets",
+   "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=162132",
+   "archivo": "fuentes/bafin-tradevest-digital-assets.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:41:01Z",
+   "bytes": 2576,
+   "sha256": "9d10a6b930bdfa36a4c4d7a84ab852a02fc5d2bacdd606d19ff1da05bf9e9ddb",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "bafin-tradevest-markets",
+   "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=115908",
+   "archivo": "fuentes/bafin-tradevest-markets.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:41:07Z",
+   "bytes": 4417,
+   "sha256": "666f969a24bf1651b8a9d8ae395a051a9d48d35eeffa612cc8ea5d18e75f256c",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "bayernlb-bono-digital",
+   "url": "https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp",
+   "archivo": "fuentes/bayernlb-bono-digital.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:40Z",
+   "bytes": 3715,
+   "sha256": "78224a4a36a3afd5e2d377963241b8913a43bf08cb973910164d8feea82512ce",
+   "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+   "sha256Lectura": "3f31bea40a4c191a1e28572d50f075d1d2cd821eeb0278b88e028df42d19979f"
+  },
+  {
+   "id": "blocktogo-casos",
+   "url": "https://blocktogo.id/use-cases",
+   "archivo": "fuentes/blocktogo-casos.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:41:26Z",
+   "bytes": 2944,
+   "sha256": "8f9f47350670aba42490d40a1bf910b2e26d0e10916867a56042220ffc84b5d7",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "blocktogo-id",
+   "url": "https://blocktogo.id/",
+   "archivo": "fuentes/blocktogo-id.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:39:51Z",
+   "bytes": 4048,
+   "sha256": "a6450ff9709407fae3e9c272a31b441f1bf201ff01b438491b87a77e4011df39",
+   "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+   "sha256Lectura": "f141d3300b942a6f5626ac5c8542211fbe70a77f2c54d16853833d7e8cb3d81f"
+  },
+  {
+   "id": "blocktogo-web",
+   "url": "https://blocktogo.com/",
+   "archivo": "fuentes/blocktogo-web.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:39:41Z",
+   "bytes": 223,
+   "sha256": "e2fabb1d8d9f9e1c55e7609fe74637fbc2801fb5d9c4650d612030d8aad65b2d",
+   "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: blocktogo.com es un dominio en venta (Access Denied); la web de la entidad es blocktogo.id"
+  },
+  {
+   "id": "boostry-empresa",
+   "url": "https://boostry.co.jp/company",
+   "archivo": "fuentes/boostry-empresa.txt",
+   "http": 404,
+   "horaUtc": "2026-12-10T09:41:32Z",
+   "bytes": 7214,
+   "sha256": "07bc49b9cc219c71bbd072b08d2cb52e3492d93a3ea9330ff35fda707f3ba871",
+   "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: HTTP 404; los datos de la sociedad están en la portada (boostry-web)"
+  },
+  {
+   "id": "boostry-web",
+   "url": "https://boostry.co.jp/",
+   "archivo": "fuentes/boostry-web.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:39:57Z",
+   "bytes": 7225,
+   "sha256": "89bd5c425b6ba56269c7c80273530d8844688aa19dde51178daa88b274091014",
+   "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+   "sha256Lectura": "07bc49b9cc219c71bbd072b08d2cb52e3492d93a3ea9330ff35fda707f3ba871"
+  },
+  {
+   "id": "cashlink-aviso-legal",
+   "url": "https://cashlink.de/en/imprint",
+   "archivo": "fuentes/cashlink-aviso-legal.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:26Z",
+   "bytes": 2457,
+   "sha256": "4b8b43ca61a01e429a4f13819bbd42cfac3459410fe57f408f05653b67ec4098",
+   "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+   "sha256Lectura": "52c8bacf12c883cefae0a4e609ffb9020e22a6b46632897f106c71728281e46e"
+  },
+  {
+   "id": "cashlink-web",
+   "url": "https://cashlink.de/",
+   "archivo": "fuentes/cashlink-web.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:20Z",
+   "bytes": 5323,
+   "sha256": "22df31859a8fe007462f58330eee2655fcdd74a18622d4feecefa6367f520410",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "dtcc-servicio",
+   "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+   "archivo": "fuentes/dtcc-servicio.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:55Z",
+   "bytes": 8494,
+   "sha256": "09b29b459dea80535eb886660e601cb60d77fd8dd5d485a8f79930603d4c2b76",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "dwpbank-bono-tokenizado",
+   "url": "https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/",
+   "archivo": "fuentes/dwpbank-bono-tokenizado.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:50Z",
+   "bytes": 8721,
+   "sha256": "3e3af3ff8d2f0c2465fa8fedc2b23dfba390575ab46b31ce249af2d1e9f8fab0",
+   "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+   "sha256Lectura": "42242fab9af1cdb9b15b13671cf474c0366aabac78bfa1c89fc7f4e75368eb87"
+  },
+  {
+   "id": "ecrop-web",
+   "url": "https://ecrop.de/",
+   "archivo": "fuentes/ecrop-web.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:39:35Z",
+   "bytes": 8346,
+   "sha256": "7453cbb42e2434ee973c8a6bc775cd323fffe80944eb79a480eaae82b7ea2090",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "gidr-web",
+   "url": "https://gidr.co.id/",
+   "archivo": "fuentes/gidr-web.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:41:19Z",
+   "bytes": 2421,
+   "sha256": "c3dfa722571a7a4be4daeaf08dbcc07329a871d1995136291a633c511a89b769",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "goidr-cambio-nombre",
+   "url": "https://goidr.co.id/rebranding-gidr-to-goidr",
+   "archivo": "fuentes/goidr-cambio-nombre.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:43:14Z",
+   "bytes": 6798,
+   "sha256": "edae967c4579e7f3704a38e59577b94b9abefe65b7d57c92f1669f70e8919839",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "goidr-preguntas",
+   "url": "https://goidr.co.id/faq",
+   "archivo": "fuentes/goidr-preguntas.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:43:03Z",
+   "bytes": 5850,
+   "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "goidr-sobre",
+   "url": "https://goidr.co.id/about",
+   "archivo": "fuentes/goidr-sobre.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:43:09Z",
+   "bytes": 3455,
+   "sha256": "befae5e8181d3ae110a27b78eac6763cb5c6d1f0462527f09ee70b619f4b0f7e",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "goro-condiciones",
+   "url": "https://goro.id/en/terms-of-service",
+   "archivo": "fuentes/goro-condiciones.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:43:20Z",
+   "bytes": 2161,
+   "sha256": "636fb2da8f4a430504294a8f83d8c56ef0d9e38fa35f0a98dd3bb28f9b5c85f1",
+   "nota": "texto visible con Chromium, sin sesión. Sin contenido útil: la página solo pintó el menú y el pie"
+  },
+  {
+   "id": "goro-mercado",
+   "url": "https://goro.id/en/marketplace",
+   "archivo": "fuentes/goro-mercado.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:41:08Z",
+   "bytes": 3306,
+   "sha256": "8c648fd44e4b18b7c85a281c8249676bf1c3b43de58c98294042a35583926de7",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "goro-nosotros",
+   "url": "https://goro.id/en/about-us",
+   "archivo": "fuentes/goro-nosotros.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:41:02Z",
+   "bytes": 3333,
+   "sha256": "e070e619490d57a276806149b3f2b12aaa405985d4ec0772c3032b8cab4e94f3",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "goro-web",
+   "url": "https://goro.id/",
+   "archivo": "fuentes/goro-web.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:39:37Z",
+   "bytes": 5909,
+   "sha256": "9992a3bfbfbb512900e73f3061604a63fdfbf2ba1a9f39ede6a0c038fa0b7146",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "ibet-for-fin",
+   "url": "https://www.ibet.jp/ibet-for-fin",
+   "archivo": "fuentes/ibet-for-fin.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:41:38Z",
+   "bytes": 6005,
+   "sha256": "beb3c777a91612cc691c1f72da14ab1c17870acefaee139ba9e044abf2531dd5",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "ibet-web",
+   "url": "https://www.ibet.jp/",
+   "archivo": "fuentes/ibet-web.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:40:03Z",
+   "bytes": 3389,
+   "sha256": "1073ec2cc99fd86e3e410e661f388946502a618a28b7a4dca9803857c59baf86",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "japanst-dsquare",
+   "url": "https://japan-st.jp/issues/2026-12-tcm-121-d-square-shin-sapporo/",
+   "archivo": "fuentes/japanst-dsquare.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:11Z",
+   "bytes": 20142,
+   "sha256": "26423e4e736b3eec772132ef930979e7393b92b43b71b4c637cd9cf07a524155",
+   "nota": "texto visible con Chromium, sin sesión. Fuente SECUNDARIA (base de datos JAPAN-ST.jp): solo orientación, no se cita"
+  },
+  {
+   "id": "kaio-acuerdo-adi",
+   "url": "https://kaio.xyz/post/adi-foundation-and-kaio-partner-to-bring-rwas-onchain",
+   "archivo": "fuentes/kaio-acuerdo-adi.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:43:01Z",
+   "bytes": 17267,
+   "sha256": "9c6061dbf69f5075f01d1faf82b401dc450dd791e7dcfb23a50ea9beda5d5fea",
+   "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+   "sha256Lectura": "1e09a23978204c9c95b8f1de2c6831d64dbb21c4e1e3914db7a8b2445e1435f5"
+  },
+  {
+   "id": "kaio-avisos",
+   "url": "https://kaio.xyz/disclaimers",
+   "archivo": "fuentes/kaio-avisos.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:43:05Z",
+   "bytes": 23852,
+   "sha256": "576780042e3a5510a29373405fddae31d959b1a377cc91e48c57f4a6d5b6269f",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "kaio-fondos",
+   "url": "https://www.kaio.xyz/funds",
+   "archivo": "fuentes/kaio-fondos.txt",
+   "http": 404,
+   "horaUtc": "2026-12-10T09:41:43Z",
+   "bytes": 118,
+   "sha256": "74a65d55f412e8cb500e8c99cc6d875438a224b679017b61b5c3d84bf0a8bd8e",
+   "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: HTTP 404; los fondos están en la portada (kaio-web)"
+  },
+  {
+   "id": "kaio-sobre",
+   "url": "https://kaio.xyz/about",
+   "archivo": "fuentes/kaio-sobre.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:43:10Z",
+   "bytes": 9924,
+   "sha256": "e80409be91128659372a53ad7fd915ee8cfde3c278c50d16f337e786a46219a8",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "kaio-web",
+   "url": "https://www.kaio.xyz/",
+   "archivo": "fuentes/kaio-web.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:40:09Z",
+   "bytes": 4968,
+   "sha256": "e0ed80bf14542bd5d50aed967280078a8d228210bb7d45b3d4c376fa91c61177",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "lenaburo-terminos",
+   "url": "https://www.lenaburo.com/terms",
+   "archivo": "fuentes/lenaburo-terminos.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:36:54Z",
+   "bytes": 32188,
+   "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "lenaburo-web",
+   "url": "https://www.lenaburo.com/",
+   "archivo": "fuentes/lenaburo-web.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:36:49Z",
+   "bytes": 5406,
+   "sha256": "fc157e97ddd9f2cc2ef5dddd1cf37a26aae46fda384825bbd3f2c69cb003d07f",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "mas-busqueda-conduit",
+   "url": "https://eservices.mas.gov.sg/fid/institution?count=10&term=conduit%20asset%20management",
+   "archivo": "fuentes/mas-busqueda-conduit.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:41:13Z",
+   "bytes": 3020,
+   "sha256": "0cb1ac0f5d49d1824a95393a5bbff626f8b328f702366ffd0883a1dc64daca98",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "mas-conduit",
+   "url": "https://eservices.mas.gov.sg/fid/institution/detail/218800-CONDUIT-ASSET-MANAGEMENT-PTE-LTD",
+   "archivo": "fuentes/mas-conduit.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:43:16Z",
+   "bytes": 1623,
+   "sha256": "7fa5f5c8426c47b14bb90ad3372603f25f6411e06202f6b568b7647afab025d8",
+   "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+   "sha256Lectura": "51d3442e5b936780a0f13bb28e5c59a23a81cdababe644e2831415b679a18070"
+  },
+  {
+   "id": "nakiki-donaustahl",
+   "url": "https://www.nakiki.se/de/news/donaustahl-anleihe-erster-anwendungsfall-der-kooperation-von-ecrop-tacct-und-tradevest/",
+   "archivo": "fuentes/nakiki-donaustahl.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:17Z",
+   "bytes": 4452,
+   "sha256": "2f12bda12d7fe75a9ba02a38776fa788ae2daeefee52831bf5005e30350e7793",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "ojk-ptijk-2026",
+   "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Pertemuan-Tahunan-Industri-Jasa-Keuangan-2026.aspx",
+   "archivo": "fuentes/ojk-ptijk-2026.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:17Z",
+   "bytes": 2500,
+   "sha256": "072c123d59c834cae3df7bf272bcc511437e17faee49008af1e9ee50029c5405",
+   "nota": "texto visible con Chromium, sin sesión; copia recortada al apartado del sandbox (sin nombres de personas)",
+   "sha256Lectura": "3fe0208b0c020a7db564f7ace8015c760e764fb467f5a303f937cc92f1daec13"
+  },
+  {
+   "id": "ojk-rdkb-marzo-2026",
+   "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Maret-2026.aspx",
+   "archivo": "fuentes/ojk-rdkb-marzo-2026.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:28Z",
+   "bytes": 2509,
+   "sha256": "84d46edf832542ba91d78b01fad2821d92413504c6ab9e143149e8a399660f5d",
+   "nota": "texto visible con Chromium, sin sesión; copia recortada al apartado del sandbox (sin nombres de personas)",
+   "sha256Lectura": "7c8d94d043d699f5dab378a58c2439b5eb50c8f1fcd6106159bf42f9cee32247"
+  },
+  {
+   "id": "omniomni-web",
+   "url": "https://omniomni.io/",
+   "archivo": "fuentes/omniomni-web.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:39:51Z",
+   "bytes": 2986,
+   "sha256": "3c06456104cac41b7677ed840ced2169f047e9be7a16400944d5e1df3302b655",
+   "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: omniomni.io es otra empresa (chats para ventas), no el OmniOmni de ecrop; no se usa"
+  },
+  {
+   "id": "pruv-marco",
+   "url": "https://pruv.gitbook.io/documentation/regulatory-framework",
+   "archivo": "fuentes/pruv-marco.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:02Z",
+   "bytes": 103,
+   "sha256": "f3f12bcbaf484115a74ed6efa55efbc1aafa67319af7b5c41813fedc7353e6a6",
+   "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: la página devolvió «Application error: a client-side exception» con Chromium; se leyó con curl (pruv-marco-curl)"
+  },
+  {
+   "id": "pruv-marco-curl",
+   "url": "https://pruv.gitbook.io/documentation/regulatory-framework",
+   "archivo": "fuentes/pruv-marco-curl.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:39:30Z",
+   "bytes": 4797,
+   "sha256": "b3081a38905805994838bdb6297683e4ef25c3938e10a34b5be8e1bf5ddb2c04",
+   "nota": "HTML con curl (agente por defecto), sin sesión; texto sin etiquetas"
+  },
+  {
+   "id": "pruv-web",
+   "url": "https://pruv.finance/",
+   "archivo": "fuentes/pruv-web.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:36:58Z",
+   "bytes": 1867,
+   "sha256": "c6d964979da9078aefde511f00f67e8a3feee538f867429ebf6ae921caee46e5",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "qfc-apex",
+   "url": "https://www.qfc.qa/en/news-detail/?id=1586",
+   "archivo": "fuentes/qfc-apex.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:36:58Z",
+   "bytes": 4561,
+   "sha256": "8a39709a33f4d4857d669bb777d43dc00af3b8aad67dc0abc83ef0e12b397abe",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "qfc-barzah",
+   "url": "https://www.qfc.qa/en/news-detail/?id=1582",
+   "archivo": "fuentes/qfc-barzah.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:36:53Z",
+   "bytes": 4903,
+   "sha256": "12503ed2fd59ab73bd8c009a0930316d8e3f5b6146222084e8b15a5fdb6a5ed6",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "qfc-commercial-bank",
+   "url": "https://www.qfc.qa/en/news-detail/?id=1584",
+   "archivo": "fuentes/qfc-commercial-bank.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:04Z",
+   "bytes": 4625,
+   "sha256": "33551682251a52d22bac305450c83d7eefe5d54306ab31647d685295cbc2064b",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "secgh-sandbox",
+   "url": "https://sec.gov.gh/public-notice-full-list-of-virtual-asset-sandbox-participants/",
+   "archivo": "fuentes/secgh-sandbox.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:31Z",
+   "bytes": 3594,
+   "sha256": "252943d805d4f852a96071b891d3f2813b6664c880eaa5588ef87df6f7d4dae7",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "superstate-aprime",
+   "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+   "archivo": "fuentes/superstate-aprime.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:38:01Z",
+   "bytes": 8464,
+   "sha256": "d15488998f8dcbc5d336b2d77a40bdf8e37dde9fcc691d53665314a13b4a86ef",
+   "nota": "texto visible con Chromium, sin sesión"
+  },
+  {
+   "id": "tacct-web",
+   "url": "https://tacct.de/",
+   "archivo": "fuentes/tacct-web.txt",
+   "http": 502,
+   "horaUtc": "2026-12-10T09:39:40Z",
+   "bytes": 23,
+   "sha256": "53bf0093ee81e5a202402de8b0b06bfa46b6ba796ebfe1606722b05a42172181",
+   "nota": "texto visible con Chromium, sin sesión. NO SE PUDO LEER: HTTP 502 («upstream request failed»); no se insiste"
+  },
+  {
+   "id": "tangany-aviso-legal",
+   "url": "https://www.tangany.com/imprint",
+   "archivo": "fuentes/tangany-aviso-legal.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:42:15Z",
+   "bytes": 3750,
+   "sha256": "332e953a21b06124068d1db6f25ff7e47e8aba3c57ca0d31f71b1e77a160b53e",
+   "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+   "sha256Lectura": "00021fbcd905e5c13695680dac0d7da262f5c190259218b0e2f6728f4afb70ec"
+  },
+  {
+   "id": "tradevest-de",
+   "url": "https://www.tradevest.de/",
+   "archivo": "fuentes/tradevest-de.txt",
+   "http": 0,
+   "horaUtc": "2026-12-10T09:39:45Z",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "nota": "error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.tradevest.de/. NO SE PUDO LEER: sin respuesta (error de conexión); no se insiste"
+  },
+  {
+   "id": "tradevest-web",
+   "url": "https://tradevest.ai/",
+   "archivo": "fuentes/tradevest-web.txt",
+   "http": 403,
+   "horaUtc": "2026-12-10T09:39:44Z",
+   "bytes": 513,
+   "sha256": "1bfd7327d0d98d0c3205f1ec83df9d6c8440fc47e7d24a09e969207089a438d6",
+   "nota": "texto visible con Chromium, sin sesión. BLOQUEO: HTTP 403 de CloudFront («Request blocked»); no se elude ni se insiste"
+  },
+  {
+   "id": "zawya-adi-kaio",
+   "url": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-and-kaio-partner-to-bring-regulated-real-world-asset-products-to-adi-chain-2867400",
+   "archivo": "fuentes/zawya-adi-kaio.txt",
+   "http": 200,
+   "horaUtc": "2026-12-10T09:37:10Z",
+   "bytes": 16117,
+   "sha256": "b4a3e544005ed78319005cb38c5b1156af98038342385a0c50fc48afa1830c63",
+   "nota": "texto visible con Chromium, sin sesión. Comunicado redifundido por Zawya; el original de la entidad es kaio-acuerdo-adi"
+  }
+ ]
+}

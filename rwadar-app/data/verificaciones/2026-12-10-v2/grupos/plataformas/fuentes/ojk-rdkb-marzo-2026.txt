@@ -1,0 +1,21 @@
+[Extracto: título y apartado «Pelaksanaan regulatory sandbox:» de la nota de la OJK; el resto de la página no se cita y lleva nombres de personas. SHA-256 de la lectura completa: 7c8d94d043d699f5dab378a58c2439b5eb50c8f1fcd6106159bf42f9cee32247]
+Siaran Pers: Stabilitas Sektor Jasa Keuangan Terjaga di Tengah Meningkatnya Ketidakpastian Global
+
+Pelaksanaan regulatory sandbox:
+
+a. Sejak penerbitan POJK 3 Tahun 2024 tentang Penyelenggaraan ITSK, hingga  31 Maret 2026, OJK telah menerima 315 kali permintaan konsultasi dari calon peserta sandbox.​
+
+
+b. OJK telah menerima  31 permohonan untuk menjadi peserta sandbox. Saat ini terdapat 4 peserta sandbox, yang terdiri dari 3 penyelenggara ITSK dengan model bisnis Aset Keuangan Digital dan Aset Kripto (AKD-AK) dan 1 pendukung pasar yang tengah melaksanakan proses uji coba. Selain itu telah ada 4 peserta sandbox yang menyelesaikan proses uji coba dan dinyatakan “Lulus", yaitu atas nama:
+
+1) PT Indonesia Blockchain Persada (Blocktogo) – dinyatakan “Lulus" pada tanggal 8 Agustus 2025 dengan model bisnis tokenisasi emas (AKD-AK) dengan nama produk Gold Indonesia Republic (GIDR).
+
+2) PT Sejahtera Bersama Nano – dinyatakan “Lulus" pada tanggal 8 Oktober 2025 dengan model bisnis tokenisasi surat berharga dengan skema Kontrak Pengelolaan Dana (KPD).
+
+3) PT Teknologi Gotong Royong (GORO) – dinyatakan “Lulus" pada tanggal 5 November 2025 dengan model bisnis tokenisasi manfaat kepemilikan properti. Dalam hal ini, PT Teknologi Gotong Royong bertindak sebagai platform perdagangan AKD yang memperdagangkan token GORO.
+
+4) PT Properti Gotong Royong – dinyatakan “Lulus" pada tanggal 5 November 2025 dengan model bisnis tokenisasi manfaat kepemilikan properti. Dalam hal ini, PT Properti Gotong Royong bertindak sebagai pemilik dan kustodian atas aset properti yang ditokenisasi melalui platform GORO.
+
+Selanjutnya, mengacu pada POJK Nomor 3 Tahun 2024 tentang Penyelenggaraan Inovasi Teknologi Sektor Keuangan, PT Indonesia Blockchain Persada, PT Sejahtera Bersama Nano, dan PT Teknologi Gotong Royong dapat melakukan pendaftaran kepada OJK. Adapun bagi penyelenggara ITSK dengan model bisnis yang sama dengan 4 peserta sandbox yang telah lulus tersebut, mempunyai hak yang sama untuk melakukan pendaftaran ke OJK tanpa melalui uji coba pengembangan sandbox.
+
+c. OJK juga sedang melakukan proses evaluasi terhadap 7 permohonan untuk menjadi peserta sandbox yang terdiri atas 5 model bisnis AKD-AK dan 2 model bisnis pendukung pasar.

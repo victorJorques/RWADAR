@@ -1,0 +1,135 @@
+{
+ "fecha": "2026-12-10",
+ "cambios": [
+  {
+   "slug": "cashlink",
+   "campo": "aval",
+   "antes": "Cashlink Technologies GmbH (Fráncfort) dice tener permiso de la BaFin (n.º 10160302) para llevar un registro de criptovalores según la ley alemana de valores electrónicos (eWpG) y para custodiar criptoactivos.",
+   "ahora": "La base de datos de la BaFin inscribe a CASHLINK Technologies GmbH (Fráncfort, BaFin-ID 10160302) como entidad de servicios financieros con permiso para llevar un registro de criptovalores (desde el 26/06/2024) y para la custodia cualificada de criptoactivos (desde el 30/12/2024).",
+   "ahoraEn": "BaFin’s database lists CASHLINK Technologies GmbH (Frankfurt, BaFin-ID 10160302) as a financial services institution with permission to keep a crypto securities register (since 26/06/2024) and for qualified crypto custody (since 30/12/2024).",
+   "fuente": {
+    "id": "bafin-cashlink",
+    "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=160302",
+    "literal": "Kryptowertpapierregisterführung (§ 1 Abs. 1a Satz 2 Nr. 8 KWG)",
+    "horaUtc": "2026-12-10T09:41:51Z"
+   },
+   "motivo": "El texto decía «dice tener permiso»; hoy se ha comprobado en la base de datos de la BaFin (datos al 09/12/2026). También habría que pasar licenciaRegistro de «no_verificable» a «confirmada_regulador» y añadir la fuente del registro.",
+   "fuentesAdicionales": [
+    {
+     "id": "bafin-cashlink",
+     "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=160302",
+     "literal": "10160302",
+     "horaUtc": "2026-12-10T09:41:51Z"
+    },
+    {
+     "id": "bafin-cashlink",
+     "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=160302",
+     "literal": "qualifiziertes Kryptoverwahrgeschäft (§ 1 Abs. 1a Satz 2 Nr. 6 KWG)",
+     "horaUtc": "2026-12-10T09:41:51Z"
+    },
+    {
+     "id": "cashlink-aviso-legal",
+     "url": "https://cashlink.de/en/imprint",
+     "literal": "BaFin-Lizenz: 10160302",
+     "horaUtc": "2026-12-10T09:37:26Z"
+    }
+   ]
+  },
+  {
+   "slug": "cashlink",
+   "campo": "nota",
+   "antes": "Lleva el registro oficial de valores emitidos como tokens en Alemania (bonos, fondos y productos estructurados) para emisores y bancos depositarios. Es, por ejemplo, el registro de la serie B del bono de FINEXITY, según el emisor.",
+   "ahora": "Lleva el registro oficial de valores emitidos como tokens en Alemania para emisores y bancos depositarios; es, por ejemplo, el registro de la serie B del bono de FINEXITY, según el emisor. En un piloto con BayernLB y dwpbank llevó en Polygon el registro de un bono a dos meses que suscribió a principios de octubre un grupo escogido de clientes particulares de tres entidades alemanas y que se guardó en sus cuentas de valores de siempre.",
+   "ahoraEn": "It keeps the official register of securities issued as tokens in Germany for issuers and custodian banks; it is, for example, the registrar of series B of the FINEXITY bond, according to the issuer. In a pilot with BayernLB and dwpbank it kept on Polygon the register of a two-month bond subscribed in early October by a selected group of retail clients of three German institutions and held in their usual securities accounts.",
+   "fuente": {
+    "id": "bayernlb-bono-digital",
+    "url": "https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp",
+    "literal": "Cashlink führte das Kryptowertpapierregister auf der Blockchain Polygon",
+    "horaUtc": "2026-12-10T09:37:40Z"
+   },
+   "motivo": "Novedad del documento de la dirección: piloto de ciclo completo (suscripción, custodia, pago de intereses y vencimiento) de un bono tokenizado bajo la eWpG. Es un piloto con un grupo escogido de clientes, no una oferta abierta. El comunicado de BayernLB lleva fecha 08/12/2026 y el de dwpbank, 02/12/2026.",
+   "fuentesAdicionales": [
+    {
+     "id": "bayernlb-bono-digital",
+     "url": "https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp",
+     "literal": "Die zweimonatige Anleihe wurde Anfang Oktober von einem ausgewählten Kreis von Privatkundinnen und -kunden der Stadtsparkasse München, der Kreissparkasse München Starnberg Ebersberg und der MLP Banking AG gezeichnet",
+     "horaUtc": "2026-12-10T09:37:40Z"
+    },
+    {
+     "id": "dwpbank-bono-tokenizado",
+     "url": "https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/",
+     "literal": "Cashlink als Kryptowertpapierregisterführer",
+     "horaUtc": "2026-12-10T09:37:50Z"
+    },
+    {
+     "id": "dwpbank-bono-tokenizado",
+     "url": "https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/",
+     "literal": "Für die Pilotemission kam Polygon zum Einsatz",
+     "horaUtc": "2026-12-10T09:37:50Z"
+    }
+   ]
+  },
+  {
+   "slug": "tangany",
+   "campo": "aval",
+   "antes": "Tangany GmbH (Múnich) dice tener la licencia de custodia de criptoactivos de la BaFin (n.º 50085612).",
+   "ahora": "La base de datos de la BaFin inscribe a Tangany GmbH (Múnich, BaFin-ID 50085612) como entidad de servicios financieros con permiso para la custodia cualificada de criptoactivos (desde el 30/12/2024) y, desde el 08/08/2025, para custodiar y transferir criptoactivos de clientes bajo el reglamento MiCA.",
+   "ahoraEn": "BaFin’s database lists Tangany GmbH (Munich, BaFin-ID 50085612) as a financial services institution with permission for qualified crypto custody (since 30/12/2024) and, since 08/08/2025, to hold and transfer clients’ crypto-assets under the MiCA regulation.",
+   "fuente": {
+    "id": "bafin-tangany",
+    "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=157349",
+    "literal": "qualifiziertes Kryptoverwahrgeschäft (§ 1 Abs. 1a Satz 2 Nr. 6 KWG)",
+    "horaUtc": "2026-12-10T09:41:57Z"
+   },
+   "motivo": "El texto decía «dice tener la licencia»; hoy se ha comprobado en la base de datos de la BaFin (datos al 09/12/2026). También habría que pasar licenciaRegistro de «no_verificable» a «confirmada_regulador» y añadir la fuente del registro.",
+   "fuentesAdicionales": [
+    {
+     "id": "bafin-tangany",
+     "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=157349",
+     "literal": "50085612",
+     "horaUtc": "2026-12-10T09:41:57Z"
+    },
+    {
+     "id": "bafin-tangany",
+     "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=157349",
+     "literal": "Verwahrung und Verwaltung von Kryptowerten für Kunden (Art. 59 Abs. 1a i.V.m. Art. 3 Abs. 1 Nr. 16 a MiCA-R)",
+     "horaUtc": "2026-12-10T09:41:57Z"
+    },
+    {
+     "id": "tangany-aviso-legal",
+     "url": "https://www.tangany.com/imprint",
+     "literal": "BaFin License: 50085612",
+     "horaUtc": "2026-12-10T09:42:15Z"
+    }
+   ]
+  },
+  {
+   "slug": "superstate",
+   "campo": "nota",
+   "antes": "Fondos de deuda pública con las participaciones anotadas directamente en cadena.",
+   "ahora": "Fondos con las participaciones anotadas directamente en cadena. Empezó con deuda pública (USTB) y el 03/12/2026 lanzó APRIME, un fondo abierto que invierte en notas de crédito estructurado de Apollo (AMAPS) y que solo admite «qualified purchasers».",
+   "ahoraEn": "Funds with units recorded directly on-chain. It started with government debt (USTB) and on 03/12/2026 launched APRIME, an open-ended fund that invests in Apollo’s structured credit notes (AMAPS) and is open only to qualified purchasers.",
+   "fuente": {
+    "id": "superstate-aprime",
+    "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+    "literal": "APRIME is an open-ended fund available only to qualified purchasers, managed by Superstate Advisers LLC",
+    "horaUtc": "2026-12-10T09:38:01Z"
+   },
+   "motivo": "Novedad del documento de la dirección: la nota publicada («Fondos de deuda pública…») se queda corta desde el lanzamiento de APRIME. El comunicado dice que APRIME está en Tempo, Solana y Ethereum; el campo «cadenas» publicado dice «Ethereum, Solana, Plume» y no se toca sin releer la ficha de cada fondo.",
+   "fuentesAdicionales": [
+    {
+     "id": "superstate-aprime",
+     "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+     "literal": "Dec 3, 2026",
+     "horaUtc": "2026-12-10T09:38:01Z"
+    },
+    {
+     "id": "superstate-aprime",
+     "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+     "literal": "APRIME is available in traditional book-entry and tokenized form on Tempo, Solana, and Ethereum",
+     "horaUtc": "2026-12-10T09:38:01Z"
+    }
+   ]
+  }
+ ]
+}

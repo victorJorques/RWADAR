@@ -1,6 +1,6 @@
 {
  "versionEsquema": 1,
- "revisadoEl": "2026-11-26",
+ "revisadoEl": "2026-12-10",
  "nota": "Una entrada por ficha. «concepto» completa la frase «Ilustración editorial de …». Las escenas están en escenas.mjs; los pasos y el lugar se comprueban contra la fuente de la ficha (sin cifras, marcas ni promesas).",
  "fichas": [
   {
@@ -725,6 +725,18 @@
     "Reembolsas en HashKey"
    ],
    "concepto": "un fondo monetario genérico que invierte en deuda pública estadounidense"
+  },
+  {
+   "slug": "superstate-aprime",
+   "escena": "cartera_credito",
+   "op": {},
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Superstate aprueba tu cuenta",
+    "Compra deuda estructurada",
+    "Pides el reembolso"
+   ],
+   "concepto": "una cartera genérica de deuda de empresas"
   }
  ]
 }

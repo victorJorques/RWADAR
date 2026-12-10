@@ -1,0 +1,204 @@
+{
+  "fecha": "2026-12-10",
+  "fuentesNuevas": 15,
+  "correctas": 15,
+  "contraste": [
+    {
+      "id": "goro-web",
+      "url": "https://goro.id/",
+      "horaUtc": "2026-12-10T09:39:37Z",
+      "copia": "grupos/plataformas/fuentes/goro-web.txt",
+      "sha256": "9992a3bfbfbb512900e73f3061604a63fdfbf2ba1a9f39ede6a0c038fa0b7146",
+      "comprobaciones": [
+        "GORO have graduated from the Indonesian Financial Services Authority.s \\(OJK\\) Sandbox based on OJK Letter no\\. S-527/IK\\.01/2025 and S-528/IK\\.01/2025",
+        "Start investing from IDR10,000",
+        "1 token = IDR 10,000"
+      ],
+      "ok": true
+    },
+    {
+      "id": "goro-mercado",
+      "url": "https://goro.id/en/marketplace",
+      "horaUtc": "2026-12-10T09:41:08Z",
+      "copia": "grupos/plataformas/fuentes/goro-mercado.txt",
+      "sha256": "8c648fd44e4b18b7c85a281c8249676bf1c3b43de58c98294042a35583926de7",
+      "comprobaciones": [
+        "Property List",
+        "Sold Out"
+      ],
+      "ok": true
+    },
+    {
+      "id": "goro-nosotros",
+      "url": "https://goro.id/en/about-us",
+      "horaUtc": "2026-12-10T09:41:02Z",
+      "copia": "grupos/plataformas/fuentes/goro-nosotros.txt",
+      "sha256": "e070e619490d57a276806149b3f2b12aaa405985d4ec0772c3032b8cab4e94f3",
+      "comprobaciones": [
+        "GORO\\.id is a website operated by PT Teknologi Gotong Royong",
+        "Any purchases will be converted into Indonesian Rupiah \\(IDR\\)"
+      ],
+      "ok": true
+    },
+    {
+      "id": "ojk-ptijk-2026",
+      "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Pertemuan-Tahunan-Industri-Jasa-Keuangan-2026.aspx",
+      "horaUtc": "2026-12-10T09:37:17Z",
+      "copia": "grupos/plataformas/fuentes/ojk-ptijk-2026.txt",
+      "sha256": "072c123d59c834cae3df7bf272bcc511437e17faee49008af1e9ee50029c5405",
+      "comprobaciones": [
+        "PT Teknologi Gotong Royong \\(GORO\\) – dinyatakan .Lulus. pada tanggal 5 November 2025 dengan model bisnis tokenisasi manfaat kepemilikan properti",
+        "dapat melakukan pendaftaran kepada OJK",
+        "PT Indonesia Blockchain Persada \\(Blocktogo\\) – dinyatakan .Lulus. pada tanggal 8 Agustus 2025 dengan model bisnis tokenisasi emas",
+        "Gold Indonesia Republic \\(GIDR\\)"
+      ],
+      "ok": true
+    },
+    {
+      "id": "ojk-rdkb-marzo-2026",
+      "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Maret-2026.aspx",
+      "horaUtc": "2026-12-10T09:37:28Z",
+      "copia": "grupos/plataformas/fuentes/ojk-rdkb-marzo-2026.txt",
+      "sha256": "84d46edf832542ba91d78b01fad2821d92413504c6ab9e143149e8a399660f5d",
+      "comprobaciones": [
+        "PT Teknologi Gotong Royong bertindak sebagai platform perdagangan AKD yang memperdagangkan token GORO",
+        "PT Properti Gotong Royong bertindak sebagai pemilik dan kustodian atas aset properti",
+        "PT Indonesia Blockchain Persada \\(Blocktogo\\) – dinyatakan .Lulus. pada tanggal 8 Agustus 2025",
+        "dapat melakukan pendaftaran kepada OJK"
+      ],
+      "ok": true
+    },
+    {
+      "id": "goidr-preguntas",
+      "url": "https://goidr.co.id/faq",
+      "horaUtc": "2026-12-10T09:43:03Z",
+      "copia": "grupos/plataformas/fuentes/goidr-preguntas.txt",
+      "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d",
+      "comprobaciones": [
+        "hasil kolaborasi antara Blocktogo dengan lembaga penyimpan emas",
+        "1 GOIDR merepresentasikan 1 gram emas",
+        "merk Galeri24 yang disimpan di Pegadaian",
+        "Anda dapat membeli GOIDR di Gudang Kripto dan Indodax",
+        "jaringan Polygon dengan standar ERC-20"
+      ],
+      "ok": true
+    },
+    {
+      "id": "goidr-sobre",
+      "url": "https://goidr.co.id/about",
+      "horaUtc": "2026-12-10T09:43:09Z",
+      "copia": "grupos/plataformas/fuentes/goidr-sobre.txt",
+      "sha256": "befae5e8181d3ae110a27b78eac6763cb5c6d1f0462527f09ee70b619f4b0f7e",
+      "comprobaciones": [
+        "Surat Keputusan OJK Nomor S-394/IK\\.01/2025 tertanggal 8 Agustus 2025"
+      ],
+      "ok": true
+    },
+    {
+      "id": "goidr-cambio-nombre",
+      "url": "https://goidr.co.id/rebranding-gidr-to-goidr",
+      "horaUtc": "2026-12-10T09:43:14Z",
+      "copia": "grupos/plataformas/fuentes/goidr-cambio-nombre.txt",
+      "sha256": "edae967c4579e7f3704a38e59577b94b9abefe65b7d57c92f1669f70e8919839",
+      "comprobaciones": [
+        "Pengumuman Perubahan Nama GIDR Menjadi GOIDR"
+      ],
+      "ok": true
+    },
+    {
+      "id": "blocktogo-id",
+      "url": "https://blocktogo.id/",
+      "horaUtc": "2026-12-10T09:39:51Z",
+      "copia": "grupos/plataformas/fuentes/blocktogo-id.txt",
+      "sha256": "a6450ff9709407fae3e9c272a31b441f1bf201ff01b438491b87a77e4011df39",
+      "comprobaciones": [
+        "BLOCKTOGO \\(PT\\. Indonesia Blockchain Persada\\) is an Indonesia-based Blockchain Solutions Company",
+        "Gold Indonesia Republic - GIDR"
+      ],
+      "ok": true
+    },
+    {
+      "id": "boostry-web",
+      "url": "https://boostry.co.jp/",
+      "horaUtc": "2026-12-10T09:39:57Z",
+      "copia": "grupos/plataformas/fuentes/boostry-web.txt",
+      "sha256": "89bd5c425b6ba56269c7c80273530d8844688aa19dde51178daa88b274091014",
+      "comprobaciones": [
+        "株式会社BOOSTRY",
+        "野村ホールディングス 51%、野村総合研究所 34%、SBIホールディングス 10%、日本取引所グループ 5%",
+        "2019年9月2日",
+        "ISMS ISO/IEC27001 認証取得"
+      ],
+      "ok": true
+    },
+    {
+      "id": "ibet-for-fin",
+      "url": "https://www.ibet.jp/ibet-for-fin",
+      "horaUtc": "2026-12-10T09:41:38Z",
+      "copia": "grupos/plataformas/fuentes/ibet-for-fin.txt",
+      "sha256": "beb3c777a91612cc691c1f72da14ab1c17870acefaee139ba9e044abf2531dd5",
+      "comprobaciones": [
+        "約1,570億円",
+        "2026年11月現在（BOOSTRY社調べ）",
+        "野村證券",
+        "東海東京証券",
+        "BOOSTRY（事務局）"
+      ],
+      "ok": true
+    },
+    {
+      "id": "ibet-web",
+      "url": "https://www.ibet.jp/",
+      "horaUtc": "2026-12-10T09:40:03Z",
+      "copia": "grupos/plataformas/fuentes/ibet-web.txt",
+      "sha256": "1073ec2cc99fd86e3e410e661f388946502a618a28b7a4dca9803857c59baf86",
+      "comprobaciones": [
+        "ibet for Finコンソーシアムはブロックチェーン技術を用いて発行等が行われる有価証券",
+        "運営会社："
+      ],
+      "ok": true
+    },
+    {
+      "id": "kaio-web",
+      "url": "https://www.kaio.xyz/",
+      "horaUtc": "2026-12-10T09:40:09Z",
+      "copia": "grupos/plataformas/fuentes/kaio-web.txt",
+      "sha256": "e0ed80bf14542bd5d50aed967280078a8d228210bb7d45b3d4c376fa91c61177",
+      "comprobaciones": [
+        "Any fund products referenced on this website are solely for access by onboarded Accredited Investors and/or Institutional Investors",
+        "Conduit Asset Management Pte\\. Ltd\\. \\(the .Manager.\\) is the investment manager for the above listed funds",
+        "Blackrock ICS US Dollar Liquidity Fund",
+        "By Hamilton Lane",
+        "By Mubadala Capital"
+      ],
+      "ok": true
+    },
+    {
+      "id": "kaio-acuerdo-adi",
+      "url": "https://kaio.xyz/post/adi-foundation-and-kaio-partner-to-bring-rwas-onchain",
+      "horaUtc": "2026-12-10T09:43:01Z",
+      "copia": "grupos/plataformas/fuentes/kaio-acuerdo-adi.txt",
+      "sha256": "9c6061dbf69f5075f01d1faf82b401dc450dd791e7dcfb23a50ea9beda5d5fea",
+      "comprobaciones": [
+        "December 8, 2026",
+        "KAIO Labs and ADI Foundation both\\s*established in Abu Dhabi Global Market \\(ADGM\\)",
+        "Access to existing KAIO products on ADI Chain will remain subject to\\s*completion of the integration"
+      ],
+      "ok": true
+    },
+    {
+      "id": "mas-conduit",
+      "url": "https://eservices.mas.gov.sg/fid/institution/detail/218800-CONDUIT-ASSET-MANAGEMENT-PTE-LTD",
+      "horaUtc": "2026-12-10T09:43:16Z",
+      "copia": "grupos/plataformas/fuentes/mas-conduit.txt",
+      "sha256": "7fa5f5c8426c47b14bb90ad3372603f25f6411e06202f6b568b7647afab025d8",
+      "comprobaciones": [
+        "CONDUIT ASSET MANAGEMENT PTE\\. LTD\\.",
+        "Capital Markets Services Licensee",
+        "Fund Management"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 273 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-10.json (comprobar-radar.mjs y cambios-radar.json)."
+}

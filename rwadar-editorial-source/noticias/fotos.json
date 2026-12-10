@@ -1691,6 +1691,193 @@
      "sha256": "4787f36a617e440e32bb00d21a38ff3d8db302e52d77e98e3f99605c42ea2851"
     }
    }
+  },
+  "tokio-torres-oficinas": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "torres de oficinas de cristal detrás de un jardín japonés con estanque, pinos y una pasarela de madera en el centro de Tokio, una mañana despejada",
+   "prompt": "Modern glass office towers beside a traditional Japanese garden with a pond and pine trees in central Tokyo, clear morning, empty paths",
+   "semilla": 3142,
+   "encuadre": "50% 50%",
+   "temas": [
+    "inmobiliario",
+    "internacional"
+   ],
+   "bytes": 153894,
+   "sha256": "71f07a93881d1e34cc308ba41efe90c39f4a09757121f2c4c9d10bfcea4d5e16",
+   "variantes": {
+    "480": {
+     "bytes": 28630,
+     "sha256": "8bf2e3ad49c4e5aeb9130c03b6a1fcf6da7156f644f2216207620b0183199970"
+    },
+    "960": {
+     "bytes": 78052,
+     "sha256": "47be9d44d6c169c72f34b68f9e6d8d6147fb5d402fffa5b199e5eb9c68fdf432"
+    }
+   }
+  },
+  "nueva-york-midtown-manana": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una fachada de piedra clara y torres de oficinas de cristal en una avenida del centro de Manhattan vistas desde la calle, una mañana despejada",
+   "prompt": "Stone and glass office towers along an avenue in Midtown Manhattan seen from street level on a clear morning, empty sidewalk",
+   "semilla": 3152,
+   "encuadre": "15% 50%",
+   "retoque": {
+    "motivo": "desenfocar dos banderolas pequeñas de la acera, que podrían parecer un rótulo; el encuadre deja fuera el semáforo y el fondo de la calle",
+    "difuminar": [
+     {
+      "puntos": [
+       [
+        952,
+        622
+       ],
+       [
+        1003,
+        622
+       ],
+       [
+        1003,
+        668
+       ],
+       [
+        952,
+        668
+       ]
+      ],
+      "radio": 8
+     }
+    ]
+   },
+   "temas": [
+    "bonos-deuda",
+    "fondos-monetarios",
+    "internacional"
+   ],
+   "bytes": 102352,
+   "sha256": "faddd7b656fdebec7a1003f34827709186d799ce1b5c319a9bc079bddbbeeb24",
+   "variantes": {
+    "480": {
+     "bytes": 21892,
+     "sha256": "48c3e917ecde34dec83d0462347e62cb3125a3b335b02e1da3f1812ac003bff7"
+    },
+    "960": {
+     "bytes": 52388,
+     "sha256": "6f5c45415f07dbfc78a64683d3f23fcc989ec516dc8aa52a7220b5cf0f04b487"
+    }
+   }
+  },
+  "hong-kong-bahia-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "la bahía Victoria y los rascacielos de la isla de Hong Kong vistos desde el paseo de Kowloon, una mañana con bruma y el agua en calma",
+   "prompt": "Victoria Harbour and the skyline of Hong Kong Island seen from the Kowloon waterfront on a hazy morning, calm water, empty promenade",
+   "semilla": 3161,
+   "encuadre": "50% 50%",
+   "retoque": {
+    "motivo": "desenfocar los remates rojos de cuatro torres, que podrían parecer rótulos de azotea",
+    "difuminar": [
+     {
+      "puntos": [
+       [
+        130,
+        309
+       ],
+       [
+        177,
+        309
+       ],
+       [
+        177,
+        334
+       ],
+       [
+        130,
+        334
+       ]
+      ],
+      "radio": 6
+     },
+     {
+      "puntos": [
+       [
+        420,
+        321
+       ],
+       [
+        461,
+        321
+       ],
+       [
+        461,
+        339
+       ],
+       [
+        420,
+        339
+       ]
+      ],
+      "radio": 6
+     },
+     {
+      "puntos": [
+       [
+        655,
+        374
+       ],
+       [
+        699,
+        374
+       ],
+       [
+        699,
+        389
+       ],
+       [
+        655,
+        389
+       ]
+      ],
+      "radio": 6
+     },
+     {
+      "puntos": [
+       [
+        786,
+        312
+       ],
+       [
+        836,
+        312
+       ],
+       [
+        836,
+        338
+       ],
+       [
+        786,
+        338
+       ]
+      ],
+      "radio": 6
+     }
+    ]
+   },
+   "temas": [
+    "internacional"
+   ],
+   "bytes": 87444,
+   "sha256": "b80dabfdb2201f242309745d18d97f535ea01f8943a300b083c49db5c2cca50a",
+   "variantes": {
+    "480": {
+     "bytes": 13416,
+     "sha256": "74be87401a4bd69629e66e25bdef45ec2ce4ff142f55813b09599d9a891505c7"
+    },
+    "960": {
+     "bytes": 41912,
+     "sha256": "08d5a58beb11f891a74b81c4546f21e3d7ff1141e38dc669a0b56ed873f4853a"
+    }
+   }
   }
  }
 }

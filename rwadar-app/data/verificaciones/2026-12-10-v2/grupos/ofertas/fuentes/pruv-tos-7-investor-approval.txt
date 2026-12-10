@@ -1,0 +1,15 @@
+> For the complete documentation index, see [llms.txt](https://pruv.gitbook.io/documentation/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://pruv.gitbook.io/documentation/legal/terms-of-service/7.-investor-approval.md). Agents can also search and read this documentation through its [MCP server](https://pruv.gitbook.io/documentation/~gitbook/mcp).
+
+# 7. Investor Approval
+
+1. To become an Investor:
+
+a Registered User shall be required to complete accreditation and certify as defined under the OJK Regulation;
+
+2. Each Approved Registered User shall:
+   1. maintain the security of their Approved Registered User Account, password and identification (if any);
+   2. maintain and promptly update the Registration Data, if any and any other information provided to D3 Labs as an Approved Registered User; and
+   3. be fully responsible for all use of the Approved Registered User’s Account and for any actions that take place using the Account.
+3. Investors may also be required to provide D3 Labs with additional and/or supplemental information in the future, upon D3 Labs’s request. Each Investor shall assume all risks associated with the Investor’s Registration Data, including reliance on its quality, accuracy or reliability by any other person or entity. Please keep in mind that D3 Labs will treat anyone who uses an Investor’s Account as the Investor himself/herself/itself. Therefore, D3 Labs recommends that Investors change their passwords from time to time, maintain the confidentiality of their respective username and passwords, and refrain from disclosing their passwords to anyone.
+4. D3 Labs also asks that Investor notify D3 Labs immediately upon any suspicion that the Investor’s Account has been misappropriated or that that Investor’s password has been compromised.
+5. Any Investor can terminate the Investor’s Account registration at any time by contacting D3 Labs at support\@D3 Labs.io.

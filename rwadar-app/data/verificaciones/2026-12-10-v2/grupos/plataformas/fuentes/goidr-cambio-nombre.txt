@@ -1,0 +1,112 @@
+
+ <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T7J3PH9C"
+ height="0" width="0" style="display:none;visibility:hidden"></iframe>
+ Beranda
+ Tentang GOIDR
+ FAQs
+ Hubungi Kami
+ Blog
+ hi@goidr.co.id
+ GOIDR on Instagram
+ GOIDR on X
+ GOIDR on Telegram
+ id
+ ID
+ EN
+ Wallet
+ Add to MetaMask
+ Jangan lewatkan keseruan event kita selanjutnya: GGG Verte! Sampai jumpa di sana, ya!
+ Lebih Lanjut 
+ ×
+ .goidr-article { --measure: 720px; }
+ .goidr-article .measure { max-width: var(--measure); margin-inline: auto; }
+ .goidr-article .article-badge {
+ display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.14em;
+ text-transform: uppercase; color: #A9791A; background: rgba(227,173,26,0.14);
+ border-radius: 999px; padding: 6px 14px; margin-bottom: 20px;
+ }
+ .goidr-article .article-title { font-weight: 800; letter-spacing: -0.02em; line-height: 1.12; }
+ .goidr-article .article-deck { font-size: 1.25rem; line-height: 1.55; color: #5b6270; }
+ .goidr-article .article-meta {
+ font-size: 0.9rem; color: #8a909c; letter-spacing: 0.01em;
+ }
+ .goidr-article .article-meta .dot { margin: 0 8px; opacity: 0.5; }
+ .goidr-article figure { margin: 0; }
+ .goidr-article .article-figure img {
+ width: 100%; height: auto; border-radius: 16px;
+ box-shadow: 0 18px 44px rgba(20, 22, 28, 0.10);
+ }
+ .goidr-article .article-figure figcaption {
+ text-align: center; font-size: 0.85rem; color: #9aa0ac; margin-top: 12px;
+ }
+ .goidr-article .article-section { margin-top: 3.5rem; }
+ .goidr-article .article-section h2 {
+ font-weight: 800; letter-spacing: -0.015em; margin-bottom: 1.25rem; font-size: 1.9rem;
+ }
+ .goidr-article .article-body p { font-size: 1.125rem; line-height: 1.8; color: #33383f; margin-bottom: 1.25rem; }
+ .goidr-article .article-intro p { font-size: 1.25rem; line-height: 1.75; color: #262b31; }
+ .goidr-article .article-body ol li { font-size: 1.125rem; line-height: 1.75; color: #33383f; }
+ .goidr-article .article-body a { color: #A9791A; text-decoration: underline; }
+ .goidr-article .article-cta {
+ margin-top: 4rem; padding: 2.5rem; text-align: center;
+ background: var(--bs-soft-primary); border-radius: 20px;
+ }
+ @media (max-width: 767px) {
+ .goidr-article .article-deck { font-size: 1.1rem; }
+ .goidr-article .article-section h2 { font-size: 1.5rem; }
+ .goidr-article .article-body p, .goidr-article .article-body ol li { font-size: 1.05rem; }
+ }
+ Pengumuman
+ Transformasi GIDR Menjadi GOIDR: Simbol Baru Pertumbuhan Aset Kripto Berbasis Emas
+ Tim GOIDR
+ ·
+ 22 Juli 2026
+ ·
+ 3 menit baca
+ Pengumuman Perubahan Nama GIDR Menjadi GOIDR
+ Dunia investasi aset kripto terus berkembang, dan inovasi menjadi kunci utama untuk terus relevan di pasar. GIDR mengumumkan langkah bersejarah dalam perjalanan mereka yakni GIDR resmi bertransformasi menjadi GOIDR.
+ Perubahan ini bukan sekadar pergantian nama atau penyegaran visual. Lebih dari itu, ini adalah wujud komitmen GOIDR untuk membawa aset kripto lokal menuju standar global, sekaligus menyambut visi besar Indonesia Emas 2045. Mari selami makna mendalam di balik wajah baru GOIDR.
+ Mengapa GOIDR? Makna Filosofis di Balik Huruf 'O'
+ GOIDR Gold Indonesia Republic
+ Penambahan huruf 'O' pada nama GOIDR membawa pesan dan energi baru bagi ekosistem. Berikut adalah makna esensial di baliknya:
+ Ajakan untuk Maju ("GO"): Kata "GO" adalah seruan proaktif bagi para investor untuk terus bergerak maju dan menyambut peluang finansial di depan mata.Peluang dan Optimisme: Huruf 'O' melambangkan Opportunity (Peluang) serta optimisme pasar yang tidak pernah padam.Identitas Emas ("GOLD"): Secara pelafalan, GOIDR terdengar seperti kata GOLD (emas). Hal ini secara tegas memperkuat identitas fundamental GOIDR sebagai aset kripto yang berlandaskan emas.
+ Dari Huruf 'G' Menjadi Simbol Banteng (Bullish)
+ GOIDR Dengan Lambang Banteng
+ Jika sebelumnya logo GIDR dikenal dengan inisial huruf 'G', kini GOIDR hadir dengan simbol yang jauh lebih kuat: Banteng.
+ Dalam dunia investasi finansial dan kripto, banteng (bull) adalah representasi universal dari pasar bullish yakni simbol kekuatan, tren naik, dan optimisme. Logo baru ini adalah wujud tekad GOIDR untuk terus mengawal aset yang terjamin dan memberikan hasil maksimal di segala kondisi pasar.
+ Tipografi Emas yang Elegan dan Kokoh
+ GOIDR Aset Lokal Untuk Indonesia
+ Wajah baru GOIDR juga tampil dengan desain tipografi berwarna emas yang elegan sekaligus kokoh. Desain ini mencerminkan karakter emas itu sendiri: stabil dan tahan uji melintasi zaman.
+ Dengan semangat "Aset Lokal untuk Indonesia", tampilan baru ini memposisikan GOIDR sebagai institusi andalan untuk menjaga rencana masa depan jangka panjang. GOIDR mengajak untuk bersama-sama membangun "mentalitas banteng" yang tangguh, berani, dan melek investasi di dalam ekosistem kripto yang beregulasi.
+ Tetap Bijak Berinvestasi: Pentingnya DYOR
+ Di balik keberanian dan optimisme pasar, kami sadar bahwa kesuksesan investasi harus diimbangi dengan kehati-hatian. GOIDR sangat mendorong seluruh investor untuk selalu menerapkan prinsip DYOR (Do Your Own Research).
+ Sebelum mengambil keputusan finansial, pastikan sudah memiliki checklist investasi yang ketat:
+ Periksa Legalitas: Pastikan ekosistem dan platform tempat berinvestasi terdaftar dan diawasi oleh otoritas terkait di Indonesia.Pahami Fundamental: Ketahui apa yang mendasari nilai dari aset kripto tersebut.Pastikan Keamanan: Tinjau sistem keamanan yang digunakan oleh pengembang aset.Proyeksikan Utilitas: Analisis fungsi dan kegunaan aset tersebut dalam jangka panjang.
+ Operasional Tetap Terjamin, Akses Semakin Mudah
+ Pengumuman Perubahan Nama GOIDR di GudangKripto dan Indodax
+ Satu hal yang tidak berubah dari transformasi ini adalah komitmen GOIDR terhadap keamanan dana dan kenyamanan transaksi.
+ GOIDR memastikan bahwa perubahan identitas dari GIDR ke GOIDR tidak mengubah operasional harian. Dana investasi tetap terjamin sepenuhnya. Transaksi pembelian dan penjualan GOIDR tetap dapat dilakukan melalui pedagang aset kripto resmi, yaitu GudangKripto dan Indodax.
+ GOIDR akan terus melayani dengan standar keunggulan yang sama, membawa semangat banteng untuk meraih kebebasan finansial di masa depan!
+ Miliki GOIDR sekarang
+ Perdagangkan GOIDR melalui exchange resmi kami, atau kelola aset Anda di Wallet GOIDR.
+ Buka Wallet Anda 
+ Real World Asset (RWA) berbasis emas pertama di Indonesia.
+ GOIDR secara resmi terdaftar pada:
+ dan telah lulus regulatory sandbox OJK:
+ © 2026
+ Gold Indonesia Republic. All rights reserved.
+ GOIDR on Instagram
+ GOIDR on X
+ GOIDR on Telegram
+ Tentang GOIDR
+ FAQs
+ Whitepaper
+ Hubungi Kami
+ Rebranding GIDR ke GOIDR
+ Syarat & Ketentuan
+ Kebijakan Privasi
+ Hapus Akun
+ Hubungi Kami
+ Ruko Greenwich Business Park - BSD CityBlok
+ A/09, Jl. Lengkong Kulon, Pagedangan, Tangerang Regency, Banten
+ hi@goidr.co.id

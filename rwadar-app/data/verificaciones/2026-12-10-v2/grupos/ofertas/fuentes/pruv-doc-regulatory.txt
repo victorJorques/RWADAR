@@ -1,0 +1,76 @@
+> For the complete documentation index, see [llms.txt](https://pruv.gitbook.io/documentation/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://pruv.gitbook.io/documentation/regulatory-framework.md). Agents can also search and read this documentation through its [MCP server](https://pruv.gitbook.io/documentation/~gitbook/mcp).
+
+# Regulatory Framework
+
+#### 1. Overview
+
+Pruv (“we,” “our,” or “us”) operates as a Real-World Asset (RWA) tokenisation platform, providing infrastructure for the issuance, distribution, and trading of digital representations of financial products — including private funds, private credit, and fixed-income instruments.
+
+Pruv is committed to operating in compliance with Indonesia’s financial and data protection laws and in alignment with best practices for digital financial innovation.
+
+#### 2. Regulatory Sandbox Participation
+
+Pruv is an official participant in the Regulatory Sandbox administered by the Financial Services Authority (Otoritas Jasa Keuangan – OJK) under the Information Technology-Based Financial Innovation (Inovasi Teknologi Sektor Keuangan, or “ITSK”) framework.
+
+The regulatory sandbox is a controlled environment that allows new financial technology models to be tested under OJK’s supervision before formal licensing or wider market implementation.
+
+As a sandbox participant:
+
+1. Pruv’s operations, business model, and risk controls are subject to ongoing monitoring and evaluation by OJK;
+2. OJK may request data, reports, or operational adjustments during the testing period; and
+3. Pruv is required to comply with all applicable consumer protection, data governance, anti-money laundering, and counter-terrorism financing (AML/CTF) standards.
+
+#### 3. Supervision and Limitations
+
+While participation in the regulatory sandbox signifies that Pruv’s business model has been recognized as an innovative financial technology solution, it is important to note that:
+
+1. Sandbox participation is not equivalent to full licensing or registration as a financial institution under OJK;
+2. It does not constitute an approval, guarantee, or endorsement of any products, tokenised assets, or investment offerings available on Pruv; and
+3. Users and investors remain responsible for conducting their own due diligence and assessing investment risks.
+
+#### 4. Compliance and Risk Governance
+
+Pruv maintains a comprehensive compliance and governance framework that includes:
+
+1. Data Protection and Privacy: Adherence to Indonesia’s Personal Data Protection Law (UU No. 27 of 2022) and relevant Minister of Digital Communications of Republic of Indonesia regulations.
+2. Anti-Money Laundering and Counter-Terrorism Financing (AML/CTF): Implementation of risk-based due diligence procedures in coordination with third-party KYC and KYB providers that meet OJK and PPATK standards.
+3. Transparency and Disclosure: Providing investors and issuers with clear, accessible information on risk, performance, and contractual obligations.
+4. Consumer Protection: Ensuring users’ rights, data confidentiality, and fair treatment across all platform interactions.
+
+All policies, terms, and risk disclosures are available publicly on the Pruv website.
+
+#### 5. Regulatory Cooperation
+
+As part of its sandbox participation, Pruv cooperates fully with OJK and other relevant institutions in:
+
+1. Sharing operational data and compliance updates;
+2. Participating in regulatory reviews and pilot assessments; and
+3. Supporting the broader development of Indonesia’s digital asset and tokenisation ecosystem within the legal framework for financial innovation.
+
+#### 6. User Advisory
+
+Users and investors are reminded that:
+
+1. Pruv’s sandbox status does not eliminate investment risk;
+2. OJK’s supervision focuses on the testing and regulatory evaluation of the innovation model, not on guaranteeing investment outcomes; and
+3. All participation on the Pruv platform is voluntary and subject to the Legal Disclaimer – Investment Risk Notice and the Terms of Service.
+
+You should read all disclosures carefully and seek professional advice before making any financial commitments.
+
+#### 7. Contact Information
+
+For further information about Pruv’s regulatory status or sandbox participation, please contact:
+
+<kbd>Compliance & Regulatory Affairs</kbd>
+
+<kbd>Pruv Digital Indonesia</kbd>
+
+<kbd>Email: <legal@d3labs.io></kbd>
+
+We remain committed to transparency, accountability, and collaboration with regulators and users to advance responsible digital innovation in Indonesia’s financial sector.
+
+#### 8. Governing Law
+
+This disclosure is governed by the laws of the Republic of Indonesia.
+
+<br>

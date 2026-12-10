@@ -1,0 +1,45 @@
+# Entrega 2026-12-10 · copias que se quedan en disco (con su SHA-256 en fuentes/lecturas-*.json) y no van a Git, como en
+# la 2026-12-09: lo crudo del vigía, respuestas de API con identificadores que el escáner de secretos confunde con claves
+# o con datos de contacto de personas, documentos largos o con nombres de personas y las lecturas que no valen (403).
+vigia-crudo/
+__pycache__/
+releidas/__pycache__/
+fuentes/bw-api-v1.txt
+fuentes/bw-api-v2.txt
+fuentes/bw-imprint.txt
+fuentes/bwre-*.txt
+fuentes/boss-api-*.txt
+fuentes/lend-api-*.txt
+fuentes/akt-api-*.txt
+fuentes/midas-*.txt
+fuentes/bws-lend-investor-relations.txt
+fuentes/bws-aktionariat-terms-of-service.txt
+fuentes/.*.pdf
+# El texto del folleto de la SICAV de Spiko (AMF) lleva nombres de personas, como el 09/12: se queda en disco
+# (SHA-256 en fuentes/lecturas-pdf-curl.json).
+fuentes/amf-geco-folleto-sicav.txt
+# Copias de los investigadores de plataformas: a Git van solo las que la entrega cita (con los nombres de personas
+# recortados por recortar-nombres.py, que anota el SHA-256 de la lectura original en lecturas-plataformas.json). Las
+# demás (candidatas en vigilancia o que no proceden) se quedan en disco con su SHA-256 en esa misma lista.
+grupos/plataformas/fuentes/*.txt
+!grupos/plataformas/fuentes/goro-web.txt
+!grupos/plataformas/fuentes/goro-mercado.txt
+!grupos/plataformas/fuentes/goro-nosotros.txt
+!grupos/plataformas/fuentes/ojk-ptijk-2026.txt
+!grupos/plataformas/fuentes/ojk-rdkb-marzo-2026.txt
+!grupos/plataformas/fuentes/goidr-preguntas.txt
+!grupos/plataformas/fuentes/goidr-sobre.txt
+!grupos/plataformas/fuentes/goidr-cambio-nombre.txt
+!grupos/plataformas/fuentes/blocktogo-id.txt
+!grupos/plataformas/fuentes/boostry-web.txt
+!grupos/plataformas/fuentes/ibet-for-fin.txt
+!grupos/plataformas/fuentes/ibet-web.txt
+!grupos/plataformas/fuentes/kaio-web.txt
+!grupos/plataformas/fuentes/kaio-acuerdo-adi.txt
+!grupos/plataformas/fuentes/mas-conduit.txt
+!grupos/plataformas/fuentes/bafin-cashlink.txt
+!grupos/plataformas/fuentes/bafin-tangany.txt
+!grupos/plataformas/fuentes/cashlink-aviso-legal.txt
+!grupos/plataformas/fuentes/tangany-aviso-legal.txt
+!grupos/plataformas/fuentes/bayernlb-bono-digital.txt
+!grupos/plataformas/fuentes/dwpbank-bono-tokenizado.txt

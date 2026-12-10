@@ -1,0 +1,1124 @@
+{
+ "inv-o-cnmv-advertencias-artesa-construcciones": {
+  "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=artesa+construcciones",
+  "horaUtc": "2026-12-10T09:44:14Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/cnmv-advertencias-artesa-construcciones.txt",
+  "sha256": "2c3d02cd9de7affb37760f501443491d567bfeca5811cd0f939d3263d4b29c9e",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión); cabecera accept-language: es; la copia es su texto, sin etiquetas",
+  "grupo": "ofertas",
+  "sha256Lectura": "08bc6bc3543bbf1d68d09d5311f2d0708c0a2f681ee5712925bf16ba3bb63f34"
+ },
+ "inv-o-cnmv-advertencias-fundar": {
+  "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=fundar",
+  "horaUtc": "2026-12-10T09:44:12Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/cnmv-advertencias-fundar.txt",
+  "sha256": "4de672fe6b8e73beb22a414cdca0838aa91210d08bf8a28996ea11504d7b5d84",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión); cabecera accept-language: es; la copia es su texto, sin etiquetas",
+  "grupo": "ofertas",
+  "sha256Lectura": "1974b7e85c5e75bcd8e91939b5a206657bb0591737741e151a7e0c36f589b94f"
+ },
+ "inv-o-cnmv-advertencias-lena-buro": {
+  "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=lena+buro",
+  "horaUtc": "2026-12-10T09:44:08Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/cnmv-advertencias-lena-buro.txt",
+  "sha256": "c146cbbfcae69160f22c06e24db374d2ed152c6ae3c0061ca91460f4b006d134",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión); cabecera accept-language: es; la copia es su texto, sin etiquetas",
+  "grupo": "ofertas",
+  "sha256Lectura": "df60dd3033896c212873fd406b123193d9989222154854d82d24e98ce303c7a6"
+ },
+ "inv-o-cnmv-advertencias-pruv": {
+  "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=pruv",
+  "horaUtc": "2026-12-10T09:44:18Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/cnmv-advertencias-pruv.txt",
+  "sha256": "2f5fc5800f8cf513895465b2d99fe45257a84f2598d505d15f40fef1fdaa670f",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión); cabecera accept-language: es; la copia es su texto, sin etiquetas",
+  "grupo": "ofertas",
+  "sha256Lectura": "d2cf4d2dd086d8547583a9a98edce525e6465b91ed858456ddb3e39aa6c2670a"
+ },
+ "inv-o-cnmv-advertencias-superstate": {
+  "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=superstate",
+  "horaUtc": "2026-12-10T09:44:16Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/cnmv-advertencias-superstate.txt",
+  "sha256": "6fa0a476380550b9e10b1f836ddaa092157970565e2ef9264f21bc70f0750e56",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión); cabecera accept-language: es; la copia es su texto, sin etiquetas",
+  "grupo": "ofertas",
+  "sha256Lectura": "627f1c27578bd47d3a64076439d484a6ce13940af82153db9a38e3e5c03dd9fe"
+ },
+ "inv-o-cnmv-advertencias-transatlantica": {
+  "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=transatlantica",
+  "horaUtc": "2026-12-10T09:44:10Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/cnmv-advertencias-transatlantica.txt",
+  "sha256": "ebe3f78110d2bc28cae82a0329305029a6509bb7741678974c9cbb4a252d7726",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión); cabecera accept-language: es; la copia es su texto, sin etiquetas",
+  "grupo": "ofertas",
+  "sha256Lectura": "5bed9aed26eb04cb77ca06a109cdb39502cf36f0259b90615380ba73d716962d"
+ },
+ "inv-o-cnv-argentina-alertas": {
+  "url": "https://www.argentina.gob.ar/cnv/proteccion-al-inversor/alertas-al-inversor",
+  "horaUtc": "2026-12-10T09:44:20Z",
+  "http": 404,
+  "archivo": null,
+  "sha256": "6e9798bca77ef050ccb5bb4cd95babfd9c31b16b6be8cb421d1ac280b1ce8f00",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión); la copia es su texto, sin etiquetas; cuerpo no guardado",
+  "grupo": "ofertas",
+  "sha256Lectura": "c48093706a586cdfc1829773fa78d2fec1513055234106b7db9bfde84cef8ed9"
+ },
+ "inv-o-cnv-argentina-portada": {
+  "url": "https://www.argentina.gob.ar/cnv",
+  "horaUtc": "2026-12-10T09:44:19Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/cnv-argentina-portada.txt",
+  "sha256": "6e9798bca77ef050ccb5bb4cd95babfd9c31b16b6be8cb421d1ac280b1ce8f00",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión); la copia es su texto, sin etiquetas; cuerpo no guardado",
+  "grupo": "ofertas",
+  "sha256Lectura": "68ba3c7cbe5442b4ef80f1aa2f3db85c23dc57b0e22dbfa3e4fa786dde4c4254"
+ },
+ "inv-o-edinet-S100ZIWF": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "horaUtc": "2026-12-10T09:37:53Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/edinet-S100ZIWF.txt",
+  "sha256": "305c447673f22cf855907c75958b8d3fc2af2d528a2feb98b940d2d1b5d46ac7",
+  "nota": "PDF público bajado con curl (agente por defecto, sin sesión); la hora es la de después de las dos descargas. El PDF no se guarda: su SHA-256 coincide con el que leyó el vigía el 09/12/2026 y hoy (vigia.json). La copia es un extracto de las primeras páginas sacado con pdfminer (pdftotext no tiene el paquete de japonés), sin nombres de personas.",
+  "grupo": "ofertas",
+  "sha256Pdf": "8a30f701c088297cf12526500e2e6b6ebea539ebafbc9d70a9ba8578e85b219d"
+ },
+ "inv-o-edinet-S100ZK5Y": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZK5Y.pdf",
+  "horaUtc": "2026-12-10T09:37:53Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/edinet-S100ZK5Y.txt",
+  "sha256": "34e44c067433af9cc23237f5d38ae6e8843abab971da5660909efce842b00565",
+  "nota": "PDF público bajado con curl (agente por defecto, sin sesión); la hora es la de después de las dos descargas. El PDF no se guarda: su SHA-256 coincide con el que leyó el vigía el 09/12/2026 y hoy (vigia.json). La copia es un extracto de las primeras páginas sacado con pdfminer (pdftotext no tiene el paquete de japonés), sin nombres de personas.",
+  "grupo": "ofertas",
+  "sha256Pdf": "baa0821e6e4dd0add0c06d85e4cbc810d4a2f939b030c6836c85d42e930ca036"
+ },
+ "inv-o-finexity-bond": {
+  "url": "https://finexity-group.com/investor-relations/bond-2026-2030",
+  "horaUtc": "2026-12-10T09:37:08Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/finexity-bond.txt",
+  "sha256": "7014439d944c9d2bc937772c8d21d8d707473f06644f19b71927f518051638a6",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-finexity-eqs": {
+  "url": "https://www.eqs-news.com/de/news/corporate-news/finexity-ag-anleihe-2026-2030-ab-sofort-zeichenbar/d0a61970-4c07-430a-a04e-183fe0c58a71",
+  "horaUtc": "2026-12-10T09:37:03Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/finexity-eqs.txt",
+  "sha256": "fc6af845e5f0c94d6c590028daa52ba477268e9a2f6289db1792926078c89607",
+  "nota": "texto visible con Chromium, sin sesión; nombres y datos de contacto de personas recortados",
+  "grupo": "ofertas",
+  "sha256Lectura": "f66ef3557c7e8761d6ff6fc66f17a385568074158d3b959003784466435c176f"
+ },
+ "inv-o-finexity-kid-b": {
+  "url": "https://content.finexity.com/hubfs/documents/finexity-group/Bond-2026-2030/FINEXITY_BIB_Anleihe26_30_ISIN_B.pdf",
+  "horaUtc": "2026-12-10T09:37:38Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/finexity-kid-b.txt",
+  "sha256": "56e053eb0c39c4285ac4c4e2b8d393dd2d7266037ccba40f2e29c87cacd7f2a5",
+  "nota": "PDF público, texto con pdftotext",
+  "grupo": "ofertas"
+ },
+ "inv-o-finexity-termsheet": {
+  "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf",
+  "horaUtc": "2026-12-10T09:37:37Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/finexity-termsheet.txt",
+  "sha256": "f6406254627ad54f988134848ec61848622211634315448dd00dbe1e557e710c",
+  "nota": "PDF público, texto con pdftotext",
+  "grupo": "ofertas"
+ },
+ "inv-o-goro-asetdigital": {
+  "url": "https://www.asetdigital.com/id/issuers/goro",
+  "horaUtc": "2026-12-10T09:37:56Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/goro-asetdigital.txt",
+  "sha256": "b649e51dfd87a366f659749ee590fc3f3fc7dae5ab026d2559f2ff8e2c51fb4c",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-goro-home": {
+  "url": "https://goro.id/",
+  "horaUtc": "2026-12-10T09:42:21Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/goro-home.txt",
+  "sha256": "45a70e49e7fc01bbf9ba473d2832b1d81d42345d64fa7b6182906511a5f30fc9",
+  "nota": "texto visible con Chromium, sin sesión, espera 9000 ms",
+  "grupo": "ofertas"
+ },
+ "inv-o-goro-marketplace": {
+  "url": "https://goro.id/marketplace",
+  "horaUtc": "2026-12-10T09:43:10Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/goro-marketplace.txt",
+  "sha256": "02dc9be9093fc47bf57d7d9b386a85ab53a787f86c65ba5d6122602497dbc8ac",
+  "nota": "texto visible con Chromium, sin sesión, espera 9000 ms",
+  "grupo": "ofertas"
+ },
+ "inv-o-japanst-dsquare": {
+  "url": "https://japan-st.jp/issues/2026-12-tcm-121-d-square-shin-sapporo/",
+  "horaUtc": "2026-12-10T09:36:47Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/japanst-dsquare.txt",
+  "sha256": "26423e4e736b3eec772132ef930979e7393b92b43b71b4c637cd9cf07a524155",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-lenaburo-about": {
+  "url": "https://www.lenaburo.com/about",
+  "horaUtc": "2026-12-10T09:38:36Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-about.txt",
+  "sha256": "9c7f3d96636e5ffdab588619e670d83de955e4c57401d375932e32fc98c38722",
+  "nota": "texto visible con Chromium, sin sesión; la copia guarda el texto de la página (datos estructurados y texto visible), sin el código incrustado",
+  "grupo": "ofertas",
+  "sha256Lectura": "965087b5af0bf5178bff7f8dff467e7591d6c97ea85e84ededa68843850cf205"
+ },
+ "inv-o-lenaburo-help": {
+  "url": "https://www.lenaburo.com/help",
+  "horaUtc": "2026-12-10T09:38:31Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-help.txt",
+  "sha256": "472a4a9123d82521044a49e1289b98c6c2e596e20f9a090705f2eb7b22837124",
+  "nota": "texto visible con Chromium, sin sesión; la copia guarda el texto de la página (datos estructurados y texto visible), sin el código incrustado",
+  "grupo": "ofertas",
+  "sha256Lectura": "466d408c1e9bc406103397c8ec9d23ac5f4449a2304c4727f74ce97ac8db7774"
+ },
+ "inv-o-lenaburo-home": {
+  "url": "https://www.lenaburo.com/",
+  "horaUtc": "2026-12-10T09:37:20Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-home.txt",
+  "sha256": "dbbb37977a5e282ff804c9036f01b3d02b017fa63a455be85b72e821fe3762cf",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+  "grupo": "ofertas",
+  "sha256Lectura": "fc157e97ddd9f2cc2ef5dddd1cf37a26aae46fda384825bbd3f2c69cb003d07f"
+ },
+ "inv-o-lenaburo-marketplace": {
+  "url": "https://www.lenaburo.com/marketplace",
+  "horaUtc": "2026-12-10T09:38:49Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-marketplace.txt",
+  "sha256": "ab4ddeaea4d49e16d04713e17c4a71620865e496c7e0a5e7cf5881483b69a487",
+  "nota": "texto visible con Chromium, sin sesión; la copia guarda el texto de la página (datos estructurados y texto visible), sin el código incrustado",
+  "grupo": "ofertas",
+  "sha256Lectura": "1ecb94f103c4ba36483226779b679fc33cedd7710b29ac637eb6f21c302c1fbe"
+ },
+ "inv-o-lenaburo-oficina-02-05": {
+  "url": "https://www.lenaburo.com/items/lena-buro/oficina-02-05",
+  "horaUtc": "2026-12-10T09:38:58Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-oficina-02-05.txt",
+  "sha256": "9c41f6a0508597ab2bb1c7d17475ff06ee50411991f38fe06d04d571dcbfc071",
+  "nota": "texto visible con Chromium, sin sesión; la copia guarda el texto de la página (datos estructurados y texto visible), sin el código incrustado",
+  "grupo": "ofertas",
+  "sha256Lectura": "91ffb6c9d200111dd5bbc5b96895bc8a7a1d3b1ab93808a9b231179ad6fee976"
+ },
+ "inv-o-lenaburo-oficina-05-08": {
+  "url": "https://www.lenaburo.com/items/lena-buro/oficina-05-08",
+  "horaUtc": "2026-12-10T09:38:54Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-oficina-05-08.txt",
+  "sha256": "c58e8bcaae6a20689a88c9d29456e1681500bffd2aa94a8a9b24128e3991a31f",
+  "nota": "texto visible con Chromium, sin sesión; la copia guarda el texto de la página (datos estructurados y texto visible), sin el código incrustado",
+  "grupo": "ofertas",
+  "sha256Lectura": "35cd8ecca4e133a3881f483b00ee963b0c911b3817cb1cf76b31d1c34b613e4f"
+ },
+ "inv-o-lenaburo-oficina-05-08-visible": {
+  "url": "https://www.lenaburo.com/items/lena-buro/oficina-05-08",
+  "horaUtc": "2026-12-10T09:39:58Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-oficina-05-08-visible.txt",
+  "sha256": "edc77acafdc6abae42de607fbf356ff336b3417570d3ffe478119a6df965e876",
+  "nota": "texto visible con Chromium, sin sesión, espera 12000 ms",
+  "grupo": "ofertas"
+ },
+ "inv-o-lenaburo-privacy": {
+  "url": "https://www.lenaburo.com/privacy",
+  "horaUtc": "2026-12-10T09:38:40Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-privacy.txt",
+  "sha256": "5d3f5ba095a0c022871408a8e5d8df00e524c7c5fa503102d49a538524165387",
+  "nota": "texto visible con Chromium, sin sesión; la copia guarda el texto de la página (datos estructurados y texto visible), sin el código incrustado",
+  "grupo": "ofertas",
+  "sha256Lectura": "03a31c8c89da7da40e85482ca909b04d178fe8ac94c354254a008d8958a8ab81"
+ },
+ "inv-o-lenaburo-proyecto": {
+  "url": "https://www.lenaburo.com/proyects/lena-buro",
+  "horaUtc": "2026-12-10T09:38:45Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-proyecto.txt",
+  "sha256": "af9743f46d875775fba340c9a641a27a86459fdcd7388274cc0e3594336dc268",
+  "nota": "texto visible con Chromium, sin sesión; la copia guarda el texto de la página (datos estructurados y texto visible), sin el código incrustado",
+  "grupo": "ofertas",
+  "sha256Lectura": "fd94952bfae3bcbeae394ee362946ce25ae75e310a8ffb9a5604ca2808294def"
+ },
+ "inv-o-lenaburo-proyecto-visible": {
+  "url": "https://www.lenaburo.com/proyects/lena-buro",
+  "horaUtc": "2026-12-10T09:40:11Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-proyecto-visible.txt",
+  "sha256": "1c7baf5bee797602727486b5b41da537563ff9e6a1d58cb972074aaca6cc2604",
+  "nota": "texto visible con Chromium, sin sesión, espera 12000 ms",
+  "grupo": "ofertas"
+ },
+ "inv-o-lenaburo-proyectos-visible": {
+  "url": "https://www.lenaburo.com/proyects",
+  "horaUtc": "2026-12-10T09:40:23Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-proyectos-visible.txt",
+  "sha256": "00b4a7a20eaa66935d5751fd0423f9e6755cd4ff8e4f2394f6877123abc7bee4",
+  "nota": "texto visible con Chromium, sin sesión, espera 12000 ms",
+  "grupo": "ofertas"
+ },
+ "inv-o-lenaburo-terms": {
+  "url": "https://www.lenaburo.com/terms",
+  "horaUtc": "2026-12-10T09:37:25Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/lenaburo-terms.txt",
+  "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-nadanews-sto": {
+  "url": "https://www.nadanews.com/securitytokenoffering/",
+  "horaUtc": "2026-12-10T09:38:04Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/nadanews-sto.txt",
+  "sha256": "6a0c990c21b18d995580749964e29ccaeea2f36b92f5fe2a352ae9eb1179718a",
+  "nota": "texto visible con Chromium, sin sesión; la copia es el extracto de las líneas 151-171 (FLAT Kodaira y MUFG Tokyo Garden Terrace); el resto no se guarda",
+  "grupo": "ofertas",
+  "sha256Lectura": "7d2b4d1ba732e92d4e049e57f19e57ab3a417a4f137d2fa97f1242852ca844b9"
+ },
+ "inv-o-nomura-st12": {
+  "url": "https://www.nomura.co.jp/sto/st12/",
+  "horaUtc": "2026-12-10T09:36:34Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/nomura-st12.txt",
+  "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-nomura-sto": {
+  "url": "https://www.nomura.co.jp/sto/",
+  "horaUtc": "2026-12-10T09:36:41Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/nomura-sto.txt",
+  "sha256": "79df97b636ee0188e5fb5ae816c897fcc2790f1e21f8b2874443bfdd5a134a95",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-nomura-sto-list": {
+  "url": "https://www.nomura.co.jp/sto/list/",
+  "horaUtc": "2026-12-10T09:36:29Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/nomura-sto-list.txt",
+  "sha256": "5affe45ec3d4d398822be8b20e86c0de8c343eadb2e842c63063986c86b672ac",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-prtimes-mufg": {
+  "url": "https://prtimes.jp/main/html/rd/p/000000400.000036656.html",
+  "horaUtc": "2026-12-10T09:38:09Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/prtimes-mufg.txt",
+  "sha256": "7bd0acb47f894502c95aefbbad4a35d95e29a7b26a9515687505ac165a2bb6ba",
+  "nota": "texto visible con Chromium, sin sesión; la copia es un extracto (titular, emisor, fecha y descripción); sin nombres de personas",
+  "grupo": "ofertas",
+  "sha256Lectura": "1c8df7941b9997a2944afdf8aa2777605a5138240a0c36a4669ad73953ed5494"
+ },
+ "inv-o-pruv-doc-availability": {
+  "url": "https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/asset-availability.md",
+  "horaUtc": "2026-12-10T09:41:03Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-doc-availability.txt",
+  "sha256": "501d5ffe71e58762bfa50f8978890e96a9a45ea476aa95fb3f0b96f35a7cfb8b",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-doc-eligibility": {
+  "url": "https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/eligibility.md",
+  "horaUtc": "2026-12-10T09:40:57Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-doc-eligibility.txt",
+  "sha256": "715420b2aceacf03a596b8c8df385700bcb235a8bc3809ffa5d8a8adb4453f23",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-doc-fees": {
+  "url": "https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/fees.md",
+  "horaUtc": "2026-12-10T09:41:00Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-doc-fees.txt",
+  "sha256": "2560ed2eec72ae42bbd978996856f22330087ea490f824f51a7fbaf4d070d1a3",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-doc-investing": {
+  "url": "https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/investing.md",
+  "horaUtc": "2026-12-10T09:40:59Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-doc-investing.txt",
+  "sha256": "6f2259ef33a097488265a1ddeb42be6e591b8ab79ef6240884bd0a3690299438",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-doc-llms": {
+  "url": "https://pruv.gitbook.io/documentation/llms.txt",
+  "horaUtc": "2026-12-10T09:41:03Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-doc-llms.txt",
+  "sha256": "82c0b9194b4eb4b540a6c03220efb61d945c3f035489968c98de7574f0a1cbaa",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-doc-onboarding": {
+  "url": "https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/onboarding.md",
+  "horaUtc": "2026-12-10T09:40:58Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-doc-onboarding.txt",
+  "sha256": "2b7f1b00f4e7ce240970c0df1680b08b64dafb50eb631e85a0a4e6d5cb0b9ad1",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-doc-redeeming": {
+  "url": "https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/redeeming.md",
+  "horaUtc": "2026-12-10T09:40:59Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-doc-redeeming.txt",
+  "sha256": "290d640c99165feadb77b79917083f2b0cfecc76427f75e3529cd324966d3ea3",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-doc-regulatory": {
+  "url": "https://pruv.gitbook.io/documentation/regulatory-framework.md",
+  "horaUtc": "2026-12-10T09:40:57Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-doc-regulatory.txt",
+  "sha256": "c521273252f8a0ef1aa80926c9de091725201cb0d1f74183e89bdf87181019ce",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-home": {
+  "url": "https://pruv.finance/",
+  "horaUtc": "2026-12-10T09:37:47Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-home.txt",
+  "sha256": "c6d964979da9078aefde511f00f67e8a3feee538f867429ebf6ae921caee46e5",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-product": {
+  "url": "https://app.pruv.finance/product",
+  "horaUtc": "2026-12-10T09:37:40Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-product.txt",
+  "sha256": "63fd27a60573835a5cdffc5bdc37801cf1cf58288609ebcac4a969895a30b2c6",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-regulatory": {
+  "url": "https://pruv.gitbook.io/documentation/regulatory-framework",
+  "horaUtc": "2026-12-10T09:37:51Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-regulatory.txt",
+  "sha256": "f3f12bcbaf484115a74ed6efa55efbc1aafa67319af7b5c41813fedc7353e6a6",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-tos-1-general": {
+  "url": "https://pruv.gitbook.io/documentation/legal/terms-of-service/1.-general.md",
+  "horaUtc": "2026-12-10T09:41:14Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-tos-1-general.txt",
+  "sha256": "4cacdb1677c11ed6ecacc36e1d756fb2eb017b03fcd5e4120350d879af988ecf",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-tos-4-access": {
+  "url": "https://pruv.gitbook.io/documentation/legal/terms-of-service/4.-access-to-website-and-services.md",
+  "horaUtc": "2026-12-10T09:41:21Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-tos-4-access.txt",
+  "sha256": "039d4ab95be1fd88f25211197d53017bcc2446f746443467a04ec73dcaa09796",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-tos-6-restricted": {
+  "url": "https://pruv.gitbook.io/documentation/legal/terms-of-service/6.-restricted-portion.md",
+  "horaUtc": "2026-12-10T09:41:22Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-tos-6-restricted.txt",
+  "sha256": "51e80ebf01dacbaf0db9e02c12b5ae80b68c560c496006d4c7581d4427eef3dc",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-tos-7-investor-approval": {
+  "url": "https://pruv.gitbook.io/documentation/legal/terms-of-service/7.-investor-approval.md",
+  "horaUtc": "2026-12-10T09:41:23Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-tos-7-investor-approval.txt",
+  "sha256": "cb861c3bcd4c75262fbd0117fdba9e3d7fdb50d6fa32a68618f8f32f2981b4da",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-pruv-tos-8-representations": {
+  "url": "https://pruv.gitbook.io/documentation/legal/terms-of-service/8.-investors-representations-and-warranties.md",
+  "horaUtc": "2026-12-10T09:41:23Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/pruv-tos-8-representations.txt",
+  "sha256": "bdb9c6dc465f0c9c1949be53292e110992a2baecbe0d0a89ab765a75eac39e3f",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-sec-iapd-superstate": {
+  "url": "https://adviserinfo.sec.gov/search/genericsearch/grid?query=Superstate%20Advisers",
+  "horaUtc": "2026-12-10T09:42:31Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "8302acd4c4951d92163dfdd82cbb11644ba2556b14ea7af3bcb9eac284468b31",
+  "nota": "texto visible con Chromium, sin sesión, espera 9000 ms; la página no pinta resultados sin interacción: copia no guardada, ver sec-iapd-superstate-api",
+  "grupo": "ofertas"
+ },
+ "inv-o-sec-iapd-superstate-api": {
+  "url": "https://api.adviserinfo.sec.gov/search/firm?query=Superstate%20Advisers&hl=true&nrows=12&start=0&r=25&sort=score%2Bdesc&wt=json",
+  "horaUtc": "2026-12-10T09:44:19Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/sec-iapd-superstate-api.txt",
+  "sha256": "009dd1c58e3409cfb2b814ecf3ae13e368240e61257073cf0c8467fe216ca1ff",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas",
+  "sha256Lectura": "009dd1c58e3409cfb2b814ecf3ae13e368240e61257073cf0c8467fe216ca1ff"
+ },
+ "inv-o-sec-iapd-superstate-ficha": {
+  "url": "https://adviserinfo.sec.gov/firm/summary/336188",
+  "horaUtc": "2026-12-10T09:45:33Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/sec-iapd-superstate-ficha.txt",
+  "sha256": "10e0d40775246d37486d23933c7a645841b2cf5afc0f412f66672a9be5b0c6e9",
+  "nota": "texto visible con Chromium, sin sesión, espera 9000 ms",
+  "grupo": "ofertas"
+ },
+ "inv-o-superstate-aprime-factsheet": {
+  "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+  "horaUtc": "2026-12-10T09:41:05Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/superstate-aprime-factsheet.txt",
+  "sha256": "7aa0dd1de1a0a7aa3c9eb668ee22f48ebd5f923359b6227bce1973d1e70b591d",
+  "nota": "PDF público leído con curl (agente por defecto, sin sesión), texto con pdftotext",
+  "grupo": "ofertas"
+ },
+ "inv-o-superstate-aprime-ficha": {
+  "url": "https://superstate.com/assets/aprime",
+  "horaUtc": "2026-12-10T09:37:35Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/superstate-aprime-ficha.txt",
+  "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-superstate-aprime-nota": {
+  "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+  "horaUtc": "2026-12-10T09:37:30Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/superstate-aprime-nota.txt",
+  "sha256": "e102defc119a0f8a78caeda90ce54260246f93f18189febd855f98a59f14eaab",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+  "grupo": "ofertas",
+  "sha256Lectura": "d15488998f8dcbc5d336b2d77a40bdf8e37dde9fcc691d53665314a13b4a86ef"
+ },
+ "inv-o-superstate-doc-aprime": {
+  "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime.md",
+  "horaUtc": "2026-12-10T09:41:04Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/superstate-doc-aprime.txt",
+  "sha256": "dc1401eabe28554155f990a10a2b630d306b091df58303c26dc512bd61f36cb9",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-superstate-doc-getting-started": {
+  "url": "https://docs.superstate.com/investors/getting-started.md",
+  "horaUtc": "2026-12-10T09:41:03Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/superstate-doc-getting-started.txt",
+  "sha256": "510e4d7a04404c3186facc0e457370ef5361e976e0893aba9beefba44e72cde7",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-superstate-doc-redeem": {
+  "url": "https://docs.superstate.com/investors/tokenized-funds/redeem.md",
+  "horaUtc": "2026-12-10T09:41:05Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/superstate-doc-redeem.txt",
+  "sha256": "b4b54c1119c24dc06ed617569f8240041e2ab064b100459f3d156681b5273212",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-superstate-doc-required-documents": {
+  "url": "https://docs.superstate.com/investors/getting-started/required-documents.md",
+  "horaUtc": "2026-12-10T09:41:04Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/superstate-doc-required-documents.txt",
+  "sha256": "b8edbf7692de98ff1bf10c215809fdea2415c1f59cce0804decd49c7b693363f",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-superstate-doc-subscribe": {
+  "url": "https://docs.superstate.com/investors/tokenized-funds/subscribe.md",
+  "horaUtc": "2026-12-10T09:41:04Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/superstate-doc-subscribe.txt",
+  "sha256": "8cf1ae9dc4ccafd0934b6073a57881eb9a408f86c0e7e654b64c660bd4f91561",
+  "nota": "respuesta pública leída con curl (agente por defecto, sin sesión)",
+  "grupo": "ofertas"
+ },
+ "inv-o-superstate-web-doc-aprime": {
+  "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+  "horaUtc": "2026-12-10T09:46:40Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/superstate-web-doc-aprime.txt",
+  "sha256": "b15f1db41fd9173b8fe738ad5e69362445aad501efe36adba4be07e3b60203c5",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-superstate-web-getting-started": {
+  "url": "https://docs.superstate.com/investors/getting-started",
+  "horaUtc": "2026-12-10T09:46:35Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/superstate-web-getting-started.txt",
+  "sha256": "43675eddaf37aec94ef22f95effcfda43cb1723205cb2c7e4924105bb9213c3f",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-o-tokaitokyo-sto": {
+  "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+  "horaUtc": "2026-12-10T09:36:56Z",
+  "http": 200,
+  "archivo": "grupos/ofertas/fuentes/tokaitokyo-sto.txt",
+  "sha256": "b591f102e9514f65087217289ffcb358bdade94ab6ce53d6fafad486362d28ed",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "ofertas"
+ },
+ "inv-p-asetdigital-goro": {
+  "url": "https://www.asetdigital.com/id/issuers/goro",
+  "horaUtc": "2026-12-10T09:37:00Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "3de6fced8f2f99b24ab8c5f04e32a00e588558123800d0fda03f4cf95002f064",
+  "nota": "texto visible con Chromium, sin sesión. Fuente SECUNDARIA (agregador de IDN Financials): solo orientación, no se cita; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-asetdigital-plataformas": {
+  "url": "https://asetdigital.com/id/platforms",
+  "horaUtc": "2026-12-10T09:37:06Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "90d676d9d0e7f9de528edd3acd072b709dd81e606de96a27b560cc6e9601bb52",
+  "nota": "texto visible con Chromium, sin sesión. Fuente SECUNDARIA (agregador de IDN Financials): solo orientación, no se cita; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-bafin-busqueda-ecrop": {
+  "url": "https://portal.mvp.bafin.de/database/InstInfo/sucheForm.do?institutName=ecrop&sucheButtonInstitut=Suche",
+  "horaUtc": "2026-12-10T09:42:08Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "6a09df3f733ad9a2cf10d15d929e621483c81904dad88c931e17116294f64859",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-bafin-busqueda-tradevest": {
+  "url": "https://portal.mvp.bafin.de/database/InstInfo/sucheForm.do?institutName=Tradevest&sucheButtonInstitut=Suche",
+  "horaUtc": "2026-12-10T09:42:02Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "fbc817cbb31c40dd92e453e584077064d6f66bbb2fcdc3f42ba915b278dc086e",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-bafin-cashlink": {
+  "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=160302",
+  "horaUtc": "2026-12-10T09:41:51Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/bafin-cashlink.txt",
+  "sha256": "6497c0d06516a764cdc0cf683ec6a10a7fd69eb110038424d8302c6717ff21af",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "plataformas"
+ },
+ "inv-p-bafin-tangany": {
+  "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=157349",
+  "horaUtc": "2026-12-10T09:41:57Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/bafin-tangany.txt",
+  "sha256": "ad1e2fd87d601301e0d1a0e01db935a317841a1a079738b536ba74f1d63515b0",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "plataformas"
+ },
+ "inv-p-bafin-tradevest-digital-assets": {
+  "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=162132",
+  "horaUtc": "2026-12-10T09:41:01Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "9d10a6b930bdfa36a4c4d7a84ab852a02fc5d2bacdd606d19ff1da05bf9e9ddb",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-bafin-tradevest-markets": {
+  "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=115908",
+  "horaUtc": "2026-12-10T09:41:07Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "666f969a24bf1651b8a9d8ae395a051a9d48d35eeffa612cc8ea5d18e75f256c",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-bayernlb-bono-digital": {
+  "url": "https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp",
+  "horaUtc": "2026-12-10T09:37:40Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/bayernlb-bono-digital.txt",
+  "sha256": "78224a4a36a3afd5e2d377963241b8913a43bf08cb973910164d8feea82512ce",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+  "grupo": "plataformas",
+  "sha256Lectura": "3f31bea40a4c191a1e28572d50f075d1d2cd821eeb0278b88e028df42d19979f"
+ },
+ "inv-p-blocktogo-casos": {
+  "url": "https://blocktogo.id/use-cases",
+  "horaUtc": "2026-12-10T09:41:26Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "8f9f47350670aba42490d40a1bf910b2e26d0e10916867a56042220ffc84b5d7",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-blocktogo-id": {
+  "url": "https://blocktogo.id/",
+  "horaUtc": "2026-12-10T09:39:51Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/blocktogo-id.txt",
+  "sha256": "a6450ff9709407fae3e9c272a31b441f1bf201ff01b438491b87a77e4011df39",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+  "grupo": "plataformas",
+  "sha256Lectura": "f141d3300b942a6f5626ac5c8542211fbe70a77f2c54d16853833d7e8cb3d81f"
+ },
+ "inv-p-blocktogo-web": {
+  "url": "https://blocktogo.com/",
+  "horaUtc": "2026-12-10T09:39:41Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "e2fabb1d8d9f9e1c55e7609fe74637fbc2801fb5d9c4650d612030d8aad65b2d",
+  "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: blocktogo.com es un dominio en venta (Access Denied); la web de la entidad es blocktogo.id; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-boostry-empresa": {
+  "url": "https://boostry.co.jp/company",
+  "horaUtc": "2026-12-10T09:41:32Z",
+  "http": 404,
+  "archivo": null,
+  "sha256": "07bc49b9cc219c71bbd072b08d2cb52e3492d93a3ea9330ff35fda707f3ba871",
+  "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: HTTP 404; los datos de la sociedad están en la portada (boostry-web); copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-boostry-web": {
+  "url": "https://boostry.co.jp/",
+  "horaUtc": "2026-12-10T09:39:57Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/boostry-web.txt",
+  "sha256": "89bd5c425b6ba56269c7c80273530d8844688aa19dde51178daa88b274091014",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+  "grupo": "plataformas",
+  "sha256Lectura": "07bc49b9cc219c71bbd072b08d2cb52e3492d93a3ea9330ff35fda707f3ba871"
+ },
+ "inv-p-cashlink-aviso-legal": {
+  "url": "https://cashlink.de/en/imprint",
+  "horaUtc": "2026-12-10T09:37:26Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/cashlink-aviso-legal.txt",
+  "sha256": "4b8b43ca61a01e429a4f13819bbd42cfac3459410fe57f408f05653b67ec4098",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+  "grupo": "plataformas",
+  "sha256Lectura": "52c8bacf12c883cefae0a4e609ffb9020e22a6b46632897f106c71728281e46e"
+ },
+ "inv-p-cashlink-web": {
+  "url": "https://cashlink.de/",
+  "horaUtc": "2026-12-10T09:37:20Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "22df31859a8fe007462f58330eee2655fcdd74a18622d4feecefa6367f520410",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-dtcc-servicio": {
+  "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+  "horaUtc": "2026-12-10T09:37:55Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "09b29b459dea80535eb886660e601cb60d77fd8dd5d485a8f79930603d4c2b76",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-dwpbank-bono-tokenizado": {
+  "url": "https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/",
+  "horaUtc": "2026-12-10T09:37:50Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/dwpbank-bono-tokenizado.txt",
+  "sha256": "3e3af3ff8d2f0c2465fa8fedc2b23dfba390575ab46b31ce249af2d1e9f8fab0",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+  "grupo": "plataformas",
+  "sha256Lectura": "42242fab9af1cdb9b15b13671cf474c0366aabac78bfa1c89fc7f4e75368eb87"
+ },
+ "inv-p-ecrop-web": {
+  "url": "https://ecrop.de/",
+  "horaUtc": "2026-12-10T09:39:35Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "7453cbb42e2434ee973c8a6bc775cd323fffe80944eb79a480eaae82b7ea2090",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-gidr-web": {
+  "url": "https://gidr.co.id/",
+  "horaUtc": "2026-12-10T09:41:19Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "c3dfa722571a7a4be4daeaf08dbcc07329a871d1995136291a633c511a89b769",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-goidr-cambio-nombre": {
+  "url": "https://goidr.co.id/rebranding-gidr-to-goidr",
+  "horaUtc": "2026-12-10T09:43:14Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/goidr-cambio-nombre.txt",
+  "sha256": "edae967c4579e7f3704a38e59577b94b9abefe65b7d57c92f1669f70e8919839",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "plataformas"
+ },
+ "inv-p-goidr-preguntas": {
+  "url": "https://goidr.co.id/faq",
+  "horaUtc": "2026-12-10T09:43:03Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/goidr-preguntas.txt",
+  "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "plataformas"
+ },
+ "inv-p-goidr-sobre": {
+  "url": "https://goidr.co.id/about",
+  "horaUtc": "2026-12-10T09:43:09Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/goidr-sobre.txt",
+  "sha256": "befae5e8181d3ae110a27b78eac6763cb5c6d1f0462527f09ee70b619f4b0f7e",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "plataformas"
+ },
+ "inv-p-goro-condiciones": {
+  "url": "https://goro.id/en/terms-of-service",
+  "horaUtc": "2026-12-10T09:43:20Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "636fb2da8f4a430504294a8f83d8c56ef0d9e38fa35f0a98dd3bb28f9b5c85f1",
+  "nota": "texto visible con Chromium, sin sesión. Sin contenido útil: la página solo pintó el menú y el pie; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-goro-mercado": {
+  "url": "https://goro.id/en/marketplace",
+  "horaUtc": "2026-12-10T09:41:08Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/goro-mercado.txt",
+  "sha256": "8c648fd44e4b18b7c85a281c8249676bf1c3b43de58c98294042a35583926de7",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "plataformas"
+ },
+ "inv-p-goro-nosotros": {
+  "url": "https://goro.id/en/about-us",
+  "horaUtc": "2026-12-10T09:41:02Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/goro-nosotros.txt",
+  "sha256": "e070e619490d57a276806149b3f2b12aaa405985d4ec0772c3032b8cab4e94f3",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "plataformas"
+ },
+ "inv-p-goro-web": {
+  "url": "https://goro.id/",
+  "horaUtc": "2026-12-10T09:39:37Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/goro-web.txt",
+  "sha256": "9992a3bfbfbb512900e73f3061604a63fdfbf2ba1a9f39ede6a0c038fa0b7146",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "plataformas"
+ },
+ "inv-p-ibet-for-fin": {
+  "url": "https://www.ibet.jp/ibet-for-fin",
+  "horaUtc": "2026-12-10T09:41:38Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/ibet-for-fin.txt",
+  "sha256": "beb3c777a91612cc691c1f72da14ab1c17870acefaee139ba9e044abf2531dd5",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "plataformas"
+ },
+ "inv-p-ibet-web": {
+  "url": "https://www.ibet.jp/",
+  "horaUtc": "2026-12-10T09:40:03Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/ibet-web.txt",
+  "sha256": "1073ec2cc99fd86e3e410e661f388946502a618a28b7a4dca9803857c59baf86",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "plataformas"
+ },
+ "inv-p-japanst-dsquare": {
+  "url": "https://japan-st.jp/issues/2026-12-tcm-121-d-square-shin-sapporo/",
+  "horaUtc": "2026-12-10T09:37:11Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "26423e4e736b3eec772132ef930979e7393b92b43b71b4c637cd9cf07a524155",
+  "nota": "texto visible con Chromium, sin sesión. Fuente SECUNDARIA (base de datos JAPAN-ST.jp): solo orientación, no se cita; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-kaio-acuerdo-adi": {
+  "url": "https://kaio.xyz/post/adi-foundation-and-kaio-partner-to-bring-rwas-onchain",
+  "horaUtc": "2026-12-10T09:43:01Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/kaio-acuerdo-adi.txt",
+  "sha256": "9c6061dbf69f5075f01d1faf82b401dc450dd791e7dcfb23a50ea9beda5d5fea",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+  "grupo": "plataformas",
+  "sha256Lectura": "1e09a23978204c9c95b8f1de2c6831d64dbb21c4e1e3914db7a8b2445e1435f5"
+ },
+ "inv-p-kaio-avisos": {
+  "url": "https://kaio.xyz/disclaimers",
+  "horaUtc": "2026-12-10T09:43:05Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "576780042e3a5510a29373405fddae31d959b1a377cc91e48c57f4a6d5b6269f",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-kaio-fondos": {
+  "url": "https://www.kaio.xyz/funds",
+  "horaUtc": "2026-12-10T09:41:43Z",
+  "http": 404,
+  "archivo": null,
+  "sha256": "74a65d55f412e8cb500e8c99cc6d875438a224b679017b61b5c3d84bf0a8bd8e",
+  "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: HTTP 404; los fondos están en la portada (kaio-web); copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-kaio-sobre": {
+  "url": "https://kaio.xyz/about",
+  "horaUtc": "2026-12-10T09:43:10Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "e80409be91128659372a53ad7fd915ee8cfde3c278c50d16f337e786a46219a8",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-kaio-web": {
+  "url": "https://www.kaio.xyz/",
+  "horaUtc": "2026-12-10T09:40:09Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/kaio-web.txt",
+  "sha256": "e0ed80bf14542bd5d50aed967280078a8d228210bb7d45b3d4c376fa91c61177",
+  "nota": "texto visible con Chromium, sin sesión",
+  "grupo": "plataformas"
+ },
+ "inv-p-lenaburo-terminos": {
+  "url": "https://www.lenaburo.com/terms",
+  "horaUtc": "2026-12-10T09:36:54Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-lenaburo-web": {
+  "url": "https://www.lenaburo.com/",
+  "horaUtc": "2026-12-10T09:36:49Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "fc157e97ddd9f2cc2ef5dddd1cf37a26aae46fda384825bbd3f2c69cb003d07f",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-mas-busqueda-conduit": {
+  "url": "https://eservices.mas.gov.sg/fid/institution?count=10&term=conduit%20asset%20management",
+  "horaUtc": "2026-12-10T09:41:13Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "0cb1ac0f5d49d1824a95393a5bbff626f8b328f702366ffd0883a1dc64daca98",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-mas-conduit": {
+  "url": "https://eservices.mas.gov.sg/fid/institution/detail/218800-CONDUIT-ASSET-MANAGEMENT-PTE-LTD",
+  "horaUtc": "2026-12-10T09:43:16Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/mas-conduit.txt",
+  "sha256": "7fa5f5c8426c47b14bb90ad3372603f25f6411e06202f6b568b7647afab025d8",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+  "grupo": "plataformas",
+  "sha256Lectura": "51d3442e5b936780a0f13bb28e5c59a23a81cdababe644e2831415b679a18070"
+ },
+ "inv-p-nakiki-donaustahl": {
+  "url": "https://www.nakiki.se/de/news/donaustahl-anleihe-erster-anwendungsfall-der-kooperation-von-ecrop-tacct-und-tradevest/",
+  "horaUtc": "2026-12-10T09:37:17Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "2f12bda12d7fe75a9ba02a38776fa788ae2daeefee52831bf5005e30350e7793",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-ojk-ptijk-2026": {
+  "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Pertemuan-Tahunan-Industri-Jasa-Keuangan-2026.aspx",
+  "horaUtc": "2026-12-10T09:37:17Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/ojk-ptijk-2026.txt",
+  "sha256": "072c123d59c834cae3df7bf272bcc511437e17faee49008af1e9ee50029c5405",
+  "nota": "texto visible con Chromium, sin sesión; copia recortada al apartado del sandbox (sin nombres de personas)",
+  "grupo": "plataformas",
+  "sha256Lectura": "3fe0208b0c020a7db564f7ace8015c760e764fb467f5a303f937cc92f1daec13"
+ },
+ "inv-p-ojk-rdkb-marzo-2026": {
+  "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Maret-2026.aspx",
+  "horaUtc": "2026-12-10T09:37:28Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/ojk-rdkb-marzo-2026.txt",
+  "sha256": "84d46edf832542ba91d78b01fad2821d92413504c6ab9e143149e8a399660f5d",
+  "nota": "texto visible con Chromium, sin sesión; copia recortada al apartado del sandbox (sin nombres de personas)",
+  "grupo": "plataformas",
+  "sha256Lectura": "7c8d94d043d699f5dab378a58c2439b5eb50c8f1fcd6106159bf42f9cee32247"
+ },
+ "inv-p-omniomni-web": {
+  "url": "https://omniomni.io/",
+  "horaUtc": "2026-12-10T09:39:51Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "3c06456104cac41b7677ed840ced2169f047e9be7a16400944d5e1df3302b655",
+  "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: omniomni.io es otra empresa (chats para ventas), no el OmniOmni de ecrop; no se usa; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-pruv-marco": {
+  "url": "https://pruv.gitbook.io/documentation/regulatory-framework",
+  "horaUtc": "2026-12-10T09:37:02Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "f3f12bcbaf484115a74ed6efa55efbc1aafa67319af7b5c41813fedc7353e6a6",
+  "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: la página devolvió «Application error: a client-side exception» con Chromium; se leyó con curl (pruv-marco-curl); copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-pruv-marco-curl": {
+  "url": "https://pruv.gitbook.io/documentation/regulatory-framework",
+  "horaUtc": "2026-12-10T09:39:30Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "b3081a38905805994838bdb6297683e4ef25c3938e10a34b5be8e1bf5ddb2c04",
+  "nota": "HTML con curl (agente por defecto), sin sesión; texto sin etiquetas; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-pruv-web": {
+  "url": "https://pruv.finance/",
+  "horaUtc": "2026-12-10T09:36:58Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "c6d964979da9078aefde511f00f67e8a3feee538f867429ebf6ae921caee46e5",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-qfc-apex": {
+  "url": "https://www.qfc.qa/en/news-detail/?id=1586",
+  "horaUtc": "2026-12-10T09:36:58Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "8a39709a33f4d4857d669bb777d43dc00af3b8aad67dc0abc83ef0e12b397abe",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-qfc-barzah": {
+  "url": "https://www.qfc.qa/en/news-detail/?id=1582",
+  "horaUtc": "2026-12-10T09:36:53Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "12503ed2fd59ab73bd8c009a0930316d8e3f5b6146222084e8b15a5fdb6a5ed6",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-qfc-commercial-bank": {
+  "url": "https://www.qfc.qa/en/news-detail/?id=1584",
+  "horaUtc": "2026-12-10T09:37:04Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "33551682251a52d22bac305450c83d7eefe5d54306ab31647d685295cbc2064b",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-secgh-sandbox": {
+  "url": "https://sec.gov.gh/public-notice-full-list-of-virtual-asset-sandbox-participants/",
+  "horaUtc": "2026-12-10T09:37:31Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "252943d805d4f852a96071b891d3f2813b6664c880eaa5588ef87df6f7d4dae7",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-superstate-aprime": {
+  "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+  "horaUtc": "2026-12-10T09:38:01Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "d15488998f8dcbc5d336b2d77a40bdf8e37dde9fcc691d53665314a13b4a86ef",
+  "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-tacct-web": {
+  "url": "https://tacct.de/",
+  "horaUtc": "2026-12-10T09:39:40Z",
+  "http": 502,
+  "archivo": null,
+  "sha256": "53bf0093ee81e5a202402de8b0b06bfa46b6ba796ebfe1606722b05a42172181",
+  "nota": "texto visible con Chromium, sin sesión. NO SE PUDO LEER: HTTP 502 («upstream request failed»); no se insiste; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-tangany-aviso-legal": {
+  "url": "https://www.tangany.com/imprint",
+  "horaUtc": "2026-12-10T09:42:15Z",
+  "http": 200,
+  "archivo": "grupos/plataformas/fuentes/tangany-aviso-legal.txt",
+  "sha256": "332e953a21b06124068d1db6f25ff7e47e8aba3c57ca0d31f71b1e77a160b53e",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+  "grupo": "plataformas",
+  "sha256Lectura": "00021fbcd905e5c13695680dac0d7da262f5c190259218b0e2f6728f4afb70ec"
+ },
+ "inv-p-tradevest-de": {
+  "url": "https://www.tradevest.de/",
+  "horaUtc": "2026-12-10T09:39:45Z",
+  "http": 0,
+  "archivo": null,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.tradevest.de/. NO SE PUDO LEER: sin respuesta (error de conexión); no se insiste; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-tradevest-web": {
+  "url": "https://tradevest.ai/",
+  "horaUtc": "2026-12-10T09:39:44Z",
+  "http": 403,
+  "archivo": null,
+  "sha256": "1bfd7327d0d98d0c3205f1ec83df9d6c8440fc47e7d24a09e969207089a438d6",
+  "nota": "texto visible con Chromium, sin sesión. BLOQUEO: HTTP 403 de CloudFront («Request blocked»); no se elude ni se insiste; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ },
+ "inv-p-zawya-adi-kaio": {
+  "url": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-and-kaio-partner-to-bring-regulated-real-world-asset-products-to-adi-chain-2867400",
+  "horaUtc": "2026-12-10T09:37:10Z",
+  "http": 200,
+  "archivo": null,
+  "sha256": "b4a3e544005ed78319005cb38c5b1156af98038342385a0c50fc48afa1830c63",
+  "nota": "texto visible con Chromium, sin sesión. Comunicado redifundido por Zawya; el original de la entidad es kaio-acuerdo-adi; copia fuera de Git (candidata en vigilancia o lectura no válida)",
+  "grupo": "plataformas"
+ }
+}

@@ -1,0 +1,9 @@
+> For the complete documentation index, see [llms.txt](https://pruv.gitbook.io/documentation/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/investing.md). Agents can also search and read this documentation through its [MCP server](https://pruv.gitbook.io/documentation/~gitbook/mcp).
+
+# Investing
+
+Pruv Finance provides access to tokenized investment products that represent interests in or exposure to real-world assets, depending on the structure of each product. Before investing, review the available product information to understand its underlying assets, investment strategy, expected returns, minimum investment amount, associated risks, eligibility requirements, and applicable terms. These details can vary significantly between products, so it is important to evaluate each opportunity individually rather than assuming that all products operate in the same way.
+
+Once you have selected a product and confirmed that you meet its requirements, you can follow the applicable subscription process. This may involve connecting a compatible wallet, selecting an investment amount.
+
+Review all transaction details before confirming your subscription, including the amount, payment asset, and other relevant details. After submitting your subscription, check the transaction and subscription status to determine whether the investment has been completed.&#x20;

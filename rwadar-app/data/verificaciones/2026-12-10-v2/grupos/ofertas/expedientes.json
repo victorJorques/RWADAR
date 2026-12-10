@@ -1,0 +1,1161 @@
+{
+ "ciclo": "2026-12-10",
+ "grupo": "ofertas",
+ "investigadoEl": "2026-12-10",
+ "lecturas": "fuentes/lecturas-ofertas.json",
+ "nota": "Cada hecho lleva la URL leída hoy, un literal que está en la copia guardada, la hora UTC de la lectura, el archivo y su SHA-256. Las copias no llevan nombres de personas (recortados); cuando la copia es un recorte, la lectura original tiene su huella en «sha256Lectura» del archivo de lecturas.",
+ "expedientes": [
+  {
+   "punto": 1,
+   "slug": "nomura-landport-tokai-obu-yokohama-sugita",
+   "decision": "mantener",
+   "cambios": [],
+   "resultado": "Sin cambios. Todo lo publicado (07/12) coincide con la web de Nomura leída hoy: solicitudes del 07/12 al 18/12, pago el 22/12, entrega el 23/12, 29.081 unidades de 1.000.000 JPY (29.081 millones), reparto previsto del 4,0 % anual en los dos primeros periodos, unos 7 años, LTV 59,1 %, compra y venta solo con Nomura. La web no dice nada sobre residentes fuera de Japón: el acceso desde fuera sigue «sin confirmar».",
+   "opcional": "Si el coordinador quiere re-fechar la ficha a hoy: verificadaEl 2026-12-10 con vigenciaDias 8 y cierre 2026-12-18 (el plazo de solicitudes acaba ese día; la ficha publicada ya caduca el 18/12: 07/12 + 11 días). No hace falta para que siga vigente.",
+   "hechos": [
+    {
+     "url": "https://www.nomura.co.jp/sto/list/",
+     "literal": "販売中商品",
+     "horaUtc": "2026-12-10T09:36:29Z",
+     "archivo": "fuentes/nomura-sto-list.txt",
+     "sha256": "5affe45ec3d4d398822be8b20e86c0de8c343eadb2e842c63063986c86b672ac",
+     "nota": "La lista de productos a la venta sigue enseñando este producto."
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/list/",
+     "literal": "募集期間 2026年12月7日（月）～12月18日 （金）",
+     "horaUtc": "2026-12-10T09:36:29Z",
+     "archivo": "fuentes/nomura-sto-list.txt",
+     "sha256": "5affe45ec3d4d398822be8b20e86c0de8c343eadb2e842c63063986c86b672ac"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/list/",
+     "literal": "受渡日 2026年12月23日（水）",
+     "horaUtc": "2026-12-10T09:36:29Z",
+     "archivo": "fuentes/nomura-sto-list.txt",
+     "sha256": "5affe45ec3d4d398822be8b20e86c0de8c343eadb2e842c63063986c86b672ac"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/",
+     "literal": "申込期間 2026年12月7日（月）～12月18日（金）",
+     "horaUtc": "2026-12-10T09:36:34Z",
+     "archivo": "fuentes/nomura-st12.txt",
+     "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/",
+     "literal": "払込期日 2026年12月22日（火）",
+     "horaUtc": "2026-12-10T09:36:34Z",
+     "archivo": "fuentes/nomura-st12.txt",
+     "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/",
+     "literal": "受渡期日 2026年12月23日（水）",
+     "horaUtc": "2026-12-10T09:36:34Z",
+     "archivo": "fuentes/nomura-st12.txt",
+     "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/",
+     "literal": "発行価格の総額 290.81億円",
+     "horaUtc": "2026-12-10T09:36:34Z",
+     "archivo": "fuentes/nomura-st12.txt",
+     "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/",
+     "literal": "発行口数 29,081口",
+     "horaUtc": "2026-12-10T09:36:34Z",
+     "archivo": "fuentes/nomura-st12.txt",
+     "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/",
+     "literal": "申込単位 1口以上 1口単位",
+     "horaUtc": "2026-12-10T09:36:34Z",
+     "archivo": "fuentes/nomura-st12.txt",
+     "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/",
+     "literal": "総資産LTV （注2） 59.1%",
+     "horaUtc": "2026-12-10T09:36:34Z",
+     "archivo": "fuentes/nomura-st12.txt",
+     "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/",
+     "literal": "第1期（2027年6月期）：4.00%",
+     "horaUtc": "2026-12-10T09:36:34Z",
+     "archivo": "fuentes/nomura-st12.txt",
+     "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/",
+     "literal": "運用期間 約7年（予定償還期：2033年12月期）",
+     "horaUtc": "2026-12-10T09:36:34Z",
+     "archivo": "fuentes/nomura-st12.txt",
+     "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/",
+     "literal": "野村證券以外との売買及び口座移管は不可",
+     "horaUtc": "2026-12-10T09:36:34Z",
+     "archivo": "fuentes/nomura-st12.txt",
+     "sha256": "5f379f1f1548141307f0b00eb06db1a83acb76ee0704be427310d557693a79b3"
+    }
+   ],
+   "bloqueos": []
+  },
+  {
+   "punto": 2,
+   "slug": "touchstone-d-square-shin-sapporo",
+   "decision": "mantener",
+   "cambios": [],
+   "resultado": "Sin cambios y debe seguir «en camino»: las solicitudes empiezan el 14/12/2026 y hoy no se puede pedir. El registro de EDINET (S100ZIWF) y su rectificación (S100ZK5Y) son hoy, byte a byte, los mismos PDF que leyó el vigía el 09/12 (mismo SHA-256). Coinciden las fechas (14–23/12, pago 24/12, anotación 25/12), las 31.010 unidades a 100.000 JPY, el mínimo de 10 unidades, el fiduciario (SMBC Trust Bank), el colocador (Tokai Tokyo Securities, con Juroku TT Securities) y la red (ibet for Fin). Los importes del documento de la dirección (3.101.000.000 JPY a precio de oferta y 2.976.960.000 JPY de valor de emisión) constan en EDINET; la ficha no los publica y no hace falta añadirlos. El registro no da reparto previsto: no se publica ninguno.",
+   "aVigilar": "El contrato de aseguramiento se firma el 11/12/2026 (EDINET): puede salir una rectificación nueva. El 14/12, al abrir, toca releer y pasarla a «principales» con cierre 23/12. La página de Tokai Tokyo sobre sus valores inmobiliarios tokenizados sigue con fecha «2026年10月1日現在» y todavía no lista este producto.",
+   "hechos": [
+    {
+     "url": "https://japan-st.jp/issues/2026-12-tcm-121-d-square-shin-sapporo/",
+     "literal": "申込開始前",
+     "horaUtc": "2026-12-10T09:36:47Z",
+     "archivo": "fuentes/japanst-dsquare.txt",
+     "sha256": "26423e4e736b3eec772132ef930979e7393b92b43b71b4c637cd9cf07a524155",
+     "nota": "Registro secundario (japan-st.jp): «antes de abrir solicitudes»."
+    },
+    {
+     "url": "https://japan-st.jp/issues/2026-12-tcm-121-d-square-shin-sapporo/",
+     "literal": "基準日 2026-12-10・公表記録ベース",
+     "horaUtc": "2026-12-10T09:36:47Z",
+     "archivo": "fuentes/japanst-dsquare.txt",
+     "sha256": "26423e4e736b3eec772132ef930979e7393b92b43b71b4c637cd9cf07a524155"
+    },
+    {
+     "url": "https://japan-st.jp/issues/2026-12-tcm-121-d-square-shin-sapporo/",
+     "literal": "届出書『９ 申込期間』2026年12月14日(月)から2026年12月23日(水)",
+     "horaUtc": "2026-12-10T09:36:47Z",
+     "archivo": "fuentes/japanst-dsquare.txt",
+     "sha256": "26423e4e736b3eec772132ef930979e7393b92b43b71b4c637cd9cf07a524155"
+    },
+    {
+     "url": "https://japan-st.jp/issues/2026-12-tcm-121-d-square-shin-sapporo/",
+     "literal": "一般募集の発行価格の総額は100,000円×31,010口=3,101,000,000円",
+     "horaUtc": "2026-12-10T09:36:47Z",
+     "archivo": "fuentes/japanst-dsquare.txt",
+     "sha256": "26423e4e736b3eec772132ef930979e7393b92b43b71b4c637cd9cf07a524155"
+    },
+    {
+     "url": "https://japan-st.jp/issues/2026-12-tcm-121-d-square-shin-sapporo/",
+     "literal": "届出書に予想分配金利回りの記載なし",
+     "horaUtc": "2026-12-10T09:36:47Z",
+     "archivo": "fuentes/japanst-dsquare.txt",
+     "sha256": "26423e4e736b3eec772132ef930979e7393b92b43b71b4c637cd9cf07a524155"
+    },
+    {
+     "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+     "literal": "2026年12月14日（月）から2026年12月23日（水）",
+     "horaUtc": "2026-12-10T09:37:53Z",
+     "archivo": "fuentes/edinet-S100ZIWF.txt",
+     "sha256": "305c447673f22cf855907c75958b8d3fc2af2d528a2feb98b940d2d1b5d46ac7",
+     "nota": "PDF de EDINET: sha256 8a30f701c088297cf12526500e2e6b6ebea539ebafbc9d70a9ba8578e85b219d (1418442 bytes), igual que el 09/12."
+    },
+    {
+     "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+     "literal": "31,010口",
+     "horaUtc": "2026-12-10T09:37:53Z",
+     "archivo": "fuentes/edinet-S100ZIWF.txt",
+     "sha256": "305c447673f22cf855907c75958b8d3fc2af2d528a2feb98b940d2d1b5d46ac7"
+    },
+    {
+     "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+     "literal": "2,976,960,000円",
+     "horaUtc": "2026-12-10T09:37:53Z",
+     "archivo": "fuentes/edinet-S100ZIWF.txt",
+     "sha256": "305c447673f22cf855907c75958b8d3fc2af2d528a2feb98b940d2d1b5d46ac7"
+    },
+    {
+     "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+     "literal": "10口以上10口単位",
+     "horaUtc": "2026-12-10T09:37:53Z",
+     "archivo": "fuentes/edinet-S100ZIWF.txt",
+     "sha256": "305c447673f22cf855907c75958b8d3fc2af2d528a2feb98b940d2d1b5d46ac7"
+    },
+    {
+     "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+     "literal": "2026年12月24日（木）",
+     "horaUtc": "2026-12-10T09:37:53Z",
+     "archivo": "fuentes/edinet-S100ZIWF.txt",
+     "sha256": "305c447673f22cf855907c75958b8d3fc2af2d528a2feb98b940d2d1b5d46ac7"
+    },
+    {
+     "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+     "literal": "2026年12月11日（金）（以下「引受契約締結日」といいます。）",
+     "horaUtc": "2026-12-10T09:37:53Z",
+     "archivo": "fuentes/edinet-S100ZIWF.txt",
+     "sha256": "305c447673f22cf855907c75958b8d3fc2af2d528a2feb98b940d2d1b5d46ac7"
+    },
+    {
+     "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZK5Y.pdf",
+     "literal": "訂正有価証券届出書",
+     "horaUtc": "2026-12-10T09:37:53Z",
+     "archivo": "fuentes/edinet-S100ZK5Y.txt",
+     "sha256": "34e44c067433af9cc23237f5d38ae6e8843abab971da5660909efce842b00565",
+     "nota": "PDF de la rectificación: sha256 baa0821e6e4dd0add0c06d85e4cbc810d4a2f939b030c6836c85d42e930ca036 (305962 bytes), igual que el 09/12."
+    },
+    {
+     "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+     "literal": "不動産STは当社店舗にてご購入いただけます。",
+     "horaUtc": "2026-12-10T09:36:56Z",
+     "archivo": "fuentes/tokaitokyo-sto.txt",
+     "sha256": "b591f102e9514f65087217289ffcb358bdade94ab6ce53d6fafad486362d28ed"
+    },
+    {
+     "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+     "literal": "2026年10月1日現在",
+     "horaUtc": "2026-12-10T09:36:56Z",
+     "archivo": "fuentes/tokaitokyo-sto.txt",
+     "sha256": "b591f102e9514f65087217289ffcb358bdade94ab6ce53d6fafad486362d28ed"
+    }
+   ],
+   "bloqueos": [
+    "El lector estándar no pudo pasar a texto los PDF japoneses de EDINET (a pdftotext le falta el paquete de japonés): se bajaron con curl, se comprobó su SHA-256 contra el del vigía y se leyeron las primeras páginas con pdfminer. No se buscó en EDINET si hay algún documento nuevo además de estos dos (su buscador pide clave de API)."
+   ]
+  },
+  {
+   "punto": 3,
+   "slug": "finexity-bono-2026-2030-serie-b",
+   "decision": "mantener",
+   "cambios": [],
+   "resultado": "Sin cambios. La página del bono sigue con el botón de suscripción de la serie B y el mínimo de 1.000 EUR; la nota de EQS, la hoja de términos y el KID de la serie B dicen lo mismo que lo publicado el 04/12: ISIN DE000A5GS8B3, oferta pública solo en Alemania del 06/11/2026 al 05/11/2027, Euribor a 6 meses + 6 % con suelo (mínimo 7 %), sin garantía, vencimiento 27/11/2030, hasta 4,5 M EUR entre las dos series, y la serie A es un valor convencional (no tokenizado). KID: riesgo 6 de 7, entrada hasta el 5 % y 1,25 % al año.",
+   "observaciones": [
+    "La nota de EQS da las próximas fechas de valor: 11/12 y 23/12/2026 y, desde enero de 2027, el 27 de cada mes. No está en la ficha; es opcional añadirlo.",
+    "El cupón del primer periodo se fijó el 25/11/2026, pero ninguna fuente leída hoy da la cifra fijada (la nota solo estima «approximately 9.0%» con el Euribor del 10/11): no se publica."
+   ],
+   "hechos": [
+    {
+     "url": "https://finexity-group.com/investor-relations/bond-2026-2030",
+     "literal": "Subscribe 2026/2030 Bond B",
+     "horaUtc": "2026-12-10T09:37:08Z",
+     "archivo": "fuentes/finexity-bond.txt",
+     "sha256": "7014439d944c9d2bc937772c8d21d8d707473f06644f19b71927f518051638a6"
+    },
+    {
+     "url": "https://finexity-group.com/investor-relations/bond-2026-2030",
+     "literal": "DE000A5GS8B3 / A5GS8B",
+     "horaUtc": "2026-12-10T09:37:08Z",
+     "archivo": "fuentes/finexity-bond.txt",
+     "sha256": "7014439d944c9d2bc937772c8d21d8d707473f06644f19b71927f518051638a6"
+    },
+    {
+     "url": "https://finexity-group.com/investor-relations/bond-2026-2030",
+     "literal": "EUR 1,000.00",
+     "horaUtc": "2026-12-10T09:37:08Z",
+     "archivo": "fuentes/finexity-bond.txt",
+     "sha256": "7014439d944c9d2bc937772c8d21d8d707473f06644f19b71927f518051638a6"
+    },
+    {
+     "url": "https://www.eqs-news.com/de/news/corporate-news/finexity-ag-anleihe-2026-2030-ab-sofort-zeichenbar/d0a61970-4c07-430a-a04e-183fe0c58a71",
+     "literal": "Public offering exclusively in Germany, subscription period 6 Nov 2026 to 5 Nov 2027",
+     "horaUtc": "2026-12-10T09:37:03Z",
+     "archivo": "fuentes/finexity-eqs.txt",
+     "sha256": "fc6af845e5f0c94d6c590028daa52ba477268e9a2f6289db1792926078c89607"
+    },
+    {
+     "url": "https://www.eqs-news.com/de/news/corporate-news/finexity-ag-anleihe-2026-2030-ab-sofort-zeichenbar/d0a61970-4c07-430a-a04e-183fe0c58a71",
+     "literal": "6-month EURIBOR + 6.00% p.a., EURIBOR floor 1.00% (minimum 7.00% p.a.), no cap",
+     "horaUtc": "2026-12-10T09:37:03Z",
+     "archivo": "fuentes/finexity-eqs.txt",
+     "sha256": "fc6af845e5f0c94d6c590028daa52ba477268e9a2f6289db1792926078c89607"
+    },
+    {
+     "url": "https://www.eqs-news.com/de/news/corporate-news/finexity-ag-anleihe-2026-2030-ab-sofort-zeichenbar/d0a61970-4c07-430a-a04e-183fe0c58a71",
+     "literal": "Up to EUR 4.5 million",
+     "horaUtc": "2026-12-10T09:37:03Z",
+     "archivo": "fuentes/finexity-eqs.txt",
+     "sha256": "fc6af845e5f0c94d6c590028daa52ba477268e9a2f6289db1792926078c89607"
+    },
+    {
+     "url": "https://www.eqs-news.com/de/news/corporate-news/finexity-ag-anleihe-2026-2030-ab-sofort-zeichenbar/d0a61970-4c07-430a-a04e-183fe0c58a71",
+     "literal": "Bearer bonds, unsecured, unsubordinated",
+     "horaUtc": "2026-12-10T09:37:03Z",
+     "archivo": "fuentes/finexity-eqs.txt",
+     "sha256": "fc6af845e5f0c94d6c590028daa52ba477268e9a2f6289db1792926078c89607"
+    },
+    {
+     "url": "https://www.eqs-news.com/de/news/corporate-news/finexity-ag-anleihe-2026-2030-ab-sofort-zeichenbar/d0a61970-4c07-430a-a04e-183fe0c58a71",
+     "literal": "27 Nov 2026 to 27 Nov 2030",
+     "horaUtc": "2026-12-10T09:37:03Z",
+     "archivo": "fuentes/finexity-eqs.txt",
+     "sha256": "fc6af845e5f0c94d6c590028daa52ba477268e9a2f6289db1792926078c89607"
+    },
+    {
+     "url": "https://www.eqs-news.com/de/news/corporate-news/finexity-ag-anleihe-2026-2030-ab-sofort-zeichenbar/d0a61970-4c07-430a-a04e-183fe0c58a71",
+     "literal": "Series A (ISIN DE000A5GS8A5, WKN A5GS8A): conventional security, global note deposited with Clearstream",
+     "horaUtc": "2026-12-10T09:37:03Z",
+     "archivo": "fuentes/finexity-eqs.txt",
+     "sha256": "fc6af845e5f0c94d6c590028daa52ba477268e9a2f6289db1792926078c89607"
+    },
+    {
+     "url": "https://www.eqs-news.com/de/news/corporate-news/finexity-ag-anleihe-2026-2030-ab-sofort-zeichenbar/d0a61970-4c07-430a-a04e-183fe0c58a71",
+     "literal": "Series B (ISIN DE000A5GS8B3, WKN A5GS8B): crypto security under the eWpG, held in a wallet",
+     "horaUtc": "2026-12-10T09:37:03Z",
+     "archivo": "fuentes/finexity-eqs.txt",
+     "sha256": "fc6af845e5f0c94d6c590028daa52ba477268e9a2f6289db1792926078c89607"
+    },
+    {
+     "url": "https://www.eqs-news.com/de/news/corporate-news/finexity-ag-anleihe-2026-2030-ab-sofort-zeichenbar/d0a61970-4c07-430a-a04e-183fe0c58a71",
+     "literal": "directed exclusively at persons domiciled or habitually resident in the Federal Republic of Germany",
+     "horaUtc": "2026-12-10T09:37:03Z",
+     "archivo": "fuentes/finexity-eqs.txt",
+     "sha256": "fc6af845e5f0c94d6c590028daa52ba477268e9a2f6289db1792926078c89607"
+    },
+    {
+     "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf",
+     "literal": "Public offer in Germany only, 06.11.2026 to 05.11.2027",
+     "horaUtc": "2026-12-10T09:37:37Z",
+     "archivo": "fuentes/finexity-termsheet.txt",
+     "sha256": "f6406254627ad54f988134848ec61848622211634315448dd00dbe1e557e710c"
+    },
+    {
+     "url": "https://content.finexity.com/hubfs/documents/finexity-group/Bond-2026-2030/FINEXITY_BIB_Anleihe26_30_ISIN_B.pdf",
+     "literal": "in die Risikoklasse 6 eingestuft",
+     "horaUtc": "2026-12-10T09:37:38Z",
+     "archivo": "fuentes/finexity-kid-b.txt",
+     "sha256": "56e053eb0c39c4285ac4c4e2b8d393dd2d7266037ccba40f2e29c87cacd7f2a5"
+    },
+    {
+     "url": "https://content.finexity.com/hubfs/documents/finexity-group/Bond-2026-2030/FINEXITY_BIB_Anleihe26_30_ISIN_B.pdf",
+     "literal": "5,00 % des Anlagebetrags einmalig sowie 1,25 % p.a. Bestandsprovision",
+     "horaUtc": "2026-12-10T09:37:38Z",
+     "archivo": "fuentes/finexity-kid-b.txt",
+     "sha256": "56e053eb0c39c4285ac4c4e2b8d393dd2d7266037ccba40f2e29c87cacd7f2a5"
+    }
+   ],
+   "bloqueos": []
+  },
+  {
+   "punto": 4,
+   "slug": "lena-buro-oficinas-rosario",
+   "candidata": "Lena Buró (Rosario, Argentina)",
+   "decision": "no_admitir",
+   "resultado": "No se admite hoy; queda en vigilancia. Lo que sí se lee es bastante, pero faltan tres cosas de las obligatorias y hay dos contradicciones de la propia web.",
+   "motivos": [
+    "Entidad vendedora sin identificar: ni la web ni las condiciones dan razón social ni CUIT de quien vende. La política de privacidad pone como responsable «WWW.LENABURO.COM», con domicilio en Alvear 1670 (Rosario), y solo nombra a «ARTESA CONSTRUCCIONES S.A, fiduciaria de FIDEICOMISO RIOJA 1171» como representante para la UE. Fundar y Grupo Transatlántica aparecen como «respaldo», no como contraparte del contrato.",
+    "No se puede leer sin cuenta si hoy hay fracciones a la venta ni a qué precio: las unidades enseñan «Valor actual USD 000» y el botón es «Ingresar para empezar»; el contrato de cada unidad y sus comisiones tampoco son públicos.",
+    "El mínimo no cuadra: USD 500 por operación (preguntas frecuentes y portada), «desde USD 400» (portada y metadatos), «desde USD 372» (Nosotros) y «Compra mínima: USD 357» (página del proyecto).",
+    "La web promete más que las condiciones: la ficha de la oficina 05-08 dice «renta garantizada» y las preguntas frecuentes hablan de ingresos por alquileres, mientras que las condiciones dicen que el token no da derecho a utilidades, intereses ni valorizaciones salvo lo que diga la escritura, y que no se garantiza rentabilidad, liquidez ni recupero de capital.",
+    "Países: no publica desde qué países se puede comprar. Dice «cualquier persona mayor de edad» y «desde cualquier lugar», pero paga a un CBU/CVU (cuenta argentina) y solo excluye jurisdicciones sancionadas. Quedaría «sin confirmar» para todos los países."
+   ],
+   "loQueSiSeLee": {
+    "queEs": "Edificio de oficinas en construcción («en pozo») en Rioja 1187, Rosario: 13 pisos, 104 unidades, entrega prevista en diciembre de 2028; «unidades desde USD 71.473»; «total a tokenizar 100 %». Cuatro oficinas en el mapa del sitio (02-01, 02-05, 05-03 y 05-08). Plataforma hecha por Pala Blockchain.",
+    "queSeCompra": "Un contrato privado nominativo (boleto de compraventa digital) representado por un token (NFT): derechos personales, no un derecho real ni propiedad inscrita. La ganancia, según la web, llega al venderse la unidad al terminar el proyecto, en proporción a los tokens.",
+    "regimen": "El propio emisor declara que se rige por el Código Civil y Comercial y la Ley 25.506, que quedan excluidas las normas de la CNV y la Ley 26.831, que el fideicomiso es inmobiliario y no financiero, que los tokens no son valores negociables y que no hace falta registro ante la CNV. Es una declaración suya: RWAdar no puede decir que la CNV lo autoriza ni que lo ha revisado.",
+    "limites": "Mínimo USD 500 por operación y máximo USD 10.000 por persona (preguntas frecuentes; «Compra max: 10.000» en el pie).",
+    "salida": "Sin reventa hoy: «Las cesiones no están habilitadas para este sitio». Las condiciones prevén ceder el token solo dentro de la plataforma, entre usuarios aprobados (KYC) y en lista blanca. Se cobra al venderse el 100 % de la unidad.",
+    "quien": "Mayores de edad con registro y verificación de identidad (KYC biométrico); la web se declara sujeto obligado ante la UIF.",
+    "comisiones": "Sin cifra: las condiciones solo dicen que comisiones, cargos de red, costes de procesamiento, tributos y honorarios notariales pueden ir a cargo del usuario.",
+    "advertencias": "CNMV (buscador de entidades advertidas, tipo «no autorizadas»): «No hay datos disponibles» para «lena buro», «transatlantica», «fundar» y «artesa construcciones». CNV de Argentina: no consultada (ver bloqueos)."
+   },
+   "paraAdmitirHariaFalta": "Razón social y CUIT del vendedor (o del fideicomiso y su fiduciaria) en un documento público; una ficha de unidad legible sin cuenta con precio, fracciones disponibles y contrato; un mínimo único; y saber si admiten compradores de fuera de Argentina.",
+   "hechos": [
+    {
+     "url": "https://www.lenaburo.com/help",
+     "literal": "El monto mínimo de inversión es USD 500 por transacción, mientras que el monto máximo total de inversión por persona es USD 10.000",
+     "horaUtc": "2026-12-10T09:38:31Z",
+     "archivo": "fuentes/lenaburo-help.txt",
+     "sha256": "472a4a9123d82521044a49e1289b98c6c2e596e20f9a090705f2eb7b22837124"
+    },
+    {
+     "url": "https://www.lenaburo.com/help",
+     "literal": "Puede invertir cualquier persona mayor de edad, realizando la operación de forma digital a través de la plataforma habilitada.",
+     "horaUtc": "2026-12-10T09:38:31Z",
+     "archivo": "fuentes/lenaburo-help.txt",
+     "sha256": "472a4a9123d82521044a49e1289b98c6c2e596e20f9a090705f2eb7b22837124"
+    },
+    {
+     "url": "https://www.lenaburo.com/help",
+     "literal": "La inversión se instrumenta mediante un boleto de compraventa digital",
+     "horaUtc": "2026-12-10T09:38:31Z",
+     "archivo": "fuentes/lenaburo-help.txt",
+     "sha256": "472a4a9123d82521044a49e1289b98c6c2e596e20f9a090705f2eb7b22837124"
+    },
+    {
+     "url": "https://www.lenaburo.com/help",
+     "literal": "Tus tokens representan derechos personales sobre un activo real: el inmueble.",
+     "horaUtc": "2026-12-10T09:38:31Z",
+     "archivo": "fuentes/lenaburo-help.txt",
+     "sha256": "472a4a9123d82521044a49e1289b98c6c2e596e20f9a090705f2eb7b22837124"
+    },
+    {
+     "url": "https://www.lenaburo.com/help",
+     "literal": "La rentabilidad se obtiene al momento de la venta de la unidad, una vez finalizado el proyecto.",
+     "horaUtc": "2026-12-10T09:38:31Z",
+     "archivo": "fuentes/lenaburo-help.txt",
+     "sha256": "472a4a9123d82521044a49e1289b98c6c2e596e20f9a090705f2eb7b22837124"
+    },
+    {
+     "url": "https://www.lenaburo.com/help",
+     "literal": "Los pagos se realizan automáticamente al CBU/CVU de tu billetera digital",
+     "horaUtc": "2026-12-10T09:38:31Z",
+     "archivo": "fuentes/lenaburo-help.txt",
+     "sha256": "472a4a9123d82521044a49e1289b98c6c2e596e20f9a090705f2eb7b22837124"
+    },
+    {
+     "url": "https://www.lenaburo.com/",
+     "literal": "Lena Buró te permite ingresar al negocio de oficinas corporativas desde USD 400.",
+     "horaUtc": "2026-12-10T09:37:20Z",
+     "archivo": "fuentes/lenaburo-home.txt",
+     "sha256": "dbbb37977a5e282ff804c9036f01b3d02b017fa63a455be85b72e821fe3762cf"
+    },
+    {
+     "url": "https://www.lenaburo.com/",
+     "literal": "Empezás desde USD 500, con contrato digital",
+     "horaUtc": "2026-12-10T09:37:20Z",
+     "archivo": "fuentes/lenaburo-home.txt",
+     "sha256": "dbbb37977a5e282ff804c9036f01b3d02b017fa63a455be85b72e821fe3762cf"
+    },
+    {
+     "url": "https://www.lenaburo.com/about",
+     "literal": "hagan crecer su patrimonio desde USD 372",
+     "horaUtc": "2026-12-10T09:38:36Z",
+     "archivo": "fuentes/lenaburo-about.txt",
+     "sha256": "9c7f3d96636e5ffdab588619e670d83de955e4c57401d375932e32fc98c38722"
+    },
+    {
+     "url": "https://www.lenaburo.com/proyects/lena-buro",
+     "literal": "Compra mínima: USD 357",
+     "horaUtc": "2026-12-10T09:40:11Z",
+     "archivo": "fuentes/lenaburo-proyecto-visible.txt",
+     "sha256": "1c7baf5bee797602727486b5b41da537563ff9e6a1d58cb972074aaca6cc2604"
+    },
+    {
+     "url": "https://www.lenaburo.com/proyects/lena-buro",
+     "literal": "Unidades desde USD 71.473",
+     "horaUtc": "2026-12-10T09:40:11Z",
+     "archivo": "fuentes/lenaburo-proyecto-visible.txt",
+     "sha256": "1c7baf5bee797602727486b5b41da537563ff9e6a1d58cb972074aaca6cc2604"
+    },
+    {
+     "url": "https://www.lenaburo.com/proyects/lena-buro",
+     "literal": "En Pozo",
+     "horaUtc": "2026-12-10T09:40:11Z",
+     "archivo": "fuentes/lenaburo-proyecto-visible.txt",
+     "sha256": "1c7baf5bee797602727486b5b41da537563ff9e6a1d58cb972074aaca6cc2604"
+    },
+    {
+     "url": "https://www.lenaburo.com/proyects/lena-buro",
+     "literal": "Diciembre 2028",
+     "horaUtc": "2026-12-10T09:40:11Z",
+     "archivo": "fuentes/lenaburo-proyecto-visible.txt",
+     "sha256": "1c7baf5bee797602727486b5b41da537563ff9e6a1d58cb972074aaca6cc2604"
+    },
+    {
+     "url": "https://www.lenaburo.com/proyects/lena-buro",
+     "literal": "USD 000",
+     "horaUtc": "2026-12-10T09:40:11Z",
+     "archivo": "fuentes/lenaburo-proyecto-visible.txt",
+     "sha256": "1c7baf5bee797602727486b5b41da537563ff9e6a1d58cb972074aaca6cc2604",
+     "nota": "Las unidades no enseñan su valor sin sesión."
+    },
+    {
+     "url": "https://www.lenaburo.com/items/lena-buro/oficina-05-08",
+     "literal": "Ingresar para empezar",
+     "horaUtc": "2026-12-10T09:39:58Z",
+     "archivo": "fuentes/lenaburo-oficina-05-08-visible.txt",
+     "sha256": "edc77acafdc6abae42de607fbf356ff336b3417570d3ffe478119a6df965e876"
+    },
+    {
+     "url": "https://www.lenaburo.com/items/lena-buro/oficina-05-08",
+     "literal": "Unidad funcional ideal para inversión con renta garantizada.",
+     "horaUtc": "2026-12-10T09:39:58Z",
+     "archivo": "fuentes/lenaburo-oficina-05-08-visible.txt",
+     "sha256": "edc77acafdc6abae42de607fbf356ff336b3417570d3ffe478119a6df965e876"
+    },
+    {
+     "url": "https://www.lenaburo.com/marketplace",
+     "literal": "Las cesiones no están habilitadas para este sitio.",
+     "horaUtc": "2026-12-10T09:38:49Z",
+     "archivo": "fuentes/lenaburo-marketplace.txt",
+     "sha256": "ab4ddeaea4d49e16d04713e17c4a71620865e496c7e0a5e7cf5881483b69a487"
+    },
+    {
+     "url": "https://www.lenaburo.com/terms",
+     "literal": "quedando excluidas las normas de la Comisión Nacional de Valores (CNV) y la Ley 26.831 de Mercado de Capitales",
+     "horaUtc": "2026-12-10T09:37:25Z",
+     "archivo": "fuentes/lenaburo-terms.txt",
+     "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df"
+    },
+    {
+     "url": "https://www.lenaburo.com/terms",
+     "literal": "Que los tokens no constituyen valores negociables ni su representación digital en los términos de la Ley 26.831 y normas CNV.",
+     "horaUtc": "2026-12-10T09:37:25Z",
+     "archivo": "fuentes/lenaburo-terms.txt",
+     "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df"
+    },
+    {
+     "url": "https://www.lenaburo.com/terms",
+     "literal": "Que no se requiere registración ante la CNV para su comercialización.",
+     "horaUtc": "2026-12-10T09:37:25Z",
+     "archivo": "fuentes/lenaburo-terms.txt",
+     "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df"
+    },
+    {
+     "url": "https://www.lenaburo.com/terms",
+     "literal": "sin constituir por sí mismo derechos reales ni instrumentos financieros",
+     "horaUtc": "2026-12-10T09:37:25Z",
+     "archivo": "fuentes/lenaburo-terms.txt",
+     "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df"
+    },
+    {
+     "url": "https://www.lenaburo.com/terms",
+     "literal": "sin derecho a dividendos, utilidades, intereses, valorizaciones ni participación proporcional colectiva salvo lo indicado de modo expreso en escritura pública",
+     "horaUtc": "2026-12-10T09:37:25Z",
+     "archivo": "fuentes/lenaburo-terms.txt",
+     "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df"
+    },
+    {
+     "url": "https://www.lenaburo.com/terms",
+     "literal": "sin que se garantice rentabilidad, liquidez o recupero de capital",
+     "horaUtc": "2026-12-10T09:37:25Z",
+     "archivo": "fuentes/lenaburo-terms.txt",
+     "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df"
+    },
+    {
+     "url": "https://www.lenaburo.com/terms",
+     "literal": "Los tokens solo pueden transferirse dentro del entorno cerrado de la Plataforma, entre Usuarios Aprobados (KYC)",
+     "horaUtc": "2026-12-10T09:37:25Z",
+     "archivo": "fuentes/lenaburo-terms.txt",
+     "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df"
+    },
+    {
+     "url": "https://www.lenaburo.com/terms",
+     "literal": "Son a cargo del Usuario las comisiones, cargos de red, costos de procesamiento y tributos que correspondan",
+     "horaUtc": "2026-12-10T09:37:25Z",
+     "archivo": "fuentes/lenaburo-terms.txt",
+     "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df"
+    },
+    {
+     "url": "https://www.lenaburo.com/terms",
+     "literal": "no se encuentra, directa ni indirectamente, en jurisdicciones, territorios o países sujetos a sanciones internacionales",
+     "horaUtc": "2026-12-10T09:37:25Z",
+     "archivo": "fuentes/lenaburo-terms.txt",
+     "sha256": "38908f8a648bcbf9c1fb6aa938b06111d2823af93297c3b941ee521346fc99df"
+    },
+    {
+     "url": "https://www.lenaburo.com/privacy",
+     "literal": "Responsable y Titular del Tratamiento: WWW.LENABURO.COM",
+     "horaUtc": "2026-12-10T09:38:40Z",
+     "archivo": "fuentes/lenaburo-privacy.txt",
+     "sha256": "5d3f5ba095a0c022871408a8e5d8df00e524c7c5fa503102d49a538524165387"
+    },
+    {
+     "url": "https://www.lenaburo.com/privacy",
+     "literal": "Domicilio legal (Argentina): ALVEAR 1670 1er Piso - Rosario - Argentina",
+     "horaUtc": "2026-12-10T09:38:40Z",
+     "archivo": "fuentes/lenaburo-privacy.txt",
+     "sha256": "5d3f5ba095a0c022871408a8e5d8df00e524c7c5fa503102d49a538524165387"
+    },
+    {
+     "url": "https://www.lenaburo.com/privacy",
+     "literal": "Representante para la UE (art. 27 RGPD): ARTESA CONSTRUCCIONES S.A, fiduciaria de FIDEICOMISO RIOJA 1171",
+     "horaUtc": "2026-12-10T09:38:40Z",
+     "archivo": "fuentes/lenaburo-privacy.txt",
+     "sha256": "5d3f5ba095a0c022871408a8e5d8df00e524c7c5fa503102d49a538524165387"
+    },
+    {
+     "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=lena+buro",
+     "literal": "Criterios de consulta: por tipo No autorizadas, de nombre lena buro. No hay datos disponibles.",
+     "horaUtc": "2026-12-10T09:44:08Z",
+     "archivo": "fuentes/cnmv-advertencias-lena-buro.txt",
+     "sha256": "c146cbbfcae69160f22c06e24db374d2ed152c6ae3c0061ca91460f4b006d134"
+    },
+    {
+     "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=transatlantica",
+     "literal": "de nombre transatlantica. No hay datos disponibles.",
+     "horaUtc": "2026-12-10T09:44:10Z",
+     "archivo": "fuentes/cnmv-advertencias-transatlantica.txt",
+     "sha256": "ebe3f78110d2bc28cae82a0329305029a6509bb7741678974c9cbb4a252d7726"
+    },
+    {
+     "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=fundar",
+     "literal": "de nombre fundar. No hay datos disponibles.",
+     "horaUtc": "2026-12-10T09:44:12Z",
+     "archivo": "fuentes/cnmv-advertencias-fundar.txt",
+     "sha256": "4de672fe6b8e73beb22a414cdca0838aa91210d08bf8a28996ea11504d7b5d84"
+    },
+    {
+     "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=artesa+construcciones",
+     "literal": "de nombre artesa construcciones. No hay datos disponibles.",
+     "horaUtc": "2026-12-10T09:44:14Z",
+     "archivo": "fuentes/cnmv-advertencias-artesa-construcciones.txt",
+     "sha256": "2c3d02cd9de7affb37760f501443491d567bfeca5811cd0f939d3263d4b29c9e"
+    }
+   ],
+   "bloqueos": [
+    "Precios, fracciones disponibles, contrato y comisiones de cada unidad: solo con cuenta («Ingresar para empezar»). No se creó cuenta.",
+    "CNV de Argentina: no se encontró una página de alertas legible por URL (la que se probó en argentina.gob.ar dio 404); no se consultó ningún registro argentino (CUIT, fideicomisos). Queda sin comprobar.",
+    "El CUIT de Artesa Construcciones S.A. y el contrato del Fideicomiso Rioja 1171 no están en la web."
+   ]
+  },
+  {
+   "punto": 5,
+   "slug": "superstate-aprime",
+   "candidata": "Superstate APRIME (Apollo IG MAPS Fund)",
+   "decision": "admitir_propuesta",
+   "alta": "alta-superstate-aprime.json",
+   "resultado": "Se propone admitir. Hoy se leen en Superstate la ficha del fondo con cifras al 08/12, la nota del 03/12, la hoja del fondo y la documentación: quién lo gestiona y su registro en la SEC, que se suscribe y reembolsa cada día hábil, a quién va (solo «qualified purchasers» de una lista de 29 países, España entre ellos, con 5 M USD invertibles si es un particular), el mínimo (100.000 USD), qué se compra, la salida y los riesgos. No es para particulares corrientes: se dice así en el título y en los avisos. La plataforma «superstate» ya está en el radar: no hace falta alta de plataforma.",
+   "decisionesParaElCoordinador": [
+    "disponibleEs va en null (como Hausera, que también tiene a España «con requisitos»): España está en la lista de Superstate, pero solo para «qualified purchasers». Si la casa prefiere «No» para la tarjeta, cámbiese a false; nunca true.",
+    "«Georgia» en la lista de países se toma como el país (GE), porque es una lista de países.",
+    "No se publica rentabilidad: la ficha de Superstate tiene el «30-DAY YIELD» en blanco (fondo de una semana). El objetivo de la gestora (SOFR + 2,50 puntos, hipotético) va solo en las referencias de la ficha completa, con su advertencia; puede quitarse.",
+    "La ficha publicada superstate-invesco-iroxx dice que Superstate «no publica la lista» de países. La lista leída hoy es la de los «Superstate Funds» y la documentación no nombra a IROXX entre ellos: no se toca IROXX sin leer su ficha."
+   ],
+   "hechos": [
+    {
+     "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+     "literal": "today announced the launch of a new open-ended fund managed by Superstate called APRIME",
+     "horaUtc": "2026-12-10T09:37:30Z",
+     "archivo": "fuentes/superstate-aprime-nota.txt",
+     "sha256": "e102defc119a0f8a78caeda90ce54260246f93f18189febd855f98a59f14eaab",
+     "nota": "Nota del 03/12/2026."
+    },
+    {
+     "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+     "literal": "Dec 3, 2026",
+     "horaUtc": "2026-12-10T09:37:30Z",
+     "archivo": "fuentes/superstate-aprime-nota.txt",
+     "sha256": "e102defc119a0f8a78caeda90ce54260246f93f18189febd855f98a59f14eaab"
+    },
+    {
+     "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+     "literal": "APRIME is an open-ended fund available only to qualified purchasers, managed by Superstate Advisers LLC with Apollo Capital Management, L.P. providing limited, non-discretionary sub-advisory services and Superstate Services LLC as transfer agent.",
+     "horaUtc": "2026-12-10T09:37:30Z",
+     "archivo": "fuentes/superstate-aprime-nota.txt",
+     "sha256": "e102defc119a0f8a78caeda90ce54260246f93f18189febd855f98a59f14eaab"
+    },
+    {
+     "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+     "literal": "Apollo does not market, recommend, endorse or solicit investments in APRIME",
+     "horaUtc": "2026-12-10T09:37:30Z",
+     "archivo": "fuentes/superstate-aprime-nota.txt",
+     "sha256": "e102defc119a0f8a78caeda90ce54260246f93f18189febd855f98a59f14eaab"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "Qualified purchasers in supported jurisdictions",
+     "horaUtc": "2026-12-10T09:37:35Z",
+     "archivo": "fuentes/superstate-aprime-ficha.txt",
+     "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "$100,000",
+     "horaUtc": "2026-12-10T09:37:35Z",
+     "archivo": "fuentes/superstate-aprime-ficha.txt",
+     "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "Private fund 3(c)(7)",
+     "horaUtc": "2026-12-10T09:37:35Z",
+     "archivo": "fuentes/superstate-aprime-ficha.txt",
+     "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "Delaware, USA",
+     "horaUtc": "2026-12-10T09:37:35Z",
+     "archivo": "fuentes/superstate-aprime-ficha.txt",
+     "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "Daily, 3pm ET cutoff",
+     "horaUtc": "2026-12-10T09:37:35Z",
+     "archivo": "fuentes/superstate-aprime-ficha.txt",
+     "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "$104,040,202",
+     "horaUtc": "2026-12-10T09:37:35Z",
+     "archivo": "fuentes/superstate-aprime-ficha.txt",
+     "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "$10.015859",
+     "horaUtc": "2026-12-10T09:37:35Z",
+     "archivo": "fuentes/superstate-aprime-ficha.txt",
+     "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "AS OF DEC 8, 2026",
+     "horaUtc": "2026-12-10T09:37:35Z",
+     "archivo": "fuentes/superstate-aprime-ficha.txt",
+     "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "equal to an annual rate of 0.15% of APRIME's average daily Net Asset Value. APRIME is not subject to a performance-based fee or allocation.",
+     "horaUtc": "2026-12-10T09:37:35Z",
+     "archivo": "fuentes/superstate-aprime-ficha.txt",
+     "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "The Bank of New York Mellon",
+     "horaUtc": "2026-12-10T09:37:35Z",
+     "archivo": "fuentes/superstate-aprime-ficha.txt",
+     "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "Redemption in USDC is done through Erebor Bank, N.A., a third party.",
+     "horaUtc": "2026-12-10T09:37:35Z",
+     "archivo": "fuentes/superstate-aprime-ficha.txt",
+     "sha256": "92ed415542125c546f20d7929ff23e0bb108fc2c5a1cdd47f436d34c3eb0ea43"
+    },
+    {
+     "url": "https://docs.superstate.com/investors/getting-started",
+     "literal": "Only available to Qualified Purchasers in supported countries with at least $5m in investable assets for individuals, or $25m for institutions.",
+     "horaUtc": "2026-12-10T09:46:35Z",
+     "archivo": "fuentes/superstate-web-getting-started.txt",
+     "sha256": "43675eddaf37aec94ef22f95effcfda43cb1723205cb2c7e4924105bb9213c3f"
+    },
+    {
+     "url": "https://docs.superstate.com/investors/getting-started",
+     "literal": "United States, Australia, Bermuda, Bahamas, British Virgin Islands, Canada, Cayman Islands, Cyprus, France, Georgia, Germany, Gibraltar, Hong Kong, Italy, Ireland, Jersey, Luxembourg, Marshall Islands, Mexico, Panama, Poland, Seychelles, Singapore, Spain, Saint Kitts and Nevis, South Korea, Switzerland, United Arab Emirates, and United Kingdom.",
+     "horaUtc": "2026-12-10T09:46:35Z",
+     "archivo": "fuentes/superstate-web-getting-started.txt",
+     "sha256": "43675eddaf37aec94ef22f95effcfda43cb1723205cb2c7e4924105bb9213c3f"
+    },
+    {
+     "url": "https://docs.superstate.com/investors/getting-started",
+     "literal": "Please note that this list is updated regularly.",
+     "horaUtc": "2026-12-10T09:46:35Z",
+     "archivo": "fuentes/superstate-web-getting-started.txt",
+     "sha256": "43675eddaf37aec94ef22f95effcfda43cb1723205cb2c7e4924105bb9213c3f"
+    },
+    {
+     "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+     "literal": "The minimum initial investment is $100,000 unless waived by Superstate.",
+     "horaUtc": "2026-12-10T09:46:40Z",
+     "archivo": "fuentes/superstate-web-doc-aprime.txt",
+     "sha256": "b15f1db41fd9173b8fe738ad5e69362445aad501efe36adba4be07e3b60203c5"
+    },
+    {
+     "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+     "literal": "shares are delivered T+1 for orders received before 3pm ET, or T+2 after",
+     "horaUtc": "2026-12-10T09:46:40Z",
+     "archivo": "fuentes/superstate-web-doc-aprime.txt",
+     "sha256": "b15f1db41fd9173b8fe738ad5e69362445aad501efe36adba4be07e3b60203c5"
+    },
+    {
+     "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+     "literal": "Proceeds are delivered T+1 for requests received before 3pm ET, or T+2 after.",
+     "horaUtc": "2026-12-10T09:46:40Z",
+     "archivo": "fuentes/superstate-web-doc-aprime.txt",
+     "sha256": "b15f1db41fd9173b8fe738ad5e69362445aad501efe36adba4be07e3b60203c5"
+    },
+    {
+     "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+     "literal": "APRIME invests substantially all of its assets in AMAPS Notes through a wholly owned Cayman Islands subsidiary.",
+     "horaUtc": "2026-12-10T09:46:40Z",
+     "archivo": "fuentes/superstate-web-doc-aprime.txt",
+     "sha256": "b15f1db41fd9173b8fe738ad5e69362445aad501efe36adba4be07e3b60203c5"
+    },
+    {
+     "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+     "literal": "Income is reflected in the NAV per share rather than paid as distributions.",
+     "horaUtc": "2026-12-10T09:46:40Z",
+     "archivo": "fuentes/superstate-web-doc-aprime.txt",
+     "sha256": "b15f1db41fd9173b8fe738ad5e69362445aad501efe36adba4be07e3b60203c5"
+    },
+    {
+     "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+     "literal": "Under stressed conditions, the Fund may limit, defer, gate, or",
+     "horaUtc": "2026-12-10T09:41:05Z",
+     "archivo": "fuentes/superstate-aprime-factsheet.txt",
+     "sha256": "7aa0dd1de1a0a7aa3c9eb668ee22f48ebd5f923359b6227bce1973d1e70b591d"
+    },
+    {
+     "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+     "literal": "Fund expenses capped at 0.20% of NAV (the “Expense Cap”), and a total expense ratio",
+     "horaUtc": "2026-12-10T09:41:05Z",
+     "archivo": "fuentes/superstate-aprime-factsheet.txt",
+     "sha256": "7aa0dd1de1a0a7aa3c9eb668ee22f48ebd5f923359b6227bce1973d1e70b591d"
+    },
+    {
+     "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+     "literal": "The Fund has no operating history.",
+     "horaUtc": "2026-12-10T09:41:05Z",
+     "archivo": "fuentes/superstate-aprime-factsheet.txt",
+     "sha256": "7aa0dd1de1a0a7aa3c9eb668ee22f48ebd5f923359b6227bce1973d1e70b591d"
+    },
+    {
+     "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+     "literal": "only to qualified purchasers who meet the eligibility criteria and who are in supported jurisdictions.",
+     "horaUtc": "2026-12-10T09:41:05Z",
+     "archivo": "fuentes/superstate-aprime-factsheet.txt",
+     "sha256": "7aa0dd1de1a0a7aa3c9eb668ee22f48ebd5f923359b6227bce1973d1e70b591d"
+    },
+    {
+     "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+     "literal": "S+250 (SOFR + 250 bps), net of fees and expenses",
+     "horaUtc": "2026-12-10T09:41:05Z",
+     "archivo": "fuentes/superstate-aprime-factsheet.txt",
+     "sha256": "7aa0dd1de1a0a7aa3c9eb668ee22f48ebd5f923359b6227bce1973d1e70b591d"
+    },
+    {
+     "url": "https://adviserinfo.sec.gov/firm/summary/336188",
+     "literal": "SUPERSTATE ADVISERS LLC ( CRD # 336188/SEC#:801-132908 )",
+     "horaUtc": "2026-12-10T09:45:33Z",
+     "archivo": "fuentes/sec-iapd-superstate-ficha.txt",
+     "sha256": "10e0d40775246d37486d23933c7a645841b2cf5afc0f412f66672a9be5b0c6e9"
+    },
+    {
+     "url": "https://adviserinfo.sec.gov/firm/summary/336188",
+     "literal": "SEC Approved 6/2/2025",
+     "horaUtc": "2026-12-10T09:45:33Z",
+     "archivo": "fuentes/sec-iapd-superstate-ficha.txt",
+     "sha256": "10e0d40775246d37486d23933c7a645841b2cf5afc0f412f66672a9be5b0c6e9"
+    },
+    {
+     "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=superstate",
+     "literal": "de nombre superstate. No hay datos disponibles.",
+     "horaUtc": "2026-12-10T09:44:16Z",
+     "archivo": "fuentes/cnmv-advertencias-superstate.txt",
+     "sha256": "6fa0a476380550b9e10b1f836ddaa092157970565e2ef9264f21bc70f0750e56"
+    }
+   ],
+   "bloqueos": [
+    "Los documentos de oferta (PPM) son confidenciales y solo para inversores admitidos: no se leyeron. Los gastos del fondo por encima de la comisión de gestión remiten a ese documento («See PPM»); solo se publica el tope del 0,20 % que da la hoja del fondo."
+   ]
+  },
+  {
+   "punto": 6,
+   "slug": null,
+   "slugsPropuestos": [
+    "pruv-atfus",
+    "pruv-yield5",
+    "pruv-yield8",
+    "pruv-gsf",
+    "pruv-sate",
+    "pruv-gsp"
+   ],
+   "candidata": "Pruv Finance (Indonesia): ATFUS, Yield5, Yield8, GSF, SATE y GSP",
+   "decision": "no_admitir",
+   "resultado": "No se admite ninguna de las seis. Pruv no publica desde qué países se puede invertir ni las condiciones de cada producto fuera de su app con cuenta, y sus propias condiciones dicen que la web es para inversores acreditados, institucionales o expertos según la norma de la OJK, no para el público general. Tampoco se lee quién emite cada token ni qué derecho da.",
+   "motivos": [
+    "Elegibilidad sin confirmar: «Eligibility requirements may differ between products and jurisdictions» y no hay lista de países; solo consta que no es para personas de EE. UU.",
+    "Las condiciones exigen acreditarse como inversor según la OJK: «accredited investors», «institutional investors» y «expert investors».",
+    "Emisor, derecho, comisiones y reembolso de cada producto: la documentación pública remite a «la documentación del producto», que no está a la vista sin cuenta.",
+    "Dos de los seis no admiten dinero nuevo: GSP está al 100 % (30.000 / 30.000) y Yield8 al 99,78 %.",
+    "El sandbox de la OJK no es una licencia: lo dice la propia Pruv."
+   ],
+   "loQueSiSeLee": {
+    "catalogo": [
+     {
+      "token": "ATFUS",
+      "nombre": "Asian Trust Fund US",
+      "tipo": "Money Market Fund",
+      "moneda": "USDT",
+      "apyEstimado": "3.8%",
+      "minimo": "1,000",
+      "reembolso": "3 Days",
+      "suscripcion": "192,917.78 / 3,000,000 (6.43%)"
+     },
+     {
+      "token": "Yield5",
+      "tipo": "Private Credit Fund",
+      "moneda": "USDT",
+      "apyEstimado": "5%",
+      "minimo": "100",
+      "reembolso": "15 Days",
+      "suscripcion": "210,000 / 3,000,000 (7%)"
+     },
+     {
+      "token": "Yield8",
+      "tipo": "Private Credit Fund",
+      "moneda": "USDT",
+      "apyEstimado": "8%",
+      "minimo": "100",
+      "reembolso": "15 Days",
+      "suscripcion": "2,993,425.51 / 3,000,000 (99.78%)"
+     },
+     {
+      "token": "GSF",
+      "nombre": "Garuda Sports Fund",
+      "tipo": "Private Fund",
+      "moneda": "USDC",
+      "apyEstimado": null,
+      "minimo": "10",
+      "reembolso": "108 Months",
+      "suscripcion": "3,152.1 / 20,000 (15.76%)"
+     },
+     {
+      "token": "SATE",
+      "nombre": "SATEYIELD",
+      "tipo": "Money Market Fund",
+      "moneda": "USDT",
+      "apyEstimado": "4.69%",
+      "minimo": "10",
+      "reembolso": "5 Days",
+      "suscripcion": "248,428.06 / 1,000,000 (24.84%)"
+     },
+     {
+      "token": "GSP",
+      "nombre": "Garuda Sports Group",
+      "tipo": "Private Fund",
+      "moneda": "USDC",
+      "apyEstimado": null,
+      "minimo": "10",
+      "reembolso": "108 Months",
+      "suscripcion": "30,000 / 30,000 (100%)"
+     }
+    ],
+    "totalEnLaApp": "3,762,339.913 (TOTAL VALUE)"
+   },
+   "paraElTextoDeLaPlataforma": {
+    "slug": "pruv",
+    "licenciaRegistro": "La web dice que PT Desentra Teknologi Indonesia participa en el sandbox de innovación de la OJK (carta n.º S-445/IK.01/2025) y la propia Pruv aclara que eso no equivale a una licencia ni a un aval de sus productos. No lo hemos comprobado en la OJK.",
+    "acceso": "Se entra con registro y verificación en su app. Sus condiciones dicen que la web es para inversores acreditados, institucionales o expertos según la norma de la OJK y que no es para personas de EE. UU.; no publica qué países admite y avisa de que los requisitos cambian según el producto.",
+    "estadoOperativo": "Su app enseña hoy seis fondos tokenizados con mínimo, plazo de reembolso y suscripción en curso; dos están llenos o casi (GSP y Yield8).",
+    "nota": "El texto publicado del radar sigue siendo cierto; estas frases solo añaden el nombre de la sociedad, la carta de la OJK y a quién se dirige. Las condiciones llaman «D3 Labs» al dueño de la web."
+   },
+   "hechos": [
+    {
+     "url": "https://app.pruv.finance/product",
+     "literal": "192,917.78 / 3,000,000",
+     "horaUtc": "2026-12-10T09:37:40Z",
+     "archivo": "fuentes/pruv-product.txt",
+     "sha256": "63fd27a60573835a5cdffc5bdc37801cf1cf58288609ebcac4a969895a30b2c6"
+    },
+    {
+     "url": "https://app.pruv.finance/product",
+     "literal": "2,993,425.51 / 3,000,000",
+     "horaUtc": "2026-12-10T09:37:40Z",
+     "archivo": "fuentes/pruv-product.txt",
+     "sha256": "63fd27a60573835a5cdffc5bdc37801cf1cf58288609ebcac4a969895a30b2c6"
+    },
+    {
+     "url": "https://app.pruv.finance/product",
+     "literal": "30,000 / 30,000",
+     "horaUtc": "2026-12-10T09:37:40Z",
+     "archivo": "fuentes/pruv-product.txt",
+     "sha256": "63fd27a60573835a5cdffc5bdc37801cf1cf58288609ebcac4a969895a30b2c6"
+    },
+    {
+     "url": "https://app.pruv.finance/product",
+     "literal": "3,762,339.913",
+     "horaUtc": "2026-12-10T09:37:40Z",
+     "archivo": "fuentes/pruv-product.txt",
+     "sha256": "63fd27a60573835a5cdffc5bdc37801cf1cf58288609ebcac4a969895a30b2c6"
+    },
+    {
+     "url": "https://pruv.finance/",
+     "literal": "PT Desentra Teknologi Indonesia is a participant of OJK Financial Sector Technology Innovation Sandbox pursuant to OJK Approval Letter No.S-445/IK.01/2025",
+     "horaUtc": "2026-12-10T09:37:47Z",
+     "archivo": "fuentes/pruv-home.txt",
+     "sha256": "c6d964979da9078aefde511f00f67e8a3feee538f867429ebf6ae921caee46e5"
+    },
+    {
+     "url": "https://pruv.finance/",
+     "literal": "may not be offered, sold or delivered within the U.S to, or for the account or benefit of U.S. Persons",
+     "horaUtc": "2026-12-10T09:37:47Z",
+     "archivo": "fuentes/pruv-home.txt",
+     "sha256": "c6d964979da9078aefde511f00f67e8a3feee538f867429ebf6ae921caee46e5"
+    },
+    {
+     "url": "https://pruv.gitbook.io/documentation/regulatory-framework.md",
+     "literal": "Sandbox participation is not equivalent to full licensing or registration as a financial institution under OJK;",
+     "horaUtc": "2026-12-10T09:40:57Z",
+     "archivo": "fuentes/pruv-doc-regulatory.txt",
+     "sha256": "c521273252f8a0ef1aa80926c9de091725201cb0d1f74183e89bdf87181019ce"
+    },
+    {
+     "url": "https://pruv.gitbook.io/documentation/regulatory-framework.md",
+     "literal": "It does not constitute an approval, guarantee, or endorsement of any products, tokenised assets, or investment offerings available on Pruv; and",
+     "horaUtc": "2026-12-10T09:40:57Z",
+     "archivo": "fuentes/pruv-doc-regulatory.txt",
+     "sha256": "c521273252f8a0ef1aa80926c9de091725201cb0d1f74183e89bdf87181019ce"
+    },
+    {
+     "url": "https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/eligibility.md",
+     "literal": "Eligibility requirements may differ between products and jurisdictions.",
+     "horaUtc": "2026-12-10T09:40:57Z",
+     "archivo": "fuentes/pruv-doc-eligibility.txt",
+     "sha256": "715420b2aceacf03a596b8c8df385700bcb235a8bc3809ffa5d8a8adb4453f23"
+    },
+    {
+     "url": "https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/eligibility.md",
+     "literal": "Completing Pruv Finance platform’s registration process does not necessarily mean that you are eligible for every investment product available through Pruv.",
+     "horaUtc": "2026-12-10T09:40:57Z",
+     "archivo": "fuentes/pruv-doc-eligibility.txt",
+     "sha256": "715420b2aceacf03a596b8c8df385700bcb235a8bc3809ffa5d8a8adb4453f23"
+    },
+    {
+     "url": "https://pruv.gitbook.io/documentation/legal/terms-of-service/8.-investors-representations-and-warranties.md",
+     "literal": "Our Website is intended for “accredited investors”, “institutional investors” and “expert investors” (as defined under the OJK Regulation)",
+     "horaUtc": "2026-12-10T09:41:23Z",
+     "archivo": "fuentes/pruv-tos-8-representations.txt",
+     "sha256": "bdb9c6dc465f0c9c1949be53292e110992a2baecbe0d0a89ab765a75eac39e3f"
+    },
+    {
+     "url": "https://pruv.gitbook.io/documentation/legal/terms-of-service/7.-investor-approval.md",
+     "literal": "a Registered User shall be required to complete accreditation and certify as defined under the OJK Regulation;",
+     "horaUtc": "2026-12-10T09:41:23Z",
+     "archivo": "fuentes/pruv-tos-7-investor-approval.txt",
+     "sha256": "cb861c3bcd4c75262fbd0117fdba9e3d7fdb50d6fa32a68618f8f32f2981b4da"
+    },
+    {
+     "url": "https://pruv.gitbook.io/documentation/legal/terms-of-service/4.-access-to-website-and-services.md",
+     "literal": "The Website and/or Services is prohibited for any person who is a citizen, or resident of, or located in any jurisdiction where the use of the Website or Services would be unlawful",
+     "horaUtc": "2026-12-10T09:41:21Z",
+     "archivo": "fuentes/pruv-tos-4-access.txt",
+     "sha256": "039d4ab95be1fd88f25211197d53017bcc2446f746443467a04ec73dcaa09796"
+    },
+    {
+     "url": "https://pruv.gitbook.io/documentation/legal/terms-of-service/1.-general.md",
+     "literal": "The Website is owned and operated by D3 Labs",
+     "horaUtc": "2026-12-10T09:41:14Z",
+     "archivo": "fuentes/pruv-tos-1-general.txt",
+     "sha256": "4cacdb1677c11ed6ecacc36e1d756fb2eb017b03fcd5e4120350d879af988ecf"
+    },
+    {
+     "url": "https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/asset-availability.md",
+     "literal": "A product that is visible on the platform may not necessarily be open for new subscriptions",
+     "horaUtc": "2026-12-10T09:41:03Z",
+     "archivo": "fuentes/pruv-doc-availability.txt",
+     "sha256": "501d5ffe71e58762bfa50f8978890e96a9a45ea476aa95fb3f0b96f35a7cfb8b"
+    },
+    {
+     "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=pruv",
+     "literal": "de nombre pruv. No hay datos disponibles.",
+     "horaUtc": "2026-12-10T09:44:18Z",
+     "archivo": "fuentes/cnmv-advertencias-pruv.txt",
+     "sha256": "2f5fc5800f8cf513895465b2d99fe45257a84f2598d505d15f40fef1fdaa670f"
+    }
+   ],
+   "bloqueos": [
+    "La página https://pruv.gitbook.io/documentation/regulatory-framework no cargó en Chromium («Application error: a client-side exception has occurred»); se leyó la versión en Markdown que ofrece la propia documentación (misma URL con «.md»).",
+    "Las fichas de cada producto y sus documentos piden entrar en la app: no se entró.",
+    "No se comprobó la carta de la OJK en el registro de la OJK."
+   ]
+  },
+  {
+   "punto": 7,
+   "slug": null,
+   "candidata": "GORO (PT Teknologi Gotong Royong, Indonesia)",
+   "decision": "no_admitir",
+   "resultado": "No hay ninguna oferta concreta abierta que se lea hoy sin cuenta. En goro.id, las propiedades destacadas de la portada y las diez primeras del mercado salen todas como «Sold Out». El terminal de datos asetdigital.com (un tercero, de IDN Financials) da 27 activos en circulación, sin cambio de capitalización en 30 días, y el último (GORO 27) empezó a circular el 07/11/2025: son activos ya colocados, no ofertas nuevas.",
+   "loQueSiSeLee": {
+    "web": "GORO dice haber salido del sandbox de la OJK (cartas S-527/IK.01/2025 y S-528/IK.01/2025), invertir desde IDR 10.000 y «hasta un 8 % al año» en alquileres: es publicidad suya, no se publica.",
+    "terceros": "asetdigital.com: 27 activos, capitalización Rp130,86 M (miles de millones de rupias), 60.029 inversores a 09/12/2026."
+   },
+   "hechos": [
+    {
+     "url": "https://goro.id/marketplace",
+     "literal": "Sold Out",
+     "horaUtc": "2026-12-10T09:43:10Z",
+     "archivo": "fuentes/goro-marketplace.txt",
+     "sha256": "02dc9be9093fc47bf57d7d9b386a85ab53a787f86c65ba5d6122602497dbc8ac"
+    },
+    {
+     "url": "https://goro.id/",
+     "literal": "Sold Out",
+     "horaUtc": "2026-12-10T09:42:21Z",
+     "archivo": "fuentes/goro-home.txt",
+     "sha256": "45a70e49e7fc01bbf9ba473d2832b1d81d42345d64fa7b6182906511a5f30fc9"
+    },
+    {
+     "url": "https://goro.id/",
+     "literal": "GORO have graduated from the Indonesian Financial Services Authority's (OJK) Sandbox based on OJK Letter no. S-527/IK.01/2025 and S-528/IK.01/2025",
+     "horaUtc": "2026-12-10T09:42:21Z",
+     "archivo": "fuentes/goro-home.txt",
+     "sha256": "45a70e49e7fc01bbf9ba473d2832b1d81d42345d64fa7b6182906511a5f30fc9"
+    },
+    {
+     "url": "https://www.asetdigital.com/id/issuers/goro",
+     "literal": "Aset (27)",
+     "horaUtc": "2026-12-10T09:37:56Z",
+     "archivo": "fuentes/goro-asetdigital.txt",
+     "sha256": "b649e51dfd87a366f659749ee590fc3f3fc7dae5ab026d2559f2ff8e2c51fb4c"
+    },
+    {
+     "url": "https://www.asetdigital.com/id/issuers/goro",
+     "literal": "Data per 9 Desember 2026 pukul 23.59 WIB",
+     "horaUtc": "2026-12-10T09:37:56Z",
+     "archivo": "fuentes/goro-asetdigital.txt",
+     "sha256": "b649e51dfd87a366f659749ee590fc3f3fc7dae5ab026d2559f2ff8e2c51fb4c"
+    },
+    {
+     "url": "https://www.asetdigital.com/id/issuers/goro",
+     "literal": "GORO 27 mulai beredar",
+     "horaUtc": "2026-12-10T09:37:56Z",
+     "archivo": "fuentes/goro-asetdigital.txt",
+     "sha256": "b649e51dfd87a366f659749ee590fc3f3fc7dae5ab026d2559f2ff8e2c51fb4c"
+    },
+    {
+     "url": "https://www.asetdigital.com/id/issuers/goro",
+     "literal": "Lulus Sandbox",
+     "horaUtc": "2026-12-10T09:37:56Z",
+     "archivo": "fuentes/goro-asetdigital.txt",
+     "sha256": "b649e51dfd87a366f659749ee590fc3f3fc7dae5ab026d2559f2ff8e2c51fb4c"
+    }
+   ],
+   "bloqueos": [
+    "Solo se leyó la primera página del mercado de goro.id (diez propiedades, todas «Sold Out»); el resto y las condiciones de compra piden cuenta o más navegación. goro.id nos sirvió la versión para visitantes de EE. UU. con aviso de cambio de idioma."
+   ]
+  },
+  {
+   "punto": 8,
+   "slug": null,
+   "candidata": "Control Japón: Kenedix FLAT Kodaira y MUFG Tokyo Garden Terrace Kioicho",
+   "decision": "mantener",
+   "resultado": "Ninguna de las dos está en el catálogo publicado (escaparate de la 2026-12-09.3: las únicas fichas de Japón son touchstone-d-square-shin-sapporo, alterna-bono-digital-mitsui y nomura-landport-tokai-obu-yokohama-sugita). No hay nada que retirar ni que hacer. NADA News da el 09/12 como último día de solicitud de FLAT Kodaira y el 08/12 para la de MUFG; MUFG Trust publicó el 09/12 que la oferta y la emisión se han completado.",
+   "hechos": [
+    {
+     "url": "https://www.nadanews.com/securitytokenoffering/",
+     "literal": "ST名称 ケネディクス・リアルティ・トークン FLAT小平（デジタル名義書換方式）",
+     "horaUtc": "2026-12-10T09:38:04Z",
+     "archivo": "fuentes/nadanews-sto.txt",
+     "sha256": "6a0c990c21b18d995580749964e29ccaeea2f36b92f5fe2a352ae9eb1179718a"
+    },
+    {
+     "url": "https://www.nadanews.com/securitytokenoffering/",
+     "literal": "申込最終日 2026年12月9日",
+     "horaUtc": "2026-12-10T09:38:04Z",
+     "archivo": "fuentes/nadanews-sto.txt",
+     "sha256": "6a0c990c21b18d995580749964e29ccaeea2f36b92f5fe2a352ae9eb1179718a"
+    },
+    {
+     "url": "https://www.nadanews.com/securitytokenoffering/",
+     "literal": "申込最終日 2026年12月8日",
+     "horaUtc": "2026-12-10T09:38:04Z",
+     "archivo": "fuentes/nadanews-sto.txt",
+     "sha256": "6a0c990c21b18d995580749964e29ccaeea2f36b92f5fe2a352ae9eb1179718a"
+    },
+    {
+     "url": "https://prtimes.jp/main/html/rd/p/000000400.000036656.html",
+     "literal": "の公募および発行完了について",
+     "horaUtc": "2026-12-10T09:38:09Z",
+     "archivo": "fuentes/prtimes-mufg.txt",
+     "sha256": "7bd0acb47f894502c95aefbbad4a35d95e29a7b26a9515687505ac165a2bb6ba"
+    },
+    {
+     "url": "https://prtimes.jp/main/html/rd/p/000000400.000036656.html",
+     "literal": "2026年12月9日 21時46分",
+     "horaUtc": "2026-12-10T09:38:09Z",
+     "archivo": "fuentes/prtimes-mufg.txt",
+     "sha256": "7bd0acb47f894502c95aefbbad4a35d95e29a7b26a9515687505ac165a2bb6ba"
+    }
+   ],
+   "escaparateComprobado": "rwadar-app/data/verificaciones/2026-12-09.3-v2/escaparate-publicacion.json (54 ofertas; ningún slug ni título con Kenedix, FLAT, Kodaira, MUFG o Kioicho)",
+   "bloqueos": []
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+> For the complete documentation index, see [llms.txt](https://pruv.gitbook.io/documentation/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://pruv.gitbook.io/documentation/legal/terms-of-service/6.-restricted-portion.md). Agents can also search and read this documentation through its [MCP server](https://pruv.gitbook.io/documentation/~gitbook/mcp).
+
+# 6. Restricted Portion
+
+Users can visit the Website and review a range of information related to D3 Labs offered on the Website. However, in order to access the Restricted Portion, a User must become an Approved Registered User. Thus, the Restricted Portion may not be available to all Users. Notwithstanding any other clauses in these Terms of Use, D3 Labs reserves the right, in its sole and absolute discretion, to deny any User access to Restricted Portion.

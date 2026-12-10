@@ -1,0 +1,347 @@
+{
+ "fecha": "2026-12-10",
+ "tipo": "alta_oferta",
+ "plataformaExistenteEnRadar": "superstate",
+ "alta": {
+  "oferta": {
+   "slug": "superstate-aprime",
+   "tipo": "rendimiento",
+   "titulo": "APRIME: el fondo tokenizado de Superstate que invierte en deuda estructurada de Apollo, solo para grandes patrimonios",
+   "plataformaSlug": "superstate",
+   "plataformaNombre": "Superstate",
+   "categoria": "Crédito privado",
+   "pais": "US",
+   "resumen": "Fondo privado de EE. UU. que gestiona Superstate y que invierte casi todo en notas AMAPS: deuda estructurada con calificación que emiten vehículos de Apollo. Lanzado el 03/12/2026, se suscribe y se reembolsa cada día hábil en USD o USDC, y sus participaciones pueden llevarse como token en Ethereum, Solana o Tempo. Solo para «qualified purchasers» de los países que admite Superstate, desde 100.000 USD.",
+   "url": "https://superstate.com/assets/aprime",
+   "cta": "Ver fuente",
+   "imagenAlt": "APRIME: el fondo tokenizado de Superstate que invierte en deuda estructurada de Apollo, solo para grandes patrimonios",
+   "verificadaEl": "2026-12-10",
+   "vigenciaDias": 15,
+   "permanente": false,
+   "disponibleEs": null,
+   "eu": false,
+   "fueraLadrillo": true,
+   "puntuacion": null,
+   "rentabilidad": null,
+   "precio": null,
+   "estadoRevision": "actual",
+   "coleccion": "principales",
+   "moneda": "USD",
+   "patrocinada": false,
+   "metricas": [
+    {
+     "etiqueta": "Mínimo",
+     "valor": "100.000 USD en la primera inversión (Superstate puede dispensarlo)"
+    },
+    {
+     "etiqueta": "Quién puede invertir",
+     "valor": "Solo «qualified purchasers»: 5 millones de USD invertibles si eres particular, 25 millones si es una entidad"
+    },
+    {
+     "etiqueta": "Gestora",
+     "valor": "Superstate Advisers LLC; Apollo solo la asesora, sin poder de decisión"
+    },
+    {
+     "etiqueta": "Fondo",
+     "valor": "Privado y abierto, de Delaware (sección 3(c)(7)); custodio y cálculo del valor, The Bank of New York Mellon"
+    },
+    {
+     "etiqueta": "Suscripción y reembolso",
+     "valor": "Cada día hábil hasta las 15:00 (hora de Nueva York), en USD o USDC; se liquida al día hábil siguiente"
+    },
+    {
+     "etiqueta": "Comisión de gestión",
+     "valor": "0,15 % anual, sin comisión de éxito; los gastos del fondo van aparte, con un tope del 0,20 %"
+    },
+    {
+     "etiqueta": "Patrimonio",
+     "valor": "104.040.202 USD (08/12/2026)"
+    },
+    {
+     "etiqueta": "Registro",
+     "valor": "Token en Ethereum, Solana o Tempo, o anotación en cuenta"
+    }
+   ],
+   "avisos": [
+    {
+     "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+     "tono": "warn",
+     "esAntiguedad": false,
+     "verificadaEl": "2026-12-10"
+    },
+    {
+     "texto": "Solo para «qualified purchasers» de los países que admite Superstate (5 millones de USD invertibles si eres particular) y desde 100.000 USD: no es para el pequeño inversor.",
+     "tono": "warn",
+     "esAntiguedad": false,
+     "verificadaEl": "2026-12-10"
+    },
+    {
+     "texto": "El reembolso diario no está garantizado: casi todo está en notas que pueden ser difíciles de vender y, si el mercado se tensa, el fondo puede limitar, aplazar o suspender los reembolsos.",
+     "tono": "warn",
+     "esAntiguedad": false,
+     "verificadaEl": "2026-12-10"
+    },
+    {
+     "texto": "Casi todo el fondo depende de la deuda estructurada de un solo patrocinador, Apollo; si hay impagos, las notas de clase C son las primeras en perder y puedes perder dinero.",
+     "tono": "warn",
+     "esAntiguedad": false,
+     "verificadaEl": "2026-12-10"
+    },
+    {
+     "texto": "Apollo solo asesora a Superstate, sin poder de decisión, y no comercializa ni avala el fondo; cobra por ese servicio y por gestionar los AMAPS, y eso crea conflictos de interés.",
+     "tono": "warn",
+     "esAntiguedad": false,
+     "verificadaEl": "2026-12-10"
+    },
+    {
+     "texto": "El fondo es nuevo y no tiene historial, y el programa AMAPS aún no ha pasado por un ciclo de crédito completo.",
+     "tono": "warn",
+     "esAntiguedad": false,
+     "verificadaEl": "2026-12-10"
+    },
+    {
+     "texto": "Las participaciones en token y el USDC añaden riesgos de contrato, de wallet y de red; ni las participaciones ni las monedas estables están cubiertas por el seguro de depósitos de EE. UU.",
+     "tono": "warn",
+     "esAntiguedad": false,
+     "verificadaEl": "2026-12-10"
+    },
+    {
+     "texto": "Fondo privado de EE. UU., sin registrar. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+     "tono": "warn",
+     "esAntiguedad": false,
+     "verificadaEl": "2026-12-10"
+    }
+   ],
+   "fuentesActuales": [
+    "https://superstate.com/assets/aprime",
+    "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+    "https://docs.superstate.com/investors/getting-started",
+    "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+    "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities"
+   ]
+  },
+  "documentacion": {
+   "revisadaEl": "2026-12-10",
+   "descripcion": "El Apollo IG MAPS Fund (APRIME) es un fondo privado y abierto de Delaware (sección 3(c)(7) de la Investment Company Act de EE. UU.) que gestiona Superstate Advisers LLC, asesor registrado en la SEC. Superstate lo lanzó el 03/12/2026. Invierte casi todo, a través de una filial de las Islas Caimán, en notas AMAPS (Apollo Multi-Asset Prime Securities): deuda con calificación que emiten vehículos patrocinados por Apollo y que está respaldada por carteras de crédito. Su objetivo es tener al menos el 80 % en activos con grado de inversión y guardar una reserva de liquidez de alrededor del 10 %. Apollo Capital Management solo asesora a Superstate, sin poder de decisión, y no comercializa ni avala el fondo. Las participaciones se llevan en anotación en cuenta o como token APRIME en Ethereum, Solana o Tempo, entre carteras autorizadas. Se suscribe y se reembolsa cada día hábil, con corte a las 15:00 de Nueva York, en USD o USDC, y se liquida al día hábil siguiente. No reparte: los intereses se acumulan en el valor de la participación. Solo para «qualified purchasers» de los países que admite Superstate, desde 100.000 USD. A 08/12/2026, Superstate da un patrimonio de 104.040.202 USD y un valor de 10,015859 USD por participación; todavía no publica rentabilidad a 30 días.",
+   "fuentes": [
+    "https://superstate.com/assets/aprime",
+    "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+    "https://docs.superstate.com/investors/getting-started",
+    "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+    "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+    "https://adviserinfo.sec.gov/firm/summary/336188"
+   ],
+   "caracteristicas": [
+    {
+     "etiqueta": "Proveedor",
+     "valor": "Superstate (gestora: Superstate Advisers LLC; agente de transferencias: Superstate Services LLC)"
+    },
+    {
+     "etiqueta": "Emisor",
+     "valor": "Apollo IG MAPS Fund, fondo privado de Delaware gestionado por Superstate; Apollo Capital Management es subasesor sin poder de decisión"
+    },
+    {
+     "etiqueta": "Qué se adquiere",
+     "valor": "Participaciones del fondo, en anotación en cuenta o como token APRIME; no las notas de Apollo directamente"
+    },
+    {
+     "etiqueta": "Moneda",
+     "valor": "USD"
+    }
+   ],
+   "referencias": [
+    {
+     "etiqueta": "Mínimo de inversión",
+     "valor": "Desde 100.000 USD en la primera inversión, salvo que Superstate lo dispense",
+     "fechaDato": null,
+     "fechaConsulta": "2026-12-10",
+     "fuente": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+     "alcance": "Documentación de Superstate sobre APRIME (The minimum initial investment is $100,000 unless waived by Superstate); la ficha del fondo da el mismo mínimo."
+    },
+    {
+     "etiqueta": "Acceso desde España",
+     "valor": "Solo «qualified purchasers»: España está en la lista de países de Superstate para sus fondos, con 5 millones de USD invertibles si eres particular",
+     "fechaDato": null,
+     "fechaConsulta": "2026-12-10",
+     "fuente": "https://docs.superstate.com/investors/getting-started",
+     "alcance": "Documentación de Superstate (Eligibility y Supported countries for Superstate Funds); Superstate avisa de que la lista se actualiza con frecuencia."
+    },
+    {
+     "etiqueta": "Reembolso",
+     "valor": "Cada día hábil hasta las 15:00 de Nueva York, en USD o USDC; se paga al día hábil siguiente, y el fondo puede limitarlo o suspenderlo",
+     "fechaDato": null,
+     "fechaConsulta": "2026-12-10",
+     "fuente": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+     "alcance": "Documentación de APRIME (Proceeds are delivered T+1 for requests received before 3pm ET, or T+2 after) y hoja del fondo (the Fund may limit, defer, gate, or suspend redemptions)."
+    },
+    {
+     "etiqueta": "Comisiones",
+     "valor": "0,15 % anual de gestión, sin comisión de éxito; gastos del fondo con un tope del 0,20 % (en total, hasta el 0,35 %, sin contar los de las notas AMAPS)",
+     "fechaDato": null,
+     "fechaConsulta": "2026-12-10",
+     "fuente": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+     "alcance": "Hoja del fondo (Management fee 0.15% per annum of NAV; Expense Cap 0.20%; total expense ratio capped at 0.35% excluding fees of acquired funds and AMAPS-level fees). El detalle de gastos está en el documento de oferta, que no es público."
+    },
+    {
+     "etiqueta": "Patrimonio y valor",
+     "valor": "104.040.202 USD de patrimonio y 10,015859 USD por participación a 08/12/2026",
+     "fechaDato": "2026-12-08",
+     "fechaConsulta": "2026-12-10",
+     "fuente": "https://superstate.com/assets/aprime",
+     "alcance": "Ficha de APRIME en Superstate, datos a 08/12/2026; el valor por participación empezó en 10,00 USD."
+    },
+    {
+     "etiqueta": "Objetivo de la gestora",
+     "valor": "SOFR + 2,50 puntos al año, neto de comisiones y gastos: es un cálculo hipotético a 07/12/2026, no un resultado ni una garantía",
+     "fechaDato": "2026-12-07",
+     "fechaConsulta": "2026-12-10",
+     "fuente": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+     "alcance": "Hoja del fondo (Target return S+250; Hypothetical target as of December 7, 2026; not a guarantee). La ficha aún no publica rentabilidad a 30 días."
+    },
+    {
+     "etiqueta": "Registro de la gestora",
+     "valor": "Superstate Advisers LLC figura en el registro de asesores de la SEC (n.º 801-132908, aprobada el 02/06/2025); el registro no es un aval del fondo",
+     "fechaDato": null,
+     "fechaConsulta": "2026-12-10",
+     "fuente": "https://adviserinfo.sec.gov/firm/summary/336188",
+     "alcance": "Investment Adviser Public Disclosure de la SEC (CRD 336188; Registration status: SEC, Approved, 6/2/2025). El fondo es privado y no está registrado."
+    }
+   ],
+   "disponibilidad": {
+    "admitidos": [],
+    "excluidos": [
+     "*"
+    ],
+    "conRequisitos": [
+     {
+      "paises": [
+       "US",
+       "AU",
+       "BM",
+       "BS",
+       "VG",
+       "CA",
+       "KY",
+       "CY",
+       "FR",
+       "GE",
+       "DE",
+       "GI",
+       "HK",
+       "IT",
+       "IE",
+       "JE",
+       "LU",
+       "MH",
+       "MX",
+       "PA",
+       "PL",
+       "SC",
+       "SG",
+       "ES",
+       "KN",
+       "KR",
+       "CH",
+       "AE",
+       "GB"
+      ],
+      "requisito": "Ser «qualified purchaser» según la ley de EE. UU. (Superstate pide al menos 5 millones de USD invertibles a un particular y 25 millones a una entidad) y que Superstate apruebe tu cuenta",
+      "requisitoEn": "Be a qualified purchaser under US law (Superstate requires at least USD 5 million in investable assets for individuals, or USD 25 million for institutions) and have your account approved by Superstate"
+     }
+    ],
+    "fuentes": [
+     {
+      "url": "https://docs.superstate.com/investors/getting-started",
+      "titulo": "Superstate · documentación · quién puede invertir",
+      "literal": "Only available to Qualified Purchasers in supported countries with at least $5m in investable assets for individuals, or $25m for institutions.",
+      "consultadaEl": "2026-12-10"
+     },
+     {
+      "url": "https://docs.superstate.com/investors/getting-started",
+      "titulo": "Superstate · documentación · países admitidos para sus fondos",
+      "literal": "United States, Australia, Bermuda, Bahamas, British Virgin Islands, Canada, Cayman Islands, Cyprus, France, Georgia, Germany, Gibraltar, Hong Kong, Italy, Ireland, Jersey, Luxembourg, Marshall Islands, Mexico, Panama, Poland, Seychelles, Singapore, Spain, Saint Kitts and Nevis, South Korea, Switzerland, United Arab Emirates, and United Kingdom.",
+      "consultadaEl": "2026-12-10"
+     },
+     {
+      "url": "https://superstate.com/assets/aprime",
+      "titulo": "Superstate · ficha de APRIME",
+      "literal": "Qualified purchasers in supported jurisdictions",
+      "consultadaEl": "2026-12-10"
+     },
+     {
+      "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+      "titulo": "Superstate · hoja del fondo APRIME · restricciones de la oferta",
+      "literal": "only to qualified purchasers who meet the eligibility criteria and who are in supported jurisdictions.",
+      "consultadaEl": "2026-12-10"
+     }
+    ],
+    "nota": "Superstate solo abre sus fondos a «qualified purchasers» (5 millones de USD invertibles si eres particular, 25 millones si es una entidad) de una lista de 29 países, entre ellos España, Alemania, Francia, Italia, Reino Unido, Suiza, México y EE. UU. Avisa de que la lista cambia con frecuencia. Fuera de esa lista, no.",
+    "notaEn": "Superstate only opens its funds to qualified purchasers (USD 5 million in investable assets for individuals, USD 25 million for institutions) in a list of 29 countries, including Spain, Germany, France, Italy, the United Kingdom, Switzerland, Mexico and the United States. It warns that the list is updated regularly. Not available outside that list.",
+    "verificadaEl": "2026-12-10"
+   }
+  },
+  "transparencia": {
+   "verificadaEl": "2026-12-10",
+   "anadidaEl": "2026-12-10",
+   "supervisada": {
+    "cumple": false,
+    "motivo": "Lo gestiona Superstate Advisers LLC, asesor de inversiones registrado en la SEC de EE. UU.; el fondo es privado y no está registrado. No lo supervisa un supervisor de la UE ni está inscrito en la CNMV.",
+    "fuente": {
+     "titulo": "SEC · Investment Adviser Public Disclosure · Superstate Advisers LLC",
+     "url": "https://adviserinfo.sec.gov/firm/summary/336188"
+    },
+    "consultadaEl": "2026-12-10"
+   },
+   "documentoEspana": {
+    "cumple": false,
+    "motivo": "No hay folleto ni KID europeos; los documentos de oferta son confidenciales, están en inglés y solo los reciben los inversores admitidos.",
+    "fuente": {
+     "titulo": "Superstate · hoja del fondo APRIME",
+     "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c"
+    },
+    "consultadaEl": "2026-12-10"
+   },
+   "minimoCorto": "100.000 USD",
+   "salidaCorta": "Reembolso cada día hábil",
+   "puntos": [
+    {
+     "texto": "Valor diario y cartera publicados en la ficha",
+     "fuente": {
+      "titulo": "Superstate · ficha de APRIME",
+      "url": "https://superstate.com/assets/aprime"
+     }
+    }
+   ]
+  },
+  "editorial": {
+   "escena": "cartera_credito",
+   "op": {},
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Superstate aprueba tu cuenta",
+    "El fondo compra deuda estructurada",
+    "Reembolsas en un día hábil"
+   ],
+   "concepto": "una cartera genérica de deuda de empresas",
+   "foto": {
+    "modelo": "realvisxl",
+    "semilla": 312,
+    "encuadre": "70% 55%",
+    "concepto": "torres de oficinas de cristal en Manhattan, imagen genérica; no la sede de la gestora ni la de Apollo",
+    "prompt": "glass office towers in midtown Manhattan seen from street level, soft overcast light, empty sidewalk, no signs, no logos, no people"
+   }
+  }
+ },
+ "textosEn": {
+  "titulo": "APRIME: Superstate’s tokenized fund investing in Apollo structured credit, for large investors only",
+  "resumen": "A US private fund managed by Superstate that invests almost entirely in AMAPS notes: rated structured credit issued by Apollo-sponsored vehicles. Launched on 3 December 2026, it takes subscriptions and redemptions every market day in USD or USDC, and its shares can be held as a token on Ethereum, Solana or Tempo. Only for qualified purchasers in the countries Superstate supports, from USD 100,000.",
+  "nota": "El inglés del resto de textos (métricas, avisos, referencias) lo genera el paso de traducción del ciclo (rwadar-fichas-en.json), como en las altas del 09/12; aquí van el título y el resumen, y requisitoEn y notaEn dentro de la disponibilidad."
+ },
+ "notas": [
+  "disponibleEs: null a propósito (España «con requisitos», como hausera-cartagena-16). Nunca true.",
+  "rentabilidad: null a propósito: Superstate aún no publica rentabilidad a 30 días.",
+  "Sin cierre: fondo abierto, sin fecha de fin de suscripción en ninguna fuente.",
+  "Categoría «Crédito privado» (la misma que usa finexity-bono-2026-2030-serie-b); si la casa prefiere «Tesoro y fondos», como IROXX, es un cambio de una palabra.",
+  "La escena editorial «cartera_credito» ya existe en fichas.json; la foto es una propuesta."
+ ]
+}

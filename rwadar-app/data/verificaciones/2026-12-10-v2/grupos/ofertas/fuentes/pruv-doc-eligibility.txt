@@ -1,0 +1,7 @@
+> For the complete documentation index, see [llms.txt](https://pruv.gitbook.io/documentation/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/eligibility.md). Agents can also search and read this documentation through its [MCP server](https://pruv.gitbook.io/documentation/~gitbook/mcp).
+
+# Eligibility
+
+Access to Pruv Finance and its investment products may be subject to eligibility requirements based on location, investor classification, verification status, and the terms of the relevant products. These requirements help determine whether an individual or entity is permitted to access particular services or participate in specific investment opportunities. Depending on the product and applicable regulations, users may be required to meet additional criteria before they can subscribe to or interact with a tokenized asset.
+
+Eligibility requirements may differ between products and jurisdictions. Completing Pruv Finance platform’s registration process does not necessarily mean that you are eligible for every investment product available through Pruv. Before proceeding with an investment, review the eligibility criteria and any restrictions associated with the selected product. If additional verification or documentation is required, you may need to complete those steps before access is granted.

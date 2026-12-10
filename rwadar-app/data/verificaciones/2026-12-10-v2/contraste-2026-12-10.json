@@ -1,0 +1,229 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-10",
+  "etiqueta": "2026-12-10",
+  "revisionAnterior": "081cdb62-ee5f-b03b-c3e8-a2557d67d509",
+  "revisionNueva": "814cf6bc-d970-c1da-fe20-2faa4aef2d06",
+  "decision": "Orden de la dirección del 10/12/2026 (actualización diaria del catálogo, sobre la 2026-12-09.3 publicada), en una sola entrega. Lo de cada día: se releen hoy en su fuente las fichas que cubre el vigía de las 09:31 UTC. Las siete de Spiko pasan al valor liquidativo del 09/12 (Letras del Tesoro euro 2,42 → 2,41 %, dólar 3,71 → 3,72 % y libra 3,60 → 3,65 %; Smart Cash euro, dólar, libra y franco suizo conservan su tipo); las once de reventa de Brickwise se rehacen con el libro de órdenes de hoy (cambian Drautalresidenz, Pottendorfer Straße, Greenpoint y la mejor compra de Schwarzer Weg y Randhartingergasse); Boss Info y Switzerlend no cambian de cifras. mTBILL no se toca (midas.app y su documentación responden 403 a una lectura normal; vale hasta el 16/12), ni Aktionariat (se dejó leer, pero trae dos operaciones nuevas y datos que hoy no se pudieron volver a comprobar; vale hasta el 16/12 y queda para el ciclo siguiente), ni Liqi, ni NORVAULT Bacon Series 001, que vale hasta su cierre del 11/12 y se retira el 12/12. Cartagena 16 queda idéntica y la primera; Hausera, idéntica. Del documento de la dirección del 10/12: entra una oferta, Superstate APRIME (principales, Crédito privado; solo «qualified purchasers», desde 100.000 USD; sin rentabilidad publicada y con «disponible desde España» sin afirmar), y entran cuatro plataformas en el radar: GORO y GOIDR (Indonesia; sandbox de la OJK superado, que no es una licencia: licencia «no verificable» y alerta de sandbox), BOOSTRY (ibet for Fin, Japón; infraestructura para entidades) y KAIO (fondos tokenizados solo para acreditados e institucionales; ticket «Alto» y licencia «no verificable», porque la que inscribe la MAS es la del gestor). Cashlink y Tangany pasan a licencia confirmada por el regulador con la base de datos de la BaFin leída hoy. Lena Buró, los seis fondos de Pruv y GORO como oferta no entran (vigilancia); Nomura, Touchstone y FINEXITY no cambian. Al entrar plataformas y fuentes, el radar entero se comprobó hoy (275 fuentes de 275) y el lote lleva la fecha de hoy. Los textos base (aval y nota) de Cashlink, Tangany y Superstate van aparte, en la migración 48.",
+  "archivos": {
+    "altas.json": "f0f6440a26f23b9c876c146340b8873bedbf87a8223ec40ad3e8e36b963b5a07",
+    "cambios-radar.json": "1d3c9c3685b4bd78f580cb80df78a092d57c35db14681fd1e642305e9266b8bc",
+    "radar-contraste-2026-12-10.json": "aad8776309faca2adba8c147ef818f1f239d33f39bdc9da6b29d0738df5e2ea1",
+    "fuentes/lecturas-altas.json": "72954d3ec9db57c5e7f45e8df956aa447c5f83c41a23d235e0d929f3607e91ac",
+    "fuentes/lecturas-completo.json": "6b422be8a7250eca84a31a5c51fcdcc4ecdc6f5b26be9ea81bb25efda3f6f5a0",
+    "fuentes/lecturas-curl.json": "8a30481e5bdb83b9348f2f899ef03a62e5eef9eab01a56a1b37117022e367651",
+    "fuentes/lecturas-pdf-curl.json": "16de250cd44f64fde3d3ef0abd94d15a0aa9a73e805a92c3a32cc10622f1c2d7",
+    "fuentes/lecturas-pdf-texto.json": "22bcee002cd2bc83cd950004e6333c20b2a4b35d887b05f10a737c2b7b46caaf",
+    "fuentes/lecturas-radar-2026-12-10.json": "2281af3df2cd5539009b4deb9ce853031b2e0891a81819aefdeeec42dd849d4d",
+    "fuentes/lecturas-releidas-brickwise-app.json": "4022afb72fb01ef49d670073ac1d649df553b58493604392c7466a7525adcf18",
+    "fuentes/lecturas-releidas-brickwise.json": "84eae719f32b3226c9acc7affab826337dc23b2cdf4dc6d1c76ee4fa92f6720c",
+    "fuentes/lecturas-releidas-cnmv-isin.json": "58af3d2d62ad3994d3f774cfaddd73442960a95a326fd9d9ddad781d4c6b0fc1",
+    "fuentes/lecturas-releidas-midas.json": "e7ef2efd7edd32adc186e7044216f78bcde76ad8bda042dd01ff649db057e79b",
+    "fuentes/lecturas-releidas-spikoa.json": "3155ec17b573dcf0da7899711a0aa59d1020e3115a985b8782fc9d542e4ccf2f",
+    "fuentes/lecturas-releidas-spikob.json": "0d1e2e5e9eee832feff658528efe26e2d8a8c8f247883d924f0173e393f76147",
+    "fuentes/lecturas-releidas-suiza.json": "c9d9e06ec89e8632cfa4055df5fa0109b6588847906b4d4dc58bb2031f02c6cb",
+    "fuentes/lecturas-vigia.json": "f2aa883353e0390b8f1626ac0e7df35a22f73a62bc7014c4650e6d31b41e7bb8"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "goro",
+      "goidr",
+      "boostry",
+      "kaio"
+    ],
+    "ofertas": [
+      "superstate-aprime"
+    ]
+  },
+  "actualizaciones": [
+    "vivienda-pluddemanngasse-101-graz",
+    "vivienda-sonnleithnergasse-2-viena",
+    "local-de-estanco-klagenfurt",
+    "vivienda-stallhofstra-e-28-gratwein",
+    "vivienda-schwarzer-weg-18-graz",
+    "drautalresidenz-paternion",
+    "randhartingergasse-9-viena",
+    "apartamento-vacacional-hinterstoder-50",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+    "fotovoltaica-greenpoint",
+    "fotovoltaica-cohotel",
+    "spiko-smart-cash-dolar",
+    "spiko-smart-cash-libra",
+    "spiko-smart-cash-franco-suizo",
+    "spiko-letras-del-tesoro-libra",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-smart-cash-euro",
+    "boss-info",
+    "switzerlend"
+  ],
+  "notas": {
+    "vivienda-pluddemanngasse-101-graz": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "vivienda-sonnleithnergasse-2-viena": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "local-de-estanco-klagenfurt": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "vivienda-stallhofstra-e-28-gratwein": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "vivienda-schwarzer-weg-18-graz": "Releída hoy; mínimo de la tarjeta: 71,90 € → 68 €; venta más barata: 71,90 € por participación (1 a ese precio, orden del 18/09/2026) → 68,00 € por participación (1 a ese precio, orden del 10/12/2026); orden de venta de menor importe: 1 participación a 71,90 € (72,98 € con el 1,5 %) → 1 participación a 68,00 € (69,02 € con el 1,5 %); participaciones en venta: 287 → 288; mejor oferta de compra: 62,00 € (1 participación, orden del 17/11/2026) → 35,00 € (1 participación, orden del 01/07/2026)",
+    "drautalresidenz-paternion": "Releída hoy; mínimo de la tarjeta: 70 € → 75 €; venta más barata: 70,00 € por participación (1 a ese precio, orden del 17/11/2026) → 75,00 € por participación (5 a ese precio, orden del 28/04/2026); orden de venta de menor importe: 1 participación a 70,00 € (71,05 € con el 1,5 %) → 1 participación a 90,00 € (91,35 € con el 1,5 %); participaciones en venta: 147 → 146; mejor oferta de compra: 60,00 € (1 participación, orden del 27/11/2026) → 63,00 € (1 participación, orden del 10/12/2026)",
+    "randhartingergasse-9-viena": "Releída hoy; mínimo de la tarjeta: 78 € → 75 €; venta más barata: 78,00 € por participación (20 a ese precio, orden del 29/06/2026) → 75,00 € por participación (1 a ese precio, orden del 10/12/2026); orden de venta de menor importe: 1 participación a 90,00 € (91,35 € con el 1,5 %) → 1 participación a 75,00 € (76,13 € con el 1,5 %); participaciones en venta: 187 → 188; mejor oferta de compra: 65,00 € (1 participación, orden del 02/12/2026) → 41,50 € (10 participaciones, orden del 16/11/2026)",
+    "apartamento-vacacional-hinterstoder-50": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt": "Releída hoy; mínimo de la tarjeta: 82 € → 73 €; venta más barata: 82,00 € por participación (1 a ese precio, orden del 01/12/2026) → 73,00 € por participación (1 a ese precio, orden del 10/12/2026); orden de venta de menor importe: 1 participación a 82,00 € (83,23 € con el 1,5 %) → 1 participación a 73,00 € (74,10 € con el 1,5 %); participaciones en venta: 96 → 99; mejor oferta de compra: 65,00 € (1 participación, orden del 07/12/2026) → 19,00 € (3 participaciones, orden del 06/11/2025)",
+    "fotovoltaica-greenpoint": "Releída hoy; mínimo de la tarjeta: 102 € → 99 €; venta más barata: 102,00 € por participación (6 a ese precio, en 2 órdenes de 5, 1) → 99,00 € por participación (1 a ese precio, orden del 10/12/2026); orden de venta de menor importe: 1 participación a 102,00 € (103,53 € con el 1,5 %) → 1 participación a 99,00 € (100,49 € con el 1,5 %); participaciones en venta: 345 → 346",
+    "fotovoltaica-cohotel": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "spiko-smart-cash-dolar": "Tipo neto sin cambios (4,37 %), con el valor liquidativo del 08/12 (1,030921 $) → 09/12/2026 (1,031041 $), API pública de Spiko.",
+    "spiko-smart-cash-libra": "Tipo neto sin cambios (4,44 %), con el valor liquidativo del 08/12 (1,030906 £) → 09/12/2026 (1,031029 £), API pública de Spiko.",
+    "spiko-smart-cash-franco-suizo": "Tipo neto sin cambios (0,24 %), con el valor liquidativo del 08/12 (1,000484 CHF) → 09/12/2026 (1,00049 CHF), API pública de Spiko.",
+    "spiko-letras-del-tesoro-libra": "Rentabilidad a 30 días en libras 3,60 % → 3,65 %, con el valor liquidativo del 02/12 (1,0379 £) → 09/12/2026 (1,0386 £); patrimonio 9.505.623 → 9.537.629 GBP. Página de datos de Spiko (data.spiko.io/uktbl) y API pública.",
+    "spiko-letras-del-tesoro-euro": "Rentabilidad a 31 días 2,42 % → 2,41 %, con el valor liquidativo del 08/12 (1,064621 €) → 09/12/2026 (1,064699 €), API pública de Spiko.",
+    "spiko-letras-del-tesoro-dolar": "Rentabilidad a 31 días en dólares 3,71 % → 3,72 %, con el valor liquidativo del 08/12 (1,105649 $) → 09/12/2026 (1,105769 $), API pública de Spiko.",
+    "spiko-smart-cash-euro": "Rendimiento neto sin cambios (2,84 %), con el valor liquidativo del 08/12 → 09/12/2026 (1,019214 €), API pública de Spiko.",
+    "boss-info": "Releída hoy; mismas cifras que ayer: precio del emisor 8,50 CHF, venta más barata 8,40 ZCHF (103 acciones), mejor compra 7,00 ZCHF, última operación 7,30 ZCHF (1.000 acciones, 07/12/2026) y 154 accionistas.",
+    "switzerlend": "Releída hoy; mismas cifras que ayer: precio del emisor 68,01 CHF, venta más barata 60,00 ZCHF (5 acciones), mejor compra 50,00 ZCHF (5 acciones) y 286 accionistas."
+  },
+  "descartes": {
+    "mtbill": "El vigía (oráculo en cadena) da 3,75 % hasta el 09/12/2026 y 1,0811 USD, pero su web (midas.app/mtbill) y su documentación (docs.midas.app/resources/legal-product-documentation/mtbill) responden 403 a una lectura normal (leer.mjs, 09:38 UTC): no se dejan leer como visitante y no se re-fecha. Conserva su comprobación del 26/11 (vale hasta el 16/12/2026).",
+    "aktionariat": "Se dejó leer hoy (portal, compra, operaciones y condiciones: 200 con leer.mjs, 09:37–09:41 UTC), pero no se re-fecha en esta entrega. Su página de operaciones enseña dos ventas entre accionistas que la ficha del 27/11 no recoge (30/11/2026, 11 acciones a 6,20 ZCHF; 06/12/2026, 2 a 6,20 ZCHF; el libro sigue en 5,01 / 6,20 y el precio del emisor en 7,25 CHF). Ponerla al día pide rehacer a mano un aviso y varias referencias, y tres de sus datos no se pueden volver a comprobar con una lectura normal (la búsqueda en el registro de FINMA, la comisión del 1,9 % de la pestaña de venta y la API de ajustes, que hoy dio 403 a curl). Conserva su comprobación del 27/11 (vale hasta el 16/12/2026); queda propuesta para el ciclo siguiente.",
+    "norvault-bacon-series-001": "No se toca: vale hasta su cierre del 11/12/2026 (según el emisor) y se retira el 12/12. No se re-fecha más allá de su cierre.",
+    "liqi-creditos-empresas": "No se toca: su fuente primaria (tokens.liqi.com.br) respondía 403 el 09/12; conserva su comprobación (vale hasta el 16/12/2026).",
+    "lena-buro": "Vigilancia. No identifica a la sociedad que vende, no enseña precio ni unidades a la venta sin cuenta, el mínimo no cuadra entre páginas (500, 400, 372 y 357 USD), una ficha dice «renta garantizada» y sus condiciones lo niegan, y hoy no hay reventa. Sin fuente de supervisor (la CNV de Argentina no se pudo consultar).",
+    "pruv-seis-fondos": "Vigilancia. Pruv no publica desde qué países se puede invertir; sus condiciones la reservan a inversores acreditados, institucionales o expertos según la OJK; las condiciones de cada producto solo se ven con cuenta, y dos de los seis fondos están llenos o casi.",
+    "goro-oferta": "No entra como oferta: todo lo que enseña su mercado sin cuenta figura como agotado. GORO entra como plataforma del radar.",
+    "kenedix-flat-kodaira": "No está en el catálogo y cerraba el 09/12/2026: nada que hacer.",
+    "mufg-tokyo-garden-terrace-kioicho": "No está en el catálogo (retirada el 08/12/2026) y ya está emitida: nada que hacer."
+  },
+  "retiradas": [],
+  "cierres": {},
+  "cambiosRadar": [
+    "bitwise-onchain",
+    "chinaamc-hk",
+    "nexbridge",
+    "panthertrade",
+    "plume",
+    "cashlink",
+    "tangany"
+  ],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": true,
+  "lecturasNoValidas": [
+    {
+      "id": "inv-o-cnv-argentina-alertas",
+      "url": "https://www.argentina.gob.ar/cnv/proteccion-al-inversor/alertas-al-inversor",
+      "http": 404,
+      "nota": "respuesta pública leída con curl (agente por defecto, sin sesión); la copia es su texto, sin etiquetas; cuerpo no guardado"
+    },
+    {
+      "id": "inv-p-boostry-empresa",
+      "url": "https://boostry.co.jp/company",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: HTTP 404; los datos de la sociedad están en la portada (boostry-web); copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "inv-p-kaio-fondos",
+      "url": "https://www.kaio.xyz/funds",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión. NO VÁLIDA: HTTP 404; los fondos están en la portada (kaio-web); copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "inv-p-tacct-web",
+      "url": "https://tacct.de/",
+      "http": 502,
+      "nota": "texto visible con Chromium, sin sesión. NO SE PUDO LEER: HTTP 502 («upstream request failed»); no se insiste; copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "inv-p-tradevest-de",
+      "url": "https://www.tradevest.de/",
+      "http": 0,
+      "nota": "error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.tradevest.de/. NO SE PUDO LEER: sin respuesta (error de conexión); no se insiste; copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "inv-p-tradevest-web",
+      "url": "https://tradevest.ai/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión. BLOQUEO: HTTP 403 de CloudFront («Request blocked»); no se elude ni se insiste; copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "boss-api-orderbook",
+      "url": "https://shares.bossinfo.com/api/secondarymarkets/getOrderBook",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "boss-api-trades-40",
+      "url": "https://shares.bossinfo.com/api/secondarymarkets/getTrades",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "boss-api-settings",
+      "url": "https://shares.bossinfo.com/api/brokerbotsettings?ticker=BOSS",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "lend-api-orderbook",
+      "url": "https://shares.lend.ch/api/secondarymarkets/getOrderBook",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "lend-api-trades-40",
+      "url": "https://shares.lend.ch/api/secondarymarkets/getTrades",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "lend-api-settings",
+      "url": "https://shares.lend.ch/api/brokerbotsettings?ticker=LENDS",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "akt-api-trades-40",
+      "url": "https://shares.aktionariat.com/api/secondarymarkets/getTrades",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "akt-api-settings",
+      "url": "https://shares.aktionariat.com/api/brokerbotsettings?ticker=DAKS",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "cnmv-busqueda-isin-chf",
+      "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LG6&lang=es",
+      "http": 400,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "cnmv-busqueda-isin-gbp",
+      "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LF8&lang=es",
+      "http": 400,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "cnmv-busqueda-isin-usd",
+      "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LE1&lang=es",
+      "http": 400,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "midas-docs-mtbill",
+      "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "midas-mtbill",
+      "url": "https://midas.app/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 38,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-10T09:31:18Z – 2026-12-10T09:31:22Z"
+}

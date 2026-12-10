@@ -1,0 +1,123 @@
+{
+ "nota": "Portadas de las cuatro plataformas nuevas del radar del 10/12/2026 (GORO, GOIDR, BOOSTRY y KAIO): realistas, generadas con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes; 1024×1024, sin texto), como las de DBS y NORVAULT del 09/12. El maestro está en rwadar-editorial-source/<maestro>; el «retoque» son polígonos desenfocados en píxeles de la toma, anotados con su motivo.",
+ "portadas": [
+  {
+   "empresa": "GORO",
+   "maestro": "goro.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Dos casas bajas de paredes blancas y tejado de paja junto a un arrozal en Bali, con palmeras detrás, al amanecer, por el mercado indonesio de villas y viviendas en token; no es ninguna de sus villas.",
+   "paginaReferencia": "https://goro.id/",
+   "foto": {
+    "semilla": 1621,
+    "prompt": "tile-roofed Balinese villas with gardens beside green rice paddies at sunrise, palm trees, plain walls, no signs, no people"
+   }
+  },
+  {
+   "empresa": "GOIDR",
+   "maestro": "goidr.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Pepitas de oro sin marcas sobre una bandeja oscura dentro de un cajón de caja fuerte, por el token indonesio respaldado por oro guardado; no es el oro de la plataforma ni su cámara.",
+   "paginaReferencia": "https://goidr.co.id/",
+   "foto": {
+    "semilla": 1622,
+    "prompt": "a few small natural gold nuggets on a black velvet tray inside an open steel safe deposit drawer, close-up, unmarked, no engraving",
+    "retoque": {
+     "difuminar": [
+      {
+       "puntos": [
+        [
+         650,
+         998
+        ],
+        [
+         925,
+         998
+        ],
+        [
+         925,
+         1023
+        ],
+        [
+         650,
+         1023
+        ]
+       ],
+       "radio": 10,
+       "motivo": "una plaquita oscura en el frente del cajón de abajo, para que no parezca una etiqueta con letras"
+      },
+      {
+       "puntos": [
+        [
+         920,
+         836
+        ],
+        [
+         1023,
+         836
+        ],
+        [
+         1023,
+         868
+        ],
+        [
+         920,
+         868
+        ]
+       ],
+       "radio": 8,
+       "motivo": "unos arañazos en el borde del cajón que podían parecer letras"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "empresa": "BOOSTRY",
+   "maestro": "boostry.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Una avenida arbolada entre torres de oficinas en el distrito financiero de Tokio, en una mañana despejada, por la infraestructura japonesa de valores en token que usan bancos y casas de valores; no es su sede.",
+   "paginaReferencia": "https://boostry.co.jp/",
+   "foto": {
+    "semilla": 1613,
+    "prompt": "the Marunouchi and Otemachi business district in Tokyo on a clear morning, modern office towers along a wide tree-lined avenue, plain glass and stone facades, no signs, no people",
+    "retoque": {
+     "difuminar": [
+      {
+       "puntos": [
+        [
+         196,
+         692
+        ],
+        [
+         222,
+         692
+        ],
+        [
+         222,
+         724
+        ],
+        [
+         196,
+         724
+        ]
+       ],
+       "radio": 8,
+       "motivo": "una señal pequeña de color en la acera, para que no parezca un rótulo"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "empresa": "KAIO",
+   "maestro": "kaio.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Torres de oficinas de cristal sobre el agua en calma al atardecer, como el distrito financiero de Abu Dabi, por la plataforma de fondos institucionales en token; no es su sede.",
+   "paginaReferencia": "https://www.kaio.xyz/",
+   "foto": {
+    "semilla": 1614,
+    "prompt": "the financial district on Al Maryah Island in Abu Dhabi seen across calm water at sunset, modern glass office towers with plain facades, no signs, no people"
+   }
+  }
+ ]
+}

@@ -1,0 +1,324 @@
+Masih dalam pengembangan. Sebagian angka belum lengkap dan masih diperiksa. Ada masukan? Sampaikan di halaman Kontak.
+ASET
+DIGITAL
+TERBARU
+Indonesian
+Beranda
+Monitor Aset Baru
+INTELIJEN PASAR
+Penerbit
+Platform
+Kustodian
+Pengelola Aset
+Exchange (PAKD)
+Jaringan
+KELAS ASET
+Stablecoin
+Pasar Uang
+Syariah
+Surat Utang Negara
+Kredit Privat
+Komoditas
+Properti
+DATA & API
+Ledger
+Metodologi
+FEEDBACK
+Kontak
+Masuk
+Cara data dibaca
+→
+Beranda
+/
+Penerbit
+/
+GORO
+
+Data per 9 Desember 2026 pukul 23.59 WIB
+
+PT Teknologi Gotong Royong (GORO)
+Platform dan Penerbit
+OJK
+Lulus Sandbox
+Marketcap
+Rp130,86 M
+0,00%
+30 hari
+Jumlah Investor
+60.029
+▼ 0,52%
+30 hari
+Jumlah Transfer
+25.349
+30 hari
+Marketcap
+MAX
+.csv
+Rp130,86 M
+mulai beredar 20 Des 2024
+9 Desember 2026
+GORO 22
+GORO 21
+GORO 24
+GORO 27
+GORO 19
+‹
+1/5
+›
+ASET
+DIGITAL
+2
+19
+1
+1
+1
+1
+1
+1
+1
+1
+Mar 25
+Jul 25
+Nov 25
+Mar 26
+Aug 26
+Dec 26
+Rp0
+Rp4 M
+Rp8 M
+Rp12 M
+Rp16 M
+Ringkasan Bulanan
+Metrik
+	Jul 26	Agu 26	Sep 26	Okt 26	Nov 26	s.d. 9 Des
+Marketcap	Rp130,86 M	Rp130,86 M	Rp130,86 M	Rp130,86 M	Rp130,86 M	Rp130,86 M
+Jumlah investor	61.854	61.330	60.999	60.429	60.073	60.029
+Jumlah transfer	32.086	31.066	26.440	20.757	24.238	7.052
+Aset (27)
+Aset
+▼
+	Kelas Aset
+▼
+	Marketcap
+▼
+	30 Hari
+▼
+	Jumlah Investor
+▼
+
+
+GORO Properti 27
+GORO 27
+	
+Properti
+	
+Rp14,75
+M
+	0,00%
+	
+7.109
+
+
+GORO Properti 22
+GORO 22
+	
+Properti
+	
+Rp14,35
+M
+	0,00%
+	
+11.027
+
+
+GORO Properti 24
+GORO 24
+	
+Properti
+	
+Rp14,32
+M
+	0,00%
+	
+4.188
+
+
+GORO Properti 21
+GORO 21
+	
+Properti
+	
+Rp12,13
+M
+	0,00%
+	
+12.758
+
+
+GORO Properti 19
+GORO 19
+	
+Properti
+	
+Rp7,41
+M
+	0,00%
+	
+8.545
+
+
+GORO Properti 15
+GORO 15
+	
+Properti
+	
+Rp7,07
+M
+	0,00%
+	
+10.882
+
+
+GORO Properti 9
+GORO 9
+	
+Properti
+	
+Rp6,92
+M
+	0,00%
+	
+8.876
+
+
+GORO Properti 11
+GORO 11
+	
+Properti
+	
+Rp6,49
+M
+	0,00%
+	
+8.219
+
+
+GORO Properti 18
+GORO 18
+	
+Properti
+	
+Rp6,42
+M
+	0,00%
+	
+9.256
+
+
+GORO Properti 13
+GORO 13
+	
+Properti
+	
+Rp6,26
+M
+	0,00%
+	
+5.957
+Menampilkan 1–10 dari 27 aset
+Per halaman
+10
+«
+‹
+1 / 3
+›
+»
+Lisensi
+OJK
+Lulus Sandbox
+S-527/IK.01/2025
+Lulus, 5 November 2025
+S-528/IK.01/2025
+Lulus, 5 November 2025
+S-548/IK.01/2024
+Masuk, 7 November 2024
+S-549/IK.01/2024
+Masuk, 7 November 2024
+
+Model bisnis menurut OJK: Platform Perdagangan - Tokenisasi Manfaat Kepemilikan Properti
+
+Dokumen resmi
+Pemberitaan
+Pemberitaan
+Pemberitaan
+
+Dasar Peran Platform
+
+GORO membangun dan menjalankan sendiri kontrak token untuk asetnya.
+
+Daftar Peserta Sandbox OJK: PT Teknologi Gotong Royong, model bisnis Platform Perdagangan
+Kontrak GORO di Polygon, 0x4EF208Aa309D66444792ae7BF964B9904C7F2bFE
+Pergerakan
+Jendela
+	Marketcap	Investor	Terendah	Tertinggi
+30 hari	
+tetap
+0,00%	
+turun
+0,52%	Rp130,86 M	Rp130,86 M
+90 hari	
+tetap
+0,00%	
+turun
+2,05%	Rp130,39 M	Rp130,98 M
+180 hari	
+tetap
+0,00%	
+turun
+1,78%	Rp130,39 M	Rp130,98 M
+Sejak awal	
+naik
+76,63%	—	Rp74,09 M	Rp130,98 M
+Informasi Penerbit
+Badan hukum
+PT Properti Gotong Royong
+PT Teknologi Gotong Royong
+Situs
+goro.id
+Kelas aset
+Properti
+Jaringan
+Polygon PoS
+Linimasa
+7 Nov 2025
+GORO 27 mulai beredar
+1.474.515 token pada snapshot pertamanya
+5 Nov 2025
+Lulus Sandbox OJK
+S-527/IK.01/2025
+5 Nov 2025
+Lulus Sandbox OJK
+S-528/IK.01/2025
+17 Okt 2025
+GORO 26 mulai beredar
+29.400 token pada snapshot pertamanya
+3 Okt 2025
+GORO 25 mulai beredar
+30.975 token pada snapshot pertamanya
+25 Jul 2025
+GORO 24 mulai beredar
+1.432.200 token pada snapshot pertamanya
+Tampilkan 26 tonggak lain
+ASET
+DIGITAL
+
+Terminal data real world asset Indonesia. Data di situs ini hanya untuk informasi dan tidak dimaksudkan sebagai nasihat investasi.
+
+Syarat Layanan
+Kebijakan Privasi
+Metodologi
+Kontak
+
+© 2026 IDN Financials. Hak cipta dilindungi undang-undang.
+
+Rp0

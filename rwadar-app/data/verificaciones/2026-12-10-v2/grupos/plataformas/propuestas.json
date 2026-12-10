@@ -1,0 +1,847 @@
+{
+ "fecha": "2026-12-10",
+ "grupo": "plataformas",
+ "altas": [
+  {
+   "slug": "goro",
+   "nombre": "GORO",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "asia-pacifico",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://goro.id/",
+    "aval": "La OJK de Indonesia dice en sus comunicados que PT Teknologi Gotong Royong (GORO) superó su sandbox el 05/11/2025 con un modelo de tokenización de los beneficios de ser dueño de un inmueble, y que puede pedir el registro ante la OJK. Superar un sandbox no es una licencia: no hemos podido comprobar si ya está registrada.",
+    "nota": "Plataforma de Indonesia que vende tokens de 10.000 rupias ligados a villas y viviendas en alquiler (Bali, Yakarta y Depok). Las doce fichas de la primera página de su mercado figuran hoy como agotadas."
+   },
+   "avalEn": "Indonesia’s OJK says in its press releases that PT Teknologi Gotong Royong (GORO) passed its sandbox on 05/11/2025 with a model that tokenises the benefits of owning a property, and that it may apply for registration with the OJK. Passing a sandbox is not a licence: we have not been able to check whether it is already registered.",
+   "notaEn": "Indonesian platform that sells tokens of 10,000 rupiah linked to rental villas and homes (Bali, Jakarta and Depok). The twelve listings on the first page of its marketplace show as sold out today.",
+   "fuentes": [
+    {
+     "id": "goro-web",
+     "tipo": "empresa",
+     "titulo": "GORO · Portada",
+     "url": "https://goro.id/",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "goro-mercado",
+     "tipo": "empresa",
+     "titulo": "GORO · Marketplace",
+     "url": "https://goro.id/en/marketplace",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "goro-nosotros",
+     "tipo": "empresa",
+     "titulo": "GORO · About us (quién opera la web)",
+     "url": "https://goro.id/en/about-us",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "ojk-ptijk-2026",
+     "tipo": "regulador",
+     "titulo": "OJK · Comunicado SP 29 del 05/02/2026, reunión anual del sector financiero 2026 (apartado del sandbox, datos a enero de 2026)",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Pertemuan-Tahunan-Industri-Jasa-Keuangan-2026.aspx",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "ojk-rdkb-marzo-2026",
+     "tipo": "regulador",
+     "titulo": "OJK · Comunicado SP 65 del 06/04/2026, reunión mensual de marzo de 2026 (apartado del sandbox, datos al 31/03/2026)",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Maret-2026.aspx",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    }
+   ],
+   "comprobaciones": {
+    "goro-web": [
+     "GORO have graduated from the Indonesian Financial Services Authority.s \\(OJK\\) Sandbox based on OJK Letter no\\. S-527/IK\\.01/2025 and S-528/IK\\.01/2025",
+     "Start investing from IDR10,000",
+     "1 token = IDR 10,000"
+    ],
+    "goro-mercado": [
+     "Property List",
+     "Sold Out"
+    ],
+    "goro-nosotros": [
+     "GORO\\.id is a website operated by PT Teknologi Gotong Royong",
+     "Any purchases will be converted into Indonesian Rupiah \\(IDR\\)"
+    ],
+    "ojk-ptijk-2026": [
+     "PT Teknologi Gotong Royong \\(GORO\\) – dinyatakan .Lulus. pada tanggal 5 November 2025 dengan model bisnis tokenisasi manfaat kepemilikan properti",
+     "dapat melakukan pendaftaran kepada OJK"
+    ],
+    "ojk-rdkb-marzo-2026": [
+     "PT Teknologi Gotong Royong bertindak sebagai platform perdagangan AKD yang memperdagangkan token GORO",
+     "PT Properti Gotong Royong bertindak sebagai pemilik dan kustodian atas aset properti"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web enseña hoy un mercado de villas y viviendas en alquiler tokenizadas (Bali, Yakarta y Depok), con tokens de 10.000 rupias; las doce fichas de la primera página figuran como agotadas.",
+     "fuentes": [
+      "goro-web",
+      "goro-mercado"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "La OJK confirma que PT Teknologi Gotong Royong superó el sandbox el 05/11/2025 como plataforma que negocia los tokens GORO (y PT Properti Gotong Royong, como dueña y custodia de los inmuebles) y que puede pedir el registro. Eso no es una licencia y no hemos podido comprobar si ya está registrada.",
+     "fuentes": [
+      "ojk-ptijk-2026",
+      "ojk-rdkb-marzo-2026",
+      "goro-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Se entra con registro en su web o su app y las compras se hacen en rupias indonesias; en lo leído no publica qué países admite.",
+     "fuentes": [
+      "goro-web",
+      "goro-nosotros"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "sandbox",
+      "detalle": "Superar el sandbox de la OJK no es tener una licencia: la OJK dice que puede pedir el registro, no que ya lo tenga.",
+      "fuentes": [
+       "ojk-ptijk-2026",
+       "ojk-rdkb-marzo-2026"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Plataforma de Indonesia. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "fuentes": [
+       "goro-nosotros"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web enseña hoy un mercado de villas y viviendas en alquiler tokenizadas (Bali, Yakarta y Depok), con tokens de 10.000 rupias; las doce fichas de la primera página figuran como agotadas.": "Its website today shows a marketplace of tokenised rental villas and homes (Bali, Jakarta and Depok), with tokens of 10,000 rupiah; the twelve listings on the first page show as sold out.",
+    "La OJK confirma que PT Teknologi Gotong Royong superó el sandbox el 05/11/2025 como plataforma que negocia los tokens GORO (y PT Properti Gotong Royong, como dueña y custodia de los inmuebles) y que puede pedir el registro. Eso no es una licencia y no hemos podido comprobar si ya está registrada.": "The OJK confirms that PT Teknologi Gotong Royong passed the sandbox on 05/11/2025 as the platform that trades GORO tokens (and PT Properti Gotong Royong, as owner and custodian of the properties) and that it may apply for registration. That is not a licence and we have not been able to check whether it is already registered.",
+    "Se entra con registro en su web o su app y las compras se hacen en rupias indonesias; en lo leído no publica qué países admite.": "You join by registering on its website or app and purchases are made in Indonesian rupiah; what we read does not say which countries it accepts.",
+    "Superar el sandbox de la OJK no es tener una licencia: la OJK dice que puede pedir el registro, no que ya lo tenga.": "Passing the OJK sandbox is not the same as holding a licence: the OJK says it may apply for registration, not that it already has it.",
+    "Plataforma de Indonesia. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.": "Indonesian platform. It has no European prospectus or KID and the CNMV does not supervise it: what it offers is governed by the law of its country."
+   }
+  },
+  {
+   "slug": "goidr",
+   "nombre": "GOIDR (Blocktogo)",
+   "publica": {
+    "categoria_slug": "materias-primas",
+    "region_slug": "asia-pacifico",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "Polygon",
+    "web": "https://goidr.co.id/",
+    "aval": "La OJK de Indonesia dice en sus comunicados que PT Indonesia Blockchain Persada (Blocktogo) superó su sandbox el 08/08/2025 con la tokenización de oro Gold Indonesia Republic (GIDR, que desde julio de 2026 se llama GOIDR), y que puede pedir el registro ante la OJK. Superar un sandbox no es una licencia: no hemos podido comprobar si ya está registrada.",
+    "nota": "Token de oro de Indonesia creado por la empresa de blockchain Blocktogo. Según su web, cada GOIDR representa un gramo de oro de la marca Galeri24 guardado en Pegadaian, y se compra en las casas de cambio indonesias Gudang Kripto e Indodax."
+   },
+   "avalEn": "Indonesia’s OJK says in its press releases that PT Indonesia Blockchain Persada (Blocktogo) passed its sandbox on 08/08/2025 with the gold tokenisation Gold Indonesia Republic (GIDR, renamed GOIDR in July 2026), and that it may apply for registration with the OJK. Passing a sandbox is not a licence: we have not been able to check whether it is already registered.",
+   "notaEn": "Indonesian gold token created by the blockchain company Blocktogo. According to its website, each GOIDR represents one gram of Galeri24-brand gold held at Pegadaian, and it is bought on the Indonesian exchanges Gudang Kripto and Indodax.",
+   "fuentes": [
+    {
+     "id": "goidr-preguntas",
+     "tipo": "empresa",
+     "titulo": "GOIDR · Preguntas frecuentes",
+     "url": "https://goidr.co.id/faq",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "goidr-sobre",
+     "tipo": "empresa",
+     "titulo": "GOIDR · Tentang GOIDR (sobre el token)",
+     "url": "https://goidr.co.id/about",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "goidr-cambio-nombre",
+     "tipo": "empresa",
+     "titulo": "GOIDR · Anuncio del cambio de nombre de GIDR a GOIDR (22/07/2026)",
+     "url": "https://goidr.co.id/rebranding-gidr-to-goidr",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "blocktogo-id",
+     "tipo": "empresa",
+     "titulo": "Blocktogo · Portada",
+     "url": "https://blocktogo.id/",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "ojk-ptijk-2026",
+     "tipo": "regulador",
+     "titulo": "OJK · Comunicado SP 29 del 05/02/2026, reunión anual del sector financiero 2026 (apartado del sandbox, datos a enero de 2026)",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Pertemuan-Tahunan-Industri-Jasa-Keuangan-2026.aspx",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "ojk-rdkb-marzo-2026",
+     "tipo": "regulador",
+     "titulo": "OJK · Comunicado SP 65 del 06/04/2026, reunión mensual de marzo de 2026 (apartado del sandbox, datos al 31/03/2026)",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Maret-2026.aspx",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    }
+   ],
+   "comprobaciones": {
+    "goidr-preguntas": [
+     "hasil kolaborasi antara Blocktogo dengan lembaga penyimpan emas",
+     "1 GOIDR merepresentasikan 1 gram emas",
+     "merk Galeri24 yang disimpan di Pegadaian",
+     "Anda dapat membeli GOIDR di Gudang Kripto dan Indodax",
+     "jaringan Polygon dengan standar ERC-20"
+    ],
+    "goidr-sobre": [
+     "Surat Keputusan OJK Nomor S-394/IK\\.01/2025 tertanggal 8 Agustus 2025"
+    ],
+    "goidr-cambio-nombre": [
+     "Pengumuman Perubahan Nama GIDR Menjadi GOIDR"
+    ],
+    "blocktogo-id": [
+     "BLOCKTOGO \\(PT\\. Indonesia Blockchain Persada\\) is an Indonesia-based Blockchain Solutions Company",
+     "Gold Indonesia Republic - GIDR"
+    ],
+    "ojk-ptijk-2026": [
+     "PT Indonesia Blockchain Persada \\(Blocktogo\\) – dinyatakan .Lulus. pada tanggal 8 Agustus 2025 dengan model bisnis tokenisasi emas",
+     "Gold Indonesia Republic \\(GIDR\\)"
+    ],
+    "ojk-rdkb-marzo-2026": [
+     "PT Indonesia Blockchain Persada \\(Blocktogo\\) – dinyatakan .Lulus. pada tanggal 8 Agustus 2025",
+     "dapat melakukan pendaftaran kepada OJK"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "La web del token publica hoy su precio en rupias y dice que GOIDR se compra en Gudang Kripto e Indodax; corre sobre Polygon (ERC-20). Blocktogo lo presenta en su web como su proyecto de tokenización.",
+     "fuentes": [
+      "goidr-preguntas",
+      "blocktogo-id"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "La OJK confirma que PT Indonesia Blockchain Persada (Blocktogo) superó el sandbox el 08/08/2025 con el producto Gold Indonesia Republic (GIDR) y que puede pedir el registro. Eso no es una licencia y no hemos podido comprobar si ya está registrada.",
+     "fuentes": [
+      "ojk-ptijk-2026",
+      "ojk-rdkb-marzo-2026",
+      "goidr-sobre"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Se compra en casas de cambio de criptoactivos de Indonesia (Gudang Kripto e Indodax); en lo leído no publica qué países admite.",
+     "fuentes": [
+      "goidr-preguntas"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "sandbox",
+      "detalle": "Superar el sandbox de la OJK no es tener una licencia: la OJK dice que puede pedir el registro, no que ya lo tenga.",
+      "fuentes": [
+       "ojk-ptijk-2026",
+       "ojk-rdkb-marzo-2026"
+      ]
+     },
+     {
+      "codigo": "oro_tokenizado",
+      "detalle": "Que esté respaldado por oro no significa que no tenga riesgo: su propia web avisa de que el precio en las casas de cambio puede moverse y de riesgos de la red, de la regulación y de las casas de cambio.",
+      "fuentes": [
+       "goidr-preguntas"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Token de Indonesia. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "fuentes": [
+       "goidr-preguntas"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "La web del token publica hoy su precio en rupias y dice que GOIDR se compra en Gudang Kripto e Indodax; corre sobre Polygon (ERC-20). Blocktogo lo presenta en su web como su proyecto de tokenización.": "The token’s website publishes its price in rupiah today and says GOIDR is bought on Gudang Kripto and Indodax; it runs on Polygon (ERC-20). Blocktogo presents it on its website as its tokenisation project.",
+    "La OJK confirma que PT Indonesia Blockchain Persada (Blocktogo) superó el sandbox el 08/08/2025 con el producto Gold Indonesia Republic (GIDR) y que puede pedir el registro. Eso no es una licencia y no hemos podido comprobar si ya está registrada.": "The OJK confirms that PT Indonesia Blockchain Persada (Blocktogo) passed the sandbox on 08/08/2025 with the product Gold Indonesia Republic (GIDR) and that it may apply for registration. That is not a licence and we have not been able to check whether it is already registered.",
+    "Se compra en casas de cambio de criptoactivos de Indonesia (Gudang Kripto e Indodax); en lo leído no publica qué países admite.": "It is bought on Indonesian crypto exchanges (Gudang Kripto and Indodax); what we read does not say which countries it accepts.",
+    "Superar el sandbox de la OJK no es tener una licencia: la OJK dice que puede pedir el registro, no que ya lo tenga.": "Passing the OJK sandbox is not the same as holding a licence: the OJK says it may apply for registration, not that it already has it.",
+    "Que esté respaldado por oro no significa que no tenga riesgo: su propia web avisa de que el precio en las casas de cambio puede moverse y de riesgos de la red, de la regulación y de las casas de cambio.": "Being backed by gold does not mean it carries no risk: its own website warns that the price on exchanges can move and of network, regulatory and exchange risks.",
+    "Token de Indonesia. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.": "Indonesian token. It has no European prospectus or KID and the CNMV does not supervise it: what it offers is governed by the law of its country."
+   }
+  },
+  {
+   "slug": "boostry",
+   "nombre": "BOOSTRY (ibet for Fin)",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "asia-pacifico",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "ibet for Fin",
+    "web": "https://boostry.co.jp/",
+    "aval": "BOOSTRY Co., Ltd. (Tokio, fundada el 02/09/2019) es, según su web, de Nomura Holdings (51 %), Nomura Research Institute (34 %), SBI Holdings (10 %) y Japan Exchange Group (5 %). Da la tecnología; su web no declara licencia financiera propia ni vende valores a particulares.",
+    "nota": "Empresa tecnológica japonesa que lleva la secretaría de ibet for Fin, la red de un consorcio de bancos y casas de valores para emitir y mover valores tokenizados (security tokens). Según BOOSTRY, por esa red se han emitido en oferta pública unos 157.000 millones de yenes hasta noviembre de 2026. En el consorcio están, entre otras, Nomura Securities y Tokai Tokyo Securities."
+   },
+   "avalEn": "BOOSTRY Co., Ltd. (Tokyo, founded on 02/09/2019) is, according to its website, owned by Nomura Holdings (51%), Nomura Research Institute (34%), SBI Holdings (10%) and Japan Exchange Group (5%). It provides the technology; its website declares no financial licence of its own and does not sell securities to individuals.",
+   "notaEn": "Japanese technology company that runs the secretariat of ibet for Fin, the network of a consortium of banks and securities firms for issuing and moving tokenised securities (security tokens). According to BOOSTRY, about 157 billion yen has been issued in public offerings on that network up to November 2026. The consortium includes, among others, Nomura Securities and Tokai Tokyo Securities.",
+   "fuentes": [
+    {
+     "id": "boostry-web",
+     "tipo": "empresa",
+     "titulo": "BOOSTRY · Portada (servicios y datos de la sociedad)",
+     "url": "https://boostry.co.jp/",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "ibet-for-fin",
+     "tipo": "empresa",
+     "titulo": "ibet for Fin · Consorcio (emisiones y miembros)",
+     "url": "https://www.ibet.jp/ibet-for-fin",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "ibet-web",
+     "tipo": "empresa",
+     "titulo": "ibet · Plataforma",
+     "url": "https://www.ibet.jp/",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    }
+   ],
+   "comprobaciones": {
+    "boostry-web": [
+     "株式会社BOOSTRY",
+     "野村ホールディングス 51%、野村総合研究所 34%、SBIホールディングス 10%、日本取引所グループ 5%",
+     "2019年9月2日",
+     "ISMS ISO/IEC27001 認証取得"
+    ],
+    "ibet-for-fin": [
+     "約1,570億円",
+     "2026年11月現在（BOOSTRY社調べ）",
+     "野村證券",
+     "東海東京証券",
+     "BOOSTRY（事務局）"
+    ],
+    "ibet-web": [
+     "ibet for Finコンソーシアムはブロックチェーン技術を用いて発行等が行われる有価証券",
+     "運営会社："
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web ofrece a bancos, fiduciarias y casas de valores programas para emitir, llevar y vender valores tokenizados, y cuenta unos 157.000 millones de yenes emitidos en oferta pública por la red ibet for Fin hasta noviembre de 2026 (cifra de BOOSTRY).",
+     "fuentes": [
+      "boostry-web",
+      "ibet-for-fin"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "BOOSTRY Co., Ltd. (Tokio) se presenta como empresa tecnológica: su web declara certificaciones de seguridad de la información y una notificación como operador de telecomunicaciones, no una licencia financiera propia.",
+     "fuentes": [
+      "boostry-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Trabaja con entidades financieras, que entran en el consorcio; no ofrece inversión a particulares.",
+     "fuentes": [
+      "ibet-for-fin",
+      "boostry-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "No vende a particulares: es la tecnología y la red sobre las que bancos y casas de valores emiten valores tokenizados en Japón.",
+      "fuentes": [
+       "boostry-web",
+       "ibet-for-fin"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web ofrece a bancos, fiduciarias y casas de valores programas para emitir, llevar y vender valores tokenizados, y cuenta unos 157.000 millones de yenes emitidos en oferta pública por la red ibet for Fin hasta noviembre de 2026 (cifra de BOOSTRY).": "Its website offers banks, trust banks and securities firms software to issue, keep and sell tokenised securities, and counts about 157 billion yen issued in public offerings on the ibet for Fin network up to November 2026 (BOOSTRY’s figure).",
+    "BOOSTRY Co., Ltd. (Tokio) se presenta como empresa tecnológica: su web declara certificaciones de seguridad de la información y una notificación como operador de telecomunicaciones, no una licencia financiera propia.": "BOOSTRY Co., Ltd. (Tokyo) presents itself as a technology company: its website declares information security certifications and a notification as a telecommunications operator, not a financial licence of its own.",
+    "Trabaja con entidades financieras, que entran en el consorcio; no ofrece inversión a particulares.": "It works with financial institutions, which join the consortium; it does not offer investment to individuals.",
+    "No vende a particulares: es la tecnología y la red sobre las que bancos y casas de valores emiten valores tokenizados en Japón.": "It does not sell to individuals: it is the technology and the network on which banks and securities firms issue tokenised securities in Japan."
+   }
+  },
+  {
+   "slug": "kaio",
+   "nombre": "KAIO",
+   "publica": {
+    "categoria_slug": "tesoro-y-fondos",
+    "region_slug": "global",
+    "actor": "Marketplace",
+    "acceso": "Acreditado",
+    "ticket": "Bajo",
+    "cadenas": "Varias",
+    "web": "https://www.kaio.xyz/",
+    "aval": "Según su web, el gestor de los fondos que enseña es Conduit Asset Management Pte. Ltd., que el directorio de la MAS (Singapur) inscribe con licencia de servicios de mercados de capitales para gestión de fondos. Esa licencia es del gestor: no hemos visto una licencia propia de KAIO, que dice estar establecida en ADGM (Abu Dabi).",
+    "nota": "Infraestructura para tokenizar fondos institucionales. Su web enseña cinco fondos tokenizados con los nombres de BlackRock, Hamilton Lane, Laser Digital, Brevan Howard y Mubadala Capital, solo para inversores acreditados o institucionales ya admitidos. El 08/12/2026 anunció que integrará su tecnología con la red ADI Chain; ese acceso queda pendiente de la integración y de aprobaciones."
+   },
+   "avalEn": "According to its website, the manager of the funds it shows is Conduit Asset Management Pte. Ltd., which the MAS directory (Singapore) lists as a capital markets services licensee for fund management. That licence belongs to the manager: we have not seen a licence held by KAIO itself, which says it is established in ADGM (Abu Dhabi).",
+   "notaEn": "Infrastructure for tokenising institutional funds. Its website shows five tokenised funds carrying the names of BlackRock, Hamilton Lane, Laser Digital, Brevan Howard and Mubadala Capital, only for accredited or institutional investors who have been onboarded. On 08/12/2026 it announced that it will integrate its technology with the ADI Chain network; that access remains subject to the integration and to approvals.",
+   "fuentes": [
+    {
+     "id": "kaio-web",
+     "tipo": "empresa",
+     "titulo": "KAIO · Portada (fondos y avisos legales)",
+     "url": "https://www.kaio.xyz/",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "kaio-acuerdo-adi",
+     "tipo": "empresa",
+     "titulo": "KAIO · Comunicado: acuerdo con ADI Foundation (08/12/2026)",
+     "url": "https://kaio.xyz/post/adi-foundation-and-kaio-partner-to-bring-rwas-onchain",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    },
+    {
+     "id": "mas-conduit",
+     "tipo": "regulador",
+     "titulo": "MAS · Financial Institutions Directory · Conduit Asset Management Pte. Ltd.",
+     "url": "https://eservices.mas.gov.sg/fid/institution/detail/218800-CONDUIT-ASSET-MANAGEMENT-PTE-LTD",
+     "primaria": true,
+     "consultadaEl": "2026-12-10"
+    }
+   ],
+   "comprobaciones": {
+    "kaio-web": [
+     "Any fund products referenced on this website are solely for access by onboarded Accredited Investors and/or Institutional Investors",
+     "Conduit Asset Management Pte\\. Ltd\\. \\(the .Manager.\\) is the investment manager for the above listed funds",
+     "Blackrock ICS US Dollar Liquidity Fund",
+     "By Hamilton Lane",
+     "By Mubadala Capital"
+    ],
+    "mas-conduit": [
+     "CONDUIT ASSET MANAGEMENT PTE\\. LTD\\.",
+     "Capital Markets Services Licensee",
+     "Fund Management"
+    ],
+    "kaio-acuerdo-adi": [
+     "December 8, 2026",
+     "KAIO Labs and ADI Foundation both\\s*established in Abu Dhabi Global Market \\(ADGM\\)",
+     "Access to existing KAIO products on ADI Chain will remain subject to\\s*completion of the integration"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web enseña hoy cinco fondos tokenizados (monetario, crédito privado y estrategias alternativas) y un botón para pedir acceso; el botón de su aplicación figura como «coming soon». El 08/12/2026 anunció la integración con ADI Chain, aún por completar.",
+     "fuentes": [
+      "kaio-web",
+      "kaio-acuerdo-adi"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "El directorio de la MAS inscribe a Conduit Asset Management Pte. Ltd., el gestor de los fondos según la web de KAIO, con licencia de servicios de mercados de capitales (gestión de fondos). La licencia es del gestor, no de KAIO; la MAS no revisa ni aprueba la web.",
+     "fuentes": [
+      "mas-conduit",
+      "kaio-web"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Solo inversores acreditados o institucionales ya admitidos, según la definición de Singapur o su equivalente en otros países; los productos pueden no estar disponibles en todas las jurisdicciones.",
+     "fuentes": [
+      "kaio-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "No es para particulares: inversores acreditados o institucionales. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "fuentes": [
+       "kaio-web"
+      ]
+     },
+     {
+      "codigo": "licencia_de_tercero",
+      "detalle": "La licencia de la MAS es de Conduit Asset Management, el gestor de los fondos, no de KAIO.",
+      "fuentes": [
+       "mas-conduit",
+       "kaio-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web enseña hoy cinco fondos tokenizados (monetario, crédito privado y estrategias alternativas) y un botón para pedir acceso; el botón de su aplicación figura como «coming soon». El 08/12/2026 anunció la integración con ADI Chain, aún por completar.": "Its website today shows five tokenised funds (money market, private credit and alternative strategies) and a button to request access; the button to its app is marked “coming soon”. On 08/12/2026 it announced the integration with ADI Chain, which is still to be completed.",
+    "El directorio de la MAS inscribe a Conduit Asset Management Pte. Ltd., el gestor de los fondos según la web de KAIO, con licencia de servicios de mercados de capitales (gestión de fondos). La licencia es del gestor, no de KAIO; la MAS no revisa ni aprueba la web.": "The MAS directory lists Conduit Asset Management Pte. Ltd., the manager of the funds according to KAIO’s website, as a capital markets services licensee (fund management). The licence belongs to the manager, not to KAIO; the MAS does not review or approve the website.",
+    "Solo inversores acreditados o institucionales ya admitidos, según la definición de Singapur o su equivalente en otros países; los productos pueden no estar disponibles en todas las jurisdicciones.": "Only accredited or institutional investors who have been onboarded, as defined in Singapore or the equivalent elsewhere; products may not be available in every jurisdiction.",
+    "No es para particulares: inversores acreditados o institucionales. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.": "Not for retail investors: accredited or institutional investors. It has no European prospectus or KID and the CNMV does not supervise it: what it offers is governed by the law of its country.",
+    "La licencia de la MAS es de Conduit Asset Management, el gestor de los fondos, no de KAIO.": "The MAS licence belongs to Conduit Asset Management, the manager of the funds, not to KAIO."
+   }
+  }
+ ],
+ "cambiosTextos": [
+  {
+   "slug": "cashlink",
+   "campo": "aval",
+   "antes": "Cashlink Technologies GmbH (Fráncfort) dice tener permiso de la BaFin (n.º 10160302) para llevar un registro de criptovalores según la ley alemana de valores electrónicos (eWpG) y para custodiar criptoactivos.",
+   "ahora": "La base de datos de la BaFin inscribe a CASHLINK Technologies GmbH (Fráncfort, BaFin-ID 10160302) como entidad de servicios financieros con permiso para llevar un registro de criptovalores (desde el 26/06/2024) y para la custodia cualificada de criptoactivos (desde el 30/12/2024).",
+   "ahoraEn": "BaFin’s database lists CASHLINK Technologies GmbH (Frankfurt, BaFin-ID 10160302) as a financial services institution with permission to keep a crypto securities register (since 26/06/2024) and for qualified crypto custody (since 30/12/2024).",
+   "fuente": {
+    "id": "bafin-cashlink",
+    "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=160302",
+    "literal": "Kryptowertpapierregisterführung (§ 1 Abs. 1a Satz 2 Nr. 8 KWG)",
+    "horaUtc": "2026-12-10T09:41:51Z"
+   },
+   "motivo": "El texto decía «dice tener permiso»; hoy se ha comprobado en la base de datos de la BaFin (datos al 09/12/2026). También habría que pasar licenciaRegistro de «no_verificable» a «confirmada_regulador» y añadir la fuente del registro.",
+   "fuentesAdicionales": [
+    {
+     "id": "bafin-cashlink",
+     "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=160302",
+     "literal": "10160302",
+     "horaUtc": "2026-12-10T09:41:51Z"
+    },
+    {
+     "id": "bafin-cashlink",
+     "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=160302",
+     "literal": "qualifiziertes Kryptoverwahrgeschäft (§ 1 Abs. 1a Satz 2 Nr. 6 KWG)",
+     "horaUtc": "2026-12-10T09:41:51Z"
+    },
+    {
+     "id": "cashlink-aviso-legal",
+     "url": "https://cashlink.de/en/imprint",
+     "literal": "BaFin-Lizenz: 10160302",
+     "horaUtc": "2026-12-10T09:37:26Z"
+    }
+   ]
+  },
+  {
+   "slug": "cashlink",
+   "campo": "nota",
+   "antes": "Lleva el registro oficial de valores emitidos como tokens en Alemania (bonos, fondos y productos estructurados) para emisores y bancos depositarios. Es, por ejemplo, el registro de la serie B del bono de FINEXITY, según el emisor.",
+   "ahora": "Lleva el registro oficial de valores emitidos como tokens en Alemania para emisores y bancos depositarios; es, por ejemplo, el registro de la serie B del bono de FINEXITY, según el emisor. En un piloto con BayernLB y dwpbank llevó en Polygon el registro de un bono a dos meses que suscribió a principios de octubre un grupo escogido de clientes particulares de tres entidades alemanas y que se guardó en sus cuentas de valores de siempre.",
+   "ahoraEn": "It keeps the official register of securities issued as tokens in Germany for issuers and custodian banks; it is, for example, the registrar of series B of the FINEXITY bond, according to the issuer. In a pilot with BayernLB and dwpbank it kept on Polygon the register of a two-month bond subscribed in early October by a selected group of retail clients of three German institutions and held in their usual securities accounts.",
+   "fuente": {
+    "id": "bayernlb-bono-digital",
+    "url": "https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp",
+    "literal": "Cashlink führte das Kryptowertpapierregister auf der Blockchain Polygon",
+    "horaUtc": "2026-12-10T09:37:40Z"
+   },
+   "motivo": "Novedad del documento de la dirección: piloto de ciclo completo (suscripción, custodia, pago de intereses y vencimiento) de un bono tokenizado bajo la eWpG. Es un piloto con un grupo escogido de clientes, no una oferta abierta. El comunicado de BayernLB lleva fecha 08/12/2026 y el de dwpbank, 02/12/2026.",
+   "fuentesAdicionales": [
+    {
+     "id": "bayernlb-bono-digital",
+     "url": "https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp",
+     "literal": "Die zweimonatige Anleihe wurde Anfang Oktober von einem ausgewählten Kreis von Privatkundinnen und -kunden der Stadtsparkasse München, der Kreissparkasse München Starnberg Ebersberg und der MLP Banking AG gezeichnet",
+     "horaUtc": "2026-12-10T09:37:40Z"
+    },
+    {
+     "id": "dwpbank-bono-tokenizado",
+     "url": "https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/",
+     "literal": "Cashlink als Kryptowertpapierregisterführer",
+     "horaUtc": "2026-12-10T09:37:50Z"
+    },
+    {
+     "id": "dwpbank-bono-tokenizado",
+     "url": "https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/",
+     "literal": "Für die Pilotemission kam Polygon zum Einsatz",
+     "horaUtc": "2026-12-10T09:37:50Z"
+    }
+   ]
+  },
+  {
+   "slug": "tangany",
+   "campo": "aval",
+   "antes": "Tangany GmbH (Múnich) dice tener la licencia de custodia de criptoactivos de la BaFin (n.º 50085612).",
+   "ahora": "La base de datos de la BaFin inscribe a Tangany GmbH (Múnich, BaFin-ID 50085612) como entidad de servicios financieros con permiso para la custodia cualificada de criptoactivos (desde el 30/12/2024) y, desde el 08/08/2025, para custodiar y transferir criptoactivos de clientes bajo el reglamento MiCA.",
+   "ahoraEn": "BaFin’s database lists Tangany GmbH (Munich, BaFin-ID 50085612) as a financial services institution with permission for qualified crypto custody (since 30/12/2024) and, since 08/08/2025, to hold and transfer clients’ crypto-assets under the MiCA regulation.",
+   "fuente": {
+    "id": "bafin-tangany",
+    "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=157349",
+    "literal": "qualifiziertes Kryptoverwahrgeschäft (§ 1 Abs. 1a Satz 2 Nr. 6 KWG)",
+    "horaUtc": "2026-12-10T09:41:57Z"
+   },
+   "motivo": "El texto decía «dice tener la licencia»; hoy se ha comprobado en la base de datos de la BaFin (datos al 09/12/2026). También habría que pasar licenciaRegistro de «no_verificable» a «confirmada_regulador» y añadir la fuente del registro.",
+   "fuentesAdicionales": [
+    {
+     "id": "bafin-tangany",
+     "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=157349",
+     "literal": "50085612",
+     "horaUtc": "2026-12-10T09:41:57Z"
+    },
+    {
+     "id": "bafin-tangany",
+     "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=157349",
+     "literal": "Verwahrung und Verwaltung von Kryptowerten für Kunden (Art. 59 Abs. 1a i.V.m. Art. 3 Abs. 1 Nr. 16 a MiCA-R)",
+     "horaUtc": "2026-12-10T09:41:57Z"
+    },
+    {
+     "id": "tangany-aviso-legal",
+     "url": "https://www.tangany.com/imprint",
+     "literal": "BaFin License: 50085612",
+     "horaUtc": "2026-12-10T09:42:15Z"
+    }
+   ]
+  },
+  {
+   "slug": "superstate",
+   "campo": "nota",
+   "antes": "Fondos de deuda pública con las participaciones anotadas directamente en cadena.",
+   "ahora": "Fondos con las participaciones anotadas directamente en cadena. Empezó con deuda pública (USTB) y el 03/12/2026 lanzó APRIME, un fondo abierto que invierte en notas de crédito estructurado de Apollo (AMAPS) y que solo admite «qualified purchasers».",
+   "ahoraEn": "Funds with units recorded directly on-chain. It started with government debt (USTB) and on 03/12/2026 launched APRIME, an open-ended fund that invests in Apollo’s structured credit notes (AMAPS) and is open only to qualified purchasers.",
+   "fuente": {
+    "id": "superstate-aprime",
+    "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+    "literal": "APRIME is an open-ended fund available only to qualified purchasers, managed by Superstate Advisers LLC",
+    "horaUtc": "2026-12-10T09:38:01Z"
+   },
+   "motivo": "Novedad del documento de la dirección: la nota publicada («Fondos de deuda pública…») se queda corta desde el lanzamiento de APRIME. El comunicado dice que APRIME está en Tempo, Solana y Ethereum; el campo «cadenas» publicado dice «Ethereum, Solana, Plume» y no se toca sin releer la ficha de cada fondo.",
+   "fuentesAdicionales": [
+    {
+     "id": "superstate-aprime",
+     "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+     "literal": "Dec 3, 2026",
+     "horaUtc": "2026-12-10T09:38:01Z"
+    },
+    {
+     "id": "superstate-aprime",
+     "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+     "literal": "APRIME is available in traditional book-entry and tokenized form on Tempo, Solana, and Ethereum",
+     "horaUtc": "2026-12-10T09:38:01Z"
+    }
+   ]
+  }
+ ],
+ "sinCambio": [
+  {
+   "slug": "pruv",
+   "resultado": "sin_cambio",
+   "motivo": "OJO, dato del documento que NO se confirma: los dos comunicados de la OJK leídos hoy no nombran a PT Desentra Teknologi Indonesia (Pruv). La superación del sandbox el 05/11/2025 que cita el documento es la de GORO (PT Teknologi Gotong Royong y PT Properti Gotong Royong), no la de Pruv. La web de Pruv y su documentación siguen diciendo hoy que es «participant» del sandbox (carta S-445/IK.01/2025) y que eso no equivale a licencia ni registro. El texto publicado («participa en el sandbox… no es una licencia y no lo hemos comprobado en la OJK») sigue siendo exacto y no se toca.",
+   "fuentes": [
+    {
+     "id": "pruv-web",
+     "url": "https://pruv.finance/",
+     "literal": "PT Desentra Teknologi Indonesia is a participant of OJK Financial Sector Technology Innovation Sandbox pursuant to OJK Approval Letter",
+     "horaUtc": "2026-12-10T09:36:58Z"
+    },
+    {
+     "id": "pruv-marco-curl",
+     "url": "https://pruv.gitbook.io/documentation/regulatory-framework",
+     "literal": "Sandbox participation is not equivalent to full licensing or registration as a financial institution under OJK",
+     "horaUtc": "2026-12-10T09:39:30Z"
+    },
+    {
+     "id": "ojk-rdkb-marzo-2026",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Maret-2026.aspx",
+     "literal": "PT Teknologi Gotong Royong (GORO) – dinyatakan “Lulus\" pada tanggal 5 November 2025",
+     "horaUtc": "2026-12-10T09:37:28Z"
+    }
+   ]
+  },
+  {
+   "slug": "dtcc",
+   "resultado": "sin_cambio",
+   "motivo": "El comunicado del 28/10/2026 leído hoy dice lo mismo que el texto publicado: servicio en marcha, Canton Network y red Besu privada, 20 participantes, carta de no acción de la SEC de diciembre de 2025.",
+   "fuentes": [
+    {
+     "id": "dtcc-servicio",
+     "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+     "literal": "today launched the DTCC Tokenization Service (DTS)",
+     "horaUtc": "2026-12-10T09:37:55Z"
+    },
+    {
+     "id": "dtcc-servicio",
+     "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+     "literal": "The service is currently integrated with the Canton Network and DTCC’s private Besu network",
+     "horaUtc": "2026-12-10T09:37:55Z"
+    }
+   ]
+  },
+  {
+   "slug": "tokai-tokyo-securities",
+   "resultado": "sin_cambio",
+   "motivo": "La ficha del documento (JAPAN-ST.jp, fuente secundaria) coincide con lo publicado: D-Square Shin Sapporo, emisión prevista el 24/12/2026 y solicitudes aún sin abrir. No se ha leído hoy fuente primaria nueva.",
+   "fuentes": []
+  },
+  {
+   "slug": "nomura-securities",
+   "resultado": "sin_cambio",
+   "motivo": "El documento no trae fuente nueva sobre Nomura Securities; solo se confirma hoy en la web del consorcio ibet for Fin que es miembro.",
+   "fuentes": [
+    {
+     "id": "ibet-for-fin",
+     "url": "https://www.ibet.jp/ibet-for-fin",
+     "literal": "野村證券",
+     "horaUtc": "2026-12-10T09:41:38Z"
+    }
+   ]
+  },
+  {
+   "slug": "finexity",
+   "resultado": "sin_cambio",
+   "motivo": "El documento no trae fuente nueva; sus textos citan a Cashlink y Tangany «según el emisor» y siguen valiendo.",
+   "fuentes": []
+  }
+ ],
+ "vigilancia": [
+  {
+   "entidad": "Lena Buró (Argentina)",
+   "motivo": "Web propia legible, pero es el mercado de un único edificio de oficinas en Rosario; sus propias condiciones dicen que queda fuera de las normas de la CNV y que los tokens no son valores negociables, no identifica la sociedad que lo opera y las fichas enseñan «USD 000» (y dos mínimos distintos, 400 y 500 USD). Sin fuente de supervisor o registro.",
+   "fuentes": [
+    "lenaburo-web",
+    "lenaburo-terminos"
+   ]
+  },
+  {
+   "entidad": "Tradevest Markets AG / Tradevest Digital Assets GmbH (Alemania)",
+   "motivo": "La BaFin sí las inscribe (Tradevest Digital Assets GmbH: registro de criptovalores desde el 12/12/2024 y custodia cualificada; Tradevest Markets AG: Wertpapierinstitut), pero su web no se dejó leer hoy (tradevest.ai dio 403 y no se insiste) y el único caso de uso conocido es el bono de Donaustahl, fuera de perímetro. Candidata clara para un próximo ciclo si la web se lee.",
+   "fuentes": [
+    "bafin-tradevest-digital-assets",
+    "bafin-tradevest-markets",
+    "bafin-busqueda-tradevest",
+    "nakiki-donaustahl"
+   ]
+  },
+  {
+   "entidad": "ecrop GmbH / OmniOmni (Alemania)",
+   "motivo": "Web legible: programas para registro de criptovalores, custodia y emisión. Es un proveedor de tecnología sin entrada en la base de datos de la BaFin («Keine Ergebnisse»): los servicios con licencia los prestan socios. El caso de uso anunciado es el bono de Donaustahl (fuera de perímetro) y su web destaca una plataforma para el sector de defensa.",
+   "fuentes": [
+    "ecrop-web",
+    "bafin-busqueda-ecrop",
+    "nakiki-donaustahl"
+   ]
+  },
+  {
+   "entidad": "tacct (Alemania)",
+   "motivo": "Aplicación de inversión citada en el comunicado de Nakiki; su web dio error 502 hoy y no hay otra fuente primaria leída.",
+   "fuentes": [
+    "nakiki-donaustahl"
+   ]
+  },
+  {
+   "entidad": "SMBC Trust Bank (Japón)",
+   "motivo": "Fiduciaria de la emisión D-Square Shin Sapporo y miembro del consorcio ibet for Fin (leído hoy). No es una plataforma para el lector y no se ha leído su web.",
+   "fuentes": [
+    "ibet-for-fin"
+   ]
+  },
+  {
+   "entidad": "Touchstone Capital Management (Japón)",
+   "motivo": "Gestor de activos de una única emisión (D-Square Shin Sapporo); hoy solo consta en una ficha secundaria (JAPAN-ST.jp). Ya se cuenta dentro de la ficha de Tokai Tokyo Securities.",
+   "fuentes": []
+  },
+  {
+   "entidad": "Africoin Ghana Limited",
+   "motivo": "Piloto del sandbox de activos virtuales de la SEC de Ghana (aviso público SEC/PN/001/08/2026 del 19/08/2026; el sandbox empezó en marzo de 2026). Admitida a un piloto, NO autorizada a vender al público; no se ha leído web propia. Seguimiento con fecha original 19/08/2026. Piloto: tokenización de oro.",
+   "fuentes": [
+    "secgh-sandbox"
+   ]
+  },
+  {
+   "entidad": "Vaulta Digital Assets Ltd (Ghana)",
+   "motivo": "Piloto del sandbox de activos virtuales de la SEC de Ghana (aviso público SEC/PN/001/08/2026 del 19/08/2026; el sandbox empezó en marzo de 2026). Admitida a un piloto, NO autorizada a vender al público; no se ha leído web propia. Seguimiento con fecha original 19/08/2026. Piloto: tokenización de valores.",
+   "fuentes": [
+    "secgh-sandbox"
+   ]
+  },
+  {
+   "entidad": "GFX Brokers Limited (Ghana)",
+   "motivo": "Piloto del sandbox de activos virtuales de la SEC de Ghana (aviso público SEC/PN/001/08/2026 del 19/08/2026; el sandbox empezó en marzo de 2026). Admitida a un piloto, NO autorizada a vender al público; no se ha leído web propia. Seguimiento con fecha original 19/08/2026. Piloto: tokenización de letras del Tesoro.",
+   "fuentes": [
+    "secgh-sandbox"
+   ]
+  },
+  {
+   "entidad": "One Africa Securities Ltd (Ghana)",
+   "motivo": "Piloto del sandbox de activos virtuales de la SEC de Ghana (aviso público SEC/PN/001/08/2026 del 19/08/2026; el sandbox empezó en marzo de 2026). Admitida a un piloto, NO autorizada a vender al público; no se ha leído web propia. Seguimiento con fecha original 19/08/2026. Piloto: tokenización de bonos.",
+   "fuentes": [
+    "secgh-sandbox"
+   ]
+  },
+  {
+   "entidad": "WeWire Ghana Limited",
+   "motivo": "Piloto del sandbox de activos virtuales de la SEC de Ghana (aviso público SEC/PN/001/08/2026 del 19/08/2026; el sandbox empezó en marzo de 2026). Admitida a un piloto, NO autorizada a vender al público; no se ha leído web propia. Seguimiento con fecha original 19/08/2026. Piloto: tokenización de financiación comercial.",
+   "fuentes": [
+    "secgh-sandbox"
+   ]
+  },
+  {
+   "entidad": "Ghana Gold Board",
+   "motivo": "Piloto del sandbox de activos virtuales de la SEC de Ghana (aviso público SEC/PN/001/08/2026 del 19/08/2026; el sandbox empezó en marzo de 2026). Admitida a un piloto, NO autorizada a vender al público; no se ha leído web propia. Seguimiento con fecha original 19/08/2026. Piloto: custodia de activos reales (oro), no tokenización.",
+   "fuentes": [
+    "secgh-sandbox"
+   ]
+  },
+  {
+   "entidad": "Barzah Capital (Catar)",
+   "motivo": "El QFC anunció el 19/10/2026 que entra en su Digital Assets Lab para desarrollar y probar un modelo de tokenización inmobiliaria. Es un laboratorio, no una licencia, y aún no hay producto; no se ha leído web propia.",
+   "fuentes": [
+    "qfc-barzah"
+   ]
+  },
+  {
+   "entidad": "Apex Digital 3.0 (Catar)",
+   "motivo": "El QFC anunció el 18/11/2026 que Apex Digital (grupo Apex) entra en su Digital Assets Lab para desarrollar casos de tokenización de fondos. Es un laboratorio, sin producto todavía.",
+   "fuentes": [
+    "qfc-apex"
+   ]
+  },
+  {
+   "entidad": "ADI Foundation / ADI Chain (EAU)",
+   "motivo": "Red sobre la que KAIO anunció una integración el 08/12/2026. El propio comunicado dice que ADI Foundation está registrada en ADGM como fundación DLT y que la FSRA no la regula para servicios financieros. Se sigue a través de la ficha de KAIO.",
+   "fuentes": [
+    "zawya-adi-kaio",
+    "kaio-acuerdo-adi"
+   ]
+  }
+ ],
+ "noProcede": [
+  {
+   "entidad": "Commercial Bank (Catar)",
+   "motivo": "El QFC lo anunció el 10/11/2026 como banco socio del laboratorio: da orientación y validación a los participantes. No tokeniza ni ofrece nada al lector.",
+   "fuentes": [
+    "qfc-commercial-bank"
+   ]
+  },
+  {
+   "entidad": "Brasil · 11 propuestas de pilotos DLT recibidas por la CVM",
+   "motivo": "Son propuestas, no aprobaciones: no se convierte ninguna asociación en plataforma. Liqi ya está en el radar.",
+   "fuentes": []
+  },
+  {
+   "entidad": "Donaustahl GmbH (Alemania)",
+   "motivo": "Fuera de perímetro (defensa): no entra en nada, tampoco como ejemplo en los textos.",
+   "fuentes": []
+  }
+ ],
+ "observaciones": [
+  "Pruv: el documento de la dirección atribuye a Pruv la superación del sandbox del 05/11/2025; según la OJK esa fecha es la de GORO. No se cambia el texto de Pruv.",
+  "GORO y GOIDR: licenciaRegistro se propone como «no_verificable» (no «confirmada_regulador») para no presentar un sandbox superado como licencia; el coordinador puede elegir otro estado si el esquema lo prefiere.",
+  "KAIO: la licencia comprobada (MAS) es del gestor de los fondos, Conduit Asset Management, no de KAIO; va dicho en aval, licenciaRegistro y una alerta. El mínimo de 100 USD que enseña la web es el del fondo monetario; el acceso es solo para acreditados.",
+  "BOOSTRY: sin fuente de supervisor porque no existe (proveedor tecnológico), como Progmat, ya publicado.",
+  "Cashlink y Tangany: además del aval, convendría actualizar su bloque licenciaRegistro (hoy «no_verificable») con la fuente de la BaFin leída hoy.",
+  "Copias de trabajo con nombres de portavoces (comunicados de BayernLB, dwpbank, DTCC, Superstate, QFC, Zawya/KAIO, Nakiki; ficha de la MAS; portada de BOOSTRY y de Lena Buró): no se publican; ningún texto propuesto cita a una persona."
+ ]
+}

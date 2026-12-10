@@ -1,0 +1,299 @@
+{
+  "tipo": "ensayo_local_pglite",
+  "ejecutadoEl": "2026-12-10T15:52:44.861Z",
+  "etiqueta": "2026-12-10",
+  "revisionAnterior": "081cdb62-ee5f-b03b-c3e8-a2557d67d509",
+  "revisionNueva": "814cf6bc-d970-c1da-fe20-2faa4aef2d06",
+  "sha256AplicarYAprobar": "acaaede03cc403edaea69fd15a557d12263b43f7df8abe3659b041099ef095a3",
+  "pruebas": [
+    "inventario: una transacción serializable; guarda (publicada 081cdb62 con su huella 081cdb62ee5f…, catálogo no retirado, no antes del 10/12 ni después del 11/12 (día de España: la primera ficha que caduca), destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 4 plataformas, con guarda y comprobación); en rwadar_catalogo, 1396 inserts idempotentes de la revisión nueva (130 plataformas, 55 ofertas, 290 fuentes); Cartagena 16, la primera oferta y con la misma sentencia que en la 2026-12-09.3; Hausera, también; las 34 ofertas no releídas, con su sentencia de la 2026-12-09.3; las 20 releídas, con la de hoy; sin borrados, sin DDL y sin current_date",
+    "cadena de producción (seed antes de ARTEX + 46 lotes, del 2026-10-22 a la 2026-12-09.3): la publicada es la 081cdb62",
+    "antes de aplicar, PGlite enseña la 2026-12-09.3 local (126 plataformas, 54 ofertas 37/13/4, documentación idéntica; migraciones 46 y 45 aplicadas tras la 2026-12-08 y 47 tras la 2026-12-09.3) y lo leído como visitante en lectura-publica/",
+    "idempotente: aplicarla dos veces da lo mismo",
+    "public.plataformas: las 131 de antes, idénticas, y las 4 nuevas exactas (130 en el radar y 5 descartadas); regiones, igual; public.fuentes, cambios de estado, avisos y emisiones, intactos (la entrega no avisa a nadie); las revisiones anteriores se conservan y la nueva queda aprobada",
+    "Spiko, publicada: en sus 7 ofertas (7 releídas hoy) la métrica y la referencia de la rentabilidad publicada dicen lo mismo que la rentabilidad mostrada; las 3 clases de Smart Cash en dólares, libras y francos dan España como la clase en euros («Disponible desde España según la fuente»)",
+    "NORVAULT Bacon Series 001: sin tocar; vale hasta el 11/12 incluido (su tarjeta oculta las cifras desde el 12/12)",
+    "reventa y próximas (17): ninguna con rentabilidad ni precio de portada; las 11 de Brickwise releídas dicen «Desde X € la participación en reventa (10/12)»",
+    "publicada la revisión nueva: 130 plataformas y 55 ofertas (38 principales, 13 de reventa y 4 en camino); 20 releídas hoy (10/12, 15 días), 1 nuevas y 0 retiradas; Cartagena 16 y Hausera, idénticas byte a byte; las demás ofertas y plataformas, iguales a la 2026-12-09.3 salvo la revisión y el manifiesto del lote; el lote (radar), del 10/12",
+    "lector de la web (validarLotePublicoV2) y de la app (adaptarCatalogoV2): aceptan 130 plataformas y 55 ofertas con 4 en camino; el lote vale del 10/12 al 30/12 y caduca al día siguiente; cada tarjeta vale como mínimo hasta el 11/12; las tarjetas no releídas no cambian y las 20 releídas salen completas y al día",
+    "sincronizador real con estas vistas: 130 plataformas, 55 ofertas y 5 descartadas (CSV de 135 filas); sin añadir las 5 páginas nuevas a la lista cerrada las fichas no se generan; con la lista nueva salen 190 páginas, las 5 nuevas incluidas y en el sitemap",
+    "worker con la lista nueva: las 5 fichas nuevas (ofertas y plataformas) se sirven",
+    "si la revisión nueva y sus plataformas ya estaban dentro, el aplicador la aprueba y la publica sin duplicar ni cambiar filas",
+    "falla y no deja nada: la publicada no es la 2026-12-09.3 (es la 2026-12-02.2, c298f792) → Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+    "falla y no deja nada: la revisión publicada con otra huella → La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+    "falla y no deja nada: el catálogo está retirado → Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+    "falla y no deja nada: la revisión destino ya existe con otra huella → La revisión destino existe con otra identidad o está retirada",
+    "falla y no deja nada: aplicada después del último día vigente (lote caducado) → Lote caducado: sus fichas valían hasta el 11/12/2026. No aplicar este lote.",
+    "falla y no deja nada: una plataforma del radar no está en public.plataformas (catálogo incompleto) → Catálogo incompleto: se conserva el lote anterior",
+    "falla y no deja nada: aplicada antes de su fecha (el 09/12: revisión futura) → Revisión futura",
+    "si la migración 48 (avales de Cashlink y Tangany, notas de Cashlink y Superstate) se aplica antes, el lote se aplica igual y no toca esos textos"
+  ],
+  "casos": [
+    {
+      "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
+      "falla": false,
+      "publicada": "814cf6bc-d970-c1da-fe20-2faa4aef2d06"
+    },
+    {
+      "caso": "la publicada no es la 2026-12-09.3 (es la 2026-12-02.2, c298f792)",
+      "falla": true,
+      "error": "Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión publicada con otra huella",
+      "falla": true,
+      "error": "La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el catálogo está retirado",
+      "falla": true,
+      "error": "Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión destino ya existe con otra huella",
+      "falla": true,
+      "error": "La revisión destino existe con otra identidad o está retirada",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada después del último día vigente (lote caducado)",
+      "falla": true,
+      "error": "Lote caducado: sus fichas valían hasta el 11/12/2026. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma del radar no está en public.plataformas (catálogo incompleto)",
+      "falla": true,
+      "error": "Catálogo incompleto: se conserva el lote anterior",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada antes de su fecha (el 09/12: revisión futura)",
+      "falla": true,
+      "error": "Revisión futura",
+      "todoIgual": true
+    },
+    {
+      "caso": "con la migración 48 (Cashlink, Tangany y Superstate) aplicada antes en producción",
+      "falla": false,
+      "publicada": "814cf6bc-d970-c1da-fe20-2faa4aef2d06"
+    }
+  ],
+  "inventario": {
+    "rwadar_catalogo.revisiones": 1,
+    "rwadar_catalogo.fuentes": 290,
+    "rwadar_catalogo.plataformas": 130,
+    "rwadar_catalogo.plataforma_fuentes": 524,
+    "rwadar_catalogo.alertas": 185,
+    "rwadar_catalogo.alerta_fuentes": 211,
+    "rwadar_catalogo.ofertas": 55,
+    "public.regiones": 0,
+    "public.plataformas": 4
+  },
+  "lecturaPublica": true,
+  "spiko": {
+    "spiko-smart-cash-dolar": {
+      "mostrada": "4,37 %",
+      "verificadaEl": "2026-12-10",
+      "releida": true
+    },
+    "spiko-smart-cash-euro": {
+      "mostrada": "2,84 %",
+      "verificadaEl": "2026-12-10",
+      "releida": true
+    },
+    "spiko-letras-del-tesoro-dolar": {
+      "mostrada": "3,72 %",
+      "verificadaEl": "2026-12-10",
+      "releida": true
+    },
+    "spiko-letras-del-tesoro-euro": {
+      "mostrada": "2,41 %",
+      "verificadaEl": "2026-12-10",
+      "releida": true
+    },
+    "spiko-letras-del-tesoro-libra": {
+      "mostrada": "3,65 %",
+      "verificadaEl": "2026-12-10",
+      "releida": true
+    },
+    "spiko-smart-cash-libra": {
+      "mostrada": "4,44 %",
+      "verificadaEl": "2026-12-10",
+      "releida": true
+    },
+    "spiko-smart-cash-franco-suizo": {
+      "mostrada": "0,24 %",
+      "verificadaEl": "2026-12-10",
+      "releida": true
+    }
+  },
+  "minimosBrickwise": {
+    "apartamento-vacacional-hinterstoder-50": "Desde 75 € la participación en reventa (10/12)",
+    "drautalresidenz-paternion": "Desde 75 € la participación en reventa (10/12)",
+    "fotovoltaica-cohotel": "Desde 110 € la participación en reventa (10/12)",
+    "fotovoltaica-greenpoint": "Desde 99 € la participación en reventa (10/12)",
+    "randhartingergasse-9-viena": "Desde 75 € la participación en reventa (10/12)",
+    "local-de-estanco-klagenfurt": "Desde 95 € la participación en reventa (10/12)",
+    "vivienda-pluddemanngasse-101-graz": "Desde 80 € la participación en reventa (10/12)",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt": "Desde 73 € la participación en reventa (10/12)",
+    "vivienda-schwarzer-weg-18-graz": "Desde 68 € la participación en reventa (10/12)",
+    "vivienda-sonnleithnergasse-2-viena": "Desde 75 € la participación en reventa (10/12)",
+    "vivienda-stallhofstra-e-28-gratwein": "Desde 69 € la participación en reventa (10/12)"
+  },
+  "tarjetasNuevas": {
+    "superstate-aprime": {
+      "minimo": "Desde 100.000 USD en la primera inversión, salvo que Superstate lo dispense",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: Cada día hábil hasta las 15:00 de Nueva York, en USD o USDC; se paga al día hábil siguiente, y el fondo puede limitarlo o suspenderlo",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    }
+  },
+  "tarjetasReleidas": {
+    "vivienda-pluddemanngasse-101-graz": {
+      "minimo": "Desde 80 € la participación en reventa (10/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes en el tablón de la app si hay comprador (1,5 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "vivienda-sonnleithnergasse-2-viena": {
+      "minimo": "Desde 75 € la participación en reventa (10/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes en el tablón de la app si hay comprador (1,5 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "local-de-estanco-klagenfurt": {
+      "minimo": "Desde 95 € la participación en reventa (10/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes en el tablón de la app si hay comprador (1,5 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "vivienda-stallhofstra-e-28-gratwein": {
+      "minimo": "Desde 69 € la participación en reventa (10/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes en el tablón de la app si hay comprador (1,5 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "vivienda-schwarzer-weg-18-graz": {
+      "minimo": "Desde 68 € la participación en reventa (10/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes en el tablón de la app si hay comprador (1,5 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "drautalresidenz-paternion": {
+      "minimo": "Desde 75 € la participación en reventa (10/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes en el tablón de la app si hay comprador (1,5 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "randhartingergasse-9-viena": {
+      "minimo": "Desde 75 € la participación en reventa (10/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes en el tablón de la app si hay comprador (1,5 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "apartamento-vacacional-hinterstoder-50": {
+      "minimo": "Desde 75 € la participación en reventa (10/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes en el tablón de la app si hay comprador (1,5 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt": {
+      "minimo": "Desde 73 € la participación en reventa (10/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Primera cancelación a los 15 años de la emisión; antes, solo vendiendo en la app si hay comprador (1,5 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "fotovoltaica-greenpoint": {
+      "minimo": "Desde 99 € la participación en reventa (10/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Devolución del nominal el 31/12/2038, subordinada; antes, solo vendiendo en la app si hay comprador (1,5 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "fotovoltaica-cohotel": {
+      "minimo": "Desde 110 € la participación en reventa (10/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Devolución del nominal el 31/12/2038, subordinada; antes, solo vendiendo en la app si hay comprador (1,5 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "spiko-smart-cash-dolar": {
+      "minimo": "Desde 1 USD",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-smart-cash-libra": {
+      "minimo": "Desde 1 GBP",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-smart-cash-franco-suizo": {
+      "minimo": "Desde 1 CHF",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-letras-del-tesoro-libra": {
+      "minimo": "1 GBP",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Reembolso: Diario en días hábiles, con corte a las 11:30 (hora de París)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-letras-del-tesoro-euro": {
+      "minimo": "1 €",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario en días hábiles, con corte a las 11:30 (hora de París); puede limitarse si se pide más del 10 % del fondo",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-letras-del-tesoro-dolar": {
+      "minimo": "1 USD",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario en días hábiles de Francia y EE. UU., con corte a las 11:30 (hora de París)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-smart-cash-euro": {
+      "minimo": "1 €",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "boss-info": {
+      "minimo": "100 CHF por transferencia al emisor; en cripto, desde 2 acciones (unos 17 ZCHF, precio a 10/12)",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Salida: El emisor no recompra ahora; vendes a otros accionistas en ZCHF si hay comprador",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "switzerlend": {
+      "minimo": "1 acción (68,01 CHF el 10/12, precio del emisor)",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Salida: El emisor no recompra hoy (su web dice lo contrario); vendes a otros accionistas en ZCHF si hay comprador",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    }
+  },
+  "resultado": "correcto"
+}
