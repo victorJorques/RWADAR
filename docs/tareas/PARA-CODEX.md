@@ -39,6 +39,11 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   es lo correcto; la prueba ahora comprueba ese caso en vez de fallar.
 - **Avisos del día** (solo de hoy; la cola de ayer se cerró a las 22 h): 12 h MUFG, 14 h BayernLB, 16 h Hong Kong y
   ASX, 18 h Apollo–Superstate, 20 h las 4 plataformas nuevas, 22 h la ficha de APRIME y las 20 releídas.
+- **Publicado y comprobado** (PR #402, `0f36e1b5`): «Publicar web» revisión (48591110192) y producción (48592317026),
+  «OTA Android» sobre la 1.4.3 (48593961268). En rwadar.app: portada con 55 ofertas y 130 plataformas, «Revisado el
+  10/12/2026»; responden la ficha de APRIME (también en inglés) y las de GORO, GOIDR, BOOSTRY y KAIO; Cashlink ya dice
+  «La base de datos de la BaFin inscribe…»; Cartagena 16, la primera. Avisos de las 20 h y las 22 h, en la cola
+  (48593976483 y 48594143565); a las 22 h la base retira lo que quede y mañana se empieza con la cola vacía.
 - **Pendiente:** retirar NORVAULT el 12/12; 18 fichas vencen el 16/12 (mTBILL con la web en 403, Aktionariat hay que
   reescribirla, Liqi); releer Touchstone el 14/12; Cartagena 16 se retira el 17/12; Nomura vence el 18/12; el texto de
   Stake; el primer informe del 10/12, si Víctor lo manda. Los `radar-contraste-*.json` de días anteriores llevan dos
