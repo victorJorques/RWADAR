@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "fecha": "2026-12-10",
+  "generado": "2026-12-10T09:49:25.672Z",
+  "fuentes": [
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000400.000036656.html",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 252214,
+      "sha256": "0c0b4e18edd62d47f35593b35446710cc4581bf582b81e66dea341b9024d598f",
+      "horaUtc": "2026-12-10T09:49:24.564Z",
+      "error": null
+    },
+    {
+      "url": "https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate",
+      "http": 200,
+      "tipo": "text/html; charset=utf-8",
+      "bytes": 114039,
+      "sha256": "ba061bf523671835b63fcd001ba00dd38ee032fbefb3eea5aa21c49d17e1cb1f",
+      "horaUtc": "2026-12-10T09:49:24.599Z",
+      "error": null
+    },
+    {
+      "url": "https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp",
+      "http": 200,
+      "tipo": "text/html;charset=utf-8",
+      "bytes": 22030,
+      "sha256": "d56c6a12a42894e35eccec4c9f85244ad226fc3392d61f4578dbd9d94a7eca26",
+      "horaUtc": "2026-12-10T09:49:24.600Z",
+      "error": null
+    },
+    {
+      "url": "https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros",
+      "http": 200,
+      "tipo": "text/html",
+      "bytes": 43779,
+      "sha256": "563972377a35624e96d298e5d05e2d2162d0fde648235dbfe2e96fc8feeb9b5e",
+      "horaUtc": "2026-12-10T09:49:24.601Z",
+      "error": null
+    },
+    {
+      "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+      "http": 200,
+      "tipo": "text/html",
+      "bytes": 154723,
+      "sha256": "1df979ac138b4a09b47ebbc10a0dabc90facd28a8e9ae57c6679f3b7606fbdf6",
+      "horaUtc": "2026-12-10T09:49:24.602Z",
+      "error": null
+    },
+    {
+      "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+      "http": 200,
+      "tipo": "text/html",
+      "bytes": 136439,
+      "sha256": "84bf39d7a2352d6da00903ef597901141400091cedea9680dfa0124c831eb304",
+      "horaUtc": "2026-12-10T09:49:24.603Z",
+      "error": null
+    },
+    {
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200247.htm",
+      "http": 200,
+      "tipo": "text/html",
+      "bytes": 26968,
+      "sha256": "be1d46623e56aa4dae4ecfdc2af155c0b618a040007f2d08b36d9b50b5ec95f5",
+      "horaUtc": "2026-12-10T09:49:24.604Z",
+      "error": null
+    },
+    {
+      "url": "https://www.asx.com.au/about/regulation/consultations-and-submissions",
+      "http": 200,
+      "tipo": "text/html;charset=utf-8",
+      "bytes": 346157,
+      "sha256": "2987a10c1c751bcfcda834587bf059530630f7ceb3719dbb1d3742859e8f1ac9",
+      "horaUtc": "2026-12-10T09:49:24.605Z",
+      "error": null
+    }
+  ]
+}

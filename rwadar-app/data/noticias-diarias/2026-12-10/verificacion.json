@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "pase": 1,
+  "fecha": "2026-12-10",
+  "edicionSha256": "cd74d8918d78c8d7efae852107b97f982b8e76868c3dc28f0c2a9560b06d6047",
+  "veredicto": "conforme",
+  "noticias": [
+    {
+      "id": "mufg-tokyo-garden-terrace-token-inmobiliario",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://prtimes.jp/main/html/rd/p/000000400.000036656.html",
+        "http": 200,
+        "horaUtc": "2026-12-10T09:51:47Z",
+        "sha256": "b1e1a1c8b1fdd43ebb01639f2832620d572f722038e1dbafa53a9d0d102c0ec9",
+        "caida": false
+      },
+      "literal": "本STは、東京都千代田区に所在するランドマーク性の高い複合施設「東京ガーデンテラス紀尾井町」のオフィス専有部分の10階～16階の区分所有権および敷地の共有持分（持分割合約18.6%）（以下「投資対象不動産」）の不動産信託受益権（以下「本件不動産受益権」）を信託財産として受益証券発行信託を組成し、その受益権に係る証券情報・取引情報を「Progmat ST」を用いて管理する不動産セキュリティ・トークンであり、発行額は341億円と国内過去最大規模となりました。",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "cboe-ondo-etf-tokenizados",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate",
+        "http": 200,
+        "horaUtc": "2026-12-10T09:52:07Z",
+        "sha256": "fff6dac59c726f4609c70356493f12d5ae92aee948719142105de6c5b5127693",
+        "caida": false
+      },
+      "literal": "The collaboration will explore building infrastructure for the issuance, delivery, trading, and clearing of tokenized stocks, ETFs, and derivatives. It will start with Cboe-listed ETFs, and over time expand to explore trading tokenized stocks, as well as bringing 24/7 derivatives onchain.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "bayernlb-bono-token-ciclo-completo",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp",
+        "http": 200,
+        "horaUtc": "2026-12-10T09:51:48Z",
+        "sha256": "445aa7b03103124406eda9a8e710eb51506dc0bd02c38c990a8aca1ec562a9c9",
+        "caida": false
+      },
+      "literal": "Der Pilot umfasste den gesamten Lebenszyklus: Zeichnung, Verwahrung, Zinszahlung und Fälligkeit. Anlegerinnen und Anleger konnten die Anleihe über vertraute Prozesse zeichnen und in ihrem bestehenden Wertpapierdepot halten.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "qivalis-eurqi-37-bancos-socios",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros",
+        "http": 200,
+        "horaUtc": "2026-12-10T09:51:49Z",
+        "sha256": "563972377a35624e96d298e5d05e2d2162d0fde648235dbfe2e96fc8feeb9b5e",
+        "caida": false
+      },
+      "literal": "Emisión de los primeros tokens de dinero electrónico, qivalis EUR (EURqi), en Ethereum para socios seleccionados, como parte de un despliegue gradual - Ampliación del acceso al mercado, con cotización en bolsas de criptoactivos prevista para principios de 2027 Ámsterdam, 8 de diciembre de 2026 – Qivalis, el emisor europeo de stablecoins propiedad conjunta de 37 bancos europeos de referencia",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "dbs-oro-tokenizado-un-gramo-singapur",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+        "http": 200,
+        "horaUtc": "2026-12-10T09:51:50Z",
+        "sha256": "1df979ac138b4a09b47ebbc10a0dabc90facd28a8e9ae57c6679f3b7606fbdf6",
+        "caida": false
+      },
+      "literal": "Customers, including those in the retail and wealth segments, can now buy and sell PGT from as little as one gram (~SGD 160 as of 8 Dec 2026). Each PGT is backed by one gram of physical gold held in a dedicated DBS vault in Singapore.",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "superstate-aprime-apollo-fondo-token",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+        "http": 200,
+        "horaUtc": "2026-12-10T09:51:50Z",
+        "sha256": "25124226af179d9d8818cb940566e10c7db9b476e99a874e80a23dd7a25571f9",
+        "caida": false
+      },
+      "literal": "today announced the launch of a new open-ended fund managed by Superstate called APRIME, which gives qualified purchasers access to AMAPS (Apollo Multi-Asset Prime Securities), Apollo's rated, multi-asset structured credit program. APRIME is available in traditional book-entry and tokenized form on Tempo, Solana, and Ethereum",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "hong-kong-contabilidad-activos-tokenizados",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200247.htm",
+        "http": 200,
+        "horaUtc": "2026-12-10T09:51:51Z",
+        "sha256": "be1d46623e56aa4dae4ecfdc2af155c0b618a040007f2d08b36d9b50b5ec95f5",
+        "caida": false
+      },
+      "literal": "Enterprises (including issuers and holders) must determine the applicable accounting treatment based on the economic substance and specific characteristics of the relevant products, including the nature of the asset, contractual rights and obligations, redemption arrangements, and the purpose for which it is held",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    },
+    {
+      "id": "asx-austraclear-servicio-tokenizacion-consulta",
+      "veredicto": "confirmada",
+      "fuente": {
+        "url": "https://www.asx.com.au/about/regulation/consultations-and-submissions",
+        "http": 200,
+        "horaUtc": "2026-12-10T09:51:52Z",
+        "sha256": "1edda2af83e4c1584fe9e05e2ac886c79715a0193fd8818dbc270649b60a8970",
+        "caida": false
+      },
+      "literal": "ASX released a consultation paper on proposed amendments to the Austraclear Regulations and related Procedures, Determinations and Practice Notes to support a new Tokenisation Service. The service would enable securities held in Austraclear to be held and transferred on a tokenised basis during an overnight session",
+      "titularRespaldado": true,
+      "fotoAdecuada": true,
+      "personas": false,
+      "fechaCorrecta": true
+    }
+  ],
+  "hoyCorrecto": true,
+  "faltaAlgo": [
+    "CNMV, 09/12/2026 (de ayer, en barrido.json): «Advertencias de la CNMV de entidades no registradas». La nota advierte de 7 entidades sin registro, dos de ellas clones de entidades registradas en España. Toca de lleno a quien invierte desde España y la edición no lleva ningún aviso; a juicio del verificador pesa más que la consulta de ASX del 30/11. No cambia el veredicto."
+  ],
+  "correcciones": []
+}

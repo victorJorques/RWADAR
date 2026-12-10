@@ -1,0 +1,27 @@
+2026-12-10T09:37:35Z 200 text/html; charset=utf-8 62bab20b6d5fe7bf1de28b6ae6d6df0230d42e1e4fc5ea89b53c74e649f03e22 https://www.argentina.gob.ar/noticias/22deg-simposio-de-mercado-de-capitales-del-iaef
+2026-12-10T09:37:35Z 200 text/html; charset=utf-8 f59f7810827fc15b017b8ab3bfef7145763222de7925bc53b8ce3d3f56007912 https://www.nakiki.se/de/news/donaustahl-anleihe-erster-anwendungsfall-der-kooperation-von-ecrop-tacct-und-tradevest/
+2026-12-10T09:37:36Z 200 text/html; charset=utf-8 b1e1a1c8b1fdd43ebb01639f2832620d572f722038e1dbafa53a9d0d102c0ec9 https://prtimes.jp/main/html/rd/p/000000400.000036656.html
+2026-12-10T09:37:36Z 200 text/html;charset=utf-8 cbb5f375a01594198fe78078dd60afa6908c2b0e47ceba612ae31b7d6eedeadb https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp
+2026-12-10T09:37:37Z 200 text/html; charset=UTF-8 ebe9bfad10286d0156a61f4e1ec6f9beac7cd7155b800d8fce4cdf2fe6c0bdbe https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/
+2026-12-10T09:37:38Z 200 text/html; charset=utf-8 1fd32926303c1f82aa1d023f7a870e9169a75f0f818e3f3cd8b8e37171502f1f https://www.zawya.com/en/press-release/companies-news/adi-foundation-and-kaio-partner-to-bring-regulated-real-world-asset-products-to-adi-chain-2867400
+2026-12-10T09:37:38Z 401 text/html;charset=utf-8 0de6c88d5115f27fdc4bc8ed5d734d692e0f39e5c70b33c79d14993f25bc810b https://www.reuters.com/legal/government/us-sec-proposes-changes-broker-dealer-rules-crypto-assets-2026-12-08/
+2026-12-10T09:37:39Z 200 text/html b9617970ce5d6577c2ea24219d74871283bf5b93d1bc7a12151634b6e98c4cb6 https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities
+2026-12-10T09:37:39Z 200 text/html; charset=utf-8 992702ff7dd5619c2b493c92f85ec5cc37088abbb0164cd2042352e780b14b18 https://www.openzeppelin.com/news/openzeppelin-and-bitmine-to-launch-open-source-solutions-for-tokenized-deposits-and-funds-on-ethereum
+2026-12-10T09:37:40Z 200 text/html d5ac5f96cddfede42efdde39cead4fc58c69ab8d62356e1567bac31a01936a75 https://www.info.gov.hk/gia/general/202612/02/P2026120200251p.htm
+2026-12-10T09:37:41Z 200 text/html; charset=utf-8 ed360af0ac1474162555793196a673273acc8aac45ffb547e6dd6de205bbcf74 https://www.qfc.qa/en/news-detail/?id=1586
+2026-12-10T09:37:41Z 200 text/html;charset=utf-8 310ec73e028397dd1acff0a78448a31cef340a43e0e8ceba4ed1c9c581cbd17a https://www.asx.com.au/about/regulation/consultations-and-submissions
+2026-12-10T09:37:41Z 403 text/html; charset=utf-8 a2f90a98ded6a57176175beae5d2249aacde8f02be4e8a81a23f85ce6d44b892 https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live
+2026-12-10T09:37:42Z 200 text/html; charset=utf-8 cb165ac7e143518d8066ce55ba0e7bc391b513a2485fb1b20e9e2cd62db721fa https://www.qfc.qa/en/news-detail/?id=1582
+2026-12-10T09:38:08Z 200 text/plain(texto-visible-con-leer.mjs) d15488998f8dcbc5d336b2d77a40bdf8e37dde9fcc691d53665314a13b4a86ef https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities
+2026-12-10T09:38:13Z 200 text/plain(texto-visible-con-leer.mjs) 1c8df7941b9997a2944afdf8aa2777605a5138240a0c36a4669ad73953ed5494 https://prtimes.jp/main/html/rd/p/000000400.000036656.html
+2026-12-10T09:38:35Z 200 application/json 54261ac37518d795be47e24de55d660dfdf7387e8164e02072618ac2094ed183 https://rwadar.app/datos/noticias-v2.json
+2026-12-10T09:39:33Z 403 text/html 700a47e7ed42adcd61819fa784fe4bdf5a170cbf1a3eea2ed9158c5fdbaa88d2 https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets
+2026-12-10T09:39:34Z 200 application/rss+xml; charset=utf-8 2549d6f4e3b346555badb6c3749fb19417df995471f05f7348204de85fbcb3e1 https://www.sec.gov/news/pressreleases.rss
+2026-12-10T09:40:54Z 200 text/html 42172759f433b95ce65cc2cb2125a7f3a5b311a624d1260e786e5fb032693972 https://www.info.gov.hk/gia/general/202612/02/P2026120200251.htm
+2026-12-10T09:40:59Z 200 text/html be1d46623e56aa4dae4ecfdc2af155c0b618a040007f2d08b36d9b50b5ec95f5 https://www.info.gov.hk/gia/general/202612/02/P2026120200247.htm
+2026-12-10T09:41:00Z 200 application/pdf 53e13012367571f85370ab7fdbb892ace196f1e1d4df015830307f3d6572700c https://www.asx.com.au/content/dam/asx/markets/clearing-and-settlement-services/austraclear/consultation-paper-on-austraclear-tokenisation-service.pdf
+2026-12-10T09:41:20Z 403 text/html; charset=utf-8 09863aec83c110b2a6a712ae6964bf0849261c9a445453bd403b7694c8835710 https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate
+2026-12-10T09:41:21Z 200 text/html 1df979ac138b4a09b47ebbc10a0dabc90facd28a8e9ae57c6679f3b7606fbdf6 https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram
+2026-12-10T09:41:21Z 200 text/html 563972377a35624e96d298e5d05e2d2162d0fde648235dbfe2e96fc8feeb9b5e https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros
+2026-12-10T09:41:35Z 200 text/plain(texto-visible-con-leer.mjs) fff6dac59c726f4609c70356493f12d5ae92aee948719142105de6c5b5127693 https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate
+2026-12-10T09:41:41Z 429 text/plain 523c1e776731e589d2b854caac81b30470bdeb40ce83096ff6d16d99298077fd https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Tokyo+Garden+Terrace+Kioicho&srnamespace=6&format=json

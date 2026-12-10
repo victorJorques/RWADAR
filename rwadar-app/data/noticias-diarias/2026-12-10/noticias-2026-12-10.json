@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "actualizadoEl": "2026-12-10",
+  "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
+  "noticias": [
+    {
+      "id": "mufg-tokyo-garden-terrace-token-inmobiliario",
+      "fecha": "2026-12-09",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Siete plantas de Tokio, el mayor token inmobiliario de Japón",
+      "resumen": "Mitsubishi UFJ Trust and Banking comunicó el 09/12 que han terminado la oferta pública y la emisión de un token de valores sobre las plantas 10 a 16 de oficinas de Tokyo Garden Terrace Kioicho. Son 34.100 millones de yenes, la mayor emisión de un token inmobiliario en Japón, a 100.000 yenes por participación.",
+      "porQueImporta": "La oferta ya está cerrada: la colocó Daiwa Securities y el comunicado dice que no es una invitación a comprar. Avisa de que la liquidez es limitada y el precio puede bajar. No hemos hallado que se ofreciera desde España.",
+      "en": {
+        "titulo": "Seven Tokyo office floors, Japan's largest property token",
+        "resumen": "On 09/12, Mitsubishi UFJ Trust and Banking said the public offering and issuance of a security token over office floors 10 to 16 of the Tokyo Garden Terrace Kioicho complex are complete. At 34.1 billion yen, it is the largest real estate security token issued in Japan, at 100,000 yen per unit.",
+        "porQueImporta": "The offering is already closed: Daiwa Securities was the underwriter and the release says it is not an invitation to buy. It warns that liquidity is limited and the price can fall. We have not found it offered from Spain.",
+        "tituloInformativo": "Mitsubishi UFJ Trust and Banking announces on 09/12 the completed offering and issuance of a 34.1 billion yen real estate security token"
+      },
+      "fuente": {
+        "nombre": "Mitsubishi UFJ Trust and Banking, comunicado (09/12/2026)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000400.000036656.html",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "Mitsubishi UFJ Trust and Banking comunica el 09/12 que ha completado la emisión de un token inmobiliario de 34.100 millones de yenes",
+      "imagen": "inmuebles-ciudad"
+    },
+    {
+      "id": "cboe-ondo-etf-tokenizados",
+      "fecha": "2026-12-09",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "La bolsa del VIX estudia con Ondo llevar sus ETF a token",
+      "resumen": "Ondo Finance anunció el 09/12 que estudiará con Cboe Global Markets, operador de bolsas y del índice VIX, la emisión, negociación y compensación de acciones, ETF y derivados tokenizados. Empezarían por ETF cotizados en Cboe, como tokens de Ondo para inversores elegibles fuera de EE. UU.",
+      "porQueImporta": "Es un estudio: no hay producto, fecha ni autorización. También mirarán un mercado en EE. UU. para acciones tokenizadas y el uso de índices de Cboe, con licencia aparte. Lo dice Ondo; no consta que vaya a llegar a inversores en España.",
+      "en": {
+        "titulo": "The VIX exchange explores tokenised ETFs with Ondo",
+        "resumen": "On 09/12, Ondo Finance said it will explore with Cboe Global Markets, the exchange operator behind the VIX Index, issuance, trading and clearing of tokenized stocks, ETFs and derivatives. It would start with Cboe-listed ETFs, as Ondo tokens for eligible investors outside the US.",
+        "porQueImporta": "It is an exploration: no product, date or approval. They will also look at a US venue for tokenized equities and at using Cboe indices, under separate licences. It is reported by Ondo; nothing says it will reach investors in Spain.",
+        "tituloInformativo": "Ondo Finance announces on 09/12 that it will explore with Cboe Global Markets the tokenization of Cboe-listed ETFs, stocks and derivatives"
+      },
+      "fuente": {
+        "nombre": "Ondo Finance, blog (09/12/2026)",
+        "url": "https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "Ondo Finance anuncia el 09/12 que explorará con Cboe Global Markets la tokenización de ETF, acciones y derivados cotizados en Cboe",
+      "imagen": "chicago-rio-amanecer"
+    },
+    {
+      "id": "bayernlb-bono-token-ciclo-completo",
+      "fecha": "2026-12-08",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "UE",
+      "titulo": "Un bono en token completa su ciclo en el depósito de siempre",
+      "resumen": "La BayernLB comunicó el 08/12 que ha probado con la dwpbank y Cashlink el ciclo completo de un bono tokenizado según la ley alemana de valores electrónicos (eWpG): suscripción, custodia, pago de intereses y vencimiento. El bono, a dos meses, lo suscribieron a principios de octubre clientes particulares escogidos.",
+      "porQueImporta": "Es un piloto cerrado, no una emisión abierta. Los clientes lo suscribieron por los cauces habituales y lo tuvieron en su depósito de valores de siempre. Cashlink llevó el registro en Polygon y la dwpbank lo custodió sin depositario central.",
+      "en": {
+        "titulo": "A tokenised bond runs its whole life in an ordinary account",
+        "resumen": "On 08/12, BayernLB said it has tested with dwpbank and Cashlink the full life cycle of a tokenised bond under Germany's electronic securities act (eWpG): subscription, custody, interest payment and maturity. The two-month bond was subscribed in early October by selected retail clients.",
+        "porQueImporta": "It is a closed pilot, not an open issue. Clients subscribed through familiar processes and held it in their existing securities account. Cashlink kept the register on Polygon and dwpbank held it without a central securities depository.",
+        "tituloInformativo": "BayernLB announces on 08/12 that it tested with dwpbank and Cashlink the full life cycle of a tokenised eWpG bond for retail clients"
+      },
+      "fuente": {
+        "nombre": "BayernLB, comunicado (08/12/2026)",
+        "url": "https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "La BayernLB comunica el 08/12 que ha probado con dwpbank y Cashlink el ciclo completo de un bono tokenizado según la eWpG para particulares",
+      "imagen": "munich-tejados"
+    },
+    {
+      "id": "qivalis-eurqi-37-bancos-socios",
+      "fecha": "2026-12-08",
+      "seccion": "importante",
+      "categoria": "producto",
+      "ambito": "UE",
+      "titulo": "37 bancos ya emiten su euro en token: solo socios hasta 2027",
+      "resumen": "Qivalis, emisor propiedad de 37 bancos europeos de 15 países, empezó el 08/12 a emitir EURqi, su token de dinero electrónico en euros, en Ethereum para socios seleccionados. También publicó su libro blanco conforme al reglamento europeo MiCA.",
+      "porQueImporta": "Es la primera fase: la actividad se limita a emitir y reembolsar entre Qivalis y sus socios. La cotización en plataformas de criptoactivos está prevista para principios de 2027. El banco central neerlandés la autorizó en octubre.",
+      "en": {
+        "titulo": "37 banks now issue their euro token: members only until 2027",
+        "resumen": "On 08/12, Qivalis, an issuer owned by 37 European banks from 15 countries, began issuing EURqi, its euro e-money token, on Ethereum to selected partners. It also published its white paper under the EU's MiCA regulation.",
+        "porQueImporta": "This is the first phase: activity is limited to issuance and redemption between Qivalis and its partners. Listing on crypto-asset exchanges is planned for early 2027. The Dutch central bank authorised it in October.",
+        "tituloInformativo": "Qivalis, owned by 37 European banks, begins on 08/12 a phased rollout of its EURqi euro e-money token to selected partners"
+      },
+      "fuente": {
+        "nombre": "Qivalis, comunicado (08/12/2026)",
+        "url": "https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "Qivalis, propiedad de 37 bancos europeos, inicia el 08/12 el despliegue por fases de su token en euros EURqi para socios",
+      "imagen": "real-monedas-euro-bandera"
+    },
+    {
+      "id": "dbs-oro-tokenizado-un-gramo-singapur",
+      "fecha": "2026-12-08",
+      "seccion": "importante",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "DBS vende oro en token desde un gramo, solo en Singapur",
+      "resumen": "DBS lanzó el 08/12 su Physical Gold Token: cada token está respaldado por un gramo de oro físico guardado en una cámara del banco en Singapur. Sus clientes, también los particulares, pueden comprarlo y venderlo en su app desde un gramo (unos 160 dólares de Singapur el 08/12).",
+      "porQueImporta": "Es para clientes de DBS en Singapur; no hemos hallado que se ofrezca desde España. El canje por lingotes de un kilo aún está en preparación. El propio banco pide valorar el riesgo y el plazo antes de comprar.",
+      "en": {
+        "titulo": "DBS sells gold tokens from one gram, in Singapore only",
+        "resumen": "On 08/12, DBS launched its Physical Gold Token: each token is backed by one gram of physical gold held in a dedicated DBS vault in Singapore. Its customers, retail included, can buy and sell it in its app from one gram (about SGD 160 on 08/12).",
+        "porQueImporta": "It is for DBS customers in Singapore; we have not found it offered from Spain. Redemption for one-kilogram bars is still being prepared. The bank itself asks customers to consider risk and horizon before buying.",
+        "tituloInformativo": "DBS launches on 08/12 a Physical Gold Token backed by one gram of gold each, for its customers in Singapore"
+      },
+      "fuente": {
+        "nombre": "DBS, comunicado (08/12/2026)",
+        "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "DBS lanza el 08/12 un token de oro físico, cada uno respaldado por un gramo, para sus clientes en Singapur",
+      "imagen": "real-lingotes-oro-400oz"
+    },
+    {
+      "id": "superstate-aprime-apollo-fondo-token",
+      "fecha": "2026-12-03",
+      "seccion": "importante",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Crédito de Apollo en un fondo en token: no es para todos",
+      "resumen": "Superstate anunció el 03/12 APRIME, un fondo abierto que gestiona ella misma y que invierte en AMAPS, el programa de crédito estructurado con calificación de Apollo. Sus participaciones pueden tenerse anotadas de forma tradicional o como tokens en Tempo, Solana y Ethereum. Solo admite inversores cualificados.",
+      "porQueImporta": "No es para todos: solo entran los «qualified purchasers» que cumplan sus documentos de oferta. Según el comunicado, Apollo asesora de forma limitada y no comercializa ni recomienda el fondo. No hemos hallado que se ofrezca desde España.",
+      "en": {
+        "titulo": "Apollo credit in a tokenised fund: it is not for everyone",
+        "resumen": "On 03/12, Superstate announced APRIME, an open-ended fund it manages that invests in AMAPS, Apollo's rated multi-asset structured credit programme. Its shares can be held in traditional book-entry form or as tokens on Tempo, Solana and Ethereum. It is available only to qualified purchasers.",
+        "porQueImporta": "It is not for everyone: only qualified purchasers who meet the criteria in its offering documents. According to the release, Apollo gives limited sub-advice and does not market or recommend the fund. We have not found it offered from Spain.",
+        "tituloInformativo": "Superstate announces on 03/12 the APRIME fund, which invests in Apollo's AMAPS credit programme and can be held in tokenised form"
+      },
+      "fuente": {
+        "nombre": "Superstate, comunicado (03/12/2026)",
+        "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "Superstate anuncia el 03/12 el fondo APRIME, que invierte en el programa de crédito AMAPS de Apollo y puede tenerse en forma de token",
+      "imagen": "pagares-deuda"
+    },
+    {
+      "id": "hong-kong-contabilidad-activos-tokenizados",
+      "fecha": "2026-12-02",
+      "seccion": "importante",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Hong Kong: un token se contabiliza por lo que hay detrás",
+      "resumen": "El Gobierno de Hong Kong respondió el 02/12 al Consejo Legislativo que el instituto de contables (HKICPA) no ve viable por ahora una norma contable única para los activos virtuales y que las normas actuales valen. Cada producto tokenizado se contabiliza según su sustancia económica, sus derechos y su reembolso.",
+      "porQueImporta": "La respuesta no cambia ninguna norma. Ese mismo día el Gobierno presentó un proyecto de ley para regular cuatro servicios más con activos virtuales (negociación, asesoramiento, gestión y custodia): es un proyecto, no una ley en vigor.",
+      "en": {
+        "titulo": "Hong Kong: tokens are accounted for by economic substance",
+        "resumen": "On 02/12, the Hong Kong Government told the Legislative Council that the accountants' institute (HKICPA) considers a universal accounting standard for virtual assets not feasible for now and that existing standards still apply. Each tokenised product is accounted for by its economic substance, rights and redemption.",
+        "porQueImporta": "The reply changes no rule. The same day, the Government introduced a bill to regulate four more virtual asset services (dealing, advisory, management and custody): it is a bill, not a law in force.",
+        "tituloInformativo": "Hong Kong Government replies on 02/12 to the Legislative Council on the accounting and auditing of virtual and tokenised assets"
+      },
+      "fuente": {
+        "nombre": "Hong Kong, comunicado oficial del Gobierno (02/12/2026)",
+        "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200247.htm",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "El Gobierno de Hong Kong responde el 02/12 al Consejo Legislativo sobre la contabilidad y la auditoría de activos virtuales y tokenizados",
+      "imagen": "documentos-consulta"
+    },
+    {
+      "id": "asx-austraclear-servicio-tokenizacion-consulta",
+      "fecha": "2026-11-30",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "La bolsa australiana propone mover deuda en token de noche",
+      "resumen": "ASX, la bolsa australiana, abrió el 30/11 una consulta para cambiar las reglas de su sistema Austraclear y dar cabida a un servicio de tokenización: los valores depositados allí podrían tenerse y transferirse en forma de token durante una sesión nocturna. Admite comentarios hasta el 15 de enero de 2027.",
+      "porQueImporta": "Es una propuesta en consulta, no un servicio en marcha. Según ASX, ayudaría a mover la renta fija usada como garantía entre participantes y husos horarios. Afecta a los participantes de ese sistema.",
+      "en": {
+        "titulo": "Australia's ASX proposes moving debt as tokens overnight",
+        "resumen": "On 30/11, ASX, the Australian exchange group, opened a consultation on changing the rules of its Austraclear system to support a new Tokenisation Service: securities held there could be held and transferred on a tokenised basis during an overnight session. Submissions are open until 15 January 2027.",
+        "porQueImporta": "It is a proposal under consultation, not a live service. According to ASX, it would support moving fixed income collateral across participants and time zones. It concerns that system's participants.",
+        "tituloInformativo": "ASX opens on 30/11 a consultation on Austraclear rule changes to support a new overnight Tokenisation Service"
+      },
+      "fuente": {
+        "nombre": "ASX, consulta pública (30/11/2026)",
+        "url": "https://www.asx.com.au/about/regulation/consultations-and-submissions",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "ASX abre el 30/11 una consulta sobre cambios en las reglas de Austraclear para un nuevo servicio de tokenización en sesión nocturna",
+      "imagen": "real-sala-servidores-bastidores"
+    }
+  ]
+}
