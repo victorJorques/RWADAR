@@ -1,0 +1,63 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "814cf6bc-d970-c1da-fe20-2faa4aef2d06",
+  "hash": "814cf6bcd970c1dafe202faa4aef2d062e6e07b25c3adf3d2caed06314fceff1",
+  "revisionAnterior": "081cdb62-ee5f-b03b-c3e8-a2557d67d509",
+  "hashRevisionAnterior": "081cdb62ee5fb03bc3e8a2557d67d509ceccc48a331ea3ef8f7a1da55639041b",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-10-v2/lectura-publica/",
+  "etiqueta": "2026-12-10",
+  "fechaRadar": "2026-12-10",
+  "revisionDocumental": "2026-12-10",
+  "plataformas": 130,
+  "ofertas": 55,
+  "colecciones": {
+    "principales": 38,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-11",
+  "nuevasAltas": 1,
+  "ofertasAltas": [
+    "superstate-aprime"
+  ],
+  "plataformasAltas": [
+    "goro",
+    "goidr",
+    "boostry",
+    "kaio"
+  ],
+  "ofertasReleidas": [
+    "vivienda-pluddemanngasse-101-graz",
+    "vivienda-sonnleithnergasse-2-viena",
+    "local-de-estanco-klagenfurt",
+    "vivienda-stallhofstra-e-28-gratwein",
+    "vivienda-schwarzer-weg-18-graz",
+    "drautalresidenz-paternion",
+    "randhartingergasse-9-viena",
+    "apartamento-vacacional-hinterstoder-50",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+    "fotovoltaica-greenpoint",
+    "fotovoltaica-cohotel",
+    "spiko-smart-cash-dolar",
+    "spiko-smart-cash-libra",
+    "spiko-smart-cash-franco-suizo",
+    "spiko-letras-del-tesoro-libra",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-smart-cash-euro",
+    "boss-info",
+    "switzerlend"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cierres": {},
+  "radarComprobadoEntero": true,
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

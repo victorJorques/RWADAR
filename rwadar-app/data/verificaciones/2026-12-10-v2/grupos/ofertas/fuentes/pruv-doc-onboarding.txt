@@ -1,0 +1,7 @@
+> For the complete documentation index, see [llms.txt](https://pruv.gitbook.io/documentation/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/onboarding.md). Agents can also search and read this documentation through its [MCP server](https://pruv.gitbook.io/documentation/~gitbook/mcp).
+
+# Onboarding
+
+Onboarding is the process of registering with Pruv Finance and completing the necessary checks to access the platform’s available product and services. It may involve providing personal or business information, submitting identification documents, completing identity verification, and reviewing or accepting applicable terms and conditions. These steps help establish your account.
+
+Once the required information has been submitted, your application will undergo a review and verification process before it can be approved. You may be asked to provide additional information if the initial submission is incomplete or further checks are necessary. The time required to complete onboarding can depend on the verification process and information provided.

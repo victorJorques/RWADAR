@@ -1,0 +1,1 @@
+{"id":"97dba6a7-ebe1-4f37-b58e-e7bf47d14769","shareClassId":"d2a5bdff-5abc-4a88-a26e-fb5818a4d6bf","day":"2026-12-09T00:00:00.000Z","amount":{"value":"1.00049","currency":"CHF"},"updatedAt":"2026-12-09T16:18:46.554Z"}

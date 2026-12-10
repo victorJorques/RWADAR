@@ -1,0 +1,140 @@
+Zum Inhalt springen
+PLATTFORM
+Öffne Plattform
+LEISTUNGEN
+Öffne Leistungen
+UNTERNEHMEN
+Öffne Unternehmen
+MAGAZIN
+Öffne Magazin
+KARRIERE
+Öffne Karriere
+NEWSROOM
+Öffne Newsroom
+KONTAKT
+Suche
+
+Home / Presse / dwpbank integriert tokenisierte Anleihe in klassisches Bankdepot
+
+2. Dezember 2026
+Pilotprojekt mit BayernLB und Cashlink
+dwpbank integriert tokenisierte Anleihe in klassisches Bankdepot
+Die dwpbank hat gemeinsam mit BayernLB und Cashlink die Emission und Abwicklung eines Kryptowertpapiers verprobt.
+Erstmals übernimmt die dwpbank dabei selbst die Endverwahrung eines tokenisierten Wertpapiers ohne Zentralverwahrer.
+Die Anleihe wird über bestehende Wertpapierprozesse abgewickelt und im klassischen Kundendepot geführt.
+
+Die Deutsche Wertpapierservice Bank AG (dwpbank) hat gemeinsam mit der BayernLB als Emittentin und Cashlink als Kryptowertpapierregisterführer eine tokenisierte Anleihe nach dem Gesetz über elektronische Wertpapiere (eWpG) emittiert und abgewickelt. In dem Pilotprojekt hat die dwpbank als führender Dienstleister für Wertpapierservices in Deutschland erstmals selbst die Endverwahrung eines Kryptowertpapiers ohne Einschaltung eines Zentralverwahrers übernommen. Mit dem Pilotprojekt haben die Partner erstmals in Europa eine durchgängige Wertschöpfungskette für ein Kryptowertpapier von der Emission auf der Blockchain bis zur Verwahrung im klassischen Wertpapierdepot verprobt.
+
+Die zweimonatige Anleihe wurde Anfang Oktober von einem ausgewählten Kreis von Privatkundinnen und -kunden der Stadtsparkasse München, der Kreissparkasse München Starnberg Ebersberg und der MLP Banking AG gezeichnet.
+
+©dwpbank
+Bild zum Download
+
+Schlanke Prozesse durch direkte technische Anbindung
+
+Die dwpbank übernimmt im Pilotprojekt dabei erstmals selbst die Endverwahrung eines Kryptowertpapiers ohne Einschaltung eines Zentralverwahrers. Sie ist per Sammeleintragung als Inhaberin im Kryptowertpapierregister eingetragen und übernimmt die depotrechtliche Verwahrung. Cashlink führt das Kryptowertpapierregister auf der Blockchain und dokumentiert so, wem das tokenisierte Wertpapier im Lebenszyklus gehört.
+
+Die technologische Besonderheit des Setups ist die direkte, synchrone Kopplung des Kryptowertpapierregisters mit der leistungsfähigen Wertpapierplattform der dwpbank, über die alle etablierten Wertpapierprozesse vom Ordermanagement bis zur Bestandsführung und Abrechnung laufen. Auf Grundlage der regulatorischen Möglichkeiten des eWpG ermöglicht die Sammeleintragung eine effiziente Abwicklung zwischen dem Registerführer und der dwpbank. Dadurch lassen sich nachgelagerte Post-Trade-Prozesse optimieren. Die Anleihe erscheint damit im Depot der Anlegerinnen und Anleger neben ihren übrigen Wertpapieren. Als technische Basis bietet Cashlink Interoperabilität über mehrere Blockchains wie Stellar und Ethereum. Für die Pilotemission kam Polygon zum Einsatz, das eine schnelle und kosteneffiziente Transaktionsabwicklung ermöglicht.
+
+„Mit unserer Lösung verbinden wir die Blockchain mit der bestehenden Wertpapierinfrastruktur. Anlegerinnen und Anleger können digitale Wertpapiere so über ihre vertraute Depotbank erwerben und verwahren lassen, ohne eine eigene Krypto-Wallet oder eine separate Plattform zu benötigen. Mit rund 1.000 angeschlossenen Banken und Sparkassen sowie über 5,5 Millionen Depots können wir als dwpbank die Voraussetzungen schaffen, um diese Lösung breit im Markt nutzbar zu machen“, erläutert [nombre recortado], Vorständin für Kunde und digitale Transformation bei der dwpbank. „Diese Form der Verwahrung wollen wir für unsere Kundeninstitute weiterentwickeln und ausbauen.“
+
+Neue Möglichkeiten für die Wertpapieremission
+
+Die BayernLB fungierte als Emittentin und Zahlstelle. „Die Besonderheit dieses Pilotprojekts liegt in der Verbindung von Bewährtem und Neuem: Wir kombinieren den klassischen Zeichnungsprozess über die Sparkassen-Finanzgruppe mit einer Blockchain-basierten Emission und moderner digitaler Verwahrung“, sagt [nombre recortado], Senior Salesbei der BayernLB. „Gleichzeitig erfolgt die Einbindung in die bekannten Depot- und Abwicklungssysteme, sodass Anleger von einer innovativen Technologie profitieren, ohne auf etablierte Prozesse verzichten zu müssen. Für unseren Vertrieb eröffnet dies zusätzliche Flexibilität bei der zielgerichteten Platzierung von Emissionen. Die Ergebnisse des Projekts liefern wertvolle Erkenntnisse für zukünftige digitale Emissionen.“
+
+„Als Registerführer ermöglichen wir die eWpG-konforme Emission Blockchain-basierter Wertpapiere. Die Verknüpfung unseres Kryptowertpapierregisters mit der Abwicklungskompetenz der dwpbank und der Strukturierungsexpertise der BayernLB zeigt, wie sich Kryptowertpapiere über eine Sammeleintragung nahtlos in bestehende Wertpapierprozesse integrieren lassen. Damit können Sparkassen und Privatbanken digitale Wertpapiere über etablierte Depotstrukturen abwickeln und verwahren – das ist die Grundlage für einen skalierbaren, Blockchain-basierten Kapitalmarkt“, sagt [nombre recortado], Gründer und Geschäftsführer von Cashlink.
+
+[nombre recortado] dwpbank
+© dwpbank
+Bild herunterladen
+[nombre recortado]
+BayernLB
+© Tobias Hase
+Bild herunterladen
+[nombre recortado]
+Cashlink
+© Cashlink
+Bild herunterladen
+Über die dwpbank
+
+Die Deutsche WertpapierService Bank AG (dwpbank) ist mit über zwei Jahrzehnten Erfahrung im Wertpapiergeschäft und 2,4 Billionen Euro verwahrtem Vermögen Deutschlands führender Dienstleister für Wertpapierservices. Vom Order Routing bis zur Verwahrung erbringt sie Services entlang der gesamten Wertschöpfungskette. Zwei Drittel aller Banken in Deutschland haben ihre Wertpapierprozesse an sie ausgelagert. Für sie verwaltet die dwpbank rund 5,4 Millionen Depots und verarbeitete im Jahr 2025 über 63 Millionen Wertpapiertransaktionen. Mit rund 1.000 angeschlossenen Volks- und Raiffeisenbanken, Privat- und Geschäftsbanken sowie Sparkassen vertrauen Institute aus allen drei Banksektoren ihrer Kompetenz in Kernbereichen wie IT und Regulatorik.
+
+Die dwpbank ist als systemrelevantes Unternehmen voll reguliert. Die dwpbank Gruppe besteht aus der Deutschen WertpapierService Bank AG und ihren drei Tochtergesellschaften der lemon.markets GmbH, dwp Service GmbH und dwp Software Kft.
+
+MEHR ÜBER DIE DWPBANK
+Mediathek
+Pressespiegel
+
+Lesen Sie, was regionale und nationale Medien über uns berichten.
+
+
+ALLE ANZEIGEN
+Pressefotos
+
+Wählen Sie aus einer Zusammenstellung von Motiven für Ihre redaktionelle Arbeit.
+
+ALLE ANZEIGEN
+Sprechen Sie uns an!
+Katja Ansmann
+Leiterin Unternehmenskommunikation
+Tel.: +49 69 5099 8207
+E-MAIL SCHREIBEN
+Linkedin-in
+ 
+Katja Dreißig
+Referentin Unternehmenskommunikation
+Tel.: +49 69 5099 1232
+E-MAIL SCHREIBEN
+Linkedin-in
+ 
+Esther-Lea Schlegel
+Referentin Unternehmenskommunikation
+Tel.: +49 69 5099 8039
+E-MAIL SCHREIBEN
+Linkedin-in
+ 
+Mehr entdecken
+Wir sind Wertpapierservice –
+auch in den sozialen Medien.
+
+Impulse für das Wertpapiergeschäft: Verpassen Sie keins unserer Themen und folgen Sie uns auf Plattformen wie LinkedIn, YouTube oder Xing. Wir freuen uns auch über Ihre Bewertung auf kununu. Schauen Sie auf unseren dwp-Kanälen vorbei und lassen Sie uns über den Markt und die dwpbank reden.
+
+LinkedIn
+XING
+kununu
+YouTube
+WPWISSENINFO
+RECHTLICHE HINWEISE
+KONTAKT
+HINWEISGEBERSYSTEM
+DATENSCHUTZ
+IMPRESSUM
+Mit diesem Button wird der Dialog geschlossen. Seine Funktionalität ist identisch mit der des Buttons Nur essenzielle Cookies akzeptieren.
+Datenschutzeinstellungen
+
+Wir nutzen Cookies auf unserer Website. Einige von ihnen sind essenziell, während andere uns helfen, diese Website und Ihre Erfahrung zu verbessern.
+
+Wenn Sie unter 16 Jahre alt sind und Ihre Zustimmung zu freiwilligen Diensten geben möchten, müssen Sie Ihre Erziehungsberechtigten um Erlaubnis bitten.
+
+Wir verwenden Cookies und andere Technologien auf unserer Website. Einige von ihnen sind essenziell, während andere uns helfen, diese Website und Ihre Erfahrung zu verbessern.
+
+ 
+
+Personenbezogene Daten können verarbeitet werden (z. B. IP-Adressen), z. B. für personalisierte Anzeigen und Inhalte oder Anzeigen- und Inhaltsmessung.
+
+Weitere Informationen über die Verwendung Ihrer Daten finden Sie in unserer Datenschutzerklärung.
+
+ 
+
+Sie können Ihre Auswahl jederzeit unter Einstellungen widerrufen oder anpassen.
+
+Es folgt eine Liste der Service-Gruppen, für die eine Einwilligung erteilt werden kann. Die erste Service-Gruppe ist essenziell und kann nicht abgewählt werden.
+Essenziell
+Statistiken
+Externe Medien
+Speichern
+Alle akzeptieren
+Individuelle Datenschutzeinstellungen
+Cookie-Details
+Datenschutzerklärung
+Impressum

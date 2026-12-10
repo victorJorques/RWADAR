@@ -1,0 +1,6 @@
+> For the complete documentation index, see [llms.txt](https://pruv.gitbook.io/documentation/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://pruv.gitbook.io/documentation/legal/terms-of-service/4.-access-to-website-and-services.md). Agents can also search and read this documentation through its [MCP server](https://pruv.gitbook.io/documentation/~gitbook/mcp).
+
+# 4. Access to Website and Services
+
+1. The Website and/or Services is prohibited for any person who is a citizen, or resident of, or located in any jurisdiction where the use of the Website or Services would be unlawful or contrary to Applicable Laws and Regulations. Each User is responsible for verifying that the User’s use of the Website and/or Services is permitted in the jurisdiction where the User resides and that such use complies with any and all Applicable Laws and Regulations, orders and court decisions.
+2. D3 Labs may, in its sole and absolute discretion, at any time and without liability, restrict or prohibit any person or entity, including but not limited to Users who use proxy servers and/or internet protocol addresses residing in certain geographical areas, from accessing the Website and/or the Services or any part thereof.

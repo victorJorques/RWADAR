@@ -1,0 +1,17 @@
+> For the complete documentation index, see [llms.txt](https://pruv.gitbook.io/documentation/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://pruv.gitbook.io/documentation/legal/terms-of-service/8.-investors-representations-and-warranties.md). Agents can also search and read this documentation through its [MCP server](https://pruv.gitbook.io/documentation/~gitbook/mcp).
+
+# 8. Investor's Representations and Warranties
+
+1. The securities laws applicable to private company finance are complicated and unclear in many jurisdictions, but are intended to protect unsophisticated people from making bad investments. Our Website is intended for “accredited investors”, “institutional investors” and “expert investors” (as defined under the OJK Regulation) who understand the risk and are willing to bear the consequences, which may involve losing your entire investment. D3 Labs may, in its sole discretion and without liability, refuse to offer the Services to any person or entity and change its eligibility criteria at any time.
+2. If an Investor is a natural person, the Investor represents and warrants:
+   1. the Investor is at least the age of majority in the Investor’s jurisdiction, and understands and is willing to bear the risks associated with investing into any Investment, which may involve losing all of the Investor’s funds. However, if the Investor resides in a state, country or other jurisdiction that requires a higher minimum age or criteria for the Investor’s use of the Website or participation in the Services, the Investor must comply with the Applicable laws and Regulations in that jurisdiction;
+   2. the Investor has a working knowledge of the usage and intricacies of Digital Financial Asset, and cryptographic and blockchain-based systems; and
+   3. the Investor is not an undischarged bankrupt.
+3. If an Investor is using the Website and/or the Services on behalf of a legal entity, the Investor represents and warrants that:
+   1. such legal entity understands and is willing to bear the risks associated with investing into any Investment, which may involve losing all of such legal entity’s funds;
+   2. such legal entity has a working knowledge of the usage and intricacies of Digital Financial Asset, and cryptographic and blockchain-based systems;
+   3. such legal entity is not the subject of a voluntary or involuntary petition in bankruptcy or any voluntary or involuntary proceeding relating to insolvency, receivership or liquidation or contemplating ceasing its business;
+   4. the Investor has the right and/or authority to make such representations and/or warranties on behalf of such legal entity; and
+   5. the Investor may have to submit documents to show that the Investor has the authority to enter into agreements on behalf of a legal entity.
+4. Investor obliged to make investment commitment payment as will be stipulated in the agreement between Investor, Issuer and D3 Labs.
+5. Furthermore, each Investor represents and warrants that all Registration Data the Investor submits to D3 Labs is true and accurate.

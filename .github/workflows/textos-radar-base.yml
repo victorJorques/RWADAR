@@ -39,6 +39,13 @@ name: Textos del radar (base)
 # Antes, ahora y fuente:
 # rwadar-app/data/verificaciones/2026-12-09-v2/textos-radar-47.json.
 #
+# Desde el 10/12/2026, también la 48 (ensayo-48, verificar-48, aplicar-48):
+# el aval de Cashlink y el de Tangany, que decían «dice tener…» y ahora citan
+# la base de datos de la BaFin; la nota de Cashlink (piloto con BayernLB y
+# dwpbank) y la de Superstate (APRIME), del documento de la dirección del
+# 10/12/2026. Antes, ahora y fuente:
+# rwadar-app/data/verificaciones/2026-12-10-v2/textos-radar-48.json.
+#
 # Usa los secretos de la copia de seguridad: SUPABASE_DB_URL y COPIA_CLAVE.
 
 on:
@@ -61,8 +68,11 @@ on:
           - ensayo-47
           - verificar-47
           - aplicar-47
+          - ensayo-48
+          - verificar-48
+          - aplicar-48
       confirmar:
-        description: 'Escribe TEXTOS para aplicar-38, aplicar-43, aplicar-46 o aplicar-47 (no hace falta para los ensayos ni para verificar)'
+        description: 'Escribe TEXTOS para aplicar-38, aplicar-43, aplicar-46, aplicar-47 o aplicar-48 (no hace falta para los ensayos ni para verificar)'
         required: false
         type: string
 
@@ -106,6 +116,7 @@ jobs:
           V43="$D/43_textos_radar_verificar.sql"
           V46="$D/46_textos_radar_verificar.sql"
           V47="$D/47_textos_radar_verificar.sql"
+          V48="$D/48_textos_radar_verificar.sql"
           ENSAYO=no; COPIA=no; SQL=""; VER="$V38"
           case "$ACCION" in
             ensayo-38)    SQL="$D/38_textos_radar.sql"; CAMBIA=no; ENSAYO=si ;;
@@ -120,6 +131,9 @@ jobs:
             ensayo-47)    SQL="$D/47_textos_radar.sql"; CAMBIA=no; ENSAYO=si; VER="$V47" ;;
             verificar-47) SQL="$V47";                   CAMBIA=no; VER="$V47" ;;
             aplicar-47)   SQL="$D/47_textos_radar.sql"; CAMBIA=si; COPIA=si; VER="$V47" ;;
+            ensayo-48)    SQL="$D/48_textos_radar.sql"; CAMBIA=no; ENSAYO=si; VER="$V48" ;;
+            verificar-48) SQL="$V48";                   CAMBIA=no; VER="$V48" ;;
+            aplicar-48)   SQL="$D/48_textos_radar.sql"; CAMBIA=si; COPIA=si; VER="$V48" ;;
             *) echo "Acción no válida: $ACCION"; exit 1 ;;
           esac
           test -f "$SQL" || { echo "No existe $SQL"; exit 1; }

@@ -1,0 +1,7 @@
+> For the complete documentation index, see [llms.txt](https://pruv.gitbook.io/documentation/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/redeeming.md). Agents can also search and read this documentation through its [MCP server](https://pruv.gitbook.io/documentation/~gitbook/mcp).
+
+# Redeeming
+
+Redemption is the process of requesting investment and/or return of an investment in accordance with the terms of the relevant tokenized product. The availability of redemption, the minimum amount that can be redeemed, and any applicable restrictions are determined by the product’s terms and operational arrangements. Holding a token does not necessarily mean that it can be redeemed at any time.
+
+Before requesting redemption, review the applicable conditions, including notice period, processing schedules, settlement methods, minimum amounts, and potential fees. Some products may require additional processing before redemption is completed. The time required for funds to become available may differ from the time at which a redemption request is submitted or approved. Consult the relevant product documentation for the applicable process.

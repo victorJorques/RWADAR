@@ -405,6 +405,13 @@
    "encuadre": "70% 55%",
    "concepto": "el chorro de agua del lago de Ginebra con montañas nevadas al fondo, imagen genérica de Suiza",
    "prompt": "the tall white plume of the Jet d'Eau fountain rising from Lake Geneva, the stone jetty and the old town on the hillside behind, snowy mountains far away, clear morning, no signs, no people"
+  },
+  "superstate-aprime": {
+   "modelo": "realvisxl",
+   "semilla": 1701,
+   "encuadre": "70% 55%",
+   "concepto": "torres de oficinas de cristal y piedra del centro de Manhattan vistas por encima de las azoteas a primera hora, imagen genérica; no la sede de la gestora",
+   "prompt": "glass and stone office towers of Midtown Manhattan seen from a high terrace above the rooftops, early morning light, clear sky, no signs, no logos, no people"
   }
  }
 }

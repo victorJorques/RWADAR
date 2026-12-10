@@ -1,0 +1,3899 @@
+{
+  "fecha": "2026-12-10",
+  "capturas": "capturas-2026-12-10.json",
+  "fuentes": 275,
+  "correctas": 275,
+  "bloqueos": [],
+  "contraste": [
+    {
+      "id": "addx-web",
+      "url": "https://addx.co/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:33:46.562Z",
+      "literales": [
+        "t Available with Get in touch 4.6 stars Licensed by MAS For illustrative purposes only OUR KEY ",
+        "est About Institutions Promotion Log in Sign up Invest beyond stocks and bonds Diversif"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "addx-acceso",
+      "url": "https://www.addx.co/en/inside-addx/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:33:46.562Z",
+      "literales": [
+        "y Authority of Singapore (MAS), ADDX is open to all non-U.S. accredited and institutional investors. More accessible Lower minimums and mor"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "addx-mas",
+      "url": "https://eservices.mas.gov.sg/fid/institution/detail/246926-ADDX-PTE-LTD",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:33:46.562Z",
+      "literales": [
+        "l Financial Institutions Directory Home ADDX PTE. LTD. Incorporated in Singapore Licence Type",
+        "orated in Singapore Licence Type/Status Capital Markets Services Licensee Dealing In Capital Markets Products Sec",
+        "ollective Investment Schemes Securities Recognised Market Operator Key Personnel Chief Executive Officer H"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "archax-web",
+      "url": "https://archax.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:33:46.563Z",
+      "literales": [
+        "ehensive digital asset platform that is regulated in the UK and EU. Find Your Region Learn About Archax Co",
+        "entity for the UK market. Visit UK site Archax Europe Our Spanish regulated entity for the EU"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "archax-permisos",
+      "url": "https://uk.archax.com/regulatory-permissions",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:33:51.934Z",
+      "literales": [
+        "Regulatory Permissions | FCA FRN 838656 | Archax Part of Archax Grou"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "archax-cnmv",
+      "url": "https://www.cnmv.es/portal/consultas/listadoentidad?id=1&tipoent=0",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:33:59.112Z",
+      "literales": [
+        ". EDIFICIO 2. PLANTA 1ª. - 28033 MADRID ARCHAX MARKETS EUROPE, S.V., S.A. Número y fecha de registro oficial: 289",
+        ".A. Número y fecha de registro oficial: 289 - 08/08/2019 Dirección: CALLE PINAR 5, 5º - 28006 MA"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "archax-eu",
+      "url": "https://eu.archax.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:33:59.157Z",
+      "literales": [
+        "truments. All services are currently in pre-launch preparation. Multilateral Trading Facil",
+        "stribution of securities products to EU professional and institutional clients across all EEA jurisdictions. L",
+        "rvices Company Contact Us Archax Europe Register Interest CNMV AUTHORISED · MIFID II · SOCIEDAD D"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "backed-web",
+      "url": "https://backed.fi/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:03.760Z",
+      "literales": [
+        "- Tokenized Assets Docs Issuer Platform xStocks Ecosystem Company News Contact DeFi Da"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "xstocks-legal",
+      "url": "https://docs.xstocks.fi/docs/product-legal-overview",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:03.904Z",
+      "literales": [
+        "uctured financial instruments issued by Backed Assets (JE) Limited, a Jersey company registered with the J",
+        "regated accounts with no commingling. A base prospectus approved by the Liechtenstein FMA is passportable across the EEA. Iss",
+        ". Distribution Restrictions xStocks are not marketed, offered, or solicited in the United States, to U.S. Persons, or in any other prohi"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "blocksquare-web",
+      "url": "https://blocksquare.io/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:05.835Z",
+      "literales": [
+        "Blocksquare | Tokenization infrastructure for real estate. Products TOKENIZATION PROTOCOL Spring ",
+        "m Announcements, articles and more Docs Send Inquiry Tokenization infrastructure for real es"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "blocksquare-terms",
+      "url": "https://blocksquare.io/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:05.835Z",
+      "literales": [
+        "nology backbone for a new market MARKET Regulation Available soon DeFi Available soon ABOUT US Company Le",
+        ", CV VC Headquarters Križevniška 8 1000 Ljubljana Slovenia EU Branch office Dammstrasse 1"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "centrifuge-github",
+      "url": "https://raw.githubusercontent.com/centrifuge/protocol/main/README.md",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:05.981Z",
+      "literales": [
+        " Protocol The Centrifuge Protocol is an open-source, decentralized protocol for tokenizing and distributing financial products across multiple blockchain networks. Bu",
+        "s to create diverse financial products, from permissioned investment funds to freely tradable tokenized assets, onchain loans, and custom financial st",
+        "per/protocol/security/) to date, and is currently live on [11 blockchains](https://docs.centrifuge.io/developer/pr"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "courtyard-docs",
+      "url": "https://docs.courtyard.io/courtyard",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:08.804Z",
+      "literales": [
+        "daries of how people collect and trade. Courtyard.io is a first-of-its-kind marketplace and tokenization service that enables anyone to easily own and t",
+        " enables anyone to easily own and trade physical collectibles on the blockchain, unlocking greater tr",
+        "from shipping delays to outright scams. Once tokenized and vaulted, collectibles can be bought and sold instantly worldwide without needing to be moved a",
+        "BOUT COURTYARD.IO What is Courtyard.io? Vault Your Cards Watches TECHNOLOGY Overview Proof of In"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "courtyard-terms",
+      "url": "https://docs.courtyard.io/courtyard/logistics-and-legal/user-agreements/terms-of-service",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:11.275Z",
+      "literales": [
+        "herein as “you”, “your”, or “User”) and Courtyard Inc., a Delaware Corporation with an office at 1550 Mission Street, "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "figure-web",
+      "url": "https://figure.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:15.120Z",
+      "literales": [
+        "Figure - Fast, Easy Online HELOC Lender Lending , Collapsed Markets , Co"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "figure-open",
+      "url": "https://www.figuremarkets.com/disclosures/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:15.391Z",
+      "literales": [
+        "isclosures Figure Markets Cookie Policy Figure Securities, Inc. Disclosures Form CRS Relationship Summa",
+        "st Policy Exchange and ATS Trading Fees Figure Markets Ireland Terms Of Use Customer Agreement Privacy"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "figure-finra",
+      "url": "https://files.brokercheck.finra.org/firm/firm_307093.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:34:17.599Z",
+      "literales": [
+        " BrokerCheck Report FIGURE SECURITIES, INC. CRD# 307093 Section Title Page(s) Repor",
+        "eck Report FIGURE SECURITIES, INC. CRD# 307093 Section Title Page(s) Report Summary 1 ",
+        " and territories Is this brokerage firm currently suspended with any regulator? No This firm conducts 3 types of businesse"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "fireblocks-web",
+      "url": "https://fireblocks.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:18.157Z",
+      "literales": [
+        "Fireblocks | Digital Asset & Stablecoin Infrastructure Sign in Products Solutions Developers R"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "fireblocks-trust",
+      "url": "https://www.fireblocks.com/trustco",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:19.080Z",
+      "literales": [
+        "y Fireblocks’ Cutting-Edge Technology | Fireblocks Trust Company Sign in Products Solutions Deve"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "nydfs-virtual",
+      "url": "https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses",
+      "estado": 200,
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:34:25.493Z",
+      "literales": [
+        " and Money Transmitter Licenses 2023-02 Fireblocks Trust Company, LLC Limited Purpose Trust Charter 2024-08 GalaxyOne Prime NY LLC Virtual "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "franklin-benji",
+      "url": "https://digitalassets.franklintempleton.com/benji/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:26.070Z",
+      "literales": [
+        "lin OnChain U.S. Government Money Fund (FOBXX). Explore Benji Contracts 1 share of FO",
+        "y Fund (FOBXX). Explore Benji Contracts 1 share of FOBXX = 1 BENJI token The Fund’s transfer agent maintai"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "franklin-prospectus",
+      "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+      "estado": "pdf",
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:26.908Z",
+      "literales": [
+        " FRANKLIN ONCHAIN U.S. GOVERNMENT MONEY FUND™ FRANKLIN TEMPLETON TRUST Prospectus Au",
+        "adian residents. Similarly, the Fund is not registered, and shares of the Fund have not been qualified for distribution, in any member country of the European Union (EU) or European Economic Area (EEA), a"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "inx-web",
+      "url": "https://inx.co/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:28.780Z",
+      "literales": [
+        "INX One Platform Trade Republic offerings Get Started Login Buy ● Sell "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "inx-finra",
+      "url": "https://files.brokercheck.finra.org/firm/firm_162182.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:34:29.010Z",
+      "literales": [
+        " BrokerCheck Report INX SECURITIES, LLC CRD# 162182 Section Title Page(s) Repor",
+        "erCheck Report INX SECURITIES, LLC CRD# 162182 Section Title Page(s) Report Summary 1 ",
+        " and territories Is this brokerage firm currently suspended with any regulator? No This firm conducts 3 types of businesse"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "inx-disclosure",
+      "url": "https://inx.co/funds-availability-disclosure",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:29.611Z",
+      "literales": [
+        "sclaimers Funds Availability Disclosure INX SECURITIES, LLC (“INX SECURITIES”) PLATFORM FUNDS ",
+        "the INX Securities platform are held by BMO Harris Bank (“BMO”). All decisions and "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "lofty-web",
+      "url": "https://lofty.ai/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:31.125Z",
+      "literales": [
+        "AI Investing App About Lofty Lofty is a fractional U.S. real estate investing platform where visitors can b"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "lofty-terms",
+      "url": "https://www.lofty.ai/terms",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:32.677Z",
+      "literales": [
+        "with the SEC or Any Other Agency We are not registered with the U.S. Securities and Exchange Commission as a national securities exchange or in any other capacity. You understand and acknowledge that we"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "maple-web",
+      "url": "https://maple.finance/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:33.052Z",
+      "literales": [
+        "liquid asset, open to global investors (non-US) Start Earning Maple Institutional - Se"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "maple-terms",
+      "url": "https://docs.maple.finance/legal/interface-terms-of-use-syrupusdc-and-syrupusdt",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:33.674Z",
+      "literales": [
+        "ure or error-free basis. The Company is not registered in any capacity with any regulatory body in any jurisdiction. You understand and"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "maple-institutional",
+      "url": "https://maple.finance/earn/maple-institutional",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:36.435Z",
+      "literales": [
+        "Maple Institutional - Secured Lending Maple Brings Onchain "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "midas-web",
+      "url": "https://midas.app/llms.txt",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:37.785Z",
+      "literales": [
+        "y and native composability across DeFi. Midas issues mTokens: permissionless, yield-bearing tokens t",
+        ") and instant liquidity. ## Products - [mTBILL](https://midas.app/mtbill): The mTBILL ",
+        "es deployed across on-chain markets. - [mF-ONE](https://midas.app/mfone): The mF-ONE t",
+        "ve Debt strategy, the same portfolio as mGLOBAL: short-duration, investment-grade asset"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "midas-mtbill",
+      "url": "https://www.mfsa.mt/wp-content/uploads/2026/07/Midas-Software-GmbH-Base-Prospectus-Document-dated-17-July-2026.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:34:38.112Z",
+      "literales": [
+        "ctus is dated 17 July 2026 and has been approved by the Liechtenstein Financial Market Authority (FMA) as competent authority under Regu",
+        "SIS CH1392624172 mHyperBTC DE000A4AQV70 mTBILL CH1371002986 mRe7ETH DE000A4AT408 mEDGE CH1423036651"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "midas-old-prospectus",
+      "url": "https://www.mfsa.mt/wp-content/uploads/2024/11/Midas-Software-GmbH-Base-Prospectus-Document-dated-17-July-2024.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:34:39.212Z",
+      "literales": [
+        " This Base Prospectus is dated 17 July 2024 and has been approved by the Liechtenst"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "ondo-web",
+      "url": "https://ondo.finance/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:40.266Z",
+      "literales": [
+        "freely transferable and usable in DeFi. Not Available in US Discover Ondo Stocks USDY The world's l",
+        "ot Available in US Discover Ondo Stocks USDY The world's leading permissionless yiel",
+        "ield. Not Available in US Discover USDY OUSG Built for institutional investors, OUSG"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "ondo-usdy-access",
+      "url": "https://docs.ondo.finance/general-access-products/usdy/eligibility",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:40.292Z",
+      "literales": [
+        "t 2027 Terms USDY Eligibility Copy page USDY follows the same eligibility requirements as Ondo Stocks. See Ondo Stocks Eligibility for the pr"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "openeden-web",
+      "url": "https://openeden.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:41.808Z",
+      "literales": [
+        "nd interoperable tokenized finance. 01. TBILL Tokenized US Treasury bills Short-durat"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "openeden-intro",
+      "url": "https://docs.openeden.com/tbill/introduction",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:42.289Z",
+      "literales": [
+        "”). The TBILL token's token issuer is a registered professional fund (“Fund”) regulated by the British Virgi"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "openeden-onboarding",
+      "url": "https://docs.openeden.com/tbill/investor-onboarding",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:44.425Z",
+      "literales": [
+        "nvestor Onboarding The TBILL Vault is a permissioned protocol, meaning an Investor must meet specific",
+        "t Business Act 2010 (“SIBA”) and to US “Accredited Investors” within the meaning of Rule 501(a) of R"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "paxg-web",
+      "url": "https://www.paxg.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:45.238Z",
+      "literales": [
+        "ved. For EU visitors: PAXG is currently not available to residents of the European Union. Any mention of third-party companies, ",
+        "S. national trust bank regulated by the Office of the Comptroller of the Currency. Reserves are held bankruptcy-remote an"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "paxg-nydfs",
+      "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr1909051",
+      "estado": 200,
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:34:45.761Z",
+      "literales": [
+        "cked Virtual Currency in New York State Paxos Trust Company LLC, an Existing DFS Licensee, is Now A",
+        "S Licensee, is Now Authorized to Offer “PAX Gold” DFS Also Authorizes Paxos to Offer “BU"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "reental-web",
+      "url": "https://reental.co/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:47.061Z",
+      "literales": [
+        "orma de inversión inmuebles tokenizados Proyectos Token $RNT Wealth Reental Club About Us"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "reental-faq",
+      "url": "https://www.reental.co/en/faqs",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:48.732Z",
+      "literales": [
+        "tate sector quickly, easily and safely. Any adult user can register and invest after passing the KYC (Know Your Custom",
+        "ited States, they are required to be an accredited investor. ‍ What is the investment process like?"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "reental-emision",
+      "url": "https://www.reental.co/en/corporate/reental-lanza-la-primera-emision-de-un-security-token-inmobiliario-en-espana-autorizado-por-la-cnmv",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:49.651Z",
+      "literales": [
+        "Reental launches the first real estate Security Token in Spain | Reental Projects RNT Token W",
+        "urity token in Spain, authorized by the CNMV Reental launches the first issue of a r"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "republic-web",
+      "url": "https://help.republic.com/en/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:52.597Z",
+      "literales": [
+        "Home | Republic Europe Help Center Skip to main content Advice",
+        "aye and 1 other 7 articles 3. Exploring investment opportunities You're all set! Learn mor"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "republic-entities",
+      "url": "https://www.finra.org/about/entities-we-regulate/funding-portals-we-regulate",
+      "estado": 200,
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:34:52.778Z",
+      "literales": [
+        "(s): 767 Atchison St Pasadena, CA 91104 OpenDeal Portal LLC SEC File No.: 7-167 Other Name(s): Repu",
+        "91104 OpenDeal Portal LLC SEC File No.: 7-167 Other Name(s): Republic Website URL(s):",
+        " LLC SEC File No.: 7-167 Other Name(s): Republic Website URL(s): https://republic.co; ht"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "republic-finra",
+      "url": "https://files.brokercheck.finra.org/firm/firm_291387.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:34:53.472Z",
+      "literales": [
+        " BrokerCheck Report OPENDEAL BROKER LLC CRD# 291387 Section Title Page(s) Repor",
+        "erCheck Report OPENDEAL BROKER LLC CRD# 291387 Section Title Page(s) Report Summary 1 ",
+        " and territories Is this brokerage firm currently suspended with any regulator? No This firm conducts 5 types of businesse"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "securitize-web",
+      "url": "https://securitize.io/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:54.057Z",
+      "literales": [
+        "Securitize | The Leading Tokenization Platform Sec"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "securitize-finra",
+      "url": "https://files.brokercheck.finra.org/firm/firm_283256.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:34:56.101Z",
+      "literales": [
+        " BrokerCheck Report SECURITIZE MARKETS, LLC CRD# 283256 Section Title Page(s) Repor",
+        "eck Report SECURITIZE MARKETS, LLC CRD# 283256 Section Title Page(s) Report Summary 1 ",
+        " and territories Is this brokerage firm currently suspended with any regulator? No This firm conducts 3 types of businesse"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "spiko-web",
+      "url": "https://spiko.io/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:56.785Z",
+      "literales": [
+        "nder EU rules Our flagship products are UCITS approved by the French regulatory authorities. Spiko is a MiFID-authorized investment"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "spiko-access",
+      "url": "https://www.spiko.io/use-cases/web3",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:34:56.952Z",
+      "literales": [
+        "d Resolution Authority (ACPR) under no. 19183. This regulatory authorization may be v",
+        " zero transaction fees Subscribe to and redeem fund shares directly in USDC or EURC. No need for o",
+        "ent legislation by our banking partner, CACEIS Bank, a subsidiary of the Crédit Agrico"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "spiko-amf",
+      "url": "https://geco.amf-france.org/back-office/funds/compartment/c79399",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:02.049Z",
+      "literales": [
+        "c79399\",\"cmpAmfId\":\"FDS79399\",\"cmpNom\":\"SPIKO EU T-BILLS MONEY MARKET FUND\",\"typeDernAuto\":\"AGR\"",
+        "\",\"cmpStatutCode\":\"VIV\",\"cmpStatutLib\":\"Vivant\",\"cmpSouscrDedCode\":\"TOUS\",\"cmpSouscrDe",
+        "ouscrDedCode\":\"TOUS\",\"cmpSouscrDedLib\":\"Tous souscripteurs\",\"prdId\":\"p79397\",\"cmpClssFndAmfCode\":\""
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "superstate-web",
+      "url": "https://superstate.co/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:02.347Z",
+      "literales": [
+        "r global 24/7 access and DeFi use-cases FundOS Reach new investors with a platform bui"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "superstate-ustb",
+      "url": "https://superstate.com/assets/ustb",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:02.523Z",
+      "literales": [
+        "Superstate - USTB - Invesco Short Duration US Government Securities Fund Issuers Investors Assets About Sign In ",
+        "ent Securities Fund (the \"Fund\") offers Accredited Investors and Qualified Purchasers access to short-duration Treasury Bills",
+        "ersely affect Shareholders. The Fund is not registered as an investment company under the Investment Company Act and is"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "swarm-web",
+      "url": "https://docs.swarm.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:04.695Z",
+      "literales": [
+        "C REFERENCE Smart contracts Audits APIs KYC Select ABOUT About us Careers Terms Pri"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "swarm-terms",
+      "url": "https://docs.swarm.com/about/terms/tos",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:07.165Z",
+      "literales": [
+        "ship (“Swarm Markets Contract“) between Swarm Capital GmbH (“Swarm Markets“) with its current addr",
+        "ional Sale of Goods. 11.4 The courts of Berlin, Germany have exclusive jurisdiction to"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "taurus-web",
+      "url": "https://taurushq.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:07.562Z",
+      "literales": [
+        "mpromising speed or security. Regulated FINMA, DORA compliant. Scrutinized like a ban",
+        "urus SA - securities firm license), and CySEC (Taurus Europe - MiFID license), audite",
+        "xchange Commission (license no 465/26). TDX is an organized trading facility operated by Taurus SA, not a stock exchange. Please note that"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "taurus-disclosure",
+      "url": "https://www.taurushq.com/legal/taurus-sa-terms/important-risk-regulatory-disclosure/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:09.610Z",
+      "literales": [
+        "inancial Market Supervisory Authority (“FINMA”), Laupenstrasse 27, CH-3003 Bern, Swit",
+        "ovides financial services solely on an “execution-only” basis. Consequently, clients are infor"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "taurus-finma",
+      "url": "https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/pdf/beh.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:35:11.073Z",
+      "literales": [
+        "and Bank 3 Sygnum Bank AG Zürich Bank 5 Taurus SA Genève Securities firm 5 Thurgauer Kantonalbank Weinfelden Ban"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tokeny-web",
+      "url": "https://tokeny.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:12.243Z",
+      "literales": [
+        "experts. Home What To Tokenize Products T-REX Platform T-REX Engine How It Works Reso"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tokeny-terms",
+      "url": "https://tokeny.com/general-terms-of-service/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:12.292Z",
+      "literales": [
+        "he Services are intended to be provided solely to professional clients, not consumers. Having considered the characteristics "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tzero-web",
+      "url": "https://tzero.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:15.639Z",
+      "literales": [
+        "ite of services, we are an SEC-licensed transfer agent, providing real-time time investor mana"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tzero-company",
+      "url": "https://tzero.com/company",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:15.892Z",
+      "literales": [
+        "ative Trading System (ATS), operated by tZERO Securities, LLC, is SEC-regulated for the trading of di",
+        "gor: Registered Broker-Dealer Custodian tZERO Digital Asset Securities, LLC is authorized to custody, clear, and se"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tzero-finra",
+      "url": "https://files.brokercheck.finra.org/firm/firm_123421.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:35:18.311Z",
+      "literales": [
+        " BrokerCheck Report TZERO SECURITIES, LLC CRD# 123421 Section Title Page(s) Repor",
+        "Check Report TZERO SECURITIES, LLC CRD# 123421 Section Title Page(s) Report Summary 1 ",
+        " and territories Is this brokerage firm currently suspended with any regulator? No This firm conducts 7 types of businesse"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "paxg-occ",
+      "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:35:18.843Z",
+      "literales": [
+        " Trust Banks Active As of 11/30/2026 CHARTER NO NAME ADDRESS (LOC",
+        "Boulevard Dallas TX 91405 6075626 25379 Paxos Trust Company, National Association 71 Fifth Avenue New York NY 91404 60991"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "spiko-regafi",
+      "url": "https://www.regafi.fr/pages/fiche-banque/?refine.id_referentiel=751211",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:19.350Z",
+      "literales": [
+        "gue : FR EN Retour à la page précédente Spiko Finance Banque, paiement, investissement PSI Pe",
+        " de services d'investissement Codes CIB 19183 Depuis le 15/12/2025 Autorisations en F"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "spiko-regafi-pasaporte-es",
+      "url": "https://www.regafi.fr/pages/fiche-banque/?refine.id_referentiel=751211",
+      "estado": 200,
+      "metodo": "API pública de REGAFI (prd-banque-passeports-sortants), leída con curl (agente por defecto); copia en fuentes/radar-spiko-regafi-pasaporte-es.txt (SHA-256 fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6, 2026-12-10T09:57:41Z)",
+      "capturadoEl": "2026-12-10T09:57:41Z",
+      "ok": true,
+      "urlLeida": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+      "copia": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+      "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6",
+      "literales": [
+        "ESPAGNE",
+        "Libre prestation de services"
+      ],
+      "manual": "La página de REGAFI pinta sus datos con JavaScript; se lee la API pública de pasaportes salientes del mismo registro."
+    },
+    {
+      "id": "spiko-cnmv-iic",
+      "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:19.374Z",
+      "literales": [
+        "de vehículos de inversión extranjeros - SPIKO SICAV - Datos generales Aviso de cookies Este",
+        "al Fecha registro oficial Tipo IIC País 2380 30/01/2026 SICAV FRANCIA Datos generales Entidades",
+        "0/01/2026 SICAV FRANCIA Datos generales Entidades comercializadoras Datos generales IIC Comunitaria IIC Suj"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "spiko-cnmv-lps",
+      "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:20.885Z",
+      "literales": [
+        "rsión extranjeras en libre prestación - SPIKO FINANCE SASU - Datos generales Aviso de cookies Este",
+        "Registro Oficial Fecha registro oficial 5325 14/01/2026 Datos generales Sociedades gestionadas ",
+        "e servicios de inversión extranjeras en libre prestación - SPIKO FINANCE SASU - Datos generales "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "alterna-web",
+      "url": "https://alterna-z.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:21.391Z",
+      "literales": [
+        "円から始める資産運用 keyboard_arrow_down 現在募集中の案件 三井物産株式会社 第1回個人向け無担保セキュリティトークン社債 社債間限定同順位特約付 譲渡制限付 利率 1.80~2.40 % 期間 1 年",
+        "）であり、仮条件です。利率及び格付は2027年1月5日に決定及び取得予定です。 仮申込受付中 詳細 現在運用中の案件 想定利回り 4.0 % 投資金額 10 万円〜 ※想定",
+        "R&I ） ※利率は税引き前の利率（年率換算）であり、仮条件です。利率及び格付は2027年1月5日に決定及び取得予定です。 仮申込受付中 詳細 現在運用中の案件 想定利回り 4.0 %",
+        "2 東京都中央区日本橋堀留町1-9-8 人形町PREX 4階 金融商品取引業者：関東財務局長（金商）第3277号 加入団体： 日本証券業協会、一般社団法人 第二種金融商品取引業協会、一般社団法",
+        "座開設をお申し込みいただけます。 ※口座開設のお申し込み時点で、18歳未満の方、日本非居住者のお客様は口座開設できませんので、あらかじめご了承ください。 ※口座開設には所定の審査がございます。 また、"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "amundi-indice",
+      "url": "https://about.amundi.com/article/amundi-extends-tokenisation-index-investing",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:25.675Z",
+      "literales": [
+        ".05.26 Amundi announces the launch of a tokenised share class of a flagship European equity index fun",
+        " new share class has been issued on the public Ethereum blockchain. It remains fully integrated"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "blackrock-hkd",
+      "url": "https://www.blackrock.com/hk/en/investment-ideas/hkd-digital-liquidity-fund",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:26.588Z",
+      "literales": [
+        "BlackRock HKD Digital Liquidity Fund | BlackRock Skip to content BlackRock i",
+        "amlined processes with tokenization For tokenized units, blockchain-based records can simplify "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "finexity-bono",
+      "url": "https://finexity-group.com/investor-relations/bond-2026-2030",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:29.540Z",
+      "literales": [
+        "000A5GS8A5 / A5GS8A ISIN / WKN Series B DE000A5GS8B3 / A5GS8B Minimum subscription EUR 1,000",
+        "00A5GS8B3 / A5GS8B Minimum subscription EUR 1,000.00 Subscribe 2026/2030 Bond ASubscribe "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "finexity-terminos",
+      "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:35:29.620Z",
+      "literales": [
+        "ied crypto custodian Tangany GmbH OFFER Public offer in Germany only, 06.11.2026 to 05.11.2027 · no securiti",
+        "ST VOLUME COUPON TERM DATES up to €4.5m 6M Euribor + 6.00% 27.11.2026 – 27.11.2030 27.05. · 27.11."
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "groma-reit",
+      "url": "https://www.gromareit.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:30.251Z",
+      "literales": [
+        "lable to accredited investors under the Regulation D 506(c) exemption as further described in the S",
+        "he official record of shares is held by Colonial Stock Transfer. Questions may be directed to investor-"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "groma-invertir",
+      "url": "https://invest.groma.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:30.293Z",
+      "literales": [
+        "oducing real estate. Invest through our Wefunder campaign, or buy direct and hold your s",
+        ", or buy direct and hold your shares as GromaCoin. INVEST ON WEFUNDER BUY GROMACOIN DIREC"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "liqi-web",
+      "url": "https://www.liqi.com.br/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:33.097Z",
+      "literales": [
+        "vo Mercado de Capitais Brazil Journal • Liqi lança stablecoin BRLD para levar o \"real programável\" ao merc",
+        "eal programável\" ao mercado de capitais Investimentos em tokens agora ficam em tokens.liqi.com.br — Clique aqui Para investir Para empres",
+        "rnança e menos custo. Liqi Distribuição Captação via marketplace da Liqi, conectando sua operação a uma base cre",
+        "okenizadas. Segurança em primeiro lugar Infraestrutura regulada pela CVM e Banco Central, com smart contracts auditados e govern"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tohkn-emisiones",
+      "url": "https://www.tohkn.com/en/issuances",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:33.771Z",
+      "literales": [
+        "nts before investing. Asset Name Status IBER1 Iberplastic Recycling Expansion Open MM",
+        "horized in the Republic of El Salvador (PSAD-0016). Services are provided by MIO3, S.A. d",
+        " National Commission of Digital Assets (CNAD). Public Offerings TOHKN provides acces"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tohkn-condiciones",
+      "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:36.023Z",
+      "literales": [
+        "(App Stores), B (Prohibited Persons and Restricted Jurisdictions), C (Definitions), and D (Country/Rail ",
+        "OHKN is a registered trademark owned by MIO3, Sociedad Anónima de Capital Variable, "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "raiz-web",
+      "url": "https://raiz.finance/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:37.866Z",
+      "literales": [
+        "Raíz · Invierte en real estate tokenizado Saltar al contenido Cómo funciona Proye",
+        "o por Grupo ECIPSA Invertí en ladrillos desde USD 50 Comprá fracciones de propiedades reales",
+        "leo y escribanía Trazabilidad on-chain (Polygon) Costos Comisiones e impuestos altos Ap"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tokeniza-web",
+      "url": "https://tokeniza.com.br/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:39.224Z",
+      "literales": [
+        "ativos reais de forma simples, segura e regulada pela CVM. Com o app da Tokeniza, você acessa opo"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tokeniza-invista",
+      "url": "https://tokeniza.com.br/invista/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:40.133Z",
+      "literales": [
+        "sos Fale Conosco Aprenda ABRA SUA CONTA Invista em ativos reais tokenizados Conheça as ofertas disponíveis na Token",
+        "orização da CVM Política de Privacidade Regulamentação Crowdfunding Código de Conduta Material didático Kno"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "etherfuse-web",
+      "url": "https://etherfuse.com/es",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:41.328Z",
+      "literales": [
+        " dinero y operaciones transfronterizas. Bonos soberanos tokenizados para float, asignación de tesorería y r",
+        "Bonos de gobierno tokenizados: CETES, Treasuries, Gilts Productos Mercados R",
+        "on Avalanche Transparencia en cada paso Prueba de reservas mensual, custodios regulados y contratos inteli"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hator-web",
+      "url": "https://hatorsecurities.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:45.237Z",
+      "literales": [
+        " Entidad regulada en El Salvador por la Comisión Nacional de Activos Digitales (CNAD) y la Superintendencia del Sistema Finan",
+        "servicios Bitcoin, consulte ssf.gob.sv. Hator S.A.S de C.V. · 5ª Calle Poniente y 101 Avenida Norte"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "realtokn-inversores",
+      "url": "https://www.realtokn.com/en/investors.html",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:46.880Z",
+      "literales": [
+        "l Assets Commission (CNAD) under number PSAD-0023. Registration with the CNAD does not im",
+        "its own investor profile. * I authorize Pulpo Fintech, S.A. de C.V. (Real Tokn) to process my"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bloktok-web",
+      "url": "https://www.bloktok.io/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:50.849Z",
+      "literales": [
+        "es © 2026 Bloktok SpA · Santiago, Chile EN PROCESO REGULATORIO CMF · LEY FINTEC 21.521 Tu privacidad En Bl",
+        "nfraestructura. Consultoría, plataforma white label y operación integral — en un solo partn"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bit2me-stx-cnmv",
+      "url": "https://blog.bit2me.com/es/bit2me-stx-obtiene-la-autorizacion-de-la-cnmv-para-lanzar-su-bolsa-de-valores-nativa-en-blockchain/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:50.980Z",
+      "literales": [
+        "litante para operar la infraestructura. Licencia SNL bajo el Régimen Piloto DLT (octubre 2026): la autorización definit",
+        "n euros. La licencia SNL, junto a la de Agencia de Valores, habilita a STX para gestionar los inst"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "assetera-web",
+      "url": "https://www.assetera.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:51.229Z",
+      "literales": [
+        " made available via Assetera's Austrian MiFID II license. Each token is backed by the st",
+        "tors Media Contact us EN Go to Platform Your gateway to invest in tokenised securities See our Services Contact Us Register on"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "estating-web",
+      "url": "https://www.estating.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:51.586Z",
+      "literales": [
+        "The first end-to-end platform built for regulated investment professionals. Curated asset opportunities. Instituti"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "estating-alianza",
+      "url": "https://www.estating.com/press-releases/estating-and-reental-sign-strategic-partnership-connecting-institutional-infrastructure-and-tokenised-investment-rails",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:54.665Z",
+      "literales": [
+        " 26th October 2026 — Estating S.A., the Luxembourg-domiciled infrastructure platform for real-world assets, and Reental, the Spanish-US platform f"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "seturion-web",
+      "url": "https://group.boerse-stuttgart.com/en/seturion/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:54.947Z",
+      "literales": [
+        "Career Deutsch Home > seturion seturion The European settlement platform for tokenized assets. Jointly turning the vision of a unifie",
+        "en architecture with easy connectivity; public and private blockchains supported; settlement against central bank money "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "digishares-web",
+      "url": "https://digishares.io/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:54.976Z",
+      "literales": [
+        "DigiShares | Asset Tokenization Platform Loading… Products Platform Capabilities",
+        " Advanced (White-label + APIs) Advanced Enterprise pricing: Starting from €50,000 €1500/mo. €60/mo"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "ctrlalt-web",
+      "url": "https://ctrl-alt.co/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:57.233Z",
+      "literales": [
+        "ted by the Financial Conduct Authority (FRN: 1045023). Our registered address is 86-90 Paul ",
+        " 24th May 2025 with VASP Licence Number VL/25/05/002 © Ctrl Alt – 2026 Ctrl Alt does not pro"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "digift-comunicado-hines",
+      "url": "https://www.prnewswire.com/news-releases/digift-collaborates-with-hines-to-bring-tokenized-access-to-institutionalquality-global-real-estate-302678381.html",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:35:58.149Z",
+      "literales": [
+        "SINGAPORE, Feb. 3, 2026 /PRNewswire/ -- DigiFT, a regulated digital asset exchange for institutional-grade real-world assets (\"RWAs\"), today announced a strategic c",
+        "ored and managed real estate portfolio. Available exclusively to Accredited Investors, Professional Investors, and Institutional Investors, the offering gives tokenized access to",
+        "for tokenized real-world assets (RWAs), regulated by the Monetary Authority of Singapore (MAS) and the Hong Kong Securities and Futures Commission (SFC). The platform offers end-to-end digital",
+        "g and operating expertise, while DigiFT provides licensed issuance, distribution, and secondary market infrastructure across global capital markets. The coll"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "sdax-listados",
+      "url": "https://www.sdax.co/listings/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:02.590Z",
+      "literales": [
+        "lds a Capital Markets Services licence (CMS100573) issued by the Monetary Authority of Si",
+        "registration no. 201914688R and holds a Recognised Market Operator licence issued by the Monetary Authorit",
+        "on our platform, powered by blockchain. For Accredited Investors (AI) only. Currently Trading Name Type Risk Regio"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "terazo-web",
+      "url": "https://www.terazo.network/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:03.380Z",
+      "literales": [
+        "ondary market trading Join The Waitlist IFSCA’s Regulatory Sandbox Framework Introduc",
+        "| Asset Tokenization Platform Invest in ORYXHow it worksAbout us Log in Invest in gl"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "terazo-oryx",
+      "url": "https://www.terazo.network/invest-in-oryx",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:04.427Z",
+      "literales": [
+        "iption 100% Subscribed Secondary Access Tokens starting as low as USD $1000, subject to availability. Join the wait"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tokinvest-vara",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/tokinvest-dmcc/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:06.485Z",
+      "literales": [
+        "Tokinvest DMCC - VARA العربية MENU VIRTUAL ASSET SERVI",
+        " Business Centre, Dubai, UAE Reference: VL/2024/12/004 Website URL: https://tokinvest.capital/",
+        "onal Investors, Qualified Investors and Retail Investors. Status: Active CMA Registration Number"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tokinvest-web",
+      "url": "https://tokinvest.capital/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:06.551Z",
+      "literales": [
+        "Tokinvest How it works What you can buy Tokenise with us Questions Log in Open app Invest in wha"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "prypco-mint",
+      "url": "https://help.prypco.com/mint/en/articles/13627737-how-to-invest-in-tokenized-real-estate-on-prypco-mint",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:10.680Z",
+      "literales": [
+        "eal estate through tokenized ownership, starting from AED 1,000. Each investment is backed by real prop",
+        "the blockchain, and registered with the Dubai Land Department (DLD). How to invest on PRYPCO Min",
+        "an invest. ​ ​Important: PRYPCO Mint is currently available to Emirates ID holders only. ​ 3. Browse available properties ​Once"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "mesh-sobre",
+      "url": "https://www.mesh.trade/about-us/",
+      "estado": 200,
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:36:13.925Z",
+      "literales": [
+        " capital markets into one elegant flow: Asset Origination, Issuance, and Tokenisation. Primary and Secondary Market Mechanism"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "mesh-bcfs",
+      "url": "https://www.mesh.trade/im/bcfs/",
+      "estado": 200,
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:36:15.441Z",
+      "literales": [
+        " Mesh Trade South Africa (Pty) Ltd is a licensed Financial Services Provider (53710) and an Accountable Institution register"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "oaksvale-web",
+      "url": "https://oaksvale.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:22.094Z",
+      "literales": [
+        "mited, a company registered in Nigeria (RC: 7194242) and Tanzania (RN: Z0000271022). © 2026",
+        "Oaksvale | Tokenized African Real Estate Products How it Works Resources Contact"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "cradle-web",
+      "url": "https://cradlemarkets.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:24.560Z",
+      "literales": [
+        "al-world assets on-chain. Cradle is the regulated home for tokenized African securities — from local-currency stablecoins to li",
+        " SFCG $34.10 +0.86% $1,528.74 $1,528.74 Nairobi Securities Exchange Kenya Power KPLC $4.93 +0.41% $921.65 $"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "shard-web",
+      "url": "https://shard.africa/",
+      "estado": 200,
+      "metodo": "HTML público leído con curl (agente por defecto, sin sesión); la copia es su texto, sin etiquetas; copia en fuentes/radar-shard-web.txt (SHA-256 ea68002b6bb4fa05abe98607e475335489c266aae0183f7a31006a957a86eec8, 2026-12-10T09:57:32Z)",
+      "capturadoEl": "2026-12-10T09:57:32Z",
+      "ok": true,
+      "urlLeida": "https://shard.africa/",
+      "copia": "fuentes/radar-shard-web.txt",
+      "sha256": "ea68002b6bb4fa05abe98607e475335489c266aae0183f7a31006a957a86eec8",
+      "literales": [
+        "Private beta opening soon",
+        "Join waitlist",
+        "Shard Prime Ltd",
+        "We work with relevant authorities and independent partners to verify assets",
+        "any country-specific restrictions will depend on the investment and applicable regulations",
+        "Min. invest ₦500K"
+      ],
+      "manual": "La captura se quedó con la página a medio pintar; el servidor sí envía la página entera, y se lee su HTML con curl, sin sesión."
+    },
+    {
+      "id": "luxivana-web",
+      "url": "https://www.luxivana.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:28.788Z",
+      "literales": [
+        "A Trend Capital Group ACN 061 768 670 | AFSL #255475. MENU Home About Calculator FAQ LEARN A",
+        "ss private assets and other investments from $25,000 with real-time ownership, transparent r"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tangiblex-web",
+      "url": "https://www.tangiblex.com.au/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:30.324Z",
+      "literales": [
+        "nities are originated and structured by licensed AFSL fund managers through unit trust or managed investmen",
+        "ion Behind TangibleX Ready to invest in tokenised real-world-assets? Join TangibleX to explore a world of d"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "caliber-nota",
+      "url": "https://www.caliberco.com/caliber-goes-live-with-tokenization-of-three-more-real-estate-offerings/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:30.833Z",
+      "literales": [
+        "Caliber Goes Live with Tokenization of Three More Real Estate Offerings - Caliber × By browsing this website yo",
+        "tive offering documents. About Caliber (CaliberCos Inc.) Caliber (Nasdaq: CWD) is a real estate"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "okxice-nota",
+      "url": "https://www.okx.com/en-eu/learn/okxice-tsv-launch-going-live",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:33.046Z",
+      "literales": [
+        "ble assets around the clock on OKXICE’s Tokenized Securities Venue (TSV), found in the TSV tab of the OKX ",
+        " started The venue is available only to eligible U.S.-based OKX Inc. customers who complete identity verification, act"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "libeara-web",
+      "url": "https://libeara.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:35.838Z",
+      "literales": [
+        "— it is entering institutional reality. Incubated by SC Ventures and built on deep capital markets exper",
+        "g l e , m o d u l a r p l a t f o r m . Tokenised Funds Issuance and distribution of regulated ",
+        "Get in Touch 28 Stanley Street, #04-01, Singapore 068737 Solutions About Us Resources Car"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "libeara-ultra",
+      "url": "https://libeara.com/fundbridge-and-libeara-launch-regulated-tokenised-treasury-fund-on-avalanche/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:39.580Z",
+      "literales": [
+        "al and maintain liquidity, ULTRA offers accredited and institutional investors secure, short-duration U.S. Treasury ex",
+        "strategy has been established under the Delta Master Trust, an umbrella unit trust constituted und",
+        " and institutional wallet integrations. FundBridge Capital remains responsible for the fund’s governance and oversight"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hashkey-htoken",
+      "url": "https://group.hashkey.com/en/hashkey-rwa-launches-first-product-under-the-hashkey-htoken-series-advancing-traditional-financial-asset-tokenisation-through-a-one-stop-issuance-solution/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:40.380Z",
+      "literales": [
+        "(“HashKey”, or “the Group”, Stock Code: 3887.HK), a leading digital asset financial ser",
+        "unches First Product Under the HashKey “hToken” Series, Advancing Traditional Financia",
+        "oducts. The aforementioned products are exclusively available to qualified professional investors, and constitute complex financial produ"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "obligate-web",
+      "url": "https://www.obligate.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:41.001Z",
+      "literales": [
+        "ccess regulated on-chain private credit Institutional and qualified investors access private credit and structured pr",
+        "ured products, fully compliant with the Swiss DLT Act. Explore offerings -> ✓ Private credit "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "obligate-otfy",
+      "url": "https://www.obligate.com/otfy",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:41.230Z",
+      "literales": [
+        " redeem directly with the issuer at NAV USD 100,000 minimum investment Dedicated client support Start Onboardi",
+        "is a multi-blockchain token issued by a Luxembourg securitization vehicle pursuant to the Luxembourg Securitisati",
+        "nancial Services Standards Association (VQF), an Anti-Money Laundering Self-Regulat"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "colb-web",
+      "url": "https://www.colb.finance/",
+      "estado": 200,
+      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-colb-web.txt (SHA-256 99f9b73a6f99723bbe9c96535874d8ee978ed04bccb8d7c92e584fc16d09c728, 2026-12-10T09:58:21Z)",
+      "capturadoEl": "2026-12-10T09:58:21Z",
+      "ok": true,
+      "urlLeida": "https://www.colb.finance/",
+      "copia": "fuentes/radar-colb-web.txt",
+      "sha256": "99f9b73a6f99723bbe9c96535874d8ee978ed04bccb8d7c92e584fc16d09c728",
+      "literales": [
+        "registered financial intermediary under Swiss law",
+        "member of ARIF",
+        "Pre-IPO opportunities"
+      ],
+      "manual": "La captura se quedó con el aviso de cookies; leída otra vez con Chromium y el texto completo (el pie legal va en los datos de la página)."
+    },
+    {
+      "id": "colb-canp",
+      "url": "https://www.colb.finance/canp",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:46.402Z",
+      "literales": [
+        " (CANP) Pre-IPO opportunities CANP is a tokenized structured certificate giving investors onchain exposure to th",
+        "n of Anthropic pre-IPO shares, offering qualified investors an exclusive opportunity to participate",
+        "O Anthropic share Min. first investment 25‘000 $USC Risk Rating High Launch Date April 2026"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "m3sixty-mmf",
+      "url": "https://m3sixtyfunds.com/u-s-government-mmf/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:47.562Z",
+      "literales": [
+        "US Government Onchain Money Market Fund MCGXX As Of Market-based NAV 0.9999 12/10/202",
+        " and liquidity and the maintenance of a stable $1.00 net asset value (“NAV”) per share. Overview Performance",
+        "ffered through M3Sixty Capital, LLC, an investment advisor registered with the Securities and Exchange Commission (the “SEC”). Registration does not impl"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hastra-wylds",
+      "url": "https://help.hastra.io/wylds/what-is-wylds",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:47.921Z",
+      "literales": [
+        "re of a reserve pool made up of YLDS, a registered fixed-income security issued by Figure Certificate Company. The reserves may be held as YLDS direc",
+        "5 bps, and from any Prime pool lending. Hastra takes a 50 bps fee. Accrual: Yield accrues to wYLDS holder",
+        ": Stake, use in DeFi, or redeem. Risks: You can lose some or all of your capital. Yield isn't guaranteed, and wYLDS depe"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hastra-prime",
+      "url": "https://help.hastra.io/prime/what-is-prime-%28staked-wylds%29",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:50.934Z",
+      "literales": [
+        "gher annual yield Yield comes from real HELOC lending operations No rebasing - your t"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "backpack-socios",
+      "url": "https://wallet.backpack.exchange/tokenized-stocks/partners",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:51.314Z",
+      "literales": [
+        " infrastructure for tokenized equities. Backpack Securities issues tokenized U.S. stocks and ETFs, each redeemable 1:1 for the underlying",
+        "ies. Each token represents a claim on a special purpose vehicle (SPV) that holds the underlying security, and",
+        "issuance work with Backpack Securities. Who is the issuer? Backpack Securities. Each token represents a claim on a spe"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "backpack-acciones",
+      "url": "https://wallet.backpack.exchange/tokenized-stocks",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:52.227Z",
+      "literales": [
+        "n up Stocks onchain, as they should be. Tokenized stocks and ETFs on Solana. Trade them around the clock, put them ",
+        "kenized securities involve risk and are subject to eligibility and jurisdictional restrictions. Data shown is historical and is not in"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "onre-docs",
+      "url": "https://docs.onre.finance/introduction/onre-tokenized-reinsurance-onyc",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:54.484Z",
+      "literales": [
+        "s this account, it is held in a legally ring-fenced structure in Bermuda and used exclusively to collateralize r",
+        "derwriting short-duration insurance and reinsurance contracts. When capital enters this account, it i"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "onre-app",
+      "url": "https://app.onre.finance/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:56.595Z",
+      "literales": [
+        " tokens accessed through this Interface do not confer any ownership, redemption, governance, or other legal or contractual rights against On Re SAC Ltd. or its affiliates. Digital assets are ",
+        "who is a resident of, or located in, a “Prohibited Jurisdiction” (a full list of which is available in ",
+        "n the footer of the Interface website), including the United States or any country subject to applicable sa",
+        "ing to access institutional-grade yield No onboarding or minimums required Earn points and rewards Earn Now → Inst",
+        "emption at NAV Dedicated client support Regulated by the Bermuda Monetary Authority Start Onboarding →"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hwk-anleihe",
+      "url": "https://www.hwk1365.de/anleihe/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:57.571Z",
+      "literales": [
+        "erschreibung 2026/2031 Die HWK 1365 SE, Holding der Hüttenwerke Königsbronn GmbH, bietet seit dem 1. November 2026 ",
+        "erte Schuldverschreibung 2026/2031 ISIN DE000A5GS3Q2 Rang und Sicherheiten Qualifiziert nach",
+        "ISIN DE000A5GS3Q2 Rang und Sicherheiten Qualifiziert nachrangig, nicht besichert Emissionsvolumen Bis zu EUR 1.365.000 N"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hwk-wib",
+      "url": "https://www.hwk1365.de/wp-content/uploads/2026/11/HWK1365SE_Wertpapier-Informationsblatt.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:36:58.199Z",
+      "literales": [
+        "riert über einen Smart Contract auf der Polygon Blockchain kryptographische Token, die über den Sm",
+        "ederkehrenden Liquiditätsengpässen; die Fortführung der Unternehmenstätigkeit ist nicht gesichert. Sollten die Unternehme"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hsbc-classsd",
+      "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:36:59.715Z",
+      "literales": [
+        "n the App and use RCHKD to access a new tokenised unit class (Class SD)3 of the HSBC Global Money Funds – Hong ",
+        " into wealth with tokenised fund access Minimum subscription of HKD 100 (funded with RCHKD 100)1 via HSBC HK Mo",
+        "e HSBC HK Mobile Banking App (the App). Eligible customers will now be able to activate their stab"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "daiwa-st",
+      "url": "https://www.daiwa.jp/products/securitytoken/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:01.887Z",
+      "literales": [
+        "魅力 新発不動産ST オンライントレードでのお申込方法・サービス時間 新発情報 ただいまお取扱いしている銘柄はございません。 取扱実績はこちらをご確認ください。 ST（セキュリティ・トークン）とは ST",
+        "クン） ST（セキュリティ・トークン） 新発情報 STとは 不動産×STの魅力 新発不動産ST オンライントレードでのお申込方法・サービス時間 新発情報 ただいまお取扱いしている銘柄はございません。 取扱実績",
+        "みます。 4 商品申込画面で、注文数量を入力。次画面で入力内容に誤りがなければ、取引パスワードを入力して、「申込みする」をクリックします。 ※ 本ページに記載している画像はイメージです。 サービス時間 受付時間※1 ",
+        "イント3法律に準拠した金融商品 STはブロックチェーン技術を活用しているものの、従来の有価証券である株式や債券と同じように、金融商品取引法等の規制に従い適切に設計された金融商品です。 ST市場はまだ成長途上 STは上記のようなメリットがある一方で、比較的新しい",
+        "会 一般社団法人第二種金融商品取引業協会 一般社団法人日本STO協会 商号等： 大和証券株式会社 金融商品取引業者 関東財務局長（金商）第108号 ©Daiwa Securities Co.Ltd."
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "sfc-vatp-licenciadas",
+      "url": "https://www.sfc.hk/en/Welcome-to-the-Fintech-Contact-Point/Virtual-assets/Virtual-asset-trading-platforms-operators/Lists-of-virtual-asset-trading-platforms",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:02.595Z",
+      "literales": [
+        " their services to Hong Kong investors: List of licensed virtual asset trading platforms This list sets out the names of virtual",
+        "Company Limited N/A DFX Labs 18/12/2024 BUT670 EXIO Limited N/A EX.IO 18/12/2024 BUY578 Panthertrade (Hong Kong) Limited"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "osl-tkusd",
+      "url": "https://www.osl.com/hk-en/bits/article/osl-taikang-kaitai-usd-money-market-fund",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:04.245Z",
+      "literales": [
+        "kang Kaitai USD Money Market Fund is an SFC-authorized fund investing solely in bank deposits. It m",
+        "th low minimum investment requirements, as low as $1 USD and no subscription or redemption fees,"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "osl-tkusd-faq",
+      "url": "https://www.osl.com/hk-en/support/taikang-kaitai-usd-money-market-fund---introduction-faqs",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:10.724Z",
+      "literales": [
+        "agement (Hong Kong) Limited. The fund's tokenized shares are initially listed, distributed, and custodied on OSL, ensuring a secure and compliant invest"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "conda-devolo",
+      "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:11.405Z",
+      "literales": [
+        "n AT, DE Vermittler CONDA Capital GmbH (zugelassener Dienstleister für Schwarmfinanzierung gemäß VO (EU) 2020/1503; die Zulassung begründet keine staatlic",
+        "end am 30.11.2027 Rückzahlung endfällig Angeboten in AT, DE Vermittler CONDA Capital GmbH (z"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "nyala-registro",
+      "url": "https://www.nyala.de/en/products/electronic-securities",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:12.275Z",
+      "literales": [
+        "sue  Open on Blockchain   Bond Token DEVOLO solutions - Anleihe 2026 sz DE000A5GS1A0 ISIN Number View Terms ",
+        "lockchain technology. Smart Registry is supervised by BaFin (Federal Financial Supervisory Authorit"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "onex-oportunidades",
+      "url": "https://www.1x.exchange/investment-opportunities",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:17.666Z",
+      "literales": [
+        "he Monetary Authority of Singapore as a Recognised Market Operator (Company Registration No. 201720273R).T",
+        " Investors in Singapore must qualify as Accredited Investors or Institutional Investors. Overseas investors may also be eligibl",
+        "ets, funds and other real-world assets. View all 22 tokens LGELAS LGI Enhanced Liquidity Fund Clas"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "pruv-regulatorio",
+      "url": "https://pruv.gitbook.io/documentation/regulatory-framework",
+      "estado": 200,
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:37:17.856Z",
+      "literales": [
+        "latory Sandbox Participation Pruv is an official participant in the Regulatory Sandbox administered by the Financial Services Authority (Otoritas Jasa Keuangan – OJK) under the Information Technology",
+        "solution, it is important to note that: Sandbox participation is not equivalent to full licensing or registration as a financial institut"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "pruv-productos",
+      "url": "https://app.pruv.finance/product",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:22.017Z",
+      "literales": [
+        "ken. Stablecoin USDT Estimated APY 3.8% Minimum Investment 1,000 Time to Redemption 3 Days Subscri",
+        "mated APY 3.8% Minimum Investment 1,000 Time to Redemption 3 Days Subscription 192,917.78 / 3,000,"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "atlantida-emisiones",
+      "url": "https://www.bancoatlantida.com.sv/emisiones/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:22.159Z",
+      "literales": [
+        "ida En este apartado podrás conocer las ofertas públicas y privadas de activos digitales con el objetivo de comercializarlos o v",
+        "ERING OF DIGITAL ASSETS (pdf) DESCARGAR Oferta Pública ALDT001 (TRAMO 40) de la Sociedad LEASING ATLÁNTIDA, S.A. "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "atlantida-t40",
+      "url": "https://www.bancoatlantida.com.sv/utils/docs/emisiones/20261112_ANUNCIO_OFERTA_PUBLICA_LEASING_T40.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:37:22.911Z",
+      "literales": [
+        " +503 2223-7676 Número de registro CNAD PSAD-0035 En esta oportunidad se han definido las",
+        "tinuación: Denominación del instrumento ALDT001-T40 Cantidad de tokens emitidos 1,000,000 D",
+        "al de Activos Digitales (CNAD), bajo el asiento registral AD-00016. LEASING ATLÁNTIDA, S.A. (Emisor) Direc"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bondea-proyectos",
+      "url": "https://bondea.lt/lt/projektai",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:24.051Z",
+      "literales": [
+        "i LT Prisijungti Registruotis Projektai Mūsų investiciniai projektai Laisvės 59 obligacijos (II etapas) Meti",
+        " Projektai Mūsų investiciniai projektai Laisvės 59 obligacijos (II etapas) Metinis pajamingumas 8.50% - 10% Obliga",
+        "kslas: 1 580 000 € Projekto informacija Finansuojamas Liko 22 dienos NordSpace Chorzow obligacijos",
+        " 000 € Projekto informacija Finansuotas VPH vystomas prekybos parkas su Rimi parduotuve Rygoje (VI etapas) Metinis pajamingumas 9% - 10.50% Obliga"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bondea-duk",
+      "url": "https://bondea.lt/lt/duk",
+      "estado": 200,
+      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bondea-duk.txt (SHA-256 816a14fd8722d89c147ce1f3c499cf7e8bb31ceabe2d113410dfce1c8945d14b, 2026-12-10T09:58:26Z)",
+      "capturadoEl": "2026-12-10T09:58:26Z",
+      "ok": true,
+      "urlLeida": "https://bondea.lt/lt/duk",
+      "copia": "fuentes/radar-bondea-duk.txt",
+      "sha256": "816a14fd8722d89c147ce1f3c499cf7e8bb31ceabe2d113410dfce1c8945d14b",
+      "literales": [
+        "Lietuvos banko licencijuota ir prižiūrima",
+        "Axiology DLT",
+        "Minimali investavimo suma „Bondea“ platformoje yra 500 arba 1000 EUR"
+      ],
+      "manual": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo."
+    },
+    {
+      "id": "axiology-web",
+      "url": "https://www.axiologyfinance.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:31.089Z",
+      "literales": [
+        "inancial market infrastructure operator supervised by the Bank of Lithuania. Through its regulated infrastructure, ",
+        "tal share register and more. It holds a MiFID2 licence and the second DLT Trading and Settlement System licence granted in Europe under the EU DLT Pilo",
+        "ons Press kit TECHNOLOGY Infrastructure XRP Ledger Interoperability Security Technology Co"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "marketnode-web",
+      "url": "https://www.marketnode.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:31.470Z",
+      "literales": [
+        "at Enables Marketnode is Asia-Pacific’s digital market infrastructure (DMI) operator. Through data, networks and access, we ",
+        "stitution CERTIFIED ISO 27001 BACKED BY Euroclear · HSBC · SGX Group · Stellar · Temasek WHAT'S NEW Marketnode Secures Investmen",
+        "LITIES. What Enables the Market GATEWAY Tokenised RWAs, Built for Institutional Access Unlocks access"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "mas-marketnode",
+      "url": "https://eservices.mas.gov.sg/fid/institution/detail/429075-MARKETNODE-PTE-LTD",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:33.396Z",
+      "literales": [
+        "l Financial Institutions Directory Home MARKETNODE PTE. LTD. Incorporated in Singapore Licence Type/",
+        "orated in Singapore Licence Type/Status Capital Markets Services Licensee Dealing In Capital Markets Products Sec",
+        "ecurities Collective Investment Schemes Providing Custodial Services Key Personnel Chief Executive Officer R"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "winvesta-web",
+      "url": "https://www.winvesta.de/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:35.632Z",
+      "literales": [
+        "it winvesta investieren Sie flexibel in tokenisierte Anlageklassen – geprüft, digital und ohne Exklusivitä",
+        "digital und ohne Exklusivitätsbarriere. ab 500 € Investment Breit diversifiziert investieren Jederz",
+        "en bearbeiten Die winvesta GmbH ist ein gebundener Vermittler gemäß § 3 (2) WpIG der Effecta GmbH, Florstadt. Datenschutzbestimmungen Wir"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "winvesta-faq",
+      "url": "https://www.winvesta.de/faq/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:39.579Z",
+      "literales": [
+        "investa? Besteht die Möglichkeit, meine tokenisierte Schuldverschreibung zu kündigen oder zu verkaufen? Was pass"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "schindlersx-marketplace",
+      "url": "https://schindlersx.io/browse-by-project",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:42.094Z",
+      "literales": [
+        " PurePlay View listing COMMODITIES Live SilverBits SLVR View listing PROPERTY Live Zimbali View",
+        "es View listing RESIDENTIAL REAL ESTATE Fully raised Brix Property Exchange View listing TOK",
+        "dbits GBRT View listing TOKENISED ASSET Offer closed Plover Park View listing TOKENISED ASSE"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "schindlersx-about",
+      "url": "https://schindlersx.io/about",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:42.777Z",
+      "literales": [
+        "dlersX.io is owned and operated through Schindlers Digital Assets (Pty) Ltd, a registered Financial Services Provider, FSP 53789. Browse our marketplace Contact us ASSE"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "schindlersx-silverbits",
+      "url": "https://schindlersx.io/silverbits",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:47.984Z",
+      "literales": [
+        "ndlersX, 24 hours a day. Global reach * Open to South African and international investors. Physical redemption is fulfilled in So",
+        "emption is fulfilled in South Africa. * Restrictions apply. Start from 1 SLVR Buy one token and ke"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "vara-stake",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:48.017Z",
+      "literales": [
+        "er, Dubai World Trade Centre Reference: VL/26/11/001 Licence & Activities Licence Type: VASP",
+        "nsed Activities: Broker-Dealer Services Licence Issued: 2026/11/09 Licence Condition: Permitted to serve I",
+        "alified Investors and Retail Investors. Permitted to serve UAE-based customers only. Permitted to fund and withdraw client ",
+        " withdraw client accounts in fiat only. Status: Active CMA Registration Number: CMA-VASP-01000"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "stake-tokenized",
+      "url": "https://getstake.com/tokenized",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:51.556Z",
+      "literales": [
+        "ge English Arabic English Login Sign up Tokenized Properties Coming soon Own tokenized real estate I",
+        "lish Login Sign up Tokenized Properties Coming soon Own tokenized real estate Invest in pre",
+        "esting more accessible, allowing you to start from $500 instead of buying an entire property. N",
+        "ckchain and directly on the title deed. Powered by Solana. How it works Browse Access tokenized r"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "stake-riesgos",
+      "url": "https://getstake.com/legal/key-risks/tokenized-properties",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:51.974Z",
+      "literales": [
+        "carefully consider the following risks. Stake RWA FZE is licensed by the Virtual Assets Regulatory Authority (VARA) to provide Broker-Dealer Services. Licensing by VARA does not constitute "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "vara-scintilla",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/scintilla-network-fze/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:52.106Z",
+      "literales": [
+        "orld Trade Centre Dubai, UAE Reference: VL/23/07/003 Website URL: https://www.scintillanetwo",
+        "Type: VASP Licence Licensed Activities: Broker-Dealer Services Exchange Services Licence Issued: 2023/",
+        "nsed Activities: Broker-Dealer Services Exchange Services Licence Issued: 2023/09/11 Licence Cond",
+        "alified Investors and Retail Investors. Status: Active CMA Registration Number: CMA-VASP-11000"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "scintilla-web",
+      "url": "https://www.scintillanetwork.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:54.765Z",
+      "literales": [
+        "ESS MARKETS PARTNERSHIPS Scintilla is a VARA-regulated entity licensed to operate broker-dealer and exchange services within the Dubai Virtual Assets Regulat"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "scintilla-greatx",
+      "url": "https://www.scintillanetwork.com/greatx",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:37:57.744Z",
+      "literales": [
+        " Targeted only, not guaranteed REGISTER Qualified & Institutional Investors VARA License VL/23/07/003 Distributed b",
+        "nd acts as distributor for the UAE leg. Scintilla is not the issuer or obligor of GRTX and does not manage the underlying asse",
+        "es not extend to GRTX or to its issuer. VARA has not approved or endorsed GRTX or any expected return. USD1 Infrastruc"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bafin-21x",
+      "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=162185",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:02.639Z",
+      "literales": [
+        "8 bis 18 Uhr 0800 2 100 500 Unternehmen 21X AG Gattung: Wertpapierinstitut Bleichstraß",
+        "eiten Erteilungsdatum Ende am Endegrund Betrieb von DLT-TSS (DLT - Handels- und Abwicklungssystem) ",
+        " (DLT - Handels- und Abwicklungssystem) 16.12.2024 Kryptowertpapierregisterführung (§ 2 Ab"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "21x-web",
+      "url": "https://21x.eu/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:02.908Z",
+      "literales": [
+        "e’s what sets us apart: Fully Regulated Licensed under the EU DLT Regime — the first fully regulated DLT trading",
+        "ut further intermediaries. OUR SOLUTION Secondary markets for blockchain-based financial instruments All asset types Access to financial ins",
+        "ns and market makers Unlocked liquidity Open access for any onboarded user, enabling deep liquidity for all assets"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "21x-regulacion",
+      "url": "https://21x.eu/regulatory",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:03.480Z",
+      "literales": [
+        "ribe to our newsletter. Email Subscribe Following our license award in December 2024, 21X now operates the first trading and"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "nomura-st",
+      "url": "https://www.nomura.co.jp/sto/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:06.239Z",
+      "literales": [
+        "料等 検索 ログイン トップ ソリューション・サービス 金融資産ソリューション 不動産ST × トップページ 野村證券からの新しいご提案 取扱実績 小口投資で安定した分配",
+        "融資産ソリューション 不動産ST × トップページ 野村證券からの新しいご提案 取扱実績 小口投資で安定した分配金を享受 購入までのカンタン3STEP 不動産STとは？",
+        " 野村ホールディングスディスクロージャー誌 野村證券株式会社 金融商品取引業者 関東財務局長（金商）第142号 加入協会／日本証券業協会、一般社団法人資産運用業協会、一般社団法人金融先物取引"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "nomura-landport",
+      "url": "https://www.nomura.co.jp/sto/st12/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:09.494Z",
+      "literales": [
+        "ティ・トークン(トークン化有価証券) 発行決定日 2026年11月20日（金） 申込期間 2026年12月7日（月）～12月18日（金） 申込証拠金入金期間最終日 2026年12月18日（金",
+        "290.81億円 総資産LTV （注2） 59.1% 発行口数 29,081口 発行価格 100万円/口 申込単位 1口以上 1口単位 予想分配金利回り（年率）（注3） 第1期（202",
+        "様ご自身で確定申告をしていただく必要がございます。 NISA口座の対象外です。 野村證券以外の口座への移管はできず、また野村證券以外を通じた売買もできません。 1口未満の口数の取扱いはできません"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hausera-web",
+      "url": "https://hausera.io/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:11.845Z",
+      "literales": [
+        "lta y aprovecha las diferentes opciones Cartagena 16 PRÓXIMA OPORTUNIDAD Preventa: 16/12/2026 09:00h 05 DÍAS 22 ",
+        "ciones Cartagena 16 PRÓXIMA OPORTUNIDAD Preventa: 16/12/2026 09:00h 05 DÍAS 22 HORAS 21 MINUTOS CRV ",
+        "924.000€ Inicio de preventa: 16/12/2026 Inicio de oferta pública: 23/12/2026 Inicio de proyecto: 23/12/2026 Fin prev"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hausera-oportunidades",
+      "url": "https://hausera.io/oportunidades/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:13.630Z",
+      "literales": [
+        "a | Oportunidades de inversión ¡ÚNETE A CARTAGENA 16 CON ACCESO PREFERENTE! SOLICITAR RESERV",
+        " 09:00h 05 DÍAS 22 HORAS 21 MINUTOS CRV Importe a financiar: 7.924.000€ Inicio de preventa: 16/12/2026 Inicio d",
+        "TOS CRV Importe a financiar: 7.924.000€ Inicio de preventa: 16/12/2026 Inicio de oferta pública: 23/12/2026 In"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hausera-terms",
+      "url": "https://hausera.io/terms/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:15.841Z",
+      "literales": [
+        "a del mercado de valores. Denominación: HOLDTX SPAIN, S.L. (en adelante, HOLDTX) Nombre Comercial ",
+        "nalidades habilitadas en la Plataforma; no actúa como empresa de servicios de inversión; no presta asesoramiento financiero ni "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "cnmv-ursus3",
+      "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A86796182&lang=es",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:16.692Z",
+      "literales": [
+        "de valores negociables basados en TRD - URSUS-3 CAPITAL, A.V., S.A. Aviso de cookies Este sitio web utiliza",
+        "ntil el 6 de agosto de 2026. 23/10/2026 HAUSERA PROPERTY MANAGER SPV 8, S.A. Inscribir en el Registro Oficial de la "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hausera-c16-emision",
+      "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+      "estado": 200,
+      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); nombres de personas retirados; copia en fuentes/radar-hausera-c16-emision.txt (SHA-256 72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4, 2026-12-10T09:57:26Z)",
+      "capturadoEl": "2026-12-10T09:57:26Z",
+      "ok": true,
+      "urlLeida": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+      "copia": "fuentes/radar-hausera-c16-emision.txt",
+      "sha256": "72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4",
+      "literales": [
+        "no es considerado un folleto informativo",
+        "no es considerado un folleto informativo",
+        "Entidad Responsable Inscripción y Registro (ERIR) Ursus-3 Capital AV, S.A (no Registro 251"
+      ],
+      "manual": "Mismo documento de emisión de Cartagena 16 (la copia de hoy, sin nombres de personas, dice lo mismo que la del 09/12); la extracción del texto da «no Registro 251» en lugar de «nº Registro 251» (el símbolo º sale como «o»). Solo lectura: la ficha de Cartagena 16 y la de Hausera no se tocan.",
+      "sinPatrones": "El patrón «Ursus-3 Capital AV, S\\.A \\(nº Registro 251\\)» no casa solo porque el visor extrae «nº» como «no»; el literal de la copia es «Ursus-3 Capital AV, S.A (no Registro 251)»."
+    },
+    {
+      "id": "token-city-cnmv-esi",
+      "url": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A25988981&lang=es",
+      "estado": 200,
+      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-token-city-cnmv-esi.txt (SHA-256 ac91abc8440e8310be6da4b0f792a1b044624a7926155d66976528a14a3ad157, 2026-12-10T09:57:21Z)",
+      "capturadoEl": "2026-12-10T09:57:21Z",
+      "ok": true,
+      "urlLeida": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A25988981&lang=es",
+      "copia": "fuentes/radar-token-city-cnmv-esi.txt",
+      "sha256": "ac91abc8440e8310be6da4b0f792a1b044624a7926155d66976528a14a3ad157",
+      "literales": [
+        "TOKEN CITY EUROPEAN EXCHANGE A.V., S.A.",
+        "Sociedades y Agencias de Valores",
+        "334 06/02/2026",
+        "Fondo de Garantía de Inversiones (FOGAIN)"
+      ],
+      "manual": "La captura devolvió la ficha de la CNMV con los acentos como entidades HTML; leída otra vez con Chromium."
+    },
+    {
+      "id": "token-city-cnmv-erir",
+      "url": "https://api.cnmv.es/portal/Consultas/esi/erir_esi?nif=A25988981",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:21.875Z",
+      "literales": [
+        "a información facilitada por el emisor. Emisiones inscritas de TOKEN CITY EUROPEAN EXCHANGE A.V., S.A. 06/11/2026 SERIES A GRUPO UAE SA Inscri",
+        "EUROPEAN EXCHANGE A.V., S.A. 06/11/2026 SERIES A GRUPO UAE SA Inscribir en el Registro Oficial de ",
+        "n tecnologia de registros distribuidos, por importe de 60.000 euros, e inscrita el 17 de junio de 2026 en e",
+        "TOKEN CITY EUROPEAN EXCHANGE A.V., S.A. 06/11/2026 SERIES A GRUPO UAE SA Inscribir en el R",
+        "n tecnología de registros distribuidos, no implica que la CNMV haya validado las condiciones de la emisión ni la información facilitada por el emi"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "progmat-web",
+      "url": "https://progmat.co.jp/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:26.283Z",
+      "literales": [
+        "tment Blog 108 Contact 入会申込 EN JP Login Progmat デジタルアセットプラットフォーム これまで誰も体験したことのない、まったく新しい金融取引の世界。 ブロックチェー",
+        "(DCC)。 業界横断で価値を生み出す、分権的な枠組み。 Learn more 参加企業 368 News プレスリリース「三菱UFJフィナンシャル・グループの運用・管理による",
+        "ルアセット共創コンソーシアム(DCC)への入会は、こちらからお申込みください。 DCC入会申し込み Concept 50 ProgmatのST案件実績 46 ProgmatのUT"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "progmat-concept",
+      "url": "https://progmat.co.jp/concept/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:27.070Z",
+      "literales": [
+        " ST案件実績 ProgmatのST案件実績を見る ST発行案件数推移（累計） 国内全体とProgmat上で発行したSTの件数 (全体) 106 件 (Progmat) 51 件 ※私募案件のうち金額が公開されているもの、公開済/発行予定の公募案件も含む。但",
+        "件運用金額推移（残高） 国内全体とProgmat上で発行したST案件の運用残高 (全体) 9,805 億円超 (Progmat) 6,038 億円超 ※私募案件のうち金額が公開されているもの、公開済/発行予定の公募案件も含む。但",
+        "6 件 (Progmat) 51 件 ※私募案件のうち金額が公開されているもの、公開済/発行予定の公募案件も含む。但し募集中止の可能性がある案件は発行実績確認後に計上 ST案件運用金額推移（残"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "progmat-about",
+      "url": "https://progmat.co.jp/en/about/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:33.049Z",
+      "literales": [
+        "NFT, etc. 2022.12.23 Learn more Company Company Name Progmat Inc. Date of Establishment 2023.10.2 Founder",
+        " more Company Company Name Progmat Inc. Date of Establishment 2023.10.2 Founder and CEO [nombre recortado] Address 9",
+        "uchi Building, 6-5, Marunouchi 1 Chome, Chiyoda City, Tokyo, Japan Concept 43 ST Project Achievements 39 U"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tribe-vara",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/tribe-tokenisation-fze/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:37.097Z",
+      "literales": [
+        " Dubai, United Arab Emirates Reference: VL/26/06/002 Website URL: https://www.mytribe.ae Lic",
+        "Type: VASP Licence Licensed Activities: Broker-Dealer Services Licence Issued: 2026/06/22 Licence Cond",
+        "nsed Activities: Broker-Dealer Services Licence Issued: 2026/06/22 Licence Condition: Permitted to serve I",
+        "e Issued: 2026/06/22 Licence Condition: Permitted to serve Institutional Investors, Qualified Investors and Retail Investors. Status: Active CMA Registration Number",
+        "alified Investors and Retail Investors. Status: Active CMA Registration Number: CMA-VASP-01000"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tribe-web",
+      "url": "https://tribeinvest.co/",
+      "estado": 200,
+      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-tribe-web.txt (SHA-256 b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1, 2026-12-10T09:58:31Z)",
+      "capturadoEl": "2026-12-10T09:58:31Z",
+      "ok": true,
+      "urlLeida": "https://tribeinvest.co/",
+      "copia": "fuentes/radar-tribe-web.txt",
+      "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+      "literales": [
+        "licensed by VARA, through which investors hold tokenised real estate in Dubai, the UAE and beyond",
+        "List your tokens on our secondary marketplace",
+        "A sale depends on there being a buyer",
+        "Net rental income is paid to your wallet every month",
+        "on the XRP Ledger",
+        "Segregated with Zand Bank",
+        "can be from as little as AED 2,000",
+        "Get Verified"
+      ],
+      "manual": "La respuesta del mínimo está plegada; leída con Chromium y el texto completo."
+    },
+    {
+      "id": "tribe-qatar",
+      "url": "https://tribeinvest.co/tribe-qatar",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:41.343Z",
+      "literales": [
+        "nfrastructure to a market ready for it. Join the Waitlist WHAT TRIBE IS BUILDING IN QATAR How Tri",
+        "be is already incorporated in Qatar and actively working with relevant regulatory sandboxes to pilot tokenised fractional property ownership. Our first listings will go live follow",
+        "tructure and language support. UPCOMING First Listings Go Live Launch of the first structured property"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tribe-qfc-dal",
+      "url": "https://www.qfc.qa/en/digital-ai-and-technology/digital-assets-lab/dal-participants/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:45.111Z",
+      "literales": [
+        "einvest.co/tribe-qatar Company overview Tribe RWA Technologies LLC is a Qatar Financial Centre-incorporated technology company specialising in the tokenisation of rea"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "synthesys-web",
+      "url": "https://www.synthesys.co/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:45.188Z",
+      "literales": [
+        "roducts Resources Company Speak with us Financial Market Infrastructure For the Tokenized Economy Connect to the global tokenized economy",
+        "bscription to settlement. Book a demo → 80+ Tokenized Funds 100% Historical Uptime 20+ Supported Cu",
+        " © 2026 Synthesys. All rights reserved. Synthesys is a technology provider. Nothing on this site constitutes an of"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "synthesys-wisdomtree",
+      "url": "https://www.prnewswire.com/news-releases/synthesys-announces-collaboration-with-wisdomtree-following-registration-of-three-tokenized-funds-in-singapore-302940804.html",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:49.443Z",
+      "literales": [
+        "y or fund interest in any jurisdiction. Synthesys does not offer, sell or distribute securities. Products accessible via Synthesys Netw",
+        "ss to products via Synthesys Network is available exclusively to regulated intermediaries and, through them, to eligible investor",
+        "lobally. The first of these partners is Pinetree Securities, who will promote the WisdomTree tokenized funds to certain eligible institutional clients in Singapore that qualify under applicable laws, wit",
+        "ree tokenized funds are facilitated via Pinetree Securities Pte. Ltd., the holder of a Capital Markets Services License and regulated by the Monetary Authority",
+        "SA - English NEWS PROVIDED BY Synthesys Nov 17, 2026, 07:00 ET SHARE THIS ARTICLE Synthesys "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "streamex-gldy",
+      "url": "https://www.streamex.com/gldy/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:53.641Z",
+      "literales": [
+        "EGIN YOUR GOLD STORY WITH GLDY BUY GOLD Each GLDY represents one fine troy ounce of investment-grade bullion. HOLD GOLD Your position stays backed 1",
+        " up to 3.50% APY* through gold leasing. GLDY gives accredited investors exposure to hard money, with yield. Buy GLDY Doc",
+        "ible holders receive a target 3.5% APY, distributed as additional GLDY. Learn About GLDY BROWSE VIDEOS TO BETT"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "streamex-web",
+      "url": "https://www.streamex.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:56.376Z",
+      "literales": [
+        "ing of GLDY is expected to be conducted in reliance on Rule 506(c) of Regulation D and will be made only to investors who ",
+        "l consistency, all investors (including non‑U.S. persons) will be required to satisfy accredited‑investor verification and other eligibility requirements. GLD",
+        "re such distribution would be unlawful. GLDY is expected to be issued by Streamex, Ltd., a Cayman Islands exempt company (the \"SPV\"). Prior to launch, the SPV i",
+        " United States). As of the date hereof, the SPV is not registered with CIMA and no approval has been granted. Statements on this site reflect the vi",
+        " requirements. GLDY tokens, if offered, will be \"restricted securities\" and subject to transfer and legend rest",
+        "treamex strategy. With respect to GLDY, any stated or displayed yield or APY is variable and not guaranteed. Distributions are intended to reflect "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "streamex-equitytrust",
+      "url": "https://www.streamex.com/equitytrust/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:57.916Z",
+      "literales": [
+        "our IRA. GLDY A MODERN APPROACH TO GOLD Total AUM $13M+ Instant liquidity pool $10M Buy & Sell ",
+        "ON Your retirement. More possibilities. Invest in GLDY with a self-directed IRA from Equity Trust and diversify beyond traditional invest",
+        "nd contributions, in-kind transfers and secondary market trading are not supported for IRA investors. Schedule Your Account Opening Call WHY"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "dtcc-golive",
+      "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:58.452Z",
+      "literales": [
+        "the global financial services industry, today launched the DTCC Tokenization Service (DTS). The service brings tokenized securitie",
+        "titutional adoption at scale.” To date, 20 DTC Participants (clients) have signed agreements to access DTS including Alpaca, Apex Clearing Corpora",
+        "a the tokenized service. The service is currently integrated with the Canton Network and DTCC’s private Besu network, with additional blockchain networks to",
+        "nized securities. In December 2025, DTC received a No-Action Letter from the U.S. Securities and Exchange Commission authorizing it to tokenize Russell 1000 constituents, exchange-traded funds tracking major i"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "dtcc-solana",
+      "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:58.557Z",
+      "literales": [
+        " Blockchain Networks Nov 12, 2026 Share DTC-tokenized assets expected to be available on Solana in the second half of 2027. New York/London/Hong Kong/Singapore/Sy",
+        "cture and multiple blockchain networks. DTS launched on Oct. 28. The integration with Solana, which is "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "investax-web",
+      "url": "https://investax.io/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:38:59.133Z",
+      "literales": [
+        "ct Us Important Notice: “InvestaX.io is operated by IC SG Pte. Ltd. (“InvestaX” or “IC SG”), a Singapore pr",
+        "stration No. 201300459N). IC SG holds a Capital Markets Services license No. CMS100635 (“CMSL”) to deal in securities by the M",
+        "rs and investors. In addition, IC SG is licensed by the Authority as a recognised market operator to operate an organised market in respe",
+        "Privacy Policy.The InvestaX Platform is designed for accredited, institutional and expert investors who are aware of and accept the risks i",
+        "nvestaX Platform. The InvestaX Platform does not accept users from the United States or sanctioned countries. Access to the InvestaX Platform’s prod",
+        "aX 4–5% Indicative APY Daily Redemption Franklin Templeton's OnChain U.S. Dollar Short-Term Money Market Fund Invests in U.S. Treasuries, commercial ",
+        " Ltd 4% Indicative APY Daily Redemption Matrixdock STBT Fully backed by U.S. Treasury securitie",
+        "kets products. (the “Organized Market”).The Organized Market allows investors to purchase securities from, and sell securities to other investors. The InvestaX platform (“InvestaX Platf"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "ursus-3-capital-cnmv-esi",
+      "url": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A86796182&lang=es",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:00.662Z",
+      "literales": [
+        "s de servicios de inversión españolas - URSUS-3 CAPITAL, A.V., S.A. - Datos generales Aviso de cookies Este",
+        "os de Inversión Españolas > Consulta de Sociedades y Agencias de Valores, Sociedades Gestoras de Cartera y Empre",
+        "Registro Oficial Fecha registro oficial 251 29/08/2013 Datos generales Socios Administradores ",
+        "ADRID (ES) 335.430,00 Fondo de garantía Fondo de Garantía de Inversiones (FOGAIN) Mapa web Nota legal Política de cookies"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "ursus-3-capital-cnmv-erir",
+      "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:04.211Z",
+      "literales": [
+        "a información facilitada por el emisor. Emisiones inscritas de URSUS-3 CAPITAL, A.V., S.A. « 1 2 3 » Página 1 de 3 27/11/2026 TOKE",
+        "e URSUS-3 CAPITAL, A.V., S.A. « 1 2 3 » Página 1 de 3 27/11/2026 TOKENKEY PROPERTIES, S.A. In",
+        "TAL, A.V., S.A. « 1 2 3 » Página 1 de 3 27/11/2026 TOKENKEY PROPERTIES, S.A. Inscribir en el Registro Oficial de la ",
+        "n tecnología de registros distribuidos, con ISIN ES0306102007 e importe de 2.500.000 euros, realizada por TOKENKEY PROPERTIES, S.A",
+        "n tecnología de registros distribuidos, no implica que la CNMV haya validado las condiciones de la emisión ni la información facilitada por el emi"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "reental-incidente-18-nov",
+      "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:04.262Z",
+      "literales": [
+        " Idioma Volver a Prensa Notas de prensa Informe sobre incidente de seguridad del 18 de noviembre: análisis de los hechos, respuesta estr",
+        "tos y terminación de proyectos, con una sustracción de aproximadamente 499.000 USDT, desglosados de la siguiente manera: 34",
+        "A fecha de publicación de este informe: Se han recuperado el 100 % de los tokens inmobiliarios afectados. Se han restituido íntegramente, con re",
+        " de los tokens inmobiliarios afectados. Se han restituido íntegramente, con recursos propios de Reental, los aproximadamente 499.000 USDT sustraídos: 340.083,29 USDT de 1.149 wallets de di",
+        "anecen intactos. Además, Reental asumió un déficit cercano a los 454.815 dólares en RNT Lend al renunciar a una fracción de sus prop",
+        "e la mañana del sábado 21 de noviembre, Reental.co volvió a estar operativa tras completar las actuaciones de conte",
+        "aídas de la infraestructura de Reental. Hasta la fecha, no se han recuperado estos fondos. 4. Lecciones aprendidas y medidas de s",
+        "de depósito como proveedor de liquidez. Actualmente la plataforma Reental.co se encuentra 100 % operativa. La autocustodia y los mecanismos espec"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "prypco-mint-mercado",
+      "url": "https://help.prypco.com/mint/en/articles/13774709-is-the-marketplace-always-available",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:04.922Z",
+      "literales": [
+        "ess the Marketplace? The Marketplace is available only through the PRYPCO Mint app, and is not accessible through the PRYP",
+        "s always open, please note: You must be registered on the Dubai REST app to buy or sell tokens. Tokens from newly funded properties ar",
+        "Tokens from newly funded properties are subject to a 3-month lock-in period before they can be listed for sale. Lis"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tokai-tokyo-sto",
+      "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:06.278Z",
+      "literales": [
+        "産証券化を組み合わせることで、一定の換金性が付与された金融商品となっています。 当社が取扱う不動産ST一覧 2026年10月1日現在 銘柄名 ※各商品の募集は終了しています。 運用開始時",
+        "様がお取引される際に、取引市場などへの取次は東海東京証券が行います。 店舗検索 不動産STは当社店舗にてご購入いただけます。 お申込みをご希望のお客様は、お取引店（店舗）までお問い合わせください。 店舗",
+        "メディアポリシー＆ガイドライン 商号等：東海東京証券株式会社 金融商品取引業者 東海財務局長（金商）第140号 加入協会：日本証券業協会、一般社団法人金融先物取引業協会、一般社団法人第二種金",
+        "一般社団法人第二種金融商品取引業協会、 一般社団法人資産運用業協会、一般社団法人日本STO協会 Copyright © 2001 Tokai Tokyo Securities",
+        "エクスチェンジ 「START」／店頭取引 ＫＤＸ ＳＴパートナーズ株式会社 9 大和ハウスＬｏｇｉトークン－門真・富里－ （デジタル名義書換方式） 2026年7月30日 77.31億円 "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tokai-tokyo-fsa-registro",
+      "url": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:39:08.403Z",
+      "literales": [
+        " 金融商品取引業者登録一覧 令和8年10月31日 現在 投資助言・ 第一種 第二種 投資運用業 合計 代理",
+        " 金融商品取引業者登録一覧 令和8年10月31日 現在 投資助言・ 第一種 第二種 投資運用業 合計 代理業 ※登録状況の詳細について",
+        " 大阪府大阪市淀川区東三国二丁目37番10号 06-6152-8004 ○ ○ 東海財務局長（金商）第140号 平成22年4月1日 東海東京証券株式会社 5180001088789 450-6212 愛知県名古屋市中村区名駅４－７－"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "edinet-dsquare-shinsapporo-registro",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+      "estado": "pdf",
+      "metodo": "PDF público bajado con curl (agente por defecto, sin sesión) y pasado a texto con pdftotext; nombres de personas retirados; copia en fuentes/radar-edinet-dsquare-shinsapporo-registro.txt (SHA-256 f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902, 2026-12-10T09:57:44Z)",
+      "capturadoEl": "2026-12-10T09:57:44Z",
+      "ok": true,
+      "urlLeida": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+      "copia": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+      "sha256": "f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902",
+      "literales": [
+        "東海東京証券株式会社 愛知県名古屋市中村区名駅四丁目7番1号 31,010口",
+        "2026年12月14日（月）から2026年12月23日（水）",
+        "本邦以外の地域での発行 該当事項はありません",
+        "ibet for Fin"
+      ],
+      "manual": "La captura no extrae el texto japonés del PDF (faltan los datos de idioma de poppler). El PDF se bajó hoy con curl y es byte a byte el de ayer (mismo SHA-256); la copia es el texto extraído de ese mismo PDF el 09/12, sin nombres de personas."
+    },
+    {
+      "id": "minos-cnmv-esi",
+      "url": "https://www.cnmv.es/portal/consultas/esi/esis?lang=es&nif=A23875529",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:13.199Z",
+      "literales": [
+        "s de servicios de inversión españolas - MINOS SECURITIES, A.V.,S.A. - Datos generales Aviso de cookies Este",
+        "os de Inversión Españolas > Consulta de Sociedades y Agencias de Valores, Sociedades Gestoras de Cartera y Empre",
+        "Registro Oficial Fecha registro oficial 333 19/12/2025 Datos generales Socios Administradores ",
+        "D (MADRID) 150.000,00 Fondo de garantía Fondo de Garantía de Inversiones (FOGAIN) Mapa web Nota legal Política de cookies"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "minos-cnmv-erir",
+      "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A23875529",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:13.339Z",
+      "literales": [
+        "a información facilitada por el emisor. Emisiones inscritas de MINOS SECURITIES, A.V.,S.A. 06/11/2026 PROSEGUR CASH, S.A. Inscribi",
+        "nscritas de MINOS SECURITIES, A.V.,S.A. 06/11/2026 PROSEGUR CASH, S.A. Inscribir en el Registro Oficial de la ",
+        " de registros distribuidos, denominara “1ª Emisión de Pagarés Prosegur Cash 2026” por importe de 500.000 euros realizada",
+        " Emisión de Pagarés Prosegur Cash 2026” por importe de 500.000 euros realizada por PROSEGUR CASH, S.A. Mapa ",
+        "n tecnología de registros distribuidos, no implica que la CNMV haya validado las condiciones de la emisión ni la información facilitada por el emi"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "minos-web",
+      "url": "https://minos-securities.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:13.364Z",
+      "literales": [
+        "es ofrece una solución completa para la emisión, custodia, comercialización y registro de activos financieros tokenizados (ERIR) bajo la Ley de Mercados de Valores y Se",
+        "o de empresas de servicios de inversión con el número 333 a Minos Securities, A.V., S.A., cuya lista de servicios y actividades ",
+        "con uno o más instrumentos financieros. Ejecución de órdenes por cuenta de clientes. Colocación de instrumentos financieros",
+        "ción de órdenes por cuenta de clientes. Colocación de instrumentos financieros sin base en un compromiso firme. Servicios Auxiliares Letras a) y c) de",
+        "as que suponen prolongación de negocio: Tokenización (digitalización de instrumentos financieros mediante tecnología DLT) de los instrumentos financieros previst"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "360x-esma",
+      "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:39:16.162Z",
+      "literales": [
+        "nfrastructure' DLT Multilateral Trading 360X AG 360X DLT MTF Germany Federal Financial Supervisory Authority (BaFin) 29 April 2025 n/a n/a n/a Facility Exemptions from Re"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "360x-web",
+      "url": "https://www.360x.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:16.722Z",
+      "literales": [
+        "cs Schedule Demo Trade DLT Instruments. Secure. Institutions only. Always-On. We offer regulated secondary trading o",
+        " Institutions only. Always-On. We offer regulated secondary trading of tokenized securities to wholesale clients. Leverage our multi-venue marketplace t",
+        "le-based CLOB trading. MIC:360M DLT-MTF Regulated DLT CLOB under the EU DLT Pilot Regime. MIC:360D 24/7 Trade instruments across",
+        "DLT CLOB under the EU DLT Pilot Regime. MIC:360D 24/7 Trade instruments across all our v",
+        "eliable trading environment. Regulation We are regulated and licensed by BaFin and Bundesbank. Ensuring the security and integrity of",
+        " is for informational purposes only and intended solely for professional clients (MiFID II) and does not constitute investment advi",
+        "al Investor Relations Supervisory Board OTC Open MTF Open DLT-MTF Open 360X AG (“360X”) is a BaFin-regulated i",
+        "s. Insights. News. COMPANY ANNOUNCEMENT Deutsche Börse Group Offers 24/7 Global Trading for Tokenized DAX 40 Equities on 360X Deutsche Börse Group Offers 24/7 Global",
+        "t liquidity with 24/7 trading via 360X, its affiliated entity. PRODUCT UPDATE Trading venue eligibili"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "lise-esma",
+      "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:39:16.162Z",
+      "literales": [
+        "t Autorité de Contrôle Prudentiel et de LISE SA LISE DLT TSS France 13 October 2025 n/a Article 6 on 'measures to prevent s"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "lise-portada",
+      "url": "https://www.lise.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:16.814Z",
+      "literales": [
+        "ne bourse Un marché qui ne dort jamais. Devenez investisseur. Ouvrir un compte 0% de frais d'ouverture de compte March",
+        "'ouverture de compte Marché Ouvert 24/7 Bourse agréé par ACPR et supervisée par l'AMF et la Banque de France # N'attendez pas qu'ils soient au CAC 4",
+        "room Dernière Communication 24 avril 26 Lise clôture la première introduction en bourse nativement tokenisée au monde et ouvre l'ère de la tokenisat",
+        "ructure de marché nativement tokenisée. ST GROUP a levé 2,07 M€, l'opération constitue une première mon",
+        "ourse Press room Dernière Communication 24 avril 26 Lise clôture la première introduction e",
+        "n compte Les investissements en actions comportent un risque de perte en capital. Lise, en tant qu'infrastructure de mar",
+        "t, un conseiller professionnel. Ce site ne s'adresse pas aux personnes résidant aux États-Unis d'Amérique, au Canada, en Australie ou au Japon. Lise SA - Société anonyme au capital d"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "lise-web",
+      "url": "https://www.lise.com/en/about/unified-market-infrastructure",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:18.769Z",
+      "literales": [
+        "E NEW EXCHANGE Lightning Stock Exchange First unified market infrastructure in Europe for natively tokenised equities Mission Reconnecting savers with the re",
+        "l counterparty risk 03 Permissioned DLT Lise uses a Hyperledger Besu blockchain. Access to registry data and node valid",
+        " 938 642 709 – LEI 894500LNKGRT1I5QBU56 An investment firm authorised by the French Prudential Supervision and Resolution Authority (CIB 18883), supervised by the French Financial Mar",
+        "tered as an SME Growth Market, and of a distributed ledger settlement system, pursuant to Regulation (EU) 2022/858. © 2026 Lise SA. All rights reserved. L",
+        "a professional adviser. This website is not intended for residents of the United States of America, Canada, Australia or Japan. Lise SA – A public limited company wit",
+        "in shares involves risks, including the risk of total or partial loss of the capital invested and liquidity risk. Past performance is not indicative of "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "csd-prague-esma",
+      "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:39:16.162Z",
+      "literales": [
+        "n measures to address settlement fails; CSD Prague (Centrální Article 35 on communication procedures ",
+        " procedures with participants and other depozitář cenných papírů, DLT Register DLT Settlement System Czech Republic Czech National Bank 11 October 2024 n/a market n/a a.s.) infrastructures; A"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "csd-prague-web",
+      "url": "https://www.cdcp.cz/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:18.794Z",
+      "literales": [
+        "užení...) Další informace o LEI 1 2 3 4 ZAKNIHUJTE VAŠI EMISI V DLT EVIDENCI Rychlý proces zaknihování pro emitenta ",
+        "PP PXE Jsme členem: Obsah stránek: 2023 Centrální depozitář cenných papírů, a.s. Právní informace Nastavení cookies Ochr"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "csd-prague-dlt-dos-anos",
+      "url": "https://www.cdcp.cz/dva-roky-dlt-evidence-centralni-depozitar-eviduje-cenne-papiry-za-pul-miliardy-korun-jeho-technologii-vyuzila-i-cnb/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:21.277Z",
+      "literales": [
+        "y korun. Jeho technologii využila i ČNB 23. 11. 2026 15:33 Dva roky DLT evidence: Centrální ",
+        " (CDCP) má za sebou dva roky fungování. Od svého spuštění 18. listopadu 2024 se rozrostla na 48 emisí cenných papírů v celkové nominální hodn",
+        "ných papírů v celkové nominální hodnotě přibližně půl miliardy korun. Významným milníkem bylo také nedávné v",
+        "Centrální depozitář se v roce 2024 stal prvním centrálním depozitářem v Evropské unii, který získal povolení k provozování DLT vypořádacího systému podle evropského nařízení o DLT pilotní",
+        "kových 48 emisí vedených v DLT evidenci tvoří pět dluhopisové emise. Technologie přitom nachází uplatnění i",
+        "latnění i za hranicemi České republiky. Třináct evidovaných emisí pochází ze Slovenska a patnáct emisí je denominováno v eurech. V současnosti se připravuje zaknihován",
+        "V současnosti se připravuje zaknihování dalších čtyř emisí. Služby DLT evidence využívají mimo jin",
+        "Služby DLT evidence využívají mimo jiné crowdfundingové platformy Crowdberry, Roier nebo Fundster. Význam",
+        "dní bankou, která jejím prostřednictvím otestovala vydání a vypořádání vlastních tokenizovaných dluhopisů. Centrální depozitář se v roce 2024 sta"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "csd-prague-dlt-majitel",
+      "url": "https://www.cdcp.cz/dlt/majitel/informace-o-majetkovem-uctu-v-dlt/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:27.129Z",
+      "literales": [
+        "denci Informace o majetkovém účtu v DLT Otevření majetkového účtu fyzických a právnických osob v DLT Evidenci je možné pouze elektronicky s využitím Bank iD v internetové aplikaci Můj depozitář – ",
+        "o zřízení účtu v DLT evidenci a uhraďte poplatek za ověření fyzické osoby ve výši 180 Kč (platba přes platební bránu). Nastavte ",
+        " majetkových účtech na mobilní telefon. Emitent může v rámci primárního úpisu připsat na tento účet majiteli cenné papíry. Majitel má možnost provést převody cen",
+        "st provést převody cenných papírů, a to na základě dohody s protistranou. Tyto převody mohou být jak bez současn"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bitfinex-securities-web",
+      "url": "https://www.bitfinex.com/securities/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:27.242Z",
+      "literales": [
+        "isting Si ¿POR QUÉ BITFINEX SECURITIES? Con licencia en Kazajistán y El Salvador, Bitfinex Securities redefine cómo se e",
+        "E OFFERINGS USTBL Fund Government Bonds USTBL provides exposure to US Dollar-denominated short-term government bonds issued by the US Treasury, through the ",
+        " issued by the US Treasury, through the iShares $ Treasury Bond 0-1yr UCITS ETF, a publicly listed ETF. CLOSING DAY 03/",
+        "o Días restantes USTBL Government bonds 1.073421 USDt 1 USDt 5.48% 2026-03-18 448 ALKN Metals 1 USD ",
+        "1 USDt 5.48% 2026-03-18 448 ALKN Metals 1 USD 120,000 USD 0% 2026-09-02 5 TRADING Activos Sector ",
+        "ng Si BMN2 Bitcoin Mining 40,000 USD 0% El-Salvador Listing No Equity STRCST Bitcoin Treasury 91.80",
+        "nformación LISTINGS Trading ALTERNATIVE AIFC Listing Debt Trading en Vivo Microfinance 10% U",
+        "ecurities de Bitfinex y otros Servicios no se ofrecen ni se ponen a disposición de Personas Prohibidas, tales como Personas Estadounidenses, o",
+        "iente Contáctanos Copyright © 2013-2026 iFinex Inc. Todos los derechos reservados."
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bitfinex-securities-about",
+      "url": "https://www.bitfinex.com/securities/about",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:27.363Z",
+      "literales": [
+        "TORIZADO Y REGULADO Bitfinex Securities opera con licencias en el Centro Financiero Internacional de Astana, en Kazajstán, y en El Salvador, lo que proporciona un marco regulador ",
+        "roductos financieros innovadores, desde acciones y bonos tokenizados hasta instrumentos de nueva generación "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bitfinex-securities-terminos-aifc",
+      "url": "https://www.bitfinex.com/legal/securities/AIFC/terms/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:27.416Z",
+      "literales": [
+        "Bitfinex Securities Trading Facilities, between you and Bitfinex Securities Ltd (together with its successors and assig",
+        "g securities, by contract or otherwise; “AFSA” means the Astana Financial Services Authority; “AFSA Regulations” means the rules and",
+        "sociate with a Governmental Authority; “Prohibited Person” means any U.S. Person; Canadian Person; Spanish Person; Non-Exempt Japanese Person; Non-Exempt",
+        "s failure to comply with Privacy Laws; “Spanish Person” means: a resident of Spain; any Person established or organized in"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bitfinex-securities-terminos-sv",
+      "url": "https://www.bitfinex.com/legal/securities/El-Salvador/terms/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:33.695Z",
+      "literales": [
+        "ities/El-Salvador/terms indicated to be maintained by Bitfinex Securities El Salvador S.A. de C.V. (together with its successors or assign",
+        "AD” means the Republic of El Salvador’s National Commission of Digital Assets; “Digital Assets” means a digital repre",
+        "or or any Associate with a Government; “Prohibited Person” means any U.S. Person; Canadian Person; Spanish Person; Non-Exempt Japanese Person; Non-Exempt",
+        "s failure to comply with Privacy Laws; “Spanish Person” means: a resident of Spain; any Person established or organized in"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "nexbridge-emisiones",
+      "url": "https://sv.nexbridge.finance/issuances",
+      "estado": 200,
+      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-nexbridge-emisiones.txt (SHA-256 e8d431a9d135522f7418b161383dc1a7f3f719c0fc937d117ee79dd89ef07a09, 2026-12-10T09:56:47Z)",
+      "capturadoEl": "2026-12-10T09:56:47Z",
+      "ok": true,
+      "urlLeida": "https://sv.nexbridge.finance/issuances",
+      "copia": "fuentes/radar-nexbridge-emisiones.txt",
+      "sha256": "e8d431a9d135522f7418b161383dc1a7f3f719c0fc937d117ee79dd89ef07a09",
+      "literales": [
+        "CNAD: AD-00004",
+        "Último Precio $1.0736 Oferta Circulante 30,125,140 Valor Neto del Activo $32,330,512",
+        "iShares 0-1yr US Treasury ETF ISIN IE00BGSF1X88",
+        "NexPlace · USTBL/USDT",
+        "Bitfinex · USTBL/USDT",
+        "Coinstore · USTBL/USDT",
+        "XT · USTBL/USDT",
+        "svMSTR MicroStrategy Incorporated ACTIVO",
+        "svTSLA Tesla, Inc. ACTIVO",
+        "svNSDQ Invesco QQQ Trust ACTIVO",
+        "USYLD U.S. Yield Token",
+        "NexBridge Digital Financial Solutions S.A. de C.V.",
+        "regida exclusivamente por la ley salvadoreña",
+        "PRÓXIMAMENTE"
+      ],
+      "manual": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy."
+    },
+    {
+      "id": "nexbridge-faq",
+      "url": "https://pre.nexbridge.io/es/faq",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:39.943Z",
+      "literales": [
+        "ctivos Digitales (CNAD) de El Salvador, bajo el número de registro EAD-0005. Cada emisión realizada por NEXBRIDGE r",
+        "istro único del regulador (por ejemplo, USTBL: AD-00004). Operamos dentro de marcos reconocidos",
+        " un ETF, basados en reglas publicadas y emitidos de forma nativa en la Liquid Network de Bitcoin por Blockstream, una capa de nivel inst",
+        "cado primario — Desk OTC (hoy) ● Quién: principalmente inversores profesionales e institucionales (p. ej., fondos, bancos, brókers, famil",
+        "(según lo definido en el RID/régimen) y whitelisting de direcciones de liquidación. ● Cómo te suscribes/redimes: a valor j",
+        "unos países están restringidos (p. ej., Personas de EE. UU. y regiones sancionadas); revisa los Términos y Condiciones (En",
+        "nciones justas. El mercado primario OTC fija precios al NAV (T+1) para evitar el arbitraje temporal y pro"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "kraken-cnmv-libre-prestacion",
+      "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=4474",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:42.289Z",
+      "literales": [
+        "rsión extranjeras en libre prestación - PAYWARD EUROPE DIGITAL SOLUTIONS (CY) LIMITED - Datos generales Aviso de cookies Este",
+        " Empresas de Servicios de Inversión del Espacio Económico Europeo en Libre Prestación Nº Registro Oficial Fecha registro ofic",
+        "Registro Oficial Fecha registro oficial 4474 05/01/2018 Datos generales Sociedades gestionadas "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "kraken-eu-xstocks",
+      "url": "https://eu.kraken.com/xstocks",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:44.618Z",
+      "literales": [
+        "ing. Invierte lo que te puedas permitir Puedes comenzar con tan solo 1 EUR y no hace falta que pagues todo lo que ",
+        "esión Registrarse Acciones tokenizadas. Opera 24/5. Accede al instante a más de 1.000 empr",
+        "olsa de Chipre, quien le ha otorgado el número de licencia 342/17. PEDSL-CY está inscrita en Chipre con e",
+        "nes sobre riesgos aquí. Los xStocks son emitidos por Backed Assets (JE) Limited (una sociedad limitada privada de Jerse",
+        "idos automáticamente Aunque los xStocks no otorgan titularidad, tu balance de estos tokens aumentará p",
+        "ificada (“Ley de Valores”). Los xStocks no están disponibles en EE. UU. ni para las personas de dicho país. PED"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "kraken-xstocks-canje",
+      "url": "https://xstocks.fi/news/exchange-your-bstocks-for-xstocks",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:44.994Z",
+      "literales": [
+        "COINx, AMDx, NBISx, AMZNx and ANTx) and runs from November 30, 2026 to May 30, 2027. There is no minimum amount, and per-ex",
+        "igital Solutions Ltd. (PDSL), a company licensed to conduct digital asset business by the Bermuda Monetary Authority. xStocks are not, nor will they be regi",
+        "uropean Union / European Economic Area, xStocks are offered to eligible customers via Payward Europe Digital Solutions (CY) Ltd. (“PEDLS-CY”), a Cyprus investment firm",
+        "n cutoffs. The offer runs for 6 months. The bonus is not interest or yield and is not guaranteed. Availability is "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "kraken-canje-condiciones",
+      "url": "https://www.kraken.com/legal/bstocks-to-xstocks-exchange-offer",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:45.925Z",
+      "literales": [
+        "ness by the Bermuda Monetary Authority, company number 202403268, with its registered office at Park Pla",
+        " the United States, the United Kingdom, the European Economic Area, Switzerland, Canada and Australia are not eligible. Void where prohibited. Section 3: Prom",
+        "e End Time. It is a promotional reward. It is not interest or a return on any deposit or investment. 5.3 Exchanged Value Only The Promotion"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "kucoin-anuncio-xstocks",
+      "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+      "estado": 200,
+      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); nombres de personas retirados; copia en fuentes/radar-kucoin-anuncio-xstocks.txt (SHA-256 b3b7fc196e41c8b48bc8c70b7f413ee6bbcdb7616f2159dbb63a31bcef2612dc, 2026-12-10T09:57:14Z)",
+      "capturadoEl": "2026-12-10T09:57:14Z",
+      "ok": true,
+      "urlLeida": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+      "copia": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+      "sha256": "b3b7fc196e41c8b48bc8c70b7f413ee6bbcdb7616f2159dbb63a31bcef2612dc",
+      "literales": [
+        "01/12/2026, 03:27:00",
+        "GOOGLX/USDT, SPYX/USDT, QQQX/USDT, SNDKX/USDT y MUX/USDT",
+        "Red admitida: SOL-SPL",
+        "respaldado 1:1 por el activo subyacente",
+        "solo están disponibles para usuarios en jurisdicciones elegibles",
+        "volatilidad significativa en los precios"
+      ],
+      "manual": "La captura da la hora del anuncio en otro huso horario; leída otra vez con Chromium (hora de España)."
+    },
+    {
+      "id": "kucoin-condiciones",
+      "url": "https://www.kucoin.com/legal/terms-of-use",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:49.624Z",
+      "literales": [
+        " 12:30:00 KuCoin (www.kucoin.com) is an information intermediary service Platform (hereinafter referred to as the “Platfo",
+        " Mariana Islands, American Samoa, etc), Singapore, the mainland of China and Hong Kong, Malaysia, Kazakhstan, Uzbekistan, Russ",
+        "ntario, and British Columbia of Canada, France, Netherlands, the Crimea, Donetsk, Luhansk, Zaporizh"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "kucoin-eu-web",
+      "url": "https://www.kucoin.eu/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:52.086Z",
+      "literales": [
+        "cess to the digital asset economy. As a MiCAR-aligned institution, we operate under the highest European ",
+        "iOS Download Community Copyright © 2026 KuCoin.eu. All Rights Reserved. | Cookie Preferen"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "chinaamc-sfc-26pr174",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR174",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:39:58.096Z",
+      "literales": [
+        "SFC approves first-ever secondary trading of tokenised public funds | Securities & Futures Commission of Ho",
+        "g platform (VATP). Secondary trading of two existing SFC-authorised tokenised money market funds, available around-the-clock, began toda",
+        "ments and experience gained. End Notes: ChinaAMC HKD Digital Money Market Fund and ChinaAMC USD Digital Money Market Fund. The SFC issued the Circular on seconda",
+        "ndary trading of tokenised public funds 26 Oct 2026 The Securities and Futures Commission ("
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "chinaamc-fondo-usd",
+      "url": "https://www.chinaamc.com.hk/detail?fundId=FUSDDMMF&fundName=ChinaAMC-USD-Digital-Money-Market-Fund-%28Tokenized-Class-%28Primary-and-Secondary%29%29",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:02.002Z",
+      "literales": [
+        "ent (Hong Kong) Limited (“ChinaAMC HK”) is a regulated institution in Hong Kong by the Securities and Futures Commission (“SFC”) pursuant to the Securities and ",
+        "mation is intended to be made available only to residents in Hong Kong that are not U.S. Persons. If you are an individual investor, you",
+        ".) Inception Date 26-Oct-2026 ISIN Code HK0001153532 Bloomberg Ticker CHUDMFU HK Tokenizatio",
+        "Fee (for primary dealing only) Up to 5% Minimum Subscription (for primary dealing only) Nil Minimum Holding (for primary dealing on",
+        "lass Currency Dealing Date NAV per unit Class F USD USD 10-12-2026 104.9450 Distributors Futu Securities Internatio",
+        "SD USD 10-12-2026 104.9450 Distributors Futu Securities International (HK) Ltd Finloop Finance Limited OSL Digital Sec",
+        "atform PantherTrade (Hong Kong) Limited Commencement of Dealing 26 Oct 2026 Stock Code CUMFU/USD Trading Board Lot ",
+        "ket trading, including trading risk and price divergence from Net Asset Value, price fragmentation risk, liquidity an",
+        " liquidity and execution risks, risk of limited liquidity outside normal trading hours, trading limit risk of Token Trading Pl"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "chinaamc-web",
+      "url": "https://www.chinaamc.com.hk/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:03.064Z",
+      "literales": [
+        " code: 3479.HK Learn more World's First 24/7 Secondary Trading of Public Digital Funds ChinaAMC HKD Digital Market Fund ChinaA",
+        "-border Investment Products UCITS Funds Digital Asset & Tokenised Funds Find a product As an advocate of global"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "panthertrade-sfc-registro",
+      "url": "https://apps.sfc.hk/publicregWeb/corp/BUY578/details",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:09.140Z",
+      "literales": [
+        "Licence record Corporation Corporation: Panthertrade (Hong Kong) Limited 獵豹交易(香港)有限公司 (BUY578) Licence Type: SFO",
+        "trade (Hong Kong) Limited 獵豹交易(香港)有限公司 (BUY578) Licence Type: SFO licence AMLO licence",
+        "al asset service Effective date Remarks Operating a Virtual Asset Trading Platform* 27 Jan 2025 * This refers to the servi",
+        "utures Ordinance (SFO) Date of licence: 27 Jan 2025 Remarks: Regulated activity Effective d",
+        "marks Dealing in Securities 27 Jan 2025 Providing Automated Trading Services 27 Jan 2025 Under the Anti-Money Launde"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "panthertrade-web",
+      "url": "https://www.panthertrade.com/en",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:11.113Z",
+      "literales": [
+        "3%) Safety Your Trusted Crypto Platform SFC-Licensed Platform (CE No.: BUY578). We operate under strict regulatory ove",
+        " Virtual Asset Trading Platform (VATP), wholly established by Futu Holdings Limited (Nasdaq: FUTU). We are the first SFC-li",
+        "ly offices, financial institutions, and qualified high net worth individuals Corporate Clients — Enterprises looking",
+        "hinaAMC (HK) Launched the World’s First 24/7 Secondary Trading of Tokenized Public Funds > PantherTrade Joins HKMA's EnsembleTX "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "panthertrade-cumfu",
+      "url": "https://www.panthertrade.com/en/markets/CUMFUUSD-CC/profile",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:13.615Z",
+      "literales": [
+        " - Markets Markets Help Center About Us CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class（Primary and Secondary） 104.9348 +0.0012",
+        " Tokenized Class（Primary and Secondary） 104.9348 +0.0012+0.00% Trading 12/10 09:10 (HKT)",
+        "tion / burn on redemption) Public Chain Ethereum (permissioned tokenized shares) Maximum Supply -- Incentives -- Core Al",
+        "on) represents one share (or fraction). Official ownership is the off-chain register. White Paper https://www.chinaamc.com.h"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "panthertrade-camff",
+      "url": "https://www.panthertrade.com/en/markets/CAMFFHKD-CC/profile",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:14.679Z",
+      "literales": [
+        " - Markets Markets Help Center About Us CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class（Primary and Secondary） 103.2778 0.00000",
+        " Tokenized Class（Primary and Secondary） 103.2778 0.00000.00% Trading 12/09 18:01 (HKT) 0",
+        "on) represents one share (or fraction). Official ownership is the off-chain register. White Paper https://www.chinaamc.com.h"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "polymesh-confidencial",
+      "url": "https://developers.polymesh.network/confidential-assets/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:16.851Z",
+      "literales": [
+        "ance participants. NETWORK AVAILABILITY Confidential Assets is live on Testnet and Mainnet, using the DART v1.0.1 protocol. On Tes",
+        " you can experiment freely. On Mainnet, those roles require a claim configured by governance, and they are closed until governance s",
+        " configured by governance, and they are closed until governance sets the requirements. See Role gating. REFERENCE Polymesh Co",
+        "rs: Hidden, passive compliance entities designated by asset issuers who can decrypt asset-specific transact"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "polymesh-nota-polymath",
+      "url": "https://www.prnewswire.com/news-releases/polymath-launches-confidential-assets-enabling-privacy-preserving-settlement-of-tokenized-assets-on-its-public-blockchain-302953666.html",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:20.746Z",
+      "literales": [
+        "unced that its wholly owned subsidiary, Polymath Research Inc. (\"Polymath\"), has launched Confidential",
+        "olymath Research Inc. (\"Polymath\"), has launched Confidential Assets on Polymesh blockchain Mainnet following a major network upgrade. Thro",
+        " its transfers.\" Confidential Assets is available on Polymesh Mainnet as of today, December 1st, 2026. Developer documentation, the SDK, and ",
+        "e with golf technology Important Notice Polymath is a technology provider. Polymath is not a broker-dealer, fundi",
+        "h is a technology provider. Polymath is not a broker-dealer, funding portal, trading platform, or otherwise engaged in the business o"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "reality-web",
+      "url": "https://realityfinance.xyz/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:20.963Z",
+      "literales": [
+        "ging Global Stocks Onchain Reality is a regulated RWA issuance platform bringing tokenized stocks to exchanges,",
+        "titutional-grade global infrastructure. $3.93B Trading Volume 3,338 Tokenized Assets Built For Better",
+        "l infrastructure. $3.93B Trading Volume 3,338 Tokenized Assets Built For Better Access Reality makes r",
+        "Reality Overtakes Robinhood, Becoming a Top-5 Tokenization Issuer with $200M in AUM Article · Nov 06, 2026 Reality Partners",
+        "y Status rTokens are issued by Reality (BG El Salvador, S.A. de C.V.), licensed under Article 19 of El Salva",
+        "Salvador, S.A. de C.V.), licensed under Article 19 of El Salvador's Digital Asset Issuance Law as a Category I Financial Services Provider. rToken Str",
+        "corresponding underlying securities but do not constitute legal ownership of the underlying shares or confer shareholder voting rights. Each rToken is fully backed 1:1 by und",
+        "iction Reality services and rTokens are available only to eligible users in supported jurisdictions, subject to geographic restrictions, KY",
+        "e eligibility requirements. rTokens are not offered to U.S. persons except where permitted by applicable law. Risk Disclosure Inve"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "alpaca-blog-finra",
+      "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:21.256Z",
+      "literales": [
+        "et class provided through Alpaca’s APIs FINRA has approved Alpaca Clearing’s continuing membership application (CMA), enabling Alpaca to custody, clea",
+        ", and movement of the underlying shares backing more than 90% of tokenized stocks, including for issuing partners like Bi",
+        "r underlying ones. As of November 2026, ITN has crossed $10 billion in cumulative minting and redemption volume. This volume reflects sustained institu",
+        "herwise authorized to conduct business. Additional geographic restrictions may apply for tokenization services based on local regulatory requirements."
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "alpaca-disclosures",
+      "url": "https://alpaca.markets/disclosures",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:22.346Z",
+      "literales": [
+        "reserved. All investments involve risk. Securities brokerage services are provided by Alpaca Securities LLC (dba “Alpaca Clearing”), member FINRA/SIPC, a wholly-owned subsidiary of AlpacaDB,"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "finra-alpaca",
+      "url": "https://brokercheck.finra.org/firm/summary/288202",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:26.522Z",
+      "literales": [
+        "ALPACA SECURITIES LLC - BrokerCheck We use cookies to provide",
+        " ALPACA CLEARING, ALPACA SECURITIES LLC CRD#: 288202/SEC#: 8-69928 B Brokerage Firm Regulated by FINRA (Ne",
+        "RITIES LLC CRD#: 288202/SEC#: 8-69928 B Brokerage Firm Regulated by FINRA (New York district office) MAIN ADDRESS",
+        " USA Relationship Summary 2 Disclosures Approved 03/26/2018 SEC Registration Status Limi",
+        "tionship Summary 2 Disclosures Approved 03/26/2018 SEC Registration Status Limited Liabili"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "sharegain-web",
+      "url": "https://www.sharegain.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:28.350Z",
+      "literales": [
+        "sources Products Company Request a demo Securities Lending as a Service Choose the best An end-to-end solution ",
+        "England and Wales (no. 09600298) and is authorized and regulated by the Financial Conduct Authority (no. 730395). Registered address: 77 Leadenhall Stre",
+        "nformation published on this website is intended exclusively for institutional investors and financial intermediaries. By using this website, you understand "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "da-sharegain",
+      "url": "https://blog.digitalasset.com/press-release/sharegain-and-digital-asset-partner-to-advance-securities-lending",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:29.340Z",
+      "literales": [
+        "Sharegain and Digital Asset partner to advance securities lending in tokenized markets Este sitio web utiliza tecnologías como",
+        ". As a first step in the collaboration, Sharegain is now live on Canton, the institutional-grade blockchain net",
+        "re this article The collaboration gives brokers, banks and wealth platforms a path to extend existing securities le"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "finra-sharegain",
+      "url": "https://brokercheck.finra.org/firm/summary/318555",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:30.654Z",
+      "literales": [
+        "SHAREGAIN SECURITIES INC. - BrokerCheck Skip to main content Skip",
+        "CURITIES INC, SHAREGAIN SECURITIES INC. CRD#: 318555/SEC#: 8-70867 B Brokerage Firm Regulated by FINRA (Ne",
+        "ITIES INC. CRD#: 318555/SEC#: 8-70867 B Brokerage Firm Regulated by FINRA (New York district office) MAIN ADDRESS",
+        "04 UNITED STATES 0 Disclosures Approved 02/14/2023 SEC Registration Status Corporation Com"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "stokr-web",
+      "url": "https://stokr.io/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:33.415Z",
+      "literales": [
+        "TOKENIZATION OF SECURITIES - READ MORE​ STOKR SECURES CASP & PI LICENSES IN LUXEMBOURG - READ MORE​ LUXEMBOURG LEGAL BASE FOR ",
+        "h distinct risk and liquidity profiles. Issued on Bitcoin's Liquid Network. FIXED INCOME STRUCTURED NOTES Gain exp",
+        "SETS SEE ALL SOLUTIONS TOKENISED ASSETS $2.1BN PROCESSED PAY-OUTS $321M+ TOKENISATION ",
+        "ENISED ASSETS $2.1BN PROCESSED PAY-OUTS $321M+ TOKENISATION SINCE 2018 LICENCES CASP,"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "stokr-featured",
+      "url": "https://stokr.io/featured-assets",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:34.098Z",
+      "literales": [
+        "me, listed equities, and private funds. Available to qualified investors. Disclaimer: The offerings listed are t",
+        "URITIES $2.1BN+ PROCESSED PAYOUTS $321M ACTIVE ISSUANCES 9 ASSET CLASSES 3 EXPLORE DIGITAL SECURIT",
+        "ble to qualified investors. Disclaimer: The offerings listed are those of independent third-party issuers. STOKR S.A. is the technology and platf",
+        "users. These are high-risk investments: you may lose all of the capital you invest and the instruments may be illiquid. Read the issuer's offering documents i",
+        "e FULL DETAILS CMTPL EQUITY NOTE ACTIVE METAPLANET NOTE Tokenized Metaplanet stocks. Fully back",
+        "ULL DETAILS PKH2 STRUCTURED NOTE ACTIVE PKH MINING NOTE 2 Revenue participation note secured by m"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "stokr-licencias",
+      "url": "https://stokr.io/press-releases",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:34.269Z",
+      "literales": [
+        "e commerce et des sociétés, Luxembourg) under number B226662, authorised as a crypto asset service p",
+        "étés, Luxembourg) under number B226662, authorised as a crypto asset service provider (CASP) and as a payment institution (PI) and registered with the CSSF. STOKR S.A. is a technology and platfor",
+        "ology and platform service provider. It does not issue, offer, place, market or promote financial instruments, does not provide investment advice, an"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "plume-web",
+      "url": "https://plume.org/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:38.793Z",
+      "literales": [
+        "Plume | Open Finance for Institutional Assets Meet FACTOR: Invoice Factoring and NWC ",
+        "ntact Socials X Telegram Discord © 2026 Plume Foundation SEZC Terms of Service Privacy Policy Geo res",
+        "se for tokenized finance in US Congress Kimber Labs, the development company behind Plume, is helping shape the regulatory conver"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "plume-vaults",
+      "url": "https://app.plume.org/vaults",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:40.757Z",
+      "literales": [
+        "es Act of 1933, as amended (the “Act”). They are not offered nor sold in the U.S., to U.S. persons (as defined in Rule 902(k) of the Act),",
+        "o, Pendle, Strata, and more Earn vaults $270.2M TVL Asset classes All networks BlackOpal Li",
+        " $270.2M TVL Asset classes All networks BlackOpal LiquidStone II Private credit vault offering exposure ",
+        "8% $9.2M AXI Private Credit 11.5% $5.6M At capacity Treasury US Treasuries 3.82% $5.1M Basi",
+        "nges, wallets, and financial platforms. Binance Wallet 4 vaults $85.5M TVL Etherfi 1 vault $32"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "plume-binance",
+      "url": "https://www.plume.org/blog/plume-expands-institutional-rwa-access-through-binance-wallet",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:42.726Z",
+      "literales": [
+        "ustry's largest Web3 wallet ecosystems. The BlackOpal Vault (nOPAL) is available from launch, with FalconX Credit (nFXCF) to follow. Together, the vaults give Binance Wall",
+        " Three Vaults With $400K in BNB Rewards Binance Wallet users can now subscribe to Plume’s BlackOpal, and FalconX Credit vaults directly in the new RWA Earn hub. Plume is bringing two of its RWA vault",
+        "tions appear under My Investments, with vault receipt tokens (nOPAL, nFXCF) held directly in users' non-custodial wallets. The launch is supported by Binance Wal"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bitwise-pplus",
+      "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+      "estado": 200,
+      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bitwise-pplus.txt (SHA-256 9b6f8f52c12e994eb7af109ebc8bbc73e652b5c899991ccedc15445ad842fab6, 2026-12-10T09:56:36Z)",
+      "capturadoEl": "2026-12-10T09:56:36Z",
+      "ok": true,
+      "urlLeida": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+      "copia": "fuentes/radar-bitwise-pplus.txt",
+      "sha256": "9b6f8f52c12e994eb7af109ebc8bbc73e652b5c899991ccedc15445ad842fab6",
+      "literales": [
+        "Bitwise Premium",
+        "Hastra PRIME, Huma PST, and sUSDai",
+        "September 22, 2026",
+        "~$100M",
+        "This vault is not available to U.S. persons",
+        "operated by Ember Protocol Inc., a company incorporated in Panama",
+        "Up to 5x",
+        "T+4 up to 25% of the vault, T+7 above 25%",
+        "15%, no hurdle",
+        "0.10%",
+        "$41.921M",
+        "risk of partial or total loss of deposited assets"
+      ],
+      "manual": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy."
+    },
+    {
+      "id": "redstone-web",
+      "url": "https://www.redstone.finance/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:44.782Z",
+      "literales": [
+        " The Infrastructure for Onchain Finance RedStone powers 24/7 oracle data, risk intelligence, and instant liquidity for tokenized real-world assets. Speak with our team Get 24/7 data now ",
+        "ks integrated 110+ Assets priced 1,300+ ISO/IEC 27001:2022 ISO Certified RedStone in the media Cov",
+        " networks integrated 110+ Assets priced 1,300+ ISO/IEC 27001:2022 ISO Certified RedSto",
+        "and market pricing for any asset across 110+ networks, with continuous Proof of Reserve. Ever"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "redstone-mtbill",
+      "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:45.824Z",
+      "literales": [
+        "ed Questions About RedStone About Midas Midas has added RedStone Settle as an instant redemption option for mTBILL, its tokenized US Treasury bill product",
+        "t from the mTBILL page on Midas’s site. No KYC is needed to sell mTBILL on Settle; wallets are screened against sanctions",
+        "e screened against sanctions lists, and Settle is not available to US persons. Covering the redemptions are qualified",
+        "or Midas’s mTBILL BY Denis Khoronenko • DECEMBER 1, 2026 • 5 MIN READ COPY TEXT FOR AI Copied fo",
+        "roduct, so holders can sell mTBILL in a single onchain transaction. TL;DR EXECUTIVE SUMMARY mTBILL is a to"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "brickken-web",
+      "url": "https://www.brickken.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:49.304Z",
+      "literales": [
+        " Check your readiness Request a demo EN The Institutional Tokenization Infrastructure for Digital Assets Brickken provides an institutional-grad",
+        "itutional-grade tokenization technology +150 Clients +$660M Total Tokenized Value (T",
+        "de tokenization technology +150 Clients +$660M Total Tokenized Value (TTV) +40 Countri",
+        "st a demo © 2026 All rights reserved by BRICKKEN Solutions S.L. Legal Disclaimer Terms Privacy Policy C",
+        "27701 · 27018 DORA-Ready Infrastructure EU Blockchain Sandbox Your all-in-one digital asset and RWA t"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "brickken-live",
+      "url": "https://www.brickken.com/live-tokenizations",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:49.351Z",
+      "literales": [
+        "Live Tokenization Projects | Brickken's Tokenizations Tracker Agentic Capital"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hokenfi-web",
+      "url": "https://hokenfi.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:49.442Z",
+      "literales": [
+        "ES EN PT Acceder Solicita una propuesta Instrumentos financieros, ahora tokenizados. Financia tu proyecto o empresa emitien",
+        "RIR, con el marco español. ERIR Ursus-3 Integración con la ERIR Ursus-3 Capital. KYC/KYB Verificación de inversores y e",
+        "ores y empresas en la plataforma. Redes Ethereum y Polygon. ISBE y Solana, próximamente. CON QUÉ T",
+        " de uso Cumplimiento normativo Contacto HokenFi es un software de Unknown Gravity. No presta servicios de inversión ni as",
+        "rsores, no custodia activos ni fondos y no es CASP, ESI, EAF, ERIR, entidad de crédito ni plataforma de financiación participativa. Las funciones reguladas las ejercen la",
+        "ritas en la CNMV desde febrero de 2025, por unos 94 M€. CNMV, actualizado cada día ×0 el valor",
+        "2021. BCE con datos de AFME, marzo de 2026 Emisiones tokenizadas inscritas en España Millone"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tokenone-web",
+      "url": "https://tokenone.com.br/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:55.198Z",
+      "literales": [
+        "ro em blockchain. Conhecer a plataforma Ofertas distribuídas pela TokenOne Ltda, plataforma autorizada pela CVM (Ato nº 24.785/2026) Registro de cada oferta em blockchain C",
+        "a fixa privada, fora do balcão do banco Debêntures emitidas pela TokenOne Securitizadora S.A. e lastreadas em duplicatas de empresas ",
+        "lusive de perda do capital investido, e não conta com a garantia do FGC. HISTÓRICO Experiência real em tokeniza",
+        "eriência real em tokenização de crédito R$ 75 mi+ tokenizados em CCBs, Notas Comerciais e",
+        "urados operações públicas e privadas 56 investidores qualificados fundos privados e family offices 75 mil",
+        "dir, e acompanha tudo até o vencimento. Cada oferta define quem pode investir, o valor mínimo e os riscos. Lastro em duplicatas registradas em CE"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "mas-icsg",
+      "url": "https://eservices.mas.gov.sg/fid/institution/detail/218349-IC-SG-PTE-LTD",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:55.583Z",
+      "literales": [
+        "l Financial Institutions Directory Home IC SG PTE. LTD. Incorporated in Singapore Licence Type/",
+        "orated in Singapore Licence Type/Status Capital Markets Services Licensee Dealing In Capital Markets Products Sec",
+        " Products Collective Investment Schemes Recognised Market Operator Key Personnel Chief Executive Officer K"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "lofty-dfi",
+      "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:40:59.923Z",
+      "literales": [
+        "ws & Enforcement Publications About DFI Lofty AI, Inc. – Statement of Charges – S-22-3480-26-SC01 Case summary On November 13, 2026, the ",
+        "spondent offered and sold $1,200,000 of unregistered membership interests in real estate limited liability companies to at least 7 Washington investors thro",
+        "ate of Washington. The Respondent has a right to request a hearing on the Statement of Charges. Order file View order file Sign up for"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "redswan-web",
+      "url": "https://redswan.io/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:03.426Z",
+      "literales": [
+        "ion of an offer to buy/sell securities. Securities are offered through RedSwan Markets, LLC, (“RedSwan Markets”) a registered broke",
+        "wan Markets, LLC, (“RedSwan Markets”) a registered broker-dealer and member FINRA/SIPC and a wholly owned subsidiary of RedSwa",
+        "AND LEGAL About Leadership News Careers Information is intended for accredited investors only and does not constitute an offer or sol"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "finra-redswan",
+      "url": "https://brokercheck.finra.org/firm/summary/322259",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:03.491Z",
+      "literales": [
+        "REDSWAN MARKETS, LLC - BrokerCheck Skip to main content Skip",
+        "DSWAN MARKETS, LLC REDSWAN MARKETS, LLC CRD#: 322259/SEC#: 8-71020 B Brokerage Firm Regulated by FINRA (Da",
+        "RKETS, LLC CRD#: 322259/SEC#: 8-71020 B Brokerage Firm Regulated by FINRA (Dallas district office) MAIN ADDRESS 2"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "dreyfus-bclxx",
+      "url": "https://www.dreyfus.com/products/mm/fund/bny-dreyfus-on-chain-liquidity-fund.html",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:05.535Z",
+      "literales": [
+        "BNY Dreyfus On-Chain Liquidity Fund | Dreyfus Skip to main content Enable a",
+        " Dreyfus On-Chain Liquidity Fund TICKER BCLXX Fund Code 4150 CUSIP 262006760 SHARE CL",
+        "ten notice to shareholders. The fund is designed for purchase by stablecoin issuers and institutional investors. Main Risks Blockchain technology risk:",
+        "hods for recordkeeping and transacting. The fund does not invest in stablecoins. ONLINE APPLICATION ACTIVE INVESTOR POR"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "hkma-cmudap",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:07.620Z",
+      "literales": [
+        "HKMA) announced today (25 November) the official launch of CMU Digital Asset Platform (CMU DAP). Developed and operated by CM",
+        "f CMU Digital Asset Platform (CMU DAP). Developed and operated by CMU OmniClear Limited (CMU OmniClear) on behalf of the HKMA, ",
+        "tion at maturity, but also supports the tokenisation of traditional debt securities to bridge digital finance and tradition"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "cmuomniclear-web",
+      "url": "https://www.cmuomniclear.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:08.317Z",
+      "literales": [
+        "th their various needs. CMU at a glance CMU Digital Asset Platform A one-stop solution for the full lifecy",
+        "igitally native debt securities and the tokenisation of traditional debt securities, unlocking the future of digital asset "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "zamanat-fondo",
+      "url": "https://www.zamanathq.com/zamanat-news/zamanat-fund-launch",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:10.422Z",
+      "literales": [
+        "nd Zamanat announced its sponsorship of Zamanat Fund CEIC Limited, a DIFC-domiciled tokenized private cre",
+        "for Professional Clients. The Fund is a DFSA-regulated closed-ended fund registered as an Exempt Fund and classified as a Credit Fund. It is ",
+        "ize of up to USD 100 million, issued as ZM1 Investment Tokens on ZIGChain. DUBAI, UAE, 10 September 2",
+        " into a regulated digital structure for Professional Clients.” [nombre recortado], Founder and CEO of Zama"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "nuva-web",
+      "url": "https://nuva.finance/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:13.416Z",
+      "literales": [
+        "a compatible wallet holding stablecoins can access NUVA vaults, subject to AML screening and geo-blocks. Issuer screening Regulatory standing O",
+        "ve and may vary with market conditions. Outcomes are not guaranteed. HOW NUVA WORKS Put your capital to wor",
+        "by a managed portfolio of US home loans originated by Figure. Learn More → × Earn About Blog Resourc"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "animoca-nuva",
+      "url": "https://www.animocabrands.com/announcement/animoca-brands-and-franklin-templeton-collaborate-to-expand-institutional-access-to-tokenized-investments",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:16.819Z",
+      "literales": [
+        "g tokenized real-world assets (RWAs) to NUVA, the Animoca Brands-backed vault marketplace. ‍ The collaboration extends NUVA’s rea",
+        "Animoca Brands and Franklin Templeton collaborate to expand institutional acc"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "komainu-web",
+      "url": "https://www.komainu.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:17.524Z",
+      "literales": [
+        "rder. EXPLORE ALL SERVICES Tokenization The regulated bridge for tokenized finance. Komainu offers the regulated custody, "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "komainu-about",
+      "url": "https://www.komainu.com/about",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:17.597Z",
+      "literales": [
+        "taly 2023 VARA License Komainu receives Virtual Asset Service Provider [VASP] licence from Virtual Asset Regulatory Authority in Dubai 2023 2023 Komainu Connect launched Koma",
+        "osed 2019 JFSC License Komainu receives Regulatory Approval from the Jersey Financial Services Commission 2019 2018 Komainu is Born Founded as a ",
+        "es Commission 2019 2018 Komainu is Born Founded as a Joint Venture by Nomura, CoinShares and Ledger. 2018 Meet Our Board Komainu’s Board of"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "aviva-digital",
+      "url": "https://www.avivainvestors.com/en-gb/about/company-news/2026/10/aviva-investors-launches-tokenised-share-class-for-sterling-liquidity-fund/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:20.628Z",
+      "literales": [
+        "s new share class launch has again been supported by Komainu, a regulated institutional digital asset custodian, alongside Licuido, a digital infrastru",
+        "the launch of a Sterling Liquidity Fund tokenised share class 26 October 2026 (London) – Aviva Invest"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "caceis-quienes",
+      "url": "https://www.caceis.com/who-we-are/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:24.068Z",
+      "literales": [
+        "com Your Global Asset Servicing Partner CACEIS is the asset servicing banking group of Crédit Agricole dedicated to asset managers and institu"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "caceis-web",
+      "url": "https://www.caceis.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:25.856Z",
+      "literales": [
+        "CACEIS for on-chain trades 10/29/2026 – EURXT is a MiCA compliant stablecoin for CACEIS clients. It sets a new benchmark for on-chain s"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tangany-web",
+      "url": "https://www.tangany.com/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:26.215Z",
+      "literales": [
+        "ted as a financial service provider and holds the Crypto Custody license. USE CASES Experience the full potentia",
+        "s (98% market volume). Best flexibility Support for tokenized assets (STO & crypto securities) and NFTs. And"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "tangany-imprint",
+      "url": "https://www.tangany.com/imprint",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:28.013Z",
+      "literales": [
+        "ng to Sec. 5 German Telemedia Act (TMG) Tangany GmbH Brienner Straße 53 80333 Munich Germany",
+        "h contents will be removed immediately. BaFin License: 50085612 Product Overview Core Custody Solution "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "cashlink-web",
+      "url": "https://cashlink.de/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:28.956Z",
+      "literales": [
+        "gulierte Infrastruktur für die Emission token-basierter Wertpapiere Emittenten und Depotbanken profitieren "
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "cashlink-imprint",
+      "url": "https://cashlink.de/en/imprint",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:34.733Z",
+      "literales": [
+        "tändige Aufsichtsbehörde beaufsichtigt. BaFin-Lizenz: 10160302 Zuständige Behörde: Bundesanstalt für F",
+        " § 32 Abs. 1 S. 1 KwG zur Führung eines Kryptowertpapierregisters nach § 16 des Gesetzes über elektronisc"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "nexbridge-rid-da",
+      "url": "https://sv.nexbridge.finance/issuances/RID%20(ENG)%20-%20DA%20Series%20Apr%202026.pdf",
+      "estado": "la respuesta no es un PDF",
+      "metodo": "PDF público bajado con curl (agente por defecto, sin sesión) y pasado a texto con pdftotext; la copia es un extracto con los pasajes citados; copia en fuentes/radar-nexbridge-rid-da.txt (SHA-256 eda741439325e1aa908aa97256cdab9b7e8e84f8ce5732630af0bcdfcc412124, 2026-12-10T09:57:42Z)",
+      "capturadoEl": "2026-12-10T09:57:42Z",
+      "ok": true,
+      "urlLeida": "https://sv.nexbridge.finance/issuances/RID%20(ENG)%20-%20DA%20Series%20Apr%202026.pdf",
+      "copia": "fuentes/radar-nexbridge-rid-da.txt",
+      "sha256": "eda741439325e1aa908aa97256cdab9b7e8e84f8ce5732630af0bcdfcc412124",
+      "literales": [
+        "registration number EAD-0005",
+        "svMSTR (MicroStrategy Incorporated)",
+        "do not constitute exchange- traded funds (ETFs), shares or units in any investment fund",
+        "unsecured contractual obligations of the Issuer",
+        "voting rights are not transferred to Token Holders",
+        "minimum transaction amount for Subscriptions and Redemptions is set to USD 5,000.00",
+        "reverse solicitation"
+      ],
+      "manual": "La captura automática no recibió el PDF (la respuesta no era un PDF); bajado otra vez con curl, sin sesión, el PDF se lee entero. La copia guarda los pasajes citados."
+    },
+    {
+      "id": "luxivana-premium",
+      "url": "https://www.luxivana.com/premium-access",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:35.325Z",
+      "literales": [
+        "s Partners About AUSTRALIAN REGULATED · WHOLESALE INVESTOR ACCESS ACCESS PREMIUM REAL-WORLD ASSET INVESTM",
+        "formation session REAL ESTATE Wholesale 25 Hardy Street, North Bondi (Fund 1) Moments from Bondi Beach, Sydney Token ",
+        "Token subscriber return ~16.1% p.a. IRR Min investment $25,000 Project funding Senior debt secured (80",
+        "eveloper Download Brochure Place Order *Forecasts are illustrative only and not guarantees of future performance. WHY LUXIVANA OUTCOMES OVER JARGON We s",
+        "ncial regulatory compliance. Important: Luxivana tokens represent a beneficial interest in an unregistered managed investment scheme. You do not hold a direct interest in a",
+        "S TO CERTAIN PRIVATE-MARKET INVESTMENTS Wholesale investors generally receive fewer statutory disclosure protections because they are assumed to have greate",
+        "s a Corporate Authorised Representative CAR #1321612 of Trend Investor Services Proprietary ",
+        "A Trend Capital Group ACN 061 768 670 | AFSL #255475. MENU Home About Calculator FAQ LEARN A"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "axiology-orchestrate",
+      "url": "https://www.axiologyfinance.com/post/axiology-orchestrate-funds-bond-placement-partnership",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:38.632Z",
+      "literales": [
+        "ional investors. Under the partnership, Orchestrate Funds will act as a tied agent of Axiology, bringing its investment expertise and ",
+        "Orchestrate Funds to launch services to place investment funds and other corporate bonds with professional investors. Under the partnership, Orchestrate Fun"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "axiology-appia",
+      "url": "https://www.axiologyfinance.com/post/join-appia-tokenised-securities-consortium",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:40.416Z",
+      "literales": [
+        "y take part as members of a consortium. Axiology is forming one for the tokenised securities design stream and invites partners to join. What part",
+        "ansactions in central bank money today. On 20 November 2026 the Eurosystem invited market participants to join Appia's analytical and practica",
+        " martynas@axiology.lt. The Eurosystem's first experimentation round closes on 11 December 2026, but the invitation stays open after th",
+        "ess Development Officer Martynas Pilkis by 20 December 2026 at martynas@axiology.lt. The Eurosystem"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "oztokenize-web",
+      "url": "https://oztokenize.com.au/",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:44.644Z",
+      "literales": [
+        "on Privacy policy OZTokenize Pty Ltd is authorised representative 001321301 of Capital Matters RE Services Limited, holder of AFSL 563036. For eligible wholesale clients. Genera",
+        "ster your interest Explore the platform For eligible wholesale clients. Subject to verification and offer term",
+        "TION Verification before participation. Identity verification and wholesale eligibility are reviewed separately before an investor can participate in a",
+        "ture for real-world asset tokenisation. A Nortech Labs company. Platform How it works Platform demo In",
+        "works Demo Investors Asset owners About Register your interest AUSTRALIAN ASSET TOKENISATION Real asse"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "ondo-stocks-eligibility",
+      "url": "https://docs.ondo.finance/ondo-stocks/eligibility",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:45.862Z",
+      "literales": [
+        "bs (managed by CVM-authorized managers) Any Member State of the European Economic Area ”Professional Client” under MiFID II, Annex II, Section I; or “Qualified Investor” under article 2(1)(e) of Prospectus Regulation (EU) 2017/1129 Applicable for entities ",
+        " defined terms used in the table below. To onboard with the token issuer, Restricted Persons generally will be required to produce evidence that they satisfy the applicable eligibility requirements and to certify or declare their eligibl"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "dbs-pgt-nota",
+      "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:49.245Z",
+      "literales": [
+        "t in Singapore Singapore, 08 Dec 2026 - DBS has launched the Physical Gold Token (PGT), making it the first bank in Singapore to offer tokenised physical gold. Customers, including those in the reta",
+        "s one gram (~SGD 160 as of 8 Dec 2026). Each PGT is backed by one gram of physical gold held in a dedicated DBS vault in Singapore. This launch follows the bank’s announc",
+        "rivate Bank can easily buy and sell PGT via the DBS digibank app. DBS corporate and institutional invest",
+        "m of underlying gold Minimum investment One gram, and in multiples of 0.01 gram thereafter How to invest DBS/POSB Launch the digib"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "dbs-pgt-producto",
+      "url": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:49.314Z",
+      "literales": [
+        "ears old and above Account Requirements Must hold an eligible DBS/POSB deposit account Residency & Nationality Subject to resi",
+        "deposit account Residency & Nationality Subject to residency and nationality eligibility requirements. Physical Gold Token Account Fee Waived",
+        " in physical gold from as little as 1g. Buy, sell and manage your gold holdings 24/7 on digibank. Each token is 1:1 backed by physical g"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "dbs-pgt-condiciones",
+      "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf",
+      "estado": "pdf",
+      "metodo": "http",
+      "capturadoEl": "2026-12-10T09:41:50.076Z",
+      "literales": [
+        "old Tokens The Physical Gold Tokens are permissioned tokens on the Ethereum blockchain that represent legal title to and benef",
+        "e 2 DBS Gold Token Terms and Conditions DBS Bank Ltd. (the “Bank”, “we”, “us” or “our”) is the issuer of tokens (the “Gold Tokens”) in respect of gold ",
+        " and Charges Physical Gold Token Spread Up to 3% of prevailing XAU rate Waived for Personal Banking (DBS/POSB),"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "dbs-mas",
+      "url": "https://eservices.mas.gov.sg/fid/institution/detail/166-DBS-BANK-LTD",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:50.545Z",
+      "literales": [
+        "l Financial Institutions Directory Home DBS BANK LTD. Incorporated in Singapore Licence Type/",
+        "r Reinsurance Exempt Trust Company Bank Local Bank SGS Primary Dealer Key Personnel Chairm",
+        "eign Exchange Trading Product Financing Providing Custodial Services Advising on Corporate Finance Exempt Fi"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "norvault-ampliacion",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:54.329Z",
+      "literales": [
+        "anTra platform, has been extended, with the book now closing on Friday 11 December 2026. Bacon Series 001 has already secured c",
+        "lity. Offer restrictions and exemptions Retail offers of Notes, including exchange consideration, are made only in Germany and Liechtenstein, subject to eligibility and applicable ",
+        " this announcement. Issuer and offeror: NORVAULT AG is a Liechtenstein special-purpose corporate issuer established to acquire, hold, pledge an",
+        "ein Aktiengesellschaft registered under Commercial Register no. FL-0002.761.173-3, with LEI 254900QHVFHX36BTQL05 and with its registered office at c/o T",
+        " and approval of the investor’s wallet. CanTra GmbH is the coordinator under BMCP GmbH’s regulatory responsibility. Offer restrictions and exemptions Reta",
+        "d under § 4(1), sentence 2, no. 4 WpPG. Neither BaFin, the FMA nor another regulator has approved or endorsed the Notes or their merits. Elsewhere, offers of N"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "norvault-lanzamiento",
+      "url": "https://uk.finance.yahoo.com/news/norvault-ag-launches-bacon-series-060600347.html",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:57.942Z",
+      "literales": [
+        "ue price and a EUR 3.50 subscriber fee. Note ISIN: LI1607214833. Maximum capacity: 54,000 Notes with an",
+        "interest or have a fixed maturity date. Investors acquire no ownership interest in the shares or artwork. Any recovery is dependent on the secur"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "norvault-gleif",
+      "url": "https://api.gleif.org/api/v1/lei-records/254900QHVFHX36BTQL05",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:58.913Z",
+      "literales": [
+        "Z\"}},\"data\":{\"type\":\"lei-records\",\"id\":\"254900QHVFHX36BTQL05\",\"attributes\":{\"lei\":\"254900QHVFHX36BTQ",
+        "RA000428\",\"other\":null},\"registeredAs\":\"FL-0002.761.173-3\",\"jurisdiction\":\"LI\",\"category\":\"GENERA",
+        "ity\":{\"lei\":null,\"name\":null},\"status\":\"ACTIVE\",\"expiration\":{\"date\":null,\"reason\":nul"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bafin-bmcp",
+      "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=155626",
+      "estado": 200,
+      "metodo": "navegador",
+      "capturadoEl": "2026-12-10T09:41:59.123Z",
+      "literales": [
+        "8 bis 18 Uhr 0800 2 100 500 Unternehmen BMCP GmbH Gattung: Wertpapierinstitut Schießstätt",
+        "ften Zweigstellen/-niederlassungen (BA) Wertpapierinstitute (BA) EWR-Kreditinstitute (BA) Grenzübe",
+        "RGB 80339 München Deutschland Bafin-ID: 10155626 Bak Nr.: 155626 Reg Nr.: --- Schlichtun",
+        "lung (§ 2 Abs. 2 Nr. 5 WpIG) 26.06.2021 Anlagevermittlung (§ 1 Abs. 1a Satz 2 Nr. 1 KWG) 05.08.20"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bafin-cashlink",
+      "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=160302",
+      "estado": 200,
+      "metodo": "navegador (copia de hoy)",
+      "capturadoEl": "2026-12-10T09:41:51Z",
+      "literales": [
+        "8 bis 18 Uhr 0800 2 100 500 Unternehmen CASHLINK Technologies GmbH Gattung: Finanzdienstleistungsinstitut,",
+        " 25 60329 Frankfurt am Main Deutschland Bafin-ID: 10160302 Bak Nr.: 160302 Reg Nr.: --- Schlichtun",
+        "24 Inkrafttreten Artikel 3 des FinmadiG Kryptowertpapierregisterführung (§ 1 Abs. 1a Satz 2 Nr. 8 KWG) 26.06.2024 qualifiziertes Kryptoverwahrgeschäft (§",
+        " 1 Abs. 1a Satz 2 Nr. 8 KWG) 26.06.2024 qualifiziertes Kryptoverwahrgeschäft (§ 1 Abs. 1a Satz 2 Nr. 6 KWG) 30.12.2024 Rechtliches Datenschutz Impressum Nutzu"
+      ],
+      "faltan": [],
+      "ok": true
+    },
+    {
+      "id": "bafin-tangany",
+      "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=157349",
+      "estado": 200,
+      "metodo": "navegador (copia de hoy)",
+      "capturadoEl": "2026-12-10T09:41:57Z",
+      "literales": [
+        "8 bis 18 Uhr 0800 2 100 500 Unternehmen Tangany GmbH Gattung: Finanzdienstleistungsinstitut,",
+        "ner Straße 53 80333 München Deutschland Bafin-ID: 50085612 Bak Nr.: 157349 Reg Nr.: --- Schlichtun",
+        "24 Inkrafttreten Artikel 3 des FinmadiG qualifiziertes Kryptoverwahrgeschäft (§ 1 Abs. 1a Satz 2 Nr. 6 KWG) 30.12.2024 Überweisungsgeschäft ohne Kreditgewähru",
+        "1 Abs. 1 Satz 2 Nr. 3 c ZAG) 02.03.2026 Verwahrung und Verwaltung von Kryptowerten für Kunden (Art. 59 Abs. 1a i.V.m. Art. 3 Abs. 1 Nr. 16 a MiCA-R) 08.08.2025 Rechtliches Datenschutz Impressum Nutzu",
+        "§ 1 Abs. 1 Satz 2 Nr. 1 ZAG) 02.03.2026 Erbringung von Transferdienstleistungen für Kryptowerte für Kunden (Art. 59 Abs. 1a i.V.m. Art. 3 Abs. 1 Nr. 16 j MiCA-R) 08.08.2025 Kryptoverwahrgeschäft (§ 1 Abs. 1a Satz"
+      ],
+      "faltan": [],
+      "ok": true
+    }
+  ]
+}

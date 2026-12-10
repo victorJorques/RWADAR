@@ -1,0 +1,1 @@
+{"shareClassId":"a20324e1-96c7-4297-9a51-d011e941a03d","dailyYield":"0.0437","weeklyYield":"0.0437","monthlyYield":"0.0437","updatedAt":"2026-12-10T09:38:39.963Z","nextYieldTimestamp":"1796931000","previousYieldTimestamp":{"_tag":"Some","value":"1796833126"}}

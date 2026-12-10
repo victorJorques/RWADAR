@@ -1,0 +1,362 @@
+
+ /* CUSTOM CSS */
+ .button_wrapper:hover[rotate-hover="rotate-45"] .button_icon {
+ transform: rotate(45deg);
+ }
+ .button_wrapper:hover[rotate-hover="rotate--90"] .button_icon {
+ transform: rotate(-90deg);
+ }
+ .button_wrapper .button_icon {
+ transition: inherit;
+ }
+ .w-tab-link::before,
+ .w-tab-link::after,
+ .w-radio::before,
+ .w-radio::after
+ {
+ display: none;
+ }
+ .partners_tab-link.w--current .partners_tab-link-dot {
+ background-color: var(--base-color-brand--yellow);
+ }
+ .partners_tab-link:hover .partners_tab-link-dot {
+ background-color: var(--base-color-brand--white-brand);
+ }
+ /* CLIENT FIRST CSS */ 
+ /* Make text look crisper and more legible in all browsers */
+ body {
+ -webkit-font-smoothing: antialiased;
+ -moz-osx-font-smoothing: grayscale;
+ font-smoothing: antialiased;
+ text-rendering: optimizeLegibility;
+ }
+ /* Focus state style for keyboard navigation for the focusable elements */
+ *[tabindex]:focus-visible,
+ input[type="file"]:focus-visible {
+ outline: 0.125rem solid #4d65ff;
+ outline-offset: 0.125rem;
+ }
+ /* Set color style to inherit */
+ .inherit-color * {
+ color: inherit;
+ }
+ /* Get rid of top margin on first element in any rich text element */
+ .w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+ margin-top: 0 !important;
+ }
+ /* Get rid of bottom margin on last element in any rich text element */
+ .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+ margin-bottom: 0 !important;
+ }
+ /* Make sure containers never lose their center alignment */
+ .container-medium,.container-small, .container-large {
+ margin-right: auto !important;
+ margin-left: auto !important;
+ }
+ /* 
+ Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+ Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+ Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+ */
+ /*
+ a,
+ .w-input,
+ .w-select,
+ .w-tab-link,
+ .w-nav-link,
+ .w-dropdown-btn,
+ .w-dropdown-toggle,
+ .w-dropdown-link {
+ color: inherit;
+ text-decoration: inherit;
+ font-size: inherit;
+ }
+ */
+ /* Apply "..." after 3 lines of text */
+ .text-style-3lines {
+ display: -webkit-box;
+ overflow: hidden;
+ -webkit-line-clamp: 3;
+ -webkit-box-orient: vertical;
+ }
+ /* Apply "..." after 2 lines of text */
+ .text-style-2lines {
+ display: -webkit-box;
+ overflow: hidden;
+ -webkit-line-clamp: 2;
+ -webkit-box-orient: vertical;
+ }
+ /* Adds inline flex display */
+ .display-inlineflex {
+ display: inline-flex;
+ }
+ /* These classes are never overwritten */
+ .hide {
+ display: none !important;
+ }
+ @media screen and (max-width: 991px) {
+ .hide, .hide-tablet {
+ display: none !important;
+ }
+ }
+ @media screen and (max-width: 767px) {
+ .hide-mobile-landscape{
+ display: none !important;
+ }
+ }
+ @media screen and (max-width: 479px) {
+ .hide-mobile{
+ display: none !important;
+ }
+ }
+ .margin-0 {
+ margin: 0rem !important;
+ }
+ .padding-0 {
+ padding: 0rem !important;
+ }
+ .spacing-clean {
+ padding: 0rem !important;
+ margin: 0rem !important;
+ }
+ .margin-top {
+ margin-right: 0rem !important;
+ margin-bottom: 0rem !important;
+ margin-left: 0rem !important;
+ }
+ .padding-top {
+ padding-right: 0rem !important;
+ padding-bottom: 0rem !important;
+ padding-left: 0rem !important;
+ }
+ .margin-right {
+ margin-top: 0rem !important;
+ margin-bottom: 0rem !important;
+ margin-left: 0rem !important;
+ }
+ .padding-right {
+ padding-top: 0rem !important;
+ padding-bottom: 0rem !important;
+ padding-left: 0rem !important;
+ }
+ .margin-bottom {
+ margin-top: 0rem !important;
+ margin-right: 0rem !important;
+ margin-left: 0rem !important;
+ }
+ .padding-bottom {
+ padding-top: 0rem !important;
+ padding-right: 0rem !important;
+ padding-left: 0rem !important;
+ }
+ .margin-left {
+ margin-top: 0rem !important;
+ margin-right: 0rem !important;
+ margin-bottom: 0rem !important;
+ }
+ .padding-left {
+ padding-top: 0rem !important;
+ padding-right: 0rem !important;
+ padding-bottom: 0rem !important;
+ }
+ .margin-horizontal {
+ margin-top: 0rem !important;
+ margin-bottom: 0rem !important;
+ }
+ .padding-horizontal {
+ padding-top: 0rem !important;
+ padding-bottom: 0rem !important;
+ }
+ .margin-vertical {
+ margin-right: 0rem !important;
+ margin-left: 0rem !important;
+ }
+ .padding-vertical {
+ padding-right: 0rem !important;
+ padding-left: 0rem !important;
+ }
+ADI Foundation and KAIO Partner to Bring RWAs OnchainLearn More
+FundsFunds OverviewCASHBlackrock ICS US Dollar Liquidity FundSCOPEHamilton Lane Senior Credit Opportunities FundVOLTLaser Digital Carry FundMACROBrevan Howard Master FundMCASMubadala Capital Alternatives Solution FundPlatformResourcesBlogSoonWhitepaperSoonDocumentationContact UsGo to appComing soonApp Coming SoonTVL
+MCAS$64.7MMACRO$18.0 millionVOLT$19.5 millionSCOPE$16 millionCASH$37.3 millionExplore all assetsGo to appComing soonkaio newsADI Foundation and KAIO Partner to Bring RWAs OnchainKAIO TeamABU DHABI, UAE, December 8, 2026, 3:00PM (UAE), 6:00 AM (New York), – ADI Foundation, theglobal digital infrastructure provider behind ADI Chain, and KAIO, the openinfrastructure layer for tokenised real-world assets, today announced apartnership to integrate KAIO’s tokenisation infrastructure with ADI Chain,with the aim of bringing KAIO’s existing suite of regulated real-world asset(RWA) products to eligible users on the network.The partnership comes as institutionaldemand for tokenised assets accelerates, with tokenised real-world assetsreaching a record US$34.5 billion in October 2026, led by growth in privatecredit. The integration is intended to establish ADI Chain as an issuance andsettlement network for eligible products available through KAIO. By connectingKAIO’s infrastructure with ADI Chain, the collaboration aims to expand accessto institutional investment products while preserving the investor eligibility,compliance and operational requirements associated with each product.With KAIO Labs and ADI Foundation bothestablished in Abu Dhabi Global Market (ADGM), the partnership brings together organisations rooted in Abu Dhabi’s financialecosystem. It combines KAIO’s experience in tokenisation and fundinfrastructure with ADI Chain’s institutional infrastructure, purpose-built forregulated institutions, supporting a shared ambition to advance the adoption ofreal-world assets onchain.Alongside the integration, the parties willexplore the potential creation of new tokenised credit strategies focused on opportunities in the UAE and wider Middle Eastwith KAIO’s partner asset manager. KAIO recently partnered with ZIG Finance,connecting regionally originated credit assets with onchain investment infrastructure while drawing on the capabilities and networks of both organisations.[nombre recortado] President of StablecoinEcosystem, ADI Foundation, said:“Private credit is leading the growth oftokenised assets, and institutions want to access it on infrastructure builtfor regulated finance. Bringing KAIO’s institutional fund products to ADI Chaingives eligible investors access to established products, with the eligibility,transfer and compliance requirements of each fund carried onto the network.Together, we will also explore tokenised credit opportunities originating inthe UAE and wider Middle East, connecting the region’s economy to globalcapital through the Onchain Economy.”[nombre recortado], Chief Executive Officer,KAIO, said:“Tokenising a fund is only the first step.Distribution is what connects institutional products with new pools of capital.Our partnership with ADI Foundation is designed to extend the reach of KAIO’sfund products to eligible investors on ADI Chain, while preserving thestandards institutional finance requires. With both organisations rooted in AbuDhabi, we also see an opportunity to explore bringing credit from the UAE andwider Middle East onchain, connecting regional investment opportunities with globaldistribution.”Any future strategies would be subject tofurther evaluation, due diligence, separate agreements and applicableapprovals. Access to existing KAIO products on ADI Chain will remain subject tocompletion of the integration, relevant product approvals and investoreligibility requirements.###About ADI Foundation ADI Foundation is a global digitalinfrastructure provider powering the Onchain Economy. Through threeinterconnected verticals, RWA Tokenization, Stablecoins & Digital Money,and Digital Financial Infrastructure, ADI enables governments, financial institutionsand enterprises to tokenize assets, move digital money and connect financialmarkets globally. With a mission to connect one billion people to the onchaineconomy by 2030, ADI partners with leading global institutions includingBlackRock, Mastercard, M-Pesa, Visa and Franklin Templeton.At the core of its ecosystem is ADI Chain,the first institutional blockchain for stablecoins and real-world assets in theMENA region. Live since December 2025, ADI Chain is purpose-built for regulatedinstitutions and operates on three core principles: Compliance, Efficiency andSecurity. With compliance embedded at the protocol level, it gives public andprivate sector organizations a single, shared record on which digital assetsare issued, transferred and finalized with speed, transparency and regulatoryconfidence. ADI Chain provides settlement infrastructure for DDSC, thedirham-backed stablecoin launched by IHC and First Abu Dhabi Bank (FAB) andlicensed by the UAE Central Bank. It is designed to scale with institutionaldemand across payments, private markets and trade.ADI Foundation is headquartered in AbuDhabi Global Market (ADGM) and was founded by Sirius International Holding, thetechnology-focused subsidiary of IHC.Media Contact: media@adi.foundationAbout KAIO:KAIO is building the open infrastructurelayer for tokenised real-world assets, bridging traditional finance and DeFithrough compliant, auditable and cross-chain architecture. With Tier 1institutional funds live from leading partners including BlackRock, BrevanHoward, Hamilton Lane, Laser Digital and Mubadala Capital, KAIO hasapproximately US$150 million in TVL across more than 10 blockchains. Alongsidea growing network of asset managers, distributors and ecosystem partners, KAIOis positioned at the centre of the US$30 trillion tokenised-asset opportunity.Purpose-built for regulated fund tokenisation and lifecycle management, KAIOenables institutional-grade assets to move onchain securely, compliantly and atscale. Its infrastructure supports seamless distribution, transfer controls,reporting and interoperability across leading blockchain ecosystems, helpingmake private markets and other institutional investment products moreaccessible to qualified institutional and accredited investors. For more informationabout KAIO and important regulatory and legal information, please visit:https://www.kaio.xyz/disclaimers.DisclaimerThis announcement describes a partnershipand a future program. Any product, settlement service or issuance routedescribed remains subject to definitive documentation, applicable law andregulatory permissions. ADI Foundation is registered in ADGM as a DLTFoundation and is not regulated by the FSRA to conduct financial services. Referencesto anticipated capabilities are forward-looking statements. This communicationis for information only and does not constitute an offer, solicitation orinvitation to acquire any virtual asset.‍Other from the categoryJuly 23, 2026kaio newsKAIO and Mubadala Capital Launch Tokenised Access to Private Markets Strategy on Base, Solana and SuiRead more
+kaio newsKAIO and TruYields partner to expand institutional RWA yield onchain Read more
+kaio newsKAIO Launches KASH Waitlist, Bringing Institutional-Grade Real World Yield Onchain to Retail InvestorsRead more
+The first protocol purpose-built for RWAs, ensuring seamless movement, compliance, and liquidity accessStay up to dateThank you! Your submission has been received!Oops! Something went wrong while submitting the form.kaioPartnersSoonPlatformSoonFundsSoonAboutSoonresourcesBlogSoonBrand AssetsSoonCareersSoonEventsDocumentationHelp CenterSoonLegalPrivacy PolicySoonTerms of UseSoonDisclaimersSoonsocialX / TwitterX / TwitterTelegramTelegramLinkedInLinkedInThe first protocol purpose-built for RWAs, ensuring seamless movement, compliance, and liquidity access©2025 KAIO.
+ /* CUSTOM CSS */
+ .button_wrapper:hover[rotate-hover="rotate-45"] .button_icon {
+ transform: rotate(45deg);
+ }
+ .button_wrapper:hover[rotate-hover="rotate--90"] .button_icon {
+ transform: rotate(-90deg);
+ }
+ .button_wrapper .button_icon {
+ transition: inherit;
+ }
+ .w-tab-link::before,
+ .w-tab-link::after,
+ .w-radio::before,
+ .w-radio::after
+ {
+ display: none;
+ }
+ .partners_tab-link.w--current .partners_tab-link-dot {
+ background-color: var(--base-color-brand--yellow);
+ }
+ .partners_tab-link:hover .partners_tab-link-dot {
+ background-color: var(--base-color-brand--white-brand);
+ }
+ /* CLIENT FIRST CSS */ 
+ /* Make text look crisper and more legible in all browsers */
+ body {
+ -webkit-font-smoothing: antialiased;
+ -moz-osx-font-smoothing: grayscale;
+ font-smoothing: antialiased;
+ text-rendering: optimizeLegibility;
+ }
+ /* Focus state style for keyboard navigation for the focusable elements */
+ *[tabindex]:focus-visible,
+ input[type="file"]:focus-visible {
+ outline: 0.125rem solid #4d65ff;
+ outline-offset: 0.125rem;
+ }
+ /* Set color style to inherit */
+ .inherit-color * {
+ color: inherit;
+ }
+ /* Get rid of top margin on first element in any rich text element */
+ .w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+ margin-top: 0 !important;
+ }
+ /* Get rid of bottom margin on last element in any rich text element */
+ .w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+ margin-bottom: 0 !important;
+ }
+ /* Make sure containers never lose their center alignment */
+ .container-medium,.container-small, .container-large {
+ margin-right: auto !important;
+ margin-left: auto !important;
+ }
+ /* 
+ Make the following elements inherit typography styles from the parent and not have hardcoded values. 
+ Important: You will not be able to style for example "All Links" in Designer with this CSS applied.
+ Uncomment this CSS to use it in the project. Leave this message for future hand-off.
+ */
+ /*
+ a,
+ .w-input,
+ .w-select,
+ .w-tab-link,
+ .w-nav-link,
+ .w-dropdown-btn,
+ .w-dropdown-toggle,
+ .w-dropdown-link {
+ color: inherit;
+ text-decoration: inherit;
+ font-size: inherit;
+ }
+ */
+ /* Apply "..." after 3 lines of text */
+ .text-style-3lines {
+ display: -webkit-box;
+ overflow: hidden;
+ -webkit-line-clamp: 3;
+ -webkit-box-orient: vertical;
+ }
+ /* Apply "..." after 2 lines of text */
+ .text-style-2lines {
+ display: -webkit-box;
+ overflow: hidden;
+ -webkit-line-clamp: 2;
+ -webkit-box-orient: vertical;
+ }
+ /* Adds inline flex display */
+ .display-inlineflex {
+ display: inline-flex;
+ }
+ /* These classes are never overwritten */
+ .hide {
+ display: none !important;
+ }
+ @media screen and (max-width: 991px) {
+ .hide, .hide-tablet {
+ display: none !important;
+ }
+ }
+ @media screen and (max-width: 767px) {
+ .hide-mobile-landscape{
+ display: none !important;
+ }
+ }
+ @media screen and (max-width: 479px) {
+ .hide-mobile{
+ display: none !important;
+ }
+ }
+ .margin-0 {
+ margin: 0rem !important;
+ }
+ .padding-0 {
+ padding: 0rem !important;
+ }
+ .spacing-clean {
+ padding: 0rem !important;
+ margin: 0rem !important;
+ }
+ .margin-top {
+ margin-right: 0rem !important;
+ margin-bottom: 0rem !important;
+ margin-left: 0rem !important;
+ }
+ .padding-top {
+ padding-right: 0rem !important;
+ padding-bottom: 0rem !important;
+ padding-left: 0rem !important;
+ }
+ .margin-right {
+ margin-top: 0rem !important;
+ margin-bottom: 0rem !important;
+ margin-left: 0rem !important;
+ }
+ .padding-right {
+ padding-top: 0rem !important;
+ padding-bottom: 0rem !important;
+ padding-left: 0rem !important;
+ }
+ .margin-bottom {
+ margin-top: 0rem !important;
+ margin-right: 0rem !important;
+ margin-left: 0rem !important;
+ }
+ .padding-bottom {
+ padding-top: 0rem !important;
+ padding-right: 0rem !important;
+ padding-left: 0rem !important;
+ }
+ .margin-left {
+ margin-top: 0rem !important;
+ margin-right: 0rem !important;
+ margin-bottom: 0rem !important;
+ }
+ .padding-left {
+ padding-top: 0rem !important;
+ padding-right: 0rem !important;
+ padding-bottom: 0rem !important;
+ }
+ .margin-horizontal {
+ margin-top: 0rem !important;
+ margin-bottom: 0rem !important;
+ }
+ .padding-horizontal {
+ padding-top: 0rem !important;
+ padding-bottom: 0rem !important;
+ }
+ .margin-vertical {
+ margin-right: 0rem !important;
+ margin-left: 0rem !important;
+ }
+ .padding-vertical {
+ padding-right: 0rem !important;
+ padding-left: 0rem !important;
+ }
+ADI Foundation and KAIO Partner to Bring RWAs OnchainLearn More
+FundsFunds OverviewCASHBlackrock ICS US Dollar Liquidity FundSCOPEHamilton Lane Senior Credit Opportunities FundVOLTLaser Digital Carry FundMACROBrevan Howard Master FundMCASMubadala Capital Alternatives Solution FundPlatformResourcesBlogSoonWhitepaperSoonDocumentationContact UsGo to appComing soonApp Coming SoonTVL
+MCAS$64.7MMACRO$18.0 millionVOLT$19.5 millionSCOPE$16 millionCASH$37.3 millionExplore all assetsGo to appComing soon

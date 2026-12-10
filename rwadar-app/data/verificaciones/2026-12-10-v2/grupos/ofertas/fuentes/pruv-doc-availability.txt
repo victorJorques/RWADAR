@@ -1,0 +1,7 @@
+> For the complete documentation index, see [llms.txt](https://pruv.gitbook.io/documentation/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://pruv.gitbook.io/documentation/overview/pruv-finance-platform/asset-availability.md). Agents can also search and read this documentation through its [MCP server](https://pruv.gitbook.io/documentation/~gitbook/mcp).
+
+# Asset Availability
+
+Pruv Finance provides access to tokenized assets through supported products and blockchain infrastructure. The availability of a particular asset may depend on whether the product is currently offered on the platform, whether subscriptions or redemptions are open, and whether the relevant blockchain network and transaction methods are supported. Access may also depend on your account eligibility and any restrictions imposed by the product’s issuer or applicable regulations.
+
+Asset availability can change over time as new products are introduced, existing products reach their capacity, or issuers modify their offering arrangements. A product that is visible on the platform may not necessarily be open for new subscriptions, and an existing investment may be subject to separate rules governing transfers or redemptions. Before proceeding, confirm the product’s current status, supported network, and applicable transaction conditions. If you are accessing a token through an external wallet or application, also verify that the asset and network are compatible with the intended operation.

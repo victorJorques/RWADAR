@@ -1,0 +1,26 @@
+{
+ "cnmv-busqueda-isin-chf": {
+  "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LG6&lang=es",
+  "horaUtc": "2026-12-10T09:42:12Z",
+  "http": 400,
+  "archivo": "fuentes/cnmv-busqueda-isin-chf.txt",
+  "sha256": "75f7b6edbb423ff083d626f4c290393a973cf451a78ddcb2872d8e5f2e7ca7a1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-busqueda-isin-gbp": {
+  "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LF8&lang=es",
+  "horaUtc": "2026-12-10T09:42:44Z",
+  "http": 400,
+  "archivo": "fuentes/cnmv-busqueda-isin-gbp.txt",
+  "sha256": "75f7b6edbb423ff083d626f4c290393a973cf451a78ddcb2872d8e5f2e7ca7a1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-busqueda-isin-usd": {
+  "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LE1&lang=es",
+  "horaUtc": "2026-12-10T09:41:30Z",
+  "http": 400,
+  "archivo": "fuentes/cnmv-busqueda-isin-usd.txt",
+  "sha256": "75f7b6edbb423ff083d626f4c290393a973cf451a78ddcb2872d8e5f2e7ca7a1",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

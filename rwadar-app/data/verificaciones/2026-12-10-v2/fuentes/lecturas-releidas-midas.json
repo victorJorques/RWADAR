@@ -1,0 +1,50 @@
+{
+ "bafin-busqueda-midas": {
+  "url": "https://portal.mvp.bafin.de/database/InstInfo/sucheForm.do?institutName=Midas&sucheButtonInstitut=Suche",
+  "horaUtc": "2026-12-10T09:38:13Z",
+  "http": 200,
+  "archivo": "fuentes/bafin-busqueda-midas.txt",
+  "sha256": "bf7676ba8c866ff11c964d00759cc84e82b1c22560aecc2e2cdc6fc5e4dc0fa6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "esma-registro-priii": {
+  "url": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_priii_documents",
+  "horaUtc": "2026-12-10T09:38:18Z",
+  "http": 200,
+  "archivo": "fuentes/esma-registro-priii.txt",
+  "sha256": "6740525cfaf7acd1b9744939566fed36fd46532f4fb4c0c4d820cab72d413eaa",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-docs-llms-full": {
+  "url": "https://docs.midas.app/llms-full.txt",
+  "horaUtc": "2026-12-10T09:37:58Z",
+  "http": 200,
+  "archivo": "fuentes/midas-docs-llms-full.txt",
+  "sha256": "59859d07a7c4c4386a9dc16a513ba7df5099c8b29c40d2d9666a7225f01f15ed",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-docs-mtbill": {
+  "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+  "horaUtc": "2026-12-10T09:38:02Z",
+  "http": 403,
+  "archivo": "fuentes/midas-docs-mtbill.txt",
+  "sha256": "5e86e72efb96f1f23a3e66188bbd2a4d1bf6368bd9fc7ed4eb1e934c31fda76e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-mtbill": {
+  "url": "https://midas.app/mtbill",
+  "horaUtc": "2026-12-10T09:38:07Z",
+  "http": 403,
+  "archivo": "fuentes/midas-mtbill.txt",
+  "sha256": "20fa2add33db2db82b4e980987e67a6b5132cbea44aa9f6f3632256c895bc3c7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-mtbill-kid-es": {
+  "url": "https://3475141875-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMndxFHqGeA4nzBBeKDTV%2Fuploads%2Fo0H3P2VXZM3GM2QeIOa2%2FKID_mTBILL%20es.pdf?alt=media",
+  "horaUtc": "2026-12-10T09:37:53Z",
+  "http": 200,
+  "archivo": "fuentes/midas-mtbill-kid-es.txt",
+  "sha256": "37364b1ee2aa6cf2a010c00fb1304353428337a64eaae4e99af1c81d395b5808",
+  "nota": "PDF público, texto con pdftotext"
+ }
+}

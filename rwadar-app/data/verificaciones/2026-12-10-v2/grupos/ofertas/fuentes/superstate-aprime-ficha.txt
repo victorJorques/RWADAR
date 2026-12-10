@@ -1,0 +1,326 @@
+Issuers
+Investors
+Assets
+About
+Sign In
+Register
+APRIME
+Apollo IG MAPS Fund
+MANAGED BY SUPERSTATE
+TOKENIZED PRIVATE FUND
+
+ASSETS UNDER MANAGEMENT
+
+$104,040,202
+$104M
+
+NAV PER SHARE
+
+$10.015859
+
+30-DAY YIELD
+
+-
+
+MANAGEMENT FEE⁠2
+
+0.15%
+
+AS OF DEC 8, 2026
+
+Networks
+
+This fund can be held on select networks or as book-entry shares.
+
+NAME
+	
+SHARES
+	
+VALUE
+	
+DISTRIBUTION
+	
+DETAILS
+
+
+
+Ethereum
+
+	9,985.54 APRIME	$100,013.71	0,09%	
+
+0x7938...71D43F
+
+
+
+
+Solana
+
+	0.50 APRIME	$5.01	0,00%	
+
+9qmge2...N6UNLe
+
+
+
+
+Tempo
+
+	10,000,010.50 APRIME	$100,158,695.17	90,84%	
+
+0x20c0...49d632
+
+
+
+
+Book-entry
+
+	998,496.85 APRIME	$10,000,803.62	9,07%	Superstate
+DeFi Integrations
+
+Tokenized shares are supported in the following DeFi protocols
+
+NAME
+	
+NETWORK
+	
+TYPE
+	
+SHARES
+	
+VALUE
+	
+DETAILS
+
+
+
+Coming soon
+
+					
+About APRIME
+
+The Apollo IG MAPS Fund managed by Superstate (the “Fund”) offers Qualified Purchasers access to Apollo Multi-Asset Prime Securities, a series of Apollo-sponsored financing vehicles that issue rated debt secured by diversified portfolios of credit assets originated and managed across Apollo’s credit platform. The Fund’s investment objective is to seek current income and capital appreciation through investments in structured credit securities, while maintaining sufficient liquidity to process subscriptions and redemptions. The Fund holds a diversified portfolio of rated debt tranches from these vehicles across vintages, the majority of which are investment grade. Ownership in the Fund is represented by APRIME, held either as a token or in book-entry record keeping. Subscriptions and redemptions are facilitated through USD or USDC, with liquidity each market day.
+
+DETAILS
+
+Eligible investors
+
+	Qualified purchasers in supported jurisdictions →
+
+
+Minimum investment
+
+	
+
+$100,000
+
+
+
+
+Domicile
+
+	
+
+Delaware, USA
+
+
+
+
+Structure
+
+	
+
+Private fund 3(c)(7)
+
+
+
+
+Subscription timing
+
+	
+
+Daily, 3pm ET cutoff
+
+
+
+
+Redemption timing
+
+	
+
+Daily, 3pm ET cutoff
+
+SERVICE PROVIDERS
+
+Custodian
+
+	
+
+The Bank of New York Mellon
+
+
+
+
+NAV calculation agent
+
+	
+
+The Bank of New York Mellon
+
+
+
+
+Investment manager
+
+	
+
+Superstate Advisers LLC
+
+
+
+
+Transfer agent
+
+	
+
+Superstate Services LLC
+
+RESOURCES
+
+Documentation
+
+	Read more →
+
+
+Fact sheet
+
+	View →
+Holdings
+4
+
+AS OF 12/08/2026
+
+ASSET
+	
+QUANTITY
+	
+IMPLIED YIELD
+	
+NOTIONAL VALUE
+	
+PORTFOLIO %
+
+
+
+AMAPS 3 A (00165WAA8)
+
+	22,000,000.00	6.10%	$22,000,000.00	19.95%
+
+
+AMAPS 3 B (00165WAC4)
+
+	25,500,000.00	7.10%	$25,500,000.00	23.13%
+
+
+AMAPS 4 B (02300CAC0)
+
+	35,000,000.00	7.07%	$35,000,000.00	31.74%
+
+
+AMAPS 4 C (02300CAE6)
+
+	7,000,000	9.07%	$7,000,000.00	6.35%
+
+
+AMAPS 5 C (022937AG1)
+
+	9,500,000	9.07%	$9,500,000.00	8.62%
+
+
+INVESCO STIT TRSY QII INST 1931 (X9USDINQT)
+
+	8,444,195.99	3.89%	8,444,195.99	7.66%
+
+
+Interest Receivable (USD)
+
+	2,816,042.08	0.00%	$2,816,042.08	2.55%
+
+
+Portfolio
+
+		6.50%	$110,260,238.07	100.00%
+Invest in APRIME
+
+Sign up for a Superstate account to access tokenized shares of the Apollo IG MAPS Fund. Once your account is approved, you can add your wallet to the allowlist to hold, trade, and use APRIME onchain.
+
+Register
+Learn more
+Disclaimers
+
+1 30 Day Yield is reflective of the accrued net income from the underlying holdings of Apollo IG MAPS Fund ("APRIME") over the past thirty days divided by the average outstanding shares for that same period, divided by the last calculated NAV of APRIME, and then annualized. This 30 Day Yield calculation is inclusive of fees and expenses. The return of APRIME's underlying holdings are variable.
+
+2 The management fee and other expenses that will be incurred by investing in APRIME will accrue daily. The management fee is payable monthly in arrears, and is equal to an annual rate of 0.15% of APRIME's average daily Net Asset Value. APRIME is not subject to a performance-based fee or allocation.
+
+3 Redemption in USDC is done through Erebor Bank, N.A., a third party. Daily liquidity facilitated through USDC is subject to risks and restrictions as outlined within APRIME Fund Documents.
+
+4 Portfolio holdings are shown as of the date indicated and are unaudited. As provided: Quantity is the number of the corresponding asset (shares, contracts, etc.); Implied Yield is the annualized yield of the respective holdings if held until maturity, or otherwise not sold; Notional Value is the Quantity multiplied by the Asset's last provided price; Portfolio % is the percentage that each Asset's Notional Value comprises of the overall APRIME Assets. As detailed within the Fund Documents, it is within the Investment Manager's discretion on whether to buy, hold, or sell an asset and portfolio holdings will change. The provided data is not indicative of future portfolio composition and is not intended to, and does not constitute, a recommendation that others buy, sell or hold any of the assets listed.
+
+APRIME is managed by Superstate Advisers LLC ("Superstate"), an SEC registered investment adviser, which retains sole responsibility for APRIME's investment management, operations and investor communications. For more information about Superstate please visit adviserinfo.sec.gov.
+
+Apollo Capital Management, L.P. ("Apollo") provides limited, non-discretionary sub-advisory services to Superstate and separately manages the Multi-Asset Prime Securities platform ("AMAPS"), in which APRIME is expected to invest substantially all of its assets through AMAPS notes.
+
+Apollo's participation in any Superstate-led discussion is solely at Superstate's invitation and limited to responding to factual questions regarding AMAPS based on information commercially available to AMAPS investors. Apollo does not market, recommend, endorse or solicit investments in APRIME, and its participation should not be construed as investment advice to prospective APRIME investors or an endorsement of APRIME or Superstate. Apollo has no investment discretion or decision-making authority with respect to APRIME. Apollo receives compensation from Superstate for its sub-advisory services and may derive economic benefits from APRIME's investment in AMAPS notes, giving rise to conflicts of interest that are more fully described in APRIME's offering documents.
+
+Superstate is solely responsible for all information concerning APRIME, including its investment strategy, terms, fees, performance, liquidity and risks. Questions concerning APRIME or an investment therein should be directed exclusively to Superstate. Prospective investors should review APRIME's offering documents, including applicable risk factors and conflicts disclosures, before making any investment decision.
+
+Superstate is not an FDIC-insured bank. FDIC deposit insurance covers the failure of an FDIC-insured bank. Banking services provided by Erebor Bank, N.A., Member FDIC. Payments to APRIME are held in the fund's account, not in an account in your name, and are not FDIC-insured for your benefit. Shares and stablecoins are not insured by the FDIC, are not deposits, and may lose value.
+
+APRIME is available only to investors who meet the eligibility criteria in its offering documents. This page is not an offer to sell or a solicitation of an offer to buy any security; any offer will be made only through the fund's offering documents, which describe its terms and risks. Superstate Advisers LLC is the investment manager of APRIME and receives a management fee from the fund, and its affiliate Superstate Services LLC is the fund's transfer agent, in each case as described in the offering documents. Any performance shown is net of fees and expenses. Past performance does not guarantee future results.
+
+ISSUERS
+
+FundOS
+
+Opening Bell
+
+Integrations
+
+INVESTORS
+
+Overview
+
+USTB
+
+USCC
+
+CUSHY
+
+VBDC
+
+APRIME
+
+IROXX
+
+View all assets
+
+ABOUT
+
+Company
+
+Newsroom
+
+Pop Podcast
+
+Industry Council
+
+Documentation
+
+Careers
+
+Terms of Service
+
+Get Superstate news and updates
+Subscribe
+
+All content available on this Website is general in nature, not directed or tailored to any particular person, and is for informational purposes only. Neither the Website nor any of its content is offered as, nor should be relied on as providing, investment, tax or legal advice or a recommendation to purchase or sell any specific security. The information provided on this Website is not intended for distribution to, or use by, any person or entity in any jurisdiction or country where such distribution or use would be contrary to applicable law or regulation. For more important disclaimers, please visit superstate.com/terms#disclaimers.
+
+Superstate Advisers LLC is a registered investment adviser under the Investment Advisers Act of 1940. Information about Superstate can be found by visiting the SEC website adviserinfo.sec.gov and searching for our firm name. Superstate Services LLC is a registered transfer agent with the SEC. Superstate is a registered service mark of Superstate Inc.

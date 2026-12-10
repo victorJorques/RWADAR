@@ -1,0 +1,133 @@
+Log in
+Sign up
+All products
+Smart Cash EUR
+Smart Cash USD
+Smart Cash GBP
+Smart Cash CHF
+EU T-Bills
+US T-Bills
+UK T-Bills
+Cash & Carry EUR
+Cash & Carry USD
+USD
+ISIN FR0014015LE1
+Spiko Smart Cash USD
+
+USD UCITS
+
+Learn more about Spiko Smart Cash USD on spiko.io.
+
+AUM
+$279.09M
+$279,090,749
+USERS
+1,422
+30D YIELD
+4.37%
+Annualised
+LATEST NAV
+1.0310
+2026-12-09
+NAV, last 2 months
+
+Daily net asset value per share, in USD.
+
+2026-10-14
+2026-10-21
+2026-10-28
+2026-11-04
+2026-11-11
+2026-11-18
+2026-11-25
+2026-12-02
+2026-12-09
+1.0237
+1.0257
+1.0277
+1.0314
+AUM, last 2 months
+
+Total AUM in this product, in USD.
+
+2026-10-19
+2026-10-30
+2026-11-12
+2026-11-25
+2026-12-09
+0
+50M
+100M
+150M
+200M
+250M
+Users, last 2 months
+
+Number of users holding this product.
+
+2026-10-19
+2026-10-30
+2026-11-12
+2026-11-25
+2026-12-09
+0
+200
+400
+600
+800
+1,000
+1,200
+1,400
+Cumulative interest accrued
+
+Total interest accrued since the product's launch, in USD.
+
+2026-10-13
+2026-10-19
+2026-10-23
+2026-10-29
+2026-11-04
+2026-11-10
+2026-11-16
+2026-11-20
+2026-11-26
+2026-12-02
+2026-12-09
+3.5M
+4M
+4.5M
+5M
+Share class details
+ISIN
+FR0014015LE1
+CURRENCY
+USD
+AMF CLASSIFICATION
+UCITS
+REFERENCE INDEX
+Capitalized SOFR + 0.25%
+USE OF INCOME
+Accumulating
+MANAGEMENT FEES
+0.25%
+SUBSCRIPTION FEES
+0.00%
+REDEMPTION FEES
+0.00%
+MINIMUM INITIAL SUBSCRIPTION
+1 USD
+NAV DECIMALS
+6
+SHARE DECIMALS
+5
+
+Total interest accrued since launch: $4.91M ($4,905,477).
+
+Source: Spiko Public API v0 · cached server-side
+
+© Spiko 2026
+Legal Notice
+Terms of Use
+Privacy
+Dune workspace ↗
+3.5M
