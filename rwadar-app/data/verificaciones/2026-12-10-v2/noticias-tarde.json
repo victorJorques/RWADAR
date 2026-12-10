@@ -1,0 +1,71 @@
+{
+ "fecha": "2026-12-10",
+ "motivo": "Orden de Víctor del 10/12 por la tarde: «las noticias de hoy se publican hoy». Barrido de la tarde (16:50 UTC) y búsqueda de comunicados fechados el 10/12. Edición hecha y comprobada por Claude sin agentes (orden de Víctor de esa tarde); no hubo verificador aparte.",
+ "entran": [
+  {
+   "id": "nasdaq-latitude-ats-acciones-tokenizadas",
+   "fuente": "https://www.payward.com/press-release/building-always-on-capital-markets-nasdaq-partnership",
+   "http": 200,
+   "leida": "2026-12-10T16:52Z",
+   "sha256Lectura": "69d39550a9a734f2398d0e9c9c6d2abf570b18ad6205015b0dc20d3a429686e6",
+   "nota": "El comunicado de Nasdaq (ir.nasdaq.com y GlobeNewswire) respondió 403; no se elude. Se usa el comunicado de Payward, que participa en el anuncio.",
+   "literales": [
+    "Today, Nasdaq announced plans to launch Latitude ATS, a new trading venue for issuer-sponsored tokenized equities",
+    "Payward, alongside BNY, will serve as an initial settlement counterparty",
+    "planned same-day settlement capabilities",
+    "proof of concept in a test environment",
+    "Subject to regulatory approval, Nasdaq expects Latitude ATS to launch in the second quarter of 2027"
+   ]
+  },
+  {
+   "id": "securitize-finstreet-abu-dabi-participacion",
+   "fuente": "https://www.prnewswire.com/news-releases/securitize-and-finstreet-announce-strategic-partnership-to-expand-access-to-tokenized-capital-markets-302962745.html",
+   "http": 200,
+   "leida": "2026-12-10T16:51Z",
+   "sha256Lectura": "e9996acd2cdb8b4b0567ca203e35b152d3580c7782827b5f5ae05a402a1e7b86",
+   "literales": [
+    "Dec. 10, 2026 /PRNewswire/",
+    "Securitize has also made a minority equity investment in Finstreet",
+    "Securitize will serve as Finstreet's preferred tokenization partner",
+    "including the UAE and markets in the Middle East, Africa and Asia",
+    "tokenized investment funds, credit products, U.S. Treasuries and equities",
+    "establish separate commercial arrangements for specific products and services, subject to applicable laws and regulatory approvals"
+   ]
+  },
+  {
+   "id": "ondo-ousg-adgm-oaser-repo-intradia",
+   "fuente": "https://ondo.finance/blog/ondo-finance-joins-adgm-oaser-initiative",
+   "http": 200,
+   "leida": "2026-12-10T16:53Z",
+   "sha256Lectura": "5fd267bd9ac45542c3b554d1ee1a0be24d1ddf4725fc6c87ed9ace97c03c3246",
+   "literales": [
+    "Dec 10, 2026",
+    "a proposed common reference for secured U.S. dollar funding across onchain markets",
+    "Hanwha Investment & Securities, Galaxy Digital, Further Ventures, and Binance",
+    "with the framework published for industry review",
+    "OUSG, will serve as collateral for an intraday repo transaction using OASER as the reference rate",
+    "provides qualified purchasers with exposure to short-term U.S. Treasuries"
+   ]
+  }
+ ],
+ "pasanAImportante": [
+  "mufg-tokyo-garden-terrace-token-inmobiliario",
+  "cboe-ondo-etf-tokenizados"
+ ],
+ "salen": [
+  "superstate-aprime-apollo-fondo-token",
+  "hong-kong-contabilidad-activos-tokenizados",
+  "asx-austraclear-servicio-tokenizacion-consulta"
+ ],
+ "fuera": [
+  {
+   "que": "CNMV, «Advertencias de entidades no registradas en supervisores internacionales» (10/12)",
+   "motivo": "lista genérica de avisos; no trata de tokenización"
+  },
+  {
+   "que": "ESMA, activos intangibles (10/12)",
+   "motivo": "fuera del sector"
+  }
+ ],
+ "copias": "Las copias de lectura no van a Git (llevan nombres de portavoces); queda su SHA-256."
+}

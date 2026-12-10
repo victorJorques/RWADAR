@@ -59,6 +59,19 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
   `id` del último que se retira. Si salió otro aviso hace menos de 1 h 55 min,
   ese turno se salta.
   `accion: anunciar` (al momento) solo para lo que no puede esperar.
+- **Las noticias de hoy se publican hoy** (orden permanente de Víctor del 10/12/2026, repetida dos días seguidos:
+  «Las noticias de hoy se publican hoy, no mañana», «no quiero que quede trabajo ni atrasado ni nada, quiero que
+  vayamos al día», «si es hasta las 10, pues publícalas todas hasta las 10»). Ir al día significa:
+  1. La edición de cada día lleva **noticias fechadas por su fuente ese mismo día**, en «Hoy» y las primeras. Una
+     edición hecha solo con noticias de ayer o de antes **no vale** como «las de hoy», aunque se hayan metido hoy.
+  2. El barrido de la mañana no basta (a esa hora casi nada lleva fecha del día): **se vuelve a barrer por la tarde**
+     (fuentes primarias, comunicados, reguladores) y lo que salga fechado hoy y pase la verificación se publica hoy,
+     antes de las 22 h, con su aviso en los turnos que queden.
+  3. **Nada se deja para mañana.** Lo que Víctor pasa hoy (noticias, ofertas, plataformas, gráfico) se publica y se
+     avisa hoy; a las 22 h no queda nada por publicar ni por anunciar, y mañana se empieza limpio con lo de mañana.
+     Mañana no se publica como novedad lo de hoy.
+  4. Si una noticia de hoy no se puede leer en su fuente (403, 401), no se inventa ni se elude el bloqueo: se busca
+     otra fuente primaria del mismo hecho o se dice a Víctor ese mismo día cuál quedó fuera y por qué.
 - **Avisos con gancho** (orden permanente de Víctor del 27/11/2026: «acuérdate
   de escribir con gancho la notificación a la gente para que entren a la app y
   la web»). El título y el texto de cada aviso se escriben para que den ganas de

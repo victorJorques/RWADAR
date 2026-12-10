@@ -6,6 +6,22 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 10 de diciembre de 2026 (107) · Claude · «Las noticias de hoy se publican hoy»: edición de la tarde con las del 10/12
+
+- **Orden permanente de Víctor (10/12, tarde), ya en `CLAUDE.md`:** la edición de cada día lleva noticias **fechadas
+  por su fuente ese día**, en «Hoy» y las primeras; se vuelve a barrer por la tarde; nada se deja para mañana y a las
+  22 h no queda nada por publicar ni por anunciar. Una edición hecha solo con noticias de ayer no vale como «las de
+  hoy» (fue la queja: la de la mañana abría con dos del 09/12 y la app decía «Ayer»).
+- **Edición de la tarde** (hecha y comprobada por Claude, sin agentes por orden de Víctor; no hubo verificador
+  aparte): en «Hoy», tres del 10/12: Nasdaq prevé Latitude ATS para acciones tokenizadas (fuente: comunicado de
+  Payward, que participa; el de Nasdaq da 403 y no se elude), Securitize toma una participación minoritaria en
+  Finstreet (Abu Dabi) y Ondo se une a OASER de ADGM con OUSG como garantía de un repo intradía. MUFG y Cboe–Ondo
+  (09/12) pasan a «importante»; salen Superstate–Apollo, Hong Kong y ASX (límite de 8). Lecturas y literales:
+  `rwadar-app/data/verificaciones/2026-12-10-v2/noticias-tarde.json`.
+- **Avisos:** retirado de la cola el de Apollo–Superstate (noticia del 03/12, id 79): solo se avisa lo de hoy.
+- **Para la tarea de la mañana:** el barrido de las 9 h casi nunca trae nada fechado ese día. Hay que repetirlo por la
+  tarde (y buscar comunicados del día en agencias y salas de prensa) antes de dar la edición por cerrada.
+
 ## 10 de diciembre de 2026 (106) · Claude · Segundo barrido global: entrega 2026-12-10, migración 48 y noticias del día
 
 - **Orden de Víctor (10/12):** «Actualiza Rwadar», con el documento «Segundo barrido global» (el primer informe que
