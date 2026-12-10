@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "fecha": "2026-12-10",
+  "guia": {
+    "ruta": "rwadar-editorial-source/noticias/GUIA-TITULARES.md",
+    "sha256": "a66a3734a9fc02d8eff274b5d8c299764c895f1fb787904770c4e84c0628707f"
+  },
+  "noticias": [
+    {
+      "id": "mufg-tokyo-garden-terrace-token-inmobiliario",
+      "propuestas": {
+        "es": [
+          "Siete plantas de Tokio, el mayor token inmobiliario de Japón",
+          "Japón coloca su mayor inmueble en token: oficinas en Tokio",
+          "Oficinas de Tokio en token a 100.000 yenes: oferta cerrada"
+        ],
+        "en": [
+          "Seven Tokyo office floors, Japan's largest property token",
+          "Japan places its largest property token: Tokyo offices",
+          "Tokyo offices as tokens at 100,000 yen: offering now closed"
+        ]
+      },
+      "elegido": {
+        "es": "Siete plantas de Tokio, el mayor token inmobiliario de Japón",
+        "en": "Seven Tokyo office floors, Japan's largest property token"
+      },
+      "motivo": "Lo concreto primero (siete plantas, de la 10 a la 16) y el dato que lo hace noticia (la mayor emisión inmobiliaria en token de Japón), sin dar a entender que se pueda comprar: el resumen dice que está cerrada.",
+      "heredado": null,
+      "foto": {
+        "clave": "inmuebles-ciudad",
+        "encaje": "propia",
+        "alternativas": [
+          "bolsa-madrid",
+          "real-urbanizacion-punta-prima"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "cboe-ondo-etf-tokenizados",
+      "propuestas": {
+        "es": [
+          "La bolsa del VIX estudia con Ondo llevar sus ETF a token",
+          "Cboe y Ondo estudian llevar ETF de su bolsa a blockchain",
+          "ETF de Cboe en token fuera de EE. UU.: Ondo lo estudia"
+        ],
+        "en": [
+          "The VIX exchange explores tokenised ETFs with Ondo",
+          "Cboe and Ondo explore putting Cboe-listed ETFs onchain",
+          "Cboe ETFs as tokens outside the US: Ondo explores it"
+        ]
+      },
+      "elegido": {
+        "es": "La bolsa del VIX estudia con Ondo llevar sus ETF a token",
+        "en": "The VIX exchange explores tokenised ETFs with Ondo"
+      },
+      "motivo": "Es el titular ya publicado: el nombre conocido (el VIX) primero y el verbo «estudia», que es lo que respalda la nota de Ondo; no es un lanzamiento.",
+      "heredado": null,
+      "foto": {
+        "clave": "chicago-rio-amanecer",
+        "encaje": "propia",
+        "alternativas": [
+          "acciones-eeuu",
+          "real-bolsa-nueva-york-fachada"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "bayernlb-bono-token-ciclo-completo",
+      "propuestas": {
+        "es": [
+          "Un bono en token completa su ciclo en el depósito de siempre",
+          "BayernLB prueba un bono en token hasta su vencimiento",
+          "Intereses y devolución, probados en un bono en token"
+        ],
+        "en": [
+          "A tokenised bond runs its whole life in an ordinary account",
+          "BayernLB tests a tokenised bond from issue to maturity",
+          "Interest and repayment tested on a tokenised retail bond"
+        ]
+      },
+      "elegido": {
+        "es": "Un bono en token completa su ciclo en el depósito de siempre",
+        "en": "A tokenised bond runs its whole life in an ordinary account"
+      },
+      "motivo": "Dice lo nuevo frente a la nota del 02/12 (el ciclo entero, hasta el vencimiento) y lo que le toca al lector: el bono estuvo en el depósito de valores de siempre.",
+      "heredado": null,
+      "foto": {
+        "clave": "munich-tejados",
+        "encaje": "propia",
+        "alternativas": [
+          "bonos-emision",
+          "real-bolsa-francfort-toro-oso"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "qivalis-eurqi-37-bancos-socios",
+      "propuestas": {
+        "es": [
+          "37 bancos ya emiten su euro en token: solo socios hasta 2027",
+          "El euro en token de 37 bancos, solo para socios hasta 2027",
+          "Qivalis emite su euro en token, aún sin cotizar hasta 2027"
+        ],
+        "en": [
+          "37 banks now issue their euro token: members only until 2027",
+          "37-bank euro token is for partners only until 2027",
+          "Qivalis issues its euro token, with listings due in 2027"
+        ]
+      },
+      "elegido": {
+        "es": "37 bancos ya emiten su euro en token: solo socios hasta 2027",
+        "en": "37 banks now issue their euro token: members only until 2027"
+      },
+      "motivo": "Es el titular ya publicado: la cifra (37 bancos) y el límite (solo socios; la cotización, a principios de 2027), que es lo que cambia para el lector.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-monedas-euro-bandera",
+        "encaje": "propia",
+        "alternativas": [
+          "moneda-digital",
+          "real-bce-francfort"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "dbs-oro-tokenizado-un-gramo-singapur",
+      "elegido": {
+        "es": "DBS vende oro en token desde un gramo, solo en Singapur",
+        "en": "DBS sells gold tokens from one gram, in Singapore only"
+      },
+      "motivo": "Titular ya publicado el 09/12 y sin cambios: el hecho con su cifra (un gramo) y el aviso de que es solo para Singapur.",
+      "heredado": "2026-12-09",
+      "foto": {
+        "clave": "real-lingotes-oro-400oz",
+        "encaje": "propia",
+        "alternativas": [
+          "real-lingote-oro-terciopelo",
+          "oro-pepitas"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "superstate-aprime-apollo-fondo-token",
+      "propuestas": {
+        "es": [
+          "Crédito de Apollo en un fondo en token: no es para todos",
+          "Superstate lanza un fondo en token con deuda de Apollo",
+          "APRIME: el crédito estructurado de Apollo, también en token"
+        ],
+        "en": [
+          "Apollo credit in a tokenised fund: it is not for everyone",
+          "Superstate launches a tokenised fund of Apollo credit",
+          "APRIME: Apollo's structured credit can be held as tokens"
+        ]
+      },
+      "elegido": {
+        "es": "Crédito de Apollo en un fondo en token: no es para todos",
+        "en": "Apollo credit in a tokenised fund: it is not for everyone"
+      },
+      "motivo": "El nombre conocido (Apollo) y, en el mismo titular, el límite que evita el malentendido: no es para todos (solo inversores cualificados, como dice el resumen).",
+      "heredado": null,
+      "foto": {
+        "clave": "pagares-deuda",
+        "encaje": "propia",
+        "alternativas": [
+          "bonos-emision",
+          "fondos-liquidez"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "hong-kong-contabilidad-activos-tokenizados",
+      "propuestas": {
+        "es": [
+          "Hong Kong: un token se contabiliza por lo que hay detrás",
+          "Hong Kong mantiene sus normas contables para los tokens",
+          "Hong Kong no ve viable una contabilidad aparte para tokens"
+        ],
+        "en": [
+          "Hong Kong: tokens are accounted for by economic substance",
+          "Hong Kong keeps existing accounting rules for tokens",
+          "Hong Kong sees no separate accounting standard for tokens"
+        ]
+      },
+      "elegido": {
+        "es": "Hong Kong: un token se contabiliza por lo que hay detrás",
+        "en": "Hong Kong: tokens are accounted for by economic substance"
+      },
+      "motivo": "Cuenta la respuesta oficial en llano («por lo que hay detrás» es la sustancia económica) sin presentarla como norma nueva; el resumen aclara que nada cambia.",
+      "heredado": null,
+      "foto": {
+        "clave": "documentos-consulta",
+        "encaje": "propia",
+        "alternativas": [
+          "planeta-noche",
+          "regulador-espana-2"
+        ],
+        "faltaria": null
+      }
+    },
+    {
+      "id": "asx-austraclear-servicio-tokenizacion-consulta",
+      "propuestas": {
+        "es": [
+          "La bolsa australiana propone mover deuda en token de noche",
+          "Australia consulta un turno de noche en token para su deuda",
+          "ASX propone que Austraclear mueva valores en token de noche"
+        ],
+        "en": [
+          "Australia's ASX proposes moving debt as tokens overnight",
+          "Australia consults on an overnight token session for debt",
+          "ASX proposes overnight tokenised transfers in Austraclear"
+        ]
+      },
+      "elegido": {
+        "es": "La bolsa australiana propone mover deuda en token de noche",
+        "en": "Australia's ASX proposes moving debt as tokens overnight"
+      },
+      "motivo": "Verbo de propuesta («propone»), como pide la guía para lo que aún no es, y el detalle curioso y cierto: la sesión es nocturna.",
+      "heredado": null,
+      "foto": {
+        "clave": "real-sala-servidores-bastidores",
+        "encaje": "propia",
+        "alternativas": [
+          "real-servidores-cables",
+          "servidores-seguridad"
+        ],
+        "faltaria": null
+      }
+    }
+  ]
+}

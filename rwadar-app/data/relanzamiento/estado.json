@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-09",
+  "actualizadoEl": "2026-12-10",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Noticias del 09/12: Cboe–Ondo en «Hoy»",
+  "nota": "Noticias del 10/12/2026 (5 nuevas): editor y verificador independientes, conforme; catálogo 2026-12-09.3 sin cambios",
   "revisionAprobada": {
-    "commit": "7df9806a98b6719d80ce5ae82a44d98cd9012227",
-    "contenidoSha256": "sha256:59397d55285718f2ca6328ef1a358cfc4ad5030b443985c93be7e7f53889ffda",
+    "commit": "2178f8ffecb93db9bbd0db3da5ec1f0ad3eaab59",
+    "contenidoSha256": "sha256:d8cec8a5cf5fc458c8be2718301b8d8919ee998855d8c8c9a161a25b5a849410",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

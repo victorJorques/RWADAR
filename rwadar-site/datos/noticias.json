@@ -1,8 +1,31 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-09",
+  "actualizadoEl": "2026-12-10",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
+    {
+      "id": "mufg-tokyo-garden-terrace-token-inmobiliario",
+      "fecha": "2026-12-09",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Siete plantas de Tokio, el mayor token inmobiliario de Japón",
+      "resumen": "Mitsubishi UFJ Trust and Banking comunicó el 09/12 que han terminado la oferta pública y la emisión de un token de valores sobre las plantas 10 a 16 de oficinas de Tokyo Garden Terrace Kioicho. Son 34.100 millones de yenes, la mayor emisión de un token inmobiliario en Japón, a 100.000 yenes por participación.",
+      "porQueImporta": "La oferta ya está cerrada: la colocó Daiwa Securities y el comunicado dice que no es una invitación a comprar. Avisa de que la liquidez es limitada y el precio puede bajar. No hemos hallado que se ofreciera desde España.",
+      "en": {
+        "titulo": "Seven Tokyo office floors, Japan's largest property token",
+        "resumen": "On 09/12, Mitsubishi UFJ Trust and Banking said the public offering and issuance of a security token over office floors 10 to 16 of the Tokyo Garden Terrace Kioicho complex are complete. At 34.1 billion yen, it is the largest real estate security token issued in Japan, at 100,000 yen per unit.",
+        "porQueImporta": "The offering is already closed: Daiwa Securities was the underwriter and the release says it is not an invitation to buy. It warns that liquidity is limited and the price can fall. We have not found it offered from Spain.",
+        "tituloInformativo": "Mitsubishi UFJ Trust and Banking announces on 09/12 the completed offering and issuance of a 34.1 billion yen real estate security token"
+      },
+      "fuente": {
+        "nombre": "Mitsubishi UFJ Trust and Banking, comunicado (09/12/2026)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000400.000036656.html",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "Mitsubishi UFJ Trust and Banking comunica el 09/12 que ha completado la emisión de un token inmobiliario de 34.100 millones de yenes"
+    },
     {
       "id": "cboe-ondo-etf-tokenizados",
       "fecha": "2026-12-09",
@@ -23,13 +46,36 @@
         "url": "https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-09",
+      "consultadaEl": "2026-12-10",
       "tituloInformativo": "Ondo Finance anuncia el 09/12 que explorará con Cboe Global Markets la tokenización de ETF, acciones y derivados cotizados en Cboe"
+    },
+    {
+      "id": "bayernlb-bono-token-ciclo-completo",
+      "fecha": "2026-12-08",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "UE",
+      "titulo": "Un bono en token completa su ciclo en el depósito de siempre",
+      "resumen": "La BayernLB comunicó el 08/12 que ha probado con la dwpbank y Cashlink el ciclo completo de un bono tokenizado según la ley alemana de valores electrónicos (eWpG): suscripción, custodia, pago de intereses y vencimiento. El bono, a dos meses, lo suscribieron a principios de octubre clientes particulares escogidos.",
+      "porQueImporta": "Es un piloto cerrado, no una emisión abierta. Los clientes lo suscribieron por los cauces habituales y lo tuvieron en su depósito de valores de siempre. Cashlink llevó el registro en Polygon y la dwpbank lo custodió sin depositario central.",
+      "en": {
+        "titulo": "A tokenised bond runs its whole life in an ordinary account",
+        "resumen": "On 08/12, BayernLB said it has tested with dwpbank and Cashlink the full life cycle of a tokenised bond under Germany's electronic securities act (eWpG): subscription, custody, interest payment and maturity. The two-month bond was subscribed in early October by selected retail clients.",
+        "porQueImporta": "It is a closed pilot, not an open issue. Clients subscribed through familiar processes and held it in their existing securities account. Cashlink kept the register on Polygon and dwpbank held it without a central securities depository.",
+        "tituloInformativo": "BayernLB announces on 08/12 that it tested with dwpbank and Cashlink the full life cycle of a tokenised eWpG bond for retail clients"
+      },
+      "fuente": {
+        "nombre": "BayernLB, comunicado (08/12/2026)",
+        "url": "https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "La BayernLB comunica el 08/12 que ha probado con dwpbank y Cashlink el ciclo completo de un bono tokenizado según la eWpG para particulares"
     },
     {
       "id": "qivalis-eurqi-37-bancos-socios",
       "fecha": "2026-12-08",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "UE",
       "titulo": "37 bancos ya emiten su euro en token: solo socios hasta 2027",
@@ -46,13 +92,13 @@
         "url": "https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-09",
+      "consultadaEl": "2026-12-10",
       "tituloInformativo": "Qivalis, propiedad de 37 bancos europeos, inicia el 08/12 el despliegue por fases de su token en euros EURqi para socios"
     },
     {
       "id": "dbs-oro-tokenizado-un-gramo-singapur",
       "fecha": "2026-12-08",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "DBS vende oro en token desde un gramo, solo en Singapur",
@@ -69,123 +115,77 @@
         "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-09",
+      "consultadaEl": "2026-12-10",
       "tituloInformativo": "DBS lanza el 08/12 un token de oro físico, cada uno respaldado por un gramo, para sus clientes en Singapur"
     },
     {
-      "id": "circle-usdc-eurc-pruebas-reino-unido",
-      "fecha": "2026-12-08",
-      "seccion": "hoy",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "USDC y EURC, admitidas caso a caso en las pruebas británicas",
-      "resumen": "Circle informó el 08/12 de que el Banco de Inglaterra y la FCA han aprobado que los participantes del Digital Securities Sandbox, el entorno de pruebas británico para valores digitales, usen USDC y EURC para liquidar. La aprobación es caso a caso, según el uso que proponga cada uno.",
-      "porQueImporta": "Solo afecta a las empresas de ese entorno de pruebas, no a particulares. Lo comunica Circle, emisor de las dos monedas estables; no es una autorización general de las monedas estables en Reino Unido.",
-      "en": {
-        "titulo": "USDC and EURC cleared case by case in UK sandbox",
-        "resumen": "On 08/12, Circle said the Bank of England and the FCA have approved the use of USDC and EURC as settlement assets by participants in the UK's Digital Securities Sandbox. Approvals are on a case-by-case basis, depending on each participant's proposed use.",
-        "porQueImporta": "It only affects firms in that sandbox, not retail investors. It is reported by Circle, the issuer of both stablecoins; it is not a general authorisation of stablecoins in the UK.",
-        "tituloInformativo": "Circle says on 08/12 that UK regulators approved USDC and EURC, case by case, for settlement in the Digital Securities Sandbox"
-      },
-      "fuente": {
-        "nombre": "Circle, blog (08/12/2026)",
-        "url": "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-09",
-      "tituloInformativo": "Circle comunica el 08/12 que los reguladores británicos admiten, caso a caso, USDC y EURC para liquidar en su entorno de pruebas"
-    },
-    {
-      "id": "reino-unido-hoja-ruta-tokenizacion-2028",
-      "fecha": "2026-12-07",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "Reino Unido fija 2028 para su régimen de valores tokenizados",
-      "resumen": "La FCA y el Banco de Inglaterra publicaron el 07/12 una hoja de ruta con 18 medidas para la tokenización en los mercados mayoristas. Incluye un régimen permanente para emitir y liquidar valores tokenizados a mediados de 2028.",
-      "porQueImporta": "Es un calendario, no una norma ya en vigor. Mientras tanto, las empresas pueden emitir, negociar y liquidar valores digitales en el entorno de pruebas (Digital Securities Sandbox).",
-      "en": {
-        "titulo": "UK sets 2028 for its tokenised securities regime",
-        "resumen": "On 07/12, the FCA and the Bank of England published a roadmap of 18 initiatives for tokenisation in wholesale markets. It includes a permanent regime for issuing and settling tokenised securities by mid-2028.",
-        "porQueImporta": "It is a timetable, not a rule already in force. In the meantime, firms can issue, trade and settle digital securities in the Digital Securities Sandbox.",
-        "tituloInformativo": "FCA and Bank of England publish on 07/12 a tokenisation roadmap with 18 initiatives and a permanent regime by mid-2028"
-      },
-      "fuente": {
-        "nombre": "FCA, comunicado (07/12/2026)",
-        "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-12-09",
-      "tituloInformativo": "La FCA y el Banco de Inglaterra publican el 07/12 una hoja de ruta con 18 medidas y un régimen permanente a mediados de 2028"
-    },
-    {
-      "id": "paxos-path-paxg-usdg-entre-redes",
-      "fecha": "2026-12-07",
+      "id": "superstate-aprime-apollo-fondo-token",
+      "fecha": "2026-12-03",
       "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
-      "titulo": "Paxos mueve su oro PAXG entre redes sin puentes de terceros",
-      "resumen": "Paxos presentó el 07/12 PATH, para mover su token de oro PAXG y su moneda estable USDG entre las redes en las que los emite: comprueba que el token se quema en la red de origen y emite el mismo en la de destino, sin puentes de terceros ni tokens envueltos. Está abierto a cualquiera, con o sin cuenta en Paxos.",
-      "porQueImporta": "La cantidad en circulación no cambia: lo que se quema en una red se crea en otra, así que no es crecimiento del mercado. Según Paxos, solo se pagan las comisiones de la red. Vale para sus activos y redes compatibles, con sus condiciones.",
+      "titulo": "Crédito de Apollo en un fondo en token: no es para todos",
+      "resumen": "Superstate anunció el 03/12 APRIME, un fondo abierto que gestiona ella misma y que invierte en AMAPS, el programa de crédito estructurado con calificación de Apollo. Sus participaciones pueden tenerse anotadas de forma tradicional o como tokens en Tempo, Solana y Ethereum. Solo admite inversores cualificados.",
+      "porQueImporta": "No es para todos: solo entran los «qualified purchasers» que cumplan sus documentos de oferta. Según el comunicado, Apollo asesora de forma limitada y no comercializa ni recomienda el fondo. No hemos hallado que se ofrezca desde España.",
       "en": {
-        "titulo": "Paxos moves PAXG gold across chains without outside bridges",
-        "resumen": "On 07/12, Paxos introduced PATH, to move its PAXG gold token and USDG stablecoin between the chains where it issues them: it verifies the burn on the source chain and mints the same asset on the destination chain, with no third-party bridge or wrapped tokens. It is open to anyone, with or without a Paxos account.",
-        "porQueImporta": "Supply does not change: what is burned on one chain is minted on another, so it is not market growth. According to Paxos, users only pay network fees. It works only with its supported assets and chains and under its terms.",
-        "tituloInformativo": "Paxos introduces on 07/12 PATH, a burn-and-mint system to move PAXG and USDG natively between the chains where it issues them"
+        "titulo": "Apollo credit in a tokenised fund: it is not for everyone",
+        "resumen": "On 03/12, Superstate announced APRIME, an open-ended fund it manages that invests in AMAPS, Apollo's rated multi-asset structured credit programme. Its shares can be held in traditional book-entry form or as tokens on Tempo, Solana and Ethereum. It is available only to qualified purchasers.",
+        "porQueImporta": "It is not for everyone: only qualified purchasers who meet the criteria in its offering documents. According to the release, Apollo gives limited sub-advice and does not market or recommend the fund. We have not found it offered from Spain.",
+        "tituloInformativo": "Superstate announces on 03/12 the APRIME fund, which invests in Apollo's AMAPS credit programme and can be held in tokenised form"
       },
       "fuente": {
-        "nombre": "Paxos, blog (07/12/2026)",
-        "url": "https://www.paxos.com/blog/introducing-path-native-cross-chain-transfers-for-paxos-assets",
+        "nombre": "Superstate, comunicado (03/12/2026)",
+        "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-09",
-      "tituloInformativo": "Paxos presenta el 07/12 PATH, que quema y vuelve a emitir PAXG y USDG para moverlos entre las redes donde los emite"
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "Superstate anuncia el 03/12 el fondo APRIME, que invierte en el programa de crédito AMAPS de Apollo y puede tenerse en forma de token"
     },
     {
-      "id": "coutts-franklin-fondo-monetario-depositos-token",
-      "fecha": "2026-12-04",
+      "id": "hong-kong-contabilidad-activos-tokenizados",
+      "fecha": "2026-12-02",
+      "seccion": "importante",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Hong Kong: un token se contabiliza por lo que hay detrás",
+      "resumen": "El Gobierno de Hong Kong respondió el 02/12 al Consejo Legislativo que el instituto de contables (HKICPA) no ve viable por ahora una norma contable única para los activos virtuales y que las normas actuales valen. Cada producto tokenizado se contabiliza según su sustancia económica, sus derechos y su reembolso.",
+      "porQueImporta": "La respuesta no cambia ninguna norma. Ese mismo día el Gobierno presentó un proyecto de ley para regular cuatro servicios más con activos virtuales (negociación, asesoramiento, gestión y custodia): es un proyecto, no una ley en vigor.",
+      "en": {
+        "titulo": "Hong Kong: tokens are accounted for by economic substance",
+        "resumen": "On 02/12, the Hong Kong Government told the Legislative Council that the accountants' institute (HKICPA) considers a universal accounting standard for virtual assets not feasible for now and that existing standards still apply. Each tokenised product is accounted for by its economic substance, rights and redemption.",
+        "porQueImporta": "The reply changes no rule. The same day, the Government introduced a bill to regulate four more virtual asset services (dealing, advisory, management and custody): it is a bill, not a law in force.",
+        "tituloInformativo": "Hong Kong Government replies on 02/12 to the Legislative Council on the accounting and auditing of virtual and tokenised assets"
+      },
+      "fuente": {
+        "nombre": "Hong Kong, comunicado oficial del Gobierno (02/12/2026)",
+        "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200247.htm",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "El Gobierno de Hong Kong responde el 02/12 al Consejo Legislativo sobre la contabilidad y la auditoría de activos virtuales y tokenizados"
+    },
+    {
+      "id": "asx-austraclear-servicio-tokenizacion-consulta",
+      "fecha": "2026-11-30",
       "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "Depósitos en token para comprar un fondo: Coutts lo prueba",
-      "resumen": "Coutts, banca privada del grupo NatWest, ejecutó con Franklin Templeton la primera compra en Reino Unido de un fondo monetario tokenizado de esta gestora. La pagó con depósitos bancarios tokenizados de Coutts en una cadena de bloques pública, a través de la plataforma Benji y con apoyo de Archax.",
-      "porQueImporta": "Es una prueba de concepto, no un servicio abierto a clientes. Hoy pasar dinero de depósitos a inversiones puede tardar varios días hábiles; la prueba busca acortar ese tiempo. NatWest lo comunicó el 04/12.",
+      "titulo": "La bolsa australiana propone mover deuda en token de noche",
+      "resumen": "ASX, la bolsa australiana, abrió el 30/11 una consulta para cambiar las reglas de su sistema Austraclear y dar cabida a un servicio de tokenización: los valores depositados allí podrían tenerse y transferirse en forma de token durante una sesión nocturna. Admite comentarios hasta el 15 de enero de 2027.",
+      "porQueImporta": "Es una propuesta en consulta, no un servicio en marcha. Según ASX, ayudaría a mover la renta fija usada como garantía entre participantes y husos horarios. Afecta a los participantes de ese sistema.",
       "en": {
-        "titulo": "Tokenised deposits buy a money fund: Coutts tests it",
-        "resumen": "Coutts, NatWest Group's private bank, executed with Franklin Templeton the first trade in the UK of this manager's tokenised money market fund. It paid with Coutts tokenised bank deposits on a public blockchain, through the Benji platform and with support from Archax.",
-        "porQueImporta": "It is a proof of concept, not a service open to clients. Moving money from deposits into investments can currently take several working days; the test aims to shorten that. NatWest announced it on 04/12.",
-        "tituloInformativo": "NatWest announces on 04/12 that Coutts used tokenised deposits to buy a Franklin Templeton tokenised money market fund in a proof of concept"
+        "titulo": "Australia's ASX proposes moving debt as tokens overnight",
+        "resumen": "On 30/11, ASX, the Australian exchange group, opened a consultation on changing the rules of its Austraclear system to support a new Tokenisation Service: securities held there could be held and transferred on a tokenised basis during an overnight session. Submissions are open until 15 January 2027.",
+        "porQueImporta": "It is a proposal under consultation, not a live service. According to ASX, it would support moving fixed income collateral across participants and time zones. It concerns that system's participants.",
+        "tituloInformativo": "ASX opens on 30/11 a consultation on Austraclear rule changes to support a new overnight Tokenisation Service"
       },
       "fuente": {
-        "nombre": "NatWest Group, comunicado (04/12/2026)",
-        "url": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/2026/coutts-and-franklin-templeton-complete-innovative-tokenised-mone.html",
+        "nombre": "ASX, consulta pública (30/11/2026)",
+        "url": "https://www.asx.com.au/about/regulation/consultations-and-submissions",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-09",
-      "tituloInformativo": "NatWest comunica el 04/12 que Coutts usó depósitos tokenizados para comprar un fondo monetario tokenizado de Franklin Templeton, como prueba"
-    },
-    {
-      "id": "dwpbank-bayernlb-bono-token-deposito",
-      "fecha": "2026-12-02",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "UE",
-      "titulo": "Un bono en token ya aparece en el depósito de siempre",
-      "resumen": "La dwpbank comunicó el 02/12 un piloto con la BayernLB (emisora) y Cashlink (registro en blockchain): un bono tokenizado a dos meses según la ley alemana de valores electrónicos (eWpG). Lo suscribió a principios de octubre un grupo escogido de clientes particulares de dos cajas de ahorros de Múnich y de MLP Banking.",
-      "porQueImporta": "Es un piloto ya suscrito, no una emisión abierta. El bono sale en el depósito habitual del cliente, sin monedero cripto, y la dwpbank lo custodia sin depositario central. Sirve a unos 1.000 bancos y cajas alemanes. Se usó Polygon.",
-      "en": {
-        "titulo": "A tokenised bond now sits in an ordinary securities account",
-        "resumen": "On 02/12, dwpbank announced a pilot with BayernLB (issuer) and Cashlink (blockchain register): a two-month tokenised bond under Germany's electronic securities act (eWpG). It was subscribed in early October by a selected group of retail clients of two Munich savings banks and of MLP Banking.",
-        "porQueImporta": "It is a pilot already subscribed, not an open issue. The bond shows in the client's usual securities account, with no crypto wallet, and dwpbank holds it without a central depository. It serves about 1,000 German banks. Polygon was used.",
-        "tituloInformativo": "dwpbank announces on 02/12 a pilot with BayernLB and Cashlink in which a tokenised eWpG bond is held in ordinary securities accounts"
-      },
-      "fuente": {
-        "nombre": "dwpbank, comunicado (02/12/2026)",
-        "url": "https://www.dwpbank.de/presse/dwpbank-integriert-tokenisierte-anleihe-in-klassisches-bankdepot/",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-09",
-      "tituloInformativo": "La dwpbank comunica el 02/12 un piloto con BayernLB y Cashlink en el que un bono tokenizado según la eWpG se guarda en el depósito habitual"
+      "consultadaEl": "2026-12-10",
+      "tituloInformativo": "ASX abre el 30/11 una consulta sobre cambios en las reglas de Austraclear para un nuevo servicio de tokenización en sesión nocturna"
     }
   ]
 }
