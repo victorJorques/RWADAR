@@ -264,7 +264,10 @@ test('las ofertas reales publicadas: la tarjeta lleva solo Mínimo y España, de
     // la anterior y caducan antes): válidas sus días de vigencia (7 hasta el 01/12/2026; 15 o más desde entonces).
     const suya = String(o.verificadaEl || revisadas).slice(0, 10);
     const restan = (o.vigenciaDias || 7) - 2 - Math.round((Date.parse(revisadas + 'T00:00:00Z') - Date.parse(suya + 'T00:00:00Z')) / 86400000);
-    assert.match(esencial(detalle, 'Cifras'), o.coleccion === 'principales' && o.estadoRevision === 'actual'
+    // Una oferta que cierra antes (10/12/2026: NORVAULT, comprobada el 09/12 y vigente 2 días, hasta el 11/12) ya está
+    // vencida dos días después del lote: la ficha no enseña sus cifras como válidas, dice «Cifras por actualizar».
+    assert.match(esencial(detalle, 'Cifras'), o.coleccion === 'principales' && o.estadoRevision === 'actual' && restan < 0
+      ? /^Cifras por actualizar$/ : o.coleccion === 'principales' && o.estadoRevision === 'actual'
       ? new RegExp(`^Revisadas el ${suya.split('-').reverse().join('\\/')} · válidas ${restan ? `${restan} días? más` : 'hasta hoy'}$`) : /sin confirmar|conflicto/, o.slug);
     assert.match(textoDetalle, /Revisión del catálogo:\s*\d{2}\/\d{2}\/2026/, o.slug);
   }
