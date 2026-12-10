@@ -6,6 +6,44 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 10 de diciembre de 2026 (106) · Claude · Segundo barrido global: entrega 2026-12-10, migración 48 y noticias del día
+
+- **Orden de Víctor (10/12):** «Actualiza Rwadar», con el documento «Segundo barrido global» (el primer informe que
+  cita, «Investigacion_Global», no llegó: se hizo solo el segundo). Por la tarde: «Sigue y no uses agentes» (un corte
+  por límite de uso paró a los agentes a media tarea; lo terminó Claude solo, con una única revisión suya) y «solo las
+  notificaciones de hoy… hasta las 10».
+- **Noticias del 10/12** (PR #399 y #400; editor y verificador independientes, «conforme»): MUFG Tokyo Garden Terrace
+  y Cboe–Ondo en «Hoy»; BayernLB, Qivalis, DBS, Superstate–Apollo, Hong Kong y ASX. Fuera: SEC y DTCC (403), Donaustahl
+  (defensa), CNV, ADI–KAIO, OpenZeppelin, QFC. **Aprendido:** la portada pre-pintada (`rwadar-site/index.html`) cambia
+  con la fecha (caduca la etiqueta «Nueva»); el día de publicar se regenera con `npm run test:web` y **se confirma**,
+  no se revierte, o «Publicar web» falla con `ARBOL_GIT_SUCIO`.
+- **Entrega `2026-12-10`** (PR #401 y el de después de aplicar; revisión `814cf6bc`, previa `081cdb62`): 130
+  plataformas, 290 fuentes del radar y 55 ofertas (38/13/4). Alta: Superstate APRIME (solo «qualified purchasers»,
+  mínimo 100.000 USD, `disponibleEs: null`, sin rentabilidad). Plataformas nuevas: GORO, GOIDR (Blocktogo), BOOSTRY
+  (ibet for Fin) y KAIO, con portada RealVisXL. Radar: Cashlink y Tangany confirmadas en la BaFin; cifra de hoy en
+  Bitwise Onchain, ChinaAMC HK, Nexbridge, PantherTrade y Plume; comprobado entero. Releídas 20 fichas (7 Spiko, 11
+  Brickwise con el libro de órdenes de las 15:38 UTC, porque 4 habían cambiado desde la mañana, Boss Info y
+  Switzerlend). Sin tocar: Hausera/Cartagena 16, Liqi, NORVAULT, Nomura, Touchstone, Finexity, mTBILL (403) y
+  Aktionariat. No entran (vigilancia): Lena Buró, Pruv ×6, Tradevest, ecrop, tacct, SMBC Trust, los pilotos de Ghana,
+  Barzah, Apex Digital, ADI. **Hallazgo:** el documento decía que Pruv superó el sandbox de la OJK el 05/11/2025; esa
+  fecha es la de GORO. Informe por fila: `rwadar-app/data/verificaciones/2026-12-10-v2/INFORME.md`.
+- **Aplicado:** «Aplicar catálogo» 48586564099; lectura de visitante antes `081cdb62` y después `814cf6bc`.
+  **Migración 48** (textos base de Cashlink, Tangany y Superstate): ensayo 48586638822, aplicar 48587418257 y verificar
+  48587949891, en verde.
+- **Imágenes:** foto de APRIME, 4 portadas y 3 escenas de noticias nuevas (`tokio-torres-oficinas`,
+  `nueva-york-midtown-manana`, `hong-kong-bahia-dia`), ya puestas en las noticias de MUFG, Superstate y Hong Kong.
+  Como ayer, cambiar la foto deja la edición publicada «no automática» para `validar --publicada` (avisa, no falla);
+  la carpeta sellada del día no se toca.
+- **Prueba ajustada** (`rwadar-movil/tests/ofertas-presentacion.test.cjs`): daba por hecho que toda oferta sigue
+  vigente dos días después del lote. NORVAULT vale hasta el 11/12 y el 12/12 la app dice «Cifras por actualizar», que
+  es lo correcto; la prueba ahora comprueba ese caso en vez de fallar.
+- **Avisos del día** (solo de hoy; la cola de ayer se cerró a las 22 h): 12 h MUFG, 14 h BayernLB, 16 h Hong Kong y
+  ASX, 18 h Apollo–Superstate, 20 h las 4 plataformas nuevas, 22 h la ficha de APRIME y las 20 releídas.
+- **Pendiente:** retirar NORVAULT el 12/12; 18 fichas vencen el 16/12 (mTBILL con la web en 403, Aktionariat hay que
+  reescribirla, Liqi); releer Touchstone el 14/12; Cartagena 16 se retira el 17/12; Nomura vence el 18/12; el texto de
+  Stake; el primer informe del 10/12, si Víctor lo manda. Los `radar-contraste-*.json` de días anteriores llevan dos
+  nombres de personas en fragmentos de contexto (hoy se recortaron en el del día): limpiarlos en otra tanda.
+
 ## 9 de diciembre de 2026 (105) · Claude · Todas las imágenes de hoy, realistas; titulares y avisos con más gancho
 
 - **Orden de Víctor (09/12, tarde):** «Revisa todas imágenes que has creado hoy y cámbialas por versiones realistas…

@@ -349,4 +349,19 @@ y titulares de las noticias.
 
 ## Resultado de la simulación
 
-(pendiente de cerrar: se completa al terminar las pruebas en la copia)
+- **Entrega unida a `main`** con el PR #401 (CI en verde: 10 comprobaciones) y **aplicada** con «Aplicar catálogo»
+  (ejecución 48586564099). Antes de aplicar, la lectura como visitante daba la revisión `081cdb62…` (126 plataformas,
+  54 ofertas); después, `814cf6bc-d970-c1da-fe20-2faa4aef2d06`, 130 plataformas y 55 ofertas (38/13/4). La lectura
+  queda en `lectura-despues-de-aplicar/`.
+- **Migración 48** («Textos del radar (base)»): ensayo (48586638822), aplicar (48587418257) y verificar (48587949891),
+  los tres en verde.
+- **Después de aplicar:** sincronizado, 5 páginas nuevas (APRIME y las 4 plataformas), transparencia (1 nueva, 20
+  releídas), 4 portadas, ilustración de APRIME, semilla con los textos de la 48 e inglés al día (187 de 187 páginas;
+  6 frases nuevas de la relectura de la tarde de Brickwise).
+- **Pruebas:** `npm test` entero en verde. Una prueba de la app daba por hecho que toda oferta sigue vigente dos días
+  después del lote; NORVAULT (vigente hasta el 11/12) no lo está el 12/12 y la app dice, bien, «Cifras por
+  actualizar»: la prueba ahora lo comprueba así (`rwadar-movil/tests/ofertas-presentacion.test.cjs`).
+- **Revisión única:** la hizo Claude leyendo la entrega entera (la ficha de APRIME, los 4 textos de plataforma y las
+  cifras releídas contra sus copias); por orden de Víctor de la tarde («no uses agentes») no hubo revisor aparte.
+- **Dos nombres de personas** que venían en fragmentos de `radar-contraste-2026-12-10.json` se recortaron antes de
+  subirlo; el SQL salió con la misma huella.
