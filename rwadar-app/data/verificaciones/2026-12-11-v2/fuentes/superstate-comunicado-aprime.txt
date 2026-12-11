@@ -1,0 +1,93 @@
+Issuers
+Investors
+Assets
+About
+Sign In
+Register
+Newsroom
+Superstate Launches the First Fund Dedicated to Apollo Multi-Asset Prime Securities
+
+Dec 3, 2026
+
+By Superstate
+
+Superstate, a leading financial technology firm reshaping capital market infrastructure, today announced the launch of a new open-ended fund managed by Superstate called APRIME, which gives qualified purchasers access to AMAPS (Apollo Multi-Asset Prime Securities), Apollo's rated, multi-asset structured credit program. APRIME is available in traditional book-entry and tokenized form on Tempo, Solana, and Ethereum, built on Superstate's FundOS fund infrastructure platform.
+
+The AMAPS program builds on the durability of the CLO while delivering higher quality, more diversified collateral in a structure with less leverage. AMAPS vehicles provide access to a broadly diversified portfolio of credit assets, with 40-50% investment grade collateral, and 1,000+ underlying obligors in the latest vintages. AMAPS notes have received public ratings from Moody’s, S&P, Fitch and KBRA. Similar to CLOs, AMAPS provides a transparent view of underlying collateral for investors, and AMAPS notes are priced and traded daily in a liquid secondary market. Apollo has completed seven AMAPS issuances to date totaling approximately $35 billion.
+
+APRIME holds a portfolio of AMAPS notes in one fund, with a target of more than 80% in investment-grade-rated assets. It is designed to give qualified purchasers current income, with daily subscriptions and redemptions, without having to buy and track individual notes.
+
+“APRIME is the first fund dedicated to AMAPS, and it’s the blueprint for how this asset class comes onchain. Qualified purchasers can now get diversified, rated structured credit with daily subscriptions and redemptions, in book-entry form or tokenized," said [nombre recortado], CEO of Superstate. 
+
+APRIME’s shares can be tokenized on multiple networks, powered by Superstate’s tokenization infrastructure and SEC-registered transfer agent. When investors choose to tokenize, instead of holding traditional book-entry shares, onchain ownership is recorded in real-time using Superstate’s onchain recordkeeping system, so eligible investors can hold shares in a wallet, transfer them among allowlisted wallets and, as integrations go live, use them as collateral in approved DeFi venues. Tokenization is designed to make AMAPS exposure via APRIME easier to hold, move, and, as integrations are confirmed, use across onchain markets.
+
+“As financial markets continue to evolve, we are focused on expanding access to private market investment strategies in simpler, more liquid formats,” said [nombre recortado], Partner and Head of Digital Assets at Apollo. “We believe tokenization and other emerging technologies will play an important role, extending these strategies to a broader base of investors, including those who increasingly hold and manage their assets onchain.”
+
+APRIME is an open-ended fund available only to qualified purchasers, managed by Superstate Advisers LLC with Apollo Capital Management, L.P. providing limited, non-discretionary sub-advisory services and Superstate Services LLC as transfer agent.
+
+Disclosures: 
+APRIME is managed by Superstate Advisers LLC (“Superstate”), an SEC registered investment adviser, which retains sole responsibility for APRIME’s investment management, operations and investor communications. For more information about Superstate please visit adviserinfo.sec.gov.
+
+Apollo Capital Management, L.P. (“Apollo”) provides limited, non-discretionary sub-advisory services to Superstate and separately manages the Multi-Asset Prime Securities platform (“AMAPS”), in which APRIME is expected to invest substantially all of its assets through AMAPS notes.
+
+Apollo’s participation in any Superstate-led discussion is solely at Superstate’s invitation and limited to responding to factual questions regarding AMAPS based on information commercially available to AMAPS investors. Apollo does not market, recommend, endorse or solicit investments in APRIME, and its participation should not be construed as investment advice to prospective APRIME investors or an endorsement of APRIME or Superstate. Apollo has no investment discretion or decision-making authority with respect to APRIME. Apollo receives compensation from Superstate for its sub-advisory services and may derive economic benefits from APRIME’s investment in AMAPS notes, giving rise to conflicts of interest that are more fully described in APRIME’s offering documents.
+
+Superstate is solely responsible for all information concerning APRIME, including its investment strategy, terms, fees, performance, liquidity and risks. Questions concerning APRIME or an investment therein should be directed exclusively to Superstate. Prospective investors should review APRIME’s offering documents, including applicable risk factors and conflicts disclosures, before making any investment decision.
+
+APRIME is available only to investors who meet the eligibility criteria in its offering documents. This release is not an offer to sell or a solicitation of an offer to buy any security; any offer will be made only through the fund’s offering documents, which describe its terms and risks. Superstate Advisers LLC is the investment manager of APRIME and receives a management fee from the fund, and its affiliate Superstate Services LLC is the fund’s transfer agent, in each case as described in the offering documents. Past performance does not guarantee future results.
+
+About Superstate
+Superstate moves securities onchain and puts them to work. Our tokenization infrastructure lets asset managers and companies bring funds and equities onchain compliantly, with ownership, eligibility, and recordkeeping built in, and reach new investors through onchain distribution. The result is institutional-grade assets, backed by Superstate’s SEC-registered digital transfer agency, that eligible investors can hold directly or access through the exchanges, wallets, neobanks, vaults, and onchain financial protocols that integrate them. Learn more at superstate.com.
+
+About Apollo
+
+Apollo is a high-growth, global alternative asset manager. In our asset management business, we seek to provide our clients excess return at every point along the risk-reward spectrum from investment grade credit to private equity. For more than three decades, our investing expertise across our fully integrated platform has served the financial return needs of our clients and provided businesses with innovative capital solutions for growth. Through Athene, our retirement services business, we specialize in helping clients achieve financial security by providing a suite of retirement savings products and acting as a solutions provider to institutions. Our patient, creative, and knowledgeable approach to investing aligns our clients, businesses we invest in, our employees, and the communities we impact, to expand opportunity and achieve positive outcomes. As of September 30, 2026, Apollo had approximately $1.07 trillion of assets under management. To learn more, please visit www.apollo.com. 
+
+ISSUERS
+
+FundOS
+
+Opening Bell
+
+Integrations
+
+INVESTORS
+
+Overview
+
+USTB
+
+USCC
+
+CUSHY
+
+VBDC
+
+APRIME
+
+IROXX
+
+View all assets
+
+ABOUT
+
+Company
+
+Newsroom
+
+Pop Podcast
+
+Industry Council
+
+Documentation
+
+Careers
+
+Terms of Service
+
+Get Superstate news and updates
+Subscribe
+
+All content available on this Website is general in nature, not directed or tailored to any particular person, and is for informational purposes only. Neither the Website nor any of its content is offered as, nor should be relied on as providing, investment, tax or legal advice or a recommendation to purchase or sell any specific security. The information provided on this Website is not intended for distribution to, or use by, any person or entity in any jurisdiction or country where such distribution or use would be contrary to applicable law or regulation. For more important disclaimers, please visit superstate.com/terms#disclaimers.
+
+Superstate Advisers LLC is a registered investment adviser under the Investment Advisers Act of 1940. Information about Superstate can be found by visiting the SEC website adviserinfo.sec.gov and searching for our firm name. Superstate Services LLC is a registered transfer agent with the SEC. Superstate is a registered service mark of Superstate Inc.

@@ -1,0 +1,1 @@
+{"id":"8b05d779-ac86-40f5-8311-11445ebddbd2","shareClassId":"d95cbb07-3ac5-4292-8a6a-159ad76587cc","day":"2026-12-10T00:00:00.000Z","amount":{"value":"1.019292","currency":"EUR"},"updatedAt":"2026-12-10T20:21:54.220Z"}

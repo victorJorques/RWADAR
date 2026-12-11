@@ -1,0 +1,60 @@
+{
+ "nota": "Portadas de las cinco plataformas nuevas del radar del 11/12/2026 (AMINA Bank, Allfunds Blockchain, Finstreet, Justoken y Oceanpoint): realistas, generadas con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes; 1024×1024, sin texto), como las del 10/12. El maestro está en rwadar-editorial-source/<maestro>.",
+ "portadas": [
+  {
+   "empresa": "AMINA Bank",
+   "maestro": "amina-bank.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Sala vacía de un banco con suelo de piedra pulida y ventanales a un lago y montañas nevadas, por el banco suizo que da acceso a fondos monetarios en token; no es su sede ni ninguna de sus oficinas.",
+   "paginaReferencia": "https://aminagroup.com/",
+   "foto": {
+    "semilla": 1631,
+    "prompt": "empty elegant private bank lobby in Switzerland with polished stone floor and tall windows overlooking a calm lake and snowy mountains, morning light, plain walls, no signs, no people"
+   }
+  },
+  {
+   "empresa": "Allfunds Blockchain",
+   "maestro": "allfunds-blockchain.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Torres de oficinas acristaladas de un distrito de negocios al anochecer, con las ventanas encendidas, por la tecnológica española de fondos en token; no es su sede.",
+   "paginaReferencia": "https://allfunds.com/en/distributors/blockchain",
+   "foto": {
+    "semilla": 1642,
+    "prompt": "glass office towers of a business district at dusk seen from a tree-lined avenue, warm lit windows, blank rooftops, plain facades, no signs, no logos, no lettering, no people"
+   }
+  },
+  {
+   "empresa": "Finstreet",
+   "maestro": "finstreet.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Torres de oficinas acristaladas junto al agua al amanecer, con paseo y palmeras, por el grupo de mercados del centro financiero de Abu Dabi; no es su edificio.",
+   "paginaReferencia": "https://www.finstreet.ae/",
+   "foto": {
+    "semilla": 1633,
+    "prompt": "glass office towers on a waterfront island in Abu Dhabi at sunrise, calm sea water, a promenade with palm trees, plain facades, no signs, no people"
+   }
+  },
+  {
+   "empresa": "Justoken",
+   "maestro": "justoken.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Campo de soja a punto de cosecha con silos de acero y aerogeneradores al fondo, por la empresa que tokeniza cosechas y energía en Latinoamérica; no es ninguna explotación de sus clientes.",
+   "paginaReferencia": "https://www.justoken.com/",
+   "foto": {
+    "semilla": 1634,
+    "prompt": "golden soybean field ready for harvest on the pampas with tall steel grain silos on the right and wind turbines on the horizon, late afternoon light, no signs, no people"
+   }
+  },
+  {
+   "empresa": "Oceanpoint",
+   "maestro": "oceanpoint.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Edificio residencial moderno de ladrillo con una fila de bicicletas aparcadas en una calle tranquila, por el mercado de inmuebles en token; no es ninguno de sus inmuebles.",
+   "paginaReferencia": "https://oceanpoint.fi/",
+   "foto": {
+    "semilla": 1635,
+    "prompt": "modern student residence building with brick and glass facade on a quiet street in a central European city, parked bicycles, green trees, overcast day, plain facade, no signs, no people"
+   }
+  }
+ ]
+}

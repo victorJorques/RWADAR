@@ -1,0 +1,10 @@
+{
+ "bw-marketplace": {
+  "url": "https://app.brickwise.at/desktopWeb/marketplace",
+  "horaUtc": "2026-12-11T13:50:58Z",
+  "http": 200,
+  "archivo": "fuentes/bw-marketplace.txt",
+  "sha256": "f21aba68e578df6511aea6277965a4e29ee572feb0e8e45b2c0cdf72293018c4",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

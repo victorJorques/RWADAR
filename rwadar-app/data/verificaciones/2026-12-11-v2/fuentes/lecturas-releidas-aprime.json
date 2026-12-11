@@ -1,0 +1,19 @@
+{
+ "sec-iapd-superstate": {
+  "url": "https://adviserinfo.sec.gov/firm/summary/336188",
+  "horaUtc": "2026-12-11T09:13:50Z",
+  "http": 200,
+  "archivo": "fuentes/sec-iapd-superstate.txt",
+  "sha256": "10e0d40775246d37486d23933c7a645841b2cf5afc0f412f66672a9be5b0c6e9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "superstate-comunicado-aprime": {
+  "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+  "horaUtc": "2026-12-11T09:13:55Z",
+  "http": 200,
+  "archivo": "fuentes/superstate-comunicado-aprime.txt",
+  "sha256": "e102defc119a0f8a78caeda90ce54260246f93f18189febd855f98a59f14eaab",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas recortados",
+  "sha256Lectura": "d15488998f8dcbc5d336b2d77a40bdf8e37dde9fcc691d53665314a13b4a86ef"
+ }
+}

@@ -1,1 +1,45 @@
+# Entrega 2026-12-11 · copias que se quedan en disco (con su SHA-256 en fuentes/lecturas-*.json) y no van a Git, como en
+# la 2026-12-10: lo crudo del vigía, respuestas de API con identificadores que el escáner de secretos confunde con claves
+# o con datos de contacto de personas, documentos largos o con nombres de personas y las lecturas que no valen (403).
 vigia-crudo/
+__pycache__/
+releidas/__pycache__/
+fuentes/bw-api-v1.txt
+fuentes/bw-api-v2.txt
+fuentes/bw-imprint.txt
+fuentes/bwre-*.txt
+fuentes/boss-api-*.txt
+fuentes/lend-api-*.txt
+fuentes/akt-api-*.txt
+fuentes/midas-*.txt
+fuentes/bws-lend-investor-relations.txt
+fuentes/bws-aktionariat-terms-of-service.txt
+fuentes/radar-nexbridge-rid-da-curl-403.txt
+fuentes/.*.pdf
+# El texto del folleto de la SICAV de Spiko (AMF) lleva nombres de personas, como el 09/12 y el 10/12: se queda en disco
+# (SHA-256 en fuentes/lecturas-pdf-curl.json).
+fuentes/amf-geco-folleto-sicav.txt
+fuentes/radar-zamanat-fondo-404.txt
+fuentes/radar-mesh-sobre-502.txt
+fuentes/radar-mesh-sobre-502b.txt
+# Copias del investigador de plataformas: a Git van solo las que la entrega cita (ya sin nombres de personas; el investigador
+# los retiró y recalculó el SHA-256). Las demás (candidatas en vigilancia, RealUnit, lecturas con 403 o 502) se quedan en
+# disco con su SHA-256 en grupos/plataformas/fuentes/lecturas-2026-12-11.json y en fuentes/lecturas-altas.json.
+grupos/plataformas/fuentes/*.txt
+!grupos/plataformas/fuentes/adgm-finstreet.txt
+!grupos/plataformas/fuentes/allfunds-blockchain.txt
+!grupos/plataformas/fuentes/allfunds-harmonia.txt
+!grupos/plataformas/fuentes/amina-fondos-monetarios.txt
+!grupos/plataformas/fuentes/amina-web.txt
+!grupos/plataformas/fuentes/cnmv-bit2me-stx.txt
+!grupos/plataformas/fuentes/esma-dlt-autorizadas.txt
+!grupos/plataformas/fuentes/figure-bonos-aaa.txt
+!grupos/plataformas/fuentes/finma-bancos.txt
+!grupos/plataformas/fuentes/finstreet-web.txt
+!grupos/plataformas/fuentes/justoken-web.txt
+!grupos/plataformas/fuentes/justoken-ypf-xrpl.txt
+!grupos/plataformas/fuentes/oceanpoint-about.txt
+!grupos/plataformas/fuentes/oceanpoint-terminos.txt
+!grupos/plataformas/fuentes/oceanpoint-trade.txt
+!grupos/plataformas/fuentes/oceanpoint-web.txt
+!grupos/plataformas/fuentes/securitize-finstreet.txt

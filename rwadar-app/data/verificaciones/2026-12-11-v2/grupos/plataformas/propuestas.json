@@ -1,0 +1,1163 @@
+{
+ "fecha": "2026-12-11",
+ "grupo": "plataformas",
+ "altas": [
+  {
+   "slug": "amina-bank",
+   "nombre": "AMINA Bank",
+   "publica": {
+    "categoria_slug": "tesoro-y-fondos",
+    "region_slug": "suiza",
+    "actor": "Marketplace",
+    "acceso": "Acreditado",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://aminagroup.com/",
+    "aval": "AMINA Bank AG (Zug) figura como banco en la lista de bancos y casas de valores autorizados de la FINMA (Suiza), consultada el 11/12/2026. Su web avisa de que sus productos y servicios solo están autorizados en Suiza y no están registrados ni aprobados fuera.",
+    "nota": "Banco suizo especializado en criptoactivos. El 10/12/2026 anunció que sus clientes elegibles pueden acceder desde el propio banco a fondos monetarios tokenizados de BlackRock, Franklin Templeton, UBS y WisdomTree, y usarlos como garantía para pedir prestado al banco. Dice que irá añadiendo otros valores tokenizados."
+   },
+   "avalEn": "AMINA Bank AG (Zug) appears as a bank on FINMA’s list of authorised banks and securities firms (Switzerland), consulted on 11/12/2026. Its website warns that its products and services are only licensed in Switzerland and are not registered or approved elsewhere.",
+   "notaEn": "Swiss bank specialising in crypto-assets. On 10/12/2026 it announced that its eligible clients can access, from the bank itself, tokenised money market funds from BlackRock, Franklin Templeton, UBS and WisdomTree, and use them as collateral to borrow from the bank. It says it will keep adding other tokenised securities.",
+   "fuentes": [
+    {
+     "id": "amina-fondos-monetarios",
+     "tipo": "empresa",
+     "titulo": "AMINA Bank · Comunicado: fondos monetarios tokenizados para clientes elegibles (10/12/2026)",
+     "url": "https://aminagroup.com/press/amina-brings-tokenised-money-market-funds-from-leading-asset-managers-directly-to-eligible-clients/",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "amina-web",
+     "tipo": "empresa",
+     "titulo": "AMINA Bank · Portada (servicios y aviso de restricciones transfronterizas)",
+     "url": "https://aminagroup.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "finma-bancos",
+     "tipo": "regulador",
+     "titulo": "FINMA · Lista de bancos y casas de valores autorizados (PDF del 11/12/2026)",
+     "url": "https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/pdf/beh.pdf",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    }
+   ],
+   "comprobaciones": {
+    "amina-fondos-monetarios": [
+     "Thursday, 10 December, 2026",
+     "tokenised money market funds \\(MMFs\\) from leading global asset managers through AMINA.s platform, including BlackRock, Franklin Templeton, UBS, and Wisdom Tree",
+     "crypto-native companies and eligible professional investors",
+     "pledge tokenised money market fund holdings as collateral for borrowing through AMINA",
+     "plans to expand its tokenised securities shelf",
+     "Zug, Switzerland"
+    ],
+    "amina-web": [
+     "AMINA.s products and services are only licensed in Switzerland\\. They are not registered or approved outside of Switzerland",
+     "AMINA is not authorized to promote its products and services outside Switzerland",
+     "regulated crypto bank"
+    ],
+    "finma-bancos": [
+     "Authorised banks and securities firms",
+     "AMINA Bank AG\\s+Zug\\s+Bank",
+     "11\\.12\\.2026 / 04:30"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "El 10/12/2026 anunció que sus clientes elegibles ya pueden acceder desde el banco a fondos monetarios tokenizados de BlackRock, Franklin Templeton, UBS y WisdomTree; su web ofrece además banca, custodia y negociación de criptoactivos.",
+     "fuentes": [
+      "amina-fondos-monetarios",
+      "amina-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 11/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.",
+     "fuentes": [
+      "finma-bancos"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Solo clientes elegibles del banco: según el comunicado, empresas del sector cripto e inversores profesionales elegibles, y solo cuando las condiciones de cada emisor lo permiten. La web avisa de que el banco no puede promocionar sus servicios fuera de Suiza.",
+     "fuentes": [
+      "amina-fondos-monetarios",
+      "amina-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "No es para el ahorrador corriente: hay que ser cliente elegible del banco, y el comunicado habla de empresas del sector cripto e inversores profesionales.",
+      "fuentes": [
+       "amina-fondos-monetarios"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Banco de Suiza: según su web, sus productos solo están autorizados allí. No tiene folleto ni KID europeos para estos fondos y la CNMV no lo supervisa: lo que ofrece se rige por la ley de su país.",
+      "fuentes": [
+       "amina-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "El 10/12/2026 anunció que sus clientes elegibles ya pueden acceder desde el banco a fondos monetarios tokenizados de BlackRock, Franklin Templeton, UBS y WisdomTree; su web ofrece además banca, custodia y negociación de criptoactivos.": "On 10/12/2026 it announced that its eligible clients can now access, from the bank, tokenised money market funds from BlackRock, Franklin Templeton, UBS and WisdomTree; its website also offers banking, custody and trading of crypto-assets.",
+    "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 11/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.": "FINMA’s list of authorised banks and securities firms (PDF dated 11/12/2026) includes AMINA Bank AG, of Zug, as a bank. The licence belongs to the bank; it is not an endorsement of each fund it distributes.",
+    "Solo clientes elegibles del banco: según el comunicado, empresas del sector cripto e inversores profesionales elegibles, y solo cuando las condiciones de cada emisor lo permiten. La web avisa de que el banco no puede promocionar sus servicios fuera de Suiza.": "Only the bank’s eligible clients: according to the announcement, crypto-native companies and eligible professional investors, and only where each issuer’s terms allow it. The website warns that the bank may not promote its services outside Switzerland.",
+    "No es para el ahorrador corriente: hay que ser cliente elegible del banco, y el comunicado habla de empresas del sector cripto e inversores profesionales.": "Not for the ordinary saver: you must be an eligible client of the bank, and the announcement refers to crypto-native companies and professional investors.",
+    "Banco de Suiza: según su web, sus productos solo están autorizados allí. No tiene folleto ni KID europeos para estos fondos y la CNMV no lo supervisa: lo que ofrece se rige por la ley de su país.": "Swiss bank: according to its website, its products are only licensed there. It has no European prospectus or KID for these funds and the CNMV does not supervise it: what it offers is governed by the law of its country."
+   }
+  },
+  {
+   "slug": "allfunds-blockchain",
+   "nombre": "Allfunds Blockchain",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "espana",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "Solana (Project Harmonia)",
+    "web": "https://allfunds.com/en/distributors/blockchain",
+    "aval": "Allfunds Blockchain se presenta como la empresa de software del grupo Allfunds dedicada a blockchain para la industria de fondos; la web es de Allfunds Bank, S.A.U. Su página no declara una licencia financiera propia de Allfunds Blockchain, y hoy no hemos comprobado la del banco en el Banco de España.",
+    "nota": "Tecnología de tokenización y de operativa de fondos del grupo Allfunds, para gestoras y distribuidores. Con Solana Foundation lleva Project Harmonia, que conecta fondos tokenizados con la red de distribución de Allfunds: el 04/12/2026 anunció los 29 primeros fondos admitidos, de 22 gestoras, y una segunda ronda para el primer trimestre de 2027. Avisa de que la admisión no es un aval ni una recomendación."
+   },
+   "avalEn": "Allfunds Blockchain presents itself as the Allfunds group’s software company devoted to blockchain for the fund industry; the website belongs to Allfunds Bank, S.A.U. Its page declares no financial licence held by Allfunds Blockchain itself, and today we have not checked the bank’s licence with the Banco de España.",
+   "notaEn": "Tokenisation and fund-operations technology from the Allfunds group, for fund houses and distributors. With Solana Foundation it runs Project Harmonia, which connects tokenised funds with Allfunds’ distribution network: on 04/12/2026 it announced the first 29 funds admitted, from 22 asset managers, and a second round for the first quarter of 2027. It warns that admission is not an endorsement or a recommendation.",
+   "fuentes": [
+    {
+     "id": "allfunds-harmonia",
+     "tipo": "empresa",
+     "titulo": "Allfunds · Comunicado: primeros fondos admitidos en Project Harmonia (04/12/2026)",
+     "url": "https://allfunds.com/es/blog/2026/04/12/Allfunds_Harmonia",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "allfunds-blockchain",
+     "tipo": "empresa",
+     "titulo": "Allfunds · Blockchain (página para distribuidores)",
+     "url": "https://allfunds.com/en/distributors/blockchain",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    }
+   ],
+   "comprobaciones": {
+    "allfunds-harmonia": [
+     "4 dic 2026",
+     "admission of 29 funds from 22 leading asset managers to Project Harmonia",
+     "moves toward live institutional distribution",
+     "joint effort by Allfunds Blockchain and Solana Foundation",
+     "A second Project Harmonia admission round is due to open in Q1 2027",
+     "Regulatory Notice: Admission is not an endorsement or investment advice"
+    ],
+    "allfunds-blockchain": [
+     "A dedicated software company focused on developing solutions for the entire fund industry",
+     "Spain.s first tokenized fund in 2022",
+     "Copyright © 2026 Allfunds Bank, S\\.A\\.U\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web ofrece a gestoras y distribuidores programas de blockchain para la operativa de fondos y su tokenización. El 04/12/2026 anunció los 29 primeros fondos admitidos en Project Harmonia, que según el comunicado avanza hacia la distribución institucional real; aún no la da por empezada.",
+     "fuentes": [
+      "allfunds-harmonia",
+      "allfunds-blockchain"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Allfunds Blockchain se presenta como empresa de software: su página no declara una licencia financiera propia. La web es de Allfunds Bank, S.A.U., cuya autorización no hemos comprobado hoy en el Banco de España.",
+     "fuentes": [
+      "allfunds-blockchain"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Trabaja con gestoras de fondos, distribuidores y otras entidades; no abre cuentas ni vende fondos a particulares.",
+     "fuentes": [
+      "allfunds-blockchain",
+      "allfunds-harmonia"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "No vende a particulares: es la tecnología y la red de distribución con las que gestoras y entidades mueven fondos tokenizados. Que un fondo esté admitido en Project Harmonia no significa que un particular pueda comprarlo.",
+      "fuentes": [
+       "allfunds-harmonia",
+       "allfunds-blockchain"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web ofrece a gestoras y distribuidores programas de blockchain para la operativa de fondos y su tokenización. El 04/12/2026 anunció los 29 primeros fondos admitidos en Project Harmonia, que según el comunicado avanza hacia la distribución institucional real; aún no la da por empezada.": "Its website offers fund houses and distributors blockchain software for fund operations and tokenisation. On 04/12/2026 it announced the first 29 funds admitted to Project Harmonia, which according to the announcement is moving towards live institutional distribution; it does not yet say that distribution has begun.",
+    "Allfunds Blockchain se presenta como empresa de software: su página no declara una licencia financiera propia. La web es de Allfunds Bank, S.A.U., cuya autorización no hemos comprobado hoy en el Banco de España.": "Allfunds Blockchain presents itself as a software company: its page declares no financial licence of its own. The website belongs to Allfunds Bank, S.A.U., whose authorisation we have not checked today with the Banco de España.",
+    "Trabaja con gestoras de fondos, distribuidores y otras entidades; no abre cuentas ni vende fondos a particulares.": "It works with fund houses, distributors and other institutions; it does not open accounts or sell funds to individuals.",
+    "No vende a particulares: es la tecnología y la red de distribución con las que gestoras y entidades mueven fondos tokenizados. Que un fondo esté admitido en Project Harmonia no significa que un particular pueda comprarlo.": "It does not sell to individuals: it is the technology and the distribution network with which asset managers and institutions move tokenised funds. A fund being admitted to Project Harmonia does not mean an individual can buy it."
+   }
+  },
+  {
+   "slug": "finstreet",
+   "nombre": "Finstreet",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "oriente-medio",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.finstreet.ae/",
+    "aval": "El registro público de la FSRA (ADGM, Abu Dabi) inscribe a Finstreet Capital Limited con permiso activo n.º 220148, desde el 04/09/2024, para asesorar, intermediar en operaciones, gestionar la custodia de acciones, operar una plataforma de financiación privada y gestionar un fondo. El grupo dice tener tres sociedades reguladas por la FSRA; hoy solo hemos comprobado esa.",
+    "nota": "Grupo de infraestructura de mercado de Abu Dabi (ADGM): una plataforma para financiar, negociar y custodiar valores, con depositario central propio, solo para clientes profesionales. El 10/12/2026 Securitize anunció una alianza y una participación minoritaria en Finstreet para distribuir valores tokenizados en Emiratos y otros mercados; cada producto queda pendiente de acuerdos y aprobaciones aparte."
+   },
+   "avalEn": "The FSRA public register (ADGM, Abu Dhabi) lists Finstreet Capital Limited with active permission no. 220148, since 04/09/2024, to advise, arrange deals, arrange custody of shares, operate a private financing platform and manage a fund. The group says it has three FSRA-regulated companies; today we have only checked that one.",
+   "notaEn": "Market infrastructure group from Abu Dhabi (ADGM): a platform to finance, trade and hold securities, with its own central securities depository, for professional clients only. On 10/12/2026 Securitize announced a partnership with, and a minority stake in, Finstreet to distribute tokenised securities in the Emirates and other markets; each product remains subject to separate agreements and approvals.",
+   "fuentes": [
+    {
+     "id": "finstreet-web",
+     "tipo": "empresa",
+     "titulo": "Finstreet · Portada (inversores, emisores y servicios de activos)",
+     "url": "https://www.finstreet.ae/",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "adgm-finstreet",
+     "tipo": "regulador",
+     "titulo": "ADGM · Registro público de la FSRA · Finstreet Capital Limited (FSP 220148)",
+     "url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/finstreet-capital-limited-220148",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "securitize-finstreet",
+     "tipo": "empresa",
+     "titulo": "Securitize y Finstreet · Comunicado de la alianza (10/12/2026)",
+     "url": "https://www.prnewswire.com/news-releases/securitize-and-finstreet-announce-strategic-partnership-to-expand-access-to-tokenized-capital-markets-302962745.html",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    }
+   ],
+   "comprobaciones": {
+    "finstreet-web": [
+     "Regulated by FSRA in ADGM",
+     "unique proposition for investors \\(Professional Clients\\)",
+     "All assets are held in secure custody within our own Central Securities Depository",
+     "Finstreet Global Markets Ltd",
+     "Finstreet.s three regulated entities"
+    ],
+    "adgm-finstreet": [
+     "Finstreet Capital Limited",
+     "FSP Number220148FSP Date04 September 2024",
+     "StatusActive",
+     "Arranging Deals in Investments",
+     "Arranging CustodyShares04 Sept 2024",
+     "Operating a Private Financing Platform",
+     "Managing a Collective Investment Fund"
+    ],
+    "securitize-finstreet": [
+     "Dec 10, 2026, 09:00 ET",
+     "Securitize has also made a minority equity investment in Finstreet",
+     "Securitize will serve as Finstreet.s preferred tokenization partner",
+     "a multilateral trading facility, a central securities depository and a digital settlement facility",
+     "subject to separate agreements, applicable regulatory approvals, investor eligibility requirements and offering documentation"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web ofrece a inversores profesionales y a emisores una plataforma para financiar, negociar y custodiar valores, con registro e inicio de sesión. La distribución de valores tokenizados con Securitize es un acuerdo anunciado el 10/12/2026: cada producto queda pendiente de acuerdos y aprobaciones aparte.",
+     "fuentes": [
+      "finstreet-web",
+      "securitize-finstreet"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "El registro público de la FSRA de ADGM da a Finstreet Capital Limited el permiso n.º 220148, activo desde el 04/09/2024 (asesorar, intermediar en operaciones, gestionar la custodia de acciones, operar una plataforma de financiación privada y gestionar un fondo). Las otras dos sociedades reguladas que dice tener el grupo no las hemos comprobado hoy.",
+     "fuentes": [
+      "adgm-finstreet",
+      "finstreet-web"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Su web se dirige a inversores que sean clientes profesionales («Professional Clients») y a emisores; no es para particulares.",
+     "fuentes": [
+      "finstreet-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "No es para particulares: solo clientes profesionales. Licencia de Abu Dabi, sin folleto ni KID europeos, y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "fuentes": [
+       "finstreet-web",
+       "adgm-finstreet"
+      ]
+     },
+     {
+      "codigo": "grupo_multi_entidad",
+      "detalle": "El permiso que hemos comprobado es de Finstreet Capital Limited. El mercado y el depositario son de otras sociedades del grupo, que hoy no hemos comprobado en el registro.",
+      "fuentes": [
+       "adgm-finstreet",
+       "finstreet-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web ofrece a inversores profesionales y a emisores una plataforma para financiar, negociar y custodiar valores, con registro e inicio de sesión. La distribución de valores tokenizados con Securitize es un acuerdo anunciado el 10/12/2026: cada producto queda pendiente de acuerdos y aprobaciones aparte.": "Its website offers professional investors and issuers a platform to finance, trade and hold securities, with sign-up and login. The distribution of tokenised securities with Securitize is an agreement announced on 10/12/2026: each product remains subject to separate agreements and approvals.",
+    "El registro público de la FSRA de ADGM da a Finstreet Capital Limited el permiso n.º 220148, activo desde el 04/09/2024 (asesorar, intermediar en operaciones, gestionar la custodia de acciones, operar una plataforma de financiación privada y gestionar un fondo). Las otras dos sociedades reguladas que dice tener el grupo no las hemos comprobado hoy.": "The ADGM FSRA public register gives Finstreet Capital Limited permission no. 220148, active since 04/09/2024 (advising, arranging deals, arranging custody of shares, operating a private financing platform and managing a fund). We have not checked today the other two regulated companies the group says it has.",
+    "Su web se dirige a inversores que sean clientes profesionales («Professional Clients») y a emisores; no es para particulares.": "Its website addresses investors who are professional clients (“Professional Clients”) and issuers; it is not for retail investors.",
+    "No es para particulares: solo clientes profesionales. Licencia de Abu Dabi, sin folleto ni KID europeos, y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.": "Not for retail investors: professional clients only. Abu Dhabi licence, with no European prospectus or KID, and the CNMV does not supervise it: what it offers is governed by the law of its country.",
+    "El permiso que hemos comprobado es de Finstreet Capital Limited. El mercado y el depositario son de otras sociedades del grupo, que hoy no hemos comprobado en el registro.": "The permission we have checked belongs to Finstreet Capital Limited. The market and the depository belong to other group companies, which we have not checked in the register today."
+   }
+  },
+  {
+   "slug": "justoken",
+   "nombre": "Justoken",
+   "publica": {
+    "categoria_slug": "materias-primas",
+    "region_slug": "latinoamerica",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "XRP Ledger (proyecto Enertoken)",
+    "web": "https://www.justoken.com/",
+    "aval": "Su web la firma «Justoken By Universal Demeter Limited» y no declara ninguna licencia financiera ni supervisor. Las cifras que da (más de 2.840 millones de dólares tokenizados y un puesto entre los tres mayores emisores, que atribuye a RWA.xyz) son suyas y no las hemos contrastado.",
+    "nota": "Empresa de tecnología, heredera de Agrotoken, que tokeniza materias primas agrícolas, energía y recursos naturales para bancos, comercializadoras y empresas de energía, sobre todo en Latinoamérica. Con la eléctrica argentina YPF Luz lanzó Enertoken, una plataforma para contratar y gestionar electricidad con tokens registrados en XRP Ledger. No vende a particulares."
+   },
+   "avalEn": "Its website is signed “Justoken By Universal Demeter Limited” and declares no financial licence or supervisor. The figures it gives (more than 2.84 billion dollars tokenised and a place among the three largest issuers, which it attributes to RWA.xyz) are its own and we have not verified them.",
+   "notaEn": "Technology company, successor to Agrotoken, that tokenises agricultural commodities, energy and natural resources for banks, traders and energy companies, mainly in Latin America. With the Argentine power company YPF Luz it launched Enertoken, a platform to contract and manage electricity with tokens recorded on the XRP Ledger. It does not sell to individuals.",
+   "fuentes": [
+    {
+     "id": "justoken-web",
+     "tipo": "empresa",
+     "titulo": "Justoken · Portada (productos, cifras y pie legal)",
+     "url": "https://www.justoken.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "justoken-ypf-xrpl",
+     "tipo": "empresa",
+     "titulo": "Justoken · Comunicado: Enertoken con YPF Luz en XRP Ledger (marzo de 2026)",
+     "url": "https://www.justoken.com/press-releases/ypf-luz-and-justoken-announce-one-of-the-worlds-largest-tokenized-energy-asset-projects-on-the-xrp-ledger",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    }
+   ],
+   "comprobaciones": {
+    "justoken-web": [
+     "Justoken transforms commodities, energy, and natural resources into financial digital assets",
+     "\\$2\\.84B\\+",
+     "Ranked by RWA\\.xyz",
+     "Digital Credit Guarantees for Banks and Financial institutions",
+     "Building on the legacy of Agrotoken",
+     "Latin America",
+     "© 2026 Justoken By Universal Demeter Limited"
+    ],
+    "justoken-ypf-xrpl": [
+     "March 2026",
+     "Developed by Justoken for YPF Luz on the XRP Ledger \\(XRPL\\)",
+     "companies and large energy consumers can contract, manage, and monitor their energy entirely digitally",
+     "YPF Luz \\(YPF Energía Eléctrica S\\.A\\.\\) is a leading Argentine power generation company",
+     "Justoken is a global company specialized in technology infrastructure for RWA tokenization"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web ofrece a bancos, comercializadoras de materias primas y empresas de energía programas para tokenizar, seguir y financiar activos, con contacto comercial, y enseña proyectos en marcha como Enertoken, con YPF Luz.",
+     "fuentes": [
+      "justoken-web",
+      "justoken-ypf-xrpl"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Se presenta como empresa de tecnología («Justoken By Universal Demeter Limited»): su web no declara licencia financiera, supervisor ni país de registro.",
+     "fuentes": [
+      "justoken-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Trabaja con empresas (bancos, comercializadoras, generadoras y grandes consumidores de energía), que la contratan por vía comercial; no ofrece inversión a particulares.",
+     "fuentes": [
+      "justoken-web",
+      "justoken-ypf-xrpl"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "No vende a particulares: es la tecnología con la que bancos y empresas de materias primas y energía tokenizan sus propios activos. Las cifras de volumen son de la propia empresa.",
+      "fuentes": [
+       "justoken-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web ofrece a bancos, comercializadoras de materias primas y empresas de energía programas para tokenizar, seguir y financiar activos, con contacto comercial, y enseña proyectos en marcha como Enertoken, con YPF Luz.": "Its website offers banks, commodity traders and energy companies software to tokenise, track and finance assets, with a sales contact, and shows live projects such as Enertoken, with YPF Luz.",
+    "Se presenta como empresa de tecnología («Justoken By Universal Demeter Limited»): su web no declara licencia financiera, supervisor ni país de registro.": "It presents itself as a technology company (“Justoken By Universal Demeter Limited”): its website declares no financial licence, supervisor or country of registration.",
+    "Trabaja con empresas (bancos, comercializadoras, generadoras y grandes consumidores de energía), que la contratan por vía comercial; no ofrece inversión a particulares.": "It works with companies (banks, traders, power generators and large energy consumers), which engage it commercially; it does not offer investment to individuals.",
+    "No vende a particulares: es la tecnología con la que bancos y empresas de materias primas y energía tokenizan sus propios activos. Las cifras de volumen son de la propia empresa.": "It does not sell to individuals: it is the technology with which banks and commodity and energy companies tokenise their own assets. The volume figures are the company’s own."
+   }
+  },
+  {
+   "slug": "oceanpoint",
+   "nombre": "Oceanpoint",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "union-europea",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "Ethereum",
+    "web": "https://oceanpoint.fi/",
+    "aval": "Según su web, Oceanpoint es una sociedad de Luxemburgo, inscrita como Blocksquare S.à r.l. y en proceso de pasar a llamarse Oceanpoint S.à r.l., con los mismos fundadores que Blocksquare d.o.o. (Liubliana), que le licencia la tecnología. Su web no declara ninguna licencia financiera ni supervisor, y sus condiciones de uso son de 2022.",
+    "nota": "Mercado de inmuebles tokenizados del equipo de Blocksquare (ya en el radar). Se compran con criptomonedas tokens de un inmueble (BSPT) que dan derecho a una parte de sus rentas, y se revenden a otros usuarios en el mismo mercado, que pide verificar la identidad. Su web cuenta hoy tres inmuebles en negociación, entre ellos una residencia de estudiantes en Liubliana. El token POINT, con el que promete una salida inmediata, aún no se ha emitido."
+   },
+   "avalEn": "According to its website, Oceanpoint is a Luxembourg company, registered as Blocksquare S.à r.l. and being renamed Oceanpoint S.à r.l., with the same founders as Blocksquare d.o.o. (Ljubljana), which licenses the technology to it. Its website declares no financial licence or supervisor, and its terms of service date from 2022.",
+   "notaEn": "Marketplace for tokenised real estate from the Blocksquare team (already on the radar). Tokens in a property (BSPT), which give a right to a share of its rental income, are bought with cryptocurrency and resold to other users on the same marketplace, which requires identity verification. Its website today counts three properties trading, including a student house in Ljubljana. The POINT token, with which it promises an instant exit, has not yet been issued.",
+   "fuentes": [
+    {
+     "id": "oceanpoint-web",
+     "tipo": "empresa",
+     "titulo": "Oceanpoint · Portada",
+     "url": "https://oceanpoint.fi/",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "oceanpoint-trade",
+     "tipo": "empresa",
+     "titulo": "Oceanpoint · Trade (mercado y cómo se compra)",
+     "url": "https://oceanpoint.fi/trade",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "oceanpoint-about",
+     "tipo": "empresa",
+     "titulo": "Oceanpoint · About (sociedad y relación con Blocksquare)",
+     "url": "https://oceanpoint.fi/about",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "oceanpoint-terminos",
+     "tipo": "documento_legal",
+     "titulo": "Oceanpoint · Terms of service (16/02/2022)",
+     "url": "https://oceanpoint.fi/terms",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    }
+   ],
+   "comprobaciones": {
+    "oceanpoint-web": [
+     "built by the core team of Blocksquare",
+     "Purchase property tokens with crypto",
+     "Oceanpoint.s own token, planned and not yet issued",
+     "Oceanpoint licenses this infrastructure from Blocksquare, a separate company",
+     "starting from any amount"
+    ],
+    "oceanpoint-trade": [
+     "3 properties trading on Oceanpoint",
+     "Co-living student house with 24 rooms in Ljubljana, Slovenia",
+     "Holding BSPTs makes you eligible for rental income distributions from the property",
+     "KYC-gated, on Ethereum mainnet",
+     "Sell your BSPTs on the KYC-gated Oceanpoint marketplace; a standing buyer is coming with POINT"
+    ],
+    "oceanpoint-about": [
+     "Oceanpoint is a Luxembourg company, registered as Blocksquare S\\.à r\\.l\\. and being renamed Oceanpoint S\\.à r\\.l\\.",
+     "Blocksquare d\\.o\\.o\\. \\(Ljubljana, Slovenia\\): a separate, related company that develops the tokenization infrastructure and licenses it to Oceanpoint",
+     "Oceanpoint and Blocksquare share founders, so they are related parties"
+    ],
+    "oceanpoint-terminos": [
+     "Last modified: February 16, 2022",
+     "The Interface is a purely non-custodial application",
+     "you represent that you are at least the age of majority in your jurisdiction"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web cuenta hoy tres inmuebles en negociación en su mercado y 4,6 millones de dólares negociados en cadena desde 2024 (dato suyo, a septiembre de 2026). El mercado en sí pide iniciar sesión y no lo hemos visto por dentro.",
+     "fuentes": [
+      "oceanpoint-trade",
+      "oceanpoint-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Dice ser una sociedad de Luxemburgo (Blocksquare S.à r.l., que pasará a llamarse Oceanpoint S.à r.l.); su web y sus condiciones de uso, de 2022, no declaran licencia financiera ni supervisor.",
+     "fuentes": [
+      "oceanpoint-about",
+      "oceanpoint-terminos"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "El mercado exige verificar la identidad (KYC) y pagar con criptomonedas; las condiciones publicadas solo piden ser mayor de edad y no dicen desde qué países se puede comprar.",
+     "fuentes": [
+      "oceanpoint-trade",
+      "oceanpoint-terminos"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "Su web no declara ninguna licencia ni supervisor, y la aplicación no custodia nada: las claves y el riesgo son de cada usuario. Revisa en cada inmueble quién emite el token y con qué contrato.",
+      "fuentes": [
+       "oceanpoint-about",
+       "oceanpoint-terminos"
+      ]
+     },
+     {
+      "codigo": "liquidez",
+      "detalle": "Hoy solo se sale si otro usuario compra tus tokens en el mercado: el token POINT, con el que promete una salida inmediata, está previsto y aún no se ha emitido.",
+      "fuentes": [
+       "oceanpoint-web",
+       "oceanpoint-trade"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web cuenta hoy tres inmuebles en negociación en su mercado y 4,6 millones de dólares negociados en cadena desde 2024 (dato suyo, a septiembre de 2026). El mercado en sí pide iniciar sesión y no lo hemos visto por dentro.": "Its website today counts three properties trading on its marketplace and 4.6 million dollars traded on-chain since 2024 (its own figure, as of September 2026). The marketplace itself requires signing in and we have not seen inside it.",
+    "Dice ser una sociedad de Luxemburgo (Blocksquare S.à r.l., que pasará a llamarse Oceanpoint S.à r.l.); su web y sus condiciones de uso, de 2022, no declaran licencia financiera ni supervisor.": "It says it is a Luxembourg company (Blocksquare S.à r.l., to be renamed Oceanpoint S.à r.l.); its website and its terms of service, from 2022, declare no financial licence or supervisor.",
+    "El mercado exige verificar la identidad (KYC) y pagar con criptomonedas; las condiciones publicadas solo piden ser mayor de edad y no dicen desde qué países se puede comprar.": "The marketplace requires identity verification (KYC) and payment in cryptocurrency; the published terms only require being of legal age and do not say from which countries you can buy.",
+    "Su web no declara ninguna licencia ni supervisor, y la aplicación no custodia nada: las claves y el riesgo son de cada usuario. Revisa en cada inmueble quién emite el token y con qué contrato.": "Its website declares no licence or supervisor, and the application holds nothing in custody: the keys and the risk are each user’s. Check for each property who issues the token and under what contract.",
+    "Hoy solo se sale si otro usuario compra tus tokens en el mercado: el token POINT, con el que promete una salida inmediata, está previsto y aún no se ha emitido.": "Today you can only exit if another user buys your tokens on the marketplace: the POINT token, with which it promises an instant exit, is planned and has not yet been issued."
+   }
+  },
+  {
+   "slug": "realunit",
+   "nombre": "RealUnit",
+   "publica": {
+    "categoria_slug": "acciones-y-capital-privado",
+    "region_slug": "suiza",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "Ethereum",
+    "web": "https://realunit.ch/",
+    "aval": "RealUnit Schweiz AG dice ser una sociedad de inversión cotizada en bolsa. Según su web, su folleto de bolsa fue aprobado el 30/04/2026 por el órgano de admisión de la bolsa BX Swiss, y avisa de que esa aprobación no es un respaldo de los valores. No lo hemos comprobado en BX Swiss.",
+    "nota": "Sociedad de inversión suiza con la cartera en activos reales, con mucho peso del oro y la plata físicos. Sus acciones se pueden tener como acción clásica en un banco o como token en Ethereum, con los mismos derechos según la empresa, y los tokens se compran y venden desde su app o su web. Sus documentos se dirigen solo a residentes en Suiza, Alemania, Austria y Liechtenstein."
+   },
+   "avalEn": "RealUnit Schweiz AG says it is an exchange-listed investment company. According to its website, its listing prospectus was approved on 30/04/2026 by the admission body of the BX Swiss exchange, and it warns that this approval is not an endorsement of the securities. We have not checked it with BX Swiss.",
+   "notaEn": "Swiss investment company whose portfolio is in real assets, with a heavy weighting in physical gold and silver. Its shares can be held as a classic share at a bank or as a token on Ethereum, with the same rights according to the company, and the tokens are bought and sold from its app or its website. Its documents are addressed only to residents of Switzerland, Germany, Austria and Liechtenstein.",
+   "fuentes": [
+    {
+     "id": "realunit-web",
+     "tipo": "empresa",
+     "titulo": "RealUnit · Portada",
+     "url": "https://realunit.ch/",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "realunit-comprar",
+     "tipo": "empresa",
+     "titulo": "RealUnit · Aktientoken kaufen (cómo se compra el token y aviso de residencia)",
+     "url": "https://realunit.ch/token-kaufen/",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "realunit-descargas",
+     "tipo": "empresa",
+     "titulo": "RealUnit · Downloads (folleto de bolsa y suplementos)",
+     "url": "https://realunit.ch/ueber-uns/downloads/",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    }
+   ],
+   "comprobaciones": {
+    "realunit-web": [
+     "Die RealUnit Schweiz AG ist eine börsenkotierte Investmentgesellschaft",
+     "Starker Fokus auf physische Edelmetalle und krisenresistente Unternehmen",
+     "Physisches Gold & Silber sicher gelagert in der Schweiz",
+     "Unsere beiden Aktienformen sind gleichgestellt",
+     "ihre Rechtsansprüche unter Verwendung der Ethereum Blockchain in Aktientoken umzuwandeln"
+    ],
+    "realunit-comprar": [
+     "Token mit gleichen Rechten wie klassische Aktien",
+     "Kaufen und verwalten Sie Ihre RealUnit Aktientoken direkt in der App",
+     "Sie können unsere Aktientoken jederzeit auf unserer Webseite handeln",
+     "Die Dokumente richten sich nur an Personen mit Wohnsitz in der Schweiz, Deutschland, Österreich und Liechtenstein",
+     "Ihre Genehmigung ist keine Befürwortung der Wertpapiere"
+    ],
+    "realunit-descargas": [
+     "Der Prospekt wurde am 30\\. April 2026 von der Zulassungsstelle der BX Swiss genehmigt",
+     "Prospektnachtrag II vom 30\\.09\\.2026",
+     "Aktientoken auf Blockchain"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web invita hoy a comprar el token de sus acciones desde la app RealUnit Wallet o desde la propia web, y publica el folleto de bolsa del 30/04/2026 con dos suplementos de septiembre de 2026.",
+     "fuentes": [
+      "realunit-comprar",
+      "realunit-descargas"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Dice ser una sociedad de inversión cotizada y que su folleto de bolsa fue aprobado el 30/04/2026 por el órgano de admisión de BX Swiss; no lo hemos comprobado en BX Swiss ni hemos visto que declare una licencia de la FINMA.",
+     "fuentes": [
+      "realunit-descargas",
+      "realunit-web"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Sus documentos se dirigen solo a personas con residencia en Suiza, Alemania, Austria y Liechtenstein, y excluyen expresamente a quien esté en Estados Unidos, Japón, Canadá, Nueva Zelanda o Australia.",
+     "fuentes": [
+      "realunit-comprar"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_algunos_paises",
+      "detalle": "Solo para residentes en Suiza, Alemania, Austria y Liechtenstein: sus documentos no se dirigen a residentes en España.",
+      "fuentes": [
+       "realunit-comprar"
+      ]
+     },
+     {
+      "codigo": "registro_no_es_aval",
+      "detalle": "Que el folleto esté aprobado no es un respaldo de los valores, como avisa la propia empresa: es una acción, su precio sube y baja y se puede perder dinero.",
+      "fuentes": [
+       "realunit-comprar",
+       "realunit-descargas"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web invita hoy a comprar el token de sus acciones desde la app RealUnit Wallet o desde la propia web, y publica el folleto de bolsa del 30/04/2026 con dos suplementos de septiembre de 2026.": "Its website today invites visitors to buy the token of its shares from the RealUnit Wallet app or from the website itself, and publishes the listing prospectus of 30/04/2026 with two supplements from September 2026.",
+    "Dice ser una sociedad de inversión cotizada y que su folleto de bolsa fue aprobado el 30/04/2026 por el órgano de admisión de BX Swiss; no lo hemos comprobado en BX Swiss ni hemos visto que declare una licencia de la FINMA.": "It says it is a listed investment company and that its listing prospectus was approved on 30/04/2026 by the BX Swiss admission body; we have not checked it with BX Swiss, nor have we seen it declare a FINMA licence.",
+    "Sus documentos se dirigen solo a personas con residencia en Suiza, Alemania, Austria y Liechtenstein, y excluyen expresamente a quien esté en Estados Unidos, Japón, Canadá, Nueva Zelanda o Australia.": "Its documents are addressed only to people resident in Switzerland, Germany, Austria and Liechtenstein, and expressly exclude anyone in the United States, Japan, Canada, New Zealand or Australia.",
+    "Solo para residentes en Suiza, Alemania, Austria y Liechtenstein: sus documentos no se dirigen a residentes en España.": "Only for residents of Switzerland, Germany, Austria and Liechtenstein: its documents are not addressed to residents of Spain.",
+    "Que el folleto esté aprobado no es un respaldo de los valores, como avisa la propia empresa: es una acción, su precio sube y baja y se puede perder dinero.": "An approved prospectus is not an endorsement of the securities, as the company itself warns: it is a share, its price goes up and down and you can lose money."
+   }
+  }
+ ],
+ "cambiosTextos": [
+  {
+   "slug": "bit2me-stx",
+   "campo": "aval",
+   "antes": "Según Bit2Me, la CNMV la autorizó como agencia de valores (noviembre de 2025) y le dio la licencia de sistema de negociación del régimen piloto DLT (octubre de 2026).",
+   "ahora": "La CNMV inscribe a Bit2Me Security Tokens Exchange STX, A.V., S.A. como agencia de valores con el n.º 343 (registro oficial del 18/09/2026), y la lista de la ESMA le da permiso desde el 27/10/2026 para operar un sistema de negociación y liquidación del régimen piloto europeo DLT.",
+   "ahoraEn": "The CNMV lists Bit2Me Security Tokens Exchange STX, A.V., S.A. as a securities agency under no. 343 (official registration on 18/09/2026), and the ESMA list gives it permission since 27/10/2026 to operate a trading and settlement system under the European DLT pilot regime.",
+   "fuente": {
+    "id": "cnmv-bit2me-stx",
+    "url": "https://www.cnmv.es/Portal/consultas/esi/esis?nif=A56759137",
+    "literal": "BIT2ME SECURITY TOKENS EXCHANGE STX, A.V., S.A.",
+    "horaUtc": "2026-12-11T09:03:40Z"
+   },
+   "motivo": "El texto decía «según Bit2Me»; hoy se ha leído el registro de la CNMV y la lista de la ESMA de infraestructuras DLT autorizadas. OJO: la fecha «noviembre de 2025» del texto publicado no sale en el registro, que da 18/09/2026 como fecha de registro oficial de la agencia de valores; se sustituye por la del registro. Va con el cambio de licenciaRegistro (apartado cambiosRadar).",
+   "fuentesAdicionales": [
+    {
+     "id": "cnmv-bit2me-stx",
+     "url": "https://www.cnmv.es/Portal/consultas/esi/esis?nif=A56759137",
+     "literal": "343\t18/09/2026",
+     "horaUtc": "2026-12-11T09:03:40Z"
+    },
+    {
+     "id": "cnmv-bit2me-stx",
+     "url": "https://www.cnmv.es/Portal/consultas/esi/esis?nif=A56759137",
+     "literal": "Sociedades y Agencias de Valores",
+     "horaUtc": "2026-12-11T09:03:40Z"
+    },
+    {
+     "id": "esma-dlt-autorizadas",
+     "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+     "literal": "Bit2Me STX DLT TSS",
+     "horaUtc": "2026-12-11T09:03:40Z"
+    },
+    {
+     "id": "esma-dlt-autorizadas",
+     "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+     "literal": "27 October 2026",
+     "horaUtc": "2026-12-11T09:03:40Z"
+    }
+   ]
+  },
+  {
+   "slug": "securitize",
+   "campo": "aval",
+   "antes": "Su filial Securitize Markets, LLC es bróker-dealer registrado ante la SEC, miembro de FINRA, y opera un sistema alternativo de negociación (ATS). Las demás funciones del grupo están en otras filiales.",
+   "ahora": "Su filial Securitize Markets, LLC es bróker-dealer registrado ante la SEC, miembro de FINRA, y opera un sistema alternativo de negociación (ATS). En Europa, la lista de la ESMA da a su filial española Securitize Europe Brokerage and Markets SV SA permiso de la CNMV, desde el 26/11/2025, para operar un sistema de negociación y liquidación del régimen piloto DLT. Las demás funciones del grupo están en otras filiales.",
+   "ahoraEn": "Its subsidiary Securitize Markets, LLC is an SEC-registered broker-dealer, a FINRA member, and operates an alternative trading system (ATS). In Europe, the ESMA list gives its Spanish subsidiary Securitize Europe Brokerage and Markets SV SA permission from the CNMV, since 26/11/2025, to operate a trading and settlement system under the DLT pilot regime. The group’s other functions sit in other subsidiaries.",
+   "fuente": {
+    "id": "esma-dlt-autorizadas",
+    "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+    "literal": "Securitize Europe DLT TSS",
+    "horaUtc": "2026-12-11T09:03:40Z"
+   },
+   "motivo": "La lista de la ESMA leída hoy nombra a la filial española de Securitize entre las infraestructuras DLT autorizadas (autoridad: CNMV; inicio del permiso: 26/11/2025). El texto publicado solo hablaba de la filial de EE. UU. No se ha leído hoy la ficha de la filial en la CNMV: se dice «la lista de la ESMA da». El permiso no significa que haya valores negociándose.",
+   "fuentesAdicionales": [
+    {
+     "id": "esma-dlt-autorizadas",
+     "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+     "literal": "Securitize Europe Brokerage",
+     "horaUtc": "2026-12-11T09:03:40Z"
+    },
+    {
+     "id": "esma-dlt-autorizadas",
+     "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+     "literal": "26 November 2025",
+     "horaUtc": "2026-12-11T09:03:40Z"
+    }
+   ]
+  },
+  {
+   "slug": "figure",
+   "campo": "nota",
+   "antes": "Mercado de capitales nativo en blockchain para crédito privado y activos tokenizados, con préstamos hipotecarios (HELOC) en su propia cadena.",
+   "ahora": "Mercado de capitales nativo en blockchain para crédito privado y activos tokenizados, con préstamos hipotecarios (HELOC) en su propia cadena. El 10/12/2026 anunció que el tramo con calificación AAA de su titulización FIGRE Trust 2026-HE13 (261 millones de dólares en total) se puede tener directamente en cadena, en Provenance, además de por la vía tradicional; son colocaciones privadas para inversores admitidos.",
+   "ahoraEn": "Blockchain-native capital market for private credit and tokenised assets, with home equity loans (HELOC) on its own chain. On 10/12/2026 it announced that the AAA-rated tranche of its FIGRE Trust 2026-HE13 securitisation (261 million dollars in total) can be held directly on-chain, on Provenance, as well as through the traditional route; these are private placements for eligible investors.",
+   "fuente": {
+    "id": "figure-bonos-aaa",
+    "url": "https://rss.globenewswire.com/news-release/2026/12/10/3419392/0/en/figure-issues-first-aaa-rated-bonds-on-chain-as-part-of-latest-securitization-establishing-path-toward-fully-tokenized-issuance.html",
+    "literal": "today announced the issuance of the industry’s first AAA-rated bonds natively on-chain, as part of its $261 million FIGRE Trust 2026-HE13 securitization",
+    "horaUtc": "2026-12-11T09:03:38Z"
+   },
+   "motivo": "Novedad del documento de la dirección, leída en el comunicado de Figure (GlobeNewswire, 10/12/2026). Los 261 millones son el total de la titulización, no el tramo en cadena. No es una oferta abierta al público: el propio comunicado dice que son colocaciones privadas.",
+   "fuentesAdicionales": [
+    {
+     "id": "figure-bonos-aaa",
+     "url": "https://rss.globenewswire.com/news-release/2026/12/10/3419392/0/en/figure-issues-first-aaa-rated-bonds-on-chain-as-part-of-latest-securitization-establishing-path-toward-fully-tokenized-issuance.html",
+     "literal": "investors can choose to hold the AAA-rated senior bonds on-chain or through DTC",
+     "horaUtc": "2026-12-11T09:03:38Z"
+    },
+    {
+     "id": "figure-bonos-aaa",
+     "url": "https://rss.globenewswire.com/news-release/2026/12/10/3419392/0/en/figure-issues-first-aaa-rated-bonds-on-chain-as-part-of-latest-securitization-establishing-path-toward-fully-tokenized-issuance.html",
+     "literal": "directly onto the purpose-built Provenance Blockchain",
+     "horaUtc": "2026-12-11T09:03:38Z"
+    },
+    {
+     "id": "figure-bonos-aaa",
+     "url": "https://rss.globenewswire.com/news-release/2026/12/10/3419392/0/en/figure-issues-first-aaa-rated-bonds-on-chain-as-part-of-latest-securitization-establishing-path-toward-fully-tokenized-issuance.html",
+     "literal": "The referenced securities are private placements and may not be suitable for all investors",
+     "horaUtc": "2026-12-11T09:03:38Z"
+    },
+    {
+     "id": "figure-bonos-aaa",
+     "url": "https://rss.globenewswire.com/news-release/2026/12/10/3419392/0/en/figure-issues-first-aaa-rated-bonds-on-chain-as-part-of-latest-securitization-establishing-path-toward-fully-tokenized-issuance.html",
+     "literal": "December 10, 2026 10:59 ET",
+     "horaUtc": "2026-12-11T09:03:38Z"
+    }
+   ]
+  }
+ ],
+ "cambiosRadar": [
+  {
+   "slug": "bit2me-stx",
+   "campo": "licenciaRegistro",
+   "antes": {
+    "estado": "no_verificable",
+    "detalle": "Lo dice el blog de Bit2Me (agencia de valores y licencia SNL del régimen piloto DLT); no lo hemos comprobado aún en el registro de la CNMV."
+   },
+   "ahora": {
+    "estado": "confirmada_regulador",
+    "detalle": "El registro de la CNMV inscribe a Bit2Me Security Tokens Exchange STX, A.V., S.A. como agencia de valores n.º 343 (18/09/2026), y la lista de la ESMA de infraestructuras DLT autorizadas le da permiso desde el 27/10/2026 para un sistema de negociación y liquidación DLT, con la CNMV como autoridad. El permiso es de la entidad, no de cada valor que llegue a negociarse.",
+    "fuentes": [
+     "cnmv-bit2me-stx",
+     "esma-dlt-autorizadas"
+    ]
+   },
+   "fuentesNuevas": [
+    {
+     "id": "cnmv-bit2me-stx",
+     "tipo": "regulador",
+     "titulo": "CNMV · Empresas de servicios de inversión · Bit2Me Security Tokens Exchange STX, A.V., S.A. (n.º 343)",
+     "url": "https://www.cnmv.es/Portal/consultas/esi/esis?nif=A56759137",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    },
+    {
+     "id": "esma-dlt-autorizadas",
+     "tipo": "regulador",
+     "titulo": "ESMA · Infraestructuras de mercado DLT autorizadas (régimen piloto), lista leída el 11/12/2026",
+     "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    }
+   ],
+   "comprobaciones": {
+    "cnmv-bit2me-stx": [
+     "BIT2ME SECURITY TOKENS EXCHANGE STX, A\\.V\\., S\\.A\\.",
+     "Sociedades y Agencias de Valores",
+     "343\\s+18/09/2026",
+     "Fondo de Garantía de Inversiones \\(FOGAIN\\)"
+    ],
+    "esma-dlt-autorizadas": [
+     "BIT2ME SECURITY TOKENS",
+     "Bit2Me STX DLT TSS\\s+Spain\\s+27 October 2026",
+     "EXCHANGE STX, A\\.V\\., S\\.A\\.\\s+System\\s+\\(CNMV\\)",
+     "Comisión Nacional del Mercado de Valores"
+    ]
+   },
+   "textosEn": {
+    "El registro de la CNMV inscribe a Bit2Me Security Tokens Exchange STX, A.V., S.A. como agencia de valores n.º 343 (18/09/2026), y la lista de la ESMA de infraestructuras DLT autorizadas le da permiso desde el 27/10/2026 para un sistema de negociación y liquidación DLT, con la CNMV como autoridad. El permiso es de la entidad, no de cada valor que llegue a negociarse.": "The CNMV register lists Bit2Me Security Tokens Exchange STX, A.V., S.A. as securities agency no. 343 (18/09/2026), and ESMA’s list of authorised DLT market infrastructures gives it permission since 27/10/2026 for a DLT trading and settlement system, with the CNMV as the authority. The permission belongs to the entity, not to each security that may come to be traded."
+   },
+   "nota": "La alerta «lanzamiento» publicada sigue valiendo (el permiso no prueba que ya haya valores negociándose). El acceso sigue «no verificable». Si se quiere, la `web` puede seguir siendo la nota del blog; las dos fuentes nuevas se añaden a las del radar."
+  },
+  {
+   "slug": "securitize",
+   "campo": "licenciaRegistro",
+   "antes": {
+    "estado": "confirmada_regulador",
+    "detalle": "Securitize Markets, LLC figura como broker-dealer SEC/FINRA y ATS; otras funciones pertenecen a otras filiales."
+   },
+   "ahora": {
+    "estado": "confirmada_regulador",
+    "detalle": "Securitize Markets, LLC figura como bróker-dealer SEC/FINRA y ATS. En Europa, la lista de la ESMA da a Securitize Europe Brokerage and Markets SV SA permiso desde el 26/11/2025 para un sistema de negociación y liquidación DLT, con la CNMV como autoridad. Otras funciones pertenecen a otras filiales.",
+    "fuentes": [
+     "securitize-finra",
+     "esma-dlt-autorizadas"
+    ]
+   },
+   "fuentesNuevas": [
+    {
+     "id": "esma-dlt-autorizadas",
+     "tipo": "regulador",
+     "titulo": "ESMA · Infraestructuras de mercado DLT autorizadas (régimen piloto), lista leída el 11/12/2026",
+     "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+     "primaria": true,
+     "consultadaEl": "2026-12-11"
+    }
+   ],
+   "comprobaciones": {
+    "esma-dlt-autorizadas": [
+     "Securitize Europe Brokerage",
+     "Securitize Europe DLT TSS\\s+Spain\\s+26 November 2025",
+     "and Markets SV SA\\s+System\\s+\\(CNMV\\)"
+    ]
+   },
+   "textosEn": {
+    "Securitize Markets, LLC figura como bróker-dealer SEC/FINRA y ATS. En Europa, la lista de la ESMA da a Securitize Europe Brokerage and Markets SV SA permiso desde el 26/11/2025 para un sistema de negociación y liquidación DLT, con la CNMV como autoridad. Otras funciones pertenecen a otras filiales.": "Securitize Markets, LLC appears as an SEC/FINRA broker-dealer and ATS. In Europe, the ESMA list gives Securitize Europe Brokerage and Markets SV SA permission since 26/11/2025 for a DLT trading and settlement system, with the CNMV as the authority. Other functions belong to other subsidiaries."
+   },
+   "nota": "El estado no cambia (ya era «confirmada por el regulador»): solo se amplía el detalle y se añade la fuente. `securitize-finra` no se ha releído hoy: se conserva tal cual. La alerta «entidades_separadas» publicada habla solo de la filial de EE. UU.; convendría que el coordinador decida si la retoca."
+  }
+ ],
+ "sinCambio": [
+  {
+   "slug": "stake",
+   "resultado": "sin_cambio",
+   "motivo": "El texto publicado ya dice lo que pide el documento: la `nota` («aún figuran como “próximamente”»), el estado operativo («aún figura como “Coming soon”») y la alerta «lanzamiento». La página leída hoy sigue igual: «Tokenized Properties · Coming soon» y licencia de VARA para Stake RWA FZE. Detalle menor, solo anotado: la `nota` da el mínimo en dirhams (2.000 AED, unos 545 USD) y la página, leída hoy desde aquí, lo enseña en dólares («starting from $500»), que es lo que ya dice el estado operativo.",
+   "fuentes": [
+    {
+     "id": "stake-tokenized-hoy",
+     "url": "https://getstake.com/tokenized",
+     "literal": "Coming soon",
+     "horaUtc": "2026-12-11T09:03:45Z"
+    },
+    {
+     "id": "stake-tokenized-hoy",
+     "url": "https://getstake.com/tokenized",
+     "literal": "Own a token starting from $500",
+     "horaUtc": "2026-12-11T09:03:45Z"
+    },
+    {
+     "id": "stake-tokenized-hoy",
+     "url": "https://getstake.com/tokenized",
+     "literal": "Stake RWA FZE is licensed by VARA to provide Broker-Dealer Services",
+     "horaUtc": "2026-12-11T09:03:45Z"
+    }
+   ]
+  },
+  {
+   "slug": "centrifuge",
+   "resultado": "sin_cambio",
+   "motivo": "Sus dos webs siguen sin dejarse leer hoy (403 de Cloudflare, «you have been blocked», en invest.centrifuge.io/pools y en centrifuge.io); no se elude. El texto publicado («su web no se dejó leer el 02/12/2026») sigue siendo cierto y no se toca; el repositorio público no se ha releído hoy.",
+   "fuentes": [
+    {
+     "id": "centrifuge-pools",
+     "url": "https://invest.centrifuge.io/pools",
+     "literal": "Sorry, you have been blocked",
+     "horaUtc": "2026-12-11T09:03:43Z"
+    },
+    {
+     "id": "centrifuge-web-hoy",
+     "url": "https://centrifuge.io",
+     "literal": "You are unable to access centrifuge.io",
+     "horaUtc": "2026-12-11T09:03:48Z"
+    }
+   ]
+  },
+  {
+   "slug": "assetera",
+   "resultado": "sin_cambio",
+   "motivo": "El aviso de la FMA de Austria sobre la licencia de Assetera GmbH dio 403 hoy (página de verificación anti-bots de Cloudflare) y no se elude. La licencia sigue «no verificable», como está publicado.",
+   "fuentes": [
+    {
+     "id": "fma-assetera",
+     "url": "https://www.fma.gv.at/en/announcement-about-the-granting-of-a-licence-as-an-investment-firm-within-the-scope-of-the-regulatory-sandbox-assetera-gmbh/",
+     "literal": "Verificación de seguridad en curso",
+     "horaUtc": "2026-12-11T09:03:38Z"
+    }
+   ]
+  },
+  {
+   "slug": "stokr",
+   "resultado": "sin_cambio",
+   "motivo": "El buscador de entidades de la CSSF de Luxemburgo respondió 502 («upstream request failed») hoy. La licencia sigue «no verificable», como está publicado.",
+   "fuentes": [
+    {
+     "id": "cssf-stokr",
+     "url": "https://edesk.apps.cssf.lu/search-entities/search?lng=en&q=STOKR&st=advanced&entNames=ms",
+     "literal": "upstream request failed",
+     "horaUtc": "2026-12-11T09:07:00Z"
+    }
+   ]
+  },
+  {
+   "slug": "blocksquare",
+   "resultado": "sin_cambio",
+   "motivo": "Oceanpoint entra como ficha propia (es otra sociedad, de Luxemburgo, con el mismo equipo), así que la ficha de Blocksquare no se toca. Para un próximo ciclo: la web de Oceanpoint dice hoy que la red de Blocksquare tiene 18 mercados asociados en funcionamiento, lo que permitiría revisar el «no podemos confirmar que siga activa» de su estado operativo leyendo blocksquare.io, que hoy no se ha leído.",
+   "fuentes": [
+    {
+     "id": "oceanpoint-about",
+     "url": "https://oceanpoint.fi/about",
+     "literal": "Blocksquare d.o.o. (Ljubljana, Slovenia): a separate, related company",
+     "horaUtc": "2026-12-11T09:05:20Z"
+    },
+    {
+     "id": "oceanpoint-trade",
+     "url": "https://oceanpoint.fi/trade",
+     "literal": "BLOCKSQUARE MARKETPLACES",
+     "horaUtc": "2026-12-11T09:03:25Z"
+    }
+   ]
+  }
+ ],
+ "vigilancia": [
+  {
+   "entidad": "3ERA Limited (Abu Dabi)",
+   "motivo": "El registro de la FSRA leído hoy la inscribe (permiso n.º 260024, activo desde el 15/09/2026, para intermediar y asesorar), pero su web dio 403 de CloudFront en sus dos direcciones y no se insiste: sin fuente propia legible no queda claro qué ofrece ni a quién. El acuerdo con Binance es no vinculante. Candidata clara si la web se deja leer.",
+   "fuentes": [
+    "adgm-3era",
+    "3era-web",
+    "3era-web-www"
+   ]
+  },
+  {
+   "entidad": "Mercado Bitcoin (Brasil)",
+   "motivo": "Su página de oferta pública dio 403 de Cloudflare («you have been blocked»), igual que le pasó al documento. No se elude: sin lectura directa no hay ficha.",
+   "fuentes": [
+    "mercadobitcoin-oferta-publica"
+   ]
+  },
+  {
+   "entidad": "Cleanverse (Singapur)",
+   "motivo": "Web legible: es una red de identidad y cumplimiento para finanzas en cadena (Cleanverse International Pte Ltd), no tokeniza ni vende nada al lector. Lo anunciado con FinVolution y Finloop es un acuerdo para explorar.",
+   "fuentes": [
+    "cleanverse-web"
+   ]
+  },
+  {
+   "entidad": "TownSquare",
+   "motivo": "Web legible: se presenta como plataforma de «originación» de crédito privado, con token propio ($TOWN) y rendimientos proyectados; la portada no identifica la sociedad ni declara licencia. El papel en la operación de OpenWorld es un acuerdo de intenciones sin dinero desembolsado.",
+   "fuentes": [
+    "townsquare-web"
+   ]
+  },
+  {
+   "entidad": "Toyow",
+   "motivo": "Su web dice «Marketplace Coming Soon» y todas las categorías figuran «In Pipeline», con lista de espera; la opera Toyow Technologies (BVI) Ltd, que dice dar solo tecnología. Sin mercado abierto no hay ficha.",
+   "fuentes": [
+    "toyow-web"
+   ]
+  },
+  {
+   "entidad": "Finloop (Hong Kong)",
+   "motivo": "Su web avisa de que solo presenta servicios tecnológicos de tokenización y de que no es un canal de venta ni de suscripción. Sin producto para el lector ni licencia leída.",
+   "fuentes": [
+    "finloop-noticias"
+   ]
+  },
+  {
+   "entidad": "CCIL · Clearing Corporation of India",
+   "motivo": "Su portada enseña hoy el titular «CCIL selects Canton Network to Advance Onchain Institutional Settlement»: es una integración anunciada de una cámara de compensación, no un servicio en marcha. Se sigue.",
+   "fuentes": [
+    "ccil-web"
+   ]
+  },
+  {
+   "entidad": "Sunrise (listado de BXBL en Solana)",
+   "motivo": "Solo consta por el comunicado del emisor de la acción; el emisor del token, Backpack Securities, ya está en el radar. Sin web propia leída. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "ADI Chain / ADI Foundation (EAU)",
+   "motivo": "Sigue como ayer: es una red, no una plataforma de inversión, y se sigue dentro de la ficha de KAIO. El lanzamiento de BUIDL en ADI Chain es noticia, no ficha. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "HKEX Core Climate (Hong Kong)",
+   "motivo": "Piloto completado; no consta un mercado de tokens abierto. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "SBX Prime",
+   "motivo": "Restricciones geográficas y web sin contenido en lectura directa. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Reity (Chile)",
+   "motivo": "Ella misma dice que su aprobación de la CMF está pendiente y que opera en régimen transitorio. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Solevius (Latinoamérica)",
+   "motivo": "Dice estar pendiente de constituirse en Panamá y excluye a la UE, EE. UU. y Reino Unido. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Expedit Capital (Latinoamérica)",
+   "motivo": "Servicio de tokenización con cuatro ejemplos, sin inventario vivo y con afirmaciones regulatorias sin corroborar. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Tokenia (Chile)",
+   "motivo": "Su web dice que está estructurando proyectos nuevos; ninguno comprobado. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Tokenity (Latinoamérica)",
+   "motivo": "Web no legible en lectura directa; sin inventario comprobado. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Tarmeez (Arabia Saudí)",
+   "motivo": "La página del mercado sale vacía y no hay documentación de ofertas ni licencia local comprobada. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Mawa Technology (Arabia Saudí)",
+   "motivo": "Dice expresamente que no hay ofertas saudíes ni acceso para residentes mientras no tenga licencia local. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Issura (Singapur)",
+   "motivo": "Anuncia solicitudes de emisores; decir que está en un sandbox no es prueba independiente. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "StagTower (Canadá / UE)",
+   "motivo": "Fecha de lanzamiento antigua y lista de espera: no prueba que se pueda invertir. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Dowgo (UE)",
+   "motivo": "Diseñada para el régimen piloto DLT, pero no aparece en la lista de la ESMA leída hoy (0 menciones en la copia).",
+   "fuentes": [
+    "esma-dlt-autorizadas"
+   ]
+  },
+  {
+   "entidad": "NAVRA (EE. UU.)",
+   "motivo": "Cartera digital que cita el comunicado de Figure del 10/12; su web no se ha leído y no es una plataforma de inversión propia.",
+   "fuentes": [
+    "figure-bonos-aaa"
+   ]
+  },
+  {
+   "entidad": "Ribus (Brasil)",
+   "motivo": "Su token RIB es de utilidad, distinto de los valores «Ribus Share»; sin disponibilidad por emisión. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "FRESME (Arabia Saudí)",
+   "motivo": "Proveedor de marca blanca, sin inventario de ofertas. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "AndX (Manila One y otros proyectos)",
+   "motivo": "La web anuncia la emisión como disponible, sin prueba independiente de la emisión ni del permiso de distribución. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Africa Property Company",
+   "motivo": "Declara una colocación privada; sin prueba de vigencia ni de permiso. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "NEXES (Australia)",
+   "motivo": "Su web indica cero activos abiertos. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "NomaChain (Kenia), Azamra (África), Wegro (Sudáfrica), Fraxtor Australia",
+   "motivo": "Sin texto ni inventario recuperable en lectura directa. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "CoOwn, Aku N'na, SqmBlock, Biskit",
+   "motivo": "Candidatas de descubrimiento sin comprobación suficiente. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Paga / TBook (Nigeria)",
+   "motivo": "Colaboración anunciada el 30/06/2026; oferta actual no comprobada. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "Binaryx (Indonesia / internacional)",
+   "motivo": "El catálogo que se ve es una copia antigua, con mínimos dispares. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "MetaWealth, BT Asset Hub, RealtyX",
+   "motivo": "Solo constan por cifras del agregador RWA.xyz; falta leer al emisor y su documentación. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  }
+ ],
+ "noProcede": [
+  {
+   "entidad": "PropertyHandle Africa (Zimbabue)",
+   "motivo": "Su propia web dice que no hay oferta pública ni aprobación: es una lista de espera. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "BrickTable",
+   "motivo": "Es un agregador de datos, no una plataforma ni un emisor. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  },
+  {
+   "entidad": "RWA Brasil y RWA Wire",
+   "motivo": "Fuentes de datos y de noticias para descubrir candidatas, no plataformas. Fuente: documento de la dirección (no leída hoy).",
+   "fuentes": []
+  }
+ ],
+ "observaciones": [
+  "AMINA Bank: la licencia comprobada es la del banco en la lista de la FINMA (PDF con fecha 11/12/2026). El comunicado cita además licencias en ADGM, Hong Kong y Austria (MiCA) que no se han comprobado y no se dicen en la ficha. El mínimo no se publica: ticket «No aplica», como en STOKR.",
+  "Allfunds Blockchain: sin fuente de supervisor a propósito; es la empresa de software del grupo. La licencia bancaria de Allfunds Bank, S.A.U. no se ha comprobado hoy en el Banco de España y así se dice. El comunicado habla de avanzar «hacia» la distribución institucional: no se da por empezada.",
+  "Finstreet: «confirmada por el regulador» se apoya en la ficha de Finstreet Capital Limited (FSP 220148); el mercado (Finstreet Global Markets Ltd) y el depositario son de otras sociedades del grupo no comprobadas hoy: va dicho en el aval, en el detalle y en una alerta. Su propia web no habla de tokens: lo de los valores tokenizados sale del comunicado conjunto con Securitize del 10/12 y se presenta como acuerdo, no como servicio en marcha.",
+  "Justoken: el país de la sociedad (Universal Demeter Limited) no consta en su web; región «Latinoamérica» por sus clientes y proyectos. Las cifras de volumen son suyas (las atribuye a RWA.xyz).",
+  "Oceanpoint: entra como ficha propia y no como nota de Blocksquare, porque su web dice que es otra sociedad (Luxemburgo) con mercado propio. El mercado (marketplace.oceanpoint.fi) solo enseña la pantalla de inicio de sesión: no se ha visto por dentro ni se ha creado cuenta. La portada y la página «Trade» dan dos rentas distintas para el mismo inmueble (5,9 % y 6,4 %): no se cita ninguna.",
+  "RealUnit: el documento la traía en «hold» porque limita la venta a Suiza, Liechtenstein, Austria y Alemania; eso no impide ficharla, se dice en la ficha y en una alerta. No se ha comprobado la cotización en BX Swiss ni el precio de la acción: el ticket «Bajo» es una propuesta (se compra por acciones sueltas) que el coordinador puede cambiar.",
+  "bit2me-stx: el texto publicado decía «agencia de valores (noviembre de 2025)»; el registro de la CNMV da 18/09/2026 como fecha de registro oficial. Se propone la fecha del registro.",
+  "Hausera: no se ha tocado ni leído nada suyo.",
+  "Copias de trabajo: se han retirado los nombres de personas de 14 copias (portavoces de comunicados, testimonios, equipo de Oceanpoint y un correo personal del registro de ADGM) y se ha recalculado su SHA-256. Ningún texto propuesto cita a una persona.",
+  "Incidencia ajena al grupo, ya resuelta: hacia las 09:01 UTC un «git stash» se llevó durante un rato ENCARGO.md, lectura-publica/ y vigia.json de la carpeta del ciclo; al cerrar esta entrega ya estaban de vuelta. No toqué el stash: mientras tanto leí lo publicado desde él, en solo lectura, y la copia usada es idéntica a la de lectura-publica/plataformas-v2.json. Por un descuido mío, unas copias se escribieron un momento en /home/user/RWADAR/fuentes y en la raíz del contenedor; las moví a esta carpeta y no queda nada fuera."
+ ]
+}

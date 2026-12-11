@@ -1,0 +1,336 @@
+Skip to main content
+Staking
+Vaults
+Contact
+Bitwise Onchain Solutions
+/
+Vaults
+/
+PPLUS
+PPLUS
+Bitwise Premium
++
+ RWA Vault
+Visit Vault
+Protocol
+Ember
+Deposit Token
+USDC
+Deposits (USDC)
+$42.657M
+Target APY (as of Sept. 22, 2026)
+10%+
+Chains
+
+This vault is not available to U.S. persons.
+
+About
+·
+Allocation
+·
+Returns
+·
+Vault Details
+·
+Risk Management
+·
+FAQ
+0xbc5d…be8cbe
+Visit Vault
+About
+The vault deploys capital into a curated portfolio of tokenized real-world assets, including Hastra PRIME, Huma PST, and sUSDai, following a leveraged credit strategy designed by Bitwise.
+
+Ember Protocol operates the vault and executes all transactions.
+
+Allocation
+Allocation
+
+Data as of: 12/11/2026
+
+Asset
+	Leverage
+	Allocation (%)
+
+
+Huma PST
+	
+3.0x
+	
+56.69%
+
+
+USDai
+	
+4.8x
+	
+24.31%
+
+
+Hastra Prime
+	
+5.0x
+	
+13.12%
+
+
+Liquidity Sleeve
+	
+—
+	
+5.87%
+
+All asset positions are read directly from the data that the relevant asset provides to the blockchain. Bitwise does not undertake any independent verification of the data.
+
+Returns
+Returns
+
+Data as of: 12/11/2026
+
+Name	7D Return	30D Return	90D Return	Since Inception
+
+Bitwise Premium+ RWA Vault
+	8.51%	10.99%	10.73%	10.41%
+
+All asset positions are read directly from the data that the relevant asset provides to the blockchain. Bitwise does not undertake any independent verification of the data.
+
+Data since inception on July 23, 2026. Based on NAV net of all fees. For further information see FAQ section.
+
+Returns are annualized from share-price changes. Since Inception uses UTC calendar days; rolling periods use actual observation timestamps.
+
+Past performance is not indicative of future results. Returns reflect current market conditions and the strategy's expected return profile; actual returns may be materially higher or lower, including zero. The vault pursues a leveraged credit strategy involving material risks, including the risk of partial or total loss of deposited assets. You should review all applicable risk disclosures and the Ember and Bitwise terms of service before depositing.
+
+Vault Details
+Vault Details
+
+Data as of: 12/11/2026
+
+Details
+Vault Operator and Executor
+Ember
+Strategy Curator
+Bitwise
+Strategy
+Leveraged credit strategy across a diversified portfolio of tokenized
+RWAs, including positions in a separately curated Morpho vault.
+Chain(s)
+Ethereum and Sui
+Deposit Asset
+USDC
+Vault Standard
+ERC-4626 and Native Sui Vault
+Launched
+September 22, 2026
+(Vault code deployed July 21, 2026)
+Target Yield
+10%+ (variable; not guaranteed)
+Capacity
+~$100M
+Receipt Token
+PPLUS
+Exposure Split
+~95% levered RWA positions,
+~5% liquidity sleeve in a Bitwise-curated Morpho lending vault
+Leverage
+Up to 5x. See FAQ for more details.
+Withdrawals
+T+4 up to 25% of the vault, T+7 above 25%,
+priced at the NAV on the settlement date
+Access
+Non-U.S. Persons only
+Fees
+Management Fee
+0.0%
+Performance Fee
+15%, no hurdle
+Withdrawal Fee
+
+Accrues to the vault itself
+
+0.10%
+
+Management Fee Calculation: Daily accrual based on vault NAV
+
+Performance Fee Calculation: Deducted from gross return
+
+Withdrawal Fee Calculation: Deducted from each withdrawal at the time of withdrawal. Returned to the vault itself.
+
+Management Fee and Performance Fee terms were updated effective November 4, 2026.
+
+Risk Management
+Risk Management
+RWA Underwriting
+
+Bitwise conducts a five-phase credit assessment of each asset—evaluating issuer creditworthiness, collateral quality, structural protections, yield characteristics, and liquidity profile—while Ember makes the final determination on inclusion in the vault's portfolio.
+
+Real-Time Monitoring and Risk Analysis
+
+The performance of the RWA assets and the health of borrow markets are monitored on an ongoing basis. In addition, Hypernative is used to monitor for potentially malicious interactions with the smart contracts of RWA issuers and lending markets that the strategy is exposed to.
+
+Ember Protocol
+
+Ember Protocol develops and maintains the vault infrastructure, its code, and smart contracts. It conducts security audits and penetration testing to ensure vault infrastructure maintains its integrity and meets industry standards for security and performance.
+
+Multi-Layered Access Control
+
+All vault transactions are secured via an institutional-grade MPC (Multi-Party Computation) solution, ensuring no private keys are stored locally and eliminating single points of failure. Only permitted vault transactions are allowed to pass through the MPC transaction approval policies.
+
+FAQ
+Frequently Asked Questions
+How does PPLUS work?
+How is target leverage determined?
+How is PPLUS leverage sourced?
+How is the portfolio constructed?
+How often is the portfolio rebalanced?
+What protocol is the PPLUS vault built on?
+How does the vault decide where to allocate?
+What is USDC?
+What are Hastra PRIME, Huma PST, and sUSDai?
+What assets are issued upon vault deposit?
+How is NAV Calculated?
+How are withdrawals processed?
+What are the primary risks associated with this vault?
+
+Important Information and Disclaimers
+
+
+About This Vault.
+
+PPLUS is a tokenized vault operated by Ember Protocol Inc., a company incorporated in Panama. Depositors who deposit USDC into the vault receive ERC-4626 vault tokens (“PPLUS tokens”), each representing a pro-rata interest in the vault’s assets.
+
+
+Roles and Responsibilities.
+
+Bitwise Investment Manager, LLC (“Bitwise” or “BIM”) provides non-discretionary strategy curation services to the vault pursuant to an agreement with Ember Protocol, such as designing allocation strategy, recommending target allocations, and proposing transactions. Bitwise does not custody vault assets, onboard users, unilaterally execute transactions, operate the vault infrastructure, or act as counterparty. Bitwise is not the issuer of PPLUS tokens and has no advisory, fiduciary, or client relationship with depositors. No regulatory protections afforded to Bitwise’s advisory clients extend to vault depositors. Bitwise’s registration with the SEC as an investment adviser does not constitute SEC endorsement of the vault or its strategy.
+
+Ember Protocol operates the vault, develops and maintains its infrastructure and smart contracts, controls execution of all transactions, and implements geoblocking and access-restriction controls. Ember Protocol may reject, disable, or prevent any proposed transaction at any time.
+
+This page contains information from third-party providers that has not been independently verified by Bitwise or Ember Protocol and is provided “as is.” This page may contain forward-looking statements subject to risks and uncertainties; actual results may differ materially. The target return of 10%+ is variable, not guaranteed, and determined by strategy performance and market conditions. Past performance is not indicative of future results.
+
+
+No Offer; Access Restrictions.
+
+Nothing on this page constitutes an offer to sell, or a solicitation of an offer to buy, any security or financial instrument in any jurisdiction. This page is for informational purposes only and does not constitute investment, financial, legal, or tax advice. PPLUS tokens have not been registered under the Securities Act of 1933 and may not be offered or sold in the United States or to U.S. Persons. Prospective depositors should consult their own professional advisers before depositing.
+
+This vault is available only to non-U.S. Persons as defined in Rule 902(k) of Regulation S under the Securities Act of 1933. Geofencing and access controls are implemented by Ember Protocol. By depositing, you represent that you are not a U.S. Person, are not acting for the account or benefit of a U.S. Person, are not in a sanctioned jurisdiction, and acknowledge that PPLUS tokens have not been registered under the Securities Act. No transfer restrictions are enforced at the smart contract level; you are responsible for continued compliance. Breach of eligibility representations triggers the indemnification obligations in the Bitwise Onchain Terms of Use.
+
+
+Certain Risk Factors.
+
+Depositing into the PPLUS vault involves significant risks, including but not limited to the following. These risk factors may change over time, and neither Bitwise nor Ember Protocol is under any duty to update this disclosure. You may lose some or all of your deposited assets.
+
+Risks of Tokenized Real World Assets. Tokenized RWAs depend on off-chain legal structures, custodial arrangements, and enforcement mechanisms that differ from traditional securities. The enforceability of claims, accuracy of token-to-asset mappings, and reliability of off-chain custodians are subject to uncertainty. Bitwise may not investigate, or may not be able to fully investigate, the protocols, tokens, assets, or teams underlying the vault’s positions; the information available to BIM may be incomplete, unaudited, or unverifiable. Even where Bitwise conducts due diligence, there is no guarantee that such diligence will identify all material risks or that the assets will perform as expected. Neither BIM nor Ember Protocol independently verifies representations made by third-party RWA providers.
+
+Additionally, changes in the legal treatment of tokenized RWAs may adversely affect the value or transferability of vault holdings.
+
+Leverage Risk. The vault employs 3x–5x leverage, which amplifies both gains and losses. In adverse conditions, leveraged positions may be liquidated automatically by the underlying DeFi protocols, potentially resulting in significant or total loss of vault assets. Liquidation thresholds are set by third-party protocols and may change without notice.
+
+Interest Rate and Negative Carry Risk. The vault’s returns depend on the spread between RWA yields and DeFi borrowing costs, amplified by 3x–5x leverage. Borrowing rates on DeFi platforms are variable and determined by protocol utilization; they may spike rapidly and without warning. When borrowing costs exceed underlying asset yields (negative carry), the leveraged positions generate losses that are magnified by the vault’s leverage ratio. Sustained negative carry could materially erode the vault’s NAV.
+
+Collateral and Credit Risk. The vault holds tokenized RWAs subject to the credit risk of their underlying obligors and issuers. Defaults, payment delays, or credit deterioration may reduce the value of vault holdings. The vault does not independently verify the creditworthiness of underlying obligors.
+
+Concentration Risk. The portfolio may be concentrated in a limited number of asset types, issuers, or protocols, increasing the impact of adverse events affecting any single position. Diversification targets do not guarantee effective loss mitigation. The vault may depend on a small number of token issuers and their affiliated oracle infrastructure for a significant portion of its NAV. Failure, fraud, or delay by a single issuer or oracle provider could affect a disproportionate share of the vault’s reported value.
+
+Counterparty Risk. The vault interacts with multiple third-party protocols, asset issuers, and service providers. The fraud, failure, insolvency, or operational disruption of any counterparty could result in losses. Neither BIM nor Ember Protocol guarantees the performance or solvency of any counterparty.
+
+Smart-Contract Risk. The vault and the third-party protocols it interacts with (including Morpho and other DeFi platforms) rely on smart contracts that may contain exploitable vulnerabilities. Security audits cannot guarantee that all vulnerabilities have been identified. A smart-contract exploit could result in partial or total loss of vault assets.
+
+Liquidity Risk. Withdrawals settle on T+4 (up to 25% of vault) or T+7 (above 25%). Immediate liquidity depends on available reserves, which are not guaranteed. In periods of stress or high redemption volume, the vault may unwind positions at unfavorable prices, and settlement may exceed stated timeframes. Do not deposit assets you may need to access immediately.
+
+Valuation and Oracle Risk. The vault relies on price oracles to deliver off-chain asset valuations onchain for NAV calculation, leverage management, and liquidation monitoring. An oracle is a messenger, not a valuer, and it can only be as accurate and current as the upstream data it relays.
+
+For tokenized RWAs, the underlying value is typically computed off-chain, whether by the token issuer, its affiliates, a fund administrator, or other third parties, and may be updated daily, weekly, or less frequently. A stale feed treated as a live price can cause mispricing of the vault’s assets. Where valuations are computed by a token issuer or its affiliates, those parties have an inherent conflict of interest in how and when they update pricing data, particularly during periods of stress when the incentive to delay recognizing losses is strongest.
+
+Neither BIM nor Ember Protocol independently verifies or audits these valuations, and neither has the ability to compel timely or accurate updates from third-party oracle providers or issuers. BIM’s strategy recommendations are based on information that is largely provided by or derived from the same parties whose assets the vault holds; BIM has limited ability to independently verify this information or to detect fraud, manipulation, or error in third-party valuations. The credit quality, performance, and condition of off-chain assets underlying the vault’s RWA positions are not observable in real time onchain; deterioration in off-chain asset quality may not be reflected in oracle-delivered valuations for an extended period. The vault’s NAV and reported returns have not been compiled, reviewed, or audited by an independent accountant.
+
+Oracle-delivered data is also subject to manipulation (particularly where sourced from thin or single-source markets), single points of failure, and circuit-breaker gaps that may freeze reported values during periods of extreme volatility.
+
+NAV per share is calculated using these oracle-sourced inputs and may not reflect the real-time or realizable value of the vault’s underlying assets at the time of deposit or withdrawal. Because withdrawals are processed at NAV per share on the settlement date, a depositor who withdraws before a downward oracle correction or valuation restatement may receive more than the vault’s assets would support at corrected values. Any resulting shortfall is borne by remaining depositors, and no clawback or adjustment mechanism exists at the smart-contract level.
+
+Regulatory Risk. The regulatory treatment of digital assets, tokenized securities, and DeFi protocols is uncertain and evolving. Regulatory changes could affect the vault’s operations, the legality of deposits or withdrawals, the transferability of PPLUS tokens, or the vault’s availability in certain jurisdictions.
+
+Strategy Risk. The vault’s performance depends on BIM’s strategy recommendations and Ember Protocol’s execution. There is no guarantee the strategy will achieve its target return. BIM’s recommendations are non-discretionary—Ember Protocol may reject, modify, or override any proposed transaction. Changes in market conditions or protocol parameters may render the strategy less effective or unviable. BIM earns performance fees based on the vault’s assets and returns, which may create an incentive to recommend higher-risk or higher-returning strategies. BIM and its affiliates may have financial interests in, or commercial relationships with, protocols, issuers, or service providers used by the vault.
+
+Protocol Risk. The vault depends on Ember Protocol’s technical capabilities, financial viability, and regulatory compliance. Ember Protocol controls the vault’s smart contract infrastructure, private key and multi-signature arrangements, front-end interfaces, and all transaction execution. A compromise of Ember Protocol’s key management, operational security, or front-end systems, whether through external attack, insider action, or operational failure, could result in the loss or theft of vault assets. The vault operates on Ethereum and Sui blockchains, which may experience network congestion, gas-price spikes, outages, hard forks, or chain reorganizations; any of these could prevent timely rebalancing, liquidation management, or withdrawal processing, with outsized consequences for a leveraged strategy. Depositors have no direct contractual relationship with Bitwise and limited practical recourse against Ember Protocol, which is incorporated in Panama. Enforcement of any rights may be difficult, costly, or impractical given the pseudonymous nature of blockchain transactions and cross-jurisdictional complexities. If Ember Protocol ceases operations or faces regulatory action, depositors may experience withdrawal delays or total loss of deposited assets.
+
+Stablecoin and Depeg Risk. USDC and any other stablecoins used by the vault may deviate from their intended dollar peg. A sustained depeg could result in material losses. Stablecoins are also subject to the credit risk and reserve adequacy of their issuers.
+
+Variable and Non-Guaranteed Returns. The target return of 10%+ is not guaranteed. Actual returns may be zero or negative. Returns depend on strategy performance and market conditions, not on any algorithmic interest rate model. Past performance is not indicative of future results.
+
+Geofencing and Access Control Risk. The vault relies on Ember Protocol’s geofencing to restrict access by U.S. Persons and sanctioned persons. No access-control technology is infallible. Circumvention could expose the vault, its service providers, and depositors to regulatory risk or enforcement actions. Geofencing failure constitutes a Material Breach under the Vault Curator Agreement.
+
+No Insurance or Government Protection. Deposits are not insured by the FDIC, SIPC, or any other governmental or private insurance program. There is no guarantee of return of deposited assets.
+
+Tax Risk. The tax treatment of DeFi vault deposits, vault tokens, and related transactions is uncertain and varies by jurisdiction. You are solely responsible for determining and satisfying all tax obligations arising from your participation in the vault, including any obligations related to deposits, withdrawals, token transfers, and the receipt of returns.
+
+
+Valuation & Performance.
+
+NAV per share is calculated using oracle-sourced pricing data and valuations provided by or derived from third-party sources, including RWA issuers and protocol interfaces. These valuations have not been compiled, reviewed, or audited by an independent accountant and may not reflect real-time market values. Returns displayed on this page are net of fees embedded in the vault’s NAV (management fee and performance fee) unless otherwise noted. The withdrawal fee (0.10%) is deducted separately at the time of withdrawal. Actual depositor returns may differ from displayed figures due to timing of deposits and withdrawals, fee accruals, and market conditions between the time a return is calculated and the time a transaction settles. Charts, graphs, and other visual aids on this page are for informational purposes only and should not be used as the sole basis for any deposit decision.
+
+
+Terms of Use.
+
+Use of this vault is governed by the Bitwise Onchain Terms of Use, including Schedule B (Allocation Vault Terms), available at https://onchain.bitwiseinvestments.com/tou, and the Ember Protocol Terms of Use, available at https://learn.ember.so/ember-protocol/legal. By depositing into the vault, you agree to be bound by both sets of terms. Breach of the eligibility representations or other obligations in those terms may give rise to indemnification obligations as set forth therein.
+
+Explore more crypto opportunities.
+Visit Bitwise Investments
+San Francisco
+250 Montgomery St.
+San Francisco, CA 94104
+New York
+19 W. 44 St.
+Suite 715
+New York, NY 10036
+London
+6th Floor, 60 Bishopsgate
+London EC2N 4AW
+United Kingdom
+Frankfurt
+Thurn-und-Taxis-Platz 6
+60313 Frankfurt
+Germany
+Zug
+Gartenstrasse 4
+6300 Zug
+Switzerland
+
+ALL INVESTING INVOLVES RISK.
+
+© 2017-2026 Bitwise Asset Management, Inc. BITWISE® Asset Management, Inc. in the United States and throughout the world.
+
+Bitwise Asset Management, Inc. (“BAM”) is the parent company of Bitwise Investment Manager and Attestant Ltd.
+
+Bitwise Investment Manager, LLC (“BIM”) is an investment adviser registered with the SEC under the Investment Advisers Act of 1940, as amended (the “Advisers Act”) and is registered with the Commodity Futures Exchange Commission as a commodity pool operator and commodity trading advisor. BIM is also a member of the National Futures Association.
+
+Attestant Limited (“Attestant”) is a limited company registered in England and Wales under company number 12540798 at 7 Albert Buildings, 49 Queen Victoria Street, City of London, EC4N 4SA, United Kingdom. Attestant is a wholly owned subsidiary of Bitwise Asset Management.
+
+Bitwise Onchain Solutions AG (“BOS AG”) is a company limited by shares registered in Switzerland under company number CHE - 196.335.293 at Gartenstrasse 4, 6300 Zug, Switzerland. BOS AG is a wholly-owned subsidiary of Attestant. Together, Attestant and BOS AG do business as “Bitwise Onchain Solutions” (“BOS”).
+
+Vault Curation Services are offered by Bitwise Investment Manager, LLC. Custody of assets deposited into vaults are handled by independent third party providers and are not held by BAM, BIM, BOS or any other Bitwise entity or affiliate.
+
+Participation in Vault Curation Services and DeFi Vaults may result in participation in decentralized finance lending activities (“DeFi Vault Lending”). DeFi Vault Lending comes with certain risks that lenders should consider. DeFi Vault Lending relies on smart contracts, which may contain vulnerabilities or bugs despite security audits. Price data on DeFi lending platforms is provided through oracles, and incorrect or manipulated feeds could lead to unwanted liquidations or bad debt. Participants in DeFi Vault Lending may experience bad debt if collateral values drop too quickly for liquidations to occur. Liquidity risk can also affect participants if funds are temporarily unavailable for withdrawal during high market demand.
+
+Unlike mainstream borrowing and lending entities such as traditional FDIC insured banks which are backed by the full faith and credit of the United States Government, DeFi Vaults are not FDIC insured and investors run the risk of losing their entire investment if the markets and vaults default. Bad debt is shared amongst users of the same vault. If a borrower is liquidated but the collateral isn't enough to cover the debt, the loss is socialized among the lenders in that specific vault. You could see your balance decrease slightly to cover the gap. Lenders are subject to liquidity risk if a market is 100% utilized (everyone has borrowed the available funds) and may have to wait for someone to repay their loan before their deposit can be withdrawn.
+
+Prior to making any investment decision, each investor must undertake its own independent examination and investigation, including the merits and risks involved in an investment, and must base its investment decision—including a determination whether the investment would be a suitable investment for the investor—on such examination and investigation.
+
+Staking infrastructure and validator services are provided by BOS. BOS provides infrastructure and validator operations that enable client-directed participation in blockchain networks. BOS does not take custody of client assets, does not exercise discretion over participation, and does not generate, guarantee, or manage rewards.
+
+Participating in blockchain networks through staking involves risks beyond those associated with holding cryptoassets. These risks include technological risks such as, but not limited to, validator downtime, slashing penalties, protocol or network failures, smart contract vulnerabilities, and other technical or operational errors, any of which may result in reduced rewards or loss of assets.
+
+Staking rewards are not guaranteed and may vary based on network conditions, validator performance, and protocol design. Staked assets may be subject to lock-up periods, unbonding periods, or withdrawal delays during which assets are not accessible or transferable. Participation in staking may involve reliance on third-party infrastructure, protocols, or network participants, including validators, relayers, or middleware, which may introduce additional risks.
+
+Prior to making any decision regarding participation in staking, each participant must undertake its own independent examination and investigation, including the merits and risks involved, and must base its decision on such examination and investigation. Participants must not rely on Bitwise in making such decisions.
+
+Prospective participants in both staking and Vault Curation Services must not construe the contents of this website as legal, tax, investment, or other advice. Each participant is urged to consult with its own advisors with respect to legal, tax, regulatory, financial, accounting and similar consequences of any such participation.
+
+This website contains a summary overview of certain activities. This website is neither an offer to sell nor a solicitation to engage in any investment activity. Any such participation will be made solely through definitive documentation that describes the applicable terms, conditions, and risks.
+
+Terms of Use
+Privacy Policy
+United States
+This vault is not available in your region
+
+This vault is not available to U.S. persons.
+
+View All Vaults

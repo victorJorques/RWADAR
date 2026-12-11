@@ -1,0 +1,1 @@
+{"id":"4cc1b3e4-c5e7-409b-a7d0-b69a5ca8a879","shareClassId":"a2252358-2a2f-4b01-bf55-c30b5e57153e","day":"2026-12-10T00:00:00.000Z","amount":{"value":"1.031151","currency":"GBP"},"updatedAt":"2026-12-10T20:21:54.220Z"}

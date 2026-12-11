@@ -1,0 +1,256 @@
+{
+ "cantra-portada-1211": {
+  "url": "https://www.cantra.io/",
+  "horaUtc": "2026-12-11T09:06:14Z",
+  "http": 403,
+  "archivo": "fuentes/cantra-portada-1211.txt",
+  "sha256": "80984b2de6b1b560e6fb5d4acec636b8c2b3b184c437ce30a8b43a93231148fc",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 690
+ },
+ "centrifuge-pools-1211": {
+  "url": "https://invest.centrifuge.io/pools",
+  "horaUtc": "2026-12-11T09:07:16Z",
+  "http": 403,
+  "archivo": "fuentes/centrifuge-pools-1211.txt",
+  "sha256": "12dc1cb51a6689148b44e14ccfc36d2178ea6436c4d4948726d844fb9a143336",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 665
+ },
+ "domoblock-domo-lor-1-1211": {
+  "url": "https://domoblock.io/oportunidades/domo-lor-1",
+  "horaUtc": "2026-12-11T09:07:22Z",
+  "http": 200,
+  "archivo": "fuentes/domoblock-domo-lor-1-1211.txt",
+  "sha256": "22d4b65b34d7f2d3d45170c5c56689327cbc425223f276869beb5a348187c89a",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 4365
+ },
+ "globenewswire-norvault-1211": {
+  "url": "https://www.globenewswire.com/search/organization/NORVAULT%20AG",
+  "horaUtc": "2026-12-11T09:06:19Z",
+  "http": 403,
+  "archivo": "fuentes/globenewswire-norvault-1211.txt",
+  "sha256": "59703bfb9dec2ace6feacf5ba1505a65c0445934d22ef29e71610e24676c2d91",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 236
+ },
+ "hausera-cartagena-16-1211": {
+  "url": "https://hausera.io/propiedad/cartagena_16/",
+  "horaUtc": "2026-12-11T09:04:24Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-cartagena-16-1211.txt",
+  "sha256": "56607200c6083ab34b56db604c4176e684184179160d04f8b508e70135cf9c45",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 1496
+ },
+ "hausera-oportunidades-1211": {
+  "url": "https://hausera.io/oportunidades/",
+  "horaUtc": "2026-12-11T09:04:28Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-oportunidades-1211.txt",
+  "sha256": "658d680fb85c77b1d5ce00e0e4f7a82b39e55fec11981d44a38df42874260968",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 4821
+ },
+ "liqi-catalogo-1211": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-11T09:03:02Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-catalogo-1211.txt",
+  "sha256": "1490ad94548b1e096e23f8478b6b4585fb066c91a861bd3da257ce6eb8fda258",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 297
+ },
+ "liqi-catalogo-hoy": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-11T09:01:39Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-catalogo-hoy.txt",
+  "sha256": "ac80d770d53ebe095eedf1ec1188414d4b91f2da1f641e38604f232ee0b4da64",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 297
+ },
+ "liqi-clfixunq18-1211": {
+  "url": "https://tokens.liqi.com.br/tokens/CLFIX?tranche=CLFIXUNQ18",
+  "horaUtc": "2026-12-11T09:03:11Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-clfixunq18-1211.txt",
+  "sha256": "1096b5d64cb40632c29069b8a23c7f9c42355739c33b19432b951e4abb1ae777",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 297
+ },
+ "liqi-corporativa-1211": {
+  "url": "https://www.liqi.com.br/",
+  "horaUtc": "2026-12-11T09:03:34Z",
+  "http": 200,
+  "archivo": "fuentes/liqi-corporativa-1211.txt",
+  "sha256": "a23d4a1f951afac038299ad2e79f471f04c03989db6f0429c9cc19c16ce522b6",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (dos testimonios)",
+  "sha256Lectura": "9df21d336f6a5df7b38c9a13a86d8331d6c435e9c49051dee5fca546be52fe9f",
+  "bytes": 7207
+ },
+ "liqi-mov2unq14-1211": {
+  "url": "https://tokens.liqi.com.br/tokens/MOV2?tranche=MOV2UNQ14",
+  "horaUtc": "2026-12-11T09:03:07Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-mov2unq14-1211.txt",
+  "sha256": "4eed497d03b61d22e1790f37891427c7bb4d132bcf3d765c805bab85ae0221d7",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 297
+ },
+ "liqi-mtgincunq18-1211": {
+  "url": "https://tokens.liqi.com.br/tokens/MTGINC?tranche=MTGINCUNQ18",
+  "horaUtc": "2026-12-11T09:03:24Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-mtgincunq18-1211.txt",
+  "sha256": "c58bcbfa452672a88770ade8c7fad373c18b96610f0a6242d35c0188a8f90262",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 297
+ },
+ "liqi-peduunq09-1211": {
+  "url": "https://tokens.liqi.com.br/tokens/PEDU?tranche=PEDUUNQ09",
+  "horaUtc": "2026-12-11T09:03:29Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-peduunq09-1211.txt",
+  "sha256": "184ed389d79c1001ba523a8254ad9b621cc1a67198a3bd7a7a3684434f23018a",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 297
+ },
+ "liqi-recon1sr01-1211": {
+  "url": "https://tokens.liqi.com.br/tokens/RECON1?tranche=RECON1SR01",
+  "horaUtc": "2026-12-11T09:03:20Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-recon1sr01-1211.txt",
+  "sha256": "62647586dfc3b088dbc209897551dbb69e90f0f5cff6dbbf9cea5eb4a23491e7",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 297
+ },
+ "liqi-scunq21-1211": {
+  "url": "https://tokens.liqi.com.br/tokens/SC?tranche=SCUNQ21",
+  "horaUtc": "2026-12-11T09:03:16Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-scunq21-1211.txt",
+  "sha256": "0080464d42775a794199367a3eba844455e84854c707c72ffeebaec8067d31bb",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 297
+ },
+ "mercadobitcoin-oferta-publica-1211": {
+  "url": "https://www.mercadobitcoin.com.br/oferta-publica",
+  "horaUtc": "2026-12-11T09:07:04Z",
+  "http": 403,
+  "archivo": "fuentes/mercadobitcoin-oferta-publica-1211.txt",
+  "sha256": "bd777bfd6a860bf1ea49dd4a51ff19768b64b1763a51c08cd44fab7355376a9c",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 702
+ },
+ "nomura-st12-1211": {
+  "url": "https://www.nomura.co.jp/sto/st12/index.html",
+  "horaUtc": "2026-12-11T09:04:00Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-st12-1211.txt",
+  "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 71232
+ },
+ "nomura-sto-list-1211": {
+  "url": "https://www.nomura.co.jp/sto/list/",
+  "horaUtc": "2026-12-11T09:04:05Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-sto-list-1211.txt",
+  "sha256": "5affe45ec3d4d398822be8b20e86c0de8c343eadb2e842c63063986c86b672ac",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 7952
+ },
+ "norvault-ritzau-1211": {
+  "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+  "horaUtc": "2026-12-11T09:04:34Z",
+  "http": 200,
+  "archivo": "fuentes/norvault-ritzau-1211.txt",
+  "sha256": "85a0fdfff118ea8aca0412d352d06b3f22f68d0f475b4ce02e2726bd04c66b0e",
+  "nota": "texto visible con Chromium, sin sesión; la copia es un recorte: solo el comunicado (sin el menú de la agencia, los contactos ni la lista de comunicados de otras empresas); nombres de personas retirados",
+  "sha256Lectura": "bfbf37e702db5d6f2a89009fcd8569201f53a089d93e6358815df9bd464359ac",
+  "bytes": 5664
+ },
+ "raiz-faqs-1211": {
+  "url": "https://raiz.finance/faqs",
+  "horaUtc": "2026-12-11T09:03:52Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-faqs-1211.txt",
+  "sha256": "14ee2cac4b3a5851a54c6e4a10741f918023d982f01c71fb2bb1c86cf23398d4",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 4138
+ },
+ "raiz-marco-legal-1211": {
+  "url": "https://raiz.finance/marco-legal",
+  "horaUtc": "2026-12-11T09:03:47Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-marco-legal-1211.txt",
+  "sha256": "3cd4d1416bc8d1c6843f1ef77525b1ed4bdae076a7644d1ec7cbc1b07b992708",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 10451
+ },
+ "raiz-milaires-1211": {
+  "url": "https://raiz.finance/proyectos/milaires",
+  "horaUtc": "2026-12-11T09:03:39Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-milaires-1211.txt",
+  "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 5525
+ },
+ "raiz-proyectos-1211": {
+  "url": "https://raiz.finance/proyectos",
+  "horaUtc": "2026-12-11T09:03:43Z",
+  "http": 200,
+  "archivo": "fuentes/raiz-proyectos-1211.txt",
+  "sha256": "be279cbeb1a58552428c8f0fd8755da2245e0437d87cf04d7f8742dd6f6a4620",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 5784
+ },
+ "stokr-featured-assets-1211": {
+  "url": "https://stokr.io/featured-assets",
+  "horaUtc": "2026-12-11T09:07:11Z",
+  "http": 200,
+  "archivo": "fuentes/stokr-featured-assets-1211.txt",
+  "sha256": "95b77e26f2616d78f50251bd398c72a2d92863883407f3420150a2c782ca3e15",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 7801
+ },
+ "superstate-aprime-factsheet-1211": {
+  "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+  "horaUtc": "2026-12-11T09:07:54Z",
+  "http": 200,
+  "archivo": "fuentes/superstate-aprime-factsheet-1211.txt",
+  "sha256": "7aa0dd1de1a0a7aa3c9eb668ee22f48ebd5f923359b6227bce1973d1e70b591d",
+  "nota": "PDF público, texto con pdftotext",
+  "bytes": 17987
+ },
+ "superstate-aprime-ficha-1211": {
+  "url": "https://superstate.com/assets/aprime",
+  "horaUtc": "2026-12-11T09:04:10Z",
+  "http": 200,
+  "archivo": "fuentes/superstate-aprime-ficha-1211.txt",
+  "sha256": "9654ec3d6f23b0b78bfd507b319a5539584d1a671669bb2efbb4bf102e8be82d",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 8884
+ },
+ "superstate-doc-aprime-1211": {
+  "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+  "horaUtc": "2026-12-11T09:04:15Z",
+  "http": 200,
+  "archivo": "fuentes/superstate-doc-aprime-1211.txt",
+  "sha256": "74ce38d149585be7fa94c096817bb42b46b642a60f50966a26e999f091ac3a3e",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 3776
+ },
+ "superstate-getting-started-1211": {
+  "url": "https://docs.superstate.com/investors/getting-started",
+  "horaUtc": "2026-12-11T09:04:20Z",
+  "http": 200,
+  "archivo": "fuentes/superstate-getting-started-1211.txt",
+  "sha256": "7be8168aaef16c1766616dc6e1eef1439428183f99be8c907a3df376addfb96e",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 4401
+ }
+}

@@ -1,0 +1,110 @@
+ACCESSIBILITY: SKIP TOPNAV
+Consumer Products and Services News
+Energy News
+Banks & Financial Services News
+Healthcare News
+Industrials and Utilities News
+Technology and Telecom News
+Figure Issues First AAA-Rated Bonds On-Chain as Part of Latest Securitization, Establishing Path Toward Fully Tokenized Issuance
+
+December 10, 2026 10:59 ET  | Source: Figure Technology Solutions, Inc.
+Follow
+
+Share
+Transaction executed with participation from banking and capital markets leaders including Cantor, Moody’s and M&T Bank’s Wilmington Trust
+Opens AAA-rated bonds to eligible digital wallet holders, with the ability to finance them on-chain
+
+NEW YORK, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Figure Technology Solutions, Inc. (“Figure,” Nasdaq: FIGR; OPEN: FGRS), the leading blockchain-native capital marketplace for the origination, funding, sale and trading of tokenized assets, today announced the issuance of the industry’s first AAA-rated bonds natively on-chain, as part of its $261 million FIGRE Trust 2026-HE13 securitization. The on-chain bonds, rated by Moody’s and Morningstar DBRS, settled directly into investors’ digital wallets, bypassing traditional clearing infrastructure.
+
+Until now, every loan in Figure’s ecosystem has originated on blockchain, but the resulting securitization bonds were settled conventionally to accommodate institutional trading desks. That begins to change with HE13, a securitization of home equity lines of credit (HELOCs) originated by the Figure ecosystem. With HE13, investors can choose to hold the AAA-rated senior bonds on-chain or through DTC. It marks the first time loans have gone from origination to securitization on blockchain, serving as a bridge to issuing entire securitizations on-chain in the future.
+
+Wilmington Trust’s Institutional Services division, part of M&T Bank Corporation (NYSE: MTB), served as indenture trustee for the issuance, with Cantor as bookrunner.
+
+“The significance of today’s news is that the whole loan lifecycle can now live on-chain, with loans and bonds alongside one another in a wallet,” said [nombre recortado], Co-Founder and Executive Chairman of Figure and Co-Founder and CEO of NAVRA. “Figure’s ecosystem currently originates more than $2 billion per month in real-world assets. The next step is getting more capital on-chain, and we can do that by making assets easier to hold. That’s what NAVRA is built for, and we’re excited to work with Figure ABS buyers in this watershed transaction.”
+
+“Our ecosystem partners can rely on us to help them go where the capital is and broaden their access to deep liquidity. Now, by extending our shelf’s reach and expanding products like Prime, we’re driving down the cost of capital and giving our partners more ways to fund their loans,” added [nombre recortado], Figure’s Chief Capital Officer.
+
+“We’re proud to have played a role in Figure's landmark on-chain bond issuance, serving as indenture trustee and carrying out the same fiduciary responsibilities we perform across the broader securitization market,” said [nombre recortado], Head of Enterprise Innovation & Digital Assets at M&T Bank. “This is precisely the type of innovation in Capital Markets we foster across a range of transactions – improving execution while broadening the pool of investors. We expect to see many more transactions like this.”
+
+"We've long recognized blockchain's potential to transform financial market infrastructure, and this transaction shows how that technology can be applied to traditional fixed income securities," said [nombre recortado], Head of Structured Products at Cantor. "As lead bookrunner, we're proud to have worked with Figure on this issuance, bringing our expertise across traditional capital markets and digital assets to build investor demand for and connect on-chain securities with institutional investors. We look forward to supporting more transactions as on-chain fixed income continues to develop."
+
+How it works
+
+Figure issued the AAA tranche in two forms: through DTC, the conventional settlement system, and directly onto the purpose-built Provenance Blockchain in Figure Markets digital wallets, or via NAVRA, which provides a self-custodial wallet with an embedded qualified custodian founded by Figure co-founders [nombre recortado] and [nombre recortado]. Holders can move between the two forms, one for one, at their choice. Figure’s on-chain securities venue is expected to begin supporting ABS trading following the issuance. The venue is designed to offer a live, electronic market with 24/7 trading and real-time settlement.1
+
+Holders who keep the bond on-chain can borrow against their holdings on Prime, Figure’s liquidity marketplace. Prime supports several use cases including originators looking for warehouse financing and users more broadly seeking to borrow against their digital assets. Prime, launched in 2025, is the largest on-chain lending marketplace backed by real-world loans, with approximately $600 million2 in lender capital currently available.
+
+A bond can remain outstanding for years, which broadens Prime’s offering with a new, longer-lived form of collateral for lenders to consider. Because the bonds are tokenized, holders can put them to work in DeFi on Prime, for example by using them as collateral to borrow, with attractive borrowing costs, advance rates and reduced friction relative to the traditional repo markets.
+
+________________________________
+
+1 Open includes a variety of services offered by the Figure Group of companies. Included in the services offered by Open is a Figure Markets wallet for self-custody of digital securities and digital assets. Cross-collateralization and portfolio margin capabilities through Open are enabled by Figure’s decentralized lending marketplace, Prime. Brokerage and ATS Trading are offered through Figure’s Alternative Trading System (“Figure ATS”) operated by Figure Securities, Inc., member FINRA/SIPC.
+
+Check the background of this firm on FINRA's BrokerCheck here: https://brokercheck.finra.org/firm/summary/307093
+
+Prime is not associated with Figure Securities, Inc.
+
+The referenced securities are private placements and may not be suitable for all investors. They are speculative, illiquid, and carry principal risk, including the loss of your entire investment. Securities are offered only in certain jurisdictions and may not be registered with the SEC or any state securities regulator; they may not be offered or sold in the United States absent registration or an applicable exemption. This press release is for general reference only and is not an offer to sell or buy securities.
+
+2 Figure Markets, Prime, accessed via the Figure Markets app on December 4, 2026. Lending supply across home equity, Small and Medium Business, Automobile, and Crypto-Backed Loans.
+
+Figure also expands beyond its traditional syndicate of institutional bond buyers by enabling eligible investors to transfer their tokens to other digital wallets, including on Ethereum.
+
+Figure issues bonds backed by home equity lines of credit on a regular basis, with 20 securitizations priced totaling more than $7 billion in 2026, inclusive of HE13.
+
+About Figure
+
+Figure Technology Solutions, Inc. (Nasdaq: FIGR; OPEN: FGRS) is the leading blockchain-native capital marketplace for the origination, funding, sale and trading of tokenized assets. More than 600 partners use its loan origination system and capital marketplace. Collectively, Figure and its partners have originated over $35 billion of loans to date, among other products. The fastest growing components are Figure Connect, its credit marketplace, and Prime (formerly Democratized Prime), Figure’s on-chain lend-borrow marketplace. Figure’s ecosystem also includes DART (Digital Asset Registry Technology) for asset custody and lien perfection, and $YLDS.
+
+Figure is the market leader in real-world asset (RWA) tokenization. The company has received AAA ratings from S&P and Moody’s on multiple loan securitizations, the first of its kind for blockchain finance. For more information, visit https://figure.com or follow Figure on LinkedIn.
+
+About Provenance Blockchain
+Provenance Blockchain is a public, open-source blockchain purpose-built for financial services. The network facilitates the origination, financing, and trading of financial assets with greater efficiency, transparency, and reduced costs. With over $33 billion in real-world assets onboarded as of November 2026, Provenance Blockchain powers a growing ecosystem of financial institutions, fintechs, and developers building the future of finance. The network is governed by the Provenance Blockchain Foundation and secured by a global network of validators. For more information, visit provenance.io or follow @provenancefdn on X.
+
+About NAVRA
+NAVRA is the bridge between traditional finance and blockchain. Its mobile and desktop app gives individuals and institutions a single intuitive interface to curated onchain venues, with access to DeFi yield, new trading markets, an embedded AI agent and keyless self-custody. Institutions have enterprise wallet management with role-based controls, qualified custody, full audit trails and data-integration with administration and accounting. The same platform powers white label offerings for partners as modules or as a standalone app. NAVRA was started by [nombre recortado], co-founder of SoFi and Figure, and is headquartered in Las Vegas. For more information, visit navra.com.
+
+Contact
+press@figure.com
+investors@figure.com 
+
+
+
+
+
+
+
+Press Release Actions
+Print
+Download PDF
+Subscribe via RSS
+Subscribe via ATOM
+Javascript
+Recommended Reading
+December 09, 2026 17:21 ET | Source: Figure Technology Solutions, Inc.
+Figure & Provenance Blockchain Publish Post-Quantum Migration Plan
+
+NEW YORK, Dec. 09, 2026 (GLOBE NEWSWIRE) -- Figure Technology Solutions, Inc. (Nasdaq: FIGR; OPEN: FGRS), the leading blockchain-native capital marketplace for the origination, funding, sale and...
+
+Read More
+November 24, 2026 16:30 ET | Source: Figure Technology Solutions, Inc.
+Figure Technology Solutions to Participate in Upcoming Investor Conferences
+
+NEW YORK, Nov. 24, 2026 (GLOBE NEWSWIRE) -- Figure Technology Solutions, Inc. (Nasdaq: FIGR; OPEN: FGRS), the leading blockchain-native capital marketplace for the origination, funding, sale and...
+
+Read More
+Explore
+December 11, 2026 03:09 ET
+Atomiq Markets Has Launched a Multi-Asset CFD Broker
+December 11, 2026 03:02 ET
+Kalmar and ICTSI join forces to accelerate operational ramp-up at Durban Gateway Terminal with 26 refurbished Kalmar straddle carriers
+December 11, 2026 01:55 ET
+Nuclear Diamond Batteries Outlines Patent-Backed Strategy for Energy Storage and Space-Based AI Infrastructure
+December 10, 2026 20:00 ET
+LiNKHOME 即將在台推出高階智慧電子鎖 MEILE MI-8800
+December 10, 2026 18:39 ET
+Northrop Grumman Marks 75 Years on the New York Stock Exchange
+ 
+Set Your Preferences
+By clicking “Accept All Cookies,” you agree to the storing of cookies on your device. For more information, see our Privacy Policy
+Cookies Settings Reject All Accept All

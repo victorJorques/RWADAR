@@ -1,0 +1,94 @@
+For the complete documentation index, see llms.txt. Markdown versions of documentation pages are available by appending .md to page URLs.
+Skip to content
+Superstate
+Ctrl
+K
+SUPERSTATE
+Welcome to Superstate
+INVESTORS
+Getting started
+Investor portal
+Tokenized funds
+Subscribe
+Redeem
+NAV, income, and yield
+Available Funds
+Invesco USTB
+Bitwise USCC
+Coinbase CUSHY
+Valinor VBDC
+APRIME
+Tokenized equities
+Security
+Smart contracts
+API
+ISSUERS
+Opening Bell
+INTEGRATION PARTNERS
+Onboarding API
+Direct Issuance Program
+Powered by GitBook
+ON THIS PAGE
+Fund information
+Subscribing
+Redeeming
+Tokenizing book-entry shares
+Market days & holidays
+Addresses
+Documents
+Copy
+InvestorsTokenized fundsAvailable Funds
+APRIME
+
+Apollo IG MAPS Fund
+
+New to Superstate? Start with Getting started and the Investor Portal.
+
+The Apollo IG MAPS Fund managed by Superstate (the “Fund”) offers Qualified Purchasers access to Apollo Multi-Asset Prime Securities, a series of Apollo-sponsored financing vehicles that issue rated debt secured by diversified portfolios of credit assets originated and managed across Apollo’s credit platform. The Fund’s investment objective is to seek current income and capital appreciation through investments in structured credit securities, while maintaining sufficient liquidity to process subscriptions and redemptions. The Fund holds a diversified portfolio of rated debt tranches from these vehicles across vintages, the majority of which are investment grade. Ownership in the Fund is represented by APRIME, held either as a token or in book-entry record keeping. Subscriptions and redemptions are facilitated through USD or USDC, with liquidity each market day.
+
+Fund information
+
+APRIME invests substantially all of its assets in AMAPS Notes through a wholly owned Cayman Islands subsidiary. It keeps the rest in a liquidity buffer of cash, money market funds, short-dated U.S. Treasuries, and similar short-duration IG investments. Apollo Capital Management, L.P. is a non-discretionary sub-adviser to Superstate Advisers. Apollo has no investment discretion over the fund.
+
+Income is reflected in the NAV per share rather than paid as distributions. The NAV/S started at $10.00 and is set once per market day as of 3pm ET.
+
+To learn more, see the APRIME fund page and How NAV, income & yield work for shared fund income mechanics.
+
+Subscribing
+
+Investors can view subscription instructions in the Superstate portal. Subscriptions can be sent with a USD wire or USDC (on Ethereum or Solana). APRIME is priced once per market day at 3pm ET: shares are delivered T+1 for orders received before 3pm ET, or T+2 after. The minimum initial investment is $100,000 unless waived by Superstate. Shares are delivered as tokens to an allowlisted address or as book-entry.
+
+See Subscription for the step-by-step.
+
+Redeeming
+
+Investors can view redemption instructions in the Superstate portal. Proceeds are paid as U.S. Dollars to a bank account, USDC to an Ethereum address, or USDC to a Solana address. Proceeds are delivered T+1 for requests received before 3pm ET, or T+2 after.
+
+See Redemption for the step-by-step.
+
+Tokenizing book-entry shares
+
+Investors can convert book-entry APRIME shares into tokens on Ethereum, Solana, or Tempo. Tokenization works the same across all Superstate funds; only the supported networks differ.
+
+See Tokenizing book-entry shares for the step-by-step.
+
+Market days & holidays
+
+See the holiday calendar.
+
+Addresses
+
+Token contracts by chain: see Smart contracts.
+
+Documents
+
+Fund documents and statements are available in the Investor Portal.
+
+For Disclosures and Risk Factors related to the Apollo IG MAPS Fund visit superstate.com/assets/aprime#disclaimers
+
+Previous
+Valinor VBDC
+Next
+Tokenized equities
+
+Last updated 7 days ago

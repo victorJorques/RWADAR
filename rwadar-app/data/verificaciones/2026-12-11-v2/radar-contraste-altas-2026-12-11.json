@@ -1,0 +1,214 @@
+{
+  "fecha": "2026-12-11",
+  "fuentesNuevas": 14,
+  "correctas": 14,
+  "contraste": [
+    {
+      "id": "amina-fondos-monetarios",
+      "url": "https://aminagroup.com/press/amina-brings-tokenised-money-market-funds-from-leading-asset-managers-directly-to-eligible-clients/",
+      "horaUtc": "2026-12-11T09:03:10Z",
+      "copia": "grupos/plataformas/fuentes/amina-fondos-monetarios.txt",
+      "sha256": "0f9d3afeb848f3b6ac054b16a1807e310eb2a1c118591082493cf101aa4a11e0",
+      "comprobaciones": [
+        "Thursday, 10 December, 2026",
+        "tokenised money market funds \\(MMFs\\) from leading global asset managers through AMINA.s platform, including BlackRock, Franklin Templeton, UBS, and Wisdom Tree",
+        "crypto-native companies and eligible professional investors",
+        "pledge tokenised money market fund holdings as collateral for borrowing through AMINA",
+        "plans to expand its tokenised securities shelf",
+        "Zug, Switzerland"
+      ],
+      "ok": true
+    },
+    {
+      "id": "amina-web",
+      "url": "https://aminagroup.com/",
+      "horaUtc": "2026-12-11T09:03:15Z",
+      "copia": "grupos/plataformas/fuentes/amina-web.txt",
+      "sha256": "be40fc681585130f04305fc212e6d19192d64308d68a8204d1ab69d27a4a7af6",
+      "comprobaciones": [
+        "AMINA.s products and services are only licensed in Switzerland\\. They are not registered or approved outside of Switzerland",
+        "AMINA is not authorized to promote its products and services outside Switzerland",
+        "regulated crypto bank"
+      ],
+      "ok": true
+    },
+    {
+      "id": "finma-bancos",
+      "url": "https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/pdf/beh.pdf",
+      "horaUtc": "2026-12-11T09:03:16Z",
+      "copia": "grupos/plataformas/fuentes/finma-bancos.txt",
+      "sha256": "f9eb377badc70747c5f4fb08a1bc26a8cd9f5a86284ce45b6f3b39aa4de17388",
+      "comprobaciones": [
+        "Authorised banks and securities firms",
+        "AMINA Bank AG\\s+Zug\\s+Bank",
+        "11\\.12\\.2026 / 04:30"
+      ],
+      "ok": true
+    },
+    {
+      "id": "allfunds-harmonia",
+      "url": "https://allfunds.com/es/blog/2026/04/12/Allfunds_Harmonia",
+      "horaUtc": "2026-12-11T09:03:12Z",
+      "copia": "grupos/plataformas/fuentes/allfunds-harmonia.txt",
+      "sha256": "516768f14005cad399abf17bb57a7e031e25cb842458429fce62a1b4e75c2750",
+      "comprobaciones": [
+        "4 dic 2026",
+        "admission of 29 funds from 22 leading asset managers to Project Harmonia",
+        "moves toward live institutional distribution",
+        "joint effort by Allfunds Blockchain and Solana Foundation",
+        "A second Project Harmonia admission round is due to open in Q1 2027",
+        "Regulatory Notice: Admission is not an endorsement or investment advice"
+      ],
+      "ok": true
+    },
+    {
+      "id": "allfunds-blockchain",
+      "url": "https://allfunds.com/en/distributors/blockchain",
+      "horaUtc": "2026-12-11T09:03:17Z",
+      "copia": "grupos/plataformas/fuentes/allfunds-blockchain.txt",
+      "sha256": "5e212dd0bed498c6148e3a9df7af198c198c3011a2e2f383da0614dae8e44fef",
+      "comprobaciones": [
+        "A dedicated software company focused on developing solutions for the entire fund industry",
+        "Spain.s first tokenized fund in 2022",
+        "Copyright © 2026 Allfunds Bank, S\\.A\\.U\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "finstreet-web",
+      "url": "https://www.finstreet.ae/",
+      "horaUtc": "2026-12-11T09:03:48Z",
+      "copia": "grupos/plataformas/fuentes/finstreet-web.txt",
+      "sha256": "dac381d08b7bca532f458062cc678ed609f112675a1231f23400dbb54defb06a",
+      "comprobaciones": [
+        "Regulated by FSRA in ADGM",
+        "unique proposition for investors \\(Professional Clients\\)",
+        "All assets are held in secure custody within our own Central Securities Depository",
+        "Finstreet Global Markets Ltd",
+        "Finstreet.s three regulated entities"
+      ],
+      "ok": true
+    },
+    {
+      "id": "adgm-finstreet",
+      "url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/finstreet-capital-limited-220148",
+      "horaUtc": "2026-12-11T09:03:16Z",
+      "copia": "grupos/plataformas/fuentes/adgm-finstreet.txt",
+      "sha256": "ef8797c4c25b8d048587c5dc72fb3fb51f4c54ec53d74db5dec2315bb42c27c0",
+      "comprobaciones": [
+        "Finstreet Capital Limited",
+        "FSP Number220148FSP Date04 September 2024",
+        "StatusActive",
+        "Arranging Deals in Investments",
+        "Arranging CustodyShares04 Sept 2024",
+        "Operating a Private Financing Platform",
+        "Managing a Collective Investment Fund"
+      ],
+      "ok": true
+    },
+    {
+      "id": "securitize-finstreet",
+      "url": "https://www.prnewswire.com/news-releases/securitize-and-finstreet-announce-strategic-partnership-to-expand-access-to-tokenized-capital-markets-302962745.html",
+      "horaUtc": "2026-12-11T09:03:21Z",
+      "copia": "grupos/plataformas/fuentes/securitize-finstreet.txt",
+      "sha256": "b24f1a1bc99f8417b975dc06ad67d5a79291d4823112006bce5a9587e7a7b4e0",
+      "comprobaciones": [
+        "Dec 10, 2026, 09:00 ET",
+        "Securitize has also made a minority equity investment in Finstreet",
+        "Securitize will serve as Finstreet.s preferred tokenization partner",
+        "a multilateral trading facility, a central securities depository and a digital settlement facility",
+        "subject to separate agreements, applicable regulatory approvals, investor eligibility requirements and offering documentation"
+      ],
+      "ok": true
+    },
+    {
+      "id": "justoken-web",
+      "url": "https://www.justoken.com/",
+      "horaUtc": "2026-12-11T09:03:10Z",
+      "copia": "grupos/plataformas/fuentes/justoken-web.txt",
+      "sha256": "82b13ea7dabf0e14d1aa3cbd04acc3737d5a35a629b95f920ac51909e7efe6b8",
+      "comprobaciones": [
+        "Justoken transforms commodities, energy, and natural resources into financial digital assets",
+        "\\$2\\.84B\\+",
+        "Ranked by RWA\\.xyz",
+        "Digital Credit Guarantees for Banks and Financial institutions",
+        "Building on the legacy of Agrotoken",
+        "Latin America",
+        "© 2026 Justoken By Universal Demeter Limited"
+      ],
+      "ok": true
+    },
+    {
+      "id": "justoken-ypf-xrpl",
+      "url": "https://www.justoken.com/press-releases/ypf-luz-and-justoken-announce-one-of-the-worlds-largest-tokenized-energy-asset-projects-on-the-xrp-ledger",
+      "horaUtc": "2026-12-11T09:05:33Z",
+      "copia": "grupos/plataformas/fuentes/justoken-ypf-xrpl.txt",
+      "sha256": "970a55ca00e9a36c258015c2859676f9b2bb97567cf3cbd38293e2af2f81f67a",
+      "comprobaciones": [
+        "March 2026",
+        "Developed by Justoken for YPF Luz on the XRP Ledger \\(XRPL\\)",
+        "companies and large energy consumers can contract, manage, and monitor their energy entirely digitally",
+        "YPF Luz \\(YPF Energía Eléctrica S\\.A\\.\\) is a leading Argentine power generation company",
+        "Justoken is a global company specialized in technology infrastructure for RWA tokenization"
+      ],
+      "ok": true
+    },
+    {
+      "id": "oceanpoint-web",
+      "url": "https://oceanpoint.fi/",
+      "horaUtc": "2026-12-11T09:03:20Z",
+      "copia": "grupos/plataformas/fuentes/oceanpoint-web.txt",
+      "sha256": "4c29245f8c3709284861ee4e1689ed0b4c554fb621df365d27d5e2efe6c41ad8",
+      "comprobaciones": [
+        "built by the core team of Blocksquare",
+        "Purchase property tokens with crypto",
+        "Oceanpoint.s own token, planned and not yet issued",
+        "Oceanpoint licenses this infrastructure from Blocksquare, a separate company",
+        "starting from any amount"
+      ],
+      "ok": true
+    },
+    {
+      "id": "oceanpoint-trade",
+      "url": "https://oceanpoint.fi/trade",
+      "horaUtc": "2026-12-11T09:03:25Z",
+      "copia": "grupos/plataformas/fuentes/oceanpoint-trade.txt",
+      "sha256": "8518dc7ac6a1a3ccb21283762d26e4456a1ecfee57ec63ffd7cec47dcf0bde98",
+      "comprobaciones": [
+        "3 properties trading on Oceanpoint",
+        "Co-living student house with 24 rooms in Ljubljana, Slovenia",
+        "Holding BSPTs makes you eligible for rental income distributions from the property",
+        "KYC-gated, on Ethereum mainnet",
+        "Sell your BSPTs on the KYC-gated Oceanpoint marketplace; a standing buyer is coming with POINT"
+      ],
+      "ok": true
+    },
+    {
+      "id": "oceanpoint-about",
+      "url": "https://oceanpoint.fi/about",
+      "horaUtc": "2026-12-11T09:05:20Z",
+      "copia": "grupos/plataformas/fuentes/oceanpoint-about.txt",
+      "sha256": "9c8dbb6d2313383de3ab8324b40a025239a4a8de5982def4db3192d863963d2d",
+      "comprobaciones": [
+        "Oceanpoint is a Luxembourg company, registered as Blocksquare S\\.à r\\.l\\. and being renamed Oceanpoint S\\.à r\\.l\\.",
+        "Blocksquare d\\.o\\.o\\. \\(Ljubljana, Slovenia\\): a separate, related company that develops the tokenization infrastructure and licenses it to Oceanpoint",
+        "Oceanpoint and Blocksquare share founders, so they are related parties"
+      ],
+      "ok": true
+    },
+    {
+      "id": "oceanpoint-terminos",
+      "url": "https://oceanpoint.fi/terms",
+      "horaUtc": "2026-12-11T09:05:24Z",
+      "copia": "grupos/plataformas/fuentes/oceanpoint-terminos.txt",
+      "sha256": "9064eb935bfa723d0088ed1e58fa528e3113819ae1a0bf19d3df60d54ffe24e1",
+      "comprobaciones": [
+        "Last modified: February 16, 2022",
+        "The Interface is a purely non-custodial application",
+        "you represent that you are at least the age of majority in your jurisdiction"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 289 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-11.json (comprobar-radar.mjs y cambios-radar.json)."
+}

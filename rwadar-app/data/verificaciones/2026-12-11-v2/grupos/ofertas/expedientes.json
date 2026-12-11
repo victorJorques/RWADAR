@@ -1,0 +1,1005 @@
+{
+ "ciclo": "2026-12-11",
+ "grupo": "ofertas",
+ "investigadoEl": "2026-12-11",
+ "lecturas": "fuentes/lecturas-ofertas.json",
+ "nota": "Cada hecho lleva la URL leída hoy, un literal que está tal cual en la copia guardada (los saltos de línea y los tabuladores son los de la copia), la hora UTC de la lectura, el archivo y su SHA-256. Las copias no llevan nombres de personas; cuando la copia es un recorte, la huella de la lectura original está en «sha256Lectura» del archivo de lecturas. Las lecturas con «http»: 403 son bloqueos: se guardan como prueba y no se eludieron.",
+ "expedientes": [
+  {
+   "punto": 1,
+   "slug": "liqi-creditos-empresas",
+   "decision": "mantener",
+   "cambios": [],
+   "resultado": "No se pudo leer: no se toca y no se re-fecha. El catálogo de Liqi (tokens.liqi.com.br/tokens) y las seis fichas que cita el documento dieron hoy HTTP 403 con la pantalla de verificación de seguridad de Cloudflare, igual que el 02/12, el 04/12 y el 09/12. No se eludió. La web corporativa (www.liqi.com.br) sí se lee, pero no trae la lista de emisiones: solo remite a tokens.liqi.com.br. Sin lectura propia de hoy no se puede cambiar ni un dato de la ficha: ni el número de emisiones, ni los tipos, ni los vencimientos, ni lo que queda por captar.",
+   "opcional": "La ficha sigue con fecha del 26/11 y caduca sola el 16/12 (26/11 + 20 días). Decisión para el coordinador: (a) dejarla hasta el 16/12, como manda el encargo; o (b) retirarla ya. A favor de (b): llevamos 15 días sin poder comprobarla y el documento de la dirección (pista, no verificada por nosotros) dice que de los siete tramos que nombra la ficha solo PEDUUNQ09 sigue en captación; PSALES01UNQ06, MTGINCUNQ17, SCUNQ20, CLFIXUNQ17 y STBROUNQ13 figurarían como financiados y MOV2UNQ13 ya no aparece (ahora sería MOV2UNQ14). Si se retira, no hace falta ningún dato nuevo. Lo que no se puede hacer es reescribirla con las cifras del documento.",
+   "pistaDelDocumentoSinVerificar": {
+    "aviso": "Esto es lo que dice el documento maestro (bloque V2). No lo hemos leído en la fuente: no se publica.",
+    "enCaptacion": [
+     "MOV2UNQ14 (Movens 02, 20,98 %, vence 17/06/2027)",
+     "CLFIXUNQ18 (Clubtech 01, 20,98 %, 10/07/2027)",
+     "SCUNQ21 (Smart Compass 01, 20,98 %, 20/04/2027)",
+     "RECON1SR01 (Reconluz 01, 19,33 %, 15/12/2027)",
+     "MTGINCUNQ18 (Lebasq Invest, 20,98 %, 21/05/2027)",
+     "PEDUUNQ09 (Principia, 20,98 %, 04/12/2027)"
+    ],
+    "financiadas": [
+     "PSALES01UNQ06",
+     "MTGINCUNQ17",
+     "SCUNQ20",
+     "CLFIXUNQ17",
+     "STBROUNQ13",
+     "MTGINCUNQ16"
+    ]
+   },
+   "siSeLeyera": "Textos de la ficha que habría que reescribir el día que se deje leer (castellano e inglés): título («Liqi: 7 emisiones de crédito a empresas brasileñas en captación (20,98 % anual en reales)»), resumen («Siete emisiones tokenizadas…»), el literal de la rentabilidad («…para los 7 tramos en captación…»), la métrica «Tramos en captación», la descripción y la referencia «Tramos en captación» de la ficha completa. El tipo, siempre «anunciado por el emisor»; «CVM 88», como régimen que declara la plataforma, no como aprobación; acceso desde España, «sin confirmar» (la nota de disponibilidad publicada ya lo dice así y no cambia).",
+   "hechos": [
+    {
+     "url": "https://tokens.liqi.com.br/tokens",
+     "literal": "Verificación de seguridad en curso",
+     "horaUtc": "2026-12-11T09:01:39Z",
+     "archivo": "fuentes/liqi-catalogo-hoy.txt",
+     "sha256": "ac80d770d53ebe095eedf1ec1188414d4b91f2da1f641e38604f232ee0b4da64",
+     "http": 403,
+     "nota": "HTTP 403 con la pantalla de verificación de Cloudflare; no se elude."
+    },
+    {
+     "url": "https://tokens.liqi.com.br/tokens",
+     "literal": "Verificación de seguridad en curso",
+     "horaUtc": "2026-12-11T09:03:02Z",
+     "archivo": "fuentes/liqi-catalogo-1211.txt",
+     "sha256": "1490ad94548b1e096e23f8478b6b4585fb066c91a861bd3da257ce6eb8fda258",
+     "http": 403,
+     "nota": "HTTP 403 con la pantalla de verificación de Cloudflare; no se elude."
+    },
+    {
+     "url": "https://tokens.liqi.com.br/tokens/MOV2?tranche=MOV2UNQ14",
+     "literal": "Verificación de seguridad en curso",
+     "horaUtc": "2026-12-11T09:03:07Z",
+     "archivo": "fuentes/liqi-mov2unq14-1211.txt",
+     "sha256": "4eed497d03b61d22e1790f37891427c7bb4d132bcf3d765c805bab85ae0221d7",
+     "http": 403,
+     "nota": "HTTP 403 con la pantalla de verificación de Cloudflare; no se elude."
+    },
+    {
+     "url": "https://tokens.liqi.com.br/tokens/CLFIX?tranche=CLFIXUNQ18",
+     "literal": "Verificación de seguridad en curso",
+     "horaUtc": "2026-12-11T09:03:11Z",
+     "archivo": "fuentes/liqi-clfixunq18-1211.txt",
+     "sha256": "1096b5d64cb40632c29069b8a23c7f9c42355739c33b19432b951e4abb1ae777",
+     "http": 403,
+     "nota": "HTTP 403 con la pantalla de verificación de Cloudflare; no se elude."
+    },
+    {
+     "url": "https://tokens.liqi.com.br/tokens/SC?tranche=SCUNQ21",
+     "literal": "Verificación de seguridad en curso",
+     "horaUtc": "2026-12-11T09:03:16Z",
+     "archivo": "fuentes/liqi-scunq21-1211.txt",
+     "sha256": "0080464d42775a794199367a3eba844455e84854c707c72ffeebaec8067d31bb",
+     "http": 403,
+     "nota": "HTTP 403 con la pantalla de verificación de Cloudflare; no se elude."
+    },
+    {
+     "url": "https://tokens.liqi.com.br/tokens/RECON1?tranche=RECON1SR01",
+     "literal": "Verificación de seguridad en curso",
+     "horaUtc": "2026-12-11T09:03:20Z",
+     "archivo": "fuentes/liqi-recon1sr01-1211.txt",
+     "sha256": "62647586dfc3b088dbc209897551dbb69e90f0f5cff6dbbf9cea5eb4a23491e7",
+     "http": 403,
+     "nota": "HTTP 403 con la pantalla de verificación de Cloudflare; no se elude."
+    },
+    {
+     "url": "https://tokens.liqi.com.br/tokens/MTGINC?tranche=MTGINCUNQ18",
+     "literal": "Verificación de seguridad en curso",
+     "horaUtc": "2026-12-11T09:03:24Z",
+     "archivo": "fuentes/liqi-mtgincunq18-1211.txt",
+     "sha256": "c58bcbfa452672a88770ade8c7fad373c18b96610f0a6242d35c0188a8f90262",
+     "http": 403,
+     "nota": "HTTP 403 con la pantalla de verificación de Cloudflare; no se elude."
+    },
+    {
+     "url": "https://tokens.liqi.com.br/tokens/PEDU?tranche=PEDUUNQ09",
+     "literal": "Verificación de seguridad en curso",
+     "horaUtc": "2026-12-11T09:03:29Z",
+     "archivo": "fuentes/liqi-peduunq09-1211.txt",
+     "sha256": "184ed389d79c1001ba523a8254ad9b621cc1a67198a3bd7a7a3684434f23018a",
+     "http": 403,
+     "nota": "HTTP 403 con la pantalla de verificación de Cloudflare; no se elude."
+    },
+    {
+     "url": "https://www.liqi.com.br/",
+     "literal": "Investimentos em tokens agora ficam em tokens.liqi.com.br",
+     "horaUtc": "2026-12-11T09:03:34Z",
+     "archivo": "fuentes/liqi-corporativa-1211.txt",
+     "sha256": "a23d4a1f951afac038299ad2e79f471f04c03989db6f0429c9cc19c16ce522b6",
+     "nota": "La web corporativa se lee, pero remite al dominio bloqueado y no lista las emisiones."
+    }
+   ],
+   "bloqueos": [
+    "tokens.liqi.com.br: catálogo (dos lecturas, 09:01 y 09:03 UTC) y las seis fichas de tramo (MOV2UNQ14, CLFIXUNQ18, SCUNQ21, RECON1SR01, MTGINCUNQ18, PEDUUNQ09), todas HTTP 403 con desafío de Cloudflare. No conocemos otra fuente primaria que publique la lista de emisiones, y no se buscó en copias de terceros."
+   ]
+  },
+  {
+   "punto": 2,
+   "slug": "raiz-milaires-devoto",
+   "decision": "mantener",
+   "cambios": [],
+   "resultado": "Se re-fecha sin cambios. La ficha de MilAires, la lista de proyectos, el marco legal y las preguntas frecuentes de Raíz dicen hoy, palabra por palabra, lo mismo que las copias del 02/12 (comparadas las cuatro: ninguna diferencia). Sigue «Disponible» y en «Disponibles para invertir»; 7,8 % de retorno anual estimado; desde 50 USD; renta mensual en USD; finalización en diciembre de 2028; máximo del 15 % por inversor; salida anticipada con un 2 % (bonificado al vencimiento); piso de 3 ambientes de 118,68 m² de Grupo ECIPSA. Vértice Riverside, Forenza Residences y Pool House siguen «Sold Out», como ya decía la ficha («los otros tres, agotados»). El descargo sigue excluyendo a ciudadanos y residentes de EE. UU. y Canadá y no hay lista de países admitidos: España, sin confirmar. Todo coincide con el documento de la dirección.",
+   "refechar": {
+    "verificadaEl": "2026-12-11",
+    "vigenciaDias": 15,
+    "documentacion.revisadaEl": "2026-12-11",
+    "referencias.fechaConsulta": "2026-12-11",
+    "disponibilidad.verificadaEl": "2026-12-11",
+    "disponibilidad.fuentes[].consultadaEl": "2026-12-11",
+    "etiquetaEstado": {
+     "antes": "Estado de la oferta · 02/12/2026",
+     "ahora": "Estado de la oferta · 11/12/2026",
+     "fechaDato": "2026-12-11"
+    },
+    "avisos[].verificadaEl": "2026-12-11"
+   },
+   "opcional": "Tres detalles que ya estaban en la web el 02/12 (el marco legal de Raíz, apartado «Estructura legal de cada proyecto») y que la ficha no recoge. No hace falta ninguno para re-fechar; los dejo por si el coordinador quiere afinar. 1) El vehículo tiene nombre: «Fideicomiso NAASE (Argentina) + Q-Hausse LP (Ontario, Canadá)», con LASDEV Fiduciaria S.A. como fiduciario; la ficha publicada dice en «Emisor»: «El vehículo legal propio del inmueble (la ficha no da su nombre)», que es cierto de la ficha del proyecto pero no del marco legal. 2) El marco legal da «Entrega 31/12/2028», que aclara el aviso «La ficha da diciembre de 2028 como «finalización» sin explicar si es la obra o el final de la inversión»: sería la entrega de la unidad. 3) El marco legal llama al 7,8 % «Renta garantizada» (TEA 7,8 %, TNA 7,3 %), mientras la ficha del proyecto dice «retorno anual estimado» y el descargo dice que no se garantiza ningún rendimiento. Nuestra ficha hace bien en decir «estima» y «sin garantía»: no se copia lo de «garantizada». Siguen sin poder leerse sin cuenta el contrato de suscripción y cuánto queda por colocar.",
+   "hechos": [
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Disponible\nResidencial · Renta",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225",
+     "nota": "Estado de la ficha."
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "7,8%\n\nretorno anual estimado",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Dic 2028\n\nfinalización",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Tipo\nResidencial · 3 ambientes",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Superficie construida\n118,68 m²",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Renta\nMensual en USD",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Liquidez\n48 hs",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225",
+     "nota": "Publicidad de Raíz; la ficha ya lo matiza en un aviso y no lo da por seguro."
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Desarrollo: Grupo ECIPSA (+48 años de trayectoria)",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Inversión mínima\nUSD 50",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Máximo por inversor\n15% de cada propiedad",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Salida anticipada\n2% (bonificado al vencimiento)",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "dirige exclusivamente a ciudadanos y/o residentes no estadounidenses y no canadienses.",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Actualmente no existe un mercado público para ningún token emitido por Raiz Finance",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos/milaires",
+     "literal": "Ni Raiz Finance ni ninguna entidad relacionada garantiza rendimiento, resultado o recupero de capital alguno.",
+     "horaUtc": "2026-12-11T09:03:39Z",
+     "archivo": "fuentes/raiz-milaires-1211.txt",
+     "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225"
+    },
+    {
+     "url": "https://raiz.finance/proyectos",
+     "literal": "Disponibles para invertir\n\nProyectos abiertos a nuevos inversores.\n\nDisponible\nMilAires",
+     "horaUtc": "2026-12-11T09:03:43Z",
+     "archivo": "fuentes/raiz-proyectos-1211.txt",
+     "sha256": "be279cbeb1a58552428c8f0fd8755da2245e0437d87cf04d7f8742dd6f6a4620"
+    },
+    {
+     "url": "https://raiz.finance/proyectos",
+     "literal": "Sold Out\nVértice Riverside",
+     "horaUtc": "2026-12-11T09:03:43Z",
+     "archivo": "fuentes/raiz-proyectos-1211.txt",
+     "sha256": "be279cbeb1a58552428c8f0fd8755da2245e0437d87cf04d7f8742dd6f6a4620"
+    },
+    {
+     "url": "https://raiz.finance/proyectos",
+     "literal": "Sold Out\nForenza Residences",
+     "horaUtc": "2026-12-11T09:03:43Z",
+     "archivo": "fuentes/raiz-proyectos-1211.txt",
+     "sha256": "be279cbeb1a58552428c8f0fd8755da2245e0437d87cf04d7f8742dd6f6a4620"
+    },
+    {
+     "url": "https://raiz.finance/proyectos",
+     "literal": "Sold Out\nPool House",
+     "horaUtc": "2026-12-11T09:03:43Z",
+     "archivo": "fuentes/raiz-proyectos-1211.txt",
+     "sha256": "be279cbeb1a58552428c8f0fd8755da2245e0437d87cf04d7f8742dd6f6a4620"
+    },
+    {
+     "url": "https://raiz.finance/marco-legal",
+     "literal": "Entidad local para inversores argentinos.",
+     "horaUtc": "2026-12-11T09:03:47Z",
+     "archivo": "fuentes/raiz-marco-legal-1211.txt",
+     "sha256": "3cd4d1416bc8d1c6843f1ef77525b1ed4bdae076a7644d1ec7cbc1b07b992708"
+    },
+    {
+     "url": "https://raiz.finance/marco-legal",
+     "literal": "Los \"tokens\" que representan tu fracción se emiten on-chain sobre la red Polygon",
+     "horaUtc": "2026-12-11T09:03:47Z",
+     "archivo": "fuentes/raiz-marco-legal-1211.txt",
+     "sha256": "3cd4d1416bc8d1c6843f1ef77525b1ed4bdae076a7644d1ec7cbc1b07b992708"
+    },
+    {
+     "url": "https://raiz.finance/marco-legal",
+     "literal": "Manteca.dev (Sixalime S.A.S., CUIT 30716788543), el Proveedor de Servicios de Activos Virtuales (PSAV) y sujeto obligado registrado en la CNV",
+     "horaUtc": "2026-12-11T09:03:47Z",
+     "archivo": "fuentes/raiz-marco-legal-1211.txt",
+     "sha256": "3cd4d1416bc8d1c6843f1ef77525b1ed4bdae076a7644d1ec7cbc1b07b992708"
+    },
+    {
+     "url": "https://raiz.finance/marco-legal",
+     "literal": "Estructura\nFideicomiso NAASE (Argentina) + Q-Hausse LP (Ontario, Canadá)\nFiduciario\nLASDEV Fiduciaria S.A.",
+     "horaUtc": "2026-12-11T09:03:47Z",
+     "archivo": "fuentes/raiz-marco-legal-1211.txt",
+     "sha256": "3cd4d1416bc8d1c6843f1ef77525b1ed4bdae076a7644d1ec7cbc1b07b992708",
+     "nota": "Para el punto opcional 1."
+    },
+    {
+     "url": "https://raiz.finance/marco-legal",
+     "literal": "Entrega\n31/12/2028",
+     "horaUtc": "2026-12-11T09:03:47Z",
+     "archivo": "fuentes/raiz-marco-legal-1211.txt",
+     "sha256": "3cd4d1416bc8d1c6843f1ef77525b1ed4bdae076a7644d1ec7cbc1b07b992708",
+     "nota": "Para el punto opcional 2."
+    },
+    {
+     "url": "https://raiz.finance/marco-legal",
+     "literal": "Renta garantizada\nTEA 7,8% anual (TNA 7,3%)",
+     "horaUtc": "2026-12-11T09:03:47Z",
+     "archivo": "fuentes/raiz-marco-legal-1211.txt",
+     "sha256": "3cd4d1416bc8d1c6843f1ef77525b1ed4bdae076a7644d1ec7cbc1b07b992708",
+     "nota": "Para el punto opcional 3: no se copia."
+    },
+    {
+     "url": "https://raiz.finance/faqs",
+     "literal": "Comprás \"tokens\" (fracciones digitales de un inmueble) desde USD 50",
+     "horaUtc": "2026-12-11T09:03:52Z",
+     "archivo": "fuentes/raiz-faqs-1211.txt",
+     "sha256": "14ee2cac4b3a5851a54c6e4a10741f918023d982f01c71fb2bb1c86cf23398d4"
+    }
+   ],
+   "comparacion": "diff de las cuatro copias de hoy con las del 02/12 (rwadar-app/data/verificaciones/2026-12-02-v2/fuentes/raiz-ficha-milaires.txt, raiz-lista-proyectos.txt, raiz-marco-legal-hoy.txt y raiz-preguntas.txt): sin diferencias.",
+   "bloqueos": []
+  },
+  {
+   "punto": 3,
+   "slug": "nomura-landport-tokai-obu-yokohama-sugita",
+   "decision": "mantener",
+   "cambios": [],
+   "resultado": "Sigue igual: solicitudes del 07/12 al 18/12/2026, pago el 22/12, entrega el 23/12, 29.081 unidades (29.081 millones de yenes), LTV 59,1 %, 4,00 % previsto en los dos primeros periodos, unos 7 años, y sigue en «販売中商品» (a la venta) en la lista de Nomura. Una sola diferencia con la copia de ayer: donde ayer había el botón «お申し込みはこちらから» (solicítalo aquí) hoy pone «購入をご希望の際は、担当の支店へご連絡ください» (si quieres comprar, llama a tu sucursal), con el enlace a las sucursales. Es decir, hoy la página manda a pedirlo en la sucursal en lugar de por la web. El plazo no cambia y ningún texto visible de la ficha habla del botón.",
+   "opcional": "Solo si se re-fecha: en la referencia «Estado de la oferta», el alcance publicado dice «Web del producto: a la venta (販売中商品), con el botón de solicitud y el plazo (申込期間).» (inglés: «Product website: on sale (販売中商品), with the application button and the period (申込期間).»). Hoy sería más exacto «Web del producto: a la venta (販売中商品) y con el plazo (申込期間); para comprar, la página remite a la sucursal de Nomura.» (inglés: «Product website: on sale (販売中商品) and with the period (申込期間); to buy, the page refers you to your Nomura branch.»). Re-fechar: verificadaEl 2026-12-11, vigenciaDias 7 y cierre 2026-12-18. Si no se re-fecha, la ficha caduca sola el 18/12 (07/12 + 11 días), que es su cierre.",
+   "hechos": [
+    {
+     "url": "https://www.nomura.co.jp/sto/list/",
+     "literal": "販売中商品",
+     "horaUtc": "2026-12-11T09:04:05Z",
+     "archivo": "fuentes/nomura-sto-list-1211.txt",
+     "sha256": "5affe45ec3d4d398822be8b20e86c0de8c343eadb2e842c63063986c86b672ac",
+     "nota": "La lista de productos a la venta sigue enseñándolo; la copia es idéntica a la de ayer (mismo SHA-256)."
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/list/",
+     "literal": "募集期間\t2026年12月7日（月）～12月18日 （金）",
+     "horaUtc": "2026-12-11T09:04:05Z",
+     "archivo": "fuentes/nomura-sto-list-1211.txt",
+     "sha256": "5affe45ec3d4d398822be8b20e86c0de8c343eadb2e842c63063986c86b672ac"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/index.html",
+     "literal": "申込期間\t2026年12月7日（月）～12月18日（金）",
+     "horaUtc": "2026-12-11T09:04:00Z",
+     "archivo": "fuentes/nomura-st12-1211.txt",
+     "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/index.html",
+     "literal": "払込期日\t2026年12月22日（火）",
+     "horaUtc": "2026-12-11T09:04:00Z",
+     "archivo": "fuentes/nomura-st12-1211.txt",
+     "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/index.html",
+     "literal": "受渡期日\t2026年12月23日（水）",
+     "horaUtc": "2026-12-11T09:04:00Z",
+     "archivo": "fuentes/nomura-st12-1211.txt",
+     "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/index.html",
+     "literal": "発行価格の総額\t290.81億円",
+     "horaUtc": "2026-12-11T09:04:00Z",
+     "archivo": "fuentes/nomura-st12-1211.txt",
+     "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/index.html",
+     "literal": "発行口数\t29,081口",
+     "horaUtc": "2026-12-11T09:04:00Z",
+     "archivo": "fuentes/nomura-st12-1211.txt",
+     "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/index.html",
+     "literal": "総資産LTV （注2）\t59.1%",
+     "horaUtc": "2026-12-11T09:04:00Z",
+     "archivo": "fuentes/nomura-st12-1211.txt",
+     "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/index.html",
+     "literal": "第1期（2027年6月期）：4.00%",
+     "horaUtc": "2026-12-11T09:04:00Z",
+     "archivo": "fuentes/nomura-st12-1211.txt",
+     "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/index.html",
+     "literal": "第2期（2027年12月期）：4.00%",
+     "horaUtc": "2026-12-11T09:04:00Z",
+     "archivo": "fuentes/nomura-st12-1211.txt",
+     "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/index.html",
+     "literal": "野村證券以外との売買及び口座移管は不可",
+     "horaUtc": "2026-12-11T09:04:00Z",
+     "archivo": "fuentes/nomura-st12-1211.txt",
+     "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36"
+    },
+    {
+     "url": "https://www.nomura.co.jp/sto/st12/index.html",
+     "literal": "購入をご希望の際は、担当の支店へご連絡ください\n各支店連絡先",
+     "horaUtc": "2026-12-11T09:04:00Z",
+     "archivo": "fuentes/nomura-st12-1211.txt",
+     "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36",
+     "nota": "Lo único que cambia respecto a la copia de ayer (2026-12-10-v2/grupos/ofertas/fuentes/nomura-st12.txt), que en ese sitio decía «お申し込みはこちらから»."
+    }
+   ],
+   "bloqueos": []
+  },
+  {
+   "punto": 4,
+   "slug": "superstate-aprime",
+   "decision": "actualizar",
+   "cambios": [
+    {
+     "campo": "metricas[Patrimonio].valor",
+     "antes": "104.040.202 USD (08/12/2026)",
+     "ahora": "110.279.016 USD (09/12/2026)",
+     "ahoraEn": "110,279,016 USD (09/12/2026)"
+    },
+    {
+     "campo": "documentacion.referencias[Patrimonio y valor].valor",
+     "antes": "104.040.202 USD de patrimonio y 10,015859 USD por participación a 08/12/2026",
+     "ahora": "110.279.016 USD de patrimonio y 10,017630 USD por participación a 09/12/2026",
+     "ahoraEn": "110,279,016 USD in net assets and 10.017630 USD per unit as of 09/12/2026",
+     "fechaDato": "2026-12-09",
+     "fechaConsulta": "2026-12-11"
+    },
+    {
+     "campo": "documentacion.referencias[Patrimonio y valor].alcance",
+     "antes": "Ficha de APRIME en Superstate, datos a 08/12/2026; el valor por participación empezó en 10,00 USD.",
+     "ahora": "Ficha de APRIME en Superstate, datos a 09/12/2026; el valor por participación empezó en 10,00 USD.",
+     "antesEn": "APRIME page on Superstate, data as of 08/12/2026; the value per unit started at 10.00 USD.",
+     "ahoraEn": "APRIME page on Superstate, data as of 09/12/2026; the value per unit started at 10.00 USD."
+    },
+    {
+     "campo": "documentacion.descripcion (última frase)",
+     "antes": "A 08/12/2026, Superstate da un patrimonio de 104.040.202 USD y un valor de 10,015859 USD por participación; todavía no publica rentabilidad a 30 días.",
+     "ahora": "A 09/12/2026, Superstate da un patrimonio de 110.279.016 USD y un valor de 10,017630 USD por participación; todavía no publica rentabilidad a 30 días.",
+     "antesEn": "As of 08/12/2026, Superstate reports net assets of 104,040,202 USD and a value of 10.015859 USD per unit; it does not yet publish a 30-day yield.",
+     "ahoraEn": "As of 09/12/2026, Superstate reports net assets of 110,279,016 USD and a value of 10.017630 USD per unit; it does not yet publish a 30-day yield."
+    }
+   ],
+   "resultado": "Sigue diciendo lo publicado. Lo único que se mueve es la cifra diaria: la ficha de Superstate da hoy datos al 09/12/2026 (110.279.016 USD de patrimonio y 10,017630 USD por participación) en lugar de los del 08/12 (104.040.202 y 10,015859). Todo lo demás es igual que ayer: mínimo de 100.000 USD, solo «qualified purchasers» de los países admitidos (España sigue en la lista de 29), corte diario a las 15:00 de Nueva York, comisión de gestión del 0,15 %, rentabilidad a 30 días en blanco, las mismas redes y el mismo aviso sobre Apollo. La hoja del fondo (PDF) es idéntica a la de ayer y la documentación solo cambia el «Last updated 7 days ago».",
+   "opcional": "La cifra publicada lleva su fecha (08/12), así que no es falsa si se deja: el cambio es de puesta al día, no una corrección. Si se aplica, van los cuatro textos juntos (la misma cifra sale en la tarjeta, en la referencia y en la descripción). Convendría que el vigía siguiera este patrimonio, porque cambia cada día hábil.",
+   "hechos": [
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "ASSETS UNDER MANAGEMENT\n\n$110,279,016",
+     "horaUtc": "2026-12-11T09:04:10Z",
+     "archivo": "fuentes/superstate-aprime-ficha-1211.txt",
+     "sha256": "9654ec3d6f23b0b78bfd507b319a5539584d1a671669bb2efbb4bf102e8be82d"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "NAV PER SHARE\n\n$10.017630",
+     "horaUtc": "2026-12-11T09:04:10Z",
+     "archivo": "fuentes/superstate-aprime-ficha-1211.txt",
+     "sha256": "9654ec3d6f23b0b78bfd507b319a5539584d1a671669bb2efbb4bf102e8be82d"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "AS OF DEC 9, 2026",
+     "horaUtc": "2026-12-11T09:04:10Z",
+     "archivo": "fuentes/superstate-aprime-ficha-1211.txt",
+     "sha256": "9654ec3d6f23b0b78bfd507b319a5539584d1a671669bb2efbb4bf102e8be82d"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "30-DAY YIELD\n\n-",
+     "horaUtc": "2026-12-11T09:04:10Z",
+     "archivo": "fuentes/superstate-aprime-ficha-1211.txt",
+     "sha256": "9654ec3d6f23b0b78bfd507b319a5539584d1a671669bb2efbb4bf102e8be82d",
+     "nota": "Sigue sin publicar rentabilidad a 30 días."
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "MANAGEMENT FEE⁠2\n\n0.15%",
+     "horaUtc": "2026-12-11T09:04:10Z",
+     "archivo": "fuentes/superstate-aprime-ficha-1211.txt",
+     "sha256": "9654ec3d6f23b0b78bfd507b319a5539584d1a671669bb2efbb4bf102e8be82d"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "Qualified purchasers in supported jurisdictions",
+     "horaUtc": "2026-12-11T09:04:10Z",
+     "archivo": "fuentes/superstate-aprime-ficha-1211.txt",
+     "sha256": "9654ec3d6f23b0b78bfd507b319a5539584d1a671669bb2efbb4bf102e8be82d"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "$100,000",
+     "horaUtc": "2026-12-11T09:04:10Z",
+     "archivo": "fuentes/superstate-aprime-ficha-1211.txt",
+     "sha256": "9654ec3d6f23b0b78bfd507b319a5539584d1a671669bb2efbb4bf102e8be82d"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "Daily, 3pm ET cutoff",
+     "horaUtc": "2026-12-11T09:04:10Z",
+     "archivo": "fuentes/superstate-aprime-ficha-1211.txt",
+     "sha256": "9654ec3d6f23b0b78bfd507b319a5539584d1a671669bb2efbb4bf102e8be82d"
+    },
+    {
+     "url": "https://superstate.com/assets/aprime",
+     "literal": "Apollo does not market, recommend, endorse or solicit investments in APRIME",
+     "horaUtc": "2026-12-11T09:04:10Z",
+     "archivo": "fuentes/superstate-aprime-ficha-1211.txt",
+     "sha256": "9654ec3d6f23b0b78bfd507b319a5539584d1a671669bb2efbb4bf102e8be82d"
+    },
+    {
+     "url": "https://docs.superstate.com/investors/getting-started",
+     "literal": "United States, Australia, Bermuda, Bahamas, British Virgin Islands, Canada, Cayman Islands, Cyprus, France, Georgia, Germany, Gibraltar, Hong Kong, Italy, Ireland, Jersey, Luxembourg, Marshall Islands, Mexico, Panama, Poland, Seychelles, Singapore, Spain, Saint Kitts and Nevis, South Korea, Switzerland, United Arab Emirates, and United Kingdom.",
+     "horaUtc": "2026-12-11T09:04:20Z",
+     "archivo": "fuentes/superstate-getting-started-1211.txt",
+     "sha256": "7be8168aaef16c1766616dc6e1eef1439428183f99be8c907a3df376addfb96e",
+     "nota": "La misma lista de 29 países que ayer, con España."
+    },
+    {
+     "url": "https://docs.superstate.com/investors/getting-started",
+     "literal": "Only available to Qualified Purchasers in supported countries with at least $5m in investable assets for individuals, or $25m for institutions.",
+     "horaUtc": "2026-12-11T09:04:20Z",
+     "archivo": "fuentes/superstate-getting-started-1211.txt",
+     "sha256": "7be8168aaef16c1766616dc6e1eef1439428183f99be8c907a3df376addfb96e"
+    },
+    {
+     "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+     "literal": "The minimum initial investment is $100,000 unless waived by Superstate",
+     "horaUtc": "2026-12-11T09:04:15Z",
+     "archivo": "fuentes/superstate-doc-aprime-1211.txt",
+     "sha256": "74ce38d149585be7fa94c096817bb42b46b642a60f50966a26e999f091ac3a3e"
+    },
+    {
+     "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+     "literal": "Expense Cap",
+     "horaUtc": "2026-12-11T09:07:54Z",
+     "archivo": "fuentes/superstate-aprime-factsheet-1211.txt",
+     "sha256": "7aa0dd1de1a0a7aa3c9eb668ee22f48ebd5f923359b6227bce1973d1e70b591d",
+     "nota": "Hoja del fondo: texto idéntico al de la copia de ayer."
+    }
+   ],
+   "bloqueos": [
+    "El documento de oferta (PPM) sigue siendo confidencial, como ayer."
+   ]
+  },
+  {
+   "punto": 5,
+   "slug": "norvault-bacon-series-001",
+   "decision": "mantener",
+   "cambios": [],
+   "resultado": "Hoy, 11/12, es su último día y no hemos leído ningún cierre anticipado: se queda como está hoy y se retira mañana, 12/12. El último comunicado del emisor que se deja leer (20/11/2026) fija para el 11/12/2026 el cierre del libro y el límite de solicitudes, sin dar hora («All times are CET») y avisando de que los intermediarios pueden cortar antes y de que cualquier cambio se anunciaría en la web de la oferta. Esa web (cantra.io) no se pudo leer (403), así que no podemos confirmar en la propia plataforma que a esta hora siga admitiendo solicitudes, ni descartar otra prórroga.",
+   "opcional": "La ficha ya caduca sola hoy (09/12 + 2 días) y su aviso dice «la ficha deja de valer ese día». No se re-fecha. Si la entrega de hoy se publica por la tarde o por la noche, el coordinador puede retirarla ya en esta entrega: a esa hora el plazo estará acabando o acabado y no hay forma de comprobar el cierre en cantra.io. En todo caso, fuera el 12/12.",
+   "hechos": [
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+     "literal": "has been extended, with the book now closing on Friday 11 December 2026.",
+     "horaUtc": "2026-12-11T09:04:34Z",
+     "archivo": "fuentes/norvault-ritzau-1211.txt",
+     "sha256": "85a0fdfff118ea8aca0412d352d06b3f22f68d0f475b4ce02e2726bd04c66b0e"
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+     "literal": "Cash and Canton Coin application deadline\t11 Dec 2026",
+     "horaUtc": "2026-12-11T09:04:34Z",
+     "archivo": "fuentes/norvault-ritzau-1211.txt",
+     "sha256": "85a0fdfff118ea8aca0412d352d06b3f22f68d0f475b4ce02e2726bd04c66b0e"
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+     "literal": "Scheduled Initial Closing / Issue Date\t17 Dec 2026",
+     "horaUtc": "2026-12-11T09:04:34Z",
+     "archivo": "fuentes/norvault-ritzau-1211.txt",
+     "sha256": "85a0fdfff118ea8aca0412d352d06b3f22f68d0f475b4ce02e2726bd04c66b0e"
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+     "literal": "All times are CET. Intermediaries may impose earlier cut-offs. Dates may be extended or amended in accordance with the definitive documents and applicable law; changes will be announced through the offer website.",
+     "horaUtc": "2026-12-11T09:04:34Z",
+     "archivo": "fuentes/norvault-ritzau-1211.txt",
+     "sha256": "85a0fdfff118ea8aca0412d352d06b3f22f68d0f475b4ce02e2726bd04c66b0e"
+    },
+    {
+     "url": "https://www.cantra.io/",
+     "literal": "Sorry, you have been blocked",
+     "horaUtc": "2026-12-11T09:06:14Z",
+     "archivo": "fuentes/cantra-portada-1211.txt",
+     "sha256": "80984b2de6b1b560e6fb5d4acec636b8c2b3b184c437ce30a8b43a93231148fc",
+     "http": 403,
+     "nota": "La web de la oferta no se deja leer: HTTP 403."
+    },
+    {
+     "url": "https://www.globenewswire.com/search/organization/NORVAULT%20AG",
+     "literal": "You don't have permission to access",
+     "horaUtc": "2026-12-11T09:06:19Z",
+     "archivo": "fuentes/globenewswire-norvault-1211.txt",
+     "sha256": "59703bfb9dec2ace6feacf5ba1505a65c0445934d22ef29e71610e24676c2d91",
+     "http": 403,
+     "nota": "El buscador de comunicados por emisor de GlobeNewswire tampoco: HTTP 403."
+    }
+   ],
+   "bloqueos": [
+    "cantra.io (web de la oferta): HTTP 403, bloqueo de Cloudflare. No se elude.",
+    "globenewswire.com (búsqueda de comunicados de NORVAULT AG): HTTP 403. No se pudo comprobar si hay un comunicado posterior al del 20/11."
+   ]
+  },
+  {
+   "punto": 6,
+   "slug": "hausera-cartagena-16",
+   "decision": "mantener",
+   "noSeToca": true,
+   "cambios": [],
+   "resultado": "No se toca y no hay ninguna discrepancia. La página de Cartagena 16 da hoy exactamente los datos del documento y los de la ficha del escaparate (2026-12-10-v2/escaparate-publicacion.json): 7.924.000 € a financiar; preventa el 16/12/2026 a las 09:00; oferta pública e inicio de proyecto el 23/12/2026; fin previsto el 23/08/2028; 20 meses; 22,00 % sobre la inversión y 13,20 % anualizada; 40 apartamentos turísticos en Playa Honda; etiqueta CRV; «Próxima oportunidad».",
+   "observaciones": [
+    "La lectura de visitante de hoy (lectura-publica/ofertas-v2.json) devuelve esta fila con el resumen «Condiciones pendientes de nueva revisión. Consulta la fuente oficial antes de tomar decisiones.», una sola métrica («Cifras pendientes de nueva revisión») y estado «no_verificable», igual que en la lectura de ayer. No es una discrepancia con la web de Hausera y no propongo nada: lo anoto para que el coordinador sepa que la fila pública sale así.",
+    "La fila lleva fecha del 01/12 con 15 días: llega al 16/12, el día de la preventa."
+   ],
+   "hechos": [
+    {
+     "url": "https://hausera.io/propiedad/cartagena_16/",
+     "literal": "PRÓXIMA OPORTUNIDAD\nPreventa: 16/12/2026 09:00h",
+     "horaUtc": "2026-12-11T09:04:24Z",
+     "archivo": "fuentes/hausera-cartagena-16-1211.txt",
+     "sha256": "56607200c6083ab34b56db604c4176e684184179160d04f8b508e70135cf9c45"
+    },
+    {
+     "url": "https://hausera.io/propiedad/cartagena_16/",
+     "literal": "Importe a financiar:\n\n7.924.000€",
+     "horaUtc": "2026-12-11T09:04:24Z",
+     "archivo": "fuentes/hausera-cartagena-16-1211.txt",
+     "sha256": "56607200c6083ab34b56db604c4176e684184179160d04f8b508e70135cf9c45"
+    },
+    {
+     "url": "https://hausera.io/propiedad/cartagena_16/",
+     "literal": "Inicio de preventa:\n\n16/12/2026",
+     "horaUtc": "2026-12-11T09:04:24Z",
+     "archivo": "fuentes/hausera-cartagena-16-1211.txt",
+     "sha256": "56607200c6083ab34b56db604c4176e684184179160d04f8b508e70135cf9c45"
+    },
+    {
+     "url": "https://hausera.io/propiedad/cartagena_16/",
+     "literal": "Inicio de oferta pública:\n\n23/12/2026",
+     "horaUtc": "2026-12-11T09:04:24Z",
+     "archivo": "fuentes/hausera-cartagena-16-1211.txt",
+     "sha256": "56607200c6083ab34b56db604c4176e684184179160d04f8b508e70135cf9c45"
+    },
+    {
+     "url": "https://hausera.io/propiedad/cartagena_16/",
+     "literal": "Fin previsto de proyecto:\n\n23/08/2028",
+     "horaUtc": "2026-12-11T09:04:24Z",
+     "archivo": "fuentes/hausera-cartagena-16-1211.txt",
+     "sha256": "56607200c6083ab34b56db604c4176e684184179160d04f8b508e70135cf9c45"
+    },
+    {
+     "url": "https://hausera.io/propiedad/cartagena_16/",
+     "literal": "Duración (meses):\n\n20",
+     "horaUtc": "2026-12-11T09:04:24Z",
+     "archivo": "fuentes/hausera-cartagena-16-1211.txt",
+     "sha256": "56607200c6083ab34b56db604c4176e684184179160d04f8b508e70135cf9c45"
+    },
+    {
+     "url": "https://hausera.io/propiedad/cartagena_16/",
+     "literal": "Rentabilidad sobre inversión:\n\n22,00%",
+     "horaUtc": "2026-12-11T09:04:24Z",
+     "archivo": "fuentes/hausera-cartagena-16-1211.txt",
+     "sha256": "56607200c6083ab34b56db604c4176e684184179160d04f8b508e70135cf9c45"
+    },
+    {
+     "url": "https://hausera.io/propiedad/cartagena_16/",
+     "literal": "Rentabilidad anualizada:\n\n13,20%",
+     "horaUtc": "2026-12-11T09:04:24Z",
+     "archivo": "fuentes/hausera-cartagena-16-1211.txt",
+     "sha256": "56607200c6083ab34b56db604c4176e684184179160d04f8b508e70135cf9c45"
+    },
+    {
+     "url": "https://hausera.io/propiedad/cartagena_16/",
+     "literal": "Cartagena 16 es un proyecto formado por 40 apartamentos de uso turístico de 1 y 2 dormitorios",
+     "horaUtc": "2026-12-11T09:04:24Z",
+     "archivo": "fuentes/hausera-cartagena-16-1211.txt",
+     "sha256": "56607200c6083ab34b56db604c4176e684184179160d04f8b508e70135cf9c45"
+    },
+    {
+     "url": "https://hausera.io/oportunidades/",
+     "literal": "Cartagena 16\nPRÓXIMA OPORTUNIDAD\nPreventa: 16/12/2026 09:00h",
+     "horaUtc": "2026-12-11T09:04:28Z",
+     "archivo": "fuentes/hausera-oportunidades-1211.txt",
+     "sha256": "658d680fb85c77b1d5ce00e0e4f7a82b39e55fec11981d44a38df42874260968",
+     "nota": "La lista de oportunidades dice lo mismo."
+    }
+   ],
+   "bloqueos": []
+  },
+  {
+   "punto": 7,
+   "slug": null,
+   "candidata": "Candidatas nuevas del documento",
+   "decision": "no_entra",
+   "resultado": "No se propone ninguna alta hoy. Ninguna candidata reúne, leídas hoy en su fuente, las tres cosas que hacen falta: condiciones, estado abierto y a quién admite. Cuatro se intentaron leer (dos bloqueadas, dos legibles pero sin condiciones completas o descartadas); para el resto vale el motivo del propio documento, que ya las deja en espera.",
+   "candidatas": [
+    {
+     "candidata": "Mercado Bitcoin (REZULTZ04, ACREDIT10, INSTACAR02, JUDC39, TRAB02, IMBSC01, PRTCLT01, TOKENMB27/28/29, IBMNEO09…)",
+     "decision": "no_entra",
+     "motivo": "Bloqueo: el catálogo de ofertas públicas dio hoy HTTP 403 (bloqueo de Cloudflare). Sin lectura propia no hay condiciones, estado ni elegibilidad. El documento también las deja en espera.",
+     "leidoHoy": true,
+     "fuente": "https://www.mercadobitcoin.com.br/oferta-publica",
+     "hechos": [
+      {
+       "url": "https://www.mercadobitcoin.com.br/oferta-publica",
+       "literal": "Sorry, you have been blocked",
+       "horaUtc": "2026-12-11T09:07:04Z",
+       "archivo": "fuentes/mercadobitcoin-oferta-publica-1211.txt",
+       "sha256": "bd777bfd6a860bf1ea49dd4a51ff19768b64b1763a51c08cd44fab7355376a9c",
+       "http": 403
+      }
+     ],
+     "bloqueos": [
+      "mercadobitcoin.com.br/oferta-publica: HTTP 403. No se elude."
+     ]
+    },
+    {
+     "candidata": "STOKR (BMN2, PKH2, STRCst, GSTR, AQF, CMSTR, CMTPL, CALCPB, CH100)",
+     "decision": "no_entra",
+     "motivo": "El catálogo se lee y da nueve emisiones «Active», pero es solo un escaparate: dice «Available to qualified investors», no da mínimo ni países, y el detalle de cada una pide cuenta. Además son notas ligadas a minería de bitcoin, notas sobre acciones de empresas con tesorería en bitcoin y dos fondos de estrategia cripto: ninguna trae condiciones completas legibles hoy. La plataforma STOKR ya está en el radar.",
+     "leidoHoy": true,
+     "fuente": "https://stokr.io/featured-assets",
+     "hechos": [
+      {
+       "url": "https://stokr.io/featured-assets",
+       "literal": "Fixed income, listed equities, and private funds. Available to qualified investors.",
+       "horaUtc": "2026-12-11T09:07:11Z",
+       "archivo": "fuentes/stokr-featured-assets-1211.txt",
+       "sha256": "95b77e26f2616d78f50251bd398c72a2d92863883407f3420150a2c782ca3e15"
+      },
+      {
+       "url": "https://stokr.io/featured-assets",
+       "literal": "ACTIVE ISSUANCES\n9",
+       "horaUtc": "2026-12-11T09:07:11Z",
+       "archivo": "fuentes/stokr-featured-assets-1211.txt",
+       "sha256": "95b77e26f2616d78f50251bd398c72a2d92863883407f3420150a2c782ca3e15"
+      },
+      {
+       "url": "https://stokr.io/featured-assets",
+       "literal": "STOKR S.A. is the technology and platform service provider. It does not select, recommend, endorse or rank these offerings",
+       "horaUtc": "2026-12-11T09:07:11Z",
+       "archivo": "fuentes/stokr-featured-assets-1211.txt",
+       "sha256": "95b77e26f2616d78f50251bd398c72a2d92863883407f3420150a2c782ca3e15"
+      }
+     ]
+    },
+    {
+     "candidata": "Centrifuge (JAAA, JTRSY, JQQQ, SPXA, SISF, ACRDX, HYB y las notas deJAAA, deJTRSY…)",
+     "decision": "no_entra",
+     "motivo": "Bloqueo: la lista de fondos dio hoy HTTP 403 (bloqueo de Cloudflare). El documento, además, las describe como fondos para profesionales (JTRSY, mínimo de 500.000) y solo pudo usar contenido indexado. La plataforma Centrifuge ya está en el radar.",
+     "leidoHoy": true,
+     "fuente": "https://invest.centrifuge.io/pools",
+     "hechos": [
+      {
+       "url": "https://invest.centrifuge.io/pools",
+       "literal": "Sorry, you have been blocked",
+       "horaUtc": "2026-12-11T09:07:16Z",
+       "archivo": "fuentes/centrifuge-pools-1211.txt",
+       "sha256": "12dc1cb51a6689148b44e14ccfc36d2178ea6436c4d4948726d844fb9a143336",
+       "http": 403
+      }
+     ],
+     "bloqueos": [
+      "invest.centrifuge.io/pools: HTTP 403. No se elude."
+     ]
+    },
+    {
+     "candidata": "Domoblock DOMO-LOR-1 Fase 1 (Lorca)",
+     "decision": "no_entra",
+     "motivo": "Domoblock sigue «descartada» en el radar y el motivo sigue en pie: su propia web repite hoy que no ofrece instrumentos supervisados por la CNMV, que no opera a través de una empresa de servicios de inversión y que su producto no es un valor negociable; además el inversor contrata con Domoblock, no con el promotor. La ficha se lee (12,5 % objetivo, 12 meses, 14 viviendas), pero no dice mínimo, ni si hay token, ni quién puede entrar; los documentos, tras registro.",
+     "leidoHoy": true,
+     "fuente": "https://domoblock.io/oportunidades/domo-lor-1",
+     "hechos": [
+      {
+       "url": "https://domoblock.io/oportunidades/domo-lor-1",
+       "literal": "en ningún caso ofrece instrumentos financieros sujetos a supervisión por parte de la CNMV ni opera a través de una entidad de servicios de inversión (ESI)",
+       "horaUtc": "2026-12-11T09:07:22Z",
+       "archivo": "fuentes/domoblock-domo-lor-1-1211.txt",
+       "sha256": "22d4b65b34d7f2d3d45170c5c56689327cbc425223f276869beb5a348187c89a"
+      },
+      {
+       "url": "https://domoblock.io/oportunidades/domo-lor-1",
+       "literal": "el modelo de inversión que ofrecemos no se configura como un valor negociable",
+       "horaUtc": "2026-12-11T09:07:22Z",
+       "archivo": "fuentes/domoblock-domo-lor-1-1211.txt",
+       "sha256": "22d4b65b34d7f2d3d45170c5c56689327cbc425223f276869beb5a348187c89a"
+      },
+      {
+       "url": "https://domoblock.io/oportunidades/domo-lor-1",
+       "literal": "DOMOBLOCK capta la financiación de los inversores mediante una asunción directa de obligación con cada uno de ellos",
+       "horaUtc": "2026-12-11T09:07:22Z",
+       "archivo": "fuentes/domoblock-domo-lor-1-1211.txt",
+       "sha256": "22d4b65b34d7f2d3d45170c5c56689327cbc425223f276869beb5a348187c89a"
+      }
+     ]
+    },
+    {
+     "candidata": "Lofty (3 inmuebles en su mercado)",
+     "decision": "no_entra",
+     "motivo": "Mercado de reventa en EE. UU., no oferta primaria; el documento pide revalidar precio, ficha y elegibilidad; y Lofty lleva en el radar la alerta del pliego de cargos del regulador de Washington (DFI, 13/11/2026).",
+     "leidoHoy": false,
+     "fuente": "https://www.lofty.ai/marketplace"
+    },
+    {
+     "candidata": "BXBL de Backpack/Sunrise (acciones tokenizadas de BOXABL)",
+     "decision": "no_entra",
+     "motivo": "Ya lanzada y en mercado, no suscripción abierta; solo «eligible non-US persons», España sin confirmar; el documento no verificó libro, contrato ni residencia.",
+     "leidoHoy": false,
+     "fuente": "https://www.nasdaq.com/press-release/tokenized-boxabl-stock-lists-solana-through-sunrise-eligible-non-us-investors-2026-12"
+    },
+    {
+     "candidata": "CDP Digital Green Bond 2026",
+     "decision": "no_entra",
+     "motivo": "Íntegramente suscrito según su ficha oficial (documento): no hay nada abierto. No está en el catálogo, así que tampoco hay nada que archivar.",
+     "leidoHoy": false,
+     "fuente": "https://www.cdp.it/pages/en/investitori/obbligazioni/digital-bond/digital-green-bond-2026/"
+    },
+    {
+     "candidata": "BeyondAI / OpenWorld (notas tokenizadas con garantía de propiedad intelectual)",
+     "decision": "no_entra",
+     "motivo": "Es un acuerdo de intenciones (term sheet): la primera financiación depende de un cierre que no ha ocurrido. No hay oferta abierta.",
+     "leidoHoy": false,
+     "fuente": "https://www.globenewswire.com/news-release/2026/12/09/3418145/0/en/openworld-nasdaq-opnw-and-beyondai-sign-binding-term-sheet-for-ip-secured-tokenized-financing-in-partnership-with-townsquare-to-accelerate-global-deployment-of-ai-enabled-autonomou.html"
+    },
+    {
+     "candidata": "Grosvenor Gardens (SBX Prime)",
+     "decision": "no_entra",
+     "motivo": "Excluye EE. UU., Reino Unido y Europa según el documento; página directa vacía y lo que hay es una reserva («pledge»), no una suscripción.",
+     "leidoHoy": false,
+     "fuente": "https://sbxprime.com/"
+    },
+    {
+     "candidata": "NIFCOT1 (Toyow)",
+     "decision": "no_entra",
+     "motivo": "Comunicado de agosto; saldo y elegibilidad actuales sin verificar. No consta oferta abierta hoy.",
+     "leidoHoy": false,
+     "fuente": "https://www.toyow.com/insights/nifcot1-tokenized-real-estate-toyow"
+    },
+    {
+     "candidata": "Valorix / Bit2Me STX",
+     "decision": "no_entra",
+     "motivo": "Formulario de interés, sin emisión abierta; dos importes distintos (500.000 y 1 millón) que el documento pide no fusionar.",
+     "leidoHoy": false,
+     "fuente": "https://www.valorix.com/invertir.html"
+    },
+    {
+     "candidata": "Oceanpoint Vrhovci (Liubliana)",
+     "decision": "no_entra",
+     "motivo": "El mercado de Oceanpoint no dejó ver el libro de órdenes al documento; el token POINT sigue «próximo». Sin condiciones ni estado legibles.",
+     "leidoHoy": false,
+     "fuente": "https://marketplace.oceanpoint.fi/"
+    },
+    {
+     "candidata": "RealUnit",
+     "decision": "no_entra",
+     "motivo": "Oferta pública limitada a Suiza, Liechtenstein, Austria y Alemania: no se extiende a España.",
+     "leidoHoy": false
+    },
+    {
+     "candidata": "AndX Manila One",
+     "decision": "no_entra",
+     "motivo": "La web la anuncia disponible, pero no hay prueba independiente de la emisión ni de permiso de distribución; el 24 % «preferente» y la garantía son declaraciones del emisor.",
+     "leidoHoy": false,
+     "fuente": "https://rwa.andx.ai/m1"
+    },
+    {
+     "candidata": "Africa Property Company (APC)",
+     "decision": "no_entra",
+     "motivo": "Colocación privada anunciada (100.000 tokens a 50 USD) sin fecha ni saldo comprobables.",
+     "leidoHoy": false,
+     "fuente": "https://africapropco.com/"
+    },
+    {
+     "candidata": "PRYPCO Mint",
+     "decision": "no_entra",
+     "motivo": "Restringida a quien tenga Emirates ID; ninguna propiedad concreta visible fuera de la app. La plataforma ya está en el radar.",
+     "leidoHoy": false,
+     "fuente": "https://help.prypco.com/mint/en/articles/13627737-how-to-invest-in-tokenized-real-estate-on-prypco-mint"
+    },
+    {
+     "candidata": "Binaryx (Tropical Loft, villa 3)",
+     "decision": "no_entra",
+     "motivo": "Ya financiada en su catálogo; lo que hay es reventa vista en una captura antigua. Sin precio ni dato actual.",
+     "leidoHoy": false,
+     "fuente": "https://app.binaryx.com/spot"
+    },
+    {
+     "candidata": "EX.IO · Taikang HKD y USD Money Market ETF (clase tokenizada no cotizada)",
+     "decision": "no_entra",
+     "motivo": "Producto anunciado en septiembre; elegibilidad y disponibilidad actuales pendientes; sin mínimo ni rentabilidad. La plataforma ya está en el radar.",
+     "leidoHoy": false,
+     "fuente": "https://www.ex.io/support/announcements/from-exchange-to-comprehensive-asset-platform-ex-io-offers-its-first-traditional-financial-products-deepening-the-web23-full-stack-ecosystem"
+    },
+    {
+     "candidata": "Bitfinex Securities CREST y LBAF",
+     "decision": "no_entra",
+     "motivo": "Mercado secundario anunciado, no primaria nueva; exposición cripto (fondo de fondos y bitcoin), no activo real; elegibilidad pendiente.",
+     "leidoHoy": false,
+     "fuente": "https://support.bitfinex.com/hc/en-us/articles/64716306715161-Crest-Fund-CREST"
+    },
+    {
+     "candidata": "Ondo Prime",
+     "decision": "no_entra",
+     "motivo": "Es un canal de emisión y reembolso de Ondo para clientes elegibles, no una oferta concreta. Ondo ya está en el radar.",
+     "leidoHoy": false,
+     "fuente": "https://ondo.finance/blog/introducing-ondo-prime"
+    },
+    {
+     "candidata": "RealT",
+     "decision": "no_entra",
+     "motivo": "Riesgo: anunció que liquida la cartera y la prensa informó de repartos interrumpidos. RealT está «descartada» en el radar. Ninguna oferta nueva.",
+     "leidoHoy": false,
+     "fuente": "https://outliermedia.org/realt-crypto-real-estate-detroit-properties/"
+    },
+    {
+     "candidata": "Reental (Miami 5, 6 y 7, Valencia 14, Pirineos 1)",
+     "decision": "no_entra",
+     "motivo": "Proyectos financiados o en curso: no hay primaria nueva. Mínimos contradictorios entre fuentes, según el documento.",
+     "leidoHoy": false,
+     "fuente": "https://www.reental.co/properties"
+    }
+   ],
+   "hechos": [
+    {
+     "url": "https://www.mercadobitcoin.com.br/oferta-publica",
+     "literal": "Sorry, you have been blocked",
+     "horaUtc": "2026-12-11T09:07:04Z",
+     "archivo": "fuentes/mercadobitcoin-oferta-publica-1211.txt",
+     "sha256": "bd777bfd6a860bf1ea49dd4a51ff19768b64b1763a51c08cd44fab7355376a9c",
+     "http": 403
+    },
+    {
+     "url": "https://stokr.io/featured-assets",
+     "literal": "Fixed income, listed equities, and private funds. Available to qualified investors.",
+     "horaUtc": "2026-12-11T09:07:11Z",
+     "archivo": "fuentes/stokr-featured-assets-1211.txt",
+     "sha256": "95b77e26f2616d78f50251bd398c72a2d92863883407f3420150a2c782ca3e15"
+    },
+    {
+     "url": "https://stokr.io/featured-assets",
+     "literal": "ACTIVE ISSUANCES\n9",
+     "horaUtc": "2026-12-11T09:07:11Z",
+     "archivo": "fuentes/stokr-featured-assets-1211.txt",
+     "sha256": "95b77e26f2616d78f50251bd398c72a2d92863883407f3420150a2c782ca3e15"
+    },
+    {
+     "url": "https://stokr.io/featured-assets",
+     "literal": "STOKR S.A. is the technology and platform service provider. It does not select, recommend, endorse or rank these offerings",
+     "horaUtc": "2026-12-11T09:07:11Z",
+     "archivo": "fuentes/stokr-featured-assets-1211.txt",
+     "sha256": "95b77e26f2616d78f50251bd398c72a2d92863883407f3420150a2c782ca3e15"
+    },
+    {
+     "url": "https://invest.centrifuge.io/pools",
+     "literal": "Sorry, you have been blocked",
+     "horaUtc": "2026-12-11T09:07:16Z",
+     "archivo": "fuentes/centrifuge-pools-1211.txt",
+     "sha256": "12dc1cb51a6689148b44e14ccfc36d2178ea6436c4d4948726d844fb9a143336",
+     "http": 403
+    },
+    {
+     "url": "https://domoblock.io/oportunidades/domo-lor-1",
+     "literal": "en ningún caso ofrece instrumentos financieros sujetos a supervisión por parte de la CNMV ni opera a través de una entidad de servicios de inversión (ESI)",
+     "horaUtc": "2026-12-11T09:07:22Z",
+     "archivo": "fuentes/domoblock-domo-lor-1-1211.txt",
+     "sha256": "22d4b65b34d7f2d3d45170c5c56689327cbc425223f276869beb5a348187c89a"
+    },
+    {
+     "url": "https://domoblock.io/oportunidades/domo-lor-1",
+     "literal": "el modelo de inversión que ofrecemos no se configura como un valor negociable",
+     "horaUtc": "2026-12-11T09:07:22Z",
+     "archivo": "fuentes/domoblock-domo-lor-1-1211.txt",
+     "sha256": "22d4b65b34d7f2d3d45170c5c56689327cbc425223f276869beb5a348187c89a"
+    },
+    {
+     "url": "https://domoblock.io/oportunidades/domo-lor-1",
+     "literal": "DOMOBLOCK capta la financiación de los inversores mediante una asunción directa de obligación con cada uno de ellos",
+     "horaUtc": "2026-12-11T09:07:22Z",
+     "archivo": "fuentes/domoblock-domo-lor-1-1211.txt",
+     "sha256": "22d4b65b34d7f2d3d45170c5c56689327cbc425223f276869beb5a348187c89a"
+    }
+   ],
+   "bloqueos": [
+    "mercadobitcoin.com.br/oferta-publica: HTTP 403. No se elude.",
+    "invest.centrifuge.io/pools: HTTP 403. No se elude."
+   ]
+  }
+ ]
+}
