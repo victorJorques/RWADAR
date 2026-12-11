@@ -1,0 +1,42 @@
+{
+ "spiko-kid-eutbl-texto": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-11T09:08:04Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-kid-eutbl-texto.txt",
+  "sha256": "15dd10e28a4abb8214c26e19e1abe3ccf9d8c7223ea4090767582281894c5d82",
+  "sha256Pdf": "cb1a621d8bd212909b106c7c302164443ff463ae9d61e7780d76d74806373325",
+  "nota": "PDF público leído con curl (agente por defecto, sin sesión); texto con pdftotext sin -layout"
+ },
+ "spiko-kid-ustbl-texto": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-11T09:08:05Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-kid-ustbl-texto.txt",
+  "sha256": "c30f7d50f5055966c013d5eebd54bb45bb7545e43265c18eb0e46b8c4c5108c2",
+  "sha256Pdf": "c1ce5400bf18617ef34925eed121335ca4bcd9b3d4a11f265f80ffce5a7e92f6",
+  "nota": "PDF público leído con curl (agente por defecto, sin sesión); texto con pdftotext sin -layout"
+ },
+ "spiko-kid-safo-texto": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_eurSAFO_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-11T09:08:06Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-kid-safo-texto.txt",
+  "sha256": "06fcc658430d0044fdb7ca31301e168b0ecc63c71892abe121f5d216878cdecc",
+  "sha256Pdf": "53effea21c5fd26ddc78cb7e1e877c3f9f74d965013bd4e1b051fbf46907a322",
+  "nota": "PDF público leído con curl (agente por defecto, sin sesión); texto con pdftotext sin -layout"
+ },
+ "spiko-kid-uktbl-texto": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-11T09:08:07Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-kid-uktbl-texto.txt",
+  "sha256": "6cfead8c4c5c82083261c889ed279d58849f91bd19333ecc36fd2dca3092c786",
+  "sha256Pdf": "4252bef2d7af70f16f2c04ec59a175f4ddb650c5fcbe60914583e974d21ef8c7",
+  "nota": "PDF público leído con curl (agente por defecto, sin sesión); texto con pdftotext sin -layout"
+ }
+}

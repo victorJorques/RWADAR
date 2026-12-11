@@ -1,0 +1,335 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-11",
+  "etiqueta": "2026-12-11",
+  "revisionAnterior": "814cf6bc-d970-c1da-fe20-2faa4aef2d06",
+  "revisionNueva": "d58d2507-a9f1-2855-8ca8-db5cf6bbc6da",
+  "decision": "Orden de la dirección del 11/12/2026 (actualización diaria del catálogo, sobre la 2026-12-10 publicada), en una sola entrega. Lo de cada día: se releen hoy en su fuente las fichas que cubre el vigía de las 08:49 UTC. Las siete de Spiko pasan al valor liquidativo del 10/12 (Letras del Tesoro euro 2,41 → 2,39 %, dólar 3,72 → 3,76 % y libra 3,65 → 3,66 %; Smart Cash euro, dólar, libra y franco suizo conservan su tipo); las once de reventa de Brickwise se rehacen con el libro de órdenes de hoy (cambian Schwarzer Weg, Randhartingergasse, Pottendorfer Straße y Greenpoint); Boss Info y Switzerlend no cambian de cifras. Del documento de la dirección: Superstate APRIME pasa a los datos del 09/12 (patrimonio de 110.279.016 USD y 10,017630 USD por participación) y Raíz MilAires se re-fecha sin cambios de texto. No se tocan mTBILL (midas.app y su documentación responden 403 a una lectura normal; vale hasta el 16/12), Aktionariat (vale hasta el 16/12 y queda para rehacer a mano), Liqi (403; vale hasta el 16/12), Nomura (sin cambios; vale hasta su cierre del 18/12) ni NORVAULT Bacon Series 001, que vale hasta su cierre de hoy y se retira el 12/12: por eso este lote solo se puede aplicar hoy. Cartagena 16 queda idéntica y la primera; Hausera, idéntica. Ninguna oferta nueva. Entran cinco plataformas en el radar: AMINA Bank (banco suizo en la lista de la FINMA; fondos monetarios tokenizados solo para clientes elegibles), Allfunds Blockchain (infraestructura para gestoras; sin licencia propia declarada), Finstreet (Abu Dabi; licencia confirmada por el regulador con la ficha de la FSRA de una sociedad del grupo, y así lo dicen su aval y su alerta), Justoken (tecnología para tokenizar materias primas y energía; no vende a particulares) y Oceanpoint (mercado inmobiliario de Luxemburgo; sin licencia declarada y con salida solo si otro usuario compra). RealUnit no entra (vigilancia: tamaño de entrada sin fuente y cotización sin comprobar); 3ERA y Mercado Bitcoin tampoco (sus webs dieron 403). Bit2Me STX pasa a licencia confirmada por el regulador (CNMV, agencia de valores n.º 343, y lista de infraestructuras DLT de la ESMA) y Securitize añade a su licencia la filial española de esa misma lista. Al comprobar hoy el radar entero salieron dos páginas que ya no dicen lo que respaldaban: la portada de Reality ya no nombra a la sociedad emisora ni su licencia, y su ficha pasa a contarlo como lo que decía hasta el 10/12; y Zamanat retiró de su web el anuncio de su fondo (404), así que esa fuente sale y su ficha se reescribe con lo que su web dice hoy (coordina productos para gestores y dueños de activos; no vende a particulares). El radar entero se comprobó hoy (293 fuentes de 293, trece por lectura a mano) y el lote lleva la fecha de hoy. Los textos base (aval, nota y enlace) de Bit2Me STX, Securitize, Figure, Reality y Zamanat van aparte, en la migración 49.",
+  "archivos": {
+    "altas.json": "47d867a9c91e2faf60dbe202ecc1396a3014788dfb33829818fe135766a4bd3d",
+    "cambios-radar.json": "f921527499657f3ab3ce5c920225bcd51167219cb908e81e741d92fd6868e66c",
+    "radar-contraste-2026-12-11.json": "fef49c122a0115dc0afcbafafc65ea97943b64f0071f0c09b1440c586767d340",
+    "fuentes/lecturas-altas.json": "9e08ac717c802c68ceddccb65ec3f31473e000f05cca6d3232b58eaeac6954f6",
+    "fuentes/lecturas-completo.json": "685abe9e7d92c32d2676e0b799921969a689968d08e1694a3d0e279384dcba42",
+    "fuentes/lecturas-curl.json": "b095c449e9c9465330d211536eae66668e4edc16db47d4d44116f29cdc220690",
+    "fuentes/lecturas-inv-ofertas.json": "5161a3a9dff27df013f34ead3f8d1bc79b642380631128df0c9078a630cc343d",
+    "fuentes/lecturas-pdf-curl.json": "2196c2c8adb1aeba061f2ee08409be9c8f582fd6486437e9e099bf6b37e30694",
+    "fuentes/lecturas-pdf-texto.json": "cb4ccbc6f09819a60b9818cc07d6d6516e46d25e5fe5269cba145a2413c679da",
+    "fuentes/lecturas-radar-2026-12-11.json": "190a5e8620438c9807bcf4abaf8fb5fd63a8260afc18260f3a0641261626f857",
+    "fuentes/lecturas-radar-403.json": "731c3fe43a287515efa1ab05a6dede40d675a4a390f5da7440b5fbbece878199",
+    "fuentes/lecturas-radar-no-validas.json": "cf5bf3f765d5e3e845cb56f5325300ae4848155bac233b61598518a47272c3ee",
+    "fuentes/lecturas-radar-nuevas.json": "d63200c3cfb2ae8987ba030efc6a7b9e44c1a78410ce0875d2db7a2241f759f7",
+    "fuentes/lecturas-releidas-aprime.json": "7267bf23329bee671c5a09abdb07589af3d63bf4f2e6e11f4d0a5c506b579553",
+    "fuentes/lecturas-releidas-brickwise-app.json": "96688eae76d67a5f6d993475430d0b4e757ad3b69ab478fd2b8692065cb8bcce",
+    "fuentes/lecturas-releidas-brickwise.json": "b93390b4b8b00c094e8bf1e6d98c13d398dac02a56b30d66ad3b0c9bfe50a0eb",
+    "fuentes/lecturas-releidas-cnmv-isin.json": "5dec63545da85e16155a20fc573c8592edad04f95b1dad01251586bcd1e3cdfe",
+    "fuentes/lecturas-releidas-midas.json": "d5278db75ab0aaed4033b16aa397504f177be7dd2a02df6809881f829303e2e6",
+    "fuentes/lecturas-releidas-spikoa.json": "61025f4298baf923298a63ee912995933bacc684a4579a0a06a476cc7d188bcb",
+    "fuentes/lecturas-releidas-spikob.json": "805e1fd73db18761ce3562b970808251cf52f814d189877a986740a61eae64c0",
+    "fuentes/lecturas-releidas-suiza.json": "087b619367a49dfb9fc3b4d3b3fcf824fe988ca4ea1f47768d3506b48c4fc945",
+    "fuentes/lecturas-vigia.json": "a2a578b62005950f34e91c9c0fc53eb7fa73bd9e8b5487d8f6ac4927e25e864e"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "amina-bank",
+      "allfunds-blockchain",
+      "finstreet",
+      "justoken",
+      "oceanpoint"
+    ],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "vivienda-pluddemanngasse-101-graz",
+    "vivienda-sonnleithnergasse-2-viena",
+    "local-de-estanco-klagenfurt",
+    "vivienda-stallhofstra-e-28-gratwein",
+    "vivienda-schwarzer-weg-18-graz",
+    "drautalresidenz-paternion",
+    "randhartingergasse-9-viena",
+    "apartamento-vacacional-hinterstoder-50",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+    "fotovoltaica-greenpoint",
+    "fotovoltaica-cohotel",
+    "raiz-milaires-devoto",
+    "superstate-aprime",
+    "spiko-smart-cash-dolar",
+    "spiko-smart-cash-libra",
+    "spiko-smart-cash-franco-suizo",
+    "spiko-letras-del-tesoro-libra",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-smart-cash-euro",
+    "boss-info",
+    "switzerlend"
+  ],
+  "notas": {
+    "vivienda-pluddemanngasse-101-graz": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "vivienda-sonnleithnergasse-2-viena": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "local-de-estanco-klagenfurt": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "vivienda-stallhofstra-e-28-gratwein": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "vivienda-schwarzer-weg-18-graz": "Releída hoy; mínimo de la tarjeta: 68 € → 71,90 €; venta más barata: 68,00 € por participación (1 a ese precio, orden del 10/12/2026) → 71,90 € por participación (1 a ese precio, orden del 18/09/2026); orden de venta de menor importe: 1 participación a 68,00 € (69,02 € con el 1,5 %) → 1 participación a 71,90 € (72,98 € con el 1,5 %); participaciones en venta: 288 → 287; mejor oferta de compra: 35,00 € (1 participación, orden del 01/07/2026) → 62,00 € (1 participación, orden del 10/12/2026)",
+    "drautalresidenz-paternion": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "randhartingergasse-9-viena": "Releída hoy; mínimo de la tarjeta: 75 € → 78 €; venta más barata: 75,00 € por participación (1 a ese precio, orden del 10/12/2026) → 78,00 € por participación (20 a ese precio, orden del 29/06/2026); orden de venta de menor importe: 1 participación a 75,00 € (76,13 € con el 1,5 %) → 1 participación a 90,00 € (91,35 € con el 1,5 %); participaciones en venta: 188 → 187; mejor oferta de compra: 41,50 € (10 participaciones, orden del 16/11/2026) → 65,00 € (1 participación, orden del 10/12/2026)",
+    "apartamento-vacacional-hinterstoder-50": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt": "Releída hoy; mínimo de la tarjeta: 73 € → 79 €; venta más barata: 73,00 € por participación (1 a ese precio, orden del 10/12/2026) → 79,00 € por participación (2 a ese precio, orden del 10/12/2026); orden de venta de menor importe: 1 participación a 73,00 € (74,10 € con el 1,5 %) → 1 participación a 82,00 € (83,23 € con el 1,5 %); participaciones en venta: 99 → 98; mejor oferta de compra: 19,00 € (3 participaciones, orden del 06/11/2025) → 65,00 € (1 participación, orden del 10/12/2026)",
+    "fotovoltaica-greenpoint": "Releída hoy; mínimo de la tarjeta: 99 € → 102 €; venta más barata: 99,00 € por participación (1 a ese precio, orden del 10/12/2026) → 102,00 € por participación (6 a ese precio, en 2 órdenes de 5, 1); orden de venta de menor importe: 1 participación a 99,00 € (100,49 € con el 1,5 %) → 1 participación a 102,00 € (103,53 € con el 1,5 %); participaciones en venta: 346 → 345",
+    "fotovoltaica-cohotel": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "raiz-milaires-devoto": "Releída hoy por el investigador de ofertas (25 literales en sus copias): la ficha de MilAires, la lista de proyectos, el marco legal y las preguntas de Raíz dicen lo mismo que el 02/12/2026. Se re-fecha sin cambiar ningún texto.",
+    "superstate-aprime": "Cifra del día: patrimonio 104.040.202 → 110.279.016 USD y valor por participación 10,015859 → 10,017630 USD (datos a 08/12 → 09/12/2026, ficha de APRIME en Superstate; 13 literales en las copias de hoy). Todo lo demás, igual.",
+    "spiko-smart-cash-dolar": "Tipo neto sin cambios (4,37 %), con el valor liquidativo del 09/12 (1,031041 $) → 10/12/2026 (1,031163 $), API pública de Spiko.",
+    "spiko-smart-cash-libra": "Tipo neto sin cambios (4,44 %), con el valor liquidativo del 09/12 (1,031029 £) → 10/12/2026 (1,031151 £), API pública de Spiko.",
+    "spiko-smart-cash-franco-suizo": "Tipo neto sin cambios (0,24 %), con el valor liquidativo del 09/12 (1,00049 CHF) → 10/12/2026 (1,000496 CHF), API pública de Spiko.",
+    "spiko-letras-del-tesoro-libra": "Rentabilidad a 30 días en libras 3,65 % → 3,66 %, con el valor liquidativo del 09/12 (1,0386 £) → 10/12/2026 (1,0387 £); patrimonio 9.537.629 → 9.515.404 GBP. Página de datos de Spiko (data.spiko.io/uktbl) y API pública.",
+    "spiko-letras-del-tesoro-euro": "Rentabilidad a 31 días 2,41 % → 2,39 %, con el valor liquidativo del 09/12 (1,064699 €) → 10/12/2026 (1,064762 €), API pública de Spiko.",
+    "spiko-letras-del-tesoro-dolar": "Rentabilidad a 31 días en dólares 3,72 % → 3,76 %, con el valor liquidativo del 09/12 (1,105769 $) → 10/12/2026 (1,105904 $), API pública de Spiko.",
+    "spiko-smart-cash-euro": "Rendimiento neto sin cambios (2,84 %), con el valor liquidativo del 09/12 → 10/12/2026 (1,019292 €), API pública de Spiko.",
+    "boss-info": "Releída hoy; mismas cifras que ayer: precio del emisor 8,50 CHF, venta más barata 8,40 ZCHF (103 acciones), mejor compra 7,00 ZCHF, última operación 7,30 ZCHF (1.000 acciones, 07/12/2026) y 154 accionistas.",
+    "switzerlend": "Releída hoy; mismas cifras que ayer: precio del emisor 68,01 CHF, venta más barata 60,00 ZCHF (5 acciones), mejor compra 50,00 ZCHF (5 acciones) y 286 accionistas."
+  },
+  "descartes": {
+    "mtbill": "El vigía (oráculo en cadena) da 3,73 % hasta el 10/12/2026 y 1,0812 USD, pero su web (midas.app/mtbill) y su documentación (docs.midas.app/resources/legal-product-documentation/mtbill) responden 403 a una lectura normal (leer.mjs, 09:10 UTC): no se dejan leer como visitante y no se re-fecha. Conserva su comprobación del 26/11 (vale hasta el 16/12/2026).",
+    "aktionariat": "Se dejó leer hoy (portal, compra, operaciones y condiciones: 200 con leer.mjs, 09:1x UTC) y sus páginas dicen lo mismo que ayer (libro 5,01 / 6,20, precio del emisor 7,25 CHF, última operación del 06/12/2026), pero no se re-fecha en esta entrega: su página de operaciones enseña dos ventas entre accionistas que la ficha del 27/11 no recoge (30/11/2026, 11 acciones a 6,20 ZCHF; 06/12/2026, 2 a 6,20 ZCHF). Ponerla al día pide rehacer a mano un aviso y varias referencias, y tres de sus datos no se pueden volver a comprobar con una lectura normal (la búsqueda en el registro de FINMA, la comisión del 1,9 % de la pestaña de venta y la API de ajustes, que hoy volvió a dar 403 a curl). Conserva su comprobación del 27/11 (vale hasta el 16/12/2026).",
+    "norvault-bacon-series-001": "No se toca: vale hasta su cierre de hoy, 11/12/2026 (según el emisor), y se retira el 12/12. No se re-fecha más allá de su cierre.",
+    "liqi-creditos-empresas": "No se toca: su fuente primaria (tokens.liqi.com.br) respondía 403 el 09/12; conserva su comprobación (vale hasta el 16/12/2026).",
+    "realunit": "Vigilancia (decisión de la coordinación): tamaño de entrada sin fuente y cotización en BX Swiss sin comprobar.",
+    "3era-limited": "Vigilancia. El registro de la FSRA sí la inscribe, pero su web dio 403 dos veces; no se elude.",
+    "mercado-bitcoin": "Vigilancia. 403 de Cloudflare en su página de oferta pública; no se elude."
+  },
+  "retiradas": [],
+  "cierres": {},
+  "cambiosRadar": [
+    "bitwise-onchain",
+    "chinaamc-hk",
+    "nexbridge",
+    "panthertrade",
+    "plume",
+    "bit2me-stx",
+    "securitize",
+    "reality",
+    "zamanat"
+  ],
+  "fuentesRetiradas": [
+    "zamanat-fondo"
+  ],
+  "radarComprobadoEntero": true,
+  "lecturasNoValidas": [
+    {
+      "id": "inv-p-3era-web",
+      "url": "https://3era.com/",
+      "http": 403,
+      "nota": "403 de CloudFront: no se pudo leer y no se insiste; copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "inv-p-3era-web-www",
+      "url": "https://www.3era.com/",
+      "http": 403,
+      "nota": "403 de CloudFront (variante www del mismo dominio): no se pudo leer y no se insiste; copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "inv-p-centrifuge-pools",
+      "url": "https://invest.centrifuge.io/pools",
+      "http": 403,
+      "nota": "403 de Cloudflare («you have been blocked»): no se pudo leer y no se elude; copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "inv-p-centrifuge-web-hoy",
+      "url": "https://centrifuge.io",
+      "http": 403,
+      "nota": "403 de Cloudflare («you have been blocked»): no se pudo leer y no se elude; copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "inv-p-cssf-stokr",
+      "url": "https://edesk.apps.cssf.lu/search-entities/search?lng=en&q=STOKR&st=advanced&entNames=ms",
+      "http": 502,
+      "nota": "502 («upstream request failed»): el buscador de entidades de la CSSF no respondió hoy; copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "inv-p-fma-assetera",
+      "url": "https://www.fma.gv.at/en/announcement-about-the-granting-of-a-licence-as-an-investment-firm-within-the-scope-of-the-regulatory-sandbox-assetera-gmbh/",
+      "http": 403,
+      "nota": "403 con página de verificación anti-bots de Cloudflare: no se pudo leer y no se elude; copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "inv-p-mercadobitcoin-oferta-publica",
+      "url": "https://www.mercadobitcoin.com.br/oferta-publica",
+      "http": 403,
+      "nota": "403 de Cloudflare («you have been blocked»): no se pudo leer y no se elude; copia fuera de Git (candidata en vigilancia o lectura no válida)"
+    },
+    {
+      "id": "boss-api-orderbook",
+      "url": "https://shares.bossinfo.com/api/secondarymarkets/getOrderBook",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "boss-api-settings",
+      "url": "https://shares.bossinfo.com/api/brokerbotsettings?ticker=BOSS",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "lend-api-orderbook",
+      "url": "https://shares.lend.ch/api/secondarymarkets/getOrderBook",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "lend-api-settings",
+      "url": "https://shares.lend.ch/api/brokerbotsettings?ticker=LENDS",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "akt-api-orderbook",
+      "url": "https://shares.aktionariat.com/api/secondarymarkets/getOrderBook",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "akt-api-trades-40",
+      "url": "https://shares.aktionariat.com/api/secondarymarkets/getTrades",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "akt-api-settings",
+      "url": "https://shares.aktionariat.com/api/brokerbotsettings?ticker=DAKS",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+    },
+    {
+      "id": "inv-o-cantra-portada-1211",
+      "url": "https://www.cantra.io/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "inv-o-centrifuge-pools-1211",
+      "url": "https://invest.centrifuge.io/pools",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "inv-o-globenewswire-norvault-1211",
+      "url": "https://www.globenewswire.com/search/organization/NORVAULT%20AG",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "inv-o-liqi-catalogo-1211",
+      "url": "https://tokens.liqi.com.br/tokens",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "inv-o-liqi-catalogo-hoy",
+      "url": "https://tokens.liqi.com.br/tokens",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "inv-o-liqi-clfixunq18-1211",
+      "url": "https://tokens.liqi.com.br/tokens/CLFIX?tranche=CLFIXUNQ18",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "inv-o-liqi-mov2unq14-1211",
+      "url": "https://tokens.liqi.com.br/tokens/MOV2?tranche=MOV2UNQ14",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "inv-o-liqi-mtgincunq18-1211",
+      "url": "https://tokens.liqi.com.br/tokens/MTGINC?tranche=MTGINCUNQ18",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "inv-o-liqi-peduunq09-1211",
+      "url": "https://tokens.liqi.com.br/tokens/PEDU?tranche=PEDUUNQ09",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "inv-o-liqi-recon1sr01-1211",
+      "url": "https://tokens.liqi.com.br/tokens/RECON1?tranche=RECON1SR01",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "inv-o-liqi-scunq21-1211",
+      "url": "https://tokens.liqi.com.br/tokens/SC?tranche=SCUNQ21",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "inv-o-mercadobitcoin-oferta-publica-1211",
+      "url": "https://www.mercadobitcoin.com.br/oferta-publica",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-nexbridge-rid-da-curl-403",
+      "url": "https://sv.nexbridge.finance/issuances/RID%20(ENG)%20-%20DA%20Series%20Apr%202026.pdf",
+      "http": 403,
+      "nota": "API pública leída con curl (agente por defecto, sin sesión); respondió 403 («Vercel Security Checkpoint»): no vale como prueba y no se reintentó con curl"
+    },
+    {
+      "id": "radar-zamanat-fondo-404",
+      "url": "https://www.zamanathq.com/zamanat-news/zamanat-fund-launch",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-mesh-sobre-502",
+      "url": "https://www.mesh.trade/about-us/",
+      "http": 502,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-mesh-sobre-502b",
+      "url": "https://www.mesh.trade/about-us/",
+      "http": 502,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "cnmv-busqueda-isin-chf",
+      "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LG6&lang=es",
+      "http": 400,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "cnmv-busqueda-isin-gbp",
+      "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LF8&lang=es",
+      "http": 400,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "cnmv-busqueda-isin-usd",
+      "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LE1&lang=es",
+      "http": 400,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "midas-docs-mtbill",
+      "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "midas-mtbill",
+      "url": "https://midas.app/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 38,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-11T08:48:06Z – 2026-12-11T08:48:11Z"
+}

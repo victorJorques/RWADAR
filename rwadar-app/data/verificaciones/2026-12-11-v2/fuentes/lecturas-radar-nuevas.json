@@ -1,0 +1,18 @@
+{
+ "zamanat-preguntas": {
+  "url": "https://www.zamanathq.com/faq",
+  "horaUtc": "2026-12-11T09:24:20Z",
+  "http": 200,
+  "archivo": "fuentes/zamanat-preguntas.txt",
+  "sha256": "a471441c6dfd77e26c008bb65b6e0c5ee7295055474a372b34e902cb69e5b197",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "zamanat-web": {
+  "url": "https://www.zamanathq.com/",
+  "horaUtc": "2026-12-11T09:24:14Z",
+  "http": 200,
+  "archivo": "fuentes/zamanat-web.txt",
+  "sha256": "943320e0ed6754633d23712edb0dd32fea5baf3900ae5f40bf65b5194c91f8a2",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

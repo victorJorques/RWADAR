@@ -1,0 +1,314 @@
+                                                                                                   APRIME FUND OVERVIEW
+
+
+
+
+Apollo IG MAPS Fund (APRIME)
+Managed by Superstate. APRIME gives qualified purchasers exposure to a diversified portfolio of AMAPS
+notes — Apollo’s structured credit program, which has issued approximately $35B since launch (Source: Apollo,
+as of December 7, 2026) — in a single vehicle with daily subscriptions and redemptions.
+
+
+
+
+OVERVIEW
+
+
+The Apollo IG MAPS Fund (“APRIME”) is an open-ended fund managed by Superstate that gives qualified purchasers
+access to AMAPS (Apollo Multi-Asset Prime Securities), Apollo’s structured credit product. APRIME targets a return of
+S+250 (SOFR + 250 bps), net of fees and expenses (see Summary of key terms for the basis and Important disclosures).
+
+APRIME is available in traditional book-entry and tokenized form on Ethereum, Solana, and Tempo, built on FundOS,
+Superstate’s tokenization infrastructure platform.
+
+Apollo Capital Management, L.P. is a limited, non-discretionary sub-adviser to the Fund and does not
+market or endorse it. Apollo is not an affiliate of Superstate Advisers LLC, the manager of the Fund.
+
+
+
+
+Why APRIME
+01      Access                               Diversified exposure to Apollo’s AMAPS structured credit program through a
+                                             single qualified-purchaser fund
+
+02      Daily dealing                        Daily NAV, with subscriptions and redemptions each market day through USD
+                                             or USDC, subject to the Fund’s liquidity terms
+
+03      Investment-grade core                Target of at least 70% of NAV in investment-grade assets (Class A and Class B
+                                             AMAPS notes), with 10–15% in sub-investment-grade notes (primarily BB-rated
+                                             Class C notes), and at least 10% Liquidity Reserve
+
+04      Simplicity                           One fund holding a portfolio of AMAPS notes across issuances and vintages,
+                                             without having to buy and track individual notes. Fees and expenses apply at
+                                             both the Fund level and the AMAPS level
+
+05      Onchain optionality                  Hold book-entry or tokenized shares in a wallet, transfer among allowlisted
+                                             wallets and, as integrations go live, use as collateral in approved DeFi venues
+
+
+
+
+S+250                         The Fund targets a return of S+250 (SOFR + 250 bps), net of fees and expenses.
+
+                              Hypothetical target as of December 7, 2026; not a guarantee. See disclosures.
+
+
+
+
+superstate.com       clients@superstate.co                                                                                     01
+                                                                                                APRIME FUND OVERVIEW
+
+
+
+
+What is AMAPS
+AMAPS is Apollo’s rated, multi-asset structured credit program. AMAPS builds on the durability of the CLO while delivering
+higher quality, more diversified collateral in a structure with less leverage.
+
+AMAPS vehicles provide access to a broadly diversified portfolio of credit assets, with 40–50% investment grade collateral,
+and 1,000+ underlying obligors in the latest vintages. AMAPS notes have received public ratings from Moody’s, S&P, Fitch
+and KBRA. Similar to CLOs, AMAPS provides a transparent view of underlying collateral for investors, and AMAPS notes
+are priced and traded daily in a liquid secondary market. Apollo has completed seven AMAPS issuances to date totaling
+approximately $35 billion.
+
+
+
+
+How APRIME is built
+Until now, owning AMAPS notes directly meant identifying individual deals and tranches and managing each
+position separately. APRIME holds a portfolio of AMAPS notes in one fund, designed to give qualified purchasers
+accruing income from structured credit without having to buy and track individual notes.
+
+
+  Apollo’s credit                    AMAPS                           APRIME                           Investors
+  Corporate credit,                  Rated notes                     AMAPS notes                      Book-entry or
+  asset-backed                       (Class A, B,                    across vintages                  tokenized shares,
+  finance, private                   C) secured                      plus a Liquidity                 with daily
+  and syndicated                     by diversified                  Reserve; at least                subscriptions
+  lending,                           credit pools                    80% investment                   and redemptions
+  and more                                                           grade overall
+
+
+
+
+Target portfolio construction
+Investment-grade AMAPS
+                                                                                                                   70–80%
+notes (Class A & Class B)
+
+Sub-investment-grade
+                                                                                                                   10–15%
+AMAPS notes (Class C)
+
+Liquidity Reserve                                                                                                      10%
+
+Targets are subject to change without notice. The Fund’s Liquidity Reserve (approximately 10% of NAV) may
+hold cash, U.S. Treasury bills, money market funds and other short-duration high-quality instruments that
+may not carry a credit rating.
+
+
+
+
+superstate.com      clients@superstate.co                                                                                 02
+                                                                                                   APRIME FUND OVERVIEW
+
+
+
+
+Investment strategy
+APRIME seeks to generate accruing income with daily dealing through a diversified portfolio of AMAPS notes,
+with at least 80% of NAV in investment-grade investments. The Fund targets a return of S+250 (SOFR + 250 bps),
+net of fees and expenses.
+
+01      Diversified, IG-                    The Fund invests across AMAPS note classes and issuances. Each AMAPS
+        focused AMAPS exposure              issuance holds a diversified pool of corporate credit, asset-backed finance, and
+                                            high-conviction investment-grade assets originated and managed across
+                                            Apollo’s credit platform
+
+02      Structural protections              AMAPS notes are secured by the issuer’s assets, rank senior to an equity
+        at the AMAPS level                  cushion, and are protected by loan-to-value tests that redirect cash flow to
+                                            senior classes
+
+03      Transparent and rated               AMAPS notes are priced daily with real transparency into the underlying, and
+                                            the Class A, B, and C AMAPS notes of recent issuances carry public ratings
+                                            from S&P, Moody’s, Fitch, and KBRA
+
+04      A dedicated Liquidity Reserve       Around 10% of the portfolio is targeted to a Liquidity Reserve of cash, U.S.
+                                            Treasury bills, money market funds and other short-duration high-quality
+                                            instruments that may not carry a credit rating. The Liquidity Reserve is
+                                            designed to support daily subscriptions and redemptions in USD or USDC each
+                                            market day
+
+
+
+
+Book-entry or onchain
+APRIME’s shares can be tokenized on multiple networks, powered by Superstate’s tokenization infrastructure and SEC-
+registered transfer agent. When investors choose to tokenize, instead of holding traditional book-entry shares, onchain
+ownership is recorded in real time using Superstate’s onchain recordkeeping system.
+
+Eligible investors can hold shares in a wallet, transfer them among allowlisted wallets and, as integrations go live, use them
+as collateral in approved DeFi venues.
+
+
+
+
+Ethereum         Solana           Tempo            Book-Entry
+
+
+
+
+superstate.com     clients@superstate.co                                                                                    03
+                                                                                                    APRIME FUND OVERVIEW
+
+
+
+
+Summary of key terms
+Structure                            Open-ended private fund exempt under Section 3(c)(7) of the Investment Company Act
+                                     of 1940; Delaware, USA
+
+Target return                        S+250 (SOFR + 250 bps), net of fees and expenses: the 0.15% management fee,
+                                     Fund expenses up to the 0.20% Expense Cap, and any AMAPS-level fees. Based
+                                     on daily SOFR, annualized over 1 year, as of December 7, 2026. Hypothetical; see
+                                     Important disclosures
+
+Eligible investors                   Qualified purchasers in supported jurisdictions
+
+Minimum investment                   $100,000
+
+Subscriptions                        Daily, 3pm ET cutoff; USD or USDC
+
+Redemptions                          Daily, 3pm ET cutoff; USD or USDC
+
+Valuation / NAV                      Daily
+
+Distributions                        None; income is accrued daily and reflected in NAV (accumulating)
+
+Management fee                       0.15% per annum of NAV, accrued daily and payable monthly in arrears; no
+                                     performance-based fee
+
+Fund expenses                        See PPM for further details
+
+Availability                         Book-Entry; tokenized on Ethereum, Solana, and Tempo
+
+Investor reporting                   Daily NAV; monthly holdings and portfolio report; annual audited financial statements
+
+
+
+Service providers
+Investment manager                   Superstate Advisers LLC
+
+Sub-adviser                          Apollo Capital Management, L.P. (limited, non-discretionary)
+
+Transfer agent                       Superstate Services LLC
+
+Custodian                            The Bank of New York Mellon
+
+NAV calculation agent                The Bank of New York Mellon
+
+
+
+
+superstate.com       clients@superstate.co                                                                                   04
+                                                                                                     APRIME FUND OVERVIEW
+
+
+
+
+Important disclosures
+Adviser and fund. The Apollo IG MAPS Fund (“APRIME” or the “Fund”) is managed by Superstate Advisers LLC
+(“Superstate”), an investment adviser registered with the U.S. Securities and Exchange Commission. Registration does not
+imply that the SEC has approved Superstate or that Superstate has any particular level of skill or training. Superstate is
+responsible for the Fund’s investment management, operations, and this document. Further information about Superstate
+is available at adviserinfo.sec.gov, including its Form ADV Part 2A. Nothing in this document waives any right an investor
+may have under federal or state securities laws.
+
+Apollo’s role and use of its name. Apollo Capital Management, L.P. (“Apollo”) provides limited, non-discretionary sub-
+advisory services to Superstate limited to information and analytical support regarding AMAPS, and has no investment
+discretion or decision-making authority over the Fund. Apollo separately sponsors and manages Apollo Multi-Asset Prime
+Securities (“AMAPS”), a series of rated notes issued by special-purpose vehicles. Certain AMAPS vintages are also co-
+managed by Redding Ridge Asset Management, LLC. Apollo and its affiliates also manage the underlying funds in which
+the AMAPS issuers invest. The Fund is a passive investor in AMAPS notes and has no control over how Apollo manages the
+issuers or the underlying funds. Apollo does not market, recommend, endorse, or solicit investments in the Fund. Apollo is
+not responsible for statements about the Fund other than information about AMAPS provided by Apollo.
+
+Conflicts of interest. Superstate and Apollo have conflicts of interest relating to the Fund, including: Apollo is paid by
+Superstate for sub-advisory services from Superstate’s fee. In addition, Apollo and its affiliates earn fees and returns from
+managing the AMAPS issuers and the underlying funds, and from investing in AMAPS. The Fund’s purchases of AMAPS
+notes may increase demand for, or support the issuance of, Apollo-sponsored products. Athene, an Apollo affiliate, has
+publicly stated that it holds a significant investment in each underlying AMAPS tranche. Its interests may differ from the
+Fund’s. These conflicts may influence decisions, valuations, and the terms of the AMAPS notes the Fund holds. Additional
+details are in the offering documents, and Superstate’s Form ADV Part 2A.
+
+Portfolio and allocations. The Fund expects to invest substantially all of its assets, other than a liquidity reserve targeted at
+approximately 10% of NAV, in AMAPS notes. The liquidity reserve may hold cash, cash equivalents, money market funds,
+short-dated U.S. Treasury securities, and other credit instruments. Ratings are opinions of rating agencies, may change or
+be withdrawn, and are not guarantees of credit quality. Credit ratings for the AMAPS notes began with AMAPS 3 and have
+included ratings from S&P, Moody’s, Fitch, and KBRA. AMAPS 1 and AMAPS 2 were unrated. The AMAPS program has a
+limited track record and has yet to be tested through a full credit cycle. The Fund has no operating history.
+
+Target return (hypothetical performance). The Fund targets a return of SOFR + 250 bps, net of fees and expenses. The
+target is hypothetical, is not based on actual results of the Fund or any account, and is not a guarantee. It was calculated as
+of December 7, 2026 and assumes: (i) secondary AMAPS spreads of Class A as SOFR + 200 bps, Class B as SOFR + 300
+bps, and Class C as SOFR + 500 bps; (ii) the target allocation above; (iii) the liquidity reserve earns approximately SOFR; (iv)
+SOFR of 3.91% and no change in SOFR; (v) no credit losses; and (vi) fees and expenses at the maximum levels, which are a
+management fee of 0.15% of NAV, Fund expenses capped at 0.20% of NAV (the “Expense Cap”), and a total expense ratio
+capped at 0.35% excluding fees of acquired funds and AMAPS-level fees. Hypothetical results have limits: they do not
+reflect actual trading, liquidity, or market conditions, rely on assumptions that may prove wrong, and were prepared with
+hindsight about the structure. Actual returns may differ materially, including due to credit losses, changes in spreads or
+SOFR, valuation changes, and liquidity costs. The target is not suitable for every investor, and investors should consider
+whether it is relevant to their own objectives. Superstate will update the target when assumptions change. Further
+information on the assumptions and methodology is available on request.
+
+
+
+superstate.com      clients@superstate.co                                                                                      05
+                                                                                                      APRIME FUND OVERVIEW
+
+
+
+
+IMPORTANT DISCLOSURES (CONTINUED)
+
+Principal risks. Investing involves risk, including loss of principal. Material risks include:
+
+
+• Credit risk, with the subordinated Class C notes bearing the highest risk of loss.
+• LTV tests, which can divert cash flow to senior classes.
+• Concentration in one sponsor’s structures, and reliance on Apollo’s underwriting and internal ratings.
+
+• The short track record of AMAPS and the Fund.
+• Valuation risk, since the notes may trade infrequently.
+• Interest-rate and SOFR risk.
+• Term, reinvestment, and extension risk.
+• Lack of protections under the Investment Company Act of 1940.
+• Transfer restrictions.
+• Risks of tokenization, such as smart contract, wallet, network, and recordkeeping risk.
+
+• Stablecoin and bank counterparty risk.
+
+Diversification does not ensure profit or protect against loss.
+
+Liquidity and redemptions. The Fund offers daily subscriptions and redemptions, but the sleeve is only a portion of assets,
+and most investments are in notes that may be hard to sell. Under stressed conditions, the Fund may limit, defer, gate, or
+suspend redemptions, and redemption proceeds may be delayed. AMAPS notes depend on cash flows from underlying
+Apollo-managed funds, which may limit redemptions. “Daily dealing” describes the Fund’s dealing schedule and is not a
+guarantee that redemptions will be paid in full on any given day.
+
+Stablecoins and third parties. Superstate is not an FDIC-insured bank. Subscriptions and redemptions in USDC are
+processed through Erebor Bank, N.A., a third party. Shares and stablecoins are not FDIC-insured, are not deposits, are
+not guaranteed by any bank, and may lose value. These transactions are subject to the restrictions and risks in the
+Fund’s documents.
+
+Offering restrictions. This document is not an offer to sell or a solicitation of an offer to buy any security. Any offer will be
+made only through the Fund’s confidential offering documents, which control in case of conflict and which should be read
+before investing. The Fund is a private fund relying on Section 3(c)(7) of the Investment Company Act of 1940, and its
+shares have not been registered under the Securities Act of 1933 or any state or non-U.S. securities laws, and are available
+only to qualified purchasers who meet the eligibility criteria and who are in supported jurisdictions.
+
+
+
+
+superstate.com      clients@superstate.co                                                                                      06
+

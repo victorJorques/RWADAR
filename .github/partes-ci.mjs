@@ -94,6 +94,8 @@ export const PESOS = Object.freeze({
   'node probar-textos-radar-47.mjs': 3.5,
   // Textos del radar de Cashlink, Tangany y Superstate (migración 48, 10/12/2026): una sola base.
   'node probar-textos-radar-48.mjs': 3.5,
+  // Textos del radar de Bit2Me STX, Securitize, Figure, Reality y Zamanat (migración 49, 11/12/2026): una sola base.
+  'node probar-textos-radar-49.mjs': 3.5,
   // La secuencia de tokens (migración 37, 20/11/2026).
   'node probar-mercado-directo-secuencia.mjs': 9,
   'node --test probar-mapa-buscar.test.cjs': 0.2,

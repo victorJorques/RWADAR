@@ -1,0 +1,26 @@
+{
+ "radar-zamanat-fondo-404": {
+  "url": "https://www.zamanathq.com/zamanat-news/zamanat-fund-launch",
+  "horaUtc": "2026-12-11T09:19:18Z",
+  "http": 404,
+  "archivo": "fuentes/radar-zamanat-fondo-404.txt",
+  "sha256": "b7839e3075c0cbf8369cf399b0b4a36d1cfd58ed873332880e0d1e77da8c4f67",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-mesh-sobre-502": {
+  "url": "https://www.mesh.trade/about-us/",
+  "horaUtc": "2026-12-11T09:19:06Z",
+  "http": 502,
+  "archivo": "fuentes/radar-mesh-sobre-502.txt",
+  "sha256": "53bf0093ee81e5a202402de8b0b06bfa46b6ba796ebfe1606722b05a42172181",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-mesh-sobre-502b": {
+  "url": "https://www.mesh.trade/about-us/",
+  "horaUtc": "2026-12-11T09:24:03Z",
+  "http": 502,
+  "archivo": "fuentes/radar-mesh-sobre-502b.txt",
+  "sha256": "53bf0093ee81e5a202402de8b0b06bfa46b6ba796ebfe1606722b05a42172181",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

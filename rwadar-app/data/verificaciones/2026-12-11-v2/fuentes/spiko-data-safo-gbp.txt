@@ -1,0 +1,135 @@
+Log in
+Sign up
+All products
+Smart Cash EUR
+Smart Cash USD
+Smart Cash GBP
+Smart Cash CHF
+EU T-Bills
+US T-Bills
+UK T-Bills
+Cash & Carry EUR
+Cash & Carry USD
+GBP
+ISIN FR0014015LF8
+Spiko Smart Cash GBP
+
+GBP UCITS
+
+Learn more about Spiko Smart Cash GBP on spiko.io.
+
+AUM
+£58.02M
+£58,017,675
+USERS
+586
+30D YIELD
+4.44%
+Annualised
+LATEST NAV
+1.0312
+2026-12-10
+NAV, last 2 months
+
+Daily net asset value per share, in GBP.
+
+2026-10-15
+2026-10-22
+2026-10-29
+2026-11-05
+2026-11-12
+2026-11-19
+2026-11-26
+2026-12-03
+2026-12-10
+1.0239
+1.0259
+1.0279
+1.0315
+AUM, last 2 months
+
+Total AUM in this product, in GBP.
+
+2026-10-20
+2026-11-02
+2026-11-13
+2026-11-26
+2026-12-10
+0
+10M
+20M
+30M
+40M
+50M
+Users, last 2 months
+
+Number of users holding this product.
+
+2026-10-20
+2026-11-02
+2026-11-13
+2026-11-26
+2026-12-10
+0
+100
+200
+300
+400
+500
+600
+Cumulative interest accrued
+
+Total interest accrued since the product's launch, in GBP.
+
+2026-10-13
+2026-10-19
+2026-10-23
+2026-10-30
+2026-11-05
+2026-11-11
+2026-11-17
+2026-11-23
+2026-11-27
+2026-12-03
+2026-12-10
+400K
+450K
+500K
+550K
+600K
+650K
+700K
+Share class details
+ISIN
+FR0014015LF8
+CURRENCY
+GBP
+AMF CLASSIFICATION
+UCITS
+REFERENCE INDEX
+Capitalized SONIA + 0.50%
+USE OF INCOME
+Accumulating
+MANAGEMENT FEES
+0.25%
+SUBSCRIPTION FEES
+0.00%
+REDEMPTION FEES
+0.00%
+MINIMUM INITIAL SUBSCRIPTION
+1 GBP
+NAV DECIMALS
+6
+SHARE DECIMALS
+5
+
+Total interest accrued since launch: £706.5K (£706,477).
+
+Source: Spiko Public API v0 · cached server-side
+
+© Spiko 2026
+Legal Notice
+Terms of Use
+Privacy
+Dune workspace ↗
+400K

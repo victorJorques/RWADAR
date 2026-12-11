@@ -1,0 +1,11 @@
+{
+ "radar-nexbridge-rid-da-curl-403": {
+  "url": "https://sv.nexbridge.finance/issuances/RID%20(ENG)%20-%20DA%20Series%20Apr%202026.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-11T09:11:04Z",
+  "http": 403,
+  "archivo": "fuentes/radar-nexbridge-rid-da-curl-403.txt",
+  "sha256": "8a9acf5739b500df46996cd724818628fbed3d363c66ca8b4d4b58631d882b19",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión); respondió 403 («Vercel Security Checkpoint»): no vale como prueba y no se reintentó con curl"
+ }
+}

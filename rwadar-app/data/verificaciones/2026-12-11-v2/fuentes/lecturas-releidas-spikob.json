@@ -1,0 +1,131 @@
+{
+ "amf-geco-eutbl": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c79399",
+  "horaUtc": "2026-12-11T09:11:16Z",
+  "http": 200,
+  "archivo": "fuentes/amf-geco-eutbl.txt",
+  "sha256": "1a50f064a40b6e7d0830ddf8f677e65e165fca1ede094e65ba921061fe46193d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "amf-geco-safo": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c124199",
+  "horaUtc": "2026-12-11T09:11:21Z",
+  "http": 200,
+  "archivo": "fuentes/amf-geco-safo.txt",
+  "sha256": "78c6da5672eb5ca4e17d05c591097e2a304fefc150941b5d436e75785bea09bc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "amf-geco-ustbl": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c79398",
+  "horaUtc": "2026-12-11T09:11:26Z",
+  "http": 200,
+  "archivo": "fuentes/amf-geco-ustbl.txt",
+  "sha256": "c448c2a9c92cf8943acb7c8f918e893f5868e9f777e2a6f1e52f37afdb80cf9d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-clp-v17": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&vista=17&lang=es",
+  "horaUtc": "2026-12-11T09:11:33Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-clp-v17.txt",
+  "sha256": "73f74cf77f323a367b1748eda3895dba648ffaa9046eb5d369cfb5d2109ca693",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-finance-clp": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
+  "horaUtc": "2026-12-11T09:11:39Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-finance-clp.txt",
+  "sha256": "bd0c8d569ada953fd4b00d7210ce594d87e5161be3b37cd5ad89266ad6f71c04",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-sicav": {
+  "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+  "horaUtc": "2026-12-11T09:12:16Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-sicav.txt",
+  "sha256": "c6f73c81433a72e9f5bb5a56e82624f2c9ea673dbcf082038868317341cee283",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-uktbl": {
+  "url": "https://data.spiko.io/uktbl/",
+  "horaUtc": "2026-12-11T09:12:21Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-uktbl.txt",
+  "sha256": "c598b2548fa14817ee469469339e9b61eb18fb16a927332e81bf18d06d3fe095",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-docs-mmfs": {
+  "url": "https://docs.spiko.io/documentation/product_overview/tbills/spiko_MMFs/",
+  "horaUtc": "2026-12-11T09:12:27Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-docs-mmfs.txt",
+  "sha256": "05f3a0306ff5da17c132f888188e138d3d33df442a24cdd987d9924f4b4711d6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-kid-uktbl": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+  "horaUtc": "2026-12-11T09:12:28Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-kid-uktbl.txt",
+  "sha256": "9a861ff7e31e53d131192b097eb84d820d06b21ff82ff79e0fb534a18a89cc94",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "spiko-web-dollar": {
+  "url": "https://www.spiko.io/es/spiko-dollar",
+  "horaUtc": "2026-12-11T09:12:33Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-dollar.txt",
+  "sha256": "fb6186923d84f18f39d2eade8f37173e4a69845878ec6d860bc071bb1d823fc7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-euro": {
+  "url": "https://www.spiko.io/es/spiko-euro",
+  "horaUtc": "2026-12-11T09:12:38Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-euro.txt",
+  "sha256": "0a0f26775503b1fcc7cdfe003e1059eb93af0928dd9d8cecb2b4fe5372ce10b4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-eutbl": {
+  "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+  "horaUtc": "2026-12-11T09:12:43Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-eutbl.txt",
+  "sha256": "90294e22c63408f9c731dbf79aa7701f43fda32ac8c0989f6eb15b0ee6dbef35",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-particulares": {
+  "url": "https://www.spiko.io/es/usos-principales/particulares",
+  "horaUtc": "2026-12-11T09:12:47Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-particulares.txt",
+  "sha256": "d4a4775e4982173b65bbca34a56286925b9cf4eae843fd6156a249e25edb948b",
+  "nota": "texto visible con Chromium, sin sesión; copia con el nombre de una persona recortado (la huella de la lectura completa está en sha256Lectura)",
+  "sha256Lectura": "3f7c5b31c119b99c189b9f1180cb369d769308a807b73d62d5cc013aab73d182"
+ },
+ "spiko-web-pound": {
+  "url": "https://www.spiko.io/es/spiko-pound",
+  "horaUtc": "2026-12-11T09:12:52Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-pound.txt",
+  "sha256": "5eab9ba6835e9cb364c9588a04889c004a90e4ff185bce50fe561a2885509a8c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-swiss": {
+  "url": "https://www.spiko.io/es/spiko-swiss-franc",
+  "horaUtc": "2026-12-11T09:12:58Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-swiss.txt",
+  "sha256": "b467bf9957623d70164adc4f4d7549995079ccdf9dffb27fb684c58517666c58",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-web-ustbl": {
+  "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-dollar",
+  "horaUtc": "2026-12-11T09:13:03Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-web-ustbl.txt",
+  "sha256": "dd865f71e39e69c345ca9399e136c18822554b44f1ca1552c2677bf1e8ee9d12",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

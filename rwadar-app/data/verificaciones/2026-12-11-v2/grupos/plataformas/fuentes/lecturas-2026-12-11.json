@@ -1,0 +1,353 @@
+{
+ "3era-web": {
+  "url": "https://3era.com/",
+  "horaUtc": "2026-12-11T09:03:42Z",
+  "http": 403,
+  "archivo": "fuentes/3era-web.txt",
+  "sha256": "94f8b0f47a99603027b650ad3add4e80e79b51c29f5c385d036b9d69df773cb8",
+  "nota": "403 de CloudFront: no se pudo leer y no se insiste",
+  "bytes": 513
+ },
+ "3era-web-www": {
+  "url": "https://www.3era.com/",
+  "horaUtc": "2026-12-11T09:05:09Z",
+  "http": 403,
+  "archivo": "fuentes/3era-web-www.txt",
+  "sha256": "f52cc0e83b9b97162be26b3d53ef2f35e33b00076348dbb4f35da4d390fae9a4",
+  "nota": "403 de CloudFront (variante www del mismo dominio): no se pudo leer y no se insiste",
+  "bytes": 513
+ },
+ "adgm-3era": {
+  "url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/3era-limited-260024",
+  "horaUtc": "2026-12-11T09:03:11Z",
+  "http": 200,
+  "archivo": "fuentes/adgm-3era.txt",
+  "sha256": "df831b9bce05beeb1c0ad1fae87da97cd92a23c8ecc96fe13fc01097b8e056ef",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 1677
+ },
+ "adgm-finstreet": {
+  "url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/finstreet-capital-limited-220148",
+  "horaUtc": "2026-12-11T09:03:16Z",
+  "http": 200,
+  "archivo": "fuentes/adgm-finstreet.txt",
+  "sha256": "ef8797c4c25b8d048587c5dc72fb3fb51f4c54ec53d74db5dec2315bb42c27c0",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 2334
+ },
+ "allfunds-blockchain": {
+  "url": "https://allfunds.com/en/distributors/blockchain",
+  "horaUtc": "2026-12-11T09:03:17Z",
+  "http": 200,
+  "archivo": "fuentes/allfunds-blockchain.txt",
+  "sha256": "5e212dd0bed498c6148e3a9df7af198c198c3011a2e2f383da0614dae8e44fef",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 11303
+ },
+ "allfunds-harmonia": {
+  "url": "https://allfunds.com/es/blog/2026/04/12/Allfunds_Harmonia",
+  "horaUtc": "2026-12-11T09:03:12Z",
+  "http": 200,
+  "archivo": "fuentes/allfunds-harmonia.txt",
+  "sha256": "516768f14005cad399abf17bb57a7e031e25cb842458429fce62a1b4e75c2750",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 5305
+ },
+ "amina-fondos-monetarios": {
+  "url": "https://aminagroup.com/press/amina-brings-tokenised-money-market-funds-from-leading-asset-managers-directly-to-eligible-clients/",
+  "horaUtc": "2026-12-11T09:03:10Z",
+  "http": 200,
+  "archivo": "fuentes/amina-fondos-monetarios.txt",
+  "sha256": "0f9d3afeb848f3b6ac054b16a1807e310eb2a1c118591082493cf101aa4a11e0",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 11321
+ },
+ "amina-regulatorio": {
+  "url": "https://aminagroup.com/regulatory-disclosure/",
+  "horaUtc": "2026-12-11T09:05:15Z",
+  "http": 200,
+  "archivo": "fuentes/amina-regulatorio.txt",
+  "sha256": "1d40b1719b6ca62a60280233aa10657dc3fb9433cf5d73b4632bdc241336ca86",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 6030
+ },
+ "amina-tokenizacion": {
+  "url": "https://aminagroup.com/individuals/tokenization/",
+  "horaUtc": "2026-12-11T09:05:10Z",
+  "http": 200,
+  "archivo": "fuentes/amina-tokenizacion.txt",
+  "sha256": "c666308c78bfed700f3979e79aaa5b38a06ae6616505e04407339f6461179835",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 7935
+ },
+ "amina-web": {
+  "url": "https://aminagroup.com/",
+  "horaUtc": "2026-12-11T09:03:15Z",
+  "http": 200,
+  "archivo": "fuentes/amina-web.txt",
+  "sha256": "be40fc681585130f04305fc212e6d19192d64308d68a8204d1ab69d27a4a7af6",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 9251
+ },
+ "ccil-web": {
+  "url": "https://www.ccilindia.com/en/home",
+  "horaUtc": "2026-12-11T09:06:02Z",
+  "http": 200,
+  "archivo": "fuentes/ccil-web.txt",
+  "sha256": "62a94754444c9467805e87ef94d67ddb2e46b2f46837b9f20b10036a0dc669eb",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 2682
+ },
+ "centrifuge-pools": {
+  "url": "https://invest.centrifuge.io/pools",
+  "horaUtc": "2026-12-11T09:03:43Z",
+  "http": 403,
+  "archivo": "fuentes/centrifuge-pools.txt",
+  "sha256": "62ea3dbdc278f8d964eb05c0de60d15658fc8fe07a3177108b91e60b614d60ed",
+  "nota": "403 de Cloudflare («you have been blocked»): no se pudo leer y no se elude",
+  "bytes": 665
+ },
+ "centrifuge-web-hoy": {
+  "url": "https://centrifuge.io",
+  "horaUtc": "2026-12-11T09:03:48Z",
+  "http": 403,
+  "archivo": "fuentes/centrifuge-web-hoy.txt",
+  "sha256": "75297ee8f1b08cceadf7462c3fd8feb41aa98250c89bb8f80a656a26465c4c04",
+  "nota": "403 de Cloudflare («you have been blocked»): no se pudo leer y no se elude",
+  "bytes": 694
+ },
+ "cleanverse-web": {
+  "url": "https://www.cleanverse.com/",
+  "horaUtc": "2026-12-11T09:05:16Z",
+  "http": 200,
+  "archivo": "fuentes/cleanverse-web.txt",
+  "sha256": "4c29b0cf4509c21202a5c5a0625f7d58f30bc65e5bab31862cf716346c448d22",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 3848
+ },
+ "cnmv-bit2me-stx": {
+  "url": "https://www.cnmv.es/Portal/consultas/esi/esis?nif=A56759137",
+  "horaUtc": "2026-12-11T09:03:40Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-bit2me-stx.txt",
+  "sha256": "9ffeb1747e17f562e25120e0aeafb89346f9cefa3ca2588009a9126efdae94b6",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 1905
+ },
+ "cssf-stokr": {
+  "url": "https://edesk.apps.cssf.lu/search-entities/search?lng=en&q=STOKR&st=advanced&entNames=ms",
+  "horaUtc": "2026-12-11T09:07:00Z",
+  "http": 502,
+  "archivo": "fuentes/cssf-stokr.txt",
+  "sha256": "53bf0093ee81e5a202402de8b0b06bfa46b6ba796ebfe1606722b05a42172181",
+  "nota": "502 («upstream request failed»): el buscador de entidades de la CSSF no respondió hoy",
+  "bytes": 23
+ },
+ "esma-dlt-autorizadas": {
+  "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
+  "horaUtc": "2026-12-11T09:03:40Z",
+  "http": 200,
+  "archivo": "fuentes/esma-dlt-autorizadas.txt",
+  "sha256": "0f6a09bb7425f806a9735a1d08f0470cfe24cceeb0c9213fefa2231710d41e7f",
+  "nota": "PDF público, texto con pdftotext",
+  "bytes": 33239
+ },
+ "figure-bonos-aaa": {
+  "url": "https://rss.globenewswire.com/news-release/2026/12/10/3419392/0/en/figure-issues-first-aaa-rated-bonds-on-chain-as-part-of-latest-securitization-establishing-path-toward-fully-tokenized-issuance.html",
+  "horaUtc": "2026-12-11T09:03:38Z",
+  "http": 200,
+  "archivo": "fuentes/figure-bonos-aaa.txt",
+  "sha256": "7f589d52f1af11ac94997ead5e9eec1963625b6d744ec802aa9f9760af24c22d",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 11188
+ },
+ "finloop-noticias": {
+  "url": "https://finlooprwa.com/news",
+  "horaUtc": "2026-12-11T09:05:35Z",
+  "http": 200,
+  "archivo": "fuentes/finloop-noticias.txt",
+  "sha256": "3424691b078920db75a6281e3fb4a36dfa89843c78f27688df216e0a9093bd5b",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 1627
+ },
+ "finma-bancos": {
+  "url": "https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/pdf/beh.pdf",
+  "horaUtc": "2026-12-11T09:03:16Z",
+  "http": 200,
+  "archivo": "fuentes/finma-bancos.txt",
+  "sha256": "f9eb377badc70747c5f4fb08a1bc26a8cd9f5a86284ce45b6f3b39aa4de17388",
+  "nota": "PDF público, texto con pdftotext",
+  "bytes": 81788
+ },
+ "finstreet-web": {
+  "url": "https://www.finstreet.ae/",
+  "horaUtc": "2026-12-11T09:03:48Z",
+  "http": 200,
+  "archivo": "fuentes/finstreet-web.txt",
+  "sha256": "dac381d08b7bca532f458062cc678ed609f112675a1231f23400dbb54defb06a",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 3048
+ },
+ "fma-assetera": {
+  "url": "https://www.fma.gv.at/en/announcement-about-the-granting-of-a-licence-as-an-investment-firm-within-the-scope-of-the-regulatory-sandbox-assetera-gmbh/",
+  "horaUtc": "2026-12-11T09:03:38Z",
+  "http": 403,
+  "archivo": "fuentes/fma-assetera.txt",
+  "sha256": "05e86707bb7bab26ce006992c0e0db6c464fb311474b5c107bc20ce4f1684db8",
+  "nota": "403 con página de verificación anti-bots de Cloudflare: no se pudo leer y no se elude",
+  "bytes": 292
+ },
+ "justoken-ar": {
+  "url": "https://www.justoken.com/ar",
+  "horaUtc": "2026-12-11T09:07:18Z",
+  "http": 200,
+  "archivo": "fuentes/justoken-ar.txt",
+  "sha256": "368fe30f8e790abcd0b640d5b809c829ed9896315ffd4e1b45aa141a8549fef8",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 5967
+ },
+ "justoken-web": {
+  "url": "https://www.justoken.com/",
+  "horaUtc": "2026-12-11T09:03:10Z",
+  "http": 200,
+  "archivo": "fuentes/justoken-web.txt",
+  "sha256": "82b13ea7dabf0e14d1aa3cbd04acc3737d5a35a629b95f920ac51909e7efe6b8",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 5245
+ },
+ "justoken-ypf-xrpl": {
+  "url": "https://www.justoken.com/press-releases/ypf-luz-and-justoken-announce-one-of-the-worlds-largest-tokenized-energy-asset-projects-on-the-xrp-ledger",
+  "horaUtc": "2026-12-11T09:05:33Z",
+  "http": 200,
+  "archivo": "fuentes/justoken-ypf-xrpl.txt",
+  "sha256": "970a55ca00e9a36c258015c2859676f9b2bb97567cf3cbd38293e2af2f81f67a",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 4619
+ },
+ "mercadobitcoin-oferta-publica": {
+  "url": "https://www.mercadobitcoin.com.br/oferta-publica",
+  "horaUtc": "2026-12-11T09:03:16Z",
+  "http": 403,
+  "archivo": "fuentes/mercadobitcoin-oferta-publica.txt",
+  "sha256": "3b706e5516cd9fcc024491eb2472ea2ae474a531f033220f01f15ea5020b3cc0",
+  "nota": "403 de Cloudflare («you have been blocked»): no se pudo leer y no se elude",
+  "bytes": 702
+ },
+ "oceanpoint-about": {
+  "url": "https://oceanpoint.fi/about",
+  "horaUtc": "2026-12-11T09:05:20Z",
+  "http": 200,
+  "archivo": "fuentes/oceanpoint-about.txt",
+  "sha256": "9c8dbb6d2313383de3ab8324b40a025239a4a8de5982def4db3192d863963d2d",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 3398
+ },
+ "oceanpoint-aviso-protocolo": {
+  "url": "https://oceanpoint.fi/disclaimer",
+  "horaUtc": "2026-12-11T09:05:29Z",
+  "http": 200,
+  "archivo": "fuentes/oceanpoint-aviso-protocolo.txt",
+  "sha256": "dc21846ff15ee3709ba0865964fc4df22d40d460a021c0e6938bd799eed3f3fe",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 3070
+ },
+ "oceanpoint-mercado": {
+  "url": "https://marketplace.oceanpoint.fi/",
+  "horaUtc": "2026-12-11T09:06:55Z",
+  "http": 200,
+  "archivo": "fuentes/oceanpoint-mercado.txt",
+  "sha256": "d005e0188421ac96734a7e5878341ffccd9c4f0fe262aae07a7214f581f00507",
+  "nota": "solo pinta la pantalla de inicio de sesión: el mercado no se puede ver como visitante; no se crea cuenta",
+  "bytes": 184
+ },
+ "oceanpoint-terminos": {
+  "url": "https://oceanpoint.fi/terms",
+  "horaUtc": "2026-12-11T09:05:24Z",
+  "http": 200,
+  "archivo": "fuentes/oceanpoint-terminos.txt",
+  "sha256": "9064eb935bfa723d0088ed1e58fa528e3113819ae1a0bf19d3df60d54ffe24e1",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 10605
+ },
+ "oceanpoint-trade": {
+  "url": "https://oceanpoint.fi/trade",
+  "horaUtc": "2026-12-11T09:03:25Z",
+  "http": 200,
+  "archivo": "fuentes/oceanpoint-trade.txt",
+  "sha256": "8518dc7ac6a1a3ccb21283762d26e4456a1ecfee57ec63ffd7cec47dcf0bde98",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 2932
+ },
+ "oceanpoint-web": {
+  "url": "https://oceanpoint.fi/",
+  "horaUtc": "2026-12-11T09:03:20Z",
+  "http": 200,
+  "archivo": "fuentes/oceanpoint-web.txt",
+  "sha256": "4c29245f8c3709284861ee4e1689ed0b4c554fb621df365d27d5e2efe6c41ad8",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 6439
+ },
+ "realunit-comprar": {
+  "url": "https://realunit.ch/token-kaufen/",
+  "horaUtc": "2026-12-11T09:05:48Z",
+  "http": 200,
+  "archivo": "fuentes/realunit-comprar.txt",
+  "sha256": "f8905f62acba92d77c8017e76fb1d0165366a0c34708d18b0764b1e482473d4d",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 11285
+ },
+ "realunit-descargas": {
+  "url": "https://realunit.ch/ueber-uns/downloads/",
+  "horaUtc": "2026-12-11T09:08:22Z",
+  "http": 200,
+  "archivo": "fuentes/realunit-descargas.txt",
+  "sha256": "5e3e80b4abc46e3e6a67b85df12d8569393d073c85eb2856e37787d6b7795aae",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 10024
+ },
+ "realunit-web": {
+  "url": "https://realunit.ch/",
+  "horaUtc": "2026-12-11T09:07:13Z",
+  "http": 200,
+  "archivo": "fuentes/realunit-web.txt",
+  "sha256": "e93b6f61aa91347f3c84b9f67853af714f610a1e66b928cb47cec0ecc14ee36f",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 15712
+ },
+ "securitize-finstreet": {
+  "url": "https://www.prnewswire.com/news-releases/securitize-and-finstreet-announce-strategic-partnership-to-expand-access-to-tokenized-capital-markets-302962745.html",
+  "horaUtc": "2026-12-11T09:03:21Z",
+  "http": 200,
+  "archivo": "fuentes/securitize-finstreet.txt",
+  "sha256": "b24f1a1bc99f8417b975dc06ad67d5a79291d4823112006bce5a9587e7a7b4e0",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados (SHA-256 recalculado)",
+  "bytes": 8434
+ },
+ "stake-tokenized-hoy": {
+  "url": "https://getstake.com/tokenized",
+  "horaUtc": "2026-12-11T09:03:45Z",
+  "http": 200,
+  "archivo": "fuentes/stake-tokenized-hoy.txt",
+  "sha256": "4132de1395ed34bd8772531f2d15b79d2ae87aede9b65a7c7884c9f6833209cb",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 5790
+ },
+ "townsquare-web": {
+  "url": "https://townsq.xyz",
+  "horaUtc": "2026-12-11T09:05:21Z",
+  "http": 200,
+  "archivo": "fuentes/townsquare-web.txt",
+  "sha256": "77d210843bb0871d3d71a537af175e1f3e7835d596e07065e55995919c00dfbd",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 3898
+ },
+ "toyow-web": {
+  "url": "https://www.toyow.com/",
+  "horaUtc": "2026-12-11T09:05:26Z",
+  "http": 200,
+  "archivo": "fuentes/toyow-web.txt",
+  "sha256": "749e1acb4ccebd3721e40ae2c8e79485860c65420aaba462621a74a02e3376b5",
+  "nota": "texto visible con Chromium, sin sesión",
+  "bytes": 4482
+ }
+}

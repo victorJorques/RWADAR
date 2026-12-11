@@ -1,0 +1,823 @@
+{
+ "fecha": "2026-12-11",
+ "etiqueta": "2026-12-11",
+ "nota": "Comprobación del radar entero el 11/12/2026, para re-fechar sus fuentes y sus plataformas al entrar plataformas nuevas con fuentes de hoy. Lo que la captura no pudo confirmar se leyó a mano ese día, como aquí se apunta (copia en fuentes/, hora UTC y SHA-256).",
+ "fuentes": {},
+ "comprobacionesCambiadas": [
+  {
+   "id": "bitfinex-securities-web",
+   "motivo": "Precio del día de USTBL: hoy 1,073756 USDt. El texto del radar no lleva esa cifra y no cambia.",
+   "antes": [
+    "Con licencia en Kazajistán y El Salvador",
+    "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+    "iShares \\$ Treasury Bond 0-1yr UCITS ETF",
+    "1\\.073421 USDt 1 USDt",
+    "1 USD 120,000 USD",
+    "El-Salvador Listing",
+    "AIFC Listing",
+    "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+    "iFinex Inc\\."
+   ],
+   "ahora": [
+    "Con licencia en Kazajistán y El Salvador",
+    "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+    "iShares \\$ Treasury Bond 0-1yr UCITS ETF",
+    "1\\.073756 USDt 1 USDt",
+    "1 USD 120,000 USD",
+    "El-Salvador Listing",
+    "AIFC Listing",
+    "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+    "iFinex Inc\\."
+   ]
+  },
+  {
+   "id": "bitwise-pplus",
+   "motivo": "Depósitos del día de la bóveda: hoy 42,657 millones de dólares (redondeado, 42,7). El texto del radar se actualiza con esa cifra.",
+   "antes": [
+    "Bitwise Premium",
+    "Hastra PRIME, Huma PST, and sUSDai",
+    "September 22, 2026",
+    "~\\$100M",
+    "This vault is not available to U\\.S\\. persons",
+    "operated by Ember Protocol Inc\\., a company incorporated in Panama",
+    "Up to 5x",
+    "T\\+4 up to 25% of the vault, T\\+7 above 25%",
+    "15%, no hurdle",
+    "0\\.10%",
+    "\\$41\\.921M",
+    "risk of partial or total loss of deposited assets"
+   ],
+   "ahora": [
+    "Bitwise Premium",
+    "Hastra PRIME, Huma PST, and sUSDai",
+    "September 22, 2026",
+    "~\\$100M",
+    "This vault is not available to U\\.S\\. persons",
+    "operated by Ember Protocol Inc\\., a company incorporated in Panama",
+    "Up to 5x",
+    "T\\+4 up to 25% of the vault, T\\+7 above 25%",
+    "15%, no hurdle",
+    "0\\.10%",
+    "\\$42\\.657M",
+    "risk of partial or total loss of deposited assets"
+   ]
+  },
+  {
+   "id": "chinaamc-fondo-usd",
+   "motivo": "Valor liquidativo del día de la clase F en dólares: hoy 104,9560 USD (11/12/2026). El texto del radar se actualiza con esa cifra.",
+   "antes": [
+    "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+    "only to residents in Hong Kong that are not U\\.S\\. Persons",
+    "HK0001153532",
+    "Minimum Subscription \\(for primary dealing only\\) Nil",
+    "Class F USD USD 10-12-2026 104\\.9450",
+    "Futu Securities International \\(HK\\) Ltd",
+    "Commencement of Dealing 26 Oct 2026",
+    "price divergence from Net Asset Value",
+    "limited liquidity outside normal trading hours"
+   ],
+   "ahora": [
+    "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+    "only to residents in Hong Kong that are not U\\.S\\. Persons",
+    "HK0001153532",
+    "Minimum Subscription \\(for primary dealing only\\) Nil",
+    "Class F USD USD 11-12-2026 104\\.9560",
+    "Futu Securities International \\(HK\\) Ltd",
+    "Commencement of Dealing 26 Oct 2026",
+    "price divergence from Net Asset Value",
+    "limited liquidity outside normal trading hours"
+   ]
+  },
+  {
+   "id": "nexbridge-emisiones",
+   "motivo": "Cifras del día de USTBL: hoy último precio de 1,0737 USD, 30.125.142 en circulación (dos más que ayer) y valor neto del activo de 32.340.609 USD. El texto del radar se actualiza con esas cifras.",
+   "antes": [
+    "CNAD: AD-00004",
+    "Último Precio \\$1\\.0736 Oferta Circulante 30,125,140 Valor Neto del Activo \\$32,330,512",
+    "iShares 0-1yr US Treasury ETF ISIN IE00BGSF1X88",
+    "NexPlace · USTBL/USDT",
+    "Bitfinex · USTBL/USDT",
+    "Coinstore · USTBL/USDT",
+    "XT · USTBL/USDT",
+    "svMSTR MicroStrategy Incorporated ACTIVO",
+    "svTSLA Tesla, Inc\\. ACTIVO",
+    "svNSDQ Invesco QQQ Trust ACTIVO",
+    "USYLD U\\.S\\. Yield Token",
+    "NexBridge Digital Financial Solutions S\\.A\\. de C\\.V\\.",
+    "regida exclusivamente por la ley salvadoreña",
+    "PRÓXIMAMENTE"
+   ],
+   "ahora": [
+    "CNAD: AD-00004",
+    "Último Precio \\$1\\.0737 Oferta Circulante 30,125,142 Valor Neto del Activo \\$32,340,609",
+    "iShares 0-1yr US Treasury ETF ISIN IE00BGSF1X88",
+    "NexPlace · USTBL/USDT",
+    "Bitfinex · USTBL/USDT",
+    "Coinstore · USTBL/USDT",
+    "XT · USTBL/USDT",
+    "svMSTR MicroStrategy Incorporated ACTIVO",
+    "svTSLA Tesla, Inc\\. ACTIVO",
+    "svNSDQ Invesco QQQ Trust ACTIVO",
+    "USYLD U\\.S\\. Yield Token",
+    "NexBridge Digital Financial Solutions S\\.A\\. de C\\.V\\.",
+    "regida exclusivamente por la ley salvadoreña",
+    "PRÓXIMAMENTE"
+   ]
+  },
+  {
+   "id": "panthertrade-cumfu",
+   "motivo": "Precio del día: hoy 104,9444 USD (10/12, 18:18 HKT, el último que da la web). El texto del radar se actualiza con esa cifra.",
+   "antes": [
+    "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+    "104\\.9348",
+    "Ethereum \\(permissioned tokenized shares\\)",
+    "Official ownership is the off-chain register"
+   ],
+   "ahora": [
+    "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+    "104\\.9444",
+    "Ethereum \\(permissioned tokenized shares\\)",
+    "Official ownership is the off-chain register"
+   ]
+  },
+  {
+   "id": "panthertrade-camff",
+   "motivo": "Precio del día: hoy 103,2846 HKD (11/12, 07:41 HKT). El texto del radar se actualiza con esa cifra.",
+   "antes": [
+    "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+    "103\\.2778",
+    "Official ownership is the off-chain register"
+   ],
+   "ahora": [
+    "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+    "103\\.2846",
+    "Official ownership is the off-chain register"
+   ]
+  },
+  {
+   "id": "plume-vaults",
+   "motivo": "Total depositado del día: hoy 274 millones de dólares (la web lo da sin decimales) en 14 bóvedas. El texto del radar se actualiza con esa cifra.",
+   "antes": [
+    "They are not offered nor sold in the U\\.S\\., to U\\.S\\. persons",
+    "\\$270\\.2M TVL",
+    "BlackOpal LiquidStone II",
+    "At capacity",
+    "Binance Wallet"
+   ],
+   "ahora": [
+    "They are not offered nor sold in the U\\.S\\., to U\\.S\\. persons",
+    "\\$274M TVL",
+    "BlackOpal LiquidStone II",
+    "At capacity",
+    "Binance Wallet"
+   ]
+  },
+  {
+   "id": "reality-web",
+   "motivo": "La portada de Reality ya no nombra el 11/12/2026 a la sociedad emisora (BG El Salvador, S.A. de C.V.) ni su licencia del artículo 19 de la ley salvadoreña: salen esas dos comprobaciones y el texto del radar deja de darlo como algo que dice su web hoy.",
+   "antes": [
+    "regulated RWA issuance platform",
+    "\\$3\\.93B Trading Volume",
+    "3,338 Tokenized Assets",
+    "Top-5 Tokenization Issuer with \\$200M in AUM",
+    "BG El Salvador, S\\.A\\. de C\\.V\\.",
+    "Article 19 of El Salvador.s Digital Asset Issuance Law as a Category I",
+    "do not constitute legal ownership of the underlying shares or confer shareholder voting rights",
+    "available only to eligible users in supported jurisdictions",
+    "not offered to U\\.S\\. persons except where permitted"
+   ],
+   "ahora": [
+    "regulated RWA issuance platform",
+    "\\$3\\.93B Trading Volume",
+    "3,338 Tokenized Assets",
+    "Top-5 Tokenization Issuer with \\$200M in AUM",
+    "do not constitute legal ownership of the underlying shares or confer shareholder voting rights",
+    "available only to eligible users in supported jurisdictions",
+    "not offered to U\\.S\\. persons except where permitted"
+   ]
+  }
+ ],
+ "verificacionesManuales": {
+  "panthertrade-cumfu": {
+   "motivo": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-panthertrade-cumfu.txt (SHA-256 cf1cb25a48a679066e22af23a7d99000bc11e14417de43e150dd6a58b18a5194, 2026-12-11T09:10:36Z)",
+   "url": "https://www.panthertrade.com/en/markets/CUMFUUSD-CC/profile",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:10:36Z",
+    "archivo": "fuentes/radar-panthertrade-cumfu.txt",
+    "sha256": "cf1cb25a48a679066e22af23a7d99000bc11e14417de43e150dd6a58b18a5194"
+   },
+   "literales": [
+    "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+    "104.9444",
+    "Ethereum (permissioned tokenized shares)",
+    "Official ownership is the off-chain register"
+   ]
+  },
+  "panthertrade-camff": {
+   "motivo": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-panthertrade-camff.txt (SHA-256 f00c63ce1510c4951a60bb617963aa15679a1f1759896fc86b3e7c7e3fd983df, 2026-12-11T09:10:28Z)",
+   "url": "https://www.panthertrade.com/en/markets/CAMFFHKD-CC/profile",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:10:28Z",
+    "archivo": "fuentes/radar-panthertrade-camff.txt",
+    "sha256": "f00c63ce1510c4951a60bb617963aa15679a1f1759896fc86b3e7c7e3fd983df"
+   },
+   "literales": [
+    "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+    "103.2846",
+    "Official ownership is the off-chain register"
+   ]
+  },
+  "bitfinex-securities-web": {
+   "motivo": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bitfinex-securities-web.txt (SHA-256 0197891e75c0a55587094d644785579134febed9febba9290e2e0ca609a9d89b, 2026-12-11T09:10:01Z)",
+   "url": "https://www.bitfinex.com/securities/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:10:01Z",
+    "archivo": "fuentes/radar-bitfinex-securities-web.txt",
+    "sha256": "0197891e75c0a55587094d644785579134febed9febba9290e2e0ca609a9d89b"
+   },
+   "literales": [
+    "Con licencia en Kazajistán y El Salvador",
+    "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+    "iShares $ Treasury Bond 0-1yr UCITS ETF",
+    "1.073756 USDt 1 USDt",
+    "1 USD 120,000 USD",
+    "El-Salvador Listing",
+    "AIFC Listing",
+    "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+    "iFinex Inc."
+   ]
+  },
+  "plume-vaults": {
+   "motivo": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-plume-vaults.txt (SHA-256 9f43d57de957b4b5e99311d29f4a842e9347b733a1f2ed21faa5194874ba69a2, 2026-12-11T09:10:41Z)",
+   "url": "https://app.plume.org/vaults",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:10:41Z",
+    "archivo": "fuentes/radar-plume-vaults.txt",
+    "sha256": "9f43d57de957b4b5e99311d29f4a842e9347b733a1f2ed21faa5194874ba69a2"
+   },
+   "literales": [
+    "They are not offered nor sold in the U.S., to U.S. persons",
+    "$274M TVL",
+    "BlackOpal LiquidStone II",
+    "At capacity",
+    "Binance Wallet"
+   ]
+  },
+  "bitwise-pplus": {
+   "motivo": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bitwise-pplus.txt (SHA-256 33c9aabd7cb59dce84e54ea1d72e6005af3ae54825957cfa5b7f20664b3a10bf, 2026-12-11T09:10:06Z)",
+   "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:10:06Z",
+    "archivo": "fuentes/radar-bitwise-pplus.txt",
+    "sha256": "33c9aabd7cb59dce84e54ea1d72e6005af3ae54825957cfa5b7f20664b3a10bf"
+   },
+   "literales": [
+    "Bitwise Premium",
+    "Hastra PRIME, Huma PST, and sUSDai",
+    "September 22, 2026",
+    "~$100M",
+    "This vault is not available to U.S. persons",
+    "operated by Ember Protocol Inc., a company incorporated in Panama",
+    "Up to 5x",
+    "T+4 up to 25% of the vault, T+7 above 25%",
+    "15%, no hurdle",
+    "0.10%",
+    "$42.657M",
+    "risk of partial or total loss of deposited assets"
+   ]
+  },
+  "chinaamc-fondo-usd": {
+   "motivo": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-chinaamc-fondo-usd.txt (SHA-256 9e1e5d4cf135932246767acaeead9302e5efe66cdd1294d975d97ca579495be8, 2026-12-11T09:10:13Z)",
+   "url": "https://www.chinaamc.com.hk/detail?fundId=FUSDDMMF&fundName=ChinaAMC-USD-Digital-Money-Market-Fund-%28Tokenized-Class-%28Primary-and-Secondary%29%29",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:10:13Z",
+    "archivo": "fuentes/radar-chinaamc-fondo-usd.txt",
+    "sha256": "9e1e5d4cf135932246767acaeead9302e5efe66cdd1294d975d97ca579495be8"
+   },
+   "literales": [
+    "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+    "only to residents in Hong Kong that are not U.S. Persons",
+    "HK0001153532",
+    "Minimum Subscription (for primary dealing only) Nil",
+    "Class F USD USD 11-12-2026 104.9560",
+    "Futu Securities International (HK) Ltd",
+    "Commencement of Dealing 26 Oct 2026",
+    "price divergence from Net Asset Value",
+    "limited liquidity outside normal trading hours"
+   ]
+  },
+  "nexbridge-emisiones": {
+   "motivo": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-nexbridge-emisiones.txt (SHA-256 3dea39ed9a2affb7fba794bca7649aa08fb6e2a91c804c7b16412b7ed7e0a068, 2026-12-11T09:10:19Z)",
+   "url": "https://sv.nexbridge.finance/issuances",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:10:19Z",
+    "archivo": "fuentes/radar-nexbridge-emisiones.txt",
+    "sha256": "3dea39ed9a2affb7fba794bca7649aa08fb6e2a91c804c7b16412b7ed7e0a068"
+   },
+   "literales": [
+    "CNAD: AD-00004",
+    "Último Precio $1.0737 Oferta Circulante 30,125,142 Valor Neto del Activo $32,340,609",
+    "iShares 0-1yr US Treasury ETF ISIN IE00BGSF1X88",
+    "NexPlace · USTBL/USDT",
+    "Bitfinex · USTBL/USDT",
+    "Coinstore · USTBL/USDT",
+    "XT · USTBL/USDT",
+    "svMSTR MicroStrategy Incorporated ACTIVO",
+    "svTSLA Tesla, Inc. ACTIVO",
+    "svNSDQ Invesco QQQ Trust ACTIVO",
+    "USYLD U.S. Yield Token",
+    "NexBridge Digital Financial Solutions S.A. de C.V.",
+    "regida exclusivamente por la ley salvadoreña",
+    "PRÓXIMAMENTE"
+   ]
+  },
+  "tribe-web": {
+   "motivo": "La respuesta del mínimo está plegada; leída con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-tribe-web.txt (SHA-256 b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1, 2026-12-11T09:11:25Z)",
+   "url": "https://tribeinvest.co/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:11:25Z",
+    "archivo": "fuentes/radar-tribe-web.txt",
+    "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1"
+   },
+   "literales": [
+    "licensed by VARA, through which investors hold tokenised real estate in Dubai, the UAE and beyond",
+    "List your tokens on our secondary marketplace",
+    "A sale depends on there being a buyer",
+    "Net rental income is paid to your wallet every month",
+    "on the XRP Ledger",
+    "Segregated with Zand Bank",
+    "can be from as little as AED 2,000",
+    "Get Verified"
+   ]
+  },
+  "bondea-duk": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bondea-duk.txt (SHA-256 816a14fd8722d89c147ce1f3c499cf7e8bb31ceabe2d113410dfce1c8945d14b, 2026-12-11T09:11:20Z)",
+   "url": "https://bondea.lt/lt/duk",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:11:20Z",
+    "archivo": "fuentes/radar-bondea-duk.txt",
+    "sha256": "816a14fd8722d89c147ce1f3c499cf7e8bb31ceabe2d113410dfce1c8945d14b"
+   },
+   "literales": [
+    "Lietuvos banko licencijuota ir prižiūrima",
+    "Axiology DLT",
+    "Minimali investavimo suma „Bondea“ platformoje yra 500 arba 1000 EUR"
+   ]
+  },
+  "colb-web": {
+   "motivo": "La captura se quedó con el aviso de cookies; leída otra vez con Chromium y el texto completo (el pie legal va en los datos de la página).",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-colb-web.txt (SHA-256 9b38cec94cce3ba60f0ad7e9113fe89105d7e10c38a281c56c9a49d0b96f108e, 2026-12-11T09:11:12Z)",
+   "url": "https://www.colb.finance/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:11:12Z",
+    "archivo": "fuentes/radar-colb-web.txt",
+    "sha256": "9b38cec94cce3ba60f0ad7e9113fe89105d7e10c38a281c56c9a49d0b96f108e"
+   },
+   "literales": [
+    "registered financial intermediary under Swiss law",
+    "member of ARIF",
+    "Pre-IPO opportunities"
+   ]
+  },
+  "kucoin-anuncio-xstocks": {
+   "motivo": "La captura da la hora del anuncio en otro huso horario; leída otra vez con Chromium (hora de España).",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); nombres de personas retirados; copia en fuentes/radar-kucoin-anuncio-xstocks.txt (SHA-256 a1fe68b7ab56c35337f5811631311dba6c403698657031cd2c8917315f85c8c6, 2026-12-11T09:10:49Z)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:10:49Z",
+    "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+    "sha256": "a1fe68b7ab56c35337f5811631311dba6c403698657031cd2c8917315f85c8c6"
+   },
+   "literales": [
+    "01/12/2026, 03:27:00",
+    "GOOGLX/USDT, SPYX/USDT, QQQX/USDT, SNDKX/USDT y MUX/USDT",
+    "Red admitida: SOL-SPL",
+    "respaldado 1:1 por el activo subyacente",
+    "solo están disponibles para usuarios en jurisdicciones elegibles",
+    "volatilidad significativa en los precios"
+   ]
+  },
+  "token-city-cnmv-esi": {
+   "motivo": "La captura devolvió la ficha de la CNMV con los acentos como entidades HTML; leída otra vez con Chromium.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-token-city-cnmv-esi.txt (SHA-256 ac91abc8440e8310be6da4b0f792a1b044624a7926155d66976528a14a3ad157, 2026-12-11T09:10:56Z)",
+   "url": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A25988981&lang=es",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:10:56Z",
+    "archivo": "fuentes/radar-token-city-cnmv-esi.txt",
+    "sha256": "ac91abc8440e8310be6da4b0f792a1b044624a7926155d66976528a14a3ad157"
+   },
+   "literales": [
+    "TOKEN CITY EUROPEAN EXCHANGE A.V., S.A.",
+    "Sociedades y Agencias de Valores",
+    "334 06/02/2026",
+    "Fondo de Garantía de Inversiones (FOGAIN)"
+   ]
+  },
+  "hausera-c16-emision": {
+   "motivo": "Mismo documento de emisión de Cartagena 16 (la copia de hoy, sin nombres de personas, dice lo mismo que la del 10/12); la extracción del texto da «no Registro 251» en lugar de «nº Registro 251» (el símbolo º sale como «o»). Solo lectura: la ficha de Cartagena 16 y la de Hausera no se tocan.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); nombres de personas retirados; copia en fuentes/radar-hausera-c16-emision.txt (SHA-256 72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4, 2026-12-11T09:11:01Z)",
+   "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:11:01Z",
+    "archivo": "fuentes/radar-hausera-c16-emision.txt",
+    "sha256": "72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4"
+   },
+   "literales": [
+    "no es considerado un folleto informativo",
+    "no es considerado un folleto informativo",
+    "Entidad Responsable Inscripción y Registro (ERIR) Ursus-3 Capital AV, S.A (no Registro 251"
+   ],
+   "sinPatrones": "El patrón «Ursus-3 Capital AV, S\\.A \\(nº Registro 251\\)» no casa solo porque el visor extrae «nº» como «no»; el literal de la copia es «Ursus-3 Capital AV, S.A (no Registro 251)»."
+  },
+  "edinet-dsquare-shinsapporo-registro": {
+   "motivo": "La captura no extrae el texto japonés del PDF (faltan los datos de idioma de poppler). El PDF se bajó hoy con curl y es byte a byte el de ayer (mismo SHA-256); la copia es el texto extraído de ese mismo PDF el 09/12, sin nombres de personas.",
+   "metodo": "PDF público bajado con curl (agente por defecto, sin sesión) y pasado a texto con pdftotext; nombres de personas retirados; copia en fuentes/radar-edinet-dsquare-shinsapporo-registro.txt (SHA-256 f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902, 2026-12-11T09:11:06Z)",
+   "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:11:06Z",
+    "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+    "sha256": "f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902"
+   },
+   "literales": [
+    "東海東京証券株式会社 愛知県名古屋市中村区名駅四丁目7番1号 31,010口",
+    "2026年12月14日（月）から2026年12月23日（水）",
+    "本邦以外の地域での発行 該当事項はありません",
+    "ibet for Fin"
+   ]
+  },
+  "spiko-regafi-pasaporte-es": {
+   "motivo": "La página de REGAFI pinta sus datos con JavaScript; se lee la API pública de pasaportes salientes del mismo registro.",
+   "metodo": "API pública de REGAFI (prd-banque-passeports-sortants), leída con curl (agente por defecto); copia en fuentes/radar-spiko-regafi-pasaporte-es.txt (SHA-256 fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6, 2026-12-11T09:11:03Z)",
+   "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:11:03Z",
+    "archivo": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+    "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6"
+   },
+   "literales": [
+    "ESPAGNE",
+    "Libre prestation de services"
+   ]
+  },
+  "shard-web": {
+   "motivo": "La captura se quedó con la página a medio pintar; el servidor sí envía la página entera, y se lee su HTML con curl, sin sesión.",
+   "metodo": "HTML público leído con curl (agente por defecto, sin sesión); la copia es su texto, sin etiquetas; copia en fuentes/radar-shard-web.txt (SHA-256 ea68002b6bb4fa05abe98607e475335489c266aae0183f7a31006a957a86eec8, 2026-12-11T09:11:03Z)",
+   "url": "https://shard.africa/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:11:03Z",
+    "archivo": "fuentes/radar-shard-web.txt",
+    "sha256": "ea68002b6bb4fa05abe98607e475335489c266aae0183f7a31006a957a86eec8"
+   },
+   "literales": [
+    "Private beta opening soon",
+    "Join waitlist",
+    "Shard Prime Ltd",
+    "We work with relevant authorities and independent partners to verify assets",
+    "any country-specific restrictions will depend on the investment and applicable regulations",
+    "Min. invest ₦500K"
+   ]
+  },
+  "mesh-sobre": {
+   "motivo": "La captura y dos lecturas (09:19 y 09:23 UTC) recibieron un error 502 del servidor de Mesh; entre medias, a las 09:22 UTC, la página respondió 200 y se leyó con Chromium (misma página, byte a byte, que el 08/12).",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-mesh-sobre.txt (SHA-256 28ac0a31ca22ec4383a8db9094b2ea90f9bc112609600ca2e8e7009919d23938, 2026-12-11T09:22:19Z)",
+   "url": "https://www.mesh.trade/about-us/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:22:19Z",
+    "archivo": "fuentes/radar-mesh-sobre.txt",
+    "sha256": "28ac0a31ca22ec4383a8db9094b2ea90f9bc112609600ca2e8e7009919d23938"
+   },
+   "literales": [
+    "Asset Origination, Issuance, and Tokenisation"
+   ]
+  },
+  "goidr-preguntas": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-goidr-preguntas.txt (SHA-256 730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d, 2026-12-11T09:19:51Z)",
+   "url": "https://goidr.co.id/faq",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:19:51Z",
+    "archivo": "fuentes/radar-goidr-preguntas.txt",
+    "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d"
+   },
+   "literales": [
+    "hasil kolaborasi antara Blocktogo dengan lembaga penyimpan emas",
+    "1 GOIDR merepresentasikan 1 gram emas",
+    "merk Galeri24 yang disimpan di Pegadaian",
+    "Anda dapat membeli GOIDR di Gudang Kripto dan Indodax",
+    "jaringan Polygon dengan standar ERC-20"
+   ]
+  },
+  "reality-web": {
+   "motivo": "La portada ya no nombra a la sociedad emisora ni su licencia (esas dos comprobaciones salen hoy) y el contador de activos tokenizados a veces no carga («--»); vale la lectura con Chromium de las 09:21 UTC, que sí lo trae.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); nombres de personas retirados; copia en fuentes/radar-reality-web.txt (SHA-256 d2017867b9ca3d065321161c0d4b03a8c81c8956b5114aca9be9d07b6fc7b90b, 2026-12-11T09:21:58Z)",
+   "url": "https://realityfinance.xyz/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:21:58Z",
+    "archivo": "fuentes/radar-reality-web.txt",
+    "sha256": "d2017867b9ca3d065321161c0d4b03a8c81c8956b5114aca9be9d07b6fc7b90b"
+   },
+   "literales": [
+    "regulated RWA issuance platform",
+    "$3.93B Trading Volume",
+    "3,338 Tokenized Assets",
+    "Top-5 Tokenization Issuer with $200M in AUM",
+    "do not constitute legal ownership of the underlying shares or confer shareholder voting rights",
+    "available only to eligible users in supported jurisdictions",
+    "not offered to U.S. persons except where permitted"
+   ]
+  },
+  "nexbridge-rid-da": {
+   "motivo": "La captura automática no recibió el PDF (la respuesta no era un PDF) y curl recibió un 403; leído con el lector estándar (Chromium, sin sesión), el PDF se lee entero. La copia guarda los pasajes citados.",
+   "metodo": "PDF público leído con el lector estándar (acceso/leer.mjs: Chromium, sin sesión) y pasado a texto con pdftotext; la copia es un extracto con los pasajes citados; copia en fuentes/radar-nexbridge-rid-da.txt (SHA-256 e88c03b8f9d480db7ce4d6d59242e05478cf72ca8fd2a936387a521d26b85759, 2026-12-11T09:11:29Z)",
+   "url": "https://sv.nexbridge.finance/issuances/RID%20(ENG)%20-%20DA%20Series%20Apr%202026.pdf",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:11:29Z",
+    "archivo": "fuentes/radar-nexbridge-rid-da.txt",
+    "sha256": "e88c03b8f9d480db7ce4d6d59242e05478cf72ca8fd2a936387a521d26b85759"
+   },
+   "literales": [
+    "registration number EAD-0005",
+    "svMSTR (MicroStrategy Incorporated)",
+    "do not constitute exchange- traded funds (ETFs), shares or units in any investment fund",
+    "unsecured contractual obligations of the Issuer",
+    "voting rights are not transferred to Token Holders",
+    "minimum transaction amount for Subscriptions and Redemptions is set to USD 5,000.00",
+    "reverse solicitation"
+   ]
+  }
+ },
+ "sustituciones": {},
+ "fuentesNuevas": [
+  {
+   "plataforma": "bit2me-stx",
+   "fuente": {
+    "id": "cnmv-bit2me-stx",
+    "tipo": "regulador",
+    "titulo": "CNMV · Empresas de servicios de inversión · Bit2Me Security Tokens Exchange STX, A.V., S.A. (n.º 343)",
+    "url": "https://www.cnmv.es/Portal/consultas/esi/esis?nif=A56759137"
+   },
+   "comprobaciones": [
+    "BIT2ME SECURITY TOKENS EXCHANGE STX, A\\.V\\., S\\.A\\.",
+    "Sociedades y Agencias de Valores",
+    "343\\s+18/09/2026",
+    "Fondo de Garantía de Inversiones \\(FOGAIN\\)"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:03:40Z",
+    "archivo": "grupos/plataformas/fuentes/cnmv-bit2me-stx.txt",
+    "sha256": "9ffeb1747e17f562e25120e0aeafb89346f9cefa3ca2588009a9126efdae94b6"
+   }
+  },
+  {
+   "plataforma": "bit2me-stx",
+   "fuente": {
+    "id": "esma-dlt-autorizadas",
+    "tipo": "regulador",
+    "titulo": "ESMA · Infraestructuras de mercado DLT autorizadas (régimen piloto), lista leída el 11/12/2026",
+    "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf"
+   },
+   "comprobaciones": [
+    "BIT2ME SECURITY TOKENS",
+    "Bit2Me STX DLT TSS\\s+Spain\\s+27 October 2026",
+    "EXCHANGE STX, A\\.V\\., S\\.A\\.\\s+System\\s+\\(CNMV\\)",
+    "Comisión Nacional del Mercado de Valores",
+    "Securitize Europe Brokerage",
+    "Securitize Europe DLT TSS\\s+Spain\\s+26 November 2025",
+    "and Markets SV SA\\s+System\\s+\\(CNMV\\)"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:03:40Z",
+    "archivo": "grupos/plataformas/fuentes/esma-dlt-autorizadas.txt",
+    "sha256": "0f6a09bb7425f806a9735a1d08f0470cfe24cceeb0c9213fefa2231710d41e7f"
+   }
+  },
+  {
+   "plataforma": "zamanat",
+   "fuente": {
+    "id": "zamanat-web",
+    "tipo": "empresa",
+    "titulo": "Zamanat · Portada (qué hace y para quién)",
+    "url": "https://www.zamanathq.com/"
+   },
+   "comprobaciones": [
+    "single accountable partner for Shariah-aligned tokenized investment products",
+    "coordinating sourcing, regulation, technology, and distribution",
+    "Built for operators, asset owners, and ecosystem partners",
+    "regulatory pathway across DIFC, ADGM, and other jurisdictions",
+    "This website does not constitute an offer to sell or solicitation to buy securities"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:24:14Z",
+    "archivo": "fuentes/zamanat-web.txt",
+    "sha256": "943320e0ed6754633d23712edb0dd32fea5baf3900ae5f40bf65b5194c91f8a2"
+   }
+  },
+  {
+   "plataforma": "zamanat",
+   "fuente": {
+    "id": "zamanat-preguntas",
+    "tipo": "empresa",
+    "titulo": "Zamanat · Preguntas frecuentes",
+    "url": "https://www.zamanathq.com/faq"
+   },
+   "comprobaciones": [
+    "Zamanat is the Shariah-aligned orchestrator for tokenized investment products",
+    "How is Zamanat different from a tokenization platform",
+    "This website does not constitute an offer to sell or solicitation to buy securities"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-11T09:24:20Z",
+    "archivo": "fuentes/zamanat-preguntas.txt",
+    "sha256": "a471441c6dfd77e26c008bb65b6e0c5ee7295055474a372b34e902cb69e5b197"
+   }
+  }
+ ],
+ "retiradas": {
+  "zamanat-fondo": {
+   "motivo": "El anuncio del fondo Zamanat Fund CEIC (https://www.zamanathq.com/zamanat-news/zamanat-fund-launch), leído el 04/12/2026 y comprobado hasta el 10/12/2026, responde hoy 404 («Page Not Found») a la captura y a Chromium sin sesión, y ya no figura en la lista de noticias de Zamanat ni en su mapa del sitio; ninguna página de su web nombra hoy el fondo. No hay nada que eludir: la empresa lo retiró. La fuente sale del radar y los textos de Zamanat pasan a apoyarse en su portada y en sus preguntas frecuentes de hoy.",
+   "lectura": {
+    "http": 404,
+    "horaUtc": "2026-12-11T09:19:18Z",
+    "archivo": "fuentes/radar-zamanat-fondo-404.txt",
+    "sha256": "b7839e3075c0cbf8369cf399b0b4a36d1cfd58ed873332880e0d1e77da8c4f67"
+   }
+  }
+ },
+ "plataformas": {
+  "bitwise-onchain": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 42,7 millones de dólares el 11/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.",
+    "fuentes": [
+     "bitwise-pplus"
+    ]
+   }
+  },
+  "chinaamc-hk": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (104,9560 USD el 11/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.",
+    "fuentes": [
+     "chinaamc-fondo-usd",
+     "chinaamc-web"
+    ]
+   }
+  },
+  "nexbridge": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web da hoy cinco tokens como activos: USTBL (30.125.142 en circulación, valor liquidativo total de 32.340.609 USD y último precio de 1,0737 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».",
+    "fuentes": [
+     "nexbridge-emisiones"
+    ]
+   }
+  },
+  "panthertrade": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web daba el 11/12/2026 precio para CUMFU/USD (104,9444 USD) y CAMFF/HKD (103,2846 HKD). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.",
+    "fuentes": [
+     "panthertrade-cumfu",
+     "panthertrade-camff"
+    ]
+   }
+  },
+  "plume": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su página de bóvedas muestra 14, con 274 millones de dólares depositados el 11/12/2026 (la mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.",
+    "fuentes": [
+     "plume-vaults",
+     "plume-binance"
+    ]
+   }
+  },
+  "bit2me-stx": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "El registro de la CNMV inscribe a Bit2Me Security Tokens Exchange STX, A.V., S.A. como agencia de valores n.º 343 (18/09/2026), y la lista de la ESMA de infraestructuras DLT autorizadas le da permiso desde el 27/10/2026 para un sistema de negociación y liquidación DLT, con la CNMV como autoridad. El permiso es de la entidad, no de cada valor que llegue a negociarse.",
+    "fuentes": [
+     "cnmv-bit2me-stx",
+     "esma-dlt-autorizadas"
+    ]
+   }
+  },
+  "securitize": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "Securitize Markets, LLC figura como bróker-dealer SEC/FINRA y ATS. En Europa, la lista de la ESMA da a Securitize Europe Brokerage and Markets SV SA permiso desde el 26/11/2025 para un sistema de negociación y liquidación DLT, con la CNMV como autoridad. Otras funciones pertenecen a otras filiales.",
+    "fuentes": [
+     "securitize-finra",
+     "esma-dlt-autorizadas"
+    ]
+   }
+  },
+  "reality": {
+   "licenciaRegistro": {
+    "estado": "no_verificable",
+    "detalle": "Su web se presenta como plataforma regulada de emisión, pero el 11/12/2026 ya no nombra a la sociedad emisora ni su licencia. Hasta el 10/12/2026 decía que los rTokens los emite BG El Salvador, S.A. de C.V., con licencia de categoría I del artículo 19 de la Ley de Emisión de Activos Digitales de El Salvador; no lo hemos comprobado en el registro del supervisor.",
+    "fuentes": [
+     "reality-web"
+    ]
+   },
+   "alertasCriticas": [
+    {
+     "codigo": "no_son_acciones",
+     "detalle": "Un rToken sigue el precio de la acción, pero no da su propiedad legal ni derecho de voto.",
+     "fuentes": [
+      "reality-web"
+     ]
+    },
+    {
+     "codigo": "fuera_ue",
+     "detalle": "Hasta el 10/12/2026 su web daba como emisor a una sociedad de El Salvador; el 11/12/2026 ya no nombra a ninguna. No tiene folleto ni KID europeos y la CNMV no la supervisa.",
+     "fuentes": [
+      "reality-web"
+     ]
+    }
+   ]
+  },
+  "zamanat": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web la presenta hoy como la firma que coordina, para gestores de fondos y dueños de activos, la estructuración, la regulación, la tecnología y la distribución de productos de inversión tokenizados conformes a la sharía. El anuncio del fondo Zamanat Fund CEIC, que leímos el 04/12/2026, ya no estaba en su web el 11/12/2026.",
+    "fuentes": [
+     "zamanat-web",
+     "zamanat-preguntas"
+    ]
+   },
+   "licenciaRegistro": {
+    "estado": "sin_registro_declarado",
+    "detalle": "Su web no declara ninguna licencia propia: dice que ayuda a sus clientes a elegir la vía regulatoria (DIFC, ADGM u otras jurisdicciones). El anuncio retirado decía que su fondo estaba regulado por la DFSA (Dubái); no llegamos a comprobarlo en el registro.",
+    "fuentes": [
+     "zamanat-web"
+    ]
+   },
+   "acceso": {
+    "estado": "no_aplica_plataforma",
+    "detalle": "Se dirige a gestores de fondos, dueños de activos y socios, no a particulares; su web avisa de que no es una oferta de venta de valores.",
+    "fuentes": [
+     "zamanat-web"
+    ]
+   },
+   "alertasCriticas": [
+    {
+     "codigo": "infraestructura_b2b",
+     "detalle": "Estructura y coordina productos para otros; no es quien los vende: la oferta y sus riesgos son de cada emisor.",
+     "fuentes": [
+      "zamanat-web",
+      "zamanat-preguntas"
+     ]
+    }
+   ]
+  }
+ },
+ "textosEn": {
+  "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 42,7 millones de dólares el 11/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.": "The PPLUS vault accepts USDC deposits on Ethereum and Sui: 42.7 million dollars on 11/12/2026, with a capacity of about 100 million; launched on 22/09/2026.",
+  "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (104,9560 USD el 11/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.": "Its website publishes the daily net asset value of the tokenised class of the US dollar money market fund (USD 104.9560 on 11/12/2026), its distributors in Hong Kong and its portfolio, mostly term deposits and short-term debt.",
+  "Su web da hoy cinco tokens como activos: USTBL (30.125.142 en circulación, valor liquidativo total de 32.340.609 USD y último precio de 1,0737 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».": "Its website shows five tokens as live today: USTBL (30,125,142 in circulation, a total net asset value of USD 32,340,609 and a last price of USD 1.0737; on NexPlace, Bitfinex, Coinstore and XT) and, from its new series, svMSTR, svTSLA, svNSDQ and USYLD, linked to MicroStrategy, Tesla, the Invesco QQQ fund and a JPMorgan income fund. The rest (svNVDA, svSPY, USGRW and others) are shown as «coming soon».",
+  "Su web daba el 11/12/2026 precio para CUMFU/USD (104,9444 USD) y CAMFF/HKD (103,2846 HKD). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.": "On 11/12/2026 its website showed prices for CUMFU/USD (USD 104.9444) and CAMFF/HKD (HKD 103.2846). Each token is a share in the fund, and official ownership is the off-chain register of shareholders.",
+  "Su página de bóvedas muestra 14, con 274 millones de dólares depositados el 11/12/2026 (la mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.": "Its vaults page shows 14, with 274 million dollars deposited on 11/12/2026 (the largest, BlackOpal LiquidStone II, backed by card receivables in Brazil; one marked as full). Since 30/11 BlackOpal is also offered in Binance Wallet, and FalconX Credit will follow.",
+  "El registro de la CNMV inscribe a Bit2Me Security Tokens Exchange STX, A.V., S.A. como agencia de valores n.º 343 (18/09/2026), y la lista de la ESMA de infraestructuras DLT autorizadas le da permiso desde el 27/10/2026 para un sistema de negociación y liquidación DLT, con la CNMV como autoridad. El permiso es de la entidad, no de cada valor que llegue a negociarse.": "The CNMV register lists Bit2Me Security Tokens Exchange STX, A.V., S.A. as securities agency no. 343 (18/09/2026), and ESMA’s list of authorised DLT market infrastructures gives it permission since 27/10/2026 for a DLT trading and settlement system, with the CNMV as the authority. The permission belongs to the entity, not to each security that may come to be traded.",
+  "Securitize Markets, LLC figura como bróker-dealer SEC/FINRA y ATS. En Europa, la lista de la ESMA da a Securitize Europe Brokerage and Markets SV SA permiso desde el 26/11/2025 para un sistema de negociación y liquidación DLT, con la CNMV como autoridad. Otras funciones pertenecen a otras filiales.": "Securitize Markets, LLC appears as an SEC/FINRA broker-dealer and ATS. In Europe, the ESMA list gives Securitize Europe Brokerage and Markets SV SA permission since 26/11/2025 for a DLT trading and settlement system, with the CNMV as the authority. Other functions belong to other subsidiaries.",
+  "Su web se presenta como plataforma regulada de emisión, pero el 11/12/2026 ya no nombra a la sociedad emisora ni su licencia. Hasta el 10/12/2026 decía que los rTokens los emite BG El Salvador, S.A. de C.V., con licencia de categoría I del artículo 19 de la Ley de Emisión de Activos Digitales de El Salvador; no lo hemos comprobado en el registro del supervisor.": "Its website presents itself as a regulated issuance platform, but on 11/12/2026 it no longer names the issuing company or its licence. Until 10/12/2026 it said that rTokens are issued by BG El Salvador, S.A. de C.V., with a Category I licence under Article 19 of El Salvador’s Digital Asset Issuance Law; we have not checked it in the supervisor’s register.",
+  "Hasta el 10/12/2026 su web daba como emisor a una sociedad de El Salvador; el 11/12/2026 ya no nombra a ninguna. No tiene folleto ni KID europeos y la CNMV no la supervisa.": "Until 10/12/2026 its website named a company in El Salvador as the issuer; on 11/12/2026 it no longer names any. It has no European prospectus or KID and the CNMV does not supervise it.",
+  "Su web la presenta hoy como la firma que coordina, para gestores de fondos y dueños de activos, la estructuración, la regulación, la tecnología y la distribución de productos de inversión tokenizados conformes a la sharía. El anuncio del fondo Zamanat Fund CEIC, que leímos el 04/12/2026, ya no estaba en su web el 11/12/2026.": "Its website now presents it as the firm that coordinates, for fund managers and asset owners, the structuring, regulation, technology and distribution of Shariah-aligned tokenised investment products. The announcement of the Zamanat Fund CEIC fund, which we read on 04/12/2026, was no longer on its website on 11/12/2026.",
+  "Su web no declara ninguna licencia propia: dice que ayuda a sus clientes a elegir la vía regulatoria (DIFC, ADGM u otras jurisdicciones). El anuncio retirado decía que su fondo estaba regulado por la DFSA (Dubái); no llegamos a comprobarlo en el registro.": "Its website does not declare any licence of its own: it says it helps its clients choose the regulatory pathway (DIFC, ADGM or other jurisdictions). The withdrawn announcement said its fund was regulated by the DFSA (Dubai); we never got to check it in the register.",
+  "Se dirige a gestores de fondos, dueños de activos y socios, no a particulares; su web avisa de que no es una oferta de venta de valores.": "It addresses fund managers, asset owners and partners, not retail investors; its website warns that it is not an offer to sell securities.",
+  "Estructura y coordina productos para otros; no es quien los vende: la oferta y sus riesgos son de cada emisor.": "It structures and coordinates products for others; it is not the one selling them: the offer and its risks belong to each issuer."
+ }
+}

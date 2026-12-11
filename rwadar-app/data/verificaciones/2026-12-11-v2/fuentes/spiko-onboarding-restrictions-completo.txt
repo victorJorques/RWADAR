@@ -1,0 +1,24 @@
+
+!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()Skip to main contentProductsSpiko DirectSpiko EmbeddedAPI ReferenceSearchKOur productsOverviewSpiko T-BillsSpiko Smart CashSpiko Cash & CarryFund AvailabilityOnboarding RestrictionsAccount managementAccount creationMulti-User Access ManagementDeposits and WithdrawalsCurrency ExchangeAccounting and Tax TreatmentTokenizationExplaining TokenizationTransfers & RedemptionsAddressesSecurity AuditsNAV Data FeedLegalLegal NoticeRegulatory InformationTerms of UsePrivacy PolicyOur productsOnboarding RestrictionsOnboarding Restrictions
+For regulatory reasons, we can onboard clients from all countries except the following ones:
+Africa:
+North Africa: Algeria, Libya
+West Africa: Burkina Faso, Côte d'Ivoire, Mali, Nigeria
+East Africa: Kenya, Mozambique, Uganda, Somalia, Sudan, South Sudan, Tanzania, Zimbabwe
+Central Africa: Angola, Cameroon, Central African Republic, Democratic Republic of the Congo
+Southern Africa: Namibia, South Africa
+Americas:
+North America: United States
+Caribbean: Anguilla, Antigua and Barbuda, British Virgin Islands, Cuba, Haiti, Turks and Caicos Islands, Trinidad and Tobago, U.S. Virgin Islands
+Central America: Belize, Nicaragua, Panama
+South America: Bolivia, Venezuela
+Asia:
+East Asia: North Korea
+Middle East: Iran, Iraq, Lebanon, Palestine, Syria, Yemen
+South Asia: Afghanistan, Nepal
+Southeast Asia: Myanmar, Vietnam, Lao PDR
+Europe:
+Belarus, Monaco, Russia, Ukraine
+Oceania:
+Guam, Palau, American Samoa, Vanuatu
+PreviousFund AvailabilityNextIndividualsDocumentationProductsSpiko DirectSpiko EmbeddedAPI ReferenceAPIsPublic APIInvestor APIDistributor APILegalLegal noticeRegulatory informationTerms of usePrivacy policySpikospiko.ioSpiko appContactLinkedIn© 2026 Spiko. All rights reserved.
