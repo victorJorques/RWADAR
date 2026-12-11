@@ -1528,7 +1528,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
       },
       {
         "etiqueta": "Orden de venta de menor importe · 11/12/2026",
@@ -1536,7 +1536,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
       },
       {
         "etiqueta": "Participaciones en venta · 11/12/2026",
@@ -1552,7 +1552,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
       },
       {
         "etiqueta": "Desistimiento",
@@ -1766,7 +1766,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
       },
       {
         "etiqueta": "Orden de venta de menor importe · 11/12/2026",
@@ -1774,7 +1774,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
       },
       {
         "etiqueta": "Participaciones en venta · 11/12/2026",
@@ -1790,7 +1790,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
       },
       {
         "etiqueta": "Desistimiento",
@@ -2011,7 +2011,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
       },
       {
         "etiqueta": "Orden de venta de menor importe · 11/12/2026",
@@ -2019,7 +2019,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
       },
       {
         "etiqueta": "Participaciones en venta · 11/12/2026",
@@ -2035,7 +2035,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
       },
       {
         "etiqueta": "Desistimiento",
@@ -2256,7 +2256,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
       },
       {
         "etiqueta": "Orden de venta de menor importe · 11/12/2026",
@@ -2264,7 +2264,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
       },
       {
         "etiqueta": "Participaciones en venta · 11/12/2026",
@@ -2280,7 +2280,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
       },
       {
         "etiqueta": "Desistimiento",
@@ -2473,7 +2473,7 @@
       },
       {
         "etiqueta": "Mínimo de inversión",
-        "valor": "Desde 71,90 € la participación en reventa (11/12)",
+        "valor": "Desde 70,50 € la participación en reventa (11/12)",
         "fechaDato": "2026-12-04",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://app.brickwise.at/desktopWeb/marketplace",
@@ -2497,23 +2497,23 @@
       },
       {
         "etiqueta": "Venta más barata · 11/12/2026",
-        "valor": "71,90 € por participación (1 a ese precio, orden del 18/09/2026)",
+        "valor": "70,50 € por participación (1 a ese precio, orden del 11/12/2026)",
         "fechaDato": "2026-12-04",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
       },
       {
         "etiqueta": "Orden de venta de menor importe · 11/12/2026",
-        "valor": "1 participación a 71,90 € (72,98 € con el 1,5 %)",
+        "valor": "1 participación a 70,50 € (71,56 € con el 1,5 %)",
         "fechaDato": "2026-12-04",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
       },
       {
         "etiqueta": "Participaciones en venta · 11/12/2026",
-        "valor": "287",
+        "valor": "288",
         "fechaDato": "2026-12-04",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v2/assets",
@@ -2525,7 +2525,7 @@
         "fechaDato": "2026-12-04",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
       },
       {
         "etiqueta": "Desistimiento",
@@ -2746,7 +2746,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
       },
       {
         "etiqueta": "Orden de venta de menor importe · 11/12/2026",
@@ -2754,7 +2754,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
       },
       {
         "etiqueta": "Participaciones en venta · 11/12/2026",
@@ -2770,7 +2770,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
       },
       {
         "etiqueta": "Desistimiento",
@@ -2992,7 +2992,7 @@
         "fechaDato": "2026-12-04",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
       },
       {
         "etiqueta": "Orden de venta de menor importe · 11/12/2026",
@@ -3000,7 +3000,7 @@
         "fechaDato": "2026-12-04",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
       },
       {
         "etiqueta": "Participaciones en venta · 11/12/2026",
@@ -3016,7 +3016,7 @@
         "fechaDato": "2026-12-04",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
       },
       {
         "etiqueta": "Desistimiento",
@@ -3237,7 +3237,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
       },
       {
         "etiqueta": "Orden de venta de menor importe · 11/12/2026",
@@ -3245,7 +3245,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
       },
       {
         "etiqueta": "Participaciones en venta · 11/12/2026",
@@ -3261,7 +3261,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
       },
       {
         "etiqueta": "Desistimiento",
@@ -3475,7 +3475,7 @@
         "fechaDato": "2026-12-04",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
       },
       {
         "etiqueta": "Orden de venta de menor importe · 11/12/2026",
@@ -3483,7 +3483,7 @@
         "fechaDato": "2026-12-04",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
       },
       {
         "etiqueta": "Participaciones en venta · 11/12/2026",
@@ -3499,7 +3499,7 @@
         "fechaDato": "2026-12-04",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
       },
       {
         "etiqueta": "Desistimiento",
@@ -3708,7 +3708,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
       },
       {
         "etiqueta": "Orden de venta de menor importe · 11/12/2026",
@@ -3716,7 +3716,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
       },
       {
         "etiqueta": "Participaciones en venta · 11/12/2026",
@@ -3732,7 +3732,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
       },
       {
         "etiqueta": "Desistimiento",
@@ -3941,7 +3941,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario."
       },
       {
         "etiqueta": "Orden de venta de menor importe · 11/12/2026",
@@ -3949,7 +3949,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es la orden de venta abierta que pide menos dinero en total ese día; el importe entre paréntesis suma la comisión del 1,5 % que paga el comprador, redondeada al céntimo."
       },
       {
         "etiqueta": "Participaciones en venta · 11/12/2026",
@@ -3965,7 +3965,7 @@
         "fechaDato": "2026-12-02",
         "fechaConsulta": "2026-12-11",
         "fuente": "https://api.app.brickwise.at/api/v1/assets",
-        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (09:07 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
+        "alcance": "Libro de órdenes de la app de Brickwise leído el 11/12/2026 (13:50 UTC) en los datos que usa la app; ninguna página pública enseña las órdenes una a una. Cambia a diario. Es lo más que ofrecía pagar un comprador ese día, antes de la comisión del 1,5 %."
       },
       {
         "etiqueta": "Desistimiento",

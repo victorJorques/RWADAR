@@ -137,19 +137,19 @@
  "bw-api-v1": {
   "url": "https://api.app.brickwise.at/api/v1/assets",
   "metodo": "GET",
-  "horaUtc": "2026-12-11T09:07:57Z",
+  "horaUtc": "2026-12-11T13:50:53Z",
   "http": 200,
   "archivo": "fuentes/bw-api-v1.txt",
-  "sha256": "ccb742b4e4851404668f594db061dfa5bb9fcb9c133b367e9d0a4f1ec50bae09",
+  "sha256": "f55c0b6d5dffd73544f871165f80d8a2fd522fb0dbd5f3213c3dd362b5740cdd",
   "nota": "API pública leída con curl (agente por defecto, sin sesión)"
  },
  "bw-api-v2": {
   "url": "https://api.app.brickwise.at/api/v2/assets",
   "metodo": "GET",
-  "horaUtc": "2026-12-11T09:07:57Z",
+  "horaUtc": "2026-12-11T13:50:53Z",
   "http": 200,
   "archivo": "fuentes/bw-api-v2.txt",
-  "sha256": "9dc257060e5da514448e5da19ed9942948dbd78891da57475606804bf27bd417",
+  "sha256": "4be177b38bf774340b8315d3769e690a6ed5e61f4cb0906226b341f6919b9332",
   "nota": "API pública leída con curl (agente por defecto, sin sesión)"
  },
  "boss-api-orderbook": {

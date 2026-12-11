@@ -6,10 +6,11 @@ licencia comprobada en la CNMV y en la ESMA, y Securitize con su filial español
 además dos páginas que ya no dicen lo que respaldaban (Reality y Zamanat) y sus fichas se corrigen. Preparada y probada
 **solo en local**: no se ha aplicado en Supabase, ni publicado, ni lanzado ningún flujo.
 
-- **Revisión nueva:** `d58d2507-a9f1-2855-8ca8-db5cf6bbc6da`
-- **Hash de contenido:** `d58d2507a9f128558ca8db5cf6bbc6da7350beb7a2a85b65cfb05a2e9e38bd44`
-- **SHA-256 de `aplicar-y-aprobar.sql`:** `0d5d8e74b4e280c32c74113cddd54e0f37c8f31689443a349d53e424e1233b2b`
-  (igual en todas las pasadas de `preparar-entrega.mjs`; `catalogo.sql`: `326dadab…e950`).
+- **Revisión nueva:** `4ec625fa-1d92-5eca-2a05-2d988307d6c4` (rehecha a las 13:50 UTC con el libro de órdenes de Brickwise
+  de la tarde y la corrección de la revisión única; la de la mañana era la `d58d2507`)
+- **Hash de contenido:** `4ec625fa1d925eca2a052d988307d6c434bbd776672c805091f6829d84e01b98`
+- **SHA-256 de `aplicar-y-aprobar.sql`:** `a5589678627e457d5d9b3e9c5d95987f7655bbddeeb2846d2f903d33e57624df`
+  (igual en las dos pasadas de `preparar-entrega.mjs`; `catalogo.sql`: `0862f081…f883b`).
 - **Catálogo resultante:** 135 plataformas (130 + AMINA Bank, Allfunds Blockchain, Finstreet, Justoken y Oceanpoint), 307
   fuentes del radar (290 − 1 retirada de Zamanat + 4 nuevas de plataformas que ya estaban + 14 de las plataformas nuevas)
   y 55 ofertas (38 principales, 13 de reventa y 4 en camino), las mismas que ayer. Cartagena 16 sigue la primera e
@@ -59,7 +60,7 @@ del investigador de las 09:01 a las 09:07 UTC y la mía de las 09:13. `verificad
 | Spiko Smart Cash dólar | 4,37 %, valor 1,031041 | mismo tipo, valor **1,031163** | ídem |
 | Spiko Smart Cash libra | 4,44 %, valor 1,031029 | mismo tipo, valor **1,031151** | ídem |
 | Spiko Smart Cash franco suizo | 0,24 %, valor 1,00049 | mismo tipo, valor **1,000496** | ídem |
-| Schwarzer Weg 18 (reventa) | Desde 68 € | **Desde 71,90 €** la participación en reventa (11/12) | API pública de Brickwise, 09:08–09:09 |
+| Schwarzer Weg 18 (reventa) | Desde 68 € | **Desde 70,50 €** la participación en reventa (11/12); por la mañana, 71,90 € | API pública de Brickwise, 13:50 (tarde) |
 | Randhartingergasse 9 (reventa) | Desde 75 € | **Desde 78 €** | ídem |
 | Pottendorfer Straße 62 (reventa) | Desde 73 € | **Desde 79 €** | ídem |
 | Fotovoltaica Greenpoint (reventa) | Desde 99 € | **Desde 102 €** | ídem |
@@ -68,6 +69,15 @@ del investigador de las 09:01 a las 09:07 UTC y la mía de las 09:13. `verificad
 En las siete de Spiko, la métrica, la referencia y la rentabilidad mostrada dicen lo mismo (lo comprueba el ensayo). Las
 de reventa siguen sin rentabilidad ni precio de portada y con el mínimo «Desde X € la participación en reventa (11/12)».
 APRIME sigue sin rentabilidad.
+
+**Relectura de la tarde (antes de aplicar).** El vigía de las 13:50 UTC contra esta entrega (`vigia-tarde.json`) dio una
+ficha de Brickwise con el libro movido desde la mañana: **Schwarzer Weg 18**, con una orden de venta nueva de hoy (venta
+más barata 71,90 → 70,50 € por participación, 1 a ese precio, orden del 11/12; orden de menor importe 71,56 € con el
+1,5 %; participaciones en venta 287 → 288). Se releyó la API pública (v1 y v2) y el mercado de la app a las 13:50 UTC,
+`releidas/brickwise.py` compara ahora con ese vigía, y la entrega se rehízo entera (dos pasadas, mismo SHA-256; PGlite
+correcto, 21 comprobaciones y 7 casos de fallo). Las otras diez fichas de Brickwise dan las mismas cifras que por la
+mañana; solo cambia la hora de lectura del libro que citan (09:07 → 13:50 UTC). Spiko, las suizas, las plataformas y la
+migración 49 no se tocaron.
 
 ### Re-fechadas sin cambio de cifra
 
@@ -107,7 +117,10 @@ para cualificados; Domoblock sigue descartada; el resto, sin oferta abierta comp
 Cada una con sus fuentes leídas hoy (14 en total: 3, 2, 3, 2 y 4), sus comprobaciones en
 `rwadar-app/data/comprobaciones-fuentes.json` y su inglés (52 textos).
 
-**Las cinco van tal como las propuso el investigador**, sin retoques míos. Finstreet va con «confirmada por el
+**Las cinco van tal como las propuso el investigador**, con una sola corrección, la de la revisión única (apta, sin
+bloqueos): en Finstreet, el aval y el detalle de la licencia decían «gestionar la custodia de acciones» y dicen
+«organizar la custodia de acciones», porque el registro dice «Arranging Custody — Shares» (el inglés ya decía
+«arranging custody of shares» y no cambia). Va en una línea de `montar-altas.py`; `grupos/` no se toca. Finstreet va con «confirmada por el
 regulador» como decidió la coordinación; `montar-altas.py` comprueba que lleva a la vez esa licencia y la alerta
 `grupo_multi_entidad`, para que la tarjeta no dé a entender que todo el grupo está comprobado.
 
@@ -155,6 +168,8 @@ La primera pasada dio 286 de 290. Las cuatro que fallaron, una a una:
   dice que el anuncio del fondo ya no está. Licencia: de «no verificable» a **sin registro declarado**. Acceso: **no
   aplica** (no vende a particulares). Una sola alerta, `infraestructura_b2b`. Fuentes nuevas: `zamanat-web` y
   `zamanat-preguntas`.
+- **El alcance del radar que publica la revisión** dice «sale 1 fuente retirada por su web (404)» (la de Zamanat), no
+  «que no se dejó leer»: no fue un bloqueo. Corrección de la revisión única.
 - **Fuente del radar que no se dejó leer:** el RID de NexBridge dio 403 a `curl`; se leyó con el lector del proyecto y la
   copia es un extracto de los pasajes citados. La copia del registro de EDINET es la recortada de días anteriores (mismo
   SHA-256 del PDF).
@@ -211,8 +226,9 @@ Todo queda en `lecturasNoValidas` (35) de `contraste-2026-12-11.json`.
 - Textos del radar en inglés: `rwadar-editorial-source/plataformas/textos-en.json` pasa de 901 a 953 (los de las cinco
   plataformas nuevas, los de las nueve que cambian y los siete de la migración 49); `textos-en.cjs` y
   `copiar-idiomas-web.cjs` ejecutados (web y app, idénticos).
-- Fichas en inglés: `rwadar-fichas-en.json` suma 163 frases (2.981 → 3.144): 105 son las de ayer con la fecha o la cifra
-  de hoy y 58 son nuevas (las cinco plataformas, Reality y Zamanat). En la simulación tras aplicar, **192 de 192 páginas
+- Fichas en inglés: `rwadar-fichas-en.json` suma 167 frases (2.981 → 3.148): 105 son las de ayer con la fecha o la cifra
+  de hoy, 58 son nuevas (las cinco plataformas, Reality y Zamanat) y 4 son de la relectura de la tarde de Brickwise (la
+  hora de lectura del libro y el mínimo de Schwarzer Weg). En la simulación tras aplicar, **192 de 192 páginas
   en inglés y 0 frases sin traducir**.
 - Vigía: sin cambios.
 
@@ -235,7 +251,8 @@ Todo queda en `lecturasNoValidas` (35) de `contraste-2026-12-11.json`.
 
 ## Pruebas
 
-- `preparar-entrega.mjs` dos veces seguidas (y otra vez tras cada recorte de nombres): mismo SHA-256 y misma revisión.
+- `preparar-entrega.mjs` dos veces seguidas (por la mañana, tras cada recorte de nombres, y otra vez por la tarde con el
+  libro de Brickwise de las 13:50 UTC): mismo SHA-256 y misma revisión en cada par de pasadas.
 - `comprobar-entrega.mjs` (PGlite): **correcto**, 21 comprobaciones y 7 casos de fallo. Inventario del SQL (una
   transacción, solo inserciones idempotentes, sin borrados ni DDL), cadena de producción hasta la `814cf6bc`, lectura
   pública igual a la local antes de aplicar, idempotencia, las 135 filas de `public.plataformas` de antes (130 en el radar y 5 descartadas) idénticas y las 5 nuevas
@@ -325,7 +342,7 @@ Plataformas que ya estaban y cita el documento:
 - **mTBILL y Liqi:** siguen sin poder leerse (valen hasta el 16/12). Ese día caducan si nada cambia.
 - **Cartagena 16:** su fila lleva fecha del 01/12 con 15 días: llega al 16/12, el día de la preventa.
 - **Nomura:** caduca el 18/12, su cierre. **Touchstone:** releer el 14/12, cuando abre.
-- **Brickwise por la tarde:** si el vigía de la tarde da el libro movido antes de aplicar, se relee y se rehace, como ayer.
+- **Brickwise:** rehecho con el libro de las 13:50 UTC. Si el libro vuelve a moverse antes de aplicar, se relee otra vez.
 - **Copias de Spiko del 08/12, el 09/12 y el 10/12** con el nombre de un testimonio, ya en Git.
 - **Stake:** la nota pública sigue dando el mínimo en dirhams (pendiente de días anteriores, fuera de este lote).
 - Anotar la entrega en `docs/tareas/PARA-CODEX.md` (lo hace el coordinador al cerrar).
@@ -356,5 +373,9 @@ local y las vistas exportadas por el ensayo:
 - `volcar-seed.js`, transparencia (55), fechas de alta (135) y fichas (393 archivos): correctos. Inglés: 192 de 192
   páginas y 0 frases sin traducir.
 - `test:web`, `test:tools` y `test:acceso` (400 de 400) en verde en esa copia.
+
+Esta simulación es la de la mañana (revisión `d58d2507`). Tras rehacer la entrega por la tarde no se repitió: cambian una
+ficha de Brickwise, una frase de Finstreet y la frase del alcance del radar, y el ensayo de PGlite sí se repitió entero.
+Las frases en inglés que faltaran las diría `rwadar-fichas-en.js --faltan` en el paso 4 de «Después de aplicar».
 
 Lo que pase al aplicar de verdad lo añade aquí el coordinador.

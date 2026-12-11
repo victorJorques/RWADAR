@@ -3628,7 +3628,7 @@
         },
         "licenciaRegistro": {
           "estado": "confirmada_regulador",
-          "detalle": "El registro público de la FSRA de ADGM da a Finstreet Capital Limited el permiso n.º 220148, activo desde el 04/09/2024 (asesorar, intermediar en operaciones, gestionar la custodia de acciones, operar una plataforma de financiación privada y gestionar un fondo). Las otras dos sociedades reguladas que dice tener el grupo no las hemos comprobado hoy.",
+          "detalle": "El registro público de la FSRA de ADGM da a Finstreet Capital Limited el permiso n.º 220148, activo desde el 04/09/2024 (asesorar, intermediar en operaciones, organizar la custodia de acciones, operar una plataforma de financiación privada y gestionar un fondo). Las otras dos sociedades reguladas que dice tener el grupo no las hemos comprobado hoy.",
           "fuentes": [
             {
               "id": "adgm-finstreet",

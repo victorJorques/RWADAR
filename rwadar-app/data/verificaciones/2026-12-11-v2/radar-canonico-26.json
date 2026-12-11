@@ -2,7 +2,7 @@
   "version": 1,
   "verificadoEl": "2026-12-11",
   "publicable": false,
-  "alcance": "Revisión editorial de fuentes primarias del 11/12/2026: las 289 fuentes del radar se volvieron a consultar sin sesión y siguen diciendo lo que respaldan (13 por lectura a mano; sale 1 fuente que no se dejó leer); la entrega 2026-12-11 añade 5 plataformas de la investigación del día y 18 fuentes leídas el mismo día. No acredita onboarding, oferta abierta ni rentabilidad.",
+  "alcance": "Revisión editorial de fuentes primarias del 11/12/2026: las 289 fuentes del radar se volvieron a consultar sin sesión y siguen diciendo lo que respaldan (13 por lectura a mano; sale 1 fuente retirada por su web (404)); la entrega 2026-12-11 añade 5 plataformas de la investigación del día y 18 fuentes leídas el mismo día. No acredita onboarding, oferta abierta ni rentabilidad.",
   "politicaFechaCanonica": "Las fechas canónicas de julio/agosto de 2026 se conservan. Esta capa no las rejuvenece y solo añade evidencia fechada, matices y alertas.",
   "fuentes": [
     {
@@ -4257,7 +4257,7 @@
       },
       "licenciaRegistro": {
         "estado": "confirmada_regulador",
-        "detalle": "El registro público de la FSRA de ADGM da a Finstreet Capital Limited el permiso n.º 220148, activo desde el 04/09/2024 (asesorar, intermediar en operaciones, gestionar la custodia de acciones, operar una plataforma de financiación privada y gestionar un fondo). Las otras dos sociedades reguladas que dice tener el grupo no las hemos comprobado hoy.",
+        "detalle": "El registro público de la FSRA de ADGM da a Finstreet Capital Limited el permiso n.º 220148, activo desde el 04/09/2024 (asesorar, intermediar en operaciones, organizar la custodia de acciones, operar una plataforma de financiación privada y gestionar un fondo). Las otras dos sociedades reguladas que dice tener el grupo no las hemos comprobado hoy.",
         "fuentes": [
           "adgm-finstreet",
           "finstreet-web"

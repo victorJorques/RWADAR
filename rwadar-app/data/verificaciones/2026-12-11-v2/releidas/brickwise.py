@@ -62,8 +62,9 @@ def tablon(titulo, precio):
 
 
 
-# Vigía de hoy contra la publicada 2026-12-10: las cifras de la API releída con curl tienen que coincidir con las suyas.
-VIGIA = json.load(open(os.path.join(AQUI, 'vigia.json'), encoding='utf-8'))
+# Releída otra vez por la tarde (13:50 UTC), antes de aplicar: el libro de órdenes se movió desde la mañana (vigía de la tarde,
+# vigia-tarde.json, contra esta misma entrega: Schwarzer Weg). Las cifras tienen que coincidir con las de ese vigía.
+VIGIA = json.load(open(os.path.join(AQUI, 'vigia-tarde.json'), encoding='utf-8'))
 CAMPO = {'venta': 'Venta más barata', 'menor': 'Orden de venta de menor importe', 'enVenta': 'Participaciones en venta', 'compra': 'Mejor oferta de compra'}
 ISIN = {
     'vivienda-pluddemanngasse-101-graz': 'AT0000A2RAH5', 'vivienda-sonnleithnergasse-2-viena': 'AT0000A2T4D7',
@@ -77,7 +78,7 @@ ANT = '10/12/2026'  # las once se releyeron ayer (entrega 2026-12-10)
 
 
 def del_vigia(slug):
-    """Las cifras que el vigía calculó hoy para la ficha, por campo."""
+    """Las cifras que el vigía de la tarde calculó hoy (13:50 UTC) para la ficha, por campo."""
     c = {x['campo']: x['hoy'] for x in VIGIA['fichas'][slug]['cifras']}
     return {k: c[v] for k, v in CAMPO.items()}
 

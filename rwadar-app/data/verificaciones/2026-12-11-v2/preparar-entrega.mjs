@@ -170,7 +170,9 @@ if (RADAR_CAMBIA) {
     radar.plataformas.push({ slug: p.slug, nombre: p.nombre, fechaCanonicaConservada: FECHA, ...p.radar });
   }
   radar.plataformas.sort((a, b) => (a.slug < b.slug ? -1 : 1));
-  const queSale = FUENTES_RETIRADAS.length ? `; ${FUENTES_RETIRADAS.length === 1 ? 'sale 1 fuente' : `salen ${FUENTES_RETIRADAS.length} fuentes`} que no se ${FUENTES_RETIRADAS.length === 1 ? 'dejó' : 'dejaron'} leer` : '';
+  // Hoy sale una sola fuente, y no por un bloqueo: Zamanat retiró de su web el anuncio de su fondo (404).
+  if (FUENTES_RETIRADAS.length > 1) throw new Error('Más de una fuente retirada: revisa la frase del alcance');
+  const queSale = FUENTES_RETIRADAS.length ? '; sale 1 fuente retirada por su web (404)' : '';
   radar.alcance = `Revisión editorial de fuentes primarias del ${FES}: las ${FUENTES_ANTES} fuentes del radar se volvieron a consultar sin sesión y siguen diciendo lo que respaldan (${nManual} por lectura a mano${queSale}); la entrega ${ETIQUETA} añade ${A.plataformas.length} plataformas de la investigación del día y ${contrasteNuevas.length + FUENTES_NUEVAS.length} fuentes leídas el mismo día. No acredita onboarding, oferta abierta ni rentabilidad.`;
   assert.ok(radar.alcance.length <= 500, `alcance del radar: ${radar.alcance.length} caracteres`);
 } else assert.deepEqual(radar, radarBase, 'entrega documental: el radar, idéntico');

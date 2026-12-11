@@ -24,6 +24,16 @@ assert PROP['fecha'] == FECHA
 ENTRAN = ['amina-bank', 'allfunds-blockchain', 'finstreet', 'justoken', 'oceanpoint']
 assert [a['slug'] for a in PROP['altas']] == ENTRAN + ['realunit']
 ALTAS = [a for a in PROP['altas'] if a['slug'] in ENTRAN]
+# Corrección de la revisión única (11/12, apta): el registro de la FSRA dice «Arranging Custody — Shares», que es organizar la
+# custodia, no gestionarla. Se cambia en el aval y en el detalle de la licencia de Finstreet; el inglés ya decía «arranging
+# custody of shares» y no cambia.
+MAL, BIEN = 'gestionar la custodia de acciones', 'organizar la custodia de acciones'
+for i, a in enumerate(ALTAS):
+    if a['slug'] == 'finstreet':
+        t = json.dumps(a, ensure_ascii=False)
+        assert t.count(MAL) == 3 and t.count('custody of shares') == 2, (t.count(MAL), t.count('custody of shares'))
+        ALTAS[i] = json.loads(t.replace(MAL, BIEN))
+assert MAL not in json.dumps(ALTAS, ensure_ascii=False)
 
 # ---------------------------------------------------------------- lecturas del investigador de plataformas
 LP = lee('grupos', 'plataformas', 'fuentes', 'lecturas-2026-12-11.json')

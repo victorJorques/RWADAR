@@ -1,10 +1,10 @@
 {
   "tipo": "ensayo_local_pglite",
-  "ejecutadoEl": "2026-12-11T09:49:16.006Z",
+  "ejecutadoEl": "2026-12-11T13:53:29.594Z",
   "etiqueta": "2026-12-11",
   "revisionAnterior": "814cf6bc-d970-c1da-fe20-2faa4aef2d06",
-  "revisionNueva": "d58d2507-a9f1-2855-8ca8-db5cf6bbc6da",
-  "sha256AplicarYAprobar": "0d5d8e74b4e280c32c74113cddd54e0f37c8f31689443a349d53e424e1233b2b",
+  "revisionNueva": "4ec625fa-1d92-5eca-2a05-2d988307d6c4",
+  "sha256AplicarYAprobar": "a5589678627e457d5d9b3e9c5d95987f7655bbddeeb2846d2f903d33e57624df",
   "pruebas": [
     "inventario: una transacción serializable; guarda (publicada 814cf6bc con su huella 814cf6bcd970…, catálogo no retirado, no antes del 11/12 ni después del 11/12 (día de España: la primera ficha que caduca), destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 5 plataformas, con guarda y comprobación); en rwadar_catalogo, 1467 inserts idempotentes de la revisión nueva (135 plataformas, 55 ofertas, 307 fuentes); Cartagena 16, la primera oferta y con la misma sentencia que en la 2026-12-10; Hausera, también; las 33 ofertas no releídas, con su sentencia de la 2026-12-10; las 22 releídas, con la de hoy; sin borrados, sin DDL y sin current_date",
     "cadena de producción (seed antes de ARTEX + 47 lotes, del 2026-10-22 a la 2026-12-10): la publicada es la 814cf6bc",
@@ -32,7 +32,7 @@
     {
       "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
       "falla": false,
-      "publicada": "d58d2507-a9f1-2855-8ca8-db5cf6bbc6da"
+      "publicada": "4ec625fa-1d92-5eca-2a05-2d988307d6c4"
     },
     {
       "caso": "la publicada no es la 2026-12-10 (es la 2026-12-02.2, c298f792)",
@@ -79,7 +79,7 @@
     {
       "caso": "con la migración 49 (Bit2Me STX, Securitize, Figure, Reality y Zamanat) aplicada antes en producción",
       "falla": false,
-      "publicada": "d58d2507-a9f1-2855-8ca8-db5cf6bbc6da"
+      "publicada": "4ec625fa-1d92-5eca-2a05-2d988307d6c4"
     }
   ],
   "inventario": {
@@ -140,7 +140,7 @@
     "local-de-estanco-klagenfurt": "Desde 95 € la participación en reventa (11/12)",
     "vivienda-pluddemanngasse-101-graz": "Desde 80 € la participación en reventa (11/12)",
     "vivienda-pottendorfer-stra-e-62-wr-neustadt": "Desde 79 € la participación en reventa (11/12)",
-    "vivienda-schwarzer-weg-18-graz": "Desde 71,90 € la participación en reventa (11/12)",
+    "vivienda-schwarzer-weg-18-graz": "Desde 70,50 € la participación en reventa (11/12)",
     "vivienda-sonnleithnergasse-2-viena": "Desde 75 € la participación en reventa (11/12)",
     "vivienda-stallhofstra-e-28-gratwein": "Desde 69 € la participación en reventa (11/12)"
   },
@@ -175,7 +175,7 @@
       "vencida": false
     },
     "vivienda-schwarzer-weg-18-graz": {
-      "minimo": "Desde 71,90 € la participación en reventa (11/12)",
+      "minimo": "Desde 70,50 € la participación en reventa (11/12)",
       "espana": "Sin comprobar si se puede contratar desde España",
       "salida": "Salida: Sin reembolso: vendes en el tablón de la app si hay comprador (1,5 % de comisión)",
       "estado": "Referencia de reventa · disponibilidad sin confirmar",
