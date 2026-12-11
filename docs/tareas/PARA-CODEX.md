@@ -26,6 +26,12 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   criterio editorial; ahora admite las 24 de la app. `npm run test:web` y `npm run test:mobile` (752 de 752), en verde.
 - **Constancia:** cada literal se comprobó por programa contra la copia leída hoy (hora, HTTP y SHA-256 en el JSON);
   las copias no van a Git.
+- **Publicado y comprobado:** PR #409 unido (CI en verde); «Publicar web» en preview (48809048863) y en producción
+  (48809468230). `https://rwadar.app/datos/noticias-v2.json` da 24 noticias, 3 de hoy; en `/mercado/` se ven las 24 y
+  en Inicio las tres con la etiqueta «Hoy» (Playwright a 390). No hace falta OTA: la app lee la edición de la web.
+- **Avisos (solo noticias fechadas hoy):** 20 h, NYSE (48810199128); 22 h, Fairmint y el plazo del BCE (48810307764).
+  El de las 18 h (Reality y Zamanat) ya estaba en la cola. Un primer intento falló por un error pasajero del
+  ejecutor de GitHub al instalar el cliente de Postgres (48810058817), sin tocar la base.
 
 ## 11 de diciembre de 2026 (108) · Claude · Documento maestro del 11/12: entrega 2026-12-11, migración 49 y noticias
 
