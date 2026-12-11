@@ -5,7 +5,7 @@
    "empresa": "AMINA Bank",
    "maestro": "amina-bank.webp",
    "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
-   "descripcionVisual": "Vestíbulo vacío de un banco privado con suelo de piedra pulida y ventanales a un lago y montañas nevadas, por el banco suizo que da acceso a fondos monetarios en token; no es su sede ni ninguna de sus oficinas.",
+   "descripcionVisual": "Sala vacía de un banco con suelo de piedra pulida y ventanales a un lago y montañas nevadas, por el banco suizo que da acceso a fondos monetarios en token; no es su sede ni ninguna de sus oficinas.",
    "paginaReferencia": "https://aminagroup.com/",
    "foto": {
     "semilla": 1631,
@@ -16,11 +16,11 @@
    "empresa": "Allfunds Blockchain",
    "maestro": "allfunds-blockchain.webp",
    "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
-   "descripcionVisual": "Torres de oficinas acristaladas de un distrito de negocios al anochecer, vistas desde una avenida arbolada, por la tecnológica española de fondos en token; no es su sede.",
+   "descripcionVisual": "Torres de oficinas acristaladas de un distrito de negocios al anochecer, con las ventanas encendidas, por la tecnológica española de fondos en token; no es su sede.",
    "paginaReferencia": "https://allfunds.com/en/distributors/blockchain",
    "foto": {
-    "semilla": 1632,
-    "prompt": "glass office towers of a business district in Madrid at dusk seen from a tree-lined avenue, warm lit windows, plain facades, no signs, no people"
+    "semilla": 1642,
+    "prompt": "glass office towers of a business district at dusk seen from a tree-lined avenue, warm lit windows, blank rooftops, plain facades, no signs, no logos, no lettering, no people"
    }
   },
   {
@@ -42,14 +42,14 @@
    "paginaReferencia": "https://www.justoken.com/",
    "foto": {
     "semilla": 1634,
-    "prompt": "golden soybean field ready for harvest on the Argentine pampas with steel grain silos and wind turbines on the horizon, late afternoon light, no signs, no people"
+    "prompt": "golden soybean field ready for harvest on the pampas with tall steel grain silos on the right and wind turbines on the horizon, late afternoon light, no signs, no people"
    }
   },
   {
    "empresa": "Oceanpoint",
    "maestro": "oceanpoint.webp",
    "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
-   "descripcionVisual": "Residencia de estudiantes moderna de ladrillo y cristal en una calle tranquila, con bicicletas aparcadas, por el mercado de inmuebles en token; no es ninguno de sus inmuebles.",
+   "descripcionVisual": "Edificio residencial moderno de ladrillo con una fila de bicicletas aparcadas en una calle tranquila, por el mercado de inmuebles en token; no es ninguno de sus inmuebles.",
    "paginaReferencia": "https://oceanpoint.fi/",
    "foto": {
     "semilla": 1635,
