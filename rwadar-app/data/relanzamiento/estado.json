@@ -13,7 +13,7 @@
   "comisionVariableSobreInversion": false,
   "nota": "Noticias del 11/12, edición de la mañana",
   "revisionAprobada": {
-    "commit": "1af80c8abb36ebf1b312f6ebb13c4122127dbfd0",
+    "commit": "e962020042eab80f030d27054e4f93082509057f",
     "contenidoSha256": "sha256:bc435f41e57ecebdf6410a83c024677590d3a7334b610ef3022ae934bbd0291a",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
