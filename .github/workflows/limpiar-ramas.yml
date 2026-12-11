@@ -7,7 +7,8 @@ name: Limpiar ramas
 # - Sin la palabra BORRAR en «confirmar», solo lista lo que borraría.
 #   La primera vez, lánzalo así, sin BORRAR, y mira la lista.
 # - Borra solo las ramas cuya punta ya está en la historia de main, o cuyo PR
-#   se unió con esa misma punta (los «squash»). Nunca main ni
+#   se unió con esa misma punta (los «squash»), o que tienen un PR unido y ya
+#   no cambian nada frente a main (11/12/2026). Nunca main ni
 #   datos-tokenizacion, ni una rama con un PR abierto.
 # - Las claude/cerrojo-ciclo-* (el cerrojo de las noticias automáticas), solo
 #   con incluir_cerrojos = si, y solo si ningún ciclo está en marcha.

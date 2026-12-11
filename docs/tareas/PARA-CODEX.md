@@ -6,6 +6,18 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 11 de diciembre de 2026 (110) · Claude · «Limpiar ramas» borra también la rama que ya no aporta nada
+
+- **Orden de Víctor (11/12):** «Si sobran bórralas pero verifícalo», sobre las 25 ramas `claude/…` que quedaban.
+- **Verificado, rama por rama** (comparación de GitHub con `main` y archivo por archivo): solo sobra
+  `claude/sharp-babbage-m3bbbw` (296 commits propios, 0 archivos distintos, PR #94 a #146 unidos). Las otras 24 se
+  quedan: 4 tienen un PR abierto (#309, #380, #384, #387) y 20 llevan trabajo o notas que no están en `main`
+  (guía de Excel, panel de control, BTC en papel, correos a empresas, guías de tiendas y dominio, `mister-rivales`,
+  copias de trabajo de ciclos y traspasos de PARA-CODEX sin unir). No se borran sin que Víctor lo diga una a una.
+- **Cambio:** `.github/limpiar-ramas.mjs` borra además la rama que tiene algún PR unido a `main` y no cambia nada
+  frente a `main` desde donde se separó (`git diff --quiet origin/main...origin/<rama>`). Sin PR unido, con PR
+  abierto, con cambios o si git no puede comparar, se queda. Prueba nueva en `.github/limpiar-ramas.test.mjs` (12/12).
+
 ## 11 de diciembre de 2026 (109) · Claude · Noticias del 11/12, edición de la tarde: todo lo publicable del documento (24)
 
 - **Orden de Víctor (11/12, por la tarde):** «Me salen las noticias de ayer no las de hoy»; «yo te paso un documento,

@@ -48,6 +48,26 @@ test('una rama cuya punta ya está en la historia de main se borra', () => {
   assert.match(d['claude/hecha'].motivo, /ya está en la historia de main/);
 });
 
+test('sin diferencias con main: se borra solo si además tiene un PR unido a main; sin PR, con PR abierto o con cambios, se queda', () => {
+  const d = decidir({
+    ramas: [rama('claude/remezclada', sha('c'), 296), rama('claude/sin-pr', sha('d'), 2), rama('claude/con-cambios', sha('e'), 4),
+      rama('claude/abierta', sha('f'), 1), rama('claude/a-otra-base', sha('1'), 1), rama('main')],
+    dentro: ['main'],
+    sinDiferencias: n => ['claude/remezclada', 'claude/sin-pr', 'claude/abierta', 'claude/a-otra-base', 'main'].includes(n),
+    prsUnidos: [pr(94, 'claude/remezclada', sha('9')), pr(95, 'claude/con-cambios', sha('8')),
+      { number: 96, head: { ref: 'claude/a-otra-base', sha: sha('7') }, base: { ref: 'otra' } }],
+    prsAbiertos: [pr(97, 'claude/abierta', sha('f'))],
+  });
+  assert.equal(d['claude/remezclada'].accion, 'borrar');
+  assert.match(d['claude/remezclada'].motivo, /^no cambia nada frente a main y su trabajo ya se unió \(PR #94\)$/);
+  assert.equal(d['claude/sin-pr'].accion, 'conservar');
+  assert.equal(d['claude/con-cambios'].accion, 'conservar');
+  assert.match(d['claude/con-cambios'].motivo, /el PR #95 se unió con otra punta$/);
+  assert.equal(d['claude/abierta'].accion, 'conservar');
+  assert.equal(d['claude/a-otra-base'].accion, 'conservar');
+  assert.equal(d.main.accion, 'conservar');
+});
+
 test('squash: se borra si el PR unido tiene la misma punta; con otra punta se queda, con sus commits propios', () => {
   const d = decidir({
     ramas: [rama('claude/squash', sha('c'), 2), rama('claude/despues', sha('d'), 3), rama('claude/sin-pr', sha('e'), 1)],
