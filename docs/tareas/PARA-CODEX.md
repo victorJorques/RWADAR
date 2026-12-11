@@ -6,6 +6,27 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 11 de diciembre de 2026 (109) · Claude · Noticias del 11/12, edición de la tarde: todo lo publicable del documento (24)
+
+- **Orden de Víctor (11/12, por la tarde):** «Me salen las noticias de ayer no las de hoy»; «yo te paso un documento,
+  tienes que usar ese documento para actualizar la app y la web y dentro del documento está todo»; «tú tienes que
+  publicar toda la información del documento»; «usa solo tu uso, no uses más agentes». La edición de la mañana solo
+  llevaba 5 de las más de 20 noticias del documento y 3 repetidas del 10/12. Queda escrito en `CLAUDE.md`.
+- **Qué se hizo:** `rwadar-site/datos/noticias-v2.json` y `noticias.json` pasan de 8 a **24 noticias** (el máximo de la
+  app, `MAX_NOTICIAS`). «Hoy» (fecha 11/12): NYSE y Clear Street, Fairmint y Canton (las dos fechadas hoy, del barrido
+  de la tarde) y el fin del primer plazo de Appia del BCE (del documento). Del documento entran además 13: FinVolution,
+  CVM de Brasil, plan poscuántico de Figure, OpenWorld y BeyondAI, HTX, Broadridge tokeniza sus acciones, propuesta de
+  la SEC (leída en su RSS oficial; la página dio 403), Fitch y el BCE, OpenZeppelin y Bitmine, Nairobi y Circle, Ledger
+  y Broadridge y las dos de la EBA. Las 8 de la mañana siguen. Redactadas por la sesión, sin agentes.
+- **Fuera, con motivo** (en `rwadar-app/data/verificaciones/2026-12-11-v2/noticias-tarde.json`): CCIL y Canton (sin
+  nota primaria con fecha), BOXABL (502), bono de CDP (CAPTCHA), carteras de Ondo (bloqueo por país), discurso de la
+  SEC del 09/12 (403), las «B» de fuente secundaria (Hausera por Europa Press, Reental, Justoken, Binance y 3ERA,
+  Reuters) y las ya publicadas otros días.
+- **Prueba cambiada a propósito:** `rwadar-movil/tests/noticias-sector.test.cjs` admitía 8 noticias como mucho por
+  criterio editorial; ahora admite las 24 de la app. `npm run test:web` y `npm run test:mobile` (752 de 752), en verde.
+- **Constancia:** cada literal se comprobó por programa contra la copia leída hoy (hora, HTTP y SHA-256 en el JSON);
+  las copias no van a Git.
+
 ## 11 de diciembre de 2026 (108) · Claude · Documento maestro del 11/12: entrega 2026-12-11, migración 49 y noticias
 
 - **Orden de Víctor (11/12):** «Esta es la actualización de hoy de Rwadar actualízala», con el «Documento maestro»

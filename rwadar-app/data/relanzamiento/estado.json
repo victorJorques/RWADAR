@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-11 aplicado y sincronizado",
+  "nota": "Noticias del 11/12, edición de la tarde (24 noticias del documento)",
   "revisionAprobada": {
-    "commit": "5d2df96d5ea6e92e7a89e6f0e4b848544835ee6c",
-    "contenidoSha256": "sha256:a610d85978c59e9ba826994f177311c543992cbf7d2c96f69b465a1030dce531",
+    "commit": "85c60fa79afcda0546f072aa32ee69524a03f0d2",
+    "contenidoSha256": "sha256:7aa5dd0f40287b6dc1a9c3f2dcca0e64335320f85b6e69eacfb1e6041f390456",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

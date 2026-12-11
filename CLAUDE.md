@@ -72,6 +72,15 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
      Mañana no se publica como novedad lo de hoy.
   4. Si una noticia de hoy no se puede leer en su fuente (403, 401), no se inventa ni se elude el bloqueo: se busca
      otra fuente primaria del mismo hecho o se dice a Víctor ese mismo día cuál quedó fuera y por qué.
+- **Todo lo del documento se publica** (orden permanente de Víctor del 11/12/2026: «yo a ChatGPT le pido que haga una
+  investigación en profundidad. Yo te paso su documento y tú tienes que publicar toda la información del documento»;
+  «dentro del documento está todo»). Cada día entran en la edición **todas las noticias publicables del documento**, no
+  una selección de 8: hasta las 24 que admite la app (`MAX_NOTICIAS`), las más nuevas primero. Solo se queda fuera lo
+  que no se puede leer en su fuente (403, CAPTCHA, bloqueo por país), lo que el documento marca sin contrastar y lo ya
+  publicado otro día; y se le dice a Víctor ese día cuáles y por qué. Lo mismo con ofertas, plataformas y gráfico.
+- **Sin agentes si Víctor lo pide** (11/12/2026: «usa solo tu uso, no uses más agentes»). Ese día paró tres agentes
+  redactores; la sesión hizo el trabajo sola. Interpretación de Claude: vale mientras no diga lo contrario; antes de
+  lanzar agentes o flujos en un ciclo, tenerlo en cuenta.
 - **Solo se avisa lo que es de hoy** (Víctor, 11/12/2026, al ver salir a las 12 h y a las 14 h dos avisos de noticias
   del 10/12: «¿No quedamos ayer en que lo pasado ya no se notificaba y se notifica lo nuevo de hoy para no ir
   atrasados ni queden pendientes?»). **Un aviso de noticias solo se encola si la fuente fecha la noticia hoy.** Las

@@ -1,0 +1,345 @@
+{
+ "fecha": "2026-12-11",
+ "nota": "Edición de la tarde del 11/12/2026: dos noticias fechadas hoy por su fuente y catorce del documento maestro que faltaban, leídas con el lector del proyecto (petición normal). Las copias no van a Git (llevan nombres de personas); aquí quedan la hora, el HTTP, el SHA-256 de la lectura y los literales comprobados por programa.",
+ "noticias": [
+  {
+   "id": "nyse-clear-street-ats-acciones-tokenizadas",
+   "fuente": "https://www.prnewswire.com/news-releases/nyse-selects-clear-street-as-clearing-broker-for-ats-nyse-content-update-302964579.html",
+   "http": 200,
+   "horaUtc": "2026-12-11T14:42:08Z",
+   "sha256Lectura": "21d32ab8bafeffb33ffc9c79a79dc2d0d585848b8cc1718295902c4de7c4a371",
+   "literales": [
+    "NYSE selects Clear Street as Clearing Broker for ATS",
+    "Dec 11, 2026, 08:55 ET",
+    "NEW YORK, Dec. 11, 2026 /PRNewswire/",
+    "The alternative trading system brings together NYSE's trade matching infrastructure with Clear Street's clearing, settlement, custody and digital capabilities.",
+    "Clear Street's settlement ledger was built using the Avalanche blockchain.",
+    "The settlement ledger will instantly settle trades between ATS participants by moving tokenized equities (from the seller) and stablecoins (from the buyer) in a delivery-versus-payment (DVP) transaction.",
+    "NYSE issues a pre-market daily advisory direct from the trading floor."
+   ]
+  },
+  {
+   "id": "fairmint-canton-certificado-acciones-monedero",
+   "fuente": "https://rss.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html",
+   "http": 200,
+   "horaUtc": "2026-12-11T14:42:15Z",
+   "sha256Lectura": "8bf55c3952a46fbd00c0e80f7152133607899b016aaa25f406eb9232d63ffad0",
+   "literales": [
+    "December 11, 2026 09:00 ET",
+    "approved CIP-0133 on December 8, 2026",
+    "the standard gives wallets and applications one shared way to identify, display and handle one-of-a-kind financial assets on Canton",
+    "SEC-registered transfer agent subsidiary, will first use CIP-0133 to give shareholders proof of ownership for shares it records onchain",
+    "including with lenders and other applications considering the shares as collateral",
+    "official shareholder register remains the authoritative record of ownership",
+    "Super Validators including Tradeweb, DRW, Digital Asset, MPCH, Valmar, 7Ridge and SBI approved it by vote on December 8"
+   ]
+  },
+  {
+   "id": "bce-appia-fin-primer-plazo-experimentos",
+   "delDocumento": true,
+   "fuente": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261120.en.html",
+   "lecturas": [
+    {
+     "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261120.en.html",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:49:57Z",
+     "sha256Lectura": "1a831a835d0fe3e6f8b18b1cb6f2b1d98bb3f90af70dec3af43ef7336bdc5966"
+    }
+   ],
+   "literales": [
+    "Eurosystem invites market participants to join Appia analytical and practical work",
+    "20 November 2026",
+    "Applications for the first experimentation exercises should be submitted by 11 December 2026 (12:00 CET); later applications will be assessed on a rolling basis.",
+    "(1) tokenised deposits and related payments, (2) tokenised securities, and (3) shared network governance",
+    "need to apply as a member of a collective initiative rather than individually"
+   ]
+  },
+  {
+   "id": "finvolution-cleanverse-credito-tokenizado",
+   "delDocumento": true,
+   "fuente": "https://www.prnewswire.com/apac/news-releases/finvolution-collaborates-with-cleanverse-and-finloop-to-explore-rwa-tokenization-302963006.html",
+   "lecturas": [
+    {
+     "url": "https://www.prnewswire.com/apac/news-releases/finvolution-collaborates-with-cleanverse-and-finloop-to-explore-rwa-tokenization-302963006.html",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:50:04Z",
+     "sha256Lectura": "6da0fb8217da27990dd11ad9c9de0ea8a2e5d093c29bf9c98d68667a48358d28"
+    }
+   ],
+   "literales": [
+    "SINGAPORE, Dec. 10, 2026 /PRNewswire/",
+    "is exploring new ways to distribute credit assets through real-world asset (RWA) tokenization",
+    "FinVolution signed a memorandum of understanding with Cleanverse, a blockchain compliance infrastructure provider",
+    "Hong Kong-based wealth technology platform Finloop will also participate in the initiative",
+    "connecting them with a broader range of institutional investors",
+    "while meeting applicable regulatory requirements and investor eligibility criteria"
+   ]
+  },
+  {
+   "id": "cvm-brasil-tercer-encuentro-tokenizacion",
+   "delDocumento": true,
+   "fuente": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-promove-3o-encontro-com-o-mercado-do-gt-de-tokenizacao",
+   "lecturas": [
+    {
+     "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-promove-3o-encontro-com-o-mercado-do-gt-de-tokenizacao",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:50:12Z",
+     "sha256Lectura": "f93572a3fae637a6bc826cd5d89ab55ca9b14333d712274d9619d69d866c9002"
+    }
+   ],
+   "literales": [
+    "Publicado em 09/12/2026 19:39",
+    "promove o 3º Encontro com o Mercado do Grupo de Trabalho de Tokenização (GTT) da Autarquia, no dia 16/12/2026, das 9h às 13h, em São Paulo",
+    "O evento será transmitido ao vivo pelo canal da CVM no Youtube",
+    "Apresentar o Piloto DLT e as iniciativas em desenvolvimento",
+    "incluindo as oportunidades e os desafios relacionados às ações tokenizadas"
+   ]
+  },
+  {
+   "id": "figure-provenance-plan-poscuantico",
+   "delDocumento": true,
+   "fuente": "https://rss.globenewswire.com/news-release/2026/12/09/3418779/0/en/figure-provenance-blockchain-publish-post-quantum-migration-plan.html",
+   "lecturas": [
+    {
+     "url": "https://rss.globenewswire.com/news-release/2026/12/09/3418779/0/en/figure-provenance-blockchain-publish-post-quantum-migration-plan.html",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:50:36Z",
+     "sha256Lectura": "15dbeb548fc0bc91effe41dae3edbadef17e81a790f4d972769895553d06fbae"
+    }
+   ],
+   "literales": [
+    "NEW YORK, Dec. 09, 2026 (GLOBE NEWSWIRE)",
+    "today published a post-quantum migration plan with Provenance Blockchain",
+    "Provenance records financial assets such as loans, securities and fund interests",
+    "rather than an emergency hard fork",
+    "ownership of securities on-chain does not depend on possession of a key alone",
+    "The plan proposes moving validator and account keys to ML-DSA",
+    "The plan is an adoption schedule.",
+    "the migration will occur in three phases",
+    "(through a governance proposal)"
+   ]
+  },
+  {
+   "id": "openworld-beyondai-financiacion-propiedad-intelectual",
+   "delDocumento": true,
+   "fuente": "https://rss.globenewswire.com/news-release/2026/12/09/3418145/0/en/openworld-nasdaq-opnw-and-beyondai-sign-binding-term-sheet-for-ip-secured-tokenized-financing-in-partnership-with-townsquare-to-accelerate-global-deployment-of-ai-enabled-autonomou.html",
+   "lecturas": [
+    {
+     "url": "https://rss.globenewswire.com/news-release/2026/12/09/3418145/0/en/openworld-nasdaq-opnw-and-beyondai-sign-binding-term-sheet-for-ip-secured-tokenized-financing-in-partnership-with-townsquare-to-accelerate-global-deployment-of-ai-enabled-autonomou.html",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:50:44Z",
+     "sha256Lectura": "ba12465bce8c16f5438703fdee4637c20d53f224e364fe1df8771775f07887bf"
+    }
+   ],
+   "literales": [
+    "LAKE MARY, Fla., Dec. 09, 2026 (GLOBE NEWSWIRE)",
+    "today announced the signing of a binding term sheet for a financing that will be secured by certain of BeyondAI's intellectual property",
+    "First tranche of financing expected to close by 2026 year-end",
+    "in the form of a townRWA token, which would serve as a tokenized credit token",
+    "Closing is subject to customary conditions, including execution of definitive documentation, approval by BeyondAI's Board of Directors",
+    "which keeps ownership and control of its IP"
+   ]
+  },
+  {
+   "id": "htx-acciones-tokenizadas-volumen-22-dias",
+   "delDocumento": true,
+   "fuente": "https://www.prnewswire.com/news-releases/htx-releases-november-performance-report-new-users-rise-over-30-mom-as-tokenized-stocks-spot-trading-volume-tops-600-million-usdt-in-22-days-302962135.html",
+   "lecturas": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/htx-releases-november-performance-report-new-users-rise-over-30-mom-as-tokenized-stocks-spot-trading-volume-tops-600-million-usdt-in-22-days-302962135.html",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:50:13Z",
+     "sha256Lectura": "3d0b6e26b642691cb6d019f228928522517744cb53c599c8a32277038034dd05"
+    }
+   ],
+   "literales": [
+    "APIA, Samoa, Dec. 9, 2026 /PRNewswire/",
+    "On November 9, HTX officially launched tokenized stocks spot trading",
+    "the offering expanded to 41 tradable tokens representing 31 individual stocks and 10 ETFs",
+    "As of November 30, just 22 days after launch, cumulative trading volume in this section had reached 609 million USDT",
+    "users can trade directly with USDT 24 hours a day, seven days a week"
+   ]
+  },
+  {
+   "id": "broadridge-tokeniza-sus-propias-acciones",
+   "delDocumento": true,
+   "fuente": "https://www.prnewswire.com/news-releases/broadridge-becomes-first-sp-500-company-to-tokenize-its-shares-302960685.html",
+   "lecturas": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/broadridge-becomes-first-sp-500-company-to-tokenize-its-shares-302960685.html",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:51:52Z",
+     "sha256Lectura": "06084a2674cae817456256136f27e779d3073a6bcd4e2eb658f30a68494fcd2d"
+    }
+   ],
+   "literales": [
+    "Broadridge Becomes First S&P 500 Company to Tokenize its Shares",
+    "NEW YORK, Dec. 8, 2026 /PRNewswire/",
+    "today announced it has tokenized its own common stock as part of a pilot program",
+    "Eligible Broadridge associates will be able to tokenize their current holdings of Broadridge stock, and Broadridge plans to extend access to all of its registered shareholders as the program evolves",
+    "Broadridge's transfer agent remains the official system of record, and every tokenized share is issued 1:1 against registered shares",
+    "onchain voting rights for holders of tokenized equities"
+   ]
+  },
+  {
+   "id": "sec-propuesta-brokeres-valores-tokenizados",
+   "delDocumento": true,
+   "fuente": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "lecturas": [
+    {
+     "url": "https://www.sec.gov/news/pressreleases.rss",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:50:46Z",
+     "sha256Lectura": "01374a73111664f2b5485fb823fe4874c657ba509d9420944db49ccd611a2d40"
+    },
+    {
+     "url": "https://www.sec.gov/news/speeches-statements.rss",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:50:50Z",
+     "sha256Lectura": "c11dda9b3ac6b4ae6281522865f599a6540d4170fb7d7346f622894b6b7dcb35"
+    }
+   ],
+   "literales": [
+    "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+    "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non",
+    "Tue, 08 Dec 2026 09:06:33 -0500",
+    "Statement on Proposed Amendments to Broker-Dealer Financial Responsibility Rules as Applied to Crypto Assets"
+   ]
+  },
+  {
+   "id": "fitch-bce-garantias-bonos-tokenizados",
+   "delDocumento": true,
+   "fuente": "https://www.fitchratings.com/research/banks/ecb-collateral-decision-increases-tokenised-bond-appeal-for-banks-08-12-2026",
+   "lecturas": [
+    {
+     "url": "https://www.fitchratings.com/research/banks/ecb-collateral-decision-increases-tokenised-bond-appeal-for-banks-08-12-2026",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:50:18Z",
+     "sha256Lectura": "5634c0f1c29a029d4cf0f7f280745bc51b80d538eedecff2d1fa33e2cd26f484"
+    }
+   ],
+   "literales": [
+    "Fitch Ratings-London/Frankfurt am Main-08 December 2026",
+    "removes another obstacle for the development of tokenised bond markets in Europe",
+    "will become eligible collateral for Eurosystem credit operations from June 2027",
+    "could encourage wider adoption of tokenised securities by bank investors",
+    "Fitch expects conventional bonds to remain the dominant funding instruments for European banks",
+    "Tokenised bonds are likely to remain predominantly buy-and-hold investments"
+   ]
+  },
+  {
+   "id": "openzeppelin-bitmine-codigo-abierto-depositos-token",
+   "delDocumento": true,
+   "fuente": "https://www.prnewswire.com/news-releases/openzeppelin-now-a-part-of-sp-global-and-bitmine-to-launch-open-source-solutions-for-tokenized-deposits-and-funds-on-ethereum-302958478.html",
+   "lecturas": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/openzeppelin-now-a-part-of-sp-global-and-bitmine-to-launch-open-source-solutions-for-tokenized-deposits-and-funds-on-ethereum-302958478.html",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:50:49Z",
+     "sha256Lectura": "609f840fba8aa6410b57de17f0a842d922e0673d50c024abb15bc7b64e9f543a"
+    }
+   ],
+   "literales": [
+    "NEW YORK, Dec. 7, 2026 /PRNewswire/",
+    "today announced it is partnering with Bitmine Immersion Technologies, Inc. (NYSE: BMNR), the leading Ethereum treasury company, to build and bring to market open source institutional solutions on Ethereum",
+    "the first solutions cover tokenized deposits and tokenized money market funds",
+    "open source solutions that institutions run in their own environment",
+    "institutions have mainly chosen between building in-house or adopting a proprietary platform"
+   ]
+  },
+  {
+   "id": "bolsa-nairobi-circle-usdc-arc-memorando",
+   "delDocumento": true,
+   "fuente": "https://www.circle.com/pressroom/nairobi-securities-exchange-and-circle-collaborate-to-explore-onchain-infrastructure-for-capital-markets-in-kenya",
+   "lecturas": [
+    {
+     "url": "https://www.circle.com/pressroom/nairobi-securities-exchange-and-circle-collaborate-to-explore-onchain-infrastructure-for-capital-markets-in-kenya",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:50:18Z",
+     "sha256Lectura": "906773964261e032e6567f9d5de290ee838030c9dcc71e971e6d28ff7f1fc389"
+    }
+   ],
+   "literales": [
+    "NAIROBI, December 3, 2026",
+    "today announced a collaboration to explore how USDC and Arc",
+    "from funding investments to settlement and the distribution of dividends and other proceeds to eligible international investors, subject to applicable regulatory requirements",
+    "No additional product launches or commercial deployment timelines are being announced at this stage.",
+    "Specific initiatives under the MOU remain subject to further evaluation, agreement and applicable regulatory requirements."
+   ]
+  },
+  {
+   "id": "ledger-broadridge-avisos-accionista-monedero",
+   "delDocumento": true,
+   "fuente": "https://enterprise.ledger.com/news/ledger-enterprise-and-broadridge-collaborate-on-investor-disclosures-for-tokenized-securities",
+   "lecturas": [
+    {
+     "url": "https://enterprise.ledger.com/news/ledger-enterprise-and-broadridge-collaborate-on-investor-disclosures-for-tokenized-securities",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:53:18Z",
+     "sha256Lectura": "982c8b98ced61fb6802311ff8c8368c9e0ff854d27575f729ad6dda357950f36"
+    }
+   ],
+   "literales": [
+    "Ledger Enterprise and Broadridge Collaborate on Investor Disclosures for Tokenized Securities",
+    "December 3, 2026",
+    "have announced a collaboration to work towards delivering investor disclosures and governance communications to holders of tokenized securities, directly through Ledger Enterprise for institutional investors and Ledger Wallet™ for retail investors",
+    "without requiring the transfer of users’ personally identifiable information (PII)",
+    "without handing over personal details such as a name, mailing address, or email"
+   ]
+  },
+  {
+   "id": "eba-tendencias-innovacion-2026-tokenizacion",
+   "delDocumento": true,
+   "fuente": "https://eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
+   "lecturas": [
+    {
+     "url": "https://eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:53:08Z",
+     "sha256Lectura": "67dfd557307cab6c7450cab27d8fb293ee33f5e7b3bf85049288b51e359eee06"
+    }
+   ],
+   "literales": [
+    "3 December 2026",
+    "today published its Innovation Trends Factsheet 2026",
+    "growing momentum behind tokenised settlement assets, including tokenised deposits and e-money tokens (EMTs)",
+    "growing reliance on a small number of mostly non-EU third-party providers creates concentration and dependency risks",
+    "preparations for quantum-related security risks should begin now"
+   ]
+  },
+  {
+   "id": "eba-informe-monedas-estables-concentracion",
+   "delDocumento": true,
+   "fuente": "https://eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
+   "lecturas": [
+    {
+     "url": "https://eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
+     "http": 200,
+     "horaUtc": "2026-12-11T14:53:13Z",
+     "sha256Lectura": "18f859916823f45e473992e52059a9ec97cf8c92007fd32d115d479aac493f33"
+    }
+   ],
+   "literales": [
+    "1 December 2026",
+    "today published a Report on stablecoin market developments in the European Union",
+    "global market capitalisation exceeding USD 305 billion in September 2026",
+    "with 45 EMTs issued in total",
+    "with USDC accounting for more than 95% of observable EMT market capitalisation, while EURO-denominated EMTs represent approximately 1%",
+    "particularly in multi-issuance arrangements"
+   ]
+  }
+ ],
+ "pasanAImportante": [
+  "amina-fondos-monetarios-tokenizados-clientes",
+  "figure-bonos-aaa-emitidos-en-cadena",
+  "blackrock-buidl-adi-chain-abu-dabi",
+  "nasdaq-latitude-ats-acciones-tokenizadas",
+  "securitize-finstreet-abu-dabi-participacion",
+  "ondo-ousg-adgm-oaser-repo-intradia",
+  "clearstream-euroclear-red-europea-activos-digitales",
+  "allfunds-harmonia-29-fondos-22-gestoras"
+ ],
+ "salen": "Ninguna: la edición pasa a 24, el máximo que admite la app, para que entre todo lo publicable del documento (orden de Víctor del 11/12).",
+ "delDocumentoFuera": "CCIL y Canton (el documento solo da la portada y no se halló la nota con su fecha), BOXABL (nasdaq.com dio 502), bono digital de CDP (su web pide CAPTCHA), carteras de Ondo (su blog bloquea por país), discurso de la SEC del 09/12 (sec.gov dio 403; el RSS solo da el título) y las de fuente secundaria que el documento marca «B» (Hausera por Europa Press, Reental, Justoken, Binance y 3ERA, Reuters), además de la presentación de un tercero a la SEC, Ondo Prime y el análisis comercial de Blocksquare. Ya publicadas en días anteriores: Ondo y Cboe, DTCC y Broadridge, Circle en el Reino Unido, hoja de ruta británica, Securitize y Hanwha, Alpaca, APRIME y HKEX.",
+ "descartadasHoy": "OpenWorld y TownSquare (la fuente la fecha el 10/12 a las 20:00 de Nueva York y no trae un hecho firme), MindWave (una red de pruebas, sin activos), HQLAX con HSBC y Broadridge con LSEG (fechadas el 10/12) y Binance, que pausa doce acciones en token (su página pide una comprobación anti-bots y no se elude)."
+}
