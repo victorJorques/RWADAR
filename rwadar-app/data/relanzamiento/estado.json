@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-10",
+  "actualizadoEl": "2026-12-11",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Noticias del 10/12, edición de la tarde (Nasdaq, Securitize–Finstreet, Ondo–ADGM)",
+  "nota": "Noticias del 11/12, edición de la mañana (resumen ajustado)",
   "revisionAprobada": {
-    "commit": "74cd07f810d482d3c0bb11d8d6dee624fe71f833",
-    "contenidoSha256": "sha256:6d9f17f1eb59e8225995babc512c7ebc07d70f46da548e2080f8d6cd7fcf6d84",
+    "commit": "3ecd4a5d086f8a8bef683140de60ec65e0498f64",
+    "contenidoSha256": "sha256:3b98944238a3b2c24c53dff271e41d5e6406dd4135d3a4134052bac7de165174",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

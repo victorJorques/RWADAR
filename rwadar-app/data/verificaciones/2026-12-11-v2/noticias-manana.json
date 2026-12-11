@@ -1,0 +1,113 @@
+{
+ "fecha": "2026-12-11",
+ "edicion": "mañana",
+ "motivo": "Documento maestro del 11/12 (cuatro barridos). Edición de la mañana: a las 10:30 (España) ninguna fuente llevaba aún fecha del 11/12 (búsquedas de las 09:55–10:20 UTC+1; el comunicado de OpenWorld–TownSquare con ruta 2026/12/11 está fechado por su fuente el 10/12 a las 20:00 ET y no aporta un hecho firme). Entran las del 10/12 que no se habían publicado y dos del 04/12 y el 07/12 del documento. Se repite el barrido por la tarde.",
+ "comprobacion": "Cada literal de abajo se comprobó por programa contra la copia leída hoy con el lector del proyecto (constancia.mjs). Una sola revisión (orden de Víctor del 14/11).",
+ "entran": [
+  {
+   "id": "amina-fondos-monetarios-tokenizados-clientes",
+   "literales": [
+    "Zug, Switzerland — 10 December 2026",
+    "today announced the launch of tokenised securities directly to eligible clients",
+    "including BlackRock, Franklin Templeton, UBS, and Wisdom Tree",
+    "Where issuer terms permit, crypto-native companies and eligible professional investors",
+    "transfer holdings to whitelisted self-hosted wallets",
+    "pledge tokenised money market fund holdings as collateral for borrowing through AMINA",
+    "may not be registered, approved, offered or available in all jurisdictions",
+    "authorized and regulated by the Swiss Financial Market Supervisory Authority (FINMA)"
+   ],
+   "fuente": "https://aminagroup.com/press/amina-brings-tokenised-money-market-funds-from-leading-asset-managers-directly-to-eligible-clients/",
+   "http": 200,
+   "leida": "2026-12-11T08:49:41Z",
+   "sha256Lectura": "59cc14b744c026a941f1f14db3ae0463e98d35e9bd4d6196f93aa5ecf2503ab1"
+  },
+  {
+   "id": "figure-bonos-aaa-emitidos-en-cadena",
+   "literales": [
+    "NEW YORK, Dec. 10, 2026 (GLOBE NEWSWIRE)",
+    "the industry’s first AAA-rated bonds natively on-chain, as part of its $261 million FIGRE Trust 2026-HE13 securitization",
+    "rated by Moody’s and Morningstar DBRS, settled directly into investors’ digital wallets",
+    "a securitization of home equity lines of credit (HELOCs)",
+    "investors can choose to hold the AAA-rated senior bonds on-chain or through DTC",
+    "directly onto the purpose-built Provenance Blockchain",
+    "private placements and may not be suitable for all investors",
+    "speculative, illiquid, and carry principal risk, including the loss of your entire investment",
+    "Opens AAA-rated bonds to eligible digital wallet holders"
+   ],
+   "fuente": "https://rss.globenewswire.com/news-release/2026/12/10/3419392/0/en/figure-issues-first-aaa-rated-bonds-on-chain-as-part-of-latest-securitization-establishing-path-toward-fully-tokenized-issuance.html",
+   "http": 200,
+   "leida": "2026-12-11T08:49:53Z",
+   "sha256Lectura": "5f1e7e373e58b154fac37d342fcc84445857d4ee2eb9413f58878ff5f9067ead"
+  },
+  {
+   "id": "blackrock-buidl-adi-chain-abu-dabi",
+   "literales": [
+    "Published 10 December 2026",
+    "BlackRock’s USD Institutional Digital Liquidity Fund (BUIDL) tokenized by Securitize (NYSE: SECZ), launched today on ADI Chain",
+    "institutional blockchain infrastructure built in Abu Dhabi",
+    "BUIDL invests in cash, U.S. Treasury bills and repurchase agreements",
+    "Memorandum of Understanding between BlackRock and ADI Foundation announced in December 2025",
+    "establishes BUIDL as the anchor project in that collaboration"
+   ],
+   "fuente": "https://www.zawya.com/en/press-release/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2902393",
+   "http": 200,
+   "leida": "2026-12-11T08:49:47Z",
+   "sha256Lectura": "a6caefc217a3e5f4be1896e69fadcf54920ac8aa48d75156393defe4162954ca"
+  },
+  {
+   "id": "clearstream-euroclear-red-europea-activos-digitales",
+   "literales": [
+    "Release date: Dec 07, 2026",
+    "today announce plans to jointly develop a European network for digitally native and tokenized assets",
+    "It is subject to the relevant regulatory and legal approvals",
+    "use distributed ledger technology (DLT)",
+    "access to all digital issuance platforms, market infrastructures and financial institutions on equal terms",
+    "The first phase of the network is targeted to become operational in 2028",
+    "total market value in excess of €16 trillion",
+    "will continue to operate independently"
+   ],
+   "fuente": "https://deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
+   "http": 200,
+   "leida": "2026-12-11T08:50:05Z",
+   "sha256Lectura": "fbb3b8de5065371b32d703dd20b270dfc4d6d264adb7f9a64922c59f3dc73bbf"
+  },
+  {
+   "id": "allfunds-harmonia-29-fondos-22-gestoras",
+   "literales": [
+    "4 dic 2026",
+    "the admission of 29 funds from 22 leading asset managers to Project Harmonia, as the initiative moves toward live institutional distribution",
+    "a joint effort by Allfunds Blockchain and Solana Foundation to link traditional fund distribution with on-chain markets",
+    "The RFP drew over 150 responses",
+    "Fidelity International, Franklin Templeton",
+    "Schroders",
+    "WisdomTree",
+    "A second Project Harmonia admission round is due to open in Q1 2027",
+    "Admission is not an endorsement or investment advice"
+   ],
+   "fuente": "https://allfunds.com/es/blog/2026/04/12/Allfunds_Harmonia",
+   "http": 200,
+   "leida": "2026-12-11T08:50:17Z",
+   "sha256Lectura": "b9ad98ef27ee0c98f89f3f98a179940925ba39f08ddec9ba175394fe7a5ba929"
+  }
+ ],
+ "conservan": [
+  "nasdaq-latitude-ats-acciones-tokenizadas",
+  "securitize-finstreet-abu-dabi-participacion",
+  "ondo-ousg-adgm-oaser-repo-intradia"
+ ],
+ "salen": "Las cinco más antiguas de la edición del 10/12: MUFG Tokyo Garden Terrace, Cboe con Ondo, BayernLB, Qivalis y DBS (límite de 8).",
+ "fuera": [
+  {
+   "que": "CDP, bono verde digital de 100 millones (09/12)",
+   "motivo": "cdp.it pide CAPTCHA (HTTP 200 con pantalla de control); no se elude"
+  },
+  {
+   "que": "Broadridge tokeniza sus acciones (08/12)",
+   "motivo": "broadridge-ir.com responde 403 (verificación de Cloudflare); no se elude"
+  },
+  {
+   "que": "OpenWorld–TownSquare (10/12, 20:00 ET)",
+   "motivo": "la fuente dice que «no hay garantía» de que el tramo se complete; anuncio promocional sin hecho firme"
+  }
+ ]
+}

@@ -1,12 +1,81 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-10",
+  "actualizadoEl": "2026-12-11",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
-      "id": "nasdaq-latitude-ats-acciones-tokenizadas",
+      "id": "amina-fondos-monetarios-tokenizados-clientes",
       "fecha": "2026-12-10",
       "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Un banco suizo ofrece fondos de BlackRock y UBS en token",
+      "resumen": "AMINA Bank, banco suizo supervisado por la FINMA, anunció el 10/12 que sus clientes elegibles ya pueden acceder desde el banco a fondos monetarios en token de BlackRock, Franklin Templeton, UBS y WisdomTree. Podrán dejarlos en garantía de un préstamo y, si el emisor lo permite, pasarlos a un monedero autorizado.",
+      "porQueImporta": "No es para cualquiera: el banco habla de clientes elegibles e inversores profesionales y avisa de que sus productos pueden no estar disponibles en todos los países. No da mínimos, comisiones ni países.",
+      "en": {
+        "titulo": "A Swiss bank offers tokenised BlackRock and UBS funds",
+        "resumen": "AMINA Bank, a Swiss bank regulated by FINMA, announced on 10/12 that eligible clients can now access tokenised money market funds from BlackRock, Franklin Templeton, UBS and WisdomTree through the bank. They can pledge them as collateral for a loan and, where issuer terms permit, move them to a whitelisted wallet.",
+        "porQueImporta": "It is not for everyone: the bank refers to eligible clients and professional investors and warns that its products may not be available in all jurisdictions. It gives no minimums, fees or countries.",
+        "tituloInformativo": "AMINA Bank announces on 10/12 the launch of tokenised money market funds from four asset managers for its eligible clients"
+      },
+      "fuente": {
+        "nombre": "AMINA Bank, comunicado (10/12/2026)",
+        "url": "https://aminagroup.com/press/amina-brings-tokenised-money-market-funds-from-leading-asset-managers-directly-to-eligible-clients/",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-11",
+      "tituloInformativo": "AMINA Bank anuncia el 10/12 el lanzamiento de fondos monetarios tokenizados de cuatro gestoras para sus clientes elegibles"
+    },
+    {
+      "id": "figure-bonos-aaa-emitidos-en-cadena",
+      "fecha": "2026-12-10",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Bonos AAA que llegan directos al monedero: los emite Figure",
+      "resumen": "Figure anunció el 10/12 que los bonos sénior de su titulización FIGRE Trust 2026-HE13, con nota AAA de Moody’s y Morningstar DBRS, se emitieron también en la cadena Provenance y se liquidaron en los monederos de los inversores. Según la empresa, son los primeros bonos AAA emitidos así.",
+      "porQueImporta": "Los 261 millones de dólares son toda la titulización, de líneas de crédito con garantía hipotecaria, no la parte en cadena. Son colocaciones privadas para inversores elegibles; la fuente avisa de que son ilíquidas y se puede perder todo.",
+      "en": {
+        "titulo": "AAA bonds settled straight into wallets, issued by Figure",
+        "resumen": "Figure announced on 10/12 that the senior bonds of its FIGRE Trust 2026-HE13 securitization, rated AAA by Moody’s and Morningstar DBRS, were also issued on the Provenance blockchain and settled into investors’ wallets. The company says they are the first AAA-rated bonds issued this way.",
+        "porQueImporta": "The 261 million dollars is the whole securitization, of home equity lines of credit, not the on-chain part. These are private placements for eligible investors; the release warns they are illiquid and the entire investment can be lost.",
+        "tituloInformativo": "Figure announces on 10/12 the on-chain issuance of the AAA-rated senior bonds of its FIGRE Trust 2026-HE13 securitization"
+      },
+      "fuente": {
+        "nombre": "Figure Technology Solutions, comunicado (10/12/2026)",
+        "url": "https://rss.globenewswire.com/news-release/2026/12/10/3419392/0/en/figure-issues-first-aaa-rated-bonds-on-chain-as-part-of-latest-securitization-establishing-path-toward-fully-tokenized-issuance.html",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-11",
+      "tituloInformativo": "Figure anuncia el 10/12 la emisión en cadena de los bonos sénior con calificación AAA de su titulización FIGRE Trust 2026-HE13"
+    },
+    {
+      "id": "blackrock-buidl-adi-chain-abu-dabi",
+      "fecha": "2026-12-10",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "El fondo en token de BlackRock llega a la red de Abu Dabi",
+      "resumen": "ADI Foundation anunció el 10/12 que BUIDL, el fondo de liquidez en dólares de BlackRock que tokeniza Securitize, se lanzó ese día en ADI Chain, la red construida en Abu Dabi. El fondo tiene efectivo, letras del Tesoro de EE. UU. y pactos de recompra. Es el proyecto principal del acuerdo de ambas de diciembre de 2025.",
+      "porQueImporta": "Es el mismo fondo en una red más, no una emisión nueva ni un producto para particulares: su nombre es BlackRock USD Institutional Digital Liquidity Fund. La fuente es el comunicado de ADI Foundation, que distribuye Zawya.",
+      "en": {
+        "titulo": "BlackRock’s tokenised fund arrives on Abu Dhabi’s network",
+        "resumen": "ADI Foundation announced on 10/12 that BUIDL, the BlackRock dollar liquidity fund tokenized by Securitize, launched that day on ADI Chain, the network built in Abu Dhabi. The fund holds cash, U.S. Treasury bills and repurchase agreements. It is the anchor project of the agreement the two announced in December 2025.",
+        "porQueImporta": "It is the same fund on one more network, not a new issuance or a product for individuals: its name is BlackRock USD Institutional Digital Liquidity Fund. The source is ADI Foundation’s release, distributed by Zawya.",
+        "tituloInformativo": "ADI Foundation announces on 10/12 the launch of BlackRock’s BUIDL fund, tokenized by Securitize, on ADI Chain"
+      },
+      "fuente": {
+        "nombre": "ADI Foundation, comunicado distribuido por Zawya (10/12/2026)",
+        "url": "https://www.zawya.com/en/press-release/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2902393",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-11",
+      "tituloInformativo": "ADI Foundation anuncia el 10/12 el lanzamiento en ADI Chain de BUIDL, el fondo de BlackRock tokenizado por Securitize"
+    },
+    {
+      "id": "nasdaq-latitude-ats-acciones-tokenizadas",
+      "fecha": "2026-12-10",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "Nasdaq prepara un mercado solo para acciones en token",
@@ -29,7 +98,7 @@
     {
       "id": "securitize-finstreet-abu-dabi-participacion",
       "fecha": "2026-12-10",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "Securitize se hace socio de un grupo de mercados de Abu Dabi",
@@ -52,7 +121,7 @@
     {
       "id": "ondo-ousg-adgm-oaser-repo-intradia",
       "fecha": "2026-12-10",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "Un fondo en token será la garantía de un préstamo de horas",
@@ -73,119 +142,50 @@
       "tituloInformativo": "Ondo Finance anuncia el 10/12 que se une a la iniciativa OASER de ADGM y que OUSG será la garantía de su primer repo intradía"
     },
     {
-      "id": "mufg-tokyo-garden-terrace-token-inmobiliario",
-      "fecha": "2026-12-09",
-      "seccion": "importante",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Siete plantas de Tokio, el mayor token inmobiliario de Japón",
-      "resumen": "Mitsubishi UFJ Trust and Banking comunicó el 09/12 que han terminado la oferta pública y la emisión de un token de valores sobre las plantas 10 a 16 de oficinas de Tokyo Garden Terrace Kioicho. Son 34.100 millones de yenes, la mayor emisión de un token inmobiliario en Japón, a 100.000 yenes por participación.",
-      "porQueImporta": "La oferta ya está cerrada: la colocó Daiwa Securities y el comunicado dice que no es una invitación a comprar. Avisa de que la liquidez es limitada y el precio puede bajar. No hemos hallado que se ofreciera desde España.",
-      "en": {
-        "titulo": "Seven Tokyo office floors, Japan's largest property token",
-        "resumen": "On 09/12, Mitsubishi UFJ Trust and Banking said the public offering and issuance of a security token over office floors 10 to 16 of the Tokyo Garden Terrace Kioicho complex are complete. At 34.1 billion yen, it is the largest real estate security token issued in Japan, at 100,000 yen per unit.",
-        "porQueImporta": "The offering is already closed: Daiwa Securities was the underwriter and the release says it is not an invitation to buy. It warns that liquidity is limited and the price can fall. We have not found it offered from Spain.",
-        "tituloInformativo": "Mitsubishi UFJ Trust and Banking announces on 09/12 the completed offering and issuance of a 34.1 billion yen real estate security token"
-      },
-      "fuente": {
-        "nombre": "Mitsubishi UFJ Trust and Banking, comunicado (09/12/2026)",
-        "url": "https://prtimes.jp/main/html/rd/p/000000400.000036656.html",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-10",
-      "tituloInformativo": "Mitsubishi UFJ Trust and Banking comunica el 09/12 que ha completado la emisión de un token inmobiliario de 34.100 millones de yenes"
-    },
-    {
-      "id": "cboe-ondo-etf-tokenizados",
-      "fecha": "2026-12-09",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "La bolsa del VIX estudia con Ondo llevar sus ETF a token",
-      "resumen": "Ondo Finance anunció el 09/12 que estudiará con Cboe Global Markets, operador de bolsas y del índice VIX, la emisión, negociación y compensación de acciones, ETF y derivados tokenizados. Empezarían por ETF cotizados en Cboe, como tokens de Ondo para inversores elegibles fuera de EE. UU.",
-      "porQueImporta": "Es un estudio: no hay producto, fecha ni autorización. También mirarán un mercado en EE. UU. para acciones tokenizadas y el uso de índices de Cboe, con licencia aparte. Lo dice Ondo; no consta que vaya a llegar a inversores en España.",
-      "en": {
-        "titulo": "The VIX exchange explores tokenised ETFs with Ondo",
-        "resumen": "On 09/12, Ondo Finance said it will explore with Cboe Global Markets, the exchange operator behind the VIX Index, issuance, trading and clearing of tokenized stocks, ETFs and derivatives. It would start with Cboe-listed ETFs, as Ondo tokens for eligible investors outside the US.",
-        "porQueImporta": "It is an exploration: no product, date or approval. They will also look at a US venue for tokenized equities and at using Cboe indices, under separate licences. It is reported by Ondo; nothing says it will reach investors in Spain.",
-        "tituloInformativo": "Ondo Finance announces on 09/12 that it will explore with Cboe Global Markets the tokenization of Cboe-listed ETFs, stocks and derivatives"
-      },
-      "fuente": {
-        "nombre": "Ondo Finance, blog (09/12/2026)",
-        "url": "https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-10",
-      "tituloInformativo": "Ondo Finance anuncia el 09/12 que explorará con Cboe Global Markets la tokenización de ETF, acciones y derivados cotizados en Cboe"
-    },
-    {
-      "id": "bayernlb-bono-token-ciclo-completo",
-      "fecha": "2026-12-08",
+      "id": "clearstream-euroclear-red-europea-activos-digitales",
+      "fecha": "2026-12-07",
       "seccion": "importante",
       "categoria": "mercado",
       "ambito": "UE",
-      "titulo": "Un bono en token completa su ciclo en el depósito de siempre",
-      "resumen": "La BayernLB comunicó el 08/12 que ha probado con la dwpbank y Cashlink el ciclo completo de un bono tokenizado según la ley alemana de valores electrónicos (eWpG): suscripción, custodia, pago de intereses y vencimiento. El bono, a dos meses, lo suscribieron a principios de octubre clientes particulares escogidos.",
-      "porQueImporta": "Es un piloto cerrado, no una emisión abierta. Los clientes lo suscribieron por los cauces habituales y lo tuvieron en su depósito de valores de siempre. Cashlink llevó el registro en Polygon y la dwpbank lo custodió sin depositario central.",
+      "titulo": "Clearstream y Euroclear planean una red europea de tokens",
+      "resumen": "Clearstream, del grupo Deutsche Börse, y Euroclear anunciaron el 07/12 que prevén desarrollar juntas una red europea para activos tokenizados y nativos digitales, abierta a otras infraestructuras y entidades en igualdad de condiciones. Empezaría por los eurobonos, un mercado de más de 16 billones de euros.",
+      "porQueImporta": "Todavía es un plan: la primera fase está prevista para 2028 y depende de las autorizaciones legales y regulatorias. Es infraestructura para emisores y entidades, no un producto para particulares.",
       "en": {
-        "titulo": "A tokenised bond runs its whole life in an ordinary account",
-        "resumen": "On 08/12, BayernLB said it has tested with dwpbank and Cashlink the full life cycle of a tokenised bond under Germany's electronic securities act (eWpG): subscription, custody, interest payment and maturity. The two-month bond was subscribed in early October by selected retail clients.",
-        "porQueImporta": "It is a closed pilot, not an open issue. Clients subscribed through familiar processes and held it in their existing securities account. Cashlink kept the register on Polygon and dwpbank held it without a central securities depository.",
-        "tituloInformativo": "BayernLB announces on 08/12 that it tested with dwpbank and Cashlink the full life cycle of a tokenised eWpG bond for retail clients"
+        "titulo": "Clearstream and Euroclear plan a European token network",
+        "resumen": "Clearstream, part of Deutsche Börse Group, and Euroclear announced on 07/12 plans to jointly develop a European network for digitally native and tokenized assets, open to other infrastructures and institutions on equal terms. It would start with Eurobonds, a market worth more than 16 trillion euros.",
+        "porQueImporta": "It is still a plan: the first phase is targeted for 2028 and is subject to regulatory and legal approvals. It is infrastructure for issuers and institutions, not a product for individuals.",
+        "tituloInformativo": "Clearstream and Euroclear announce on 07/12 plans to jointly develop a European network for digitally native and tokenized assets"
       },
       "fuente": {
-        "nombre": "BayernLB, comunicado (08/12/2026)",
-        "url": "https://www.bayernlb.de/internet/de/blb/resp/bayernlb_rd/nachricht_388493.jsp",
+        "nombre": "Deutsche Börse (Clearstream), comunicado (07/12/2026)",
+        "url": "https://deutsche-boerse.com/dbg-en/media/news-stories/press-releases/Clearstream-and-Euroclear-to-Develop-a-European-Network-for-Digital-Assets-5811676",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-10",
-      "tituloInformativo": "La BayernLB comunica el 08/12 que ha probado con dwpbank y Cashlink el ciclo completo de un bono tokenizado según la eWpG para particulares"
+      "consultadaEl": "2026-12-11",
+      "tituloInformativo": "Clearstream y Euroclear anuncian el 07/12 planes para desarrollar juntas una red europea de activos tokenizados y nativos digitales"
     },
     {
-      "id": "qivalis-eurqi-37-bancos-socios",
-      "fecha": "2026-12-08",
+      "id": "allfunds-harmonia-29-fondos-22-gestoras",
+      "fecha": "2026-12-04",
       "seccion": "importante",
-      "categoria": "producto",
-      "ambito": "UE",
-      "titulo": "37 bancos ya emiten su euro en token: solo socios hasta 2027",
-      "resumen": "Qivalis, emisor propiedad de 37 bancos europeos de 15 países, empezó el 08/12 a emitir EURqi, su token de dinero electrónico en euros, en Ethereum para socios seleccionados. También publicó su libro blanco conforme al reglamento europeo MiCA.",
-      "porQueImporta": "Es la primera fase: la actividad se limita a emitir y reembolsar entre Qivalis y sus socios. La cotización en plataformas de criptoactivos está prevista para principios de 2027. El banco central neerlandés la autorizó en octubre.",
-      "en": {
-        "titulo": "37 banks now issue their euro token: members only until 2027",
-        "resumen": "On 08/12, Qivalis, an issuer owned by 37 European banks from 15 countries, began issuing EURqi, its euro e-money token, on Ethereum to selected partners. It also published its white paper under the EU's MiCA regulation.",
-        "porQueImporta": "This is the first phase: activity is limited to issuance and redemption between Qivalis and its partners. Listing on crypto-asset exchanges is planned for early 2027. The Dutch central bank authorised it in October.",
-        "tituloInformativo": "Qivalis, owned by 37 European banks, begins on 08/12 a phased rollout of its EURqi euro e-money token to selected partners"
-      },
-      "fuente": {
-        "nombre": "Qivalis, comunicado (08/12/2026)",
-        "url": "https://qivalis.eu/press/news-es/qivalis-inicia-el-despliegue-por-fases-de-su-token-de-dinero-electronico-denominado-en-euros",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-10",
-      "tituloInformativo": "Qivalis, propiedad de 37 bancos europeos, inicia el 08/12 el despliegue por fases de su token en euros EURqi para socios"
-    },
-    {
-      "id": "dbs-oro-tokenizado-un-gramo-singapur",
-      "fecha": "2026-12-08",
-      "seccion": "importante",
-      "categoria": "producto",
+      "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "DBS vende oro en token desde un gramo, solo en Singapur",
-      "resumen": "DBS lanzó el 08/12 su Physical Gold Token: cada token está respaldado por un gramo de oro físico guardado en una cámara del banco en Singapur. Sus clientes, también los particulares, pueden comprarlo y venderlo en su app desde un gramo (unos 160 dólares de Singapur el 08/12).",
-      "porQueImporta": "Es para clientes de DBS en Singapur; no hemos hallado que se ofrezca desde España. El canje por lingotes de un kilo aún está en preparación. El propio banco pide valorar el riesgo y el plazo antes de comprar.",
+      "titulo": "Allfunds admite 29 fondos en token de 22 gestoras",
+      "resumen": "Allfunds Blockchain anunció el 04/12 la admisión de 29 fondos de 22 gestoras en Project Harmonia, su iniciativa con Solana Foundation para unir la distribución tradicional de fondos con los mercados en cadena. Entre ellas, Fidelity International, Franklin Templeton, Schroders y WisdomTree. Hubo más de 150 candidaturas.",
+      "porQueImporta": "Admitir no es lanzar: el proyecto avanza hacia la distribución institucional y Allfunds avisa de que la admisión no es un aval ni una recomendación. Es un canal para entidades, no para particulares.",
       "en": {
-        "titulo": "DBS sells gold tokens from one gram, in Singapore only",
-        "resumen": "On 08/12, DBS launched its Physical Gold Token: each token is backed by one gram of physical gold held in a dedicated DBS vault in Singapore. Its customers, retail included, can buy and sell it in its app from one gram (about SGD 160 on 08/12).",
-        "porQueImporta": "It is for DBS customers in Singapore; we have not found it offered from Spain. Redemption for one-kilogram bars is still being prepared. The bank itself asks customers to consider risk and horizon before buying.",
-        "tituloInformativo": "DBS launches on 08/12 a Physical Gold Token backed by one gram of gold each, for its customers in Singapore"
+        "titulo": "Allfunds admits 29 tokenised funds from 22 asset managers",
+        "resumen": "Allfunds Blockchain announced on 04/12 the admission of 29 funds from 22 asset managers to Project Harmonia, its initiative with Solana Foundation to link traditional fund distribution with on-chain markets. They include Fidelity International, Franklin Templeton, Schroders and WisdomTree. It drew over 150 responses.",
+        "porQueImporta": "Admission is not launch: the project is moving toward institutional distribution, and Allfunds notes that admission is not an endorsement or investment advice. It is a channel for institutions, not for individuals.",
+        "tituloInformativo": "Allfunds Blockchain announces on 04/12 the admission of 29 funds from 22 asset managers to Project Harmonia"
       },
       "fuente": {
-        "nombre": "DBS, comunicado (08/12/2026)",
-        "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+        "nombre": "Allfunds, sala de prensa (04/12/2026)",
+        "url": "https://allfunds.com/es/blog/2026/04/12/Allfunds_Harmonia",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-10",
-      "tituloInformativo": "DBS lanza el 08/12 un token de oro físico, cada uno respaldado por un gramo, para sus clientes en Singapur"
+      "consultadaEl": "2026-12-11",
+      "tituloInformativo": "Allfunds Blockchain anuncia el 04/12 la admisión de 29 fondos de 22 gestoras en Project Harmonia"
     }
   ]
 }
