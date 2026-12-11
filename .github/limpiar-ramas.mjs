@@ -8,7 +8,10 @@
 // Se borra una rama solo si:
 //   - su punta ya está en la historia de main
 //     (git merge-base --is-ancestor origin/<rama> origin/main), o
-//   - tiene un PR unido cuyo head.sha es su punta de ahora (los «squash»).
+//   - tiene un PR unido cuyo head.sha es su punta de ahora (los «squash»), o
+//   - tiene algún PR unido y ya no aporta nada: sin ninguna diferencia con main
+//     desde donde se separó (git diff --quiet origin/main...origin/<rama>). Pasa
+//     cuando, tras unir su trabajo, la rama volvió a mezclar main (11/12/2026).
 // Nunca se borra:
 //   - main ni datos-tokenizacion (lista fija, aquí abajo);
 //   - una rama con un PR abierto;
@@ -48,9 +51,10 @@ const SHA = /^[0-9a-f]{40}$/;
    ramas:            [{ nombre, punta, propios }] (propios: commits que no están en main)
    esAncestroDeMain: nombre => true si su punta ya está en la historia de main
    prsUnidos, prsAbiertos: PR como los da la API de GitHub ({ number, head: { ref, sha } })
+   sinDiferencias:   nombre => true si la rama no cambia nada frente a main desde donde se separó
    incluirCerrojos:  true solo con incluir_cerrojos=si
    Devuelve, para cada rama, { rama, punta, propios, accion: 'borrar'|'conservar', motivo }. */
-export function elegir({ ramas, esAncestroDeMain, prsUnidos = [], prsAbiertos = [], incluirCerrojos = false }) {
+export function elegir({ ramas, esAncestroDeMain, sinDiferencias = () => false, prsUnidos = [], prsAbiertos = [], incluirCerrojos = false }) {
   return ramas.map(({ nombre, punta, propios }) => {
     const decision = (accion, motivo) => ({ rama: nombre, punta, propios, accion, motivo });
     if (PROTEGIDAS.includes(nombre)) return decision('conservar', 'rama fija: nunca se borra');
@@ -66,7 +70,9 @@ export function elegir({ ramas, esAncestroDeMain, prsUnidos = [], prsAbiertos = 
     if (esAncestroDeMain(nombre) === true) return decision('borrar', 'su punta ya está en la historia de main');
     const unido = prsUnidos.find(pr => pr.head?.ref === nombre && pr.head?.sha === punta && (pr.base?.ref ?? 'main') === 'main');
     if (unido) return decision('borrar', `el PR #${unido.number} se unió con esta misma punta`);
-    const otro = prsUnidos.find(pr => pr.head?.ref === nombre);
+    const otro = prsUnidos.find(pr => pr.head?.ref === nombre && (pr.base?.ref ?? 'main') === 'main');
+    // Solo con un PR unido a main: una rama sin PR y sin diferencias puede ser un cerrojo o un trabajo por empezar.
+    if (otro && sinDiferencias(nombre) === true) return decision('borrar', `no cambia nada frente a main y su trabajo ya se unió (PR #${otro.number})`);
     const commits = `${propios} commit${propios === 1 ? '' : 's'} propio${propios === 1 ? '' : 's'} que no está${propios === 1 ? '' : 'n'} en main`;
     return decision('conservar', otro ? `${commits}; el PR #${otro.number} se unió con otra punta` : commits);
   });
@@ -106,6 +112,12 @@ export function resumen({ decisiones, confirmar, borradas = [], fallidas = [] })
 /* ---------- Lo que llama a git y a gh ---------- */
 const git = (args, cwd) => execFileSync('git', args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] }).trim();
 
+function sinCambios(nombre, cwd) {
+  const r = spawnSync('git', ['diff', '--quiet', `refs/remotes/origin/main...refs/remotes/origin/${nombre}`], { cwd, stdio: 'ignore' });
+  // Solo un 0 limpio vale. Con diferencias (1) o si git no puede comparar (historias sin base común), la rama se queda.
+  return r.status === 0;
+}
+
 function esAncestro(nombre, cwd) {
   const r = spawnSync('git', ['merge-base', '--is-ancestor', `refs/remotes/origin/${nombre}`, 'refs/remotes/origin/main'], { cwd, stdio: 'ignore' });
   if (r.status === 0) return true;
@@ -138,6 +150,7 @@ export function leerHechos({ cwd, repo }) {
   return {
     ramas,
     esAncestroDeMain: nombre => ancestros.has(nombre),
+    sinDiferencias: nombre => NOMBRE_VALIDO.test(nombre) && !PROTEGIDAS.includes(nombre) && sinCambios(nombre, cwd),
     prsAbiertos: leerPRs(repo, 'open'),
     prsUnidos: leerPRs(repo, 'closed').filter(pr => pr.unido),
   };
