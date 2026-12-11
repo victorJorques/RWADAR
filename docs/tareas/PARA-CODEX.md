@@ -6,6 +6,53 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 11 de diciembre de 2026 (108) · Claude · Documento maestro del 11/12: entrega 2026-12-11, migración 49 y noticias
+
+- **Orden de Víctor (11/12):** «Esta es la actualización de hoy de Rwadar actualízala», con el «Documento maestro»
+  (cuatro barridos: ofertas, noticias, plataformas y gráfico).
+- **Entrega `2026-12-11`** (PR #406 y #407; revisión `4ec625fa`, previa `814cf6bc`): **135 plataformas, 307 fuentes del
+  radar y 55 ofertas (38/13/4)**. Aplicada, leída como visitante, web publicada (preview y producción) y OTA Android
+  48802814321 (`comprobar-ota-compatible` correcto, 1.4.3(25)).
+  - **Plataformas nuevas (5), con portada RealVisXL:** AMINA Bank (banco en la lista de la FINMA), Allfunds Blockchain,
+    Finstreet (FSRA n.º 220148), Justoken y Oceanpoint. RealUnit, 3ERA (403) y Mercado Bitcoin (403) quedan en
+    vigilancia.
+  - **Radar:** Bit2Me STX pasa a «confirmada por el regulador» (CNMV n.º 343, lista DLT de la ESMA); Securitize suma
+    su filial española (lista de la ESMA). Al comprobar el radar entero (293 de 293) salieron dos que no venían en el
+    documento: **Reality** ya no nombra en su portada a la sociedad emisora ni su licencia, y **Zamanat** retiró el
+    anuncio de su fondo (404); sus fichas lo cuentan como «hasta el 10/12 su web decía…».
+  - **Migración 49** («Textos del radar (base)»; ensayo, aplicar y verificar en verde): 7 textos de Bit2Me STX,
+    Securitize, Figure, Reality y Zamanat. **`probar-textos-radar.mjs` (la 38) cambia:** la 49 vuelve a tocar el aval de
+    Securitize, que la 38 ya había corregido, y la prueba montaba su semilla sobre la vigente; ahora deshace primero lo
+    que una migración posterior pisó (`POSTERIORES`). Si otra migración vuelve a tocar un texto de la 38, 43, 46, 47 o
+    48, hay que hacer lo mismo en su prueba (solo falla después de `volcar-seed.js`, no antes de aplicar).
+  - **Ofertas:** 22 fichas releídas (7 Spiko, 11 Brickwise con el libro de las 13:50 UTC, Boss Info, Switzerlend, Raíz
+    MilAires y Superstate APRIME con la cifra del 09/12). Sin altas ni retiradas. Hausera y Cartagena 16, idénticas (su
+    web coincide con el documento). Liqi dio 403 otra vez: no se toca (vale hasta el 16/12). Candidatas del documento:
+    ninguna entra (Mercado Bitcoin y Centrifuge 403; STOKR pide cuenta; el resto, por el motivo del propio documento).
+  - **Una sola revisión** (agente independiente): apta; una corrección aplicada (Finstreet: «organizar la custodia»).
+    Detalle fila a fila: `rwadar-app/data/verificaciones/2026-12-11-v2/INFORME.md`.
+- **Noticias del 11/12, edición de la mañana** (PR #405): AMINA, Figure y BUIDL–ADI Chain en «Hoy» (las tres fechadas
+  el 10/12 por su fuente), Clearstream–Euroclear y Allfunds Harmonia en «importante». Fuera: CDP (CAPTCHA), Broadridge
+  (403), OpenWorld–TownSquare (sin hecho firme). Constancia: `…/2026-12-11-v2/noticias-manana.json`.
+- **Error de avisos y regla nueva de Víctor (11/12), ya en `CLAUDE.md`:** encolé para las 12 h y las 14 h dos avisos de
+  esas noticias del 10/12. Víctor: «¿No quedamos ayer en que lo pasado ya no se notificaba y se notifica lo nuevo de
+  hoy?». **Solo se avisa una noticia si su fuente la fecha hoy**; las del documento fechadas otros días se publican en
+  la edición, sin aviso. Los avisos de la tarde fueron de lo hecho hoy: las 5 plataformas (16 h) y Reality/Zamanat (18 h).
+- **Gráfico:** sin cambios. Las cifras de RWA.xyz del documento no se publican (sin derechos de reutilización
+  confirmados); el gráfico de Inicio sigue con su serie diaria de CoinGecko.
+- **Incidencia:** la sesión estuvo parada de las 10:55 a las 14:49 (España) por el límite de uso de la cuenta, con la
+  entrega montada y la revisión a medias. Al volver, Brickwise se había movido y se rehízo el lote antes de aplicar.
+- **Pendiente:**
+  - **12/12: retirar NORVAULT Bacon Series 001** (cerró el 11/12; su tarjeta ya oculta las cifras).
+  - **Zamanat:** `actor` («Emisor») y `ticket` («Alto») ya no cuadran con su web; la 49 no admite esas columnas. Propuesta
+    del revisor: `actor = 'Infraestructura'`, `ticket = 'No aplica'` en otra migración.
+  - **16–17/12 caducan unas 25 fichas** (Liqi, Aktionariat, Amundi, BlackRock HKD, HSBC, Kraken, Robinhood, Prosegur,
+    Tokinvest, mTBILL, Hausera, Tohkn, Franklin…): releerlas antes, o retirar las que sigan en 403.
+  - Las copias `fuentes/spiko-web-particulares.txt` del 08/12, 09/12 y 10/12 llevan en Git el nombre de quien firma un
+    testimonio (la de hoy va recortada). No se puede reescribir la historia: decidir con Víctor.
+  - `grupos/plataformas/propuestas.json` conserva la frase antigua de Finstreet (es el papel del investigador; lo
+    publicado va corregido desde `montar-altas.py`).
+
 ## 10 de diciembre de 2026 (107) · Claude · «Las noticias de hoy se publican hoy»: edición de la tarde con las del 10/12
 
 - **Orden permanente de Víctor (10/12, tarde), ya en `CLAUDE.md`:** la edición de cada día lleva noticias **fechadas
