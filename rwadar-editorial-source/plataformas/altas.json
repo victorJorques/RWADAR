@@ -18,6 +18,10 @@
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
     },
+    "allfunds-blockchain": {
+      "anadidaEl": "2026-12-11",
+      "lote": "2026-12-11-v2"
+    },
     "alpaca": {
       "anadidaEl": "2026-12-03",
       "lote": "2026-12-03-v2"
@@ -25,6 +29,10 @@
     "alterna": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.3-v2"
+    },
+    "amina-bank": {
+      "anadidaEl": "2026-12-11",
+      "lote": "2026-12-11-v2"
     },
     "amundi": {
       "anadidaEl": "2026-11-26",
@@ -182,6 +190,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.3-v2"
     },
+    "finstreet": {
+      "anadidaEl": "2026-12-11",
+      "lote": "2026-12-11-v2"
+    },
     "fireblocks": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
@@ -237,6 +249,10 @@
     "inx": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
+    },
+    "justoken": {
+      "anadidaEl": "2026-12-11",
+      "lote": "2026-12-11-v2"
     },
     "kaio": {
       "anadidaEl": "2026-12-10",
@@ -321,6 +337,10 @@
     "obligate": {
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27-v2"
+    },
+    "oceanpoint": {
+      "anadidaEl": "2026-12-11",
+      "lote": "2026-12-11-v2"
     },
     "okxice": {
       "anadidaEl": "2026-11-26",

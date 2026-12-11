@@ -35,7 +35,7 @@ const error = async (fn) => { try { await fn(); return null; } catch (e) { retur
 
 const SQL38 = leer('db/38_textos_radar.sql');
 const VERIFICAR38 = leer('db/38_textos_radar_verificar.sql');
-const SEED = leer('db/02_seed.sql');
+const SEED_REAL = leer('db/02_seed.sql');
 const SEED26 = leer('db/pruebas/02_seed_radar_26.sql');
 const J = JSON.parse(leer('data/verificaciones/2026-11-20-v2/textos-radar.json'));
 const PROD = JSON.parse(leer('data/verificaciones/2026-11-20-v2/lectura-publica/plataformas-v2.json'));
@@ -44,12 +44,30 @@ const CAMBIOS = Object.entries(J.plataformas).flatMap(([slug, c]) =>
   Object.keys(c).filter((col) => COLUMNAS.includes(col)).map((col) => ({ slug, col, ...c[col] })));
 const N = Object.keys(J.plataformas).length;
 const sem = (s) => s.replace(/'/g, "''");
-const regiones = Object.fromEntries([...SEED.matchAll(/^insert into regiones \(slug,nombre\) values \('([^']+)','([^']+)'\);$/gm)].map((m) => [m[1], m[2]]));
+const regiones = Object.fromEntries([...SEED_REAL.matchAll(/^insert into regiones \(slug,nombre\) values \('([^']+)','([^']+)'\);$/gm)].map((m) => [m[1], m[2]]));
 const enSemilla = (col, valor) => (col === 'region_slug'
   ? `(select slug from regiones where nombre='${sem(regiones[valor])}')` : `'${sem(valor)}'`);
 
-/* ---------- La semilla de antes: la vigente con los textos viejos ---------- */
+/* ---------- Textos de la 38 que una migración posterior volvió a cambiar ----------
+   La 49 (11/12/2026) cambia otra vez el aval de Securitize, que la 38 ya había
+   corregido. La semilla vigente lleva el de la 49; para probar la 38 se usa la
+   vigente con esas columnas como las dejó la 38 (el «antes» de la migración
+   posterior, que tiene que ser el «ahora» de la 38). */
 const filaDe = (texto, slug) => texto.match(new RegExp(`^insert into plataformas \\([^)]*\\) values \\('${slug}',.*$`, 'm'))?.[0];
+const POSTERIORES = [JSON.parse(leer('data/verificaciones/2026-12-11-v2/textos-radar-49.json'))];
+const PISADAS = POSTERIORES.flatMap((K) => Object.entries(K.plataformas).flatMap(([slug, c]) =>
+  Object.keys(c).filter((col) => CAMBIOS_38(slug, col)).map((col) => ({ slug, col, antes: c[col].antes, ahora: c[col].ahora }))));
+function CAMBIOS_38(slug, col) { return CAMBIOS.some((x) => x.slug === slug && x.col === col); }
+let SEED = SEED_REAL;
+for (const c of PISADAS) {
+  const fila = filaDe(SEED, c.slug);
+  SEED = SEED.replace(fila, () => fila.replace(enSemilla(c.col, c.ahora), () => enSemilla(c.col, c.antes)));
+}
+const tmp38 = fs.mkdtempSync(path.join(os.tmpdir(), 'rwadar-38-vigente-'));
+fs.writeFileSync(path.join(tmp38, '02_seed_vigente_38.sql'), SEED);
+const SEED_38 = path.relative(path.join(raiz, 'db'), path.join(tmp38, '02_seed_vigente_38.sql'));
+
+/* ---------- La semilla de antes: la vigente con los textos viejos ---------- */
 let semillaVieja = SEED;
 for (const slug of Object.keys(J.plataformas)) {
   let fila = filaDe(semillaVieja, slug);
@@ -60,7 +78,7 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'rwadar-38-'));
 fs.writeFileSync(path.join(tmp, '02_seed_antes_38.sql'), semillaVieja);
 const SEED_VIEJO = path.relative(path.join(raiz, 'db'), path.join(tmp, '02_seed_antes_38.sql'));
 const baseVieja = () => baseConMigraciones(MIGRACIONES.map((m) => (m === '02_seed.sql' ? SEED_VIEJO : m)));
-const baseNueva = () => baseConMigraciones(MIGRACIONES);
+const baseNueva = () => baseConMigraciones(MIGRACIONES.map((m) => (m === '02_seed.sql' ? SEED_38 : m)));
 
 /* ---------- Los datos: «antes» = producción; semillas con lo nuevo ---------- */
 {
@@ -73,6 +91,9 @@ const baseNueva = () => baseConMigraciones(MIGRACIONES);
   const nuevasEn = (texto) => CAMBIOS.every((c) => filaDe(texto, c.slug)?.includes(enSemilla(c.col, c.ahora))
     && (c.antes === c.ahora || !filaDe(texto, c.slug).includes(enSemilla(c.col, c.antes))));
   paso('02_seed.sql lleva los textos nuevos y ninguno de los viejos', nuevasEn(SEED));
+  paso(`lo que una migración posterior volvió a cambiar (${PISADAS.length}) parte del texto de la 38 y está en 02_seed.sql`,
+    PISADAS.every((c) => CAMBIOS.find((x) => x.slug === c.slug && x.col === c.col).ahora === c.antes
+      && filaDe(SEED_REAL, c.slug)?.includes(enSemilla(c.col, c.ahora))));
   paso('pruebas/02_seed_radar_26.sql (copia fija del 04/11 para los lotes antiguos) no se toca', CAMBIOS.every((c) => !filaDe(SEED26, c.slug)?.includes(enSemilla(c.col, c.ahora))));
   paso(`textos-radar.json: ${N} plataformas, cada cambio con fuente y con un valor nuevo distinto`,
     N === 23 && Object.values(J.plataformas).every((p) => Array.isArray(p.fuentes) && p.fuentes.length > 0)
