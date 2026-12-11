@@ -72,6 +72,12 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
      Mañana no se publica como novedad lo de hoy.
   4. Si una noticia de hoy no se puede leer en su fuente (403, 401), no se inventa ni se elude el bloqueo: se busca
      otra fuente primaria del mismo hecho o se dice a Víctor ese mismo día cuál quedó fuera y por qué.
+- **Solo se avisa lo que es de hoy** (Víctor, 11/12/2026, al ver salir a las 12 h y a las 14 h dos avisos de noticias
+  del 10/12: «¿No quedamos ayer en que lo pasado ya no se notificaba y se notifica lo nuevo de hoy para no ir
+  atrasados ni queden pendientes?»). **Un aviso de noticias solo se encola si la fuente fecha la noticia hoy.** Las
+  noticias del documento de la mañana fechadas ayer o antes se publican en la edición, pero **no se avisan**. Si a
+  primera hora no hay nada fechado hoy, los turnos de la mañana se quedan vacíos o llevan lo que RWAdar ha hecho hoy
+  (plataformas nuevas, fichas que cambian, lo que el radar ha encontrado al releer): no se rellenan con noticias de ayer.
 - **Avisos con gancho** (orden permanente de Víctor del 27/11/2026: «acuérdate
   de escribir con gancho la notificación a la gente para que entren a la app y
   la web»). El título y el texto de cada aviso se escriben para que den ganas de
