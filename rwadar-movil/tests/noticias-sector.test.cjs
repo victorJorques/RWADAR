@@ -43,10 +43,13 @@ const AMBITO_EN = { 'España': 'Spain', UE: 'EU', Mundo: 'World' };
 // La noticia de «hoy» va primero; su fecha marca los relojes (en la edición del 12/11, el 11/11).
 const HOY = ARCHIVO.noticias[0].fecha;
 
-test('la edición publicada vale para la app: de 1 a 8 noticias, las de hoy primero, textos de la fuente y titulares cortos', () => {
+// Hasta el 11/12/2026 la edición llevaba 8 como mucho por criterio editorial. Desde ese día (orden de Víctor: «tienes que
+// publicar toda la información del documento») el tope es el que admite la app: MAX_NOTICIAS (24).
+test('la edición publicada vale para la app: de 1 a 24 noticias, las de hoy primero, textos de la fuente y titulares cortos', () => {
   const d = m.validarNoticias(PUBLICADO);
   assert.match(PUBLICADO.actualizadoEl, /^\d{4}-\d{2}-\d{2}$/);
-  assert.ok(d.noticias.length >= 1 && d.noticias.length <= 8, `${d.noticias.length} noticias`);
+  assert.equal(m.MAX_NOTICIAS, 24);
+  assert.ok(d.noticias.length >= 1 && d.noticias.length <= m.MAX_NOTICIAS, `${d.noticias.length} noticias`);
   const secciones = d.noticias.map(n => n.seccion);
   assert.deepEqual(secciones, [...secciones].sort((a, b) => (a === 'hoy' ? 0 : 1) - (b === 'hoy' ? 0 : 1)), 'las de hoy, primero');
   assert.deepEqual(d.noticias.map(n => n.id), PUBLICADO.noticias.map(n => n.id), 'el archivo ya viene en ese orden');
