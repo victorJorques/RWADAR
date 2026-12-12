@@ -1,12 +1,10 @@
 // Entrega «2026-12-12.4» (textos del radar de Etherfuse; adaptado de la 2026-12-12.3) · lo que cambia en el repositorio DESPUÉS de aplicar el SQL en
 // Supabase y de sincronizar (node rwadar-app/sincronizar.js). Idempotente.
-//   1. Comprueba que el catálogo sincronizado es el de la entrega (revisión, cantidades, colecciones y las 19 ofertas
-//      nuevas). Si no, no toca nada.
-//   2. Lista cerrada de fichas (rwadar-fichas-manifiesto.js): entran las 19 páginas nuevas.
-//   3. rwadar-editorial-source/ofertas/transparencia.json: las 19 entradas nuevas, revisión y lote. Las demás no cambian.
+//   1. Comprueba que el catálogo sincronizado es el de la entrega (revisión, cantidades y colecciones). Si no, no toca nada.
+//   2. Lista cerrada de fichas (rwadar-fichas-manifiesto.js): hoy no entra ni sale ninguna.
+//   3. rwadar-editorial-source/ofertas/transparencia.json: solo cambian la revisión y el lote.
 //   4. Portadas de plataformas: hoy ninguna (portadas.json vacío).
-//   5. Las ilustraciones de las 19 ofertas nuevas (generar.mjs; sus fichas, fotos encargadas y fotos maestras entraron
-//      con la entrega).
+//   5. Ilustraciones: hoy ninguna (generar.mjs no debe cambiar nada).
 //   node rwadar-app/data/verificaciones/2026-12-12.4-v2/despues-de-aplicar.mjs
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
