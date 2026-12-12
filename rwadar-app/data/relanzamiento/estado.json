@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-12.3 (f93eb624) sincronizado; noticias de hoy delante y con foto realista",
+  "nota": "Entrega 2026-12-12.4 y migración 51: textos de la plataforma Etherfuse, aplicados y sincronizados (revisión 85351b8d, 147 plataformas y 73 ofertas)",
   "revisionAprobada": {
-    "commit": "f2f2a540234d9bc80c72f344d08444546d6dce9a",
-    "contenidoSha256": "sha256:16d49c3900ec14ae01db1226ed329258352379a9a900bafb1a73ec1f5d378a21",
+    "commit": "b6ad8f0b48f3a50e6949da898c2ebd56d2d82dd2",
+    "contenidoSha256": "sha256:264b031e4c6c5b7481e69854d6d46a09088bceb18998724f5b98fe747e569cf0",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
