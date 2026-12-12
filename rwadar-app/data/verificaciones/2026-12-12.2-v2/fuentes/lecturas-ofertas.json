@@ -1,0 +1,222 @@
+{
+ "etherfuse-cetes": {
+  "url": "https://etherfuse.com/es/products/stablebonds/cetes",
+  "horaUtc": "2026-12-12T14:22:21Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-cetes.txt",
+  "sha256": "98e25a75bffa61d7211b44ce5e02adb837e8ecac605974bf45f1500b801121c9",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "bc1a2d34a2abe0e8a7e8bd78e6e7f1b849ebcbdc078ff44f67f9eb2aa18cfd79"
+ },
+ "etherfuse-custodia": {
+  "url": "https://etherfuse.com/es/legal/asset-security",
+  "horaUtc": "2026-12-12T14:22:52Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-custodia.txt",
+  "sha256": "ee1cfe5b2e217f496a12b0ed3e6f8c2085266ef94abae567429d2cbe4581c7e8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "etherfuse-eurob": {
+  "url": "https://etherfuse.com/es/products/stablebonds/eurob",
+  "horaUtc": "2026-12-12T14:22:30Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-eurob.txt",
+  "sha256": "401f7e8735813b7305063c93768dbf01c24bf94df0928e302188fd3dc1e5e11e",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "d4ecdf907a9372fda7d64417f809ed7f73d84409c4ede9a77e6db90fa6422500"
+ },
+ "etherfuse-gilts": {
+  "url": "https://etherfuse.com/es/products/stablebonds/gilts",
+  "horaUtc": "2026-12-12T14:22:34Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-gilts.txt",
+  "sha256": "6829bd99f67b143f397c19fde5000d9fe101f2adfff9ecf665b03dbb5ac34ae3",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "f4aa2a41e7c1a765b2936b434529723368d712f79688fc67646273a19899e084"
+ },
+ "etherfuse-legal": {
+  "url": "https://etherfuse.com/es/legal/legal-qa",
+  "horaUtc": "2026-12-12T14:22:43Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-legal.txt",
+  "sha256": "28ec3d1e81474aab5d9712fc4168796c603c376ab3cbe37695a44d600582d6f1",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "68d58f6e52e3e1ac55a3ae37cd2844e9d6b4599c88e0d8b624ecfa520cc29c1f"
+ },
+ "etherfuse-stablebonds": {
+  "url": "https://etherfuse.com/products/stablebonds",
+  "horaUtc": "2026-12-12T14:19:01Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-stablebonds.txt",
+  "sha256": "e52d0f494dbb412edf1c41503fcd2c65d6cffbeee3288a6d301adbfccb534ac3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "etherfuse-tesouro": {
+  "url": "https://etherfuse.com/es/products/stablebonds/tesouro",
+  "horaUtc": "2026-12-12T14:22:25Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-tesouro.txt",
+  "sha256": "2d0edadac35d1a487454b6cc56ef18c7f212921cad2e644f16e25860feb48ab9",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "9695f19c653d163fd79b5fbd6347fbb6d63fb9e2aea8c0e29ba6bced154eceb3"
+ },
+ "etherfuse-ustry": {
+  "url": "https://etherfuse.com/es/products/stablebonds/ustry",
+  "horaUtc": "2026-12-12T14:22:38Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-ustry.txt",
+  "sha256": "e36948c5975fee7cbc200eb50ade610ca1efdabb7909296af622e0634894e349",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "0e0290baecb77d2b675609fc488ae7058651f795fd7da2dff597f52b4fe0552c"
+ },
+ "libeara-factr": {
+  "url": "https://libeara.com/fundbridge-capital-and-libeara-to-launch-factr-providing-tokenised-access-to-bny-investments-dynamic-factor-premia-strategy/",
+  "horaUtc": "2026-12-12T14:19:07Z",
+  "http": 200,
+  "archivo": "fuentes/libeara-factr.txt",
+  "sha256": "d4d377e41bc3e6c7f5e9055da78a070005c8d557936aac55ed15881106bdd4a9",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "b21e891aff45aa99011c8716db37c65279232c868e77399b752e7291ccb0be14"
+ },
+ "lofty-0-e-45th-st": {
+  "url": "https://www.lofty.ai/property_deal/0-E-45Th-St_Jacksonville-FL-32208",
+  "horaUtc": "2026-12-12T14:17:58Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-0-e-45th-st.txt",
+  "sha256": "8e3c204d4ef167aaee8827d891da0c81c2f8bad8284158782a82e24711bd2d29",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "1844c533000a050fe7d0de0653cab355eb6dbe7006d179ca20be39a5ba6912f1"
+ },
+ "lofty-1048-hilton-rd": {
+  "url": "https://www.lofty.ai/property_deal/1048-Hilton-Rd_Cinnaminson-NJ-08077",
+  "horaUtc": "2026-12-12T14:18:27Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1048-hilton-rd.txt",
+  "sha256": "17bb23bbddca50fc4fc2fdd61175bfe9a06b6386653ea2b32694d93a9b483d67",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "377285ed4c9f7d5a514fa6e47eb0da636cbbdf904ef8b782f31e7c5083edc1dd"
+ },
+ "lofty-1190-ridgetop-ave": {
+  "url": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001",
+  "horaUtc": "2026-12-12T14:18:12Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1190-ridgetop-ave.txt",
+  "sha256": "1b61a73972d5b7c3f9daa705cd856acf5640259bd9a4332f403997ec599749ef",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "34470dabcf4fdb2e8d1f6e5fedc85bf61e3dadd230c4079be50aff560872e0fe"
+ },
+ "lofty-1317-south-solano-dr": {
+  "url": "https://www.lofty.ai/property_deal/1317-South-Solano-Dr_Las-Cruces-NM-88001",
+  "horaUtc": "2026-12-12T14:18:37Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1317-south-solano-dr.txt",
+  "sha256": "2cd70d9fc81377c5e2f18d2aa6f33750932fbcc612cdd3161fdd075e3b2ed885",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "65694af10714636594aa2b60d2fd1c58b9fddf1aae77db7770a0712729982888"
+ },
+ "lofty-217-w-stone-st": {
+  "url": "https://www.lofty.ai/property_deal/217-W-Stone-St_Gibsonburg-OH-43431",
+  "horaUtc": "2026-12-12T14:18:03Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-217-w-stone-st.txt",
+  "sha256": "802ae147fdd9c8230e2376567b183a09d89713fbbdd4c4cc9e9a574131e44a10",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "4b40c344e0766937c8b46ccecaf7b7351e5294392776145a3f78a8196078f260"
+ },
+ "lofty-2208-murray-ave": {
+  "url": "https://www.lofty.ai/property_deal/2208-Murray-Ave_Atlantic-City-NJ-08401",
+  "horaUtc": "2026-12-12T14:18:17Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-2208-murray-ave.txt",
+  "sha256": "af56d4852c512ccbab639df6191cd1165aa0a1bef14fcd95d8d2e6609617c76d",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "b01db99801a591dc6dceda95a4ed0966c004a9133cda3ba0f76cc70dfa372a96"
+ },
+ "lofty-222-57th-st": {
+  "url": "https://www.lofty.ai/property_deal/222-57th-St_Pittsburgh-PA-15201",
+  "horaUtc": "2026-12-12T14:18:52Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-222-57th-st.txt",
+  "sha256": "b7ed3ea50e0d2239a85a2811e5c789966d613a4762b57d80604ad2df8fa07bd2",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "6ab053811e56608238fcd1f21ad39ee4465184e64a46649cb189fbbfa579c7d3"
+ },
+ "lofty-29172-oakwood-st": {
+  "url": "https://www.lofty.ai/property_deal/29172-Oakwood-St_Inkster-MI-48141",
+  "horaUtc": "2026-12-12T14:18:41Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-29172-oakwood-st.txt",
+  "sha256": "74930c0aeb14877d1206f7a84c1f42aef7e4547dbd8cf24b2b884c2de678a8a8",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "07b109625090a77438f76bd38f97dd646ecf8514cb1e79db57aaade072651dab"
+ },
+ "lofty-4506-s-fallwood-ct": {
+  "url": "https://www.lofty.ai/property_deal/4506-S-Fallwood-Ct_Columbia-MO-65203",
+  "horaUtc": "2026-12-12T14:18:08Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-4506-s-fallwood-ct.txt",
+  "sha256": "8f508966742f98b95a8d11fbb821c138160df83ec1ae817072143742ecd04135",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py); copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "938aa97c35d39945fa69163a3935c758513718c1a29695f74b36e98c0c838b6e"
+ },
+ "lofty-6601-e-hearn-rd": {
+  "url": "https://www.lofty.ai/property_deal/6601-E-Hearn-Rd_Scottsdale-AZ-85254",
+  "horaUtc": "2026-12-12T14:18:31Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-6601-e-hearn-rd.txt",
+  "sha256": "6c38ab350a8782987eeb06a2aa402de82fcfea63a65131e81a309b54a5fa2ddc",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "d190189e95f07023434c504a07dd5372752f269f50c482a8df5f29d997f302ab"
+ },
+ "lofty-86-madison-ave": {
+  "url": "https://www.lofty.ai/property_deal/86-Madison-Ave_Albany-NY-12202",
+  "horaUtc": "2026-12-12T14:18:22Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-86-madison-ave.txt",
+  "sha256": "4dbf60e178fb5c3922a61be77aa7ca6646453dc0f4840298050b090562ae2782",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "985d449928db2acce956d6e57c85803fe7c49790fd786237ef52bf8c69f4589e"
+ },
+ "lofty-9-country-club-ln-n": {
+  "url": "https://www.lofty.ai/property_deal/9-Country-Club-Ln-N_Briarcliff-Manor-NY-10510",
+  "horaUtc": "2026-12-12T14:18:46Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-9-country-club-ln-n.txt",
+  "sha256": "72e9b4ff4a4089402f74244d26319b72a40b76ab2e8d465cec3aaec77f580ca9",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "1abddd211bc76ce16a2b49b9d36a870e3d4220ac1f006a06e19783eb0e8e3cb2"
+ },
+ "lofty-como-funciona": {
+  "url": "https://www.lofty.ai/how-it-works",
+  "horaUtc": "2026-12-12T14:20:48Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-como-funciona.txt",
+  "sha256": "0bc7c9888b55e4ae2348ed5f321e7f6dd22a8d203760dba68bd3485bf46d46e4",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "6ac46e93d363753e533a9a493e910f838044599d206f44b97e1e97854f26dd79"
+ },
+ "lofty-dfi": {
+  "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+  "horaUtc": "2026-12-12T14:20:44Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-dfi.txt",
+  "sha256": "03fa3e092eb56cdd793b005c741164e701c6afc802b9363b5196517e718d49b1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-terms": {
+  "url": "https://www.lofty.ai/terms",
+  "horaUtc": "2026-12-12T14:20:39Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-terms.txt",
+  "sha256": "25db5501e05116e7fbcf20758e882a0fe516232b9a7042cb6ff599fa834be6c1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "securitize-buidl": {
+  "url": "https://securitize.io/blackrock/buidl",
+  "horaUtc": "2026-12-12T14:19:21Z",
+  "http": 200,
+  "archivo": "fuentes/securitize-buidl.txt",
+  "sha256": "bc881633401d3425f3928782da423b329ee11ec9b136e15032705c16d082d478",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

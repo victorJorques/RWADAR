@@ -1,0 +1,266 @@
+{
+  "tipo": "ensayo_local_pglite",
+  "ejecutadoEl": "2026-12-12T14:42:28.471Z",
+  "etiqueta": "2026-12-12.2",
+  "revisionAnterior": "a4739773-8c7a-f93b-46a5-07d77f1dc83c",
+  "revisionNueva": "890e2c89-2e7f-b766-13f0-1d7d0bf7799f",
+  "sha256AplicarYAprobar": "4982173c2d0c60c1e6d3f7e80a9fbcccb890ae686e6002f95b0a0cc742b3be00",
+  "pruebas": [
+    "inventario: una transacción serializable; guarda (publicada a4739773 con su huella a47397738c7a…, catálogo no retirado, no antes del 12/12 ni después del 16/12 (día de España: la primera ficha que caduca), destino sin otra identidad); en public.* no se escribe nada; en rwadar_catalogo, 1618 inserts idempotentes de la revisión nueva (147 plataformas, 73 ofertas, 326 fuentes); Cartagena 16, la primera oferta y con la misma sentencia que en la 2026-12-12; Hausera, también; las 54 ofertas no releídas, con su sentencia de la 2026-12-12; las 0 releídas, con la de hoy; sin borrados, sin DDL y sin current_date",
+    "cadena de producción (seed antes de ARTEX + 49 lotes, del 2026-10-22 a la 2026-12-12): la publicada es la a4739773",
+    "antes de aplicar, PGlite enseña la 2026-12-12 local (147 plataformas, 54 ofertas 38/13/4, documentación idéntica; migraciones 46 y 45 aplicadas tras la 2026-12-08, 47 tras la 2026-12-09.3 y 48 tras la 2026-12-12) y lo leído como visitante en lectura-publica/",
+    "idempotente: aplicarla dos veces da lo mismo",
+    "public.plataformas: las 152 de antes, idénticas (147 en el radar y 5 descartadas); regiones, igual; public.fuentes, cambios de estado, avisos y emisiones, intactos (la entrega no avisa a nadie); las revisiones anteriores se conservan y la nueva queda aprobada",
+    "Spiko, publicada: en sus 7 ofertas (0 releídas hoy) la métrica y la referencia de la rentabilidad publicada dicen lo mismo que la rentabilidad mostrada; las 3 clases de Smart Cash en dólares, libras y francos dan España como la clase en euros («Disponible desde España según la fuente»)",
+    "reventa y próximas (30): ninguna con rentabilidad ni precio de portada; las 0 de Brickwise releídas dicen «Desde X € la participación en reventa (12/12)»",
+    "publicada la revisión nueva: 147 plataformas y 73 ofertas (43 principales, 25 de reventa y 5 en camino); 0 releídas hoy (12/12, 15 días), 19 nuevas y 0 retiradas; Cartagena 16 y Hausera, idénticas byte a byte; las demás ofertas y plataformas, iguales a la 2026-12-12 salvo la revisión y el manifiesto del lote; el lote (radar), del 12/12",
+    "lector de la web (validarLotePublicoV2) y de la app (adaptarCatalogoV2): aceptan 147 plataformas y 73 ofertas con 5 en camino; el lote vale del 12/12 al 01/01 y caduca al día siguiente; cada tarjeta vale como mínimo hasta el 16/12; las tarjetas no releídas no cambian y las 0 releídas salen completas y al día",
+    "sincronizador real con estas vistas: 147 plataformas, 73 ofertas y 5 descartadas (CSV de 152 filas); sin añadir las 19 páginas nuevas a la lista cerrada las fichas no se generan; con la lista nueva salen 225 páginas, las 19 nuevas incluidas y en el sitemap",
+    "worker con la lista nueva: las 19 fichas nuevas (ofertas y plataformas) se sirven",
+    "exportado a /tmp/claude-0/s/592241034450/scratchpad/export-2 lo que leería un visitante después de aplicar",
+    "si la revisión nueva y sus plataformas ya estaban dentro, el aplicador la aprueba y la publica sin duplicar ni cambiar filas",
+    "falla y no deja nada: la publicada no es la 2026-12-12 (es la 2026-12-02.2, c298f792) → Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+    "falla y no deja nada: la revisión publicada con otra huella → La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+    "falla y no deja nada: el catálogo está retirado → Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+    "falla y no deja nada: la revisión destino ya existe con otra huella → La revisión destino existe con otra identidad o está retirada",
+    "falla y no deja nada: aplicada después del último día vigente (lote caducado) → Lote caducado: sus fichas valían hasta el 16/12/2026. No aplicar este lote.",
+    "falla y no deja nada: una plataforma del radar no está en public.plataformas (catálogo incompleto) → Catálogo incompleto: se conserva el lote anterior",
+    "falla y no deja nada: aplicada antes de su fecha (el 10/12: revisión futura) → Revisión futura"
+  ],
+  "casos": [
+    {
+      "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
+      "falla": false,
+      "publicada": "890e2c89-2e7f-b766-13f0-1d7d0bf7799f"
+    },
+    {
+      "caso": "la publicada no es la 2026-12-12 (es la 2026-12-02.2, c298f792)",
+      "falla": true,
+      "error": "Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión publicada con otra huella",
+      "falla": true,
+      "error": "La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el catálogo está retirado",
+      "falla": true,
+      "error": "Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión destino ya existe con otra huella",
+      "falla": true,
+      "error": "La revisión destino existe con otra identidad o está retirada",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada después del último día vigente (lote caducado)",
+      "falla": true,
+      "error": "Lote caducado: sus fichas valían hasta el 16/12/2026. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma del radar no está en public.plataformas (catálogo incompleto)",
+      "falla": true,
+      "error": "Catálogo incompleto: se conserva el lote anterior",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada antes de su fecha (el 10/12: revisión futura)",
+      "falla": true,
+      "error": "Revisión futura",
+      "todoIgual": true
+    }
+  ],
+  "inventario": {
+    "rwadar_catalogo.revisiones": 1,
+    "rwadar_catalogo.fuentes": 326,
+    "rwadar_catalogo.plataformas": 147,
+    "rwadar_catalogo.plataforma_fuentes": 596,
+    "rwadar_catalogo.alertas": 220,
+    "rwadar_catalogo.alerta_fuentes": 255,
+    "rwadar_catalogo.ofertas": 73,
+    "public.regiones": 0,
+    "public.plataformas": 0
+  },
+  "lecturaPublica": true,
+  "spiko": {
+    "spiko-smart-cash-dolar": {
+      "mostrada": "4,37 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-smart-cash-euro": {
+      "mostrada": "2,84 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-letras-del-tesoro-dolar": {
+      "mostrada": "3,84 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-letras-del-tesoro-euro": {
+      "mostrada": "2,45 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-letras-del-tesoro-libra": {
+      "mostrada": "3,67 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-smart-cash-libra": {
+      "mostrada": "4,44 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-smart-cash-franco-suizo": {
+      "mostrada": "0,24 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    }
+  },
+  "minimosBrickwise": {},
+  "tarjetasNuevas": {
+    "lofty-0-e-45th-st": {
+      "minimo": "Desde 51,25 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "lofty-217-w-stone-st": {
+      "minimo": "Desde 61,50 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "lofty-4506-s-fallwood-ct": {
+      "minimo": "Desde 44,90 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "lofty-1190-ridgetop-ave": {
+      "minimo": "Desde 41,97 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "lofty-2208-murray-ave": {
+      "minimo": "Desde 17,83 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "lofty-86-madison-ave": {
+      "minimo": "Desde 13,83 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "lofty-1048-hilton-rd": {
+      "minimo": "Desde 55,35 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "lofty-6601-e-hearn-rd": {
+      "minimo": "Desde 39,51 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "lofty-1317-south-solano-dr": {
+      "minimo": "Desde 20,80 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "lofty-29172-oakwood-st": {
+      "minimo": "Desde 27,39 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "lofty-9-country-club-ln-n": {
+      "minimo": "Desde 16,40 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "lofty-222-57th-st": {
+      "minimo": "Desde 49,61 USD la participación en reventa (12/12)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "estado": "Referencia de reventa · disponibilidad sin confirmar",
+      "vencida": false
+    },
+    "etherfuse-cetes": {
+      "minimo": "No publicado: la ficha de Etherfuse no da un mínimo",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: A su valor cualquier día hábil, según Etherfuse; plazos y costes sin comprobar",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "etherfuse-tesouro": {
+      "minimo": "No publicado: la ficha de Etherfuse no da un mínimo",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: A su valor cualquier día hábil, según Etherfuse; plazos y costes sin comprobar",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "etherfuse-eurob": {
+      "minimo": "No publicado: la ficha de Etherfuse no da un mínimo",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: A su valor cualquier día hábil, según Etherfuse; plazos y costes sin comprobar",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "etherfuse-gilts": {
+      "minimo": "No publicado: la ficha de Etherfuse no da un mínimo",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: A su valor cualquier día hábil, según Etherfuse; plazos y costes sin comprobar",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "etherfuse-ustry": {
+      "minimo": "No publicado: la ficha de Etherfuse no da un mínimo",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: A su valor cualquier día hábil, según Etherfuse; plazos y costes sin comprobar",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "libeara-factr": {
+      "minimo": "No publicado en el comunicado",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Reembolso: Sin leer: el comunicado no da plazos ni condiciones de reembolso",
+      "estado": "Anuncio documentado · apertura sin confirmar",
+      "vencida": false
+    },
+    "securitize-buidl": {
+      "minimo": "No publicado en la página de Securitize",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: Sin leer: la página no da plazos ni condiciones de reembolso",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    }
+  },
+  "tarjetasReleidas": {},
+  "resultado": "correcto"
+}

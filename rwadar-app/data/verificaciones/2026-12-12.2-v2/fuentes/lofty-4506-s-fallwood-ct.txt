@@ -1,0 +1,139 @@
+About Lofty
+
+Lofty is a fractional U.S. real estate investing platform where visitors can browse property shares, learn about rental property investing, review calculators and guides, and access support for marketplace orders and account activity.
+
+The canonical website URL is https://www.lofty.ai/. Public machine-readable context is available at /llms.txt, /llms-full.txt, /.well-known/reasoning.json, and /.well-known/ai-manifest.json.
+
+Log In
+Sign Up
+View all photos
+Single Family
+Cash Flowing
+Owner Occupied
+Seller Buyback
+4506 S Fallwood Ct
+Columbia, MO 65203
+5 Beds
+3 Baths
+3095 Sqft
+Price
+1D
+7D
+30D
+90D
+1Y
+All
+Details
+Financials
+Order book
+Property managed by [nombre recortado]
+Community
+Discuss this property with investors and the property manager
+About
+
+Lease-back to co-owner [nombre recortado], who lives in the property as his primary residence. [datos personales recortados] Under the lease-back, he pays investors a 15% rental yield in year 1, 12.5% in year 2, 10% in year 3, and 7.5% each year from year 4 through year 10. [nombre recortado] pays all of the property's expenses, including the mortgage, property taxes, insurance, utilities and repairs. He also has the option to buy back the shares by March 7, 2035 at 2% appreciation per year, or earlier at $60 per share.
+
+4506 S Fallwood Ct is a 5-bedroom, 3-bath house in Columbia's Rock Bridge area with 3,095 square feet on a 9,770-square-foot lot. It was built in 1992. Recent updates include a cedar privacy fence, luxury vinyl flooring, new tile and carpet, paint, lighting, hardware and electrical work. The walk-out basement has a family room and a rec room, and there's a connecting deck. The property also has two attached garages, and the yard has fruit trees and raised garden beds.
+
+See more
+Property Management
+
+[datos del gestor recortados]
+
+Due Diligence Documents
+Inspection report, appraisal, LLC docs, and more
+Offering Details
+Total Property Value
+$465,150
+Equity
+$189.800
+Debt
+$275,350
+Closing Costs (incl. inspection & appraisal)
+$1,450
+LLC Formation
+$650
+Operating Reserve
+$3,055.34
+The Market
+
+Columbia, MO
+
+Columbia is a classic college town anchored by the University of Missouri and MU Health Care, which together provide a large, stable employment base. Students, faculty, and medical staff create consistent rental demand year after year. Residents enjoy a lively downtown, the MKT and Katy trails, and an easy location on I-70 halfway between Kansas City and St. Louis.
+
+Investor Reviews
+Frequently Asked Questions
+How Lofty works
+What returns can I expect, and how often are rental payments distributed to investors?
+How does leverage work?
+How are property decisions made?
+Where can I communicate with the other co-owners?
+Need Help?
+
+Have other questions? Learn how Lofty works
+
+$44.90
+/share
+229
+
+New to Lofty? Buy $50, get $50 free
+
+Avg Rental Yield
+14.27%
+Current Rental Yield
+14.27%
+Buy
+Sell
+
+Buy and own real estate shares. Earn daily rent. Sell anytime.
+
+Start investing
+→
+
+FOLLOW US
+
+INVEST
+Invest
+Lending
+List your property
+COMPANY
+About us
+Reviews
+Compare
+RESOURCES
+How Lofty works
+Investing guides
+Calculators
+Blog
+Refer a friend
+Store
+Contact us
+support@lofty.ai
+LEGAL
+Privacy Policy
+Cookie Policy
+Terms of Service
+INVESTMENT PROPERTIES BY CITY
+INVESTOR RESOURCES
+
+DISCLOSURES
+
+This site is operated by Lofty AI, Inc., which is not a registered broker-dealer or investment advisor. Lofty AI, Inc. does not provide investment advice, endorsement or recommendations with respect to any properties listed on this site. Nothing on this website should be construed as an offer to sell, solicitation of an offer to buy or a recommendation in respect of a security. You are solely responsible for determining whether any investment, investment strategy or related transaction is appropriate for you based on your personal investment objectives, financial circumstances and risk tolerance. You should consult with licensed legal professionals and investment advisors for any legal, tax, insurance or investment advice. Lofty AI, Inc. does not guarantee any investment performance, outcome or return of capital for any investment opportunity posted on this site. By accessing this site and any pages thereof, you agree to be bound by the Terms of Service and Privacy Policy.
+
+All investments involve risk and may result in partial or total loss. By accessing this site, investors understand and acknowledge 1) that investing in real estate, like investing in other fields, is risky and unpredictable; 2) that the real estate industry has its ups and downs; 3) that the real property you invest in might not result in a positive cash flow or perform as you expected; and 4) that the value of any real property you invest in may decline at any time and the future property value is unpredictable. Before making an investment decision, prospective investors are advised to review all available information and consult with their tax and legal advisors. Lofty AI does not provide investment advice or recommendations regarding any offering posted on this website.
+
+Any investment-related information contained herein has been secured from sources that Lofty AI believes to be reliable, but we make no representations or warranties as to the accuracy or completeness of such information and accept no liability therefore. Hyperlinks to third-party sites, or reproduction of third-party articles, do not constitute an approval or endorsement by Lofty AI of the linked or reproduced content.
+
+Lofty Marketplace trades are completed using USD Lofty (USDL cryptocurrency) and smart contracts on the Algorand blockchain. If you use a payment method other than USDL to submit a buy order for a traded property, then you agree to purchase an equivalent quantity of USDL at the then current exchange rate. That is, you agree that your currency will be converted to USDL, and your buy order will be executed using USDL. USDL is a 1:1 representation of USDC, which is itself a 1:1 representation of the US dollar on the blockchain. USDL and USDC may fluctuate in value. In the event that your order is cancelled or expires, any unspent USDL will be returned to your Lofty Wallet. If you later submit a sell order for your property shares, and your sell order is filled, you will receive payment in USDL. You can convert USDL to USDC at a 1:1 rate through the Lofty platform, and you can convert USDC to USD through third party cryptocurrency exchanges. Lofty cannot guarantee a 1:1 conversion between USDL and USDC in all scenarios. Conversions between USDL and USDC may be subject to compliance review and may take multiple business days to complete.
+
+© 2026 Lofty AI, Inc.
+·
+Privacy
+·
+Terms
+·
+Cookies
+·
+Your Privacy Choices
+
+Version: prod
