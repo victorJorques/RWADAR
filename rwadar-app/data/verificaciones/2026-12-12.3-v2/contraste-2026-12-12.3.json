@@ -1,0 +1,73 @@
+{
+  "tipo": "documental",
+  "fecha": "2026-12-12",
+  "etiqueta": "2026-12-12.3",
+  "revisionAnterior": "890e2c89-2e7f-b766-13f0-1d7d0bf7799f",
+  "revisionNueva": "f93eb624-b7b8-1f69-732b-d3b83eaf160f",
+  "decision": "Orden de la dirección del 12/12/2026 («corrige los textos que estén mal»), tercera entrega del día, sobre la 2026-12-12.2 publicada. Se corrigen los textos de las 19 fichas que entraron en la 2026-12-12.2 (las 12 de Lofty, las 5 de Etherfuse, FACTR y BUIDL): cada descripción acaba ahora en la frase «Qué se adquiere», igual que su característica, para que la web y la app la muestren una sola vez y no repetida; y seis resúmenes de Lofty que se leían mal se ordenan (por ejemplo, «… en Gibsonburg (Ohio), EE. UU.; según la ficha, no tiene hipoteca»). No cambia ninguna cifra, aviso, fuente, fecha ni título; no entra ni sale ninguna oferta ni plataforma y el radar no cambia. Las otras 54 ofertas quedan idénticas, con su fecha; Cartagena 16, idéntica y la primera; Hausera, idéntica.",
+  "archivos": {
+    "altas.json": "19b1ef5bd695c60dd1edd31eee73403132854457132f137e09fed9280a3e68bf",
+    "cambios-radar.json": "521fb8f6b65c3007489a46074fedd9c9e3fa41808e420c5afec1bb6760f4648d",
+    "fuentes/lecturas-ofertas.json": "76864a50c2a04d7ecad3d0ab54e0136e091a8aef5fc2a68663d2d7418690be19"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "lofty-0-e-45th-st",
+    "lofty-217-w-stone-st",
+    "lofty-4506-s-fallwood-ct",
+    "lofty-1190-ridgetop-ave",
+    "lofty-2208-murray-ave",
+    "lofty-86-madison-ave",
+    "lofty-1048-hilton-rd",
+    "lofty-6601-e-hearn-rd",
+    "lofty-1317-south-solano-dr",
+    "lofty-29172-oakwood-st",
+    "lofty-9-country-club-ln-n",
+    "lofty-222-57th-st",
+    "etherfuse-cetes",
+    "etherfuse-tesouro",
+    "etherfuse-eurob",
+    "etherfuse-gilts",
+    "etherfuse-ustry",
+    "libeara-factr",
+    "securitize-buidl"
+  ],
+  "notas": {
+    "lofty-0-e-45th-st": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "lofty-217-w-stone-st": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "lofty-4506-s-fallwood-ct": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "lofty-1190-ridgetop-ave": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "lofty-2208-murray-ave": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "lofty-86-madison-ave": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "lofty-1048-hilton-rd": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "lofty-6601-e-hearn-rd": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "lofty-1317-south-solano-dr": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "lofty-29172-oakwood-st": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "lofty-9-country-club-ln-n": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "lofty-222-57th-st": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "etherfuse-cetes": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "etherfuse-tesouro": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "etherfuse-eurob": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "etherfuse-gilts": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "etherfuse-ustry": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "libeara-factr": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian.",
+    "securitize-buidl": "Corrección de textos del 12/12/2026: la descripción acaba en «Qué se adquiere» y se ordena la frase del resumen; los datos no cambian."
+  },
+  "descartes": {},
+  "retiradas": [],
+  "cierres": {},
+  "cambiosRadar": [],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": false,
+  "lecturasNoValidas": [],
+  "colecciones": {
+    "principales": 43,
+    "secundario": 25,
+    "en_camino": 5
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-12T15:37:44Z – 2026-12-12T15:37:46Z"
+}

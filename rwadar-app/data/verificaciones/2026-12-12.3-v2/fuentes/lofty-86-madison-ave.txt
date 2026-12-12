@@ -1,0 +1,213 @@
+About Lofty
+
+Lofty is a fractional U.S. real estate investing platform where visitors can browse property shares, learn about rental property investing, review calculators and guides, and access support for marketplace orders and account activity.
+
+The canonical website URL is https://www.lofty.ai/. Public machine-readable context is available at /llms.txt, /llms-full.txt, /.well-known/reasoning.json, and /.well-known/ai-manifest.json.
+
+Log In
+Sign Up
+View all photos
+Vacation Rental
+Airbnb Listing
+86 Madison Ave
+Albany, NY 12202
+5 Beds
+2 Baths
+2340 Sqft
+Price
+1D
+7D
+30D
+90D
+1Y
+All
+Details
+Financials
+Order book
+Property managed by [nombre recortado]
+Community
+Discuss this property with investors and the property manager
+About
+
+Duplex vacation rental in downtown Albany located in the historic Pastures neighborhood with access to highways and public transit. The renovated 2-bed apartment features a gas fireplace, 55" 4K Roku TV, full kitchen, dedicated workspace, in-unit laundry, and included toiletries. Floor 1 includes 1 king and 1 queen bed (up to 6 guests), while Floor 2 includes 3 queen beds (up to 8 guests), with both floors offering front and back entrances, a private deck, and fenced backyard access. Amenities include streaming services such as Netflix, Hulu, and Disney+, along with high-speed Wi-Fi. The property is located within a federally designated historic landmark building.
+
+See more
+Property Management
+
+[datos del gestor recortados]
+
+Due Diligence Documents
+Inspection report, appraisal, LLC docs, and more
+Offering Details
+Total Property Value
+$371,050
+Equity
+$217.911,85
+Debt
+$153,138.15
+Closing Costs (incl. inspection & appraisal)
+$15,650
+LLC Formation
+$650
+Operating Reserve
+$1,545.53
+The Market
+
+Albany, NY
+
+As the capital of New York, Albany benefits from a large and stable base of state government jobs, along with Albany Medical Center and several colleges, including the University at Albany. Historic brownstone neighborhoods, Washington Park, and the Empire State Plaza give the city real character, while I-87, I-90, and Amtrak service to New York City keep it well connected. That steady employment base has long supported consistent rental demand.
+
+Property Updates
+Update
+·
+Jul 31, 2026
+
+Major items for July 2026:
+
+Revenue was $7,516.41 and operating expenses were -$8,474.37, resulting in NOI of -$957.96.
+
+Below NOI, the ledger records capital expenditures or private-loan payments of $273.86; Net Operating Cashflow after these items was -$1,231.82. Lofty's live NOI may differ because its Other Expenses/Utilities presentation can include these below-the-line items.
+
+Financial detail:
+
+Cash Flow Snapshot (2026-07)
+
+Monthly Gross Rent: $7,516.41
+
+Repairs & Reimbursement: $0.00
+
+Other Revenue: $0.00
+
+Total Income: $7,516.41
+
+Escrowed Taxes & Insurance: -$696.07
+
+DAO LLC Admin Fee: -$62.50
+
+Property Management Fee: -$1,912.35
+
+Other Expenses: -$5,803.45
+
+Total Operating Expenses: -$8,474.37
+
+Net Operating Income (NOI): -$957.96
+
+Capital Expenditures: -$273.86
+
+Net Operating Cashflow: -$1,231.82
+
+Monthly Cash Position (2026-07)
+
+Actual July 31 position:
+
+Baselane bank cash (currently accessible): $1,757.42
+
+July 31 cutoff balance: $493.23
+
+Post-close net cash activity: $1,264.19
+
+ECO-held 86 Madison Ave cash: $0.00
+
+Recorded unpaid obligations: $2,513.85
+
+Due to ECO Systems LLC — DAO fees: $125.00
+
+Due to Legal, filing, or registration vendor — Legal fees: $476.50
+
+Due to ECO Systems LLC — PM fee: $1,912.35
+
+Spendable Baselane/ECO cash after recorded obligations (before Lofty OR): $0.00
+
+ECO Net DAO Funds (spendable cash held by ECO): $0.00
+
+Separate from spendable cash:
+
+Lofty operating-reserve ledger: $1,631.37 — cash held separately by Lofty, not by ECO.
+
+Accounts Payable to ECO - Pending DAO Governance: $39,370.44
+
+Baselane/ECO spendable cash and the Lofty operating-reserve ledger are shown separately; neither should be read as an approved distribution.
+
+If anything looks wrong, please DM @earlvanze on Discord or email ecosystemspm@gmail.com.
+
+Earl Co
+
+ECO Systems LLC
+
+See 17 more updates
+Investor Reviews
+Frequently Asked Questions
+How Lofty works
+What returns can I expect, and how often are rental payments distributed to investors?
+How does leverage work?
+How are property decisions made?
+Where can I communicate with the other co-owners?
+Need Help?
+
+Have other questions? Learn how Lofty works
+
+$13.83
+/share
+77
+
+New to Lofty? Buy $50, get $50 free
+
+Avg Rental Yield
+0%
+Current Rental Yield
+0%
+Buy
+Sell
+
+Buy and own real estate shares. Earn daily rent. Sell anytime.
+
+Start investing
+→
+
+FOLLOW US
+
+INVEST
+Invest
+Lending
+List your property
+COMPANY
+About us
+Reviews
+Compare
+RESOURCES
+How Lofty works
+Investing guides
+Calculators
+Blog
+Refer a friend
+Store
+Contact us
+support@lofty.ai
+LEGAL
+Privacy Policy
+Cookie Policy
+Terms of Service
+INVESTMENT PROPERTIES BY CITY
+INVESTOR RESOURCES
+
+DISCLOSURES
+
+This site is operated by Lofty AI, Inc., which is not a registered broker-dealer or investment advisor. Lofty AI, Inc. does not provide investment advice, endorsement or recommendations with respect to any properties listed on this site. Nothing on this website should be construed as an offer to sell, solicitation of an offer to buy or a recommendation in respect of a security. You are solely responsible for determining whether any investment, investment strategy or related transaction is appropriate for you based on your personal investment objectives, financial circumstances and risk tolerance. You should consult with licensed legal professionals and investment advisors for any legal, tax, insurance or investment advice. Lofty AI, Inc. does not guarantee any investment performance, outcome or return of capital for any investment opportunity posted on this site. By accessing this site and any pages thereof, you agree to be bound by the Terms of Service and Privacy Policy.
+
+All investments involve risk and may result in partial or total loss. By accessing this site, investors understand and acknowledge 1) that investing in real estate, like investing in other fields, is risky and unpredictable; 2) that the real estate industry has its ups and downs; 3) that the real property you invest in might not result in a positive cash flow or perform as you expected; and 4) that the value of any real property you invest in may decline at any time and the future property value is unpredictable. Before making an investment decision, prospective investors are advised to review all available information and consult with their tax and legal advisors. Lofty AI does not provide investment advice or recommendations regarding any offering posted on this website.
+
+Any investment-related information contained herein has been secured from sources that Lofty AI believes to be reliable, but we make no representations or warranties as to the accuracy or completeness of such information and accept no liability therefore. Hyperlinks to third-party sites, or reproduction of third-party articles, do not constitute an approval or endorsement by Lofty AI of the linked or reproduced content.
+
+Lofty Marketplace trades are completed using USD Lofty (USDL cryptocurrency) and smart contracts on the Algorand blockchain. If you use a payment method other than USDL to submit a buy order for a traded property, then you agree to purchase an equivalent quantity of USDL at the then current exchange rate. That is, you agree that your currency will be converted to USDL, and your buy order will be executed using USDL. USDL is a 1:1 representation of USDC, which is itself a 1:1 representation of the US dollar on the blockchain. USDL and USDC may fluctuate in value. In the event that your order is cancelled or expires, any unspent USDL will be returned to your Lofty Wallet. If you later submit a sell order for your property shares, and your sell order is filled, you will receive payment in USDL. You can convert USDL to USDC at a 1:1 rate through the Lofty platform, and you can convert USDC to USD through third party cryptocurrency exchanges. Lofty cannot guarantee a 1:1 conversion between USDL and USDC in all scenarios. Conversions between USDL and USDC may be subject to compliance review and may take multiple business days to complete.
+
+© 2026 Lofty AI, Inc.
+·
+Privacy
+·
+Terms
+·
+Cookies
+·
+Your Privacy Choices
+
+Version: prod
