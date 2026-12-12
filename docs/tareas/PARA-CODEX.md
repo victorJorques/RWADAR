@@ -18,6 +18,10 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   `aplicar-51` de «Textos del radar (base)»): nota y acceso («Empresas» → «Minorista») de la tabla base. Prueba
   `rwadar-app/probar-textos-radar-51.mjs`. Antes y ahora, en
   `rwadar-app/data/verificaciones/2026-12-12.4-v2/INFORME.md`.
+- **Aplicado y sincronizado:** PR #420 unido con la CI en verde; «Aplicar catálogo» `fecha=2026-12-12.4` correcto
+  (un visitante lee `85351b8d`, 147 plataformas y 73 ofertas); «Textos del radar (base)» `ensayo-51` y `aplicar-51`
+  correctos (Etherfuse: acceso «Minorista» y la nota nueva). Sincronizado (`sincronizar.js`, `despues-de-aplicar.mjs`,
+  semilla, transparencia), +4 frases de las fichas en inglés (3.619; 222 de 222 páginas) y sello.
 - **Tropiezo:** `altas.py` (copiado de la `.3`) vuelve a escribir `comprobaciones-nuevas.json` y `textos-en-nuevos.json`
   vacíos y pisaba los de `cambios-radar.py`; en la `.4` ya no los escribe.
 - **Barrido de la tarde (16:47 UTC):** nada del sector fechado el 12/12 (sábado) en ESMA, HKMA, SFC, BCE, Gobierno de
