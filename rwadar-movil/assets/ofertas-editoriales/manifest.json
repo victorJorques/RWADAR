@@ -247,6 +247,106 @@
       "revisadoEl": "2026-12-10"
     },
     {
+      "slug": "etherfuse-cetes",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-etherfuse-cetes.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 49804,
+      "hashSha256": "6e974a6258e6f0a73f8997b2df51c1c5c096bf0c17d22509d548018b5dc0a6ad",
+      "alt": "Ilustración editorial de un edificio público de piedra en el centro histórico de Ciudad de México, imagen genérica de la deuda pública mexicana, imagen generada con IA. Pasos: compras el token; etherfuse compra la deuda; pides el reembolso. No es una foto del activo real.",
+      "concepto": "un edificio público de piedra en el centro histórico de Ciudad de México, imagen genérica de la deuda pública mexicana",
+      "pasos": [
+        "Compras el token",
+        "Etherfuse compra la deuda",
+        "Pides el reembolso"
+      ],
+      "lugar": "México",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "etherfuse-eurob",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-etherfuse-eurob.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 55644,
+      "hashSha256": "831cb58bab973d0b5ae71f32ee2bb935048f60fdcd6d73958c206626f496ee4a",
+      "alt": "Ilustración editorial de un edificio institucional de cristal y acero en el barrio europeo de Bruselas, imagen genérica de la deuda pública europea, imagen generada con IA. Pasos: compras el token; etherfuse compra la deuda; pides el reembolso. No es una foto del activo real.",
+      "concepto": "un edificio institucional de cristal y acero en el barrio europeo de Bruselas, imagen genérica de la deuda pública europea",
+      "pasos": [
+        "Compras el token",
+        "Etherfuse compra la deuda",
+        "Pides el reembolso"
+      ],
+      "lugar": "Unión Europea",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "etherfuse-gilts",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-etherfuse-gilts.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 60536,
+      "hashSha256": "302d49884dba9b7f02ed7103fe0eea22b38a6af33076717fea385e2bcf31385b",
+      "alt": "Ilustración editorial de una fachada de piedra clara de un edificio público en una calle del centro de Londres, imagen genérica de la deuda pública británica, imagen generada con IA. Pasos: compras el token; etherfuse compra la deuda; pides el reembolso. No es una foto del activo real.",
+      "concepto": "una fachada de piedra clara de un edificio público en una calle del centro de Londres, imagen genérica de la deuda pública británica",
+      "pasos": [
+        "Compras el token",
+        "Etherfuse compra la deuda",
+        "Pides el reembolso"
+      ],
+      "lugar": "Reino Unido",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "etherfuse-tesouro",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-etherfuse-tesouro.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 46664,
+      "hashSha256": "f8b9939da3373b90950234e92a1e7f3a25ada959f4ae8a24d90b697e9c2822df",
+      "alt": "Ilustración editorial de edificios públicos modernos de hormigón blanco en una explanada de Brasilia, imagen genérica de la deuda pública brasileña, imagen generada con IA. Pasos: compras el token; etherfuse compra la deuda; pides el reembolso. No es una foto del activo real.",
+      "concepto": "edificios públicos modernos de hormigón blanco en una explanada de Brasilia, imagen genérica de la deuda pública brasileña",
+      "pasos": [
+        "Compras el token",
+        "Etherfuse compra la deuda",
+        "Pides el reembolso"
+      ],
+      "lugar": "Brasil",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "etherfuse-ustry",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-etherfuse-ustry.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 47424,
+      "hashSha256": "925b7612adbf7a10e1fd675dd185bc45ad2077cb6298de091149fb8cb8632a26",
+      "alt": "Ilustración editorial de una columnata de granito de un edificio público de Washington, imagen genérica de la deuda de EE. UU., imagen generada con IA. Pasos: compras el token; etherfuse compra la deuda; pides el reembolso. No es una foto del activo real.",
+      "concepto": "una columnata de granito de un edificio público de Washington, imagen genérica de la deuda de EE. UU.",
+      "pasos": [
+        "Compras el token",
+        "Etherfuse compra la deuda",
+        "Pides el reembolso"
+      ],
+      "lugar": "Estados Unidos",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
       "slug": "exio-ustnt-bonos-tesoro-eeuu",
       "categoria": "Tesoro y fondos",
       "archivo": "oferta-exio-ustnt-bonos-tesoro-eeuu.webp",
@@ -487,6 +587,26 @@
       "revisadoEl": "2026-12-10"
     },
     {
+      "slug": "libeara-factr",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-libeara-factr.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 48774,
+      "hashSha256": "08facce16bef5c0b601ef3031f04ea8c99e0c0d4a01abf51d62e084e3abd44cd",
+      "alt": "Ilustración editorial de torres de oficinas del distrito financiero de Singapur junto al agua, imagen genérica; no las de la gestora, imagen generada con IA. Pasos: el fondo se ha anunciado; fundBridge gestiona el fondo; suscripción aún sin comprobar. No es una foto del activo real.",
+      "concepto": "torres de oficinas del distrito financiero de Singapur junto al agua, imagen genérica; no las de la gestora",
+      "pasos": [
+        "El fondo se ha anunciado",
+        "FundBridge gestiona el fondo",
+        "Suscripción aún sin comprobar"
+      ],
+      "lugar": "Singapur",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
       "slug": "liqi-creditos-empresas",
       "categoria": "Crédito privado",
       "archivo": "oferta-liqi-creditos-empresas.webp",
@@ -522,6 +642,246 @@
         "Reparto o venta en la app"
       ],
       "lugar": "Klagenfurt · Austria",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-0-e-45th-st",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-0-e-45th-st.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 79168,
+      "hashSha256": "398847d5528b4ddc3514806a2d3005426a2ffe069ece9f1dd805dd1d0f57298f",
+      "alt": "Ilustración editorial de un solar de hierba sin edificar junto a una calle del norte de Florida, imagen genérica; no la parcela de la oferta, imagen generada con IA. Pasos: compras participaciones; el terreno sigue sin edificar; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "un solar de hierba sin edificar junto a una calle del norte de Florida, imagen genérica; no la parcela de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "El terreno sigue sin edificar",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Jacksonville · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-1048-hilton-rd",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-1048-hilton-rd.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 76428,
+      "hashSha256": "7e0977bc8552093ce8f43c826e27856cd9241d480e5f56c455222c4dec934670",
+      "alt": "Ilustración editorial de una parcela de hierba y árboles a la orilla de un río ancho en Nueva Jersey, imagen genérica; no la parcela de la oferta, imagen generada con IA. Pasos: compras participaciones; el dueño prevé vender el terreno; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "una parcela de hierba y árboles a la orilla de un río ancho en Nueva Jersey, imagen genérica; no la parcela de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "El dueño prevé vender el terreno",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Cinnaminson · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-1190-ridgetop-ave",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-1190-ridgetop-ave.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 63812,
+      "hashSha256": "a6ee9b55eee3e4c990ca294992b1dbfe2fcaea126b5c028f0ccf9c858556c4d7",
+      "alt": "Ilustración editorial de una casa baja de estuco con una casita aparte en un barrio de Nuevo México, imagen genérica; no el inmueble de la oferta, imagen generada con IA. Pasos: compras participaciones; las dos viviendas se alquilan; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "una casa baja de estuco con una casita aparte en un barrio de Nuevo México, imagen genérica; no el inmueble de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "Las dos viviendas se alquilan",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Las Cruces · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-1317-south-solano-dr",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-1317-south-solano-dr.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 43482,
+      "hashSha256": "0919630592773ee100d9d0955eeda543d72ecd71ce304219994d8465fc54ab91",
+      "alt": "Ilustración editorial de un edificio bajo de estuco con un local a pie de calle y viviendas en Nuevo México, imagen genérica; no el inmueble de la oferta, imagen generada con IA. Pasos: compras participaciones; viviendas y local se alquilan; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "un edificio bajo de estuco con un local a pie de calle y viviendas en Nuevo México, imagen genérica; no el inmueble de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "Viviendas y local se alquilan",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Las Cruces · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-217-w-stone-st",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-217-w-stone-st.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 99492,
+      "hashSha256": "6bb6cb62b54ad21c8358eec8dcd7861d1a5785a4c4cc1eddfbb154e14e468b33",
+      "alt": "Ilustración editorial de una casa de madera de dos plantas con porche en un pueblo de Ohio, imagen genérica; no el inmueble de la oferta, imagen generada con IA. Pasos: compras participaciones; las tres viviendas se alquilan; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "una casa de madera de dos plantas con porche en un pueblo de Ohio, imagen genérica; no el inmueble de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "Las tres viviendas se alquilan",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Gibsonburg · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-2208-murray-ave",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-2208-murray-ave.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 89922,
+      "hashSha256": "a8c7a4f70d262f59b61a0487a150e5a75b96248eb172ca0459ce28cd1cd2d1e4",
+      "alt": "Ilustración editorial de una casa estrecha de tres plantas con porche en una calle cercana a la costa de Nueva Jersey, imagen genérica; no la vivienda de la oferta, imagen generada con IA. Pasos: compras participaciones; se alquila por noches; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "una casa estrecha de tres plantas con porche en una calle cercana a la costa de Nueva Jersey, imagen genérica; no la vivienda de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "Se alquila por noches",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Atlantic City · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-222-57th-st",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-222-57th-st.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 82662,
+      "hashSha256": "99b2bb202a59504b599d62084f47a4d5bc763c0a7297967cc97f8683a1016acc",
+      "alt": "Ilustración editorial de una calle en cuesta de casas adosadas de ladrillo en Pittsburgh, imagen genérica; no la vivienda de la oferta, imagen generada con IA. Pasos: compras participaciones; se alquila por noches; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "una calle en cuesta de casas adosadas de ladrillo en Pittsburgh, imagen genérica; no la vivienda de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "Se alquila por noches",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Pittsburgh · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-29172-oakwood-st",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-29172-oakwood-st.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 79742,
+      "hashSha256": "357bd94e9bbe7213042bf6bfc22c7ed4922312185e3cb1f91bbcef2059367064",
+      "alt": "Ilustración editorial de una casa pequeña de una planta con garaje aparte en las afueras de Detroit, imagen genérica; no la vivienda de la oferta, imagen generada con IA. Pasos: compras participaciones; la casa se alquila; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "una casa pequeña de una planta con garaje aparte en las afueras de Detroit, imagen genérica; no la vivienda de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "La casa se alquila",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Inkster · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-4506-s-fallwood-ct",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-4506-s-fallwood-ct.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 78084,
+      "hashSha256": "31df1e28dd3b79f3c1d029fe23c04a6f0c0d6bf3dd0a0beac7b19deee2137730",
+      "alt": "Ilustración editorial de una casa unifamiliar de dos plantas en un barrio residencial del Medio Oeste, imagen genérica; no la vivienda de la oferta, imagen generada con IA. Pasos: compras participaciones; el vendedor vive ahí de alquiler; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "una casa unifamiliar de dos plantas en un barrio residencial del Medio Oeste, imagen genérica; no la vivienda de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "El vendedor vive ahí de alquiler",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Columbia · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-6601-e-hearn-rd",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-6601-e-hearn-rd.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 88692,
+      "hashSha256": "afac1dc7e54cff25ae6ae6fbbb902a979af272c322c4994af2c2eb57b0c8faaf",
+      "alt": "Ilustración editorial de una casa baja con piscina y cactus en una zona residencial de Arizona, imagen genérica; no la vivienda de la oferta, imagen generada con IA. Pasos: compras participaciones; se alquila por noches; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "una casa baja con piscina y cactus en una zona residencial de Arizona, imagen genérica; no la vivienda de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "Se alquila por noches",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Scottsdale · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-86-madison-ave",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-86-madison-ave.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 97206,
+      "hashSha256": "afc28055083400900db9ac172425f78fdfa3847820b0154f864b3734e926f1a7",
+      "alt": "Ilustración editorial de una hilera de casas adosadas de ladrillo en un barrio histórico del norte del estado de Nueva York, imagen genérica; no el inmueble de la oferta, imagen generada con IA. Pasos: compras participaciones; se alquila por noches; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "una hilera de casas adosadas de ladrillo en un barrio histórico del norte del estado de Nueva York, imagen genérica; no el inmueble de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "Se alquila por noches",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Albany · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "lofty-9-country-club-ln-n",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-lofty-9-country-club-ln-n.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 68830,
+      "hashSha256": "2975ac9ca7ce5f9173d1124ffa0ddc1a70aa7f364c91878eaac3d6cd0895c1e4",
+      "alt": "Ilustración editorial de una casa grande de piedra entre árboles en el valle del Hudson, imagen genérica; no la vivienda de la oferta, imagen generada con IA. Pasos: compras participaciones; se alquila por noches; vendes a otro inversor. No es una foto del activo real.",
+      "concepto": "una casa grande de piedra entre árboles en el valle del Hudson, imagen genérica; no la vivienda de la oferta",
+      "pasos": [
+        "Compras participaciones",
+        "Se alquila por noches",
+        "Vendes a otro inversor"
+      ],
+      "lugar": "Briarcliff Manor · EE. UU.",
       "origen": "foto-generada",
       "modelo": "RealVisXL V5.0 Lightning (SG161222)",
       "revisadoEl": "2026-12-10"
@@ -682,6 +1042,26 @@
         "Vendes o canjeas un lingote"
       ],
       "lugar": "Johannesburgo · Sudáfrica",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "securitize-buidl",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-securitize-buidl.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 50926,
+      "hashSha256": "3f93a8a205e378616c2a2fb20b15e14ea238642a8c55681705fd0c7282d14b1d",
+      "alt": "Ilustración editorial de la escalinata y las columnas de un edificio público de Washington, imagen genérica de la deuda de EE. UU.; no la sede de la gestora, imagen generada con IA. Pasos: securitize aprueba tu cuenta; blackRock gestiona el fondo; pides el reembolso. No es una foto del activo real.",
+      "concepto": "la escalinata y las columnas de un edificio público de Washington, imagen genérica de la deuda de EE. UU.; no la sede de la gestora",
+      "pasos": [
+        "Securitize aprueba tu cuenta",
+        "BlackRock gestiona el fondo",
+        "Pides el reembolso"
+      ],
+      "lugar": "Estados Unidos",
       "origen": "foto-generada",
       "modelo": "RealVisXL V5.0 Lightning (SG161222)",
       "revisadoEl": "2026-12-10"

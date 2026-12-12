@@ -6,6 +6,52 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 12 de diciembre de 2026 (112) · Claude · Lo que faltaba del documento del 12/12: gráfico del día y entrega 2026-12-12.2 (19 ofertas)
+
+- **Por qué:** Víctor, tras el «ya está publicado» de la entrada 111: «¿estás seguro? … siempre te falta algo … revísalo
+  todo y dime, ya está todo». Al repasar lo publicado contra el documento, tenía razón en dos cosas:
+  1. **El gráfico no tenía el punto del 12/12.** «Foto diaria de la tokenización» (`tokenizacion-diaria.yml`) corre sola
+     de noche (la del 11/12 se guardó a las 23:37 UTC), así que durante el día el gráfico va con la foto de ayer. Se lanzó
+     a mano (14:15 UTC, unos 24 min), y después «Publicar web» en revisión y en producción: `tokenizacion-historico.json`
+     termina ya en el `2026-12-12` (52.001.932.341 USD), comprobado en `rwadar.app` y `rwadar.pages.dev`.
+     **Aprendido: en cada ciclo de la mañana hay que lanzar a mano «Foto diaria de la tokenización» antes de «Publicar
+     web»**; si no, el gráfico sale con el dato de ayer y Víctor lo ve.
+  2. **Faltaban 20 de las 25 ofertas del documento.** Entran 19 con la entrega `2026-12-12.2`.
+- **Entrega `2026-12-12.2` (PR #416; revisión `890e2c89`): 73 ofertas (43/25/5) y 147 plataformas; el radar no cambia.**
+  - 12 de **Lofty** en reventa (participaciones de la LLC de cada inmueble de EE. UU.; sin cifra principal; la ficha dice
+    que Lofty no es un bróker registrado y que el regulador de valores del estado de Washington presentó cargos el
+    13/11/2026).
+  - 5 **Stablebonds de Etherfuse** (CETES, TESOURO, EUROB, GILTS, USTRY): principales, sin cifra principal (el APY va
+    como dato del día en las métricas); sociedad mexicana sin licencia financiera; 23 países excluidos.
+  - **FACTR** (FundBridge y Libeara): en camino, solo acreditados; suscripción sin comprobar.
+  - **BUIDL** (BlackRock, en Securitize): principal, institucional; sin la cifra de patrimonio.
+  - Montada a mano en `rwadar-app/data/verificaciones/2026-12-12.2-v2/` (`ofertas.py` → `altas-revisadas.json` →
+    `altas.py` → `preparar-entrega.mjs` → `comprobar-entrega.mjs`: 20 pruebas, 7 casos de fallo). `editorial.py` apunta
+    las 19 fichas y fotos; `recortar-copias.py` quita nombres, datos personales del ocupante de una vivienda y
+    direcciones de contrato de las copias. Detalle en su `INFORME.md`.
+  - Truco que ahorra tiempo: `comprobar-entrega.mjs --exportar=DIR` deja lo que leería un visitante tras aplicar; con eso
+    se sincroniza en un archivo temporal y se saca **antes de aplicar** la lista de frases sin inglés (256 esta vez), que
+    se traducen por plantilla mientras pasa la CI.
+- **Fuera, dicho a Víctor:** DGLD (su emisor, Gold Token SA, no está en el radar; pide alta de plataforma y radar entero).
+- **Texto viejo que hay que corregir en el próximo ciclo (no es de hoy):** el radar de Etherfuse dice «La web no
+  identifica la sociedad emisora ni su supervisor» y «se dirige a tesorerías corporativas, no a particulares»; su página
+  legal identifica hoy a Etherfuse Mx, S.A. de C.V. y vende a particulares fuera de 23 países.
+- **Avisos:** la cola de la tarde se rehace para meter las ofertas nuevas (18 h: el «token» que es un préstamo; 20 h: las
+  19 ofertas; 22 h: AMINA, NORVAULT, Spiko y el gráfico, agrupados).
+- **Sigue pendiente:** releer antes del 16/12 las fichas que caducan (mTBILL, Brickwise, suizas, APRIME, Nomura, Liqi);
+  `comprobar-entrega.mjs` del próximo ciclo debe llevar `'2026-12-12.2'` en `LOTES`.
+- **Dos tropiezos al sincronizar, ya resueltos (para que no se repitan):**
+  1. `generar.mjs --comprobar` no mira el límite de 32 caracteres de cada paso de la ilustración; solo salta al generar
+     de verdad (`despues-de-aplicar.mjs`). Un paso de 36 caracteres de la casa de Fallwood se acortó en `fichas.json`.
+  2. `probar-fichas.cjs` pide que al menos la mitad de las fichas con «Qué se adquiere:» lo saquen en su fila. Las 19
+     nuevas llevan una frase detrás (Lofty, Etherfuse) y se quedaban en el párrafo. No se tocó la prueba: `separarAdquiere`
+     de `rwadar-fichas.js` ahora también separa la frase cuando le sigue más texto (la fila se lleva la frase; el párrafo,
+     lo de antes y lo de después). Ninguna ficha anterior cambia. La app y las tarjetas de la web siguen enseñando la
+     descripción entera en esas 17 (se lee bien, pero repite la frase): en la próxima entrega, escribir las descripciones
+     acabando en «Qué se adquiere: <característica>» o llevar el mismo arreglo a `Ofertas.js` y a `rwadar-20260820.js`.
+- **Inglés:** +316 frases en `rwadar-fichas-en.json` (3.605); 222 de 222 páginas en inglés, 0 frases sin traducir.
+- **Pruebas:** `npm test` completo en verde tras el arreglo (451 verificaciones de páginas y RSS).
+
 ## 12 de diciembre de 2026 (111) · Claude · Ciclo del 12/12 «todo de una»: noticias (24), catálogo 2026-12-12 y avisos
 
 - **Orden de Víctor (12/12):** «Actualiza la web y la app de RWAdar» con el documento del día. Después: «cuando te digo
