@@ -1,0 +1,95 @@
+{
+ "fecha": "2026-12-12",
+ "nota": "Barrido de la tarde del 12/12/2026 (sábado), para publicar hoy lo que su fuente feche hoy. Resultado: ninguna noticia del sector fechada el 12/12 en estas fuentes (la más reciente de PR Newswire sobre tokenización es del 11/12, ya publicada; la última de la ESMA es del 11/12). No se añade nada a la edición ni se encola ningún aviso de noticias: los avisos de hoy son de lo que RWAdar ha publicado hoy.",
+ "fuentes": [
+  {
+   "id": "cnmv",
+   "url": "https://www.cnmv.es/portal/Notas-Prensa/Notas-Prensa",
+   "http": 403,
+   "horaUtc": "2026-12-12T13:33:41Z",
+   "sha256": "a81f0f1b0f77c0d1154b6afd737f0ec7d9c708b3176f8273d354d7188bb62e00"
+  },
+  {
+   "id": "esma",
+   "url": "https://www.esma.europa.eu/press-news/esma-news",
+   "http": 200,
+   "horaUtc": "2026-12-12T13:33:25Z",
+   "sha256": "6327241166055229d3b143d4be0af6c33438e56f53b2be37e80469a0de0f8060"
+  },
+  {
+   "id": "hkgov",
+   "url": "https://www.info.gov.hk/gia/general/today.htm",
+   "http": 200,
+   "horaUtc": "2026-12-12T13:33:57Z",
+   "sha256": "30c6806308a90c9602e795ed3f41a50d18b0f6107752c6d31d5f22eb0d83cfc5"
+  },
+  {
+   "id": "hkma",
+   "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/",
+   "http": 200,
+   "horaUtc": "2026-12-12T13:33:31Z",
+   "sha256": "9f9551e1f6ccb5034ba409cddbe499cb767a94f3e52cc993cd71f320e0d62d00"
+  },
+  {
+   "id": "mas",
+   "url": "https://www.mas.gov.sg/news",
+   "http": 200,
+   "horaUtc": "2026-12-12T13:33:35Z",
+   "sha256": "71067325aa2f6a9c19365ae70724fee315cd8e3feb4267e14f87adb71a8a486c"
+  },
+  {
+   "id": "prn-rwa",
+   "url": "https://www.prnewswire.com/search/news/?keyword=real-world%20assets&page=1&pagesize=25",
+   "http": 200,
+   "horaUtc": "2026-12-12T13:33:19Z",
+   "sha256": "fd43d94f1577210cee0cfcb184b323416b13ec6a9aed9a4a9133d25ca2b9713b"
+  },
+  {
+   "id": "prn-tokenization",
+   "url": "https://www.prnewswire.com/search/news/?keyword=tokenization&page=1&pagesize=25",
+   "http": 200,
+   "horaUtc": "2026-12-12T13:33:14Z",
+   "sha256": "908b3b37c8a42ff3146028e9b883e550f6f82c1f49cbd59082e18fd355c3fd5e"
+  },
+  {
+   "id": "prn-tokenized",
+   "url": "https://www.prnewswire.com/search/news/?keyword=tokenized&page=1&pagesize=25",
+   "http": 200,
+   "horaUtc": "2026-12-12T13:33:10Z",
+   "sha256": "b01d0dd0a53a893e808de280a7baafbf41d3ca260882e4c946b255578f0f160f"
+  },
+  {
+   "id": "sfc",
+   "url": "https://www.sfc.hk/en/News-and-announcements/News/All-news",
+   "http": 200,
+   "horaUtc": "2026-12-12T13:33:49Z",
+   "sha256": "b3db227149b65b2627a722dd0392835bf5cbfd7a645762cc0bfab646f8934425"
+  },
+  {
+   "id": "zawya",
+   "url": "https://www.zawya.com/en/press-release",
+   "http": 200,
+   "horaUtc": "2026-12-12T13:34:03Z",
+   "sha256": "f908cd3546de897b1b33b1102adb3c6aec738c0a9e517af9f4a06a50dff55d35"
+  },
+  {
+   "id": "globenewswire-rss-tokenization",
+   "url": "https://www.globenewswire.com/RssFeed/keyword/tokenization",
+   "http": 403,
+   "nota": "curl, agente por defecto; no se elude"
+  },
+  {
+   "id": "businesswire",
+   "url": "https://www.businesswire.com/portal/site/home/news/subject/?vnsId=31350",
+   "http": 403,
+   "nota": "curl, agente por defecto; no se elude"
+  },
+  {
+   "id": "prnewswire-rss-finanzas",
+   "url": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
+   "http": 200,
+   "nota": "20 comunicados; ninguno del 12/12 sobre tokenización"
+  }
+ ],
+ "nuevas": []
+}

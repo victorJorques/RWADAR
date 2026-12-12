@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-11";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-12";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -774,39 +774,6 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
-  "norvault-bacon-series-001": {
-    "verificadaEl": "2026-12-09",
-    "anadidaEl": "2026-12-09",
-    "supervisada": {
-      "cumple": false,
-      "motivo": "El emisor no dice tener licencia y ni la BaFin ni la FMA han aprobado las notas; el distribuidor actúa bajo BMCP GmbH, inscrita en la BaFin. No está inscrita en la CNMV.",
-      "fuente": {
-        "titulo": "NORVAULT AG · comunicado del 20/11/2026",
-        "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en"
-      },
-      "consultadaEl": "2026-12-09"
-    },
-    "documentoEspana": {
-      "cumple": false,
-      "motivo": "No hay folleto aprobado; el emisor anuncia un KID en alemán que no hemos podido leer, y no hay documento en castellano.",
-      "fuente": {
-        "titulo": "NORVAULT AG · comunicado del 20/11/2026",
-        "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en"
-      },
-      "consultadaEl": "2026-12-09"
-    },
-    "minimoCorto": "Sin publicar (nota a 73,50 €)",
-    "salidaCorta": "Sin mercado ni vencimiento fijo",
-    "puntos": [
-      {
-        "texto": "Distribuye BMCP, inscrita en la BaFin",
-        "fuente": {
-          "titulo": "BaFin · BMCP GmbH",
-          "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=155626"
-        }
-      }
-    ]
-  },
   "osl-taikang-kaitai-usd-mmf": {
     "verificadaEl": "2026-11-27",
     "anadidaEl": "2026-11-27",
@@ -1053,7 +1020,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-dolar": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-12",
     "anadidaEl": "2026-11-02",
     "supervisada": {
       "cumple": true,
@@ -1062,7 +1029,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1071,7 +1038,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario",
@@ -1093,7 +1060,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-euro": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-12",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": true,
@@ -1102,7 +1069,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1111,7 +1078,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario",
@@ -1133,7 +1100,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-libra": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-12",
     "anadidaEl": "2026-12-01",
     "supervisada": {
       "cumple": true,
@@ -1142,7 +1109,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1151,7 +1118,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "minimoCorto": "1 GBP",
     "salidaCorta": "Reembolso diario",
@@ -1173,7 +1140,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-dolar": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-12",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": true,
@@ -1182,7 +1149,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1191,7 +1158,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario, con límites",
@@ -1206,7 +1173,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-euro": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-12",
     "anadidaEl": "2026-11-03",
     "supervisada": {
       "cumple": true,
@@ -1215,7 +1182,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1224,7 +1191,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos uno a uno)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario, con límites",
@@ -1239,7 +1206,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-franco-suizo": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-12",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": true,
@@ -1248,7 +1215,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1257,7 +1224,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "minimoCorto": "1 CHF",
     "salidaCorta": "Reembolso diario, con límites",
@@ -1272,7 +1239,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-libra": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-12",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": true,
@@ -1281,7 +1248,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1290,7 +1257,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-12"
     },
     "minimoCorto": "1 GBP",
     "salidaCorta": "Reembolso diario, con límites",

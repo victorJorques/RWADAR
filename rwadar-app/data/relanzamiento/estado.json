@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Noticias del 12/12/2026: edición de 24 con cinco nuevas del documento",
+  "nota": "Catálogo 2026-12-12 (147 plataformas, 54 ofertas) y noticias del 12/12",
   "revisionAprobada": {
-    "commit": "0336aa175877d803d47ed7a37b9473c436fbad69",
-    "contenidoSha256": "sha256:6458ecec051b42dfcddc34481b7e0330f65e8442910373a8e292db4d7156934d",
+    "commit": "09f27cbc516417d9ced6cb93ece5733f10dc0a6e",
+    "contenidoSha256": "sha256:cd3207469977199fc5aed76abc1f189a6c32aa8384708869f0d57c0ca7b5f1f1",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

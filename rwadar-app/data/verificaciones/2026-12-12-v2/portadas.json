@@ -82,11 +82,11 @@
    "empresa": "BlockInvest",
    "maestro": "blockinvest.webp",
    "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
-   "descripcionVisual": "Fachada de un palacio de oficinas histórico de piedra en una calle de Milán, al amanecer, por la tecnológica italiana de valores digitales; no es su sede.",
+   "descripcionVisual": "Pisos altos de un palacio de oficinas histórico de piedra en Milán, al amanecer, por la tecnológica italiana de valores digitales; no es su sede.",
    "paginaReferencia": "https://blockinvest.it/",
    "foto": {
-    "semilla": 1708,
-    "prompt": "historic stone office palazzo facade on an empty street in Milan Italy at sunrise, tall arched windows, tram tracks on cobblestones, no signs, no lettering, no people"
+    "semilla": 1718,
+    "prompt": "upper floors of a historic stone office palazzo in Milan Italy at sunrise, seen from the street looking up, tall arched windows with shutters, carved stone cornices, clear sky, no signs, no plaques, no lettering, no people"
    }
   },
   {

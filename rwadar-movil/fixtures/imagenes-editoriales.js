@@ -39,7 +39,6 @@ const FUENTES_POR_FICHA = Object.freeze({
   'oferta-local-de-estanco-klagenfurt.webp': require('../assets/ofertas-editoriales/oferta-local-de-estanco-klagenfurt.webp'),
   'oferta-mtbill.webp': require('../assets/ofertas-editoriales/oferta-mtbill.webp'),
   'oferta-nomura-landport-tokai-obu-yokohama-sugita.webp': require('../assets/ofertas-editoriales/oferta-nomura-landport-tokai-obu-yokohama-sugita.webp'),
-  'oferta-norvault-bacon-series-001.webp': require('../assets/ofertas-editoriales/oferta-norvault-bacon-series-001.webp'),
   'oferta-osl-taikang-kaitai-usd-mmf.webp': require('../assets/ofertas-editoriales/oferta-osl-taikang-kaitai-usd-mmf.webp'),
   'oferta-prosegur-digital-gold.webp': require('../assets/ofertas-editoriales/oferta-prosegur-digital-gold.webp'),
   'oferta-raiz-milaires-devoto.webp': require('../assets/ofertas-editoriales/oferta-raiz-milaires-devoto.webp'),
