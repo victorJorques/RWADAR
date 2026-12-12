@@ -1,0 +1,198 @@
+{
+ "fecha": "2026-12-12",
+ "nota": "Edición de la mañana del 12/12/2026 (sábado): las cinco noticias del documento que faltaban por publicar y que se pudieron leer hoy en su fuente, con el lector del proyecto (petición normal). Ninguna fuente fecha una noticia el 12/12 a la hora del barrido; en «Hoy» van las tres del 11/12. Las copias no van a Git (llevan nombres de personas); aquí quedan la hora, el HTTP, el SHA-256 de la lectura y los literales comprobados por programa (se omite uno que lleva el nombre de una persona).",
+ "noticias": [
+  {
+   "id": "fed-gobernador-tokens-exigen-confianza",
+   "fuente": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:34:08Z",
+   "sha256Lectura": "d23ebbfcb04a642844da54d758854bdab9177ecf77cff8fcd4676631ffa84417",
+   "literales": [
+    "DECEMBER 11, 2026",
+    "said Friday that tokenized assets and the integration of crypto into traditional financial markets ultimately require trust",
+    "people need to trust the laws backing tokenized assets and their transfer, as well as the technology protecting them from hacks"
+   ]
+  },
+  {
+   "id": "hong-kong-ley-ventajas-fiscales-fondos-familias",
+   "fuente": "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:39:32Z",
+   "sha256Lectura": "8f387f57c8ccb9814f0b3dc3bfe703400143a03985173d096389ef0a8c53f28f",
+   "literales": [
+    "by the Legislative Council today (December 9)",
+    "The relevant measures will take effect from the year of assessment 2025/26.",
+    "enhances the preferential tax regimes for privately offered funds, family-owned investment holding vehicles (FIHVs) managed by eligible single family offices (SFOs) and carried interest",
+    "(i) expanding the definition of \"fund\"; (ii) expanding the scope of qualifying investments",
+    "the Inland Revenue Department will issue administrative guidance in due course",
+    "Ends/Wednesday, December 9, 2026"
+   ]
+  },
+  {
+   "id": "binance-3era-memorando-tokenizacion-abu-dabi",
+   "fuente": "https://www.zawya.com/en/press-release/companies-news/binance-and-3era-sign-mou-to-explore-investor-led-tokenization-starting-in-abu-dhabi-and-central-asia-2897371",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:34:19Z",
+   "sha256Lectura": "da6efaeafeb1a02a8393bd886918ae3fb8fe33ca2db570a5029fd901b43ff15c",
+   "literales": [
+    "Published 9 December 2026",
+    "today announced the signing of a Memorandum of Understanding (MoU) to establish a strategic partnership focused on investor-led tokenization of real-world assets",
+    "intend to explore potential collaboration opportunities, initially focusing on ADGM and selected Central Asian markets, subject to each party holding the relevant regulatory permissions",
+    "Binance will share insight into which asset types its investor base wants to own",
+    "will explore opportunities to make tokenized assets available to eligible investors, with each party acting strictly within its own licenses and permitted client categories",
+    "3ERA brings Financial Services Regulatory Authority (FSRA) regulated  financial services in ADGM"
+   ]
+  },
+  {
+   "id": "cdp-bono-verde-digital-100-millones-pontes",
+   "fuente": "https://blockinvest.it/cdp-digital-bond-2026-green-digital-bond-blockinvest-pontes/",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:40:50Z",
+   "sha256Lectura": "3ba7e1a7f9b014ab22b2646374cae167303f7a98ad9634e027bb06a2b834fdea",
+   "literales": [
+    "Milan, 10 December 2026",
+    "a €100 million, three-year bond with a fixed annual coupon, issued by Cassa Depositi e Prestiti (CDP) via the BlockInvest platform",
+    "On 9 December the bond was issued and subscribed by Intesa Sanpaolo, Banca Monte dei Paschi di Siena and BPER Banca.",
+    "settled delivery versus payment (DvP) in central bank money through Pontes",
+    "Each transfer settled on the same day (T+0)",
+    "it was issued directly as a token on Polygon PoS",
+    "The bond has been admitted on the newly developed Euronext Digital Register (EDR)."
+   ]
+  },
+  {
+   "id": "adx-abu-dabi-negociacion-continua-2027",
+   "fuente": "https://www.wam.ae/en/article/c3kz7jj-adx-advances-digital-asset-strategy-eyes",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:35:34Z",
+   "sha256Lectura": "77611033748569e43755ba51a386825025b458082567e182221ab4f6218f0606",
+   "literales": [
+    "ABU DHABI, 4th December, 2026 (WAM)",
+    "outlining plans to introduce round-the-clock trading in phases starting in 2027",
+    "ADX has successfully completed internal testing of tokenised bonds, tokenised private equity and a US dollar deposit token",
+    "ADX will work with regulators and market participants to introduce round-the-clock trading gradually throughout 2027, starting with selected securities",
+    "ADX is working with DFNS to develop secure custody infrastructure for tokenised assets within the UAE"
+   ]
+  }
+ ],
+ "releidasHoy": [
+  {
+   "id": "nyse-clear-street-ats-acciones-tokenizadas",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:43:16Z",
+   "sha256Lectura": "21d32ab8bafeffb33ffc9c79a79dc2d0d585848b8cc1718295902c4de7c4a371",
+   "literalesDeAyer": 7
+  },
+  {
+   "id": "fairmint-canton-certificado-acciones-monedero",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:43:22Z",
+   "sha256Lectura": "fdaa3496f9be6ea193cb1961508471a3131c60c3856d0d14009f171d09b5fce0",
+   "literalesDeAyer": 7
+  },
+  {
+   "id": "bce-appia-fin-primer-plazo-experimentos",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:43:27Z",
+   "sha256Lectura": "11b3652bdba87e571a73268b89a30b217f561e06dd77f645d115ae57beb959d5",
+   "literalesDeAyer": 5
+  },
+  {
+   "id": "finvolution-cleanverse-credito-tokenizado",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:43:31Z",
+   "sha256Lectura": "6da0fb8217da27990dd11ad9c9de0ea8a2e5d093c29bf9c98d68667a48358d28",
+   "literalesDeAyer": 6
+  },
+  {
+   "id": "cvm-brasil-tercer-encuentro-tokenizacion",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:43:38Z",
+   "sha256Lectura": "dcf7f07a2410f4fafb005ec72713ed4df7f48c9c667d484b6d85f66c660c605d",
+   "literalesDeAyer": 5
+  },
+  {
+   "id": "figure-provenance-plan-poscuantico",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:43:43Z",
+   "sha256Lectura": "6182a2bc53847d6dbb29035538a4db9ada52e7078b8e265425c744f5d5901976",
+   "literalesDeAyer": 9
+  },
+  {
+   "id": "openworld-beyondai-financiacion-propiedad-intelectual",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:43:48Z",
+   "sha256Lectura": "6ad775e4b45047fb57ab85b41eaf6015e1169ded900d91d3bf4d644538e1eff4",
+   "literalesDeAyer": 6
+  },
+  {
+   "id": "htx-acciones-tokenizadas-volumen-22-dias",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:43:52Z",
+   "sha256Lectura": "3d0b6e26b642691cb6d019f228928522517744cb53c599c8a32277038034dd05",
+   "literalesDeAyer": 5
+  },
+  {
+   "id": "broadridge-tokeniza-sus-propias-acciones",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:43:57Z",
+   "sha256Lectura": "06084a2674cae817456256136f27e779d3073a6bcd4e2eb658f30a68494fcd2d",
+   "literalesDeAyer": 6
+  },
+  {
+   "id": "fitch-bce-garantias-bonos-tokenizados",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:44:06Z",
+   "sha256Lectura": "e491c04c1e9b62568ae4643d0f9c9098c27b1ee2a6aee0dc17e6d7b209830e4f",
+   "literalesDeAyer": 6
+  },
+  {
+   "id": "openzeppelin-bitmine-codigo-abierto-depositos-token",
+   "http": 200,
+   "horaUtc": "2026-12-12T12:44:11Z",
+   "sha256Lectura": "609f840fba8aa6410b57de17f0a842d922e0673d50c024abb15bc7b64e9f543a",
+   "literalesDeAyer": 5
+  }
+ ],
+ "pasanAImportante": [],
+ "salen": [
+  "allfunds-harmonia-29-fondos-22-gestoras",
+  "bolsa-nairobi-circle-usdc-arc-memorando",
+  "ledger-broadridge-avisos-accionista-monedero",
+  "eba-tendencias-innovacion-2026-tokenizacion",
+  "eba-informe-monedas-estables-concentracion"
+ ],
+ "delDocumentoFuera": [
+  {
+   "ref": "N09",
+   "hecho": "Hausera comunica 84,8 millones de euros movilizados en 2026",
+   "motivo": "La fuente del documento (Europa Press) responde 403 al lector; hausera.io no publica hoy esa cifra y no se encontró otra fuente primaria."
+  },
+  {
+   "ref": "N22",
+   "hecho": "Nigeria incorpora a Luno a su registro de operadores",
+   "motivo": "El registro de la SEC de Nigeria responde 200 y lista «Luno Fintech Nigerai Limited — Digital Assets Exchange», pero no da fecha de inscripción: no se puede fechar la noticia."
+  },
+  {
+   "ref": "N20",
+   "hecho": "Ondo presenta acceso primario mediante Ondo Prime",
+   "motivo": "La página de Ondo responde «not accessible in your jurisdiction» (bloqueo por país); además, por fecha (02/12) no entra en las 24."
+  },
+  {
+   "ref": "A-N11",
+   "hecho": "Mitsui prepara su primer bono corporativo digital para particulares",
+   "motivo": "Fechada el 19/11: no entra en las 24 más nuevas. El bono ya está en el catálogo como oferta «en camino»."
+  },
+  {
+   "ref": "N10, N12, N14–N18, A-N02, A-N03, A-N05, A-N07–A-N10, X-N01, N02, N03, N05, N11",
+   "hecho": "Resto de noticias del documento",
+   "motivo": "Ya publicadas otro día; las que siguen entre las 24 más nuevas se conservan en la edición y se releyeron hoy."
+  }
+ ],
+ "descartadasHoy": [
+  {
+   "hecho": "Hong Kong, 12/12: declaraciones sobre el mercado del oro (sistema de compensación en 2027)",
+   "motivo": "No trata de tokenización."
+  }
+ ]
+}

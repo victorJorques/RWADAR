@@ -1,8 +1,31 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-11",
+  "actualizadoEl": "2026-12-12",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
+    {
+      "id": "fed-gobernador-tokens-exigen-confianza",
+      "fecha": "2026-12-11",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Un gobernador de la Fed: ningún token te ahorra la confianza",
+      "resumen": "Según The Block, un gobernador de la Reserva Federal dijo el 11/12, en una entrevista en un foro del Atlantic Council, que los activos tokenizados y la entrada de las cripto en los mercados de siempre acaban exigiendo confianza: en las leyes que respaldan el token y en la tecnología que lo protege de ataques.",
+      "porQueImporta": "Es la opinión de un gobernador en una entrevista: no es una decisión de la Fed ni una norma. La cuenta un medio y RWAdar no ha visto la entrevista. Recuerda que detrás de un token sigue habiendo leyes, reglas y alguien que responde.",
+      "en": {
+        "titulo": "Fed governor: no token spares you the need for trust",
+        "resumen": "According to The Block, a US Federal Reserve governor said on 11/12, in an interview at an Atlantic Council forum, that tokenized assets and the integration of crypto into traditional markets ultimately require trust: in the laws backing the token and in the technology protecting it from hacks.",
+        "porQueImporta": "It is one governor’s view in an interview: not a Fed decision or a rule. A news outlet reports it and RWAdar has not seen the interview. A reminder that behind a token there are still laws, rules and someone accountable.",
+        "tituloInformativo": "The Block: a Federal Reserve governor says on 11/12 that tokenized assets ultimately require trust"
+      },
+      "fuente": {
+        "nombre": "The Block, información sobre una entrevista en el Atlantic Council (11/12/2026)",
+        "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-12",
+      "tituloInformativo": "The Block: un gobernador de la Reserva Federal dice el 11/12 que los activos tokenizados acaban exigiendo confianza"
+    },
     {
       "id": "nyse-clear-street-ats-acciones-tokenizadas",
       "fecha": "2026-12-11",
@@ -23,7 +46,7 @@
         "url": "https://www.prnewswire.com/news-releases/nyse-selects-clear-street-as-clearing-broker-for-ats-nyse-content-update-302964579.html",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-11",
+      "consultadaEl": "2026-12-12",
       "tituloInformativo": "La NYSE informa el 11/12 de que elige a Clear Street como bróker de compensación de su sistema alternativo de negociación (ATS)"
     },
     {
@@ -46,20 +69,20 @@
         "url": "https://rss.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-11",
+      "consultadaEl": "2026-12-12",
       "tituloInformativo": "Fairmint anuncia el 11/12 que los Super Validators de Canton Network aprobaron el 08/12 su estándar CIP-0133 para activos financieros"
     },
     {
       "id": "bce-appia-fin-primer-plazo-experimentos",
       "fecha": "2026-12-11",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "regulacion",
       "ambito": "UE",
-      "titulo": "Hoy cierra el primer plazo del BCE para ensayar con tokens",
+      "titulo": "Cerró el primer plazo del BCE para ensayar con tokens",
       "resumen": "El 11/12 a las 12:00 terminó el primer plazo para pedir sitio en los primeros experimentos de Appia, la iniciativa del Eurosistema para diseñar un ecosistema financiero europeo en token. La invitación es del 20/11 y tiene tres frentes: depósitos en token y pagos, valores en token y gobierno de la red.",
       "porQueImporta": "No es un anuncio nuevo: es el fin de un plazo fijado el 20/11. Solo pueden presentarse grupos de entidades, no una empresa sola ni un particular. Las solicitudes que lleguen después se estudiarán según vayan entrando.",
       "en": {
-        "titulo": "First deadline closes today for the ECB’s token experiments",
+        "titulo": "First deadline has closed for the ECB’s token experiments",
         "resumen": "At 12:00 CET on 11/12 the first deadline closed to apply for the first experimentation exercises of Appia, the Eurosystem initiative to design a European tokenised financial ecosystem. The invitation dates from 20/11 and has three streams: tokenised deposits and payments, tokenised securities and network governance.",
         "porQueImporta": "This is not a new announcement: it is the end of a deadline set on 20/11. Only groups of independent entities can apply, not a single firm or an individual. Later applications will be assessed on a rolling basis.",
         "tituloInformativo": "The first application deadline for the Eurosystem’s Appia experimentation exercises ends at 12:00 CET on 11/12 (announced 20/11)"
@@ -69,7 +92,7 @@
         "url": "https://www.ecb.europa.eu/press/intro/news/html/ecb.mipnews261120.en.html",
         "tipo": "organismo"
       },
-      "consultadaEl": "2026-12-11",
+      "consultadaEl": "2026-12-12",
       "tituloInformativo": "El 11/12 a las 12:00 termina el primer plazo de solicitudes para los experimentos de Appia, del Eurosistema (anuncio del 20/11)"
     },
     {
@@ -230,7 +253,7 @@
         "url": "https://www.prnewswire.com/apac/news-releases/finvolution-collaborates-with-cleanverse-and-finloop-to-explore-rwa-tokenization-302963006.html",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-11",
+      "consultadaEl": "2026-12-12",
       "tituloInformativo": "FinVolution informa el 10/12 de un memorando con Cleanverse, con la participación de Finloop, para explorar la tokenización de crédito"
     },
     {
@@ -253,7 +276,7 @@
         "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-promove-3o-encontro-com-o-mercado-do-gt-de-tokenizacao",
         "tipo": "regulador"
       },
-      "consultadaEl": "2026-12-11",
+      "consultadaEl": "2026-12-12",
       "tituloInformativo": "La CVM de Brasil anuncia el 09/12 el tercer encuentro con el mercado de su grupo de trabajo de tokenización, el 16/12 en São Paulo"
     },
     {
@@ -276,7 +299,7 @@
         "url": "https://rss.globenewswire.com/news-release/2026/12/09/3418779/0/en/figure-provenance-blockchain-publish-post-quantum-migration-plan.html",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-11",
+      "consultadaEl": "2026-12-12",
       "tituloInformativo": "Figure publica el 09/12, con Provenance Blockchain, un plan de migración a criptografía poscuántica en tres fases"
     },
     {
@@ -299,7 +322,7 @@
         "url": "https://rss.globenewswire.com/news-release/2026/12/09/3418145/0/en/openworld-nasdaq-opnw-and-beyondai-sign-binding-term-sheet-for-ip-secured-tokenized-financing-in-partnership-with-townsquare-to-accelerate-global-deployment-of-ai-enabled-autonomou.html",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-11",
+      "consultadaEl": "2026-12-12",
       "tituloInformativo": "OpenWorld y BeyondAI anuncian el 09/12 un acuerdo vinculante para una financiación tokenizada avalada por propiedad intelectual"
     },
     {
@@ -322,8 +345,77 @@
         "url": "https://www.prnewswire.com/news-releases/htx-releases-november-performance-report-new-users-rise-over-30-mom-as-tokenized-stocks-spot-trading-volume-tops-600-million-usdt-in-22-days-302962135.html",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-11",
+      "consultadaEl": "2026-12-12",
       "tituloInformativo": "HTX informa el 09/12 de 609 millones de USDT de volumen acumulado en su sección de acciones tokenizadas en sus primeros 22 días"
+    },
+    {
+      "id": "hong-kong-ley-ventajas-fiscales-fondos-familias",
+      "fecha": "2026-12-09",
+      "seccion": "importante",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Hong Kong amplía las ventajas fiscales de fondos y familias",
+      "resumen": "El Consejo Legislativo de Hong Kong aprobó el 09/12 la ley que mejora el trato fiscal de los fondos privados, de los vehículos de inversión de las familias y de la retribución de los gestores. Amplía qué se considera fondo y en qué inversiones se aplica, y vale desde el ejercicio fiscal 2025/26.",
+      "porQueImporta": "Hong Kong compite por atraer gestoras y patrimonios familiares, y ya negocia fondos en token. El comunicado del Gobierno no enumera las inversiones nuevas que entran: Hacienda publicará una guía con los detalles.",
+      "en": {
+        "titulo": "Hong Kong widens tax breaks for funds and family vehicles",
+        "resumen": "Hong Kong’s Legislative Council passed on 09/12 the law that enhances the preferential tax regimes for privately offered funds, family-owned investment holding vehicles and carried interest. It expands the definition of a fund and the scope of qualifying investments, effective from the year of assessment 2025/26.",
+        "porQueImporta": "Hong Kong is competing to attract asset managers and family wealth, and already trades tokenised funds. The Government’s statement does not list the newly qualifying investments: the tax department will issue guidance with the details.",
+        "tituloInformativo": "Hong Kong’s Legislative Council passes on 09/12 the bill enhancing the tax regimes for funds, family vehicles and carried interest"
+      },
+      "fuente": {
+        "nombre": "Gobierno de Hong Kong, comunicado (09/12/2026)",
+        "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-12",
+      "tituloInformativo": "El Consejo Legislativo de Hong Kong aprueba el 09/12 la ley que mejora el régimen fiscal de fondos, vehículos familiares y gestores"
+    },
+    {
+      "id": "binance-3era-memorando-tokenizacion-abu-dabi",
+      "fecha": "2026-12-09",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Binance y 3ERA estudian tokenizar lo que pida el inversor",
+      "resumen": "Binance y 3ERA, una empresa de servicios financieros regulada en el centro financiero de Abu Dabi (ADGM), anunciaron el 09/12 un memorando para estudiar juntas la tokenización de activos reales partiendo de lo que quieren los inversores. Empezarán por ADGM y algunos mercados de Asia Central.",
+      "porQueImporta": "Es un memorando para explorar: no hay ningún activo ni mercado en marcha. Todo depende de los permisos de cada regulador y, si llega, sería para los inversores que admita la licencia de cada una.",
+      "en": {
+        "titulo": "Binance and 3ERA explore tokenising what investors ask for",
+        "resumen": "Binance and 3ERA, a financial services firm regulated in Abu Dhabi’s financial centre (ADGM), announced on 09/12 a memorandum of understanding to explore investor-led tokenization of real-world assets, starting from what investors want to own. They will focus first on ADGM and selected Central Asian markets.",
+        "porQueImporta": "It is a memorandum to explore: no asset or market is live. Everything is subject to each regulator’s permissions and, if it happens, would be for the investors each party’s licence allows.",
+        "tituloInformativo": "Binance and 3ERA announce on 09/12 a memorandum to explore investor-led tokenization, starting in ADGM and Central Asia"
+      },
+      "fuente": {
+        "nombre": "Binance y 3ERA, nota de prensa reproducida por Zawya (09/12/2026)",
+        "url": "https://www.zawya.com/en/press-release/companies-news/binance-and-3era-sign-mou-to-explore-investor-led-tokenization-starting-in-abu-dhabi-and-central-asia-2897371",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-12",
+      "tituloInformativo": "Binance y 3ERA anuncian el 09/12 un memorando para estudiar la tokenización de activos reales, empezando por ADGM y Asia Central"
+    },
+    {
+      "id": "cdp-bono-verde-digital-100-millones-pontes",
+      "fecha": "2026-12-09",
+      "seccion": "importante",
+      "categoria": "mercado",
+      "ambito": "UE",
+      "titulo": "100 millones en un bono verde que ya nace como token",
+      "resumen": "Cassa Depositi e Prestiti (CDP), entidad pública italiana, emitió el 09/12 un bono verde digital de 100 millones de euros a tres años y con cupón fijo, según BlockInvest, cuya plataforma se usó. Lo suscribieron tres bancos y cada traspaso se liquidó el mismo día en dinero del banco central con Pontes, del Eurosistema.",
+      "porQueImporta": "El bono se emitió como token en Polygon y queda anotado en el nuevo registro digital de Euronext en Milán. Lo compraron bancos: no es una emisión abierta al pequeño ahorrador. La página de CDP pide un CAPTCHA y RWAdar no la ha leído.",
+      "en": {
+        "titulo": "A €100 million green bond that is born as a token",
+        "resumen": "Cassa Depositi e Prestiti (CDP), the Italian public institution, issued on 09/12 a €100 million, three-year digital green bond with a fixed coupon, according to BlockInvest, whose platform was used. Three banks subscribed it and every transfer settled the same day in central bank money through the Eurosystem’s Pontes.",
+        "porQueImporta": "The bond was issued as a token on Polygon and is admitted on Euronext’s new digital register in Milan. Banks bought it: it is not an issue open to small savers. CDP’s page asks for a CAPTCHA and RWAdar has not read it.",
+        "tituloInformativo": "BlockInvest announces the completion of CDP’s €100 million Digital Green Bond, issued on 09/12 and settled through Pontes"
+      },
+      "fuente": {
+        "nombre": "BlockInvest, nota de prensa (10/12/2026)",
+        "url": "https://blockinvest.it/cdp-digital-bond-2026-green-digital-bond-blockinvest-pontes/",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-12",
+      "tituloInformativo": "BlockInvest anuncia que CDP ha completado su bono verde digital de 100 millones de euros, emitido el 09/12 y liquidado con Pontes"
     },
     {
       "id": "broadridge-tokeniza-sus-propias-acciones",
@@ -345,7 +437,7 @@
         "url": "https://www.prnewswire.com/news-releases/broadridge-becomes-first-sp-500-company-to-tokenize-its-shares-302960685.html",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-11",
+      "consultadaEl": "2026-12-12",
       "tituloInformativo": "Broadridge anuncia el 08/12 que ha tokenizado sus propias acciones ordinarias en un programa piloto para empleados elegibles"
     },
     {
@@ -391,7 +483,7 @@
         "url": "https://www.fitchratings.com/research/banks/ecb-collateral-decision-increases-tokenised-bond-appeal-for-banks-08-12-2026",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-11",
+      "consultadaEl": "2026-12-12",
       "tituloInformativo": "Fitch Ratings analiza el 08/12 la decisión del BCE de admitir como garantía valores emitidos en plataformas del régimen piloto DLT"
     },
     {
@@ -437,123 +529,31 @@
         "url": "https://www.prnewswire.com/news-releases/openzeppelin-now-a-part-of-sp-global-and-bitmine-to-launch-open-source-solutions-for-tokenized-deposits-and-funds-on-ethereum-302958478.html",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-11",
+      "consultadaEl": "2026-12-12",
       "tituloInformativo": "OpenZeppelin, parte de S&P Global, anuncia el 07/12 una alianza con Bitmine para soluciones de código abierto en Ethereum"
     },
     {
-      "id": "allfunds-harmonia-29-fondos-22-gestoras",
+      "id": "adx-abu-dabi-negociacion-continua-2027",
       "fecha": "2026-12-04",
       "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "Allfunds admite 29 fondos en token de 22 gestoras",
-      "resumen": "Allfunds Blockchain anunció el 04/12 la admisión de 29 fondos de 22 gestoras en Project Harmonia, su iniciativa con Solana Foundation para unir la distribución tradicional de fondos con los mercados en cadena. Entre ellas, Fidelity International, Franklin Templeton, Schroders y WisdomTree. Hubo más de 150 candidaturas.",
-      "porQueImporta": "Admitir no es lanzar: el proyecto avanza hacia la distribución institucional y Allfunds avisa de que la admisión no es un aval ni una recomendación. Es un canal para entidades, no para particulares.",
+      "titulo": "La bolsa de Abu Dabi prepara un mercado que no cierra",
+      "resumen": "El grupo de la bolsa de Abu Dabi (ADX) anunció el 04/12 que prevé introducir por fases, a lo largo de 2027, la negociación a todas horas, empezando por unos valores escogidos. Dice haber completado pruebas internas con bonos en token, capital privado en token y un token de depósito en dólares.",
+      "porQueImporta": "Son planes y pruebas internas, no un mercado ya abierto: ADX lo hará con los reguladores y los participantes del mercado. Su depositario prepara con DFNS la custodia de activos en token dentro de Emiratos.",
       "en": {
-        "titulo": "Allfunds admits 29 tokenised funds from 22 asset managers",
-        "resumen": "Allfunds Blockchain announced on 04/12 the admission of 29 funds from 22 asset managers to Project Harmonia, its initiative with Solana Foundation to link traditional fund distribution with on-chain markets. They include Fidelity International, Franklin Templeton, Schroders and WisdomTree. It drew over 150 responses.",
-        "porQueImporta": "Admission is not launch: the project is moving toward institutional distribution, and Allfunds notes that admission is not an endorsement or investment advice. It is a channel for institutions, not for individuals.",
-        "tituloInformativo": "Allfunds Blockchain announces on 04/12 the admission of 29 funds from 22 asset managers to Project Harmonia"
+        "titulo": "Abu Dhabi’s exchange readies a market that never closes",
+        "resumen": "The Abu Dhabi Securities Exchange (ADX) Group announced on 04/12 plans to introduce round-the-clock trading in phases throughout 2027, starting with selected securities. It says it has completed internal testing of tokenised bonds, tokenised private equity and a US dollar deposit token.",
+        "porQueImporta": "These are plans and internal tests, not a market that is already open: ADX will work with regulators and market participants. Its depository is developing custody for tokenised assets within the UAE with DFNS.",
+        "tituloInformativo": "ADX Group announces on 04/12 plans to introduce round-the-clock trading in phases starting in 2027"
       },
       "fuente": {
-        "nombre": "Allfunds, sala de prensa (04/12/2026)",
-        "url": "https://allfunds.com/es/blog/2026/04/12/Allfunds_Harmonia",
-        "tipo": "empresa"
+        "nombre": "Agencia de Noticias de Emiratos (WAM) (04/12/2026)",
+        "url": "https://www.wam.ae/en/article/c3kz7jj-adx-advances-digital-asset-strategy-eyes",
+        "tipo": "organismo"
       },
-      "consultadaEl": "2026-12-11",
-      "tituloInformativo": "Allfunds Blockchain anuncia el 04/12 la admisión de 29 fondos de 22 gestoras en Project Harmonia"
-    },
-    {
-      "id": "bolsa-nairobi-circle-usdc-arc-memorando",
-      "fecha": "2026-12-03",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "La Bolsa de Nairobi estudia liquidar con un dólar digital",
-      "resumen": "La Bolsa de Nairobi y Circle anunciaron el 03/12 un memorando para estudiar si USDC, la moneda estable en dólares de Circle, y su cadena Arc pueden servir de infraestructura a los mercados de capitales de Kenia: desde financiar inversiones hasta liquidarlas y repartir dividendos a inversores internacionales elegibles.",
-      "porQueImporta": "Es un acuerdo para explorar: la nota dice que no anuncia lanzamientos ni plazos comerciales y que cada iniciativa queda sujeta a evaluación, a un acuerdo posterior y a los requisitos de los reguladores.",
-      "en": {
-        "titulo": "Nairobi’s exchange explores settling with a digital dollar",
-        "resumen": "The Nairobi Securities Exchange and Circle announced on 03/12 a memorandum to explore whether USDC, Circle’s dollar stablecoin, and its Arc blockchain could help power capital markets infrastructure in Kenya: from funding investments to settlement and paying dividends to eligible international investors.",
-        "porQueImporta": "It is an agreement to explore: the release says no product launches or commercial timelines are being announced and that each initiative remains subject to further evaluation, agreement and regulatory requirements.",
-        "tituloInformativo": "The Nairobi Securities Exchange and Circle announce on 03/12 a memorandum to explore USDC and Arc for Kenya’s capital markets"
-      },
-      "fuente": {
-        "nombre": "Circle, comunicado (03/12/2026)",
-        "url": "https://www.circle.com/pressroom/nairobi-securities-exchange-and-circle-collaborate-to-explore-onchain-infrastructure-for-capital-markets-in-kenya",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-11",
-      "tituloInformativo": "La Bolsa de Nairobi y Circle anuncian el 03/12 un memorando para estudiar el uso de USDC y Arc en los mercados de capitales de Kenia"
-    },
-    {
-      "id": "ledger-broadridge-avisos-accionista-monedero",
-      "fecha": "2026-12-03",
-      "seccion": "importante",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Las cartas al accionista llegarán también al monedero",
-      "resumen": "Ledger y Broadridge anunciaron el 03/12 que colaboran para hacer llegar a quien tiene valores en token las comunicaciones propias de un accionista: información obligatoria y avisos de voto. Se verían en Ledger Enterprise, para instituciones, y en Ledger Wallet, para particulares, sin tener que ceder datos personales.",
-      "porQueImporta": "Es un trabajo en marcha, sin fecha. Cubre un hueco real: quien guarda sus valores en token por su cuenta tenía difícil recibir esos avisos sin dar su nombre, su dirección o su correo.",
-      "en": {
-        "titulo": "Shareholder notices will also reach the wallet",
-        "resumen": "Ledger and Broadridge announced on 03/12 a collaboration to work towards delivering investor disclosures and governance communications to holders of tokenised securities. They would appear in Ledger Enterprise, for institutions, and Ledger Wallet, for retail investors, without handing over personal information.",
-        "porQueImporta": "It is work in progress, with no date. It addresses a real gap: holders who keep tokenised securities under their own control struggled to receive those communications without giving a name, mailing address or email.",
-        "tituloInformativo": "Ledger and Broadridge announce on 03/12 a collaboration on investor disclosures for holders of tokenised securities"
-      },
-      "fuente": {
-        "nombre": "Ledger, comunicado (03/12/2026)",
-        "url": "https://enterprise.ledger.com/news/ledger-enterprise-and-broadridge-collaborate-on-investor-disclosures-for-tokenized-securities",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-11",
-      "tituloInformativo": "Ledger y Broadridge anuncian el 03/12 una colaboración para llevar las comunicaciones al inversor a los titulares de valores en token"
-    },
-    {
-      "id": "eba-tendencias-innovacion-2026-tokenizacion",
-      "fecha": "2026-12-03",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "UE",
-      "titulo": "Casi todos los bancos europeos usan ya IA, y miran al token",
-      "resumen": "La Autoridad Bancaria Europea (EBA) publicó el 03/12 su ficha de tendencias de innovación de 2026. Dice que casi todos los bancos de la UE usan ya inteligencia artificial, que ganan impulso los activos de liquidación en token, como los depósitos en token, y que hay que empezar ya a prepararse ante el riesgo cuántico.",
-      "porQueImporta": "La EBA también avisa del riesgo de depender de unos pocos proveedores de tecnología, casi todos de fuera de la UE. Es una foto del sector hecha por el supervisor, no una norma nueva.",
-      "en": {
-        "titulo": "Nearly all EU banks now use AI, and tokens gain momentum",
-        "resumen": "The European Banking Authority (EBA) published on 03/12 its Innovation Trends Factsheet 2026. It says nearly all EU banks now use artificial intelligence, that tokenised settlement assets such as tokenised deposits are gaining momentum, and that preparations for quantum-related security risks should begin now.",
-        "porQueImporta": "The EBA also warns of the risk of relying on a small number of mostly non-EU technology providers. It is a snapshot of the sector by the supervisor, not a new rule.",
-        "tituloInformativo": "The EBA publishes on 03/12 its Innovation Trends Factsheet 2026: AI at nearly all banks and tokenisation gaining momentum"
-      },
-      "fuente": {
-        "nombre": "Autoridad Bancaria Europea (EBA), nota de prensa (03/12/2026)",
-        "url": "https://eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-12-11",
-      "tituloInformativo": "La EBA publica el 03/12 su ficha de tendencias de innovación 2026: IA en casi todos los bancos y más impulso de la tokenización"
-    },
-    {
-      "id": "eba-informe-monedas-estables-concentracion",
-      "fecha": "2026-12-01",
-      "seccion": "importante",
-      "categoria": "riesgo",
-      "ambito": "UE",
-      "titulo": "Una sola moneda estable copa casi todo el mercado de la UE",
-      "resumen": "La Autoridad Bancaria Europea (EBA) publicó el 01/12 un informe sobre las monedas estables en la UE. En el mundo superaban los 305.000 millones de dólares en septiembre. En la UE hay 45 emitidas como dinero electrónico, pero USDC concentra más del 95 % del valor observable y las denominadas en euros rondan el 1 %.",
-      "porQueImporta": "La EBA pide vigilar más los datos del mercado, las reservas que respaldan estas monedas, la dependencia de unas pocas infraestructuras y el contagio de problemas de liquidez entre países cuando una misma moneda se emite en varios.",
-      "en": {
-        "titulo": "One stablecoin holds nearly the whole EU market",
-        "resumen": "The European Banking Authority (EBA) published on 01/12 a report on stablecoins in the EU. Globally they exceeded USD 305 billion in September 2026. In the EU 45 e-money tokens have been issued, yet USDC accounts for more than 95% of observable market capitalisation and euro-denominated ones for about 1%.",
-        "porQueImporta": "The EBA calls for closer monitoring of market data, reserve asset arrangements, dependencies on key market infrastructures and the cross-border transmission of liquidity risks, particularly in multi-issuance arrangements.",
-        "tituloInformativo": "The EBA publishes on 01/12 a report on stablecoins in the EU: rapid growth, market concentration and need for scrutiny"
-      },
-      "fuente": {
-        "nombre": "Autoridad Bancaria Europea (EBA), nota de prensa (01/12/2026)",
-        "url": "https://eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-12-11",
-      "tituloInformativo": "La EBA publica el 01/12 un informe sobre las monedas estables en la UE: crecimiento rápido, concentración y más vigilancia"
+      "consultadaEl": "2026-12-12",
+      "tituloInformativo": "El grupo ADX anuncia el 04/12 que prevé introducir por fases la negociación a todas horas a partir de 2027"
     }
   ]
 }

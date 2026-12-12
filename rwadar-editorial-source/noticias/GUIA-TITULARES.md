@@ -175,7 +175,7 @@ pone el programa según las fotos que se ven). Hay dos clases:
 | Bolsas y mercados | `real-bolsa-francfort-toro-oso`, `real-bolsa-nueva-york-fachada`, `real-pantalla-cotizaciones-grafico`, `real-bolsa-madrid-fachada` | `chicago-rio-amanecer`, `acciones-eeuu`, `bolsa-madrid` |
 | Ciberseguridad | `real-sala-servidores-bastidores`, `real-servidores-cables` | `servidores-seguridad` |
 | Emisiones e infraestructura | `real-sala-servidores-bastidores`, `real-servidores-cables` | `red-europea` |
-| Internacional | `real-sede-bafin-francfort`, `real-sec-washington` | `londres-city-piedra`, `chicago-rio-amanecer`, `londres-casas-georgianas`, `munich-tejados`, `tokio-torres-oficinas`, `nueva-york-midtown-manana`, `hong-kong-bahia-dia`, `planeta-noche` |
+| Internacional | `real-sede-bafin-francfort`, `real-sec-washington` | `londres-city-piedra`, `chicago-rio-amanecer`, `londres-casas-georgianas`, `munich-tejados`, `tokio-torres-oficinas`, `nueva-york-midtown-manana`, `hong-kong-bahia-dia`, `abu-dabi-costa-torres`, `abu-dabi-isla-financiera`, `banco-central-columnas-marmol`, `planeta-noche` |
 
 Desde el 09/12/2026 (Víctor: «que todas las imágenes sean realistas»), las escenas de IA nuevas usan el modelo
 «realvisxl-documental» (foto documental de día, como las de las ofertas) y van primero en su columna; las
