@@ -1,0 +1,41 @@
+{
+ "fecha": "2026-12-12",
+ "nota": "Textos base del radar (public.plataformas) de Etherfuse, del 12/12/2026. Antes = lo que servía producción el 12/12 por la tarde (lectura-publica/plataformas-v2.json); ahora = lo leído hoy en su portada (remite a su aplicación a quien compra para sí) y en sus preguntas legales (lista de países a cuyos particulares no atiende). Cada literal está en su copia, con hora y SHA-256 en fuentes/lecturas-radar-2026-12-12.json. El inglés de la nota (ahoraEn) va a rwadar-editorial-source/plataformas/textos-en.json; el del acceso ya está en el diccionario común. Los bloques del radar de Etherfuse cambian aparte, dentro del lote 2026-12-12.4 (cambios-radar.json). Generado por generar-51.py desde cambios-textos-publicos.json; no editar a mano.",
+ "plataformas": {
+  "etherfuse": {
+   "nota": {
+    "antes": "Deuda pública tokenizada para la tesorería y el «float» de empresas.",
+    "ahora": "Deuda pública tokenizada (los «Stablebonds») pensada sobre todo para la tesorería de empresas, fintechs y remesadoras. Su web también deja empezar a particulares desde su aplicación, salvo a los residentes de los 23 países que excluye.",
+    "ahoraEn": "Tokenised government debt (“Stablebonds”) aimed mainly at the treasuries of companies, fintechs and remittance firms. Its website also lets individuals start from its app, except residents of the 23 countries it excludes.",
+    "motivo": "La nota decía que era solo para empresas. Su portada remite a su aplicación a quien compra para sí y sus preguntas legales dan la lista de países a cuyos particulares no atiende: atiende a particulares de los demás."
+   },
+   "acceso": {
+    "antes": "Empresas",
+    "ahora": "Minorista",
+    "motivo": "Decía «Empresas». Etherfuse atiende también a particulares (salvo a los de 23 países), como dicen sus cinco fichas publicadas hoy."
+   },
+   "fuentes": [
+    "https://etherfuse.com/es",
+    "https://etherfuse.com/es/legal/legal-qa"
+   ],
+   "literales": [
+    {
+     "url": "https://etherfuse.com/es",
+     "literal": "¿Compras para ti? Comienza en la app →"
+    },
+    {
+     "url": "https://etherfuse.com/es",
+     "literal": "A quién apoyamos Fintechs y neobancos"
+    },
+    {
+     "url": "https://etherfuse.com/es",
+     "literal": "Tesorerías corporativas"
+    },
+    {
+     "url": "https://etherfuse.com/es/legal/legal-qa",
+     "literal": "Etherfuse services are not available to individuals in the following countries:"
+    }
+   ]
+  }
+ }
+}
