@@ -723,6 +723,242 @@
     "Pides el reembolso"
    ],
    "concepto": "una cartera genérica de deuda de empresas"
+  },
+  {
+   "slug": "lofty-0-e-45th-st",
+   "escena": "terreno",
+   "op": {},
+   "lugar": "Jacksonville · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "El terreno sigue sin edificar",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "un terreno comercial sin edificar"
+  },
+  {
+   "slug": "lofty-217-w-stone-st",
+   "escena": "casa",
+   "op": {},
+   "lugar": "Gibsonburg · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "Las tres viviendas se alquilan",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa de madera con varias viviendas en un pueblo de Ohio"
+  },
+  {
+   "slug": "lofty-4506-s-fallwood-ct",
+   "escena": "casa",
+   "op": {},
+   "lugar": "Columbia · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "El vendedor la alquila y vive en ella",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa unifamiliar de un barrio residencial de Misuri"
+  },
+  {
+   "slug": "lofty-1190-ridgetop-ave",
+   "escena": "casa",
+   "op": {},
+   "lugar": "Las Cruces · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "Las dos viviendas se alquilan",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa de adobe con una casita aparte en Nuevo México"
+  },
+  {
+   "slug": "lofty-2208-murray-ave",
+   "escena": "casa",
+   "op": {},
+   "lugar": "Atlantic City · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "Se alquila por noches",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa de alquiler vacacional cerca del mar"
+  },
+  {
+   "slug": "lofty-86-madison-ave",
+   "escena": "edificio",
+   "op": {
+    "pisos": 3,
+    "mat": "ladrillo",
+    "semilla": 86
+   },
+   "lugar": "Albany · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "Se alquila por noches",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa adosada de ladrillo en un barrio histórico"
+  },
+  {
+   "slug": "lofty-1048-hilton-rd",
+   "escena": "terreno",
+   "op": {},
+   "lugar": "Cinnaminson · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "El dueño prevé vender el terreno",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "un terreno junto a un río"
+  },
+  {
+   "slug": "lofty-6601-e-hearn-rd",
+   "escena": "chalet",
+   "op": {},
+   "lugar": "Scottsdale · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "Se alquila por noches",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa con piscina en el desierto de Arizona"
+  },
+  {
+   "slug": "lofty-1317-south-solano-dr",
+   "escena": "local",
+   "op": {},
+   "lugar": "Las Cruces · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "Viviendas y local se alquilan",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "un edificio bajo con viviendas y un local"
+  },
+  {
+   "slug": "lofty-29172-oakwood-st",
+   "escena": "casa",
+   "op": {},
+   "lugar": "Inkster · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "La casa se alquila",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa pequeña de una planta en las afueras de Detroit"
+  },
+  {
+   "slug": "lofty-9-country-club-ln-n",
+   "escena": "chalet",
+   "op": {},
+   "lugar": "Briarcliff Manor · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "Se alquila por noches",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa de piedra entre árboles en el valle del Hudson"
+  },
+  {
+   "slug": "lofty-222-57th-st",
+   "escena": "edificio",
+   "op": {
+    "pisos": 3,
+    "mat": "ladrillo",
+    "semilla": 222
+   },
+   "lugar": "Pittsburgh · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "Se alquila por noches",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa adosada de ladrillo en Pittsburgh"
+  },
+  {
+   "slug": "etherfuse-cetes",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "México",
+   "pasos": [
+    "Compras el token",
+    "Etherfuse compra la deuda",
+    "Pides el reembolso"
+   ],
+   "concepto": "deuda pública de México a corto plazo"
+  },
+  {
+   "slug": "etherfuse-tesouro",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "Brasil",
+   "pasos": [
+    "Compras el token",
+    "Etherfuse compra la deuda",
+    "Pides el reembolso"
+   ],
+   "concepto": "deuda pública de Brasil"
+  },
+  {
+   "slug": "etherfuse-eurob",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "Unión Europea",
+   "pasos": [
+    "Compras el token",
+    "Etherfuse compra la deuda",
+    "Pides el reembolso"
+   ],
+   "concepto": "deuda pública europea"
+  },
+  {
+   "slug": "etherfuse-gilts",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "Reino Unido",
+   "pasos": [
+    "Compras el token",
+    "Etherfuse compra la deuda",
+    "Pides el reembolso"
+   ],
+   "concepto": "deuda pública del Reino Unido"
+  },
+  {
+   "slug": "etherfuse-ustry",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Compras el token",
+    "Etherfuse compra la deuda",
+    "Pides el reembolso"
+   ],
+   "concepto": "deuda del Tesoro de EE. UU."
+  },
+  {
+   "slug": "libeara-factr",
+   "escena": "credito",
+   "op": {},
+   "lugar": "Singapur",
+   "pasos": [
+    "El fondo se ha anunciado",
+    "FundBridge gestiona el fondo",
+    "Suscripción aún sin comprobar"
+   ],
+   "concepto": "el distrito financiero de Singapur"
+  },
+  {
+   "slug": "securitize-buidl",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Securitize aprueba tu cuenta",
+    "BlackRock gestiona el fondo",
+    "Pides el reembolso"
+   ],
+   "concepto": "letras del Tesoro de EE. UU. a corto plazo"
   }
  ]
 }

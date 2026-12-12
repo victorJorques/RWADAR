@@ -1,0 +1,167 @@
+Productos
+Mercados
+Recursos
+Compañía
+EN
+ES
+Iniciar sesión
+Comenzar
+
+STABLEBONDS / CETES
+
+STABLEBOND
+
+CETES
+
+Etherfuse CETES
+
+APY ACTUAL
+5.34%
+
+Etherfuse CETES, officially known as Certificados de la Tesorería de la Federación, are Mexico's oldest short-term debt securities issued by the Ministry of Finance. They play crucial roles in the financial system, serving purposes such as government financing, influencing monetary policy, and providing a safe investment option.
+
+Compra CETES en la app
+También disponible como MEXe, un principal token que envuelve CETES
+
+Algunas regiones y países no están disponibles. Consulta los países restringidos.
+
+Etherfuse CETES
+
+CETES are BBB- rated short-term government bonds and are highly liquid in the Mexican market. Interest on these bonds accrues until maturity, and their rates are determined through government auctions, which ensures the backing of the Mexican government.
+
+All brokerages that Etherfuse works with use the Institute for the Deposit of Securities (Instituto para el Deposito de Valores, or INDEVAL) for safe and secure custody of CETES. This ensures that all holdings and investments are transparent and secure.
+
+Direcciones de contrato y de mint
+Stellar
+Solana
+Monad
+Base
+Polygon
+Avalanche
+PRECIO DEL TOKEN
+Moneda del precio
+MXN
+USD
+1,196473 MXN
++5,30 % 1A
+Precio del token
+1M
+3M
+1A
+Todo
+1,1965 MXN
+1,1764 MXN
+1,1563 MXN
+1,1362 MXN
+DIC 2025
+MAR 2026
+JUN 2026
+SEPT 2026
+DIC 2026
+Reservas
+EN CIRCULACIÓN
+79.465.425 MXN
+ATESTIGUADO
+82.960.132 MXN
+COBERTURA
+104%
+
+Reportado el 25 de noviembre de 2026
+Ver PDF
+
+Informes anteriores (39)
+RESERVAS EN CUSTODIA DE
+
+Banco Bilbao Vizcaya Argentaria, S.A.
+
+53.147.989 MXN
+
+Custodian
+Grupo Financiero BBVA México
+Asset Credit Rating
+BBB-
+Covenants
+CETES Covenants
+Tax Info
+Tax Info
+
+Casa de Bolsa BASE
+
+4.766.846 MXN
+
+Grupo Financiero Actinver, S.A. de C.V.
+
+1.349.675 MXN
+
+Custodian
+INDEVAL
+Asset Credit Rating
+BBB-
+Covenants
+CETES Covenants
+Tax Info
+Tax Info
+Ver todas las reservas
+Activo subyacente
+Emisor
+Banco de México
+Organismo regulador
+CNBV, IPAB & CONDUSEF
+Calificación crediticia
+BBB-
+Legal
+Ver el registro suizo
+Ver el contrato de cliente
+Otros Activos
+EUROB
+Etherfuse EUROB
+GILTS
+Etherfuse GILTS
+TESOURO
+Etherfuse TESOURO
+USTRY
+Etherfuse USTRY
+MEXe
+Etherfuse MEXe
+
+Activos soberanos tokenizados para el sistema financiero moderno.
+
+EN
+ES
+PRODUCTOS
+Stablebonds
+Principal Token
+Yield
+FX
+MERCADOS
+México
+Eurozona
+Estados Unidos
+Brasil
+Reino Unido
+Kazajistán
+Filipinas
+Colombia
+RECURSOS
+Artículos
+Documentación de API
+Centro de ayuda
+Centro de confianza
+Prueba de reservas
+COMPAÑÍA
+Nosotros
+Marca
+Eventos
+Iniciar sesión
+Comenzar
+Contactar ventas
+LEGAL
+Acuerdo del cliente
+Términos y condiciones
+Cumplimiento y auditorías
+Seguridad de activos
+Preguntas legales
+Aviso de privacidad
+Términos de SMS
+Privacidad de SMS
+© 2026 Etherfuse. Todos los derechos reservados.

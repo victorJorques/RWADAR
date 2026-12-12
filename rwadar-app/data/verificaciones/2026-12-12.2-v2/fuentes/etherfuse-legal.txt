@@ -1,0 +1,172 @@
+Productos
+Mercados
+Recursos
+Compañía
+EN
+ES
+Iniciar sesión
+Comenzar
+LEGAL
+Legal Q&A
+
+Frequently Asked Legal Questions
+
+What makes Etherfuse® legally unique?
+
+Etherfuse Liquid Mx, S.A.P.I. de C.V. ("Etherfuse Liquid") is the only Mexican blockchain company with a resolution from the financial authority (CNBV) confirming that its Tokens do not require authorization, registration, or concession by financial regulators. This gives Etherfuse® a unique competitive advantage in the Mexican market.
+
+As a context, Etherfuse Liquid initiated -before the National Banking and Securities Commission ("CNBV") in Mexico- a procedure in order to be authorized ("Authorization Request"), in essence, to receive funds from the general public derived from the issuance and placement/trading of blockchain digital assets ("Tokens") whose possession brings with it the right to claim payments to be made by Etherfuse®, arguing that the characteristics of the Tokens could update the definition of Security provided in the Securities Market Law ("SML") whose public offering and placement requires prior authorization by the CNBV.
+
+On April 16, 2024, the CNBV issued the Resolution P090/2024 through which, among other aspects, it states:
+
+"1.- With respect to the Tokens... it was not identified … that such assets meet the formal or doctrinal elements of a credit title, nor the formal elements of a Security; nor the formal elements of an electronic title... therefore, it can be validly concluded that...:
+
+Tokens do not constitute credit titles, since they do not comply with the formal requirements established in the General Law of Credit Titles and Credit Transactions.
+
+The Tokens do not constitute Securities in terms of what is established by the SML, since, although they may share some of the characteristics of Securities, they do not comply with all the formal requirements of the SML, among which the most important are that they are not a credit title and that they are not susceptible to circulate in the markets regulated by said Law.
+
+The Tokens do not constitute Electronic Titles in terms of article 282 of the SML, since they do not comply with the formal requirements established in Circular 36/2020 issued by Banco de México, among others, they are not susceptible to be deposited in a Securities Depository Institution.
+
+"2.- ... it continued to be noted that the services it intends - Etherfuse Liquid - to offer are not subject to any authorization, registration or concession in accordance with the Law to Regulate Financial Technology Institutions ("FinTech Law") or any other financial law...."
+
+Pursuant to the above, it can be concluded that: (i) the above consideration issued by CNBV is a definitive administrative act that puts an end to the procedure, therefore, the services that Etherfuse Liquid intended by the Authorization Requested does not require authorization, registration or concession by the Mexican financial regulator; (ii) the administrative act only applies to Etherfuse Liquid, giving it a competitive advantage in the Mexican market; and, (iii) in any case, Etherfuse Liquid must comply with the applicable general regulations, particularly those related to the prevention of money laundering and the treatment of personal data.
+
+Based on the foregoing, Etherfuse Mx, S.A. de C.V. ("Etherfuse Mx" or "Etherfuse®"), as part of the same business group of Etherfuse Liquid, by reverse solicitation -that is, by means of a private and direct invitation- offers to its customers the entering into an Agreement for the Provision of Services and Commercialization of Tokens derived from which Etherfuse® makes available to them an internet platform that Etherfuse® manages allowing them -to its customers- the acquisition of Tokens issued by Etherfuse® (hereinafter, "Stablebonds") upon payment made by the customer through USDC.
+
+Are these tokenized assets real?
+
+By virtue of the agreement between Etherfuse® and Mexican brokerage houses, Etherfuse® is entitled to acquire the financial assets that represent Mexican government debt and that back the tokens issued by the Company.
+
+Is Etherfuse a legal and regulated Mexican entity?
+
+Etherfuse® is a Mexican company operating under the regime of a variable capital corporation duly incorporated under the laws of the United Mexican States, as evidenced by public deed 46,971, dated June 7, 2023, executed before [nombre recortado], Public Notary 146 in Mexico City, whose first testimony was registered in the Public Registry of Property and Commerce Registro Público de la Propiedad y de Comercio de la Ciudad de México (RPPCDMX) in Mexico City under folio N-2023048250, dated June 21, 2023.
+
+To whom can I make a complaint?
+
+In accordance with the jurisdiction of the Mexican authorities, the Federal Consumer Protection Department Procuraduría Federal del Consumidor (PROFECO) is the competent administrative body to seek the resolution of disputes between Etherfuse® and its customers and, if applicable, to issue rulings quantifying the breached contractual obligations.
+
+Will Etherfuse® identify me?
+
+Etherfuse® is a socially responsible company, it carries out a process of identification and knowledge of its customers. Therefore, you will be only able to generate a profile on the platform in the event that the Company successfully verifies the data and documents provided.
+
+Regulatory Status
+
+The products and services offered by Etherfuse Mx, S.A. de C.V. ("Etherfuse®" or the "Company") are constructed in accordance with current Mexican regulations. By entering into the agreement, through the platform provided by Etherfuse® you may carry out purchase and sale transactions of the tokens issued by Etherfuse®, that may represent securities in a private offering based on Mexico’s regulatory framework. Thereby, by virtue of the contract entered into with Etherfuse® you acknowledge and agree that the services have been offered to you solely and exclusively by means of a direct and particular invitation addressed to you.
+
+Compliance
+
+Etherfuse® offers products and services in compliance with its corporate purpose, as well as in compliance with Mexican regulations, such as the Securities Market Law Ley del Mercado de Valores (LMV), Federal Consumer Protection Law Ley Federal de Protección al Consumidor (LFPC), the Personal Data Protection Law Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), the Commerce Code Código de Comercio (CCO), the Federal Civil Code Código Civil Federal (CCF), the Civil Procedures Code Código Nacional de Procedimientos Civiles (CNPC), without any contravention of said regulations, including other financial regulation such as the Credit Institutions Law Ley de Instituciones de Crédito (LIC), the Law to Regulate Financial Technology Institutions Ley para Regular las Instituciones de Tecnología Financiera (LRITF), among others.
+
+Different authorities and third parties have participated in the incorporation and operation of Etherfuse® such as: (i) the Ministry of Economy Secretaría de Economía (SE) in Mexico that grants the authorization for the use of the corporate name of Etherfuse®; (ii) a notary public that provides certainty of the existence of the company; (iii) the Industrial Property Mexican Institute Instituto Mexicano de la Propiedad Industrial (IMPI) before which the company's trademark has been registered; and, (iv) brokerage houses through which the financial assets purchased by Etherfuse® are acquired, among others.
+
+The above in addition to suppliers contracted by Etherfuse® to have storage measures, information security and operational continuity, as well as legal certainty in the execution of agreements (Legal Paradox®*).
+
+Who is Etherfuse®’s legal representative?
+
+[nombre recortado] (CEO and sole director of Etherfuse®) is the legal representative of the Company.
+
+How can I find out more about Etherfuse®?
+
+If you have any questions or comments regarding the information provided herein or contained in the service provision and token trading agreement, you can write to us at legal+stablebonds@etherfuse.com where we will be happy to assist you.
+
+Legal Representation
+
+Legal Paradox® is the only boutique law firm in Mexico focused exclusively on FinTech and Blockchain issues since 2017.
+
+To date, they have advised more than 410 national and foreign companies in the sector, which has led them to be recognized by agencies such as Leaders League and Chambers and Partners as part of the international elite and by Foro Jurídico as Mexico’s most disruptive digital lawyers.
+
+How are Stablebonds regulated under Swiss law?
+
+Stablebonds are registered as ledger-based securities under Article 973d of the Swiss Code of Obligations, pursuant to a Registration Agreement (Registrierungsvereinbarung) prepared by MME Legal in Zürich. This registration means:
+
+Onchain transfers are legally valid. Swiss law recognizes the transfer of ledger-based securities on the blockchain as a legally binding transfer of rights, without requiring paper documentation or a central securities depository.
+The tokenization framework is internationally recognized. Switzerland's DLT Act is one of the most comprehensive regulatory frameworks for digital assets in the world, providing legal certainty for issuers, holders, and counterparties.
+Token holders are protected if a custodian becomes insolvent. The Swiss DLT Act amended the Debt Enforcement and Bankruptcy Act (Articles 242a–242b) to allow crypto-assets held by custodians to be segregated from the custodian's bankruptcy estate. If an exchange, wallet provider, or other custodian holding Stablebond tokens goes bankrupt, holders can reclaim their tokens.
+
+Swiss law governs the tokenization, form, and transfer of Stablebonds. The underlying financial assets (such as CETES, US Treasuries, or UK Gilts) remain governed by the laws of their respective jurisdictions. Bankruptcy remoteness against the issuer is provided under Mexican law through the asset separation framework described in our Asset Security page.
+
+A formal confirmation of the validity of Etherfuse's tokenization under Swiss law has been issued by MME Legal (Zürich) and is available on our Compliance & Audits page.
+
+What happens to my assets if Etherfuse becomes insolvent?
+
+Your assets are protected under Mexican law through multiple mechanisms:
+
+Asset Separation. Under your Agreement with Etherfuse, your funds are received “in administration” — not as Etherfuse's property. Articles 70–72 of the Ley de Concursos Mercantiles (Mexican Bankruptcy Law) provide an action of separation of assets (acción de separación) for identifiable property in the merchant's possession whose ownership has not been definitively transferred. Because your funds are held in administration, you can remove your assets from Etherfuse's bankruptcy estate before any other creditors are paid — even if your original funds have been exchanged for the financial assets that back your Stablebonds.
+No Ownership Transfer. Your agreement explicitly states that Etherfuse acts as a custodian under a mercantile commission (comisión mercantil) as recognized by the Código de Comercio (Mexican Commercial Code), without any transfer of ownership of your assets. This satisfies one of the three requirements for asset separation under Article 70 of the Ley de Concursos Mercantiles: that ownership has not been transferred by a definitive and irrevocable legal title.
+Prohibition on Misuse. Etherfuse is contractually prohibited from lending, pledging, or using your assets for any purpose other than acquiring the financial assets that back your Stablebonds. Officers face potential criminal liability under the LFPIORPI (Federal Law for the Prevention and Identification of Operations with Resources of Illicit Origin) and applicable Mexican criminal law for violation of these requirements.
+Independent Verification. Regular attestation reports by an independent third party verify that the financial assets in custody match the Stablebonds in circulation.
+Regulated Custodians. The backing financial assets are held at Category I regulated Mexican financial institutions (BBVA México, Actinver, Kuspit) — institutions without solvency problems as classified by the CNBV (Comisión Nacional Bancaria y de Valores).
+
+In addition, Swiss DLT registration under Article 973d of the Swiss Code of Obligations provides a separate layer of protection: if a custodian, exchange, or wallet provider holding your Stablebond tokens becomes insolvent, Articles 242a–242b of the Swiss Debt Enforcement and Bankruptcy Act allow you to reclaim your tokens from the custodian's bankruptcy estate.
+
+What happens if Etherfuse's assets are seized in a lawsuit?
+
+If a creditor obtains a court order to seize Etherfuse's assets, your assets are still protected. Because Etherfuse holds your assets in administration rather than as its own property, you have the right to file a tercería excluyente de dominio (third-party ownership exclusion action) under the Código de Comercio (Mexican Commercial Code). This action prevents any creditor from taking title to or selling your assets until a court confirms ownership.
+
+Your assets remain protected throughout the proceedings.
+
+Can Etherfuse lend or use my assets for other purposes?
+
+No. The customer agreement contains a strict contractual prohibition on using customer assets or their currency equivalent for any purpose other than acquiring the specified backing financial assets. Lending, crediting, or acquiring any other resources with customer assets is expressly prohibited.
+
+Etherfuse's officers face potential criminal liability under the LFPIORPI (Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita) and applicable Mexican criminal law for violation of these asset segregation requirements.
+
+What happens if Etherfuse voluntarily dissolves?
+
+If Etherfuse dissolves, a liquidator is appointed under the Ley General de Sociedades Mercantiles (Mexican General Corporations Law) with the obligation to conclude pending operations, collect debts, and pay what Etherfuse owes — including to Stablebond holders. The liquidator must establish reserves for contingencies and prepare balance sheets before distributing any remaining assets to shareholders.
+
+In the event of insolvency rather than voluntary dissolution, the creditor priority hierarchy under Articles 217, 221, and 224 of the Ley de Concursos Mercantiles applies — but the asset separation action under Article 70 takes precedence, removing customer assets from the estate entirely before the priority hierarchy comes into play.
+
+Which countries are restricted?
+
+Etherfuse services are not available to individuals in the following countries:
+
+Afghanistan; Belarus; Central African Republic; Congo, Democratic Republic of the; Cuba; Guinea-Bissau; Haiti; Iran; Iraq; Korea, Democratic People's Republic of; Lebanon; Libya; Mali; Myanmar; Nicaragua; Russian Federation; Somalia; South Sudan; Sudan; Syrian Arab Republic; United States; Venezuela; Yemen
+
+Business (institutional) accounts are unavailable in:
+
+Afghanistan; Belarus; Central African Republic; Congo, Democratic Republic of the; Cuba; Guinea-Bissau; Haiti; Iran; Iraq; Korea, Democratic People's Republic of; Lebanon; Libya; Mali; Myanmar; Nicaragua; Russian Federation; Somalia; South Sudan; Sudan; Syrian Arab Republic; Venezuela; Yemen
+
+This list is maintained by our compliance team and reflects sanctions programs (FATF, OFAC, UN) alongside Etherfuse's own regulatory determinations. Identity verification will not complete for residents of these countries.
+
+Activos soberanos tokenizados para el sistema financiero moderno.
+
+EN
+ES
+PRODUCTOS
+Stablebonds
+Principal Token
+Yield
+FX
+MERCADOS
+México
+Eurozona
+Estados Unidos
+Brasil
+Reino Unido
+Kazajistán
+Filipinas
+Colombia
+RECURSOS
+Artículos
+Documentación de API
+Centro de ayuda
+Centro de confianza
+Prueba de reservas
+COMPAÑÍA
+Nosotros
+Marca
+Eventos
+Iniciar sesión
+Comenzar
+Contactar ventas
+LEGAL
+Acuerdo del cliente
+Términos y condiciones
+Cumplimiento y auditorías
+Seguridad de activos
+Preguntas legales
+Aviso de privacidad
+Términos de SMS
+Privacidad de SMS
+© 2026 Etherfuse. Todos los derechos reservados.

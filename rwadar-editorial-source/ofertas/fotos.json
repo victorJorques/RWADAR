@@ -405,6 +405,139 @@
    "encuadre": "70% 55%",
    "concepto": "torres de oficinas de cristal y piedra del centro de Manhattan vistas por encima de las azoteas a primera hora, imagen genérica; no la sede de la gestora",
    "prompt": "glass and stone office towers of Midtown Manhattan seen from a high terrace above the rooftops, early morning light, clear sky, no signs, no logos, no people"
+  },
+  "lofty-0-e-45th-st": {
+   "modelo": "realvisxl",
+   "semilla": 4501,
+   "encuadre": "70% 55%",
+   "concepto": "un solar de hierba sin edificar junto a una calle del norte de Florida, imagen genérica; no la parcela de la oferta",
+   "prompt": "empty flat grassy vacant lot beside a quiet two-lane street in north Florida, pine trees and palmettos behind, overcast day, no signs, no logos, no people"
+  },
+  "lofty-217-w-stone-st": {
+   "modelo": "realvisxl",
+   "semilla": 2171,
+   "encuadre": "70% 55%",
+   "concepto": "una casa de madera de dos plantas con porche en un pueblo de Ohio, imagen genérica; no el inmueble de la oferta",
+   "prompt": "modest two-storey wooden clapboard house with a front porch on a quiet small-town street in Ohio, bare trees, cloudy afternoon, no signs, no logos, no people"
+  },
+  "lofty-4506-s-fallwood-ct": {
+   "modelo": "realvisxl",
+   "semilla": 4506,
+   "encuadre": "70% 55%",
+   "concepto": "una casa unifamiliar de dos plantas en un barrio residencial del Medio Oeste, imagen genérica; no la vivienda de la oferta",
+   "prompt": "two-storey suburban family house with attached garage and lawn on a quiet cul-de-sac in the American Midwest, late autumn afternoon, no signs, no logos, no people"
+  },
+  "lofty-1190-ridgetop-ave": {
+   "modelo": "realvisxl",
+   "semilla": 1190,
+   "encuadre": "70% 55%",
+   "concepto": "una casa baja de estuco con una casita aparte en un barrio de Nuevo México, imagen genérica; no el inmueble de la oferta",
+   "prompt": "single-storey tan stucco house with a small detached casita and a gravel yard in a New Mexico neighbourhood, desert mountains in the distance, clear morning, no signs, no logos, no people"
+  },
+  "lofty-2208-murray-ave": {
+   "modelo": "realvisxl",
+   "semilla": 2208,
+   "encuadre": "70% 55%",
+   "concepto": "una casa estrecha de tres plantas con porche en una calle cercana a la costa de Nueva Jersey, imagen genérica; no la vivienda de la oferta",
+   "prompt": "narrow three-storey shingle house with a covered porch on a residential street near the New Jersey shore, off-season, grey sky, no signs, no logos, no people"
+  },
+  "lofty-86-madison-ave": {
+   "modelo": "realvisxl",
+   "semilla": 86,
+   "encuadre": "70% 55%",
+   "concepto": "una hilera de casas adosadas de ladrillo en un barrio histórico del norte del estado de Nueva York, imagen genérica; no el inmueble de la oferta",
+   "prompt": "row of historic three-storey red-brick townhouses with stone stoops on a quiet street in upstate New York, winter light, no signs, no logos, no people"
+  },
+  "lofty-1048-hilton-rd": {
+   "modelo": "realvisxl",
+   "semilla": 1048,
+   "encuadre": "70% 55%",
+   "concepto": "una parcela de hierba y árboles a la orilla de un río ancho en Nueva Jersey, imagen genérica; no la parcela de la oferta",
+   "prompt": "undeveloped grassy riverside parcel with a few trees on the bank of a wide calm river in New Jersey, overcast autumn day, no signs, no logos, no people"
+  },
+  "lofty-6601-e-hearn-rd": {
+   "modelo": "realvisxl",
+   "semilla": 6601,
+   "encuadre": "70% 55%",
+   "concepto": "una casa baja con piscina y cactus en una zona residencial de Arizona, imagen genérica; no la vivienda de la oferta",
+   "prompt": "single-storey desert home with a swimming pool, saguaro cactus and gravel landscaping in a residential area of Arizona, late afternoon, no signs, no logos, no people"
+  },
+  "lofty-1317-south-solano-dr": {
+   "modelo": "realvisxl",
+   "semilla": 1317,
+   "encuadre": "70% 55%",
+   "concepto": "un edificio bajo de estuco con un local a pie de calle y viviendas en Nuevo México, imagen genérica; no el inmueble de la oferta",
+   "prompt": "low stucco mixed-use building with a small ground-floor shopfront and apartments along a wide street in New Mexico, clear day, no signs, no logos, no people"
+  },
+  "lofty-29172-oakwood-st": {
+   "modelo": "realvisxl",
+   "semilla": 2917,
+   "encuadre": "70% 55%",
+   "concepto": "una casa pequeña de una planta con garaje aparte en las afueras de Detroit, imagen genérica; no la vivienda de la oferta",
+   "prompt": "small single-storey bungalow with a detached one-car garage and a fenced yard in a Detroit suburb, overcast winter day, no signs, no logos, no people"
+  },
+  "lofty-9-country-club-ln-n": {
+   "modelo": "realvisxl",
+   "semilla": 9105,
+   "encuadre": "70% 55%",
+   "concepto": "una casa grande de piedra entre árboles en el valle del Hudson, imagen genérica; no la vivienda de la oferta",
+   "prompt": "large stone manor house among tall bare trees on a hillside in the Hudson Valley, misty winter morning, no signs, no logos, no people"
+  },
+  "lofty-222-57th-st": {
+   "modelo": "realvisxl",
+   "semilla": 222,
+   "encuadre": "70% 55%",
+   "concepto": "una calle en cuesta de casas adosadas de ladrillo en Pittsburgh, imagen genérica; no la vivienda de la oferta",
+   "prompt": "steep street of narrow brick row houses with small front steps in a Pittsburgh neighbourhood, overcast afternoon, no signs, no logos, no people"
+  },
+  "etherfuse-cetes": {
+   "modelo": "realvisxl",
+   "semilla": 5301,
+   "encuadre": "70% 55%",
+   "concepto": "un edificio público de piedra en el centro histórico de Ciudad de México, imagen genérica de la deuda pública mexicana",
+   "prompt": "grand colonial stone government building on a wide plaza in the historic centre of Mexico City, early morning, empty square, no signs, no logos, no people"
+  },
+  "etherfuse-tesouro": {
+   "modelo": "realvisxl",
+   "semilla": 1186,
+   "encuadre": "70% 55%",
+   "concepto": "edificios públicos modernos de hormigón blanco en una explanada de Brasilia, imagen genérica de la deuda pública brasileña",
+   "prompt": "modernist white concrete government buildings on a broad esplanade in Brasilia under a wide blue sky, midday, no signs, no logos, no people"
+  },
+  "etherfuse-eurob": {
+   "modelo": "realvisxl",
+   "semilla": 2161,
+   "encuadre": "70% 55%",
+   "concepto": "un edificio institucional de cristal y acero en el barrio europeo de Bruselas, imagen genérica de la deuda pública europea",
+   "prompt": "large glass and steel institutional office building on a broad avenue in the European quarter of Brussels, cloudy morning, no signs, no logos, no people"
+  },
+  "etherfuse-gilts": {
+   "modelo": "realvisxl",
+   "semilla": 3721,
+   "encuadre": "70% 55%",
+   "concepto": "una fachada de piedra clara de un edificio público en una calle del centro de Londres, imagen genérica de la deuda pública británica",
+   "prompt": "pale Portland stone facade of a classical government building on a quiet street in central London, grey morning, no signs, no logos, no people"
+  },
+  "etherfuse-ustry": {
+   "modelo": "realvisxl",
+   "semilla": 3471,
+   "encuadre": "70% 55%",
+   "concepto": "una columnata de granito de un edificio público de Washington, imagen genérica de la deuda de EE. UU.",
+   "prompt": "granite colonnade of a neoclassical federal building in Washington DC seen from the side, late afternoon, empty steps, no signs, no logos, no people"
+  },
+  "libeara-factr": {
+   "modelo": "realvisxl",
+   "semilla": 6101,
+   "encuadre": "70% 55%",
+   "concepto": "torres de oficinas del distrito financiero de Singapur junto al agua, imagen genérica; no las de la gestora",
+   "prompt": "office towers of the Singapore central business district seen across calm water, hazy morning, no signs, no logos, no people"
+  },
+  "securitize-buidl": {
+   "modelo": "realvisxl",
+   "semilla": 7201,
+   "encuadre": "70% 55%",
+   "concepto": "la escalinata y las columnas de un edificio público de Washington, imagen genérica de la deuda de EE. UU.; no la sede de la gestora",
+   "prompt": "wide stone steps and tall columns of a neoclassical public building in Washington DC, early morning light, empty, no signs, no logos, no people"
   }
  }
 }
