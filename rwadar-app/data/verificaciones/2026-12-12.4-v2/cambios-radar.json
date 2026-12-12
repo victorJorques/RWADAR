@@ -1,0 +1,322 @@
+{
+ "fecha": "2026-12-12",
+ "etiqueta": "2026-12-12.4",
+ "nota": "Cuarta entrega del 12/12/2026: solo cambian los cuatro textos del radar de Etherfuse, que contradecían a sus cinco fichas publicadas hoy. Entra una fuente nueva (sus preguntas legales, leídas hoy) y el radar se comprueba entero con la captura de la tarde; 13 fuentes, por lectura a mano de hoy.",
+ "fuentes": {},
+ "comprobacionesCambiadas": [],
+ "verificacionesManuales": {
+  "spiko-regafi-pasaporte-es": {
+   "motivo": "La página de REGAFI pinta sus datos con JavaScript; se lee la API pública de pasaportes salientes del mismo registro.",
+   "metodo": "API pública de REGAFI (prd-banque-passeports-sortants), leída con curl (agente por defecto); copia en fuentes/radar-spiko-regafi-pasaporte-es.txt (SHA-256 fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6, 2026-12-12T13:09:48Z)",
+   "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:09:48Z",
+    "archivo": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+    "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6"
+   },
+   "literales": [
+    "ESPAGNE",
+    "Libre prestation de services"
+   ]
+  },
+  "shard-web": {
+   "motivo": "La captura se quedó con la página a medio pintar; el servidor sí envía la página entera, y se lee su HTML con curl, sin sesión.",
+   "metodo": "HTML público leído con curl (agente por defecto, sin sesión); la copia es su texto, sin etiquetas; copia en fuentes/radar-shard-web.txt (SHA-256 ea68002b6bb4fa05abe98607e475335489c266aae0183f7a31006a957a86eec8, 2026-12-12T13:09:48Z)",
+   "url": "https://shard.africa/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:09:48Z",
+    "archivo": "fuentes/radar-shard-web.txt",
+    "sha256": "ea68002b6bb4fa05abe98607e475335489c266aae0183f7a31006a957a86eec8"
+   },
+   "literales": [
+    "Private beta opening soon",
+    "Join waitlist",
+    "Shard Prime Ltd",
+    "We work with relevant authorities and independent partners to verify assets",
+    "any country-specific restrictions will depend on the investment and applicable regulations",
+    "Min. invest ₦500K"
+   ]
+  },
+  "colb-web": {
+   "motivo": "La captura se quedó con el aviso de cookies; leída otra vez con Chromium y el texto completo (el pie legal va en los datos de la página).",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-colb-web.txt (SHA-256 43e448d242d674ac2416350dfc85269f7893f0e6ef8d9dd87b1bd19b91564c00, 2026-12-12T13:09:34Z)",
+   "url": "https://www.colb.finance/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:09:34Z",
+    "archivo": "fuentes/radar-colb-web.txt",
+    "sha256": "43e448d242d674ac2416350dfc85269f7893f0e6ef8d9dd87b1bd19b91564c00"
+   },
+   "literales": [
+    "registered financial intermediary under Swiss law",
+    "member of ARIF",
+    "Pre-IPO opportunities"
+   ]
+  },
+  "bondea-duk": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bondea-duk.txt (SHA-256 708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d, 2026-12-12T13:09:29Z)",
+   "url": "https://bondea.lt/lt/duk",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:09:29Z",
+    "archivo": "fuentes/radar-bondea-duk.txt",
+    "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d"
+   },
+   "literales": [
+    "Lietuvos banko licencijuota ir prižiūrima",
+    "Axiology DLT",
+    "Minimali investavimo suma „Bondea“ platformoje yra 500 arba 1000 EUR"
+   ]
+  },
+  "hausera-c16-emision": {
+   "motivo": "Mismo documento de emisión de Cartagena 16 (la copia de hoy, sin nombres de personas, dice lo mismo que la del 10/12); la extracción del texto da «no Registro 251» en lugar de «nº Registro 251» (el símbolo º sale como «o»). Solo lectura: la ficha de Cartagena 16 y la de Hausera no se tocan.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); nombres de personas retirados; copia en fuentes/radar-hausera-c16-emision.txt (SHA-256 72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4, 2026-12-12T13:08:00Z)",
+   "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:08:00Z",
+    "archivo": "fuentes/radar-hausera-c16-emision.txt",
+    "sha256": "72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4"
+   },
+   "literales": [
+    "no es considerado un folleto informativo",
+    "no es considerado un folleto informativo",
+    "Entidad Responsable Inscripción y Registro (ERIR) Ursus-3 Capital AV, S.A (no Registro 251"
+   ],
+   "sinPatrones": "El patrón «Ursus-3 Capital AV, S\\.A \\(nº Registro 251\\)» no casa solo porque el visor extrae «nº» como «no»; el literal de la copia es «Ursus-3 Capital AV, S.A (no Registro 251)»."
+  },
+  "tribe-web": {
+   "motivo": "La respuesta del mínimo está plegada; leída con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-tribe-web.txt (SHA-256 b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1, 2026-12-12T13:09:46Z)",
+   "url": "https://tribeinvest.co/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:09:46Z",
+    "archivo": "fuentes/radar-tribe-web.txt",
+    "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1"
+   },
+   "literales": [
+    "licensed by VARA, through which investors hold tokenised real estate in Dubai, the UAE and beyond",
+    "List your tokens on our secondary marketplace",
+    "A sale depends on there being a buyer",
+    "Net rental income is paid to your wallet every month",
+    "on the XRP Ledger",
+    "Segregated with Zand Bank",
+    "can be from as little as AED 2,000",
+    "Get Verified"
+   ]
+  },
+  "edinet-dsquare-shinsapporo-registro": {
+   "motivo": "La captura no extrae el texto japonés del PDF (faltan los datos de idioma de poppler). El PDF se bajó hoy con curl y es byte a byte el de ayer (mismo SHA-256); la copia es el texto extraído de ese mismo PDF el 09/12, sin nombres de personas.",
+   "metodo": "PDF público bajado con curl (agente por defecto, sin sesión) y pasado a texto con pdftotext; nombres de personas retirados; copia en fuentes/radar-edinet-dsquare-shinsapporo-registro.txt (SHA-256 f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902, 2026-12-12T13:09:50Z)",
+   "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:09:50Z",
+    "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+    "sha256": "f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902"
+   },
+   "literales": [
+    "東海東京証券株式会社 愛知県名古屋市中村区名駅四丁目7番1号 31,010口",
+    "2026年12月14日（月）から2026年12月23日（水）",
+    "本邦以外の地域での発行 該当事項はありません",
+    "ibet for Fin"
+   ]
+  },
+  "nexbridge-emisiones": {
+   "motivo": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-nexbridge-emisiones.txt (SHA-256 da03fc9e04371bf1413d1f729dd466bd62ad821c25aed3f44aab429767f8f4c2, 2026-12-12T13:08:50Z)",
+   "url": "https://sv.nexbridge.finance/issuances",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:08:50Z",
+    "archivo": "fuentes/radar-nexbridge-emisiones.txt",
+    "sha256": "da03fc9e04371bf1413d1f729dd466bd62ad821c25aed3f44aab429767f8f4c2"
+   },
+   "literales": [
+    "CNAD: AD-00004",
+    "Último Precio $1.0737 Oferta Circulante 30,125,142 Valor Neto del Activo $32,345,568",
+    "iShares 0-1yr US Treasury ETF ISIN IE00BGSF1X88",
+    "NexPlace · USTBL/USDT",
+    "Bitfinex · USTBL/USDT",
+    "Coinstore · USTBL/USDT",
+    "XT · USTBL/USDT",
+    "svMSTR MicroStrategy Incorporated ACTIVO",
+    "svTSLA Tesla, Inc. ACTIVO",
+    "svNSDQ Invesco QQQ Trust ACTIVO",
+    "USYLD U.S. Yield Token",
+    "NexBridge Digital Financial Solutions S.A. de C.V.",
+    "regida exclusivamente por la ley salvadoreña",
+    "PRÓXIMAMENTE"
+   ]
+  },
+  "kucoin-anuncio-xstocks": {
+   "motivo": "La captura da la hora del anuncio en otro huso horario; leída otra vez con Chromium (hora de España).",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); nombres de personas retirados; copia en fuentes/radar-kucoin-anuncio-xstocks.txt (SHA-256 a8aee2aa5d915819d71f2edc73b7d338df8e40c39de5403cc98aff1c81bad067, 2026-12-12T13:08:07Z)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:08:07Z",
+    "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+    "sha256": "a8aee2aa5d915819d71f2edc73b7d338df8e40c39de5403cc98aff1c81bad067"
+   },
+   "literales": [
+    "01/12/2026, 03:27:00",
+    "GOOGLX/USDT, SPYX/USDT, QQQX/USDT, SNDKX/USDT y MUX/USDT",
+    "Red admitida: SOL-SPL",
+    "respaldado 1:1 por el activo subyacente",
+    "solo están disponibles para usuarios en jurisdicciones elegibles",
+    "volatilidad significativa en los precios"
+   ]
+  },
+  "plume-vaults": {
+   "motivo": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-plume-vaults.txt (SHA-256 7a733cb56f4341e9c8ac1d2245f39e46ceddb84b3d052572413b27c82f3af862, 2026-12-12T13:09:11Z)",
+   "url": "https://app.plume.org/vaults",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:09:11Z",
+    "archivo": "fuentes/radar-plume-vaults.txt",
+    "sha256": "7a733cb56f4341e9c8ac1d2245f39e46ceddb84b3d052572413b27c82f3af862"
+   },
+   "literales": [
+    "They are not offered nor sold in the U.S., to U.S. persons",
+    "$276.6M TVL",
+    "BlackOpal LiquidStone II",
+    "At capacity",
+    "Binance Wallet"
+   ]
+  },
+  "bitwise-pplus": {
+   "motivo": "Cifra del día: la captura y la lectura posterior pueden dar valores distintos (cambian a lo largo del día); vale la lectura con Chromium, contrastada con las comprobaciones de hoy.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bitwise-pplus.txt (SHA-256 3860dc1ce84da737db3aaf17e63138ca4ee2ce1687c8e3c88cfa69367a06ffd3, 2026-12-12T13:07:49Z)",
+   "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:07:49Z",
+    "archivo": "fuentes/radar-bitwise-pplus.txt",
+    "sha256": "3860dc1ce84da737db3aaf17e63138ca4ee2ce1687c8e3c88cfa69367a06ffd3"
+   },
+   "literales": [
+    "Bitwise Premium",
+    "Hastra PRIME, Huma PST, and sUSDai",
+    "September 22, 2026",
+    "~$100M",
+    "This vault is not available to U.S. persons",
+    "operated by Ember Protocol Inc., a company incorporated in Panama",
+    "Up to 5x",
+    "T+4 up to 25% of the vault, T+7 above 25%",
+    "15%, no hurdle",
+    "0.10%",
+    "$42.223M",
+    "risk of partial or total loss of deposited assets"
+   ]
+  },
+  "goidr-preguntas": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-goidr-preguntas.txt (SHA-256 730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d, 2026-12-12T13:09:42Z)",
+   "url": "https://goidr.co.id/faq",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T13:09:42Z",
+    "archivo": "fuentes/radar-goidr-preguntas.txt",
+    "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d"
+   },
+   "literales": [
+    "hasil kolaborasi antara Blocktogo dengan lembaga penyimpan emas",
+    "1 GOIDR merepresentasikan 1 gram emas",
+    "merk Galeri24 yang disimpan di Pegadaian",
+    "Anda dapat membeli GOIDR di Gudang Kripto dan Indodax",
+    "jaringan Polygon dengan standar ERC-20"
+   ]
+  },
+  "paxg-occ": {
+   "motivo": "La captura de la tarde no recibió el PDF de la lista del OCC (la respuesta no era un PDF); bajado después con curl, sí.",
+   "metodo": "PDF público bajado con curl (agente por defecto, sin sesión) y pasado a texto con pdftotext; la copia es un extracto con los pasajes citados; copia en fuentes/radar-paxg-occ.txt (SHA-256 ddf2d72d349d3995166b66f9ed588c47942fe345a211682aa5c74a1af71801ed, 2026-12-12T16:50:47Z)",
+   "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T16:50:47Z",
+    "archivo": "fuentes/radar-paxg-occ.txt",
+    "sha256": "ddf2d72d349d3995166b66f9ed588c47942fe345a211682aa5c74a1af71801ed"
+   },
+   "literales": [
+    "Trust Banks Active As of 11/30/2026",
+    "Paxos Trust Company, National Association"
+   ]
+  }
+ },
+ "sustituciones": {},
+ "fuentesNuevas": [
+  {
+   "plataforma": "etherfuse",
+   "fuente": {
+    "id": "etherfuse-legal",
+    "tipo": "empresa",
+    "titulo": "Etherfuse · Preguntas legales",
+    "url": "https://etherfuse.com/es/legal/legal-qa"
+   },
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-12T14:22:43Z",
+    "archivo": "fuentes/etherfuse-legal.txt",
+    "sha256": "28ec3d1e81474aab5d9712fc4168796c603c376ab3cbe37695a44d600582d6f1"
+   },
+   "comprobaciones": [
+    "Etherfuse Mx, S\\.A\\. de C\\.V\\.",
+    "Resolution P090/2024",
+    "does not require authorization, registration or concession",
+    "upon payment made by the customer through USDC",
+    "private and direct invitation",
+    "Etherfuse services are not available to individuals in the following countries",
+    "Russian Federation; Somalia; South Sudan; Sudan; Syrian Arab Republic; United States; Venezuela; Yemen",
+    "you will be only able to generate a profile on the platform in the event that the Company successfully verifies the data"
+   ]
+  }
+ ],
+ "retiradas": {},
+ "plataformas": {
+  "etherfuse": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "La web presenta sus bonos soberanos tokenizados, que llama «Stablebonds», para tesorerías de empresas, fintechs y remesadoras, y remite a su aplicación a quien compra para sí. Según sus preguntas legales, se compran en su plataforma pagando con USDC.",
+    "fuentes": [
+     "etherfuse-web",
+     "etherfuse-legal"
+    ]
+   },
+   "licenciaRegistro": {
+    "estado": "sin_registro_declarado",
+    "detalle": "Sus preguntas legales identifican a Etherfuse Mx, S.A. de C.V., sociedad mexicana, y dicen que el supervisor mexicano (CNBV) resolvió el 16/04/2024 que los tokens de Etherfuse Liquid, de su mismo grupo, no necesitan autorización, registro ni concesión. Lo dice la empresa: no hemos leído esa resolución, y no es una licencia.",
+    "fuentes": [
+     "etherfuse-legal"
+    ]
+   },
+   "acceso": {
+    "estado": "no_verificable",
+    "detalle": "Sus preguntas legales dicen que no atiende a particulares de 23 países, entre ellos Estados Unidos. España no está en esa lista, pero eso no confirma que se pueda contratar: verifica la identidad antes del alta, dice que lo ofrece solo por invitación privada y directa, y no hemos comprobado ese paso.",
+    "fuentes": [
+     "etherfuse-legal"
+    ]
+   },
+   "alertasCriticas": [
+    {
+     "codigo": "fuera_ue",
+     "detalle": "Etherfuse Mx, S.A. de C.V. es una sociedad mexicana sin licencia financiera: según su web, el supervisor mexicano resolvió que sus tokens no la necesitan. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+     "fuentes": [
+      "etherfuse-legal"
+     ]
+    }
+   ]
+  }
+ },
+ "textosEn": {
+  "La web presenta sus bonos soberanos tokenizados, que llama «Stablebonds», para tesorerías de empresas, fintechs y remesadoras, y remite a su aplicación a quien compra para sí. Según sus preguntas legales, se compran en su plataforma pagando con USDC.": "The website presents its tokenised sovereign bonds, which it calls “Stablebonds”, for the treasuries of companies, fintechs and remittance firms, and points anyone buying for themselves to its app. According to its legal Q&A, they are bought on its platform by paying in USDC.",
+  "Sus preguntas legales identifican a Etherfuse Mx, S.A. de C.V., sociedad mexicana, y dicen que el supervisor mexicano (CNBV) resolvió el 16/04/2024 que los tokens de Etherfuse Liquid, de su mismo grupo, no necesitan autorización, registro ni concesión. Lo dice la empresa: no hemos leído esa resolución, y no es una licencia.": "Its legal Q&A names Etherfuse Mx, S.A. de C.V., a Mexican company, and says the Mexican supervisor (CNBV) resolved on 16/04/2024 that the tokens of Etherfuse Liquid, in the same group, need no authorisation, registration or concession. That is what the company says: we have not read that resolution, and it is not a licence.",
+  "Sus preguntas legales dicen que no atiende a particulares de 23 países, entre ellos Estados Unidos. España no está en esa lista, pero eso no confirma que se pueda contratar: verifica la identidad antes del alta, dice que lo ofrece solo por invitación privada y directa, y no hemos comprobado ese paso.": "Its legal Q&A says it does not serve individuals from 23 countries, including the United States. Spain is not on that list, but that does not confirm you can sign up: it verifies your identity before opening an account, says it offers the service only by private and direct invitation, and we have not checked that step.",
+  "Etherfuse Mx, S.A. de C.V. es una sociedad mexicana sin licencia financiera: según su web, el supervisor mexicano resolvió que sus tokens no la necesitan. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.": "Etherfuse Mx, S.A. de C.V. is a Mexican company with no financial licence: according to its website, the Mexican supervisor resolved that its tokens do not need one. It has no European prospectus or KID and the CNMV does not supervise it: what it offers is governed by the law of its own country."
+ }
+}

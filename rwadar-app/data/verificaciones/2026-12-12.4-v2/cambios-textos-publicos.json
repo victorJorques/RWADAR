@@ -1,0 +1,60 @@
+{
+ "fecha": "2026-12-12",
+ "cambios": [
+  {
+   "slug": "etherfuse",
+   "campo": "nota",
+   "antes": "Deuda pública tokenizada para la tesorería y el «float» de empresas.",
+   "ahora": "Deuda pública tokenizada (los «Stablebonds») pensada sobre todo para la tesorería de empresas, fintechs y remesadoras. Su web también deja empezar a particulares desde su aplicación, salvo a los residentes de los 23 países que excluye.",
+   "ahoraEn": "Tokenised government debt (“Stablebonds”) aimed mainly at the treasuries of companies, fintechs and remittance firms. Its website also lets individuals start from its app, except residents of the 23 countries it excludes.",
+   "fuente": {
+    "id": "etherfuse-web",
+    "url": "https://etherfuse.com/es",
+    "literal": "¿Compras para ti? Comienza en la app →",
+    "horaUtc": "2026-12-12T16:53:38Z"
+   },
+   "fuentesAdicionales": [
+    {
+     "id": "etherfuse-web",
+     "url": "https://etherfuse.com/es",
+     "literal": "A quién apoyamos Fintechs y neobancos",
+     "horaUtc": "2026-12-12T16:53:38Z"
+    },
+    {
+     "id": "etherfuse-web",
+     "url": "https://etherfuse.com/es",
+     "literal": "Tesorerías corporativas",
+     "horaUtc": "2026-12-12T16:53:38Z"
+    },
+    {
+     "id": "etherfuse-legal",
+     "url": "https://etherfuse.com/es/legal/legal-qa",
+     "literal": "Etherfuse services are not available to individuals in the following countries:",
+     "horaUtc": "2026-12-12T14:22:43Z"
+    }
+   ],
+   "motivo": "La nota decía que era solo para empresas. Su portada remite a su aplicación a quien compra para sí y sus preguntas legales dan la lista de países a cuyos particulares no atiende: atiende a particulares de los demás."
+  },
+  {
+   "slug": "etherfuse",
+   "campo": "acceso",
+   "antes": "Empresas",
+   "ahora": "Minorista",
+   "fuente": {
+    "id": "etherfuse-legal",
+    "url": "https://etherfuse.com/es/legal/legal-qa",
+    "literal": "Etherfuse services are not available to individuals in the following countries:",
+    "horaUtc": "2026-12-12T14:22:43Z"
+   },
+   "fuentesAdicionales": [
+    {
+     "id": "etherfuse-web",
+     "url": "https://etherfuse.com/es",
+     "literal": "¿Compras para ti? Comienza en la app →",
+     "horaUtc": "2026-12-12T16:53:38Z"
+    }
+   ],
+   "motivo": "Decía «Empresas». Etherfuse atiende también a particulares (salvo a los de 23 países), como dicen sus cinco fichas publicadas hoy."
+  }
+ ]
+}

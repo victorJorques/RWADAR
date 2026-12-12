@@ -1,0 +1,36 @@
+{
+  "tipo": "documental",
+  "fecha": "2026-12-12",
+  "etiqueta": "2026-12-12.4",
+  "revisionAnterior": "f93eb624-b7b8-1f69-732b-d3b83eaf160f",
+  "revisionNueva": "85351b8d-7e8c-dd27-7695-6839ebdd29e0",
+  "decision": "Orden de la dirección del 12/12/2026 («corrige los textos que estén mal»), cuarta entrega del día, sobre la 2026-12-12.3 publicada. Se corrigen los cuatro textos del radar de Etherfuse, que contradecían a sus cinco fichas publicadas hoy: decían que su web no identifica a la sociedad emisora y que no atiende a particulares. Sus preguntas legales, leídas hoy, identifican a Etherfuse Mx, S.A. de C.V., citan la resolución del supervisor mexicano del 16/04/2024 y dan la lista de 23 países a cuyos particulares no atiende. Entra esa página como fuente nueva del radar y el radar se comprueba entero (327 fuentes; 13 por lectura a mano de hoy). No cambia ninguna oferta, cifra ni fecha de ficha; no entra ni sale ninguna oferta ni plataforma. La nota y el acceso de la tabla base van aparte, en la migración 51. Cartagena 16, idéntica y la primera; Hausera, idéntica.",
+  "archivos": {
+    "altas.json": "59150594dd144e62825ed0dc2fa0de087b6a1b94c35c0c4d438cd10460a412a1",
+    "cambios-radar.json": "15478c1e4f29fbe24cd042ec751bedc97e2faf62aa24ea2c82f1fb789e38f2fd",
+    "radar-contraste-2026-12-12.json": "3eff897bbda6ee2406dfb11e22e066ef5dfdcffb5c08e6258da499a8c40e8236",
+    "fuentes/lecturas-radar-2026-12-12.json": "3604cf5063b2ab7b4769ad68fd0f235569b6ecae6f0c8498d2f5d0f745bf0153"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": []
+  },
+  "actualizaciones": [],
+  "notas": {},
+  "descartes": {},
+  "retiradas": [],
+  "cierres": {},
+  "cambiosRadar": [
+    "etherfuse"
+  ],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": true,
+  "lecturasNoValidas": [],
+  "colecciones": {
+    "principales": 43,
+    "secundario": 25,
+    "en_camino": 5
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-12T16:53:05Z – 2026-12-12T16:53:10Z"
+}

@@ -59,6 +59,12 @@ name: Textos del radar (base)
 # de la FSRA) y el de Libeara (licencia en el directorio de la MAS). Antes,
 # ahora y fuente: rwadar-app/data/verificaciones/2026-12-12-v2/textos-radar-50.json.
 #
+# Desde el 12/12/2026, también la 51 (ensayo-51, verificar-51, aplicar-51):
+# la nota y el acceso de Etherfuse, que decían que era solo para empresas
+# cuando sus fichas y sus preguntas legales dicen que atiende a particulares
+# salvo en 23 países (orden de la dirección del 12/12/2026). Antes, ahora y
+# fuente: rwadar-app/data/verificaciones/2026-12-12.4-v2/textos-radar-51.json.
+#
 # Usa los secretos de la copia de seguridad: SUPABASE_DB_URL y COPIA_CLAVE.
 
 on:
@@ -90,8 +96,11 @@ on:
           - ensayo-50
           - verificar-50
           - aplicar-50
+          - ensayo-51
+          - verificar-51
+          - aplicar-51
       confirmar:
-        description: 'Escribe TEXTOS para aplicar-38, aplicar-43, aplicar-46, aplicar-47, aplicar-48, aplicar-49 o aplicar-50 (no hace falta para los ensayos ni para verificar)'
+        description: 'Escribe TEXTOS para aplicar-38, aplicar-43, aplicar-46, aplicar-47, aplicar-48, aplicar-49, aplicar-50 o aplicar-51 (no hace falta para los ensayos ni para verificar)'
         required: false
         type: string
 
@@ -138,6 +147,7 @@ jobs:
           V48="$D/48_textos_radar_verificar.sql"
           V49="$D/49_textos_radar_verificar.sql"
           V50="$D/50_textos_radar_verificar.sql"
+          V51="$D/51_textos_radar_verificar.sql"
           ENSAYO=no; COPIA=no; SQL=""; VER="$V38"
           case "$ACCION" in
             ensayo-38)    SQL="$D/38_textos_radar.sql"; CAMBIA=no; ENSAYO=si ;;
@@ -161,6 +171,9 @@ jobs:
             ensayo-50)    SQL="$D/50_textos_radar.sql"; CAMBIA=no; ENSAYO=si; VER="$V50" ;;
             verificar-50) SQL="$V50";                   CAMBIA=no; VER="$V50" ;;
             aplicar-50)   SQL="$D/50_textos_radar.sql"; CAMBIA=si; COPIA=si; VER="$V50" ;;
+            ensayo-51)    SQL="$D/51_textos_radar.sql"; CAMBIA=no; ENSAYO=si; VER="$V51" ;;
+            verificar-51) SQL="$V51";                   CAMBIA=no; VER="$V51" ;;
+            aplicar-51)   SQL="$D/51_textos_radar.sql"; CAMBIA=si; COPIA=si; VER="$V51" ;;
             *) echo "Acción no válida: $ACCION"; exit 1 ;;
           esac
           test -f "$SQL" || { echo "No existe $SQL"; exit 1; }

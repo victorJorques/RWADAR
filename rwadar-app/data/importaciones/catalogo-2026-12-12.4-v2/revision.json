@@ -1,0 +1,33 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "85351b8d-7e8c-dd27-7695-6839ebdd29e0",
+  "hash": "85351b8d7e8cdd2776956839ebdd29e0563e0c290335d584c65ed02788d4353b",
+  "revisionAnterior": "f93eb624-b7b8-1f69-732b-d3b83eaf160f",
+  "hashRevisionAnterior": "f93eb624b7b81f69732bd3b83eaf160fa887dfbb8e197e4ac8ef26956f08ed4a",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-12.4-v2/lectura-publica/",
+  "etiqueta": "2026-12-12.4",
+  "fechaRadar": "2026-12-12",
+  "revisionDocumental": "2026-12-12",
+  "plataformas": 147,
+  "ofertas": 73,
+  "colecciones": {
+    "principales": 43,
+    "secundario": 25,
+    "en_camino": 5
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-16",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cierres": {},
+  "radarComprobadoEntero": true,
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

@@ -6,6 +6,24 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 12 de diciembre de 2026 (114) · Claude · Entrega 2026-12-12.4 y migración 51: los textos de la plataforma Etherfuse
+
+- **Por qué:** quedaba de la entrada 113. La tarjeta de Etherfuse en «Plataformas» decía «no a particulares» y «la web no
+  identifica la sociedad emisora», y sus cinco fichas publicadas hoy dicen lo contrario. Víctor: «Corrige los textos que
+  estén mal».
+- **Qué se hizo:** entrega `2026-12-12.4` (revisión `85351b8d-7e8c-dd27-7695-6839ebdd29e0`, sobre la `f93eb624`): los
+  cuatro bloques del radar de Etherfuse (actividad, licencia, acceso y alerta) y una fuente nueva, `etherfuse-legal`
+  (sus preguntas legales). Ninguna oferta cambia. Radar comprobado entero con la captura de la tarde: 327 de 327 (13 por
+  lectura a mano de hoy). **Migración 51** (`db/51_textos_radar.sql`, acciones `ensayo-51`, `verificar-51` y
+  `aplicar-51` de «Textos del radar (base)»): nota y acceso («Empresas» → «Minorista») de la tabla base. Prueba
+  `rwadar-app/probar-textos-radar-51.mjs`. Antes y ahora, en
+  `rwadar-app/data/verificaciones/2026-12-12.4-v2/INFORME.md`.
+- **Tropiezo:** `altas.py` (copiado de la `.3`) vuelve a escribir `comprobaciones-nuevas.json` y `textos-en-nuevos.json`
+  vacíos y pisaba los de `cambios-radar.py`; en la `.4` ya no los escribe.
+- **Barrido de la tarde (16:47 UTC):** nada del sector fechado el 12/12 (sábado) en ESMA, HKMA, SFC, BCE, Gobierno de
+  Hong Kong, PR Newswire ni Zawya; SEC 403 y MAS «servicio no disponible», sin eludir. No se añade ninguna noticia.
+- **Inglés del radar:** +5 textos (1.055).
+
 ## 12 de diciembre de 2026 (113) · Claude · Entrega 2026-12-12.3: textos corregidos de las 19 fichas nuevas, y todo publicado
 
 - **Por qué:** con las 19 ofertas ya publicadas (entrada 112), Víctor: «Corrige los textos que estén mal».

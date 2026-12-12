@@ -1,0 +1,123 @@
+{
+ "radar-spiko-regafi-pasaporte-es": {
+  "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+  "horaUtc": "2026-12-12T13:09:48Z",
+  "http": 200,
+  "archivo": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+  "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-shard-web": {
+  "url": "https://shard.africa/",
+  "horaUtc": "2026-12-12T13:09:48Z",
+  "http": 200,
+  "archivo": "fuentes/radar-shard-web.txt",
+  "sha256": "ea68002b6bb4fa05abe98607e475335489c266aae0183f7a31006a957a86eec8",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-colb-web": {
+  "url": "https://www.colb.finance/",
+  "horaUtc": "2026-12-12T13:09:34Z",
+  "http": 200,
+  "archivo": "fuentes/radar-colb-web.txt",
+  "sha256": "43e448d242d674ac2416350dfc85269f7893f0e6ef8d9dd87b1bd19b91564c00",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-12T13:09:29Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-duk.txt",
+  "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-12T13:08:00Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-c16-emision.txt",
+  "sha256": "72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-tribe-web": {
+  "url": "https://tribeinvest.co/",
+  "horaUtc": "2026-12-12T13:09:46Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tribe-web.txt",
+  "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-edinet-dsquare-shinsapporo-registro": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "horaUtc": "2026-12-12T13:09:50Z",
+  "http": 200,
+  "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+  "sha256": "f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-nexbridge-emisiones": {
+  "url": "https://sv.nexbridge.finance/issuances",
+  "horaUtc": "2026-12-12T13:08:50Z",
+  "http": 200,
+  "archivo": "fuentes/radar-nexbridge-emisiones.txt",
+  "sha256": "da03fc9e04371bf1413d1f729dd466bd62ad821c25aed3f44aab429767f8f4c2",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-kucoin-anuncio-xstocks": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+  "horaUtc": "2026-12-12T13:08:07Z",
+  "http": 200,
+  "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+  "sha256": "a8aee2aa5d915819d71f2edc73b7d338df8e40c39de5403cc98aff1c81bad067",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-plume-vaults": {
+  "url": "https://app.plume.org/vaults",
+  "horaUtc": "2026-12-12T13:09:11Z",
+  "http": 200,
+  "archivo": "fuentes/radar-plume-vaults.txt",
+  "sha256": "7a733cb56f4341e9c8ac1d2245f39e46ceddb84b3d052572413b27c82f3af862",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-bitwise-pplus": {
+  "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+  "horaUtc": "2026-12-12T13:07:49Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bitwise-pplus.txt",
+  "sha256": "3860dc1ce84da737db3aaf17e63138ca4ee2ce1687c8e3c88cfa69367a06ffd3",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-goidr-preguntas": {
+  "url": "https://goidr.co.id/faq",
+  "horaUtc": "2026-12-12T13:09:42Z",
+  "http": 200,
+  "archivo": "fuentes/radar-goidr-preguntas.txt",
+  "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d",
+  "nota": "copia de la lectura de la mañana (entrega 2026-12-12)"
+ },
+ "radar-paxg-occ": {
+  "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+  "horaUtc": "2026-12-12T16:50:47Z",
+  "http": 200,
+  "archivo": "fuentes/radar-paxg-occ.txt",
+  "sha256": "ddf2d72d349d3995166b66f9ed588c47942fe345a211682aa5c74a1af71801ed",
+  "nota": "extracto del PDF (pdftotext); curl con su agente por defecto, sin sesión"
+ },
+ "etherfuse-legal": {
+  "url": "https://etherfuse.com/es/legal/legal-qa",
+  "horaUtc": "2026-12-12T14:22:43Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-legal.txt",
+  "sha256": "28ec3d1e81474aab5d9712fc4168796c603c376ab3cbe37695a44d600582d6f1",
+  "nota": "texto visible con Chromium, sin sesión; copia sin nombres de personas ni direcciones de contrato (recortar-copias.py)",
+  "sha256Lectura": "68d58f6e52e3e1ac55a3ae37cd2844e9d6b4599c88e0d8b624ecfa520cc29c1f"
+ },
+ "etherfuse-web": {
+  "url": "https://etherfuse.com/es",
+  "horaUtc": "2026-12-12T16:53:38Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-web.txt",
+  "sha256": "98bfda60a9541ce95265a2364d59dadab5c6bbbebd083458bc3176b811fbd484",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}
