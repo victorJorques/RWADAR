@@ -378,13 +378,6 @@
    "concepto": "el puente de piedra de Nihonbashi, en Tokio, bajo la autopista elevada, con edificios de oficinas detrás, imagen genérica; no una empresa del fondo",
    "prompt": "the old stone arch bridge of Nihonbashi in Tokyo over a quiet canal under an elevated expressway, office buildings behind, early morning light, no signs, no people"
   },
-  "norvault-bacon-series-001": {
-   "modelo": "realvisxl",
-   "semilla": 1631,
-   "encuadre": "70% 55%",
-   "concepto": "una galería de arte vacía de paredes blancas con cuadros abstractos colgados, imagen genérica; no la obra de la nota",
-   "prompt": "an empty contemporary art gallery with white walls, light wooden floor and three large abstract paintings in muted colours hanging on the walls, soft daylight from skylights, no text, no people"
-  },
   "spiko-smart-cash-dolar": {
    "modelo": "realvisxl",
    "semilla": 1451,
