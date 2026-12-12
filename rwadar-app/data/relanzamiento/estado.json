@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-12 (147 plataformas, 54 ofertas) y noticias del 12/12",
+  "nota": "Catálogo 2026-12-12.2 (73 ofertas, revisión 890e2c89) sincronizado tras aplicar",
   "revisionAprobada": {
-    "commit": "09f27cbc516417d9ced6cb93ece5733f10dc0a6e",
-    "contenidoSha256": "sha256:cd3207469977199fc5aed76abc1f189a6c32aa8384708869f0d57c0ca7b5f1f1",
+    "commit": "f9cb7df1b951eb444bcda1ea879194beb336571f",
+    "contenidoSha256": "sha256:98a2bf56d92e1a31d2be3030de713522c825f427e1837f2dea8135e0ac3fd61d",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
