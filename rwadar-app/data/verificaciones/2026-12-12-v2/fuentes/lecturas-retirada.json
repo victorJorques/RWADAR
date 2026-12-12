@@ -1,0 +1,11 @@
+{
+ "norvault-ritzau-prorroga": {
+  "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+  "horaUtc": "2026-12-12T13:09:44Z",
+  "http": 200,
+  "archivo": "fuentes/norvault-ritzau-prorroga.txt",
+  "sha256": "f74d44f22f3a7650b4a9a6fce457521b08a232480b2ac4a968b8b8e08410a350",
+  "nota": "texto visible con Chromium, sin sesión; copia con el nombre de una persona recortado (la huella de la lectura completa está en sha256Lectura)",
+  "sha256Lectura": "893139740a9480c307df42584a3e5f30b721fdea00779f17dc4cfc5b3b8f91c8"
+ }
+}

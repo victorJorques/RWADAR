@@ -1,0 +1,378 @@
+Blog
+
+Contacto
+
+ES
+
+TOKENIZATION AS A SERVICE
+
+Convertí tus bienes en una oportunidad de inversión
+
+Tokenizá tus activos para desbloquear capital.
+
+Contanos tu proyecto
+
+ANTES DE LANZAR
+
+Cómo un activo se convierte en inversión
+
+Cuatro frentes que tienen que funcionar juntos desde el primer día, coordinados en una sola infraestructura.
+
+Modelo económico
+Estructura legal
+Tecnología
+Operaciones
+Activo tokenizado
+ID R3A-0001
+Modelo económico
+Que la inversión tenga sentido para el emisor y para el inversor.
+Modelo de negocio del activo
+Rendimiento y distribuciones
+Condiciones del token
+Integrando modelo económico
+CONECTÁ CADA ETAPA EN UN SOLO PROCESO SIMPLE, DESDE LA ESTRUCTURA DEL ACTIVO HASTA SU OPERACIÓN.
+CONECTÁ CADA ETAPA EN UN SOLO PROCESO SIMPLE, DESDE LA ESTRUCTURA DEL ACTIVO HASTA SU OPERACIÓN.
+CONECTÁ CADA ETAPA EN UN SOLO PROCESO SIMPLE, DESDE LA ESTRUCTURA DEL ACTIVO HASTA SU OPERACIÓN.
+CONECTÁ CADA ETAPA EN UN SOLO PROCESO SIMPLE, DESDE LA ESTRUCTURA DEL ACTIVO HASTA SU OPERACIÓN.
+CONECTÁ CADA ETAPA EN UN SOLO PROCESO SIMPLE, DESDE LA ESTRUCTURA DEL ACTIVO HASTA SU OPERACIÓN.
+CONECTÁ CADA ETAPA EN UN SOLO PROCESO SIMPLE, DESDE LA ESTRUCTURA DEL ACTIVO HASTA SU OPERACIÓN.
+
+QUÉ PODÉS CONSTRUIR
+
+¿Cómo puede avanzar tu empresa?
+
+Combiná capacidades tecnológicas, de compliance y operativas según la estructura jurídica de tu emisión, la forma de implementación que elijas y la etapa de tu proyecto.
+
+Elegí tu modelo
+
+Estructura jurídica: Oferta pública, Oferta privada, Emisión internacional
+Forma de implementación: Marca Blanca, Integración por API, Marketplace, Módulos individuales
+Etapa: Idea, En desarrollo, En operación
+FORMA DE IMPLEMENTACIÓN
+Marca Blanca
+Integración por API
+Marketplace
+Módulos individuales
+ETAPA
+Idea
+En desarrollo
+En operación
+ESTRUCTURA JURÍDICA
+Oferta pública
+Oferta privada
+Emisión internacional
+FORMA DE IMPLEMENTACIÓN
+Marca Blanca
+Integración por API
+Marketplace
+Módulos individuales
+ETAPA
+Idea
+En desarrollo
+En operación
+
+FORMAS DE IMPLEMENTACIÓN
+
+¿Cómo querés implementar tu solución?
+
+MARCA BLANCA
+
+Tu marca. Nuestra infraestructura.
+
+Lanzá una plataforma de activos tokenizados alineada con tu modelo comercial y operá con tu propia marca.
+
+Quiero lanzar mi plataforma
+
+Integración por API
+
+Construí sobre nuestra infraestructura dentro de tu producto o plataforma.
+
+Integrar por API
+
+Marketplace
+
+Utilizá nuestro canal cuando necesites una distribución existente.
+
+Ver marketplace
+
+Módulos individuales
+
+Integrá solamente los componentes específicos que necesitás.
+
+Ver módulos
+
+ARQUITECTURA
+
+Una infraestructura completa, segura y personalizable
+Foundation
+
+Estructurá el activo y su marco operativo.
+
+Estructuración del activo
+Modelo económico
+Documentación y reglas
+Core
+
+Construí la capa tecnológica.
+
+Tokenización y smart contracts
+Oráculo · Información del activo real
+Datos, pagos y seguridad
+Operations
+
+Operá el ciclo de vida del activo.
+
+Registro · KYC y onboarding
+Reporting y distribuciones
+Seguimiento de la operación
+
+CÓMO TRABAJAMOS
+
+Te acompañamos en donde nos necesitás
+01
+Evaluamos el modelo de negocio
+
+Analizamos el activo, tus objetivos y las capacidades existentes para definir el mejor camino.
+
+02
+Diseñamos la solución
+
+Definimos las capas legal, económica y tecnológica, junto con los módulos y el modelo de implementación.
+
+03
+Integramos la infraestructura
+
+Configuramos tokenización, datos, compliance, pagos fiat y experiencia de usuario de punta a punta.
+
+04
+Lanzamos la operación
+
+Implementamos el canal de preferencia y dejamos tu solución lista para operar y crecer.
+
+05
+Acompañamos el ciclo
+
+Integramos reporting, distribuciones, actualizaciones y cierre del activo durante todo el ciclo operativo.
+
+CASOS DE APLICACIÓN
+
+Qué activos
+estamos tokenizando
+01
+Minería
+Proyectos extractivos con respaldo en producción futura o activos físicos.
+02
+Energía
+Proyectos solares, eólicos y de infraestructura con generación de flujos predecibles.
+03
+Producción
+Activos industriales y procesos productivos con capacidad de generar rendimiento.
+04
+Real Estate
+Desarrollos residenciales, comerciales o unidades funcionales con valorización o renta.
+05
+Agro
+Proyectos agrícolas y ganaderos, estructurados según su ciclo productivo y modelo comercial.
+06
+Activos verdes
+Proyectos con impacto ambiental medible, como reforestación, conservación o créditos de carbono.
+
+EN NÚMEROS
+
+Activos reales, resultados reales
+Sold out en
+24 h
+0
+h
+Tokenización de Yerba Mathienzo, colocada al 100 %.
++
++100
+0
+Proyectos diseñados
+17
+0
+Proyectos tokenizados
+10
+0
+Clientes
+6
+0
+Industrias
+
+ECOSISTEMA
+
+Un ecosistema que ya está operando
+
+Empresas que tokenizan con R3AL y proveedores que sostienen cada frente de la infraestructura.
+
+CLIENTES
+
+Barrio ecuestre en Pilar
+
+Yerba mate
+
+Café de especialidad
+
+Real estate
+
+Envases industriales
+
+Plataforma White Label
+
+Plataforma White Label
+
+Barrio ecuestre en Pilar
+
+Yerba mate
+
+Café de especialidad
+
+Real estate
+
+Envases industriales
+
+Plataforma White Label
+
+Plataforma White Label
+
+ALIADOS
+
+Custodia de activos digitales
+
+Verificación de identidad
+
+Red para emitir los tokens
+
+Red para emitir los tokens
+
+Rampa de entrada y salida
+
+Pagos con cripto
+
+Oráculos
+
+Escaneo de wallets
+
+Custodia de activos digitales
+
+Verificación de identidad
+
+Red para emitir los tokens
+
+Red para emitir los tokens
+
+Rampa de entrada y salida
+
+Pagos con cripto
+
+Oráculos
+
+Escaneo de wallets
+
+PRENSA
+
+Cobertura destacada
+El Debate Pregón
+·
+01 DIC 2026
+Paraná será sede del Seminario Nacional de Presupuesto Público con destacados economistas y especialistas
+Revista Mercado
+·
+27 NOV 2025
+R3al Blocks se integra como miniapp en Lemon y habilita inversiones tokenizadas desde la aplicación
+MDZ
+·
+05 OCT 2025
+Argentina lanzó la primera yerba mate tokenizada del mundo y se vendió en menos de 24 horas
+iProfesional
+·
+28 SEP 2025
+La primera yerba mate tokenizada del mundo: récord de ventas y una nueva puerta para ganar dólares
+Infobae
+·
+04 JUL 2025
+Una experta en blockchain explicó cómo la tokenización puede democratizar la inversión en campos, inmuebles y otros mercados
+La Nación
+·
+27 JUN 2025
+La regulación del mercado de capitales que pateó el tablero de las inversiones inmobiliarias
+Ver todas
+
+NUESTRO EQUIPO
+
+El equipo que impulsa la visión
+
+Conocé a las personas que combinan experiencia en tecnología, finanzas y blockchain.
+
+[nombre recortado]
+Chief Executive Officer
+Líder de R3al Blocks. Pionera en web3, miembro del laboratorio de seguridad de IBM y oradora en la Asamblea General de las Naciones Unidas.
+LinkedIn
+[nombre recortado]
+Chief Finance Officer
+Líder de la visión financiera de R3al Blocks. Experto en economía con gran conocimiento en resiliencia financiera en un país en vías de desarrollo.
+LinkedIn
+[nombre recortado]
+Chief Technology Officer
+Líder del equipo tecnológico. Ingeniera informática con experiencia en web, seguridad, blockchain e AI. Dirige la innovación y excelencia del equipo.
+LinkedIn
+[nombre recortado]
+Chief Product Officer
+Líder de la estrategia de producto. Economista y experta en productos financieros, con una década desarrollando soluciones de riesgo y regulación para bancos globales.
+LinkedIn
+[nombre recortado]
+Chief Investment Officer
+Líder de la estrategia de inversión. Exinversor de Wall Street, estructura alianzas institucionales e inversiones tokenizadas, conectando activos reales con inversores globales.
+LinkedIn
+Diana Taborda
+Business Development Lead
+Economista y consultora de estrategia con más de 20 años de experiencia entre Latinoamérica y Europa, liderando proyectos de transformación financiera.
+LinkedIn
+
+EMPECEMOS
+
+¿Listo para llevar tu negocio
+al mundo tokenizado?
+
+Contanos qué activo querés tokenizar y te ayudamos a definir el próximo paso para estructurarlo, emitirlo y llevarlo al mercado.
+
+Diseñemos tu solución
+Tu activo
+01 / 03
+En curso
+
+PLATAFORMA
+
+Solución
+
+Arquitectura
+
+EXPLORAR
+
+Industrias
+
+Prensa
+
+Contacto
+
+RECURSOS
+
+Blog
+
+YouTube / Webinars
+
+Instagram
+
+CONECTAR
+
+hello@r3alblocks.io
+
+WhatsApp
+
+Infraestructura para estructurar, emitir y operar activos reales tokenizados.
+
+R3AL Business © 2026
+
+Políticas de privacidad
+
+Términos y condiciones

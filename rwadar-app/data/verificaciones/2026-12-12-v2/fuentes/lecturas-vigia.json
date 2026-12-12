@@ -1,0 +1,886 @@
+{
+ "vigia-ethereum-rpc-publicnode-com-1": {
+  "url": "https://ethereum-rpc.publicnode.com",
+  "metodo": "POST",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/d75226bb02bef50a75d5dc3c58e01a8ffc3a4a00cd8073caee468b56d3f5c54b.bin",
+  "sha256": "d75226bb02bef50a75d5dc3c58e01a8ffc3a4a00cd8073caee468b56d3f5c54b",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-prod-website-files-com-1": {
+  "url": "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/69c684c9cf6e1070cfdd8851_Backed%20Assets_Final%20Terms%20Nr%20159%20(LITEx)_20260326.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/85b56d11920c9641dcf95f28ca7aa030d53bef0f5729df8f2e252c1c9d0fde5a.bin",
+  "sha256": "85b56d11920c9641dcf95f28ca7aa030d53bef0f5729df8f2e252c1c9d0fde5a",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-ethereum-rpc-publicnode-com-2": {
+  "url": "https://ethereum-rpc.publicnode.com",
+  "metodo": "POST",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/8e53d028fd23255210f4e9b18864a0d79b3b0207be01e2d76087fb27a6b4c74c.bin",
+  "sha256": "8e53d028fd23255210f4e9b18864a0d79b3b0207be01e2d76087fb27a6b4c74c",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-www-mfsa-mt-1": {
+  "url": "https://www.mfsa.mt/wp-content/uploads/2026/05/Backed-Assets-JE-Limited-Base-Prospectus-Document-dated-08-May-2026.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/47be92729ffec7b9bae6c6b6141b1d16b571c787170b570a8f59a03459f008b3.bin",
+  "sha256": "47be92729ffec7b9bae6c6b6141b1d16b571c787170b570a8f59a03459f008b3",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-ethereum-rpc-publicnode-com-3": {
+  "url": "https://ethereum-rpc.publicnode.com",
+  "metodo": "POST",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/68139cfb9651f0980fb621c3910614f0b02614af9b45d291a9cb01e7f9e2845a.bin",
+  "sha256": "68139cfb9651f0980fb621c3910614f0b02614af9b45d291a9cb01e7f9e2845a",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-1": {
+  "url": "https://cdn.brickwise.at/55386e50-130d-42bd-a39e-f3d7d4972196.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/82527141de87db307f45f35677f1b3f7636bc1f422637217a83b233c909e3101.bin",
+  "sha256": "82527141de87db307f45f35677f1b3f7636bc1f422637217a83b233c909e3101",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-3475141875-files-gitbook-io-1": {
+  "url": "https://3475141875-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FMndxFHqGeA4nzBBeKDTV%2Fuploads%2FUDquVH8yRhSxnVqxp0X4%2F20260714_mTBILL_FT_signed_final.pdf?alt=media",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/b1e58001ec0f688aedc266ec63a37026e5fcf3f720f930f3aff5403036b3944a.bin",
+  "sha256": "b1e58001ec0f688aedc266ec63a37026e5fcf3f720f930f3aff5403036b3944a",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-robinhood-com-1": {
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/stock_tokens_kid_eu.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/d744e3ac63962771cb3ea745e2b8e72b3ccf9d0cd0fc3972b6e59733eecaee96.bin",
+  "sha256": "d744e3ac63962771cb3ea745e2b8e72b3ccf9d0cd0fc3972b6e59733eecaee96",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-www-mfsa-mt-2": {
+  "url": "https://www.mfsa.mt/wp-content/uploads/2026/10/Backed-Assets-JE-Limited-Second-Supplement-Document-dated-29-September-2026.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/acb0376b2b87f62de152d94130b4613badb17e64a06194c25ae27840f11a0a71.bin",
+  "sha256": "acb0376b2b87f62de152d94130b4613badb17e64a06194c25ae27840f11a0a71",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-ethereum-rpc-publicnode-com-4": {
+  "url": "https://ethereum-rpc.publicnode.com",
+  "metodo": "POST",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/27d4ef32623629b7722042e55660a5f1be1e3c66aa3409ac509257491511fe12.bin",
+  "sha256": "27d4ef32623629b7722042e55660a5f1be1e3c66aa3409ac509257491511fe12",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-robinhood-com-2": {
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/fee_schedule_EU.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/614b0f5b0019b6b7a84a698a567258868072ce6450c262a36c78d7452c503228.bin",
+  "sha256": "614b0f5b0019b6b7a84a698a567258868072ce6450c262a36c78d7452c503228",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-www-dbs-com-sg-1": {
+  "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/fd8faf41bf901ed375f300f3d901ad4416fd5d5d760722fcf4a5779678b312d3.bin",
+  "sha256": "fd8faf41bf901ed375f300f3d901ad4416fd5d5d760722fcf4a5779678b312d3",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-1": {
+  "url": "https://public-api.spiko.io/v0/share-classes/EUTBL/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/60340f062b0cf380cf07b0af53839891a7715824c7676e27e6ff40a3e0a5d442.bin",
+  "sha256": "60340f062b0cf380cf07b0af53839891a7715824c7676e27e6ff40a3e0a5d442",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-assets-superstate-com-1": {
+  "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/1fe4e89aa00c5b183f36285ef9afd3941b1ffa748ab73782ae84d0946579672f.bin",
+  "sha256": "1fe4e89aa00c5b183f36285ef9afd3941b1ffa748ab73782ae84d0946579672f",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-robinhood-com-3": {
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/description_of_services_financial_instruments_and_risks_eu.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/4e3ab0a266bbbaa2ab9e013acc75e515445ca2356a921699a4f4e73821cbf4f4.bin",
+  "sha256": "4e3ab0a266bbbaa2ab9e013acc75e515445ca2356a921699a4f4e73821cbf4f4",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-2": {
+  "url": "https://public-api.spiko.io/v0/share-classes/USTBL/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/814e7576088de64018a85dc7504bb4ac22701c65e66f7e0cf3b869ff3cd97e43.bin",
+  "sha256": "814e7576088de64018a85dc7504bb4ac22701c65e66f7e0cf3b869ff3cd97e43",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-api-app-brickwise-at-1": {
+  "url": "https://api.app.brickwise.at/api/v1/assets",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/bfc6312d9b05cf9cbe50e57e6e8bcc3979171ab782c8904a4fb382ee76a11cbc.bin",
+  "sha256": "bfc6312d9b05cf9cbe50e57e6e8bcc3979171ab782c8904a4fb382ee76a11cbc",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-3": {
+  "url": "https://public-api.spiko.io/v0/share-classes/eurSAFO/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/11dc8cf4031b17bddec4ba5c7be1e59d7d1303823b300fffea186c03de4378b2.bin",
+  "sha256": "11dc8cf4031b17bddec4ba5c7be1e59d7d1303823b300fffea186c03de4378b2",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-content-finexity-com-1": {
+  "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/c86132127d201e4e7b82199ad3d396f650d0121600d60e750cd38774b6bec4ca.bin",
+  "sha256": "c86132127d201e4e7b82199ad3d396f650d0121600d60e750cd38774b6bec4ca",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-spiko-finance-1": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/cb1a621d8bd212909b106c7c302164443ff463ae9d61e7780d76d74806373325.bin",
+  "sha256": "cb1a621d8bd212909b106c7c302164443ff463ae9d61e7780d76d74806373325",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-2": {
+  "url": "https://cdn.brickwise.at/f96b7e13-f9cb-4e13-a3f8-10974353ec4e.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/42a72c88cd0723a8a5abda76afd52df12ee335f3f3524c863b4b79aef01f03f8.bin",
+  "sha256": "42a72c88cd0723a8a5abda76afd52df12ee335f3f3524c863b4b79aef01f03f8",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-4": {
+  "url": "https://public-api.spiko.io/v0/share-classes/SAFO/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/96aec2f8c01434d5ff999e1fc3a73c0c0532b38155fa2f86c5bfb7f15bce6a10.bin",
+  "sha256": "96aec2f8c01434d5ff999e1fc3a73c0c0532b38155fa2f86c5bfb7f15bce6a10",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-3": {
+  "url": "https://cdn.brickwise.at/legal/Kosteninformationen_Brickwise.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/3ddf88826e098f02a2552f3b6d9a6236e406ac57ba2cb37fc7da95a0906b862b.bin",
+  "sha256": "3ddf88826e098f02a2552f3b6d9a6236e406ac57ba2cb37fc7da95a0906b862b",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-5": {
+  "url": "https://public-api.spiko.io/v0/share-classes/gbpSAFO/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/a9762d74fb439c858cfd98a2bdef98d10d68d4770516f73673747e3db2fdf024.bin",
+  "sha256": "a9762d74fb439c858cfd98a2bdef98d10d68d4770516f73673747e3db2fdf024",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-shares-lend-ch-1": {
+  "url": "https://shares.lend.ch/api/secondarymarkets/getOrderBook",
+  "metodo": "POST",
+  "cuerpo": "{\"company\":40880}",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/878c6858c6b693abd31d2dfaa65c13a72edfb1027863c82a08390121808a2842.bin",
+  "sha256": "878c6858c6b693abd31d2dfaa65c13a72edfb1027863c82a08390121808a2842",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-shares-aktionariat-com-1": {
+  "url": "https://shares.aktionariat.com/api/secondarymarkets/getOrderBook",
+  "metodo": "POST",
+  "cuerpo": "{\"company\":77}",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/0bd97cc3add46be588f5105a28fa68d975cc34ea3475e2cda844cb90b87bc309.bin",
+  "sha256": "0bd97cc3add46be588f5105a28fa68d975cc34ea3475e2cda844cb90b87bc309",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-6": {
+  "url": "https://public-api.spiko.io/v0/share-classes/chfSAFO/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/3bdb5a6c6d2a7de3c36ef8ea6635e7c565531924aa41b6b54ac5acc9a3c98197.bin",
+  "sha256": "3bdb5a6c6d2a7de3c36ef8ea6635e7c565531924aa41b6b54ac5acc9a3c98197",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-4": {
+  "url": "https://cdn.brickwise.at/bd253831-9074-4268-860c-1c6c85b1b606.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/f3a59f1a655e69a8cd83327c84acb57fd5d6cdf42011bb2eecab08007feb9d9b.bin",
+  "sha256": "f3a59f1a655e69a8cd83327c84acb57fd5d6cdf42011bb2eecab08007feb9d9b",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-api-app-brickwise-at-2": {
+  "url": "https://api.app.brickwise.at/api/v2/assets",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/544e485027c0754503430f508a9a1c373b3d1a743ac31e4b1794367ca247bb31.bin",
+  "sha256": "544e485027c0754503430f508a9a1c373b3d1a743ac31e4b1794367ca247bb31",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-shares-lend-ch-2": {
+  "url": "https://shares.lend.ch/api/brokerbotsettings?ticker=LENDS",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/d30e293f6260cd13a5509abe38034d1d12370c280630e245658d2ac9de4a9769.bin",
+  "sha256": "d30e293f6260cd13a5509abe38034d1d12370c280630e245658d2ac9de4a9769",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-www-hwk1365-de-1": {
+  "url": "https://www.hwk1365.de/wp-content/uploads/2026/11/HWK1365SE_Wertpapier-Informationsblatt.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/cfbfb2a2ee1576b6922097a9e634ec21d9b00fcef1a6f7d9e9a89c75b3fbfedb.bin",
+  "sha256": "cfbfb2a2ee1576b6922097a9e634ec21d9b00fcef1a6f7d9e9a89c75b3fbfedb",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-7": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/EUTBL/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/ec8e4286c9c284c513659827c7aa8a5674caa809abc006b86b8272f560a093ef.bin",
+  "sha256": "ec8e4286c9c284c513659827c7aa8a5674caa809abc006b86b8272f560a093ef",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-1": {
+  "url": "https://storage.googleapis.com/aktionariat/public/77/233613e7-3462-4aa5-b9b2-93d6684305f5/Registration%20Agreement.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/9b4ebb70593a586110f6a61e316663c2fd0664e38b1753c0eec24d172bcb0d6b.bin",
+  "sha256": "9b4ebb70593a586110f6a61e316663c2fd0664e38b1753c0eec24d172bcb0d6b",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-5": {
+  "url": "https://cdn.brickwise.at/8d71cb16-1152-4535-8c36-d41c07e5ec05.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/50c07fa952e77ba57f36220000f9e24182e353211ba17cb3e25b3bbfedf9d5ae.bin",
+  "sha256": "50c07fa952e77ba57f36220000f9e24182e353211ba17cb3e25b3bbfedf9d5ae",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-www-cnmv-es-1": {
+  "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&nombre=Trading",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/4c1905c0b2150b8116ea059888660520401847dfc6649ec9a1540ad9e60f54ff.bin",
+  "sha256": "4c1905c0b2150b8116ea059888660520401847dfc6649ec9a1540ad9e60f54ff",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-8": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/USTBL/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/17a171276c894abca2a7ec9818e62cc43d35b38b6412b9118d010c03760cb686.bin",
+  "sha256": "17a171276c894abca2a7ec9818e62cc43d35b38b6412b9118d010c03760cb686",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-6": {
+  "url": "https://cdn.brickwise.at/5602c0af-8376-4e87-a53d-d6277428d333.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/8c6faa84cff714ea7ca77c3310096489c1a391023cf6ad0bdc2cffffc8b16095.bin",
+  "sha256": "8c6faa84cff714ea7ca77c3310096489c1a391023cf6ad0bdc2cffffc8b16095",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-content-finexity-com-2": {
+  "url": "https://content.finexity.com/hubfs/documents/finexity-group/Bond-2026-2030/FINEXITY_BIB_Anleihe26_30_ISIN_B.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/70e5306f1297de86e806f208b3cf956aa5dd312fb89cfd634770e0372b27264a.bin",
+  "sha256": "70e5306f1297de86e806f208b3cf956aa5dd312fb89cfd634770e0372b27264a",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-shares-aktionariat-com-2": {
+  "url": "https://shares.aktionariat.com/api/brokerbotsettings?ticker=DAKS",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/0b1c71406879bb7a580088cdb489f4844c170e8f959e8ba8afd72056e66381b1.bin",
+  "sha256": "0b1c71406879bb7a580088cdb489f4844c170e8f959e8ba8afd72056e66381b1",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-9": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/eurSAFO/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/93ef8d067b20362b3e191259a2de37b0009e6e4c75fe0cc1e8d1a2f5a62eaf46.bin",
+  "sha256": "93ef8d067b20362b3e191259a2de37b0009e6e4c75fe0cc1e8d1a2f5a62eaf46",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-shares-bossinfo-com-1": {
+  "url": "https://shares.bossinfo.com/api/secondarymarkets/getOrderBook",
+  "metodo": "POST",
+  "cuerpo": "{\"company\":1664}",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/8593b0f369ce0d0fbbfb6a2597531bcef7d5cc541057406f3d56dfca5f1fb696.bin",
+  "sha256": "8593b0f369ce0d0fbbfb6a2597531bcef7d5cc541057406f3d56dfca5f1fb696",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-www-bossinfo-com-1": {
+  "url": "https://www.bossinfo.com/wp-content/uploads/Boss_Info_AG-Registration_Regulations-CMTA_compatible_220524_signiert.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/613277222244065ffc6faf4b1458c700ac86b203d58a816e0e4043d4073e045f.bin",
+  "sha256": "613277222244065ffc6faf4b1458c700ac86b203d58a816e0e4043d4073e045f",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-7": {
+  "url": "https://cdn.brickwise.at/a53b857c-4664-4a58-a6a6-11e8b2a4f911.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/31731e28f95f59f3294f20c500ec03e76276c145440a1d43f8a15e2080fbb98d.bin",
+  "sha256": "31731e28f95f59f3294f20c500ec03e76276c145440a1d43f8a15e2080fbb98d",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-10": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/SAFO/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/3c1fb61e44c72342fa4d4c45798afad96f081798c83871468f4e85b37fb67930.bin",
+  "sha256": "3c1fb61e44c72342fa4d4c45798afad96f081798c83871468f4e85b37fb67930",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-disclosure2dl-edinet-fsa-go-jp-1": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/8a30f701c088297cf12526500e2e6b6ebea539ebafbc9d70a9ba8578e85b219d.bin",
+  "sha256": "8a30f701c088297cf12526500e2e6b6ebea539ebafbc9d70a9ba8578e85b219d",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-spiko-finance-2": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:23Z",
+  "http": 200,
+  "archivo": "vigia-crudo/7457e79f285397aa019170bc03bfe41167c7adf32714f0c5ea8315fb5ccffb35.bin",
+  "sha256": "7457e79f285397aa019170bc03bfe41167c7adf32714f0c5ea8315fb5ccffb35",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-11": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/gbpSAFO/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/f4203429b2cd4c6a8f2291e94660a186bb744811442aaf1135fb5f1ac2a0ada1.bin",
+  "sha256": "f4203429b2cd4c6a8f2291e94660a186bb744811442aaf1135fb5f1ac2a0ada1",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-8": {
+  "url": "https://cdn.brickwise.at/bb85e799-705d-49a3-ab69-5104a8d90ea6.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/802c9affad120bfd62fc2fb4455de43bf61da84575291f3570d4d799d1460431.bin",
+  "sha256": "802c9affad120bfd62fc2fb4455de43bf61da84575291f3570d4d799d1460431",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-shares-bossinfo-com-2": {
+  "url": "https://shares.bossinfo.com/api/brokerbotsettings?ticker=BOSS",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/8891971cc3107ead63b58b7fce2b7340896f6b148d1270726aa72cd3aaa36d9e.bin",
+  "sha256": "8891971cc3107ead63b58b7fce2b7340896f6b148d1270726aa72cd3aaa36d9e",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-geco-amf-france-org-1": {
+  "url": "https://geco.amf-france.org/back-office/document/download/438274",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:22Z",
+  "http": 200,
+  "archivo": "vigia-crudo/940559b4976a6837791e72725bc4ac3bf4c5faf579592bed7d36ac9d215f74fe.bin",
+  "sha256": "940559b4976a6837791e72725bc4ac3bf4c5faf579592bed7d36ac9d215f74fe",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-public-api-spiko-io-12": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/chfSAFO/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/43a180fd31f512f0c4fff4b37b0d466f9aa86770e9ffa621c9b90f02b9dde851.bin",
+  "sha256": "43a180fd31f512f0c4fff4b37b0d466f9aa86770e9ffa621c9b90f02b9dde851",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-9": {
+  "url": "https://cdn.brickwise.at/4f7737ce-d8b6-45e2-88ef-d6f6d6acafee.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/70ebc500925211d30c1c5d4eca699971addb2ca4fc4397db821654148e880283.bin",
+  "sha256": "70ebc500925211d30c1c5d4eca699971addb2ca4fc4397db821654148e880283",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-spiko-finance-3": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/Terms_of_Use_EN.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/71dd7ba10600e4fe87478ce01ce2a0d9c6d49bf32586cd825ba84c670ddbd883.bin",
+  "sha256": "71dd7ba10600e4fe87478ce01ce2a0d9c6d49bf32586cd825ba84c670ddbd883",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-shares-bossinfo-com-3": {
+  "url": "https://shares.bossinfo.com/api/secondarymarkets/getTrades",
+  "metodo": "POST",
+  "cuerpo": "{\"company\":1664,\"limit\":5}",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/d02f99021115cd9fcac462c8bcfea961742333aaeb910684e5535faef8d133f3.bin",
+  "sha256": "d02f99021115cd9fcac462c8bcfea961742333aaeb910684e5535faef8d133f3",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-10": {
+  "url": "https://cdn.brickwise.at/1997cf37-2b9f-4c8b-a3f8-982628c71d1a.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/29f022d658974041c33edc0dc9494559d8a8f79e159342b777614046032735fc.bin",
+  "sha256": "29f022d658974041c33edc0dc9494559d8a8f79e159342b777614046032735fc",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-11": {
+  "url": "https://cdn.brickwise.at/4d0dd404-4a76-417a-b21d-606a1f11ba63.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:25Z",
+  "http": 200,
+  "archivo": "vigia-crudo/3a4fa36bfa5f16012b2054c5b54bacae5425801f725628b3e2ea7576264d1d13.bin",
+  "sha256": "3a4fa36bfa5f16012b2054c5b54bacae5425801f725628b3e2ea7576264d1d13",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-spiko-finance-4": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:25Z",
+  "http": 200,
+  "archivo": "vigia-crudo/c1ce5400bf18617ef34925eed121335ca4bcd9b3d4a11f265f80ffce5a7e92f6.bin",
+  "sha256": "c1ce5400bf18617ef34925eed121335ca4bcd9b3d4a11f265f80ffce5a7e92f6",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-12": {
+  "url": "https://cdn.brickwise.at/585459c7-9fac-4607-a2cc-63d4954334df.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:25Z",
+  "http": 200,
+  "archivo": "vigia-crudo/29f181dbb5f5c4fa9c2440544e19312221bf686f4840845129cce4145bc2b0c8.bin",
+  "sha256": "29f181dbb5f5c4fa9c2440544e19312221bf686f4840845129cce4145bc2b0c8",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-disclosure2dl-edinet-fsa-go-jp-2": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZK5Y.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/baa0821e6e4dd0add0c06d85e4cbc810d4a2f939b030c6836c85d42e930ca036.bin",
+  "sha256": "baa0821e6e4dd0add0c06d85e4cbc810d4a2f939b030c6836c85d42e930ca036",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-13": {
+  "url": "https://cdn.brickwise.at/2dcc086d-98b7-4707-8281-4ff3fa354109.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:25Z",
+  "http": 200,
+  "archivo": "vigia-crudo/cac2672068fb64cd05d738d70e60daea017fb7d5f74b3c1041084fb4aefb22dd.bin",
+  "sha256": "cac2672068fb64cd05d738d70e60daea017fb7d5f74b3c1041084fb4aefb22dd",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-spiko-finance-5": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_eurSAFO_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:25Z",
+  "http": 200,
+  "archivo": "vigia-crudo/53effea21c5fd26ddc78cb7e1e877c3f9f74d965013bd4e1b051fbf46907a322.bin",
+  "sha256": "53effea21c5fd26ddc78cb7e1e877c3f9f74d965013bd4e1b051fbf46907a322",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-2": {
+  "url": "https://storage.googleapis.com/aktionariat/public/40880/100926f2-49f5-4958-ace3-ecaabeef4526/LENDS_TOKEN_Agreement.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:24Z",
+  "http": 200,
+  "archivo": "vigia-crudo/896479984f553b3b6b37264482a98a34bc39f0d776967756106267abf96bcc18.bin",
+  "sha256": "896479984f553b3b6b37264482a98a34bc39f0d776967756106267abf96bcc18",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-14": {
+  "url": "https://cdn.brickwise.at/5cfbdc1f-e33a-4df8-986c-b3491446f8b7.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:25Z",
+  "http": 200,
+  "archivo": "vigia-crudo/7bb228005348caffb8eba0651cb49929d119c576ceae9d3388b4044c878b3797.bin",
+  "sha256": "7bb228005348caffb8eba0651cb49929d119c576ceae9d3388b4044c878b3797",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-spiko-finance-6": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:25Z",
+  "http": 200,
+  "archivo": "vigia-crudo/709e0585259a5e461710633ae97475c2273c985aa99ae96d7c8fda746cd96c77.bin",
+  "sha256": "709e0585259a5e461710633ae97475c2273c985aa99ae96d7c8fda746cd96c77",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-15": {
+  "url": "https://cdn.brickwise.at/8c331bfe-ab6a-436c-9d07-bb9c36aabad9.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:25Z",
+  "http": 200,
+  "archivo": "vigia-crudo/2aa7ac3cea28b0805a2d316216d0ed2b699c08185e9fa99022fae688681e8bba.bin",
+  "sha256": "2aa7ac3cea28b0805a2d316216d0ed2b699c08185e9fa99022fae688681e8bba",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-16": {
+  "url": "https://cdn.brickwise.at/8a16682d-6e93-4e0d-9771-894eb18abdf9.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:25Z",
+  "http": 200,
+  "archivo": "vigia-crudo/d483a25c2f39dfe26fa1da7cd192840ee72f9b2465b940d2d0ae931a65487693.bin",
+  "sha256": "d483a25c2f39dfe26fa1da7cd192840ee72f9b2465b940d2d0ae931a65487693",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-spiko-finance-7": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:25Z",
+  "http": 200,
+  "archivo": "vigia-crudo/4252bef2d7af70f16f2c04ec59a175f4ddb650c5fcbe60914583e974d21ef8c7.bin",
+  "sha256": "4252bef2d7af70f16f2c04ec59a175f4ddb650c5fcbe60914583e974d21ef8c7",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-17": {
+  "url": "https://cdn.brickwise.at/3aa9bf9c-ae7d-4dde-ab03-f6169dc9327a.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:26Z",
+  "http": 200,
+  "archivo": "vigia-crudo/ce890eafd16419c444a3da4b2f291a735583c367ccf77a7a52237f01a79c917d.bin",
+  "sha256": "ce890eafd16419c444a3da4b2f291a735583c367ccf77a7a52237f01a79c917d",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-18": {
+  "url": "https://cdn.brickwise.at/bf300673-e32d-4f8d-9328-9fc5dbda049c.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:26Z",
+  "http": 200,
+  "archivo": "vigia-crudo/24d01690a2138988c9cfc889d359ac4e2ca1d67397621a13784ff0f19b715502.bin",
+  "sha256": "24d01690a2138988c9cfc889d359ac4e2ca1d67397621a13784ff0f19b715502",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-3": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2RAH5/AT0000A2RAH5_Ruecktrittsbelehrung.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:25Z",
+  "http": 200,
+  "archivo": "vigia-crudo/ec40926ae354d7794459ac2815f1f1a38263162ea9b88cda22db547b61fb6efd.bin",
+  "sha256": "ec40926ae354d7794459ac2815f1f1a38263162ea9b88cda22db547b61fb6efd",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-19": {
+  "url": "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:26Z",
+  "http": 200,
+  "archivo": "vigia-crudo/da458b99233909ce7bfe16cc6f119b69bbd3182508ff558bb5787b1a6a6dca67.bin",
+  "sha256": "da458b99233909ce7bfe16cc6f119b69bbd3182508ff558bb5787b1a6a6dca67",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-spiko-finance-8": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:26Z",
+  "http": 200,
+  "archivo": "vigia-crudo/f28efb2be52b1b992e0a7b9d68f4238a43c2b21b55863b38517f6c4c6c69df18.bin",
+  "sha256": "f28efb2be52b1b992e0a7b9d68f4238a43c2b21b55863b38517f6c4c6c69df18",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-20": {
+  "url": "https://cdn.brickwise.at/5d912bfb-b159-483c-83cc-3d60352ddc3e.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:26Z",
+  "http": 200,
+  "archivo": "vigia-crudo/74260541deaea4cd2f7443dcc93edef81f6f49bd67b2f59c82d7d8e0004d52a0.bin",
+  "sha256": "74260541deaea4cd2f7443dcc93edef81f6f49bd67b2f59c82d7d8e0004d52a0",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-21": {
+  "url": "https://cdn.brickwise.at/f6c7c7ff-f2f1-4272-86dd-39e02432868c.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:26Z",
+  "http": 200,
+  "archivo": "vigia-crudo/bbfe14b97ec9cb14f1fd73c98e62405a6fa5cc3a72a962e37cf9ddaeacdf69ee.bin",
+  "sha256": "bbfe14b97ec9cb14f1fd73c98e62405a6fa5cc3a72a962e37cf9ddaeacdf69ee",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-spiko-finance-9": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_gbpSAFO_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:26Z",
+  "http": 200,
+  "archivo": "vigia-crudo/334120b39ee71cadc7eee61e5d8f09b08eaebe8c9a36aa76839b026675c6ed3f.bin",
+  "sha256": "334120b39ee71cadc7eee61e5d8f09b08eaebe8c9a36aa76839b026675c6ed3f",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-22": {
+  "url": "https://cdn.brickwise.at/d72ef1c5-5f6e-4d57-9368-8f464356cf35.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:26Z",
+  "http": 200,
+  "archivo": "vigia-crudo/1b2f693c00e99e4d764165ec15d5996c8a0298e8cf81822894649928a202bb40.bin",
+  "sha256": "1b2f693c00e99e4d764165ec15d5996c8a0298e8cf81822894649928a202bb40",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-spiko-finance-10": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_chfSAFO_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:27Z",
+  "http": 200,
+  "archivo": "vigia-crudo/8af03ffa55b3bf2f97a2a58b6ba76d608b37748e3e5595fd82d5b6826da8510f.bin",
+  "sha256": "8af03ffa55b3bf2f97a2a58b6ba76d608b37748e3e5595fd82d5b6826da8510f",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-cdn-brickwise-at-23": {
+  "url": "https://cdn.brickwise.at/da8e1df3-d334-4075-9311-299f93c8563e.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:27Z",
+  "http": 200,
+  "archivo": "vigia-crudo/a9cd936866fa7793d33eec1fd1ea222a69906157df061208dd720be10267888f.bin",
+  "sha256": "a9cd936866fa7793d33eec1fd1ea222a69906157df061208dd720be10267888f",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-4": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2T4D7/AT0000A2T4D7_Ruecktrittsbelehrung.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:26Z",
+  "http": 200,
+  "archivo": "vigia-crudo/b15509ffc221abb4ac3b2a75932c8bb2b819293d618b0a51a5360bc5337b667d.bin",
+  "sha256": "b15509ffc221abb4ac3b2a75932c8bb2b819293d618b0a51a5360bc5337b667d",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-5": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2U5V3/AT0000A2U5V3_Ruecktrittsbelehrung.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:27Z",
+  "http": 200,
+  "archivo": "vigia-crudo/667096d9157b0a849793ed14736ef0418ace08797c30bd150605098638f92c7b.bin",
+  "sha256": "667096d9157b0a849793ed14736ef0418ace08797c30bd150605098638f92c7b",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-6": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2WCD0/AT0000A2WCD0_Ruecktrittsbelehrung.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:27Z",
+  "http": 200,
+  "archivo": "vigia-crudo/ee6231311898f6e7e2e071e56a355427c66fa56e3cbd9dbb654837f851fcb3c7.bin",
+  "sha256": "ee6231311898f6e7e2e071e56a355427c66fa56e3cbd9dbb654837f851fcb3c7",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-7": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2WCE8/AT0000A2WCE8_Ruecktrittsbelehrung.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:28Z",
+  "http": 200,
+  "archivo": "vigia-crudo/d78426254c6c4d31cd1e1f7526925938a34df10eb74cfe83dc05ca4c355d5d2a.bin",
+  "sha256": "d78426254c6c4d31cd1e1f7526925938a34df10eb74cfe83dc05ca4c355d5d2a",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-8": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2YPQ0/AT0000A2YPQ0_Ruecktrittsbelehrung.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:28Z",
+  "http": 200,
+  "archivo": "vigia-crudo/bfda893516cd948739fa5072d4e68d2877e60a8d1cf11eb3e559af31369a0093.bin",
+  "sha256": "bfda893516cd948739fa5072d4e68d2877e60a8d1cf11eb3e559af31369a0093",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-9": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A2ZT84/AT0000A2ZT84_Ruecktrittsbelehrung.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:28Z",
+  "http": 200,
+  "archivo": "vigia-crudo/87ba2e6bdd09fb4552bbc9972cddad6fbf63e5ed6a22360a5b972c209cf7398d.bin",
+  "sha256": "87ba2e6bdd09fb4552bbc9972cddad6fbf63e5ed6a22360a5b972c209cf7398d",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-10": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A31KP7/AT0000A31KP7_Ruecktrittsbelehrung.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:29Z",
+  "http": 200,
+  "archivo": "vigia-crudo/bdd30292931f8ea00570f1d01f1d00f3a1374f32e0cd081d278c90fa2cef0216.bin",
+  "sha256": "bdd30292931f8ea00570f1d01f1d00f3a1374f32e0cd081d278c90fa2cef0216",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-11": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A324B4/AT0000A324B4_Ruecktrittsbelehrung.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:29Z",
+  "http": 200,
+  "archivo": "vigia-crudo/63ece51e24107b8d41a555d1bd6e9af4887d6160c1865e56d1c5f8ec3f3dc567.bin",
+  "sha256": "63ece51e24107b8d41a555d1bd6e9af4887d6160c1865e56d1c5f8ec3f3dc567",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-12": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A38J32/AT0000A38J32_Ruecktrittsbelehrung.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:29Z",
+  "http": 200,
+  "archivo": "vigia-crudo/125c5a95047e5544dbc3261bab7fda428bacc8238510a3635e44e16422028a0c.bin",
+  "sha256": "125c5a95047e5544dbc3261bab7fda428bacc8238510a3635e44e16422028a0c",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ },
+ "vigia-storage-googleapis-com-13": {
+  "url": "https://storage.googleapis.com/brickwise_templates/assets/AT0000A38J40/AT0000A38J40_Ruecktrittsbelehrung.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T12:33:30Z",
+  "http": 200,
+  "archivo": "vigia-crudo/e4652529f4c4591ba2d427861e03e154bbb647cad8a0890083198fcfa2647919.bin",
+  "sha256": "e4652529f4c4591ba2d427861e03e154bbb647cad8a0890083198fcfa2647919",
+  "segunVigia": true,
+  "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+ }
+}

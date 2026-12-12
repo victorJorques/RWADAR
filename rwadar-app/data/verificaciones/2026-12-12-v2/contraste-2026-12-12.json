@@ -1,0 +1,148 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-12",
+  "etiqueta": "2026-12-12",
+  "revisionAnterior": "4ec625fa-1d92-5eca-2a05-2d988307d6c4",
+  "revisionNueva": "a4739773-8c7a-f93b-46a5-07d77f1dc83c",
+  "decision": "Orden de la dirección del 12/12/2026 (actualización diaria del catálogo, sobre la 2026-12-11 publicada), en una sola entrega. Se releen hoy en su fuente las siete fichas de Spiko: Letras del Tesoro euro pasa de 2,39 a 2,45 % (valor liquidativo que Spiko fecha el 13/12, 1,06499 €), dólar de 3,76 a 3,84 % y libra de 3,66 a 3,67 % (valores liquidativos del 11/12); Smart Cash euro, dólar, libra y franco suizo conservan su tipo con el valor liquidativo del 11/12, y el fondo en francos pasa a llamarse «Spiko Franc» en la página de disponibilidad de Spiko. Se retira NORVAULT Bacon Series 001: su libro cerró el 11/12/2026, según la prórroga publicada por la propia NORVAULT. No se tocan hoy mTBILL, las fichas de reventa de Brickwise, Aktionariat, Boss Info, Switzerlend, Superstate APRIME, Nomura ni Liqi: conservan su fecha y su vigencia. Cartagena 16 queda idéntica y la primera; Hausera, idéntica. Ninguna oferta nueva. Entran doce plataformas en el radar, todas con lo que su web o su registro decían hoy: Landtoken (campos agrícolas en Argentina; solo reventa), R3AL Business (tokenización para empresas), AndX (catálogo de activos reales; derechos sin comprobar), LiquidManzana (El Salvador; todavía sin terrenos a la venta), Toqen Kâpital (deuda para comprar suelo en Torremolinos; hipoteca prevista, no firmada), AVENKIRA (Galicia; tokens sin derechos comprobados), Bosko (préstamo a la empresa, no un token de un activo), BlockInvest (tecnología italiana de valores digitales), FCX (mercado australiano de empresas no cotizadas), Zerocap (mesa australiana para instituciones), Nexfolio (proyecto australiano en construcción) y SBI Digital Markets (Singapur; licencia leída hoy en el directorio de la MAS, la única licencia que se da por confirmada por el regulador). Al entrar plataformas nuevas, el radar se comprueba entero hoy: 307 de 307 fuentes dicen lo que respaldan; cambian las cifras del día de Bitwise, NexBridge, PantherTrade y Plume, y los textos de AMINA (su comunicado ya no nombra a las gestoras; lista de la FINMA del 12/12) y de tZERO (su web presenta hoy a otra sociedad del grupo como operadora del mercado). Quedan fuera DAMREV (su web responde con un control de seguridad, que no se elude) y Euronext Digital Register (la página que lo describe pide un CAPTCHA). Los textos base de AMINA, Finstreet y Libeara cambian aparte, con la migración 50.",
+  "archivos": {
+    "altas.json": "69420c643f237e1fef39b0cf1061d81ef0eef7c7ab9120352ce77a144b166c4c",
+    "cambios-radar.json": "f855adef02aeb7076f2a2a9566430a9d371903b729e69e51f145cc49c9c0ec44",
+    "radar-contraste-2026-12-12.json": "a36332ede0eb74e1db116145e393c2ae06ccfcd391ad9f28e201625781035f19",
+    "fuentes/lecturas-altas.json": "399cc2969bb37a3a9bedeb7fe299e3de360e2ee617e479faa269e9574b11456b",
+    "fuentes/lecturas-completo.json": "b4f2fefe9c80bd9ab794f09fa4f7b3d2a8b51b13c62335c2ea87b7693f5b5169",
+    "fuentes/lecturas-curl.json": "e73c32d576dbef1b9812f5b99f7d31d36656391c64074637c5a69f6e1164e7e0",
+    "fuentes/lecturas-pdf-curl.json": "fce26e1f1a6c039f04155db19ab03051f8f2607b511b78ecd672dfe699058dec",
+    "fuentes/lecturas-pdf-texto.json": "b9f13ddc4db1a6e671bba7d694d60d8a52b5f6323ee02398db3e2840f02e5b58",
+    "fuentes/lecturas-radar-2026-12-12.json": "5d92f7625cc26b08eb25e8c23754cdb7908ba888650524bbb8b6119887e633ee",
+    "fuentes/lecturas-releidas-cnmv-isin.json": "177735dbdae568c8559eb822c6290516ea98e5619a5df8ff6cc08b27386d2b27",
+    "fuentes/lecturas-releidas-spikoa.json": "1a07ddc55d37ac1653e567e6f6dfc2f1110e9335c30f3fcdd5d3acc2abda8c11",
+    "fuentes/lecturas-releidas-spikob.json": "bc9a27acc2cd320409a235acaa684eea0c972221b2d6e4e73c8d1875152c71c1",
+    "fuentes/lecturas-retirada.json": "b41b0aeb3e60ccc16d7f32617f62565c52143a2e4d1f7ff320a206582394f0ad",
+    "fuentes/lecturas-vigia.json": "afff50a8448cca9cb252509f8d4787d49fb3a80a52c136d1fa1400de846572d3"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "landtoken",
+      "r3al-business",
+      "andx",
+      "liquidmanzana",
+      "toqen-kapital",
+      "avenkira",
+      "bosko",
+      "blockinvest",
+      "fcx",
+      "zerocap",
+      "nexfolio",
+      "sbi-digital-markets"
+    ],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "spiko-smart-cash-dolar",
+    "spiko-smart-cash-libra",
+    "spiko-smart-cash-franco-suizo",
+    "spiko-letras-del-tesoro-libra",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-smart-cash-euro"
+  ],
+  "notas": {
+    "spiko-smart-cash-dolar": "Tipo neto sin cambios (4,37 %), con el valor liquidativo del 10/12 (1,031163 $) → 11/12/2026 (1,031528 $), API pública de Spiko.",
+    "spiko-smart-cash-libra": "Tipo neto sin cambios (4,44 %), con el valor liquidativo del 10/12 (1,031151 £) → 11/12/2026 (1,03152 £), API pública de Spiko.",
+    "spiko-smart-cash-franco-suizo": "Tipo neto sin cambios (0,24 %), con el valor liquidativo del 10/12 (1,000496 CHF) → 11/12/2026 (1,000515 CHF), API pública de Spiko.",
+    "spiko-letras-del-tesoro-libra": "Rentabilidad a 30 días en libras 3,66 % → 3,67 %, con el valor liquidativo del 10/12 (1,0387 £) → 11/12/2026 (1,0389 £); patrimonio 9.515.404 → 9.337.578 GBP. Página de datos de Spiko (data.spiko.io/uktbl) y API pública.",
+    "spiko-letras-del-tesoro-euro": "Rentabilidad a 31 días 2,39 % → 2,45 %, con el valor liquidativo del 10/12 (1,064762 €) → el que Spiko fecha el 13/12/2026 (1,06499 €, publicado el 11/12: incluye el fin de semana), API pública de Spiko.",
+    "spiko-letras-del-tesoro-dolar": "Rentabilidad a 31 días en dólares 3,76 % → 3,84 %, con el valor liquidativo del 10/12 (1,105904 $) → 11/12/2026 (1,106028 $), API pública de Spiko.",
+    "spiko-smart-cash-euro": "Rendimiento neto sin cambios (2,84 %), con el valor liquidativo del 10/12 → 11/12/2026 (1,019526 €), API pública de Spiko."
+  },
+  "descartes": {
+    "mtbill": "El vigía (oráculo en cadena) da 3,72 % hasta el 11/12/2026, pero su web (midas.app/mtbill) y su documentación respondían 403 a una lectura normal el 11/12 y no se re-fecha sin leerlas. Conserva su comprobación del 26/11 (vale hasta el 16/12/2026).",
+    "brickwise-reventa": "Las 11 fichas de reventa de Brickwise: el vigía de hoy (12:33 UTC) no ve ningún cambio de cifra frente a lo publicado. No se re-fechan hoy: conservan su comprobación del 11/12/2026 (valen hasta el 26/12/2026).",
+    "suiza": "Aktionariat, Boss Info y Switzerlend: el vigía de hoy no ve cambios. Boss Info y Switzerlend conservan su comprobación del 11/12/2026; Aktionariat, la del 27/11 (vale hasta el 16/12/2026).",
+    "superstate-aprime": "El documento del 12/12 trae las cifras del 10/12/2026 (patrimonio y valor por participación); la ficha se releyó ayer con las del 09/12. Hoy, sábado, no hay valor nuevo y no se re-fecha: conserva su comprobación del 11/12/2026.",
+    "nomura-landport-tokai-obu-yokohama-sugita": "No se toca: vale hasta su cierre del 18/12/2026.",
+    "liqi-creditos-empresas": "No se toca: su fuente primaria (tokens.liqi.com.br) respondía 403 el 09/12; conserva su comprobación (vale hasta el 16/12/2026).",
+    "damrev": "Su web (damrev.com) responde con un control de seguridad («No se pudo verificar tu navegador», punto de control de Vercel) a la lectura normal del 12/12/2026. No se elude: queda fuera hasta que se pueda leer.",
+    "euronext-digital-register": "La fuente del documento (cdp.it) pide un CAPTCHA y no encontramos hoy una página propia de Euronext o Borsa Italiana que lo describa (dos direcciones probadas, 404). Se cuenta dentro de la ficha de BlockInvest y de la noticia del bono de CDP; no entra como plataforma aparte."
+  },
+  "retiradas": [
+    {
+      "slug": "norvault-bacon-series-001",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+      "literales": [
+        "NORVAULT AG extends the Bacon Series 001 offer to 11 December 2026",
+        "has been extended, with the book now closing on Friday 11 December 2026"
+      ],
+      "lectura": {
+        "http": 200,
+        "horaUtc": "2026-12-12T13:09:44Z",
+        "archivo": "fuentes/norvault-ritzau-prorroga.txt",
+        "sha256": "f74d44f22f3a7650b4a9a6fce457521b08a232480b2ac4a968b8b8e08410a350"
+      },
+      "motivo": "El emisor fijó el cierre del libro de solicitudes el viernes 11/12/2026 (comunicado del 20/11/2026, releído hoy). El plazo ya pasó: la ficha valía hasta ese día incluido y se retira el 12/12/2026."
+    }
+  ],
+  "cierres": {},
+  "cambiosRadar": [
+    "bitwise-onchain",
+    "nexbridge",
+    "panthertrade",
+    "plume",
+    "amina-bank",
+    "tzero"
+  ],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": true,
+  "lecturasNoValidas": [
+    {
+      "id": "inv-p-cnad-proveedores",
+      "url": "https://cnad.gob.sv/es/registro-publico/proveedores-de-servicio-de-activos-digitales/",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (no se cita en esta entrega o la lectura no valió)"
+    },
+    {
+      "id": "inv-p-damrev-web",
+      "url": "https://damrev.com/",
+      "http": 429,
+      "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (no se cita en esta entrega o la lectura no valió)"
+    },
+    {
+      "id": "inv-p-euronext-digital",
+      "url": "https://www.borsaitaliana.it/obbligazioni/digital-register/digital-register.htm",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (no se cita en esta entrega o la lectura no valió)"
+    },
+    {
+      "id": "inv-p-euronext-registro-digital",
+      "url": "https://www.euronext.com/en/news/euronext-digital-register",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (no se cita en esta entrega o la lectura no valió)"
+    },
+    {
+      "id": "cnmv-busqueda-isin-chf",
+      "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LG6&lang=es",
+      "http": 400,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "cnmv-busqueda-isin-gbp",
+      "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LF8&lang=es",
+      "http": 400,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "cnmv-busqueda-isin-usd",
+      "url": "https://www.cnmv.es/portal/consultas/busqueda?qry=FR0014015LE1&lang=es",
+      "http": 400,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 37,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-12T12:32:56Z – 2026-12-12T12:33:00Z"
+}

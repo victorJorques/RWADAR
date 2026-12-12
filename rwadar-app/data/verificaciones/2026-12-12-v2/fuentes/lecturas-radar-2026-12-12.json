@@ -1,0 +1,215 @@
+{
+ "radar-amina-fondos-monetarios": {
+  "url": "https://aminagroup.com/press/amina-brings-tokenised-money-market-funds-from-leading-asset-managers-directly-to-eligible-clients/",
+  "horaUtc": "2026-12-12T13:15:27Z",
+  "http": 200,
+  "archivo": "fuentes/radar-amina-fondos-monetarios.txt",
+  "sha256": "99404201e662a14dbfe4302bc01875da3ad8a31e0ce34dd70789d96fbf15d725",
+  "nota": "texto visible con Chromium, sin sesión; la copia es un extracto con los pasajes citados",
+  "sha256Lectura": "412398195c324b6d9ab60c1febf17d360f44988922812ef2d35cd9d02deeeaed"
+ },
+ "radar-bitfinex-securities-web": {
+  "url": "https://www.bitfinex.com/securities/",
+  "horaUtc": "2026-12-12T13:07:44Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bitfinex-securities-web.txt",
+  "sha256": "5991e04ce8668646b2d16381dcfc0d18c9b626801a708af2a49497cf8ea4ded5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bitwise-pplus": {
+  "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+  "horaUtc": "2026-12-12T13:07:49Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bitwise-pplus.txt",
+  "sha256": "3860dc1ce84da737db3aaf17e63138ca4ee2ce1687c8e3c88cfa69367a06ffd3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-12T13:09:29Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-duk.txt",
+  "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-chinaamc-fondo-usd": {
+  "url": "https://www.chinaamc.com.hk/detail?fundId=FUSDDMMF&fundName=ChinaAMC-USD-Digital-Money-Market-Fund-%28Tokenized-Class-%28Primary-and-Secondary%29%29",
+  "horaUtc": "2026-12-12T13:07:55Z",
+  "http": 200,
+  "archivo": "fuentes/radar-chinaamc-fondo-usd.txt",
+  "sha256": "9e1e5d4cf135932246767acaeead9302e5efe66cdd1294d975d97ca579495be8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-colb-web": {
+  "url": "https://www.colb.finance/",
+  "horaUtc": "2026-12-12T13:09:34Z",
+  "http": 200,
+  "archivo": "fuentes/radar-colb-web.txt",
+  "sha256": "43e448d242d674ac2416350dfc85269f7893f0e6ef8d9dd87b1bd19b91564c00",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-edinet-dsquare-shinsapporo-registro": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:09:50Z",
+  "http": 200,
+  "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+  "sha256": "f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902",
+  "sha256Pdf": "8a30f701c088297cf12526500e2e6b6ebea539ebafbc9d70a9ba8578e85b219d",
+  "nota": "PDF público bajado hoy con curl (agente por defecto, sin sesión): su SHA-256 es el mismo que ayer y que el que apuntó el vigía ayer y hoy. El texto es el extraído de ese mismo PDF el 09/12 con pdftotext y los datos de japonés de poppler (hoy no están en esta máquina); nombres de personas retirados"
+ },
+ "radar-finma-bancos": {
+  "url": "https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/pdf/beh.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:15:28Z",
+  "http": 200,
+  "archivo": "fuentes/radar-finma-bancos.txt",
+  "sha256": "3e214ec6d4845e1dad190ae616aa2bb16cabf7cb3ec8371940cb39a0a758b3d8",
+  "sha256Pdf": "6175da09b6d5e1066e33ccda1358362e9e78a6d6fa21b17efd2402fe1e07f7c6",
+  "nota": "PDF público leído con curl (agente por defecto, sin sesión); texto con pdftotext"
+ },
+ "radar-goidr-preguntas": {
+  "url": "https://goidr.co.id/faq",
+  "horaUtc": "2026-12-12T13:09:42Z",
+  "http": 200,
+  "archivo": "fuentes/radar-goidr-preguntas.txt",
+  "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-12T13:08:00Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-c16-emision.txt",
+  "sha256": "72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados",
+  "sha256Lectura": "4451b9b9ba3cadbb09a6cef597f871f42ab8c610499e86cc02e0058c5f6bb0ca"
+ },
+ "radar-kucoin-anuncio-xstocks": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+  "horaUtc": "2026-12-12T13:08:07Z",
+  "http": 200,
+  "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+  "sha256": "a8aee2aa5d915819d71f2edc73b7d338df8e40c39de5403cc98aff1c81bad067",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados",
+  "sha256Lectura": "66bad49bfd4a9167b2bb8d6377ec1d93c2803e5b127302fedac6bc5cba248d28"
+ },
+ "radar-maple-web": {
+  "url": "https://maple.finance/",
+  "horaUtc": "2026-12-12T13:15:11Z",
+  "http": 200,
+  "archivo": "fuentes/radar-maple-web.txt",
+  "sha256": "810895fed4e273f06cbfe3830b7422b120a79ab8f7e41b9e20c95d3f9c6722f3",
+  "nota": "texto visible con Chromium, sin sesión; la copia es un extracto con los pasajes citados",
+  "sha256Lectura": "9ede45dcfed0432ff402036a3bbef6a3151cde1df5353bcf44c8e1c3702707aa"
+ },
+ "radar-mesh-sobre": {
+  "url": "https://www.mesh.trade/about-us/",
+  "horaUtc": "2026-12-12T13:08:45Z",
+  "http": 200,
+  "archivo": "fuentes/radar-mesh-sobre.txt",
+  "sha256": "9523d3cff763641587ada04dedc9ef969471c3aead2982c50da32876728709eb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-nexbridge-emisiones": {
+  "url": "https://sv.nexbridge.finance/issuances",
+  "horaUtc": "2026-12-12T13:08:50Z",
+  "http": 200,
+  "archivo": "fuentes/radar-nexbridge-emisiones.txt",
+  "sha256": "da03fc9e04371bf1413d1f729dd466bd62ad821c25aed3f44aab429767f8f4c2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-nexbridge-rid-da": {
+  "url": "https://sv.nexbridge.finance/issuances/RID%20(ENG)%20-%20DA%20Series%20Apr%202026.pdf",
+  "horaUtc": "2026-12-12T13:08:52Z",
+  "http": 200,
+  "archivo": "fuentes/radar-nexbridge-rid-da.txt",
+  "sha256": "e88c03b8f9d480db7ce4d6d59242e05478cf72ca8fd2a936387a521d26b85759",
+  "nota": "PDF público, texto con pdftotext; la copia es un extracto con los pasajes citados",
+  "sha256Lectura": "3bfad1b0f108624b1c6862ce487a72f9c398205db075fc2d4d16c9aa47af3e50"
+ },
+ "radar-panthertrade-camff": {
+  "url": "https://www.panthertrade.com/en/markets/CAMFFHKD-CC/profile",
+  "horaUtc": "2026-12-12T13:09:00Z",
+  "http": 200,
+  "archivo": "fuentes/radar-panthertrade-camff.txt",
+  "sha256": "26c83f9623f18ebdf042def79d5440bf9d9e38178e0993e70afb1c1ce74acffc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-panthertrade-cumfu": {
+  "url": "https://www.panthertrade.com/en/markets/CUMFUUSD-CC/profile",
+  "horaUtc": "2026-12-12T13:09:06Z",
+  "http": 200,
+  "archivo": "fuentes/radar-panthertrade-cumfu.txt",
+  "sha256": "ec053d9801bfb87ba45abe34cc31dfc87fdf9a0a9ff88cb6e03dd22a6cdb9874",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-plume-vaults": {
+  "url": "https://app.plume.org/vaults",
+  "horaUtc": "2026-12-12T13:09:11Z",
+  "http": 200,
+  "archivo": "fuentes/radar-plume-vaults.txt",
+  "sha256": "7a733cb56f4341e9c8ac1d2245f39e46ceddb84b3d052572413b27c82f3af862",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-reality-web": {
+  "url": "https://realityfinance.xyz/",
+  "horaUtc": "2026-12-12T13:09:16Z",
+  "http": 200,
+  "archivo": "fuentes/radar-reality-web.txt",
+  "sha256": "d2017867b9ca3d065321161c0d4b03a8c81c8956b5114aca9be9d07b6fc7b90b",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados",
+  "sha256Lectura": "565cd5669335f8ab6ea45ddf1a1677343a0835fe286179c52ca58dab034d3977"
+ },
+ "radar-shard-web": {
+  "url": "https://shard.africa/",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:09:48Z",
+  "http": 200,
+  "archivo": "fuentes/radar-shard-web.txt",
+  "sha256": "ea68002b6bb4fa05abe98607e475335489c266aae0183f7a31006a957a86eec8",
+  "nota": "HTML público leído con curl (agente por defecto, sin sesión); la copia es su texto, sin etiquetas, guiones ni estilos"
+ },
+ "radar-spiko-regafi-pasaporte-es": {
+  "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:09:48Z",
+  "http": 200,
+  "archivo": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+  "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "radar-token-city-cnmv-erir": {
+  "url": "https://api.cnmv.es/portal/Consultas/esi/erir_esi?nif=A25988981",
+  "horaUtc": "2026-12-12T13:15:22Z",
+  "http": 200,
+  "archivo": "fuentes/radar-token-city-cnmv-erir.txt",
+  "sha256": "e339c5075615e29c559622dd3b110f239d37e50e5becc18fe3781beba6aa8275",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-token-city-cnmv-esi": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A25988981&lang=es",
+  "horaUtc": "2026-12-12T13:09:22Z",
+  "http": 200,
+  "archivo": "fuentes/radar-token-city-cnmv-esi.txt",
+  "sha256": "ac91abc8440e8310be6da4b0f792a1b044624a7926155d66976528a14a3ad157",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-tribe-web": {
+  "url": "https://tribeinvest.co/",
+  "horaUtc": "2026-12-12T13:09:46Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tribe-web.txt",
+  "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-tzero-company": {
+  "url": "https://tzero.com/company",
+  "horaUtc": "2026-12-12T13:15:16Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tzero-company.txt",
+  "sha256": "6d7822c579f8ccc8fd806ea731df51aaabcdc96223c623ade5e75018e23698af",
+  "nota": "texto visible con Chromium, sin sesión; la copia es un extracto con los pasajes citados",
+  "sha256Lectura": "e4f00bf52590a4a31214affd354b59ec09012ed93fb59e5da8f47e74d43e6fa8"
+ }
+}

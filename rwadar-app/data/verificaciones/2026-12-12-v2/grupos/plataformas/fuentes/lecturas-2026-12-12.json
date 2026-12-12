@@ -1,0 +1,242 @@
+{
+ "adgm-finstreet-global-markets": {
+  "url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/finstreet-global-markets-limited-240055",
+  "horaUtc": "2026-12-12T12:50:17Z",
+  "http": 200,
+  "archivo": "fuentes/adgm-finstreet-global-markets.txt",
+  "sha256": "9d68daf00007e75f7175067e4e5ce84acf3ef1522c691165051f80e810334afe",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "andx-ofertas": {
+  "url": "https://rwa.andx.ai/offerings",
+  "horaUtc": "2026-12-12T12:48:18Z",
+  "http": 200,
+  "archivo": "fuentes/andx-ofertas.txt",
+  "sha256": "d73c7823f927e519d84e4a6b7490b440d4201da37c266f56ee28c5c70aa0fa32",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "andx-web": {
+  "url": "https://rwa.andx.ai/",
+  "horaUtc": "2026-12-12T12:48:23Z",
+  "http": 200,
+  "archivo": "fuentes/andx-web.txt",
+  "sha256": "7516e81a0379fe3a4b48930bc654f1bfc8cb3f68b055f186076eb4cc77a9ed98",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "blockinvest-cdp-bono-verde": {
+  "url": "https://blockinvest.it/cdp-digital-bond-2026-green-digital-bond-blockinvest-pontes/",
+  "horaUtc": "2026-12-12T12:49:26Z",
+  "http": 200,
+  "archivo": "fuentes/blockinvest-cdp-bono-verde.txt",
+  "sha256": "9caf8316869beb14cf63744aa2e102e8428efd118a3d7f5bad8656b720c27a6b",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados",
+  "sha256Lectura": "3ba7e1a7f9b014ab22b2646374cae167303f7a98ad9634e027bb06a2b834fdea"
+ },
+ "blockinvest-web": {
+  "url": "https://blockinvest.it/",
+  "horaUtc": "2026-12-12T12:49:21Z",
+  "http": 200,
+  "archivo": "fuentes/blockinvest-web.txt",
+  "sha256": "798646638fcc0d9a8f582d919a67988953b4beb3eaa0879305f58b6e38a14c05",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados",
+  "sha256Lectura": "507c74eb16ac346a21b41cd2d881a7b051b7ba4601921ca1207ed414f88c9b42"
+ },
+ "bosko-token": {
+  "url": "https://bosko.es/token/",
+  "horaUtc": "2026-12-12T12:49:06Z",
+  "http": 200,
+  "archivo": "fuentes/bosko-token.txt",
+  "sha256": "3c7b2f5bbe9b32c0f820a119baed9cdd890dad5dfce4e89982fbd17fb783aa94",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados",
+  "sha256Lectura": "e559c5d46c7b7c94a1178566eddc88a290b4f442ce7521525a38136ff50b17cb"
+ },
+ "bosko-web": {
+  "url": "https://bosko.es/",
+  "horaUtc": "2026-12-12T12:49:12Z",
+  "http": 200,
+  "archivo": "fuentes/bosko-web.txt",
+  "sha256": "a8d46612aa9ea313099ebf70df1e090f9b1bb4594816008234aabd038a26a60a",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados",
+  "sha256Lectura": "0c52c4520c75cd438253043120610aef24fa6bbee848bb0308922cef09df302d"
+ },
+ "brickken-en-vivo": {
+  "url": "https://www.brickken.com/live-tokenizations",
+  "horaUtc": "2026-12-12T12:50:34Z",
+  "http": 200,
+  "archivo": "fuentes/brickken-en-vivo.txt",
+  "sha256": "cb47844ba1625553bb7bde2ce33e2cdf21e29eb88f0b2cf225c4fad6d75c99c1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnad-proveedores": {
+  "url": "https://cnad.gob.sv/es/registro-publico/proveedores-de-servicio-de-activos-digitales/",
+  "horaUtc": "2026-12-12T12:48:38Z",
+  "http": 404,
+  "archivo": "fuentes/cnad-proveedores.txt",
+  "sha256": "68ef9d78d2994849f9668f5a1b9f14a4fe660246ee7f73841549b3bbc7833aca",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "damrev-web": {
+  "url": "https://damrev.com/",
+  "horaUtc": "2026-12-12T12:49:36Z",
+  "http": 429,
+  "archivo": "fuentes/damrev-web.txt",
+  "sha256": "ff4879e6c7d5805574778d1713f8eaccf98e0af0136bf347eaeb672b7481094e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "euronext-digital": {
+  "url": "https://www.borsaitaliana.it/obbligazioni/digital-register/digital-register.htm",
+  "horaUtc": "2026-12-12T12:53:56Z",
+  "http": 404,
+  "archivo": "fuentes/euronext-digital.txt",
+  "sha256": "10ab2a2db156a64666830d268331932f71ee17e70324811feff843967a19c62d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "euronext-registro-digital": {
+  "url": "https://www.euronext.com/en/news/euronext-digital-register",
+  "horaUtc": "2026-12-12T12:53:50Z",
+  "http": 404,
+  "archivo": "fuentes/euronext-registro-digital.txt",
+  "sha256": "201918e7c3651803ed646b383e6039cc3bb1ae346444913f2906f38a298fecd3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fcx-web": {
+  "url": "https://fcx.com.au/",
+  "horaUtc": "2026-12-12T12:49:41Z",
+  "http": 200,
+  "archivo": "fuentes/fcx-web.txt",
+  "sha256": "7192980463eee76de2ce9f6a26f77d0b5410b8fa289cd82d5ed0066b686603f0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "landtoken-proceso": {
+  "url": "https://landtoken.io/faqs/como-es-el-proceso-para-invertir/",
+  "horaUtc": "2026-12-12T12:48:06Z",
+  "http": 200,
+  "archivo": "fuentes/landtoken-proceso.txt",
+  "sha256": "88eb8033268993a6eb41c17fe75241aa9336324778f0df44f98a56ec136859ff",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "landtoken-web": {
+  "url": "https://landtoken.io/",
+  "horaUtc": "2026-12-12T12:48:02Z",
+  "http": 200,
+  "archivo": "fuentes/landtoken-web.txt",
+  "sha256": "7535e22f8a490b27c250897f63e0651557199c986839600f99f9099b47c8214b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liquidmanzana-web": {
+  "url": "https://www.liquidmanzana.com/es",
+  "horaUtc": "2026-12-12T12:48:33Z",
+  "http": 200,
+  "archivo": "fuentes/liquidmanzana-web.txt",
+  "sha256": "d2ba52cfc97d4244ac3ea7d2f4d6db28ae769f954f3b5a0c51c2abc43f31ef46",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liquidmanzana-whitepaper": {
+  "url": "https://www.liquidmanzana.com/es/whitepaper",
+  "horaUtc": "2026-12-12T12:48:28Z",
+  "http": 200,
+  "archivo": "fuentes/liquidmanzana-whitepaper.txt",
+  "sha256": "37728c264b980a3cb8ce24fd7ded76843090250269011b09c1d68f60d3190f6d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-llms": {
+  "url": "https://www.lofty.ai/llms-full.txt",
+  "horaUtc": "2026-12-12T12:50:46Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-llms.txt",
+  "sha256": "cf28fbdc4af197004804e5c72bbf8b1013a321e05aa0738f007666bbeba5065d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mas-libeara": {
+  "url": "https://eservices.mas.gov.sg/fid/institution/detail/431842-LIBEARA-SINGAPORE-PTE-LTD",
+  "horaUtc": "2026-12-12T12:50:24Z",
+  "http": 200,
+  "archivo": "fuentes/mas-libeara.txt",
+  "sha256": "a3d118e1c9a0feb4c4f12b34fd5d257f7e924d31f74f08d978cc3f9be13c861b",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados",
+  "sha256Lectura": "5ecb8a0cace643c0bbe45cfb63cc09236011123362375d839265bbebd5d6fb6e"
+ },
+ "mas-sbi-digital-markets": {
+  "url": "https://eservices.mas.gov.sg/fid/institution/detail/248149-SBI-DIGITAL-MARKETS-PTE-LTD",
+  "horaUtc": "2026-12-12T12:49:59Z",
+  "http": 200,
+  "archivo": "fuentes/mas-sbi-digital-markets.txt",
+  "sha256": "65b7fef81c6cd59661f96d4f7334c45572be8f3bebfd5496bd71b2297652397c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nexfolio-web": {
+  "url": "https://www.nexfolio.com.au/",
+  "horaUtc": "2026-12-12T12:49:53Z",
+  "http": 200,
+  "archivo": "fuentes/nexfolio-web.txt",
+  "sha256": "9897bebc0e731546873e12a8b95b116f6e2ff5f83d1b792861b3b32691249ccd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "oaksvale-web2": {
+  "url": "https://oaksvale.com/",
+  "horaUtc": "2026-12-12T12:50:41Z",
+  "http": 200,
+  "archivo": "fuentes/oaksvale-web2.txt",
+  "sha256": "5a93d09e83aa1fcef77085694f07621d9f67e7b3267bb9b9c2be263d3ee4fe26",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "prypco-mint-guia": {
+  "url": "https://help.prypco.com/mint/en/articles/13627737-how-to-invest-in-tokenized-real-estate-on-prypco-mint",
+  "horaUtc": "2026-12-12T12:50:29Z",
+  "http": 200,
+  "archivo": "fuentes/prypco-mint-guia.txt",
+  "sha256": "f4381b36940cb7d284de79db38c4241020625aa57326388d3e0d3c8fb16696b0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r3al-business-web": {
+  "url": "https://business.r3al.io/",
+  "horaUtc": "2026-12-12T12:48:12Z",
+  "http": 200,
+  "archivo": "fuentes/r3al-business-web.txt",
+  "sha256": "3ee2b6f670ea34dd6ce0a6306da58d9444d390479384a972857b2b87c8f4c024",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados",
+  "sha256Lectura": "b79cae76afb845f215ae43c562fba1ac759a1b42bccc446905d314ce773e7ab8"
+ },
+ "sbi-digital-markets-web": {
+  "url": "https://sbidm.com/",
+  "horaUtc": "2026-12-12T12:53:43Z",
+  "http": 200,
+  "archivo": "fuentes/sbi-digital-markets-web.txt",
+  "sha256": "7ec7ec1a24435c5ad6d28b70acf99cbe7ee79351c3ebdbdb85f596f0948b391d",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados",
+  "sha256Lectura": "c9d85c8b08af662aef0d29ac66b077ea10b345b5f066f5c7630f0e14e7e63b9e"
+ },
+ "tendencia-avenkira": {
+  "url": "https://www.tendenciatotal.com/avenkira/",
+  "horaUtc": "2026-12-12T12:48:59Z",
+  "http": 200,
+  "archivo": "fuentes/tendencia-avenkira.txt",
+  "sha256": "f5c05063b4702713b5f86cc9528fe186a95adbf286a8ff81b03b12f87c4186ac",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "toqen-torremolinos": {
+  "url": "https://toqenkapital.com/es/torremolinos",
+  "horaUtc": "2026-12-12T12:48:43Z",
+  "http": 200,
+  "archivo": "fuentes/toqen-torremolinos.txt",
+  "sha256": "cc0df4dcd08a7bcf74dae26032f43479f6e93cb6bac35b5e01f2f2862855a2f7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "toqen-web": {
+  "url": "https://toqenkapital.com/es",
+  "horaUtc": "2026-12-12T12:48:48Z",
+  "http": 200,
+  "archivo": "fuentes/toqen-web.txt",
+  "sha256": "7ecb5302998e67c016b00786d8148eb06ef757a71e4e543c5f0455f1d9d935f5",
+  "nota": "texto visible con Chromium, sin sesión; nombres de personas retirados",
+  "sha256Lectura": "b7abfe616d7981062cc98511c1e14becc4f3d6a39d409c73b8626a5594a2e91a"
+ },
+ "zerocap-web": {
+  "url": "https://zerocap.com/",
+  "horaUtc": "2026-12-12T12:49:47Z",
+  "http": 200,
+  "archivo": "fuentes/zerocap-web.txt",
+  "sha256": "d43e79b50d706b64d18c0ed384e48e92a3aff6afc1c6de17c68f4b8880d4ddd2",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

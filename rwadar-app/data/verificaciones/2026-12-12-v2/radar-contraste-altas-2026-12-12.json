@@ -1,0 +1,303 @@
+{
+  "fecha": "2026-12-12",
+  "fuentesNuevas": 19,
+  "correctas": 19,
+  "contraste": [
+    {
+      "id": "landtoken-web",
+      "url": "https://landtoken.io/",
+      "horaUtc": "2026-12-12T12:48:02Z",
+      "copia": "grupos/plataformas/fuentes/landtoken-web.txt",
+      "sha256": "7535e22f8a490b27c250897f63e0651557199c986839600f99f9099b47c8214b",
+      "comprobaciones": [
+        "transparente y aprobado por la CNV",
+        "Invertí desde USD 50",
+        "Buscá Landtoken \\(LK1QD\\)",
+        "del cual es fiduciario Allaria Fiduciaria S\\.A\\.",
+        "autorizados a la oferta pública por la Comisión Nacional de Valores el 20-8-25",
+        "Landtoken by Universal Demeter"
+      ],
+      "ok": true
+    },
+    {
+      "id": "landtoken-proceso",
+      "url": "https://landtoken.io/faqs/como-es-el-proceso-para-invertir/",
+      "horaUtc": "2026-12-12T12:48:06Z",
+      "copia": "grupos/plataformas/fuentes/landtoken-proceso.txt",
+      "sha256": "88eb8033268993a6eb41c17fe75241aa9336324778f0df44f98a56ec136859ff",
+      "comprobaciones": [
+        "la emisión primaria se realizó el 16/12/2025",
+        "actualmente ya no es posible invertir a través del mercado primario",
+        "Hoy, la forma de invertir es a través del mercado secundario",
+        "cuenta comitente en una sociedad de bolsa",
+        "exchange cripto habilitado"
+      ],
+      "ok": true
+    },
+    {
+      "id": "r3al-business-web",
+      "url": "https://business.r3al.io/",
+      "horaUtc": "2026-12-12T12:48:12Z",
+      "copia": "grupos/plataformas/fuentes/r3al-business-web.txt",
+      "sha256": "3ee2b6f670ea34dd6ce0a6306da58d9444d390479384a972857b2b87c8f4c024",
+      "comprobaciones": [
+        "TOKENIZATION AS A SERVICE",
+        "Tokenizá tus activos para desbloquear capital",
+        "Estructura jurídica: Oferta pública, Oferta privada, Emisión internacional",
+        "Forma de implementación: Marca Blanca, Integración por API, Marketplace, Módulos individuales",
+        "Infraestructura para estructurar, emitir y operar activos reales tokenizados",
+        "R3AL Business © 2026"
+      ],
+      "ok": true
+    },
+    {
+      "id": "andx-web",
+      "url": "https://rwa.andx.ai/",
+      "horaUtc": "2026-12-12T12:48:23Z",
+      "copia": "grupos/plataformas/fuentes/andx-web.txt",
+      "sha256": "7516e81a0379fe3a4b48930bc654f1bfc8cb3f68b055f186076eb4cc77a9ed98",
+      "comprobaciones": [
+        "Real-world assets\\. Tokenized\\. Regulated\\. Onchain\\.",
+        "ANDX USA LLC\\. Registered MSB \\(Reg\\. 31000316280690\\)",
+        "MARV Capital Inc\\. facilitates US securities offerings\\. CRD 104390",
+        "BitGo Trust Company",
+        "Anyone in a supported country who passes a quick one-time identity check\\. Some offerings are limited to accredited investors\\.",
+        "From \\$25\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "andx-ofertas",
+      "url": "https://rwa.andx.ai/offerings",
+      "horaUtc": "2026-12-12T12:48:18Z",
+      "copia": "grupos/plataformas/fuentes/andx-ofertas.txt",
+      "sha256": "d73c7823f927e519d84e4a6b7490b440d4201da37c266f56ee28c5c70aa0fa32",
+      "comprobaciones": [
+        "Real-world asset offerings",
+        "Raw Land — Pre-Development",
+        "Jersey City Condo Development",
+        "Punta Cana Resort Construction",
+        "Philippine Real Estate Senior Loans",
+        "Short-Duration Government Securities",
+        "GPU Compute Infrastructure",
+        "Chinese Antiquities"
+      ],
+      "ok": true
+    },
+    {
+      "id": "liquidmanzana-web",
+      "url": "https://www.liquidmanzana.com/es",
+      "horaUtc": "2026-12-12T12:48:33Z",
+      "copia": "grupos/plataformas/fuentes/liquidmanzana-web.txt",
+      "sha256": "d2ba52cfc97d4244ac3ea7d2f4d6db28ae769f954f3b5a0c51c2abc43f31ef46",
+      "comprobaciones": [
+        "Los tokens RWA esperan la aprobación final",
+        "LiquidManzana tokeniza tierras, una propiedad a la vez, en América Latina",
+        "No es una participación en ningún inmueble",
+        "Las ofertas se abren en el exchange para participantes verificados",
+        "registrada ante la Comisión Nacional de Activos Digitales \\(CNAD\\) de El Salvador como Proveedor de Servicios de Activos Digitales con el registro PSAD-0030"
+      ],
+      "ok": true
+    },
+    {
+      "id": "liquidmanzana-whitepaper",
+      "url": "https://www.liquidmanzana.com/es/whitepaper",
+      "horaUtc": "2026-12-12T12:48:28Z",
+      "copia": "grupos/plataformas/fuentes/liquidmanzana-whitepaper.txt",
+      "sha256": "37728c264b980a3cb8ce24fd7ded76843090250269011b09c1d68f60d3190f6d",
+      "comprobaciones": [
+        "El token de plataforma no representa la propiedad de ningún inmueble u oferta RWA",
+        "Un contrato ERC-3643 dedicado",
+        "una comisión de 4\\.5% a cargo de los vendedores y una de 1% aplicada a los compradores",
+        "La elegibilidad para una oferta RWA se determina oferta por oferta",
+        "bajo el registro PSAD-0030"
+      ],
+      "ok": true
+    },
+    {
+      "id": "toqen-web",
+      "url": "https://toqenkapital.com/es",
+      "horaUtc": "2026-12-12T12:48:48Z",
+      "copia": "grupos/plataformas/fuentes/toqen-web.txt",
+      "sha256": "7ecb5302998e67c016b00786d8148eb06ef757a71e4e543c5f0455f1d9d935f5",
+      "comprobaciones": [
+        "Inviertes en obligaciones emitidas por Toqen Kâpital, S\\.A\\.",
+        "URSUS-3 CAPITAL, A\\.V\\., S\\.A\\. \\(NIF A86796182\\), inscrita en la CNMV con el nº 251",
+        "Primera hipoteca prevista sobre el suelo del proyecto",
+        "Se firmará con la compra del suelo",
+        "Mercado secundario \\(en desarrollo\\)",
+        "No está garantizado ni operativo actualmente",
+        "Invertir conlleva riesgo de pérdida parcial o total del capital",
+        "Desde 1\\.000 €"
+      ],
+      "ok": true
+    },
+    {
+      "id": "toqen-torremolinos",
+      "url": "https://toqenkapital.com/es/torremolinos",
+      "horaUtc": "2026-12-12T12:48:43Z",
+      "copia": "grupos/plataformas/fuentes/toqen-torremolinos.txt",
+      "sha256": "cc0df4dcd08a7bcf74dae26032f43479f6e93cb6bac35b5e01f2f2862855a2f7",
+      "comprobaciones": [
+        "Los inversores no compran viviendas: suscriben obligaciones",
+        "La parcela privada \\(tres fincas\\) se compra con la emisión TQK1",
+        "A septiembre de 2026 nos encontramos en la fase 4",
+        "Los parámetros urbanísticos se confirmarán con el expediente municipal"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tendencia-avenkira",
+      "url": "https://www.tendenciatotal.com/avenkira/",
+      "horaUtc": "2026-12-12T12:48:59Z",
+      "copia": "grupos/plataformas/fuentes/tendencia-avenkira.txt",
+      "sha256": "f5c05063b4702713b5f86cc9528fe186a95adbf286a8ff81b03b12f87c4186ac",
+      "comprobaciones": [
+        "AVENKIRA — MARKETPLACE DIGITAL",
+        "Descubre tu próxima vivienda en Arbo, Pontevedra",
+        "Tokenización para empresas y proyectos",
+        "no implica emitir tokens propios de AVENKIRA, publicar ofertas de inversión ni captar fondos",
+        "se asigna como saldo virtual para avanzar hacia la adquisición de tokens RGC o RPC",
+        "a la documentación del token correspondiente, que se facilitará",
+        "© 2026 AVENKIRA · Retorna Galicia Capital, S\\.L\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "bosko-token",
+      "url": "https://bosko.es/token/",
+      "horaUtc": "2026-12-12T12:49:06Z",
+      "copia": "grupos/plataformas/fuentes/bosko-token.txt",
+      "sha256": "3c7b2f5bbe9b32c0f820a119baed9cdd890dad5dfce4e89982fbd17fb783aa94",
+      "comprobaciones": [
+        "Tu inversión construye el Showroom Bosko en Santiago de Chile",
+        "Compras tokens Bosko a 100 USD cada uno\\. Mínimo 3 tokens \\(300 USD\\)",
+        "A los 24–36 meses recibes tu inversión completa de vuelta",
+        "Todo por transferencia bancaria a tu IBAN",
+        "Lanzamiento oficial 24 de marzo",
+        "Bosko Holding, S\\.L\\. — Sociedad española registrada\\. Contrato regulado por ley española"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bosko-web",
+      "url": "https://bosko.es/",
+      "horaUtc": "2026-12-12T12:49:12Z",
+      "copia": "grupos/plataformas/fuentes/bosko-web.txt",
+      "sha256": "a8d46612aa9ea313099ebf70df1e090f9b1bb4594816008234aabd038a26a60a",
+      "comprobaciones": [
+        "SOFTWARE DE GESTIÓN PARA ALOJAMIENTOS ÚNICOS",
+        "Micro-Tokens vía Bosko Token",
+        "Bosko Holding, S\\.L\\. — Torrent, Valencia, España"
+      ],
+      "ok": true
+    },
+    {
+      "id": "blockinvest-web",
+      "url": "https://blockinvest.it/",
+      "horaUtc": "2026-12-12T12:49:21Z",
+      "copia": "grupos/plataformas/fuentes/blockinvest-web.txt",
+      "sha256": "798646638fcc0d9a8f582d919a67988953b4beb3eaa0879305f58b6e38a14c05",
+      "comprobaciones": [
+        "Our advanced tokenization infrastructure enables banks and financial institutions to create transparent, secure digital securities",
+        "We provide the Enterprise SaaS infrastructure that lets banks, asset managers, financial institutions and corporates issue, manage and distribute digital securities",
+        "including leading public blockchains such as Polygon PoS",
+        "We were chosen by Banca d.Italia with 2 projects on the Call for Proposals 2023",
+        "Techshare program"
+      ],
+      "ok": true
+    },
+    {
+      "id": "blockinvest-cdp-bono-verde",
+      "url": "https://blockinvest.it/cdp-digital-bond-2026-green-digital-bond-blockinvest-pontes/",
+      "horaUtc": "2026-12-12T12:49:26Z",
+      "copia": "grupos/plataformas/fuentes/blockinvest-cdp-bono-verde.txt",
+      "sha256": "9caf8316869beb14cf63744aa2e102e8428efd118a3d7f5bad8656b720c27a6b",
+      "comprobaciones": [
+        "Milan, 10 December 2026",
+        "a €100 million, three-year bond with a fixed annual coupon, issued by Cassa Depositi e Prestiti \\(CDP\\) via the BlockInvest platform",
+        "it was issued directly as a token on Polygon PoS",
+        "Registration: Euronext Digital Register service of Borsa Italiana"
+      ],
+      "ok": true
+    },
+    {
+      "id": "fcx-web",
+      "url": "https://fcx.com.au/",
+      "horaUtc": "2026-12-12T12:49:41Z",
+      "copia": "grupos/plataformas/fuentes/fcx-web.txt",
+      "sha256": "7192980463eee76de2ce9f6a26f77d0b5410b8fa289cd82d5ed0066b686603f0",
+      "comprobaciones": [
+        "FCX is Australia.s regulated marketplace for private company and fund transactions",
+        "The issuer sets the price, the timing, the allocations and who is eligible to buy in",
+        "ASIC and RBA licensed private marketplace for company and fund transactions",
+        "Buy and sell private company shares and fund units through a secure digital wallet, in a licensed market",
+        "FinClear Pty Ltd",
+        "AFSL 481017"
+      ],
+      "ok": true
+    },
+    {
+      "id": "zerocap-web",
+      "url": "https://zerocap.com/",
+      "horaUtc": "2026-12-12T12:49:47Z",
+      "copia": "grupos/plataformas/fuentes/zerocap-web.txt",
+      "sha256": "d43e79b50d706b64d18c0ed384e48e92a3aff6afc1c6de17c68f4b8880d4ddd2",
+      "comprobaciones": [
+        "Financial services and products are available to wholesale clients only",
+        "Providing crypto and FX spot and derivatives trading to forward-thinking investors and institutions globally",
+        "Zerocap Participates in RBA Project Acacia",
+        "Spot crypto-asset services and products offered by Zerocap are not regulated by ASIC",
+        "registered with AUSTRAC as a DCE \\(digital currency exchange\\) service provider \\(DCE100635539-001\\)",
+        "Corporate Authorised Representative \\(CAR: 001289130\\) of AFSL 340799"
+      ],
+      "ok": true
+    },
+    {
+      "id": "nexfolio-web",
+      "url": "https://www.nexfolio.com.au/",
+      "horaUtc": "2026-12-12T12:49:53Z",
+      "copia": "grupos/plataformas/fuentes/nexfolio-web.txt",
+      "sha256": "9897bebc0e731546873e12a8b95b116f6e2ff5f83d1b792861b3b32691249ccd",
+      "comprobaciones": [
+        "Nexfolio issues Australian and US equities and ETFs as tokens that are financial products, for Digital Asset Platforms and Wealth Platforms to offer to their own clients",
+        "Nexfolio is building issuance, custody and settlement for tokenised equities, ETFs, unit trusts and bonds",
+        "An honest account of where we are",
+        "September 2026, under ASIC assessment",
+        "Nexfolio lodged its AFSL application with ASIC in September 2026\\. The application is under assessment\\. Nexfolio is not yet licensed"
+      ],
+      "ok": true
+    },
+    {
+      "id": "mas-sbi-digital-markets",
+      "url": "https://eservices.mas.gov.sg/fid/institution/detail/248149-SBI-DIGITAL-MARKETS-PTE-LTD",
+      "horaUtc": "2026-12-12T12:49:59Z",
+      "copia": "grupos/plataformas/fuentes/mas-sbi-digital-markets.txt",
+      "sha256": "65b7fef81c6cd59661f96d4f7334c45572be8f3bebfd5496bd71b2297652397c",
+      "comprobaciones": [
+        "SBI DIGITAL MARKETS PTE\\. LTD\\.",
+        "Capital Markets Services Licensee",
+        "Dealing In Capital Markets Products",
+        "Providing Custodial Services",
+        "Advising on Corporate Finance"
+      ],
+      "ok": true
+    },
+    {
+      "id": "sbi-digital-markets-web",
+      "url": "https://sbidm.com/",
+      "horaUtc": "2026-12-12T12:53:43Z",
+      "copia": "grupos/plataformas/fuentes/sbi-digital-markets-web.txt",
+      "sha256": "7ec7ec1a24435c5ad6d28b70acf99cbe7ee79351c3ebdbdb85f596f0948b391d",
+      "comprobaciones": [
+        "SBIDM offers a one-stop solution for trading, managing and securing digital assets",
+        "for public and private institutional clients",
+        "Tokenisation and Issuance",
+        "SBI Digital Markets awarded the Capital Markets Services Licence by the Monetary Authority of Singapore",
+        "SBI Digital Markets Pte\\. Ltd\\."
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 307 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-12.json (comprobar-radar.mjs y cambios-radar.json)."
+}
