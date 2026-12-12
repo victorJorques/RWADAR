@@ -165,17 +165,17 @@ pone el programa según las fotos que se ven). Hay dos clases:
 | Regulación en la UE | `real-comision-europea-berlaymont`, `real-bce-francfort`, `real-parlamento-europeo-bruselas` | `red-europea`, `instituciones-ue`, `instituciones-ue-2` |
 | Avisos y fraude | `real-cnmv-sede-madrid`, `real-cnmv-entrada-edison`, `real-sede-bafin-francfort`, `real-sec-washington` | `alerta-fraude`, `pago-online`, `alerta-fraude-2`, `alerta-fraude-3` |
 | Consultas y reclamaciones | `real-cnmv-sede-madrid`, `real-cnmv-entrada-edison`, `real-banco-espana-alcala` | `documentos-consulta` |
-| Bonos, pagarés y deuda | `real-tesoro-eeuu-fachada` | `nueva-york-midtown-manana`, `munich-tejados`, `pagares-deuda`, `bonos-emision` |
+| Bonos, pagarés y deuda | `real-tesoro-eeuu-fachada` | `nueva-york-midtown-manana`, `munich-tejados`, `pagares-deuda`, `bonos-emision`, `aerogeneradores-colinas` |
 | Inmobiliario | `real-urbanizacion-punta-prima` | `tokio-torres-oficinas`, `inmuebles-ciudad`, `inmuebles-costa` |
 | Oro y materias primas | `real-lingotes-oro-400oz`, `real-lingote-oro-terciopelo` | `oro-pepitas` |
 | Fondos monetarios y del Tesoro | `real-tesoro-eeuu-fachada`, `real-monedas-euro-bandera` | `nueva-york-midtown-manana`, `londres-casas-georgianas`, `fondos-liquidez` |
-| Acciones tokenizadas | `real-bolsa-nueva-york-fachada`, `real-pantalla-cotizaciones-grafico` | `chicago-rio-amanecer`, `acciones-eeuu`, `acciones-movil` |
+| Acciones tokenizadas | `real-bolsa-nueva-york-fachada`, `real-pantalla-cotizaciones-grafico` | `chicago-rio-amanecer`, `acciones-eeuu`, `acciones-movil`, `manhattan-calle-piedra`, `movil-cartera-mesa` |
 | Pagos y monedas estables | `real-monedas-euro-bandera`, `real-datafono-tarjeta` | `londres-city-piedra`, `pago-online`, `moneda-digital` |
-| Bancos | `real-banco-espana-alcala`, `real-banco-espana-banderas`, `real-cajero-teclado` | `londres-casas-georgianas`, `munich-tejados`, `banco-sala`, `banco-central-columnas-marmol` |
-| Bolsas y mercados | `real-bolsa-francfort-toro-oso`, `real-bolsa-nueva-york-fachada`, `real-pantalla-cotizaciones-grafico`, `real-bolsa-madrid-fachada` | `chicago-rio-amanecer`, `acciones-eeuu`, `bolsa-madrid`, `abu-dabi-isla-financiera` |
-| Ciberseguridad | `real-sala-servidores-bastidores`, `real-servidores-cables` | `servidores-seguridad` |
-| Emisiones e infraestructura | `real-sala-servidores-bastidores`, `real-servidores-cables` | `red-europea` |
-| Internacional | `real-sede-bafin-francfort`, `real-sec-washington` | `londres-city-piedra`, `chicago-rio-amanecer`, `londres-casas-georgianas`, `munich-tejados`, `tokio-torres-oficinas`, `nueva-york-midtown-manana`, `hong-kong-bahia-dia`, `abu-dabi-costa-torres`, `abu-dabi-isla-financiera`, `banco-central-columnas-marmol`, `planeta-noche` |
+| Bancos | `real-banco-espana-alcala`, `real-banco-espana-banderas`, `real-cajero-teclado` | `londres-casas-georgianas`, `munich-tejados`, `banco-sala`, `banco-central-columnas-marmol`, `zurich-rio-casco-antiguo`, `shanghai-rio-torres` |
+| Bolsas y mercados | `real-bolsa-francfort-toro-oso`, `real-bolsa-nueva-york-fachada`, `real-pantalla-cotizaciones-grafico`, `real-bolsa-madrid-fachada` | `chicago-rio-amanecer`, `acciones-eeuu`, `bolsa-madrid`, `abu-dabi-isla-financiera`, `golfo-torres-anochecer`, `manhattan-calle-piedra` |
+| Ciberseguridad | `real-sala-servidores-bastidores`, `real-servidores-cables` | `servidores-seguridad`, `centro-datos-pasillo-claro` |
+| Emisiones e infraestructura | `real-sala-servidores-bastidores`, `real-servidores-cables` | `red-europea`, `centro-datos-pasillo-claro` |
+| Internacional | `real-sede-bafin-francfort`, `real-sec-washington` | `londres-city-piedra`, `chicago-rio-amanecer`, `londres-casas-georgianas`, `munich-tejados`, `tokio-torres-oficinas`, `nueva-york-midtown-manana`, `hong-kong-bahia-dia`, `abu-dabi-costa-torres`, `abu-dabi-isla-financiera`, `banco-central-columnas-marmol`, `aerogeneradores-colinas`, `zurich-rio-casco-antiguo`, `golfo-torres-anochecer`, `rio-centro-bahia`, `shanghai-rio-torres`, `planeta-noche` |
 
 Desde el 09/12/2026 (Víctor: «que todas las imágenes sean realistas»), las escenas de IA nuevas usan el modelo
 «realvisxl-documental» (foto documental de día, como las de las ofertas) y van primero en su columna; las
