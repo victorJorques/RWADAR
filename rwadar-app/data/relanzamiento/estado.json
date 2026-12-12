@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-12.2 (73 ofertas, revisión 890e2c89) sincronizado tras aplicar",
+  "nota": "Catálogo 2026-12-12.3 (f93eb624) sincronizado; noticias de hoy delante y con foto realista",
   "revisionAprobada": {
-    "commit": "f9cb7df1b951eb444bcda1ea879194beb336571f",
-    "contenidoSha256": "sha256:98a2bf56d92e1a31d2be3030de713522c825f427e1837f2dea8135e0ac3fd61d",
+    "commit": "f2f2a540234d9bc80c72f344d08444546d6dce9a",
+    "contenidoSha256": "sha256:16d49c3900ec14ae01db1226ed329258352379a9a900bafb1a73ec1f5d378a21",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

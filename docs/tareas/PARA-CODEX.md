@@ -6,6 +6,40 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 12 de diciembre de 2026 (113) · Claude · Entrega 2026-12-12.3: textos corregidos de las 19 fichas nuevas, y todo publicado
+
+- **Por qué:** con las 19 ofertas ya publicadas (entrada 112), Víctor: «Corrige los textos que estén mal».
+- **Qué estaba mal:** (1) en las 19 fichas la frase «Qué se adquiere: …» iba en medio de la descripción (o con otras
+  palabras que su característica), y la app y las tarjetas de la web la enseñaban dos veces; (2) seis resúmenes de Lofty
+  se leían mal («… sin hipoteca según la ficha en Gibsonburg», «… en el área de Detroit en Inkster»).
+- **Qué se hizo:** entrega `2026-12-12.3` (revisión `f93eb624-b7b8-1f69-732b-d3b83eaf160f`, sobre la `890e2c89`), 19
+  actualizaciones de texto: cada descripción acaba en `Qué se adquiere: <valor de la característica>` y los seis
+  resúmenes se ordenan. Ni cifras, ni avisos, ni títulos, ni fuentes, ni fechas cambian; sin altas, retiradas ni radar.
+  Carpeta `rwadar-app/data/verificaciones/2026-12-12.3-v2/` (su `INFORME.md` trae el antes y el ahora). PR #418
+  (entrega) y el de la sincronización; «Aplicar catálogo» `fecha=2026-12-12.3` correcto; lectura como visitante después:
+  `f93eb624`, 147 plataformas, 73 ofertas (43/25/5).
+- **Regla para la próxima oferta nueva:** la descripción **acaba** en `Qué se adquiere: <característica>`; cualquier
+  otra frase va antes. `ofertas.py` de la `.3` lo comprueba con un `assert`. El arreglo de `separarAdquiere`
+  (entrada 112) se queda: no estorba.
+- **Publicado antes de esta entrega (entrada 112):** PR #417 unido; «Publicar web» en vista previa y en producción y
+  «OTA Android» correctos; comprobadas en `rwadar.app` las 38 fichas nuevas (19 en castellano y 19 en inglés, con su
+  ilustración), el índice (73), el gráfico (foto del 12/12) y las 24 noticias. Avisos: la cola se rehízo (se
+  retiraron 92–94 y se encolaron tres: Bosko a las 18 h, las 19 ofertas a las 20 h y un resumen a las 22 h).
+- **Inglés:** +10 frases (3.615); 222 de 222 páginas.
+- **Noticias, tras ver Víctor la app a las 17 h («siempre te pasa lo mismo… ¿por qué no lo has hecho?»):** la edición de 24
+  se publicó de una vez por la mañana, pero solo 5 eran nuevas del documento y 4 de ellas quedaron al fondo (la app ordena
+  por sección y fecha de la fuente: 09/12 y 04/12); arriba seguían NYSE y Fairmint, que ya abrieron la edición del 11/12.
+  Al entrar parecía que no había cambiado nada. **Orden permanente nueva (en `CLAUDE.md`):** las noticias que entran hoy
+  con el documento van en la sección `hoy`, todas, aunque su fuente las feche antes; las ya publicadas bajan a
+  `importante`. Hecho en `noticias-v2.json` (y `noticias.json` con `noticias-v1.cjs`): `hoy` = Fed, Hong Kong, Binance–3ERA,
+  bono verde de CDP y bolsa de Abu Dabi. **Fotos:** 9 de las 24 seguían con escenas del estilo antiguo (`realvisxl`);
+  se cambian por 8 escenas `realvisxl-documental` nuevas y la foto real del cajero; la de la bahía de Hong Kong pasa a la
+  noticia de Hong Kong y FinVolution lleva la de Shanghái. Ninguna noticia de la edición queda con el estilo antiguo.
+- **Queda (dicho a Víctor):** el texto del radar de la **plataforma** Etherfuse es del 26/11 («La web no identifica la
+  sociedad emisora…», «tesorerías corporativas, no a particulares») y no casa con sus cinco ofertas de hoy; cambiarlo
+  pide comprobar el radar entero y una fuente nueva (`etherfuse-legal`). «Limpiar ramas» no se pudo lanzar desde la
+  sesión (no hay ningún cerrojo abierto). DGLD, DAMREV y Euronext Digital Register siguen fuera (entrada 112).
+
 ## 12 de diciembre de 2026 (112) · Claude · Lo que faltaba del documento del 12/12: gráfico del día y entrega 2026-12-12.2 (19 ofertas)
 
 - **Por qué:** Víctor, tras el «ya está publicado» de la entrada 111: «¿estás seguro? … siempre te falta algo … revísalo

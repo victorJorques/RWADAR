@@ -85,6 +85,15 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
   completa** (noticias, catálogo, plataformas y gráfico en la misma tanda: una entrega, una publicación de la web y una
   OTA), no varias publicaciones parciales a lo largo del día; después, solo los avisos cada 2 horas. Lo de la tarde
   (noticias fechadas hoy) es lo único que se añade aparte. Entre dos caminos válidos, el más corto.
+- **Las noticias que entran hoy van las primeras, y todas con foto realista** (orden permanente de Víctor del 12/12/2026, al
+  abrir la app y ver arriba dos noticias de ayer: «Siempre tienen que ir delante las más nuevas que son las de hoy, siempre
+  estamos igual con el mismo problema»; «y las imágenes realistas como dijimos»). «Las de hoy» son **las que entran hoy con
+  el documento**, aunque su fuente las feche días antes: van en la sección `hoy` de `noticias-v2.json` (la app ordena por
+  sección y luego por fecha), todas, y las que ya se publicaron otro día bajan a `importante`. La fecha que se enseña sigue
+  siendo la de la fuente. Antes de publicar se mira la portada como la ve él: las primeras tarjetas tienen que ser las nuevas
+  de hoy. Ninguna noticia de la edición sale con una foto del estilo antiguo (modelo `realvisxl`, bodegones oscuros): foto
+  real de la biblioteca o escena `realvisxl-documental`. **La app se actualiza entera de una vez; cada 2 horas solo salen
+  los avisos** («no tienes que actualizarla cada dos horas»).
 - **Sin agentes si Víctor lo pide** (11/12/2026: «usa solo tu uso, no uses más agentes»). Ese día paró tres agentes
   redactores; la sesión hizo el trabajo sola. Interpretación de Claude: vale mientras no diga lo contrario; antes de
   lanzar agentes o flujos en un ciclo, tenerlo en cuenta.

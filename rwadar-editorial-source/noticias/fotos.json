@@ -1949,6 +1949,196 @@
      "sha256": "440f668cf040a5d57de32cd015707863f25bc158b1763c4aadae23c5ad670ec4"
     }
    }
+  },
+  "aerogeneradores-colinas": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una hilera de aerogeneradores sobre colinas verdes de campo, una mañana despejada",
+   "prompt": "wind turbines in a row on green rolling hills of the countryside, cypress trees and fields, clear morning sky",
+   "semilla": 4201,
+   "encuadre": "50% 50%",
+   "temas": [
+    "bonos-deuda",
+    "internacional"
+   ],
+   "bytes": 66626,
+   "sha256": "24c48cdd21ec1b4e31875b782e17a4c0035f1d7a26e9efd7b6fe9614e165765c",
+   "variantes": {
+    "480": {
+     "bytes": 8380,
+     "sha256": "bd5f2d0d2192cdefd9e0ba559fee57a5002e042afc3d010185be249048568c84"
+    },
+    "960": {
+     "bytes": 27280,
+     "sha256": "80016e7647085cb8639210c1918154971f8b530637ce51619ddb3531ac1c753e"
+    }
+   }
+  },
+  "zurich-rio-casco-antiguo": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "el casco antiguo de una ciudad suiza junto al río, con torres de iglesia y puentes de piedra, una mañana clara",
+   "prompt": "old town of Zurich along the Limmat river with church towers and stone bridges, calm water, clear morning, empty quay",
+   "semilla": 4202,
+   "encuadre": "50% 50%",
+   "temas": [
+    "bancos",
+    "internacional"
+   ],
+   "bytes": 135738,
+   "sha256": "fd851dfa7b47ece2d4973df6ef38676d6d763c39b06ed7dcc805c4b6869e5803",
+   "variantes": {
+    "480": {
+     "bytes": 24674,
+     "sha256": "24ce4426c9f73a8e98af422616521bc3a1f9c704b7c042e4297f76d3f3fac0e8"
+    },
+    "960": {
+     "bytes": 69518,
+     "sha256": "bf7d4dc42fb429b4d91e0858d03539ebe0717f90e1fdd5f2b7d70a10c3c3382a"
+    }
+   }
+  },
+  "golfo-torres-anochecer": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "el perfil de torres de cristal de una ciudad del Golfo visto desde el otro lado del agua, al anochecer",
+   "prompt": "Abu Dhabi skyline of glass towers seen across calm water at dusk, soft blue hour light, a few lit windows, empty shoreline rocks",
+   "semilla": 4203,
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "bolsas-mercados"
+   ],
+   "bytes": 64802,
+   "sha256": "e3358510b4f4d8af7cbe698a70f5fca2200ed79407898e5492386d451b3b7bab",
+   "variantes": {
+    "480": {
+     "bytes": 13312,
+     "sha256": "3346cb80ef4a452793a7bf7a340d848dabe7a261b2b84e8fecc7965c7ee46f47"
+    },
+    "960": {
+     "bytes": 32506,
+     "sha256": "686f821500f610f4371cfde6f80d0fb51db84029ea5352b0c28d3e5ff1021402"
+    }
+   }
+  },
+  "rio-centro-bahia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "edificios de oficinas del centro de Río de Janeiro frente a la bahía, con un morro de roca al fondo, de día",
+   "prompt": "downtown Rio de Janeiro office buildings facing Guanabara bay with a granite mountain in the distance, clear day, empty waterfront",
+   "semilla": 4204,
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional"
+   ],
+   "bytes": 116986,
+   "sha256": "a68f24f0f31cbd0217b72dad5e19c6b4baca2a7e22ad7b41ee1ab8c04e8bd0b5",
+   "variantes": {
+    "480": {
+     "bytes": 18824,
+     "sha256": "4c117e751146fc274444f47529a9f5d5495baec57025af5bf9966d5c937ebb91"
+    },
+    "960": {
+     "bytes": 54218,
+     "sha256": "74dbb2730ddf9324a135bd52aff8920f0c3e6e53c98c8e0c88e0bc5c165d561e"
+    }
+   }
+  },
+  "centro-datos-pasillo-claro": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "el pasillo de un centro de datos con filas de armarios de servidores, iluminado con luz blanca",
+   "prompt": "clean modern data center aisle with rows of dark server racks, bright white ceiling lights, polished floor, empty",
+   "semilla": 4205,
+   "encuadre": "50% 50%",
+   "temas": [
+    "ciberseguridad",
+    "emisiones-infraestructura"
+   ],
+   "bytes": 78608,
+   "sha256": "34c743bea43f9f37d5d5a7c5e58bd5f5c73799587d5f4705a82b30bc3dd69fa2",
+   "variantes": {
+    "480": {
+     "bytes": 16184,
+     "sha256": "5a652d21bf741a868a4b74547aebc414acb8adab4035c158eeed66c745702e43"
+    },
+    "960": {
+     "bytes": 40400,
+     "sha256": "99f01536ed22eef2cf824f757a2e493be1115700e49e49cbee25e9b170d9e681"
+    }
+   }
+  },
+  "manhattan-calle-piedra": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una calle estrecha del distrito financiero del sur de Manhattan, con fachadas de piedra, una mañana soleada",
+   "prompt": "narrow street in the Lower Manhattan financial district between tall stone facades, morning sunlight on the upper floors, empty sidewalk",
+   "semilla": 4206,
+   "encuadre": "50% 50%",
+   "temas": [
+    "acciones-tokenizadas",
+    "bolsas-mercados"
+   ],
+   "bytes": 115850,
+   "sha256": "f3a15d32c66bd96414623df7966f2ea78daf008330496fcdadd601b92e3a93f7",
+   "variantes": {
+    "480": {
+     "bytes": 22704,
+     "sha256": "56d8725075d92ac1bb665a3c544db387434eb169f8e0531bb81b7c5b7dd76bd0"
+    },
+    "960": {
+     "bytes": 57832,
+     "sha256": "bee8c9784b4c784c50195da0b2cb9b3f8146ab5ed7418f0e219257dd05b34fc5"
+    }
+   }
+  },
+  "movil-cartera-mesa": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "un móvil apagado y una cartera de piel sobre una mesa de madera junto a una ventana, de día",
+   "prompt": "a smartphone with a dark switched-off screen and a brown leather wallet on a wooden cafe table beside a window, soft daylight, coffee cup nearby",
+   "semilla": 4207,
+   "encuadre": "50% 50%",
+   "temas": [
+    "acciones-tokenizadas"
+   ],
+   "bytes": 63988,
+   "sha256": "d7ea9c185e7aa56917645dc9cfba16111166fc0253f5c2a37163a50e0b0cde3d",
+   "variantes": {
+    "480": {
+     "bytes": 14540,
+     "sha256": "5eb3f9eb54c28d6a0a3d27692539be33c83b0e07199709fc181502a839668497"
+    },
+    "960": {
+     "bytes": 32886,
+     "sha256": "4f40cb2d4bbd57ac47c1afdffd22f48a289afc8613c801a37ece66057b995358"
+    }
+   }
+  },
+  "shanghai-rio-torres": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "las torres del distrito financiero de Shanghái vistas desde la otra orilla del río, una mañana con bruma",
+   "prompt": "Lujiazui skyline of Shanghai seen across the Huangpu river on a hazy morning, calm water, empty riverside promenade",
+   "semilla": 4208,
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "bancos"
+   ],
+   "bytes": 77664,
+   "sha256": "455dfa1ef66f479161bc82886c0bcd5228d491fc932b4bae127838a9585469c9",
+   "variantes": {
+    "480": {
+     "bytes": 13476,
+     "sha256": "f4b26ce1f93cff622ab5bc9137ce92e55670cc72048c5a780a8bca9007f6c68b"
+    },
+    "960": {
+     "bytes": 35998,
+     "sha256": "9ac1f1c8f28024f5be0f3eda6bf8f63504aaec31e08d214dee0996dc62a91470"
+    }
+   }
   }
  }
 }

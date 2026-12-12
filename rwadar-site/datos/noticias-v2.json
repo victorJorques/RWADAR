@@ -28,9 +28,105 @@
       "imagen": "banco-central-columnas-marmol"
     },
     {
+      "id": "hong-kong-ley-ventajas-fiscales-fondos-familias",
+      "fecha": "2026-12-09",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Hong Kong amplía las ventajas fiscales de fondos y familias",
+      "resumen": "El Consejo Legislativo de Hong Kong aprobó el 09/12 la ley que mejora el trato fiscal de los fondos privados, de los vehículos de inversión de las familias y de la retribución de los gestores. Amplía qué se considera fondo y en qué inversiones se aplica, y vale desde el ejercicio fiscal 2025/26.",
+      "porQueImporta": "Hong Kong compite por atraer gestoras y patrimonios familiares, y ya negocia fondos en token. El comunicado del Gobierno no enumera las inversiones nuevas que entran: Hacienda publicará una guía con los detalles.",
+      "en": {
+        "titulo": "Hong Kong widens tax breaks for funds and family vehicles",
+        "resumen": "Hong Kong’s Legislative Council passed on 09/12 the law that enhances the preferential tax regimes for privately offered funds, family-owned investment holding vehicles and carried interest. It expands the definition of a fund and the scope of qualifying investments, effective from the year of assessment 2025/26.",
+        "porQueImporta": "Hong Kong is competing to attract asset managers and family wealth, and already trades tokenised funds. The Government’s statement does not list the newly qualifying investments: the tax department will issue guidance with the details.",
+        "tituloInformativo": "Hong Kong’s Legislative Council passes on 09/12 the bill enhancing the tax regimes for funds, family vehicles and carried interest"
+      },
+      "fuente": {
+        "nombre": "Gobierno de Hong Kong, comunicado (09/12/2026)",
+        "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-12",
+      "tituloInformativo": "El Consejo Legislativo de Hong Kong aprueba el 09/12 la ley que mejora el régimen fiscal de fondos, vehículos familiares y gestores",
+      "imagen": "hong-kong-bahia-dia"
+    },
+    {
+      "id": "binance-3era-memorando-tokenizacion-abu-dabi",
+      "fecha": "2026-12-09",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Binance y 3ERA estudian tokenizar lo que pida el inversor",
+      "resumen": "Binance y 3ERA, una empresa de servicios financieros regulada en el centro financiero de Abu Dabi (ADGM), anunciaron el 09/12 un memorando para estudiar juntas la tokenización de activos reales partiendo de lo que quieren los inversores. Empezarán por ADGM y algunos mercados de Asia Central.",
+      "porQueImporta": "Es un memorando para explorar: no hay ningún activo ni mercado en marcha. Todo depende de los permisos de cada regulador y, si llega, sería para los inversores que admita la licencia de cada una.",
+      "en": {
+        "titulo": "Binance and 3ERA explore tokenising what investors ask for",
+        "resumen": "Binance and 3ERA, a financial services firm regulated in Abu Dhabi’s financial centre (ADGM), announced on 09/12 a memorandum of understanding to explore investor-led tokenization of real-world assets, starting from what investors want to own. They will focus first on ADGM and selected Central Asian markets.",
+        "porQueImporta": "It is a memorandum to explore: no asset or market is live. Everything is subject to each regulator’s permissions and, if it happens, would be for the investors each party’s licence allows.",
+        "tituloInformativo": "Binance and 3ERA announce on 09/12 a memorandum to explore investor-led tokenization, starting in ADGM and Central Asia"
+      },
+      "fuente": {
+        "nombre": "Binance y 3ERA, nota de prensa reproducida por Zawya (09/12/2026)",
+        "url": "https://www.zawya.com/en/press-release/companies-news/binance-and-3era-sign-mou-to-explore-investor-led-tokenization-starting-in-abu-dhabi-and-central-asia-2897371",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-12",
+      "tituloInformativo": "Binance y 3ERA anuncian el 09/12 un memorando para estudiar la tokenización de activos reales, empezando por ADGM y Asia Central",
+      "imagen": "abu-dabi-costa-torres"
+    },
+    {
+      "id": "cdp-bono-verde-digital-100-millones-pontes",
+      "fecha": "2026-12-09",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "UE",
+      "titulo": "100 millones en un bono verde que ya nace como token",
+      "resumen": "Cassa Depositi e Prestiti (CDP), entidad pública italiana, emitió el 09/12 un bono verde digital de 100 millones de euros a tres años y con cupón fijo, según BlockInvest, cuya plataforma se usó. Lo suscribieron tres bancos y cada traspaso se liquidó el mismo día en dinero del banco central con Pontes, del Eurosistema.",
+      "porQueImporta": "El bono se emitió como token en Polygon y queda anotado en el nuevo registro digital de Euronext en Milán. Lo compraron bancos: no es una emisión abierta al pequeño ahorrador. La página de CDP pide un CAPTCHA y RWAdar no la ha leído.",
+      "en": {
+        "titulo": "A €100 million green bond that is born as a token",
+        "resumen": "Cassa Depositi e Prestiti (CDP), the Italian public institution, issued on 09/12 a €100 million, three-year digital green bond with a fixed coupon, according to BlockInvest, whose platform was used. Three banks subscribed it and every transfer settled the same day in central bank money through the Eurosystem’s Pontes.",
+        "porQueImporta": "The bond was issued as a token on Polygon and is admitted on Euronext’s new digital register in Milan. Banks bought it: it is not an issue open to small savers. CDP’s page asks for a CAPTCHA and RWAdar has not read it.",
+        "tituloInformativo": "BlockInvest announces the completion of CDP’s €100 million Digital Green Bond, issued on 09/12 and settled through Pontes"
+      },
+      "fuente": {
+        "nombre": "BlockInvest, nota de prensa (10/12/2026)",
+        "url": "https://blockinvest.it/cdp-digital-bond-2026-green-digital-bond-blockinvest-pontes/",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-12",
+      "tituloInformativo": "BlockInvest anuncia que CDP ha completado su bono verde digital de 100 millones de euros, emitido el 09/12 y liquidado con Pontes",
+      "imagen": "aerogeneradores-colinas"
+    },
+    {
+      "id": "adx-abu-dabi-negociacion-continua-2027",
+      "fecha": "2026-12-04",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "La bolsa de Abu Dabi prepara un mercado que no cierra",
+      "resumen": "El grupo de la bolsa de Abu Dabi (ADX) anunció el 04/12 que prevé introducir por fases, a lo largo de 2027, la negociación a todas horas, empezando por unos valores escogidos. Dice haber completado pruebas internas con bonos en token, capital privado en token y un token de depósito en dólares.",
+      "porQueImporta": "Son planes y pruebas internas, no un mercado ya abierto: ADX lo hará con los reguladores y los participantes del mercado. Su depositario prepara con DFNS la custodia de activos en token dentro de Emiratos.",
+      "en": {
+        "titulo": "Abu Dhabi’s exchange readies a market that never closes",
+        "resumen": "The Abu Dhabi Securities Exchange (ADX) Group announced on 04/12 plans to introduce round-the-clock trading in phases throughout 2027, starting with selected securities. It says it has completed internal testing of tokenised bonds, tokenised private equity and a US dollar deposit token.",
+        "porQueImporta": "These are plans and internal tests, not a market that is already open: ADX will work with regulators and market participants. Its depository is developing custody for tokenised assets within the UAE with DFNS.",
+        "tituloInformativo": "ADX Group announces on 04/12 plans to introduce round-the-clock trading in phases starting in 2027"
+      },
+      "fuente": {
+        "nombre": "Agencia de Noticias de Emiratos (WAM) (04/12/2026)",
+        "url": "https://www.wam.ae/en/article/c3kz7jj-adx-advances-digital-asset-strategy-eyes",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-12",
+      "tituloInformativo": "El grupo ADX anuncia el 04/12 que prevé introducir por fases la negociación a todas horas a partir de 2027",
+      "imagen": "abu-dabi-isla-financiera"
+    },
+    {
       "id": "nyse-clear-street-ats-acciones-tokenizadas",
       "fecha": "2026-12-11",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "La Bolsa de Nueva York elige quién liquidará sus tokens",
@@ -54,7 +150,7 @@
     {
       "id": "fairmint-canton-certificado-acciones-monedero",
       "fecha": "2026-12-11",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "Un certificado en el monedero prueba que eres accionista",
@@ -73,7 +169,7 @@
       },
       "consultadaEl": "2026-12-12",
       "tituloInformativo": "Fairmint anuncia el 11/12 que los Super Validators de Canton Network aprobaron el 08/12 su estándar CIP-0133 para activos financieros",
-      "imagen": "acciones-movil"
+      "imagen": "movil-cartera-mesa"
     },
     {
       "id": "bce-appia-fin-primer-plazo-experimentos",
@@ -121,7 +217,7 @@
       },
       "consultadaEl": "2026-12-11",
       "tituloInformativo": "AMINA Bank anuncia el 10/12 el lanzamiento de fondos monetarios tokenizados de cuatro gestoras para sus clientes elegibles",
-      "imagen": "banco-sala"
+      "imagen": "zurich-rio-casco-antiguo"
     },
     {
       "id": "figure-bonos-aaa-emitidos-en-cadena",
@@ -217,7 +313,7 @@
       },
       "consultadaEl": "2026-12-10",
       "tituloInformativo": "Securitize anuncia el 10/12 una alianza estratégica con Finstreet, de Abu Dabi, y una participación minoritaria en el grupo",
-      "imagen": "planeta-noche"
+      "imagen": "golfo-torres-anochecer"
     },
     {
       "id": "ondo-ousg-adgm-oaser-repo-intradia",
@@ -265,7 +361,7 @@
       },
       "consultadaEl": "2026-12-12",
       "tituloInformativo": "FinVolution informa el 10/12 de un memorando con Cleanverse, con la participación de Finloop, para explorar la tokenización de crédito",
-      "imagen": "hong-kong-bahia-dia"
+      "imagen": "shanghai-rio-torres"
     },
     {
       "id": "cvm-brasil-tercer-encuentro-tokenizacion",
@@ -289,7 +385,7 @@
       },
       "consultadaEl": "2026-12-12",
       "tituloInformativo": "La CVM de Brasil anuncia el 09/12 el tercer encuentro con el mercado de su grupo de trabajo de tokenización, el 16/12 en São Paulo",
-      "imagen": "pagares-deuda"
+      "imagen": "rio-centro-bahia"
     },
     {
       "id": "figure-provenance-plan-poscuantico",
@@ -313,7 +409,7 @@
       },
       "consultadaEl": "2026-12-12",
       "tituloInformativo": "Figure publica el 09/12, con Provenance Blockchain, un plan de migración a criptografía poscuántica en tres fases",
-      "imagen": "servidores-seguridad"
+      "imagen": "centro-datos-pasillo-claro"
     },
     {
       "id": "openworld-beyondai-financiacion-propiedad-intelectual",
@@ -364,78 +460,6 @@
       "imagen": "chicago-rio-amanecer"
     },
     {
-      "id": "hong-kong-ley-ventajas-fiscales-fondos-familias",
-      "fecha": "2026-12-09",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "Hong Kong amplía las ventajas fiscales de fondos y familias",
-      "resumen": "El Consejo Legislativo de Hong Kong aprobó el 09/12 la ley que mejora el trato fiscal de los fondos privados, de los vehículos de inversión de las familias y de la retribución de los gestores. Amplía qué se considera fondo y en qué inversiones se aplica, y vale desde el ejercicio fiscal 2025/26.",
-      "porQueImporta": "Hong Kong compite por atraer gestoras y patrimonios familiares, y ya negocia fondos en token. El comunicado del Gobierno no enumera las inversiones nuevas que entran: Hacienda publicará una guía con los detalles.",
-      "en": {
-        "titulo": "Hong Kong widens tax breaks for funds and family vehicles",
-        "resumen": "Hong Kong’s Legislative Council passed on 09/12 the law that enhances the preferential tax regimes for privately offered funds, family-owned investment holding vehicles and carried interest. It expands the definition of a fund and the scope of qualifying investments, effective from the year of assessment 2025/26.",
-        "porQueImporta": "Hong Kong is competing to attract asset managers and family wealth, and already trades tokenised funds. The Government’s statement does not list the newly qualifying investments: the tax department will issue guidance with the details.",
-        "tituloInformativo": "Hong Kong’s Legislative Council passes on 09/12 the bill enhancing the tax regimes for funds, family vehicles and carried interest"
-      },
-      "fuente": {
-        "nombre": "Gobierno de Hong Kong, comunicado (09/12/2026)",
-        "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm",
-        "tipo": "organismo"
-      },
-      "consultadaEl": "2026-12-12",
-      "tituloInformativo": "El Consejo Legislativo de Hong Kong aprueba el 09/12 la ley que mejora el régimen fiscal de fondos, vehículos familiares y gestores",
-      "imagen": "documentos-consulta"
-    },
-    {
-      "id": "binance-3era-memorando-tokenizacion-abu-dabi",
-      "fecha": "2026-12-09",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Binance y 3ERA estudian tokenizar lo que pida el inversor",
-      "resumen": "Binance y 3ERA, una empresa de servicios financieros regulada en el centro financiero de Abu Dabi (ADGM), anunciaron el 09/12 un memorando para estudiar juntas la tokenización de activos reales partiendo de lo que quieren los inversores. Empezarán por ADGM y algunos mercados de Asia Central.",
-      "porQueImporta": "Es un memorando para explorar: no hay ningún activo ni mercado en marcha. Todo depende de los permisos de cada regulador y, si llega, sería para los inversores que admita la licencia de cada una.",
-      "en": {
-        "titulo": "Binance and 3ERA explore tokenising what investors ask for",
-        "resumen": "Binance and 3ERA, a financial services firm regulated in Abu Dhabi’s financial centre (ADGM), announced on 09/12 a memorandum of understanding to explore investor-led tokenization of real-world assets, starting from what investors want to own. They will focus first on ADGM and selected Central Asian markets.",
-        "porQueImporta": "It is a memorandum to explore: no asset or market is live. Everything is subject to each regulator’s permissions and, if it happens, would be for the investors each party’s licence allows.",
-        "tituloInformativo": "Binance and 3ERA announce on 09/12 a memorandum to explore investor-led tokenization, starting in ADGM and Central Asia"
-      },
-      "fuente": {
-        "nombre": "Binance y 3ERA, nota de prensa reproducida por Zawya (09/12/2026)",
-        "url": "https://www.zawya.com/en/press-release/companies-news/binance-and-3era-sign-mou-to-explore-investor-led-tokenization-starting-in-abu-dhabi-and-central-asia-2897371",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-12",
-      "tituloInformativo": "Binance y 3ERA anuncian el 09/12 un memorando para estudiar la tokenización de activos reales, empezando por ADGM y Asia Central",
-      "imagen": "abu-dabi-costa-torres"
-    },
-    {
-      "id": "cdp-bono-verde-digital-100-millones-pontes",
-      "fecha": "2026-12-09",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "UE",
-      "titulo": "100 millones en un bono verde que ya nace como token",
-      "resumen": "Cassa Depositi e Prestiti (CDP), entidad pública italiana, emitió el 09/12 un bono verde digital de 100 millones de euros a tres años y con cupón fijo, según BlockInvest, cuya plataforma se usó. Lo suscribieron tres bancos y cada traspaso se liquidó el mismo día en dinero del banco central con Pontes, del Eurosistema.",
-      "porQueImporta": "El bono se emitió como token en Polygon y queda anotado en el nuevo registro digital de Euronext en Milán. Lo compraron bancos: no es una emisión abierta al pequeño ahorrador. La página de CDP pide un CAPTCHA y RWAdar no la ha leído.",
-      "en": {
-        "titulo": "A €100 million green bond that is born as a token",
-        "resumen": "Cassa Depositi e Prestiti (CDP), the Italian public institution, issued on 09/12 a €100 million, three-year digital green bond with a fixed coupon, according to BlockInvest, whose platform was used. Three banks subscribed it and every transfer settled the same day in central bank money through the Eurosystem’s Pontes.",
-        "porQueImporta": "The bond was issued as a token on Polygon and is admitted on Euronext’s new digital register in Milan. Banks bought it: it is not an issue open to small savers. CDP’s page asks for a CAPTCHA and RWAdar has not read it.",
-        "tituloInformativo": "BlockInvest announces the completion of CDP’s €100 million Digital Green Bond, issued on 09/12 and settled through Pontes"
-      },
-      "fuente": {
-        "nombre": "BlockInvest, nota de prensa (10/12/2026)",
-        "url": "https://blockinvest.it/cdp-digital-bond-2026-green-digital-bond-blockinvest-pontes/",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-12",
-      "tituloInformativo": "BlockInvest anuncia que CDP ha completado su bono verde digital de 100 millones de euros, emitido el 09/12 y liquidado con Pontes",
-      "imagen": "bonos-emision"
-    },
-    {
       "id": "broadridge-tokeniza-sus-propias-acciones",
       "fecha": "2026-12-08",
       "seccion": "importante",
@@ -457,7 +481,7 @@
       },
       "consultadaEl": "2026-12-12",
       "tituloInformativo": "Broadridge anuncia el 08/12 que ha tokenizado sus propias acciones ordinarias en un programa piloto para empleados elegibles",
-      "imagen": "acciones-eeuu"
+      "imagen": "manhattan-calle-piedra"
     },
     {
       "id": "sec-propuesta-brokeres-valores-tokenizados",
@@ -553,31 +577,7 @@
       },
       "consultadaEl": "2026-12-12",
       "tituloInformativo": "OpenZeppelin, parte de S&P Global, anuncia el 07/12 una alianza con Bitmine para soluciones de código abierto en Ethereum",
-      "imagen": "moneda-digital"
-    },
-    {
-      "id": "adx-abu-dabi-negociacion-continua-2027",
-      "fecha": "2026-12-04",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "La bolsa de Abu Dabi prepara un mercado que no cierra",
-      "resumen": "El grupo de la bolsa de Abu Dabi (ADX) anunció el 04/12 que prevé introducir por fases, a lo largo de 2027, la negociación a todas horas, empezando por unos valores escogidos. Dice haber completado pruebas internas con bonos en token, capital privado en token y un token de depósito en dólares.",
-      "porQueImporta": "Son planes y pruebas internas, no un mercado ya abierto: ADX lo hará con los reguladores y los participantes del mercado. Su depositario prepara con DFNS la custodia de activos en token dentro de Emiratos.",
-      "en": {
-        "titulo": "Abu Dhabi’s exchange readies a market that never closes",
-        "resumen": "The Abu Dhabi Securities Exchange (ADX) Group announced on 04/12 plans to introduce round-the-clock trading in phases throughout 2027, starting with selected securities. It says it has completed internal testing of tokenised bonds, tokenised private equity and a US dollar deposit token.",
-        "porQueImporta": "These are plans and internal tests, not a market that is already open: ADX will work with regulators and market participants. Its depository is developing custody for tokenised assets within the UAE with DFNS.",
-        "tituloInformativo": "ADX Group announces on 04/12 plans to introduce round-the-clock trading in phases starting in 2027"
-      },
-      "fuente": {
-        "nombre": "Agencia de Noticias de Emiratos (WAM) (04/12/2026)",
-        "url": "https://www.wam.ae/en/article/c3kz7jj-adx-advances-digital-asset-strategy-eyes",
-        "tipo": "organismo"
-      },
-      "consultadaEl": "2026-12-12",
-      "tituloInformativo": "El grupo ADX anuncia el 04/12 que prevé introducir por fases la negociación a todas horas a partir de 2027",
-      "imagen": "abu-dabi-isla-financiera"
+      "imagen": "real-cajero-teclado"
     }
   ]
 }
