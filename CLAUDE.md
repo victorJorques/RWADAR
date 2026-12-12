@@ -78,6 +78,13 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
   una selección de 8: hasta las 24 que admite la app (`MAX_NOTICIAS`), las más nuevas primero. Solo se queda fuera lo
   que no se puede leer en su fuente (403, CAPTCHA, bloqueo por país), lo que el documento marca sin contrastar y lo ya
   publicado otro día; y se le dice a Víctor ese día cuáles y por qué. Lo mismo con ofertas, plataformas y gráfico.
+- **Todo de una, y lo más sencillo y rápido posible** (orden permanente de Víctor del 12/12/2026: «cuando te digo que
+  actualices la página con el documento, quiero que la actualices toda entera. Que lances la actualización entera, ya
+  está todo actualizado, y luego cada 2 horas mandas la notificación, pero tú actualízalo todo de una, y hazlo lo más
+  sencillo, lo más fácil y lo más rápido posible»). Con el documento del día se hace **una sola actualización
+  completa** (noticias, catálogo, plataformas y gráfico en la misma tanda: una entrega, una publicación de la web y una
+  OTA), no varias publicaciones parciales a lo largo del día; después, solo los avisos cada 2 horas. Lo de la tarde
+  (noticias fechadas hoy) es lo único que se añade aparte. Entre dos caminos válidos, el más corto.
 - **Sin agentes si Víctor lo pide** (11/12/2026: «usa solo tu uso, no uses más agentes»). Ese día paró tres agentes
   redactores; la sesión hizo el trabajo sola. Interpretación de Claude: vale mientras no diga lo contrario; antes de
   lanzar agentes o flujos en un ciclo, tenerlo en cuenta.

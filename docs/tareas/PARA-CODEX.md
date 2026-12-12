@@ -6,6 +6,51 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 12 de diciembre de 2026 (111) · Claude · Ciclo del 12/12 «todo de una»: noticias (24), catálogo 2026-12-12 y avisos
+
+- **Orden de Víctor (12/12):** «Actualiza la web y la app de RWAdar» con el documento del día. Después: «cuando te digo
+  que actualices la página con el documento, quiero que la actualices toda entera… actualízalo todo de una, y hazlo lo
+  más sencillo, lo más fácil y lo más rápido posible; luego cada 2 horas mandas la notificación». **Queda escrito en
+  `CLAUDE.md` como orden permanente:** una sola actualización completa (una entrega, una publicación de la web y una
+  OTA) y después solo los avisos. Sin agentes: lo hizo la sesión sola.
+- **Noticias (PR #412 y sello #413):** edición del 12/12 con 24 noticias; cinco nuevas del documento (Fed, ley de Hong
+  Kong, Binance y 3era en Abu Dabi, bono verde de CDP, ADX) y tres fotos nuevas (`abu-dabi-costa-torres`,
+  `abu-dabi-isla-financiera`, `banco-central-columnas-marmol`; van en `FOTOS_IA` de la app). Fuera, con su motivo en
+  `2026-12-12-v2/noticias-manana.json`: Hausera (Europa Press 403), Nigeria–Luno (sin fecha en el registro), Ondo Prime
+  (bloqueo por país), Mitsui (19/11, no cabe). **Barrido de la tarde** (`noticias-tarde.json`): ninguna noticia fechada
+  el 12/12 (sábado) en ESMA, HKMA, MAS, SFC, Gobierno de Hong Kong, Zawya ni PR Newswire; CNMV, GlobeNewswire y
+  BusinessWire respondieron 403 (no se elude). Por eso no hay ningún aviso de noticias hoy.
+- **Catálogo, entrega `2026-12-12` (PR #414; revisión `a4739773`): 147 plataformas, 54 ofertas (37/13/4), 326 fuentes.**
+  - 12 plataformas nuevas: Landtoken, R3AL Business, AndX, LiquidManzana, Toqen Kâpital, AVENKIRA, Bosko, BlockInvest,
+    FCX, Zerocap, Nexfolio y SBI Digital Markets (la única con licencia «confirmada por el regulador»: directorio de la
+    MAS leído hoy). Portadas generadas (RealVisXL), `portadas.json` y `portadas.py` en la carpeta del ciclo.
+  - Spiko releído (7 fichas): euro 2,39 → 2,45 %, dólar 3,76 → 3,84 %, libra 3,66 → 3,67 %. **Ojo:** Spiko fecha el
+    valor liquidativo de EUTBL el 13/12 (fin de semana); el contrato del catálogo no admite un dato posterior a su
+    consulta, así que `fechaDato` es el 12/12 y el texto dice «valor liquidativo del 13/12» (`releidas/spiko.py`).
+  - Retirada: NORVAULT Bacon Series 001 (cerró el 11/12). **Aprendido:** la ficha, la foto encargada y la foto maestra
+    de una retirada tienen que salir de `ofertas/fichas.json` y `fotos.json` **en el PR de la entrega**, antes de
+    aplicar: `generar.mjs --comprobar` (test:tools) las contrasta con el `escaparate-publicacion.json` más nuevo.
+  - Radar entero: 307/307. Cambian comprobaciones de AMINA (su comunicado ya no nombra a las gestoras), Maple (ya no
+    dice «non-US»), tZERO (su web nombra a otra sociedad del grupo) y la fecha de la lista de la FINMA.
+  - **Migración 50** (`db/50_textos_radar.sql`, aplicada con «Textos del radar (base)», `aplicar-50`): nota de AMINA,
+    aval de Finstreet (suma Finstreet Global Markets Limited, FSP 240055, MTF) y aval de Libeara (licencia CMS en la
+    MAS). Prueba `probar-textos-radar-50.mjs` (33/33), en `npm test` y en la CI.
+  - Aplicado con «Aplicar catálogo» (13:42 UTC) y leído como visitante (13:46 UTC): revisión `a4739773`, 147/54.
+- **Fuera de la entrega (dicho a Víctor):** plataformas DAMREV (control de seguridad de su web) y Euronext Digital
+  Register (CAPTCHA); **las ofertas nuevas del documento** (12 de Lofty en reventa, 5 de Etherfuse, FACTR, DGLD): no
+  dio tiempo a montarlas con ficha, foto, disponibilidad, transparencia e inglés en la actualización «de una». Sus
+  lecturas del 12/12 quedaron en disco, fuera de Git. No se tocaron mTBILL (403), Brickwise, las suizas, APRIME, Nomura
+  ni Liqi: **el 16–17/12 caducan unas 25 fichas** (hay que releerlas antes).
+- **Fichas en inglés:** 141 frases nuevas en `rwadar-fichas-en.json` (203 de 203 páginas).
+- **Avisos (cola del día, «Avisar novedad» con `encolar-avisos.mjs`):** cuatro, de lo que RWAdar ha publicado hoy
+  (16 h: las 12 plataformas; 18 h: el «token» que es un préstamo; 20 h: AMINA ya no nombra a las gestoras; 22 h: la
+  retirada de NORVAULT y Spiko al día). Ninguno de noticias (ninguna fechada hoy).
+- **Publicación:** «Publicar web» (revisión y producción) y «OTA Android» se lanzan al unir el PR de sincronización y
+  sello de esta entrada; el resultado se dice a Víctor en la conversación.
+- **Pendiente para el próximo ciclo:** las ofertas del documento del 12/12 que no entraron; releer antes del 16/12 las
+  fichas que caducan; `comprobar-entrega.mjs` de mañana debe llevar `'2026-12-12': ['db/50_textos_radar.sql']` en
+  `MIGRACIONES_TRAS_LOTE` y `'2026-12-11'` en `LOTES`.
+
 ## 11 de diciembre de 2026 (110) · Claude · «Limpiar ramas» borra también la rama que ya no aporta nada
 
 - **Orden de Víctor (11/12):** «Si sobran bórralas pero verifícalo», sobre las 25 ramas `claude/…` que quedaban.

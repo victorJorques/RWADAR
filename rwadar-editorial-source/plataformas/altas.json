@@ -38,6 +38,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.3-v2"
     },
+    "andx": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
+    },
     "archax": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
@@ -45,6 +49,10 @@
     "assetera": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
+    },
+    "avenkira": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
     },
     "axiology": {
       "anadidaEl": "2026-11-28",
@@ -78,6 +86,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.3-v2"
     },
+    "blockinvest": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
+    },
     "blocksquare": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
@@ -97,6 +109,10 @@
     "boostry": {
       "anadidaEl": "2026-12-10",
       "lote": "2026-12-10-v2"
+    },
+    "bosko": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
     },
     "brickken": {
       "anadidaEl": "2026-12-03",
@@ -181,6 +197,10 @@
     "ex-io": {
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27.2-v2"
+    },
+    "fcx": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
     },
     "figure": {
       "anadidaEl": "2026-09-21",
@@ -270,6 +290,10 @@
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
     },
+    "landtoken": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
+    },
     "libeara": {
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27-v2"
@@ -277,6 +301,10 @@
     "liqi": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.3-v2"
+    },
+    "liquidmanzana": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
     },
     "lise": {
       "anadidaEl": "2026-12-02",
@@ -317,6 +345,10 @@
     "nexbridge": {
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
+    },
+    "nexfolio": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
     },
     "nomura-securities": {
       "anadidaEl": "2026-11-29",
@@ -394,6 +426,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "r3al-business": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
+    },
     "raiz": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
@@ -421,6 +457,10 @@
     "republic": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
+    },
+    "sbi-digital-markets": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
     },
     "schindlersx": {
       "anadidaEl": "2026-11-28",
@@ -522,6 +562,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "toqen-kapital": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
+    },
     "tribe": {
       "anadidaEl": "2026-12-01",
       "lote": "2026-12-01.2-v2"
@@ -541,6 +585,10 @@
     "zamanat": {
       "anadidaEl": "2026-12-04",
       "lote": "2026-12-04-v2"
+    },
+    "zerocap": {
+      "anadidaEl": "2026-12-12",
+      "lote": "2026-12-12-v2"
     }
   }
 }
