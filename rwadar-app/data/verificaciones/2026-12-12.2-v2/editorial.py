@@ -15,7 +15,7 @@ E_ = {
  'lofty-217-w-stone-st': ('casa', {}, 'Gibsonburg · EE. UU.', 'Las tres viviendas se alquilan', 'una casa de madera con varias viviendas en un pueblo de Ohio', 2171,
    'una casa de madera de dos plantas con porche en un pueblo de Ohio, imagen genérica; no el inmueble de la oferta',
    'modest two-storey wooden clapboard house with a front porch on a quiet small-town street in Ohio, bare trees, cloudy afternoon'),
- 'lofty-4506-s-fallwood-ct': ('casa', {}, 'Columbia · EE. UU.', 'El vendedor la alquila y vive en ella', 'una casa unifamiliar de un barrio residencial de Misuri', 4506,
+ 'lofty-4506-s-fallwood-ct': ('casa', {}, 'Columbia · EE. UU.', 'El vendedor vive ahí de alquiler', 'una casa unifamiliar de un barrio residencial de Misuri', 4506,
    'una casa unifamiliar de dos plantas en un barrio residencial del Medio Oeste, imagen genérica; no la vivienda de la oferta',
    'two-storey suburban family house with attached garage and lawn on a quiet cul-de-sac in the American Midwest, late autumn afternoon'),
  'lofty-1190-ridgetop-ave': ('casa', {}, 'Las Cruces · EE. UU.', 'Las dos viviendas se alquilan', 'una casa de adobe con una casita aparte en Nuevo México', 1190,

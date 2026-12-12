@@ -295,6 +295,171 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
+  "etherfuse-cetes": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Etherfuse Mx es una sociedad mexicana sin licencia financiera; no la supervisa un regulador del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Etherfuse · Preguntas legales (situación regulatoria)",
+        "url": "https://etherfuse.com/es/legal/legal-qa"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "Etherfuse · ficha de CETES (sin folleto ni KID)",
+        "url": "https://etherfuse.com/es/products/stablebonds/cetes"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Sin mínimo publicado",
+    "salidaCorta": "Reembolso en día hábil, según Etherfuse",
+    "puntos": [
+      {
+        "texto": "Informe de reservas del 25/11/2026",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Etherfuse",
+          "url": "https://etherfuse.com/es/products/stablebonds/cetes"
+        }
+      }
+    ]
+  },
+  "etherfuse-eurob": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Etherfuse Mx es una sociedad mexicana sin licencia financiera; no la supervisa un regulador del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Etherfuse · Preguntas legales (situación regulatoria)",
+        "url": "https://etherfuse.com/es/legal/legal-qa"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "Etherfuse · ficha de EUROB (sin folleto ni KID)",
+        "url": "https://etherfuse.com/es/products/stablebonds/eurob"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Sin mínimo publicado",
+    "salidaCorta": "Reembolso en día hábil, según Etherfuse",
+    "puntos": [
+      {
+        "texto": "Informe de reservas del 25/11/2026",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Etherfuse",
+          "url": "https://etherfuse.com/es/products/stablebonds/eurob"
+        }
+      }
+    ]
+  },
+  "etherfuse-gilts": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Etherfuse Mx es una sociedad mexicana sin licencia financiera; no la supervisa un regulador del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Etherfuse · Preguntas legales (situación regulatoria)",
+        "url": "https://etherfuse.com/es/legal/legal-qa"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "Etherfuse · ficha de GILTS (sin folleto ni KID)",
+        "url": "https://etherfuse.com/es/products/stablebonds/gilts"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Sin mínimo publicado",
+    "salidaCorta": "Reembolso en día hábil, según Etherfuse",
+    "puntos": [
+      {
+        "texto": "Informe de reservas del 25/11/2026",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Etherfuse",
+          "url": "https://etherfuse.com/es/products/stablebonds/gilts"
+        }
+      }
+    ]
+  },
+  "etherfuse-tesouro": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Etherfuse Mx es una sociedad mexicana sin licencia financiera; no la supervisa un regulador del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Etherfuse · Preguntas legales (situación regulatoria)",
+        "url": "https://etherfuse.com/es/legal/legal-qa"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "Etherfuse · ficha de TESOURO (sin folleto ni KID)",
+        "url": "https://etherfuse.com/es/products/stablebonds/tesouro"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Sin mínimo publicado",
+    "salidaCorta": "Reembolso en día hábil, según Etherfuse",
+    "puntos": [
+      {
+        "texto": "Informe de reservas del 25/11/2026",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Etherfuse",
+          "url": "https://etherfuse.com/es/products/stablebonds/tesouro"
+        }
+      }
+    ]
+  },
+  "etherfuse-ustry": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Etherfuse Mx es una sociedad mexicana sin licencia financiera; no la supervisa un regulador del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Etherfuse · Preguntas legales (situación regulatoria)",
+        "url": "https://etherfuse.com/es/legal/legal-qa"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "Etherfuse · ficha de USTRY (sin folleto ni KID)",
+        "url": "https://etherfuse.com/es/products/stablebonds/ustry"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Sin mínimo publicado",
+    "salidaCorta": "Reembolso en día hábil, según Etherfuse",
+    "puntos": [
+      {
+        "texto": "Informe de reservas del 25/11/2026",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Etherfuse",
+          "url": "https://etherfuse.com/es/products/stablebonds/ustry"
+        }
+      }
+    ]
+  },
   "exio-ustnt-bonos-tesoro-eeuu": {
     "verificadaEl": "2026-11-27",
     "anadidaEl": "2026-11-27",
@@ -643,6 +808,31 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
+  "libeara-factr": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "El comunicado presenta a FundBridge Capital como gestora con licencia en Singapur; no la supervisa un regulador del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Libeara · comunicado de FACTR",
+        "url": "https://libeara.com/fundbridge-capital-and-libeara-to-launch-factr-providing-tokenised-access-to-bny-investments-dynamic-factor-premia-strategy/"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos; el fondo se dirige a inversores acreditados e institucionales.",
+      "fuente": {
+        "titulo": "Libeara · comunicado de FACTR",
+        "url": "https://libeara.com/fundbridge-capital-and-libeara-to-launch-factr-providing-tokenised-access-to-bny-investments-dynamic-factor-premia-strategy/"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Sin publicar",
+    "salidaCorta": "Sin publicar",
+    "puntos": []
+  },
   "liqi-creditos-empresas": {
     "verificadaEl": "2026-11-26",
     "anadidaEl": "2026-11-26",
@@ -697,6 +887,402 @@ export const TRANSPARENCIA_POR_SLUG = {
         "fuente": {
           "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
+        }
+      }
+    ]
+  },
+  "lofty-0-e-45th-st": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/0-E-45Th-St_Jacksonville-FL-32208"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 51,25 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/0-E-45Th-St_Jacksonville-FL-32208"
+        }
+      }
+    ]
+  },
+  "lofty-1048-hilton-rd": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/1048-Hilton-Rd_Cinnaminson-NJ-08077"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 55,35 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/1048-Hilton-Rd_Cinnaminson-NJ-08077"
+        }
+      }
+    ]
+  },
+  "lofty-1190-ridgetop-ave": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 41,97 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001"
+        }
+      }
+    ]
+  },
+  "lofty-1317-south-solano-dr": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/1317-South-Solano-Dr_Las-Cruces-NM-88001"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 20,80 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/1317-South-Solano-Dr_Las-Cruces-NM-88001"
+        }
+      }
+    ]
+  },
+  "lofty-217-w-stone-st": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/217-W-Stone-St_Gibsonburg-OH-43431"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 61,50 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/217-W-Stone-St_Gibsonburg-OH-43431"
+        }
+      }
+    ]
+  },
+  "lofty-2208-murray-ave": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/2208-Murray-Ave_Atlantic-City-NJ-08401"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 17,83 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/2208-Murray-Ave_Atlantic-City-NJ-08401"
+        }
+      }
+    ]
+  },
+  "lofty-222-57th-st": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/222-57th-St_Pittsburgh-PA-15201"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 49,61 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/222-57th-St_Pittsburgh-PA-15201"
+        }
+      }
+    ]
+  },
+  "lofty-29172-oakwood-st": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/29172-Oakwood-St_Inkster-MI-48141"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 27,39 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/29172-Oakwood-St_Inkster-MI-48141"
+        }
+      }
+    ]
+  },
+  "lofty-4506-s-fallwood-ct": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/4506-S-Fallwood-Ct_Columbia-MO-65203"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 44,90 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/4506-S-Fallwood-Ct_Columbia-MO-65203"
+        }
+      }
+    ]
+  },
+  "lofty-6601-e-hearn-rd": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/6601-E-Hearn-Rd_Scottsdale-AZ-85254"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 39,51 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/6601-E-Hearn-Rd_Scottsdale-AZ-85254"
+        }
+      }
+    ]
+  },
+  "lofty-86-madison-ave": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/86-Madison-Ave_Albany-NY-12202"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 13,83 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/86-Madison-Ave_Albany-NY-12202"
+        }
+      }
+    ]
+  },
+  "lofty-9-country-club-ln-n": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+      "fuente": {
+        "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+        "url": "https://www.lofty.ai/property_deal/9-Country-Club-Ln-N_Briarcliff-Manor-NY-10510"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+      "fuente": {
+        "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+        "url": "https://www.lofty.ai/how-it-works"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Desde 16,40 USD la participación (12/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+      {
+        "texto": "Reventa entre inversores en Lofty",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Lofty",
+          "url": "https://www.lofty.ai/property_deal/9-Country-Club-Ln-N_Briarcliff-Manor-NY-10510"
         }
       }
     ]
@@ -982,6 +1568,39 @@ export const TRANSPARENCIA_POR_SLUG = {
         "fuente": {
           "titulo": "SchindlersX · SilverBits SLVR",
           "url": "https://schindlersx.io/silverbits"
+        }
+      }
+    ]
+  },
+  "securitize-buidl": {
+    "verificadaEl": "2026-12-12",
+    "anadidaEl": "2026-12-12",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lo ofrece Securitize Markets, LLC, bróker registrado en EE. UU.; para este fondo no consta una entidad supervisada en el EEE ni registro en la CNMV.",
+      "fuente": {
+        "titulo": "Securitize · BUIDL (aviso legal)",
+        "url": "https://securitize.io/blackrock/buidl"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos; es un fondo para inversores institucionales.",
+      "fuente": {
+        "titulo": "Securitize · BUIDL",
+        "url": "https://securitize.io/blackrock/buidl"
+      },
+      "consultadaEl": "2026-12-12"
+    },
+    "minimoCorto": "Sin mínimo publicado",
+    "salidaCorta": "Sin publicar",
+    "puntos": [
+      {
+        "texto": "Gestiona BlackRock",
+        "fuente": {
+          "titulo": "Fuente de la ficha · Securitize",
+          "url": "https://securitize.io/blackrock/buidl"
         }
       }
     ]

@@ -293,9 +293,16 @@ function separarAdquiere(d) {
   const texto = String(d.descripcion || ''), i = texto.lastIndexOf('Qué se adquiere:');
   const c = (d.caracteristicas || []).find(x=>x && x.etiqueta==='Qué se adquiere');
   const norma = v => String(v || '').trim().replace(/\.$/,'').replace(/^./,x=>x.toLowerCase());
-  if (!c || i<0 || !norma(c.valor) || norma(texto.slice(i+16))!==norma(c.valor)) return {intro:texto, adquiere:''};
-  const valor = String(c.valor).trim();
-  return {intro:texto.slice(0,i).trim(), adquiere:/[.!?…]$/.test(valor) ? valor : valor+'.'};
+  if (!c || i<0 || !norma(c.valor)) return {intro:texto, adquiere:''};
+  const valor = String(c.valor).trim(), fila = /[.!?…]$/.test(valor) ? valor : valor+'.';
+  const cola = texto.slice(i+16).trim();
+  if (norma(cola)===norma(c.valor)) return {intro:texto.slice(0,i).trim(), adquiere:fila};
+  // 12/12/2026: si a la frase le sigue más texto («Qué se adquiere: X. Según la plataforma…»), la fila se lleva
+  // la frase y el párrafo conserva lo de antes y lo de después. Si la frase no es la de la característica, no se toca.
+  const v = norma(c.valor), inicio = norma(cola.slice(0, v.length));
+  if (inicio===v && /^\.\s+\S/.test(cola.slice(v.length)))
+    return {intro:(texto.slice(0,i).trim()+' '+cola.slice(v.length+1).trim()).trim(), adquiere:fila};
+  return {intro:texto, adquiere:''};
 }
 
 /* Descripción para buscadores. Si el resumen es el genérico de «pendiente de
