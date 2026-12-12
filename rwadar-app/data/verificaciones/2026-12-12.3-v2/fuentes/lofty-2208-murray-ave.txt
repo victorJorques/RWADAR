@@ -1,0 +1,147 @@
+About Lofty
+
+Lofty is a fractional U.S. real estate investing platform where visitors can browse property shares, learn about rental property investing, review calculators and guides, and access support for marketplace orders and account activity.
+
+The canonical website URL is https://www.lofty.ai/. Public machine-readable context is available at /llms.txt, /llms-full.txt, /.well-known/reasoning.json, and /.well-known/ai-manifest.json.
+
+Log In
+Sign Up
+View all photos
+Vacation Rental
+Airbnb Listing
+2208 Murray Ave
+Atlantic City, NJ 08401
+5 Beds
+2 Baths
+2363 Sqft
+Price
+1D
+7D
+30D
+90D
+1Y
+All
+Details
+Financials
+Order book
+Property managed by [nombre recortado]
+Community
+Discuss this property with investors and the property manager
+About
+
+Vacation rental in Atlantic City with a short-term rental license and established seasonal demand, peaking in summer and slowing from October to April with shorter stays (~3 nights average). The newly renovated 5-bedroom home (plus a sixth sleeping area) features a modern kitchen with quartz countertops, stainless steel appliances, and multiple dining areas. Interior spaces include a living room with mid-century decor and gas fireplace, along with a waterfront-facing great room and 55" Roku TV. Entertainment amenities include darts, arcade games, ping pong, basketball, and a garage converted into a recreation space with a bar. The property also offers a private backyard with waterfront views and sunrise exposure.
+
+See more
+Property Management
+
+[datos del gestor recortados]
+
+Due Diligence Documents
+Inspection report, appraisal, LLC docs, and more
+Offering Details
+Total Property Value
+$627,000
+Equity
+$330.950
+Debt
+$296,050
+Closing Costs (incl. inspection & appraisal)
+$22,600
+LLC Formation
+$650
+Operating Reserve
+$3,076.9
+The Market
+
+Atlantic City, NJ
+
+Atlantic City combines a beach and boardwalk lifestyle with a large hospitality and gaming economy that employs thousands across its casino resorts. Stockton University’s Atlantic City campus and AtlantiCare’s regional medical center add year-round employment, and the Atlantic City Expressway connects to Philadelphia in about an hour. Prices remain low compared with other Jersey Shore towns, which keeps the market accessible for buyers.
+
+Property Updates
+Update
+·
+Aug 13, 2026
+
+Owners are now receiving the net cash flow for the month of July on a daily basis until September 12th.
+
+The net cash flow in July was $4,567.94, compared to June's balance of $4,865.86.
+
+YTD Profit & Loss Statement
+
+See 16 more updates
+Investor Reviews
+Frequently Asked Questions
+How Lofty works
+What returns can I expect, and how often are rental payments distributed to investors?
+How does leverage work?
+How are property decisions made?
+Where can I communicate with the other co-owners?
+Need Help?
+
+Have other questions? Learn how Lofty works
+
+$17.83
+/share
+220
+
+New to Lofty? Buy $50, get $50 free
+
+Avg Rental Yield
+0%
+Current Rental Yield
+0%
+Buy
+Sell
+
+Buy and own real estate shares. Earn daily rent. Sell anytime.
+
+Start investing
+→
+
+FOLLOW US
+
+INVEST
+Invest
+Lending
+List your property
+COMPANY
+About us
+Reviews
+Compare
+RESOURCES
+How Lofty works
+Investing guides
+Calculators
+Blog
+Refer a friend
+Store
+Contact us
+support@lofty.ai
+LEGAL
+Privacy Policy
+Cookie Policy
+Terms of Service
+INVESTMENT PROPERTIES BY CITY
+INVESTOR RESOURCES
+
+DISCLOSURES
+
+This site is operated by Lofty AI, Inc., which is not a registered broker-dealer or investment advisor. Lofty AI, Inc. does not provide investment advice, endorsement or recommendations with respect to any properties listed on this site. Nothing on this website should be construed as an offer to sell, solicitation of an offer to buy or a recommendation in respect of a security. You are solely responsible for determining whether any investment, investment strategy or related transaction is appropriate for you based on your personal investment objectives, financial circumstances and risk tolerance. You should consult with licensed legal professionals and investment advisors for any legal, tax, insurance or investment advice. Lofty AI, Inc. does not guarantee any investment performance, outcome or return of capital for any investment opportunity posted on this site. By accessing this site and any pages thereof, you agree to be bound by the Terms of Service and Privacy Policy.
+
+All investments involve risk and may result in partial or total loss. By accessing this site, investors understand and acknowledge 1) that investing in real estate, like investing in other fields, is risky and unpredictable; 2) that the real estate industry has its ups and downs; 3) that the real property you invest in might not result in a positive cash flow or perform as you expected; and 4) that the value of any real property you invest in may decline at any time and the future property value is unpredictable. Before making an investment decision, prospective investors are advised to review all available information and consult with their tax and legal advisors. Lofty AI does not provide investment advice or recommendations regarding any offering posted on this website.
+
+Any investment-related information contained herein has been secured from sources that Lofty AI believes to be reliable, but we make no representations or warranties as to the accuracy or completeness of such information and accept no liability therefore. Hyperlinks to third-party sites, or reproduction of third-party articles, do not constitute an approval or endorsement by Lofty AI of the linked or reproduced content.
+
+Lofty Marketplace trades are completed using USD Lofty (USDL cryptocurrency) and smart contracts on the Algorand blockchain. If you use a payment method other than USDL to submit a buy order for a traded property, then you agree to purchase an equivalent quantity of USDL at the then current exchange rate. That is, you agree that your currency will be converted to USDL, and your buy order will be executed using USDL. USDL is a 1:1 representation of USDC, which is itself a 1:1 representation of the US dollar on the blockchain. USDL and USDC may fluctuate in value. In the event that your order is cancelled or expires, any unspent USDL will be returned to your Lofty Wallet. If you later submit a sell order for your property shares, and your sell order is filled, you will receive payment in USDL. You can convert USDL to USDC at a 1:1 rate through the Lofty platform, and you can convert USDC to USD through third party cryptocurrency exchanges. Lofty cannot guarantee a 1:1 conversion between USDL and USDC in all scenarios. Conversions between USDL and USDC may be subject to compliance review and may take multiple business days to complete.
+
+© 2026 Lofty AI, Inc.
+·
+Privacy
+·
+Terms
+·
+Cookies
+·
+Your Privacy Choices
+
+Version: prod

@@ -1,0 +1,324 @@
+Productos
+Mercados
+Recursos
+Compañía
+EN
+ES
+Iniciar sesión
+Comenzar
+
+PRODUCTOS / STABLEBONDS
+
+Deuda soberana.
+Tokenizada.
+Onchain.
+
+Los Stablebonds son bonos soberanos tokenizados, totalmente respaldados por reservas a NAV con custodios regulados. Accede a rendimiento gubernamental real, onchain.
+
+Comenzar
+Contactar ventas
+
+Activos globales
+
+MX·BR·US·EU·UK
+
+Explora TESOURO
+Explora EUROB
+Explora CETES
+Explora USTRY
+Explora GILTS
+
+UNA NUEVA PRIMITIVA:
+
+Deuda soberana, onchain.
+
+Un Stablebond es un bono gubernamental tokenizado, una representación digital de deuda soberana emitida por tesorerías nacionales. Cada token representa una participación económica proporcional cuyo valor se basa en el valor neto de los activos (NAV) del fondo subyacente de deuda soberana bajo custodia regulada. Los Stablebonds están totalmente respaldados por reservas sobre una base de NAV, pero no están anclados a una unidad de moneda fiat. Los Stablebonds traen onchain la clase de activos más antigua y confiable de las finanzas, haciéndola componible, accesible y programable por primera vez.
+
+SE GASTA
+COMO FIAT
+CRECE
+COMO BONOS
+SE MUEVE
+COMO CRIPTO
+
+INSTRUMENTOS DISPONIBLES
+
+Cinco mercados de
+bonos soberanos.
+CETES
+CETES
+México
+Moneda
+MXN
+Rendimiento
+~5.3%
+
+Bonos de corto plazo del gobierno mexicano
+
+Detalles
+→
+TESOURO
+Tesouro
+Brasil
+Moneda
+BRL
+Rendimiento
+~11.9%
+
+Bonos del gobierno brasileño
+
+Detalles
+→
+EUROB
+Eurobonos
+Eurozona
+Moneda
+EUR
+Rendimiento
+~2.2%
+
+Bonos soberanos de la Eurozona
+
+Detalles
+→
+GILTS
+Gilts del Reino Unido
+Reino Unido
+Moneda
+GBP
+Rendimiento
+~3.7%
+
+Gilts del gobierno del Reino Unido
+
+Detalles
+→
+USTRY
+Tesoro de EE. UU.
+Estados Unidos
+Moneda
+USD
+Rendimiento
+~3.5%
+
+Bonos del Tesoro del gobierno de EE. UU.
+
+Detalles
+→
+
+Próximamente más mercados soberanos, incluidas nuevas monedas y regiones.
+
+Pruébalo en la app
+
+Regístrate y empieza a crear órdenes hoy. Puedes empezar a operar en nuestra aplicación fácil de usar y continuar como empresa con integraciones por API cuando estés listo, con Stablebonds o Principal Tokens.
+
+Comenzar
+
+PARA DESARROLLADORES
+
+Lee la documentación
+
+Explora la referencia de API, las guías del SDK y los ejemplos de integración para empezar a construir con Stablebonds.
+
+Ver docs
+Descubre lo que gana tu capital.
+
+Selecciona un Stablebond, ingresa tu monto de inversión y elige una duración para ver tu rendimiento proyectado.
+
+SELECCIONA UN BONO
+
+CETES
+TESOURO
+EUROB
+GILTS
+USTRY
+
+MONTO A INVERTIR (USD)
+
+$
+$10k
+$50k
+$100k
+$250k
+
+DURACIÓN
+
+3 meses
+6 meses
+12 meses
+24 meses
+
+GANANCIAS PROYECTADAS
+
+$5,340
+
+en 12 meses al 5.3% APY
+
+GANANCIAS MENSUALES
+
+$445
+
+al mes · total $105,340
+
+Comenzar
+Contactar ventas
+
+* Las proyecciones son estimaciones basadas en las tasas APY actuales y no consideran capitalización compuesta ni fluctuaciones cambiarias. Los rendimientos pasados no garantizan retornos futuros.
+
+Integrado en los productos
+que la gente ya usa.
+
+ASIGNACIÓN DE TESORERÍA
+
+Ofrece productos de ahorro y tesorería con rendimiento, respaldados por bonos soberanos, sin construir tú mismo la infraestructura subyacente.
+
+Conocer más →
+
+COLATERAL DE CRÉDITO
+
+Usa Stablebonds como colateral de alta calidad para productos financieros construidos onchain. Con respaldo soberano, componibles y redimibles a NAV.
+
+Comenzar →
+
+REMESAS Y TRANSFERENCIAS
+
+Usa bonos soberanos tokenizados como la capa de rendimiento dentro de productos de remesas y billeteras digitales, dando a los usuarios un retorno sobre sus saldos inactivos.
+
+Conocer más →
+
+INFRAESTRUCTURA DE LIQUIDACIÓN
+
+Usa bonos de tesorería tokenizados como la capa de liquidación para pagos transfronterizos y gestión de liquidez institucional.
+
+Conocer más →
+
+CÓMO FUNCIONA
+
+De capital inactivo a
+rendimiento onchain, en
+cuatro pasos.
+01
+Explora y selecciona
+Elige entre cinco mercados de bonos soberanos. Consulta rendimientos en vivo y selecciona el instrumento que se ajuste a tu estrategia de tesorería.
+02
+Ordena posiciones
+Coloca tu orden vía API o dashboard. Nosotros adquirimos y liquidamos a través de custodios regulados en tu nombre.
+03
+Recibe tus tokens
+Recibe tokens Stablebond totalmente respaldados por reservas. Cada token representa una participación económica proporcional cuyo valor se basa en el NAV del fondo subyacente de activos de deuda soberana.
+04
+Gana y utiliza
+Acumula rendimiento automáticamente. Usa tus tokens como colateral, empléalos en DeFi o redímelos a NAV cualquier día hábil.
+Custodia de grado
+institucional.
+Auditabilidad total.
+Custodia →
+
+Cada Stablebond está en manos de custodios totalmente regulados y asegurados en el país de origen del emisor.
+
+Auditabilidad →
+
+Las atestaciones onchain vinculan cada token con una tenencia real verificada en todo momento.
+
+Redención →
+
+Los Stablebonds pueden redimirse por fiat a NAV cualquier día hábil. Sin bloqueos, sin restricciones.
+
+Disponible donde ya están
+tus usuarios.
+Stellar
+Solana
+Monad
+Base
+Polygon
+Avalanche
+¿Listo para poner tu capital a trabajar?
+Pruébalo en la app
+
+Regístrate y empieza a crear órdenes hoy. Puedes empezar a operar en nuestra aplicación fácil de usar y continuar como empresa con integraciones por API cuando estés listo, con Stablebonds o Principal Tokens.
+
+Comenzar
+
+PARA DESARROLLADORES
+
+Lee la documentación
+
+Explora la referencia de API, las guías del SDK y los ejemplos de integración para empezar a construir con Stablebonds.
+
+Ver docs
+Deja de perder dinero
+sobre la mesa.
+
+Agenda una demo rápida y descubre cómo otros usan Etherfuse.
+
+Website
+NOMBRE *
+CORREO DE TRABAJO *
+EMPRESA *
+PRODUCTO DE INTERÉS
+Selecciona…
+Principal Token
+Stablebonds
+FX (USD ↔ MXN)
+Ambos
+Lista de espera Stablebond Kazajistán (MEKKAM)
+Lista de espera Stablebond Filipinas (PHTRY)
+Lista de espera Stablebond Colombia (TES (COP))
+¿QUÉ TE TRAE A ETHERFUSE?
+¿DÓNDE ESCUCHASTE DE NOSOTROS?
+Selecciona…
+Sitio web
+Recomendación
+Evento / Conferencia
+LinkedIn
+Twitter / X
+Otro
+
+La información enviada será procesada de acuerdo con nuestro Aviso de privacidad.
+
+Continuar a agendar
+→
+
+¿Compras para ti? Comienza en la app →
+
+Activos soberanos tokenizados para el sistema financiero moderno.
+
+EN
+ES
+PRODUCTOS
+Stablebonds
+Principal Token
+Yield
+FX
+MERCADOS
+México
+Eurozona
+Estados Unidos
+Brasil
+Reino Unido
+Kazajistán
+Filipinas
+Colombia
+RECURSOS
+Artículos
+Documentación de API
+Centro de ayuda
+Centro de confianza
+Prueba de reservas
+COMPAÑÍA
+Nosotros
+Marca
+Eventos
+Iniciar sesión
+Comenzar
+Contactar ventas
+LEGAL
+Acuerdo del cliente
+Términos y condiciones
+Cumplimiento y auditorías
+Seguridad de activos
+Preguntas legales
+Aviso de privacidad
+Términos de SMS
+Privacidad de SMS
+© 2026 Etherfuse. Todos los derechos reservados.

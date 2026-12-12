@@ -1,0 +1,148 @@
+About Lofty
+
+Lofty is a fractional U.S. real estate investing platform where visitors can browse property shares, learn about rental property investing, review calculators and guides, and access support for marketplace orders and account activity.
+
+The canonical website URL is https://www.lofty.ai/. Public machine-readable context is available at /llms.txt, /llms-full.txt, /.well-known/reasoning.json, and /.well-known/ai-manifest.json.
+
+Log In
+Sign Up
+View all photos
+Vacation Rental
+Cash Flowing
+Airbnb Listing
+6601 E Hearn Rd
+Scottsdale, AZ 85254
+5 Beds
+4 Baths
+3300 Sqft
+Price
+1D
+7D
+30D
+90D
+1Y
+All
+Details
+Financials
+Order book
+Property managed by [nombre recortado]
+Community
+Discuss this property with investors and the property manager
+About
+
+Guest-favorite short-term rental with four years of operating history in Scottsdale. The property is a private resort-style compound featuring 5 bedrooms, 4 bathrooms, a high-tech gym, billiards room, and coffee/wine bar. Set on approximately 3/4-acre, the grounds include pickleball, half basketball court, bocce ball, a 6-hole putting green, hot tub, heated pool, swim-up bar, and a sunken cabana with TV, heater, and BBQ. The 3,500 sq ft interior includes a two-way fireplace, large living area, and a 65" smart TV. The property has a City of Phoenix short-term rental registration (2022-2834) and no HOA.
+
+See more
+Property Management
+
+[datos del gestor recortados]
+
+Due Diligence Documents
+Inspection report, appraisal, LLC docs, and more
+Offering Details
+Total Property Value
+$2,367,550
+Equity
+$1.190.500
+Debt
+$1,177,050
+Closing Costs (incl. inspection & appraisal)
+$46,400
+LLC Formation
+$650
+Operating Reserve
+$4,268.35
+The Market
+
+Scottsdale, AZ
+
+Scottsdale pairs a resort-town lifestyle with strong long-term housing demand. Old Town offers walkable dining, galleries, and nightlife, while the McDowell Sonoran Preserve gives residents miles of hiking and biking trails right at the city’s edge. Highly rated schools, nearby employers like HonorHealth and Mayo Clinic, and quick access to the Loop 101 make it popular with families and professionals. Tourism, spring training, and a busy golf scene also keep rental interest high throughout the year.
+
+Property Updates
+Update
+·
+Aug 13, 2026
+
+Owners are currently receiving daily rent calculated from July's cash flow, continuing through September 12th.
+
+For July, the net cash flow totaled $4,196.17, compared to June's figure of $1,953.16.
+
+Year-to-Date Profit & Loss Statement
+
+See 31 more updates
+Investor Reviews
+Frequently Asked Questions
+How Lofty works
+What returns can I expect, and how often are rental payments distributed to investors?
+How does leverage work?
+How are property decisions made?
+Where can I communicate with the other co-owners?
+Need Help?
+
+Have other questions? Learn how Lofty works
+
+$39.51
+/share
+429
+
+New to Lofty? Buy $50, get $50 free
+
+Avg Rental Yield
+8.84%
+Current Rental Yield
+8.84%
+Buy
+Sell
+
+Buy and own real estate shares. Earn daily rent. Sell anytime.
+
+Start investing
+→
+
+FOLLOW US
+
+INVEST
+Invest
+Lending
+List your property
+COMPANY
+About us
+Reviews
+Compare
+RESOURCES
+How Lofty works
+Investing guides
+Calculators
+Blog
+Refer a friend
+Store
+Contact us
+support@lofty.ai
+LEGAL
+Privacy Policy
+Cookie Policy
+Terms of Service
+INVESTMENT PROPERTIES BY CITY
+INVESTOR RESOURCES
+
+DISCLOSURES
+
+This site is operated by Lofty AI, Inc., which is not a registered broker-dealer or investment advisor. Lofty AI, Inc. does not provide investment advice, endorsement or recommendations with respect to any properties listed on this site. Nothing on this website should be construed as an offer to sell, solicitation of an offer to buy or a recommendation in respect of a security. You are solely responsible for determining whether any investment, investment strategy or related transaction is appropriate for you based on your personal investment objectives, financial circumstances and risk tolerance. You should consult with licensed legal professionals and investment advisors for any legal, tax, insurance or investment advice. Lofty AI, Inc. does not guarantee any investment performance, outcome or return of capital for any investment opportunity posted on this site. By accessing this site and any pages thereof, you agree to be bound by the Terms of Service and Privacy Policy.
+
+All investments involve risk and may result in partial or total loss. By accessing this site, investors understand and acknowledge 1) that investing in real estate, like investing in other fields, is risky and unpredictable; 2) that the real estate industry has its ups and downs; 3) that the real property you invest in might not result in a positive cash flow or perform as you expected; and 4) that the value of any real property you invest in may decline at any time and the future property value is unpredictable. Before making an investment decision, prospective investors are advised to review all available information and consult with their tax and legal advisors. Lofty AI does not provide investment advice or recommendations regarding any offering posted on this website.
+
+Any investment-related information contained herein has been secured from sources that Lofty AI believes to be reliable, but we make no representations or warranties as to the accuracy or completeness of such information and accept no liability therefore. Hyperlinks to third-party sites, or reproduction of third-party articles, do not constitute an approval or endorsement by Lofty AI of the linked or reproduced content.
+
+Lofty Marketplace trades are completed using USD Lofty (USDL cryptocurrency) and smart contracts on the Algorand blockchain. If you use a payment method other than USDL to submit a buy order for a traded property, then you agree to purchase an equivalent quantity of USDL at the then current exchange rate. That is, you agree that your currency will be converted to USDL, and your buy order will be executed using USDL. USDL is a 1:1 representation of USDC, which is itself a 1:1 representation of the US dollar on the blockchain. USDL and USDC may fluctuate in value. In the event that your order is cancelled or expires, any unspent USDL will be returned to your Lofty Wallet. If you later submit a sell order for your property shares, and your sell order is filled, you will receive payment in USDL. You can convert USDL to USDC at a 1:1 rate through the Lofty platform, and you can convert USDC to USD through third party cryptocurrency exchanges. Lofty cannot guarantee a 1:1 conversion between USDL and USDC in all scenarios. Conversions between USDL and USDC may be subject to compliance review and may take multiple business days to complete.
+
+© 2026 Lofty AI, Inc.
+·
+Privacy
+·
+Terms
+·
+Cookies
+·
+Your Privacy Choices
+
+Version: prod
