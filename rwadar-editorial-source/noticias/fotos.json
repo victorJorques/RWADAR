@@ -1878,6 +1878,77 @@
      "sha256": "08d5a58beb11f891a74b81c4546f21e3d7ff1141e38dc669a0b56ed873f4853a"
     }
    }
+  },
+  "abu-dabi-costa-torres": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "el frente marítimo de Abu Dabi de día, con torres de cristal junto a un paseo con palmeras y el mar turquesa en calma",
+   "prompt": "Abu Dhabi Corniche waterfront skyline on a clear day, modern glass towers beside the sea, turquoise calm water, palm trees along an empty promenade",
+   "semilla": 4111,
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional"
+   ],
+   "bytes": 89184,
+   "sha256": "d95e62c0cd713f498494fbc2e7633d8db76b0780fb7f2c0626bb7c4e2c254ab5",
+   "variantes": {
+    "480": {
+     "bytes": 15558,
+     "sha256": "d23c1401cc75f4043c287b520cb897a06959e8262c09fd9bf0f1107caf14f8c2"
+    },
+    "960": {
+     "bytes": 43038,
+     "sha256": "e4a01598901f5e2d2e3c0daf0be4b083e1fde8f74bf2a1d728cffa8b26f92d24"
+    }
+   }
+  },
+  "abu-dabi-isla-financiera": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "torres de oficinas de cristal sobre un canal de agua en calma en una isla financiera del Golfo, con pasarelas vacías, a media tarde",
+   "prompt": "modern glass office towers of a Gulf financial district island beside a calm canal, empty waterfront walkways and footbridge, warm afternoon light, desert haze",
+   "semilla": 4112,
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "bolsas-mercados"
+   ],
+   "bytes": 113286,
+   "sha256": "64e41142b454dfc4c95002a927f58b08d423f4b6fca76f46239ea4333d85cda7",
+   "variantes": {
+    "480": {
+     "bytes": 19514,
+     "sha256": "a6d585b408ff2f02bfadaba7fd9995b2b9398483a56fd1114a0ad81d413ee8dd"
+    },
+    "960": {
+     "bytes": 55376,
+     "sha256": "a6765f2dceba5df32a0916861c0af0bf551be2691b5cd536c1409102f9526150"
+    }
+   }
+  },
+  "banco-central-columnas-marmol": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "la fachada de mármol blanco de un edificio oficial neoclásico de aire estadounidense, con columnas y escalinata vacía, una mañana despejada",
+   "prompt": "white marble neoclassical government building facade with tall columns and wide empty steps, Washington DC style architecture, clear morning light, trees at the sides",
+   "semilla": 4103,
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "bancos"
+   ],
+   "bytes": 111138,
+   "sha256": "1b3aa214ee3304bec64148feb2580351d77cb8a1c013827d29c9916ba3aff7ff",
+   "variantes": {
+    "480": {
+     "bytes": 21884,
+     "sha256": "072de9759c191b90513f572e1e253359994217dcb878b370bb2ffb2165d02e1d"
+    },
+    "960": {
+     "bytes": 55496,
+     "sha256": "440f668cf040a5d57de32cd015707863f25bc158b1763c4aadae23c5ad670ec4"
+    }
+   }
   }
  }
 }
