@@ -1,0 +1,75 @@
+Platform
+Digital Asset Platforms
+Wealth Platforms
+Regulatory
+Roadmap
+About
+Contact
+Login
+
+NEXFOLIO
+
+Tokenisation and custody infrastructure for real-world assets.
+
+Nexfolio issues Australian and US equities and ETFs as tokens that are financial products, for Digital Asset Platforms and Wealth Platforms to offer to their own clients. We tokenise. Our partners execute.
+
+Register your interest
+See how it works →
+FOR DIGITAL ASSET PLATFORMS
+
+Take your clients beyond crypto. Offer tokens over real assets to your clients, with the token delivered at the time of the trade and the underlying held with an independent custodian.
+
+Learn more →
+FOR WEALTH PLATFORMS
+
+Continuous AI surveillance of the funds on your menu, and on-chain portfolio vaults that build and rebalance multi-asset portfolios for less.
+
+Learn more →
+Three capabilities. One system.
+
+Each part makes the other two more useful.
+
+Tokenisation & Settlement
+
+Nexfolio is building issuance, custody and settlement for tokenised equities, ETFs, unit trusts and bonds. Each token is matched one for one to an underlying asset, held with an independent custodian once settled, with compliance enforced on every transfer and corporate actions passed through to holders.
+
+Learn more →
+NexFundAI
+
+Machine learning models estimate fund NAVs intra-month and AI reads fund documents to flag narrative drift, giving platforms a monthly behavioural integrity score per fund, by portal or API.
+
+Learn more →
+Portfolio Vaults
+
+On-chain vaults compose Nexfolio tokens and other compliant tokens into multi-asset portfolios with rules-based rebalancing built in, at lower cost than external portfolio tools.
+
+Learn more →
+Building in public.
+
+An honest account of where we are.
+
+APPLIED
+AUSTRAC Registration
+Applied, pending confirmation
+LODGED
+AFSL Application
+September 2026, under ASIC assessment
+PLANNED
+NexFundAI MVP
+January 2027
+See the full roadmap →
+NEXFOLIO
+
+Tokenisation & settlement · AI fund surveillance · Portfolio vaults
+
+Nexfolio lodged its AFSL application with ASIC in September 2026. The application is under assessment. Nexfolio is not yet licensed. Nothing on this website constitutes financial advice or a solicitation to invest. This site is intended for professional and wholesale audiences only.
+
+Home
+Platform
+Digital Asset Platforms
+Wealth Platforms
+Regulatory
+Roadmap
+About
+Contact
+Privacy Policy

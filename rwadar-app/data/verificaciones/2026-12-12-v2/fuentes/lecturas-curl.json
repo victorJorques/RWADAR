@@ -1,0 +1,242 @@
+{
+ "spiko-api-eutbl-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/EUTBL/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:06:55Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eutbl-nav.txt",
+  "sha256": "ec8e4286c9c284c513659827c7aa8a5674caa809abc006b86b8272f560a093ef",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-eutbl-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/EUTBL/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:06:55Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eutbl-yield.txt",
+  "sha256": "60340f062b0cf380cf07b0af53839891a7715824c7676e27e6ff40a3e0a5d442",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-ustbl-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/USTBL/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:06:56Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-ustbl-nav.txt",
+  "sha256": "17a171276c894abca2a7ec9818e62cc43d35b38b6412b9118d010c03760cb686",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-ustbl-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/USTBL/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:06:57Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-ustbl-yield.txt",
+  "sha256": "814e7576088de64018a85dc7504bb4ac22701c65e66f7e0cf3b869ff3cd97e43",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-uktbl-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/UKTBL/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:06:57Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-uktbl-nav.txt",
+  "sha256": "5c22942a166fb9843197bcb993964bd9df9fad7398fa3eb48bcdc094e458c2c9",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-uktbl-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/UKTBL/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:06:57Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-uktbl-yield.txt",
+  "sha256": "865cee16ee7cbdb6e392114ab9d61c01ac6757306062b98565f337352c3f3ebf",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-safo-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/eurSAFO/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:06:58Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-safo-nav.txt",
+  "sha256": "93ef8d067b20362b3e191259a2de37b0009e6e4c75fe0cc1e8d1a2f5a62eaf46",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-safo-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/eurSAFO/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:06:58Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-safo-yield.txt",
+  "sha256": "8f9690d3142debc1923985a0310fb917d6b69ff934ba759b9b9c08d0ebdd019c",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-SAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/SAFO/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:06:59Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-nav.txt",
+  "sha256": "3c1fb61e44c72342fa4d4c45798afad96f081798c83871468f4e85b37fb67930",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-SAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/SAFO/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:06:59Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-yield.txt",
+  "sha256": "487777abdce705460dfbe36577fdc9e3c1abcaccdade743b2313b349499f9bbf",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-gbpSAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/gbpSAFO/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:06:59Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-gbpSAFO-nav.txt",
+  "sha256": "f4203429b2cd4c6a8f2291e94660a186bb744811442aaf1135fb5f1ac2a0ada1",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-gbpSAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/gbpSAFO/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:07:00Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-gbpSAFO-yield.txt",
+  "sha256": "ad12d7ed1aa305fa6334e6b1be36a4137311cc0ecad413ede98f649b001957ad",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-chfSAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/chfSAFO/latest",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:07:00Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-chfSAFO-nav.txt",
+  "sha256": "43a180fd31f512f0c4fff4b37b0d466f9aa86770e9ffa621c9b90f02b9dde851",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-chfSAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/chfSAFO/yield",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:07:01Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-chfSAFO-yield.txt",
+  "sha256": "445e7fb80eb423b5b9b9d00ebf16fdec43449faabc9bbb63352d4229e68dfb27",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "spiko-api-share-classes": {
+  "url": "https://public-api.spiko.io/v0/share-classes",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:07:01Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-share-classes.txt",
+  "sha256": "7790ff3ac2f7c26180259b2c7fe8bad681e2346a2062f90d660bc6a6820961c9",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "bw-api-v1": {
+  "url": "https://api.app.brickwise.at/api/v1/assets",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:07:02Z",
+  "http": 200,
+  "archivo": "fuentes/bw-api-v1.txt",
+  "sha256": "bfc6312d9b05cf9cbe50e57e6e8bcc3979171ab782c8904a4fb382ee76a11cbc",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "bw-api-v2": {
+  "url": "https://api.app.brickwise.at/api/v2/assets",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:07:02Z",
+  "http": 200,
+  "archivo": "fuentes/bw-api-v2.txt",
+  "sha256": "544e485027c0754503430f508a9a1c373b3d1a743ac31e4b1794367ca247bb31",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "boss-api-orderbook": {
+  "url": "https://shares.bossinfo.com/api/secondarymarkets/getOrderBook",
+  "metodo": "POST",
+  "cuerpo": "{\"company\":1664}",
+  "horaUtc": "2026-12-12T13:07:03Z",
+  "http": 200,
+  "archivo": "fuentes/boss-api-orderbook.txt",
+  "sha256": "eaeec78ad80c8a2dbc0d8e7258d5b587ac405fd0cf34424b1a297178a5ab49de",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "boss-api-trades-40": {
+  "url": "https://shares.bossinfo.com/api/secondarymarkets/getTrades",
+  "metodo": "POST",
+  "cuerpo": "{\"company\":1664,\"limit\":40}",
+  "horaUtc": "2026-12-12T13:07:04Z",
+  "http": 200,
+  "archivo": "fuentes/boss-api-trades-40.txt",
+  "sha256": "38a9ce3fffceac276db84c81ecb1158412ca1035370886826322bda3da48b761",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "boss-api-settings": {
+  "url": "https://shares.bossinfo.com/api/brokerbotsettings?ticker=BOSS",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:07:05Z",
+  "http": 200,
+  "archivo": "fuentes/boss-api-settings.txt",
+  "sha256": "ce4f2f041b142c49cc664b7593bab82e29d92df46e813bdfa13e350ffd9fdc99",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "lend-api-orderbook": {
+  "url": "https://shares.lend.ch/api/secondarymarkets/getOrderBook",
+  "metodo": "POST",
+  "cuerpo": "{\"company\":40880}",
+  "horaUtc": "2026-12-12T13:07:05Z",
+  "http": 200,
+  "archivo": "fuentes/lend-api-orderbook.txt",
+  "sha256": "c8a78e50a67cccd53b0a884a4068fdfa876815a49c9ad3592118f3908ba37db6",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "lend-api-trades-40": {
+  "url": "https://shares.lend.ch/api/secondarymarkets/getTrades",
+  "metodo": "POST",
+  "cuerpo": "{\"company\":40880,\"limit\":40}",
+  "horaUtc": "2026-12-12T13:07:05Z",
+  "http": 200,
+  "archivo": "fuentes/lend-api-trades-40.txt",
+  "sha256": "0af28929be48b74ae025ef15ca6442650967c2d2814d7e4436662221a9c7cb85",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "lend-api-settings": {
+  "url": "https://shares.lend.ch/api/brokerbotsettings?ticker=LENDS",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:07:06Z",
+  "http": 200,
+  "archivo": "fuentes/lend-api-settings.txt",
+  "sha256": "d77582236d4421bcc0acba3b07d0afeebbce08e9152b9a4a81a2f4abc4cdc942",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "akt-api-orderbook": {
+  "url": "https://shares.aktionariat.com/api/secondarymarkets/getOrderBook",
+  "metodo": "POST",
+  "cuerpo": "{\"company\":77}",
+  "horaUtc": "2026-12-12T13:07:06Z",
+  "http": 200,
+  "archivo": "fuentes/akt-api-orderbook.txt",
+  "sha256": "2ba64d89aa97b3a67a9577aea10c538a34f486d923a4aaf2d620084da32498a2",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "akt-api-trades-40": {
+  "url": "https://shares.aktionariat.com/api/secondarymarkets/getTrades",
+  "metodo": "POST",
+  "cuerpo": "{\"company\":77,\"limit\":40}",
+  "horaUtc": "2026-12-12T13:07:07Z",
+  "http": 200,
+  "archivo": "fuentes/akt-api-trades-40.txt",
+  "sha256": "433d098fe0837bac9bce8e5d61050e6f72f33a74fbb6b8bf9e4a8119d9a138e9",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ },
+ "akt-api-settings": {
+  "url": "https://shares.aktionariat.com/api/brokerbotsettings?ticker=DAKS",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:07:07Z",
+  "http": 200,
+  "archivo": "fuentes/akt-api-settings.txt",
+  "sha256": "ba93869e8e9de4a5e971b657021539cb0b69213f15ce58796cb436561eea2e45",
+  "nota": "API pública leída con curl (agente por defecto, sin sesión)"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "amf-geco-folleto-sicav": {
+  "url": "https://geco.amf-france.org/back-office/document/download/438274",
+  "metodo": "GET",
+  "horaUtc": "2026-12-12T13:07:12Z",
+  "http": 200,
+  "archivo": "fuentes/amf-geco-folleto-sicav.txt",
+  "sha256": "ea438854c9a42b9bac2f62e1fb313a46b7a1284d64cd5e54a6c83cc5bffaeb7d",
+  "sha256Pdf": "940559b4976a6837791e72725bc4ac3bf4c5faf579592bed7d36ac9d215f74fe",
+  "nota": "PDF público leído con curl (agente por defecto, sin sesión); texto con pdftotext"
+ }
+}

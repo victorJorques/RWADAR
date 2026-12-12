@@ -1,0 +1,58 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "a4739773-8c7a-f93b-46a5-07d77f1dc83c",
+  "hash": "a47397738c7af93b46a507d77f1dc83cd155984561511e8237e8516803bfaa97",
+  "revisionAnterior": "4ec625fa-1d92-5eca-2a05-2d988307d6c4",
+  "hashRevisionAnterior": "4ec625fa1d925eca2a052d988307d6c434bbd776672c805091f6829d84e01b98",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-12-v2/lectura-publica/",
+  "etiqueta": "2026-12-12",
+  "fechaRadar": "2026-12-12",
+  "revisionDocumental": "2026-12-12",
+  "plataformas": 147,
+  "ofertas": 54,
+  "colecciones": {
+    "principales": 37,
+    "secundario": 13,
+    "en_camino": 4
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-16",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [
+    "landtoken",
+    "r3al-business",
+    "andx",
+    "liquidmanzana",
+    "toqen-kapital",
+    "avenkira",
+    "bosko",
+    "blockinvest",
+    "fcx",
+    "zerocap",
+    "nexfolio",
+    "sbi-digital-markets"
+  ],
+  "ofertasReleidas": [
+    "spiko-smart-cash-dolar",
+    "spiko-smart-cash-libra",
+    "spiko-smart-cash-franco-suizo",
+    "spiko-letras-del-tesoro-libra",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-smart-cash-euro"
+  ],
+  "retiradas": 1,
+  "ofertasRetiradas": [
+    "norvault-bacon-series-001"
+  ],
+  "cierres": {},
+  "radarComprobadoEntero": true,
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

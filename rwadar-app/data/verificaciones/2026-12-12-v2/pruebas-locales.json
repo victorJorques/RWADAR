@@ -1,0 +1,181 @@
+{
+  "tipo": "ensayo_local_pglite",
+  "ejecutadoEl": "2026-12-12T13:29:29.231Z",
+  "etiqueta": "2026-12-12",
+  "revisionAnterior": "4ec625fa-1d92-5eca-2a05-2d988307d6c4",
+  "revisionNueva": "a4739773-8c7a-f93b-46a5-07d77f1dc83c",
+  "sha256AplicarYAprobar": "c8da38894bffa5e6a0e032c8c8a48624704ba4aaa24b0e215d5e17a9009200fb",
+  "pruebas": [
+    "inventario: una transacción serializable; guarda (publicada 4ec625fa con su huella 4ec625fa1d92…, catálogo no retirado, no antes del 12/12 ni después del 16/12 (día de España: la primera ficha que caduca), destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 12 plataformas, con guarda y comprobación); en rwadar_catalogo, 1599 inserts idempotentes de la revisión nueva (147 plataformas, 54 ofertas, 326 fuentes); Cartagena 16, la primera oferta y con la misma sentencia que en la 2026-12-11; Hausera, también; las 47 ofertas no releídas, con su sentencia de la 2026-12-11; las 7 releídas, con la de hoy; sin borrados, sin DDL y sin current_date",
+    "cadena de producción (seed antes de ARTEX + 48 lotes, del 2026-10-22 a la 2026-12-11): la publicada es la 4ec625fa",
+    "antes de aplicar, PGlite enseña la 2026-12-11 local (135 plataformas, 55 ofertas 38/13/4, documentación idéntica; migraciones 46 y 45 aplicadas tras la 2026-12-08, 47 tras la 2026-12-09.3 y 48 tras la 2026-12-11) y lo leído como visitante en lectura-publica/",
+    "idempotente: aplicarla dos veces da lo mismo",
+    "public.plataformas: las 140 de antes, idénticas, y las 12 nuevas exactas (147 en el radar y 5 descartadas); regiones, igual; public.fuentes, cambios de estado, avisos y emisiones, intactos (la entrega no avisa a nadie); las revisiones anteriores se conservan y la nueva queda aprobada",
+    "Spiko, publicada: en sus 7 ofertas (7 releídas hoy) la métrica y la referencia de la rentabilidad publicada dicen lo mismo que la rentabilidad mostrada; las 3 clases de Smart Cash en dólares, libras y francos dan España como la clase en euros («Disponible desde España según la fuente»)",
+    "reventa y próximas (17): ninguna con rentabilidad ni precio de portada; las 0 de Brickwise releídas dicen «Desde X € la participación en reventa (12/12)»",
+    "publicada la revisión nueva: 147 plataformas y 54 ofertas (37 principales, 13 de reventa y 4 en camino); 7 releídas hoy (12/12, 15 días), 0 nuevas y 1 retiradas (norvault-bacon-series-001); Cartagena 16 y Hausera, idénticas byte a byte; las demás ofertas y plataformas, iguales a la 2026-12-11 salvo la revisión y el manifiesto del lote; el lote (radar), del 12/12",
+    "lector de la web (validarLotePublicoV2) y de la app (adaptarCatalogoV2): aceptan 147 plataformas y 54 ofertas con 4 en camino; el lote vale del 12/12 al 01/01 y caduca al día siguiente; cada tarjeta vale como mínimo hasta el 16/12; las tarjetas no releídas no cambian y las 7 releídas salen completas y al día",
+    "sincronizador real con estas vistas: 147 plataformas, 54 ofertas y 5 descartadas (CSV de 152 filas); sin añadir las 12 páginas nuevas a la lista cerrada las fichas no se generan; con la lista nueva salen 206 páginas, las 12 nuevas incluidas y en el sitemap",
+    "worker con la lista nueva: las 12 fichas nuevas (ofertas y plataformas) se sirven",
+    "si la revisión nueva y sus plataformas ya estaban dentro, el aplicador la aprueba y la publica sin duplicar ni cambiar filas",
+    "falla y no deja nada: la publicada no es la 2026-12-11 (es la 2026-12-02.2, c298f792) → Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+    "falla y no deja nada: la revisión publicada con otra huella → La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+    "falla y no deja nada: el catálogo está retirado → Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+    "falla y no deja nada: la revisión destino ya existe con otra huella → La revisión destino existe con otra identidad o está retirada",
+    "falla y no deja nada: aplicada después del último día vigente (lote caducado) → Lote caducado: sus fichas valían hasta el 16/12/2026. No aplicar este lote.",
+    "falla y no deja nada: una plataforma del radar no está en public.plataformas (catálogo incompleto) → Catálogo incompleto: se conserva el lote anterior",
+    "falla y no deja nada: aplicada antes de su fecha (el 10/12: revisión futura) → Revisión futura"
+  ],
+  "casos": [
+    {
+      "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
+      "falla": false,
+      "publicada": "a4739773-8c7a-f93b-46a5-07d77f1dc83c"
+    },
+    {
+      "caso": "la publicada no es la 2026-12-11 (es la 2026-12-02.2, c298f792)",
+      "falla": true,
+      "error": "Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión publicada con otra huella",
+      "falla": true,
+      "error": "La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el catálogo está retirado",
+      "falla": true,
+      "error": "Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión destino ya existe con otra huella",
+      "falla": true,
+      "error": "La revisión destino existe con otra identidad o está retirada",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada después del último día vigente (lote caducado)",
+      "falla": true,
+      "error": "Lote caducado: sus fichas valían hasta el 16/12/2026. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma del radar no está en public.plataformas (catálogo incompleto)",
+      "falla": true,
+      "error": "Catálogo incompleto: se conserva el lote anterior",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada antes de su fecha (el 10/12: revisión futura)",
+      "falla": true,
+      "error": "Revisión futura",
+      "todoIgual": true
+    }
+  ],
+  "inventario": {
+    "rwadar_catalogo.revisiones": 1,
+    "rwadar_catalogo.fuentes": 326,
+    "rwadar_catalogo.plataformas": 147,
+    "rwadar_catalogo.plataforma_fuentes": 596,
+    "rwadar_catalogo.alertas": 220,
+    "rwadar_catalogo.alerta_fuentes": 255,
+    "rwadar_catalogo.ofertas": 54,
+    "public.regiones": 0,
+    "public.plataformas": 12
+  },
+  "lecturaPublica": true,
+  "spiko": {
+    "spiko-smart-cash-dolar": {
+      "mostrada": "4,37 %",
+      "verificadaEl": "2026-12-12",
+      "releida": true
+    },
+    "spiko-smart-cash-euro": {
+      "mostrada": "2,84 %",
+      "verificadaEl": "2026-12-12",
+      "releida": true
+    },
+    "spiko-letras-del-tesoro-dolar": {
+      "mostrada": "3,84 %",
+      "verificadaEl": "2026-12-12",
+      "releida": true
+    },
+    "spiko-letras-del-tesoro-euro": {
+      "mostrada": "2,45 %",
+      "verificadaEl": "2026-12-12",
+      "releida": true
+    },
+    "spiko-letras-del-tesoro-libra": {
+      "mostrada": "3,67 %",
+      "verificadaEl": "2026-12-12",
+      "releida": true
+    },
+    "spiko-smart-cash-libra": {
+      "mostrada": "4,44 %",
+      "verificadaEl": "2026-12-12",
+      "releida": true
+    },
+    "spiko-smart-cash-franco-suizo": {
+      "mostrada": "0,24 %",
+      "verificadaEl": "2026-12-12",
+      "releida": true
+    }
+  },
+  "minimosBrickwise": {},
+  "tarjetasNuevas": {},
+  "tarjetasReleidas": {
+    "spiko-smart-cash-dolar": {
+      "minimo": "Desde 1 USD",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-smart-cash-libra": {
+      "minimo": "Desde 1 GBP",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-smart-cash-franco-suizo": {
+      "minimo": "Desde 1 CHF",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-letras-del-tesoro-libra": {
+      "minimo": "1 GBP",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Reembolso: Diario en días hábiles, con corte a las 11:30 (hora de París)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-letras-del-tesoro-euro": {
+      "minimo": "1 €",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario en días hábiles, con corte a las 11:30 (hora de París); puede limitarse si se pide más del 10 % del fondo",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-letras-del-tesoro-dolar": {
+      "minimo": "1 USD",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario en días hábiles de Francia y EE. UU., con corte a las 11:30 (hora de París)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-smart-cash-euro": {
+      "minimo": "1 €",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    }
+  },
+  "resultado": "correcto"
+}

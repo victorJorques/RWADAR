@@ -1,0 +1,1150 @@
+{
+ "fecha": "2026-12-12",
+ "altas": [
+  {
+   "slug": "landtoken",
+   "nombre": "Landtoken",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "latinoamerica",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://landtoken.io/",
+    "aval": "Su web dice que el fideicomiso financiero Landtoken I, con Allaria Fiduciaria S.A. como fiduciario, emitió certificados de participación autorizados a la oferta pública por la CNV argentina el 20/08/2025. Es la autorización de esa emisión, no una licencia de la plataforma, y no la hemos comprobado en el registro de la CNV.",
+    "nota": "Plataforma argentina para participar, desde 50 USD según su web, en un fideicomiso que compra campos agrícolas y reparte su renta. La emisión inicial fue el 16/12/2025 y ya está cerrada: hoy solo se entra comprando participaciones a otros inversores, a través de una sociedad de bolsa argentina o de un exchange cripto."
+   },
+   "avalEn": "Its website says the Landtoken I financial trust, with Allaria Fiduciaria S.A. as trustee, issued participation certificates authorised for public offering by Argentina’s CNV on 20/08/2025. That is the authorisation of that issue, not a licence for the platform, and we have not checked it in the CNV register.",
+   "notaEn": "An Argentine platform for taking part, from USD 50 according to its website, in a trust that buys farmland and distributes its income. The initial issue took place on 16/12/2025 and is closed: today the only way in is buying units from other investors, through an Argentine brokerage firm or a crypto exchange.",
+   "fuentes": [
+    {
+     "id": "landtoken-web",
+     "tipo": "empresa",
+     "titulo": "Landtoken · Portada (qué es, mínimo y pie legal)",
+     "url": "https://landtoken.io/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    },
+    {
+     "id": "landtoken-proceso",
+     "tipo": "empresa",
+     "titulo": "Landtoken · Ayuda: cómo es el proceso para invertir",
+     "url": "https://landtoken.io/faqs/como-es-el-proceso-para-invertir/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "landtoken-web": [
+     "transparente y aprobado por la CNV",
+     "Invertí desde USD 50",
+     "Buscá Landtoken \\(LK1QD\\)",
+     "del cual es fiduciario Allaria Fiduciaria S\\.A\\.",
+     "autorizados a la oferta pública por la Comisión Nacional de Valores el 20-8-25",
+     "Landtoken by Universal Demeter"
+    ],
+    "landtoken-proceso": [
+     "la emisión primaria se realizó el 16/12/2025",
+     "actualmente ya no es posible invertir a través del mercado primario",
+     "Hoy, la forma de invertir es a través del mercado secundario",
+     "cuenta comitente en una sociedad de bolsa",
+     "exchange cripto habilitado"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web explica el fideicomiso, enseña los campos de su cartera y dice cómo comprar participaciones (ticker LK1QD) en el mercado secundario.",
+     "fuentes": [
+      "landtoken-web",
+      "landtoken-proceso"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Dice que los certificados del fideicomiso Landtoken I se autorizaron a la oferta pública por resolución de la CNV argentina del 20/08/2025. No lo hemos comprobado en el registro de la CNV, y es la autorización de una emisión, no una licencia de la plataforma.",
+     "fuentes": [
+      "landtoken-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Su web no dice desde qué países se puede participar. Para comprar hace falta una cuenta en una sociedad de bolsa argentina o en un exchange cripto habilitado.",
+     "fuentes": [
+      "landtoken-proceso"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Producto argentino: no tiene folleto ni documento de datos fundamentales europeos y la CNMV no lo supervisa.",
+      "fuentes": [
+       "landtoken-web"
+      ]
+     },
+     {
+      "codigo": "liquidez",
+      "detalle": "La emisión inicial está cerrada. Solo se entra y se sale en el mercado secundario, al precio que acuerden comprador y vendedor.",
+      "fuentes": [
+       "landtoken-proceso"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web explica el fideicomiso, enseña los campos de su cartera y dice cómo comprar participaciones (ticker LK1QD) en el mercado secundario.": "Its website explains the trust, shows the farms in its portfolio and says how to buy units (ticker LK1QD) on the secondary market.",
+    "Dice que los certificados del fideicomiso Landtoken I se autorizaron a la oferta pública por resolución de la CNV argentina del 20/08/2025. No lo hemos comprobado en el registro de la CNV, y es la autorización de una emisión, no una licencia de la plataforma.": "It says the certificates of the Landtoken I trust were authorised for public offering by a resolution of Argentina’s CNV dated 20/08/2025. We have not checked it in the CNV register, and it is the authorisation of one issue, not a licence for the platform.",
+    "Su web no dice desde qué países se puede participar. Para comprar hace falta una cuenta en una sociedad de bolsa argentina o en un exchange cripto habilitado.": "Its website does not say from which countries you can take part. To buy you need an account with an Argentine brokerage firm or an approved crypto exchange.",
+    "Producto argentino: no tiene folleto ni documento de datos fundamentales europeos y la CNMV no lo supervisa.": "An Argentine product: it has no European prospectus or key information document and the CNMV does not supervise it.",
+    "La emisión inicial está cerrada. Solo se entra y se sale en el mercado secundario, al precio que acuerden comprador y vendedor.": "The initial issue is closed. You can only get in and out on the secondary market, at the price buyer and seller agree."
+   }
+  },
+  {
+   "slug": "r3al-business",
+   "nombre": "R3AL Business",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "latinoamerica",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://business.r3al.io/",
+    "aval": "Su web la firma «R3AL Business» y no declara ninguna licencia financiera ni supervisor. Vende un servicio a empresas; no hemos comprobado ninguna emisión concreta hecha con su tecnología.",
+    "nota": "Servicio de tokenización para empresas, del equipo de R3al Blocks: ayuda a estructurar, emitir y operar activos reales en token (minería, energía, producción, agro, inmuebles), con marca blanca, integración por API, su propio canal de distribución o módulos sueltos. No vende a particulares desde esta web."
+   },
+   "avalEn": "Its website is signed “R3AL Business” and declares no financial licence or supervisor. It sells a service to companies; we have not checked any specific issue carried out with its technology.",
+   "notaEn": "A tokenisation service for companies, from the R3al Blocks team: it helps structure, issue and operate tokenised real-world assets (mining, energy, production, agriculture, real estate), with white label, API integration, its own distribution channel or stand-alone modules. It does not sell to individuals from this website.",
+   "fuentes": [
+    {
+     "id": "r3al-business-web",
+     "tipo": "empresa",
+     "titulo": "R3AL Business · Portada (servicio, modelos de implantación y pie)",
+     "url": "https://business.r3al.io/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "r3al-business-web": [
+     "TOKENIZATION AS A SERVICE",
+     "Tokenizá tus activos para desbloquear capital",
+     "Estructura jurídica: Oferta pública, Oferta privada, Emisión internacional",
+     "Forma de implementación: Marca Blanca, Integración por API, Marketplace, Módulos individuales",
+     "Infraestructura para estructurar, emitir y operar activos reales tokenizados",
+     "R3AL Business © 2026"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web ofrece a empresas el servicio completo (modelo económico, estructura legal, tecnología y operación) con formulario de contacto comercial, y enumera sectores en los que dice estar tokenizando.",
+     "fuentes": [
+      "r3al-business-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Se presenta como proveedor de tecnología y servicios: su web no declara licencia financiera, supervisor ni sociedad titular.",
+     "fuentes": [
+      "r3al-business-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Trabaja con empresas que quieren tokenizar sus activos y la contratan por vía comercial; no ofrece inversión a particulares desde esta web.",
+     "fuentes": [
+      "r3al-business-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "No es un escaparate de inversiones: es el servicio con el que otras empresas emiten sus propios tokens. Cada emisión tendría su emisor y sus condiciones.",
+      "fuentes": [
+       "r3al-business-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web ofrece a empresas el servicio completo (modelo económico, estructura legal, tecnología y operación) con formulario de contacto comercial, y enumera sectores en los que dice estar tokenizando.": "Its website offers companies the full service (economic model, legal structure, technology and operations) with a sales contact form, and lists the sectors in which it says it is tokenising.",
+    "Se presenta como proveedor de tecnología y servicios: su web no declara licencia financiera, supervisor ni sociedad titular.": "It presents itself as a technology and services provider: its website declares no financial licence, supervisor or legal entity.",
+    "Trabaja con empresas que quieren tokenizar sus activos y la contratan por vía comercial; no ofrece inversión a particulares desde esta web.": "It works with companies that want to tokenise their assets and hire it commercially; it does not offer investments to individuals from this website.",
+    "No es un escaparate de inversiones: es el servicio con el que otras empresas emiten sus propios tokens. Cada emisión tendría su emisor y sus condiciones.": "It is not an investment showcase: it is the service other companies use to issue their own tokens. Each issue would have its own issuer and terms."
+   }
+  },
+  {
+   "slug": "andx",
+   "nombre": "AndX",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "ee-uu",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://rwa.andx.ai/",
+    "aval": "Su web dice que ANDX USA LLC está registrada en FinCEN como empresa de servicios monetarios, que la custodia es de BitGo y que las ofertas de valores en EE. UU. las tramita MARV Capital Inc., bróker registrado en FINRA. No lo hemos comprobado en esos registros. El registro en FinCEN no es una supervisión de las inversiones.",
+    "nota": "Plataforma estadounidense que enseña un catálogo de activos reales en token: suelo y promociones inmobiliarias (Manila, Jersey City, Punta Cana), préstamos con garantía inmobiliaria, deuda pública a corto plazo, centros de datos y antigüedades. Dice que se entra desde 25 USD. No hemos comprobado los derechos, las condiciones ni la disponibilidad de ninguna de esas ofertas."
+   },
+   "avalEn": "Its website says ANDX USA LLC is registered with FinCEN as a money services business, that custody is provided by BitGo and that US securities offerings are handled by MARV Capital Inc., a FINRA-registered broker-dealer. We have not checked this in those registers. FinCEN registration is not supervision of the investments.",
+   "notaEn": "A US platform showing a catalogue of tokenised real-world assets: land and property developments (Manila, Jersey City, Punta Cana), property-backed loans, short-term government debt, data centres and antiquities. It says you can start from USD 25. We have not checked the rights, terms or availability of any of those offerings.",
+   "fuentes": [
+    {
+     "id": "andx-web",
+     "tipo": "empresa",
+     "titulo": "AndX · Portada de activos reales (registros que declara, mínimo y quién puede invertir)",
+     "url": "https://rwa.andx.ai/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    },
+    {
+     "id": "andx-ofertas",
+     "tipo": "empresa",
+     "titulo": "AndX · Catálogo de ofertas de activos reales",
+     "url": "https://rwa.andx.ai/offerings",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "andx-web": [
+     "Real-world assets\\. Tokenized\\. Regulated\\. Onchain\\.",
+     "ANDX USA LLC\\. Registered MSB \\(Reg\\. 31000316280690\\)",
+     "MARV Capital Inc\\. facilitates US securities offerings\\. CRD 104390",
+     "BitGo Trust Company",
+     "Anyone in a supported country who passes a quick one-time identity check\\. Some offerings are limited to accredited investors\\.",
+     "From \\$25\\."
+    ],
+    "andx-ofertas": [
+     "Real-world asset offerings",
+     "Raw Land — Pre-Development",
+     "Jersey City Condo Development",
+     "Punta Cana Resort Construction",
+     "Philippine Real Estate Senior Loans",
+     "Short-Duration Government Securities",
+     "GPU Compute Infrastructure",
+     "Chinese Antiquities"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web enseña un catálogo de ofertas con alta de cuenta y dice el mínimo y quién puede entrar. No hemos comprobado que cada oferta admita hoy suscripciones.",
+     "fuentes": [
+      "andx-web",
+      "andx-ofertas"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Declara que ANDX USA LLC está registrada en FinCEN como empresa de servicios monetarios (n.º 31000316280690) y que MARV Capital Inc. (CRD 104390) tramita las ofertas de valores en EE. UU. No lo hemos comprobado en FinCEN ni en FINRA.",
+     "fuentes": [
+      "andx-web"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Su web dice que puede entrar cualquier persona de un país admitido que pase una comprobación de identidad y que algunas ofertas son solo para inversores acreditados. No publica la lista de países.",
+     "fuentes": [
+      "andx-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "licencia_de_tercero",
+      "detalle": "El bróker registrado que cita es otra empresa (MARV Capital Inc.), no AndX. El registro de AndX en FinCEN es para mover dinero, no una autorización de sus ofertas.",
+      "fuentes": [
+       "andx-web"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Empresa de EE. UU.: sus ofertas no tienen folleto ni documento de datos fundamentales europeos y la CNMV no las supervisa.",
+      "fuentes": [
+       "andx-web"
+      ]
+     },
+     {
+      "codigo": "acceso_sin_publicar",
+      "detalle": "Anuncia rendimientos y fechas de salida en su catálogo, pero no hemos podido comprobar los documentos, los derechos del inversor ni el cupo de ninguna oferta.",
+      "fuentes": [
+       "andx-ofertas"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web enseña un catálogo de ofertas con alta de cuenta y dice el mínimo y quién puede entrar. No hemos comprobado que cada oferta admita hoy suscripciones.": "Its website shows a catalogue of offerings with account sign-up and states the minimum and who can join. We have not checked that each offering takes subscriptions today.",
+    "Declara que ANDX USA LLC está registrada en FinCEN como empresa de servicios monetarios (n.º 31000316280690) y que MARV Capital Inc. (CRD 104390) tramita las ofertas de valores en EE. UU. No lo hemos comprobado en FinCEN ni en FINRA.": "It states that ANDX USA LLC is registered with FinCEN as a money services business (No. 31000316280690) and that MARV Capital Inc. (CRD 104390) handles US securities offerings. We have not checked this with FinCEN or FINRA.",
+    "Su web dice que puede entrar cualquier persona de un país admitido que pase una comprobación de identidad y que algunas ofertas son solo para inversores acreditados. No publica la lista de países.": "Its website says anyone in a supported country who passes an identity check can join and that some offerings are limited to accredited investors. It does not publish the list of countries.",
+    "El bróker registrado que cita es otra empresa (MARV Capital Inc.), no AndX. El registro de AndX en FinCEN es para mover dinero, no una autorización de sus ofertas.": "The registered broker-dealer it cites is another company (MARV Capital Inc.), not AndX. AndX’s FinCEN registration covers moving money; it is not an authorisation of its offerings.",
+    "Empresa de EE. UU.: sus ofertas no tienen folleto ni documento de datos fundamentales europeos y la CNMV no las supervisa.": "A US company: its offerings have no European prospectus or key information document and the CNMV does not supervise them.",
+    "Anuncia rendimientos y fechas de salida en su catálogo, pero no hemos podido comprobar los documentos, los derechos del inversor ni el cupo de ninguna oferta.": "It advertises returns and exit dates in its catalogue, but we could not check the documents, investor rights or remaining allocation of any offering."
+   }
+  },
+  {
+   "slug": "liquidmanzana",
+   "nombre": "LiquidManzana",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "latinoamerica",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.liquidmanzana.com/es",
+    "aval": "Su web dice que LiquidManzana S.A. de C.V. está registrada en la CNAD de El Salvador como proveedor de servicios de activos digitales (PSAD-0030). El registro público de la CNAD no nos cargó hoy y no lo hemos podido comprobar. Ese registro es del proveedor: no aprueba ninguna emisión concreta.",
+    "nota": "Proyecto salvadoreño para vender terrenos de América Latina en token, una propiedad por token. Hoy solo ha lanzado su token de plataforma (LQDM), que da acceso y rebajas de comisiones pero ningún derecho sobre un terreno. Los tokens de terrenos esperan la aprobación final, según su web: todavía no hay ninguna oferta de tierras abierta."
+   },
+   "avalEn": "Its website says LiquidManzana S.A. de C.V. is registered with El Salvador’s CNAD as a digital asset service provider (PSAD-0030). The CNAD public register did not load for us today and we could not check it. That registration covers the provider: it does not approve any specific issue.",
+   "notaEn": "A Salvadoran project to sell Latin American land as tokens, one property per token. So far it has only launched its platform token (LQDM), which gives access and fee reductions but no right over any land. The land tokens await final approval, according to its website: there is no land offering open yet.",
+   "fuentes": [
+    {
+     "id": "liquidmanzana-web",
+     "tipo": "empresa",
+     "titulo": "LiquidManzana · Portada (estado del lanzamiento y pie legal)",
+     "url": "https://www.liquidmanzana.com/es",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    },
+    {
+     "id": "liquidmanzana-whitepaper",
+     "tipo": "empresa",
+     "titulo": "LiquidManzana · Whitepaper (token de plataforma, mercado y registro)",
+     "url": "https://www.liquidmanzana.com/es/whitepaper",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "liquidmanzana-web": [
+     "Los tokens RWA esperan la aprobación final",
+     "LiquidManzana tokeniza tierras, una propiedad a la vez, en América Latina",
+     "No es una participación en ningún inmueble",
+     "Las ofertas se abren en el exchange para participantes verificados",
+     "registrada ante la Comisión Nacional de Activos Digitales \\(CNAD\\) de El Salvador como Proveedor de Servicios de Activos Digitales con el registro PSAD-0030"
+    ],
+    "liquidmanzana-whitepaper": [
+     "El token de plataforma no representa la propiedad de ningún inmueble u oferta RWA",
+     "Un contrato ERC-3643 dedicado",
+     "una comisión de 4\\.5% a cargo de los vendedores y una de 1% aplicada a los compradores",
+     "La elegibilidad para una oferta RWA se determina oferta por oferta",
+     "bajo el registro PSAD-0030"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web anuncia el lanzamiento del token de plataforma y dice que los tokens de terrenos esperan la aprobación final. La pantalla del mercado que enseña es ilustrativa: no hay ofertas de tierras abiertas.",
+     "fuentes": [
+      "liquidmanzana-web",
+      "liquidmanzana-whitepaper"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Declara el registro PSAD-0030 en la CNAD de El Salvador como proveedor de servicios de activos digitales. La página del registro público de la CNAD no nos cargó hoy, así que no lo hemos comprobado.",
+     "fuentes": [
+      "liquidmanzana-web",
+      "liquidmanzana-whitepaper"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Dice que las ofertas serán para participantes verificados y que quién puede entrar se decidirá oferta por oferta. No publica países ni requisitos.",
+     "fuentes": [
+      "liquidmanzana-web",
+      "liquidmanzana-whitepaper"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "lanzamiento",
+      "detalle": "Los tokens de terrenos aún no están aprobados ni a la venta. Lo único lanzado es el token de plataforma LQDM, que no da derechos sobre ningún terreno ni sobre los ingresos de la empresa.",
+      "fuentes": [
+       "liquidmanzana-web",
+       "liquidmanzana-whitepaper"
+      ]
+     },
+     {
+      "codigo": "registro_no_es_aval",
+      "detalle": "Estar registrado como proveedor en la CNAD no significa que una emisión esté aprobada ni que alguien haya revisado el terreno que hay detrás.",
+      "fuentes": [
+       "liquidmanzana-web"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Empresa de El Salvador: no tiene folleto ni documento de datos fundamentales europeos y la CNMV no la supervisa.",
+      "fuentes": [
+       "liquidmanzana-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web anuncia el lanzamiento del token de plataforma y dice que los tokens de terrenos esperan la aprobación final. La pantalla del mercado que enseña es ilustrativa: no hay ofertas de tierras abiertas.": "Its website announces the launch of the platform token and says the land tokens await final approval. The marketplace screen it shows is illustrative: there are no land offerings open.",
+    "Declara el registro PSAD-0030 en la CNAD de El Salvador como proveedor de servicios de activos digitales. La página del registro público de la CNAD no nos cargó hoy, así que no lo hemos comprobado.": "It declares registration PSAD-0030 with El Salvador’s CNAD as a digital asset service provider. The CNAD public register page did not load for us today, so we have not checked it.",
+    "Dice que las ofertas serán para participantes verificados y que quién puede entrar se decidirá oferta por oferta. No publica países ni requisitos.": "It says offerings will be for verified participants and that eligibility will be decided offering by offering. It publishes no countries or requirements.",
+    "Los tokens de terrenos aún no están aprobados ni a la venta. Lo único lanzado es el token de plataforma LQDM, que no da derechos sobre ningún terreno ni sobre los ingresos de la empresa.": "The land tokens are not yet approved or on sale. The only thing launched is the LQDM platform token, which gives no rights over any land or over the company’s revenue.",
+    "Estar registrado como proveedor en la CNAD no significa que una emisión esté aprobada ni que alguien haya revisado el terreno que hay detrás.": "Being registered as a provider with the CNAD does not mean an issue is approved or that anyone has reviewed the land behind it.",
+    "Empresa de El Salvador: no tiene folleto ni documento de datos fundamentales europeos y la CNMV no la supervisa.": "A Salvadoran company: it has no European prospectus or key information document and the CNMV does not supervise it."
+   }
+  },
+  {
+   "slug": "toqen-kapital",
+   "nombre": "Toqen Kâpital",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "espana",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://toqenkapital.com/es",
+    "aval": "Su web dice que las obligaciones las emite Toqen Kâpital, S.A. y que las registra URSUS-3 CAPITAL, A.V., S.A., inscrita en la CNMV con el n.º 251, como entidad responsable de la inscripción y registro. No lo hemos comprobado en el registro de la CNMV. Esa inscripción es de la agencia de valores: no es una revisión de la emisión por la CNMV.",
+    "nota": "Sociedad anónima española que presenta su primera emisión de deuda en token (TQK1), desde 1.000 €, para comprar suelo de una promoción en Torremolinos (Málaga). Se presta dinero al emisor: no se compran viviendas. La hipoteca sobre el suelo a favor de los inversores está «prevista» y se firmaría al comprarlo; hasta entonces el dinero queda en una cuenta bloqueada, según su web."
+   },
+   "avalEn": "Its website says the notes are issued by Toqen Kâpital, S.A. and registered by URSUS-3 CAPITAL, A.V., S.A., entered in the CNMV register under No. 251, as the entity responsible for registration. We have not checked it in the CNMV register. That entry covers the investment firm: it is not a CNMV review of the issue.",
+   "notaEn": "A Spanish public limited company presenting its first tokenised debt issue (TQK1), from €1,000, to buy land for a development in Torremolinos (Málaga). You lend money to the issuer: you do not buy homes. The mortgage over the land in favour of investors is “planned” and would be signed when the land is bought; until then the money stays in a blocked account, according to its website.",
+   "fuentes": [
+    {
+     "id": "toqen-web",
+     "tipo": "empresa",
+     "titulo": "Toqen Kâpital · Portada (emisión TQK1, estructura y avisos)",
+     "url": "https://toqenkapital.com/es",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    },
+    {
+     "id": "toqen-torremolinos",
+     "tipo": "empresa",
+     "titulo": "Toqen Kâpital · El proyecto de Torremolinos que financia la emisión TQK1",
+     "url": "https://toqenkapital.com/es/torremolinos",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "toqen-web": [
+     "Inviertes en obligaciones emitidas por Toqen Kâpital, S\\.A\\.",
+     "URSUS-3 CAPITAL, A\\.V\\., S\\.A\\. \\(NIF A86796182\\), inscrita en la CNMV con el nº 251",
+     "Primera hipoteca prevista sobre el suelo del proyecto",
+     "Se firmará con la compra del suelo",
+     "Mercado secundario \\(en desarrollo\\)",
+     "No está garantizado ni operativo actualmente",
+     "Invertir conlleva riesgo de pérdida parcial o total del capital",
+     "Desde 1\\.000 €"
+    ],
+    "toqen-torremolinos": [
+     "Los inversores no compran viviendas: suscriben obligaciones",
+     "La parcela privada \\(tres fincas\\) se compra con la emisión TQK1",
+     "A septiembre de 2026 nos encontramos en la fase 4",
+     "Los parámetros urbanísticos se confirmarán con el expediente municipal"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web presenta la emisión TQK1 con alta de inversor y un importe mínimo para cerrarla. No hemos podido comprobar si hoy admite suscripciones ni cuánto lleva captado.",
+     "fuentes": [
+      "toqen-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Dice que URSUS-3 CAPITAL, A.V., S.A., inscrita en la CNMV con el n.º 251, lleva el registro de la emisión. No lo hemos comprobado en la CNMV. Su web remite a un «Documento de Emisión»; no hemos visto un folleto aprobado por la CNMV.",
+     "fuentes": [
+      "toqen-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Su web pide registrarse y pasar una comprobación de identidad, y fija el mínimo en 1.000 €. No dice desde qué países se puede suscribir.",
+     "fuentes": [
+      "toqen-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "Es un préstamo a una sola empresa para un solo proyecto, cuyo plan urbanístico sigue en aprobación municipal. La hipoteca a favor de los inversores está prevista, no firmada. Su web avisa de que se puede perder parte o todo el capital.",
+      "fuentes": [
+       "toqen-web",
+       "toqen-torremolinos"
+      ]
+     },
+     {
+      "codigo": "liquidez",
+      "detalle": "No hay donde vender antes del vencimiento: su web dice que el mercado secundario está en desarrollo y que hoy no funciona.",
+      "fuentes": [
+       "toqen-web"
+      ]
+     },
+     {
+      "codigo": "emision_no_licencia_plataforma",
+      "detalle": "La inscripción en la CNMV que cita es la de la agencia de valores que lleva el registro, no una autorización de Toqen Kâpital ni de su emisión.",
+      "fuentes": [
+       "toqen-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web presenta la emisión TQK1 con alta de inversor y un importe mínimo para cerrarla. No hemos podido comprobar si hoy admite suscripciones ni cuánto lleva captado.": "Its website presents the TQK1 issue with investor sign-up and a minimum amount to close it. We could not check whether it takes subscriptions today or how much it has raised.",
+    "Dice que URSUS-3 CAPITAL, A.V., S.A., inscrita en la CNMV con el n.º 251, lleva el registro de la emisión. No lo hemos comprobado en la CNMV. Su web remite a un «Documento de Emisión»; no hemos visto un folleto aprobado por la CNMV.": "It says URSUS-3 CAPITAL, A.V., S.A., entered in the CNMV register under No. 251, keeps the register of the issue. We have not checked it with the CNMV. Its website refers to an “Issue Document”; we have not seen a prospectus approved by the CNMV.",
+    "Su web pide registrarse y pasar una comprobación de identidad, y fija el mínimo en 1.000 €. No dice desde qué países se puede suscribir.": "Its website asks you to register and pass an identity check, and sets the minimum at €1,000. It does not say from which countries you can subscribe.",
+    "Es un préstamo a una sola empresa para un solo proyecto, cuyo plan urbanístico sigue en aprobación municipal. La hipoteca a favor de los inversores está prevista, no firmada. Su web avisa de que se puede perder parte o todo el capital.": "It is a loan to a single company for a single project, whose planning scheme is still awaiting municipal approval. The mortgage in favour of investors is planned, not signed. Its website warns you can lose some or all of your capital.",
+    "No hay donde vender antes del vencimiento: su web dice que el mercado secundario está en desarrollo y que hoy no funciona.": "There is nowhere to sell before maturity: its website says the secondary market is under development and not operating today.",
+    "La inscripción en la CNMV que cita es la de la agencia de valores que lleva el registro, no una autorización de Toqen Kâpital ni de su emisión.": "The CNMV entry it cites belongs to the investment firm that keeps the register; it is not an authorisation of Toqen Kâpital or of its issue."
+   }
+  },
+  {
+   "slug": "avenkira",
+   "nombre": "AVENKIRA (Tendencia Total)",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "espana",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.tendenciatotal.com/avenkira/",
+    "aval": "Su web la firma «AVENKIRA · Retorna Galicia Capital, S.L.» y no declara licencia financiera ni supervisor. Dice que la documentación de cada token se facilitará antes de contratar; no la hemos visto.",
+    "nota": "Mercado digital gallego de productos y servicios, con viviendas para rehabilitar en Arbo (Pontevedra) y un servicio que estudia si una empresa puede tokenizar un proyecto. Anuncia dos tokens propios, RGC y RPC, y un «saldo virtual» por las compras para adquirirlos. No hemos podido comprobar qué derechos dan esos tokens ni sus condiciones."
+   },
+   "avalEn": "Its website is signed “AVENKIRA · Retorna Galicia Capital, S.L.” and declares no financial licence or supervisor. It says the documentation for each token will be provided before contracting; we have not seen it.",
+   "notaEn": "A Galician digital marketplace for products and services, with homes to refurbish in Arbo (Pontevedra) and a service that studies whether a company can tokenise a project. It advertises two tokens of its own, RGC and RPC, and a “virtual balance” earned on purchases to acquire them. We could not check what rights those tokens give or their terms.",
+   "fuentes": [
+    {
+     "id": "tendencia-avenkira",
+     "tipo": "empresa",
+     "titulo": "Tendencia Total · AVENKIRA, marketplace digital (tokens RGC y RPC, saldo virtual y pie)",
+     "url": "https://www.tendenciatotal.com/avenkira/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "tendencia-avenkira": [
+     "AVENKIRA — MARKETPLACE DIGITAL",
+     "Descubre tu próxima vivienda en Arbo, Pontevedra",
+     "Tokenización para empresas y proyectos",
+     "no implica emitir tokens propios de AVENKIRA, publicar ofertas de inversión ni captar fondos",
+     "se asigna como saldo virtual para avanzar hacia la adquisición de tokens RGC o RPC",
+     "a la documentación del token correspondiente, que se facilitará",
+     "© 2026 AVENKIRA · Retorna Galicia Capital, S\\.L\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web enseña el mercado de productos y servicios, las viviendas de Arbo y la inscripción al programa de saldo virtual. De los tokens RGC y RPC solo enseña el anuncio: no hemos comprobado su documentación ni si se pueden adquirir hoy.",
+     "fuentes": [
+      "tendencia-avenkira"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "No declara licencia financiera, supervisor ni folleto. Dice que su servicio de tokenización para empresas se limita a estudiar cada caso y que no capta fondos.",
+     "fuentes": [
+      "tendencia-avenkira"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "La inscripción es gratuita y pide confirmar el correo. No publica quién puede adquirir los tokens RGC y RPC ni desde qué países.",
+     "fuentes": [
+      "tendencia-avenkira"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "Anuncia tokens y un porcentaje anual sobre lo pagado sin declarar supervisor, folleto ni licencia, y deja las condiciones para «antes de contratar».",
+      "fuentes": [
+       "tendencia-avenkira"
+      ]
+     },
+     {
+      "codigo": "acceso_sin_publicar",
+      "detalle": "El saldo virtual no es dinero: su web dice que no se canjea por efectivo y que solo sirve para adquirir tokens RGC o RPC, con las condiciones del programa.",
+      "fuentes": [
+       "tendencia-avenkira"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web enseña el mercado de productos y servicios, las viviendas de Arbo y la inscripción al programa de saldo virtual. De los tokens RGC y RPC solo enseña el anuncio: no hemos comprobado su documentación ni si se pueden adquirir hoy.": "Its website shows the products and services marketplace, the Arbo homes and sign-up for the virtual balance programme. For the RGC and RPC tokens it only shows the announcement: we have not checked their documentation or whether they can be acquired today.",
+    "No declara licencia financiera, supervisor ni folleto. Dice que su servicio de tokenización para empresas se limita a estudiar cada caso y que no capta fondos.": "It declares no financial licence, supervisor or prospectus. It says its tokenisation service for companies is limited to studying each case and does not raise funds.",
+    "La inscripción es gratuita y pide confirmar el correo. No publica quién puede adquirir los tokens RGC y RPC ni desde qué países.": "Sign-up is free and requires confirming your email. It does not publish who can acquire the RGC and RPC tokens or from which countries.",
+    "Anuncia tokens y un porcentaje anual sobre lo pagado sin declarar supervisor, folleto ni licencia, y deja las condiciones para «antes de contratar».": "It advertises tokens and an annual percentage on what you pay without declaring a supervisor, prospectus or licence, and leaves the terms for “before contracting”.",
+    "El saldo virtual no es dinero: su web dice que no se canjea por efectivo y que solo sirve para adquirir tokens RGC o RPC, con las condiciones del programa.": "The virtual balance is not money: its website says it cannot be redeemed for cash and can only be used to acquire RGC or RPC tokens, under the programme’s terms."
+   }
+  },
+  {
+   "slug": "bosko",
+   "nombre": "Bosko",
+   "publica": {
+    "categoria_slug": "credito-privado",
+    "region_slug": "espana",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://bosko.es/token/",
+    "aval": "Su web la firma Bosko Holding, S.L., sociedad española con sede en Torrent (Valencia), y dice que el acuerdo es un contrato sujeto a la ley española. No declara licencia financiera, supervisor ni folleto.",
+    "nota": "Empresa valenciana de cabañas modulares para turismo de naturaleza y del programa que las gestiona. Su «token» es en realidad un préstamo a la empresa, desde 300 USD, para montar una sala de exposición en Santiago de Chile: promete un interés anual y devolver el dinero en 24 a 36 meses. La página aún anuncia un lanzamiento «el 24 de marzo»; no hemos podido comprobar si la captación sigue abierta."
+   },
+   "avalEn": "Its website is signed by Bosko Holding, S.L., a Spanish company based in Torrent (Valencia), and says the agreement is a contract under Spanish law. It declares no financial licence, supervisor or prospectus.",
+   "notaEn": "A Valencian company making modular cabins for nature tourism and the software that runs them. Its “token” is in fact a loan to the company, from USD 300, to set up a showroom in Santiago de Chile: it promises annual interest and to return the money in 24 to 36 months. The page still advertises a launch “on 24 March”; we could not check whether fundraising is still open.",
+   "fuentes": [
+    {
+     "id": "bosko-token",
+     "tipo": "empresa",
+     "titulo": "Bosko · Página del token (qué se financia, mínimo, interés y pie)",
+     "url": "https://bosko.es/token/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    },
+    {
+     "id": "bosko-web",
+     "tipo": "empresa",
+     "titulo": "Bosko · Portada (qué hace la empresa y pie)",
+     "url": "https://bosko.es/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "bosko-token": [
+     "Tu inversión construye el Showroom Bosko en Santiago de Chile",
+     "Compras tokens Bosko a 100 USD cada uno\\. Mínimo 3 tokens \\(300 USD\\)",
+     "A los 24–36 meses recibes tu inversión completa de vuelta",
+     "Todo por transferencia bancaria a tu IBAN",
+     "Lanzamiento oficial 24 de marzo",
+     "Bosko Holding, S\\.L\\. — Sociedad española registrada\\. Contrato regulado por ley española"
+    ],
+    "bosko-web": [
+     "SOFTWARE DE GESTIÓN PARA ALOJAMIENTOS ÚNICOS",
+     "Micro-Tokens vía Bosko Token",
+     "Bosko Holding, S\\.L\\. — Torrent, Valencia, España"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "no_verificable",
+     "detalle": "La página del token sigue anunciando un lanzamiento «el 24 de marzo» y una lista de espera. No hemos podido comprobar si hoy admite dinero ni cuánto lleva captado.",
+     "fuentes": [
+      "bosko-token"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Solo dice que Bosko Holding, S.L. es una sociedad española y que el contrato se rige por la ley española. No declara licencia, supervisor ni folleto.",
+     "fuentes": [
+      "bosko-token",
+      "bosko-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Fija el mínimo en 3 tokens (300 USD) y da contactos para Argentina y Chile. No publica desde qué países se puede participar.",
+     "fuentes": [
+      "bosko-token"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "Su web promete un interés fijo y la devolución completa del dinero. Nadie puede asegurar eso: es un préstamo a una empresa pequeña para un proyecto por construir, sin supervisor ni garantía de un tercero que hayamos visto.",
+      "fuentes": [
+       "bosko-token"
+      ]
+     },
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "Capta dinero del público sin declarar licencia, supervisor ni folleto.",
+      "fuentes": [
+       "bosko-token"
+      ]
+     },
+     {
+      "codigo": "liquidez",
+      "detalle": "No hay mercado donde vender el token: el dinero se recupera, si todo va bien, al final del plazo y por transferencia.",
+      "fuentes": [
+       "bosko-token"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "La página del token sigue anunciando un lanzamiento «el 24 de marzo» y una lista de espera. No hemos podido comprobar si hoy admite dinero ni cuánto lleva captado.": "The token page still advertises a launch “on 24 March” and a waiting list. We could not check whether it takes money today or how much it has raised.",
+    "Solo dice que Bosko Holding, S.L. es una sociedad española y que el contrato se rige por la ley española. No declara licencia, supervisor ni folleto.": "It only says Bosko Holding, S.L. is a Spanish company and that the contract is governed by Spanish law. It declares no licence, supervisor or prospectus.",
+    "Fija el mínimo en 3 tokens (300 USD) y da contactos para Argentina y Chile. No publica desde qué países se puede participar.": "It sets the minimum at 3 tokens (USD 300) and gives contacts for Argentina and Chile. It does not publish from which countries you can take part.",
+    "Su web promete un interés fijo y la devolución completa del dinero. Nadie puede asegurar eso: es un préstamo a una empresa pequeña para un proyecto por construir, sin supervisor ni garantía de un tercero que hayamos visto.": "Its website promises fixed interest and the full return of your money. Nobody can assure that: it is a loan to a small company for a project yet to be built, with no supervisor or third-party guarantee that we have seen.",
+    "Capta dinero del público sin declarar licencia, supervisor ni folleto.": "It raises money from the public without declaring a licence, supervisor or prospectus.",
+    "No hay mercado donde vender el token: el dinero se recupera, si todo va bien, al final del plazo y por transferencia.": "There is no market on which to sell the token: you get your money back, if all goes well, at the end of the term and by bank transfer."
+   }
+  },
+  {
+   "slug": "blockinvest",
+   "nombre": "BlockInvest",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "union-europea",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "Polygon y otras compatibles con EVM",
+    "web": "https://blockinvest.it/",
+    "aval": "Su web no declara licencia financiera ni supervisor: se presenta como proveedor de programas para bancos y emisores. Dice que fue seleccionada por el Banco de Italia en su convocatoria de 2023 y por Borsa Italiana para un programa formativo; eso no es una autorización.",
+    "nota": "Empresa italiana que da a bancos, gestoras y empresas la tecnología para emitir y gestionar valores digitales. Con ella se emitió el 09/12/2026 el bono verde digital de 100 millones de euros de Cassa Depositi e Prestiti, liquidado con dinero de banco central, según su nota. No vende a particulares."
+   },
+   "avalEn": "Its website declares no financial licence or supervisor: it presents itself as a software provider for banks and issuers. It says it was selected by the Bank of Italy in its 2023 call for proposals and by Borsa Italiana for a training programme; that is not an authorisation.",
+   "notaEn": "An Italian company that gives banks, asset managers and corporates the technology to issue and manage digital securities. It was used on 09/12/2026 to issue Cassa Depositi e Prestiti’s €100 million digital green bond, settled in central bank money, according to its note. It does not sell to individuals.",
+   "fuentes": [
+    {
+     "id": "blockinvest-web",
+     "tipo": "empresa",
+     "titulo": "BlockInvest · Portada (qué ofrece, a quién y reconocimientos que declara)",
+     "url": "https://blockinvest.it/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    },
+    {
+     "id": "blockinvest-cdp-bono-verde",
+     "tipo": "empresa",
+     "titulo": "BlockInvest · Nota sobre el bono verde digital de CDP (10/12/2026)",
+     "url": "https://blockinvest.it/cdp-digital-bond-2026-green-digital-bond-blockinvest-pontes/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "blockinvest-web": [
+     "Our advanced tokenization infrastructure enables banks and financial institutions to create transparent, secure digital securities",
+     "We provide the Enterprise SaaS infrastructure that lets banks, asset managers, financial institutions and corporates issue, manage and distribute digital securities",
+     "including leading public blockchains such as Polygon PoS",
+     "We were chosen by Banca d.Italia with 2 projects on the Call for Proposals 2023",
+     "Techshare program"
+    ],
+    "blockinvest-cdp-bono-verde": [
+     "Milan, 10 December 2026",
+     "a €100 million, three-year bond with a fixed annual coupon, issued by Cassa Depositi e Prestiti \\(CDP\\) via the BlockInvest platform",
+     "it was issued directly as a token on Polygon PoS",
+     "Registration: Euronext Digital Register service of Borsa Italiana"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web describe la plataforma y enseña emisiones hechas con ella; la última, el bono verde digital de CDP del 09/12/2026. Se contrata por vía comercial.",
+     "fuentes": [
+      "blockinvest-web",
+      "blockinvest-cdp-bono-verde"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Se presenta como proveedor de tecnología: su web no declara licencia financiera ni supervisor.",
+     "fuentes": [
+      "blockinvest-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Trabaja para bancos, gestoras, entidades financieras y empresas emisoras. No ofrece inversiones a particulares.",
+     "fuentes": [
+      "blockinvest-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "No es un escaparate de inversiones: es la tecnología con la que otros emiten. El bono de CDP lo suscribieron bancos; no está a la venta para particulares.",
+      "fuentes": [
+       "blockinvest-web",
+       "blockinvest-cdp-bono-verde"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web describe la plataforma y enseña emisiones hechas con ella; la última, el bono verde digital de CDP del 09/12/2026. Se contrata por vía comercial.": "Its website describes the platform and shows issues carried out with it; the latest is CDP’s digital green bond of 09/12/2026. It is contracted commercially.",
+    "Se presenta como proveedor de tecnología: su web no declara licencia financiera ni supervisor.": "It presents itself as a technology provider: its website declares no financial licence or supervisor.",
+    "Trabaja para bancos, gestoras, entidades financieras y empresas emisoras. No ofrece inversiones a particulares.": "It works for banks, asset managers, financial institutions and corporate issuers. It does not offer investments to individuals.",
+    "No es un escaparate de inversiones: es la tecnología con la que otros emiten. El bono de CDP lo suscribieron bancos; no está a la venta para particulares.": "It is not an investment showcase: it is the technology others use to issue. CDP’s bond was subscribed by banks; it is not on sale to individuals."
+   }
+  },
+  {
+   "slug": "fcx",
+   "nombre": "FCX",
+   "publica": {
+    "categoria_slug": "acciones-y-capital-privado",
+    "region_slug": "asia-pacifico",
+    "actor": "Marketplace",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://fcx.com.au/",
+    "aval": "Su web dice que es un mercado con licencia de ASIC y del banco central australiano (RBA) y la firma FinClear Pty Ltd (AFSL 481017). No lo hemos comprobado en el registro de ASIC.",
+    "nota": "Mercado australiano donde empresas no cotizadas y fondos organizan ampliaciones de capital y ventanas de compraventa para sus accionistas y empleados: la empresa fija el precio, la fecha y quién puede comprar. Lo ponemos en el radar como infraestructura de mercados privados; su web no dice que las acciones se emitan como tokens."
+   },
+   "avalEn": "Its website says it is a market licensed by ASIC and by Australia’s central bank (RBA) and is signed by FinClear Pty Ltd (AFSL 481017). We have not checked it in the ASIC register.",
+   "notaEn": "An Australian market where unlisted companies and funds run capital raises and trading windows for their shareholders and employees: the company sets the price, the date and who may buy. We list it on the radar as private-markets infrastructure; its website does not say the shares are issued as tokens.",
+   "fuentes": [
+    {
+     "id": "fcx-web",
+     "tipo": "empresa",
+     "titulo": "FCX · Portada (qué es, para quién y licencias que declara)",
+     "url": "https://fcx.com.au/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "fcx-web": [
+     "FCX is Australia.s regulated marketplace for private company and fund transactions",
+     "The issuer sets the price, the timing, the allocations and who is eligible to buy in",
+     "ASIC and RBA licensed private marketplace for company and fund transactions",
+     "Buy and sell private company shares and fund units through a secure digital wallet, in a licensed market",
+     "FinClear Pty Ltd",
+     "AFSL 481017"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web describe el servicio para empresas y fondos (captar capital, ventas entre accionistas, subastas) y da un contacto comercial.",
+     "fuentes": [
+      "fcx-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Declara licencia de ASIC y del RBA y firma como FinClear Pty Ltd, AFSL 481017. No lo hemos comprobado en el registro de ASIC.",
+     "fuentes": [
+      "fcx-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Quién puede comprar lo decide cada empresa en cada operación. Su web no publica requisitos generales ni países.",
+     "fuentes": [
+      "fcx-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "No es un escaparate abierto: cada empresa organiza su propia ventana y decide quién entra. No hay un catálogo público de inversiones.",
+      "fuentes": [
+       "fcx-web"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Mercado australiano: lo que se negocia en él no tiene folleto europeo y la CNMV no lo supervisa.",
+      "fuentes": [
+       "fcx-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web describe el servicio para empresas y fondos (captar capital, ventas entre accionistas, subastas) y da un contacto comercial.": "Its website describes the service for companies and funds (capital raising, sales between shareholders, auctions) and gives a sales contact.",
+    "Declara licencia de ASIC y del RBA y firma como FinClear Pty Ltd, AFSL 481017. No lo hemos comprobado en el registro de ASIC.": "It declares licences from ASIC and the RBA and signs as FinClear Pty Ltd, AFSL 481017. We have not checked it in the ASIC register.",
+    "Quién puede comprar lo decide cada empresa en cada operación. Su web no publica requisitos generales ni países.": "Who may buy is decided by each company in each transaction. Its website publishes no general requirements or countries.",
+    "No es un escaparate abierto: cada empresa organiza su propia ventana y decide quién entra. No hay un catálogo público de inversiones.": "It is not an open showcase: each company runs its own window and decides who gets in. There is no public catalogue of investments.",
+    "Mercado australiano: lo que se negocia en él no tiene folleto europeo y la CNMV no lo supervisa.": "An Australian market: what trades on it has no European prospectus and the CNMV does not supervise it."
+   }
+  },
+  {
+   "slug": "zerocap",
+   "nombre": "Zerocap",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "asia-pacifico",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://zerocap.com/",
+    "aval": "Su web dice que Zerocap Pty Ltd está registrada en AUSTRAC como proveedor de cambio de moneda digital y que actúa como representante autorizado de la licencia AFSL 340799, de otra entidad. Avisa de que sus servicios de criptoactivos al contado no están regulados por ASIC. No lo hemos comprobado en esos registros.",
+    "nota": "Mesa australiana de negociación, liquidez y custodia de activos digitales para clientes mayoristas e instituciones. No es un escaparate de activos reales en token: la ponemos en el radar como infraestructura cercana al sector. Dice que participó en Project Acacia, el ensayo del banco central australiano."
+   },
+   "avalEn": "Its website says Zerocap Pty Ltd is registered with AUSTRAC as a digital currency exchange provider and acts as an authorised representative of AFSL 340799, held by another entity. It warns that its spot crypto-asset services are not regulated by ASIC. We have not checked this in those registers.",
+   "notaEn": "An Australian desk for trading, liquidity and custody of digital assets for wholesale clients and institutions. It is not a showcase of tokenised real-world assets: we list it on the radar as infrastructure adjacent to the sector. It says it took part in Project Acacia, the Australian central bank’s trial.",
+   "fuentes": [
+    {
+     "id": "zerocap-web",
+     "tipo": "empresa",
+     "titulo": "Zerocap · Portada (servicios, a quién van y avisos legales)",
+     "url": "https://zerocap.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "zerocap-web": [
+     "Financial services and products are available to wholesale clients only",
+     "Providing crypto and FX spot and derivatives trading to forward-thinking investors and institutions globally",
+     "Zerocap Participates in RBA Project Acacia",
+     "Spot crypto-asset services and products offered by Zerocap are not regulated by ASIC",
+     "registered with AUSTRAC as a DCE \\(digital currency exchange\\) service provider \\(DCE100635539-001\\)",
+     "Corporate Authorised Representative \\(CAR: 001289130\\) of AFSL 340799"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web describe la mesa de negociación, la custodia y el portal de clientes, con alta para mayoristas.",
+     "fuentes": [
+      "zerocap-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Declara el registro en AUSTRAC (DCE100635539-001) y que es representante autorizado de la licencia AFSL 340799. No lo hemos comprobado en AUSTRAC ni en ASIC.",
+     "fuentes": [
+      "zerocap-web"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Solo para clientes mayoristas según la ley australiana; pide un certificado de inversor mayorista. No atiende a particulares.",
+     "fuentes": [
+      "zerocap-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "Sus productos y servicios son solo para clientes mayoristas. Un particular no puede contratar.",
+      "fuentes": [
+       "zerocap-web"
+      ]
+     },
+     {
+      "codigo": "registro_no_es_aval",
+      "detalle": "El registro en AUSTRAC es de prevención del blanqueo: no supervisa las inversiones. La propia web avisa de que el cripto al contado queda fuera de ASIC.",
+      "fuentes": [
+       "zerocap-web"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Empresa australiana: no tiene pasaporte europeo y la CNMV no la supervisa.",
+      "fuentes": [
+       "zerocap-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web describe la mesa de negociación, la custodia y el portal de clientes, con alta para mayoristas.": "Its website describes the trading desk, custody and client portal, with sign-up for wholesale clients.",
+    "Declara el registro en AUSTRAC (DCE100635539-001) y que es representante autorizado de la licencia AFSL 340799. No lo hemos comprobado en AUSTRAC ni en ASIC.": "It declares registration with AUSTRAC (DCE100635539-001) and that it is an authorised representative of AFSL 340799. We have not checked it with AUSTRAC or ASIC.",
+    "Solo para clientes mayoristas según la ley australiana; pide un certificado de inversor mayorista. No atiende a particulares.": "Only for wholesale clients under Australian law; it asks for a wholesale investor certificate. It does not serve retail clients.",
+    "Sus productos y servicios son solo para clientes mayoristas. Un particular no puede contratar.": "Its products and services are for wholesale clients only. A retail investor cannot sign up.",
+    "El registro en AUSTRAC es de prevención del blanqueo: no supervisa las inversiones. La propia web avisa de que el cripto al contado queda fuera de ASIC.": "AUSTRAC registration is about anti-money-laundering: it does not supervise investments. The website itself warns that spot crypto falls outside ASIC.",
+    "Empresa australiana: no tiene pasaporte europeo y la CNMV no la supervisa.": "An Australian company: it has no European passport and the CNMV does not supervise it."
+   }
+  },
+  {
+   "slug": "nexfolio",
+   "nombre": "Nexfolio",
+   "publica": {
+    "categoria_slug": "acciones-y-capital-privado",
+    "region_slug": "asia-pacifico",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.nexfolio.com.au/",
+    "aval": "Su web dice que pidió la licencia de servicios financieros (AFSL) a ASIC en septiembre de 2026, que la solicitud está en estudio y que todavía no tiene licencia.",
+    "nota": "Proyecto australiano que quiere emitir acciones y fondos cotizados de Australia y EE. UU. como tokens, para que otras plataformas se los ofrezcan a sus clientes, con el activo guardado por un custodio independiente. Está en construcción: su web va dirigida a profesionales y no admite inversores."
+   },
+   "avalEn": "Its website says it applied to ASIC for a financial services licence (AFSL) in September 2026, that the application is under assessment and that it is not yet licensed.",
+   "notaEn": "An Australian project that wants to issue Australian and US shares and exchange-traded funds as tokens, for other platforms to offer to their clients, with the underlying asset held by an independent custodian. It is under construction: its website is aimed at professionals and takes no investors.",
+   "fuentes": [
+    {
+     "id": "nexfolio-web",
+     "tipo": "empresa",
+     "titulo": "Nexfolio · Portada (qué prepara y estado de su licencia)",
+     "url": "https://www.nexfolio.com.au/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "nexfolio-web": [
+     "Nexfolio issues Australian and US equities and ETFs as tokens that are financial products, for Digital Asset Platforms and Wealth Platforms to offer to their own clients",
+     "Nexfolio is building issuance, custody and settlement for tokenised equities, ETFs, unit trusts and bonds",
+     "An honest account of where we are",
+     "September 2026, under ASIC assessment",
+     "Nexfolio lodged its AFSL application with ASIC in September 2026\\. The application is under assessment\\. Nexfolio is not yet licensed"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web explica lo que está construyendo y reconoce que aún no tiene licencia. No enseña ningún token emitido ni plataforma en marcha.",
+     "fuentes": [
+      "nexfolio-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Dice que su solicitud de licencia AFSL está en estudio en ASIC desde septiembre de 2026 y que todavía no la tiene.",
+     "fuentes": [
+      "nexfolio-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Se dirige a plataformas de activos digitales y de gestión de patrimonios, que serían las que tratarían con el cliente final. No ofrece nada a particulares.",
+     "fuentes": [
+      "nexfolio-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "lanzamiento",
+      "detalle": "Aún no funciona y no tiene licencia: su propia web dice que la solicitud sigue en estudio.",
+      "fuentes": [
+       "nexfolio-web"
+      ]
+     },
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Cuando funcione, emitirá tokens para otras plataformas; no será un sitio donde un particular compre directamente.",
+      "fuentes": [
+       "nexfolio-web"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Empresa australiana: no tiene pasaporte europeo y la CNMV no la supervisa.",
+      "fuentes": [
+       "nexfolio-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web explica lo que está construyendo y reconoce que aún no tiene licencia. No enseña ningún token emitido ni plataforma en marcha.": "Its website explains what it is building and acknowledges it is not yet licensed. It shows no issued token or live platform.",
+    "Dice que su solicitud de licencia AFSL está en estudio en ASIC desde septiembre de 2026 y que todavía no la tiene.": "It says its AFSL application has been under assessment at ASIC since September 2026 and that it does not yet hold the licence.",
+    "Se dirige a plataformas de activos digitales y de gestión de patrimonios, que serían las que tratarían con el cliente final. No ofrece nada a particulares.": "It targets digital asset platforms and wealth platforms, which would be the ones dealing with the end client. It offers nothing to individuals.",
+    "Aún no funciona y no tiene licencia: su propia web dice que la solicitud sigue en estudio.": "It is not yet operating and has no licence: its own website says the application is still under assessment.",
+    "Cuando funcione, emitirá tokens para otras plataformas; no será un sitio donde un particular compre directamente.": "Once it is running, it will issue tokens for other platforms; it will not be a place where an individual buys directly.",
+    "Empresa australiana: no tiene pasaporte europeo y la CNMV no la supervisa.": "An Australian company: it has no European passport and the CNMV does not supervise it."
+   }
+  },
+  {
+   "slug": "sbi-digital-markets",
+   "nombre": "SBI Digital Markets",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "asia-pacifico",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://sbidm.com/",
+    "aval": "El directorio de la Autoridad Monetaria de Singapur (MAS), leído el 12/12/2026, lista a SBI DIGITAL MARKETS PTE. LTD. como titular de una licencia de servicios de mercados de capitales para negociar valores y fondos, custodiar y asesorar en finanzas corporativas. Es la licencia de la entidad: no cubre cada producto que distribuya.",
+    "nota": "Filial en Singapur del grupo japonés SBI que emite, distribuye y custodia valores en token para clientes institucionales, y conecta con mercados digitales de Asia y Europa. Su web enseña operaciones ya hechas, como notas estructuradas o un fondo monetario en token, pero no tiene un catálogo abierto a particulares."
+   },
+   "avalEn": "The Monetary Authority of Singapore (MAS) directory, read on 12/12/2026, lists SBI DIGITAL MARKETS PTE. LTD. as holder of a capital markets services licence for dealing in securities and funds, providing custody and advising on corporate finance. It is the entity’s licence: it does not cover each product it distributes.",
+   "notaEn": "The Singapore arm of Japan’s SBI group, which issues, distributes and holds tokenised securities in custody for institutional clients, and connects to digital exchanges in Asia and Europe. Its website shows completed deals, such as structured notes or a tokenised money market fund, but it has no catalogue open to individuals.",
+   "fuentes": [
+    {
+     "id": "mas-sbi-digital-markets",
+     "tipo": "regulador",
+     "titulo": "MAS · Directorio de entidades financieras: SBI Digital Markets Pte. Ltd.",
+     "url": "https://eservices.mas.gov.sg/fid/institution/detail/248149-SBI-DIGITAL-MARKETS-PTE-LTD",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    },
+    {
+     "id": "sbi-digital-markets-web",
+     "tipo": "empresa",
+     "titulo": "SBI Digital Markets · Portada (qué hace y para quién)",
+     "url": "https://sbidm.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-12"
+    }
+   ],
+   "comprobaciones": {
+    "mas-sbi-digital-markets": [
+     "SBI DIGITAL MARKETS PTE\\. LTD\\.",
+     "Capital Markets Services Licensee",
+     "Dealing In Capital Markets Products",
+     "Providing Custodial Services",
+     "Advising on Corporate Finance"
+    ],
+    "sbi-digital-markets-web": [
+     "SBIDM offers a one-stop solution for trading, managing and securing digital assets",
+     "for public and private institutional clients",
+     "Tokenisation and Issuance",
+     "SBI Digital Markets awarded the Capital Markets Services Licence by the Monetary Authority of Singapore",
+     "SBI Digital Markets Pte\\. Ltd\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web describe los servicios de emisión, distribución y custodia y enseña operaciones hechas con socios. Se contrata por vía institucional.",
+     "fuentes": [
+      "sbi-digital-markets-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "El directorio de la MAS la lista hoy como titular de una licencia de servicios de mercados de capitales: negociar valores y fondos, custodia y asesoramiento en finanzas corporativas.",
+     "fuentes": [
+      "mas-sbi-digital-markets"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Trabaja con clientes institucionales y con otras entidades financieras. No ofrece inversiones a particulares desde su web.",
+     "fuentes": [
+      "sbi-digital-markets-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "Se dirige a clientes institucionales. No hay alta ni catálogo para particulares.",
+      "fuentes": [
+       "sbi-digital-markets-web"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Entidad de Singapur: la licencia de la MAS no vale como pasaporte europeo y la CNMV no la supervisa.",
+      "fuentes": [
+       "mas-sbi-digital-markets"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web describe los servicios de emisión, distribución y custodia y enseña operaciones hechas con socios. Se contrata por vía institucional.": "Its website describes its issuance, distribution and custody services and shows deals done with partners. It is contracted through institutional channels.",
+    "El directorio de la MAS la lista hoy como titular de una licencia de servicios de mercados de capitales: negociar valores y fondos, custodia y asesoramiento en finanzas corporativas.": "The MAS directory lists it today as holder of a capital markets services licence: dealing in securities and funds, custody and corporate finance advice.",
+    "Trabaja con clientes institucionales y con otras entidades financieras. No ofrece inversiones a particulares desde su web.": "It works with institutional clients and other financial institutions. It does not offer investments to individuals from its website.",
+    "Se dirige a clientes institucionales. No hay alta ni catálogo para particulares.": "It targets institutional clients. There is no sign-up or catalogue for individuals.",
+    "Entidad de Singapur: la licencia de la MAS no vale como pasaporte europeo y la CNMV no la supervisa.": "A Singapore entity: the MAS licence does not work as a European passport and the CNMV does not supervise it."
+   }
+  }
+ ],
+ "cambiosTextos": [],
+ "vigilancia": [],
+ "noProcede": [],
+ "sinCambio": []
+}

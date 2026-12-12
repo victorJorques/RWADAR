@@ -1,0 +1,224 @@
+Skip to main content
+Home
+Solutions
+BlockInvest Platform
+Capital Markets
+Asset Management
+Securitization
+TokenLab
+About us
+News
+Blog
+Report – Fund Tokenization Worldwide 2026
+Report – Bond Tokenization in Europe
+Report – Fund Tokenization Worldwide 2025
+Resources
+EN
+IT
+News
+CDP issues a €100 million Digital Green Bond via BlockInvest, settled in central bank money on Pontes and admitted on the new Euronext Digital Register
+10 December 2026
+4 min read
+The first green digital bond to settle in central bank money through the Eurosystem’s Pontes, and the first admitted on Euronext Digital Register, Borsa Italiana’s new multi-asset showcase for digital financial instruments. Issuance, settlement, circulation and registration were supported end-to-end by the BlockInvest infrastructure.
+
+Milan, 10 December 2026 – BlockInvest announces the completion of CDP’s Digital Green Bond, a €100 million, three-year bond with a fixed annual coupon, issued by Cassa Depositi e Prestiti (CDP) via the BlockInvest platform. On 9 December the bond was issued and subscribed by Intesa Sanpaolo, Banca Monte dei Paschi di Siena and BPER Banca. On 10 December, in the first circulation transactions following issuance, Banca Sella purchased a portion from each of the three subscribing banks. The bond has been admitted on the newly developed Euronext Digital Register (EDR). This brand new multi-asset register has been developed by Euronext Milan to provide maximum transparency and visibility to digital financial instruments issued natively on DLT.
+
+Every transfer of the bond, at issuance and in circulation, settled delivery versus payment (DvP) in central bank money through Pontes, the Eurosystem solution that, since 21 September 2026, enables transactions in tokenised assets to be settled in central bank money. Each settlement was atomic, on an all-or-nothing basis: the bond and the cash were exchanged simultaneously, or neither leg completed. Each transfer settled on the same day (T+0), with each settlement completing within minutes. Connectivity between CDP’s systems and Pontes was provided by our partner, TAS Group.
+
+The bond is a native digital security: it was issued directly as a token on Polygon PoS, and the token itself represents the bond. Issuance, settlement, circulation and registration were supported end-to-end by the BlockInvest infrastructure, which interoperates with Pontes for cash settlement and with Borsa Italiana’s systems for registration. The bond’s ESG reporting will be published on-chain, in line with CDP’s Green, Social and Sustainability Bond Framework.
+
+From experimentation to market practice. In July 2024 CDP issued its first digital bond, also via the BlockInvest platform, settling it in central bank money through the Bank of Italy’s TIPS Hash-Link as part of the Eurosystem’s exploratory work on new settlement technologies. With the Digital Green Bond, the same model moves onto the Eurosystem’s operational infrastructure and from a single issuance to a complete lifecycle: subscription, circulation and registration with Borsa Italiana.
+
+“Europe’s capital markets will not become more integrated by adding new layers, but by connecting the ones that already deserve trust. This bond shows that it can be done today: a security issued digitally, settled in central bank money through the Eurosystem and registered with Borsa Italiana, in one coherent process and under the same rules that protect every investor. We thank CDP and all the institutions involved, and we are proud that Italian technology is contributing to building the Savings and Investments Union,” said [nombre recortado], Co-founder and CEO of BlockInvest.
+
+Key facts
+Issuer: Cassa Depositi e Prestiti (CDP)
+Instrument: Digital Green Bond, token on Polygon PoS
+Terms: €100 million, 3 years, fixed annual coupon
+Subscription (9 December 2026): Intesa Sanpaolo, Banca Monte dei Paschi di Siena, BPER Banca
+Circulation (10 December 2026): Banca Sella, a portion from each of the three subscribing banks
+Settlement: delivery versus payment in central bank money through the Eurosystem’s Pontes, same day (T+0), each settlement within minutes
+Registration: Euronext Digital Register service of Borsa Italiana
+Technology: BlockInvest
+Pontes connectivity: TAS Group
+
+About BlockInvest
+BlockInvest is an institutional grade technology infrastructure and one of Europe’s leading platforms for the tokenization of real world assets and financial instruments.
+Founded with the goal of bridging the gap between traditional finance and blockchain technology, the platform enables banks and corporates to issue digital securities in full compliance with the EU Pilot Regime and Italian FinTech Decree. Thanks to its modular architecture and advanced token standards, it ensures operational efficiency, cost reduction and transparency throughout the entire asset lifecycle.
+The platform has been used in some of the most significant tokenization transactions executed in Italy and Germany including issuances structured by UniCredit and BPER, and operations involving Cassa Depositi e Prestiti (CDP).
+Backed by UniCredit and Crédit Agricole, BlockInvest is driving the transition toward a digitally native capital markets infrastructure, designed to scale across Europe.
+
+Media contacts: BlockInvest Communication Office | media.relations@blockinvest.finance
+
+Search
+SEARCH
+RECENT POSTS
+CDP issues a €100 million Digital Green Bond via BlockInvest, settled in central bank money on Pontes and admitted on the new Euronext Digital Register
+10 December 2026
+NTT DATA and BlockInvest sign a partnership
+11 November 2026
+€10 million tokenized minibond for SITE S.p.A.
+29 October 2026
+UniCredit arranges its first tokenised Schuldschein, advancing innovation in Mittelstand financing
+6 October 2026
+BlockInvest and TAS sign strategic partnership to accelerate innovation in Digital Assets and Capital Markets
+22 September 2026
+POPULAR POSTS
+Why the world’s largest asset class in the world needs Blockchain
+15 April 2022
+Crédit Agricole Group finalizes the first investment in an Italian start-up with BlockInvest
+21 December 2021
+NFT Use Cases for Enterprises #1
+29 July 2022
+Deloitte and BlockInvest launch “Open Token Factory” project for tokenization of Real-World Assets via Blockchain technology
+18 April 2023
+BlockInvest selected for Euronext’s TechShare ’23 program
+27 January 2023
+Next Post
+NTT DATA and BlockInvest sign a partnership
+NTT DATA and BlockInvest sign a partnership
+Related Posts
+News
+NTT DATA and BlockInvest sign a partnership
+NTT DATA and BlockInvest sign a partnership
+Insieme per accelerare l’adozione degli strumenti finanziari digitali in Italia. La collaborazione unisce le competenze…
+11 November 2026
+News
+€10 million tokenized minibond for SITE S.p.A.
+€10 million tokenized minibond for SITE S.p.A.
+Issuance and subscription on public blockchain through the BlockInvest platform. BPER acted as arranger and…
+29 October 2026
+News
+UniCredit arranges its first tokenised Schuldschein, advancing innovation in Mittelstand financing
+UniCredit arranges its first tokenised Schuldschein, advancing innovation in Mittelstand financing
+Landmark transaction combines established private debt financing with blockchain-based infrastructure, helping bring new efficiencies to…
+6 October 2026
+
+Contact us and request an initiation call
+
+Interested in exploring the BlockInvest solution? Leave your details and our team will set up a first call.
+We’ll get in touch soon!
+
+info@blockinvest.it
+
+Registered office
+Via Borromei, 2
+20123 Milano (MI)
+
+Operational headquarters
+Via Cordusio, 4
+20123 Milano MI
+
+Full name *
+Business e-mail *
+Phone number
+Italy (+39)
+United Kingdom (+44)
+Germany (+49)
+France (+33)
+Luxembourg (+352)
+Switzerland (+41)
+United States (+1)
+Spain (+34)
+Netherlands (+31)
+Ireland (+353)
+Belgium (+32)
+Austria (+43)
+Portugal (+351)
+Sweden (+46)
+Denmark (+45)
+Finland (+358)
+Norway (+47)
+Poland (+48)
+Czechia (+420)
+Greece (+30)
+Romania (+40)
+Hungary (+36)
+Bulgaria (+359)
+Croatia (+385)
+Slovakia (+421)
+Slovenia (+386)
+Estonia (+372)
+Latvia (+371)
+Lithuania (+370)
+Malta (+356)
+Cyprus (+357)
+Iceland (+354)
+Liechtenstein (+423)
+Monaco (+377)
+Canada (+1)
+Mexico (+52)
+Brazil (+55)
+Argentina (+54)
+Chile (+56)
+Colombia (+57)
+United Arab Emirates (+971)
+Saudi Arabia (+966)
+Qatar (+974)
+Kuwait (+965)
+Bahrain (+973)
+Israel (+972)
+Turkey (+90)
+Egypt (+20)
+Morocco (+212)
+South Africa (+27)
+Nigeria (+234)
+Kenya (+254)
+India (+91)
+China (+86)
+Hong Kong (+852)
+Singapore (+65)
+Japan (+81)
+South Korea (+82)
+Australia (+61)
+New Zealand (+64)
+Ukraine (+380)
+Serbia (+381)
+Georgia (+995)
+Kazakhstan (+7)
+Thailand (+66)
+Vietnam (+84)
+Indonesia (+62)
+Malaysia (+60)
+Philippines (+63)
+Pakistan (+92)
+Company *
+Company website
+Industry *
+Asset Management
+Capital Markets
+Securitization
+Other
+Subject *
+Initiation call
+Platform walkthrough
+Partnership
+Information
+Tell us a bit more about your project *
+I accept the Privacy policy’s terms.
+REQUEST A CALL
+
+We’ll get back to you shortly
+
+✕
+
+This site uses technical cookies necessary for its operation. 
+
+We do not use profiling or third-party cookies. 
+
+You can accept, reject, or customize the cookies by clicking the desired buttons. 
+
+By closing this notice, you will continue without accepting. 
+
+Accept
+Refuse
+Customize
+
+Privacy Settings
+
+This website uses cookies to improve your experience while you navigate through the website.
+View the Cookie Policy View the Personal Data Policy
+
+This site does not use any third-party cookies or tracking tools.
+
+✕

@@ -1,0 +1,75 @@
+{
+ "fecha": "2026-12-12",
+ "cambios": [
+  {
+   "slug": "amina-bank",
+   "campo": "nota",
+   "antes": "Banco suizo especializado en criptoactivos. El 10/12/2026 anunció que sus clientes elegibles pueden acceder desde el propio banco a fondos monetarios tokenizados de BlackRock, Franklin Templeton, UBS y WisdomTree, y usarlos como garantía para pedir prestado al banco. Dice que irá añadiendo otros valores tokenizados.",
+   "ahora": "Banco suizo especializado en criptoactivos. El 10/12/2026 anunció que sus clientes elegibles pueden acceder desde el propio banco a fondos monetarios tokenizados de grandes gestoras de activos, y usarlos como garantía para pedir prestado al banco. Dice que irá añadiendo otros valores tokenizados.",
+   "ahoraEn": "Swiss bank specialising in crypto-assets. On 10/12/2026 it announced that its eligible clients can access, from the bank itself, tokenised money market funds from leading asset managers, and use them as collateral to borrow from the bank. It says it will keep adding other tokenised securities.",
+   "fuente": {
+    "id": "amina-fondos-monetarios",
+    "url": "https://aminagroup.com/press/amina-brings-tokenised-money-market-funds-from-leading-asset-managers-directly-to-eligible-clients/",
+    "literal": "Eligible clients will be able to access tokenised money market funds (MMFs) from leading asset managers through AMINA’s platform.",
+    "horaUtc": "2026-12-12T13:15:27Z"
+   },
+   "motivo": "AMINA cambió su comunicado del 10/12: el 11/12 nombraba a cuatro gestoras y el 12/12 ya no nombra a ninguna («from leading asset managers»). La nota deja de nombrarlas."
+  },
+  {
+   "slug": "finstreet",
+   "campo": "aval",
+   "antes": "El registro público de la FSRA (ADGM, Abu Dabi) inscribe a Finstreet Capital Limited con permiso activo n.º 220148, desde el 04/09/2024, para asesorar, intermediar en operaciones, organizar la custodia de acciones, operar una plataforma de financiación privada y gestionar un fondo. El grupo dice tener tres sociedades reguladas por la FSRA; hoy solo hemos comprobado esa.",
+   "ahora": "El registro público de la FSRA (ADGM, Abu Dabi) inscribe a Finstreet Capital Limited con permiso activo n.º 220148, desde el 04/09/2024, para asesorar, intermediar en operaciones, organizar la custodia de acciones, operar una plataforma de financiación privada y gestionar un fondo, y a Finstreet Global Markets Limited con permiso activo n.º 240055, desde el 19/07/2024, para operar un sistema multilateral de negociación (MTF). El grupo dice tener tres sociedades reguladas por la FSRA; hemos comprobado esas dos.",
+   "ahoraEn": "The FSRA public register (ADGM, Abu Dhabi) lists Finstreet Capital Limited with active permission no. 220148, since 04/09/2024, to advise, arrange deals, arrange custody of shares, operate a private financing platform and manage a fund, and Finstreet Global Markets Limited with active permission no. 240055, since 19/07/2024, to operate a multilateral trading facility (MTF). The group says it has three FSRA-regulated companies; we have checked those two.",
+   "fuente": {
+    "id": "adgm-finstreet-global-markets",
+    "url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/finstreet-global-markets-limited-240055",
+    "literal": "Operating a Multilateral Trading Facility",
+    "horaUtc": "2026-12-12T12:50:17Z"
+   },
+   "fuentesAdicionales": [
+    {
+     "id": "adgm-finstreet-global-markets",
+     "url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/finstreet-global-markets-limited-240055",
+     "literal": "FSP Number240055FSP Date19 July 2024",
+     "horaUtc": "2026-12-12T12:50:17Z"
+    },
+    {
+     "id": "adgm-finstreet-global-markets",
+     "url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/finstreet-global-markets-limited-240055",
+     "literal": "StatusActive",
+     "horaUtc": "2026-12-12T12:50:17Z"
+    }
+   ],
+   "motivo": "Documento de la dirección del 12/12/2026 (P01): leído hoy en el registro de la FSRA el permiso de Finstreet Global Markets Limited para operar un MTF."
+  },
+  {
+   "slug": "libeara",
+   "campo": "aval",
+   "antes": "Plataforma de tokenización de Singapur nacida en SC Ventures, la incubadora de Standard Chartered. Da la tecnología; la gestión y el cumplimiento de cada fondo son de su gestora.",
+   "ahora": "Plataforma de tokenización de Singapur nacida en SC Ventures, la incubadora de Standard Chartered. El directorio de la MAS da a LIBEARA (SINGAPORE) PTE. LTD. como titular de una licencia de servicios de mercados de capitales para negociar valores y participaciones de fondos (consultado el 12/12/2026). Da la tecnología; la gestión y el cumplimiento de cada fondo son de su gestora.",
+   "ahoraEn": "Singapore tokenisation platform born in SC Ventures, Standard Chartered's incubator. The MAS directory lists LIBEARA (SINGAPORE) PTE. LTD. as the holder of a capital markets services licence for dealing in securities and collective investment schemes (checked on 12/12/2026). It provides the technology; the management and compliance of each fund are the responsibility of its manager.",
+   "fuente": {
+    "id": "mas-libeara",
+    "url": "https://eservices.mas.gov.sg/fid/institution/detail/431842-LIBEARA-SINGAPORE-PTE-LTD",
+    "literal": "Capital Markets Services Licensee",
+    "horaUtc": "2026-12-12T12:50:24Z"
+   },
+   "fuentesAdicionales": [
+    {
+     "id": "mas-libeara",
+     "url": "https://eservices.mas.gov.sg/fid/institution/detail/431842-LIBEARA-SINGAPORE-PTE-LTD",
+     "literal": "LIBEARA (SINGAPORE) PTE. LTD.",
+     "horaUtc": "2026-12-12T12:50:24Z"
+    },
+    {
+     "id": "mas-libeara",
+     "url": "https://eservices.mas.gov.sg/fid/institution/detail/431842-LIBEARA-SINGAPORE-PTE-LTD",
+     "literal": "Dealing In Capital Markets Products Securities Collective Investment Schemes",
+     "horaUtc": "2026-12-12T12:50:24Z"
+    }
+   ],
+   "motivo": "Documento de la dirección del 12/12/2026 (P02): leída hoy la ficha de Libeara en el directorio de entidades financieras de la MAS."
+  }
+ ]
+}

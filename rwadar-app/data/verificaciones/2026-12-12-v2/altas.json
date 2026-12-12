@@ -1,0 +1,3525 @@
+{
+  "fecha": "2026-12-12",
+  "regiones": [],
+  "plataformas": [
+    {
+      "slug": "landtoken",
+      "nombre": "Landtoken",
+      "publica": {
+        "categoria_slug": "inmobiliario",
+        "region_slug": "latinoamerica",
+        "actor": "Emisor",
+        "acceso": "Minorista",
+        "ticket": "Bajo",
+        "cadenas": "No la publica",
+        "web": "https://landtoken.io/",
+        "aval": "Su web dice que el fideicomiso financiero Landtoken I, con Allaria Fiduciaria S.A. como fiduciario, emitió certificados de participación autorizados a la oferta pública por la CNV argentina el 20/08/2025. Es la autorización de esa emisión, no una licencia de la plataforma, y no la hemos comprobado en el registro de la CNV.",
+        "nota": "Plataforma argentina para participar, desde 50 USD según su web, en un fideicomiso que compra campos agrícolas y reparte su renta. La emisión inicial fue el 16/12/2025 y ya está cerrada: hoy solo se entra comprando participaciones a otros inversores, a través de una sociedad de bolsa argentina o de un exchange cripto."
+      },
+      "fuentes": [
+        {
+          "id": "landtoken-web",
+          "tipo": "empresa",
+          "titulo": "Landtoken · Portada (qué es, mínimo y pie legal)",
+          "url": "https://landtoken.io/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        },
+        {
+          "id": "landtoken-proceso",
+          "tipo": "empresa",
+          "titulo": "Landtoken · Ayuda: cómo es el proceso para invertir",
+          "url": "https://landtoken.io/faqs/como-es-el-proceso-para-invertir/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "landtoken-web": [
+          "transparente y aprobado por la CNV",
+          "Invertí desde USD 50",
+          "Buscá Landtoken \\(LK1QD\\)",
+          "del cual es fiduciario Allaria Fiduciaria S\\.A\\.",
+          "autorizados a la oferta pública por la Comisión Nacional de Valores el 20-8-25",
+          "Landtoken by Universal Demeter"
+        ],
+        "landtoken-proceso": [
+          "la emisión primaria se realizó el 16/12/2025",
+          "actualmente ya no es posible invertir a través del mercado primario",
+          "Hoy, la forma de invertir es a través del mercado secundario",
+          "cuenta comitente en una sociedad de bolsa",
+          "exchange cripto habilitado"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web explica el fideicomiso, enseña los campos de su cartera y dice cómo comprar participaciones (ticker LK1QD) en el mercado secundario.",
+          "fuentes": [
+            "landtoken-web",
+            "landtoken-proceso"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "no_verificable",
+          "detalle": "Dice que los certificados del fideicomiso Landtoken I se autorizaron a la oferta pública por resolución de la CNV argentina del 20/08/2025. No lo hemos comprobado en el registro de la CNV, y es la autorización de una emisión, no una licencia de la plataforma.",
+          "fuentes": [
+            "landtoken-web"
+          ]
+        },
+        "acceso": {
+          "estado": "no_verificable",
+          "detalle": "Su web no dice desde qué países se puede participar. Para comprar hace falta una cuenta en una sociedad de bolsa argentina o en un exchange cripto habilitado.",
+          "fuentes": [
+            "landtoken-proceso"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Producto argentino: no tiene folleto ni documento de datos fundamentales europeos y la CNMV no lo supervisa.",
+            "fuentes": [
+              "landtoken-web"
+            ]
+          },
+          {
+            "codigo": "liquidez",
+            "detalle": "La emisión inicial está cerrada. Solo se entra y se sale en el mercado secundario, al precio que acuerden comprador y vendedor.",
+            "fuentes": [
+              "landtoken-proceso"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "r3al-business",
+      "nombre": "R3AL Business",
+      "publica": {
+        "categoria_slug": "infraestructura",
+        "region_slug": "latinoamerica",
+        "actor": "Infraestructura",
+        "acceso": "Empresas",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://business.r3al.io/",
+        "aval": "Su web la firma «R3AL Business» y no declara ninguna licencia financiera ni supervisor. Vende un servicio a empresas; no hemos comprobado ninguna emisión concreta hecha con su tecnología.",
+        "nota": "Servicio de tokenización para empresas, del equipo de R3al Blocks: ayuda a estructurar, emitir y operar activos reales en token (minería, energía, producción, agro, inmuebles), con marca blanca, integración por API, su propio canal de distribución o módulos sueltos. No vende a particulares desde esta web."
+      },
+      "fuentes": [
+        {
+          "id": "r3al-business-web",
+          "tipo": "empresa",
+          "titulo": "R3AL Business · Portada (servicio, modelos de implantación y pie)",
+          "url": "https://business.r3al.io/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "r3al-business-web": [
+          "TOKENIZATION AS A SERVICE",
+          "Tokenizá tus activos para desbloquear capital",
+          "Estructura jurídica: Oferta pública, Oferta privada, Emisión internacional",
+          "Forma de implementación: Marca Blanca, Integración por API, Marketplace, Módulos individuales",
+          "Infraestructura para estructurar, emitir y operar activos reales tokenizados",
+          "R3AL Business © 2026"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web ofrece a empresas el servicio completo (modelo económico, estructura legal, tecnología y operación) con formulario de contacto comercial, y enumera sectores en los que dice estar tokenizando.",
+          "fuentes": [
+            "r3al-business-web"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "sin_registro_declarado",
+          "detalle": "Se presenta como proveedor de tecnología y servicios: su web no declara licencia financiera, supervisor ni sociedad titular.",
+          "fuentes": [
+            "r3al-business-web"
+          ]
+        },
+        "acceso": {
+          "estado": "no_aplica_plataforma",
+          "detalle": "Trabaja con empresas que quieren tokenizar sus activos y la contratan por vía comercial; no ofrece inversión a particulares desde esta web.",
+          "fuentes": [
+            "r3al-business-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "infraestructura_b2b",
+            "detalle": "No es un escaparate de inversiones: es el servicio con el que otras empresas emiten sus propios tokens. Cada emisión tendría su emisor y sus condiciones.",
+            "fuentes": [
+              "r3al-business-web"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "andx",
+      "nombre": "AndX",
+      "publica": {
+        "categoria_slug": "inmobiliario",
+        "region_slug": "ee-uu",
+        "actor": "Marketplace",
+        "acceso": "Minorista",
+        "ticket": "Bajo",
+        "cadenas": "No la publica",
+        "web": "https://rwa.andx.ai/",
+        "aval": "Su web dice que ANDX USA LLC está registrada en FinCEN como empresa de servicios monetarios, que la custodia es de BitGo y que las ofertas de valores en EE. UU. las tramita MARV Capital Inc., bróker registrado en FINRA. No lo hemos comprobado en esos registros. El registro en FinCEN no es una supervisión de las inversiones.",
+        "nota": "Plataforma estadounidense que enseña un catálogo de activos reales en token: suelo y promociones inmobiliarias (Manila, Jersey City, Punta Cana), préstamos con garantía inmobiliaria, deuda pública a corto plazo, centros de datos y antigüedades. Dice que se entra desde 25 USD. No hemos comprobado los derechos, las condiciones ni la disponibilidad de ninguna de esas ofertas."
+      },
+      "fuentes": [
+        {
+          "id": "andx-web",
+          "tipo": "empresa",
+          "titulo": "AndX · Portada de activos reales (registros que declara, mínimo y quién puede invertir)",
+          "url": "https://rwa.andx.ai/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        },
+        {
+          "id": "andx-ofertas",
+          "tipo": "empresa",
+          "titulo": "AndX · Catálogo de ofertas de activos reales",
+          "url": "https://rwa.andx.ai/offerings",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "andx-web": [
+          "Real-world assets\\. Tokenized\\. Regulated\\. Onchain\\.",
+          "ANDX USA LLC\\. Registered MSB \\(Reg\\. 31000316280690\\)",
+          "MARV Capital Inc\\. facilitates US securities offerings\\. CRD 104390",
+          "BitGo Trust Company",
+          "Anyone in a supported country who passes a quick one-time identity check\\. Some offerings are limited to accredited investors\\.",
+          "From \\$25\\."
+        ],
+        "andx-ofertas": [
+          "Real-world asset offerings",
+          "Raw Land — Pre-Development",
+          "Jersey City Condo Development",
+          "Punta Cana Resort Construction",
+          "Philippine Real Estate Senior Loans",
+          "Short-Duration Government Securities",
+          "GPU Compute Infrastructure",
+          "Chinese Antiquities"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web enseña un catálogo de ofertas con alta de cuenta y dice el mínimo y quién puede entrar. No hemos comprobado que cada oferta admita hoy suscripciones.",
+          "fuentes": [
+            "andx-web",
+            "andx-ofertas"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "no_verificable",
+          "detalle": "Declara que ANDX USA LLC está registrada en FinCEN como empresa de servicios monetarios (n.º 31000316280690) y que MARV Capital Inc. (CRD 104390) tramita las ofertas de valores en EE. UU. No lo hemos comprobado en FinCEN ni en FINRA.",
+          "fuentes": [
+            "andx-web"
+          ]
+        },
+        "acceso": {
+          "estado": "confirmado_condicionado",
+          "detalle": "Su web dice que puede entrar cualquier persona de un país admitido que pase una comprobación de identidad y que algunas ofertas son solo para inversores acreditados. No publica la lista de países.",
+          "fuentes": [
+            "andx-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "licencia_de_tercero",
+            "detalle": "El bróker registrado que cita es otra empresa (MARV Capital Inc.), no AndX. El registro de AndX en FinCEN es para mover dinero, no una autorización de sus ofertas.",
+            "fuentes": [
+              "andx-web"
+            ]
+          },
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Empresa de EE. UU.: sus ofertas no tienen folleto ni documento de datos fundamentales europeos y la CNMV no las supervisa.",
+            "fuentes": [
+              "andx-web"
+            ]
+          },
+          {
+            "codigo": "acceso_sin_publicar",
+            "detalle": "Anuncia rendimientos y fechas de salida en su catálogo, pero no hemos podido comprobar los documentos, los derechos del inversor ni el cupo de ninguna oferta.",
+            "fuentes": [
+              "andx-ofertas"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "liquidmanzana",
+      "nombre": "LiquidManzana",
+      "publica": {
+        "categoria_slug": "inmobiliario",
+        "region_slug": "latinoamerica",
+        "actor": "Marketplace",
+        "acceso": "Minorista",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://www.liquidmanzana.com/es",
+        "aval": "Su web dice que LiquidManzana S.A. de C.V. está registrada en la CNAD de El Salvador como proveedor de servicios de activos digitales (PSAD-0030). El registro público de la CNAD no nos cargó hoy y no lo hemos podido comprobar. Ese registro es del proveedor: no aprueba ninguna emisión concreta.",
+        "nota": "Proyecto salvadoreño para vender terrenos de América Latina en token, una propiedad por token. Hoy solo ha lanzado su token de plataforma (LQDM), que da acceso y rebajas de comisiones pero ningún derecho sobre un terreno. Los tokens de terrenos esperan la aprobación final, según su web: todavía no hay ninguna oferta de tierras abierta."
+      },
+      "fuentes": [
+        {
+          "id": "liquidmanzana-web",
+          "tipo": "empresa",
+          "titulo": "LiquidManzana · Portada (estado del lanzamiento y pie legal)",
+          "url": "https://www.liquidmanzana.com/es",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        },
+        {
+          "id": "liquidmanzana-whitepaper",
+          "tipo": "empresa",
+          "titulo": "LiquidManzana · Whitepaper (token de plataforma, mercado y registro)",
+          "url": "https://www.liquidmanzana.com/es/whitepaper",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "liquidmanzana-web": [
+          "Los tokens RWA esperan la aprobación final",
+          "LiquidManzana tokeniza tierras, una propiedad a la vez, en América Latina",
+          "No es una participación en ningún inmueble",
+          "Las ofertas se abren en el exchange para participantes verificados",
+          "registrada ante la Comisión Nacional de Activos Digitales \\(CNAD\\) de El Salvador como Proveedor de Servicios de Activos Digitales con el registro PSAD-0030"
+        ],
+        "liquidmanzana-whitepaper": [
+          "El token de plataforma no representa la propiedad de ningún inmueble u oferta RWA",
+          "Un contrato ERC-3643 dedicado",
+          "una comisión de 4\\.5% a cargo de los vendedores y una de 1% aplicada a los compradores",
+          "La elegibilidad para una oferta RWA se determina oferta por oferta",
+          "bajo el registro PSAD-0030"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web anuncia el lanzamiento del token de plataforma y dice que los tokens de terrenos esperan la aprobación final. La pantalla del mercado que enseña es ilustrativa: no hay ofertas de tierras abiertas.",
+          "fuentes": [
+            "liquidmanzana-web",
+            "liquidmanzana-whitepaper"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "no_verificable",
+          "detalle": "Declara el registro PSAD-0030 en la CNAD de El Salvador como proveedor de servicios de activos digitales. La página del registro público de la CNAD no nos cargó hoy, así que no lo hemos comprobado.",
+          "fuentes": [
+            "liquidmanzana-web",
+            "liquidmanzana-whitepaper"
+          ]
+        },
+        "acceso": {
+          "estado": "no_verificable",
+          "detalle": "Dice que las ofertas serán para participantes verificados y que quién puede entrar se decidirá oferta por oferta. No publica países ni requisitos.",
+          "fuentes": [
+            "liquidmanzana-web",
+            "liquidmanzana-whitepaper"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "lanzamiento",
+            "detalle": "Los tokens de terrenos aún no están aprobados ni a la venta. Lo único lanzado es el token de plataforma LQDM, que no da derechos sobre ningún terreno ni sobre los ingresos de la empresa.",
+            "fuentes": [
+              "liquidmanzana-web",
+              "liquidmanzana-whitepaper"
+            ]
+          },
+          {
+            "codigo": "registro_no_es_aval",
+            "detalle": "Estar registrado como proveedor en la CNAD no significa que una emisión esté aprobada ni que alguien haya revisado el terreno que hay detrás.",
+            "fuentes": [
+              "liquidmanzana-web"
+            ]
+          },
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Empresa de El Salvador: no tiene folleto ni documento de datos fundamentales europeos y la CNMV no la supervisa.",
+            "fuentes": [
+              "liquidmanzana-web"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "toqen-kapital",
+      "nombre": "Toqen Kâpital",
+      "publica": {
+        "categoria_slug": "inmobiliario",
+        "region_slug": "espana",
+        "actor": "Emisor",
+        "acceso": "Minorista",
+        "ticket": "Bajo",
+        "cadenas": "No la publica",
+        "web": "https://toqenkapital.com/es",
+        "aval": "Su web dice que las obligaciones las emite Toqen Kâpital, S.A. y que las registra URSUS-3 CAPITAL, A.V., S.A., inscrita en la CNMV con el n.º 251, como entidad responsable de la inscripción y registro. No lo hemos comprobado en el registro de la CNMV. Esa inscripción es de la agencia de valores: no es una revisión de la emisión por la CNMV.",
+        "nota": "Sociedad anónima española que presenta su primera emisión de deuda en token (TQK1), desde 1.000 €, para comprar suelo de una promoción en Torremolinos (Málaga). Se presta dinero al emisor: no se compran viviendas. La hipoteca sobre el suelo a favor de los inversores está «prevista» y se firmaría al comprarlo; hasta entonces el dinero queda en una cuenta bloqueada, según su web."
+      },
+      "fuentes": [
+        {
+          "id": "toqen-web",
+          "tipo": "empresa",
+          "titulo": "Toqen Kâpital · Portada (emisión TQK1, estructura y avisos)",
+          "url": "https://toqenkapital.com/es",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        },
+        {
+          "id": "toqen-torremolinos",
+          "tipo": "empresa",
+          "titulo": "Toqen Kâpital · El proyecto de Torremolinos que financia la emisión TQK1",
+          "url": "https://toqenkapital.com/es/torremolinos",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "toqen-web": [
+          "Inviertes en obligaciones emitidas por Toqen Kâpital, S\\.A\\.",
+          "URSUS-3 CAPITAL, A\\.V\\., S\\.A\\. \\(NIF A86796182\\), inscrita en la CNMV con el nº 251",
+          "Primera hipoteca prevista sobre el suelo del proyecto",
+          "Se firmará con la compra del suelo",
+          "Mercado secundario \\(en desarrollo\\)",
+          "No está garantizado ni operativo actualmente",
+          "Invertir conlleva riesgo de pérdida parcial o total del capital",
+          "Desde 1\\.000 €"
+        ],
+        "toqen-torremolinos": [
+          "Los inversores no compran viviendas: suscriben obligaciones",
+          "La parcela privada \\(tres fincas\\) se compra con la emisión TQK1",
+          "A septiembre de 2026 nos encontramos en la fase 4",
+          "Los parámetros urbanísticos se confirmarán con el expediente municipal"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web presenta la emisión TQK1 con alta de inversor y un importe mínimo para cerrarla. No hemos podido comprobar si hoy admite suscripciones ni cuánto lleva captado.",
+          "fuentes": [
+            "toqen-web"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "no_verificable",
+          "detalle": "Dice que URSUS-3 CAPITAL, A.V., S.A., inscrita en la CNMV con el n.º 251, lleva el registro de la emisión. No lo hemos comprobado en la CNMV. Su web remite a un «Documento de Emisión»; no hemos visto un folleto aprobado por la CNMV.",
+          "fuentes": [
+            "toqen-web"
+          ]
+        },
+        "acceso": {
+          "estado": "no_verificable",
+          "detalle": "Su web pide registrarse y pasar una comprobación de identidad, y fija el mínimo en 1.000 €. No dice desde qué países se puede suscribir.",
+          "fuentes": [
+            "toqen-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "riesgo_alto",
+            "detalle": "Es un préstamo a una sola empresa para un solo proyecto, cuyo plan urbanístico sigue en aprobación municipal. La hipoteca a favor de los inversores está prevista, no firmada. Su web avisa de que se puede perder parte o todo el capital.",
+            "fuentes": [
+              "toqen-web",
+              "toqen-torremolinos"
+            ]
+          },
+          {
+            "codigo": "liquidez",
+            "detalle": "No hay donde vender antes del vencimiento: su web dice que el mercado secundario está en desarrollo y que hoy no funciona.",
+            "fuentes": [
+              "toqen-web"
+            ]
+          },
+          {
+            "codigo": "emision_no_licencia_plataforma",
+            "detalle": "La inscripción en la CNMV que cita es la de la agencia de valores que lleva el registro, no una autorización de Toqen Kâpital ni de su emisión.",
+            "fuentes": [
+              "toqen-web"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "avenkira",
+      "nombre": "AVENKIRA (Tendencia Total)",
+      "publica": {
+        "categoria_slug": "inmobiliario",
+        "region_slug": "espana",
+        "actor": "Marketplace",
+        "acceso": "Minorista",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://www.tendenciatotal.com/avenkira/",
+        "aval": "Su web la firma «AVENKIRA · Retorna Galicia Capital, S.L.» y no declara licencia financiera ni supervisor. Dice que la documentación de cada token se facilitará antes de contratar; no la hemos visto.",
+        "nota": "Mercado digital gallego de productos y servicios, con viviendas para rehabilitar en Arbo (Pontevedra) y un servicio que estudia si una empresa puede tokenizar un proyecto. Anuncia dos tokens propios, RGC y RPC, y un «saldo virtual» por las compras para adquirirlos. No hemos podido comprobar qué derechos dan esos tokens ni sus condiciones."
+      },
+      "fuentes": [
+        {
+          "id": "tendencia-avenkira",
+          "tipo": "empresa",
+          "titulo": "Tendencia Total · AVENKIRA, marketplace digital (tokens RGC y RPC, saldo virtual y pie)",
+          "url": "https://www.tendenciatotal.com/avenkira/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "tendencia-avenkira": [
+          "AVENKIRA — MARKETPLACE DIGITAL",
+          "Descubre tu próxima vivienda en Arbo, Pontevedra",
+          "Tokenización para empresas y proyectos",
+          "no implica emitir tokens propios de AVENKIRA, publicar ofertas de inversión ni captar fondos",
+          "se asigna como saldo virtual para avanzar hacia la adquisición de tokens RGC o RPC",
+          "a la documentación del token correspondiente, que se facilitará",
+          "© 2026 AVENKIRA · Retorna Galicia Capital, S\\.L\\."
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web enseña el mercado de productos y servicios, las viviendas de Arbo y la inscripción al programa de saldo virtual. De los tokens RGC y RPC solo enseña el anuncio: no hemos comprobado su documentación ni si se pueden adquirir hoy.",
+          "fuentes": [
+            "tendencia-avenkira"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "sin_registro_declarado",
+          "detalle": "No declara licencia financiera, supervisor ni folleto. Dice que su servicio de tokenización para empresas se limita a estudiar cada caso y que no capta fondos.",
+          "fuentes": [
+            "tendencia-avenkira"
+          ]
+        },
+        "acceso": {
+          "estado": "no_verificable",
+          "detalle": "La inscripción es gratuita y pide confirmar el correo. No publica quién puede adquirir los tokens RGC y RPC ni desde qué países.",
+          "fuentes": [
+            "tendencia-avenkira"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "sin_licencia_declarada",
+            "detalle": "Anuncia tokens y un porcentaje anual sobre lo pagado sin declarar supervisor, folleto ni licencia, y deja las condiciones para «antes de contratar».",
+            "fuentes": [
+              "tendencia-avenkira"
+            ]
+          },
+          {
+            "codigo": "acceso_sin_publicar",
+            "detalle": "El saldo virtual no es dinero: su web dice que no se canjea por efectivo y que solo sirve para adquirir tokens RGC o RPC, con las condiciones del programa.",
+            "fuentes": [
+              "tendencia-avenkira"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "bosko",
+      "nombre": "Bosko",
+      "publica": {
+        "categoria_slug": "credito-privado",
+        "region_slug": "espana",
+        "actor": "Emisor",
+        "acceso": "Minorista",
+        "ticket": "Bajo",
+        "cadenas": "No la publica",
+        "web": "https://bosko.es/token/",
+        "aval": "Su web la firma Bosko Holding, S.L., sociedad española con sede en Torrent (Valencia), y dice que el acuerdo es un contrato sujeto a la ley española. No declara licencia financiera, supervisor ni folleto.",
+        "nota": "Empresa valenciana de cabañas modulares para turismo de naturaleza y del programa que las gestiona. Su «token» es en realidad un préstamo a la empresa, desde 300 USD, para montar una sala de exposición en Santiago de Chile: promete un interés anual y devolver el dinero en 24 a 36 meses. La página aún anuncia un lanzamiento «el 24 de marzo»; no hemos podido comprobar si la captación sigue abierta."
+      },
+      "fuentes": [
+        {
+          "id": "bosko-token",
+          "tipo": "empresa",
+          "titulo": "Bosko · Página del token (qué se financia, mínimo, interés y pie)",
+          "url": "https://bosko.es/token/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        },
+        {
+          "id": "bosko-web",
+          "tipo": "empresa",
+          "titulo": "Bosko · Portada (qué hace la empresa y pie)",
+          "url": "https://bosko.es/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "bosko-token": [
+          "Tu inversión construye el Showroom Bosko en Santiago de Chile",
+          "Compras tokens Bosko a 100 USD cada uno\\. Mínimo 3 tokens \\(300 USD\\)",
+          "A los 24–36 meses recibes tu inversión completa de vuelta",
+          "Todo por transferencia bancaria a tu IBAN",
+          "Lanzamiento oficial 24 de marzo",
+          "Bosko Holding, S\\.L\\. — Sociedad española registrada\\. Contrato regulado por ley española"
+        ],
+        "bosko-web": [
+          "SOFTWARE DE GESTIÓN PARA ALOJAMIENTOS ÚNICOS",
+          "Micro-Tokens vía Bosko Token",
+          "Bosko Holding, S\\.L\\. — Torrent, Valencia, España"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "no_verificable",
+          "detalle": "La página del token sigue anunciando un lanzamiento «el 24 de marzo» y una lista de espera. No hemos podido comprobar si hoy admite dinero ni cuánto lleva captado.",
+          "fuentes": [
+            "bosko-token"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "sin_registro_declarado",
+          "detalle": "Solo dice que Bosko Holding, S.L. es una sociedad española y que el contrato se rige por la ley española. No declara licencia, supervisor ni folleto.",
+          "fuentes": [
+            "bosko-token",
+            "bosko-web"
+          ]
+        },
+        "acceso": {
+          "estado": "no_verificable",
+          "detalle": "Fija el mínimo en 3 tokens (300 USD) y da contactos para Argentina y Chile. No publica desde qué países se puede participar.",
+          "fuentes": [
+            "bosko-token"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "riesgo_alto",
+            "detalle": "Su web promete un interés fijo y la devolución completa del dinero. Nadie puede asegurar eso: es un préstamo a una empresa pequeña para un proyecto por construir, sin supervisor ni garantía de un tercero que hayamos visto.",
+            "fuentes": [
+              "bosko-token"
+            ]
+          },
+          {
+            "codigo": "sin_licencia_declarada",
+            "detalle": "Capta dinero del público sin declarar licencia, supervisor ni folleto.",
+            "fuentes": [
+              "bosko-token"
+            ]
+          },
+          {
+            "codigo": "liquidez",
+            "detalle": "No hay mercado donde vender el token: el dinero se recupera, si todo va bien, al final del plazo y por transferencia.",
+            "fuentes": [
+              "bosko-token"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "blockinvest",
+      "nombre": "BlockInvest",
+      "publica": {
+        "categoria_slug": "infraestructura",
+        "region_slug": "union-europea",
+        "actor": "Infraestructura",
+        "acceso": "Institucional",
+        "ticket": "No aplica",
+        "cadenas": "Polygon y otras compatibles con EVM",
+        "web": "https://blockinvest.it/",
+        "aval": "Su web no declara licencia financiera ni supervisor: se presenta como proveedor de programas para bancos y emisores. Dice que fue seleccionada por el Banco de Italia en su convocatoria de 2023 y por Borsa Italiana para un programa formativo; eso no es una autorización.",
+        "nota": "Empresa italiana que da a bancos, gestoras y empresas la tecnología para emitir y gestionar valores digitales. Con ella se emitió el 09/12/2026 el bono verde digital de 100 millones de euros de Cassa Depositi e Prestiti, liquidado con dinero de banco central, según su nota. No vende a particulares."
+      },
+      "fuentes": [
+        {
+          "id": "blockinvest-web",
+          "tipo": "empresa",
+          "titulo": "BlockInvest · Portada (qué ofrece, a quién y reconocimientos que declara)",
+          "url": "https://blockinvest.it/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        },
+        {
+          "id": "blockinvest-cdp-bono-verde",
+          "tipo": "empresa",
+          "titulo": "BlockInvest · Nota sobre el bono verde digital de CDP (10/12/2026)",
+          "url": "https://blockinvest.it/cdp-digital-bond-2026-green-digital-bond-blockinvest-pontes/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "blockinvest-web": [
+          "Our advanced tokenization infrastructure enables banks and financial institutions to create transparent, secure digital securities",
+          "We provide the Enterprise SaaS infrastructure that lets banks, asset managers, financial institutions and corporates issue, manage and distribute digital securities",
+          "including leading public blockchains such as Polygon PoS",
+          "We were chosen by Banca d.Italia with 2 projects on the Call for Proposals 2023",
+          "Techshare program"
+        ],
+        "blockinvest-cdp-bono-verde": [
+          "Milan, 10 December 2026",
+          "a €100 million, three-year bond with a fixed annual coupon, issued by Cassa Depositi e Prestiti \\(CDP\\) via the BlockInvest platform",
+          "it was issued directly as a token on Polygon PoS",
+          "Registration: Euronext Digital Register service of Borsa Italiana"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web describe la plataforma y enseña emisiones hechas con ella; la última, el bono verde digital de CDP del 09/12/2026. Se contrata por vía comercial.",
+          "fuentes": [
+            "blockinvest-web",
+            "blockinvest-cdp-bono-verde"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "sin_registro_declarado",
+          "detalle": "Se presenta como proveedor de tecnología: su web no declara licencia financiera ni supervisor.",
+          "fuentes": [
+            "blockinvest-web"
+          ]
+        },
+        "acceso": {
+          "estado": "no_aplica_plataforma",
+          "detalle": "Trabaja para bancos, gestoras, entidades financieras y empresas emisoras. No ofrece inversiones a particulares.",
+          "fuentes": [
+            "blockinvest-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "infraestructura_b2b",
+            "detalle": "No es un escaparate de inversiones: es la tecnología con la que otros emiten. El bono de CDP lo suscribieron bancos; no está a la venta para particulares.",
+            "fuentes": [
+              "blockinvest-web",
+              "blockinvest-cdp-bono-verde"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "fcx",
+      "nombre": "FCX",
+      "publica": {
+        "categoria_slug": "acciones-y-capital-privado",
+        "region_slug": "asia-pacifico",
+        "actor": "Marketplace",
+        "acceso": "Empresas",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://fcx.com.au/",
+        "aval": "Su web dice que es un mercado con licencia de ASIC y del banco central australiano (RBA) y la firma FinClear Pty Ltd (AFSL 481017). No lo hemos comprobado en el registro de ASIC.",
+        "nota": "Mercado australiano donde empresas no cotizadas y fondos organizan ampliaciones de capital y ventanas de compraventa para sus accionistas y empleados: la empresa fija el precio, la fecha y quién puede comprar. Lo ponemos en el radar como infraestructura de mercados privados; su web no dice que las acciones se emitan como tokens."
+      },
+      "fuentes": [
+        {
+          "id": "fcx-web",
+          "tipo": "empresa",
+          "titulo": "FCX · Portada (qué es, para quién y licencias que declara)",
+          "url": "https://fcx.com.au/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "fcx-web": [
+          "FCX is Australia.s regulated marketplace for private company and fund transactions",
+          "The issuer sets the price, the timing, the allocations and who is eligible to buy in",
+          "ASIC and RBA licensed private marketplace for company and fund transactions",
+          "Buy and sell private company shares and fund units through a secure digital wallet, in a licensed market",
+          "FinClear Pty Ltd",
+          "AFSL 481017"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web describe el servicio para empresas y fondos (captar capital, ventas entre accionistas, subastas) y da un contacto comercial.",
+          "fuentes": [
+            "fcx-web"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "no_verificable",
+          "detalle": "Declara licencia de ASIC y del RBA y firma como FinClear Pty Ltd, AFSL 481017. No lo hemos comprobado en el registro de ASIC.",
+          "fuentes": [
+            "fcx-web"
+          ]
+        },
+        "acceso": {
+          "estado": "no_verificable",
+          "detalle": "Quién puede comprar lo decide cada empresa en cada operación. Su web no publica requisitos generales ni países.",
+          "fuentes": [
+            "fcx-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "infraestructura_b2b",
+            "detalle": "No es un escaparate abierto: cada empresa organiza su propia ventana y decide quién entra. No hay un catálogo público de inversiones.",
+            "fuentes": [
+              "fcx-web"
+            ]
+          },
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Mercado australiano: lo que se negocia en él no tiene folleto europeo y la CNMV no lo supervisa.",
+            "fuentes": [
+              "fcx-web"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "zerocap",
+      "nombre": "Zerocap",
+      "publica": {
+        "categoria_slug": "infraestructura",
+        "region_slug": "asia-pacifico",
+        "actor": "Infraestructura",
+        "acceso": "Institucional",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://zerocap.com/",
+        "aval": "Su web dice que Zerocap Pty Ltd está registrada en AUSTRAC como proveedor de cambio de moneda digital y que actúa como representante autorizado de la licencia AFSL 340799, de otra entidad. Avisa de que sus servicios de criptoactivos al contado no están regulados por ASIC. No lo hemos comprobado en esos registros.",
+        "nota": "Mesa australiana de negociación, liquidez y custodia de activos digitales para clientes mayoristas e instituciones. No es un escaparate de activos reales en token: la ponemos en el radar como infraestructura cercana al sector. Dice que participó en Project Acacia, el ensayo del banco central australiano."
+      },
+      "fuentes": [
+        {
+          "id": "zerocap-web",
+          "tipo": "empresa",
+          "titulo": "Zerocap · Portada (servicios, a quién van y avisos legales)",
+          "url": "https://zerocap.com/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "zerocap-web": [
+          "Financial services and products are available to wholesale clients only",
+          "Providing crypto and FX spot and derivatives trading to forward-thinking investors and institutions globally",
+          "Zerocap Participates in RBA Project Acacia",
+          "Spot crypto-asset services and products offered by Zerocap are not regulated by ASIC",
+          "registered with AUSTRAC as a DCE \\(digital currency exchange\\) service provider \\(DCE100635539-001\\)",
+          "Corporate Authorised Representative \\(CAR: 001289130\\) of AFSL 340799"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web describe la mesa de negociación, la custodia y el portal de clientes, con alta para mayoristas.",
+          "fuentes": [
+            "zerocap-web"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "no_verificable",
+          "detalle": "Declara el registro en AUSTRAC (DCE100635539-001) y que es representante autorizado de la licencia AFSL 340799. No lo hemos comprobado en AUSTRAC ni en ASIC.",
+          "fuentes": [
+            "zerocap-web"
+          ]
+        },
+        "acceso": {
+          "estado": "confirmado_condicionado",
+          "detalle": "Solo para clientes mayoristas según la ley australiana; pide un certificado de inversor mayorista. No atiende a particulares.",
+          "fuentes": [
+            "zerocap-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "solo_profesionales",
+            "detalle": "Sus productos y servicios son solo para clientes mayoristas. Un particular no puede contratar.",
+            "fuentes": [
+              "zerocap-web"
+            ]
+          },
+          {
+            "codigo": "registro_no_es_aval",
+            "detalle": "El registro en AUSTRAC es de prevención del blanqueo: no supervisa las inversiones. La propia web avisa de que el cripto al contado queda fuera de ASIC.",
+            "fuentes": [
+              "zerocap-web"
+            ]
+          },
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Empresa australiana: no tiene pasaporte europeo y la CNMV no la supervisa.",
+            "fuentes": [
+              "zerocap-web"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "nexfolio",
+      "nombre": "Nexfolio",
+      "publica": {
+        "categoria_slug": "acciones-y-capital-privado",
+        "region_slug": "asia-pacifico",
+        "actor": "Infraestructura",
+        "acceso": "Empresas",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://www.nexfolio.com.au/",
+        "aval": "Su web dice que pidió la licencia de servicios financieros (AFSL) a ASIC en septiembre de 2026, que la solicitud está en estudio y que todavía no tiene licencia.",
+        "nota": "Proyecto australiano que quiere emitir acciones y fondos cotizados de Australia y EE. UU. como tokens, para que otras plataformas se los ofrezcan a sus clientes, con el activo guardado por un custodio independiente. Está en construcción: su web va dirigida a profesionales y no admite inversores."
+      },
+      "fuentes": [
+        {
+          "id": "nexfolio-web",
+          "tipo": "empresa",
+          "titulo": "Nexfolio · Portada (qué prepara y estado de su licencia)",
+          "url": "https://www.nexfolio.com.au/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "nexfolio-web": [
+          "Nexfolio issues Australian and US equities and ETFs as tokens that are financial products, for Digital Asset Platforms and Wealth Platforms to offer to their own clients",
+          "Nexfolio is building issuance, custody and settlement for tokenised equities, ETFs, unit trusts and bonds",
+          "An honest account of where we are",
+          "September 2026, under ASIC assessment",
+          "Nexfolio lodged its AFSL application with ASIC in September 2026\\. The application is under assessment\\. Nexfolio is not yet licensed"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web explica lo que está construyendo y reconoce que aún no tiene licencia. No enseña ningún token emitido ni plataforma en marcha.",
+          "fuentes": [
+            "nexfolio-web"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "sin_registro_declarado",
+          "detalle": "Dice que su solicitud de licencia AFSL está en estudio en ASIC desde septiembre de 2026 y que todavía no la tiene.",
+          "fuentes": [
+            "nexfolio-web"
+          ]
+        },
+        "acceso": {
+          "estado": "no_aplica_plataforma",
+          "detalle": "Se dirige a plataformas de activos digitales y de gestión de patrimonios, que serían las que tratarían con el cliente final. No ofrece nada a particulares.",
+          "fuentes": [
+            "nexfolio-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "lanzamiento",
+            "detalle": "Aún no funciona y no tiene licencia: su propia web dice que la solicitud sigue en estudio.",
+            "fuentes": [
+              "nexfolio-web"
+            ]
+          },
+          {
+            "codigo": "infraestructura_b2b",
+            "detalle": "Cuando funcione, emitirá tokens para otras plataformas; no será un sitio donde un particular compre directamente.",
+            "fuentes": [
+              "nexfolio-web"
+            ]
+          },
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Empresa australiana: no tiene pasaporte europeo y la CNMV no la supervisa.",
+            "fuentes": [
+              "nexfolio-web"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sbi-digital-markets",
+      "nombre": "SBI Digital Markets",
+      "publica": {
+        "categoria_slug": "infraestructura",
+        "region_slug": "asia-pacifico",
+        "actor": "Infraestructura",
+        "acceso": "Institucional",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://sbidm.com/",
+        "aval": "El directorio de la Autoridad Monetaria de Singapur (MAS), leído el 12/12/2026, lista a SBI DIGITAL MARKETS PTE. LTD. como titular de una licencia de servicios de mercados de capitales para negociar valores y fondos, custodiar y asesorar en finanzas corporativas. Es la licencia de la entidad: no cubre cada producto que distribuya.",
+        "nota": "Filial en Singapur del grupo japonés SBI que emite, distribuye y custodia valores en token para clientes institucionales, y conecta con mercados digitales de Asia y Europa. Su web enseña operaciones ya hechas, como notas estructuradas o un fondo monetario en token, pero no tiene un catálogo abierto a particulares."
+      },
+      "fuentes": [
+        {
+          "id": "mas-sbi-digital-markets",
+          "tipo": "regulador",
+          "titulo": "MAS · Directorio de entidades financieras: SBI Digital Markets Pte. Ltd.",
+          "url": "https://eservices.mas.gov.sg/fid/institution/detail/248149-SBI-DIGITAL-MARKETS-PTE-LTD",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        },
+        {
+          "id": "sbi-digital-markets-web",
+          "tipo": "empresa",
+          "titulo": "SBI Digital Markets · Portada (qué hace y para quién)",
+          "url": "https://sbidm.com/",
+          "primaria": true,
+          "consultadaEl": "2026-12-12"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "mas-sbi-digital-markets": [
+          "SBI DIGITAL MARKETS PTE\\. LTD\\.",
+          "Capital Markets Services Licensee",
+          "Dealing In Capital Markets Products",
+          "Providing Custodial Services",
+          "Advising on Corporate Finance"
+        ],
+        "sbi-digital-markets-web": [
+          "SBIDM offers a one-stop solution for trading, managing and securing digital assets",
+          "for public and private institutional clients",
+          "Tokenisation and Issuance",
+          "SBI Digital Markets awarded the Capital Markets Services Licence by the Monetary Authority of Singapore",
+          "SBI Digital Markets Pte\\. Ltd\\."
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web describe los servicios de emisión, distribución y custodia y enseña operaciones hechas con socios. Se contrata por vía institucional.",
+          "fuentes": [
+            "sbi-digital-markets-web"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "confirmada_regulador",
+          "detalle": "El directorio de la MAS la lista hoy como titular de una licencia de servicios de mercados de capitales: negociar valores y fondos, custodia y asesoramiento en finanzas corporativas.",
+          "fuentes": [
+            "mas-sbi-digital-markets"
+          ]
+        },
+        "acceso": {
+          "estado": "no_aplica_plataforma",
+          "detalle": "Trabaja con clientes institucionales y con otras entidades financieras. No ofrece inversiones a particulares desde su web.",
+          "fuentes": [
+            "sbi-digital-markets-web"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "solo_profesionales",
+            "detalle": "Se dirige a clientes institucionales. No hay alta ni catálogo para particulares.",
+            "fuentes": [
+              "sbi-digital-markets-web"
+            ]
+          },
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Entidad de Singapur: la licencia de la MAS no vale como pasaporte europeo y la CNMV no la supervisa.",
+            "fuentes": [
+              "mas-sbi-digital-markets"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "ofertas": [],
+  "actualizaciones": [
+    {
+      "slug": "spiko-smart-cash-dolar",
+      "oferta": {
+        "slug": "spiko-smart-cash-dolar",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Dollar (Smart Cash): fondo en dólares ligado al tipo a un día de EE. UU.",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Clase en dólares del fondo UCITS Smart Cash de Spiko, que busca el tipo a un día del dólar más un margen mediante permutas (swaps) con bancos; no es un fondo monetario ni un depósito. Su valor cambia cada día, puedes perder parte de lo invertido y, si cuentas en euros, también depende del tipo de cambio.",
+        "url": "https://www.spiko.io/es/spiko-dollar",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Dollar (Smart Cash): fondo en dólares ligado al tipo a un día de EE. UU.",
+        "verificadaEl": "2026-12-12",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": true,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "4,37 %",
+          "literal": "Tipo que publica Spiko, ya descontadas sus comisiones, con el valor liquidativo del 11/12/2026 (1,031528 $; consultado el 12/12/2026); la web lo presenta como el tipo que paga cada día el banco con el que el fondo tiene el swap. Variable: sigue al SOFR (el tipo a un día del dólar, según el KID y el folleto); está en dólares y no es un tipo fijo y puede bajar."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 USD"
+          },
+          {
+            "etiqueta": "Qué es",
+            "valor": "Clase en dólares de un fondo de inversión europeo (UCITS) que compra acciones, bonos y otros títulos y cambia lo que rinden con bancos por SOFR más un margen; no es un fondo monetario"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (Francia): compartimento n.º SCV20260075, según el certificado de la AMF del 23/02/2026, vivo en la base pública de la AMF (GECO) el 12/12/2026 · Spiko SICAV inscrita en la CNMV (n.º 2380); la CNMV no muestra qué fondos ni qué clases de la SICAV están dados de alta en España"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Twenty First Capital (gestión de las inversiones delegada en Amundi)"
+          },
+          {
+            "etiqueta": "Comisiones",
+            "valor": "0,25 % anual de gestión y hasta 0,10 % de gastos de funcionamiento; 0 % de entrada y de salida"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario; puede limitarse si un día las salidas netas llegan al 25 % del fondo. Orden antes de las 15:00 (hora de París) y pago al día hábil siguiente"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, sin contar el riesgo de contraparte ni el de cambio (el KID los deja fuera); plazo recomendado: 3 meses"
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · neta y variable · 11/12/2026",
+            "valor": "4,37 %"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Spiko dice que se puede contratar desde España, pero no hemos podido confirmar en ningún registro público de la CNMV ni de la AMF (Francia) que esta clase en dólares esté dada de alta para venderse aquí: Spiko explica que cada clase necesita su propio registro y la CNMV solo muestra la sociedad Spiko SICAV, no sus fondos ni sus clases. Por eso, como en la clase en euros, RWAdar da España por disponible según Spiko, con este aviso.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "No es una cuenta ni un depósito. El KID dice que no hay una rentabilidad mínima y que puedes perder parte o toda la inversión: el rendimiento depende de SOFR, que cambia cada día.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Riesgo de cambio: el fondo está en dólares. Si cuentas en euros, una bajada del dólar puede hacerte perder aunque el fondo suba. El KID avisa de este riesgo y no lo cuenta en su nota de riesgo 1 de 7.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "No es un fondo monetario: compra acciones, bonos y otros títulos y cede lo que rinden a uno o varios bancos, que a cambio le pagan SOFR más un margen. Si un banco falla, el fondo podría quedar expuesto a esos títulos, que pueden bajar, y las garantías podrían no cubrir la pérdida. El riesgo 1 de 7 del KID no tiene en cuenta este riesgo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Si un mismo día los inversores piden sacar, entre todos y descontado lo que entra, el 25 % del fondo o más, la gestora puede pagar solo una parte y pasar el resto al siguiente día hábil (como mucho 20 días en 3 meses), aunque la página de Spiko diga «Sin permanencia» y «100 % disponible en D+1».",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "La web de Spiko presenta a Amundi Asset Management como «Sociedad gestora», pero la gestora es Twenty First Capital, según el KID y el certificado de la AMF; el folleto dice que delega en Amundi la gestión de las inversiones. Las reclamaciones se dirigen a Twenty First Capital.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Spiko da tres referencias distintas para esta clase: el KID y el folleto dicen SOFR + 0,50 %; su página de datos, «SOFR capitalizado + 0,25 %»; y su API pública, «EFFR capitalizado + 0,50 %». Tomamos la del KID.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.spiko.io/es/spiko-dollar",
+          "https://data.spiko.io/safo-usd/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+          "https://geco.amf-france.org/back-office/document/download/438274",
+          "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c124199",
+          "https://public-api.spiko.io/v0/share-classes"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-12",
+        "descripcion": "Clase en dólares del fondo UCITS Smart Cash de Spiko. Qué se adquiere: acciones de la clase USD (FR0014015LE1) del compartimento Spiko Amundi Overnight Swap Fund, de Spiko SICAV (Francia), autorizado por la AMF con el n.º SCV20260075, según el certificado de la AMF del 23/02/2026. El fondo compra acciones, bonos y otros títulos y cede lo que rinden a uno o varios bancos, que a cambio le pagan el SOFR (el tipo a un día del dólar, según el KID y el folleto) más un margen; el rendimiento es variable y, si un banco falla, el fondo puede quedar expuesto a esos títulos. Está en dólares: para quien cuenta en euros, el resultado depende también del tipo de cambio. Spiko marca España como disponible, pero ni la CNMV ni la AMF publican que esta clase esté dada de alta para venderse en España.",
+        "fuentes": [
+          "https://www.spiko.io/es/spiko-dollar",
+          "https://data.spiko.io/safo-usd/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+          "https://geco.amf-france.org/back-office/document/download/438274",
+          "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c124199",
+          "https://public-api.spiko.io/v0/share-classes",
+          "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions/",
+          "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&vista=17&lang=es"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance (ESI del EEE en libre prestación, CNMV n.º 5325, para recibir y transmitir órdenes sobre IIC)"
+          },
+          {
+            "etiqueta": "Fondo",
+            "valor": "Spiko Amundi Overnight Swap Fund, compartimento de Spiko SICAV (Francia); clase USD, ISIN FR0014015LE1"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Twenty First Capital (productor según el KID); gestión financiera delegada en Amundi Asset Management"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones en dólares de un fondo UCITS que compra acciones, bonos y otros títulos y cambia lo que rinden con bancos por SOFR más un margen"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1 USD",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Tabla de clases del folleto de la SICAV en la base GECO de la AMF (en vigor desde el 01/09/2026): acción USD, FR0014015LE1, suscripción inicial mínima 1 USD, para todo tipo de suscriptores; la página de datos de Spiko dice lo mismo el 12/12/2026."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Disponible para particulares residentes en España según Spiko, tras el alta y la verificación de identidad (KYC)",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+            "alcance": "Comprobado en la fuente el 12/12/2026. Tabla de disponibilidad de Spiko (26/11/2026): España marcada en la columna Smart Cash, que según Spiko cubre las cuatro clases, también Spiko Dollar. La misma página dice que cada clase creada después del primer registro necesita el suyo. La CNMV solo muestra la sociedad Spiko SICAV (n.º 2380, 30/01/2026), sin compartimentos ni clases, y la ficha de la AMF no dice en qué países se vende. RWAdar la da por disponible según Spiko, igual que la clase en euros, que se apoya en la misma tabla."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF y KID en español: orden antes de las 15:00 (hora de París), pago al día hábil siguiente (si ese día está cerrado el mercado de la divisa, al siguiente) y límite si las salidas netas de un día llegan al 25 % del fondo, como mucho 20 valores liquidativos en 3 meses."
+          },
+          {
+            "etiqueta": "Rendimiento neto publicado",
+            "valor": "4,37 %",
+            "fechaDato": "2026-12-11",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://data.spiko.io/safo-usd/",
+            "alcance": "Tipo neto de comisiones que publica Spiko (API pública y página de datos) con el valor liquidativo del 11/12/2026, 1,031528 $ (consultado el 12/12/2026); la web lo presenta como el tipo que paga cada día el banco con el que el fondo tiene el swap. Variable: sigue al SOFR (el tipo a un día del dólar, según el KID y el folleto)."
+          },
+          {
+            "etiqueta": "Comisión de gestión",
+            "valor": "0,25 % anual; gastos de funcionamiento de hasta el 0,10 %; sin comisión de entrada ni de salida",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF (tabla de gastos del compartimento: 0,25 % para las acciones USD) y página de datos de Spiko (0,25 %)."
+          },
+          {
+            "etiqueta": "Riesgo (KID)",
+            "valor": "1 de 7, sin contar el riesgo de contraparte ni el de cambio; se puede perder capital y no hay rentabilidad mínima; en los escenarios del KID, 10.000 $ quedan entre 9.980 $ y 10.130 $ a 3 meses (moderado: 10.040 $); plazo recomendado de 3 meses",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+            "alcance": "KID en español de la clase USD (FR0014015LE1) del 01/09/2026."
+          },
+          {
+            "etiqueta": "Ajuste del valor liquidativo",
+            "valor": "Si un día entran o salen muchas órdenes, la gestora puede ajustar el valor liquidativo hasta un 0,50 % (swing pricing)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF."
+          },
+          {
+            "etiqueta": "Aprobación del compartimento",
+            "valor": "N.º SCV20260075, en la lista de compartimentos del certificado de la AMF del 23/02/2026",
+            "fechaDato": "2026-02-23",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+            "alcance": "Certificado de la AMF que aloja Spiko: incluye SPIKO AMUNDI OVERNIGHT SWAP FUND (SCV20260075) entre los compartimentos de Spiko SICAV. La base pública de la AMF (GECO) lo muestra el 12/12/2026 vivo, autorizado el 17/02/2026 y para todo tipo de suscriptores; no dice en qué países se vende."
+          },
+          {
+            "etiqueta": "Registro de la SICAV en España",
+            "valor": "Spiko SICAV · CNMV n.º 2380 (30/01/2026)",
+            "fechaDato": "2026-01-30",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+            "alcance": "Registro de la CNMV consultado el 12/12/2026; no lista compartimentos ni clases. La búsqueda por ISIN en la web de la CNMV no dio resultado (error 400)."
+          },
+          {
+            "etiqueta": "Web frente al KID",
+            "valor": "La web dice «Tipo neto de comisiones abonado diariamente por la contraparte bancaria (BNP Paribas)»; el KID dice «Podría perder la totalidad o parte de su inversión»",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://www.spiko.io/es/spiko-dollar",
+            "alcance": "Web en español de Spiko Dollar consultada el 12/12/2026 y KID del 01/09/2026."
+          },
+          {
+            "etiqueta": "Índice de referencia",
+            "valor": "SOFR + 0,50 % según el KID y el folleto; «Capitalized SOFR + 0.25%» en la página de datos; «EFFR capitalizado + 0,50 %» en la API pública",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+            "alcance": "Tres textos de Spiko que no coinciden; RWAdar toma el del KID y el folleto."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE",
+            "GB"
+          ],
+          "excluidos": [
+            "US",
+            "CH",
+            "HK",
+            "SG",
+            "AE",
+            "JP",
+            "BR",
+            "MX",
+            "CA",
+            "AU"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+              "titulo": "Spiko · Fund Availability (docs.spiko.io)",
+              "literal": "The table below lists, for each country, the funds that can be distributed there. The Smart Cash column covers all four share classes: Spiko Euro, Spiko Dollar, Spiko Pound and Spiko Franc. … Outside the EEA, they can be distributed only where they are recognized under the local regime: in the United Kingdom, Smart Cash is recognized by the Financial Conduct Authority (FCA) under the Overseas Funds Regime (OFR).",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+              "titulo": "Spiko · Fund Availability · tabla por país y registro por clase",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌ … 🇧🇬 Bulgaria ✅ ✅ ✅ ❌ … 🇬🇧 United Kingdom ✅ ❌ ❌ ❌ … When a fund is first registered in a country, all its existing share classes are covered. A share class created later needs its own registration before it can be distributed there, so availability can differ between share classes of the same fund.",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions/",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones: … North America: United States … Europe: Belarus, Monaco, Russia, Ukraine",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+              "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380",
+              "literal": "SPIKO SICAV · Nº Registro oficial · Fecha registro oficial · 2380 · 30/01/2026 · SICAV · FRANCIA · IIC Comunitaria · (no lista compartimentos ni clases)",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+              "titulo": "KID en español de la clase USD (FR0014015LE1)",
+              "literal": "El Producto no se comercializa entre inversores estadounidenses que entren en la definición de « U.S. Persons » tal como se resume en el folleto del Producto.",
+              "consultadaEl": "2026-12-12"
+            }
+          ],
+          "nota": "Spiko publica una tabla de los países donde puede venderse cada fondo: la columna Smart Cash, que según Spiko cubre también esta clase en dólares, está marcada en los 29 países del Espacio Económico Europeo de la tabla y en el Reino Unido; no se vende a personas de EE. UU. y fuera de esa lista no puede distribuirse. España, según Spiko, como en la clase en euros: la marca en esa columna; la misma página dice que cada clase necesita su propio registro y la CNMV no muestra qué fondos ni qué clases de Spiko SICAV están dados de alta aquí.",
+          "notaEn": "Spiko publishes a per-country table: the Smart Cash column, which Spiko says also covers this US dollar share class, is ticked in the 29 EEA countries listed and in the United Kingdom; it is not sold to US persons, and outside that list it cannot be distributed. Spain, according to Spiko, as for the euro share class: it is ticked in that column; the same page says each share class needs its own registration, and the CNMV does not show which Spiko SICAV funds or share classes are registered there.",
+          "verificadaEl": "2026-12-12"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-12",
+        "anadidaEl": "2026-12-09",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Hay KID en español de esta clase en dólares, pero ningún registro público de la CNMV ni de la AMF muestra que esté dada de alta en España.",
+          "fuente": {
+            "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
+            "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "minimoCorto": "1 USD",
+        "salidaCorta": "Reembolso diario, con límites",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          }
+        ]
+      },
+      "nota": "Tipo neto sin cambios (4,37 %), con el valor liquidativo del 10/12 (1,031163 $) → 11/12/2026 (1,031528 $), API pública de Spiko."
+    },
+    {
+      "slug": "spiko-smart-cash-libra",
+      "oferta": {
+        "slug": "spiko-smart-cash-libra",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Pound (Smart Cash): fondo en libras ligado al SONIA",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Clase en libras del fondo UCITS Smart Cash de Spiko, que busca el SONIA más un margen mediante permutas (swaps) con bancos; no es un fondo monetario ni un depósito. Su valor cambia cada día, puedes perder parte de lo invertido y, si cuentas en euros, también depende del tipo de cambio.",
+        "url": "https://www.spiko.io/es/spiko-pound",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Pound (Smart Cash): fondo en libras ligado al SONIA",
+        "verificadaEl": "2026-12-12",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": true,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "4,44 %",
+          "literal": "Tipo que publica Spiko, ya descontadas sus comisiones, con el valor liquidativo del 11/12/2026 (1,03152 £; consultado el 12/12/2026); la web lo presenta como el tipo que paga cada día el banco con el que el fondo tiene el swap. Variable: sigue al SONIA (el tipo a un día de la libra); está en libras y no es un tipo fijo y puede bajar."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "GBP",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 GBP"
+          },
+          {
+            "etiqueta": "Qué es",
+            "valor": "Clase en libras de un fondo de inversión europeo (UCITS) que compra acciones, bonos y otros títulos y cambia lo que rinden con bancos por SONIA más un margen; no es un fondo monetario"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (Francia): compartimento n.º SCV20260075, según el certificado de la AMF del 23/02/2026, vivo en la base pública de la AMF (GECO) el 12/12/2026 · Spiko SICAV inscrita en la CNMV (n.º 2380); la CNMV no muestra qué fondos ni qué clases de la SICAV están dados de alta en España"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Twenty First Capital (gestión de las inversiones delegada en Amundi)"
+          },
+          {
+            "etiqueta": "Comisiones",
+            "valor": "0,25 % anual de gestión y hasta 0,10 % de gastos de funcionamiento; 0 % de entrada y de salida"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario; puede limitarse si un día las salidas netas llegan al 25 % del fondo. Orden antes de las 15:00 (hora de París) y pago al día hábil siguiente"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, sin contar el riesgo de contraparte ni el de cambio (el KID los deja fuera); plazo recomendado: 3 meses"
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · neta y variable · 11/12/2026",
+            "valor": "4,44 %"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Spiko dice que se puede contratar desde España, pero no hemos podido confirmar en ningún registro público de la CNMV ni de la AMF (Francia) que esta clase en libras esté dada de alta para venderse aquí: Spiko explica que cada clase necesita su propio registro y la CNMV solo muestra la sociedad Spiko SICAV, no sus fondos ni sus clases. Por eso, como en la clase en euros, RWAdar da España por disponible según Spiko, con este aviso.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "No es una cuenta ni un depósito. El KID dice que no hay una rentabilidad mínima y que puedes perder parte o toda la inversión: el rendimiento depende de SONIA, que cambia cada día.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Riesgo de cambio: el fondo está en libras. Si cuentas en euros, una bajada de la libra puede hacerte perder aunque el fondo suba. El KID avisa de este riesgo y no lo cuenta en su nota de riesgo 1 de 7.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "No es un fondo monetario: compra acciones, bonos y otros títulos y cede lo que rinden a uno o varios bancos, que a cambio le pagan SONIA más un margen. Si un banco falla, el fondo podría quedar expuesto a esos títulos, que pueden bajar, y las garantías podrían no cubrir la pérdida. El riesgo 1 de 7 del KID no tiene en cuenta este riesgo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Si un mismo día los inversores piden sacar, entre todos y descontado lo que entra, el 25 % del fondo o más, la gestora puede pagar solo una parte y pasar el resto al siguiente día hábil (como mucho 20 días en 3 meses), aunque la página de Spiko diga «Sin permanencia» y «100 % disponible en D+1».",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "La web de Spiko presenta a Amundi Asset Management como «Sociedad gestora», pero la gestora es Twenty First Capital, según el KID y el certificado de la AMF; el folleto dice que delega en Amundi la gestión de las inversiones. Las reclamaciones se dirigen a Twenty First Capital.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.spiko.io/es/spiko-pound",
+          "https://data.spiko.io/safo-gbp/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_gbpSAFO_ES.pdf",
+          "https://geco.amf-france.org/back-office/document/download/438274",
+          "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c124199",
+          "https://public-api.spiko.io/v0/share-classes"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-12",
+        "descripcion": "Clase en libras del fondo UCITS Smart Cash de Spiko. Qué se adquiere: acciones de la clase GBP (FR0014015LF8) del compartimento Spiko Amundi Overnight Swap Fund, de Spiko SICAV (Francia), autorizado por la AMF con el n.º SCV20260075, según el certificado de la AMF del 23/02/2026. El fondo compra acciones, bonos y otros títulos y cede lo que rinden a uno o varios bancos, que a cambio le pagan el SONIA (el tipo a un día de la libra) más un margen; el rendimiento es variable y, si un banco falla, el fondo puede quedar expuesto a esos títulos. Está en libras: para quien cuenta en euros, el resultado depende también del tipo de cambio. Spiko marca España como disponible, pero ni la CNMV ni la AMF publican que esta clase esté dada de alta para venderse en España.",
+        "fuentes": [
+          "https://www.spiko.io/es/spiko-pound",
+          "https://data.spiko.io/safo-gbp/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_gbpSAFO_ES.pdf",
+          "https://geco.amf-france.org/back-office/document/download/438274",
+          "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c124199",
+          "https://public-api.spiko.io/v0/share-classes",
+          "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions/",
+          "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&vista=17&lang=es"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance (ESI del EEE en libre prestación, CNMV n.º 5325, para recibir y transmitir órdenes sobre IIC)"
+          },
+          {
+            "etiqueta": "Fondo",
+            "valor": "Spiko Amundi Overnight Swap Fund, compartimento de Spiko SICAV (Francia); clase GBP, ISIN FR0014015LF8"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Twenty First Capital (productor según el KID); gestión financiera delegada en Amundi Asset Management"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones en libras de un fondo UCITS que compra acciones, bonos y otros títulos y cambia lo que rinden con bancos por SONIA más un margen"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "GBP"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1 GBP",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Tabla de clases del folleto de la SICAV en la base GECO de la AMF (en vigor desde el 01/09/2026): acción GBP, FR0014015LF8, suscripción inicial mínima 1 GBP, para todo tipo de suscriptores; la página de datos de Spiko dice lo mismo el 12/12/2026."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Disponible para particulares residentes en España según Spiko, tras el alta y la verificación de identidad (KYC)",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+            "alcance": "Comprobado en la fuente el 12/12/2026. Tabla de disponibilidad de Spiko (26/11/2026): España marcada en la columna Smart Cash, que según Spiko cubre las cuatro clases, también Spiko Pound. La misma página dice que cada clase creada después del primer registro necesita el suyo. La CNMV solo muestra la sociedad Spiko SICAV (n.º 2380, 30/01/2026), sin compartimentos ni clases, y la ficha de la AMF no dice en qué países se vende. RWAdar la da por disponible según Spiko, igual que la clase en euros, que se apoya en la misma tabla."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF y KID en español: orden antes de las 15:00 (hora de París), pago al día hábil siguiente (si ese día está cerrado el mercado de la divisa, al siguiente) y límite si las salidas netas de un día llegan al 25 % del fondo, como mucho 20 valores liquidativos en 3 meses."
+          },
+          {
+            "etiqueta": "Rendimiento neto publicado",
+            "valor": "4,44 %",
+            "fechaDato": "2026-12-11",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://data.spiko.io/safo-gbp/",
+            "alcance": "Tipo neto de comisiones que publica Spiko (API pública y página de datos) con el valor liquidativo del 11/12/2026, 1,03152 £ (consultado el 12/12/2026); la web lo presenta como el tipo que paga cada día el banco con el que el fondo tiene el swap. Variable: sigue al SONIA (el tipo a un día de la libra)."
+          },
+          {
+            "etiqueta": "Comisión de gestión",
+            "valor": "0,25 % anual; gastos de funcionamiento de hasta el 0,10 %; sin comisión de entrada ni de salida",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF (tabla de gastos del compartimento: 0,25 % para las acciones GBP) y página de datos de Spiko (0,25 %)."
+          },
+          {
+            "etiqueta": "Riesgo (KID)",
+            "valor": "1 de 7, sin contar el riesgo de contraparte ni el de cambio; se puede perder capital y no hay rentabilidad mínima; en los escenarios del KID, 10.000 £ quedan entre 9.980 £ y 10.130 £ a 3 meses (moderado: 10.020 £); plazo recomendado de 3 meses",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_gbpSAFO_ES.pdf",
+            "alcance": "KID en español de la clase GBP (FR0014015LF8) del 01/09/2026."
+          },
+          {
+            "etiqueta": "Ajuste del valor liquidativo",
+            "valor": "Si un día entran o salen muchas órdenes, la gestora puede ajustar el valor liquidativo hasta un 0,50 % (swing pricing)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF."
+          },
+          {
+            "etiqueta": "Aprobación del compartimento",
+            "valor": "N.º SCV20260075, en la lista de compartimentos del certificado de la AMF del 23/02/2026",
+            "fechaDato": "2026-02-23",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+            "alcance": "Certificado de la AMF que aloja Spiko: incluye SPIKO AMUNDI OVERNIGHT SWAP FUND (SCV20260075) entre los compartimentos de Spiko SICAV. La base pública de la AMF (GECO) lo muestra el 12/12/2026 vivo, autorizado el 17/02/2026 y para todo tipo de suscriptores; no dice en qué países se vende."
+          },
+          {
+            "etiqueta": "Registro de la SICAV en España",
+            "valor": "Spiko SICAV · CNMV n.º 2380 (30/01/2026)",
+            "fechaDato": "2026-01-30",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+            "alcance": "Registro de la CNMV consultado el 12/12/2026; no lista compartimentos ni clases. La búsqueda por ISIN en la web de la CNMV no dio resultado (error 400)."
+          },
+          {
+            "etiqueta": "Web frente al KID",
+            "valor": "La web dice «Tipo neto de comisiones abonado diariamente por la contraparte bancaria (BNP Paribas)»; el KID dice «Podría perder la totalidad o parte de su inversión»",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://www.spiko.io/es/spiko-pound",
+            "alcance": "Web en español de Spiko Pound consultada el 12/12/2026 y KID del 01/09/2026."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE",
+            "GB"
+          ],
+          "excluidos": [
+            "US",
+            "CH",
+            "HK",
+            "SG",
+            "AE",
+            "JP",
+            "BR",
+            "MX",
+            "CA",
+            "AU"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+              "titulo": "Spiko · Fund Availability (docs.spiko.io)",
+              "literal": "The table below lists, for each country, the funds that can be distributed there. The Smart Cash column covers all four share classes: Spiko Euro, Spiko Dollar, Spiko Pound and Spiko Franc. … Outside the EEA, they can be distributed only where they are recognized under the local regime: in the United Kingdom, Smart Cash is recognized by the Financial Conduct Authority (FCA) under the Overseas Funds Regime (OFR).",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+              "titulo": "Spiko · Fund Availability · tabla por país y registro por clase",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌ … 🇧🇬 Bulgaria ✅ ✅ ✅ ❌ … 🇬🇧 United Kingdom ✅ ❌ ❌ ❌ … When a fund is first registered in a country, all its existing share classes are covered. A share class created later needs its own registration before it can be distributed there, so availability can differ between share classes of the same fund.",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions/",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones: … North America: United States … Europe: Belarus, Monaco, Russia, Ukraine",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+              "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380",
+              "literal": "SPIKO SICAV · Nº Registro oficial · Fecha registro oficial · 2380 · 30/01/2026 · SICAV · FRANCIA · IIC Comunitaria · (no lista compartimentos ni clases)",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_gbpSAFO_ES.pdf",
+              "titulo": "KID en español de la clase GBP (FR0014015LF8)",
+              "literal": "El Producto no se comercializa entre inversores estadounidenses que entren en la definición de « U.S. Persons » tal como se resume en el folleto del Producto.",
+              "consultadaEl": "2026-12-12"
+            }
+          ],
+          "nota": "Spiko publica una tabla de los países donde puede venderse cada fondo: la columna Smart Cash, que según Spiko cubre también esta clase en libras, está marcada en los 29 países del Espacio Económico Europeo de la tabla y en el Reino Unido; no se vende a personas de EE. UU. y fuera de esa lista no puede distribuirse. España, según Spiko, como en la clase en euros: la marca en esa columna; la misma página dice que cada clase necesita su propio registro y la CNMV no muestra qué fondos ni qué clases de Spiko SICAV están dados de alta aquí.",
+          "notaEn": "Spiko publishes a per-country table: the Smart Cash column, which Spiko says also covers this pound sterling share class, is ticked in the 29 EEA countries listed and in the United Kingdom; it is not sold to US persons, and outside that list it cannot be distributed. Spain, according to Spiko, as for the euro share class: it is ticked in that column; the same page says each share class needs its own registration, and the CNMV does not show which Spiko SICAV funds or share classes are registered there.",
+          "verificadaEl": "2026-12-12"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-12",
+        "anadidaEl": "2026-12-09",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Hay KID en español de esta clase en libras, pero ningún registro público de la CNMV ni de la AMF muestra que esté dada de alta en España.",
+          "fuente": {
+            "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
+            "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "minimoCorto": "1 GBP",
+        "salidaCorta": "Reembolso diario, con límites",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          }
+        ]
+      },
+      "nota": "Tipo neto sin cambios (4,44 %), con el valor liquidativo del 10/12 (1,031151 £) → 11/12/2026 (1,03152 £), API pública de Spiko."
+    },
+    {
+      "slug": "spiko-smart-cash-franco-suizo",
+      "oferta": {
+        "slug": "spiko-smart-cash-franco-suizo",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Swiss Franc (Smart Cash): fondo en francos suizos ligado al SARON",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Clase en francos suizos del fondo UCITS Smart Cash de Spiko, que busca el SARON más un margen mediante permutas (swaps) con bancos; no es un fondo monetario ni un depósito. Su valor cambia cada día, puedes perder parte de lo invertido y, si cuentas en euros, también depende del tipo de cambio.",
+        "url": "https://www.spiko.io/es/spiko-swiss-franc",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Swiss Franc (Smart Cash): fondo en francos suizos ligado al SARON",
+        "verificadaEl": "2026-12-12",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": true,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "0,24 %",
+          "literal": "Tipo que publica Spiko, ya descontadas sus comisiones, con el valor liquidativo del 11/12/2026 (1,000515 CHF; consultado el 12/12/2026); la web lo presenta como el tipo que paga cada día el banco con el que el fondo tiene el swap. Variable: sigue al SARON (el tipo a un día del franco suizo); está en francos suizos y no es un tipo fijo y puede bajar."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "CHF",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 CHF"
+          },
+          {
+            "etiqueta": "Qué es",
+            "valor": "Clase en francos suizos de un fondo de inversión europeo (UCITS) que compra acciones, bonos y otros títulos y cambia lo que rinden con bancos por SARON más un margen; no es un fondo monetario"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (Francia): compartimento n.º SCV20260075, según el certificado de la AMF del 23/02/2026, vivo en la base pública de la AMF (GECO) el 12/12/2026 · Spiko SICAV inscrita en la CNMV (n.º 2380); la CNMV no muestra qué fondos ni qué clases de la SICAV están dados de alta en España"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Twenty First Capital (gestión de las inversiones delegada en Amundi)"
+          },
+          {
+            "etiqueta": "Comisiones",
+            "valor": "0,15 % anual de gestión según Spiko (el folleto permite hasta 0,25 %) y hasta 0,10 % de gastos de funcionamiento; 0 % de entrada y de salida"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario; puede limitarse si un día las salidas netas llegan al 25 % del fondo. Orden antes de las 15:00 (hora de París) y pago al día hábil siguiente"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, sin contar el riesgo de contraparte ni el de cambio (el KID los deja fuera); plazo recomendado: 3 meses"
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · neta y variable · 11/12/2026",
+            "valor": "0,24 %"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Spiko dice que se puede contratar desde España, pero no hemos podido confirmar en ningún registro público de la CNMV ni de la AMF (Francia) que esta clase en francos suizos esté dada de alta para venderse aquí: Spiko explica que cada clase necesita su propio registro y la CNMV solo muestra la sociedad Spiko SICAV, no sus fondos ni sus clases. Por eso, como en la clase en euros, RWAdar da España por disponible según Spiko, con este aviso.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "No es una cuenta ni un depósito. El KID dice que no hay una rentabilidad mínima y que puedes perder parte o toda la inversión: el rendimiento depende de SARON, que cambia cada día.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Riesgo de cambio: el fondo está en francos suizos. Si cuentas en euros, una bajada del franco suizo puede hacerte perder aunque el fondo suba. El KID avisa de este riesgo y no lo cuenta en su nota de riesgo 1 de 7.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "No es un fondo monetario: compra acciones, bonos y otros títulos y cede lo que rinden a uno o varios bancos, que a cambio le pagan SARON más un margen. Si un banco falla, el fondo podría quedar expuesto a esos títulos, que pueden bajar, y las garantías podrían no cubrir la pérdida. El riesgo 1 de 7 del KID no tiene en cuenta este riesgo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Si un mismo día los inversores piden sacar, entre todos y descontado lo que entra, el 25 % del fondo o más, la gestora puede pagar solo una parte y pasar el resto al siguiente día hábil (como mucho 20 días en 3 meses), aunque la página de Spiko diga «Sin permanencia» y «100 % disponible en D+1».",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "La web de Spiko presenta a Amundi Asset Management como «Sociedad gestora», pero la gestora es Twenty First Capital, según el KID y el certificado de la AMF; el folleto dice que delega en Amundi la gestión de las inversiones. Las reclamaciones se dirigen a Twenty First Capital.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "El rendimiento que publica Spiko es muy bajo (0,24 %) porque sigue al SARON, el tipo a un día del franco suizo. En los escenarios del KID, 10.000 CHF quedan a 3 meses entre 9.980 y 10.040 CHF, y en tres de los cuatro escenarios se recupera menos de lo invertido.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Suiza no está en la tabla de países de Spiko: esta clase en francos suizos no puede venderse allí, según esa tabla.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.spiko.io/es/spiko-swiss-franc",
+          "https://data.spiko.io/safo-chf/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_chfSAFO_ES.pdf",
+          "https://geco.amf-france.org/back-office/document/download/438274",
+          "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c124199",
+          "https://public-api.spiko.io/v0/share-classes"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-12",
+        "descripcion": "Clase en francos suizos del fondo UCITS Smart Cash de Spiko. Qué se adquiere: acciones de la clase CHF (FR0014015LG6) del compartimento Spiko Amundi Overnight Swap Fund, de Spiko SICAV (Francia), autorizado por la AMF con el n.º SCV20260075, según el certificado de la AMF del 23/02/2026. El fondo compra acciones, bonos y otros títulos y cede lo que rinden a uno o varios bancos, que a cambio le pagan el SARON (el tipo a un día del franco suizo) más un margen; el rendimiento es variable y, si un banco falla, el fondo puede quedar expuesto a esos títulos. Está en francos suizos: para quien cuenta en euros, el resultado depende también del tipo de cambio. Spiko marca España como disponible, pero ni la CNMV ni la AMF publican que esta clase esté dada de alta para venderse en España.",
+        "fuentes": [
+          "https://www.spiko.io/es/spiko-swiss-franc",
+          "https://data.spiko.io/safo-chf/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_chfSAFO_ES.pdf",
+          "https://geco.amf-france.org/back-office/document/download/438274",
+          "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c124199",
+          "https://public-api.spiko.io/v0/share-classes",
+          "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions/",
+          "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&vista=17&lang=es"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance (ESI del EEE en libre prestación, CNMV n.º 5325, para recibir y transmitir órdenes sobre IIC)"
+          },
+          {
+            "etiqueta": "Fondo",
+            "valor": "Spiko Amundi Overnight Swap Fund, compartimento de Spiko SICAV (Francia); clase CHF, ISIN FR0014015LG6"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Twenty First Capital (productor según el KID); gestión financiera delegada en Amundi Asset Management"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones en francos suizos de un fondo UCITS que compra acciones, bonos y otros títulos y cambia lo que rinden con bancos por SARON más un margen"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "CHF"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1 CHF",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Tabla de clases del folleto de la SICAV en la base GECO de la AMF (en vigor desde el 01/09/2026): acción CHF, FR0014015LG6, suscripción inicial mínima 1 CHF, para todo tipo de suscriptores; la página de datos de Spiko dice lo mismo el 12/12/2026."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Disponible para particulares residentes en España según Spiko, tras el alta y la verificación de identidad (KYC)",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+            "alcance": "Comprobado en la fuente el 12/12/2026. Tabla de disponibilidad de Spiko (26/11/2026): España marcada en la columna Smart Cash, que según Spiko cubre las cuatro clases, también Spiko Franc. La misma página dice que cada clase creada después del primer registro necesita el suyo. La CNMV solo muestra la sociedad Spiko SICAV (n.º 2380, 30/01/2026), sin compartimentos ni clases, y la ficha de la AMF no dice en qué países se vende. RWAdar la da por disponible según Spiko, igual que la clase en euros, que se apoya en la misma tabla."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF y KID en español: orden antes de las 15:00 (hora de París), pago al día hábil siguiente (si ese día está cerrado el mercado de la divisa, al siguiente) y límite si las salidas netas de un día llegan al 25 % del fondo, como mucho 20 valores liquidativos en 3 meses."
+          },
+          {
+            "etiqueta": "Rendimiento neto publicado",
+            "valor": "0,24 %",
+            "fechaDato": "2026-12-11",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://data.spiko.io/safo-chf/",
+            "alcance": "Tipo neto de comisiones que publica Spiko (API pública y página de datos) con el valor liquidativo del 11/12/2026, 1,000515 CHF (consultado el 12/12/2026); la web lo presenta como el tipo que paga cada día el banco con el que el fondo tiene el swap. Variable: sigue al SARON (el tipo a un día del franco suizo)."
+          },
+          {
+            "etiqueta": "Comisión de gestión",
+            "valor": "0,15 % anual según Spiko (el folleto fija un máximo del 0,25 %); gastos de funcionamiento de hasta el 0,10 %; sin comisión de entrada ni de salida",
+            "fechaDato": "2026-12-12",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://data.spiko.io/safo-chf/",
+            "alcance": "Página de datos y web de Spiko (0,15 %) y folleto de la SICAV en la base GECO de la AMF (0,25 % para las acciones CHF y hasta 0,10 % de gastos de funcionamiento); el KID estima 4 CHF de gastos por 10.000 CHF en 3 meses."
+          },
+          {
+            "etiqueta": "Riesgo (KID)",
+            "valor": "1 de 7, sin contar el riesgo de contraparte ni el de cambio; se puede perder capital y no hay rentabilidad mínima; en los escenarios del KID, 10.000 CHF quedan entre 9.980 CHF y 10.040 CHF a 3 meses (moderado: 9.980 CHF); plazo recomendado de 3 meses",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_chfSAFO_ES.pdf",
+            "alcance": "KID en español de la clase CHF (FR0014015LG6) del 01/09/2026."
+          },
+          {
+            "etiqueta": "Ajuste del valor liquidativo",
+            "valor": "Si un día entran o salen muchas órdenes, la gestora puede ajustar el valor liquidativo hasta un 0,50 % (swing pricing)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF."
+          },
+          {
+            "etiqueta": "Aprobación del compartimento",
+            "valor": "N.º SCV20260075, en la lista de compartimentos del certificado de la AMF del 23/02/2026",
+            "fechaDato": "2026-02-23",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+            "alcance": "Certificado de la AMF que aloja Spiko: incluye SPIKO AMUNDI OVERNIGHT SWAP FUND (SCV20260075) entre los compartimentos de Spiko SICAV. La base pública de la AMF (GECO) lo muestra el 12/12/2026 vivo, autorizado el 17/02/2026 y para todo tipo de suscriptores; no dice en qué países se vende."
+          },
+          {
+            "etiqueta": "Registro de la SICAV en España",
+            "valor": "Spiko SICAV · CNMV n.º 2380 (30/01/2026)",
+            "fechaDato": "2026-01-30",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+            "alcance": "Registro de la CNMV consultado el 12/12/2026; no lista compartimentos ni clases. La búsqueda por ISIN en la web de la CNMV no dio resultado (error 400)."
+          },
+          {
+            "etiqueta": "Web frente al KID",
+            "valor": "La web dice «Tipo neto de comisiones abonado diariamente por la contraparte bancaria (BNP Paribas)»; el KID dice «Podría perder la totalidad o parte de su inversión»",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://www.spiko.io/es/spiko-swiss-franc",
+            "alcance": "Web en español de Spiko Swiss Franc consultada el 12/12/2026 y KID del 01/09/2026."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE",
+            "GB"
+          ],
+          "excluidos": [
+            "US",
+            "CH",
+            "HK",
+            "SG",
+            "AE",
+            "JP",
+            "BR",
+            "MX",
+            "CA",
+            "AU"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+              "titulo": "Spiko · Fund Availability (docs.spiko.io)",
+              "literal": "The table below lists, for each country, the funds that can be distributed there. The Smart Cash column covers all four share classes: Spiko Euro, Spiko Dollar, Spiko Pound and Spiko Franc. … Outside the EEA, they can be distributed only where they are recognized under the local regime: in the United Kingdom, Smart Cash is recognized by the Financial Conduct Authority (FCA) under the Overseas Funds Regime (OFR).",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+              "titulo": "Spiko · Fund Availability · tabla por país y registro por clase",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌ … 🇧🇬 Bulgaria ✅ ✅ ✅ ❌ … 🇬🇧 United Kingdom ✅ ❌ ❌ ❌ … When a fund is first registered in a country, all its existing share classes are covered. A share class created later needs its own registration before it can be distributed there, so availability can differ between share classes of the same fund.",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions/",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones: … North America: United States … Europe: Belarus, Monaco, Russia, Ukraine",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+              "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380",
+              "literal": "SPIKO SICAV · Nº Registro oficial · Fecha registro oficial · 2380 · 30/01/2026 · SICAV · FRANCIA · IIC Comunitaria · (no lista compartimentos ni clases)",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_chfSAFO_ES.pdf",
+              "titulo": "KID en español de la clase CHF (FR0014015LG6)",
+              "literal": "El Producto no se comercializa entre inversores estadounidenses que entren en la definición de « U.S. Persons » tal como se resume en el folleto del Producto.",
+              "consultadaEl": "2026-12-12"
+            }
+          ],
+          "nota": "Spiko publica una tabla de los países donde puede venderse cada fondo: la columna Smart Cash, que según Spiko cubre también esta clase en francos suizos, está marcada en los 29 países del Espacio Económico Europeo de la tabla y en el Reino Unido; no se vende a personas de EE. UU. y fuera de esa lista no puede distribuirse. España, según Spiko, como en la clase en euros: la marca en esa columna; la misma página dice que cada clase necesita su propio registro y la CNMV no muestra qué fondos ni qué clases de Spiko SICAV están dados de alta aquí. Suiza no figura en la tabla.",
+          "notaEn": "Spiko publishes a per-country table: the Smart Cash column, which Spiko says also covers this Swiss franc share class, is ticked in the 29 EEA countries listed and in the United Kingdom; it is not sold to US persons, and outside that list it cannot be distributed. Spain, according to Spiko, as for the euro share class: it is ticked in that column; the same page says each share class needs its own registration, and the CNMV does not show which Spiko SICAV funds or share classes are registered there. Switzerland is not in the table.",
+          "verificadaEl": "2026-12-12"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-12",
+        "anadidaEl": "2026-12-09",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Hay KID en español de esta clase en francos suizos, pero ningún registro público de la CNMV ni de la AMF muestra que esté dada de alta en España.",
+          "fuente": {
+            "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
+            "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "minimoCorto": "1 CHF",
+        "salidaCorta": "Reembolso diario, con límites",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          }
+        ]
+      },
+      "nota": "Tipo neto sin cambios (0,24 %), con el valor liquidativo del 10/12 (1,000496 CHF) → 11/12/2026 (1,000515 CHF), API pública de Spiko."
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-libra",
+      "oferta": {
+        "slug": "spiko-letras-del-tesoro-libra",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Letras del Tesoro Libra: el monetario en libras que solo se vende en Francia",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Fondo monetario UCITS en libras de Spiko que invierte solo en letras del Tesoro británico a menos de seis meses, con acciones registradas en blockchain. Desde 1 £. La tabla de países de Spiko solo lo marca en Francia: en España no se vende.",
+        "url": "https://data.spiko.io/uktbl/",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Letras del Tesoro Libra: el monetario en libras que solo se vende en Francia",
+        "verificadaEl": "2026-12-12",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": false,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "3,67 %",
+          "literal": "Rendimiento anualizado de los últimos 30 días que publica Spiko, con el valor liquidativo del 11/12/2026 (1,0389 £); consultado el 12/12/2026. En libras: para quien invierte en euros cuenta también el tipo de cambio. Variable y no garantizado."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "GBP",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 GBP"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "GBP (libra esterlina)"
+          },
+          {
+            "etiqueta": "Dónde se vende",
+            "valor": "Solo en Francia, según la tabla de países de Spiko (España, no)"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (fondo, Francia); Spiko SICAV inscrita en la CNMV (n.º 2380)"
+          },
+          {
+            "etiqueta": "Gastos corrientes (KID)",
+            "valor": "0,25 % anual"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles, corte 11:30 París"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, más riesgo de cambio, sin contar los riesgos del registro en blockchain"
+          },
+          {
+            "etiqueta": "Patrimonio",
+            "valor": "9.337.578 GBP (11/12/2026)"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Solo se vende en Francia: desde España no se puede contratar.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Riesgo de cambio: si inviertes en euros, una bajada de la libra puede producir pérdidas aunque el fondo suba.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Capital no garantizado; el reembolso puede limitarse si las solicitudes superan el 10 % del patrimonio.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "No se vende a personas de EE. UU.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          }
+        ],
+        "fuentesActuales": [
+          "https://data.spiko.io/uktbl/",
+          "https://docs.spiko.io/documentation/product_overview/tbills/spiko_MMFs/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+          "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-12",
+        "descripcion": "Fondo monetario UCITS en libras de Spiko (Spiko UK T-Bills Money Market Fund, UKTBL) que invierte solo en letras del Tesoro del Reino Unido a menos de seis meses y busca el SONIA; reinvierte los intereses. Qué se adquiere: acciones de capitalización de la clase GBP (FR0014012MN7) del compartimento de Spiko SICAV (Francia), inscritas a nombre del titular en blockchain. Desde 1 £, con reembolso diario en días hábiles. La tabla de países de Spiko (actualizada el 26/11/2026) solo lo marca en Francia; en el resto, también en España, no se distribuye.",
+        "fuentes": [
+          "https://data.spiko.io/uktbl/",
+          "https://docs.spiko.io/documentation/product_overview/tbills/spiko_MMFs/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+          "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance SAS (empresa de servicios de inversión autorizada en Francia; en la CNMV, ESI del EEE en libre prestación n.º 5325)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "SPIKO SICAV, compartimento SPIKO UK T-BILLS MONEY MARKET FUND; sociedad gestora TWENTY FIRST CAPITAL"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones de capitalización de la clase GBP (FR0014012MN7), inscritas a nombre del titular en blockchain"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "GBP"
+          },
+          {
+            "etiqueta": "Identificador",
+            "valor": "ISIN FR0014012MN7 · símbolo UKTBL"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "1 GBP",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+            "alcance": "Folleto de Spiko SICAV: clase GBP FR0014012MN7, suscripción inicial mínima de 1 GBP, para todos los inversores."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "No disponible desde España: Spiko solo distribuye este fondo en Francia",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+            "alcance": "Fund Availability de Spiko (actualizada el 26/11/2026): columna T-Bills Pound marcada solo en Francia."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles, con corte a las 11:30 (hora de París)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+            "alcance": "KID en español del fondo, ¿Cuánto tiempo debo mantenerlo…?; puede limitarse por encima del 10 % del patrimonio."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 30 días",
+            "valor": "3,67 %",
+            "fechaDato": "2026-12-11",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://data.spiko.io/uktbl/",
+            "alcance": "Rendimiento anualizado a 30 días que publica Spiko (valor liquidativo del 11/12/2026: 1,0389 £). Variable y no garantizado."
+          },
+          {
+            "etiqueta": "Comisiones",
+            "valor": "Gastos de gestión y otros gastos: 0,25 % del valor de la inversión al año",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+            "alcance": "KID en español del 01/09/2026; sin gastos de entrada ni de salida."
+          },
+          {
+            "etiqueta": "Riesgos",
+            "valor": "Indicador de riesgo 1 sobre 7",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+            "alcance": "No confundir un riesgo bajo con una garantía: el capital no está garantizado."
+          },
+          {
+            "etiqueta": "Registro de la SICAV en España",
+            "valor": "Spiko SICAV · CNMV n.º 2380 (30/01/2026)",
+            "fechaDato": "2026-01-30",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+            "alcance": "Registro de IIC extranjeras de la CNMV; la CNMV no detalla los fondos de la SICAV uno a uno y este no está en la tabla de España."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "FR"
+          ],
+          "excluidos": [
+            "*"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability",
+              "literal": "They can be distributed in France and, through the UCITS marketing passport, in every other country of the European Economic Area (EEA) where the share class has been registered.",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇫🇷 France ✅ ✅ ✅ ✅",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones:",
+              "consultadaEl": "2026-12-12"
+            }
+          ],
+          "nota": "La tabla de países de Spiko solo marca este fondo (T-Bills Pound) en Francia; en los demás países de la tabla, también España y el Reino Unido, no se distribuye, y fuera de ella tampoco. No se vende a personas de EE. UU.",
+          "notaEn": "Spiko's country table only marks this fund (T-Bills Pound) for France; in the other listed countries, including Spain and the United Kingdom, it is not distributed, nor outside the table. Not sold to US persons.",
+          "verificadaEl": "2026-12-12"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-12",
+        "anadidaEl": "2026-12-01",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Hay KID en español, pero la tabla de países de Spiko no marca España para este fondo: no se vende en España.",
+          "fuente": {
+            "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+            "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "minimoCorto": "1 GBP",
+        "salidaCorta": "Reembolso diario",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          },
+          {
+            "texto": "KID en español",
+            "fuente": {
+              "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
+            }
+          }
+        ]
+      },
+      "nota": "Rentabilidad a 30 días en libras 3,66 % → 3,67 %, con el valor liquidativo del 10/12 (1,0387 £) → 11/12/2026 (1,0389 £); patrimonio 9.515.404 → 9.337.578 GBP. Página de datos de Spiko (data.spiko.io/uktbl) y API pública."
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-euro",
+      "oferta": {
+        "slug": "spiko-letras-del-tesoro-euro",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Letras del Tesoro Euro",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Fondo monetario UCITS en euros que invierte en letras del Tesoro de la zona euro, con acciones registradas en blockchain. Valor liquidativo variable y capital no garantizado.",
+        "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Letras del Tesoro Euro",
+        "verificadaEl": "2026-12-12",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": true,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "2,45 %",
+          "literal": "Rendimiento neto anualizado de los últimos 31 días que publica Spiko con el valor liquidativo del 13/12/2026 (1,06499 €); consultado el 12/12/2026. Variable y no garantizado."
+        },
+        "precio": null,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 EUR"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (fondo) · Spiko SICAV inscrita en la CNMV para su comercialización (n.º 2380); la CNMV no detalla sus fondos uno a uno"
+          },
+          {
+            "etiqueta": "Gastos corrientes (KID)",
+            "valor": "0,25 % anual"
+          },
+          {
+            "etiqueta": "Entrada / salida",
+            "valor": "0 % / 0 %"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario, corte 11:30 (París)"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, sin contar los riesgos del registro en blockchain y de la cartera digital (el KID los deja fuera)"
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 31 días · 13/12/2026",
+            "valor": "2,45 %"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Capital no garantizado; la rentabilidad cambia a diario con los tipos de interés.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "El reembolso puede limitarse si las solicitudes superan el 10 % del patrimonio del fondo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          }
+        ],
+        "estadoRevision": "actual",
+        "fuentesActuales": [
+          "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+          "https://data.spiko.io/eutbl/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ],
+        "coleccion": "principales",
+        "moneda": "EUR",
+        "patrocinada": false
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-12",
+        "descripcion": "Fondo monetario UCITS en euros que invierte en letras del Tesoro de la zona euro, con acciones registradas en blockchain. Valor liquidativo variable y capital no garantizado. Qué se adquiere: Acciones de capitalización de la clase EUR (FR001400ODL1) del compartimento, inscritas a nombre del titular en un registro DLT; el valor sigue el valor liquidativo diario.",
+        "fuentes": [
+          "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+          "https://data.spiko.io/eutbl/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c79399",
+          "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+          "https://docs.spiko.io/documentation/account_management/deposits_withdrawals",
+          "https://cdn.spiko.finance/legal_docs/EN/Terms_of_Use_EN.pdf"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance SAS (empresa de servicios de inversión, ACPR CIB 19183; distribuidor y receptor de órdenes designado por la gestora). En el registro de la CNMV figura además ALDANA CAPITAL, S.A., A.V. como comercializadora de SPIKO SICAV en España."
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "SPIKO SICAV (SICAV francesa UCITS de compartimentos), compartimento SPIKO EU T-BILLS MONEY MARKET FUND; sociedad gestora TWENTY FIRST CAPITAL (AMF GP 11000029)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones de capitalización de la clase EUR (FR001400ODL1) del compartimento, inscritas a nombre del titular en un registro DLT; el valor sigue el valor liquidativo diario."
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          },
+          {
+            "etiqueta": "Identificador",
+            "valor": "ISIN FR001400ODL1 · AMF SCV20240014 (compartimento) / SCV20240012 (SICAV) · LEI gestora 969500WSBA6KS8V1OR80"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Gestión publicada",
+            "valor": "0,25 %",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "alcance": "La ficha de producto describe esta comisión como anual. Condición observada; no se inventa una fecha de entrada en vigor."
+          },
+          {
+            "etiqueta": "Gestión publicada",
+            "valor": "0,25 %",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-12",
+            "alcance": "Observación en la fuente pública del proveedor el 12/12/2026. No acredita ejecución, elegibilidad individual ni un resultado garantizado."
+          },
+          {
+            "etiqueta": "Comisión de gestión · 12/12/2026",
+            "valor": "0,25 %",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "alcance": "Visto en la fuente oficial el 12/12/2026. Cifra indicativa y variable; no garantiza disponibilidad, elegibilidad ni rentabilidad futura."
+          },
+          {
+            "etiqueta": "Estado de la oferta · consulta 12/12/2026",
+            "valor": "Statut : Vivant · Type de souscripteurs : Tous souscripteurs",
+            "fechaDato": "2026-12-12",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/produit-d-epargne/c79399",
+            "alcance": "GECO 12/12/2026: vivo, todo tipo de suscriptores. Spiko publica en su API el valor liquidativo del 13/12/2026 (1,06499 €). No se ha hecho el alta. Localizador: ficha GECO del compartimento."
+          },
+          {
+            "etiqueta": "Comisiones · consulta 12/12/2026",
+            "valor": "Gastos de gestión y otros gastos administrativos u operativos: 0,25 % del valor de su inversión al año. Este porcentaje se basa en los costes reales del último año.",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "El folleto fija un máximo contractual distinto: gestión 0,30 % IVA incl. + gastos operativos máx. 0,10 % (p. 36). No sumar ni presentar 0,40 % como coste cobrado. Comisiones de red DLT a cargo del inversor y posible cargo de hasta 500 EUR + IVA por recuperar acceso a la wallet (p. 24/36). Localizador: KID ES 01/09/2026, p. 3 «Composición de los costes»."
+          },
+          {
+            "etiqueta": "Custodia · consulta 12/12/2026",
+            "valor": "Depositario: CACEIS Bank ... los activos del Producto conservados por el depositario no se verán afectados",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Segregación legal frente a la gestora y al depositario; riesgo de wallet y DLT recogido como riesgo no incluido en el indicador. Localizador: KID ES p. 1 «Otra información» y p. 2 «¿Qué ocurre si TWENTY FIRST CAPITAL no puede realizar los pagos?»."
+          },
+          {
+            "etiqueta": "Salida · consulta 12/12/2026",
+            "valor": "Las solicitudes ... son centralizadas por Spiko Finance a más tardar a las 11:30 (hora de París). Estas solicitudes se ejecutan sobre la base del último valor liquidativo conocido.",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Mecanismo de limitación de reembolsos (gate) si se alcanza el 10 % del patrimonio neto. La página comercial «Particulares» dice que las órdenes antes de las 15:00 (CET) llegan al día hábil siguiente (T+1): no coincide con el corte de 11:30 del KID y de docs.spiko.io; prevalece el KID. Localizador: KID ES p. 3 «¿Cuánto tiempo debo mantenerlo...?»."
+          },
+          {
+            "etiqueta": "Reembolso inmediato · consulta 12/12/2026",
+            "valor": "Instant transfers are supported for amounts up to €500,000 per day",
+            "fechaDato": "2026-06-30",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://docs.spiko.io/documentation/account_management/deposits_withdrawals",
+            "alcance": "Servicio de Spiko Finance (cesión de crédito), sujeto a elegibilidad y suspensión; no garantiza instantaneidad y la diferencia de VL del D+1 no se devuelve al cliente (ToU §12.2–12.3). Localizador: docs.spiko.io «Deposits and Withdrawals» · Terms of Use v2.2 art. 12."
+          },
+          {
+            "etiqueta": "Acceso desde España (particulares) · consulta 12/12/2026",
+            "valor": "Customer: a Customer may be a natural person with full legal capacity ... (i) a consumer",
+            "fechaDato": "2026-06-30",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Terms_of_Use_EN.pdf",
+            "alcance": "El KID ES dice «dirigido a todo tipo de inversores»; AMF: «Tous souscripteurs». Localizador: Terms of Use v2.2, art. 2 «Customer»; docs.spiko.io «Individuals»."
+          },
+          {
+            "etiqueta": "Riesgos · consulta 12/12/2026",
+            "valor": "Hemos clasificado este Producto en el indicador de riesgo 1 sobre 7 ... El capital no está garantizado",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Riesgos adicionales: tecnología DLT, custodia de la wallet, liquidación en tokens de dinero electrónico, rentabilidad negativa en periodos de tipos negativos. Localizador: KID ES pp. 1–2."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 31 días",
+            "valor": "2,45 %",
+            "fechaDato": "2026-12-12",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "alcance": "Rendimiento neto anualizado de 31 días que publica Spiko con el valor liquidativo del 13/12/2026 (1,06499 €), consultado el 12/12/2026. Variable y no garantizado."
+          },
+          {
+            "etiqueta": "Mínimo de inversión (clase EUTBL)",
+            "valor": "Desde 1 €",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 12/12/2026. Suscripción inicial mínima de 1 EUR de la clase EUTBL (folleto de la SICAV); otras clases pueden tener otro mínimo."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Disponible para residentes en España tras el alta y la verificación (KYC) del proveedor.",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+            "alcance": "Comprobado de nuevo en la fuente el 12/12/2026. Tabla de disponibilidad del proveedor: España marcada; no se admiten personas estadounidenses."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles, con corte a las 11:30 (hora de París); puede limitarse si se pide más del 10 % del fondo",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 12/12/2026. KID en español y folleto."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE"
+          ],
+          "excluidos": [
+            "US",
+            "GB",
+            "CH",
+            "HK",
+            "SG",
+            "AE",
+            "JP",
+            "BR",
+            "MX",
+            "CA",
+            "AU"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability (docs.spiko.io)",
+              "literal": "They can be distributed in France and, through the UCITS marketing passport, in every other country of the European Economic Area (EEA) where the share class has been registered. Outside the EEA, they can be distributed only where they are recognized under the local regime: in the United Kingdom, Smart Cash is recognized by the Financial Conduct Authority (FCA) under the Overseas Funds Regime (OFR).",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌ … 🇮🇹 Italy ✅ ✅ ✅ ❌ … 🇩🇪 Germany ✅ ✅ ✅ ❌ … 🇬🇧 United Kingdom ✅ ❌ ❌ ❌",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones: … North America: United States … Europe: Belarus, Monaco, Russia, Ukraine",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+              "titulo": "KID en español del compartimento",
+              "literal": "El Producto no se comercializa entre inversores estadounidenses que entren en la definición de « U.S. Persons», tal y como se resume en el folleto del Producto.",
+              "consultadaEl": "2026-12-12"
+            }
+          ],
+          "nota": "Spiko publica una tabla de los países donde puede venderse cada fondo: este fondo (T-Bills) está en los 29 países del Espacio Económico Europeo de la tabla; Bulgaria, que Spiko excluía hasta el 07/12/2026, ya se admite; no se vende a personas de EE. UU. y fuera de esa lista no puede distribuirse. España, confirmada.",
+          "notaEn": "Spiko publishes a per-country table: this fund (T-Bills) can be distributed in the 29 EEA countries listed; Bulgaria, excluded by Spiko until 07/12/2026, is now accepted; it is not sold to US persons, and outside that list it cannot be distributed. Spain confirmed.",
+          "verificadaEl": "2026-12-12"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-12",
+        "anadidaEl": "2026-09-30",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "documentoEspana": {
+          "cumple": true,
+          "motivo": "KID oficial en español para todo inversor; la SICAV figura en la CNMV (n.º 2380) y la tabla de países de Spiko marca España.",
+          "fuente": {
+            "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+            "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "minimoCorto": "1 €",
+        "salidaCorta": "Reembolso diario",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          },
+          {
+            "texto": "KID en español",
+            "fuente": {
+              "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
+            }
+          }
+        ]
+      },
+      "nota": "Rentabilidad a 31 días 2,39 % → 2,45 %, con el valor liquidativo del 10/12 (1,064762 €) → el que Spiko fecha el 13/12/2026 (1,06499 €, publicado el 11/12: incluye el fin de semana), API pública de Spiko."
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-dolar",
+      "oferta": {
+        "slug": "spiko-letras-del-tesoro-dolar",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Letras del Tesoro Dólar",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Fondo monetario UCITS en dólares que invierte en letras del Tesoro de Estados Unidos, con acciones registradas en blockchain. Para quien invierte en euros, el resultado depende también del tipo de cambio.",
+        "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-dollar",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Letras del Tesoro Dólar",
+        "verificadaEl": "2026-12-12",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": true,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "3,84 %",
+          "literal": "Rendimiento neto anualizado en dólares de los últimos 31 días publicado por Spiko el 11/12/2026 (VL del 11/12/2026); consultado el 12/12/2026. No incluye la variación del euro frente al dólar. Variable y no garantizado."
+        },
+        "precio": null,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 USD"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD (depósito en EUR con conversión)"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (fondo) · Spiko SICAV inscrita en la CNMV para su comercialización (n.º 2380); la CNMV no detalla sus fondos uno a uno"
+          },
+          {
+            "etiqueta": "Gastos corrientes (KID)",
+            "valor": "0,25 % anual"
+          },
+          {
+            "etiqueta": "Entrada / salida",
+            "valor": "0 % / 0 %"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles (Francia y EE. UU.), corte 11:30 París"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, más riesgo de cambio, sin contar los riesgos del registro en blockchain y de la cartera digital (el KID los deja fuera)"
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 31 días · 11/12/2026 · en USD",
+            "valor": "3,84 %"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Riesgo de cambio: si inviertes en euros, una bajada del dólar puede producir pérdidas aunque el fondo suba.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Capital no garantizado; el reembolso puede limitarse si las solicitudes superan el 10 % del patrimonio, aunque la web de Spiko diga que no hay límite de importe.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          }
+        ],
+        "estadoRevision": "actual",
+        "fuentesActuales": [
+          "https://www.spiko.io/es/spiko-letras-del-tesoro-dollar",
+          "https://data.spiko.io/ustbl/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://geco.amf-france.org/produit-d-epargne/c79398",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ],
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-12",
+        "descripcion": "Fondo monetario UCITS en dólares que invierte en letras del Tesoro de Estados Unidos, con acciones registradas en blockchain. Para quien invierte en euros, el resultado depende también del tipo de cambio. Qué se adquiere: Acciones de capitalización de la clase USD (FR001400ODM9) del compartimento, inscritas a nombre del titular en DLT. Existe una clase EUR no cubierta (FR001400SBD3) con exposición al dólar.",
+        "fuentes": [
+          "https://www.spiko.io/es/spiko-letras-del-tesoro-dollar",
+          "https://data.spiko.io/ustbl/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://geco.amf-france.org/produit-d-epargne/c79398",
+          "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance SAS (empresa de servicios de inversión, ACPR CIB 19183; distribuidor designado por la gestora). En la CNMV figura ALDANA CAPITAL, S.A., A.V. como comercializadora de SPIKO SICAV."
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "SPIKO SICAV, compartimento SPIKO US T-BILLS MONEY MARKET FUND; sociedad gestora TWENTY FIRST CAPITAL (AMF GP 11000029)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones de capitalización de la clase USD (FR001400ODM9) del compartimento, inscritas a nombre del titular en DLT. Existe una clase EUR no cubierta (FR001400SBD3) con exposición al dólar."
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD"
+          },
+          {
+            "etiqueta": "Identificador",
+            "valor": "ISIN FR001400ODM9 (clase USD) · FR001400SBD3 (clase EUR no cubierta) · AMF SCV20240013"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Estado de la oferta · consulta 12/12/2026",
+            "valor": "Statut : Vivant · Type de souscripteurs : Tous souscripteurs",
+            "fechaDato": "2026-12-11",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/produit-d-epargne/c79398",
+            "alcance": "GECO 12/12/2026: vivo, todo tipo de suscriptores. Spiko publica en su API el valor liquidativo del 11/12/2026 (1,106028 $). Sin alta por nuestra parte. Localizador: ficha GECO del compartimento."
+          },
+          {
+            "etiqueta": "Comisiones · consulta 12/12/2026",
+            "valor": "Gastos de gestión y otros gastos administrativos u operativos: 0,25 % del valor de su inversión al año",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+            "alcance": "Máximo contractual del folleto: gestión 0,30 % + gastos operativos máx. 0,10 % (p. 24). Spiko dice que no cobra comisión de cambio y aplica el BFIX de Bloomberg de las 11:30 París. Localizador: KID ES 01/09/2026, p. 3."
+          },
+          {
+            "etiqueta": "Moneda y tipo de cambio · consulta 12/12/2026",
+            "valor": "Atención al riesgo de cambio ... la ganancia final dependerá del tipo de cambio entre ambas monedas. Este riesgo no se tiene en cuenta en el indicador anterior.",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+            "alcance": "Para un residente en España que invierte en euros, el resultado en euros puede ser negativo aunque el fondo suba en dólares. Localizador: KID ES p. 2."
+          },
+          {
+            "etiqueta": "Custodia · consulta 12/12/2026",
+            "valor": "Depositario: CACEIS Bank",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+            "alcance": "Riesgos DLT y de wallet descritos en el KID. Localizador: KID ES p. 1–2."
+          },
+          {
+            "etiqueta": "Riesgos · consulta 12/12/2026",
+            "valor": "Hemos clasificado este Producto en el indicador de riesgo 1 sobre 7",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+            "alcance": "No confundir SRI bajo con garantía. Localizador: KID ES pp. 1–2."
+          },
+          {
+            "etiqueta": "Registro de la SICAV en España",
+            "valor": "Spiko SICAV · CNMV n.º 2380 (30/01/2026) · IIC comunitaria (Francia)",
+            "fechaDato": "2026-01-30",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+            "alcance": "Registro de la CNMV de vehículos de inversión extranjeros, consultado el 12/12/2026: «SPIKO SICAV · 2380 · 30/01/2026 · SICAV · FRANCIA · IIC Comunitaria». La CNMV no detalla los fondos de la SICAV uno a uno."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 31 días",
+            "valor": "3,84 %",
+            "fechaDato": "2026-12-11",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://data.spiko.io/ustbl/",
+            "alcance": "Rendimiento neto anualizado en dólares de 31 días que publica Spiko (valor liquidativo del 11/12/2026, 1,106028 $, consultado el 12/12/2026). No incluye la variación del euro frente al dólar. Variable y no garantizado."
+          },
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "1 USD",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 12/12/2026. Clase USD; se puede depositar en euros con conversión."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Disponible para residentes en España tras el alta y la verificación (KYC) del proveedor.",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+            "alcance": "Comprobado de nuevo en la fuente el 12/12/2026. Tabla de disponibilidad del proveedor: columna T-Bills Dollar marcada para España."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles de Francia y EE. UU., con corte a las 11:30 (hora de París)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 12/12/2026. Folleto de la SICAV y KID de la clase USD."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE"
+          ],
+          "excluidos": [
+            "US",
+            "GB",
+            "CH",
+            "HK",
+            "SG",
+            "AE",
+            "JP",
+            "BR",
+            "MX",
+            "CA",
+            "AU"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability (docs.spiko.io)",
+              "literal": "They can be distributed in France and, through the UCITS marketing passport, in every other country of the European Economic Area (EEA) where the share class has been registered. Outside the EEA, they can be distributed only where they are recognized under the local regime: in the United Kingdom, Smart Cash is recognized by the Financial Conduct Authority (FCA) under the Overseas Funds Regime (OFR).",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌ … 🇮🇹 Italy ✅ ✅ ✅ ❌ … 🇩🇪 Germany ✅ ✅ ✅ ❌ … 🇬🇧 United Kingdom ✅ ❌ ❌ ❌",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones: … North America: United States … Europe: Belarus, Monaco, Russia, Ukraine",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+              "titulo": "KID en español del compartimento",
+              "literal": "El Producto no se comercializa entre inversores estadounidenses que entran en la definición de « U.S. Persons», tal y como se resume en el folleto del Producto.",
+              "consultadaEl": "2026-12-12"
+            }
+          ],
+          "nota": "Spiko publica una tabla de los países donde puede venderse cada fondo: este fondo (T-Bills) está en los 29 países del Espacio Económico Europeo de la tabla; Bulgaria, que Spiko excluía hasta el 07/12/2026, ya se admite; no se vende a personas de EE. UU. y fuera de esa lista no puede distribuirse. España, confirmada.",
+          "notaEn": "Spiko publishes a per-country table: this fund (T-Bills) can be distributed in the 29 EEA countries listed; Bulgaria, excluded by Spiko until 07/12/2026, is now accepted; it is not sold to US persons, and outside that list it cannot be distributed. Spain confirmed.",
+          "verificadaEl": "2026-12-12"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-12",
+        "anadidaEl": "2026-11-02",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "documentoEspana": {
+          "cumple": true,
+          "motivo": "KID oficial en español para todo inversor; la SICAV figura en la CNMV (n.º 2380) y la tabla de países de Spiko marca España.",
+          "fuente": {
+            "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+            "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "minimoCorto": "1 USD",
+        "salidaCorta": "Reembolso diario",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          },
+          {
+            "texto": "KID en español",
+            "fuente": {
+              "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
+            }
+          }
+        ]
+      },
+      "nota": "Rentabilidad a 31 días en dólares 3,76 % → 3,84 %, con el valor liquidativo del 10/12 (1,105904 $) → 11/12/2026 (1,106028 $), API pública de Spiko."
+    },
+    {
+      "slug": "spiko-smart-cash-euro",
+      "oferta": {
+        "slug": "spiko-smart-cash-euro",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Euro (Smart Cash): fondo en euros ligado al €STR",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Fondo de inversión UCITS en euros de Spiko que busca el €STR (el tipo a un día del euro) más un margen mediante permutas (swaps) con bancos; no es un fondo monetario ni un depósito. Su valor cambia cada día y el capital no está garantizado.",
+        "url": "https://www.spiko.io/es/spiko-euro",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Euro (Smart Cash): fondo en euros ligado al €STR",
+        "verificadaEl": "2026-12-12",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": true,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "EUR",
+        "patrocinada": false,
+        "rentabilidad": {
+          "mostrada": "2,84 %",
+          "literal": "Tipo que publica Spiko, ya descontadas sus comisiones, con el valor liquidativo del 11/12/2026 (consultado el 12/12/2026); la web lo presenta como el tipo que paga cada día el banco con el que el fondo tiene el swap. Variable: sigue al €STR; no es un tipo fijo ni está garantizado."
+        },
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 EUR"
+          },
+          {
+            "etiqueta": "Qué es",
+            "valor": "Fondo de inversión europeo (UCITS) que invierte en acciones, bonos y otros títulos y cambia lo que rinden con bancos por el €STR más un margen; no es un fondo monetario"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (Francia): n.º SCV20260075, según el certificado de la AMF del 23/02/2026; vuelve a figurar en la base pública de la AMF (GECO), que no lo mostraba del 20/11 al 26/11/2026 · Spiko SICAV inscrita en la CNMV (n.º 2380); la CNMV no muestra qué fondos de la SICAV están dados de alta en España"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Twenty First Capital (gestión de las inversiones delegada en Amundi)"
+          },
+          {
+            "etiqueta": "Comisiones",
+            "valor": "0,25 % anual de gestión y hasta 0,10 % de gastos de funcionamiento; 0 % de entrada y de salida"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario; puede limitarse si un día las salidas netas llegan al 25 % del fondo. Orden antes de las 15:00 (hora de París) y pago al día hábil siguiente"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, sin contar el riesgo de contraparte (el KID lo deja fuera); plazo recomendado: 3 meses"
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · neta y variable · 11/12/2026",
+            "valor": "2,84 %"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Spiko dice que se puede contratar desde España, pero no hemos podido confirmar en ningún registro público de la CNMV ni de la AMF (Francia) que este fondo esté dado de alta para venderse aquí: la CNMV solo muestra la sociedad Spiko SICAV, no sus fondos uno a uno.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "No es una cuenta ni un depósito. El KID dice que no hay rentabilidad mínima garantizada y que puedes perder parte o toda la inversión: el rendimiento depende del €STR, que cambia cada día.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "No es un fondo monetario: invierte en acciones, bonos y otros títulos y cede lo que rinden a uno o varios bancos, que a cambio le pagan el €STR más un margen. Si un banco falla, el fondo podría quedar expuesto a esos títulos, que pueden bajar, y las garantías podrían no cubrir la pérdida. El riesgo 1 de 7 del KID no tiene en cuenta este riesgo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "Si un mismo día los inversores piden sacar, entre todos y descontado lo que entra, el 25 % del fondo o más, la gestora puede pagar solo una parte y pasar el resto al siguiente día hábil (como mucho 20 días en 3 meses), aunque la página de Spiko para particulares diga «No hay importe máximo de retirada».",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          },
+          {
+            "texto": "La web de Spiko presenta a Amundi Asset Management como «Sociedad gestora», pero la gestora es Twenty First Capital, según el KID y el certificado de la AMF; el folleto dice que delega en Amundi la gestión de las inversiones. Las reclamaciones se dirigen a Twenty First Capital.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-12"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.spiko.io/es/spiko-euro",
+          "https://data.spiko.io/safo-eur",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_eurSAFO_ES.pdf",
+          "https://geco.amf-france.org/back-office/document/download/438274",
+          "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://www.spiko.io/es/usos-principales/particulares",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c124199"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-12",
+        "descripcion": "Fondo de inversión UCITS en euros de Spiko que busca el €STR (el tipo a un día del euro) más un margen mediante permutas (swaps) con bancos; no es un fondo monetario ni un depósito. Su valor cambia cada día y el capital no está garantizado. Qué se adquiere: acciones de la clase EUR (FR0014015LD3) del compartimento Spiko Amundi Overnight Swap Fund, de Spiko SICAV (Francia), autorizado por la AMF con el n.º SCV20260075, según el certificado de la AMF del 23/02/2026. El fondo invierte en acciones, bonos y otros títulos y cede lo que rinden a uno o varios bancos, que a cambio le pagan el €STR más un margen; el rendimiento es variable y, si un banco falla, el fondo puede quedar expuesto a esos títulos. Spiko marca España como disponible, pero ni la CNMV ni la AMF publican que este fondo esté dado de alta para venderse en España.",
+        "fuentes": [
+          "https://www.spiko.io/es/spiko-euro",
+          "https://data.spiko.io/safo-eur",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_eurSAFO_ES.pdf",
+          "https://geco.amf-france.org/back-office/document/download/438274",
+          "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://www.spiko.io/es/usos-principales/particulares",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&vista=17&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c124199"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance (ESI del EEE en libre prestación, CNMV n.º 5325, para recibir y transmitir órdenes sobre IIC); en la CNMV, la comercializadora inscrita de la SICAV es Aldana Capital A.V."
+          },
+          {
+            "etiqueta": "Fondo",
+            "valor": "Spiko Amundi Overnight Swap Fund, compartimento de Spiko SICAV (Francia); clase EUR, ISIN FR0014015LD3"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Twenty First Capital (productor según el KID); gestión financiera delegada en Amundi Asset Management"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones de un fondo UCITS que invierte en acciones, bonos y otros títulos y cambia lo que rinden con bancos por el €STR más un margen"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1 €",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Comprobado de nuevo en la fuente el 12/12/2026. Tabla de clases del folleto de la SICAV en la base GECO de la AMF (en vigor desde el 01/09/2026)."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Disponible para particulares residentes en España según Spiko, tras el alta y la verificación de identidad (KYC)",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+            "alcance": "Comprobado de nuevo en la fuente el 12/12/2026. Tabla de disponibilidad de Spiko (26/11/2026): España marcada en la columna Smart Cash, que cubre Spiko Euro. La CNMV no publica los compartimentos de los fondos extranjeros y la ficha de la AMF no dice en qué países se vende: ningún registro público confirma que este fondo esté dado de alta para venderse en España."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Comprobado de nuevo en la fuente el 12/12/2026. Folleto de la SICAV (§3.2.4) en la base GECO de la AMF y KID en español: orden antes de las 15:00 (hora de París), pago al día hábil siguiente y límite si las salidas netas de un día llegan al 25 % del fondo."
+          },
+          {
+            "etiqueta": "Rendimiento neto publicado",
+            "valor": "2,84 %",
+            "fechaDato": "2026-12-11",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://data.spiko.io/safo-eur",
+            "alcance": "Tipo neto de comisiones que publica Spiko con el valor liquidativo del 11/12/2026 (consultado el 12/12/2026); la web lo presenta como el tipo que paga cada día el banco con el que el fondo tiene el swap. Variable: sigue al €STR."
+          },
+          {
+            "etiqueta": "Comisión de gestión",
+            "valor": "0,25 % anual; gastos de funcionamiento de hasta el 0,10 %; sin comisión de entrada ni de salida",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF."
+          },
+          {
+            "etiqueta": "Riesgo (KID)",
+            "valor": "1 de 7, sin contar el riesgo de contraparte; capital no garantizado y sin rentabilidad mínima; en los escenarios del KID, 10.000 € quedan entre 9.980 € y 10.100 € a 3 meses (moderado: 9.990 €); plazo recomendado de 3 meses",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_eurSAFO_ES.pdf",
+            "alcance": "KID en español del 01/09/2026."
+          },
+          {
+            "etiqueta": "Ajuste del valor liquidativo",
+            "valor": "Si un día entran o salen muchas órdenes, la gestora puede ajustar el valor liquidativo hasta un 0,50 % (swing pricing)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV (§3.2.4) en la base GECO de la AMF."
+          },
+          {
+            "etiqueta": "Aprobación del compartimento",
+            "valor": "N.º SCV20260075, en la lista de compartimentos del certificado de la AMF del 23/02/2026",
+            "fechaDato": "2026-02-23",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+            "alcance": "Certificado de la AMF que aloja Spiko: incluye SPIKO AMUNDI OVERNIGHT SWAP FUND (SCV20260075) entre los compartimentos de Spiko SICAV. No da la fecha de autorización del compartimento ni dice en qué países se vende. Del 20/11 al 26/11/2026 la ficha del fondo no aparecía en la base pública de la AMF (GECO); el 02/12/2026 vuelve a estar: viva, autorizada el 17/02/2026 y para todo tipo de suscriptores."
+          },
+          {
+            "etiqueta": "Registro de la SICAV en España",
+            "valor": "Spiko SICAV · CNMV n.º 2380 (30/01/2026)",
+            "fechaDato": "2026-01-30",
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+            "alcance": "Registro de la CNMV consultado el 12/12/2026; no lista compartimentos."
+          },
+          {
+            "etiqueta": "Web frente al KID",
+            "valor": "La web dice «Tipo neto de comisiones abonado diariamente por la contraparte bancaria (BNP Paribas)»; el KID dice «No existe rentabilidad mínima garantizada. Podría perder la totalidad o parte de su inversión»",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-12",
+            "fuente": "https://www.spiko.io/es/spiko-euro",
+            "alcance": "Web en español de Spiko Euro consultada el 12/12/2026 (ya no dice «Interés a tipo fijo» ni «Garantizado por contrapartes», que decía el 27/11/2026) y KID del 01/09/2026."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE",
+            "GB"
+          ],
+          "excluidos": [
+            "US",
+            "CH",
+            "HK",
+            "SG",
+            "AE",
+            "JP",
+            "BR",
+            "MX",
+            "CA",
+            "AU"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability (docs.spiko.io)",
+              "literal": "They can be distributed in France and, through the UCITS marketing passport, in every other country of the European Economic Area (EEA) where the share class has been registered. Outside the EEA, they can be distributed only where they are recognized under the local regime: in the United Kingdom, Smart Cash is recognized by the Financial Conduct Authority (FCA) under the Overseas Funds Regime (OFR).",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌ … 🇮🇹 Italy ✅ ✅ ✅ ❌ … 🇩🇪 Germany ✅ ✅ ✅ ❌ … 🇬🇧 United Kingdom ✅ ❌ ❌ ❌",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones: … North America: United States … Europe: Belarus, Monaco, Russia, Ukraine",
+              "consultadaEl": "2026-12-12"
+            },
+            {
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_eurSAFO_ES.pdf",
+              "titulo": "KID en español del compartimento",
+              "literal": "El Producto no se comercializa entre inversores estadounidenses que entren en la definición de « U.S. Persons » tal como se resume en el folleto del Producto.",
+              "consultadaEl": "2026-12-12"
+            }
+          ],
+          "nota": "Spiko publica una tabla de los países donde puede venderse cada fondo: este fondo (Smart Cash) está en los 29 países del Espacio Económico Europeo de la tabla y en el Reino Unido; Bulgaria, que Spiko excluía hasta el 07/12/2026, ya se admite; no se vende a personas de EE. UU. y fuera de esa lista no puede distribuirse. España, confirmada.",
+          "notaEn": "Spiko publishes a per-country table: this fund (Smart Cash) can be distributed in the 29 EEA countries listed and in the United Kingdom; Bulgaria, excluded by Spiko until 07/12/2026, is now accepted; it is not sold to US persons, and outside that list it cannot be distributed. Spain confirmed.",
+          "verificadaEl": "2026-12-12"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-12",
+        "anadidaEl": "2026-11-03",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Hay KID en español, pero ningún registro público de la CNMV ni de la AMF muestra que este fondo esté dado de alta en España.",
+          "fuente": {
+            "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos uno a uno)",
+            "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+          },
+          "consultadaEl": "2026-12-12"
+        },
+        "minimoCorto": "1 €",
+        "salidaCorta": "Reembolso diario, con límites",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          }
+        ]
+      },
+      "nota": "Rendimiento neto sin cambios (2,84 %), con el valor liquidativo del 10/12 → 11/12/2026 (1,019526 €), API pública de Spiko."
+    }
+  ],
+  "retiradas": [
+    {
+      "slug": "norvault-bacon-series-001",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
+      "literales": [
+        "NORVAULT AG extends the Bacon Series 001 offer to 11 December 2026",
+        "has been extended, with the book now closing on Friday 11 December 2026"
+      ],
+      "lectura": {
+        "http": 200,
+        "horaUtc": "2026-12-12T13:09:44Z",
+        "archivo": "fuentes/norvault-ritzau-prorroga.txt",
+        "sha256": "f74d44f22f3a7650b4a9a6fce457521b08a232480b2ac4a968b8b8e08410a350"
+      },
+      "motivo": "El emisor fijó el cierre del libro de solicitudes el viernes 11/12/2026 (comunicado del 20/11/2026, releído hoy). El plazo ya pasó: la ficha valía hasta ese día incluido y se retira el 12/12/2026."
+    }
+  ],
+  "cambiosRadar": {},
+  "cierres": {},
+  "descartes": {
+    "mtbill": "El vigía (oráculo en cadena) da 3,72 % hasta el 11/12/2026, pero su web (midas.app/mtbill) y su documentación respondían 403 a una lectura normal el 11/12 y no se re-fecha sin leerlas. Conserva su comprobación del 26/11 (vale hasta el 16/12/2026).",
+    "brickwise-reventa": "Las 11 fichas de reventa de Brickwise: el vigía de hoy (12:33 UTC) no ve ningún cambio de cifra frente a lo publicado. No se re-fechan hoy: conservan su comprobación del 11/12/2026 (valen hasta el 26/12/2026).",
+    "suiza": "Aktionariat, Boss Info y Switzerlend: el vigía de hoy no ve cambios. Boss Info y Switzerlend conservan su comprobación del 11/12/2026; Aktionariat, la del 27/11 (vale hasta el 16/12/2026).",
+    "superstate-aprime": "El documento del 12/12 trae las cifras del 10/12/2026 (patrimonio y valor por participación); la ficha se releyó ayer con las del 09/12. Hoy, sábado, no hay valor nuevo y no se re-fecha: conserva su comprobación del 11/12/2026.",
+    "nomura-landport-tokai-obu-yokohama-sugita": "No se toca: vale hasta su cierre del 18/12/2026.",
+    "liqi-creditos-empresas": "No se toca: su fuente primaria (tokens.liqi.com.br) respondía 403 el 09/12; conserva su comprobación (vale hasta el 16/12/2026).",
+    "damrev": "Su web (damrev.com) responde con un control de seguridad («No se pudo verificar tu navegador», punto de control de Vercel) a la lectura normal del 12/12/2026. No se elude: queda fuera hasta que se pueda leer.",
+    "euronext-digital-register": "La fuente del documento (cdp.it) pide un CAPTCHA y no encontramos hoy una página propia de Euronext o Borsa Italiana que lo describa (dos direcciones probadas, 404). Se cuenta dentro de la ficha de BlockInvest y de la noticia del bono de CDP; no entra como plataforma aparte."
+  },
+  "grupos": [
+    "descartes",
+    "spiko"
+  ],
+  "altasRevisadas": true
+}

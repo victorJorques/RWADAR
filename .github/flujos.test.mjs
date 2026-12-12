@@ -583,12 +583,12 @@ test('avisos-base.yml: cada acción de la lista tiene su caso con un SQL que exi
   assert.match(flujo, /if \[ "\$ACCION" = prueba-sin-cuenta \] && \[ "\$CONFIRMAR" != "AVISOS" \]; then/);
 });
 
-/* ---------- textos-radar-base.yml: la 38, la 43, la 46, la 47, la 48 y la 49, con las garantías de los demás ---------- */
-test('textos-radar-base.yml: acciones fijas de la 38, la 43, la 46, la 47, la 48 y la 49, solo desde main, en la cola del catálogo, TEXTOS y copia antes de aplicar', () => {
+/* ---------- textos-radar-base.yml: la 38, la 43, la 46, la 47, la 48, la 49 y la 50, con las garantías de los demás ---------- */
+test('textos-radar-base.yml: acciones fijas de la 38, la 43, la 46, la 47, la 48, la 49 y la 50, solo desde main, en la cola del catálogo, TEXTOS y copia antes de aplicar', () => {
   const flujo = leer('.github/workflows/textos-radar-base.yml');
   assert.match(flujo, /^name: Textos del radar \(base\)$/m);
   const opciones = flujo.match(/ {6}accion:\n(?: {8}.*\n)*? {8}options:\n((?: {10}- .*\n)+)/)?.[1].trim().split('\n').map(l => l.trim().slice(2));
-  assert.deepEqual(opciones, ['ensayo-38', 'verificar-38', 'aplicar-38', 'ensayo-43', 'verificar-43', 'aplicar-43', 'ensayo-46', 'verificar-46', 'aplicar-46', 'ensayo-47', 'verificar-47', 'aplicar-47', 'ensayo-48', 'verificar-48', 'aplicar-48', 'ensayo-49', 'verificar-49', 'aplicar-49']);
+  assert.deepEqual(opciones, ['ensayo-38', 'verificar-38', 'aplicar-38', 'ensayo-43', 'verificar-43', 'aplicar-43', 'ensayo-46', 'verificar-46', 'aplicar-46', 'ensayo-47', 'verificar-47', 'aplicar-47', 'ensayo-48', 'verificar-48', 'aplicar-48', 'ensayo-49', 'verificar-49', 'aplicar-49', 'ensayo-50', 'verificar-50', 'aplicar-50']);
   const casos = [...flujo.matchAll(/^ {12}([a-z0-9-]+)\)\s+SQL="([^"]+)";\s+CAMBIA=(si|no)(.*)$/gm)]
     .map(m => ({ accion: m[1], sql: m[2], cambia: m[3], resto: m[4] }));
   assert.deepEqual(casos.map(c => [c.accion, c.sql, c.cambia]), [
@@ -609,13 +609,17 @@ test('textos-radar-base.yml: acciones fijas de la 38, la 43, la 46, la 47, la 48
     ['aplicar-48', '$D/48_textos_radar.sql', 'si'],
     ['ensayo-49', '$D/49_textos_radar.sql', 'no'],
     ['verificar-49', '$V49', 'no'],
-    ['aplicar-49', '$D/49_textos_radar.sql', 'si']]);
+    ['aplicar-49', '$D/49_textos_radar.sql', 'si'],
+    ['ensayo-50', '$D/50_textos_radar.sql', 'no'],
+    ['verificar-50', '$V50', 'no'],
+    ['aplicar-50', '$D/50_textos_radar.sql', 'si']]);
   assert.match(casos[2].resto, /COPIA=si/, 'aplicar-38 hace la copia cifrada antes');
   assert.match(casos[5].resto, /COPIA=si/, 'aplicar-43 hace la copia cifrada antes');
   assert.match(casos[8].resto, /COPIA=si/, 'aplicar-46 hace la copia cifrada antes');
   assert.match(casos[11].resto, /COPIA=si/, 'aplicar-47 hace la copia cifrada antes');
   assert.match(casos[14].resto, /COPIA=si/, 'aplicar-48 hace la copia cifrada antes');
   assert.match(casos[17].resto, /COPIA=si/, 'aplicar-49 hace la copia cifrada antes');
+  assert.match(casos[20].resto, /COPIA=si/, 'aplicar-50 hace la copia cifrada antes');
   // Cada acción de la 43 se comprueba con el verificador de la 43; las de la 38, con el suyo (el de partida).
   assert.ok(casos.slice(3, 6).every(c => /VER="\$V43"/.test(c.resto)) && casos.slice(0, 3).every(c => !/VER=/.test(c.resto)));
   assert.ok(casos.slice(6, 9).every(c => /VER="\$V46"/.test(c.resto)), 'las acciones de la 46, con el verificador de la 46');
@@ -627,9 +631,12 @@ test('textos-radar-base.yml: acciones fijas de la 38, la 43, la 46, la 47, la 48
   assert.ok(casos.slice(12, 15).every(c => /VER="\$V48"/.test(c.resto)), 'las acciones de la 48, con el verificador de la 48');
   assert.match(flujo, /^ {10}V48="\$D\/48_textos_radar_verificar\.sql"$/m);
   for (const f of ['48_textos_radar.sql', '48_textos_radar_verificar.sql']) assert.ok(fs.existsSync(path.join(raiz, 'rwadar-app/db', f)), f);
-  assert.ok(casos.slice(15).every(c => /VER="\$V49"/.test(c.resto)), 'las acciones de la 49, con el verificador de la 49');
+  assert.ok(casos.slice(15, 18).every(c => /VER="\$V49"/.test(c.resto)), 'las acciones de la 49, con el verificador de la 49');
   assert.match(flujo, /^ {10}V49="\$D\/49_textos_radar_verificar\.sql"$/m);
   for (const f of ['49_textos_radar.sql', '49_textos_radar_verificar.sql']) assert.ok(fs.existsSync(path.join(raiz, 'rwadar-app/db', f)), f);
+  assert.ok(casos.slice(18).every(c => /VER="\$V50"/.test(c.resto)), 'las acciones de la 50, con el verificador de la 50');
+  assert.match(flujo, /^ {10}V50="\$D\/50_textos_radar_verificar\.sql"$/m);
+  for (const f of ['50_textos_radar.sql', '50_textos_radar_verificar.sql']) assert.ok(fs.existsSync(path.join(raiz, 'rwadar-app/db', f)), f);
   assert.match(flujo, /^ {10}ENSAYO=no; COPIA=no; SQL=""; VER="\$V38"$/m);
   assert.match(flujo, /^ {10}V43="\$D\/43_textos_radar_verificar\.sql"$/m);
   for (const f of ['43_textos_radar.sql', '43_textos_radar_verificar.sql']) assert.ok(fs.existsSync(path.join(raiz, 'rwadar-app/db', f)), f);

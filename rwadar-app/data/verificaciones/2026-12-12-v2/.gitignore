@@ -1,0 +1,48 @@
+# Entrega 2026-12-12 · copias que se quedan en disco (con su SHA-256 en fuentes/lecturas-*.json) y no van a Git, como en
+# la 2026-12-11: lo crudo del vigía, respuestas de API con identificadores que el escáner de secretos confunde con claves
+# o con datos de contacto de personas, documentos largos o con nombres de personas y las lecturas que no valen (403).
+vigia-crudo/
+__pycache__/
+releidas/__pycache__/
+grupos/plataformas/__pycache__/
+fuentes/bw-api-v1.txt
+fuentes/bw-api-v2.txt
+fuentes/bw-imprint.txt
+fuentes/bwre-*.txt
+fuentes/boss-api-*.txt
+fuentes/lend-api-*.txt
+fuentes/akt-api-*.txt
+fuentes/midas-*.txt
+fuentes/bws-lend-investor-relations.txt
+fuentes/bws-aktionariat-terms-of-service.txt
+fuentes/.*.pdf
+# El texto del folleto de la SICAV de Spiko (AMF) lleva nombres de personas, como los días anteriores: se queda en disco
+# (SHA-256 en fuentes/lecturas-pdf-curl.json).
+fuentes/amf-geco-folleto-sicav.txt
+# Ofertas del documento que hoy no entran en la entrega: sus lecturas se quedan en disco.
+grupos/ofertas/
+# Copias del investigador de plataformas: a Git van solo las que la entrega cita (ya sin nombres de personas; se
+# retiraron y se recalculó el SHA-256). Las demás (candidatas que no entran, lecturas con 403 o CAPTCHA) se quedan en
+# disco con su SHA-256 en grupos/plataformas/fuentes/lecturas-2026-12-12.json y en fuentes/lecturas-altas.json.
+grupos/plataformas/fuentes/*.txt
+!grupos/plataformas/fuentes/adgm-finstreet-global-markets.txt
+!grupos/plataformas/fuentes/andx-ofertas.txt
+!grupos/plataformas/fuentes/andx-web.txt
+!grupos/plataformas/fuentes/blockinvest-cdp-bono-verde.txt
+!grupos/plataformas/fuentes/blockinvest-web.txt
+!grupos/plataformas/fuentes/bosko-token.txt
+!grupos/plataformas/fuentes/bosko-web.txt
+!grupos/plataformas/fuentes/fcx-web.txt
+!grupos/plataformas/fuentes/landtoken-proceso.txt
+!grupos/plataformas/fuentes/landtoken-web.txt
+!grupos/plataformas/fuentes/liquidmanzana-web.txt
+!grupos/plataformas/fuentes/liquidmanzana-whitepaper.txt
+!grupos/plataformas/fuentes/mas-libeara.txt
+!grupos/plataformas/fuentes/mas-sbi-digital-markets.txt
+!grupos/plataformas/fuentes/nexfolio-web.txt
+!grupos/plataformas/fuentes/r3al-business-web.txt
+!grupos/plataformas/fuentes/sbi-digital-markets-web.txt
+!grupos/plataformas/fuentes/tendencia-avenkira.txt
+!grupos/plataformas/fuentes/toqen-torremolinos.txt
+!grupos/plataformas/fuentes/toqen-web.txt
+!grupos/plataformas/fuentes/zerocap-web.txt

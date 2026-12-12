@@ -1,0 +1,188 @@
+Explore
+Resources
+Proof of asset
+About
+Contact us
+Bringing Global Stocks Onchain
+
+Reality is a regulated RWA issuance platform bringing tokenized stocks to exchanges, wallets and financial platforms worldwide.
+
+Access rTokens
+Integrate rTokens
+Meet rToken
+
+Tokenized stocks issued by Reality, fully backed 1:1 and providing direct economic exposure to the underlying security. Built for partners to integrate and distribute to their users.
+
+Broad Asset Coverage
+The widest selection of tokenized stocks and ETFs available through a single API integration.
+Dividends In Stablecoins
+Dividends paid in stablecoins with token price tracking the underlying asset directly. No reinvestment or price distortion.
+Traditional Market Liquidity
+Direct connectivity to Nasdaq and NYSE through licensed brokers, matching traditional securities in liquidity, market depth and execution quality.
+Fully Backed, Independently Verified
+Every rToken backed 1:1 by underlying shares held in regulated custody, with reserves independently verified by an independent licensed CPA firm.
+From underlying securities to rTokens, Reality connects asset custody, tokenization, and distribution in one seamless flow.
+01
+Execution and Custody
+Access real-world assets through regulated financial infrastructure.
+02
+rToken Issuance
+03
+Asset Operations
+04
+API Integration
+Built at Scale
+
+Reality combines transparent reserves, tokenized securities and onchain distribution into one institutional-grade global infrastructure.
+
+$3.93B
+Trading Volume
+3,338
+Tokenized Assets
+Built For Better Access
+
+Reality makes real-world assets easier to access and distribute globally.
+
+Built on Trusted Infrastructure
+
+From execution, custody and issuance to onchain distribution, Reality partners with leading institutions across every layer of tokenized finance.
+
+Regulated Brokerage and Custody
+
+Alpaca is a US brokerage infrastructure platform providing API-first trading, execution, clearing, and custody. Alpaca Securities LLC is a FINRA-registered broker-dealer and SIPC member.
+
+Proof of Asset and CPA attestation
+
+The Network Firm is a licensed CPA firm specializing in digital assets. Its independent attestation reports verify that all rTokens are fully backed by securities in regulated custody.
+
+Blockchain Infrastructure
+
+Arbitrum is the leading Ethereum Layer 2 scaling network, delivering fast, low-cost transactions with Ethereum-grade security. It hosts one of the largest DeFi ecosystems across all Layer 2 networks.
+
+Blockchain Infrastructure
+
+Morph is a consumer and payments Ethereum Layer 2 network built for everyday finance applications, combining optimistic and zero-knowledge rollup technology for scalable, low-cost transactions.
+
+Bitget
+Global Distribution, and Trading infrastructure
+Bitget
+
+Bitget is one of the world's leading cryptocurrency exchanges, offering deep spot and derivatives liquidity, institutional-grade trading infrastructure, and global distribution reach.
+
+Bitget Wallet
+Global Onchain Access
+Bitget Wallet
+
+Bitget Wallet is a leading non-custodial Web3 wallet with support for 130+ blockchains, giving users worldwide direct access to hold, swap, and manage rTokens alongside their crypto assets.
+
+Trading and Liquidity Infrastructure
+
+Uniswap is one of the largest decentralized trading protocols. Users can trade rTokens and provide liquidity across Ethereum and major Layer 2 networks.
+
+Liquidity Aggregation and Routing
+
+1inch is a leading DEX aggregator that routes orders across hundreds of liquidity sources to find better pricing and execution for onchain rToken trades.
+
+Trust You Can Verify
+
+Regulated custody, independent verification, audited smart contracts and compliance-first infrastructure underpin every rToken.
+
+Fully Backed Reserves
+Every rToken is fully backed 1:1 by underlying securities held in regulated custody, with reserve ratios maintained above 100% at all times.
+Compliance by Design
+Issuance, custody and distribution are structured to comply with applicable regulatory frameworks across all operating jurisdictions.
+Regulated Custody
+Underlying securities are held through a FINRA-registered, SIPC-member broker-dealer in segregated custody accounts, with final registration at DTCC.
+Independent Reserve Verification
+The Network Firm, a licensed CPA firm, independently verifies and attests reserve holdings, with reports published regularly and publicly accessible.
+Audited Smart Contracts
+Independently audited by BlockSec and SlowMist, with all reports publicly available.
+Built for Platforms. Proven in Market.
+
+Leading exchanges and wallets integrate Reality to offer tokenized stocks and ETFs to their users through scalable, API-powered infrastructure.
+
+Bitget
+Liquidity & Trading Infrastructure
+
+Bitget is one of the world's leading cryptocurrency exchanges, known for deep liquidity, advanced trading infrastructure and millisecond execution. Reality rTokens are fully integrated on Bitget, offering institutional-grade tokenized stocks and a world-class trading experience to millions of users worldwide.
+
+Explore On Bitget
+Bitget Wallet
+Global Distribution & Access
+
+Bitget Wallet is a leading digital wallet that democratizes access to global finance for everyone. As our official wallet partner, it provides its global audience seamless exposure to real-world assets such as stocks, ETFs, and more.
+
+Access via Bitget Wallet
+Infrastructure for Exchanges, Wallets and Protocols
+
+Infrastructure for Exchanges, Wallets and Protocols
+
+Exchanges & Brokerage Platforms
+Offer global stocks, ETFs and real-world assets alongside your existing products without building the underlying infrastructure from scratch.
+DeFi & Onchain Protocols
+Integrate rTokens across trading, liquidity provision, collateral and onchain financial applications.
+Wallets & Fintech Platforms
+Give users direct access to tokenized stocks and real-world assets within the wallet or financial platform they already use.
+Exchanges & Brokerage Platforms
+Offer global stocks, ETFs and real-world assets alongside your existing products without building the underlying infrastructure from scratch.
+DeFi & Onchain Protocols
+Integrate rTokens across trading, liquidity provision, collateral and onchain financial applications.
+Wallets & Fintech Platforms
+Give users direct access to tokenized stocks and real-world assets within the wallet or financial platform they already use.
+Broader Asset Offering
+Native equity investing directly in-app, without redirecting users elsewhere.
+New Revenue Streams
+Earn swap fees with zero inventory risk and no custody overhead.
+Better User Retention
+Keep users engaged in-app and grow wallet balances with more to hold and do.
+Exchanges & Brokerage Platforms
+Offer global stocks, ETFs and real-world assets alongside your existing products without building the underlying infrastructure from scratch.
+DeFi & Onchain Protocols
+Integrate rTokens across trading, liquidity provision, collateral and onchain financial applications.
+Wallets & Fintech Platforms
+Give users direct access to tokenized stocks and real-world assets within the wallet or financial platform they already use.
+Exchanges & Brokerage Platforms
+Offer global stocks, ETFs and real-world assets alongside your existing products without building the underlying infrastructure from scratch.
+DeFi & Onchain Protocols
+Integrate rTokens across trading, liquidity provision, collateral and onchain financial applications.
+One API for All Real-World Assets.
+
+Integrate tokenized equities, market data, minting, redemption and settlement into your existing infrastructure through a single Reality API.
+
+Reality API
+Integrate Reality into exchanges, wallets, brokerages and fintech platforms through REST APIs and WebSocket streaming.
+Read Documentation
+Perspectives And Progress
+
+Industry insights, company news, and milestones from the evolving world of tokenized markets.
+
+“Reconciliation isn't a technical term. It's the most honest way humans have built trust for six hundred years — we simply wrote it onchain.”
+
+[nombre retirado]
+Bitget CEO
+Article · Nov 30, 2026
+Reality Overtakes Robinhood, Becoming a Top-5 Tokenization Issuer with $200M in AUM
+Article · Nov 06, 2026
+Reality Partners with Merkl to Support rToken Dividend Distribution Across DeFi 
+Article · Oct 26, 2026
+Reality, Aurelion and Bitget Collaborate to Bring a Nasdaq-Listed Gold Treasury Company Onchain
+Explore Insights
+Bring Global Markets to Your Platform
+
+Integrate Reality's tokenized asset infrastructure and give your users direct access to real-world securities through a single API.
+
+Talk to Reality
+Reality © 2026
+Terms of Service
+Privacy Policy
+Cookie Policy
+Disclaimer
+About rTokens
+rTokens are tokenized representations of public equities offered by Reality, designed to provide digital asset market participants with access to traditional equity markets.
+rToken Structure & Asset Backing
+rTokens provide direct economic exposure to the corresponding underlying securities but do not constitute legal ownership of the underlying shares or confer shareholder voting rights. Each rToken is fully backed 1:1 by underlying securities held in segregated custody accounts through FINRA-registered, SIPC-member broker-dealers.
+Eligibility & Jurisdiction
+Reality services and rTokens are available only to eligible users in supported jurisdictions, subject to geographic restrictions, KYC/AML review, sanctions screening and other applicable eligibility requirements. rTokens are not offered to U.S. persons except where permitted by applicable law.
+Risk Disclosure
+Investing in tokenized securities involves risk. Market prices, liquidity and availability may change, and digital asset infrastructure may introduce additional operational and technology risks. Users should review all applicable offering and legal documents before participating.
+Reality Finance
