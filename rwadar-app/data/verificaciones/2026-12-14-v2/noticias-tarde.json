@@ -1,0 +1,222 @@
+{
+ "fecha": "2026-12-14",
+ "nota": "Edición de la tarde del 14/12/2026 con el documento V8 del día: 24 noticias (18 fechadas hoy por su fuente). Lecturas con el lector del proyecto (petición normal, sin eludir bloqueos); las copias no van a Git.",
+ "noticias": [
+  {
+   "id": "ballena-bitcoin-posicion-bajista-hyperliquid",
+   "fuente": "https://api.hyperliquid.xyz/info (POST público: clearinghouseState y userFillsByTime de 0x3ff54fd26855db3758d0b5ae7aed47440c47f705)",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:21:16Z",
+   "sha256Lectura": "7716b11a2aba04dafb9d2f388b277c6e9d05d2f737bc64a64736bf76639c27e7",
+   "sha256Operaciones": "c83c294182418d86f2bb882655e46e5044d957fae5a4f78c7d4f62cb1a8c93ee",
+   "datos": {
+    "tamanoBtc": -1658.20884,
+    "valorUsd": 77154799.12,
+    "precioEntrada": 47320.3,
+    "apalancamiento": "13x margen cruzado",
+    "liquidacionEstimada": 56109.79,
+    "valorCuenta": 17049966.23,
+    "margenUsado": 5934984.55,
+    "pnlNoRealizado": 1312154.26,
+    "tamanoAlas0000UTC": -1363.68577,
+    "precioMarca": 46529.0
+   },
+   "nota": "Blockmetric (fuente del documento) dio 403 y no se elude: las cifras salen de la API pública de Hyperliquid, leída a las 18:21 UTC, y por eso no coinciden con las del documento (72,3 M a las 17:18 UTC). El historial del 12/12 (48,9 M) no se ha podido comprobar y no se publica."
+  },
+  {
+   "id": "tether-bloquea-3800-carteras-2026",
+   "fuente": "https://tether.io/news/tether-froze-more-than-3-7-billion-in-illicit-assets-in-2026-from-north-koreas-binance-hack-to-irans-sanctioned-wallets/",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:16:44Z",
+   "sha256Lectura": "037c6401f08f1cd8d1dcb09da6a58033c6b7b3dab80855a1720ea7cb9c06e1cd"
+  },
+  {
+   "id": "kraken-prestamos-usdc-bitcoin-tydro",
+   "fuente": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:16:49Z",
+   "sha256Lectura": "bc8e1b1c64b16251fb7f64c2822c2884e6cbfd7802d3bfce1534dc7fd0344a2c"
+  },
+  {
+   "id": "etherscan-servidores-atacados",
+   "fuente": "https://status.etherscan.io/",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:17:03Z",
+   "sha256Lectura": "ec7bb7bed51723353f1547cdf1c14c2e68014c1d87f8f93b89637dbccfc359f1"
+  },
+  {
+   "id": "bamboo-suspende-retiradas-australia",
+   "fuente": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:17:08Z",
+   "sha256Lectura": "f729aae6c92946f3da0c8db2892a2f24400b297dca5a921ec652836675c756a0"
+  },
+  {
+   "id": "jcb-pagos-stablecoins-matsuya-ginza",
+   "fuente": "https://www.garage.co.jp/en/pr/release/20261214/",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:17:16Z",
+   "sha256Lectura": "7b47975e69c031d02b765b5d5dc3ecfc9e7f0890108341c2ea37c78488bde788"
+  },
+  {
+   "id": "circle-licencia-brasil-sao-paulo",
+   "fuente": "https://www.circle.com/pressroom/circle-deepens-its-presence-and-institutional-commitment-to-brazil",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:17:59Z",
+   "sha256Lectura": "abbeb7647c96f0ddf6f87f4dcad623f5bd8fa7d56cbe07eb2251a2dcc10139bd"
+  },
+  {
+   "id": "cvm-brasil-amplia-plazo-tokenizacion-2027",
+   "fuente": "https://bitnoticias.com.br/regulacao/cvm-agenda-tokens-2027-11-propostas/",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:18:27Z",
+   "sha256Lectura": "5e8942ff40d97be532d3627365d3f5d22b19e98fdd8e36515a7867f21827f3ee"
+  },
+  {
+   "id": "usdgo-wtgxx-wisdomtree-liquidez",
+   "fuente": "https://ir.wisdomtree.com/news-events/press-releases/detail/820/usdgo-adds-a-source-of-247-liquidity-with-anchorage",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:18:38Z",
+   "sha256Lectura": "f0a9325ef030825666befe988c9f6fc52ace670bc65f4375a01f05bcc759fc31"
+  },
+  {
+   "id": "circle-cctp-activos-tokenizados-varias-redes",
+   "fuente": "https://www.circle.com/blog/what-if-tokenized-assets-could-move-crosschain-from-launch",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:18:43Z",
+   "sha256Lectura": "71243ce9c7ce2ea2dbbb2f3520146a8250ac0bac4c52b5e3cd2af4bbcb8642fe"
+  },
+  {
+   "id": "miller-bono-forestal-tokenizado",
+   "fuente": "https://www.anleihen-finder.de/miller-forst-und-land-gmbh-legt-erstmals-tokenisierte-anleihe-auf-00074996.html",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:18:50Z",
+   "sha256Lectura": "cfe0fe4d52f8381da7165988be685c0fe6909680cbc107d09fe83d515c7eb04d"
+  },
+  {
+   "id": "ondo-hanwha-acciones-tokenizadas-corea",
+   "fuente": "https://ondo.finance/blog/ondo-finance-partners-with-hanwha-asset-management",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:19:05Z",
+   "sha256Lectura": "05aa491618c6894cfa6a86b18a3ce670fd448bf135f6cb7e0e6f189f4ad3aab2"
+  },
+  {
+   "id": "kbank-sbi-remesas-stablecoins-japon-corea",
+   "fuente": "https://www.koreatimes.co.kr/business/banking-finance/20261214/kbank-partners-with-japans-sbi-holdings-for-stablecoin-remittance",
+   "http": 202,
+   "horaUtc": "2026-12-14T18:19:14Z",
+   "sha256Lectura": "f077754a5c7ea947258b1b75774cfb7fcc09f6fc719c055fed734af5b578a010"
+  },
+  {
+   "id": "bitcoin-30000-millones-direcciones-cuanticas",
+   "fuente": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:17:45Z",
+   "sha256Lectura": "00a6fc5ec8e33b96f78c916b801823c81f2a777573fd00d692100a01c52b8689"
+  },
+  {
+   "id": "ethereum-cofundador-dos-dias-cancelar-transferencias",
+   "fuente": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:17:49Z",
+   "sha256Lectura": "072a31cad5a1396ec7d36969418fb9ddf390fa1a5338bc0a8d0e5d7e0737618b"
+  },
+  {
+   "id": "bitmine-6-millones-eth-9500-millones",
+   "fuente": "https://www.bitminetech.io/investor-relations",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:18:21Z",
+   "sha256Lectura": "d3bc4a6a2afded295d4cacb8b38551a29bb2d38fff85dac8271188c2ef7196c1"
+  },
+  {
+   "id": "mindchain-red-pruebas-finanzas-empresas",
+   "fuente": "https://ffnews.com/news/mindwave-innovations-inc-usa-launches-public-testnet-for-mindchain-its-insured-e-b2766340",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:18:16Z",
+   "sha256Lectura": "b6c89ac232b128c378b63b05ce2f1e4feae0d0c2160ed6654762d171226e0bb0"
+  },
+  {
+   "id": "usyc-adelanta-usdy-buidl-tesoro-tokenizado",
+   "fuente": "https://app.rwa.xyz/treasuries",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:17:40Z",
+   "sha256Lectura": "62f89c3f4b924c0152568ac2d119a9190e639751955d5346db99a72f4a49b512"
+  },
+  {
+   "id": "etf-bitcoin-entradas-571-millones",
+   "fuente": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:19:38Z",
+   "sha256Lectura": "f663db3f539e456ecc0024286cff3ba16fbc812e3d02ddb61d285d55cf46d001"
+  },
+  {
+   "id": "ledger-fallo-bitcoin-taproot-versiones-antiguas",
+   "fuente": "https://support.ledger.com/es/article/Ledger-security-update-Bitcoin-Taproot",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:19:48Z",
+   "sha256Lectura": "4f7bc24d7b61e3a5c83a482e48bfd83eccd2cacbd20a6e20996f870991a1082a"
+  },
+  {
+   "id": "banco-francia-dinero-central-valores-token",
+   "fuente": "https://www.bis.org/speeches/20261211-innovation-payments-and-finance",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:19:54Z",
+   "sha256Lectura": "8113c2d35956a4a3732f2a7645c055fea11918e8cd74509410fcfed9a7b19c83"
+  },
+  {
+   "id": "prypco-adi-chain-tokenizacion-inmobiliaria-emiratos",
+   "fuente": "https://www.unlock-bc.com/en/prypco-tokenization-adi-chain-rwa-strategy",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:19:59Z",
+   "sha256Lectura": "9fc7457d30eaf13f09ce28f9def8eb0f6340b1d6ef0185dc2e5b254cbffaa0da"
+  },
+  {
+   "id": "lseg-broadridge-repos-en-cadena",
+   "fuente": "https://www.lseg.com/en/media-centre/press-releases/2026/lseg-and-broadridge-announce-strategic-collaboration-to-advance-onchain-capital-markets",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:20:04Z",
+   "sha256Lectura": "d8861bfcd4cdadd03a83282166cfccdf2db23433a5de5de2461bdf2efa3db39d"
+  },
+  {
+   "id": "kfw-1000-millones-bonos-dlt-2027",
+   "fuente": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/Pressemitteilungen-Details_916736.html",
+   "http": 200,
+   "horaUtc": "2026-12-14T18:20:33Z",
+   "sha256Lectura": "7fd3bc343b3d417834812007d3ec6d65e4915ec18d6345e11219ba5f90eadc77"
+  }
+ ],
+ "fuera": [
+  {
+   "id": "N01 FDIC (stablecoins)",
+   "motivo": "Justia 403 y CoinDesk 429: no se pudo leer la fuente; no se elude."
+  },
+  {
+   "id": "N30 SurancePlus (reaseguro)",
+   "motivo": "GlobeNewswire 403."
+  },
+  {
+   "id": "N37, N54 BitMart, N55 A7, N56 Houlihan Lokey",
+   "motivo": "CoinDesk 429 (límite de peticiones) también al reintentar."
+  },
+  {
+   "id": "Parlamento británico, Coinbase AM (BeInCrypto), Pendle (Crypto Briefing)",
+   "motivo": "403."
+  },
+  {
+   "id": "V7-N04 Francia y Alemania",
+   "motivo": "economie.gouv.fr 403."
+  },
+  {
+   "id": "N09 Lloyds",
+   "motivo": "la página no devolvió el texto del comunicado."
+  },
+  {
+   "id": "N35 Glamsterdam, N52 CFTC (mesa 15/12), Chainlink y S&P (09/12), Payward (10/12), Hylo (12/12), Stellar, N38 redes de RWA.xyz",
+   "motivo": "no caben: la app admite 24 y van las más nuevas del documento primero."
+  },
+  {
+   "id": "Ya publicadas otro día",
+   "motivo": "N08 SEC, N31 NYSE, N32 Ondo y OASER, N43 Figure, N44 plan poscuántico, N46 Broadridge, N47 DTCC, N48 bono de CDP, N50 DBS, N51 Circle Reino Unido, V6-N01 Clearstream y Euroclear, Binance y 3ERA, Nasdaq Latitude, Securitize y Finstreet, Ondo y Cboe, OpenZeppelin y Bitmine."
+  }
+ ]
+}
