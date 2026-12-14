@@ -157,6 +157,42 @@ test('flujo: crea la rama huérfana con la semilla, una foto por día, idempoten
   assert.equal(repo.rama('rev-list', '--count', 'datos-tokenizacion').trim(), '2');
 });
 
+test('foto diaria: una lectura incompleta no se guarda, y una completa sustituye a la incompleta del mismo día', async (t) => {
+  // 14/12/2026: CoinGecko dio una mañana el total sin el crédito privado y el gráfico enseñó una caída que no existía.
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'rwadar-foto-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const destino = path.join(dir, 'tokenizacion-historico.json');
+  fs.copyFileSync(SEMILLA, destino);
+  const idCredito = modelo.TIPOS.find(x => x.clave === 'credito-privado').id;
+  const incompleta = (actualizado) => async () => new Response(JSON.stringify(JSON.parse(COINGECKO)
+    .filter(c => c.id !== idCredito).map(c => ({ ...c, updated_at: actualizado, market_cap: c.id === modelo.TOTAL.id ? c.market_cap * 0.43 : c.market_cap }))), { status: 200 });
+  const correr = async (fetchImpl, ahora) => { const registro = []; const codigo = await principal([destino], { entorno: {}, fetchImpl, esperar: async () => {}, ahora: () => ahora, log: m => registro.push(m), error: m => registro.push(m) }); return { codigo, registro }; };
+  // Día 2 con una lectura sin el crédito privado: error y el archivo no cambia.
+  const antes = fs.readFileSync(destino, 'utf8');
+  let r = await correr(incompleta('2026-11-11T06:20:00.000Z'), Date.parse('2026-11-11T06:23:30Z'));
+  assert.equal(r.codigo, 1, r.registro.join('\n'));
+  assert.match(r.registro.join('\n'), /incompleta \(faltan: credito-privado\)\. No se escribe nada\./);
+  assert.equal(fs.readFileSync(destino, 'utf8'), antes);
+  // Si una foto incompleta ya estaba guardada (como la del 14/12), una lectura posterior y completa la sustituye.
+  const h = modelo.validarHistorico(JSON.parse(antes));
+  const buena = h.fotos.at(-1);
+  const mala = { ...buena, fecha: '2026-11-11', actualizado: '2026-11-11T06:20:00.000Z', total: { valor: Math.round(buena.total.valor * 0.43), cambio24h: null },
+    tipos: Object.fromEntries(Object.entries(buena.tipos).filter(([clave]) => clave !== 'credito-privado')) };
+  fs.writeFileSync(destino, modelo.serializarHistorico({ ...h, fotos: [...h.fotos, mala] }));
+  r = await correr(coingecko('2026-11-11T18:00:00.000Z', 1.01), Date.parse('2026-11-11T18:05:00Z'));
+  assert.equal(r.codigo, 0, r.registro.join('\n'));
+  assert.match(r.registro.join('\n'), /Sustituida la foto del/);
+  let fotos = modelo.validarHistorico(JSON.parse(fs.readFileSync(destino, 'utf8'))).fotos;
+  assert.deepEqual(fotos.map(f => f.fecha), ['2026-11-10', '2026-11-11']);
+  assert.equal(fotos[1].actualizado, '2026-11-11T18:00:00.000Z');
+  assert.ok(fotos[1].tipos['credito-privado']);
+  // Y una foto de hoy que estaba bien no se toca, aunque llegue otra lectura más tarde.
+  r = await correr(coingecko('2026-11-11T20:00:00.000Z', 1.02), Date.parse('2026-11-11T20:05:00Z'));
+  assert.equal(r.codigo, 0);
+  fotos = modelo.validarHistorico(JSON.parse(fs.readFileSync(destino, 'utf8'))).fotos;
+  assert.equal(fotos[1].actualizado, '2026-11-11T18:00:00.000Z');
+});
+
 test('publicar.yml lleva el histórico de la rama fuera del árbol; sin rama, la semilla', async (t) => {
   const repo = repoDePrueba();
   t.after(() => fs.rmSync(repo.dir, { recursive: true, force: true }));
