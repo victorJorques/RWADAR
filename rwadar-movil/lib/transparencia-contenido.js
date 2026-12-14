@@ -1287,6 +1287,31 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
+  "miller-f1-token": {
+    "verificadaEl": "2026-12-14",
+    "anadidaEl": "2026-12-14",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "La emite directamente una empresa forestal, no una entidad financiera; la página no nombra supervisor.",
+      "fuente": {
+        "titulo": "Miller Forst & Land · portada",
+        "url": "https://forst-und-land.de/"
+      },
+      "consultadaEl": "2026-12-14"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Solo hay una hoja informativa del valor en alemán, sin folleto aprobado ni KID en castellano.",
+      "fuente": {
+        "titulo": "Miller Forst & Land · proyecto Miller F1",
+        "url": "https://forst-und-land.de/aktuelles-projekt/"
+      },
+      "consultadaEl": "2026-12-14"
+    },
+    "minimoCorto": "500 €",
+    "salidaCorta": "Al vencimiento (2036)",
+    "puntos": []
+  },
   "mtbill": {
     "verificadaEl": "2026-11-26",
     "anadidaEl": "2026-09-30",
@@ -1389,6 +1414,39 @@ export const TRANSPARENCIA_POR_SLUG = {
         "fuente": {
           "titulo": "OSL · Taikang Kaitai USD Money Market Fund",
           "url": "https://www.osl.com/hk-en/bits/article/osl-taikang-kaitai-usd-money-market-fund"
+        }
+      }
+    ]
+  },
+  "ownitnow-own1": {
+    "verificadaEl": "2026-12-14",
+    "anadidaEl": "2026-12-14",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "La emite directamente una empresa inmobiliaria, no una entidad financiera; la FMA aprobó el folleto, no el producto.",
+      "fuente": {
+        "titulo": "OWNITNOW · aviso legal",
+        "url": "https://ownitnow.at/"
+      },
+      "consultadaEl": "2026-12-14"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Hay folleto de crecimiento de la UE aprobado en Austria; no consta que se haya notificado a España ni KID en castellano.",
+      "fuente": {
+        "titulo": "OWNITNOW · condiciones del OWN1",
+        "url": "https://ownitnow.at/terms"
+      },
+      "consultadaEl": "2026-12-14"
+    },
+    "minimoCorto": "1.000 €",
+    "salidaCorta": "Al vencimiento (2036)",
+    "puntos": [
+      {
+        "texto": "Folleto aprobado por la FMA",
+        "fuente": {
+          "titulo": "OWNITNOW · aviso legal",
+          "url": "https://ownitnow.at/"
         }
       }
     ]

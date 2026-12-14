@@ -2,8 +2,8 @@
   "versionEsquema": 1,
   "nota": "Datos editoriales de RWAdar para la tarjeta y la ficha: puntos fuertes comprobados, textos cortos y dos de las cinco comprobaciones de transparencia (las otras tres se calculan con el catálogo). No es una recomendación de inversión. Se revisa en cada ciclo del catálogo: una oferta cuya verificadaEl no coincida con la del catálogo no enseña nada de esto.",
   "revisadoEl": "2026-12-14",
-  "lote": "2026-12-14",
-  "revisionCatalogo": "077bd9f4-7fe5-3105-83d4-5cbf67305610",
+  "lote": "2026-12-14.2",
+  "revisionCatalogo": "9609fb24-e0ab-2c9c-a6c8-0e6afbb63b19",
   "revision": {
     "evaluacion": "workflow «criterios-documentacion» (2 evaluadores y 1 escéptico por oferta con algún sí, 03/11/2026)",
     "decision": "Claude como CEO, con Víctor (03/11/2026)"
@@ -2382,6 +2382,64 @@
           }
         }
       ]
+    },
+    "ownitnow-own1": {
+      "verificadaEl": "2026-12-14",
+      "anadidaEl": "2026-12-14",
+      "supervisada": {
+        "cumple": false,
+        "motivo": "La emite directamente una empresa inmobiliaria, no una entidad financiera; la FMA aprobó el folleto, no el producto.",
+        "fuente": {
+          "titulo": "OWNITNOW · aviso legal",
+          "url": "https://ownitnow.at/"
+        },
+        "consultadaEl": "2026-12-14"
+      },
+      "documentoEspana": {
+        "cumple": false,
+        "motivo": "Hay folleto de crecimiento de la UE aprobado en Austria; no consta que se haya notificado a España ni KID en castellano.",
+        "fuente": {
+          "titulo": "OWNITNOW · condiciones del OWN1",
+          "url": "https://ownitnow.at/terms"
+        },
+        "consultadaEl": "2026-12-14"
+      },
+      "minimoCorto": "1.000 €",
+      "salidaCorta": "Al vencimiento (2036)",
+      "puntos": [
+        {
+          "texto": "Folleto aprobado por la FMA",
+          "fuente": {
+            "titulo": "OWNITNOW · aviso legal",
+            "url": "https://ownitnow.at/"
+          }
+        }
+      ]
+    },
+    "miller-f1-token": {
+      "verificadaEl": "2026-12-14",
+      "anadidaEl": "2026-12-14",
+      "supervisada": {
+        "cumple": false,
+        "motivo": "La emite directamente una empresa forestal, no una entidad financiera; la página no nombra supervisor.",
+        "fuente": {
+          "titulo": "Miller Forst & Land · portada",
+          "url": "https://forst-und-land.de/"
+        },
+        "consultadaEl": "2026-12-14"
+      },
+      "documentoEspana": {
+        "cumple": false,
+        "motivo": "Solo hay una hoja informativa del valor en alemán, sin folleto aprobado ni KID en castellano.",
+        "fuente": {
+          "titulo": "Miller Forst & Land · proyecto Miller F1",
+          "url": "https://forst-und-land.de/aktuelles-projekt/"
+        },
+        "consultadaEl": "2026-12-14"
+      },
+      "minimoCorto": "500 €",
+      "salidaCorta": "Al vencimiento (2036)",
+      "puntos": []
     }
   }
 }

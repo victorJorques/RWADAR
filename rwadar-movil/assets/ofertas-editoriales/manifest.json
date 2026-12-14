@@ -887,6 +887,26 @@
       "revisadoEl": "2026-12-10"
     },
     {
+      "slug": "miller-f1-token",
+      "categoria": "Materias primas",
+      "archivo": "oferta-miller-f1-token.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 100536,
+      "hashSha256": "e7c6d2b86f896ef34d12144125fd6f1dc497b1331a52859f69cbd3e805634166",
+      "alt": "Ilustración editorial de una plantación forestal joven en hileras sobre tierra roja en el este de Paraguay, imagen genérica; no la plantación del emisor, imagen generada con IA. Pasos: compras el token; cobras intereses cada año; cobras al vencimiento. No es una foto del activo real.",
+      "concepto": "una plantación forestal joven en hileras sobre tierra roja en el este de Paraguay, imagen genérica; no la plantación del emisor",
+      "pasos": [
+        "Compras el token",
+        "Cobras intereses cada año",
+        "Cobras al vencimiento"
+      ],
+      "lugar": "Paraguay",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
       "slug": "mtbill",
       "categoria": "Tesoro y fondos",
       "archivo": "oferta-mtbill.webp",
@@ -942,6 +962,26 @@
         "Reembolsas en la app"
       ],
       "lugar": "Hong Kong",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "ownitnow-own1",
+      "categoria": "Inmobiliario",
+      "archivo": "oferta-ownitnow-own1.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 70154,
+      "hashSha256": "c6c58bed9e938f4e62919167f8d449602cb52bc2d573fa8bf13d210c3b1edb6b",
+      "alt": "Ilustración editorial de un edificio de viviendas de alquiler de cinco plantas en un barrio residencial de Viena, imagen genérica; no un inmueble del emisor, imagen generada con IA. Pasos: compras el bono en token; cobras intereses cada semestre; cobras al vencimiento. No es una foto del activo real.",
+      "concepto": "un edificio de viviendas de alquiler de cinco plantas en un barrio residencial de Viena, imagen genérica; no un inmueble del emisor",
+      "pasos": [
+        "Compras el bono en token",
+        "Cobras intereses cada semestre",
+        "Cobras al vencimiento"
+      ],
+      "lugar": "Viena · Austria",
       "origen": "foto-generada",
       "modelo": "RealVisXL V5.0 Lightning (SG161222)",
       "revisadoEl": "2026-12-10"

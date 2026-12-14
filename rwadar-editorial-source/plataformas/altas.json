@@ -50,6 +50,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "assetra": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
+    },
     "avenkira": {
       "anadidaEl": "2026-12-12",
       "lote": "2026-12-12-v2"
@@ -98,6 +102,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "bluprynt": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
+    },
     "bny-dreyfus": {
       "anadidaEl": "2026-12-04",
       "lote": "2026-12-04-v2"
@@ -118,6 +126,10 @@
       "anadidaEl": "2026-12-03",
       "lote": "2026-12-03-v2"
     },
+    "broadridge": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
+    },
     "caceis": {
       "anadidaEl": "2026-12-04",
       "lote": "2026-12-04-v2"
@@ -137,6 +149,10 @@
     "chinaamc-hk": {
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
+    },
+    "clear-street": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
     },
     "cmu-omniclear": {
       "anadidaEl": "2026-12-04",
@@ -185,6 +201,14 @@
     "dtcc": {
       "anadidaEl": "2026-12-01",
       "lote": "2026-12-01.2-v2"
+    },
+    "elviria": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
+    },
+    "espetopia": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
     },
     "estating": {
       "anadidaEl": "2026-11-26",
@@ -286,9 +310,17 @@
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
     },
+    "kryptofanten": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
+    },
     "kucoin": {
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
+    },
+    "landhive": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
     },
     "landtoken": {
       "anadidaEl": "2026-12-12",
@@ -338,6 +370,10 @@
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
     },
+    "miller-forst-land": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
+    },
     "minos-securities": {
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
@@ -349,6 +385,10 @@
     "nexfolio": {
       "anadidaEl": "2026-12-12",
       "lote": "2026-12-12-v2"
+    },
+    "nexis": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
     },
     "nomura-securities": {
       "anadidaEl": "2026-11-29",
@@ -394,9 +434,17 @@
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27.2-v2"
     },
+    "ownitnow": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
+    },
     "oztokenize": {
       "anadidaEl": "2026-12-06",
       "lote": "2026-12-06-v2"
+    },
+    "pala": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
     },
     "panthertrade": {
       "anadidaEl": "2026-12-02",
@@ -405,6 +453,10 @@
     "pax-gold": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
+    },
+    "piece": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
     },
     "plume": {
       "anadidaEl": "2026-12-03",
@@ -442,6 +494,10 @@
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
     },
+    "realtyx": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
+    },
     "redstone": {
       "anadidaEl": "2026-12-03",
       "lote": "2026-12-03-v2"
@@ -478,6 +534,10 @@
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
     },
+    "settlemint": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
+    },
     "seturion": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
@@ -489,6 +549,10 @@
     "sharegain": {
       "anadidaEl": "2026-12-03",
       "lote": "2026-12-03-v2"
+    },
+    "sinq": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
     },
     "spiko": {
       "anadidaEl": "2026-09-21",
@@ -569,6 +633,10 @@
     "tribe": {
       "anadidaEl": "2026-12-01",
       "lote": "2026-12-01.2-v2"
+    },
+    "tytl": {
+      "anadidaEl": "2026-12-14",
+      "lote": "2026-12-14.2-v2"
     },
     "tzero": {
       "anadidaEl": "2026-09-21",
