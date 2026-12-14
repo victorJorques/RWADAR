@@ -490,7 +490,10 @@ test('la configuración conserva el producto nuevo y falla cerrado', () => {
   const ubicacion = app.plugins.find((p) => Array.isArray(p) && p[0] === 'expo-location');
   assert.ok(ubicacion, 'falta el plugin de ubicación');
   assert.match(ubicacion[1].locationWhenInUsePermission, /una sola vez.*No la guarda ni la envía/);
-  for (const clave of ['locationAlwaysAndWhenInUsePermission', 'locationAlwaysPermission', 'motionUsagePermission',
+  // iOS (14/12/2026): Apple rechaza el binario sin NSMotionUsageDescription
+  // (ITMS-90683) aunque la app no use el movimiento: lleva un texto que lo dice.
+  assert.match(ubicacion[1].motionUsagePermission, /no usa los datos de movimiento/);
+  for (const clave of ['locationAlwaysAndWhenInUsePermission', 'locationAlwaysPermission',
     'isIosBackgroundLocationEnabled', 'isAndroidBackgroundLocationEnabled', 'isAndroidForegroundServiceEnabled']) {
     assert.equal(ubicacion[1][clave], false, `${clave} tiene que ir apagado`);
   }
