@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Noticias del 14/12 con el documento del día (24) y arreglo de la foto diaria del gráfico",
+  "nota": "Catálogo 2026-12-14.2 aplicado y sincronizado (17 plataformas y 2 ofertas; Mesh fuera)",
   "revisionAprobada": {
-    "commit": "60d2b304092b27d7067d700889baceff3748919e",
-    "contenidoSha256": "sha256:0d0f6047d0e46b023628a89ba984f1fe11da02a4b93df765cf7a4da928661dc9",
+    "commit": "820b00c63455a4e3582efea7e32346e2a35cfc21",
+    "contenidoSha256": "sha256:04d105e12271ba9d5150dae8faa8405cff95e5fb77545a19cc88b97242850754",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
