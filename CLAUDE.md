@@ -30,8 +30,12 @@ base en línea, la OTA y la visibilidad siguen pidiendo la orden de Víctor (aba
 - Web en `rwadar.app` y app de Android. **En iPhone no hay app: es la web, también añadida a la pantalla de inicio, y
   es lo que usa Víctor.** Lo que él ve es la web del móvil. Además: Academy gratis con cuenta, noticias del sector,
   gráfico del mercado y avisos.
-- **De dónde nace RWAdar y adónde quiere llegar, con las palabras de Víctor: todavía no está escrito en el repositorio.**
-  No se inventa. Cuando Víctor lo cuente, se copia aquí tal cual.
+- **De dónde nace RWAdar y adónde quiere llegar** (Víctor, 14/12/2026, con sus palabras): «Nace de la idea de tres
+  amigos por mejorar su vida y la de los demás, vimos una oportunidad y nos lanzamos a ello, buscamos hacer el booking
+  de la tokenización».
+  - Interpretación de Claude, no palabras de Víctor: la meta es ser el sitio al que se va primero para encontrar y
+    comparar todo lo que hay en tokenización, igual de fácil de usar para cualquiera. Cada decisión se mide con eso:
+    ¿hace RWAdar más completo, más claro y más al día para quien entra? Si Víctor lo matiza, manda lo que él diga.
 
 ### Cultura: cómo se trabaja aquí
 

@@ -13,8 +13,9 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Qué se hizo:** sección nueva al principio de `CLAUDE.md`, «Lo que siempre hay que tener presente»: el papel, qué
   es RWAdar y para qué, la cultura (8 puntos), el día de un vistazo, imágenes realistas, noticias, notificaciones y
   la lista de antes de decir «hecho». Las órdenes de antes siguen debajo, sin tocar. `AGENTS.md` manda leerla primero.
-- **Falta, y solo lo puede dar Víctor:** de dónde nace RWAdar y su visión, con sus palabras. No está escrito en el
-  repositorio y no se inventa; en cuanto lo cuente, se copia tal cual en esa sección.
+- **De dónde nace RWAdar y su visión, ya en esa sección con las palabras de Víctor (14/12):** «Nace de la idea de tres
+  amigos por mejorar su vida y la de los demás, vimos una oportunidad y nos lanzamos a ello, buscamos hacer el booking
+  de la tokenización». Debajo va una interpretación de Claude, marcada como tal.
 - **Regla:** cada corrección de Víctor se escribe en esa sección el mismo día.
 - **OTA de la 116, enviada:** «OTA Android» 49355668108 (14/12, 18:04 UTC), correcta: pruebas de la app,
   compatibilidad con el APK instalado y envío al canal production.
