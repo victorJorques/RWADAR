@@ -1,0 +1,16 @@
+# Entrega 2026-12-14.2 · no va a Git: lo que Python deja al ejecutar y las copias de fuentes que no se citan
+# en lo publicado (se quedan en disco con su SHA-256 en las lecturas).
+__pycache__/
+fuentes/andx-offerings.txt
+fuentes/caliber-*.txt
+fuentes/domo-lor-1.txt
+fuentes/liqi-tokens.txt
+fuentes/mb-*.txt
+fuentes/miller-anleihen.txt
+fuentes/rwabrasil.txt
+grupos/plataformas/fuentes/domoblock-*.txt
+grupos/plataformas/fuentes/latitude-nasdaq.txt
+grupos/plataformas/fuentes/mercado-bitcoin-oferta.txt
+grupos/plataformas/fuentes/rwatech-blocksquare.txt
+grupos/plataformas/fuentes/surance-web.txt
+grupos/plataformas/fuentes/tydro-*.txt

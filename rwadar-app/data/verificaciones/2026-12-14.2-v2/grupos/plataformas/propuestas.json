@@ -1,0 +1,1418 @@
+{
+ "fecha": "2026-12-14",
+ "altas": [
+  {
+   "slug": "landhive",
+   "nombre": "LANDHIVE",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "union-europea",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "Ethereum",
+    "web": "https://landhive.io/",
+    "aval": "Su web la firma LANDHIVE GmbH, de Zúrich, y no declara ninguna licencia financiera ni supervisor. Dice que estructura cada captación en una sociedad propia del proyecto y que representa a los inversores con valores digitales en una cadena de bloques.",
+    "nota": "Plataforma suiza que tokeniza promociones inmobiliarias del Reino Unido y de la UE: ofrece a promotores captar capital y a inversores entrar en rentas o en promociones concretas. Cita como pruebas un piloto de alquiler en Brighton y la venta de un edificio en Madrid liquidada en Ethereum. Hoy no tiene una captación abierta comprobada en RWAdar."
+   },
+   "avalEn": "Its website is signed LANDHIVE GmbH, of Zurich, and declares no financial licence or supervisor. It says it structures each raise in a project company of its own and represents investors with digital securities on a blockchain.",
+   "notaEn": "A Swiss platform that tokenises real estate developments in the United Kingdom and the EU: it lets developers raise capital and investors back rental income or specific developments. It cites a rental pilot in Brighton and the sale of a building in Madrid settled on Ethereum. RWAdar has not confirmed any raise open today.",
+   "fuentes": [
+    {
+     "id": "landhive-web",
+     "tipo": "empresa",
+     "titulo": "LANDHIVE · Portada (servicios, proyectos y pie legal)",
+     "url": "https://landhive.io/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    },
+    {
+     "id": "landhive-developers",
+     "tipo": "empresa",
+     "titulo": "LANDHIVE · Para promotores (cómo se estructura una captación)",
+     "url": "https://landhive.io/developers",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "landhive-web": [
+     "Invest\\ fractionally\\ in\\ completed,\\ income\\-producing\\ properties\\ and\\ receive\\ your\\ share\\ of\\ the\\ rental\\ income\\ generated\\.",
+     "LANDHIVE\\ has\\ put\\ real\\ estate\\ on\\-chain\\ in\\ the\\ UK\\ and\\ the\\ EU",
+     "Madrid\\ Puerta\\ Angel",
+     "LANDHIVE\\ GmbH\\ ·\\ Gustav\\-Gull\\-Platz\\ 11,\\ 8004\\ Zürich,\\ Switzerland"
+    ],
+    "landhive-developers": [
+     "LANDHIVE\\ structures\\ the\\ raise\\ around\\ a\\ specific\\ project,\\ usually\\ held\\ in\\ its\\ own\\ special\\ purpose\\ vehicle\\ \\(SPV\\),\\ and\\ represents\\ investors’\\ interests\\ as\\ digital\\ securities\\ recorded\\ on\\ a\\ blockchain\\.",
+     "We\\ work\\ with\\ developments\\ in\\ the\\ United\\ Kingdom\\ and\\ the\\ EU;\\ our\\ current\\ projects\\ are\\ in\\ the\\ UK\\ and\\ Spain\\.",
+     "Investors\\ verified\\ with\\ KYC\\ or\\ KYB\\ before\\ they\\ can\\ invest"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web enseña sus vías para invertir (rentas de inmuebles terminados, promociones y acceso para inversores acreditados) y dice que sus proyectos actuales están en el Reino Unido y en España.",
+     "fuentes": [
+      "landhive-web",
+      "landhive-developers"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "La web la firma LANDHIVE GmbH (Zúrich, UID CHE-473.098.267) y no declara licencia financiera ni supervisor.",
+     "fuentes": [
+      "landhive-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Dice que verifica la identidad de cada inversor antes de invertir; no publica desde qué países se puede entrar ni un mínimo.",
+     "fuentes": [
+      "landhive-developers"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "No declara licencia ni supervisor: lo que dice de sus proyectos es lo que cuenta la empresa.",
+      "fuentes": [
+       "landhive-web"
+      ]
+     },
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "Promociones en construcción: si la obra se retrasa o no se vende, puedes perder parte o todo.",
+      "fuentes": [
+       "landhive-developers"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web enseña sus vías para invertir (rentas de inmuebles terminados, promociones y acceso para inversores acreditados) y dice que sus proyectos actuales están en el Reino Unido y en España.": "Its website shows its ways in (income from completed properties, developments and access for accredited investors) and says its current projects are in the UK and Spain.",
+    "La web la firma LANDHIVE GmbH (Zúrich, UID CHE-473.098.267) y no declara licencia financiera ni supervisor.": "The website is signed LANDHIVE GmbH (Zurich, UID CHE-473.098.267) and declares no financial licence or supervisor.",
+    "Dice que verifica la identidad de cada inversor antes de invertir; no publica desde qué países se puede entrar ni un mínimo.": "It says it verifies each investor’s identity before they invest; it does not publish from which countries you can join or a minimum.",
+    "No declara licencia ni supervisor: lo que dice de sus proyectos es lo que cuenta la empresa.": "It declares no licence or supervisor: what it says about its projects is the company’s own account.",
+    "Promociones en construcción: si la obra se retrasa o no se vende, puedes perder parte o todo.": "Developments under construction: if the works are delayed or the units do not sell, you can lose part or all of your money."
+   }
+  },
+  {
+   "slug": "nexis",
+   "nombre": "Nexis",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "espana",
+    "actor": "Marketplace",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.nexis.fund/",
+    "aval": "Su web no declara ninguna licencia financiera ni supervisor; dice tener un asesor regulatorio y que su mercado secundario será «regulado», sin decir quién lo regula.",
+    "nota": "Plataforma en castellano de inmobiliario prime tokenizado para promotores, inversores profesionales y gestores de cartera: estructura y tokeniza vehículos, da seguimiento a los inversores y anuncia un mercado secundario. Dice haber originado 65 millones de euros en 9 activos; hoy muestra un proyecto activo, el NH Collection Al Marjan Island (Emiratos)."
+   },
+   "avalEn": "Its website declares no financial licence or supervisor; it says it has a regulatory adviser and that its secondary market will be “regulated”, without saying by whom.",
+   "notaEn": "A Spanish-language platform for tokenised prime real estate for developers, professional investors and portfolio managers: it structures and tokenises vehicles, reports to investors and announces a secondary market. It says it has originated 65 million euros across 9 assets; today it shows one active project, NH Collection Al Marjan Island (UAE).",
+   "fuentes": [
+    {
+     "id": "nexis-web",
+     "tipo": "empresa",
+     "titulo": "Nexis · Portada (servicios, cifras y proyecto activo)",
+     "url": "https://www.nexis.fund/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "nexis-web": [
+     "para\\ promotores,\\ inversores\\ profesionales\\ y\\ gestores\\ de\\ cartera",
+     "€65M\\ VOLUMEN\\ ORIGINADO\\ 9\\ ACTIVOS",
+     "Un\\ proyecto\\ activo\\ en\\ la\\ plataforma\\ NH\\ Collection\\ Al\\ Marjan\\ Island\\ Ras\\ Al\\ Khaimah,\\ EAU",
+     "El\\ Marketplace\\ regulado\\ de\\ NEXIS\\ te\\ dará\\ un\\ mercado\\ secundario\\ estructurado",
+     "Regulatory\\ Advisor"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web presenta sus servicios (estructuración, tokenización, seguimiento y mercado secundario anunciado) y un proyecto activo en Ras Al Khaimah.",
+     "fuentes": [
+      "nexis-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "No declara licencia ni supervisor; el «Marketplace regulado» que menciona es un plan y no dice quién lo regularía.",
+     "fuentes": [
+      "nexis-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Se dirige a inversores profesionales y gestores de cartera; no publica mínimos ni desde qué países se puede invertir.",
+     "fuentes": [
+      "nexis-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "Pensada para inversores profesionales y gestores de cartera, no para el pequeño ahorrador.",
+      "fuentes": [
+       "nexis-web"
+      ]
+     },
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "No identifica sociedad ni supervisor: las cifras de su web son las que da la empresa.",
+      "fuentes": [
+       "nexis-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web presenta sus servicios (estructuración, tokenización, seguimiento y mercado secundario anunciado) y un proyecto activo en Ras Al Khaimah.": "Its website presents its services (structuring, tokenisation, reporting and an announced secondary market) and one active project in Ras Al Khaimah.",
+    "No declara licencia ni supervisor; el «Marketplace regulado» que menciona es un plan y no dice quién lo regularía.": "It declares no licence or supervisor; the “regulated Marketplace” it mentions is a plan and it does not say who would regulate it.",
+    "Se dirige a inversores profesionales y gestores de cartera; no publica mínimos ni desde qué países se puede invertir.": "It targets professional investors and portfolio managers; it does not publish minimums or from which countries you can invest.",
+    "Pensada para inversores profesionales y gestores de cartera, no para el pequeño ahorrador.": "Designed for professional investors and portfolio managers, not for small savers.",
+    "No identifica sociedad ni supervisor: las cifras de su web son las que da la empresa.": "It identifies no company or supervisor: the figures on its website are the company’s own."
+   }
+  },
+  {
+   "slug": "sinq",
+   "nombre": "SINQ",
+   "publica": {
+    "categoria_slug": "materias-primas",
+    "region_slug": "africa",
+    "actor": "Emisor",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://sinqtoken.com/",
+    "aval": "Su web dice que SINQ es filial de Starseed Global FZCO y que su asesoría legal y regulatoria es de un despacho externo; no declara ninguna licencia financiera propia.",
+    "nota": "Plataforma de financiación privada de proyectos mineros, administrada con registros en contratos inteligentes. Hoy ofrece una financiación con garantía, a tipo fijo, para la mina de cobre Sinclair (Namibia), con un objetivo de 50 millones de dólares. Solo para inversores institucionales y profesionales."
+   },
+   "avalEn": "Its website says SINQ is a subsidiary of Starseed Global FZCO and that its legal and regulatory advice comes from an outside firm; it declares no financial licence of its own.",
+   "notaEn": "A private financing platform for mining projects, run with smart-contract registries. Today it offers a secured, fixed-rate financing for the Sinclair copper mine (Namibia), targeting 50 million dollars. Institutional and professional investors only.",
+   "fuentes": [
+    {
+     "id": "sinq-web",
+     "tipo": "empresa",
+     "titulo": "SINQ · Portada (financiación de la mina Sinclair y pie legal)",
+     "url": "https://sinqtoken.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "sinq-web": [
+     "designed\\ for\\ institutional\\ and\\ professional\\ investors\\ only",
+     "TARGET\\ CAPITAL\\ RAISE\\ \\$50M\\ USD",
+     "Located\\ in\\ the\\ Republic\\ of\\ Namibia,\\ the\\ Sinclair\\ Copper\\ Mine",
+     "This\\ website\\ is\\ for\\ informational\\ purposes\\ only\\ and\\ is\\ intended\\ for\\ institutional\\ and\\ professional\\ investors\\.",
+     "A\\ wholly\\ owned\\ subsidiary\\ of\\ Starseed\\ Global\\ FZCO"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web presenta una financiación privada con garantía para la mina de cobre Sinclair, en Namibia, con un objetivo de 50 millones de dólares y rendimientos fijos por tramos.",
+     "fuentes": [
+      "sinq-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Se identifica como filial de Starseed Global FZCO y no declara licencia financiera ni supervisor.",
+     "fuentes": [
+      "sinq-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Solo para inversores institucionales y profesionales, previa solicitud de la documentación; no publica mínimo ni países.",
+     "fuentes": [
+      "sinq-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "Solo para inversores institucionales y profesionales.",
+      "fuentes": [
+       "sinq-web"
+      ]
+     },
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "Financia el desarrollo de una mina: depende del precio del cobre y de que el proyecto avance.",
+      "fuentes": [
+       "sinq-web"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Proyecto en Namibia y sociedad fuera de la UE: sin folleto ni KID europeos y fuera de la supervisión de la CNMV.",
+      "fuentes": [
+       "sinq-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web presenta una financiación privada con garantía para la mina de cobre Sinclair, en Namibia, con un objetivo de 50 millones de dólares y rendimientos fijos por tramos.": "Its website presents a secured private financing for the Sinclair copper mine in Namibia, targeting 50 million dollars with tiered fixed returns.",
+    "Se identifica como filial de Starseed Global FZCO y no declara licencia financiera ni supervisor.": "It identifies itself as a subsidiary of Starseed Global FZCO and declares no financial licence or supervisor.",
+    "Solo para inversores institucionales y profesionales, previa solicitud de la documentación; no publica mínimo ni países.": "Institutional and professional investors only, on request for the documents; it publishes no minimum or countries.",
+    "Solo para inversores institucionales y profesionales.": "Institutional and professional investors only.",
+    "Financia el desarrollo de una mina: depende del precio del cobre y de que el proyecto avance.": "It finances a mine’s development: it depends on the copper price and on the project moving forward.",
+    "Proyecto en Namibia y sociedad fuera de la UE: sin folleto ni KID europeos y fuera de la supervisión de la CNMV.": "A project in Namibia and a company outside the EU: no European prospectus or KID and outside CNMV supervision."
+   }
+  },
+  {
+   "slug": "tytl",
+   "nombre": "TYTL",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "ee-uu",
+    "actor": "Emisor",
+    "acceso": "Acreditado",
+    "ticket": "No aplica",
+    "cadenas": "Solana",
+    "web": "https://tytl.ai/",
+    "aval": "Su web dice que los tokens TYTL solo se ofrecen a inversores acreditados verificados, según la Regla 506(c) de la Regulación D de EE. UU., a través de un bróker registrado; la custodia es de Anchorage Digital Bank. Es una exención de registro, no una licencia de la plataforma.",
+    "nota": "Plataforma de EE. UU. que convierte participaciones y deuda de viviendas en valores digitales en Solana. Su token TYTL da una parte del valor de viviendas de más de un millón de dólares y publica cada día su valor por token. Solo para inversores acreditados de EE. UU.; anuncia otro token, BHEI, para el primer trimestre de 2027."
+   },
+   "avalEn": "Its website says TYTL tokens are offered only to verified accredited investors, under Rule 506(c) of US Regulation D, through a registered broker-dealer; custody is with Anchorage Digital Bank. That is a registration exemption, not a licence for the platform.",
+   "notaEn": "A US platform that turns home equity and debt into digital securities on Solana. Its TYTL token gives a share of the value of homes worth over a million dollars and publishes its value per token every day. US accredited investors only; it announces another token, BHEI, for the first quarter of 2027.",
+   "fuentes": [
+    {
+     "id": "tytl-web",
+     "tipo": "empresa",
+     "titulo": "TYTL · Portada (tokens, socios y aviso legal)",
+     "url": "https://tytl.ai/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "tytl-web": [
+     "TYTL\\ Token,\\ open\\ to\\ verified\\ accredited\\ investors",
+     "Fractional\\ deeded\\ equity\\ ·\\ \\$1M\\+\\ homes",
+     "BHEI\\ Token\\ LAUNCHING\\ Q1\\ 2027",
+     "TYTL\\ tokens\\ are\\ offered\\ only\\ to\\ verified\\ accredited\\ investors\\ under\\ Rule\\ 506\\(c\\)\\ of\\ Regulation\\ D,\\ through\\ a\\ registered\\ broker\\-dealer\\.",
+     "TYTL\\ Corp,\\ in\\ partnership\\ with\\ Beeline\\ and\\ Anchorage\\ Digital\\ Bank\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web marca el token TYTL como abierto a inversores acreditados verificados y publica cada día su valor por token; el token BHEI aún no ha salido.",
+     "fuentes": [
+      "tytl-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Dice que vende con la exención de la Regla 506(c) de la Regulación D a través de un bróker registrado, que no nombra. No lo hemos comprobado en un registro.",
+     "fuentes": [
+      "tytl-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Solo inversores acreditados verificados (norma de EE. UU.); no publica mínimo ni si admite inversores de fuera de EE. UU.",
+     "fuentes": [
+      "tytl-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "Solo para inversores acreditados de EE. UU.: no es para particulares en España.",
+      "fuentes": [
+       "tytl-web"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Valores de EE. UU. sin folleto ni KID europeos y fuera de la supervisión de la CNMV.",
+      "fuentes": [
+       "tytl-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web marca el token TYTL como abierto a inversores acreditados verificados y publica cada día su valor por token; el token BHEI aún no ha salido.": "Its website marks the TYTL token as open to verified accredited investors and publishes its value per token every day; the BHEI token has not launched yet.",
+    "Dice que vende con la exención de la Regla 506(c) de la Regulación D a través de un bróker registrado, que no nombra. No lo hemos comprobado en un registro.": "It says it sells under the Rule 506(c) Regulation D exemption through a registered broker-dealer, which it does not name. We have not checked this in a register.",
+    "Solo inversores acreditados verificados (norma de EE. UU.); no publica mínimo ni si admite inversores de fuera de EE. UU.": "Verified accredited investors only (a US rule); it does not publish a minimum or whether it accepts investors outside the US.",
+    "Solo para inversores acreditados de EE. UU.: no es para particulares en España.": "US accredited investors only: not for retail investors in Spain.",
+    "Valores de EE. UU. sin folleto ni KID europeos y fuera de la supervisión de la CNMV.": "US securities with no European prospectus or KID and outside CNMV supervision."
+   }
+  },
+  {
+   "slug": "clear-street",
+   "nombre": "Clear Street",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "Avalanche",
+    "web": "https://clearstreet.io/",
+    "aval": "Su comunicado del 10/12/2026 dice que ha sido elegida como bróker de compensación del sistema alternativo de negociación de acciones tokenizadas de la NYSE, que operará Archipelago Trading Services, pendiente de aprobación regulatoria. Es un anuncio, no una licencia comprobada por RWAdar.",
+    "nota": "Empresa de tecnología de mercados de EE. UU. que compensará, liquidará y custodiará las operaciones del futuro mercado de acciones tokenizadas de la NYSE, con un libro de liquidación en Avalanche: acciones tokenizadas contra monedas estables, 24/7. Aún pendiente de aprobación. No vende a particulares."
+   },
+   "avalEn": "Its press release of 10/12/2026 says it has been chosen as clearing broker for the NYSE’s tokenised equities alternative trading system, to be operated by Archipelago Trading Services, pending regulatory approval. It is an announcement, not a licence checked by RWAdar.",
+   "notaEn": "A US capital-markets technology firm that will clear, settle and hold the trades of the NYSE’s future tokenised equities market, with a settlement ledger on Avalanche: tokenised shares against stablecoins, 24/7. Still pending approval. It does not sell to individuals.",
+   "fuentes": [
+    {
+     "id": "clear-street-nyse",
+     "tipo": "empresa",
+     "titulo": "Clear Street · Comunicado del 10/12/2026 (bróker de compensación de NYSE Digital ATS)",
+     "url": "https://www.clearstreet.io/news/press-releases/clear-street-selected-as-the-clearing-broker-for-nyse-digital-ats",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "clear-street-nyse": [
+     "NEW\\ YORK,\\ December\\ 10,\\ 2026",
+     "selected\\ as\\ the\\ clearing\\ broker\\ for\\ the\\ New\\ York\\ Stock\\ Exchange's\\ \\(NYSE\\)\\ affiliated\\ tokenized\\ equity\\ alternative\\ trading\\ system\\ \\(ATS\\),\\ to\\ be\\ operated\\ by\\ Archipelago\\ Trading\\ Services,\\ Inc\\.,\\ pending\\ regulatory\\ approval",
+     "Clear\\ Street's\\ settlement\\ ledger,\\ built\\ using\\ the\\ Avalanche\\ blockchain"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su comunicado del 10/12/2026 anuncia que será el bróker de compensación del mercado de acciones tokenizadas de la NYSE, con liquidación en Avalanche, pendiente de aprobación.",
+     "fuentes": [
+      "clear-street-nyse"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "El mercado de la NYSE aún espera la aprobación del regulador; RWAdar no ha comprobado las licencias de Clear Street en un registro.",
+     "fuentes": [
+      "clear-street-nyse"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Da servicio a los participantes del mercado de la NYSE; no ofrece inversión a particulares.",
+     "fuentes": [
+      "clear-street-nyse"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "No es un escaparate de inversiones: es la pieza que compensa y liquida un mercado que aún no ha empezado.",
+      "fuentes": [
+       "clear-street-nyse"
+      ]
+     },
+     {
+      "codigo": "lanzamiento",
+      "detalle": "Pendiente de aprobación regulatoria: puede retrasarse o no llegar a funcionar.",
+      "fuentes": [
+       "clear-street-nyse"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su comunicado del 10/12/2026 anuncia que será el bróker de compensación del mercado de acciones tokenizadas de la NYSE, con liquidación en Avalanche, pendiente de aprobación.": "Its press release of 10/12/2026 announces it will be the clearing broker for the NYSE’s tokenised equities market, settling on Avalanche, pending approval.",
+    "El mercado de la NYSE aún espera la aprobación del regulador; RWAdar no ha comprobado las licencias de Clear Street en un registro.": "The NYSE market is still awaiting regulatory approval; RWAdar has not checked Clear Street’s licences in a register.",
+    "Da servicio a los participantes del mercado de la NYSE; no ofrece inversión a particulares.": "It serves participants in the NYSE market; it does not offer investments to individuals.",
+    "No es un escaparate de inversiones: es la pieza que compensa y liquida un mercado que aún no ha empezado.": "It is not an investment showcase: it is the piece that clears and settles a market that has not started yet.",
+    "Pendiente de aprobación regulatoria: puede retrasarse o no llegar a funcionar.": "Pending regulatory approval: it may be delayed or never go live."
+   }
+  },
+  {
+   "slug": "assetra",
+   "nombre": "Assetra",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Acreditado",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.assetra.finance/",
+    "aval": "Su web dice que Assetra Technologies, Inc. es un proveedor de tecnología que no hace de bróker, no negocia ni custodia valores, y que lo que enseña es ilustrativo y no una oferta.",
+    "nota": "Infraestructura de EE. UU. para tokenizar activos reales entre países, para emisores, fondos e inversores acreditados. Su catálogo enseña inmuebles y solares de Florida y una participación en un proyecto de diseño (WOVE); la propia web dice que son ilustrativos y no ofertas de venta."
+   },
+   "avalEn": "Its website says Assetra Technologies, Inc. is a technology provider that does not broker, deal in or hold securities, and that what it shows is illustrative and not an offer.",
+   "notaEn": "US infrastructure for tokenising real-world assets across borders, for issuers, funds and accredited investors. Its catalogue shows Florida homes and plots and a stake in a design project (WOVE); the website itself says they are illustrative and not offers to sell.",
+   "fuentes": [
+    {
+     "id": "assetra-offerings",
+     "tipo": "empresa",
+     "titulo": "Assetra · Catálogo y aviso legal",
+     "url": "https://www.assetra.finance/offerings",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "assetra-offerings": [
+     "Infrastructure\\ for\\ cross\\-border\\ real\\ world\\ asset\\ tokenization\\.\\ Built\\ for\\ issuers,\\ funds,\\ and\\ accredited\\ investors\\.",
+     "Assetra\\ Technologies,\\ Inc\\.\\ is\\ a\\ technology\\ provider\\ and\\ does\\ not\\ itself\\ provide\\ investment,\\ legal,\\ tax,\\ or\\ accounting\\ advice,\\ nor\\ does\\ it\\ broker,\\ deal\\ in,\\ or\\ custody\\ securities\\.",
+     "WOVE\\ —\\ AI\\ /\\ DesignTech\\ Project\\ Participation",
+     "633\\ 4th\\ Key\\ Dr\\.,\\ Fort\\ Lauderdale"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su catálogo enseña inmuebles y solares de Florida y un proyecto de diseño, con sus cifras económicas, antes de la verificación del inversor.",
+     "fuentes": [
+      "assetra-offerings"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Se presenta como proveedor de tecnología: no hace de bróker ni custodia valores y no declara licencia financiera.",
+     "fuentes": [
+      "assetra-offerings"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Para emisores, fondos e inversores acreditados; no publica países ni mínimos.",
+     "fuentes": [
+      "assetra-offerings"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Lo que enseña su catálogo es ilustrativo, según su aviso legal: no son ofertas abiertas comprobadas.",
+      "fuentes": [
+       "assetra-offerings"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su catálogo enseña inmuebles y solares de Florida y un proyecto de diseño, con sus cifras económicas, antes de la verificación del inversor.": "Its catalogue shows Florida homes and plots and a design project, with their economics, before investor verification.",
+    "Se presenta como proveedor de tecnología: no hace de bróker ni custodia valores y no declara licencia financiera.": "It presents itself as a technology provider: it does not broker or hold securities and declares no financial licence.",
+    "Para emisores, fondos e inversores acreditados; no publica países ni mínimos.": "For issuers, funds and accredited investors; it publishes no countries or minimums.",
+    "Lo que enseña su catálogo es ilustrativo, según su aviso legal: no son ofertas abiertas comprobadas.": "What its catalogue shows is illustrative, according to its legal notice: these are not verified open offers."
+   }
+  },
+  {
+   "slug": "broadridge",
+   "nombre": "Broadridge DLX",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "Canton y otras redes",
+    "web": "https://www.broadridge.com/",
+    "aval": "Broadridge cotiza en la Bolsa de Nueva York (NYSE: BR). DLX es su plataforma tecnológica para que bancos y gestoras emitan y operen activos en token; no es un sitio donde invierta el público.",
+    "nota": "Broadridge lanzó el 9 de septiembre de 2026 DLX, una plataforma para emitir, negociar, liquidar y custodiar activos en token (bonos, acciones, fondos y mercados privados) que conecta con el servicio de tokenización de la DTCC a través de Canton. Se apoya en su servicio de recompras en registro distribuido, que dice mover más de 350.000 millones de dólares al día."
+   },
+   "avalEn": "Broadridge is listed on the New York Stock Exchange (NYSE: BR). DLX is its technology platform for banks and asset managers to issue and trade tokenised assets; it is not a place where the public invests.",
+   "notaEn": "Broadridge launched DLX on 9 September 2026, a platform to issue, trade, settle and hold tokenised assets (bonds, equities, funds and private markets) that connects to the DTCC Tokenization Service through Canton. It builds on its distributed ledger repo service, which it says handles more than 350 billion dollars a day.",
+   "fuentes": [
+    {
+     "id": "broadridge-dlx",
+     "tipo": "prensa",
+     "titulo": "Broadridge · Lanzamiento de DLX (9/9/2026)",
+     "url": "https://www.broadridge.com/press-release/2026/broadridge-launches-dlx",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "broadridge-dlx": [
+     "Broadridge\\ Launches\\ DLX",
+     "Broadridge\\ \\(NYSE:\\ BR\\)\\ today\\ announced\\ the\\ launch\\ of\\ DLX",
+     "connect\\ to\\ the\\ DTCC\\ Tokenization\\ Service\\ via\\ Canton",
+     "processes\\ more\\ than\\ \\$350\\ billion\\ in\\ daily\\ activity"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Broadridge anunció el lanzamiento de DLX el 9 de septiembre de 2026, con conexión al servicio de tokenización de la DTCC a través de Canton.",
+     "fuentes": [
+      "broadridge-dlx"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es tecnología para entidades financieras, no un sitio para poner dinero: no hace falta licencia para usarla como lector.",
+     "fuentes": [
+      "broadridge-dlx"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Para bancos, gestoras e infraestructuras de mercado; no hay acceso para particulares.",
+     "fuentes": [
+      "broadridge-dlx"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es tecnología para entidades: no ofrece productos al público.",
+      "fuentes": [
+       "broadridge-dlx"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Broadridge anunció el lanzamiento de DLX el 9 de septiembre de 2026, con conexión al servicio de tokenización de la DTCC a través de Canton.": "Broadridge announced the launch of DLX on 9 September 2026, connecting to the DTCC Tokenization Service through Canton.",
+    "Es tecnología para entidades financieras, no un sitio para poner dinero: no hace falta licencia para usarla como lector.": "It is technology for financial firms, not a place to invest: a reader needs no licence to look at it.",
+    "Para bancos, gestoras e infraestructuras de mercado; no hay acceso para particulares.": "For banks, asset managers and market infrastructure; there is no access for individuals.",
+    "Es tecnología para entidades: no ofrece productos al público.": "It is technology for firms: it offers no products to the public."
+   }
+  },
+  {
+   "slug": "settlemint",
+   "nombre": "SettleMint",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "global",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.settlemint.com/",
+    "aval": "Es un proveedor de software: su plataforma DALP la usan entidades reguladas para emitir y gestionar activos digitales. No ofrece inversiones al público ni declara licencia financiera propia.",
+    "nota": "Empresa de software de tokenización detrás de DALP, una plataforma para que entidades reguladas emitan, gestionen, liquiden y den servicio a activos digitales. El 9 de diciembre de 2026 firmó en Abu Dabi un acuerdo de intenciones con CMA, proveedor de sistemas de más de 60 bancos centrales, para ofrecer depósitos y activos en token a bancos centrales y mercados."
+   },
+   "avalEn": "It is a software provider: its DALP platform is used by regulated institutions to issue and manage digital assets. It offers no investments to the public and declares no financial licence of its own.",
+   "notaEn": "A tokenisation software company behind DALP, a platform for regulated institutions to issue, manage, settle and service digital assets. On 9 December 2026 it signed a memorandum of understanding in Abu Dhabi with CMA, a systems provider to more than 60 central banks, to offer tokenised deposits and assets to central banks and markets.",
+   "fuentes": [
+    {
+     "id": "settlemint-web",
+     "tipo": "empresa",
+     "titulo": "SettleMint · Portada (DALP)",
+     "url": "https://www.settlemint.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    },
+    {
+     "id": "settlemint-cma",
+     "tipo": "prensa",
+     "titulo": "SettleMint · Acuerdo con CMA (9/12/2026)",
+     "url": "https://news.settlemint.com/news/settlemint-and-cma-partner-to-develop-digital-asset-solutions-for-central-banks-and-market-operators",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "settlemint-web": [
+     "The\\ unified\\ lifecycle\\ platform\\ for\\ regulated\\ institutions\\ to\\ design,\\ issue,\\ manage\\ and\\ trade\\ tokenized\\ digital\\ assets\\ at\\ scale\\.",
+     "DALP\\ orchestrates\\ custody\\ policy\\.\\ It\\ does\\ not\\ replace\\ your\\ custodian\\."
+    ],
+    "settlemint-cma": [
+     "Abu\\ Dhabi,\\ 09\\ December\\ 2026",
+     "whose\\ clients\\ include\\ more\\ than\\ 60\\ central\\ banks",
+     "have\\ signed\\ a\\ Memorandum\\ of\\ Understanding\\ \\(MoU\\)"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Presenta DALP como plataforma en producción para entidades reguladas y anunció el 9/12/2026 su acuerdo de intenciones con CMA.",
+     "fuentes": [
+      "settlemint-web",
+      "settlemint-cma"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Vende software a entidades; no capta dinero del público, así que no necesita licencia para que la mires.",
+     "fuentes": [
+      "settlemint-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Para bancos centrales, depositarios, bolsas y bancos; no hay acceso para particulares.",
+     "fuentes": [
+      "settlemint-cma"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es software para entidades: no ofrece productos al público.",
+      "fuentes": [
+       "settlemint-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Presenta DALP como plataforma en producción para entidades reguladas y anunció el 9/12/2026 su acuerdo de intenciones con CMA.": "It presents DALP as a platform in production for regulated institutions and announced its memorandum of understanding with CMA on 9/12/2026.",
+    "Vende software a entidades; no capta dinero del público, así que no necesita licencia para que la mires.": "It sells software to institutions; it raises no money from the public, so it needs no licence for you to look at it.",
+    "Para bancos centrales, depositarios, bolsas y bancos; no hay acceso para particulares.": "For central banks, depositories, exchanges and banks; there is no access for individuals.",
+    "Es software para entidades: no ofrece productos al público.": "It is software for institutions: it offers no products to the public."
+   }
+  },
+  {
+   "slug": "pala",
+   "nombre": "Pala",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "latinoamerica",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.palablockchain.io/",
+    "aval": "Es un proveedor de software de tokenización; no capta inversión del público. Dice que sus clientes mantienen el control del modelo legal y que puede integrar escribanos u organismos como la CNV argentina.",
+    "nota": "Empresa argentina de software para tokenizar activos: emitir certificados, contratos y títulos en cadena de bloques, tokenizar inmuebles y conectar sistemas por API. Dice que su software sirve a empresas de cualquier tamaño, sin programar, y que se pueden tokenizar préstamos hipotecarios, fideicomisos y créditos."
+   },
+   "avalEn": "It is a tokenisation software provider; it raises no money from the public. It says its clients keep control of the legal model and that it can integrate notaries or bodies such as Argentina’s CNV.",
+   "notaEn": "An Argentine software company for tokenising assets: issuing certificates, contracts and titles on a blockchain, tokenising real estate and connecting systems through APIs. It says its software serves companies of any size, without coding, and that mortgage loans, trusts and credit can be tokenised.",
+   "fuentes": [
+    {
+     "id": "pala-web",
+     "tipo": "empresa",
+     "titulo": "Pala · Soluciones (tokenización para empresas)",
+     "url": "https://www.palablockchain.io/es-ar/product-pages/solutions",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "pala-web": [
+     "Tu\\ plataforma\\ de\\ tokenización\\ inmobiliaria\\ diseñada\\ para\\ transformar\\ propiedades\\ en\\ activos\\ digitales\\ únicos\\.",
+     "Comisión\\ Nacional\\ de\\ Valores\\ \\(CNV\\),\\ tu\\ negocio\\ mantiene\\ el\\ control\\ del\\ modelo\\ legal",
+     "el\\ software\\ de\\ Pala\\ está\\ diseñado\\ para\\ ser\\ accesible\\ para\\ empresas\\ de\\ todos\\ los\\ tamaños"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web presenta sus soluciones de tokenización para empresas: emisión de documentos y títulos, inmuebles y conexión por API.",
+     "fuentes": [
+      "pala-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Vende software a empresas: no capta dinero del público. El modelo legal de cada emisión es del cliente.",
+     "fuentes": [
+      "pala-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Para empresas que quieren tokenizar; no hay inversión para particulares.",
+     "fuentes": [
+      "pala-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es software para empresas: no ofrece productos al público.",
+      "fuentes": [
+       "pala-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web presenta sus soluciones de tokenización para empresas: emisión de documentos y títulos, inmuebles y conexión por API.": "Its website presents its tokenisation solutions for businesses: issuing documents and titles, real estate and API connections.",
+    "Vende software a empresas: no capta dinero del público. El modelo legal de cada emisión es del cliente.": "It sells software to businesses: it raises no money from the public. The legal model of each issue is the client’s.",
+    "Para empresas que quieren tokenizar; no hay inversión para particulares.": "For businesses that want to tokenise; there is no investment for individuals.",
+    "Es software para empresas: no ofrece productos al público.": "It is software for businesses: it offers no products to the public."
+   }
+  },
+  {
+   "slug": "bluprynt",
+   "nombre": "Bluprynt",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "Más de 100 redes",
+    "web": "https://www.bluprynt.com/",
+    "aval": "Es un registro de información sobre activos en token; no emite ni vende inversiones y no declara licencia financiera.",
+    "nota": "Empresa de Washington que lanzó el 8 de diciembre de 2026 Explorer, un registro público con la información legal, financiera, regulatoria y técnica de más de 9.700 activos digitales (monedas estables y activos reales en token) en más de 100 redes y 75 jurisdicciones: quién emite cada activo, qué lo respalda y qué derechos da."
+   },
+   "avalEn": "It is an information registry on tokenised assets; it does not issue or sell investments and declares no financial licence.",
+   "notaEn": "A Washington company that launched Explorer on 8 December 2026, a public registry with the legal, financial, regulatory and technical information of more than 9,700 digital assets (stablecoins and tokenised real-world assets) across more than 100 networks and 75 jurisdictions: who issues each asset, what backs it and what rights it gives.",
+   "fuentes": [
+    {
+     "id": "bluprynt-pr",
+     "tipo": "prensa",
+     "titulo": "Bluprynt · Lanzamiento de Explorer (8/12/2026)",
+     "url": "https://www.prnewswire.com/news-releases/bluprynt-launches-explorer-a-public-registry-for-tokenized-asset-intelligence-302960729.html",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "bluprynt-pr": [
+     "Bluprynt\\ Launches\\ Explorer,\\ a\\ Public\\ Registry\\ for\\ Tokenized\\ Asset\\ Intelligence",
+     "WASHINGTON,\\ Dec\\.\\ 8,\\ 2026",
+     "Explorer\\ covers\\ more\\ than\\ 9,700\\ stablecoins,\\ tokenized\\ real\\-world\\ assets,\\ and\\ other\\ digital\\ asset\\ deployments\\ across\\ more\\ than\\ 100\\ blockchain\\ networks\\ and\\ 75\\ jurisdictions"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Lanzó Explorer el 8 de diciembre de 2026 con más de 9.700 activos en más de 100 redes.",
+     "fuentes": [
+      "bluprynt-pr"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es un registro de información, no un sitio para poner dinero.",
+     "fuentes": [
+      "bluprynt-pr"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Explorer es público; la empresa trabaja sobre todo con entidades, bancos y reguladores.",
+     "fuentes": [
+      "bluprynt-pr"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Informa sobre activos; no vende ninguno.",
+      "fuentes": [
+       "bluprynt-pr"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Lanzó Explorer el 8 de diciembre de 2026 con más de 9.700 activos en más de 100 redes.": "It launched Explorer on 8 December 2026 with more than 9,700 assets across more than 100 networks.",
+    "Es un registro de información, no un sitio para poner dinero.": "It is an information registry, not a place to invest.",
+    "Explorer es público; la empresa trabaja sobre todo con entidades, bancos y reguladores.": "Explorer is public; the company works mainly with institutions, banks and regulators.",
+    "Informa sobre activos; no vende ninguno.": "It reports on assets; it sells none."
+   }
+  },
+  {
+   "slug": "ownitnow",
+   "nombre": "OWNITNOW",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "union-europea",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "Avalanche",
+    "web": "https://ownitnow.at/",
+    "aval": "Emite 4TF ownitnow GmbH (Viena). Su bono en token OWN1 se ofrece con un folleto de crecimiento de la UE aprobado por la FMA austriaca el 15/3/2026; la web recuerda que aprobar el folleto no es aprobar el producto.",
+    "nota": "Empresa austriaca que emite OWN1, un bono subordinado en token (ISIN AT0000A3P9B3) que paga un 4 % fijo al año con las rentas de alquiler de sus inmuebles. Se ofrece al público en Austria y, tras la notificación, en Alemania."
+   },
+   "avalEn": "Issued by 4TF ownitnow GmbH (Vienna). Its OWN1 token bond is offered with an EU growth prospectus approved by the Austrian FMA on 15/3/2026; the website notes that approving the prospectus is not approving the product.",
+   "notaEn": "An Austrian company that issues OWN1, a subordinated token bond (ISIN AT0000A3P9B3) paying a fixed 4% a year from the rental income of its properties. It is offered to the public in Austria and, after notification, in Germany.",
+   "fuentes": [
+    {
+     "id": "ownitnow-web",
+     "tipo": "empresa",
+     "titulo": "OWNITNOW · Portada y aviso legal",
+     "url": "https://ownitnow.at/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    },
+    {
+     "id": "ownitnow-terms",
+     "tipo": "condiciones",
+     "titulo": "OWNITNOW · Condiciones generales del OWN1",
+     "url": "https://ownitnow.at/terms",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "ownitnow-web": [
+     "Receive\\ a\\ fixed\\ interest\\ rate\\ of\\ 4%\\ p\\.a\\.,\\ paid\\ out\\ from\\ the\\ ongoing\\ rental\\ income\\ of\\ the\\ properties\\.",
+     "capital\\ market\\ prospectus\\ approved\\ by\\ the\\ FMA",
+     "The\\ approval\\ of\\ the\\ prospectus\\ does\\ not\\ constitute\\ a\\ product\\ approval\\."
+    ],
+    "ownitnow-terms": [
+     "OWN1\\ Token\\ \\(ISIN\\ AT0000A3P9B3\\)\\ –\\ qualifiziert\\ nachrangige\\ tokenisierte\\ Schuldverschreibung\\ der\\ 4TF\\ ownitnow\\ GmbH\\.",
+     "gebilligte\\ EU\\-Wachstumsprospekt\\ vom\\ 15\\.3\\.2026",
+     "Österreich\\ oder\\ Deutschland\\ zeichnen"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web ofrece el bono OWN1 al 4 % fijo anual y remite al folleto aprobado por la FMA.",
+     "fuentes": [
+      "ownitnow-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "El folleto lo aprobó la FMA austriaca el 15/3/2026; eso es para esta emisión, no una licencia de la empresa. No lo hemos visto en el registro de la FMA.",
+     "fuentes": [
+      "ownitnow-terms"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Oferta pública para quien suscriba desde Austria o Alemania.",
+     "fuentes": [
+      "ownitnow-terms"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "emision_no_licencia_plataforma",
+      "detalle": "Folleto aprobado para la emisión, no una licencia de la plataforma.",
+      "fuentes": [
+       "ownitnow-web"
+      ]
+     },
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "Bono subordinado: si la empresa no puede pagar, cobras después de los demás acreedores.",
+      "fuentes": [
+       "ownitnow-terms"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web ofrece el bono OWN1 al 4 % fijo anual y remite al folleto aprobado por la FMA.": "Its website offers the OWN1 bond at a fixed 4% a year and refers to the prospectus approved by the FMA.",
+    "El folleto lo aprobó la FMA austriaca el 15/3/2026; eso es para esta emisión, no una licencia de la empresa. No lo hemos visto en el registro de la FMA.": "The prospectus was approved by the Austrian FMA on 15/3/2026; that covers this issue, not a licence for the company. We have not seen it in the FMA register.",
+    "Oferta pública para quien suscriba desde Austria o Alemania.": "Public offer for those subscribing from Austria or Germany.",
+    "Folleto aprobado para la emisión, no una licencia de la plataforma.": "Prospectus approved for the issue, not a platform licence.",
+    "Bono subordinado: si la empresa no puede pagar, cobras después de los demás acreedores.": "Subordinated bond: if the company cannot pay, you are paid after other creditors."
+   }
+  },
+  {
+   "slug": "piece",
+   "nombre": "Piece",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "union-europea",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://piece.investments/",
+    "aval": "Piece Germany GmbH es agente vinculado de Concedus GmbH, que tiene licencia de intermediación de la BaFin alemana. La licencia es de Concedus, no de Piece.",
+    "nota": "Plataforma alemana para invertir desde 100 € en inmuebles que ya tienen inquilinos y cobran alquiler. Cada participación es un bono ligado a los ingresos del inmueble, con intereses cada trimestre; tiene un mercado de reventa, pero avisa de que nadie asegura poder vender antes del vencimiento."
+   },
+   "avalEn": "Piece Germany GmbH is a tied agent of Concedus GmbH, which holds a brokerage licence from Germany’s BaFin. The licence is Concedus’s, not Piece’s.",
+   "notaEn": "A German platform to invest from €100 in properties that already have tenants and collect rent. Each piece is a bond linked to the property’s income, with interest every quarter; it has a resale market, but warns there is no guaranteed liquidity before maturity.",
+   "fuentes": [
+    {
+     "id": "piece-web",
+     "tipo": "empresa",
+     "titulo": "Piece · Portada, licencia y avisos",
+     "url": "https://piece.investments/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "piece-web": [
+     "Invest\\ in\\ already\\ profitable\\ properties,\\ from\\ just\\ 100€",
+     "Piece\\ Germany\\ GmbH\\ is\\ a\\ tied\\ agent\\ to\\ Concedus\\ GmbH\\ who\\ holds\\ a\\ brokerage\\ license\\ at\\ BaFin",
+     "There\\ is\\ no\\ guaranteed\\ liquidity\\ before\\ maturity\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web ofrece participaciones desde 100 € en inmuebles alquilados, con intereses trimestrales.",
+     "fuentes": [
+      "piece-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Opera como agente vinculado de Concedus GmbH, con licencia de la BaFin; no lo hemos comprobado en el registro de la BaFin.",
+     "fuentes": [
+      "piece-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Desde 100 €; no publica en su portada desde qué países se puede invertir.",
+     "fuentes": [
+      "piece-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "licencia_de_tercero",
+      "detalle": "La licencia es de Concedus GmbH, de quien Piece es agente vinculado.",
+      "fuentes": [
+       "piece-web"
+      ]
+     },
+     {
+      "codigo": "liquidez",
+      "detalle": "Nadie asegura que puedas vender antes del vencimiento.",
+      "fuentes": [
+       "piece-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web ofrece participaciones desde 100 € en inmuebles alquilados, con intereses trimestrales.": "Its website offers pieces from €100 in rented properties, with quarterly interest.",
+    "Opera como agente vinculado de Concedus GmbH, con licencia de la BaFin; no lo hemos comprobado en el registro de la BaFin.": "It operates as a tied agent of Concedus GmbH, licensed by BaFin; we have not checked this in the BaFin register.",
+    "Desde 100 €; no publica en su portada desde qué países se puede invertir.": "From €100; its homepage does not publish from which countries you can invest.",
+    "La licencia es de Concedus GmbH, de quien Piece es agente vinculado.": "The licence is held by Concedus GmbH, of which Piece is a tied agent.",
+    "Nadie asegura que puedas vender antes del vencimiento.": "There is no guaranteed liquidity before maturity."
+   }
+  },
+  {
+   "slug": "kryptofanten",
+   "nombre": "Kryptofanten",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "union-europea",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://kryptofanten.de/",
+    "aval": "Su web no declara licencia financiera ni supervisor. Ofrece participaciones en token en promociones de su propio grupo, Immofanten.",
+    "nota": "Plataforma alemana de participaciones en token en promociones inmobiliarias del grupo Immofanten, desde 100 € y a plazo corto. Su proyecto actual es un edificio de 53 viviendas y un supermercado en Bad Aibling (Baviera), con fin de obra previsto en el primer trimestre de 2027; el inversor participa en el beneficio del proyecto."
+   },
+   "avalEn": "Its website declares no financial licence or supervisor. It offers tokenised stakes in developments of its own group, Immofanten.",
+   "notaEn": "A German platform for tokenised stakes in real estate developments of the Immofanten group, from €100 and short term. Its current project is a building with 53 homes and a supermarket in Bad Aibling (Bavaria), due for completion in the first quarter of 2027; the investor shares in the project’s profit.",
+   "fuentes": [
+    {
+     "id": "kryptofanten-web",
+     "tipo": "empresa",
+     "titulo": "Kryptofanten · Portada y proyecto actual",
+     "url": "https://kryptofanten.de/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "kryptofanten-web": [
+     "Tokenisierte\\ Beteiligungen\\ an\\ Immobilienprojekten\\ der\\ Immofanten\\-Gruppe\\ \\-\\ geprüft,\\ kurzlaufend,\\ ab\\ 100\\ €\\.",
+     "Aktuelles\\ Projekt\\ ·\\ Bad\\ Aibling\\ im\\ Bau",
+     "Fertigstellung\\ Q1\\ 2027",
+     "mit\\ 53\\ Wohneinheiten\\ und\\ einem\\ Supermarkt\\ im\\ Erdgeschoss"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web presenta el proyecto de Bad Aibling en construcción y lista proyectos anteriores.",
+     "fuentes": [
+      "kryptofanten-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "No declara licencia financiera ni supervisor.",
+     "fuentes": [
+      "kryptofanten-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Desde 100 €; no publica desde qué países se puede invertir.",
+     "fuentes": [
+      "kryptofanten-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "No declara licencia ni supervisor.",
+      "fuentes": [
+       "kryptofanten-web"
+      ]
+     },
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "Promoción en obra: si se retrasa o se vende peor, puedes perder parte o todo.",
+      "fuentes": [
+       "kryptofanten-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web presenta el proyecto de Bad Aibling en construcción y lista proyectos anteriores.": "Its website presents the Bad Aibling project under construction and lists earlier projects.",
+    "No declara licencia financiera ni supervisor.": "It declares no financial licence or supervisor.",
+    "Desde 100 €; no publica desde qué países se puede invertir.": "From €100; it does not publish from which countries you can invest.",
+    "No declara licencia ni supervisor.": "It declares no licence or supervisor.",
+    "Promoción en obra: si se retrasa o se vende peor, puedes perder parte o todo.": "A development under construction: if it is delayed or sells for less, you can lose part or all of your money."
+   }
+  },
+  {
+   "slug": "elviria",
+   "nombre": "Elviria",
+   "publica": {
+    "categoria_slug": "acciones-y-capital-privado",
+    "region_slug": "suiza",
+    "actor": "Marketplace",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://elviria.ch/",
+    "aval": "Su web habla de un «perímetro regulatorio suizo» y de verificación independiente de cada oferta, pero no nombra ninguna licencia ni supervisor.",
+    "nota": "Mercado primario suizo para inversores profesionales y entidades: lista operaciones de mercados privados (crédito, capital riesgo, activos reales y materias primas), que se pueden tener como valor con ISIN en tu custodio o como token en tu propia cartera. Entre ellas, un token de oro físico guardado en Suiza."
+   },
+   "avalEn": "Its website speaks of a “Swiss regulatory perimeter” and independent verification of each offering, but names no licence or supervisor.",
+   "notaEn": "A Swiss primary marketplace for professional investors and institutions: it lists private-market deals (credit, venture, real assets and commodities), which you can hold as an ISIN security with your custodian or as a token in your own wallet. Among them, a token of physical gold stored in Switzerland.",
+   "fuentes": [
+    {
+     "id": "elviria-web",
+     "tipo": "empresa",
+     "titulo": "Elviria · Portada",
+     "url": "https://elviria.ch/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    },
+    {
+     "id": "elviria-invest",
+     "tipo": "empresa",
+     "titulo": "Elviria · Ofertas y aviso legal",
+     "url": "https://elviria.ch/invest",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "elviria-web": [
+     "Swiss\\ regulatory\\ perimeter,\\ segregated\\ assets\\ and\\ independent\\ verification\\ on\\ every\\ offering\\.",
+     "A\\ token\\ representing\\ physical\\ gold\\ stored\\ in\\ a\\ high\\-security\\ vault\\ in\\ Switzerland,\\ redeemable\\ at\\ any\\ time\\."
+    ],
+    "elviria-invest": [
+     "Access\\ is\\ reserved\\ to\\ professional\\ investors\\.",
+     "A\\ Swiss\\ blockchain\\-powered\\ primary\\ marketplace\\ for\\ professional\\ investors\\ and\\ financial\\ institutions\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web lista ofertas en marcha y próximas (oro, capital riesgo, renta fija).",
+     "fuentes": [
+      "elviria-invest"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Habla de un perímetro regulatorio suizo sin nombrar licencia ni supervisor.",
+     "fuentes": [
+      "elviria-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Acceso reservado a inversores profesionales.",
+     "fuentes": [
+      "elviria-invest"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "Solo para inversores profesionales y entidades.",
+      "fuentes": [
+       "elviria-invest"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Suiza: sin folleto ni KID europeos y fuera de la CNMV.",
+      "fuentes": [
+       "elviria-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web lista ofertas en marcha y próximas (oro, capital riesgo, renta fija).": "Its website lists live and upcoming offerings (gold, venture, fixed income).",
+    "Habla de un perímetro regulatorio suizo sin nombrar licencia ni supervisor.": "It speaks of a Swiss regulatory perimeter without naming a licence or supervisor.",
+    "Acceso reservado a inversores profesionales.": "Access is reserved to professional investors.",
+    "Solo para inversores profesionales y entidades.": "Professional investors and institutions only.",
+    "Suiza: sin folleto ni KID europeos y fuera de la CNMV.": "Switzerland: no European prospectus or KID and outside the CNMV."
+   }
+  },
+  {
+   "slug": "espetopia",
+   "nombre": "Espetopia",
+   "publica": {
+    "categoria_slug": "acciones-y-capital-privado",
+    "region_slug": "asia-pacifico",
+    "actor": "Marketplace",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.espetopia.com/",
+    "aval": "Sus servicios los presta Esperanza Fintech (Commodities) Limited; su sucursal de Singapur está registrada en el Ministerio de Justicia de Singapur como comerciante regulado (PS20260001210) a efectos de prevención del blanqueo. Ese registro no es una licencia de inversión.",
+    "nota": "Plataforma de Hong Kong que ofrece tokens de inversión ligados a espectáculos y conciertos en Asia (giras de k-pop y conciertos en Hong Kong y Malasia). La información de cada token solo la ven inversores profesionales verificados."
+   },
+   "avalEn": "Its services are provided by Esperanza Fintech (Commodities) Limited; its Singapore branch is registered with Singapore’s Ministry of Law as a regulated dealer (PS20260001210) for anti-money laundering purposes. That registration is not an investment licence.",
+   "notaEn": "A Hong Kong platform offering investment tokens linked to shows and concerts in Asia (k-pop tours and concerts in Hong Kong and Malaysia). The details of each token are shown only to verified professional investors.",
+   "fuentes": [
+    {
+     "id": "espetopia-tokens",
+     "tipo": "empresa",
+     "titulo": "Espetopia · Tokens y aviso legal",
+     "url": "https://www.espetopia.com/en/tokens",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "espetopia-tokens": [
+     "Detailed\\ information\\ is\\ available\\ exclusively\\ to\\ Professional\\ Investors\\.",
+     "ESPG\\ services\\ are\\ provided\\ by\\ Esperanza\\ Fintech\\ \\(Commodities\\)\\ Limited\\.",
+     "registered\\ with\\ the\\ Ministry\\ of\\ Law,\\ Singapore\\ as\\ a\\ regulated\\ dealer\\ \\(Registration\\ No\\.\\ PS20260001210\\)"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web lista tokens ligados a conciertos y espectáculos en Asia.",
+     "fuentes": [
+      "espetopia-tokens"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Registro de Singapur a efectos de prevención del blanqueo, no una licencia de inversión; no lo hemos visto en el registro.",
+     "fuentes": [
+      "espetopia-tokens"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Solo inversores profesionales verificados ven los detalles.",
+     "fuentes": [
+      "espetopia-tokens"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "Solo para inversores profesionales.",
+      "fuentes": [
+       "espetopia-tokens"
+      ]
+     },
+     {
+      "codigo": "registro_no_es_aval",
+      "detalle": "Su registro en Singapur es contra el blanqueo, no un aval de los tokens.",
+      "fuentes": [
+       "espetopia-tokens"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Hong Kong y Singapur: fuera de la UE y de la CNMV.",
+      "fuentes": [
+       "espetopia-tokens"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web lista tokens ligados a conciertos y espectáculos en Asia.": "Its website lists tokens linked to concerts and shows in Asia.",
+    "Registro de Singapur a efectos de prevención del blanqueo, no una licencia de inversión; no lo hemos visto en el registro.": "A Singapore registration for anti-money laundering purposes, not an investment licence; we have not seen it in the register.",
+    "Solo inversores profesionales verificados ven los detalles.": "Only verified professional investors see the details.",
+    "Solo para inversores profesionales.": "Professional investors only.",
+    "Su registro en Singapur es contra el blanqueo, no un aval de los tokens.": "Its Singapore registration is anti-money laundering, not an endorsement of the tokens.",
+    "Hong Kong y Singapur: fuera de la UE y de la CNMV.": "Hong Kong and Singapore: outside the EU and the CNMV."
+   }
+  },
+  {
+   "slug": "realtyx",
+   "nombre": "RealtyX",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "oriente-medio",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "Plume",
+    "web": "https://www.realtyx.co/",
+    "aval": "Su web dice que cumple la ley para tokenizar inmuebles, pero no nombra ninguna licencia, sociedad ni supervisor.",
+    "nota": "Plataforma de inmuebles en token (ERC-20): los dueños de su token RST cobran alquiler y votan. Su primera venta pública es un apartamento en el edificio Bayz by Danube, en Dubái; tiene además préstamos con garantía de inmuebles en token sobre la red Plume."
+   },
+   "avalEn": "Its website says it is legally compliant for property tokenisation, but names no licence, company or supervisor.",
+   "notaEn": "A tokenised real estate platform (ERC-20): holders of its RST token collect rent and vote. Its first public sale is an apartment in the Bayz by Danube building in Dubai; it also offers loans backed by tokenised real estate on the Plume network.",
+   "fuentes": [
+    {
+     "id": "realtyx-web",
+     "tipo": "empresa",
+     "titulo": "RealtyX · Portada",
+     "url": "https://www.realtyx.co/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "realtyx-web": [
+     "RealtyX\\ uses\\ ERC\\-20\\ tokens\\ for\\ property\\ tokenization\\.\\ RST\\ owners\\ earn\\ rental\\ income\\ and\\ gain\\ voting\\ rights\\.",
+     "RealtyX\\ Public\\ Sale\\ Phase\\ One\\ will\\ feature\\ a\\ luxury\\ apartment\\ in\\ Bayz\\ by\\ Danube",
+     "We\\ stay\\ legally\\ compliant\\ for\\ secure\\ property\\ tokenization\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web presenta su token RST y la primera venta pública, un apartamento en Dubái.",
+     "fuentes": [
+      "realtyx-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Dice cumplir la ley sin nombrar licencia, sociedad ni supervisor.",
+     "fuentes": [
+      "realtyx-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "No publica mínimo ni desde qué países se puede invertir.",
+     "fuentes": [
+      "realtyx-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "No nombra licencia, sociedad ni supervisor.",
+      "fuentes": [
+       "realtyx-web"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Inmueble en Dubái: fuera de la UE y de la CNMV.",
+      "fuentes": [
+       "realtyx-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web presenta su token RST y la primera venta pública, un apartamento en Dubái.": "Its website presents its RST token and its first public sale, an apartment in Dubai.",
+    "Dice cumplir la ley sin nombrar licencia, sociedad ni supervisor.": "It says it is compliant without naming a licence, company or supervisor.",
+    "No publica mínimo ni desde qué países se puede invertir.": "It publishes no minimum or from which countries you can invest.",
+    "No nombra licencia, sociedad ni supervisor.": "It names no licence, company or supervisor.",
+    "Inmueble en Dubái: fuera de la UE y de la CNMV.": "A property in Dubai: outside the EU and the CNMV."
+   }
+  },
+  {
+   "slug": "miller-forst-land",
+   "nombre": "Miller Forst & Land",
+   "publica": {
+    "categoria_slug": "materias-primas",
+    "region_slug": "union-europea",
+    "actor": "Emisor",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://forst-und-land.de/",
+    "aval": "Emite Miller Forst- und Land GmbH (Schlier, Alemania). Su web no nombra licencia ni supervisor y ofrece el bono con una hoja de información del valor (Wertpapierinformationsblatt).",
+    "nota": "Empresa alemana que emite el Miller F1, un bono en token ligado a plantaciones forestales en el este de Paraguay, gestionadas con Felber Forestal: interés variable según beneficios y vencimiento en 2036. Avisa de que se puede perder todo lo invertido."
+   },
+   "avalEn": "Issued by Miller Forst- und Land GmbH (Schlier, Germany). Its website names no licence or supervisor and offers the bond with a securities information sheet (Wertpapierinformationsblatt).",
+   "notaEn": "A German company that issues Miller F1, a token bond linked to forestry plantations in eastern Paraguay, run with Felber Forestal: variable, profit-linked interest and maturity in 2036. It warns that you can lose everything you invest.",
+   "fuentes": [
+    {
+     "id": "miller-web",
+     "tipo": "empresa",
+     "titulo": "Miller Forst & Land · Portada",
+     "url": "https://forst-und-land.de/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    },
+    {
+     "id": "miller-proyecto",
+     "tipo": "empresa",
+     "titulo": "Miller Forst & Land · Proyecto actual (Miller F1)",
+     "url": "https://forst-und-land.de/aktuelles-projekt/",
+     "primaria": true,
+     "consultadaEl": "2026-12-14"
+    }
+   ],
+   "comprobaciones": {
+    "miller-web": [
+     "Aufbau\\ von\\ Nutzwaldpachtflächen\\ in\\ Ost\\-Paraguay",
+     "Miller\\ AG\\ in\\ Deutschland\\ und\\ der\\ Felber\\ Forestal\\ S"
+    ],
+    "miller-proyecto": [
+     "Laufzeit:\\ bis\\ 31\\.12\\.2036\\ \\(ca\\.\\ 10\\ Jahre\\)",
+     "Mindestinvestment:\\ 500\\ €\\ =\\ 5\\ Miller\\ F1\\ Token",
+     "Der\\ Erwerb\\ dieses\\ Wertpapiers\\ ist\\ mit\\ erheblichen\\ Risiken\\ verbunden\\ und\\ kann\\ zum\\ vollständigen\\ Verlust\\ des\\ eingesetzten\\ Vermögens\\ führen\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web ofrece el Miller F1 desde 500 €, con vencimiento a finales de 2036.",
+     "fuentes": [
+      "miller-proyecto"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "No nombra licencia ni supervisor.",
+     "fuentes": [
+      "miller-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Desde 500 €; no publica en su página desde qué países se puede invertir.",
+     "fuentes": [
+      "miller-proyecto"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "Su propio aviso: puedes perder todo lo invertido.",
+      "fuentes": [
+       "miller-proyecto"
+      ]
+     },
+     {
+      "codigo": "liquidez",
+      "detalle": "Bono a unos 10 años y difícil de vender antes.",
+      "fuentes": [
+       "miller-proyecto"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web ofrece el Miller F1 desde 500 €, con vencimiento a finales de 2036.": "Its website offers Miller F1 from €500, maturing at the end of 2036.",
+    "No nombra licencia ni supervisor.": "It names no licence or supervisor.",
+    "Desde 500 €; no publica en su página desde qué países se puede invertir.": "From €500; its page does not publish from which countries you can invest.",
+    "Su propio aviso: puedes perder todo lo invertido.": "Its own warning: you can lose everything you invest.",
+    "Bono a unos 10 años y difícil de vender antes.": "A bond of about 10 years and hard to sell before then."
+   }
+  }
+ ],
+ "cambiosTextos": [],
+ "vigilancia": [],
+ "noProcede": [],
+ "sinCambio": []
+}

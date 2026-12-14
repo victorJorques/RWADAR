@@ -1,0 +1,54 @@
+(function applyColorMode(storageKey, defaultTheme, forcedTheme, chosen) {
+ let preference = forcedTheme ?? defaultTheme;
+ if (!forcedTheme) try {
+ const stored = chosen ?? localStorage.getItem(storageKey);
+ if (stored === "light" || stored === "dark" || stored === "system") preference = stored;
+ } catch {}
+ const mode = preference !== "system" ? preference : window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+ const root = document.documentElement;
+ root.classList.remove("light", "dark");
+ root.classList.add(mode);
+ root.style.colorScheme = mode;
+})("theme","light","light"):root{--top-news-banner-height:48px}Meet FACTOR: Invoice Factoring and NWC Financing in a single token. 14% APY with weekly liquidity. Limited capacity available. Explore FACTORIndividualsInstitutionsCompanyRegulationDocsWork with usLaunch appLaunch appAvailable on Ethereum, Solana, and other networksOpen finance for institutional assetsPlume is bringing institutional assets out of closed financial systems and putting them to work onchain.Start earningCurrently up to 11.5% APY · Redeem anytime
+ @keyframes plume-marquee-left {
+ from { transform: translate3d(0, 0, 0); }
+ to { transform: translate3d(-50%, 0, 0); }
+ }
+ @keyframes plume-marquee-right {
+ from { transform: translate3d(-50%, 0, 0); }
+ to { transform: translate3d(0, 0, 0); }
+ }
+ Treasuries to private creditAccess institutional assets once reserved for large investors, including AAA CLOs, structured receivables, and market-neutral strategies, now open onchain.BlackOpal10.5% APYExplore vaultsTVL$0Volume$0Holder base0TVL$277MVolume$1BHolder base195KTVL$277MHolder base195KTVL$0Volume$0Holder base0Trusted by industry leadersSee how leading institutions bring assets onchain and reach investors through Plume.ApolloApollo's $938B+ credit platform reaches 195K onchain investors through PlumeRead moreEtherFiEtherFi allocates $100M into institutional RWA yield for its $6B+ customer base through Plume VaultsRead moreBybitBybit brings institutional fixed income from PIMCO and CMBI to millions of crypto users through PlumeRead moreRead morePlume is contributing tothe future of tokenizationpolicy, not waiting for it.Making the case for tokenized finance in US CongressKimber Labs, the development company behind Plume, is helping shape the regulatory conversation around tokenized finance. In March 2026, its General Counsel, Salman Banaei, testified before the US House Financial Services Committee on the future of tokenization in US markets.Read the Forbes coverageWatch testimony highlightsPlume VaultsCurrently up to 11.5% APYInstitutional-grade yield from real-world assets.Start earningBlackOpal LiquidStone IIPayment financingPrivate credit vault offering exposure to institutional-grade Brazilian credit card receivables, FX-hedged and short-dated.Vault APY10.5%TVL$164.7MNetworksFACTORPrivate CreditNet working capital financing backed by current receivables and other short-dated collateral, in partnership with Tradable and Deep Ocean Partners.Vault APY11.2%TVL$20.1MNetworksVaultCurrent APYTVLNetworksBlackOpal LiquidStone II10.5%$164.7M+3FACTOR11.2%$20.1M+2FALX Structured Credit Facility7.6%$16.6M+2Alpha9.7%$11.4M+1Plume PRIME6.9%$8.5MAXI11.5%$5.6MAt capacitynTBILL3.4%$4.3MAAA CLO4.8%$1.6MBasis0.8%$123.8KACRDX2.0%$100.1KCredit8.0%$33.3KWisdomTree6.0%$14KPlume ONyc7.5%$13.4KPlume Drakewell11.1%$10.2KTotal Bond ETF4.2%$10.1KLiquid Credit11.0%$79.83View all vaultsDeposit, earn, redeemThree steps from stablecoins to real-world yield, fully onchain.Deposit stablecoinsStart with USDC, USDT, or Plume's own pUSD. Deposit into a vault and receive a vault token that represents your position.Select stablecoinUSDCUSDTpUSDEarn yieldEvery vault holds regulated real-world assets. Yield accrues automatically as the value of your vault token grows.$108,332.0200+2.61% in the last 90 days$108,332.0200+2.61% in the last 90 daysRedeem anytimeMost redemptions complete within minutes. You get back what you put in, and everything you've earned.
+@keyframes workflow-status-dots {
+ 0% { transform: rotate(0turn); }
+ 28% { transform: rotate(0.5turn); }
+ 100% { transform: rotate(0.5turn); }
+}
+.workflow-status-dots {
+ width: 18px;
+ aspect-ratio: 1;
+ flex-shrink: 0;
+ opacity: 0.8;
+ --_c: no-repeat radial-gradient(farthest-side, currentColor 92%, transparent);
+ background:
+ var(--_c) top,
+ var(--_c) left,
+ var(--_c) right,
+ var(--_c) bottom;
+ background-size: 4px 4px;
+ animation: workflow-status-dots 1.5s infinite ease-out;
+}
+/* Set data-paused while the owning sequence isn't animating (inactive or reduced motion). */
+.workflow-status-dots[data-paused] {
+ animation-play-state: paused;
+}
+RedeemPending-$31,415.92MintMay 4, 2026+$72,221.35MintMar 4, 2026+$36,110.67Do more with your assetsBorrow against your holdings, amplify your yield, or trade your future yield, powered by Morpho and Pendle.LoopBuild up to 6.7x leverage in one transaction. One redemption period to unwind it, instead of one for every loop.Up to 6.7x leverageOne redemption periodFully automatedBuild up to 6.7x leverage in one transaction. One redemption period to unwind it, instead of one for every loop.Start loopingPowered by MorphoBorrowBorrow stablecoins against your vault tokens while they keep earning. Repay anytime, as long as your LTV stays healthy.Collateral keeps earningRepay anytimeCompetitive ratesBorrow stablecoins against your vault tokens while they keep earning. Repay anytime, as long as your LTV stays healthy.Start borrowingPowered by MorphoLendSupply pUSD to earn yield from borrowers. Redeem anytime, subject to available liquidity.Currently 3.78% APYSupply pUSDRedeem anytimeSupply pUSD to earn yield from borrowers. Redeem anytime, subject to available liquidity.Start lendingPowered by MorphoYield tradingSplit your assets into principal and yield through Pendle. Lock in a fixed rate, go long on yield, or sell your future yield upfront.Lock in a fixed rateGo long on yieldSell yield upfrontSplit your assets into principal and yield through Pendle. Lock in a fixed rate, go long on yield, or sell your future yield upfront.Start tradingPowered by PendleLoopMaximize your exposure with automated leverageBorrowInstant loans against your vault tokensLendSupply pUSD and earn from borrowersYield tradingTrade your future yieldUp to 6.7x leverageOne redemption periodFully automatedBuild up to 6.7x leverage in one transaction. One redemption period to unwind it, instead of one for every loop.Start loopingPowered by MorphoCollateral keeps earningRepay anytimeCompetitive ratesBorrow stablecoins against your vault tokens while they keep earning. Repay anytime, as long as your LTV stays healthy.Start borrowingPowered by MorphoCurrently 3.78% APYSupply pUSDRedeem anytimeSupply pUSD to earn yield from borrowers. Redeem anytime, subject to available liquidity.Start lendingPowered by MorphoLock in a fixed rateGo long on yieldSell yield upfrontSplit your assets into principal and yield through Pendle. Lock in a fixed rate, go long on yield, or sell your future yield upfront.Start tradingPowered by PendleHighlightsNew York Times features Plume’s role in tokenizationThe New York Times · Dec 17, 2025EtherFi and Plume expand RWA yield with $100M vaultThe Block · Jun 4, 2026Plume counsel urges SEC to accelerate tokenization rulesForbes · Mar 27, 2026Apollo invests in Plume to advance RWA developmentThe Block · Apr 8, 2025Read our blogTrusted by leaders in financeRead success stories
+ @keyframes plume-marquee-left {
+ from { transform: translate3d(0, 0, 0); }
+ to { transform: translate3d(-50%, 0, 0); }
+ }
+ @keyframes plume-marquee-right {
+ from { transform: translate3d(-50%, 0, 0); }
+ to { transform: translate3d(0, 0, 0); }
+ }
+ “Our investment in Plume underscores Apollo’s focus on technologies that broaden access to institutional-quality products and create more seamless, innovative client experiences.”[nombre recortado] Partner and Head of Digital Assets at ApolloOpen finance togetherWork with Plume to issue, distribute, and manage real-world assets.Work with usIndividualsPlume VaultsPLUMEStake PLUMEpUSDFACTORInstitutionsAsset distributionAsset issuanceAsset managementPlume FoundryCompanyAboutPress and brand kitBlogContactSocialsXTelegramDiscord© 2026Plume Foundation SEZCTerms of ServicePrivacy PolicyGeo restrictionsMiCArequestAnimationFrame(()=>setTimeout(()=>{for(const h of ["/assets/index-C8t-ZMF0.css"]){const l=document.createElement("link");l.rel="stylesheet";l.href=h;l.media="print";l.onload=()=>{l.media="all"};document.head.appendChild(l)}},0));for(const a of [{"href":"/assets/index-C_bfUWrk.js"},{"href":"/assets/TrackedExternalLink-BXLmRyG7.js"},{"href":"/assets/react-BXe92pjZ.js"},{"href":"/assets/HomepageNucleoIcon-Cvplv1Aw.js"},{"href":"/assets/primitives-BdvtbxjR.js"},{"href":"/assets/jsx-runtime-DHmEbDYx.js"},{"href":"/assets/useSelector-CVOIGpSk.js"},{"href":"/assets/IconCheckOutline18-BasDqHIz.js"},{"href":"/assets/tokens-C1US3Of8.js"},{"href":"/assets/matchContext-CHViPfmO.js"},{"href":"/assets/dist-CHom4izh.js"},{"href":"/assets/nucleo-icon-CDuPrws5.js"},{"href":"/assets/stack-DEcsFUsW.js"},{"href":"/assets/root-B1Q15E-I.js"},{"href":"/assets/routePrefetch-DFuCNTvC.js"},{"href":"/assets/hooks-qtUQIPdl.js"},{"href":"/assets/routes-Cmf2VN3c.js"},{"href":"/assets/CountUpNumber-FnuiSazN.js"},{"href":"/assets/TrustedSection-DffYglJM.js"},{"href":"/assets/SectionIntro-Cj24X1G2.js"},{"href":"/assets/trusted-logo-strip-cNvf15k8.js"},{"href":"/assets/marquee-row-dZuu2jbe.js"},{"href":"/assets/simple-grid-BIybC99z.js"},{"href":"/assets/MaximumVaultApy-CPy2wIMT.js"},{"href":"/assets/powered-by-pendle-ByzMkxi0.js"},{"href":"/assets/WorkflowGlassSurface-02b-jLCR.js"},{"href":"/assets/PlumeVaultsTable-JFbr6ky-.js"},{"href":"/assets/cmsImageUrl-BgtrmNTV.js"},{"href":"/assets/SuspenseQueryBoundary-Bw__Ao08.js"},{"href":"/assets/theme-l5Yj7A7W.js"},{"href":"/assets/badge-6hSxwuRw.js"},{"href":"/assets/embla-carousel-react.esm-BN5Oz4wk.js"},{"href":"/assets/use-in-view-lYdBJUmJ.js"},{"href":"/assets/TrustedPartnersSection-BvGXsql_.js"},{"href":"/assets/PartnerStoryCard-BM3RBw4g.js"},{"href":"/assets/VaultHolderBase-G-fdmJAb.js"},{"href":"/assets/VaultsDepositEarnRedeem-VyslOnqV.js"},{"href":"/assets/AnimatePresence-DSCw06h5.js"},{"href":"/assets/src-DDV7iVA4.js"},{"href":"/assets/regulation-video-card-H07eWvdA.js"}])document.head.appendChild(Object.assign(document.createElement("link"),{rel:"modulepreload"},a))

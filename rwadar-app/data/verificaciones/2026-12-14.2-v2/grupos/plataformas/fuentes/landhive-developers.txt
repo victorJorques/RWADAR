@@ -1,0 +1,269 @@
+Home
+For Developers
+Investors
+
+Rental Yield
+
+Invest fractionally in completed, income-producing properties and receive your share of the rental income generated.
+
+ROX BRIGHTON — 8% YIELD DELIVERED
+
+Sign up
+
+Fund Development
+
+Back selected developments and participate in returns linked to their successful delivery.
+
+MADRID: €445K BUILDING SALE SETTLED ON ETHEREUM
+
+Access development portal
+
+Accredited Investors
+
+Accredited and professional investors, family offices and institutions: tell us how you invest and we show you the way in.
+
+FOUR QUESTIONS, THEN THE TEAM GETS IN TOUCH
+
+Find your path
+Not sure which one? Compare both in full
+Projects
+All
+Listed
+Raising
+Financing Calculator
+Resources
+Documentation
+Roadmap
+Articles
+FAQ
+Tokenize
+EN
+Contact
+Login
+Fund your development
+with global capital.
+
+We structure the raise, tokenize the project, and put it in front of investors worldwide — faster and cheaper than traditional development finance.
+
+Submit Your Project
+Model Your Raise
+Contact us
+
+Tokenize. Raise. Deliver.
+
+Access Global Capital
+
+Connect with investors from around the world through our global platform
+
+Faster Funding Cycles
+
+Streamline funding with automated smart contracts and instant settlements
+
+Transparent Reporting
+
+Real-time project analytics and investor relations management
+
+How to Get Started
+
+Our streamlined process gets your project funded fast
+
+01
+Submit Your Project
+
+Complete our comprehensive project application with development details
+
+02
+Due Diligence
+
+Our team conducts thorough verification and legal compliance checks
+
+03
+Token Structure
+
+We help design the optimal tokenization structure for your project
+
+04
+Launch & Funding
+
+Go live on the platform and start receiving investments
+
+Fast Time to Market
+
+Weeks from application to launch, not quarters
+
+Global Investor Base
+
+Investors verified with KYC or KYB before they can invest
+
+Delivered Track Record
+
+ROX Brighton pilot: 8% average annualised yield, paid monthly to 20 investors
+
+Full Compliance
+
+Built-in regulatory compliance
+
+REAL ESTATE DEVELOPMENT FUNDING
+
+What a tokenised raise means for a developer
+
+Most developments are funded with a stack of senior debt, perhaps mezzanine or bridging finance, and equity from the developer and a small circle of private investors. The gap is usually the equity: it is the hardest money to find and the most expensive to hold.
+
+A tokenised raise lets a development take part of that capital from a wider base of verified investors. LANDHIVE structures the raise around a specific project, usually held in its own special purpose vehicle (SPV), and represents investors’ interests as digital securities recorded on a blockchain. Investors see exactly which development they are funding; you get one structured process for onboarding, collecting funds, distributions and reporting.
+
+It does not replace your lender. It sits alongside the rest of your capital stack, and the property, planning and construction work the same way they always have.
+
+Read the full guide to real estate tokenization
+Who it suits
+
+We work with developments in the United Kingdom and the EU; our current projects are in the UK and Spain. A project is a good fit when the basics a serious investor would ask about are already in place:
+
+A defined project
+A specific site and scheme, not a land bank or a portfolio. Investors fund one development they can see.
+Planning in hand or close
+Planning approval, or a clear route to it. Madrid Puerta Ángel came to us with planning approval for four apartments over five storeys.
+A credible cost plan and exit
+Build costs, timeline, and how investors are repaid: sale, refinance or rental income.
+A developer with a track record
+Delivered schemes, a team, and the legal and accounting set-up to hold the project in an SPV.
+A capital need investors can understand
+How much you are raising, what it pays for, and where it ranks against senior debt.
+The process, stage by stage
+
+Each stage is gated: a project only reaches investors once it is fully structured and compliant.
+
+01
+Submit
+
+Send us the scheme: site, planning status, costs, timeline and the amount you want to raise. We review development submissions within five working days.
+
+02
+Due diligence
+
+We check the developer, the site, the numbers and the legal position, and tell you what investors will need to see.
+
+03
+Structure
+
+We agree the legal and financial structure with you: the SPV, the instrument investors hold, minimum and maximum orders, any lock-up, and how and when they are paid.
+
+04
+Tokenise
+
+The investors’ interest is issued as a digital security through Libertum’s T-Suite, with transfer restrictions so only verified investors can hold it. Madrid’s token, for example, is an ERC-3643 security token on Ethereum mainnet with a published smart contract certificate.
+
+05
+Launch
+
+The offering goes live on the LANDHIVE portal with its documents, risks and terms.
+
+06
+Raise
+
+Eligible investors complete KYC (and KYB for companies) and invest through the portal until the offering closes.
+
+07
+Deliver and report
+
+You build. Investors receive distributions and regular reporting through the same platform for the life of the investment.
+
+What it costs
+
+LANDHIVE charges a tokenisation fee when the offering is structured and issued, and a platform fee for ongoing administration, investor access and reporting. Exact levels depend on the size and structure of the raise and are agreed before anything goes live.
+
+The real comparison is with the cost of the capital you would otherwise use: the interest, arrangement and exit fees on a development loan, or the share of profit given to an equity partner.
+
+Compare a development loan with a tokenised raise in the financing calculator
+How it compares with other development finance
+
+A general comparison, not advice. Terms vary widely by lender, project and market.
+
+SOURCE	WHO PROVIDES IT	WHAT IT COSTS YOU	CONTROL
+Senior development loan	Banks and specialist lenders	Interest plus arrangement and exit fees; secured on the site	Covenants and drawdown conditions
+Mezzanine or bridging	Specialist funds	Higher interest, ranks behind senior debt	Additional security and conditions
+Joint-venture equity	One partner or a small group	A share of the profit	Shared decisions with the partner
+Property crowdfunding	Many investors via a platform	Platform fees plus investor returns	Platform terms; investor claims usually held off-chain
+Tokenised raise with LANDHIVE	Verified investors via the LANDHIVE portal	Tokenisation and platform fees plus investor returns	Terms set per offering; ownership and transfers recorded on-chain
+
+Many developments combine several of these. A tokenised raise most often replaces part of the equity or mezzanine layer.
+
+What has been done so far
+ROX Brighton, United Kingdom
+
+A 70-unit residential development completed with Ktesius Projects. LANDHIVE tokenised the rental income of one corporate-let apartment, held in an SPV. Over its first six months the pilot paid an average annualised yield of 8%, monthly, to 20 investors. A historical pilot result, not a forecast.
+
+Madrid Puerta Ángel, Spain
+
+A central Madrid building with planning approval for four apartments over five storeys. Our first live mainnet transaction: a €445,000 building sale settled on Ethereum, with all 100 ERC-3643 tokens issued to the identity-verified buyer and the title and planning approvals transferred.
+
+Questions developers ask
+Can I tokenise a development that is not yet built?
+
+Yes. LANDHIVE focuses on development funding, so most projects are raising before or during construction. The offering documents explain the stage of the project and the risks that come with it.
+
+Which countries do you work in?
+
+Developments in the United Kingdom and the EU. Our current projects are in the UK and Spain; if yours is elsewhere in the EU, contact us and we will tell you whether we can take it on.
+
+Do I still need a bank loan?
+
+Often, yes. A tokenised raise usually funds part of the capital stack, most often equity or mezzanine, alongside senior debt. We look at the whole stack during due diligence.
+
+Who are the investors?
+
+Verified individuals and companies who pass LANDHIVE’s KYC or KYB and eligibility checks. Eligibility depends on the investor’s jurisdiction and on the offering.
+
+What do investors actually own?
+
+A digital security representing an interest in the project, usually held through an SPV. The exact instrument, ranking and rights are set out in each offering’s documents.
+
+How long does it take?
+
+We review submissions within five working days. From there, structuring and launch usually take weeks rather than quarters, depending on how ready the project’s documents and legal set-up are.
+
+What does it cost?
+
+A tokenisation fee when the offering is issued and a platform fee for ongoing administration and reporting, agreed before launch. The financing calculator shows how this compares with a development loan.
+
+Who runs the technology?
+
+Offerings are issued through Libertum’s T-Suite platform. LANDHIVE and Libertum agreed a share swap in August 2026 and operate as one group.
+
+Ready to Tokenize Your Project?
+
+Send us your scheme. We review development submissions within five working days.
+
+Submit your development
+
+Fractionalize, invest, and unlock global property opportunities.
+
+About
+Our Story
+Team
+Partners
+Contact
+Legal
+Privacy
+Terms
+Manage cookies
+For Developers
+For Developers
+Documentation
+Roadmap
+Get started
+Investors
+Accredited investors
+Tokenize your project
+Contact us
+contact@landhive.io
+
+© 2026 LANDHIVE. All rights reserved.
+
+LANDHIVE GmbH · Gustav-Gull-Platz 11, 8004 Zürich, Switzerland · UID CHE-473.098.267
+
+We use essential cookies to run the site.
+
+We'd also like to set optional analytics cookies to understand how the site is used. Until you accept, Google Analytics sets no cookies and receives only anonymous, cookieless signals. See our privacy policy.
+
+Accept all
+Reject non-essential

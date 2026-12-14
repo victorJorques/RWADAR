@@ -1,0 +1,300 @@
+{
+  "fecha": "2026-12-14",
+  "fuentesNuevas": 22,
+  "correctas": 22,
+  "contraste": [
+    {
+      "id": "landhive-web",
+      "url": "https://landhive.io/",
+      "horaUtc": "2026-12-14T19:06:34Z",
+      "copia": "grupos/plataformas/fuentes/landhive-web.txt",
+      "sha256": "a7161816a34c281af5c8236c84964aadcdd2df00c8a12f3cc912def60f655759",
+      "comprobaciones": [
+        "Invest\\ fractionally\\ in\\ completed,\\ income\\-producing\\ properties\\ and\\ receive\\ your\\ share\\ of\\ the\\ rental\\ income\\ generated\\.",
+        "LANDHIVE\\ has\\ put\\ real\\ estate\\ on\\-chain\\ in\\ the\\ UK\\ and\\ the\\ EU",
+        "Madrid\\ Puerta\\ Angel",
+        "LANDHIVE\\ GmbH\\ ·\\ Gustav\\-Gull\\-Platz\\ 11,\\ 8004\\ Zürich,\\ Switzerland"
+      ],
+      "ok": true
+    },
+    {
+      "id": "landhive-developers",
+      "url": "https://landhive.io/developers",
+      "horaUtc": "2026-12-14T19:06:40Z",
+      "copia": "grupos/plataformas/fuentes/landhive-developers.txt",
+      "sha256": "008f4d7ea63760e2bcd47acfda5a29a79736d07dab003d14efbb0c26b6dec616",
+      "comprobaciones": [
+        "LANDHIVE\\ structures\\ the\\ raise\\ around\\ a\\ specific\\ project,\\ usually\\ held\\ in\\ its\\ own\\ special\\ purpose\\ vehicle\\ \\(SPV\\),\\ and\\ represents\\ investors’\\ interests\\ as\\ digital\\ securities\\ recorded\\ on\\ a\\ blockchain\\.",
+        "We\\ work\\ with\\ developments\\ in\\ the\\ United\\ Kingdom\\ and\\ the\\ EU;\\ our\\ current\\ projects\\ are\\ in\\ the\\ UK\\ and\\ Spain\\.",
+        "Investors\\ verified\\ with\\ KYC\\ or\\ KYB\\ before\\ they\\ can\\ invest"
+      ],
+      "ok": true
+    },
+    {
+      "id": "nexis-web",
+      "url": "https://www.nexis.fund/",
+      "horaUtc": "2026-12-14T19:06:55Z",
+      "copia": "grupos/plataformas/fuentes/nexis-web.txt",
+      "sha256": "2f4ee236b8eea70e0d0a2572532a38ddc21150b81a3659aeb65eb5b173851b89",
+      "comprobaciones": [
+        "para\\ promotores,\\ inversores\\ profesionales\\ y\\ gestores\\ de\\ cartera",
+        "€65M\\ VOLUMEN\\ ORIGINADO\\ 9\\ ACTIVOS",
+        "Un\\ proyecto\\ activo\\ en\\ la\\ plataforma\\ NH\\ Collection\\ Al\\ Marjan\\ Island\\ Ras\\ Al\\ Khaimah,\\ EAU",
+        "El\\ Marketplace\\ regulado\\ de\\ NEXIS\\ te\\ dará\\ un\\ mercado\\ secundario\\ estructurado",
+        "Regulatory\\ Advisor"
+      ],
+      "ok": true
+    },
+    {
+      "id": "sinq-web",
+      "url": "https://sinqtoken.com/",
+      "horaUtc": "2026-12-14T19:07:00Z",
+      "copia": "grupos/plataformas/fuentes/sinq-web.txt",
+      "sha256": "a8cadd9db6e64608f0f5a54b917cdcd15bc1829f7f682fa4141a80532e47725f",
+      "comprobaciones": [
+        "designed\\ for\\ institutional\\ and\\ professional\\ investors\\ only",
+        "TARGET\\ CAPITAL\\ RAISE\\ \\$50M\\ USD",
+        "Located\\ in\\ the\\ Republic\\ of\\ Namibia,\\ the\\ Sinclair\\ Copper\\ Mine",
+        "This\\ website\\ is\\ for\\ informational\\ purposes\\ only\\ and\\ is\\ intended\\ for\\ institutional\\ and\\ professional\\ investors\\.",
+        "A\\ wholly\\ owned\\ subsidiary\\ of\\ Starseed\\ Global\\ FZCO"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tytl-web",
+      "url": "https://tytl.ai/",
+      "horaUtc": "2026-12-14T19:07:07Z",
+      "copia": "grupos/plataformas/fuentes/tytl-web.txt",
+      "sha256": "2ab63581b09d14ad32904e53370de16de263e5b5172b254f74504a325a2692ab",
+      "comprobaciones": [
+        "TYTL\\ Token,\\ open\\ to\\ verified\\ accredited\\ investors",
+        "Fractional\\ deeded\\ equity\\ ·\\ \\$1M\\+\\ homes",
+        "BHEI\\ Token\\ LAUNCHING\\ Q1\\ 2027",
+        "TYTL\\ tokens\\ are\\ offered\\ only\\ to\\ verified\\ accredited\\ investors\\ under\\ Rule\\ 506\\(c\\)\\ of\\ Regulation\\ D,\\ through\\ a\\ registered\\ broker\\-dealer\\.",
+        "TYTL\\ Corp,\\ in\\ partnership\\ with\\ Beeline\\ and\\ Anchorage\\ Digital\\ Bank\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "clear-street-nyse",
+      "url": "https://www.clearstreet.io/news/press-releases/clear-street-selected-as-the-clearing-broker-for-nyse-digital-ats",
+      "horaUtc": "2026-12-14T19:07:12Z",
+      "copia": "grupos/plataformas/fuentes/clear-street-nyse.txt",
+      "sha256": "d29f890514aa40add7eae586ef681245187e5acac21ecbe9ba81ee7a528f3aad",
+      "comprobaciones": [
+        "NEW\\ YORK,\\ December\\ 10,\\ 2026",
+        "selected\\ as\\ the\\ clearing\\ broker\\ for\\ the\\ New\\ York\\ Stock\\ Exchange's\\ \\(NYSE\\)\\ affiliated\\ tokenized\\ equity\\ alternative\\ trading\\ system\\ \\(ATS\\),\\ to\\ be\\ operated\\ by\\ Archipelago\\ Trading\\ Services,\\ Inc\\.,\\ pending\\ regulatory\\ approval",
+        "Clear\\ Street's\\ settlement\\ ledger,\\ built\\ using\\ the\\ Avalanche\\ blockchain"
+      ],
+      "ok": true
+    },
+    {
+      "id": "assetra-offerings",
+      "url": "https://www.assetra.finance/offerings",
+      "horaUtc": "2026-12-14T19:07:18Z",
+      "copia": "grupos/plataformas/fuentes/assetra-offerings.txt",
+      "sha256": "cff863c1f8a0b57b9f57398b3768c539f82624670da5f6821aeb4d9e5f02b68e",
+      "comprobaciones": [
+        "Infrastructure\\ for\\ cross\\-border\\ real\\ world\\ asset\\ tokenization\\.\\ Built\\ for\\ issuers,\\ funds,\\ and\\ accredited\\ investors\\.",
+        "Assetra\\ Technologies,\\ Inc\\.\\ is\\ a\\ technology\\ provider\\ and\\ does\\ not\\ itself\\ provide\\ investment,\\ legal,\\ tax,\\ or\\ accounting\\ advice,\\ nor\\ does\\ it\\ broker,\\ deal\\ in,\\ or\\ custody\\ securities\\.",
+        "WOVE\\ —\\ AI\\ /\\ DesignTech\\ Project\\ Participation",
+        "633\\ 4th\\ Key\\ Dr\\.,\\ Fort\\ Lauderdale"
+      ],
+      "ok": true
+    },
+    {
+      "id": "broadridge-dlx",
+      "url": "https://www.broadridge.com/press-release/2026/broadridge-launches-dlx",
+      "horaUtc": "2026-12-14T19:07:56Z",
+      "copia": "grupos/plataformas/fuentes/broadridge-dlx.txt",
+      "sha256": "698f0fe9ceace2bb249c1f5e4c4e32510e65c95370b631a5cd3810fe4cb41add",
+      "comprobaciones": [
+        "Broadridge\\ Launches\\ DLX",
+        "Broadridge\\ \\(NYSE:\\ BR\\)\\ today\\ announced\\ the\\ launch\\ of\\ DLX",
+        "connect\\ to\\ the\\ DTCC\\ Tokenization\\ Service\\ via\\ Canton",
+        "processes\\ more\\ than\\ \\$350\\ billion\\ in\\ daily\\ activity"
+      ],
+      "ok": true
+    },
+    {
+      "id": "settlemint-web",
+      "url": "https://www.settlemint.com/",
+      "horaUtc": "2026-12-14T19:08:08Z",
+      "copia": "grupos/plataformas/fuentes/settlemint-web.txt",
+      "sha256": "98dc1e6d030b1b788afbff3533462185beacd0f3195b92ca21f1ce77dc63ae5f",
+      "comprobaciones": [
+        "The\\ unified\\ lifecycle\\ platform\\ for\\ regulated\\ institutions\\ to\\ design,\\ issue,\\ manage\\ and\\ trade\\ tokenized\\ digital\\ assets\\ at\\ scale\\.",
+        "DALP\\ orchestrates\\ custody\\ policy\\.\\ It\\ does\\ not\\ replace\\ your\\ custodian\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "settlemint-cma",
+      "url": "https://news.settlemint.com/news/settlemint-and-cma-partner-to-develop-digital-asset-solutions-for-central-banks-and-market-operators",
+      "horaUtc": "2026-12-14T19:08:02Z",
+      "copia": "grupos/plataformas/fuentes/settlemint-cma.txt",
+      "sha256": "5086458fa3adb4a3e1ddedf8a8fa45da68ecd4273c00d9a8bcf793e1612bfaf8",
+      "comprobaciones": [
+        "Abu\\ Dhabi,\\ 09\\ December\\ 2026",
+        "whose\\ clients\\ include\\ more\\ than\\ 60\\ central\\ banks",
+        "have\\ signed\\ a\\ Memorandum\\ of\\ Understanding\\ \\(MoU\\)"
+      ],
+      "ok": true
+    },
+    {
+      "id": "pala-web",
+      "url": "https://www.palablockchain.io/es-ar/product-pages/solutions",
+      "horaUtc": "2026-12-14T19:08:12Z",
+      "copia": "grupos/plataformas/fuentes/pala-web.txt",
+      "sha256": "f675a7834e8b13dbe9914651332307c43d3a96c2cdb818ca0ed02d9adc46dcac",
+      "comprobaciones": [
+        "Tu\\ plataforma\\ de\\ tokenización\\ inmobiliaria\\ diseñada\\ para\\ transformar\\ propiedades\\ en\\ activos\\ digitales\\ únicos\\.",
+        "Comisión\\ Nacional\\ de\\ Valores\\ \\(CNV\\),\\ tu\\ negocio\\ mantiene\\ el\\ control\\ del\\ modelo\\ legal",
+        "el\\ software\\ de\\ Pala\\ está\\ diseñado\\ para\\ ser\\ accesible\\ para\\ empresas\\ de\\ todos\\ los\\ tamaños"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bluprynt-pr",
+      "url": "https://www.prnewswire.com/news-releases/bluprynt-launches-explorer-a-public-registry-for-tokenized-asset-intelligence-302960729.html",
+      "horaUtc": "2026-12-14T19:08:17Z",
+      "copia": "grupos/plataformas/fuentes/bluprynt-pr.txt",
+      "sha256": "18b1e46b140cc50cedd2cc398ed13234ba9f33061668cdb438ef645519cbe9ec",
+      "comprobaciones": [
+        "Bluprynt\\ Launches\\ Explorer,\\ a\\ Public\\ Registry\\ for\\ Tokenized\\ Asset\\ Intelligence",
+        "WASHINGTON,\\ Dec\\.\\ 8,\\ 2026",
+        "Explorer\\ covers\\ more\\ than\\ 9,700\\ stablecoins,\\ tokenized\\ real\\-world\\ assets,\\ and\\ other\\ digital\\ asset\\ deployments\\ across\\ more\\ than\\ 100\\ blockchain\\ networks\\ and\\ 75\\ jurisdictions"
+      ],
+      "ok": true
+    },
+    {
+      "id": "ownitnow-web",
+      "url": "https://ownitnow.at/",
+      "horaUtc": "2026-12-14T19:08:59Z",
+      "copia": "fuentes/own1-web.txt",
+      "sha256": "27ed08dc29579e0773bd7c75d3282faccd06095174201df115ac193ed176c1ab",
+      "comprobaciones": [
+        "Receive\\ a\\ fixed\\ interest\\ rate\\ of\\ 4%\\ p\\.a\\.,\\ paid\\ out\\ from\\ the\\ ongoing\\ rental\\ income\\ of\\ the\\ properties\\.",
+        "capital\\ market\\ prospectus\\ approved\\ by\\ the\\ FMA",
+        "The\\ approval\\ of\\ the\\ prospectus\\ does\\ not\\ constitute\\ a\\ product\\ approval\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "ownitnow-terms",
+      "url": "https://ownitnow.at/terms",
+      "horaUtc": "2026-12-14T19:09:03Z",
+      "copia": "fuentes/own1-terms.txt",
+      "sha256": "2e54aed5130b03b773a0700fb90b524215ed354c108a70b5d4d6c853d2c6256a",
+      "comprobaciones": [
+        "OWN1\\ Token\\ \\(ISIN\\ AT0000A3P9B3\\)\\ –\\ qualifiziert\\ nachrangige\\ tokenisierte\\ Schuldverschreibung\\ der\\ 4TF\\ ownitnow\\ GmbH\\.",
+        "gebilligte\\ EU\\-Wachstumsprospekt\\ vom\\ 15\\.3\\.2026",
+        "Österreich\\ oder\\ Deutschland\\ zeichnen"
+      ],
+      "ok": true
+    },
+    {
+      "id": "piece-web",
+      "url": "https://piece.investments/",
+      "horaUtc": "2026-12-14T19:08:44Z",
+      "copia": "grupos/plataformas/fuentes/piece-web.txt",
+      "sha256": "958b16d172cd45c56155ef116689aa391f11c79e4f8303ed5e7172080dc19f78",
+      "comprobaciones": [
+        "Invest\\ in\\ already\\ profitable\\ properties,\\ from\\ just\\ 100€",
+        "Piece\\ Germany\\ GmbH\\ is\\ a\\ tied\\ agent\\ to\\ Concedus\\ GmbH\\ who\\ holds\\ a\\ brokerage\\ license\\ at\\ BaFin",
+        "There\\ is\\ no\\ guaranteed\\ liquidity\\ before\\ maturity\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "kryptofanten-web",
+      "url": "https://kryptofanten.de/",
+      "horaUtc": "2026-12-14T19:08:50Z",
+      "copia": "grupos/plataformas/fuentes/kryptofanten-web.txt",
+      "sha256": "fe031755107014f48593769b20e1a9ee337ea0b11d00caa6a36b5bf0b785e75a",
+      "comprobaciones": [
+        "Tokenisierte\\ Beteiligungen\\ an\\ Immobilienprojekten\\ der\\ Immofanten\\-Gruppe\\ \\-\\ geprüft,\\ kurzlaufend,\\ ab\\ 100\\ €\\.",
+        "Aktuelles\\ Projekt\\ ·\\ Bad\\ Aibling\\ im\\ Bau",
+        "Fertigstellung\\ Q1\\ 2027",
+        "mit\\ 53\\ Wohneinheiten\\ und\\ einem\\ Supermarkt\\ im\\ Erdgeschoss"
+      ],
+      "ok": true
+    },
+    {
+      "id": "elviria-web",
+      "url": "https://elviria.ch/",
+      "horaUtc": "2026-12-14T19:09:00Z",
+      "copia": "grupos/plataformas/fuentes/elviria-web.txt",
+      "sha256": "6293d991f0e0199e28808780952614fb2dc984309a2e5e350d9d4abbc7c97cd1",
+      "comprobaciones": [
+        "Swiss\\ regulatory\\ perimeter,\\ segregated\\ assets\\ and\\ independent\\ verification\\ on\\ every\\ offering\\.",
+        "A\\ token\\ representing\\ physical\\ gold\\ stored\\ in\\ a\\ high\\-security\\ vault\\ in\\ Switzerland,\\ redeemable\\ at\\ any\\ time\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "elviria-invest",
+      "url": "https://elviria.ch/invest",
+      "horaUtc": "2026-12-14T19:08:56Z",
+      "copia": "grupos/plataformas/fuentes/elviria-invest.txt",
+      "sha256": "5a4ebffb82b5284951f9979196a6e91c4762bd025d1a91c94da4ab06b695aee6",
+      "comprobaciones": [
+        "Access\\ is\\ reserved\\ to\\ professional\\ investors\\.",
+        "A\\ Swiss\\ blockchain\\-powered\\ primary\\ marketplace\\ for\\ professional\\ investors\\ and\\ financial\\ institutions\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "espetopia-tokens",
+      "url": "https://www.espetopia.com/en/tokens",
+      "horaUtc": "2026-12-14T19:09:05Z",
+      "copia": "grupos/plataformas/fuentes/espetopia-tokens.txt",
+      "sha256": "4bcc5f33d01f6edf8c0d6a7efe265c3d0ee65ed4acaf849fed12a74985c21070",
+      "comprobaciones": [
+        "Detailed\\ information\\ is\\ available\\ exclusively\\ to\\ Professional\\ Investors\\.",
+        "ESPG\\ services\\ are\\ provided\\ by\\ Esperanza\\ Fintech\\ \\(Commodities\\)\\ Limited\\.",
+        "registered\\ with\\ the\\ Ministry\\ of\\ Law,\\ Singapore\\ as\\ a\\ regulated\\ dealer\\ \\(Registration\\ No\\.\\ PS20260001210\\)"
+      ],
+      "ok": true
+    },
+    {
+      "id": "realtyx-web",
+      "url": "https://www.realtyx.co/",
+      "horaUtc": "2026-12-14T19:11:57Z",
+      "copia": "grupos/plataformas/fuentes/realtyx-web.txt",
+      "sha256": "4e8c293e6b9b3615fa3ba0e8c3f763fbabccb3055b7ae8e6c289b8e76243ebac",
+      "comprobaciones": [
+        "RealtyX\\ uses\\ ERC\\-20\\ tokens\\ for\\ property\\ tokenization\\.\\ RST\\ owners\\ earn\\ rental\\ income\\ and\\ gain\\ voting\\ rights\\.",
+        "RealtyX\\ Public\\ Sale\\ Phase\\ One\\ will\\ feature\\ a\\ luxury\\ apartment\\ in\\ Bayz\\ by\\ Danube",
+        "We\\ stay\\ legally\\ compliant\\ for\\ secure\\ property\\ tokenization\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "miller-web",
+      "url": "https://forst-und-land.de/",
+      "horaUtc": "2026-12-14T19:12:02Z",
+      "copia": "fuentes/miller-web.txt",
+      "sha256": "cfcc32b9430757a15a8ea097f0856aa774cb520b4a4ebfcd1ff8727cdd42ecdf",
+      "comprobaciones": [
+        "Aufbau\\ von\\ Nutzwaldpachtflächen\\ in\\ Ost\\-Paraguay",
+        "Miller\\ AG\\ in\\ Deutschland\\ und\\ der\\ Felber\\ Forestal\\ S"
+      ],
+      "ok": true
+    },
+    {
+      "id": "miller-proyecto",
+      "url": "https://forst-und-land.de/aktuelles-projekt/",
+      "horaUtc": "2026-12-14T19:09:43Z",
+      "copia": "fuentes/miller-proyecto.txt",
+      "sha256": "94c676f18a74144a63c1a47507de86fe70ae5b4c96cf3b13e6a7116e82d702e4",
+      "comprobaciones": [
+        "Laufzeit:\\ bis\\ 31\\.12\\.2036\\ \\(ca\\.\\ 10\\ Jahre\\)",
+        "Mindestinvestment:\\ 500\\ €\\ =\\ 5\\ Miller\\ F1\\ Token",
+        "Der\\ Erwerb\\ dieses\\ Wertpapiers\\ ist\\ mit\\ erheblichen\\ Risiken\\ verbunden\\ und\\ kann\\ zum\\ vollständigen\\ Verlust\\ des\\ eingesetzten\\ Vermögens\\ führen\\."
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 325 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-14.json (comprobar-radar.mjs y cambios-radar.json)."
+}

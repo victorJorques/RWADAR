@@ -1,0 +1,142 @@
+Accessibility Statement
+Skip Navigation
+Resources
+Investor Relations
+Journalists
+Agencies
+Client Login
+Send a Release
+News
+Products
+Contact
+Search
+News in Focus
+Business & Money
+Science & Tech
+Lifestyle & Health
+Policy & Public Interest
+People & Culture
+Bluprynt Launches Explorer, a Public Registry for Tokenized Asset Intelligence
+NEWS PROVIDED BY
+Bluprynt 
+
+Dec 08, 2026, 10:30 ET
+
+SHARE THIS ARTICLE
+     
+
+Platform establishes a shared information foundation for digital asset markets, connecting issuer identity, governance, technical dependencies, and regulatory disclosures across more than 9,700 assets
+
+WASHINGTON, Dec. 8, 2026 /PRNewswire/ -- Bluprynt today launched the Bluprynt Explorer, a public registry bringing together the legal, financial, regulatory, and technical information underlying tokenized assets. Explorer provides a source-linked record of who issued an asset, what backs it, what rights it conveys, and which onchain systems it depends on.
+
+At launch, Explorer covers more than 9,700 stablecoins, tokenized real-world assets, and other digital asset deployments across more than 100 blockchain networks and 75 jurisdictions.
+
+Blockchains make it possible to follow tokens as they move across networks. But understanding what those tokens actually represent remains difficult. Information about issuers, ownership rights, collateral, regulatory status, and technical dependencies is scattered across documents, filings, websites, and blockchain data. Without a systematic way to bring this information together, investors, intermediaries, and regulators struggle to understand an asset, assess its risks, and make informed decisions about whether to invest in, transact with, hold or accept it as collateral.
+
+"Markets will always swing between fear and exuberance," said [nombre recortado], founder and CEO of Bluprynt. "But what institutions need to know about an asset doesn't: Before a bank can lend against a token, an insurer can underwrite it, or a regulator can supervise it, they need to understand a token's DNA. As tokenized markets grow, regulated institutions and regulators are requiring greater visibility into the assets circulating through them. That requires information infrastructure capable of keeping pace with both innovation and evolving regulatory expectations. Explorer is a foundational step toward making that possible."
+
+Explorer draws on Bluprynt's work with central banks and securities regulators worldwide, including pilots and research with authorities in Bermuda, Brazil, Ghana, Singapore and the Middle East.
+
+Even ahead of launch, market-leading issuers have completed KYI verification for more than 1,500 assets. Building on our pioneering work with Circle, Paxos, and Crown, Bluprynt's launch brings together leading names in tokenized finance, including Ondo, Securitize, Superstate, Ripple USD (RLUSD), Dinari, Plume, and Mercado Bitcoin alongside ecosystem partners Howden, Surus, TRM Labs, Predicate, RegDoor, Stellar, Ava Labs, and Aptos Labs. Together, they demonstrate how the industry is stepping up to deliver greater transparency through the very technology that makes onchain finance possible.
+
+A new information layer for tokenized assets
+
+Explorer profiles address four questions: who stands behind an asset, what backs it, what systems it depends on, and what the holder is entitled to.
+
+Issuer identity and control. Explorer identifies the entities behind tokenized assets and, through Bluprynt's Know Your Issuer (KYI) verification, can cryptographically connect a verified legal entity to wallets authorized to mint its tokens. Users can examine issuer attestations, licensing information, and responsible entities, distinguishing verified information from public claims.
+
+Onchain technical dependencies. Bluprynt's Asset Dependency Engine maps smart contracts, administrative and control wallets, oracles, bridges, vaults, and connected protocols. Dependency graphs show how assets interact with other systems, share critical infrastructure, and may have common points of control or technical exposure.
+
+Backing and financial dependencies. Explorer traces reserves, collateral, custodial arrangements, and sources of yield. Where supporting information is available, users can examine collateral flows, identify potential reuse or concentration, and compare reported backing against observable onchain data, token supply, and historical performance.
+
+Disclosures and holder rights. Explorer converts offering documents, regulatory filings, issuer attestations, and contractual terms into structured, machine-readable data. Redemption rights, fees, reserve composition, governing law, and other material terms can be searched and compared across assets, with fields linked to their sources.
+
+Explorer distinguishes information observed directly onchain from issuer representations and third-party attestations, allowing institutions to evaluate the evidence behind each data point.
+
+Each profile includes a transparency percentile measuring the completeness and verifiability of available information against published criteria. Issuers can improve their percentile by completing verification and providing missing documentation at no cost.
+
+One shared record for issuers, institutions, and regulators
+
+Explorer creates initial profiles using public information. Issuers can claim their assets, complete KYI, and add documentation and attestations at no cost. Verified information becomes part of a reusable record, reducing repeated diligence requests from exchanges, custodians, investors, and other counterparties.
+
+Banks, asset managers, exchanges, custodians, and insurers can use that information when evaluating assets for admission, custody, financing, or underwriting. Regulators and central banks can use it to examine issuers, disclosures, regulatory status, and technical dependencies across supervised markets.
+
+The public Explorer underpins Bluprynt's broader infrastructure. Bluprynt Passport supports issuer reporting and licensing workflows; Bluprynt Proof provides institutions with compliance data for diligence and risk assessment; and Bluprynt Government supports regulatory licensing, reporting, and supervision.
+
+The registry is here. The terminal is coming.
+
+Explorer is the foundation for a much bigger ambition: building toward a terminal for onchain finance. Bluprynt is expanding the breadth of data and building deeper analytics, continuous monitoring and AI-powered discovery and compliance. As the Explorer's coverage grows, so will the ways institutions can understand the financial relationships and risks connecting digital assets–and automate core compliance functions.
+
+Availability
+
+The Bluprynt Explorer is available today at explorer.bluprynt.com. Foundational asset profiles are free to access, and issuers can claim profiles, complete identity verification, and add supporting documentation at no cost. Deeper analytics, historical insights, and monitoring are available through subscription services.
+
+About Bluprynt
+
+Bluprynt builds the trust and information infrastructure for tokenized finance. Its technology connects verified issuer identity, asset backing, regulatory disclosures, and onchain dependencies into machine-readable records that financial institutions, market infrastructure providers, and regulators can use to evaluate and supervise digital assets.
+
+Bluprynt Passport serves issuers, Bluprynt Proof serves institutions, and Bluprynt Government serves regulators and central banks. The Bluprynt Explorer makes a public view of this shared information infrastructure available to the market.
+
+Media Contact
+
+[nombre recortado]
+Head of Strategic Initiatives and Partnerships
+[nombre recortado]@bluprynt.com
+
+SOURCE Bluprynt
+
+Also from this source
+Bluprynt and Chainproof Launch 'Verified D&O' Insurance for the Digital Asset Economy
+
+Bluprynt and Chainproof today announced Verified D&O, a new kind of Directors & Officers insurance framework designed for the digital-asset economy....
+
+Bluprynt Introduces Proof of Collateral Standard for Digital Asset Markets Amid Congressional and SEC Reforms
+
+Bluprynt today released Proof of Collateral: Collateral Verification in DeFi Lending and Risk Management, a research paper introducing Proof of...
+
+More Releases From This Source
+Explore
+
+Blockchain
+
+Cryptocurrency
+
+Computer & Electronics
+
+New Products & Services
+
+News Releases in Similar Topics
+Contact PR Newswire
+Call PR Newswire at 888-776-0942
+from 8 AM - 9 PM ET
+Contact Us 
+  
+Products
+Explore Our Platform
+Plan Campaigns
+Create with AI
+Distribute Press Releases
+Report Results
+Amplify Content
+About
+About PR Newswire
+About Cision
+Careers
+Accessibility Statement
+Global Sites 
+My Services
+All New Releases
+Platform Login
+Data Privacy
+
+Do not sell or share my personal information:
+
+Submit via privacy@cision.com 
+Call Privacy toll-free: 877-297-8921
+Terms of Use
+Privacy Policy
+Information Security Policy
+Site Map
+RSS
+Cookies
+Copyright © 2026 Cision US Inc.
