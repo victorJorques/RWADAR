@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "La campana de avisos solo enseña y cuenta los de hoy (servidor, web y app)",
+  "nota": "Noticias del 14/12 con el documento del día (24) y arreglo de la foto diaria del gráfico",
   "revisionAprobada": {
-    "commit": "446a4683e5b06d2bb9cc757df53ef12a3ce3e1a8",
-    "contenidoSha256": "sha256:ba94621e3020be51a4f826db7ef6f7dd0950affcf6353795a83ac16087175622",
+    "commit": "60d2b304092b27d7067d700889baceff3748919e",
+    "contenidoSha256": "sha256:0d0f6047d0e46b023628a89ba984f1fe11da02a4b93df765cf7a4da928661dc9",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
