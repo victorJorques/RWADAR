@@ -1,0 +1,70 @@
+{
+  "tipo": "documental",
+  "fecha": "2026-12-14",
+  "etiqueta": "2026-12-14",
+  "revisionAnterior": "85351b8d-7e8c-dd27-7695-6839ebdd29e0",
+  "revisionNueva": "077bd9f4-7fe5-3105-83d4-5cbf67305610",
+  "decision": "Tarea programada del 14/12/2026, con el permiso de la dirección del 02/12/2026 («haz lo que quede»), sobre la entrega 2026-12-12.4 publicada. Hoy empieza el plazo de solicitud de Touchstone D-Square Shin Sapporo según su registro oficial en EDINET (del 14/12 al 23/12/2026; el registro y su rectificación, leídos hoy, son iguales a los del 02/12): pasa de «en camino» a principales, «actual», con vigencia hasta su cierre del 23/12, textos de estado al día, sin rentabilidad (el registro no da un reparto previsto) y no disponible desde España. La web de Tokai Tokyo no lista ofertas sueltas y la de la gestora no anuncia ninguna cancelación; la búsqueda de EDINET responde 403 y no se elude. Nomura Landport sigue a la venta hasta el 18/12 y no se toca; CONDA devolo ya salió el 09/12. El radar, las plataformas y las demás ofertas no cambian. Cartagena 16, idéntica y la primera; Hausera, idéntica.",
+  "archivos": {
+    "altas.json": "23f8c2a1243530e56e9a6148ecf30445a59a58b9c193593b65538eb57e35dc85",
+    "cambios-radar.json": "8f2992d201f1cdb2eaf8c4f3edcdf79cfe86504f1d3b4bc106d8c6e248234547",
+    "fuentes/lecturas-2026-12-14.json": "117e8e1abf33142ff53d48ae389b4b98a34276bd9c4710263c933f23ace1e60b"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "touchstone-d-square-shin-sapporo"
+  ],
+  "notas": {
+    "touchstone-d-square-shin-sapporo": "Hoy empieza el plazo de solicitud de su registro oficial (14/12 al 23/12/2026): pasa de «en camino» a principales; vale hasta su cierre."
+  },
+  "descartes": {
+    "nomura-landport-tokai-obu-yokohama-sugita": "Sigue a la venta (販売中商品) con el plazo 07/12–18/12/2026 (web leída hoy): no se toca; su ficha ya vale hasta el 18/12.",
+    "conda-devolo-bono-2026": "Ya salió del catálogo en la entrega 2026-12-09.3 (cerró hacia el 10/12): nada que hacer."
+  },
+  "retiradas": [],
+  "cierres": {
+    "touchstone-d-square-shin-sapporo": {
+      "fecha": "2026-12-23",
+      "prueba": {
+        "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+        "hora": "2026-12-14T07:40:37Z",
+        "literal": "2026年12月14日（月）から2026年12月23日（水）",
+        "copia": {
+          "archivo": "fuentes/touchstone-edinet.txt",
+          "sha256": "8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55",
+          "contiene": [
+            "（１）申込期間"
+          ],
+          "sha256Lectura": "a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05"
+        }
+      }
+    }
+  },
+  "cambiosRadar": [],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": false,
+  "lecturasNoValidas": [
+    {
+      "id": "juroku-tt",
+      "url": "https://www.16tt.co.jp/",
+      "http": 0,
+      "nota": "error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.16tt.co.jp/"
+    },
+    {
+      "id": "touchstone-cm-news",
+      "url": "https://www.touchstone-cm.com/news/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 44,
+    "secundario": 25,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-14T07:39:05Z – 2026-12-14T07:39:09Z"
+}
