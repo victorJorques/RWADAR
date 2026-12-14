@@ -550,7 +550,9 @@ test('la configuración conserva el producto nuevo y falla cerrado', () => {
   assert.equal(eas.build.editorial.distribution, 'internal');
   assert.doesNotMatch(app.description, /26 verificadas/);
   assert.ok(app.plugins.some((p) => Array.isArray(p) && p[0] === 'expo-secure-store'));
-  assert.match(eas.cli.version, /^>=21\.0\.0 <22\.0\.0$/);
+  // Sin techo desde el 14/12/2026: la 21.8.0 de los flujos de GitHub sigue valiendo y la compilación de iPhone necesita
+  // la 24.4.2 o posterior para entrar en Apple («iTunes service key is empty»).
+  assert.match(eas.cli.version, /^>=21\.8\.0$/);
   assert.equal(paquete.dependencies['expo-crypto'], '~57.0.3');
   assert.equal(paquete.dependencies['expo-secure-store'], '~57.0.4');
   assert.match(codigo, /import Radar from '.\/componentes\/Radar'/);
