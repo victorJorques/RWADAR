@@ -1534,7 +1534,8 @@ prueba('cada portada móvil es el botón accesible que abre su ficha y carga la 
   new Set(indicesRejilla).size === N_PLATAFORMAS && indicesRejilla.every(i => Number.isInteger(i) && i >= 0 && i < N_PLATAFORMAS) &&
   botonesEmpresaVisual.every((b, k) => { const i = indicesRejilla[k]; return atributoHTML(b[2], 'type') === 'button' &&
     atributoHTML(b[2], 'data-abrir') === String(i) &&
-    atributoHTML(b[2], 'aria-label') === `Abrir la ficha de ${plataformasFuente[i].n}${
+    // El atributo va escapado en el HTML (Miller Forst &amp; Land): se compara con el nombre escapado igual.
+    atributoHTML(b[2], 'aria-label') === `Abrir la ficha de ${String(plataformasFuente[i].n).replace(/&/g, '&amp;')}${
       portadasPorEmpresa.get(plataformasFuente[i].n)?.origenVisual === 'representacion-editorial-generada'
         ? '; portada ilustrativa' : ''}` &&
     atributoHTML(imagenesEmpresaVisual[k]?.[2] || '', 'src') === rutasPortada[i]; }) &&
