@@ -61,7 +61,7 @@
       "maestro": "assetra.webp",
       "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
       "descripcionVisual": "Mesa de reuniones vacía con documentos y una pantalla apagada, por la plataforma de ofertas privadas para inversores acreditados; no es su oficina.",
-      "paginaReferencia": "https://www.assetra.finance/",
+      "paginaReferencia": "https://assetra.com/",
       "foto": {
         "semilla": 1806,
         "prompt": "empty modern meeting room with a wooden table, neat paper documents and a switched off screen, soft daylight from large windows, no text, no logos, no people"
@@ -94,7 +94,7 @@
       "maestro": "pala.webp",
       "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
       "descripcionVisual": "Calle con edificios de Buenos Aires y árboles, de día, por la empresa argentina de software de tokenización; no es su sede.",
-      "paginaReferencia": "https://www.palablockchain.io/",
+      "paginaReferencia": "https://pala.la/",
       "foto": {
         "semilla": 1809,
         "prompt": "tree lined street with classic early twentieth century buildings in Buenos Aires, daylight, no signs, no logos, no people"
@@ -105,10 +105,21 @@
       "maestro": "bluprynt.webp",
       "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
       "descripcionVisual": "Archivadores y carpetas ordenadas en una sala luminosa, por el registro público de activos tokenizados; no es su archivo.",
-      "paginaReferencia": "https://www.bluprynt.com/",
+      "paginaReferencia": "https://bluprynt.com/",
       "foto": {
         "semilla": 1810,
         "prompt": "orderly archive room with tall shelves of identical grey folders and boxes, soft daylight, no text, no labels, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Domoblock",
+      "maestro": "domoblock.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Edificio de viviendas en obra en una ciudad del sur de España, de día, por la plataforma española de préstamos inmobiliarios en token; no es su promoción de Lorca.",
+      "paginaReferencia": "https://domoblock.io/",
+      "foto": {
+        "semilla": 1811,
+        "prompt": "residential building under construction with scaffolding and a crane in a small town in southern Spain, warm daylight, no signs, no logos, no people"
       }
     },
     {
@@ -127,7 +138,7 @@
       "maestro": "piece.webp",
       "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
       "descripcionVisual": "Edificio de oficinas moderno en una ciudad alemana, de día, por la plataforma alemana de inversiones digitales; no es ninguno de sus proyectos.",
-      "paginaReferencia": "https://piece.investments/",
+      "paginaReferencia": "https://piece.de/",
       "foto": {
         "semilla": 1813,
         "prompt": "modern office building with clean facade in a german city, daylight, trees in front, no signs, no logos, no people"
@@ -159,11 +170,11 @@
       "empresa": "Espetopia",
       "maestro": "espetopia.webp",
       "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
-      "descripcionVisual": "Lingotes de metal precioso apilados sobre una mesa en una cámara, por la plataforma de oro tokenizado de Singapur; no son sus lingotes.",
-      "paginaReferencia": "https://www.espetopia.com/",
+      "descripcionVisual": "Puerta de acero de una cámara acorazada abierta, por la plataforma de oro tokenizado de Singapur; no es su cámara.",
+      "paginaReferencia": "https://espetopia.com/",
       "foto": {
-        "semilla": 1816,
-        "prompt": "stack of plain gold bars without markings on a dark steel table in a vault, soft light, no text, no engravings, no logos, no people"
+        "semilla": 1826,
+        "prompt": "open round steel bank vault door in a clean bright vault corridor, polished metal, daylight documentary photo, no text, no logos, no people"
       }
     },
     {
@@ -171,7 +182,7 @@
       "maestro": "realtyx.webp",
       "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
       "descripcionVisual": "Torres residenciales junto a un canal en Dubái, de día, por la plataforma de inmuebles en token; no es su apartamento.",
-      "paginaReferencia": "https://www.realtyx.co/",
+      "paginaReferencia": "https://realtyx.co/",
       "foto": {
         "semilla": 1817,
         "prompt": "modern residential towers along a canal in Dubai with clear blue sky, daylight, documentary photo, no signs, no logos, no people"
@@ -182,7 +193,7 @@
       "maestro": "miller-forst-land.webp",
       "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
       "descripcionVisual": "Plantación forestal joven en hileras en un paisaje verde de Paraguay, de día, por el bono forestal en token Miller F1; no es su plantación.",
-      "paginaReferencia": "https://forst-und-land.de/",
+      "paginaReferencia": "https://www.forst-und-land.de/",
       "foto": {
         "semilla": 1818,
         "prompt": "young eucalyptus forestry plantation in neat rows on rolling red soil land in eastern Paraguay, daylight, documentary photo, no signs, no logos, no people"
