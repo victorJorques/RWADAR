@@ -34,15 +34,15 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   - `foto-diaria.mjs` ya no guarda una lectura a la que le falta algún tipo o cuyo total baja a menos de la mitad.
   - Una lectura completa posterior sustituye a la incompleta del mismo día.
   - Prueba nueva en `.github/tokenizacion.test.mjs` (16/16).
-  - «Foto diaria» relanzada (49359154892). Cuando acabe y guarde, hay que volver a lanzar «Publicar web» para que el
-    punto corregido salga en la serie.
+  - «Foto diaria» relanzada (49359154892): guardó 52.286 M$ con las 8 clases. Web publicada otra vez, en revisión
+    (49365500967) y en producción (49366079826); `rwadar.app` ya sirve el punto bueno.
 - **Publicado:**
   - La primera revisión (49361064314) falló en «Comprobar la web publicada», con 59 fallos: ese despliegue de
     Cloudflare salió sin el worker activo.
   - El mismo código en local y su `_worker.js` funcionaban, y al relanzar la revisión (49362577516) pasó.
   - Producción: 49363656560, correcta. Comprobado en `rwadar.app` a 390 px como visitante: «Actualizadas el 14/12» y
     la ballena primero.
-- **Avisos:** dos en la cola, para las 20 h (ballena) y las 22 h (Tether y Bamboo). Solo noticias fechadas hoy.
+- **Avisos:** dos en la cola, solo con noticias fechadas hoy. El de las 20 h (ballena) salió a las 19:00 UTC; la campana, mirada como visitante, enseña 2, los dos de hoy. El de las 22 h es Tether y Bamboo.
 - **OTA:** no hace falta; `rwadar-movil/` no cambió y la app lee las noticias de la web.
 - **No hecho hoy:** el catálogo y las plataformas del documento.
   - Ofertas nuevas: Miller F1, Domoblock, OWN1, Manila One, Caliber, Mercado Bitcoin, Liqi, Spiko, Mesh, Elviria y
