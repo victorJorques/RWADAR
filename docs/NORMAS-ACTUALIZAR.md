@@ -102,7 +102,8 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 9. «Publicar web»:
    1. `preview`, comprobado en vivo a 390 y 1366 px;
    2. `produccion`, comprobado igual en `rwadar.app`.
-10. «OTA Android» si cambió `rwadar-movil/` o `transparencia.json`. La base es la 1.4.3, commit `c93c627…`; antes se
+10. «Actualización OTA (Android e iPhone)» (`ota-android.yml`, plataforma `ambas`) si cambió `rwadar-movil/` o
+    `transparencia.json`. Bases: Android 1.4.3 (25) `c93c627…` e iPhone 1.4.3 (2) `b9e3899…`; antes se
     pasa `comprobar-ota-compatible.cjs`.
 11. «Limpiar ramas» con `BORRAR` e `incluir_cerrojos=si`. Después se comprueba que no queda ningún cerrojo.
 

@@ -6,6 +6,24 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 14 de diciembre de 2026 (119) · Claude · App de iPhone: cuenta de Apple, App Store Connect y OTA para las dos
+
+- **Orden:** Víctor pagó Apple Developer y pidió subir la app («haz lo que tengas que hacer», «haz lo que sea mejor»).
+- **Apple (en su Chrome):** membresía activa; acuerdo de licencia aceptado; Bundle ID `com.rwadar.app` (con push);
+  app «RWAdar» en App Store Connect (id `6847275041`, español de España, SKU `rwadar-ios`); ficha con texto
+  promocional, descripción (la de Play), palabras clave, URLs `https://rwadar.app/`, versión 1.4.3 y copyright.
+- **Compilación:** la primera de iPhone pide el Apple ID de Víctor, así que la lanzó él en su PC con
+  `eas-cli@latest build --platform ios --profile production --auto-submit` (la EAS CLI 21 falla al entrar en Apple:
+  «iTunes service key is empty», corregido en la 24.4.2). La 1 la rechazó Apple (ITMS-90683: falta
+  `NSMotionUsageDescription`, la pide expo-location aunque no se use). La 2 lleva el texto (`b9e3899`).
+- **Este PR:** `app.json` (iOS `buildNumber` 2 y el texto de movimiento), `eas.json` (`cli.version` `>=21.8.0`), el guard
+  de OTA por plataforma (`--plataforma android|ios`, cada una contra su binario) con su prueba, y «Actualización OTA
+  (Android e iPhone)» con `plataforma` (por defecto `ambas`) y `base_ios` = `b9e3899…`. La OTA de Android sigue dando
+  `ok` contra `c93c627…`.
+- **Pendiente:** que Apple procese la 2 y Víctor la pruebe en TestFlight; capturas de iPhone, privacidad, edades,
+  declaración de comerciante de la UE (la decide Víctor), datos de acceso para la revisión (los escribe Víctor) y enviar
+  a revisión. Hasta entonces, en iPhone RWAdar es la web.
+
 ## 14 de diciembre de 2026 (118) · Claude · Documento V8 del 14/12: noticias del día y arreglo del gráfico
 
 - **Orden:** Víctor pasó el documento `RWAdar_2026-12-14_Investigacion_V8_Final_Claude.md` («tú solo actualiza la

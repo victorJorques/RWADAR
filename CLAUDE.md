@@ -32,8 +32,9 @@ base en línea, la OTA y la visibilidad siguen pidiendo la orden de Víctor (aba
   la fuente al lado** y dicho en llano, con la letra pequeña a la vista.
 - **Informa; no vende.** No invierte el dinero de nadie, no cobra a quien consulta, no cobra comisión por lo que se
   invierta y entrar en el radar es gratis para las plataformas. Lo patrocinado se marca y no cambia el orden.
-- Web en `rwadar.app` y app de Android. **En iPhone no hay app: es la web, también añadida a la pantalla de inicio, y
-  es lo que usa Víctor.** Lo que él ve es la web del móvil. Además: Academy gratis con cuenta, noticias del sector,
+- Web en `rwadar.app` y app de Android. **La app de iPhone está en camino** (desde el 14/12/2026: TestFlight y después
+  la App Store; ver `docs/INTERNO.md`, «App iPhone»). Hasta que la tenga instalada, Víctor usa en iPhone la web,
+  también añadida a la pantalla de inicio: lo que él ve es la web del móvil. Además: Academy gratis con cuenta, noticias del sector,
   gráfico del mercado y avisos.
 - **De dónde nace RWAdar y adónde quiere llegar** (Víctor, 14/12/2026, con sus palabras): «Nace de la idea de tres
   amigos por mejorar su vida y la de los demás, vimos una oportunidad y nos lanzamos a ello, buscamos hacer el booking

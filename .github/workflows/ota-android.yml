@@ -1,11 +1,14 @@
-name: Actualización OTA Android
+name: Actualización OTA (Android e iPhone)
 
 # Envío MANUAL de una actualización por aire (OTA, EAS Update) a la app
-# Android instalada, canal production. Nunca se lanza sola: solo con
+# instalada (Android y, desde el 14/12/2026, iPhone), canal production. Nunca se lanza sola: solo con
 # «Run workflow». Cada envío necesita la autorización expresa de Víctor.
 # Antes pasa las pruebas de la app y el guard de compatibilidad con el
 # binario real (rwadar-movil/scripts/comprobar-ota-compatible.cjs): si el
 # cambio exige otro APK (dependencias, configuración, nativo), no envía nada.
+# Cada plataforma se compara con su propio binario: el APK 1.4.3 (25) y la
+# compilación de iPhone 1.4.3 (2), hecha con la configuración de b9e3899.
+# Si el guard de una de las dos falla, no se envía a ninguna.
 #
 # Necesita el secreto de repositorio EXPO_TOKEN (expo.dev › Account settings
 # › Access tokens). Ver rwadar-movil/LEEME.md.
@@ -17,10 +20,21 @@ on:
         description: 'Qué cambia (se ve en EAS)'
         required: true
         type: string
+      plataforma:
+        description: 'A qué apps se envía'
+        required: true
+        type: choice
+        options: [ambas, android, ios]
+        default: ambas
       base:
         description: 'Commit completo del APK instalado (1.4.3 = c93c627…)'
         required: true
         default: c93c627e3572cc2ca8c7dfc0200ca4b0f439de34
+        type: string
+      base_ios:
+        description: 'Commit completo de la compilación de iPhone instalada (1.4.3 (2) = b9e3899…)'
+        required: true
+        default: b9e38993170725baeecac609c3a221ef6f0be125
         type: string
 
 permissions:
@@ -74,17 +88,34 @@ jobs:
       - name: Pruebas de la app
         run: npm test
 
-      - name: Compatibilidad con el APK instalado
+      - name: Compatibilidad con los binarios instalados
         env:
+          PLATAFORMA: ${{ inputs.plataforma }}
           BASE: ${{ inputs.base }}
-        run: node scripts/comprobar-ota-compatible.cjs --base "$BASE"
+          BASE_IOS: ${{ inputs.base_ios }}
+        run: |
+          set -euo pipefail
+          case "$PLATAFORMA" in
+            android) node scripts/comprobar-ota-compatible.cjs --base "$BASE" --plataforma android ;;
+            ios) node scripts/comprobar-ota-compatible.cjs --base "$BASE_IOS" --plataforma ios ;;
+            ambas)
+              node scripts/comprobar-ota-compatible.cjs --base "$BASE" --plataforma android
+              node scripts/comprobar-ota-compatible.cjs --base "$BASE_IOS" --plataforma ios ;;
+            *) echo "Plataforma no válida."; exit 1 ;;
+          esac
 
-      - name: Enviar la OTA (canal production, Android)
+      - name: Enviar la OTA (canal production)
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
           MENSAJE: ${{ inputs.mensaje }}
+          PLATAFORMA: ${{ inputs.plataforma }}
         run: |
-          npx --yes eas-cli@21.8.0 update --channel production --platform android \
+          case "$PLATAFORMA" in
+            android|ios) DESTINO="$PLATAFORMA" ;;
+            ambas) DESTINO=all ;;
+            *) echo "Plataforma no válida."; exit 1 ;;
+          esac
+          npx --yes eas-cli@21.8.0 update --channel production --platform "$DESTINO" \
             --environment production --message "$MENSAJE" --non-interactive --json \
             > "$RUNNER_TEMP/update.json"
           node -e "
