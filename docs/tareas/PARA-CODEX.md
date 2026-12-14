@@ -23,6 +23,14 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Pruebas:** las de `rwadar-acceso` (servidor, bandeja, campana y Chromium) y las de la app, con fechas de hoy y
   un aviso de ayer que no debe salir; prueba nueva del día de España (23:30 UTC ya es mañana). `test:web` en verde.
 - **Ojo para quien lea `/api/avisos/recientes` desde una herramienta:** ya solo trae lo de hoy.
+- **Publicado:** PR #425 (cambio) y #426 (sello) unidos con la CI en verde. «Publicar web» en revisión (49350979225)
+  y en producción (49352055840). Comprobado como visitante a 390 px en `rwadar.app`: la campana marca 1 y la lista
+  solo trae el aviso 99 (Sapporo, 14/12); antes, a un visitante nuevo le salía «9+». `/api/avisos/recientes` devuelve
+  1 aviso en `rwadar.app` y en `rwadar.pages.dev`.
+- **Pendiente:** «OTA Android» con este cambio. Sin ella, la app ya enseña solo lo de hoy en la campana pública (lee
+  el mismo servidor); falta para la campana de quien tiene los avisos de su cuenta encendidos.
+- **Al comprobar con Playwright la web publicada:** con el service worker activo, Chromium sin pantalla se cae al
+  pulsar la campana (también antes del cambio). Con `serviceWorkers: 'block'`, como las pruebas del repositorio, va.
 
 ## 14 de diciembre de 2026 (115) · Claude · Entrega 2026-12-14: Touchstone D-Square Shin Sapporo abre solicitudes y pasa a principales
 
