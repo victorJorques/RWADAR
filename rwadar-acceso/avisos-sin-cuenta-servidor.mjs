@@ -14,7 +14,7 @@
      POST /api/avisos/movil   {accion: alta|baja|estado, …}  la app
      GET  /api/avisos/texto      el texto del permiso, su versión, si se
                                  puede activar ahora y la clave VAPID
-     GET  /api/avisos/recientes  los avisos publicados (90 días)
+     GET  /api/avisos/recientes  los avisos publicados hoy (día de España; desde el 14/12/2026)
    Los dos GET se guardan 60 segundos en la memoria de este isolate.
 
    Reglas: si llega Origin, tiene que ser el mismo origen (la app nativa no
@@ -37,6 +37,11 @@ const MAX_CUERPO = 4096;
 const MEMORIA_MS = 60000;
 const MEMORIA_FALLO_MS = 15000;
 const LIMITE_RECIENTES = 20;
+/* El día de España ('AAAA-MM-DD') de un instante en ms. */
+const FORMATO_DIA_ESPANA = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
+function diaEspana(ms) {
+  return Number.isFinite(ms) ? FORMATO_DIA_ESPANA.format(new Date(ms)) : '';
+}
 const ESPERA_CUPO_S = '900';
 // Las mismas reglas que la base (sin_cuenta_web y sin_cuenta_movil, 36).
 const ENDPOINT_SC = /^https:\/\/(fcm\.googleapis\.com|updates\.push\.services\.mozilla\.com|web\.push\.apple\.com|[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.notify\.windows\.com)\/[A-Za-z0-9._~:/?=&%+-]+$/;
@@ -157,7 +162,11 @@ export function crearAvisosSinCuentaServidor({ api, ahora = Date.now, respuesta,
     try {
       const r = await api(env, '/rest/v1/rpc/avisos_publicos', { method: 'POST', data: { p_limite: LIMITE_RECIENTES }, maxBytes: 64 * 1024 });
       if (!Array.isArray(r)) return { estado: 503, valor: { error: 'servicio_no_disponible' } };
-      return { estado: 200, valor: { v: 1, avisos: r.map(avisoSeguro).filter(Boolean).slice(0, LIMITE_RECIENTES) } };
+      /* Solo los de hoy (día de España). Orden de Víctor (09/12, 11/12 y 14/12/2026): «que no se mantengan las
+         noticias pasadas»; lo de ayer no vuelve a salir como aviso en la campana de nadie. */
+      const hoy = diaEspana(ahora());
+      return { estado: 200, valor: { v: 1, avisos: r.map(avisoSeguro).filter(Boolean)
+        .filter((a) => diaEspana(Date.parse(a.creado_el)) === hoy).slice(0, LIMITE_RECIENTES) } };
     } catch (error) {
       if (noInstalada(error)) return { estado: 200, valor: { v: 1, avisos: [] } };
       if (error?.message === 'configuracion_pendiente') return { estado: 503, valor: { error: 'configuracion_pendiente' } };

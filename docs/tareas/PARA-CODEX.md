@@ -6,6 +6,24 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 14 de diciembre de 2026 (116) · Claude · La campana de avisos solo enseña y cuenta los de hoy
+
+- **Por qué:** Víctor abrió la campana a las 18:17 y le salían **4 avisos como nuevos**: el de hoy (Sapporo, 10 h) y
+  tres del sábado 12/12 (18, 20 y 22 h), con su punto rojo y con «Hoy…» en el título. Hoy aún no había pasado el
+  documento. «Ya te dije que no quería que volviera a pasar… lo arreglas y punto.» La cola hizo lo suyo (hoy solo
+  publicó uno); lo que fallaba es que la lista guardaba 90 días y contaba como nuevo todo lo no abierto.
+- **Qué se hizo (regla nueva, en `CLAUDE.md`):** la lista de avisos y el número de la campana solo llevan lo
+  publicado **hoy** (día de España). Lo de ayer desaparece a medianoche.
+  - Servidor de la web (`rwadar-acceso/avisos-sin-cuenta-servidor.mjs`): `/api/avisos/recientes` filtra por el día
+    de España. Vale al momento para la web sin sesión y para la app (campana pública), sin esperar a la OTA.
+  - Web (`rwadar-site/assets/rwadar-20260820.js`): `avisosDeHoy` en la lista sin sesión, en la bandeja de la cuenta
+    y antes de contar (por si la página pasa la medianoche abierta). La bienvenida de la cuenta se queda.
+  - App (`rwadar-movil/lib/avisos-cuenta.js`): `avisosDeHoy` dentro de `validarAvisosRecientes` (cuenta y pública).
+  - La base no se toca (ni `avisos_publicos` ni `mis_avisos_recientes`): ninguna migración.
+- **Pruebas:** las de `rwadar-acceso` (servidor, bandeja, campana y Chromium) y las de la app, con fechas de hoy y
+  un aviso de ayer que no debe salir; prueba nueva del día de España (23:30 UTC ya es mañana). `test:web` en verde.
+- **Ojo para quien lea `/api/avisos/recientes` desde una herramienta:** ya solo trae lo de hoy.
+
 ## 14 de diciembre de 2026 (115) · Claude · Entrega 2026-12-14: Touchstone D-Square Shin Sapporo abre solicitudes y pasa a principales
 
 - **Por qué:** lo pidió la tarea programada del 14/12 (`trig_01VQ1CKUBXPj9jC7A5iBiLaK`, con permiso de Víctor del 02/12).

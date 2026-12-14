@@ -36,7 +36,7 @@ const sinNavegador = playwright ? false : 'Playwright no está instalado (en CI 
 // Una clave pública P-256 de usar y tirar, sin comprimir y en base64url (87 caracteres), como la del contrato.
 const CLAVE = crypto.createECDH('prime256v1').generateKeys().toString('base64url');
 const aviso = (i, extra = {}) => ({ id: String(100 - i), tipo: 'novedad', titulo: 'Aviso de prueba ' + i,
-  texto: 'Texto del aviso ' + i + '.', enlace: 'https://rwadar.pages.dev/academy/', creado_el: '2026-11-' + String(1 + (i % 12)).padStart(2, '0') + 'T10:00:00Z', ...extra });
+  texto: 'Texto del aviso ' + i + '.', enlace: 'https://rwadar.pages.dev/academy/', creado_el: new Date(Date.now() - (1 + (i % 12)) * 1000).toISOString(), ...extra });
 const ESTADO = { novedades: true, version: VERSION, version_vigente: VERSION, correo_activo: false, push_activo: true };
 
 // Lo que contesta la base de prueba; cada prueba lo cambia.

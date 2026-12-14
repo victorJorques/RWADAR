@@ -5408,6 +5408,12 @@ const Cuenta = (function(){
  let bandeja=null,bandejaCuenta=-1,bandejaError=false;
  const TIPOS_BANDEJA=['bienvenida','ofertas','actualizacion','novedad'];
  const ENLACE_BANDEJA=/^https:\/\/rwadar\.pages\.dev(\/[A-Za-z0-9._~%-]+)*\/?([?#][A-Za-z0-9._~%=&-]*)?$/;
+ /* Solo los avisos de hoy (día de España) y la bienvenida de la cuenta. Orden de Víctor (09/12, 11/12 y
+    14/12/2026): «que no se mantengan las noticias pasadas»; el 14/12 la campana le enseñó como nuevos tres
+    avisos del 12/12. Lo de ayer ni se enseña ni se cuenta. */
+ const DIA_AVISOS=(()=>{try{return new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'});}catch(e){return null;}})();
+ const diaAviso=d=>{try{return DIA_AVISOS?DIA_AVISOS.format(d):new Date(d).toDateString();}catch(e){return '';}};
+ function avisosDeHoy(l){const hoy=diaAviso(Date.now());return l.filter(a=>a&&(a.id==='bienvenida'||(!!a.fecha&&diaAviso(a.fecha)===hoy)));}
  function avisoBandeja(f){
   if(!f||typeof f!=='object'||Array.isArray(f)||!TIPOS_BANDEJA.includes(f.tipo))return null;
   const bienvenida=f.tipo==='bienvenida';
@@ -5517,7 +5523,7 @@ const Cuenta = (function(){
    if(!vigente(cuenta))return;
    if(!Array.isArray(filas)||filas.length>50)throw new Error('Respuesta de avisos no válida.');
    const vistos=new Set();
-   bandeja=filas.map(avisoBandeja).filter(a=>a&&!vistos.has(a.id)&&vistos.add(a.id)).slice(0,10);
+   bandeja=avisosDeHoy(filas.map(avisoBandeja).filter(a=>a&&!vistos.has(a.id)&&vistos.add(a.id))).slice(0,10);
   }catch(e){
    if(!vigente(cuenta))return;
    if(!anterior)bandejaError=true;
@@ -5616,6 +5622,8 @@ const Cuenta = (function(){
   }catch(e){}
  }
  function pintarCampana(){
+  /* Si la página pasa la medianoche abierta, lo de ayer sale de la lista antes de contar. */
+  try{if(bandeja)bandeja=avisosDeHoy(bandeja);if(listaSC.avisos)listaSC.avisos=avisosDeHoy(listaSC.avisos);}catch(e){}
   const modo=modoCampana(),visible=!!modo;
   const cargada=modo==='cuenta'?!!bandeja&&bandejaCuenta===versionCuenta:modo==='publico'&&!!listaSC.avisos;
   const n=cargada?campanaSinLeer(modo):0,texto=n>9?'9+':String(n);
@@ -6505,7 +6513,7 @@ const Cuenta = (function(){
     const {status,j}=await pedirSinCuenta('/api/avisos/recientes');
     if(status!==200||!j||j.v!==1||!Array.isArray(j.avisos)||j.avisos.length>50)throw new Error('lista');
     const vistos=new Set();
-    listaSC.avisos=j.avisos.filter(a=>a&&a.tipo!=='bienvenida').map(avisoBandeja).filter(a=>a&&!vistos.has(a.id)&&vistos.add(a.id)).slice(0,20);
+    listaSC.avisos=avisosDeHoy(j.avisos.filter(a=>a&&a.tipo!=='bienvenida').map(avisoBandeja).filter(a=>a&&!vistos.has(a.id)&&vistos.add(a.id))).slice(0,20);
    }catch(e){listaSC.error=true;}
   })().finally(()=>{if(listaSC.cargando===p)listaSC.cargando=null;});
   return p.then(()=>{pintarListaSC();avisosPublicosVistos();pintarCampana();});

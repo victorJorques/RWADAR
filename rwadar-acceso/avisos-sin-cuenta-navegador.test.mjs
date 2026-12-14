@@ -60,7 +60,7 @@ const SUS = { endpoint: 'https://fcm.googleapis.com/fcm/send/sin-cuenta-123', p2
 const SUS2 = { endpoint: 'https://fcm.googleapis.com/fcm/send/sin-cuenta-456', p256dh: crypto.createECDH('prime256v1').generateKeys().toString('base64url'),
   auth: crypto.randomBytes(16).toString('base64url') };
 const aviso = (i, extra = {}) => ({ id: String(100 - i), tipo: 'novedad', titulo: 'Aviso público ' + i, texto: 'Texto del aviso ' + i + '.',
-  enlace: 'https://rwadar.pages.dev/novedades-rwadar/', creado_el: '2026-11-1' + i + 'T10:00:00Z', ...extra });
+  enlace: 'https://rwadar.pages.dev/novedades-rwadar/', creado_el: new Date(Date.now() - (10 - i) * 1000).toISOString(), ...extra }); // de hoy: la campana solo enseña los de hoy (14/12/2026)
 
 // Lo que contesta la base de prueba (migración 36); cada prueba lo cambia.
 let escenario = {};

@@ -15,6 +15,12 @@ const campana = require('../lib/campana-avisos');
 const idioma = require('../lib/idioma');
 const { clavesPrivadasDispositivo } = require('../lib/acceso-obligatorio');
 
+/* Desde el 14/12/2026 la campana solo enseña y cuenta los avisos de hoy (día de
+   España) y la bienvenida: las fechas de estas pruebas son de hace unos
+   segundos (el día 05 es el más nuevo, como antes). */
+const AHORA_AVISOS = Date.now();
+const fechaAvisoHoy = (dia) => new Date(AHORA_AVISOS - (10 - dia) * 1000).toISOString();
+
 const RAIZ = path.resolve(__dirname, '..');
 const LIB = path.join(RAIZ, 'lib') + path.sep;
 const UID = '11111111-1111-4111-8111-111111111111';
@@ -38,10 +44,10 @@ test('globo: nada con 0, de 1 a 9 tal cual y «9+» desde 10; etiqueta con el n�
 
 const PUBLICOS = [
   { id: '9', tipo: 'ofertas', titulo: '2 fichas nuevas en el radar de RWAdar', texto: 'Consulta en el radar qué ha entrado.',
-    enlace: 'https://rwadar.pages.dev/#emisiones', creado_el: '2026-11-05T10:00:00Z' },
-  { id: '8', tipo: 'novedad', titulo: 'Ajeno', texto: 'Enlace de fuera.', enlace: 'https://evil.test/', creado_el: '2026-11-04T10:00:00Z' },
+    enlace: 'https://rwadar.pages.dev/#emisiones', creado_el: fechaAvisoHoy(5) },
+  { id: '8', tipo: 'novedad', titulo: 'Ajeno', texto: 'Enlace de fuera.', enlace: 'https://evil.test/', creado_el: fechaAvisoHoy(4) },
   { id: 'bienvenida', tipo: 'bienvenida', titulo: 'Te damos la bienvenida a RWAdar', texto: 'De cada cuenta.',
-    enlace: 'https://rwadar.pages.dev/academy/', creado_el: '2026-11-01T10:00:00Z' },
+    enlace: 'https://rwadar.pages.dev/academy/', creado_el: fechaAvisoHoy(1) },
 ];
 const respuesta = (status, cuerpo) => async () => ({ status, json: async () => cuerpo });
 
@@ -53,7 +59,7 @@ test('avisos públicos: la lista de la web sin sesión, sin cookies, sin la bien
   } });
   assert.deepEqual(pedidos, [['https://rwadar.pages.dev/api/avisos/recientes', 'GET', 'omit']]);
   assert.deepEqual(lista.map((a) => a.id), ['9'], 'ni la bienvenida ni el enlace ajeno');
-  assert.equal(lista[0].creadoEl, '2026-11-05T10:00:00.000Z');
+  assert.equal(lista[0].creadoEl, fechaAvisoHoy(5));
   await assert.rejects(campana.cargarAvisosPublicos({ fetchImpl: respuesta(503, null) }));
   await assert.rejects(campana.cargarAvisosPublicos({ fetchImpl: respuesta(200, { v: 2, avisos: [] }) }));
   await assert.rejects(campana.cargarAvisosPublicos({ fetchImpl: respuesta(200, { v: 1, avisos: new Array(51).fill(PUBLICOS[0]) }) }));

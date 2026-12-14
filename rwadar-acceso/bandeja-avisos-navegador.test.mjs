@@ -19,16 +19,26 @@ const NOVEDADES = ' const AVISOS_NOVEDADES_REMOTOS=true;';
 const tick = async (veces = 6) => { for (let i = 0; i < veces; i++) await new Promise(resolve => setImmediate(resolve)); };
 const consentimiento = codigo => codigo.slice(codigo.indexOf('const VERSION_CONSENTIMIENTO_CORREO='), codigo.indexOf('/* correo-consentimiento:fin */'));
 const cuenta = codigo => codigo.slice(codigo.indexOf('const Cuenta = (function(){'), codigo.indexOf('/* comunidad:inicio */'));
+// Desde el 14/12/2026 la campana solo enseña y cuenta los avisos de hoy (día de España) y la bienvenida de la
+// cuenta: las fechas de la prueba son de hace unos segundos, y un aviso de ayer comprueba que no sale.
+const haceSegundos = n => new Date(Date.now() - n * 1000).toISOString();
+const dos = n => String(n).padStart(2, '0');
+const etiquetaTiempo = iso => { const d = new Date(iso); return '<time datetime="' + d.getFullYear() + '-' + dos(d.getMonth() + 1) + '-' + dos(d.getDate()) + '">'
+  + dos(d.getDate()) + '/' + dos(d.getMonth() + 1) + '/' + d.getFullYear() + '</time>'; };
+const HOY_9 = haceSegundos(10);
+const AYER = new Date(Date.now() - 26 * 3600000).toISOString();
 const RECIENTES = [
+  // De ayer: ni se enseña ni se cuenta.
+  { id: '10', tipo: 'novedad', titulo: 'Aviso de ayer', texto: 'Ya no sale.', enlace: null, creado_el: AYER },
   { id: '9', tipo: 'ofertas', titulo: '2 fichas nuevas en el radar de RWAdar', texto: 'Consulta en el radar qué ha entrado.',
-    enlace: 'https://rwadar.pages.dev/#emisiones', creado_el: '2026-11-05T10:00:00Z' },
+    enlace: 'https://rwadar.pages.dev/#emisiones', creado_el: HOY_9 },
   // Enlace ajeno: no se enseña.
   { id: '8', tipo: 'novedad', titulo: 'Lección nueva', texto: 'Ya está la lección 7.', enlace: 'https://evil.test/',
-    creado_el: '2026-11-04T10:00:00Z' },
+    creado_el: haceSegundos(20) },
   // Repetido: una sola vez.
-  { id: '9', tipo: 'ofertas', titulo: 'Repetido', texto: 'Otra vez.', enlace: null, creado_el: '2026-11-05T10:00:00Z' },
+  { id: '9', tipo: 'ofertas', titulo: 'Repetido', texto: 'Otra vez.', enlace: null, creado_el: HOY_9 },
   { id: '7', tipo: 'novedad', titulo: '<img src=x onerror=alert(1)>', texto: 'Texto con <b>etiquetas</b>.', enlace: null,
-    creado_el: '2026-11-03T10:00:00Z' },
+    creado_el: haceSegundos(30) },
   { id: 'bienvenida', tipo: 'bienvenida', titulo: 'Te damos la bienvenida a RWAdar',
     texto: 'Tu cuenta está confirmada y la Academy ya está desbloqueada: es gratis con tu cuenta.',
     enlace: 'https://rwadar.pages.dev/academy/', creado_el: '2026-11-01T10:00:00Z' },
@@ -124,13 +134,13 @@ test('encendida: pide mis_avisos_recientes al confirmar la sesión (para la camp
   assert.match(panel, /Próximamente: avisos por correo/);
   const lista = e.nodo('pfBandeja').innerHTML;
   assert.equal((lista.match(/<li\b/g) || []).length, 3, 'el del enlace ajeno y el repetido no salen');
-  assert.ok(lista.includes('<li class="nuevo">' + SIN_LEER + '<b>2 fichas nuevas en el radar de RWAdar</b><p>Consulta en el radar qué ha entrado.</p><time datetime="2026-11-05">05/11/2026</time> <a href="/#emisiones" aria-label="Abrir 2 fichas nuevas en el radar de RWAdar">Abrir</a></li>'));
+  assert.ok(lista.includes('<li class="nuevo">' + SIN_LEER + '<b>2 fichas nuevas en el radar de RWAdar</b><p>Consulta en el radar qué ha entrado.</p>' + etiquetaTiempo(HOY_9) + ' <a href="/#emisiones" aria-label="Abrir 2 fichas nuevas en el radar de RWAdar">Abrir</a></li>'));
   assert.ok(lista.includes('<b>&lt;img src=x onerror=alert(1)&gt;</b><p>Texto con &lt;b&gt;etiquetas&lt;/b&gt;.</p>'), 'escapado');
   assert.ok(lista.includes('<a href="/academy/" aria-label="Abrir Te damos la bienvenida a RWAdar">Abrir</a>'));
   // Sin «Marcar como leídos» (21/11/2026): la lista se da por vista al estar en pantalla 1,5 s.
   assert.ok(lista.endsWith('</ul>'));
   assert.doesNotMatch(lista, /data-avisos-marcar|Marcar como leídos/);
-  assert.doesNotMatch(lista, /evil\.test|Repetido|<img/);
+  assert.doesNotMatch(lista, /evil\.test|Repetido|<img|Aviso de ayer/);
   // Volver a abrir la cuenta no repite la consulta.
   await e.context.cuentaPrueba.abrirGestion();
   await tick();
@@ -171,8 +181,9 @@ test('encendida: si la base falla lo dice y reintenta al volver a abrir; sin avi
 // sin la bienvenida) que este navegador no ha visto (rwadar.avisos.leidos.publicos.v1), sin pedir nada
 // de ninguna cuenta. El globo de Perfil sigue siendo solo de la cuenta.
 const PUBLICOS = [
-  { id: '12', tipo: 'novedad', titulo: 'Novedad de prueba', texto: 'Texto.', enlace: 'https://rwadar.pages.dev/novedades-rwadar/', creado_el: '2026-11-20T10:00:00Z' },
-  { id: '11', tipo: 'ofertas', titulo: 'Fichas nuevas', texto: 'Texto.', enlace: 'https://rwadar.pages.dev/#emisiones', creado_el: '2026-11-19T10:00:00Z' },
+  { id: '12', tipo: 'novedad', titulo: 'Novedad de prueba', texto: 'Texto.', enlace: 'https://rwadar.pages.dev/novedades-rwadar/', creado_el: haceSegundos(5) },
+  { id: '11', tipo: 'ofertas', titulo: 'Fichas nuevas', texto: 'Texto.', enlace: 'https://rwadar.pages.dev/#emisiones', creado_el: haceSegundos(15) },
+  { id: '9', tipo: 'novedad', titulo: 'De ayer', texto: 'Ya no sale.', enlace: null, creado_el: AYER },
   { id: 'bienvenida', tipo: 'bienvenida', titulo: 'Bienvenida', texto: 'Solo de las cuentas.', enlace: null, creado_el: null },
 ];
 test('encendida sin sesión: la campana sale con los avisos publicados no vistos en este navegador, sin pedir nada de la cuenta', async () => {
