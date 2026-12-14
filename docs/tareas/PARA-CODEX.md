@@ -16,7 +16,8 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Falta, y solo lo puede dar Víctor:** de dónde nace RWAdar y su visión, con sus palabras. No está escrito en el
   repositorio y no se inventa; en cuanto lo cuente, se copia tal cual en esa sección.
 - **Regla:** cada corrección de Víctor se escribe en esa sección el mismo día.
-- **Sigue pendiente de la 116:** «OTA Android» del cambio de la campana.
+- **OTA de la 116, enviada:** «OTA Android» 49355668108 (14/12, 18:04 UTC), correcta: pruebas de la app,
+  compatibilidad con el APK instalado y envío al canal production.
 
 ## 14 de diciembre de 2026 (116) · Claude · La campana de avisos solo enseña y cuenta los de hoy
 
@@ -39,8 +40,8 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   y en producción (49352055840). Comprobado como visitante a 390 px en `rwadar.app`: la campana marca 1 y la lista
   solo trae el aviso 99 (Sapporo, 14/12); antes, a un visitante nuevo le salía «9+». `/api/avisos/recientes` devuelve
   1 aviso en `rwadar.app` y en `rwadar.pages.dev`.
-- **Pendiente:** «OTA Android» con este cambio. Sin ella, la app ya enseña solo lo de hoy en la campana pública (lee
-  el mismo servidor); falta para la campana de quien tiene los avisos de su cuenta encendidos.
+- **OTA Android enviada** (49355668108): la app lleva el mismo filtro también para quien tiene los avisos de su
+  cuenta encendidos. La campana pública ya iba bien antes, porque lee el mismo servidor.
 - **Al comprobar con Playwright la web publicada:** con el service worker activo, Chromium sin pantalla se cae al
   pulsar la campana (también antes del cambio). Con `serviceWorkers: 'block'`, como las pruebas del repositorio, va.
 
