@@ -12,7 +12,11 @@
    - Si el histórico no existe, empieza por la semilla de main (la foto real
      del 10/11/2026); si tampoco hay semilla, vacío.
    - Una foto por día UTC (la fecha de «updated_at» del total). Si ya hay foto
-     de ese día, no toca el archivo: es idempotente.
+     de ese día, no toca el archivo: es idempotente. Salvo que la que había
+     estuviera incompleta: una lectura posterior y completa la sustituye
+     (14/12/2026).
+   - Una lectura incompleta (falta un tipo que la foto anterior traía, o el
+     total baja a menos de la mitad) no se guarda: termina con error.
    - Hasta 3 intentos, con espera entre ellos (o la que pida Retry-After, como
      mucho 2 minutos) y 20 s como mucho por intento. Si la respuesta no tiene
      la forma esperada, no escribe nada y termina con error.
@@ -90,7 +94,26 @@ export async function principal(argv = process.argv.slice(2), { entorno = proces
   try { foto = await pedirFoto({ fetchImpl, esperar, ahora, avisar: m => log(m) }); }
   catch (e) { error(`No se pudo leer CoinGecko: ${e.message}. No se escribe nada.`); return 1; }
 
-  const { historico: nuevo, anadida } = modelo.anadirFoto(historico, foto);
+  // Una lectura incompleta no se guarda (14/12/2026: CoinGecko dio una mañana el total sin el crédito privado y el
+  // gráfico enseñó una caída del 57 % que no existía). Si falta un tipo que la última foto de otro día sí traía,
+  // o el total baja a menos de la mitad, es un fallo de lectura: no se escribe nada y se vuelve a intentar otro rato.
+  const anterior = historico.fotos.filter(f => f.fecha < foto.fecha).at(-1);
+  if (anterior) {
+    const faltan = Object.keys(anterior.tipos).filter(clave => !foto.tipos[clave]);
+    if (faltan.length || foto.total.valor < anterior.total.valor / 2) {
+      error(`La lectura de CoinGecko del ${modelo.horaDato(foto.actualizado)} está incompleta ` +
+        `(${faltan.length ? 'faltan: ' + faltan.join(', ') : 'el total baja a menos de la mitad'}). No se escribe nada.`);
+      return 1;
+    }
+  }
+  // Si la foto de hoy que ya había estaba incompleta (le falta un tipo que esta lectura posterior sí trae, o su total
+  // no llega a la mitad del de ahora), esta la sustituye: así una lectura mala de la mañana se corrige lanzando el flujo
+  // otra vez. Si la de hoy estaba bien, no se toca: sigue habiendo una foto por día.
+  const deHoy = historico.fotos.find(f => f.fecha === foto.fecha);
+  const sustituye = !!deHoy && Date.parse(foto.actualizado) > Date.parse(deHoy.actualizado) &&
+    (Object.keys(foto.tipos).some(clave => !deHoy.tipos[clave]) || deHoy.total.valor < foto.total.valor / 2);
+  const base = sustituye ? { ...historico, fotos: historico.fotos.filter(f => f.fecha !== foto.fecha) } : historico;
+  const { historico: nuevo, anadida } = modelo.anadirFoto(base, foto);
   const salida = entorno.GITHUB_OUTPUT;
   const resumen = [`Foto de CoinGecko del ${modelo.horaDato(foto.actualizado)}: ${modelo.millones(foto.total.valor)} en activos tokenizados ` +
     `(${modelo.porcentaje(foto.total.cambio24h)} en 24 h).`];
@@ -102,7 +125,7 @@ export async function principal(argv = process.argv.slice(2), { entorno = proces
     fs.mkdirSync(path.dirname(destino), { recursive: true });
     fs.writeFileSync(temporal, modelo.serializarHistorico(nuevo));
     fs.renameSync(temporal, destino);
-    resumen.push((anadida ? `Añadida la foto del ${modelo.fechaCorta(foto.fecha)}` : `Ya había foto del ${modelo.fechaCorta(foto.fecha)} en la semilla; se crea el histórico`) +
+    resumen.push((sustituye ? `Sustituida la foto del ${modelo.fechaCorta(foto.fecha)} por una lectura posterior` : anadida ? `Añadida la foto del ${modelo.fechaCorta(foto.fecha)}` : `Ya había foto del ${modelo.fechaCorta(foto.fecha)} en la semilla; se crea el histórico`) +
       `: tiene ${nuevo.fotos.length} foto/s desde el ${modelo.fechaCorta(nuevo.fotos[0].fecha)}.`);
   }
   for (const linea of resumen) log(linea);
