@@ -6,6 +6,53 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 14 de diciembre de 2026 (118) · Claude · Documento V8 del 14/12: noticias del día y arreglo del gráfico
+
+- **Orden:** Víctor pasó el documento `RWAdar_2026-12-14_Investigacion_V8_Final_Claude.md` («tú solo actualiza la
+  información»).
+- **Noticias (PR #432, sello incluido):** edición de 24, todas en `hoy`.
+  - 18 llevan fecha de su fuente del 14/12; 6 son del documento con fecha del 07 al 12/12.
+  - Las 24 de antes salen de la edición.
+  - Fotos: reales de Wikimedia o `realvisxl-documental`, ninguna repetida. `revisarEdicion` sin errores ni avisos.
+  - Las lecturas (URL, HTTP, hora UTC y SHA-256) y la lista de lo que quedó fuera están en
+    `rwadar-app/data/verificaciones/2026-12-14-v2/noticias-tarde.json`.
+- **V8-N01, la ballena de Bitcoin:**
+  - Blockmetric dio 403, así que las cifras salen de la API pública de Hyperliquid (cuenta `0x3ff5…f705`, lectura de
+    las 18:21 UTC): corto de 1.658,2 BTC, 77,15 M$ de valor y liquidación a 56.109,79.
+  - El documento decía 72,3 M a las 17:18 UTC; esa cifra no se pudo comprobar.
+  - El historial de 48,9 M del 12/12 no se publica.
+  - id `ballena-bitcoin-posicion-bajista-hyperliquid`.
+- **Fuera, por fuente ilegible:**
+  - 403: FDIC (Justia), SurancePlus (GlobeNewswire), Parlamento británico, Coinbase en BeInCrypto, Pendle y el
+    informe Francia-Alemania (economie.gouv.fr).
+  - 429 de CoinDesk, también al reintentar: FDIC, N37, BitMart, A7 y Houlihan.
+  - Lloyds: la página no devolvió texto.
+- **Fuera porque no cabían en las 24:** Glamsterdam, CFTC, Chainlink-S&P, Payward, Hylo, Stellar y N38.
+- **Fuera porque ya se publicaron otro día:** SEC, NYSE, Ondo, Figure y otras.
+- **Gráfico (PR #431):** la foto diaria de las 07:55 UTC guardó una lectura incompleta de CoinGecko (sin crédito
+  privado: 22.609 M en lugar de unos 52.300 M), que pintaba una caída falsa.
+  - `foto-diaria.mjs` ya no guarda una lectura a la que le falta algún tipo o cuyo total baja a menos de la mitad.
+  - Una lectura completa posterior sustituye a la incompleta del mismo día.
+  - Prueba nueva en `.github/tokenizacion.test.mjs` (16/16).
+  - «Foto diaria» relanzada (49359154892). Cuando acabe y guarde, hay que volver a lanzar «Publicar web» para que el
+    punto corregido salga en la serie.
+- **Publicado:**
+  - La primera revisión (49361064314) falló en «Comprobar la web publicada», con 59 fallos: ese despliegue de
+    Cloudflare salió sin el worker activo.
+  - El mismo código en local y su `_worker.js` funcionaban, y al relanzar la revisión (49362577516) pasó.
+  - Producción: 49363656560, correcta. Comprobado en `rwadar.app` a 390 px como visitante: «Actualizadas el 14/12» y
+    la ballena primero.
+- **Avisos:** dos en la cola, para las 20 h (ballena) y las 22 h (Tether y Bamboo). Solo noticias fechadas hoy.
+- **OTA:** no hace falta; `rwadar-movil/` no cambió y la app lee las noticias de la web.
+- **No hecho hoy:** el catálogo y las plataformas del documento.
+  - Ofertas nuevas: Miller F1, Domoblock, OWN1, Manila One, Caliber, Mercado Bitcoin, Liqi, Spiko, Mesh, Elviria y
+    otras.
+  - Unas 20 plataformas nuevas: LANDHIVE, SurancePlus, Clear Street, RealtyX y otras.
+  - El CSV de RWA.xyz.
+  - Cada alta necesita su foto RealVisXL, ficha, países, transparencia, inglés y «Aplicar catálogo». Lo que ya estaba
+    publicado (Cartagena 16 sin tocar, Cartagena 3 cerrada) sigue igual.
+- **Ojo:** el 16/12 caducan 17 fichas principales y Cartagena 16, y el 17/12 otras 6.
+
 ## 14 de diciembre de 2026 (117) · Claude · Todo el contexto, en la primera sección de `CLAUDE.md`
 
 - **Por qué:** Víctor, 14/12: «intenta aprender siempre de todo lo que hacemos para yo no estar siempre repitiendo lo
