@@ -6,6 +6,39 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 14 de diciembre de 2026 (119) · Claude · Catálogo 2026-12-14.2: 17 plataformas y 2 ofertas del documento V8; Mesh sale del radar
+
+- **Orden:** Víctor, con el documento V8: «haz las fichas con las imágenes y todo, haz el trabajo completo»; a las 21:06,
+  con la web de Mesh caída: «Quita a Mesh y sube todas las demás», «Que no salga mesh».
+- **Publicado (PR #436 entrega, #438 sincronización y sello):** revisión `9609fb24`, 163 plataformas, 75 ofertas
+  (46/25/4) y 6 descartadas. Aplicada con «Aplicar catálogo» `2026-12-14.2`; web en producción (rwadar.app) y OTA
+  Android (base c93c627) en verde.
+  - 17 plataformas nuevas con portada RealVisXL (seeds 1801–1818; Espetopia rehecha con la semilla 1826 porque los
+    lingotes salían con letras): LANDHIVE, Nexis, SINQ, TYTL, Clear Street, Assetra, Broadridge DLX, SettleMint, Pala,
+    Bluprynt, OWNITNOW, Piece, Kryptofanten, Elviria, Espetopia, RealtyX y Miller Forst & Land. 22 fuentes leídas hoy.
+  - 2 ofertas con ficha, foto, países y transparencia: `ownitnow-own1` (bono subordinado en token, Viena, 4 % fijo,
+    cierre de suscripción 02/03/2027) y `miller-f1-token` (bono en token de plantaciones en Paraguay, interés variable).
+  - Radar comprobado entero; 4 textos con la cifra del día (Bitwise, ChinaAMC, NexBridge, Reality).
+  - Inglés: 120 textos del radar y 206 frases de fichas (240 de 240 páginas).
+- **Mesh:** www.mesh.trade sin DNS desde las 19:10 UTC (proxy y WebFetch). La base exige que cada plataforma del radar
+  esté en la revisión con sus fuentes de hoy, y el único otro estado es `descartada`. Por orden de Víctor pasa a
+  descartada con etiqueta «Sin web», motivo fechado y su propia web como fuente; sale en «Fuera del radar». Si vuelve,
+  se puede devolver al radar con un alta normal.
+- **Aprendido:**
+  - `npm test` rehace la portada prepintada (`index.html`): va en el commit de la sincronización.
+  - `probar-web.mjs` comparaba el aria-label sin escapar: un nombre con «&» fallaba. Ya compara con `&amp;`.
+  - La prueba de la app necesita `lectura-despues-de-aplicar/` del ciclo: `leer-publico.sh` tras aplicar.
+  - En las fichas, «Cobras según los beneficios» lo rechaza el control de promesas; vale «Cobras intereses cada año».
+  - El bucle `while pgrep -f fotografiar` se encuentra a sí mismo: espera por PID.
+- **Fuera, con motivo** (en `altas.json`): Mercado Bitcoin y Liqi (403), SurancePlus (403), Latitude/Nasdaq (502),
+  Tydro (DeFi), Domoblock y DOMO-LOR-1 (ya descartada), Manila One (sin detalle), Caliber ×3 (no menciona token),
+  RWA Technology (solo en la lista de Blocksquare).
+- **Avisos:** el de las 22 h junta lo de hoy: «17 plataformas nuevas en tu radar y tu USDT se puede congelar» (sustituye
+  al 101 de Tether, retirado con `vaciar-cola`). El anuncio automático 102 («2 fichas nuevas») queda retenido.
+- **Caducan:** 17 tarjetas principales y Cartagena 16 el 16/12; otras 6 el 17/12.
+
+---
+
 ## 14 de diciembre de 2026 (118) · Claude · Documento V8 del 14/12: noticias del día y arreglo del gráfico
 
 - **Orden:** Víctor pasó el documento `RWAdar_2026-12-14_Investigacion_V8_Final_Claude.md` («tú solo actualiza la
