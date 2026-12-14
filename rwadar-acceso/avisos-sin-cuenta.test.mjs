@@ -21,7 +21,7 @@ const TOKEN = 'ExponentPushToken[sinCuentaPrueba123456]';
 const ALTA_WEB = { accion: 'alta', endpoint: ENDPOINT, p256dh: P256DH, auth: AUTH, version: VERSION, idioma: 'es', origen: 'perfil' };
 const ALTA_MOVIL = { accion: 'alta', token: TOKEN, plataforma: 'android', version: VERSION, idioma: 'en', origen: 'novedades' };
 const TEXTO_BASE = { v: 1, activo: true, version: VERSION, texto_es: TEXTO_ES, texto_en: TEXTO_EN, clave_publica: CLAVE };
-const AVISO = { id: '7', tipo: 'novedad', titulo: 'Avisos sin cuenta', texto: 'Ya puedes activarlos sin cuenta.', enlace: 'https://rwadar.pages.dev/novedades-rwadar/', creado_el: '2026-11-14T12:00:00+00:00' };
+const AVISO = { id: '7', tipo: 'novedad', titulo: 'Avisos sin cuenta', texto: 'Ya puedes activarlos sin cuenta.', enlace: 'https://rwadar.pages.dev/novedades-rwadar/', creado_el: '2027-01-15T07:00:00+00:00' }; // el día del reloj de la prueba (15/01/2027 en España)
 
 function entorno({ rpc = {}, activo, reloj } = {}) {
   const llamadas = [];
@@ -115,12 +115,14 @@ test('texto: Supabase caído o una respuesta rara dan 503 con Retry-After, y el 
   assert.deepEqual(await json(await sinConfig.pedir('/api/avisos/texto', { env: {} })), { estado: 503, cuerpo: { error: 'configuracion_pendiente' } });
 });
 
-test('recientes: los avisos publicados (20), sin los que no tienen forma; sin la 36, lista vacía', async () => {
+test('recientes: los avisos publicados hoy (20 como mucho), sin los que no tienen forma ni los de otros días; sin la 36, lista vacía', async () => {
   const raros = [AVISO, { ...AVISO, id: '8', enlace: 'https://otra.web/' }, { ...AVISO, id: 'x' }, { ...AVISO, id: '9', tipo: 'bienvenida' },
-    { ...AVISO, id: '10', titulo: 'T'.repeat(91) }, { ...AVISO, id: '11', creado_el: 'ayer' }, { ...AVISO, id: '12', extra: 1 }];
+    { ...AVISO, id: '10', titulo: 'T'.repeat(91) }, { ...AVISO, id: '11', creado_el: 'ayer' }, { ...AVISO, id: '12', extra: 1 },
+    // Solo los de hoy (día de España, 14/12/2026): el de ayer a las 23:30 de España no sale; el de hoy a las 00:30, sí.
+    { ...AVISO, id: '13', creado_el: '2027-01-14T22:30:00+00:00' }, { ...AVISO, id: '14', creado_el: '2027-01-14T23:30:00+00:00' }];
   const e = entorno({ rpc: { avisos_publicos: () => Response.json(raros) } });
   const r = await e.pedir('/api/avisos/recientes');
-  assert.deepEqual(await json(r), { estado: 200, cuerpo: { v: 1, avisos: [AVISO, { ...AVISO, id: '12' }] } });
+  assert.deepEqual(await json(r), { estado: 200, cuerpo: { v: 1, avisos: [AVISO, { ...AVISO, id: '12' }, { ...AVISO, id: '14', creado_el: '2027-01-14T23:30:00+00:00' }] } });
   assert.deepEqual(e.llamadas[0].cuerpo, { p_limite: 20 });
   assert.equal(r.headers.get('cache-control'), 'public, max-age=60');
   const sin36 = entorno({ rpc: { avisos_publicos: () => Response.json({}, { status: 404 }) } });

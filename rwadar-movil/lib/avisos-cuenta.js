@@ -11,6 +11,7 @@
    el SDK de notificaciones ni el almacenamiento: se los pasa quien lo usa. */
 const { codigoNativoInstalado } = require('./actualizaciones-app');
 const { obtenerIdioma } = require('./idioma');
+const { hoyEspana } = require('./dia-espana');
 
 // Cambiar una sola palabra del texto obliga a una versión nueva, en la base,
 // la web y la app a la vez. La v2 sale de la revisión legal del 06/11/2026
@@ -131,6 +132,15 @@ function validarAviso(fila) {
     creadoEl: creadoEl === null ? null : new Date(creadoEl).toISOString() };
 }
 
+/* Solo los avisos de hoy (día de España) y la bienvenida de la cuenta. Orden
+   de Víctor (09/12, 11/12 y 14/12/2026): «que no se mantengan las noticias
+   pasadas»; el 14/12 la campana le enseñó como nuevos tres avisos del 12/12.
+   Lo de ayer ni se enseña ni se cuenta. */
+function avisosDeHoy(lista, ahora) {
+  const hoy = hoyEspana(ahora);
+  return lista.filter((a) => a && (a.id === 'bienvenida' || (a.creadoEl !== null && hoyEspana(a.creadoEl) === hoy)));
+}
+
 // Un aviso con un campo que no cumple el contrato se descarta; una respuesta
 // que no es una lista, entera.
 function validarAvisosRecientes(datos, limite = MAX_AVISOS) {
@@ -142,7 +152,7 @@ function validarAvisosRecientes(datos, limite = MAX_AVISOS) {
     vistos.add(aviso.id);
     lista.push(aviso);
   }
-  return lista.slice(0, limite);
+  return avisosDeHoy(lista).slice(0, limite);
 }
 
 /* Datos de una notificación tocada. Solo dos formas: la de las novedades
@@ -445,6 +455,6 @@ function crearBandejaAvisos({ avisosCuenta, usuarioId, almacen } = {}) {
 
 module.exports = {
   VERSION_AVISOS, TEXTO_AVISOS_ES, TEXTO_AVISOS_EN, INFO_BASICA_ES, INFO_BASICA_EN, CODIGO_PUSH_MINIMO, TIPOS_AVISO,
-  DESTINOS_AVISO, idiomaAvisos, capacidadPushNativa, tokenPushValido, enlaceAvisoValido, validarEstadoAvisos, validarAvisosRecientes,
+  DESTINOS_AVISO, idiomaAvisos, capacidadPushNativa, tokenPushValido, enlaceAvisoValido, validarEstadoAvisos, validarAvisosRecientes, avisosDeHoy,
   aperturaDesdeDatosAviso, destinoAviso, crearAvisosCuenta, quitarPushConCliente, crearGestorAvisosNovedades, crearBandejaAvisos,
 };

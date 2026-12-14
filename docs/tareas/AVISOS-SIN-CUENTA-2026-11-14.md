@@ -91,6 +91,8 @@ La app de Android llama a `https://rwadar.pages.dev`.
      "enlace": "https://rwadar.pages.dev/…", "creado_el": "2026-11-14T12:00:00+00:00"}]}
 ```
 
+(Desde el 14/12/2026 el servidor de la web solo devuelve los de hoy, día de España: orden de Víctor,
+«que no se mantengan las noticias pasadas». La función de la base no cambia.)
 Los anuncios publicados de los últimos 90 días, del más nuevo al más viejo,
 como mucho 20, sin la bienvenida (es de las cuentas). `tipo` es `ofertas`,
 `actualizacion` o `novedad`; `creado_el`, la fecha de publicación (las mismas

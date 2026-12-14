@@ -103,6 +103,13 @@ y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
   noticias del documento de la mañana fechadas ayer o antes se publican en la edición, pero **no se avisan**. Si a
   primera hora no hay nada fechado hoy, los turnos de la mañana se quedan vacíos o llevan lo que RWAdar ha hecho hoy
   (plataformas nuevas, fichas que cambian, lo que el radar ha encontrado al releer): no se rellenan con noticias de ayer.
+- **La campana solo enseña los avisos de hoy** (orden de Víctor del 14/12/2026, al abrir la campana y ver 4 avisos
+  como nuevos, uno de hoy y tres del 12/12: «ya te dije que no quería que volviera a pasar… lo arreglas y punto»).
+  En la web y en la app, con cuenta o sin ella, la lista de avisos y su número solo llevan lo publicado **hoy** (día
+  de España); lo de ayer desaparece a medianoche y nunca vuelve a salir como nuevo. Lo hace el servidor
+  (`/api/avisos/recientes`), la web (`avisosDeHoy` en `rwadar-20260820.js`) y la app (`avisosDeHoy` en
+  `lib/avisos-cuenta.js`). No se deshace sin que él lo pida. Y cuando Víctor dice que ve algo, **se le cree y se
+  mira su pantalla**: lo que cuenta es lo que le sale a él, no lo que dice la cola.
 - **Avisos con gancho** (orden permanente de Víctor del 27/11/2026: «acuérdate
   de escribir con gancho la notificación a la gente para que entren a la app y
   la web»). El título y el texto de cada aviso se escriben para que den ganas de

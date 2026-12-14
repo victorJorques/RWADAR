@@ -16,6 +16,14 @@ const { soporteIdioma } = require('./soporte-idioma.cjs');
 const avisosCuenta = require('../lib/avisos-cuenta');
 const idioma = require('../lib/idioma');
 
+/* Desde el 14/12/2026 la campana solo enseña y cuenta los avisos de hoy (día de
+   España) y la bienvenida: las fechas de estas pruebas son de hace unos
+   segundos (el día 05 es el más nuevo, como antes). */
+const AHORA_AVISOS = Date.now();
+const fechaAvisoHoy = (dia) => new Date(AHORA_AVISOS - (10 - dia) * 1000).toISOString();
+const diaCortoAviso = (dia) => { const d = new Date(fechaAvisoHoy(dia)); const dos = (n) => String(n).padStart(2, '0');
+  return `${dos(d.getDate())}/${dos(d.getMonth() + 1)}/${d.getFullYear()}`; };
+
 const RAIZ = path.resolve(__dirname, '..');
 const UID = '11111111-1111-4111-8111-111111111111';
 const TOKEN = 'ExponentPushToken[abcdefghijklmnop1234]';
@@ -465,12 +473,12 @@ test('Perfil: si la base dice que este móvil ya no está registrado, no sale co
    --------------------------------------------------------------------- */
 const RECIENTES = [
   { id: '9', tipo: 'ofertas', titulo: '2 fichas nuevas en el radar de RWAdar', texto: 'Consulta en el radar qué ha entrado.',
-    enlace: 'https://rwadar.pages.dev/#emisiones', creado_el: '2026-11-05T10:00:00Z' },
+    enlace: 'https://rwadar.pages.dev/#emisiones', creado_el: fechaAvisoHoy(5) },
   { id: '8', tipo: 'novedad', titulo: 'Lección nueva', texto: 'Ya está la lección 7.', enlace: 'https://evil.test/',
-    creado_el: '2026-11-04T10:00:00Z' },
+    creado_el: fechaAvisoHoy(4) },
   { id: 'bienvenida', tipo: 'bienvenida', titulo: 'Te damos la bienvenida a RWAdar',
     texto: 'Tu cuenta está confirmada y la Academy ya está desbloqueada: es gratis con tu cuenta.',
-    enlace: 'https://rwadar.pages.dev/academy/', creado_el: '2026-11-01T10:00:00Z' },
+    enlace: 'https://rwadar.pages.dev/academy/', creado_el: fechaAvisoHoy(1) },
 ];
 
 const DESACTIVAR = '¿No quieres estos avisos? Desactívalos en Perfil o en los ajustes del móvil.';
@@ -526,7 +534,7 @@ test('campana: abrirla es verlos, el globo baja a 0 y los puntos «Sin leer» se
     assert.match(texto(aviso), /Nuevo/, id);
   }
   assert.match(texto(lista), /2 fichas nuevas en el radar de RWAdar/);
-  assert.match(texto(lista), /05\/11\/2026/);
+  assert.ok(texto(lista).includes(diaCortoAviso(5)));
   assert.equal(boton(lista, 'Marcar como leídos'), undefined, 'ya no hace falta «Marcar como leídos»');
   // Sin escribir dos veces lo mismo al volver a pintarse.
   const escrituras = p.local.leidos.length;
@@ -578,7 +586,7 @@ test('campana: cada aviso conserva su «Abrir» y, debajo de la lista, «¿No qu
   const pulsados = [], abiertos = [];
   const c = campanaViva();
   const avisos = avisosCuenta.validarAvisosRecientes([...RECIENTES,
-    { id: '7', tipo: 'novedad', titulo: 'Sin enlace', texto: 'Nada que abrir.', enlace: null, creado_el: '2026-11-03T10:00:00Z' }]);
+    { id: '7', tipo: 'novedad', titulo: 'Sin enlace', texto: 'Nada que abrir.', enlace: null, creado_el: fechaAvisoHoy(3) }]);
   for (const lista of [avisos, []]) {
     const t = c.lista({ avisos: lista }, { onAbrir: (a) => abiertos.push(a.id), onDesactivar: () => pulsados.push('perfil') });
     const enlace = boton(t, DESACTIVAR);
@@ -1225,7 +1233,7 @@ test('la campana y su lista se renderizan también con React y react-native-web 
   assert.match(html, /Te damos la bienvenida a RWAdar/);
   assert.match(html, /¿No quieres estos avisos\? Desactívalos en Perfil o en los ajustes del móvil\./);
   assert.ok(html.lastIndexOf('¿No quieres estos avisos?') > html.lastIndexOf('Te damos la bienvenida'), 'debajo de la lista');
-  assert.match(html, /01\/11\/2026/);
+  assert.ok(html.includes(diaCortoAviso(1)));
   assert.equal((html.match(/>Nuevo</g) || []).length, 1, 'solo el que estaba sin leer al abrir');
   assert.equal((html.match(/>Abrir</g) || []).length, 2);
   assert.doesNotMatch(html, /Marcar como leídos|undefined/);

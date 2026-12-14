@@ -11,6 +11,12 @@ const path = require('node:path');
 const a = require('../lib/avisos-cuenta');
 const idioma = require('../lib/idioma');
 
+/* Desde el 14/12/2026 la campana solo enseña y cuenta los avisos de hoy (día de
+   España) y la bienvenida: las fechas de estas pruebas son de hace unos
+   segundos (el día 05 es el más nuevo, como antes). */
+const AHORA_AVISOS = Date.now();
+const fechaAvisoHoy = (dia) => new Date(AHORA_AVISOS - (10 - dia) * 1000).toISOString();
+
 const UID = '11111111-1111-4111-8111-111111111111';
 const OTRO = '22222222-2222-4222-8222-222222222222';
 const TOKEN = 'ExponentPushToken[abcdefghijklmnop1234]';
@@ -138,7 +144,7 @@ test('el estado del servidor se valida con tipos estrictos y detecta un texto di
 
 test('los avisos recientes solo enlazan a https://rwadar.pages.dev y descartan filas raras', () => {
   const base = { id: '7', tipo: 'novedad', titulo: 'Nueva lección', texto: 'Ya está la lección 7.',
-    enlace: 'https://rwadar.pages.dev/academy/', creado_el: '2026-11-05T10:00:00+00:00' };
+    enlace: 'https://rwadar.pages.dev/academy/', creado_el: fechaAvisoHoy(5) };
   const lista = a.validarAvisosRecientes([
     base,
     { ...base, id: '7' },
@@ -162,7 +168,7 @@ test('los avisos recientes solo enlazan a https://rwadar.pages.dev y descartan f
     'texto suelto', null,
   ]);
   assert.deepEqual(lista.map((x) => x.id), ['7', 'bienvenida', '8', '9']);
-  assert.equal(lista[0].creadoEl, '2026-11-05T10:00:00.000Z');
+  assert.equal(lista[0].creadoEl, fechaAvisoHoy(5));
   assert.deepEqual(Object.keys(lista[0]).sort(), ['creadoEl', 'enlace', 'id', 'texto', 'tipo', 'titulo']);
   assert.throws(() => a.validarAvisosRecientes({ 0: base }), /avisos_respuesta_invalida/);
   assert.throws(() => a.validarAvisosRecientes(Array.from({ length: 51 }, (_, i) => ({ ...base, id: String(i + 1) }))));
@@ -208,7 +214,7 @@ test('las cinco funciones RPC del contrato, con sus argumentos exactos y la sesi
     registrar_aviso_push: { data: true, error: null },
     quitar_aviso_push: { data: false, error: null },
     mis_avisos_recientes: { data: [{ id: 'bienvenida', tipo: 'bienvenida', titulo: 'Hola', texto: 'Bienvenida.',
-      enlace: 'https://rwadar.pages.dev/academy/', creado_el: '2026-11-05T10:00:00Z' }], error: null },
+      enlace: 'https://rwadar.pages.dev/academy/', creado_el: fechaAvisoHoy(5) }], error: null },
   } });
   const avisos = a.crearAvisosCuenta({ cuenta: f.cuenta, usuarioId: UID });
   assert.equal((await avisos.estado()).novedades, false);
@@ -610,4 +616,17 @@ test('al activar el móvil queda apuntado como renovado ese día', async () => {
   assert.equal(r.almacen.datos.renovado, '2026-11-05');
   assert.deepEqual(await r.g.renovarMovil(r.servidor), { renovado: false, motivo: 'hecho-hoy' });
   assert.equal(r.f.llamadas.filter(([n]) => n === 'registrar').length, 1);
+});
+
+test('solo los avisos de hoy (día de España) y la bienvenida: lo de ayer ni se enseña ni se cuenta (14/12/2026)', () => {
+  const fila = (id, creado) => ({ id, tipo: 'novedad', titulo: 'Aviso ' + id, texto: 'Texto.', enlace: null, creado_el: creado });
+  const ayer = new Date(Date.now() - 26 * 3600000).toISOString();
+  const lista = a.validarAvisosRecientes([fila('3', fechaAvisoHoy(5)), fila('2', ayer),
+    { id: 'bienvenida', tipo: 'bienvenida', titulo: 'Te damos la bienvenida a RWAdar', texto: 'Hola.', enlace: null, creado_el: ayer }]);
+  assert.deepEqual(lista.map((x) => x.id), ['3', 'bienvenida']);
+  // El día es el de España: las 23:30 UTC del 13/12 ya son 14/12 allí; las 22:30 UTC, todavía 13/12.
+  const hoy = new Date('2026-12-14T17:00:00Z');
+  const forma = (id, creadoEl) => ({ id, creadoEl });
+  assert.deepEqual(a.avisosDeHoy([forma('1', '2026-12-13T23:30:00.000Z'), forma('2', '2026-12-13T22:30:00.000Z'),
+    forma('3', '2026-12-12T21:00:00.000Z'), forma('4', '2026-12-14T09:00:00.000Z')], hoy).map((x) => x.id), ['1', '4']);
 });
