@@ -1,0 +1,235 @@
+Home
+Product
+Tokenisation
+CURRENT PROJECTS
+ABOUT US
+Blog
+Downloads
+Talk Now
+Contact Us
+Login
+Legal
+Terms & Conditions
+
+OWN1 Token (ISIN AT0000A3P9B3) – qualified subordinated tokenized bond of 4TF ownitnow GmbH.
+
+Last updated: June 2026
+
+These Terms & Conditions (“Terms”) govern the use of www.ownitnow.at and the public offering and subscription of the qualified subordinated tokenized bond “OWN1 Token” (ISIN AT0000A3P9B3) issued by 4TF ownitnow GmbH, FN 646111p, Universitätsring 12/1/13, 1010 Vienna, Austria (the “Issuer”, “OWNITNOW”, “we”).
+
+The only binding documents for the subscription are the EU Growth Prospectus dated 15 March 2026 approved by the Austrian Financial Market Authority (FMA) (the “Prospectus”) and the Terms and Conditions of the Bonds attached as Annex 1 thereto (the “Bond Terms”). These Terms supplement the Prospectus for the use of the website and the online subscription process; in case of conflict, the Prospectus and the Bond Terms prevail.
+
+This English version is provided for information purposes only. In case of discrepancies, the German version prevails. Please read the Prospectus carefully, in particular Chapter 5 (Risk Factors), before making any investment decision.
+
+Table of Contents
+1. Scope
+2. Subject of the offering (OWN1 Token)
+3. Prospectus and FMA approval
+4. No investment advice
+5. Eligible investors – selling restrictions
+6. Subscription, KYC/AML, formation of contract
+7. Payment, issuance and custody of tokens
+8. Transfer and whitelisting
+9. Investment risk notice
+10. Term, termination and redemption
+11. Consumers: withdrawal and rescission rights
+12. Taxes and duties
+13. Notices
+14. Use of the website
+15. Liability
+16. Data protection and anti-money laundering
+17. Changes to these Terms
+18. Governing law, place of performance, jurisdiction
+19. Severability
+20. Issuer and contact
+21. Important note
+1. Scope
+
+These Terms apply to all users of the website and to investors subscribing for OWN1 Tokens in the public offering in Austria or Germany.
+
+Any deviating, conflicting or supplementary terms of the user shall only become part of the contract if OWNITNOW has expressly agreed to them in writing.
+
+2. Subject of the offering (OWN1 Token)
+
+The offering relates to a qualified subordinated tokenized bond with an aggregate principal amount of up to EUR 20,000,000, denominated in units of EUR 1,000 (one OWN1 Token = one principal amount of EUR 1,000). No agio is charged.
+
+The OWN1 Tokens are issued and transferred on the Avalanche blockchain. Investor rights under the bond are inseparably linked to the corresponding OWN1 Token.
+
+The term of the bonds is ten years (15 March 2026 to 15 March 2036). They bear a fixed interest rate of 4.00 % p.a. on the principal amount; interest is paid semi-annually (record dates 30 June and 31 December).
+
+The offer period runs from 15 March 2026 to 2 March 2027. The Issuer reserves the right to terminate the offer early. The offering is made publicly in Austria and – after notification – in Germany.
+
+3. Prospectus and FMA approval
+
+The Prospectus was prepared in accordance with Article 15(1)(a) of Regulation (EU) 2017/1129 (Prospectus Regulation) and approved by the FMA. The approval is neither an endorsement of the Issuer nor a confirmation of the quality of the OWN1 Tokens; the FMA reviews the Prospectus only for completeness, coherence and comprehensibility.
+
+The Prospectus loses its validity upon expiry of the offer period on 2 March 2027. During the validity period it is available at www.ownitnow.at/prospekt.
+
+Investors should base their investment decision exclusively on the full Prospectus, including any supplements, and on the Bond Terms.
+
+4. No investment advice
+
+The content of this website and other publications of the Issuer do not constitute an offer, a solicitation, investment advice, an investment recommendation or legal, economic or tax advice.
+
+Only the Prospectus and the Bond Terms are binding for the subscription. Investors are advised to obtain independent professional advice before subscribing.
+
+5. Eligible investors – selling restrictions
+
+The offering is aimed at natural persons of at least 18 years of age and at legal entities. The minimum subscription is one (1) OWN1 Token, i.e. EUR 1,000; no maximum subscription applies.
+
+The OWN1 Tokens are not and will not be registered under the U.S. Securities Act of 1933, as amended. They may not – subject to certain exemptions – be offered, sold, gifted, inherited or delivered in the United States or to or for the account of U.S. persons within the meaning of Regulation S.
+
+The distribution of the Prospectus and the acquisition of OWN1 Tokens may be subject to legal restrictions in other jurisdictions. Persons receiving the Prospectus must inform themselves about and observe such restrictions.
+
+6. Subscription, KYC/AML, formation of contract
+
+Subscription is made by submitting a fully completed and signed subscription form (by post to the Issuer or by email to office@ownitnow.at) or via the online form available at www.ownitnow.at.
+
+Subscription approval requires: (i) a fully completed subscription form or online subscription order, (ii) proof of identity and residence and successful completion of the KYC/AML check required by the Austrian Financial Markets Anti-Money Laundering Act (FM-GwG), and (iii) a wallet receiving address compatible with the Avalanche blockchain.
+
+The Issuer is not obliged to grant subscription approval and may refuse it without giving reasons. In particular, in the event of oversubscription individual subscriptions may be reduced; any overpayments are refunded without undue delay. A reduction of the subscription by the investor is not possible.
+
+The contract is concluded upon receipt by the investor of the subscription approval sent by the Issuer by email.
+
+7. Payment, issuance and custody of tokens
+
+The subscription price is 100 % of the principal amount (EUR 1,000 per OWN1 Token); no agio is charged. The Issuer does not charge the investor any fees for the issuance. Any transaction or bank fees on the investor's side shall be borne by the investor.
+
+Payment is made at the investor's choice in Euro to the Issuer's subscription account (IBAN AT94 2011 1407 1194 8691, BIC GIBAATWWXXX) or in Bitcoin (BTC), Ether (ETH) or USD Coin (USDC) to the addresses specified in the subscription form or on the website. The conversion rate is the historical daily average rate published on www.cryptocompare.com (or a comparable source determined by the Issuer) on the calendar day the payment is received.
+
+After acceptance of the subscription and receipt of payment, the OWN1 Tokens are transferred within 14 days to the receiving address provided by the investor on the Avalanche blockchain.
+
+Investors hold their OWN1 Tokens at their own responsibility in a wallet compatible with Avalanche. The Issuer itself does not custody OWN1 Tokens; it offers a free custody solution via its subsidiary ownitnow Technologies s.r.o., whose own terms apply.
+
+8. Transfer and whitelisting
+
+Rights under the bond may only be transferred together with the corresponding OWN1 Tokens and only in whole units (1 OWN1 Token).
+
+Transfers are only possible to receiving addresses previously approved (whitelisted) by the Issuer in the smart contract. This requires the documents necessary for KYC/AML verification of the transferee and a compatible Avalanche address. The Issuer is not obliged to grant whitelisting and may block addresses at any time on reasonable grounds (blacklisting).
+
+The OWN1 Tokens are not admitted to trading on a regulated market, MTF or SME growth market; no such admission is currently planned. Listing on a MiCAR trading platform is not possible.
+
+9. Investment risk notice
+
+An investment in OWN1 Tokens involves significant risks, including the total loss of the capital invested. The full description of the risks is set out in Chapter 5 of the Prospectus.
+
+Material risks include in particular:
+
+Qualified subordination: claims under the bonds rank junior to all other creditors; interest and principal payments are suspended to the extent they would cause the Issuer's insolvency (Section 67(3) Austrian Insolvency Code).
+Limited tradability: there is no liquid secondary market; transfers require whitelisting by the Issuer.
+Collateral risk: the intended land register security through first-rank mortgages depends on the acquisition of suitable real estate, the appointment of a common representative under the KuratorenG and court approval and registration. Investors should not rely on the security being established.
+Issuer, market, real estate, interest rate, inflation and regulatory risks.
+Technology and wallet risks (Avalanche blockchain, smart contract, loss of private keys, incorrect receiving addresses, cyber attacks).
+Risks arising from payment in cryptocurrencies, in particular volatility until receipt of payment.
+
+Past performance and forward-looking statements are not reliable indicators of future results.
+
+10. Term, termination and redemption
+
+Ordinary termination by the investor or the Issuer is possible with six months' notice to 30 June or 31 December without giving reasons, however not before 31 December 2031 (five-year waiver of ordinary termination).
+
+Extraordinary termination for good cause remains unaffected; good cause exists for the investor in particular if the Issuer is in default of payment for more than 14 banking days or breaches other obligations under the Bond Terms for more than 20 banking days.
+
+Termination by the investor must be made in writing to the Issuer with simultaneous re-transfer of all OWN1 Tokens to the Avalanche address notified by the Issuer. The Issuer is entitled to destroy returned tokens (token burning).
+
+At the end of the term or upon effective termination, the principal amount – plus accrued but unpaid interest – is due for repayment within 14 banking days.
+
+11. Consumers: withdrawal and rescission rights
+
+Where the contract is concluded by means of distance communication with a consumer, the consumer may be entitled to a right of withdrawal under the Austrian Distance Financial Services Act (FernFinG). The consumer may withdraw from the contract within 14 days of conclusion without giving reasons in writing (e.g. by email to office@ownitnow.at).
+
+The consumer will be informed separately during the subscription process about the right of withdrawal, its consequences and any other statutory rescission rights (in particular under the KMG 2019 in case of a prospectus supplement). This Terms clause does not replace that information notice.
+
+12. Taxes and duties
+
+All taxes, fees and duties relating to the OWN1 Tokens shall be borne by the investor. To the extent that the Issuer is required by law to withhold amounts, only the net amount will be paid out. Under current law, the Issuer is required to withhold Austrian withholding tax (KESt) at the expense of investors and to remit it to the tax authorities.
+
+13. Notices
+
+Notices to investors may – unless a stricter form is required by law – be made by electronic publication on www.ownitnow.at. Individual notices may also be sent by email to the address last provided by the investor.
+
+14. Use of the website
+
+All content of the website (texts, graphics, images, logos, trademarks, software) is protected by copyright and trademark law and is owned by the Issuer or its licensors. A simple, non-transferable, non-exclusive right of intended use is granted.
+
+In particular, the following are prohibited:
+
+circumventing security measures or access restrictions,
+the use of automated means (bots, scrapers, crawlers) without prior consent,
+actions liable to impair the functionality of the website,
+uploading or distributing unlawful, misleading or harmful content.
+
+The Issuer endeavours to ensure that the website is available without interruption but does not warrant this.
+
+15. Liability
+
+The Issuer is liable without limitation for damages arising from injury to life, body or health and for damages based on intentional or grossly negligent conduct.
+
+Otherwise, to the extent permitted by law, the Issuer is only liable for the breach of material contractual obligations and limited to the damage typically foreseeable for this type of contract. Liability for lost profits, indirect or consequential damages is excluded to the extent permitted by law. Mandatory provisions of the Austrian Consumer Protection Act (KSchG) remain unaffected.
+
+To the extent permitted by law, and beyond the liability assumed in the Prospectus, no warranty is given for the accuracy, completeness or up-to-dateness of the information provided on the website. No liability is assumed for the content of linked external websites.
+
+The Issuer is not liable for damages resulting from the use of the Avalanche blockchain, of a wallet or third-party software used by the investor, of incorrectly provided receiving addresses or of the loss of private keys.
+
+16. Data protection and anti-money laundering
+
+Personal data is processed in accordance with the GDPR and the Austrian Data Protection Act. As part of the KYC/AML check, data is processed and – to the extent required by law – retained to fulfil obligations under the FM-GwG. Details are set out in our Privacy Policy.
+
+17. Changes to these Terms
+
+The Issuer reserves the right to amend these Terms at any time with effect for the future, in particular in the event of changes to the website's offering or to implement legal or regulatory requirements. Any amendment of the Bond Terms or of the Prospectus is governed exclusively by the procedures set out therein and is independent of these Terms.
+
+18. Governing law, place of performance, jurisdiction
+
+Austrian law applies exclusively, to the exclusion of conflict-of-laws rules and of the UN Convention on Contracts for the International Sale of Goods.
+
+Place of performance is Vienna, Austria.
+
+For all disputes arising out of or in connection with these Terms or the OWN1 Tokens between the Issuer and entrepreneurs, the court having jurisdiction in commercial matters for Vienna, Inner City, shall have exclusive jurisdiction. For actions by or against a consumer, the mandatory statutory venues additionally apply.
+
+The European Commission provides a platform for online dispute resolution (ODR) at https://ec.europa.eu/consumers/odr. The Issuer is neither obliged nor willing to participate in consumer arbitration proceedings.
+
+19. Severability
+
+Should individual provisions of these Terms be or become invalid or unenforceable in whole or in part, the validity of the remaining provisions shall remain unaffected. Unless precluded by the Austrian Consumer Protection Act, the invalid provision shall be replaced by the permissible provision that comes closest to the economic purpose pursued.
+
+20. Issuer and contact
+
+4TF ownitnow GmbH, FN 646111p, Universitätsring 12/1/13, 1010 Vienna, Austria. Email: office@ownitnow.at. Website: www.ownitnow.at.
+
+21. Important note
+
+These Terms were drafted on the basis of the FMA-approved EU Growth Prospectus of 4TF ownitnow GmbH dated 15 March 2026 (ISIN AT0000A3P9B3) and apply to website use and the online subscription process. They do not replace the Prospectus or the Bond Terms. Prior to the subscription / purchase process, the respective Terms and Conditions, which are integrated and to be read during the purchase process, are valid.
+
+Contact our team and collaborate with us
+Get A Quote
+
+Technology meets Real Estate
+
+CONTACT INFO
+office@ownitnow.at
+Contact Form
+Downloads Legal Documents
+ADDRESS
+
+Universitätsring 12/1/13
+1010 Wien
+Austria
+
+PAGES
+Home
+Product
+ABOUT US
+Services
+Tokenisation
+Pricing
+OwnNet+OwnMint
+Prospekt
+Crowdinvesting guide
+Privacy Policy
+Terms & Conditions
+Legal Notice
+Legal Documents
+🇩🇪 DE
+
+Copyright © 2026 OWNITNOW. All rights reserved.

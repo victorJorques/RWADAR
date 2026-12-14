@@ -1,0 +1,125 @@
+{
+ "andx-offerings": {
+  "url": "https://rwa.andx.global/offerings",
+  "horaUtc": "2026-12-14T19:09:09Z",
+  "http": 200,
+  "archivo": "fuentes/andx-offerings.txt",
+  "sha256": "d73c7823f927e519d84e4a6b7490b440d4201da37c266f56ee28c5c70aa0fa32",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "caliber-feeder": {
+  "url": "https://www.caliberco.com/assets/hyatt-studios-feeder-fund/",
+  "horaUtc": "2026-12-14T19:09:29Z",
+  "http": 200,
+  "archivo": "fuentes/caliber-feeder.txt",
+  "sha256": "66b1ecaa94c5b195a179bf9a6e5786a6db99a8195493a6c26d0ed115e3312a2f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "caliber-sec": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1627282/000162728226000078/a1142026tokenizationofthre.htm",
+  "horaUtc": "2026-12-14T19:09:33Z",
+  "http": 403,
+  "archivo": "fuentes/caliber-sec.txt",
+  "sha256": "718852e4753a7a1589a6c93abf5a93173e724cb3a55c06dea3a8785450fbae46",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "caliber-steamboat": {
+  "url": "https://www.caliberco.com/assets/hyatt-studios-steamboat-fundco-llc/",
+  "horaUtc": "2026-12-14T19:09:23Z",
+  "http": 200,
+  "archivo": "fuentes/caliber-steamboat.txt",
+  "sha256": "fc61ad8b598148846bb40e624202c8c2fea13d8ec77fb855f82503f180981816",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "caliber-tsmc": {
+  "url": "https://www.caliberco.com/assets/hyatt-studios-tsmc-fundco-llc/",
+  "horaUtc": "2026-12-14T19:09:17Z",
+  "http": 200,
+  "archivo": "fuentes/caliber-tsmc.txt",
+  "sha256": "b030ea05336e5bd854b2da6aeb83cc97d86863cce898d9e0e6e3ba4001d934d6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "domo-lor-1": {
+  "url": "https://domoblock.io/oportunidades/domo-lor-1",
+  "horaUtc": "2026-12-14T19:11:46Z",
+  "http": 200,
+  "archivo": "fuentes/domo-lor-1.txt",
+  "sha256": "22d4b65b34d7f2d3d45170c5c56689327cbc425223f276869beb5a348187c89a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-tokens": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-14T19:09:58Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-tokens.txt",
+  "sha256": "0531cc9709589639d24b0cae2dedbf720f53eaf47dc78ea4bae99957ac813c88",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mb-acredit10": {
+  "url": "https://www.mercadobitcoin.com.br/oferta-publica/renda-fixa-digital/acredit10",
+  "horaUtc": "2026-12-14T19:09:53Z",
+  "http": 403,
+  "archivo": "fuentes/mb-acredit10.txt",
+  "sha256": "4e8f5f69bb4c4b1bf0d8edbcfd620215d27ec489398f25c33bede874b89e2b95",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mb-tokenmb23": {
+  "url": "https://www.mercadobitcoin.com.br/oferta-publica/renda-fixa-digital/tokenmb23",
+  "horaUtc": "2026-12-14T19:09:48Z",
+  "http": 403,
+  "archivo": "fuentes/mb-tokenmb23.txt",
+  "sha256": "dd60823fa6cc7a132af244d7bcb8d60864fa607665733b9452a9b4c29b2e9edf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "miller-anleihen": {
+  "url": "https://www.anleihen-finder.de/miller-forst-und-land-gmbh-f1-token/",
+  "horaUtc": "2026-12-14T19:11:53Z",
+  "http": 404,
+  "archivo": "fuentes/miller-anleihen.txt",
+  "sha256": "3c74095cfa40883f8d20bc53669348a254c66b94818576dfaee6699d1da8141e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "miller-proyecto": {
+  "url": "https://forst-und-land.de/aktuelles-projekt/",
+  "horaUtc": "2026-12-14T19:09:43Z",
+  "http": 200,
+  "archivo": "fuentes/miller-proyecto.txt",
+  "sha256": "94c676f18a74144a63c1a47507de86fe70ae5b4c96cf3b13e6a7116e82d702e4",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "06ac519ffcd4253aa9409a6ca4132c7832c1ca3b1bfa39ac344d8bae4c0947ca"
+ },
+ "miller-web": {
+  "url": "https://forst-und-land.de/",
+  "horaUtc": "2026-12-14T19:12:02Z",
+  "http": 200,
+  "archivo": "fuentes/miller-web.txt",
+  "sha256": "cfcc32b9430757a15a8ea097f0856aa774cb520b4a4ebfcd1ff8727cdd42ecdf",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "c37edd1b5b9ad52a4f3e62a4984497767459bc3012728de4965e4d2767a6a9e5"
+ },
+ "own1-terms": {
+  "url": "https://ownitnow.at/terms",
+  "horaUtc": "2026-12-14T19:09:03Z",
+  "http": 200,
+  "archivo": "fuentes/own1-terms.txt",
+  "sha256": "2e54aed5130b03b773a0700fb90b524215ed354c108a70b5d4d6c853d2c6256a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "own1-web": {
+  "url": "https://ownitnow.at/",
+  "horaUtc": "2026-12-14T19:08:59Z",
+  "http": 200,
+  "archivo": "fuentes/own1-web.txt",
+  "sha256": "27ed08dc29579e0773bd7c75d3282faccd06095174201df115ac193ed176c1ab",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "52adb6a0f1e01abb55a33504a61947637913f26f2befb7101e186014261d6c88"
+ },
+ "rwabrasil": {
+  "url": "https://rwabrasil.com.br/",
+  "horaUtc": "2026-12-14T19:10:04Z",
+  "http": 200,
+  "archivo": "fuentes/rwabrasil.txt",
+  "sha256": "60d0ed50e27bc11e9d4ced1fdd79606a060d620cd725f9c70d131b5ba960a8af",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

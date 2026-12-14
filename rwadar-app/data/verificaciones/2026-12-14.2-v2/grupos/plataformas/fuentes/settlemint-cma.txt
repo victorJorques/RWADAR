@@ -1,0 +1,155 @@
+Skip to content
+DALP
+Solutions
+Company
+Contact
+Documentation
+SettleMint and CMA partner to develop digital asset solutions for central banks and market operators
+
+SettleMint and CMA partner to enable central banks, depositories, exchanges and banks to introduce tokenised assets and deposits.
+
+PUBLISHED ON
+
+Dec 09, 2026
+
+Abu Dhabi, 09 December 2026  —  CMA Small Systems AB (CMA), the Stockholm-based financial market infrastructure provider whose clients include more than 60 central banks, and SettleMint, the company behind DALP, the Digital Asset Lifecycle Platform, have signed a Memorandum of Understanding (MoU) at Abu Dhabi Finance Week. The two companies will combine their technologies so that market operators can issue, trade and settle tokenised assets and deposits.
+
+For more than 30 years, CMA has delivered payment, settlement, securities depository and trading systems to central banks, market operators and commercial banks, while SettleMint’s DALP enables regulated institutions to issue, manage, settle and service digital assets. Based on these complementary capabilities, the collaboration provides one integrated solution for central banks, central securities depositories, exchanges and banks that intend to offer tokenised instruments in their markets.
+
+“Several of the central banks and market operators we work with have asked us how tokenised deposits and assets could run alongside the systems that underpin their markets, without compromising their stability. By integrating SettleMint’s DALP with our payment, depository and trading platforms, we can offer our clients a clear route to this capability,” said [nombre recortado], Regional Director, CMA.
+
+“The institutions that operate national markets are now deciding how to take part in tokenisation, and they expect it to meet the standards of their core infrastructure. CMA has earned the confidence of central banks and exchanges, and DALP gives them an institution-grade platform to issue and service tokenised assets. Together, we help these institutions move from pilots to production in their own markets,” said [nombre recortado], Chief Executive Officer, SettleMint.
+
+What the partnership delivers
+Digital asset capabilities on proven market infrastructure
+
+According to the Citi Institute’s Tokenization 2030 report (June 2026), the tokenised asset market could grow from approximately USD 17 billion today to USD 5.5 trillion by 2030 in its base case. In its Annual Economic Report 2026, the Bank for International Settlements also proposes that tokenisation build on the two-tier architecture anchored by central bank reserves, for example by linking reserve accounts to a programmable platform. Since the payment and depository systems of central banks and market operators are systemically important and cannot be interrupted, DALP will connect to CMA’s real-time gross settlement, depository and trading systems, so that new digital instruments operate alongside them under the governance and controls that operators currently apply.
+
+From issuance to settlement
+
+Without a joint offering, institutions would have to procure a separate digital asset platform and integrate it with their core infrastructure themselves, which adds cost, delivery risk and a further vendor relationship. Through the partnership, CMA contributes its experience in delivering national payment and depository infrastructure, while DALP manages the complete asset lifecycle, including design, issuance, compliance, custody orchestration, settlement and servicing. As a result, institutions benefit from a coordinated delivery approach from the first demonstration onwards.
+
+Value for central banks, market operators and banks
+
+The joint solution serves central banks acting as issuing agents for tokenised government securities or exploring deposit tokens, central securities depositories extending their registries to digital assets, exchanges introducing the trading of digital securities, and the commercial banks connected to these infrastructures. It is already available to central banks, depositories and exchanges in the Middle East, Africa, Latin America, Central and Eastern Europe, and Southeast Asia.
+
+
+
+ 
+
+About CMA
+
+CMA Small Systems AB, headquartered in Stockholm, Sweden, provides systems for financial markets, in particular for central banks, clearing houses, exchanges and depositories. Its solutions serve more than 60 central banks and connect over 2,000 commercial banks across national payment infrastructures, with core capabilities covering RTGS, ACH, IPS, securities depository and trading systems. 
+
+Media Contact 
+Aleksandr Sim, Head of Sales Operations
+[nombre recortado]@cma.se
+
+
+About SettleMint
+
+SettleMint, headquartered in Leuven, Belgium, with offices in the UAE, Singapore, and Japan, is the company behind DALP, the Digital Asset Lifecycle Platform. DALP enables financial institutions, market infrastructure operators, and governments to build, deploy, manage and trade digital assets and blockchain applications at scale.
+
+    
+
+Media Contact
+Natasha Torres-Coote
+[nombre recortado]@lunapr.io
+
+Conor McLarnon
+[nombre recortado]@lunapr.io 
+
+Subscribe to our monthly newsletter
+
+Receive updates and insights directly to your inbox.
+
+Latest Posts
+SettleMint and CMA partner to develop digital asset solutions for central banks and market operators
+SettleMint supports Maybank in completing its tokenized bond pilot
+SettleMint integrates its Digital Asset Lifecycle Platform with IBM Digital Asset Haven
+
+SettleMint makes regulated, production-grade digital asset lifecycle management composable, compliant, and scalable.
+
+Subscribe to our newsletter
+
+Receive updates and insights directly to your inbox
+
+DALP
+
+Platform Overview
+
+Architecture Overview
+
+Platform Demos
+
+ 
+
+ 
+
+Lifecycle Pillars
+
+Issuance
+
+Compliance
+
+Custody
+
+Settlement
+
+Servicing
+
+By Use Case
+
+Fixed Income
+
+Cash
+
+Equity
+
+Funds
+
+Real Assets
+
+Structured Products
+
+ 
+
+By Audience
+
+Banks and FIs
+
+Market Infrastructure Providers
+
+Governments and Regulators
+
+Partners & System Integrators
+
+Company
+
+About
+
+Leadership Team
+
+Why SettleMint
+
+ 
+
+Resources
+
+News
+
+Insights
+
+Newsroom
+
+CEO briefs
+
+Copyright 2026 ©
+  
+
+This website stores cookies on your computer. These cookies are used to collect information about how you interact with our website and allow us to remember you. We use this information in order to improve and customize your browsing experience and for analytics and metrics about our visitors both on this website and other media. To find out more about the cookies we use, see our Privacy Policy
+
+If you decline, your information won’t be tracked when you visit this website. A single cookie will be used in your browser to remember your preference not to be tracked.
+
+Accept
+Learn More

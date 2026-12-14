@@ -50,6 +50,18 @@ base en línea, la OTA y la visibilidad siguen pidiendo la orden de Víctor (aba
    errores se reconocen en una frase y se corrigen.
 7. **Llano, rápido y una sola revisión.** Sin jerga, por el camino más corto, sin revisar mil veces.
 8. **No se repite un error.** Lo aprendido queda escrito aquí y en `PARA-CODEX.md`.
+9. **Con el documento, todo y sin preguntar** (Víctor, 14/12/2026, tras publicar solo las noticias y proponerle dejar
+   ofertas y plataformas para mañana: «Nooo tienes que actualizarlo ya», «haz las fichas con las imágenes y todo, haz
+   el trabajo completo eres el ceo, ya se te ha olvidado?»). Las ofertas nuevas (cada una con su ficha y su foto
+   realista), las plataformas nuevas (con su portada), las noticias y el gráfico salen el mismo día y en la misma
+   actualización. Nunca se entrega solo una parte ni se pregunta si lo demás espera a mañana: se empieza por lo que más
+   tarda (imágenes y fuentes) y se sigue hasta publicarlo todo.
+10. **Como está hecho RWAdar, siempre** (Víctor, 14/12/2026: «tienes que respetar la forma de las tarjetas las
+    imágenes lo que te pido, la forma en la que está hecha rwadar todo»; «No hagas el documento haz el trabajo»). Cada
+    alta sale con las herramientas del proyecto y en su formato: tarjeta y ficha de la oferta con su foto
+    (`fotografiar.py`), portada de plataforma (`portadas.py`), países, transparencia e inglés, por los guiones del
+    ciclo anterior. Nada improvisado (un generador propio, un formato nuevo). Y no se le pide a Víctor que lo explique
+    otra vez: está aquí y en `PARA-CODEX.md`.
 
 ### El día, de un vistazo
 

@@ -1,0 +1,110 @@
+Skip to main content
+Enable accessibility for low vision
+Open the accessibility menu
+This website uses cookies
+
+We use cookies to personalize content and ads, to provide social media features and to analyze our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+
+Consent Selection
+Necessary
+Preferences
+Statistics
+Marketing
+Show details
+OK
+Clients
+Services
+Company
+Insights
+Clear Street Studio
+Login
+Research Portal
+Clear Street Studio™
+Get in touch
+Dec 10, 2026
+Clear Street Selected as the Clearing Broker for NYSE Digital ATS
+
+The partnership pairs NYSE’s trade matching infrastructure with Clear Street’s onchain clearing, settlement, and custody to open 24/7 access to tokenized US equities
+
+NEW YORK, December 10, 2026 — Clear Street, a capital markets technology firm on a mission to give every sophisticated investor access to every asset in every market, today announced it has been selected as the clearing broker for the New York Stock Exchange's (NYSE) affiliated tokenized equity alternative trading system (ATS), to be operated by Archipelago Trading Services, Inc., pending regulatory approval. The ATS brings together Pillar’s trade matching infrastructure with Clear Street's clearing, settlement, custody and digital capabilities in an integrated solution for tokenized equities.
+
+Clear Street's settlement ledger, built using the Avalanche blockchain, will instantly settle trades between ATS participants by moving tokenized equities (from the seller) and stablecoins (from the buyer) in a delivery-versus-payment (DVP) transaction. Paired with the ability to fund or withdraw assets 24/7 from the Clear Street custodial wallets, the system will facilitate an ‘atomic settlement’ user experience familiar to investors in spot crypto markets.
+
+[nombre recortado], Chief Executive Officer and Co-Founder of Clear Street, said, “Tokenization only works at institutional scale if the clearing, settlement, and custody infrastructure are built for it. Clear Street was able to build that infrastructure for NYSE Digital ATS platform in a timely and efficient manner. Our technology was built with this level of flexibility in mind and we’re thrilled to be working alongside NYSE Group to bring this offering to the global market.”
+
+As global interest in tokenized equities continues to grow, investors are looking for increased flexibility and innovative capabilities. The ATS and Clear Street’s on-chain settlement layer support 24/7 operations for investors who want to trade outside of conventional market hours as well as the ability to trade in dollar-based notional terms (i.e. fractional shares). These features are incorporated into a controlled ledger with defined participant eligibility, so firms can trade around the clock within clear access parameters.
+
+[nombre recortado], Head of Data & Digital Asset Products, NYSE, and Supervisory Principal, ATSI, said, “Bringing tokenized equities to market requires clearing, settlement and custody infrastructure that institutions can trust. We’re pleased to work with Clear Street as the clearing broker for the NYSE Digital ATS as we advance market infrastructure through thoughtful and deliberate innovation.”
+
+Its work with NYSE Group expands Clear Street’s digital asset offering and furthers their efforts to make the tools and services once reserved for the largest institutions accessible to more investors. In 2026, the firm launched institutional digital asset trading in the US, executed the first Bitcoin depositary receipt trade, and partnered with STS Digital to expand its digital asset derivatives offering. This foundation enables Wall Street and crypto to converge on Clear Street.
+
+Cohen concluded, “Our technological prowess has allowed us to take the infrastructure that executes, clears, and custodies conventional equity business seamlessly into the digital asset sector. This technology gives crypto firms the ability to easily trade and access prime brokerage services. Our partnership with NYSE Group advances our position at the center of these converging financial markets.”
+
+About Clear Street:
+
+Clear Street's mission is to give every sophisticated investor access to every asset, in every market, through a unified platform built for speed, transparency and scale. We give our clients the technology, tools and service once reserved for the largest institutions, rebuilt with modern infrastructure. Founded in 2018 and headquartered in New York with offices globally, Clear Street serves active traders, hedge funds, market makers, broker-dealers, ETF issuers and corporates worldwide.
+
+
+Media Contact:
+
+press@clearstreet.io
+
+Get in touch with our team
+Contact us
+
+Clear Street does not provide investment, legal, regulatory, tax, or compliance advice. Consult professionals in these fields to address your specific circumstances. These materials are: (i) solely an overview of Clear Street’s products and services; (ii) provided for informational purposes only; and (iii) subject to change without notice or obligation to replace any information contained therein. Products and services are offered by Clear Street LLC as a Broker Dealer member FINRA and SIPC and a Futures Commission Merchant registered with the CFTC and member of NFA. Additional information about Clear Street is available on FINRA BrokerCheck, including its Customer Relationship Summary and NFA BASIC | NFA (futures.org). ‍ Copyright © 2026 Clear Street LLC. All rights reserved. Clear Street and the Shield Logo are Registered Trademarks of Clear Street LLC
+
+Get in touch with our team
+Contact us
+
+GET STARTED
+
+Login
+
+COMPANY
+
+About
+Careers
+
+CLIENTS
+
+Traders
+Family Offices
+Hedge Funds
+ETF Issuers
+Broker-Dealers
+Active Trader
+
+SERVICES
+
+Services Overview
+Clearing
+Financing
+Execution & Trading
+Investment Banking
+Active Trading
+
+OTHER
+
+Insights
+Clear Street Studio
+Regulatory Disclosures
+Privacy Notice
+Security
+
+ADDRESS
+
+4 World Trade Center
+150 Greenwich St Floor 45
+New York, NY 10007
+(646) 845-0036
+
+Copyright © 2026 Clear Street LLC. All rights reserved.
+
+Products and services are offered by Clear Street LLC as a Broker Dealer member FINRA and SIPC and a Futures Commission Merchant registered with the CFTC and member of NFA.
+
+Clear Street UK Limited is authorised and regulated in the United Kingdom by the Financial Conduct Authority and is a Category 1 member of the London Metals Exchange.
+
+Additional information about Clear Street LLC is available on FINRA BrokerCheck, including its Customer Relationship Summary and NFA BASIC | NFA (futures.org).
+
+Made by Büro

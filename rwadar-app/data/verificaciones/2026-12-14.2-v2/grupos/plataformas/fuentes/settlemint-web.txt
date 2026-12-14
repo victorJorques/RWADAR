@@ -1,0 +1,271 @@
+Skip to content
+DALP
+Solutions
+Company
+Contact
+Documentation
+
+COMPOSABLE. COMPLIANT. SCALABLE.
+
+Digital Asset Lifecycle Management
+
+The unified lifecycle platform for regulated institutions to design, issue, manage and trade tokenized digital assets at scale.
+
+
+Book a personalized demo 
+
+Trusted by regulated institutions around the world
+
+LEADERS IN DIGITAL ASSET LIFECYCLE MANAGEMENT
+
+The platform for institutional digital asset operations and trading, live in production.
+Explore the platform
+Proven in production
+Any asset class
+Entirely composable
+One platform, one SLA
+Production-grade controls
+
+COMPOSABLE LIFECYCLE PILLARS
+
+The platform that delivers where others stop
+
+Regulated institutions use DALP to run tokenized programs once the pilot ends: issuance, compliance, custody orchestration, settlement, and servicing on one digital asset lifecycle management platform. Production controls stay in the path of every transfer, so Ops and Risk work from the same live record.
+
+Learn more
+Issuance
+
+Deploy digital assets across six asset classes: fixed income, equity, funds, cash, real assets, and structured products. Start from 24 system product templates or a configurable asset starter, with reusable business rules, metadata, and compliance controls built in.
+
+Learn more
+Compliance
+
+Every transfer is validated against eligibility rules, identity claims, and jurisdictional constraints before execution. 12 on-chain compliance module types enforce policy automatically, not after the fact.
+
+Learn more
+Custody
+
+Enterprise-grade key management with maker-checker approvals, HSM compatibility, and bring-your-own-custodian integrations including Fireblocks, Ripple Custody/Metaco, DFNS, Utila, Luna HSM, and local HSM models. DALP orchestrates custody policy. It does not replace your custodian.
+
+Learn more
+Settlement
+
+Atomic Delivery-versus-Payment and cross-value settlement ensure asset and cash legs complete together or revert together. No counterparty risk. No reconciliation gaps. T+0 finality.
+
+Learn more
+Servicing
+
+Issuance is day one. Coupons, dividends, redemptions, maturity, distributions, and post-issuance controls are the next ten years. DALP automates lifecycle events programmatically from issuance through retirement.
+
+Learn more
+10
++
+
+years focused on
+
+blockchain infrastructure
+
+7
++
+
+years of continuous
+
+production deployments
+
+at regulated institutions
+
+6
+
+asset classes with
+
+24 system product templates
+
+T
++0
+
+settlement finality
+
+via atomic DvP
+
+DIGITAL ASSET ARCHITECTURE
+
+Every digital asset starts with the same 4 building blocks
+
+These four elements combine to create purpose-built asset templates so you don't build from scratch. You just assemble from proven blocks. 
+
+Learn more 
+01
+Base token
+Base token
+
+The foundational layer that makes the asset blockchain-native. This is the smart contract that handles ownership, transfers, and the core ledger functionality. 
+
+02
+Features
+Features
+Programmable capabilities that define how the asset behaves. This includes maturity, yield, fees, conversion, fractionalization, automated payout schedules, governance rights, and custom transaction rules.
+03
+Compliance
+Compliance
+
+The rulebook that ensures the asset meets regulatory requirements. KYC/AML controls, investor eligibility checks, jurisdiction rules, limits, and transfer restrictions are embedded directly into the asset logic through reusable compliance templates.
+
+04
+Metadata
+Metadata
+
+The descriptive layer that connects the on-chain token to real-world data. Asset details, underlying agreements, valuation data, reporting fields, and ownership records all live here.
+
+6-MINUTE PLATFORM WALKTHROUGH
+
+See DALP in action
+
+In this demo, SettleMint CTO and Co-Founder, [nombre recortado], walks through our composable Digital Asset Lifecycle Platform and the infrastructure behind it. [nombre recortado] covers the core building blocks needed to manage digital assets across their lifecycle: asset configuration, participant roles, compliance workflows, issuance, servicing, settlement, reporting, and operational controls.  
+
+Get a personalized demo 
+
+BUILT FOR EVERY ASSET CLASS
+
+Each with purpose-built lifecycle logic, compliance controls, and production-ready templates
+Fixed income
+Read more
+Cash
+Read more
+Funds
+Read more
+Equity
+Read more
+Real Assets
+Read more
+Structured Products
+Read more
+Build and manage digital assets beyond issuance
+Talk to our team
+
+WHO WE SERVE
+
+Where regulated markets meet digital assets
+Banks & Financial Institutions
+
+From transaction banking to capital markets to fund management — DALP takes digital asset programs from proof-of-concept to production with compliance, IT, and risk fully aligned. Pre-built policy templates, enterprise deployment controls, and atomic settlement meet the governance standards your board requires.
+
+For banks →
+Market Infrastructure Providers & Custodians
+
+CSDs, exchanges, and custodians expanding capabilities to support tokenized instruments, new settlement models, and compliant peer-to-peer transfers. DALP integrates with your existing infrastructure without vendor replacement.
+
+For market infrastructures →
+Sovereign Entities & Regulators
+
+Ministries, central banks, real estate registries, and regulatory bodies deploying national-scale digital asset infrastructure. DALP delivers the compliance enforcement, data residency control, and auditability that sovereign programs demand, proven at country scale.
+
+For sovereign entities →
+Why regulated institutions choose SettleMint
+Lifecycle, not just issuance
+
+Most tokenization platforms stop at asset creation. DALP manages the asset from issuance through every coupon payment, transfer, corporate action, redemption, and retirement event. Servicing is the operational capability that represents the bulk of institutional effort. DALP handles it programmatically.
+
+Compliance before execution
+
+Ex-ante enforcement validates every transaction against eligibility rules, identity claims, jurisdictional constraints, supply limits, holding periods, and approvals before it executes. 18 on-chain compliance module types enforce policy automatically across asset types and can be adapted to regimes such as EU MiCA, Singapore MAS, UK FCA, and Japan FSA.
+
+Production-proven, not pilot-grade
+
+7+ years of continuous production deployments at regulated institutions in Asia, Europe, and the Middle East. National-scale sovereign programs in the Middle East. Enterprise SLAs, penetration testing, security reviews, and vendor risk assessments: passed, not pending.
+
+Deploy your way
+
+Cloud, on-prem, or hybrid. Public or permissioned EVM networks. Bring your own custodian. Bring your own chain. Bring your own identity provider. DALP fits your infrastructure and regulatory constraints without vendor lock-in or forced migration.
+
+Turn isolated initiatives into scalable programs
+
+Our experts across Europe, the Middle East, Southeast Asia, and Japan will help you explore how DALP can support your digital asset strategy.
+
+Book a discovery call 
+
+SettleMint makes regulated, production-grade digital asset lifecycle management composable, compliant, and scalable.
+
+Subscribe to our newsletter
+
+Receive updates and insights directly to your inbox
+
+DALP
+
+Platform Overview
+
+Architecture Overview
+
+Platform Demos
+
+ 
+
+ 
+
+Lifecycle Pillars
+
+Issuance
+
+Compliance
+
+Custody
+
+Settlement
+
+Servicing
+
+By Use Case
+
+Fixed Income
+
+Cash
+
+Equity
+
+Funds
+
+Real Assets
+
+Structured Products
+
+ 
+
+By Audience
+
+Banks and FIs
+
+Market Infrastructure Providers
+
+Governments and Regulators
+
+Partners & System Integrators
+
+Company
+
+About
+
+Leadership Team
+
+Why SettleMint
+
+ 
+
+Resources
+
+News
+
+Insights
+
+Newsroom
+
+CEO briefs
+
+Copyright 2026 ©
+  
+
+This website stores cookies on your computer. These cookies are used to collect information about how you interact with our website and allow us to remember you. We use this information in order to improve and customize your browsing experience and for analytics and metrics about our visitors both on this website and other media. To find out more about the cookies we use, see our Privacy Policy
+
+If you decline, your information won’t be tracked when you visit this website. A single cookie will be used in your browser to remember your preference not to be tracked.
+
+Cookie Settings
+Accept
+Decline

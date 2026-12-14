@@ -1,0 +1,263 @@
+{
+ "assetra-offerings": {
+  "url": "https://www.assetra.finance/offerings",
+  "horaUtc": "2026-12-14T19:07:18Z",
+  "http": 200,
+  "archivo": "fuentes/assetra-offerings.txt",
+  "sha256": "cff863c1f8a0b57b9f57398b3768c539f82624670da5f6821aeb4d9e5f02b68e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "assetra-web": {
+  "url": "https://www.assetra.finance/",
+  "horaUtc": "2026-12-14T19:07:22Z",
+  "http": 200,
+  "archivo": "fuentes/assetra-web.txt",
+  "sha256": "ad6905db37cf84fd3143bbb92a1fc741ab288b5972d74feec918114908770438",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bluprynt-pr": {
+  "url": "https://www.prnewswire.com/news-releases/bluprynt-launches-explorer-a-public-registry-for-tokenized-asset-intelligence-302960729.html",
+  "horaUtc": "2026-12-14T19:08:17Z",
+  "http": 200,
+  "archivo": "fuentes/bluprynt-pr.txt",
+  "sha256": "18b1e46b140cc50cedd2cc398ed13234ba9f33061668cdb438ef645519cbe9ec",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "7ffacb00baba85b2da55c303f5faec6cd5bf9332d42ad117fd31e456c100c142"
+ },
+ "broadridge-dlx": {
+  "url": "https://www.broadridge.com/press-release/2026/broadridge-launches-dlx",
+  "horaUtc": "2026-12-14T19:07:56Z",
+  "http": 200,
+  "archivo": "fuentes/broadridge-dlx.txt",
+  "sha256": "698f0fe9ceace2bb249c1f5e4c4e32510e65c95370b631a5cd3810fe4cb41add",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "ad780c5de7b1d5d370bc4d3503145aa37cc36cb321b2963acf4c1025ae723138"
+ },
+ "clear-street-nyse": {
+  "url": "https://www.clearstreet.io/news/press-releases/clear-street-selected-as-the-clearing-broker-for-nyse-digital-ats",
+  "horaUtc": "2026-12-14T19:07:12Z",
+  "http": 200,
+  "archivo": "fuentes/clear-street-nyse.txt",
+  "sha256": "d29f890514aa40add7eae586ef681245187e5acac21ecbe9ba81ee7a528f3aad",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "30a4801188e381523b0ccbbe1bd144a3c18703e88ffa4b5964c67989aebf06f3"
+ },
+ "domoblock-web": {
+  "url": "https://domoblock.io/",
+  "horaUtc": "2026-12-14T19:08:29Z",
+  "http": 200,
+  "archivo": "fuentes/domoblock-web.txt",
+  "sha256": "67cb1a2cdd49bdbf57c96110ba98877282d3d4b037cd680ba9f3c057fec61238",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "elviria-invest": {
+  "url": "https://elviria.ch/invest",
+  "horaUtc": "2026-12-14T19:08:56Z",
+  "http": 200,
+  "archivo": "fuentes/elviria-invest.txt",
+  "sha256": "5a4ebffb82b5284951f9979196a6e91c4762bd025d1a91c94da4ab06b695aee6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "elviria-web": {
+  "url": "https://elviria.ch/",
+  "horaUtc": "2026-12-14T19:09:00Z",
+  "http": 200,
+  "archivo": "fuentes/elviria-web.txt",
+  "sha256": "6293d991f0e0199e28808780952614fb2dc984309a2e5e350d9d4abbc7c97cd1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "espetopia-tokens": {
+  "url": "https://www.espetopia.com/en/tokens",
+  "horaUtc": "2026-12-14T19:09:05Z",
+  "http": 200,
+  "archivo": "fuentes/espetopia-tokens.txt",
+  "sha256": "4bcc5f33d01f6edf8c0d6a7efe265c3d0ee65ed4acaf849fed12a74985c21070",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "eaa036ea4456efc0a31597df92f16a0451fba1358dbc2379124db6dfc635a509"
+ },
+ "kryptofanten-web": {
+  "url": "https://kryptofanten.de/",
+  "horaUtc": "2026-12-14T19:08:50Z",
+  "http": 200,
+  "archivo": "fuentes/kryptofanten-web.txt",
+  "sha256": "fe031755107014f48593769b20e1a9ee337ea0b11d00caa6a36b5bf0b785e75a",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "347da70d1ed74d21bf4e22e02cd008bd969e4e55184ff6f307387515a43ebb4b"
+ },
+ "landhive-developers": {
+  "url": "https://landhive.io/developers",
+  "horaUtc": "2026-12-14T19:06:40Z",
+  "http": 200,
+  "archivo": "fuentes/landhive-developers.txt",
+  "sha256": "008f4d7ea63760e2bcd47acfda5a29a79736d07dab003d14efbb0c26b6dec616",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "landhive-web": {
+  "url": "https://landhive.io/",
+  "horaUtc": "2026-12-14T19:06:34Z",
+  "http": 200,
+  "archivo": "fuentes/landhive-web.txt",
+  "sha256": "a7161816a34c281af5c8236c84964aadcdd2df00c8a12f3cc912def60f655759",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "2e67c639d8bb5ca187313254c253f764886c0fa4eac59294c9d65ea36ca1f82c"
+ },
+ "latitude-nasdaq": {
+  "url": "https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10",
+  "horaUtc": "2026-12-14T19:12:32Z",
+  "http": 502,
+  "archivo": "fuentes/latitude-nasdaq.txt",
+  "sha256": "53bf0093ee81e5a202402de8b0b06bfa46b6ba796ebfe1606722b05a42172181",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mercado-bitcoin-oferta": {
+  "url": "https://www.mercadobitcoin.com.br/oferta-publica",
+  "horaUtc": "2026-12-14T19:07:51Z",
+  "http": 403,
+  "archivo": "fuentes/mercado-bitcoin-oferta.txt",
+  "sha256": "7bddf6ba56961a9937b7eac9c73222ee7b4e9deaa33328af5a0dd1cdb57d0c4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nexis-web": {
+  "url": "https://www.nexis.fund/",
+  "horaUtc": "2026-12-14T19:06:55Z",
+  "http": 200,
+  "archivo": "fuentes/nexis-web.txt",
+  "sha256": "2f4ee236b8eea70e0d0a2572532a38ddc21150b81a3659aeb65eb5b173851b89",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "5440b364a48cfbd9b3f7baecce01751bcddc3af0dccb9278d001076b3b18b642"
+ },
+ "ownitnow-terms": {
+  "url": "https://ownitnow.at/terms",
+  "horaUtc": "2026-12-14T19:08:35Z",
+  "http": 200,
+  "archivo": "fuentes/ownitnow-terms.txt",
+  "sha256": "12c5fa8ff5584bd06fb7219eb7e6745bf72e5efec4878895c1f46e0f06e6c7bc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ownitnow-web": {
+  "url": "https://ownitnow.at/",
+  "horaUtc": "2026-12-14T19:08:39Z",
+  "http": 200,
+  "archivo": "fuentes/ownitnow-web.txt",
+  "sha256": "4d68e4a1a49ae85a67d30e33e10e1e5ca5dc8b6915e0d100df2d89dcde31795b",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "3bac429b946e85d1af21559a832b8addfb2598027dfd0fed65caa37658afc002"
+ },
+ "pala-web": {
+  "url": "https://www.palablockchain.io/es-ar/product-pages/solutions",
+  "horaUtc": "2026-12-14T19:08:12Z",
+  "http": 200,
+  "archivo": "fuentes/pala-web.txt",
+  "sha256": "f675a7834e8b13dbe9914651332307c43d3a96c2cdb818ca0ed02d9adc46dcac",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "piece-web": {
+  "url": "https://piece.investments/",
+  "horaUtc": "2026-12-14T19:08:44Z",
+  "http": 200,
+  "archivo": "fuentes/piece-web.txt",
+  "sha256": "958b16d172cd45c56155ef116689aa391f11c79e4f8303ed5e7172080dc19f78",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "realtyx-web": {
+  "url": "https://www.realtyx.co/",
+  "horaUtc": "2026-12-14T19:11:57Z",
+  "http": 200,
+  "archivo": "fuentes/realtyx-web.txt",
+  "sha256": "4e8c293e6b9b3615fa3ba0e8c3f763fbabccb3055b7ae8e6c289b8e76243ebac",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "d3807a88406b341ed606c88d41e1ca9d1afdc9a913552d21b7620736446959e6"
+ },
+ "rwatech-blocksquare": {
+  "url": "https://docs.blocksquare.io/docs/certified-partners/partner-network/active-partners",
+  "horaUtc": "2026-12-14T19:09:15Z",
+  "http": 200,
+  "archivo": "fuentes/rwatech-blocksquare.txt",
+  "sha256": "d6fa2d581bce43d0fde7ce46dc30ff59a588583b956d0a8517a24da8c5b2c32f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "settlemint-cma": {
+  "url": "https://news.settlemint.com/news/settlemint-and-cma-partner-to-develop-digital-asset-solutions-for-central-banks-and-market-operators",
+  "horaUtc": "2026-12-14T19:08:02Z",
+  "http": 200,
+  "archivo": "fuentes/settlemint-cma.txt",
+  "sha256": "5086458fa3adb4a3e1ddedf8a8fa45da68ecd4273c00d9a8bcf793e1612bfaf8",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "276baf5553ac3cc055b4fc33e2c4852da3141b19a9e4b090c535ebb9d6a5640a"
+ },
+ "settlemint-web": {
+  "url": "https://www.settlemint.com/",
+  "horaUtc": "2026-12-14T19:08:08Z",
+  "http": 200,
+  "archivo": "fuentes/settlemint-web.txt",
+  "sha256": "98dc1e6d030b1b788afbff3533462185beacd0f3195b92ca21f1ce77dc63ae5f",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "6fb0be6f1421ff50b4bae31d2b0d1de6e858f0140289afee8487728e42ebc648"
+ },
+ "sinq-web": {
+  "url": "https://sinqtoken.com/",
+  "horaUtc": "2026-12-14T19:07:00Z",
+  "http": 200,
+  "archivo": "fuentes/sinq-web.txt",
+  "sha256": "a8cadd9db6e64608f0f5a54b917cdcd15bc1829f7f682fa4141a80532e47725f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "surance-web": {
+  "url": "https://www.surance.io/",
+  "horaUtc": "2026-12-14T19:09:10Z",
+  "http": 200,
+  "archivo": "fuentes/surance-web.txt",
+  "sha256": "af4362bc87873afc8ac497ae622b3dfe9b041c7e10fe5242306099a4ffa25f0d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tydro-theblock": {
+  "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
+  "horaUtc": "2026-12-14T19:06:45Z",
+  "http": 200,
+  "archivo": "fuentes/tydro-theblock.txt",
+  "sha256": "0c0acea8d4a7951f0da57c899ae267cc1d509e7e3e2ae3da05e79cfc140fb6e9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tydro-web": {
+  "url": "https://tydro.com/",
+  "horaUtc": "2026-12-14T19:06:50Z",
+  "http": 200,
+  "archivo": "fuentes/tydro-web.txt",
+  "sha256": "f6906469d82b4bcc34c9632c424a3cf34471691bdc87bae79d7871b64e33ad56",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tytl-web": {
+  "url": "https://tytl.ai/",
+  "horaUtc": "2026-12-14T19:07:07Z",
+  "http": 200,
+  "archivo": "fuentes/tytl-web.txt",
+  "sha256": "2ab63581b09d14ad32904e53370de16de263e5b5172b254f74504a325a2692ab",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "miller-web": {
+  "url": "https://forst-und-land.de/",
+  "horaUtc": "2026-12-14T19:12:02Z",
+  "http": 200,
+  "archivo": "fuentes/miller-web.txt",
+  "sha256": "cfcc32b9430757a15a8ea097f0856aa774cb520b4a4ebfcd1ff8727cdd42ecdf",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "c37edd1b5b9ad52a4f3e62a4984497767459bc3012728de4965e4d2767a6a9e5"
+ },
+ "miller-proyecto": {
+  "url": "https://forst-und-land.de/aktuelles-projekt/",
+  "horaUtc": "2026-12-14T19:09:43Z",
+  "http": 200,
+  "archivo": "fuentes/miller-proyecto.txt",
+  "sha256": "94c676f18a74144a63c1a47507de86fe70ae5b4c96cf3b13e6a7116e82d702e4",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "06ac519ffcd4253aa9409a6ca4132c7832c1ca3b1bfa39ac344d8bae4c0947ca"
+ },
+ "domoblock-proyectos": {
+  "url": "https://domoblock.io/oportunidades",
+  "horaUtc": "2026-12-14T19:08:23Z",
+  "http": 200,
+  "archivo": "fuentes/domoblock-proyectos.txt",
+  "sha256": "453002a9e574fbd5e58431358a6e338f2d254469a2a58e1b86a97bbd2c8e822a",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

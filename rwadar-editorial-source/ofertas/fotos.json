@@ -538,6 +538,20 @@
    "encuadre": "70% 55%",
    "concepto": "la escalinata y las columnas de un edificio público de Washington, imagen genérica de la deuda de EE. UU.; no la sede de la gestora",
    "prompt": "wide stone steps and tall columns of a neoclassical public building in Washington DC, early morning light, empty, no signs, no logos, no people"
+  },
+  "ownitnow-own1": {
+   "modelo": "realvisxl",
+   "semilla": 4101,
+   "encuadre": "70% 55%",
+   "concepto": "un edificio de viviendas de alquiler de cinco plantas en un barrio residencial de Viena, imagen genérica; no un inmueble del emisor",
+   "prompt": "five-storey residential apartment building with balconies on a quiet tree-lined street in a residential district of Vienna, soft morning daylight, no signs, no logos, no people"
+  },
+  "miller-f1-token": {
+   "modelo": "realvisxl",
+   "semilla": 1036,
+   "encuadre": "70% 55%",
+   "concepto": "una plantación forestal joven en hileras sobre tierra roja en el este de Paraguay, imagen genérica; no la plantación del emisor",
+   "prompt": "young eucalyptus forestry plantation in long straight rows on red soil in rolling countryside of eastern Paraguay, bright daylight, documentary photo, no signs, no logos, no people"
   }
  }
 }

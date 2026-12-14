@@ -1,0 +1,192 @@
+{
+  "nota": "Portadas de las dieciocho plataformas nuevas del radar del 14/12/2026: realistas, generadas con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes; 1024×1024, sin texto), como las del 12/12. El maestro está en rwadar-editorial-source/<maestro>.",
+  "portadas": [
+    {
+      "empresa": "LANDHIVE",
+      "maestro": "landhive.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Bloque de viviendas nuevo de ladrillo en una calle residencial británica, de día, por la plataforma que tokeniza promociones en el Reino Unido y la UE; no es ninguno de sus proyectos.",
+      "paginaReferencia": "https://landhive.io/",
+      "foto": {
+        "semilla": 1801,
+        "prompt": "new red brick apartment building on a quiet residential street in an English seaside town, daylight, clear sky, trees, no signs, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Nexis",
+      "maestro": "nexis.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Complejo hotelero de costa junto al mar con palmeras, de día, por la plataforma de inmobiliario prime tokenizado; no es su proyecto.",
+      "paginaReferencia": "https://www.nexis.fund/",
+      "foto": {
+        "semilla": 1802,
+        "prompt": "modern beachfront resort building by turquoise sea with palm trees and white sand, bright daylight, no signs, no logos, no people"
+      }
+    },
+    {
+      "empresa": "SINQ",
+      "maestro": "sinq.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Mina de cobre a cielo abierto en un paisaje árido, de día, por la plataforma de financiación de proyectos mineros; no es la mina que financia.",
+      "paginaReferencia": "https://sinqtoken.com/",
+      "foto": {
+        "semilla": 1803,
+        "prompt": "open pit copper mine in an arid desert landscape with terraced walls and a haul road, bright daylight, documentary photo, no signs, no logos, no people"
+      }
+    },
+    {
+      "empresa": "TYTL",
+      "maestro": "tytl.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Casa unifamiliar grande con jardín en un barrio residencial, de día, por la plataforma de participaciones en viviendas en token; no es ninguna de sus casas.",
+      "paginaReferencia": "https://tytl.ai/",
+      "foto": {
+        "semilla": 1804,
+        "prompt": "large detached family house with green lawn in an american suburban neighbourhood, afternoon daylight, no signs, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Clear Street",
+      "maestro": "clear-street.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Fachadas de edificios de oficinas de cristal vistas desde la calle, de día, por el bróker de valores y su emisión en token; no es ninguna de sus oficinas.",
+      "paginaReferencia": "https://clearstreet.io/",
+      "foto": {
+        "semilla": 1805,
+        "prompt": "glass office towers seen from street level in a financial district, looking up, daylight, blue sky, no signs, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Assetra",
+      "maestro": "assetra.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Mesa de reuniones vacía con documentos y una pantalla apagada, por la plataforma de ofertas privadas para inversores acreditados; no es su oficina.",
+      "paginaReferencia": "https://www.assetra.finance/",
+      "foto": {
+        "semilla": 1806,
+        "prompt": "empty modern meeting room with a wooden table, neat paper documents and a switched off screen, soft daylight from large windows, no text, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Broadridge DLX",
+      "maestro": "broadridge.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Sala de servidores con hileras de armarios iluminados, por la infraestructura de registro distribuido para operaciones financieras; no es su centro de datos.",
+      "paginaReferencia": "https://www.broadridge.com/",
+      "foto": {
+        "semilla": 1807,
+        "prompt": "long aisle of a data centre with rows of server racks and cool lighting, documentary photo, no text, no logos, no people"
+      }
+    },
+    {
+      "empresa": "SettleMint",
+      "maestro": "settlemint.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Pantallas de ordenador con gráficos abstractos en una oficina luminosa, por la plataforma de software para tokenizar activos; no es su oficina.",
+      "paginaReferencia": "https://www.settlemint.com/",
+      "foto": {
+        "semilla": 1808,
+        "prompt": "bright modern office desk with two computer monitors showing abstract blue charts without text, plants, daylight, no text, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Pala",
+      "maestro": "pala.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Calle con edificios de Buenos Aires y árboles, de día, por la empresa argentina de software de tokenización; no es su sede.",
+      "paginaReferencia": "https://www.palablockchain.io/",
+      "foto": {
+        "semilla": 1809,
+        "prompt": "tree lined street with classic early twentieth century buildings in Buenos Aires, daylight, no signs, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Bluprynt",
+      "maestro": "bluprynt.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Archivadores y carpetas ordenadas en una sala luminosa, por el registro público de activos tokenizados; no es su archivo.",
+      "paginaReferencia": "https://www.bluprynt.com/",
+      "foto": {
+        "semilla": 1810,
+        "prompt": "orderly archive room with tall shelves of identical grey folders and boxes, soft daylight, no text, no labels, no logos, no people"
+      }
+    },
+    {
+      "empresa": "OWNITNOW",
+      "maestro": "ownitnow.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Plaza con edificios históricos de Viena, de día, por la empresa austríaca que emite el bono en token OWN1; no es su sede.",
+      "paginaReferencia": "https://ownitnow.at/",
+      "foto": {
+        "semilla": 1812,
+        "prompt": "elegant historic buildings around a quiet square in Vienna, daylight, no signs, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Piece",
+      "maestro": "piece.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Edificio de oficinas moderno en una ciudad alemana, de día, por la plataforma alemana de inversiones digitales; no es ninguno de sus proyectos.",
+      "paginaReferencia": "https://piece.investments/",
+      "foto": {
+        "semilla": 1813,
+        "prompt": "modern office building with clean facade in a german city, daylight, trees in front, no signs, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Kryptofanten",
+      "maestro": "kryptofanten.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Bloque de viviendas en construcción en una localidad bávara con montañas al fondo, por la plataforma de participaciones en token de promociones; no es su obra de Bad Aibling.",
+      "paginaReferencia": "https://kryptofanten.de/",
+      "foto": {
+        "semilla": 1814,
+        "prompt": "new apartment building under construction in a small Bavarian town with alpine foothills in the background, daylight, crane, no signs, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Elviria",
+      "maestro": "elviria.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Lago suizo con la ciudad y las montañas al fondo, de día, por el mercado primario suizo para inversores profesionales; no es su sede.",
+      "paginaReferencia": "https://elviria.ch/",
+      "foto": {
+        "semilla": 1815,
+        "prompt": "lake Zurich with city waterfront and snowy mountains in the distance, clear daylight, no signs, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Espetopia",
+      "maestro": "espetopia.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Lingotes de metal precioso apilados sobre una mesa en una cámara, por la plataforma de oro tokenizado de Singapur; no son sus lingotes.",
+      "paginaReferencia": "https://www.espetopia.com/",
+      "foto": {
+        "semilla": 1816,
+        "prompt": "stack of plain gold bars without markings on a dark steel table in a vault, soft light, no text, no engravings, no logos, no people"
+      }
+    },
+    {
+      "empresa": "RealtyX",
+      "maestro": "realtyx.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Torres residenciales junto a un canal en Dubái, de día, por la plataforma de inmuebles en token; no es su apartamento.",
+      "paginaReferencia": "https://www.realtyx.co/",
+      "foto": {
+        "semilla": 1817,
+        "prompt": "modern residential towers along a canal in Dubai with clear blue sky, daylight, documentary photo, no signs, no logos, no people"
+      }
+    },
+    {
+      "empresa": "Miller Forst & Land",
+      "maestro": "miller-forst-land.webp",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "descripcionVisual": "Plantación forestal joven en hileras en un paisaje verde de Paraguay, de día, por el bono forestal en token Miller F1; no es su plantación.",
+      "paginaReferencia": "https://forst-und-land.de/",
+      "foto": {
+        "semilla": 1818,
+        "prompt": "young eucalyptus forestry plantation in neat rows on rolling red soil land in eastern Paraguay, daylight, documentary photo, no signs, no logos, no people"
+      }
+    }
+  ]
+}

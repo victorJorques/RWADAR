@@ -1,0 +1,235 @@
+Home
+Product
+Tokenisation
+CURRENT PROJECTS
+ABOUT US
+Blog
+Downloads
+Talk Now
+Contact Us
+Login
+Rechtliches
+Allgemeine Geschäftsbedingungen
+
+OWN1 Token (ISIN AT0000A3P9B3) – qualifiziert nachrangige tokenisierte Schuldverschreibung der 4TF ownitnow GmbH.
+
+Letzte Aktualisierung: Juni 2026
+
+Diese Allgemeinen Geschäftsbedingungen („AGB“) regeln die Nutzung der Website www.ownitnow.at sowie das öffentliche Angebot und die Zeichnung der von der 4TF ownitnow GmbH, FN 646111p, Universitätsring 12/1/13, 1010 Wien, Österreich („Emittentin“, „OWNITNOW“, „wir“) begebenen qualifiziert nachrangigen tokenisierten Schuldverschreibung „OWN1 Token“ (ISIN AT0000A3P9B3).
+
+Maßgeblich sind ausschließlich der von der österreichischen Finanzmarktaufsicht (FMA) gebilligte EU-Wachstumsprospekt vom 15.3.2026 („Prospekt“) sowie die diesem als Anlage 1 angeschlossenen Anleihebedingungen („Anleihebedingungen“). Diese AGB ergänzen den Prospekt für die Nutzung der Website und des Online-Zeichnungsprozesses; bei Widersprüchen gehen Prospekt und Anleihebedingungen vor.
+
+Mit dem Zugriff auf die Website und der Nutzung unserer Dienste erklären Sie sich mit diesen AGB einverstanden. Bitte lesen Sie den Prospekt – insbesondere Kapitel 5 (Risikofaktoren) – sorgfältig, bevor Sie eine Anlageentscheidung treffen.
+
+Inhaltsverzeichnis
+1. Geltungsbereich
+2. Gegenstand des Angebots (OWN1 Token)
+3. Prospekt und FMA-Billigung
+4. Keine Anlageberatung – keine Empfehlung
+5. Zugelassene Anleger – Verkaufsbeschränkungen
+6. Zeichnungsprozess, KYC/AML, Vertragsabschluss
+7. Zahlung, Ausgabe und Verwahrung der Token
+8. Übertragung und Whitelisting
+9. Hinweise zu Anlagerisiken
+10. Laufzeit, Kündigung und Rückzahlung
+11. Verbraucher: Widerrufs- und Rücktrittsrechte
+12. Steuern und Abgaben
+13. Mitteilungen
+14. Nutzung der Website
+15. Haftung
+16. Datenschutz und Geldwäscheprävention
+17. Änderungen dieser AGB
+18. Rechtswahl, Erfüllungsort, Gerichtsstand
+19. Salvatorische Klausel
+20. Emittentin und Kontakt
+21. Wichtiger Hinweis
+1. Geltungsbereich
+
+Diese AGB gelten für sämtliche Nutzer der Website sowie für Anleger, die OWN1 Token im Rahmen des öffentlichen Angebots in Österreich oder Deutschland zeichnen.
+
+Abweichende, entgegenstehende oder ergänzende Bedingungen des Nutzers werden nur dann Vertragsbestandteil, wenn OWNITNOW ihrer Geltung ausdrücklich schriftlich zugestimmt hat.
+
+2. Gegenstand des Angebots (OWN1 Token)
+
+Gegenstand des Angebots ist eine qualifiziert nachrangige tokenisierte Schuldverschreibung mit einem Gesamtnennbetrag von bis zu EUR 20.000.000,00, gestückelt in Nennbeträgen zu je EUR 1.000 (ein OWN1 Token = ein Nennbetrag von EUR 1.000). Ein Agio wird nicht erhoben.
+
+Die OWN1 Token werden auf der Avalanche-Blockchain ausgegeben und übertragen. Die Rechte der Anleger aus der Schuldverschreibung sind untrennbar an den jeweiligen OWN1 Token gebunden.
+
+Die Laufzeit der Schuldverschreibungen beträgt zehn Jahre (15.3.2026 bis 15.3.2036). Sie werden mit einem fixen Zinssatz von 4,00 % p.a. auf den Nennbetrag verzinst; Zinsen werden halbjährlich (Stichtage 30.6. und 31.12.) ausbezahlt.
+
+Die Angebotsfrist läuft vom 15.3.2026 bis 2.3.2027. Eine vorzeitige Beendigung bleibt der Emittentin vorbehalten. Das Angebot erfolgt öffentlich in Österreich und – nach erfolgter Notifizierung – in Deutschland.
+
+3. Prospekt und FMA-Billigung
+
+Der Prospekt wurde gemäß Art 15 Abs 1 lit a der Verordnung (EU) 2017/1129 (Prospektverordnung) erstellt und von der FMA gebilligt. Die Billigung stellt weder eine Befürwortung der Emittentin noch eine Bestätigung der Qualität der OWN1 Token dar; die FMA prüft den Prospekt ausschließlich auf Vollständigkeit, Kohärenz und Verständlichkeit. Die inhaltliche Richtigkeit ist nicht Gegenstand der FMA-Prüfung.
+
+Der Prospekt verliert seine Gültigkeit mit Ablauf der Angebotsfrist am 2.3.2027. Während der Gültigkeitsdauer ist er unter www.ownitnow.at/prospekt abrufbar.
+
+Anleger sollten ihre Anlageentscheidung ausschließlich auf Basis des vollständigen Prospekts einschließlich allfälliger Nachträge und der Anleihebedingungen treffen.
+
+4. Keine Anlageberatung – keine Empfehlung
+
+Die Inhalte dieser Website und sonstige Veröffentlichungen der Emittentin stellen weder ein Angebot zum Kauf noch eine Aufforderung zur Abgabe eines Angebots, eine Anlageberatung, eine Anlageempfehlung oder eine rechtliche, wirtschaftliche oder steuerliche Beratung dar.
+
+Allein verbindlich für die Zeichnung sind der Prospekt und die Anleihebedingungen. Anlegern wird empfohlen, vor einer Zeichnung unabhängige fachliche Beratung einzuholen.
+
+5. Zugelassene Anleger – Verkaufsbeschränkungen
+
+Das Angebot richtet sich an natürliche Personen ab Vollendung des 18. Lebensjahres mit voller Geschäftsfähigkeit sowie an juristische Personen. Die Mindestzeichnung beträgt einen (1) OWN1 Token, also EUR 1.000. Ein Höchstbetrag ist nicht vorgesehen.
+
+Die OWN1 Token sind und werden weder gemäß dem U.S. Securities Act of 1933 in der jeweils gültigen Fassung noch bei einer Wertpapieraufsichtsbehörde eines Bundesstaates der Vereinigten Staaten von Amerika registriert. Sie dürfen – vorbehaltlich bestimmter Ausnahmen – in den Vereinigten Staaten von Amerika weder direkt noch indirekt angeboten, verkauft, verschenkt, vererbt oder dorthin geliefert werden und nicht an oder für Rechnung von U.S.-Personen im Sinne der Regulation S erworben werden.
+
+Die Verbreitung des Prospekts und der Erwerb der OWN1 Token können in anderen Jurisdiktionen rechtlichen Beschränkungen unterliegen. Personen, die in den Besitz des Prospekts gelangen, haben sich über diese Beschränkungen zu informieren und sie zu beachten.
+
+6. Zeichnungsprozess, KYC/AML, Vertragsabschluss
+
+Die Zeichnung erfolgt durch Übermittlung eines vollständig ausgefüllten und unterfertigten Zeichnungsscheins (postalisch an die Geschäftsanschrift der Emittentin oder per E-Mail an office@ownitnow.at) oder durch elektronische Zeichnung über das auf www.ownitnow.at bereitgestellte Formular.
+
+Voraussetzung für die Zeichnungsfreigabe sind: (i) ein vollständig ausgefüllter Zeichnungsschein bzw. Online-Zeichnungsauftrag, (ii) ein Identitäts- und Wohnsitznachweis sowie die erfolgreiche Durchführung der gesetzlich vorgeschriebenen KYC/AML-Prüfung gemäß FM-GwG und (iii) die Angabe einer mit der Avalanche-Blockchain kompatiblen Wallet-Empfangsadresse.
+
+Die Emittentin ist nicht zur Erteilung der Zeichnungsfreigabe verpflichtet und kann diese ohne Angabe von Gründen ablehnen. Insbesondere bei Überzeichnung sind Kürzungen einzelner Zeichnungen möglich; zu viel gezahlte Beträge werden unverzüglich rücküberwiesen. Eine Reduzierung der Zeichnung durch den Anleger ist nicht möglich.
+
+Der Vertrag kommt mit Zugang der per E-Mail übermittelten Zeichnungsfreigabe der Emittentin beim Anleger zustande.
+
+7. Zahlung, Ausgabe und Verwahrung der Token
+
+Der Zeichnungspreis beträgt 100 % des Nennbetrags (EUR 1.000 je OWN1 Token); ein Agio wird nicht erhoben. Die Emittentin stellt dem Anleger keine Kosten oder Gebühren für die Ausgabe in Rechnung. Allfällige Transaktions- oder Bankgebühren auf Seiten des Anlegers trägt dieser selbst.
+
+Die Zahlung erfolgt nach Wahl des Anlegers in Euro auf das Zeichnungskonto der Emittentin (IBAN AT94 2011 1407 1194 8691, BIC GIBAATWWXXX) oder in Bitcoin (BTC), Ether (ETH) oder USD Coin (USDC) an die im Zeichnungsschein bzw. auf der Website angegebenen Adressen. Für die Umrechnung gilt der am Kalendertag des Zahlungseingangs veröffentlichte historische Tagesdurchschnittskurs auf www.cryptocompare.com bzw. einer von der Emittentin bestimmten vergleichbaren Quelle.
+
+Nach Annahme der Zeichnung und Eingang der Zahlung werden die OWN1 Token binnen 14 Tagen an die vom Anleger angegebene Empfangsadresse auf der Avalanche-Blockchain übertragen.
+
+Anleger verwahren ihre OWN1 Token in eigener Verantwortung in einer mit Avalanche kompatiblen Wallet. Die Emittentin selbst verwahrt keine OWN1 Token; sie bietet jedoch eine kostenlose Verwahrlösung über ihre Tochtergesellschaft ownitnow Technologies s.r.o. an, für die deren eigene AGB gelten.
+
+8. Übertragung und Whitelisting
+
+Die Rechte aus der Schuldverschreibung können nur gemeinsam mit den repräsentierenden OWN1 Token und nur in vollen Einheiten (1 OWN1 Token) übertragen werden.
+
+Übertragungen sind nur an Empfangsadressen möglich, die zuvor von der Emittentin im Smart Contract freigegeben (Whitelisting) wurden. Voraussetzung sind die für die KYC/AML-Prüfung des Übernehmers erforderlichen Unterlagen sowie eine kompatible Avalanche-Adresse. Die Emittentin ist zur Freigabe nicht verpflichtet und kann Adressen bei berechtigtem Interesse jederzeit sperren (Blacklisting).
+
+Die OWN1 Token sind nicht an einem geregelten Markt, einem MTF oder einem KMU-Wachstumsmarkt zum Handel zugelassen; eine solche Zulassung ist derzeit nicht geplant. Ein Listing auf einer MiCAR-Handelsplattform ist nicht möglich.
+
+9. Hinweise zu Anlagerisiken
+
+Eine Veranlagung in die OWN1 Token ist mit erheblichen Risiken verbunden, einschließlich des Risikos des Totalverlusts des eingesetzten Kapitals. Die vollständige Beschreibung der Risiken ist Kapitel 5 des Prospekts zu entnehmen.
+
+Wesentliche Risiken sind insbesondere:
+
+Qualifizierter Rangrücktritt: Forderungen aus den Schuldverschreibungen sind gegenüber allen anderen Gläubigern nachrangig; Zinszahlungen und Kapitalrückzahlungen unterbleiben, soweit sie zur Insolvenz der Emittentin führen würden (§ 67 Abs 3 IO).
+Eingeschränkte Handelbarkeit: Es besteht kein liquider Sekundärmarkt; Übertragungen setzen Whitelisting durch die Emittentin voraus.
+Sicherungsrisiko: Die vorgesehene grundbücherliche Sicherung durch erstrangige Pfandrechte hängt vom Erwerb geeigneter Liegenschaften, der Bestellung eines gemeinsamen Vertreters nach KuratorenG sowie der gerichtlichen Genehmigung und Eintragung im Grundbuch ab. Anleger sollten nicht auf das Zustandekommen der Sicherung vertrauen.
+Emittenten-, Markt-, Immobilien-, Zins- und Inflationsrisiken sowie regulatorische Risiken.
+Technologie- und Wallet-Risiken (Avalanche-Blockchain, Smart Contract, Verlust privater Schlüssel, fehlerhafte Empfangsadressen, Cyber-Angriffe).
+Risiken aus der Zahlung in Kryptowährungen, insbesondere Volatilität bis zum Zeitpunkt des Zahlungseingangs.
+
+Frühere Wertentwicklungen oder zukunftsgerichtete Aussagen sind keine verlässlichen Indikatoren für künftige Ergebnisse.
+
+10. Laufzeit, Kündigung und Rückzahlung
+
+Die ordentliche Kündigung durch Anleger und Emittentin ist unter Einhaltung einer Frist von sechs Monaten zum 30.6. oder 31.12. ohne Angabe von Gründen möglich, erstmals jedoch zum 31.12.2031 (fünfjähriger Kündigungsverzicht).
+
+Eine außerordentliche Kündigung aus wichtigem Grund bleibt davon unberührt; ein wichtiger Grund für den Anleger liegt insbesondere bei Zahlungsverzug der Emittentin von mehr als 14 Bankarbeitstagen oder bei fortdauernder Verletzung sonstiger Pflichten aus den Anleihebedingungen (über 20 Bankarbeitstage) vor.
+
+Die Kündigung durch den Anleger erfolgt schriftlich an die Emittentin unter gleichzeitiger Rückübertragung sämtlicher OWN1 Token an die von der Emittentin bekanntgegebene Avalanche-Adresse. Die Emittentin ist berechtigt, zurückgegebene Token zu vernichten (Token-Burning).
+
+Am Laufzeitende oder nach wirksamer Kündigung sind die Nennbeträge binnen 14 Bankarbeitstagen zuzüglich aufgelaufener, nicht bezahlter Zinsen zur Rückzahlung fällig.
+
+11. Verbraucher: Widerrufs- und Rücktrittsrechte
+
+Wird der Vertrag im Wege des Fernabsatzes mit einem Verbraucher abgeschlossen, kann diesem nach dem Fern-Finanzdienstleistungs-Gesetz (FernFinG) ein Rücktrittsrecht zustehen. Der Verbraucher kann den Vertrag binnen 14 Tagen ab Vertragsabschluss ohne Angabe von Gründen schriftlich (z.B. per E-Mail an office@ownitnow.at) widerrufen.
+
+Über das Rücktrittsrecht, die Rücktrittsfolgen sowie etwaige weitere gesetzliche Rücktrittsrechte (insbesondere nach KMG 2019 im Fall eines Prospektnachtrags) wird der Verbraucher im Zuge des Zeichnungsprozesses gesondert belehrt. Diese AGB-Klausel ersetzt diese Belehrung nicht.
+
+12. Steuern und Abgaben
+
+Sämtliche mit den OWN1 Token verbundenen Steuern, Gebühren und Abgaben trägt der Anleger. Soweit die Emittentin gesetzlich zum Abzug verpflichtet ist, wird nur der nach dem Abzug verbleibende Betrag ausbezahlt. Die Emittentin ist nach derzeitiger Rechtslage verpflichtet, die Kapitalertragsteuer (KESt) zu Lasten der Anleger einzubehalten und an das Finanzamt abzuführen.
+
+13. Mitteilungen
+
+Mitteilungen an Anleger können – soweit gesetzlich nicht eine strengere Form vorgeschrieben ist – durch elektronische Veröffentlichung auf www.ownitnow.at erfolgen. Individuelle Mitteilungen können auch per E-Mail an die zuletzt bekanntgegebene Adresse des Anlegers zugestellt werden.
+
+14. Nutzung der Website
+
+Sämtliche Inhalte der Website (Texte, Grafiken, Bilder, Logos, Marken, Software) sind urheber- und markenrechtlich geschützt und stehen im Eigentum der Emittentin oder ihrer Lizenzgeber. Es wird ein einfaches, nicht übertragbares, nicht ausschließliches Recht zur bestimmungsgemäßen Nutzung eingeräumt.
+
+Untersagt sind insbesondere:
+
+die Umgehung von Sicherheits- oder Zugriffsbeschränkungen,
+der Einsatz automatisierter Mittel (Bots, Scraper, Crawler) ohne vorherige Zustimmung,
+Handlungen, die geeignet sind, die Funktionsfähigkeit der Website zu beeinträchtigen,
+das Hochladen oder Verbreiten rechtswidriger, irreführender oder schädlicher Inhalte.
+
+Die Emittentin ist bemüht, eine möglichst unterbrechungsfreie Verfügbarkeit der Website sicherzustellen, übernimmt jedoch hierfür keine Gewähr.
+
+15. Haftung
+
+Die Emittentin haftet unbeschränkt für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit sowie für Schäden, die auf vorsätzlichem oder grob fahrlässigem Verhalten beruhen.
+
+Im Übrigen haftet die Emittentin – soweit gesetzlich zulässig – nur bei Verletzung wesentlicher Vertragspflichten und beschränkt auf den vertragstypisch vorhersehbaren Schaden. Eine Haftung für entgangenen Gewinn, mittelbare Schäden oder Folgeschäden ist im gesetzlich zulässigen Rahmen ausgeschlossen. Die zwingenden Bestimmungen des Konsumentenschutzgesetzes (KSchG) bleiben unberührt.
+
+Für die Richtigkeit, Vollständigkeit und Aktualität der auf der Website bereitgestellten Informationen wird – über die im Prospekt übernommene Haftung hinaus und soweit gesetzlich zulässig – keine Gewähr übernommen. Für Inhalte verlinkter externer Websites wird keine Haftung übernommen.
+
+Die Emittentin haftet nicht für Schäden, die aus der Nutzung der Avalanche-Blockchain, einer vom Anleger verwendeten Wallet oder Drittsoftware, fehlerhaft angegebenen Empfangsadressen oder dem Verlust privater Schlüssel resultieren.
+
+16. Datenschutz und Geldwäscheprävention
+
+Personenbezogene Daten werden nach Maßgabe der Datenschutz-Grundverordnung (DSGVO) und des österreichischen Datenschutzgesetzes verarbeitet. Im Rahmen der KYC/AML-Prüfung werden Daten zur Erfüllung der Verpflichtungen nach dem FM-GwG verarbeitet und – soweit gesetzlich vorgeschrieben – aufbewahrt. Einzelheiten ergeben sich aus unserer Datenschutzerklärung.
+
+17. Änderungen dieser AGB
+
+Die Emittentin behält sich vor, diese AGB jederzeit mit Wirkung für die Zukunft anzupassen, insbesondere bei Änderungen des Leistungsangebots der Website oder zur Umsetzung gesetzlicher oder regulatorischer Vorgaben. Eine Änderung der Anleihebedingungen oder des Prospekts erfolgt ausschließlich nach den dort vorgesehenen Verfahren und ist von diesen AGB-Anpassungen unabhängig.
+
+18. Rechtswahl, Erfüllungsort, Gerichtsstand
+
+Es gilt ausschließlich österreichisches Recht unter Ausschluss der kollisionsrechtlichen Verweisungsnormen sowie des UN-Kaufrechts.
+
+Erfüllungsort ist Wien, Österreich.
+
+Für alle Rechtsstreitigkeiten im Zusammenhang mit diesen AGB oder den OWN1 Token zwischen der Emittentin und Unternehmern ist das für Handelssachen jeweils zuständige Gericht für Wien, Innere Stadt, ausschließlich zuständig. Für Klagen eines Verbrauchers oder gegen einen Verbraucher gelten zusätzlich die zwingend anwendbaren gesetzlichen Gerichtsstände.
+
+Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit, abrufbar unter https://ec.europa.eu/consumers/odr. Die Emittentin ist weder verpflichtet noch bereit, an einem Verbraucherschlichtungsverfahren teilzunehmen.
+
+19. Salvatorische Klausel
+
+Sollten einzelne Bestimmungen dieser AGB ganz oder teilweise unwirksam oder undurchführbar sein oder werden, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt. Soweit das Konsumentenschutzgesetz nicht entgegensteht, tritt an die Stelle der unwirksamen Bestimmung diejenige zulässige Regelung, die dem wirtschaftlichen Zweck am nächsten kommt.
+
+20. Emittentin und Kontakt
+
+4TF ownitnow GmbH, FN 646111p, Universitätsring 12/1/13, 1010 Wien, Österreich. E-Mail: office@ownitnow.at. Website: www.ownitnow.at.
+
+21. Wichtiger Hinweis
+
+Diese AGB wurden auf Basis des FMA-gebilligten EU-Wachstumsprospekts der 4TF ownitnow GmbH vom 15.3.2026 (ISIN AT0000A3P9B3) erstellt und gelten für die Website-Nutzung und den Online-Zeichnungsprozess konzipiert. Sie ersetzen weder den Prospekt noch die Anleihebedingungen. Vor dem Zeichnungs / Kaufprozess sind die jeweiligen AGB, welche im Zuge des Kaufprozesses integriert und zu lesen sind gültig.
+
+Contact our team and collaborate with us
+Get A Quote
+
+Technology meets Real Estate
+
+CONTACT INFO
+office@ownitnow.at
+Contact Form
+Downloads Legal Documents
+ADDRESS
+
+Universitätsring 12/1/13
+1010 Wien
+Austria
+
+PAGES
+Home
+Product
+ABOUT US
+Services
+Tokenisation
+Pricing
+OwnNet+OwnMint
+Prospekt
+Crowdinvesting guide
+Privacy Policy
+Terms & Conditions
+Legal Notice
+Legal Documents
+🇩🇪 DE
+
+Copyright © 2026 OWNITNOW. All rights reserved.

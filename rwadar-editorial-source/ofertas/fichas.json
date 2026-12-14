@@ -959,6 +959,34 @@
     "Pides el reembolso"
    ],
    "concepto": "letras del Tesoro de EE. UU. a corto plazo"
+  },
+  {
+   "slug": "ownitnow-own1",
+   "escena": "edificio",
+   "op": {
+    "pisos": 5,
+    "mat": "blanco",
+    "semilla": 41
+   },
+   "lugar": "Viena · Austria",
+   "pasos": [
+    "Compras el bono en token",
+    "Cobras intereses cada semestre",
+    "Cobras al vencimiento"
+   ],
+   "concepto": "un edificio de viviendas de alquiler en Austria"
+  },
+  {
+   "slug": "miller-f1-token",
+   "escena": "terreno",
+   "op": {},
+   "lugar": "Paraguay",
+   "pasos": [
+    "Compras el token",
+    "Cobras según los beneficios",
+    "Cobras al vencimiento"
+   ],
+   "concepto": "una plantación forestal joven en Paraguay"
   }
  ]
 }
