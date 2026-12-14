@@ -5622,8 +5622,8 @@ const Cuenta = (function(){
   }catch(e){}
  }
  function pintarCampana(){
-  if(bandeja)bandeja=avisosDeHoy(bandeja);
-  if(listaSC.avisos)listaSC.avisos=avisosDeHoy(listaSC.avisos);
+  /* Si la página pasa la medianoche abierta, lo de ayer sale de la lista antes de contar. */
+  try{if(bandeja)bandeja=avisosDeHoy(bandeja);if(listaSC.avisos)listaSC.avisos=avisosDeHoy(listaSC.avisos);}catch(e){}
   const modo=modoCampana(),visible=!!modo;
   const cargada=modo==='cuenta'?!!bandeja&&bandejaCuenta===versionCuenta:modo==='publico'&&!!listaSC.avisos;
   const n=cargada?campanaSinLeer(modo):0,texto=n>9?'9+':String(n);
