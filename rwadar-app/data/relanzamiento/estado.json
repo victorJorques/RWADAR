@@ -13,7 +13,7 @@
   "comisionVariableSobreInversion": false,
   "nota": "Catálogo 2026-12-14.2 aplicado y sincronizado (17 plataformas y 2 ofertas; Mesh fuera)",
   "revisionAprobada": {
-    "commit": "9161df1a576d770733d15ac883e5be8f28192f9a",
+    "commit": "4d80918d5b80ad7f4533489d7a08719f15b27809",
     "contenidoSha256": "sha256:4503d5276454234f2c8e02211e72f22b4bccf83b67893ac4b15c92a746ae5022",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
