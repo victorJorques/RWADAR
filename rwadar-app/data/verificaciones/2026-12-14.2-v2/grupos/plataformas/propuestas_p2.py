@@ -81,7 +81,7 @@ P('ownitnow', 'OWNITNOW', 'inmobiliario', 'union-europea', 'Emisor', 'Minorista'
     'Its website offers the OWN1 bond at a fixed 4% a year and refers to the prospectus approved by the FMA.', 'ownitnow-web'),
   B('no_verificable', 'El folleto lo aprobó la FMA austriaca el 15/3/2026; eso es para esta emisión, no una licencia de la empresa. No lo hemos visto en el registro de la FMA.',
     'The prospectus was approved by the Austrian FMA on 15/3/2026; that covers this issue, not a licence for the company. We have not seen it in the FMA register.', 'ownitnow-terms'),
-  B('observada', 'Oferta pública para quien suscriba desde Austria o Alemania.', 'Public offer for those subscribing from Austria or Germany.', 'ownitnow-terms'),
+  B('confirmado_condicionado', 'Oferta pública para quien suscriba desde Austria o Alemania.', 'Public offer for those subscribing from Austria or Germany.', 'ownitnow-terms'),
   [A('emision_no_licencia_plataforma', 'Folleto aprobado para la emisión, no una licencia de la plataforma.', 'Prospectus approved for the issue, not a platform licence.', 'ownitnow-web'),
    A('riesgo_alto', 'Bono subordinado: si la empresa no puede pagar, cobras después de los demás acreedores.',
      'Subordinated bond: if the company cannot pay, you are paid after other creditors.', 'ownitnow-terms')])

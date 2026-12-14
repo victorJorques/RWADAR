@@ -2,7 +2,7 @@
   "version": 1,
   "verificadoEl": "2026-12-14",
   "publicable": false,
-  "alcance": "Revisión editorial de fuentes primarias del 14/12/2026: las 327 fuentes del radar se volvieron a consultar sin sesión y siguen diciendo lo que respaldan, salvo las 2 de Mesh, cuya web no respondía ese día y conservan su fecha del 12/12/2026 (12 por lectura a mano); entran 17 plataformas con 22 fuentes leídas ese día. No acredita onboarding, oferta abierta ni rentabilidad.",
+  "alcance": "Revisión editorial de fuentes primarias del 14/12/2026: las 325 fuentes del radar se volvieron a consultar sin sesión y siguen diciendo lo que respaldan (12 por lectura a mano; sale Mesh, cuya web dejó de responder ese día, con sus 2 fuentes); entran 17 plataformas con 22 fuentes leídas ese día. No acredita onboarding, oferta abierta ni rentabilidad.",
   "politicaFechaCanonica": "Las fechas canónicas de julio/agosto de 2026 se conservan. Esta capa no las rejuvenece y solo añade evidencia fechada, matices y alertas.",
   "fuentes": [
     {
@@ -797,22 +797,6 @@
       "url": "https://help.prypco.com/mint/en/articles/13627737-how-to-invest-in-tokenized-real-estate-on-prypco-mint",
       "primaria": true,
       "consultadaEl": "2026-12-14"
-    },
-    {
-      "id": "mesh-sobre",
-      "tipo": "empresa",
-      "titulo": "Mesh · Sobre nosotros",
-      "url": "https://www.mesh.trade/about-us/",
-      "primaria": true,
-      "consultadaEl": "2026-12-12"
-    },
-    {
-      "id": "mesh-bcfs",
-      "tipo": "empresa",
-      "titulo": "Mesh · Acciones preferentes tokenizadas de BCFS",
-      "url": "https://www.mesh.trade/im/bcfs/",
-      "primaria": true,
-      "consultadaEl": "2026-12-12"
     },
     {
       "id": "oaksvale-web",
@@ -6342,41 +6326,6 @@
       ]
     },
     {
-      "slug": "mesh",
-      "nombre": "Mesh",
-      "fechaCanonicaConservada": "2026-11-26",
-      "estadoOperativo": {
-        "estado": "observada",
-        "detalle": "Su web publica emisiones abiertas, como las acciones preferentes tokenizadas de BCFS.",
-        "fuentes": [
-          "mesh-bcfs"
-        ]
-      },
-      "licenciaRegistro": {
-        "estado": "no_verificable",
-        "detalle": "Dice ser proveedor de servicios financieros autorizado (FSP 53710); no lo hemos comprobado en el registro de la FSCA.",
-        "fuentes": [
-          "mesh-bcfs"
-        ]
-      },
-      "acceso": {
-        "estado": "no_verificable",
-        "detalle": "No publica qué inversores admite fuera de Sudáfrica.",
-        "fuentes": [
-          "mesh-sobre"
-        ]
-      },
-      "alertasCriticas": [
-        {
-          "codigo": "fuera_ue",
-          "detalle": "Productos sudafricanos. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
-          "fuentes": [
-            "mesh-bcfs"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "midas",
       "nombre": "Midas",
       "fechaCanonicaConservada": "2026-07-26",
@@ -7109,7 +7058,7 @@
         ]
       },
       "acceso": {
-        "estado": "observada",
+        "estado": "confirmado_condicionado",
         "detalle": "Oferta pública para quien suscriba desde Austria o Alemania.",
         "fuentes": [
           "ownitnow-terms"

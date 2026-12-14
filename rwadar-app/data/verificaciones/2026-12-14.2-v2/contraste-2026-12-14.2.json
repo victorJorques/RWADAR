@@ -1,0 +1,126 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-14",
+  "etiqueta": "2026-12-14.2",
+  "revisionAnterior": "077bd9f4-7fe5-3105-83d4-5cbf67305610",
+  "revisionNueva": "9609fb24-e0ab-2c9c-a6c8-0e6afbb63b19",
+  "decision": "Entrega 2026-12-14.2, del documento V8 del 14/12/2026: entran 17 plataformas nuevas (con 22 fuentes leídas ese día) y 2 ofertas nuevas (el bono OWN1 de OWNITNOW y el token F1 de Miller Forst & Land), cada una con su tarjeta, su ficha, su foto y su disponibilidad por país. El radar se comprueba entero ese día y cuatro textos se ponen al día con la cifra de su fuente (Bitwise, ChinaAMC, NexBridge y Reality). Mesh sale del radar: su web dejó de responder ese día y no se pudo comprobar nada de lo que publicaba. Lo que no entra, con su motivo, está en altas.json.",
+  "archivos": {
+    "altas.json": "5ba720e953793c985dfe43ab10f7bfc26036e33813dae729620311dda649051c",
+    "cambios-radar.json": "e924b32dd92fdcea3201ef34be8c8e13bf1ee377abad3291439cd6e961804139",
+    "radar-contraste-2026-12-14.json": "07268703584fbf083f0c210bcd49e9a464e49bd529cb8947e9f279e1553ebe87",
+    "fuentes/lecturas-altas.json": "32331f3376de22a67a91f34aa8ac247c88cc184236e53001c44ab092b0c1b8e3",
+    "fuentes/lecturas-ofertas.json": "10aee16193731ae507c0b81388dd19b1f833bfee17f5addc294dc2fdd159d9c6",
+    "fuentes/lecturas-radar-2026-12-14.json": "f0ea262feea1af1924a3b40dc9178ec4b657f32c14c7cf7237c1ee448ec937f4"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "landhive",
+      "nexis",
+      "sinq",
+      "tytl",
+      "clear-street",
+      "assetra",
+      "broadridge",
+      "settlemint",
+      "pala",
+      "bluprynt",
+      "ownitnow",
+      "piece",
+      "kryptofanten",
+      "elviria",
+      "espetopia",
+      "realtyx",
+      "miller-forst-land"
+    ],
+    "ofertas": [
+      "ownitnow-own1",
+      "miller-f1-token"
+    ]
+  },
+  "actualizaciones": [],
+  "notas": {},
+  "descartes": {
+    "domoblock-domo-lor-1": "DOMO-LOR-1 (Domoblock, Lorca): Domoblock está descartada en RWAdar desde el 20/11/2026 y sus páginas, leídas hoy, no hablan de token; su web dice que no ofrece productos supervisados por la CNMV. Tampoco publica en la página leída hoy las cifras de captación que da el documento.",
+    "andx-manila-one": "Manila One (AndX): la lista de ofertas de AndX, leída hoy, solo da el nombre, «Raw Land — Pre-Development» y «24% Preferred»; no dice qué se adquiere ni sus condiciones. Sin eso no se hace la ficha.",
+    "caliber-hyatt-studios": "Caliber HS TSMC, HS Steamboat y HS Feeder: sus páginas, leídas hoy, son captaciones para inversores acreditados de EE. UU. y no dicen en ningún sitio que la participación sea un token; la presentación a la SEC respondió 403.",
+    "mercado-bitcoin": "Las 12 ofertas de Mercado Bitcoin: sus páginas respondieron 403 hoy. No se elude.",
+    "liqi": "Los 6 tramos de Liqi: su página de tokens respondió 403 hoy. No se elude."
+  },
+  "retiradas": [],
+  "cierres": {},
+  "cambiosRadar": [
+    "bitwise-onchain",
+    "chinaamc-hk",
+    "nexbridge",
+    "reality"
+  ],
+  "fuentesRetiradas": [
+    "mesh-sobre",
+    "mesh-bcfs"
+  ],
+  "radarComprobadoEntero": true,
+  "lecturasNoValidas": [
+    {
+      "id": "inv-p-latitude-nasdaq",
+      "url": "https://www.nasdaq.com/press-release/nasdaq-launch-issuer-centric-venue-tokenized-equities-2026-12-10",
+      "http": 502,
+      "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (no se cita en esta entrega o la lectura no valió)"
+    },
+    {
+      "id": "inv-p-mercado-bitcoin-oferta",
+      "url": "https://www.mercadobitcoin.com.br/oferta-publica",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión; copia fuera de Git (no se cita en esta entrega o la lectura no valió)"
+    },
+    {
+      "id": "caliber-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/1627282/000162728226000078/a1142026tokenizationofthre.htm",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "liqi-tokens",
+      "url": "https://tokens.liqi.com.br/tokens",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "mb-acredit10",
+      "url": "https://www.mercadobitcoin.com.br/oferta-publica/renda-fixa-digital/acredit10",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "mb-tokenmb23",
+      "url": "https://www.mercadobitcoin.com.br/oferta-publica/renda-fixa-digital/tokenmb23",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "miller-anleihen",
+      "url": "https://www.anleihen-finder.de/miller-forst-und-land-gmbh-f1-token/",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-mesh-bcfs",
+      "url": "https://www.mesh.trade/im/bcfs/",
+      "http": 0,
+      "nota": "error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.mesh.trade/im/bcfs/"
+    },
+    {
+      "id": "radar-mesh-sobre",
+      "url": "https://www.mesh.trade/about-us/",
+      "http": 0,
+      "nota": "error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.mesh.trade/about-us/"
+    }
+  ],
+  "colecciones": {
+    "principales": 46,
+    "secundario": 25,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-14T19:25:44Z – 2026-12-14T19:25:49Z"
+}

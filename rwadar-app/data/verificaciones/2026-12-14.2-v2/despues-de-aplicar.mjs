@@ -51,7 +51,9 @@ const rutas = JSON.parse('[' + antes.slice(antes.indexOf(inicio) + inicio.length
 const escribirLista = l => cabecera + inicio + l.map(r => `  ${JSON.stringify(r)},`).join('\n') + '\n' + fin;
 assert.equal(escribirLista(rutas), antes, 'rwadar-fichas-manifiesto.js no se puede reescribir sin cambiar su formato');
 assert.deepEqual([...rutas].sort(), rutas, 'la lista cerrada estaba en orden alfabético');
-const nuevas = [...new Set([...rutas.filter(r => !RET.some(s => r === `ofertas/${s}.html`)), ...ALTAS.map(s => `ofertas/${s}.html`), ...PALTAS.map(s => `plataformas/${s}.html`)])].sort();
+// Mesh sale del radar (pasa a «Fuera del radar»): sale su ficha de plataforma y entra su página de descarte.
+const nuevas = [...new Set([...rutas.filter(r => !RET.some(s => r === `ofertas/${s}.html`) && r !== 'plataformas/mesh.html'), ...ALTAS.map(s => `ofertas/${s}.html`), ...PALTAS.map(s => `plataformas/${s}.html`), 'fuera-del-radar/mesh.html'])].sort();
+assert.ok(!snap.plataformas.some(p => p.slug === 'mesh') && snap.fuera.some(f => f.n === 'Mesh'), 'Mesh, fuera del radar en el catálogo sincronizado');
 assert.equal(nuevas.filter(r => r.startsWith('ofertas/')).length, revision.ofertas);
 assert.equal(nuevas.filter(r => r.startsWith('plataformas/')).length, revision.plataformas);
 assert.deepEqual(nuevas.filter(r => r.startsWith('ofertas/')), snap.ofertas.map(o => `ofertas/${o.slug}.html`).sort());
@@ -168,7 +170,7 @@ if (escribirLista(nuevas) !== antes) {
   assert.ok(RET.every(s => !fs.existsSync(ilu(s))), 'generar.mjs no quitó la ilustración de la retirada');
   assert.ok(ALTAS.every(s => fs.existsSync(ilu(s))), 'generar.mjs no hizo la ilustración de cada alta');
   if (faltabanAltas.length || quedabanRet.length) cambios.push(`ilustraciones (generar.mjs): entran ${faltabanAltas.join(', ') || 'ninguna'}; salen ${quedabanRet.join(', ') || 'ninguna'}`);
-  const paginas = RET.flatMap(s => [`rwadar-site/ofertas/${s}.html`, `rwadar-site/en/ofertas/${s}.html`]).filter(p => fs.existsSync(path.join(ROOT, p)));
+  const paginas = [...RET.flatMap(s => [`rwadar-site/ofertas/${s}.html`, `rwadar-site/en/ofertas/${s}.html`]), 'rwadar-site/plataformas/mesh.html', 'rwadar-site/en/plataformas/mesh.html'].filter(p => fs.existsSync(path.join(ROOT, p)));
   if (paginas.length) {
     execFileSync('git', ['rm', '-q', '--', ...paginas], { cwd: ROOT, stdio: 'inherit' });
     cambios.push(`git rm ${paginas.join(' ')}`);

@@ -791,7 +791,7 @@
           ]
         },
         "acceso": {
-          "estado": "observada",
+          "estado": "confirmado_condicionado",
           "detalle": "Oferta pública para quien suscriba desde Austria o Alemania.",
           "fuentes": [
             "ownitnow-terms"

@@ -7,14 +7,14 @@
       "archivo": "rwadar-app/data/verificaciones/2026-12-14.2-v2/contraste-2026-12-14.2.json",
       "publicable": false,
       "derechosImagenVerificados": false,
-      "nota": "Lote del 14/12/2026 (entrega 2026-12-14.2): 75 fichas (46 principales, 25 de reventa y 4 en camino) y 164 plataformas."
+      "nota": "Lote del 14/12/2026 (entrega 2026-12-14.2): 75 fichas (46 principales, 25 de reventa y 4 en camino) y 163 plataformas."
     },
     "actualizacionRadarLocal": {
       "verificadoEl": "2026-12-14",
       "archivo": "rwadar-app/data/verificaciones/2026-12-14.2-v2/radar-canonico-26.json",
       "publicable": false,
-      "plataformas": 164,
-      "fuentesPrimarias": 349
+      "plataformas": 163,
+      "fuentesPrimarias": 347
     }
   },
   "plataformas": [
@@ -7275,71 +7275,6 @@
       }
     },
     {
-      "slug": "mesh",
-      "verificacionLocal": {
-        "verificadoEl": "2026-12-14",
-        "conservaFechaCanonica": true,
-        "estadoOperativo": {
-          "estado": "observada",
-          "detalle": "Su web publica emisiones abiertas, como las acciones preferentes tokenizadas de BCFS.",
-          "fuentes": [
-            {
-              "id": "mesh-bcfs",
-              "tipo": "empresa",
-              "titulo": "Mesh · Acciones preferentes tokenizadas de BCFS",
-              "url": "https://www.mesh.trade/im/bcfs/",
-              "primaria": true,
-              "consultadaEl": "2026-12-12"
-            }
-          ]
-        },
-        "licenciaRegistro": {
-          "estado": "no_verificable",
-          "detalle": "Dice ser proveedor de servicios financieros autorizado (FSP 53710); no lo hemos comprobado en el registro de la FSCA.",
-          "fuentes": [
-            {
-              "id": "mesh-bcfs",
-              "tipo": "empresa",
-              "titulo": "Mesh · Acciones preferentes tokenizadas de BCFS",
-              "url": "https://www.mesh.trade/im/bcfs/",
-              "primaria": true,
-              "consultadaEl": "2026-12-12"
-            }
-          ]
-        },
-        "acceso": {
-          "estado": "no_verificable",
-          "detalle": "No publica qué inversores admite fuera de Sudáfrica.",
-          "fuentes": [
-            {
-              "id": "mesh-sobre",
-              "tipo": "empresa",
-              "titulo": "Mesh · Sobre nosotros",
-              "url": "https://www.mesh.trade/about-us/",
-              "primaria": true,
-              "consultadaEl": "2026-12-12"
-            }
-          ]
-        },
-        "alertasCriticas": [
-          {
-            "codigo": "fuera_ue",
-            "detalle": "Productos sudafricanos. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
-            "fuentes": [
-              {
-                "id": "mesh-bcfs",
-                "tipo": "empresa",
-                "titulo": "Mesh · Acciones preferentes tokenizadas de BCFS",
-                "url": "https://www.mesh.trade/im/bcfs/",
-                "primaria": true,
-                "consultadaEl": "2026-12-12"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
       "slug": "midas",
       "verificacionLocal": {
         "verificadoEl": "2026-12-14",
@@ -8884,7 +8819,7 @@
           ]
         },
         "acceso": {
-          "estado": "observada",
+          "estado": "confirmado_condicionado",
           "detalle": "Oferta pública para quien suscriba desde Austria o Alemania.",
           "fuentes": [
             {

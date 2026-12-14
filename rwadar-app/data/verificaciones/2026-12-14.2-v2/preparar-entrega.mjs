@@ -95,7 +95,14 @@ assert.ok(slugsP.every(s => !existentes.has(s)), 'plataforma que ya estaba en el
 const CAMBIOS_RADAR = leer(path.join(DIR, 'cambios-radar.json'));
 assert.equal(CAMBIOS_RADAR.fecha, FECHA);
 assert.deepEqual(Object.keys(CAMBIOS_RADAR.fuentes || {}), [], 'sin cambios de URL sueltos');
-const FUENTES_RETIRADAS = Object.keys(CAMBIOS_RADAR.retiradas || {});
+// Mesh sale del radar (orden de Víctor del 14/12/2026, 21:06: «Quita a Mesh y sube todas las demás», «Que no salga mesh»):
+// su web (www.mesh.trade) dejó de responder ese día (sin DNS desde las 19:10 UTC) y no se pudo comprobar nada de lo que
+// publicaba. Salen la plataforma y sus dos fuentes; en public.plataformas pasa a «descartada» con su motivo.
+const SALE_P = 'mesh', SALE_FUENTES = ['mesh-sobre', 'mesh-bcfs'];
+const FUENTE_SALE = { url: 'https://www.mesh.trade/about-us/', titulo: 'Mesh · Sobre nosotros (no respondía el 14/12/2026)' };
+const ETIQUETA_SALE = 'Sin web', MOTIVO_SALE = 'Sale del radar el 14/12/2026: su web (mesh.trade) dejó de responder ese día y no se pudo comprobar nada de lo que publicaba.';
+assert.deepEqual(Object.keys(CAMBIOS_RADAR.retiradas || {}), []);
+const FUENTES_RETIRADAS = [...SALE_FUENTES];
 assert.deepEqual(Object.keys(CAMBIOS_RADAR.sustituciones || {}), [], 'no se sustituye ninguna fuente');
 // Fuentes nuevas de plataformas que ya estaban (si la investigación del día las trae): solo si el radar se comprueba entero.
 const FUENTES_NUEVAS = CAMBIOS_RADAR.fuentesNuevas || [];
@@ -107,6 +114,8 @@ assert.deepEqual(A.cambiosRadar || {}, {}, 'los textos del radar que cambian van
 const RADAR_CAMBIA = slugsP.length > 0 || FUENTES_RETIRADAS.length > 0 || FUENTES_NUEVAS.length > 0 || Object.keys(CAMBIOS_RADAR.plataformas || {}).length > 0;
 const radar = structuredClone(radarBase);
 radar.fuentes = radar.fuentes.filter(f => !FUENTES_RETIRADAS.includes(f.id));
+assert.ok(radar.plataformas.some(p => p.slug === SALE_P));
+radar.plataformas = radar.plataformas.filter(p => p.slug !== SALE_P);
 assert.equal(radar.fuentes.length, radarBase.fuentes.length - FUENTES_RETIRADAS.length);
 const CAMBIADAS = new Set();
 for (const [slug, c] of Object.entries(CAMBIOS_RADAR.plataformas || {})) {
@@ -135,10 +144,13 @@ if (RADAR_CAMBIA) {
     assert.ok(usadasPor(radar.plataformas.find(p => p.slug === n.plataforma)).includes(n.fuente.id), `${n.fuente.id}: su plataforma no la cita`);
     radar.fuentes.push({ ...n.fuente, primaria: true, consultadaEl: FECHA });
   }
-  assert.deepEqual([CONTRASTE_HOY.fuentes, CONTRASTE_HOY.correctas, CONTRASTE_HOY.bloqueos.length], [radar.fuentes.length, radar.fuentes.length, 0], 'todas las fuentes del radar, comprobadas hoy');
-  assert.deepEqual(CONTRASTE_HOY.contraste.map(c => [c.id, c.url]), radar.fuentes.map(f => [f.id, f.url]), 'el contraste de hoy es el de estas fuentes');
-  assert.ok(CONTRASTE_HOY.contraste.every(c => c.ok === true && String(c.capturadoEl || '').startsWith(FECHA)), 'cada fuente, con su lectura de hoy');
-  nManual = CONTRASTE_HOY.contraste.filter(c => c.manual).length;
+  // El contraste de hoy se hizo sobre las 327 fuentes; las 2 de Mesh (sin respuesta) salen con su plataforma.
+  const CONTRASTE_QUEDAN = CONTRASTE_HOY.contraste.filter(c => !FUENTES_RETIRADAS.includes(c.id));
+  assert.deepEqual(CONTRASTE_HOY.contraste.filter(c => c.ok !== true).map(c => c.id).sort(), [...SALE_FUENTES].sort(), 'solo fallan las de Mesh');
+  assert.deepEqual([CONTRASTE_HOY.fuentes - FUENTES_RETIRADAS.length, CONTRASTE_HOY.correctas, CONTRASTE_HOY.bloqueos.length], [radar.fuentes.length, radar.fuentes.length, FUENTES_RETIRADAS.length], 'todas las fuentes del radar, comprobadas hoy');
+  assert.deepEqual(CONTRASTE_QUEDAN.map(c => [c.id, c.url]), radar.fuentes.map(f => [f.id, f.url]), 'el contraste de hoy es el de estas fuentes');
+  assert.ok(CONTRASTE_QUEDAN.every(c => c.ok === true && String(c.capturadoEl || '').startsWith(FECHA)), 'cada fuente, con su lectura de hoy');
+  nManual = CONTRASTE_QUEDAN.filter(c => c.manual).length;
   radar.verificadoEl = FECHA;
   radar.fuentes = radar.fuentes.map(f => ({ ...f, consultadaEl: FECHA }));
   // (2) las fuentes de las plataformas nuevas, leídas hoy (copia, hora y SHA-256), con sus comprobaciones.
@@ -164,8 +176,7 @@ if (RADAR_CAMBIA) {
   }
   radar.plataformas.sort((a, b) => (a.slug < b.slug ? -1 : 1));
   // Hoy sale una sola fuente, y no por un bloqueo: Zamanat retiró de su web el anuncio de su fondo (404).
-  if (FUENTES_RETIRADAS.length > 1) throw new Error('Más de una fuente retirada: revisa la frase del alcance');
-  const queSale = FUENTES_RETIRADAS.length ? '; sale 1 fuente retirada por su web (404)' : '';
+  const queSale = '; sale Mesh, cuya web dejó de responder ese día, con sus 2 fuentes';
   assert.deepEqual([A.plataformas.length, contrasteNuevas.length, FUENTES_NUEVAS.length], [17, 22, 0], 'entran 17 plataformas con 22 fuentes nuevas');
   radar.alcance = `Revisión editorial de fuentes primarias del ${FES}: las ${FUENTES_ANTES} fuentes del radar se volvieron a consultar sin sesión y siguen diciendo lo que respaldan (${nManual} por lectura a mano${queSale}); entran ${A.plataformas.length} plataformas con ${contrasteNuevas.length} fuentes leídas ese día. No acredita onboarding, oferta abierta ni rentabilidad.`;
   assert.ok(radar.alcance.length <= 500, `alcance del radar: ${radar.alcance.length} caracteres`);
@@ -354,12 +365,13 @@ const sinFechas = x => JSON.parse(JSON.stringify(x), (k, v) => (k === 'verificad
   }
   for (const s of slugsRet) assert.ok(!escaparate.ofertas.some(o => o.slug === s) && !documentos[s], `${s}: retirada`);
   assert.deepEqual(Object.keys(documentos).sort(), escaparate.ofertas.map(o => o.slug).sort());
-  for (const p of escaparateBase.plataformas) {
+  assert.ok(!escaparate.plataformas.some(p => p.slug === SALE_P) && !radar.plataformas.some(p => p.slug === SALE_P), 'Mesh, fuera');
+  for (const p of escaparateBase.plataformas.filter(x => x.slug !== SALE_P)) {
     const n = escaparate.plataformas.find(x => x.slug === p.slug);
     if (!CAMBIADAS.has(p.slug)) assert.deepEqual(sinFechas(n), sinFechas(p), `${p.slug}: igual salvo las fechas`);
     assert.equal(n.verificacionLocal.verificadoEl, RADAR_CAMBIA ? FECHA : p.verificacionLocal.verificadoEl);
   }
-  for (const p of radarBase.plataformas) if (!CAMBIADAS.has(p.slug)) assert.deepEqual(radar.plataformas.find(x => x.slug === p.slug), p, `${p.slug}: radar igual`);
+  for (const p of radarBase.plataformas) if (!CAMBIADAS.has(p.slug) && p.slug !== SALE_P) assert.deepEqual(radar.plataformas.find(x => x.slug === p.slug), p, `${p.slug}: radar igual`);
   assert.ok(radar.fuentes.every(f => f.consultadaEl === (RADAR_CAMBIA ? FECHA : radarBase.verificadoEl)), 'todas las fuentes, con la fecha del radar');
   assert.deepEqual(radar.fuentes.slice(0, FUENTES_ANTES).map(({ consultadaEl, ...f }) => f), radarBase.fuentes.filter(f => !FUENTES_RETIRADAS.includes(f.id)).map(({ consultadaEl, ...f }) => f), 'las fuentes de antes, iguales salvo la fecha (sin la retirada)');
   for (const id of FUENTES_RETIRADAS) assert.ok(!radar.fuentes.some(f => f.id === id) && !JSON.stringify(radar.plataformas).includes(`"${id}"`), `${id}: retirada y sin citar`);
@@ -425,25 +437,34 @@ const bloquePublico = !A.plataformas.length ? '' : `-- public.plataformas: las $
 -- estado ni avisos (los disparadores son de update de estado).
 do $publico_guarda$
 begin
-  if (select count(*) from public.plataformas where estado = 'en_radar') <> ${NP0} and
-     (select count(*) from public.plataformas where estado = 'en_radar') <> ${NP0 + A.plataformas.length} then
-    raise exception 'El radar no tiene ${NP0} plataformas (ni las ${NP0 + A.plataformas.length} de este lote): no aplicar.';
-  end if;
-  if (select count(*) from public.plataformas where estado = 'descartada') <> 5 then
-    raise exception 'Tiene que haber 5 plataformas descartadas: no aplicar.';
+  -- Antes del lote (${NP0} en el radar, 5 descartadas) o ya aplicado (${NP0 - 1 + A.plataformas.length} y 6, Mesh incluida).
+  if not (((select count(*) from public.plataformas where estado = 'en_radar') = ${NP0}
+           and (select count(*) from public.plataformas where estado = 'descartada') = 5
+           and exists (select 1 from public.plataformas where slug = ${q(SALE_P)} and estado = 'en_radar'))
+       or ((select count(*) from public.plataformas where estado = 'en_radar') = ${NP0 - 1 + A.plataformas.length}
+           and (select count(*) from public.plataformas where estado = 'descartada') = 6
+           and exists (select 1 from public.plataformas where slug = ${q(SALE_P)} and estado = 'descartada'
+                       and etiqueta_descarte = ${q(ETIQUETA_SALE)} and motivo_descarte = ${q(MOTIVO_SALE)}))) then
+    raise exception 'El radar no está como antes del lote ni como después: no aplicar.';
   end if;
 ${A.plataformas.map(p => `  if exists (select 1 from public.plataformas p where p.slug = ${q(p.slug)} and not (${comoEsperada(p)})) then
     raise exception 'La plataforma ${p.slug} ya existe con otros datos: no aplicar.';
   end if;`).join('\n')}
 end $publico_guarda$;
 ${A.plataformas.map(insertP).join('\n')}
+-- Mesh sale del radar: su web dejó de responder el ${FES}. El disparador apunta «Mesh sale del radar».
+update public.plataformas set estado = 'descartada'::rwa_estado, etiqueta_descarte = ${q(ETIQUETA_SALE)}, motivo_descarte = ${q(MOTIVO_SALE)}
+ where slug = ${q(SALE_P)} and estado = 'en_radar';
+insert into public.fuentes (plataforma_id,url,titulo,consultada_el) select id, ${q(FUENTE_SALE.url)}, ${q(FUENTE_SALE.titulo)}, '${FECHA}'::date from public.plataformas where slug = ${q(SALE_P)} on conflict (plataforma_id,url) do nothing;
 do $publico_comprobar$
 begin
 ${A.plataformas.map(p => `  if not exists (select 1 from public.plataformas p where p.slug = ${q(p.slug)} and ${comoEsperada(p)}) then
     raise exception 'La plataforma ${p.slug} no quedó como se esperaba.';
   end if;`).join('\n')}
-  if (select count(*) from public.plataformas where estado = 'en_radar') <> ${NP0 + A.plataformas.length}
-    or (select count(*) from public.plataformas where estado = 'descartada') <> 5 then
+  if (select count(*) from public.plataformas where estado = 'en_radar') <> ${NP0 - 1 + A.plataformas.length}
+    or (select count(*) from public.plataformas where estado = 'descartada') <> 6
+    or not exists (select 1 from public.plataformas where slug = ${q(SALE_P)} and estado = 'descartada')
+    or not exists (select 1 from public.fuentes f join public.plataformas p on p.id = f.plataforma_id where p.slug = ${q(SALE_P)} and f.url = ${q(FUENTE_SALE.url)}) then
     raise exception 'Cuentas del radar inesperadas tras las altas.';
   end if;
 end $publico_comprobar$;
@@ -487,7 +508,7 @@ escribir(archivo,
 {
   const sql = fs.readFileSync(archivo, 'utf8');
   const publicas = [...sql.matchAll(/^\s*(insert\s+into|update|delete\s+from)\s+public\.(\w+)/gim)].map(m => `${m[1].toLowerCase()} ${m[2]}`);
-  assert.deepEqual(publicas, A.plataformas.map(() => 'insert into plataformas'), 'en public.* solo se insertan las plataformas nuevas (ninguna, si no las hay)');
+  assert.deepEqual(publicas, [...A.plataformas.map(() => 'insert into plataformas'), 'update plataformas', 'insert into fuentes'], 'en public.* solo se insertan las plataformas nuevas y Mesh pasa a descartada, con su fuente');
   assert.doesNotMatch(sql, /^\s*(?:truncate|alter|drop|grant|revoke|create)\b/im, 'sin DDL ni permisos');
   assert.doesNotMatch(sql.split('\n').slice(0, 3).join('\n'), /V[ií]ctor/, 'cabecera sin nombres de personas');
   assert.doesNotMatch(sql, /current_date/i, 'la guarda cuenta el día en España');

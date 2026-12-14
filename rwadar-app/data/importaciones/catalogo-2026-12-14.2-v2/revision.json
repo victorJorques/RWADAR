@@ -1,0 +1,56 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "9609fb24-e0ab-2c9c-a6c8-0e6afbb63b19",
+  "hash": "9609fb24e0ab2c9ca6c80e6afbb63b19eff2779a90bd3ec1520bf6ba45fccd7c",
+  "revisionAnterior": "077bd9f4-7fe5-3105-83d4-5cbf67305610",
+  "hashRevisionAnterior": "077bd9f47fe5310583d45cbf67305610d204c5b6e7de0aa835ad98d06701d619",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-14.2-v2/lectura-publica/",
+  "etiqueta": "2026-12-14.2",
+  "fechaRadar": "2026-12-14",
+  "revisionDocumental": "2026-12-14",
+  "plataformas": 163,
+  "ofertas": 75,
+  "colecciones": {
+    "principales": 46,
+    "secundario": 25,
+    "en_camino": 4
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-16",
+  "nuevasAltas": 2,
+  "ofertasAltas": [
+    "ownitnow-own1",
+    "miller-f1-token"
+  ],
+  "plataformasAltas": [
+    "landhive",
+    "nexis",
+    "sinq",
+    "tytl",
+    "clear-street",
+    "assetra",
+    "broadridge",
+    "settlemint",
+    "pala",
+    "bluprynt",
+    "ownitnow",
+    "piece",
+    "kryptofanten",
+    "elviria",
+    "espetopia",
+    "realtyx",
+    "miller-forst-land"
+  ],
+  "ofertasReleidas": [],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cierres": {},
+  "radarComprobadoEntero": true,
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

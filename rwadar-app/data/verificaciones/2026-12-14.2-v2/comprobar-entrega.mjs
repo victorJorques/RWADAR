@@ -53,7 +53,7 @@ const REV_264 = leer(path.join(APP, 'data/importaciones/catalogo-2026-12-02.2-v2
 const A = leer(path.join(DIR, 'altas.json'));
 const ALTAS = A.ofertas.map(x => x.oferta.slug), PALTAS = A.plataformas.map(p => p.slug), RS = A.regiones;
 const RET = A.retiradas.map(r => r.slug);
-const NP0 = 147, NO0 = 73, NP = NP0 + PALTAS.length, NO = NO0 + ALTAS.length - RET.length;
+const NP0 = 147, NO0 = 73, NP = NP0 - 1 + PALTAS.length, NO = NO0 + ALTAS.length - RET.length;
 const ESC_NUEVO = leer(path.join(DIR, 'escaparate-publicacion.json'));
 const COL = { principales: 0, secundario: 0, en_camino: 0 };
 for (const o of ESC_NUEVO.ofertas) COL[o.coleccion]++;
@@ -84,9 +84,13 @@ assert.equal([...bloques.at(-1)[2].matchAll(/\bupdate\s+([\w.]+)/gi)].map(m => m
 assert.doesNotMatch(bloques.at(-1)[2], /\b(?:insert\s+into|delete\s+from|execute\b)/i);
 const sinBloques = SQL.replace(/^do \$(\w+)\$\n[\s\S]*?^end \$\1\$;$/gm, '');
 const sentencias = sinBloques.split('\n').filter(l => l.trim() && !l.startsWith('--'));
-const publicas = sentencias.filter(l => /^insert into public\./.test(l));
-assert.deepEqual(sentencias.filter(l => !/^insert into (?:rwadar_catalogo|public)\.\w+ \(/.test(l)), ['begin isolation level serializable;', 'commit;'],
-  'fuera de los bloques solo hay inserts');
+const MESH_FUENTE = "insert into public.fuentes (plataforma_id,url,titulo,consultada_el) select id, 'https://www.mesh.trade/about-us/', 'Mesh · Sobre nosotros (no respondía el 14/12/2026)', '2026-12-14'::date from public.plataformas where slug = 'mesh' on conflict (plataforma_id,url) do nothing;";
+const publicas = sentencias.filter(l => /^insert into public\./.test(l) && l !== MESH_FUENTE);
+// Fuera de los bloques, inserts y una sola sentencia más: Mesh sale del radar (pasa a «descartada» con su motivo).
+const MESH_SALE = ["update public.plataformas set estado = 'descartada'::rwa_estado, etiqueta_descarte = 'Sin web', motivo_descarte = 'Sale del radar el 14/12/2026: su web (mesh.trade) dejó de responder ese día y no se pudo comprobar nada de lo que publicaba.'",
+  " where slug = 'mesh' and estado = 'en_radar';"];
+assert.deepEqual(sentencias.filter(l => !/^insert into (?:rwadar_catalogo|public)\.\w+ \(/.test(l) || l === MESH_FUENTE), ['begin isolation level serializable;', ...MESH_SALE, MESH_FUENTE, 'commit;'],
+  'fuera de los bloques solo hay inserts y la salida de Mesh');
 assert.equal(publicas.length, RS.length + PALTAS.length);
 for (const [i, R] of RS.entries()) assert.equal(publicas[i], `insert into public.regiones (slug,nombre) values ('${R.slug}','${R.nombre}') on conflict (slug) do nothing;`);
 for (const [i, s] of PALTAS.entries()) assert.ok(publicas[i + RS.length].startsWith(`insert into public.plataformas (slug,nombre,estado,`) &&
@@ -212,8 +216,8 @@ const pinta = (x, hoy) => {
   return { minimo: s.minimo.unidadDocumentada || s.minimo.texto, espana: s.accesoEspana.texto, salida: s.salida.texto,
     estado: s.estado.texto, vencida: s.vencida };
 };
-const NUEVAS_PAGINAS = [...ALTAS.map(s => `ofertas/${s}.html`), ...PALTAS.map(s => `plataformas/${s}.html`)];
-const listaDespues = [...new Set([...manifiestoFichas.filter(r => !RET.some(s => r === `ofertas/${s}.html`)), ...NUEVAS_PAGINAS])];
+const NUEVAS_PAGINAS = [...ALTAS.map(s => `ofertas/${s}.html`), ...PALTAS.map(s => `plataformas/${s}.html`), 'fuera-del-radar/mesh.html'];
+const listaDespues = [...new Set([...manifiestoFichas.filter(r => !RET.some(s => r === `ofertas/${s}.html`) && r !== 'plataformas/mesh.html'), ...NUEVAS_PAGINAS])].sort();
 
 // ---------------------------------------------------------------- 2 y 3 · producción como se espera
 {
@@ -262,20 +266,30 @@ const listaDespues = [...new Set([...manifiestoFichas.filter(r => !RET.some(s =>
     const revs0 = JSON.parse(f0.revisiones), revs1 = JSON.parse(f1.revisiones);
     assert.deepEqual(revs1.filter(r => r.id !== NUEVA), revs0, 'las revisiones anteriores, intactas (historial)');
     assert.equal(revs1.find(r => r.id === NUEVA).estado, 'aprobada');
-    for (const k of ['fuentes', 'cambios', 'avisosCorreo', 'avisosPush', 'emisiones']) assert.equal(f1[k], f0[k], `public: ${k} intacto`);
+    for (const k of ['avisosCorreo', 'avisosPush', 'emisiones']) assert.equal(f1[k], f0[k], `public: ${k} intacto`);
+    { const s0 = JSON.parse(f0.fuentes), s1 = JSON.parse(f1.fuentes);
+      assert.equal(s1.length, s0.length + 1, 'public.fuentes: una más, la de Mesh');
+      assert.ok(s1.some(x => x.url === 'https://www.mesh.trade/about-us/' && x.titulo === 'Mesh · Sobre nosotros (no respondía el 14/12/2026)'), 'la fuente de la salida de Mesh'); }
+    // Cambios de estado: los de antes y uno más, «Mesh sale del radar» con su motivo (lo apunta el disparador).
+    { const c0 = JSON.parse(f0.cambios), c1 = JSON.parse(f1.cambios);
+      assert.deepEqual(c1.slice(0, c0.length), c0, 'cambios de estado de antes, intactos');
+      assert.deepEqual(c1.slice(c0.length).map(c => [c.estado_anterior, c.estado_nuevo, c.titular, c.detalle]),
+        [['en_radar', 'descartada', 'Mesh sale del radar', 'Sale del radar el 14/12/2026: su web (mesh.trade) dejó de responder ese día y no se pudo comprobar nada de lo que publicaba.']]); }
     // public.plataformas: las de antes, idénticas; las nuevas, exactamente como las define altas.json.
     const pl0 = JSON.parse(f0.plataformas), pl1 = JSON.parse(f1.plataformas);
-    assert.deepEqual(pl1.filter(p => !PALTAS.includes(p.slug)), pl0, 'public.plataformas de antes, idénticas');
+    assert.deepEqual(pl1.filter(p => !PALTAS.includes(p.slug) && p.slug !== 'mesh'), pl0.filter(p => p.slug !== 'mesh'), 'public.plataformas de antes, idénticas (salvo Mesh)');
+    { const m0 = pl0.find(p => p.slug === 'mesh'), m1 = pl1.find(p => p.slug === 'mesh');
+      assert.ok(m1.actualizada_el >= m0.actualizada_el); assert.deepEqual({ ...m1, actualizada_el: null }, { ...m0, actualizada_el: null, estado: 'descartada', etiqueta_descarte: 'Sin web', motivo_descarte: 'Sale del radar el 14/12/2026: su web (mesh.trade) dejó de responder ese día y no se pudo comprobar nada de lo que publicaba.' }, 'Mesh: solo cambia a descartada'); }
     for (const p of A.plataformas) {
       const r = pl1.find(x => x.slug === p.slug);
       assert.ok(r, `${p.slug}: en public.plataformas`);
       assert.deepEqual(Object.fromEntries(COLS.split(', ').map(c => [c, r[c]])),
         { slug: p.slug, nombre: p.nombre, estado: 'en_radar', etiqueta_descarte: null, motivo_descarte: null, ...Object.fromEntries(Object.entries(p.publica).filter(([k]) => COLS.split(', ').includes(k))) }, `${p.slug}: fila`);
     }
-    assert.equal(pl1.filter(p => p.estado === 'en_radar').length, NP); assert.equal(pl1.filter(p => p.estado === 'descartada').length, 5);
+    assert.equal(pl1.filter(p => p.estado === 'en_radar').length, NP); assert.equal(pl1.filter(p => p.estado === 'descartada').length, 6);
     assert.deepEqual(JSON.parse(f1.regiones).filter(r => !RS.some(x => x.slug === r.slug)), JSON.parse(f0.regiones));
     for (const R of RS) assert.ok(JSON.parse(f1.regiones).some(r => r.slug === R.slug && r.nombre === R.nombre), R.slug);
-    ok(`public.plataformas: las ${pl0.length} de antes, idénticas${PALTAS.length ? `, y las ${PALTAS.length} nuevas exactas` : ''} (${NP} en el radar y 5 descartadas); regiones, igual; public.fuentes, cambios de estado, avisos y emisiones, intactos (la entrega no avisa a nadie); las revisiones anteriores se conservan y la nueva queda aprobada`);
+    ok(`public.plataformas: las ${pl0.length} de antes, idénticas${PALTAS.length ? `, y las ${PALTAS.length} nuevas exactas` : ''} (${NP} en el radar y 6 descartadas: Mesh sale); regiones, igual; public.fuentes, avisos y emisiones, intactos; un cambio de estado, el de Mesh; las revisiones anteriores se conservan y la nueva queda aprobada`);
 
     assert.ok([...v1.p, ...v1.o].every(x => x.revision_id === NUEVA) && v1.p.length === NP && v1.o.length === NO);
     assert.ok([...v1.p, ...v1.o].every(x => x.plataformas_esperadas === NP && x.ofertas_esperadas === NO &&
@@ -315,13 +329,14 @@ const listaDespues = [...new Set([...manifiestoFichas.filter(r => !RET.some(s =>
       assert.deepEqual(o.documentacion, x.documentacion, `${x.slug}: documentación de altas.json`);
     }
     assert.ok(v1.p.every(p => p.vigencia_lote_dias === 20), 'la revisión vale 20 días');
-    for (const p of v0.p) if (!CAMBIADAS.includes(p.slug)) assert.deepEqual(sinLote(v1.p.find(x => x.slug === p.slug)), sinLote(p), `${p.slug}: igual que en la ${DESDE}`);
+    assert.ok(!v1.p.some(x => x.slug === 'mesh'), 'Mesh, fuera del catálogo publicado');
+    for (const p of v0.p) if (!CAMBIADAS.includes(p.slug) && p.slug !== 'mesh') assert.deepEqual(sinLote(v1.p.find(x => x.slug === p.slug)), sinLote(p), `${p.slug}: igual que en la ${DESDE}`);
     for (const { oferta: x } of A.ofertas) {
       const o = v1.o.find(y => y.slug === x.slug);
       assert.deepEqual([o.titulo, o.plataforma_slug, o.coleccion, o.rentabilidad?.mostrada ?? null, o.disponible_es, o.url],
         [x.titulo, x.plataformaSlug, x.coleccion, x.rentabilidad?.mostrada ?? null, x.disponibleEs, x.url], `${x.slug}: como en altas.json`);
     }
-    assert.deepEqual(v1.d, v0.d, 'las 5 descartadas, iguales');
+    assert.deepEqual(v1.d.filter(x => x.nombre !== 'Mesh'), v0.d, 'las 5 descartadas, iguales'); assert.equal(v1.d.length, v0.d.length + 1, 'y Mesh, descartada');
     // Publicada, cada oferta de Spiko (las 7, releídas hoy) dice en su métrica y en su referencia de rentabilidad publicada
     // lo mismo que muestra; las 3 clases de Smart Cash en otra divisa dan España como la clase en euros.
     { const RENT = /^(?:Rentabilidad publicada|Rendimiento neto publicado)\b/;
@@ -378,10 +393,10 @@ const listaDespues = [...new Set([...manifiestoFichas.filter(r => !RET.some(s =>
       try { await sincronizar({ fetchFn, jsPath, csvPath: path.join(temporal, 'rwadar.csv'), hoy: new Date(`${FECHA}T12:00:00Z`),
         versionEsquema: 2, manifiesto: MANIFIESTO_CATALOGO_V2, permitirAmpliacion: true }); } finally { console.log = log; }
       const snap = fichas.leerBloquesCatalogo(fs.readFileSync(jsPath, 'utf8'));
-      assert.equal(snap.plataformas.length, NP); assert.equal(snap.ofertas.length, NO); assert.equal(snap.fuera.length, 5);
+      assert.equal(snap.plataformas.length, NP); assert.equal(snap.ofertas.length, NO); assert.equal(snap.fuera.length, 6);
       assert.ok([...snap.plataformas, ...snap.ofertas].every(x => x.revisionId === NUEVA));
       const csv = fs.readFileSync(path.join(temporal, 'rwadar.csv'), 'utf8').trim().split('\n');
-      assert.equal(csv.length, 1 + NP + 5);
+      assert.equal(csv.length, 1 + NP + 6);
       const faltan = NUEVAS_PAGINAS.filter(r => !manifiestoFichas.includes(r));
       if (faltan.length) assert.throws(() => fichas.construirSalidas({ catalogo: snap }), /manifiesto cerrado/i, 'sin ampliar la lista cerrada no se publica');
       const salidas = fichas.construirSalidas({ catalogo: snap, paginasPermitidas: listaDespues });
@@ -392,7 +407,7 @@ const listaDespues = [...new Set([...manifiestoFichas.filter(r => !RET.some(s =>
         assert.ok(salidas.has(r), `${r}: página`);
         assert.ok(salidas.get('sitemap.xml').includes(`/${r.replace(/\.html$/, '')}<`), `${r}: en el sitemap`);
       }
-      ok(`sincronizador real con estas vistas: ${NP} plataformas, ${NO} ofertas y 5 descartadas (CSV de ${csv.length - 1} filas); ${faltan.length ? `sin añadir las ${faltan.length} páginas nuevas a la lista cerrada las fichas no se generan; ` : ''}con la lista nueva salen ${paginas.length} páginas, las ${NUEVAS_PAGINAS.length} nuevas incluidas y en el sitemap`);
+      ok(`sincronizador real con estas vistas: ${NP} plataformas, ${NO} ofertas y 6 descartadas, Mesh incluida (CSV de ${csv.length - 1} filas); ${faltan.length ? `sin añadir las ${faltan.length} páginas nuevas a la lista cerrada las fichas no se generan; ` : ''}con la lista nueva salen ${paginas.length} páginas, las ${NUEVAS_PAGINAS.length} nuevas incluidas y en el sitemap`);
 
       const worker = (await import('data:text/javascript;base64,' + Buffer.from(construirWorker(path.join(ROOT, 'rwadar-acceso'), { fichas: listaDespues })).toString('base64'))).default;
       for (const r of NUEVAS_PAGINAS) {
