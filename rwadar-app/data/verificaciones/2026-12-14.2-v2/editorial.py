@@ -14,7 +14,7 @@ E_ = {
    'un edificio de viviendas de alquiler de cinco plantas en un barrio residencial de Viena, imagen genérica; no un inmueble del emisor',
    'five-storey residential apartment building with balconies on a quiet tree-lined street in a residential district of Vienna, soft morning daylight'),
  'miller-f1-token': ('terreno', {}, 'Paraguay',
-   ['Compras el token', 'Cobras según los beneficios', 'Cobras al vencimiento'],
+   ['Compras el token', 'Cobras intereses cada año', 'Cobras al vencimiento'],
    'una plantación forestal joven en Paraguay', 1036,
    'una plantación forestal joven en hileras sobre tierra roja en el este de Paraguay, imagen genérica; no la plantación del emisor',
    'young eucalyptus forestry plantation in long straight rows on red soil in rolling countryside of eastern Paraguay, bright daylight, documentary photo'),
