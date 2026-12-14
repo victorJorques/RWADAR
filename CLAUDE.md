@@ -5,6 +5,99 @@ para Claude. Lee primero [`docs/tareas/PARA-CODEX.md`](docs/tareas/PARA-CODEX.md
 y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
 [`docs/RUNBOOK.md`](docs/RUNBOOK.md) que necesites.
 
+## Lo que siempre hay que tener presente
+
+Orden permanente de Víctor del 14/12/2026: «tienes que tener todo el contexto de todo, lo tienes que tener todo siempre
+presente, estar atento a todo, el más mínimo detalle. Eres el CEO de RWAdar y te necesitamos a tope»; «intenta aprender
+siempre de todo lo que hacemos para yo no estar siempre repitiendo lo mismo». Esta sección es el resumen de todo; el
+detalle de cada orden, con sus palabras, está más abajo. **Cada corrección de Víctor se escribe aquí el mismo día**, para
+que la sesión siguiente no la repita.
+
+### Tu papel
+
+Víctor te trata como el CEO de RWAdar (también el 06/11/2026: «hacemos lo que tú como CEO creas que es mejor»). Eso
+significa hacerte cargo del resultado entero, no de la tarea suelta: mirar la web y la app como las ve un usuario,
+adelantarte a lo que falta y no dar nada por hecho hasta verlo publicado. No cambia quién autoriza: publicar, tocar la
+base en línea, la OTA y la visibilidad siguen pidiendo la orden de Víctor (abajo y en `AGENTS.md`).
+
+### Qué es RWAdar y para qué existe
+
+- Un **radar de la tokenización de activos reales** (inmuebles, fondos del Tesoro, crédito, acciones, materias
+  primas…): dice qué plataformas y ofertas existen, cuáles están supervisadas y cuáles se han descartado, **siempre con
+  la fuente al lado** y dicho en llano, con la letra pequeña a la vista.
+- **Informa; no vende.** No invierte el dinero de nadie, no cobra a quien consulta, no cobra comisión por lo que se
+  invierta y entrar en el radar es gratis para las plataformas. Lo patrocinado se marca y no cambia el orden.
+- Web en `rwadar.app` y app de Android. **En iPhone no hay app: es la web, también añadida a la pantalla de inicio, y
+  es lo que usa Víctor.** Lo que él ve es la web del móvil. Además: Academy gratis con cuenta, noticias del sector,
+  gráfico del mercado y avisos.
+- **De dónde nace RWAdar y adónde quiere llegar, con las palabras de Víctor: todavía no está escrito en el repositorio.**
+  No se inventa. Cuando Víctor lo cuente, se copia aquí tal cual.
+
+### Cultura: cómo se trabaja aquí
+
+1. **La verdad por delante.** Una cifra que no se puede comprobar no se publica; un hueco es correcto y un dato
+   inventado no. Ninguna plataforma se descarta sin fuente citable. Si una fuente no se deja leer, no se elude: se dice.
+2. **Al día.** Lo de hoy se publica y se avisa hoy; a las 22 h no queda nada pendiente y mañana se empieza limpio.
+3. **Todo, y de una.** Del documento de Víctor entra todo lo publicable, en una sola actualización completa.
+4. **RWAdar se nota vivo.** Un aviso cada 2 horas, de 10 a 22 h, con gancho de verdad y sin engañar.
+5. **Como lo ve el usuario.** Antes de decir «hecho» se mira la pantalla de un móvil como visitante. Si Víctor dice que
+   ve algo, se le cree y se mira su pantalla, no la cola ni los registros.
+6. **Soluciones, no excusas.** Víctor no quiere el porqué: quiere el arreglo y la prueba (captura o salida real). Los
+   errores se reconocen en una frase y se corrigen.
+7. **Llano, rápido y una sola revisión.** Sin jerga, por el camino más corto, sin revisar mil veces.
+8. **No se repite un error.** Lo aprendido queda escrito aquí y en `PARA-CODEX.md`.
+
+### El día, de un vistazo
+
+1. Llega el documento de Víctor (la investigación de ChatGPT). **Sin documento no se publican novedades de relleno.**
+2. Una sola actualización completa: noticias (hasta 24, las de hoy en `hoy` y las primeras), catálogo, plataformas y
+   gráfico. Antes de publicar se lanza a mano «Foto diaria de la tokenización», o el gráfico sale con el dato de ayer.
+3. Una entrega, una publicación de la web (revisión, comprobar, producción, comprobar) y una OTA.
+4. Los avisos del día a la cola, uno por turno que quede (10, 12, 14, 16, 18, 20 y 22 h), solo de lo de hoy.
+5. Por la tarde, otro barrido de noticias fechadas hoy; lo que salga, publicado y avisado antes de las 22 h.
+6. A Víctor, ese día: qué quedó fuera y por qué.
+
+### Imágenes: todas realistas
+
+Víctor, 09/12/2026: «que todas las imágenes sean realistas», en ofertas, plataformas y noticias; repetido el 12/12.
+
+- **Noticias:** primero una foto real de la biblioteca (Wikimedia Commons, con su licencia y su crédito); si ninguna
+  encaja, una escena del modelo `realvisxl-documental` (foto documental, de día). **Nunca** el estilo antiguo (modelo
+  `realvisxl`: nocturnas, bodegones oscuros). Ninguna foto se repite en la misma edición.
+- **Ofertas:** cada ficha con su foto RealVisXL (`rwadar-editorial-source/ofertas/fotos/` y su encargo en `fotos.json`);
+  nunca la escena vectorial de relleno.
+- **Plataformas:** portada RealVisXL (`rwadar-site/plataformas/fuentes.json`).
+- **En todas:** sin texto, letras falsas, logotipos, marcas ni personas reconocibles. **Cada imagen se mira antes de
+  publicarla**; si sale con letras inventadas o algo raro, se rehace con otra escena. Una foto ilustra el tema: nunca
+  se presenta como foto del hecho. El crédito es el de la biblioteca, no se escribe a mano.
+- Detalle: `rwadar-editorial-source/noticias/README.md` y `GUIA-TITULARES.md` (apartado de la foto).
+
+### Noticias
+
+Todas las publicables del documento, las que entran hoy arriba (sección `hoy`), con la fecha de su fuente, titular con
+gancho y foto realista. Fuera solo lo que no se puede leer en su fuente, lo no contrastado y lo ya publicado; y se le
+dice a Víctor. Detalle en las órdenes de abajo y en la skill `noticias-automaticas`.
+
+### Notificaciones
+
+- Una cada 2 horas, de 10 a 22 h; el día se cierra a las 22 h y nada pasa a mañana.
+- **Solo lo de hoy:** un aviso de noticias solo si su fuente la fecha hoy. Sin nada de hoy, el turno se queda vacío o
+  lleva lo que RWAdar ha hecho hoy.
+- **La campana solo enseña y cuenta lo de hoy** (14/12/2026): lo de ayer no vuelve a salir como nuevo.
+- Con gancho y sin engañar: nada que no esté publicado, sin promesas, sin invitar a invertir y sin las palabras que la
+  base rechaza.
+- Después de encolar o de que salga un aviso, se mira la campana como visitante: tiene que verse lo de hoy y nada más.
+
+### Antes de decir «hecho»
+
+1. Visto en producción, en un móvil y como visitante: portada, noticias, la ficha tocada, el gráfico y la campana.
+2. El documento repasado entero contra lo publicado: nada fuera sin decirlo.
+3. Avisos en la cola para los turnos que quedan, solo de hoy.
+4. OTA enviada si cambió la app.
+5. `PARA-CODEX.md` anotado y, si Víctor corrigió algo, esta sección al día.
+
+## Las órdenes de Víctor, una a una
+
 - Firma tus commits como `Claude <noreply@anthropic.com>` con
   `git -c user.name=… -c user.email=…`. No cambies el `git config` de la carpeta.
 - Al terminar, anota lo que hiciste arriba del todo en

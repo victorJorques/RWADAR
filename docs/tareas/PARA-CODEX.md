@@ -6,6 +6,18 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 14 de diciembre de 2026 (117) · Claude · Todo el contexto, en la primera sección de `CLAUDE.md`
+
+- **Por qué:** Víctor, 14/12: «intenta aprender siempre de todo lo que hacemos para yo no estar siempre repitiendo lo
+  mismo»; «tienes que tener todo el contexto de todo… el más mínimo detalle. Eres el CEO de RWAdar».
+- **Qué se hizo:** sección nueva al principio de `CLAUDE.md`, «Lo que siempre hay que tener presente»: el papel, qué
+  es RWAdar y para qué, la cultura (8 puntos), el día de un vistazo, imágenes realistas, noticias, notificaciones y
+  la lista de antes de decir «hecho». Las órdenes de antes siguen debajo, sin tocar. `AGENTS.md` manda leerla primero.
+- **Falta, y solo lo puede dar Víctor:** de dónde nace RWAdar y su visión, con sus palabras. No está escrito en el
+  repositorio y no se inventa; en cuanto lo cuente, se copia tal cual en esa sección.
+- **Regla:** cada corrección de Víctor se escribe en esa sección el mismo día.
+- **Sigue pendiente de la 116:** «OTA Android» del cambio de la campana.
+
 ## 14 de diciembre de 2026 (116) · Claude · La campana de avisos solo enseña y cuenta los de hoy
 
 - **Por qué:** Víctor abrió la campana a las 18:17 y le salían **4 avisos como nuevos**: el de hoy (Sapporo, 10 h) y

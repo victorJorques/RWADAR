@@ -8,6 +8,9 @@ nunca en Git.
 
 **Antes de empezar, lee en este orden:**
 
+0. La sección «Lo que siempre hay que tener presente» de [`CLAUDE.md`](CLAUDE.md): qué es RWAdar, cómo se trabaja,
+   el día de un vistazo, imágenes, noticias y notificaciones. Vale igual para todas las herramientas (Víctor, 14/12/2026).
+
 1. [`docs/tareas/PARA-CODEX.md`](docs/tareas/PARA-CODEX.md): lo último que
    hizo la otra herramienta y lo que queda pendiente.
 2. [`docs/INTERNO.md`](docs/INTERNO.md): estado del proyecto.
