@@ -5,6 +5,11 @@ para Claude. Lee primero [`docs/tareas/PARA-CODEX.md`](docs/tareas/PARA-CODEX.md
 y [`docs/INTERNO.md`](docs/INTERNO.md), y después solo la sección de
 [`docs/RUNBOOK.md`](docs/RUNBOOK.md) que necesites.
 
+**Todas las normas para actualizar RWAdar, en un solo sitio y cargadas siempre** (Víctor, 14/12/2026: «no me creo que
+abra un nuevo chat y se te olvide siempre todo»):
+
+@docs/NORMAS-ACTUALIZAR.md
+
 ## Lo que siempre hay que tener presente
 
 Orden permanente de Víctor del 14/12/2026: «tienes que tener todo el contexto de todo, lo tienes que tener todo siempre
