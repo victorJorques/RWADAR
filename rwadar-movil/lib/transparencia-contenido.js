@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-12";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-14";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -2180,7 +2180,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "touchstone-d-square-shin-sapporo": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-14",
     "anadidaEl": "2026-12-02",
     "supervisada": {
       "cumple": false,
@@ -2189,7 +2189,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
         "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-14"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2198,7 +2198,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
         "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-14"
     },
     "minimoCorto": "1.000.000 JPY",
     "salidaCorta": "Al venderse el inmueble",

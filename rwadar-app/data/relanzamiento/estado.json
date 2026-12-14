@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-12",
+  "actualizadoEl": "2026-12-14",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Entrega 2026-12-12.4 y migración 51: textos de la plataforma Etherfuse, aplicados y sincronizados (revisión 85351b8d, 147 plataformas y 73 ofertas)",
+  "nota": "Catálogo 2026-12-14 (revisión 077bd9f4): Touchstone D-Square Shin Sapporo pasa a principales; web, app y fichas sincronizadas",
   "revisionAprobada": {
-    "commit": "b6ad8f0b48f3a50e6949da898c2ebd56d2d82dd2",
-    "contenidoSha256": "sha256:264b031e4c6c5b7481e69854d6d46a09088bceb18998724f5b98fe747e569cf0",
+    "commit": "8ca1db2822dffae13d4c1a18d99dcd7824d07766",
+    "contenidoSha256": "sha256:49735221bb298643a07e3bf2a5fc7ca4ac26c30514eb1536ad30f6444e53de86",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

@@ -1,9 +1,9 @@
 {
   "versionEsquema": 1,
   "nota": "Datos editoriales de RWAdar para la tarjeta y la ficha: puntos fuertes comprobados, textos cortos y dos de las cinco comprobaciones de transparencia (las otras tres se calculan con el catálogo). No es una recomendación de inversión. Se revisa en cada ciclo del catálogo: una oferta cuya verificadaEl no coincida con la del catálogo no enseña nada de esto.",
-  "revisadoEl": "2026-12-12",
-  "lote": "2026-12-12.4",
-  "revisionCatalogo": "85351b8d-7e8c-dd27-7695-6839ebdd29e0",
+  "revisadoEl": "2026-12-14",
+  "lote": "2026-12-14",
+  "revisionCatalogo": "077bd9f4-7fe5-3105-83d4-5cbf67305610",
   "revision": {
     "evaluacion": "workflow «criterios-documentacion» (2 evaluadores y 1 escéptico por oferta con algún sí, 03/11/2026)",
     "decision": "Claude como CEO, con Víctor (03/11/2026)"
@@ -1492,7 +1492,7 @@
       ]
     },
     "touchstone-d-square-shin-sapporo": {
-      "verificadaEl": "2026-12-02",
+      "verificadaEl": "2026-12-14",
       "anadidaEl": "2026-12-02",
       "supervisada": {
         "cumple": false,
@@ -1501,7 +1501,7 @@
           "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
           "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-14"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1510,7 +1510,7 @@
           "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
           "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-14"
       },
       "minimoCorto": "1.000.000 JPY",
       "salidaCorta": "Al venderse el inmueble",

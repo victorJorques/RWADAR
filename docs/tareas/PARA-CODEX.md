@@ -6,6 +6,51 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 14 de diciembre de 2026 (115) · Claude · Entrega 2026-12-14: Touchstone D-Square Shin Sapporo abre solicitudes y pasa a principales
+
+- **Por qué:** lo pidió la tarea programada del 14/12 (`trig_01VQ1CKUBXPj9jC7A5iBiLaK`, con permiso de Víctor del 02/12).
+  Hoy empieza el plazo de solicitud de la oferta, del 14/12 al 23/12/2026, según su registro EDINET S100ZIWF.
+- **Qué se hizo:** entrega `2026-12-14` (revisión `077bd9f4-7fe5-3105-83d4-5cbf67305610`, sobre la `85351b8d`).
+  - Solo cambia Touchstone. Pasa de `en_camino`/`no_verificable` a `principales`/`actual`.
+  - Textos al día: «según su registro oficial, se solicitan hasta el 23/12/2026»; la web de Tokai Tokyo no la anuncia
+    y se pide en sus oficinas.
+  - Vigencia hasta su cierre, el 23/12 (`CIERRES`).
+  - Sigue sin rentabilidad y no disponible desde España.
+  - Totales: 147 plataformas y 73 ofertas (44/25/4); radar igual (327 fuentes).
+  - Carpeta `rwadar-app/data/verificaciones/2026-12-14-v2/`; el antes y el ahora están en su `INFORME.md`.
+- **Pruebas (14/12, `leer.mjs`, sin agente falso):**
+  - EDINET S100ZIWF y la rectificación S100ZK5Y: 200; sus copias recortadas son idénticas a las del 02/12
+    (`recortar-copias.py`).
+  - touchstone-cm.com: 200, sin cancelación.
+  - Tokai Tokyo /sto/: 200, no la lista («不動産STは当社店舗にてご購入いただけます»).
+- **No leído, sin eludir:**
+  - El buscador de EDINET (`WEEK0010.aspx`): 403, así que no se pueden listar rectificaciones nuevas.
+  - touchstone-cm.com/news/: 403.
+  - 16tt.co.jp: falla el túnel.
+- **Lo demás que pedía la tarea:**
+  - Nomura Landport sigue «販売中» hasta el 18/12, sin cambios. Su página ya no tiene el botón de solicitud por
+    internet («購入をご希望の際は、担当の支店へご連絡ください»), pero la ficha no dice que se pida por internet.
+  - CONDA devolo ya salió en la `2026-12-09.3`.
+  - No había ningún ciclo preparado por la mañana que integrar.
+- **Aplicado:**
+  - PR #422 unido con la CI en verde.
+  - «Aplicar catálogo» `fecha=2026-12-14` correcto; un visitante lee `077bd9f4`, 147/73 (44/25/4).
+  - Sincronizado (sincronizar, despues-de-aplicar, semilla, transparencia y altas).
+  - +6 frases de las fichas en inglés (3.625; 222 de 222 páginas) y sello.
+  - La lectura después de aplicar se guarda en `lectura-despues-de-aplicar/`: la necesita
+    `rwadar-movil/tests/ofertas-presentacion.test.cjs`.
+  - La portada prepintada (`rwadar-site/index.html`) la rehace `npm test` y va en el commit de la sincronización.
+  - «Foto diaria de la tokenización» lanzada a mano antes de publicar.
+- **Para el próximo ciclo:**
+  - `comprobar-entrega.mjs` debe llevar `'2026-12-14'` en `LOTES` (y seguir con `'2026-12-12.4':
+    ['db/51_textos_radar.sql']` en `MIGRACIONES_TRAS_LOTE`).
+  - `despues-de-aplicar.mjs` de esta carpeta es el de la `12.3` (el que trata la transparencia de las ACT).
+- **Pendiente (urgente):**
+  - **El 16/12 vencen 17 fichas principales y Cartagena 16; el 17/12, ALTERNA, Franklin Euro, IROXX y las 3 de
+    TOHKN.** Hay que releerlas antes.
+  - El vigía de hoy ya ve dos cambios. mTBILL: 3,72 % al 11/12, antes 3,42 %; oráculo 1,0813. Boss Info: última
+    operación a 7,00 ZCHF el 13/12; venta más barata a 8,30 ZCHF.
+
 ## 12 de diciembre de 2026 (114) · Claude · Entrega 2026-12-12.4 y migración 51: los textos de la plataforma Etherfuse
 
 - **Por qué:** quedaba de la entrada 113. La tarjeta de Etherfuse en «Plataformas» decía «no a particulares» y «la web no
