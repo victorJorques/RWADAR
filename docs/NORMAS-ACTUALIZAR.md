@@ -1,0 +1,137 @@
+# Cómo se actualiza RWAdar: todas las normas
+
+Se carga solo en cada chat nuevo, porque `CLAUDE.md` lo importa. Víctor (14/12/2026): «no me creo que abra un nuevo chat y
+se te olvide siempre todo». **Cada norma nueva o corrección de Víctor se añade aquí el mismo día, en una línea.**
+Las palabras exactas de cada orden están en `CLAUDE.md`.
+
+## 1. Cuando Víctor pasa el documento y dice «actualiza»
+
+- **Su orden es el permiso de ese ciclo:** aplicar el catálogo, publicar la web, enviar la OTA y avisar.
+- **Se actualiza TODO lo del documento, de una vez:** noticias, ofertas (nuevas, cambiadas, caducadas o cerradas),
+  plataformas, gráfico y radar.
+  - Nada se deja para otro día ni «para el siguiente ciclo».
+  - «Solo actualiza la información» también significa todo.
+- **Una sola tanda:** una entrega del catálogo, una publicación de la web (revisión → comprobar → producción →
+  comprobar) y una OTA. Después, solo los avisos cada 2 horas. Por la tarde solo se añaden las noticias fechadas hoy.
+- **Solo queda fuera** lo que no se puede leer en su fuente (403, CAPTCHA, bloqueo por país), lo que el documento marca
+  sin contrastar y lo ya publicado. Ese mismo día se le dice a Víctor qué quedó fuera y por qué.
+- **Sin agentes** (11/12: «usa solo tu uso, no uses más agentes»), salvo que él diga lo contrario. Lo más simple y
+  rápido, gastando poco uso.
+- **Una sola revisión** del trabajo. Las pruebas (`npm test`, la CI) y el sello sí se mantienen.
+
+## 2. Fuentes y datos
+
+- Cada dato, con su fuente leída hoy como visitante: `leer.mjs`, con URL, hora UTC, código HTTP y SHA-256.
+- **Nunca** se falsea el agente (`-A`, `User-Agent`, `userAgent`): lo bloquea un control del proyecto.
+- No se eluden 403, CAPTCHA, VPN, cuentas ni API internas.
+- Un dato que no se puede comprobar no se publica: un hueco vale, un dato inventado no.
+- Ninguna plataforma se descarta sin una fuente citable. Las licencias son las que declara cada plataforma.
+- En las copias de las fuentes no van nombres de personas.
+- Nada secreto en Git: gitleaks antes del PR.
+
+## 3. Ofertas
+
+- Cada ficha vale **15 días** desde que se comprueba. **Si su web da una fecha de cierre, vale hasta ese día**; si ya
+  cerró, se retira.
+- **Antes de que venzan, se releen.** Si no, la base retira la tarjeta.
+- **Cartagena 16 y Hausera, las primeras** en Inicio, Ofertas y Plataformas: no se tocan sin orden de Víctor.
+  - La destacada vale hasta el 23/12.
+  - Hausera pidió enseñar Cartagena 16 solo hasta el 16/12. Retirarla el 17/12 necesita la confirmación de Víctor.
+- **Rentabilidad:** solo si la fuente la da. Reventa y «en camino» no llevan rentabilidad ni precio principal.
+- **España y países:** nunca se da un país por disponible solo porque no esté excluido; lo que no consta queda «sin
+  confirmar».
+- **Descripción de una oferta nueva:** acaba en `Qué se adquiere: <característica>`.
+- **Mínimo de una tarjeta:** «Desde X € la participación en reventa (DD/MM)». Nunca «por token».
+- **`salidaCorta` sin «%».**
+- **Una oferta nueva lleva** su foto RealVisXL, su ficha, sus países, su transparencia y su inglés. Si no da tiempo
+  con calidad, no entra hoy.
+- **Al retirar una oferta:**
+  - Antes de aplicar, se quitan su entrada en `fichas.json` y en `fotos.json`, y su foto fuente.
+  - Después de aplicar, sus ilustraciones y sus páginas (`generar.mjs`, `despues-de-aplicar.mjs` y `git rm`).
+
+## 4. Plataformas y radar
+
+- Cada plataforma nueva lleva su portada RealVisXL y su fecha de alta (`altas.mjs`). Las más nuevas van primero.
+- Si cambia un texto del radar, se comprueban todas sus fuentes ese día.
+- Los textos del radar sin inglés se traducen en `textos-en.json`.
+
+## 5. Noticias
+
+- Todas las publicables del documento, hasta 24.
+- **Las que entran hoy van en la sección `hoy` y las primeras**, aunque su fuente las feche antes. Las de otros días
+  bajan a `importante`. Se enseña la fecha de la fuente.
+- Por la tarde, otro barrido: lo fechado hoy por su fuente se publica antes de las 22 h.
+- Titular con gancho, sin engañar.
+- **Fotos realistas:**
+  - primero, una foto real de Wikimedia, con su crédito;
+  - si no, una escena `realvisxl-documental`;
+  - **nunca** el estilo antiguo `realvisxl` (bodegones oscuros);
+  - ninguna se repite en la misma edición, y cada imagen se mira antes de publicarla.
+
+## 6. Gráfico
+
+- **Antes de «Publicar web», se lanza a mano «Foto diaria de la tokenización».** Si no, el gráfico sale con el dato de
+  ayer.
+- Tras publicar, se mira que el punto de hoy tenga sentido. El 14/12, CoinGecko dio una lectura incompleta que pintaba
+  una caída falsa; `foto-diaria.mjs` ya la rechaza.
+
+## 7. Publicar el catálogo (orden fijo)
+
+1. Cerrojo de las noticias: crear la rama `claude/cerrojo-ciclo-<fecha>`.
+2. Entrega en `rwadar-app/data/verificaciones/<fecha>-v2/`: `preparar-entrega.mjs` y `comprobar-entrega.mjs` (PGlite).
+   - `comprobar-entrega.mjs` lleva en `LOTES` la entrega anterior y en `MIGRACIONES_TRAS_LOTE` sus migraciones.
+3. `npm test`, PR, CI verde, unir.
+4. Vigía y lectura como visitante; después, «Aplicar catálogo» con la fecha.
+5. Lectura como visitante otra vez: revisión nueva y recuentos. **Se guarda en `<ciclo>/lectura-despues-de-aplicar/`**,
+   porque una prueba la necesita.
+6. Rama nueva desde `main`. Se ejecutan, en orden:
+   1. `sincronizar.js`
+   2. `despues-de-aplicar.mjs`
+   3. `volcar-seed.js`
+   4. `transparencia.mjs`
+   5. `altas.mjs`
+   6. `textos-en.cjs --comprobar`
+   7. `rwadar-fichas-en.js --faltan`: se traducen las frases que falten en `rwadar-fichas-en.json` y se borra el
+      archivo de faltan.
+   8. `rwadar-fichas.js`
+   9. `npm test`
+7. **`rwadar-site/index.html` (la portada prepintada) la rehace `npm test`: se confirma, no se revierte.** Si no,
+   «Publicar web» falla.
+8. Commit y después el sello: `sellar.cjs "nota que explique el alcance"`, con `estado.json` en un commit aparte.
+   Luego PR, CI y unir.
+9. «Publicar web»:
+   1. `preview`, comprobado en vivo a 390 y 1366 px;
+   2. `produccion`, comprobado igual en `rwadar.app`.
+10. «OTA Android» si cambió `rwadar-movil/` o `transparencia.json`. La base es la 1.4.3, commit `c93c627…`; antes se
+    pasa `comprobar-ota-compatible.cjs`.
+11. «Limpiar ramas» con `BORRAR` e `incluir_cerrojos=si`. Después se comprueba que no queda ningún cerrojo.
+
+## 8. Avisos
+
+- Uno por turno: **10, 12, 14, 16, 18, 20 y 22 h** de España. El día se cierra a las 22 h y nada pasa a mañana.
+- Se encolan con `node rwadar-app/encolar-avisos.mjs avisos.json`; antes se hace el ensayo con `--ensayo`.
+- **Solo lo de hoy:** un aviso de noticias solo si su fuente la fecha hoy. Si no hay nada de hoy, el turno lleva lo
+  que RWAdar hizo hoy o se queda vacío.
+- **La campana solo enseña y cuenta lo de hoy.**
+- **Gancho de verdad:** lo que el lector se pierde es enterarse.
+  - Nada que no esté publicado, sin promesas y sin invitar a invertir.
+  - Sin dar a entender que se puede comprar lo que no se ha comprobado.
+  - Vetadas: «oportunidad», «rentabilidad», «garantiz…», «%», «rendimiento», «sin riesgo», «exclusiv…», «últimas
+    plazas», «no te lo pierdas», «gana…», «regalo», «bono» (en singular), «descuento» y «autorizad…».
+  - El enlace va a `https://rwadar.pages.dev/…`.
+
+## 9. Antes de decir «hecho»
+
+1. Visto en producción, en un móvil y como visitante: portada, noticias, fichas tocadas, gráfico y campana.
+2. El documento repasado entero contra lo publicado: nada fuera sin decirlo.
+3. Avisos en la cola para los turnos de hoy.
+4. OTA enviada si cambió la app.
+5. Entrada arriba del todo en `docs/tareas/PARA-CODEX.md` y, si Víctor corrigió algo, una línea nueva aquí.
+6. **A Víctor, en llano y corto:** qué se publicó, qué quedó fuera y por qué, y qué vence pronto. Sin excusas: el
+   arreglo y la prueba.
+
+## 10. Git
+
+- Commits firmados con `git -c user.name="Claude" -c user.email="noreply@anthropic.com"`.
+- Nunca se reescribe la historia.
+- No se cambia el `git config` de la carpeta.

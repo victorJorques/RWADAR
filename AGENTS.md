@@ -8,7 +8,8 @@ nunca en Git.
 
 **Antes de empezar, lee en este orden:**
 
-0. La sección «Lo que siempre hay que tener presente» de [`CLAUDE.md`](CLAUDE.md): qué es RWAdar, cómo se trabaja,
+0. [`docs/NORMAS-ACTUALIZAR.md`](docs/NORMAS-ACTUALIZAR.md): todas las normas para actualizar RWAdar, en una
+   lista (Víctor, 14/12/2026). Y la sección «Lo que siempre hay que tener presente» de [`CLAUDE.md`](CLAUDE.md): qué es RWAdar, cómo se trabaja,
    el día de un vistazo, imágenes, noticias y notificaciones. Vale igual para todas las herramientas (Víctor, 14/12/2026).
 
 1. [`docs/tareas/PARA-CODEX.md`](docs/tareas/PARA-CODEX.md): lo último que
