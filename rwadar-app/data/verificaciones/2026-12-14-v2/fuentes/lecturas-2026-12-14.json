@@ -1,0 +1,76 @@
+{
+ "juroku-tt": {
+  "url": "https://www.16tt.co.jp/",
+  "horaUtc": "2026-12-14T07:41:30Z",
+  "http": 0,
+  "archivo": "fuentes/juroku-tt.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.16tt.co.jp/"
+ },
+ "nomura-st12": {
+  "url": "https://www.nomura.co.jp/sto/st12/",
+  "horaUtc": "2026-12-14T07:43:06Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-st12.txt",
+  "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tokai-top": {
+  "url": "https://www.tokaitokyo.co.jp/",
+  "horaUtc": "2026-12-14T07:42:36Z",
+  "http": 200,
+  "archivo": "fuentes/tokai-top.txt",
+  "sha256": "12c1c65339b16cf47546bbf0de61ffc0ea3e4ec823543cf35c3de00797d16529",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tokaifh-news": {
+  "url": "https://www.tokaitokyo-fh.jp/news/",
+  "horaUtc": "2026-12-14T07:42:48Z",
+  "http": 200,
+  "archivo": "fuentes/tokaifh-news.txt",
+  "sha256": "9d974cd65acdbac39bb46d1e72cda7e6f3b53d08367808560520653ee8a1b431",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "touchstone-cm": {
+  "url": "https://www.touchstone-cm.com/",
+  "horaUtc": "2026-12-14T07:41:26Z",
+  "http": 200,
+  "archivo": "fuentes/touchstone-cm.txt",
+  "sha256": "e478b8dbb01e772e40d84d3da401f60e6c0041c2b2ba5f1dccf1a86ccb2779d2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "touchstone-cm-news": {
+  "url": "https://www.touchstone-cm.com/news/",
+  "horaUtc": "2026-12-14T07:41:30Z",
+  "http": 403,
+  "archivo": "fuentes/touchstone-cm-news.txt",
+  "sha256": "ed5ac869110df731f5253caa18e6f764cdd678978cd1a62e14922dfe0808ecc6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "touchstone-edinet": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "horaUtc": "2026-12-14T07:40:37Z",
+  "http": 200,
+  "archivo": "fuentes/touchstone-edinet.txt",
+  "sha256": "8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55",
+  "nota": "PDF público, texto con pdftotext; copia sin nombres de personas (recortar-copias.py): por lo demás, igual línea a línea a la del 02/12",
+  "sha256Lectura": "a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05"
+ },
+ "touchstone-rect": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZK5Y.pdf",
+  "horaUtc": "2026-12-14T07:40:38Z",
+  "http": 200,
+  "archivo": "fuentes/touchstone-rect.txt",
+  "sha256": "20f25fbbc33185618b34abec863a85486be17b1a7eb39cc0f7f3172fa452485c",
+  "nota": "PDF público, texto con pdftotext; copia sin nombres de personas (recortar-copias.py): por lo demás, igual línea a línea a la del 02/12",
+  "sha256Lectura": "729aaf0cc04c904d35fb705492c424c5e7981fe746d4f17b0c4f74bcb57f22cf"
+ },
+ "touchstone-sto": {
+  "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+  "horaUtc": "2026-12-14T07:40:34Z",
+  "http": 200,
+  "archivo": "fuentes/touchstone-sto.txt",
+  "sha256": "b591f102e9514f65087217289ffcb358bdade94ab6ce53d6fafad486362d28ed",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

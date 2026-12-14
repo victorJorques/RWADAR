@@ -1,0 +1,289 @@
+{
+  "fecha": "2026-12-14",
+  "regiones": [],
+  "plataformas": [],
+  "ofertas": [],
+  "actualizaciones": [
+    {
+      "slug": "touchstone-d-square-shin-sapporo",
+      "oferta": {
+        "slug": "touchstone-d-square-shin-sapporo",
+        "tipo": "rendimiento",
+        "titulo": "Touchstone D-Square Shin Sapporo: clínicas, tiendas y oficinas en Sapporo, solicitudes hasta el 23 de diciembre",
+        "plataformaSlug": "tokai-tokyo-securities",
+        "plataformaNombre": "Tokai Tokyo Securities",
+        "categoria": "Inmobiliario",
+        "pais": "JP",
+        "resumen": "Valores tokenizados sobre D-Square Shin Sapporo, un edificio de 2022 con clínicas, farmacias, tiendas y oficinas a unos 5 minutos a pie de las estaciones de Shin-Sapporo. Según su registro oficial, se solicitan hasta el 23/12/2026 en Tokai Tokyo Securities y Juroku TT Securities, desde 1.000.000 de yenes, para unos 5 años y 2 meses.",
+        "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+        "cta": "Ver fuente",
+        "imagenAlt": "Touchstone D-Square Shin Sapporo: clínicas, tiendas y oficinas en Sapporo, solicitudes hasta el 23 de diciembre",
+        "verificadaEl": "2026-12-14",
+        "vigenciaDias": 9,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": null,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "JPY",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Solicitudes",
+            "valor": "Del 14/12 al 23/12/2026, según su registro oficial; pago el 24/12 y anotación el 25/12"
+          },
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1.000.000 JPY (10 unidades de 100.000 JPY)"
+          },
+          {
+            "etiqueta": "Unidades",
+            "valor": "31.010 de 100.000 JPY"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "Unos 5 años y 2 meses (hasta febrero de 2032); puede venderse antes o alargarse hasta el 28/02/2034"
+          },
+          {
+            "etiqueta": "Inmueble",
+            "valor": "Tasado en 7.060 millones de yenes (31/08/2026); 9.768 m² construidos en 2022"
+          },
+          {
+            "etiqueta": "Deuda",
+            "valor": "Préstamo de 4.000 millones de yenes del Hokuyo Bank, más otro de 351 millones para el impuesto sobre el consumo"
+          },
+          {
+            "etiqueta": "Fiduciario",
+            "valor": "SMBC Trust Bank"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-14"
+          },
+          {
+            "texto": "Según su registro oficial, las solicitudes van del 14/12 al 23/12/2026. La web de Tokai Tokyo no la anuncia: se pide en sus oficinas.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-14"
+          },
+          {
+            "texto": "Se pide en las oficinas de Tokai Tokyo Securities o Juroku TT Securities en Japón, con cuenta en ellas; el folleto está en japonés.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-14"
+          },
+          {
+            "texto": "Al principio no se puede vender: la reventa empieza después de las primeras cuentas, que cierran el 31/08/2027, y solo con esos intermediarios.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-14"
+          },
+          {
+            "texto": "El registro no da un reparto previsto; los repartos son semestrales, no están garantizados y pueden incluir devolución de capital.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-14"
+          },
+          {
+            "texto": "La oferta puede cancelarse si el Ayuntamiento de Sapporo no autoriza la venta del inmueble al fideicomiso.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-14"
+          },
+          {
+            "texto": "Producto japonés. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-14"
+          }
+        ],
+        "fuentesActuales": [
+          "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+          "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZK5Y.pdf",
+          "https://www.tokaitokyo.co.jp/sto/index.html"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-14",
+        "descripcion": "Touchstone Digital Securities sobre D-Square Shin Sapporo (Sapporo, Hokkaido), un edificio de 2022 de seis plantas y 9.768 m² con clínicas, farmacias, tiendas, oficinas y una central de energía, a unos 5 minutos a pie de las estaciones de Shin-Sapporo (tren JR y metro); estaba tasado en 7.060 millones de yenes el 31/08/2026. Son derechos de beneficiario de un fideicomiso (fiduciario: SMBC Trust Bank; gestora: Touchstone Capital Management) registrados en la red ibet for Fin de BOOSTRY. Tokai Tokyo Securities suscribe las 31.010 unidades y las vende a 100.000 yenes cada una, con una parte por medio de Juroku TT Securities: solicitudes del 14/12 al 23/12/2026, desde 10 unidades, pago el 24/12 y anotación el 25/12. Plazo de unos 5 años y 2 meses, hasta febrero de 2032, con venta anticipada o prórroga hasta el 28/02/2034 posibles; la reventa empieza tras las primeras cuentas, que cierran el 31/08/2027. Tiene un préstamo de 4.000 millones de yenes.",
+        "fuentes": [
+          "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+          "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZK5Y.pdf",
+          "https://www.tokaitokyo.co.jp/sto/index.html"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Tokai Tokyo Securities (suscribe toda la emisión y la coloca; Juroku TT Securities vende una parte por su encargo)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Fideicomiso con SMBC Trust Bank como fiduciario y 合同会社shinsapporo001 como fideicomitente"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Touchstone Capital Management"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Derechos de beneficiario de un fideicomiso inmobiliario, en forma de security token (red ibet for Fin)"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "JPY"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1.000.000 JPY (10 unidades de 100.000 JPY, en múltiplos de 10)",
+            "fechaDato": "2026-11-20",
+            "fechaConsulta": "2026-12-14",
+            "fuente": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+            "alcance": "Registro oficial en EDINET: 発行価格 100,000円 y 申込単位 10口以上10口単位."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "No disponible desde España: oferta pública solo en Japón, en las oficinas de Tokai Tokyo Securities y Juroku TT Securities",
+            "fechaDato": "2026-11-20",
+            "fechaConsulta": "2026-12-14",
+            "fuente": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+            "alcance": "Registro oficial en EDINET: 本邦以外の地域での発行 (fuera de Japón), «該当事項はありません»; lugar de solicitud (申込取扱場所)."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al venderse el inmueble (unos 5 años y 2 meses); antes, reventa solo desde después de las cuentas de agosto de 2027 y con el intermediario",
+            "fechaDato": "2026-11-20",
+            "fechaConsulta": "2026-12-14",
+            "fuente": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+            "alcance": "Registro oficial en EDINET: plazo, venta anticipada o prórroga y fecha desde la que se puede vender (取引開始日)."
+          },
+          {
+            "etiqueta": "Estado de la oferta · 14/12/2026",
+            "valor": "En plazo de solicitud hasta el 23/12/2026, según su registro oficial",
+            "fechaDato": "2026-11-20",
+            "fechaConsulta": "2026-12-14",
+            "fuente": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+            "alcance": "Registro oficial en EDINET (申込期間), igual que el 02/12; la web de la gestora no anuncia ninguna cancelación."
+          },
+          {
+            "etiqueta": "Rectificación del registro",
+            "valor": "Solo actualiza los datos del fiduciario (SMBC Trust Bank); no cambia las condiciones de la oferta",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-14",
+            "fuente": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZK5Y.pdf",
+            "alcance": "Rectificación (訂正届出書) en EDINET, con su motivo."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [
+            "*"
+          ],
+          "conRequisitos": [
+            {
+              "paises": [
+                "JP"
+              ],
+              "requisito": "Tener cuenta en Tokai Tokyo Securities o Juroku TT Securities y pedirla en sus oficinas",
+              "requisitoEn": "Hold an account with Tokai Tokyo Securities or Juroku TT Securities and apply at their offices"
+            }
+          ],
+          "fuentes": [
+            {
+              "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+              "titulo": "EDINET · registro de la oferta · emisión fuera de Japón",
+              "literal": "（４）本邦以外の地域での発行 該当事項はありません。",
+              "consultadaEl": "2026-12-14"
+            },
+            {
+              "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+              "titulo": "EDINET · registro de la oferta · lugar de solicitud",
+              "literal": "引受人及び十六ＴＴ証券株式会社の本店並びに全国各支店 及び営業所で申込みの取扱いを行います。",
+              "consultadaEl": "2026-12-14"
+            },
+            {
+              "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+              "titulo": "Tokai Tokyo Securities · valores inmobiliarios tokenizados",
+              "literal": "不動産STは当社店舗にてご購入いただけます。",
+              "consultadaEl": "2026-12-14"
+            }
+          ],
+          "nota": "Oferta pública japonesa con registro oficial en Japón y sin emisión fuera de Japón; se pide en las oficinas de Tokai Tokyo Securities y Juroku TT Securities, con cuenta en ellas, todo en japonés. Desde España y el resto de países, no se puede.",
+          "notaEn": "Japanese public offering registered in Japan, with no issuance outside Japan; applications go through the offices of Tokai Tokyo Securities and Juroku TT Securities, with an account there, all in Japanese. It is not available from Spain or any other country.",
+          "verificadaEl": "2026-12-14"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-14",
+        "anadidaEl": "2026-12-02",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "La coloca una casa de valores japonesa con registro oficial en Japón; no la supervisa un supervisor de la UE ni está inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
+            "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
+          },
+          "consultadaEl": "2026-12-14"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "El registro oficial está en japonés; no hay folleto ni KID europeos.",
+          "fuente": {
+            "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
+            "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
+          },
+          "consultadaEl": "2026-12-14"
+        },
+        "minimoCorto": "1.000.000 JPY",
+        "salidaCorta": "Al venderse el inmueble",
+        "puntos": [
+          {
+            "texto": "Folleto registrado en Japón (EDINET)",
+            "fuente": {
+              "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
+              "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
+            }
+          }
+        ]
+      },
+      "nota": "Hoy empieza el plazo de solicitud de su registro oficial (14/12 al 23/12/2026): pasa de «en camino» a principales; vale hasta su cierre."
+    }
+  ],
+  "retiradas": [],
+  "cambiosRadar": {},
+  "cierres": {
+    "touchstone-d-square-shin-sapporo": {
+      "fecha": "2026-12-23",
+      "prueba": {
+        "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+        "hora": "2026-12-14T07:40:37Z",
+        "literal": "2026年12月14日（月）から2026年12月23日（水）",
+        "copia": {
+          "archivo": "fuentes/touchstone-edinet.txt",
+          "sha256": "8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55",
+          "contiene": [
+            "（１）申込期間"
+          ],
+          "sha256Lectura": "a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05"
+        }
+      }
+    }
+  },
+  "descartes": {
+    "nomura-landport-tokai-obu-yokohama-sugita": "Sigue a la venta (販売中商品) con el plazo 07/12–18/12/2026 (web leída hoy): no se toca; su ficha ya vale hasta el 18/12.",
+    "conda-devolo-bono-2026": "Ya salió del catálogo en la entrega 2026-12-09.3 (cerró hacia el 10/12): nada que hacer."
+  },
+  "grupos": [
+    "touchstone"
+  ],
+  "altasRevisadas": false
+}

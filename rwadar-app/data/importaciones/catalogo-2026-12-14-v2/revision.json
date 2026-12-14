@@ -1,0 +1,37 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "077bd9f4-7fe5-3105-83d4-5cbf67305610",
+  "hash": "077bd9f47fe5310583d45cbf67305610d204c5b6e7de0aa835ad98d06701d619",
+  "revisionAnterior": "85351b8d-7e8c-dd27-7695-6839ebdd29e0",
+  "hashRevisionAnterior": "85351b8d7e8cdd2776956839ebdd29e0563e0c290335d584c65ed02788d4353b",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-14-v2/lectura-publica/",
+  "etiqueta": "2026-12-14",
+  "fechaRadar": "2026-12-14",
+  "revisionDocumental": "2026-12-14",
+  "plataformas": 147,
+  "ofertas": 73,
+  "colecciones": {
+    "principales": 44,
+    "secundario": 25,
+    "en_camino": 4
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-16",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [
+    "touchstone-d-square-shin-sapporo"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cierres": {
+    "touchstone-d-square-shin-sapporo": "2026-12-23"
+  },
+  "radarComprobadoEntero": false,
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}
