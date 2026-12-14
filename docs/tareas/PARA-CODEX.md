@@ -41,6 +41,21 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
     `rwadar-movil/tests/ofertas-presentacion.test.cjs`.
   - La portada prepintada (`rwadar-site/index.html`) la rehace `npm test` y va en el commit de la sincronización.
   - «Foto diaria de la tokenización» lanzada a mano antes de publicar.
+- **Publicado:**
+  - PR #423 (sincronización y sello) unido con la CI en verde.
+  - «Publicar web» en vista previa (49244620961) y en producción (49245260438), comprobadas como visitante con
+    Playwright a 390 y 1366 px:
+    - `rwadar.app` lleva la revisión `077bd9f4`, 73 ofertas y 147 plataformas, con Cartagena 16 la primera.
+    - La ficha de Touchstone dice «solicitudes hasta el 23 de diciembre» y «Desde España y el resto de países, no se
+      puede»; también en `/en/`.
+    - El gráfico lleva la foto del 14/12.
+  - «OTA Android» 49244624056 (`comprobar-ota-compatible` correcto, 1.4.3(25); OTA `01a273ad`).
+  - «Avisar novedad» 49245607869, encolado para las 10 h: «Hoy abre en Japón un edificio de Sapporo en token. ¿Y desde
+    España?».
+  - Cerrojo `claude/cerrojo-ciclo-2026-12-14` borrado con «Limpiar ramas» (49245706668).
+- **Visto al comprobar (sin cambiar):**
+  - Como Nomura, la ficha sin JavaScript dice «Sin comprobar si se puede contratar desde España» en «Lo esencial»,
+    porque `disponibleEs` es nulo. La disponibilidad por país dice que no se puede.
 - **Para el próximo ciclo:**
   - `comprobar-entrega.mjs` debe llevar `'2026-12-14'` en `LOTES` (y seguir con `'2026-12-12.4':
     ['db/51_textos_radar.sql']` en `MIGRACIONES_TRAS_LOTE`).
