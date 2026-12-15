@@ -2139,6 +2139,276 @@
      "sha256": "9ac1f1c8f28024f5be0f3eda6bf8f63504aaec31e08d214dee0996dc62a91470"
     }
    }
+  },
+  "paris-barrio-negocios-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "torres de oficinas de cristal a los lados de una explanada peatonal con hileras de árboles jóvenes, una mañana despejada",
+   "prompt": "glass office towers of a Paris business district beside a wide empty pedestrian esplanade with young trees, clear morning",
+   "semilla": 37,
+   "encuadre": "50% 50%",
+   "retoque": {
+    "motivo": "desenfocar unos trazos blancos del cristal de la torre de la izquierda, que podrían leerse como letras falsas",
+    "difuminar": [
+     {
+      "puntos": [
+       [
+        380,
+        138
+       ],
+       [
+        431,
+        138
+       ],
+       [
+        431,
+        205
+       ],
+       [
+        380,
+        205
+       ]
+      ],
+      "radio": 5
+     }
+    ]
+   },
+   "temas": [
+    "bonos-deuda",
+    "emisiones-infraestructura",
+    "internacional"
+   ],
+   "bytes": 135116,
+   "sha256": "be3cee110600c965dc9974bc790b98c9d8c7943aa0845daf296bd8fc97ae0044",
+   "variantes": {
+    "480": {
+     "bytes": 23162,
+     "sha256": "2acad5734e74ba8a586eb239e015a9db04d7374c9d0e48f6c0a09066b51e62d0"
+    },
+    "960": {
+     "bytes": 65250,
+     "sha256": "272c4769d5d02c3694dc96d31b788a5ad7880e6327302003a6fe32d1e4b15268"
+    }
+   }
+  },
+  "medellin-calle-arboles": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una calle arbolada entre edificios de ladrillo rojo, con un coche aparcado, una ladera verde y nubes al fondo, una mañana nublada",
+   "prompt": "tree-lined street in Medellin Colombia with red brick apartment buildings, green Andean mountains behind, bright morning, empty sidewalk",
+   "semilla": 5,
+   "encuadre": "50% 50%",
+   "temas": [
+    "acciones-tokenizadas",
+    "internacional"
+   ],
+   "bytes": 137094,
+   "sha256": "9c9e777549a58d709980c0357da053a627bde86755f140a08896931ce5345f65",
+   "variantes": {
+    "480": {
+     "bytes": 29174,
+     "sha256": "5fbd9fc9b94bc320e2a1ba6364a80f562bc21a0545e4fa4692328fba17e22f45"
+    },
+    "960": {
+     "bytes": 80264,
+     "sha256": "0827dba30a5a0ca44982a10aa655e0b69712881df64ddbdccbb1356a1d3a33ea"
+    }
+   }
+  },
+  "francia-calle-casas": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una calle empedrada entre casas de piedra con contraventanas verdes y macetas en la acera, a pleno sol de mañana",
+   "prompt": "quiet residential street in a French town, stone houses with pale shutters and small front gardens, morning sunlight, empty street",
+   "semilla": 37,
+   "encuadre": "50% 50%",
+   "temas": [
+    "inmobiliario",
+    "internacional"
+   ],
+   "bytes": 156698,
+   "sha256": "218d1de00ced246e05abfff3c3b512bd1eece56916137a43a9c8bbb6d8b66c68",
+   "variantes": {
+    "480": {
+     "bytes": 33568,
+     "sha256": "bae56e5b636722577f4a23834cf3ba49cc07aeea7d31094b3882b25be9422ba9"
+    },
+    "960": {
+     "bytes": 93766,
+     "sha256": "8b5ca0db951d013320b2e03e11332bbd3e353e4a71ecd6651c2ebca7e3055303"
+    }
+   }
+  },
+  "real-fdic-arlington": {
+   "origen": "foto",
+   "descripcion": "El campus de la FDIC, el organismo que asegura los depósitos bancarios en EE. UU., en Arlington (Virginia), con su nombre en la fachada y banderas en la entrada",
+   "fuente": {
+    "sitio": "Wikimedia Commons",
+    "archivo": "File:Federal Deposit Insurance Corporation (FDIC) (14123533587).jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Federal_Deposit_Insurance_Corporation_(FDIC)_(14123533587).jpg",
+    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Federal_Deposit_Insurance_Corporation_%28FDIC%29_%2814123533587%29.jpg/1920px-Federal_Deposit_Insurance_Corporation_%28FDIC%29_%2814123533587%29.jpg",
+    "sha256Original": "89af0da2802c4933ed5535e7353bd7507bfb32e330c0ec7a4e1fe6bd830c6735"
+   },
+   "licencia": {
+    "nombre": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/",
+    "atribucionObligatoria": true
+   },
+   "autor": "Tony Webster from Minneapolis, Minnesota, United States",
+   "sinPersonas": true,
+   "encuadre": "50% 50%",
+   "bytes": 149196,
+   "sha256": "8d0a57b8e6c95a49b5371fde9a2d442b7f6db8b7d1f2f7c93094832ae49c5ceb",
+   "temas": [
+    "bancos",
+    "internacional"
+   ],
+   "variantes": {
+    "480": {
+     "bytes": 29904,
+     "sha256": "23ef92404420b9cf17c4160f2552d9fb193f33290bc1913f1b32a83226bc03c9"
+    },
+    "960": {
+     "bytes": 114126,
+     "sha256": "f0a3925869e070c3c3a8046c8b1d18473a0aa55645c88da4678e0fda8cf1ced0"
+    }
+   }
+  },
+  "real-mina-cobre-elshitsa": {
+   "origen": "foto",
+   "descripcion": "Una antigua mina de cobre a cielo abierto, inundada, en Elshitsa (Bulgaria)",
+   "fuente": {
+    "sitio": "Wikimedia Commons",
+    "archivo": "File:Elshitsa-open-pit-copper-mine.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Elshitsa-open-pit-copper-mine.jpg",
+    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Elshitsa-open-pit-copper-mine.jpg/1920px-Elshitsa-open-pit-copper-mine.jpg",
+    "sha256Original": "aeb604dfdd59a59afe54592c22c9b50fad73091470de674bbdc0ebdc26f24b82"
+   },
+   "licencia": {
+    "nombre": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "atribucionObligatoria": true
+   },
+   "autor": "Edal Anton Lefterov",
+   "sinPersonas": true,
+   "encuadre": "50% 50%",
+   "bytes": 141344,
+   "sha256": "b79c12215af841a6b0dddb95c705e1466e49a2839de8a630c8a0c9927a3ed516",
+   "temas": [
+    "oro-materias-primas"
+   ],
+   "variantes": {
+    "480": {
+     "bytes": 29106,
+     "sha256": "5a5c173f0d9565a2446c1078d75dd0097445e64bf984819cfeb059a863c5d887"
+    },
+    "960": {
+     "bytes": 98944,
+     "sha256": "4de99554502e4ccd92dc0b731ce5183dce9236ede1aaea3e60cea5a50ed74edd"
+    }
+   }
+  },
+  "real-bahia-hamilton-bermudas": {
+   "origen": "foto",
+   "descripcion": "La bahía de Hamilton, en Bermudas, con varios islotes, de día",
+   "fuente": {
+    "sitio": "Wikimedia Commons",
+    "archivo": "File:Crossing Hamilton Harbour, Bermuda - panoramio.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Crossing_Hamilton_Harbour,_Bermuda_-_panoramio.jpg",
+    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Crossing_Hamilton_Harbour%2C_Bermuda_-_panoramio.jpg/1920px-Crossing_Hamilton_Harbour%2C_Bermuda_-_panoramio.jpg",
+    "sha256Original": "06632c82276b65cb928f82dcf6e478e27d32448465518bc0b88e5c782744a03a"
+   },
+   "licencia": {
+    "nombre": "CC BY 3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "atribucionObligatoria": true
+   },
+   "autor": "David Broad",
+   "sinPersonas": true,
+   "encuadre": "50% 60%",
+   "bytes": 142354,
+   "sha256": "9595d5de09da28735c7ffe97d19959a695abaf5090cf083fcb2f972e1f679bf3",
+   "temas": [
+    "internacional"
+   ],
+   "variantes": {
+    "480": {
+     "bytes": 25158,
+     "sha256": "a67ed5fa50d1a3d8d0ec54162976861efe455b356425731ea37a37ffe68ea4e2"
+    },
+    "960": {
+     "bytes": 92744,
+     "sha256": "4a086baf38c70322cf98dfee71ac93fa3f8e08ee322636e56f201d16cef8552b"
+    }
+   }
+  },
+  "real-kasumigaseki-avenida": {
+   "origen": "foto",
+   "descripcion": "Una avenida de Kasumigaseki, el barrio de los ministerios de Tokio, de día",
+   "fuente": {
+    "sitio": "Wikimedia Commons",
+    "archivo": "File:Kasumigaseki 1 and 2 chome, Chiyoda.jpg",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kasumigaseki_1_and_2_chome,_Chiyoda.jpg",
+    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Kasumigaseki_1_and_2_chome%2C_Chiyoda.jpg/1920px-Kasumigaseki_1_and_2_chome%2C_Chiyoda.jpg",
+    "sha256Original": "e99161eeb585ad0392876455436cd51607bc2cb1e5918839508ec42ce27798bc"
+   },
+   "licencia": {
+    "nombre": "Dominio público",
+    "url": null,
+    "atribucionObligatoria": false
+   },
+   "autor": null,
+   "sinPersonas": true,
+   "encuadre": "50% 0%",
+   "bytes": 149086,
+   "sha256": "8735131495efea1e0b13a4cc763dbbf1265aeeaf8ce12d06d52e0a1c1c855892",
+   "temas": [
+    "internacional"
+   ],
+   "variantes": {
+    "480": {
+     "bytes": 31368,
+     "sha256": "c94ad5310811d5b79b1ed8fb9f6b6735857c644396a91fcfa0d0ce9b16292e27"
+    },
+    "960": {
+     "bytes": 103804,
+     "sha256": "f2e6bf42571f2bc0bc0bcfd6f3148198d9e95e6f080818f9c44800748d12e814"
+    }
+   }
+  },
+  "real-westminster-puente-lambeth": {
+   "origen": "foto",
+   "descripcion": "El puente de Lambeth sobre el Támesis y la torre Victoria del Palacio de Westminster, en Londres",
+   "fuente": {
+    "sitio": "Wikimedia Commons",
+    "archivo": "File:Palace of Westminster from Lambeth Bridge 1.JPG",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_Lambeth_Bridge_1.JPG",
+    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Palace_of_Westminster_from_Lambeth_Bridge_1.JPG/1920px-Palace_of_Westminster_from_Lambeth_Bridge_1.JPG",
+    "sha256Original": "32f3c48d8584e75fc53ced935f1622cf50c06541dbcc3d7c2565d5a7084fcfb8"
+   },
+   "licencia": {
+    "nombre": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "atribucionObligatoria": true
+   },
+   "autor": "YellowFratello",
+   "sinPersonas": true,
+   "encuadre": "50% 50%",
+   "bytes": 152306,
+   "sha256": "d28c84d2eed74fce76c15793c56b320d748974ea11df2c2582109eed6647e28a",
+   "temas": [
+    "internacional"
+   ],
+   "variantes": {
+    "480": {
+     "bytes": 24070,
+     "sha256": "61c1ad76ecb024a92f1cf0867b359d3ea74930797db731dcd5046bc589233fa5"
+    },
+    "960": {
+     "bytes": 99086,
+     "sha256": "25bca809e1eb6f72d77bda842165866cbafb2daac5d74cab6e32a1cd827b8c48"
+    }
+   }
   }
  }
 }

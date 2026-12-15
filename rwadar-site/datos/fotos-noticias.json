@@ -322,6 +322,60 @@
   },
   "shanghai-rio-torres": {
    "origen": "ia"
+  },
+  "paris-barrio-negocios-dia": {
+   "origen": "ia"
+  },
+  "medellin-calle-arboles": {
+   "origen": "ia"
+  },
+  "francia-calle-casas": {
+   "origen": "ia"
+  },
+  "real-fdic-arlington": {
+   "origen": "foto",
+   "descripcion": "El campus de la FDIC, el organismo que asegura los depósitos bancarios en EE. UU., en Arlington (Virginia), con su nombre en la fachada y banderas en la entrada",
+   "autor": "Tony Webster from Minneapolis, Minnesota, United States",
+   "licencia": "CC BY 2.0",
+   "licenciaUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "sitio": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Federal_Deposit_Insurance_Corporation_(FDIC)_(14123533587).jpg"
+  },
+  "real-mina-cobre-elshitsa": {
+   "origen": "foto",
+   "descripcion": "Una antigua mina de cobre a cielo abierto, inundada, en Elshitsa (Bulgaria)",
+   "autor": "Edal Anton Lefterov",
+   "licencia": "CC BY-SA 3.0",
+   "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "sitio": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Elshitsa-open-pit-copper-mine.jpg"
+  },
+  "real-bahia-hamilton-bermudas": {
+   "origen": "foto",
+   "descripcion": "La bahía de Hamilton, en Bermudas, con varios islotes, de día",
+   "autor": "David Broad",
+   "licencia": "CC BY 3.0",
+   "licenciaUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "sitio": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Crossing_Hamilton_Harbour,_Bermuda_-_panoramio.jpg"
+  },
+  "real-kasumigaseki-avenida": {
+   "origen": "foto",
+   "descripcion": "Una avenida de Kasumigaseki, el barrio de los ministerios de Tokio, de día",
+   "autor": null,
+   "licencia": "Dominio público",
+   "licenciaUrl": null,
+   "sitio": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kasumigaseki_1_and_2_chome,_Chiyoda.jpg"
+  },
+  "real-westminster-puente-lambeth": {
+   "origen": "foto",
+   "descripcion": "El puente de Lambeth sobre el Támesis y la torre Victoria del Palacio de Westminster, en Londres",
+   "autor": "YellowFratello",
+   "licencia": "CC BY-SA 3.0",
+   "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "sitio": "Wikimedia Commons",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_Lambeth_Bridge_1.JPG"
   }
  }
 }

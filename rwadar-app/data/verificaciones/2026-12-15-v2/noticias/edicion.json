@@ -1,0 +1,285 @@
+{
+ "fecha": "2026-12-15",
+ "nota": "Edición del 15/12/2026 con el documento V3 del día (sección 3, N01–N13): 24 noticias; las 13 del documento en «hoy» (8 fechadas hoy por su fuente y 5 del 14/12), y 11 de la edición anterior bajan a «importante». Lecturas con el lector del proyecto (petición normal, sin eludir bloqueos); las copias no van a Git.",
+ "documento": "RWAdar_2026-12-15_PAQUETE_FINAL_VERIFICADO_CLAUDE_V3.md, sección 3",
+ "noticias": [
+  {
+   "id": "euroclear-banque-france-pythagore-neu-cp",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "paris-barrio-negocios-dia",
+   "fuente": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
+   "lecturas": [
+    {
+     "clave": "n01-bdf-pythagore",
+     "url": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:58:11Z",
+     "sha256Lectura": "941f4354f273baa89fdbd341013dc2a8baac8af8ebebf643d65555209b1c943e"
+    },
+    {
+     "clave": "n01-bdf-pythagore-fr",
+     "url": "https://www.banque-france.fr/fr/communiques-de-presse/la-banque-de-france-et-euroclear-introduisent-les-titres-de-dette-court-terme-tokenises-sur-le",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:58:12Z",
+     "sha256Lectura": "2bff8623bcf2880c98061d68b29e5f4ad39287efefa70d2c400a0181369f4cdd"
+    }
+   ]
+  },
+  {
+   "id": "bank-of-england-reglas-finales-stablecoins-sistemicas-gbp",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "londres-city-piedra",
+   "fuente": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+   "lecturas": [
+    {
+     "clave": "n02-boe-stablecoins",
+     "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:58:13Z",
+     "sha256Lectura": "98cefa3448449e7d7df099ad891d790c161a6118342bba0e517ec55a3de9698e"
+    }
+   ]
+  },
+  {
+   "id": "nantx-ats-acciones-tokenizadas-finra",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "manhattan-calle-piedra",
+   "fuente": "https://www.financialcontent.com/article/bizwire-2026-12-15-nant-global-finance-announces-nantx-the-first-ever-nms-ats-for-exchange-listed-digital-asset-securities",
+   "lecturas": [
+    {
+     "clave": "n03-nantx-bizwire",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-15-nant-global-finance-announces-nantx-the-first-ever-nms-ats-for-exchange-listed-digital-asset-securities",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:55:37Z",
+     "sha256Lectura": "d47f051c76bda5cb6b9da4b8ce8e47486b1c1e57e11636c193278afe868d153f"
+    }
+   ],
+   "nota": "El PDF de la SEC (Arkonis) dio 403 «Undeclared Automated Tool» con los dos lectores: no se usa ni se cita."
+  },
+  {
+   "id": "shuaa-finstreet-adi-ddsc-mou-uae",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "abu-dabi-isla-financiera",
+   "fuente": "https://www.wam.ae/en/article/c3riyyu-shuaa-capital-collaborate-with-finstreet-adi-ddsc",
+   "lecturas": [
+    {
+     "clave": "n04-wam-shuaa",
+     "url": "https://www.wam.ae/en/article/c3riyyu-shuaa-capital-collaborate-with-finstreet-adi-ddsc",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:55:43Z",
+     "sha256Lectura": "c3dca0cf01156a21a8561806e83528dc11cfd8c0fec3302cffb1b3c6aa4dd874"
+    }
+   ]
+  },
+  {
+   "id": "openeden-class-f-bma-diciembre",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "real-bahia-hamilton-bermudas",
+   "fuente": "https://openeden.com/news/openeden-bma-class-f-digital-asset-business-license/",
+   "lecturas": [
+    {
+     "clave": "n05-openeden-news",
+     "url": "https://openeden.com/news/openeden-bma-class-f-digital-asset-business-license/",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:55:50Z",
+     "sha256Lectura": "e7b857652a0e8bfdbfaf7ff1b1922abeedb9eb60d797d4527f2f906b39b2b1d1"
+    },
+    {
+     "clave": "n05-openeden-hybond",
+     "url": "https://openeden.com/hybond",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:55:58Z",
+     "sha256Lectura": "0ac6f0886a89836a63ad62f6df62b245d93f8d2858bb1022848af393c50ea20d"
+    },
+    {
+     "clave": "n05-bma-registro",
+     "url": "https://www.bma.bm/regulated-entities",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:59:41Z",
+     "sha256Lectura": "12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0"
+    }
+   ]
+  },
+  {
+   "id": "zama-confidencialidad-bnb-chain-2027",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "real-sala-servidores-bastidores",
+   "fuente": "https://www.zama.org/post/zama-is-now-multichain-bringing-confidentiality-to-the-bnb-chain-ecosystem",
+   "lecturas": [
+    {
+     "clave": "n06-zama",
+     "url": "https://www.zama.org/post/zama-is-now-multichain-bringing-confidentiality-to-the-bnb-chain-ecosystem",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:56:03Z",
+     "sha256Lectura": "2f563139467217241633d2b532829ac3c09d385105a1543f58336b9772ff71e7"
+    }
+   ]
+  },
+  {
+   "id": "japon-pld-propuesta-bonos-fondos-acciones-tokenizados",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "real-kasumigaseki-avenida",
+   "fuente": "https://www.jimin.jp/news/policy/214853.html",
+   "lecturas": [
+    {
+     "clave": "n12-jimin",
+     "url": "https://www.jimin.jp/news/policy/214853.html",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:56:45Z",
+     "sha256Lectura": "5eb6d88fbc6bf46f850bd1e9955e66b98f1f3a0ea89f28e07d16c41231b9087e"
+    }
+   ]
+  },
+  {
+   "id": "francia-pregunta-proteccion-inmobiliario-tokenizado",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "francia-calle-casas",
+   "fuente": "https://questions.assemblee-nationale.fr/q17/17-20490QE.htm",
+   "lecturas": [
+    {
+     "clave": "n13-assemblee",
+     "url": "https://questions.assemblee-nationale.fr/q17/17-20490QE.htm",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:56:52Z",
+     "sha256Lectura": "3175b21fb0bbfc04a405144b1e9b09479d3117380331d980ff7d7e8cd57af406"
+    }
+   ]
+  },
+  {
+   "id": "fdic-regla-final-genius-depositos-tokenizados",
+   "fechaFuente": "2026-12-14",
+   "seccion": "hoy",
+   "imagen": "real-fdic-arlington",
+   "fuente": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25361.htm",
+   "lecturas": [
+    {
+     "clave": "n07-govinfo-fdic",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25361.htm",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:56:07Z",
+     "sha256Lectura": "cb4df673ea94bb53bea8acef2212af86a609c9e2ed80247afe1c9b357197ea70"
+    }
+   ]
+  },
+  {
+   "id": "parlamento-britanico-consulta-tokenizacion-libra-digital",
+   "fechaFuente": "2026-12-14",
+   "seccion": "hoy",
+   "imagen": "real-westminster-puente-lambeth",
+   "fuente": "https://committees.parliament.uk/call-for-evidence/4040",
+   "lecturas": [
+    {
+     "clave": "n08-parlamento-api-convocatoria",
+     "url": "https://committees-api.parliament.uk/api/SubmissionPeriod/4040",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:59:14Z",
+     "sha256Lectura": "bb186c3509b3d0606c21b0a569dc745f790babc319014d8ec974ae50a9727fe3"
+    },
+    {
+     "clave": "n08-parlamento-api-investigacion",
+     "url": "https://committees-api.parliament.uk/api/CommitteeBusiness/10194",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:59:14Z",
+     "sha256Lectura": "f21fd3b9f4e51069c72bc2898cf14b25deca795211ec9e695c3e86e0985354ed"
+    }
+   ],
+   "nota": "El enlace publicado (committees.parliament.uk/call-for-evidence/4040, la página de la convocatoria para el lector) da 403 de Cloudflare con los dos lectores, igual que la nota del documento (news/219771), y no se elude: esa página no se ha leído. Todos los datos publicados (fecha 14/12, preguntas, que puede responder cualquiera, que estas investigaciones suelen acabar en un informe y el plazo del 25/01/2027) salen de la API pública oficial del mismo Parlamento (committees-api.parliament.uk, SubmissionPeriod/4040 y CommitteeBusiness/10194), leída con HTTP 200; mismo criterio que la API de Hyperliquid del 14/12. No se enlaza la API porque no sirve a un lector. Decisión del coordinador: si no se acepta, la noticia sale y la edición queda en 23 o entra la siguiente del 14/12. La API da dos horas de cierre (17:00 y 22:00), así que se publica solo el día, 25/01/2027."
+  },
+  {
+   "id": "china-carbon-neutral-carbonomi-acuerdo-rwa-hkex",
+   "fechaFuente": "2026-12-14",
+   "seccion": "hoy",
+   "imagen": "real-mina-cobre-elshitsa",
+   "fuente": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121400258.pdf",
+   "lecturas": [
+    {
+     "clave": "n09-hkex-ccnd",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121400258.pdf",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:56:13Z",
+     "sha256Lectura": "2131993808282e47399595675beb5a003e47fe1e826131eea90512cceb80a8c8"
+    }
+   ]
+  },
+  {
+   "id": "dinari-limo-dshares-colombia",
+   "fechaFuente": "2026-12-14",
+   "seccion": "hoy",
+   "imagen": "medellin-calle-arboles",
+   "fuente": "https://dinari.com/blog/dinari-and-limo-expand-access-to-tokenized-u-s-equities-starting-in-colombia",
+   "lecturas": [
+    {
+     "clave": "n10-dinari",
+     "url": "https://dinari.com/blog/dinari-and-limo-expand-access-to-tokenized-u-s-equities-starting-in-colombia",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:56:18Z",
+     "sha256Lectura": "4a443fc3698dbb1b9e25b50d5789416437132b17657d256a6d42aab0b8c4f7cf"
+    },
+    {
+     "clave": "n10-appstore-limo",
+     "url": "https://apps.apple.com/co/app/limo/id6816293939",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:56:23Z",
+     "sha256Lectura": "af2bc0065328bcc447a68ddf8e3bd6ee204ec16c30a2ec5b410c088c63ea6da5"
+    }
+   ],
+   "nota": "La copia de la App Store no dice «acceso por invitación»: ese dato del documento no se publica."
+  },
+  {
+   "id": "occ-abre-solicitudes-emisores-stablecoins-genius",
+   "fechaFuente": "2026-12-14",
+   "seccion": "hoy",
+   "imagen": "real-tesoro-eeuu-fachada",
+   "fuente": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+   "lecturas": [
+    {
+     "clave": "n11-occ-nr",
+     "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+     "http": 200,
+     "horaUtc": "2026-12-15T14:56:29Z",
+     "sha256Lectura": "08f0fa94689fb38d7e3b2bfde4392ab95c7f490c3bb8353a6ad7cdc725635948"
+    }
+   ],
+   "nota": "La lectura del boletín 2026-65 devolvió la portada de occ.gov, no el boletín: no se usa ni se cita. La noticia se apoya solo en el comunicado nr-occ-2026-115."
+  }
+ ],
+ "conservadas": [
+  "tether-bloquea-3800-carteras-2026",
+  "jcb-pagos-stablecoins-matsuya-ginza",
+  "circle-licencia-brasil-sao-paulo",
+  "cvm-brasil-amplia-plazo-tokenizacion-2027",
+  "usdgo-wtgxx-wisdomtree-liquidez",
+  "circle-cctp-activos-tokenizados-varias-redes",
+  "miller-bono-forestal-tokenizado",
+  "ondo-hanwha-acciones-tokenizadas-corea",
+  "kbank-sbi-remesas-stablecoins-japon-corea",
+  "usyc-adelanta-usdy-buidl-tesoro-tokenizado",
+  "bamboo-suspende-retiradas-australia"
+ ],
+ "fuera": [
+  {
+   "que": "7 noticias del 14/12 de la edición anterior (ballena de bitcoin en Hyperliquid, Kraken y Tydro, Etherscan, bitcoin a 30.000 y las cuánticas, ether dos días, Bitmine, Mindchain)",
+   "porque": "tope de 24; a igual fecha quedan las más ligadas a la tokenización"
+  },
+  {
+   "que": "noticias anteriores al 14/12 (ETF de bitcoin, Ledger, Banco de Francia del 11/12, Prypco, LSEG, KfW)",
+   "porque": "tope de 24, más antiguas"
+  },
+  {
+   "que": "Liqi, Euroclear issuer-services, registro eRAMP, PDF del Tesoro de Filipinas y PDF de la CNAD",
+   "porque": "fuentes bloqueadas hoy: no se citan"
+  },
+  {
+   "que": "PDF de la SEC sobre Arkonis (N03) y página de la convocatoria del Parlamento británico (N08)",
+   "porque": "403 con los dos lectores; no se elude"
+  }
+ ]
+}

@@ -1,35 +1,311 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-14",
+  "actualizadoEl": "2026-12-15",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
-      "id": "ballena-bitcoin-posicion-bajista-hyperliquid",
+      "id": "euroclear-banque-france-pythagore-neu-cp",
+      "fecha": "2026-12-15",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "UE",
+      "titulo": "Francia abre la vía a pagarés en token: 8 emisores esperan",
+      "resumen": "El Banco de Francia y Euroclear pusieron en marcha el 15/12 la infraestructura para emitir en token los NEU CP, los pagarés negociables del mercado francés. Las primeras emisiones están previstas esta semana, con 8 emisores en la primera ola, y se conecta con Pontes para liquidar en dinero de banco central.",
+      "porQueImporta": "Los unos 300.000 millones de euros que se citan son todo el mercado de NEU CP, no lo emitido en token. El anuncio no da ninguna emisión por hecha. Participan bancos, gestoras y entidades públicas.",
+      "en": {
+        "titulo": "France readies tokenized commercial paper: 8 issuers due",
+        "resumen": "The Bank of France and Euroclear launched on 15/12 the infrastructure to issue NEU CP, the French market's negotiable commercial paper, as tokens. The first issues are scheduled for this week, with 8 issuers in the first wave, and it connects to Pontes for settlement in central bank money.",
+        "porQueImporta": "The roughly 300 billion euros quoted is the whole NEU CP market, not what has been issued as tokens. The announcement does not report any issue as completed. Participants are banks, asset managers and public bodies.",
+        "tituloInformativo": "Bank of France and Euroclear launch on 15/12 the infrastructure for tokenized NEU CP; first issues scheduled this week"
+      },
+      "fuente": {
+        "nombre": "Banco de Francia, comunicado conjunto con Euroclear del 15/12/2026",
+        "url": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "El Banco de Francia y Euroclear lanzan el 15/12 la infraestructura de los NEU CP en token; primeras emisiones previstas esta semana"
+    },
+    {
+      "id": "bank-of-england-reglas-finales-stablecoins-sistemicas-gbp",
+      "fecha": "2026-12-15",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Stablecoins sistémicas en libras: reembolso en 24 horas",
+      "resumen": "El Banco de Inglaterra publicó el 15/12 sus reglas finales para los emisores de stablecoins en libras que el Tesoro británico reconozca como sistémicas: al menos el 30 % del respaldo en depósitos en el propio banco, hasta el 70 % en deuda pública británica a corto plazo y reembolsos en 24 horas.",
+      "porQueImporta": "Solo afecta a las que se reconozcan como sistémicas y no es una libra digital. El titular tendrá un derecho directo frente al emisor. El banco y la FCA prevén publicar en 2027 cómo encajan sus dos regímenes.",
+      "en": {
+        "titulo": "Systemic sterling stablecoins: redemption within 24 hours",
+        "resumen": "The Bank of England published on 15/12 its final policy and code for issuers of sterling stablecoins that the UK Treasury recognises as systemic. They must hold at least 30% of backing assets as deposits at the Bank and up to 70% in short-term UK government debt, and meet redemptions within 24 hours.",
+        "porQueImporta": "It only applies to those recognised as systemic and it is not a digital pound. Holders will have a direct claim against the issuer. The Bank and the FCA plan to publish in 2027 how their two regimes fit together.",
+        "tituloInformativo": "Bank of England publishes final rules for systemic sterling stablecoins on 15/12: 30% at the Bank, redemption within 24 hours"
+      },
+      "fuente": {
+        "nombre": "Banco de Inglaterra, política final y código de prácticas (15/12/2026)",
+        "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "El Banco de Inglaterra fija el 15/12 las reglas de las stablecoins sistémicas en libras: 30 % en el banco y reembolso en 24 horas"
+    },
+    {
+      "id": "nantx-ats-acciones-tokenizadas-finra",
+      "fecha": "2026-12-15",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Acciones de NYSE y Nasdaq en token, con voto: NantX, en 2027",
+      "resumen": "Nant Global Finance anunció el 15/12 que FINRA aprobó a su filial NantX operar un sistema alternativo de negociación para acciones elegibles de NYSE, Nasdaq y otras bolsas de EE. UU. en forma de token. Prevé empezar en el primer trimestre de 2027, siempre que la SEC dé por efectivo su formulario ATS-N.",
+      "porQueImporta": "Según la empresa, serían las propias acciones, con el mismo código, voto y dividendos, no copias que solo siguen el precio. Hoy no está abierto: el acceso llegaría a través de intermediarios de EE. UU. e internacionales.",
+      "en": {
+        "titulo": "NYSE and Nasdaq shares as tokens, with votes: NantX in 2027",
+        "resumen": "Nant Global Finance announced on 15/12 that FINRA approved its subsidiary NantX to run an alternative trading system for eligible NYSE, Nasdaq and other US-listed shares in token form. It plans to start in the first quarter of 2027, provided the SEC declares its Form ATS-N effective.",
+        "porQueImporta": "According to the company, they would be the actual shares, with the same identifier, votes and dividends, not copies that only track the price. It is not open today: access would come through US and international brokers.",
+        "tituloInformativo": "Nant Global Finance: FINRA approves NantX ATS for tokenized US-listed shares; start planned for Q1 2027, subject to Form ATS-N"
+      },
+      "fuente": {
+        "nombre": "Nant Global Finance, comunicado del 15/12/2026, 12:00 UTC (Business Wire)",
+        "url": "https://www.financialcontent.com/article/bizwire-2026-12-15-nant-global-finance-announces-nantx-the-first-ever-nms-ats-for-exchange-listed-digital-asset-securities",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "Nant Global Finance: FINRA aprueba NantX para negociar acciones cotizadas en token; inicio previsto en el primer trimestre de 2027"
+    },
+    {
+      "id": "shuaa-finstreet-adi-ddsc-mou-uae",
+      "fecha": "2026-12-15",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "SHUAA estudia fondos en token liquidados en dírhams",
+      "resumen": "SHUAA Capital, firma financiera de Emiratos, firmó un memorando con Finstreet, ADI y DDSC para estudiar cómo emitir, gestionar y, en su caso, distribuir productos de inversión en token a inversores institucionales y cualificados. DDSC aportaría una moneda de liquidación en dírhams, según la agencia oficial WAM.",
+      "porQueImporta": "Un memorando es un acuerdo para explorar: no hay emisión ni producto disponible. Iría dirigido a inversores institucionales y cualificados, no a particulares. Finstreet opera bajo el supervisor financiero de ADGM, en Abu Dabi.",
+      "en": {
+        "titulo": "SHUAA explores tokenized funds settled in dirhams",
+        "resumen": "SHUAA Capital, a UAE financial firm, signed a memorandum with Finstreet, ADI and DDSC to explore infrastructure to issue, service and potentially distribute tokenized investment products to institutional and qualified investors. DDSC would provide a dirham settlement currency, according to the official WAM agency.",
+        "porQueImporta": "A memorandum is an agreement to explore: there is no issue and no product available. It would target institutional and qualified investors, not retail. Finstreet operates under the ADGM financial regulator in Abu Dhabi.",
+        "tituloInformativo": "SHUAA Capital announces on 15/12 an MoU with Finstreet, ADI and DDSC to explore tokenized investment products settled in dirhams"
+      },
+      "fuente": {
+        "nombre": "WAM, agencia de noticias de Emiratos, 15/12/2026, 09:39 UTC",
+        "url": "https://www.wam.ae/en/article/c3riyyu-shuaa-capital-collaborate-with-finstreet-adi-ddsc",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "SHUAA Capital anuncia el 15/12 un memorando con Finstreet, ADI y DDSC para estudiar productos de inversión en token liquidados en dírhams"
+    },
+    {
+      "id": "openeden-class-f-bma-diciembre",
+      "fecha": "2026-12-15",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Fondo de BNY, token de OpenEden: qué cubre su licencia",
+      "resumen": "OpenEden explicó el 15/12 que su filial OpenEden Digital tiene la licencia Class F, la completa, del supervisor de Bermudas (BMA). El registro la fecha el 26 de mayo de 2026: diciembre es la fecha del comunicado. En HYBOND, OpenEden Digital emite el token e Insight Investment, de BNY, gestiona el fondo que lo respalda.",
+      "porQueImporta": "Según OpenEden, el token no da derechos frente a BNY ni frente al fondo. Y solo acceden inversores no estadounidenses y no minoristas que pasen sus controles: la licencia del emisor no lo abre a cualquier particular.",
+      "en": {
+        "titulo": "BNY fund, OpenEden token: what its licence covers",
+        "resumen": "OpenEden explained on 15/12 that its subsidiary OpenEden Digital holds the Class F licence, the full one, from Bermuda's regulator (BMA). The BMA register dates it 26 May 2026: December is the date of the announcement. In HYBOND, OpenEden Digital issues the token and BNY's Insight Investment manages the fund behind it.",
+        "porQueImporta": "According to OpenEden, the token grants no rights against BNY or the fund. Only non-US, non-retail investors who pass its checks can access it: the issuer's licence does not open it to any private investor.",
+        "tituloInformativo": "OpenEden details its Bermuda Class F licence (register date 26/05/2026); it issues HYBOND, Insight Investment manages the fund"
+      },
+      "fuente": {
+        "nombre": "OpenEden, comunicado del 15/12/2026; registro de la BMA y ficha de HYBOND",
+        "url": "https://openeden.com/news/openeden-bma-class-f-digital-asset-business-license/",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "OpenEden detalla su licencia Class F de Bermudas (26/05/2026 en el registro); emite HYBOND e Insight Investment gestiona el fondo"
+    },
+    {
+      "id": "zama-confidencialidad-bnb-chain-2027",
+      "fecha": "2026-12-15",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Tokens con importes ocultos llegan a BNB Chain, en pruebas",
+      "resumen": "Zama puso en marcha el 15/12 su protocolo en la red de pruebas de BNB Smart Chain. Permite tokens confidenciales, con el estándar ERC-7984, en los que saldos e importes van cifrados; las direcciones y la hora siguen a la vista. La red principal está prevista para el primer trimestre de 2027.",
+      "porQueImporta": "Hoy funciona solo en la red de pruebas. Zama dice que auditores y reguladores pueden recibir acceso de lectura y que los emisores de activos tokenizados mantienen sus reglas de transferencia.",
+      "en": {
+        "titulo": "Tokens with hidden amounts reach BNB Chain, on testnet",
+        "resumen": "Zama launched its protocol on the BNB Smart Chain testnet on 15/12. It enables confidential tokens, under the ERC-7984 standard, in which balances and amounts are encrypted; addresses and timing stay public. Mainnet is planned for the first quarter of 2027.",
+        "porQueImporta": "Today it only runs on the testnet. Zama says auditors and regulators can be given read access and that issuers of tokenized assets keep their transfer rules.",
+        "tituloInformativo": "Zama launches its confidential token protocol on BNB Smart Chain testnet on 15/12; mainnet planned for Q1 2027"
+      },
+      "fuente": {
+        "nombre": "Zama, artículo del 15/12/2026",
+        "url": "https://www.zama.org/post/zama-is-now-multichain-bringing-confidentiality-to-the-bnb-chain-ecosystem",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "Zama lanza el 15/12 sus tokens confidenciales en la red de pruebas de BNB Smart Chain; red principal prevista a principios de 2027"
+    },
+    {
+      "id": "japon-pld-propuesta-bonos-fondos-acciones-tokenizados",
+      "fecha": "2026-12-15",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "El Partido Liberal Democrático pide deuda japonesa en token",
+      "resumen": "Un grupo del Partido Liberal Democrático de Japón aprobó el 15/12 su segunda propuesta de finanzas en cadena. Pide a Finanzas un plan para deuda pública y fondos monetarios en token este año fiscal, y a la agencia financiera, que en el verano de 2027 tenga un calendario para acciones cotizadas y bonos de empresa.",
+      "porQueImporta": "Son recomendaciones del partido, no decisiones del Gobierno ni emisiones. También pide ampliar los depósitos tokenizados y que las cuentas de los bancos en el Banco de Japón funcionen en cadena.",
+      "en": {
+        "titulo": "Japan's Liberal Democratic Party calls for tokenized debt",
+        "resumen": "A group in Japan's Liberal Democratic Party adopted its second on-chain finance proposal on 15/12. It asks the Finance Ministry for a roadmap for tokenized government bonds and money market funds this fiscal year, and the financial regulator to have a timetable for listed shares and corporate bonds by summer 2027.",
+        "porQueImporta": "These are party recommendations, not government decisions or new issues. It also calls for wider use of tokenized deposits and for banks' current accounts at the Bank of Japan to work on-chain.",
+        "tituloInformativo": "Japan's LDP working group adopts on 15/12 its second on-chain finance proposal: roadmaps for tokenized bonds, MMFs and shares"
+      },
+      "fuente": {
+        "nombre": "Partido Liberal Democrático de Japón, nota del 15/12/2026",
+        "url": "https://www.jimin.jp/news/policy/214853.html",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "El Partido Liberal Democrático de Japón pide el 15/12 planes para deuda pública, fondos monetarios y acciones en token"
+    },
+    {
+      "id": "francia-pregunta-proteccion-inmobiliario-tokenizado",
+      "fecha": "2026-12-15",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "UE",
+      "titulo": "Inmuebles en token: Francia pregunta tras el caso RealT",
+      "resumen": "La Asamblea Nacional francesa publicó el 15/12 la pregunta escrita 20490 de una diputada al Ministerio de Economía sobre las ofertas de inmuebles tokenizados de plataformas de fuera de la UE. Cita la liquidación de RealT, plataforma de EE. UU. que, según la prensa, tenía unos 14.000 inversores franceses.",
+      "porQueImporta": "Pregunta qué deben contar influencers e intermediarios con licencia que difunden ofertas extranjeras y qué recursos tienen los ahorradores. Es una pregunta, no una sanción ni una regla nueva. RealT está fuera del radar de RWAdar.",
+      "en": {
+        "titulo": "Tokenized property: France asks questions after RealT",
+        "resumen": "France's National Assembly published on 15/12 written question 20490 from an MP to the Economy Ministry on tokenized property offers from platforms outside the EU. It cites the liquidation of RealT, a US platform that, according to the press, had about 14,000 French investors.",
+        "porQueImporta": "It asks what influencers and licensed intermediaries promoting foreign offers must disclose, and what redress savers have. It is a question, not a penalty or a new rule. RealT is outside the RWAdar radar.",
+        "tituloInformativo": "French National Assembly publishes on 15/12 written question 20490 on protecting savers from foreign tokenized property offers"
+      },
+      "fuente": {
+        "nombre": "Asamblea Nacional de Francia, pregunta escrita 20490 (15/12/2026)",
+        "url": "https://questions.assemblee-nationale.fr/q17/17-20490QE.htm",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "La Asamblea Nacional publica el 15/12 la pregunta escrita 20490 sobre la protección ante ofertas extranjeras de inmuebles tokenizados"
+    },
+    {
+      "id": "fdic-regla-final-genius-depositos-tokenizados",
+      "fecha": "2026-12-14",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "El seguro de depósitos de EE. UU. no cubre tu stablecoin",
+      "resumen": "La FDIC, la agencia del seguro de depósitos de EE. UU., publicó el 14/12 su regla final sobre stablecoins de filiales de los bancos que supervisa. Aclara que las stablecoins de pago no tienen seguro federal de depósitos, aunque sus reservas estén en un banco. Entra en vigor el 18 de enero de 2027.",
+      "porQueImporta": "Un depósito tokenizado sigue siendo un depósito: la tecnología no cambia su seguro. Una stablecoin respaldada por depósitos, en cambio, no da al titular esa cobertura de hasta 250.000 dólares.",
+      "en": {
+        "titulo": "US deposit insurance does not cover your stablecoin",
+        "resumen": "The FDIC, the US deposit insurance agency, published on 14/12 its final rule on stablecoins issued by subsidiaries of banks it supervises. It makes clear that payment stablecoins have no federal deposit insurance, even if their reserves are held at a bank. It takes effect on 18 January 2027.",
+        "porQueImporta": "A tokenized deposit is still a deposit: the technology does not change its insurance. A stablecoin backed by deposits, by contrast, does not give its holder that cover of up to 250,000 dollars.",
+        "tituloInformativo": "FDIC final rule (Federal Register, 14/12): payment stablecoins are not covered by deposit insurance; tokenized deposits are still deposits"
+      },
+      "fuente": {
+        "nombre": "FDIC, regla final en el Registro Federal de EE. UU. (14/12/2026)",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25361.htm",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "Regla final de la FDIC (Registro Federal, 14/12): las stablecoins de pago no tienen seguro de depósitos; un depósito tokenizado, sí"
+    },
+    {
+      "id": "parlamento-britanico-consulta-tokenizacion-libra-digital",
+      "fecha": "2026-12-14",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "El Parlamento británico investiga stablecoins y tokens",
+      "resumen": "El Comité del Tesoro de la Cámara de los Comunes abrió el 14/12 una investigación sobre stablecoins, la libra digital y la tokenización. Pregunta, entre otras cosas, cómo usan las stablecoins hogares y empresas y cómo afectaría la tokenización a los bancos ante fallos. Admite aportaciones hasta el 25/01/2027.",
+      "porQueImporta": "Cualquiera puede enviar su respuesta. Es una investigación parlamentaria, no una ley nueva ni el lanzamiento de una libra digital; estas investigaciones suelen acabar en un informe.",
+      "en": {
+        "titulo": "UK Parliament opens inquiry into stablecoins and tokens",
+        "resumen": "The House of Commons Treasury Committee opened an inquiry on 14/12 into stablecoins, the digital pound and tokenization. It asks, among other things, how households and businesses use stablecoins and how tokenization would affect banking resilience during disruption. Submissions are open until 25 January 2027.",
+        "porQueImporta": "Anyone can send a response. It is a parliamentary inquiry, not a new law or the launch of a digital pound; such inquiries usually end in a report.",
+        "tituloInformativo": "Treasury Committee opens on 14/12 an inquiry into stablecoins, the digital pound and tokenization; evidence until 25 January 2027"
+      },
+      "fuente": {
+        "nombre": "Comité del Tesoro de la Cámara de los Comunes, convocatoria del 14/12/2026",
+        "url": "https://committees.parliament.uk/call-for-evidence/4040",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "Los Comunes abren el 14/12 una investigación sobre stablecoins, libra digital y tokenización; aportaciones hasta el 25/01/2027"
+    },
+    {
+      "id": "china-carbon-neutral-carbonomi-acuerdo-rwa-hkex",
       "fecha": "2026-12-14",
       "seccion": "hoy",
       "categoria": "mercado",
       "ambito": "Mundo",
-      "titulo": "Una cuenta apuesta 77 millones a que Bitcoin baja",
-      "resumen": "Según los datos públicos de Hyperliquid, a las 18:21 UTC del 14/12 una cuenta tenía una posición corta en Bitcoin de 1.658 BTC, unos 77 millones de dólares, con apalancamiento 13x. A las 00:00 UTC del mismo día era de 1.364 BTC: la amplió durante el día.",
-      "porQueImporta": "La posición se ve en la red, pero no quién está detrás ni por qué: puede ser una apuesta o una cobertura. Exponerse a 77 millones no es poner 77 millones: usaba unos 5,9 millones de margen. Es un dato con hora, no un consejo.",
+      "titulo": "Recursos de Indonesia y Mongolia en token: aún es un plan",
+      "resumen": "China Carbon Neutral, cotizada en Hong Kong, comunicó a la bolsa el 14/12 que su filial firmó el 7/12 un mandato exclusivo para asesorar un proyecto que quiere emitir en Singapur tokens respaldados por recursos naturales de Indonesia y Mongolia, con una valoración preliminar de unos 150.500 millones de dólares.",
+      "porQueImporta": "La emisión depende de permisos en Singapur, de revisar los activos y de la salida a bolsa de la empresa que los tiene. Esos 150.500 millones son una valoración preliminar, no dinero captado ni tokens emitidos.",
       "en": {
-        "titulo": "An account bets 77 million that Bitcoin will fall",
-        "resumen": "According to Hyperliquid’s public data, at 18:21 UTC on 14/12 an account held a Bitcoin short position of 1,658 BTC, about 77 million dollars, at 13x leverage. At 00:00 UTC the same day it was 1,364 BTC: it was increased during the day.",
-        "porQueImporta": "The position is visible on-chain, but not who is behind it or why: it may be a bet or a hedge. Exposure of 77 million is not 77 million put in: it used about 5.9 million in margin. A timestamped data point, not advice.",
-        "tituloInformativo": "Hyperliquid: an account increases its Bitcoin short to 1,658 BTC on 14/12 (about 77 million dollars at 18:21 UTC)"
+        "titulo": "Indonesian and Mongolian resources as tokens: still a plan",
+        "resumen": "China Carbon Neutral, listed in Hong Kong, told the exchange on 14/12 that its subsidiary signed on 7/12 an exclusive mandate to advise a project to issue in Singapore tokens backed by natural resources in Indonesia and Mongolia. The company gives them a preliminary valuation of about 150.5 billion dollars.",
+        "porQueImporta": "The issue depends on approvals in Singapore, due diligence on the assets and the stock market listing of the company that holds them. That 150.5 billion is a preliminary valuation, not money raised or tokens issued.",
+        "tituloInformativo": "China Carbon Neutral (HKEX, 14/12): exclusive advisory mandate for an RWA tokenization project on natural resources; no issue yet"
       },
       "fuente": {
-        "nombre": "Hyperliquid, datos públicos de la cuenta 0x3ff5…f705 (14/12/2026, 18:21 UTC)",
-        "url": "https://app.hyperliquid.xyz/explorer/address/0x3ff54fd26855db3758d0b5ae7aed47440c47f705",
+        "nombre": "China Carbon Neutral Development Group, anuncio en la bolsa de Hong Kong (14/12/2026)",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121400258.pdf",
         "tipo": "empresa"
       },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "Hyperliquid: una cuenta amplía el 14/12 su posición corta en Bitcoin a 1.658 BTC (unos 77 millones de dólares a las 18:21 UTC)"
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "China Carbon Neutral (bolsa de Hong Kong, 14/12): mandato exclusivo para asesorar un proyecto de tokens de recursos naturales; sin emisión"
+    },
+    {
+      "id": "dinari-limo-dshares-colombia",
+      "fecha": "2026-12-14",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Colombia: las vueltas de cada compra, a acciones en token",
+      "resumen": "Dinari anunció el 14/12 una alianza con Limo, una fintech colombiana. Los usuarios elegibles de Limo en Colombia pueden redondear sus compras e invertir la diferencia, o programar aportes, en acciones y ETF de EE. UU. tokenizados con los dShares de Dinari. Colombia es el primero de 15 mercados que Limo quiere cubrir.",
+      "porQueImporta": "Según Dinari, cada dShare está ligado a una acción guardada por un custodio con licencia y conserva dividendos y voto cuando aplica. Es solo para usuarios elegibles en Colombia: no consta acceso desde España.",
+      "en": {
+        "titulo": "Colombia: spare change from purchases into tokenized shares",
+        "resumen": "Dinari announced on 14/12 a partnership with Limo, a Colombian fintech. Eligible Limo users in Colombia can round up purchases and invest the difference, or schedule contributions, in tokenized US shares and ETFs through Dinari's dShares. Colombia is the first of 15 markets Limo plans to serve.",
+        "porQueImporta": "According to Dinari, each dShare is linked to a share held by a licensed custodian and keeps dividends and votes where applicable. It is only for eligible users in Colombia: no access from Spain is stated.",
+        "tituloInformativo": "Dinari and Limo (14/12): eligible users in Colombia can invest spare change in tokenized US shares and ETFs via dShares"
+      },
+      "fuente": {
+        "nombre": "Dinari, comunicado del 14/12/2026",
+        "url": "https://dinari.com/blog/dinari-and-limo-expand-access-to-tokenized-u-s-equities-starting-in-colombia",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "Dinari y Limo (14/12): los usuarios elegibles en Colombia pueden invertir las vueltas en acciones y ETF de EE. UU. tokenizados"
+    },
+    {
+      "id": "occ-abre-solicitudes-emisores-stablecoins-genius",
+      "fecha": "2026-12-14",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Stablecoins: EE. UU. ya acepta solicitudes de licencia",
+      "resumen": "La OCC, supervisor bancario federal de EE. UU., empezó el 14/12 a aceptar solicitudes de licencia y de dispensa de emisores de stablecoins de pago bajo la ley GENIUS, y publicó su manual. Pide a los que ya operan que las presenten cuanto antes para que la OCC pueda estudiar las dispensas antes del 18/01/2027.",
+      "porQueImporta": "Abrir la ventanilla no concede ninguna licencia: cada solicitud se estudia. El 18 de enero de 2027 entra en vigor la ley GENIUS, y la OCC espera que los emisores actuales pidan dispensas de algunos requisitos.",
+      "en": {
+        "titulo": "Stablecoins: the US now accepts licence applications",
+        "resumen": "The OCC, a US federal banking regulator, began on 14/12 to accept licence applications and waiver requests from payment stablecoin issuers under the GENIUS Act, and published the process manual. It asks issuers already operating to file as soon as possible so it can act on waiver requests by 18 January 2027.",
+        "porQueImporta": "Opening the window grants no licence: each application is reviewed. The GENIUS Act takes effect on 18 January 2027, and the OCC expects current issuers to request waivers from some requirements.",
+        "tituloInformativo": "OCC starts accepting applications and waiver requests from payment stablecoin issuers under the GENIUS Act on 14/12"
+      },
+      "fuente": {
+        "nombre": "OCC, comunicado del 14/12/2026",
+        "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+        "tipo": "regulador"
+      },
+      "consultadaEl": "2026-12-15",
+      "tituloInformativo": "La OCC empieza el 14/12 a aceptar solicitudes y peticiones de dispensa de emisores de stablecoins de pago bajo la ley GENIUS"
     },
     {
       "id": "tether-bloquea-3800-carteras-2026",
       "fecha": "2026-12-14",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "riesgo",
       "ambito": "Mundo",
       "titulo": "Tether bloqueó 3.800 carteras: tu USDT no es intocable",
@@ -50,78 +326,9 @@
       "tituloInformativo": "Tether publica el 14/12 su balance de 2026: más de 3.800 carteras bloqueadas en 12 meses y más de 7.200 millones en USDT congelados en total"
     },
     {
-      "id": "kraken-prestamos-usdc-bitcoin-tydro",
-      "fecha": "2026-12-14",
-      "seccion": "hoy",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Kraken presta dólares digitales sin que vendas tus bitcoin",
-      "resumen": "Según The Block, Kraken lanzó el 14/12 Onchain Borrow: clientes elegibles de Kraken Pro pueden pedir USDC dejando bitcoin como garantía, hasta el 84 % de su valor. El préstamo no lo da Kraken: sale de Tydro, un protocolo de préstamos sobre la red Ink. El tipo era del 6,5 % con la comisión de Kraken.",
-      "porQueImporta": "Es crédito con cripto de garantía, no un activo real tokenizado. El tipo es variable y Kraken puede cambiar su comisión con el préstamo abierto. Si el bitcoin baja, se puede liquidar parte o toda la garantía.",
-      "en": {
-        "titulo": "Kraken lends digital dollars so you keep your bitcoin",
-        "resumen": "According to The Block, Kraken launched Onchain Borrow on 14/12: eligible Kraken Pro users can borrow USDC against their bitcoin, up to 84% of its value. The loan does not come from Kraken: it comes from Tydro, a lending protocol on the Ink network. The rate was 6.5% including Kraken’s fee.",
-        "porQueImporta": "This is crypto-backed credit, not a tokenized real-world asset. The rate is variable and Kraken can change its fee while a loan is open. If bitcoin falls, part or all of the collateral can be liquidated.",
-        "tituloInformativo": "The Block: Kraken launches USDC loans backed by bitcoin through the Tydro protocol on 14/12, up to 84% of the value"
-      },
-      "fuente": {
-        "nombre": "The Block, información del 14/12/2026, y página de ayuda de Kraken",
-        "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "The Block: Kraken lanza el 14/12 préstamos en USDC con bitcoin como garantía a través del protocolo Tydro, hasta el 84 % del valor"
-    },
-    {
-      "id": "etherscan-servidores-atacados",
-      "fecha": "2026-12-14",
-      "seccion": "hoy",
-      "categoria": "riesgo",
-      "ambito": "Mundo",
-      "titulo": "Atacan servidores de Etherscan, el explorador de Ethereum",
-      "resumen": "Etherscan comunicó el 14/12 que, al revisar su infraestructura tras dos fallos de Microsoft publicados hace poco, encontró que se habían aprovechado en algunos de sus servidores. Ha puesto parches y cambiado claves y sigue investigando el alcance. Pide cautela con correos y mensajes que digan venir de Etherscan.",
-      "porQueImporta": "Lo atacado son servidores de la empresa, no la red Ethereum. Aún no se sabe el alcance. Recuerda que las webs que usamos para consultar tokens también son un punto de riesgo.",
-      "en": {
-        "titulo": "Etherscan, the Ethereum block explorer, has servers attacked",
-        "resumen": "Etherscan said on 14/12 that, while reviewing its infrastructure after two recently disclosed Microsoft flaws, it found they had been exploited on some of its servers. It has patched, rotated keys and is still investigating the scope. It urges caution with emails and messages claiming to come from Etherscan.",
-        "porQueImporta": "What was hit were the company’s servers, not the Ethereum network. The scope is not yet known. A reminder that the websites we use to look up tokens are also a point of risk.",
-        "tituloInformativo": "Etherscan reports on 14/12 that attackers exploited two Microsoft flaws on some of its servers; the investigation is ongoing"
-      },
-      "fuente": {
-        "nombre": "Etherscan, página de estado (14/12/2026)",
-        "url": "https://status.etherscan.io/",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "Etherscan informa el 14/12 de que atacantes aprovecharon dos fallos de Microsoft en algunos de sus servidores; sigue investigando"
-    },
-    {
-      "id": "bamboo-suspende-retiradas-australia",
-      "fecha": "2026-12-14",
-      "seccion": "hoy",
-      "categoria": "riesgo",
-      "ambito": "Mundo",
-      "titulo": "Una app australiana bloquea el dinero de 10.579 clientes",
-      "resumen": "Según The Block, la app australiana Bamboo, de cripto y metales, suspendió el 14/12 las retiradas y las operaciones de unos 10.579 clientes, con unos 28,3 millones de dólares australianos (18,4 millones de dólares). Su operador entró en administración voluntaria tras la quiebra de un proveedor y la caída de las cripto.",
-      "porQueImporta": "Aún no se sabe cuánto recuperarán los clientes. Es el riesgo del intermediario: aunque el activo exista, si quien lo guarda cae, el dinero se puede quedar bloqueado. Por eso importa saber quién custodia y cómo.",
-      "en": {
-        "titulo": "An Australian app freezes the money of 10,579 customers",
-        "resumen": "According to The Block, the Australian crypto and metals app Bamboo suspended withdrawals and trading on 14/12 for about 10,579 customers, holding about 28.3 million Australian dollars (18.4 million US dollars). Its operator entered voluntary administration after a provider’s insolvency and the crypto downturn.",
-        "porQueImporta": "How much customers will recover is not yet known. It is intermediary risk: even if the asset exists, if whoever holds it fails, money can be frozen. That is why who holds it, and how, matters.",
-        "tituloInformativo": "The Block: Australian app Bamboo halts withdrawals and trading for 10,579 customers on 14/12 after entering voluntary administration"
-      },
-      "fuente": {
-        "nombre": "The Block, información del 14/12/2026",
-        "url": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "The Block: la app australiana Bamboo suspende el 14/12 retiradas y operaciones de 10.579 clientes tras entrar en administración voluntaria"
-    },
-    {
       "id": "jcb-pagos-stablecoins-matsuya-ginza",
       "fecha": "2026-12-14",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "En unos grandes almacenes de Tokio ya pagan con stablecoins",
@@ -144,7 +351,7 @@
     {
       "id": "circle-licencia-brasil-sao-paulo",
       "fecha": "2026-12-14",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "regulacion",
       "ambito": "Mundo",
       "titulo": "El emisor de USDC pide licencia para operar en Brasil",
@@ -167,7 +374,7 @@
     {
       "id": "cvm-brasil-amplia-plazo-tokenizacion-2027",
       "fecha": "2026-12-14",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "regulacion",
       "ambito": "Mundo",
       "titulo": "Brasil da hasta 2027 a quien prepara las reglas del token",
@@ -190,7 +397,7 @@
     {
       "id": "usdgo-wtgxx-wisdomtree-liquidez",
       "fecha": "2026-12-14",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "Un dólar digital se respalda en parte con un fondo en token",
@@ -213,7 +420,7 @@
     {
       "id": "circle-cctp-activos-tokenizados-varias-redes",
       "fecha": "2026-12-14",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "Circle explica cómo lanzar un token que salte de red en red",
@@ -236,7 +443,7 @@
     {
       "id": "miller-bono-forestal-tokenizado",
       "fecha": "2026-12-14",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "UE",
       "titulo": "Un bono en token para plantar eucaliptos en Paraguay",
@@ -259,7 +466,7 @@
     {
       "id": "ondo-hanwha-acciones-tokenizadas-corea",
       "fecha": "2026-12-14",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "Una gestora coreana de 87.000 millones se alía con Ondo",
@@ -282,7 +489,7 @@
     {
       "id": "kbank-sbi-remesas-stablecoins-japon-corea",
       "fecha": "2026-12-14",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "Corea y Japón ensayan enviarse dinero con stablecoins",
@@ -303,101 +510,9 @@
       "tituloInformativo": "The Korea Times: Kbank y SBI firman un memorando para estudiar remesas con stablecoins entre Corea y Japón (anuncio del 14/12)"
     },
     {
-      "id": "bitcoin-30000-millones-direcciones-cuanticas",
-      "fecha": "2026-12-14",
-      "seccion": "hoy",
-      "categoria": "riesgo",
-      "ambito": "Mundo",
-      "titulo": "30.000 millones en bitcoin huyen del riesgo cuántico",
-      "resumen": "Según Cointelegraph, que cita a Chainalysis, más de 30.000 millones de dólares en bitcoin salieron entre el 3 y el 10/12 de direcciones con la clave pública a la vista, las más expuestas a un futuro ordenador cuántico. Su peso bajó del 35,9 % al 33 %.",
-      "porQueImporta": "No ha habido ningún ataque cuántico: es una medida de prudencia tras un aviso de la NSA. Recuerda que los activos en token dependen de una criptografía que habrá que ir cambiando con tiempo.",
-      "en": {
-        "titulo": "30 billion in bitcoin flees quantum risk in one week",
-        "resumen": "According to Cointelegraph, citing Chainalysis, more than 30 billion dollars in bitcoin moved between 3 and 10/12 out of addresses with exposed public keys, the most vulnerable to a future quantum computer. Their share fell from 35.9% to 33%.",
-        "porQueImporta": "There has been no quantum attack: it is a precaution after an NSA warning. A reminder that tokenized assets rely on cryptography that will need to be changed in good time.",
-        "tituloInformativo": "Cointelegraph and Chainalysis: more than 30 billion in bitcoin moved out of quantum-exposed addresses from 3 to 10/12"
-      },
-      "fuente": {
-        "nombre": "Cointelegraph, información del 14/12/2026 con datos de Chainalysis",
-        "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "Cointelegraph y Chainalysis: más de 30.000 millones en bitcoin salen del 3 al 10/12 de direcciones expuestas al riesgo cuántico"
-    },
-    {
-      "id": "ethereum-cofundador-dos-dias-cancelar-transferencias",
-      "fecha": "2026-12-14",
-      "seccion": "hoy",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Dos días para deshacer una transferencia: la idea antifraude",
-      "resumen": "Según Cointelegraph, el cofundador de Ethereum propuso el domingo en X que los monederos puedan programarse para dar dos días de margen y anular una transferencia antes de que sea firme: «una clave puede aprobarla, pero hay dos días para revertirla». Lo plantea como protección contra fraudes.",
-      "porQueImporta": "Es una idea, no una regla aprobada ni un cambio de Ethereum. Toca un punto débil de los tokens: una transferencia en cadena no se puede deshacer, y eso pesa cuando hay un engaño de por medio.",
-      "en": {
-        "titulo": "Two days to undo a transfer: an idea to stop fraud",
-        "resumen": "According to Cointelegraph, Ethereum’s co-founder suggested on Sunday on X that wallets could be programmed to give two days to cancel a transfer before it is final: “one key can approve a transfer, but it takes two days within which you can revert it”. He presents it as fraud protection.",
-        "porQueImporta": "It is an idea, not an approved rule or an Ethereum change. It touches a weak point of tokens: an on-chain transfer cannot be undone, which matters when there is a scam involved.",
-        "tituloInformativo": "Cointelegraph: Ethereum’s co-founder suggests wallets with two days to cancel transfers (post of 13/12)"
-      },
-      "fuente": {
-        "nombre": "Cointelegraph, información del 14/12/2026",
-        "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "Cointelegraph: el cofundador de Ethereum propone monederos con dos días para cancelar transferencias (publicación del 13/12)"
-    },
-    {
-      "id": "bitmine-6-millones-eth-9500-millones",
-      "fecha": "2026-12-14",
-      "seccion": "hoy",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Una cotizada ya guarda 6,1 millones de ether en su caja",
-      "resumen": "Bitmine Immersion Technologies anunció el 14/12 que tiene 6,109 millones de ether y que, sumando cripto, efectivo y valores, llega a 9.500 millones de dólares, según el titular de su comunicado en su web de inversores.",
-      "porQueImporta": "Son cifras de la empresa, no activos reales tokenizados. Muestran a empresas cotizadas que guardan ether en su balance, la red donde se emiten muchos de los activos en token.",
-      "en": {
-        "titulo": "A listed company now holds 6.1 million ether",
-        "resumen": "Bitmine Immersion Technologies announced on 14/12 that it holds 6.109 million ether and that, adding crypto, cash and securities, it reaches 9.5 billion dollars, according to the headline of its release on its investor page.",
-        "porQueImporta": "These are company figures, not tokenized real-world assets. They show listed companies holding ether on their balance sheet, the network where many tokenized assets are issued.",
-        "tituloInformativo": "Bitmine announces on 14/12 it holds 6.109 million ether and 9.5 billion dollars across crypto, cash and securities"
-      },
-      "fuente": {
-        "nombre": "Bitmine Immersion Technologies, página de inversores (14/12/2026)",
-        "url": "https://www.bitminetech.io/investor-relations",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "Bitmine anuncia el 14/12 que tiene 6,109 millones de ether y 9.500 millones de dólares entre cripto, efectivo y valores"
-    },
-    {
-      "id": "mindchain-red-pruebas-finanzas-empresas",
-      "fecha": "2026-12-14",
-      "seccion": "hoy",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Otra red para tokenizar abre su fase de pruebas al público",
-      "resumen": "Según FF News, MindWave Innovations abrió el 14/12 la red de pruebas pública de MindChain, una capa 2 compatible con Ethereum pensada para finanzas de empresa y activos tokenizados. Abre la red a desarrolladores y validadores de fuera.",
-      "porQueImporta": "Es una red de pruebas: todavía no hay activos reales emitidos en ella. RWAdar no ha comprobado lo que la empresa dice de su seguro, así que no lo cuenta.",
-      "en": {
-        "titulo": "Another tokenization network opens its public test phase",
-        "resumen": "According to FF News, MindWave Innovations opened the public testnet of MindChain on 14/12, an Ethereum-compatible layer 2 designed for enterprise finance and tokenized assets. It opens the network to outside developers and validators.",
-        "porQueImporta": "It is a testnet: no real assets have been issued on it yet. RWAdar has not checked the company’s claims about insurance, so it does not report them.",
-        "tituloInformativo": "FF News: MindWave Innovations opens the MindChain public testnet, an Ethereum-compatible layer 2, on 14/12"
-      },
-      "fuente": {
-        "nombre": "FF News, información del 14/12/2026",
-        "url": "https://ffnews.com/news/mindwave-innovations-inc-usa-launches-public-testnet-for-mindchain-its-insured-e-b2766340",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "FF News: MindWave Innovations abre el 14/12 la red de pruebas pública de MindChain, una capa 2 compatible con Ethereum"
-    },
-    {
       "id": "usyc-adelanta-usdy-buidl-tesoro-tokenizado",
       "fecha": "2026-12-14",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "El fondo en token de Circle ya supera al de BlackRock",
@@ -418,142 +533,27 @@
       "tituloInformativo": "RWA.xyz, 14/12: Circle USYC (2.519 millones) por delante de USDY (2.366 millones) y BUIDL (2.084 millones) en deuda de EE. UU. tokenizada"
     },
     {
-      "id": "etf-bitcoin-entradas-571-millones",
-      "fecha": "2026-12-12",
-      "seccion": "hoy",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Vuelve el dinero a los ETF de bitcoin: 570,9 millones",
-      "resumen": "Según The Block, los ETF de bitcoin al contado de EE. UU. recibieron 570,9 millones de dólares netos la semana pasada y cortaron seis semanas seguidas de salidas, en las que perdieron 7.780 millones. El fondo FBTC de Fidelity se llevó unos 606,1 millones.",
-      "porQueImporta": "Es el dato de una semana, no una tendencia. Mide el apetito de los inversores institucionales por las cripto, pero no dice nada de cómo van los activos reales tokenizados.",
-      "en": {
-        "titulo": "Money returns to bitcoin ETFs: 570.9 million in a week",
-        "resumen": "According to The Block, US spot bitcoin ETFs drew 570.9 million dollars in net inflows last week, ending a six-week outflow streak that pulled 7.78 billion. Fidelity’s FBTC drew about 606.1 million.",
-        "porQueImporta": "It is one week’s figure, not a trend. It measures institutional appetite for crypto, but says nothing about how tokenized real-world assets are doing.",
-        "tituloInformativo": "The Block: US bitcoin ETFs take in 570.9 million net in the week, ending six weeks of outflows (12/12)"
-      },
-      "fuente": {
-        "nombre": "The Block, información del 12/12/2026",
-        "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "The Block: los ETF de bitcoin de EE. UU. reciben 570,9 millones netos en la semana y cortan seis semanas de salidas (12/12)"
-    },
-    {
-      "id": "ledger-fallo-bitcoin-taproot-versiones-antiguas",
-      "fecha": "2026-12-11",
-      "seccion": "hoy",
+      "id": "bamboo-suspende-retiradas-australia",
+      "fecha": "2026-12-14",
+      "seccion": "importante",
       "categoria": "riesgo",
       "ambito": "Mundo",
-      "titulo": "Si usas Ledger con Bitcoin Taproot, mira tu versión hoy",
-      "resumen": "Ledger avisa de que, si usas cuentas Bitcoin Taproot (bc1p) y enviaste bitcoin con una versión de su aplicación anterior a la 2.6.0, toda la cuenta puede estar en riesgo y hay que mover los fondos. Las cuentas que solo han recibido no lo están. The Block lo contó el 11/12.",
-      "porQueImporta": "Afecta a una versión concreta de una aplicación, no a la red Bitcoin. Si tienes un Ledger, el paso es actualizar la aplicación a la 2.6.0 y seguir el aviso oficial de Ledger.",
+      "titulo": "Una app australiana bloquea el dinero de 10.579 clientes",
+      "resumen": "Según The Block, la app australiana Bamboo, de cripto y metales, suspendió el 14/12 las retiradas y las operaciones de unos 10.579 clientes, con unos 28,3 millones de dólares australianos (18,4 millones de dólares). Su operador entró en administración voluntaria tras la quiebra de un proveedor y la caída de las cripto.",
+      "porQueImporta": "Aún no se sabe cuánto recuperarán los clientes. Es el riesgo del intermediario: aunque el activo exista, si quien lo guarda cae, el dinero se puede quedar bloqueado. Por eso importa saber quién custodia y cómo.",
       "en": {
-        "titulo": "Using Ledger with Bitcoin Taproot? Check your version",
-        "resumen": "Ledger warns that if you use Bitcoin Taproot (bc1p) accounts and sent bitcoin with a version of its app older than 2.6.0, the whole account may be at risk and funds should be moved. Accounts that have only received are not at risk. The Block reported it on 11/12.",
-        "porQueImporta": "It affects one specific app version, not the Bitcoin network. If you have a Ledger, the step is to update the app to 2.6.0 and follow Ledger’s official notice.",
-        "tituloInformativo": "Ledger warns of a flaw in Bitcoin app versions before 2.6.0 for Taproot accounts (The Block, 11/12)"
+        "titulo": "An Australian app freezes the money of 10,579 customers",
+        "resumen": "According to The Block, the Australian crypto and metals app Bamboo suspended withdrawals and trading on 14/12 for about 10,579 customers, holding about 28.3 million Australian dollars (18.4 million US dollars). Its operator entered voluntary administration after a provider’s insolvency and the crypto downturn.",
+        "porQueImporta": "How much customers will recover is not yet known. It is intermediary risk: even if the asset exists, if whoever holds it fails, money can be frozen. That is why who holds it, and how, matters.",
+        "tituloInformativo": "The Block: Australian app Bamboo halts withdrawals and trading for 10,579 customers on 14/12 after entering voluntary administration"
       },
       "fuente": {
-        "nombre": "Ledger, aviso de seguridad, y The Block (11/12/2026)",
-        "url": "https://support.ledger.com/es/article/Ledger-security-update-Bitcoin-Taproot",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "Ledger avisa de un fallo en versiones de su aplicación de Bitcoin anteriores a la 2.6.0 para cuentas Taproot (The Block, 11/12)"
-    },
-    {
-      "id": "banco-francia-dinero-central-valores-token",
-      "fecha": "2026-12-11",
-      "seccion": "hoy",
-      "categoria": "regulacion",
-      "ambito": "UE",
-      "titulo": "El Banco de Francia quiere tokens pagados en euros del BCE",
-      "resumen": "El Banco de Pagos Internacionales publicó el 11/12 un discurso del primer subgobernador del Banco de Francia, del 27/11: liga la tokenización a la integración financiera europea, pide liquidarla en dinero de banco central y avisa del riesgo de una dolarización digital.",
-      "porQueImporta": "Es un discurso, no una decisión. Explica la apuesta europea: infraestructuras como Pontes para liquidar valores en token con euros del banco central, que se van ampliando poco a poco.",
-      "en": {
-        "titulo": "Bank of France wants tokens settled in central bank euros",
-        "resumen": "The Bank for International Settlements published on 11/12 a speech by the First Deputy Governor of the Bank of France, given on 27/11: it links tokenization to European financial integration, calls for settlement in central bank money and warns of the risk of digital dollarisation.",
-        "porQueImporta": "It is a speech, not a decision. It explains Europe’s approach: infrastructures such as Pontes to settle tokenized securities in central bank euros, being expanded step by step.",
-        "tituloInformativo": "The BIS publishes on 11/12 a Bank of France speech (27/11) on tokenization and settlement in central bank money"
-      },
-      "fuente": {
-        "nombre": "Banco de Pagos Internacionales, discurso del Banco de Francia publicado el 11/12/2026",
-        "url": "https://www.bis.org/speeches/20261211-innovation-payments-and-finance",
-        "tipo": "organismo"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "El BPI publica el 11/12 un discurso del Banco de Francia (27/11) sobre tokenización y liquidación en dinero de banco central"
-    },
-    {
-      "id": "prypco-adi-chain-tokenizacion-inmobiliaria-emiratos",
-      "fecha": "2026-12-11",
-      "seccion": "hoy",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Pisos de Dubái en token: PRYPCO amplía permisos con ADI",
-      "resumen": "Según Unlock Blockchain, PRYPCO firmó una alianza exclusiva con ADI Chain para tokenizar inmuebles en Emiratos y amplió su autorización del regulador de Dubái (VARA) para emitir activos virtuales y no solo intermediar. El registro de VARA la lista para clientes minoristas, cualificados e institucionales.",
-      "porQueImporta": "Que amplíe permisos no significa que todos sus proyectos estén abiertos a cualquiera: sus propias condiciones exigen requisitos. RWAdar no ha comprobado si se puede invertir desde España.",
-      "en": {
-        "titulo": "Dubai flats as tokens: PRYPCO widens licences with ADI",
-        "resumen": "According to Unlock Blockchain, PRYPCO signed an exclusive partnership with ADI Chain to tokenize real estate in the UAE and expanded its authorisation from Dubai’s regulator (VARA) to issue virtual assets, alongside its broker-dealer service. VARA’s register lists it for retail, qualified and institutional clients.",
-        "porQueImporta": "Wider licences do not mean all its projects are open to anyone: its own terms set requirements. RWAdar has not checked whether it can be accessed from Spain.",
-        "tituloInformativo": "Unlock Blockchain: PRYPCO partners with ADI Chain and expands its VARA authorisation to issue virtual assets (11/12)"
-      },
-      "fuente": {
-        "nombre": "Unlock Blockchain, información del 11/12/2026",
-        "url": "https://www.unlock-bc.com/en/prypco-tokenization-adi-chain-rwa-strategy",
+        "nombre": "The Block, información del 14/12/2026",
+        "url": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
         "tipo": "medio"
       },
       "consultadaEl": "2026-12-14",
-      "tituloInformativo": "Unlock Blockchain: PRYPCO firma una alianza con ADI Chain y amplía su autorización de VARA para emitir activos virtuales (11/12)"
-    },
-    {
-      "id": "lseg-broadridge-repos-en-cadena",
-      "fecha": "2026-12-10",
-      "seccion": "hoy",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "La Bolsa de Londres lleva su dinero digital a los repos",
-      "resumen": "LSEG y Broadridge anunciaron el 10/12 que integrarán DiSH, el sistema de LSEG para mover dinero de banco comercial las 24 horas, en DLR, la plataforma de repos en cadena de Broadridge, que procesó una media de 397.000 millones de dólares al día en noviembre.",
-      "porQueImporta": "Los 397.000 millones son operaciones diarias de préstamos con garantía, no activos tokenizados. Muestra a grandes infraestructuras de mercado llevando a la cadena la financiación del día a día.",
-      "en": {
-        "titulo": "LSEG brings its digital cash to on-chain repos",
-        "resumen": "LSEG and Broadridge announced on 10/12 they will integrate DiSH, LSEG’s system to move commercial bank money around the clock, into DLR, Broadridge’s on-chain repo platform, which processed an average of 397 billion dollars a day in November.",
-        "porQueImporta": "The 397 billion is daily secured lending activity, not tokenized assets. It shows major market infrastructures bringing day-to-day financing on-chain.",
-        "tituloInformativo": "LSEG and Broadridge announce on 10/12 they will integrate DiSH into the DLR repo platform (397 billion average daily in November)"
-      },
-      "fuente": {
-        "nombre": "LSEG, comunicado del 10/12/2026",
-        "url": "https://www.lseg.com/en/media-centre/press-releases/2026/lseg-and-broadridge-announce-strategic-collaboration-to-advance-onchain-capital-markets",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "LSEG y Broadridge anuncian el 10/12 que integrarán DiSH en la plataforma de repos DLR (397.000 millones de media diaria en noviembre)"
-    },
-    {
-      "id": "kfw-1000-millones-bonos-dlt-2027",
-      "fecha": "2026-12-07",
-      "seccion": "hoy",
-      "categoria": "mercado",
-      "ambito": "UE",
-      "titulo": "El banco público alemán emitirá 1.000 millones en token",
-      "resumen": "KfW, el banco público de desarrollo de Alemania, publicó el 07/12 su plan de financiación para 2027: entre 90.000 y 95.000 millones de euros en los mercados, de los que al menos 1.000 millones serán bonos emitidos con tecnología de registro distribuido según la ley alemana de valores electrónicos.",
-      "porQueImporta": "Sería la primera vez que KfW emite un valor en token de gran tamaño. Es un plan, no una emisión hecha, y va dirigido a inversores institucionales. Quiere usar Pontes, la vía del Eurosistema para liquidar en dinero de banco central.",
-      "en": {
-        "titulo": "Germany’s public bank plans 1 billion in tokenized bonds",
-        "resumen": "KfW, Germany’s public development bank, published its 2027 funding plan on 07/12: 90 to 95 billion euros in the markets, of which at least 1 billion will be bonds issued using distributed ledger technology under the German Electronic Securities Act.",
-        "porQueImporta": "It would be the first time KfW issues a large-volume tokenized security. It is a plan, not a completed issue, and aimed at institutional investors. It intends to use Pontes, the Eurosystem’s route for settlement in central bank money.",
-        "tituloInformativo": "KfW publishes its 2027 plan on 07/12: at least 1 billion euros in bonds issued using DLT"
-      },
-      "fuente": {
-        "nombre": "KfW, comunicado del 07/12/2026",
-        "url": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/Pressemitteilungen-Details_916736.html",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "KfW publica el 07/12 su plan para 2027: al menos 1.000 millones de euros en bonos emitidos con tecnología DLT"
+      "tituloInformativo": "The Block: la app australiana Bamboo suspende el 14/12 retiradas y operaciones de 10.579 clientes tras entrar en administración voluntaria"
     }
   ]
 }

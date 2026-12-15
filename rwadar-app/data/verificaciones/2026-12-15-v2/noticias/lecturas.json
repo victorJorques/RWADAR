@@ -1,0 +1,202 @@
+{
+ "n01-bdf-pythagore": {
+  "url": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
+  "horaUtc": "2026-12-15T14:58:11Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n01-bdf-pythagore.txt",
+  "sha256": "941f4354f273baa89fdbd341013dc2a8baac8af8ebebf643d65555209b1c943e",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "n01-bdf-pythagore-chromium": {
+  "url": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
+  "horaUtc": "2026-12-15T14:55:27Z",
+  "http": 403,
+  "archivo": "(sin copia: sobrescrita por la lectura siguiente)",
+  "sha256": "9df767b56478a462d000a8574ad3725b300b25f961296a984a2dbbbd4a2968f8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n01-bdf-pythagore-fr": {
+  "url": "https://www.banque-france.fr/fr/communiques-de-presse/la-banque-de-france-et-euroclear-introduisent-les-titres-de-dette-court-terme-tokenises-sur-le",
+  "horaUtc": "2026-12-15T14:58:12Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n01-bdf-pythagore-fr.txt",
+  "sha256": "2bff8623bcf2880c98061d68b29e5f4ad39287efefa70d2c400a0181369f4cdd",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "n02-boe-stablecoins": {
+  "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+  "horaUtc": "2026-12-15T14:58:13Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n02-boe-stablecoins.txt",
+  "sha256": "98cefa3448449e7d7df099ad891d790c161a6118342bba0e517ec55a3de9698e",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "n02-boe-stablecoins-chromium": {
+  "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+  "horaUtc": "2026-12-15T14:55:32Z",
+  "http": 403,
+  "archivo": "(sin copia: sobrescrita por la lectura siguiente)",
+  "sha256": "7e98f99543500b019614d312a15d5e7b4571449c0b23a379bd04f297f6561595",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n03-nantx-bizwire": {
+  "url": "https://www.financialcontent.com/article/bizwire-2026-12-15-nant-global-finance-announces-nantx-the-first-ever-nms-ats-for-exchange-listed-digital-asset-securities",
+  "horaUtc": "2026-12-15T14:55:37Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n03-nantx-bizwire.txt",
+  "sha256": "d47f051c76bda5cb6b9da4b8ce8e47486b1c1e57e11636c193278afe868d153f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n03-sec-arkonis": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1438952/000143895226000010/Public.pdf",
+  "horaUtc": "2026-12-15T14:58:13Z",
+  "http": 403,
+  "archivo": "(fuera de Git) fuentes/n03-sec-arkonis.txt",
+  "sha256": "e36138b906ab3d96948b418aaab0ee93a390bbfac183ff3e8336d2d86fd09d2e",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "n03-sec-arkonis-chromium": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1438952/000143895226000010/Public.pdf",
+  "horaUtc": "2026-12-15T14:56:52Z",
+  "http": 403,
+  "archivo": "(sin copia: sobrescrita por la lectura siguiente)",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: Command failed: pdftotext -layout /tmp/claude-0/s/142405598044/scratchpad/noticias/fuentes/.n03-sec-arkonis.pdf -"
+ },
+ "n04-wam-shuaa": {
+  "url": "https://www.wam.ae/en/article/c3riyyu-shuaa-capital-collaborate-with-finstreet-adi-ddsc",
+  "horaUtc": "2026-12-15T14:55:43Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n04-wam-shuaa.txt",
+  "sha256": "c3dca0cf01156a21a8561806e83528dc11cfd8c0fec3302cffb1b3c6aa4dd874",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n05-bma-registro": {
+  "url": "https://www.bma.bm/regulated-entities",
+  "horaUtc": "2026-12-15T14:59:41Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n05-bma-registro.txt",
+  "sha256": "12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión; solo la fila del registro que contiene «OpenEden Digital Limited» (página entera: 6382921 bytes, SHA-256 3b51dbe35e405da75695cb02486b92f989b4b18021026bb937e25b6e8c5d5c5d)"
+ },
+ "n05-openeden-hybond": {
+  "url": "https://openeden.com/hybond",
+  "horaUtc": "2026-12-15T14:55:58Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n05-openeden-hybond.txt",
+  "sha256": "0ac6f0886a89836a63ad62f6df62b245d93f8d2858bb1022848af393c50ea20d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n05-openeden-news": {
+  "url": "https://openeden.com/news/openeden-bma-class-f-digital-asset-business-license/",
+  "horaUtc": "2026-12-15T14:55:50Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n05-openeden-news.txt",
+  "sha256": "e7b857652a0e8bfdbfaf7ff1b1922abeedb9eb60d797d4527f2f906b39b2b1d1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n06-zama": {
+  "url": "https://www.zama.org/post/zama-is-now-multichain-bringing-confidentiality-to-the-bnb-chain-ecosystem",
+  "horaUtc": "2026-12-15T14:56:03Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n06-zama.txt",
+  "sha256": "2f563139467217241633d2b532829ac3c09d385105a1543f58336b9772ff71e7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n07-govinfo-fdic": {
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25361.htm",
+  "horaUtc": "2026-12-15T14:56:07Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n07-govinfo-fdic.txt",
+  "sha256": "cb4df673ea94bb53bea8acef2212af86a609c9e2ed80247afe1c9b357197ea70",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n08-parlamento-api-convocatoria": {
+  "url": "https://committees-api.parliament.uk/api/SubmissionPeriod/4040",
+  "horaUtc": "2026-12-15T14:59:14Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n08-parlamento-api-convocatoria.txt",
+  "sha256": "bb186c3509b3d0606c21b0a569dc745f790babc319014d8ec974ae50a9727fe3",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "n08-parlamento-api-investigacion": {
+  "url": "https://committees-api.parliament.uk/api/CommitteeBusiness/10194",
+  "horaUtc": "2026-12-15T14:59:14Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n08-parlamento-api-investigacion.txt",
+  "sha256": "f21fd3b9f4e51069c72bc2898cf14b25deca795211ec9e695c3e86e0985354ed",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "n08-parlamento-uk": {
+  "url": "https://committees.parliament.uk/committee/158/treasury-committee/news/219771/stablecoins-tokenisation-and-the-digital-pound-new-inquiry-on-digital-assets-in-financial-services-launches/",
+  "horaUtc": "2026-12-15T14:58:13Z",
+  "http": 403,
+  "archivo": "(fuera de Git) fuentes/n08-parlamento-uk.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "n08-parlamento-uk-chromium": {
+  "url": "https://committees.parliament.uk/committee/158/treasury-committee/news/219771/stablecoins-tokenisation-and-the-digital-pound-new-inquiry-on-digital-assets-in-financial-services-launches/",
+  "horaUtc": "2026-12-15T14:56:12Z",
+  "http": 403,
+  "archivo": "(sin copia: sobrescrita por la lectura siguiente)",
+  "sha256": "1b9740c13c81e389e0459f5c0e412882b3772610f6126baccc6b272c6438af7f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n09-hkex-ccnd": {
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121400258.pdf",
+  "horaUtc": "2026-12-15T14:56:13Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n09-hkex-ccnd.txt",
+  "sha256": "2131993808282e47399595675beb5a003e47fe1e826131eea90512cceb80a8c8",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "n10-appstore-limo": {
+  "url": "https://apps.apple.com/co/app/limo/id6816293939",
+  "horaUtc": "2026-12-15T14:56:23Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n10-appstore-limo.txt",
+  "sha256": "af2bc0065328bcc447a68ddf8e3bd6ee204ec16c30a2ec5b410c088c63ea6da5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n10-dinari": {
+  "url": "https://dinari.com/blog/dinari-and-limo-expand-access-to-tokenized-u-s-equities-starting-in-colombia",
+  "horaUtc": "2026-12-15T14:56:18Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n10-dinari.txt",
+  "sha256": "4a443fc3698dbb1b9e25b50d5789416437132b17657d256a6d42aab0b8c4f7cf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n11-occ-boletin": {
+  "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html",
+  "horaUtc": "2026-12-15T14:56:40Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n11-occ-boletin.txt",
+  "sha256": "f62eeb3be1c190fe3786d9f0301219c46f4bf8aa060c588b6ab821272e4f1480",
+  "nota": "texto visible con Chromium, sin sesión. Ojo: esa lectura devolvió la portada de occ.gov, no el boletín 2026-65; el boletín no se ha leído y no se cita (la noticia se apoya solo en el comunicado nr-occ-2026-115)"
+ },
+ "n11-occ-nr": {
+  "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+  "horaUtc": "2026-12-15T14:56:29Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n11-occ-nr.txt",
+  "sha256": "08f0fa94689fb38d7e3b2bfde4392ab95c7f490c3bb8353a6ad7cdc725635948",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n12-jimin": {
+  "url": "https://www.jimin.jp/news/policy/214853.html",
+  "horaUtc": "2026-12-15T14:56:45Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n12-jimin.txt",
+  "sha256": "5eb6d88fbc6bf46f850bd1e9955e66b98f1f3a0ea89f28e07d16c41231b9087e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n13-assemblee": {
+  "url": "https://questions.assemblee-nationale.fr/q17/17-20490QE.htm",
+  "horaUtc": "2026-12-15T14:56:52Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n13-assemblee.txt",
+  "sha256": "3175b21fb0bbfc04a405144b1e9b09479d3117380331d980ff7d7e8cd57af406",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}
