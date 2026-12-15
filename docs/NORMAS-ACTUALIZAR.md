@@ -113,6 +113,8 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 - **Solo lo de hoy:** un aviso de noticias solo si su fuente la fecha hoy. Si no hay nada de hoy, el turno lleva lo
   que RWAdar hizo hoy o se queda vacío.
 - **La campana solo enseña y cuenta lo de hoy.**
+- **La campana no prueba que llegue al móvil** (15/12). Si a Víctor no le salta, «Avisos a registrados (base)» ›
+  `prueba-webpush` dice si su móvil está apuntado; si no, se activa en su iPhone: Perfil › «Activar notificaciones».
 - **Gancho de verdad:** lo que el lector se pierde es enterarse.
   - Nada que no esté publicado, sin promesas y sin invitar a invertir.
   - Sin dar a entender que se puede comprar lo que no se ha comprobado.

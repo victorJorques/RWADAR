@@ -5692,19 +5692,19 @@ const Cuenta = (function(){
    d.setAttribute('aria-labelledby','avisosDialogoTit');
    d.innerHTML='<div class="escaparate-dialogo-marco"><header class="avisos-dialogo-cab"><div><span>Tu cuenta</span>'+
     '<h2 id="avisosDialogoTit">Tus avisos</h2></div><button type="button" data-cerrar-avisos aria-label="Cerrar">×</button></header>'+
-    '<div class="avisos-dialogo-cuerpo"><div id="avisosDialogoLista"></div></div>'+
+    '<div class="avisos-dialogo-cuerpo"><p class="avisos-falta-push" id="avisosDialogoFalta" role="status" hidden></p><div id="avisosDialogoLista"></div></div>'+
     '<div class="avisos-dialogo-pie">'+
     '<p class="avisos-baja" id="avisosDialogoBaja">¿No quieres estos avisos? Desactívalos en Perfil o en los ajustes del móvil.</p>'+
     '<button type="button" class="avisos-gestionar" data-avisos-gestionar>Notificaciones y avisos en Perfil</button></div></div>';
    d.addEventListener('click',e=>{
     if(e.target===d||(e.target.closest&&e.target.closest('[data-cerrar-avisos]')))d.close();
-    else if(e.target.closest&&e.target.closest('[data-avisos-gestionar]')){d._origen=null;d.close();irAPerfilAvisos();}
+    else if(e.target.closest&&e.target.closest('[data-avisos-gestionar],[data-avisos-falta]')){d._origen=null;d.close();irAPerfilAvisos();}
    });
    d.addEventListener('close',()=>{if(d._origen&&document.contains(d._origen))d._origen.focus({preventScroll:true});});
    document.body.appendChild(d);
   }
   d._origen=origen||null;
-  pintarBandeja();
+  pintarBandeja();pintarFaltaPush();
   if(!d.open){if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');}
   const cerrarBoton=d.querySelector('[data-cerrar-avisos]');if(cerrarBoton)cerrarBoton.focus({preventScroll:true});
   /* Al ver la bandeja, todo visto: el service worker y el icono, a 0. */
@@ -5721,6 +5721,51 @@ const Cuenta = (function(){
   /* Sin sesión (14/11/2026): los avisos publicados y la baja de este móvil. */
   if(AVISOS_SIN_CUENTA_DISPONIBLE){abrirAvisosSinCuenta();return;}
   aviso('Entra en tu cuenta para ver tus avisos. ¿No quieres estos avisos? Desactívalos en Perfil o en los ajustes del móvil.');
+ }
+ /* 15/12/2026 (Víctor, al no saltarle en el iPhone el aviso de las 18 h:
+    «revísalo», «arréglalo»): la campana enseña los avisos de hoy aunque este
+    móvil no reciba las notificaciones, y nada lo decía. Si se sabe que no las
+    recibe, se dice arriba de la lista, con el camino a Perfil (activarlas pide
+    un toque allí: iOS solo da el permiso dentro del gesto). En escritorio, sin
+    soporte, mientras se comprueba o con el envío en pausa no se dice nada.
+    Devuelve '' (recibe, o no se sabe), 'no', 'instalar-ios' o 'denegado'. */
+ function faltaPush(modo){
+  try{
+   if(modo==='cuenta'){
+    /* Con las notificaciones sin cuenta activas en este móvil, le llegan por ahí. */
+    if(AVISOS_SIN_CUENTA_DISPONIBLE&&estadoSinCuenta()==='activo')return '';
+    if(!AVISOS_WEBPUSH_DISPONIBLE||push.cuenta!==versionCuenta||push.ocupado||!novedades||!novedades.push_activo)return '';
+    const est=push.estado;
+    if(est==='activo')return novedadesActivas()?'':'no';
+    if(est==='instalar-ios')return est;
+    if(est==='denegado'||est==='denegado-navegador')return 'denegado';
+    return est==='disponible'||est==='falta-permiso'?'no':'';
+   }
+   if(modo==='publico'&&AVISOS_SIN_CUENTA_DISPONIBLE){
+    const est=estadoSinCuenta();
+    if(est==='instalar-ios')return est;
+    if(est==='denegado'||est==='denegado-navegador')return 'denegado';
+    return (est==='disponible'||est==='texto-nuevo')&&sc.servicio!==false?'no':'';
+   }
+  }catch(e){}
+  return '';
+ }
+ function pintarFaltaPush(){
+  if(typeof document==='undefined')return;
+  const textos={
+   'no':'Aquí no tienes activadas las notificaciones de RWAdar: estos avisos no te saltan en la pantalla.',
+   'instalar-ios':'En el iPhone, las notificaciones de RWAdar solo llegan si la abres desde su icono en la pantalla de inicio.',
+   'denegado':'Las notificaciones de RWAdar están bloqueadas aquí: estos avisos no te saltan en la pantalla.'
+  };
+  const botones={'no':'Activarlas en Perfil','instalar-ios':'Ver cómo','denegado':'Ver cómo permitirlas'};
+  for(const [id,modo] of [['avisosDialogoFalta','cuenta'],['avisosScFalta','publico']]){
+   const p=$(id);if(!p)continue;
+   const k=modoCampana()===modo?faltaPush(modo):'';
+   const html=k?'<span>'+esc(textos[k])+'</span> <button type="button" class="avisos-falta-push-ir" data-avisos-falta>'+esc(botones[k])+'</button>':'';
+   /* Solo se toca lo que cambia (el traductor de la web reescribe el texto). */
+   if(p._falta!==k){p.innerHTML=html;p._falta=k;}
+   if(p.hidden!==!k)p.hidden=!k;
+  }
  }
  /* Perfil › Avisos: en el móvil, la pestaña Perfil; en escritorio, el panel de la cuenta. */
  function irAPerfilAvisos(){
@@ -5888,6 +5933,7 @@ const Cuenta = (function(){
    const quien=$(pre+'PushQuien');
    if(quien)quien.hidden=!(con&&(estado==='activo'||['disponible','pendiente','falta-permiso','comprobando'].includes(estado)));
   }
+  pintarFaltaPush();
  }
  async function cargarPush(){
   if(!AVISOS_WEBPUSH_DISPONIBLE||!identidadConfirmada||!ses)return;
@@ -6369,6 +6415,7 @@ const Cuenta = (function(){
   const quitar=$('avisosScDesactivar'),res=$('avisosScResultado');
   if(quitar){quitar.hidden=!(sc.suscrito||activa);quitar.disabled=sc.ocupado;}
   if(res){const m=sc.ocupado?'Un momento…':sc.mensaje;ponerTexto(res,m);res.hidden=!m;res.setAttribute('role',sc.error?'alert':'status');}
+  pintarFaltaPush();
  }
  /* Por qué no se ha podido activar: lo que dice el servidor o el paso del navegador. */
  function motivoSinCuenta(e,fase){
@@ -6550,7 +6597,7 @@ const Cuenta = (function(){
    d.setAttribute('aria-labelledby','avisosScDialogoTit');
    d.innerHTML='<div class="escaparate-dialogo-marco"><header class="avisos-dialogo-cab"><div><span>Fichas nuevas y novedades</span>'+
     '<h2 id="avisosScDialogoTit">Avisos de RWAdar</h2></div><button type="button" data-cerrar-avisos-sc aria-label="Cerrar">×</button></header>'+
-    '<div class="avisos-dialogo-cuerpo"><div id="avisosScLista"></div></div>'+
+    '<div class="avisos-dialogo-cuerpo"><p class="avisos-falta-push" id="avisosScFalta" role="status" hidden></p><div id="avisosScLista"></div></div>'+
     '<div class="avisos-dialogo-pie">'+
     '<p class="avisos-baja" id="avisosScBaja">¿No quieres estos avisos? Desactívalos aquí o en los ajustes del móvil.</p>'+
     '<p class="perfil-nota avisos-sc-resultado" id="avisosScResultado" role="status" hidden></p>'+
@@ -6558,14 +6605,16 @@ const Cuenta = (function(){
     '<button type="button" class="avisos-gestionar" data-avisos-sc-perfil>Notificaciones y avisos en Perfil</button></div></div>';
    d.addEventListener('click',e=>{
     if(e.target===d||(e.target.closest&&e.target.closest('[data-cerrar-avisos-sc]')))d.close();
-    else if(e.target.closest&&e.target.closest('[data-avisos-sc-perfil]')){d._origen=null;d.close();irAPerfilAvisos();}
+    else if(e.target.closest&&e.target.closest('[data-avisos-sc-perfil],[data-avisos-falta]')){d._origen=null;d.close();irAPerfilAvisos();}
    });
    d.addEventListener('close',()=>{listaSC.sinLeerVista=null;if(d._origen&&document.contains(d._origen))d._origen.focus({preventScroll:true});});
    document.body.appendChild(d);
   }
   d._origen=origen||null;
   if(!d.open)listaSC.sinLeerVista=null;
-  pintarListaSC();pintarSinCuenta();
+  pintarListaSC();pintarSinCuenta();pintarFaltaPush();
+  /* Sin pasar por Perfil, el estado de este móvil aún no se sabe: se pide (y se repinta al llegar). */
+  verSinCuenta();
   if(!d.open){if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');}
   const cerrarBoton=d.querySelector('[data-cerrar-avisos-sc]');if(cerrarBoton)cerrarBoton.focus({preventScroll:true});
   /* Visto: lo publicado, leído en este navegador; el número del icono y el del service worker, a 0. */

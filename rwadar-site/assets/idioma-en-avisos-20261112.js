@@ -10,6 +10,13 @@
 (function(raiz){const extra={
   // Campana de la cabecera y su diálogo.
   "Tus avisos": "Your notices",
+  // Arriba de la lista, si este móvil no recibe las notificaciones (15/12/2026).
+  "Aquí no tienes activadas las notificaciones de RWAdar: estos avisos no te saltan en la pantalla.": "RWAdar notifications are not turned on here: these notices do not pop up on your screen.",
+  "En el iPhone, las notificaciones de RWAdar solo llegan si la abres desde su icono en la pantalla de inicio.": "On iPhone, RWAdar notifications only arrive if you open it from its Home Screen icon.",
+  "Las notificaciones de RWAdar están bloqueadas aquí: estos avisos no te saltan en la pantalla.": "RWAdar notifications are blocked here: these notices do not pop up on your screen.",
+  "Activarlas en Perfil": "Turn them on in Profile",
+  "Ver cómo": "See how",
+  "Ver cómo permitirlas": "See how to allow them",
   "Ver tus avisos": "See your notices",
   "Notificaciones y avisos en Perfil": "Notifications and notices in Profile",
   "Entra en tu cuenta para ver tus avisos. ¿No quieres estos avisos? Desactívalos en Perfil o en los ajustes del móvil.": "Sign in to see your notices. Don't want these notices? Turn them off in Profile or in your phone settings.",

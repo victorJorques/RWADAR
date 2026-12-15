@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-15 (revisión 8337a406: 167 plataformas y 76 ofertas; HYBOND y 4 plataformas nuevas: Pythagore, PDAX Bonds, KASE y Monetae; radar comprobado entero) y noticias del 15/12 (13 nuevas en Hoy, 24 en total)",
+  "nota": "Campana: aviso de que este móvil no tiene activadas las notificaciones (15/12, al no llegarle a Víctor el aviso de las 18 h). Catálogo sin cambios.",
   "revisionAprobada": {
-    "commit": "23fdffc441cb843c7f4760ef9d1923760019ba8a",
-    "contenidoSha256": "sha256:12963814266f99d8f077e62db69a8096483591264e5ae8b7da8c22bc4af00af5",
+    "commit": "17ea982586bbfc49ff6aa52b369aaeaae7c5a74b",
+    "contenidoSha256": "sha256:d8f0dc95faaed3ec3476a12e3445d9507b57dc35bdd3e6b12726df0eafdc3e23",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
