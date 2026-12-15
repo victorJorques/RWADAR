@@ -31,6 +31,8 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   - Las copias de Commons llevan el nombre del fotógrafo: se quedan fuera del repositorio, como en ciclos anteriores.
   - Al pasar una plataforma de documental a registro confirmado, revisar sus pruebas en `probar-web.mjs`.
   - Playwright contra rwadar.app: `waitUntil: 'networkidle'` no llega nunca; usar `load` y esperar.
+  - Para mirar la campana con Playwright, contexto con `serviceWorkers: 'block'`: en Chromium sin pantalla,
+    `clearAppBadge()` dentro del service worker (al abrir la campana) tumba la página. Es del navegador de prueba.
   - «Foto diaria» relanzada a las 14:53 UTC: la web sigue con la foto de las 03:06 (50.872 M$; el documento daba
     50.885 M$, un 0,03 % más).
 - **Avisos:** 3 en la cola, a las 18, 20 y 22 h: Pythagore y sus 8 emisores; stablecoins en libras y NantX; las 4
