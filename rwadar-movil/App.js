@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState, useCallback } from 'react';
-import { ActivityIndicator, Animated, AppState, FlatList, Linking, Modal, RefreshControl, StatusBar, StyleSheet, useWindowDimensions } from 'react-native';
+import { ActivityIndicator, Animated, AppState, FlatList, Linking, Modal, Platform, RefreshControl, StatusBar, StyleSheet, useWindowDimensions } from 'react-native';
 import { Alert, Pressable, ScrollView, Text, TextInput, View, SelectorIdioma, useIdioma, cargarIdiomaGuardado } from './componentes/Idioma';
 import { cambiarIdioma, traducir } from './lib/idioma';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
@@ -2324,11 +2324,15 @@ function Privacidad({ visible, onCerrar, onBorrar, borrando, estadoCuenta, idiom
                     </Text>
                     <Text style={e.privacidadParrafo}>
                       {pushNovedades
-                        ? 'Si activas «Notificaciones en este móvil», el sistema te pedirá permiso y se guarda en tu cuenta un identificador de entrega de este móvil y si es Android o iOS. Expo y Firebase Cloud Messaging lo usan para entregar cada notificación, que no lleva datos personales. Se borra al desactivarlas, al cerrar sesión con conexión, al borrar la cuenta o tras 180 días sin usar la app. Las instalaciones antiguas siguen desactivadas.'
+                        ? (Platform.OS === 'ios'
+                          // En el iPhone entrega Apple, no Firebase (15/12/2026, app de TestFlight).
+                          ? 'Si activas «Notificaciones en este móvil», el sistema te pedirá permiso y se guarda en tu cuenta un identificador de entrega de este móvil y si es Android o iOS. Expo y el servicio de notificaciones de Apple lo usan para entregar cada notificación, que no lleva datos personales. Se borra al desactivarlas, al cerrar sesión con conexión, al borrar la cuenta o tras 180 días sin usar la app. Las instalaciones antiguas siguen desactivadas.'
+                          : 'Si activas «Notificaciones en este móvil», el sistema te pedirá permiso y se guarda en tu cuenta un identificador de entrega de este móvil y si es Android o iOS. Expo y Firebase Cloud Messaging lo usan para entregar cada notificación, que no lleva datos personales. Se borra al desactivarlas, al cerrar sesión con conexión, al borrar la cuenta o tras 180 días sin usar la app. Las instalaciones antiguas siguen desactivadas.')
                         : 'Esta versión no solicita permisos push ni obtiene tokens: las notificaciones en el móvil llegan con la versión 1.4.2. Las instalaciones antiguas siguen desactivadas.'}
                     </Text>
-                    {/* Notificaciones sin cuenta (14/11/2026): en la primera pantalla, sin entrar. */}
-                    {AVISOS_SIN_CUENTA_ACTIVOS ? (
+                    {/* Notificaciones sin cuenta (14/11/2026): en la primera pantalla, sin entrar. Solo
+                        Android: la base no guarda iPhone sin cuenta (en el iPhone, la web; 15/12/2026). */}
+                    {AVISOS_SIN_CUENTA_ACTIVOS && Platform.OS !== 'ios' ? (
                       <Text style={e.privacidadParrafo}>
                         {'También puedes activar las notificaciones sin cuenta, en la primera pantalla de la app, sin entrar. Entonces se guarda solo un identificador de entrega de este móvil, con la versión del texto que aceptaste, el idioma, dónde las activaste y las fechas; sin nombre ni correo. Se borra al desactivarlas, al quitar el permiso en los ajustes del móvil o tras 180 días sin abrir la app. Al cerrar sesión siguen; al desactivar aquí «Notificaciones en este móvil» se quitan también. Más en la privacidad de la web, apartado 6.'}
                       </Text>

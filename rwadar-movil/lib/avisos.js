@@ -69,12 +69,14 @@ export function slugDesdeRespuestaAviso(respuesta) {
   return /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) ? slug : null;
 }
 
-/* En el iPhone, la app no recibe notificaciones (no hay cuenta de Apple
-   Developer ni envío a Apple desde Expo): llegan con la web añadida a la
-   pantalla de inicio, por Web Push (15/12/2026, Víctor no podía pulsar la
-   casilla y la app le decía «llegan con la versión 1.4.2»). */
+/* En un iPhone con una app anterior a la 1.4.3 (o sin versión legible) no se
+   activan aquí: llegan con la web añadida a la pantalla de inicio, por Web
+   Push (15/12/2026, Víctor no podía pulsar la casilla y la app le decía
+   «llegan con la versión 1.4.2»). */
 export const AVISOS_IPHONE_WEB = Object.freeze({
   texto: 'En el iPhone, las notificaciones de RWAdar llegan con la web, no con esta app: abre rwadar.app en Safari, pulsa Compartir › «Añadir a pantalla de inicio», ábrela desde ese icono y actívalas en Perfil.',
+  // Sin cuenta, la base solo guarda móviles Android (36_avisos_sin_cuenta.sql): en el iPhone, la web.
+  sinCuenta: 'En el iPhone, sin cuenta, las notificaciones de RWAdar llegan con la web: abre rwadar.app en Safari, pulsa Compartir › «Añadir a pantalla de inicio» y actívalas desde ese icono. Con una cuenta también llegan a esta app.',
   boton: 'Abrir rwadar.app en Safari',
   enlace: 'https://rwadar.app/',
 });
@@ -82,11 +84,11 @@ export const AVISOS_IPHONE_WEB = Object.freeze({
 /* Capacidad del binario instalado para las notificaciones de novedades: la
    1.4.1 (código 23) bloquea POST_NOTIFICATIONS y no lleva Firebase. Solo se
    lee runtimeVersion de expo-updates; por debajo del código 24 nunca se llama
-   al SDK de notificaciones. */
+   al SDK de notificaciones. En el iPhone, desde la 1.4.3 (15/12/2026). */
 export function capacidadPushNovedades() {
   if (!NOVEDADES_ACTIVAS || (Platform.OS !== 'android' && Platform.OS !== 'ios')) return false;
   try {
-    return capacidadPushNativa(require('expo-updates').runtimeVersion);
+    return capacidadPushNativa(require('expo-updates').runtimeVersion, Platform.OS);
   } catch {
     return false;
   }

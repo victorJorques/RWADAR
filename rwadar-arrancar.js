@@ -68,6 +68,7 @@ const mal   = t => console.log('  ' + rojo('FALLA') + ' ' + t);
     'og.png','rwadar.csv','sitemap.xml','robots.txt',
     '404.html','_headers','_redirects','.well-known','assets',
     'manifest.webmanifest','sw.js','icono-192.png','icono-512.png','icono-maskable-512.png',
+    'apple-touch-icon.png','apple-touch-icon-precomposed.png',
     'google6b2e3e5f58b7e557.html','c9417d2d5003bb9a41fee63c7f5ec00f.txt',
   ];
   const hay = fs.readdirSync(SITIO);

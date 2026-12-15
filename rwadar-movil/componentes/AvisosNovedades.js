@@ -65,6 +65,9 @@ const sinSesion = (error) => error?.code === 'sin_sesion' || error?.status === 4
 // Qué se guarda al activar «Notificaciones en este móvil», quién lo recibe y
 // cuándo se borra (revisión legal del 06/11/2026).
 const TEXTO_MOVIL = 'Al activarlas, el sistema te pedirá permiso. Guardamos en tu cuenta un identificador de este móvil para entregarte las notificaciones (lo reciben Expo y Google). Se borra al desactivarlas, al cerrar sesión con conexión, al borrar la cuenta o tras 180 días sin usar la app.';
+// En el iPhone no interviene Google: entrega Apple (como dice Privacidad, apartado 6).
+const TEXTO_MOVIL_IOS = 'Al activarlas, el sistema te pedirá permiso. Guardamos en tu cuenta un identificador de este móvil para entregarte las notificaciones (lo reciben Expo y Apple). Se borra al desactivarlas, al cerrar sesión con conexión, al borrar la cuenta o tras 180 días sin usar la app.';
+const textoMovilPermiso = () => (Platform.OS === 'ios' ? TEXTO_MOVIL_IOS : TEXTO_MOVIL);
 // Primera capa junto a «Notificaciones en este móvil»: el «latido» de
 // Firebase que sale hacia Google al activarlas. Texto exacto del anexo legal
 // (docs/legal/ANEXO-NOTIFICACIONES-2026-11-12.md, 2.4): sin él no vale el
@@ -311,7 +314,7 @@ function textoMovil(movil, servidor) {
     case 'no-registrado':
       return MENSAJES.noRegistrado;
     case 'disponible':
-      return TEXTO_MOVIL;
+      return textoMovilPermiso();
     case 'activo':
       return servidor?.novedades
         ? 'Este móvil recibe las notificaciones de RWAdar.'
@@ -405,7 +408,7 @@ export function PanelAvisosNovedades({ estado, onAlternarNovedades, onAlternarMo
         ? <Boton texto={AVISOS_IPHONE_WEB.boton} onPress={() => { Linking.openURL(AVISOS_IPHONE_WEB.enlace).catch(() => {}); }} />
         : null}
       {/* Volver a activarlas vuelve a guardar el identificador: se explica igual. */}
-      {movil?.estado === 'no-registrado' ? <Text style={s.nota}>{TEXTO_MOVIL}</Text> : null}
+      {movil?.estado === 'no-registrado' ? <Text style={s.nota}>{textoMovilPermiso()}</Text> : null}
       {/* El latido de Firebase, junto al interruptor y tras el identificador
           («envía también»). También con ellas activadas. No en la 1.4.1 ni en
           un dispositivo que no puede recibirlas: ahí no se activan. Solo en

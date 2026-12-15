@@ -144,7 +144,7 @@ test('con la 1.4.2 los dos canales llevan el nombre en el idioma de la app; en i
       ['novedades', 'RWAdar news', 'New listings on the radar and news about the website and the app.'],
     ]);
   } finally { e.restaurar(); await idioma.cambiarIdioma('es'); }
-  const ios = avisos({ runtime: '1.4.2(24)', os: 'ios', sistema: sdk({ permiso: { granted: true } }) });
+  const ios = avisos({ runtime: '1.4.3(1)', os: 'ios', sistema: sdk({ permiso: { granted: true } }) });
   try {
     assert.equal((await ios.modulo.obtenerTokenNovedades({ solicitarPermiso: false })).ok, true);
     assert.equal(ios.sistema.llamadas.some(([n]) => n === 'canal'), false);

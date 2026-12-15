@@ -95,7 +95,21 @@ function tokenPushValido(valor) {
 
 // Capacidad del binario instalado, con la política nativeVersion «1.4.1(23)».
 // Nunca se deduce de expo-application.
-function capacidadPushNativa(runtimeVersion) {
+// En Android cuenta el código (la 1.4.1, código 23, no lleva Firebase ni el
+// permiso de notificaciones). En el iPhone el código es el de compilación de
+// Apple (empieza en 1) y no dice nada de eso: cuenta la versión. La primera de
+// iPhone (TestFlight, 15/12/2026) es la 1.4.3 y ya lleva expo-notifications.
+const VERSION_IOS_PUSH_MINIMA = Object.freeze([1, 4, 3]);
+function capacidadPushNativa(runtimeVersion, plataforma = 'android') {
+  if (plataforma === 'ios') {
+    const partes = /^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\(\d{1,7}\)$/.exec(String(runtimeVersion || ''));
+    if (!partes) return false;
+    for (let i = 0; i < 3; i += 1) {
+      const v = Number(partes[i + 1]);
+      if (v !== VERSION_IOS_PUSH_MINIMA[i]) return v > VERSION_IOS_PUSH_MINIMA[i];
+    }
+    return true;
+  }
   const codigo = codigoNativoInstalado(runtimeVersion);
   return Number.isInteger(codigo) && codigo >= CODIGO_PUSH_MINIMO;
 }

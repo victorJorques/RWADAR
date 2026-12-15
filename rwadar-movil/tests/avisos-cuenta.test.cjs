@@ -120,6 +120,17 @@ test('la capacidad push sale de runtimeVersion: la 1.4.1 (23) no, la 1.4.2 (24) 
   for (const raro of [null, undefined, '', '1.4.2', '24', 'exposdk:57.0.0', '1.4.2(24) ', '1.4.2(24a)']) {
     assert.equal(a.capacidadPushNativa(raro), false, String(raro));
   }
+  // En el iPhone el código es el de compilación de Apple (empieza en 1): cuenta la versión, desde la 1.4.3 (TestFlight).
+  assert.equal(a.capacidadPushNativa('1.4.3(1)', 'ios'), true);
+  assert.equal(a.capacidadPushNativa('1.4.3(7)', 'ios'), true);
+  assert.equal(a.capacidadPushNativa('1.5.0(1)', 'ios'), true);
+  assert.equal(a.capacidadPushNativa('2.0.0(1)', 'ios'), true);
+  assert.equal(a.capacidadPushNativa('1.4.2(24)', 'ios'), false);
+  assert.equal(a.capacidadPushNativa('1.3.9(99)', 'ios'), false);
+  for (const raro of [null, undefined, '', '1.4.3', 'exposdk:57.0.0', '1.4.3(1) ', '1.4.3(1a)']) {
+    assert.equal(a.capacidadPushNativa(raro, 'ios'), false, 'ios ' + String(raro));
+  }
+  assert.equal(a.capacidadPushNativa('1.4.3(1)', 'android'), false, 'en Android sigue contando el código');
   const fuente = fs.readFileSync(path.join(__dirname, '../lib/avisos-cuenta.js'), 'utf8')
     + fs.readFileSync(path.join(__dirname, '../lib/avisos.js'), 'utf8');
   assert.doesNotMatch(fuente, /(?:require\(|from )['"]expo-application/, 'la capacidad nunca se deduce de expo-application');

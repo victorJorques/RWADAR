@@ -313,6 +313,10 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'assets/aprende-20261110.js',
   'c9417d2d5003bb9a41fee63c7f5ec00f.txt',
   'google6b2e3e5f58b7e557.html',
+  // Icono del iPhone (15/12/2026): Safari lo busca en la raíz cuando la página no lo enlaza,
+  // y es el único logo que iOS pone en las notificaciones de la web.
+  'apple-touch-icon.png',
+  'apple-touch-icon-precomposed.png',
   'icono-192.png',
   'icono-512.png',
   'icono-maskable-512.png',

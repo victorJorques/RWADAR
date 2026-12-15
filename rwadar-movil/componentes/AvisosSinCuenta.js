@@ -149,8 +149,8 @@ export default function AvisosSinCuenta({ gestor = null, desdeNotificacion = fal
   const puedeActivar = (estado === 'disponible' || estado === 'texto-nuevo') && !!texto?.activo;
   const conQuien = Platform.OS === 'android' && !['requiere-version', 'no-disponible'].includes(estado);
   // En el iPhone llegan con la web en la pantalla de inicio, no con la app (15/12/2026).
-  const iphoneWeb = Platform.OS === 'ios' && estado === 'requiere-version';
-  const nota = iphoneWeb ? AVISOS_IPHONE_WEB.texto
+  const iphoneWeb = Platform.OS === 'ios' && ['requiere-version', 'no-disponible'].includes(estado);
+  const nota = iphoneWeb ? (estado === 'requiere-version' ? AVISOS_IPHONE_WEB.texto : AVISOS_IPHONE_WEB.sinCuenta)
     : estado === 'disponible' ? TEXTOS_SIN_CUENTA.movil : TEXTOS_SIN_CUENTA.estados[estado] || '';
   return (
     <View style={s.panel} testID="avisosSinCuenta" accessibilityLiveRegion="polite">
