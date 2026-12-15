@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Campana: aviso de que este móvil no tiene activadas las notificaciones (15/12, al no llegarle a Víctor el aviso de las 18 h). Catálogo sin cambios.",
+  "nota": "App en iPhone: aviso de que las notificaciones llegan con la web en la pantalla de inicio; diccionario inglés sincronizado con la web",
   "revisionAprobada": {
-    "commit": "17ea982586bbfc49ff6aa52b369aaeaae7c5a74b",
-    "contenidoSha256": "sha256:d8f0dc95faaed3ec3476a12e3445d9507b57dc35bdd3e6b12726df0eafdc3e23",
+    "commit": "380d539e5d9dea797b3e1992ab8611df8205c590",
+    "contenidoSha256": "sha256:8247220a53c2ebee2691b27ec4a3cb811cc547252381fb5a1f64da524eabbd36",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
