@@ -1851,6 +1851,8 @@
   "El sistema no permite notificaciones de RWAdar. Actívalas en los ajustes del móvil.": "The system does not allow RWAdar notifications. Turn them on in your phone settings.",
   "No se pudieron activar las notificaciones en este móvil. Inténtalo más tarde.": "Notifications could not be turned on for this phone. Try again later.",
   "Llegan con la versión 1.4.2 de la app. Mientras tanto, verás los avisos en Inicio.": "They come with version 1.4.2 of the app. Meanwhile, you will see notices in Home.",
+  "En el iPhone, las notificaciones de RWAdar llegan con la web, no con esta app: abre rwadar.app en Safari, pulsa Compartir › «Añadir a pantalla de inicio», ábrela desde ese icono y actívalas en Perfil.": "On iPhone, RWAdar notifications come through the website, not this app: open rwadar.app in Safari, tap Share › «Add to Home Screen», open it from that icon and turn them on in Profile.",
+  "Abrir rwadar.app en Safari": "Open rwadar.app in Safari",
   "Las notificaciones en el móvil están en pausa. Puedes desactivarlas aquí.": "Phone notifications are paused. You can turn them off here.",
   "Las notificaciones en el móvil todavía no están activas. Mientras tanto, verás los avisos en Inicio.": "Phone notifications are not active yet. Meanwhile, you will see notices in Home.",
   "Este dispositivo no puede recibir notificaciones de RWAdar.": "This device cannot receive RWAdar notifications.",

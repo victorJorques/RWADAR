@@ -30,6 +30,15 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   notificaciones del centro de notificaciones (se probó a callarlo como sin cuenta y dejaba el globo del icono en 1 por
   la mañana: se dejó como estaba); en un iPad sin cuenta, «Ver cómo» lleva al acceso, no a los pasos.
 - **Aprendido:** la campana enseña lo publicado, no lo entregado. Para saber si a Víctor le llega, `prueba-webpush`.
+- **19:03, Víctor con captura: «No deja pulsar la casilla de teléfono».** Lo abrió en la **app nativa** de su iPhone (Perfil,
+  «Buscar actualizaciones · Versión 1.4.3»), no en la web. En iPhone la app no puede recibir notificaciones (sin cuenta de
+  Apple Developer ni envío a Apple; `capacidadPushNovedades` da `requiere-version` porque el código de compilación de iOS
+  no llega a 24) y la casilla salía bloqueada con un texto falso: «Llegan con la versión 1.4.2». Arreglo en la app: en
+  iPhone dice que llegan con la web en la pantalla de inicio y lleva «Abrir rwadar.app en Safari» (Perfil y pantalla sin
+  sesión; `AVISOS_IPHONE_WEB` en `lib/avisos.js`, inglés en los dos diccionarios). No le llega a su iPhone hasta una
+  versión de iOS (la OTA es solo Android). **Pasos que valen en su iPhone:** Safari › rwadar.app › Compartir › «Añadir a
+  pantalla de inicio» › abrirla desde ese icono nuevo › Perfil › «Avisos de novedades» › «Activar notificaciones en este
+  móvil» › Permitir. Mi paso anterior («ábrela desde el icono») era ambiguo: su icono era la app.
 
 ---
 
