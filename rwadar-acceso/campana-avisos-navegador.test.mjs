@@ -193,9 +193,12 @@ test('en Chromium: campana con número (1…9 y 9+), globo de Perfil, diálogo q
       const d = document.getElementById('avisosDialogo');
       return { titulo: d.querySelector('h2').textContent, nuevos: d.querySelectorAll('li.nuevo').length, sinLeer: d.querySelectorAll('li.nuevo .solo-lector').length,
         foco: document.activeElement && document.activeElement.getAttribute('aria-label'), marcar: !!d.querySelector('[data-avisos-marcar]'),
-        baja: document.getElementById('avisosDialogoBaja').textContent, gestionar: d.querySelector('[data-avisos-gestionar]').textContent };
+        baja: document.getElementById('avisosDialogoBaja').textContent, gestionar: d.querySelector('[data-avisos-gestionar]').textContent,
+        falta: (f => f.hidden ? '' : f.querySelector('span').textContent + ' | ' + f.querySelector('[data-avisos-falta]').textContent)(document.getElementById('avisosDialogoFalta')) };
     });
-    assert.deepEqual(dialogo, { titulo: 'Tus avisos', nuevos: 10, sinLeer: 10, foco: 'Cerrar', marcar: false, baja: BAJA, gestionar: 'Notificaciones y avisos en Perfil' });
+    // Este móvil no tiene las notificaciones activadas: la campana lo dice arriba (15/12/2026, Víctor: «A mí no me ha saltado nada en el móvil»).
+    assert.deepEqual(dialogo, { titulo: 'Tus avisos', nuevos: 10, sinLeer: 10, foco: 'Cerrar', marcar: false, baja: BAJA, gestionar: 'Notificaciones y avisos en Perfil',
+      falta: 'Este móvil no recibe estas notificaciones: los avisos solo los ves aquí. | Activarlas en Perfil' });
     // Con 10 avisos a 390 × 844, la baja (LSSI, art. 21.2) y su botón se ven al abrir, sin desplazar nada:
     // van en un pie fijo y solo se desplaza la lista. Siguen a la vista con la lista al final.
     const aLaVista = () => pagina.evaluate(() => {
@@ -360,6 +363,13 @@ test('en Chromium: «Notificaciones en este móvil» en Android, en el mismo toq
     assert.deepEqual(activas, { activar: true, desactivar: false });
     assert.deepEqual(await quien(), { visible: true, texto: QUIEN_WEB, enlace: '/privacidad#garantias-push', junto: true }, 'también junto a «Desactivar»');
     await captura(pagina, 'perfil-avisos-activadas-390.png');
+    // Con las notificaciones activadas, la campana ya no dice que este móvil no las recibe.
+    await pagina.click('#movilAvisos');
+    await pagina.waitForSelector('#avisosDialogo[open]', { timeout: 10000 });
+    assert.equal(await pagina.evaluate(() => document.getElementById('avisosDialogoFalta').hidden), true, 'activadas: sin el aviso de que no llegan');
+    await pagina.click('#avisosDialogo [data-cerrar-avisos]');
+    await pagina.waitForFunction(() => !document.getElementById('avisosDialogo').open, null, { timeout: 10000 });
+    await pagina.click('[data-movil-tab="cuenta"]');
 
     // Desactivar: la base y el navegador.
     await pagina.click('#perfilPushDesactivar');

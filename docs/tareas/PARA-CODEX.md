@@ -6,6 +6,32 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 15 de diciembre de 2026 (121) · Claude · Al iPhone de Víctor no le llegó el aviso de las 18 h: la campana ya dice si el móvil no las recibe
+
+- **Orden:** Víctor, a las 18:08: «A mí no me ha saltado nada en el móvil revísalo»; «Arréglalo lo más rápido que puedas y
+  bien obviamente».
+- **Causa (comprobada):** el aviso 105 salió a las 17:00:05 UTC y está en la campana, pero la campana no prueba que llegue
+  al móvil. `prueba-webpush` («Avisos a registrados (base)»): «Ninguna cuenta de administración tiene la web suscrita». El
+  27/11 la cuenta de administración sí tenía una (aceptada con 201): se borró en algún momento (404/410 de Apple, cerrar
+  sesión o el cambio a rwadar.app) y nada se lo dijo. Push encendido, 0 envíos atascados, 0 bajas por fallos en 24 h.
+- **Arreglo en la web:**
+  - La campana (con cuenta y sin ella) dice arriba de la lista «Este móvil no recibe estas notificaciones: los avisos
+    solo los ves aquí.» con «Activarlas en Perfil». En el iPhone sin la web en la pantalla de inicio y con las
+    notificaciones bloqueadas da su propio texto («Ver cómo»). No sale en escritorio, sin soporte, mientras se comprueba
+    ni con el envío en pausa. Inglés en `idioma-en-avisos-20261112.js`.
+  - Un 0 en la primera pintura con cuenta ya no cierra las notificaciones del centro de notificaciones (como ya pasaba
+    sin cuenta).
+  - Pruebas: `campana-avisos-navegador.test.mjs` comprueba el aviso con el móvil sin activar y que desaparece al activarlas.
+- **Lo que tiene que hacer Víctor en el iPhone** (no se puede hacer desde el servidor: iOS solo da el permiso con un toque
+  en el móvil): abrir RWAdar desde el icono › Perfil › «Avisos de novedades» › «Activar notificaciones en este móvil».
+  Después, `prueba-webpush` lo confirma.
+- **Pendiente, visto en la revisión (sin tocar hoy):** nada vuelve a apuntar solo un móvil cuya suscripción borró la base;
+  el recuadro «Activa los avisos» da por activos los del navegador sin preguntar a la base; los verificadores no cuentan
+  las entregas de las cuentas por aviso (solo los envíos «enviando»).
+- **Aprendido:** la campana enseña lo publicado, no lo entregado. Para saber si a Víctor le llega, `prueba-webpush`.
+
+---
+
 ## 15 de diciembre de 2026 (120) · Claude · Catálogo 2026-12-15: HYBOND, 4 plataformas, licencia de OpenEden y 13 noticias
 
 - **Orden:** Víctor, con el documento V3 del 15/12 (corte 14:35 UTC): «Actualiza web y app», «Dale con ultra code».
