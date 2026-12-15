@@ -3,7 +3,7 @@ import { ActivityIndicator, Linking, Platform, StyleSheet } from 'react-native';
 import { Pressable, Text, View, useIdioma } from './Idioma';
 import { C, F, R, T, UI } from '../lib/tema';
 import { crearAvisosSinCuenta } from '../lib/avisos-sin-cuenta';
-import { capacidadPushNovedades, consultarPushNovedades, obtenerTokenNovedades } from '../lib/avisos';
+import { AVISOS_IPHONE_WEB, capacidadPushNovedades, consultarPushNovedades, obtenerTokenNovedades } from '../lib/avisos';
 import { avisosSinCuenta, guardarAvisosSinCuenta, borrarAvisosSinCuenta } from '../lib/datos';
 
 /* ---------------------------------------------------------------------
@@ -148,7 +148,10 @@ export default function AvisosSinCuenta({ gestor = null, desdeNotificacion = fal
   const permiso = texto && texto.texto ? texto.texto[idioma] : '';
   const puedeActivar = (estado === 'disponible' || estado === 'texto-nuevo') && !!texto?.activo;
   const conQuien = Platform.OS === 'android' && !['requiere-version', 'no-disponible'].includes(estado);
-  const nota = estado === 'disponible' ? TEXTOS_SIN_CUENTA.movil : TEXTOS_SIN_CUENTA.estados[estado] || '';
+  // En el iPhone llegan con la web en la pantalla de inicio, no con la app (15/12/2026).
+  const iphoneWeb = Platform.OS === 'ios' && estado === 'requiere-version';
+  const nota = iphoneWeb ? AVISOS_IPHONE_WEB.texto
+    : estado === 'disponible' ? TEXTOS_SIN_CUENTA.movil : TEXTOS_SIN_CUENTA.estados[estado] || '';
   return (
     <View style={s.panel} testID="avisosSinCuenta" accessibilityLiveRegion="polite">
       {desdeNotificacion && movil?.activo ? (
@@ -159,6 +162,9 @@ export default function AvisosSinCuenta({ gestor = null, desdeNotificacion = fal
       {permiso ? <Text noTraducir idiomaOriginal={idioma} style={s.permiso} testID="avisosSinCuentaTexto">{permiso}</Text> : null}
       {estado === 'comprobando' ? <ActivityIndicator color={C.senal} accessibilityLabel={TEXTOS_SIN_CUENTA.estados.comprobando} /> : null}
       {nota ? <Text style={s.nota}>{nota}</Text> : null}
+      {iphoneWeb ? (
+        <Boton texto={AVISOS_IPHONE_WEB.boton} onPress={() => { Linking.openURL(AVISOS_IPHONE_WEB.enlace).catch(() => {}); }} />
+      ) : null}
       {puedeActivar ? <Boton principal texto={TEXTOS_SIN_CUENTA.activar} onPress={activar} deshabilitado={procesando} /> : null}
       {movil?.activo ? <Boton texto={TEXTOS_SIN_CUENTA.desactivar} onPress={desactivar} deshabilitado={procesando} /> : null}
       {estado === 'error' ? <Boton principal texto={TEXTOS_SIN_CUENTA.reintentar} onPress={cargar} deshabilitado={procesando} /> : null}

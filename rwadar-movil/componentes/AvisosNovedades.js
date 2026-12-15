@@ -1,11 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, Platform, StyleSheet } from 'react-native';
+import { ActivityIndicator, Linking, Platform, StyleSheet } from 'react-native';
 import { Pressable, Text, View } from './Idioma';
 import { C, F, R, T, UI } from '../lib/tema';
 import {
   INFO_BASICA_ES, TEXTO_AVISOS_ES, crearAvisosCuenta, crearBandejaAvisos, crearGestorAvisosNovedades, quitarPushConCliente,
 } from '../lib/avisos-cuenta';
-import { capacidadPushNovedades, consultarPushNovedades, obtenerTokenNovedades, retirarNotificacionesAvisos } from '../lib/avisos';
+import {
+  AVISOS_IPHONE_WEB, capacidadPushNovedades, consultarPushNovedades, obtenerTokenNovedades, retirarNotificacionesAvisos,
+} from '../lib/avisos';
 import { obtenerIdioma } from '../lib/idioma';
 import {
   avisosLeidos, marcarAvisosLeidos, tokenPushNovedades, guardarTokenPushNovedades, borrarTokenPushNovedades,
@@ -297,7 +299,9 @@ export function useBandejaAvisos({ cuenta, usuarioId }) {
 function textoMovil(movil, servidor) {
   switch (movil?.estado) {
     case 'requiere-version':
-      return 'Llegan con la versión 1.4.2 de la app. Mientras tanto, verás los avisos en Inicio.';
+      return Platform.OS === 'ios'
+        ? AVISOS_IPHONE_WEB.texto
+        : 'Llegan con la versión 1.4.2 de la app. Mientras tanto, verás los avisos en Inicio.';
     case 'servicio-pendiente':
       return movil.activo
         ? 'Las notificaciones en el móvil están en pausa. Puedes desactivarlas aquí.'
@@ -397,6 +401,9 @@ export function PanelAvisosNovedades({ estado, onAlternarNovedades, onAlternarMo
       <Interruptor etiqueta="Notificaciones en este móvil" activo={movil?.activo === true}
         deshabilitado={!!procesando || !puedeMovil} ocupado={procesando === 'movil'} onPress={onAlternarMovil} />
       {notaMovil ? <Text style={s.nota}>{notaMovil}</Text> : null}
+      {Platform.OS === 'ios' && movil?.estado === 'requiere-version'
+        ? <Boton texto={AVISOS_IPHONE_WEB.boton} onPress={() => { Linking.openURL(AVISOS_IPHONE_WEB.enlace).catch(() => {}); }} />
+        : null}
       {/* Volver a activarlas vuelve a guardar el identificador: se explica igual. */}
       {movil?.estado === 'no-registrado' ? <Text style={s.nota}>{TEXTO_MOVIL}</Text> : null}
       {/* El latido de Firebase, junto al interruptor y tras el identificador

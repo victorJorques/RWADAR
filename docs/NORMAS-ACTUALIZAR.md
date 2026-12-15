@@ -114,7 +114,9 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   que RWAdar hizo hoy o se queda vacío.
 - **La campana solo enseña y cuenta lo de hoy.**
 - **La campana no prueba que llegue al móvil** (15/12). Si a Víctor no le salta, «Avisos a registrados (base)» ›
-  `prueba-webpush` dice si su móvil está apuntado; si no, se activa en su iPhone: Perfil › «Activar notificaciones».
+  `prueba-webpush` dice si su móvil está apuntado; si no, se activa en su iPhone **desde la web añadida a la pantalla de
+  inicio** (Safari › Compartir › «Añadir a pantalla de inicio»), Perfil › «Activar notificaciones». En iPhone la app
+  nativa no recibe notificaciones: no se le manda a «su icono» sin decir cuál.
 - **Gancho de verdad:** lo que el lector se pierde es enterarse.
   - Nada que no esté publicado, sin promesas y sin invitar a invertir.
   - Sin dar a entender que se puede comprar lo que no se ha comprobado.
