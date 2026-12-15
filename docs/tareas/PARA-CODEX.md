@@ -18,12 +18,14 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
     Apple» (Privacidad de la app), con su inglés.
   - Sin cuenta, en iPhone, el texto de la web (la base solo guarda móviles Android sin cuenta).
   - La base ya admitía `ios` (`registrar_aviso_push`) y envía por Expo sin filtrar plataforma. No hay cambios en Supabase.
-- **Para que llegue a su iPhone:**
-  1. «OTA Android» acepta `plataforma: ios`, con el commit de su compilación en `base`.
-  2. Expo tiene que tener la clave de notificaciones de Apple (APNs) para `com.rwadar.app`; si no, cada envío falla con
-     `InvalidCredentials` y no se ve desde el repositorio.
-  3. Las dos cosas las dice «Consultar EAS (solo lectura)» (`consultar-eas.yml`, nuevo): compilaciones, runtime, canal,
-     commit y si hay clave. Si no hay clave, la crea Víctor (Apple Developer › Keys, o `eas credentials -p ios`).
+- **Para que llegue a su iPhone** (con su permiso: «te doy permiso de todo… hazlo»):
+  1. «Consultar EAS (solo lectura)» (`consultar-eas.yml`, nuevo, run 49622891723) dijo: compilaciones de iPhone 1.4.3
+     (1) y (2) del 14/12, canal production, commit `d85a4877` en EAS (la 2 con la configuración de `b9e3899`); Expo tiene
+     la clave de notificaciones de Apple (APNs) y la de App Store Connect desde el 14/12.
+  2. Se une el PR #437 (de la entrada 119: `buildNumber` 2, texto de movimiento, guard de OTA por plataforma y
+     «Actualización OTA (Android e iPhone)» con `plataforma` y `base_ios` = `b9e3899…`). Mi `plataforma` de
+     `ota-android.yml` se quita en favor de la suya.
+  3. OTA a las dos con esa base; en el iPhone se aplica al cerrar y volver a abrir la app.
 - **Web:** en iPhone, el aviso lleva el icono que la web guardó al añadirla a la pantalla de inicio (iOS no usa el
   `icon` del aviso). Solo la portada enlazaba el icono de Apple y `/apple-touch-icon.png` daba 404, así que quien la
   añadía desde otra página se quedaba sin logo. Ahora están `/apple-touch-icon.png` y `-precomposed` (180 px) en la raíz,
@@ -140,6 +142,23 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Caducan:** 17 tarjetas principales y Cartagena 16 el 16/12; otras 6 el 17/12.
 
 ---
+## 14 de diciembre de 2026 (119) · Claude · App de iPhone: cuenta de Apple, App Store Connect y OTA para las dos
+
+- **Orden:** Víctor pagó Apple Developer y pidió subir la app («haz lo que tengas que hacer», «haz lo que sea mejor»).
+- **Apple (en su Chrome):** membresía activa; acuerdo de licencia aceptado; Bundle ID `com.rwadar.app` (con push);
+  app «RWAdar» en App Store Connect (id `6847275041`, español de España, SKU `rwadar-ios`); ficha con texto
+  promocional, descripción (la de Play), palabras clave, URLs `https://rwadar.app/`, versión 1.4.3 y copyright.
+- **Compilación:** la primera de iPhone pide el Apple ID de Víctor, así que la lanzó él en su PC con
+  `eas-cli@latest build --platform ios --profile production --auto-submit` (la EAS CLI 21 falla al entrar en Apple:
+  «iTunes service key is empty», corregido en la 24.4.2). La 1 la rechazó Apple (ITMS-90683: falta
+  `NSMotionUsageDescription`, la pide expo-location aunque no se use). La 2 lleva el texto (`b9e3899`).
+- **Este PR:** `app.json` (iOS `buildNumber` 2 y el texto de movimiento), `eas.json` (`cli.version` `>=21.8.0`), el guard
+  de OTA por plataforma (`--plataforma android|ios`, cada una contra su binario) con su prueba, y «Actualización OTA
+  (Android e iPhone)» con `plataforma` (por defecto `ambas`) y `base_ios` = `b9e3899…`. La OTA de Android sigue dando
+  `ok` contra `c93c627…`.
+- **Pendiente:** que Apple procese la 2 y Víctor la pruebe en TestFlight; capturas de iPhone, privacidad, edades,
+  declaración de comerciante de la UE (la decide Víctor), datos de acceso para la revisión (los escribe Víctor) y enviar
+  a revisión. Hasta entonces, en iPhone RWAdar es la web.
 
 ## 14 de diciembre de 2026 (118) · Claude · Documento V8 del 14/12: noticias del día y arreglo del gráfico
 

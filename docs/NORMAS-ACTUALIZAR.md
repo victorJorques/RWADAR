@@ -102,7 +102,8 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 9. «Publicar web»:
    1. `preview`, comprobado en vivo a 390 y 1366 px;
    2. `produccion`, comprobado igual en `rwadar.app`.
-10. «OTA Android» si cambió `rwadar-movil/` o `transparencia.json`. La base es la 1.4.3, commit `c93c627…`; antes se
+10. «Actualización OTA (Android e iPhone)» (`ota-android.yml`, plataforma `ambas`) si cambió `rwadar-movil/` o
+    `transparencia.json`. Bases: Android 1.4.3 (25) `c93c627…` e iPhone 1.4.3 (2) `b9e3899…`; antes se
     pasa `comprobar-ota-compatible.cjs`.
 11. «Limpiar ramas» con `BORRAR` e `incluir_cerrojos=si`. Después se comprueba que no queda ningún cerrojo.
 
@@ -117,8 +118,10 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   `prueba-webpush` dice si su móvil está apuntado; si no, se activa en su iPhone **desde la web añadida a la pantalla de
   inicio** (Safari › Compartir › «Añadir a pantalla de inicio»), Perfil › «Activar notificaciones». En iPhone la app
   nativa no recibía notificaciones hasta la 1.4.3: no se le manda a «su icono» sin decir cuál.
-- **Víctor quiere los avisos en la app de iPhone (TestFlight), no en el navegador** (15/12). Le llegan con «OTA Android»
-  `plataforma: ios` y la clave de Apple en Expo (lo dice «Consultar EAS»). Con la app y la web a la vez, llegan dos veces.
+- **Víctor quiere los avisos en la app de iPhone (TestFlight), no en el navegador** (15/12). La app los activa desde la
+  1.4.3; Expo tiene la clave de Apple (lo dice «Consultar EAS»). Con la app y la web a la vez, llegan dos veces.
+- **Con Víctor, siempre en castellano** (15/12: «Castellano acuérdate»). Y su «hazlo» o «te doy permiso de todo» vale
+  para unir, publicar la web y enviar la OTA de ese arreglo sin volver a preguntar.
 - **Gancho de verdad:** lo que el lector se pierde es enterarse.
   - Nada que no esté publicado, sin promesas y sin invitar a invertir.
   - Sin dar a entender que se puede comprar lo que no se ha comprobado.
