@@ -947,6 +947,26 @@
       "revisadoEl": "2026-12-10"
     },
     {
+      "slug": "openeden-hybond",
+      "categoria": "Crédito privado",
+      "archivo": "oferta-openeden-hybond.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 59534,
+      "hashSha256": "ccaacf8584f19a6f9bdd8892558832ea58f000ecd7850597448d54ea3170a7a6",
+      "alt": "Ilustración editorial de calle de oficinas del distrito financiero de Hamilton (Bermudas), de día, imagen documental genérica; no es la sede del emisor ni del gestor, imagen generada con IA. Pasos: depositas USDC (no minoristas); el token sigue un fondo de bonos; pides el reembolso. No es una foto del activo real.",
+      "concepto": "calle de oficinas del distrito financiero de Hamilton (Bermudas), de día, imagen documental genérica; no es la sede del emisor ni del gestor",
+      "pasos": [
+        "Depositas USDC (no minoristas)",
+        "El token sigue un fondo de bonos",
+        "Pides el reembolso"
+      ],
+      "lugar": "Bermudas",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
       "slug": "osl-taikang-kaitai-usd-mmf",
       "categoria": "Tesoro y fondos",
       "archivo": "oferta-osl-taikang-kaitai-usd-mmf.webp",

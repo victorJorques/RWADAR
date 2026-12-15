@@ -218,6 +218,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "euroclear-france-pythagore": {
+      "anadidaEl": "2026-12-15",
+      "lote": "2026-12-15-v2"
+    },
     "ex-io": {
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27.2-v2"
@@ -302,6 +306,10 @@
       "anadidaEl": "2026-12-10",
       "lote": "2026-12-10-v2"
     },
+    "kase-digital-financial-assets": {
+      "anadidaEl": "2026-12-15",
+      "lote": "2026-12-15-v2"
+    },
     "komainu": {
       "anadidaEl": "2026-12-04",
       "lote": "2026-12-04-v2"
@@ -378,6 +386,10 @@
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
     },
+    "monetae-el-salvador": {
+      "anadidaEl": "2026-12-15",
+      "lote": "2026-12-15-v2"
+    },
     "nexbridge": {
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
@@ -453,6 +465,10 @@
     "pax-gold": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
+    },
+    "pdax-bonds": {
+      "anadidaEl": "2026-12-15",
+      "lote": "2026-12-15-v2"
     },
     "piece": {
       "anadidaEl": "2026-12-14",

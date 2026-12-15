@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-14";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-15";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -1381,6 +1381,46 @@ export const TRANSPARENCIA_POR_SLUG = {
         "fuente": {
           "titulo": "Nomura Securities · Landport",
           "url": "https://www.nomura.co.jp/sto/st12/"
+        }
+      }
+    ]
+  },
+  "openeden-hybond": {
+    "verificadaEl": "2026-12-15",
+    "anadidaEl": "2026-12-15",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "El emisor tiene licencia Class F de la Autoridad Monetaria de Bermudas (BMA); no lo supervisa un supervisor de la UE ni está inscrito en la CNMV.",
+      "fuente": {
+        "titulo": "BMA · registro de entidades · OpenEden Digital Limited",
+        "url": "https://www.bma.bm/regulated-entities"
+      },
+      "consultadaEl": "2026-12-15"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "El KID que enlaza OpenEden es del fondo, no del token; no hay folleto ni KID europeos del token.",
+      "fuente": {
+        "titulo": "OpenEden · ficha de HYBOND",
+        "url": "https://openeden.com/hybond"
+      },
+      "consultadaEl": "2026-12-15"
+    },
+    "minimoCorto": "10.000 USD",
+    "salidaCorta": "Reembolso en T+4, con tope diario",
+    "puntos": [
+      {
+        "texto": "Licencia Class F de la BMA",
+        "fuente": {
+          "titulo": "BMA · registro de entidades",
+          "url": "https://www.bma.bm/regulated-entities"
+        }
+      },
+      {
+        "texto": "Valor y patrimonio, en su ficha",
+        "fuente": {
+          "titulo": "OpenEden · ficha de HYBOND · transparencia",
+          "url": "https://openeden.com/hybond"
         }
       }
     ]
