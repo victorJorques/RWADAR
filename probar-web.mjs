@@ -3890,7 +3890,10 @@ prueba('acceso y Perfil: casilla de 18 años, casilla de avisos del alta apagada
   prueba('notificaciones: cada una lleva a la lista con la baja a la vista en un pie fijo (?avisos=1), se pueden activar con el envío apagado y abrir la campana pone el número a 0',
     js.includes("'<p class=\"avisos-baja\" id=\"avisosDialogoBaja\">¿No quieres estos avisos? Desactívalos en Perfil o en los ajustes del móvil.</p>'") &&
     // La baja y su botón, en un pie fijo fuera de la lista que se desplaza: se ven al abrir con 10 avisos.
-    js.includes("'<div class=\"avisos-dialogo-cuerpo\"><div id=\"avisosDialogoLista\"></div></div>'+") &&
+    // 15/12/2026: arriba de la lista, si este móvil no recibe las notificaciones («A mí no me ha saltado nada en el móvil»).
+    js.includes("'<div class=\"avisos-dialogo-cuerpo\"><p class=\"avisos-falta-push\" id=\"avisosDialogoFalta\" role=\"status\" hidden></p><div id=\"avisosDialogoLista\"></div></div>'+") &&
+    js.includes("'<div class=\"avisos-dialogo-cuerpo\"><p class=\"avisos-falta-push\" id=\"avisosScFalta\" role=\"status\" hidden></p><div id=\"avisosScLista\"></div></div>'+") &&
+    /\.avisos-falta-push\[hidden\]\{display:none\}/.test(css) &&
     js.includes("'<div class=\"avisos-dialogo-pie\">'+") &&
     /\.avisos-dialogo \.escaparate-dialogo-marco\{[^}]*grid-template-rows:auto minmax\(0,1fr\) auto/.test(css.replace(/\n\s*/g, '')) &&
     /searchParams\.get\('avisos'\)==='1'/.test(js) && js.includes("e.data.tipo==='abrir-avisos')abrirAvisosPedido()") &&

@@ -520,6 +520,10 @@ test('en Chromium: sin sesión, la campana junto al «?» cuenta los avisos publ
     await pagina.click('#movilAvisos');
     await pagina.waitForSelector('#avisosScDialogo[open] #avisosScLista li', { timeout: 10000 });
     assert.equal(await pagina.evaluate(() => document.querySelectorAll('#avisosScDialogo li.nuevo').length), 0, 'al volver a abrirla ya están vistos');
+    // 15/12/2026: sin las notificaciones activadas en este móvil, la campana lo dice arriba de la lista, sin pasar antes por Perfil.
+    await pagina.waitForFunction(() => { const f = document.getElementById('avisosScFalta'); return f && !f.hidden; }, null, { timeout: 10000 });
+    assert.equal(await pagina.evaluate(() => { const f = document.getElementById('avisosScFalta'); return f.querySelector('span').textContent + ' | ' + f.querySelector('[data-avisos-falta]').textContent; }),
+      'Aquí no tienes activadas las notificaciones de RWAdar: estos avisos no te saltan en la pantalla. | Activarlas en Perfil');
     // «Notificaciones y avisos en Perfil» lleva a Perfil › Avisos.
     await pagina.click('#avisosScDialogo [data-avisos-sc-perfil]');
     await pagina.waitForFunction(() => !document.getElementById('avisosScDialogo').open, null, { timeout: 5000 });

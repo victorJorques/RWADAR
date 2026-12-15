@@ -198,7 +198,7 @@ test('en Chromium: campana con número (1…9 y 9+), globo de Perfil, diálogo q
     });
     // Este móvil no tiene las notificaciones activadas: la campana lo dice arriba (15/12/2026, Víctor: «A mí no me ha saltado nada en el móvil»).
     assert.deepEqual(dialogo, { titulo: 'Tus avisos', nuevos: 10, sinLeer: 10, foco: 'Cerrar', marcar: false, baja: BAJA, gestionar: 'Notificaciones y avisos en Perfil',
-      falta: 'Este móvil no recibe estas notificaciones: los avisos solo los ves aquí. | Activarlas en Perfil' });
+      falta: 'Aquí no tienes activadas las notificaciones de RWAdar: estos avisos no te saltan en la pantalla. | Activarlas en Perfil' });
     // Con 10 avisos a 390 × 844, la baja (LSSI, art. 21.2) y su botón se ven al abrir, sin desplazar nada:
     // van en un pie fijo y solo se desplaza la lista. Siguen a la vista con la lista al final.
     const aLaVista = () => pagina.evaluate(() => {

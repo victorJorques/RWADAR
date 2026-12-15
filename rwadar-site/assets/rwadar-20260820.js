@@ -5644,13 +5644,11 @@ const Cuenta = (function(){
    anuncio.textContent=enIngles()?(n===1?'You have 1 unread notice.':'You have '+texto+' unread notices.')
     :(n===1?'Tienes 1 aviso sin leer.':'Tienes '+texto+' avisos sin leer.');
   campanaAnterior=cargada?n:-1;
-  /* Un 0 al cargar no quita nada: la lista puede llevar retraso y una
-     notificación recién llegada se borraría sin verla. El 0 se manda al
-     verlos (avisosPublicosVistos, avisosVistos, el diálogo). Con cuenta
-     también desde el 15/12/2026: una que acababa de llegar desaparecía del
-     centro de notificaciones con solo abrir RWAdar. */
+  /* Sin sesión, un 0 al cargar no quita nada: la lista publicada puede llevar
+     hasta un minuto de retraso y una notificación recién llegada se borraría
+     sin verla. El 0 se manda al verlos (avisosPublicosVistos, el diálogo). */
   if(cargada&&n!==insigniaEnviada){
-   const callar=(modo==='publico'||modo==='cuenta')&&!n&&insigniaEnviada<0;
+   const callar=modo==='publico'&&!n&&insigniaEnviada<0;
    insigniaEnviada=n;
    if(!callar){insigniaApp(n);avisarTrabajador({tipo:n?'avisos-pendientes':'avisos-vistos',n});}
   }
@@ -5755,16 +5753,17 @@ const Cuenta = (function(){
  function pintarFaltaPush(){
   if(typeof document==='undefined')return;
   const textos={
-   'no':'Este móvil no recibe estas notificaciones: los avisos solo los ves aquí.',
-   'instalar-ios':'En el iPhone, las notificaciones solo llegan con RWAdar en la pantalla de inicio. Hasta entonces, los avisos solo los ves aquí.',
-   'denegado':'Las notificaciones de RWAdar están bloqueadas en este móvil: los avisos solo los ves aquí.'
+   'no':'Aquí no tienes activadas las notificaciones de RWAdar: estos avisos no te saltan en la pantalla.',
+   'instalar-ios':'En el iPhone, las notificaciones de RWAdar solo llegan si la abres desde su icono en la pantalla de inicio.',
+   'denegado':'Las notificaciones de RWAdar están bloqueadas aquí: estos avisos no te saltan en la pantalla.'
   };
   const botones={'no':'Activarlas en Perfil','instalar-ios':'Ver cómo','denegado':'Ver cómo permitirlas'};
   for(const [id,modo] of [['avisosDialogoFalta','cuenta'],['avisosScFalta','publico']]){
    const p=$(id);if(!p)continue;
    const k=modoCampana()===modo?faltaPush(modo):'';
    const html=k?'<span>'+esc(textos[k])+'</span> <button type="button" class="avisos-falta-push-ir" data-avisos-falta>'+esc(botones[k])+'</button>':'';
-   if(p.innerHTML!==html)p.innerHTML=html;
+   /* Solo se toca lo que cambia (el traductor de la web reescribe el texto). */
+   if(p._falta!==k){p.innerHTML=html;p._falta=k;}
    if(p.hidden!==!k)p.hidden=!k;
   }
  }
@@ -6614,6 +6613,8 @@ const Cuenta = (function(){
   d._origen=origen||null;
   if(!d.open)listaSC.sinLeerVista=null;
   pintarListaSC();pintarSinCuenta();pintarFaltaPush();
+  /* Sin pasar por Perfil, el estado de este móvil aún no se sabe: se pide (y se repinta al llegar). */
+  verSinCuenta();
   if(!d.open){if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');}
   const cerrarBoton=d.querySelector('[data-cerrar-avisos-sc]');if(cerrarBoton)cerrarBoton.focus({preventScroll:true});
   /* Visto: lo publicado, leído en este navegador; el número del icono y el del service worker, a 0. */
