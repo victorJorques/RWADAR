@@ -273,7 +273,8 @@ const FOTOS_IA = Object.freeze(['alerta-fraude', 'acciones-eeuu', 'red-europea',
   'inmuebles-ciudad', 'inmuebles-costa', 'oro-pepitas', 'moneda-digital', 'fondos-liquidez', 'acciones-movil', 'banco-sala', 'servidores-seguridad',
   'planeta-noche', 'londres-city-piedra', 'chicago-rio-amanecer', 'londres-casas-georgianas', 'munich-tejados', 'tokio-torres-oficinas',
   'nueva-york-midtown-manana', 'hong-kong-bahia-dia', 'abu-dabi-costa-torres', 'abu-dabi-isla-financiera', 'banco-central-columnas-marmol',
-  'aerogeneradores-colinas', 'zurich-rio-casco-antiguo', 'golfo-torres-anochecer', 'rio-centro-bahia', 'centro-datos-pasillo-claro', 'manhattan-calle-piedra', 'movil-cartera-mesa', 'shanghai-rio-torres']);
+  'aerogeneradores-colinas', 'zurich-rio-casco-antiguo', 'golfo-torres-anochecer', 'rio-centro-bahia', 'centro-datos-pasillo-claro', 'manhattan-calle-piedra', 'movil-cartera-mesa', 'shanghai-rio-torres',
+  'paris-barrio-negocios-dia', 'medellin-calle-arboles', 'francia-calle-casas']);
 /* Las licencias que se aceptan (la misma lista que importar-foto.py: una
    prueba las compara). «atribucion»: si la licencia obliga a nombrar al autor. */
 const LICENCIAS_FOTO = Object.freeze({
@@ -511,6 +512,9 @@ const FUENTES_EN = Object.freeze({
   'Banco de Pagos Internacionales': 'Bank for International Settlements', 'Fondo Monetario Internacional': 'International Monetary Fund',
   'Junta de Estabilidad Financiera': 'Financial Stability Board', 'Organización Internacional de Comisiones de Valores': 'International Organization of Securities Commissions',
   'Banco Mundial': 'World Bank', 'Foro Económico Mundial': 'World Economic Forum',
+  // 15/12/2026: las fuentes nuevas de la edición de ese día.
+  'Comité del Tesoro de la Cámara de los Comunes': 'House of Commons Treasury Committee',
+  'Asamblea Nacional de Francia': 'French National Assembly', 'Partido Liberal Democrático de Japón': 'Liberal Democratic Party of Japan',
 });
 /* Un organismo nuevo sin su nombre en inglés (para el aviso del verificador): un nombre en castellano
    con palabras de institución que no está en FUENTES_EN. Las marcas y siglas (Poloniex, 21X, CNMV) valen igual. */

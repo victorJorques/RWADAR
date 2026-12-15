@@ -2,7 +2,7 @@
  "nota": "Portadas de las cuatro plataformas nuevas del radar del 15/12/2026: realistas, generadas con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes; 1024×1024, sin texto), como las del 14/12. El maestro está en rwadar-editorial-source/<maestro>. Ninguna es la sede ni un edificio de la plataforma.",
  "portadas": [
   {
-   "empresa": "Euroclear France / Pythagore",
+   "empresa": "Pythagore",
    "maestro": "euroclear-france-pythagore.webp",
    "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
    "descripcionVisual": "Calle de un barrio financiero de Bruselas con luz de mañana, por la infraestructura de Euroclear y la Banque de France para papel comercial tokenizado; no es la sede de ninguna de las dos.",

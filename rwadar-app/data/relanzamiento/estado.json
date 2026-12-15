@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-14",
+  "actualizadoEl": "2026-12-15",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-14.2 aplicado y sincronizado (17 plataformas y 2 ofertas; Mesh fuera)",
+  "nota": "Catálogo 2026-12-15 (revisión 8337a406: 167 plataformas y 76 ofertas; HYBOND y 4 plataformas nuevas: Pythagore, PDAX Bonds, KASE y Monetae; radar comprobado entero) y noticias del 15/12 (13 nuevas en Hoy, 24 en total)",
   "revisionAprobada": {
-    "commit": "4d80918d5b80ad7f4533489d7a08719f15b27809",
-    "contenidoSha256": "sha256:4503d5276454234f2c8e02211e72f22b4bccf83b67893ac4b15c92a746ae5022",
+    "commit": "23fdffc441cb843c7f4760ef9d1923760019ba8a",
+    "contenidoSha256": "sha256:12963814266f99d8f077e62db69a8096483591264e5ae8b7da8c22bc4af00af5",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
