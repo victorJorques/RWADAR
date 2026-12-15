@@ -2437,13 +2437,17 @@ for(const fallo of ['incompleto','transporte']){
 probarFocoAlCerrarFicha({ p: pestanaCatalogo(), prueba });
 {
   const p=pestanaCatalogo({codigo:jsPublicado}),c=p.contexto;
-  for(const slug of ['backed-finance','franklin-templeton','midas','openeden','superstate']){
+  // OpenEden sale de esta lista el 15/12/2026: su licencia (Class F de la BMA, registro 202403468) consta ya en el
+  // registro del supervisor de Bermudas, y su texto separa al emisor del gestor del fondo (prueba de abajo).
+  for(const slug of ['backed-finance','franklin-templeton','midas','superstate']){
     c.slugSupervision=slug;
     // supervisionOferta (la etiqueta de la tarjeta antigua) se quitó el 13/11/2026: la que se ve es la del radar.
     const etiqueta=vm.runInContext('etiquetaVerificacionLocal(P.find(p=>p.slug===slugSupervision).verificacionLocal.licenciaRegistro.estado)',c);
     prueba(slug+' conserva consulta documental sin atribuir aprobación genérica del producto',
       etiqueta==='Consta en el documento del producto'&&!/aprobad|aval|garant/i.test(etiqueta));
   }
+  prueba('OpenEden: registro confirmado de su emisor en Bermudas, sin atribuir a BNY el token ni darlo por abierto a minoristas en España',
+    vm.runInContext("(()=>{const v=P.find(p=>p.slug==='openeden').verificacionLocal.licenciaRegistro;return etiquetaVerificacionLocal(v.estado)==='Registro confirmado'&&/202403468/.test(v.detalle)&&/no acredita que BNY emita sus tokens/.test(v.detalle)&&v.fuentes.some(f=>/bma\\.bm/.test(f.url))})()",c));
   prueba('Spiko conserva el registro de plataforma ante su supervisor sin atribuirlo a un producto',
     vm.runInContext("etiquetaVerificacionLocal(P.find(p=>p.slug==='spiko').verificacionLocal.licenciaRegistro.estado)==='Registro confirmado'",c));
 }
