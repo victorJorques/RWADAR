@@ -13,6 +13,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.rwadar.app",
+      "buildNumber": "2",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }
@@ -97,7 +98,7 @@
           "locationWhenInUsePermission": "RWAdar usa tu ubicación una sola vez, cuando pulsas «Usar mi ubicación» en el mapa, para ordenar las ofertas por distancia. No la guarda ni la envía.",
           "locationAlwaysAndWhenInUsePermission": false,
           "locationAlwaysPermission": false,
-          "motionUsagePermission": false,
+          "motionUsagePermission": "RWAdar no usa los datos de movimiento del dispositivo.",
           "isIosBackgroundLocationEnabled": false,
           "isAndroidBackgroundLocationEnabled": false,
           "isAndroidForegroundServiceEnabled": false

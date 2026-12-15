@@ -11,9 +11,9 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "iPhone: notificaciones en la app de TestFlight desde la 1.4.3, textos de Apple, OTA a iPhone e icono de Apple de 180 px en la raíz de la web",
+  "nota": "Une la app de iPhone 1.4.3 (2) y la OTA para Android e iPhone (PR #437) con las notificaciones de iPhone",
   "revisionAprobada": {
-    "commit": "757d7bd07ed220cc171d14a33514d62aaf316d02",
+    "commit": "52f03d2f49e701155e61ab1f34b97645a95f96ff",
     "contenidoSha256": "sha256:5d026a2bf87b90d612a0b43d708110ce87978364356d67c0fee79d3170514624",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },

@@ -131,3 +131,58 @@ test('la lista de herramientas y el guard, contra el proyecto real: nada de eso 
   assert.doesNotMatch(JSON.stringify(paquete.scripts) + fs.readFileSync(path.join(movil, 'eas.json'), 'utf8') + fs.readFileSync(path.join(movil, 'app.json'), 'utf8'),
     /comprobar-ota-compatible/);
 });
+
+// iPhone (14/12/2026): cada plataforma se compara con su propio binario. Un cambio que solo va en el binario de iPhone
+// (ios.buildNumber, el texto de movimiento de expo-location) no pide otro APK, y al revés; cli.version de eas.json no va
+// en ningún binario. Cualquier otro cambio de configuración sigue pidiendo binario nuevo en las dos.
+test('guard por plataforma: lo de iPhone no bloquea Android, lo de Android no bloquea iPhone y lo común bloquea las dos', () => {
+  const raiz = fs.mkdtempSync(path.join(os.tmpdir(), 'rwadar-ota-plataforma-'));
+  const git = args => {
+    const r = spawnSync('git', args, { cwd: raiz, encoding: 'utf8', windowsHide: true });
+    assert.equal(r.status, 0, r.stderr); return r.stdout.trim();
+  };
+  const escribir = (ruta, texto) => { const destino = path.join(raiz, ruta); fs.mkdirSync(path.dirname(destino), { recursive: true }); fs.writeFileSync(destino, texto); };
+  const appBase = () => ({ expo: { version: '1.4.3', android: { versionCode: 25, permissions: [] }, ios: { buildNumber: '2', bundleIdentifier: 'com.rwadar.app' },
+    runtimeVersion: { policy: 'nativeVersion' }, extra: { eas: { projectId: 'proyecto' } }, updates: { enabled: true, url: 'https://u.expo.dev/proyecto' },
+    plugins: [['expo-location', { locationWhenInUsePermission: 'texto', motionUsagePermission: 'no usa los datos de movimiento' }]] } });
+  const easBase = () => ({ cli: { version: '>=21.8.0', appVersionSource: 'local' }, build: { editorial: { channel: 'production', environment: 'production', autoIncrement: false } } });
+  escribir('rwadar-movil/app.json', JSON.stringify(appBase(), null, 2));
+  escribir('rwadar-movil/eas.json', JSON.stringify(easBase(), null, 2));
+  escribir('rwadar-movil/App.js', 'const original = true;');
+  git(['init', '--quiet']); git(['add', '.']);
+  git(['-c', 'user.name=Prueba local', '-c', 'user.email=local@example.test', 'commit', '--quiet', '-m', 'binarios fixture']);
+  const base = git(['rev-parse', 'HEAD']);
+  const revisar = plataforma => comprobarCompatibilidad({ raiz, base, plataforma });
+  const conApp = cambio => { const a = appBase(); cambio(a.expo); escribir('rwadar-movil/app.json', JSON.stringify(a, null, 2)); };
+
+  assert.equal(revisar('android').runtime, '1.4.3(25)');
+  assert.equal(revisar('ios').runtime, '1.4.3(2)');
+  assert.equal(revisar().plataforma, 'android', 'sin plataforma, Android como siempre');
+  assert.throws(() => revisar('web'), /android o ios/);
+
+  conApp(e => { e.ios.buildNumber = '3'; e.plugins[0][1].motionUsagePermission = 'otro texto'; });
+  assert.equal(revisar('android').ok, true, 'solo iPhone: Android sigue con su APK');
+  assert.throws(() => revisar('ios'), /otro binario de iPhone: rwadar-movil\/app\.json$/);
+
+  conApp(e => { e.android.versionCode = 26; e.android.permissions.push('android.permission.CAMERA'); });
+  assert.equal(revisar('ios').ok, true, 'solo Android: iPhone sigue con su compilación');
+  assert.throws(() => revisar('android'), /otro APK: rwadar-movil\/app\.json$/);
+
+  conApp(e => { e.plugins[0][1].locationWhenInUsePermission = 'texto nuevo'; });
+  assert.throws(() => revisar('android'), /otro APK/, 'lo común bloquea Android');
+  assert.throws(() => revisar('ios'), /otro binario de iPhone/, 'lo común bloquea iPhone');
+
+  escribir('rwadar-movil/app.json', JSON.stringify(appBase(), null, 2));
+  escribir('rwadar-movil/eas.json', JSON.stringify({ ...easBase(), cli: { version: '>=24.4.2', appVersionSource: 'local' } }, null, 2));
+  assert.equal(revisar('android').ok, true, 'cli.version no va en el binario');
+  assert.equal(revisar('ios').ok, true, 'cli.version no va en el binario');
+  escribir('rwadar-movil/eas.json', JSON.stringify({ ...easBase(), build: { ...easBase().build, production: { node: '24.0.0' } } }, null, 2));
+  assert.throws(() => revisar('android'), /rwadar-movil\/eas\.json$/, 'el resto de eas.json sigue vigilado');
+
+  escribir('rwadar-movil/eas.json', JSON.stringify(easBase(), null, 2));
+  escribir('rwadar-movil/App.js', 'const corregido = true;');
+  assert.equal(revisar('ios').ok, true, 'un cambio JS vale para las dos');
+  conApp(e => { delete e.ios.buildNumber; });
+  assert.throws(() => revisar('ios'), /circuito de OTA revisado \(ios\)/, 'iPhone sin buildNumber: no se fía');
+  fs.rmSync(raiz, { recursive: true, force: true });
+});
