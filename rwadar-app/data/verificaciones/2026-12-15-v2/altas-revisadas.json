@@ -1,0 +1,862 @@
+{
+ "fecha": "2026-12-15",
+ "regiones": [],
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "openeden-hybond",
+    "tipo": "rendimiento",
+    "titulo": "HYBOND: token de OpenEden respaldado por un fondo de bonos corporativos de alto rendimiento a corto plazo, solo para no minoristas",
+    "plataformaSlug": "openeden",
+    "plataformaNombre": "OpenEden",
+    "categoria": "Crédito privado",
+    "pais": "BM",
+    "resumen": "HYBOND es un token de OpenEden respaldado por participaciones de un fondo de bonos corporativos de alto rendimiento a corto plazo que gestiona Insight Investment (BNY). Solo para inversores no minoristas de fuera de EE. UU.; el primer depósito es de 10.000 USD en USDC. No te da un derecho directo frente a BNY ni frente al fondo, y para salir hay que pedir el reembolso, con plazos y límites.",
+    "url": "https://openeden.com/hybond",
+    "cta": "Ver fuente",
+    "imagenAlt": "HYBOND: token de OpenEden respaldado por un fondo de bonos corporativos de alto rendimiento a corto plazo, solo para no minoristas",
+    "verificadaEl": "2026-12-15",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "10.000 USD en USDC el primer depósito; 1.000 USD los siguientes"
+     },
+     {
+      "etiqueta": "Quién puede invertir",
+      "valor": "Solo inversores no minoristas de fuera de EE. UU. que superen las comprobaciones de OpenEden (KYC y KYT)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "OpenEden Digital Limited (Bermudas), con licencia Class F de la BMA"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "BNY Mellon Global Short-Dated High Yield Bond Fund, USD X (Acc.), ISIN IE00BD5CVM01; lo gestiona Insight Investment"
+     },
+     {
+      "etiqueta": "Suscripción y reembolso",
+      "valor": "Suscripción en T+2 y reembolso en T+4 (días hábiles de Irlanda y EE. UU.); reembolso mínimo de 100 HYBOND y tope del 10 % del valor total de HYBOND por día de valoración"
+     },
+     {
+      "etiqueta": "Redes",
+      "valor": "Ethereum y BNB Chain"
+     },
+     {
+      "etiqueta": "Patrimonio",
+      "valor": "5,01 millones de USD (15/12/2026, 08:00 UTC)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-15"
+     },
+     {
+      "texto": "Solo para inversores no minoristas de fuera de EE. UU. que superen las comprobaciones de OpenEden, y desde 10.000 USD: no es para el pequeño inversor.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-15"
+     },
+     {
+      "texto": "El token lo emite OpenEden Digital Limited, no BNY: no te da ningún derecho frente a BNY ni frente al fondo, y BNY no responde de él.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-15"
+     },
+     {
+      "texto": "Son bonos corporativos de alto rendimiento: más riesgo de impago que la deuda pública. Puedes perder dinero y no hay garantía.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-15"
+     },
+     {
+      "texto": "Para salir hay que pedir el reembolso: se paga en T+4 días hábiles, por orden de llegada, desde 100 HYBOND y con un tope del 10 % del valor total de HYBOND por día de valoración, así que puede tardar más.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-15"
+     },
+     {
+      "texto": "El 8,01 % que destaca la web de OpenEden es la rentabilidad bruta a vencimiento esperado (YTM) de la cartera del fondo a 31/10/2026: no es un interés del token ni lo que vas a cobrar.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-15"
+     },
+     {
+      "texto": "Se deposita y se cobra en USDC: riesgo de cambio frente al euro y riesgo de la stablecoin; el token añade riesgos de contrato, de wallet y de red en Ethereum o BNB Chain.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-15"
+     },
+     {
+      "texto": "El token no tiene folleto ni KID europeos (el KID que enlaza OpenEden es del fondo) y la CNMV no lo supervisa: su marco es la ley de activos digitales de Bermudas.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-15"
+     }
+    ],
+    "fuentesActuales": [
+     "https://openeden.com/hybond",
+     "https://www.bma.bm/regulated-entities"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-15",
+    "descripcion": "HYBOND es un token que emite OpenEden Digital Limited, sociedad de Bermudas con licencia Class F de la Autoridad Monetaria de Bermudas (BMA, registro 202403468, en vigor desde el 26/05/2026). Cada token está respaldado por participaciones del BNY Mellon Global Short-Dated High Yield Bond Fund, clase USD X (Acc.), un fondo de bonos corporativos de alto rendimiento a corto plazo de todo el mundo que gestiona Insight Investment, filial de BNY. El ISIN IE00BD5CVM01 es de ese fondo, no del token. Funciona desde abril de 2026, en Ethereum y BNB Chain. Se suscribe depositando USDC: el primer depósito mínimo es de 10.000 USD y los siguientes, de 1.000 USD; la suscripción se liquida en T+2 y el reembolso en T+4, en días hábiles de Irlanda y EE. UU. El reembolso mínimo es de 100 HYBOND, va por orden de llegada y tiene un tope del 10 % del valor total de HYBOND por día de valoración. Solo pueden entrar inversores no minoristas de fuera de EE. UU. que superen sus comprobaciones (KYC y KYT). OpenEden no cobra por suscribir ni por reembolsar; los gastos del propio fondo no figuran en la ficha de HYBOND de OpenEden. Qué se adquiere: un token (HYBOND) emitido por OpenEden Digital Limited y respaldado por participaciones del fondo; no da derechos frente a BNY ni frente al fondo.",
+    "fuentes": [
+     "https://openeden.com/hybond",
+     "https://www.bma.bm/regulated-entities"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "OpenEden"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "OpenEden Digital Limited (Bermudas): licencia Class F de la BMA, registro 202403468"
+     },
+     {
+      "etiqueta": "Gestora del fondo",
+      "valor": "Insight Investment, filial de BNY"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Un token (HYBOND) emitido por OpenEden Digital Limited y respaldado por participaciones del fondo; no da derechos frente a BNY ni frente al fondo."
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (se deposita y se reembolsa en USDC)"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "HYBOND (el ISIN IE00BD5CVM01 es del fondo, no del token)"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Emisor y licencia · consulta 15/12/2026",
+      "valor": "OpenEden Digital Limited (Bermudas): licencia Class F de la BMA, registro 202403468, en vigor desde el 26/05/2026",
+      "fechaDato": "2026-05-26",
+      "fechaConsulta": "2026-12-15",
+      "fuente": "https://www.bma.bm/regulated-entities",
+      "alcance": "Registro de entidades de la BMA: «Class F», «202403468», con fecha de efecto el 26 de mayo de 2026, para emitir, vender y reembolsar tokens. La licencia es de esa sociedad; no hace a BNY emisor del token."
+     },
+     {
+      "etiqueta": "Fondo y gestora · consulta 15/12/2026",
+      "valor": "BNY Mellon Global Short-Dated High Yield Bond Fund, USD X (Acc.), ISIN IE00BD5CVM01; gestiona Insight Investment",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-15",
+      "fuente": "https://openeden.com/hybond",
+      "alcance": "Ficha de HYBOND: «Each HYBOND token is fully backed by shares of the BNY Mellon Global Short-Dated High Yield Bond Fund, USD X (Acc.) (ISIN IE00BD5CVM01), managed by Insight Investment». El ISIN es del fondo, no del token."
+     },
+     {
+      "etiqueta": "Quién responde · consulta 15/12/2026",
+      "valor": "OpenEden Digital Limited; ni BNY ni el fondo",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-15",
+      "fuente": "https://openeden.com/hybond",
+      "alcance": "Ficha de HYBOND: «HYBOND is issued by OpenEden Digital Limited, a Bermuda Class F licensed digital asset business. BNY, through Insight Investment, manages the underlying fund.» Y en sus avisos legales: los tokens «do not represent any rights or interests in or against BNY Mellon, its affiliates or the BNY Mellon Global Short-Dated High Yield Bond Fund»."
+     },
+     {
+      "etiqueta": "Suscripción · consulta 15/12/2026",
+      "valor": "Depositando USDC; se liquida en T+2 (días hábiles de Irlanda y EE. UU.)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-15",
+      "fuente": "https://openeden.com/hybond",
+      "alcance": "Preguntas de la ficha de HYBOND: «Whitelisted investors deposit USDC into the HYBOND vault and receive HYBOND at the prevailing exchange rate. Subscriptions settle in T+2 Irish and US business days.»"
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 10.000 USD en USDC el primer depósito; 1.000 USD los siguientes",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-15",
+      "fuente": "https://openeden.com/hybond",
+      "alcance": "Preguntas de la ficha de HYBOND: «First deposit minimum: $10,000; subsequent deposits: $1,000.» La tabla principal de la ficha muestra un guion en el mínimo de compra."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares: solo inversores no minoristas de fuera de EE. UU.; España sin confirmar",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-15",
+      "fuente": "https://openeden.com/hybond",
+      "alcance": "Ficha de HYBOND: «The digital asset is accessible to non-US non-retail investors who complete and pass the KYC and KYT checks.» OpenEden bloquea además países que no enumera; no publica la lista de países admitidos."
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "En T+4 días hábiles de Irlanda y EE. UU., por orden de llegada, desde 100 HYBOND y con un tope del 10 % del valor total de HYBOND por día de valoración: no es una salida inmediata",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-15",
+      "fuente": "https://openeden.com/hybond",
+      "alcance": "Preguntas de la ficha de HYBOND: «To redeem, investors burn HYBOND for USDC. Redemption requests join a first-in, first-out queue and settle in T+4 Irish and US business days.» «Minimum redemption: 100 HYBOND.» «Redemptions are capped at 10% of HYBOND NAV per valuation day.»"
+     },
+     {
+      "etiqueta": "Patrimonio y valor",
+      "valor": "5,01 millones de USD de patrimonio y 1,73 USD de valor de cada HYBOND a 15/12/2026, 08:00 UTC",
+      "fechaDato": "2026-12-15",
+      "fechaConsulta": "2026-12-15",
+      "fuente": "https://openeden.com/hybond",
+      "alcance": "Apartado de transparencia de la ficha de HYBOND (última actualización: 15/12/2026, 08:00 UTC). Es un dato de transparencia, no un precio al que se compre o se venda."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "US"
+     ],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://openeden.com/hybond",
+       "titulo": "OpenEden · ficha de HYBOND · quién puede invertir",
+       "literal": "The digital asset is accessible to non-US non-retail investors who complete and pass the KYC and KYT checks.",
+       "consultadaEl": "2026-12-15"
+      },
+      {
+       "url": "https://openeden.com/hybond",
+       "titulo": "OpenEden · ficha de HYBOND · avisos legales",
+       "literal": "OpenEden implements geo-blocking/fencing measures to restrict access to the Website from persons residing in certain jurisdictions (the \"Restricted Jurisdictions\").",
+       "consultadaEl": "2026-12-15"
+      }
+     ],
+     "nota": "OpenEden solo admite en HYBOND a inversores no minoristas de fuera de EE. UU. que superen sus comprobaciones (KYC y KYT), y bloquea además países que no enumera. No publica la lista de países admitidos: España y el resto, sin confirmar, y en ningún caso para particulares.",
+     "notaEn": "OpenEden only admits non-US, non-retail investors who pass its KYC and KYT checks to HYBOND, and it also blocks jurisdictions it does not list. It does not publish the countries it accepts: Spain and the rest are unconfirmed, and it is never open to retail investors.",
+     "verificadaEl": "2026-12-15"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-15",
+    "anadidaEl": "2026-12-15",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "El emisor tiene licencia Class F de la Autoridad Monetaria de Bermudas (BMA); no lo supervisa un supervisor de la UE ni está inscrito en la CNMV.",
+     "fuente": {
+      "titulo": "BMA · registro de entidades · OpenEden Digital Limited",
+      "url": "https://www.bma.bm/regulated-entities"
+     },
+     "consultadaEl": "2026-12-15"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "El KID que enlaza OpenEden es del fondo, no del token; no hay folleto ni KID europeos del token.",
+     "fuente": {
+      "titulo": "OpenEden · ficha de HYBOND",
+      "url": "https://openeden.com/hybond"
+     },
+     "consultadaEl": "2026-12-15"
+    },
+    "minimoCorto": "10.000 USD",
+    "salidaCorta": "Reembolso en T+4, con tope diario",
+    "puntos": [
+     {
+      "texto": "Licencia Class F de la BMA",
+      "fuente": {
+       "titulo": "BMA · registro de entidades",
+       "url": "https://www.bma.bm/regulated-entities"
+      }
+     },
+     {
+      "texto": "Valor y patrimonio, en su ficha",
+      "fuente": {
+       "titulo": "OpenEden · ficha de HYBOND · transparencia",
+       "url": "https://openeden.com/hybond"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  }
+ ],
+ "plataformas": [
+  {
+   "slug": "euroclear-france-pythagore",
+   "nombre": "Pythagore (Euroclear y Banque de France)",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "union-europea",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
+    "aval": "Proyecto conjunto de la Banque de France, el banco central francés, y Euroclear, según su comunicado del 15/12/2026. Se conectará con Pontes, la iniciativa del Eurosistema para liquidar en dinero de banco central las operaciones con tecnología de registro distribuido (DLT).",
+    "nota": "Infraestructura para emitir y gestionar en registro distribuido papel comercial negociable europeo (NEU CP, Negotiable European Commercial Paper), deuda a corto plazo en euros. Se anunció el 15/12/2026, con las primeras emisiones previstas para esa semana. Los cerca de 300.000 millones de euros son todo el mercado NEU CP, no lo emitido aquí. No es un sitio donde compre un particular."
+   },
+   "fuentes": [
+    {
+     "id": "bdf-pythagore-en",
+     "tipo": "regulador",
+     "titulo": "Banque de France · Comunicado conjunto con Euroclear del 15/12/2026 sobre el papel comercial tokenizado (inglés)",
+     "url": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
+     "primaria": true,
+     "consultadaEl": "2026-12-15"
+    },
+    {
+     "id": "bdf-pythagore-fr",
+     "tipo": "regulador",
+     "titulo": "Banque de France · Comunicado conjunto con Euroclear del 15/12/2026 sobre los NEU CP tokenizados (francés)",
+     "url": "https://www.banque-france.fr/fr/communiques-de-presse/la-banque-de-france-et-euroclear-introduisent-les-titres-de-dette-court-terme-tokenises-sur-le",
+     "primaria": true,
+     "consultadaEl": "2026-12-15"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "bdf-pythagore-en": [
+     "Published\\ on\\ 15th\\ of\\ December\\ 2026",
+     "Banque\\ de\\ France\\ and\\ Euroclear\\ today\\ announce\\ the\\ launch\\ of\\ the\\ operational\\ infrastructure\\ for\\ tokenised\\ Negotiable\\ European\\ Commercial\\ Paper\\ \\(NEU\\ CP\\)",
+     "With\\ approximately\\ €300\\ billion\\ outstanding,\\ NEU\\ CP\\ is\\ the\\ largest\\ euro\\-denominated\\ short\\-term\\ debt\\ market\\ in\\ the\\ European\\ Union",
+     "The\\ first\\ tokenised\\ NEU\\ CP\\ issuances\\ are\\ scheduled\\ to\\ begin\\ this\\ week",
+     "Eight\\ issuers\\ are\\ expected\\ to\\ participate\\ in\\ the\\ first\\ wave",
+     "Investors\\ and\\ market\\ intermediaries\\ for\\ the\\ first\\ issuances\\ include\\ Amundi",
+     "to\\ support\\ the\\ lifecycle\\ of\\ tokenised\\ securities\\ from\\ issuance\\ through\\ redemption",
+     "It\\ will\\ interoperate\\ with\\ Pontes,\\ the\\ Eurosystem’s\\ initiative\\ enabling\\ settlement\\ of\\ DLT\\ transactions\\ in\\ central\\ bank\\ money"
+    ],
+    "bdf-pythagore-fr": [
+     "La\\ Banque\\ de\\ France\\ et\\ Euroclear\\ annoncent\\ aujourd’hui\\ le\\ lancement\\ de\\ l’infrastructure\\ opérationnelle\\ dédiée\\ aux\\ Negotiable\\ European\\ Commercial\\ Paper\\ \\(NEU\\ CP\\)\\ tokenisés",
+     "Avec\\ un\\ encours\\ d’environ\\ 300\\ milliards\\ d’euros,\\ le\\ marché\\ des\\ NEU\\ CP\\ est\\ le\\ plus\\ grand\\ marché\\ de\\ dette\\ à\\ court\\ terme\\ libellée\\ en\\ euros",
+     "Les\\ premières\\ émissions\\ de\\ NEU\\ CP\\ tokenisés\\ sont\\ prévues\\ cette\\ semaine",
+     "Mise\\ à\\ jour\\ le\\ 15\\ Décembre\\ 2026"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "La Banque de France y Euroclear anunciaron el 15/12/2026 la puesta en marcha de la infraestructura operativa para el NEU CP tokenizado, dentro del proyecto Pythagore. Las primeras emisiones estaban previstas para esa misma semana, con ocho emisores esperados en la primera ola; el anuncio no da ninguna por hecha.",
+     "fuentes": [
+      "bdf-pythagore-en",
+      "bdf-pythagore-fr"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "El comunicado es de la propia Banque de France, que impulsa el proyecto con Euroclear, pero no cita una licencia concreta para esta infraestructura. La página de Euroclear para emisores no se pudo leer el 15/12/2026, así que no hemos comprobado su autorización en un registro.",
+     "fuentes": [
+      "bdf-pythagore-en"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es infraestructura para emisores, intermediarios e inversores institucionales: los primeros participantes anunciados son bancos, gestoras y entidades públicas. Un particular no compra en ella.",
+     "fuentes": [
+      "bdf-pythagore-en"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "No vende a particulares: es la infraestructura con la que emisores e intermediarios emiten, liquidan y amortizan papel comercial tokenizado.",
+      "fuentes": [
+       "bdf-pythagore-en"
+      ]
+     },
+     {
+      "codigo": "lanzamiento",
+      "detalle": "Las primeras emisiones estaban anunciadas para la semana del 15/12/2026 y no hemos comprobado que ninguna se haya completado. Los cerca de 300.000 millones de euros son todo el mercado NEU CP, no lo emitido en esta infraestructura.",
+      "fuentes": [
+       "bdf-pythagore-en",
+       "bdf-pythagore-fr"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "pdax-bonds",
+   "nombre": "PDAX Bonds",
+   "publica": {
+    "categoria_slug": "tesoro-y-fondos",
+    "region_slug": "asia-pacifico",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://pdax.ph/bonds/",
+    "aval": "Según PDAX, sus bonos los tramita PDAX Securities (antes Bonds.ph Inc.), su bróker de valores, y la empresa de la app está supervisada por el banco central filipino (BSP). El Tesoro de Filipinas incluye las guías de PDAX Bonds entre los canales en línea de su bono RDB 3. No hemos podido leer el registro de la SEC filipina.",
+    "nota": "Servicio de la app filipina PDAX para comprar bonos y letras del Tesoro filipino, también en dólares (RDB), y vender bonos en el mercado secundario; los presenta como tokenizados. En RDB 3, el bono se anota en la cuenta NRoSS del propio inversor y su token aparece en la app. Desde el 07/10/2026 recoge las cuentas de Bonds.PH by UnionBank con bonos o saldo en pesos. RWAdar no ha comprobado ninguna emisión abierta hoy."
+   },
+   "fuentes": [
+    {
+     "id": "pdax-bonds",
+     "tipo": "empresa",
+     "titulo": "PDAX · Bonds (servicio, preguntas frecuentes y pie legal)",
+     "url": "https://pdax.ph/bonds/",
+     "primaria": true,
+     "consultadaEl": "2026-12-15"
+    },
+    {
+     "id": "pdax-rdb-learn",
+     "tipo": "empresa",
+     "titulo": "PDAX Learn · Qué son los bonos en dólares (RDB) y cómo se compran en PDAX Bonds",
+     "url": "https://pdax.ph/learn/retail-dollar-bonds-rdbs-pdax/",
+     "primaria": true,
+     "consultadaEl": "2026-12-15"
+    },
+    {
+     "id": "pdax-traslado",
+     "tipo": "empresa",
+     "titulo": "PDAX · Ayuda: el traslado de Bonds.PH by UnionBank a PDAX",
+     "url": "https://support.pdax.ph/support/solutions/articles/1060000155805-what-is-the-change-about-",
+     "primaria": true,
+     "consultadaEl": "2026-12-15"
+    },
+    {
+     "id": "tesoro-ph-rdb3",
+     "tipo": "documento",
+     "titulo": "Tesoro de Filipinas · Aviso de oferta del RDB 3 y sus anexos (canales en línea)",
+     "url": "https://www.treasury.gov.ph/?p=77639",
+     "primaria": true,
+     "consultadaEl": "2026-12-15"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "pdax-bonds": [
+     "Issued\\ by\\ the\\ Bureau\\ of\\ TreasurySupported\\ by\\ PDAX\\ Securities\\ \\(formerly\\ bonds\\.ph\\ Inc\\.\\)",
+     "Treasury\\ Bonds\\ \\(RTBs\\)",
+     "Treasury\\ Bills\\ \\(T\\-bills\\)",
+     "with\\ 3\\-month\\ maturities",
+     "This\\ will\\ be\\ facilitated\\ by\\ a\\ licensed\\ broker\\-dealer",
+     "Yes,\\ you\\ can\\ buy\\ RTBs\\ on\\ the\\ secondary\\ market\\ through\\ PDAX\\ through\\ your\\ registered\\ broker\\-dealer",
+     "To\\ buy\\ or\\ sell\\ RTBs\\ on\\ the\\ secondary\\ market",
+     "tokenized\\ bonds,\\ and\\ other\\ digital\\ assets",
+     "Supervised\\ by\\ the\\ Bangko\\ Sentral\\ ng\\ Pilipinas\\ \\(BSP\\),\\ PDAX\\ offers"
+    ],
+    "pdax-rdb-learn": [
+     "Your\\ RDB\\ holdings\\ are\\ recorded\\ in\\ your\\ own\\ National\\ Registry\\ of\\ Scripless\\ Securities\\ \\(NRoSS\\)\\ account,\\ while\\ the\\ corresponding\\ RDB\\ token\\ appears\\ in\\ the\\ PDAX\\ App\\ under\\ Portfolio\\ >\\ Bonds",
+     "The\\ USD\\ is\\ then\\ provided\\ to\\ PDAX\\ Securities,\\ your\\ securities\\ broker,\\ which\\ executes\\ your\\ RDB\\ Buy",
+     "For\\ RDB\\ 3,\\ the\\ minimum\\ order\\ amount\\ is\\ USD\\*\\ 200\\ and\\ in\\ increments\\ of\\ USD\\*\\ 100",
+     "With\\ RDBs,\\ Filipinos\\ have\\ another\\ way",
+     "You\\ may\\ also\\ sell\\ your\\ RDB\\ through\\ the\\ secondary\\ market\\ before\\ maturity,\\ subject\\ to\\ applicable\\ fees,\\ market\\ conditions,\\ and\\ availability",
+     "The\\ selling\\ price\\ may\\ be\\ higher\\ or\\ lower\\ than\\ your\\ original\\ purchase\\ amount",
+     "PHILIPPINE\\ DIGITAL\\ ASSET\\ EXCHANGE\\ \\(PDAX\\),\\ INC\\.\\ is\\ supervised\\ by\\ the\\ Bangko\\ Sentral\\ ng\\ Pilipinas\\ \\(BSP\\)"
+    ],
+    "pdax-traslado": [
+     "Bonds\\.PH\\ by\\ UnionBank,\\ the\\ app\\ that\\ allowed\\ customers\\ to\\ buy\\ and\\ sell\\ Philippine\\ Treasury\\ Bonds,\\ moved\\ to\\ the\\ PDAX\\ platform\\ on\\ October\\ 7,\\ 2026",
+     "Bonds\\.PH\\ accounts\\ with\\ bond\\ holdings\\ and/or\\ PHP\\ balances\\ were\\ automatically\\ moved\\ to\\ PDAX"
+    ],
+    "tesoro-ph-rdb3": [
+     "RDB\\ 3\\ \\(3Y\\)\\ Notice\\ of\\ Offering\\ and\\ Annexes",
+     "Annex\\ A\\ \\-Online\\ Channels\\ Guideline",
+     "Annex\\ A\\-5\\ –\\ PDAX\\ Bonds\\ Guidelines\\ for\\ RDB3"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web ofrece en la app bonos del Tesoro filipino a largo plazo (RTB) y letras a 3 meses, con compra y venta en el mercado secundario de los RTB. Su guía de los bonos en dólares (RDB) explica que el RDB 3 se paga con USD*, un saldo de la app ligado al dólar que PDAX convierte en dólares para la compra, y que la orden la ejecuta PDAX Securities. El 07/10/2026 las cuentas de Bonds.PH by UnionBank con bonos o saldo en pesos pasaron a PDAX.",
+     "fuentes": [
+      "pdax-bonds",
+      "pdax-rdb-learn",
+      "pdax-traslado"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "PDAX dice que Philippine Digital Asset Exchange (PDAX), Inc. está supervisada por el banco central filipino (BSP) y que sus bonos los tramita PDAX Securities (antes Bonds.ph Inc.), su bróker de valores. El Tesoro de Filipinas incluye las guías de PDAX Bonds entre los canales en línea de su bono RDB 3. El registro de la SEC filipina no se pudo leer el 15/12/2026: no hemos comprobado la licencia de PDAX Securities.",
+     "fuentes": [
+      "pdax-bonds",
+      "pdax-rdb-learn",
+      "tesoro-ph-rdb3"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Se dirige a ahorradores de Filipinas a través de su app; en RDB 3, el mínimo por orden era de 200 USD* (el saldo en dólares de la app). Estas páginas no dicen desde qué países se puede abrir una cuenta: no hemos comprobado que se pueda desde España.",
+     "fuentes": [
+      "pdax-rdb-learn"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Bonos del Gobierno de Filipinas, a través de una plataforma filipina. No tienen folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "fuentes": [
+       "pdax-bonds"
+      ]
+     },
+     {
+      "codigo": "liquidez",
+      "detalle": "Vender antes del vencimiento depende del mercado secundario: comisiones, condiciones del mercado y que haya contrapartida. El precio puede ser mayor o menor que el que pagaste.",
+      "fuentes": [
+       "pdax-rdb-learn"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "kase-digital-financial-assets",
+   "nombre": "KASE Digital Financial Assets",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "asia-pacifico",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "Solana",
+    "web": "https://kase.kz/en/markets/dfa",
+    "aval": "El Banco Nacional de Kazajistán dice que KASE fue la primera en inscribirse ante él como operador de una plataforma de activos financieros digitales, regulados por ley desde el 01/05/2026. Según KASE, los derechos sobre esos activos se acreditan con los registros del depositario central de valores, que tienen prioridad.",
+    "nota": "Segmento de la Bolsa de Kazajistán (KASE) para activos financieros digitales, aislado, según KASE, para limitar riesgos sistémicos. Hoy lista dos: bonos digitales de ALTA Telecom y notas digitales del Banco Nacional, que el 09/11/2026 colocó 10.000 millones de tenges en notas tokenizadas a 91 días. Su lista de participantes recoge participantes en la negociación y emisores de activos financieros digitales."
+   },
+   "fuentes": [
+    {
+     "id": "kase-dfa",
+     "tipo": "empresa",
+     "titulo": "KASE · Activos digitales y activos financieros digitales (instrumentos y participantes)",
+     "url": "https://kase.kz/en/markets/dfa",
+     "primaria": true,
+     "consultadaEl": "2026-12-15"
+    },
+    {
+     "id": "kase-notas",
+     "tipo": "empresa",
+     "titulo": "KASE · Registro de la emisión de notas digitales del Banco Nacional (001_NBRK_df1)",
+     "url": "https://kase.kz/en/information/news/show/1580190",
+     "primaria": true,
+     "consultadaEl": "2026-12-15"
+    },
+    {
+     "id": "nbk-notas",
+     "tipo": "regulador",
+     "titulo": "Banco Nacional de Kazajistán · Comunicado sobre la colocación de notas tokenizadas en KASE (en ruso)",
+     "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
+     "primaria": true,
+     "consultadaEl": "2026-12-15"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "kase-dfa": [
+     "The\\ digital\\ asset\\ market\\ based\\ on\\ the\\ Exchange\\ is\\ functioning\\ in\\ an\\ isolated\\ mode\\ to\\ limit\\ systemic\\ risks",
+     "The\\ rights\\ under\\ DFA\\ are\\ confirmed\\ based\\ on\\ entries\\ in\\ the\\ Central\\ Securities\\ Depository\\ \\(CSD\\)\\ registry\\ system,\\ which\\ have\\ unconditional\\ priority",
+     "001_ALTA_df1\\ \"ALTA\\ Telecom\"\\ LLP\\ bonds\\ in\\ digital\\ form",
+     "001_NBRK_df1\\ Digital\\ Notes\\ of\\ the\\ \"NBRK\"\\ SI\\ №1",
+     "Solana\\ Explorer",
+     "DFA\\ platform\\ participants",
+     "Trading\\ participant",
+     "DFA\\ issuer"
+    ],
+    "kase-notas": [
+     "On\\ November\\ 11,\\ 2026,\\ Kazakhstan\\ Stock\\ Exchange\\ \\(KASE\\)\\ registered\\ an\\ issue\\ of\\ digital\\ financial\\ assets\\ \\(DFAs\\)\\ of\\ the\\ National\\ Bank\\ of\\ the\\ Republic\\ of\\ Kazakhstan",
+     "The\\ issue\\ is\\ divided\\ into\\ 100,000,000\\ tokens\\ assigned\\ the\\ trading\\ code\\ 001_NBRK_df1"
+    ],
+    "nbk-notas": [
+     "Торги\\ состоялись\\ 9\\ ноября\\ 2026\\ года\\ в\\ формате\\ аукциона",
+     "из\\ которых\\ 10\\ млрд\\ теңге\\ приходится\\ на\\ токенизированные\\ ноты",
+     "Срок\\ обращения\\ нот\\ –\\ 91\\ день",
+     "Права\\ держателей\\ токенизированных\\ нот\\ учитываются\\ на\\ платформе\\ KASE\\ с\\ отражением\\ в\\ системе\\ реестров\\ Центрального\\ депозитария\\ ценных\\ бумаг",
+     "с\\ 1\\ мая\\ 2026\\ года\\ в\\ Казахстане\\ действует\\ законодательная\\ база\\ для\\ выпуска\\ и\\ обращения\\ ЦФА",
+     "KASE\\ первой\\ прошла\\ учетную\\ регистрацию\\ в\\ Национальном\\ Банке\\ в\\ качестве\\ оператора\\ платформы\\ ЦФА\\ и\\ оператора\\ торговой\\ платформы\\ цифровых\\ активов"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "La lista de instrumentos de KASE da hoy dos activos financieros digitales: los bonos digitales de ALTA Telecom (001_ALTA_df1) y las notas digitales del Banco Nacional (001_NBRK_df1). KASE registró la emisión de las notas el 11/11/2026, dividida en 100 millones de tokens.",
+     "fuentes": [
+      "kase-dfa",
+      "kase-notas"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "Según el Banco Nacional de Kazajistán, KASE fue la primera en inscribirse ante él como operador de una plataforma de activos financieros digitales y de una plataforma de negociación de activos digitales; la ley que los regula está vigente desde el 01/05/2026. La inscripción es de la plataforma, no un aval de cada activo.",
+     "fuentes": [
+      "nbk-notas"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "KASE explica qué instrumentos se negocian y publica su lista de participantes (participantes en la negociación y emisores de activos financieros digitales), pero esa página no dice cómo entra un particular ni desde qué países. No hemos comprobado acceso para minoristas ni desde España, ni ninguna suscripción abierta.",
+     "fuentes": [
+      "kase-dfa"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Mercado de Kazajistán: lo que se negocia en él no tiene folleto ni KID europeos y la CNMV no lo supervisa.",
+      "fuentes": [
+       "kase-dfa"
+      ]
+     },
+     {
+      "codigo": "acceso_no_confirmado",
+      "detalle": "No está confirmado que un particular pueda comprar, ni desde España: la página de activos digitales de KASE no explica cómo entra un inversor minorista, y RWAdar no ha comprobado ninguna suscripción abierta.",
+      "fuentes": [
+       "kase-dfa"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "monetae-el-salvador",
+   "nombre": "Monetae",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "latinoamerica",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://monetae.io/es/centro-de-confianza",
+    "aval": "Su web dice que Fintech Americas, S.A. de C.V. (Monetae) está autorizada por la Comisión Nacional de Activos Digitales (CNAD) de El Salvador como proveedor de servicios de activos digitales, con el registro PSAD-0018, y por el Banco Central de Reserva como proveedor de servicios de bitcoin. No lo hemos comprobado en el registro de la CNAD.",
+    "nota": "App salvadoreña para comprar, custodiar y vender activos digitales. Ejemplo: $WHALE lo emite Blue Whale Token, S.A. de C.V., no Monetae, y da derechos económicos sobre cuotas de un fondo inmobiliario cerrado, dueño de inmuebles comerciales en El Salvador, no la propiedad de los inmuebles ni voto en el fondo. RWAdar no ha comprobado que ninguna colocación tenga cupo hoy."
+   },
+   "fuentes": [
+    {
+     "id": "monetae-confianza",
+     "tipo": "empresa",
+     "titulo": "Monetae · Centro de confianza (licencias, ofertas públicas y pie legal)",
+     "url": "https://monetae.io/es/centro-de-confianza",
+     "primaria": true,
+     "consultadaEl": "2026-12-15"
+    },
+    {
+     "id": "monetae-whale",
+     "tipo": "empresa",
+     "titulo": "Monetae · Centro de ayuda: $WHALE (emisor, derechos del token, acceso y riesgos)",
+     "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/18548582-whale",
+     "primaria": true,
+     "consultadaEl": "2026-12-15"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "monetae-confianza": [
+     "Monetae\\ opera\\ bajo\\ la\\ regulación\\ de\\ la\\ Comisión\\ Nacional\\ de\\ Activos\\ Digitales\\ \\(CNAD\\)\\ bajo\\ el\\ registro\\ PSAD\\-0018",
+     "FINTECH\\ AMERICAS,\\ S\\.A\\.\\ DE\\ C\\.V\\.\\ \\(conocida\\ como\\ MONETAE\\)\\ es\\ una\\ sociedad\\ constituida\\ y\\ que\\ opera\\ bajo\\ las\\ leyes\\ de\\ la\\ República\\ de\\ El\\ Salvador,\\ autorizada\\ por\\ la\\ Comisión\\ Nacional\\ de\\ Activos\\ Digitales\\ como\\ Proveedor\\ de\\ Servicios\\ de\\ Activos\\ Digitales\\ \\(PSAD\\)",
+     "autorizada\\ por\\ el\\ Banco\\ Central\\ de\\ Reserva\\ y\\ supervisada\\ por\\ la\\ Superintendencia\\ del\\ Sistema\\ Financiero\\ como\\ Proveedor\\ de\\ Servicios\\ de\\ Bitcoin\\ \\(PSB\\)",
+     "Ofertas\\ públicas\\ de\\ Activos\\ Digitales",
+     "Cada\\ inversión\\ en\\ Monetae\\ Invest\\ cuenta\\ con\\ prospecto\\ público",
+     "Inversiones\\ El\\ Cedro\\$CEDRO1",
+     "Blue\\ Whale\\ Token\\ \\$WHALE",
+     "MONETAE\\ no\\ comercializa\\ ni\\ presta\\ servicios\\ a\\ personas\\ ubicadas\\ en\\ Jurisdicciones\\ Prohibidas"
+    ],
+    "monetae-whale": [
+     "Lo\\ emite\\ Blue\\ Whale\\ Token,\\ S\\.A\\.\\ de\\ C\\.V\\.\\ \\(el\\ Emisor\\)\\ bajo\\ la\\ Ley\\ de\\ Emisión\\ de\\ Activos\\ Digitales\\ \\(LEAD\\)",
+     "Fondo\\ de\\ Inversión\\ Cerrado\\ Inmobiliario\\ Hencorp\\ Blue\\ Whale",
+     "El\\ Fondo\\ es\\ dueño\\ de\\ los\\ inmuebles",
+     "tienes\\ derechos\\ económicos,\\ no\\ de\\ propiedad\\ ni\\ de\\ voto",
+     "Custodia\\.\\ Monetae\\ \\(PSAD\\-0018\\)\\ custodia\\ tus\\ tokens",
+     "No\\ es\\ el\\ emisor\\ de\\ \\$WHALE",
+     "Personas\\ naturales\\ o\\ jurídicas\\ con\\ una\\ cuenta\\ Monetae\\ y\\ su\\ identidad\\ verificada",
+     "Desde\\ \\$100\\ y\\ hasta\\ \\$50,000\\ por\\ orden",
+     "\\$WHALE\\ no\\ está\\ disponible\\ para\\ personas\\ sancionadas\\ ni\\ para\\ residentes\\ de\\ jurisdicciones\\ restringidas",
+     "Ese\\ registro\\ no\\ implica\\ certificación\\ sobre\\ la\\ calidad\\ del\\ activo\\ ni\\ sobre\\ la\\ solvencia\\ del\\ Emisor"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su centro de confianza enumera ofertas públicas de activos digitales en Monetae Invest (como $CEDRO1) y en Monetae Markets (como $WHALE). Hemos leído la explicación de $WHALE de su centro de ayuda; no hemos comprobado si alguna colocación tiene cupo hoy.",
+     "fuentes": [
+      "monetae-confianza",
+      "monetae-whale"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Su web dice que Fintech Americas, S.A. de C.V. (Monetae) está autorizada por la CNAD como proveedor de servicios de activos digitales (registro PSAD-0018) y por el Banco Central de Reserva como proveedor de servicios de bitcoin, supervisado por la Superintendencia del Sistema Financiero. No hemos podido leer el 15/12/2026 ningún documento de la CNAD que lo confirme: no lo hemos comprobado en la CNAD.",
+     "fuentes": [
+      "monetae-confianza",
+      "monetae-whale"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Para $WHALE hace falta una cuenta en Monetae con la identidad verificada, y no está disponible para residentes de jurisdicciones restringidas, que esa página no enumera. Monetae tampoco presta servicios en las «Jurisdicciones Prohibidas» que define en sus términos, que no hemos leído. No hemos comprobado que se pueda abrir una cuenta desde España.",
+     "fuentes": [
+      "monetae-whale",
+      "monetae-confianza"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Plataforma de El Salvador. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "fuentes": [
+       "monetae-confianza"
+      ]
+     },
+     {
+      "codigo": "proveedor_no_emisor",
+      "detalle": "Monetae no es el emisor de $WHALE: lo emite Blue Whale Token, S.A. de C.V., y da derechos económicos sobre cuotas del fondo, no la propiedad de los inmuebles ni voto.",
+      "fuentes": [
+       "monetae-whale"
+      ]
+     },
+     {
+      "codigo": "registro_no_es_aval",
+      "detalle": "La propia ficha de $WHALE avisa de que su inscripción en el registro de la CNAD no certifica la calidad del activo ni la solvencia del emisor.",
+      "fuentes": [
+       "monetae-whale"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "retiradas": [],
+ "cierres": {},
+ "cambiosRadar": {},
+ "descartes": {
+  "liqi": "O02 · Liqi (corrección a seis tramos en captación): no entra hoy. tokens.liqi.com.br/tokens, www.liqi.com.br/tokens, www.liqi.com.br y tokens.liqi.com.br/sitemap.xml respondieron hoy (de 14:46 a 14:56 UTC) con el reto anti-bots de Cloudflare (403): no se elude. No hemos encontrado otra fuente pública admitida que dé la lista de tramos en captación de hoy, así que los seis tramos, el 20,98 % y el 19,33 % del documento no se pueden comprobar en una copia de hoy. La ficha publicada (verificada el 26/11, 20 días) sigue con las siete emisiones del 26/11 y vale hasta el 16/12/2026 incluido: el 17/12 la base la retira sola si no se relee. Si Víctor la quiere fuera antes, es una retirada con su orden."
+ },
+ "textosEn": {
+  "App salvadoreña para comprar, custodiar y vender activos digitales. Ejemplo: $WHALE lo emite Blue Whale Token, S.A. de C.V., no Monetae, y da derechos económicos sobre cuotas de un fondo inmobiliario cerrado, dueño de inmuebles comerciales en El Salvador, no la propiedad de los inmuebles ni voto en el fondo. RWAdar no ha comprobado que ninguna colocación tenga cupo hoy.": "A Salvadoran app for buying, holding and selling digital assets. For example, $WHALE is issued by Blue Whale Token, S.A. de C.V., not by Monetae, and gives economic rights over units of a closed-end real estate fund that owns commercial properties in El Salvador, not ownership of the properties or a vote in the fund. RWAdar has not confirmed that any placement has capacity left today.",
+  "Bonos del Gobierno de Filipinas, a través de una plataforma filipina. No tienen folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.": "Philippine government bonds, through a Philippine platform. They have no European prospectus or KID and the CNMV does not supervise it: what it offers is governed by the law of its country.",
+  "El Banco Nacional de Kazajistán dice que KASE fue la primera en inscribirse ante él como operador de una plataforma de activos financieros digitales, regulados por ley desde el 01/05/2026. Según KASE, los derechos sobre esos activos se acreditan con los registros del depositario central de valores, que tienen prioridad.": "The National Bank of Kazakhstan says KASE was the first to register with it as operator of a digital financial asset platform, regulated by law since 01/05/2026. According to KASE, rights over those assets are evidenced by the central securities depository’s records, which take priority.",
+  "El comunicado es de la propia Banque de France, que impulsa el proyecto con Euroclear, pero no cita una licencia concreta para esta infraestructura. La página de Euroclear para emisores no se pudo leer el 15/12/2026, así que no hemos comprobado su autorización en un registro.": "The announcement comes from the Banque de France itself, which runs the project with Euroclear, but it cites no specific licence for this infrastructure. Euroclear’s issuer services page could not be read on 15/12/2026, so we have not checked its authorisation in a register.",
+  "El registro abierto de la CVM (Brasil) inscribe a Liqi Securitizadora S.A. como plataforma electrónica de inversión participativa (crowdfunding) desde el 30/07/2024, en funcionamiento normal. El registro es de la plataforma, no un aval de cada emisión.": "The CVM (Brazil) open register lists Liqi Securitizadora S.A. as an electronic investment crowdfunding platform since 30/07/2024, operating normally. The registration is the platform's, not an endorsement of each issue.",
+  "Es infraestructura para emisores, intermediarios e inversores institucionales: los primeros participantes anunciados son bancos, gestoras y entidades públicas. Un particular no compra en ella.": "It is infrastructure for issuers, intermediaries and institutional investors: the first participants announced are banks, asset managers and public bodies. Individuals do not buy on it.",
+  "Es una plataforma brasileña inscrita en la CVM; su web, en portugués y en reales, no se dejó leer el 15/12/2026, así que no sabemos si admite inversores que no residan en Brasil.": "It is a Brazilian platform registered with the CVM; its website, in Portuguese and in reais, could not be read on 15/12/2026, so we do not know whether it accepts investors who are not resident in Brazil.",
+  "Grupo de Hong Kong: sus productos no tienen folleto ni KID europeos y la CNMV no los supervisa; lo que ofrece se rige por la ley de su país.": "Hong Kong group: its products have no European prospectus or KID and the CNMV does not supervise them; what it offers is governed by the law of its own country.",
+  "Infraestructura para emitir y gestionar en registro distribuido papel comercial negociable europeo (NEU CP, Negotiable European Commercial Paper), deuda a corto plazo en euros. Se anunció el 15/12/2026, con las primeras emisiones previstas para esa semana. Los cerca de 300.000 millones de euros son todo el mercado NEU CP, no lo emitido aquí. No es un sitio donde compre un particular.": "Infrastructure for issuing and managing Negotiable European Commercial Paper (NEU CP), short-term euro debt, on a distributed ledger. It was announced on 15/12/2026, with the first issues scheduled for that week. The roughly 300 billion euros is the whole NEU CP market, not what has been issued here. It is not a place where individuals can buy.",
+  "KASE explica qué instrumentos se negocian y publica su lista de participantes (participantes en la negociación y emisores de activos financieros digitales), pero esa página no dice cómo entra un particular ni desde qué países. No hemos comprobado acceso para minoristas ni desde España, ni ninguna suscripción abierta.": "KASE explains which instruments are traded and publishes its list of participants (trading participants and digital financial asset issuers), but that page does not say how an individual can take part or from which countries. We have not confirmed retail access or access from Spain, or any open subscription.",
+  "La Banque de France y Euroclear anunciaron el 15/12/2026 la puesta en marcha de la infraestructura operativa para el NEU CP tokenizado, dentro del proyecto Pythagore. Las primeras emisiones estaban previstas para esa misma semana, con ocho emisores esperados en la primera ola; el anuncio no da ninguna por hecha.": "On 15/12/2026 the Banque de France and Euroclear announced the launch of the operational infrastructure for tokenised NEU CP, as part of Project Pythagore. The first issues were scheduled for that same week, with eight issuers expected in the first wave; the announcement does not report any as completed.",
+  "La CVM la tiene inscrita como plataforma de crowdfunding de inversión, en funcionamiento normal. Su web y su lista de ofertas (tokens.liqi.com.br), que leímos el 14/12/2026, pidieron una verificación anti-bots a una visita normal el 15/12/2026: hoy no podemos decir qué ofrece.": "The CVM lists it as an investment crowdfunding platform, operating normally. Its website and its list of offers (tokens.liqi.com.br), which we read on 14/12/2026, asked for an anti-bot check on an ordinary visit on 15/12/2026: today we cannot say what it offers.",
+  "La SFC de Hong Kong da licencia de plataforma de activos virtuales a Hash Blockchain Limited (HashKey Exchange, BPL992) desde el 09/11/2022. No hemos comprobado ningún registro propio de HashKey RWA, que emite los hToken.": "The Hong Kong SFC has licensed Hash Blockchain Limited (HashKey Exchange, BPL992) as a virtual asset trading platform since 09/11/2022. We have not checked any registration of HashKey RWA itself, which issues the hTokens.",
+  "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 42,6 millones de dólares el 15/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.": "The PPLUS vault accepts USDC deposits on Ethereum and Sui: 42.6 million dollars on 15/12/2026, with a capacity of about 100 million; launched on 22/09/2026.",
+  "La lista de instrumentos de KASE da hoy dos activos financieros digitales: los bonos digitales de ALTA Telecom (001_ALTA_df1) y las notas digitales del Banco Nacional (001_NBRK_df1). KASE registró la emisión de las notas el 11/11/2026, dividida en 100 millones de tokens.": "KASE’s list of instruments shows two digital financial assets today: ALTA Telecom digital bonds (001_ALTA_df1) and National Bank digital notes (001_NBRK_df1). KASE registered the notes issue on 11/11/2026, divided into 100 million tokens.",
+  "La nota en la que HashKey anunció el 26/10/2026 su primer producto tokenizado «hToken», que se suscribía en USDT en HashKey Exchange y que leímos el 14/12/2026, ya no estaba en su web el 15/12/2026, y el resto de su web pidió una verificación anti-bots: hoy no podemos confirmar el producto. HashKey Exchange sigue en la lista de plataformas con licencia de la SFC de Hong Kong.": "The announcement in which HashKey launched its first tokenised product «hToken» on 26/10/2026, subscribed in USDT on HashKey Exchange, which we read on 14/12/2026, was no longer on its website on 15/12/2026, and the rest of its website asked for an anti-bot check: today we cannot confirm the product. HashKey Exchange is still on the Hong Kong SFC list of licensed platforms.",
+  "La propia ficha de $WHALE avisa de que su inscripción en el registro de la CNAD no certifica la calidad del activo ni la solvencia del emisor.": "The $WHALE explainer itself warns that its entry in the CNAD register does not certify the quality of the asset or the issuer’s solvency.",
+  "Las primeras emisiones estaban anunciadas para la semana del 15/12/2026 y no hemos comprobado que ninguna se haya completado. Los cerca de 300.000 millones de euros son todo el mercado NEU CP, no lo emitido en esta infraestructura.": "The first issues were announced for the week of 15/12/2026 and we have not confirmed that any has been completed. The roughly 300 billion euros is the whole NEU CP market, not what has been issued on this infrastructure.",
+  "Las páginas de su Physical Gold Token (tokens de oro para sus clientes de Singapur, presentados el 08/12/2026), que leímos el 14/12/2026, respondieron «acceso denegado» a una visita normal el 15/12/2026: hoy no podemos confirmar sus condiciones. El banco sigue inscrito en el directorio de la MAS.": "The pages for its Physical Gold Token (gold tokens for its customers in Singapore, launched on 08/12/2026), which we read on 14/12/2026, returned «access denied» to an ordinary visit on 15/12/2026: today we cannot confirm its terms. The bank is still listed in the MAS directory.",
+  "Lo que leímos el 14/12/2026 lo limitaba a clientes de DBS en Singapur, pero sus condiciones no se dejaron leer el 15/12/2026: hoy no podemos confirmar quién puede comprarlo. DBS Bank Ltd. es un banco de Singapur inscrito en la MAS.": "What we read on 14/12/2026 limited it to DBS customers in Singapore, but its terms could not be read on 15/12/2026: today we cannot confirm who can buy it. DBS Bank Ltd. is a Singapore bank listed with the MAS.",
+  "Lo que leímos el 14/12/2026 lo reservaba a inversores profesionales, pero la nota ya no está en su web: hoy no podemos confirmar a quién se dirige. HashKey Exchange, donde se suscribía, tiene licencia de la SFC de Hong Kong.": "What we read on 14/12/2026 reserved it for professional investors, but the announcement is no longer on its website: today we cannot confirm who it is for. HashKey Exchange, where it was subscribed, is licensed by the Hong Kong SFC.",
+  "Mercado de Kazajistán: lo que se negocia en él no tiene folleto ni KID europeos y la CNMV no lo supervisa.": "A market in Kazakhstan: what is traded on it has no European prospectus or KID and the CNMV does not supervise it.",
+  "Monetae no es el emisor de $WHALE: lo emite Blue Whale Token, S.A. de C.V., y da derechos económicos sobre cuotas del fondo, no la propiedad de los inmuebles ni voto.": "Monetae is not the issuer of $WHALE: it is issued by Blue Whale Token, S.A. de C.V. and gives economic rights over fund units, not ownership of the properties or a vote.",
+  "No está confirmado que un particular pueda comprar, ni desde España: la página de activos digitales de KASE no explica cómo entra un inversor minorista, y RWAdar no ha comprobado ninguna suscripción abierta.": "It is not confirmed that an individual can buy, or that anyone can from Spain: KASE’s digital assets page does not explain how a retail investor can take part, and RWAdar has not confirmed any open subscription.",
+  "No vende a particulares: es la infraestructura con la que emisores e intermediarios emiten, liquidan y amortizan papel comercial tokenizado.": "It does not sell to individuals: it is the infrastructure issuers and intermediaries use to issue, settle and redeem tokenised commercial paper.",
+  "OpenEden Digital Limited (Bermudas) tiene licencia Class F del supervisor BMA, registro 202403468, efectiva desde el 26 de mayo de 2026, para emitir, vender y reembolsar tokens: así figura en el registro de la BMA, y OpenEden lo explicó en un comunicado del 15/12/2026. La licencia corresponde a esa sociedad, que emite HYBOND (Insight Investment, de BNY, solo gestiona el fondo que lo respalda): no acredita que BNY emita sus tokens o que el producto esté disponible para minoristas en España. La documentación de TBILL identifica a su emisor como fondo profesional BVI; nada de eso convierte a toda OpenEden en entidad regulada para cada servicio.": "OpenEden Digital Limited (Bermuda) holds a BMA Class F licence, registration 202403468, effective 26 May 2026, to issue, sell and redeem tokens: that is how it appears in the BMA register, and OpenEden explained it in an announcement on 15/12/2026. The licence applies to that entity, which issues HYBOND (Insight Investment, part of BNY, only manages the fund backing it); it does not make BNY the token issuer or establish retail availability in Spain. The TBILL documentation identifies its issuer as a BVI professional fund; none of this makes all of OpenEden a regulated entity for every service.",
+  "PDAX dice que Philippine Digital Asset Exchange (PDAX), Inc. está supervisada por el banco central filipino (BSP) y que sus bonos los tramita PDAX Securities (antes Bonds.ph Inc.), su bróker de valores. El Tesoro de Filipinas incluye las guías de PDAX Bonds entre los canales en línea de su bono RDB 3. El registro de la SEC filipina no se pudo leer el 15/12/2026: no hemos comprobado la licencia de PDAX Securities.": "PDAX says Philippine Digital Asset Exchange (PDAX), Inc. is supervised by the Philippine central bank (BSP) and that its bonds are handled by PDAX Securities (formerly Bonds.ph Inc.), its securities broker. The Philippine Treasury lists the PDAX Bonds guidelines among the online channels for its RDB 3 bond. The Philippine SEC register could not be read on 15/12/2026: we have not checked PDAX Securities’ licence.",
+  "Para $WHALE hace falta una cuenta en Monetae con la identidad verificada, y no está disponible para residentes de jurisdicciones restringidas, que esa página no enumera. Monetae tampoco presta servicios en las «Jurisdicciones Prohibidas» que define en sus términos, que no hemos leído. No hemos comprobado que se pueda abrir una cuenta desde España.": "For $WHALE you need a Monetae account with a verified identity, and it is not available to residents of restricted jurisdictions, which that page does not list. Monetae also does not provide services in the «Prohibited Jurisdictions» defined in its terms, which we have not read. We have not confirmed that an account can be opened from Spain.",
+  "Plataforma brasileña: sus emisiones, en reales, no tienen folleto ni KID europeos y la CNMV no las supervisa.": "Brazilian platform: its issues, in reais, have no European prospectus or KID and the CNMV does not supervise them.",
+  "Plataforma de El Salvador. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.": "A platform in El Salvador. It has no European prospectus or KID and the CNMV does not supervise it: what it offers is governed by the law of its country.",
+  "Proyecto conjunto de la Banque de France, el banco central francés, y Euroclear, según su comunicado del 15/12/2026. Se conectará con Pontes, la iniciativa del Eurosistema para liquidar en dinero de banco central las operaciones con tecnología de registro distribuido (DLT).": "A joint project of the Banque de France, the French central bank, and Euroclear, according to their announcement of 15/12/2026. It will connect to Pontes, the Eurosystem initiative for settling distributed ledger technology (DLT) transactions in central bank money.",
+  "Se dirige a ahorradores de Filipinas a través de su app; en RDB 3, el mínimo por orden era de 200 USD* (el saldo en dólares de la app). Estas páginas no dicen desde qué países se puede abrir una cuenta: no hemos comprobado que se pueda desde España.": "It is aimed at savers in the Philippines through its app; for RDB 3, the minimum order was USD* 200. These pages do not say from which countries an account can be opened: we have not confirmed that it can be done from Spain.",
+  "Segmento de la Bolsa de Kazajistán (KASE) para activos financieros digitales, aislado, según KASE, para limitar riesgos sistémicos. Hoy lista dos: bonos digitales de ALTA Telecom y notas digitales del Banco Nacional, que el 09/11/2026 colocó 10.000 millones de tenges en notas tokenizadas a 91 días. Su lista de participantes recoge participantes en la negociación y emisores de activos financieros digitales.": "A segment of the Kazakhstan Stock Exchange (KASE) for digital financial assets, isolated, according to KASE, to limit systemic risks. Today it lists two: ALTA Telecom digital bonds and National Bank digital notes; on 09/11/2026 the National Bank placed 10 billion tenge in 91-day tokenised notes. Its list of participants includes trading participants and digital financial asset issuers.",
+  "Según PDAX, sus bonos los tramita PDAX Securities (antes Bonds.ph Inc.), su bróker de valores, y la empresa de la app está supervisada por el banco central filipino (BSP). El Tesoro de Filipinas incluye las guías de PDAX Bonds entre los canales en línea de su bono RDB 3. No hemos podido leer el registro de la SEC filipina.": "According to PDAX, its bonds are handled by PDAX Securities (formerly Bonds.ph Inc.), its securities broker, and the company behind the app is supervised by the Philippine central bank (BSP). The Philippine Treasury lists the PDAX Bonds guidelines among the online channels for its RDB 3 bond. We could not read the Philippine SEC register.",
+  "Según el Banco Nacional de Kazajistán, KASE fue la primera en inscribirse ante él como operador de una plataforma de activos financieros digitales y de una plataforma de negociación de activos digitales; la ley que los regula está vigente desde el 01/05/2026. La inscripción es de la plataforma, no un aval de cada activo.": "According to the National Bank of Kazakhstan, KASE was the first to register with it as operator of a digital financial asset platform and of a digital asset trading platform; the law that regulates them has been in force since 01/05/2026. The registration covers the platform, not each asset.",
+  "Servicio de la app filipina PDAX para comprar bonos y letras del Tesoro filipino, también en dólares (RDB), y vender bonos en el mercado secundario; los presenta como tokenizados. En RDB 3, el bono se anota en la cuenta NRoSS del propio inversor y su token aparece en la app. Desde el 07/10/2026 recoge las cuentas de Bonds.PH by UnionBank con bonos o saldo en pesos. RWAdar no ha comprobado ninguna emisión abierta hoy.": "A service in the Philippine PDAX app for buying Philippine Treasury bonds and bills, including dollar bonds (RDBs), and selling bonds on the secondary market, which it presents as tokenised bonds. For RDB 3, the bond is recorded in the investor’s own NRoSS account and its token appears in the app. Since 07/10/2026 it has taken over Bonds.PH by UnionBank accounts with bond holdings or peso balances. RWAdar has not confirmed any issue open today.",
+  "Su centro de confianza enumera ofertas públicas de activos digitales en Monetae Invest (como $CEDRO1) y en Monetae Markets (como $WHALE). Hemos leído la explicación de $WHALE de su centro de ayuda; no hemos comprobado si alguna colocación tiene cupo hoy.": "Its trust centre lists public offerings of digital assets on Monetae Invest (such as $CEDRO1) and on Monetae Markets (such as $WHALE). We have read the $WHALE explainer in its help centre; we have not checked whether any placement has capacity left today.",
+  "Su página de bóvedas muestra 277,2 millones de dólares depositados el 15/12/2026 (la mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.": "Its vaults page shows 277.2 million dollars deposited on 15/12/2026 (the largest, BlackOpal LiquidStone II, backed by card receivables in Brazil; one marked as full). Since 30/11 BlackOpal is also offered in Binance Wallet, and FalconX Credit will follow.",
+  "Su web cuenta 3.344 activos tokenizados y 3.930 millones de dólares negociados, y el 30/11/2026 publicó que supera los 200 millones de dólares en gestión. Los rTokens se negocian en Bitget, Bitget Wallet, Uniswap y 1inch.": "Its website counts 3,344 tokenised assets and 3.93 billion dollars traded, and on 30/11/2026 it announced that it exceeds 200 million dollars under management. rTokens trade on Bitget, Bitget Wallet, Uniswap and 1inch.",
+  "Su web da hoy cinco tokens como activos: USTBL (30.125.142 en circulación, valor liquidativo total de 32.344.597 USD y último precio de 1,0737 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».": "Its website shows five tokens as live today: USTBL (30,125,142 in circulation, a total net asset value of USD 32,344,597 and a last price of USD 1.0737; on NexPlace, Bitfinex, Coinstore and XT) and, from its new series, svMSTR, svTSLA, svNSDQ and USYLD, linked to MicroStrategy, Tesla, the Invesco QQQ fund and a JPMorgan income fund. The rest (svNVDA, svSPY, USGRW and others) are shown as «coming soon».",
+  "Su web daba el 15/12/2026 precio para CUMFU/USD (105,0002 USD) y CAMFF/HKD (103,3114 HKD). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.": "On 15/12/2026 its website showed prices for CUMFU/USD (USD 105.0002) and CAMFF/HKD (HKD 103.3114). Each token is a share in the fund, and official ownership is the off-chain register of shareholders.",
+  "Su web dice que Fintech Americas, S.A. de C.V. (Monetae) está autorizada por la CNAD como proveedor de servicios de activos digitales (registro PSAD-0018) y por el Banco Central de Reserva como proveedor de servicios de bitcoin, supervisado por la Superintendencia del Sistema Financiero. No hemos podido leer el 15/12/2026 ningún documento de la CNAD que lo confirme: no lo hemos comprobado en la CNAD.": "Its website says Fintech Americas, S.A. de C.V. (Monetae) is authorised by the CNAD as a digital asset service provider (registration PSAD-0018) and by the Central Reserve Bank as a bitcoin service provider, supervised by the Financial System Superintendency. We could not read any CNAD document confirming it on 15/12/2026: we have not checked it with the CNAD.",
+  "Su web dice que Fintech Americas, S.A. de C.V. (Monetae) está autorizada por la Comisión Nacional de Activos Digitales (CNAD) de El Salvador como proveedor de servicios de activos digitales, con el registro PSAD-0018, y por el Banco Central de Reserva como proveedor de servicios de bitcoin. No lo hemos comprobado en el registro de la CNAD.": "Its website says Fintech Americas, S.A. de C.V. (Monetae) is authorised by El Salvador’s National Digital Assets Commission (CNAD) as a digital asset service provider, under registration PSAD-0018, and by the Central Reserve Bank as a bitcoin service provider. We have not checked this in the CNAD register.",
+  "Su web ofrece en la app bonos del Tesoro filipino a largo plazo (RTB) y letras a 3 meses, con compra y venta en el mercado secundario de los RTB. Su guía de los bonos en dólares (RDB) explica que el RDB 3 se paga con USD*, un saldo de la app ligado al dólar que PDAX convierte en dólares para la compra, y que la orden la ejecuta PDAX Securities. El 07/10/2026 las cuentas de Bonds.PH by UnionBank con bonos o saldo en pesos pasaron a PDAX.": "Its website offers long-term Philippine Treasury bonds (RTBs) and 3-month bills in the app, with secondary-market buying and selling of RTBs. Its guide to the dollar bonds (RDBs) explains that RDB 3 is paid for in USD*, a dollar-linked balance in the app that PDAX converts into US dollars for the purchase, and that the order is executed by PDAX Securities. On 07/10/2026 Bonds.PH by UnionBank accounts with bond holdings or peso balances were moved to PDAX.",
+  "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (104,9996 USD el 15/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.": "Its website publishes the daily net asset value of the tokenised class of its US dollar money market fund (104.9996 USD on 15/12/2026), its distributors in Hong Kong and its portfolio, mostly time deposits and short-term debt.",
+  "Vender antes del vencimiento depende del mercado secundario: comisiones, condiciones del mercado y que haya contrapartida. El precio puede ser mayor o menor que el que pagaste.": "Selling before maturity depends on the secondary market: fees, market conditions and whether there is a buyer. The price may be higher or lower than what you paid."
+ },
+ "textosEnOfertas": {
+  "openeden-hybond": {
+   "10.000 USD": "USD 10,000",
+   "10.000 USD en USDC el primer depósito; 1.000 USD los siguientes": "USD 10,000 in USDC for the initial deposit; USD 1,000 for subsequent ones",
+   "5,01 millones de USD (15/12/2026, 08:00 UTC)": "USD 5.01 million (15/12/2026, 08:00 UTC)",
+   "5,01 millones de USD de patrimonio y 1,73 USD de valor de cada HYBOND a 15/12/2026, 08:00 UTC": "USD 5.01 million in assets and USD 1.73 per HYBOND as at 15/12/2026, 08:00 UTC",
+   "Acceso desde España": "Access from Spain",
+   "Apartado de transparencia de la ficha de HYBOND (última actualización: 15/12/2026, 08:00 UTC). Es un dato de transparencia, no un precio al que se compre o se venda.": "Transparency section of the HYBOND page (last update: 15/12/2026, 08:00 UTC). It is a transparency figure, not a price at which you can buy or sell.",
+   "BMA · registro de entidades": "BMA · register of regulated entities",
+   "BMA · registro de entidades · OpenEden Digital Limited": "BMA · register of regulated entities · OpenEden Digital Limited",
+   "BNY Mellon Global Short-Dated High Yield Bond Fund, USD X (Acc.), ISIN IE00BD5CVM01; gestiona Insight Investment": "BNY Mellon Global Short-Dated High Yield Bond Fund, USD X (Acc.), ISIN IE00BD5CVM01; managed by Insight Investment",
+   "BNY Mellon Global Short-Dated High Yield Bond Fund, USD X (Acc.), ISIN IE00BD5CVM01; lo gestiona Insight Investment": "BNY Mellon Global Short-Dated High Yield Bond Fund, USD X (Acc.), ISIN IE00BD5CVM01; managed by Insight Investment",
+   "Compartir por WhatsApp: HYBOND: token de OpenEden respaldado por un fondo de bonos corporativos de alto rendimiento a corto plazo, solo para no minoristas": "Share on WhatsApp: HYBOND: OpenEden token backed by a short-dated high-yield corporate bond fund, for non-retail investors only",
+   "Compartir por correo: HYBOND: token de OpenEden respaldado por un fondo de bonos corporativos de alto rendimiento a corto plazo, solo para no minoristas": "Share by email: HYBOND: OpenEden token backed by a short-dated high-yield corporate bond fund, for non-retail investors only",
+   "Depositando USDC; se liquida en T+2 (días hábiles de Irlanda y EE. UU.)": "By depositing USDC; settles in T+2 (Irish and US business days)",
+   "Desde 10.000 USD en USDC el primer depósito; 1.000 USD los siguientes": "From USD 10,000 in USDC for the initial deposit; USD 1,000 for subsequent ones",
+   "El 8,01 % que destaca la web de OpenEden es la rentabilidad bruta a vencimiento esperado (YTM) de la cartera del fondo a 31/10/2026: no es un interés del token ni lo que vas a cobrar.": "The 8.01% highlighted on the OpenEden website is the fund portfolio's gross yield to expected maturity as at 31/10/2026: it is not interest on the token or what you will receive.",
+   "El KID que enlaza OpenEden es del fondo, no del token; no hay folleto ni KID europeos del token.": "The KID that OpenEden links to belongs to the fund, not the token; there is no European prospectus or KID for the token.",
+   "El emisor tiene licencia Class F de la Autoridad Monetaria de Bermudas (BMA); no lo supervisa un supervisor de la UE ni está inscrito en la CNMV.": "The issuer holds a Class F licence from the Bermuda Monetary Authority (BMA); it is not supervised by an EU supervisor or registered with the CNMV.",
+   "El token lo emite OpenEden Digital Limited, no BNY: no te da ningún derecho frente a BNY ni frente al fondo, y BNY no responde de él.": "The token is issued by OpenEden Digital Limited, not BNY: it gives you no rights against BNY or the fund, and BNY accepts no liability for it.",
+   "El token no tiene folleto ni KID europeos (el KID que enlaza OpenEden es del fondo) y la CNMV no lo supervisa: su marco es la ley de activos digitales de Bermudas.": "The token has no European prospectus or KID (the KID OpenEden links to is the fund's) and the CNMV does not supervise it: it falls under Bermuda's digital asset law.",
+   "Emisor y licencia · consulta 15/12/2026": "Issuer and licence · checked 15/12/2026",
+   "En T+4 días hábiles de Irlanda y EE. UU., por orden de llegada, desde 100 HYBOND y con un tope del 10 % del valor total de HYBOND por día de valoración: no es una salida inmediata": "In T+4 Irish and US business days, first in, first out, from 100 HYBOND and with a cap of 10% of HYBOND's total NAV per valuation day: not an immediate exit",
+   "Ethereum y BNB Chain": "Ethereum and BNB Chain",
+   "Ficha de HYBOND: «Each HYBOND token is fully backed by shares of the BNY Mellon Global Short-Dated High Yield Bond Fund, USD X (Acc.) (ISIN IE00BD5CVM01), managed by Insight Investment». El ISIN es del fondo, no del token.": "HYBOND page: «Each HYBOND token is fully backed by shares of the BNY Mellon Global Short-Dated High Yield Bond Fund, USD X (Acc.) (ISIN IE00BD5CVM01), managed by Insight Investment». The ISIN belongs to the fund, not the token.",
+   "Ficha de HYBOND: «HYBOND is issued by OpenEden Digital Limited, a Bermuda Class F licensed digital asset business. BNY, through Insight Investment, manages the underlying fund.» Y en sus avisos legales: los tokens «do not represent any rights or interests in or against BNY Mellon, its affiliates or the BNY Mellon Global Short-Dated High Yield Bond Fund».": "HYBOND page: «HYBOND is issued by OpenEden Digital Limited, a Bermuda Class F licensed digital asset business. BNY, through Insight Investment, manages the underlying fund.» And in its legal notices: the tokens «do not represent any rights or interests in or against BNY Mellon, its affiliates or the BNY Mellon Global Short-Dated High Yield Bond Fund».",
+   "Ficha de HYBOND: «The digital asset is accessible to non-US non-retail investors who complete and pass the KYC and KYT checks.» OpenEden bloquea además países que no enumera; no publica la lista de países admitidos.": "HYBOND page: «The digital asset is accessible to non-US non-retail investors who complete and pass the KYC and KYT checks.» OpenEden also blocks jurisdictions it does not list; it does not publish the countries it accepts.",
+   "Fondo": "Fund",
+   "Fondo y gestora · consulta 15/12/2026": "Fund and manager · checked 15/12/2026",
+   "Gestora del fondo": "Fund manager",
+   "HYBOND (el ISIN IE00BD5CVM01 es del fondo, no del token)": "HYBOND (ISIN IE00BD5CVM01 belongs to the fund, not the token)",
+   "HYBOND es un token de OpenEden respaldado por participaciones de un fondo de bonos corporativos de alto rendimiento a corto plazo que gestiona Insight Investment (BNY). Solo para inversores no minoristas de fuera de EE. UU.; el primer depósito es de 10.000 USD en USDC. No te da un derecho directo frente a BNY ni frente al fondo, y para salir hay que pedir el reembolso, con plazos y límites.": "HYBOND is an OpenEden token backed by shares in a short-dated high-yield corporate bond fund managed by Insight Investment (BNY). It is restricted to non-US, non-retail investors; the initial deposit is USD 10,000 in USDC. It grants no direct claim against BNY or the fund, and exiting requires a redemption request, subject to settlement times and limits.",
+   "HYBOND es un token que emite OpenEden Digital Limited, sociedad de Bermudas con licencia Class F de la Autoridad Monetaria de Bermudas (BMA, registro 202403468, en vigor desde el 26/05/2026). Cada token está respaldado por participaciones del BNY Mellon Global Short-Dated High Yield Bond Fund, clase USD X (Acc.), un fondo de bonos corporativos de alto rendimiento a corto plazo de todo el mundo que gestiona Insight Investment, filial de BNY. El ISIN IE00BD5CVM01 es de ese fondo, no del token. Funciona desde abril de 2026, en Ethereum y BNB Chain. Se suscribe depositando USDC: el primer depósito mínimo es de 10.000 USD y los siguientes, de 1.000 USD; la suscripción se liquida en T+2 y el reembolso en T+4, en días hábiles de Irlanda y EE. UU. El reembolso mínimo es de 100 HYBOND, va por orden de llegada y tiene un tope del 10 % del valor total de HYBOND por día de valoración. Solo pueden entrar inversores no minoristas de fuera de EE. UU. que superen sus comprobaciones (KYC y KYT). OpenEden no cobra por suscribir ni por reembolsar; los gastos del propio fondo no figuran en la ficha de HYBOND de OpenEden. Qué se adquiere: un token (HYBOND) emitido por OpenEden Digital Limited y respaldado por participaciones del fondo; no da derechos frente a BNY ni frente al fondo.": "HYBOND is a token issued by OpenEden Digital Limited, a Bermuda company holding a Class F licence from the Bermuda Monetary Authority (BMA, registration 202403468, effective 26/05/2026). Each token is backed by shares in the BNY Mellon Global Short-Dated High Yield Bond Fund, USD X (Acc.) class, a global short-dated high-yield corporate bond fund managed by Insight Investment, a BNY subsidiary. ISIN IE00BD5CVM01 belongs to that fund, not to the token. It has operated since April 2026, on Ethereum and BNB Chain. You subscribe by depositing USDC: the minimum initial deposit is USD 10,000 and subsequent ones USD 1,000; subscriptions settle in T+2 and redemptions in T+4, in Irish and US business days. The minimum redemption is 100 HYBOND, requests are handled first in, first out, and redemptions are capped at 10% of HYBOND's total NAV per valuation day. Only non-US, non-retail investors who pass its checks (KYC and KYT) can invest. OpenEden charges nothing to subscribe or redeem; the fund's own costs are not shown on OpenEden's HYBOND page. What you acquire: a token (HYBOND) issued by OpenEden Digital Limited and backed by shares in the fund; it grants no rights against BNY or the fund.",
+   "HYBOND: token de OpenEden respaldado por un fondo de bonos corporativos de alto rendimiento a corto plazo, solo para no minoristas": "HYBOND: OpenEden token backed by a short-dated high-yield corporate bond fund, for non-retail investors only",
+   "Identificador": "Identifier",
+   "Insight Investment, filial de BNY": "Insight Investment, a BNY subsidiary",
+   "Licencia Class F de la BMA": "BMA Class F licence",
+   "Moneda": "Currency",
+   "Mínimo de inversión": "Minimum investment",
+   "No disponible para particulares: solo inversores no minoristas de fuera de EE. UU.; España sin confirmar": "Not available to retail investors: non-US, non-retail investors only; Spain unconfirmed",
+   "OpenEden": "OpenEden",
+   "OpenEden Digital Limited (Bermudas), con licencia Class F de la BMA": "OpenEden Digital Limited (Bermuda), holding a BMA Class F licence",
+   "OpenEden Digital Limited (Bermudas): licencia Class F de la BMA, registro 202403468": "OpenEden Digital Limited (Bermuda): BMA Class F licence, registration 202403468",
+   "OpenEden Digital Limited (Bermudas): licencia Class F de la BMA, registro 202403468, en vigor desde el 26/05/2026": "OpenEden Digital Limited (Bermuda): BMA Class F licence, registration 202403468, effective 26/05/2026",
+   "OpenEden Digital Limited; ni BNY ni el fondo": "OpenEden Digital Limited; neither BNY nor the fund",
+   "OpenEden solo admite en HYBOND a inversores no minoristas de fuera de EE. UU. que superen sus comprobaciones (KYC y KYT), y bloquea además países que no enumera. No publica la lista de países admitidos: España y el resto, sin confirmar, y en ningún caso para particulares.": "OpenEden only admits non-US, non-retail investors who pass its KYC and KYT checks to HYBOND, and it also blocks jurisdictions it does not list. It does not publish the countries it accepts: Spain and the rest are unconfirmed, and it is never open to retail investors.",
+   "OpenEden · ficha de HYBOND": "OpenEden · HYBOND page",
+   "OpenEden · ficha de HYBOND · avisos legales": "OpenEden · HYBOND page · legal notices",
+   "OpenEden · ficha de HYBOND · quién puede invertir": "OpenEden · HYBOND page · who can invest",
+   "OpenEden · ficha de HYBOND · transparencia": "OpenEden · HYBOND page · transparency",
+   "Para salir hay que pedir el reembolso: se paga en T+4 días hábiles, por orden de llegada, desde 100 HYBOND y con un tope del 10 % del valor total de HYBOND por día de valoración, así que puede tardar más.": "To exit you must request a redemption: it is paid in T+4 business days, first in, first out, from 100 HYBOND and with a cap of 10% of HYBOND's total NAV per valuation day, so it may take longer.",
+   "Patrimonio y valor": "Assets and value",
+   "Preguntas de la ficha de HYBOND: «First deposit minimum: $10,000; subsequent deposits: $1,000.» La tabla principal de la ficha muestra un guion en el mínimo de compra.": "HYBOND page FAQ: «First deposit minimum: $10,000; subsequent deposits: $1,000.» The main table on the page shows a dash for the minimum purchase.",
+   "Preguntas de la ficha de HYBOND: «To redeem, investors burn HYBOND for USDC. Redemption requests join a first-in, first-out queue and settle in T+4 Irish and US business days.» «Minimum redemption: 100 HYBOND.» «Redemptions are capped at 10% of HYBOND NAV per valuation day.»": "HYBOND page FAQ: «To redeem, investors burn HYBOND for USDC. Redemption requests join a first-in, first-out queue and settle in T+4 Irish and US business days.» «Minimum redemption: 100 HYBOND.» «Redemptions are capped at 10% of HYBOND NAV per valuation day.»",
+   "Preguntas de la ficha de HYBOND: «Whitelisted investors deposit USDC into the HYBOND vault and receive HYBOND at the prevailing exchange rate. Subscriptions settle in T+2 Irish and US business days.»": "HYBOND page FAQ: «Whitelisted investors deposit USDC into the HYBOND vault and receive HYBOND at the prevailing exchange rate. Subscriptions settle in T+2 Irish and US business days.»",
+   "Quién puede invertir": "Who can invest",
+   "Quién responde · consulta 15/12/2026": "Who is liable · checked 15/12/2026",
+   "Redes": "Networks",
+   "Reembolso": "Redemption",
+   "Reembolso en T+4, con tope diario": "Redemption in T+4, with a daily cap",
+   "Registro de entidades de la BMA: «Class F», «202403468», con fecha de efecto el 26 de mayo de 2026, para emitir, vender y reembolsar tokens. La licencia es de esa sociedad; no hace a BNY emisor del token.": "BMA register of regulated entities: «Class F», «202403468», effective 26 May 2026, to issue, sell and redeem tokens. The licence belongs to that company; it does not make BNY the token issuer.",
+   "Se deposita y se cobra en USDC: riesgo de cambio frente al euro y riesgo de la stablecoin; el token añade riesgos de contrato, de wallet y de red en Ethereum o BNB Chain.": "You deposit and are paid in USDC: currency risk against the euro and stablecoin risk; the token adds contract, wallet and network risks on Ethereum or BNB Chain.",
+   "Solo inversores no minoristas de fuera de EE. UU. que superen las comprobaciones de OpenEden (KYC y KYT)": "Only non-US, non-retail investors who pass OpenEden's checks (KYC and KYT)",
+   "Solo para inversores no minoristas de fuera de EE. UU. que superen las comprobaciones de OpenEden, y desde 10.000 USD: no es para el pequeño inversor.": "Only for non-US, non-retail investors who pass OpenEden's checks, from USD 10,000: not for small investors.",
+   "Son bonos corporativos de alto rendimiento: más riesgo de impago que la deuda pública. Puedes perder dinero y no hay garantía.": "These are high-yield corporate bonds: a higher default risk than government debt. You can lose money and nothing is guaranteed.",
+   "Suscripción en T+2 y reembolso en T+4 (días hábiles de Irlanda y EE. UU.); reembolso mínimo de 100 HYBOND y tope del 10 % del valor total de HYBOND por día de valoración": "Subscriptions in T+2 and redemptions in T+4 (Irish and US business days); minimum redemption of 100 HYBOND and a cap of 10% of HYBOND's total NAV per valuation day",
+   "Suscripción y reembolso": "Subscription and redemption",
+   "Suscripción · consulta 15/12/2026": "Subscription · checked 15/12/2026",
+   "USD (se deposita y se reembolsa en USDC)": "USD (deposited and redeemed in USDC)",
+   "Un token (HYBOND) emitido por OpenEden Digital Limited y respaldado por participaciones del fondo; no da derechos frente a BNY ni frente al fondo.": "A token (HYBOND) issued by OpenEden Digital Limited and backed by shares in the fund; it grants no rights against BNY or the fund.",
+   "Valor y patrimonio, en su ficha": "Value and assets, on its page"
+  }
+ },
+ "vigilanciaPlataformas": [
+  {
+   "entidad": "Euroclear (página de servicios a emisores)",
+   "motivo": "Respondió 403 el 15/12/2026 al navegador y a curl. No se elude: Pythagore se apoya en el comunicado conjunto de la Banque de France, leído ese día."
+  },
+  {
+   "entidad": "Registro eRAMP de la SEC filipina",
+   "motivo": "Respondió 403 el 15/12/2026. No se elude: la ficha de PDAX Bonds no afirma nada que solo diga ese registro."
+  },
+  {
+   "entidad": "Tesoro filipino, PDF del cierre de RDB 3",
+   "motivo": "Pidió una verificación anti-bots (Incapsula) el 15/12/2026. No se elude."
+  },
+  {
+   "entidad": "CNAD, aviso de oferta pública de PDP1 (PDF)",
+   "motivo": "El 15/12/2026 la CNAD respondió con una verificación anti-bots (CAPTCHA de SiteGround, HTTP 202) en lugar del PDF. No se elude ni se cita: el número PSAD-0018 sale del centro de confianza de Monetae, leído ese día."
+  }
+ ],
+ "noProcedePlataformas": [],
+ "sinCambioPlataformas": []
+}

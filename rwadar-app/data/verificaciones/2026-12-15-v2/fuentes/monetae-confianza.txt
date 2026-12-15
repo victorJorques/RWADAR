@@ -1,0 +1,74 @@
+HomeTrust Center
+ /* ========================================================
+ 1. ESTADO INACTIVO (Para ambos links)
+ Le damos el mismo espacio, borde invisible y bajamos el texto 2px
+ ======================================================== */
+ .nav-link1 div, .nav-link1 span,
+ .nav-link-trust-center div, .nav-link-trust-center span {
+ display: inline-block !important;
+ width: auto !important;
+ margin-top: 2px !important; /* 🚀 BAJA EL TEXTO EXACTAMENTE 2PX */
+ padding-bottom: 6px !important; /* Espacio entre las letras y la línea */
+ border-bottom: 2px solid transparent !important; /* Reserva el espacio del borde */
+ transition: border-color 0.2s ease !important;
+ }
+ /* ========================================================
+ 2. ESTADO ACTIVO (Cuando coincide con la página actual)
+ Solo pintamos el borde que ya estaba reservado
+ ======================================================== */
+ /* Línea naranja para HOME activo */
+ .nav-link1.w--current div,
+ .nav-link1.w--current span {
+ border-bottom-color: 
+#ff634c !important; /* Cambia el borde invisible a naranja */
+ }
+ /* Línea naranja para TRUST CENTER activo */
+ .nav-link-trust-center.w--current div,
+ .nav-link-trust-center.w--current span {
+ border-bottom-color: 
+#ff634c !important; /* Cambia el borde invisible a naranja */
+ }
+ /* ========================================================
+ 3. LIMPIEZA DE CONTENEDORES PADRES
+ ======================================================== */
+ .nav-link1.w--current,
+ .nav-link-trust-center.w--current {
+ border: none !important;
+ }
+SoporteHomeMonetae AppGoPlusInvestMarketsCryptoTrust CenterPreguntas frecuentesEmpresasGobierno Corporativo SPDESoporteCentro de confianzaMarco regulatorio y protección de MonetaeEncuentra todo nuestro sistema legal y regulatorio, nuestras licencias y todo lo que nos certifica como el referente financiero de la región.
+ /* Definimos la animación de flotación continua */
+ @keyframes flotar {
+ 0% { transform: translateY(0px); }
+ 50% { transform: translateY(-10px); } /* Distancia que sube */
+ 100% { transform: translateY(0px); } /* Regresa al inicio */
+ }
+ /* Se aplica directamente a la imagen según tu estructura */
+ .image-95 {
+ animation: flotar 5s ease-in-out infinite !important;
+ will-change: transform;
+ }
+Términos y CondicionesCódigo de éticaTabla de comisiones y tarifarioAviso de riesgoPolítica de privacidadPolítica de CookiesOfertas públicas de Activos DigitalesCada inversión en Monetae Invest cuenta con prospecto público, condiciones claras y trazabilidad total. Transparencia desde el primer dólar.Inversiones El Cedro$CEDRO1Abaco Capital$ABACO1Puerto Marisco$PMARISCO1Jagüey 128$JAGUEY128Praderas del Pacífico$PDP1Premier Zaragoza$PRM1Azule$AZULE1Opportunity Token$OPPORTUNITYMonetae MarketsApp MonetaeQuebec$1QBECOcean Breeze$OB1Multiplex$MPTX1Renovatio Solar$SAIVBlue Whale Token $WHALE
+ /* Solo se aplica en pantallas de 768px para arriba */
+ @media screen and (min-width: 768px) {
+ /* Barras inactivas dentro de slider-5 */
+ .slider-5 .w-slider-dot {
+ width: 120px !important; /* Ancho de Figma */
+ height: 8px !important; /* Altura de Figma */
+ background-color: #D2D2D6 !important; /* Gris inactivo */
+ border-radius: 9999px !important; /* rounded/full */
+ margin: 0 6px !important; /* Espacio de 12px entre sí */
+ display: inline-block !important; /* Se asegura de que sean visibles en escritorio */
+ transition: background-color 0.3s ease !important;
+ }
+ /* Barra activa dentro de slider-5 */
+ .slider-5 .w-slider-dot.w-active {
+ background-color: #FF5A43 !important; /* Coral/Naranja activo */
+ }
+ }
+ /* Oculta los puntos por completo en 767px o menos (Mobile) */
+ @media screen and (max-width: 767px) {
+ .slider-5 .w-slider-nav {
+ display: none !important; /* Esconde todo el contenedor de navegación del slider */
+ }
+ }
+Licencias de MonetaeMonetae cuenta con licencias reales que respaldan cada movimiento, garantizando la autenticidad y regularidad de tu nuevo ecosistema financiero. Proveedor de Servicios BitcoinPSBRegistro oficial de Proveedor de Servicios Bitcoin ante el BCR, en cumplimiento de los requisitos regulatorios establecidos.Proveedor de Servicios de Activos DigitalesPSADMonetae opera bajo la regulación de la Comisión Nacional de Activos Digitales (CNAD) bajo el registro PSAD-0018.Money Services BusinessesMSBLicencia para operar como Agente de cambio de divisas y entidad para la transferencia de dinero bajo el número de registro 31000333144842, debidamente registrado por la Financial Crimes Enforcement Network (FinCEN).Tu dinero debería trabajar para ti, no al revésOrganiza, ahorra e invierte desde un solo lugar. Sin complicaciones.Descarga la appMenúMonetae AcademyPreguntas frecuentesObtener accesoEmpresasSolicitud de emisiónGobierno Corporativo SPDEContactosoporte@monetae.io(+503) 7061 1888 (+503) 2113  3887Contacto CNADinfo@cnad.gob.sv(+503) 2224 0942Contacto SSFatencionalusuario@ssf.gob.sv(+503) 2699 9999FINTECH AMERICAS, S.A. DE C.V. (conocida como MONETAE) es una sociedad constituida y que opera bajo las leyes de la República de El Salvador, autorizada por la Comisión Nacional de Activos Digitales como Proveedor de Servicios de Activos Digitales (PSAD) y autorizada por el Banco Central de Reserva y supervisada por la Superintendencia del Sistema Financiero como Proveedor de Servicios de Bitcoin (PSB). MONETAE es una marca registrada propiedad de FINTECH AMERICAS, S.A. DE C.V. Los productos y servicios ofrecidos por MONETAE están sujetos a la legislación aplicable sobre activos digitales en la República de El Salvador. Toda referencia a productos y servicios debe entenderse como aquellos que han sido autorizados para su oferta o venta por las autoridades competentes de la República de El Salvador. Nada de lo contenido en monetae.io debe interpretarse como asesoramiento de inversión sobre activos digitales. Cada inversor debe revisar y leer los Documentos de Información Relevante y demás documentación relacionada publicada en relación con las Emisiones, Compra o Venta de activos digitales. Estos documentos contendrán todos los factores de riesgo asociados a los activos digitales ofrecidos.MONETAE no comercializa ni presta servicios a personas ubicadas en Jurisdicciones Prohibidas, según se definen en nuestros Términos y Condiciones, ni en aquellas jurisdicciones donde la legislación aplicable lo impida. El contenido de este sitio web no está dirigido ni destinado a dichas jurisdicciones. Los productos y servicios aquí descritos no se encuentran disponibles para personas residentes o domiciliadas en ninguna Jurisdicción Prohibida ni en aquellas jurisdicciones donde la legislación aplicable lo impida.Para consultas o quejas no resueltas contactarse con la Superintendencia del Sistema Financiero al correo atencionalusuario@ssf.gob.svPolíticas de privacidadTérminos y condicionesPolítica de CookiesAviso de riesgos2026 Monetae ®  Todos los derechos reservadosObtén Monetae appEscanea el código QR para descargar la appO accede a la tienda de tu preferencia

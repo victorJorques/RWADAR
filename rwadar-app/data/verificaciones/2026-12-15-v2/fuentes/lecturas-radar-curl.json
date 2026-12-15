@@ -1,0 +1,36 @@
+{
+ "radar-dbs-pgt-nota": {
+  "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+  "horaUtc": "2026-12-15T15:06:04Z",
+  "http": 403,
+  "archivo": "fuentes/radar-dbs-pgt-nota.txt",
+  "sha256": "e75330f26d1616d1ff2be3ec9037e78fb49e21aa120bcb9b4b99f62be3fb622c",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión; IP del visitante retirada de la copia",
+  "sha256Lectura": "9d1b270591494aad5753ba5a0ff117d6fe4b18ef827ae0caedb1eeda373c61d5"
+ },
+ "radar-dbs-pgt-producto": {
+  "url": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+  "horaUtc": "2026-12-15T15:06:04Z",
+  "http": 403,
+  "archivo": "fuentes/radar-dbs-pgt-producto.txt",
+  "sha256": "a8a7181af0f5dec2b824a03c0ec449fca6443461037fc8ac42dfe6d795a5e81a",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión; IP del visitante retirada de la copia",
+  "sha256Lectura": "abc2f6c655ce93a0e6b377ce4aa3deefb2b063a2eb3b43089a523fae8ac4ecac"
+ },
+ "radar-liqi-web": {
+  "url": "https://www.liqi.com.br/",
+  "horaUtc": "2026-12-15T15:06:04Z",
+  "http": 403,
+  "archivo": "fuentes/radar-liqi-web.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "radar-shard-web": {
+  "url": "https://shard.africa/",
+  "horaUtc": "2026-12-15T15:12:40Z",
+  "http": 200,
+  "archivo": "fuentes/radar-shard-web.txt",
+  "sha256": "2b103462699a1d56ae056814a65a5757ab3cd406869248051fc05ea8110c6e34",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

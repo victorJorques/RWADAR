@@ -1,0 +1,18 @@
+AboutBusinessHSKMediaCareersInvestorsContactEnglish繁體中文
+About
+OverviewOur JourneyManagement TeamBusiness
+Transaction Facilitation ServicesOn-chain ServicesAsset Management ServicesRWA ServicesHSK
+HSKMedia
+NewsReportsInsightsCareers
+CareersInvestors
+HomeInformation DisclosureCorporate GovernanceStock InformationAnalyst CoverageIR CalendarContact UsContact
+ContactThe page can’t be found
+Business Lines
+HashKey ExchangeHashKey CapitalHashKey RWAHSK ChainHashKey CloudHashKey JapanHashKey CustodyHashKey Group
+About UsOur JourneyManagement TeamNewsReportsInsightsCareersContactInvestor Relations
+Information DisclosureCorporate GovernanceStock InformationIR Calendar© 2026 HashKey Group All Rights Reserved.Privacy PolicyDisclaimerOfficesHong Kong
+Office14th Floor, Three Exchange Square, 8 Connaught Place, Central,Hong KongJapan
+Office2 Chome-3-2 Marunouchi, Chiyoda City, Tokyo 100-0005,JapanSingapore
+Office3 Church Street, #28-06, Samsung Hub,SingaporeDubai
+Office14/F, Boulevard Plaza Tower 1, Sheikh Mohammed bin Rashid Boulevard, Downtown Dubai,United Arab EmiratesContactTelephone(852) 3755 2388(81) 3 6259 1570(65) 6989 7996Emailsupport@customer.hashkey.com
+window.__NUXT__={};window.__NUXT__.config={public:{apiBase:"https://group.hashkey.com",i18n:{baseUrl:"https://group.hashkey.com",defaultLocale:"en",rootRedirect:"",redirectStatusCode:302,skipSettingLocaleOnNavigate:false,locales:[{code:"en",language:"en",name:"EN"},{code:"zh",language:"zh-Hant",name:"繁中"}],detectBrowserLanguage:false,experimental:{localeDetector:"",typedPages:true,typedOptionsAndMessages:false,alternateLinkCanonicalQueries:true,devCache:false,cacheLifetime:"",stripMessagesPayload:false,preload:false,strictSeo:false,nitroContextDetection:true,httpCacheDuration:10},domainLocales:{en:{domain:""},zh:{domain:""}}}},app:{baseURL:"/",buildId:"22595160-d878-41ad-98d7-bd63df9da08a",buildAssetsDir:"/_nuxt/",cdnURL:""}}[["ShallowReactive",1],{"error":2,"data":7,"state":9,"once":18,"_errors":19,"serverRendered":14,"path":4},["null","error",3,"url",4,"statusCode",5,"statusMessage",6,"message",6],"true","/en/hashkey-rwa-launches-first-product-under-the-hashkey-htoken-series-advancing-traditional-financial-asset-tokenisation-through-a-one-stop-issuance-solution/",404,"Not Found",["ShallowReactive",8],{},["Reactive",10],{"$si18n:cached-locale-configs":11,"$si18n:resolved-locale":17},{"en":12,"zh":15},{"fallbacks":13,"cacheable":14},[],true,{"fallbacks":16,"cacheable":14},[],"",["Set"],["ShallowReactive",20],{}]

@@ -1,0 +1,180 @@
+{
+ "radar-bitfinex-securities-web": {
+  "url": "https://www.bitfinex.com/securities/",
+  "horaUtc": "2026-12-15T15:05:26Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bitfinex-securities-web.txt",
+  "sha256": "ba1f13eb2d1572f16a1c016d50bf3a2ed6cf3b79b8af2962ef8b5c55a7457e39",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bitwise-pplus": {
+  "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
+  "horaUtc": "2026-12-15T15:05:51Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bitwise-pplus.txt",
+  "sha256": "14a702a0180940b165b2df4f5acb4f6eeb5a5bfc43fd8c9e9815a9a84263b3f2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-15T15:02:54Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-duk.txt",
+  "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-chinaamc-fondo-usd": {
+  "url": "https://www.chinaamc.com.hk/detail?fundId=FUSDDMMF&fundName=ChinaAMC-USD-Digital-Money-Market-Fund-%28Tokenized-Class-%28Primary-and-Secondary%29%29",
+  "horaUtc": "2026-12-15T15:05:36Z",
+  "http": 200,
+  "archivo": "fuentes/radar-chinaamc-fondo-usd.txt",
+  "sha256": "c714880069537a0b7fe6587a0328bc288dbf8a1069ccdb2d81e1066f64d1136e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-colb-web": {
+  "url": "https://www.colb.finance/",
+  "horaUtc": "2026-12-15T15:02:48Z",
+  "http": 200,
+  "archivo": "fuentes/radar-colb-web.txt",
+  "sha256": "6717c579dca0bd962cdebe23e389da0775e6dfebfb6ee4f6aab1d61252437aac",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-dbs-pgt-condiciones": {
+  "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/invest/promotions/physical-gold-token-agreement.pdf",
+  "horaUtc": "2026-12-15T15:04:26Z",
+  "http": 403,
+  "archivo": "fuentes/radar-dbs-pgt-condiciones.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: Command failed: pdftotext -layout /home/user/RWADAR/rwadar-app/data/verificaciones/2026-12-15-v2/fuentes/.radar-dbs-pgt-condiciones.pdf -"
+ },
+ "radar-goidr-preguntas": {
+  "url": "https://goidr.co.id/faq",
+  "horaUtc": "2026-12-15T15:04:33Z",
+  "http": 200,
+  "archivo": "fuentes/radar-goidr-preguntas.txt",
+  "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-hashkey-htoken": {
+  "url": "https://group.hashkey.com/en/hashkey-rwa-launches-first-product-under-the-hashkey-htoken-series-advancing-traditional-financial-asset-tokenisation-through-a-one-stop-issuance-solution/",
+  "horaUtc": "2026-12-15T15:02:43Z",
+  "http": 404,
+  "archivo": "fuentes/radar-hashkey-htoken.txt",
+  "sha256": "c5e4892cf53bb52f6770a98a1282c4b53a8ca12de9aa666727877daa82e4e7e8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-15T15:05:22Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-c16-emision.txt",
+  "sha256": "185a178735faff307fac4f3c33d3b1e3dd63cc2bb73ab3935ae7bfd5ebfc1f84",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "4451b9b9ba3cadbb09a6cef597f871f42ab8c610499e86cc02e0058c5f6bb0ca"
+ },
+ "radar-kucoin-anuncio-xstocks": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+  "horaUtc": "2026-12-15T15:03:27Z",
+  "http": 200,
+  "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+  "sha256": "c6a5215098cc871571c46cc62fbf2779e169b9e3632776f347a9d2f1f3998557",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-luxivana-premium": {
+  "url": "https://www.luxivana.com/premium-access",
+  "horaUtc": "2026-12-15T15:05:56Z",
+  "http": 200,
+  "archivo": "fuentes/radar-luxivana-premium.txt",
+  "sha256": "b6bd8c25a79e52bacfbbdf41c503a7482ed8e7b242e089fe3c6737309f2904d0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-minos-cnmv-esi": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esis?lang=es&nif=A23875529",
+  "horaUtc": "2026-12-15T15:03:10Z",
+  "http": 200,
+  "archivo": "fuentes/radar-minos-cnmv-esi.txt",
+  "sha256": "a178e0822d63f8db5b71b598ee4fc5686f044d5c142b418510aac0d5305aa1d6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-nexbridge-emisiones": {
+  "url": "https://sv.nexbridge.finance/issuances",
+  "horaUtc": "2026-12-15T15:05:31Z",
+  "http": 200,
+  "archivo": "fuentes/radar-nexbridge-emisiones.txt",
+  "sha256": "455f9addce837060e4528204e0b07bdee8716394e1445f8e5ce09058fe52047a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ownitnow-terms": {
+  "url": "https://ownitnow.at/terms",
+  "horaUtc": "2026-12-15T15:04:38Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ownitnow-terms.txt",
+  "sha256": "2e41ffafdcd5882c11fb8f915f87608df6a78c3c03338ca8ac0bc94910206b99",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-panthertrade-camff": {
+  "url": "https://www.panthertrade.com/en/markets/CAMFFHKD-CC/profile",
+  "horaUtc": "2026-12-15T15:03:48Z",
+  "http": 200,
+  "archivo": "fuentes/radar-panthertrade-camff.txt",
+  "sha256": "4dca3a7320dd23aabe96c023936682bcb5c515b69f4eb36530368fbcb0b033aa",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-panthertrade-cumfu": {
+  "url": "https://www.panthertrade.com/en/markets/CUMFUUSD-CC/profile",
+  "horaUtc": "2026-12-15T15:03:40Z",
+  "http": 200,
+  "archivo": "fuentes/radar-panthertrade-cumfu.txt",
+  "sha256": "c687354d4cfefa1857d0afeaab984f55e0dfd2d15b6875097067f1390bbb6523",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-paxg-occ": {
+  "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+  "horaUtc": "2026-12-15T15:02:27Z",
+  "http": 200,
+  "archivo": "fuentes/radar-paxg-occ.txt",
+  "sha256": "fc5259b6f9cb019f7250bdf4767c23bcf6b80564ff892c5320a0869222c5ac76",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "radar-plume-vaults": {
+  "url": "https://app.plume.org/vaults",
+  "horaUtc": "2026-12-15T15:05:46Z",
+  "http": 200,
+  "archivo": "fuentes/radar-plume-vaults.txt",
+  "sha256": "336084aa00c47ff848ce2824421522455bdc4b16984559a9a80e7c91cdd9c1bd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-plume-web": {
+  "url": "https://plume.org/",
+  "horaUtc": "2026-12-15T15:04:01Z",
+  "http": 200,
+  "archivo": "fuentes/radar-plume-web.txt",
+  "sha256": "71eca3b36f26ede300406f35bd73e993073be162b70f0b7ff57753b13f4a8734",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-reality-web": {
+  "url": "https://realityfinance.xyz/",
+  "horaUtc": "2026-12-15T15:05:40Z",
+  "http": 200,
+  "archivo": "fuentes/radar-reality-web.txt",
+  "sha256": "474d82acb4ced1312aeebd0a01d59c209e81b150b7bdb07261e04e869fd7f21d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-realtyx-web": {
+  "url": "https://www.realtyx.co/",
+  "horaUtc": "2026-12-15T15:06:04Z",
+  "http": 200,
+  "archivo": "fuentes/radar-realtyx-web.txt",
+  "sha256": "f5e310534d8ffcf82ff56708a545b0a379cb46bd3d7d003760d4432eaff8cae6",
+  "nota": "texto visible con Chromium, sin sesión; nombres del equipo recortados de la copia",
+  "sha256Lectura": "357911976579c8531ce7730ee65742a5a043dd4b43075e671cf23bae0069a02d"
+ },
+ "radar-tribe-web": {
+  "url": "https://tribeinvest.co/",
+  "horaUtc": "2026-12-15T15:03:04Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tribe-web.txt",
+  "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

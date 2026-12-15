@@ -1,0 +1,141 @@
+{
+ "bdf-pythagore-en": {
+  "url": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
+  "horaUtc": "2026-12-15T14:50:34Z",
+  "http": 200,
+  "archivo": "fuentes/bdf-pythagore-en.txt",
+  "sha256": "62edd435fbdbc0d6bf7924036a2ba7f211ca86bdc6847b685863e3b5cc9f1a68",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión",
+  "sha256Lectura": "941f4354f273baa89fdbd341013dc2a8baac8af8ebebf643d65555209b1c943e"
+ },
+ "bdf-pythagore-fr": {
+  "url": "https://www.banque-france.fr/fr/communiques-de-presse/la-banque-de-france-et-euroclear-introduisent-les-titres-de-dette-court-terme-tokenises-sur-le",
+  "horaUtc": "2026-12-15T14:50:37Z",
+  "http": 200,
+  "archivo": "fuentes/bdf-pythagore-fr.txt",
+  "sha256": "f2c78a86da23a943fea339f713fc5532ee8f1e5cf0fa840fa291853f3ef80b38",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión",
+  "sha256Lectura": "2bff8623bcf2880c98061d68b29e5f4ad39287efefa70d2c400a0181369f4cdd"
+ },
+ "cnad-psad-0018": {
+  "url": "https://cnad.gob.sv/wp-content/uploads/2026/05/AVISO-DE-OFERTA-PUBLICA-PDP1.pdf",
+  "horaUtc": "2026-12-15T14:49:30Z",
+  "http": 202,
+  "archivo": "fuentes/cnad-psad-0018.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: Command failed: pdftotext -layout /home/user/RWADAR/rwadar-app/data/verificaciones/2026-12-15-v2/fuentes/.cnad-psad-0018.pdf -"
+ },
+ "euroclear-emisores": {
+  "url": "https://www.euroclear.com/services/en/issuer-services.html",
+  "horaUtc": "2026-12-15T14:50:44Z",
+  "http": 403,
+  "archivo": "fuentes/euroclear-emisores.txt",
+  "sha256": "6f8f4587244b9598c9a59c2fe06d6ddd6d83d6c69ae0d1ba83b781b637ca92ec",
+  "nota": "reto anti-bots: no se elude; lectura no válida; IP del visitante retirada de la copia",
+  "sha256Lectura": "185a3b439a3aa4cb36d100e3573352df9d43082c04f8aba79ac8b8db287e435b"
+ },
+ "kase-dfa": {
+  "url": "https://kase.kz/en/markets/dfa",
+  "horaUtc": "2026-12-15T14:50:38Z",
+  "http": 200,
+  "archivo": "fuentes/kase-dfa.txt",
+  "sha256": "3bf3313da4bd36aa190e9675b3900f350180dd539634f836a3cf57610541b068",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "kase-notas": {
+  "url": "https://kase.kz/en/information/news/show/1580190",
+  "horaUtc": "2026-12-15T14:50:40Z",
+  "http": 200,
+  "archivo": "fuentes/kase-notas.txt",
+  "sha256": "c2e8d855f5c3357e30ec8b58b836a688086245fd40faf89e7e6aa454c4f81ae6",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "liqi-captacao": {
+  "url": "https://www.liqi.com.br/tokens",
+  "horaUtc": "2026-12-15T14:49:44Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-captacao.txt",
+  "sha256": "46ee368b1faa44602e98e5e4d80643dc158d57e74ad6ae4941d258a0068f1a50",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-web": {
+  "url": "https://www.liqi.com.br/",
+  "horaUtc": "2026-12-15T14:49:40Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-web.txt",
+  "sha256": "6712562cf7663d4d43ec44b19c89f2686d370a49f3c1ee48984c817428be777c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "monetae-confianza": {
+  "url": "https://monetae.io/es/centro-de-confianza",
+  "horaUtc": "2026-12-15T14:49:30Z",
+  "http": 200,
+  "archivo": "fuentes/monetae-confianza.txt",
+  "sha256": "adba465c71bbbf3f9cbb38d3467e5284f49045e7dc8f03ca350e3a3edae94fae",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "monetae-whale": {
+  "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/18548582-whale",
+  "horaUtc": "2026-12-15T14:49:35Z",
+  "http": 200,
+  "archivo": "fuentes/monetae-whale.txt",
+  "sha256": "6d0ded8e347d1d3786dfadfb3c435fa73d55194e37c3fb838ba80551dfbae407",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nbk-notas": {
+  "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
+  "horaUtc": "2026-12-15T14:50:41Z",
+  "http": 200,
+  "archivo": "fuentes/nbk-notas.txt",
+  "sha256": "50a64ea5b2be35039569be01e1a49e424281711945c0fdfe7cdf9f2e4091674b",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "pdax-bonds": {
+  "url": "https://pdax.ph/bonds/",
+  "horaUtc": "2026-12-15T14:48:32Z",
+  "http": 200,
+  "archivo": "fuentes/pdax-bonds.txt",
+  "sha256": "2cdb2f41efc94fca442f45c228aec8af7b5e0f8a62815d7cba433564602cf45b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "pdax-rdb-learn": {
+  "url": "https://pdax.ph/learn/retail-dollar-bonds-rdbs-pdax/",
+  "horaUtc": "2026-12-15T14:49:01Z",
+  "http": 200,
+  "archivo": "fuentes/pdax-rdb-learn.txt",
+  "sha256": "193764a6f3c680a088c2899a4af999df6b3cde8bfbe4d1283dbaad8715b20441",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "pdax-traslado": {
+  "url": "https://support.pdax.ph/support/solutions/articles/1060000155805-what-is-the-change-about-",
+  "horaUtc": "2026-12-15T14:49:07Z",
+  "http": 200,
+  "archivo": "fuentes/pdax-traslado.txt",
+  "sha256": "8e2094b250f68282ffbc5c9e59c35839e6342cc9bf8f69b6c422e9df915f9d7b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "sec-ph-eramp": {
+  "url": "https://eramp.sec.gov.ph/capital-market-participants?CmpSearch%5Bformer_name%5D=&CmpSearch%5Bname%5D=&dp-1-sort=-lastname&name=&page=25&per-page=10",
+  "horaUtc": "2026-12-15T14:48:38Z",
+  "http": 403,
+  "archivo": "fuentes/sec-ph-eramp.txt",
+  "sha256": "61528ac5f030f8bc6c33bcba32cf3cb472ec6d7c9ae46519f080c37335d87aeb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tesoro-ph-rdb3": {
+  "url": "https://www.treasury.gov.ph/?p=77639",
+  "horaUtc": "2026-12-15T14:48:56Z",
+  "http": 200,
+  "archivo": "fuentes/tesoro-ph-rdb3.txt",
+  "sha256": "5068478749ab5ef7cb1cd67b2438579db7699bfefdec013ad58f3a405954ff7d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tesoro-ph-rdb3-cierre": {
+  "url": "https://www.treasury.gov.ph/wp-content/uploads/2026/11/Bureau-of-the-Treasury-Raises-USD-1.26-Billion-from-the-3rd-Tranche-of-Retail-Dollar-Bonds-RDB-3.pdf",
+  "horaUtc": "2026-12-15T14:49:08Z",
+  "http": 200,
+  "archivo": "fuentes/tesoro-ph-rdb3-cierre.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: Command failed: pdftotext -layout /home/user/RWADAR/rwadar-app/data/verificaciones/2026-12-15-v2/fuentes/.tesoro-ph-rdb3-cierre.pdf -"
+ }
+}

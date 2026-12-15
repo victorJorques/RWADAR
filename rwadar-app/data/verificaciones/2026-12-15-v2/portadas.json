@@ -1,0 +1,49 @@
+{
+ "nota": "Portadas de las cuatro plataformas nuevas del radar del 15/12/2026: realistas, generadas con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes; 1024×1024, sin texto), como las del 14/12. El maestro está en rwadar-editorial-source/<maestro>. Ninguna es la sede ni un edificio de la plataforma.",
+ "portadas": [
+  {
+   "empresa": "Euroclear France / Pythagore",
+   "maestro": "euroclear-france-pythagore.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Calle de un barrio financiero de Bruselas con luz de mañana, por la infraestructura de Euroclear y la Banque de France para papel comercial tokenizado; no es la sede de ninguna de las dos.",
+   "paginaReferencia": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
+   "foto": {
+    "semilla": 1911,
+    "prompt": "modern glass and stone office buildings along a wide tree-lined boulevard in the business district of Brussels seen from across the street, soft morning light, documentary photo, plain facades, no shop fronts, no signs, no logos, no people"
+   }
+  },
+  {
+   "empresa": "PDAX Bonds",
+   "maestro": "pdax-bonds.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Calle del distrito financiero de Makati (Manila) de día, por el canal de PDAX para bonos públicos filipinos; no es su oficina.",
+   "paginaReferencia": "https://pdax.ph/bonds/",
+   "foto": {
+    "semilla": 1902,
+    "prompt": "wide avenue in the Makati central business district of Manila with modern glass office towers and tropical trees, bright daylight, documentary street photo, no signs, no logos, no people"
+   }
+  },
+  {
+   "empresa": "KASE Digital Financial Assets",
+   "maestro": "kase-digital-financial-assets.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Centro financiero de Almatý con montañas al fondo, de día, por el segmento de activos digitales de la Bolsa de Kazajistán; no es el edificio de la bolsa.",
+   "paginaReferencia": "https://kase.kz/en/markets/dfa",
+   "foto": {
+    "semilla": 1903,
+    "prompt": "modern office buildings in the financial center of Almaty with snow-capped Tian Shan mountains in the background, clear daylight, documentary photo, no signs, no logos, no people"
+   }
+  },
+  {
+   "empresa": "Monetae",
+   "maestro": "monetae-el-salvador.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Calle de San Salvador con edificios comerciales, de día, por el proveedor salvadoreño de servicios de activos digitales; no es su oficina.",
+   "paginaReferencia": "https://monetae.io/es/centro-de-confianza",
+   "foto": {
+    "semilla": 1914,
+    "prompt": "view over the rooftops of San Salvador, El Salvador, with low buildings, green trees and the San Salvador volcano in the background, bright daytime, documentary photo, no shop fronts, no signs, no logos, no people"
+   }
+  }
+ ]
+}

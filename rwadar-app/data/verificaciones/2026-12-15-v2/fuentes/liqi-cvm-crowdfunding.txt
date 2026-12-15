@@ -1,0 +1,3 @@
+CVM · Dados abertos · Cadastro de plataformas eletrônicas de investimento participativo (cad_crowdfunding.csv, dentro de cad_crowdfunding.zip). Cabecera y fila de Liqi, solo con estas columnas (sin el correo ni el teléfono de contacto):
+CNPJ;DENOM_SOCIAL;DENOM_COMERC;DT_REG;SIT;DT_INI_SIT;MUN;UF
+54.414.102/0001-82;LIQI SECURITIZADORA S.A.;LIQI SECURITIZADORA S.A;2024-07-30;Em Funcionamento Normal;2024-07-30;SÃO PAULO;SP

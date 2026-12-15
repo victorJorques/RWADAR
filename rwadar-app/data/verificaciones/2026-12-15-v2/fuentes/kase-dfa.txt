@@ -1,0 +1,199 @@
+Digital assets and digital financial assets on KASE - Kazakhstan Stock Exchange (KASE)
+KZ
+RU
+EN
+15 December 2026, 19:49
+KZ
+RU
+EN
+Login
+Markets
+Indices
+For Investors
+For Issuers
+For Members
+Clearing and settlements
+Information
+Media centre
+Rules
+About KASE
+Home page /
+Markets /
+Digital market /
+Digital assets and digital financial assets on KASE
+The digital asset market based on the Exchange is functioning in an isolated mode to limit systemic risks
+What are digital financial assets and unsecured digital assets?
+By investing on the KASE platform, you gain access to two types of instruments:
+Digital financial assets (DFA)
+A digital asset certifying the right to a monetary and/or other claim in relation to an underlying asset, or a financial instrument issued in electronic digital form on the operator’s digital platform. The rights under DFA are confirmed based on entries in the Central Securities Depository (CSD) registry system, which have unconditional priority.
+Unsecured digital assets (DA)
+A digital asset that is not a digital financial asset, which value is determined solely by supply and demand in the market and is not backed by tangible property. Only assets included in the KASE's approved list are admitted to trading on the platform
+The platform's technological infrastructure utilizes distributed data platform technologies, with BitGo serving as the storage provider. The infrastructure ensures completion of settlement on the day of transaction (atomic settlement) based on the principle of simultaneous fulfillment of obligations by all parties to the transaction (DvP)
+Categories of DFA by type of underlying asset
+Stablecoins
+DFAs which underlying asset is the national or foreign currency (money).
+Tokenized assets
+DFAs which underlying asset is the financial instruments (including securities), property rights, goods or other property, with the exception of money.
+Digital financial instruments (native issues)
+Financial instruments initially issued in electronic digital form directly on the operator's digital platform.
+Instruments available for trading
+Asset
+Issuer
+Underlying asset
+Storage organization
+Token address
+001_ALTA_df1 "ALTA Telecom" LLP bonds in digital form
+"ALTA Telecom" LLP
+-
+-
+Solana Explorer
+001_NBRK_df1 Digital Notes of the "NBRK" SI №1
+"NBRK" SI
+-
+-
+Solana Explorer
+DFA platform participants
+№
+Participant name
+BIN
+Participant category
+Date of inclusion in the registry
+Site
+1
+“Halyk Finance” JSC
+041140004401
+Trading participant
+25.08.2026
+2
+"Fonte Capital Ltd" Private Company
+220140900035
+Trading participant
+24.09.2026
+3
+“BCC Invest” JSC
+030640007360
+Trading participant
+24.09.2026
+4
+"Private Asset Management" JSC
+070640003385
+Trading participant
+29.09.2026
+5
+"ALTA Telecom" LLP
+120340014531
+DFA issuer
+06.10.2026
+6
+"Pax Finance" LLP
+260540020321
+Trading participant
+06.10.2026
+7
+"NGDEM Global Limited" Private Company
+210340900030
+Trading participant
+08.10.2026
+8
+"STANDARD INVESTMENT COMPANY" JSC
+210540024692
+Trading participant
+15.10.2026
+9
+"PAIDAX LIMITED" Private Company
+230540900547
+Trading participant
+15.10.2026
+10
+"BI DEVELOPMENT LTD." Private Company
+230940900501
+DFA issuer
+20.10.2026
+11
+"Alatau City Bank" JSC
+920140000084
+Trading participant
+22.10.2026
+12
+"Bigone Investment Ltd." Private Company
+230740900475
+Trading participant
+22.10.2026
+13
+"Bank CenterCredit" JSC
+980640000093
+Trading participant
+05.11.2026
+14
+"National Bank of the Republic of Kazakhstan" SI
+941240001151
+DFA issuer
+05.11.2026
+15
+"TENIZ CAPITAL INVESTMENT BANKING" JSC
+041040003559
+Trading participant
+11.11.2026
+16
+"SQIF Capital" JSC
+050640001484
+Trading participant
+24.11.2026
+17
+Freedom Finance Global PLC
+200240900095
+Trading participant
+24.11.2026
+18
+"Freedom Finance" JSC
+061140003010
+Trading participant
+24.11.2026
+19
+"Freedom Bank Kazakhstan" JSC
+090740019001
+Trading participant
+24.11.2026
+20
+"AJR FINANCE LTD." Private Company
+260540900176
+DFA issuer
+01.12.2026
+21
+"ForteBank" JSC
+990740000683
+Trading participant
+03.12.2026
+22
+"Tencor Securities" JSC
+041140005638
+Trading participant
+10.12.2026
+23
+"NIH "Baiterek" JSC
+130540020197
+DFA issuer
+15.12.2026
+24
+"Halyk Bank of Kazakhstan" JSC
+940140000385
+Trading participant
+15.12.2026
+25
+MFO "MOST" LLP
+181140010048
+DFA issuer
+15.12.2026
+Actual information
+FOR INVESTORS List of tools See more
+FOR MEMBERS Trading and Clearing Shedule See more
+FOR INVESTORS Lists of bonds See more
+INDICES Money Market Indicators See more
+INFORMATION PRODUCTS AND SERVICES IRIS Finance See more
+INFORMATION KASE Rules See more
+Kazakhstan Stock Exchange FAQ Career Contacts and details Sitemap KASE Clearing Centre JSC
+IRIS Finance Information terminal
++7 (727) 237 53 00
++7 (727) 237 53 00
+IRIS Finance Information terminal
+Kazakhstan Stock Exchange JSC © 1993-2026 Copying materials only with written permission.

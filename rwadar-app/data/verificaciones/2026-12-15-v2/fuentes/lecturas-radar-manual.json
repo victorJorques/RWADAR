@@ -1,0 +1,29 @@
+{
+ "radar-edinet-dsquare-shinsapporo-registro": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "horaUtc": "2026-12-15T15:18:09Z",
+  "http": 200,
+  "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+  "sha256": "f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902",
+  "sha256Pdf": "8a30f701c088297cf12526500e2e6b6ebea539ebafbc9d70a9ba8578e85b219d",
+  "nota": "PDF público bajado hoy con curl (agente por defecto, sin sesión): su SHA-256 es el mismo que el del 12/12 y el 14/12. El texto es el de la copia de esos días (sin nombres de personas), extraído de ese mismo PDF."
+ },
+ "radar-spiko-regafi-pasaporte-es": {
+  "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+  "horaUtc": "2026-12-15T15:18:11Z",
+  "http": 200,
+  "archivo": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+  "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6",
+  "api": true,
+  "nota": "API pública de pasaportes salientes de REGAFI, leída con curl (agente por defecto, sin sesión)"
+ },
+ "liqi-cvm-crowdfunding": {
+  "url": "https://dados.cvm.gov.br/dados/CROWDFUNDING/CAD/DADOS/cad_crowdfunding.zip",
+  "horaUtc": "2026-12-15T15:18:11Z",
+  "http": 200,
+  "archivo": "fuentes/liqi-cvm-crowdfunding.txt",
+  "sha256": "fc353ff2584e287f5bfebeb91e3cc2e31c347b6be9022fd64fa6cd9a19f0d26a",
+  "sha256Zip": "77db1b5a321f60f722671a5bd40b65c721cc3f05f0ce37e69f27d7253b89e86e",
+  "nota": "Datos abiertos de la CVM bajados con curl (agente por defecto, sin sesión); la copia guarda la cabecera y la fila de Liqi sin el correo ni el teléfono"
+ }
+}
