@@ -26,6 +26,14 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
      «Actualización OTA (Android e iPhone)» con `plataforma` y `base_ios` = `b9e3899…`). Mi `plataforma` de
      `ota-android.yml` se quita en favor de la suya.
   3. OTA a las dos con esa base; en el iPhone se aplica al cerrar y volver a abrir la app.
+- **Hecho (19:24 UTC):** PR #446 (app, icono, consulta de EAS) y #447 (une el #437) unidos con la CI en verde.
+  - «Actualización OTA (Android e iPhone)», run 49625780198, `ambas`: iPhone grupo
+    `69ca33c4-38ba-412e-86c5-ef5c90de73d8` (runtime `1.4.3(2)`) y Android grupo `3c33a328-a290-4cb2-bfc1-9176349e3533`
+    (`1.4.3(25)`).
+  - «Publicar web» en revisión (49622959504) y en producción (49625785750), comprobado a 390 y 1366 px:
+    `/apple-touch-icon.png` y `-precomposed` dan 200 `image/png`.
+  - **Falta:** que Víctor active «Notificaciones en este móvil» en la app de iPhone y quite las de la web en ese iPhone
+    (si no, cada aviso le llega dos veces). El aviso de las 22 h ya le llegaría a la app.
 - **Web:** en iPhone, el aviso lleva el icono que la web guardó al añadirla a la pantalla de inicio (iOS no usa el
   `icon` del aviso). Solo la portada enlazaba el icono de Apple y `/apple-touch-icon.png` daba 404, así que quien la
   añadía desde otra página se quedaba sin logo. Ahora están `/apple-touch-icon.png` y `-precomposed` (180 px) en la raíz,
