@@ -987,6 +987,18 @@
     "Cobras al vencimiento"
    ],
    "concepto": "una plantación forestal joven en Paraguay"
+  },
+  {
+   "slug": "openeden-hybond",
+   "escena": "credito",
+   "op": {},
+   "lugar": "Bermudas",
+   "pasos": [
+    "Depositas USDC (no minoristas)",
+    "El token sigue un fondo de bonos",
+    "Pides el reembolso"
+   ],
+   "concepto": "un fondo de bonos corporativos de alto rendimiento a corto plazo, representado por un distrito financiero genérico de Bermudas"
   }
  ]
 }

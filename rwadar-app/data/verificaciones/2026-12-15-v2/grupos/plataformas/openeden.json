@@ -1,0 +1,88 @@
+{
+ "fecha": "2026-12-15",
+ "nota": "P02 del documento V3 del 15/12/2026: el texto del radar de OpenEden separa la licencia del emisor (OpenEden Digital Limited, BMA Class F n.º 202403468, efectiva desde el 26/05/2026) del gestor del subyacente de HYBOND (Insight Investment, de BNY). Se añade a cambios-radar.json: «plataformas.openeden», «fuentesNuevas» y «textosEn». Solo cambia la licencia; el estado operativo, el acceso (TBILL) y la alerta siguen igual. Las comprobaciones de las fuentes nuevas van también a rwadar-app/data/comprobaciones-fuentes.json, con el mismo id.",
+ "notaLecturas": {
+  "openeden-bma-registro": "La página del registro de la BMA pesa 6,4 MB: la copia de hoy (fuentes/bma-registro.txt, leída con curl con su agente por defecto, sin sesión) guarda solo la fila de OpenEden Digital Limited; el SHA-256 de la página entera está en la nota de su lectura (fuentes/lecturas-ofertas.json, «bma-registro»)."
+ },
+ "plataformas": {
+  "openeden": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "OpenEden Digital Limited (Bermudas) tiene licencia Class F del supervisor BMA, registro 202403468, efectiva desde el 26 de mayo de 2026, para emitir, vender y reembolsar tokens: así figura en el registro de la BMA, y OpenEden lo explicó en un comunicado del 15/12/2026. La licencia corresponde a esa sociedad, que emite HYBOND (Insight Investment, de BNY, solo gestiona el fondo que lo respalda): no acredita que BNY emita sus tokens o que el producto esté disponible para minoristas en España. La documentación de TBILL identifica a su emisor como fondo profesional BVI; nada de eso convierte a toda OpenEden en entidad regulada para cada servicio.",
+    "fuentes": [
+     "openeden-bma-registro",
+     "openeden-bma-noticia",
+     "openeden-hybond",
+     "openeden-intro"
+    ]
+   }
+  }
+ },
+ "fuentesNuevas": [
+  {
+   "plataforma": "openeden",
+   "fuente": {
+    "id": "openeden-bma-registro",
+    "tipo": "regulador",
+    "titulo": "BMA (Bermudas) · Registro de entidades reguladas: OpenEden Digital Limited (Class F, n.º 202403468)",
+    "url": "https://www.bma.bm/regulated-entities"
+   },
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-15T14:50:29Z",
+    "archivo": "fuentes/bma-registro.txt",
+    "sha256": "12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0"
+   },
+   "comprobaciones": [
+    "OpenEden\\ Digital\\ Limited\\ Digital\\ Assets\\ Business",
+    "License/Registration\\ Type:\\ Class\\ F",
+    "Registration\\ Number:\\ 202403468",
+    "License\\ Effective\\ Date:\\ 26\\ May\\ 2026",
+    "Issuing,\\ selling\\ or\\ redeeming\\ virtual\\ coins,\\ tokens\\ or\\ any\\ other\\ form\\ of\\ digital\\ asset"
+   ]
+  },
+  {
+   "plataforma": "openeden",
+   "fuente": {
+    "id": "openeden-bma-noticia",
+    "tipo": "empresa",
+    "titulo": "OpenEden · Comunicado del 15/12/2026 sobre la licencia Class F de su filial de Bermudas",
+    "url": "https://openeden.com/news/openeden-bma-class-f-digital-asset-business-license/"
+   },
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-15T14:46:45Z",
+    "archivo": "fuentes/openeden-bma-noticia.txt",
+    "sha256": "a530bb40efe45296d2eac10e26c83afdc6efc25efbdf28cac47c547716793458"
+   },
+   "comprobaciones": [
+    "Bermuda,\\ 15\\ December\\ 2026",
+    "In\\ May\\ 2026,\\ OpenEden\\ wholly\\ owned\\ Bermuda\\ subsidiary,\\ OpenEden\\ Digital\\ Limited,\\ received\\ a\\ Class\\ F\\ Digital\\ Asset\\ Business\\ License\\ from\\ the\\ Bermuda\\ Monetary\\ Authority\\ \\(BMA\\)"
+   ]
+  },
+  {
+   "plataforma": "openeden",
+   "fuente": {
+    "id": "openeden-hybond",
+    "tipo": "empresa",
+    "titulo": "OpenEden · HYBOND (ficha, estructura y preguntas frecuentes)",
+    "url": "https://openeden.com/hybond"
+   },
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-15T14:46:38Z",
+    "archivo": "fuentes/hybond.txt",
+    "sha256": "d8aed373fddb639708acbf800f715d037e4950bddc7e4f0d7f29d3373c54cfaa"
+   },
+   "comprobaciones": [
+    "HYBOND\\ is\\ issued\\ by\\ OpenEden\\ Digital\\ Limited,\\ a\\ Bermuda\\ Class\\ F\\ licensed\\ digital\\ asset\\ business",
+    "BNY,\\ through\\ Insight\\ Investment,\\ manages\\ the\\ underlying\\ fund",
+    "do\\ not\\ represent\\ any\\ rights\\ or\\ interests\\ in\\ or\\ against\\ BNY\\ Mellon,\\ its\\ affiliates\\ or\\ the\\ BNY\\ Mellon\\ Global\\ Short\\-Dated\\ High\\ Yield\\ Bond\\ Fund",
+    "The\\ digital\\ asset\\ is\\ accessible\\ to\\ non\\-US\\ non\\-retail\\ investors\\ who\\ complete\\ and\\ pass\\ the\\ KYC\\ and\\ KYT\\ checks"
+   ]
+  }
+ ],
+ "textosEn": {
+  "OpenEden Digital Limited (Bermudas) tiene licencia Class F del supervisor BMA, registro 202403468, efectiva desde el 26 de mayo de 2026, para emitir, vender y reembolsar tokens: así figura en el registro de la BMA, y OpenEden lo explicó en un comunicado del 15/12/2026. La licencia corresponde a esa sociedad, que emite HYBOND (Insight Investment, de BNY, solo gestiona el fondo que lo respalda): no acredita que BNY emita sus tokens o que el producto esté disponible para minoristas en España. La documentación de TBILL identifica a su emisor como fondo profesional BVI; nada de eso convierte a toda OpenEden en entidad regulada para cada servicio.": "OpenEden Digital Limited (Bermuda) holds a BMA Class F licence, registration 202403468, effective 26 May 2026, to issue, sell and redeem tokens: that is how it appears in the BMA register, and OpenEden explained it in an announcement on 15/12/2026. The licence applies to that entity, which issues HYBOND (Insight Investment, part of BNY, only manages the fund backing it); it does not show that BNY issues its tokens or that the product is available to retail investors in Spain. The TBILL documentation identifies its issuer as a BVI professional fund; none of this makes all of OpenEden a regulated entity for every service."
+ }
+}

@@ -1,0 +1,185 @@
+{
+  "fecha": "2026-12-15",
+  "fuentesNuevas": 11,
+  "correctas": 11,
+  "contraste": [
+    {
+      "id": "bdf-pythagore-en",
+      "url": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
+      "horaUtc": "2026-12-15T14:50:34Z",
+      "copia": "fuentes/bdf-pythagore-en.txt",
+      "sha256": "62edd435fbdbc0d6bf7924036a2ba7f211ca86bdc6847b685863e3b5cc9f1a68",
+      "comprobaciones": [
+        "Published\\ on\\ 15th\\ of\\ December\\ 2026",
+        "Banque\\ de\\ France\\ and\\ Euroclear\\ today\\ announce\\ the\\ launch\\ of\\ the\\ operational\\ infrastructure\\ for\\ tokenised\\ Negotiable\\ European\\ Commercial\\ Paper\\ \\(NEU\\ CP\\)",
+        "With\\ approximately\\ €300\\ billion\\ outstanding,\\ NEU\\ CP\\ is\\ the\\ largest\\ euro\\-denominated\\ short\\-term\\ debt\\ market\\ in\\ the\\ European\\ Union",
+        "The\\ first\\ tokenised\\ NEU\\ CP\\ issuances\\ are\\ scheduled\\ to\\ begin\\ this\\ week",
+        "Eight\\ issuers\\ are\\ expected\\ to\\ participate\\ in\\ the\\ first\\ wave",
+        "Investors\\ and\\ market\\ intermediaries\\ for\\ the\\ first\\ issuances\\ include\\ Amundi",
+        "to\\ support\\ the\\ lifecycle\\ of\\ tokenised\\ securities\\ from\\ issuance\\ through\\ redemption",
+        "It\\ will\\ interoperate\\ with\\ Pontes,\\ the\\ Eurosystem’s\\ initiative\\ enabling\\ settlement\\ of\\ DLT\\ transactions\\ in\\ central\\ bank\\ money"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bdf-pythagore-fr",
+      "url": "https://www.banque-france.fr/fr/communiques-de-presse/la-banque-de-france-et-euroclear-introduisent-les-titres-de-dette-court-terme-tokenises-sur-le",
+      "horaUtc": "2026-12-15T14:50:37Z",
+      "copia": "fuentes/bdf-pythagore-fr.txt",
+      "sha256": "f2c78a86da23a943fea339f713fc5532ee8f1e5cf0fa840fa291853f3ef80b38",
+      "comprobaciones": [
+        "La\\ Banque\\ de\\ France\\ et\\ Euroclear\\ annoncent\\ aujourd’hui\\ le\\ lancement\\ de\\ l’infrastructure\\ opérationnelle\\ dédiée\\ aux\\ Negotiable\\ European\\ Commercial\\ Paper\\ \\(NEU\\ CP\\)\\ tokenisés",
+        "Avec\\ un\\ encours\\ d’environ\\ 300\\ milliards\\ d’euros,\\ le\\ marché\\ des\\ NEU\\ CP\\ est\\ le\\ plus\\ grand\\ marché\\ de\\ dette\\ à\\ court\\ terme\\ libellée\\ en\\ euros",
+        "Les\\ premières\\ émissions\\ de\\ NEU\\ CP\\ tokenisés\\ sont\\ prévues\\ cette\\ semaine",
+        "Mise\\ à\\ jour\\ le\\ 15\\ Décembre\\ 2026"
+      ],
+      "ok": true
+    },
+    {
+      "id": "pdax-bonds",
+      "url": "https://pdax.ph/bonds/",
+      "horaUtc": "2026-12-15T14:48:32Z",
+      "copia": "fuentes/pdax-bonds.txt",
+      "sha256": "2cdb2f41efc94fca442f45c228aec8af7b5e0f8a62815d7cba433564602cf45b",
+      "comprobaciones": [
+        "Issued\\ by\\ the\\ Bureau\\ of\\ TreasurySupported\\ by\\ PDAX\\ Securities\\ \\(formerly\\ bonds\\.ph\\ Inc\\.\\)",
+        "Treasury\\ Bonds\\ \\(RTBs\\)",
+        "Treasury\\ Bills\\ \\(T\\-bills\\)",
+        "with\\ 3\\-month\\ maturities",
+        "This\\ will\\ be\\ facilitated\\ by\\ a\\ licensed\\ broker\\-dealer",
+        "Yes,\\ you\\ can\\ buy\\ RTBs\\ on\\ the\\ secondary\\ market\\ through\\ PDAX\\ through\\ your\\ registered\\ broker\\-dealer",
+        "To\\ buy\\ or\\ sell\\ RTBs\\ on\\ the\\ secondary\\ market",
+        "tokenized\\ bonds,\\ and\\ other\\ digital\\ assets",
+        "Supervised\\ by\\ the\\ Bangko\\ Sentral\\ ng\\ Pilipinas\\ \\(BSP\\),\\ PDAX\\ offers"
+      ],
+      "ok": true
+    },
+    {
+      "id": "pdax-rdb-learn",
+      "url": "https://pdax.ph/learn/retail-dollar-bonds-rdbs-pdax/",
+      "horaUtc": "2026-12-15T14:49:01Z",
+      "copia": "fuentes/pdax-rdb-learn.txt",
+      "sha256": "193764a6f3c680a088c2899a4af999df6b3cde8bfbe4d1283dbaad8715b20441",
+      "comprobaciones": [
+        "Your\\ RDB\\ holdings\\ are\\ recorded\\ in\\ your\\ own\\ National\\ Registry\\ of\\ Scripless\\ Securities\\ \\(NRoSS\\)\\ account,\\ while\\ the\\ corresponding\\ RDB\\ token\\ appears\\ in\\ the\\ PDAX\\ App\\ under\\ Portfolio\\ >\\ Bonds",
+        "The\\ USD\\ is\\ then\\ provided\\ to\\ PDAX\\ Securities,\\ your\\ securities\\ broker,\\ which\\ executes\\ your\\ RDB\\ Buy",
+        "For\\ RDB\\ 3,\\ the\\ minimum\\ order\\ amount\\ is\\ USD\\*\\ 200\\ and\\ in\\ increments\\ of\\ USD\\*\\ 100",
+        "With\\ RDBs,\\ Filipinos\\ have\\ another\\ way",
+        "You\\ may\\ also\\ sell\\ your\\ RDB\\ through\\ the\\ secondary\\ market\\ before\\ maturity,\\ subject\\ to\\ applicable\\ fees,\\ market\\ conditions,\\ and\\ availability",
+        "The\\ selling\\ price\\ may\\ be\\ higher\\ or\\ lower\\ than\\ your\\ original\\ purchase\\ amount",
+        "PHILIPPINE\\ DIGITAL\\ ASSET\\ EXCHANGE\\ \\(PDAX\\),\\ INC\\.\\ is\\ supervised\\ by\\ the\\ Bangko\\ Sentral\\ ng\\ Pilipinas\\ \\(BSP\\)"
+      ],
+      "ok": true
+    },
+    {
+      "id": "pdax-traslado",
+      "url": "https://support.pdax.ph/support/solutions/articles/1060000155805-what-is-the-change-about-",
+      "horaUtc": "2026-12-15T14:49:07Z",
+      "copia": "fuentes/pdax-traslado.txt",
+      "sha256": "8e2094b250f68282ffbc5c9e59c35839e6342cc9bf8f69b6c422e9df915f9d7b",
+      "comprobaciones": [
+        "Bonds\\.PH\\ by\\ UnionBank,\\ the\\ app\\ that\\ allowed\\ customers\\ to\\ buy\\ and\\ sell\\ Philippine\\ Treasury\\ Bonds,\\ moved\\ to\\ the\\ PDAX\\ platform\\ on\\ October\\ 7,\\ 2026",
+        "Bonds\\.PH\\ accounts\\ with\\ bond\\ holdings\\ and/or\\ PHP\\ balances\\ were\\ automatically\\ moved\\ to\\ PDAX"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tesoro-ph-rdb3",
+      "url": "https://www.treasury.gov.ph/?p=77639",
+      "horaUtc": "2026-12-15T14:48:56Z",
+      "copia": "fuentes/tesoro-ph-rdb3.txt",
+      "sha256": "5068478749ab5ef7cb1cd67b2438579db7699bfefdec013ad58f3a405954ff7d",
+      "comprobaciones": [
+        "RDB\\ 3\\ \\(3Y\\)\\ Notice\\ of\\ Offering\\ and\\ Annexes",
+        "Annex\\ A\\ \\-Online\\ Channels\\ Guideline",
+        "Annex\\ A\\-5\\ –\\ PDAX\\ Bonds\\ Guidelines\\ for\\ RDB3"
+      ],
+      "ok": true
+    },
+    {
+      "id": "kase-dfa",
+      "url": "https://kase.kz/en/markets/dfa",
+      "horaUtc": "2026-12-15T14:50:38Z",
+      "copia": "fuentes/kase-dfa.txt",
+      "sha256": "3bf3313da4bd36aa190e9675b3900f350180dd539634f836a3cf57610541b068",
+      "comprobaciones": [
+        "The\\ digital\\ asset\\ market\\ based\\ on\\ the\\ Exchange\\ is\\ functioning\\ in\\ an\\ isolated\\ mode\\ to\\ limit\\ systemic\\ risks",
+        "The\\ rights\\ under\\ DFA\\ are\\ confirmed\\ based\\ on\\ entries\\ in\\ the\\ Central\\ Securities\\ Depository\\ \\(CSD\\)\\ registry\\ system,\\ which\\ have\\ unconditional\\ priority",
+        "001_ALTA_df1\\ \"ALTA\\ Telecom\"\\ LLP\\ bonds\\ in\\ digital\\ form",
+        "001_NBRK_df1\\ Digital\\ Notes\\ of\\ the\\ \"NBRK\"\\ SI\\ №1",
+        "Solana\\ Explorer",
+        "DFA\\ platform\\ participants",
+        "Trading\\ participant",
+        "DFA\\ issuer"
+      ],
+      "ok": true
+    },
+    {
+      "id": "kase-notas",
+      "url": "https://kase.kz/en/information/news/show/1580190",
+      "horaUtc": "2026-12-15T14:50:40Z",
+      "copia": "fuentes/kase-notas.txt",
+      "sha256": "c2e8d855f5c3357e30ec8b58b836a688086245fd40faf89e7e6aa454c4f81ae6",
+      "comprobaciones": [
+        "On\\ November\\ 11,\\ 2026,\\ Kazakhstan\\ Stock\\ Exchange\\ \\(KASE\\)\\ registered\\ an\\ issue\\ of\\ digital\\ financial\\ assets\\ \\(DFAs\\)\\ of\\ the\\ National\\ Bank\\ of\\ the\\ Republic\\ of\\ Kazakhstan",
+        "The\\ issue\\ is\\ divided\\ into\\ 100,000,000\\ tokens\\ assigned\\ the\\ trading\\ code\\ 001_NBRK_df1"
+      ],
+      "ok": true
+    },
+    {
+      "id": "nbk-notas",
+      "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
+      "horaUtc": "2026-12-15T14:50:41Z",
+      "copia": "fuentes/nbk-notas.txt",
+      "sha256": "50a64ea5b2be35039569be01e1a49e424281711945c0fdfe7cdf9f2e4091674b",
+      "comprobaciones": [
+        "Торги\\ состоялись\\ 9\\ ноября\\ 2026\\ года\\ в\\ формате\\ аукциона",
+        "из\\ которых\\ 10\\ млрд\\ теңге\\ приходится\\ на\\ токенизированные\\ ноты",
+        "Срок\\ обращения\\ нот\\ –\\ 91\\ день",
+        "Права\\ держателей\\ токенизированных\\ нот\\ учитываются\\ на\\ платформе\\ KASE\\ с\\ отражением\\ в\\ системе\\ реестров\\ Центрального\\ депозитария\\ ценных\\ бумаг",
+        "с\\ 1\\ мая\\ 2026\\ года\\ в\\ Казахстане\\ действует\\ законодательная\\ база\\ для\\ выпуска\\ и\\ обращения\\ ЦФА",
+        "KASE\\ первой\\ прошла\\ учетную\\ регистрацию\\ в\\ Национальном\\ Банке\\ в\\ качестве\\ оператора\\ платформы\\ ЦФА\\ и\\ оператора\\ торговой\\ платформы\\ цифровых\\ активов"
+      ],
+      "ok": true
+    },
+    {
+      "id": "monetae-confianza",
+      "url": "https://monetae.io/es/centro-de-confianza",
+      "horaUtc": "2026-12-15T14:49:30Z",
+      "copia": "fuentes/monetae-confianza.txt",
+      "sha256": "adba465c71bbbf3f9cbb38d3467e5284f49045e7dc8f03ca350e3a3edae94fae",
+      "comprobaciones": [
+        "Monetae\\ opera\\ bajo\\ la\\ regulación\\ de\\ la\\ Comisión\\ Nacional\\ de\\ Activos\\ Digitales\\ \\(CNAD\\)\\ bajo\\ el\\ registro\\ PSAD\\-0018",
+        "FINTECH\\ AMERICAS,\\ S\\.A\\.\\ DE\\ C\\.V\\.\\ \\(conocida\\ como\\ MONETAE\\)\\ es\\ una\\ sociedad\\ constituida\\ y\\ que\\ opera\\ bajo\\ las\\ leyes\\ de\\ la\\ República\\ de\\ El\\ Salvador,\\ autorizada\\ por\\ la\\ Comisión\\ Nacional\\ de\\ Activos\\ Digitales\\ como\\ Proveedor\\ de\\ Servicios\\ de\\ Activos\\ Digitales\\ \\(PSAD\\)",
+        "autorizada\\ por\\ el\\ Banco\\ Central\\ de\\ Reserva\\ y\\ supervisada\\ por\\ la\\ Superintendencia\\ del\\ Sistema\\ Financiero\\ como\\ Proveedor\\ de\\ Servicios\\ de\\ Bitcoin\\ \\(PSB\\)",
+        "Ofertas\\ públicas\\ de\\ Activos\\ Digitales",
+        "Cada\\ inversión\\ en\\ Monetae\\ Invest\\ cuenta\\ con\\ prospecto\\ público",
+        "Inversiones\\ El\\ Cedro\\$CEDRO1",
+        "Blue\\ Whale\\ Token\\ \\$WHALE",
+        "MONETAE\\ no\\ comercializa\\ ni\\ presta\\ servicios\\ a\\ personas\\ ubicadas\\ en\\ Jurisdicciones\\ Prohibidas"
+      ],
+      "ok": true
+    },
+    {
+      "id": "monetae-whale",
+      "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/18548582-whale",
+      "horaUtc": "2026-12-15T14:49:35Z",
+      "copia": "fuentes/monetae-whale.txt",
+      "sha256": "6d0ded8e347d1d3786dfadfb3c435fa73d55194e37c3fb838ba80551dfbae407",
+      "comprobaciones": [
+        "Lo\\ emite\\ Blue\\ Whale\\ Token,\\ S\\.A\\.\\ de\\ C\\.V\\.\\ \\(el\\ Emisor\\)\\ bajo\\ la\\ Ley\\ de\\ Emisión\\ de\\ Activos\\ Digitales\\ \\(LEAD\\)",
+        "Fondo\\ de\\ Inversión\\ Cerrado\\ Inmobiliario\\ Hencorp\\ Blue\\ Whale",
+        "El\\ Fondo\\ es\\ dueño\\ de\\ los\\ inmuebles",
+        "tienes\\ derechos\\ económicos,\\ no\\ de\\ propiedad\\ ni\\ de\\ voto",
+        "Custodia\\.\\ Monetae\\ \\(PSAD\\-0018\\)\\ custodia\\ tus\\ tokens",
+        "No\\ es\\ el\\ emisor\\ de\\ \\$WHALE",
+        "Personas\\ naturales\\ o\\ jurídicas\\ con\\ una\\ cuenta\\ Monetae\\ y\\ su\\ identidad\\ verificada",
+        "Desde\\ \\$100\\ y\\ hasta\\ \\$50,000\\ por\\ orden",
+        "\\$WHALE\\ no\\ está\\ disponible\\ para\\ personas\\ sancionadas\\ ni\\ para\\ residentes\\ de\\ jurisdicciones\\ restringidas",
+        "Ese\\ registro\\ no\\ implica\\ certificación\\ sobre\\ la\\ calidad\\ del\\ activo\\ ni\\ sobre\\ la\\ solvencia\\ del\\ Emisor"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 342 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-15.json (comprobar-radar.mjs y cambios-radar.json)."
+}

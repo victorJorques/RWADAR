@@ -1,0 +1,42 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "8337a406-3457-7a87-18bd-eab2415eade8",
+  "hash": "8337a40634577a8718bdeab2415eade87120eb29fd3062fc2730e663dbab5df1",
+  "revisionAnterior": "9609fb24-e0ab-2c9c-a6c8-0e6afbb63b19",
+  "hashRevisionAnterior": "9609fb24e0ab2c9ca6c80e6afbb63b19eff2779a90bd3ec1520bf6ba45fccd7c",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-15-v2/lectura-publica/",
+  "etiqueta": "2026-12-15",
+  "fechaRadar": "2026-12-15",
+  "revisionDocumental": "2026-12-15",
+  "plataformas": 167,
+  "ofertas": 76,
+  "colecciones": {
+    "principales": 47,
+    "secundario": 25,
+    "en_camino": 4
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-16",
+  "nuevasAltas": 1,
+  "ofertasAltas": [
+    "openeden-hybond"
+  ],
+  "plataformasAltas": [
+    "euroclear-france-pythagore",
+    "pdax-bonds",
+    "kase-digital-financial-assets",
+    "monetae-el-salvador"
+  ],
+  "ofertasReleidas": [],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cierres": {},
+  "radarComprobadoEntero": true,
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

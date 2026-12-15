@@ -1,0 +1,35 @@
+{
+ "bma-registro": {
+  "url": "https://www.bma.bm/regulated-entities",
+  "horaUtc": "2026-12-15T14:50:29Z",
+  "http": 200,
+  "archivo": "fuentes/bma-registro.txt",
+  "sha256": "12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión; solo la fila del registro que contiene «OpenEden Digital Limited» (página entera: 6382921 bytes, SHA-256 3122a773d7998ab20ea07a5b84160d705905fefcac9f70f2835274e0ee850462)"
+ },
+ "hybond": {
+  "url": "https://openeden.com/hybond",
+  "horaUtc": "2026-12-15T14:46:38Z",
+  "http": 200,
+  "archivo": "fuentes/hybond.txt",
+  "sha256": "d8aed373fddb639708acbf800f715d037e4950bddc7e4f0d7f29d3373c54cfaa",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-tokens": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-15T14:46:55Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-tokens.txt",
+  "sha256": "f9773ef0d8ff89de0e5fd921a1474ede3bc69e07d790494e969903f8bed637ad",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "openeden-bma-noticia": {
+  "url": "https://openeden.com/news/openeden-bma-class-f-digital-asset-business-license/",
+  "horaUtc": "2026-12-15T14:46:45Z",
+  "http": 200,
+  "archivo": "fuentes/openeden-bma-noticia.txt",
+  "sha256": "a530bb40efe45296d2eac10e26c83afdc6efc25efbdf28cac47c547716793458",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "27bc07e04a41e2cdd376fe76908ed36fbf7bdee0c1464b651cfd1672c7018467"
+ }
+}

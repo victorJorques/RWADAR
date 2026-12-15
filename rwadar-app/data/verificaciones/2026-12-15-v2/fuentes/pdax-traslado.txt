@@ -1,0 +1,245 @@
+
+ Skip to main content
+ Log In
+ How can we help you?
+ All
+ Articles
+ Recent Searches
+ Clear all
+ No recent searches
+ Popular Articles
+ Articles
+ View all
+ Topics
+ View all
+ Tickets
+ View all
+ Sorry! nothing found for 
+ Home
+ Bonds.PH by UnionBank Transition
+ Bonds.PH by UnionBank Transition to PDAX
+ What is the change about?
+ What is the change about?
+ Modified on Wed, 14 Oct at 6:57 PM 
+ Bonds.PH by UnionBank, the app that allowed customers to buy and sell Philippine Treasury Bonds, moved to the PDAX platform on October 7, 2026. Bonds.PH accounts with bond holdings and/or PHP balances were automatically moved to PDAX, where you can now view and manage your bonds, sell your holdings, and cash out your PHP balance. Accounts with no bond holdings and no PHP balance were closed, and no action is needed for those. The transition was made to comply with applicable regulatory requirements. It also gives customers access to a broader range of investment opportunities. UnionBank continues to serve as your point of contact for all Bonds.PH by UnionBank investment-related concerns and assistance.If you have any questions or need further assistance, you may file a support ticket here or you can send us an email at support@pdax.ph.
+ (function () {
+ var attachmentErrorImage = function (attachment) {
+ var parentElement = attachment.parentElement;
+ var defaultIcon = '<span class="icon-file-empty"></span><span class="fw-attachment-ext">' + escapeHtml(attachment.dataset.extension) + '</span>';
+ parentElement.innerHTML = defaultIcon;
+ };
+ document.querySelectorAll('.portal-attachment-thumbnail-img').forEach(function (img) {
+ img.addEventListener('error', function () {
+ if (this.closest('.fw-attachment-card')) return;
+ attachmentErrorImage(this);
+ });
+ });
+ })();
+ Was this article helpful?
+ No
+ Yes
+ That’s Great!
+ Thank you for your feedback
+ Sorry! We couldn't be helpful
+ Thank you for your feedback
+ Your e-mail address
+ *
+ Let us know how can we improve this article! *
+ Need more information
+ Difficult to understand
+ Inaccurate/irrelevant content
+ Missing/broken link
+ Select at least one of the reasons
+ Please give your comments
+ CAPTCHA verification is required.
+ Cancel
+ Send
+ Feedback sent
+ We appreciate your effort and will try to fix the article
+ Need more help? 
+ Submit a ticket
+ Use our contact form for your request
+ Articles in the category
+ What is the change about?
+ How do I access my account?
+ How do I view my holdings?
+ How do I sell my Bonds.PH by UnionBank bonds?
+ You may like to read
+ What do the balances in the PDAX app mean?
+ What are price bands?
+ What are price steps?
+ What is the account protection period?
+ .main-footer {
+ background-color: #264b9a;
+ color: var(--text-light);
+ padding: 50px 10%;
+ font-size: 0.9rem;
+ text-align: start;
+}
+.ft-logo{
+ padding-bottom: 25px;
+}
+.footer-content {
+ display: flex;
+ justify-content: space-between;
+ gap: 45px;
+}
+.footer-column {
+ flex-basis: 20%;
+ display: flex;
+ flex-direction: column;
+ align-items: flex-start;
+ flex-basis: 20%; /* Distribute space among columns */
+ width: auto;
+}
+.footer-column ul{
+ padding: 0;
+}
+.footer-column.pdax-info {
+ flex-basis: 30%; /* Give more space to the main info column */
+ margin-right: 20px;
+}
+.footer-column h3, .footer-column h4 {
+ color: var(--text-light);
+ margin-bottom: 15px;
+}
+.pdax-info img {
+ height: 48px; /* Adjust logo size in footer */
+ margin-right: 5px;
+ margin-bottom: 15px;
+}
+.pdax-info p {
+ margin-bottom: 15px;
+ font-size: 16px;
+ font-style: normal;
+ font-weight: 400;
+ line-height: 24px; /* 150% */
+ color: #ffffff;
+}
+.membership-logo img {
+ height: auto; /* Adjust size for membership logo */
+ width: 100%;
+}
+.membership-section {
+ display: flex;
+ align-items: center;
+ gap: 15px;
+}
+.membership-section p {
+ font-size: 16px;
+ font-weight: 600;
+ width: 150px;
+ color: #ffffff;
+ /* margin-right: 15px; */
+ position: relative;
+ top: -50px;
+}
+.footer-column ul {
+ list-style: none;
+ margin-bottom: 15px;
+}
+.footer-column ul li a {
+ color: #ffffff;
+ display: block;
+ padding: 5px 0;
+ transition: color 0.2s;
+ font-weight: 400;
+}
+.footer-column ul li a:hover {
+ color: #39B402;
+}
+.footer-column h4 {
+ font-size: 22px;
+ font-style: normal;
+ line-height: 28px;
+ color: #ffffff;
+}
+.social-channels, .community {
+ margin-top: 25px;
+ width: 250px;
+}
+.social-links{
+ display: flex;
+ align-items: flex-start;
+ flex-direction: row;
+}
+.social-links svg path{
+ fill:#FFFFFF;
+ }
+.social-links a svg path{
+ padding: 0;
+ margin-right: 20px;
+ display:flex;
+ transition: all 0.3s ease;
+}
+.social-links a:hover svg path {
+ fill: #39B402;
+}
+.social-channels h4, .community h4 {
+ margin-bottom: 10px;
+ font-size: 22px;
+ font-style: normal;
+ font-weight: 600;
+ line-height: 28px;
+}
+.social-channels img, .community a {
+ color: var(--text-light);
+ font-size: 1.2rem;
+ margin-right: 15px;
+ width: 30px;
+}
+.category.name {
+ color: red;
+}
+.portal-name{
+ color: red;
+}
+/* 1. TABLET VIEW (Freshworks standard for small desktops/tablets) */
+@media (max-width: 1024px) {
+ .footer-content {
+ flex-direction: column;
+ }
+/* 2. MOBILE VIEW (Freshworks standard for handheld devices) */
+@media (max-width: 768px) {
+ .footer-content {
+ display: flex;
+ flex-direction: column; /* Stacks everything in a single line */
+ gap: 40px; /* Larger gap between stacked sections for readability */
+ }
+ .footer-column {
+ width: 100%; /* Ensures columns take full width on phone */
+ }
+}
+ PDAX is a homegrown platform that makes buying, selling, and trading digital assets easy, fast, and secure. We make it easy to take charge and build your wealth with modern assets.
+ Philippine Digital Asset Exchange (PDAX), Inc. is fully regulated by the Bangko Sentral ng Pilipinas.
+ Membership and Accreditations
+ Products
+ Crypto
+ Bonds
+ Collectibles
+ Prime
+ PDAX Donate
+ Learn
+ PDAX Learn
+ Investment for Beginners
+ Crypto for Beginners
+ How to Invest in Crypto
+ Promos
+ Hold and Earn
+ Legal
+ Terms and Conditions
+ Wallet Partner Addendum
+ Remittance Rules
+ Payout Rules
+ Fixed Income Security Rules
+ Exchange Rules
+ Digital Collectible Rules
+ Cash In Rules
+ Broker-Dealer Rules
+ Privacy Policy
+ Support
+ Help Center
+ File Support Ticket
+ Basic How-To's
+ Social channels
+ Community

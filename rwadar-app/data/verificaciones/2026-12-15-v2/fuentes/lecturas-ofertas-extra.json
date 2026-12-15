@@ -1,0 +1,10 @@
+{
+ "liqi-sitemap": {
+  "url": "https://tokens.liqi.com.br/sitemap.xml",
+  "horaUtc": "2026-12-15T14:56:03Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-sitemap.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ }
+}

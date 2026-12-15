@@ -552,6 +552,13 @@
    "encuadre": "70% 55%",
    "concepto": "una plantación forestal joven en hileras sobre tierra roja en el este de Paraguay, imagen genérica; no la plantación del emisor",
    "prompt": "young eucalyptus forestry plantation in long straight rows on red soil in rolling countryside of eastern Paraguay, bright daylight, documentary photo, no signs, no logos, no people"
+  },
+  "openeden-hybond": {
+   "modelo": "realvisxl",
+   "semilla": 5101,
+   "encuadre": "60% 55%",
+   "concepto": "calle de oficinas del distrito financiero de Hamilton (Bermudas), de día, imagen documental genérica; no es la sede del emisor ni del gestor",
+   "prompt": "street of low-rise pastel colonial-style office buildings in the financial district of Hamilton, Bermuda, bright daylight, blue sky, documentary photo, no signs, no logos, no people"
   }
  }
 }

@@ -1,0 +1,19 @@
+# Entrega 2026-12-15 · no va a Git: lo que Python deja al ejecutar y las copias de fuentes que no se citan
+# en lo publicado (se quedan en disco con su SHA-256 en las lecturas): lecturas bloqueadas que no sirven de prueba
+# (CAPTCHA de la CNAD, 403 de Euroclear, de la SEC filipina y de Liqi, el PDF del Tesoro filipino que no dio texto) y las
+# lecturas a mano de las cifras del día, que no hicieron falta porque la captura de hoy ya las daba.
+__pycache__/
+fuentes/.*.pdf
+fuentes/cnad-psad-0018.txt
+fuentes/euroclear-emisores.txt
+fuentes/liqi-*.txt
+!fuentes/liqi-cvm-crowdfunding.txt
+fuentes/radar-bitfinex-securities-web.txt
+fuentes/radar-bitwise-pplus.txt
+fuentes/radar-chinaamc-fondo-usd.txt
+fuentes/radar-nexbridge-emisiones.txt
+fuentes/radar-panthertrade-*.txt
+fuentes/radar-plume-vaults.txt
+fuentes/radar-reality-web.txt
+fuentes/sec-ph-eramp.txt
+fuentes/tesoro-ph-rdb3-cierre.txt

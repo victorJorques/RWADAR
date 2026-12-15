@@ -1,0 +1,294 @@
+
+ Toggle Accessibility Statement
+ Home
+ Skip to Main Content
+ Sitemap
+ This website adopts the Web Content Accessibility Guidelines (WCAG 2.0) as the accessibility standard for all its related web development and services. WCAG 2.0 is also an international standard, ISO 40500. This certifies it as a stable and referenceable technical standard.
+WCAG 2.0 contains 12 guidelines organized under 4 principles: Perceivable, Operable, Understandable, and Robust (POUR for short). There are testable success criteria for each guideline. Compliance to these criteria is measured in three levels: A, AA, or AAA. A guide to understanding and implementing Web Content Accessibility Guidelines 2.0 is available at: https://www.w3.org/TR/UNDERSTANDING-WCAG20/
+Accessibility Features
+Shortcut Keys Combination Activation Combination keys used for each browser.
+ Chrome for Linux press (Alt+Shift+shortcut_key)
+ Chrome for Windows press (Alt+shortcut_key)
+ For Firefox press (Alt+Shift+shortcut_key)
+ For Internet Explorer press (Alt+Shift+shortcut_key) then press (enter)
+ On Mac OS press (Ctrl+Opt+shortcut_key)
+ Accessibility Statement (Combination + 0): Statement page that will show the available accessibility keys.
+ Home Page (Combination + H): Accessibility key for redirecting to homepage.
+ Main Content (Combination + R): Shortcut for viewing the content section of the current page.
+ FAQ (Combination + Q): Shortcut for FAQ page.
+ Contact (Combination + C): Shortcut for contact page or form inquiries.
+ Feedback (Combination + K): Shortcut for feedback page.
+ Site Map (Combination + M): Shortcut for site map (footer agency) section of the page.
+ Search (Combination + S): Shortcut for search page.
+Press esc, or click the close the button to close this dialog box.
+ ×
+ Menu
+ GOVPH
+ Home 
+ About BTr
+ History, Seal and Credo 
+ Mission and Mandate 
+ Treasurer of the Philippines 
+ Key Officials 
+ Previous Treasurers 
+ Organizational Chart and Directory 
+ About Ayuntamiento 
+ Citizen’s Charter 
+ Government Securities
+ Primary Dealers (GSEDs) 
+ Handbill on Eligibility to Bid for Government Securities in the Primary Market 
+ Schedule of Government Security Offering 
+ Auction Results
+ Treasury Bills 
+ Treasury Bonds 
+ Public Offering
+ Treasury Bill Offering 
+ Treasury Bond Offering 
+ Outstanding Government Securities 
+ Government Securities Standard Forms 
+ Issuances 
+ Statistical Data
+ National Government Cash Operations 
+ National Government Debt 
+ Government Securities 
+ Advance Release Calendar 
+ Freedom of Information 
+ Resources
+ Treasury Circulars 
+ Bond Market Updates 
+ Publications
+ Annual Report 
+ Fiscal Risk Statement 
+ Philippines Sustainability Framework 
+ Multimedia 
+ Careers 
+ Downloadable Forms
+ Form for Manual Bidding of Government Securities Eligible Dealers 
+ Fidelity Bonding Forms 
+ Government Accounting Manual 2015 
+ BTr Human Resource Forms 
+ Request for Certification of Deposited National Collection Form 
+ Other Reports 
+ Procurement 
+ Advocacies
+ Asset Management
+ Asset Registry 
+ Cash Management 
+ Digital Payments 
+ Liability Management
+ Local Currency Debt Market Development 
+ National Registry Of Scripless Securities (NROSS) 
+ Sustainable Finance 
+ Medium Term Debt Strategy 
+ Debt Reports 
+ Legal Service
+ Escheat Proceedings 
+ Investor Relations 
+ Gender and Development 
+ Regional Offices
+ About Regional Offices 
+ National Tax Allotment 
+ Fidelity Bond
+ Manual Process 
+ Online Fidelity Bonding System 
+ Re-Order of MDS Checks 
+ Authority to Open Bank Accounts 
+ Certification of Deposited National Collections 
+ Contact Us
+ Contact Us 
+ Advisory on Frauds and Scams 
+ Search for:Search Button AUXILIARY MENU
+ GOVPH
+ Home
+About BTr
+ History, Seal and Credo
+ Mission and Mandate
+ Treasurer of the Philippines
+ Key Officials
+ Previous Treasurers
+ Organizational Chart and Directory
+ About Ayuntamiento
+ Citizen’s Charter
+Government Securities
+ Primary Dealers (GSEDs)
+ Handbill on Eligibility to Bid for Government Securities in the Primary Market
+ Schedule of Government Security Offering
+ Auction Results
+ Treasury Bills
+ Treasury Bonds
+ Public Offering
+ Treasury Bill Offering
+ Treasury Bond Offering
+ Outstanding Government Securities
+ Government Securities Standard Forms
+ Issuances
+Statistical Data
+ National Government Cash Operations
+ National Government Debt
+ Government Securities
+ Advance Release Calendar
+ Freedom of Information
+Resources
+ Treasury Circulars
+ Bond Market Updates
+ Publications
+ Annual Report
+ Fiscal Risk Statement
+ Philippines Sustainability Framework
+ Multimedia
+ Careers
+ Downloadable Forms
+ Form for Manual Bidding of Government Securities Eligible Dealers
+ Fidelity Bonding Forms
+ Government Accounting Manual 2015
+ BTr Human Resource Forms
+ Request for Certification of Deposited National Collection Form
+ Other Reports
+ Procurement
+Advocacies
+ Asset Management
+ Asset Registry
+ Cash Management
+ Digital Payments
+ Liability Management
+ Local Currency Debt Market Development
+ National Registry Of Scripless Securities (NROSS)
+ Sustainable Finance
+ Medium Term Debt Strategy
+ Debt Reports
+ Legal Service
+ Escheat Proceedings
+ Investor Relations
+ Gender and Development
+Regional Offices
+ About Regional Offices
+ National Tax Allotment
+ Fidelity Bond
+ Manual Process
+ Online Fidelity Bonding System
+ Re-Order of MDS Checks
+ Authority to Open Bank Accounts
+ Certification of Deposited National Collections
+Contact Us
+ Contact Us
+ Advisory on Frauds and Scams
+ Search for:Search Button 
+ Accessibility Button
+ Accessibility Statement
+ High Contrast
+ Skip to Content
+ Skip to Footer
+ RDB 3 (3Y) Notice of Offering and Annexes
+ You are here:Home › Announcements › RDB 3 (3Y) Notice of Offering and Annexes 
+Notice Of Offering
+RDB3 – Flyer
+Annex A -Online Channels Guideline
+Annex A-1 – BTR Online Ordering Facility Guideline
+Annex A-2 – Overseas Filipino Bank (“OFBank”) Mobile Banking Application (MBA) Guidelines
+Annex A-3 – Landbank Mobile Banking Application (Landbank Mba) Guidelines
+Annex A-4 – GBonds Guidelines for RDB3
+Annex A-5 – PDAX Bonds Guidelines for RDB3
+Annex A-6 – Application To Purchase Foreign Exchange (FX)1
+Annex B – Form Of Accession Letter
+Annex C-1 – Investor’s Undertaking
+Annex C-2 – Authorization
+Annex C-3 – Investor’s Acknowledgment And Instructions
+Annex D – Procedures For The Submission Of Bond Orders
+Annex E – Retail Sales Strategy And Selling Agency Fee Schedule
+Annex F – Settlement Procedures
+Annex F-1 – Form Of Undertaking To Remit Payment With Payment Instructions
+Annex F-2 – Summary Sales Report
+Annex F-5 – Retail Dollar Bonds Consolidated Retail Sales Report Of Provincial Branches
+Annex G – Interest Payment Procedures
+Annex H – Summary of Applicable Documents to Retail Investors
+Annex F-4 – List Of Bondholders
+Annex F-3 – List of Bondholders
+RDB Calculator
+FAQs
+ Disclaimer:
+ The information on this site is intended as a general reference for internet users.
+ It is made available on the understanding that The Bureau of The Treasury (BTr), 
+ as a result of providing this information, is not engaged in providing
+ professional advice.
+ Links:
+ Transparency
+ Contact Us
+ Privacy Notice
+ Related links:
+function BureauFunction(evt, bfunction) {
+ var i, tabcontent, tablinks;
+ tabcontent = document.getElementsByClassName("tabcontent");
+ for (i = 0; i < tabcontent.length; i++) {
+ tabcontent[i].style.display = "none";
+ }
+ tablinks = document.getElementsByClassName("tablinks");
+ for (i = 0; i < tablinks.length; i++) {
+ tablinks[i].className = tablinks[i].className.replace(" active", "");
+ }
+ document.getElementById(bfunction).style.display = "block";
+ evt.currentTarget.className += " active";
+}
+(function(d, s, id) {
+ var js, gjs = d.getElementById('gwt-standard-footer');
+ js = d.createElement(s); js.id = id;
+ js.src = "//gwhs.i.gov.ph/gwt-footer/footer.js";
+ gjs.parentNode.insertBefore(js, gjs);
+}(document, 'script', 'gwt-footer-jsdk'));
+(function(d, eId) {
+ var js, gjs = d.getElementById(eId);
+ js = d.createElement('script'); js.id = 'gwt-pst-jsdk';
+ js.src = "//gwhs.i.gov.ph/pst/gwtpst.js?"+new Date().getTime();
+ gjs.parentNode.insertBefore(js, gjs);
+}(document, 'gwt-pst'));
+var gwtpstReady = function(){
+ var firstPst = new gwtpstTime('pst-time');
+}
+$( "#dtopbut" ).click(function() {
+ $( "#dtoppics" ).slideToggle( "slow" );
+});
+$( "#deparbut" ).click(function() {
+ $( "#departpics" ).slideToggle( "slow" );
+});
+$( "#regionalsbut" ).click(function() {
+ $( "#regionalpics" ).slideToggle( "slow" );
+});
+/* <![CDATA[ */
+var IvorySearchVars = {"is_analytics_enabled":"1"};
+/* ]]> */
+ The Bureau of the Treasury respects your privacy. We don't collect personal data and we don't use cookies to collect personally identifiable information about you.OkNoPrivacy Notice
+function modal_dialog_open() {
+ jQuery("a.iframe").trigger('click')
+ cookievalue++;
+ jQuery.cookie('modal-dialog', cookievalue, { expires: 365, path: '/'});
+}
+function set_modal_dialog_content( newContent ) {
+ jQuery('#inline_replaceable_content').replaceWith( "<div id='inline_replaceable_content'>" + newContent + "</div>");
+};
+function set_modal_dialog_web_site_address( newAddress ) {
+ jQuery('a.iframe').attr( 'href', newAddress );
+};
+function modal_dialog_close() {
+ jQuery.colorbox.close();
+}
+var cookievalue = jQuery.cookie('modal-dialog');
+if (cookievalue == null) cookievalue = 0;
+jQuery(document).ready(function() {
+ jQuery("a.iframe").colorbox({
+ iframe: true,
+ returnFocus: false,
+ overlayClose: false,
+ closeButton: true,
+ escKey: true,
+ width: '900',
+ height: '700',
+ transition: "fade",
+ overlayOpacity: 0.3
+ });
+ if (cookievalue < 10)
+ {
+ setTimeout(
+ function(){
+ modal_dialog_open();
+ }, 2000);
+ };
+});
