@@ -331,7 +331,8 @@ for (const o of escaparate.ofertas) {
 const ULTIMO = escaparate.ofertas.map(o => masDias(o.verificadaEl, o.vigenciaDias)).sort()[0];
 assert.deepEqual([slugsRet, slugsO, slugsAct], [[], ['openeden-hybond'], []], 'entra HYBOND; nada se relee ni se retira');
 assert.deepEqual(slugsP, ['euroclear-france-pythagore', 'pdax-bonds', 'kase-digital-financial-assets', 'monetae-el-salvador'], '4 plataformas nuevas');
-const CAMBIADAS_ESPERADAS = ['openeden', ...(CAMBIOS_RADAR.cifrasDelDia || []), ...(CAMBIOS_RADAR.porFuentesRetiradas || [])].sort();
+const CAMBIADAS_ESPERADAS = ['openeden', ...(CAMBIOS_RADAR.cifrasDelDia || []), ...(CAMBIOS_RADAR.retoques || []), ...(CAMBIOS_RADAR.porFuentesRetiradas || [])].sort();
+assert.deepEqual(CAMBIOS_RADAR.retoques, ['amina-bank', 'shard'], 'retoques de la revisión: la fecha del PDF de la FINMA y el error de la web de Shard');
 assert.deepEqual(CAMBIOS_RADAR.porFuentesRetiradas, ['dbs', 'hashkey-rwa', 'liqi']);
 assert.deepEqual([[...CAMBIADAS].sort(), RADAR_CAMBIA], [CAMBIADAS_ESPERADAS, true], 'el radar cambia: altas, el texto de OpenEden y los textos con la cifra del día');
 assert.deepEqual(CIERRES, {}, 'ninguna alta de hoy cierra antes de 15 días');
@@ -339,6 +340,7 @@ assert.equal(ULTIMO, '2026-12-16', 'la primera ficha que caduca, el 16/12');
 assert.ok(ULTIMO >= FECHA, 'ninguna ficha ha caducado ya');
 const partes = [`${slugsP.length} plataformas nuevas en el radar`, '1 oferta nueva (HYBOND de OpenEden)', 'el texto del radar de OpenEden separa la licencia del emisor y el gestor del subyacente'];
 if ((CAMBIOS_RADAR.cifrasDelDia || []).length) partes.push(`${CAMBIOS_RADAR.cifrasDelDia.length} ${CAMBIOS_RADAR.cifrasDelDia.length === 1 ? 'texto' : 'textos'} del radar con la cifra del día`);
+if ((CAMBIOS_RADAR.retoques || []).length) partes.push(`${CAMBIOS_RADAR.retoques.length} textos del radar precisados tras la revisión (AMINA Bank y Shard)`);
 if (RET.length) partes.push(`${RET.length} ${RET.length === 1 ? 'retirada' : 'retiradas'}`);
 const RESUMEN = partes.join('; ');
 escaparate.fuente.notaOrigen += ` Entrega ${ETIQUETA} (${FES}), sobre la ${DESDE}: ${RESUMEN}; ` +

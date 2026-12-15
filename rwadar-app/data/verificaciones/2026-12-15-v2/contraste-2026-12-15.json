@@ -3,18 +3,18 @@
   "fecha": "2026-12-15",
   "etiqueta": "2026-12-15",
   "revisionAnterior": "9609fb24-e0ab-2c9c-a6c8-0e6afbb63b19",
-  "revisionNueva": "6057f0ac-9443-aa3d-6338-76990c453fd4",
-  "decision": "Entrega 2026-12-15, del documento V3 del 15/12/2026: entran 4 plataformas nuevas en el radar (Euroclear France / Pythagore, PDAX Bonds, KASE Digital Financial Assets y Monetae) y 1 oferta nueva (HYBOND de OpenEden, con su tarjeta, su ficha, su foto y su disponibilidad por país). El texto del radar de OpenEden separa la licencia de su emisor en Bermudas del gestor del fondo en el que se apoya HYBOND. El radar se comprueba entero ese día. La ficha de Liqi no se corrige: su web pidió una verificación anti-bots ese día y no se elude. Lo que no entra, con su motivo, está en altas.json.",
+  "revisionNueva": "8337a406-3457-7a87-18bd-eab2415eade8",
+  "decision": "Entrega 2026-12-15, del documento V3 del 15/12/2026: entran 4 plataformas nuevas en el radar (Pythagore de Euroclear y la Banque de France, PDAX Bonds, KASE Digital Financial Assets y Monetae) y 1 oferta nueva (HYBOND de OpenEden, con su tarjeta, su ficha, su foto y su disponibilidad por país). El texto del radar de OpenEden separa la licencia de su emisor en Bermudas del gestor del fondo en el que se apoya HYBOND. El radar se comprueba entero ese día: salen 5 fuentes que no se dejaron leer (las 3 páginas del oro de DBS, 403; la nota del hToken de HashKey, 404; la web de Liqi, verificación anti-bots), y los textos de DBS, HashKey RWA y Liqi dicen solo lo que respaldan las fuentes que quedan; Liqi pasa a apoyarse en el registro abierto de la CVM. La ficha de la oferta de Liqi no se corrige: su web pidió una verificación anti-bots ese día y no se elude; sigue vigente hasta el 16/12. Lo que no entra, con su motivo, está en altas.json.",
   "archivos": {
     "altas.json": "8693a5dbb198e3c3a54ed9b9378990614177b9992bf06988cef748bfe140db0e",
-    "cambios-radar.json": "b4b1533b3639ed3b38dbbeaec8b88675a3fa229c3fa0820232c13bd8fa303fd8",
-    "radar-contraste-2026-12-15.json": "98356004b971db679f156740e7f4b6c71cd6034dd4167be5adef4ae6ca040811",
+    "cambios-radar.json": "cde4ee42858e30d02829d3e38fc409c8d34eb3b568fbbd8b0c0a12fb85ff644d",
+    "radar-contraste-2026-12-15.json": "f895e6ce16f839847f5f8daf0ba87791a25bd84d7cde5af20b26a472940b76be",
     "fuentes/lecturas-ofertas-extra.json": "d63a48c0b9b038d0844f87e82244be5095964bb9851a823f97079fdc1629ed9c",
     "fuentes/lecturas-ofertas.json": "12178ccfd3ba1530b5ac70026981026d99c6adcdc0af62410553385f7a605abb",
     "fuentes/lecturas-plataformas.json": "700dba2d7392c0cc1049ef520b9aaffe2eab859c3536d224af46e624e5f7f88b",
-    "fuentes/lecturas-radar-2026-12-15.json": "3019d9af811cfb99ccd90dac7baaa819e01657ec35aa9cb0e1328d8a9871c6ab",
+    "fuentes/lecturas-radar-2026-12-15.json": "63a98324db8fe267d0ab7bcef02c7ebd11f8ca49ad16919d9e9de5c1504ebb7f",
     "fuentes/lecturas-radar-curl.json": "eb43fcfc3f7814d682d01559557b7474dbd05b351cc7f479f72c1246fd6c9424",
-    "fuentes/lecturas-radar-manual.json": "66232f0ab94cf87391c9c493d1d4c780ea2b4d0cb3c0e3f80ce505ed8b811329"
+    "fuentes/lecturas-radar-manual.json": "8dca740145903b6a4d4b0c8fc6ddf506551ff6ad852d79db321366ce710d1e28"
   },
   "altas": {
     "regiones": [],
@@ -42,6 +42,8 @@
     "reality",
     "plume",
     "panthertrade",
+    "amina-bank",
+    "shard",
     "dbs",
     "hashkey-rwa",
     "liqi",

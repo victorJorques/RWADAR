@@ -196,7 +196,7 @@
   },
   {
    "id": "panthertrade-camff",
-   "motivo": "Precio del día de CAMFF/HKD: 103,3114. Cambia la cifra del texto del radar.",
+   "motivo": "Precio de CAMFF/HKD el 15/12: 103,3114, el de su última operación. Cambia la cifra del texto del radar. Fecha de la última operación de CAMFF/HKD (14/12, hora de Hong Kong): el texto del radar la dice.",
    "antes": [
     "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
     "103\\.2923",
@@ -205,12 +205,13 @@
    "ahora": [
     "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
     "103\\.3114",
-    "Official ownership is the off-chain register"
+    "Official ownership is the off-chain register",
+    "Trading 12/14 21:48 \\(HKT\\)"
    ]
   },
   {
    "id": "sfc-vatp-licenciadas",
-   "motivo": "La nota de HashKey del hToken ya no existe (404) y el resto de su web pide una verificación anti-bots: el texto de HashKey RWA pasa a apoyarse en esta lista de la SFC, que da licencia a HashKey Exchange (Hash Blockchain Limited, BPL992).",
+   "motivo": "La dirección de la nota de HashKey del hToken responde 404: el texto de HashKey RWA pasa a apoyarse en esta lista de la SFC, que da licencia a HashKey Exchange (Hash Blockchain Limited, BPL992).",
    "antes": [
     "List of licensed virtual asset trading platforms",
     "BUT670 EXIO Limited N/A EX\\.IO 18/12/2024"
@@ -239,14 +240,14 @@
    ]
   },
   "kucoin-anuncio-xstocks": {
-   "motivo": "La captura da la hora del anuncio en otro huso horario; leída otra vez con Chromium (hora de España).",
-   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-kucoin-anuncio-xstocks.txt (SHA-256 c6a5215098cc871571c46cc62fbf2779e169b9e3632776f347a9d2f1f3998557)",
+   "motivo": "La captura pinta la hora del anuncio en hora de España (01/12/2026, 04:27:00) y la comprobación guarda la de UTC (03:27:00); leída otra vez con Chromium (en UTC), dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-kucoin-anuncio-xstocks.txt (SHA-256 bfcf909b18aeb2a7cfb33b1018311bcf9caedda4e96277b7c3ee6fe389fc089c)",
    "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
    "lectura": {
     "http": 200,
     "horaUtc": "2026-12-15T15:03:27Z",
     "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
-    "sha256": "c6a5215098cc871571c46cc62fbf2779e169b9e3632776f347a9d2f1f3998557"
+    "sha256": "bfcf909b18aeb2a7cfb33b1018311bcf9caedda4e96277b7c3ee6fe389fc089c"
    },
    "literales": [
     "01/12/2026, 03:27:00",
@@ -258,7 +259,7 @@
    ]
   },
   "luxivana-premium": {
-   "motivo": "La captura se quedó con la página a medio pintar; leída otra vez con Chromium, dice lo mismo.",
+   "motivo": "La página cambia la tarjeta del proyecto destacado: la captura sacó la de Fund 7 (19-23 Rosalind Street, Cammeray, «coming soon»); leída otra vez con Chromium, sale la de Fund 1 con los mismos datos que el texto.",
    "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-luxivana-premium.txt (SHA-256 b6bd8c25a79e52bacfbbdf41c503a7482ed8e7b242e089fe3c6737309f2904d0)",
    "url": "https://www.luxivana.com/premium-access",
    "lectura": {
@@ -386,13 +387,13 @@
   },
   "plume-web": {
    "motivo": "El pie de la página (sociedad y avisos) no sale en el texto visible; leído con Chromium y el texto completo.",
-   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-plume-web.txt (SHA-256 71eca3b36f26ede300406f35bd73e993073be162b70f0b7ff57753b13f4a8734)",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-plume-web.txt (SHA-256 faf54c431a79478cd32f07db393d3c1b9756e3870b586dc04cf2db7f7a8bc8cd)",
    "url": "https://plume.org/",
    "lectura": {
     "http": 200,
     "horaUtc": "2026-12-15T15:04:01Z",
     "archivo": "fuentes/radar-plume-web.txt",
-    "sha256": "71eca3b36f26ede300406f35bd73e993073be162b70f0b7ff57753b13f4a8734"
+    "sha256": "faf54c431a79478cd32f07db393d3c1b9756e3870b586dc04cf2db7f7a8bc8cd"
    },
    "literales": [
     "Open finance for institutional assets",
@@ -451,13 +452,13 @@
   },
   "edinet-dsquare-shinsapporo-registro": {
    "motivo": "La captura no extrae el texto japonés del PDF. El PDF se bajó hoy con curl y es byte a byte el del 12/12 y el 14/12 (mismo SHA-256); la copia es el texto de ese mismo PDF, sin nombres de personas.",
-   "metodo": "PDF público bajado con curl (agente por defecto, sin sesión) y pasado a texto con pdftotext; copia en fuentes/radar-edinet-dsquare-shinsapporo-registro.txt (SHA-256 f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902)",
+   "metodo": "PDF público bajado hoy con curl (agente por defecto, sin sesión), con el mismo SHA-256 que el del 12/12 y el 14/12; texto el que se extrajo con pdftotext de ese mismo PDF, sin nombres de personas; copia en fuentes/radar-edinet-dsquare-shinsapporo-registro.txt (SHA-256 8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55)",
    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
    "lectura": {
     "http": 200,
     "horaUtc": "2026-12-15T15:18:09Z",
     "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
-    "sha256": "f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902"
+    "sha256": "8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55"
    },
    "literales": [
     "東海東京証券株式会社 愛知県名古屋市中村区名駅四丁目7番1号 31,010口",
@@ -551,14 +552,14 @@
    "fuente": {
     "id": "liqi-cvm-crowdfunding",
     "tipo": "regulador",
-    "titulo": "CVM (Brasil) · Datos abiertos · Registro de plataformas de crowdfunding de inversión: Liqi Securitizadora S.A.",
+    "titulo": "CVM (Brasil) · Datos abiertos · Plataformas de Crowdfunding: Informação Cadastral (ZIP con el CSV): Liqi Securitizadora S.A.",
     "url": "https://dados.cvm.gov.br/dados/CROWDFUNDING/CAD/DADOS/cad_crowdfunding.zip"
    },
    "lectura": {
     "http": 200,
     "horaUtc": "2026-12-15T15:18:11Z",
     "archivo": "fuentes/liqi-cvm-crowdfunding.txt",
-    "sha256": "fc353ff2584e287f5bfebeb91e3cc2e31c347b6be9022fd64fa6cd9a19f0d26a"
+    "sha256": "fb9ba2277729f85cdc3e480bcb108b2513752e2506ee619be44c469cc5562505"
    },
    "comprobaciones": [
     "54\\.414\\.102/0001-82",
@@ -568,7 +569,7 @@
  ],
  "retiradas": {
   "dbs-pgt-nota": {
-   "motivo": "La nota de prensa del Physical Gold Token (dbs.com), leída el 14/12/2026, responde hoy 403 («Access Denied») a la captura, a Chromium sin sesión (15:04 UTC) y a curl (15:06 UTC); no se elude. La fuente sale del radar y lo que respaldaba de DBS deja de afirmarse: queda con lo que dice hoy el directorio de la MAS.",
+   "motivo": "La nota de prensa del Physical Gold Token (dbs.com), leída el 14/12/2026, responde hoy 403 con el bloqueo de Cloudflare («Sorry, you have been blocked») a la captura (14:54 UTC) y a curl (15:06 UTC, copia en fuentes/); no se elude. La fuente sale del radar y lo que respaldaba de DBS deja de afirmarse: queda con lo que dice hoy el directorio de la MAS.",
    "lectura": {
     "http": 403,
     "horaUtc": "2026-12-15T15:06:04Z",
@@ -577,7 +578,7 @@
    }
   },
   "dbs-pgt-producto": {
-   "motivo": "La página del Physical Gold Token (dbs.com.sg), leída el 14/12/2026, responde hoy 403 («Access Denied») a la captura, a Chromium sin sesión (15:04 UTC) y a curl (15:06 UTC); no se elude. La fuente sale del radar y lo que respaldaba deja de afirmarse.",
+   "motivo": "La página del Physical Gold Token (dbs.com.sg), leída el 14/12/2026, responde hoy 403 con el bloqueo de Cloudflare («Sorry, you have been blocked») a la captura (14:54 UTC) y a curl (15:06 UTC, copia en fuentes/); no se elude. La fuente sale del radar y lo que respaldaba deja de afirmarse.",
    "lectura": {
     "http": 403,
     "horaUtc": "2026-12-15T15:06:04Z",
@@ -586,7 +587,7 @@
    }
   },
   "dbs-pgt-condiciones": {
-   "motivo": "Las condiciones del Physical Gold Token (PDF en dbs.com.sg), leídas el 14/12/2026, responden hoy 403 a la captura y a Chromium sin sesión (15:04 UTC); no se elude. La fuente sale del radar y lo que respaldaba (margen de compra y venta, custodia) deja de afirmarse.",
+   "motivo": "Las condiciones del Physical Gold Token (PDF en dbs.com.sg), leídas el 14/12/2026, no se dejan leer hoy: la captura no recibió el PDF y Chromium sin sesión recibió 403 (15:04 y 15:11 UTC); no se elude. La fuente sale del radar y lo que respaldaba (margen de compra y venta, custodia) deja de afirmarse.",
    "lectura": {
     "http": 403,
     "horaUtc": "2026-12-15T15:04:26Z",
@@ -595,7 +596,7 @@
    }
   },
   "hashkey-htoken": {
-   "motivo": "La nota de HashKey sobre su primer hToken (26/10/2026), leída el 14/12/2026, responde hoy 404 a la captura y a Chromium sin sesión (15:02 UTC); el resto de la web de HashKey (group.hashkey.com, hashkey.com) responde con una verificación anti-bots de Cloudflare (403), que no se elude. La fuente sale del radar y el texto de HashKey RWA pasa a apoyarse en la lista de plataformas con licencia de la SFC.",
+   "motivo": "La nota de HashKey sobre su primer hToken (26/10/2026), leída el 14/12/2026, responde hoy 404 («página no encontrada») a la captura y a Chromium sin sesión (15:02 UTC). Con curl, group.hashkey.com y www.hashkey.com responden con un bloqueo de Cloudflare (403), que no se elude; con Chromium, group.hashkey.com sirve sus páginas, pero la de la nota da 404. La fuente sale del radar y el texto de HashKey RWA pasa a apoyarse en la lista de plataformas con licencia de la SFC.",
    "lectura": {
     "http": 404,
     "horaUtc": "2026-12-15T15:02:43Z",
@@ -654,7 +655,7 @@
   "plume": {
    "estadoOperativo": {
     "estado": "observada",
-    "detalle": "Su página de bóvedas muestra 277,2 millones de dólares depositados el 15/12/2026 (la mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.",
+    "detalle": "Su página de bóvedas suma 277,2 millones de dólares depositados el 15/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.",
     "fuentes": [
      "plume-vaults",
      "plume-binance"
@@ -664,17 +665,35 @@
   "panthertrade": {
    "estadoOperativo": {
     "estado": "observada",
-    "detalle": "Su web daba el 15/12/2026 precio para CUMFU/USD (105,0002 USD) y CAMFF/HKD (103,3114 HKD). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.",
+    "detalle": "Su web daba el 15/12/2026 precio para CUMFU/USD (105,0002 USD) y CAMFF/HKD (103,3114 HKD, de su última operación, el 14/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.",
     "fuentes": [
      "panthertrade-cumfu",
      "panthertrade-camff"
     ]
    }
   },
+  "amina-bank": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 15/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.",
+    "fuentes": [
+     "finma-bancos"
+    ]
+   }
+  },
+  "shard": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Todavía no está abierta: su web anuncia una beta privada «próximamente», con lista de espera, y enseña en pantallas de muestra inmuebles de Nigeria con su mínimo (desde 500.000 nairas) y su avance de financiación. El 15/12/2026 su web, que ahora lleva a shardprime.com, daba un error al cargarse en el navegador; lo anterior es lo que dice la página que sirve.",
+    "fuentes": [
+     "shard-web"
+    ]
+   }
+  },
   "dbs": {
    "estadoOperativo": {
     "estado": "no_verificable",
-    "detalle": "Las páginas de su Physical Gold Token (tokens de oro para sus clientes de Singapur, presentados el 08/12/2026), que leímos el 14/12/2026, respondieron «acceso denegado» a una visita normal el 15/12/2026: hoy no podemos confirmar sus condiciones. El banco sigue inscrito en el directorio de la MAS.",
+    "detalle": "Las páginas de su Physical Gold Token (tokens de oro para sus clientes de Singapur, presentados el 08/12/2026), que leímos el 14/12/2026, bloquearon una visita normal (error 403) el 15/12/2026: hoy no podemos confirmar sus condiciones. El banco sigue inscrito en el directorio de la MAS.",
     "fuentes": [
      "dbs-mas"
     ]
@@ -699,7 +718,7 @@
   "hashkey-rwa": {
    "estadoOperativo": {
     "estado": "no_verificable",
-    "detalle": "La nota en la que HashKey anunció el 26/10/2026 su primer producto tokenizado «hToken», que se suscribía en USDT en HashKey Exchange y que leímos el 14/12/2026, ya no estaba en su web el 15/12/2026, y el resto de su web pidió una verificación anti-bots: hoy no podemos confirmar el producto. HashKey Exchange sigue en la lista de plataformas con licencia de la SFC de Hong Kong.",
+    "detalle": "La nota en la que HashKey anunció el 26/10/2026 su primer producto tokenizado «hToken», que se suscribía en USDT en HashKey Exchange y que leímos el 14/12/2026, respondió «página no encontrada» el 15/12/2026: hoy no podemos confirmar el producto. HashKey Exchange sigue en la lista de plataformas con licencia de la SFC de Hong Kong.",
     "fuentes": [
      "sfc-vatp-licenciadas"
     ]
@@ -713,7 +732,7 @@
    },
    "acceso": {
     "estado": "no_verificable",
-    "detalle": "Lo que leímos el 14/12/2026 lo reservaba a inversores profesionales, pero la nota ya no está en su web: hoy no podemos confirmar a quién se dirige. HashKey Exchange, donde se suscribía, tiene licencia de la SFC de Hong Kong.",
+    "detalle": "Lo que leímos el 14/12/2026 lo reservaba a inversores profesionales, pero la dirección de la nota respondió «página no encontrada» el 15/12/2026: hoy no podemos confirmar a quién se dirige. HashKey Exchange, donde se suscribía, tiene licencia de la SFC de Hong Kong.",
     "fuentes": [
      "sfc-vatp-licenciadas"
     ]
@@ -730,8 +749,8 @@
   },
   "liqi": {
    "estadoOperativo": {
-    "estado": "observada",
-    "detalle": "La CVM la tiene inscrita como plataforma de crowdfunding de inversión, en funcionamiento normal. Su web y su lista de ofertas (tokens.liqi.com.br), que leímos el 14/12/2026, pidieron una verificación anti-bots a una visita normal el 15/12/2026: hoy no podemos decir qué ofrece.",
+    "estado": "no_verificable",
+    "detalle": "La CVM inscribe a Liqi Securitizadora S.A. como plataforma de crowdfunding de inversión, en funcionamiento normal. Su web (liqi.com.br), que leímos el 14/12/2026, y su lista de ofertas (tokens.liqi.com.br), que no se deja leer desde el 02/12/2026, pidieron una verificación anti-bots a una visita normal el 15/12/2026: hoy no podemos decir qué ofrece.",
     "fuentes": [
      "liqi-cvm-crowdfunding"
     ]
@@ -778,19 +797,21 @@
   "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (104,9996 USD el 15/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.": "Its website publishes the daily net asset value of the tokenised class of its US dollar money market fund (104.9996 USD on 15/12/2026), its distributors in Hong Kong and its portfolio, mostly time deposits and short-term debt.",
   "Su web da hoy cinco tokens como activos: USTBL (30.125.142 en circulación, valor liquidativo total de 32.344.597 USD y último precio de 1,0737 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».": "Its website shows five tokens as live today: USTBL (30,125,142 in circulation, a total net asset value of USD 32,344,597 and a last price of USD 1.0737; on NexPlace, Bitfinex, Coinstore and XT) and, from its new series, svMSTR, svTSLA, svNSDQ and USYLD, linked to MicroStrategy, Tesla, the Invesco QQQ fund and a JPMorgan income fund. The rest (svNVDA, svSPY, USGRW and others) are shown as «coming soon».",
   "Su web cuenta 3.344 activos tokenizados y 3.930 millones de dólares negociados, y el 30/11/2026 publicó que supera los 200 millones de dólares en gestión. Los rTokens se negocian en Bitget, Bitget Wallet, Uniswap y 1inch.": "Its website counts 3,344 tokenised assets and 3.93 billion dollars traded, and on 30/11/2026 it announced that it exceeds 200 million dollars under management. rTokens trade on Bitget, Bitget Wallet, Uniswap and 1inch.",
-  "Su página de bóvedas muestra 277,2 millones de dólares depositados el 15/12/2026 (la mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.": "Its vaults page shows 277.2 million dollars deposited on 15/12/2026 (the largest, BlackOpal LiquidStone II, backed by card receivables in Brazil; one marked as full). Since 30/11 BlackOpal is also offered in Binance Wallet, and FalconX Credit will follow.",
-  "Su web daba el 15/12/2026 precio para CUMFU/USD (105,0002 USD) y CAMFF/HKD (103,3114 HKD). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.": "On 15/12/2026 its website showed prices for CUMFU/USD (USD 105.0002) and CAMFF/HKD (HKD 103.3114). Each token is a share in the fund, and official ownership is the off-chain register of shareholders.",
-  "Las páginas de su Physical Gold Token (tokens de oro para sus clientes de Singapur, presentados el 08/12/2026), que leímos el 14/12/2026, respondieron «acceso denegado» a una visita normal el 15/12/2026: hoy no podemos confirmar sus condiciones. El banco sigue inscrito en el directorio de la MAS.": "The pages for its Physical Gold Token (gold tokens for its customers in Singapore, launched on 08/12/2026), which we read on 14/12/2026, returned «access denied» to an ordinary visit on 15/12/2026: today we cannot confirm its terms. The bank is still listed in the MAS directory.",
+  "Su página de bóvedas suma 277,2 millones de dólares depositados el 15/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.": "Its vaults page shows 277.2 million dollars deposited on 15/12/2026 (the largest vault, BlackOpal LiquidStone II, backed by card receivables in Brazil; one marked as full). Since 30/11 BlackOpal is also offered in Binance Wallet, and FalconX Credit will follow.",
+  "Su web daba el 15/12/2026 precio para CUMFU/USD (105,0002 USD) y CAMFF/HKD (103,3114 HKD, de su última operación, el 14/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.": "On 15/12/2026 its website showed prices for CUMFU/USD (USD 105.0002) and CAMFF/HKD (HKD 103.3114, from its last trade on 14/12). Each token is a share in the fund, and official ownership is the off-chain register of shareholders.",
+  "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 15/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.": "FINMA’s list of authorised banks and securities firms (PDF dated 15/12/2026) includes AMINA Bank AG, of Zug, as a bank. The licence belongs to the bank; it is not an endorsement of each fund it distributes.",
+  "Todavía no está abierta: su web anuncia una beta privada «próximamente», con lista de espera, y enseña en pantallas de muestra inmuebles de Nigeria con su mínimo (desde 500.000 nairas) y su avance de financiación. El 15/12/2026 su web, que ahora lleva a shardprime.com, daba un error al cargarse en el navegador; lo anterior es lo que dice la página que sirve.": "It is not open yet: its website announces a private beta «opening soon», with a waitlist, and shows on sample screens properties in Nigeria with their minimum (from 500,000 naira) and funding progress. On 15/12/2026 its website, which now redirects to shardprime.com, showed an error when loading in the browser; the above is what the page it serves says.",
+  "Las páginas de su Physical Gold Token (tokens de oro para sus clientes de Singapur, presentados el 08/12/2026), que leímos el 14/12/2026, bloquearon una visita normal (error 403) el 15/12/2026: hoy no podemos confirmar sus condiciones. El banco sigue inscrito en el directorio de la MAS.": "The pages for its Physical Gold Token (gold tokens for its customers in Singapore, launched on 08/12/2026), which we read on 14/12/2026, blocked an ordinary visit (error 403) on 15/12/2026: today we cannot confirm its terms. The bank is still listed in the MAS directory.",
   "Lo que leímos el 14/12/2026 lo limitaba a clientes de DBS en Singapur, pero sus condiciones no se dejaron leer el 15/12/2026: hoy no podemos confirmar quién puede comprarlo. DBS Bank Ltd. es un banco de Singapur inscrito en la MAS.": "What we read on 14/12/2026 limited it to DBS customers in Singapore, but its terms could not be read on 15/12/2026: today we cannot confirm who can buy it. DBS Bank Ltd. is a Singapore bank listed with the MAS.",
-  "La nota en la que HashKey anunció el 26/10/2026 su primer producto tokenizado «hToken», que se suscribía en USDT en HashKey Exchange y que leímos el 14/12/2026, ya no estaba en su web el 15/12/2026, y el resto de su web pidió una verificación anti-bots: hoy no podemos confirmar el producto. HashKey Exchange sigue en la lista de plataformas con licencia de la SFC de Hong Kong.": "The announcement in which HashKey launched its first tokenised product «hToken» on 26/10/2026, subscribed in USDT on HashKey Exchange, which we read on 14/12/2026, was no longer on its website on 15/12/2026, and the rest of its website asked for an anti-bot check: today we cannot confirm the product. HashKey Exchange is still on the Hong Kong SFC list of licensed platforms.",
+  "La nota en la que HashKey anunció el 26/10/2026 su primer producto tokenizado «hToken», que se suscribía en USDT en HashKey Exchange y que leímos el 14/12/2026, respondió «página no encontrada» el 15/12/2026: hoy no podemos confirmar el producto. HashKey Exchange sigue en la lista de plataformas con licencia de la SFC de Hong Kong.": "The announcement in which HashKey launched its first tokenised product «hToken» on 26/10/2026, subscribed in USDT on HashKey Exchange, which we read on 14/12/2026, returned «page not found» on 15/12/2026: today we cannot confirm the product. HashKey Exchange is still on the Hong Kong SFC list of licensed platforms.",
   "La SFC de Hong Kong da licencia de plataforma de activos virtuales a Hash Blockchain Limited (HashKey Exchange, BPL992) desde el 09/11/2022. No hemos comprobado ningún registro propio de HashKey RWA, que emite los hToken.": "The Hong Kong SFC has licensed Hash Blockchain Limited (HashKey Exchange, BPL992) as a virtual asset trading platform since 09/11/2022. We have not checked any registration of HashKey RWA itself, which issues the hTokens.",
-  "Lo que leímos el 14/12/2026 lo reservaba a inversores profesionales, pero la nota ya no está en su web: hoy no podemos confirmar a quién se dirige. HashKey Exchange, donde se suscribía, tiene licencia de la SFC de Hong Kong.": "What we read on 14/12/2026 reserved it for professional investors, but the announcement is no longer on its website: today we cannot confirm who it is for. HashKey Exchange, where it was subscribed, is licensed by the Hong Kong SFC.",
+  "Lo que leímos el 14/12/2026 lo reservaba a inversores profesionales, pero la dirección de la nota respondió «página no encontrada» el 15/12/2026: hoy no podemos confirmar a quién se dirige. HashKey Exchange, donde se suscribía, tiene licencia de la SFC de Hong Kong.": "What we read on 14/12/2026 reserved it for professional investors, but the announcement’s address returned «page not found» on 15/12/2026: today we cannot confirm who it is for. HashKey Exchange, where it was subscribed, is licensed by the Hong Kong SFC.",
   "Grupo de Hong Kong: sus productos no tienen folleto ni KID europeos y la CNMV no los supervisa; lo que ofrece se rige por la ley de su país.": "Hong Kong group: its products have no European prospectus or KID and the CNMV does not supervise them; what it offers is governed by the law of its own country.",
-  "La CVM la tiene inscrita como plataforma de crowdfunding de inversión, en funcionamiento normal. Su web y su lista de ofertas (tokens.liqi.com.br), que leímos el 14/12/2026, pidieron una verificación anti-bots a una visita normal el 15/12/2026: hoy no podemos decir qué ofrece.": "The CVM lists it as an investment crowdfunding platform, operating normally. Its website and its list of offers (tokens.liqi.com.br), which we read on 14/12/2026, asked for an anti-bot check on an ordinary visit on 15/12/2026: today we cannot say what it offers.",
+  "La CVM inscribe a Liqi Securitizadora S.A. como plataforma de crowdfunding de inversión, en funcionamiento normal. Su web (liqi.com.br), que leímos el 14/12/2026, y su lista de ofertas (tokens.liqi.com.br), que no se deja leer desde el 02/12/2026, pidieron una verificación anti-bots a una visita normal el 15/12/2026: hoy no podemos decir qué ofrece.": "The CVM lists Liqi Securitizadora S.A. as an investment crowdfunding platform, operating normally. Its website (liqi.com.br), which we read on 14/12/2026, and its list of offers (tokens.liqi.com.br), which has not been readable since 02/12/2026, asked for an anti-bot check on an ordinary visit on 15/12/2026: today we cannot say what it offers.",
   "El registro abierto de la CVM (Brasil) inscribe a Liqi Securitizadora S.A. como plataforma electrónica de inversión participativa (crowdfunding) desde el 30/07/2024, en funcionamiento normal. El registro es de la plataforma, no un aval de cada emisión.": "The CVM (Brazil) open register lists Liqi Securitizadora S.A. as an electronic investment crowdfunding platform since 30/07/2024, operating normally. The registration is the platform's, not an endorsement of each issue.",
   "Es una plataforma brasileña inscrita en la CVM; su web, en portugués y en reales, no se dejó leer el 15/12/2026, así que no sabemos si admite inversores que no residan en Brasil.": "It is a Brazilian platform registered with the CVM; its website, in Portuguese and in reais, could not be read on 15/12/2026, so we do not know whether it accepts investors who are not resident in Brazil.",
   "Plataforma brasileña: sus emisiones, en reales, no tienen folleto ni KID europeos y la CNMV no las supervisa.": "Brazilian platform: its issues, in reais, have no European prospectus or KID and the CNMV does not supervise them.",
-  "OpenEden Digital Limited (Bermudas) tiene licencia Class F del supervisor BMA, registro 202403468, efectiva desde el 26 de mayo de 2026, para emitir, vender y reembolsar tokens: así figura en el registro de la BMA, y OpenEden lo explicó en un comunicado del 15/12/2026. La licencia corresponde a esa sociedad, que emite HYBOND (Insight Investment, de BNY, solo gestiona el fondo que lo respalda): no acredita que BNY emita sus tokens o que el producto esté disponible para minoristas en España. La documentación de TBILL identifica a su emisor como fondo profesional BVI; nada de eso convierte a toda OpenEden en entidad regulada para cada servicio.": "OpenEden Digital Limited (Bermuda) holds a BMA Class F licence, registration 202403468, effective 26 May 2026, to issue, sell and redeem tokens: that is how it appears in the BMA register, and OpenEden explained it in an announcement on 15/12/2026. The licence applies to that entity, which issues HYBOND (Insight Investment, part of BNY, only manages the fund backing it); it does not make BNY the token issuer or establish retail availability in Spain. The TBILL documentation identifies its issuer as a BVI professional fund; none of this makes all of OpenEden a regulated entity for every service."
+  "OpenEden Digital Limited (Bermudas) tiene licencia Class F del supervisor BMA, registro 202403468, efectiva desde el 26 de mayo de 2026, para emitir, vender y reembolsar tokens: así figura en el registro de la BMA, y OpenEden lo explicó en un comunicado del 15/12/2026. La licencia corresponde a esa sociedad, que emite HYBOND (Insight Investment, de BNY, solo gestiona el fondo que lo respalda): no acredita que BNY emita sus tokens o que el producto esté disponible para minoristas en España. La documentación de TBILL identifica a su emisor como fondo profesional BVI; nada de eso convierte a toda OpenEden en entidad regulada para cada servicio.": "OpenEden Digital Limited (Bermuda) holds a BMA Class F licence, registration 202403468, effective 26 May 2026, to issue, sell and redeem tokens: that is how it appears in the BMA register, and OpenEden explained it in an announcement on 15/12/2026. The licence applies to that entity, which issues HYBOND (Insight Investment, part of BNY, only manages the fund backing it); it does not show that BNY issues its tokens or that the product is available to retail investors in Spain. The TBILL documentation identifies its issuer as a BVI professional fund; none of this makes all of OpenEden a regulated entity for every service."
  },
  "cifrasDelDia": [
   "bitwise-onchain",
@@ -799,6 +820,10 @@
   "panthertrade",
   "plume",
   "reality"
+ ],
+ "retoques": [
+  "amina-bank",
+  "shard"
  ],
  "porFuentesRetiradas": [
   "dbs",

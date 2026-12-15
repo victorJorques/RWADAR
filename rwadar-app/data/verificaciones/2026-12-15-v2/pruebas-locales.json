@@ -1,10 +1,10 @@
 {
   "tipo": "ensayo_local_pglite",
-  "ejecutadoEl": "2026-12-15T15:19:15.951Z",
+  "ejecutadoEl": "2026-12-15T15:32:09.449Z",
   "etiqueta": "2026-12-15",
   "revisionAnterior": "9609fb24-e0ab-2c9c-a6c8-0e6afbb63b19",
-  "revisionNueva": "6057f0ac-9443-aa3d-6338-76990c453fd4",
-  "sha256AplicarYAprobar": "74dda3346636ac5a797768765403f2f7cd6a4358a718875c2e7a9465bfe03315",
+  "revisionNueva": "8337a406-3457-7a87-18bd-eab2415eade8",
+  "sha256AplicarYAprobar": "4290abced5401e6de7a853315fe66752e8a4081499464d7b10143e8cec012e83",
   "pruebas": [
     "inventario: una transacción serializable; guarda (publicada 9609fb24 con su huella 9609fb24e0ab…, catálogo no retirado, no antes del 15/12 ni después del 16/12 (día de España: la primera ficha que caduca), destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 4 plataformas, con guarda y comprobación); en rwadar_catalogo, 1819 inserts idempotentes de la revisión nueva (167 plataformas, 76 ofertas, 357 fuentes); Cartagena 16, la primera oferta y con la misma sentencia que en la 2026-12-14.2; Hausera, también; las 75 ofertas no releídas, con su sentencia de la 2026-12-14.2; las 0 releídas, con la de hoy; sin borrados, sin DDL y sin current_date",
     "cadena de producción (seed antes de ARTEX + 54 lotes, del 2026-10-22 a la 2026-12-14.2): la publicada es la 9609fb24",
@@ -30,7 +30,7 @@
     {
       "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
       "falla": false,
-      "publicada": "6057f0ac-9443-aa3d-6338-76990c453fd4"
+      "publicada": "8337a406-3457-7a87-18bd-eab2415eade8"
     },
     {
       "caso": "la publicada no es la 2026-12-14.2 (es la 2026-12-02.2, c298f792)",

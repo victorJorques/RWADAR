@@ -2769,7 +2769,7 @@
     {
       "id": "liqi-cvm-crowdfunding",
       "tipo": "regulador",
-      "titulo": "CVM (Brasil) · Datos abiertos · Registro de plataformas de crowdfunding de inversión: Liqi Securitizadora S.A.",
+      "titulo": "CVM (Brasil) · Datos abiertos · Plataformas de Crowdfunding: Informação Cadastral (ZIP con el CSV): Liqi Securitizadora S.A.",
       "url": "https://dados.cvm.gov.br/dados/CROWDFUNDING/CAD/DADOS/cad_crowdfunding.zip",
       "primaria": true,
       "consultadaEl": "2026-12-15"
@@ -3137,7 +3137,7 @@
       },
       "licenciaRegistro": {
         "estado": "confirmada_regulador",
-        "detalle": "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 12/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.",
+        "detalle": "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 15/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.",
         "fuentes": [
           "finma-bancos"
         ]
@@ -4639,7 +4639,7 @@
       "fechaCanonicaConservada": "2026-12-09",
       "estadoOperativo": {
         "estado": "no_verificable",
-        "detalle": "Las páginas de su Physical Gold Token (tokens de oro para sus clientes de Singapur, presentados el 08/12/2026), que leímos el 14/12/2026, respondieron «acceso denegado» a una visita normal el 15/12/2026: hoy no podemos confirmar sus condiciones. El banco sigue inscrito en el directorio de la MAS.",
+        "detalle": "Las páginas de su Physical Gold Token (tokens de oro para sus clientes de Singapur, presentados el 08/12/2026), que leímos el 14/12/2026, bloquearon una visita normal (error 403) el 15/12/2026: hoy no podemos confirmar sus condiciones. El banco sigue inscrito en el directorio de la MAS.",
         "fuentes": [
           "dbs-mas"
         ]
@@ -5394,7 +5394,7 @@
       "fechaCanonicaConservada": "2026-11-27",
       "estadoOperativo": {
         "estado": "no_verificable",
-        "detalle": "La nota en la que HashKey anunció el 26/10/2026 su primer producto tokenizado «hToken», que se suscribía en USDT en HashKey Exchange y que leímos el 14/12/2026, ya no estaba en su web el 15/12/2026, y el resto de su web pidió una verificación anti-bots: hoy no podemos confirmar el producto. HashKey Exchange sigue en la lista de plataformas con licencia de la SFC de Hong Kong.",
+        "detalle": "La nota en la que HashKey anunció el 26/10/2026 su primer producto tokenizado «hToken», que se suscribía en USDT en HashKey Exchange y que leímos el 14/12/2026, respondió «página no encontrada» el 15/12/2026: hoy no podemos confirmar el producto. HashKey Exchange sigue en la lista de plataformas con licencia de la SFC de Hong Kong.",
         "fuentes": [
           "sfc-vatp-licenciadas"
         ]
@@ -5408,7 +5408,7 @@
       },
       "acceso": {
         "estado": "no_verificable",
-        "detalle": "Lo que leímos el 14/12/2026 lo reservaba a inversores profesionales, pero la nota ya no está en su web: hoy no podemos confirmar a quién se dirige. HashKey Exchange, donde se suscribía, tiene licencia de la SFC de Hong Kong.",
+        "detalle": "Lo que leímos el 14/12/2026 lo reservaba a inversores profesionales, pero la dirección de la nota respondió «página no encontrada» el 15/12/2026: hoy no podemos confirmar a quién se dirige. HashKey Exchange, donde se suscribía, tiene licencia de la SFC de Hong Kong.",
         "fuentes": [
           "sfc-vatp-licenciadas"
         ]
@@ -6147,8 +6147,8 @@
       "nombre": "Liqi",
       "fechaCanonicaConservada": "2026-11-26",
       "estadoOperativo": {
-        "estado": "observada",
-        "detalle": "La CVM la tiene inscrita como plataforma de crowdfunding de inversión, en funcionamiento normal. Su web y su lista de ofertas (tokens.liqi.com.br), que leímos el 14/12/2026, pidieron una verificación anti-bots a una visita normal el 15/12/2026: hoy no podemos decir qué ofrece.",
+        "estado": "no_verificable",
+        "detalle": "La CVM inscribe a Liqi Securitizadora S.A. como plataforma de crowdfunding de inversión, en funcionamiento normal. Su web (liqi.com.br), que leímos el 14/12/2026, y su lista de ofertas (tokens.liqi.com.br), que no se deja leer desde el 02/12/2026, pidieron una verificación anti-bots a una visita normal el 15/12/2026: hoy no podemos decir qué ofrece.",
         "fuentes": [
           "liqi-cvm-crowdfunding"
         ]
@@ -7376,7 +7376,7 @@
       "fechaCanonicaConservada": "2026-12-02",
       "estadoOperativo": {
         "estado": "observada",
-        "detalle": "Su web daba el 15/12/2026 precio para CUMFU/USD (105,0002 USD) y CAMFF/HKD (103,3114 HKD). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.",
+        "detalle": "Su web daba el 15/12/2026 precio para CUMFU/USD (105,0002 USD) y CAMFF/HKD (103,3114 HKD, de su última operación, el 14/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.",
         "fuentes": [
           "panthertrade-cumfu",
           "panthertrade-camff"
@@ -7546,7 +7546,7 @@
       "fechaCanonicaConservada": "2026-12-03",
       "estadoOperativo": {
         "estado": "observada",
-        "detalle": "Su página de bóvedas muestra 277,2 millones de dólares depositados el 15/12/2026 (la mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.",
+        "detalle": "Su página de bóvedas suma 277,2 millones de dólares depositados el 15/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.",
         "fuentes": [
           "plume-vaults",
           "plume-binance"
@@ -8374,7 +8374,7 @@
       "fechaCanonicaConservada": "2026-11-26",
       "estadoOperativo": {
         "estado": "observada",
-        "detalle": "Todavía no está abierta: su web anuncia una beta privada «próximamente», con lista de espera, y enseña en pantallas de muestra inmuebles de Nigeria con su mínimo (desde 500.000 nairas) y su avance de financiación.",
+        "detalle": "Todavía no está abierta: su web anuncia una beta privada «próximamente», con lista de espera, y enseña en pantallas de muestra inmuebles de Nigeria con su mínimo (desde 500.000 nairas) y su avance de financiación. El 15/12/2026 su web, que ahora lleva a shardprime.com, daba un error al cargarse en el navegador; lo anterior es lo que dice la página que sirve.",
         "fuentes": [
           "shard-web"
         ]

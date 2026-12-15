@@ -2472,12 +2472,12 @@
       "id": "edinet-dsquare-shinsapporo-registro",
       "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
       "estado": "pdf",
-      "metodo": "PDF público bajado con curl (agente por defecto, sin sesión) y pasado a texto con pdftotext; copia en fuentes/radar-edinet-dsquare-shinsapporo-registro.txt (SHA-256 f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902)",
+      "metodo": "PDF público bajado hoy con curl (agente por defecto, sin sesión), con el mismo SHA-256 que el del 12/12 y el 14/12; texto el que se extrajo con pdftotext de ese mismo PDF, sin nombres de personas; copia en fuentes/radar-edinet-dsquare-shinsapporo-registro.txt (SHA-256 8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55)",
       "capturadoEl": "2026-12-15T15:18:09Z",
       "ok": true,
       "urlLeida": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
       "copia": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
-      "sha256": "f1b54d6db9314e6cc41e8c4b0178cc05dedc0787b4140cb42f75bb7625c21902",
+      "sha256": "8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55",
       "literales": [
         "東海東京証券株式会社 愛知県名古屋市中村区名駅四丁目7番1号 31,010口",
         "2026年12月14日（月）から2026年12月23日（水）",
@@ -2846,12 +2846,12 @@
       "id": "kucoin-anuncio-xstocks",
       "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
       "estado": 200,
-      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-kucoin-anuncio-xstocks.txt (SHA-256 c6a5215098cc871571c46cc62fbf2779e169b9e3632776f347a9d2f1f3998557)",
+      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-kucoin-anuncio-xstocks.txt (SHA-256 bfcf909b18aeb2a7cfb33b1018311bcf9caedda4e96277b7c3ee6fe389fc089c)",
       "capturadoEl": "2026-12-15T15:03:27Z",
       "ok": true,
       "urlLeida": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
       "copia": "fuentes/radar-kucoin-anuncio-xstocks.txt",
-      "sha256": "c6a5215098cc871571c46cc62fbf2779e169b9e3632776f347a9d2f1f3998557",
+      "sha256": "bfcf909b18aeb2a7cfb33b1018311bcf9caedda4e96277b7c3ee6fe389fc089c",
       "literales": [
         "01/12/2026, 03:27:00",
         "GOOGLX/USDT, SPYX/USDT, QQQX/USDT, SNDKX/USDT y MUX/USDT",
@@ -2860,7 +2860,7 @@
         "solo están disponibles para usuarios en jurisdicciones elegibles",
         "volatilidad significativa en los precios"
       ],
-      "manual": "La captura da la hora del anuncio en otro huso horario; leída otra vez con Chromium (hora de España)."
+      "manual": "La captura pinta la hora del anuncio en hora de España (01/12/2026, 04:27:00) y la comprobación guarda la de UTC (03:27:00); leída otra vez con Chromium (en UTC), dice lo mismo."
     },
     {
       "id": "kucoin-condiciones",
@@ -2992,7 +2992,8 @@
       "literales": [
         " - Markets Markets Help Center About Us CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class（Primary and Secondary） 103.3114 0.00000",
         " Tokenized Class（Primary and Secondary） 103.3114 0.00000.00% Trading 12/14 21:48 (HKT) 0",
-        "on) represents one share (or fraction). Official ownership is the off-chain register. White Paper https://www.chinaamc.com.h"
+        "on) represents one share (or fraction). Official ownership is the off-chain register. White Paper https://www.chinaamc.com.h",
+        "ary and Secondary） 103.3114 0.00000.00% Trading 12/14 21:48 (HKT) 0.0000 High 0.0000 Low Chart Profile Ch"
       ],
       "faltan": [],
       "ok": true
@@ -3182,12 +3183,12 @@
       "id": "plume-web",
       "url": "https://plume.org/",
       "estado": 200,
-      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-plume-web.txt (SHA-256 71eca3b36f26ede300406f35bd73e993073be162b70f0b7ff57753b13f4a8734)",
+      "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-plume-web.txt (SHA-256 faf54c431a79478cd32f07db393d3c1b9756e3870b586dc04cf2db7f7a8bc8cd)",
       "capturadoEl": "2026-12-15T15:04:01Z",
       "ok": true,
       "urlLeida": "https://plume.org/",
       "copia": "fuentes/radar-plume-web.txt",
-      "sha256": "71eca3b36f26ede300406f35bd73e993073be162b70f0b7ff57753b13f4a8734",
+      "sha256": "faf54c431a79478cd32f07db393d3c1b9756e3870b586dc04cf2db7f7a8bc8cd",
       "literales": [
         "Open finance for institutional assets",
         "Plume Foundation SEZC",
@@ -3619,7 +3620,7 @@
         "CAR #1321612",
         "AFSL #255475"
       ],
-      "manual": "La captura se quedó con la página a medio pintar; leída otra vez con Chromium, dice lo mismo."
+      "manual": "La página cambia la tarjeta del proyecto destacado: la captura sacó la de Fund 7 (19-23 Rosalind Street, Cammeray, «coming soon»); leída otra vez con Chromium, sale la de Fund 1 con los mismos datos que el texto."
     },
     {
       "id": "axiology-orchestrate",

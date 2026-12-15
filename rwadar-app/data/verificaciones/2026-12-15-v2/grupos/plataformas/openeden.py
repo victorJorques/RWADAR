@@ -59,7 +59,7 @@ LIC = ('OpenEden Digital Limited (Bermudas) tiene licencia Class F del superviso
 LIC_EN = ('OpenEden Digital Limited (Bermuda) holds a BMA Class F licence, registration 202403468, effective 26 May 2026, to issue, sell and redeem tokens: '
           'that is how it appears in the BMA register, and OpenEden explained it in an announcement on 15/12/2026. '
           'The licence applies to that entity, which issues HYBOND (Insight Investment, part of BNY, only manages the fund backing it); '
-          'it does not make BNY the token issuer or establish retail availability in Spain. '
+          'it does not show that BNY issues its tokens or that the product is available to retail investors in Spain. '
           'The TBILL documentation identifies its issuer as a BVI professional fund; none of this makes all of OpenEden a regulated entity for every service.')
 licencia = {'estado': 'confirmada_regulador', 'detalle': LIC, 'fuentes': ['openeden-bma-registro', 'openeden-bma-noticia', 'openeden-hybond', 'openeden-intro']}
 assert antes['licenciaRegistro']['fuentes'] == ['openeden-intro'], 'la fuente de TBILL sigue citada'

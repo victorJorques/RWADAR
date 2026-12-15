@@ -77,8 +77,9 @@
   "horaUtc": "2026-12-15T15:03:27Z",
   "http": 200,
   "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
-  "sha256": "c6a5215098cc871571c46cc62fbf2779e169b9e3632776f347a9d2f1f3998557",
-  "nota": "texto visible con Chromium, sin sesión"
+  "sha256": "bfcf909b18aeb2a7cfb33b1018311bcf9caedda4e96277b7c3ee6fe389fc089c",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "c6a5215098cc871571c46cc62fbf2779e169b9e3632776f347a9d2f1f3998557"
  },
  "radar-luxivana-premium": {
   "url": "https://www.luxivana.com/premium-access",
@@ -149,8 +150,9 @@
   "horaUtc": "2026-12-15T15:04:01Z",
   "http": 200,
   "archivo": "fuentes/radar-plume-web.txt",
-  "sha256": "71eca3b36f26ede300406f35bd73e993073be162b70f0b7ff57753b13f4a8734",
-  "nota": "texto visible con Chromium, sin sesión"
+  "sha256": "faf54c431a79478cd32f07db393d3c1b9756e3870b586dc04cf2db7f7a8bc8cd",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "71eca3b36f26ede300406f35bd73e993073be162b70f0b7ff57753b13f4a8734"
  },
  "radar-reality-web": {
   "url": "https://realityfinance.xyz/",
