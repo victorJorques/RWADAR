@@ -6,6 +6,40 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 15 de diciembre de 2026 (120) · Claude · Catálogo 2026-12-15: HYBOND, 4 plataformas, licencia de OpenEden y 13 noticias
+
+- **Orden:** Víctor, con el documento V3 del 15/12 (corte 14:35 UTC): «Actualiza web y app», «Dale con ultra code».
+- **Publicado (PR #440 entrega, #441 sincronización, noticias y sello):** revisión `8337a406`, 167 plataformas, 76
+  ofertas (47/25/4) y 6 descartadas. Aplicada con «Aplicar catálogo» `2026-12-15`; web en revisión y en producción
+  (rwadar.app) comprobada a 390 y 1366 px; OTA Android (base c93c627, grupo `fa28b24b…`, runtime 1.4.3) en verde.
+  - Oferta nueva `openeden-hybond` (HYBOND, solo para no minoristas de fuera de EE. UU.), con foto, ficha, países,
+    transparencia e inglés.
+  - 4 plataformas con portada: Pythagore (Euroclear y Banque de France), PDAX Bonds, KASE Digital Financial Assets y
+    Monetae. OpenEden pasa a «Registro confirmado» (BMA Class F, n.º 202403468) sin atribuir a BNY el token.
+  - Radar comprobado entero (346 de 346); 12 plataformas con texto nuevo y 2 retoques (AMINA y Shard).
+  - 13 noticias en `hoy`, las 8 del 15/12 primero; 24 en la edición. Inglés: 48 textos del radar y 138 frases de
+    fichas (245 de 245 páginas).
+- **Fuera, con motivo:** la corrección de Liqi (O02): `tokens.liqi.com.br` pide verificación anti-bots desde el 02/12;
+  la ficha sigue vigente hasta el 16/12. No se pudieron leer la página de Euroclear para emisores (403), el registro de
+  la SEC filipina (403), el PDF del Tesoro filipino (Incapsula), el registro de la CNAD (CAPTCHA) ni el PDF de la SEC
+  sobre Arkonis (403). Salen del radar 5 fuentes ilegibles hoy (DBS ×3, nota de HashKey sobre hToken y la web de Liqi).
+- **Noticia N08 (Parlamento británico):** la página del comité da 403 a la lectura; se contrastó con su API pública
+  oficial (`committees-api.parliament.uk`, HTTP 200).
+- **Aprendido:**
+  - `despues-de-aplicar.mjs` exige que la `empresa` de `portadas.json` sea el nombre exacto del catálogo.
+  - gitleaks tomó por clave dos números seguidos en `edicion.json` («n.º 4040 … n.º 10194»): se redactó de otra forma.
+  - Las copias de Commons llevan el nombre del fotógrafo: se quedan fuera del repositorio, como en ciclos anteriores.
+  - Al pasar una plataforma de documental a registro confirmado, revisar sus pruebas en `probar-web.mjs`.
+  - Playwright contra rwadar.app: `waitUntil: 'networkidle'` no llega nunca; usar `load` y esperar.
+  - «Foto diaria» relanzada a las 14:53 UTC: la web sigue con la foto de las 03:06 (50.872 M$; el documento daba
+    50.885 M$, un 0,03 % más).
+- **Avisos:** 3 en la cola, a las 18, 20 y 22 h: Pythagore y sus 8 emisores; stablecoins en libras y NantX; las 4
+  plataformas y HYBOND. Solo noticias fechadas hoy.
+- **Caducan:** Cartagena 16 y 17 tarjetas principales el 16/12 (Liqi entre ellas); otras 6 el 17/12. Retirar Cartagena
+  16 el 17/12 necesita la confirmación de Víctor.
+
+---
+
 ## 14 de diciembre de 2026 (119) · Claude · Catálogo 2026-12-14.2: 17 plataformas y 2 ofertas del documento V8; Mesh sale del radar
 
 - **Orden:** Víctor, con el documento V8: «haz las fichas con las imágenes y todo, haz el trabajo completo»; a las 21:06,
