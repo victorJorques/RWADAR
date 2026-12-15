@@ -6,6 +6,36 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 15 de diciembre de 2026 (122) · Claude · Notificaciones en la app de iPhone (TestFlight) y logo de la web en iPhone
+
+- **Orden:** Víctor, 19:25, tras activarlas en la web: «salta pero sin el logo y además quiero que salten en el tester no
+  desde el navegador». «El tester» es la app de iPhone de TestFlight (1.4.3, runtime `1.4.3(1)`). No se compiló con los
+  flujos del repositorio: el repositorio decía que no había app de iPhone.
+- **App (iPhone desde la 1.4.3):**
+  - `capacidadPushNativa(runtime, plataforma)` mira la versión en iPhone (≥ 1.4.3) y el código en Android (≥ 24, igual
+    que antes). En iPhone el código es el de compilación de Apple (1) y por eso la casilla salía bloqueada.
+  - Textos de iPhone: el identificador «lo reciben Expo y Apple» (Perfil) y «Expo y el servicio de notificaciones de
+    Apple» (Privacidad de la app), con su inglés.
+  - Sin cuenta, en iPhone, el texto de la web (la base solo guarda móviles Android sin cuenta).
+  - La base ya admitía `ios` (`registrar_aviso_push`) y envía por Expo sin filtrar plataforma. No hay cambios en Supabase.
+- **Para que llegue a su iPhone:**
+  1. «OTA Android» acepta `plataforma: ios`, con el commit de su compilación en `base`.
+  2. Expo tiene que tener la clave de notificaciones de Apple (APNs) para `com.rwadar.app`; si no, cada envío falla con
+     `InvalidCredentials` y no se ve desde el repositorio.
+  3. Las dos cosas las dice «Consultar EAS (solo lectura)» (`consultar-eas.yml`, nuevo): compilaciones, runtime, canal,
+     commit y si hay clave. Si no hay clave, la crea Víctor (Apple Developer › Keys, o `eas credentials -p ios`).
+- **Web:** en iPhone, el aviso lleva el icono que la web guardó al añadirla a la pantalla de inicio (iOS no usa el
+  `icon` del aviso). Solo la portada enlazaba el icono de Apple y `/apple-touch-icon.png` daba 404, así que quien la
+  añadía desde otra página se quedaba sin logo. Ahora están `/apple-touch-icon.png` y `-precomposed` (180 px) en la raíz,
+  y la portada los enlaza. Prueba en `probar-web.mjs`. Para ver el cambio hay que publicar la web, borrar la web de la
+  pantalla de inicio y volver a añadirla.
+- **Registro legal:** la fila de APNs (app nativa) dice que está en TestFlight. Antes de abrirla a más probadores o a la
+  App Store, se lee el contrato de Apple.
+- **Ojo:** con la app y la web activas en el mismo iPhone, cada aviso llega dos veces (la base envía a las dos sin quitar
+  duplicados). Cuando la app funcione, Víctor quita las de la web en ese iPhone.
+
+---
+
 ## 15 de diciembre de 2026 (121) · Claude · Al iPhone de Víctor no le llegó el aviso de las 18 h: la campana ya dice si el móvil no las recibe
 
 - **Orden:** Víctor, a las 18:08: «A mí no me ha saltado nada en el móvil revísalo»; «Arréglalo lo más rápido que puedas y

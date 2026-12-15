@@ -236,7 +236,12 @@ llegaron a esa cuenta antes del 12/11/2026.
 
 No hay app de iPhone publicada ni cuenta de Apple Developer (`docs/INTERNO.md`,
 07/11/2026), así que no hay notificaciones de una app nativa por Apple Push
-Notification service. Si algún día se publica la app de iPhone con
+Notification service.
+
+**15/12/2026:** la app de iPhone está en TestFlight, solo para las pruebas de
+Víctor y sin publicar. Desde la 1.4.3 activa las notificaciones de la cuenta
+por Expo y Apple. Antes de abrirla a más probadores o a la App Store, se lee el
+contrato de Apple y se archiva aquí. Si algún día se publica la app de iPhone con
 notificaciones, se lee entonces el contrato de Apple, se archiva aquí y se
 añade al registro de actividades.
 

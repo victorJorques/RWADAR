@@ -116,7 +116,9 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 - **La campana no prueba que llegue al móvil** (15/12). Si a Víctor no le salta, «Avisos a registrados (base)» ›
   `prueba-webpush` dice si su móvil está apuntado; si no, se activa en su iPhone **desde la web añadida a la pantalla de
   inicio** (Safari › Compartir › «Añadir a pantalla de inicio»), Perfil › «Activar notificaciones». En iPhone la app
-  nativa no recibe notificaciones: no se le manda a «su icono» sin decir cuál.
+  nativa no recibía notificaciones hasta la 1.4.3: no se le manda a «su icono» sin decir cuál.
+- **Víctor quiere los avisos en la app de iPhone (TestFlight), no en el navegador** (15/12). Le llegan con «OTA Android»
+  `plataforma: ios` y la clave de Apple en Expo (lo dice «Consultar EAS»). Con la app y la web a la vez, llegan dos veces.
 - **Gancho de verdad:** lo que el lector se pierde es enterarse.
   - Nada que no esté publicado, sin promesas y sin invitar a invertir.
   - Sin dar a entender que se puede comprar lo que no se ha comprobado.

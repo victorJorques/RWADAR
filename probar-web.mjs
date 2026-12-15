@@ -1774,6 +1774,17 @@ prueba('el JavaScript de cliente evita sinks ejecutables de alto riesgo',
 const manifest = JSON.parse(lee('manifest.webmanifest'));
 prueba('la portada declara el manifest y el icono Apple',
   /rel="manifest" href="\/manifest\.webmanifest"/.test(html) && /rel="apple-touch-icon"/.test(html));
+// 15/12/2026: el icono de Apple, de 180 y en la raíz. Safari lo busca ahí cuando la página
+// no lo enlaza, y es el único logo que iOS pone en las notificaciones de la web.
+{
+  const png = nombre => { try { return fs.readFileSync(path.join(sitio, nombre)); } catch { return null; } };
+  // Lado y tipo de color del PNG: 2 es RGB sin transparencia (iOS rellena de negro lo transparente).
+  const lado = b => b && b.length > 26 && b.toString('ascii', 1, 4) === 'PNG' && b[25] === 2 && !b.includes('tRNS')
+    ? [b.readUInt32BE(16), b.readUInt32BE(20)] : null;
+  prueba('el icono de Apple es de 180 px, opaco, está en la raíz y la portada lo enlaza',
+    /<link rel="apple-touch-icon" sizes="180x180" href="\/apple-touch-icon\.png">/.test(html) &&
+    ['apple-touch-icon.png', 'apple-touch-icon-precomposed.png'].every(n => JSON.stringify(lado(png(n))) === '[180,180]'));
+}
 prueba('el manifest es instalable y tiene iconos 192, 512 y maskable',
   manifest.start_url==='/' && manifest.display==='standalone' &&
   manifest.icons.some(i=>i.sizes==='192x192') && manifest.icons.some(i=>i.sizes==='512x512') &&

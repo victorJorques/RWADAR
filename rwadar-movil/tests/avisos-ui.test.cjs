@@ -395,6 +395,15 @@ test('Perfil en un iPhone: sin la frase de Firebase (allí la entrega sería de 
   p.h.desmontar();
 });
 
+test('Perfil en un iPhone con el envío encendido: el identificador lo reciben Expo y Apple, no Google', async () => {
+  const p = perfil({ capacidad: true, plataforma: 'ios', servidor: estadoServidor({ push_activo: true }) });
+  const panel = await p.esperar();
+  assert.equal(boton(panel, 'Notificaciones en este móvil').props.disabled, false, 'en el iPhone ya se puede activar');
+  assert.match(texto(panel), /lo reciben Expo y Apple/);
+  assert.doesNotMatch(texto(panel), /lo reciben Expo y Google/);
+  p.h.desmontar();
+});
+
 test('Perfil con el correo encendido: al activar los avisos, la baja también con el enlace de cada correo', async () => {
   const p = perfil({ capacidad: true, servidor: estadoServidor({ correo_activo: true }) });
   await p.esperar();
@@ -745,7 +754,8 @@ function efectoApp(fragmento) {
 }
 
 test('Privacidad: con el interruptor apagado, las frases de hoy; encendido, las nuevas', () => {
-  const entorno = { USUARIO_LOCAL: true, AVISOS_SIN_CUENTA_ACTIVOS: false, e: {}, C: {}, URL_PRIVACIDAD: 'https://rwadar.pages.dev/privacidad', abrirEnlace() {} };
+  const entorno = { USUARIO_LOCAL: true, AVISOS_SIN_CUENTA_ACTIVOS: false, e: {}, C: {}, URL_PRIVACIDAD: 'https://rwadar.pages.dev/privacidad', abrirEnlace() {},
+    Platform: { OS: 'android' } };
   for (const n of ['Modal', 'SafeAreaProvider', 'SafeAreaView', 'View', 'Text', 'ScrollView', 'Pressable', 'ActivityIndicator']) entorno[n] = n;
   const Privacidad = funcionApp('Privacidad', entorno);
   // Notificaciones sin cuenta (14/11/2026): con su interruptor, la privacidad de la app lo cuenta, con su inglés.
@@ -778,6 +788,17 @@ test('Privacidad: con el interruptor apagado, las frases de hoy; encendido, las 
     estadoNovedades: { correoActivo: true } }));
   assert.match(v142, /Si activas «Notificaciones en este móvil», el sistema te pedirá permiso/);
   assert.match(v142, /Expo y Firebase Cloud Messaging/);
+  // En el iPhone (TestFlight, 15/12/2026) entrega Apple, no Firebase.
+  const PrivacidadIos = funcionApp('Privacidad', { ...entorno, Platform: { OS: 'ios' } });
+  const vIos = texto(PrivacidadIos({ estadoCuenta: { disponible: true }, avisosNovedades: true, pushNovedades: true,
+    estadoNovedades: { correoActivo: true } }));
+  assert.match(vIos, /Expo y el servicio de notificaciones de Apple lo usan/);
+  assert.doesNotMatch(vIos, /Firebase Cloud Messaging/);
+  const vIosSc = texto(funcionApp('Privacidad', { ...entorno, AVISOS_SIN_CUENTA_ACTIVOS: true, Platform: { OS: 'ios' } })({
+    estadoCuenta: { disponible: true }, avisosNovedades: true, pushNovedades: true, estadoNovedades: { correoActivo: true } }));
+  assert.doesNotMatch(vIosSc, /notificaciones sin cuenta, en la primera pantalla/, 'en el iPhone no hay sin cuenta en la app');
+  const parrafoIos = vIos.match(/Si activas «Notificaciones en este móvil»[^]*?siguen desactivadas\./)[0];
+  assert.notEqual(idioma.ingles(parrafoIos), parrafoIos, 'con su inglés');
   assert.match(v142, /a través de Lettermint, sin píxel ni seguimiento de clics/);
   assert.doesNotMatch(v142, /Brevo/, 'Brevo se descartó: mete píxel en el correo transaccional');
   // El «latido» de Firebase de la 1.4.2 (APK-1.4.2-NOTIFICACIONES.md, punto 3): se dice siempre,
@@ -1100,7 +1121,8 @@ test('App: la bandeja tiene su interruptor aparte; encendida sola, la campana en
   // El texto versionado del permiso no cambia.
   assert.equal(avisosCuenta.VERSION_AVISOS, 'novedades-v2-2026-11-06');
   // Privacidad: con la bandeja, una frase de lo que se ve y se guarda; sin ella, nada nuevo.
-  const entorno = { USUARIO_LOCAL: true, AVISOS_SIN_CUENTA_ACTIVOS: false, e: {}, C: {}, URL_PRIVACIDAD: 'https://rwadar.pages.dev/privacidad', abrirEnlace() {} };
+  const entorno = { USUARIO_LOCAL: true, AVISOS_SIN_CUENTA_ACTIVOS: false, e: {}, C: {}, URL_PRIVACIDAD: 'https://rwadar.pages.dev/privacidad', abrirEnlace() {},
+    Platform: { OS: 'android' } };
   for (const n of ['Modal', 'SafeAreaProvider', 'SafeAreaView', 'View', 'Text', 'ScrollView', 'Pressable', 'ActivityIndicator']) entorno[n] = n;
   const Privacidad = funcionApp('Privacidad', entorno);
   const FRASE = /En Inicio ves los avisos de tu cuenta: la bienvenida y los anuncios de RWAdar\. La app los lee de Supabase con tu sesión y qué avisos has leído se guarda solo en este dispositivo\. No se envían por correo ni como notificaciones\./;

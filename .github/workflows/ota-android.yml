@@ -1,7 +1,8 @@
 name: Actualización OTA Android
 
 # Envío MANUAL de una actualización por aire (OTA, EAS Update) a la app
-# Android instalada, canal production. Nunca se lanza sola: solo con
+# Android instalada, canal production. Desde el 15/12/2026 también a la app de
+# iPhone de TestFlight (`plataforma: ios`, con su commit en `base`). Nunca se lanza sola: solo con
 # «Run workflow». Cada envío necesita la autorización expresa de Víctor.
 # Antes pasa las pruebas de la app y el guard de compatibilidad con el
 # binario real (rwadar-movil/scripts/comprobar-ota-compatible.cjs): si el
@@ -18,10 +19,16 @@ on:
         required: true
         type: string
       base:
-        description: 'Commit completo del APK instalado (1.4.3 = c93c627…)'
+        description: 'Commit completo del binario instalado (APK 1.4.3 = c93c627…; en iPhone, el de su compilación de TestFlight, de «Consultar EAS»)'
         required: true
         default: c93c627e3572cc2ca8c7dfc0200ca4b0f439de34
         type: string
+      plataforma:
+        description: 'A qué app va (iPhone desde el 15/12/2026: la de TestFlight)'
+        required: true
+        default: android
+        type: choice
+        options: [android, ios]
 
 permissions:
   contents: read
@@ -74,17 +81,24 @@ jobs:
       - name: Pruebas de la app
         run: npm test
 
-      - name: Compatibilidad con el APK instalado
+      - name: Compatibilidad con el binario instalado
         env:
           BASE: ${{ inputs.base }}
-        run: node scripts/comprobar-ota-compatible.cjs --base "$BASE"
+          PLATAFORMA: ${{ inputs.plataforma }}
+        run: |
+          # La base por defecto es la del APK: para el iPhone hay que dar el commit de su compilación.
+          if [ "$PLATAFORMA" = ios ] && [ "$BASE" = c93c627e3572cc2ca8c7dfc0200ca4b0f439de34 ]; then
+            echo "Para el iPhone, «base» es el commit de su compilación de TestFlight (sale en «Consultar EAS»)."; exit 1
+          fi
+          node scripts/comprobar-ota-compatible.cjs --base "$BASE"
 
-      - name: Enviar la OTA (canal production, Android)
+      - name: Enviar la OTA (canal production, ${{ inputs.plataforma }})
         env:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
           MENSAJE: ${{ inputs.mensaje }}
+          PLATAFORMA: ${{ inputs.plataforma }}
         run: |
-          npx --yes eas-cli@21.8.0 update --channel production --platform android \
+          npx --yes eas-cli@21.8.0 update --channel production --platform "$PLATAFORMA" \
             --environment production --message "$MENSAJE" --non-interactive --json \
             > "$RUNNER_TEMP/update.json"
           node -e "
