@@ -6,7 +6,7 @@
   "revisionNueva": "c8af04ea-0288-6d66-fed5-e0f8be7b40c7",
   "decision": "Entrega 2026-12-16.2, la segunda del 16/12/2026, del paquete V4 verificado ese día. Entran 3 plataformas en el radar: Binance Exchange · bStocks (certificados de BTech sobre acciones, en la plataforma de ADGM), DCP · DCJPY (depósitos tokenizados de bancos japoneses, para empresas) y OpenAssets (infraestructura para que bancos e instituciones emitan activos tokenizados). Entra 1 oferta: el fondo monetario en dólares de Franklin Templeton (Singapur) a través de Tokinvest, para inversores elegibles de Emiratos, abierto desde julio de 2026 y no lanzado ese día. Se releen o corrigen 21 ofertas publicadas con lo que dicen ese día sus fuentes. EX.IO y OSL actualizan sus textos del radar, con 4 fuentes nuevas. De Cartagena 16 cambia solo su aviso de estado, porque la web de Hausera marca la preventa como abierta; no cambian su fecha ni su vigencia. Las 360 fuentes del radar se leyeron esa misma mañana. No entran las condiciones de JX ni las relecturas de Liqi y mTBILL, porque sus webs respondieron con una comprobación de seguridad que no se elude; Liqi, mTBILL y Cartagena 16 caducan al final del 16/12. El resto de lo que no entra, con su motivo, está en altas.json.",
   "archivos": {
-    "altas.json": "d6e2ac49dcd7bd354c538aae1036af277089b052b7f92004702098c424ad508d",
+    "altas.json": "924ca6ac05c1546a4f18e83d6838d2690e74a92e4058b42d7a62582c6baae79d",
     "cambios-radar.json": "30ad2d68c5a59094bd41c30841ad994d54703d9d702954a29fab28181804ff10",
     "radar-contraste-2026-12-16.json": "027b7b84586c2f368a57add928b10aa79ac6ef5d2e56bc4fdc09b37dbed69125",
     "fuentes/lecturas-binance-mercado.json": "629268c476ab94bab4957c757eb21e90e9313f3ae9a22f52e22e383a070e3b93",

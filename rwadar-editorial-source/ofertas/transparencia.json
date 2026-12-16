@@ -2,8 +2,8 @@
   "versionEsquema": 1,
   "nota": "Datos editoriales de RWAdar para la tarjeta y la ficha: puntos fuertes comprobados, textos cortos y dos de las cinco comprobaciones de transparencia (las otras tres se calculan con el catálogo). No es una recomendación de inversión. Se revisa en cada ciclo del catálogo: una oferta cuya verificadaEl no coincida con la del catálogo no enseña nada de esto.",
   "revisadoEl": "2026-12-16",
-  "lote": "2026-12-16",
-  "revisionCatalogo": "c521da8e-8d5c-99f3-7737-79279c9b6b8d",
+  "lote": "2026-12-16.2",
+  "revisionCatalogo": "c8af04ea-0288-6d66-fed5-e0f8be7b40c7",
   "revision": {
     "evaluacion": "workflow «criterios-documentacion» (2 evaluadores y 1 escéptico por oferta con algún sí, 03/11/2026)",
     "decision": "Claude como CEO, con Víctor (03/11/2026)"
@@ -37,7 +37,7 @@
   ],
   "ofertas": {
     "aktionariat": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-09-30",
       "supervisada": {
         "cumple": false,
@@ -46,7 +46,7 @@
           "titulo": "FINMA · Registro de entidades autorizadas (búsqueda «Aktionariat»: 0 resultados)",
           "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -55,7 +55,7 @@
           "titulo": "Aktionariat · Aviso legal (oferta en el EEE limitada a 100.000 € en total, sin folleto)",
           "url": "https://www.aktionariat.com/disclaimer"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "500 CHF",
       "salidaCorta": "Venta a otros accionistas",
@@ -70,7 +70,7 @@
       ]
     },
     "kraken-xstocks": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-03",
       "supervisada": {
         "cumple": true,
@@ -79,7 +79,7 @@
           "titulo": "CNMV · Payward Europe Digital Solutions (CY) Limited, ESI del EEE en libre prestación n.º 4474",
           "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=4474"
         },
-        "consultadaEl": "2026-11-26"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -88,7 +88,7 @@
           "titulo": "Backed Assets (JE) · Condiciones finales n.º 159 (LITEx), apartado «Country(ies) of offer(s)»",
           "url": "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/69c684c9cf6e1070cfdd8851_Backed%20Assets_Final%20Terms%20Nr%20159%20(LITEx)_20260326.pdf"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "1 €",
       "salidaCorta": "Venta a Kraken, 24/5",
@@ -103,7 +103,7 @@
       ]
     },
     "prosegur-digital-gold": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-09-30",
       "supervisada": {
         "cumple": false,
@@ -112,16 +112,16 @@
           "titulo": "CNMV · Relación de proveedores de servicios de criptoactivos (Prosegur: custodia, recepción de órdenes y transferencia)",
           "url": "https://www.cnmv.es/Docportal/Proveedores-Servicios-Criptoactivos/Listado_ProveedoresCriptoactivos.pdf"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
         "motivo": "No tiene KID ni folleto: su contrato dice que no es un producto financiero y solo hay términos y condiciones de la empresa.",
         "fuente": {
-          "titulo": "Prosegur Gold · Términos y condiciones generales (08/07/2026)",
+          "titulo": "Prosegur Gold · Términos y condiciones generales (01/11/2026)",
           "url": "https://app.prosegurdigitalgold.com/#/terms-service"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "1 gramo de oro",
       "salidaCorta": "Recompra por Prosegur",
@@ -143,7 +143,7 @@
       ]
     },
     "robinhood-classic-stock-tokens": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-02",
       "supervisada": {
         "cumple": true,
@@ -152,7 +152,7 @@
           "titulo": "CNMV · Robinhood Europe, UAB, ESI del EEE en libre prestación n.º 5299",
           "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=5299"
         },
-        "consultadaEl": "2026-11-26"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": true,
@@ -161,7 +161,7 @@
           "titulo": "Robinhood Europe · Documento de datos fundamentales en español (derivado sobre acciones/ETP de EE. UU.)",
           "url": "https://cdn.robinhood.com/assets/robinhood/legal/stock_and_etf_tokens_kid_es.pdf"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "1 €",
       "salidaCorta": "Cierre con Robinhood, 24/5",
@@ -765,7 +765,7 @@
       ]
     },
     "tohkn-iber1": {
-      "verificadaEl": "2026-12-02",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-26",
       "supervisada": {
         "cumple": false,
@@ -774,7 +774,7 @@
           "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
           "url": "https://www.tohkn.com/en/issuances"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -783,7 +783,7 @@
           "titulo": "TOHKN · Emisiones de activos digitales",
           "url": "https://www.tohkn.com/en/issuances"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "100 USD",
       "salidaCorta": "Al vencimiento (24 meses)",
@@ -798,7 +798,7 @@
       ]
     },
     "tohkn-mmlti1": {
-      "verificadaEl": "2026-12-02",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-26",
       "supervisada": {
         "cumple": false,
@@ -807,7 +807,7 @@
           "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
           "url": "https://www.tohkn.com/en/issuances"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -816,7 +816,7 @@
           "titulo": "TOHKN · Emisiones de activos digitales",
           "url": "https://www.tohkn.com/en/issuances"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "100 USD",
       "salidaCorta": "Al vencimiento (24 meses)",
@@ -831,7 +831,7 @@
       ]
     },
     "tohkn-rncrrev": {
-      "verificadaEl": "2026-12-02",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-26",
       "supervisada": {
         "cumple": false,
@@ -840,7 +840,7 @@
           "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
           "url": "https://www.tohkn.com/en/issuances"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -849,7 +849,7 @@
           "titulo": "TOHKN · Emisiones de activos digitales",
           "url": "https://www.tohkn.com/en/issuances"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "100 USD",
       "salidaCorta": "Venta de las viviendas",
@@ -939,7 +939,7 @@
       "puntos": []
     },
     "securitize-hinc": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-26",
       "supervisada": {
         "cumple": false,
@@ -948,7 +948,7 @@
           "titulo": "Securitize · HINC",
           "url": "https://securitize.io/hinc"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -957,7 +957,7 @@
           "titulo": "Securitize · HINC",
           "url": "https://securitize.io/hinc"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "100.000 USD",
       "salidaCorta": "Reembolso diario",
@@ -972,7 +972,7 @@
       ]
     },
     "blackrock-hkd-digital-liquidity": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-26",
       "supervisada": {
         "cumple": false,
@@ -981,7 +981,7 @@
           "titulo": "BlackRock Hong Kong · HKD Digital Liquidity Fund",
           "url": "https://www.blackrock.com/hk/en/investment-ideas/hkd-digital-liquidity-fund"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -990,14 +990,14 @@
           "titulo": "BlackRock Hong Kong · HKD Digital Liquidity Fund",
           "url": "https://www.blackrock.com/hk/en/investment-ideas/hkd-digital-liquidity-fund"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
-      "minimoCorto": "Sin mínimo publicado",
+      "minimoCorto": "10 HKD",
       "salidaCorta": "Por el distribuidor",
       "puntos": []
     },
     "amundi-core-stoxx-europe-600-tokenizada": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-26",
       "supervisada": {
         "cumple": false,
@@ -1006,7 +1006,7 @@
           "titulo": "Amundi · «Amundi extends tokenisation to index investing»",
           "url": "https://about.amundi.com/article/amundi-extends-tokenisation-index-investing"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1015,14 +1015,14 @@
           "titulo": "Amundi · «Amundi extends tokenisation to index investing»",
           "url": "https://about.amundi.com/article/amundi-extends-tokenisation-index-investing"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "Sin publicar",
       "salidaCorta": "Sin publicar",
       "puntos": []
     },
     "franklin-onchain-euro-liquidity": {
-      "verificadaEl": "2026-12-02",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-26",
       "supervisada": {
         "cumple": false,
@@ -1031,7 +1031,7 @@
           "titulo": "Franklin Templeton · Comunicado del 23/11/2026",
           "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1040,7 +1040,7 @@
           "titulo": "Franklin Templeton · Comunicado del 23/11/2026",
           "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "Sin publicar",
       "salidaCorta": "Sin publicar",
@@ -1072,7 +1072,7 @@
       "puntos": []
     },
     "hwk-1365-zukunftsanleihe": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-27",
       "supervisada": {
         "cumple": false,
@@ -1081,7 +1081,7 @@
           "titulo": "HWK 1365 · Die HWK 1365 Zukunftsanleihe",
           "url": "https://www.hwk1365.de/anleihe/"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1090,14 +1090,14 @@
           "titulo": "HWK 1365 SE · Wertpapier-Informationsblatt",
           "url": "https://www.hwk1365.de/wp-content/uploads/2026/11/HWK1365SE_Wertpapier-Informationsblatt.pdf"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "1.000 €",
       "salidaCorta": "Al vencimiento (2031)",
       "puntos": []
     },
     "tokinvest-lingote-plata-record": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-27",
       "supervisada": {
         "cumple": false,
@@ -1106,7 +1106,7 @@
           "titulo": "Tokinvest · ficha del producto",
           "url": "https://tokinvest.capital/case-studies/worlds-largest-silver-bar"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1115,7 +1115,7 @@
           "titulo": "Tokinvest · ficha del producto",
           "url": "https://tokinvest.capital/case-studies/worlds-largest-silver-bar"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "1 kg de plata",
       "salidaCorta": "Venta del lingote (10 años)",
@@ -1130,7 +1130,7 @@
       ]
     },
     "tokinvest-great-hampton-street": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-27",
       "supervisada": {
         "cumple": false,
@@ -1139,7 +1139,7 @@
           "titulo": "Tokinvest · ficha del producto",
           "url": "https://tokinvest.capital/case-studies/great-hampton-street-works"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1148,7 +1148,7 @@
           "titulo": "Tokinvest · ficha del producto",
           "url": "https://tokinvest.capital/case-studies/great-hampton-street-works"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "100.000 AED",
       "salidaCorta": "Venta del edificio (10 años)",
@@ -1163,7 +1163,7 @@
       ]
     },
     "hsbc-hkd-money-fund-class-sd": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-27",
       "supervisada": {
         "cumple": false,
@@ -1172,7 +1172,7 @@
           "titulo": "HSBC · anuncio del 19/11/2026",
           "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1181,7 +1181,7 @@
           "titulo": "HSBC · anuncio del 19/11/2026",
           "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "100 HKD",
       "salidaCorta": "Según el folleto del fondo",
@@ -1196,7 +1196,7 @@
       ]
     },
     "exio-ustnt-bonos-tesoro-eeuu": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-27",
       "supervisada": {
         "cumple": false,
@@ -1205,7 +1205,7 @@
           "titulo": "EX.IO · anuncio de USTNT",
           "url": "https://www.ex.io/en/support/announcements/new-offering-us-treasury-note-token-ustnt-is-now-available-on-ex-io"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1214,14 +1214,14 @@
           "titulo": "EX.IO · anuncio de USTNT",
           "url": "https://www.ex.io/en/support/announcements/new-offering-us-treasury-note-token-ustnt-is-now-available-on-ex-io"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "1.000 USD",
       "salidaCorta": "Reembolso tras vender los bonos",
       "puntos": []
     },
     "osl-taikang-kaitai-usd-mmf": {
-      "verificadaEl": "2026-11-27",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-27",
       "supervisada": {
         "cumple": false,
@@ -1230,7 +1230,7 @@
           "titulo": "OSL · Taikang Kaitai USD Money Market Fund",
           "url": "https://www.osl.com/hk-en/bits/article/osl-taikang-kaitai-usd-money-market-fund"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1239,7 +1239,7 @@
           "titulo": "OSL · Taikang Kaitai USD Money Market Fund",
           "url": "https://www.osl.com/hk-en/bits/article/osl-taikang-kaitai-usd-money-market-fund"
         },
-        "consultadaEl": "2026-11-27"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "1 USD",
       "salidaCorta": "Reembolso en la app",
@@ -1254,7 +1254,7 @@
       ]
     },
     "superstate-invesco-iroxx": {
-      "verificadaEl": "2026-12-02",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-28",
       "supervisada": {
         "cumple": false,
@@ -1263,7 +1263,7 @@
           "titulo": "Superstate · IROXX",
           "url": "https://superstate.com/assets/iroxx"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1272,7 +1272,7 @@
           "titulo": "Superstate · IROXX",
           "url": "https://superstate.com/assets/iroxx"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "1.000.000 USD",
       "salidaCorta": "Reembolso el mismo día",
@@ -1287,7 +1287,7 @@
       ]
     },
     "tokinvest-lynxcap-bono": {
-      "verificadaEl": "2026-11-28",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-28",
       "supervisada": {
         "cumple": false,
@@ -1296,7 +1296,7 @@
           "titulo": "Tokinvest · LynxCap",
           "url": "https://tokinvest.capital/case-studies/lynxcap"
         },
-        "consultadaEl": "2026-11-28"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1305,10 +1305,10 @@
           "titulo": "Tokinvest · LynxCap",
           "url": "https://tokinvest.capital/case-studies/lynxcap"
         },
-        "consultadaEl": "2026-11-28"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "10.000 €",
-      "salidaCorta": "Al vencimiento (4 años)",
+      "salidaCorta": "Al vencimiento (2030)",
       "puntos": [
         {
           "texto": "Tokens custodiados por Hex Trust MENA",
@@ -1320,7 +1320,7 @@
       ]
     },
     "schindlersx-silverbits-slvr": {
-      "verificadaEl": "2026-11-28",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-28",
       "supervisada": {
         "cumple": false,
@@ -1329,7 +1329,7 @@
           "titulo": "SchindlersX · SilverBits SLVR",
           "url": "https://schindlersx.io/silverbits"
         },
-        "consultadaEl": "2026-11-28"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1338,7 +1338,7 @@
           "titulo": "SchindlersX · SilverBits SLVR",
           "url": "https://schindlersx.io/silverbits"
         },
-        "consultadaEl": "2026-11-28"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "1 onza de plata",
       "salidaCorta": "Venta o canje por lingote",
@@ -1707,25 +1707,25 @@
       "puntos": []
     },
     "hashkey-grbenji": {
-      "verificadaEl": "2026-12-09",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-12-09",
       "supervisada": {
         "cumple": false,
         "motivo": "Lo distribuye una plataforma con licencias de la SFC de Hong Kong; no está autorizado en la UE ni inscrito en la CNMV.",
         "fuente": {
           "titulo": "HashKey · comunicado con Franklin Templeton (24/08/2026)",
-          "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/"
+          "url": "https://www.prnewswire.com/news-releases/hashkey-exchange-and-franklin-templeton-to-bring-onchain-us-government-liquidity-fund-to-asia-302859057.html"
         },
-        "consultadaEl": "2026-12-09"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
         "motivo": "No hay folleto ni KID europeos.",
         "fuente": {
           "titulo": "HashKey · comunicado con Franklin Templeton (24/08/2026)",
-          "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/"
+          "url": "https://www.prnewswire.com/news-releases/hashkey-exchange-and-franklin-templeton-to-bring-onchain-us-government-liquidity-fund-to-asia-302859057.html"
         },
-        "consultadaEl": "2026-12-09"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "Sin leer",
       "salidaCorta": "Reembolso en HashKey Earn",
@@ -2477,6 +2477,39 @@
           "fuente": {
             "titulo": "OpenEden · ficha de HYBOND · transparencia",
             "url": "https://openeden.com/hybond"
+          }
+        }
+      ]
+    },
+    "tokinvest-franklin-onchain-usd-sgbenji": {
+      "verificadaEl": "2026-12-16",
+      "anadidaEl": "2026-12-16",
+      "supervisada": {
+        "cumple": false,
+        "motivo": "Lo distribuye Tokinvest con su licencia de VARA (Dubái), no un supervisor de la UE; no está inscrita en la CNMV.",
+        "fuente": {
+          "titulo": "Tokinvest · Franklin Templeton",
+          "url": "https://tokinvest.capital/case-studies/franklin-templeton"
+        },
+        "consultadaEl": "2026-12-16"
+      },
+      "documentoEspana": {
+        "cumple": false,
+        "motivo": "La documentación es de Singapur y de Emiratos, en inglés; no hay KID europeo para este canal.",
+        "fuente": {
+          "titulo": "Tokinvest · Franklin Templeton",
+          "url": "https://tokinvest.capital/case-studies/franklin-templeton"
+        },
+        "consultadaEl": "2026-12-16"
+      },
+      "minimoCorto": "100.000 USD",
+      "salidaCorta": "Reembolso cada día hábil",
+      "puntos": [
+        {
+          "texto": "Gestora conocida: Franklin Templeton",
+          "fuente": {
+            "titulo": "Franklin Templeton Singapur · ficha del fondo",
+            "url": "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866"
           }
         }
       ]

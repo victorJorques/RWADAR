@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Franja «Nuestras redes» en Inicio (PR #453): último post de LinkedIn y logos de LinkedIn y X; el catálogo, sin cambios (revisión c521da8e)",
+  "nota": "Segunda entrega del 16/12/2026 (2026-12-16.2) aplicada: 171 plataformas y 77 ofertas; entran Binance Exchange · bStocks, DCP · DCJPY, OpenAssets y el fondo en dólares de Franklin vía Tokinvest; 21 fichas releídas o corregidas; Cartagena 16 solo cambia su aviso de estado; 4 noticias del día; el total en vivo del gráfico lleva su hora; fichas e inglés al completo.",
   "revisionAprobada": {
-    "commit": "e901ce7fc74b61b790e2b437998964387055a1a5",
-    "contenidoSha256": "sha256:6587abc0dc64f9622e6b8c10ad564ac392536b377ed4926aa61131de865f6111",
+    "commit": "47855c3a55048417a4f71e1c264972d26ab31baa",
+    "contenidoSha256": "sha256:f1c5332b4473dfb6d4876a785ae96e2628e6d452f45e5f860e8fc61b1b79f4cd",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

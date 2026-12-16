@@ -74,6 +74,10 @@
       "anadidaEl": "2026-11-28",
       "lote": "2026-11-28-v2"
     },
+    "binance-exchange-bstocks": {
+      "anadidaEl": "2026-12-16",
+      "lote": "2026-12-16.2-v2"
+    },
     "bit2me-stx": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
@@ -189,6 +193,10 @@
     "dbs": {
       "anadidaEl": "2026-12-09",
       "lote": "2026-12-09.3-v2"
+    },
+    "dcp-dcjpy": {
+      "anadidaEl": "2026-12-16",
+      "lote": "2026-12-16.2-v2"
     },
     "digift": {
       "anadidaEl": "2026-11-26",
@@ -441,6 +449,10 @@
     "onre": {
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27-v2"
+    },
+    "openassets": {
+      "anadidaEl": "2026-12-16",
+      "lote": "2026-12-16.2-v2"
     },
     "openeden": {
       "anadidaEl": "2026-09-21",

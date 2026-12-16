@@ -11,13 +11,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(DIR, '../../../..');
 const require = createRequire(import.meta.url);
 const { leerBloquesCatalogo } = require(path.join(ROOT, 'rwadar-fichas.js'));
-const { cargarTransparencia, FUENTE: TRANSPARENCIA } = await import(path.join(ROOT, 'rwadar-editorial-source/ofertas/transparencia.mjs'));
+const { cargarTransparencia, FUENTE: TRANSPARENCIA } = await import(pathToFileURL(path.join(ROOT, 'rwadar-editorial-source/ofertas/transparencia.mjs')).href);
 const leer = p => JSON.parse(fs.readFileSync(p, 'utf8'));
 const ETIQUETA = process.env.RWADAR_ETIQUETA || '2026-12-16.2', FECHA = '2026-12-16';
 const A = leer(path.join(DIR, 'altas.json'));
@@ -88,7 +88,7 @@ if (escribirLista(nuevas) !== antes) {
 // WebP de 720×720 sin metadatos, su entrada en plataformas/fuentes.json, la lista de archivos publicables y el
 // distintivo «imagen ilustrativa» de la web. Sin portada, rwadar-publicar.js no publica (ERROR PORTADAS).
 {
-  const { default: sharp } = await import(require.resolve('sharp', { paths: [ROOT] }));
+  const { default: sharp } = await import(pathToFileURL(require.resolve('sharp', { paths: [ROOT] })).href);
   const crypto = await import('node:crypto');
   const P = leer(path.join(DIR, 'portadas.json')).portadas;
   const slugDe = x => x.maestro.replace(/\.webp$/, '');

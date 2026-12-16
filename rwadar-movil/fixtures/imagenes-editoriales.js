@@ -81,6 +81,7 @@ const FUENTES_POR_FICHA = Object.freeze({
   'oferta-tohkn-iber1.webp': require('../assets/ofertas-editoriales/oferta-tohkn-iber1.webp'),
   'oferta-tohkn-mmlti1.webp': require('../assets/ofertas-editoriales/oferta-tohkn-mmlti1.webp'),
   'oferta-tohkn-rncrrev.webp': require('../assets/ofertas-editoriales/oferta-tohkn-rncrrev.webp'),
+  'oferta-tokinvest-franklin-onchain-usd-sgbenji.webp': require('../assets/ofertas-editoriales/oferta-tokinvest-franklin-onchain-usd-sgbenji.webp'),
   'oferta-tokinvest-great-hampton-street.webp': require('../assets/ofertas-editoriales/oferta-tokinvest-great-hampton-street.webp'),
   'oferta-tokinvest-lingote-plata-record.webp': require('../assets/ofertas-editoriales/oferta-tokinvest-lingote-plata-record.webp'),
   'oferta-tokinvest-lynxcap-bono.webp': require('../assets/ofertas-editoriales/oferta-tokinvest-lynxcap-bono.webp'),
