@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-16 (revisión c521da8e): Mirae Asset RWA Arena, RedStone, 360X, BUIDL en ADI Chain, bono de Mitsui en ALTERNA y 6 noticias del 15 y 16/12",
+  "nota": "Franja «Nuestras redes» en Inicio (PR #453): último post de LinkedIn y logos de LinkedIn y X; el catálogo, sin cambios (revisión c521da8e)",
   "revisionAprobada": {
-    "commit": "8c482c1834a2e3841a5283d106cf52b4c23680f3",
-    "contenidoSha256": "sha256:2f6b03186f7cd8fd2f8c146b9332238d2d1f2a5f4ecb936dbfd391cb9a03b4fb",
+    "commit": "e901ce7fc74b61b790e2b437998964387055a1a5",
+    "contenidoSha256": "sha256:6587abc0dc64f9622e6b8c10ad564ac392536b377ed4926aa61131de865f6111",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
