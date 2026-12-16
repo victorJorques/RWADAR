@@ -1,0 +1,16 @@
+{
+ "nota": "Portada de la plataforma nueva del radar del 16/12/2026: realista, generada con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes; 1024×1024, sin texto), como las del 15/12. El maestro está en rwadar-editorial-source/<maestro>. No es la sede ni un edificio de la plataforma.",
+ "portadas": [
+  {
+   "empresa": "Mirae Asset RWA Arena",
+   "maestro": "mirae-asset-hk-rwa-arena.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Rascacielos de oficinas del distrito financiero de Hong Kong de día, por el espacio de productos tokenizados de un bróker de la ciudad; no es la sede de Mirae Asset.",
+   "paginaReferencia": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
+   "foto": {
+    "semilla": 1931,
+    "prompt": "tall modern glass office towers of the central business district of Hong Kong seen from street level across a wide road with green hills behind, bright midday daylight, blue sky, documentary photo, plain facades, no signs, no logos, no text, no people, no screens"
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "mirae-maps": {
+  "url": "https://maps.miraeasset.hk/en/index.html",
+  "horaUtc": "2026-12-16T08:25:32Z",
+  "http": 200,
+  "archivo": "fuentes/mirae-maps.txt",
+  "sha256": "8222d81764f8707c465599139fddb7db3e188f7bc02c0ed2ee8f254544e9330f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mirae-prn": {
+  "url": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
+  "horaUtc": "2026-12-16T08:25:26Z",
+  "http": 200,
+  "archivo": "fuentes/mirae-prn.txt",
+  "sha256": "55b64d544220b239a07afd727c763d82864ac7f5ff0ad1dd00383062c697129b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mirae-sfc": {
+  "url": "https://www.sfc.hk/-/media/EN/files/LIC/pr/variation_condition_20260430.pdf",
+  "horaUtc": "2026-12-16T08:25:34Z",
+  "http": 200,
+  "archivo": "fuentes/mirae-sfc.txt",
+  "sha256": "ec977adefe6854d9e02d1e4992462608e57f85596074372654b23164ce4e5c3c",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "af39312bf9b0afb29373c9efb42f83b7471b3485e3cf3f8ce9391b82da158658"
+ },
+ "redstone-pq": {
+  "url": "https://www.redstone.finance/blog/securitize-tokenized-funds-get-post-quantum-nav-feeds-from-redstone/",
+  "horaUtc": "2026-12-16T08:25:39Z",
+  "http": 200,
+  "archivo": "fuentes/redstone-pq.txt",
+  "sha256": "8c70716628524b3509eb6f852f49ef32aaf19eb5c5898217facc8c51883ce935",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "42ea96e961dade1adc9f75599d6d1b0ab022feacc2d2f402e3381ddf0957b12e"
+ }
+}

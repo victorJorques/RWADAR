@@ -1,0 +1,137 @@
+{
+ "fecha": "2026-12-16",
+ "nota": "Edición del 16/12/2026 con el paquete verificado del día (N01–N07): 24 noticias; 6 del paquete en «hoy» (1 fechada hoy por su fuente, 4 del 15/12 y 1 del 10/12, la fecha que da el anuncio leído), y 18 de la edición anterior bajan a «importante». Fuera: N02 (SEC/WisdomTree), porque sec.gov respondió 403 a la lectura normal. Lecturas con el lector del proyecto (petición normal, sin eludir bloqueos); las copias no van a Git.",
+ "documento": "RWAdar_2026-12-16_PAQUETE_VERIFICADO_CLAUDE.md, noticias N01–N07",
+ "fuera": [
+  {
+   "id": "N02",
+   "motivo": "sec.gov respondió 403 («Request Rate Threshold Exceeded») a la lectura normal y con curl; no se elude.",
+   "lecturas": [
+    {
+     "clave": "sec-wt",
+     "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+     "http": 403,
+     "horaUtc": "2026-12-16T08:25:44Z"
+    },
+    {
+     "clave": "sec-wt-sol",
+     "url": "https://www.sec.gov/files/investment/no-action/wisdomtree-digital-management-inc-tokenized-exchange-traded-funds-incoming-letter-121526.pdf",
+     "http": 403,
+     "horaUtc": "2026-12-16T08:25:44Z"
+    }
+   ]
+  }
+ ],
+ "noticias": [
+  {
+   "id": "mirae-hong-kong-maps-rwa-arena",
+   "fechaFuente": "2026-12-16",
+   "seccion": "hoy",
+   "imagen": "hong-kong-bahia-dia",
+   "fuente": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
+   "lecturas": [
+    {
+     "clave": "mirae-prn",
+     "url": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
+     "http": 200,
+     "horaUtc": "2026-12-16T08:25:26Z",
+     "sha256Lectura": "55b64d544220b239a07afd727c763d82864ac7f5ff0ad1dd00383062c697129b"
+    },
+    {
+     "clave": "mirae-maps",
+     "url": "https://maps.miraeasset.hk/en/index.html",
+     "http": 200,
+     "horaUtc": "2026-12-16T08:25:32Z",
+     "sha256Lectura": "8222d81764f8707c465599139fddb7db3e188f7bc02c0ed2ee8f254544e9330f"
+    }
+   ]
+  },
+  {
+   "id": "hkex-hkma-margen-nocturno-ehkd",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "hong-kong-oficinas-atardecer",
+   "fuente": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-5/",
+   "lecturas": [
+    {
+     "clave": "hkma-ehkd",
+     "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-5/",
+     "http": 200,
+     "horaUtc": "2026-12-16T08:25:51Z",
+     "sha256Lectura": "a0dc279a7a5d8dff90f1fbaee61cd1202e4500ca140db64d6a7da98318b327de"
+    }
+   ]
+  },
+  {
+   "id": "tzero-circle-usdc-liquidacion-valores",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "oficina-financiera-dia",
+   "fuente": "https://www.tzero.com/news/tzero-and-circle-to-bring-usdc-settlement-to-tokenized-financial-markets",
+   "lecturas": [
+    {
+     "clave": "tzero-circle",
+     "url": "https://www.tzero.com/news/tzero-and-circle-to-bring-usdc-settlement-to-tokenized-financial-markets",
+     "http": 200,
+     "horaUtc": "2026-12-16T08:25:55Z",
+     "sha256Lectura": "79b61d3497f79428ab32cd4b6c6424c00cb0b866adb41b0ee30b8d85c07a66f6"
+    }
+   ]
+  },
+  {
+   "id": "nyse-chainlink-datos-bursatiles",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "real-bolsa-nueva-york-fachada",
+   "fuente": "https://tv.nyse.com/nyse-pre-market-update-2/season%3A2/videos/12-15-2026-chainlink-brings-nyse-s-real-time-data-onchain",
+   "lecturas": [
+    {
+     "clave": "nyse-chainlink",
+     "url": "https://tv.nyse.com/nyse-pre-market-update-2/season%3A2/videos/12-15-2026-chainlink-brings-nyse-s-real-time-data-onchain",
+     "http": 200,
+     "horaUtc": "2026-12-16T08:26:01Z",
+     "sha256Lectura": "a0e3a4deb2281aebb59c42b8074e2cf127fb9595721d5015fd2c6a6e3d7d4429"
+    }
+   ]
+  },
+  {
+   "id": "redstone-securitize-nav-poscuantico-testnet",
+   "fechaFuente": "2026-12-15",
+   "seccion": "hoy",
+   "imagen": "real-servidores-cables",
+   "fuente": "https://www.redstone.finance/blog/securitize-tokenized-funds-get-post-quantum-nav-feeds-from-redstone/",
+   "lecturas": [
+    {
+     "clave": "redstone-pq",
+     "url": "https://www.redstone.finance/blog/securitize-tokenized-funds-get-post-quantum-nav-feeds-from-redstone/",
+     "http": 200,
+     "horaUtc": "2026-12-16T08:25:39Z",
+     "sha256Lectura": "42ea96e961dade1adc9f75599d6d1b0ab022feacc2d2f402e3381ddf0957b12e"
+    }
+   ]
+  },
+  {
+   "id": "blackrock-buidl-red-adi-chain",
+   "fechaFuente": "2026-12-10",
+   "seccion": "hoy",
+   "imagen": "abu-dabi-costa-torres",
+   "fuente": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523",
+   "lecturas": [
+    {
+     "clave": "adi-buidl-zawya",
+     "url": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523",
+     "http": 200,
+     "horaUtc": "2026-12-16T08:24:57Z",
+     "sha256Lectura": "3b1b724e88b50843b9f01a949f2e54b5dee5c71b32c624714ee641a8d8350b82"
+    },
+    {
+     "clave": "buidl",
+     "url": "https://securitize.io/blackrock/buidl",
+     "http": 200,
+     "horaUtc": "2026-12-16T08:23:32Z",
+     "sha256Lectura": "8c63226b5d866a377101529da73f51c9852387e192045a1d3630410c35e97425"
+    }
+   ]
+  }
+ ]
+}

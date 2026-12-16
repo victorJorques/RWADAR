@@ -1,0 +1,760 @@
+{
+ "fecha": "2026-12-16",
+ "etiqueta": "2026-12-16",
+ "nota": "Comprobación del radar entero el 16/12/2026, para re-fechar sus fuentes y sus plataformas al entrar Mirae Asset RWA Arena y cambiar el texto de RedStone. Lo que la captura no pudo confirmar se leyó a mano ese día, como aquí se apunta (copia en fuentes/, hora UTC y SHA-256).",
+ "fuentes": {},
+ "comprobacionesCambiadas": [
+  {
+   "id": "bitfinex-securities-web",
+   "motivo": "Precio del día de USTBL: hoy 1,07405 USDt. El texto del radar no lleva esa cifra y no cambia.",
+   "antes": [
+    "Con licencia en Kazajistán y El Salvador",
+    "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+    "iShares \\$ Treasury Bond 0-1yr UCITS ETF",
+    "1\\.073715 USDt 1 USDt",
+    "1 USD 120,000 USD",
+    "El-Salvador Listing",
+    "AIFC Listing",
+    "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+    "iFinex Inc\\."
+   ],
+   "ahora": [
+    "Con licencia en Kazajistán y El Salvador",
+    "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+    "iShares \\$ Treasury Bond 0-1yr UCITS ETF",
+    "1\\.07405 USDt 1 USDt",
+    "1 USD 120,000 USD",
+    "El-Salvador Listing",
+    "AIFC Listing",
+    "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+    "iFinex Inc\\."
+   ]
+  },
+  {
+   "id": "bitwise-pplus",
+   "motivo": "Depósitos del día en la bóveda PPLUS: hoy 42,630 millones de dólares. Cambia la cifra del texto del radar.",
+   "antes": [
+    "Bitwise Premium",
+    "Hastra PRIME, Huma PST, and sUSDai",
+    "September 22, 2026",
+    "~\\$100M",
+    "This vault is not available to U\\.S\\. persons",
+    "operated by Ember Protocol Inc\\., a company incorporated in Panama",
+    "Up to 5x",
+    "T\\+4 up to 25% of the vault, T\\+7 above 25%",
+    "15%, no hurdle",
+    "0\\.10%",
+    "\\$42\\.615M",
+    "risk of partial or total loss of deposited assets"
+   ],
+   "ahora": [
+    "Bitwise Premium",
+    "Hastra PRIME, Huma PST, and sUSDai",
+    "September 22, 2026",
+    "~\\$100M",
+    "This vault is not available to U\\.S\\. persons",
+    "operated by Ember Protocol Inc\\., a company incorporated in Panama",
+    "Up to 5x",
+    "T\\+4 up to 25% of the vault, T\\+7 above 25%",
+    "15%, no hurdle",
+    "0\\.10%",
+    "\\$42\\.630M",
+    "risk of partial or total loss of deposited assets"
+   ]
+  },
+  {
+   "id": "chinaamc-fondo-usd",
+   "motivo": "Valor liquidativo del día: 105,0105 USD el 16/12/2026. Cambia la cifra del texto del radar.",
+   "antes": [
+    "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+    "only to residents in Hong Kong that are not U\\.S\\. Persons",
+    "HK0001153532",
+    "Minimum Subscription \\(for primary dealing only\\) Nil",
+    "Class F USD USD 15-12-2026 104\\.9996",
+    "Futu Securities International \\(HK\\) Ltd",
+    "Commencement of Dealing 26 Oct 2026",
+    "price divergence from Net Asset Value",
+    "limited liquidity outside normal trading hours"
+   ],
+   "ahora": [
+    "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+    "only to residents in Hong Kong that are not U\\.S\\. Persons",
+    "HK0001153532",
+    "Minimum Subscription \\(for primary dealing only\\) Nil",
+    "Class F USD USD 16-12-2026 105\\.0105",
+    "Futu Securities International \\(HK\\) Ltd",
+    "Commencement of Dealing 26 Oct 2026",
+    "price divergence from Net Asset Value",
+    "limited liquidity outside normal trading hours"
+   ]
+  },
+  {
+   "id": "finma-bancos",
+   "motivo": "La FINMA publica la lista cada día con su fecha: hoy, la del 16.12.2026. Cambia la fecha del PDF en el texto de AMINA Bank.",
+   "antes": [
+    "Authorised banks and securities firms",
+    "AMINA Bank AG\\s+Zug\\s+Bank",
+    "15\\.12\\.2026 / 04:30"
+   ],
+   "ahora": [
+    "Authorised banks and securities firms",
+    "AMINA Bank AG\\s+Zug\\s+Bank",
+    "16\\.12\\.2026 / 04:30"
+   ]
+  },
+  {
+   "id": "nexbridge-emisiones",
+   "motivo": "Cifras del día de USTBL. Cambian las del texto del radar.",
+   "antes": [
+    "CNAD: AD-00004",
+    "Último Precio \\$1\\.0737 Oferta Circulante 30,125,142 Valor Neto del Activo \\$32,344,597",
+    "iShares 0-1yr US Treasury ETF ISIN IE00BGSF1X88",
+    "NexPlace · USTBL/USDT",
+    "Bitfinex · USTBL/USDT",
+    "Coinstore · USTBL/USDT",
+    "XT · USTBL/USDT",
+    "svMSTR MicroStrategy Incorporated ACTIVO",
+    "svTSLA Tesla, Inc\\. ACTIVO",
+    "svNSDQ Invesco QQQ Trust ACTIVO",
+    "USYLD U\\.S\\. Yield Token",
+    "NexBridge Digital Financial Solutions S\\.A\\. de C\\.V\\.",
+    "regida exclusivamente por la ley salvadoreña",
+    "PRÓXIMAMENTE"
+   ],
+   "ahora": [
+    "CNAD: AD-00004",
+    "Último Precio \\$1\\.0739 Oferta Circulante 30,125,142 Valor Neto del Activo \\$32,349,480",
+    "iShares 0-1yr US Treasury ETF ISIN IE00BGSF1X88",
+    "NexPlace · USTBL/USDT",
+    "Bitfinex · USTBL/USDT",
+    "Coinstore · USTBL/USDT",
+    "XT · USTBL/USDT",
+    "svMSTR MicroStrategy Incorporated ACTIVO",
+    "svTSLA Tesla, Inc\\. ACTIVO",
+    "svNSDQ Invesco QQQ Trust ACTIVO",
+    "USYLD U\\.S\\. Yield Token",
+    "NexBridge Digital Financial Solutions S\\.A\\. de C\\.V\\.",
+    "regida exclusivamente por la ley salvadoreña",
+    "PRÓXIMAMENTE"
+   ]
+  },
+  {
+   "id": "plume-vaults",
+   "motivo": "Depósitos del día en sus bóvedas: 278,1 millones de dólares. Cambia la cifra del texto del radar.",
+   "antes": [
+    "They are not offered nor sold in the U\\.S\\., to U\\.S\\. persons",
+    "\\$277\\.2M TVL",
+    "BlackOpal LiquidStone II",
+    "At capacity",
+    "Binance Wallet"
+   ],
+   "ahora": [
+    "They are not offered nor sold in the U\\.S\\., to U\\.S\\. persons",
+    "\\$278\\.1M TVL",
+    "BlackOpal LiquidStone II",
+    "At capacity",
+    "Binance Wallet"
+   ]
+  },
+  {
+   "id": "panthertrade-cumfu",
+   "motivo": "Precio del día de CUMFU/USD: 104,9990. Cambia la cifra del texto del radar.",
+   "antes": [
+    "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+    "105\\.0002",
+    "Ethereum \\(permissioned tokenized shares\\)",
+    "Official ownership is the off-chain register"
+   ],
+   "ahora": [
+    "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+    "104\\.9990",
+    "Ethereum \\(permissioned tokenized shares\\)",
+    "Official ownership is the off-chain register"
+   ]
+  },
+  {
+   "id": "panthertrade-camff",
+   "motivo": "Precio de CAMFF/HKD el 16/12: 103,3186, el de su última operación (15/12, hora de Hong Kong). Cambia la cifra del texto del radar. Fecha de la última operación de CAMFF/HKD: 15/12, hora de Hong Kong.",
+   "antes": [
+    "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+    "103\\.3114",
+    "Official ownership is the off-chain register",
+    "Trading 12/14 21:48 \\(HKT\\)"
+   ],
+   "ahora": [
+    "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+    "103\\.3186",
+    "Official ownership is the off-chain register",
+    "Trading 12/15 19:44 \\(HKT\\)"
+   ]
+  },
+  {
+   "id": "hausera-web",
+   "motivo": "Hoy, 16/12/2026, la web de Hausera marca Cartagena 16 como «PREVENTA ABIERTA» (antes, «PRÓXIMA OPORTUNIDAD»), con inicio de preventa el 16/12/2026 y de oferta pública el 23/12/2026, como dice el texto del radar, que no cambia.",
+   "antes": [
+    "Cartagena 16 PRÓXIMA OPORTUNIDAD",
+    "Preventa: 16/12/2026",
+    "Inicio de oferta pública: 23/12/2026"
+   ],
+   "ahora": [
+    "Cartagena 16 PREVENTA ABIERTA",
+    "Preventa: 16/12/2026",
+    "Inicio de oferta pública: 23/12/2026"
+   ]
+  },
+  {
+   "id": "redstone-mtbill",
+   "motivo": "El artículo de RedStone, puesto al día el 15/12/2026, cuenta ahora que Settle sirve también para mAPOLLO y mHYPER, además de mTBILL; sigue diciendo que Midas añadió Settle como vía de reembolso inmediato de mTBILL y que no admite a personas estadounidenses. Lo que dice el texto del radar sigue respaldado. Fecha del artículo puesto al día.",
+   "antes": [
+    "Midas has added RedStone Settle as an instant redemption option for mTBILL",
+    "No KYC is needed to sell mTBILL on Settle",
+    "Settle is not available to US persons",
+    "DECEMBER 1, 2026",
+    "single onchain transaction"
+   ],
+   "ahora": [
+    "Midas has added RedStone Settle as an instant redemption option for mTBILL",
+    "No KYC is needed to sell Midas Tokenized assets on Settle",
+    "Settle is not available to US persons",
+    "DECEMBER 15, 2026",
+    "single onchain transaction"
+   ]
+  },
+  {
+   "id": "monetae-confianza",
+   "motivo": "El navegador pinta hoy un espacio entre el nombre de la oferta y su símbolo («Inversiones El Cedro $CEDRO1»): mismo contenido.",
+   "antes": [
+    "Monetae\\ opera\\ bajo\\ la\\ regulación\\ de\\ la\\ Comisión\\ Nacional\\ de\\ Activos\\ Digitales\\ \\(CNAD\\)\\ bajo\\ el\\ registro\\ PSAD\\-0018",
+    "FINTECH\\ AMERICAS,\\ S\\.A\\.\\ DE\\ C\\.V\\.\\ \\(conocida\\ como\\ MONETAE\\)\\ es\\ una\\ sociedad\\ constituida\\ y\\ que\\ opera\\ bajo\\ las\\ leyes\\ de\\ la\\ República\\ de\\ El\\ Salvador,\\ autorizada\\ por\\ la\\ Comisión\\ Nacional\\ de\\ Activos\\ Digitales\\ como\\ Proveedor\\ de\\ Servicios\\ de\\ Activos\\ Digitales\\ \\(PSAD\\)",
+    "autorizada\\ por\\ el\\ Banco\\ Central\\ de\\ Reserva\\ y\\ supervisada\\ por\\ la\\ Superintendencia\\ del\\ Sistema\\ Financiero\\ como\\ Proveedor\\ de\\ Servicios\\ de\\ Bitcoin\\ \\(PSB\\)",
+    "Ofertas\\ públicas\\ de\\ Activos\\ Digitales",
+    "Cada\\ inversión\\ en\\ Monetae\\ Invest\\ cuenta\\ con\\ prospecto\\ público",
+    "Inversiones\\ El\\ Cedro\\$CEDRO1",
+    "Blue\\ Whale\\ Token\\ \\$WHALE",
+    "MONETAE\\ no\\ comercializa\\ ni\\ presta\\ servicios\\ a\\ personas\\ ubicadas\\ en\\ Jurisdicciones\\ Prohibidas"
+   ],
+   "ahora": [
+    "Monetae\\ opera\\ bajo\\ la\\ regulación\\ de\\ la\\ Comisión\\ Nacional\\ de\\ Activos\\ Digitales\\ \\(CNAD\\)\\ bajo\\ el\\ registro\\ PSAD\\-0018",
+    "FINTECH\\ AMERICAS,\\ S\\.A\\.\\ DE\\ C\\.V\\.\\ \\(conocida\\ como\\ MONETAE\\)\\ es\\ una\\ sociedad\\ constituida\\ y\\ que\\ opera\\ bajo\\ las\\ leyes\\ de\\ la\\ República\\ de\\ El\\ Salvador,\\ autorizada\\ por\\ la\\ Comisión\\ Nacional\\ de\\ Activos\\ Digitales\\ como\\ Proveedor\\ de\\ Servicios\\ de\\ Activos\\ Digitales\\ \\(PSAD\\)",
+    "autorizada\\ por\\ el\\ Banco\\ Central\\ de\\ Reserva\\ y\\ supervisada\\ por\\ la\\ Superintendencia\\ del\\ Sistema\\ Financiero\\ como\\ Proveedor\\ de\\ Servicios\\ de\\ Bitcoin\\ \\(PSB\\)",
+    "Ofertas\\ públicas\\ de\\ Activos\\ Digitales",
+    "Cada\\ inversión\\ en\\ Monetae\\ Invest\\ cuenta\\ con\\ prospecto\\ público",
+    "Inversiones\\ El\\ Cedro\\ ?\\$CEDRO1",
+    "Blue\\ Whale\\ Token\\ \\$WHALE",
+    "MONETAE\\ no\\ comercializa\\ ni\\ presta\\ servicios\\ a\\ personas\\ ubicadas\\ en\\ Jurisdicciones\\ Prohibidas"
+   ]
+  }
+ ],
+ "verificacionesManuales": {
+  "paxg-occ": {
+   "motivo": "La captura no recibió el PDF de la OCC (la respuesta no era un PDF); leído con el lector estándar, el PDF se lee entero.",
+   "metodo": "PDF público leído con el lector estándar (acceso/leer.mjs) y pasado a texto con pdftotext; copia en fuentes/radar-paxg-occ.txt (SHA-256 fc5259b6f9cb019f7250bdf4767c23bcf6b80564ff892c5320a0869222c5ac76)",
+   "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:40:58Z",
+    "archivo": "fuentes/radar-paxg-occ.txt",
+    "sha256": "fc5259b6f9cb019f7250bdf4767c23bcf6b80564ff892c5320a0869222c5ac76"
+   },
+   "literales": [
+    "Trust Banks Active As of",
+    "Paxos Trust Company, National Association"
+   ]
+  },
+  "kucoin-anuncio-xstocks": {
+   "motivo": "La captura pinta la hora del anuncio en hora de España (01/12/2026, 04:27:00) y la comprobación guarda la de UTC (03:27:00); leída otra vez con Chromium (en UTC), dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-kucoin-anuncio-xstocks.txt (SHA-256 ddef7f61d67ea65a90ed73eda304b06fa8be7eb2e683f86ccefcad6502286a9d)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:39:46Z",
+    "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+    "sha256": "ddef7f61d67ea65a90ed73eda304b06fa8be7eb2e683f86ccefcad6502286a9d"
+   },
+   "literales": [
+    "01/12/2026, 03:27:00",
+    "GOOGLX/USDT, SPYX/USDT, QQQX/USDT, SNDKX/USDT y MUX/USDT",
+    "Red admitida: SOL-SPL",
+    "respaldado 1:1 por el activo subyacente",
+    "solo están disponibles para usuarios en jurisdicciones elegibles",
+    "volatilidad significativa en los precios"
+   ]
+  },
+  "colb-web": {
+   "motivo": "La portada sale hoy tapada por el aviso legal y de cookies (la captura y Chromium solo ven ese aviso); leída con Chromium y el texto completo de la página, sin aceptar nada, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-colb-web.txt (SHA-256 a4a78a347bf2e4e8118c5e65a616ddcdc60fb988ffd097c7559b3377f69e9e40)",
+   "url": "https://www.colb.finance/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:42:16Z",
+    "archivo": "fuentes/radar-colb-web.txt",
+    "sha256": "a4a78a347bf2e4e8118c5e65a616ddcdc60fb988ffd097c7559b3377f69e9e40"
+   },
+   "literales": [
+    "registered financial intermediary under Swiss law",
+    "member of ARIF",
+    "Pre-IPO opportunities"
+   ]
+  },
+  "blocksquare-web": {
+   "motivo": "La captura se quedó con la página a medio pintar (casi sin texto); leída otra vez con Chromium, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-blocksquare-web.txt (SHA-256 4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1)",
+   "url": "https://blocksquare.io/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:40:01Z",
+    "archivo": "fuentes/radar-blocksquare-web.txt",
+    "sha256": "4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1"
+   },
+   "literales": [
+    "Tokenization infrastructure for real estate",
+    "Send Inquiry"
+   ]
+  },
+  "blocksquare-terms": {
+   "motivo": "La captura se quedó con la página a medio pintar (casi sin texto); leída otra vez con Chromium, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-blocksquare-terms.txt (SHA-256 4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1)",
+   "url": "https://blocksquare.io/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:42:34Z",
+    "archivo": "fuentes/radar-blocksquare-terms.txt",
+    "sha256": "4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1"
+   },
+   "literales": [
+    "Regulation Available soon",
+    "Ljubljana"
+   ]
+  },
+  "shard-web": {
+   "motivo": "shard.africa redirige a shardprime.com (Shard Prime Ltd), cuya página falla al pintarse en el navegador («Something went wrong»); el HTML que sirve, leído con curl, dice lo mismo que antes.",
+   "metodo": "HTML de la página leído con curl (agente por defecto, sin sesión; acceso/leer-curl.py del ciclo); copia en fuentes/radar-shard-web.txt (SHA-256 2b103462699a1d56ae056814a65a5757ab3cd406869248051fc05ea8110c6e34)",
+   "url": "https://shard.africa/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:42:34Z",
+    "archivo": "fuentes/radar-shard-web.txt",
+    "sha256": "2b103462699a1d56ae056814a65a5757ab3cd406869248051fc05ea8110c6e34"
+   },
+   "literales": [
+    "Private beta opening soon",
+    "Join waitlist",
+    "Shard Prime Ltd",
+    "We work with relevant authorities and independent partners to verify assets",
+    "any country-specific restrictions will depend on the investment and applicable regulations",
+    "Min. invest ₦500K"
+   ]
+  },
+  "goidr-preguntas": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-goidr-preguntas.txt (SHA-256 730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d)",
+   "url": "https://goidr.co.id/faq",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:40:57Z",
+    "archivo": "fuentes/radar-goidr-preguntas.txt",
+    "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d"
+   },
+   "literales": [
+    "hasil kolaborasi antara Blocktogo dengan lembaga penyimpan emas",
+    "1 GOIDR merepresentasikan 1 gram emas",
+    "merk Galeri24 yang disimpan di Pegadaian",
+    "Anda dapat membeli GOIDR di Gudang Kripto dan Indodax",
+    "jaringan Polygon dengan standar ERC-20"
+   ]
+  },
+  "bondea-duk": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bondea-duk.txt (SHA-256 708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d)",
+   "url": "https://bondea.lt/lt/duk",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:40:41Z",
+    "archivo": "fuentes/radar-bondea-duk.txt",
+    "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d"
+   },
+   "literales": [
+    "Lietuvos banko licencijuota ir prižiūrima",
+    "Axiology DLT",
+    "Minimali investavimo suma „Bondea“ platformoje yra 500 arba 1000 EUR"
+   ]
+  },
+  "tribe-web": {
+   "motivo": "La respuesta del mínimo está plegada; leída con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-tribe-web.txt (SHA-256 b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1)",
+   "url": "https://tribeinvest.co/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:40:46Z",
+    "archivo": "fuentes/radar-tribe-web.txt",
+    "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1"
+   },
+   "literales": [
+    "licensed by VARA, through which investors hold tokenised real estate in Dubai, the UAE and beyond",
+    "List your tokens on our secondary marketplace",
+    "A sale depends on there being a buyer",
+    "Net rental income is paid to your wallet every month",
+    "on the XRP Ledger",
+    "Segregated with Zand Bank",
+    "can be from as little as AED 2,000",
+    "Get Verified"
+   ]
+  },
+  "plume-web": {
+   "motivo": "El pie de la página (sociedad y avisos) no sale en el texto visible; leído con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-plume-web.txt (SHA-256 81570e5b3245482a9eaaee05ac0904964e40f0919a8cffad3080bbe399899484)",
+   "url": "https://plume.org/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:40:51Z",
+    "archivo": "fuentes/radar-plume-web.txt",
+    "sha256": "81570e5b3245482a9eaaee05ac0904964e40f0919a8cffad3080bbe399899484"
+   },
+   "literales": [
+    "Open finance for institutional assets",
+    "Plume Foundation SEZC",
+    "Kimber Labs, the development company behind Plume"
+   ]
+  },
+  "pdax-bonds": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas y el navegador pinta junto «Treasury» y «Supported»; leída con Chromium y el texto completo, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-pdax-bonds.txt (SHA-256 182818aba76552faa4e50f03c7ff455b2497da77022e9cc5b36c1783b9761784)",
+   "url": "https://pdax.ph/bonds/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:42:29Z",
+    "archivo": "fuentes/radar-pdax-bonds.txt",
+    "sha256": "182818aba76552faa4e50f03c7ff455b2497da77022e9cc5b36c1783b9761784"
+   },
+   "literales": [
+    "Issued by the Bureau of TreasurySupported by PDAX Securities (formerly bonds.ph Inc.)",
+    "Treasury Bonds (RTBs)",
+    "Treasury Bills (T-bills)",
+    "with 3-month maturities",
+    "This will be facilitated by a licensed broker-dealer",
+    "Yes, you can buy RTBs on the secondary market through PDAX through your registered broker-dealer",
+    "To buy or sell RTBs on the secondary market",
+    "tokenized bonds, and other digital assets",
+    "Supervised by the Bangko Sentral ng Pilipinas (BSP), PDAX offers"
+   ]
+  },
+  "hausera-web": {
+   "motivo": "La web marca hoy Cartagena 16 como «PREVENTA ABIERTA»; leída con Chromium: mismas fechas de preventa y de oferta pública que dice el texto del radar.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-hausera-web.txt (SHA-256 7142e07a01dafbb9f2d4741fa2713382632513d315bbadefd6ab686c6c0ceb4d)",
+   "url": "https://hausera.io/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:39:56Z",
+    "archivo": "fuentes/radar-hausera-web.txt",
+    "sha256": "7142e07a01dafbb9f2d4741fa2713382632513d315bbadefd6ab686c6c0ceb4d"
+   },
+   "literales": [
+    "Cartagena 16 PREVENTA ABIERTA",
+    "preventa: 16/12/2026",
+    "Inicio de oferta pública: 23/12/2026"
+   ]
+  },
+  "redstone-mtbill": {
+   "motivo": "El artículo se puso al día el 15/12/2026 (Settle sirve también para mAPOLLO y mHYPER); leído con Chromium, sigue respaldando lo que dice el texto del radar.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-redstone-mtbill.txt (SHA-256 a0c8c7a6e7afa9ecf97a9050e86987f7282c9990e4e49aa1c9c3215047172d1f)",
+   "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:40:10Z",
+    "archivo": "fuentes/radar-redstone-mtbill.txt",
+    "sha256": "a0c8c7a6e7afa9ecf97a9050e86987f7282c9990e4e49aa1c9c3215047172d1f"
+   },
+   "literales": [
+    "Midas has added RedStone Settle as an instant redemption option for mTBILL",
+    "No KYC is needed to sell Midas Tokenized assets on Settle",
+    "Settle is not available to US persons",
+    "DECEMBER 15, 2026",
+    "single onchain transaction"
+   ]
+  },
+  "monetae-confianza": {
+   "motivo": "El navegador pinta un espacio entre el nombre de la oferta y su símbolo; leída con Chromium, mismo contenido.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-monetae-confianza.txt (SHA-256 abd7524f6a99b302b6be4bbb67605a5dd091d6e686dbaae6fc7a93f8d3733b75)",
+   "url": "https://monetae.io/es/centro-de-confianza",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:40:31Z",
+    "archivo": "fuentes/radar-monetae-confianza.txt",
+    "sha256": "abd7524f6a99b302b6be4bbb67605a5dd091d6e686dbaae6fc7a93f8d3733b75"
+   },
+   "literales": [
+    "Monetae opera bajo la regulación de la Comisión Nacional de Activos Digitales (CNAD) bajo el registro PSAD-0018",
+    "FINTECH AMERICAS, S.A. DE C.V. (conocida como MONETAE) es una sociedad constituida y que opera bajo las leyes de la República de El Salvador, autorizada por la Comisión Nacional de Activos Digitales como Proveedor de Servicios de Activos Digitales (PSAD)",
+    "autorizada por el Banco Central de Reserva y supervisada por la Superintendencia del Sistema Financiero como Proveedor de Servicios de Bitcoin (PSB)",
+    "Ofertas públicas de Activos Digitales",
+    "Cada inversión en Monetae Invest cuenta con prospecto público",
+    "Inversiones El Cedro $CEDRO1",
+    "Blue Whale Token $WHALE",
+    "MONETAE no comercializa ni presta servicios a personas ubicadas en Jurisdicciones Prohibidas"
+   ]
+  },
+  "nbk-notas": {
+   "motivo": "El servidor del Banco Nacional de Kazajistán respondió 500 a Chromium sin interfaz; el HTML leído con curl dice lo mismo.",
+   "metodo": "HTML de la página leído con curl (agente por defecto, sin sesión; acceso/leer-curl.py del ciclo); copia en fuentes/radar-nbk-notas.txt (SHA-256 50a64ea5b2be35039569be01e1a49e424281711945c0fdfe7cdf9f2e4091674b)",
+   "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:41:33Z",
+    "archivo": "fuentes/radar-nbk-notas.txt",
+    "sha256": "50a64ea5b2be35039569be01e1a49e424281711945c0fdfe7cdf9f2e4091674b"
+   },
+   "literales": [
+    "Торги состоялись 9 ноября 2026 года в формате аукциона",
+    "из которых 10 млрд теңге приходится на токенизированные ноты",
+    "Срок обращения нот – 91 день",
+    "Права держателей токенизированных нот учитываются на платформе KASE с отражением в системе реестров Центрального депозитария ценных бумаг",
+    "с 1 мая 2026 года в Казахстане действует законодательная база для выпуска и обращения ЦФА",
+    "KASE первой прошла учетную регистрацию в Национальном Банке в качестве оператора платформы ЦФА и оператора торговой платформы цифровых активов"
+   ]
+  },
+  "openeden-bma-registro": {
+   "motivo": "El registro de la BMA responde 403 a Chromium sin interfaz; leído con curl (agente por defecto), solo la fila de OpenEden Digital Limited.",
+   "metodo": "HTML del registro leído con curl (agente por defecto, sin sesión; acceso/leer-curl.py del ciclo), solo la fila de OpenEden Digital Limited; copia en fuentes/radar-openeden-bma-registro.txt (SHA-256 12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0)",
+   "url": "https://www.bma.bm/regulated-entities",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:41:36Z",
+    "archivo": "fuentes/radar-openeden-bma-registro.txt",
+    "sha256": "12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0"
+   },
+   "literales": [
+    "OpenEden Digital Limited Digital Assets Business",
+    "License/Registration Type: Class F",
+    "Registration Number: 202403468",
+    "License Effective Date: 26 May 2026",
+    "Issuing, selling or redeeming virtual coins, tokens or any other form of digital asset"
+   ]
+  },
+  "hausera-c16-emision": {
+   "motivo": "Mismo documento de emisión de Cartagena 16; la extracción del texto da «no» donde el documento dice «nº».",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-hausera-c16-emision.txt (SHA-256 185a178735faff307fac4f3c33d3b1e3dd63cc2bb73ab3935ae7bfd5ebfc1f84)",
+   "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:39:51Z",
+    "archivo": "fuentes/radar-hausera-c16-emision.txt",
+    "sha256": "185a178735faff307fac4f3c33d3b1e3dd63cc2bb73ab3935ae7bfd5ebfc1f84"
+   },
+   "literales": [
+    "Entidad Responsable Inscripción y Registro (ERIR) Ursus-3 Capital AV, S.A (no Registro 251)",
+    "no es considerado un folleto informativo"
+   ],
+   "sinPatrones": "El patrón «Ursus-3 Capital AV, S\\.A \\(nº Registro 251\\)» no casa solo porque el visor extrae «nº» como «no»; el literal de la copia es «Ursus-3 Capital AV, S.A (no Registro 251)»."
+  },
+  "edinet-dsquare-shinsapporo-registro": {
+   "motivo": "La captura no extrae el texto japonés del PDF. El PDF se bajó hoy con curl y es byte a byte el del 12/12, el 14/12 y el 15/12 (mismo SHA-256); la copia es el texto de ese mismo PDF, sin nombres de personas.",
+   "metodo": "PDF público bajado hoy con curl (agente por defecto, sin sesión), con el mismo SHA-256 que el del 12/12, el 14/12 y el 15/12; texto el que se extrajo con pdftotext de ese mismo PDF, sin nombres de personas; copia en fuentes/radar-edinet-dsquare-shinsapporo-registro.txt (SHA-256 8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55)",
+   "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:39:05Z",
+    "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+    "sha256": "8839f63a0b86a3b50f698ddcb2e6cdff09ebb3ee013d3119c0155314f8870d55"
+   },
+   "literales": [
+    "東海東京証券株式会社 愛知県名古屋市中村区名駅四丁目7番1号 31,010口",
+    "2026年12月14日（月）から2026年12月23日（水）",
+    "本邦以外の地域での発行 該当事項はありません",
+    "ibet for Fin"
+   ]
+  },
+  "spiko-regafi-pasaporte-es": {
+   "motivo": "La página de REGAFI pinta sus datos con JavaScript; se lee la API pública de pasaportes salientes del mismo registro.",
+   "metodo": "API pública de REGAFI (prd-banque-passeports-sortants), leída con curl (agente por defecto); copia en fuentes/radar-spiko-regafi-pasaporte-es.txt (SHA-256 fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6)",
+   "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:39:06Z",
+    "archivo": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+    "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6"
+   },
+   "literales": [
+    "ESPAGNE",
+    "Libre prestation de services"
+   ]
+  },
+  "liqi-cvm-crowdfunding": {
+   "motivo": "La captura no abre el ZIP de datos abiertos de la CVM; se bajó hoy con curl y la copia guarda la cabecera y la fila de Liqi.",
+   "metodo": "ZIP de datos abiertos de la CVM bajado con curl (agente por defecto, sin sesión); la copia es la cabecera y la fila de Liqi, sin el correo ni el teléfono de contacto; copia en fuentes/liqi-cvm-crowdfunding.txt (SHA-256 fb9ba2277729f85cdc3e480bcb108b2513752e2506ee619be44c469cc5562505)",
+   "url": "https://dados.cvm.gov.br/dados/CROWDFUNDING/CAD/DADOS/cad_crowdfunding.zip",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:39:07Z",
+    "archivo": "fuentes/liqi-cvm-crowdfunding.txt",
+    "sha256": "fb9ba2277729f85cdc3e480bcb108b2513752e2506ee619be44c469cc5562505"
+   },
+   "literales": [
+    "54.414.102/0001-82",
+    "LIQI SECURITIZADORA S.A.;LIQI SECURITIZADORA S.A;2024-07-30;Em Funcionamento Normal;2024-07-30"
+   ]
+  }
+ },
+ "sustituciones": {},
+ "fuentesNuevas": [
+  {
+   "plataforma": "redstone",
+   "fuente": {
+    "id": "redstone-poscuantico",
+    "tipo": "empresa",
+    "titulo": "RedStone · Datos de valor liquidativo con firma poscuántica para los fondos de Securitize (15/12/2026)",
+    "url": "https://www.redstone.finance/blog/securitize-tokenized-funds-get-post-quantum-nav-feeds-from-redstone/"
+   },
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:25:39Z",
+    "archivo": "fuentes/redstone-pq.txt",
+    "sha256": "8c70716628524b3509eb6f852f49ef32aaf19eb5c5898217facc8c51883ce935"
+   },
+   "comprobaciones": [
+    "Securitize\\ Tokenized\\ Funds\\ Get\\ Post\\-Quantum\\ NAV\\ Feeds\\ From\\ RedStone",
+    "DECEMBER\\ 15,\\ 2026",
+    "They\\ are\\ live\\ on\\ the\\ Ethereum\\ testnet,\\ with\\ a\\ roadmap\\ for\\ mainnet\\ launch\\.",
+    "The\\ feeds\\ run\\ on\\ the\\ Ethereum\\ Sepolia\\ testnet\\ and\\ are\\ verified\\ onchain,\\ with\\ a\\ mainnet\\ launch\\ planned\\ once\\ Ethereum\\ adds\\ native\\ ML\\-DSA\\ verification\\.",
+    "while\\ Ethereum\\ transactions\\ and\\ the\\ fund\\ tokens\\ themselves\\ still\\ rely\\ on\\ classical\\ cryptography"
+   ]
+  }
+ ],
+ "retiradas": {
+  "360x-web": {
+   "motivo": "La web de 360X (360x.com), leída el 15/12/2026, responde hoy 403 con el bloqueo de Cloudflare («Sorry, you have been blocked») a la captura, a Chromium sin sesión (dos veces, con un minuto de espera) y a curl; no se elude. La fuente sale del radar y el texto de 360X se queda con lo que respalda la lista de la ESMA de infraestructuras DLT autorizadas.",
+   "lectura": {
+    "http": 403,
+    "horaUtc": "2026-12-16T08:41:33Z",
+    "archivo": "fuentes/radar-360x-web.txt",
+    "sha256": "a50c880f967f780a269169a2f224c7080c778b99cb4dd5aa899edc9e78cfad2a"
+   }
+  }
+ },
+ "plataformas": {
+  "bitwise-onchain": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 42,6 millones de dólares el 16/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.",
+    "fuentes": [
+     "bitwise-pplus"
+    ]
+   }
+  },
+  "chinaamc-hk": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (105,0105 USD el 16/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.",
+    "fuentes": [
+     "chinaamc-fondo-usd",
+     "chinaamc-web"
+    ]
+   }
+  },
+  "nexbridge": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web da hoy cinco tokens como activos: USTBL (30.125.142 en circulación, valor liquidativo total de 32.349.480 USD y último precio de 1,0739 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».",
+    "fuentes": [
+     "nexbridge-emisiones"
+    ]
+   }
+  },
+  "plume": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su página de bóvedas suma 278,1 millones de dólares depositados el 16/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.",
+    "fuentes": [
+     "plume-vaults",
+     "plume-binance"
+    ]
+   }
+  },
+  "panthertrade": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web daba el 16/12/2026 precio para CUMFU/USD (104,9990 USD) y CAMFF/HKD (103,3186 HKD, de su última operación, el 15/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.",
+    "fuentes": [
+     "panthertrade-cumfu",
+     "panthertrade-camff"
+    ]
+   }
+  },
+  "amina-bank": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 16/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.",
+    "fuentes": [
+     "finma-bancos"
+    ]
+   }
+  },
+  "redstone": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web dice dar datos en cadena para más de 1.300 activos en más de 110 redes; Midas añadió su servicio Settle como vía de reembolso inmediato de mTBILL. El 15/12/2026, RedStone y Securitize probaron datos de valor liquidativo firmados con criptografía poscuántica en una red de pruebas de Ethereum: no es un despliegue en la red principal ni protege por sí solo todos los componentes de esos fondos.",
+    "fuentes": [
+     "redstone-web",
+     "redstone-mtbill",
+     "redstone-poscuantico"
+    ]
+   }
+  },
+  "360x": {
+   "estadoOperativo": {
+    "estado": "no_verificable",
+    "detalle": "Su web, que leímos el 15/12/2026, bloqueó una visita normal (error 403) el 16/12/2026: hoy no podemos confirmar qué mercados tiene abiertos. La lista de la ESMA de infraestructuras DLT autorizadas sigue incluyendo a 360X AG como operadora del 360X DLT MTF.",
+    "fuentes": [
+     "360x-esma"
+    ]
+   },
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "La lista de la ESMA de infraestructuras DLT autorizadas incluye a 360X AG como operadora del 360X DLT MTF, con permiso específico de BaFin (Alemania) desde el 29/04/2025.",
+    "fuentes": [
+     "360x-esma"
+    ]
+   },
+   "acceso": {
+    "estado": "no_verificable",
+    "detalle": "La ESMA la registra como sistema multilateral de negociación DLT (DLT MTF). Su web, que el 15/12/2026 la dirigía solo a clientes profesionales (MiFID II), no se dejó leer el 16/12/2026. No hemos comprobado acceso para particulares ni desde España.",
+    "fuentes": [
+     "360x-esma"
+    ]
+   },
+   "alertasCriticas": [
+    {
+     "codigo": "infraestructura_b2b",
+     "detalle": "Es un mercado de valores tokenizados autorizado como DLT MTF, no un emisor ni un producto de inversión. Estar autorizada no dice nada del volumen que negocia ni de quién puede comprar.",
+     "fuentes": [
+      "360x-esma"
+     ]
+    }
+   ]
+  }
+ },
+ "textosEn": {
+  "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 42,6 millones de dólares el 16/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.": "The PPLUS vault accepts USDC deposits on Ethereum and Sui: 42.6 million dollars on 16/12/2026, with a capacity of about 100 million; launched on 22/09/2026.",
+  "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (105,0105 USD el 16/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.": "Its website publishes the daily net asset value of the tokenised class of its US dollar money market fund (105.0105 USD on 16/12/2026), its distributors in Hong Kong and its portfolio, mostly time deposits and short-term debt.",
+  "Su web da hoy cinco tokens como activos: USTBL (30.125.142 en circulación, valor liquidativo total de 32.349.480 USD y último precio de 1,0739 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».": "Its website shows five tokens as live today: USTBL (30,125,142 in circulation, a total net asset value of USD 32,349,480 and a last price of USD 1.0739; on NexPlace, Bitfinex, Coinstore and XT) and, from its new series, svMSTR, svTSLA, svNSDQ and USYLD, linked to MicroStrategy, Tesla, the Invesco QQQ fund and a JPMorgan income fund. The rest (svNVDA, svSPY, USGRW and others) are shown as «coming soon».",
+  "Su página de bóvedas suma 278,1 millones de dólares depositados el 16/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.": "Its vaults page shows 278.1 million dollars deposited on 16/12/2026 (the largest vault, BlackOpal LiquidStone II, backed by card receivables in Brazil; one marked as full). Since 30/11 BlackOpal is also offered in Binance Wallet, and FalconX Credit will follow.",
+  "Su web daba el 16/12/2026 precio para CUMFU/USD (104,9990 USD) y CAMFF/HKD (103,3186 HKD, de su última operación, el 15/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.": "On 16/12/2026 its website showed prices for CUMFU/USD (USD 104.9990) and CAMFF/HKD (HKD 103.3186, from its last trade on 15/12). Each token is a share in the fund, and official ownership is the off-chain register of shareholders.",
+  "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 16/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.": "FINMA’s list of authorised banks and securities firms (PDF dated 16/12/2026) includes AMINA Bank AG, of Zug, as a bank. The licence belongs to the bank; it is not an endorsement of each fund it distributes.",
+  "Su web dice dar datos en cadena para más de 1.300 activos en más de 110 redes; Midas añadió su servicio Settle como vía de reembolso inmediato de mTBILL. El 15/12/2026, RedStone y Securitize probaron datos de valor liquidativo firmados con criptografía poscuántica en una red de pruebas de Ethereum: no es un despliegue en la red principal ni protege por sí solo todos los componentes de esos fondos.": "Its website says it provides on-chain data for more than 1,300 assets on more than 110 networks; Midas added its Settle service as an instant redemption route for mTBILL. On 15/12/2026, RedStone and Securitize tested post-quantum-signed NAV feeds on an Ethereum testnet: this is not yet a mainnet deployment and does not on its own protect every component of those funds.",
+  "Su web, que leímos el 15/12/2026, bloqueó una visita normal (error 403) el 16/12/2026: hoy no podemos confirmar qué mercados tiene abiertos. La lista de la ESMA de infraestructuras DLT autorizadas sigue incluyendo a 360X AG como operadora del 360X DLT MTF.": "Its website, which we read on 15/12/2026, blocked a normal visit (error 403) on 16/12/2026: today we cannot confirm which markets it has open. ESMA’s list of authorised DLT market infrastructures still includes 360X AG as operator of the 360X DLT MTF.",
+  "La lista de la ESMA de infraestructuras DLT autorizadas incluye a 360X AG como operadora del 360X DLT MTF, con permiso específico de BaFin (Alemania) desde el 29/04/2025.": "ESMA’s list of authorised DLT market infrastructures includes 360X AG as operator of the 360X DLT MTF, with a specific permission from BaFin (Germany) since 29/04/2025.",
+  "La ESMA la registra como sistema multilateral de negociación DLT (DLT MTF). Su web, que el 15/12/2026 la dirigía solo a clientes profesionales (MiFID II), no se dejó leer el 16/12/2026. No hemos comprobado acceso para particulares ni desde España.": "ESMA lists it as a DLT multilateral trading facility (DLT MTF). Its website, which on 15/12/2026 addressed only professional clients (MiFID II), could not be read on 16/12/2026. We have not confirmed access for retail investors or from Spain.",
+  "Es un mercado de valores tokenizados autorizado como DLT MTF, no un emisor ni un producto de inversión. Estar autorizada no dice nada del volumen que negocia ni de quién puede comprar.": "It is a market for tokenised securities authorised as a DLT MTF, not an issuer or an investment product. Being authorised says nothing about the volume it trades or about who can buy."
+ },
+ "cifrasDelDia": [
+  "amina-bank",
+  "bitwise-onchain",
+  "chinaamc-hk",
+  "nexbridge",
+  "panthertrade",
+  "plume"
+ ],
+ "retoques": [],
+ "porFuentesRetiradas": [
+  "360x"
+ ]
+}

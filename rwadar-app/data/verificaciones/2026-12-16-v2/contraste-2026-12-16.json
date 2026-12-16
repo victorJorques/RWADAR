@@ -1,0 +1,112 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-16",
+  "etiqueta": "2026-12-16",
+  "revisionAnterior": "8337a406-3457-7a87-18bd-eab2415eade8",
+  "revisionNueva": "c521da8e-8d5c-99f3-7737-79279c9b6b8d",
+  "decision": "Entrega 2026-12-16, del paquete verificado del 16/12/2026: entra 1 plataforma nueva en el radar (Mirae Asset RWA Arena, la sección de productos tokenizados de la app MAPS de Mirae Asset Securities (HK), con su portada) y el texto de RedStone añade su prueba del valor liquidativo con firma poscuántica, en red de pruebas de Ethereum (con su fuente). Se releen 2 ofertas publicadas: BUIDL (BlackRock anunció su despliegue en ADI Chain; no abre una suscripción nueva y no cambian ni los requisitos ni las cifras) y el bono digital de Mitsui en ALTERNA (el reparto por orden de llegada se llenó el 20/11; sigue el sorteo, con preinscripción hasta el 5/01/2027 y solicitud definitiva hasta el 8/01; sigue en camino, sin compra abierta). El radar se comprueba entero ese día: sale 1 fuente que no se dejó leer (la web de 360X, bloqueo de Cloudflare, 403) y el texto de 360X se queda con lo que respalda la lista de la ESMA. La ficha de Liqi no se relee: su web pidió una verificación anti-bots ese día y no se elude; caduca al final del 16/12, como otras 14 fichas que la base retira sola. Cartagena 16 y Hausera, sin cambios. Lo que no entra, con su motivo, está en altas.json.",
+  "archivos": {
+    "altas.json": "a6976021d275f90216f61aaad16c1251cae321347c53b677b0a871109d3b6ebb",
+    "cambios-radar.json": "e360285cb0b5f4af673cade24128008ff4aab2d1f703ad7c5fbdc463004068ad",
+    "radar-contraste-2026-12-16.json": "e5ecc96e6fb0811190b9fbf76225562c69473ff13b1469fc6321dbe14c005d8d",
+    "fuentes/lecturas-noticias.json": "31b72cb47af825462ba425daccbac671d58f6cc536b259b5b9a5fa8d805eb6e2",
+    "fuentes/lecturas-ofertas.json": "67db55839cdedcf53c884e728b5d86c44a871054af463928b966d02e9bdff42b",
+    "fuentes/lecturas-plataformas.json": "034f8ba312d685afded0f2f7713a37b6a57e36a08199dbddfd1205277147e54e",
+    "fuentes/lecturas-radar-2026-12-16.json": "f476ada225d841142b2a4b3928e5f50eabc5344172ebcb67ad17b327fc98ddc1",
+    "fuentes/lecturas-radar-curl.json": "f6539be2167b9069792e30d0dc8527b65bef807878f3393004920d3bc5d070a1",
+    "fuentes/lecturas-radar-manual.json": "9d48d1e56f11cbc063f294b9e852521ee7fbf863354e9cf35a1900b30194b27f"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "mirae-asset-hk-rwa-arena"
+    ],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "securitize-buidl",
+    "alterna-bono-digital-mitsui"
+  ],
+  "notas": {
+    "securitize-buidl": "ADI Foundation anunció el 10/12/2026 que BUIDL se ha desplegado también en ADI Chain (comunicado reproducido por Zawya). Elegibilidad y cifras, sin cambios.",
+    "alterna-bono-digital-mitsui": "Preguntas frecuentes de ALTERNA: el cupo por orden de llegada se llenó el 20/11; sorteo con pre-solicitud hasta el 05/01/2027 a las 15:00 (Japón) y compra de quien obtenga asignación hasta el 08/01 a las 08:59. Sigue «en camino»."
+  },
+  "descartes": {
+    "liqi-creditos-empresas (corrección del paquete)": "El paquete pedía revalidar Liqi con su lista de tramos de hoy. tokens.liqi.com.br respondió el 16/12/2026 con la verificación anti-bots de Cloudflare (403) a Chromium sin sesión y a curl; no se elude y no hay otra fuente pública con los tramos de hoy. La ficha no se re-fecha y caduca al final del 16/12/2026, como estaba previsto.",
+    "holland-greentech (Invesdor)": "El paquete la deja fuera: el distribuidor dice «termina hoy» sin hora visible y muestra más importe que el máximo; no se da de alta.",
+    "nomura-landport y touchstone-sapporo": "El paquete pide conservarlas como están: ya publicadas, con su plazo en Japón; no se infiere disponibilidad de cuotas.",
+    "mirae, wisdomtree y adi (ofertas)": "El paquete no confirma ninguna captación nueva publicable: Mirae entra como plataforma, WisdomTree y ADI como noticias."
+  },
+  "retiradas": [],
+  "cierres": {},
+  "cambiosRadar": [
+    "bitwise-onchain",
+    "chinaamc-hk",
+    "nexbridge",
+    "plume",
+    "panthertrade",
+    "amina-bank",
+    "redstone",
+    "360x"
+  ],
+  "fuentesRetiradas": [
+    "360x-web"
+  ],
+  "radarComprobadoEntero": true,
+  "lecturasNoValidas": [
+    {
+      "id": "sec-wt",
+      "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "sec-wt-sol",
+      "url": "https://www.sec.gov/files/investment/no-action/wisdomtree-digital-management-inc-tokenized-exchange-traded-funds-incoming-letter-121526.pdf",
+      "http": 403,
+      "nota": "error: Command failed: pdftotext -layout /home/user/RWADAR/rwadar-app/data/verificaciones/2026-12-16-v2/fuentes/.sec-wt-sol.pdf -"
+    },
+    {
+      "id": "adi-buidl",
+      "url": "https://www.nasdaq.com/press-release/adi-foundation-announces-launch-blackrocks-buidl-adi-chain-2026-12-15",
+      "http": 502,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "liqi-tokens",
+      "url": "https://tokens.liqi.com.br/tokens",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-360x-web",
+      "url": "https://www.360x.com/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-nbk-notas",
+      "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
+      "http": 500,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-openeden-bma-registro",
+      "url": "https://www.bma.bm/regulated-entities",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-360x-web",
+      "url": "https://www.360x.com/",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    }
+  ],
+  "colecciones": {
+    "principales": 47,
+    "secundario": 25,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-16T08:22:59Z – 2026-12-16T08:23:03Z"
+}

@@ -1,0 +1,603 @@
+{
+  "fecha": "2026-12-16",
+  "regiones": [],
+  "plataformas": [
+    {
+      "slug": "mirae-asset-hk-rwa-arena",
+      "nombre": "Mirae Asset RWA Arena",
+      "publica": {
+        "categoria_slug": "tesoro-y-fondos",
+        "region_slug": "asia-pacifico",
+        "actor": "Marketplace",
+        "acceso": "Minorista",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://maps.miraeasset.hk/en/index.html",
+        "aval": "Mirae Asset Securities (HK) Limited, filial en Hong Kong de Mirae Asset Securities (Corea del Sur), figura con licencia de la SFC de Hong Kong (CE BJB333).",
+        "nota": "Bróker de Hong Kong que el 16/12/2026 añadió RWA Arena a su app MAPS para distribuir fondos y notas tokenizados seleccionados a clientes que reúnan los requisitos, junto a acciones y activos virtuales. RWAdar no ha visto la lista de productos ni sus mínimos."
+      },
+      "fuentes": [
+        {
+          "id": "mirae-prn",
+          "tipo": "empresa",
+          "titulo": "Mirae Asset Securities (HK) · Lanzamiento de RWA Arena en MAPS (comunicado en PR Newswire, 16/12/2026)",
+          "url": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
+          "primaria": true,
+          "consultadaEl": "2026-12-16"
+        },
+        {
+          "id": "mirae-maps",
+          "tipo": "empresa",
+          "titulo": "MAPS (Mirae Asset Securities (HK)) · web de la app, licencias y avisos",
+          "url": "https://maps.miraeasset.hk/en/index.html",
+          "primaria": true,
+          "consultadaEl": "2026-12-16"
+        },
+        {
+          "id": "mirae-sfc",
+          "tipo": "regulador",
+          "titulo": "SFC (Hong Kong) · Cambios de condiciones de licencia de abril de 2026: Mirae Asset Securities (HK) Limited, CE BJB333",
+          "url": "https://www.sfc.hk/-/media/EN/files/LIC/pr/variation_condition_20260430.pdf",
+          "primaria": true,
+          "consultadaEl": "2026-12-16"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "mirae-prn": [
+          "Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Launches\\ RWA\\ Arena\\ in\\ its\\ MAPS\\ app",
+          "HONG\\ KONG,\\ Dec\\.\\ 16,\\ 2026\\ /PRNewswire/",
+          "Eligible\\ clients\\ can\\ access\\ selected\\ tokenised\\ investment\\ products\\ through\\ their\\ existing\\ MAPS\\ accounts",
+          "eligible\\ investors\\ can\\ browse\\ available\\ tokenised\\ offerings,\\ review\\ product\\ information\\ and\\ submit\\ subscription\\ or\\ redemption\\ requests\\ directly\\ through\\ their\\ brokerage\\ accounts",
+          "Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited\\ \\(SFC\\ CE\\ No\\.:\\ BJB333\\)",
+          "Products\\ available\\ on\\ RWA\\ Arena\\ are\\ offered\\ only\\ to\\ eligible\\ clients\\ and\\ are\\ subject\\ to\\ suitability\\ requirements\\.\\ Certain\\ products\\ are\\ available\\ to\\ Professional\\ Investors\\ only\\."
+        ],
+        "mirae-maps": [
+          "MAPS\\ \\(Mirae\\ Asset\\ Portfolio\\ Service\\)\\ is\\ a\\ financial\\ investment\\ and\\ trading\\ platform\\ provided\\ by\\ Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited",
+          "Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited\\ is\\ licensed\\ by\\ the\\ Securities\\ and\\ Futures\\ Commission\\ of\\ Hong\\ Kong\\ \\(CE\\ No\\.\\ BJB333\\)\\ to\\ carry\\ on\\ Type\\ 1\\ \\(dealing\\ in\\ securities\\),\\ Type\\ 2\\ \\(dealing\\ in\\ futures\\ contracts\\),\\ Type\\ 4\\ \\(advising\\ on\\ securities\\),\\ Type\\ 6\\ \\(advising\\ on\\ corporate\\ finance\\)\\ and\\ Type\\ 9\\ \\(asset\\ management\\)\\ regulated\\ activities\\.",
+          "This\\ website\\ is\\ intended\\ for\\ residents\\ of\\ Hong\\ Kong\\ only\\.",
+          "the\\ products\\ and\\ services\\ described\\ are\\ not\\ directed\\ at,\\ and\\ not\\ available\\ to,\\ residents\\ of\\ Mainland\\ China,\\ U\\.S\\.\\ persons"
+        ],
+        "mirae-sfc": [
+          "CONDITION\\ VARIATIONS\\ OF\\ LICENSED\\ PERSONS\\ /\\ REGISTERED\\ INSTITUTIONS",
+          "DURING\\ 04/2026",
+          "CE\\ Name:\\ Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited\\ CE\\ No\\.:\\ BJB333\\ Licence\\ Type:\\ Licensed\\ Corporation",
+          "shall\\ only\\ provide\\ such\\ services\\ to\\ persons\\ which\\ are,\\ and\\ remain\\ at\\ all\\ times,\\ its\\ clients\\ in\\ respect\\ of\\ its\\ business\\ in\\ Type\\ 1\\ regulated\\ activity\\ \\(dealing\\ in\\ securities\\)"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Mirae Asset Securities (HK) anunció el 16/12/2026 RWA Arena, un espacio dentro de su app de bolsa MAPS en el que los clientes que reúnan los requisitos pueden ver productos tokenizados seleccionados y pedir su suscripción o reembolso desde su cuenta. No publica fuera de la app qué productos hay: no hemos visto ninguno abierto.",
+          "fuentes": [
+            "mirae-prn"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "confirmada_regulador",
+          "detalle": "La SFC de Hong Kong recoge a Mirae Asset Securities (HK) Limited como sociedad con licencia (CE BJB333) en sus cambios de condiciones de abril de 2026, cuando le permitió ofrecer activos virtuales a sus clientes de valores. Su web dice tener licencia para las actividades de los tipos 1, 2, 4, 6 y 9. La licencia es del bróker, no un aval de cada producto tokenizado.",
+          "fuentes": [
+            "mirae-sfc",
+            "mirae-maps"
+          ]
+        },
+        "acceso": {
+          "estado": "no_verificable",
+          "detalle": "Los productos son solo para clientes que reúnan los requisitos y pasen la prueba de idoneidad, y algunos solo para inversores profesionales. Su web se dirige a residentes en Hong Kong y excluye a residentes de China continental y a personas estadounidenses: no consta que se pueda desde España.",
+          "fuentes": [
+            "mirae-prn",
+            "mirae-maps"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Bróker de Hong Kong: sus productos no tienen folleto ni KID europeos y la CNMV no lo supervisa; lo que ofrece se rige por la ley de su país.",
+            "fuentes": [
+              "mirae-maps"
+            ]
+          },
+          {
+            "codigo": "acceso_sin_publicar",
+            "detalle": "RWA Arena no publica fuera de la app su lista de productos ni sus mínimos: RWAdar no ha comprobado ningún producto concreto ni que tenga cupo.",
+            "fuentes": [
+              "mirae-prn"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "ofertas": [],
+  "actualizaciones": [
+    {
+      "slug": "securitize-buidl",
+      "oferta": {
+        "slug": "securitize-buidl",
+        "tipo": "rendimiento",
+        "titulo": "BUIDL: el fondo de liquidez en dólares de BlackRock tokenizado por Securitize, para institucionales",
+        "plataformaSlug": "securitize",
+        "plataformaNombre": "Securitize",
+        "categoria": "Tesoro y fondos",
+        "pais": "US",
+        "resumen": "Fondo institucional de liquidez en dólares de BlackRock, tokenizado por Securitize. Busca mantener cada participación en 1 USD con repos a un día y letras del Tesoro de EE. UU. a 3 meses, y reparte dividendos cada día en forma de tokens. Solo pueden tenerlo los inversores que Securitize admite en su lista; no es para particulares.",
+        "url": "https://securitize.io/blackrock/buidl",
+        "cta": "Ver fuente",
+        "imagenAlt": "BUIDL: el fondo de liquidez en dólares de BlackRock tokenizado por Securitize, para institucionales",
+        "verificadaEl": "2026-12-16",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "No publicado en la página"
+          },
+          {
+            "etiqueta": "Quién puede invertir",
+            "valor": "Solo inversores que Securitize admite en su lista; fondo institucional"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "BlackRock"
+          },
+          {
+            "etiqueta": "En qué invierte",
+            "valor": "Repos a un día y letras del Tesoro de EE. UU. a 3 meses"
+          },
+          {
+            "etiqueta": "Dividendos",
+            "valor": "Cada día, en tokens que llegan a tu cartera"
+          },
+          {
+            "etiqueta": "Redes",
+            "valor": "Aptos, Arbitrum, Avalanche, Ethereum, Optimism y Polygon, entre otras; ADI Foundation anunció el 10/12/2026 que también está en ADI Chain"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-16"
+          },
+          {
+            "texto": "No es para particulares: es un fondo institucional y el token solo se puede enviar a carteras de inversores que Securitize ha admitido. La página no publica el mínimo ni los países.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-16"
+          },
+          {
+            "texto": "Busca mantener cada participación en 1 USD, pero la propia página avisa de que no puede asegurarlo y de que puedes perder dinero; no lo cubre ningún seguro de depósitos.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-16"
+          },
+          {
+            "texto": "Está en dólares: si el dólar baja frente al euro, pierdes valor aunque el fondo cumpla.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-16"
+          },
+          {
+            "texto": "El token añade riesgos de contrato, de cartera y de red a los del fondo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-16"
+          },
+          {
+            "texto": "Fondo para inversores institucionales fuera de la UE. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-16"
+          }
+        ],
+        "fuentesActuales": [
+          "https://securitize.io/blackrock/buidl",
+          "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-16",
+        "descripcion": "Fondo institucional de liquidez en dólares de BlackRock, tokenizado por Securitize. Busca mantener cada participación en 1 USD con repos a un día y letras del Tesoro de EE. UU. a 3 meses, y reparte dividendos cada día en forma de tokens. Solo pueden tenerlo los inversores que Securitize admite en su lista; no es para particulares. ADI Foundation anunció el 10/12/2026 que BUIDL se ha desplegado también en ADI Chain, su red de Abu Dabi: cambia una red más en la que está el mismo fondo, no quién puede invertir. Qué se adquiere: Participaciones del BlackRock USD Institutional Digital Liquidity Fund en forma de token (BUIDL), que solo se pueden transferir entre carteras admitidas por Securitize.",
+        "fuentes": [
+          "https://securitize.io/blackrock/buidl",
+          "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Securitize"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Securitize Markets, LLC, bróker registrado en EE. UU. y miembro de FINRA y SIPC, según su web"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "BlackRock USD Institutional Digital Liquidity Fund (gestora: BlackRock)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Participaciones del BlackRock USD Institutional Digital Liquidity Fund en forma de token (BUIDL), que solo se pueden transferir entre carteras admitidas por Securitize."
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD"
+          },
+          {
+            "etiqueta": "Identificador",
+            "valor": "BUIDL"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Valor objetivo · consulta 16/12/2026",
+            "valor": "Seeks a stable $1 NAV with consistent value and strong liquidity.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://securitize.io/blackrock/buidl",
+            "alcance": "Página de BUIDL en Securitize. Es un objetivo; la misma página avisa de que no puede asegurarlo."
+          },
+          {
+            "etiqueta": "En qué invierte · consulta 16/12/2026",
+            "valor": "core investments of overnight repo and 3-month Treasuries",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://securitize.io/blackrock/buidl",
+            "alcance": "Página de BUIDL en Securitize."
+          },
+          {
+            "etiqueta": "Dividendos · consulta 16/12/2026",
+            "valor": "Leverage daily dividend payouts on your BUIDL balance, with distributions minted directly to your wallet daily.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://securitize.io/blackrock/buidl",
+            "alcance": "Página de BUIDL en Securitize."
+          },
+          {
+            "etiqueta": "Quién puede tenerlo · consulta 16/12/2026",
+            "valor": "BUIDL adheres to high KYC/AML standards and only permits token transfers to whitelisted investors.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://securitize.io/blackrock/buidl",
+            "alcance": "Página de BUIDL en Securitize."
+          },
+          {
+            "etiqueta": "Riesgos · consulta 16/12/2026",
+            "valor": "You could lose money by investing in the Fund. Although the Fund seeks to preserve the value of your investment at $1.00 per share, it cannot guarantee it will do so.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://securitize.io/blackrock/buidl",
+            "alcance": "Nota al pie de la página de BUIDL."
+          },
+          {
+            "etiqueta": "Red ADI Chain · anuncio del 10/12/2026",
+            "valor": "ADI Foundation announced that BlackRock’s USD Institutional Digital Liquidity Fund (BUIDL) tokenized by Securitize (NYSE: SECZ), launched today on ADI Chain.",
+            "fechaDato": "2026-12-10",
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523",
+            "alcance": "Comunicado de ADI Foundation reproducido por Zawya (publicado el 10/12/2026). Es el mismo fondo en una red más: no cambia quién puede invertir ni anuncia una nueva suscripción."
+          },
+          {
+            "etiqueta": "Entidad que comercializa · consulta 16/12/2026",
+            "valor": "Securities are offered through Securitize Markets, LLC (“Securitize Markets”), a registered broker-dealer and member of FINRA/SIPC.",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://securitize.io/blackrock/buidl",
+            "alcance": "Aviso legal al pie de la página."
+          },
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "No publicado en la página de Securitize",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://securitize.io/blackrock/buidl",
+            "alcance": "La página de BUIDL no da un importe mínimo."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: fondo institucional; solo inversores que Securitize admite en su lista, sin países publicados",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://securitize.io/blackrock/buidl",
+            "alcance": "Página de BUIDL: «BUIDL adheres to high KYC/AML standards and only permits token transfers to whitelisted investors.». El aviso legal añade: «The term “Investors,” as used on this website, generally refers to accredited investors where applicable.». No dice desde qué países se puede invertir."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Sin leer: la página no da plazos ni condiciones de reembolso",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://securitize.io/blackrock/buidl",
+            "alcance": "La página de BUIDL habla de liquidez, pero no publica cómo ni cuándo se reembolsa."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://securitize.io/blackrock/buidl",
+              "titulo": "Securitize · BUIDL",
+              "literal": "BUIDL adheres to high KYC/AML standards and only permits token transfers to whitelisted investors.",
+              "consultadaEl": "2026-12-16"
+            }
+          ],
+          "nota": "La página solo dice que el token se puede enviar a inversores que Securitize ha admitido en su lista; no publica desde qué países se puede invertir ni el mínimo.",
+          "notaEn": "The page only says the token can be sent to investors Securitize has whitelisted; it does not publish from which countries you can invest or the minimum.",
+          "verificadaEl": "2026-12-16"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-16",
+        "anadidaEl": "2026-12-12",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Lo ofrece Securitize Markets, LLC, bróker registrado en EE. UU.; para este fondo no consta una entidad supervisada en el EEE ni registro en la CNMV.",
+          "fuente": {
+            "titulo": "Securitize · BUIDL (aviso legal)",
+            "url": "https://securitize.io/blackrock/buidl"
+          },
+          "consultadaEl": "2026-12-16"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "No hay folleto ni KID europeos; es un fondo para inversores institucionales.",
+          "fuente": {
+            "titulo": "Securitize · BUIDL",
+            "url": "https://securitize.io/blackrock/buidl"
+          },
+          "consultadaEl": "2026-12-16"
+        },
+        "minimoCorto": "Sin mínimo publicado",
+        "salidaCorta": "Sin publicar",
+        "puntos": [
+          {
+            "texto": "Gestiona BlackRock",
+            "fuente": {
+              "titulo": "Fuente de la ficha · Securitize",
+              "url": "https://securitize.io/blackrock/buidl"
+            }
+          }
+        ]
+      },
+      "nota": "ADI Foundation anunció el 10/12/2026 que BUIDL se ha desplegado también en ADI Chain (comunicado reproducido por Zawya). Elegibilidad y cifras, sin cambios."
+    },
+    {
+      "slug": "alterna-bono-digital-mitsui",
+      "oferta": {
+        "slug": "alterna-bono-digital-mitsui",
+        "tipo": "rendimiento",
+        "titulo": "Mitsui: su primer bono digital para particulares en Japón, en pre-solicitud hasta el 5 de enero",
+        "plataformaSlug": "alterna",
+        "plataformaNombre": "ALTERNA",
+        "categoria": "Crédito privado",
+        "pais": "JP",
+        "resumen": "Primer bono digital sin garantía de Mitsui & Co. para particulares, a 1 año, con un tipo provisional del 1,80 % al 2,40 % anual y calificación AA (R&I). El cupo por orden de llegada se llenó el 20/11; la pre-solicitud para el sorteo sigue en ALTERNA hasta el 05/01/2027, desde 100.000 yenes y solo para residentes en Japón; el tipo se fija ese día.",
+        "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0",
+        "cta": "Ver fuente",
+        "imagenAlt": "Mitsui: su primer bono digital para particulares en Japón, en pre-solicitud hasta el 5 de enero",
+        "verificadaEl": "2026-12-16",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "no_verificable",
+        "coleccion": "en_camino",
+        "moneda": "JPY",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Tipo provisional",
+            "valor": "1,80 % a 2,40 % anual antes de impuestos (se fija el 05/01/2027)"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "1 año"
+          },
+          {
+            "etiqueta": "Calificación",
+            "valor": "AA (R&I)"
+          },
+          {
+            "etiqueta": "Estado",
+            "valor": "Cupo por orden de llegada lleno desde el 20/11; pre-solicitud para el sorteo hasta el 05/01/2027 a las 15:00 de Japón (7:00 en España)"
+          },
+          {
+            "etiqueta": "Mínimo",
+            "valor": "100.000 JPY (en múltiplos de 100.000)"
+          },
+          {
+            "etiqueta": "Importe previsto",
+            "valor": "Unos 2.000 millones de yenes (se fija el 05/01/2027)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Mitsui & Co., Ltd."
+          },
+          {
+            "etiqueta": "Instrumento",
+            "valor": "Bono sin garantía en forma de security token, con transmisión restringida"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-16"
+          },
+          {
+            "texto": "Es una pre-solicitud y no asegura poder comprar: el cupo por orden de llegada se llenó el 20/11 y el resto se asigna por sorteo. El tipo se fija el 05/01/2027; solo quien obtenga asignación puede completar la compra, hasta el 08/01/2027 a las 08:59 de Japón.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-16"
+          },
+          {
+            "texto": "Producto japonés en yenes y en japonés; solo pueden abrir cuenta en ALTERNA los residentes en Japón mayores de 18 años, así que desde España no se puede.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-16"
+          },
+          {
+            "texto": "Un bono sin garantía puede no pagarse si el emisor falla.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-16"
+          }
+        ],
+        "fuentesActuales": [
+          "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0",
+          "https://alterna-z.com/",
+          "https://alterna-z.com/seminar/d9m61f28l0ho9ibt4ae0"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-16",
+        "descripcion": "Mitsui & Co. emite por primera vez para particulares un bono digital sin garantía (security token), con transmisión restringida, a través de ALTERNA, la plataforma de Mitsui & Co. Digital Asset Management. Plazo de 1 año; tipo provisional del 1,80 % al 2,40 % anual antes de impuestos y calificación AA de R&I, que se fijan el 05/01/2027. La pre-solicitud está abierta del 20/11/2026 al 05/01/2027 (15:00, hora de Japón), desde 100.000 yenes y en múltiplos de 100.000. Según ALTERNA, el cupo por orden de llegada se llenó el mismo 20/11; el resto se asigna por sorteo, que se anuncia el 05/01/2027, y solo quien obtenga asignación puede completar la solicitud definitiva hasta el 08/01/2027 a las 08:59 (hora de Japón). Importe previsto: unos 2.000 millones de yenes, registrados en la red ibet for Fin. Solo pueden abrir cuenta los residentes en Japón mayores de 18 años.",
+        "fuentes": [
+          "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0",
+          "https://alterna-z.com/",
+          "https://alterna-z.com/seminar/d9m61f28l0ho9ibt4ae0"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "ALTERNA (Mitsui & Co. Digital Asset Management)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Mitsui & Co., Ltd."
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Un bono sin garantía en forma de security token"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "JPY"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 100.000 JPY (en múltiplos de 100.000)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0",
+            "alcance": "Campaña del bono en la web de ALTERNA, resumen del producto (投資金額/申込単位：10万円～（10万円単位）)."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "No disponible desde España: solo pueden abrir cuenta en ALTERNA los residentes en Japón mayores de 18 años",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://alterna-z.com/",
+            "alcance": "Preguntas frecuentes de la web de ALTERNA (日本非居住者のお客様は口座開設できません)."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al vencimiento (1 año); transmisión restringida",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0",
+            "alcance": "Campaña del bono: plazo de 1 año y bono con restricciones de transmisión (譲渡制限付)."
+          },
+          {
+            "etiqueta": "Estado de la oferta · 16/12/2026",
+            "valor": "Cupo por orden de llegada lleno desde el 20/11/2026; pre-solicitud para el sorteo hasta el 05/01/2027 (15:00, hora de Japón)",
+            "fechaDato": "2026-12-16",
+            "fechaConsulta": "2026-12-16",
+            "fuente": "https://alterna-z.com/seminar/d9m61f28l0ho9ibt4ae0",
+            "alcance": "Preguntas frecuentes del seminario de ALTERNA sobre el bono: «仮申込開始日の11月20日7時台には既に先着枠が埋まってしまいました» y «仮申込とご入金の期限をともに2027年1月5日15:00としています。当選結果は同日中に発表し、その後、1月8日08:59まで購入申込を受け付ける予定です。»."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [
+            "*"
+          ],
+          "conRequisitos": [
+            {
+              "paises": [
+                "JP"
+              ],
+              "requisito": "Residir en Japón, tener 18 años o más y abrir cuenta en ALTERNA",
+              "requisitoEn": "Live in Japan, be 18 or older and open an ALTERNA account"
+            }
+          ],
+          "fuentes": [
+            {
+              "url": "https://alterna-z.com/",
+              "titulo": "ALTERNA · preguntas frecuentes",
+              "literal": "18歳未満の方、日本非居住者のお客様は口座開設できません",
+              "consultadaEl": "2026-12-16"
+            },
+            {
+              "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0",
+              "titulo": "ALTERNA · campaña del bono de Mitsui",
+              "literal": "仮申込期間：2026年11月20日（金）07:00 〜2027年1月5日（火）15:00",
+              "consultadaEl": "2026-12-16"
+            }
+          ],
+          "nota": "Bono de Mitsui & Co. para particulares en una plataforma japonesa, solo en japonés y en yenes. ALTERNA solo abre cuenta a residentes en Japón mayores de 18 años: desde España y el resto de países, no se puede.",
+          "notaEn": "Mitsui & Co. bond for individual investors on a Japanese platform, Japanese-only and in yen. ALTERNA only opens accounts for residents of Japan aged 18 or over: it is not available from Spain or any other country.",
+          "verificadaEl": "2026-12-16"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-16",
+        "anadidaEl": "2026-11-26",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "La vende una entidad japonesa; no hay autorización de un supervisor de la UE ni inscripción en la CNMV.",
+          "fuente": {
+            "titulo": "ALTERNA · Campaña del bono de Mitsui",
+            "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0"
+          },
+          "consultadaEl": "2026-12-16"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Documentos solo en japonés; no hay folleto ni KID europeos.",
+          "fuente": {
+            "titulo": "ALTERNA · Campaña del bono de Mitsui",
+            "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0"
+          },
+          "consultadaEl": "2026-12-16"
+        },
+        "minimoCorto": "100.000 JPY",
+        "salidaCorta": "Al vencimiento (1 año)",
+        "puntos": []
+      },
+      "nota": "Preguntas frecuentes de ALTERNA: el cupo por orden de llegada se llenó el 20/11; sorteo con pre-solicitud hasta el 05/01/2027 a las 15:00 (Japón) y compra de quien obtenga asignación hasta el 08/01 a las 08:59. Sigue «en camino»."
+    }
+  ],
+  "retiradas": [],
+  "cambiosRadar": {},
+  "cierres": {},
+  "descartes": {
+    "liqi-creditos-empresas (corrección del paquete)": "El paquete pedía revalidar Liqi con su lista de tramos de hoy. tokens.liqi.com.br respondió el 16/12/2026 con la verificación anti-bots de Cloudflare (403) a Chromium sin sesión y a curl; no se elude y no hay otra fuente pública con los tramos de hoy. La ficha no se re-fecha y caduca al final del 16/12/2026, como estaba previsto.",
+    "holland-greentech (Invesdor)": "El paquete la deja fuera: el distribuidor dice «termina hoy» sin hora visible y muestra más importe que el máximo; no se da de alta.",
+    "nomura-landport y touchstone-sapporo": "El paquete pide conservarlas como están: ya publicadas, con su plazo en Japón; no se infiere disponibilidad de cuotas.",
+    "mirae, wisdomtree y adi (ofertas)": "El paquete no confirma ninguna captación nueva publicable: Mirae entra como plataforma, WisdomTree y ADI como noticias."
+  },
+  "grupos": [
+    "paquete"
+  ],
+  "altasRevisadas": true
+}

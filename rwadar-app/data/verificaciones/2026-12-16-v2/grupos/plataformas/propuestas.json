@@ -1,0 +1,122 @@
+{
+ "fecha": "2026-12-16",
+ "altas": [
+  {
+   "slug": "mirae-asset-hk-rwa-arena",
+   "nombre": "Mirae Asset RWA Arena",
+   "publica": {
+    "categoria_slug": "tesoro-y-fondos",
+    "region_slug": "asia-pacifico",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://maps.miraeasset.hk/en/index.html",
+    "aval": "Mirae Asset Securities (HK) Limited, filial en Hong Kong de Mirae Asset Securities (Corea del Sur), figura con licencia de la SFC de Hong Kong (CE BJB333).",
+    "nota": "Bróker de Hong Kong que el 16/12/2026 añadió RWA Arena a su app MAPS para distribuir fondos y notas tokenizados seleccionados a clientes que reúnan los requisitos, junto a acciones y activos virtuales. RWAdar no ha visto la lista de productos ni sus mínimos."
+   },
+   "avalEn": "Mirae Asset Securities (HK) Limited, the Hong Kong subsidiary of Mirae Asset Securities (South Korea), is licensed by the Hong Kong SFC (CE BJB333).",
+   "notaEn": "A Hong Kong broker that on 16/12/2026 added RWA Arena to its MAPS app to distribute selected tokenised funds and notes to eligible clients, alongside shares and virtual assets. RWAdar has not seen the product list or its minimums.",
+   "fuentes": [
+    {
+     "id": "mirae-prn",
+     "tipo": "empresa",
+     "titulo": "Mirae Asset Securities (HK) · Lanzamiento de RWA Arena en MAPS (comunicado en PR Newswire, 16/12/2026)",
+     "url": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    },
+    {
+     "id": "mirae-maps",
+     "tipo": "empresa",
+     "titulo": "MAPS (Mirae Asset Securities (HK)) · web de la app, licencias y avisos",
+     "url": "https://maps.miraeasset.hk/en/index.html",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    },
+    {
+     "id": "mirae-sfc",
+     "tipo": "regulador",
+     "titulo": "SFC (Hong Kong) · Cambios de condiciones de licencia de abril de 2026: Mirae Asset Securities (HK) Limited, CE BJB333",
+     "url": "https://www.sfc.hk/-/media/EN/files/LIC/pr/variation_condition_20260430.pdf",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    }
+   ],
+   "comprobaciones": {
+    "mirae-prn": [
+     "Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Launches\\ RWA\\ Arena\\ in\\ its\\ MAPS\\ app",
+     "HONG\\ KONG,\\ Dec\\.\\ 16,\\ 2026\\ /PRNewswire/",
+     "Eligible\\ clients\\ can\\ access\\ selected\\ tokenised\\ investment\\ products\\ through\\ their\\ existing\\ MAPS\\ accounts",
+     "eligible\\ investors\\ can\\ browse\\ available\\ tokenised\\ offerings,\\ review\\ product\\ information\\ and\\ submit\\ subscription\\ or\\ redemption\\ requests\\ directly\\ through\\ their\\ brokerage\\ accounts",
+     "Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited\\ \\(SFC\\ CE\\ No\\.:\\ BJB333\\)",
+     "Products\\ available\\ on\\ RWA\\ Arena\\ are\\ offered\\ only\\ to\\ eligible\\ clients\\ and\\ are\\ subject\\ to\\ suitability\\ requirements\\.\\ Certain\\ products\\ are\\ available\\ to\\ Professional\\ Investors\\ only\\."
+    ],
+    "mirae-maps": [
+     "MAPS\\ \\(Mirae\\ Asset\\ Portfolio\\ Service\\)\\ is\\ a\\ financial\\ investment\\ and\\ trading\\ platform\\ provided\\ by\\ Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited",
+     "Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited\\ is\\ licensed\\ by\\ the\\ Securities\\ and\\ Futures\\ Commission\\ of\\ Hong\\ Kong\\ \\(CE\\ No\\.\\ BJB333\\)\\ to\\ carry\\ on\\ Type\\ 1\\ \\(dealing\\ in\\ securities\\),\\ Type\\ 2\\ \\(dealing\\ in\\ futures\\ contracts\\),\\ Type\\ 4\\ \\(advising\\ on\\ securities\\),\\ Type\\ 6\\ \\(advising\\ on\\ corporate\\ finance\\)\\ and\\ Type\\ 9\\ \\(asset\\ management\\)\\ regulated\\ activities\\.",
+     "This\\ website\\ is\\ intended\\ for\\ residents\\ of\\ Hong\\ Kong\\ only\\.",
+     "the\\ products\\ and\\ services\\ described\\ are\\ not\\ directed\\ at,\\ and\\ not\\ available\\ to,\\ residents\\ of\\ Mainland\\ China,\\ U\\.S\\.\\ persons"
+    ],
+    "mirae-sfc": [
+     "CONDITION\\ VARIATIONS\\ OF\\ LICENSED\\ PERSONS\\ /\\ REGISTERED\\ INSTITUTIONS",
+     "DURING\\ 04/2026",
+     "CE\\ Name:\\ Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited\\ CE\\ No\\.:\\ BJB333\\ Licence\\ Type:\\ Licensed\\ Corporation",
+     "shall\\ only\\ provide\\ such\\ services\\ to\\ persons\\ which\\ are,\\ and\\ remain\\ at\\ all\\ times,\\ its\\ clients\\ in\\ respect\\ of\\ its\\ business\\ in\\ Type\\ 1\\ regulated\\ activity\\ \\(dealing\\ in\\ securities\\)"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Mirae Asset Securities (HK) anunció el 16/12/2026 RWA Arena, un espacio dentro de su app de bolsa MAPS en el que los clientes que reúnan los requisitos pueden ver productos tokenizados seleccionados y pedir su suscripción o reembolso desde su cuenta. No publica fuera de la app qué productos hay: no hemos visto ninguno abierto.",
+     "fuentes": [
+      "mirae-prn"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "La SFC de Hong Kong recoge a Mirae Asset Securities (HK) Limited como sociedad con licencia (CE BJB333) en sus cambios de condiciones de abril de 2026, cuando le permitió ofrecer activos virtuales a sus clientes de valores. Su web dice tener licencia para las actividades de los tipos 1, 2, 4, 6 y 9. La licencia es del bróker, no un aval de cada producto tokenizado.",
+     "fuentes": [
+      "mirae-sfc",
+      "mirae-maps"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Los productos son solo para clientes que reúnan los requisitos y pasen la prueba de idoneidad, y algunos solo para inversores profesionales. Su web se dirige a residentes en Hong Kong y excluye a residentes de China continental y a personas estadounidenses: no consta que se pueda desde España.",
+     "fuentes": [
+      "mirae-prn",
+      "mirae-maps"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Bróker de Hong Kong: sus productos no tienen folleto ni KID europeos y la CNMV no lo supervisa; lo que ofrece se rige por la ley de su país.",
+      "fuentes": [
+       "mirae-maps"
+      ]
+     },
+     {
+      "codigo": "acceso_sin_publicar",
+      "detalle": "RWA Arena no publica fuera de la app su lista de productos ni sus mínimos: RWAdar no ha comprobado ningún producto concreto ni que tenga cupo.",
+      "fuentes": [
+       "mirae-prn"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Mirae Asset Securities (HK) anunció el 16/12/2026 RWA Arena, un espacio dentro de su app de bolsa MAPS en el que los clientes que reúnan los requisitos pueden ver productos tokenizados seleccionados y pedir su suscripción o reembolso desde su cuenta. No publica fuera de la app qué productos hay: no hemos visto ninguno abierto.": "Mirae Asset Securities (HK) announced RWA Arena on 16/12/2026, a section of its MAPS brokerage app where eligible clients can view selected tokenised products and submit subscription or redemption requests from their account. It does not publish outside the app which products are available: we have not seen any open product.",
+    "La SFC de Hong Kong recoge a Mirae Asset Securities (HK) Limited como sociedad con licencia (CE BJB333) en sus cambios de condiciones de abril de 2026, cuando le permitió ofrecer activos virtuales a sus clientes de valores. Su web dice tener licencia para las actividades de los tipos 1, 2, 4, 6 y 9. La licencia es del bróker, no un aval de cada producto tokenizado.": "The Hong Kong SFC lists Mirae Asset Securities (HK) Limited as a licensed corporation (CE BJB333) in its licence condition changes for April 2026, when it allowed it to offer virtual assets to its securities clients. Its website says it is licensed for Type 1, 2, 4, 6 and 9 regulated activities. The licence belongs to the broker and is not an endorsement of each tokenised product.",
+    "Los productos son solo para clientes que reúnan los requisitos y pasen la prueba de idoneidad, y algunos solo para inversores profesionales. Su web se dirige a residentes en Hong Kong y excluye a residentes de China continental y a personas estadounidenses: no consta que se pueda desde España.": "The products are only for clients who meet the requirements and pass the suitability check, and some are for professional investors only. Its website is aimed at Hong Kong residents and excludes residents of mainland China and US persons: there is no evidence that it can be used from Spain.",
+    "Bróker de Hong Kong: sus productos no tienen folleto ni KID europeos y la CNMV no lo supervisa; lo que ofrece se rige por la ley de su país.": "Hong Kong broker: its products have no European prospectus or KID and the CNMV does not supervise it; what it offers is governed by the law of its own country.",
+    "RWA Arena no publica fuera de la app su lista de productos ni sus mínimos: RWAdar no ha comprobado ningún producto concreto ni que tenga cupo.": "RWA Arena does not publish its product list or minimums outside the app: RWAdar has not checked any specific product or whether it has capacity."
+   }
+  }
+ ],
+ "cambiosTextos": [],
+ "vigilancia": [],
+ "noProcede": [],
+ "sinCambio": []
+}

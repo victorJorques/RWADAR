@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-16",
+ "nota": "P02 del paquete del 16/12/2026: el estado operativo de RedStone añade la prueba poscuántica con Securitize en una red de pruebas de Ethereum (fuente nueva redstone-poscuantico). Imagen y slug, sin cambios.",
+ "plataformas": {
+  "redstone": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web dice dar datos en cadena para más de 1.300 activos en más de 110 redes; Midas añadió su servicio Settle como vía de reembolso inmediato de mTBILL. El 15/12/2026, RedStone y Securitize probaron datos de valor liquidativo firmados con criptografía poscuántica en una red de pruebas de Ethereum: no es un despliegue en la red principal ni protege por sí solo todos los componentes de esos fondos.",
+    "fuentes": [
+     "redstone-web",
+     "redstone-mtbill",
+     "redstone-poscuantico"
+    ]
+   }
+  }
+ },
+ "fuentesNuevas": [
+  {
+   "plataforma": "redstone",
+   "fuente": {
+    "id": "redstone-poscuantico",
+    "tipo": "empresa",
+    "titulo": "RedStone · Datos de valor liquidativo con firma poscuántica para los fondos de Securitize (15/12/2026)",
+    "url": "https://www.redstone.finance/blog/securitize-tokenized-funds-get-post-quantum-nav-feeds-from-redstone/"
+   },
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T08:25:39Z",
+    "archivo": "fuentes/redstone-pq.txt",
+    "sha256": "8c70716628524b3509eb6f852f49ef32aaf19eb5c5898217facc8c51883ce935"
+   },
+   "comprobaciones": [
+    "Securitize\\ Tokenized\\ Funds\\ Get\\ Post\\-Quantum\\ NAV\\ Feeds\\ From\\ RedStone",
+    "DECEMBER\\ 15,\\ 2026",
+    "They\\ are\\ live\\ on\\ the\\ Ethereum\\ testnet,\\ with\\ a\\ roadmap\\ for\\ mainnet\\ launch\\.",
+    "The\\ feeds\\ run\\ on\\ the\\ Ethereum\\ Sepolia\\ testnet\\ and\\ are\\ verified\\ onchain,\\ with\\ a\\ mainnet\\ launch\\ planned\\ once\\ Ethereum\\ adds\\ native\\ ML\\-DSA\\ verification\\.",
+    "while\\ Ethereum\\ transactions\\ and\\ the\\ fund\\ tokens\\ themselves\\ still\\ rely\\ on\\ classical\\ cryptography"
+   ]
+  }
+ ],
+ "textosEn": {
+  "Su web dice dar datos en cadena para más de 1.300 activos en más de 110 redes; Midas añadió su servicio Settle como vía de reembolso inmediato de mTBILL. El 15/12/2026, RedStone y Securitize probaron datos de valor liquidativo firmados con criptografía poscuántica en una red de pruebas de Ethereum: no es un despliegue en la red principal ni protege por sí solo todos los componentes de esos fondos.": "Its website says it provides on-chain data for more than 1,300 assets on more than 110 networks; Midas added its Settle service as an instant redemption route for mTBILL. On 15/12/2026, RedStone and Securitize tested post-quantum-signed NAV feeds on an Ethereum testnet: this is not yet a mainnet deployment and does not on its own protect every component of those funds."
+ }
+}
