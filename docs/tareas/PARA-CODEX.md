@@ -6,6 +6,28 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 16 de diciembre de 2026 (129) · Claude · El control «sin agente falso» mira también PowerShell
+
+- **Qué faltaba:** en Windows, Claude Code ejecuta órdenes con Bash y con PowerShell, y el control solo miraba Bash.
+- **Arreglo:** el `matcher` de `.claude/settings.json` es `Bash|PowerShell` y `.claude/hooks/sin-agente-falso.mjs` mira las
+  dos. Las reglas que había no cambian y valen igual en PowerShell, también con `curl.exe`.
+- **Formas nuevas que bloquea:** `-UserAgent`, entero o abreviado desde `-User`, en `Invoke-WebRequest`,
+  `Invoke-RestMethod`, `iwr`, `irm` y los alias `curl` y `wget` de PowerShell 5.1; la cabecera `User-Agent` en
+  `-Headers @{…}`, en una variable o añadida después; y `UserAgent` en una tabla de parámetros o en la sesión web. También
+  si Bash lanza `powershell` o `pwsh`.
+- **Pruebas:** escritas antes; 4 de las 9 fallaban y ahora pasan las 9. Las de PowerShell ejecutan el control como proceso.
+  La orden exacta de `settings.json`, en Windows, acaba con código 2.
+- **Falta comprobar en vivo:** en la sesión que lo hizo, PowerShell siguió sin bloquearse; lo más probable es que use la
+  configuración con la que arrancó. Tras unir el PR (lo decide Víctor) y poner al día `C:\Users\vcicr\RWADAR`, probar en una
+  sesión nueva una orden prohibida contra `127.0.0.1` desde PowerShell.
+- **Visto y sin tocar (ya pasaba antes):** las reglas de `curl` y `wget` dejan de mirar al llegar a un salto de línea o a un
+  `&`. Si el `-A` va después de una dirección con `&`, o en otra línea tras `\`, no lo ven.
+- **Ojo:** el control lee la orden entera. Si un mensaje de commit o un texto de prueba lleva una de esas formas, también la
+  para; se escribe en un archivo con la herramienta de edición.
+- No se ha publicado la web, ni tocado Supabase, ni lanzado EAS.
+
+---
+
 ## 16 de diciembre de 2026 (128) · Claude · El control «sin agente falso» no hacía nada en Windows: arreglado
 
 - **Qué pasaba:** tres programas comparaban `import.meta.url` con `file://` más la ruta, a mano. En Windows no coincide

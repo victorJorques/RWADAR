@@ -1,11 +1,12 @@
 #!/usr/bin/env node
-// RWAdar · control «sin agente falso» (regla del 01/12/2026, reforzada el 02/12/2026).
+// RWAdar · control «sin agente falso» (regla del 01/12/2026, reforzada el 02/12/2026; PowerShell desde el 16/12/2026).
 //
-// Claude Code lo ejecuta antes de cada orden de Bash (PreToolUse, en .claude/settings.json). Si la orden falsea el
-// agente con el que se lee una web —curl -A o --user-agent, wget -U o --user-agent, una cabecera «User-Agent» puesta a
-// mano, el userAgent de Playwright o Puppeteer, setUserAgent o la opción --user-agent de Chromium—, la bloquea antes de
-// ejecutarla (código 2) y explica por qué. Las webs se leen como visitante: Chromium con su propio agente, curl con el
-// suyo por defecto (lector estándar: .claude/skills/investigacion-catalogo/acceso/leer.mjs).
+// Claude Code lo ejecuta antes de cada orden de Bash o de PowerShell (PreToolUse, en .claude/settings.json). Si la orden
+// falsea el agente con el que se lee una web —curl -A o --user-agent, wget -U o --user-agent, una cabecera «User-Agent»
+// puesta a mano, el userAgent de Playwright o Puppeteer, setUserAgent, la opción --user-agent de Chromium o, en
+// PowerShell, -UserAgent y la cabecera en -Headers—, la bloquea antes de ejecutarla (código 2) y explica por qué. Las
+// webs se leen como visitante: Chromium con su propio agente, curl con el suyo por defecto (lector estándar:
+// .claude/skills/investigacion-catalogo/acceso/leer.mjs).
 //
 // No mira el resto: «git add -A», «psql -A» o «sort -u» no son agentes y pasan. Si la entrada no se puede leer, deja
 // pasar (no rompe la sesión); el fallo se ve en sus pruebas: node --test .claude/hooks/sin-agente-falso.test.mjs
@@ -23,11 +24,72 @@ export const REGLAS = [
   ['cabecera user-agent en un programa', /["']user-agent["']\s*:\s*["'][^"']*(?:Mozilla|Chrome|Safari|Firefox|Edg)/i],
 ];
 
+// Solo en PowerShell, donde las mayúsculas dan igual: la cabecera en una tabla (@{ 'User-Agent' = … }, $h['User-Agent'] = …
+// o $h.Add('User-Agent', …)) y el parámetro, con comillas o sin ellas, en una tabla (@{ UserAgent = … })
+// o en la sesión ($s.UserAgent = …).
+export const REGLAS_POWERSHELL = [
+  ['cabecera User-Agent en PowerShell', /["']user-agent["']\s*\]?\s*=|\.Add\(\s*["']user-agent["']\s*,/i],
+  ['UserAgent en una tabla o en la sesión de PowerShell', /\bUserAgent["']?\s*\]?\s*=|\.Add\(\s*["']UserAgent["']\s*,/i],
+];
+
+// curl y wget sin «.exe» son, en Windows PowerShell 5.1, otros nombres de Invoke-WebRequest.
+const PETICION = /(?<![\w$-])(?:Invoke-WebRequest|Invoke-RestMethod|iwr|irm|curl|wget)(?![\w.-])/gi;
+// Desde -User ya no es ambiguo con -UseBasicParsing ni con -UseDefaultCredentials, y PowerShell lo acepta.
+const PARAMETRO_AGENTE = /(?<=[\s"')}\]])-User(?:A|Ag|Age|Agen|Agent)?(?![\w-])/i;
+
+// PowerShell acepta guiones y comillas tipográficos, y parte una orden en líneas con un acento grave al final.
+function normalizarPowerShell(orden) {
+  return orden
+    .replace(/`\r?\n/g, ' ')
+    .replace(/[\u2013\u2014\u2015]/g, '-')
+    .replace(/[\u2018\u2019\u201a\u201b]/g, "'")
+    .replace(/[\u201c\u201d\u201e]/g, '"')
+    .replace(/\b(?:curl|wget)\b/gi, nombre => nombre.toLowerCase());
+}
+
+// Lo que sigue a una petición hasta que acaba esa orden, sin el contenido de comillas, paréntesis, llaves ni corchetes:
+// así no la corta un «&» de la dirección ni cuenta el -User de otra orden.
+function argumentosDe(texto) {
+  let argumentos = '';
+  let nivel = 0;
+  for (let i = 0; i < texto.length; i++) {
+    const c = texto[i];
+    if (c === '`') { i++; continue; }
+    if (c === '"' || c === "'") {
+      for (i++; i < texto.length && texto[i] !== c; i++) if (c === '"' && texto[i] === '`') i++;
+      if (nivel === 0) argumentos += '""';
+      continue;
+    }
+    if ('({['.includes(c)) { nivel++; continue; }
+    if (')}]'.includes(c)) {
+      if (nivel === 0) break;
+      nivel--;
+    }
+    if (nivel > 0) continue;
+    if ('\n;|&'.includes(c)) break;
+    argumentos += c;
+  }
+  return argumentos;
+}
+
+function pideConAgente(orden) {
+  return [...orden.matchAll(PETICION)].some(m => PARAMETRO_AGENTE.test(argumentosDe(orden.slice(m.index + m[0].length))));
+}
+
+const primeraRegla = (reglas, orden) => reglas.find(([, re]) => re.test(orden))?.[0] ?? null;
+
+function revisarPowerShell(original) {
+  const orden = normalizarPowerShell(original);
+  if (pideConAgente(orden)) return '-UserAgent de PowerShell';
+  return primeraRegla([...REGLAS, ...REGLAS_POWERSHELL], orden);
+}
+
 export function revisar(entrada) {
-  if (!entrada || entrada.tool_name !== 'Bash') return null;
+  const herramienta = entrada?.tool_name;
+  if (herramienta !== 'Bash' && herramienta !== 'PowerShell') return null;
   const orden = String(entrada.tool_input?.command || '');
-  for (const [nombre, re] of REGLAS) if (re.test(orden)) return nombre;
-  return null;
+  const esPowerShell = herramienta === 'PowerShell' || /\b(?:powershell|pwsh)\b/i.test(orden);
+  return primeraRegla(REGLAS, orden) ?? (esPowerShell ? revisarPowerShell(orden) : null);
 }
 
 // pathToFileURL: en Windows, `file://C:\\…` no coincidía nunca y el control dejaba pasar todo en silencio (16/12/2026).
