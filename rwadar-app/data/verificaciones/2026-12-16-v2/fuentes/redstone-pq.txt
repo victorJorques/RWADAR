@@ -1,0 +1,181 @@
+Products
+Developers
+Institutional
+Asset Issuers
+News
+Company
+Contact Us  →
+HOME
+/
+BLOG
+/
+INTEGRATIONS
+Securitize Tokenized Funds Get Post-Quantum NAV Feeds From RedStone
+BY
+[nombre recortado]
+•
+DECEMBER 15, 2026
+•
+7 MIN READ
+COPY TEXT FOR AI
+Copied for AI! ⚡
+Copied!
+CONTENTS
+RedStone and Securitize Launch Post-Quantum NAV Feeds for Tokenized Funds
+Why Post-Quantum Security Matters for Tokenized Funds
+Why Post-Quantum Cryptography Can’t Wait
+How the Post-Quantum Oracle Feed Works
+What’s Next for Post-Quantum Oracle Data
+Frequently Asked Questions
+About RedStone
+About Securitize
+
+RedStone has delivered the first post-quantum-signed oracle data to Ethereum, in partnership with Securitize (NYSE: SECZ), the leader in tokenized assets. The initial updates carry the net asset value (NAV) of funds tokenized by Securitize, including BlackRock’s BUIDL, Neuberger HINC, Hamilton Lane SCOPE and Apollo ACRED, signed with ML-DSA, a signature scheme designed to withstand quantum-computer attacks. They are live on the Ethereum testnet, with a roadmap for mainnet launch.
+
+TL;DR
+EXECUTIVE SUMMARY
+New signature standard. RedStone has delivered the first post-quantum-signed oracle data to Ethereum, in partnership with Securitize (NYSE: SECZ).
+Testnet first. The feeds run on the Ethereum Sepolia testnet and are verified onchain, with a mainnet launch planned once Ethereum adds native ML-DSA verification.
+Future-proofing the feeds. The pilot gives onchain lending markets NAV data designed to resist forgery by quantum computers, while Ethereum transactions and the fund tokens themselves still rely on classical cryptography.
+No action for holders. Fund holders do not need to take any action, and the funds and their smart contracts are unchanged.
+RedStone and Securitize Launch Post-Quantum NAV Feeds for Tokenized Funds
+
+When a fund is tokenized, its value has to be published onchain so other applications can use it. RedStone does that for funds tokenized by Securitize: it publishes each fund’s NAV, the price per share the fund administrator calculates every day.
+
+Every price, collateral value and fund valuation that reaches a blockchain arrives with a digital signature vouching for its authenticity, and a sufficiently powerful quantum computer is expected to be able to forge those signatures, letting false figures pass as real. RedStone designed and built its answer in-house: replace the signature itself. On the new feeds, each NAV update is signed with ML-DSA, the quantum-resistant standard published by the U.S. National Institute of Standards and Technology, in place of the elliptic-curve signature used today. The data stays exactly the same; only the lock on it changes.
+
+The launch builds on RedStone and Securitize’s longstanding collaboration, which in 2025 led to the joint introduction of the Trusted Single Source Oracle (TSSO), a cryptographically verifiable architecture designed specifically for delivering authoritative fund NAV data onchain. The post-quantum feeds are the next step in that work, with an upgrade to TSSO planned to incorporate them.
+
+Why Post-Quantum Security Matters for Tokenized Funds
+
+Tokenized U.S. Treasury funds held about $14.1 billion on 24 November 2026, and Securitize reported $4.8 billion in tokenized assets on its platform at the end of September.
+
+A growing share of that money works as collateral. Investors post fund shares to borrow against them, and lending markets read the fund’s published value to decide how much to lend and when to sell a position, while stablecoin issuers use the same figure to show their reserves are backed. Someone able to forge that value could borrow far more than a position is worth or force the sale of healthy positions, all without touching the fund itself.
+
+RedStone secures $700B in onchain derivatives volume in 2026 and $10bn of deposited assets for 230+ clients across more than 110 blockchains. For an oracle at that scale, the signature is the foundation of trust, and also the point of greatest exposure.
+
+Quantum computers capable of that do not exist yet, but tokenized funds are built to be held for years, and Ethereum is targeting full quantum resistance by December 2029. Protecting the data layer now means fund data doesn’t have to wait for base chains to upgrade.
+
+Why Post-Quantum Cryptography Can’t Wait
+
+On 2 December, the U.S. National Security Agency told owners, operators and vendors of national security systems to accelerate their move to post-quantum cryptography. The warning weighed on Bitcoin and pushed the total crypto market below $2 trillion, even as Bitwise and Strategy urged investors to stay calm.
+
+The launch positions RedStone ahead of both the blockchains it serves and its industry peers: across the oracle sector, post-quantum security has so far stayed at the research stage. As banks and asset managers make the same migration, it brings the pricing feed onto the NIST standards the rest of their technology is moving to, so the data layer doesn’t become the weak link.
+
+How the Post-Quantum Oracle Feed Works
+
+Each NAV update on the new feeds is signed with ML-DSA, the quantum-resistant standard NIST finalized in August 2024 (FIPS 204), in place of the elliptic-curve signature used today. The data package itself is unchanged. A consumer contract built for the new feeds verifies the ML-DSA signature and rejects anything signed the old way.
+
+Investors see no change: the funds and their smart contracts are untouched, and only the way valuation data is signed and delivered is new. The post-quantum feeds run alongside RedStone’s existing feeds, which keep operating as before, so lending markets and other users can move to the new feeds when they are ready. RedStone based the signature format on draft Ethereum proposals for post-quantum signatures, so it should carry over with little change if the network adopts them.
+
+Checking the new signature on Ethereum currently costs about 30 times as much as a normal update. RedStone expects that cost to fall sharply once Ethereum supports these signatures natively, which is also when the feeds will move from testnet to mainnet.
+
+What’s Next for Post-Quantum Oracle Data
+
+RedStone’s post-quantum signing is designed to extend across its full range of data feeds, giving other tokenized fund issuers a ready path to the same protection without changes to their smart contracts. Mainnet deployment follows once Ethereum supports native verification of post-quantum signatures, and the upcoming upgrade of TSSO, co-developed by RedStone and Securitize for cryptographically verifiable NAV delivery, is the next step towards full post-quantum security.
+
+Read how RedStone and Securitize built TSSO for verifiable NAV delivery.
+
+Frequently Asked Questions
+What is a post-quantum oracle?
+Why do tokenized funds need post-quantum protection?
+Which funds use RedStone’s post-quantum feeds?
+Does anything change for fund holders?
+When will the feeds go live on Ethereum?
+About RedStone
+
+RedStone is the data layer for institutional DeFi, delivering secure, low-latency price feeds for digital assets, RWAs, stablecoins, LSTs, LRTs, and Bitcoin LSTs across 110+ chains. Trusted by 230+ clients, including Securitize, Morpho, Pendle, Spark, Ether.fi, Ethena, Lombard, and Compound, RedStone powers lending, stablecoins, perpetuals, and tokenized asset markets with custom pricing infrastructure built for complex onchain systems. RedStone provides data for tokenized products including BlackRock’s BUIDL, Apollo ACRED, and Hamilton Lane SCOPE. Learn more at redstone.finance.
+
+About Securitize
+
+Securitize Corp. (NYSE: SECZ), the leading platform for tokenized assets, is bringing the world onchain through tokenized funds in partnership with top-tier asset managers such as Apollo, ARK, BlackRock, BNY, Neuberger, Hamilton Lane, VanEck and others. It is the only company operating regulated digital-securities infrastructure in both the U.S. and EU, and has been named to the Forbes 2026 Fintech 50 and CNBC World’s Top Fintech Companies 2026 lists.
+
+For more information, please visit:
+
+Website | X/Twitter | LinkedIn
+
+SHARE THIS ARTICLE
+Copy text for AI
+Share on X
+LinkedIn
+Copy Link
+DISCOVER MORE
+Related Insights & Updates
+View All Articles
+DEC 15, 2026
+5 MIN READ
+RedStone Settle Powers Instant Redemptions for Midas’s Tokenized Assets
+
+Midas has added RedStone Settle as a redemption option for mTBILL holders, who can now sell their position in one onchain transaction.
+
+READ STORY
+INTEGRATIONS
+DEC 10, 2026
+4 MIN READ
+Superstate’s APRIME Brings Structured Credit Onchain, With RedStone NAV on Tempo
+
+Fundamental pricing for Superstate’s new tokenized structured credit fund, now live on Tempo. TL;DR APRIME is the first fund dedicated to AMAPS, a rated structured credit program with roughly $35 billion issued across seven issuances. Qualified purchasers subscribe and redeem daily. Shares are held in book-entry form or tokenized on Tempo, Solana, and Ethereum. RedStone […]
+
+READ STORY
+INTEGRATIONS
+NOV 24, 2026
+6 MIN READ
+SPLUS’s Reserves Are Now Independently Verified by RedStone
+
+RedStone’s Proof of Reserve dashboard for Sierra’s SPLUS shows what backs every token, from the onchain vault position down to the RWAs in OpenTrade’s Prime+ vault.
+
+READ STORY
+INTEGRATIONS
+
+The infrastructure for onchain finance.
+
+$RED Token
+Bug Bounty
+ISO/IEC 27001:2022 Certified
+PRODUCTS
+Product Stack
+Institutional
+Price Feeds
+RedStone Live
+RedStone Settle
+RedStone Atom (OEV)
+RedStone Bolt
+Proof of Reserve
+COMPANY
+Clients
+Developers
+Docs
+About Us
+Careers
+Security
+Contact
+Brand kit
+NEWS
+Blog
+Case Studies
+Reports
+RSS News feed
+SOCIALS
+LinkedIn
+X (Twitter)
+YouTube
+Telegram
+GitHub
+
+© 2026 RedStone. All rights reserved.
+
+Security
+MiCA white paper
+Privacy Policy
+Terms of Use
+contact@redstone.finance
+Manage Cookies
+We Value Your Privacy
+
+RedStone uses cookies to enhance your experience with our blockchain oracle services. We process your data in accordance with GDPR requirements to provide personalized content and analyze our traffic.
+
+By clicking "Accept All", you consent to our use of cookies. Customize your preferences anytime.
+Learn more | Privacy Policy | Terms of Service
+CUSTOMIZE
+REJECT OPTIONAL
+ACCEPT ALL

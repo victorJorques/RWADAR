@@ -2409,6 +2409,54 @@
      "sha256": "25bca809e1eb6f72d77bda842165866cbafb2daac5d74cab6e32a1cd827b8c48"
     }
    }
+  },
+  "hong-kong-oficinas-atardecer": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "torres de oficinas de cristal del centro de Hong Kong al atardecer, vistas desde un paso elevado sin gente, con la luz cálida en las fachadas",
+   "prompt": "office towers of central Hong Kong at sunset seen from an empty elevated walkway, warm evening light on glass facades, quiet street below, green hillside behind",
+   "semilla": 4161,
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "pagos-stablecoins"
+   ],
+   "bytes": 79354,
+   "sha256": "963dfa1d8bb59527ec9426d499af1777c032c0a24e7944b248dd828dbad57cc3",
+   "variantes": {
+    "480": {
+     "bytes": 15414,
+     "sha256": "f25e13ecedbace0500ecccd625be4736802c7fb33f2665e817a9293d2fb6f676"
+    },
+    "960": {
+     "bytes": 38838,
+     "sha256": "559f0a41feb54f12e5c5fc5a7bdae80d5f90a32cff33590158cd79a552c7ba29"
+    }
+   }
+  },
+  "oficina-financiera-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una oficina diáfana y vacía de día, con mesas de trabajo, sillas y ventanales a una calle de oficinas, sin pantallas encendidas",
+   "prompt": "empty open-plan office on a weekday morning, rows of tidy desks and chairs, large windows onto a street of office buildings, natural daylight, monitors switched off",
+   "semilla": 4171,
+   "encuadre": "50% 50%",
+   "temas": [
+    "emisiones-infraestructura",
+    "pagos-stablecoins"
+   ],
+   "bytes": 86920,
+   "sha256": "3471c3681089b81eee30ddca455d06f436c832c2ec6d618e3edd3ffb33e09379",
+   "variantes": {
+    "480": {
+     "bytes": 18902,
+     "sha256": "6ab4e4b74cb3f2f670907b3d3e91b667caa09825b1457f31d7c102b80b2c8d16"
+    },
+    "960": {
+     "bytes": 45598,
+     "sha256": "5c006a8c850ab818ebedafa0b414b176830b51f1526ad5c5d25f0ddff6dd3fc7"
+    }
+   }
   }
  }
 }

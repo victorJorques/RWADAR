@@ -1,0 +1,77 @@
+{
+ "adi-buidl": {
+  "url": "https://www.nasdaq.com/press-release/adi-foundation-announces-launch-blackrocks-buidl-adi-chain-2026-12-15",
+  "horaUtc": "2026-12-16T08:24:07Z",
+  "http": 502,
+  "archivo": "fuentes/adi-buidl.txt",
+  "sha256": "53bf0093ee81e5a202402de8b0b06bfa46b6ba796ebfe1606722b05a42172181",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "adi-buidl-zawya": {
+  "url": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523",
+  "horaUtc": "2026-12-16T08:24:57Z",
+  "http": 200,
+  "archivo": "fuentes/adi-buidl-zawya.txt",
+  "sha256": "ae8de82d153465f89260abbed3e99f5f6c028b68487c67278607c9ea34436c3c",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "3b1b724e88b50843b9f01a949f2e54b5dee5c71b32c624714ee641a8d8350b82"
+ },
+ "adi-buidl-zawya1": {
+  "url": "https://www.zawya.com/en/press-release/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2902393",
+  "horaUtc": "2026-12-16T08:25:02Z",
+  "http": 200,
+  "archivo": "fuentes/adi-buidl-zawya1.txt",
+  "sha256": "c3dfd509a7e7b269dab04f1cc808b762122794f5281838f93ab49674c41e22e8",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "84daa8b046344ecb981a8168ebf90856cb0b20d56b8ce80e212305359d4a1e5c"
+ },
+ "alterna-campana": {
+  "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0",
+  "horaUtc": "2026-12-16T08:24:19Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-campana.txt",
+  "sha256": "d26211488f0bbfa05b39a38f2597902eceef4b640090ef53cec8d96c34c42f0b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "alterna-faq": {
+  "url": "https://alterna-z.com/seminar/d9m61f28l0ho9ibt4ae0",
+  "horaUtc": "2026-12-16T08:24:14Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-faq.txt",
+  "sha256": "054830a5a7cf2317942ec8d7726364a49ef39ca6d49faaf0b3aaa6de5a7d88c1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "alterna-web": {
+  "url": "https://alterna-z.com/",
+  "horaUtc": "2026-12-16T08:24:24Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-web.txt",
+  "sha256": "8ba6a7a8656876717a524b9b876bb0f18ecac14632c53565152a24becec67991",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "buidl": {
+  "url": "https://securitize.io/blackrock/buidl",
+  "horaUtc": "2026-12-16T08:23:32Z",
+  "http": 200,
+  "archivo": "fuentes/buidl.txt",
+  "sha256": "8c63226b5d866a377101529da73f51c9852387e192045a1d3630410c35e97425",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-tokens": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-16T08:23:27Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-tokens.txt",
+  "sha256": "3459c895df681e9f9d35528975a1a448c3620e6f1ac4aac311f22763d1e0ebd5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mitsui-nota": {
+  "url": "https://www.mitsui.com/jp/en/topics/2026/1254593_15355.html",
+  "horaUtc": "2026-12-16T08:24:31Z",
+  "http": 200,
+  "archivo": "fuentes/mitsui-nota.txt",
+  "sha256": "0714343cc9af89131458cf1eb1cc4943b16a04d2becfefbbf9e3a06b0d13f113",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "135dd4a21101d47c7613b2358a9a83ca00b299dbb608f84876ee9b5a43072433"
+ }
+}

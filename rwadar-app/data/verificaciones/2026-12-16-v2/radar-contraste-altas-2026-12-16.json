@@ -1,0 +1,52 @@
+{
+  "fecha": "2026-12-16",
+  "fuentesNuevas": 3,
+  "correctas": 3,
+  "contraste": [
+    {
+      "id": "mirae-prn",
+      "url": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
+      "horaUtc": "2026-12-16T08:25:26Z",
+      "copia": "fuentes/mirae-prn.txt",
+      "sha256": "55b64d544220b239a07afd727c763d82864ac7f5ff0ad1dd00383062c697129b",
+      "comprobaciones": [
+        "Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Launches\\ RWA\\ Arena\\ in\\ its\\ MAPS\\ app",
+        "HONG\\ KONG,\\ Dec\\.\\ 16,\\ 2026\\ /PRNewswire/",
+        "Eligible\\ clients\\ can\\ access\\ selected\\ tokenised\\ investment\\ products\\ through\\ their\\ existing\\ MAPS\\ accounts",
+        "eligible\\ investors\\ can\\ browse\\ available\\ tokenised\\ offerings,\\ review\\ product\\ information\\ and\\ submit\\ subscription\\ or\\ redemption\\ requests\\ directly\\ through\\ their\\ brokerage\\ accounts",
+        "Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited\\ \\(SFC\\ CE\\ No\\.:\\ BJB333\\)",
+        "Products\\ available\\ on\\ RWA\\ Arena\\ are\\ offered\\ only\\ to\\ eligible\\ clients\\ and\\ are\\ subject\\ to\\ suitability\\ requirements\\.\\ Certain\\ products\\ are\\ available\\ to\\ Professional\\ Investors\\ only\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "mirae-maps",
+      "url": "https://maps.miraeasset.hk/en/index.html",
+      "horaUtc": "2026-12-16T08:25:32Z",
+      "copia": "fuentes/mirae-maps.txt",
+      "sha256": "8222d81764f8707c465599139fddb7db3e188f7bc02c0ed2ee8f254544e9330f",
+      "comprobaciones": [
+        "MAPS\\ \\(Mirae\\ Asset\\ Portfolio\\ Service\\)\\ is\\ a\\ financial\\ investment\\ and\\ trading\\ platform\\ provided\\ by\\ Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited",
+        "Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited\\ is\\ licensed\\ by\\ the\\ Securities\\ and\\ Futures\\ Commission\\ of\\ Hong\\ Kong\\ \\(CE\\ No\\.\\ BJB333\\)\\ to\\ carry\\ on\\ Type\\ 1\\ \\(dealing\\ in\\ securities\\),\\ Type\\ 2\\ \\(dealing\\ in\\ futures\\ contracts\\),\\ Type\\ 4\\ \\(advising\\ on\\ securities\\),\\ Type\\ 6\\ \\(advising\\ on\\ corporate\\ finance\\)\\ and\\ Type\\ 9\\ \\(asset\\ management\\)\\ regulated\\ activities\\.",
+        "This\\ website\\ is\\ intended\\ for\\ residents\\ of\\ Hong\\ Kong\\ only\\.",
+        "the\\ products\\ and\\ services\\ described\\ are\\ not\\ directed\\ at,\\ and\\ not\\ available\\ to,\\ residents\\ of\\ Mainland\\ China,\\ U\\.S\\.\\ persons"
+      ],
+      "ok": true
+    },
+    {
+      "id": "mirae-sfc",
+      "url": "https://www.sfc.hk/-/media/EN/files/LIC/pr/variation_condition_20260430.pdf",
+      "horaUtc": "2026-12-16T08:25:34Z",
+      "copia": "fuentes/mirae-sfc.txt",
+      "sha256": "ec977adefe6854d9e02d1e4992462608e57f85596074372654b23164ce4e5c3c",
+      "comprobaciones": [
+        "CONDITION\\ VARIATIONS\\ OF\\ LICENSED\\ PERSONS\\ /\\ REGISTERED\\ INSTITUTIONS",
+        "DURING\\ 04/2026",
+        "CE\\ Name:\\ Mirae\\ Asset\\ Securities\\ \\(HK\\)\\ Limited\\ CE\\ No\\.:\\ BJB333\\ Licence\\ Type:\\ Licensed\\ Corporation",
+        "shall\\ only\\ provide\\ such\\ services\\ to\\ persons\\ which\\ are,\\ and\\ remain\\ at\\ all\\ times,\\ its\\ clients\\ in\\ respect\\ of\\ its\\ business\\ in\\ Type\\ 1\\ regulated\\ activity\\ \\(dealing\\ in\\ securities\\)"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 356 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-16.json (comprobar-radar.mjs y cambios-radar.json)."
+}

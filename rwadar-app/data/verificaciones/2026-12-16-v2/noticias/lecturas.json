@@ -1,0 +1,82 @@
+{
+ "mirae-prn": {
+  "url": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
+  "horaUtc": "2026-12-16T08:25:26Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/mirae-prn.txt",
+  "sha256": "55b64d544220b239a07afd727c763d82864ac7f5ff0ad1dd00383062c697129b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mirae-maps": {
+  "url": "https://maps.miraeasset.hk/en/index.html",
+  "horaUtc": "2026-12-16T08:25:32Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/mirae-maps.txt",
+  "sha256": "8222d81764f8707c465599139fddb7db3e188f7bc02c0ed2ee8f254544e9330f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hkma-ehkd": {
+  "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-5/",
+  "horaUtc": "2026-12-16T08:25:51Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/hkma-ehkd.txt",
+  "sha256": "68d4c9d1ed6512061f570a5f234cd5cc27ed85498bb535b11458400e17e65bc6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tzero-circle": {
+  "url": "https://www.tzero.com/news/tzero-and-circle-to-bring-usdc-settlement-to-tokenized-financial-markets",
+  "horaUtc": "2026-12-16T08:25:55Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/tzero-circle.txt",
+  "sha256": "c62f11664cdcd9c1d60558480060ecd3002d2febbdc44ba8e01818843f51667f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nyse-chainlink": {
+  "url": "https://tv.nyse.com/nyse-pre-market-update-2/season%3A2/videos/12-15-2026-chainlink-brings-nyse-s-real-time-data-onchain",
+  "horaUtc": "2026-12-16T08:26:01Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/nyse-chainlink.txt",
+  "sha256": "a0e3a4deb2281aebb59c42b8074e2cf127fb9595721d5015fd2c6a6e3d7d4429",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "redstone-pq": {
+  "url": "https://www.redstone.finance/blog/securitize-tokenized-funds-get-post-quantum-nav-feeds-from-redstone/",
+  "horaUtc": "2026-12-16T08:25:39Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/redstone-pq.txt",
+  "sha256": "8c70716628524b3509eb6f852f49ef32aaf19eb5c5898217facc8c51883ce935",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "adi-buidl-zawya": {
+  "url": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523",
+  "horaUtc": "2026-12-16T08:24:57Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/adi-buidl-zawya.txt",
+  "sha256": "ae8de82d153465f89260abbed3e99f5f6c028b68487c67278607c9ea34436c3c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "buidl": {
+  "url": "https://securitize.io/blackrock/buidl",
+  "horaUtc": "2026-12-16T08:23:32Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/buidl.txt",
+  "sha256": "8c63226b5d866a377101529da73f51c9852387e192045a1d3630410c35e97425",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "sec-wt": {
+  "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+  "horaUtc": "2026-12-16T08:25:44Z",
+  "http": 403,
+  "archivo": "(fuera de Git) fuentes/sec-wt.txt",
+  "sha256": "cc705ad2bdd7f95b2fecaa46f42babab1275b1f12c9887fa9553f41e296428ac",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "sec-wt-sol": {
+  "url": "https://www.sec.gov/files/investment/no-action/wisdomtree-digital-management-inc-tokenized-exchange-traded-funds-incoming-letter-121526.pdf",
+  "horaUtc": "2026-12-16T08:25:44Z",
+  "http": 403,
+  "archivo": "(fuera de Git) fuentes/sec-wt-sol.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: Command failed: pdftotext -layout /home/user/RWADAR/rwadar-app/data/verificaciones/2026-12-16-v2/fuentes/.sec-wt-sol.pdf -"
+ }
+}

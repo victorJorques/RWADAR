@@ -1,0 +1,141 @@
+{
+ "radar-360x-web": {
+  "url": "https://www.360x.com/",
+  "horaUtc": "2026-12-16T08:44:00Z",
+  "http": 403,
+  "archivo": "fuentes/radar-360x-web.txt",
+  "sha256": "a50c880f967f780a269169a2f224c7080c778b99cb4dd5aa899edc9e78cfad2a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-blocksquare-terms": {
+  "url": "https://blocksquare.io/",
+  "horaUtc": "2026-12-16T08:42:34Z",
+  "http": 200,
+  "archivo": "fuentes/radar-blocksquare-terms.txt",
+  "sha256": "4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-blocksquare-web": {
+  "url": "https://blocksquare.io/",
+  "horaUtc": "2026-12-16T08:40:01Z",
+  "http": 200,
+  "archivo": "fuentes/radar-blocksquare-web.txt",
+  "sha256": "4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-16T08:40:41Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-duk.txt",
+  "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-colb-web": {
+  "url": "https://www.colb.finance/",
+  "horaUtc": "2026-12-16T08:42:16Z",
+  "http": 200,
+  "archivo": "fuentes/radar-colb-web.txt",
+  "sha256": "a4a78a347bf2e4e8118c5e65a616ddcdc60fb988ffd097c7559b3377f69e9e40",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-goidr-preguntas": {
+  "url": "https://goidr.co.id/faq",
+  "horaUtc": "2026-12-16T08:40:57Z",
+  "http": 200,
+  "archivo": "fuentes/radar-goidr-preguntas.txt",
+  "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-16T08:39:51Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-c16-emision.txt",
+  "sha256": "185a178735faff307fac4f3c33d3b1e3dd63cc2bb73ab3935ae7bfd5ebfc1f84",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "4451b9b9ba3cadbb09a6cef597f871f42ab8c610499e86cc02e0058c5f6bb0ca"
+ },
+ "radar-hausera-web": {
+  "url": "https://hausera.io/",
+  "horaUtc": "2026-12-16T08:39:56Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-web.txt",
+  "sha256": "7142e07a01dafbb9f2d4741fa2713382632513d315bbadefd6ab686c6c0ceb4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-kucoin-anuncio-xstocks": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+  "horaUtc": "2026-12-16T08:39:46Z",
+  "http": 200,
+  "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+  "sha256": "ddef7f61d67ea65a90ed73eda304b06fa8be7eb2e683f86ccefcad6502286a9d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-monetae-confianza": {
+  "url": "https://monetae.io/es/centro-de-confianza",
+  "horaUtc": "2026-12-16T08:40:31Z",
+  "http": 200,
+  "archivo": "fuentes/radar-monetae-confianza.txt",
+  "sha256": "abd7524f6a99b302b6be4bbb67605a5dd091d6e686dbaae6fc7a93f8d3733b75",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-nbk-notas": {
+  "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
+  "horaUtc": "2026-12-16T08:40:26Z",
+  "http": 500,
+  "archivo": "fuentes/radar-nbk-notas.txt",
+  "sha256": "5e1065a035c60bdd2cca0943b1480a895c67c90f8b49bf544c559cc68927d76c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-openeden-bma-registro": {
+  "url": "https://www.bma.bm/regulated-entities",
+  "horaUtc": "2026-12-16T08:40:14Z",
+  "http": 403,
+  "archivo": "fuentes/radar-openeden-bma-registro.txt",
+  "sha256": "58404bdf6dc25c24fedd979469e69bfb8dc9ebca64a469929a858a12b12b9c30",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-paxg-occ": {
+  "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+  "horaUtc": "2026-12-16T08:40:58Z",
+  "http": 200,
+  "archivo": "fuentes/radar-paxg-occ.txt",
+  "sha256": "fc5259b6f9cb019f7250bdf4767c23bcf6b80564ff892c5320a0869222c5ac76",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "radar-pdax-bonds": {
+  "url": "https://pdax.ph/bonds/",
+  "horaUtc": "2026-12-16T08:42:29Z",
+  "http": 200,
+  "archivo": "fuentes/radar-pdax-bonds.txt",
+  "sha256": "182818aba76552faa4e50f03c7ff455b2497da77022e9cc5b36c1783b9761784",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-plume-web": {
+  "url": "https://plume.org/",
+  "horaUtc": "2026-12-16T08:40:51Z",
+  "http": 200,
+  "archivo": "fuentes/radar-plume-web.txt",
+  "sha256": "81570e5b3245482a9eaaee05ac0904964e40f0919a8cffad3080bbe399899484",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "7e6dc10abc6abf003860af78d772b3f384a1a224a2d68a247f178e30fc60ade8"
+ },
+ "radar-redstone-mtbill": {
+  "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
+  "horaUtc": "2026-12-16T08:40:10Z",
+  "http": 200,
+  "archivo": "fuentes/radar-redstone-mtbill.txt",
+  "sha256": "a0c8c7a6e7afa9ecf97a9050e86987f7282c9990e4e49aa1c9c3215047172d1f",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "1da264d17e4877d29898fc666aaaf2f4d79119a94d309ffdc9687933d16dd05e"
+ },
+ "radar-tribe-web": {
+  "url": "https://tribeinvest.co/",
+  "horaUtc": "2026-12-16T08:40:46Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tribe-web.txt",
+  "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "mirae-hong-kong-maps-rwa-arena",
+    "fecha": "2026-12-16",
+    "seccion": "hoy",
+    "categoria": "producto",
+    "ambito": "Mundo",
+    "titulo": "Mirae lleva fondos y notas en token a su app de Hong Kong",
+    "resumen": "Mirae Asset Securities presentó el 16/12 RWA Arena dentro de MAPS, su app de bolsa en Hong Kong. Los clientes que reúnan los requisitos pueden ver productos tokenizados seleccionados y pedir su suscripción o su reembolso desde su cuenta, junto a acciones y activos virtuales.",
+    "porQueImporta": "Solo para clientes que reúnan los requisitos y pasen la prueba de idoneidad; algunos productos, solo para profesionales. Fuera de la app no publica productos ni mínimos, y su web mira a residentes en Hong Kong: desde España no consta.",
+    "en": {
+      "titulo": "Mirae brings tokenised funds and notes to its Hong Kong app",
+      "resumen": "Mirae Asset Securities launched RWA Arena on 16/12 inside MAPS, its brokerage app in Hong Kong. Eligible clients can view selected tokenised products and submit subscription or redemption requests from their account, alongside shares and virtual assets.",
+      "porQueImporta": "Only for eligible clients who pass a suitability check; some products are for professionals only. Outside the app it lists no products or minimums, and its website targets Hong Kong residents: no access from Spain is stated.",
+      "tituloInformativo": "Mirae Asset Securities (HK) launches RWA Arena in its MAPS app on 16/12 to distribute tokenised products to eligible clients"
+    },
+    "fuente": {
+      "nombre": "Mirae Asset Securities (HK), comunicado del 16/12/2026 (PR Newswire)",
+      "url": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
+      "tipo": "empresa"
+    },
+    "consultadaEl": "2026-12-16",
+    "tituloInformativo": "Mirae Asset Securities (HK) lanza el 16/12 RWA Arena en su app MAPS para distribuir productos tokenizados a clientes elegibles",
+    "imagen": "hong-kong-bahia-dia"
+  },
+  {
+    "id": "hkex-hkma-margen-nocturno-ehkd",
+    "fecha": "2026-12-15",
+    "seccion": "hoy",
+    "categoria": "mercado",
+    "ambito": "Mundo",
+    "titulo": "Hong Kong usa su dólar digital para pagar garantías de noche",
+    "resumen": "La bolsa de Hong Kong (HKEX) y su autoridad monetaria lanzaron el 15/12 un sistema para que los miembros de su cámara de derivados depositen garantías por adelantado en la sesión de tarde y noche, fuera del horario de los bancos. Usa e-HKD, una moneda digital mayorista del banco central que funciona las 24 horas.",
+    "porQueImporta": "Es una herramienta mayorista para los miembros de la cámara de compensación, no una moneda para el público. Acompaña la ampliación del horario de los derivados prevista desde marzo de 2027, aún pendiente de aprobación.",
+    "en": {
+      "titulo": "Hong Kong uses its digital dollar to post margin at night",
+      "resumen": "Hong Kong’s exchange (HKEX) and the Hong Kong Monetary Authority launched on 15/12 a system that lets members of its derivatives clearing house make advance margin deposits during the after-hours session, outside banking hours. It uses e-HKD, a wholesale central bank digital currency that runs 24/7.",
+      "porQueImporta": "It is a wholesale tool for clearing house members, not a currency for the public. It supports the planned extension of derivatives trading hours from March 2027, still subject to approval.",
+      "tituloInformativo": "HKEX and the HKMA launch on 15/12 an e-HKD payment solution for advance margin deposits in the derivatives after-hours session"
+    },
+    "fuente": {
+      "nombre": "Autoridad Monetaria de Hong Kong, comunicado conjunto con HKEX del 15/12/2026",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-5/",
+      "tipo": "regulador"
+    },
+    "consultadaEl": "2026-12-16",
+    "tituloInformativo": "HKEX y la HKMA lanzan el 15/12 el pago con e-HKD de garantías anticipadas en la sesión de tarde y noche de derivados",
+    "imagen": "hong-kong-oficinas-atardecer"
+  },
+  {
+    "id": "tzero-circle-usdc-liquidacion-valores",
+    "fecha": "2026-12-15",
+    "seccion": "hoy",
+    "categoria": "producto",
+    "ambito": "Mundo",
+    "titulo": "tZERO quiere liquidar valores en token con USDC: es un plan",
+    "resumen": "tZERO anunció el 15/12 que planea colaborar con Circle para que USDC sea su moneda digital de liquidación por defecto en valores tokenizados: emisión, compraventa en su sistema de negociación y pagos a los inversores, sobre Arc, la red de Circle. También estudiarán la entrega contra pago.",
+    "porQueImporta": "Es un acuerdo previsto, pendiente de contratos definitivos, análisis regulatorio y aprobaciones, que se pondría en marcha por fases: hoy no hay un servicio abierto. Se dirige a las instituciones que usan la infraestructura de tZERO.",
+    "en": {
+      "titulo": "tZERO plans to settle tokenised securities in USDC",
+      "resumen": "tZERO announced on 15/12 that it plans to work with Circle so that USDC becomes its default digital-dollar settlement asset for tokenised securities: issuance, trading on its alternative trading system and investor distributions, on Arc, Circle’s blockchain. They will also explore delivery-versus-payment settlement.",
+      "porQueImporta": "It is a planned agreement, subject to definitive agreements, regulatory analysis and approvals, with phased implementation: there is no open service today. It is aimed at institutions using tZERO’s infrastructure.",
+      "tituloInformativo": "tZERO announces on 15/12 plans with Circle to bring USDC settlement to tokenised securities on Arc"
+    },
+    "fuente": {
+      "nombre": "tZERO, comunicado del 15/12/2026",
+      "url": "https://www.tzero.com/news/tzero-and-circle-to-bring-usdc-settlement-to-tokenized-financial-markets",
+      "tipo": "empresa"
+    },
+    "consultadaEl": "2026-12-16",
+    "tituloInformativo": "tZERO anuncia el 15/12 sus planes con Circle para liquidar valores tokenizados con USDC sobre Arc",
+    "imagen": "oficina-financiera-dia"
+  },
+  {
+    "id": "nyse-chainlink-datos-bursatiles",
+    "fecha": "2026-12-15",
+    "seccion": "hoy",
+    "categoria": "mercado",
+    "ambito": "Mundo",
+    "titulo": "Los precios de la Bolsa de Nueva York llegan a la cadena",
+    "resumen": "En su vídeo informativo del 15/12, la Bolsa de Nueva York (NYSE) anunció que Chainlink lleva sus datos de mercado en tiempo real a la cadena de bloques. La página del vídeo no detalla qué datos, en qué redes ni en qué condiciones.",
+    "porQueImporta": "Lo que llega a la cadena son datos de precios, no acciones ni ETF: no es una bolsa tokenizada ni permite comprar nada. Sirve a las aplicaciones que necesitan cotizaciones de una fuente reconocida.",
+    "en": {
+      "titulo": "New York Stock Exchange prices arrive on the blockchain",
+      "resumen": "In its news video of 15/12, the New York Stock Exchange (NYSE) announced that Chainlink brings its real-time market data onchain. The video page does not say which data, on which networks or on what terms.",
+      "porQueImporta": "What goes onchain is price data, not shares or ETFs: it is not a tokenised exchange and you cannot buy anything through it. It serves applications that need quotes from a recognised source.",
+      "tituloInformativo": "NYSE says on 15/12 that Chainlink brings its real-time market data onchain"
+    },
+    "fuente": {
+      "nombre": "NYSE, vídeo informativo del 15/12/2026",
+      "url": "https://tv.nyse.com/nyse-pre-market-update-2/season%3A2/videos/12-15-2026-chainlink-brings-nyse-s-real-time-data-onchain",
+      "tipo": "empresa"
+    },
+    "consultadaEl": "2026-12-16",
+    "tituloInformativo": "La NYSE dice el 15/12 que Chainlink lleva sus datos de mercado en tiempo real a la cadena",
+    "imagen": "real-bolsa-nueva-york-fachada"
+  },
+  {
+    "id": "redstone-securitize-nav-poscuantico-testnet",
+    "fecha": "2026-12-15",
+    "seccion": "hoy",
+    "categoria": "producto",
+    "ambito": "Mundo",
+    "titulo": "Fondos en token prueban firmas contra ordenadores cuánticos",
+    "resumen": "RedStone y Securitize empezaron el 15/12 a publicar el valor liquidativo de BUIDL (BlackRock), HINC, SCOPE y ACRED firmado con ML-DSA, un estándar pensado para resistir a los ordenadores cuánticos. Por ahora funciona en una red de pruebas de Ethereum (Sepolia).",
+    "porQueImporta": "Es una prueba: la red principal llegará cuando Ethereum admita verificar esas firmas. Las transacciones y los propios tokens siguen con la criptografía de siempre, y los fondos no cambian: sus partícipes no tienen que hacer nada.",
+    "en": {
+      "titulo": "Tokenised funds test quantum-resistant signatures",
+      "resumen": "RedStone and Securitize began on 15/12 to publish the net asset value of BUIDL (BlackRock), HINC, SCOPE and ACRED signed with ML-DSA, a standard designed to withstand quantum computers. For now it runs on an Ethereum testnet (Sepolia).",
+      "porQueImporta": "It is a pilot: mainnet will follow once Ethereum supports verifying those signatures. Transactions and the tokens themselves still use classical cryptography, and the funds do not change: holders do not need to do anything.",
+      "tituloInformativo": "RedStone and Securitize launch on 15/12 post-quantum-signed NAV feeds for tokenised funds on the Ethereum testnet"
+    },
+    "fuente": {
+      "nombre": "RedStone, artículo del 15/12/2026",
+      "url": "https://www.redstone.finance/blog/securitize-tokenized-funds-get-post-quantum-nav-feeds-from-redstone/",
+      "tipo": "empresa"
+    },
+    "consultadaEl": "2026-12-16",
+    "tituloInformativo": "RedStone y Securitize lanzan el 15/12 datos de valor liquidativo con firma poscuántica en la red de pruebas de Ethereum",
+    "imagen": "real-servidores-cables"
+  },
+  {
+    "id": "blackrock-buidl-red-adi-chain",
+    "fecha": "2026-12-10",
+    "seccion": "hoy",
+    "categoria": "producto",
+    "ambito": "Mundo",
+    "titulo": "El fondo en token de BlackRock llega a una red de Abu Dabi",
+    "resumen": "ADI Foundation anunció que BUIDL, el fondo de liquidez en dólares de BlackRock tokenizado por Securitize, ya funciona en ADI Chain, la red de Abu Dabi que liquida DDSC, la moneda estable en dírhams. Es el primer proyecto del acuerdo que BlackRock y ADI Foundation firmaron en diciembre de 2025.",
+    "porQueImporta": "Es el mismo fondo institucional en una red más: no cambia quién puede invertir ni abre una nueva suscripción. BUIDL invierte en efectivo, letras del Tesoro de EE. UU. y repos, y solo pueden tenerlo los inversores que Securitize admite.",
+    "en": {
+      "titulo": "BlackRock’s tokenised fund lands on an Abu Dhabi chain",
+      "resumen": "ADI Foundation announced that BUIDL, BlackRock’s US dollar liquidity fund tokenised by Securitize, is live on ADI Chain, the Abu Dhabi network that already settles DDSC, the dirham stablecoin. It is the anchor project of the agreement BlackRock and ADI Foundation signed in December 2025.",
+      "porQueImporta": "It is the same institutional fund on one more network: it does not change who can invest or open a new subscription. BUIDL invests in cash, US Treasury bills and repos, and only investors whitelisted by Securitize can hold it.",
+      "tituloInformativo": "ADI Foundation announces on 10/12 the launch of BlackRock’s BUIDL, tokenised by Securitize, on ADI Chain"
+    },
+    "fuente": {
+      "nombre": "ADI Foundation, comunicado del 10/12/2026 (Zawya)",
+      "url": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523",
+      "tipo": "empresa"
+    },
+    "consultadaEl": "2026-12-16",
+    "tituloInformativo": "ADI Foundation anuncia el 10/12 el lanzamiento de BUIDL, el fondo de BlackRock tokenizado por Securitize, en ADI Chain",
+    "imagen": "abu-dabi-costa-torres"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "c521da8e-8d5c-99f3-7737-79279c9b6b8d",
+  "hash": "c521da8e8d5c99f3773779279c9b6b8d37f793ee8837aeba973fd98e7dc1162d",
+  "revisionAnterior": "8337a406-3457-7a87-18bd-eab2415eade8",
+  "hashRevisionAnterior": "8337a40634577a8718bdeab2415eade87120eb29fd3062fc2730e663dbab5df1",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-16-v2/lectura-publica/",
+  "etiqueta": "2026-12-16",
+  "fechaRadar": "2026-12-16",
+  "revisionDocumental": "2026-12-16",
+  "plataformas": 168,
+  "ofertas": 76,
+  "colecciones": {
+    "principales": 47,
+    "secundario": 25,
+    "en_camino": 4
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-16",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [
+    "mirae-asset-hk-rwa-arena"
+  ],
+  "ofertasReleidas": [
+    "securitize-buidl",
+    "alterna-bono-digital-mitsui"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cierres": {},
+  "radarComprobadoEntero": true,
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

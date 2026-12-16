@@ -1,0 +1,11 @@
+# Entrega 2026-12-16 · no va a Git: lo que Python deja al ejecutar y las copias de fuentes que no se citan en lo publicado
+# (se quedan en disco con su SHA-256 en las lecturas): lecturas bloqueadas que no sirven de prueba (403 de Liqi y de la SEC,
+# 502 de Nasdaq), la nota de Mitsui (no se cita y lleva nombres) y las lecturas a mano de las cifras del día que no hicieron
+# falta porque la captura de hoy ya las daba.
+__pycache__/
+fuentes/.*.pdf
+fuentes/liqi-tokens.txt
+fuentes/adi-buidl.txt
+fuentes/sec-*.txt
+fuentes/mitsui-nota.txt
+fuentes/adi-buidl-zawya1.txt

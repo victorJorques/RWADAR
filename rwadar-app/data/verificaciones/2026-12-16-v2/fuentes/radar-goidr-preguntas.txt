@@ -1,0 +1,95 @@
+
+ <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T7J3PH9C"
+ height="0" width="0" style="display:none;visibility:hidden"></iframe>
+ Beranda
+ Tentang GOIDR
+ FAQs
+ Hubungi Kami
+ Blog
+ hi@goidr.co.id
+ GOIDR on Instagram
+ GOIDR on X
+ GOIDR on Telegram
+ id
+ ID
+ EN
+ Wallet
+ Add to MetaMask
+ Jangan lewatkan keseruan event kita selanjutnya: GGG Verte! Sampai jumpa di sana, ya!
+ Lebih Lanjut 
+ ×
+ Frequently Asked Question
+ Jawaban atas pertanyaan umum untuk membantu Anda
+ Kategori FAQ
+ General
+ Apa itu GOIDR?
+ GOIDR merupakan aset kripto berbasis emas pertama di Indonesia dan merupakan hasil kolaborasi antara Blocktogo dengan lembaga penyimpan emas yang terpercaya.
+ Berapa harga GOIDR?
+ 1 GOIDR merepresentasikan 1 gram emas. Meski demikian, harga GOIDR di crypto exchange dapat berfluktuasi sesuai dengan mekanisme pasar yang berlaku.
+ Dimana emas fisik GOIDR di simpan?
+ Emas underlying kami disimpan di Safe Deposit Box pada lembaga penyimpan emas yang terpercaya.
+ Siapa yang menjamin keaslian underlying emas GOIDR?
+ Kami saat ini menggunakan underyling asset dengan merk Galeri24 yang disimpan di Pegadaian.
+ Bagaimana cara saya mendapatkan GOIDR?
+ Anda dapat membeli GOIDR di Gudang Kripto dan Indodax.
+ Dimana saya bisa melihat contract adress GOIDR?
+ Kami membangun GOIDR pada jaringan Polygon dengan standar ERC-20. Contract address kami dapat dilihat pada blockchain explorer berikut 
+ Apa saja risiko dari menyimpan atau berinvestasi pada GOIDR?
+ GOIDR dilandasi 1:1 oleh emas fisik, namun sebagai aset keuangan digital tetap mengandung risiko. Risiko utamanya meliputi: (1) volatilitas harga pasar emas yang menjadi acuan nilai GOIDR; (2) perubahan regulasi yang dapat memengaruhi cara aset keuangan digital disimpan, diperdagangkan, atau ditukarkan; (3) risiko level blockchain seperti gangguan jaringan, bug, atau hard fork; (4) hilangnya akses ke Wallet GOIDR Anda apabila Anda kehilangan kredensial login; dan (5) risiko dari exchange pihak ketiga apabila Anda membeli atau menjual GOIDR di luar platform kami. Silakan baca Pernyataan Pengungkapan Risiko secara lengkap sebelum berinvestasi.
+ Kategori FAQ
+ GOIDR Wallet
+ Apa itu Wallet GOIDR?
+ Wallet GOIDR adalah custodial wallet yang digunakan untuk menyimpan GOIDR dan mengutilisasi produk derivatif GOIDR.
+ Apa yang bisa saya lakukan di Wallet GOIDR?
+ Saat ini anda dapat menyimpan GOIDR, melakukan transfer GOIDR ke pengguna lain, dan melakukan redemption GOIDR menjadi emas fisik.
+ Apakah data pribadi saya aman di Wallet GOIDR?
+ Kami berpartner dengan PrivyID untuk melakukan EKYC pada platform kami. PrivyID merupakan salah satu Penyelenggara Sertifikasi Elektronik di bawah naungan Kementerian Komunikasi dan Digital Indonesia.
+ Bagaimana cara saya melakukan transfer dari Exchange ke Wallet GOIDR?
+ Lakukan withdrawal crypto pada crypto exchange dan pilih Polygon sebagai jaringannya dan cantumkan wallet address GOIDR anda sebagai tujuan pengiriman.
+ Berapa fee yang dikenakan ketika melakukan transfer GOIDR?
+ Setiap transfer GOIDR dikenakan biaya tetap sebesar 0,001 GOIDR yang dibebankan di luar jumlah yang anda kirim.
+ Contoh: Jika anda ingin mengirim 10 GOIDR, maka anda harus memiliki minimal [ 10 + 0,001 ] = 10,001 GOIDR di wallet anda.
+ Biaya transfer dan redemption dapat berubah kapan saja tanpa pemberitahuan sebelumnya.
+ Bagaimana cara saya menghapus akun Wallet GOIDR saya?
+ Anda dapat menghapus akun Anda sendiri, kapan saja: masuk ke aplikasi GOIDR atau wallet.goidr.co.id, buka Profil, lalu pilih Hapus Akun. Transfer atau redeem GOIDR Anda terlebih dahulu, karena GOIDR yang tersisa di wallet Anda akan hilang. Lihat Hapus Akun Anda untuk langkah-langkahnya serta data yang kami hapus dan simpan.
+ Kategori FAQ
+ GOIDR Redemption
+ Bagaimana cara saya menukarkan GOIDR dengan emas fisik?
+ 1. Lakukan registrasi pada Wallet GOIDR dan selesaikan proses KYC.
+2. Beli GOIDR melalui mitra exchange kami, yaitu Gudang Kripto atau Indodax.
+3. Lakukan transfer GOIDR secara on-chain dari exchange ke Wallet GOIDR Anda menggunakan jaringan Polygon.
+4. Pastikan Anda mentransfer sejumlah GOIDR sesuai kebutuhan beserta biaya redemption yang disesuaikan sesuai denominasi (selengkapnya).
+5. ⁠⁠Ajukan permohonan penukaran GOIDR dengan memilih denominasi emas serta jadwal pengambilan.
+6. ⁠⁠Setelah permohonan disetujui, Anda akan menerima QR Code pada GOIDR Wallet anda dan saldo GOIDR Anda akan dikunci.
+7. ⁠⁠Lakukan pengambilan emas hanya di Pegadaian Ps. Senen pada jadwal pengambilan yang telah anda tentukan dan tunjukkan QR Code kepada tim kami.
+8. ⁠⁠Apabila QR Code valid, Anda akan menerima emas fisik sesuai dengan permohonan Anda.
+9. ⁠⁠Harap diperhatikan, emas fisik yang telah diambil tidak dapat dikonversikan kembali ke dalam bentuk token GOIDR dan pengambilan emas fisik tidak dapat diwakilkan.
+ Dimana saya dapat mengambil emas fisik?
+ Anda hanya dapat melakukan pengambilan emas fisik di Kantor Pegadaian Ps. Senen, Jl. Senen Raya No.36, Jakarta Pusat.
+ Berapa fee yang dikenakan ketika melakukan penukaran GOIDR?
+ Redemption fee disesuaikan sesuai denominasi, selengkapnya.
+ Fee akan langsung dipotong dari total saldo GOIDR anda.
+ Biaya redemption dan transfer dapat berubah kapan saja tanpa pemberitahuan sebelumnya.
+ Jadilah yang pertama sebagai pemegang aset kripto GOIDR.
+ Beli Sekarang 
+ Hubungi Kami 
+ Real World Asset (RWA) berbasis emas pertama di Indonesia.
+ GOIDR secara resmi terdaftar pada:
+ dan telah lulus regulatory sandbox OJK:
+ © 2026
+ Gold Indonesia Republic. All rights reserved.
+ GOIDR on Instagram
+ GOIDR on X
+ GOIDR on Telegram
+ Tentang GOIDR
+ FAQs
+ Whitepaper
+ Hubungi Kami
+ Rebranding GIDR ke GOIDR
+ Syarat & Ketentuan
+ Kebijakan Privasi
+ Hapus Akun
+ Hubungi Kami
+ Ruko Greenwich Business Park - BSD CityBlok
+ A/09, Jl. Lengkong Kulon, Pagedangan, Tangerang Regency, Banten
+ hi@goidr.co.id
