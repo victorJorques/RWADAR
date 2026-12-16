@@ -335,6 +335,7 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'plataformas/fireblocks.webp',
   'plataformas/franklin-templeton.webp',
   'plataformas/fuentes.json',
+  'plataformas/mirae-asset-rwa-arena.webp',
   'plataformas/monetae.webp',
   'plataformas/kase-digital-financial-assets.webp',
   'plataformas/pdax-bonds.webp',

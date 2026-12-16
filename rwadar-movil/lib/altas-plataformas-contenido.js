@@ -101,6 +101,7 @@ export const ALTA_PLATAFORMA_POR_SLUG = {
   "midas": "2026-09-21",
   "miller-forst-land": "2026-12-14",
   "minos-securities": "2026-12-02",
+  "mirae-asset-hk-rwa-arena": "2026-12-16",
   "monetae-el-salvador": "2026-12-15",
   "nexbridge": "2026-12-02",
   "nexfolio": "2026-12-12",

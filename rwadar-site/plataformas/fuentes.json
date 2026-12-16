@@ -1923,6 +1923,26 @@
       "revisionPortada": 6
     },
     {
+      "empresa": "Mirae Asset RWA Arena",
+      "archivo": "plataformas/mirae-asset-rwa-arena.webp",
+      "pagina": null,
+      "paginaReferencia": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
+      "imagenOrigen": null,
+      "creador": "RWAdar",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "capturada": "2026-12-16T12:00:00.000Z",
+      "sha256": "314efa8f2f66835ff19f2fb3e8e0f5cb96330fb2de96992fd956f2cf9ab659c4",
+      "bytes": 77626,
+      "metodo": "Representación editorial generada para RWAdar y optimizada localmente sin metadatos.",
+      "tipoVisual": "Representación editorial generada",
+      "descripcionVisual": "Rascacielos de oficinas del distrito financiero de Hong Kong de día, por el espacio de productos tokenizados de un bróker de la ciudad; no es la sede de Mirae Asset.",
+      "encuadre": "cover",
+      "foco": "50% 50%",
+      "origenVisual": "representacion-editorial-generada",
+      "uso": "Representación editorial creada por RWAdar para explicar tesoro y fondos. No muestra un activo concreto de Mirae Asset RWA Arena ni implica afiliación, patrocinio o recomendación de inversión.",
+      "revisionPortada": 6
+    },
+    {
       "empresa": "Monetae",
       "archivo": "plataformas/monetae.webp",
       "pagina": null,
