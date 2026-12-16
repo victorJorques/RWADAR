@@ -6,7 +6,46 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
-## 16 de diciembre de 2026 (125) · PENDIENTE PARA LA SESIÓN DEL ORDENADOR · segunda actualización con el paquete V4
+## 16 de diciembre de 2026 (126) · Claude · Segunda actualización del día (paquete V4, ciclo 2026-12-16.2)
+
+- **Orden:** Víctor: «haz la segunda actualización de hoy siguiendo […] ENCARGO.md, todo de una, con publicación, OTA y
+  avisos»; «solo usa tu uso no uses agentes»; «acuérdate de las notificaciones push».
+- **Catálogo aplicado** (run 49845325977, revisión `c8af04ea`, anterior `c521da8e`): 171 plataformas y 77 ofertas (48/25/4).
+  - Entran Binance Exchange · bStocks, DCP · DCJPY y OpenAssets; EX.IO y OSL, con sus textos al día.
+  - Entra el fondo monetario en dólares de Franklin vía Tokinvest; 21 ofertas releídas o corregidas; ninguna retirada.
+  - Cartagena 16: solo su aviso de estado. Hausera, idéntica.
+- **Noticias:** 4 fechadas hoy, las primeras: Binance (BYD, GigaDevice y Pop Mart), Coinbase (10 folletos en ADGM), OKX
+  (calendario de siete tokens) y Triple-A (licencia en Dubái). 24 en total; 3 fotos documentales nuevas.
+- **Gráfico:** «Foto diaria» a mano (run 49852985799). El total en vivo de la categoría lleva ya su hora («hoy, 18:06»); la
+  foto guardada ya llevaba la suya. Un dato que falta sale como «—» o «Sin dato en 24 h», nunca como cero.
+- **PR:** #457 (entrega) y #458 (sincronización, portadas, inglés 250/250, fichas y sello), con la CI en verde.
+- **Web:** revisión (49854627562) y producción (49859069443). **OTA:** run 49855689717, `ambas`.
+- **Avisos:** 114 (BYD y Pop Mart en Binance), al momento tras publicar; 115 (25 cambios en el radar), en la cola para las 22 h:
+  el turno de las 20 h se salta si el 114 salió hace menos de 1 h 55 min. El 111 (Mitsui) salió a las 18 h.
+- **Push:** encendido, 4 suscripciones web, 0 envíos atascados. `prueba-webpush` (49855698483): ninguna cuenta de
+  administración tiene la web suscrita, así que la prueba no mandó nada. Es lo esperable si Víctor usa la app de iPhone
+  (entrada 122), pero la entrega en su móvil no queda comprobada desde aquí.
+- **Fuera:** Binance como garantía de margen (CAPTCHA); condiciones de JX en HashKey, Liqi y web de mTBILL (403: no se
+  eluden); Holland Greentech (excluida en el documento); discurso de la Fed del 16/12 (no trata del sector).
+- **Vencen:** 16/12 Liqi, mTBILL y la ficha de Cartagena 16 (su destacada, hasta el 23/12); 18/12 Nomura; 19/12 bono de
+  Finexity y Groma; 22/12 Bondea; 23/12 Touchstone; 24/12 DBS oro y JX; 26/12 varias de reventa, Raíz Milaires y APRIME.
+- **Vigía (17:22), en fichas que hoy no tocaban:** Spiko SAFO 4,37 → 4,65 %, EUTBL 2,45 → 2,46 %, USTBL 3,84 → 3,88 %; la
+  reventa de `vivienda-pluddemanngasse-101-graz` de 80 a 85 €; Boss Info, última operación a 6,70 ZCHF. Las
+  cifras publicadas llevan su fecha: **refrescar en el próximo ciclo.**
+- **Aprendido (trabajar desde el Windows de Víctor):**
+  - `encolar-avisos.mjs` acababa en silencio sin encolar nada (comparaba `file://` a mano). Arreglado. Hacen la misma
+    comparación `.claude/hooks/sin-agente-falso.mjs`, `.github/indexnow.mjs` y `rwadar-app/informe-medicion.mjs`:
+    **pendiente de revisar, sobre todo el primero, que es un control.**
+  - Las copias de fuentes se guardan con fin de línea LF antes de calcular su SHA-256; si no, no casan en un clon limpio.
+  - `generar.mjs` redibuja todas las ilustraciones con otro Chromium: se conservan las que no cambian y solo entra la nueva.
+  - Fallan en Windows, y pasan en la CI, 4 pruebas de `probar-notificaciones.mjs`, las de enlaces simbólicos y la del
+    importador de Commons.
+  - El escáner de secretos confunde con claves una dirección de contrato o un fichero con «api» junto a su huella.
+  - El registro de ADGM sin filtrar enseña primero a Coinbase: para BTech hace falta el filtro de `leer-buscador.mjs`.
+
+---
+
+## 16 de diciembre de 2026 (125) · HECHO EN LA (126) · segunda actualización con el paquete V4
 
 - **Empieza por aquí:** `rwadar-app/data/verificaciones/2026-12-16.2-v2/ENCARGO.md` (la orden, de dónde se parte, qué
   entra, avisos y comprobaciones) y el paquete `PAQUETE-V4.md` de esa misma carpeta. Ciclo `2026-12-16.2`.
