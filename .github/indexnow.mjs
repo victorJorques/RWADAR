@@ -4,6 +4,8 @@
    diseño: rwadar-site/c9417d2d5003bb9a41fee63c7f5ec00f.txt. Si falla, se dice
    y no se para la publicación (el paso del flujo no bloquea). Google no usa
    IndexNow: lee el mapa del sitio desde Search Console. */
+import { pathToFileURL } from 'node:url';
+
 export const WEB = 'https://rwadar.app';
 export const LLAVE = 'c9417d2d5003bb9a41fee63c7f5ec00f';
 
@@ -16,7 +18,8 @@ export function cuerpoIndexNow(urls) {
   return { host: 'rwadar.app', key: LLAVE, keyLocation: `${WEB}/${LLAVE}.txt`, urlList: urls };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+// pathToFileURL: en Windows, `file://C:\\…` no coincidía nunca y el programa acababa sin avisar a nadie (16/12/2026).
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const mapa = await fetch(`${WEB}/sitemap.xml`, { cache: 'no-store' });
   if (!mapa.ok) { console.log(`No se pudo leer el mapa del sitio (${mapa.status}).`); process.exit(1); }
   const urls = direccionesDelMapa(await mapa.text());

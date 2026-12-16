@@ -10,6 +10,7 @@
 // No mira el resto: «git add -A», «psql -A» o «sort -u» no son agentes y pasan. Si la entrada no se puede leer, deja
 // pasar (no rompe la sesión); el fallo se ve en sus pruebas: node --test .claude/hooks/sin-agente-falso.test.mjs
 import fs from 'node:fs';
+import { pathToFileURL } from 'node:url';
 
 // Cada regla: [nombre, expresión]. Se buscan en la orden completa (también dentro de node -e, python -c o un heredoc).
 export const REGLAS = [
@@ -29,7 +30,9 @@ export function revisar(entrada) {
   return null;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+// pathToFileURL: en Windows, `file://C:\\…` no coincidía nunca y el control dejaba pasar todo en silencio (16/12/2026).
+// realpathSync: lo mismo si se llega a la carpeta por un enlace, porque import.meta.url lleva siempre la ruta real.
+if (process.argv[1] && import.meta.url === pathToFileURL(fs.realpathSync(process.argv[1])).href) {
   let entrada = null;
   try { entrada = JSON.parse(fs.readFileSync(0, 'utf8')); } catch { process.exit(0); }
   const regla = revisar(entrada);

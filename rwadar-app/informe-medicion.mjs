@@ -9,6 +9,7 @@
    Uso: node rwadar-app/informe-medicion.mjs datos.json|datos.csv [--nombre "Cartagena 16"]
    ===================================================================== */
 import fs from 'node:fs';
+import { pathToFileURL } from 'node:url';
 
 export function leerFilas(texto) {
   const t = texto.replace(/^/, '').trim();
@@ -91,7 +92,8 @@ export function informe(filas, nombre = 'la campaña') {
   return L.join('\n') + '\n';
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+// pathToFileURL: en Windows, `file://C:\\…` no coincidía nunca y el programa acababa sin dar el informe (16/12/2026).
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const archivo = process.argv[2];
   if (!archivo) { console.error('Uso: node rwadar-app/informe-medicion.mjs datos.json|datos.csv [--nombre "…"]'); process.exit(1); }
   const i = process.argv.indexOf('--nombre');

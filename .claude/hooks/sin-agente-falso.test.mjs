@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';
 import fs from 'node:fs';
+import os from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { revisar } from './sin-agente-falso.mjs';
 
@@ -50,6 +51,35 @@ test('como hook: código 2 y explicación al bloquear; 0 si no hay nada; 0 si la
   assert.match(r.stderr, /sin agente falso/);
   assert.equal(ejecutar(bash('curl -sS https://ejemplo.test/')).status, 0);
   assert.equal(ejecutar('no es json').status, 0);
+});
+
+// El 16/12/2026 se vio que en Windows el control terminaba con código 0 sin mirar nada. Aquí se ejecuta de verdad, como lo
+// lanza Claude Code (barras normales y la carpeta del proyecto delante), y también a través de un enlace a la carpeta.
+test('ejecutado como proceso bloquea y deja pasar, con la ruta de settings.json y a través de un enlace', () => {
+  const raiz = path.join(AQUI, '..', '..');
+  const temporal = fs.mkdtempSync(path.join(os.tmpdir(), 'rwadar hook ñ '));
+  const enlace = path.join(temporal, 'proyecto');
+  // «junction» solo cuenta en Windows, donde no pide permisos de administrador.
+  fs.symlinkSync(raiz, enlace, 'junction');
+  try {
+    for (const proyecto of [raiz, enlace]) {
+      const guion = `${proyecto.replaceAll('\\', '/')}/.claude/hooks/sin-agente-falso.mjs`;
+      const lanzar = orden => spawnSync(process.execPath, [guion], { input: JSON.stringify(bash(orden)), encoding: 'utf8' });
+      for (const orden of ['curl -A "Mozilla/5.0" https://ejemplo.test/', 'wget --user-agent=Firefox https://ejemplo.test/']) {
+        const r = lanzar(orden);
+        assert.equal(r.status, 2, `${guion}: ${orden}`);
+        assert.match(r.stderr, /Bloqueado por el control/);
+      }
+      for (const orden of ['git add -A', 'curl -sS https://ejemplo.test/']) {
+        const r = lanzar(orden);
+        assert.equal(r.status, 0, `${guion}: ${orden}`);
+        assert.equal(r.stderr, '');
+      }
+    }
+  } finally {
+    fs.unlinkSync(enlace);
+    fs.rmdirSync(temporal);
+  }
 });
 
 test('está activo en .claude/settings.json para Bash', () => {
