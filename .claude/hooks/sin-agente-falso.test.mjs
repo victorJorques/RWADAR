@@ -99,7 +99,7 @@ const NO_FALSEAN_EN_POWERSHELL = [
   'iwr https://ejemplo.test/\nGet-Cosa -User x',
   'iwr (Get-Cosa -User x)',
   'curl.exe -sS -o NUL https://ejemplo.test/',
-  'curl.exe --user nombre:clave https://ejemplo.test/',
+  'curl.exe --user $credencial https://ejemplo.test/',
   "$r.Headers['User-Agent']",
   "if ($s.UserAgent -eq 'x') { 'y' }",
   'Select-String -Path rwadar-app/*.mjs -Pattern "userAgent"',
