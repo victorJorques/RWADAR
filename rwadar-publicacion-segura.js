@@ -187,6 +187,9 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   'assets/ir-20261201.js',
   // Logo de la primera empresa colaboradora (01/12/2026), en la franja «Empresas colaboradoras».
   'assets/hausera-logo-20261201.png',
+  // Franja «Nuestras redes» de Inicio (15/12/2026): miniatura del último post de LinkedIn.
+  'assets/redes/robos-cripto-2026-640.webp',
+  'assets/redes/robos-cripto-2026-1104.webp',
   // Ficha clara de Cartagena 16 (01/12/2026): su JS, su hoja y las imágenes del proyecto que facilitó Hausera.
   'assets/campana-cartagena16-20261127.js',
   'assets/campana-cartagena16-20261127.css',
