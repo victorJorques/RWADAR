@@ -1407,6 +1407,26 @@
       "revisadoEl": "2026-12-10"
     },
     {
+      "slug": "tokinvest-franklin-onchain-usd-sgbenji",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-tokinvest-franklin-onchain-usd-sgbenji.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 47382,
+      "hashSha256": "46d58d5bca6164c610aea1d7bdd7fcf4bb60a75288e984f23b14dd1ac5cef73e",
+      "alt": "Ilustración editorial de centro financiero de Singapur de día, imagen documental genérica; no es la sede de la gestora ni del distribuidor, imagen generada con IA. Pasos: entras desde Emiratos; el token sigue al fondo; reembolsas en día hábil. No es una foto del activo real.",
+      "concepto": "centro financiero de Singapur de día, imagen documental genérica; no es la sede de la gestora ni del distribuidor",
+      "pasos": [
+        "Entras desde Emiratos",
+        "El token sigue al fondo",
+        "Reembolsas en día hábil"
+      ],
+      "lugar": "Singapur",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
       "slug": "tokinvest-great-hampton-street",
       "categoria": "Inmobiliario",
       "archivo": "oferta-tokinvest-great-hampton-street.webp",
