@@ -1,10 +1,5 @@
-{"version":1,"fuente":"CoinGecko","categoria":"tokenized-products","generado":"2026-12-16T17:26:06Z","tokens":["figure-heloc","tether-gold","ondo-us-dollar-yield","spiko-amundi-overnight-swap-fund-eur","blackrock-usd-institutional-digital-liquidity-fund","pax-gold","superstate-short-duration-us-government-securities-fund-ustb","eutbl","kinesis-gold","ousg","safo","usa","spiko-us-t-bills-money-market-fund","nvidia-bstocks","kinesis-silver","nvidia-xstock","spacex-bstocks-tokenized-stock","theo-short-duration-us-treasury-fund","alpha-bulgaria-warrants","securitize-tokenized-aaa-clo-fund","circle-internet-group-bstock","tether-gold-tokens","strategy-pp-variable-xstock","circle-xstock","spacex-xstocks","sp500-xstock","spiko-amundi-overnight-swap-fund-gbp","nasdaq-xstock","na-post-settlement-legal-financing-receivables","apollo-diversified-credit-securitize-fund"],"series":{"5m":{"paso":300,"arrastre":288,"fuera":[],"valorFuera":0,"largos":[],"puntos":[
-["2026-12-15T17:20Z",43964899960,30],
-["2026-12-15T17:25Z",43966633859,30],
-["2026-12-15T17:30Z",43965672128,30],
-["2026-12-15T17:35Z",44016224455,30],
-["2026-12-15T17:40Z",44017837630,30],
-["2026-12-15T17:45Z",44018678204,30],
+{"version":1,"fuente":"CoinGecko","categoria":"tokenized-products","generado":"2026-12-16T17:48:54Z","tokens":["figure-heloc","tether-gold","ondo-us-dollar-yield","spiko-amundi-overnight-swap-fund-eur","blackrock-usd-institutional-digital-liquidity-fund","pax-gold","superstate-short-duration-us-government-securities-fund-ustb","eutbl","kinesis-gold","ousg","safo","usa","spiko-us-t-bills-money-market-fund","nvidia-bstocks","kinesis-silver","nvidia-xstock","spacex-bstocks-tokenized-stock","theo-short-duration-us-treasury-fund","alpha-bulgaria-warrants","circle-internet-group-bstock","securitize-tokenized-aaa-clo-fund","tether-gold-tokens","strategy-pp-variable-xstock","circle-xstock","spacex-xstocks","sp500-xstock","spiko-amundi-overnight-swap-fund-gbp","nasdaq-xstock","na-post-settlement-legal-financing-receivables","apollo-diversified-credit-securitize-fund"],"series":{"5m":{"paso":300,"arrastre":288,"fuera":[],"valorFuera":0,"largos":[],"puntos":[
+["2026-12-15T17:45Z",44019556204,30],
 ["2026-12-15T17:50Z",44020295666,30],
 ["2026-12-15T17:55Z",44023404068,30],
 ["2026-12-15T18:00Z",44032230007,30],
@@ -286,8 +281,13 @@
 ["2026-12-16T17:00Z",43979711718,30],
 ["2026-12-16T17:05Z",43983405977,30],
 ["2026-12-16T17:10Z",44011758727,30],
-["2026-12-16T17:15Z",44013747623,30],
-["2026-12-16T17:20Z",44014281524,30]
+["2026-12-16T17:15Z",44015677590,30],
+["2026-12-16T17:20Z",44014257030,30],
+["2026-12-16T17:25Z",44009331151,30],
+["2026-12-16T17:30Z",43957907590,30],
+["2026-12-16T17:35Z",43977963814,30],
+["2026-12-16T17:40Z",43980864502,30],
+["2026-12-16T17:45Z",43982728035,30]
 ]},"1h":{"paso":3600,"arrastre":72,"fuera":[],"valorFuera":0,"largos":["figure-heloc","theo-short-duration-us-treasury-fund"],"puntos":[
 ["2026-11-16T17:00Z",43460290770,30],
 ["2026-11-16T18:00Z",43164880877,30],
@@ -1009,5 +1009,5 @@
 ["2026-12-16T14:00Z",44063914505,30],
 ["2026-12-16T15:00Z",44040522160,30],
 ["2026-12-16T16:00Z",43979859446,30],
-["2026-12-16T17:00Z",44014281524,30]
+["2026-12-16T17:00Z",43982728035,30]
 ]}}}
