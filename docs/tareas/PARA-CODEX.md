@@ -6,6 +6,14 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 16 de diciembre de 2026 (127) · Claude · PENDIENTE PARA EL 17/12: retirar Cartagena 16
+
+- **Decisión de Víctor:** «Sí, retírala mañana» (de la web y de las apps). El encargo completo está en
+  `rwadar-app/data/verificaciones/2026-12-17-v2/ENCARGO.md`.
+- Si el 17/12 llega antes el documento del día, la retirada entra en esa misma tanda.
+
+---
+
 ## 16 de diciembre de 2026 (126) · Claude · Segunda actualización del día (paquete V4, ciclo 2026-12-16.2)
 
 - **Orden:** Víctor: «haz la segunda actualización de hoy siguiendo […] ENCARGO.md, todo de una, con publicación, OTA y
