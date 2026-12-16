@@ -6,6 +6,27 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 16 de diciembre de 2026 (127) · Claude · El control «sin agente falso» no hacía nada en Windows: arreglado
+
+- **Qué pasaba:** tres programas comparaban `import.meta.url` con `file://` más la ruta, a mano. En Windows no coincide
+  nunca y acababan con código 0 sin hacer nada. El importante es `.claude/hooks/sin-agente-falso.mjs`: en el ordenador de
+  Víctor dejaba pasar cualquier orden con el agente falseado. Comprobado antes de tocar nada: un `curl` con `-A` daba 0.
+- **Arreglo:** `pathToFileURL` en los tres (el control, `.github/indexnow.mjs` y `rwadar-app/informe-medicion.mjs`), como en
+  `encolar-avisos.mjs`. El control usa además la ruta real (`realpathSync`): si se entraba por un enlace a la carpeta,
+  tampoco miraba nada. Las reglas del control no cambian.
+- **Pruebas nuevas:** el control ejecutado como proceso (bloquea con 2, deja pasar con 0, también por un enlace) y
+  `.github/arranque-scripts.test.mjs`, que ejecuta los otros dos sin red y no deja que vuelva la comparación a mano.
+- **Resultado en Windows:** la prueba del control que ya existía fallaba y ahora pasa. De las 84 órdenes de `npm test`, 78
+  bien y 6 con fallos propios de Windows, los mismos que da `main` sin este cambio (enlaces simbólicos sin permiso,
+  rutas `C:\C:\`, acentos de Python, dobles de `psql` y `gh`). La CI, en Linux, es la que manda.
+- **Falta para que proteja de verdad:** unir el PR (lo decide Víctor) y poner al día la carpeta `C:\Users\vcicr\RWADAR`,
+  que sigue con el control viejo. Después, probar en vivo una orden prohibida contra `127.0.0.1` y ver que se bloquea.
+- **Visto y sin tocar:** el control solo está enganchado a Bash. En Windows Claude Code también usa PowerShell, y esas
+  órdenes no pasan por él.
+- No se ha publicado la web, ni tocado Supabase, ni lanzado EAS.
+
+---
+
 ## 16 de diciembre de 2026 (126) · Claude · Segunda actualización del día (paquete V4, ciclo 2026-12-16.2)
 
 - **Orden:** Víctor: «haz la segunda actualización de hoy siguiendo […] ENCARGO.md, todo de una, con publicación, OTA y
