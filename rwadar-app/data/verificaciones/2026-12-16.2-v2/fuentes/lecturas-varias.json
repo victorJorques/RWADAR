@@ -109,24 +109,27 @@
   "horaUtc": "2026-12-16T13:55:33Z",
   "http": 200,
   "archivo": "fuentes/robin-kid.txt",
-  "sha256": "a3b4c63d111eaf045cd3cb4b23bb1c71ab12926ffa9a29ca5e31b54a2c7e83ca",
-  "nota": "PDF público, texto con pdftotext"
+  "sha256": "547a388a857dc56d7ee962847862ac98cf0afa884417f6f754dddd2da402648c",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "a3b4c63d111eaf045cd3cb4b23bb1c71ab12926ffa9a29ca5e31b54a2c7e83ca"
  },
  "robin-servicios": {
   "url": "https://cdn.robinhood.com/assets/robinhood/legal/description_of_services_financial_instruments_and_risks_eu.pdf",
   "horaUtc": "2026-12-16T13:55:34Z",
   "http": 200,
   "archivo": "fuentes/robin-servicios.txt",
-  "sha256": "4b6f50ab7dede668345c98a4ae86a3fa8b73de3a6e29ce41a2c097589429e9c5",
-  "nota": "PDF público, texto con pdftotext"
+  "sha256": "fca62426f3125d607f5f2da105e8c1aab8665b28994a72e3c574223451d24831",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "4b6f50ab7dede668345c98a4ae86a3fa8b73de3a6e29ce41a2c097589429e9c5"
  },
  "robin-tarifas": {
   "url": "https://cdn.robinhood.com/assets/robinhood/legal/fee_schedule_EU.pdf",
   "horaUtc": "2026-12-16T13:55:33Z",
   "http": 200,
   "archivo": "fuentes/robin-tarifas.txt",
-  "sha256": "c143f98cea254c959a8ac3647137c436aa8c3f77e6aa4293f456cfef51ea2550",
-  "nota": "PDF público, texto con pdftotext"
+  "sha256": "f274428ab879ecab41a9e3f8f44513e323449ce9c34ad73a66f0807cf5cbde39",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "c143f98cea254c959a8ac3647137c436aa8c3f77e6aa4293f456cfef51ea2550"
  },
  "robin-venta": {
   "url": "https://robinhood.com/eu/es/support/articles/buy-and-sell-stock-tokens/",

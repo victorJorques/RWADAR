@@ -36,8 +36,9 @@
   "horaUtc": "2026-12-16T13:55:29Z",
   "http": 200,
   "archivo": "fuentes/cnmv-cripto.txt",
-  "sha256": "3153992ff7e1d232c5c2e25ea9fe6fa3839eceb5a8a50b99205bf4a974a4d2b5",
-  "nota": "PDF público, texto con pdftotext"
+  "sha256": "0da422eea1e312f9e8ea813204aa3ba37fc9a065176f2f88645a04924241fd06",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "3153992ff7e1d232c5c2e25ea9fe6fa3839eceb5a8a50b99205bf4a974a4d2b5"
  },
  "finma-aktionariat": {
   "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/",
@@ -76,8 +77,9 @@
   "horaUtc": "2026-12-16T13:55:30Z",
   "http": 200,
   "archivo": "fuentes/robin-kid-es.txt",
-  "sha256": "32e8bfccd198cf490eabc6744fc5099a104091de94e502b35ae3a8e64ce02786",
-  "nota": "PDF público, texto con pdftotext"
+  "sha256": "ae092a41463beed9776a42ec6faff6e88c3ac66369e5f6666bdfc4842925e197",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "32e8bfccd198cf490eabc6744fc5099a104091de94e502b35ae3a8e64ce02786"
  },
  "tohkn-restricted": {
   "url": "https://www.tohkn.com/legal/restricted",

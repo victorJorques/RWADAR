@@ -13,8 +13,9 @@
   "horaUtc": "2026-12-16T13:55:14Z",
   "http": 200,
   "archivo": "fuentes/bhkd-kfs.txt",
-  "sha256": "36cc7d8755fe047fa48ad731922ae32bcd60664c593fb1ffdae7cbeded7dd0fe",
-  "nota": "PDF público, texto con pdftotext"
+  "sha256": "47bdfa16f90f3b58c2bd3461f01541a0ad921fe96850a84954cb91305c584b7c",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "36cc7d8755fe047fa48ad731922ae32bcd60664c593fb1ffdae7cbeded7dd0fe"
  },
  "bhkd-web": {
   "url": "https://www.blackrock.com/hk/en/investment-ideas/hkd-digital-liquidity-fund",
