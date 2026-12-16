@@ -1,0 +1,287 @@
+{
+  "tipo": "ensayo_local_pglite",
+  "ejecutadoEl": "2026-12-16T16:05:11.152Z",
+  "etiqueta": "2026-12-16.2",
+  "revisionAnterior": "c521da8e-8d5c-99f3-7737-79279c9b6b8d",
+  "revisionNueva": "c8af04ea-0288-6d66-fed5-e0f8be7b40c7",
+  "sha256AplicarYAprobar": "16ba2a42ec7b9f4e0e18b12ce4ef66f879cd8f2e5c46dbaaf4326ad57426e57a",
+  "pruebas": [
+    "inventario: una transacción serializable; guarda (publicada c521da8e con su huella c521da8e8d5c…, catálogo no retirado, no antes del 16/12 ni después del 16/12 (día de España: la primera ficha que caduca), destino sin otra identidad); en public.* solo inserts idempotentes de filas nuevas (las 3 plataformas, con guarda y comprobación); en rwadar_catalogo, 1872 inserts idempotentes de la revisión nueva (171 plataformas, 77 ofertas, 371 fuentes); Cartagena 16, la primera oferta y con la misma sentencia que en la 2026-12-16; Hausera, también; las 55 ofertas no releídas, con su sentencia de la 2026-12-16; las 21 releídas, con la de hoy; sin borrados, sin DDL y sin current_date",
+    "cadena de producción (seed antes de ARTEX + 56 lotes, del 2026-10-22 a la 2026-12-16): la publicada es la c521da8e",
+    "antes de aplicar, PGlite enseña la 2026-12-16 local (168 plataformas, 76 ofertas 47/25/4, documentación idéntica; migraciones 38 a 51 aplicadas tras su lote) y lo leído como visitante en lectura-publica/",
+    "idempotente: aplicarla dos veces da lo mismo",
+    "public.plataformas: las 174 de antes, idénticas, y las 3 nuevas exactas (171 en el radar y 6 descartadas); regiones, igual; public.fuentes, avisos, emisiones y cambios de estado, intactos; las revisiones anteriores se conservan y la nueva queda aprobada",
+    "Spiko, publicada: en sus 7 ofertas (0 releídas hoy) la métrica y la referencia de la rentabilidad publicada dicen lo mismo que la rentabilidad mostrada; las 3 clases de Smart Cash en dólares, libras y francos dan España como la clase en euros («Disponible desde España según la fuente»)",
+    "reventa y próximas (29): ninguna con rentabilidad ni precio de portada; las 0 de Brickwise releídas dicen «Desde X € la participación en reventa (16/12)»",
+    "publicada la revisión nueva: 171 plataformas y 77 ofertas (48 principales, 25 de reventa y 4 en camino); 21 releídas hoy (16/12, 15 días), 1 nuevas y 0 retiradas; Cartagena 16 y Hausera, idénticas byte a byte; las demás ofertas y plataformas, iguales a la 2026-12-16 salvo la revisión y el manifiesto del lote; el lote (radar), del 16/12",
+    "lector de la web (validarLotePublicoV2) y de la app (adaptarCatalogoV2): aceptan 171 plataformas y 77 ofertas con 4 en camino; el lote vale del 16/12 al 05/01 y caduca al día siguiente; cada tarjeta vale como mínimo hasta el 16/12; las tarjetas no releídas no cambian y las 21 releídas salen completas y al día",
+    "sincronizador real con estas vistas: 171 plataformas, 77 ofertas y 6 descartadas (CSV de 177 filas); sin añadir las 4 páginas nuevas a la lista cerrada las fichas no se generan; con la lista nueva salen 254 páginas, las 4 nuevas incluidas y en el sitemap",
+    "worker con la lista nueva: las 4 fichas nuevas (ofertas y plataformas) se sirven",
+    "si la revisión nueva y sus plataformas ya estaban dentro, el aplicador la aprueba y la publica sin duplicar ni cambiar filas",
+    "falla y no deja nada: la publicada no es la 2026-12-16 (es la 2026-12-02.2, c298f792) → Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+    "falla y no deja nada: la revisión publicada con otra huella → La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+    "falla y no deja nada: el catálogo está retirado → Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+    "falla y no deja nada: la revisión destino ya existe con otra huella → La revisión destino existe con otra identidad o está retirada",
+    "falla y no deja nada: aplicada después del último día vigente (lote caducado) → Lote caducado: sus fichas valían hasta el 16/12/2026. No aplicar este lote.",
+    "falla y no deja nada: una plataforma del radar no está en public.plataformas (catálogo incompleto) → Catálogo incompleto: se conserva el lote anterior",
+    "falla y no deja nada: aplicada antes de su fecha (el 10/12: revisión futura) → Revisión futura"
+  ],
+  "casos": [
+    {
+      "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
+      "falla": false,
+      "publicada": "c8af04ea-0288-6d66-fed5-e0f8be7b40c7"
+    },
+    {
+      "caso": "la publicada no es la 2026-12-16 (es la 2026-12-02.2, c298f792)",
+      "falla": true,
+      "error": "Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión publicada con otra huella",
+      "falla": true,
+      "error": "La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el catálogo está retirado",
+      "falla": true,
+      "error": "Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión destino ya existe con otra huella",
+      "falla": true,
+      "error": "La revisión destino existe con otra identidad o está retirada",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada después del último día vigente (lote caducado)",
+      "falla": true,
+      "error": "Lote caducado: sus fichas valían hasta el 16/12/2026. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma del radar no está en public.plataformas (catálogo incompleto)",
+      "falla": true,
+      "error": "Catálogo incompleto: se conserva el lote anterior",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada antes de su fecha (el 10/12: revisión futura)",
+      "falla": true,
+      "error": "Revisión futura",
+      "todoIgual": true
+    }
+  ],
+  "inventario": {
+    "rwadar_catalogo.revisiones": 1,
+    "rwadar_catalogo.fuentes": 371,
+    "rwadar_catalogo.plataformas": 171,
+    "rwadar_catalogo.plataforma_fuentes": 692,
+    "rwadar_catalogo.alertas": 263,
+    "rwadar_catalogo.alerta_fuentes": 297,
+    "rwadar_catalogo.ofertas": 77,
+    "public.regiones": 0,
+    "public.plataformas": 3
+  },
+  "lecturaPublica": true,
+  "spiko": {
+    "spiko-smart-cash-dolar": {
+      "mostrada": "4,37 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-smart-cash-euro": {
+      "mostrada": "2,84 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-letras-del-tesoro-dolar": {
+      "mostrada": "3,84 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-letras-del-tesoro-euro": {
+      "mostrada": "2,45 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-letras-del-tesoro-libra": {
+      "mostrada": "3,67 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-smart-cash-libra": {
+      "mostrada": "4,44 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    },
+    "spiko-smart-cash-franco-suizo": {
+      "mostrada": "0,24 %",
+      "verificadaEl": "2026-12-12",
+      "releida": false
+    }
+  },
+  "minimosBrickwise": {},
+  "tarjetasNuevas": {
+    "tokinvest-franklin-onchain-usd-sgbenji": {
+      "minimo": "Desde 100.000 USD (367.250 AED de base); comisión del 0,10 %",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: Cada día hábil, a valor liquidativo; el pago tarda desde 2 días hábiles hasta unos 9, según la página",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    }
+  },
+  "tarjetasReleidas": {
+    "blackrock-hkd-digital-liquidity": {
+      "minimo": "Desde 10 HKD en las clases tokenizadas D OnChain; después, desde 1 HKD",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Reembolso: Desde 1 HKD, a través del distribuidor autorizado; sin mercado secundario",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "osl-taikang-kaitai-usd-mmf": {
+      "minimo": "Desde 1 USD en OSL",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: En la app de OSL, sin comisión de reembolso según OSL",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "exio-ustnt-bonos-tesoro-eeuu": {
+      "minimo": "Desde 1.000 USD",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Reembolso: Unos 3 días hábiles después de que el custodio cobre la venta de los bonos; puede retrasarse",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "hashkey-grbenji": {
+      "minimo": "Sin leer: la ficha de HashKey bloqueó la lectura el 16/12/2026",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Reembolso: Sin leer: la ficha de HashKey con las condiciones de suscripción y reembolso bloqueó la lectura el 16/12/2026",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "schindlersx-silverbits-slvr": {
+      "minimo": "Desde 1 token SLVR (1 onza de plata); el precio cambia con la plata",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Venta en SchindlersX a cualquier hora, o canje por lingotes de 1 kg en Sudáfrica",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "securitize-hinc": {
+      "minimo": "Desde 100.000 USD",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Reembolso: Diario, con pago objetivo T+1 (no garantizado)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "prosegur-digital-gold": {
+      "minimo": "1 gramo de oro",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Solo recompra por Prosegur; normalmente de 1 a 7 días hábiles, y puede suspenderse",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "robinhood-classic-stock-tokens": {
+      "minimo": "1 €",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Salida: Cierras con Robinhood Europe (24/5 según su web; horario ampliado no siempre disponible). El saldo se puede reutilizar al momento; la retirada al banco queda retenida hasta el siguiente día hábil tras liquidarse la venta. El cierre puede suspenderse",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "kraken-xstocks": {
+      "minimo": "1 €",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Salida: Vendes a Kraken en USD, con diferencial, 24/5, o retiras el token a tu wallet; sin plazo fijo",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "aktionariat": {
+      "minimo": "500 CHF por transferencia bancaria",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Salida: Venta solo a otros accionistas; el emisor no recompra",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "tokinvest-lynxcap-bono": {
+      "minimo": "Desde 10.000 € (10.200 € con la comisión del 2 %)",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Salida: Al vencimiento (15/05/2030); antes, devolución anticipada posible en 2028 y 2029. Mercado secundario anunciado, todavía sin abrir",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "tokinvest-great-hampton-street": {
+      "minimo": "Desde 100.000 AED (1.000 tokens); 102.000 AED con la comisión del 2 %",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Venta del edificio a los 10 años. Mercado secundario anunciado, todavía no disponible según el portal",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "tokinvest-lingote-plata-record": {
+      "minimo": "Desde 1.000 tokens (1 kg de plata); el precio en AED sigue a la plata",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Venta del lingote a los 10 años; antes, mercado entre inversores, anunciado y aún sin abrir; no se recoge la plata",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "superstate-invesco-iroxx": {
+      "minimo": "Desde 1.000.000 USD",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: El mismo día, hasta las 17:00 de Nueva York, en USD o USDC",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "amundi-core-stoxx-europe-600-tokenizada": {
+      "minimo": "Sin publicar para la clase tokenizada",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: Sin publicar para la clase tokenizada",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "hsbc-hkd-money-fund-class-sd": {
+      "minimo": "Desde 100 HKD (se paga con 100 RCHKD)",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Reembolso: El anuncio no lo explica: lo dicen los documentos del fondo, en la app y la web de HSBC",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "hwk-1365-zukunftsanleihe": {
+      "minimo": "Desde 1.000 €, sin recargo",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Al vencimiento (31/10/2031); no cotiza ni se puede devolver antes",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "franklin-onchain-euro-liquidity": {
+      "minimo": "Sin publicar todavía",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Reembolso: Sin publicar todavía",
+      "estado": "Anuncio documentado · apertura sin confirmar",
+      "vencida": false
+    },
+    "tohkn-iber1": {
+      "minimo": "Desde 100 USD (1 token)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Al vencimiento (24 meses); antes, solo si TOHKN abre un mercado secundario",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "tohkn-mmlti1": {
+      "minimo": "Desde 100 USD (1 token)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Al vencimiento (24 meses); antes, solo si TOHKN abre un mercado secundario",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "tohkn-rncrrev": {
+      "minimo": "Desde 100 USD (1 token)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Cuando se vendan las viviendas (unos 29 meses, sin fecha cierta)",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    }
+  },
+  "resultado": "correcto"
+}

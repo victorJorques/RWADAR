@@ -1,0 +1,63 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "c8af04ea-0288-6d66-fed5-e0f8be7b40c7",
+  "hash": "c8af04ea02886d66fed5e0f8be7b40c787abb6c8e5c8b3723f393b730946997a",
+  "revisionAnterior": "c521da8e-8d5c-99f3-7737-79279c9b6b8d",
+  "hashRevisionAnterior": "c521da8e8d5c99f3773779279c9b6b8d37f793ee8837aeba973fd98e7dc1162d",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-16.2-v2/lectura-publica/",
+  "etiqueta": "2026-12-16.2",
+  "fechaRadar": "2026-12-16",
+  "revisionDocumental": "2026-12-16",
+  "plataformas": 171,
+  "ofertas": 77,
+  "colecciones": {
+    "principales": 48,
+    "secundario": 25,
+    "en_camino": 4
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-16",
+  "nuevasAltas": 1,
+  "ofertasAltas": [
+    "tokinvest-franklin-onchain-usd-sgbenji"
+  ],
+  "plataformasAltas": [
+    "binance-exchange-bstocks",
+    "dcp-dcjpy",
+    "openassets"
+  ],
+  "ofertasReleidas": [
+    "blackrock-hkd-digital-liquidity",
+    "osl-taikang-kaitai-usd-mmf",
+    "exio-ustnt-bonos-tesoro-eeuu",
+    "hashkey-grbenji",
+    "schindlersx-silverbits-slvr",
+    "securitize-hinc",
+    "prosegur-digital-gold",
+    "robinhood-classic-stock-tokens",
+    "kraken-xstocks",
+    "aktionariat",
+    "tokinvest-lynxcap-bono",
+    "tokinvest-great-hampton-street",
+    "tokinvest-lingote-plata-record",
+    "superstate-invesco-iroxx",
+    "amundi-core-stoxx-europe-600-tokenizada",
+    "hsbc-hkd-money-fund-class-sd",
+    "hwk-1365-zukunftsanleihe",
+    "franklin-onchain-euro-liquidity",
+    "tohkn-iber1",
+    "tohkn-mmlti1",
+    "tohkn-rncrrev"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cierres": {},
+  "radarComprobadoEntero": true,
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

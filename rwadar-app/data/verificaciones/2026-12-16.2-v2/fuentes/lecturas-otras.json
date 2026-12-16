@@ -1,0 +1,158 @@
+{
+ "amundi": {
+  "url": "https://about.amundi.com/article/amundi-extends-tokenisation-index-investing",
+  "horaUtc": "2026-12-16T13:40:20Z",
+  "http": 200,
+  "archivo": "fuentes/amundi.txt",
+  "sha256": "71ae764ccd9ec140fdc569bbaca3d3a6544e1a4fd2d6fc00831a572917c1617d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "franklin-euro": {
+  "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund",
+  "horaUtc": "2026-12-16T13:41:12Z",
+  "http": 200,
+  "archivo": "fuentes/franklin-euro.txt",
+  "sha256": "2f9e61b255b35b5e032de78568b9395a6621a3dbd1c5f102d1e66bb0f73a9fd9",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "5af36d2a4d3912e8034c1873f743b98cac25ada1542cb4fa0f4e9447b313cabb"
+ },
+ "hausera-op": {
+  "url": "https://hausera.io/oportunidades/",
+  "horaUtc": "2026-12-16T13:40:08Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-op.txt",
+  "sha256": "46b3397e84a152d4757882143406e7024189716a7c18b8e8ac86fdf21181272d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hausera-terms": {
+  "url": "https://hausera.io/terms/",
+  "horaUtc": "2026-12-16T13:40:13Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-terms.txt",
+  "sha256": "dae8375b08583fc109a72acb2f47266ac998b6ade1e196f1eec731d2d875ecdf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hwk-web": {
+  "url": "https://www.hwk1365.de/anleihe/",
+  "horaUtc": "2026-12-16T13:40:31Z",
+  "http": 200,
+  "archivo": "fuentes/hwk-web.txt",
+  "sha256": "f8767ddb7843677e914b2805b68367a924d4777d3dec2b09b2b5f38a8fb90d1d",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "157750f5093b5c28b4aa97c28a25eaa53eb524997b3d76cc78678bc150d8f2db"
+ },
+ "hwk-wib": {
+  "url": "https://www.hwk1365.de/wp-content/uploads/2026/11/HWK1365SE_Wertpapier-Informationsblatt.pdf",
+  "horaUtc": "2026-12-16T13:55:23Z",
+  "http": 200,
+  "archivo": "fuentes/hwk-wib.txt",
+  "sha256": "71d14fc4bd621b948ab4fc1d204a42fa35072f960b74724bf85d5ef15ce78b74",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "1804932abf8c6be780edf0c2a74e110343982d4a458705fad74dbc358d838170"
+ },
+ "iroxx": {
+  "url": "https://superstate.com/assets/iroxx",
+  "horaUtc": "2026-12-16T13:41:17Z",
+  "http": 200,
+  "archivo": "fuentes/iroxx.txt",
+  "sha256": "f6e5214d3a16f5e8879a5e9f8e65db61f5ab0dda3ce47aba451fa4c524d43b7c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-disp": {
+  "url": "https://support.kraken.com/articles/xstocks-availability",
+  "horaUtc": "2026-12-16T13:40:59Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-disp.txt",
+  "sha256": "aff3cf207f28a848abd6eef17a69ab086e00ada7e86e2a789bb3492255173e69",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-faq": {
+  "url": "https://support.kraken.com/articles/xstocks-faq",
+  "horaUtc": "2026-12-16T13:41:04Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-faq.txt",
+  "sha256": "b32416972a60b65f230bd1e0ddb93b952034d5978f402dc504ad5ea60f49836e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-riesgo": {
+  "url": "https://eu.kraken.com/legal/risk-disclosure",
+  "horaUtc": "2026-12-16T13:40:53Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-riesgo.txt",
+  "sha256": "f6e9a53c0d4f7273df14348b05a120a2d1c744b72f3af62b9eea136faf92a0b9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-xstocks": {
+  "url": "https://eu.kraken.com/xstocks",
+  "horaUtc": "2026-12-16T13:40:48Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-xstocks.txt",
+  "sha256": "88e857c2216a6d5e97d7e8b30ed8ffe5fb0d21398ba317eb8f75587ce0cad449",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-tokens": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-16T13:40:03Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-tokens.txt",
+  "sha256": "bb5848e85fcde797d0a44d243cc57ce6da1deeba952964cd0c43abfbebbdeaf7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mtbill-docs": {
+  "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+  "horaUtc": "2026-12-16T13:40:43Z",
+  "http": 403,
+  "archivo": "fuentes/mtbill-docs.txt",
+  "sha256": "9ae4c59776edae745dfcd4cf878dfb6a698812c20a02504740a821b76f31828a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mtbill-web": {
+  "url": "https://midas.app/mtbill",
+  "horaUtc": "2026-12-16T13:40:38Z",
+  "http": 403,
+  "archivo": "fuentes/mtbill-web.txt",
+  "sha256": "ce7f1a3b488f9cf93c294dcdd4a371897b4c104aabae77ff19241e9f2b7c7a45",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-iber1": {
+  "url": "https://www.tohkn.com/en/issuances/iber1",
+  "horaUtc": "2026-12-16T13:41:27Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-iber1.txt",
+  "sha256": "c8356b7f1c24887c7aead27bdd727ec2520014e99caf5dcb339ab1d9bdfec7ff",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-lista": {
+  "url": "https://www.tohkn.com/en/issuances",
+  "horaUtc": "2026-12-16T13:41:23Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-lista.txt",
+  "sha256": "1b619c180a50298c17b2a37fd15a0b90ca3476bbb42ac9ea17613df0e7870433",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-mmlti1": {
+  "url": "https://www.tohkn.com/en/issuances/mmlti1",
+  "horaUtc": "2026-12-16T13:41:32Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-mmlti1.txt",
+  "sha256": "d9dc9721b8eb64cec6d340dc0c8fc37f7599cb541d97287eb357955c1a370a1c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-rncrrev": {
+  "url": "https://www.tohkn.com/en/issuances/rncrrev",
+  "horaUtc": "2026-12-16T13:41:36Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-rncrrev.txt",
+  "sha256": "693c34fa984cf061903716a4601cebc232a619fdc32d3bab970084888fa3b781",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-terms": {
+  "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+  "horaUtc": "2026-12-16T13:41:41Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-terms.txt",
+  "sha256": "3fbf810a919bc3211492ff00286b7b649e7563e2249d018041119de07db73041",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "e100d17b61a6d6ab1c2a0323cdb15c60eb20d170e21f767aeb7335da5fe598ce"
+ }
+}

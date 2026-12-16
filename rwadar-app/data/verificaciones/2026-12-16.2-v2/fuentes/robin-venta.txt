@@ -1,0 +1,153 @@
+Robinhood Europe
+Cuenta
+Trading de criptomonedas
+Futuros perpetuos
+Classic Stock Tokens
+Acerca de los Classic Stock Tokens
+Comprar y vender Stock Tokens
+Gestionar las tenencias de Classic Stock Tokens
+Buscar Classic Stock Tokens
+Acciones corporativas para Classic Stock Tokens
+Preguntas frecuentes sobre Classic Stock Tokens
+Documentos e impuestos
+Políticas
+Centro de ayuda
+Classic Stock Tokens
+
+Comprar y vender Stock Tokens
+
+Antes de que puedas comprar Classic Stock Tokens
+
+Antes de poder comprar tu primer token de acciones, tienes que registrarte y obtener la aprobación para operar. Esto incluye:
+
+Proporcionar la información necesaria, como tu número de identificación fiscal (NIF). Si tienes más de un NIF, es posible que se te pida que los añadas todos.
+Responder a preguntas sobre tu perfil de inversor para ayudar a evaluar tu situación financiera y tus objetivos de invertir.
+Completar un cuestionario de verificación de conocimientos para asegurarte de que entiendes los Classic Stock Tokens y los riesgos.
+Revisar y aceptar los acuerdos requeridos, incluidas las condiciones de uso.
+IMPORTANTE
+
+Before you can buy or sell Classic Stock Tokens, you must complete and pass the appropriateness assessment (if you have not already) by 31 December 2025. Review Appropriateness Assessment FAQ for details.
+
+Buscar Classic Stock Tokens
+
+Puedes encontrar los Classic Stock Tokens disponibles en Explorar (lupa). Puedes usar la barra de búsqueda para buscar Classic Stock Tokens por símbolo o nombre.
+
+Efectúa tu orden de compra
+
+Actualmente, admitimos órdenes de compra o de compra limitada utilizando importes o valores en EUR, incluidos tokens completos y fraccionados. Consulta trading de criptomonedas para obtener más información.
+
+Una vez que hayas encontrado el token de acciones que deseas comprar, selecciónalo para ir a la Página de detalles del token de acciones (STDP).
+
+En la STDP, selecciona Comprar.
+En Órdenes condicionales, elige una orden de Compra o Compra limitada.
+Revisa el precio estimado y los detalles de cambio de divisas. Todos los Classic Stock Tokens se muestran en USD y los comprarás en EUR. La conversión de divisas se realiza automáticamente cuando operas, sin márgenes adicionales de Robinhood, solo una comisión de cambio de divisas del 0,10 %.
+Una vez que confirmes, tu orden de compra se habrá efectuado.
+Vender Classic Stock Tokens
+
+Actualmente, admitimos órdenes de venta o de venta limitada utilizando cantidades o valores en EUR, incluidos tokens completos y fraccionados.
+
+Una vez que hayas encontrado el token de acciones que quieres vender, tócalo para ir a la Página de detalles del token de acciones (PDTA).
+
+En PDTA, selecciona Vender.
+En Órdenes condicionales, elige una orden de Venta o Venta limitada.
+Revisa los detalles de la orden en la pantalla de confirmación y confirma. Una vez que confirmes, tu orden de venta se habrá efectuado.
+Revisa y confirma
+
+Después de introducir los detalles de tu orden, revisa la información cuidadosamente en la pantalla de confirmación. Si el mercado está cerrado, la pantalla de confirmación de la orden indicará que tu orden está en fila para la próxima apertura del mercado.
+
+Acceder a tus fondos después de vender
+
+Cuando tu orden de venta se ejecuta, las ganancias de la venta están disponible inmediatamente en tu cuenta, pero hay detalles importantes sobre cómo puedes usarlas:
+
+Los fondos están disponibles para operar inmediatamente. Esto significa que puedes usar el efectivo en euros (€) de tu venta para comprar otros Classic Stock Tokens o activos admitidos de inmediato.
+Retención de retirada hasta el siguiente día hábil (T+1). Aunque puedes operar con los fondos al instante, no podrás retirar el dinero en EUR a tu cuenta bancaria hasta el siguiente día hábil después de que se liquide la venta.
+Esta retención de retirada se aplica específicamente al dinero en EUR de la venta de un stock token.
+La retención de retirada se libera automáticamente el siguiente día hábil.
+Si realizas varias ventas en días diferentes, las ganancias de cada venta individual estarán disponibles para su retirada el siguiente día hábil después de esa venta específica.
+
+Puedes comprobar el estado de tus fondos en Transferir dinero → Disponible para retirar y revisar qué fondos están actualmente disponibles para retirar versus el saldo pendiente de liquidación.
+
+Detalles importantes del trading
+Horario de trading: puedes negociar Classic Stock Tokens desde lunes a las 2:00 CET/CEST hasta el sábado a las 2:00 CET/CEST. También puedes poner órdenes de compra o venta en la fila fuera de este horario y se ejecutarán cuando el mercado vuelva a abrir. La pantalla de confirmación de la orden confirmará si tu orden se ha puesto en la fila correctamente.
+Acciones corporativas: las acciones corporativas sobre la acción subyacente (como divisiones o fusiones) afectarán a tus Classic Stock Tokens. El trading puede pausarse durante el procesamiento de las acciones corporativas. Los banners o las notificaciones en la aplicación te informarán sobre las acciones corporativas y las interrupciones del trading. Consulta Acciones corporativas para Classic Stock Tokens para obtener más información.
+Datos de mercado: los gráficos y los datos fundamentales se muestran en USD.
+Costes
+
+Comisiones de cambio de divisas: convertimos tus euros utilizando el tipo de cambio actual, más una pequeña comisión por el cambio de divisas del 0,10 %.
+
+Coste total estimado: esto incluye lo siguiente:
+
+El precio del token convertido en EUR
+La comisión por el cambio de divisas del 0,1 %
+Un pequeño margen para tener en cuenta la volatilidad
+
+Para ayudar a protegerte contra las fluctuaciones drásticas de precios mientras se procesa tu orden, las órdenes de compra pueden ejecutarse a un precio igual o inferior a:
+
+Un 0,5 % más alto que el último precio de la acción negociada, y
+Un 0,5 % más alto que el tipo de cambio EUR/USD actual
+
+Del mismo modo, las órdenes de venta pueden ejecutarse a un precio igual o superior a:
+
+Un 0,5 % más bajo que el último precio de la acción negociada, y
+Un 0,5 % más bajo que el tipo de cambio EUR/USD actual
+
+También puedes consultar el Cuadro de comisiones para obtener más información.
+
+Entender los riesgos
+
+Los Classic Stock Tokens son contratos de derivados entre Robinhood y tú. Su precio se basa en el de los valores subyacentes, sin otorgar derechos sobre ellos. Los Classic Stock Tokens conllevan un alto nivel de riesgo y no son adecuados para todos los inversores. Los inversores pueden perder la totalidad de su capital invertido debido a las condiciones del mercado o a la insolvencia de Robinhood. Consulta la Descripción de los servicios, instrumentos financieros y riesgos y el Documento de Datos Fundamentales y comprende plenamente todos los riesgos asociados antes de invertir.
+
+¿Te ha resultado útil este artículo?
+Nro. de referencia 5069397
+¿Todavía tienes dudas? Ponte en contacto con el servicio de atención al cliente de Robinhood
+Síguenos en
+Producto
+Invierte
+Criptomonedas
+Futuros perpetuos
+Staking
+Wallet
+Chain
+Criptomonedas
+Bitcoin (BTC)
+Solana (SOL)
+USDC (USDC)
+Ethereum (ETH)
+Dogecoin (DOGE)
+Shiba Inu (SHIB)
+PEPE (PEPE)
+BONK (BONK)
+Dogwifhat (WIF)
+Más información
+Sociedad matriz
+Quiénes somos
+Blog
+Prensa
+Relaciones con los inversores
+Soporte
+Sustainability
+Términos y condiciones
+Marco jurídico y normativo
+Avisos legales
+Avisos legales históricos
+Tarifas
+Privacidad
+Política de cookies
+Acuerdo con el cliente
+
+Los Classic Stock Tokens son contratos de derivados entre tú y Robinhood. Su precio se basa en el de los valores subyacentes, pero no otorgan derechos sobre ellos. Los Classic Stock Tokens conllevan un alto nivel de riesgo y no son adecuados para todas las personas que invierten. Las condiciones del mercado o la insolvencia de Robinhood pueden ocasionar la pérdida total del capital invertido. Revisa la Descripción de los servicios, instrumentos financieros y riesgos y el Documento de datos fundamentales y comprende plenamente todos los riesgos asociados antes de invertir.
+
+Robinhood se asocia con J.P. Morgan Asset Management para ofrecer acceso al fondo monetario EUR Liquidity LVNAV Money Market Fund. Ver documento de datos fundamentales. Tu tipo de interés se basa en el rendimiento publicado del MMF y puede variar de un día a otro. Robinhood puede mejorar tu APY para ofrecerte una rentabilidad global más alta. Robinhood no está obligado a evaluar y no evaluará la idoneidad de este producto para ti.
+
+La operación con futuros perpetuos conlleva un riesgo significativo y no es adecuada para todas las personas que invierten. Considera cuidadosamente si invertir en este tipo de instrumentos financieros es adecuado para ti según tu experiencia específica, tu tolerancia al riesgo y tu situación financiera. Se aplican restricciones y requisitos de elegibilidad.
+
+Bitstamp Europe S.A., una entidad constituida en Luxemburgo con número de empresa B196856, con oficina registrada en 40, Avenue Monterey, L-2163 Luxemburgo, y autorizada por la Commission de Surveillance du Secteur Financier (CSSF) de Luxemburgo como entidad de pago (licencia número Z00000012) y proveedor de servicios de criptoactivos (licencia número N00000003). Las inversiones en criptoactivos conllevan riesgos significativos y pueden no ser adecuadas para todos los inversores. Lee la Advertencia de riesgo antes de invertir en criptoactivos.
+
+Robinhood Europe, UAB ("RHEU" o "Robinhood") (código de empresa: 306377915) está autorizada y regulada por el Banco de Lituania ("BoL") como empresa de corretaje financiero, proveedor de servicios de criptoactivos y entidad de pago. La dirección registrada de RHEU es: Vilniaus g. 33-201, LT-01402 Vilna, Lituania; sitio web. Los datos corporativos de RHEU se recopilan y almacenan en el Registro de Entidades Jurídicas de la República de Lituania.
+
+5793119
+
+Robinhood Markets, Inc., 85 Willow Road, Menlo Park, CA 94025. © 2026 Robinhood. Todos los derechos reservados.
+ ES
+Acceder
+Regístrate

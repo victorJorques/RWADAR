@@ -1,0 +1,59 @@
+{
+ "adgm-folletos": {
+  "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+  "horaUtc": "2026-12-16T13:38:29Z",
+  "http": 200,
+  "archivo": "fuentes/adgm-folletos.txt",
+  "sha256": "e8b59869a9f64c5602d52b00b6bbe2084cbc1a6b4e213c622fe107a5359c5683",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bstocks-margen": {
+  "url": "https://www.binance.com/en/support/announcement/detail/026dbe76b4b54807b7b0d24f280fefa9",
+  "horaUtc": "2026-12-16T13:38:23Z",
+  "http": 405,
+  "archivo": "fuentes/bstocks-margen.txt",
+  "sha256": "cae512d4a5c544473ab59b5685f4444b6e4a9d62e8aae6230fac39f05a8c6295",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bstocks-nuevas": {
+  "url": "https://www.binance.com/en-AU/support/announcement/detail/76891cfccabb4c3fa3072eac817fddce",
+  "horaUtc": "2026-12-16T13:38:18Z",
+  "http": 202,
+  "archivo": "fuentes/bstocks-nuevas.txt",
+  "sha256": "cae512d4a5c544473ab59b5685f4444b6e4a9d62e8aae6230fac39f05a8c6295",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-siete": {
+  "url": "https://www.okx.com/en-us/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+  "horaUtc": "2026-12-16T13:38:48Z",
+  "http": 200,
+  "archivo": "fuentes/okx-siete.txt",
+  "sha256": "a9b7209cfd3ebffedfe29a1f3dec9b4505bd5a301f9132cce8b381657eaccd2f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "triplea-nota": {
+  "url": "https://www.triple-a.io/newsroom/triple-a-receives-full-vara-licence-for-broker-dealer-services-in-dubai",
+  "horaUtc": "2026-12-16T13:38:35Z",
+  "http": 200,
+  "archivo": "fuentes/triplea-nota.txt",
+  "sha256": "9d9c02ef435435412c5ff9871fee4c28a19bc3fc30c7153140f6ed0fcb1f4787",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "00f7dc93697450f9fbd81262c8f0dc0a0c0310ed3a931c38349839f5daa58424"
+ },
+ "triplea-vara": {
+  "url": "https://www.vara.ae/en/licenses-and-register/public-register/triple-a-technologies-fzco/",
+  "horaUtc": "2026-12-16T13:38:41Z",
+  "http": 200,
+  "archivo": "fuentes/triplea-vara.txt",
+  "sha256": "ebba9fddab68fb9e5695904c8543f8e488cd321fda1d3c48f7b389a1de2f7827",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "adgm-coinbase": {
+  "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+  "horaUtc": "2026-12-16T16:08:12Z",
+  "http": 200,
+  "archivo": "fuentes/adgm-coinbase.txt",
+  "sha256": "f4d5db24d4520750374109384e1dedc5fac101290d62f6ac709a740fd76caf24",
+  "nota": "texto visible con Chromium, sin sesión, tras buscar «Coinbase Onchain SPV Ltd» en el buscador de la página"
+ }
+}

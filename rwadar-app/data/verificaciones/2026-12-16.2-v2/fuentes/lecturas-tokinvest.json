@@ -1,0 +1,104 @@
+{
+ "franklin-sg": {
+  "url": "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866",
+  "horaUtc": "2026-12-16T13:38:33Z",
+  "http": 200,
+  "archivo": "fuentes/franklin-sg.txt",
+  "sha256": "c8b2d5f4bfe952d139ced4a8904e7425efda592d2b29662373b2dae6d8292103",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lynxcap-terminos": {
+  "url": "https://lynxcapinvestments.com/build/token/img/Final%20Terms%20LCL%20Opp%203_Tokens%20AC_rtl_exec.pdf",
+  "horaUtc": "2026-12-16T13:38:40Z",
+  "http": 200,
+  "archivo": "fuentes/lynxcap-terminos.txt",
+  "sha256": "95ac4395b9b1bf244a0bc28a226c523a74de6f4a7a92455fa104b3d1d7e53df8",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "5424c79e610c6ea6e9c86141ff522c411acb029c060ea4f0df43e49bfb81947c"
+ },
+ "tk-condiciones": {
+  "url": "https://tokinvest.capital/brokerage-terms",
+  "horaUtc": "2026-12-16T13:46:41Z",
+  "http": 200,
+  "archivo": "fuentes/tk-condiciones.txt",
+  "sha256": "b9601577827fb05f198c538819ae63147df7493c62ad8d248fd100feca7f1341",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "db9a64091b1579039d04cbd8520bcc0437179350cc41a6c7a25150a8a60cdce4"
+ },
+ "tk-franklin": {
+  "url": "https://portal.tokinvest.capital/asset/edff764f-401b-4647-a70f-b57e7c596325/details",
+  "horaUtc": "2026-12-16T13:38:18Z",
+  "http": 200,
+  "archivo": "fuentes/tk-franklin.txt",
+  "sha256": "928fe21d24ab0d8ac151fbf634fa0c962749ae6314772e5a7f2933c65758ffc8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-franklin-caso": {
+  "url": "https://tokinvest.capital/case-studies/franklin-templeton",
+  "horaUtc": "2026-12-16T13:38:25Z",
+  "http": 200,
+  "archivo": "fuentes/tk-franklin-caso.txt",
+  "sha256": "734f6678054d347bf1f3e865430a8d80a8cd841d84ca63e71ffce70db7f870cd",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "21955e7bcfb3f5d06ab5b62b3806f4c02159397ab2400b0ef237214c4121a8b9"
+ },
+ "tk-great": {
+  "url": "https://portal.tokinvest.capital/asset/107c9e39-ff0e-42da-8071-3796cdbfccf9/details",
+  "horaUtc": "2026-12-16T13:38:49Z",
+  "http": 200,
+  "archivo": "fuentes/tk-great.txt",
+  "sha256": "3e94ca598dd6c3a7a9030a7913681c0600bdcbbde3afef4536cb0c28c1083f2a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-great-caso": {
+  "url": "https://tokinvest.capital/case-studies/great-hampton-street-works",
+  "horaUtc": "2026-12-16T13:46:32Z",
+  "http": 200,
+  "archivo": "fuentes/tk-great-caso.txt",
+  "sha256": "bc011b96126e988df973f05b8e1d074dcec53c580f5394440eb096a0d923e42d",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "8ef30366433529fa744a25eb24a2bfa974abae030fa9a81ee93c8aaa0a53d69d"
+ },
+ "tk-lynxcap": {
+  "url": "https://portal.tokinvest.capital/asset/67fbc27b-a27c-4f0e-816c-b43a66ce716c/details",
+  "horaUtc": "2026-12-16T13:38:37Z",
+  "http": 200,
+  "archivo": "fuentes/tk-lynxcap.txt",
+  "sha256": "bf7f1b705a1ef37ef9c08300900879ad0bfd5a67ca977a5fcc52fca43d9df365",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-lynxcap-caso": {
+  "url": "https://tokinvest.capital/case-studies/lynxcap",
+  "horaUtc": "2026-12-16T13:46:27Z",
+  "http": 200,
+  "archivo": "fuentes/tk-lynxcap-caso.txt",
+  "sha256": "24fcb2abe238f894ed4277c662fca4c0ece6e29ccaae17a2a3d19bbe425d4760",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "cb701c29b6fb196b99f310617ec2755c2f798808b732834c6ad0a0a52d2890b9"
+ },
+ "tk-plata": {
+  "url": "https://portal.tokinvest.capital/asset/d11c5129-9f6b-4bfe-8ca1-345b128cf050/details",
+  "horaUtc": "2026-12-16T13:38:54Z",
+  "http": 200,
+  "archivo": "fuentes/tk-plata.txt",
+  "sha256": "df5c3a05e4b285bafd2a0e6efe4215fcde36964a38750cebf40a39f20a98bcfc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-plata-caso": {
+  "url": "https://tokinvest.capital/case-studies/worlds-largest-silver-bar",
+  "horaUtc": "2026-12-16T13:46:36Z",
+  "http": 200,
+  "archivo": "fuentes/tk-plata-caso.txt",
+  "sha256": "67d060b20985dc5711cebc98d9666f28229d3eb004f42d4e4f02ca1b9bfbbbfb",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "e9d9ea67fb51d2baf85ae15bfcaf3a75b9c182055a7f2159e0bcbcbaf86d7e51"
+ },
+ "tk-portal": {
+  "url": "https://portal.tokinvest.capital/",
+  "horaUtc": "2026-12-16T13:38:45Z",
+  "http": 200,
+  "archivo": "fuentes/tk-portal.txt",
+  "sha256": "f34dce2946023ba0353b5da27c43e7d0962564cfc26d0ca8d5641e25b5bd755d",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

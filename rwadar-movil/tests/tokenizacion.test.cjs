@@ -564,8 +564,8 @@ test('los rótulos con fecha: «hoy» solo con un dato de hoy en España y no de
   const cifra = (t0) => ({ valor: 42947e6, fecha: t0.slice(0, 10), t: t0, fuente: 'serie' });
   // De hoy, en directo: como hasta ahora.
   assert.equal(t.datoDeHoy(vivo('2026-11-20T10:05:00.000Z'), ahora), true);
-  assert.equal(t.rotuloDato('total', vivo('2026-11-20T10:05:00.000Z'), { ahora }), 'Total de la categoría hoy');
-  assert.equal(t.rotuloDato('total', vivo('2026-11-20T10:05:00.000Z'), { idioma: 'en', ahora }), 'Category total today');
+  assert.equal(t.rotuloDato('total', vivo('2026-11-20T10:05:00.000Z'), { ahora }), 'Total de la categoría hoy, 11:05');
+  assert.equal(t.rotuloDato('total', vivo('2026-11-20T10:05:00.000Z'), { idioma: 'en', ahora }), 'Category total today, 11:05');
   assert.equal(t.rotuloDato('valor', cifra('2026-11-20T10:05Z'), { incluidos: 29, ahora }), 'Valor hoy (29 mayores)');
   assert.equal(t.rotuloDato('valor', cifra('2026-11-20T10:05Z'), { idioma: 'en', incluidos: 29, ahora }), 'Value today (29 largest)');
   assert.equal(t.rotuloDato('copia', cifra('2026-11-20T10:05Z'), { ahora }), 'copia de las 11:05');
@@ -591,7 +591,7 @@ test('los rótulos con fecha: «hoy» solo con un dato de hoy en España y no de
   const pasadaMedianoche = Date.parse('2026-11-20T23:30:00Z');
   assert.equal(t.rotuloDato('total', vivo('2026-11-20T22:50:00.000Z'), { ahora: pasadaMedianoche }), 'Total de la categoría (foto del 20/11, 23:50)');
   assert.equal(t.rotuloDato('copia', cifra('2026-11-20T22:50Z'), { ahora: pasadaMedianoche }), 'copia del 20/11, 23:50');
-  assert.equal(t.rotuloDato('total', vivo('2026-11-20T23:10:00.000Z'), { ahora: pasadaMedianoche }), 'Total de la categoría hoy', 'las 00:10 del 21 en España ya son de hoy');
+  assert.equal(t.rotuloDato('total', vivo('2026-11-20T23:10:00.000Z'), { ahora: pasadaMedianoche }), 'Total de la categoría hoy, 00:10', 'las 00:10 del 21 en España ya son de hoy');
   assert.equal(t.rotuloDato('valor', cifra('2026-11-20T23:10Z'), { incluidos: 29, ahora: pasadaMedianoche }), 'Valor hoy (29 mayores)');
   // En verano (UTC+2): las 22:30 UTC del 1/7 son las 00:30 del 2/7 en España.
   assert.equal(t.rotuloDato('copia', cifra('2026-07-01T21:50Z'), { ahora: Date.parse('2026-07-01T22:30:00Z') }), 'copia del 01/07, 23:50');

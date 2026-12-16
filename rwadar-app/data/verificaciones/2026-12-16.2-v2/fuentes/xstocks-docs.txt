@@ -1,0 +1,103 @@
+Skip to content
+Docs
+Developer Guide
+API Reference
+Changelog
+DeFi Dashboard
+xStocks
+Search
+Ctrl+K
+Introduction
+How xStocks Work
+Frequently Asked Questions
+Overview
+Product Legal Overview
+Issuance And Redemption
+Exchange Integration
+Dividends and Stock Splits
+Reference
+Media & Brand Kit
+Last updated 1 month ago
+Introduction
+Copy
+
+Disclaimer The information contained on this website is for informational purposes only and is not intended to market, offer, or solicit you to buy or sell any financial product directly from us or any of our partners. xStocks are not intended for distribution in the United States, to any US person, or in any other prohibited jurisdiction. Investing in xStocks involves risk. xStocks does not provide investment advice; investors should seek independent professional advice before investing. For a full list of prohibited and restricted countries and review of legal documentation, please visit assets.backed.fi/legal-documentation.
+
+Overview
+
+A tokenized stock is a blockchain-based token that represents the economic value of a specific underlying share or ETF, held 1:1 in custody by a regulated institution. xStocks are tokenized stocks that trade on public blockchains, settle in seconds rather than the next business day, can be held in self-custody, and are fractional by design.
+
+xStocks are issued through a compliant legal structure and are designed to function as blockchain-native instruments that integrate with wallets, exchanges, and DeFi protocols. They are currently available natively on Ethereum, Solana, Arbitrum, Optimism, BNB Chain, Mantle, Ink, HyperEVM, Monad, X Layer, TON, and Tron.
+
+xStocks provide onchain exposure to well-known stocks and ETFs in a format that supports transfers, composability, and interaction within decentralized finance, while preserving a direct economic link to the underlying equity.
+
+Core Characteristics
+
+1:1 Collateralized.
+Each xStock is backed by the underlying stock or ETF on a 1:1 basis.
+
+Permissionless.
+xStocks can be held, transferred, integrated and traded across platforms and wallets without platform dependency or technical transfer restrictions.
+
+Available 24/7.
+xStocks trade around the clock on supported exchanges and DeFi venues. Issuance and redemption through the issuer operate 24/5, aligned with U.S. equity market hours.
+
+Multi-Chain.
+Issued natively on Ethereum, Solana, Arbitrum, Optimism, BNB Chain, Mantle, Ink, HyperEVM, Monad, X Layer, TON, and Tron.
+
+Self-Custodial.
+Holders can withdraw to their own wallet and retain full control of the asset.
+
+DeFi Composable.
+Usable as collateral in lending markets, deployable in liquidity pools, and integrable into structured products.
+
+Fractional.
+xStocks can be held and transferred in fractional amounts.
+
+Protected.
+xStocks are designed with robust, best in class investor protections. The product structure includes a bankruptcy-remote issuing SPV, full 1:1 collateralization on an asset-by-asset basis with no commingling between products, segregated custody accounts governed by a three-party Account Control Agreement, an independent Security Agent with visibility over collateral, publicly verifiable proof of reserves, and audited smart contracts.
+
+True to price.
+Corporate actions such as dividends, stock splits, and reverse splits are reflected through an onchain rebasing mechanism. Token balances always reflect a 1:1 exposure of the underlying equity. No action is required from holders. Read more about the rebasing mechanism in dividends-and-stock-splits.
+
+The xStocks Alliance
+
+The xStocks Alliance was formed to unite top exchanges, chains, DeFi protocols and more in building an open, liquid market for xStocks onchain. This collaborative ecosystem approach helps broaden availability and supports increased utility for the token holders.
+
+The objective of the Alliance is to:
+
+Promote interoperability across platforms
+Support consistent integration standards
+Enable liquidity across centralized and decentralized venues
+Establish xStocks as a common format for tokenized equities
+
+For the full list of xStocks Alliance members, partners and products, please visit xstocks.fi
+
+Official Resources
+Website: https://xstocks.fi
+DeFi Portal & Proof of Reserves: https://defi.xstocks.fi
+Bridge: https://defi.xstocks.fi/bridge
+API & Developer Resources: https://docs.xstocks.fi/apis/openapi
+Issuer & Legal Documentation: https://assets.backed.fi
+Blog & Announcements: https://xstocks.fi/news
+
+Social Channels
+
+X: https://twitter.com/xStocksFi
+LinkedIn: https://www.linkedin.com/company/xstocksfi/
+Telegram: https://t.me/xstocksfi
+Was this helpful?
+
+How xStocks Work
+
+Next page
+On this page
+Overview
+The xStocks Alliance
+Official Resources
+Terms of Service
+Privacy Policy
+DeFi Dashboard
+xStocks
+2026 © xStocks. All rights reserved.
+Ask AI

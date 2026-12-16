@@ -1,0 +1,38 @@
+{
+ "nota": "Portadas de las tres plataformas nuevas del radar de la segunda entrega del 16/12/2026: realistas, generadas con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes; 1024×1024, sin texto). El maestro está en rwadar-editorial-source/<maestro>. No son la sede ni un edificio de la plataforma.",
+ "portadas": [
+  {
+   "empresa": "Binance Exchange · bStocks",
+   "maestro": "binance-exchange-bstocks.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Torres de oficinas del distrito financiero de Abu Dabi de día, por el mercado donde se negocian los bStocks; no es la sede de Binance.",
+   "paginaReferencia": "https://www.binance.com/en-UZ/about-legal-disclosures/bstocks-digital-securities-documentation-prospectuses",
+   "foto": {
+    "semilla": 2111,
+    "prompt": "tall modern glass office towers of the financial district of Abu Dhabi beside calm turquoise water, bright midday daylight, clear blue sky, documentary photo, plain facades, no signs, no logos, no text, no people, no screens"
+   }
+  },
+  {
+   "empresa": "DCP · DCJPY",
+   "maestro": "dcp-dcjpy.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Edificios de oficinas del centro financiero de Tokio de día, por la red japonesa de depósitos bancarios tokenizados; no es la sede de DCP.",
+   "paginaReferencia": "https://www.dcjpy.com/en/pressrelease/pr-20261216.html",
+   "foto": {
+    "semilla": 2121,
+    "prompt": "office buildings of the Marunouchi financial district of Tokyo along a wide tree-lined avenue, bright morning daylight, documentary photo, plain facades, no signs, no logos, no text, no people, no screens"
+   }
+  },
+  {
+   "empresa": "OpenAssets",
+   "maestro": "openassets.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Oficina de operaciones vacía con luz natural, por el software que OpenAssets vende a bancos y gestoras; no es una oficina de la empresa.",
+   "paginaReferencia": "https://www.openassets.to/openassets-tokenization-infrastructure-now-available-in-aws-marketplace/",
+   "foto": {
+    "semilla": 2131,
+    "prompt": "empty institutional operations office with tidy desks, meeting table and shelves of binders, large windows with natural daylight, plants, documentary photo, no signs, no logos, no text, no people, no screens"
+   }
+  }
+ ]
+}

@@ -22,7 +22,7 @@ for (const [id, url] of pares) {
     if (/\.pdf(\?|#|$)/i.test(url)) {
       const r = await ctx.request.get(url, { timeout: 60000 }); http = r.status();
       const tmp = path.join(DIR, 'fuentes', `.${id}.pdf`); fs.writeFileSync(tmp, await r.body());
-      texto = execFileSync('pdftotext', ['-layout', tmp, '-'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); fs.unlinkSync(tmp); nota = 'PDF público, texto con pdftotext';
+      texto = execFileSync('pdftotext', ['-layout', '-enc', 'UTF-8', tmp, '-'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); fs.unlinkSync(tmp); nota = 'PDF público, texto con pdftotext';
     } else {
       const p = await ctx.newPage();
       const r = await p.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 }); http = r ? r.status() : 0;

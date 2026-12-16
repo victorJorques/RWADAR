@@ -1,0 +1,568 @@
+{
+ "fecha": "2026-12-16",
+ "regiones": [],
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "tokinvest-franklin-onchain-usd-sgbenji",
+    "tipo": "rendimiento",
+    "titulo": "Franklin OnChain USD: fondo monetario en dólares, vía Tokinvest (Emiratos)",
+    "plataformaSlug": "tokinvest",
+    "plataformaNombre": "Tokinvest",
+    "categoria": "Tesoro y fondos",
+    "pais": "AE",
+    "resumen": "Fondo monetario en dólares de Franklin Templeton registrado en Singapur, a través de Tokinvest y para inversores elegibles de Emiratos. Desde 100.000 USD, con una comisión de suscripción del 0,10 %. Compras tokens de Tokinvest respaldados por participaciones del fondo, no las participaciones.",
+    "url": "https://tokinvest.capital/case-studies/franklin-templeton",
+    "cta": "Ver fuente",
+    "imagenAlt": "Franklin OnChain USD: fondo monetario en dólares, vía Tokinvest (Emiratos)",
+    "verificadaEl": "2026-12-16",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "100.000 USD (367.250 AED de base); comisión de suscripción del 0,10 %"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "Franklin Templeton (Templeton Asset Management Ltd, Singapur)"
+     },
+     {
+      "etiqueta": "Clase",
+      "valor": "A de acumulación en USD, ISIN SGXZ71843866; lanzada el 18/09/2025"
+     },
+     {
+      "etiqueta": "Gastos del fondo",
+      "valor": "Tope del 0,20 % al año"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Cada día hábil, a valor liquidativo; Tokinvest da plazos de pago distintos según la página"
+     },
+     {
+      "etiqueta": "Custodia",
+      "valor": "Fondo: DB International Trust (Singapur). Tokens de Tokinvest: Hex Trust"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Solo para inversores elegibles de Emiratos que pasen el alta de Tokinvest; no para personas de EE. UU. Desde España, sin confirmar.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Compras un token de Tokinvest respaldado por participaciones del fondo, no las participaciones: dependes también de Tokinvest.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Un fondo monetario no es un depósito ni está asegurado: puedes perder dinero, y el cambio entre el dólar y tu moneda también cuenta.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Si en un día se pide retirar más del 10 % de la clase, el fondo puede dejar el resto para el día siguiente, y puede suspender los reembolsos.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Mercado secundario anunciado, todavía no disponible según el portal.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Canal regulado en Dubái (VARA) y fondo de Singapur. No tiene folleto ni KID europeos y la CNMV no lo supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     }
+    ],
+    "fuentesActuales": [
+     "https://tokinvest.capital/case-studies/franklin-templeton",
+     "https://portal.tokinvest.capital/asset/edff764f-401b-4647-a70f-b57e7c596325/details",
+     "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-16",
+    "descripcion": "El Franklin OnChain U.S. Dollar Short-Term Money Market Fund es un fondo monetario de Singapur que gestiona Franklin Templeton: pone el dinero en instrumentos en dólares a corto plazo y acumula lo que gana en el valor de cada participación, sin reparto. Tokinvest lo distribuye en Emiratos con su licencia de VARA desde julio de 2026 y admite suscripciones cada día de negociación, con órdenes hasta las 15:00 de Dubái. Se entra desde 100.000 USD, en dírhams (367.250 AED de base), con un 0,10 % de comisión de suscripción; el cambio de moneda lo paga Tokinvest. Los gastos del fondo tienen un tope del 0,20 % al año. Qué se adquiere: tokens de Tokinvest que siguen, uno a uno, participaciones de la clase A (ISIN SGXZ71843866) que Tokinvest mantiene; no eres titular de los tokens sgBenji ni apareces en el registro del fondo.",
+    "fuentes": [
+     "https://tokinvest.capital/case-studies/franklin-templeton",
+     "https://portal.tokinvest.capital/asset/edff764f-401b-4647-a70f-b57e7c596325/details",
+     "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Tokinvest (distribuidor con licencia de VARA)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Franklin Templeton Investments VCC (Singapur)"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Tokens de Tokinvest respaldados uno a uno por participaciones de la clase A; no los tokens sgBenji ni una inscripción en el registro del fondo"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "Fondo en USD; se entra y se sale en AED"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "ISIN SGXZ71843866"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 16/12/2026",
+      "valor": "Abierta cada día de negociación desde julio de 2026",
+      "fechaDato": "2026-12-16",
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://tokinvest.capital/case-studies/franklin-templeton",
+      "alcance": "Página de Tokinvest sobre el fondo: «The fund went live on Tokinvest in July 2026 and is open for subscriptions on any dealing day.»"
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "0,10 % de cada suscripción; gastos del fondo con tope del 0,20 % al año",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://tokinvest.capital/case-studies/franklin-templeton",
+      "alcance": "Página de Tokinvest: «Total expense ratio 0.20% a year, capped». El cambio entre AED y USD lo paga Tokinvest, según el portal."
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Tokens de Tokinvest, no los sgBenji del fondo",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://tokinvest.capital/case-studies/franklin-templeton",
+      "alcance": "Página de Tokinvest: «Investors on Tokinvest do not hold sgBenji tokens directly or appear on the fund’s on-chain register.»"
+     },
+     {
+      "etiqueta": "Fondo y clase",
+      "valor": "Clase A (acc) USD, ISIN SGXZ71843866, desde el 18/09/2025",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866",
+      "alcance": "Ficha del fondo en Franklin Templeton Singapur. Su mínimo y su comisión de entrada son los de otros canales, no los de Tokinvest."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 100.000 USD (367.250 AED de base); comisión del 0,10 %",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://tokinvest.capital/case-studies/franklin-templeton",
+      "alcance": "Página de Tokinvest: «The minimum investment through Tokinvest is USD 100,000, and we charge a 0.10% subscription fee.» El portal añade el equivalente en dírhams: «Minimum investment from AED 367,250»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: Tokinvest lo ofrece a inversores elegibles de Emiratos",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://tokinvest.capital/case-studies/franklin-templeton",
+      "alcance": "Página de Tokinvest: «Franklin Templeton’s tokenised US dollar money market fund is now available to investors in the UAE through our VARA-licensed platform»."
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Cada día hábil, a valor liquidativo; el pago tarda desde 2 días hábiles hasta unos 9, según la página",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://portal.tokinvest.capital/asset/edff764f-401b-4647-a70f-b57e7c596325/details",
+      "alcance": "El portal dice unos 7 días hábiles desde que el fondo acepta la orden y hasta T+9 para verlo en la cuenta; la página del fondo en Tokinvest, «settlement T+2 or longer». No hay un plazo único."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "US"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "AE"
+       ],
+       "requisito": "Ser inversor elegible en Emiratos y superar el alta de Tokinvest",
+       "requisitoEn": "Be an eligible investor in the UAE and pass Tokinvest’s onboarding"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://tokinvest.capital/case-studies/franklin-templeton",
+       "titulo": "Tokinvest · Franklin Templeton",
+       "literal": "Franklin Templeton’s tokenised US dollar money market fund is now available to investors in the UAE through our VARA-licensed platform",
+       "consultadaEl": "2026-12-16"
+      },
+      {
+       "url": "https://tokinvest.capital/case-studies/franklin-templeton",
+       "titulo": "Tokinvest · Franklin Templeton · EE. UU.",
+       "literal": "Not available to U.S. persons",
+       "consultadaEl": "2026-12-16"
+      }
+     ],
+     "nota": "Tokinvest lo ofrece a inversores elegibles de Emiratos que superen su alta; no a personas de EE. UU. No dice si admite a inversores de España ni de otros países: sin confirmar.",
+     "notaEn": "Tokinvest offers it to eligible investors in the UAE who pass its onboarding; not to US persons. It does not say whether investors from Spain or other countries are accepted: unconfirmed.",
+     "verificadaEl": "2026-12-16"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-16",
+    "anadidaEl": "2026-12-16",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lo distribuye Tokinvest con su licencia de VARA (Dubái), no un supervisor de la UE; no está inscrita en la CNMV.",
+     "fuente": {
+      "titulo": "Tokinvest · Franklin Templeton",
+      "url": "https://tokinvest.capital/case-studies/franklin-templeton"
+     },
+     "consultadaEl": "2026-12-16"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "La documentación es de Singapur y de Emiratos, en inglés; no hay KID europeo para este canal.",
+     "fuente": {
+      "titulo": "Tokinvest · Franklin Templeton",
+      "url": "https://tokinvest.capital/case-studies/franklin-templeton"
+     },
+     "consultadaEl": "2026-12-16"
+    },
+    "minimoCorto": "100.000 USD",
+    "salidaCorta": "Reembolso cada día hábil",
+    "puntos": [
+     {
+      "texto": "Gestora conocida: Franklin Templeton",
+      "fuente": {
+       "titulo": "Franklin Templeton Singapur · ficha del fondo",
+       "url": "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  }
+ ],
+ "plataformas": [
+  {
+   "slug": "binance-exchange-bstocks",
+   "nombre": "Binance Exchange · bStocks",
+   "publica": {
+    "categoria_slug": "acciones-y-capital-privado",
+    "region_slug": "oriente-medio",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.binance.com/en-UZ/about-legal-disclosures/bstocks-digital-securities-documentation-prospectuses",
+    "aval": "El mercado es de Nest Exchange Limited, reconocida por la FSRA de ADGM (Abu Dabi); los certificados los emite otra sociedad, BTech Holdings Limited, con folletos en el registro de ADGM.",
+    "nota": "Mercado de Binance en Abu Dabi donde se compran y venden certificados tokenizados sobre acciones y fondos cotizados (bStocks). Son certificados de BTech Holdings, no las acciones. Sin confirmar desde España."
+   },
+   "fuentes": [
+    {
+     "id": "bstocks-docs",
+     "tipo": "documento_legal",
+     "titulo": "Binance · Folletos de los bStocks y entidades de Binance en ADGM",
+     "url": "https://www.binance.com/en-UZ/about-legal-disclosures/bstocks-digital-securities-documentation-prospectuses",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    },
+    {
+     "id": "adgm-btech",
+     "tipo": "regulador",
+     "titulo": "ADGM (Abu Dabi) · Registro de folletos aprobados: BTech Holdings Limited",
+     "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    },
+    {
+     "id": "binance-bydb-estado",
+     "tipo": "empresa",
+     "titulo": "Binance · Datos públicos de mercado: par BYDB/USDT",
+     "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=BYDBUSDT",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "bstocks-docs": [
+     "Approved\\ Prospectuses\\ for\\ bStocks\\ Digital\\ Securities\\.\\ Source:\\ ADGM",
+     "Nest\\ Exchange\\ Limited\\ is\\ recognised\\ as\\ a\\ Recognised\\ Investment\\ Exchange\\ \\(Derivatives\\),\\ with\\ a\\ stipulation\\ to\\ Operate\\ a\\ Multilateral\\ Trading\\ Facility",
+     "Nest\\ Clearing\\ and\\ Custody\\ Limited\\ is\\ recognised\\ as\\ a\\ Recognised\\ Clearing\\ House"
+    ],
+    "adgm-btech": [
+     "BTech\\ Holdings\\ Limited",
+     "Certificates\\ over\\ Shares"
+    ],
+    "binance-bydb-estado": [
+     "\"symbol\":\"BYDBUSDT\",\"status\":\"TRADING\""
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Binance publica la lista de folletos de sus bStocks y sus datos públicos de mercado dan pares en negociación, como BYDB/USDT el 16/12/2026. Es compraventa entre usuarios, no una suscripción ni una ronda de captación.",
+     "fuentes": [
+      "bstocks-docs",
+      "binance-bydb-estado"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "El registro de ADGM recoge los folletos de BTech Holdings Limited como «certificados sobre acciones». Según Binance, Nest Exchange Limited es mercado de inversión reconocido por la FSRA de ADGM, con permiso para operar un sistema multilateral de negociación. Que haya folleto no avala el producto.",
+     "fuentes": [
+      "adgm-btech",
+      "bstocks-docs"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Binance no publica en esas páginas desde qué países se pueden comprar los bStocks: no consta que se pueda desde España.",
+     "fuentes": [
+      "bstocks-docs"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Los folletos son de ADGM (Abu Dabi), no de la UE: no consta folleto ni KID europeos y la CNMV no supervisa estos certificados.",
+      "fuentes": [
+       "adgm-btech"
+      ]
+     },
+     {
+      "codigo": "no_son_acciones",
+      "detalle": "El bStock es un certificado de BTech Holdings Limited sobre una acción, no la acción: no te convierte en accionista y dependes también de ese emisor.",
+      "fuentes": [
+       "adgm-btech"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "dcp-dcjpy",
+   "nombre": "DCP · DCJPY",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "asia-pacifico",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.dcjpy.com/en/",
+    "aval": "DCP Co., Ltd., de Tokio, dice estar inscrita como agente de pagos electrónicos en la oficina financiera de Kanto (n.º 150); su mayor accionista es IIJ. No lo hemos comprobado en el registro.",
+    "nota": "Infraestructura japonesa de depósitos bancarios tokenizados: DCP lleva la plataforma y cada banco participante emite sus depósitos DCJPY. No es un banco emisor, ni una moneda estable, ni un mercado para particulares."
+   },
+   "fuentes": [
+    {
+     "id": "dcjpy-web",
+     "tipo": "empresa",
+     "titulo": "DCP · web de la plataforma de depósitos tokenizados",
+     "url": "https://www.dcjpy.com/en/",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    },
+    {
+     "id": "dcjpy-nota",
+     "tipo": "empresa",
+     "titulo": "DCP · Acuerdo con OpenAssets para usar DCJPY fuera de Japón (16/12/2026)",
+     "url": "https://www.dcjpy.com/en/pressrelease/pr-20261216.html",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "dcjpy-web": [
+     "DCP\\ A\\ Tokenized\\ Deposit\\ Platform"
+    ],
+    "dcjpy-nota": [
+     "DCJPY\\ lets\\ Japanese\\ banks\\ issue\\ deposits\\ as\\ tokens\\ that\\ companies\\ can\\ use\\ for\\ payments\\ and\\ settlement,\\ with\\ each\\ token\\ remaining\\ a\\ deposit\\ at\\ the\\ issuing\\ bank\\.",
+     "DCP\\ is\\ backed\\ by\\ more\\ than\\ 40\\ shareholders\\ from\\ Japan's\\ financial\\ and\\ corporate\\ sectors,\\ led\\ by\\ Internet\\ Initiative\\ Japan\\ Inc\\.\\ \\(IIJ\\)\\ as\\ its\\ largest\\ shareholder\\.",
+     "with\\ a\\ target\\ commercial\\ release\\ in\\ 2027",
+     "DCP\\ is\\ also\\ registered\\ as\\ an\\ electronic\\ payment\\ agent\\ with\\ the\\ Kanto\\ Local\\ Finance\\ Bureau\\ \\(No\\.\\ 150\\)\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "DCP opera la plataforma en la que bancos japoneses emiten depósitos como tokens (DCJPY) que las empresas usan para pagar y liquidar. El uso fuera de Japón con OpenAssets es un proyecto: apuntan a tenerlo a la venta en 2027.",
+     "fuentes": [
+      "dcjpy-web",
+      "dcjpy-nota"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "DCP dice estar inscrita como agente de pagos electrónicos en la oficina financiera de Kanto, con el n.º 150. No lo hemos comprobado en el registro japonés.",
+     "fuentes": [
+      "dcjpy-nota"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Es un servicio para bancos y empresas de Japón. No consta alta para particulares ni acceso desde España.",
+     "fuentes": [
+      "dcjpy-nota"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es infraestructura para bancos y empresas, no un producto de inversión. Cada DCJPY es un depósito en el banco que lo emite: el riesgo es el de ese banco.",
+      "fuentes": [
+       "dcjpy-nota"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "openassets",
+   "nombre": "OpenAssets",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "Más de una decena, según su web",
+    "web": "https://www.openassets.to/",
+    "aval": "Dice tener la certificación de seguridad ISO/IEC 27001:2022 y un examen SOC 2 Tipo 2. Son controles de seguridad del software, no una autorización financiera.",
+    "nota": "Software para que bancos, gestoras y mercados emitan y gestionen activos tokenizados en su propia nube. Se contrata con oferta privada en AWS Marketplace. No es una plataforma para invertir."
+   },
+   "fuentes": [
+    {
+     "id": "openassets-aws",
+     "tipo": "empresa",
+     "titulo": "OpenAssets · Su software de tokenización, en AWS Marketplace (15/09/2026)",
+     "url": "https://www.openassets.to/openassets-tokenization-infrastructure-now-available-in-aws-marketplace/",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    },
+    {
+     "id": "openassets-partior",
+     "tipo": "empresa",
+     "titulo": "OpenAssets y Partior · Prueba de entrega contra pago con depósitos tokenizados (30/07/2026)",
+     "url": "https://www.openassets.to/openassets-and-partior-complete-poc-demonstrating-atomic-dvp-with-tokenised-deposits-as-the-settlement-asset/",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "openassets-aws": [
+     "15\\ Sep\\ 2026",
+     "its\\ tokenization\\ infrastructure\\ is\\ now\\ available\\ in\\ AWS\\ Marketplace",
+     "The\\ private\\ offer\\ listing\\ allows\\ banks,\\ asset\\ managers,\\ exchanges,\\ and\\ large\\ institutions\\ to\\ apply",
+     "across\\ more\\ than\\ a\\ dozen\\ blockchains",
+     "OpenAssets\\ holds\\ ISO/IEC\\ 27001:2022\\ certification\\ and\\ has\\ completed\\ a\\ SOC\\ 2\\ Type\\ 2\\ examination"
+    ],
+    "openassets-partior": [
+     "30\\ Jul\\ 2026",
+     "the\\ successful\\ completion\\ of\\ their\\ joint\\ proof\\ of\\ concept\\ \\(POC\\)\\ demonstrating\\ atomic\\ delivery\\-versus\\-payment\\ \\(DvP\\)\\ between\\ digital\\ assets,\\ regulated\\ stablecoins,\\ and\\ commercial\\ tokenized\\ deposits"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su software de emisión y gestión de activos tokenizados se contrata desde el 15/09/2026 con oferta privada en AWS Marketplace. Con Partior completó en julio una prueba de entrega contra pago: es una prueba de concepto, no un servicio de liquidación abierto.",
+     "fuentes": [
+      "openassets-aws",
+      "openassets-partior"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Es un proveedor de software. Las páginas leídas no dan ninguna licencia financiera; la autorización depende de cada institución que lo use.",
+     "fuentes": [
+      "openassets-aws"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Solo para instituciones (bancos, gestoras, mercados y grandes empresas), que piden una versión a medida. No hay alta para particulares.",
+     "fuentes": [
+      "openassets-aws"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es software para instituciones, no un emisor ni una oferta de inversión: en OpenAssets no se compra ningún activo.",
+      "fuentes": [
+       "openassets-aws"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "retiradas": [],
+ "cierres": {},
+ "cambiosRadar": {},
+ "descartes": {
+  "holland-greentech": "La ficha de Invesdor dice que termina hoy, sin hora, y muestra más captado que su máximo: no se puede dar por abierta.",
+  "bstocks-byd-gigadevice-pop-mart": "Es compraventa entre usuarios en Binance, no una suscripción ni una ronda: va como noticia y en la plataforma, no como oferta.",
+  "liqi-tramos-en-captacion": "tokens.liqi.com.br volvió a responder 403 (comprobación anti-bots de Cloudflare) el 16/12/2026. No se elude: su ficha no se re-fecha y caduca hoy.",
+  "mtbill-relectura": "midas.app y docs.midas.app respondieron 403 el 16/12/2026. No se elude: la ficha de mTBILL no se re-fecha y caduca hoy.",
+  "jx-condiciones-hashkey-earn": "support.hashkey.com respondió 403 (comprobación de seguridad) el 16/12/2026: el mínimo, las comisiones y los plazos de JX del paquete no se han podido leer en su fuente y no entran."
+ },
+ "textosEn": {
+  "Binance no publica en esas páginas desde qué países se pueden comprar los bStocks: no consta que se pueda desde España.": "On those pages Binance does not publish from which countries bStocks can be bought: there is no evidence that they can be bought from Spain.",
+  "Binance publica la lista de folletos de sus bStocks y sus datos públicos de mercado dan pares en negociación, como BYDB/USDT el 16/12/2026. Es compraventa entre usuarios, no una suscripción ni una ronda de captación.": "Binance publishes the list of prospectuses for its bStocks and its public market data shows pairs trading, such as BYDB/USDT on 16/12/2026. It is trading between users, not a subscription or a funding round.",
+  "Cada ficha dice para quién es: TKUSD admite a particulares en Hong Kong por distribuidores autorizados; grBENJI es solo para inversores profesionales. No publica qué países admite: no consta que se pueda desde España.": "Each product page says who it is for: TKUSD accepts retail investors in Hong Kong through licensed distributors; grBENJI is for professional investors only. It does not publish which countries it accepts: there is no evidence that it can be used from Spain.",
+  "DCP Co., Ltd., de Tokio, dice estar inscrita como agente de pagos electrónicos en la oficina financiera de Kanto (n.º 150); su mayor accionista es IIJ. No lo hemos comprobado en el registro.": "DCP Co., Ltd., based in Tokyo, says it is registered as an electronic payment agent with the Kanto Local Finance Bureau (No. 150); its largest shareholder is IIJ. We have not checked this in the register.",
+  "DCP dice estar inscrita como agente de pagos electrónicos en la oficina financiera de Kanto, con el n.º 150. No lo hemos comprobado en el registro japonés.": "DCP says it is registered as an electronic payment agent with the Kanto Local Finance Bureau, No. 150. We have not checked this in the Japanese register.",
+  "DCP opera la plataforma en la que bancos japoneses emiten depósitos como tokens (DCJPY) que las empresas usan para pagar y liquidar. El uso fuera de Japón con OpenAssets es un proyecto: apuntan a tenerlo a la venta en 2027.": "DCP operates the platform on which Japanese banks issue deposits as tokens (DCJPY) that companies use for payments and settlement. Use outside Japan with OpenAssets is a project: they target a commercial release in 2027.",
+  "Dice tener la certificación de seguridad ISO/IEC 27001:2022 y un examen SOC 2 Tipo 2. Son controles de seguridad del software, no una autorización financiera.": "It says it holds ISO/IEC 27001:2022 security certification and a SOC 2 Type 2 examination. These are software security controls, not a financial authorisation.",
+  "El bStock es un certificado de BTech Holdings Limited sobre una acción, no la acción: no te convierte en accionista y dependes también de ese emisor.": "A bStock is a BTech Holdings Limited certificate over a share, not the share itself: it does not make you a shareholder and you also depend on that issuer.",
+  "El mercado es de Nest Exchange Limited, reconocida por la FSRA de ADGM (Abu Dabi); los certificados los emite otra sociedad, BTech Holdings Limited, con folletos en el registro de ADGM.": "The market is run by Nest Exchange Limited, recognised by ADGM’s FSRA (Abu Dhabi); the certificates are issued by a different company, BTech Holdings Limited, with prospectuses in the ADGM register.",
+  "El registro de ADGM recoge los folletos de BTech Holdings Limited como «certificados sobre acciones». Según Binance, Nest Exchange Limited es mercado de inversión reconocido por la FSRA de ADGM, con permiso para operar un sistema multilateral de negociación. Que haya folleto no avala el producto.": "The ADGM register lists BTech Holdings Limited’s prospectuses as “certificates over shares”. According to Binance, Nest Exchange Limited is a Recognised Investment Exchange under ADGM’s FSRA, permitted to operate a multilateral trading facility. Having a prospectus is not an endorsement of the product.",
+  "Es infraestructura para bancos y empresas, no un producto de inversión. Cada DCJPY es un depósito en el banco que lo emite: el riesgo es el de ese banco.": "It is infrastructure for banks and companies, not an investment product. Each DCJPY is a deposit at the bank that issues it: the risk is that bank’s.",
+  "Es software para instituciones, no un emisor ni una oferta de inversión: en OpenAssets no se compra ningún activo.": "It is software for institutions, not an issuer or an investment offer: no asset is bought on OpenAssets.",
+  "Es un proveedor de software. Las páginas leídas no dan ninguna licencia financiera; la autorización depende de cada institución que lo use.": "It is a software provider. The pages we read give no financial licence; authorisation depends on each institution that uses it.",
+  "Es un servicio para bancos y empresas de Japón. No consta alta para particulares ni acceso desde España.": "It is a service for banks and companies in Japan. There is no evidence of retail sign-up or access from Spain.",
+  "Infraestructura japonesa de depósitos bancarios tokenizados: DCP lleva la plataforma y cada banco participante emite sus depósitos DCJPY. No es un banco emisor, ni una moneda estable, ni un mercado para particulares.": "Japanese infrastructure for bank-issued tokenised deposits: DCP operates the platform and each member bank issues its own DCJPY deposits. It is not an issuing bank, a stablecoin or a market for retail investors.",
+  "La SFC de Hong Kong la incluye en su lista de plataformas de activos virtuales con licencia. Desde el 28/09/2026 los inversores admitidos pueden comprar y vender TBILL, el fondo de letras del Tesoro de EE. UU. de OpenEden, en el par TBILL/USD; va aparte de la suscripción y el reembolso a valor liquidativo, que siguen abiertos. No es USTNT, y nadie asegura que haya comprador. También lista TKUSD (Taikang) y grBENJI (Franklin Templeton).": "Hong Kong’s SFC includes it in its list of licensed virtual asset trading platforms. Since 28/09/2026 eligible investors can buy and sell TBILL, OpenEden’s US Treasury bill fund, on the TBILL/USD pair; this is separate from subscriptions and redemptions at net asset value, which remain open. It is not USTNT, and nobody guarantees there will be a buyer. It also lists TKUSD (Taikang) and grBENJI (Franklin Templeton).",
+  "Los folletos son de ADGM (Abu Dabi), no de la UE: no consta folleto ni KID europeos y la CNMV no supervisa estos certificados.": "The prospectuses are from ADGM (Abu Dhabi), not the EU: no European prospectus or KID is on record and the CNMV does not supervise these certificates.",
+  "Mercado de Binance en Abu Dabi donde se compran y venden certificados tokenizados sobre acciones y fondos cotizados (bStocks). Son certificados de BTech Holdings, no las acciones. Sin confirmar desde España.": "Binance’s Abu Dhabi venue for buying and selling tokenised certificates on shares and exchange-traded funds (bStocks). They are BTech Holdings certificates, not the shares themselves. Access from Spain is unconfirmed.",
+  "Software para que bancos, gestoras y mercados emitan y gestionen activos tokenizados en su propia nube. Se contrata con oferta privada en AWS Marketplace. No es una plataforma para invertir.": "Software for banks, asset managers and exchanges to issue and manage tokenised assets in their own cloud. It is contracted through a private offer on AWS Marketplace. It is not a platform for investing.",
+  "Solo para instituciones (bancos, gestoras, mercados y grandes empresas), que piden una versión a medida. No hay alta para particulares.": "Institutions only (banks, asset managers, exchanges and large firms), which apply for a customised version. There is no retail sign-up.",
+  "Su software de emisión y gestión de activos tokenizados se contrata desde el 15/09/2026 con oferta privada en AWS Marketplace. Con Partior completó en julio una prueba de entrega contra pago: es una prueba de concepto, no un servicio de liquidación abierto.": "Its software for issuing and managing tokenised assets has been available since 15/09/2026 through a private offer on AWS Marketplace. In July it completed a delivery-versus-payment test with Partior: a proof of concept, not an open settlement service.",
+  "Su web explica cómo suscribir desde la app el fondo monetario en dólares de Taikang con participaciones tokenizadas. El 02/11/2026 anunció el reembolso en el mismo día, solo para productos designados (como la clase tokenizada de USDGO Plus) y para inversores profesionales admitidos: no vale para todo su catálogo ni consta para el fondo de Taikang.": "Its website explains how to subscribe from the app to Taikang's dollar money market fund with tokenised units. On 02/11/2026 it announced same-day redemption, only for designated products (such as the tokenised class of USDGO Plus) and for eligible professional investors: it does not cover its full catalogue and is not on record for the Taikang fund."
+ },
+ "textosEnOfertas": {},
+ "vigilanciaPlataformas": [
+  {
+   "entidad": "Binance (avisos y página «learn/bstocks»)",
+   "motivo": "Los avisos pidieron CAPTCHA y la página «learn» redirige a la portada (16/12/2026). No se elude: lo publicado sale de su página de folletos, del registro de ADGM y de sus datos públicos de mercado. La admisión como garantía de margen no se ha podido leer y no se publica."
+  },
+  {
+   "entidad": "Triple-A",
+   "motivo": "Solo noticia: la licencia de VARA no acredita una plataforma de inversión en activos tokenizados."
+  }
+ ],
+ "noProcedePlataformas": [],
+ "sinCambioPlataformas": []
+}

@@ -1,0 +1,282 @@
+Parece que estás en España. Cambia al sitio web de Europa para ver los productos que están disponibles en tu región.
+
+Cambiar de sitio
+Skip to main content
+Buy crypto
+Visa, Mastercard, and others
+Check real-time conversion rates and crypto values
+Markets
+Trade
+Quick conversion, zero trading fees, no slippage
+Buy and sell crypto with ease
+Trade stocks, ETF and commodities using crypto
+Automate your trades with AI agents and community-built skills
+Custom multi-leg strategies and block trades
+USDG rewards
+Grow
+Don’t just HODL. Earn
+Institutional
+The world’s most powerful suite of crypto trading solutions
+Seamless and ultra-low latency API connectivity
+Access world-class market depth
+Candlesticks, aggregate trades, order book data and more
+Learn
+Build strong crypto fundamentals with simple guides and tutorials
+Follow step-by-step instructions to buy crypto
+Find answers to common questions on your crypto journey
+Track real-time crypto prices and market moves
+Stay on top of the latest crypto news and trends
+Read insights and stories from our team
+More
+Log in
+Sign up
+
+Not all products mentioned are available in all jurisdictions.
+
+Support center
+Announcements
+New listings
+Article
+OKX to list Unified Tokenized Stocks xKUAISHOU, xBILI and more for spot trading
+Published on Dec 16, 2026
+6 min read
+This information may not apply to all customers
+Log in
+ to check if the products, features, rules, and terms in this article apply to you.
+
+This is a general update. Please check the availability of the listed token or product for your region in the app.
+
+
+OKX is pleased to announce the listing of Unified Tokenized Stocks on our spot trading markets. 
+
+Unified Tokenized Stocks is a tokenized-stock trading asset offered by OKX, allowing users to hold and trade the price exposure of an underlying stock or ETF in units of shares, with each asset named by an uppercase "X" prefixed to the stock ticker (e.g., XAAPL, XTSLA). Where tokenized versions of the same stock are issued by multiple providers, OKX may consolidate them into a single on-exchange asset, traded on one order book under one set of corporate-action rules.
+
+The product is powered by xStocks - Payward's tokenized equity framework, and supports deposits and withdrawals of xStocks on the Solana and X Layer networks, and offers 24/7 trading with pairs quoted in USDT.
+
+Please note that Unified Tokenized Stocks does not represent ownership of the underlying company or confer shareholder rights such as voting. It is not a token issued by OKX, but is an arrangement to provide users with price exposure to the underlying stock, as well as the right to withdraw xStocks should a user elect to do so.
+
+
+Key features of Unified Tokenized Stocks
+
+Always open — 24/7 including weekends
+Unified Tokenized Stocks trades 24 hours a day, seven days a week. Outside US market hours, pricing is based on the last close plus a market estimate. This means you can react to earnings, major news, and weekend moves the moment they happen — without waiting for Monday.
+
+One account for everything
+Your tokenised stocks sit alongside your crypto spot, Equity Perps, and other positions in the same OKX account. No fund transfers, no separate login.
+
+Automate it with strategy bots
+Grid and DCA bots are supported on all tokenised stock pairs — the same tools you already use on crypto. Set a grid on XNVDA. DCA into XSPY weekly.
+
+No broker, no fiat
+Trade with the USDT already in your OKX account. No brokerage account, no USD conversion, no extra KYC.
+
+Dividends handled automatically
+When a company pays a dividend, the value is reinvested at the issuer level and passed to you as a small increase in your share balance, net of applicable withholding tax. Trading is not paused for dividends.
+
+
+Prices can be volatile and you may lose part or all of your investment. It has not been registered under the U.S. Securities Act of 1933 and may not be offered or sold to U.S. persons (as defined in Regulation S) or within the United States. In the instance of a withdrawal, the applicable product terms in the underlying tokenized stock provider's official documentation shall govern. Please take note of the following details:
+
+
+Listing timeline
+
+Deposits for all assets will open at 9:00 UTC on Dec 16, 2026.
+
+xKUAISHOU/USDT
+
+Pre-open: 6:00 – 7:00 UTC, Dec 17, 2026
+
+Spot trading opens: 7:00 UTC, Dec 17, 2026
+
+Withdrawals open: 9:00 UTC, Dec 17, 2026
+
+xBILI/USDT
+
+Pre-open: 6:30 – 7:30 UTC, Dec 17, 2026
+
+Spot trading opens: 7:30 UTC, Dec 17, 2026
+
+Withdrawals open: 9:30 UTC, Dec 17, 2026
+
+xCRML/USDT
+
+Pre-open: 7:00 – 8:00 UTC, Dec 17, 2026
+
+Spot trading opens: 8:00 UTC, Dec 17, 2026
+
+Withdrawals open: 10:00 UTC, Dec 17, 2026
+
+xMEITUAN/USDT
+
+Pre-open: 6:00 – 7:00 UTC, Dec 18, 2026
+
+Spot trading opens: 7:00 UTC, Dec 18, 2026
+
+Withdrawals open: 9:00 UTC, Dec 18, 2026
+
+xDIS/USDT
+
+Pre-open: 6:30 – 7:30 UTC, Dec 18, 2026
+
+Spot trading opens: 7:30 UTC, Dec 18, 2026
+
+Withdrawals open: 9:30 UTC, Dec 18, 2026
+
+xDJT/USDT
+
+Pre-open: 7:00 – 8:00 UTC, Dec 18, 2026
+
+Spot trading opens: 8:00 UTC, Dec 18, 2026
+
+Withdrawals open: 10:00 UTC, Dec 18, 2026
+
+xILMN/USDT
+
+Pre-open: 7:30 – 8:30 UTC, Dec 18, 2026
+
+Spot trading opens: 8:30 UTC, Dec 18, 2026
+
+Withdrawals open: 10:30 UTC, Dec 18, 2026
+
+
+Spot market opening risk control rules
+
+Price limit rules:
+During Pre-open session and continuous trading, index-based limit rules will be applied. Index-based limit calculation rules:
+
+Phase
+
+	
+
+Maximum bid price
+
+	
+
+Minimum ask price
+
+
+
+
+During Pre-Open session
+
+	
+
+Index × (1 + J)
+
+	
+
+Index × (1 – J)
+
+
+
+
+Within the 10 minutes of continuous trading
+
+	
+
+Index × (1 + X)
+
+	
+
+Index × (1 – X)
+
+
+
+
+After the first 10 minutes of continuous trading
+
+	
+
+Min[Max(Index, Index (1 + Y) + Avg premium in the last 2 mins), Index × (1 + Z)]
+
+	
+
+Max[Min(Index, Index × (1 – Y) + Avg premium in the last 2 mins), Index × (1 – Z)]
+
+
+OKX may adjust the parameters J, X, Y, Z or switch limit price calculation methods based on market conditions without prior notice.
+
+For real-time rules, please visit 
+/trade-market/info/spot
+.
+
+
+How to start trading Unified Tokenized Stocks
+
+Log in to OKX
+
+Search any stock ticker (NVDA, TSLA, AAPL, SPY, and more)
+
+Select the tokenised stock spot pair (e.g. XNVDA/USDT)
+
+Enter your USDT amount, choose market or limit order, and tap Buy.
+
+
+
+Risk warning: The foregoing overview and information, some of which may be provided by third parties and not OKX, are for informational purposes only. OKX does not guarantee the accuracy or completeness of any information contained herein and such information does not constitute any representation, warranty or any financial, investment or other form of advice by OKX. Such information may not be suitable for all persons; it should not be relied upon in connection with a particular investor's trading; and, is not intended to be, nor should be construed as, an offer, recommendation or solicitation. Such information is also not intended for persons who reside in jurisdictions where providing such information would violate the laws or regulations of such jurisdiction. Digital assets are highly speculative and subject to high volatility, may become illiquid at any time, and that investors may lose the entire value of their investment. Before trading any digital asset, you should do your own research and evaluate your risk appetite. OKX is not responsible for any losses which you may incur from trading digital assets. Please refer to OKX 
+Terms of Service
+ and 
+Risk & Compliance Disclosure
+ for more information.
+
+
+For any inquiries, please feel free to contact us via OKX 
+Support Center
+ or 
+connect with us
+ on any platform of your choice.
+
+
+OKX Team
+
+Dec 16, 2026
+
+©2026 OKX.COM. 99 South Almaden Blvd, Suite 600, San Jose, CA 95113
+NMLS #1767779
+English/USD
+More about OKX
+About us
+Careers
+Contact us
+Terms of Service
+Privacy Notice
+Disclosures
+Whistleblower notice
+Law enforcement
+OKX app
+Cookie preferences
+Products
+Buy crypto
+Convert
+Crypto calculator
+All cryptocurrencies
+TradingView
+Services
+API
+Historical market data
+CEX fee schedule
+Listing application
+Support
+Support center
+Channel verification
+Announcements
+Buy crypto
+Buy USDT
+Buy USDC
+Buy Bitcoin
+Buy Ethereum
+Buy Litecoin
+Crypto calculator
+BTC to USD
+ETH to USD
+USDT to USD
+Trade
+Bitcoin price
+Ethereum price
+Trade on the go with OKX
+Register
+Scan to download OKX app
+Community
+Chat with us
+By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.
+Accept All Cookies Reject All
+Cookies Settings

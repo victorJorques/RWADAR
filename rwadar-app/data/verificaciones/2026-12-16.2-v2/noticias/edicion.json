@@ -1,0 +1,128 @@
+{
+ "fecha": "2026-12-16",
+ "nota": "Segunda edición del 16/12/2026 (paquete V4 y barrido de la tarde): 24 noticias; 4 nuevas, todas fechadas hoy por su fuente, las primeras.",
+ "fuera": [
+  {
+   "id": "N01 · margen",
+   "motivo": "La admisión de los tres certificados como garantía de margen no se publica: los avisos de Binance pidieron CAPTCHA; no se elude."
+  },
+  {
+   "id": "N04 · Mirae",
+   "motivo": "Ya publicada esta mañana."
+  },
+  {
+   "id": "Fed",
+   "motivo": "El discurso del 16/12 trata de economía y política monetaria, no de tokenización (federalreserve.gov, leído a las 16:08 UTC)."
+  },
+  {
+   "id": "ESMA y CNMV",
+   "motivo": "Lo fechado el 16/12 no es del sector (acuerdo con IFSCA, DORA, supervisión por riesgo y advertencias de entidades)."
+  }
+ ],
+ "salen": [
+  "usdgo-wtgxx-wisdomtree-liquidez",
+  "cvm-brasil-amplia-plazo-tokenizacion-2027",
+  "circle-licencia-brasil-sao-paulo",
+  "jcb-pagos-stablecoins-matsuya-ginza"
+ ],
+ "entran": [
+  {
+   "id": "binance-bstocks-byd-gigadevice-pop-mart",
+   "imagen": "hong-kong-centro-financiero-manana",
+   "fuente": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+   "lecturas": [
+    {
+     "clave": "bstocks-adgm",
+     "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+     "horaUtc": "2026-12-16T13:38:30Z",
+     "http": 200,
+     "sha256": "e8b59869a9f64c5602d52b00b6bbe2084cbc1a6b4e213c622fe107a5359c5683"
+    },
+    {
+     "clave": "binance-bydb-estado",
+     "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=BYDBUSDT",
+     "horaUtc": "2026-12-16T13:48:44Z",
+     "http": 200,
+     "sha256": "fa2dbb433ce5773b9189bd76551651ccd1003eabe39d603ae054108fbed79ceb"
+    },
+    {
+     "clave": "binance-bydb-primera-vela",
+     "url": "https://data-api.binance.vision/api/v3/klines?symbol=BYDBUSDT&interval=1h&limit=1&startTime=1796083200000",
+     "horaUtc": "2026-12-16T13:48:46Z",
+     "http": 200,
+     "sha256": "a0d5e40a1ee825f494718ff6024f24b71416475a16ad981740fc80032b5aa54e"
+    },
+    {
+     "clave": "binance-gigadevb-primera-vela",
+     "url": "https://data-api.binance.vision/api/v3/klines?symbol=GIGADEVBUSDT&interval=1h&limit=1&startTime=1796083200000",
+     "horaUtc": "2026-12-16T13:48:49Z",
+     "http": 200,
+     "sha256": "f07fb7f17792236e2171b7089bdec6682bbc8af5629ca1015af8a9edc327c90a"
+    },
+    {
+     "clave": "binance-popmartb-primera-vela",
+     "url": "https://data-api.binance.vision/api/v3/klines?symbol=POPMARTBUSDT&interval=1h&limit=1&startTime=1796083200000",
+     "horaUtc": "2026-12-16T13:48:52Z",
+     "http": 200,
+     "sha256": "c60c53dbc12d21c6dd888890b73c854be528cc6ef2eac246b938176a06346dd0"
+    }
+   ]
+  },
+  {
+   "id": "coinbase-certificados-acciones-folletos-adgm",
+   "imagen": "golfo-torres-anochecer",
+   "fuente": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+   "lecturas": [
+    {
+     "clave": "adgm-coinbase",
+     "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+     "horaUtc": "2026-12-16T16:08:12Z",
+     "http": 200,
+     "sha256": "f4d5db24d4520750374109384e1dedc5fac101290d62f6ac709a740fd76caf24"
+    },
+    {
+     "clave": "adgm-folletos",
+     "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+     "horaUtc": "2026-12-16T13:38:29Z",
+     "http": 200,
+     "sha256": "e8b59869a9f64c5602d52b00b6bbe2084cbc1a6b4e213c622fe107a5359c5683"
+    }
+   ]
+  },
+  {
+   "id": "okx-siete-unified-tokenized-stocks-calendario",
+   "imagen": "sala-mercados-dia",
+   "fuente": "https://www.okx.com/en-us/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+   "lecturas": [
+    {
+     "clave": "okx-siete",
+     "url": "https://www.okx.com/en-us/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+     "horaUtc": "2026-12-16T13:38:48Z",
+     "http": 200,
+     "sha256": "a9b7209cfd3ebffedfe29a1f3dec9b4505bd5a301f9132cce8b381657eaccd2f"
+    }
+   ]
+  },
+  {
+   "id": "triple-a-anuncia-licencia-vara-dubai",
+   "imagen": "dubai-oficinas-dia",
+   "fuente": "https://www.triple-a.io/newsroom/triple-a-receives-full-vara-licence-for-broker-dealer-services-in-dubai",
+   "lecturas": [
+    {
+     "clave": "triplea-nota",
+     "url": "https://www.triple-a.io/newsroom/triple-a-receives-full-vara-licence-for-broker-dealer-services-in-dubai",
+     "horaUtc": "2026-12-16T13:38:35Z",
+     "http": 200,
+     "sha256": "9d9c02ef435435412c5ff9871fee4c28a19bc3fc30c7153140f6ed0fcb1f4787"
+    },
+    {
+     "clave": "triplea-vara",
+     "url": "https://www.vara.ae/en/licenses-and-register/public-register/triple-a-technologies-fzco/",
+     "horaUtc": "2026-12-16T13:38:41Z",
+     "http": 200,
+     "sha256": "ebba9fddab68fb9e5695904c8543f8e488cd321fda1d3c48f7b389a1de2f7827"
+    }
+   ]
+  }
+ ]
+}

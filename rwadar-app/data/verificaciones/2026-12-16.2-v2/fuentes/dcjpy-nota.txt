@@ -1,0 +1,44 @@
+Our Services
+Company
+News
+Contact
+JP
+EN
+TOP
+News
+PRESS RELEASE
+DCP and OpenAssets Partner to Take Japan's Tokenized Bank Deposits Cross-Border
+2026/12/16
+PRESS RELEASE
+DCP and OpenAssets Partner to Take Japan's Tokenized Bank Deposits Cross-Border
+OpenAssets will bring its “markets-in-a-box” offering together with DCP to connect DCJPY with payment, trade and investment flows globally, bringing new opportunities to DCP member banks.
+
+DCP Co., Ltd. ("DCP"), the provider of the tokenized deposit platform "DCP," Japan's leading tokenized bank deposit network, and OpenAssets, a leading digital asset infrastructure provider, today announced a strategic partnership to build cross-border payment, trade and investment flows using "DCJPY," tokenized bank deposits issued on DCP. As DCP's technology partner, OpenAssets will provide its markets-in-a-box offering to bring additional utility to tokenized deposits as more Japanese banks and companies join the network.
+
+OpenAssets provides institutions with the infrastructure and operating system to build, operate and scale modern financial markets. The company’s adaptable “markets-in-a-box” platform brings together tokenized asset issuance, settlement, compliance, asset management and distribution within a unified technology stack.
+
+OpenAssets’ network includes ICE, the largest exchange; AWS, the largest cloud provider; Tether, the largest stablecoin issuer; World Bank’s IFC, the largest development institution; Itaú, Latin America’s largest financial institution, along with KraneShares and many other leading institutions.
+
+DCJPY lets Japanese banks issue deposits as tokens that companies can use for payments and settlement, with each token remaining a deposit at the issuing bank. DCP is backed by more than 40 shareholders from Japan's financial and corporate sectors, led by Internet Initiative Japan Inc. (IIJ) as its largest shareholder.
+
+The partnership encapsulates cross-border and domestic use cases, including settlement between stablecoins and tokenized deposits, trade and invoice finance, and cross-border investment flows between Japan and partner markets, with a target commercial release in 2027. The companies also plan to explore further work in the domestic Japanese market.
+
+"DCP has built Japan's tokenized deposit network with the backing of the country's leading banks and companies," said [nombre recortado], Chairman and CEO of OpenAssets. "Our role is to provide the infrastructure behind its next stage and run it to the standard banks expect, while supporting DCP and its partners as they build new use cases, from cross-border payments to trade and investment flows. We are honored that DCP chose to build this next stage with us."
+
+"Our tokenized deposit platform, 'DCP,' enables banks and companies to move deposits with the speed and flexibility of digital money while maintaining the trust of the banking system," said [nombre recortado], Representative Director, President and Executive Officer, CEO and COO of DCP. “With OpenAssets as our technology partner, we will extend DCJPY to cross-border payments, trade and investment, and open new opportunities for the banks and companies on our network. We look forward to building the next stage of DCJPY together.”
+
+Through the partnership, DCJPY is positioned to connect Japanese banks and companies with new markets and partners abroad.
+
+About OpenAssets
+OpenAssets builds infrastructure for digital financial systems. Through shared standards and purpose-built technology for real-world asset tokenization and sovereign digital currency, the company works with institutions, governments, and technology companies to modernize capital markets infrastructure. OpenAssets is developing and contributing the open standards for tokenization in collaboration with the Linux Foundation Decentralized Trust. Learn more at openassets.to.
+
+About DCP
+DCP operates "DCP," Japan's tokenized bank-deposit platform. The company digitizes the roles of currencies and value, connecting ideas with business through platforms that bring together banks, financial institutions and people. DCP is also registered as an electronic payment agent with the Kanto Local Finance Bureau (No. 150). DCP is headquartered in Tokyo. For more information, visit https://www.dcjpy.com/en/.
+
+ 
+20261216_DCP-and-OpenAssets-Partner-to-Take-Japan's-Tokenized-Bank-Deposits-Cross-Border.pdfをダウンロード 
+Back to List
+Share
+Page Top
+Contact
+© 2026 DCP Co., Ltd.

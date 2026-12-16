@@ -1505,7 +1505,8 @@ function rotuloDato(tipo, dato, { idioma = 'es', ahora = Date.now(), incluidos =
   const dia = m ? fechaBreve(m.fecha, idioma, horaEspana(ahora).fecha) : '';
   const diaHora = m ? dia + (m.hora ? ', ' + m.hora : '') : '';
   if (tipo === 'total') {
-    if (hoy) return en ? 'Category total today' : 'Total de la categoría hoy';
+    // En vivo, siempre con su hora: en el mismo día puede haber una foto guardada y una lectura posterior con otra cifra (16/12/2026).
+    if (hoy) return (en ? 'Category total today' : 'Total de la categoría hoy') + (m.hora ? ', ' + m.hora : '');
     if (!m) return en ? 'Category total' : 'Total de la categoría';
     return en ? `Category total (snapshot from ${diaHora})` : `Total de la categoría (foto del ${diaHora})`;
   }

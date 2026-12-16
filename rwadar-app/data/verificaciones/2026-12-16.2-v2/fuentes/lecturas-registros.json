@@ -1,0 +1,106 @@
+{
+ "akt-vender": {
+  "url": "https://shares.aktionariat.com/trade",
+  "horaUtc": "2026-12-16T13:57:55Z",
+  "http": 200,
+  "archivo": "fuentes/akt-vender.txt",
+  "sha256": "0b9102ed3591c91286f1323b4a51620a95ded56d3b5fdecf0d4ecb075a137744",
+  "nota": "texto visible con Chromium, sin sesión, tras buscar «Sell» en el buscador de la página"
+ },
+ "backed-docs": {
+  "url": "https://assets.backed.fi/legal-documentation",
+  "horaUtc": "2026-12-16T13:51:07Z",
+  "http": 200,
+  "archivo": "fuentes/backed-docs.txt",
+  "sha256": "8e1401b30c1ce3eeadb8822f7704f7e096925d13531ffbda1835cd6ea9fbfd3f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-4474": {
+  "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=4474",
+  "horaUtc": "2026-12-16T13:50:45Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-4474.txt",
+  "sha256": "0c6955e42ff96c314eba0220795dcf25bf80a4c5669742c518bd79f8d1321569",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-5299": {
+  "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=5299",
+  "horaUtc": "2026-12-16T13:50:40Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-5299.txt",
+  "sha256": "f4db352168cd27ae90fa3d3102e1ec9bdfa2144c1d2908ef31926a8505021751",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-cripto": {
+  "url": "https://www.cnmv.es/Docportal/Proveedores-Servicios-Criptoactivos/Listado_ProveedoresCriptoactivos.pdf",
+  "horaUtc": "2026-12-16T13:55:29Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-cripto.txt",
+  "sha256": "3153992ff7e1d232c5c2e25ea9fe6fa3839eceb5a8a50b99205bf4a974a4d2b5",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "finma-aktionariat": {
+  "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/",
+  "horaUtc": "2026-12-16T13:57:18Z",
+  "http": 200,
+  "archivo": "fuentes/finma-aktionariat.txt",
+  "sha256": "a021373dde915e4a3c29be2b07a644244d7beabffb02834703704047f3bd25a6",
+  "nota": "texto visible con Chromium, sin sesión, tras buscar «Aktionariat» en el buscador de la página"
+ },
+ "finma-control": {
+  "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/",
+  "horaUtc": "2026-12-16T13:57:33Z",
+  "http": 200,
+  "archivo": "fuentes/finma-control.txt",
+  "sha256": "3001ce4b6d85eb04dffc70e95dba18b8f61e43cdb1299e61871b286f41063846",
+  "nota": "texto visible con Chromium, sin sesión, tras buscar «Sygnum» en el buscador de la página"
+ },
+ "grbenji-soporte": {
+  "url": "https://support.hashkey.com/hc/en-gb/articles/61275900958105-HashKey-Earn-Channel-Lists-Franklin-OnChain-U-S-Government-Liquidity-Fund-grBENJI",
+  "horaUtc": "2026-12-16T13:59:24Z",
+  "http": 403,
+  "archivo": "fuentes/grbenji-soporte.txt",
+  "sha256": "b331175928a91109245129df10e23c973902390f5c09b9139a2cbc026081d0d2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kr-cysec2": {
+  "url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/45914/",
+  "horaUtc": "2026-12-16T13:50:52Z",
+  "http": 500,
+  "archivo": "fuentes/kr-cysec2.txt",
+  "sha256": "3637399351c054cf3ea5f94adc21edc216c2a31b905e7d1c9d3ed5cd29e410c6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-kid-es": {
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/stock_and_etf_tokens_kid_es.pdf",
+  "horaUtc": "2026-12-16T13:55:30Z",
+  "http": 200,
+  "archivo": "fuentes/robin-kid-es.txt",
+  "sha256": "32e8bfccd198cf490eabc6744fc5099a104091de94e502b35ae3a8e64ce02786",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "tohkn-restricted": {
+  "url": "https://www.tohkn.com/legal/restricted",
+  "horaUtc": "2026-12-16T13:59:19Z",
+  "http": 404,
+  "archivo": "fuentes/tohkn-restricted.txt",
+  "sha256": "8dea9823d071304b8ad9da53b68729b050f04991c19b8b94278e79ff7178dbe5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "xstocks-docs": {
+  "url": "https://docs.xstocks.fi/",
+  "horaUtc": "2026-12-16T13:51:13Z",
+  "http": 200,
+  "archivo": "fuentes/xstocks-docs.txt",
+  "sha256": "9d3e70b08d6d863f1c6502d2e4c24d16657fabd79b6dc1e8d5844c31a0fdb0b6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "xstocks-legal": {
+  "url": "https://xstocks.fi/legal",
+  "horaUtc": "2026-12-16T13:50:58Z",
+  "http": 404,
+  "archivo": "fuentes/xstocks-legal.txt",
+  "sha256": "3967f891f9836a9f4f855b02a6067959e2df88afa25d68f209739c9a7595d3dd",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

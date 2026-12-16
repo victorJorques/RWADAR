@@ -1,0 +1,34 @@
+{
+ "bstocks-docs": [
+  "Approved\\ Prospectuses\\ for\\ bStocks\\ Digital\\ Securities\\.\\ Source:\\ ADGM",
+  "Nest\\ Exchange\\ Limited\\ is\\ recognised\\ as\\ a\\ Recognised\\ Investment\\ Exchange\\ \\(Derivatives\\),\\ with\\ a\\ stipulation\\ to\\ Operate\\ a\\ Multilateral\\ Trading\\ Facility",
+  "Nest\\ Clearing\\ and\\ Custody\\ Limited\\ is\\ recognised\\ as\\ a\\ Recognised\\ Clearing\\ House"
+ ],
+ "adgm-btech": [
+  "BTech\\ Holdings\\ Limited",
+  "Certificates\\ over\\ Shares"
+ ],
+ "binance-bydb-estado": [
+  "\"symbol\":\"BYDBUSDT\",\"status\":\"TRADING\""
+ ],
+ "dcjpy-web": [
+  "DCP\\ A\\ Tokenized\\ Deposit\\ Platform"
+ ],
+ "dcjpy-nota": [
+  "DCJPY\\ lets\\ Japanese\\ banks\\ issue\\ deposits\\ as\\ tokens\\ that\\ companies\\ can\\ use\\ for\\ payments\\ and\\ settlement,\\ with\\ each\\ token\\ remaining\\ a\\ deposit\\ at\\ the\\ issuing\\ bank\\.",
+  "DCP\\ is\\ backed\\ by\\ more\\ than\\ 40\\ shareholders\\ from\\ Japan's\\ financial\\ and\\ corporate\\ sectors,\\ led\\ by\\ Internet\\ Initiative\\ Japan\\ Inc\\.\\ \\(IIJ\\)\\ as\\ its\\ largest\\ shareholder\\.",
+  "with\\ a\\ target\\ commercial\\ release\\ in\\ 2027",
+  "DCP\\ is\\ also\\ registered\\ as\\ an\\ electronic\\ payment\\ agent\\ with\\ the\\ Kanto\\ Local\\ Finance\\ Bureau\\ \\(No\\.\\ 150\\)\\."
+ ],
+ "openassets-aws": [
+  "15\\ Sep\\ 2026",
+  "its\\ tokenization\\ infrastructure\\ is\\ now\\ available\\ in\\ AWS\\ Marketplace",
+  "The\\ private\\ offer\\ listing\\ allows\\ banks,\\ asset\\ managers,\\ exchanges,\\ and\\ large\\ institutions\\ to\\ apply",
+  "across\\ more\\ than\\ a\\ dozen\\ blockchains",
+  "OpenAssets\\ holds\\ ISO/IEC\\ 27001:2022\\ certification\\ and\\ has\\ completed\\ a\\ SOC\\ 2\\ Type\\ 2\\ examination"
+ ],
+ "openassets-partior": [
+  "30\\ Jul\\ 2026",
+  "the\\ successful\\ completion\\ of\\ their\\ joint\\ proof\\ of\\ concept\\ \\(POC\\)\\ demonstrating\\ atomic\\ delivery\\-versus\\-payment\\ \\(DvP\\)\\ between\\ digital\\ assets,\\ regulated\\ stablecoins,\\ and\\ commercial\\ tokenized\\ deposits"
+ ]
+}

@@ -999,6 +999,18 @@
     "Pides el reembolso"
    ],
    "concepto": "un fondo de bonos corporativos de alto rendimiento a corto plazo, representado por un distrito financiero genérico de Bermudas"
+  },
+  {
+   "slug": "tokinvest-franklin-onchain-usd-sgbenji",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "Singapur",
+   "pasos": [
+    "Entras desde Emiratos",
+    "El token sigue al fondo",
+    "Reembolsas en día hábil"
+   ],
+   "concepto": "un fondo monetario en dólares registrado en Singapur, representado por su centro financiero"
   }
  ]
 }

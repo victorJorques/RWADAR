@@ -1,0 +1,86 @@
+Skip to content
+Products
+Solutions
+Ecosystem
+Company
+Docs
+Launch app
+News
+Ecosystem
+Partners
+Insights
+Company
+NEWS   >   ECOSYSTEM   >   OPENEDEN’S BNY-MANAGED TBILL FUND OPENS FOR SPOT TRADING ON EX.IO IN HONG KONG
+OpenEden’s BNY-Managed TBILL Fund Opens for Spot Trading on EX.IO in Hong Kong
+SEPTEMBER 28, 2026
+
+For the first time, TBILL can be traded on a licensed exchange’s orderbook, allowing eligible investors to buy and sell TBILL against USD.
+
+Hong Kong and Bermuda, 28 September 2026 — OpenEden, a leading regulated tokenization platform, today announced that its Treasury Bills Institutional Liquidity Limited ($TBILL) Fund is now available for spot trading on the orderbook of EX.IO, a virtual asset trading platform licensed by the Hong Kong Securities and Futures Commission (SFC).
+
+The listing marks the first time $TBILL is available for trading on a licensed exchange’s orderbook and extends $TBILL’s availability on EX.IO from primary distribution to in-platform trading. Eligible investors can now trade $TBILL on EX.IO’s orderbook through the TBILL/USD pair.
+
+EX.IO’s Primary Distribution (PD) channel, live since March 2026, remains available for subscriptions and redemptions at the fund’s net asset value (NAV), subject to its minimum investment and settlement terms. The orderbook adds a continuous market alongside it, where eligible investors can enter and exit outside PD settlement times and at flexible order sizes. 
+
+$TBILL provides on-chain exposure to short-dated US Treasury bills. $TBILL’s underlying assets are managed by BNY Investments and are held in custody by The Bank of New York (BNY). The $TBILL Fund holds an ‘AA+f’ fund credit quality rating and an ‘S1+’ fund volatility rating from S&P Global Ratings. It also made history as the first tokenized US Treasury product to receive an investment-grade rating from Moody’s. 
+
+“Institutions consider how they will exit a position when deciding whether, and how much, to invest,” said [nombre recortado], Founder and CEO of OpenEden. “Having liquid markets is an essential component of making tokenized assets viable for larger allocations. Bringing $TBILL onto EX.IO’s orderbook is a step in that direction, giving eligible investors another way to manage their exposure as their liquidity requirements evolve.”  
+
+“Compliant overnight yield only becomes useful when capital can move,” said [nombre recortado], CEO, EX.IO. “Bringing OpenEden’s $TBILL onto our orderbook is the last mile of that idea — primary distribution plus more efficient trading, under SFC supervision. It is how EX.IO intends to explore RWA world: not as a catalogue of tokens, but as a market.” 
+
+This listing builds on the strategic partnership announced in February 2026 between OpenEden and EX.IO, which established EX.IO as OpenEden’s first VATP partner in Hong Kong. The partnership was formed to broaden the selection of high-quality, regulated tokenized financial assets for the Hong Kong market. 
+
+About OpenEden
+
+OpenEden operates a leading regulated tokenization platform, renowned for its unmatched focus on regulatory standards and advanced financial technology. Founded in 2022, OpenEden bridges traditional and decentralized finance by providing, through its regulated entities in Bermuda and the BVI, secure, transparent, and compliant on-chain access to tokenized assets. OpenEden is tokenizing global finance with a core focus on compliance and innovation. To learn more, visit www.openeden.com.
+
+Disclaimer
+
+The information in this publication and any distribution or dissemination of it in any form is provided for informational purposes only and does not constitute financial, investment, legal, tax or other advice, nor does it constitute a recommendation or endorsement by OpenEden. The information should not be relied upon as the basis for any investment decision and does not take into account the investment objectives, financial situation or particular needs of any specific investor.
+
+The content is not for publication or distribution, directly or indirectly, in or into the United States of America (including its territories and possessions, any state of the US and the District of Columbia), nor in such jurisdictions where such announcement would require registration and/or approval with any relevant governmental or regulatory authorities (“restricted jurisdictions”). Nothing herein constitutes an offer, solicitation or recommendation to acquire or dispose of any financial products or digital assets in the United States or in any restricted jurisdiction.
+
+The digital assets referred to herein have not been and will not be registered with any regulatory authority or framework, including under the US Securities Act of 1933, as amended and may not be offered or sold in the US or such other restricted jurisdictions, except pursuant to an applicable exemption from registration. No public offering of the digital assets is being made in the US or restricted jurisdictions.
+
+For full details on the applicable T&Cs, please refer to https://docs.openeden.com/
+
+Related Posts
+OpenEden Partners with Axcess to Improve Capital Efficiency in Institutional Credit
+OpenEden Selects RedStone to Power NAV Oracle for HYBOND on BNB Chain
+OpenEden Expands to BNB Chain, Bringing Regulated Tokenized Liquid Bond Products to Binance Ecosystem
+No results
+Posts
+OpenEden Builds on Bermuda’s Class F License to Scale Regulated Tokenized Assets
+OpenEden TBILL Vault: Now Open to Whitelisted Investors
+OpenEden On-Chain TBILL Vault Crosses $10 Million Total Value Locked
+The US Debt Ceiling Standoff Is Over. Now What?
+OpenEden Announces TBILL Vault Migration from Beta to Full Launch
+
+Be part of our journey to tokenize global finance. Subscribe to receive announcements and product updates from OpenEden.
+
+Subscribe
+ABOUT
+Company
+News
+We’re Hiring
+RESOURCES
+Documentation
+Media Kit
+PRODUCTS
+USDO
+TBILL
+HYBOND
+
+"OpenEden" is the umbrella name for a number of entities, including a BVI regulated professional fund and a Bermuda licensed digital asset business approved and registered as a segregated accounts company that operate as part of the OpenEden Group.
+
+The information contained in this Website is not intended to solicit you to purchase any financial product or services directly from OpenEden. Unless specifically stated in writing, the products and/or services described on this Website may not be made available to you depending on, amongst others, your jurisdiction of residence and you meeting certain eligibility requirements as determined in the respective sole discretion of the relevant OpenEden entity making available the desired product or service. You are required to review the respective terms and conditions of such products or services to determine if they are suitable or available to you.
+
+OpenEden does not and/or does not purport to provide any investment, tax, or legal advice. You should consult your legal or tax professional regarding your specific situation prior to signing up and/or accessing any product or service on this Website. OpenEden may provide educational information on digital assets in general, including those not issued by an OpenEden entity. Information may include but is not limited to, blog posts, articles, links to third-party content, news feeds, tutorials, and videos.
+
+The information on this Website or any third-party sites accessible from this Website has not been reviewed or endorsed by any regulatory authority and does not constitute investment advice, financial advice, trading advice, or any other sort of advice, and you should not treat any of the content as such.
+
+OpenEden implements geo-blocking/fencing measures to restrict access to the Website from persons residing in certain jurisdictions (the "Restricted Jurisdictions"). OpenEden and its affiliated/related entities (i) have no intention of providing any financial or payments related products or services in the Restricted Jurisdictions; (ii) are not authorised, licensed or permitted to provide such products or services in the Restricted Jurisdictions.
+
+OpenEden does not provide services or products in jurisdictions where the provision of such requires a license and accordingly makes no offer of any kind (including with respect to digital assets and/or securities) to persons from such jurisdictions. By continuing to view this website, you acknowledge that you are doing so on your own accord, without any solicitation from OpenEden.
+
+Copyright © OpenEden. All rights reserved.

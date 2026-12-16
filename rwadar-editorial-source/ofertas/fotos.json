@@ -559,6 +559,13 @@
    "encuadre": "60% 55%",
    "concepto": "calle de oficinas del distrito financiero de Hamilton (Bermudas), de día, imagen documental genérica; no es la sede del emisor ni del gestor",
    "prompt": "street of low-rise pastel colonial-style office buildings in the financial district of Hamilton, Bermuda, bright daylight, blue sky, documentary photo, no signs, no logos, no people"
+  },
+  "tokinvest-franklin-onchain-usd-sgbenji": {
+   "modelo": "realvisxl",
+   "semilla": 5111,
+   "encuadre": "60% 55%",
+   "concepto": "centro financiero de Singapur de día, imagen documental genérica; no es la sede de la gestora ni del distribuidor",
+   "prompt": "office towers of the financial centre of Singapore seen across the bay, natural daylight, light clouds, calm water, tropical trees, documentary photo, no signs, no logos, no people"
   }
  }
 }

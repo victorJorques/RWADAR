@@ -1,0 +1,147 @@
+{
+ "akt-disclaimer": {
+  "url": "https://www.aktionariat.com/disclaimer",
+  "horaUtc": "2026-12-16T13:41:26Z",
+  "http": 200,
+  "archivo": "fuentes/akt-disclaimer.txt",
+  "sha256": "562e2043f7176fa2692144745df7eb452666efb85d102b93432a63363ebb30a9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-home": {
+  "url": "https://shares.aktionariat.com/",
+  "horaUtc": "2026-12-16T13:41:06Z",
+  "http": 200,
+  "archivo": "fuentes/akt-home.txt",
+  "sha256": "3c38cd1c0f91e991371bc4025038a3cc9ab4418acd7b46b98f768783e9043511",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-invest": {
+  "url": "https://shares.aktionariat.com/invest",
+  "horaUtc": "2026-12-16T13:41:16Z",
+  "http": 200,
+  "archivo": "fuentes/akt-invest.txt",
+  "sha256": "5c26261c797d8534cacd0c4c2e43032fba21414c84271c35fc2a1d84ae7656a9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-terms": {
+  "url": "https://shares.aktionariat.com/investor-page-terms",
+  "horaUtc": "2026-12-16T13:41:20Z",
+  "http": 200,
+  "archivo": "fuentes/akt-terms.txt",
+  "sha256": "32a9bdd547ee38d548f5dfa86b2ca8ab5ddcf93cebdf6f308800ff797377a647",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-tos": {
+  "url": "https://www.aktionariat.com/terms-of-service",
+  "horaUtc": "2026-12-16T13:41:30Z",
+  "http": 200,
+  "archivo": "fuentes/akt-tos.txt",
+  "sha256": "df79dc8ab096e37fc95f223f6bbf82720de1a317e20b7bc141b1a359e0d26124",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-trade": {
+  "url": "https://shares.aktionariat.com/trade",
+  "horaUtc": "2026-12-16T13:41:11Z",
+  "http": 200,
+  "archivo": "fuentes/akt-trade.txt",
+  "sha256": "9fd4354d5d283107bad7521dde4b875009e5167855a7eda7186214dee9044c20",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hinc-nota": {
+  "url": "https://investors.securitize.io/news/news-details/2026/Securitize-and-Neuberger-Launch-New-Tokenized-Fixed-Income-Fund/default.aspx",
+  "horaUtc": "2026-12-16T13:40:35Z",
+  "http": 403,
+  "archivo": "fuentes/hinc-nota.txt",
+  "sha256": "638a2cd81554377fde84086fe3e40a69ef3d09046ad8d68bd55c8b6ebbfc71e8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hinc-web": {
+  "url": "https://securitize.io/hinc",
+  "horaUtc": "2026-12-16T13:40:41Z",
+  "http": 200,
+  "archivo": "fuentes/hinc-web.txt",
+  "sha256": "e0a6fad62a73a3ceb8163aa0ba23da6704ebaed71ab44bdab69c5754c49e9bb2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "prosegur-crypto": {
+  "url": "https://www.prosegurcrypto.com/digital-gold",
+  "horaUtc": "2026-12-16T13:40:30Z",
+  "http": 200,
+  "archivo": "fuentes/prosegur-crypto.txt",
+  "sha256": "f4c0f593da284ad3c6daaa2faab2dbfd03e1ddfb82ec81f3f2c01770cb6e1fcc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "prosegur-es": {
+  "url": "https://es.prosegurdigitalgold.com/",
+  "horaUtc": "2026-12-16T13:40:14Z",
+  "http": 200,
+  "archivo": "fuentes/prosegur-es.txt",
+  "sha256": "65cbca963d7ecf268d64b9de5c461648b8c6b7df0729981813e509ba06b3cc7b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "prosegur-nota": {
+  "url": "https://www.prosegurcash.com/media/articulo/prensa/prosegur-crypto-extiende-a-eu-reino-unido-plataforma-invertir-oro",
+  "horaUtc": "2026-12-16T13:40:05Z",
+  "http": 200,
+  "archivo": "fuentes/prosegur-nota.txt",
+  "sha256": "044021c8decf09c3fc694fdb12388d6e96f343535bbd42ae04305d9705b6b5e1",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "57a2af7ae187df8deb9430be1f87b8fdd16a269db9dbd2a0db6763005c19d348"
+ },
+ "prosegur-transp": {
+  "url": "https://prosegurdigitalgold.com/transparency",
+  "horaUtc": "2026-12-16T13:40:21Z",
+  "http": 200,
+  "archivo": "fuentes/prosegur-transp.txt",
+  "sha256": "6394878960af27594ab8ba11f63260e9f7ba8a246ee1c9c684dd9ad52250fcb9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-invest": {
+  "url": "https://robinhood.com/eu/es/invest",
+  "horaUtc": "2026-12-16T13:40:52Z",
+  "http": 200,
+  "archivo": "fuentes/robin-invest.txt",
+  "sha256": "d5169f0d8bbabb0bbef3b1024728547ad20d6e7e166ef26e9d83d700e8daedf9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-kid": {
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/stock_tokens_kid_eu.pdf",
+  "horaUtc": "2026-12-16T13:55:33Z",
+  "http": 200,
+  "archivo": "fuentes/robin-kid.txt",
+  "sha256": "a3b4c63d111eaf045cd3cb4b23bb1c71ab12926ffa9a29ca5e31b54a2c7e83ca",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "robin-servicios": {
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/description_of_services_financial_instruments_and_risks_eu.pdf",
+  "horaUtc": "2026-12-16T13:55:34Z",
+  "http": 200,
+  "archivo": "fuentes/robin-servicios.txt",
+  "sha256": "4b6f50ab7dede668345c98a4ae86a3fa8b73de3a6e29ce41a2c097589429e9c5",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "robin-tarifas": {
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/fee_schedule_EU.pdf",
+  "horaUtc": "2026-12-16T13:55:33Z",
+  "http": 200,
+  "archivo": "fuentes/robin-tarifas.txt",
+  "sha256": "c143f98cea254c959a8ac3647137c436aa8c3f77e6aa4293f456cfef51ea2550",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "robin-venta": {
+  "url": "https://robinhood.com/eu/es/support/articles/buy-and-sell-stock-tokens/",
+  "horaUtc": "2026-12-16T13:40:47Z",
+  "http": 200,
+  "archivo": "fuentes/robin-venta.txt",
+  "sha256": "24c6ce6767bd2e02489b45e505d3deb955430b28c4d5fce9b8f247c340dc6857",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "silverbits": {
+  "url": "https://schindlersx.io/silverbits",
+  "horaUtc": "2026-12-16T13:41:00Z",
+  "http": 200,
+  "archivo": "fuentes/silverbits.txt",
+  "sha256": "5267ddbe1fcef918da775873398f0cc1c36930c4b9f8bc9e6be220b3c271fc65",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

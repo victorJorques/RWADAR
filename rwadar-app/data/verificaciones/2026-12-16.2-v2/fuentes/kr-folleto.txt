@@ -1,0 +1,34 @@
+Recorte de RWAdar: principio del documento y pasajes que se citan; el SHA-256 del texto entero está en sha256Lectura.
+
+Base Prospectus
+According to Art. 6 Para. 3 Sub-Para. 2 of the Regulation (EU) 2017/1129 of the European Parliament
+and the Council of 14 June 2017, as amended ("Prospectus Regulation") in connection with Art. 15
+and Annexes 14 and 17 of the Commission Delegated Regulation (EU) 2019/980 of 14 March 2019, as
+amended ("Delegated Regulation")
+
+                                          for the issuance of tokenized securities
+
+                                                                  of
+
+                                                Backed Assets (JE) Limited
+                                   a private limited company incorporated
+
+[…]
+
+ss.
+
+                                                                                                              Risk rating: low
+
+         Risks related to the Business Activities and Industry of the Issuer
+
+         Issuer as Special Purpose Vehicle
+
+         The Issuer was established on 19 January 2024 and is a special purpose vehicle ("SPV").
+         The Issuer's sole business purpose is the issuance and redemption of financial instruments
+         for a surcharge and/or Management Fee. The Issuer is currently not profitable and depends
+         on capital and financing from its Parent and the Parent's investors. As an indirect subsidiary
+         of Payward Europe Limited, Ireland (“PEL”), which is a wholly owned subsidiary of Payward,
+         Inc. (US) (“Payward” and together with its Subsidiaries, the “Payward Group”), the Issuer
+         may benefit from additional business opportunities resulting from being part of a global cor-
+         porate structure. Nevertheless, as an SPV, there are significant liquidity and credit risks re-
+         lating to the Issuer for so l

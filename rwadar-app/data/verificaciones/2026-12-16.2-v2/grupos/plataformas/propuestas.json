@@ -1,0 +1,286 @@
+{
+ "fecha": "2026-12-16",
+ "altas": [
+  {
+   "slug": "binance-exchange-bstocks",
+   "nombre": "Binance Exchange · bStocks",
+   "publica": {
+    "categoria_slug": "acciones-y-capital-privado",
+    "region_slug": "oriente-medio",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.binance.com/en-UZ/about-legal-disclosures/bstocks-digital-securities-documentation-prospectuses",
+    "aval": "El mercado es de Nest Exchange Limited, reconocida por la FSRA de ADGM (Abu Dabi); los certificados los emite otra sociedad, BTech Holdings Limited, con folletos en el registro de ADGM.",
+    "nota": "Mercado de Binance en Abu Dabi donde se compran y venden certificados tokenizados sobre acciones y fondos cotizados (bStocks). Son certificados de BTech Holdings, no las acciones. Sin confirmar desde España."
+   },
+   "avalEn": "The market is run by Nest Exchange Limited, recognised by ADGM’s FSRA (Abu Dhabi); the certificates are issued by a different company, BTech Holdings Limited, with prospectuses in the ADGM register.",
+   "notaEn": "Binance’s Abu Dhabi venue for buying and selling tokenised certificates on shares and exchange-traded funds (bStocks). They are BTech Holdings certificates, not the shares themselves. Access from Spain is unconfirmed.",
+   "fuentes": [
+    {
+     "id": "bstocks-docs",
+     "tipo": "documento_legal",
+     "titulo": "Binance · Folletos de los bStocks y entidades de Binance en ADGM",
+     "url": "https://www.binance.com/en-UZ/about-legal-disclosures/bstocks-digital-securities-documentation-prospectuses",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    },
+    {
+     "id": "adgm-btech",
+     "tipo": "regulador",
+     "titulo": "ADGM (Abu Dabi) · Registro de folletos aprobados: BTech Holdings Limited",
+     "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    },
+    {
+     "id": "binance-bydb-estado",
+     "tipo": "empresa",
+     "titulo": "Binance · Datos públicos de mercado: par BYDB/USDT",
+     "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=BYDBUSDT",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    }
+   ],
+   "comprobaciones": {
+    "bstocks-docs": [
+     "Approved\\ Prospectuses\\ for\\ bStocks\\ Digital\\ Securities\\.\\ Source:\\ ADGM",
+     "Nest\\ Exchange\\ Limited\\ is\\ recognised\\ as\\ a\\ Recognised\\ Investment\\ Exchange\\ \\(Derivatives\\),\\ with\\ a\\ stipulation\\ to\\ Operate\\ a\\ Multilateral\\ Trading\\ Facility",
+     "Nest\\ Clearing\\ and\\ Custody\\ Limited\\ is\\ recognised\\ as\\ a\\ Recognised\\ Clearing\\ House"
+    ],
+    "adgm-btech": [
+     "BTech\\ Holdings\\ Limited",
+     "Certificates\\ over\\ Shares"
+    ],
+    "binance-bydb-estado": [
+     "\"symbol\":\"BYDBUSDT\",\"status\":\"TRADING\""
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Binance publica la lista de folletos de sus bStocks y sus datos públicos de mercado dan pares en negociación, como BYDB/USDT el 16/12/2026. Es compraventa entre usuarios, no una suscripción ni una ronda de captación.",
+     "fuentes": [
+      "bstocks-docs",
+      "binance-bydb-estado"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "El registro de ADGM recoge los folletos de BTech Holdings Limited como «certificados sobre acciones». Según Binance, Nest Exchange Limited es mercado de inversión reconocido por la FSRA de ADGM, con permiso para operar un sistema multilateral de negociación. Que haya folleto no avala el producto.",
+     "fuentes": [
+      "adgm-btech",
+      "bstocks-docs"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Binance no publica en esas páginas desde qué países se pueden comprar los bStocks: no consta que se pueda desde España.",
+     "fuentes": [
+      "bstocks-docs"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Los folletos son de ADGM (Abu Dabi), no de la UE: no consta folleto ni KID europeos y la CNMV no supervisa estos certificados.",
+      "fuentes": [
+       "adgm-btech"
+      ]
+     },
+     {
+      "codigo": "no_son_acciones",
+      "detalle": "El bStock es un certificado de BTech Holdings Limited sobre una acción, no la acción: no te convierte en accionista y dependes también de ese emisor.",
+      "fuentes": [
+       "adgm-btech"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Binance publica la lista de folletos de sus bStocks y sus datos públicos de mercado dan pares en negociación, como BYDB/USDT el 16/12/2026. Es compraventa entre usuarios, no una suscripción ni una ronda de captación.": "Binance publishes the list of prospectuses for its bStocks and its public market data shows pairs trading, such as BYDB/USDT on 16/12/2026. It is trading between users, not a subscription or a funding round.",
+    "El registro de ADGM recoge los folletos de BTech Holdings Limited como «certificados sobre acciones». Según Binance, Nest Exchange Limited es mercado de inversión reconocido por la FSRA de ADGM, con permiso para operar un sistema multilateral de negociación. Que haya folleto no avala el producto.": "The ADGM register lists BTech Holdings Limited’s prospectuses as “certificates over shares”. According to Binance, Nest Exchange Limited is a Recognised Investment Exchange under ADGM’s FSRA, permitted to operate a multilateral trading facility. Having a prospectus is not an endorsement of the product.",
+    "Binance no publica en esas páginas desde qué países se pueden comprar los bStocks: no consta que se pueda desde España.": "On those pages Binance does not publish from which countries bStocks can be bought: there is no evidence that they can be bought from Spain.",
+    "Los folletos son de ADGM (Abu Dabi), no de la UE: no consta folleto ni KID europeos y la CNMV no supervisa estos certificados.": "The prospectuses are from ADGM (Abu Dhabi), not the EU: no European prospectus or KID is on record and the CNMV does not supervise these certificates.",
+    "El bStock es un certificado de BTech Holdings Limited sobre una acción, no la acción: no te convierte en accionista y dependes también de ese emisor.": "A bStock is a BTech Holdings Limited certificate over a share, not the share itself: it does not make you a shareholder and you also depend on that issuer."
+   }
+  },
+  {
+   "slug": "dcp-dcjpy",
+   "nombre": "DCP · DCJPY",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "asia-pacifico",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.dcjpy.com/en/",
+    "aval": "DCP Co., Ltd., de Tokio, dice estar inscrita como agente de pagos electrónicos en la oficina financiera de Kanto (n.º 150); su mayor accionista es IIJ. No lo hemos comprobado en el registro.",
+    "nota": "Infraestructura japonesa de depósitos bancarios tokenizados: DCP lleva la plataforma y cada banco participante emite sus depósitos DCJPY. No es un banco emisor, ni una moneda estable, ni un mercado para particulares."
+   },
+   "avalEn": "DCP Co., Ltd., based in Tokyo, says it is registered as an electronic payment agent with the Kanto Local Finance Bureau (No. 150); its largest shareholder is IIJ. We have not checked this in the register.",
+   "notaEn": "Japanese infrastructure for bank-issued tokenised deposits: DCP operates the platform and each member bank issues its own DCJPY deposits. It is not an issuing bank, a stablecoin or a market for retail investors.",
+   "fuentes": [
+    {
+     "id": "dcjpy-web",
+     "tipo": "empresa",
+     "titulo": "DCP · web de la plataforma de depósitos tokenizados",
+     "url": "https://www.dcjpy.com/en/",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    },
+    {
+     "id": "dcjpy-nota",
+     "tipo": "empresa",
+     "titulo": "DCP · Acuerdo con OpenAssets para usar DCJPY fuera de Japón (16/12/2026)",
+     "url": "https://www.dcjpy.com/en/pressrelease/pr-20261216.html",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    }
+   ],
+   "comprobaciones": {
+    "dcjpy-web": [
+     "DCP\\ A\\ Tokenized\\ Deposit\\ Platform"
+    ],
+    "dcjpy-nota": [
+     "DCJPY\\ lets\\ Japanese\\ banks\\ issue\\ deposits\\ as\\ tokens\\ that\\ companies\\ can\\ use\\ for\\ payments\\ and\\ settlement,\\ with\\ each\\ token\\ remaining\\ a\\ deposit\\ at\\ the\\ issuing\\ bank\\.",
+     "DCP\\ is\\ backed\\ by\\ more\\ than\\ 40\\ shareholders\\ from\\ Japan's\\ financial\\ and\\ corporate\\ sectors,\\ led\\ by\\ Internet\\ Initiative\\ Japan\\ Inc\\.\\ \\(IIJ\\)\\ as\\ its\\ largest\\ shareholder\\.",
+     "with\\ a\\ target\\ commercial\\ release\\ in\\ 2027",
+     "DCP\\ is\\ also\\ registered\\ as\\ an\\ electronic\\ payment\\ agent\\ with\\ the\\ Kanto\\ Local\\ Finance\\ Bureau\\ \\(No\\.\\ 150\\)\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "DCP opera la plataforma en la que bancos japoneses emiten depósitos como tokens (DCJPY) que las empresas usan para pagar y liquidar. El uso fuera de Japón con OpenAssets es un proyecto: apuntan a tenerlo a la venta en 2027.",
+     "fuentes": [
+      "dcjpy-web",
+      "dcjpy-nota"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "DCP dice estar inscrita como agente de pagos electrónicos en la oficina financiera de Kanto, con el n.º 150. No lo hemos comprobado en el registro japonés.",
+     "fuentes": [
+      "dcjpy-nota"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Es un servicio para bancos y empresas de Japón. No consta alta para particulares ni acceso desde España.",
+     "fuentes": [
+      "dcjpy-nota"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es infraestructura para bancos y empresas, no un producto de inversión. Cada DCJPY es un depósito en el banco que lo emite: el riesgo es el de ese banco.",
+      "fuentes": [
+       "dcjpy-nota"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "DCP opera la plataforma en la que bancos japoneses emiten depósitos como tokens (DCJPY) que las empresas usan para pagar y liquidar. El uso fuera de Japón con OpenAssets es un proyecto: apuntan a tenerlo a la venta en 2027.": "DCP operates the platform on which Japanese banks issue deposits as tokens (DCJPY) that companies use for payments and settlement. Use outside Japan with OpenAssets is a project: they target a commercial release in 2027.",
+    "DCP dice estar inscrita como agente de pagos electrónicos en la oficina financiera de Kanto, con el n.º 150. No lo hemos comprobado en el registro japonés.": "DCP says it is registered as an electronic payment agent with the Kanto Local Finance Bureau, No. 150. We have not checked this in the Japanese register.",
+    "Es un servicio para bancos y empresas de Japón. No consta alta para particulares ni acceso desde España.": "It is a service for banks and companies in Japan. There is no evidence of retail sign-up or access from Spain.",
+    "Es infraestructura para bancos y empresas, no un producto de inversión. Cada DCJPY es un depósito en el banco que lo emite: el riesgo es el de ese banco.": "It is infrastructure for banks and companies, not an investment product. Each DCJPY is a deposit at the bank that issues it: the risk is that bank’s."
+   }
+  },
+  {
+   "slug": "openassets",
+   "nombre": "OpenAssets",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "Más de una decena, según su web",
+    "web": "https://www.openassets.to/",
+    "aval": "Dice tener la certificación de seguridad ISO/IEC 27001:2022 y un examen SOC 2 Tipo 2. Son controles de seguridad del software, no una autorización financiera.",
+    "nota": "Software para que bancos, gestoras y mercados emitan y gestionen activos tokenizados en su propia nube. Se contrata con oferta privada en AWS Marketplace. No es una plataforma para invertir."
+   },
+   "avalEn": "It says it holds ISO/IEC 27001:2022 security certification and a SOC 2 Type 2 examination. These are software security controls, not a financial authorisation.",
+   "notaEn": "Software for banks, asset managers and exchanges to issue and manage tokenised assets in their own cloud. It is contracted through a private offer on AWS Marketplace. It is not a platform for investing.",
+   "fuentes": [
+    {
+     "id": "openassets-aws",
+     "tipo": "empresa",
+     "titulo": "OpenAssets · Su software de tokenización, en AWS Marketplace (15/09/2026)",
+     "url": "https://www.openassets.to/openassets-tokenization-infrastructure-now-available-in-aws-marketplace/",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    },
+    {
+     "id": "openassets-partior",
+     "tipo": "empresa",
+     "titulo": "OpenAssets y Partior · Prueba de entrega contra pago con depósitos tokenizados (30/07/2026)",
+     "url": "https://www.openassets.to/openassets-and-partior-complete-poc-demonstrating-atomic-dvp-with-tokenised-deposits-as-the-settlement-asset/",
+     "primaria": true,
+     "consultadaEl": "2026-12-16"
+    }
+   ],
+   "comprobaciones": {
+    "openassets-aws": [
+     "15\\ Sep\\ 2026",
+     "its\\ tokenization\\ infrastructure\\ is\\ now\\ available\\ in\\ AWS\\ Marketplace",
+     "The\\ private\\ offer\\ listing\\ allows\\ banks,\\ asset\\ managers,\\ exchanges,\\ and\\ large\\ institutions\\ to\\ apply",
+     "across\\ more\\ than\\ a\\ dozen\\ blockchains",
+     "OpenAssets\\ holds\\ ISO/IEC\\ 27001:2022\\ certification\\ and\\ has\\ completed\\ a\\ SOC\\ 2\\ Type\\ 2\\ examination"
+    ],
+    "openassets-partior": [
+     "30\\ Jul\\ 2026",
+     "the\\ successful\\ completion\\ of\\ their\\ joint\\ proof\\ of\\ concept\\ \\(POC\\)\\ demonstrating\\ atomic\\ delivery\\-versus\\-payment\\ \\(DvP\\)\\ between\\ digital\\ assets,\\ regulated\\ stablecoins,\\ and\\ commercial\\ tokenized\\ deposits"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su software de emisión y gestión de activos tokenizados se contrata desde el 15/09/2026 con oferta privada en AWS Marketplace. Con Partior completó en julio una prueba de entrega contra pago: es una prueba de concepto, no un servicio de liquidación abierto.",
+     "fuentes": [
+      "openassets-aws",
+      "openassets-partior"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Es un proveedor de software. Las páginas leídas no dan ninguna licencia financiera; la autorización depende de cada institución que lo use.",
+     "fuentes": [
+      "openassets-aws"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Solo para instituciones (bancos, gestoras, mercados y grandes empresas), que piden una versión a medida. No hay alta para particulares.",
+     "fuentes": [
+      "openassets-aws"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es software para instituciones, no un emisor ni una oferta de inversión: en OpenAssets no se compra ningún activo.",
+      "fuentes": [
+       "openassets-aws"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su software de emisión y gestión de activos tokenizados se contrata desde el 15/09/2026 con oferta privada en AWS Marketplace. Con Partior completó en julio una prueba de entrega contra pago: es una prueba de concepto, no un servicio de liquidación abierto.": "Its software for issuing and managing tokenised assets has been available since 15/09/2026 through a private offer on AWS Marketplace. In July it completed a delivery-versus-payment test with Partior: a proof of concept, not an open settlement service.",
+    "Es un proveedor de software. Las páginas leídas no dan ninguna licencia financiera; la autorización depende de cada institución que lo use.": "It is a software provider. The pages we read give no financial licence; authorisation depends on each institution that uses it.",
+    "Solo para instituciones (bancos, gestoras, mercados y grandes empresas), que piden una versión a medida. No hay alta para particulares.": "Institutions only (banks, asset managers, exchanges and large firms), which apply for a customised version. There is no retail sign-up.",
+    "Es software para instituciones, no un emisor ni una oferta de inversión: en OpenAssets no se compra ningún activo.": "It is software for institutions, not an issuer or an investment offer: no asset is bought on OpenAssets."
+   }
+  }
+ ],
+ "cambiosTextos": [],
+ "vigilancia": [],
+ "noProcede": [],
+ "sinCambio": []
+}

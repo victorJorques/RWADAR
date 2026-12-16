@@ -1,0 +1,18 @@
+{
+ "fed-discursos": {
+  "url": "https://www.federalreserve.gov/newsevents/speeches.htm",
+  "horaUtc": "2026-12-16T16:08:19Z",
+  "http": 200,
+  "archivo": "fuentes/fed-discursos.txt",
+  "sha256": "b1875375ef5a0c6da45f70e8b23e415f2e46d3bb5960828ebb4d3d937e6f3e83",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fed-prensa": {
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
+  "horaUtc": "2026-12-16T16:08:23Z",
+  "http": 200,
+  "archivo": "fuentes/fed-prensa.txt",
+  "sha256": "8d305a20403db0318a112ea20aa3a1c36b46586d5004f6414bcb7f9f129074aa",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

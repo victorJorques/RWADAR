@@ -1,0 +1,96 @@
+{
+  "fecha": "2026-12-16",
+  "fuentesNuevas": 7,
+  "correctas": 7,
+  "contraste": [
+    {
+      "id": "bstocks-docs",
+      "url": "https://www.binance.com/en-UZ/about-legal-disclosures/bstocks-digital-securities-documentation-prospectuses",
+      "horaUtc": "2026-12-16T13:38:24Z",
+      "copia": "fuentes/bstocks-docs.txt",
+      "sha256": "f38aa59786bfef54e1e30f25cc04f4658575d63d1ff6ba79c3b24919eda023df",
+      "comprobaciones": [
+        "Approved\\ Prospectuses\\ for\\ bStocks\\ Digital\\ Securities\\.\\ Source:\\ ADGM",
+        "Nest\\ Exchange\\ Limited\\ is\\ recognised\\ as\\ a\\ Recognised\\ Investment\\ Exchange\\ \\(Derivatives\\),\\ with\\ a\\ stipulation\\ to\\ Operate\\ a\\ Multilateral\\ Trading\\ Facility",
+        "Nest\\ Clearing\\ and\\ Custody\\ Limited\\ is\\ recognised\\ as\\ a\\ Recognised\\ Clearing\\ House"
+      ],
+      "ok": true
+    },
+    {
+      "id": "adgm-btech",
+      "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+      "horaUtc": "2026-12-16T13:38:30Z",
+      "copia": "fuentes/bstocks-adgm.txt",
+      "sha256": "e8b59869a9f64c5602d52b00b6bbe2084cbc1a6b4e213c622fe107a5359c5683",
+      "comprobaciones": [
+        "BTech\\ Holdings\\ Limited",
+        "Certificates\\ over\\ Shares"
+      ],
+      "ok": true
+    },
+    {
+      "id": "binance-bydb-estado",
+      "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=BYDBUSDT",
+      "horaUtc": "2026-12-16T13:48:44Z",
+      "copia": "fuentes/binance-bydb-estado.txt",
+      "sha256": "fa2dbb433ce5773b9189bd76551651ccd1003eabe39d603ae054108fbed79ceb",
+      "comprobaciones": [
+        "\"symbol\":\"BYDBUSDT\",\"status\":\"TRADING\""
+      ],
+      "ok": true
+    },
+    {
+      "id": "dcjpy-web",
+      "url": "https://www.dcjpy.com/en/",
+      "horaUtc": "2026-12-16T13:38:37Z",
+      "copia": "fuentes/dcjpy-web.txt",
+      "sha256": "bd2fa8e0b20984b4219652745f7ad3b4ec06abf433a94f82bac094430beb06fb",
+      "comprobaciones": [
+        "DCP\\ A\\ Tokenized\\ Deposit\\ Platform"
+      ],
+      "ok": true
+    },
+    {
+      "id": "dcjpy-nota",
+      "url": "https://www.dcjpy.com/en/pressrelease/pr-20261216.html",
+      "horaUtc": "2026-12-16T13:38:42Z",
+      "copia": "fuentes/dcjpy-nota.txt",
+      "sha256": "2ab2ce2c611a304676e8c46feaa3c91b0519567883f8139cd6392df6a860afe0",
+      "comprobaciones": [
+        "DCJPY\\ lets\\ Japanese\\ banks\\ issue\\ deposits\\ as\\ tokens\\ that\\ companies\\ can\\ use\\ for\\ payments\\ and\\ settlement,\\ with\\ each\\ token\\ remaining\\ a\\ deposit\\ at\\ the\\ issuing\\ bank\\.",
+        "DCP\\ is\\ backed\\ by\\ more\\ than\\ 40\\ shareholders\\ from\\ Japan's\\ financial\\ and\\ corporate\\ sectors,\\ led\\ by\\ Internet\\ Initiative\\ Japan\\ Inc\\.\\ \\(IIJ\\)\\ as\\ its\\ largest\\ shareholder\\.",
+        "with\\ a\\ target\\ commercial\\ release\\ in\\ 2027",
+        "DCP\\ is\\ also\\ registered\\ as\\ an\\ electronic\\ payment\\ agent\\ with\\ the\\ Kanto\\ Local\\ Finance\\ Bureau\\ \\(No\\.\\ 150\\)\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "openassets-aws",
+      "url": "https://www.openassets.to/openassets-tokenization-infrastructure-now-available-in-aws-marketplace/",
+      "horaUtc": "2026-12-16T13:38:50Z",
+      "copia": "fuentes/openassets-aws.txt",
+      "sha256": "466ec5b7a2e8e1c14b259a0476c6306dd475f6afb92574a0d1c95961667bef1b",
+      "comprobaciones": [
+        "15\\ Sep\\ 2026",
+        "its\\ tokenization\\ infrastructure\\ is\\ now\\ available\\ in\\ AWS\\ Marketplace",
+        "The\\ private\\ offer\\ listing\\ allows\\ banks,\\ asset\\ managers,\\ exchanges,\\ and\\ large\\ institutions\\ to\\ apply",
+        "across\\ more\\ than\\ a\\ dozen\\ blockchains",
+        "OpenAssets\\ holds\\ ISO/IEC\\ 27001:2022\\ certification\\ and\\ has\\ completed\\ a\\ SOC\\ 2\\ Type\\ 2\\ examination"
+      ],
+      "ok": true
+    },
+    {
+      "id": "openassets-partior",
+      "url": "https://www.openassets.to/openassets-and-partior-complete-poc-demonstrating-atomic-dvp-with-tokenised-deposits-as-the-settlement-asset/",
+      "horaUtc": "2026-12-16T13:38:55Z",
+      "copia": "fuentes/openassets-partior.txt",
+      "sha256": "62310ed68c3a85a03236747354c39ac0d9e77972479c2a4498d800521d42f875",
+      "comprobaciones": [
+        "30\\ Jul\\ 2026",
+        "the\\ successful\\ completion\\ of\\ their\\ joint\\ proof\\ of\\ concept\\ \\(POC\\)\\ demonstrating\\ atomic\\ delivery\\-versus\\-payment\\ \\(DvP\\)\\ between\\ digital\\ assets,\\ regulated\\ stablecoins,\\ and\\ commercial\\ tokenized\\ deposits"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 360 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-16.json (reutiliza el contraste de la entrega 2026-12-16, de esta mañana, y suma las 4 fuentes nuevas)."
+}
