@@ -6,6 +6,21 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 16 de diciembre de 2026 (130) · Claude · Tapado el hueco de `curl` y `wget` en el control «sin agente falso»
+
+- **Orden de Víctor:** «Sí, tápalo». Es el hueco que la entrada 129 dejó como «visto y sin tocar».
+- **Qué pasaba:** el control dejaba de mirar un `curl` o un `wget` al llegar a un salto de línea o a un `&`, aunque la orden
+  siguiera. No veía un `-A` detrás de una dirección entre comillas con `&`, ni en la línea siguiente tras `\`.
+- **Arreglo:** además de buscar en el texto entero, como antes, mira cada `curl` y `wget` hasta donde acaba de verdad: salta lo
+  que va entre comillas o paréntesis y une las líneas partidas. Vale en Bash y en PowerShell. Las reglas no cambian.
+- **Pruebas:** escritas antes; la nueva fallaba y ahora pasan las 10. Comparado con el control anterior en 38.176 textos del
+  repositorio: no deja de parar nada y solo para de más su propio archivo de pruebas, que lleva esos ejemplos.
+- **De la entrada 129:** el PR #462 está unido con la CI en verde y `C:\Users\vcicr\RWADAR`, al día (revisión `d89943de`). Sigue
+  pendiente ver en una sesión nueva que PowerShell se bloquea solo.
+- No se ha publicado la web, ni tocado Supabase, ni lanzado EAS.
+
+---
+
 ## 16 de diciembre de 2026 (129) · Claude · El control «sin agente falso» mira también PowerShell
 
 - **Qué faltaba:** en Windows, Claude Code ejecuta órdenes con Bash y con PowerShell, y el control solo miraba Bash.

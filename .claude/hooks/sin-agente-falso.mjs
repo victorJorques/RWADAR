@@ -48,15 +48,16 @@ function normalizarPowerShell(orden) {
 }
 
 // Lo que sigue a una petición hasta que acaba esa orden, sin el contenido de comillas, paréntesis, llaves ni corchetes:
-// así no la corta un «&» de la dirección ni cuenta el -User de otra orden.
-function argumentosDe(texto) {
+// así no la corta un «&» de la dirección ni cuenta la opción de otra orden. `escape` es el signo que anula al siguiente: el
+// acento grave en PowerShell y la barra invertida en Bash.
+function argumentosDe(texto, escape) {
   let argumentos = '';
   let nivel = 0;
   for (let i = 0; i < texto.length; i++) {
     const c = texto[i];
-    if (c === '`') { i++; continue; }
+    if (c === escape) { i++; continue; }
     if (c === '"' || c === "'") {
-      for (i++; i < texto.length && texto[i] !== c; i++) if (c === '"' && texto[i] === '`') i++;
+      for (i++; i < texto.length && texto[i] !== c; i++) if (c === '"' && texto[i] === escape) i++;
       if (nivel === 0) argumentos += '""';
       continue;
     }
@@ -66,22 +67,30 @@ function argumentosDe(texto) {
       nivel--;
     }
     if (nivel > 0) continue;
+    if (c === '&' && texto[i - 1] === '>') continue; // 2>&1 no acaba la orden
     if ('\n;|&'.includes(c)) break;
     argumentos += c;
   }
   return argumentos;
 }
 
-function pideConAgente(orden) {
-  return [...orden.matchAll(PETICION)].some(m => PARAMETRO_AGENTE.test(argumentosDe(orden.slice(m.index + m[0].length))));
-}
-
 const primeraRegla = (reglas, orden) => reglas.find(([, re]) => re.test(orden))?.[0] ?? null;
+
+// Las órdenes de `programas` que hay en el texto, cada una con sus argumentos según argumentosDe.
+const ordenesDe = (texto, programas, escape) =>
+  [...texto.matchAll(programas)].map(m => m[0] + argumentosDe(texto.slice(m.index + m[0].length), escape));
+
+// Las reglas de siempre, en el texto entero y, además, en cada orden de curl y wget ya sin lo que las cortaba antes de
+// tiempo (hasta el 16/12/2026 no veían un -A detrás de una dirección con «&» ni en la línea siguiente).
+const reglaEn = (texto, escape) =>
+  [texto, ...ordenesDe(texto, /\b(?:curl|wget)\b/g, escape)].reduce((regla, orden) => regla ?? primeraRegla(REGLAS, orden), null);
+
+const revisarBash = original => reglaEn(original.replace(/\\\r?\n/g, ' '), '\\');
 
 function revisarPowerShell(original) {
   const orden = normalizarPowerShell(original);
-  if (pideConAgente(orden)) return '-UserAgent de PowerShell';
-  return primeraRegla([...REGLAS, ...REGLAS_POWERSHELL], orden);
+  if (ordenesDe(orden, PETICION, '`').some(o => PARAMETRO_AGENTE.test(o))) return '-UserAgent de PowerShell';
+  return reglaEn(orden, '`') ?? primeraRegla(REGLAS_POWERSHELL, orden);
 }
 
 export function revisar(entrada) {
@@ -89,7 +98,9 @@ export function revisar(entrada) {
   if (herramienta !== 'Bash' && herramienta !== 'PowerShell') return null;
   const orden = String(entrada.tool_input?.command || '');
   const esPowerShell = herramienta === 'PowerShell' || /\b(?:powershell|pwsh)\b/i.test(orden);
-  return primeraRegla(REGLAS, orden) ?? (esPowerShell ? revisarPowerShell(orden) : null);
+  return primeraRegla(REGLAS, orden)
+    ?? (herramienta === 'Bash' ? revisarBash(orden) : null)
+    ?? (esPowerShell ? revisarPowerShell(orden) : null);
 }
 
 // pathToFileURL: en Windows, `file://C:\\…` no coincidía nunca y el control dejaba pasar todo en silencio (16/12/2026).
