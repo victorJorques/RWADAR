@@ -6,6 +6,20 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 16 de diciembre de 2026 (124) · Claude · Franja «Nuestras redes» en Inicio (LinkedIn y X)
+
+- **Orden:** Víctor, 11:01: «te toca, actualiza tú, sobre la última actualización que acabamos de hacer». Diseño hecho
+  con él el 15/12 (versión mini) en el chat de la publicación de LinkedIn y X; montado sobre `main` `b67748b`.
+- **Qué entra:** bloque `#iniRedes` en `rwadar-site/index.html`, entre la cabecera y «Ofertas por país»: miniatura del
+  último post de la página de RWAdar en LinkedIn (imagen corregida, barra de 2025 en 3.860), «Nuestro último post ·
+  15/12», la pregunta con 👇 y «Opina en LinkedIn ↗» (post `urn:li:activity:7538676956884672512`), y «Síguenos» con los
+  logos oficiales de LinkedIn (página de empresa) y X (@RWAdarES). Estilos al final de `secciones-20261110.css`;
+  imágenes en `rwadar-site/assets/redes/` (640 y 1104 px, añadidas a `ARCHIVOS_PUBLICABLES`); inglés en `idioma-en.js`.
+- **Se cambia a mano con cada post nuevo:** imagen, enlace, fecha y texto (en el HTML y en `idioma-en.js`).
+- **Aprendido:** se monta siempre sobre `main` recién bajado cuando Víctor avisa, nunca sobre una copia anterior (NORMAS, §10).
+
+---
+
 ## 16 de diciembre de 2026 (123) · Claude · Catálogo 2026-12-16: Mirae Asset RWA Arena, BUIDL en ADI Chain, bono de Mitsui y 6 noticias
 
 - **Orden:** Víctor, con el paquete verificado del 16/12 (corte 06:48 UTC): «Actualiza Rwadar dale».

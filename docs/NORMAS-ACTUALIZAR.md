@@ -144,6 +144,10 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 
 ## 10. Git
 
+- **Siempre sobre la última versión** (Víctor, 16/12: «Lo que no está no lo puedes tener… te tendrás que esperar a que
+  salga la nueva actualización para trabajar sobre la nueva»). Si otra sesión está publicando, se espera a su aviso; luego
+  se baja `main` en ese momento, se abre la rama desde ahí y se aplica encima solo lo propio. Nunca se da por buena una
+  copia montada antes.
 - Commits firmados con `git -c user.name="Claude" -c user.email="noreply@anthropic.com"`.
 - Nunca se reescribe la historia.
 - No se cambia el `git config` de la carpeta.
