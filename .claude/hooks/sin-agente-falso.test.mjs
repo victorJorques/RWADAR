@@ -73,6 +73,10 @@ const FALSEAN_EN_POWERSHELL = [
   "$h.Add('User-Agent', 'x'); iwr https://ejemplo.test/ -Headers $h",
   // El mismo parámetro en una tabla (@p) o en la sesión.
   "$p = @{ Uri = 'https://ejemplo.test/'; UserAgent = 'x' }; iwr @p",
+  "$p = @{ Uri = 'https://ejemplo.test/'; 'UserAgent' = 'x' }; iwr @p",
+  '$p = @{ Uri = "https://ejemplo.test/"; "useragent"="x" }; iwr @p',
+  "$p['UserAgent'] = 'x'; iwr @p",
+  "$p.Add('UserAgent', 'x'); iwr @p",
   "$s.UserAgent = 'x'; iwr https://ejemplo.test/ -WebSession $s",
   // curl.exe y wget.exe, con las reglas de siempre.
   'curl.exe -A "Mozilla/5.0" https://ejemplo.test/',

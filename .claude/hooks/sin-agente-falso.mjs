@@ -25,10 +25,11 @@ export const REGLAS = [
 ];
 
 // Solo en PowerShell, donde las mayúsculas dan igual: la cabecera en una tabla (@{ 'User-Agent' = … }, $h['User-Agent'] = …
-// o $h.Add('User-Agent', …)) y el parámetro en una tabla (@{ UserAgent = … }) o en la sesión ($s.UserAgent = …).
+// o $h.Add('User-Agent', …)) y el parámetro, con comillas o sin ellas, en una tabla (@{ UserAgent = … })
+// o en la sesión ($s.UserAgent = …).
 export const REGLAS_POWERSHELL = [
   ['cabecera User-Agent en PowerShell', /["']user-agent["']\s*\]?\s*=|\.Add\(\s*["']user-agent["']\s*,/i],
-  ['UserAgent en una tabla o en la sesión de PowerShell', /\bUserAgent\s*=/i],
+  ['UserAgent en una tabla o en la sesión de PowerShell', /\bUserAgent["']?\s*\]?\s*=|\.Add\(\s*["']UserAgent["']\s*,/i],
 ];
 
 // curl y wget sin «.exe» son, en Windows PowerShell 5.1, otros nombres de Invoke-WebRequest.
