@@ -110,6 +110,9 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 ## 8. Avisos
 
 - Uno por turno: **10, 12, 14, 16, 18, 20 y 22 h** de España. El día se cierra a las 22 h y nada pasa a mañana.
+- **El único orden que importa es el día** (Víctor, 16/12: «Si es el día 14, la noticia sale el día 14»). Lo de hoy sale
+  hoy, sin falta; el orden dentro del día da igual. Los avisos se encolan en el mismo momento en que se publica la web,
+  nunca al final, y el primero sale al momento con «Avisar novedad» › `publicar-retenido` y su `id`.
 - Se encolan con `node rwadar-app/encolar-avisos.mjs avisos.json`; antes se hace el ensayo con `--ensayo`.
 - **Solo lo de hoy:** un aviso de noticias solo si su fuente la fecha hoy. Si no hay nada de hoy, el turno lleva lo
   que RWAdar hizo hoy o se queda vacío.
