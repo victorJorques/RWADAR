@@ -138,6 +138,8 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 2. El documento repasado entero contra lo publicado: nada fuera sin decirlo.
 3. Avisos en la cola para los turnos de hoy.
 4. OTA enviada si cambió la app.
+   - **Lo nuevo de la portada va en la web y en la app** (Víctor, 16/12, al no ver la franja de redes en la app: «yo entro en
+     la app y no lo veo, no lo has hecho»). Se comprueba en las dos antes de decir «hecho».
 5. Entrada arriba del todo en `docs/tareas/PARA-CODEX.md` y, si Víctor corrigió algo, una línea nueva aquí.
 6. **A Víctor, en llano y corto:** qué se publicó, qué quedó fuera y por qué, y qué vence pronto. Sin excusas: el
    arreglo y la prueba.

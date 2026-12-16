@@ -6,6 +6,19 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 16 de diciembre de 2026 (125) · PENDIENTE PARA LA SESIÓN DEL ORDENADOR · segunda actualización con el paquete V4
+
+- **Empieza por aquí:** `rwadar-app/data/verificaciones/2026-12-16.2-v2/ENCARGO.md` (la orden, de dónde se parte, qué
+  entra, avisos y comprobaciones) y el paquete `PAQUETE-V4.md` de esa misma carpeta. Ciclo `2026-12-16.2`.
+- **Orden de la dirección (13:52–14:17):** aplicar el V4 entero («ofertas, noticias, plataformas y gráfico, todo bien
+  actualizado», «con notificaciones y todo») y que lo haga la sesión de su ordenador en cuanto diga «empieza», «sin que
+  falte nada». La sesión en la nube no llega a las fuentes ni al modelo de fotos.
+- **Ya unido (PR de esta entrada):** la franja «Nuestras redes» en Inicio de la app (`RedesInicio.js` y su prueba). La
+  dirección no la vio en la app a las 13:51 porque solo se había publicado en la web: **sale con la OTA de este ciclo**.
+- **Aprendido:** lo nuevo de la portada va en la web **y** en la app (NORMAS §9).
+
+---
+
 ## 16 de diciembre de 2026 (124) · Claude · Franja «Nuestras redes» en Inicio (LinkedIn y X)
 
 - **Orden:** Víctor, 11:01: «te toca, actualiza tú, sobre la última actualización que acabamos de hacer». Diseño hecho
