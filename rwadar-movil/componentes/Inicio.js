@@ -13,6 +13,7 @@ import AprendeInicio, { enlaceCorto } from './AprendeInicio';
 import CalculadoraInicio, { ResultadoFlotante } from './CalculadoraInicio';
 import Colabora from './Colabora';
 import Colaboradoras from './Colaboradoras';
+import RedesInicio from './RedesInicio';
 import { useVistoEnPantalla } from './CampanaAvisos';
 import { ofertasDestacadas } from '../lib/recien-anadidas';
 import { textosInicio } from '../lib/inicio-contenido';
@@ -179,6 +180,10 @@ export default function Inicio({
           {avisoPrimero ? null : <Text noTraducir style={e.avisoPortada}>{t.portada.aviso}</Text>}
         </View>
       </View>
+
+      {/* Nuestras redes (16/12/2026): el último post de LinkedIn y los logos de LinkedIn y X, justo debajo
+          de la cabecera, como en la web (#iniRedes). */}
+      <RedesInicio onAbrirEnlace={onAbrirEnlace} />
 
       {/* Ofertas por país (27/11/2026): arriba, con el radar y las ofertas. Solo con el catálogo vigente. */}
       {cifras.vigente ? <PaisInicio ofertas={ofertas} /> : null}
