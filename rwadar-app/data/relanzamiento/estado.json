@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-15",
+  "actualizadoEl": "2026-12-16",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Une la app de iPhone 1.4.3 (2) y la OTA para Android e iPhone (PR #437) con las notificaciones de iPhone",
+  "nota": "Catálogo 2026-12-16 (revisión c521da8e): Mirae Asset RWA Arena, RedStone, 360X, BUIDL en ADI Chain, bono de Mitsui en ALTERNA y 6 noticias del 15 y 16/12",
   "revisionAprobada": {
-    "commit": "52f03d2f49e701155e61ab1f34b97645a95f96ff",
-    "contenidoSha256": "sha256:5d026a2bf87b90d612a0b43d708110ce87978364356d67c0fee79d3170514624",
+    "commit": "8c482c1834a2e3841a5283d106cf52b4c23680f3",
+    "contenidoSha256": "sha256:2f6b03186f7cd8fd2f8c146b9332238d2d1f2a5f4ecb936dbfd391cb9a03b4fb",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
