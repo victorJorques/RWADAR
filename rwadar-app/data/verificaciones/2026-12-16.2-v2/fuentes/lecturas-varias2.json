@@ -4,8 +4,9 @@
   "horaUtc": "2026-12-16T13:47:03Z",
   "http": 200,
   "archivo": "fuentes/akt-api.txt",
-  "sha256": "b704e0f9c7f98d3d6b7739d0add0c49d7717604f21250db2314b42c45e42aeb4",
-  "nota": "texto visible con Chromium, sin sesión"
+  "sha256": "cac1fb8bca49efa5c73e4a55ba2941e5f3a7b2dedb8d234ebed249aa9b3280d5",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "b704e0f9c7f98d3d6b7739d0add0c49d7717604f21250db2314b42c45e42aeb4"
  },
  "akt-raiz": {
   "url": "https://shares.aktionariat.com",

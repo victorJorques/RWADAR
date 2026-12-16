@@ -10,8 +10,8 @@
     "cambios-radar.json": "30ad2d68c5a59094bd41c30841ad994d54703d9d702954a29fab28181804ff10",
     "radar-contraste-2026-12-16.json": "027b7b84586c2f368a57add928b10aa79ac6ef5d2e56bc4fdc09b37dbed69125",
     "fuentes/lecturas-2026-12-16.json": "d00c0975e60d299a8d094692beb989b72f2763a6100ee892dc008f244e79796d",
-    "fuentes/lecturas-binance-api.json": "629268c476ab94bab4957c757eb21e90e9313f3ae9a22f52e22e383a070e3b93",
-    "fuentes/lecturas-completas.json": "d3ebb6be0412b422bdf64059ce343ce5482bfee146f36e242255775ad46cab27",
+    "fuentes/lecturas-binance-mercado.json": "629268c476ab94bab4957c757eb21e90e9313f3ae9a22f52e22e383a070e3b93",
+    "fuentes/lecturas-completas.json": "dc9336ea8fa4d8ba872b856a1b46e1a4d157d20415073a8670e3b77f832685f9",
     "fuentes/lecturas-completas2.json": "2bb047c7852864131610ba7fffb3b64a51145dc267cbf54490ca7496d3a0062f",
     "fuentes/lecturas-curl.json": "3977c1369d9a79e86457d089019cc3fb8ab2c1aef7b02c0c792b224b389813a6",
     "fuentes/lecturas-hk.json": "16a25b171b60b648da443aab3d2284cbfaadae8964ee4b818eccc30e3dfe4f8d",
@@ -22,7 +22,7 @@
     "fuentes/lecturas-registros.json": "116ac76abbf7668c9baccedb4a74b9ec04d935420c0c9836581176d8fa0d1a34",
     "fuentes/lecturas-tokinvest.json": "16cdf7bcc565e8ebb1845220336d949899d3921ba012d32973c46e0a4cdd68b2",
     "fuentes/lecturas-varias.json": "f328d949c94ed38c3bbba76aed8eebfdb256451b2b381ef3fbd79def8bbabc09",
-    "fuentes/lecturas-varias2.json": "0ce0406daa34dc49b6efcfaa094613c34f970454f1e6d42b26c64b90db9307ae"
+    "fuentes/lecturas-varias2.json": "18720c0e5ba08da0e1fe2e7297d57f500e8431dc056908015e1aee08bc051c79"
   },
   "altas": {
     "regiones": [],

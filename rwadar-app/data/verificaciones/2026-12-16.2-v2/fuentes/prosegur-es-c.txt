@@ -38,8 +38,8 @@ const elP = document.getElementById("psgOroPrecio");
 const elV = document.getElementById("psgOroVar");
 const elT = document.getElementById("psgOroTime");
 if(!elP || !elV || !elT) return;
-const KEY_LAST = "psgOroLastEUR_v2"; // último precio mostrado (EUR/oz)
-const KEY_TIME = "psgOroLastTime_v2"; // hora última actualización
+const KEY_LAST = "[recortado]"; // último precio mostrado (EUR/oz)
+const KEY_TIME = "[recortado]"; // hora última actualización
 const TTL_MS = 300000; // cache 5 min
 const FETCH_TIMEOUT_MS = 10000;
 const GREEN = "#00c853";

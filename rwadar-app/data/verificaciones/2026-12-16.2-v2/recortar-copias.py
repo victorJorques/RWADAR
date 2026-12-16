@@ -8,6 +8,8 @@ CICLO = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, CICLO)
 import comun  # noqa: E402
 M = '[nombre recortado]'
+# Parecen claves para el escáner de secretos y no lo son (una dirección pública de contrato y dos nombres de variable).
+FALSAS_CLAVES = [(r'("tokenRegistrationAddress":)"0x[0-9a-fA-F]{40}"', r'\1"[recortado]"'), (r'(const KEY_(?:LAST|TIME) = )"psgOro\w+"', r'\1"[recortado]"')]
 LARGO = 100000   # caracteres: por encima, solo los pasajes citados
 sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
 NOMBRES = ['Tyler Gile', 'Giang Bui', 'Nelson M. Vargas R.', 'Luzius Meisser', 'Murat Ögat', 'John Heath', 'Peter Kadish', 'Darien Poh', 'Matthew Harrison',
@@ -65,6 +67,8 @@ for p in sorted(glob.glob(os.path.join(CICLO, 'fuentes', '*.txt'))):
         t = t.replace(c, '[correo recortado]')
     for n in NOMBRES:
         t = re.sub(r'\s+'.join(re.escape(w) for w in n.split()), M, t)
+    for patron, cambio in FALSAS_CLAVES:
+        t = re.sub(patron, cambio, t)
     if len(t) > LARGO and not t.startswith('Recorte de RWAdar'):
         t = recorte('fuentes/' + os.path.basename(p), t)
     if t != t0:

@@ -20,8 +20,9 @@
   "horaUtc": "2026-12-16T13:42:49Z",
   "http": 200,
   "archivo": "fuentes/prosegur-es-c.txt",
-  "sha256": "7fd9bdcab7a9d495ce8cade817c931d4c38271412e28427e9f86239ab7a5dfbe",
-  "nota": "texto visible con Chromium, sin sesión"
+  "sha256": "db53282ae80a06c45300e872309c4fa2d0970479b690f3d9a55042b9a9cfefe4",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "7fd9bdcab7a9d495ce8cade817c931d4c38271412e28427e9f86239ab7a5dfbe"
  },
  "hinc-web-15": {
   "url": "https://securitize.io/hinc",
