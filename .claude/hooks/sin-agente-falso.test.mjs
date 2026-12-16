@@ -109,6 +109,46 @@ const NO_FALSEAN_EN_POWERSHELL = [
   'Select-String -Path rwadar-app/*.mjs -Pattern "userAgent"',
 ];
 
+// La orden sigue aunque lleve «&», «;» o «|» entre comillas, un paréntesis o un salto de línea escapado.
+const FALSEAN_MAS_ADELANTE = [
+  [bash, 'curl "https://ejemplo.test/?a=1&b=2" -A x'],
+  [bash, "curl -sS 'https://ejemplo.test/?a=1&b=2;c|d' --user-agent x"],
+  [bash, 'curl -d "dice \\"a&b\\"" -sSA x https://ejemplo.test/'],
+  [bash, "curl -d '{\n  \"a\": 1\n}' -A x https://ejemplo.test/"],
+  [bash, 'curl "$(cat url.txt | head -1)" -A x'],
+  [bash, 'curl $(cat url.txt | head -1) -A x'],
+  [bash, 'curl -sS https://ejemplo.test/ 2>&1 -A x'],
+  [bash, 'curl -sS \\\n  -A x \\\n  https://ejemplo.test/'],
+  [bash, 'curl -sS \\\r\n  -A x https://ejemplo.test/'],
+  [bash, 'curl -H \\\n  "User-Agent: x" https://ejemplo.test/'],
+  [bash, 'wget "https://ejemplo.test/?a=1&b=2" -U x'],
+  [bash, 'wget -q \\\n  --user-agent x https://ejemplo.test/'],
+  [powershell, 'curl.exe "https://ejemplo.test/?a=1&b=2" -A x'],
+  [powershell, "curl.exe 'https://ejemplo.test/?a=1&b=2;c' --user-agent x"],
+  [powershell, 'curl.exe "https://ejemplo.test/?a=1&b=2" `\n  -sSA x'],
+  [powershell, 'wget.exe "https://ejemplo.test/?a=1&b=2" -U x'],
+];
+
+const NO_FALSEAN_MAS_ADELANTE = [
+  [bash, 'curl -sS "https://ejemplo.test/?a=1&b=2" | grep -A 3 precio'],
+  [bash, 'curl -sS "https://ejemplo.test/?a=1&b=2" && git add -A .'],
+  [bash, 'curl -sS \\\n  "https://ejemplo.test/?a=1&b=2"\ngit add -A .'],
+  [bash, 'curl -sS https://ejemplo.test/ > x.html 2>&1; git add -A .'],
+  [bash, 'x=$(curl -sS "https://ejemplo.test/?a=1&b=2"); psql -A -c "$x"'],
+  [bash, 'curl "https://ejemplo.test/?a=1&b=2" -d "opciones -A x"'],
+  [bash, 'wget -q "https://ejemplo.test/?a=1&b=2" -O x.html'],
+  [powershell, 'curl.exe -sS "https://ejemplo.test/?a=1&b=2" -o x.html; git add -A .'],
+  [powershell, 'wget -Uri "https://ejemplo.test/?a=1&b=2" -OutFile x.html'],
+];
+
+test('como proceso, ve el agente de curl y wget detrás de una dirección con «&» o en otra línea', () => {
+  for (const [herramienta, orden] of FALSEAN_MAS_ADELANTE) assert.equal(ejecutar(herramienta(orden)).status, 2, orden);
+  for (const [herramienta, orden] of NO_FALSEAN_MAS_ADELANTE) {
+    const r = ejecutar(herramienta(orden));
+    assert.equal(r.status, 0, `${orden}: ${r.stderr}`);
+  }
+});
+
 test('bloquea las órdenes que falsean el agente, en Bash y en PowerShell', () => {
   for (const orden of FALSEAN) {
     assert.ok(revisar(bash(orden)), orden);
