@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-15";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-16";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -64,7 +64,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "alterna-bono-digital-mitsui": {
-    "verificadaEl": "2026-12-02",
+    "verificadaEl": "2026-12-16",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -73,7 +73,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "ALTERNA · Campaña del bono de Mitsui",
         "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-16"
     },
     "documentoEspana": {
       "cumple": false,
@@ -82,7 +82,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "ALTERNA · Campaña del bono de Mitsui",
         "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0"
       },
-      "consultadaEl": "2026-12-02"
+      "consultadaEl": "2026-12-16"
     },
     "minimoCorto": "100.000 JPY",
     "salidaCorta": "Al vencimiento (1 año)",
@@ -1671,7 +1671,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "securitize-buidl": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-16",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1680,7 +1680,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · BUIDL (aviso legal)",
         "url": "https://securitize.io/blackrock/buidl"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-16"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1689,7 +1689,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · BUIDL",
         "url": "https://securitize.io/blackrock/buidl"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-16"
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Sin publicar",

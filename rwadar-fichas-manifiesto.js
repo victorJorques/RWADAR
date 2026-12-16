@@ -184,6 +184,7 @@ module.exports = Object.freeze([
   "plataformas/midas.html",
   "plataformas/miller-forst-land.html",
   "plataformas/minos-securities.html",
+  "plataformas/mirae-asset-hk-rwa-arena.html",
   "plataformas/monetae-el-salvador.html",
   "plataformas/nexbridge.html",
   "plataformas/nexfolio.html",

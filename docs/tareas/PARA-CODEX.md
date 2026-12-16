@@ -6,6 +6,34 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 16 de diciembre de 2026 (123) · Claude · Catálogo 2026-12-16: Mirae Asset RWA Arena, BUIDL en ADI Chain, bono de Mitsui y 6 noticias
+
+- **Orden:** Víctor, con el paquete verificado del 16/12 (corte 06:48 UTC): «Actualiza Rwadar dale».
+- **Publicado (PR #449 entrega; PR de sincronización y sello después):** revisión `c521da8e`, 168 plataformas, 76
+  ofertas (47/25/4) y 6 descartadas. Aplicada con «Aplicar catálogo» `2026-12-16` (run 49760058116).
+  - Plataforma nueva `mirae-asset-hk-rwa-arena` (Mirae Asset Securities (HK), SFC CE BJB333), con portada realista.
+  - RedStone: su texto añade la prueba de valor liquidativo con firma poscuántica en red de pruebas (fuente nueva).
+  - 360X: su web da 403 (Cloudflare) a la captura, a Chromium y a curl; sale del radar `360x-web` y el texto se queda
+    con la lista de la ESMA (actividad y acceso «no verificable»).
+  - Radar comprobado entero (357 de 357), con 20 lecturas a mano apuntadas en `cambios-radar.json` y las cifras del día.
+  - Ofertas releídas: `securitize-buidl` (también en ADI Chain; anuncio fechado el 10/12 en Zawya, porque Nasdaq dio 502)
+    y `alterna-bono-digital-mitsui` (cupo por orden de llegada lleno el 20/11; sorteo hasta el 05/01/2027).
+  - Noticias: 6 en `hoy` (Mirae, del 16/12, la primera), 24 en la edición; 2 fotos `realvisxl-documental` nuevas.
+  - Inglés: 18 textos del radar y 20 frases de fichas (246 de 246 páginas).
+- **Fuera, con motivo:** Liqi (O01): `tokens.liqi.com.br` sigue con la verificación anti-bots (403); su ficha caduca hoy.
+  N02 (SEC/WisdomTree): sec.gov responde 403. Holland Greentech no entra (su ronda en Invesdor terminaba hoy sin hora visible); Nomura y
+  Touchstone, como estaban. Cartagena 16 y Hausera, sin tocar.
+- **Aprendido:**
+  - La guía de titulares de `rwadar-publicar.js` corta en 60 caracteres (no 70), también en inglés; `porQueImporta`,
+    240; `resumen`, 320. Comprobarlo con `revisarEdicion` antes de `npm test`, que tarda.
+  - Copias de fuentes: la portada de Plume cita a una persona con su cargo; `recortar-copias.py` del ciclo la recorta.
+  - La portada de Colb sale tapada por el aviso legal: se lee con `RWADAR_COMPLETO=1`, sin aceptar nada.
+  - `cambios-radar.py` admite `cambia(..., en_copia=True)` para fuentes leídas a mano (Hausera, RedStone, Monetae).
+- **Caducan:** hoy, al final del día, 15 fichas principales (entre ellas Liqi) y Cartagena 16 si no se renueva (retirarla
+  el 17/12 necesita la confirmación de Víctor); el 17/12, iROXX y 3 de Tohkn.
+
+---
+
 ## 15 de diciembre de 2026 (122) · Claude · Notificaciones en la app de iPhone (TestFlight) y logo de la web en iPhone
 
 - **Orden:** Víctor, 19:25, tras activarlas en la web: «salta pero sin el logo y además quiero que salten en el tester no

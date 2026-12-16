@@ -1,9 +1,9 @@
 {
   "versionEsquema": 1,
   "nota": "Datos editoriales de RWAdar para la tarjeta y la ficha: puntos fuertes comprobados, textos cortos y dos de las cinco comprobaciones de transparencia (las otras tres se calculan con el catálogo). No es una recomendación de inversión. Se revisa en cada ciclo del catálogo: una oferta cuya verificadaEl no coincida con la del catálogo no enseña nada de esto.",
-  "revisadoEl": "2026-12-15",
-  "lote": "2026-12-15",
-  "revisionCatalogo": "8337a406-3457-7a87-18bd-eab2415eade8",
+  "revisadoEl": "2026-12-16",
+  "lote": "2026-12-16",
+  "revisionCatalogo": "c521da8e-8d5c-99f3-7737-79279c9b6b8d",
   "revision": {
     "evaluacion": "workflow «criterios-documentacion» (2 evaluadores y 1 escéptico por oferta con algún sí, 03/11/2026)",
     "decision": "Claude como CEO, con Víctor (03/11/2026)"
@@ -1047,7 +1047,7 @@
       "puntos": []
     },
     "alterna-bono-digital-mitsui": {
-      "verificadaEl": "2026-12-02",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-11-26",
       "supervisada": {
         "cumple": false,
@@ -1056,7 +1056,7 @@
           "titulo": "ALTERNA · Campaña del bono de Mitsui",
           "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1065,7 +1065,7 @@
           "titulo": "ALTERNA · Campaña del bono de Mitsui",
           "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0"
         },
-        "consultadaEl": "2026-12-02"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "100.000 JPY",
       "salidaCorta": "Al vencimiento (1 año)",
@@ -2351,7 +2351,7 @@
       "puntos": []
     },
     "securitize-buidl": {
-      "verificadaEl": "2026-12-12",
+      "verificadaEl": "2026-12-16",
       "anadidaEl": "2026-12-12",
       "supervisada": {
         "cumple": false,
@@ -2360,7 +2360,7 @@
           "titulo": "Securitize · BUIDL (aviso legal)",
           "url": "https://securitize.io/blackrock/buidl"
         },
-        "consultadaEl": "2026-12-12"
+        "consultadaEl": "2026-12-16"
       },
       "documentoEspana": {
         "cumple": false,
@@ -2369,7 +2369,7 @@
           "titulo": "Securitize · BUIDL",
           "url": "https://securitize.io/blackrock/buidl"
         },
-        "consultadaEl": "2026-12-12"
+        "consultadaEl": "2026-12-16"
       },
       "minimoCorto": "Sin mínimo publicado",
       "salidaCorta": "Sin publicar",
