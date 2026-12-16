@@ -114,6 +114,7 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   hoy, sin falta; el orden dentro del día da igual. Los avisos se encolan en el mismo momento en que se publica la web,
   nunca al final, y el primero sale al momento con «Avisar novedad» › `publicar-retenido` y su `id`.
 - Se encolan con `node rwadar-app/encolar-avisos.mjs avisos.json`; antes se hace el ensayo con `--ensayo`.
+- `encolar-avisos.mjs` tiene que decir «N aviso(s) en la cola». Si no imprime nada, no ha encolado nada (16/12, Windows).
 - **Solo lo de hoy:** un aviso de noticias solo si su fuente la fecha hoy. Si no hay nada de hoy, el turno lleva lo
   que RWAdar hizo hoy o se queda vacío.
 - **La campana solo enseña y cuenta lo de hoy.**
