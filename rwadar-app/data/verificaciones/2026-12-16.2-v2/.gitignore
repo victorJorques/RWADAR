@@ -2,6 +2,7 @@
 # (bloqueadas o caídas: 403, 404, 405, 500…). Se quedan en disco con su SHA-256 en las lecturas.
 __pycache__/
 *.pdf
+# Fed: leídas y no usadas (fuentes/no-usadas-2026-12-16.json); llevan nombres de personas.
 fuentes/fed-*.txt
 fuentes/bstocks-learn.txt
 fuentes/bstocks-margen.txt
