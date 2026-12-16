@@ -4,6 +4,102 @@
  "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
  "noticias": [
   {
+   "id": "binance-bstocks-byd-gigadevice-pop-mart",
+   "fecha": "2026-12-16",
+   "seccion": "hoy",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "BYD y Pop Mart ya tienen token en Binance: no son acciones",
+   "resumen": "Desde el 16/12 a las 05:00 UTC se negocian en Binance certificados ligados a BYD, GigaDevice y Pop Mart, contra USDT. Los emite BTech Holdings Limited, no esas empresas. El registro de ADGM, el centro financiero de Abu Dabi, fecha sus tres folletos el 15/12.",
+   "porQueImporta": "Quien compra tiene un certificado de BTech sobre la acción, no la acción: no es accionista directo de BYD ni de las otras dos. Son folletos de Abu Dabi; no hemos podido confirmar que se pueda comprar desde España.",
+   "en": {
+    "titulo": "BYD and Pop Mart now have tokens on Binance: not shares",
+    "resumen": "Certificates linked to BYD, GigaDevice and Pop Mart have traded on Binance against USDT since 05:00 UTC on 16/12. They are issued by BTech Holdings Limited, not by those companies. The register of ADGM, Abu Dhabi’s financial centre, dates their three prospectuses 15/12.",
+    "porQueImporta": "Buyers hold a BTech certificate over the share, not the share itself: they are not direct shareholders of BYD or the other two. These are Abu Dhabi prospectuses; we could not confirm access from Spain.",
+    "tituloInformativo": "Binance starts trading BTech Holdings’ BYDB, GIGADEVB and POPMARTB certificates on 16/12, with prospectuses dated 15/12 at ADGM"
+   },
+   "fuente": {
+    "nombre": "ADGM, registro de folletos (15/12/2026), y datos de mercado de Binance (16/12/2026)",
+    "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+    "tipo": "regulador"
+   },
+   "consultadaEl": "2026-12-16",
+   "tituloInformativo": "Binance empieza a negociar el 16/12 los certificados BYDB, GIGADEVB y POPMARTB de BTech Holdings, con folletos fechados el 15/12 en ADGM",
+   "imagen": "hong-kong-centro-financiero-manana"
+  },
+  {
+   "id": "coinbase-certificados-acciones-folletos-adgm",
+   "fecha": "2026-12-16",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "Mundo",
+   "titulo": "Coinbase registra en Abu Dabi otros 10 tokens de acciones",
+   "resumen": "El registro de ADGM, el centro financiero de Abu Dabi, fecha el 16/12 al menos 10 folletos de Coinbase Onchain SPV para certificados sobre acciones como Fortinet, Docusign, Dexcom o Medline. A las 17:08 el registro sumaba 532 folletos de ese emisor.",
+   "porQueImporta": "Un folleto registrado no es una salida a la venta: el registro no dice cuándo se negocian ni en qué países. Son certificados de una sociedad de Coinbase sobre acciones, no las acciones, y desde España no consta acceso.",
+   "en": {
+    "titulo": "Coinbase registers 10 more share tokens in Abu Dhabi",
+    "resumen": "The register of ADGM, Abu Dhabi’s financial centre, dates to 16/12 at least 10 prospectuses from Coinbase Onchain SPV for certificates over shares such as Fortinet, Docusign, Dexcom and Medline. At 17:08 Spanish time the register listed 532 prospectuses from that issuer.",
+    "porQueImporta": "A registered prospectus is not a launch: the register does not say when or in which countries they will trade. They are certificates from a Coinbase company over shares, not the shares, and no access from Spain is stated.",
+    "tituloInformativo": "ADGM registers on 16/12 at least 10 prospectuses for certificates over shares issued by Coinbase Onchain SPV Ltd"
+   },
+   "fuente": {
+    "nombre": "ADGM, registro de folletos aprobados (16/12/2026)",
+    "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+    "tipo": "regulador"
+   },
+   "consultadaEl": "2026-12-16",
+   "tituloInformativo": "ADGM registra el 16/12 al menos 10 folletos de certificados sobre acciones de Coinbase Onchain SPV Ltd",
+   "imagen": "golfo-torres-anochecer"
+  },
+  {
+   "id": "okx-siete-unified-tokenized-stocks-calendario",
+   "fecha": "2026-12-16",
+   "seccion": "hoy",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "Kuaishou y Meituan en token: OKX ya les pone fecha",
+   "resumen": "OKX publicó el 16/12 el calendario de siete tokens ligados a acciones. El 17/12 empiezan a negociarse xKUAISHOU, xBILI y xCRML; el 18/12, xMEITUAN, xDIS, xDJT y xILMN. El 16/12 solo se abrían los depósitos. Se apoyan en xStocks, de Payward.",
+   "porQueImporta": "Siguen el precio de la acción, pero OKX avisa de que no dan la propiedad de la empresa ni derecho a voto. No se ofrecen a personas de EE. UU. y la disponibilidad depende del país: España no consta.",
+   "en": {
+    "titulo": "Kuaishou and Meituan tokens: OKX sets the dates",
+    "resumen": "On 16/12 OKX published the calendar for seven tokens linked to shares. xKUAISHOU, xBILI and xCRML start trading on 17/12; xMEITUAN, xDIS, xDJT and xILMN on 18/12. Only deposits were due to open on 16/12. They are powered by Payward’s xStocks.",
+    "porQueImporta": "They track the share price, but OKX warns they give no ownership of the company and no voting rights. They are not offered to US persons and availability depends on the country: Spain is not stated.",
+    "tituloInformativo": "OKX announces on 16/12 the trading of seven Unified Tokenized Stocks for 17 and 18/12"
+   },
+   "fuente": {
+    "nombre": "OKX, aviso del 16/12/2026",
+    "url": "https://www.okx.com/en-us/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-16",
+   "tituloInformativo": "OKX anuncia el 16/12 la negociación de siete Unified Tokenized Stocks para el 17 y el 18/12",
+   "imagen": "sala-mercados-dia"
+  },
+  {
+   "id": "triple-a-anuncia-licencia-vara-dubai",
+   "fecha": "2026-12-16",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "Mundo",
+   "titulo": "Pagos con stablecoins: Triple-A ya tiene licencia en Dubái",
+   "resumen": "Triple-A, proveedor de pagos con stablecoins, anunció el 16/12 que su filial de Dubái tiene licencia de VARA para intermediar con activos virtuales. El registro oficial la muestra activa y fechada el 9/12, así que lo de hoy es el anuncio, no el permiso.",
+   "porQueImporta": "Permite, por ejemplo, cambiar activos virtuales por moneda local a clientes admitidos desde Dubái. No es una licencia para emitir stablecoins ni un producto de inversión nuevo.",
+   "en": {
+    "titulo": "Stablecoin payments: Triple-A is now licensed in Dubai",
+    "resumen": "Stablecoin payments provider Triple-A announced on 16/12 that its Dubai subsidiary holds a VARA licence for virtual asset broker-dealer services. The official register shows it as active and dated 9/12, so today’s news is the announcement, not the permit.",
+    "porQueImporta": "It allows, for example, converting virtual assets into local currency for eligible clients from Dubai. It is not a licence to issue stablecoins or a new investment product.",
+    "tituloInformativo": "Triple-A announces on 16/12 the VARA broker-dealer licence of Triple-A Technologies FZCO, dated 9/12"
+   },
+   "fuente": {
+    "nombre": "Triple-A, comunicado del 16/12/2026",
+    "url": "https://www.triple-a.io/newsroom/triple-a-receives-full-vara-licence-for-broker-dealer-services-in-dubai",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-16",
+   "tituloInformativo": "Triple-A anuncia el 16/12 la licencia de intermediación de VARA para Triple-A Technologies FZCO, fechada el 9/12",
+   "imagen": "dubai-oficinas-dia"
+  },
+  {
    "id": "mirae-hong-kong-maps-rwa-arena",
    "fecha": "2026-12-16",
    "seccion": "hoy",
@@ -482,102 +578,6 @@
    "consultadaEl": "2026-12-14",
    "tituloInformativo": "Tether publica el 14/12 su balance de 2026: más de 3.800 carteras bloqueadas en 12 meses y más de 7.200 millones en USDT congelados en total",
    "imagen": "banco-central-columnas-marmol"
-  },
-  {
-   "id": "jcb-pagos-stablecoins-matsuya-ginza",
-   "fecha": "2026-12-14",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "En unos grandes almacenes de Tokio ya pagan con stablecoins",
-   "resumen": "Digital Garage, JCB, Canal Payment Service y Matsuya anunciaron el 14/12 una prueba de pagos con stablecoins en los grandes almacenes Matsuya Ginza, en Tokio, pensada sobre todo para turistas. Admitirá USDC y JPYC, la stablecoin en yenes, en tiendas físicas.",
-   "porQueImporta": "Es una prueba en zonas concretas de una tienda, no un despliegue general en Japón. Sirve para ver si el dinero digital funciona en un mostrador de verdad, algo que hasta ahora casi no se había probado.",
-   "en": {
-    "titulo": "A Tokyo department store now accepts stablecoins",
-    "resumen": "Digital Garage, JCB, Canal Payment Service and Matsuya announced on 14/12 a proof of concept for stablecoin payments at the Matsuya Ginza department store in Tokyo, aimed mainly at international visitors. It will accept USDC and JPYC, the yen stablecoin, in physical stores.",
-    "porQueImporta": "It is a trial in selected areas of one store, not a nationwide roll-out. It tests whether digital money works at a real till, something barely tried so far.",
-    "tituloInformativo": "Digital Garage and JCB announce a USDC and JPYC payment trial at Matsuya Ginza (Tokyo) on 14/12"
-   },
-   "fuente": {
-    "nombre": "Digital Garage, comunicado del 14/12/2026",
-    "url": "https://www.garage.co.jp/en/pr/release/20261214/",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-14",
-   "tituloInformativo": "Digital Garage y JCB anuncian el 14/12 una prueba de pagos con USDC y JPYC en Matsuya Ginza (Tokio)",
-   "imagen": "tokio-torres-oficinas"
-  },
-  {
-   "id": "circle-licencia-brasil-sao-paulo",
-   "fecha": "2026-12-14",
-   "seccion": "importante",
-   "categoria": "regulacion",
-   "ambito": "Mundo",
-   "titulo": "El emisor de USDC pide licencia para operar en Brasil",
-   "resumen": "Circle, emisor de la stablecoin USDC, anunció el 14/12 que ha pedido al Banco Central de Brasil la licencia de proveedor de servicios de activos virtuales. También ha cerrado una oficina en el distrito financiero de Faria Lima, en São Paulo, que espera abrir a principios de 2027.",
-   "porQueImporta": "La licencia está pedida, no concedida. Brasil es uno de los mercados de tokenización más activos de América Latina, y los emisores de dólares digitales se están colocando allí bajo las reglas del banco central.",
-   "en": {
-    "titulo": "The USDC issuer applies for a licence to operate in Brazil",
-    "resumen": "Circle, issuer of the USDC stablecoin, announced on 14/12 that it has applied to the Central Bank of Brazil for a virtual asset service provider licence. It has also secured an office in São Paulo’s Faria Lima financial district, expected to open in early 2027.",
-    "porQueImporta": "The licence has been applied for, not granted. Brazil is one of Latin America’s most active tokenization markets, and digital dollar issuers are positioning there under central bank rules.",
-    "tituloInformativo": "Circle announces on 14/12 it has applied to the Central Bank of Brazil for a virtual asset provider licence and secured a São Paulo office"
-   },
-   "fuente": {
-    "nombre": "Circle, comunicado del 14/12/2026",
-    "url": "https://www.circle.com/pressroom/circle-deepens-its-presence-and-institutional-commitment-to-brazil",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-14",
-   "tituloInformativo": "Circle anuncia el 14/12 que ha pedido al Banco Central de Brasil la licencia de proveedor de activos virtuales y abre oficina en São Paulo",
-   "imagen": "real-datafono-tarjeta"
-  },
-  {
-   "id": "cvm-brasil-amplia-plazo-tokenizacion-2027",
-   "fecha": "2026-12-14",
-   "seccion": "importante",
-   "categoria": "regulacion",
-   "ambito": "Mundo",
-   "titulo": "Brasil da hasta 2027 a quien prepara las reglas del token",
-   "resumen": "Según Bit Notícias, el supervisor de valores de Brasil (CVM) amplió el plazo de su grupo de trabajo de tokenización, que hace pruebas y prepara propuestas de reglas. La orden es del 10/12 y se publicó en el diario oficial el 14/12: el trabajo podrá seguir en el primer semestre de 2027.",
-   "porQueImporta": "No es una norma nueva: es más tiempo para preparar las reglas. El grupo ya recibió 11 propuestas de pruebas. Lo publica un medio y RWAdar no ha leído la orden en el diario oficial.",
-   "en": {
-    "titulo": "Brazil gives its token rules working group until 2027",
-    "resumen": "According to Bit Notícias, Brazil’s securities regulator (CVM) extended the deadline of its tokenization working group, which runs tests and drafts rule proposals. The order is dated 10/12 and was published in the official gazette on 14/12: the work can continue into the first half of 2027.",
-    "porQueImporta": "It is not a new rule: it is more time to prepare the rules. The group has already received 11 pilot proposals. A news outlet reports it and RWAdar has not read the order in the official gazette.",
-    "tituloInformativo": "Bit Notícias: Brazil’s CVM extends its tokenization working group into 2027 (order of 10/12, published on 14/12)"
-   },
-   "fuente": {
-    "nombre": "Bit Notícias, información del 14/12/2026",
-    "url": "https://bitnoticias.com.br/regulacao/cvm-agenda-tokens-2027-11-propostas/",
-    "tipo": "medio"
-   },
-   "consultadaEl": "2026-12-14",
-   "tituloInformativo": "Bit Notícias: la CVM de Brasil amplía hasta 2027 su grupo de trabajo de tokenización (orden del 10/12, publicada el 14/12)",
-   "imagen": "rio-centro-bahia"
-  },
-  {
-   "id": "usdgo-wtgxx-wisdomtree-liquidez",
-   "fecha": "2026-12-14",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "Un dólar digital se respalda en parte con un fondo en token",
-   "resumen": "Anchorage Digital, emisor de la stablecoin USDGO, y WisdomTree anunciaron el 14/12 que las reservas de USDGO podrán tener participaciones de WTGXX, un fondo monetario tokenizado. Venderlas en el mercado secundario por WisdomTree Securities puede dar liquidez fuera del horario de mercado.",
-   "porQueImporta": "Esa liquidez depende de la capacidad del intermediario en cada momento: no promete reembolsos al instante siempre. Muestra cómo los fondos en token empiezan a servir de reserva a los dólares digitales.",
-   "en": {
-    "titulo": "A digital dollar is partly backed by a tokenized fund",
-    "resumen": "Anchorage Digital, issuer of the USDGO stablecoin, and WisdomTree announced on 14/12 that USDGO reserves can hold shares of WTGXX, a tokenized money market fund. Selling them on the secondary market through WisdomTree Securities can provide liquidity outside market hours.",
-    "porQueImporta": "That liquidity depends on the intermediary’s capacity at the time: it does not promise instant redemptions at all times. It shows tokenized funds starting to serve as reserves for digital dollars.",
-    "tituloInformativo": "Anchorage Digital and WisdomTree announce on 14/12 that USDGO reserves may include the tokenized money market fund WTGXX"
-   },
-   "fuente": {
-    "nombre": "WisdomTree, comunicado del 14/12/2026",
-    "url": "https://ir.wisdomtree.com/news-events/press-releases/detail/820/usdgo-adds-a-source-of-247-liquidity-with-anchorage",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-14",
-   "tituloInformativo": "Anchorage Digital y WisdomTree anuncian el 14/12 que las reservas de USDGO podrán incluir el fondo monetario tokenizado WTGXX",
-   "imagen": "nueva-york-midtown-manana"
   }
  ]
 }

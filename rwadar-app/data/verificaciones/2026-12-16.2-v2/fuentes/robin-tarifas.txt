@@ -1,0 +1,47 @@
+Standard Pricing Fee Schedule
+
+Valid from 7 December 2026
+
+This Fee Schedule sets out the fees charged by Robinhood Europe, UAB (‘Robinhood Europe’ or
+‘RHEU’) and by Bitstamp Europe S.A. (“Bitstamp Europe” or ‘BESA’) for the services provided through
+the Robinhood Platform under the Client Agreement. Part A is the ‘RHEU Fee Schedule’ and Part B is
+the ‘BESA Fee Schedule’ referred to in the Client Agreement. Each Part is issued by, and may be
+changed only by, the Provider named in it.
+
+                                Part B – Bitstamp Europe
+
+Crypto Buying & Selling            0.95% on the euro value of the executed amount*
+ Trading Fees                      €0.01 minimum fee
+                                   As shown in the App
+ Minimum Order Size
+Crypto Transfers                   €0.00
+ Transfer Fees                     Though Bitstamp Europe doesn’t charge fees for transfers, every crypto
+                                   transfer does require a network fee. Network fees, or gas fees, are paid
+ Staking                           to miners/validators who process blockchain transactions. Fees vary
+ Staking Commissions               based on network activity.
+ Money – Deposits and Withdrawals
+ Deposits                          15% commission on ETH/SOL staking rewards
+ Withdrawals                       25% commission on ADA staking rewards
+
+                                   Free of charge
+                                   Free of charge
+
+                                                                   1
+
+                                   20261207-6175023-19656102
+* No fees apply to EURC buy and sell transactions.
+Robinhood Europe, UAB and Bitstamp Europe S.A. reserve the right to vary its rates and fees among customers or crypto-assets transactions in
+connection with special offers and promotions..
+Processing and service fees assessed by third parties may be passed through to the customer’s account. Some products and services may require additional
+fees or transaction minimums not specifically listed here.
+Robinhood Europe, UAB (company code: 306377915) is authorized and regulated by the Bank of Lithuania as a financial brokerage firm, crypto-asset service
+provider, and payment institution. RHEU’s registered address is: Vilniaus g. 33-201, LT-01402 Vilnius, Lithuania; website. RHEU’s corporate data is collected and
+stored with the Register of Legal Entities of the Republic of Lithuania.
+Bitstamp Europe S.A., an entity incorporated in Luxembourg with company number B196856, having its registered office at 40, Avenue Monterey, L-2163
+Luxembourg, and authorised by the Commission de Surveillance du Secteur Financier (CSSF) in Luxembourg as a payment institution (licence number
+Z00000012) and crypto-assets service provider (licence number N00000003).
+
+                                                                                                                                      2
+
+                                                                                                                                        20261207-6175023-19656102
+

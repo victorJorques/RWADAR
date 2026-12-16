@@ -1,0 +1,29 @@
+{
+ "esma-csv": {
+  "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+  "horaUtc": "2026-12-16T13:49:27Z",
+  "http": 200,
+  "archivo": "fuentes/esma-csv.txt",
+  "sha256": "e7229c7854e7e6329b18d60f307a672b4c18dda2868ef9fb6f920a08b5cec4b4",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión",
+  "sha256Lectura": "7d631b32599a76967c1b0538f1b40d14bfa07bbc2360c2ae07c7ac15c52fa53d"
+ },
+ "kr-sixpdf": {
+  "url": "https://sppdownloaddocumentservice.l-p-a.com/api/DownloadDocument/UPI/CH1588667217/BF%20Final%20Terms%20AND%20Summary%20(PDF)",
+  "horaUtc": "2026-12-16T13:55:54Z",
+  "http": 200,
+  "archivo": "fuentes/kr-sixpdf.txt",
+  "sha256": "1c1e284a51e23b6c94243a43e4575c7606c45514319f5cea0d195d0812cbcfd8",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión",
+  "sha256Lectura": "2fc643fa0dad5c5b948e0cd4b4c180cb3b8e20c95e16e43ad82d13dd927e5d51"
+ },
+ "lynxcap-terminos": {
+  "url": "https://lynxcapinvestments.com/build/token/img/Final%20Terms%20LCL%20Opp%203_Tokens%20AC_rtl_exec.pdf",
+  "horaUtc": "2026-12-16T13:55:57Z",
+  "http": 200,
+  "archivo": "fuentes/lynxcap-terminos.txt",
+  "sha256": "95ac4395b9b1bf244a0bc28a226c523a74de6f4a7a92455fa104b3d1d7e53df8",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión",
+  "sha256Lectura": "b76d51d0c3306d0313d68b7c6e9766ecc386d62522d41c60cf57cef0448cbd1a"
+ }
+}

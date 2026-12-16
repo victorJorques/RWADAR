@@ -1,0 +1,44 @@
+{
+ "franklin-sg-c": {
+  "url": "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866",
+  "horaUtc": "2026-12-16T13:42:42Z",
+  "http": 200,
+  "archivo": "fuentes/franklin-sg-c.txt",
+  "sha256": "a56b10ac213bf619dfa233cbaedcc01f4b5e562cbd0847ecc488c1f2be545f99",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hinc-web-c": {
+  "url": "https://securitize.io/hinc",
+  "horaUtc": "2026-12-16T13:42:36Z",
+  "http": 200,
+  "archivo": "fuentes/hinc-web-c.txt",
+  "sha256": "166482af8c3507232542dabb1be69313e960eacbf7ac7711fb1ce2cd114e708c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "prosegur-es-c": {
+  "url": "https://es.prosegurdigitalgold.com/",
+  "horaUtc": "2026-12-16T13:42:49Z",
+  "http": 200,
+  "archivo": "fuentes/prosegur-es-c.txt",
+  "sha256": "db53282ae80a06c45300e872309c4fa2d0970479b690f3d9a55042b9a9cfefe4",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "7fd9bdcab7a9d495ce8cade817c931d4c38271412e28427e9f86239ab7a5dfbe"
+ },
+ "hinc-web-15": {
+  "url": "https://securitize.io/hinc",
+  "horaUtc": "2026-12-16T13:47:34Z",
+  "http": 200,
+  "archivo": "fuentes/hinc-web-15.txt",
+  "sha256": "e159acc58180456fc4cbd7d11288adf09e107fa5818f85fee0b95be005509695",
+  "nota": "texto visible con Chromium, sin sesión, tras 15 segundos",
+  "sha256Lectura": "06253c5f66e558e8e558666d3aee90c769b6500450592cfa443830aa234857c6"
+ },
+ "adgm-btech": {
+  "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+  "horaUtc": "2026-12-16T13:47:49Z",
+  "http": 200,
+  "archivo": "fuentes/adgm-btech.txt",
+  "sha256": "ab8c0082c32c084eb9e91d9ba6427015afeb44e1c6c884119bd5cd64578da146",
+  "nota": "texto visible con Chromium, sin sesión, tras elegir el emisor «BTech» en el buscador de la página"
+ }
+}

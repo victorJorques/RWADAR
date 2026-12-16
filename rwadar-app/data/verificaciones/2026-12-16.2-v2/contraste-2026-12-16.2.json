@@ -1,0 +1,220 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-16",
+  "etiqueta": "2026-12-16.2",
+  "revisionAnterior": "c521da8e-8d5c-99f3-7737-79279c9b6b8d",
+  "revisionNueva": "c8af04ea-0288-6d66-fed5-e0f8be7b40c7",
+  "decision": "Entrega 2026-12-16.2, la segunda del 16/12/2026, del paquete V4 verificado ese día. Entran 3 plataformas en el radar: Binance Exchange · bStocks (certificados de BTech sobre acciones, en la plataforma de ADGM), DCP · DCJPY (depósitos tokenizados de bancos japoneses, para empresas) y OpenAssets (infraestructura para que bancos e instituciones emitan activos tokenizados). Entra 1 oferta: el fondo monetario en dólares de Franklin Templeton (Singapur) a través de Tokinvest, para inversores elegibles de Emiratos, abierto desde julio de 2026 y no lanzado ese día. Se releen o corrigen 21 ofertas publicadas con lo que dicen ese día sus fuentes. EX.IO y OSL actualizan sus textos del radar, con 4 fuentes nuevas. De Cartagena 16 cambia solo su aviso de estado, porque la web de Hausera marca la preventa como abierta; no cambian su fecha ni su vigencia. Las 360 fuentes del radar se leyeron esa misma mañana. No entran las condiciones de JX ni las relecturas de Liqi y mTBILL, porque sus webs respondieron con una comprobación de seguridad que no se elude; Liqi, mTBILL y Cartagena 16 caducan al final del 16/12. El resto de lo que no entra, con su motivo, está en altas.json.",
+  "archivos": {
+    "altas.json": "d6e2ac49dcd7bd354c538aae1036af277089b052b7f92004702098c424ad508d",
+    "cambios-radar.json": "30ad2d68c5a59094bd41c30841ad994d54703d9d702954a29fab28181804ff10",
+    "radar-contraste-2026-12-16.json": "027b7b84586c2f368a57add928b10aa79ac6ef5d2e56bc4fdc09b37dbed69125",
+    "fuentes/lecturas-binance-mercado.json": "629268c476ab94bab4957c757eb21e90e9313f3ae9a22f52e22e383a070e3b93",
+    "fuentes/lecturas-completas.json": "dc9336ea8fa4d8ba872b856a1b46e1a4d157d20415073a8670e3b77f832685f9",
+    "fuentes/lecturas-completas2.json": "2bb047c7852864131610ba7fffb3b64a51145dc267cbf54490ca7496d3a0062f",
+    "fuentes/lecturas-curl.json": "3977c1369d9a79e86457d089019cc3fb8ab2c1aef7b02c0c792b224b389813a6",
+    "fuentes/lecturas-hk.json": "f5e5b6b59f4fc042be8209121f10b3e003cf51663476821efa629e7377190c2b",
+    "fuentes/lecturas-kraken.json": "3d77790c5277c3d8438178afa8bccb35e945791a4d52706058d063bcc61cd4b6",
+    "fuentes/lecturas-noticias.json": "e7fd04e9c13cb9bbd7e661a35b313cb6e5d06298ebf57a517eaed92c3a85be57",
+    "fuentes/lecturas-otras.json": "707aba4b74cfdc623aa8c7c2f31af3d8682244724c0405ee6c73b40b657fd201",
+    "fuentes/lecturas-plataformas.json": "c7a72a2fbf19b4ecf30240b052ce06ccf95bdac73ec376f193cdb1aa546d6756",
+    "fuentes/lecturas-registros.json": "2a103f41ef5a654e8562de7f114be959ef0c50d97f9e2765721d55f09d4db17a",
+    "fuentes/lecturas-tokinvest.json": "16cdf7bcc565e8ebb1845220336d949899d3921ba012d32973c46e0a4cdd68b2",
+    "fuentes/lecturas-varias.json": "56d188150ce85901626f4c463b99b2bd7d491dc5268a05281a35dccda47c0dec",
+    "fuentes/lecturas-varias2.json": "18720c0e5ba08da0e1fe2e7297d57f500e8431dc056908015e1aee08bc051c79"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "binance-exchange-bstocks",
+      "dcp-dcjpy",
+      "openassets"
+    ],
+    "ofertas": [
+      "tokinvest-franklin-onchain-usd-sgbenji"
+    ]
+  },
+  "actualizaciones": [
+    "blackrock-hkd-digital-liquidity",
+    "osl-taikang-kaitai-usd-mmf",
+    "exio-ustnt-bonos-tesoro-eeuu",
+    "hashkey-grbenji",
+    "schindlersx-silverbits-slvr",
+    "securitize-hinc",
+    "prosegur-digital-gold",
+    "robinhood-classic-stock-tokens",
+    "kraken-xstocks",
+    "aktionariat",
+    "tokinvest-lynxcap-bono",
+    "tokinvest-great-hampton-street",
+    "tokinvest-lingote-plata-record",
+    "superstate-invesco-iroxx",
+    "amundi-core-stoxx-europe-600-tokenizada",
+    "hsbc-hkd-money-fund-class-sd",
+    "hwk-1365-zukunftsanleihe",
+    "franklin-onchain-euro-liquidity",
+    "tohkn-iber1",
+    "tohkn-mmlti1",
+    "tohkn-rncrrev"
+  ],
+  "notas": {
+    "blackrock-hkd-digital-liquidity": "Mínimos leídos en los documentos oficiales: 10 HKD en las clases D OnChain (1 HKD después) y 10.000.000 HKD en la I OnChain, institucional. Sin mercado secundario.",
+    "osl-taikang-kaitai-usd-mmf": "La política del fondo admite depósitos a corto plazo e instrumentos monetarios de calidad. Segundo canal del mismo fondo: EX.IO (TKUSD, clase T-USD), desde 1 USD.",
+    "exio-ustnt-bonos-tesoro-eeuu": "Las dos series, con su enlace (USTNT-A56 y USTNT-B44). El plazo de unos 3 días hábiles cuenta desde que el custodio cobra la venta de los bonos.",
+    "hashkey-grbenji": "Segundo canal del mismo fondo: EX.IO lista la clase AB (Ddis) USD, solo para profesionales y sin mínimo público. La nota de HashKey ya no está en su web (404): se cita la copia de PR Newswire.",
+    "schindlersx-silverbits-slvr": "Fuera el precio del 28/11: el mínimo es 1 token SLVR y el precio, que cambia con la plata, se mira en el emisor.",
+    "securitize-hinc": "La página excluye por ahora a particulares, fideicomisos y herencias de EE. UU.; T+1 es un objetivo y la misma página da dos horas límite distintas.",
+    "prosegur-digital-gold": "Servicio en España y extensión anunciada al resto de la UE y al Reino Unido, sujeta al alta. El contrato del 01/11/2026 cambia la referencia del precio: EURXAU Gold Price en lugar de LBMA.",
+    "robinhood-classic-stock-tokens": "Tras vender, el saldo se reutiliza al momento, pero la retirada al banco espera al siguiente día hábil tras la liquidación. El registro del Banco de Lituania respondió 403: se quita de las fuentes.",
+    "kraken-xstocks": "Aclarado que los dividendos del subyacente se reinvierten en tokens y no se pagan en efectivo. Folleto y suplemento, leídos en la web del emisor; la licencia, en el documento de riesgos del vendedor.",
+    "aktionariat": "Última operación entre accionistas: 06/12/2026 a 6,20 CHF. Emisor a 7,25 CHF; libro 5,01 / 6,20 ZCHF y 0 CHF negociados en 24 horas.",
+    "tokinvest-lynxcap-bono": "Cupón contractual del 10 % fijo anual, vencimiento 15/05/2030 y 10.200 € con la comisión del 2 %. Apertura del canal en revisión por páginas contradictorias de Tokinvest.",
+    "tokinvest-great-hampton-street": "102.000 AED con la comisión del 2 %; el mercado secundario está anunciado, pero el portal dice que aún no está disponible.",
+    "tokinvest-lingote-plata-record": "La prima del 15 % del lingote y la comisión de entrada del 2 % van por separado; mercado secundario sin abrir.",
+    "superstate-invesco-iroxx": "Cifras a 14/12/2026: patrimonio de 4.883.907 USD (antes 10.093.016) y 3,83 % SEC a 7 días. Condiciones, sin cambios.",
+    "amundi-core-stoxx-europe-600-tokenizada": "Releída: Amundi sigue sin publicar quién puede comprar la clase tokenizada, el mínimo ni el reembolso.",
+    "hsbc-hkd-money-fund-class-sd": "Releída: desde 100 HKD en HSBC RedCoin, solo para clientes elegibles de HSBC en Hong Kong.",
+    "hwk-1365-zukunftsanleihe": "Releída: 8,00 % fijo, oferta hasta el 30/04/2027 como mucho. El emisor no publica cuánto lleva captado ni si admite España.",
+    "franklin-onchain-euro-liquidity": "Releída: sigue siendo un anuncio, sin canal de contratación publicado para particulares.",
+    "tohkn-iber1": "Releída: 7,00 % fijo del primer tramo. La lista de países restringidos de TOHKN sigue sin existir (404).",
+    "tohkn-mmlti1": "Releída: 6,20 % fijo del primer tramo. La lista de países restringidos de TOHKN sigue sin existir (404).",
+    "tohkn-rncrrev": "Releída: ingresos por la venta de las viviendas, TIR solo como objetivo. La lista de países restringidos de TOHKN sigue sin existir (404)."
+  },
+  "descartes": {
+    "holland-greentech": "La ficha de Invesdor dice que termina hoy, sin hora, y muestra más captado que su máximo: no se puede dar por abierta.",
+    "bstocks-byd-gigadevice-pop-mart": "Es compraventa entre usuarios en Binance, no una suscripción ni una ronda: va como noticia y en la plataforma, no como oferta.",
+    "liqi-tramos-en-captacion": "tokens.liqi.com.br volvió a responder 403 (comprobación anti-bots de Cloudflare) el 16/12/2026. No se elude: su ficha no se re-fecha y caduca hoy.",
+    "mtbill-relectura": "midas.app y docs.midas.app respondieron 403 el 16/12/2026. No se elude: la ficha de mTBILL no se re-fecha y caduca hoy.",
+    "jx-condiciones-hashkey-earn": "support.hashkey.com respondió 403 (comprobación de seguridad) el 16/12/2026: el mínimo, las comisiones y los plazos de JX del paquete no se han podido leer en su fuente y no entran."
+  },
+  "retiradas": [],
+  "cierres": {},
+  "cambiosRadar": [
+    "ex-io",
+    "osl"
+  ],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": true,
+  "lecturasNoValidas": [
+    {
+      "id": "grbenji-hashkey",
+      "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "jx-hashkey",
+      "url": "https://support.hashkey.com/hc/en-gb/articles/63939550989593-HashKey-Earn-Channel-Lists-SBI-Japan-High-Dividend-Equity-Strategy-Token-JX",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "jx-sbi",
+      "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kr-cysec",
+      "url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/45914/",
+      "http": 500,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kr-mfsa1",
+      "url": "https://www.mfsa.mt/wp-content/uploads/2026/05/Backed-Assets-JE-Limited-Base-Prospectus-Document-dated-08-May-2026.pdf",
+      "http": 403,
+      "nota": "error: Command failed: pdftotext -layout C:\\Users\\vcicr\\RWADAR\\.claude\\worktrees\\ciclo-20261216-2\\rwadar-app\\data\\verificaciones\\2026-12-16.2-v2\\fuentes\\.kr-mfsa1.pdf -"
+    },
+    {
+      "id": "kr-mfsa2",
+      "url": "https://www.mfsa.mt/wp-content/uploads/2026/10/Backed-Assets-JE-Limited-Second-Supplement-Document-dated-29-September-2026.pdf",
+      "http": 403,
+      "nota": "error: Command failed: pdftotext -layout C:\\Users\\vcicr\\RWADAR\\.claude\\worktrees\\ciclo-20261216-2\\rwadar-app\\data\\verificaciones\\2026-12-16.2-v2\\fuentes\\.kr-mfsa2.pdf -"
+    },
+    {
+      "id": "bstocks-margen",
+      "url": "https://www.binance.com/en/support/announcement/detail/026dbe76b4b54807b7b0d24f280fefa9",
+      "http": 405,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "bstocks-nuevas",
+      "url": "https://www.binance.com/en-AU/support/announcement/detail/76891cfccabb4c3fa3072eac817fddce",
+      "http": 202,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "liqi-tokens",
+      "url": "https://tokens.liqi.com.br/tokens",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "mtbill-docs",
+      "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "mtbill-web",
+      "url": "https://midas.app/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "bstocks-learn",
+      "url": "https://www.binance.com/en/learn/bstocks",
+      "http": 202,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "grbenji-soporte",
+      "url": "https://support.hashkey.com/hc/en-gb/articles/61275900958105-HashKey-Earn-Channel-Lists-Franklin-OnChain-U-S-Government-Liquidity-Fund-grBENJI",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kr-cysec2",
+      "url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/45914/",
+      "http": 500,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "tohkn-restricted",
+      "url": "https://www.tohkn.com/legal/restricted",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "xstocks-legal",
+      "url": "https://xstocks.fi/legal",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "hinc-nota",
+      "url": "https://investors.securitize.io/news/news-details/2026/Securitize-and-Neuberger-Launch-New-Tokenized-Fixed-Income-Fund/default.aspx",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "esma-casp",
+      "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+      "http": 0,
+      "nota": "error: page.goto: Download is starting"
+    },
+    {
+      "id": "robin-lb",
+      "url": "https://www.lb.lt/en/sfi-financial-market-participants/robinhood-europe-uab",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 48,
+    "secundario": 25,
+    "en_camino": 4
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-16T13:34:37Z – 2026-12-16T13:34:43Z"
+}

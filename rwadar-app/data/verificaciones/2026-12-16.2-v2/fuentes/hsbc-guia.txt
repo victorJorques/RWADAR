@@ -1,0 +1,205 @@
+ATM security reminder
+Close
+
+Report unauthorised ATM withdrawals immediately. Customers who safeguard their cards and personal details will not be held liable. The default overseas ATM withdrawal limit is zero unless changed; you can set it to zero via the HSBC HK App, at a local ATM or by calling us.
+
+We use cookies to give you the best possible experience on our website. By continuing to browse this site, you give consent for cookies to be used. For more details please read our Cookie Policy.
+
+
+close cookie banner
+Skip page header and navigation
+Personal
+Business
+HSBC Private Bank
+List of languages
+English 
+Log on 
+Banking
+Accounts & Services
+Borrowing
+Cards & Loans
+Investing
+Securities & Currency Exchange
+Insurance
+Protection & Planning
+Insights
+Analysis & Market Data
+Offers
+Latest Rewards
+HSBC HK 
+Investments 
+Products 
+Unit Trusts 
+Guide to tokenised funds
+Guide to tokenised funds
+Tokenised funds bring digital speed to traditional investing. Read on to learn how they work and how you can get started.
+
+Take me straight to:
+
+What are tokenised funds?
+How does tokenisation work?
+What are the key risks of tokenised funds?
+Why invest in tokenised funds?
+Tokenised share class vs traditional share class
+How to trade tokenised funds with HSBC
+Glossary
+What are tokenised funds?
+
+Tokenised funds are traditional investment funds in digital form. Instead of holding units in the usual way, you hold a digital token on a blockchain. A tokenised money market fund is an example.
+
+Same fund, new technology
+
+Despite the new technology, tokenised funds are still funds at their core. They have clear investment objectives, like any other fund. The main difference is how your ownership is recorded and transferred. That said, fund tokenisation does bring new risks, including operational, legal, and technological risks.
+
+Note that the fund features in the HSBC HK App are subject to terms and availability.
+
+How does tokenisation work?
+
+Tokenisation of assets is a new way to record who owns what. It's built on distributed ledger technology (DLT).
+
+What stays the same?
+
+The fund's nature, investment objective, underlying assets and performance remain unchanged.
+
+What changes?
+
+Fund tokenisation changes how ownership of securities is recorded and transferred. It moves records from paper or central systems to DLT.
+
+What are the key risks of tokenised funds?
+
+Tokenisation introduces its own set of risks on top of the usual fund risks. These include:
+
+Technology and cybersecurity risks
+Operational, legal and regulatory risks
+Custody and third-party service provider risks, including issues with the platform, network availability, or smart contract vulnerabilities
+
+These risks could lead to delays, suspension, errors, or restrictions in dealing, valuation, transfer or settlement. In a worst case scenario, you may suffer a complete loss. Always read the relevant offering documents before you invest.
+
+Why invest in tokenised funds?
+
+Tokenised funds offer a few key benefits for investors in Hong Kong:
+
+Faster settlement
+
+By using digital tokens and automated workflows, a tokenised asset can cut the time it takes to settle a trade.
+
+Lower entry point
+
+You can access tokenised funds with as little as HKD100 (paid with RCHKD100). This makes it easier to begin, even if you're new to investing.
+
+To learn more about RCHKD, visit the stablecoins product page.
+
+Secure digital holdings
+
+Your fund holdings are shown as digital tokens. They're kept safe on a blockchain or DLT network.
+
+Tokenised share class vs traditional share class
+What's the difference?
+Feature	Tokenised share class	Traditional share class
+Exposure to underlying assets	Same underlying portfolio as other share classes	Same underlying portfolio as other share classes
+Transfer and settlement	Potentially faster and more automated	Usually involves multiple intermediaries and takes more time
+Record of ownership	
+
+Official ownership records can be kept on-chain or off-chain, based on how each tokenised fund is set up
+
+	Registrar keeps the official record
+Dividend policy	
+Accumulating, distributing, or not applicable
+Some structures support more frequent dividend payments, such as a daily dividend payout
+	
+
+Accumulating, distributing, or not applicable
+
+
+Minting and burning	
+
+Subscription and redemption usually mean tokens are minted or burned, with matching updates made to the official register
+
+	
+New units are created or cancelled through the transfer agent's normal process of subscription and redemption
+No minting or burning involved
+
+Tokenisation agent	Typically appointed to manage the tokenisation arrangement	Not applicable
+How to trade tokenised funds with HSBC
+
+You can trade tokenised funds in the HSBC HK App. To subscribe and settle, you need to use HSBC RedCoin.
+
+This creates a fully digital process. Your payment, order confirmation and unit issuance happen together in one seamless transaction.
+
+Key takeaway
+
+Tokenised funds combine the features of traditional funds with the speed of blockchain. You get faster settlement, a lower entry cost, and full digital access through the HSBC HK App.
+
+Bear in mind that tokenisation adds risks that may stop trades or cause a total loss. Read the terms and understand the risks before you invest.
+
+Glossary
+Distributed ledger technology (DLT)
+A shared digital record of transactions, kept up to date across a network.
+Burning
+Destroying tokens or removing them from supply so they can no longer be used.
+Minting
+Making or issuing new fund tokens.
+On-chain
+Actions logged and checked on a blockchain.
+Off-chain
+Actions that take place outside a blockchain.
+
+Did you find this article useful?
+
+Yes
+No
+Back to top
+ 
+Learn more about
+HSBC investment products 
+Share
+Facebook This link will open in a new window
+ 
+X (Twitter) This link will open in a new window
+ 
+LinkedIn This link will open in a new window
+ 
+email
+Related articles
+Your beginner's guide to investing 
+Look at investment basics to see if investing is the right path for you.
+Investment risk: what is it and how does it affect you? 
+Explore the risks that come with different asset classes, so you can decide on the products best suited to your risk profile.
+How to build your investment portfolio 
+Not sure how to decide on asset allocation? Explore the key basics of building your portfolio.
+Disclaimers
+
+The information is not and should not be construed as an offer to buy or sell any investment products, and should not be considered as investment advice. You should carefully consider whether any investment products are appropriate in view of your investment experience, objectives, financial resources and relevant circumstances.
+
+ 
+
+Investment involves risk. Investors should not only base on this material alone to make investment decisions. Please refer to the offering documents of the respective funds for details, including risk factors. The price of units or shares and the income from them may go down as well as up and any past performance figures shown are not indicative of future performance. The information contained on this website is intended for Hong Kong residents only and should not be construed as a distribution, an offer to sell, or a solicitation to buy any securities in any jurisdiction where such activities would be unlawful under the laws of such jurisdiction, in particular the United States of America. Please refer to the unit trust disclaimer for further important details.
+
+ 
+
+The contents of this page have not been reviewed by the Securities and Futures Commission.
+
+ 
+
+Issued by the Hongkong and Shanghai Banking Corporation Limited
+
+Contact HSBC
+Write, call or send a message 	
+Find a branch
+And your nearest Express Banking location 	
+Help and Support
+See FAQs, forms and fees & charges 	
+About HSBC
+Careers, media, investor and corporate information 
+Privacy and Security
+Terms of Use
+Online Security
+Regulatory Disclosures
+More
+
+© Copyright. The Hongkong and Shanghai Banking Corporation Limited  2002-2026. All rights reserved
+
+
+This website is designed for use in Hong Kong. Cross-border disclosure
+Cross-border disclosure This link will open in a new window
+

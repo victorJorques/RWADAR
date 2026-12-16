@@ -1,0 +1,271 @@
+{
+ "fecha": "2026-12-16",
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "tokinvest-franklin-onchain-usd-sgbenji",
+    "tipo": "rendimiento",
+    "titulo": "Franklin OnChain USD: fondo monetario en dólares, vía Tokinvest (Emiratos)",
+    "plataformaSlug": "tokinvest",
+    "plataformaNombre": "Tokinvest",
+    "categoria": "Tesoro y fondos",
+    "pais": "AE",
+    "resumen": "Fondo monetario en dólares de Franklin Templeton registrado en Singapur, a través de Tokinvest y para inversores elegibles de Emiratos. Desde 100.000 USD, con una comisión de suscripción del 0,10 %. Compras tokens de Tokinvest respaldados por participaciones del fondo, no las participaciones.",
+    "url": "https://tokinvest.capital/case-studies/franklin-templeton",
+    "cta": "Ver fuente",
+    "imagenAlt": "Franklin OnChain USD: fondo monetario en dólares, vía Tokinvest (Emiratos)",
+    "verificadaEl": "2026-12-16",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "100.000 USD (367.250 AED de base); comisión de suscripción del 0,10 %"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "Franklin Templeton (Templeton Asset Management Ltd, Singapur)"
+     },
+     {
+      "etiqueta": "Clase",
+      "valor": "A de acumulación en USD, ISIN SGXZ71843866; lanzada el 18/09/2025"
+     },
+     {
+      "etiqueta": "Gastos del fondo",
+      "valor": "Tope del 0,20 % al año"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Cada día hábil, a valor liquidativo; Tokinvest da plazos de pago distintos según la página"
+     },
+     {
+      "etiqueta": "Custodia",
+      "valor": "Fondo: DB International Trust (Singapur). Tokens de Tokinvest: Hex Trust"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Solo para inversores elegibles de Emiratos que pasen el alta de Tokinvest; no para personas de EE. UU. Desde España, sin confirmar.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Compras un token de Tokinvest respaldado por participaciones del fondo, no las participaciones: dependes también de Tokinvest.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Un fondo monetario no es un depósito ni está asegurado: puedes perder dinero, y el cambio entre el dólar y tu moneda también cuenta.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Si en un día se pide retirar más del 10 % de la clase, el fondo puede dejar el resto para el día siguiente, y puede suspender los reembolsos.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Mercado secundario anunciado, todavía no disponible según el portal.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     },
+     {
+      "texto": "Canal regulado en Dubái (VARA) y fondo de Singapur. No tiene folleto ni KID europeos y la CNMV no lo supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-16"
+     }
+    ],
+    "fuentesActuales": [
+     "https://tokinvest.capital/case-studies/franklin-templeton",
+     "https://portal.tokinvest.capital/asset/edff764f-401b-4647-a70f-b57e7c596325/details",
+     "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-16",
+    "descripcion": "El Franklin OnChain U.S. Dollar Short-Term Money Market Fund es un fondo monetario de Singapur que gestiona Franklin Templeton: pone el dinero en instrumentos en dólares a corto plazo y acumula lo que gana en el valor de cada participación, sin reparto. Tokinvest lo distribuye en Emiratos con su licencia de VARA desde julio de 2026 y admite suscripciones cada día de negociación, con órdenes hasta las 15:00 de Dubái. Se entra desde 100.000 USD, en dírhams (367.250 AED de base), con un 0,10 % de comisión de suscripción; el cambio de moneda lo paga Tokinvest. Los gastos del fondo tienen un tope del 0,20 % al año. Qué se adquiere: tokens de Tokinvest que siguen, uno a uno, participaciones de la clase A (ISIN SGXZ71843866) que Tokinvest mantiene; no eres titular de los tokens sgBenji ni apareces en el registro del fondo.",
+    "fuentes": [
+     "https://tokinvest.capital/case-studies/franklin-templeton",
+     "https://portal.tokinvest.capital/asset/edff764f-401b-4647-a70f-b57e7c596325/details",
+     "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Tokinvest (distribuidor con licencia de VARA)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Franklin Templeton Investments VCC (Singapur)"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Tokens de Tokinvest respaldados uno a uno por participaciones de la clase A; no los tokens sgBenji ni una inscripción en el registro del fondo"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "Fondo en USD; se entra y se sale en AED"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "ISIN SGXZ71843866"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 16/12/2026",
+      "valor": "Abierta cada día de negociación desde julio de 2026",
+      "fechaDato": "2026-12-16",
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://tokinvest.capital/case-studies/franklin-templeton",
+      "alcance": "Página de Tokinvest sobre el fondo: «The fund went live on Tokinvest in July 2026 and is open for subscriptions on any dealing day.»"
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "0,10 % de cada suscripción; gastos del fondo con tope del 0,20 % al año",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://tokinvest.capital/case-studies/franklin-templeton",
+      "alcance": "Página de Tokinvest: «Total expense ratio 0.20% a year, capped». El cambio entre AED y USD lo paga Tokinvest, según el portal."
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Tokens de Tokinvest, no los sgBenji del fondo",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://tokinvest.capital/case-studies/franklin-templeton",
+      "alcance": "Página de Tokinvest: «Investors on Tokinvest do not hold sgBenji tokens directly or appear on the fund’s on-chain register.»"
+     },
+     {
+      "etiqueta": "Fondo y clase",
+      "valor": "Clase A (acc) USD, ISIN SGXZ71843866, desde el 18/09/2025",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866",
+      "alcance": "Ficha del fondo en Franklin Templeton Singapur. Su mínimo y su comisión de entrada son los de otros canales, no los de Tokinvest."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 100.000 USD (367.250 AED de base); comisión del 0,10 %",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://tokinvest.capital/case-studies/franklin-templeton",
+      "alcance": "Página de Tokinvest: «The minimum investment through Tokinvest is USD 100,000, and we charge a 0.10% subscription fee.» El portal añade el equivalente en dírhams: «Minimum investment from AED 367,250»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: Tokinvest lo ofrece a inversores elegibles de Emiratos",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://tokinvest.capital/case-studies/franklin-templeton",
+      "alcance": "Página de Tokinvest: «Franklin Templeton’s tokenised US dollar money market fund is now available to investors in the UAE through our VARA-licensed platform»."
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Cada día hábil, a valor liquidativo; el pago tarda desde 2 días hábiles hasta unos 9, según la página",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-16",
+      "fuente": "https://portal.tokinvest.capital/asset/edff764f-401b-4647-a70f-b57e7c596325/details",
+      "alcance": "El portal dice unos 7 días hábiles desde que el fondo acepta la orden y hasta T+9 para verlo en la cuenta; la página del fondo en Tokinvest, «settlement T+2 or longer». No hay un plazo único."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "US"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "AE"
+       ],
+       "requisito": "Ser inversor elegible en Emiratos y superar el alta de Tokinvest",
+       "requisitoEn": "Be an eligible investor in the UAE and pass Tokinvest’s onboarding"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://tokinvest.capital/case-studies/franklin-templeton",
+       "titulo": "Tokinvest · Franklin Templeton",
+       "literal": "Franklin Templeton’s tokenised US dollar money market fund is now available to investors in the UAE through our VARA-licensed platform",
+       "consultadaEl": "2026-12-16"
+      },
+      {
+       "url": "https://tokinvest.capital/case-studies/franklin-templeton",
+       "titulo": "Tokinvest · Franklin Templeton · EE. UU.",
+       "literal": "Not available to U.S. persons",
+       "consultadaEl": "2026-12-16"
+      }
+     ],
+     "nota": "Tokinvest lo ofrece a inversores elegibles de Emiratos que superen su alta; no a personas de EE. UU. No dice si admite a inversores de España ni de otros países: sin confirmar.",
+     "notaEn": "Tokinvest offers it to eligible investors in the UAE who pass its onboarding; not to US persons. It does not say whether investors from Spain or other countries are accepted: unconfirmed.",
+     "verificadaEl": "2026-12-16"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-16",
+    "anadidaEl": "2026-12-16",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lo distribuye Tokinvest con su licencia de VARA (Dubái), no un supervisor de la UE; no está inscrita en la CNMV.",
+     "fuente": {
+      "titulo": "Tokinvest · Franklin Templeton",
+      "url": "https://tokinvest.capital/case-studies/franklin-templeton"
+     },
+     "consultadaEl": "2026-12-16"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "La documentación es de Singapur y de Emiratos, en inglés; no hay KID europeo para este canal.",
+     "fuente": {
+      "titulo": "Tokinvest · Franklin Templeton",
+      "url": "https://tokinvest.capital/case-studies/franklin-templeton"
+     },
+     "consultadaEl": "2026-12-16"
+    },
+    "minimoCorto": "100.000 USD",
+    "salidaCorta": "Reembolso cada día hábil",
+    "puntos": [
+     {
+      "texto": "Gestora conocida: Franklin Templeton",
+      "fuente": {
+       "titulo": "Franklin Templeton Singapur · ficha del fondo",
+       "url": "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  }
+ ],
+ "textosEnOfertas": {},
+ "noEntran": {
+  "holland-greentech": "La ficha de Invesdor dice que termina hoy, sin hora, y muestra más captado que su máximo: no se puede dar por abierta.",
+  "bstocks-byd-gigadevice-pop-mart": "Es compraventa entre usuarios en Binance, no una suscripción ni una ronda: va como noticia y en la plataforma, no como oferta.",
+  "liqi-tramos-en-captacion": "tokens.liqi.com.br volvió a responder 403 (comprobación anti-bots de Cloudflare) el 16/12/2026. No se elude: su ficha no se re-fecha y caduca hoy.",
+  "mtbill-relectura": "midas.app y docs.midas.app respondieron 403 el 16/12/2026. No se elude: la ficha de mTBILL no se re-fecha y caduca hoy.",
+  "jx-condiciones-hashkey-earn": "support.hashkey.com respondió 403 (comprobación de seguridad) el 16/12/2026: el mínimo, las comisiones y los plazos de JX del paquete no se han podido leer en su fuente y no entran."
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "bstocks-adgm": {
+  "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+  "horaUtc": "2026-12-16T13:38:30Z",
+  "http": 200,
+  "archivo": "fuentes/bstocks-adgm.txt",
+  "sha256": "e8b59869a9f64c5602d52b00b6bbe2084cbc1a6b4e213c622fe107a5359c5683",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bstocks-docs": {
+  "url": "https://www.binance.com/en-UZ/about-legal-disclosures/bstocks-digital-securities-documentation-prospectuses",
+  "horaUtc": "2026-12-16T13:38:24Z",
+  "http": 200,
+  "archivo": "fuentes/bstocks-docs.txt",
+  "sha256": "f38aa59786bfef54e1e30f25cc04f4658575d63d1ff6ba79c3b24919eda023df",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bstocks-learn": {
+  "url": "https://www.binance.com/en/learn/bstocks",
+  "horaUtc": "2026-12-16T13:38:18Z",
+  "http": 202,
+  "archivo": "fuentes/bstocks-learn.txt",
+  "sha256": "41fcf8e4debb9319a7c43ec2ac1f06f2ad6a9faa4bbc36bd2fb4369f373b7b29",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "dcjpy-nota": {
+  "url": "https://www.dcjpy.com/en/pressrelease/pr-20261216.html",
+  "horaUtc": "2026-12-16T13:38:42Z",
+  "http": 200,
+  "archivo": "fuentes/dcjpy-nota.txt",
+  "sha256": "2ab2ce2c611a304676e8c46feaa3c91b0519567883f8139cd6392df6a860afe0",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "2e580c6d941ece6ea612cdca4e646087440d8db206588bde159cbde498a069b8"
+ },
+ "dcjpy-web": {
+  "url": "https://www.dcjpy.com/en/",
+  "horaUtc": "2026-12-16T13:38:37Z",
+  "http": 200,
+  "archivo": "fuentes/dcjpy-web.txt",
+  "sha256": "bd2fa8e0b20984b4219652745f7ad3b4ec06abf433a94f82bac094430beb06fb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "openassets-aws": {
+  "url": "https://www.openassets.to/openassets-tokenization-infrastructure-now-available-in-aws-marketplace/",
+  "horaUtc": "2026-12-16T13:38:50Z",
+  "http": 200,
+  "archivo": "fuentes/openassets-aws.txt",
+  "sha256": "466ec5b7a2e8e1c14b259a0476c6306dd475f6afb92574a0d1c95961667bef1b",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "c66ad86d058d90b9ea548d599a3256b6c51bfe0f79a2c1c99d834a79e301e400"
+ },
+ "openassets-partior": {
+  "url": "https://www.openassets.to/openassets-and-partior-complete-poc-demonstrating-atomic-dvp-with-tokenised-deposits-as-the-settlement-asset/",
+  "horaUtc": "2026-12-16T13:38:55Z",
+  "http": 200,
+  "archivo": "fuentes/openassets-partior.txt",
+  "sha256": "62310ed68c3a85a03236747354c39ac0d9e77972479c2a4498d800521d42f875",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "091538da51f12ccc6b6a5b1ea4af769799a1fa5061f21b24fc13bbccaa867830"
+ },
+ "openeden-exio": {
+  "url": "https://openeden.com/news/openeden-tbill-spot-trading-exio-hong-kong/",
+  "horaUtc": "2026-12-16T13:39:05Z",
+  "http": 200,
+  "archivo": "fuentes/openeden-exio.txt",
+  "sha256": "76facff59f1379c94b5b7a1bb11921ebf534516ac74b09471d0ca49ac4830dfa",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "4435ec8ab3c8281ab73577379bb191a5a177cac5a297d71f84ef8173fe0e7916"
+ },
+ "osl-inmediato": {
+  "url": "https://www.osl.com/en/newsroom/osl-launches-instant-redemption-for-rwa-products-optimizing-liquidity-management-efficiency-for-on-chain-investments",
+  "horaUtc": "2026-12-16T13:39:15Z",
+  "http": 200,
+  "archivo": "fuentes/osl-inmediato.txt",
+  "sha256": "806a6717afe23b10b6a8ce84bf96d234064c69bb5464c4f11f0276ccfff6d7af",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "e89a982a8aacb122acbf1b93c1b27c3b6d95b94ac4f5f63d9c62bc7a960c0ca9"
+ }
+}

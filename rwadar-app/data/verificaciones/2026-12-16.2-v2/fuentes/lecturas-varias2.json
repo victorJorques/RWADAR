@@ -1,0 +1,85 @@
+{
+ "akt-api": {
+  "url": "https://shares.aktionariat.com/api/brokerbotsettings?ticker=DAKS",
+  "horaUtc": "2026-12-16T13:47:03Z",
+  "http": 200,
+  "archivo": "fuentes/akt-api.txt",
+  "sha256": "cac1fb8bca49efa5c73e4a55ba2941e5f3a7b2dedb8d234ebed249aa9b3280d5",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "b704e0f9c7f98d3d6b7739d0add0c49d7717604f21250db2314b42c45e42aeb4"
+ },
+ "akt-raiz": {
+  "url": "https://shares.aktionariat.com",
+  "horaUtc": "2026-12-16T13:46:56Z",
+  "http": 200,
+  "archivo": "fuentes/akt-raiz.txt",
+  "sha256": "3c38cd1c0f91e991371bc4025038a3cc9ab4418acd7b46b98f768783e9043511",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-registro": {
+  "url": "https://storage.googleapis.com/aktionariat/public/77/233613e7-3462-4aa5-b9b2-93d6684305f5/Registration%20Agreement.pdf",
+  "horaUtc": "2026-12-16T13:55:36Z",
+  "http": 200,
+  "archivo": "fuentes/akt-registro.txt",
+  "sha256": "a9471c04906bf0a1ea6c565b911df1a19576b9f0a2be3631ac8be4487c7a8299",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "b6a8e54927fc162db2a0c6eb4a11dc264dc2f6990c4d2abac9f73f179c74a6e6"
+ },
+ "esma-casp": {
+  "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+  "horaUtc": "2026-12-16T13:46:27Z",
+  "http": 0,
+  "archivo": "fuentes/esma-casp.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: page.goto: Download is starting"
+ },
+ "hausera-cnmv": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A86796182&lang=es",
+  "horaUtc": "2026-12-16T13:47:08Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-cnmv.txt",
+  "sha256": "b5190c9142b7245cefa1776568ebb70bc3911fb20dc7b4ee10429244c2e9c79e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "prosegur-condiciones": {
+  "url": "https://app.prosegurdigitalgold.com/#/terms-service",
+  "horaUtc": "2026-12-16T13:46:26Z",
+  "http": 200,
+  "archivo": "fuentes/prosegur-condiciones.txt",
+  "sha256": "3e31453ae3d5abc35452202c388311d64547406007f056bf9343b414c1387b65",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-cnmv": {
+  "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5299",
+  "horaUtc": "2026-12-16T13:46:45Z",
+  "http": 200,
+  "archivo": "fuentes/robin-cnmv.txt",
+  "sha256": "f4db352168cd27ae90fa3d3102e1ec9bdfa2144c1d2908ef31926a8505021751",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-en": {
+  "url": "https://robinhood.com/eu/en/invest",
+  "horaUtc": "2026-12-16T13:46:33Z",
+  "http": 200,
+  "archivo": "fuentes/robin-en.txt",
+  "sha256": "e396c12f54a9108d1a4d97e2a8ba4f7c0f9a818afe256a501ced4cdd53988c21",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-lb": {
+  "url": "https://www.lb.lt/en/sfi-financial-market-participants/robinhood-europe-uab",
+  "horaUtc": "2026-12-16T13:46:50Z",
+  "http": 403,
+  "archivo": "fuentes/robin-lb.txt",
+  "sha256": "0267be4f43d51bb4b4042de748226bf7d6e4eca3ccec76371d2d060ce1fe3139",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-nota": {
+  "url": "https://robinhood.com/newsroom/europe-investment-gap-why-investors-are-turning-to-new-technologies-to-access-markets/",
+  "horaUtc": "2026-12-16T13:46:37Z",
+  "http": 200,
+  "archivo": "fuentes/robin-nota.txt",
+  "sha256": "49ca1e9ead220764620fd058dc25dfcfe3523d76dbe6f20405930915d0e85838",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "d7883dfcdb5a435a1e888c440d245fcfd1fb9a418f10bad40bb3df95a01ed12d"
+ }
+}

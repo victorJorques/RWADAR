@@ -1,0 +1,72 @@
+Recorte de RWAdar: principio del documento y pasajes que se citan; el SHA-256 del texto entero está en sha256Lectura.
+
+16 NOVEMBER 2026
+
+  Prospectus
+
+BlackRock Premier Funds II
+
+BlackRock HKD Digital Liquidity Fund
+(a sub-fund of BlackRock Premier Funds II)
+
+                                            NM1126U-6119023-1/94
+                                                         CONTENTS
+IMPORTANT INFORMATION FOR INVESTORS ........................................................................ III
+DIRECTORY................................................................................................................................ V
+DEFINITIONS ......................................................................................................................
+
+[…]
+
+“Investment Strategy” below
+Base Currency
+Financial Year End                 HKD
+Website
+Classes of Units offered           31 December
+
+                                   www.blackrock.com/hk
+
+                                   As at the date of this Prospectus, the
+                                   following classes are available for the Sub-
+                                   Fund:
+
+                                   • Class I (Distributing)
+                                   • Class I OnChain (Distributing)
+                                   • Class D OnChain (Distributing)
+                                   • Class D OnChain (Accumulating)
+                                   • Class D (Distributing)
+                                   • Class D (Accumulating)
+                                   • Class Core (Distributing)
+                                   • Class X (Distributing)
+                                   • Class X (Accumulating)
+
+Constant Net Asset Value           Classes d
+
+[…]
+
+lows:
+
+    - Distributing Classes will be credited with dividends declared on the Business Day
+         preceding the relevant Dealing Day;
+
+                                                                  79
+
+                                                                                                                                               NM1126U-6119023-84/94
+- Accumulating Classes will be credited with the allocation of income on the relevant
+    Dealing Day.
+
+Investment minima
+
+The following investment minima apply to the Sub-Fund:
+
+                           Minimum initial  Minimum       Minimum  Minimum
+                           subscription     subsequent    holding  redemption
+                                            subscription           amount
+
+Class I (Distributing)     HKD10,000,000    HKD100,000    HKD10    HKD1
+Units                      HKD10,000,000    HKD100,000    HKD10    HKD1
+                           HKD10            HKD1          HKD10    HKD1
+Class I OnChain            HKD10            HKD1          HKD10    HKD1
+(Distributing) Units       HKD10            HKD1          HKD10    HKD1
+                           HKD10            HKD1          HKD10    HKD1
+Class D OnChain            HKD10,000,000    HKD100,000    HKD10    HKD1
+(Distributing) Units       HKD10            HKD1          HKD10

@@ -1,0 +1,886 @@
+
+<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W4BTJFB5" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+Contacto
+Blog
+Sala de Prensa
+Área de cliente
+Contacto
+Blog
+Sala de Prensa
+var marginTopInicial = 0;
+function changeHeight(){
+var bannerHeader = document.getElementsByClassName("bannerHeader")[0];
+if (!bannerHeader) return;
+var bannerHeaderHeight = bannerHeader.getBoundingClientRect().height;
+var pageContent = document.getElementsByClassName("page-content")[0];
+if (!pageContent) return;
+if (marginTopInicial == 0){
+var computedStyle = window.getComputedStyle(pageContent);
+marginTopInicial = parseFloat(computedStyle.marginTop);
+marginTopInicial -= 0;
+}
+var alturaFinal = marginTopInicial + bannerHeaderHeight;
+pageContent.style.marginTop = alturaFinal + "px";
+}
+document.addEventListener("DOMContentLoaded", () => {changeHeight();});
+addEventListener("resize", changeHeight)
+Oro (XAU/EUR):
+3376,51 €
+—
+Última actualización: 14:42
+(function(){
+const root = document.getElementById("psg-oro-ticker");
+if(!root) return;
+// ✅ Magnolia: guard por elemento (evita doble-inyección del bloque)
+if(root.getAttribute("data-psg-init") === "1") return;
+root.setAttribute("data-psg-init","1");
+const elP = document.getElementById("psgOroPrecio");
+const elV = document.getElementById("psgOroVar");
+const elT = document.getElementById("psgOroTime");
+if(!elP || !elV || !elT) return;
+const KEY_LAST = "[recortado]"; // último precio mostrado (EUR/oz)
+const KEY_TIME = "[recortado]"; // hora última actualización
+const TTL_MS = 300000; // cache 5 min
+const FETCH_TIMEOUT_MS = 10000;
+const GREEN = "#00c853";
+const RED = "#ff5252";
+const fmtPrice = n => n.toLocaleString("es-ES",{minimumFractionDigits:2,maximumFractionDigits:2}) + " €";
+const fmtTime = () => new Date().toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"});
+function render(price, pct){
+elP.textContent = isFinite(price) ? fmtPrice(price) : "--";
+if (!isFinite(pct)){
+elV.innerHTML = `<span style="color:#9aa0a6;font-weight:700">—</span>`;
+} else if (pct > 0){
+elV.innerHTML = `<span style="color:${GREEN};font-weight:700">▲ +${pct.toFixed(2).replace('.',',')}%</span>`;
+} else if (pct < 0){
+elV.innerHTML = `<span style="color:${RED};font-weight:700">▼ ${pct.toFixed(2).replace('.',',')}%</span>`;
+} else {
+elV.innerHTML = `<span style="color:#9aa0a6;font-weight:700">— 0,00%</span>`;
+}
+elT.textContent = "Última actualización: " + fmtTime();
+}
+function renderFromCache(){
+const last = parseFloat(localStorage.getItem(KEY_LAST));
+const lastT= localStorage.getItem(KEY_TIME);
+if (isFinite(last) && last > 0){
+elP.textContent = fmtPrice(last);
+elV.innerHTML = `<span style="color:#9aa0a6;font-weight:700">—</span>`;
+elT.textContent = "Última actualización: " + (lastT || "--:--");
+} else {
+elP.textContent = "--";
+elV.innerHTML = `<span style="color:#9aa0a6;font-weight:700">—</span>`;
+elT.textContent = "Última actualización: --:--";
+}
+}
+// ---------- cache helpers ----------
+const cacheKey = k => `psg_oro_${k}`;
+function setCache(k, v){
+try{ localStorage.setItem(cacheKey(k), JSON.stringify({v, t: Date.now()})); }catch(_){}
+}
+function getCache(k){
+try{
+const raw = localStorage.getItem(cacheKey(k));
+if(!raw) return null;
+const o = JSON.parse(raw);
+if(!o || Date.now() - o.t > TTL_MS) return null;
+return o.v;
+}catch(_){ return null; }
+}
+async function fetchJSON(url, ms=FETCH_TIMEOUT_MS){
+const ctrl = new AbortController();
+const timer = setTimeout(()=>ctrl.abort(), ms);
+try{
+const res = await fetch(url,{signal:ctrl.signal,cache:"no-store",headers:{'Accept':'application/json'}});
+if(!res.ok) throw new Error("HTTP " + res.status);
+return await res.json();
+} finally { clearTimeout(timer); }
+}
+// ✅ SAME AS CALCULATOR: gold USD per ounce
+async function getGoldUSD_perOunce(){
+const cached = getCache("gold_usd_oz");
+if (isFinite(cached) && cached > 0) return Number(cached);
+// 1) metals.live -> array [[ts, price], ...]
+try{
+const d = await fetchJSON("https://api.metals.live/v1/spot/gold");
+if (Array.isArray(d) && d.length){
+const last = d[d.length-1];
+const p = Array.isArray(last) ? Number(last[1]) : Number(last && (last.price || last.gold));
+if (isFinite(p) && p > 0){
+setCache("gold_usd_oz", p);
+return p;
+}
+}
+}catch(_){}
+// 2) gold-api -> {price: ...}
+const g = await fetchJSON("https://api.gold-api.com/price/XAU");
+const p2 = Number(g && g.price);
+if (!isFinite(p2) || p2 <= 0) throw new Error("No gold price");
+setCache("gold_usd_oz", p2);
+return p2;
+}
+// ✅ SAME AS CALCULATOR: FX USD -> EUR
+async function getFX_USD_to_EUR(){
+const cached = getCache("fx_usd_eur");
+if (isFinite(cached) && cached > 0) return Number(cached);
+// 1) exchangerate-api.com
+try{
+const d = await fetchJSON("https://api.exchangerate-api.com/v4/latest/USD");
+const r = d && d.rates && Number(d.rates.EUR);
+if (isFinite(r) && r > 0){
+setCache("fx_usd_eur", r);
+return r;
+}
+}catch(_){}
+// 2) fxratesapi.com
+const f = await fetchJSON("https://api.fxratesapi.com/latest?base=USD&symbols=EUR");
+const r2 = f && f.rates && Number(f.rates.EUR);
+if (!isFinite(r2) || r2 <= 0) throw new Error("No FX");
+setCache("fx_usd_eur", r2);
+return r2;
+}
+async function getXauEurPrice_perOunce(){
+// Precio XAU/EUR = (USD/oz) * (EUR por USD)
+const usdPerOz = await getGoldUSD_perOunce();
+const eurPerUsd = await getFX_USD_to_EUR();
+const eurPerOz = usdPerOz * eurPerUsd;
+if (!isFinite(eurPerOz) || eurPerOz <= 0) throw new Error("Invalid EUR/oz");
+return eurPerOz;
+}
+async function update(){
+const prev = parseFloat(localStorage.getItem(KEY_LAST));
+try{
+const price = await getXauEurPrice_perOunce();
+const hasPrev = isFinite(prev) && prev > 0;
+const pct = hasPrev ? ((price - prev)/prev) * 100 : NaN; // primera vez: sin %
+render(price, pct);
+localStorage.setItem(KEY_LAST, String(price));
+localStorage.setItem(KEY_TIME, fmtTime());
+}catch(e){
+renderFromCache();
+}
+}
+// Init + refresh cada 5 minutos (más estable que 60s)
+update();
+setInterval(update, TTL_MS);
+})();
+Compra oro digitalcon la seguridad de Prosegur
+Compra oro con la facilidad de un activo digital.Cada token está respaldado al 100% por oro real y almacenado en bóvedas de alta seguridad de Prosegur.
+ Compra oro ahora 
+ Descubre más 
+Previous
+Next
+BeneficiosEn los últimos cinco años el oro se ha apreciado aproximadamente +87%, reforzando su condición de reserva de valor ante entornos de incertidumbre macro y geopolítica.Preservación de poder adquisitivo en horizontes largos.Diversificación: baja correlación con renta variable, reduce la volatilidad de la cartera.Cobertura en crisis: comportamiento defensivo en episodios de estrés financiero.Liquidez y accesibilidad: mercado profundo y, mediante tokenización, acceso fraccionado y operativo.Nota: rentabilidades pasadas no garantizan resultados futuros; el oro puede mostrar volatilidad en el corto plazo.
+Compra oro digital
+Compra con el líder en seguridad para tu dinero
+Prosegur es sinónimo de confianza y seguridad a nivel mundial. Con décadas de experiencia en la custodia de activos de alto valor, garantizamos que cada token de Prosegur Digital Gold esté protegido con los más altos estándares del mercado.
+Países
+36
+Empleados
++180.000
+Innovando
++45 años
+Adquiere oro digital
+Prosegur cumple 50 años siendo PRO
+Nuestra esencia es ser “Pros”, lo llevamos en el ADN, es parte de nuestra naturaleza. Es lo que nos hace innovar y liderar.Somos los mejores en aquello que nos proponemos. PRO de profesionalidad, proactividad y protección; pro de proyecto y propósito. No tenemos que mirar más allá, en nuestro propio nombre y en los más de 180.000 profesionales que formamos Prosegur, encontramos nuestra esencia. 50 años siendo PRO.
+Descubre más
+Lo mejor del oro físico y digital en un solo lugar
+Confianza de Prosegur
+Con décadas de experiencia en la custodia de activos, Prosegur gestiona integralmente todo el proceso, desde la adquisición del oro hasta su almacenamiento y protección digital en nuestras bóvedas de alta seguridad.
+Oro digital, respaldo físico
+Cada token está respaldado por oro real y verificado mediante auditorías periódicas. La tecnología blockchain garantiza la trazabilidad e inmutabilidad de cada transacción, ofreciendo confianza total a los inversores.
+Costes eficientes
+En el oro físico, adquirir pequeñas fracciones encarece el precio. Con nuestro corte digital, esto no sucede: ofrecemos oro prácticamente al valor de mercado desde cantidades pequeñas.
+Accesible y global
+Accede a tus activos en todo momento y desde cualquier lugar a través de nuestro portal. Consulta el valor de tu inversión en tiempo real desde cualquier dispositivo. Si pierdes tu acceso, nosotros lo recuperamos por ti.
+Liquidez sin restricciones
+Convierte tu oro digital en dinero sin restricciones. Con Prosegur Digital Gold, puedes vender tus tokens cuando quieras y recibir el dinero en tu cuenta bancaria sin intermediarios.
+Regulación y cumplimiento
+Prosegur Digital Gold cumple con certificaciones internacionales y estrictos estándares regulatorios, asegurando un entorno de inversión seguro, fiable y transparente.*
+Haz tu primera compra de oro
++
+Compra o vende en tiempo real
+Con márgenes mínimos​
++
+Date de alta en la plataforma
+app.prosegurdigitalgold.com
++
+Oro de máxima pureza
+Custodiado en las bóvedas de alta seguridad de Prosegur​
++
+Compras Tokens de oro
+1 Token Digital = 1 gramo de oro real. * registrado en blockchain
+#img-tresde .point.pnt_392 {
+top: 75%;
+left: 50%;
+}
+#img-tresde .titulo-tresde.pnt_392 {
+top: calc(75% + 40px);
+left: calc(50% );
+transform: translateX(-101,5px);
+z-index: 0;
+text-align: center;
+}
+#img-tresde .point.pnt_392:hover+.titulo-tresde.pnt_392 {
+opacity: 1;
+z-index: 999;
+}
+@media only screen and (max-width: 768px) {
+#img-tresde .point.pnt_392 {
+top: 75%;
+left: 50%;
+}
+#img-tresde .titulo-tresde.pnt_392 {
+top: calc(75%);
+left: 50%;
+transform: translateX(-105%);
+z-index: 0;
+opacity: 1;
+}
+}
+#img-tresde .point.pnt_393 {
+top: 25%;
+left: 50%;
+}
+#img-tresde .titulo-tresde.pnt_393 {
+top: calc(25% + 40px);
+left: calc(50% );
+transform: translateX(-101,5px);
+z-index: 0;
+text-align: center;
+}
+#img-tresde .point.pnt_393:hover+.titulo-tresde.pnt_393 {
+opacity: 1;
+z-index: 999;
+}
+@media only screen and (max-width: 768px) {
+#img-tresde .point.pnt_393 {
+top: 15%;
+left: 50%;
+}
+#img-tresde .titulo-tresde.pnt_393 {
+top: calc(15%);
+left: 50%;
+transform: translateX(-105%);
+z-index: 0;
+opacity: 1;
+}
+}
+#img-tresde .point.pnt_394 {
+top: 50%;
+left: 25%;
+}
+#img-tresde .titulo-tresde.pnt_394 {
+top: calc(50% + 40px);
+left: calc(25% );
+transform: translateX(-70px);
+z-index: 0;
+text-align: center;
+}
+#img-tresde .point.pnt_394:hover+.titulo-tresde.pnt_394 {
+opacity: 1;
+z-index: 999;
+}
+@media only screen and (max-width: 768px) {
+#img-tresde .point.pnt_394 {
+top: 50%;
+left: 25%;
+}
+#img-tresde .titulo-tresde.pnt_394 {
+top: calc(50%);
+left: 25%;
+transform: translateX(40px);
+z-index: 0;
+opacity: 1;
+}
+}
+#img-tresde .point.pnt_395 {
+top: 50%;
+left: 75%;
+}
+#img-tresde .titulo-tresde.pnt_395 {
+top: calc(50% + 40px);
+left: calc(75% );
+transform: translateX(-73,5px);
+z-index: 0;
+text-align: center;
+}
+#img-tresde .point.pnt_395:hover+.titulo-tresde.pnt_395 {
+opacity: 1;
+z-index: 999;
+}
+@media only screen and (max-width: 768px) {
+#img-tresde .point.pnt_395 {
+top: 50%;
+left: 75%;
+}
+#img-tresde .titulo-tresde.pnt_395 {
+top: calc(50%);
+left: 75%;
+transform: translateX(-105%);
+z-index: 0;
+opacity: 1;
+}
+}
+window.addEventListener('DOMContentLoaded', (event) => {
+var flip = 0;
+$('.point.pnt_392').click(function () {
+$('.info.pnt_392').toggle(flip++ % 2 === 0).css("display", "flex");
+});
+$('.point.pnt_393').click(function () {
+$('.info.pnt_393').toggle(flip++ % 2 === 0).css("display", "flex");
+});
+$('.point.pnt_394').click(function () {
+$('.info.pnt_394').toggle(flip++ % 2 === 0).css("display", "flex");
+});
+$('.point.pnt_395').click(function () {
+$('.info.pnt_395').toggle(flip++ % 2 === 0).css("display", "flex");
+});
+$('.cerrar-info').click(function () {
+$('.info').css("display", "none");
+});
+});
+¿Eres una empresa?¡Ahora puedes comprar oro digital (tokens) a nombre de tu empresa! Hazlo de una forma rápida, segura y con custodia profesional por parte de Prosegur.
+Compra oro digital
+Invierte en oro digital con tu empresa 
+Acceda a su oro en cualquier momento
+Toma el control total de tus activos. Con seguridad de primer nivel y acceso inmediato desde tu teléfono, tu inversión siempra estará en tus manos.
+Empieza hoy mismo
+Una solución única en el mercado del oro
+RECOMENDADO
+Prosegur Digital Gold
+Otros Tokens de Oro
+Oro no asignado
+ETF’s de Oro
+Respaldo físico seguro
+✔ Seguridad de Prosegur
+Por medio de terceros
+✖ Sin asignación del inversor
+Varía dependiendo del caso
+Tarifas de custodia
+✔ Sin tarifas
+Variable
+0 – 10 pb anuales
+0.10% – 0.50% de la inversión
+Compra mínima
+✔ 1 gramo
+Variable
+Lingotes o monedas enteras
+1 participación (~€182)
+Tiempo de liquidación
+✔ Menos de 24 horas
+Depende del proveedor
+T + 2 días
+T + 2 días
+Auditorías periódicas
+✔ Mensuales y certificadas
+Variable
+✖ No es obligatorio ni típico
+Auditorías externas regulares
+Custodia y seguridad
+✔ Bóvedas propias
+Bóvedas de terceros
+Depende del propietario
+Bóvedas de terceros
+Empieza ahora
+:root {
+--psg-yellow: #ffd102;
+--psg-yellow-light: #ffe44d; /* hover más claro */
+--psg-gray-dark: #1a1a1a;
+--psg-black: #000;
+--psg-green: #00d26a;
+--psg-red: #ff4d4d;
+--psg-border: #333;
+--psg-hover: #222;
+}
+/* Fondo negro para toda la sección */
+.gold-table-section {
+background: var(--psg-black);
+padding: 80px 0;
+width: 100%;
+color: #fff;
+}
+/* Contenedor centrado */
+.gold-table {
+font-family: 'Poppins', sans-serif;
+max-width: 1080px;
+margin: 0 auto;
+padding: 0 16px;
+display: flex;
+flex-direction: column;
+}
+/* Título alineado con la primera columna */
+.gold-title.aligned {
+text-align: left;
+font-size: 32px;
+font-weight: 700;
+margin: 0 auto 36px 0;
+padding-left: 22%;
+color: #fff;
+}
+/* Tabla */
+.modern-table {
+width: 100%;
+border-collapse: collapse;
+background: var(--psg-black);
+border: 1px solid var(--psg-border);
+border-radius: 12px;
+overflow: hidden;
+}
+.modern-table th,
+.modern-table td {
+padding: 14px 18px;
+vertical-align: middle;
+font-size: 15px;
+border-bottom: 1px solid var(--psg-border);
+}
+/* Primera columna */
+.modern-table td:first-child,
+.modern-table th:first-child {
+width: 22%;
+text-align: left;
+font-weight: 700;
+color: #fff;
+background: var(--psg-black);
+white-space: nowrap;
+}
+/* Colores de columnas */
+.modern-table th.highlight,
+.modern-table td.highlight {
+background: var(--psg-yellow);
+color: var(--psg-black);
+font-weight: 600;
+transition: background-color 0.3s ease;
+}
+/* Hover más brillante sobre celdas amarillas */
+.modern-table td.highlight:hover {
+background: var(--psg-yellow-light);
+color: var(--psg-black);
+}
+/* Columnas oscuras */
+.modern-table th:nth-child(3),
+.modern-table td:nth-child(3),
+.modern-table th:nth-child(4),
+.modern-table td:nth-child(4),
+.modern-table th:nth-child(5),
+.modern-table td:nth-child(5) {
+background: var(--psg-gray-dark);
+color: #fff;
+}
+/* Cabecera */
+.modern-table thead th {
+text-align: center;
+font-weight: 700;
+font-size: 16px;
+border-bottom: 2px solid var(--psg-yellow);
+white-space: nowrap;
+color: #fff;
+}
+/* RECOMENDADO */
+.recommended-badge {
+background: var(--psg-black);
+color: var(--psg-yellow);
+font-size: 11px;
+font-weight: 700;
+display: inline-block;
+padding: 4px 10px;
+margin-bottom: 6px;
+text-transform: uppercase;
+border-radius: 3px;
+}
+.header-main {
+font-weight: 700;
+font-size: 15px;
+}
+/* Iconos */
+.check { color: var(--psg-green); font-weight: 700; margin-right: 6px; }
+.cross { color: var(--psg-red); font-weight: 700; margin-right: 6px; }
+/* CTA */
+.cta-row {
+background: var(--psg-black); /* Elimina el fondo gris inferior */
+}
+.cta-cell {
+background: var(--psg-yellow);
+text-align: center;
+padding: 28px 0;
+}
+.cta-button {
+display: inline-block;
+background: var(--psg-black);
+color: var(--psg-yellow);
+font-weight: 700;
+padding: 14px 56px;
+text-decoration: none;
+text-transform: capitalize;
+border-radius: 50px;
+border: 2px solid transparent;
+white-space: nowrap;
+transition: all 0.3s ease;
+box-shadow: 0 0 0 transparent;
+}
+.cta-button:hover,
+.cta-button:active {
+background: var(--psg-yellow);
+color: var(--psg-black);
+transform: scale(1.05);
+box-shadow: 0 4px 12px rgba(255, 209, 2, 0.5);
+border: 2px solid var(--psg-yellow);
+}
+/* Hover general */
+.modern-table td:hover:not(.highlight),
+.modern-table th:hover:not(.highlight) {
+background-color: var(--psg-hover);
+transition: background 0.3s ease;
+}
+/* Responsive */
+@media (max-width: 768px) {
+.gold-title.aligned {
+padding-left: 0;
+text-align: center;
+}
+.modern-table th, .modern-table td {
+font-size: 13px;
+padding: 10px;
+white-space: normal;
+}
+.cta-button { padding: 12px 36px; font-size: 14px; }
+}
+Cotización del Oro
+Moneda: EUR €
+En tiempo real
+Fuente: TradingView · XAU/EUR
+Actualización automática
+// Eliminar instancias previas (evita duplicados)
+if (window.tvWidget && typeof window.tvWidget.remove === "function") {
+window.tvWidget.remove();
+}
+const container = document.getElementById("tvchart");
+if (container) container.innerHTML = "";
+// Crear gráfico
+window.tvWidget = new TradingView.widget({
+symbol: "OANDA:XAUEUR",
+interval: "60",
+timezone: "Europe/Madrid",
+locale: "es",
+theme: "light",
+style: "1",
+container_id: "tvchart",
+autosize: true,
+hide_top_toolbar: true,
+hide_side_toolbar: true,
+hide_legend: true,
+disabled_features: ["use_localstorage_for_settings"],
+studies: [], // Evita duplicado de volumen
+overrides: {
+/* 🎨 Colores Prosegur */
+"mainSeriesProperties.style": 1,
+"mainSeriesProperties.candleStyle.upColor": "#ffd102",
+"mainSeriesProperties.candleStyle.downColor": "#000000",
+"mainSeriesProperties.candleStyle.borderUpColor": "#ffd102",
+"mainSeriesProperties.candleStyle.borderDownColor": "#000000",
+"mainSeriesProperties.candleStyle.wickUpColor": "#ffd102",
+"mainSeriesProperties.candleStyle.wickDownColor": "#000000",
+/* Fondo y rejilla */
+"paneProperties.background": "#eaeaea",
+"paneProperties.backgroundType": "solid",
+"paneProperties.vertGridProperties.color": "#d6d6d6",
+"paneProperties.horzGridProperties.color": "#d6d6d6",
+/* Línea de separación entre panel principal y volumen 👇 */
+"paneProperties.separatorProperties.color": "#eaeaea", // invisible
+"paneProperties.separatorProperties.style": 1,
+"paneProperties.separatorProperties.visible": true,
+/* Margen adicional entre gráfico y volumen 👇 */
+"paneProperties.topMargin": 15,
+"paneProperties.bottomMargin": 15,
+/* Ejes y línea de precio */
+"scalesProperties.textColor": "#000000",
+"mainSeriesProperties.priceLineColor": "#ffd102",
+"mainSeriesProperties.priceLineWidth": 2,
+/* Volumen (único, sin duplicado) */
+"volume.volume.color.0": "#000000",
+"volume.volume.color.1": "#ffd102",
+"volume.volume.transparency": 0,
+"volumePaneSize": "small"
+},
+studies_overrides: {
+"volume.volume.color.0": "#000000",
+"volume.volume.color.1": "#ffd102",
+"volume.volume.transparency": 0
+}
+});
+Calculadora de Oro
+Introducir importe
+€
+EUR €
+USD $
+GBP £
+AUD $
+ARS $
+BRL R$
+MXN $
+CLP $
+≈ 0,921 g
+Spot: 108,56 € / g
+Actualizado: 14:42
+Comprar oro
+Precio indicativo (spot). 1 oz = 31,1034768 g. Sin comisiones ni impuestos.
+Cada gramo equivale a un token.
+#psg-goldcalc{
+--yellow:#ffd102; --black:#000; --text:#111; --muted:#4a4a4a;
+--bg:#fff; --line:#e6e6e6; --chip:#f7f7f7;
+}
+.gc-vert{ font-family:'Poppins',sans-serif; }
+.gc-card{
+max-width: 460px; margin: 16px auto; background:var(--bg);
+border:2px solid var(--yellow); border-radius:16px; padding:18px;
+box-shadow:0 6px 18px rgba(0,0,0,.08); color:var(--text);
+}
+.gc-title{ margin:0 0 12px; font-size:20px; font-weight:700; color:var(--text); }
+.gc-label{ display:block; font-size:13px; font-weight:600; color:var(--text); margin-bottom:8px; }
+.gc-input{
+display:flex; align-items:center; gap:8px;
+background:var(--chip); border:1px solid var(--line);
+border-radius:12px; padding:10px 12px; margin-bottom:14px;
+}
+.gc-sym{ font-weight:700; }
+#gcAmount{
+border:0; outline:0; background:transparent; font:600 16px/1 'Poppins',sans-serif;
+width:120px; color:var(--text);
+}
+#gcAmount::placeholder{ color:#bdbdbd; }
+#gcCur{
+margin-left:auto;
+border:1px solid var(--line); border-radius:999px; background:#fff;
+padding:8px 10px; font:600 14px/1 'Poppins',sans-serif; color:var(--text);
+outline:0;
+}
+.gc-result{ font-size:22px; font-weight:700; margin:6px 0 12px; color:var(--text); }
+.gc-meta{ display:grid; gap:4px; font-size:12px; color:var(--muted) !important; }
+#psg-goldcalc .gc-meta *, #psg-goldcalc #gcSpot, #psg-goldcalc #gcTime{ color:var(--muted) !important; }
+.gc-cta{
+display:block; width:100%; text-align:center; margin-top:14px;
+background:var(--black); color:var(--yellow); font-weight:700;
+padding:12px 16px; border-radius:999px; text-decoration:none;
+border:2px solid transparent; transition:all .2s ease; text-transform:none;
+}
+.gc-cta:hover{ background:var(--yellow); color:var(--black); border-color:var(--yellow); transform:translateY(-1px); }
+.gc-disclaimer{
+display:block; margin-top:10px; font-size:12px; color:#6f6f6f;
+text-align:center; line-height:1.35;
+}
+.gc-disclaimer + .gc-disclaimer{ margin-top:4px; }
+@media (max-width:420px){
+.gc-card{ padding:16px; }
+.gc-result{ font-size:20px; }
+#gcAmount{ width:100px; }
+}
+(function(){
+// Guard anti-doble-inyección Magnolia
+if (window.__psgGoldCalcI18nInit_v3) return;
+window.__psgGoldCalcI18nInit_v3 = true;
+const OZ_TO_GR = 31.1034768;
+const TTL_MS = 300000; // 5 min cache
+const $ = s => document.querySelector(s);
+const root = document.getElementById('psg-goldcalc');
+const amountEl = $('#gcAmount');
+const curEl = $('#gcCur');
+const symEl = $('#gcSym');
+const gramsEl = $('#gcGrams');
+const spotEl = $('#gcSpot');
+const timeEl = $('#gcTime');
+if (!root || !amountEl || !curEl || !symEl || !gramsEl || !spotEl || !timeEl) return;
+const SYMS = {EUR:'€', USD:'$', GBP:'£', AUD:'$', ARS:'$', BRL:'R$', MXN:'$', CLP:'$'};
+// ---- i18n ----
+const htmlLang = (document.documentElement.getAttribute('lang') || '').toLowerCase();
+const navLang = (navigator.language || 'en').toLowerCase();
+const LANG = (htmlLang || navLang || 'en').slice(0,2);
+const I18N = {
+en:{ title:"Gold Calculator", enterAmount:"Enter amount", currencyAria:"Currency", amountAria:"Amount", spot:"Spot", updated:"Updated", cta:"Buy gold",
+disc1:"Indicative price (spot). 1 oz = 31.1034768 g. No fees or taxes.", disc2:"Each gram is equivalent to one token.", dataError:"Data error" },
+es:{ title:"Calculadora de Oro", enterAmount:"Introducir importe", currencyAria:"Moneda", amountAria:"Importe", spot:"Spot", updated:"Actualizado", cta:"Comprar oro",
+disc1:"Precio indicativo (spot). 1 oz = 31,1034768 g. Sin comisiones ni impuestos.", disc2:"Cada gramo equivale a un token.", dataError:"Error de datos" },
+fr:{ title:"Calculateur d'or", enterAmount:"Saisir un montant", currencyAria:"Devise", amountAria:"Montant", spot:"Spot", updated:"Mis à jour", cta:"Acheter de l'or",
+disc1:"Prix indicatif (spot). 1 oz = 31,1034768 g. Sans frais ni taxes.", disc2:"Chaque gramme équivaut à un token.", dataError:"Erreur de données" },
+de:{ title:"Goldrechner", enterAmount:"Betrag eingeben", currencyAria:"Währung", amountAria:"Betrag", spot:"Spot", updated:"Aktualisiert", cta:"Gold kaufen",
+disc1:"Unverbindlicher Preis (Spot). 1 oz = 31,1034768 g. Keine Gebühren oder Steuern.", disc2:"Jedes Gramm entspricht einem Token.", dataError:"Datenfehler" }
+};
+const L = I18N[LANG] ? LANG : 'en';
+const t = I18N[L];
+const LOCALE = (L==='es')?'es-ES':(L==='fr')?'fr-FR':(L==='de')?'de-DE':'en-GB';
+function applyI18n(){
+root.querySelectorAll('[data-i18n]').forEach(el=>{
+const k = el.getAttribute('data-i18n');
+if (t[k]) el.textContent = t[k];
+});
+amountEl.setAttribute('aria-label', t.amountAria);
+curEl.setAttribute('aria-label', t.currencyAria);
+}
+const fmtTime = () => new Date().toLocaleTimeString(LOCALE,{hour:'2-digit',minute:'2-digit'});
+const fmtNumber = (n,min=2,max=2)=> isFinite(n)? n.toLocaleString(LOCALE,{minimumFractionDigits:min,maximumFractionDigits:max}) : '—';
+function fmtMoney(n, c){
+try{ return new Intl.NumberFormat(LOCALE,{style:'currency',currency:c,maximumFractionDigits:2}).format(n); }
+catch(_){ return fmtNumber(n,2,2)+' '+c; }
+}
+function parseAmount(s){
+if(!s) return 0;
+s = (''+s).replace(/\s/g,'');
+const hasComma = s.includes(','), hasDot = s.includes('.');
+if (hasComma && hasDot){
+if (s.lastIndexOf(',') > s.lastIndexOf('.')){ s = s.replace(/\./g,''); s = s.replace(',', '.'); }
+else { s = s.replace(/,/g,''); }
+} else { s = s.replace(',', '.'); }
+const v = parseFloat(s);
+return isFinite(v) ? v : 0;
+}
+async function fetchJSON(url, ms=10000){
+const ctrl = new AbortController();
+const tmr = setTimeout(()=>ctrl.abort(), ms);
+try{
+const r = await fetch(url, { signal:ctrl.signal, cache:'no-store', headers:{'Accept':'application/json'} });
+if(!r.ok) throw new Error('HTTP '+r.status);
+return await r.json();
+} finally { clearTimeout(tmr); }
+}
+// ✅ FIX: leer bien metals.live (array) + backup gold-api
+async function getGoldPriceUSD_perOunce(){
+// 1) metals.live -> suele ser array [[ts, price], ...]
+try{
+const d = await fetchJSON('https://api.metals.live/v1/spot/gold');
+if (Array.isArray(d) && d.length){
+const last = d[d.length-1];
+const p = Array.isArray(last) ? Number(last[1]) : Number(last && (last.price || last.gold));
+if (isFinite(p) && p > 0) return p;
+}
+}catch(_){}
+// 2) gold-api (devuelve {price, symbol, ...})
+try{
+const g = await fetchJSON('https://api.gold-api.com/price/XAU');
+const p = Number(g && g.price);
+if (isFinite(p) && p > 0) return p;
+}catch(_){}
+throw new Error('No gold price available');
+}
+async function getExchangeRate_USD_to(currency){
+if (currency === 'USD') return 1;
+// exchangerate-api.com
+try{
+const d = await fetchJSON('https://api.exchangerate-api.com/v4/latest/USD');
+const r = d && d.rates && Number(d.rates[currency]);
+if (isFinite(r) && r > 0) return r;
+}catch(_){}
+// fxratesapi.com
+try{
+const f = await fetchJSON(`https://api.fxratesapi.com/latest?base=USD&symbols=${encodeURIComponent(currency)}`);
+const r2 = f && f.rates && Number(f.rates[currency]);
+if (isFinite(r2) && r2 > 0) return r2;
+}catch(_){}
+throw new Error('No FX rate');
+}
+const cacheKey = cur => `psg_gc_pricePerGram_${cur}_v3`;
+function setCache(cur, v){ localStorage.setItem(cacheKey(cur), JSON.stringify({v, t:Date.now()})); }
+function getCache(cur){
+try{
+const raw = localStorage.getItem(cacheKey(cur));
+if (!raw) return null;
+const {v,t} = JSON.parse(raw);
+if (Date.now() - t > TTL_MS) return null;
+return Number(v);
+}catch(_){ return null; }
+}
+async function ensurePricePerGram(cur){
+const cached = getCache(cur);
+if (isFinite(cached) && cached > 0) return cached;
+const usdPerOz = await getGoldPriceUSD_perOunce();
+const fx = await getExchangeRate_USD_to(cur);
+const curPerOz = usdPerOz * fx;
+const perGram = curPerOz / OZ_TO_GR;
+if (!isFinite(perGram) || perGram <= 0) throw new Error('Invalid per-gram price');
+setCache(cur, perGram);
+return perGram;
+}
+let currentPricePerGram = NaN;
+async function refreshPrice(){
+const cur = curEl.value;
+symEl.textContent = SYMS[cur] || cur;
+try{
+const price = await ensurePricePerGram(cur);
+currentPricePerGram = price;
+spotEl.textContent = `${t.spot}: ${fmtMoney(price, cur)} / g`;
+timeEl.textContent = `${t.updated}: ${fmtTime()}`;
+compute();
+}catch(_){
+currentPricePerGram = NaN;
+spotEl.textContent = `${t.spot}: — / g`;
+timeEl.textContent = `${t.updated}: ${t.dataError}`;
+gramsEl.textContent = '—';
+}
+}
+function compute(){
+const amt = parseAmount(amountEl.value);
+if (!isFinite(currentPricePerGram) || currentPricePerGram <= 0 || !isFinite(amt) || amt <= 0){
+gramsEl.textContent = '—';
+return;
+}
+const grams = amt / currentPricePerGram;
+const digits = grams >= 1 ? 2 : grams >= 0.1 ? 3 : 4;
+gramsEl.textContent = fmtNumber(grams, digits, digits);
+}
+amountEl.addEventListener('input', compute);
+amountEl.addEventListener('change', compute);
+amountEl.addEventListener('keydown', e => { if(e.key === 'Enter') compute(); });
+curEl.addEventListener('change', refreshPrice);
+applyI18n();
+amountEl.value = '100';
+refreshPrice();
+setInterval(refreshPrice, TTL_MS);
+})();
+Empieza hoy a invertir en oro digital con ProsegurEl oro ha sido durante siglos un refugio frente a la incertidumbre. Hoy, gracias a Prosegur Digital Gold, puedes acceder a este activo real de forma digital, segura y transparente. Invierte en oro respaldado por una de las compañías líderes mundiales en custodia de activos de alto valor. 
+¿Eres ya cliente de Prosegur Digital Gold?
+Accede a tu área personal de cliente. Visualiza y gestiona tus tokens, mira el precio en tiempo real.
+Área de clientes
+Área de Clientes Prosegur Digital Gold
+Resuelve las dudas más habituales al empezar a invertir en oro digital
+¿Qué rentabilidad tiene invertir en oro?
+El oro no ofrece una rentabilidad fija, ya que su valor depende de la cotización del mercado. Sin embargo, históricamente ha actuado como reserva de valor y protección frente a inflación y crisis, lo que lo convierte en un activo clave dentro de estrategias defensivas. 
+¿Cómo puedo empezar a invertir en oro digital?
+Con Prosegur Digital Gold puedes comprar oro digital desde pequeñas cantidades, de forma online y segura. El proceso es sencillo y el oro queda custodiado en bóvedas de alta seguridad desde el primer momento. 
+¿Mi oro digital está realmente respaldado por oro físico?
+Sí. Cada token está respaldado 1:1 por oro físico, auditado periódicamente y almacenado en bóvedas propias de Prosegur. 
+¿Puedo vender mi oro digital cuando quiera?
+Sí. Prosegur Digital Gold ofrece liquidez sin restricciones, permitiendo vender los tokens y recibir el dinero en tu cuenta bancaria sin intermediarios.
+¿Puedo vender mi oro digital cuando quiera?
+Sí. Prosegur Digital Gold ofrece liquidez sin restricciones, permitiendo vender los tokens y recibir el dinero en tu cuenta bancaria sin intermediarios.
+* No es un producto financiero ni un instrumento de inversión, ni constituye un valor negociable, ni es libremente transmisible, ni un security token, ni una moneda de curso legal. El precio del oro fluctúa y puede generar pérdidas. Prosegur Crypto no garantiza rentabilidad ni un valor fijo de los tokens de oro, ya que están vinculados al precio variable de un commodity (materia prima) en el mercado.
+.tradingview-widget-copyright {font-size: 13px !important; line-height: 32px !important; text-align: center !important; vertical-align: middle !important; font-family: -apple-system, BlinkMacSystemFont, 'Trebuchet MS', Roboto, Ubuntu, sans-serif !important; color: #B2B5BE !important;} .tradingview-widget-copyright .blue-text {color: #2962FF !important;} .tradingview-widget-copyright a {text-decoration: none !important; color: #B2B5BE !important;} .tradingview-widget-copyright a:visited {color: #B2B5BE !important;} .tradingview-widget-copyright a:hover .blue-text {color: #1E53E5 !important;} .tradingview-widget-copyright a:active .blue-text {color: #1848CC !important;} .tradingview-widget-copyright a:visited .blue-text {color: #2962FF !important;}
+Blog
+FAQs
+Sala de Prensa
+Contacto
+Área de Cliente
+© Copyright 2026 Prosegur
+{
+"@context" : "https://schema.org",
+"@type" : "Organization",
+"name" : "Compra oro digital",
+"description": "Compra oro tokenizado en España con Prosegur Digital Gold: respaldo físico, custodia segura y trazabilidad blockchain para invertir de forma fácil y transparente.",
+"url" : "https://es.prosegurdigitalgold.com",
+"logo" : "https://es.prosegurdigitalgold.com/dam/jcr:1fcdd281-d4b2-4e4a-9db7-e625597ca2dd/Logo_Prosegur_Gold_Vertical_Negro.svg",
+"sameAs" : [
+"https://x.com/ProsegurGlobal",
+"https://www.linkedin.com/showcase/prosegur.crypto/",
+"https://www.youtube.com/channel/UCtaAgaRLKy4CklmJWncBIsQ",
+"https://www.instagram.com/prosegur/"
+] }
+Política de PrivacidadAviso LegalCookiesCambiar preferencias de las cookiesCanal ÉticoPolítica del Sistema de Gestión Integrada
+(function(){function e(b,a){if(b&&a){var c=new Date;c.setTime(c.getTime()+u*24*60*60*1E3);document.cookie=b+"\x3d"+encodeURIComponent(a)+"; expires\x3d"+c.toUTCString()+"; path\x3d"+l+"; domain\x3d"+m+"; SameSite\x3dLax; Secure"}}function v(b,a,c){if(b&&a&&c){var d=new Date;d.setTime(d.getTime()+c*60*1E3);document.cookie=b+"\x3d"+encodeURIComponent(a)+"; expires\x3d"+d.toUTCString()+"; path\x3d"+l+"; domain\x3d"+m+"; SameSite\x3dLax; Secure"}}function n(b){b=(b||"").toLowerCase();b.indexOf("www.")===
+0&&(b=b.substring(4));return b}function w(b){b=n(b);var a;(a=!b)||(a=n(b),a=a==="prosegurdigitalgold.com"||/(^|\.)prosegurdigitalgold\.com$/.test(a));return a?{source:"",medium:""}:b.indexOf("google.")!==-1?{source:"google",medium:"organic"}:b.indexOf("bing.")!==-1?{source:"bing",medium:"organic"}:b.indexOf("yahoo.")!==-1?{source:"yahoo",medium:"organic"}:b.indexOf("duckduckgo.")!==-1?{source:"duckduckgo",medium:"organic"}:{source:b,medium:"referral"}}function x(){var b="";try{b=document.referrer?
+(new URL(document.referrer)).hostname:""}catch(c){}var a={};h.forEach(function(c){var d=c;try{var g=new URL(window.location.href);var f=g.searchParams.get(d)||""}catch(E){f=""}f||(f=p[c].replace(/[.$?*|{}()\[\]\\/+^]/g,"\\$\x26"),f=(f=document.cookie.match(new RegExp("(?:^|; )"+f+"\x3d([^;]*)")))?decodeURIComponent(f[1]):"");a[c]=f||""});a.utm_source&&a.utm_medium||(b=w(b),!a.utm_source&&b.source&&(a.utm_source=b.source),!a.utm_medium&&b.medium&&(a.utm_medium=b.medium));!a.utm_source&&a.gclid&&(a.utm_source=
+"google");!a.utm_source&&a.fbclid&&(a.utm_source="facebook");!a.utm_source&&a.msclkid&&(a.utm_source="bing");a.utm_medium||!a.gclid&&!a.msclkid||(a.utm_medium="cpc");!a.utm_medium&&a.fbclid&&(a.utm_medium="paid_social");a.utm_campaign=a.utm_campaign||"none";a.utm_term=a.utm_term||"none";a.utm_content=a.utm_content||"none";return a}function y(b){h.forEach(function(a){var c=b[a]||"";c&&e(p[a],c)});b.utm_source&&e("gtm_dd_sep_source",b.utm_source);b.utm_medium&&e("gtm_dd_sep_medium",b.utm_medium);b.utm_campaign&&
+e("gtm_dd_sep_campaign",b.utm_campaign);b.utm_term&&e("gtm_dd_sep_term",b.utm_term);b.utm_content&&e("gtm_dd_sep_content",b.utm_content);e("gtm_dd_sep_dg_country",k);e("gtm_dd_sep_landing_host",q);v(z,k,A)}function B(b){for(var a=document.querySelectorAll('a[href*\x3d"app.prosegurdigitalgold.com"],a[href*\x3d"app-prosegurdigitalgold.com"]'),c=0;c<a.length;c++)try{var d=new URL(a[c].href,location.origin);C.indexOf((d.hostname||"").toLowerCase())!==-1&&(d.searchParams.set("dg_country",k),h.forEach(function(g){b[g]&&
+d.searchParams.set(g,b[g])}),a[c].href=d.toString())}catch(g){}}function r(){var b=x();y(b);B(b)}var q=(location.hostname||"").toLowerCase();if(q==="es.prosegurdigitalgold.com"){var k="ES",C=["app.prosegurdigitalgold.com","app-prosegurdigitalgold.com"],m=".prosegurdigitalgold.com",l="/",u=90,z="gtm_dd_es_app_handoff",A=30,h="utm_source utm_medium utm_campaign utm_term utm_content gclid fbclid msclkid".split(" "),p={utm_source:"gtm_dd_sep_source",utm_medium:"gtm_dd_sep_medium",utm_campaign:"gtm_dd_sep_campaign",
+utm_term:"gtm_dd_sep_term",utm_content:"gtm_dd_sep_content",gclid:"gtm_dd_sep_gclid",fbclid:"gtm_dd_sep_fbclid",msclkid:"gtm_dd_sep_msclkid"};r();var t=0,D=setInterval(function(){r();t+=1;t>=20&&clearInterval(D)},250)}})();
+!function(b,e,f,g,a,c,d){b.fbq||(a=b.fbq=function(){a.callMethod?a.callMethod.apply(a,arguments):a.queue.push(arguments)},b._fbq||(b._fbq=a),a.push=a,a.loaded=!0,a.version="2.0",a.queue=[],c=e.createElement(f),c.async=!0,c.src=g,d=e.getElementsByTagName(f)[0],d.parentNode.insertBefore(c,d))}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","1510903876822024");fbq("track","PageView");
+<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1510903876822024&amp;ev=PageView&amp;noscript=1">
+(function(){function h(a){for(var b={},c=[],e=0;e<a.length;e++){var d=(a[e]||"").toString().trim();d&&!b[d]&&(b[d]=!0,c.push(d))}return c}function k(a){return a&&typeof a==="string"?a.split(",").map(function(b){return(b||"").toString().trim()}).filter(Boolean):[]}function l(a){if(!a||typeof a!=="object")return[];for(var b=["consent","global","global_consent","legitimate_interest","global_li"],c=[],e=0;e<b.length;e++){var d=a[b[e]];d&&Array.isArray(d.enabled)&&(c=c.concat(d.enabled))}return h(c)}function f(a,
+b){for(var c=0;c<b.length;c++)if(a.indexOf(b[c])!==-1)return!0;return!1}function m(){var a=[];var b=[];try{if(window.Didomi&&typeof window.Didomi.getUserStatus==="function"){var c=window.Didomi.getUserStatus()||{};a=a.concat(l(c.vendors));b=b.concat(l(c.purposes))}}catch(n){}try{for(var e=window.dataLayer||[],d=e.length-1;d>=0;d--){var g=e[d];if(g&&typeof g==="object"&&(a=a.concat(k(g.didomiVendorsEnabled)),b=b.concat(k(g.didomiPurposesEnabled)),a.length||b.length))break}}catch(n){}a=h(a);c=h(b);
+b=a;a=f(b,["google","didomi:google"])||f(c,["ad_storage"]);b=f(b,["googleana-4TXnJigR","c:googleana-4TXnJigR"])||f(c,["measure_content_performance"]);return{ads:a?"granted":"denied",as:b?"granted":"denied"}}function p(a){if(a){var b=new Date;b.setTime(b.getTime()+q*24*60*60*1E3);a="as\x3d"+a.as+"\x26ads\x3d"+a.ads+"\x26src\x3ddidomi\x26ts\x3d"+Math.floor(Date.now()/1E3);document.cookie=r+"\x3d"+encodeURIComponent(a)+"; expires\x3d"+b.toUTCString()+"; path\x3d"+t+"; domain\x3d"+u+"; SameSite\x3dLax; Secure"}}
+var v=(location.hostname||"").toLowerCase();if(v==="es.prosegurdigitalgold.com"){var r="psg_cm_v1",u=".prosegurdigitalgold.com",t="/",q=180;p(m())}})();

@@ -1,0 +1,25 @@
+# Entrega 2026-12-16.2 · no va a Git: lo que Python deja al ejecutar, los PDF y las copias de lecturas que no sirven de prueba
+# (bloqueadas o caídas: 403, 404, 405, 500…). Se quedan en disco con su SHA-256 en las lecturas.
+__pycache__/
+*.pdf
+# Fed: leídas y no usadas (fuentes/no-usadas-2026-12-16.json); llevan nombres de personas.
+fuentes/fed-*.txt
+fuentes/bstocks-learn.txt
+fuentes/bstocks-margen.txt
+fuentes/bstocks-nuevas.txt
+fuentes/esma-casp.txt
+fuentes/grbenji-hashkey.txt
+fuentes/grbenji-soporte.txt
+fuentes/hinc-nota.txt
+fuentes/jx-hashkey.txt
+fuentes/jx-sbi.txt
+fuentes/kr-cysec.txt
+fuentes/kr-cysec2.txt
+fuentes/kr-mfsa1.txt
+fuentes/kr-mfsa2.txt
+fuentes/liqi-tokens.txt
+fuentes/mtbill-docs.txt
+fuentes/mtbill-web.txt
+fuentes/robin-lb.txt
+fuentes/tohkn-restricted.txt
+fuentes/xstocks-legal.txt

@@ -1,0 +1,37 @@
+{
+ "finma": {
+  "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/",
+  "horaUtc": "2026-12-16T13:51:53Z",
+  "http": 200,
+  "archivo": "fuentes/finma.txt",
+  "sha256": "b7522f2c0c829724ef4dde3cb46c3b35685641a4b47ec7ae4c5e3ce0f4ca310b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kr-faq-c": {
+  "url": "https://support.kraken.com/articles/xstocks-faq",
+  "horaUtc": "2026-12-16T13:51:41Z",
+  "http": 200,
+  "archivo": "fuentes/kr-faq-c.txt",
+  "sha256": "b38abd80b06512790389923d10b322728d1d4a4e66cda3ff0f77401f0c87cc07",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "df6c699865596768260514c703308c95a199e9f06e666afaee7bb02d35c95f5e"
+ },
+ "kr-tarifas-c": {
+  "url": "https://www.kraken.com/features/fee-schedule",
+  "horaUtc": "2026-12-16T13:56:16Z",
+  "http": 200,
+  "archivo": "fuentes/kr-tarifas-c.txt",
+  "sha256": "733ce6895be1dfa29e9f53c62d3cacb4ad71c952b8b426345f992dffad663c77",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "9b6fe7095046a217b74136c4cd63350ddf4f1b56e12ba50fd3bd6c37cc8f3656"
+ },
+ "kr-xstocks-c": {
+  "url": "https://eu.kraken.com/xstocks",
+  "horaUtc": "2026-12-16T13:51:46Z",
+  "http": 200,
+  "archivo": "fuentes/kr-xstocks-c.txt",
+  "sha256": "72de2c207ecade5af82be1f6854f2293c96e83e7ecdc31cd061dc09ea510cb12",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "b684b9f0d960efe3804ec3abdf3214a48869feb3167514f8b4b621e86aa779e5"
+ }
+}

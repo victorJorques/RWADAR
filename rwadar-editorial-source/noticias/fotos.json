@@ -2457,6 +2457,78 @@
      "sha256": "5c006a8c850ab818ebedafa0b414b176830b51f1526ad5c5d25f0ddff6dd3fc7"
     }
    }
+  },
+  "hong-kong-centro-financiero-manana": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "el centro financiero de Hong Kong de día, con torres de oficinas sin rótulos y árboles, visto desde la calle",
+   "prompt": "central business district of Hong Kong in the morning, dense modern office towers rising above a tree-lined avenue, clear daylight, footbridge, plain facades",
+   "semilla": 4211,
+   "temas": [
+    "internacional",
+    "acciones-tokenizadas"
+   ],
+   "encuadre": "50% 50%",
+   "bytes": 148736,
+   "sha256": "348ebc3cae585fbd04a7b286314365ef15850935d9392b890238e810e3f258d7",
+   "variantes": {
+    "480": {
+     "bytes": 29700,
+     "sha256": "6d9957a2c5baea373ca0f3e0db5b6fee9613edda00c92216c87cdcb67d630c7c"
+    },
+    "960": {
+     "bytes": 88672,
+     "sha256": "947765933875f0224b86983637df46a0c284fd84ec503d5d534e28b9d5880f53"
+    }
+   }
+  },
+  "dubai-oficinas-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "un edificio de oficinas de un distrito de negocios de Dubái de día, imagen genérica; no es la sede de la empresa",
+   "prompt": "modern mid-rise office building in a business district of Dubai, sand coloured stone and glass facade, palm trees, empty plaza, bright daylight, clear blue sky",
+   "semilla": 4221,
+   "temas": [
+    "internacional",
+    "pagos-stablecoins"
+   ],
+   "encuadre": "50% 50%",
+   "bytes": 138376,
+   "sha256": "33a7898258cd6663e2a32233cbd83911a6138e91192fea621cea39f72fe830c7",
+   "variantes": {
+    "480": {
+     "bytes": 26906,
+     "sha256": "6dc13e95c2f8a45c2494f90ec716b658207340d49fb3f925c239f0d3507e5c75"
+    },
+    "960": {
+     "bytes": 70102,
+     "sha256": "b59564f129b7998b5b696d9d3c28fa0577b1966136c739a74bac1a6d0677c57f"
+    }
+   }
+  },
+  "sala-mercados-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una sala de mercados moderna y vacía de día, con filas de mesas y monitores apagados, imagen genérica; no es de ninguna empresa concreta",
+   "prompt": "modern empty trading room in the daytime, long rows of desks with dark switched off monitors, tall windows, skyline outside, soft natural daylight",
+   "semilla": 4231,
+   "temas": [
+    "acciones-tokenizadas",
+    "internacional"
+   ],
+   "encuadre": "50% 50%",
+   "bytes": 97130,
+   "sha256": "8f6140f71655e66cfa8f4048dcf2c42a1aca9573ab969ad4c2ee7f54b2b6e0af",
+   "variantes": {
+    "480": {
+     "bytes": 22298,
+     "sha256": "e8209a5ff30eb1ae891f01a66a3d2f81bf1001afe9fe8edf1b8e7a1caf8ca47c"
+    },
+    "960": {
+     "bytes": 54058,
+     "sha256": "fc6598de12b70292ee69b20caae5f18ae7e17752fcfc7ba21558e0537b2e2793"
+    }
+   }
   }
  }
 }

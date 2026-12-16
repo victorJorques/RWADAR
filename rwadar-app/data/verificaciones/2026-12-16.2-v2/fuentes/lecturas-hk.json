@@ -1,0 +1,135 @@
+{
+ "bhkd-folleto": {
+  "url": "https://www.blackrock.com/hk/en/literature/prospectus/bpfii-blackrock-hkd-digital-liquidity-fund-prospectus-hk-en.pdf",
+  "horaUtc": "2026-12-16T13:55:12Z",
+  "http": 200,
+  "archivo": "fuentes/bhkd-folleto.txt",
+  "sha256": "ec1ad02edab8b345cc180ed953020ef8e52d2309e3d35b63cc6809c14638da15",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "f8f29fe9e2964341035f72038772bfa2bba575a093aac25ad9f94ebb9f7d0d14"
+ },
+ "bhkd-kfs": {
+  "url": "https://www.blackrock.com/hk/en/literature/key-fact-statement/bpfii-blackrock-hkd-digital-liquidity-fund-tokenized-classes-product-key-facts-hk-en.pdf",
+  "horaUtc": "2026-12-16T13:55:14Z",
+  "http": 200,
+  "archivo": "fuentes/bhkd-kfs.txt",
+  "sha256": "47bdfa16f90f3b58c2bd3461f01541a0ad921fe96850a84954cb91305c584b7c",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "36cc7d8755fe047fa48ad731922ae32bcd60664c593fb1ffdae7cbeded7dd0fe"
+ },
+ "bhkd-web": {
+  "url": "https://www.blackrock.com/hk/en/investment-ideas/hkd-digital-liquidity-fund",
+  "horaUtc": "2026-12-16T13:40:27Z",
+  "http": 200,
+  "archivo": "fuentes/bhkd-web.txt",
+  "sha256": "0659be5762b82f8580136285befe44e11c19c60e1272fde353a6aefb6a5cfa80",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "27818ed84be9d99c2901d60bc8456ccd507ba3adc0892a1375c1f56e7617d409"
+ },
+ "exio-a56": {
+  "url": "https://www.ex.io/en/rwa-market/product/USTNT-A56",
+  "horaUtc": "2026-12-16T13:40:55Z",
+  "http": 200,
+  "archivo": "fuentes/exio-a56.txt",
+  "sha256": "e6b2ce114b6a73aed534bbf52d3ccc3429e329b4c63158effbad3aff24a7748b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "exio-b44": {
+  "url": "https://www.ex.io/en/rwa-market/product/USTNT-B44",
+  "horaUtc": "2026-12-16T13:41:02Z",
+  "http": 200,
+  "archivo": "fuentes/exio-b44.txt",
+  "sha256": "4112bc0e8f3dd839d2015f286638688b2b6fd085ef50ef62b7fe53533cf30e1e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "exio-grbenji": {
+  "url": "https://www.ex.io/en/rwa-market/product/grBENJI",
+  "horaUtc": "2026-12-16T13:41:15Z",
+  "http": 200,
+  "archivo": "fuentes/exio-grbenji.txt",
+  "sha256": "625550bbd0e029f89c3d2df68997ecbd84ad5ea252f034ed1abf2e35ef0a0180",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "exio-tkusd": {
+  "url": "https://www.ex.io/en/rwa-market/product/TKUSD",
+  "horaUtc": "2026-12-16T13:40:36Z",
+  "http": 200,
+  "archivo": "fuentes/exio-tkusd.txt",
+  "sha256": "69fa89ce9aee1c66f48fbb56e8c67814ec7d7a019a576fcd4f7d6774d60f46c3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "exio-ustnt-anuncio": {
+  "url": "https://www.ex.io/en/support/announcements/new-offering-us-treasury-note-token-ustnt-is-now-available-on-ex-io",
+  "horaUtc": "2026-12-16T13:41:08Z",
+  "http": 200,
+  "archivo": "fuentes/exio-ustnt-anuncio.txt",
+  "sha256": "30d699c752758426baf197d58e28252135bc46b1fc33cd01d08dae7ac23f59db",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "grbenji-hashkey": {
+  "url": "https://group.hashkey.com/en/hashkey-exchange-and-franklin-templeton-to-bring-onchain-u-s-government-liquidity-fund-to-asia/",
+  "horaUtc": "2026-12-16T13:41:20Z",
+  "http": 404,
+  "archivo": "fuentes/grbenji-hashkey.txt",
+  "sha256": "2cc5dcdbcb8cfe3d06021473b72ef4fbbbca3c2ce8d3f123f043c93e8a8c2d4b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "grbenji-prn": {
+  "url": "https://www.prnewswire.com/news-releases/hashkey-exchange-and-franklin-templeton-to-bring-onchain-us-government-liquidity-fund-to-asia-302859057.html",
+  "horaUtc": "2026-12-16T13:41:27Z",
+  "http": 200,
+  "archivo": "fuentes/grbenji-prn.txt",
+  "sha256": "04a5fe2bf706faee32e7834bb0daa7a5d058ac926b45fc2bad292b60cea18c1b",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "f7ab87697544aded3bdbce2222be087645be570ab27ac3668f6d027b568b6f14"
+ },
+ "hsbc-anuncio": {
+  "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access",
+  "horaUtc": "2026-12-16T13:41:34Z",
+  "http": 200,
+  "archivo": "fuentes/hsbc-anuncio.txt",
+  "sha256": "e26d3a4dbb04cbe5bbe39aa1ca4666d6e6a05b6e5bf0beac8b2b74c91c1a7698",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "dd7b2010128fd56b605d4be07e7d54885e93e9bcb18a92155d7d1a276a575901"
+ },
+ "hsbc-guia": {
+  "url": "https://www.hsbc.com.hk/investments/products/mutual-funds/guide-to-tokenised-funds/",
+  "horaUtc": "2026-12-16T13:41:41Z",
+  "http": 200,
+  "archivo": "fuentes/hsbc-guia.txt",
+  "sha256": "5edb2d8cc50c8d11c5ac243016f3783480c9abb8713962f0583332f6486e3703",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "jx-hashkey": {
+  "url": "https://support.hashkey.com/hc/en-gb/articles/63939550989593-HashKey-Earn-Channel-Lists-SBI-Japan-High-Dividend-Equity-Strategy-Token-JX",
+  "horaUtc": "2026-12-16T13:40:03Z",
+  "http": 403,
+  "archivo": "fuentes/jx-hashkey.txt",
+  "sha256": "9e438c86e38bd6ea1976e1bf679420f15cc725fbd017f160354f30e9306ef0a8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "jx-sbi": {
+  "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html",
+  "horaUtc": "2026-12-16T13:40:08Z",
+  "http": 403,
+  "archivo": "fuentes/jx-sbi.txt",
+  "sha256": "0467a3f587edae0ea99458a63deda149679e7d5076cb40d395cd2dadc68fbf65",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "osl-tk-bits": {
+  "url": "https://www.osl.com/hk-en/bits/article/osl-taikang-kaitai-usd-money-market-fund",
+  "horaUtc": "2026-12-16T13:40:41Z",
+  "http": 200,
+  "archivo": "fuentes/osl-tk-bits.txt",
+  "sha256": "2501f8f002ff1945c5e5973502503ca9f7268355766621cf05245aeec1dae692",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "osl-tk-faq": {
+  "url": "https://www.osl.com/hk-en/support/taikang-kaitai-usd-money-market-fund---introduction-faqs",
+  "horaUtc": "2026-12-16T13:40:48Z",
+  "http": 200,
+  "archivo": "fuentes/osl-tk-faq.txt",
+  "sha256": "9f5c4c2bd5af838abc480f5e1209efd566fc83970bf304f647fca171699403f4",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

@@ -382,6 +382,15 @@
   },
   "oficina-financiera-dia": {
    "origen": "ia"
+  },
+  "hong-kong-centro-financiero-manana": {
+   "origen": "ia"
+  },
+  "dubai-oficinas-dia": {
+   "origen": "ia"
+  },
+  "sala-mercados-dia": {
+   "origen": "ia"
   }
  }
 }

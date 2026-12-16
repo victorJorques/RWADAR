@@ -30,6 +30,7 @@
  */
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { pathToFileURL } from 'node:url';
 
 const REPO = 'victorJorques/RWADAR';
 const FLUJO = 'avisar-novedad.yml';
@@ -197,6 +198,7 @@ async function main() {
   }
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+// pathToFileURL: en Windows, `file://C:\\…` no coincidía nunca y el programa acababa sin encolar ni avisar (16/12/2026).
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch((e) => { console.error(e.message); process.exit(1); });
 }

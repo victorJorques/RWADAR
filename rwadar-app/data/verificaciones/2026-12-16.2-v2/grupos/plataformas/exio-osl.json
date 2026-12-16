@@ -1,0 +1,119 @@
+{
+ "fecha": "2026-12-16",
+ "nota": "Paquete V4 del 16/12/2026: EX.IO añade el libro TBILL/USD de OpenEden y sus canales TKUSD y grBENJI; OSL, el reembolso en el día, solo para productos designados y profesionales.",
+ "plataformas": {
+  "ex-io": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "La SFC de Hong Kong la incluye en su lista de plataformas de activos virtuales con licencia. Desde el 28/09/2026 los inversores admitidos pueden comprar y vender TBILL, el fondo de letras del Tesoro de EE. UU. de OpenEden, en el par TBILL/USD; va aparte de la suscripción y el reembolso a valor liquidativo, que siguen abiertos. No es USTNT, y nadie asegura que haya comprador. También lista TKUSD (Taikang) y grBENJI (Franklin Templeton).",
+    "fuentes": [
+     "sfc-vatp-licenciadas",
+     "ex-io-openeden-tbill",
+     "ex-io-tkusd",
+     "ex-io-grbenji"
+    ]
+   },
+   "acceso": {
+    "estado": "no_verificable",
+    "detalle": "Cada ficha dice para quién es: TKUSD admite a particulares en Hong Kong por distribuidores autorizados; grBENJI es solo para inversores profesionales. No publica qué países admite: no consta que se pueda desde España.",
+    "fuentes": [
+     "ex-io-tkusd",
+     "ex-io-grbenji"
+    ]
+   }
+  },
+  "osl": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web explica cómo suscribir desde la app el fondo monetario en dólares de Taikang con participaciones tokenizadas. El 02/11/2026 anunció el reembolso en el mismo día, solo para productos designados (como la clase tokenizada de USDGO Plus) y para inversores profesionales admitidos: no vale para todo su catálogo ni consta para el fondo de Taikang.",
+    "fuentes": [
+     "osl-tkusd-faq",
+     "osl-reembolso-inmediato"
+    ]
+   }
+  }
+ },
+ "fuentesNuevas": [
+  {
+   "plataforma": "ex-io",
+   "fuente": {
+    "id": "ex-io-openeden-tbill",
+    "tipo": "empresa",
+    "titulo": "OpenEden · Su fondo TBILL, en el libro de órdenes de EX.IO (28/09/2026)",
+    "url": "https://openeden.com/news/openeden-tbill-spot-trading-exio-hong-kong/"
+   },
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T13:39:05Z",
+    "archivo": "fuentes/openeden-exio.txt",
+    "sha256": "76facff59f1379c94b5b7a1bb11921ebf534516ac74b09471d0ca49ac4830dfa"
+   },
+   "comprobaciones": [
+    "SEPTEMBER\\ 28,\\ 2026",
+    "Eligible\\ investors\\ can\\ now\\ trade\\ \\$TBILL\\ on\\ EX\\.IO’s\\ orderbook\\ through\\ the\\ TBILL/USD\\ pair\\.",
+    "remains\\ available\\ for\\ subscriptions\\ and\\ redemptions\\ at\\ the\\ fund’s\\ net\\ asset\\ value\\ \\(NAV\\),\\ subject\\ to\\ its\\ minimum\\ investment\\ and\\ settlement\\ terms"
+   ]
+  },
+  {
+   "plataforma": "ex-io",
+   "fuente": {
+    "id": "ex-io-tkusd",
+    "tipo": "empresa",
+    "titulo": "EX.IO · Taikang Kaitai US Dollar Money Market Fund, clase T (TKUSD)",
+    "url": "https://www.ex.io/en/rwa-market/product/TKUSD"
+   },
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T13:40:36Z",
+    "archivo": "fuentes/exio-tkusd.txt",
+    "sha256": "69fa89ce9aee1c66f48fbb56e8c67814ec7d7a019a576fcd4f7d6774d60f46c3"
+   },
+   "comprobaciones": [
+    "Retail\\ investors\\ are\\ eligible\\ to\\ invest\\ in\\ Class\\ T\\-USD\\ tokenised\\ Units,\\ but\\ only\\ through\\ SFC\\-licensed\\ Eligible\\ Distributors\\ appointed\\ by\\ the\\ Manager\\."
+   ]
+  },
+  {
+   "plataforma": "ex-io",
+   "fuente": {
+    "id": "ex-io-grbenji",
+    "tipo": "empresa",
+    "titulo": "EX.IO · Franklin OnChain U.S. Government Liquidity Fund (grBENJI)",
+    "url": "https://www.ex.io/en/rwa-market/product/grBENJI"
+   },
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T13:41:15Z",
+    "archivo": "fuentes/exio-grbenji.txt",
+    "sha256": "625550bbd0e029f89c3d2df68997ecbd84ad5ea252f034ed1abf2e35ef0a0180"
+   },
+   "comprobaciones": [
+    "grBENJI\\ Franklin\\ OnChain\\ U\\.S\\.\\ Government\\ Liquidity\\ Fund\\ \\-\\ AB\\ \\(Ddis\\)\\ USD\\ PI\\ Only"
+   ]
+  },
+  {
+   "plataforma": "osl",
+   "fuente": {
+    "id": "osl-reembolso-inmediato",
+    "tipo": "empresa",
+    "titulo": "OSL · «Instant Redemption» para productos tokenizados (02/11/2026)",
+    "url": "https://www.osl.com/en/newsroom/osl-launches-instant-redemption-for-rwa-products-optimizing-liquidity-management-efficiency-for-on-chain-investments"
+   },
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-16T13:39:15Z",
+    "archivo": "fuentes/osl-inmediato.txt",
+    "sha256": "806a6717afe23b10b6a8ce84bf96d234064c69bb5464c4f11f0276ccfff6d7af"
+   },
+   "comprobaciones": [
+    "Nov\\ 2,\\ 2026",
+    "Eligible\\ professional\\ investors\\ redeeming\\ designated\\ products\\ can\\ now\\ complete\\ the\\ redemption\\ and\\ receive\\ their\\ principal\\ on\\ the\\ same\\ day",
+    "includes\\ the\\ tokenized\\ class\\ of\\ the\\ USDGO\\ Plus\\ fund\\ and\\ several\\ other\\ USD\\ investment\\ products"
+   ]
+  }
+ ],
+ "textosEn": {
+  "La SFC de Hong Kong la incluye en su lista de plataformas de activos virtuales con licencia. Desde el 28/09/2026 los inversores admitidos pueden comprar y vender TBILL, el fondo de letras del Tesoro de EE. UU. de OpenEden, en el par TBILL/USD; va aparte de la suscripción y el reembolso a valor liquidativo, que siguen abiertos. No es USTNT, y nadie asegura que haya comprador. También lista TKUSD (Taikang) y grBENJI (Franklin Templeton).": "Hong Kong’s SFC includes it in its list of licensed virtual asset trading platforms. Since 28/09/2026 eligible investors can buy and sell TBILL, OpenEden’s US Treasury bill fund, on the TBILL/USD pair; this is separate from subscriptions and redemptions at net asset value, which remain open. It is not USTNT, and nobody guarantees there will be a buyer. It also lists TKUSD (Taikang) and grBENJI (Franklin Templeton).",
+  "Cada ficha dice para quién es: TKUSD admite a particulares en Hong Kong por distribuidores autorizados; grBENJI es solo para inversores profesionales. No publica qué países admite: no consta que se pueda desde España.": "Each product page says who it is for: TKUSD accepts retail investors in Hong Kong through licensed distributors; grBENJI is for professional investors only. It does not publish which countries it accepts: there is no evidence that it can be used from Spain.",
+  "Su web explica cómo suscribir desde la app el fondo monetario en dólares de Taikang con participaciones tokenizadas. El 02/11/2026 anunció el reembolso en el mismo día, solo para productos designados (como la clase tokenizada de USDGO Plus) y para inversores profesionales admitidos: no vale para todo su catálogo ni consta para el fondo de Taikang.": "Its website explains how to subscribe from the app to Taikang's dollar money market fund with tokenised units. On 02/11/2026 it announced same-day redemption, only for designated products (such as the tokenised class of USDGO Plus) and for eligible professional investors: it does not cover its full catalogue and is not on record for the Taikang fund."
+ }
+}

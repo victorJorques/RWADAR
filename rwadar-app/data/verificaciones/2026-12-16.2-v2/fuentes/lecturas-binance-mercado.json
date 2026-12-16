@@ -1,0 +1,50 @@
+{
+ "binance-bydb-estado": {
+  "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=BYDBUSDT",
+  "horaUtc": "2026-12-16T13:48:44Z",
+  "http": 200,
+  "archivo": "fuentes/binance-bydb-estado.txt",
+  "sha256": "fa2dbb433ce5773b9189bd76551651ccd1003eabe39d603ae054108fbed79ceb",
+  "nota": "API pública y documentada de datos de mercado de Binance, curl con su agente por defecto"
+ },
+ "binance-bydb-primera-vela": {
+  "url": "https://data-api.binance.vision/api/v3/klines?symbol=BYDBUSDT&interval=1h&limit=1&startTime=1796083200000",
+  "horaUtc": "2026-12-16T13:48:46Z",
+  "http": 200,
+  "archivo": "fuentes/binance-bydb-primera-vela.txt",
+  "sha256": "a0d5e40a1ee825f494718ff6024f24b71416475a16ad981740fc80032b5aa54e",
+  "nota": "API pública y documentada de datos de mercado de Binance, curl con su agente por defecto"
+ },
+ "binance-gigadevb-estado": {
+  "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=GIGADEVBUSDT",
+  "horaUtc": "2026-12-16T13:48:47Z",
+  "http": 200,
+  "archivo": "fuentes/binance-gigadevb-estado.txt",
+  "sha256": "9860d4dc97643b8d186f6cbd97cac06f4b661c859604ca0c5a55a44b595092b8",
+  "nota": "API pública y documentada de datos de mercado de Binance, curl con su agente por defecto"
+ },
+ "binance-gigadevb-primera-vela": {
+  "url": "https://data-api.binance.vision/api/v3/klines?symbol=GIGADEVBUSDT&interval=1h&limit=1&startTime=1796083200000",
+  "horaUtc": "2026-12-16T13:48:49Z",
+  "http": 200,
+  "archivo": "fuentes/binance-gigadevb-primera-vela.txt",
+  "sha256": "f07fb7f17792236e2171b7089bdec6682bbc8af5629ca1015af8a9edc327c90a",
+  "nota": "API pública y documentada de datos de mercado de Binance, curl con su agente por defecto"
+ },
+ "binance-popmartb-estado": {
+  "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=POPMARTBUSDT",
+  "horaUtc": "2026-12-16T13:48:50Z",
+  "http": 200,
+  "archivo": "fuentes/binance-popmartb-estado.txt",
+  "sha256": "7e94d6b5165f1efea626580328e9a923eab8dd2bae3872dd030786ff8c9ab663",
+  "nota": "API pública y documentada de datos de mercado de Binance, curl con su agente por defecto"
+ },
+ "binance-popmartb-primera-vela": {
+  "url": "https://data-api.binance.vision/api/v3/klines?symbol=POPMARTBUSDT&interval=1h&limit=1&startTime=1796083200000",
+  "horaUtc": "2026-12-16T13:48:52Z",
+  "http": 200,
+  "archivo": "fuentes/binance-popmartb-primera-vela.txt",
+  "sha256": "c60c53dbc12d21c6dd888890b73c854be528cc6ef2eac246b938176a06346dd0",
+  "nota": "API pública y documentada de datos de mercado de Binance, curl con su agente por defecto"
+ }
+}

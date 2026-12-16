@@ -1,0 +1,98 @@
+[
+ {
+  "id": "binance-bstocks-byd-gigadevice-pop-mart",
+  "fecha": "2026-12-16",
+  "seccion": "hoy",
+  "categoria": "producto",
+  "ambito": "Mundo",
+  "titulo": "BYD y Pop Mart ya tienen token en Binance: no son acciones",
+  "resumen": "Desde el 16/12 a las 05:00 UTC se negocian en Binance certificados ligados a BYD, GigaDevice y Pop Mart, contra USDT. Los emite BTech Holdings Limited, no esas empresas. El registro de ADGM, el centro financiero de Abu Dabi, fecha sus tres folletos el 15/12.",
+  "porQueImporta": "Quien compra tiene un certificado de BTech sobre la acción, no la acción: no es accionista directo de BYD ni de las otras dos. Son folletos de Abu Dabi; no hemos podido confirmar que se pueda comprar desde España.",
+  "en": {
+   "titulo": "BYD and Pop Mart now have tokens on Binance: not shares",
+   "resumen": "Certificates linked to BYD, GigaDevice and Pop Mart have traded on Binance against USDT since 05:00 UTC on 16/12. They are issued by BTech Holdings Limited, not by those companies. The register of ADGM, Abu Dhabi’s financial centre, dates their three prospectuses 15/12.",
+   "porQueImporta": "Buyers hold a BTech certificate over the share, not the share itself: they are not direct shareholders of BYD or the other two. These are Abu Dhabi prospectuses; we could not confirm access from Spain.",
+   "tituloInformativo": "Binance starts trading BTech Holdings’ BYDB, GIGADEVB and POPMARTB certificates on 16/12, with prospectuses dated 15/12 at ADGM"
+  },
+  "fuente": {
+   "nombre": "ADGM, registro de folletos (15/12/2026), y datos de mercado de Binance (16/12/2026)",
+   "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+   "tipo": "regulador"
+  },
+  "consultadaEl": "2026-12-16",
+  "tituloInformativo": "Binance empieza a negociar el 16/12 los certificados BYDB, GIGADEVB y POPMARTB de BTech Holdings, con folletos fechados el 15/12 en ADGM",
+  "imagen": "hong-kong-centro-financiero-manana"
+ },
+ {
+  "id": "coinbase-certificados-acciones-folletos-adgm",
+  "fecha": "2026-12-16",
+  "seccion": "hoy",
+  "categoria": "regulacion",
+  "ambito": "Mundo",
+  "titulo": "Coinbase registra en Abu Dabi otros 10 tokens de acciones",
+  "resumen": "El registro de ADGM, el centro financiero de Abu Dabi, fecha el 16/12 al menos 10 folletos de Coinbase Onchain SPV para certificados sobre acciones como Fortinet, Docusign, Dexcom o Medline. A las 17:08 el registro sumaba 532 folletos de ese emisor.",
+  "porQueImporta": "Un folleto registrado no es una salida a la venta: el registro no dice cuándo se negocian ni en qué países. Son certificados de una sociedad de Coinbase sobre acciones, no las acciones, y desde España no consta acceso.",
+  "en": {
+   "titulo": "Coinbase registers 10 more share tokens in Abu Dhabi",
+   "resumen": "The register of ADGM, Abu Dhabi’s financial centre, dates to 16/12 at least 10 prospectuses from Coinbase Onchain SPV for certificates over shares such as Fortinet, Docusign, Dexcom and Medline. At 17:08 Spanish time the register listed 532 prospectuses from that issuer.",
+   "porQueImporta": "A registered prospectus is not a launch: the register does not say when or in which countries they will trade. They are certificates from a Coinbase company over shares, not the shares, and no access from Spain is stated.",
+   "tituloInformativo": "ADGM registers on 16/12 at least 10 prospectuses for certificates over shares issued by Coinbase Onchain SPV Ltd"
+  },
+  "fuente": {
+   "nombre": "ADGM, registro de folletos aprobados (16/12/2026)",
+   "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+   "tipo": "regulador"
+  },
+  "consultadaEl": "2026-12-16",
+  "tituloInformativo": "ADGM registra el 16/12 al menos 10 folletos de certificados sobre acciones de Coinbase Onchain SPV Ltd",
+  "imagen": "golfo-torres-anochecer"
+ },
+ {
+  "id": "okx-siete-unified-tokenized-stocks-calendario",
+  "fecha": "2026-12-16",
+  "seccion": "hoy",
+  "categoria": "producto",
+  "ambito": "Mundo",
+  "titulo": "Kuaishou y Meituan en token: OKX ya les pone fecha",
+  "resumen": "OKX publicó el 16/12 el calendario de siete tokens ligados a acciones. El 17/12 empiezan a negociarse xKUAISHOU, xBILI y xCRML; el 18/12, xMEITUAN, xDIS, xDJT y xILMN. El 16/12 solo se abrían los depósitos. Se apoyan en xStocks, de Payward.",
+  "porQueImporta": "Siguen el precio de la acción, pero OKX avisa de que no dan la propiedad de la empresa ni derecho a voto. No se ofrecen a personas de EE. UU. y la disponibilidad depende del país: España no consta.",
+  "en": {
+   "titulo": "Kuaishou and Meituan tokens: OKX sets the dates",
+   "resumen": "On 16/12 OKX published the calendar for seven tokens linked to shares. xKUAISHOU, xBILI and xCRML start trading on 17/12; xMEITUAN, xDIS, xDJT and xILMN on 18/12. Only deposits were due to open on 16/12. They are powered by Payward’s xStocks.",
+   "porQueImporta": "They track the share price, but OKX warns they give no ownership of the company and no voting rights. They are not offered to US persons and availability depends on the country: Spain is not stated.",
+   "tituloInformativo": "OKX announces on 16/12 the trading of seven Unified Tokenized Stocks for 17 and 18/12"
+  },
+  "fuente": {
+   "nombre": "OKX, aviso del 16/12/2026",
+   "url": "https://www.okx.com/en-us/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+   "tipo": "empresa"
+  },
+  "consultadaEl": "2026-12-16",
+  "tituloInformativo": "OKX anuncia el 16/12 la negociación de siete Unified Tokenized Stocks para el 17 y el 18/12",
+  "imagen": "sala-mercados-dia"
+ },
+ {
+  "id": "triple-a-anuncia-licencia-vara-dubai",
+  "fecha": "2026-12-16",
+  "seccion": "hoy",
+  "categoria": "regulacion",
+  "ambito": "Mundo",
+  "titulo": "Pagos con stablecoins: Triple-A ya tiene licencia en Dubái",
+  "resumen": "Triple-A, proveedor de pagos con stablecoins, anunció el 16/12 que su filial de Dubái tiene licencia de VARA para intermediar con activos virtuales. El registro oficial la muestra activa y fechada el 9/12, así que lo de hoy es el anuncio, no el permiso.",
+  "porQueImporta": "Permite, por ejemplo, cambiar activos virtuales por moneda local a clientes admitidos desde Dubái. No es una licencia para emitir stablecoins ni un producto de inversión nuevo.",
+  "en": {
+   "titulo": "Stablecoin payments: Triple-A is now licensed in Dubai",
+   "resumen": "Stablecoin payments provider Triple-A announced on 16/12 that its Dubai subsidiary holds a VARA licence for virtual asset broker-dealer services. The official register shows it as active and dated 9/12, so today’s news is the announcement, not the permit.",
+   "porQueImporta": "It allows, for example, converting virtual assets into local currency for eligible clients from Dubai. It is not a licence to issue stablecoins or a new investment product.",
+   "tituloInformativo": "Triple-A announces on 16/12 the VARA broker-dealer licence of Triple-A Technologies FZCO, dated 9/12"
+  },
+  "fuente": {
+   "nombre": "Triple-A, comunicado del 16/12/2026",
+   "url": "https://www.triple-a.io/newsroom/triple-a-receives-full-vara-licence-for-broker-dealer-services-in-dubai",
+   "tipo": "empresa"
+  },
+  "consultadaEl": "2026-12-16",
+  "tituloInformativo": "Triple-A anuncia el 16/12 la licencia de intermediación de VARA para Triple-A Technologies FZCO, fechada el 9/12",
+  "imagen": "dubai-oficinas-dia"
+ }
+]

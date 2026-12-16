@@ -1,0 +1,59 @@
+Recorte de RWAdar: principio del documento y pasajes que se citan; el SHA-256 del texto entero está en sha256Lectura.
+
+Dismiss banner
+US Stocks & ETFsInvest in tokenized U.S. stocks and ETFs through TOHKN
+View issuance
+Investments
+Learn
+Download the TOHKN App
+Terms and Conditions
+
+Last update: November 19, 2025
+
+Version: 3
+
+Last updated: November 19, 2025.
+
+Introduction
+
+TOHKN is a registered trademark owned by MIO3, Sociedad Anónima de Capital Variable, which may be abbreviated as MIO3, S.A. de C.V. ("MIO3"), a company organized and existing under the laws of the Republic of El Salvador. MIO3 is registered with and authorized by the Comisión Nacional de Activos Digitales, hereinafter ("CNAD"), as a Digital Asset Service Provider ("DASP") under entry number PSAD-0016 in the definitive registry of Digital Ass
+
+[…]
+
+plete, accurate, and up-to-date information at all times.
+
+Registration entails acceptance of these Terms, as well as the supplementary policies incorporated by reference (Acceptable Use Policy (AUP), Privacy Policy, AML/KYC Policy, Cookie Policy, Prohibited Persons and Restricted Jurisdictions).
+
+The User represents and warrants that:
+
+i. They are at least eighteen (18) years old or of legal age in their jurisdiction.
+
+ii. They have full legal capacity to contract and assume obligations.
+
+iii. They are not included on any international sanctions lists and are not a resident of restricted jurisdictions under MIO3's policies or those of international bodies (OFAC, UN, EU, FATF, or others).
+
+iv. They will fully cooperate with the identity verification (KYC) and anti-money laundering (AML/CFT) processes implemented by MIO3.
+
+3.1 Account Approval.
+
+MIO3 reserves the right, at any time and in its sole discretion, to:
+
+i. Approve, reject, or cancel account opening requests, in accordance with its internal policies, the Digital Asset Issuance Law, and other relevant laws.
+
+ii. Require additional information or documentation in accordance with its internal due diligence policies to comp
+
+[…]
+
+ctions.
+
+The User represents and warrants that they are not a person, entity, or jurisdiction subject to international sanctions, nor do they appear on any restrictive lists (including, without limitation, OFAC, UN, and EU lists). The User will refrain from using the Platform in violation of sanctions regimes or export controls. MIO3 may restrict, suspend, or close accounts and report to authorities when required by applicable regulations.
+
+10.8 Prohibited Persons and Restricted Jurisdictions.
+
+MIO3 will maintain a prohibited persons and restricted jurisdictions policy at tohkn.com/legal/restricted. This list may be updated without prior notice for compliance or risk reasons. Access to and use of the Platform from listed locations or by listed persons may be restricted, suspended, or denied.
+
+11. Operational Restrictions.
+
+Access to, use of, or disposal of Digital Assets may be subject to technical, operational, regulatory, or security restrictions, determined by MIO3 in compliance with its legal obligations or to safeguard the integrity of the system in accordance with applicable law, these Terms, and MIO3's internal risk-management and compliance policies.
+
+Such r

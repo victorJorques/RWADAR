@@ -1,0 +1,322 @@
+This website uses cookies
+
+We use cookies to analyse website traffic and optimise your website experience. By accepting our use of cookies, your data will be aggregated with all other user data. By clicking «accept», you consent to our use of cookies.
+
+Decline
+Accept
+Own something real.
+
+Tokenisation makes premium assets accessible by dividing them into investable tokens.
+
+How it works
+More
+Create account
+Log in
+
+Trusted by investors like you
+
+REGULATED BY
+
+Virtual Assets may lose their value in full or in part and are subject to extreme volatility. You can lose all the money you invest and do not benefit from any form of financial protection.
+
+Legal →
+Back to marketplace
+View gallery (3)
+Bond
+BOND
+Premium Real Estate Backed Bonds
+RETURN
+10%
+Annualised yield
+MINIMUM
+10,200 EUR
+10,000 tokens at 1 EUR + 2% fees
+EXIT
+Secondary market coming soon
+Invest
+Overview
+About the bond
+The issuer
+Documents
+Calculator
+Timeline
+Markets
+Premium Real Estate Backed Bonds
+
+Tokenised LynxCap bonds offer easier access to yields that are backed by real estate security.
+
+
+
+
+Private credit investments offering yields of 10% per annum have traditionally been the preserve of institutional and high-net-worth investors, with entry thresholds well beyond the reach of most. This bond changes that. Issued by LCL Opportunities 3 S.à r.l., a Luxembourg special purpose vehicle fully owned by LynxCap Investments AG (Switzerland), it offers eligible retail investors direct access to a fixed-income instrument backed by professionally managed private credit, with a minimum investment of just EUR 10,000. Proceeds are deployed into bonds issued by LCL Opportunities Luxembourg S.C.S., listed on the professional segment of the Euro MTF of the Luxembourg Stock Exchange.
+
+
+
+
+Please see important Disclaimer below and read all documents in the Documents tab before investing.
+
+
+
+
+What you are investing in
+
+When you purchase these digital bonds, you are lending money to LCL Opportunities 3 S.à r.l. In return, the company agrees to pay you a fixed interest rate of 10% per year, paid quarterly, and to return your original investment at the end of the bond's term.
+
+Fixed 10% interest per year, paid every quarter (every 3 months)
+
+Your capital is returned in full at maturity on 15 May 2030, provided the issuer has sufficient assets
+
+The bonds are recorded on the Ethereum blockchain - ownership is transparent and verifiable
+
+Issued and governed under Luxembourg law, audited by Deloitte
+
+
+
+
+△ Capital at risk
+
+If the issuer's assets are insufficient to meet its obligations, you could lose some or all of your invested capital and/or any unpaid interest. This is not a guaranteed product. Read all the documentation within the Documents tab before investing.
+
+
+
+
+Early exit options: put & call explained
+
+This bond has two special features: a Call Option and a Put Option, that allow either the issuer or the investor to end the bond early under certain conditions. Both can be triggered from 15 May 2028.
+
+
+
+
+Please refer to the Lynx Cap Retail Redemption Guide in the Documents tab.
+
+
+
+
+Call option — issuer's right
+
+The company can repay you early
+
+From 15 May 2028, the issuer may choose to repay all outstanding bonds early. You will receive your full original investment plus any interest accrued up to that date. The issuer must give at least 7 days' notice before doing so. You cannot prevent this.
+
+Earliest date: 15 May 2028
+
+
+
+
+Put option — your right
+
+You can ask to be repaid early
+
+On two specific dates, you may request the issuer repays your bonds early at full value plus accrued interest. To exercise this right, you must notify the issuer by the end of the preceding calendar quarter. You must request repayment of at least 25% of your holdings (or all of them).
+
+Dates: 15 May 2028 & 15 May 2029
+
+
+
+
+Important — put option subject to adverse event
+
+The issuer can only honour your put request if it has sufficient assets available at that time. If not (an "adverse event"), it will notify you at least 20 business days before the payment date, explain the shortfall, and offer a revised repayment amount and timeline. You will then have 5 business days to decide whether to proceed on the revised terms.
+
+
+
+
+About the fund structure
+
+The proceeds from these digital bonds are passed directly to LCL Opportunities Luxembourg S.C.S., a Luxembourg limited partnership whose bonds are listed and traded on the professional segment of the Euro MTF of the Luxembourg Stock Exchange. LynxCap Investments AG (Switzerland) is the ultimate parent company and fully owns the issuer.
+
+
+
+
+Key identifiers & technical details
+
+ISIN XS3356029788
+
+Series AC / Tranche 1
+
+LEI 485100EKU8FVREA8DP27
+
+Issuer reg. B 260326 (Luxembourg)
+
+Smart contract address (Ethereum): 0x83eCECE38d58C7CCa6085462F2437Ad67c7c338F
+
+
+
+
+Liquidity notice: These bonds are not listed or traded on any stock exchange. There is no guaranteed secondary market. You should be prepared to hold your investment until maturity (15 May 2030) unless you exercise a Put Option or the issuer exercises its Call Option. The total programme size is capped at EUR 1,000,000. This product is available to retail investors and is distributed through Tokinvest.
+
+
+
+
+
+
+
+How It Works
+
+Step 1: Invest
+
+Subscribe to the LCL Opportunities 3 Series AC Digital Bond through the Tokinvest investor platform. Subscriptions are run on a weekly basis and are closed at 5pm UAE time on the last business day of each week. Minimum investment is EUR 10,000. Your bond units are issued at EUR 1 each and held securely in your digital wallet on the Tokinvest platform.
+
+
+
+
+Step 2: Earn Quarterly Interest Distributions
+
+Receive a fixed coupon of 10% per annum, paid directly to you every quarter. Interest accrues from the settlement date of your purchase and is calculated on an Actual/Actual basis. Payments are credited in EUR to your account with Tokinvest where they can be withdrawn or reinvested on the platform.
+
+
+
+
+Step 3: Monitor Your Investment
+
+Track your bond holdings, interest payment history, and issuer updates through your Tokinvest investor dashboard.
+
+
+
+
+Step 4: Exit or Hold to Maturity
+
+At maturity on 15 May 2030, your original investment is returned in full along with any final interest. You may also exit early in three ways: by exercising your Put Option on 15 May 2028 or 15 May 2029 (subject to the issuer having sufficient assets); by selling your bonds on the Tokinvest secondary market platform where available; or through an early redemption if the issuer exercises its Call Option. Please note that secondary market liquidity is not guaranteed.
+
+
+
+
+Disclaimer
+
+Figures are based on final terms dated 23 April 2026. Capital is at risk. This information relates to a private placement of the LCL Opportunities 3 S.à r.l. Series AC Digital Bond and does not constitute a prospectus or public offer of securities in any jurisdiction; it has not been reviewed or approved by any securities regulator. This offering is not available to retail clients in the United Kingdom or Switzerland — in the UK it is available only to professional investors and eligible counterparties as defined by the FCA, and in Switzerland only to professional and institutional clients as defined under FinSA. This offering is not available to US persons as defined under Regulation S of the US Securities Act of 1933, and the bonds have not been and will not be registered under the US Securities Act or the securities laws of any US state. Prospective investors are responsible for satisfying themselves as to the laws and regulations applicable to them in their home jurisdiction before proceeding.
+
+Read all of the documentation within the Documents tab and see the important disclaimer below before making any investment decisions
+
+
+
+
+About the bond
+Annualised yield
+10%
+Maturity Date
+May 2030
+Issuer
+LCL Opportunities 3
+The issuer
+
+LynxCap Group
+
+
+
+
+LCL Opportunities 3 (the “Token Issuer”) is a private limited liability company (société à responsabilité limitée), having its registered office at 34, rue du Curé, L-1368 Luxembourg, Grand Duchy of Luxembourg, registered with the Luxembourg Register of Commerce and Companies (Registre de Commerce et des Sociétés, Luxembourg) under number B 260326.
+
+ 
+
+The Token Issuer is a fully owned subsidiary of LynxCap Investments AG, (“the Parent”) a Swiss public limited liability company, having its registered office at Lüssihofweg 4, 6300 Zoug, Switzerland, registered with the Register of Commerce of the canton of Zug under number CHE-244.186.164.
+
+Documents
+Lynx Cap Retail Whitepaper.pdf
+19 Oct 2026
+Lynx Cap Retail Risk Disclosure Statement.pdf
+19 Oct 2026
+Lynx Cap Retail Redemption Guide.pdf
+19 Oct 2026
+Limited Retail Programme information memorandum.pdf
+19 Oct 2026
+Final Terms Digital Bond Series.pdf
+19 Oct 2026
+Investment Calculator
+
+Projected investment return of
+
+€3,250 in 3.4 years
+Initial Investment
+€10,000
+Investment Cumulative Interest
+€3,250
+0
+850
+1,700
+2,550
+3,400
+Q42026
+Q32027
+Q22028
+Q12029
+Q42029
+Initial Investment
+€10,000
+Funding Timeline
+Premium Real Estate Backed Bonds available on Tokinvest
+
+June 24, 2026
+
+Investors able to purchase Premium Real Estate Backed Bonds from LCL Opportunities.
+
+Payment date for coupon
+
+July 15, 2026
+
+Coupon paid quarterly from 15 July 2026 onwards.
+
+Call Option - Issuer's Right
+
+May 15, 2028
+
+From 15 May 2028, the issuer may choose to repay all outstanding bonds early.
+
+Put option — Your Right
+
+May 15, 2028
+
+On two specific dates, you may request the issuer repays your bonds early at full value plus accrued interest - see Lynx Cap Retail Redemption Guide.
+
+Put option — Your Right
+
+May 15, 2029
+
+On two specific dates, you may request the issuer repays your bonds early at full value plus accrued interest - see Lynx Cap Retail Redemption Guide.
+
+Product end date
+
+May 15, 2030
+
+Product lifecycle ends. Final payment made 29 May 2030.
+
+Markets
+Order Book
+Total
+Buy Amount
+Buy Price
+Sell Price
+Sell Amount
+Total
+
+Only showing order depth up to 3, Show More
+
+Recently Filled Orders
+Filled	Size	Transacted Price	Type
+—	10000 Tokens	10,000 EUR	Asset Owner Retention Order
+
+Only showing 10 most recent orders
+
+Last Trade
+10,000 EUR
+
+Last traded value
+
+Estimated Value
+1 EUR
+
+Trade Volume
+10,000 EUR
+
+Last 4 weeks
+
+Market Cap
+1,000,000 EUR
+
+1,000,000 tokens
+
+Have more questions?
+
+Our team can talk you through this offering.
+
+Contact us
+0

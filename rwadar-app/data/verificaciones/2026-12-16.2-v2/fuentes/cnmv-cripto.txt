@@ -1,0 +1,1036 @@
+RELACIÓN DE PROVEEDORES DE SERVICIOS DE CRIPTOACTIVOS
+
+            Denominación    Tipos de entidad            Servicios MiCA que presta          Fecha a partir de la
+                                                                                           cual puede prestar
+  360 TREASURY SYSTEMS AG   PSC EN RÉGIMEN DE LP (País  Gestión plataforma de negociación
+    ABANCA CORPORACIÓN          de origen: ALEMANIA)                                         servicios MiCA
+         BANCARIA, S.A.         ENTIDAD DE CRÉDITO      Custodia y administración
+    ACHERON EUROPE B.V.                (ESPAÑA)         Recepción y transmisión órdenes       03/05/2025
+                                                        Servicios de transferencia            06/11/2026
+   ALARIC SECURITIES OOD    PSC EN RÉGIMEN DE LP (País                                        26/07/2025
+                              de origen: PAÍSES BAJOS)  Custodia y administración
+       ALTCOIN BG EOOD                                  Ejecución                             06/10/2026
+            AMDAX B.V.      PSC EN RÉGIMEN DE LP (País  Asesoramiento
+                                de origen: BULGARIA)    Gestión de carteras                   17/09/2026
+      AMINA (AUSTRIA) AG                                Servicios de transferencia            15/09/2025
+                            PSC EN RÉGIMEN DE LP (País
+             APLO SAS           de origen: BULGARIA)    Custodia y administración             29/10/2025
+  ATRYA TECHNOLOGIES SIA                                Canje criptos por fondos
+AVIANLABS NETHERLANDS B.V.  PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos             30/06/2026
+                              de origen: PAÍSES BAJOS)  Ejecución                             01/10/2026
+       B2C2 EUROPE SARL                                 Colocación                            02/04/2025
+          BAADER BANK       PSC EN RÉGIMEN DE LP (País  Recepción y transmisión órdenes       20/05/2026
+                                 de origen: AUSTRIA)    Asesoramiento                         24/06/2025
+     AKTIENGESELLSCHAFT                                 Gestión de carteras
+                            PSC EN RÉGIMEN DE LP (País
+                                 de origen: FRANCIA)    Custodia y administración
+                                                        Canje criptos por fondos
+                            PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos
+                                 de origen: LETONIA)    Servicios de transferencia
+                                                        Custodia y administración
+                            PSC EN RÉGIMEN DE LP (País  Ejecución
+                              de origen: PAÍSES BAJOS)  Gestión de carteras
+                                                        Servicios de transferencia
+                            PSC EN RÉGIMEN DE LP (País
+                              de origen: LUXEMBURGO)    Custodia y administración
+                                                        Canje criptos por fondos
+                            PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos
+                                de origen: ALEMANIA)    Gestión de carteras
+                                                        Servicios de transferencia
+
+                                                        Custodia y administración
+                                                        Canje criptos por fondos
+                                                        Canje criptos por criptos
+                                                        Ejecución
+                                                        Servicios de transferencia
+
+                                                        Custodia y administración
+                                                        Canje criptos por criptos
+
+                                                        Canje criptos por fondos
+                                                        Canje criptos por criptos
+                                                        Servicios de transferencia
+
+                                                        Canje criptos por fondos
+                                                        Canje criptos por criptos
+                                                        Ejecución
+
+                                                        Ejecución
+Denominación                 Tipos de entidad            Servicios MiCA que presta        Fecha a partir de la
+                                                                                          cual puede prestar
+    BANCO BILBAO VIZCAYA         ENTIDAD DE CRÉDITO      Custodia y administración
+        ARGENTARIA, S.A.                (ESPAÑA)         Ejecución                          servicios MiCA
+          BANK FRICK AG                                  Servicios de transferencia
+                             PSC EN RÉGIMEN DE LP (País  Custodia y administración           05/03/2025
+      BANKING CIRCLE S.A.    de origen: LIECHTENSETEIN)  Ejecución                           24/02/2026
+        BASQUE PAY, S.L.     PSC EN RÉGIMEN DE LP (País  Servicios de transferencia          15/04/2026
+                                                         Canje criptos por fondos            31/07/2026
+     BEQUANT PRO LIMITED       de origen: LUXEMBURGO)    Canje criptos por criptos           01/07/2026
+           BIT BASE, S.L.             PSC (ESPAÑA)       Servicios de transferencia          27/11/2026
+                                                                                             24/06/2026
+ BITCOIN SUISSE (EUROPE) AG  PSC EN RÉGIMEN DE LP (País  Recepción y transmisión órdenes
+                                   de origen: MALTA)                                         31/10/2025
+       BITCOINFORME, S.L.                   PSC          Custodia y administración
+              (BIT2ME)                  (ESPAÑA)         Canje criptos por fondos            26/06/2026
+                                                         Canje criptos por criptos           13/05/2025
+     BITFLYER EUROPE S.A.    PSC EN RÉGIMEN DE LP (País  Servicios de transferencia          21/09/2025
+                              de origen: LIECHTENSTEIN)
+      BITGO EUROPE GMBH                                  Canje criptos por fondos            21/11/2025
+                                            PSC
+           BITONIC B.V.                 (ESPAÑA)         Custodia y administración           21/02/2025
+BITPANDA ASSET MANAGEMENT                                Canje criptos por fondos
+                             PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos
+               GMBH            de origen: LUXEMBURGO)    Ejecución
+                                                         Recepción y transmisión órdenes
+                             PSC EN RÉGIMEN DE LP (País  Servicios de transferencia
+                                 de origen: ALEMANIA)
+                                                         Custodia y administración
+                             PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos
+                               de origen: PAÍSES BAJOS)  Canje criptos por criptos
+                                                         Ejecución
+                             PSC EN RÉGIMEN DE LP (País  Colocación
+                                 de origen: ALEMANIA)    Recepción y transmisión órdenes
+                                                         Servicios de transferencia
+                                                         Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Ejecución
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Servicio de transferencia
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Ejecución
+                                                         Recepción y transmisión órdenes
+
+                                                         Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Ejecución
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Gestión de carteras
+           Denominación     Tipos de entidad            Servicios MiCA que presta          Fecha a partir de la
+                                                                                           cual puede prestar
+        BITPANDA GMBH       PSC EN RÉGIMEN DE LP (País  Custodia y administración
+           BITPAY B.V.           de origen: AUSTRIA)    Canje criptos por fondos             servicios MiCA
+                                                        Canje criptos por criptos
+         BITSTACK SAS       PSC EN RÉGIMEN DE LP (País  Ejecución                             14/04/2025
+                              de origen: PAISES BAJOS)
+    BITSTAMP EUROPE S.A.                                Colocación                            15/07/2026
+                            PSC EN RÉGIMEN DE LP (País  Recepción y transmisión órdenes       01/10/2025
+          BITVAVO B.V.           de origen: FRANCIA)    Servicios de transferencia
+            BLEAP SIA                                                                         15/05/2025
+                            PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos
+         BLOCKBEN SIA         de origen: LUXEMBURGO)    Servicios de transferencia            14/07/2025
+                                                                                              15/06/2025
+       BLOCKNODES SAS       PSC EN RÉGIMEN DE LP (País  Custodia y administración             19/12/2025
+                              de origen: PAÍSES BAJOS)  Canje criptos por fondos
+        BLOCKRISE B.V.                                  Canje criptos por criptos             01/05/2026
+            BLOX B.V.       PSC EN RÉGIMEN DE LP (País  Ejecución
+                                 de origen: LETONIA)    Servicios de transferencia            25/11/2025
+        BLOCKCHAIN.COM                                                                        30/09/2025
+OPERATIONS (MALTA) LIMITED  PSC EN RÉGIMEN DE LP (País  Custodia y administración             22/10/2025
+                                 de origen: LETONIA)    Gestión plataforma de negociación
+                                                        Canje criptos por fondos
+                            PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos
+                                 de origen: FRANCIA)    Ejecución
+                                                        Recepción y transmisión órdenes
+                            PSC EN RÉGIMEN DE LP (País  Servicios de transferencia
+                              de origen: PAISES BAJOS)
+                                                        Custodia y administración
+                            PSC EN RÉGIMEN DE LP (País  Gestión plataforma de negociación
+                              de origen: PAISES BAJOS)  Servicios de transferencia
+
+                            PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos
+                                  de origen: MALTA)     Canje criptos por criptos
+                                                        Custodia y administración
+                                                        Canje criptos por fondos
+                                                        Canje criptos por criptos
+                                                        Colocación
+                                                        Servicios de transferencia
+                                                        Custodia y administración
+                                                        Ejecución
+                                                        Colocación
+                                                        Asesoramiento
+                                                        Gestión de carteras
+                                                        Servicios de transferencia
+
+                                                        Custodia y administración
+                                                        Ejecución
+                                                        Gestión de carteras
+                                                        Servicios de transferencia
+
+                                                        Custodia y administración
+                                                        Canje criptos por fondos
+                                                        Servicios de transferencia
+
+                                                        Custodia y administración
+                                                        Canje criptos por fondos
+                                                        Canje criptos por criptos
+                                                        Ejecución
+                                                        Servicios de transferencia
+Denominación                 Tipos de entidad            Servicios MiCA que presta        Fecha a partir de la
+                                                                                          cual puede prestar
+  BOERSE STUTTGART DIGITAL   PSC EN RÉGIMEN DE LP (País  Custodia y administración
+         CUSTODY GMBH            de origen: ALEMANIA)    Servicio de transferencia          servicios MiCA
+
+     BRIDGE BUILDING S.A.    PSC EN RÉGIMEN DE LP (País  Custodia y administración           01/04/2025
+                               de origen: LUXEMBURGO)    Canje criptos por fondos            29/06/2026
+   BRILLIANTSCOPE TRADING                                Canje criptos por criptos
+                             PSC EN RÉGIMEN DE LP (País  Servicios de transferencia          03/07/2026
+    BTC DIRECT EUROPA B.V.         de origen: CHIPRE)
+    BULLISH EUROPE GMBH                                  Custodia y administración           01/05/2026
+                             PSC EN RÉGIMEN LP (País de  Canje criptos por fondos            18/06/2025
+          BYBIT EU GMBH          origen: PAISES BAJOS)   Canje criptos por criptos           04/09/2025
+           CACEIS BANK                                   Ejecución
+         CAIXABANK, S.A.     PSC EN RÉGIMEN LP (País de  Colocación                          28/05/2025
+     CALAMATTA CUSCHIERI           origen: ALEMANIA)     Recepción y transmisión órdenes
+INVESTMENT SERVICES LIMITED                              Servicios de transferencia          30/09/2025
+         CECABANK, S.A.      PSC EN RÉGIMEN DE LP (País                                      27/03/2026
+        CELSION BANK AG           de origen: AUSTRIA)    Canje de criptos por criptos        01/12/2026
+  CF TECHNOLOGIES LIMITED                                Canje criptos por fondos            24/07/2025
+   CHANGE SECURITIES B.V.    PSC EN RÉGIMEN DE LP (País  Servicios de transferencia          15/04/2026
+ CIRCLE INTERNET FINANCIAL        de origen: FRANCIA)
+           EUROPE SAS            ENTIDAD DE CRÉDITO      Custodia y administración           02/07/2026
+                                        (ESPAÑA)         Canje criptos por fondos            01/05/2026
+                                                         Canje criptos por criptos           23/04/2026
+                             PSC EN RÉGIMEN DE LP (País  Ejecución
+                                   de origen: MALTA)     Servicios de transferencia
+
+                                 ENTIDAD DE CRÉDITO      Custodia y administración
+                                        (ESPAÑA)         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                             PSC EN RÉGIMEN DE LP (País  Colocación
+                              de origen: LIECHTENSTEIN)  Servicios de transferencia
+                             PSC EN RÉGIMEN DE LP (País
+                                                         Custodia y administración
+                                   de origen: MALTA)     Recepción y transmisión órdenes
+                             PSC EN RÉGIMEN DE LP (País  Servicios de transferencia
+
+                               de origen: PAÍSES BAJOS)  Custodia y administración
+                             PSC EN RÉGIMEN DE LP (País  Ejecución
+                                                         Recepción y transmisión órdenes
+                                  de origen: FRANCIA)    Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Ejecución
+
+                                                         Custodia y administración
+                                                         Recepción y transmisión órdenes
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Ejecución
+
+                                                         Custodia y administración
+                                                         Servicios de transferencia
+           Denominación    Tipos de entidad             Servicios MiCA que presta          Fecha a partir de la
+                                                                                           cual puede prestar
+CLEARSTREAM BANKING S.A.   PSC EN RÉGIMEN DE LP (País   Custodia y administración
+  CLOVERUM FINANCE (CY)      de origen: LUXEMBURGO)                                          servicios MiCA
+             LIMITED                                    Custodia y administración
+                           PSC EN RÉGIMEN DE LP (País   Canje criptos por fondos              07/04/2025
+COINBASE LUXEMBOURG S.A.          de origen: CHIPRE)    Canje criptos por criptos             31/07/2026
+                                                        Ejecución
+        COINHOUSE SAS      PSC EN RÉGIMEN DE LP (País   Recepción y transmisión órdenes       20/06/2025
+                             de origen: LUXEMBURGO)     Servicios de transferencia            19/01/2026
+          COINIFY APS                                                                         07/05/2026
+  COINJAR EUROPE LIMITED   PSC EN RÉGIMEN DE LP (País   Custodia y administración
+                                 de origen: FRANCIA)    Canje criptos por fondos              29/05/2026
+         COINMATE A.S.                                  Canje criptos por criptos             09/12/2025
+        COINMERCE B.V.     PSC EN RÉGIMEN DE LP (País   Ejecución
+COLLECT & EXCHANGE CY LTD      de origen: DINAMARCA)    Recepción y transmisión órdenes       03/06/2026
+      CONFIRMO LIMITED                                  Colocación
+      CRIPTAN TRADE, S.L.  PSC EN RÉGIMEN DE LP (País                                         05/11/2025
+                                 de origen: IRLANDA)    Custodia y administración             01/12/2025
+                                                        Canje criptos por fondos              16/12/2025
+                           PSC EN RÉGIMEN DE LP (País   Canje criptos por criptos             26/06/2026
+                           de origen: REPÚBLICA CHECA)  Ejecución
+                           PSC EN RÉGIMEN DE LP (País   Asesoramiento
+                                                        Gestión de carteras
+                              de origen: PAISES BAJOS)  Servicios de transferencia
+                           PSC EN RÉGIMEN DE LP (País
+                                                        Canje criptos por fondos
+                                  de origen: CHIPRE)    Canje criptos por criptos
+                           PSC EN RÉGIMEN DE LP (País   Ejecución
+                                                        Servicios de transferencia
+                                 de origen: IRLANDA)    Custodia y administración
+                                          PSC           Canje criptos por fondos
+                                                        Canje criptos por criptos
+                                       (ESPAÑA)         Servicios de transferencia
+                                                        Custodia y administración
+                                                        Canje criptos por fondos
+                                                        Canje criptos por criptos
+                                                        Gestión plataforma de negociación
+                                                        Servicios de transferencia
+                                                        Custodia y administración
+                                                        Canje criptos por fondos
+                                                        Canje criptos por criptos
+                                                        Servicios de transferencia
+
+                                                        Custodia y administración
+                                                        Canje criptos por fondos
+                                                        Canje criptos por criptos
+                                                        Servicios de transferencia
+
+                                                        Canje criptos por fondos
+                                                        Canje criptos por criptos
+
+                                                        Servicios de transferencia
+
+                                                        Custodia y administración
+                                                        Canje criptos por fondos
+                                                        Canje criptos por criptos
+                                                        Servicios de transferencia
+        Denominación    Tipos de entidad            Servicios MiCA que presta        Fecha a partir de la
+                                                                                     cual puede prestar
+CROSSMINT EUROPE, S.L.                 PSC          Custodia y administración
+    CRYPTO FINANCE                 (ESPAÑA)         Canje criptos por fondos           servicios MiCA
+                        PSC EN RÉGIMEN DE LP (País  Servicios de transferencia
+ (DEUTSCHLAND) GMBH         de origen: ALEMANIA)                                        26/06/2026
+                                                    Custodia y administración
+   CRYPTONOW GMBH       PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos            01/03/2025
+                             de origen: AUSTRIA)    Canje criptos por criptos
+   DAMEX DIGITAL LTD                                Ejecución                           15/10/2025
+ DAMOON TECHNOLOGY      PSC EN RÉGIMEN DE LP (País  Servicios de transferencia
+                              de origen: MALTA)                                         18/06/2026
+       (EUROPE) AG                                  Custodia y administración           13/07/2026
+       DEBLOCK SAS      PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos            15/06/2025
+  DECENTRALIZED, UAB     de origen: LIECHTENSTEIN   Canje criptos por criptos           16/12/2025
+      DECUBATE B.V.                                 Servicios de transferencia          04/08/2025
+   DEUTSCHE BANK AG     PSC EN RÉGIMEN DE LP (País  Custodia y administración           12/10/2026
+DIGITAL ASSETS LIMITED       de origen: FRANCIA)    Canje criptos por fondos            01/07/2026
+LIABILITY COMPANY FOR                               Canje criptos por criptos
+  INTERMEDIATION AND    PSC EN RÉGIMEN DE LP (País  Ejecución                           01/07/2026
+                             de origen: LITUANIA)   Servicios de transferencia
+         SERVICES                                                                       12/06/2026
+                        PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos            15/04/2026
+ DLT SECURITIES GMBH      de origen: PAISES BAJOS)  Servicios de transferencia
+
+    DUE NETWORK S.L.    PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos
+ ELECTROCOIN LTD FOR        de origen: ALEMANIA)    Canje criptos por criptos
+                                                    Ejecución
+         SERVICES       PSC EN RÉGIMEN DE LP (País
+                             de origen: CROACIA)    Custodia y administración
+                                                    Canje criptos por fondos
+                        PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos
+                            de origen: ALEMANIA)    Servicios de transferencia
+
+                                       PSC          Custodia y administración
+                                   (ESPAÑA)         Ejecución
+                        PSC EN RÉGIMEN DE LP (País  Colocación
+                             de origen: CROACIA)    Custodia y administración
+                                                    Servicios de transferencia
+
+                                                    Custodia y administración
+                                                    Canje criptos por fondos
+                                                    Canje criptos por criptos
+                                                    Colocación
+                                                    Servicios de transferencia
+
+                                                    Canje criptos por fondos
+                                                    Canje criptos por criptos
+                                                    Ejecución
+
+                                                    Colocación
+                                                    Recepción y transmisión órdenes
+                                                    Asesoramiento
+                                                    Gestión de carteras
+
+                                                    Canje criptos por fondos
+                                                    Canje criptos por criptos
+                                                    Custodia y administración
+                                                    Canje criptos por fondos
+                                                    Canje criptos por criptos
+           Denominación     Tipos de entidad             Servicios MiCA que presta          Fecha a partir de la
+                                                                                            cual puede prestar
+     ETORO (EUROPE) LTD     PSC EN RÉGIMEN DE LP (País   Custodia y administración
+ EU INTERNET VENTURES B.V.         de origen: CHIPRE)    Canje criptos por fondos             servicios MiCA
+                                                         Ejecución
+            EUWAX AG        PSC EN RÉGIMEN DE LP (País   Recepción y transmisión órdenes       22/03/2025
+ EVEREST NETWORK LIMITED    de origen: PAÍSES BAJOS)     Asesoramiento
+                            PSC EN RÉGIMEN DE LP (País   Gestión de carteras                   08/10/2025
+       FALCONX LIMITED                                                                         01/05/2025
+                                 de origen: ALEMANIA)    Canje criptos por fondos              17/07/2026
+         FF DIGITAL LTD     PSC EN RÉGIMEN DE LP (País   Canje criptos por criptos
+FIAT REPUBLIC NETHERLANDS                                Servicios de transferencia            01/07/2026
+                                    de origen: MALTA
+                B.V.        PSC EN RÉGIMEN DE LP (País   Canje criptos por fondos              15/10/2026
+        FINCTEK UE SAS                                   Canje criptos por criptos
+                                   de origen: MALTA)                                           05/08/2025
+            FINST B.V.                                   Custodia y administración             11/09/2025
+FINTECH PAYMENTS PSC, S.L.  PSC EN RÉGIMEN DE LP (País   Ejecución
+                                 de origen: BULGARIA)    Colocación                            23/07/2025
+       FINTECH SK S.R.O.                                 Recepción y transmisión órdenes       31/07/2026
+      FINTEGENCE, S.R.O.    PSC EN RÉGIMEN DE LP (País   Servicios de transferencia            01/01/2026
+                               de origen: PAISES BAJOS)  Custodia y administración             19/12/2024
+                                                         Canje criptos por fondos
+                            PSC EN RÉGIMEN DE LP (País   Canje criptos por criptos
+                                  de origen: FRANCIA)    Ejecución
+                                                         Servicios de transferencia
+                            PSC EN RÉGIMEN DE LP (País   Custodia y administración
+                               de origen: PAÍSES BAJOS)  Canje criptos por fondos
+                                     PSC (ESPAÑA)        Canje criptos por criptos
+                                                         Ejecución
+                            PSC EN RÉGIMEN DE LP (País   Recepción y transmisión órdenes
+                               de origen: ESLOVAQUIA)    Gestión de carteras
+                                                         Servicios de transferencia
+                            PSC EN RÉGIMEN DE LP (País   Gestión plataforma de negociación
+                               de origen: ESLOVAQUIA)
+                                                         Custodia y administración
+                                                         Servicio de transferencia
+
+                                                         Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Ejecución
+                                                         Colocación
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Ejecución
+                                                         Recepción y transmisión órdenes
+                                                         Servicios de transferencia
+
+                                                         Canje criptos por fondos
+
+                                                         Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Ejecución
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Servicios de transferencia
+        Denominación     Tipos de entidad            Servicios MiCA que presta          Fecha a partir de la
+                                                                                        cual puede prestar
+   FIOR DIGITAL GMBH     PSC EN RÉGIMEN DE LP (País  Custodia y administración
+       FIPTO PI SAS           de origen: AUSTRIA)    Canje criptos por fondos             servicios MiCA
+                                                     Servicios de transferencia
+FIREFISH EUROPE, S.R.O.  PSC EN RÉGIMEN DE LP (País                                        27/11/2025
+           FIRI AS            de origen: FRANCIA)    Custodia y administración             28/03/2026
+                                                     Canje criptos por fondos              01/08/2026
+FLATEXDEGIRO BANK SE     PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos
+         FLOIN AG           de origen: ESLOVAQUIA)   Ejecución                             10/09/2026
+                                                     Servicios de transferencia            28/04/2025
+FLOWDESK EUROPE SAS      PSC EN RÉGIMEN DE LP (País                                        10/06/2026
+ FORIS DAX MALTA LTD                de origen:       Custodia y administración
+      (CRYPTO.COM)                                   Canje criptos por fondos              25/06/2025
+                         PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos
+       FUMBI, S.R.O.         de origen: ALEMANIA)    Servicios de transferencia            12/02/2025
+                                                     Custodia y administración
+   GATE TECHNOLOGY       PSC EN RÉGIMEN DE LP (País  Gestión plataforma de negociación     01/01/2026
+                          de origen: LIECHTENSTEIN)  Canje criptos por fondos
+                         PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos             30/09/2025
+                                                     Ejecución
+                              de origen: FRANCIA)    Servicios de transferencia
+                         PSC EN RÉGIMEN DE LP (País
+                                                     Ejecución
+                               de origen: MALTA)
+                                                     Custodia y administración
+                         PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos
+                            de origen: ESLOVAQUIA)   Canje criptos por criptos
+                                                     Colocación
+                         PSC EN RÉGIMEN DE LP (País  Servicios de transferencia
+                               de origen: MALTA)
+                                                     Custodia y administración
+                                                     Canje criptos por fondos
+                                                     Canje criptos por criptos
+                                                     Ejecución
+                                                     Servicios de transferencia
+
+                                                     Custodia y administración
+                                                     Canje criptos por fondos
+                                                     Canje criptos por criptos
+                                                     Ejecución
+                                                     Recepción y transmisión órdenes
+                                                     Servicios de transferencia
+                                                     Custodia y administración
+                                                     Canje criptos por fondos
+                                                     Canje criptos por criptos
+                                                     Asesoramiento
+                                                     Gestión de carteras
+                                                     Servicios de transferencia
+
+                                                     Custodia y administración
+                                                     Gestión plataforma de negociación
+                                                     Canje criptos por fondos
+                                                     Canje criptos por criptos
+                                                     Ejecución
+                                                     Servicios de transferencia
+Denominación                   Tipos de entidad             Servicios MiCA que presta        Fecha a partir de la
+                                                                                             cual puede prestar
+ GATEHUB EXCHANGE, DRUŽBA      PSC EN RÉGIMEN DE LP (País   Custodia y administración
+ZA IZVAJANJE STORITEV V ZVEZI      de origen: ESLOVENIA)    Canje criptos por fondos           servicios MiCA
+                                                            Canje criptos por criptos
+   S KRIPTOSREDSTVI, D.O.O.    PSC EN RÉGIMEN DE LP (País   Servicios de transferencia          02/09/2026
+                                      de origen: MALTA)
+GEMINI INTERGALACTIC EU LTD                                 Custodia y administración           21/08/2025
+                               PSC EN RÉGIMEN DE LP (País   Canje criptos por fondos
+              GOIN SAS               de origen: FRANCIA)    Canje criptos por criptos           01/01/2026
+                                                            Ejecución
+           HERCLE S.R.L.       PSC EN RÉGIMEN DE LP (País   Colocación                          10/07/2026
+HIDDEN ROAD PARTNERS CIV NL            de origen: ITALIA)   Recepción y transmisión órdenes     30/12/2024
+                                                            Servicios de transferencia          15/07/2026
+                 B.V.          PSC EN RÉGIMEN DE LP (País                                       23/07/2026
+           HODLERIS SIA           de origen: PAÍSES BAJOS)  Custodia y administración           10/12/2025
+            HODLI S.R.L.                                    Canje criptos por fondos            01/11/2025
+ IG EUROPE GMBH, SUCURSAL      PSC EN RÉGIMEN DE LP (País   Canje criptos por criptos           22/01/2026
+                                     de origen: LETONIA)    Ejecución                           01/09/2026
+             EN ESPAÑA                                      Asesoramiento                       10/07/2026
+ILIRIKA BORZNO POSREDNIŠKA     PSC EN RÉGIMEN DE LP (País   Gestión de carteras
+                                       de origen: ITALIA)   Servicios de transferencia
+              HIŠA D.D.
+INTERACTIVE BROKERS IRELAND    PSC QUE PRESTA SERVICIOS     Custodia y administración
+                                  EN ESPAÑA A TRAVÉS DE     Canje criptos por fondos
+               LIMITED           SUCURSAL (País de origen:  Canje criptos por criptos
+      INVITY FINANCE S.R.O.               ALEMANIA)         Servicios de transferencia
+  IQANA TECHNOLOGIES, S.L.                                  Canje criptos por fondos
+                               PSC EN RÉGIMEN DE LP (País   Canje criptos por criptos
+                                   de origen: ESLOVENIA)    Ejecución
+                                                            Custodia y administración
+                               PSC EN RÉGIMEN DE LP (País   Canje criptos por fondos
+                                     de origen: IRLANDA)    Canje criptos por criptos
+                                                            Servicios de transferencia
+                               PSC EN RÉGIMEN DE LP (País   Custodia y administración
+                               de origen: REPÚBLICA CHECA)  Gestión de carteras
+                                                            Custodia y administración
+                                              PSC           Canje criptos por fondos
+                                           (ESPAÑA)         Canje criptos por criptos
+                                                            Ejecución
+
+                                                            Custodia y administración
+                                                            Ejecución
+                                                            Recepción y transmisión órdenes
+                                                            Gestión de carteras
+
+                                                            Recepción y transmisión órdenes
+
+                                                            Custodia y administración
+                                                            Canje criptos por fondos
+                                                            Canje criptos por criptos
+                                                            Ejecución
+                                                            Recepción y transmisión órdenes
+                                                            Servicios de transferencia
+
+                                                            Gestión de carteras
+           Denominación    Tipos de entidad            Servicios MiCA que presta        Fecha a partir de la
+                                                                                        cual puede prestar
+             J2TX LTD      PSC EN RÉGIMEN DE LP (País  Custodia y administración
+           JANUAR APS            de origen: CHIPRE)    Canje criptos por fondos           servicios MiCA
+KAISER PARTNER PRIVATBANK                              Canje criptos por criptos
+                           PSC EN RÉGIMEN DE LP (País  Ejecución                           16/03/2026
+                 AG           de origen: DINAMARCA)    Recepción y transmisión órdenes
+        KEYROCK FR SAS                                 Servicios de transferencia          29/06/2026
+                           PSC EN RÉGIMEN DE LP (País                                      01/07/2026
+      KRYPTO KNIGHT LTD     de origen: LIECHTENSTEIN)  Custodia y administración
+                                                       Ejecución                           12/06/2026
+KUCOIN EU EXCHANGE GMBH    PSC EN RÉGIMEN DE LP (País  Servicios de transferencia
+        KUTXABANK, S.A.         de origen: FRANCIA)    Custodia y administración           03/07/2026
+      KVARN CAPITAL OY                                 Recepción y transmisión órdenes
+                           PSC EN RÉGIMEN DE LP (País  Gestión de carteras                 27/11/2025
+LEGEND FINANCIAL IRELAND         de origen: CHIPRE)    Servicios de transferencia          27/03/2026
+             LIMITED                                                                       18/12/2025
+                           PSC EN RÉGIMEN DE LP (País  Custodia y administración           10/10/2025
+         LEONOD SARL            de origen: AUSTRIA)    Canje criptos por fondos            22/06/2026
+          LGT BANK AG          ENTIDAD DE CRÉDITO      Canje criptos por criptos           01/02/2026
+   LIGHTSPARK PAYMENTS                (ESPAÑA)         Ejecución
+           EUROPE AS                                   Servicios de transferencia          01/07/2026
+                           PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                               de origen: FINLANDIA)   Canje criptos por fondos
+                                                       Canje criptos por criptos
+                           PSC EN RÉGIMEN DE LP (País  Ejecución
+                                de origen: IRLANDA)    Recepción y transmisión órdenes
+                                                       Servicios de transferencia
+                           PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                                de origen: FRANCIA)    Canje criptos por fondos
+                                                       Canje criptos por criptos
+                           PSC EN RÉGIMEN DE LP (País  Recepción y transmisión órdenes
+                            de origen: LIECHTENSTEIN)  Servicios de transferencia
+                           PSC EN RÉGIMEN DE LP (País
+                                                       Custodia y administración
+                                de origen: ESTONIA)    Recepción y transmisión órdenes
+                                                       Servicios de transferencia
+
+                                                       Custodia y administración
+                                                       Ejecución
+                                                       Recepción y transmisión órdenes
+                                                       Servicios de transferencia
+
+                                                       Canje criptos por fondos
+                                                       Canje criptos por criptos
+
+                                                       Canje criptos por fondos
+
+                                                       Custodia y administración
+                                                       Ejecución
+                                                       Recepción y transmisión órdenes
+                                                       Servicios de transferencia
+
+                                                       Custodia y administración
+                                                       Canje criptos por fondos
+                                                       Canje criptos por criptos
+                                                       Servicios de transferencia
+       Denominación     Tipos de entidad             Servicios MiCA que presta          Fecha a partir de la
+                                                                                        cual puede prestar
+   MADISON SIX J.S.A.   PSC EN RÉGIMEN DE LP (País   Custodia y administración
+ MEREAU FINANCE SAS        de origen: ESLOVAQUIA)    Canje criptos por fondos             servicios MiCA
+                                                     Canje criptos por criptos
+        MERIA SAS       PSC EN RÉGIMEN DE LP (País   Ejecución                             19/12/2025
+                              de origen: FRANCIA)    Recepción y transmisión órdenes       01/06/2026
+    METAL GEAR SAS                                   Servicios de transferencia            20/04/2026
+                        PSC EN RÉGIMEN DE LP (País
+  MINOS GLOBAL, S.L.          de origen: FRANCIA)    Asesoramiento                         01/07/2026
+                                                     Gestión de carteras
+  MIPSOFTWARE S.R.O.    PSC EN RÉGIMEN DE LP (País                                         30/06/2026
+MOONPAY EUROPE B.V.           de origen: FRANCIA)    Custodia y administración
+M.P. DEVELOPERS S.R.O.                               Canje criptos por fondos              26/09/2026
+                                       PSC           Ejecución                             15/01/2025
+       N26 BANK SE                  (ESPAÑA)         Asesoramiento
+     NEVERLESS SIA                                   Gestión de carteras                   01/07/2026
+     NEWRAILS UAB       PSC EN RÉGIMEN DE LP (País   Servicios de transferencia            08/07/2025
+       NEXDESK SIA      de origen: REPÚBLICA CHECA)                                        22/06/2026
+    NODU DIGITAL SIA    PSC EN RÉGIMEN DE LP (País   Custodia y administración             12/04/2026
+                                                     Canje criptos por fondos              15/12/2025
+                           de origen: PAISES BAJOS)  Ejecución                             01/09/2026
+                                                     Servicios de transferencia
+                        PSC EN RÉGIMEN DE LP (País
+                        de origen: REPÚBLICA CHECA)  Custodia y administración
+                        PSC EN RÉGIMEN DE LP (País   Canje criptos por fondos
+                                                     Canje criptos por criptos
+                             de origen: ALEMANIA)    Ejecución
+                        PSC EN RÉGIMEN DE LP (País   Colocación
+                                                     Recepción y transmisión órdenes
+                              de origen: LETONIA)    Servicios de transferencia
+                        PSC EN RÉGIMEN DE LP (País
+                                                     Custodia y administración
+                              de origen: LITUANIA)   Ejecución
+                        PSC EN RÉGIMEN DE LP (País   Servicios de transferencia
+
+                              de origen: LETONIA)    Canje criptos por fondos
+                        PSC EN RÉGIMEN DE LP (País   Canje criptos por criptos
+                                                     Servicios de transferencia
+                              de origen: LETONIA)
+                                                     Custodia y administración
+                                                     Gestión plataforma de negociación
+                                                     Canje criptos por fondos
+                                                     Canje criptos por criptos
+                                                     Ejecución
+                                                     Servicios de transferencia
+
+                                                     Recepción y transmisión órdenes
+
+                                                     Custodia y administración
+                                                     Canje criptos por fondos
+                                                     Canje criptos por criptos
+                                                     Gestión de carteras
+                                                     Servicios de transferencia
+
+                                                     Custodia y administración
+                                                     Servicios de transferencia
+
+                                                     Custodia y administración
+                                                     Ejecución
+                                                     Servicios de transferencia
+
+                                                     Canje criptos por fondos
+                                                     Servicios de transferencia
+             Denominación     Tipos de entidad            Servicios MiCA que presta          Fecha a partir de la
+                                                                                             cual puede prestar
+  NOEMON FINANCE LIMITED      PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                                    de origen: CHIPRE)    Canje criptos por fondos             servicios MiCA
+       NOEMON TECH LTD                                    Canje criptos por criptos
+        NORTHSTAKE APS        PSC EN RÉGIMEN DE LP (País  Ejecución                             20/04/2026
+NORWEGIAN BLOCK EXCHANGE            de origen: CHIPRE)    Recepción y transmisión órdenes
+                                                          Asesoramiento                         01/07/2026
+                  AS          PSC EN RÉGIMEN DE LP (País  Gestión de carteras
+      NUVEI LIQUIDITY UAB        de origen: DINAMARCA)                                          07/04/2026
+                                                          Custodia y administración             02/07/2026
+           OKAZIO S.R.O.      PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos
+                                  de origen: NORUEGA)     Canje criptos por criptos             16/12/2025
+      OKX EUROPE LIMITED                                  Colocación                            15/01/2026
+ ONE TRADING EXCHANGE B.V.    PSC EN RÉGIMEN DE LP (País  Ejecución
+ OP DIGITAL SERVICES LIMITED       de origen: LITUANIA)   Recepción y transmisión órdenes       27/11/2025
+                                                          Gestión de carteras
+         OPEN BANK, S.A.      PSC EN RÉGIMEN DE LP (País  Servicios de transferencia            30/06/2025
+                                 de origen: ESLOVAQUIA)                                         24/06/2026
+                                                          Custodia y administración             24/07/2025
+                              PSC EN RÉGIMEN DE LP (País  Ejecución
+                                    de origen: MALTA)     Servicios de transferencia
+
+                              PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                                de origen: PAÍSES BAJOS)  Gestión plataforma de negociación
+                                                          Canje criptos por fondos
+                              PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos
+                                    de origen: MALTA)     Ejecución
+                                                          Recepción y transmisión órdenes
+                                  ENTIDAD DE CRÉDITO      Servicios de transferencia
+                                         (ESPAÑA)
+                                                          Custodia y administración
+                                                          Canje criptos por fondos
+                                                          Canje criptos por criptos
+                                                          Servicios de transferencia
+
+                                                          Custodia y administración
+                                                          Ejecución
+                                                          Asesoramiento
+                                                          Gestión de carteras
+                                                          Servicios de transferencia
+
+                                                          Custodia y administración
+
+                                                          Gestión plataforma de negociación
+
+                                                          Canje criptos por fondos
+
+                                                          Canje criptos por criptos
+
+                                                          Ejecución
+
+                                                          Colocación
+
+                                                          Recepción y transmisión órdenes
+
+                                                          Gestión de carteras
+
+                                                          Servicios de transferencia
+
+                                                          Custodia y administración
+
+                                                          Gestión plataforma de negociación
+
+                                                          Custodia y administración
+                                                          Canje criptos por fondos
+                                                          Canje criptos por criptos
+                                                          Ejecución
+                                                          Servicios de transferencia
+
+                                                          Custodia y administración
+
+                                                          Ejecución
+            Denominación     Tipos de entidad            Servicios MiCA que presta          Fecha a partir de la
+                                                                                            cual puede prestar
+       PAYHOUND LIMITED      PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                                   de origen: MALTA)     Canje criptos por fondos             servicios MiCA
+           PAYMIUM SAS                                   Canje criptos por criptos
+                             PSC EN RÉGIMEN DE LP (País  Ejecución                             03/12/2025
+PAYSAFE PAYMENT SOLUTIONS         de origen: FRANCIA)    Servicios de transferencia
+              LIMITED                                    Custodia y administración             22/06/2026
+                             PSC EN RÉGIMEN DE LP (País  Gestión plataforma de negociación
+            PAYTOP SAS            de origen: IRLANDA)    Canje criptos por fondos              03/12/2025
+                                                         Canje criptos por criptos             21/05/2026
+PAYWARD EUROPE SOLUTIONS     PSC EN RÉGIMEN DE LP (País  Ejecución
+              LIMITED             de origen: FRANCIA)    Servicios de transferencia            25/06/2025
+
+ PELICAN EXCHANGE EUROPE     PSC EN RÉGIMEN DE LP (País  Custodia y administración             22/12/2025
+              LIMITED             de origen: IRLANDA)    Canje criptos por fondos
+                                                         Canje criptos por criptos             01/03/2026
+PENNING FINANCIAL SERVICES   PSC EN RÉGIMEN DE LP (País  Servicios de transferencia
+                 APS               de origen: CHIPRE)    Custodia y administración             01/05/2026
+                                                         Canje criptos por fondos              09/10/2026
+   PIONEW IRELAND LIMITED    PSC EN RÉGIMEN DE LP (País  Servicios de transferencia            30/06/2026
+     PRAKMA MARKETS, S.L.       de origen: DINAMARCA)                                          12/11/2025
+   PROSEGUR CUSTODIA DE                                  Custodia y administración             02/12/2025
+    ACTIVOS DIGITALES, S.L.  PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos
+                                  de origen: IRLANDA)    Canje criptos por criptos
+PUSH VIRTUAL ASSETS IRELAND                 PSC          Ejecución
+              LIMITED                   (ESPAÑA)         Colocación
+                                            PSC          Recepción y transmisión órdenes
+    RAMP SWAPS (IRELAND)                (ESPAÑA)         Gestión de carteras
+              LIMITED                                    Ejecución
+                             PSC EN RÉGIMEN DE LP (País  Recepción y transmisión órdenes
+                                  de origen: IRLANDA)    Asesoramiento
+                                                         Gestión de carteras
+                             PSC EN RÉGIMEN DE LP (País
+                                  de origen: IRLANDA)    Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Ejecución
+                                                         Recepción y transmisión órdenes
+                                                         Gestión de carteras
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Gestión plataforma de negociación
+                                                         Canje criptos por fondos
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Recepción y transmisión órdenes
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Recepción y transmisión órdenes
+                                                         Servicios de transferencia
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+
+                                                         Canje criptos por fondos
+            Denominación     Tipos de entidad            Servicios MiCA que presta          Fecha a partir de la
+                                                                                            cual puede prestar
+  RCUBE ASSET MANAGEMENT     PSC EN RÉGIMEN DE LP (País  Asesoramiento
+     REGULAR FINANCE SAS          de origen: FRANCIA)    Gestión de carteras                  servicios MiCA
+          RELAI EU SASU                                  Custodia y administración
+      RENTA 4 BANCO, S.A.    PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos              18/06/2026
+   REVOLUT DIGITAL ASSETS         de origen: FRANCIA)    Asesoramiento                         11/09/2026
+            EUROPE LTD                                   Gestión de carteras                   23/10/2025
+                             PSC EN RÉGIMEN DE LP (País  Servicios de transferencia            21/11/2025
+ RIPPLE PAYMENTS EUROPE SA        de origen: FRANCIA)
+   ROBINHOOD EUROPE, UAB         ENTIDAD DE CRÉDITO      Canje criptos por fondos              21/10/2025
+                                        (ESPAÑA)
+        RONIN EM LIMITED                                 Custodia y administración             29/06/2026
+                             PSC EN RÉGIMEN DE LP (País  Recepción y transmisión órdenes       16/06/2025
+     S.K. DASK KRYPTO LTD          de origen: CHIPRE)    Servicios de transferencia
+SAFELYNX TECHNOLOGIES APS                                Custodia y administración             01/07/2026
+                             PSC EN RÉGIMEN DE LP (País  Gestión plataforma de negociación
+  SG DIGITAL ASSETS LIMITED    de origen: LUXEMBURGO)    Canje criptos por fondos              01/07/2026
+SHARES FINANCIAL ASSETS SAS                              Canje criptos por criptos             08/07/2026
+                             PSC EN RÉGIMEN DE LP (País  Colocación                            01/09/2026
+                                  de origen: LITUANIA)   Servicios de transferencia
+                                                         Canje criptos por fondos              28/07/2026
+                             PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos
+                                   de origen: CHIPRE)    Servicios de transferencia
+                                                         Custodia y administración
+                             PSC EN RÉGIMEN DE LP (País  Ejecución
+                                   de origen: CHIPRE)    Recepción y transmisión órdenes
+                                                         Servicios de transferencia
+                             PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                                de origen: DINAMARCA)    Canje criptos por fondos
+                                                         Canje criptos por criptos
+                             PSC EN RÉGIMEN DE LP (País  Ejecución
+                                   de origen: CHIPRE)    Recepción y transmisión órdenes
+                                                         Servicios de transferencia
+                             PSC EN RÉGIMEN DE LP (País
+                                  de origen: FRANCIA)    Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Ejecución
+                                                         Recepción y transmisión órdenes
+                                                         Servicios de transferencia
+
+                                                         Canje criptos por fondos
+
+                                                         Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Ejecución
+                                                         Recepción y transmisión órdenes
+                                                         Servicios de transferencia
+                                                         Custodia y administración
+                                                         Recepción y transmisión órdenes
+                                                         Servicios de transferencia
+            Denominación     Tipos de entidad            Servicios MiCA que presta          Fecha a partir de la
+                                                                                            cual puede prestar
+       SIA PAYBIS EUROPE     PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                                  de origen: LETONIA)    Canje criptos por fondos             servicios MiCA
+SISTEM PAY SERVICES LIMITED                              Canje criptos por criptos
+                             PSC EN RÉGIMEN DE LP (País  Ejecución                             29/05/2026
+        SMART VALOR AG             de origen: MALTA)     Asesoramiento
+ SOCIETE GENERALE - FORGE                                Servicios de transferencia            24/02/2026
+  SOCIOS EUROPE SERVICES     PSC EN RÉGIMEN DE LP (País                                        05/06/2026
+                              de origen: LIECHTENSTEIN)  Custodia y administración             02/07/2026
+              LIMITED        PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos              23/10/2025
+        STABLE MINT LTD                                  Canje criptos por criptos             01/10/2025
+    STANDARD CHARTERED            de origen: FRANCIA)    Servicios de transferencia            22/06/2026
+       LUXEMBOURG, S.A.      PSC EN RÉGIMEN DE LP (País  Ejecución                             29/07/2026
+                                                         Custodia y administración             22/06/2026
+            STOKR S.A.             de origen: MALTA)     Canje criptos por fondos
+         STONEX DIGITAL      PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos             19/12/2025
+    INTERNATIONAL LIMITED                                Gestión plataforma de negociación
+                                   de origen: MALTA)     Servicios de transferencia            05/06/2026
+SWISSQUOTE BANK EUROPE SA    PSC EN RÉGIMEN DE LP (País
+      SYGNUM EUROPE AG                                   Custodia y administración             12/08/2025
+         TANGANY GMBH          de origen: LUXEMBURGO)    Servicios de transferencia
+                             PSC EN RÉGIMEN DE LP (País
+                                                         Custodia y administración
+                               de origen: LUXEMBURGO)    Canje criptos por fondos
+                             PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos
+                                                         Colocación
+                                  de origen: IRLANDA)    Servicios de transferencia
+
+                             PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                               de origen: LUXEMBURGO)    Servicios de transferencia
+
+                             PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                              de origen: LIECHTENSTEIN)  Servicios de transferencia
+                             PSC EN RÉGIMEN DE LP (País
+                                                         Custodia y administración
+                                 de origen: ALEMANIA)    Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Ejecución
+                                                         Recepción y transmisión órdenes
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Ejecución
+                                                         Servicios de transferencia
+                                                         Custodia y administración
+                                                         Canje criptos por fondos
+                                                         Canje criptos por criptos
+                                                         Servicios de transferencia
+
+                                                         Custodia y administración
+                                                         Servicios de transferencia
+           Denominación    Tipos de entidad            Servicios MiCA que presta        Fecha a partir de la
+                                                                                        cual puede prestar
+ TEROXX DIGITAL ASSET LTD  PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                                 de origen: CHIPRE)                                       servicios MiCA
+ TESSERACT INVESTMENT OY                               Canje criptos por fondos
+   TIWALA SOLUTIONS KFT.   PSC EN RÉGIMEN DE LP (País                                      25/11/2025
+                               de origen: FINLANDIA)   Canje criptos por criptos
+TRADE REPUBLIC BANK GMBH                                                                   23/10/2025
+ TRADING.COM MARKETS EU    PSC EN RÉGIMEN DE LP (País  Ejecución
+                                de origen: HUNGRIA)                                        20/11/2026
+             LIMITED                                   Colocación                          28/04/2025
+  TREK TECHNOLOGIES SIA    PSC EN RÉGIMEN DE LP (País                                      11/06/2026
+                               de origen: ALEMANIA)    Asesoramiento                       01/07/2026
+     TRIA BRIDGE LIMITED
+ UAB DRIVEWEALTH EUROPE    PSC EN RÉGIMEN DE LP (País  Gestión de carteras                 01/08/2026
+                                 de origen: CHIPRE)                                        18/11/2026
+      UAB MICAR ASSETS                                 Servicios de transferencias         08/07/2026
+                           PSC EN RÉGIMEN DE LP (País
+                                de origen: LETONIA)    Custodia y administración
+
+                           PSC EN RÉGIMEN DE LP (País  Recepción y transmisión órdenes
+                                 de origen: CHIPRE)
+                                                       Asesoramiento
+                              PSC EN RÉGIMEN DE LP
+                                      (LITUANIA)       Gestión de carteras
+
+                              PSC EN RÉGIMEN DE LP     Servicios de transferencias
+                                      (LITUANIA)
+                                                       Custodia y administración
+                                                       Canje criptos por fondos
+                                                       Canje criptos por criptos
+                                                       Asesoramiento
+                                                       Gestión de carteras
+                                                       Servicios de transferencias
+
+                                                       Custodia y administración
+
+                                                       Ejecución
+
+                                                       Recepción y transmisión órdenes
+
+                                                       Servicios de transferencia
+
+                                                       Custodia y administración
+                                                       Canje criptos por fondos
+                                                       Canje criptos por criptos
+                                                       Ejecución
+                                                       Recepción y transmisión órdenes
+                                                       Gestión de carteras
+
+                                                       Custodia y administración
+                                                       Canje criptos por fondos
+                                                       Canje criptos por criptos
+                                                       Ejecución
+                                                       Servicios de transferencia
+
+                                                       Custodia y administración
+                                                       Canje criptos por fondos
+                                                       Canje criptos por criptos
+                                                       Ejecución
+                                                       Recepción y transmisión órdenes
+                                                       Asesoramiento
+                                                       Gestión de carteras
+                                                       Servicios de transferencia
+
+                                                       Custodia y administración
+                                                       Ejecución
+                                                       Servicios de transferencia
+
+                                                       Custodia y administración
+                                                       Canje criptos por fondos
+                                                       Canje criptos por criptos
+                                                       Ejecución
+                                                       Recepción y transmisión órdenes
+                                                       Servicios de transferencia
+             Denominación     Tipos de entidad            Servicios MiCA que presta          Fecha a partir de la
+                                                                                             cual puede prestar
+VALIDVENT TECHNOLOGY GMBH     PSC EN RÉGIMEN DE LP (País  Asesoramiento
+       VENGA EUROPE, S.L.          de origen: AUSTRIA)                                         servicios MiCA
+                                       PSC (ESPAÑA)       Custodia y administración
+   VIRTU FINANCIAL IRELAND                                Ejecución                             14/04/2026
+               LIMITED        PSC EN RÉGIMEN DE LP (País  Servicios de transferencia            20/11/2026
+                                   de origen: IRLANDA)                                          13/05/2026
+         VIVID MONEY B.V.                                 Canje criptos por fondos              01/06/2025
+   WB - SHIELD INNOVATIONS    PSC EN RÉGIMEN DE LP (País  Canje criptos por criptos             18/06/2026
+                                de origen: PAÍSES BAJOS)                                        01/11/2026
+                GMBH                                      Custodia y administración             30/03/2026
+WEBULL SECURITIES (EUROPE)    PSC EN RÉGIMEN DE LP (País  Recepción y transmisión órdenes       23/07/2026
+                                   de origen: AUSTRIA)                                          02/03/2026
+                 B.V.                                     Custodia y administración
+    WEB3 TECHNOLOGY B.V.      PSC EN RÉGIMEN DE LP (País  Canje criptos por fondos              12/10/2026
+                                de origen: PAISES BAJOS)  Canje criptos por criptos
+          WOORTON SAS                                     Colocación                            25/06/2026
+            XTB LIMITED       PSC EN RÉGIMEN DE LP (País  Servicios de transferencia            01/03/2025
+                                de origen: PAÍSES BAJOS)  Custodia y administración
+    YOUHODLER ITALY S.R.L.                                Recepción y transmisión órdenes       01/01/2026
+                              PSC EN RÉGIMEN DE LP (País  Custodia y administración
+ ZAP (STRIKE) EUROPE LIMITED       de origen: FRANCIA)    Canje criptos por fondos              17/03/2025
+      ZEBEDEE EUROPE B.V.                                 Canje criptos por criptos
+                              PSC EN RÉGIMEN DE LP (País  Servicios de transferencia
+     ZEROHASH EUROPE B.V.           de origen: CHIPRE)    Canje criptos por fondos
+                                                          Canje criptos por criptos
+       ZILLION BITS LIMITED   PSC EN RÉGIMEN DE LP (País  Ejecución
+                                     de origen: ITALIA)
+                                                          Custodia y administración
+                              PSC EN RÉGIMEN DE LP (País  Ejecución
+                                    de origen: MALTA)     Recepción y transmisión órdenes
+
+                              PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                                de origen: PAÍSES BAJOS)  Canje criptos por fondos
+                                                          Canje criptos por criptos
+                              PSC EN RÉGIMEN DE LP (País  Ejecución
+                                de origen: PAÍSES BAJOS)  Servicios de transferencia
+
+                              PSC EN RÉGIMEN DE LP (País  Custodia y administración
+                                    de origen: MALTA)     Canje criptos por fondos
+                                                          Ejecución
+                                                          Servicios de transferencia
+
+                                                          Custodia y administración
+                                                          Canje criptos por fondos
+                                                          Servicios de transferencia
+                                                          Custodia y administración
+                                                          Gestión plataforma de negociación
+                                                          Canje criptos por fondos
+                                                          Canje criptos por criptos
+                                                          Servicios de transferencia
+
+                                                          Custodia y administración
+                                                          Gestión plataforma de negociación
+                                                          Canje criptos por fondos
+                                                          Canje criptos por criptos
+                                                          Ejecución
+                                                          Colocación
+                                                          Recepción y transmisión órdenes
+                                                          Servicios de transferencia
+Denominación                 Tipos de entidad  Servicios MiCA que presta           Fecha a partir de la
+                                                                                   cual puede prestar
+ZODIA CUSTODY (EUROPE) S.A.  PSC EN RÉGIMEN DE LP (País Custodia y administración
+                               de origen: LUXEMBURGO) Servicios de transferencia     servicios MiCA
+
+                                                                                      16/12/2025
+
