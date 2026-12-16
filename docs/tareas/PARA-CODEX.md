@@ -20,6 +20,17 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
     y `alterna-bono-digital-mitsui` (cupo por orden de llegada lleno el 20/11; sorteo hasta el 05/01/2027).
   - Noticias: 6 en `hoy` (Mirae, del 16/12, la primera), 24 en la edición; 2 fotos `realvisxl-documental` nuevas.
   - Inglés: 18 textos del radar y 20 frases de fichas (246 de 246 páginas).
+- **Hecho después de unir (PR #450, sello `8fa10f3`):**
+  - «Publicar web» revisión (49763401592) y producción (49764328869), comprobadas a 390 y 1366 px: «Revisado el
+    16/12/2026», 76 ofertas y 168 plataformas, Mirae la primera noticia, fichas de Mirae, BUIDL y Mitsui con 200, sin
+    errores; gráfico «Los 30 mayores» 44.095 M$.
+  - OTA (49763504468) a las dos: iPhone grupo `f827c2f6-9c10-472b-a184-0f9d8d0105fe` (`1.4.3(2)`) y Android grupo
+    `e60441f0-bf0a-4699-a99c-dbdb4562d8a3` (`1.4.3(25)`).
+  - Avisos: 108 (noticia de Mirae) publicado al momento a las 09:47 UTC con `publicar-retenido`; en la cola 109 (Mirae
+    plataforma), 110 (BUIDL en Abu Dabi) y el de Mitsui. La campana como visitante solo enseña el 108.
+  - Víctor: «el único orden que importa es el día»; los avisos se encolan al publicar la web, no al final (NORMAS, PR #451).
+  - Pendiente fuera de esta sesión: la mini sección «Nuestro último post» (LinkedIn y X) de la portada, diseñada por
+    Víctor en un chat; la hará él con esa conversación.
 - **Fuera, con motivo:** Liqi (O01): `tokens.liqi.com.br` sigue con la verificación anti-bots (403); su ficha caduca hoy.
   N02 (SEC/WisdomTree): sec.gov responde 403. Holland Greentech no entra (su ronda en Invesdor terminaba hoy sin hora visible); Nomura y
   Touchstone, como estaban. Cartagena 16 y Hausera, sin tocar.
