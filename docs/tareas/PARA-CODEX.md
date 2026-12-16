@@ -6,7 +6,7 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
-## 16 de diciembre de 2026 (127) · Claude · El control «sin agente falso» no hacía nada en Windows: arreglado
+## 16 de diciembre de 2026 (128) · Claude · El control «sin agente falso» no hacía nada en Windows: arreglado
 
 - **Qué pasaba:** tres programas comparaban `import.meta.url` con `file://` más la ruta, a mano. En Windows no coincide
   nunca y acababan con código 0 sin hacer nada. El importante es `.claude/hooks/sin-agente-falso.mjs`: en el ordenador de
@@ -24,6 +24,14 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Visto y sin tocar:** el control solo está enganchado a Bash. En Windows Claude Code también usa PowerShell, y esas
   órdenes no pasan por él.
 - No se ha publicado la web, ni tocado Supabase, ni lanzado EAS.
+
+---
+
+## 16 de diciembre de 2026 (127) · Claude · PENDIENTE PARA EL 17/12: retirar Cartagena 16
+
+- **Decisión de Víctor:** «Sí, retírala mañana» (de la web y de las apps). El encargo completo está en
+  `rwadar-app/data/verificaciones/2026-12-17-v2/ENCARGO.md`.
+- Si el 17/12 llega antes el documento del día, la retirada entra en esa misma tanda.
 
 ---
 

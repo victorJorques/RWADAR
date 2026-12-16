@@ -35,8 +35,9 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   cerró, se retira.
 - **Antes de que venzan, se releen.** Si no, la base retira la tarjeta.
 - **Cartagena 16 y Hausera, las primeras** en Inicio, Ofertas y Plataformas: no se tocan sin orden de Víctor.
-  - La destacada vale hasta el 23/12.
-  - Hausera pidió enseñar Cartagena 16 solo hasta el 16/12. Retirarla el 17/12 necesita la confirmación de Víctor.
+  - **Cartagena 16 se retira el 17/12 de la web y de las apps:** Víctor lo confirmó el 16/12 («Sí, retírala mañana»).
+    Cómo, en `rwadar-app/data/verificaciones/2026-12-17-v2/ENCARGO.md`.
+  - Hausera, como plataforma, sigue la primera hasta el 23/12.
 - **Rentabilidad:** solo si la fuente la da. Reventa y «en camino» no llevan rentabilidad ni precio principal.
 - **España y países:** nunca se da un país por disponible solo porque no esté excluido; lo que no consta queda «sin
   confirmar».
