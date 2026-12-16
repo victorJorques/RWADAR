@@ -17,6 +17,12 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   imágenes en `rwadar-site/assets/redes/` (640 y 1104 px, añadidas a `ARCHIVOS_PUBLICABLES`); inglés en `idioma-en.js`.
 - **Se cambia a mano con cada post nuevo:** imagen, enlace, fecha y texto (en el HTML y en `idioma-en.js`).
 - **Aprendido:** se monta siempre sobre `main` recién bajado cuando Víctor avisa, nunca sobre una copia anterior (NORMAS, §10).
+- **Hecho:** PR #453 (franja) y #454 (sello `e901ce7`). «Publicar web» revisión (49775338027) y producción (49775972309),
+  comprobadas en vivo: franja, enlaces y miniatura bien. Aviso 112 encolado y publicado al momento con
+  `publicar-retenido` (10:36 UTC); siguen en la cola 109, 110 y 111. OTA a las dos (49777302926), compatibilidad
+  comprobada con `c93c627…` y `b9e3899…`.
+- **Visto:** hacia las 10:40 UTC `/api/avisos/recientes` dio 503 varios minutos (la base respondía bien a la misma
+  consulta desde el navegador); a las 10:50 volvió solo. La campana como visitante: el 112 arriba y el 108, solo de hoy.
 
 ---
 
