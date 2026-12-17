@@ -6,6 +6,42 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 17 de diciembre de 2026 (132) · Claude · Actualización del día con el documento V2 (ciclo 2026-12-17)
+
+- **Orden de Víctor:** «Haz la actualización y arregla eso del nombre o texto que habías dicho de Cartagena con hausera […]
+  Lanza la actualización entera de una no te dejes nada»; y poner en «Nuestras redes» el post de LinkedIn del 17/12.
+- **Catálogo aplicado** (run 50041235137, revisión `cd863609`, anterior `2525cfac`): 174 plataformas y 79 ofertas (51/25/3).
+  - Ofertas nuevas: TOHKN US Public Markets (El Salvador), Securitize STAC y HLSCOPE. Releídas 6 (las tres Spiko, IROXX, HINC
+    y Kraken xStocks, que ya incluye Reino Unido, la UE y Hong Kong). Ninguna retirada.
+  - Plataformas nuevas: CCB (Asia) EnsembleTX, WAVIST y Binaryx, con su portada (la de CCB, rehecha: salía con letras falsas).
+  - Radar: 371/371 comprobaciones con la captura de hoy; 9 plataformas con texto o cifras nuevas.
+- **Hausera:** la migración 52 («Textos del radar (base)», ensayo, aplicar con TEXTOS y verificar, runs 50044803531,
+  50044953632 y 50045168184) quita de su nota que Cartagena 16 era su próximo proyecto; la de Norvault pasa a pasado. Sigue la
+  primera hasta el 23/12.
+- **Noticias:** 24. En «Hoy»: Datachain/Hitachi y la Cámara de Comercio de Corea (fechadas hoy) y la de OKX del 16/12,
+  actualizada con las operaciones del 17/12 sin duplicarla, como pide el documento. Foto documental nueva de Seúl.
+- **Nuestras redes:** el post de LinkedIn del 17/12 (biología sintética), en la web y en la app.
+- **Gráfico:** «Foto diaria» a mano (run 50042725623) antes de publicar: serie hasta el 17/12, 12:50.
+- **PR:** #468 (entrega), #469 (sincronización, portadas, ilustraciones, 166 frases en inglés y sello) y #470 (textos de la 52
+  sincronizados y sello).
+- **Web:** revisión (50047618953) y producción (50048589931), vistas a 390 y 1366 px. **OTA** (50045603676, `ambas`): Android,
+  grupo `c67e1f06-bb95-444a-9162-fc6e56392124`; iPhone, grupo `794fc7c8-ef58-4dc3-9faf-9f3536e4e1dd`.
+- **Avisos:** 117 (OKX: Bilibili ya se negocia en token), al momento. En la cola: 116 (lo encola solo «Aplicar catálogo»: 3
+  fichas nuevas), 118 Hitachi, 119 Corea y 120 plataformas. El 121 (3 ofertas) repite el 116 y, si no cabe, se retira a las 22 h.
+- **Fuera:** las villas de Binaryx como ofertas (entra Binaryx como plataforma); Coinbase Tokenized Stocks (403); Liqi y mTBILL,
+  como estaban (403); la agenda de SEC, Banco de Inglaterra y BCE, sin decisión confirmada; los 10 folletos de Coinbase en ADGM
+  del 17/12, porque el documento pide solo dos noticias nuevas.
+- **Vencen:** 18/12 Nomura; después, las fechas de la entrada 126.
+- **Vigía antes de aplicar:** nada cambia en las 6 releídas. Se movieron cifras de fichas que hoy no se tocaban (reventa de
+  Brickwise, tres fondos de Spiko, mTBILL y Boss Info): lo publicado lleva su fecha; **refrescar en el próximo ciclo.**
+- **Aprendido:**
+  - Una migración de textos del radar se aplica **antes** de sincronizar después de aplicar; si no, «Publicar web» se para con
+    el árbol sucio y hay que volver a sincronizar, sellar y unir (PR #470).
+  - Los pasos de las ilustraciones de las fichas tienen como mucho 32 caracteres; `generar.mjs --comprobar` no lo mira, solo
+    `generar.mjs` al dibujar.
+  - Una foto nueva de noticias va también en `FOTOS_IA` (app y copia web) y en la tabla de `GUIA-TITULARES.md`.
+  - Nunca se encadena un generador detrás de una edición con `;`: la 51 se sobrescribió dos veces (se recuperó con Git).
+
 ## 17 de diciembre de 2026 (131) · Claude · Retirada Cartagena 16 del catálogo, la web y las apps
 
 - **Orden de Víctor:** «quita cartagena 16 y en un documento aparte sácame todas las métricas» (el 16/12 ya dijo «Sí, retírala

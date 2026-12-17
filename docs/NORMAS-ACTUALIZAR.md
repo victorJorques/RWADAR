@@ -55,6 +55,8 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 
 - Cada plataforma nueva lleva su portada RealVisXL y su fecha de alta (`altas.mjs`). Las más nuevas van primero.
 - Si cambia un texto del radar, se comprueban todas sus fuentes ese día.
+- **Una migración de textos del radar se aplica antes de sincronizar** (17/12): si va después, «Publicar web» se para con el
+  árbol sucio y hay que sincronizar, sellar y unir otra vez.
 - Los textos del radar sin inglés se traducen en `textos-en.json`.
 
 ## 5. Noticias
