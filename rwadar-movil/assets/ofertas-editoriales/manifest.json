@@ -507,26 +507,6 @@
       "revisadoEl": "2026-12-10"
     },
     {
-      "slug": "hausera-cartagena-16",
-      "categoria": "Inmobiliario",
-      "archivo": "oferta-hausera-cartagena-16.webp",
-      "ancho": 960,
-      "alto": 660,
-      "bytes": 89554,
-      "hashSha256": "8ce662e226e503eb89192cfccf9f8f35efcaa44d3b9aa10a09ea3cb6ed464050",
-      "alt": "Ilustración editorial con el render oficial del edificio de apartamentos turísticos del proyecto en Playa Honda (Cartagena), facilitado por Hausera; el edificio aún no está construido. Pasos: reservas en la preventa; se construye y se vende; cobras al vender el edificio. Es la imagen del proyecto, no una foto.",
-      "concepto": "el render oficial del edificio de apartamentos turísticos del proyecto en Playa Honda (Cartagena), facilitado por Hausera; el edificio aún no está construido",
-      "pasos": [
-        "Reservas en la preventa",
-        "Se construye y se vende",
-        "Cobras al vender el edificio"
-      ],
-      "lugar": "Playa Honda · Cartagena",
-      "origen": "render-oficial",
-      "modelo": "Render oficial del proyecto, facilitado por Hausera",
-      "revisadoEl": "2026-12-10"
-    },
-    {
       "slug": "hsbc-hkd-money-fund-class-sd",
       "categoria": "Tesoro y fondos",
       "archivo": "oferta-hsbc-hkd-money-fund-class-sd.webp",

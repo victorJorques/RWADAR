@@ -41,3 +41,8 @@ Ese sí cubre, **el 17/12 y solo para retirar `hausera-cartagena-16`**: aplicar 
   cuatro enlaces antiguos llevan a Hausera.
 - OTA enviada a Android y iPhone, con su grupo anotado.
 - Entrada en `docs/tareas/PARA-CODEX.md`, la línea de NORMAS §3 al día y ningún cerrojo abierto.
+
+---
+
+**Hecho el 17/12/2026.** La entrega es la `2026-12-16.3` (`../2026-12-16.3-v2/`): lleva la fecha del último corte documental
+porque no se releyó ninguna ficha. No hay que aplicar nada desde esta carpeta.

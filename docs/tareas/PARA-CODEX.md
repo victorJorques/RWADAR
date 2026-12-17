@@ -6,6 +6,25 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 17 de diciembre de 2026 (131) · Claude · Retirada Cartagena 16 del catálogo, la web y las apps
+
+- **Orden de Víctor:** «quita cartagena 16 y en un documento aparte sácame todas las métricas» (el 16/12 ya dijo «Sí, retírala
+  mañana»). Hausera pidió enseñarla solo hasta el 16/12. No es un cierre de la oferta: su web seguía hoy con la preventa abierta.
+- **Catálogo:** entrega `2026-12-16.3` (revisión `2525cfac`), PR #464, aplicada y leída como visitante: 171 plataformas y 76
+  ofertas (48/25/3). Las otras 76 ofertas, el radar y las fechas no cambian. Hoy no se releyó ninguna ficha, así que no hubo vigía.
+- **Web y apps:** no hay oferta destacada ni ficha propia (`OFERTA_DESTACADA` vacía; el mecanismo sigue, con sus pruebas). Salen la
+  página de campaña, sus imágenes y vídeo, y las páginas puente `/ir/`. Los enlaces ya compartidos (`/campanas/cartagena-16/`,
+  `/ir/cartagena-16/`, `/ir/cartagena-16-app/` y `/ofertas/hausera-cartagena-16`, también en inglés) llevan a `/plataformas/hausera`.
+- **Textos legales:** privacidad y transparencia comercial dicen que estuvo publicada del 1 al 17 de diciembre.
+- **No se toca:** Hausera como plataforma (la primera hasta el 23/12; su texto aún nombra Cartagena 16 como su próximo proyecto),
+  la medición guardada en la base ni el flujo que la lee. No se avisó a los usuarios de la retirada.
+- **Métricas de la campaña:** 31 visitas y 9 clics hacia Hausera entre el 1 y el 17/12 (run 50016893310, solo lectura). Son un
+  mínimo: hasta el 09/12 la página normal no medía.
+- **Pendiente para el próximo ciclo:** Liqi y mTBILL vencieron el 16/12 y salen sin cifras (sus webs responden 403); Nomura vence
+  el 18/12.
+
+---
+
 ## 16 de diciembre de 2026 (130) · Claude · Tapado el hueco de `curl` y `wget` en el control «sin agente falso»
 
 - **Orden de Víctor:** «Sí, tápalo». Es el hueco que la entrada 129 dejó como «visto y sin tocar».

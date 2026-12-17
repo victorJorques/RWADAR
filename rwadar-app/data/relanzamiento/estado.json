@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-16",
+  "actualizadoEl": "2026-12-17",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Segunda entrega del 16/12/2026 (2026-12-16.2) aplicada: 171 plataformas y 77 ofertas; entran Binance Exchange · bStocks, DCP · DCJPY, OpenAssets y el fondo en dólares de Franklin vía Tokinvest; 21 fichas releídas o corregidas; Cartagena 16 solo cambia su aviso de estado; 4 noticias del día; el total en vivo del gráfico lleva su hora; fichas e inglés al completo.",
+  "nota": "Retirada de Cartagena 16 (entrega 2026-12-16.3): solo sale esa oferta; ninguna ficha releída hoy; las demás ofertas y el radar, sin cambios",
   "revisionAprobada": {
-    "commit": "47855c3a55048417a4f71e1c264972d26ab31baa",
-    "contenidoSha256": "sha256:f1c5332b4473dfb6d4876a785ae96e2628e6d452f45e5f860e8fc61b1b79f4cd",
+    "commit": "085fba9781f05cf72c202210eee18eb879829d2b",
+    "contenidoSha256": "sha256:ea259aa7e802308f21728c8a3d8185b95d8e1068ac92abb2a33f5e32eac3a99f",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

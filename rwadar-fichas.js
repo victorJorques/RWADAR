@@ -427,10 +427,10 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas, sinIngles =
   validarRutasCatalogo(c,paginasPermitidas);
   const fotos = new Map(cargarActivosEditoriales(RAIZ).fichas.map(f=>[f.slug,f]));
   const salidas = new Map();
-  /* 09/12/2026: una oferta con ficha propia (la Ficha clara de Cartagena 16) lleva allí desde su página normal en castellano:
+  /* 09/12/2026: una oferta con ficha propia lleva allí desde su página normal en castellano:
      esa es la que mide las visitas y los clics a la empresa. Sin JavaScript (un refresco), y la misma lista que
-     FICHAS_PROPIAS de assets/rwadar-20260820.js. */
-  const FICHAS_PROPIAS = new Map([['hausera-cartagena-16','/campanas/cartagena-16/']]);
+     FICHAS_PROPIAS de assets/rwadar-20260820.js (vacía desde que se retiró Cartagena 16, 17/12/2026). */
+  const FICHAS_PROPIAS = new Map();
   const conFichaPropia = (o,html) => FICHAS_PROPIAS.has(o.slug)
     ? html.replace('<head><meta charset="utf-8">\n','<head><meta charset="utf-8">\n<meta http-equiv="refresh" content="0;url='+FICHAS_PROPIAS.get(o.slug)+'">\n') : html;
   for (const o of c.ofertas) salidas.set('ofertas/'+o.slug+'.html',paginaOferta(o,c,fotos.get(o.slug)));

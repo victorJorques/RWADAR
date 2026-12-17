@@ -35,7 +35,6 @@ module.exports = Object.freeze([
   "ofertas/groma-real-estate-trust.html",
   "ofertas/hashkey-grbenji.html",
   "ofertas/hashkey-jx-sbi-dividendo-japon.html",
-  "ofertas/hausera-cartagena-16.html",
   "ofertas/hsbc-hkd-money-fund-class-sd.html",
   "ofertas/hwk-1365-zukunftsanleihe.html",
   "ofertas/kraken-xstocks.html",
