@@ -743,7 +743,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "kraken-xstocks": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-17",
     "anadidaEl": "2026-11-03",
     "supervisada": {
       "cumple": true,
@@ -752,7 +752,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Payward Europe Digital Solutions (CY) Limited, ESI del EEE en libre prestación n.º 4474",
         "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=4474"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-17"
     },
     "documentoEspana": {
       "cumple": false,
@@ -761,10 +761,10 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Backed Assets (JE) · Condiciones finales n.º 159 (LITEx), apartado «Country(ies) of offer(s)»",
         "url": "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/69c684c9cf6e1070cfdd8851_Backed%20Assets_Final%20Terms%20Nr%20159%20(LITEx)_20260326.pdf"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-17"
     },
     "minimoCorto": "1 €",
-    "salidaCorta": "Venta a Kraken, 24/5",
+    "salidaCorta": "Venta a Kraken (24/5 en EE. UU.)",
     "puntos": [
       {
         "texto": "Inscrita en la CNMV (UE)",
@@ -1671,7 +1671,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "securitize-hinc": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-17",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -1680,7 +1680,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · HINC",
         "url": "https://securitize.io/hinc"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-17"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1689,7 +1689,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Securitize · HINC",
         "url": "https://securitize.io/hinc"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-17"
     },
     "minimoCorto": "100.000 USD",
     "salidaCorta": "Reembolso diario",
@@ -1703,8 +1703,74 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
+  "securitize-hlscope": {
+    "verificadaEl": "2026-12-17",
+    "anadidaEl": "2026-12-17",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lo coloca Securitize Markets desde EE. UU. (FINRA y SEC); no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este vehículo.",
+      "fuente": {
+        "titulo": "Securitize · HLSCOPE",
+        "url": "https://securitize.io/primary-market/hl-scope"
+      },
+      "consultadaEl": "2026-12-17"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos publicados para este vehículo.",
+      "fuente": {
+        "titulo": "Securitize · HLSCOPE",
+        "url": "https://securitize.io/primary-market/hl-scope"
+      },
+      "consultadaEl": "2026-12-17"
+    },
+    "minimoCorto": "10.000 USD",
+    "salidaCorta": "Reembolso mensual",
+    "puntos": [
+      {
+        "texto": "Gestora conocida: Hamilton Lane",
+        "fuente": {
+          "titulo": "Securitize · ficha de HLSCOPE",
+          "url": "https://securitize.io/primary-market/hl-scope"
+        }
+      }
+    ]
+  },
+  "securitize-stac": {
+    "verificadaEl": "2026-12-17",
+    "anadidaEl": "2026-12-17",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lo coloca Securitize Markets desde EE. UU. (FINRA y SEC); no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este fondo.",
+      "fuente": {
+        "titulo": "Securitize · STAC",
+        "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
+      },
+      "consultadaEl": "2026-12-17"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
+      "fuente": {
+        "titulo": "Securitize · STAC",
+        "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
+      },
+      "consultadaEl": "2026-12-17"
+    },
+    "minimoCorto": "100.000 USD",
+    "salidaCorta": "Reembolso diario",
+    "puntos": [
+      {
+        "texto": "BNY custodia los activos",
+        "fuente": {
+          "titulo": "Injective · Securitize lleva HINC, STAC y HLSCOPE a Injective",
+          "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+        }
+      }
+    ]
+  },
   "spiko-letras-del-tesoro-dolar": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-17",
     "anadidaEl": "2026-11-02",
     "supervisada": {
       "cumple": true,
@@ -1713,7 +1779,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-17"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1722,7 +1788,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-17"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario",
@@ -1744,7 +1810,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-euro": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-17",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": true,
@@ -1753,7 +1819,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-17"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1762,7 +1828,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-17"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario",
@@ -1824,7 +1890,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-dolar": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-17",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": true,
@@ -1833,7 +1899,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-17"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1842,7 +1908,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-17"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario, con límites",
@@ -1989,7 +2055,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "superstate-invesco-iroxx": {
-    "verificadaEl": "2026-12-16",
+    "verificadaEl": "2026-12-17",
     "anadidaEl": "2026-11-28",
     "supervisada": {
       "cumple": false,
@@ -1998,7 +2064,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Superstate · IROXX",
         "url": "https://superstate.com/assets/iroxx"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-17"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2007,7 +2073,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Superstate · IROXX",
         "url": "https://superstate.com/assets/iroxx"
       },
-      "consultadaEl": "2026-12-16"
+      "consultadaEl": "2026-12-17"
     },
     "minimoCorto": "1.000.000 USD",
     "salidaCorta": "Reembolso el mismo día",
@@ -2144,6 +2210,39 @@ export const TRANSPARENCIA_POR_SLUG = {
     "minimoCorto": "100 USD",
     "salidaCorta": "Venta de las viviendas",
     "puntos": []
+  },
+  "tohkn-us-public-markets": {
+    "verificadaEl": "2026-12-17",
+    "anadidaEl": "2026-12-17",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "La vende MIO3 (TOHKN), autorizada en El Salvador (PSAD-0016, CNAD), no por un supervisor de la UE ni inscrita en la CNMV.",
+      "fuente": {
+        "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
+        "url": "https://www.tohkn.com/en/issuances"
+      },
+      "consultadaEl": "2026-12-17"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "La documentación del programa es salvadoreña (DIR y términos); no hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "TOHKN US Public Markets · términos del programa",
+        "url": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf"
+      },
+      "consultadaEl": "2026-12-17"
+    },
+    "minimoCorto": "10 USD por orden",
+    "salidaCorta": "Orden de venta en la app",
+    "puntos": [
+      {
+        "texto": "Respaldo 1:1 publicado a diario",
+        "fuente": {
+          "titulo": "TOHKN · transparencia de US Public Markets",
+          "url": "https://www.tohkn.com/es/issuances/us-public-markets/transparency"
+        }
+      }
+    ]
   },
   "tokinvest-franklin-onchain-usd-sgbenji": {
     "verificadaEl": "2026-12-16",

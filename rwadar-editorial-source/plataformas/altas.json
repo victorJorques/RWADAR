@@ -78,6 +78,10 @@
       "anadidaEl": "2026-12-16",
       "lote": "2026-12-16.2-v2"
     },
+    "binaryx": {
+      "anadidaEl": "2026-12-17",
+      "lote": "2026-12-17-v2"
+    },
     "bit2me-stx": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
@@ -145,6 +149,10 @@
     "cashlink": {
       "anadidaEl": "2026-12-04",
       "lote": "2026-12-04-v2"
+    },
+    "ccb-asia-ensemble-tx": {
+      "anadidaEl": "2026-12-17",
+      "lote": "2026-12-17-v2"
     },
     "centrifuge": {
       "anadidaEl": "2026-09-21",
@@ -677,6 +685,10 @@
     "ursus-3-capital": {
       "anadidaEl": "2026-12-01",
       "lote": "2026-12-01.2-v2"
+    },
+    "wavist": {
+      "anadidaEl": "2026-12-17",
+      "lote": "2026-12-17-v2"
     },
     "winvesta": {
       "anadidaEl": "2026-11-28",
