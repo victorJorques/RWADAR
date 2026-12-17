@@ -24,6 +24,7 @@ export const ALTA_PLATAFORMA_POR_SLUG = {
   "backpack-securities": "2026-11-27",
   "banco-atlantida": "2026-11-28",
   "binance-exchange-bstocks": "2026-12-16",
+  "binaryx": "2026-12-17",
   "bit2me-stx": "2026-11-26",
   "bitfinex-securities": "2026-12-02",
   "bitwise-onchain": "2026-12-03",
@@ -41,6 +42,7 @@ export const ALTA_PLATAFORMA_POR_SLUG = {
   "caceis": "2026-12-04",
   "caliber": "2026-11-26",
   "cashlink": "2026-12-04",
+  "ccb-asia-ensemble-tx": "2026-12-17",
   "centrifuge": "2026-09-21",
   "chinaamc-hk": "2026-12-02",
   "clear-street": "2026-12-14",
@@ -174,6 +176,7 @@ export const ALTA_PLATAFORMA_POR_SLUG = {
   "tytl": "2026-12-14",
   "tzero": "2026-09-21",
   "ursus-3-capital": "2026-12-01",
+  "wavist": "2026-12-17",
   "winvesta": "2026-11-28",
   "zamanat": "2026-12-04",
   "zerocap": "2026-12-12"

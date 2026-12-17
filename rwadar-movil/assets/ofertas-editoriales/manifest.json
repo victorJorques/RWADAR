@@ -1127,6 +1127,46 @@
       "revisadoEl": "2026-12-10"
     },
     {
+      "slug": "securitize-hlscope",
+      "categoria": "Crédito privado",
+      "archivo": "oferta-securitize-hlscope.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 37588,
+      "hashSha256": "89fd381836fe120386f59659175e06c568f5fecad6b62d2dc1bfc10b842d1c16",
+      "alt": "Ilustración editorial de nave industrial moderna de una empresa mediana de día, imagen documental genérica del crédito a empresas; no es un prestatario del fondo, imagen generada con IA. Pasos: compras partes del vehículo; compra un fondo de Hamilton Lane; pides el reembolso mensual. No es una foto del activo real.",
+      "concepto": "nave industrial moderna de una empresa mediana de día, imagen documental genérica del crédito a empresas; no es un prestatario del fondo",
+      "pasos": [
+        "Compras partes del vehículo",
+        "Compra un fondo de Hamilton Lane",
+        "Pides el reembolso mensual"
+      ],
+      "lugar": "Delaware · EE. UU.",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "securitize-stac",
+      "categoria": "Crédito privado",
+      "archivo": "oferta-securitize-stac.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 29056,
+      "hashSha256": "83555b21d96b1029b7e888fa1dcb928badf343d246375be11e1a4d02119db1db",
+      "alt": "Ilustración editorial de mesa de un analista de crédito con documentación impresa, imagen documental genérica; no es la oficina de la gestora, imagen generada con IA. Pasos: compras partes del fondo; el fondo invierte en CLO AAA; pides el reembolso diario. No es una foto del activo real.",
+      "concepto": "mesa de un analista de crédito con documentación impresa, imagen documental genérica; no es la oficina de la gestora",
+      "pasos": [
+        "Compras partes del fondo",
+        "El fondo invierte en CLO AAA",
+        "Pides el reembolso diario"
+      ],
+      "lugar": "Islas Vírgenes Británicas",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
       "slug": "spiko-letras-del-tesoro-dolar",
       "categoria": "Tesoro y fondos",
       "archivo": "oferta-spiko-letras-del-tesoro-dolar.webp",
@@ -1382,6 +1422,26 @@
         "Cobras tu parte de las ventas"
       ],
       "lugar": "San Salvador · El Salvador",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-10"
+    },
+    {
+      "slug": "tohkn-us-public-markets",
+      "categoria": "Acciones y capital privado",
+      "archivo": "oferta-tohkn-us-public-markets.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 52836,
+      "hashSha256": "a40d5a19b6d5b9fc2e384863735132427ef3effa3b652bcc59f3f202a8ccd8ad",
+      "alt": "Ilustración editorial de mesa de análisis financiero de día en San Salvador, imagen documental genérica; no es la oficina del emisor, imagen generada con IA. Pasos: compras en su app; sigue a una acción o ETF; vendes con una orden. No es una foto del activo real.",
+      "concepto": "mesa de análisis financiero de día en San Salvador, imagen documental genérica; no es la oficina del emisor",
+      "pasos": [
+        "Compras en su app",
+        "Sigue a una acción o ETF",
+        "Vendes con una orden"
+      ],
+      "lugar": "El Salvador",
       "origen": "foto-generada",
       "modelo": "RealVisXL V5.0 Lightning (SG161222)",
       "revisadoEl": "2026-12-10"

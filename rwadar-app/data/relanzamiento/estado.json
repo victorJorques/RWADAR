@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Retirada de Cartagena 16 (entrega 2026-12-16.3) y su control tras publicar: solo sale esa oferta; ninguna ficha releída hoy; las demás ofertas y el radar, sin cambios",
+  "nota": "Catálogo 2026-12-17 aplicado (revisión cd863609): 3 ofertas y 3 plataformas nuevas, textos del radar al día, 24 noticias con 2 de hoy y el post de LinkedIn del 17/12 en Nuestras redes",
   "revisionAprobada": {
-    "commit": "0acc76fd627ecd77a0a1350427350ea61df3af63",
-    "contenidoSha256": "sha256:341617bd3fc5ad88fa9be1070a384ea1a27682f201e57848284d0c9cc23010bb",
+    "commit": "a5595e9ece2eb337085d0e96fce8bec3509c8d5a",
+    "contenidoSha256": "sha256:048840d88aa9a5d875af45d2edd612bf26b6ef06c7c52f0f49bb0e1865832d79",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
