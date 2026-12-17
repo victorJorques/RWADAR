@@ -19,11 +19,12 @@ import { tacto } from '../lib/tacto';
    --------------------------------------------------------------------- */
 export const REDES = Object.freeze({
   post: Object.freeze({
-    url: 'https://www.linkedin.com/feed/update/urn:li:activity:7538676956884672512/',
-    imagen: 'https://rwadar.pages.dev/assets/redes/robos-cripto-2026-640.webp',
-    alt: 'Gráfico de RWAdar: 9.620 millones de dólares robados en cripto en 2026, más que en 2023, 2024 y 2025 juntos; 6.300 millones, en el robo a Binance. Fuente: CertiK.',
-    meta: 'Nuestro último post · 15/12',
-    titulo: '9.620 millones robados en cripto en 2026. ¿A quién le confiarías tus tokens? 👇',
+    url: 'https://www.linkedin.com/feed/update/urn:li:activity:7539260784653107201/',
+    imagen: 'https://rwadar.pages.dev/assets/redes/biologia-sintetica-2026-640.webp',
+    proporcion: 4 / 5,
+    alt: 'Gráfico de RWAdar sobre biología sintética: la ciencia ya funciona, el reto es venderla. Mercado estimado de 69.000 millones de dólares en 2033, frente a 18.900 millones en 2025. China aprobó en unos 10 meses un ingrediente alimentario hecho por fermentación. ¿Y Europa? Fuente: Future Trends Forum, Fundación Innovación Bankinter.',
+    meta: 'Nuestro último post · 17/12',
+    titulo: 'China aprobó en unos 10 meses un ingrediente hecho por fermentación. ¿Cuánto habría tardado Europa? 👇',
   }),
   linkedin: 'https://www.linkedin.com/company/rwadar/',
   x: 'https://x.com/RWAdarES',
@@ -48,10 +49,16 @@ function LogoX({ tamano }) {
   );
 }
 
-// La miniatura: 132 px de ancho y 9/10 de proporción, con la imagen (16/9)
-// pegada a la izquierda para que se vea la cifra, como en la web.
+// La miniatura: 132 px de ancho y 9/10 de proporción. La imagen la cubre entera,
+// pegada a la izquierda y centrada en alto, como en la web (object-fit: cover;
+// object-position: 0 50%). `proporcion` es ancho/alto de la imagen del post (16/9 si no se dice).
 const MINI_ANCHO = 132;
 const MINI_ALTO = Math.round(MINI_ANCHO * 10 / 9);
+function tamMini(proporcion = 16 / 9) {
+  const width = Math.max(MINI_ANCHO, Math.round(MINI_ALTO * proporcion));
+  const height = Math.round(width / proporcion);
+  return { width, height, top: Math.round((MINI_ALTO - height) / 2) };
+}
 
 export default function RedesInicio({ onAbrirEnlace }) {
   const abrir = (url) => { tacto.abrir(); onAbrirEnlace?.(url); };
@@ -62,7 +69,7 @@ export default function RedesInicio({ onAbrirEnlace }) {
       <Pressable testID="redes-post" onPress={() => abrir(p.url)} style={({ pressed }) => [e.post, pressed && e.pulsado]}
         accessibilityRole="link" accessibilityLabel={`${p.titulo} Opina en LinkedIn`}>
         <View style={e.mini}>
-          <Image source={{ uri: p.imagen }} style={e.miniImg} resizeMode="cover" accessibilityIgnoresInvertColors alt={p.alt} />
+          <Image source={{ uri: p.imagen }} style={[e.miniImg, tamMini(p.proporcion)]} resizeMode="cover" accessibilityIgnoresInvertColors alt={p.alt} />
         </View>
         <View style={e.txt}>
           <View style={e.meta}>
@@ -94,7 +101,7 @@ const e = StyleSheet.create({
   post: { flexDirection: 'row', alignItems: 'center', gap: 14, padding: 12 },
   pulsado: { backgroundColor: C.s2 },
   mini: { width: MINI_ANCHO, height: MINI_ALTO, borderRadius: R.m, overflow: 'hidden', backgroundColor: '#10100e' },
-  miniImg: { position: 'absolute', left: 0, top: 0, height: MINI_ALTO, width: Math.round(MINI_ALTO * 16 / 9) },
+  miniImg: { position: 'absolute', left: 0 },
   txt: { flex: 1, minWidth: 0, gap: 6 },
   meta: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   metaTxt: { fontFamily: F.semi, fontSize: 12, lineHeight: 16, color: C.tx3 },

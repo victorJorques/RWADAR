@@ -182,8 +182,8 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   // Logo de la primera empresa colaboradora (01/12/2026), en la franja «Empresas colaboradoras».
   'assets/hausera-logo-20261201.png',
   // Franja «Nuestras redes» de Inicio (15/12/2026): miniatura del último post de LinkedIn.
-  'assets/redes/robos-cripto-2026-640.webp',
-  'assets/redes/robos-cripto-2026-1104.webp',
+  'assets/redes/biologia-sintetica-2026-640.webp',
+  'assets/redes/biologia-sintetica-2026-1080.webp',
   // El vídeo del proyecto (1080p, 60 fps, 30 s; 21 MB, por debajo del límite de 25 MB de Cloudflare Pages).
   'assets/baja-20261105.js',
   'assets/error-20260820.css',
