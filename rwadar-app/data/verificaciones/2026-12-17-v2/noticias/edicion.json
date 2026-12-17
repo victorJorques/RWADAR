@@ -1,0 +1,107 @@
+{
+ "fecha": "2026-12-17",
+ "nota": "Edición del 17/12/2026 con el documento V2 del día (N01–N03): 24 noticias. En «hoy», las 2 nuevas fechadas hoy por su fuente (Datachain/Hitachi y la Cámara de Comercio de Corea) y la de OKX del 16/12, actualizada con las operaciones del 17/12 y con su fecha original, como pide el documento. Las demás bajan a «importante»; salen por el tope de 24 las 2 más antiguas. Lecturas con el lector del proyecto (petición normal, sin eludir bloqueos); las copias no van a Git.",
+ "documento": "RWAdar_2026-12-17_V2_INVESTIGACION_CONSOLIDADA_CLAUDE.md, noticias N01–N03",
+ "fuera": [
+  {
+   "id": "agenda",
+   "motivo": "SEC/Federal Register, Banco de Inglaterra y BCE: el documento los da como agenda sin decisión confirmada; no se presentan como hechos."
+  },
+  {
+   "id": "tope",
+   "motivo": "Por el tope de 24 salen de la edición: tether-bloquea-3800-carteras-2026, blackrock-buidl-red-adi-chain."
+  }
+ ],
+ "noticias": [
+  {
+   "id": "hitachi-datachain-privacidad-tokio",
+   "fechaFuente": "2026-12-17",
+   "seccion": "hoy",
+   "imagen": "tokio-torres-oficinas",
+   "fuente": "https://www.datachain.jp/news/japan-onchain-security-privacy-summit-2026-hitachi-sponsor",
+   "lecturas": [
+    {
+     "clave": "n-datachain",
+     "url": "https://www.datachain.jp/news/japan-onchain-security-privacy-summit-2026-hitachi-sponsor",
+     "http": 200,
+     "horaUtc": "2026-12-17T10:17:12Z",
+     "sha256Lectura": "805eea84839ff9be150687c1b6ae4d129c22b14106617d39a1e7b6d61ddfca13"
+    },
+    {
+     "clave": "n-prtimes",
+     "url": "https://prtimes.jp/main/html/rd/p/000000092.000055051.html",
+     "http": 200,
+     "horaUtc": "2026-12-17T10:17:17Z",
+     "sha256Lectura": "cc436a8fa84bec94b59a8bf3caa0f30841574411353989ae1b32d7f916d93aa8"
+    },
+    {
+     "clave": "n-datachain-programa",
+     "url": "https://www.datachain.jp/news/japan-onchain-security-privacy-summit-2026-program",
+     "http": 200,
+     "horaUtc": "2026-12-17T10:17:22Z",
+     "sha256Lectura": "62c46d435a298884915a4fec7d4b327414c9d70eabe41e891a0f805bceae61f1"
+    }
+   ]
+  },
+  {
+   "id": "kcci-corea-stablecoins-reservas-2026-12-17",
+   "fechaFuente": "2026-12-17",
+   "seccion": "hoy",
+   "imagen": "seul-oficinas-dia",
+   "fuente": "https://yongincci.korcham.net/front/boardlink/boardlinkContentsView.do?boardId=13&contId=20120946534&menuId=5104",
+   "lecturas": [
+    {
+     "clave": "n-kcci",
+     "url": "https://yongincci.korcham.net/front/boardlink/boardlinkContentsView.do?boardId=13&contId=20120946534&menuId=5104",
+     "http": 200,
+     "horaUtc": "2026-12-17T10:17:33Z",
+     "sha256Lectura": "d662ef4490c8ef47232f78ebf7c5649a49110c1711367294fc73702de2f763e7"
+    }
+   ]
+  },
+  {
+   "id": "okx-siete-unified-tokenized-stocks-calendario",
+   "fechaFuente": "2026-12-16",
+   "seccion": "hoy",
+   "imagen": "sala-mercados-dia",
+   "fuente": "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+   "lecturas": [
+    {
+     "clave": "okx-aviso",
+     "url": "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+     "http": 200,
+     "horaUtc": "2026-12-17T10:17:39Z",
+     "sha256Lectura": "e67c80a2a924bad4d331bd17b1a782652a9c714eda3f08252059bb0a6d0bfa1e"
+    },
+    {
+     "clave": "okx-trades-xkuaishou",
+     "url": "https://www.okx.com/api/v5/market/trades?instId=XKUAISHOU-USDT&limit=5",
+     "http": 200,
+     "horaUtc": "2026-12-17T10:17:49Z",
+     "sha256Lectura": "58c93b455158b942f69f8c1bec91caa424d9f3c3370a27d112d4beaee7c14839"
+    },
+    {
+     "clave": "okx-trades-xbili",
+     "url": "https://www.okx.com/api/v5/market/trades?instId=XBILI-USDT&limit=5",
+     "http": 200,
+     "horaUtc": "2026-12-17T10:17:53Z",
+     "sha256Lectura": "320b498402f907e81f72c0c4534a2749fb32203bfece09e2cc1d363cca5855bd"
+    },
+    {
+     "clave": "okx-trades-xcrml",
+     "url": "https://www.okx.com/api/v5/market/trades?instId=XCRML-USDT&limit=5",
+     "http": 200,
+     "horaUtc": "2026-12-17T10:17:57Z",
+     "sha256Lectura": "e76033e7f21f3b6b3268bd616de5537b13c530b4dc18ace6288ad0fdccf6c12c"
+    },
+    {
+     "clave": "okx-uts",
+     "url": "https://www.okx.com/es-la/help/unified-tokenized-stocks",
+     "http": 200,
+     "horaUtc": "2026-12-17T10:17:44Z",
+     "sha256Lectura": "06b9772968c09f96aa0efce1ff20f22610cb0cf499cf27073d46b500ea6f2b1f"
+    }
+   ]
+  }
+ ]
+}

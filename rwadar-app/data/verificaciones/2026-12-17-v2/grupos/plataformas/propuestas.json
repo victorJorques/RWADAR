@@ -1,0 +1,351 @@
+{
+ "fecha": "2026-12-17",
+ "altas": [
+  {
+   "slug": "ccb-asia-ensemble-tx",
+   "nombre": "China Construction Bank (Asia) · depósitos tokenizados",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "asia-pacifico",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.asia.ccb.com/hongkong/doc/about_us/newsroom/20261102-press.pdf",
+    "aval": "China Construction Bank (Asia) Corporation Limited figura como banco con licencia en el registro de la HKMA (Hong Kong). Es la filial de Hong Kong, no el banco matriz de China continental.",
+    "nota": "Plataforma de depósitos bancarios tokenizados de CCB (Asia) para la tesorería de empresas de Hong Kong, conectada desde el 02/11/2026 a la compensación entre bancos 24/7 de EnsembleTX, el piloto de la HKMA. No es una plataforma de inversión ni está abierta a particulares."
+   },
+   "avalEn": "China Construction Bank (Asia) Corporation Limited is listed as a licensed bank in the HKMA register (Hong Kong). It is the Hong Kong subsidiary, not the parent bank in mainland China.",
+   "notaEn": "CCB (Asia)’s tokenised bank deposit platform for corporate treasury in Hong Kong, connected since 02/11/2026 to 24/7 interbank settlement in EnsembleTX, the HKMA’s pilot. It is not an investment platform and is not open to retail investors.",
+   "fuentes": [
+    {
+     "id": "ccb-nota",
+     "tipo": "empresa",
+     "titulo": "CCB (Asia) · Nota de prensa: plataforma de depósitos tokenizados y EnsembleTX (02/11/2026)",
+     "url": "https://www.asia.ccb.com/hongkong/doc/about_us/newsroom/20261102-press.pdf",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "hkma-ensembletx",
+     "tipo": "regulador",
+     "titulo": "HKMA · EnsembleTX pasa a la liquidación 24/7 en dinero de banco central tokenizado (02/11/2026)",
+     "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "hkma-registro-ccb",
+     "tipo": "regulador",
+     "titulo": "HKMA · Registro de entidades autorizadas: China Construction Bank (Asia) Corporation Limited",
+     "url": "https://vpr.hkma.gov.hk/eng/regulatory-resources/registers/register-of-ais-and-lros/info/100015",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    }
+   ],
+   "comprobaciones": {
+    "ccb-nota": [
+     "China\\ Construction\\ Bank\\ \\(Asia\\)\\ \\(“CCB\\ \\(Asia\\)”\\)\\ announces\\ the\\ successful\\ launch\\ of\\ its\\ new\\ tokenized\\ deposit\\ platform\\.",
+     "By\\ accessing\\ the\\ 7×24\\ Central\\ Bank\\ Digital\\ Currency\\ \\(CBDC\\)\\ platform,\\ CCB\\ \\(Asia\\)\\ achieves\\ automated\\ clearing\\ and\\ reconciliation\\ for\\ cross\\-bank\\ tokenized\\ deposit\\ transactions"
+    ],
+    "hkma-ensembletx": [
+     "has\\ entered\\ a\\ new\\ chapter\\ to\\ support\\ the\\ interbank\\ settlement\\ of\\ tokenised\\ deposit\\ transactions\\ in\\ tokenised\\ Central\\ Bank\\ Money\\ \\(CeBM\\)\\ on\\ a\\ 24/7\\ basis",
+     "enabling\\ real\\-value\\ transactions\\ involving\\ tokenised\\ deposits\\ and\\ digital\\ assets\\ under\\ a\\ controlled\\ pilot\\ environment",
+     "China\\ Construction\\ Bank\\ \\(Asia\\)\\ Corporation\\ Limited"
+    ],
+    "hkma-registro-ccb": [
+     "CHINA\\ CONSTRUCTION\\ BANK\\ \\(ASIA\\)\\ CORPORATION\\ LIMITED",
+     "Status\\ Licensed\\ Bank"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "CCB (Asia) anunció el 02/11/2026 su plataforma de depósitos tokenizados y su entrada en EnsembleTX, el piloto de la HKMA que liquida entre bancos 24/7 en dinero de banco central tokenizado. La HKMA la cita entre los bancos participantes y habla de operaciones con valor real en un piloto controlado.",
+     "fuentes": [
+      "ccb-nota",
+      "hkma-ensembletx"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "El registro de la HKMA da a China Construction Bank (Asia) Corporation Limited como banco con licencia en Hong Kong. Que sea banco no avala cada producto.",
+     "fuentes": [
+      "hkma-registro-ccb"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Es un servicio para la tesorería de empresas de Hong Kong. No consta alta para particulares ni acceso desde España.",
+     "fuentes": [
+      "ccb-nota"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es infraestructura bancaria para empresas, no un producto de inversión: cada depósito tokenizado es un depósito en CCB (Asia).",
+      "fuentes": [
+       "ccb-nota"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Banco de Hong Kong supervisado por la HKMA, no por un supervisor de la UE ni por la CNMV.",
+      "fuentes": [
+       "hkma-registro-ccb"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "CCB (Asia) anunció el 02/11/2026 su plataforma de depósitos tokenizados y su entrada en EnsembleTX, el piloto de la HKMA que liquida entre bancos 24/7 en dinero de banco central tokenizado. La HKMA la cita entre los bancos participantes y habla de operaciones con valor real en un piloto controlado.": "CCB (Asia) announced on 02/11/2026 its tokenised deposit platform and its entry into EnsembleTX, the HKMA pilot that settles between banks 24/7 in tokenised central bank money. The HKMA lists it among the participating banks and describes real-value transactions in a controlled pilot.",
+    "El registro de la HKMA da a China Construction Bank (Asia) Corporation Limited como banco con licencia en Hong Kong. Que sea banco no avala cada producto.": "The HKMA register lists China Construction Bank (Asia) Corporation Limited as a licensed bank in Hong Kong. Being a bank does not endorse each product.",
+    "Es un servicio para la tesorería de empresas de Hong Kong. No consta alta para particulares ni acceso desde España.": "It is a service for corporate treasury in Hong Kong. There is no evidence of retail sign-up or access from Spain.",
+    "Es infraestructura bancaria para empresas, no un producto de inversión: cada depósito tokenizado es un depósito en CCB (Asia).": "It is banking infrastructure for companies, not an investment product: each tokenised deposit is a deposit at CCB (Asia).",
+    "Banco de Hong Kong supervisado por la HKMA, no por un supervisor de la UE ni por la CNMV.": "A Hong Kong bank supervised by the HKMA, not by an EU supervisor or the CNMV."
+   }
+  },
+  {
+   "slug": "wavist",
+   "nombre": "WAVIST",
+   "publica": {
+    "categoria_slug": "credito-privado",
+    "region_slug": "asia-pacifico",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "Soneium",
+    "web": "https://wavist.io/",
+    "aval": "La opera Pledge Inc., del grupo DayOneDream (Corea del Sur). En las páginas leídas no cita licencia: dice que no vende ni intermedia valores y que cada emisor ofrece con sus propios documentos.",
+    "nota": "Plataforma coreana que convierte en productos tokenizados ingresos de la música K-pop, como los de conciertos. Estructuró el primer bono de K-pop en Soneium, colocado entero en noviembre en tres días. No consta ahora una oferta abierta. Fuera de EE. UU. y de Corea; desde España, sin confirmar."
+   },
+   "avalEn": "It is operated by Pledge Inc., part of the DayOneDream group (South Korea). The pages we read cite no licence: it says it does not sell or broker securities and each issuer offers through its own documents.",
+   "notaEn": "Korean platform that turns K-pop music revenues, such as concert income, into tokenised products. It structured the first K-pop bond on Soneium, fully placed in November in three days. No offer is currently confirmed as open. Outside the US and Korea; from Spain, unconfirmed.",
+   "fuentes": [
+    {
+     "id": "wavist-recap",
+     "tipo": "empresa",
+     "titulo": "WAVIST · Resumen del estreno de Soneium: quién opera WAVIST (02/11/2026)",
+     "url": "https://wavist.io/blog/soneium-grand-premiere-recap-bringing-k-pops-live-business-onchain-c5a3157d",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "wavist-cierre",
+     "tipo": "empresa",
+     "titulo": "WAVIST · El primer bono de K-pop en Soneium, colocado en 3 días (25/11/2026)",
+     "url": "https://wavist.io/blog/fully-subscribed-in-3-days-the-first-k-pop-ip-bond-on-soneium-closes-bd5585b4",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "soneium-kpop",
+     "tipo": "empresa",
+     "titulo": "Soneium · DayOneDream y WAVIST llevan la propiedad intelectual del K-pop a la cadena",
+     "url": "https://soneium.org/en/blog/k-pop-ip-onchain/",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    }
+   ],
+   "comprobaciones": {
+    "wavist-recap": [
+     "WAVIST,\\ operated\\ by\\ Pledge\\ Inc\\.,\\ a\\ DayOneDream\\ company,\\ is\\ the\\ platform\\ through\\ which\\ DayOneDream\\ brings\\ its\\ K\\-pop\\ IP\\ onchain\\."
+    ],
+    "wavist-cierre": [
+     "On\\ November\\ 17,\\ the\\ first\\ K\\-pop\\ IP\\ Bond\\ went\\ live\\ on\\ Soneium\\.\\ Three\\ days\\ later,\\ it\\ was\\ closed:\\ fully\\ subscribed,\\ funded,\\ and\\ issued\\ onchain\\.",
+     "Deals\\ on\\ this\\ site\\ are\\ not\\ registered\\ under\\ the\\ U\\.S\\.\\ Securities\\ Act\\ of\\ 1933\\ and\\ are\\ offered\\ only\\ outside\\ the\\ United\\ States\\ under\\ Regulation\\ S\\.",
+     "Residents\\ of\\ Korea\\ may\\ not\\ subscribe\\ to\\ deals\\ on\\ this\\ site\\.",
+     "WAVIST\\ does\\ not\\ sell\\ or\\ broker\\ securities;\\ offerings\\ are\\ made\\ only\\ by\\ the\\ issuer\\ through\\ its\\ own\\ offering\\ documents\\.",
+     "RWA\\ investments\\ carry\\ the\\ risk\\ of\\ loss\\ of\\ principal\\."
+    ],
+    "soneium-kpop": [
+     "DayOneDream’s\\ K\\-pop\\ IP\\ tokenization\\ platform"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "El primer bono de K-pop en Soneium, estructurado por WAVIST, abrió el 17/11/2026 y a los tres días se colocó entero. Es una emisión ya hecha: no consta ahora ninguna oferta abierta.",
+     "fuentes": [
+      "wavist-cierre",
+      "soneium-kpop"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "La opera Pledge Inc., del grupo DayOneDream. En las páginas leídas WAVIST no cita licencia ni registro: dice que no vende ni intermedia valores y que cada emisor ofrece con sus propios documentos.",
+     "fuentes": [
+      "wavist-cierre",
+      "wavist-recap"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Sus ofertas se hacen solo fuera de EE. UU. (Regulación S) y no admiten a residentes en Corea; quién puede invertir se decide en la verificación. No consta que se pueda desde España.",
+     "fuentes": [
+      "wavist-cierre"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Ofertas fuera de EE. UU. bajo la Regulación S: no consta folleto ni KID europeos y la CNMV no las supervisa.",
+      "fuentes": [
+       "wavist-cierre"
+      ]
+     },
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "El producto depende de los ingresos de artistas y conciertos de K-pop; la propia web avisa de que puedes perder el capital.",
+      "fuentes": [
+       "wavist-cierre"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "El primer bono de K-pop en Soneium, estructurado por WAVIST, abrió el 17/11/2026 y a los tres días se colocó entero. Es una emisión ya hecha: no consta ahora ninguna oferta abierta.": "The first K-pop bond on Soneium, structured by WAVIST, opened on 17/11/2026 and was fully placed three days later. It is a completed issuance: no offer is currently confirmed as open.",
+    "La opera Pledge Inc., del grupo DayOneDream. En las páginas leídas WAVIST no cita licencia ni registro: dice que no vende ni intermedia valores y que cada emisor ofrece con sus propios documentos.": "It is operated by Pledge Inc., part of the DayOneDream group. On the pages we read WAVIST cites no licence or registration: it says it does not sell or broker securities and each issuer offers through its own documents.",
+    "Sus ofertas se hacen solo fuera de EE. UU. (Regulación S) y no admiten a residentes en Corea; quién puede invertir se decide en la verificación. No consta que se pueda desde España.": "Its deals are offered only outside the US (Regulation S) and Korean residents may not subscribe; eligibility is decided at verification. There is no evidence that it can be used from Spain.",
+    "Ofertas fuera de EE. UU. bajo la Regulación S: no consta folleto ni KID europeos y la CNMV no las supervisa.": "Deals offered outside the US under Regulation S: no European prospectus or KID is on record and the CNMV does not supervise them.",
+    "El producto depende de los ingresos de artistas y conciertos de K-pop; la propia web avisa de que puedes perder el capital.": "The product depends on revenues from K-pop artists and concerts; the website itself warns that you can lose your capital."
+   }
+  },
+  {
+   "slug": "binaryx",
+   "nombre": "Binaryx",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "global",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://binaryx.com/",
+    "aval": "Sus condiciones identifican a Binaryx Protocol DAO LLC, sociedad de Wyoming (EE. UU.). No citan una licencia financiera ni un supervisor.",
+    "nota": "Catálogo de participaciones inmobiliarias digitales que separa la financiación de obra (sobre todo villas en Bali), los inmuebles en alquiler y un mercado secundario. Las fichas de obra no tienen la misma salida que las de alquiler. Desde España, sin confirmar."
+   },
+   "avalEn": "Its terms identify Binaryx Protocol DAO LLC, a Wyoming (US) company. They cite no financial licence or supervisor.",
+   "notaEn": "A catalogue of digital real estate fractions that separates construction funding (mostly villas in Bali), rental properties and a secondary market. Construction positions do not have the same exit as rental ones. From Spain, unconfirmed.",
+   "fuentes": [
+    {
+     "id": "bx-obra",
+     "tipo": "empresa",
+     "titulo": "Binaryx · Financiación de obra",
+     "url": "https://app.binaryx.com/construction",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "bx-alquiler",
+     "tipo": "empresa",
+     "titulo": "Binaryx · Inmuebles en alquiler",
+     "url": "https://app.binaryx.com/rental",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "bx-spot",
+     "tipo": "empresa",
+     "titulo": "Binaryx · Mercado secundario",
+     "url": "https://app.binaryx.com/spot",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "bx-terminos",
+     "tipo": "documento_legal",
+     "titulo": "Binaryx · Condiciones de servicio",
+     "url": "https://binaryx.com/terms-of-use",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "bx-riesgos-md",
+     "tipo": "empresa",
+     "titulo": "Binaryx · Guía: riesgos de las fichas de obra",
+     "url": "https://guide.binaryx.com/construction-investments/risks.md",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    }
+   ],
+   "comprobaciones": {
+    "bx-obra": [
+     "Construction\\ Properties",
+     "Indonesia,\\ Bingin,\\ Uluwatu\\ La\\ Casa\\ Española\\ villa\\ 4\\ Funds\\ collected:\\ 41\\.74%"
+    ],
+    "bx-alquiler": [
+     "Rental\\ Properties"
+    ],
+    "bx-spot": [
+     "Markets\\ Buy\\ and\\ sell\\ shares\\ of\\ real\\-estate\\ properties\\."
+    ],
+    "bx-terminos": [
+     "is\\ registered\\ and\\ operates\\ under\\ the\\ laws\\ of\\ the\\ United\\ States,\\ Wyoming\\.",
+     "Company\\ legal\\ name:\\ Binaryx\\ Protocol\\ DAO\\ LLC"
+    ],
+    "bx-riesgos-md": [
+     "The\\ developer\\ may\\ delay\\ or\\ cancel\\ construction\\.",
+     "Market\\ factors\\ may\\ reduce\\ the\\ value\\ of\\ the\\ property\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web enseña proyectos en financiación de obra (como La Casa Española villa 4, en Uluwatu, al 41,74 % el 17/12/2026), inmuebles en alquiler y un mercado secundario para comprar y vender participaciones.",
+     "fuentes": [
+      "bx-obra",
+      "bx-alquiler",
+      "bx-spot"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Sus condiciones identifican a Binaryx Protocol DAO LLC, de Wyoming (EE. UU.), y no citan licencia financiera ni supervisor.",
+     "fuentes": [
+      "bx-terminos"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Sus condiciones excluyen territorios restringidos y sancionados, pero no publican qué países admite. No consta que se pueda desde España.",
+     "fuentes": [
+      "bx-terminos"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Sociedad de EE. UU. con inmuebles fuera de la UE: no consta folleto ni KID europeos y la CNMV no la supervisa.",
+      "fuentes": [
+       "bx-terminos"
+      ]
+     },
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "En las fichas de obra, la propia guía avisa de que el promotor puede retrasar o cancelar la obra y de que el mercado puede bajar el valor del inmueble.",
+      "fuentes": [
+       "bx-riesgos-md"
+      ]
+     },
+     {
+      "codigo": "liquidez",
+      "detalle": "Hay mercado secundario, pero vender depende de que haya comprador: no está asegurado.",
+      "fuentes": [
+       "bx-spot"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su web enseña proyectos en financiación de obra (como La Casa Española villa 4, en Uluwatu, al 41,74 % el 17/12/2026), inmuebles en alquiler y un mercado secundario para comprar y vender participaciones.": "Its website shows projects in construction funding (such as La Casa Española villa 4, in Uluwatu, at 41.74% on 17/12/2026), rental properties and a secondary market to buy and sell fractions.",
+    "Sus condiciones identifican a Binaryx Protocol DAO LLC, de Wyoming (EE. UU.), y no citan licencia financiera ni supervisor.": "Its terms identify Binaryx Protocol DAO LLC, of Wyoming (US), and cite no financial licence or supervisor.",
+    "Sus condiciones excluyen territorios restringidos y sancionados, pero no publican qué países admite. No consta que se pueda desde España.": "Its terms exclude restricted and sanctioned territories, but do not publish which countries are accepted. There is no evidence that it can be used from Spain.",
+    "Sociedad de EE. UU. con inmuebles fuera de la UE: no consta folleto ni KID europeos y la CNMV no la supervisa.": "A US company with properties outside the EU: no European prospectus or KID is on record and the CNMV does not supervise it.",
+    "En las fichas de obra, la propia guía avisa de que el promotor puede retrasar o cancelar la obra y de que el mercado puede bajar el valor del inmueble.": "For construction listings, its own guide warns that the developer may delay or cancel construction and that the market may reduce the property’s value.",
+    "Hay mercado secundario, pero vender depende de que haya comprador: no está asegurado.": "There is a secondary market, but selling depends on finding a buyer: it is not guaranteed."
+   }
+  }
+ ]
+}

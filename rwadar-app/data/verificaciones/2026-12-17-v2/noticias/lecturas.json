@@ -1,0 +1,74 @@
+{
+ "n-datachain": {
+  "url": "https://www.datachain.jp/news/japan-onchain-security-privacy-summit-2026-hitachi-sponsor",
+  "horaUtc": "2026-12-17T10:17:12Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n-datachain.txt",
+  "sha256": "805eea84839ff9be150687c1b6ae4d129c22b14106617d39a1e7b6d61ddfca13",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n-prtimes": {
+  "url": "https://prtimes.jp/main/html/rd/p/000000092.000055051.html",
+  "horaUtc": "2026-12-17T10:17:17Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n-prtimes.txt",
+  "sha256": "cc436a8fa84bec94b59a8bf3caa0f30841574411353989ae1b32d7f916d93aa8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n-datachain-programa": {
+  "url": "https://www.datachain.jp/news/japan-onchain-security-privacy-summit-2026-program",
+  "horaUtc": "2026-12-17T10:17:22Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n-datachain-programa.txt",
+  "sha256": "62c46d435a298884915a4fec7d4b327414c9d70eabe41e891a0f805bceae61f1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "n-kcci": {
+  "url": "https://yongincci.korcham.net/front/boardlink/boardlinkContentsView.do?boardId=13&contId=20120946534&menuId=5104",
+  "horaUtc": "2026-12-17T10:17:33Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/n-kcci.txt",
+  "sha256": "d662ef4490c8ef47232f78ebf7c5649a49110c1711367294fc73702de2f763e7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-aviso": {
+  "url": "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+  "horaUtc": "2026-12-17T10:17:39Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/okx-aviso.txt",
+  "sha256": "e67c80a2a924bad4d331bd17b1a782652a9c714eda3f08252059bb0a6d0bfa1e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-trades-xkuaishou": {
+  "url": "https://www.okx.com/api/v5/market/trades?instId=XKUAISHOU-USDT&limit=5",
+  "horaUtc": "2026-12-17T10:17:49Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/okx-trades-xkuaishou.txt",
+  "sha256": "58c93b455158b942f69f8c1bec91caa424d9f3c3370a27d112d4beaee7c14839",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-trades-xbili": {
+  "url": "https://www.okx.com/api/v5/market/trades?instId=XBILI-USDT&limit=5",
+  "horaUtc": "2026-12-17T10:17:53Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/okx-trades-xbili.txt",
+  "sha256": "320b498402f907e81f72c0c4534a2749fb32203bfece09e2cc1d363cca5855bd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-trades-xcrml": {
+  "url": "https://www.okx.com/api/v5/market/trades?instId=XCRML-USDT&limit=5",
+  "horaUtc": "2026-12-17T10:17:57Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/okx-trades-xcrml.txt",
+  "sha256": "e76033e7f21f3b6b3268bd616de5537b13c530b4dc18ace6288ad0fdccf6c12c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-uts": {
+  "url": "https://www.okx.com/es-la/help/unified-tokenized-stocks",
+  "horaUtc": "2026-12-17T10:17:44Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/okx-uts.txt",
+  "sha256": "06b9772968c09f96aa0efce1ff20f22610cb0cf499cf27073d46b500ea6f2b1f",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

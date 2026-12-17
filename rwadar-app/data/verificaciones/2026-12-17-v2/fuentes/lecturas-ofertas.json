@@ -1,0 +1,130 @@
+{
+ "bx-casa-espanola": {
+  "url": "https://app.binaryx.com/construction/0x7B592D8bb722324F75AF834C23e6ad2058b168e1",
+  "horaUtc": "2026-12-17T10:18:10Z",
+  "http": 200,
+  "archivo": "fuentes/bx-casa-espanola.txt",
+  "sha256": "6cedfdf82418a2329c61a3bdfd8c6682c3b2976b4701766140a5855d8603181e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bx-guia-compra": {
+  "url": "https://guide.binaryx.com/how-to-invest-in-real-estate-on-binaryx/step-3-buy-real-estate-tokens",
+  "horaUtc": "2026-12-17T10:18:25Z",
+  "http": 200,
+  "archivo": "fuentes/bx-guia-compra.txt",
+  "sha256": "3be815872fd8fbae975460d7ce421d5bb9c101558bed19d9b61142101b5c7f5d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bx-guia-fracciones": {
+  "url": "https://guide.binaryx.com/construction-investments/fractions-of-construction-properties-or-tokens",
+  "horaUtc": "2026-12-17T10:20:56Z",
+  "http": 200,
+  "archivo": "fuentes/bx-guia-fracciones.txt",
+  "sha256": "98bbd58b6fcac30a746a7389f65036eeb1a6c3925da057a4a9ffb534886a2243",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bx-obra": {
+  "url": "https://app.binaryx.com/construction",
+  "horaUtc": "2026-12-17T10:18:20Z",
+  "http": 200,
+  "archivo": "fuentes/bx-obra.txt",
+  "sha256": "23f4ab2385d7e6ce5dca58bc074f31b01d00f60aad3cb19610e8e22d6351c3ca",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bx-riesgos": {
+  "url": "https://guide.binaryx.com/construction-investments/risks",
+  "horaUtc": "2026-12-17T10:21:00Z",
+  "http": 200,
+  "archivo": "fuentes/bx-riesgos.txt",
+  "sha256": "0e3692dac1efbac7e42edbdc6af2ee9e39ce37f7396d2c398f7d141c0be7e168",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bx-roots": {
+  "url": "https://app.binaryx.com/construction/0xB2b9F922c0494dBf08636b1dBcf6FCbA0878A605",
+  "horaUtc": "2026-12-17T10:18:14Z",
+  "http": 200,
+  "archivo": "fuentes/bx-roots.txt",
+  "sha256": "f3ab37df6f0158aa67dba5304fca96c6e4a7e72e87a715048f14f28fa502e3c1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "injective-3fondos": {
+  "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+  "horaUtc": "2026-12-17T10:17:50Z",
+  "http": 200,
+  "archivo": "fuentes/injective-3fondos.txt",
+  "sha256": "3a8740d2241db53d5e1655d26d42c042b988dae8001f99f0879d359d5d1231ee",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "scope-2023": {
+  "url": "https://investors.securitize.io/news/news-details/2023/Securitize-Expands-Access-to-Hamilton-Lanes-SCOPE-Fund-05-04-2023/default.aspx",
+  "horaUtc": "2026-12-17T10:18:05Z",
+  "http": 403,
+  "archivo": "fuentes/scope-2023.txt",
+  "sha256": "7a03ffcf923b049e1ca621d0bcae79296c714d68ec8092dbec8337d3a544be6e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "scope-ficha": {
+  "url": "https://securitize.io/primary-market/hl-scope",
+  "horaUtc": "2026-12-17T10:17:55Z",
+  "http": 200,
+  "archivo": "fuentes/scope-ficha.txt",
+  "sha256": "4c42fc7fd321fccfc3b2affd7c59af8c6107947882444dd432577d2f58ee380c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "scope-tron": {
+  "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Launches-Private-Credit-Fund-on-TRON-Blockchain/default.aspx",
+  "horaUtc": "2026-12-17T10:18:00Z",
+  "http": 403,
+  "archivo": "fuentes/scope-tron.txt",
+  "sha256": "8d4cd90f49b90c6c74ba3b596471c8566a42e5939dd5fb4570226968c9ad3aa5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stac-lanzamiento": {
+  "url": "https://investors.securitize.io/news/news-details/2025/Securitize-Launches-Tokenized-AAA-CLO-Fund-with-Services-Provided-by-BNY-Bringing-Institutional-Structured-Credit-Onchain-10-29-2025/default.aspx",
+  "horaUtc": "2026-12-17T10:17:33Z",
+  "http": 403,
+  "archivo": "fuentes/stac-lanzamiento.txt",
+  "sha256": "bd7c443a6e9b75b8ef3b5ff6cb3a01bb0ac8d7dd83bc42b2fe4b7e05e88f4c61",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stac-solana": {
+  "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Expands-STAC-Tokenized-AAA-CLO-Fund-to-Solana/default.aspx",
+  "horaUtc": "2026-12-17T10:17:37Z",
+  "http": 403,
+  "archivo": "fuentes/stac-solana.txt",
+  "sha256": "1e1855ae1ac7bc7d690167423d308b63b6f4c5f03264319aa26631feb6703f27",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-emisiones": {
+  "url": "https://www.tohkn.com/en/issuances",
+  "horaUtc": "2026-12-17T10:17:18Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-emisiones.txt",
+  "sha256": "1b619c180a50298c17b2a37fd15a0b90ca3476bbb42ac9ea17613df0e7870433",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-us-ficha": {
+  "url": "https://www.tohkn.com/es/issuances/us-public-markets",
+  "horaUtc": "2026-12-17T10:17:12Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-us-ficha.txt",
+  "sha256": "0113a33fd36124a93263b56bf96aa67c62db1794c7c8a7da994501e1477d63da",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-us-terminos": {
+  "url": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+  "horaUtc": "2026-12-17T10:17:18Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-us-terminos.txt",
+  "sha256": "0e6f2fb653b79f02055795dbeee0bc268eebc5f3361c86800bfa55049feb7308",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "tohkn-us-transparencia": {
+  "url": "https://www.tohkn.com/es/issuances/us-public-markets/transparency",
+  "horaUtc": "2026-12-17T10:17:23Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-us-transparencia.txt",
+  "sha256": "0850a17df41fdcc354267e71000ed734d59b18c48b733d92d619f59d3a029dd7",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

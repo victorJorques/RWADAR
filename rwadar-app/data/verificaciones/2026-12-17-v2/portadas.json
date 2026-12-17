@@ -1,0 +1,38 @@
+{
+ "nota": "Portadas de las tres plataformas nuevas del radar de la entrega del 17/12/2026: realistas, generadas con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes; 1024×1024, sin texto). El maestro está en rwadar-editorial-source/<maestro>. No son la sede ni un edificio de la plataforma.",
+ "portadas": [
+  {
+   "empresa": "China Construction Bank (Asia) · depósitos tokenizados",
+   "maestro": "ccb-asia-ensemble-tx.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Fachadas de bancos y oficinas del distrito Central de Hong Kong de día; no es la sede de CCB (Asia).",
+   "paginaReferencia": "https://www.asia.ccb.com/hongkong/doc/about_us/newsroom/20261102-press.pdf",
+   "foto": {
+    "semilla": 1731,
+    "prompt": "view looking up at tall modern glass and stone office towers in the Central district of Hong Kong from a quiet pedestrian plaza with trees, clear daylight, documentary photo, no cars, no people close, plain facades, no signs, no logos, no text, no screens"
+   }
+  },
+  {
+   "empresa": "WAVIST",
+   "maestro": "wavist.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Montaje de un escenario de conciertos vacío en Seúl, con focos y estructura de luces, de día; sin artistas ni público reconocible.",
+   "paginaReferencia": "https://wavist.io/blog/fully-subscribed-in-3-days-the-first-k-pop-ip-bond-on-soneium-closes-bd5585b4",
+   "foto": {
+    "semilla": 1722,
+    "prompt": "an empty large outdoor concert stage being set up in Seoul, metal truss lighting rig, stage lights and speakers, crew equipment cases, late afternoon daylight, documentary photo, no performers, no crowd, no screens, no signs, no logos, no text"
+   }
+  },
+  {
+   "empresa": "Binaryx",
+   "maestro": "binaryx.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Villas tropicales en Bali en distintas fases, una en obra junto a otras terminadas, de día; no es un proyecto concreto de Binaryx.",
+   "paginaReferencia": "https://app.binaryx.com/construction",
+   "foto": {
+    "semilla": 1723,
+    "prompt": "a small group of modern tropical villas in Bali among palm trees, one villa still under construction with concrete frame and scaffolding next to finished villas with pools, natural daylight, documentary photo, no signs, no logos, no text, no people"
+   }
+  }
+ ]
+}

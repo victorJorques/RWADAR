@@ -561,6 +561,27 @@
    "encuadre": "60% 55%",
    "concepto": "centro financiero de Singapur de día, imagen documental genérica; no es la sede de la gestora ni del distribuidor",
    "prompt": "office towers of the financial centre of Singapore seen across the bay, natural daylight, light clouds, calm water, tropical trees, documentary photo, no signs, no logos, no people"
+  },
+  "tohkn-us-public-markets": {
+   "modelo": "realvisxl",
+   "semilla": 1712,
+   "encuadre": "60% 55%",
+   "concepto": "mesa de análisis financiero de día en San Salvador, imagen documental genérica; no es la oficina del emisor",
+   "prompt": "a tidy financial analyst desk by a large window in a modern office in San Salvador, laptop closed, notebooks and a coffee cup, green volcano hills visible outside, natural daylight, documentary photo, no screens with text, no signs, no logos, no people"
+  },
+  "securitize-stac": {
+   "modelo": "realvisxl",
+   "semilla": 1713,
+   "encuadre": "60% 55%",
+   "concepto": "mesa de un analista de crédito con documentación impresa, imagen documental genérica; no es la oficina de la gestora",
+   "prompt": "a credit analyst desk with neatly stacked blank printed reports, a pen and reading glasses, office window with city buildings in soft daylight, shallow depth of field, documentary photo, no readable text, no charts, no signs, no logos, no people"
+  },
+  "securitize-hlscope": {
+   "modelo": "realvisxl",
+   "semilla": 1714,
+   "encuadre": "60% 55%",
+   "concepto": "nave industrial moderna de una empresa mediana de día, imagen documental genérica del crédito a empresas; no es un prestatario del fondo",
+   "prompt": "exterior of a modern mid-sized industrial warehouse and office building on a business park, trucks loading bays, landscaped trees, clear natural daylight, documentary photo, no signs, no logos, no lettering, no people"
   }
  }
 }

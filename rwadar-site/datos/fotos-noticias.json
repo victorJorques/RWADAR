@@ -391,6 +391,9 @@
   },
   "sala-mercados-dia": {
    "origen": "ia"
+  },
+  "seul-oficinas-dia": {
+   "origen": "ia"
   }
  }
 }

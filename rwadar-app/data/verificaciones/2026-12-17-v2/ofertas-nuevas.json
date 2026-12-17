@@ -1,0 +1,667 @@
+{
+ "fecha": "2026-12-17",
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "tohkn-us-public-markets",
+    "tipo": "rendimiento",
+    "titulo": "TOHKN US Public Markets: tokens ligados a acciones y ETF de EE. UU.",
+    "plataformaSlug": "tohkn",
+    "plataformaNombre": "TOHKN",
+    "categoria": "Acciones y capital privado",
+    "pais": "SV",
+    "resumen": "Tokens de ingresos de un programa registrado en El Salvador que siguen el precio de acciones y ETF de EE. UU., respaldados 1:1 por esos valores en custodia. Desde 10 USD por orden, solo en la app de TOHKN y para inversores no estadounidenses. No compras la acción: no hay propiedad ni voto.",
+    "url": "https://www.tohkn.com/es/issuances/us-public-markets",
+    "cta": "Ver fuente",
+    "imagenAlt": "TOHKN US Public Markets: tokens ligados a acciones y ETF de EE. UU.",
+    "verificadaEl": "2026-12-17",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "10 USD por orden de compra o venta"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "MIO3 Markets 1, S.A.S. de C.V. (El Salvador); vende MIO3, S.A. de C.V. (PSAD-0016)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Token de ingresos ligado a una acción o ETF de EE. UU., respaldado 1:1; sin propiedad ni voto"
+     },
+     {
+      "etiqueta": "Pago",
+      "valor": "En dólares, liquidados en USDT o USDC"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Polygon"
+     },
+     {
+      "etiqueta": "Importe",
+      "valor": "Hasta 100.000.000 USD autorizados para el programa (no es lo captado)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Programa registrado en El Salvador, no en la UE: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "No compras la acción: es un derecho económico contractual de recurso limitado, sin propiedad ni voto. Dependes del emisor y de su custodia.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Solo para inversores no estadounidenses que cumplan los requisitos, y solo desde la app de TOHKN; no publica qué otros países admite.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Pagas y cobras en USDT o USDC (stablecoins en dólares): hay riesgo de cambio y riesgo de la stablecoin.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "El emisor no se obliga a recomprar ni a dar liquidez; el mercado secundario solo existe si MIO3 lo habilita.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.tohkn.com/es/issuances/us-public-markets",
+     "https://www.tohkn.com/en/issuances",
+     "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+     "https://www.tohkn.com/es/issuances/us-public-markets/transparency"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-17",
+    "descripcion": "TOHKN US Public Markets es un programa de emisión de activos digitales de El Salvador: MIO3 Markets 1 emite tokens de ingresos, cada uno ligado a una acción, ETF o fracción de EE. UU. que un corredor regulado en EE. UU. guarda en custodia, y MIO3 (PSAD-0016) los vende en la app de TOHKN a inversores no estadounidenses que cumplan los requisitos. Cada orden de compra o venta es de 10 USD como mínimo; se paga en dólares, liquidados en USDT o USDC, y los tokens están en Polygon. El programa puede llegar hasta 100 millones de USD: es el máximo autorizado, no lo captado. Términos en vigor desde el 09/07/2026. Qué se adquiere: derechos económicos contractuales de recurso limitado sobre la acción o el ETF de referencia (sus dividendos y lo que se obtenga al venderlo), sin propiedad, voto ni derechos directos sobre él.",
+    "fuentes": [
+     "https://www.tohkn.com/es/issuances/us-public-markets",
+     "https://www.tohkn.com/en/issuances",
+     "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+     "https://www.tohkn.com/es/issuances/us-public-markets/transparency"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "TOHKN (MIO3, S.A. de C.V., PSAD-0016, El Salvador)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "MIO3 Markets 1, S.A.S. de C.V."
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Derechos económicos de recurso limitado sobre una acción o ETF de EE. UU.; no la acción"
+     },
+     {
+      "etiqueta": "Custodia",
+      "valor": "Corredor de bolsa registrado en EE. UU."
+     },
+     {
+      "etiqueta": "Términos",
+      "valor": "En vigor desde el 09/07/2026"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 17/12/2026",
+      "valor": "Abierta",
+      "fechaDato": "2026-12-17",
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://www.tohkn.com/es/issuances/us-public-markets",
+      "alcance": "Ficha del programa en TOHKN: «Estado Abierta»; el listado de emisiones también la da como «Open»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 10 USD por orden de compra o venta",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+      "alcance": "Términos del programa: «El monto mínimo aplicable a cada orden de compra o venta de Tokens de Ingreso será de DIEZ DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (US$10.00).»"
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible en EE. UU.; desde España, sin confirmar",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://www.tohkn.com/es/issuances/us-public-markets",
+      "alcance": "Ficha del programa: «El programa TOHKN US Public Markets ofrece a los inversores no estadounidenses que cumplen los requisitos exposición económica a acciones y fondos cotizados en bolsa estadounidenses». «La inversión está disponible exclusivamente a través de la app de TOHKN.»"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Órdenes de venta desde 10 USD; sin obligación de recompra ni liquidez asegurada",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+      "alcance": "Términos del programa: «ni el Emisor ni el PSAD asumen obligación alguna de recompra, estabilización de precio, provisión de liquidez o mantenimiento de un mercado secundario activo». «Los Tokens de Ingreso podrán ser negociados en mercado secundario a través de la plataforma digital de MIO3», cuando esa función esté disponible."
+     },
+     {
+      "etiqueta": "Respaldo y red",
+      "valor": "1:1 por la acción o el ETF de referencia; tokens en Polygon",
+      "fechaDato": "2026-12-17",
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://www.tohkn.com/es/issuances/us-public-markets/transparency",
+      "alcance": "Página de transparencia de TOHKN: «se emite en la red blockchain Polygon y está respaldado 1:1 por su Activo de Referencia»."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "US"
+     ],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://www.tohkn.com/es/issuances/us-public-markets",
+       "titulo": "TOHKN · US Public Markets",
+       "literal": "El programa TOHKN US Public Markets ofrece a los inversores no estadounidenses que cumplen los requisitos exposición económica a acciones y fondos cotizados en bolsa estadounidenses",
+       "consultadaEl": "2026-12-17"
+      },
+      {
+       "url": "https://www.tohkn.com/es/issuances/us-public-markets",
+       "titulo": "TOHKN · US Public Markets · app",
+       "literal": "La inversión está disponible exclusivamente a través de la app de TOHKN.",
+       "consultadaEl": "2026-12-17"
+      }
+     ],
+     "nota": "TOHKN lo ofrece a inversores no estadounidenses que cumplan los requisitos, solo desde su app. No publica qué países admite: España y el resto, sin confirmar.",
+     "notaEn": "TOHKN offers it to eligible non-US investors, only through its app. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-17"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-17",
+    "anadidaEl": "2026-12-17",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "La vende MIO3 (TOHKN), autorizada en El Salvador (PSAD-0016, CNAD), no por un supervisor de la UE ni inscrita en la CNMV.",
+     "fuente": {
+      "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
+      "url": "https://www.tohkn.com/en/issuances"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "La documentación del programa es salvadoreña (DIR y términos); no hay folleto ni KID europeos.",
+     "fuente": {
+      "titulo": "TOHKN US Public Markets · términos del programa",
+      "url": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "minimoCorto": "10 USD por orden",
+    "salidaCorta": "Orden de venta en la app",
+    "puntos": [
+     {
+      "texto": "Respaldo 1:1 publicado a diario",
+      "fuente": {
+       "titulo": "TOHKN · transparencia de US Public Markets",
+       "url": "https://www.tohkn.com/es/issuances/us-public-markets/transparency"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "securitize-stac",
+    "tipo": "rendimiento",
+    "titulo": "STAC: fondo tokenizado de CLO con calificación AAA, con BNY (Securitize)",
+    "plataformaSlug": "securitize",
+    "plataformaNombre": "Securitize",
+    "categoria": "Crédito privado",
+    "pais": "VG",
+    "resumen": "Fondo tokenizado de las Islas Vírgenes Británicas cuya cartera son tramos de CLO en dólares con calificación AAA; BNY custodia los activos y BNY Investments es subasesor. Desde 100.000 USD, solo para inversores acreditados, en Securitize.",
+    "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+    "cta": "Ver fuente",
+    "imagenAlt": "STAC: fondo tokenizado de CLO con calificación AAA, con BNY (Securitize)",
+    "verificadaEl": "2026-12-17",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "100.000 USD"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Solo inversores acreditados (categoría de la ley de EE. UU.)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones de un fondo de CLO en dólares con calificación AAA"
+     },
+     {
+      "etiqueta": "Custodia y subasesor",
+      "valor": "BNY custodia; BNY Investments es subasesor"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Diario; si hay que vender CLO, unos 2 o 3 días, sin garantía"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD o USDC"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Fondo de las Islas Vírgenes Británicas que coloca Securitize Markets (EE. UU.): sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Solo para inversores acreditados que superen el alta de Securitize: no es para particulares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "La calificación AAA es de los CLO en los que invierte, no del fondo: puedes perder dinero.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "El reembolso es diario, pero vender los CLO puede tardar más de lo previsto, y el reembolso inmediato por su fondo de liquidez depende del gestor.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     }
+    ],
+    "fuentesActuales": [
+     "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+     "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-17",
+    "descripcion": "Securitize Tokenized AAA CLO Fund (STAC) tiene una cartera diversificada de CLO en dólares (bonos respaldados por préstamos a empresas), centrada en los tramos con calificación AAA. BNY custodia los activos y BNY Investments es subasesor. Lo coloca Securitize Markets, intermediario registrado en EE. UU., a inversores acreditados, desde 100.000 USD, en USD o USDC. Admite reembolsos cada día, pero si hay que vender CLO para pagarlos Securitize calcula dos o tres días, sin garantía; el reembolso inmediato por su fondo de liquidez es a discreción del gestor. Está en Solana y, desde el 16/12/2026, en Injective. La calificación AAA es de los CLO, no del fondo: no elimina el riesgo. Qué se adquiere: participaciones tokenizadas de un fondo de crédito estructurado.",
+    "fuentes": [
+     "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+     "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "Securitize Tokenized AAA CLO Fund (STAC), domiciliado en las Islas Vírgenes Británicas"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones tokenizadas de un fondo de CLO con calificación AAA"
+     },
+     {
+      "etiqueta": "Custodia",
+      "valor": "BNY (custodio de los activos); BNY Investments, subasesor"
+     },
+     {
+      "etiqueta": "Redes",
+      "valor": "Solana e Injective (anunciada el 16/12/2026), entre las que cita Securitize"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 17/12/2026",
+      "valor": "En el mercado primario de Securitize",
+      "fechaDato": "2026-12-17",
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+      "alcance": "Ficha de contratación de Securitize: «Minimum Investment $100,000», «Redemptions Frequency: Daily»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 100.000 USD",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+      "alcance": "Ficha de Securitize: «Minimum Investment $100,000»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares: solo inversores acreditados",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+      "alcance": "Blog de Injective (16/12/2026): «It is available to eligible accredited investors, subject to the fund’s offering terms and jurisdictional restrictions.»"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Diario; si hay que vender CLO, unos 2 o 3 días, sin garantía",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+      "alcance": "Ficha de Securitize: «It is expected that CLO liquidations will generally be facilitated on a T+2 or T+3 timing, however, there can be no guarantee of such timing.» «On-demand redemptions via a liquidity pool are available at GP discretion.»"
+     },
+     {
+      "etiqueta": "Calificación AAA",
+      "valor": "Es de los CLO, no del fondo",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+      "alcance": "Blog de Injective: «The AAA designation applies to the underlying CLO investments and does not eliminate investment risk.»"
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+       "titulo": "Injective · Securitize lleva STAC a Injective",
+       "literal": "It is available to eligible accredited investors, subject to the fund’s offering terms and jurisdictional restrictions.",
+       "consultadaEl": "2026-12-17"
+      },
+      {
+       "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+       "titulo": "Securitize · ficha de STAC · aviso",
+       "literal": "Securities are offered through Securitize Markets, LLC, (“Securitize Markets”) a registered broker-dealer and member FINRA/SIPC.",
+       "consultadaEl": "2026-12-17"
+      }
+     ],
+     "nota": "Lo coloca Securitize Markets (EE. UU.) solo a inversores acreditados, con las restricciones de cada país. No publica qué países admite: España y el resto, sin confirmar.",
+     "notaEn": "Placed by Securitize Markets (US) with accredited investors only, subject to each country’s restrictions. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-17"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-17",
+    "anadidaEl": "2026-12-17",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lo coloca Securitize Markets desde EE. UU. (FINRA y SEC); no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este fondo.",
+     "fuente": {
+      "titulo": "Securitize · STAC",
+      "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
+     "fuente": {
+      "titulo": "Securitize · STAC",
+      "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "minimoCorto": "100.000 USD",
+    "salidaCorta": "Reembolso diario",
+    "puntos": [
+     {
+      "texto": "BNY custodia los activos",
+      "fuente": {
+       "titulo": "Injective · Securitize lleva HINC, STAC y HLSCOPE a Injective",
+       "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "securitize-hlscope",
+    "tipo": "rendimiento",
+    "titulo": "HLSCOPE: crédito privado sénior de Hamilton Lane, tokenizado (Securitize)",
+    "plataformaSlug": "securitize",
+    "plataformaNombre": "Securitize",
+    "categoria": "Crédito privado",
+    "pais": "US",
+    "resumen": "Vehículo de Securitize en Delaware que compra participaciones del fondo de crédito privado sénior de Hamilton Lane: préstamos garantizados a empresas de Norteamérica y Europa. Desde 10.000 USD, solo para compradores cualificados, con reembolso mensual que no está asegurado.",
+    "url": "https://securitize.io/primary-market/hl-scope",
+    "cta": "Ver fuente",
+    "imagenAlt": "HLSCOPE: crédito privado sénior de Hamilton Lane, tokenizado (Securitize)",
+    "verificadaEl": "2026-12-17",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "10.000 USD"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Solo compradores cualificados (categoría de la ley de EE. UU.)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones de un vehículo de Delaware que compra participaciones del fondo de Hamilton Lane"
+     },
+     {
+      "etiqueta": "Fondo principal",
+      "valor": "Hamilton Lane Senior Credit Opportunities Fund (SICAV RAIF, Luxemburgo)"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Mensual, con preaviso; el íntegro no está asegurado"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD o USDC"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Vehículo de Delaware que coloca Securitize Markets (EE. UU.): sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Solo para compradores cualificados que superen el alta de Securitize: no es para particulares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Es crédito privado: los préstamos no cotizan y puedes perder dinero si las empresas no pagan.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Reembolso mensual sin garantía de cobrarlo entero; el reembolso inmediato por su fondo de liquidez depende del gestor y solo existe en Ethereum.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     }
+    ],
+    "fuentesActuales": [
+     "https://securitize.io/primary-market/hl-scope",
+     "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-17",
+    "descripcion": "Hamilton Lane SCOPE Securitize Tokenized Feeder (HLSCOPE) es un vehículo de acceso, domiciliado en Delaware y gestionado por Securitize, que compra participaciones del Hamilton Lane Senior Credit Opportunities Fund (SICAV RAIF de Luxemburgo): préstamos sénior garantizados a empresas de Norteamérica y Europa. Lo coloca Securitize Markets, intermediario registrado en EE. UU., solo a compradores cualificados («qualified purchasers»), desde 10.000 USD, en USD o USDC. Se puede pedir el reembolso cada mes, con preaviso, pero el reembolso íntegro no está asegurado; el reembolso inmediato por su fondo de liquidez es a discreción del gestor y solo en Ethereum. El 16/12/2026 se anunció también en Injective. Qué se adquiere: participaciones tokenizadas del vehículo intermediario, no los préstamos ni participaciones directas en el fondo principal.",
+    "fuentes": [
+     "https://securitize.io/primary-market/hl-scope",
+     "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+     },
+     {
+      "etiqueta": "Vehículo",
+      "valor": "Hamilton Lane SCOPE Securitize Tokenized Feeder, domiciliado en Delaware"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones tokenizadas del vehículo, no los préstamos ni el fondo principal"
+     },
+     {
+      "etiqueta": "Fondo principal",
+      "valor": "Hamilton Lane Senior Credit Opportunities Fund S.A. SICAV RAIF"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 17/12/2026",
+      "valor": "En el mercado primario de Securitize",
+      "fechaDato": "2026-12-17",
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/hl-scope",
+      "alcance": "Ficha de contratación de Securitize: «Minimum Investment $10,000», «Investor Type: Qualified Purchaser»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 10.000 USD",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/hl-scope",
+      "alcance": "Ficha de Securitize: «Minimum Investment $10,000»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares: solo compradores cualificados",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/hl-scope",
+      "alcance": "Ficha de Securitize: «Investor Type: Qualified Purchaser». Blog de Injective (16/12/2026): «Hamilton Lane’s tokenized feeder fund is available to eligible qualified purchasers, subject to its offering requirements and applicable restrictions.»"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Mensual, con preaviso; el íntegro no está asegurado",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/hl-scope",
+      "alcance": "Ficha de Securitize: «Monthly redemptions are available during a monthly notice period with the fund. Full redemptions are not guaranteed». «Instant redemptions via a liquidity pool are available at GP discretion.» «Only available on the Ethereum blockchain.»"
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://securitize.io/primary-market/hl-scope",
+       "titulo": "Securitize · ficha de HLSCOPE",
+       "literal": "Investor Type: Qualified Purchaser",
+       "consultadaEl": "2026-12-17"
+      },
+      {
+       "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+       "titulo": "Injective · Securitize lleva HLSCOPE a Injective",
+       "literal": "Hamilton Lane’s tokenized feeder fund is available to eligible qualified purchasers, subject to its offering requirements and applicable restrictions.",
+       "consultadaEl": "2026-12-17"
+      }
+     ],
+     "nota": "Lo coloca Securitize Markets (EE. UU.) solo a compradores cualificados, con las restricciones de cada país. No publica qué países admite: España y el resto, sin confirmar.",
+     "notaEn": "Placed by Securitize Markets (US) with qualified purchasers only, subject to each country’s restrictions. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-17"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-17",
+    "anadidaEl": "2026-12-17",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lo coloca Securitize Markets desde EE. UU. (FINRA y SEC); no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este vehículo.",
+     "fuente": {
+      "titulo": "Securitize · HLSCOPE",
+      "url": "https://securitize.io/primary-market/hl-scope"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos publicados para este vehículo.",
+     "fuente": {
+      "titulo": "Securitize · HLSCOPE",
+      "url": "https://securitize.io/primary-market/hl-scope"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "minimoCorto": "10.000 USD",
+    "salidaCorta": "Reembolso mensual",
+    "puntos": [
+     {
+      "texto": "Gestora conocida: Hamilton Lane",
+      "fuente": {
+       "titulo": "Securitize · ficha de HLSCOPE",
+       "url": "https://securitize.io/primary-market/hl-scope"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  }
+ ],
+ "textosEnOfertas": {},
+ "noEntran": {
+  "binaryx-la-casa-espanola-villa-4": "Su ficha en Binaryx enseña la captación de la obra, pero ninguna fuente pública da el mínimo efectivo (la guía habla de un saldo de 500 USDT y otro precio por fracción) ni la salida: sin esas dos, la ficha no se puede montar. Entra Binaryx como plataforma.",
+  "binaryx-roots-villa-4": "Lo mismo que La Casa Española Villa 4: sin mínimo efectivo ni salida en fuente pública. Entra Binaryx como plataforma.",
+  "liqi-creditos-empresas": "tokens.liqi.com.br volvió a responder 403 el 17/12/2026. No se elude: la ficha venció el 16/12 y sigue sin cifras.",
+  "mtbill": "midas.app y docs.midas.app respondieron 403 el 17/12/2026. No se elude: la ficha venció el 16/12 y sigue sin cifras.",
+  "coinbase-tokenized-stocks": "coinbase.com/tokenize y el blog de Coinbase respondieron 403 el 17/12/2026: la plataforma no entra sin leer su fuente. Los diez folletos del 17/12 en ADGM van como noticia."
+ }
+}
