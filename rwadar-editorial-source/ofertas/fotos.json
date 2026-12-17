@@ -331,11 +331,6 @@
    "concepto": "una gran nave logística de varias plantas con rampas para camiones en un polígono de Japón, imagen genérica; no las del producto",
    "prompt": "large multi-storey modern logistics warehouse with spiral truck ramp in an industrial area in Japan, clear winter daylight, empty loading bays, no logos or signs, no people"
   },
-  "hausera-cartagena-16": {
-   "modelo": "oficial-hausera",
-   "encuadre": "50% 45%",
-   "concepto": "el render oficial del edificio de apartamentos turísticos del proyecto en Playa Honda (Cartagena), facilitado por Hausera; el edificio aún no está construido"
-  },
   "spiko-letras-del-tesoro-libra": {
    "modelo": "realvisxl",
    "semilla": 1307,

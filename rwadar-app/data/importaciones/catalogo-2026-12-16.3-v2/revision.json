@@ -1,0 +1,35 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "2525cfac-128d-8ef0-d1ad-205aaecb5f21",
+  "hash": "2525cfac128d8ef0d1ad205aaecb5f21bf12a7fd21e7c867004dd0335469505a",
+  "revisionAnterior": "c8af04ea-0288-6d66-fed5-e0f8be7b40c7",
+  "hashRevisionAnterior": "c8af04ea02886d66fed5e0f8be7b40c787abb6c8e5c8b3723f393b730946997a",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-16.3-v2/lectura-publica/",
+  "etiqueta": "2026-12-16.3",
+  "fechaRadar": "2026-12-17",
+  "revisionDocumental": "2026-12-17",
+  "plataformas": 171,
+  "ofertas": 76,
+  "colecciones": {
+    "principales": 48,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-18",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [],
+  "retiradas": 1,
+  "ofertasRetiradas": [
+    "hausera-cartagena-16"
+  ],
+  "cierres": {},
+  "radarComprobadoEntero": false,
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

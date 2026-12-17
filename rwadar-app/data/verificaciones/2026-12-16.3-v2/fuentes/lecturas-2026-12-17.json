@@ -1,0 +1,10 @@
+{
+ "hausera-op": {
+  "url": "https://hausera.io/oportunidades/",
+  "horaUtc": "2026-12-17T09:08:42Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-op.txt",
+  "sha256": "82c7b8dd6c4cbe0c8485b161f2d7c18ba286c0389d9fb6b3041dc64977522886",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

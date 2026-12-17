@@ -1,0 +1,49 @@
+{
+  "tipo": "documental",
+  "fecha": "2026-12-17",
+  "etiqueta": "2026-12-16.3",
+  "revisionAnterior": "c8af04ea-0288-6d66-fed5-e0f8be7b40c7",
+  "revisionNueva": "2525cfac-128d-8ef0-d1ad-205aaecb5f21",
+  "decision": "Por decisión de la dirección del 16/12/2026, confirmada el 17/12, se retira Cartagena 16 (Hausera) del catálogo: Hausera pidió enseñarla solo hasta el 16/12. No es un cierre de la oferta: la web de Hausera, leída hoy, sigue marcando la preventa abierta. Hausera sigue en el radar, idéntica. El radar, las demás ofertas y sus fechas no cambian. Liqi y mTBILL vencieron el 16/12 y siguen publicadas sin cifras hasta que se puedan releer (sus webs responden 403 y no se elude).",
+  "archivos": {
+    "altas.json": "0667409fb755b0cdb5bb5a3e883801ebfb4ff65ac227da60b70a51708dc28d72",
+    "cambios-radar.json": "b1aef972dd5b515fa64675f1204ac66aea8464a1fbef8baa9cdb4722731877b5",
+    "fuentes/lecturas-2026-12-17.json": "5306bb463db3e4018347d70e07f3a0e1edd467b30bdcffc2db8b0a31f0a33579"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": []
+  },
+  "actualizaciones": [],
+  "notas": {},
+  "descartes": {},
+  "retiradas": [
+    {
+      "slug": "hausera-cartagena-16",
+      "url": "https://hausera.io/oportunidades/",
+      "literales": [
+        "Cartagena 16",
+        "PREVENTA ABIERTA"
+      ],
+      "lectura": {
+        "http": 200,
+        "horaUtc": "2026-12-17T09:08:42Z",
+        "archivo": "fuentes/hausera-op.txt",
+        "sha256": "82c7b8dd6c4cbe0c8485b161f2d7c18ba286c0389d9fb6b3041dc64977522886"
+      },
+      "motivo": "Hausera pidió enseñar Cartagena 16 en RWAdar solo hasta el 16/12/2026 y la dirección confirmó ese día retirarla el 17/12. No es un cierre: su web, leída hoy, sigue marcando la preventa abierta. Hausera sigue en el radar sin cambios."
+    }
+  ],
+  "cierres": {},
+  "cambiosRadar": [],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": false,
+  "lecturasNoValidas": [],
+  "colecciones": {
+    "principales": 48,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-17T09:08:02Z – 2026-12-17T09:08:04Z"
+}
