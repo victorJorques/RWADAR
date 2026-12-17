@@ -18,6 +18,10 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **Textos legales:** privacidad y transparencia comercial dicen que estuvo publicada del 1 al 17 de diciembre.
 - **No se toca:** Hausera como plataforma (la primera hasta el 23/12; su texto aún nombra Cartagena 16 como su próximo proyecto),
   la medición guardada en la base ni el flujo que la lee. No se avisó a los usuarios de la retirada.
+- **PR:** #464 (catálogo), #465 (web y apps) y #466 (el control tras publicar lee `OFERTAS_TRASLADADAS` y ya no espera un 404 ahí).
+  Ojo: tocar `rwadar-acceso/compilar.cjs` después del sello obliga a volver a sellar.
+- **OTA enviada el 17/12:** Android, grupo `d32c9246-af0e-4f8e-a175-c75ded82ebaa` (1.4.3 (25)); iPhone, grupo
+  `5a6362fd-6964-4513-a832-ca944d1d79cc` (1.4.3 (2)).
 - **Métricas de la campaña:** 31 visitas y 9 clics hacia Hausera entre el 1 y el 17/12 (run 50016893310, solo lectura). Son un
   mínimo: hasta el 09/12 la página normal no medía.
 - **Pendiente para el próximo ciclo:** Liqi y mTBILL vencieron el 16/12 y salen sin cifras (sus webs responden 403); Nomura vence
