@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-17 aplicado (revisión cd863609): 3 ofertas y 3 plataformas nuevas, textos del radar al día, 24 noticias con 2 de hoy y el post de LinkedIn del 17/12 en Nuestras redes",
+  "nota": "Catálogo 2026-12-17 aplicado y migración 52 (textos del radar de Hausera y Norvault)",
   "revisionAprobada": {
-    "commit": "a5595e9ece2eb337085d0e96fce8bec3509c8d5a",
-    "contenidoSha256": "sha256:048840d88aa9a5d875af45d2edd612bf26b6ef06c7c52f0f49bb0e1865832d79",
+    "commit": "373ea4fcc9732cedea1835791e725ba928b7f1a3",
+    "contenidoSha256": "sha256:321a6946d92aa5da854a9a48bdf930667c01b3aff4b31f6df3d396964b82750d",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
