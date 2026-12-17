@@ -100,8 +100,9 @@
   "horaUtc": "2026-12-17T10:18:18Z",
   "http": 200,
   "archivo": "fuentes/norvault-ritzau-17.txt",
-  "sha256": "2bab1c449c1ed114e48fb544d3d3b0130496a9c1b31963c26efec85e974afec3",
-  "nota": "texto visible con Chromium, sin sesión"
+  "sha256": "0a1672d31875868b1539625b9af3520fd36e70163c15ac53733cfa178a43afc9",
+  "nota": "texto visible con Chromium, sin sesión; correo de una persona recortado",
+  "sha256Lectura": "2bab1c449c1ed114e48fb544d3d3b0130496a9c1b31963c26efec85e974afec3"
  },
  "soneium-kpop": {
   "url": "https://soneium.org/en/blog/k-pop-ip-onchain/",

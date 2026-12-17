@@ -31,6 +31,68 @@
   "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
   "nota": "reto anti-bots: no se elude; lectura no válida"
  },
+ "cnmv-kraken-clp": {
+  "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=4474",
+  "horaUtc": "2026-12-17T10:30:31Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-kraken-clp.txt",
+  "sha256": "d7951650d52dc030021eccace0f215de5bfdbd980f095ed93782461409b5ad03",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "cnmv-spiko-clp": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
+  "horaUtc": "2026-12-17T10:28:32Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-clp.txt",
+  "sha256": "92c2ad4c00d793156d85388b95e14aa85bb8151e98f22c6b531054483752c040",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "kid-eutbl-es": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+  "horaUtc": "2026-12-17T10:28:34Z",
+  "http": 200,
+  "archivo": "fuentes/kid-eutbl-es.txt",
+  "sha256": "fad250531c6ad4ec5d56e04ac1776391c64cf56bc711b4d00b5fe9a812e9eacc",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "kid-eutbl-texto": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-17T10:28:56Z",
+  "http": 200,
+  "archivo": "fuentes/kid-eutbl-texto.txt",
+  "sha256": "15dd10e28a4abb8214c26e19e1abe3ccf9d8c7223ea4090767582281894c5d82",
+  "nota": "PDF público, texto corrido con pdftotext; curl (agente por defecto), sin sesión",
+  "sha256Pdf": "cb1a621d8bd212909b106c7c302164443ff463ae9d61e7780d76d74806373325"
+ },
+ "kid-safo-texto": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-17T10:28:57Z",
+  "http": 200,
+  "archivo": "fuentes/kid-safo-texto.txt",
+  "sha256": "e268a21eff1d27e8d6800da5aef1810c36c57a7b689bcf6933dc97947d81b079",
+  "nota": "PDF público, texto corrido con pdftotext; curl (agente por defecto), sin sesión",
+  "sha256Pdf": "f28efb2be52b1b992e0a7b9d68f4238a43c2b21b55863b38517f6c4c6c69df18"
+ },
+ "kid-ustbl-es": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+  "horaUtc": "2026-12-17T10:28:34Z",
+  "http": 200,
+  "archivo": "fuentes/kid-ustbl-es.txt",
+  "sha256": "5ae3e9c846ce8ab43a91232f27814dca6e4126d6abf0ceed31359c997593cf02",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "kid-ustbl-texto": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-17T10:28:56Z",
+  "http": 200,
+  "archivo": "fuentes/kid-ustbl-texto.txt",
+  "sha256": "c30f7d50f5055966c013d5eebd54bb45bb7545e43265c18eb0e46b8c4c5108c2",
+  "nota": "PDF público, texto corrido con pdftotext; curl (agente por defecto), sin sesión",
+  "sha256Pdf": "c1ce5400bf18617ef34925eed121335ca4bcd9b3d4a11f265f80ffce5a7e92f6"
+ },
  "liqi-tokens": {
   "url": "https://tokens.liqi.com.br/tokens",
   "horaUtc": "2026-12-17T10:18:57Z",
@@ -47,6 +109,22 @@
   "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
   "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
  },
+ "r17c": {
+  "url": "https://geco.amf-france.org/back-office/document/download/438274",
+  "horaUtc": "2026-12-17T10:26:49Z",
+  "http": 200,
+  "archivo": "fuentes/r17c.txt",
+  "sha256": "ea438854c9a42b9bac2f62e1fb313a46b7a1284d64cd5e54a6c83cc5bffaeb7d",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "r23c": {
+  "url": "https://sppdownloaddocumentservice.l-p-a.com/api/DownloadDocument/UPI/CH1588667217/BF%20Final%20Terms%20AND%20Summary%20(PDF)",
+  "horaUtc": "2026-12-17T10:26:50Z",
+  "http": 200,
+  "archivo": "fuentes/r23c.txt",
+  "sha256": "edf6ec33ebbae61a8c57f4076b0f11de9d6a0e6473fc70f8b9399416851b94e2",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
  "scope-tron": {
   "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Launches-Private-Credit-Fund-on-TRON-Blockchain/default.aspx",
   "horaUtc": "2026-12-17T10:18:56Z",
@@ -61,6 +139,54 @@
   "http": 200,
   "archivo": "fuentes/securitize-hinc.txt",
   "sha256": "7b278d0ac25e0ef0b8e1016e10e639e0a5ad549d017efad50f5f917f3b7d0e4a",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-SAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/SAFO/latest",
+  "horaUtc": "2026-12-17T10:27:36Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-nav.txt",
+  "sha256": "79ebba3d244afca91a85f21b0e97c0039ad47d1957d9b53e9121a0a277d48c60",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-SAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/SAFO/yield",
+  "horaUtc": "2026-12-17T10:27:36Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-yield.txt",
+  "sha256": "08e91d5fee8bf7e4d84e8d9fede9a0c6c75e345a49b1a3e5b1120d177c4572d3",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eutbl-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/EUTBL/latest",
+  "horaUtc": "2026-12-17T10:27:34Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eutbl-nav.txt",
+  "sha256": "bb04650d8ded921587531591319376b78dafbce751dd669b41bb0b78bf2e4fac",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eutbl-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/EUTBL/yield",
+  "horaUtc": "2026-12-17T10:27:34Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eutbl-yield.txt",
+  "sha256": "7c396355b6664af01934df3d6bf7efc919ed20e2b3ed0c98e4ef8fbc50a66d83",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-ustbl-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/USTBL/latest",
+  "horaUtc": "2026-12-17T10:27:35Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-ustbl-nav.txt",
+  "sha256": "125c5ba70e9588526fd55ecf3f6dc5b6fcb573f821636a52daf8eca8d7568c4e",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-ustbl-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/USTBL/yield",
+  "horaUtc": "2026-12-17T10:27:35Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-ustbl-yield.txt",
+  "sha256": "d6299f2cd45ec95b473542737b06e0292da6c73fec8b5fb7f05178cedff9667a",
   "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
  },
  "stac-ficha": {

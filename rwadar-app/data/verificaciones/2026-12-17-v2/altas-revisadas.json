@@ -1,0 +1,1041 @@
+{
+ "fecha": "2026-12-17",
+ "regiones": [],
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "tohkn-us-public-markets",
+    "tipo": "rendimiento",
+    "titulo": "TOHKN US Public Markets: tokens ligados a acciones y ETF de EE. UU.",
+    "plataformaSlug": "tohkn",
+    "plataformaNombre": "TOHKN",
+    "categoria": "Acciones y capital privado",
+    "pais": "SV",
+    "resumen": "Tokens de ingresos de un programa registrado en El Salvador que siguen el precio de acciones y ETF de EE. UU., respaldados 1:1 por esos valores en custodia. Desde 10 USD por orden, solo en la app de TOHKN y para inversores no estadounidenses. No compras la acción: no hay propiedad ni voto.",
+    "url": "https://www.tohkn.com/es/issuances/us-public-markets",
+    "cta": "Ver fuente",
+    "imagenAlt": "TOHKN US Public Markets: tokens ligados a acciones y ETF de EE. UU.",
+    "verificadaEl": "2026-12-17",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "10 USD por orden de compra o venta"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "MIO3 Markets 1, S.A.S. de C.V. (El Salvador); vende MIO3, S.A. de C.V. (PSAD-0016)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Token de ingresos ligado a una acción o ETF de EE. UU., respaldado 1:1; sin propiedad ni voto"
+     },
+     {
+      "etiqueta": "Pago",
+      "valor": "En dólares, liquidados en USDT o USDC"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Polygon"
+     },
+     {
+      "etiqueta": "Importe",
+      "valor": "Hasta 100.000.000 USD autorizados para el programa (no es lo captado)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Programa registrado en El Salvador, no en la UE: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "No compras la acción: es un derecho económico contractual de recurso limitado, sin propiedad ni voto. Dependes del emisor y de su custodia.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Solo para inversores no estadounidenses que cumplan los requisitos, y solo desde la app de TOHKN; no publica qué otros países admite.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Pagas y cobras en USDT o USDC (stablecoins en dólares): hay riesgo de cambio y riesgo de la stablecoin.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "El emisor no se obliga a recomprar ni a dar liquidez; el mercado secundario solo existe si MIO3 lo habilita.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.tohkn.com/es/issuances/us-public-markets",
+     "https://www.tohkn.com/en/issuances",
+     "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+     "https://www.tohkn.com/es/issuances/us-public-markets/transparency"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-17",
+    "descripcion": "TOHKN US Public Markets es un programa de emisión de activos digitales de El Salvador: MIO3 Markets 1 emite tokens de ingresos, cada uno ligado a una acción, ETF o fracción de EE. UU. que un corredor regulado en EE. UU. guarda en custodia, y MIO3 (PSAD-0016) los vende en la app de TOHKN a inversores no estadounidenses que cumplan los requisitos. Cada orden de compra o venta es de 10 USD como mínimo; se paga en dólares, liquidados en USDT o USDC, y los tokens están en Polygon. El programa puede llegar hasta 100 millones de USD: es el máximo autorizado, no lo captado. Términos en vigor desde el 09/07/2026. Qué se adquiere: derechos económicos contractuales de recurso limitado sobre la acción o el ETF de referencia (sus dividendos y lo que se obtenga al venderlo), sin propiedad, voto ni derechos directos sobre él.",
+    "fuentes": [
+     "https://www.tohkn.com/es/issuances/us-public-markets",
+     "https://www.tohkn.com/en/issuances",
+     "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+     "https://www.tohkn.com/es/issuances/us-public-markets/transparency"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "TOHKN (MIO3, S.A. de C.V., PSAD-0016, El Salvador)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "MIO3 Markets 1, S.A.S. de C.V."
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Derechos económicos de recurso limitado sobre una acción o ETF de EE. UU.; no la acción"
+     },
+     {
+      "etiqueta": "Custodia",
+      "valor": "Corredor de bolsa registrado en EE. UU."
+     },
+     {
+      "etiqueta": "Términos",
+      "valor": "En vigor desde el 09/07/2026"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 17/12/2026",
+      "valor": "Abierta",
+      "fechaDato": "2026-12-17",
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://www.tohkn.com/es/issuances/us-public-markets",
+      "alcance": "Ficha del programa en TOHKN: «Estado Abierta»; el listado de emisiones también la da como «Open»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 10 USD por orden de compra o venta",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+      "alcance": "Términos del programa: «El monto mínimo aplicable a cada orden de compra o venta de Tokens de Ingreso será de DIEZ DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (US$10.00).»"
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible en EE. UU.; desde España, sin confirmar",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://www.tohkn.com/es/issuances/us-public-markets",
+      "alcance": "Ficha del programa: «El programa TOHKN US Public Markets ofrece a los inversores no estadounidenses que cumplen los requisitos exposición económica a acciones y fondos cotizados en bolsa estadounidenses». «La inversión está disponible exclusivamente a través de la app de TOHKN.»"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Órdenes de venta desde 10 USD; sin obligación de recompra ni liquidez asegurada",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+      "alcance": "Términos del programa: «ni el Emisor ni el PSAD asumen obligación alguna de recompra, estabilización de precio, provisión de liquidez o mantenimiento de un mercado secundario activo». «Los Tokens de Ingreso podrán ser negociados en mercado secundario a través de la plataforma digital de MIO3», cuando esa función esté disponible."
+     },
+     {
+      "etiqueta": "Respaldo y red",
+      "valor": "1:1 por la acción o el ETF de referencia; tokens en Polygon",
+      "fechaDato": "2026-12-17",
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://www.tohkn.com/es/issuances/us-public-markets/transparency",
+      "alcance": "Página de transparencia de TOHKN: «se emite en la red blockchain Polygon y está respaldado 1:1 por su Activo de Referencia»."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "US"
+     ],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://www.tohkn.com/es/issuances/us-public-markets",
+       "titulo": "TOHKN · US Public Markets",
+       "literal": "El programa TOHKN US Public Markets ofrece a los inversores no estadounidenses que cumplen los requisitos exposición económica a acciones y fondos cotizados en bolsa estadounidenses",
+       "consultadaEl": "2026-12-17"
+      },
+      {
+       "url": "https://www.tohkn.com/es/issuances/us-public-markets",
+       "titulo": "TOHKN · US Public Markets · app",
+       "literal": "La inversión está disponible exclusivamente a través de la app de TOHKN.",
+       "consultadaEl": "2026-12-17"
+      }
+     ],
+     "nota": "TOHKN lo ofrece a inversores no estadounidenses que cumplan los requisitos, solo desde su app. No publica qué países admite: España y el resto, sin confirmar.",
+     "notaEn": "TOHKN offers it to eligible non-US investors, only through its app. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-17"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-17",
+    "anadidaEl": "2026-12-17",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "La vende MIO3 (TOHKN), autorizada en El Salvador (PSAD-0016, CNAD), no por un supervisor de la UE ni inscrita en la CNMV.",
+     "fuente": {
+      "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
+      "url": "https://www.tohkn.com/en/issuances"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "La documentación del programa es salvadoreña (DIR y términos); no hay folleto ni KID europeos.",
+     "fuente": {
+      "titulo": "TOHKN US Public Markets · términos del programa",
+      "url": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "minimoCorto": "10 USD por orden",
+    "salidaCorta": "Orden de venta en la app",
+    "puntos": [
+     {
+      "texto": "Respaldo 1:1 publicado a diario",
+      "fuente": {
+       "titulo": "TOHKN · transparencia de US Public Markets",
+       "url": "https://www.tohkn.com/es/issuances/us-public-markets/transparency"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "securitize-stac",
+    "tipo": "rendimiento",
+    "titulo": "STAC: fondo tokenizado de CLO con calificación AAA, con BNY (Securitize)",
+    "plataformaSlug": "securitize",
+    "plataformaNombre": "Securitize",
+    "categoria": "Crédito privado",
+    "pais": "VG",
+    "resumen": "Fondo tokenizado de las Islas Vírgenes Británicas cuya cartera son tramos de CLO en dólares con calificación AAA; BNY custodia los activos y BNY Investments es subasesor. Desde 100.000 USD, solo para inversores acreditados, en Securitize.",
+    "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+    "cta": "Ver fuente",
+    "imagenAlt": "STAC: fondo tokenizado de CLO con calificación AAA, con BNY (Securitize)",
+    "verificadaEl": "2026-12-17",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "100.000 USD"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Solo inversores acreditados (categoría de la ley de EE. UU.)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones de un fondo de CLO en dólares con calificación AAA"
+     },
+     {
+      "etiqueta": "Custodia y subasesor",
+      "valor": "BNY custodia; BNY Investments es subasesor"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Diario; si hay que vender CLO, unos 2 o 3 días, sin garantía"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD o USDC"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Fondo de las Islas Vírgenes Británicas que coloca Securitize Markets (EE. UU.): sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Solo para inversores acreditados que superen el alta de Securitize: no es para particulares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "La calificación AAA es de los CLO en los que invierte, no del fondo: puedes perder dinero.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "El reembolso es diario, pero vender los CLO puede tardar más de lo previsto, y el reembolso inmediato por su fondo de liquidez depende del gestor.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     }
+    ],
+    "fuentesActuales": [
+     "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+     "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-17",
+    "descripcion": "Securitize Tokenized AAA CLO Fund (STAC) tiene una cartera diversificada de CLO en dólares (bonos respaldados por préstamos a empresas), centrada en los tramos con calificación AAA. BNY custodia los activos y BNY Investments es subasesor. Lo coloca Securitize Markets, intermediario registrado en EE. UU., a inversores acreditados, desde 100.000 USD, en USD o USDC. Admite reembolsos cada día, pero si hay que vender CLO para pagarlos Securitize calcula dos o tres días, sin garantía; el reembolso inmediato por su fondo de liquidez es a discreción del gestor. Está en Solana y, desde el 16/12/2026, en Injective. La calificación AAA es de los CLO, no del fondo: no elimina el riesgo. Qué se adquiere: participaciones tokenizadas de un fondo de crédito estructurado.",
+    "fuentes": [
+     "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+     "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "Securitize Tokenized AAA CLO Fund (STAC), domiciliado en las Islas Vírgenes Británicas"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones tokenizadas de un fondo de CLO con calificación AAA"
+     },
+     {
+      "etiqueta": "Custodia",
+      "valor": "BNY (custodio de los activos); BNY Investments, subasesor"
+     },
+     {
+      "etiqueta": "Redes",
+      "valor": "Solana e Injective (anunciada el 16/12/2026), entre las que cita Securitize"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 17/12/2026",
+      "valor": "En el mercado primario de Securitize",
+      "fechaDato": "2026-12-17",
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+      "alcance": "Ficha de contratación de Securitize: «Minimum Investment $100,000», «Redemptions Frequency: Daily»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 100.000 USD",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+      "alcance": "Ficha de Securitize: «Minimum Investment $100,000»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares: solo inversores acreditados",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+      "alcance": "Blog de Injective (16/12/2026): «It is available to eligible accredited investors, subject to the fund’s offering terms and jurisdictional restrictions.»"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Diario; si hay que vender CLO, unos 2 o 3 días, sin garantía",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+      "alcance": "Ficha de Securitize: «It is expected that CLO liquidations will generally be facilitated on a T+2 or T+3 timing, however, there can be no guarantee of such timing.» «On-demand redemptions via a liquidity pool are available at GP discretion.»"
+     },
+     {
+      "etiqueta": "Calificación AAA",
+      "valor": "Es de los CLO, no del fondo",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+      "alcance": "Blog de Injective: «The AAA designation applies to the underlying CLO investments and does not eliminate investment risk.»"
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+       "titulo": "Injective · Securitize lleva STAC a Injective",
+       "literal": "It is available to eligible accredited investors, subject to the fund’s offering terms and jurisdictional restrictions.",
+       "consultadaEl": "2026-12-17"
+      },
+      {
+       "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+       "titulo": "Securitize · ficha de STAC · aviso",
+       "literal": "Securities are offered through Securitize Markets, LLC, (“Securitize Markets”) a registered broker-dealer and member FINRA/SIPC.",
+       "consultadaEl": "2026-12-17"
+      }
+     ],
+     "nota": "Lo coloca Securitize Markets (EE. UU.) solo a inversores acreditados, con las restricciones de cada país. No publica qué países admite: España y el resto, sin confirmar.",
+     "notaEn": "Placed by Securitize Markets (US) with accredited investors only, subject to each country’s restrictions. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-17"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-17",
+    "anadidaEl": "2026-12-17",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lo coloca Securitize Markets desde EE. UU. (FINRA y SEC); no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este fondo.",
+     "fuente": {
+      "titulo": "Securitize · STAC",
+      "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
+     "fuente": {
+      "titulo": "Securitize · STAC",
+      "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "minimoCorto": "100.000 USD",
+    "salidaCorta": "Reembolso diario",
+    "puntos": [
+     {
+      "texto": "BNY custodia los activos",
+      "fuente": {
+       "titulo": "Injective · Securitize lleva HINC, STAC y HLSCOPE a Injective",
+       "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "securitize-hlscope",
+    "tipo": "rendimiento",
+    "titulo": "HLSCOPE: crédito privado sénior de Hamilton Lane, tokenizado (Securitize)",
+    "plataformaSlug": "securitize",
+    "plataformaNombre": "Securitize",
+    "categoria": "Crédito privado",
+    "pais": "US",
+    "resumen": "Vehículo de Securitize en Delaware que compra participaciones del fondo de crédito privado sénior de Hamilton Lane: préstamos garantizados a empresas de Norteamérica y Europa. Desde 10.000 USD, solo para compradores cualificados, con reembolso mensual que no está asegurado.",
+    "url": "https://securitize.io/primary-market/hl-scope",
+    "cta": "Ver fuente",
+    "imagenAlt": "HLSCOPE: crédito privado sénior de Hamilton Lane, tokenizado (Securitize)",
+    "verificadaEl": "2026-12-17",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "10.000 USD"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Solo compradores cualificados (categoría de la ley de EE. UU.)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones de un vehículo de Delaware que compra participaciones del fondo de Hamilton Lane"
+     },
+     {
+      "etiqueta": "Fondo principal",
+      "valor": "Hamilton Lane Senior Credit Opportunities Fund (SICAV RAIF, Luxemburgo)"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Mensual, con preaviso; el íntegro no está asegurado"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD o USDC"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Vehículo de Delaware que coloca Securitize Markets (EE. UU.): sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Solo para compradores cualificados que superen el alta de Securitize: no es para particulares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Es crédito privado: los préstamos no cotizan y puedes perder dinero si las empresas no pagan.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     },
+     {
+      "texto": "Reembolso mensual sin garantía de cobrarlo entero; el reembolso inmediato por su fondo de liquidez depende del gestor y solo existe en Ethereum.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-17"
+     }
+    ],
+    "fuentesActuales": [
+     "https://securitize.io/primary-market/hl-scope",
+     "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-17",
+    "descripcion": "Hamilton Lane SCOPE Securitize Tokenized Feeder (HLSCOPE) es un vehículo de acceso, domiciliado en Delaware y gestionado por Securitize, que compra participaciones del Hamilton Lane Senior Credit Opportunities Fund (SICAV RAIF de Luxemburgo): préstamos sénior garantizados a empresas de Norteamérica y Europa. Lo coloca Securitize Markets, intermediario registrado en EE. UU., solo a compradores cualificados («qualified purchasers»), desde 10.000 USD, en USD o USDC. Se puede pedir el reembolso cada mes, con preaviso, pero el reembolso íntegro no está asegurado; el reembolso inmediato por su fondo de liquidez es a discreción del gestor y solo en Ethereum. El 16/12/2026 se anunció también en Injective. Qué se adquiere: participaciones tokenizadas del vehículo intermediario, no los préstamos ni participaciones directas en el fondo principal.",
+    "fuentes": [
+     "https://securitize.io/primary-market/hl-scope",
+     "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+     },
+     {
+      "etiqueta": "Vehículo",
+      "valor": "Hamilton Lane SCOPE Securitize Tokenized Feeder, domiciliado en Delaware"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones tokenizadas del vehículo, no los préstamos ni el fondo principal"
+     },
+     {
+      "etiqueta": "Fondo principal",
+      "valor": "Hamilton Lane Senior Credit Opportunities Fund S.A. SICAV RAIF"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 17/12/2026",
+      "valor": "En el mercado primario de Securitize",
+      "fechaDato": "2026-12-17",
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/hl-scope",
+      "alcance": "Ficha de contratación de Securitize: «Minimum Investment $10,000», «Investor Type: Qualified Purchaser»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 10.000 USD",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/hl-scope",
+      "alcance": "Ficha de Securitize: «Minimum Investment $10,000»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares: solo compradores cualificados",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/hl-scope",
+      "alcance": "Ficha de Securitize: «Investor Type: Qualified Purchaser». Blog de Injective (16/12/2026): «Hamilton Lane’s tokenized feeder fund is available to eligible qualified purchasers, subject to its offering requirements and applicable restrictions.»"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Mensual, con preaviso; el íntegro no está asegurado",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-17",
+      "fuente": "https://securitize.io/primary-market/hl-scope",
+      "alcance": "Ficha de Securitize: «Monthly redemptions are available during a monthly notice period with the fund. Full redemptions are not guaranteed». «Instant redemptions via a liquidity pool are available at GP discretion.» «Only available on the Ethereum blockchain.»"
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://securitize.io/primary-market/hl-scope",
+       "titulo": "Securitize · ficha de HLSCOPE",
+       "literal": "Investor Type: Qualified Purchaser",
+       "consultadaEl": "2026-12-17"
+      },
+      {
+       "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+       "titulo": "Injective · Securitize lleva HLSCOPE a Injective",
+       "literal": "Hamilton Lane’s tokenized feeder fund is available to eligible qualified purchasers, subject to its offering requirements and applicable restrictions.",
+       "consultadaEl": "2026-12-17"
+      }
+     ],
+     "nota": "Lo coloca Securitize Markets (EE. UU.) solo a compradores cualificados, con las restricciones de cada país. No publica qué países admite: España y el resto, sin confirmar.",
+     "notaEn": "Placed by Securitize Markets (US) with qualified purchasers only, subject to each country’s restrictions. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-17"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-17",
+    "anadidaEl": "2026-12-17",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lo coloca Securitize Markets desde EE. UU. (FINRA y SEC); no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este vehículo.",
+     "fuente": {
+      "titulo": "Securitize · HLSCOPE",
+      "url": "https://securitize.io/primary-market/hl-scope"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos publicados para este vehículo.",
+     "fuente": {
+      "titulo": "Securitize · HLSCOPE",
+      "url": "https://securitize.io/primary-market/hl-scope"
+     },
+     "consultadaEl": "2026-12-17"
+    },
+    "minimoCorto": "10.000 USD",
+    "salidaCorta": "Reembolso mensual",
+    "puntos": [
+     {
+      "texto": "Gestora conocida: Hamilton Lane",
+      "fuente": {
+       "titulo": "Securitize · ficha de HLSCOPE",
+       "url": "https://securitize.io/primary-market/hl-scope"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  }
+ ],
+ "plataformas": [
+  {
+   "slug": "ccb-asia-ensemble-tx",
+   "nombre": "China Construction Bank (Asia) · depósitos tokenizados",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "asia-pacifico",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.asia.ccb.com/hongkong/doc/about_us/newsroom/20261102-press.pdf",
+    "aval": "China Construction Bank (Asia) Corporation Limited figura como banco con licencia en el registro de la HKMA (Hong Kong). Es la filial de Hong Kong, no el banco matriz de China continental.",
+    "nota": "Plataforma de depósitos bancarios tokenizados de CCB (Asia) para la tesorería de empresas de Hong Kong, conectada desde el 02/11/2026 a la compensación entre bancos 24/7 de EnsembleTX, el piloto de la HKMA. No es una plataforma de inversión ni está abierta a particulares."
+   },
+   "fuentes": [
+    {
+     "id": "ccb-nota",
+     "tipo": "empresa",
+     "titulo": "CCB (Asia) · Nota de prensa: plataforma de depósitos tokenizados y EnsembleTX (02/11/2026)",
+     "url": "https://www.asia.ccb.com/hongkong/doc/about_us/newsroom/20261102-press.pdf",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "hkma-ensembletx",
+     "tipo": "regulador",
+     "titulo": "HKMA · EnsembleTX pasa a la liquidación 24/7 en dinero de banco central tokenizado (02/11/2026)",
+     "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "hkma-registro-ccb",
+     "tipo": "regulador",
+     "titulo": "HKMA · Registro de entidades autorizadas: China Construction Bank (Asia) Corporation Limited",
+     "url": "https://vpr.hkma.gov.hk/eng/regulatory-resources/registers/register-of-ais-and-lros/info/100015",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "ccb-nota": [
+     "China\\ Construction\\ Bank\\ \\(Asia\\)\\ \\(“CCB\\ \\(Asia\\)”\\)\\ announces\\ the\\ successful\\ launch\\ of\\ its\\ new\\ tokenized\\ deposit\\ platform\\.",
+     "By\\ accessing\\ the\\ 7×24\\ Central\\ Bank\\ Digital\\ Currency\\ \\(CBDC\\)\\ platform,\\ CCB\\ \\(Asia\\)\\ achieves\\ automated\\ clearing\\ and\\ reconciliation\\ for\\ cross\\-bank\\ tokenized\\ deposit\\ transactions"
+    ],
+    "hkma-ensembletx": [
+     "has\\ entered\\ a\\ new\\ chapter\\ to\\ support\\ the\\ interbank\\ settlement\\ of\\ tokenised\\ deposit\\ transactions\\ in\\ tokenised\\ Central\\ Bank\\ Money\\ \\(CeBM\\)\\ on\\ a\\ 24/7\\ basis",
+     "enabling\\ real\\-value\\ transactions\\ involving\\ tokenised\\ deposits\\ and\\ digital\\ assets\\ under\\ a\\ controlled\\ pilot\\ environment",
+     "China\\ Construction\\ Bank\\ \\(Asia\\)\\ Corporation\\ Limited"
+    ],
+    "hkma-registro-ccb": [
+     "CHINA\\ CONSTRUCTION\\ BANK\\ \\(ASIA\\)\\ CORPORATION\\ LIMITED",
+     "Status\\ Licensed\\ Bank"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "CCB (Asia) anunció el 02/11/2026 su plataforma de depósitos tokenizados y su entrada en EnsembleTX, el piloto de la HKMA que liquida entre bancos 24/7 en dinero de banco central tokenizado. La HKMA la cita entre los bancos participantes y habla de operaciones con valor real en un piloto controlado.",
+     "fuentes": [
+      "ccb-nota",
+      "hkma-ensembletx"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "El registro de la HKMA da a China Construction Bank (Asia) Corporation Limited como banco con licencia en Hong Kong. Que sea banco no avala cada producto.",
+     "fuentes": [
+      "hkma-registro-ccb"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Es un servicio para la tesorería de empresas de Hong Kong. No consta alta para particulares ni acceso desde España.",
+     "fuentes": [
+      "ccb-nota"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es infraestructura bancaria para empresas, no un producto de inversión: cada depósito tokenizado es un depósito en CCB (Asia).",
+      "fuentes": [
+       "ccb-nota"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Banco de Hong Kong supervisado por la HKMA, no por un supervisor de la UE ni por la CNMV.",
+      "fuentes": [
+       "hkma-registro-ccb"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "wavist",
+   "nombre": "WAVIST",
+   "publica": {
+    "categoria_slug": "credito-privado",
+    "region_slug": "asia-pacifico",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "Soneium",
+    "web": "https://wavist.io/",
+    "aval": "La opera Pledge Inc., del grupo DayOneDream (Corea del Sur). En las páginas leídas no cita licencia: dice que no vende ni intermedia valores y que cada emisor ofrece con sus propios documentos.",
+    "nota": "Plataforma coreana que convierte en productos tokenizados ingresos de la música K-pop, como los de conciertos. Estructuró el primer bono de K-pop en Soneium, colocado entero en noviembre en tres días. No consta ahora una oferta abierta. Fuera de EE. UU. y de Corea; desde España, sin confirmar."
+   },
+   "fuentes": [
+    {
+     "id": "wavist-recap",
+     "tipo": "empresa",
+     "titulo": "WAVIST · Resumen del estreno de Soneium: quién opera WAVIST (02/11/2026)",
+     "url": "https://wavist.io/blog/soneium-grand-premiere-recap-bringing-k-pops-live-business-onchain-c5a3157d",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "wavist-cierre",
+     "tipo": "empresa",
+     "titulo": "WAVIST · El primer bono de K-pop en Soneium, colocado en 3 días (25/11/2026)",
+     "url": "https://wavist.io/blog/fully-subscribed-in-3-days-the-first-k-pop-ip-bond-on-soneium-closes-bd5585b4",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "soneium-kpop",
+     "tipo": "empresa",
+     "titulo": "Soneium · DayOneDream y WAVIST llevan la propiedad intelectual del K-pop a la cadena",
+     "url": "https://soneium.org/en/blog/k-pop-ip-onchain/",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "wavist-recap": [
+     "WAVIST,\\ operated\\ by\\ Pledge\\ Inc\\.,\\ a\\ DayOneDream\\ company,\\ is\\ the\\ platform\\ through\\ which\\ DayOneDream\\ brings\\ its\\ K\\-pop\\ IP\\ onchain\\."
+    ],
+    "wavist-cierre": [
+     "On\\ November\\ 17,\\ the\\ first\\ K\\-pop\\ IP\\ Bond\\ went\\ live\\ on\\ Soneium\\.\\ Three\\ days\\ later,\\ it\\ was\\ closed:\\ fully\\ subscribed,\\ funded,\\ and\\ issued\\ onchain\\.",
+     "Deals\\ on\\ this\\ site\\ are\\ not\\ registered\\ under\\ the\\ U\\.S\\.\\ Securities\\ Act\\ of\\ 1933\\ and\\ are\\ offered\\ only\\ outside\\ the\\ United\\ States\\ under\\ Regulation\\ S\\.",
+     "Residents\\ of\\ Korea\\ may\\ not\\ subscribe\\ to\\ deals\\ on\\ this\\ site\\.",
+     "WAVIST\\ does\\ not\\ sell\\ or\\ broker\\ securities;\\ offerings\\ are\\ made\\ only\\ by\\ the\\ issuer\\ through\\ its\\ own\\ offering\\ documents\\.",
+     "RWA\\ investments\\ carry\\ the\\ risk\\ of\\ loss\\ of\\ principal\\."
+    ],
+    "soneium-kpop": [
+     "DayOneDream’s\\ K\\-pop\\ IP\\ tokenization\\ platform"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "El primer bono de K-pop en Soneium, estructurado por WAVIST, abrió el 17/11/2026 y a los tres días se colocó entero. Es una emisión ya hecha: no consta ahora ninguna oferta abierta.",
+     "fuentes": [
+      "wavist-cierre",
+      "soneium-kpop"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "La opera Pledge Inc., del grupo DayOneDream. En las páginas leídas WAVIST no cita licencia ni registro: dice que no vende ni intermedia valores y que cada emisor ofrece con sus propios documentos.",
+     "fuentes": [
+      "wavist-cierre",
+      "wavist-recap"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Sus ofertas se hacen solo fuera de EE. UU. (Regulación S) y no admiten a residentes en Corea; quién puede invertir se decide en la verificación. No consta que se pueda desde España.",
+     "fuentes": [
+      "wavist-cierre"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Ofertas fuera de EE. UU. bajo la Regulación S: no consta folleto ni KID europeos y la CNMV no las supervisa.",
+      "fuentes": [
+       "wavist-cierre"
+      ]
+     },
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "El producto depende de los ingresos de artistas y conciertos de K-pop; la propia web avisa de que puedes perder el capital.",
+      "fuentes": [
+       "wavist-cierre"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "binaryx",
+   "nombre": "Binaryx",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "global",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "Bajo",
+    "cadenas": "No la publica",
+    "web": "https://binaryx.com/",
+    "aval": "Sus condiciones identifican a Binaryx Protocol DAO LLC, sociedad de Wyoming (EE. UU.). No citan una licencia financiera ni un supervisor.",
+    "nota": "Catálogo de participaciones inmobiliarias digitales que separa la financiación de obra (sobre todo villas en Bali), los inmuebles en alquiler y un mercado secundario. Las fichas de obra no tienen la misma salida que las de alquiler. Desde España, sin confirmar."
+   },
+   "fuentes": [
+    {
+     "id": "bx-obra",
+     "tipo": "empresa",
+     "titulo": "Binaryx · Financiación de obra",
+     "url": "https://app.binaryx.com/construction",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "bx-alquiler",
+     "tipo": "empresa",
+     "titulo": "Binaryx · Inmuebles en alquiler",
+     "url": "https://app.binaryx.com/rental",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "bx-spot",
+     "tipo": "empresa",
+     "titulo": "Binaryx · Mercado secundario",
+     "url": "https://app.binaryx.com/spot",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "bx-terminos",
+     "tipo": "documento_legal",
+     "titulo": "Binaryx · Condiciones de servicio",
+     "url": "https://binaryx.com/terms-of-use",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    },
+    {
+     "id": "bx-riesgos-md",
+     "tipo": "empresa",
+     "titulo": "Binaryx · Guía: riesgos de las fichas de obra",
+     "url": "https://guide.binaryx.com/construction-investments/risks.md",
+     "primaria": true,
+     "consultadaEl": "2026-12-17"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "bx-obra": [
+     "Construction\\ Properties",
+     "Indonesia,\\ Bingin,\\ Uluwatu\\ La\\ Casa\\ Española\\ villa\\ 4\\ Funds\\ collected:\\ 41\\.74%"
+    ],
+    "bx-alquiler": [
+     "Rental\\ Properties"
+    ],
+    "bx-spot": [
+     "Markets\\ Buy\\ and\\ sell\\ shares\\ of\\ real\\-estate\\ properties\\."
+    ],
+    "bx-terminos": [
+     "is\\ registered\\ and\\ operates\\ under\\ the\\ laws\\ of\\ the\\ United\\ States,\\ Wyoming\\.",
+     "Company\\ legal\\ name:\\ Binaryx\\ Protocol\\ DAO\\ LLC"
+    ],
+    "bx-riesgos-md": [
+     "The\\ developer\\ may\\ delay\\ or\\ cancel\\ construction\\.",
+     "Market\\ factors\\ may\\ reduce\\ the\\ value\\ of\\ the\\ property\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web enseña proyectos en financiación de obra (como La Casa Española villa 4, en Uluwatu, al 41,74 % el 17/12/2026), inmuebles en alquiler y un mercado secundario para comprar y vender participaciones.",
+     "fuentes": [
+      "bx-obra",
+      "bx-alquiler",
+      "bx-spot"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Sus condiciones identifican a Binaryx Protocol DAO LLC, de Wyoming (EE. UU.), y no citan licencia financiera ni supervisor.",
+     "fuentes": [
+      "bx-terminos"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Sus condiciones excluyen territorios restringidos y sancionados, pero no publican qué países admite. No consta que se pueda desde España.",
+     "fuentes": [
+      "bx-terminos"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Sociedad de EE. UU. con inmuebles fuera de la UE: no consta folleto ni KID europeos y la CNMV no la supervisa.",
+      "fuentes": [
+       "bx-terminos"
+      ]
+     },
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "En las fichas de obra, la propia guía avisa de que el promotor puede retrasar o cancelar la obra y de que el mercado puede bajar el valor del inmueble.",
+      "fuentes": [
+       "bx-riesgos-md"
+      ]
+     },
+     {
+      "codigo": "liquidez",
+      "detalle": "Hay mercado secundario, pero vender depende de que haya comprador: no está asegurado.",
+      "fuentes": [
+       "bx-spot"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "retiradas": [],
+ "cierres": {},
+ "cambiosRadar": {},
+ "descartes": {
+  "binaryx-la-casa-espanola-villa-4": "Su ficha en Binaryx enseña la captación de la obra, pero ninguna fuente pública da el mínimo efectivo (la guía habla de un saldo de 500 USDT y otro precio por fracción) ni la salida: sin esas dos, la ficha no se puede montar. Entra Binaryx como plataforma.",
+  "binaryx-roots-villa-4": "Lo mismo que La Casa Española Villa 4: sin mínimo efectivo ni salida en fuente pública. Entra Binaryx como plataforma.",
+  "liqi-creditos-empresas": "tokens.liqi.com.br volvió a responder 403 el 17/12/2026. No se elude: la ficha venció el 16/12 y sigue sin cifras.",
+  "mtbill": "midas.app y docs.midas.app respondieron 403 el 17/12/2026. No se elude: la ficha venció el 16/12 y sigue sin cifras.",
+  "coinbase-tokenized-stocks": "coinbase.com/tokenize y el blog de Coinbase respondieron 403 el 17/12/2026: la plataforma no entra sin leer su fuente. Los diez folletos del 17/12 en ADGM van como noticia."
+ },
+ "textosEn": {
+  "Banco de Hong Kong supervisado por la HKMA, no por un supervisor de la UE ni por la CNMV.": "A Hong Kong bank supervised by the HKMA, not by an EU supervisor or the CNMV.",
+  "CCB (Asia) anunció el 02/11/2026 su plataforma de depósitos tokenizados y su entrada en EnsembleTX, el piloto de la HKMA que liquida entre bancos 24/7 en dinero de banco central tokenizado. La HKMA la cita entre los bancos participantes y habla de operaciones con valor real en un piloto controlado.": "CCB (Asia) announced on 02/11/2026 its tokenised deposit platform and its entry into EnsembleTX, the HKMA pilot that settles between banks 24/7 in tokenised central bank money. The HKMA lists it among the participating banks and describes real-value transactions in a controlled pilot.",
+  "Catálogo de participaciones inmobiliarias digitales que separa la financiación de obra (sobre todo villas en Bali), los inmuebles en alquiler y un mercado secundario. Las fichas de obra no tienen la misma salida que las de alquiler. Desde España, sin confirmar.": "A catalogue of digital real estate fractions that separates construction funding (mostly villas in Bali), rental properties and a secondary market. Construction positions do not have the same exit as rental ones. From Spain, unconfirmed.",
+  "China Construction Bank (Asia) Corporation Limited figura como banco con licencia en el registro de la HKMA (Hong Kong). Es la filial de Hong Kong, no el banco matriz de China continental.": "China Construction Bank (Asia) Corporation Limited is listed as a licensed bank in the HKMA register (Hong Kong). It is the Hong Kong subsidiary, not the parent bank in mainland China.",
+  "El primer bono de K-pop en Soneium, estructurado por WAVIST, abrió el 17/11/2026 y a los tres días se colocó entero. Es una emisión ya hecha: no consta ahora ninguna oferta abierta.": "The first K-pop bond on Soneium, structured by WAVIST, opened on 17/11/2026 and was fully placed three days later. It is a completed issuance: no offer is currently confirmed as open.",
+  "El producto depende de los ingresos de artistas y conciertos de K-pop; la propia web avisa de que puedes perder el capital.": "The product depends on revenues from K-pop artists and concerts; the website itself warns that you can lose your capital.",
+  "El registro de la HKMA da a China Construction Bank (Asia) Corporation Limited como banco con licencia en Hong Kong. Que sea banco no avala cada producto.": "The HKMA register lists China Construction Bank (Asia) Corporation Limited as a licensed bank in Hong Kong. Being a bank does not endorse each product.",
+  "En la red principal, crear activos confidenciales y actuar de auditor o mediador exige una acreditación de un emisor de confianza: no está abierto a cualquiera.": "On the mainnet, creating confidential assets and acting as auditor or mediator requires a claim from a trusted issuer: it is not open to anyone.",
+  "En las fichas de obra, la propia guía avisa de que el promotor puede retrasar o cancelar la obra y de que el mercado puede bajar el valor del inmueble.": "For construction listings, its own guide warns that the developer may delay or cancel construction and that the market may reduce the property’s value.",
+  "Es infraestructura bancaria para empresas, no un producto de inversión: cada depósito tokenizado es un depósito en CCB (Asia).": "It is banking infrastructure for companies, not an investment product: each tokenised deposit is a deposit at CCB (Asia).",
+  "Es un servicio para la tesorería de empresas de Hong Kong. No consta alta para particulares ni acceso desde España.": "It is a service for corporate treasury in Hong Kong. There is no evidence of retail sign-up or access from Spain.",
+  "Hay mercado secundario, pero vender depende de que haya comprador: no está asegurado.": "There is a secondary market, but selling depends on finding a buyer: it is not guaranteed.",
+  "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 42,7 millones de dólares el 17/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.": "The PPLUS vault accepts USDC deposits on Ethereum and Sui: 42.7 million dollars on 17/12/2026, with a capacity of about 100 million; launched on 22/09/2026.",
+  "La inversión se hace en hausera.io con la sociedad de cada proyecto. Según el documento de emisión de su proyecto en preventa, la sociedad emisora solo admite a quien no es inversor profesional si considera que tiene experiencia y conocimientos suficientes.": "You invest on hausera.io with the company of each project. According to the issue document of its project in presale, the issuer only admits non-professional investors if it considers they have enough experience and knowledge.",
+  "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 17/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.": "FINMA’s list of authorised banks and securities firms (PDF dated 17/12/2026) includes AMINA Bank AG, of Zug, as a bank. The licence belongs to the bank; it is not an endorsement of each fund it distributes.",
+  "La opera Pledge Inc., del grupo DayOneDream (Corea del Sur). En las páginas leídas no cita licencia: dice que no vende ni intermedia valores y que cada emisor ofrece con sus propios documentos.": "It is operated by Pledge Inc., part of the DayOneDream group (South Korea). The pages we read cite no licence: it says it does not sell or broker securities and each issuer offers through its own documents.",
+  "La opera Pledge Inc., del grupo DayOneDream. En las páginas leídas WAVIST no cita licencia ni registro: dice que no vende ni intermedia valores y que cada emisor ofrece con sus propios documentos.": "It is operated by Pledge Inc., part of the DayOneDream group. On the pages we read WAVIST cites no licence or registration: it says it does not sell or broker securities and each issuer offers through its own documents.",
+  "Los activos confidenciales funcionan en la red de pruebas y en la principal desde el 01/12/2026; en la principal, crear esos activos y actuar de auditor o mediador exige una acreditación de un emisor de acreditaciones de confianza; en la red de pruebas está abierto a todos.": "Confidential assets have been running on the testnet and the mainnet since 01/12/2026; on the mainnet, creating these assets and acting as auditor or mediator requires a claim from a trusted claim issuer; on the testnet it is open to everyone.",
+  "Ofertas fuera de EE. UU. bajo la Regulación S: no consta folleto ni KID europeos y la CNMV no las supervisa.": "Deals offered outside the US under Regulation S: no European prospectus or KID is on record and the CNMV does not supervise them.",
+  "Plataforma coreana que convierte en productos tokenizados ingresos de la música K-pop, como los de conciertos. Estructuró el primer bono de K-pop en Soneium, colocado entero en noviembre en tres días. No consta ahora una oferta abierta. Fuera de EE. UU. y de Corea; desde España, sin confirmar.": "Korean platform that turns K-pop music revenues, such as concert income, into tokenised products. It structured the first K-pop bond on Soneium, fully placed in November in three days. No offer is currently confirmed as open. Outside the US and Korea; from Spain, unconfirmed.",
+  "Plataforma de depósitos bancarios tokenizados de CCB (Asia) para la tesorería de empresas de Hong Kong, conectada desde el 02/11/2026 a la compensación entre bancos 24/7 de EnsembleTX, el piloto de la HKMA. No es una plataforma de inversión ni está abierta a particulares.": "CCB (Asia)’s tokenised bank deposit platform for corporate treasury in Hong Kong, connected since 02/11/2026 to 24/7 interbank settlement in EnsembleTX, the HKMA’s pilot. It is not an investment platform and is not open to retail investors.",
+  "Según sus comunicados, ofrece desde el 05/10/2026 Bacon Series 001 (ISIN LI1607214833), notas tokenizadas ligadas a acciones de Art Share 002 S.A., con solicitudes hasta el 11/12/2026, compromisos de más de 2 millones de euros, y cierre y emisión programados para el 17/12/2026, fechas que pueden cambiar; no hemos visto que se haya confirmado. Su web y la de CanTra no se dejan leer con herramientas automáticas.": "According to its press releases, since 05/10/2026 it has offered Bacon Series 001 (ISIN LI1607214833), tokenised notes linked to shares of Art Share 002 S.A., with applications until 11/12/2026, commitments of more than 2 million euros, and closing and issuance scheduled for 17/12/2026, dates that may change; we have not seen it confirmed. Its website and CanTra's cannot be read with automated tools.",
+  "Sociedad de EE. UU. con inmuebles fuera de la UE: no consta folleto ni KID europeos y la CNMV no la supervisa.": "A US company with properties outside the EU: no European prospectus or KID is on record and the CNMV does not supervise it.",
+  "Su página de bóvedas suma 279,4 millones de dólares depositados el 17/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.": "Its vaults page shows 279.4 million dollars deposited on 17/12/2026 (the largest vault, BlackOpal LiquidStone II, backed by card receivables in Brazil; one marked as full). Since 30/11 BlackOpal is also offered in Binance Wallet, and FalconX Credit will follow.",
+  "Su web da hoy cinco tokens como activos: USTBL (30.125.142 en circulación, valor liquidativo total de 32.359.624 USD y último precio de 1,0744 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».": "Its website shows five tokens as live today: USTBL (30,125,142 in circulation, a total net asset value of USD 32,359,624 and a last price of USD 1.0744; on NexPlace, Bitfinex, Coinstore and XT) and, from its new series, svMSTR, svTSLA, svNSDQ and USYLD, linked to MicroStrategy, Tesla, the Invesco QQQ fund and a JPMorgan income fund. The rest (svNVDA, svSPY, USGRW and others) are shown as «coming soon».",
+  "Su web daba el 17/12/2026 precio para CUMFU/USD (105,0111 USD) y CAMFF/HKD (103,3254 HKD, de su última operación, el 16/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.": "On 17/12/2026 its website showed prices for CUMFU/USD (USD 105.0111) and CAMFF/HKD (HKD 103.3254, from its last trade on 16/12). Each token is a share in the fund, and official ownership is the off-chain register of shareholders.",
+  "Su web enseña proyectos en financiación de obra (como La Casa Española villa 4, en Uluwatu, al 41,74 % el 17/12/2026), inmuebles en alquiler y un mercado secundario para comprar y vender participaciones.": "Its website shows projects in construction funding (such as La Casa Española villa 4, in Uluwatu, at 41.74% on 17/12/2026), rental properties and a secondary market to buy and sell fractions.",
+  "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (105,0216 USD el 17/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.": "Its website publishes the daily net asset value of the tokenised class of its US dollar money market fund (105.0216 USD on 17/12/2026), its distributors in Hong Kong and its portfolio, mostly time deposits and short-term debt.",
+  "Su web publica sus proyectos inmobiliarios, con el importe a financiar y la fecha de oferta pública de cada uno, y los que ya ha financiado.": "Its website lists its real estate projects, with the amount to be raised and the public offering date of each, and those it has already funded.",
+  "Sus condiciones excluyen territorios restringidos y sancionados, pero no publican qué países admite. No consta que se pueda desde España.": "Its terms exclude restricted and sanctioned territories, but do not publish which countries are accepted. There is no evidence that it can be used from Spain.",
+  "Sus condiciones identifican a Binaryx Protocol DAO LLC, de Wyoming (EE. UU.), y no citan licencia financiera ni supervisor.": "Its terms identify Binaryx Protocol DAO LLC, of Wyoming (US), and cite no financial licence or supervisor.",
+  "Sus condiciones identifican a Binaryx Protocol DAO LLC, sociedad de Wyoming (EE. UU.). No citan una licencia financiera ni un supervisor.": "Its terms identify Binaryx Protocol DAO LLC, a Wyoming (US) company. They cite no financial licence or supervisor.",
+  "Sus ofertas se hacen solo fuera de EE. UU. (Regulación S) y no admiten a residentes en Corea; quién puede invertir se decide en la verificación. No consta que se pueda desde España.": "Its deals are offered only outside the US (Regulation S) and Korean residents may not subscribe; eligibility is decided at verification. There is no evidence that it can be used from Spain."
+ },
+ "textosEnOfertas": {},
+ "vigilanciaPlataformas": [
+  {
+   "entidad": "Coinbase (tokenización de acciones)",
+   "motivo": "coinbase.com/tokenize y su blog respondieron 403 el 17/12/2026. No se elude: la plataforma no entra sin leer su fuente. Los diez folletos de Coinbase Onchain SPV aprobados por ADGM el 17/12 se cuentan como noticia."
+  },
+  {
+   "entidad": "Binaryx (villas en obra)",
+   "motivo": "Las fichas de las villas no dan en fuente pública el mínimo efectivo ni la salida: entra la plataforma, no sus ofertas."
+  }
+ ],
+ "noProcedePlataformas": [],
+ "sinCambioPlataformas": []
+}

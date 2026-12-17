@@ -283,7 +283,7 @@
     "Compras con euros",
     "Vendes o retiras"
    ],
-   "concepto": "un certificado tokenizado que sigue el precio de acciones estadounidenses, representado por un distrito financiero mediterráneo genérico"
+   "concepto": "un certificado tokenizado que sigue el precio de acciones de EE. UU., Europa y Hong Kong, representado por un distrito financiero mediterráneo genérico"
   },
   {
    "slug": "spiko-smart-cash-euro",
@@ -377,7 +377,7 @@
    "lugar": "Nueva York · EE. UU.",
    "pasos": [
     "Compras partes del fondo",
-    "Neuberger Berman lo gestiona",
+    "Neuberger Berman elige las inversiones",
     "Pides el reembolso"
    ],
    "concepto": "un distrito financiero"
@@ -995,6 +995,42 @@
     "Reembolsas en día hábil"
    ],
    "concepto": "un fondo monetario en dólares registrado en Singapur, representado por su centro financiero"
+  },
+  {
+   "slug": "tohkn-us-public-markets",
+   "escena": "empresa",
+   "op": {
+    "forma": "oficina"
+   },
+   "lugar": "El Salvador",
+   "pasos": [
+    "Compras en su app",
+    "El token sigue a una acción o ETF",
+    "Vendes con una orden"
+   ],
+   "concepto": "un token de ingresos ligado a acciones y ETF de EE. UU., representado por una mesa de análisis financiero"
+  },
+  {
+   "slug": "securitize-stac",
+   "escena": "credito",
+   "lugar": "Islas Vírgenes Británicas",
+   "pasos": [
+    "Compras partes del fondo",
+    "El fondo invierte en CLO AAA",
+    "Pides el reembolso diario"
+   ],
+   "concepto": "un fondo de crédito estructurado, representado por la mesa de un analista de crédito"
+  },
+  {
+   "slug": "securitize-hlscope",
+   "escena": "credito",
+   "lugar": "Delaware · EE. UU.",
+   "pasos": [
+    "Compras partes del vehículo",
+    "Invierte en el fondo de Hamilton Lane",
+    "Pides el reembolso mensual"
+   ],
+   "concepto": "crédito privado a empresas, representado por una nave industrial genérica"
   }
  ]
 }

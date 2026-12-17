@@ -1,4 +1,4 @@
-"""Entrega 2026-12-16.2 (copia de la 2026-12-16). Genera los maestros de portadas.json (1024×1024) en rwadar-editorial-source/<slug>.webp con el modelo «realvisxl» de
+"""Entrega 2026-12-17 (copia de la 2026-12-16.2). Genera los maestros de portadas.json (1024×1024) en rwadar-editorial-source/<slug>.webp con el modelo «realvisxl» de
 rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes que las fotos de las ofertas).
   RWADAR_MODELO=<carpeta del modelo> python portadas.py [--solo=slug1,slug2] [--semilla=N]"""
 import json, os, sys, time

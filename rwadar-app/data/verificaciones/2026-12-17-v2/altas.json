@@ -1,0 +1,2873 @@
+{
+  "fecha": "2026-12-17",
+  "regiones": [],
+  "plataformas": [
+    {
+      "slug": "ccb-asia-ensemble-tx",
+      "nombre": "China Construction Bank (Asia) · depósitos tokenizados",
+      "publica": {
+        "categoria_slug": "infraestructura",
+        "region_slug": "asia-pacifico",
+        "actor": "Infraestructura",
+        "acceso": "Empresas",
+        "ticket": "No aplica",
+        "cadenas": "No la publica",
+        "web": "https://www.asia.ccb.com/hongkong/doc/about_us/newsroom/20261102-press.pdf",
+        "aval": "China Construction Bank (Asia) Corporation Limited figura como banco con licencia en el registro de la HKMA (Hong Kong). Es la filial de Hong Kong, no el banco matriz de China continental.",
+        "nota": "Plataforma de depósitos bancarios tokenizados de CCB (Asia) para la tesorería de empresas de Hong Kong, conectada desde el 02/11/2026 a la compensación entre bancos 24/7 de EnsembleTX, el piloto de la HKMA. No es una plataforma de inversión ni está abierta a particulares."
+      },
+      "fuentes": [
+        {
+          "id": "ccb-nota",
+          "tipo": "empresa",
+          "titulo": "CCB (Asia) · Nota de prensa: plataforma de depósitos tokenizados y EnsembleTX (02/11/2026)",
+          "url": "https://www.asia.ccb.com/hongkong/doc/about_us/newsroom/20261102-press.pdf",
+          "primaria": true,
+          "consultadaEl": "2026-12-17"
+        },
+        {
+          "id": "hkma-ensembletx",
+          "tipo": "regulador",
+          "titulo": "HKMA · EnsembleTX pasa a la liquidación 24/7 en dinero de banco central tokenizado (02/11/2026)",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/",
+          "primaria": true,
+          "consultadaEl": "2026-12-17"
+        },
+        {
+          "id": "hkma-registro-ccb",
+          "tipo": "regulador",
+          "titulo": "HKMA · Registro de entidades autorizadas: China Construction Bank (Asia) Corporation Limited",
+          "url": "https://vpr.hkma.gov.hk/eng/regulatory-resources/registers/register-of-ais-and-lros/info/100015",
+          "primaria": true,
+          "consultadaEl": "2026-12-17"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "ccb-nota": [
+          "China\\ Construction\\ Bank\\ \\(Asia\\)\\ \\(“CCB\\ \\(Asia\\)”\\)\\ announces\\ the\\ successful\\ launch\\ of\\ its\\ new\\ tokenized\\ deposit\\ platform\\.",
+          "By\\ accessing\\ the\\ 7×24\\ Central\\ Bank\\ Digital\\ Currency\\ \\(CBDC\\)\\ platform,\\ CCB\\ \\(Asia\\)\\ achieves\\ automated\\ clearing\\ and\\ reconciliation\\ for\\ cross\\-bank\\ tokenized\\ deposit\\ transactions"
+        ],
+        "hkma-ensembletx": [
+          "has\\ entered\\ a\\ new\\ chapter\\ to\\ support\\ the\\ interbank\\ settlement\\ of\\ tokenised\\ deposit\\ transactions\\ in\\ tokenised\\ Central\\ Bank\\ Money\\ \\(CeBM\\)\\ on\\ a\\ 24/7\\ basis",
+          "enabling\\ real\\-value\\ transactions\\ involving\\ tokenised\\ deposits\\ and\\ digital\\ assets\\ under\\ a\\ controlled\\ pilot\\ environment",
+          "China\\ Construction\\ Bank\\ \\(Asia\\)\\ Corporation\\ Limited"
+        ],
+        "hkma-registro-ccb": [
+          "CHINA\\ CONSTRUCTION\\ BANK\\ \\(ASIA\\)\\ CORPORATION\\ LIMITED",
+          "Status\\ Licensed\\ Bank"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "CCB (Asia) anunció el 02/11/2026 su plataforma de depósitos tokenizados y su entrada en EnsembleTX, el piloto de la HKMA que liquida entre bancos 24/7 en dinero de banco central tokenizado. La HKMA la cita entre los bancos participantes y habla de operaciones con valor real en un piloto controlado.",
+          "fuentes": [
+            "ccb-nota",
+            "hkma-ensembletx"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "confirmada_regulador",
+          "detalle": "El registro de la HKMA da a China Construction Bank (Asia) Corporation Limited como banco con licencia en Hong Kong. Que sea banco no avala cada producto.",
+          "fuentes": [
+            "hkma-registro-ccb"
+          ]
+        },
+        "acceso": {
+          "estado": "no_verificable",
+          "detalle": "Es un servicio para la tesorería de empresas de Hong Kong. No consta alta para particulares ni acceso desde España.",
+          "fuentes": [
+            "ccb-nota"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "infraestructura_b2b",
+            "detalle": "Es infraestructura bancaria para empresas, no un producto de inversión: cada depósito tokenizado es un depósito en CCB (Asia).",
+            "fuentes": [
+              "ccb-nota"
+            ]
+          },
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Banco de Hong Kong supervisado por la HKMA, no por un supervisor de la UE ni por la CNMV.",
+            "fuentes": [
+              "hkma-registro-ccb"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "wavist",
+      "nombre": "WAVIST",
+      "publica": {
+        "categoria_slug": "credito-privado",
+        "region_slug": "asia-pacifico",
+        "actor": "Marketplace",
+        "acceso": "Minorista",
+        "ticket": "No aplica",
+        "cadenas": "Soneium",
+        "web": "https://wavist.io/",
+        "aval": "La opera Pledge Inc., del grupo DayOneDream (Corea del Sur). En las páginas leídas no cita licencia: dice que no vende ni intermedia valores y que cada emisor ofrece con sus propios documentos.",
+        "nota": "Plataforma coreana que convierte en productos tokenizados ingresos de la música K-pop, como los de conciertos. Estructuró el primer bono de K-pop en Soneium, colocado entero en noviembre en tres días. No consta ahora una oferta abierta. Fuera de EE. UU. y de Corea; desde España, sin confirmar."
+      },
+      "fuentes": [
+        {
+          "id": "wavist-recap",
+          "tipo": "empresa",
+          "titulo": "WAVIST · Resumen del estreno de Soneium: quién opera WAVIST (02/11/2026)",
+          "url": "https://wavist.io/blog/soneium-grand-premiere-recap-bringing-k-pops-live-business-onchain-c5a3157d",
+          "primaria": true,
+          "consultadaEl": "2026-12-17"
+        },
+        {
+          "id": "wavist-cierre",
+          "tipo": "empresa",
+          "titulo": "WAVIST · El primer bono de K-pop en Soneium, colocado en 3 días (25/11/2026)",
+          "url": "https://wavist.io/blog/fully-subscribed-in-3-days-the-first-k-pop-ip-bond-on-soneium-closes-bd5585b4",
+          "primaria": true,
+          "consultadaEl": "2026-12-17"
+        },
+        {
+          "id": "soneium-kpop",
+          "tipo": "empresa",
+          "titulo": "Soneium · DayOneDream y WAVIST llevan la propiedad intelectual del K-pop a la cadena",
+          "url": "https://soneium.org/en/blog/k-pop-ip-onchain/",
+          "primaria": true,
+          "consultadaEl": "2026-12-17"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "wavist-recap": [
+          "WAVIST,\\ operated\\ by\\ Pledge\\ Inc\\.,\\ a\\ DayOneDream\\ company,\\ is\\ the\\ platform\\ through\\ which\\ DayOneDream\\ brings\\ its\\ K\\-pop\\ IP\\ onchain\\."
+        ],
+        "wavist-cierre": [
+          "On\\ November\\ 17,\\ the\\ first\\ K\\-pop\\ IP\\ Bond\\ went\\ live\\ on\\ Soneium\\.\\ Three\\ days\\ later,\\ it\\ was\\ closed:\\ fully\\ subscribed,\\ funded,\\ and\\ issued\\ onchain\\.",
+          "Deals\\ on\\ this\\ site\\ are\\ not\\ registered\\ under\\ the\\ U\\.S\\.\\ Securities\\ Act\\ of\\ 1933\\ and\\ are\\ offered\\ only\\ outside\\ the\\ United\\ States\\ under\\ Regulation\\ S\\.",
+          "Residents\\ of\\ Korea\\ may\\ not\\ subscribe\\ to\\ deals\\ on\\ this\\ site\\.",
+          "WAVIST\\ does\\ not\\ sell\\ or\\ broker\\ securities;\\ offerings\\ are\\ made\\ only\\ by\\ the\\ issuer\\ through\\ its\\ own\\ offering\\ documents\\.",
+          "RWA\\ investments\\ carry\\ the\\ risk\\ of\\ loss\\ of\\ principal\\."
+        ],
+        "soneium-kpop": [
+          "DayOneDream’s\\ K\\-pop\\ IP\\ tokenization\\ platform"
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "El primer bono de K-pop en Soneium, estructurado por WAVIST, abrió el 17/11/2026 y a los tres días se colocó entero. Es una emisión ya hecha: no consta ahora ninguna oferta abierta.",
+          "fuentes": [
+            "wavist-cierre",
+            "soneium-kpop"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "sin_registro_declarado",
+          "detalle": "La opera Pledge Inc., del grupo DayOneDream. En las páginas leídas WAVIST no cita licencia ni registro: dice que no vende ni intermedia valores y que cada emisor ofrece con sus propios documentos.",
+          "fuentes": [
+            "wavist-cierre",
+            "wavist-recap"
+          ]
+        },
+        "acceso": {
+          "estado": "no_verificable",
+          "detalle": "Sus ofertas se hacen solo fuera de EE. UU. (Regulación S) y no admiten a residentes en Corea; quién puede invertir se decide en la verificación. No consta que se pueda desde España.",
+          "fuentes": [
+            "wavist-cierre"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Ofertas fuera de EE. UU. bajo la Regulación S: no consta folleto ni KID europeos y la CNMV no las supervisa.",
+            "fuentes": [
+              "wavist-cierre"
+            ]
+          },
+          {
+            "codigo": "riesgo_alto",
+            "detalle": "El producto depende de los ingresos de artistas y conciertos de K-pop; la propia web avisa de que puedes perder el capital.",
+            "fuentes": [
+              "wavist-cierre"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "binaryx",
+      "nombre": "Binaryx",
+      "publica": {
+        "categoria_slug": "inmobiliario",
+        "region_slug": "global",
+        "actor": "Marketplace",
+        "acceso": "Minorista",
+        "ticket": "Bajo",
+        "cadenas": "No la publica",
+        "web": "https://binaryx.com/",
+        "aval": "Sus condiciones identifican a Binaryx Protocol DAO LLC, sociedad de Wyoming (EE. UU.). No citan una licencia financiera ni un supervisor.",
+        "nota": "Catálogo de participaciones inmobiliarias digitales que separa la financiación de obra (sobre todo villas en Bali), los inmuebles en alquiler y un mercado secundario. Las fichas de obra no tienen la misma salida que las de alquiler. Desde España, sin confirmar."
+      },
+      "fuentes": [
+        {
+          "id": "bx-obra",
+          "tipo": "empresa",
+          "titulo": "Binaryx · Financiación de obra",
+          "url": "https://app.binaryx.com/construction",
+          "primaria": true,
+          "consultadaEl": "2026-12-17"
+        },
+        {
+          "id": "bx-alquiler",
+          "tipo": "empresa",
+          "titulo": "Binaryx · Inmuebles en alquiler",
+          "url": "https://app.binaryx.com/rental",
+          "primaria": true,
+          "consultadaEl": "2026-12-17"
+        },
+        {
+          "id": "bx-spot",
+          "tipo": "empresa",
+          "titulo": "Binaryx · Mercado secundario",
+          "url": "https://app.binaryx.com/spot",
+          "primaria": true,
+          "consultadaEl": "2026-12-17"
+        },
+        {
+          "id": "bx-terminos",
+          "tipo": "documento_legal",
+          "titulo": "Binaryx · Condiciones de servicio",
+          "url": "https://binaryx.com/terms-of-use",
+          "primaria": true,
+          "consultadaEl": "2026-12-17"
+        },
+        {
+          "id": "bx-riesgos-md",
+          "tipo": "empresa",
+          "titulo": "Binaryx · Guía: riesgos de las fichas de obra",
+          "url": "https://guide.binaryx.com/construction-investments/risks.md",
+          "primaria": true,
+          "consultadaEl": "2026-12-17"
+        }
+      ],
+      "fuentesCompartidas": [],
+      "comprobaciones": {
+        "bx-obra": [
+          "Construction\\ Properties",
+          "Indonesia,\\ Bingin,\\ Uluwatu\\ La\\ Casa\\ Española\\ villa\\ 4\\ Funds\\ collected:\\ 41\\.74%"
+        ],
+        "bx-alquiler": [
+          "Rental\\ Properties"
+        ],
+        "bx-spot": [
+          "Markets\\ Buy\\ and\\ sell\\ shares\\ of\\ real\\-estate\\ properties\\."
+        ],
+        "bx-terminos": [
+          "is\\ registered\\ and\\ operates\\ under\\ the\\ laws\\ of\\ the\\ United\\ States,\\ Wyoming\\.",
+          "Company\\ legal\\ name:\\ Binaryx\\ Protocol\\ DAO\\ LLC"
+        ],
+        "bx-riesgos-md": [
+          "The\\ developer\\ may\\ delay\\ or\\ cancel\\ construction\\.",
+          "Market\\ factors\\ may\\ reduce\\ the\\ value\\ of\\ the\\ property\\."
+        ]
+      },
+      "radar": {
+        "estadoOperativo": {
+          "estado": "observada",
+          "detalle": "Su web enseña proyectos en financiación de obra (como La Casa Española villa 4, en Uluwatu, al 41,74 % el 17/12/2026), inmuebles en alquiler y un mercado secundario para comprar y vender participaciones.",
+          "fuentes": [
+            "bx-obra",
+            "bx-alquiler",
+            "bx-spot"
+          ]
+        },
+        "licenciaRegistro": {
+          "estado": "sin_registro_declarado",
+          "detalle": "Sus condiciones identifican a Binaryx Protocol DAO LLC, de Wyoming (EE. UU.), y no citan licencia financiera ni supervisor.",
+          "fuentes": [
+            "bx-terminos"
+          ]
+        },
+        "acceso": {
+          "estado": "no_verificable",
+          "detalle": "Sus condiciones excluyen territorios restringidos y sancionados, pero no publican qué países admite. No consta que se pueda desde España.",
+          "fuentes": [
+            "bx-terminos"
+          ]
+        },
+        "alertasCriticas": [
+          {
+            "codigo": "fuera_ue",
+            "detalle": "Sociedad de EE. UU. con inmuebles fuera de la UE: no consta folleto ni KID europeos y la CNMV no la supervisa.",
+            "fuentes": [
+              "bx-terminos"
+            ]
+          },
+          {
+            "codigo": "riesgo_alto",
+            "detalle": "En las fichas de obra, la propia guía avisa de que el promotor puede retrasar o cancelar la obra y de que el mercado puede bajar el valor del inmueble.",
+            "fuentes": [
+              "bx-riesgos-md"
+            ]
+          },
+          {
+            "codigo": "liquidez",
+            "detalle": "Hay mercado secundario, pero vender depende de que haya comprador: no está asegurado.",
+            "fuentes": [
+              "bx-spot"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "ofertas": [
+    {
+      "oferta": {
+        "slug": "tohkn-us-public-markets",
+        "tipo": "rendimiento",
+        "titulo": "TOHKN US Public Markets: tokens ligados a acciones y ETF de EE. UU.",
+        "plataformaSlug": "tohkn",
+        "plataformaNombre": "TOHKN",
+        "categoria": "Acciones y capital privado",
+        "pais": "SV",
+        "resumen": "Tokens de ingresos de un programa registrado en El Salvador que siguen el precio de acciones y ETF de EE. UU., respaldados 1:1 por esos valores en custodia. Desde 10 USD por orden, solo en la app de TOHKN y para inversores no estadounidenses. No compras la acción: no hay propiedad ni voto.",
+        "url": "https://www.tohkn.com/es/issuances/us-public-markets",
+        "cta": "Ver fuente",
+        "imagenAlt": "TOHKN US Public Markets: tokens ligados a acciones y ETF de EE. UU.",
+        "verificadaEl": "2026-12-17",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "10 USD por orden de compra o venta"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "MIO3 Markets 1, S.A.S. de C.V. (El Salvador); vende MIO3, S.A. de C.V. (PSAD-0016)"
+          },
+          {
+            "etiqueta": "Qué compras",
+            "valor": "Token de ingresos ligado a una acción o ETF de EE. UU., respaldado 1:1; sin propiedad ni voto"
+          },
+          {
+            "etiqueta": "Pago",
+            "valor": "En dólares, liquidados en USDT o USDC"
+          },
+          {
+            "etiqueta": "Red",
+            "valor": "Polygon"
+          },
+          {
+            "etiqueta": "Importe",
+            "valor": "Hasta 100.000.000 USD autorizados para el programa (no es lo captado)"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Programa registrado en El Salvador, no en la UE: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "No compras la acción: es un derecho económico contractual de recurso limitado, sin propiedad ni voto. Dependes del emisor y de su custodia.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Solo para inversores no estadounidenses que cumplan los requisitos, y solo desde la app de TOHKN; no publica qué otros países admite.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Pagas y cobras en USDT o USDC (stablecoins en dólares): hay riesgo de cambio y riesgo de la stablecoin.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "El emisor no se obliga a recomprar ni a dar liquidez; el mercado secundario solo existe si MIO3 lo habilita.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.tohkn.com/es/issuances/us-public-markets",
+          "https://www.tohkn.com/en/issuances",
+          "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+          "https://www.tohkn.com/es/issuances/us-public-markets/transparency"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-17",
+        "descripcion": "TOHKN US Public Markets es un programa de emisión de activos digitales de El Salvador: MIO3 Markets 1 emite tokens de ingresos, cada uno ligado a una acción, ETF o fracción de EE. UU. que un corredor regulado en EE. UU. guarda en custodia, y MIO3 (PSAD-0016) los vende en la app de TOHKN a inversores no estadounidenses que cumplan los requisitos. Cada orden de compra o venta es de 10 USD como mínimo; se paga en dólares, liquidados en USDT o USDC, y los tokens están en Polygon. El programa puede llegar hasta 100 millones de USD: es el máximo autorizado, no lo captado. Términos en vigor desde el 09/07/2026. Qué se adquiere: derechos económicos contractuales de recurso limitado sobre la acción o el ETF de referencia (sus dividendos y lo que se obtenga al venderlo), sin propiedad, voto ni derechos directos sobre él.",
+        "fuentes": [
+          "https://www.tohkn.com/es/issuances/us-public-markets",
+          "https://www.tohkn.com/en/issuances",
+          "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+          "https://www.tohkn.com/es/issuances/us-public-markets/transparency"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "TOHKN (MIO3, S.A. de C.V., PSAD-0016, El Salvador)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "MIO3 Markets 1, S.A.S. de C.V."
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Derechos económicos de recurso limitado sobre una acción o ETF de EE. UU.; no la acción"
+          },
+          {
+            "etiqueta": "Custodia",
+            "valor": "Corredor de bolsa registrado en EE. UU."
+          },
+          {
+            "etiqueta": "Términos",
+            "valor": "En vigor desde el 09/07/2026"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Estado de la oferta · consulta 17/12/2026",
+            "valor": "Abierta",
+            "fechaDato": "2026-12-17",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://www.tohkn.com/es/issuances/us-public-markets",
+            "alcance": "Ficha del programa en TOHKN: «Estado Abierta»; el listado de emisiones también la da como «Open»."
+          },
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 10 USD por orden de compra o venta",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+            "alcance": "Términos del programa: «El monto mínimo aplicable a cada orden de compra o venta de Tokens de Ingreso será de DIEZ DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (US$10.00).»"
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "No disponible en EE. UU.; desde España, sin confirmar",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://www.tohkn.com/es/issuances/us-public-markets",
+            "alcance": "Ficha del programa: «El programa TOHKN US Public Markets ofrece a los inversores no estadounidenses que cumplen los requisitos exposición económica a acciones y fondos cotizados en bolsa estadounidenses». «La inversión está disponible exclusivamente a través de la app de TOHKN.»"
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Órdenes de venta desde 10 USD; sin obligación de recompra ni liquidez asegurada",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+            "alcance": "Términos del programa: «ni el Emisor ni el PSAD asumen obligación alguna de recompra, estabilización de precio, provisión de liquidez o mantenimiento de un mercado secundario activo». «Los Tokens de Ingreso podrán ser negociados en mercado secundario a través de la plataforma digital de MIO3», cuando esa función esté disponible."
+          },
+          {
+            "etiqueta": "Respaldo y red",
+            "valor": "1:1 por la acción o el ETF de referencia; tokens en Polygon",
+            "fechaDato": "2026-12-17",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://www.tohkn.com/es/issuances/us-public-markets/transparency",
+            "alcance": "Página de transparencia de TOHKN: «se emite en la red blockchain Polygon y está respaldado 1:1 por su Activo de Referencia»."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [
+            "US"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://www.tohkn.com/es/issuances/us-public-markets",
+              "titulo": "TOHKN · US Public Markets",
+              "literal": "El programa TOHKN US Public Markets ofrece a los inversores no estadounidenses que cumplen los requisitos exposición económica a acciones y fondos cotizados en bolsa estadounidenses",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://www.tohkn.com/es/issuances/us-public-markets",
+              "titulo": "TOHKN · US Public Markets · app",
+              "literal": "La inversión está disponible exclusivamente a través de la app de TOHKN.",
+              "consultadaEl": "2026-12-17"
+            }
+          ],
+          "nota": "TOHKN lo ofrece a inversores no estadounidenses que cumplan los requisitos, solo desde su app. No publica qué países admite: España y el resto, sin confirmar.",
+          "notaEn": "TOHKN offers it to eligible non-US investors, only through its app. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+          "verificadaEl": "2026-12-17"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-17",
+        "anadidaEl": "2026-12-17",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "La vende MIO3 (TOHKN), autorizada en El Salvador (PSAD-0016, CNAD), no por un supervisor de la UE ni inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "TOHKN · Emisiones de activos digitales (MIO3, PSAD-0016, CNAD)",
+            "url": "https://www.tohkn.com/en/issuances"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "La documentación del programa es salvadoreña (DIR y términos); no hay folleto ni KID europeos.",
+          "fuente": {
+            "titulo": "TOHKN US Public Markets · términos del programa",
+            "url": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "minimoCorto": "10 USD por orden",
+        "salidaCorta": "Orden de venta en la app",
+        "puntos": [
+          {
+            "texto": "Respaldo 1:1 publicado a diario",
+            "fuente": {
+              "titulo": "TOHKN · transparencia de US Public Markets",
+              "url": "https://www.tohkn.com/es/issuances/us-public-markets/transparency"
+            }
+          }
+        ]
+      },
+      "editorial": {}
+    },
+    {
+      "oferta": {
+        "slug": "securitize-stac",
+        "tipo": "rendimiento",
+        "titulo": "STAC: fondo tokenizado de CLO con calificación AAA, con BNY (Securitize)",
+        "plataformaSlug": "securitize",
+        "plataformaNombre": "Securitize",
+        "categoria": "Crédito privado",
+        "pais": "VG",
+        "resumen": "Fondo tokenizado de las Islas Vírgenes Británicas cuya cartera son tramos de CLO en dólares con calificación AAA; BNY custodia los activos y BNY Investments es subasesor. Desde 100.000 USD, solo para inversores acreditados, en Securitize.",
+        "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+        "cta": "Ver fuente",
+        "imagenAlt": "STAC: fondo tokenizado de CLO con calificación AAA, con BNY (Securitize)",
+        "verificadaEl": "2026-12-17",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": false,
+        "eu": false,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "100.000 USD"
+          },
+          {
+            "etiqueta": "Para quién",
+            "valor": "Solo inversores acreditados (categoría de la ley de EE. UU.)"
+          },
+          {
+            "etiqueta": "Qué compras",
+            "valor": "Participaciones de un fondo de CLO en dólares con calificación AAA"
+          },
+          {
+            "etiqueta": "Custodia y subasesor",
+            "valor": "BNY custodia; BNY Investments es subasesor"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario; si hay que vender CLO, unos 2 o 3 días, sin garantía"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD o USDC"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Fondo de las Islas Vírgenes Británicas que coloca Securitize Markets (EE. UU.): sin folleto ni KID europeos y sin supervisión de la CNMV.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Solo para inversores acreditados que superen el alta de Securitize: no es para particulares.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "La calificación AAA es de los CLO en los que invierte, no del fondo: puedes perder dinero.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "El reembolso es diario, pero vender los CLO puede tardar más de lo previsto, y el reembolso inmediato por su fondo de liquidez depende del gestor.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          }
+        ],
+        "fuentesActuales": [
+          "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+          "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-17",
+        "descripcion": "Securitize Tokenized AAA CLO Fund (STAC) tiene una cartera diversificada de CLO en dólares (bonos respaldados por préstamos a empresas), centrada en los tramos con calificación AAA. BNY custodia los activos y BNY Investments es subasesor. Lo coloca Securitize Markets, intermediario registrado en EE. UU., a inversores acreditados, desde 100.000 USD, en USD o USDC. Admite reembolsos cada día, pero si hay que vender CLO para pagarlos Securitize calcula dos o tres días, sin garantía; el reembolso inmediato por su fondo de liquidez es a discreción del gestor. Está en Solana y, desde el 16/12/2026, en Injective. La calificación AAA es de los CLO, no del fondo: no elimina el riesgo. Qué se adquiere: participaciones tokenizadas de un fondo de crédito estructurado.",
+        "fuentes": [
+          "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+          "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+          },
+          {
+            "etiqueta": "Fondo",
+            "valor": "Securitize Tokenized AAA CLO Fund (STAC), domiciliado en las Islas Vírgenes Británicas"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Participaciones tokenizadas de un fondo de CLO con calificación AAA"
+          },
+          {
+            "etiqueta": "Custodia",
+            "valor": "BNY (custodio de los activos); BNY Investments, subasesor"
+          },
+          {
+            "etiqueta": "Redes",
+            "valor": "Solana e Injective (anunciada el 16/12/2026), entre las que cita Securitize"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Estado de la oferta · consulta 17/12/2026",
+            "valor": "En el mercado primario de Securitize",
+            "fechaDato": "2026-12-17",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+            "alcance": "Ficha de contratación de Securitize: «Minimum Investment $100,000», «Redemptions Frequency: Daily»."
+          },
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 100.000 USD",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+            "alcance": "Ficha de Securitize: «Minimum Investment $100,000»."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "No disponible para particulares: solo inversores acreditados",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+            "alcance": "Blog de Injective (16/12/2026): «It is available to eligible accredited investors, subject to the fund’s offering terms and jurisdictional restrictions.»"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario; si hay que vender CLO, unos 2 o 3 días, sin garantía",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+            "alcance": "Ficha de Securitize: «It is expected that CLO liquidations will generally be facilitated on a T+2 or T+3 timing, however, there can be no guarantee of such timing.» «On-demand redemptions via a liquidity pool are available at GP discretion.»"
+          },
+          {
+            "etiqueta": "Calificación AAA",
+            "valor": "Es de los CLO, no del fondo",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+            "alcance": "Blog de Injective: «The AAA designation applies to the underlying CLO investments and does not eliminate investment risk.»"
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+              "titulo": "Injective · Securitize lleva STAC a Injective",
+              "literal": "It is available to eligible accredited investors, subject to the fund’s offering terms and jurisdictional restrictions.",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+              "titulo": "Securitize · ficha de STAC · aviso",
+              "literal": "Securities are offered through Securitize Markets, LLC, (“Securitize Markets”) a registered broker-dealer and member FINRA/SIPC.",
+              "consultadaEl": "2026-12-17"
+            }
+          ],
+          "nota": "Lo coloca Securitize Markets (EE. UU.) solo a inversores acreditados, con las restricciones de cada país. No publica qué países admite: España y el resto, sin confirmar.",
+          "notaEn": "Placed by Securitize Markets (US) with accredited investors only, subject to each country’s restrictions. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+          "verificadaEl": "2026-12-17"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-17",
+        "anadidaEl": "2026-12-17",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Lo coloca Securitize Markets desde EE. UU. (FINRA y SEC); no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este fondo.",
+          "fuente": {
+            "titulo": "Securitize · STAC",
+            "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
+          "fuente": {
+            "titulo": "Securitize · STAC",
+            "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "minimoCorto": "100.000 USD",
+        "salidaCorta": "Reembolso diario",
+        "puntos": [
+          {
+            "texto": "BNY custodia los activos",
+            "fuente": {
+              "titulo": "Injective · Securitize lleva HINC, STAC y HLSCOPE a Injective",
+              "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+            }
+          }
+        ]
+      },
+      "editorial": {}
+    },
+    {
+      "oferta": {
+        "slug": "securitize-hlscope",
+        "tipo": "rendimiento",
+        "titulo": "HLSCOPE: crédito privado sénior de Hamilton Lane, tokenizado (Securitize)",
+        "plataformaSlug": "securitize",
+        "plataformaNombre": "Securitize",
+        "categoria": "Crédito privado",
+        "pais": "US",
+        "resumen": "Vehículo de Securitize en Delaware que compra participaciones del fondo de crédito privado sénior de Hamilton Lane: préstamos garantizados a empresas de Norteamérica y Europa. Desde 10.000 USD, solo para compradores cualificados, con reembolso mensual que no está asegurado.",
+        "url": "https://securitize.io/primary-market/hl-scope",
+        "cta": "Ver fuente",
+        "imagenAlt": "HLSCOPE: crédito privado sénior de Hamilton Lane, tokenizado (Securitize)",
+        "verificadaEl": "2026-12-17",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": false,
+        "eu": false,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "10.000 USD"
+          },
+          {
+            "etiqueta": "Para quién",
+            "valor": "Solo compradores cualificados (categoría de la ley de EE. UU.)"
+          },
+          {
+            "etiqueta": "Qué compras",
+            "valor": "Participaciones de un vehículo de Delaware que compra participaciones del fondo de Hamilton Lane"
+          },
+          {
+            "etiqueta": "Fondo principal",
+            "valor": "Hamilton Lane Senior Credit Opportunities Fund (SICAV RAIF, Luxemburgo)"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Mensual, con preaviso; el íntegro no está asegurado"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD o USDC"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Vehículo de Delaware que coloca Securitize Markets (EE. UU.): sin folleto ni KID europeos y sin supervisión de la CNMV.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Solo para compradores cualificados que superen el alta de Securitize: no es para particulares.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Es crédito privado: los préstamos no cotizan y puedes perder dinero si las empresas no pagan.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Reembolso mensual sin garantía de cobrarlo entero; el reembolso inmediato por su fondo de liquidez depende del gestor y solo existe en Ethereum.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          }
+        ],
+        "fuentesActuales": [
+          "https://securitize.io/primary-market/hl-scope",
+          "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-17",
+        "descripcion": "Hamilton Lane SCOPE Securitize Tokenized Feeder (HLSCOPE) es un vehículo de acceso, domiciliado en Delaware y gestionado por Securitize, que compra participaciones del Hamilton Lane Senior Credit Opportunities Fund (SICAV RAIF de Luxemburgo): préstamos sénior garantizados a empresas de Norteamérica y Europa. Lo coloca Securitize Markets, intermediario registrado en EE. UU., solo a compradores cualificados («qualified purchasers»), desde 10.000 USD, en USD o USDC. Se puede pedir el reembolso cada mes, con preaviso, pero el reembolso íntegro no está asegurado; el reembolso inmediato por su fondo de liquidez es a discreción del gestor y solo en Ethereum. El 16/12/2026 se anunció también en Injective. Qué se adquiere: participaciones tokenizadas del vehículo intermediario, no los préstamos ni participaciones directas en el fondo principal.",
+        "fuentes": [
+          "https://securitize.io/primary-market/hl-scope",
+          "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+          },
+          {
+            "etiqueta": "Vehículo",
+            "valor": "Hamilton Lane SCOPE Securitize Tokenized Feeder, domiciliado en Delaware"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Participaciones tokenizadas del vehículo, no los préstamos ni el fondo principal"
+          },
+          {
+            "etiqueta": "Fondo principal",
+            "valor": "Hamilton Lane Senior Credit Opportunities Fund S.A. SICAV RAIF"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Estado de la oferta · consulta 17/12/2026",
+            "valor": "En el mercado primario de Securitize",
+            "fechaDato": "2026-12-17",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://securitize.io/primary-market/hl-scope",
+            "alcance": "Ficha de contratación de Securitize: «Minimum Investment $10,000», «Investor Type: Qualified Purchaser»."
+          },
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 10.000 USD",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://securitize.io/primary-market/hl-scope",
+            "alcance": "Ficha de Securitize: «Minimum Investment $10,000»."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "No disponible para particulares: solo compradores cualificados",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://securitize.io/primary-market/hl-scope",
+            "alcance": "Ficha de Securitize: «Investor Type: Qualified Purchaser». Blog de Injective (16/12/2026): «Hamilton Lane’s tokenized feeder fund is available to eligible qualified purchasers, subject to its offering requirements and applicable restrictions.»"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Mensual, con preaviso; el íntegro no está asegurado",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://securitize.io/primary-market/hl-scope",
+            "alcance": "Ficha de Securitize: «Monthly redemptions are available during a monthly notice period with the fund. Full redemptions are not guaranteed». «Instant redemptions via a liquidity pool are available at GP discretion.» «Only available on the Ethereum blockchain.»"
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://securitize.io/primary-market/hl-scope",
+              "titulo": "Securitize · ficha de HLSCOPE",
+              "literal": "Investor Type: Qualified Purchaser",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+              "titulo": "Injective · Securitize lleva HLSCOPE a Injective",
+              "literal": "Hamilton Lane’s tokenized feeder fund is available to eligible qualified purchasers, subject to its offering requirements and applicable restrictions.",
+              "consultadaEl": "2026-12-17"
+            }
+          ],
+          "nota": "Lo coloca Securitize Markets (EE. UU.) solo a compradores cualificados, con las restricciones de cada país. No publica qué países admite: España y el resto, sin confirmar.",
+          "notaEn": "Placed by Securitize Markets (US) with qualified purchasers only, subject to each country’s restrictions. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+          "verificadaEl": "2026-12-17"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-17",
+        "anadidaEl": "2026-12-17",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Lo coloca Securitize Markets desde EE. UU. (FINRA y SEC); no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este vehículo.",
+          "fuente": {
+            "titulo": "Securitize · HLSCOPE",
+            "url": "https://securitize.io/primary-market/hl-scope"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "No hay folleto ni KID europeos publicados para este vehículo.",
+          "fuente": {
+            "titulo": "Securitize · HLSCOPE",
+            "url": "https://securitize.io/primary-market/hl-scope"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "minimoCorto": "10.000 USD",
+        "salidaCorta": "Reembolso mensual",
+        "puntos": [
+          {
+            "texto": "Gestora conocida: Hamilton Lane",
+            "fuente": {
+              "titulo": "Securitize · ficha de HLSCOPE",
+              "url": "https://securitize.io/primary-market/hl-scope"
+            }
+          }
+        ]
+      },
+      "editorial": {}
+    }
+  ],
+  "actualizaciones": [
+    {
+      "slug": "superstate-invesco-iroxx",
+      "oferta": {
+        "slug": "superstate-invesco-iroxx",
+        "tipo": "rendimiento",
+        "titulo": "Invesco IROXX: el monetario tokenizado para las reservas de las monedas estables",
+        "plataformaSlug": "superstate",
+        "plataformaNombre": "Superstate",
+        "categoria": "Tesoro y fondos",
+        "pais": "US",
+        "resumen": "Fondo monetario estadounidense de Invesco (Rule 2a-7) en Ethereum, pensado para guardar las reservas de emisores de monedas estables: invierte en deuda pública de EE. UU. a corto plazo y busca mantener 1 USD por participación. Desde 1.000.000 USD, en Superstate.",
+        "url": "https://superstate.com/assets/iroxx",
+        "cta": "Ver fuente",
+        "imagenAlt": "Invesco IROXX: el monetario tokenizado para las reservas de las monedas estables",
+        "verificadaEl": "2026-12-17",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": false,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "3,87 %",
+          "literal": "Rentabilidad SEC a 7 días a 15/12/2026 (3,67 % sin la renuncia de comisiones), según Superstate (consultada el 17/12/2026). Es pasada y cambia cada día; no está garantizada."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1.000.000 USD"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Invesco Advisers, Inc."
+          },
+          {
+            "etiqueta": "Fondo",
+            "valor": "Monetario de EE. UU. (SEC Rule 2a-7); custodio y administrador, The Bank of New York"
+          },
+          {
+            "etiqueta": "Suscripción y reembolso",
+            "valor": "El mismo día, hasta las 17:00 (hora de Nueva York), en USD o USDC"
+          },
+          {
+            "etiqueta": "Gastos",
+            "valor": "0,36 % bruto y 0,20 % neto al año (renuncia de la gestora hasta el 31/12/2027)"
+          },
+          {
+            "etiqueta": "Patrimonio",
+            "valor": "4.884.430 USD (15/12/2026)"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Solo para inversores de los países que admite Superstate y desde 1.000.000 USD: no es para particulares.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Un fondo monetario no es un depósito: busca mantener 1 USD por participación, pero no lo garantiza y puedes perder dinero.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Está pensado para emisores de monedas estables: si varios reembolsan a la vez, el fondo puede sufrir en liquidez, rentabilidad y gastos.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "El fondo no invierte en monedas estables ni en sus emisores.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Es nuevo y la tecnología blockchain añade riesgos de red, de wallet y de ciberataques.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Fondo de EE. UU. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          }
+        ],
+        "fuentesActuales": [
+          "https://superstate.com/assets/iroxx"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-17",
+        "descripcion": "El Invesco Stablecoin Reserves Onchain Fund (IROXX) es un fondo monetario de EE. UU. (Rule 2a-7) que gestiona Invesco Advisers y que invierte en deuda pública estadounidense a corto plazo, con el objetivo de mantener 1 USD por participación. La propiedad de las participaciones se lleva como un token en Ethereum. Se suscribe y reembolsa el mismo día en USD o USDC, desde 1.000.000 USD, a través de Superstate (agente de transferencias delegado); el custodio y administrador es The Bank of New York. Superstate da a 15/12/2026 un patrimonio de 4.884.430 USD y una rentabilidad SEC a 7 días del 3,87 % (3,67 % sin la renuncia de comisiones).",
+        "fuentes": [
+          "https://superstate.com/assets/iroxx"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Superstate (agente de transferencias delegado: Superstate Services LLC)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Invesco Stablecoin Reserves Onchain Fund (gestora: Invesco Advisers, Inc.)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Participaciones del fondo monetario, registradas como token IROXX en Ethereum"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1.000.000 USD",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://superstate.com/assets/iroxx",
+            "alcance": "Ficha de IROXX en Superstate (Minimum investment)."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: solo inversores de los países que admite Superstate, sin lista en la ficha",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://superstate.com/assets/iroxx",
+            "alcance": "Ficha de IROXX (Eligible investors: «Investors in supported jurisdictions»)."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "El mismo día, hasta las 17:00 de Nueva York, en USD o USDC",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://superstate.com/assets/iroxx",
+            "alcance": "Ficha de IROXX (Redemption timing)."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada",
+            "valor": "3,87 % SEC a 7 días (3,67 % sin subvención) a 15/12/2026",
+            "fechaDato": "2026-12-15",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://superstate.com/assets/iroxx",
+            "alcance": "Ficha de IROXX en Superstate, datos a 15/12/2026; rentabilidad pasada."
+          },
+          {
+            "etiqueta": "Gastos",
+            "valor": "0,36 % bruto y 0,20 % neto al año",
+            "fechaDato": "2026-12-15",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://superstate.com/assets/iroxx",
+            "alcance": "Ficha de IROXX: la gestora renuncia a parte de las comisiones al menos hasta el 31/12/2027."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://superstate.com/assets/iroxx",
+              "titulo": "Superstate · ficha de IROXX",
+              "literal": "Investors in supported jurisdictions",
+              "consultadaEl": "2026-12-17"
+            }
+          ],
+          "nota": "Superstate solo lo abre a inversores de los países que admite, pero la ficha no publica la lista. Pide además 1.000.000 USD como mínimo.",
+          "notaEn": "Superstate only opens it to investors in the jurisdictions it supports, but the page does not list them. It also requires a USD 1,000,000 minimum.",
+          "verificadaEl": "2026-12-17"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-17",
+        "anadidaEl": "2026-11-28",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Fondo monetario registrado en EE. UU. y supervisado por la SEC, no por un supervisor de la UE; no está inscrito en la CNMV.",
+          "fuente": {
+            "titulo": "Superstate · IROXX",
+            "url": "https://superstate.com/assets/iroxx"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Hay folleto en inglés para EE. UU.; no hay KID europeo ni documento en castellano.",
+          "fuente": {
+            "titulo": "Superstate · IROXX",
+            "url": "https://superstate.com/assets/iroxx"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "minimoCorto": "1.000.000 USD",
+        "salidaCorta": "Reembolso el mismo día",
+        "puntos": [
+          {
+            "texto": "Custodio: The Bank of New York",
+            "fuente": {
+              "titulo": "Superstate · IROXX",
+              "url": "https://superstate.com/assets/iroxx"
+            }
+          }
+        ]
+      },
+      "nota": "Cifras a 15/12/2026: patrimonio de 4.884.430 USD (antes 4.883.907) y 3,87 % SEC a 7 días (3,67 % sin la renuncia). Condiciones, sin cambios."
+    },
+    {
+      "slug": "securitize-hinc",
+      "oferta": {
+        "slug": "securitize-hinc",
+        "tipo": "rendimiento",
+        "titulo": "HINC: fondo tokenizado de bonos de alto rendimiento de Neuberger Berman (Securitize)",
+        "plataformaSlug": "securitize",
+        "plataformaNombre": "Securitize",
+        "categoria": "Crédito privado",
+        "pais": "US",
+        "resumen": "Fondo tokenizado que invierte en bonos de alto rendimiento de EE. UU. y CLO, con Securitize Capital como asesor y Neuberger Berman como subasesor, que elige las inversiones. Solo para inversores acreditados y cualificados, desde 100.000 USD.",
+        "url": "https://securitize.io/hinc",
+        "cta": "Ver fuente",
+        "imagenAlt": "HINC: fondo tokenizado de bonos de alto rendimiento de Neuberger Berman (Securitize)",
+        "verificadaEl": "2026-12-17",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": false,
+        "eu": false,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "100.000 USD"
+          },
+          {
+            "etiqueta": "Quién puede invertir",
+            "valor": "Solo inversores acreditados (AI) y compradores cualificados (QP); por ahora no admite a particulares, fideicomisos ni herencias de EE. UU."
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Securitize Capital (asesor) y Neuberger Berman (subasesor: elige las inversiones)"
+          },
+          {
+            "etiqueta": "Comisiones",
+            "valor": "Gestión 0,50 %; gastos totales con tope del 0,60 % anual"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Peticiones cada día hábil; el pago en T+1 es un objetivo y puede tardar T+2, T+3 o más"
+          },
+          {
+            "etiqueta": "Rendimiento bruto de la cartera modelo (15/07/2026)",
+            "valor": "7,62 %; no es la rentabilidad del fondo"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Solo para inversores profesionales o acreditados con 100.000 USD o más: no es para particulares.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Bonos de alto rendimiento y CLO: más riesgo de impago que la deuda pública; puedes perder dinero.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "El pago del reembolso en T+1 es un objetivo y puede tardar más si los activos se venden mal.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "En dólares o USDC: riesgo de cambio y, con USDC, riesgo de la stablecoin.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Securitize anunció el 16/12/2026 que este fondo también está en la red Injective. No cambian los requisitos (inversores acreditados y compradores cualificados) ni el mínimo de 100.000 USD; el pago en T+1 sigue siendo un objetivo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          }
+        ],
+        "fuentesActuales": [
+          "https://securitize.io/hinc",
+          "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-17",
+        "descripcion": "Neuberger Securitize High Income Tokenized Fund (HINC): fondo tokenizado que invierte sobre todo en bonos de alto rendimiento de EE. UU. y el resto en CLO, préstamos bancarios y otra renta fija de alto rendimiento, sin apalancamiento. Securitize Capital es el asesor y Neuberger Berman, el subasesor, elige las inversiones; Securitize lo distribuye. Mínimo 100.000 USD; solo para inversores acreditados y compradores cualificados, y, por ahora, no admite a particulares, fideicomisos ni herencias de EE. UU. Comisión de gestión 0,50 % con gastos totales limitados al 0,60 % anual.",
+        "fuentes": [
+          "https://securitize.io/hinc",
+          "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Securitize"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Securitize Capital (asesor) y Neuberger Berman (subasesor: elige las inversiones)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Participaciones tokenizadas de un fondo de renta fija de alto rendimiento"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD o USDC"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 100.000 USD",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://securitize.io/hinc",
+            "alcance": "Ficha de HINC en Securitize."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "No disponible para particulares: solo acreditados o cualificados",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://securitize.io/hinc",
+            "alcance": "Ficha de HINC: «Investor Qualification: AI and QP»."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario, con pago objetivo T+1 (no garantizado)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://securitize.io/hinc",
+            "alcance": "Ficha de HINC en Securitize: «actual settlement may occur on a T+2, T+3, or longer basis». Da dos horas límite distintas (14:00 y 14:30 de Nueva York), por eso aquí no se fija ninguna."
+          },
+          {
+            "etiqueta": "Asesor y red · anuncio del 16/12/2026",
+            "valor": "Securitize Capital, asesor; también en Injective",
+            "fechaDato": "2026-12-16",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+            "alcance": "Blog de Injective consultado el 17/12/2026: «Securitize Capital serves as investment adviser, with other Securitize affiliates supporting distribution, tokenization and administration»."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [],
+          "conRequisitos": [
+            {
+              "paises": [
+                "US"
+              ],
+              "requisito": "Solo inversores acreditados y compradores cualificados (AI y QP); por ahora, ni particulares, ni fideicomisos, ni herencias de EE. UU.",
+              "requisitoEn": "Accredited investors and qualified purchasers (AI and QP) only; no US individuals, trusts or estates at this time"
+            }
+          ],
+          "fuentes": [
+            {
+              "url": "https://securitize.io/hinc",
+              "titulo": "Securitize · ficha de HINC",
+              "literal": "Investor Qualification: AI and QP",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://securitize.io/hinc",
+              "titulo": "Securitize · ficha de HINC · aviso",
+              "literal": "Securities are offered through Securitize Markets, LLC, (\"Securitize Markets\") a registered broker-dealer and member FINRA/SIPC.",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://securitize.io/hinc",
+              "titulo": "Securitize · HINC",
+              "literal": "Not available to US individuals, trusts, and estates at this time.",
+              "consultadaEl": "2026-12-17"
+            }
+          ],
+          "nota": "Fondo colocado en privado en EE. UU. por Securitize Markets solo a inversores acreditados y compradores cualificados (categorías de la ley de EE. UU.). No hay fuente para otros países.",
+          "notaEn": "Private placement in the US through Securitize Markets for accredited investors and qualified purchasers only (US-law categories). No source for other countries.",
+          "verificadaEl": "2026-12-17"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-17",
+        "anadidaEl": "2026-11-26",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Lo distribuye Securitize desde EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este fondo.",
+          "fuente": {
+            "titulo": "Securitize · HINC",
+            "url": "https://securitize.io/hinc"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
+          "fuente": {
+            "titulo": "Securitize · HINC",
+            "url": "https://securitize.io/hinc"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "minimoCorto": "100.000 USD",
+        "salidaCorta": "Reembolso diario",
+        "puntos": [
+          {
+            "texto": "Reembolso diario",
+            "fuente": {
+              "titulo": "Securitize · HINC",
+              "url": "https://securitize.io/hinc"
+            }
+          }
+        ]
+      },
+      "nota": "Corrige los papeles: Securitize Capital es el asesor y Neuberger Berman el subasesor. Aviso de su llegada a Injective (16/12/2026)."
+    },
+    {
+      "slug": "kraken-xstocks",
+      "oferta": {
+        "slug": "kraken-xstocks",
+        "tipo": "valor",
+        "titulo": "xStocks: certificados tokenizados que siguen el precio de acciones de EE. UU., Europa y Hong Kong",
+        "plataformaSlug": "kraken",
+        "plataformaNombre": "Kraken (Payward Europe Digital Solutions)",
+        "categoria": "Acciones y capital privado",
+        "pais": "CY",
+        "resumen": "Certificados de deuda de Backed Assets (JE), sociedad de Jersey del grupo de Kraken, que siguen el precio de más de 1.000 acciones y ETF de EE. UU. y, desde el 16/12/2026, de más de 280 empresas de Reino Unido, la UE y Hong Kong, como Rolls-Royce, LVMH, Airbus o Tencent. No son las acciones: dependen de la solvencia del emisor. Los vende Kraken UE desde Chipre.",
+        "url": "https://eu.kraken.com/xstocks",
+        "cta": "Ver fuente",
+        "imagenAlt": "xStocks: certificados tokenizados que siguen el precio de acciones de EE. UU., Europa y Hong Kong",
+        "verificadaEl": "2026-12-17",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": true,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "Desde 1 €"
+          },
+          {
+            "etiqueta": "Qué compras",
+            "valor": "Certificado de deuda de Backed Assets (JE), no la acción"
+          },
+          {
+            "etiqueta": "Vendedor y supervisor",
+            "valor": "Payward Europe Digital Solutions (CY) · CySEC 342/17 · CNMV n.º 4474"
+          },
+          {
+            "etiqueta": "Folleto",
+            "valor": "Aprobado por la FMA de Liechtenstein y notificado a la CNMV (11/05/2026); no cubre su venta en España"
+          },
+          {
+            "etiqueta": "Condiciones finales",
+            "valor": "Solo ofrecen el producto en Liechtenstein y Suiza (en Suiza, solo a profesionales); España no figura como país de oferta"
+          },
+          {
+            "etiqueta": "Compra con euros",
+            "valor": "1 % por compra instantánea, o hasta 2 USD en compras pequeñas, más un diferencial que Kraken no publica"
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Venta a Kraken (24/5 las de EE. UU.) o retirada a wallet"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Kraken UE lo vende a particulares en España, pero las condiciones finales del emisor solo ofrecen el producto en Liechtenstein y Suiza: el folleto no cubre su venta en España.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "RWAdar no ha encontrado ningún documento oficial que explique en qué se basa la venta en España.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "No compras la acción: es un certificado de deuda de Backed Assets (JE), sin voto ni dividendos en efectivo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Riesgo de contraparte: si el emisor o Kraken fallan, puedes perder parte o todo. El emisor no es rentable y depende de su grupo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Emisor y vendedor son del mismo grupo (Payward/Kraken), aunque la web de Kraken diga que no está afiliado.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Producto complejo: puedes perder toda la inversión.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "El folleto advierte que solo es adecuado para quien pueda soportar cualquier pérdida y tenga conocimientos financieros.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Precio y venta en USD: si el dólar baja frente al euro, pierdes aunque la acción no se mueva.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Cuando la empresa reparte dividendos, Kraken indica que se reinvierten en tokens, netos de una retención del 30 %: no se pagan en efectivo ni dan derecho a voto.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Las empresas de Reino Unido, la UE y Hong Kong que Kraken añadió el 16/12/2026 se negocian solo en el horario de su bolsa, no 24/5. El mínimo de 1 € y la venta en España de esta ficha salen de la página europea de xStocks, que solo enseña acciones de EE. UU.: no están confirmados para las nuevas.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          }
+        ],
+        "fuentesActuales": [
+          "https://eu.kraken.com/xstocks",
+          "https://eu.kraken.com/legal/risk-disclosure",
+          "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=4474",
+          "https://www.cnmv.es/portal/Consultas/Folletos/Pasaportes?denominacion=&lei=984500001AB7C6C7F577",
+          "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_priii_documents",
+          "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/69c684c9cf6e1070cfdd8851_Backed%20Assets_Final%20Terms%20Nr%20159%20(LITEx)_20260326.pdf",
+          "https://assets.backed.fi/legal-documentation",
+          "https://blog.kraken.com/product/xstocks/eu-uk-and-hong-kong-listed-companies"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-17",
+        "descripcion": "Certificados de deuda de Backed Assets (JE), sociedad de Jersey del grupo de Kraken, que siguen el precio de más de 1.000 acciones y ETF de EE. UU. y, desde el 16/12/2026, de más de 280 empresas de Reino Unido, la UE y Hong Kong, como Rolls-Royce, LVMH, Airbus o Tencent. No son las acciones: dependen de la solvencia del emisor. Los vende Kraken UE desde Chipre. Qué se adquiere: un certificado de deuda (producto estructurado) emitido por Backed Assets (JE) Limited que sigue el precio de una acción o ETF cotizado en EE. UU.; sin propiedad, voto ni dividendos en efectivo. Cómo se compra: en Kraken UE, como cliente de Payward Europe Digital Solutions (CY) que supera su evaluación, desde 1 € y pagando con dinero fiduciario. Las condiciones finales del emisor solo ofrecen el producto en Liechtenstein y Suiza (en Suiza, solo a profesionales), así que el folleto no cubre su venta en España; RWAdar no ha encontrado ningún documento oficial que explique en qué se basa la venta de Kraken a particulares en la UE.",
+        "fuentes": [
+          "https://eu.kraken.com/xstocks",
+          "https://eu.kraken.com/legal/risk-disclosure",
+          "https://www.kraken.com/features/fee-schedule",
+          "https://support.kraken.com/articles/xstocks-faq",
+          "https://support.kraken.com/articles/xstocks-availability",
+          "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_priii_documents",
+          "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=4474",
+          "https://www.cnmv.es/portal/Consultas/Folletos/Pasaportes?denominacion=&lei=984500001AB7C6C7F577",
+          "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/6a748b81c9b1aca19a11c102_Backed_Assets_Base%20Prospectus_20260727.pdf",
+          "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/6abfbbd3fa37ee09ecfc3e34_Backed%20Assets%20Base%20Prospectus%20-%20Second%20Supplement%2029%20September%202026.pdf",
+          "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/69c684c9cf6e1070cfdd8851_Backed%20Assets_Final%20Terms%20Nr%20159%20(LITEx)_20260326.pdf",
+          "https://sppdownloaddocumentservice.l-p-a.com/api/DownloadDocument/UPI/CH1588667217/BF%20Final%20Terms%20AND%20Summary%20(PDF)",
+          "https://assets.backed.fi/legal-documentation",
+          "https://blog.kraken.com/product/xstocks/eu-uk-and-hong-kong-listed-companies"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Kraken UE"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Payward Europe Digital Solutions (CY) Limited (CySEC 342/17; CNMV, libre prestación, n.º 4474), actúa por cuenta propia"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "Backed Assets (JE) Limited, Jersey, del grupo Payward (Kraken); no está regulado por una autoridad de la UE"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Certificado de deuda tokenizado que sigue el precio de una acción o ETF de EE. UU., Europa o Hong Kong; no la acción"
+          },
+          {
+            "etiqueta": "Folleto",
+            "valor": "Folleto base aprobado por la FMA de Liechtenstein el 08/05/2026 y notificado a la CNMV el 11/05/2026, con suplementos del 27/07 y del 29/09/2026; no cubre su venta en España, porque las condiciones finales no la prevén"
+          },
+          {
+            "etiqueta": "Países de oferta",
+            "valor": "Liechtenstein y Suiza (condiciones finales); España solo figura entre los países a los que se notificó el folleto"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "Precio y venta en USD; compra con euros"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1 €",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://eu.kraken.com/xstocks",
+            "alcance": "Comprobado de nuevo en la fuente el 17/12/2026. Página de xStocks de Kraken UE."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Según Kraken UE, disponible para sus clientes en la UE que superen su evaluación o sean inversores profesionales",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://eu.kraken.com/xstocks",
+            "alcance": "Comprobado de nuevo en la fuente el 17/12/2026. Página de xStocks de Kraken UE. Kraken no nombra España: habla de clientes ubicados en la UE. Las condiciones finales del emisor no citan España como país de oferta."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Vendes a Kraken, con diferencial (24/5 las de EE. UU.; las de Europa y Hong Kong, en el horario de su bolsa), o retiras el token a tu wallet; sin plazo fijo",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://eu.kraken.com/xstocks",
+            "alcance": "Comprobado de nuevo en la fuente el 17/12/2026. Página de xStocks de Kraken UE."
+          },
+          {
+            "etiqueta": "Países de oferta (condiciones finales)",
+            "valor": "Liechtenstein y Suiza (en Suiza, solo a inversores profesionales); el derecho a ofrecer en otros países queda reservado",
+            "fechaDato": "2026-11-19",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://sppdownloaddocumentservice.l-p-a.com/api/DownloadDocument/UPI/CH1588667217/BF%20Final%20Terms%20AND%20Summary%20(PDF)",
+            "alcance": "Condiciones finales del producto ANTx (CH1588667217, 19/11/2026, emitidas con el folleto vigente), publicadas por el agente de pago del emisor: «The Products will be offered in Liechtenstein and Switzerland (only to Swiss Professional Investors)». Las 58 condiciones finales que el emisor ha publicado desde el 15/10/2026 (la última, del 19/11) dicen lo mismo: ninguna incluye España (registro de ESMA, 26/11/2026)."
+          },
+          {
+            "etiqueta": "Registro del vendedor",
+            "valor": "Payward Europe Digital Solutions (CY) Limited · ESI del EEE en libre prestación · n.º 4474",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=4474",
+            "alcance": "Registro de la CNMV consultado el 17/12/2026."
+          },
+          {
+            "etiqueta": "Licencia del vendedor",
+            "valor": "CySEC, licencia 342/17",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://eu.kraken.com/legal/risk-disclosure",
+            "alcance": "Documento de riesgos de Kraken UE, que da su número de licencia, consultado el 16/12/2026. La web de la CySEC daba error ese día."
+          },
+          {
+            "etiqueta": "Comisión con euros",
+            "valor": "1 % por compra instantánea, o hasta 2 USD en compras pequeñas, más un diferencial que Kraken no publica",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://www.kraken.com/features/fee-schedule",
+            "alcance": "Tabla de comisiones de Kraken consultada el 17/12/2026. Las compras instantáneas pequeñas pagan hasta 2 USD en lugar del 1 %."
+          },
+          {
+            "etiqueta": "Dividendos",
+            "valor": "Se reinvierten en tokens, netos de una retención del 30 %; no se pagan en efectivo",
+            "fechaDato": "2026-11-11",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://support.kraken.com/articles/xstocks-faq",
+            "alcance": "Preguntas frecuentes de Kraken sobre xStocks, actualizadas el 11/11/2026 y consultadas el 17/12/2026: la retención del 30 % vale para las de EE. UU. y para las de otros mercados."
+          },
+          {
+            "etiqueta": "Situación del emisor",
+            "valor": "No es rentable, depende de la financiación de su grupo y avala un préstamo de su matriz",
+            "fechaDato": "2026-09-29",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/6abfbbd3fa37ee09ecfc3e34_Backed%20Assets%20Base%20Prospectus%20-%20Second%20Supplement%2029%20September%202026.pdf",
+            "alcance": "Folleto base (el emisor no es rentable) y segundo suplemento (29/09/2026: pérdidas, dependencia del grupo y aval), publicados en la web de documentos del emisor."
+          },
+          {
+            "etiqueta": "Mercados nuevos · anuncio del 16/12/2026",
+            "valor": "Más de 200 de Reino Unido y la UE y más de 80 de Hong Kong",
+            "fechaDato": "2026-12-16",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://blog.kraken.com/product/xstocks/eu-uk-and-hong-kong-listed-companies",
+            "alcance": "Blog de Kraken consultado el 17/12/2026: «More than 200 UK and EU-listed companies and more than 80 Hong Kong-listed companies are now available as xStocks in the Kraken app.» «Each new xStock is available to trade during its home market’s trading hours.»"
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [
+            "US",
+            "CA",
+            "GB",
+            "AU"
+          ],
+          "conRequisitos": [
+            {
+              "paises": [
+                "EEE"
+              ],
+              "requisito": "Superar el cuestionario de Kraken antes de operar; desde el EEE solo con euros u otra moneda fiat",
+              "requisitoEn": "Pass Kraken's questionnaire before trading; from the EEA only with fiat currency"
+            }
+          ],
+          "fuentes": [
+            {
+              "url": "https://support.kraken.com/articles/xstocks-availability",
+              "titulo": "Kraken · ¿Qué acciones y ETF están disponibles como xStocks? (11/11/2026)",
+              "literal": "Los xStocks no están disponibles en: Estados Unidos, Australia, Canadá, el Reino Unido y las regiones prohibidas.",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://support.kraken.com/articles/xstocks-availability",
+              "titulo": "Kraken · Requisitos para los clientes del EEE",
+              "literal": "Si resides en el EEE, debes completar y superar un cuestionario antes de acceder al trading de xStocks. Una vez aprobados, los clientes del EEE pueden comprar, vender y convertir xStocks usando solo fiat a través de kraken.com.",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://www.kraken.com/legal/xstocks",
+              "titulo": "Kraken · xStocks legal / FAQ",
+              "literal": "xStocks are only available to retail clients in select countries. They are not accessible in the US, Canada, UK, or Australia.",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://sppdownloaddocumentservice.l-p-a.com/api/DownloadDocument/UPI/CH1588667217/BF%20Final%20Terms%20AND%20Summary%20(PDF)",
+              "titulo": "Backed Assets · Condiciones finales ANTx (19/11/2026)",
+              "literal": "The Products will be offered in Liechtenstein and Switzerland · (only to Swiss Professional Investors). The right to offer in other jurisdictions is explicitly reserved",
+              "consultadaEl": "2026-12-17"
+            }
+          ],
+          "nota": "Kraken UE lo ofrece a residentes del EEE que superen su cuestionario; no está en EE. UU., Canadá, Reino Unido ni Australia. Además, las condiciones finales del emisor solo citan Liechtenstein y Suiza (profesionales), sin España. Fuera del EEE lo vende otra sociedad de Kraken (Bermudas) y no hay lista de países: sin confirmar. España: se mantiene la publicada, con el requisito del cuestionario.",
+          "notaEn": "Kraken EU offers it to EEA residents who pass its questionnaire; not available in the US, Canada, UK or Australia. Also, the issuer's final terms only name Liechtenstein and Switzerland (professionals), not Spain. Outside the EEA another Kraken company (Bermuda) sells it with no country list: unconfirmed. Spain: published status kept, subject to the questionnaire.",
+          "verificadaEl": "2026-12-17"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-17",
+        "anadidaEl": "2026-11-03",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Payward Europe Digital Solutions (CY), que vende en Kraken UE, tiene licencia CySEC y figura en la CNMV (n.º 4474) en libre prestación.",
+          "fuente": {
+            "titulo": "CNMV · Payward Europe Digital Solutions (CY) Limited, ESI del EEE en libre prestación n.º 4474",
+            "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=4474"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "El folleto se notificó a la CNMV, pero las condiciones finales solo ofrecen el producto en Liechtenstein y Suiza, no en España.",
+          "fuente": {
+            "titulo": "Backed Assets (JE) · Condiciones finales n.º 159 (LITEx), apartado «Country(ies) of offer(s)»",
+            "url": "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/69c684c9cf6e1070cfdd8851_Backed%20Assets_Final%20Terms%20Nr%20159%20(LITEx)_20260326.pdf"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "minimoCorto": "1 €",
+        "salidaCorta": "Venta a Kraken (24/5 en EE. UU.)",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Payward Europe Digital Solutions (CY) Limited, ESI del EEE en libre prestación n.º 4474",
+              "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=4474"
+            }
+          }
+        ]
+      },
+      "nota": "Amplía el alcance: desde el 16/12/2026, también más de 280 empresas de Reino Unido, la UE y Hong Kong, en el horario de su bolsa. El mínimo de 1 € y la venta en España siguen siendo los de la página europea, que solo enseña las de EE. UU."
+    },
+    {
+      "slug": "spiko-smart-cash-dolar",
+      "oferta": {
+        "slug": "spiko-smart-cash-dolar",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Dollar (Smart Cash): fondo en dólares ligado al tipo a un día de EE. UU.",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Clase en dólares del fondo UCITS Smart Cash de Spiko, que busca el tipo a un día del dólar más un margen mediante permutas (swaps) con bancos; no es un fondo monetario ni un depósito. Su valor cambia cada día, puedes perder parte de lo invertido y, si cuentas en euros, también depende del tipo de cambio.",
+        "url": "https://www.spiko.io/es/spiko-dollar",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Dollar (Smart Cash): fondo en dólares ligado al tipo a un día de EE. UU.",
+        "verificadaEl": "2026-12-17",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": true,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "4,65 %",
+          "literal": "Rendimiento anualizado a 30 días que publica Spiko, ya descontadas sus comisiones, con el valor liquidativo del 16/12/2026 (1,031914 $; consultado el 17/12/2026); es la cifra anualizada a 30 días que muestra su página de datos. Variable: sigue al SOFR (el tipo a un día del dólar, según el KID y el folleto); está en dólares y no es un tipo fijo y puede bajar."
+        },
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 USD"
+          },
+          {
+            "etiqueta": "Qué es",
+            "valor": "Clase en dólares de un fondo de inversión europeo (UCITS) que compra acciones, bonos y otros títulos y cambia lo que rinden con bancos por SOFR más un margen; no es un fondo monetario"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (Francia): compartimento n.º SCV20260075, según el certificado de la AMF del 23/02/2026, vivo en la base pública de la AMF (GECO) el 17/12/2026 · Spiko SICAV inscrita en la CNMV (n.º 2380); la CNMV no muestra qué fondos ni qué clases de la SICAV están dados de alta en España"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Twenty First Capital (gestión de las inversiones delegada en Amundi)"
+          },
+          {
+            "etiqueta": "Comisiones",
+            "valor": "0,25 % anual de gestión y hasta 0,10 % de gastos de funcionamiento; 0 % de entrada y de salida"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario; puede limitarse si un día las salidas netas llegan al 25 % del fondo. Orden antes de las 15:00 (hora de París) y pago al día hábil siguiente"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, sin contar el riesgo de contraparte ni el de cambio (el KID los deja fuera); plazo recomendado: 3 meses"
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 30 días · neta y variable · 16/12/2026",
+            "valor": "4,65 %"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Spiko dice que se puede contratar desde España, pero no hemos podido confirmar en ningún registro público de la CNMV ni de la AMF (Francia) que esta clase en dólares esté dada de alta para venderse aquí: Spiko explica que cada clase necesita su propio registro y la CNMV solo muestra la sociedad Spiko SICAV, no sus fondos ni sus clases. Por eso, como en la clase en euros, RWAdar da España por disponible según Spiko, con este aviso.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "No es una cuenta ni un depósito. El KID dice que no hay una rentabilidad mínima y que puedes perder parte o toda la inversión: el rendimiento depende de SOFR, que cambia cada día.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Riesgo de cambio: el fondo está en dólares. Si cuentas en euros, una bajada del dólar puede hacerte perder aunque el fondo suba. El KID avisa de este riesgo y no lo cuenta en su nota de riesgo 1 de 7.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "No es un fondo monetario: compra acciones, bonos y otros títulos y cede lo que rinden a uno o varios bancos, que a cambio le pagan SOFR más un margen. Si un banco falla, el fondo podría quedar expuesto a esos títulos, que pueden bajar, y las garantías podrían no cubrir la pérdida. El riesgo 1 de 7 del KID no tiene en cuenta este riesgo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Si un mismo día los inversores piden sacar, entre todos y descontado lo que entra, el 25 % del fondo o más, la gestora puede pagar solo una parte y pasar el resto al siguiente día hábil (como mucho 20 días en 3 meses), aunque la página de Spiko diga «Sin permanencia» y «100 % disponible en D+1».",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "La web de Spiko presenta a Amundi Asset Management como «Sociedad gestora», pero la gestora es Twenty First Capital, según el KID y el certificado de la AMF; el folleto dice que delega en Amundi la gestión de las inversiones. Las reclamaciones se dirigen a Twenty First Capital.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Spiko da tres referencias distintas para esta clase: el KID y el folleto dicen SOFR + 0,50 %; su página de datos, «SOFR capitalizado + 0,25 %»; y su API pública, «EFFR capitalizado + 0,50 %». Tomamos la del KID.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.spiko.io/es/spiko-dollar",
+          "https://data.spiko.io/safo-usd/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+          "https://geco.amf-france.org/back-office/document/download/438274",
+          "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c124199",
+          "https://public-api.spiko.io/v0/share-classes"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-17",
+        "descripcion": "Clase en dólares del fondo UCITS Smart Cash de Spiko. Qué se adquiere: acciones de la clase USD (FR0014015LE1) del compartimento Spiko Amundi Overnight Swap Fund, de Spiko SICAV (Francia), autorizado por la AMF con el n.º SCV20260075, según el certificado de la AMF del 23/02/2026. El fondo compra acciones, bonos y otros títulos y cede lo que rinden a uno o varios bancos, que a cambio le pagan el SOFR (el tipo a un día del dólar, según el KID y el folleto) más un margen; el rendimiento es variable y, si un banco falla, el fondo puede quedar expuesto a esos títulos. Está en dólares: para quien cuenta en euros, el resultado depende también del tipo de cambio. Spiko marca España como disponible, pero ni la CNMV ni la AMF publican que esta clase esté dada de alta para venderse en España.",
+        "fuentes": [
+          "https://www.spiko.io/es/spiko-dollar",
+          "https://data.spiko.io/safo-usd/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+          "https://geco.amf-france.org/back-office/document/download/438274",
+          "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c124199",
+          "https://public-api.spiko.io/v0/share-classes",
+          "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions/",
+          "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&vista=17&lang=es"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance (ESI del EEE en libre prestación, CNMV n.º 5325, para recibir y transmitir órdenes sobre IIC)"
+          },
+          {
+            "etiqueta": "Fondo",
+            "valor": "Spiko Amundi Overnight Swap Fund, compartimento de Spiko SICAV (Francia); clase USD, ISIN FR0014015LE1"
+          },
+          {
+            "etiqueta": "Gestora",
+            "valor": "Twenty First Capital (productor según el KID); gestión financiera delegada en Amundi Asset Management"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones en dólares de un fondo UCITS que compra acciones, bonos y otros títulos y cambia lo que rinden con bancos por SOFR más un margen"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 1 USD",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Tabla de clases del folleto de la SICAV en la base GECO de la AMF (en vigor desde el 01/09/2026): acción USD, FR0014015LE1, suscripción inicial mínima 1 USD, para todo tipo de suscriptores; la página de datos de Spiko dice lo mismo el 17/12/2026."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Disponible para particulares residentes en España según Spiko, tras el alta y la verificación de identidad (KYC)",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+            "alcance": "Comprobado en la fuente el 17/12/2026. Tabla de disponibilidad de Spiko (26/11/2026): España marcada en la columna Smart Cash, que según Spiko cubre las cuatro clases, también Spiko Dollar. La misma página dice que cada clase creada después del primer registro necesita el suyo. La CNMV solo muestra la sociedad Spiko SICAV (n.º 2380, 30/01/2026), sin compartimentos ni clases, y la ficha de la AMF no dice en qué países se vende. RWAdar la da por disponible según Spiko, igual que la clase en euros, que se apoya en la misma tabla."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario, con orden antes de las 15:00 (París) y abono al día hábil siguiente; puede limitarse (25 % del fondo)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF y KID en español: orden antes de las 15:00 (hora de París), pago al día hábil siguiente (si ese día está cerrado el mercado de la divisa, al siguiente) y límite si las salidas netas de un día llegan al 25 % del fondo, como mucho 20 valores liquidativos en 3 meses."
+          },
+          {
+            "etiqueta": "Rendimiento neto publicado",
+            "valor": "4,65 %",
+            "fechaDato": "2026-12-16",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://data.spiko.io/safo-usd/",
+            "alcance": "Rendimiento anualizado a 30 días, neto de comisiones, que publica Spiko (API pública y página de datos) con el valor liquidativo del 16/12/2026, 1,031914 $ (consultado el 17/12/2026); es la cifra anualizada a 30 días que muestra su página de datos. Variable: sigue al SOFR (el tipo a un día del dólar, según el KID y el folleto)."
+          },
+          {
+            "etiqueta": "Comisión de gestión",
+            "valor": "0,25 % anual; gastos de funcionamiento de hasta el 0,10 %; sin comisión de entrada ni de salida",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF (tabla de gastos del compartimento: 0,25 % para las acciones USD) y página de datos de Spiko (0,25 %)."
+          },
+          {
+            "etiqueta": "Riesgo (KID)",
+            "valor": "1 de 7, sin contar el riesgo de contraparte ni el de cambio; se puede perder capital y no hay rentabilidad mínima; en los escenarios del KID, 10.000 $ quedan entre 9.980 $ y 10.130 $ a 3 meses (moderado: 10.040 $); plazo recomendado de 3 meses",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+            "alcance": "KID en español de la clase USD (FR0014015LE1) del 01/09/2026."
+          },
+          {
+            "etiqueta": "Ajuste del valor liquidativo",
+            "valor": "Si un día entran o salen muchas órdenes, la gestora puede ajustar el valor liquidativo hasta un 0,50 % (swing pricing)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://geco.amf-france.org/back-office/document/download/438274",
+            "alcance": "Folleto de la SICAV en la base GECO de la AMF."
+          },
+          {
+            "etiqueta": "Aprobación del compartimento",
+            "valor": "N.º SCV20260075, en la lista de compartimentos del certificado de la AMF del 23/02/2026",
+            "fechaDato": "2026-02-23",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+            "alcance": "Certificado de la AMF que aloja Spiko: incluye SPIKO AMUNDI OVERNIGHT SWAP FUND (SCV20260075) entre los compartimentos de Spiko SICAV. La base pública de la AMF (GECO) lo muestra el 17/12/2026 vivo, autorizado el 17/02/2026 y para todo tipo de suscriptores; no dice en qué países se vende."
+          },
+          {
+            "etiqueta": "Registro de la SICAV en España",
+            "valor": "Spiko SICAV · CNMV n.º 2380 (30/01/2026)",
+            "fechaDato": "2026-01-30",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+            "alcance": "Registro de la CNMV consultado el 17/12/2026; no lista compartimentos ni clases. La búsqueda por ISIN en la web de la CNMV no dio resultado (error 400)."
+          },
+          {
+            "etiqueta": "Web frente al KID",
+            "valor": "La web dice «Tipo neto de comisiones abonado diariamente por la contraparte bancaria (BNP Paribas)»; el KID dice «Podría perder la totalidad o parte de su inversión»",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://www.spiko.io/es/spiko-dollar",
+            "alcance": "Web en español de Spiko Dollar consultada el 17/12/2026 y KID del 01/09/2026."
+          },
+          {
+            "etiqueta": "Índice de referencia",
+            "valor": "SOFR + 0,50 % según el KID y el folleto; «Capitalized SOFR + 0.25%» en la página de datos; «EFFR capitalizado + 0,50 %» en la API pública",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+            "alcance": "Tres textos de Spiko que no coinciden; RWAdar toma el del KID y el folleto."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE",
+            "GB"
+          ],
+          "excluidos": [
+            "US",
+            "CH",
+            "HK",
+            "SG",
+            "AE",
+            "JP",
+            "BR",
+            "MX",
+            "CA",
+            "AU"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+              "titulo": "Spiko · Fund Availability (docs.spiko.io)",
+              "literal": "The table below lists, for each country, the funds that can be distributed there. The Smart Cash column covers all four share classes: Spiko Euro, Spiko Dollar, Spiko Pound and Spiko Franc. … Outside the EEA, they can be distributed only where they are recognized under the local regime: in the United Kingdom, Smart Cash is recognized by the Financial Conduct Authority (FCA) under the Overseas Funds Regime (OFR).",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+              "titulo": "Spiko · Fund Availability · tabla por país y registro por clase",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌ … 🇧🇬 Bulgaria ✅ ✅ ✅ ❌ … 🇬🇧 United Kingdom ✅ ❌ ❌ ❌ … When a fund is first registered in a country, all its existing share classes are covered. A share class created later needs its own registration before it can be distributed there, so availability can differ between share classes of the same fund.",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions/",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones: … North America: United States … Europe: Belarus, Monaco, Russia, Ukraine",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+              "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380",
+              "literal": "SPIKO SICAV · Nº Registro oficial · Fecha registro oficial · 2380 · 30/01/2026 · SICAV · FRANCIA · IIC Comunitaria · (no lista compartimentos ni clases)",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+              "titulo": "KID en español de la clase USD (FR0014015LE1)",
+              "literal": "El Producto no se comercializa entre inversores estadounidenses que entren en la definición de « U.S. Persons » tal como se resume en el folleto del Producto.",
+              "consultadaEl": "2026-12-17"
+            }
+          ],
+          "nota": "Spiko publica una tabla de los países donde puede venderse cada fondo: la columna Smart Cash, que según Spiko cubre también esta clase en dólares, está marcada en los 29 países del Espacio Económico Europeo de la tabla y en el Reino Unido; no se vende a personas de EE. UU. y fuera de esa lista no puede distribuirse. España, según Spiko, como en la clase en euros: la marca en esa columna; la misma página dice que cada clase necesita su propio registro y la CNMV no muestra qué fondos ni qué clases de Spiko SICAV están dados de alta aquí.",
+          "notaEn": "Spiko publishes a per-country table: the Smart Cash column, which Spiko says also covers this US dollar share class, is ticked in the 29 EEA countries listed and in the United Kingdom; it is not sold to US persons, and outside that list it cannot be distributed. Spain, according to Spiko, as for the euro share class: it is ticked in that column; the same page says each share class needs its own registration, and the CNMV does not show which Spiko SICAV funds or share classes are registered there.",
+          "verificadaEl": "2026-12-17"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-17",
+        "anadidaEl": "2026-12-09",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Hay KID en español de esta clase en dólares, pero ningún registro público de la CNMV ni de la AMF muestra que esté dada de alta en España.",
+          "fuente": {
+            "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
+            "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "minimoCorto": "1 USD",
+        "salidaCorta": "Reembolso diario, con límites",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          }
+        ]
+      },
+      "nota": "Rendimiento anualizado a 30 días 4,37 % → 4,65 %, con el valor liquidativo del 11/12 (1,031528 $) → 16/12/2026 (1,031914 $); deja de describirse como el tipo diario que paga el banco del swap. Página de datos y API pública de Spiko."
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-euro",
+      "oferta": {
+        "slug": "spiko-letras-del-tesoro-euro",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Letras del Tesoro Euro",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Fondo monetario UCITS en euros que invierte en letras del Tesoro de la zona euro, con acciones registradas en blockchain. Valor liquidativo variable y capital no garantizado.",
+        "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Letras del Tesoro Euro",
+        "verificadaEl": "2026-12-17",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": true,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "2,46 %",
+          "literal": "Rendimiento neto anualizado de los últimos 30 días que publica Spiko con el valor liquidativo del 16/12/2026 (1,065204 €); consultado el 17/12/2026. Variable y no garantizado."
+        },
+        "precio": null,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 EUR"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (fondo) · Spiko SICAV inscrita en la CNMV para su comercialización (n.º 2380); la CNMV no detalla sus fondos uno a uno"
+          },
+          {
+            "etiqueta": "Gastos corrientes (KID)",
+            "valor": "0,25 % anual"
+          },
+          {
+            "etiqueta": "Entrada / salida",
+            "valor": "0 % / 0 %"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario, corte 11:30 (París)"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, sin contar los riesgos del registro en blockchain y de la cartera digital (el KID los deja fuera)"
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 30 días · 16/12/2026",
+            "valor": "2,46 %"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Capital no garantizado; la rentabilidad cambia a diario con los tipos de interés.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "El reembolso puede limitarse si las solicitudes superan el 10 % del patrimonio del fondo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          }
+        ],
+        "estadoRevision": "actual",
+        "fuentesActuales": [
+          "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+          "https://data.spiko.io/eutbl/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ],
+        "coleccion": "principales",
+        "moneda": "EUR",
+        "patrocinada": false
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-17",
+        "descripcion": "Fondo monetario UCITS en euros que invierte en letras del Tesoro de la zona euro, con acciones registradas en blockchain. Valor liquidativo variable y capital no garantizado. Qué se adquiere: Acciones de capitalización de la clase EUR (FR001400ODL1) del compartimento, inscritas a nombre del titular en un registro DLT; el valor sigue el valor liquidativo diario.",
+        "fuentes": [
+          "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+          "https://data.spiko.io/eutbl/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c79399",
+          "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+          "https://docs.spiko.io/documentation/account_management/deposits_withdrawals",
+          "https://cdn.spiko.finance/legal_docs/EN/Terms_of_Use_EN.pdf"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance SAS (empresa de servicios de inversión, ACPR CIB 19183; distribuidor y receptor de órdenes designado por la gestora). En el registro de la CNMV figura además ALDANA CAPITAL, S.A., A.V. como comercializadora de SPIKO SICAV en España."
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "SPIKO SICAV (SICAV francesa UCITS de compartimentos), compartimento SPIKO EU T-BILLS MONEY MARKET FUND; sociedad gestora TWENTY FIRST CAPITAL (AMF GP 11000029)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones de capitalización de la clase EUR (FR001400ODL1) del compartimento, inscritas a nombre del titular en un registro DLT; el valor sigue el valor liquidativo diario."
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          },
+          {
+            "etiqueta": "Identificador",
+            "valor": "ISIN FR001400ODL1 · AMF SCV20240014 (compartimento) / SCV20240012 (SICAV) · LEI gestora 969500WSBA6KS8V1OR80"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Gestión publicada",
+            "valor": "0,25 %",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "alcance": "La ficha de producto describe esta comisión como anual. Condición observada; no se inventa una fecha de entrada en vigor."
+          },
+          {
+            "etiqueta": "Gestión publicada",
+            "valor": "0,25 %",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "alcance": "Observación en la fuente pública del proveedor el 17/12/2026. No acredita ejecución, elegibilidad individual ni un resultado garantizado."
+          },
+          {
+            "etiqueta": "Comisión de gestión · 17/12/2026",
+            "valor": "0,25 %",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "alcance": "Visto en la fuente oficial el 17/12/2026. Cifra indicativa y variable; no garantiza disponibilidad, elegibilidad ni rentabilidad futura."
+          },
+          {
+            "etiqueta": "Estado de la oferta · consulta 17/12/2026",
+            "valor": "Statut : Vivant · Type de souscripteurs : Tous souscripteurs",
+            "fechaDato": "2026-12-17",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://geco.amf-france.org/produit-d-epargne/c79399",
+            "alcance": "GECO 17/12/2026: vivo, todo tipo de suscriptores. Spiko publica en su API el valor liquidativo del 16/12/2026 (1,065204 €). No se ha hecho el alta. Localizador: ficha GECO del compartimento."
+          },
+          {
+            "etiqueta": "Comisiones · consulta 17/12/2026",
+            "valor": "Gastos de gestión y otros gastos administrativos u operativos: 0,25 % del valor de su inversión al año. Este porcentaje se basa en los costes reales del último año.",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "El folleto fija un máximo contractual distinto: gestión 0,30 % IVA incl. + gastos operativos máx. 0,10 % (p. 36). No sumar ni presentar 0,40 % como coste cobrado. Comisiones de red DLT a cargo del inversor y posible cargo de hasta 500 EUR + IVA por recuperar acceso a la wallet (p. 24/36). Localizador: KID ES 01/09/2026, p. 3 «Composición de los costes»."
+          },
+          {
+            "etiqueta": "Custodia · consulta 17/12/2026",
+            "valor": "Depositario: CACEIS Bank ... los activos del Producto conservados por el depositario no se verán afectados",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Segregación legal frente a la gestora y al depositario; riesgo de wallet y DLT recogido como riesgo no incluido en el indicador. Localizador: KID ES p. 1 «Otra información» y p. 2 «¿Qué ocurre si TWENTY FIRST CAPITAL no puede realizar los pagos?»."
+          },
+          {
+            "etiqueta": "Salida · consulta 17/12/2026",
+            "valor": "Las solicitudes ... son centralizadas por Spiko Finance a más tardar a las 11:30 (hora de París). Estas solicitudes se ejecutan sobre la base del último valor liquidativo conocido.",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Mecanismo de limitación de reembolsos (gate) si se alcanza el 10 % del patrimonio neto. La página comercial «Particulares» dice que las órdenes antes de las 15:00 (CET) llegan al día hábil siguiente (T+1): no coincide con el corte de 11:30 del KID y de docs.spiko.io; prevalece el KID. Localizador: KID ES p. 3 «¿Cuánto tiempo debo mantenerlo...?»."
+          },
+          {
+            "etiqueta": "Reembolso inmediato · consulta 17/12/2026",
+            "valor": "Instant transfers are supported for amounts up to €500,000 per day",
+            "fechaDato": "2026-06-30",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://docs.spiko.io/documentation/account_management/deposits_withdrawals",
+            "alcance": "Servicio de Spiko Finance (cesión de crédito), sujeto a elegibilidad y suspensión; no garantiza instantaneidad y la diferencia de VL del D+1 no se devuelve al cliente (ToU §12.2–12.3). Localizador: docs.spiko.io «Deposits and Withdrawals» · Terms of Use v2.2 art. 12."
+          },
+          {
+            "etiqueta": "Acceso desde España (particulares) · consulta 17/12/2026",
+            "valor": "Customer: a Customer may be a natural person with full legal capacity ... (i) a consumer",
+            "fechaDato": "2026-06-30",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Terms_of_Use_EN.pdf",
+            "alcance": "El KID ES dice «dirigido a todo tipo de inversores»; AMF: «Tous souscripteurs». Localizador: Terms of Use v2.2, art. 2 «Customer»; docs.spiko.io «Individuals»."
+          },
+          {
+            "etiqueta": "Riesgos · consulta 17/12/2026",
+            "valor": "Hemos clasificado este Producto en el indicador de riesgo 1 sobre 7 ... El capital no está garantizado",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Riesgos adicionales: tecnología DLT, custodia de la wallet, liquidación en tokens de dinero electrónico, rentabilidad negativa en periodos de tipos negativos. Localizador: KID ES pp. 1–2."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 30 días",
+            "valor": "2,46 %",
+            "fechaDato": "2026-12-16",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "alcance": "Rendimiento neto anualizado de 30 días que publica Spiko con el valor liquidativo del 16/12/2026 (1,065204 €), consultado el 17/12/2026. Variable y no garantizado."
+          },
+          {
+            "etiqueta": "Mínimo de inversión (clase EUTBL)",
+            "valor": "Desde 1 €",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 17/12/2026. Suscripción inicial mínima de 1 EUR de la clase EUTBL (folleto de la SICAV); otras clases pueden tener otro mínimo."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Disponible para residentes en España tras el alta y la verificación (KYC) del proveedor.",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+            "alcance": "Comprobado de nuevo en la fuente el 17/12/2026. Tabla de disponibilidad del proveedor: España marcada; no se admiten personas estadounidenses."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles, con corte a las 11:30 (hora de París); puede limitarse si se pide más del 10 % del fondo",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 17/12/2026. KID en español y folleto."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE"
+          ],
+          "excluidos": [
+            "US",
+            "GB",
+            "CH",
+            "HK",
+            "SG",
+            "AE",
+            "JP",
+            "BR",
+            "MX",
+            "CA",
+            "AU"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability (docs.spiko.io)",
+              "literal": "They can be distributed in France and, through the UCITS marketing passport, in every other country of the European Economic Area (EEA) where the share class has been registered. Outside the EEA, they can be distributed only where they are recognized under the local regime: in the United Kingdom, Smart Cash is recognized by the Financial Conduct Authority (FCA) under the Overseas Funds Regime (OFR).",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌ … 🇮🇹 Italy ✅ ✅ ✅ ❌ … 🇩🇪 Germany ✅ ✅ ✅ ❌ … 🇬🇧 United Kingdom ✅ ❌ ❌ ❌",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones: … North America: United States … Europe: Belarus, Monaco, Russia, Ukraine",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+              "titulo": "KID en español del compartimento",
+              "literal": "El Producto no se comercializa entre inversores estadounidenses que entren en la definición de « U.S. Persons», tal y como se resume en el folleto del Producto.",
+              "consultadaEl": "2026-12-17"
+            }
+          ],
+          "nota": "Spiko publica una tabla de los países donde puede venderse cada fondo: este fondo (T-Bills) está en los 29 países del Espacio Económico Europeo de la tabla; Bulgaria, que Spiko excluía hasta el 07/12/2026, ya se admite; no se vende a personas de EE. UU. y fuera de esa lista no puede distribuirse. España, confirmada.",
+          "notaEn": "Spiko publishes a per-country table: this fund (T-Bills) can be distributed in the 29 EEA countries listed; Bulgaria, excluded by Spiko until 07/12/2026, is now accepted; it is not sold to US persons, and outside that list it cannot be distributed. Spain confirmed.",
+          "verificadaEl": "2026-12-17"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-17",
+        "anadidaEl": "2026-09-30",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "documentoEspana": {
+          "cumple": true,
+          "motivo": "KID oficial en español para todo inversor; la SICAV figura en la CNMV (n.º 2380) y la tabla de países de Spiko marca España.",
+          "fuente": {
+            "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+            "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "minimoCorto": "1 €",
+        "salidaCorta": "Reembolso diario",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          },
+          {
+            "texto": "KID en español",
+            "fuente": {
+              "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
+            }
+          }
+        ]
+      },
+      "nota": "Rentabilidad a 30 días 2,45 % → 2,46 % (Spiko la da a 30 días: «31 días» pasa a «30 días»), con el valor liquidativo del 13/12 (1,06499 €) → 16/12/2026 (1,065204 €). Página de datos y API pública de Spiko."
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-dolar",
+      "oferta": {
+        "slug": "spiko-letras-del-tesoro-dolar",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Letras del Tesoro Dólar",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Fondo monetario UCITS en dólares que invierte en letras del Tesoro de Estados Unidos, con acciones registradas en blockchain. Para quien invierte en euros, el resultado depende también del tipo de cambio.",
+        "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-dollar",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Letras del Tesoro Dólar",
+        "verificadaEl": "2026-12-17",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": true,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "3,88 %",
+          "literal": "Rendimiento neto anualizado en dólares de los últimos 30 días publicado por Spiko el 16/12/2026 (VL del 16/12/2026); consultado el 17/12/2026. No incluye la variación del euro frente al dólar. Variable y no garantizado."
+        },
+        "precio": null,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 USD"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD (depósito en EUR con conversión)"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (fondo) · Spiko SICAV inscrita en la CNMV para su comercialización (n.º 2380); la CNMV no detalla sus fondos uno a uno"
+          },
+          {
+            "etiqueta": "Gastos corrientes (KID)",
+            "valor": "0,25 % anual"
+          },
+          {
+            "etiqueta": "Entrada / salida",
+            "valor": "0 % / 0 %"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles (Francia y EE. UU.), corte 11:30 París"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, más riesgo de cambio, sin contar los riesgos del registro en blockchain y de la cartera digital (el KID los deja fuera)"
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 30 días · 16/12/2026 · en USD",
+            "valor": "3,88 %"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Riesgo de cambio: si inviertes en euros, una bajada del dólar puede producir pérdidas aunque el fondo suba.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          },
+          {
+            "texto": "Capital no garantizado; el reembolso puede limitarse si las solicitudes superan el 10 % del patrimonio, aunque la web de Spiko diga que no hay límite de importe.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-17"
+          }
+        ],
+        "estadoRevision": "actual",
+        "fuentesActuales": [
+          "https://www.spiko.io/es/spiko-letras-del-tesoro-dollar",
+          "https://data.spiko.io/ustbl/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://geco.amf-france.org/produit-d-epargne/c79398",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ],
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-17",
+        "descripcion": "Fondo monetario UCITS en dólares que invierte en letras del Tesoro de Estados Unidos, con acciones registradas en blockchain. Para quien invierte en euros, el resultado depende también del tipo de cambio. Qué se adquiere: Acciones de capitalización de la clase USD (FR001400ODM9) del compartimento, inscritas a nombre del titular en DLT. Existe una clase EUR no cubierta (FR001400SBD3) con exposición al dólar.",
+        "fuentes": [
+          "https://www.spiko.io/es/spiko-letras-del-tesoro-dollar",
+          "https://data.spiko.io/ustbl/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://geco.amf-france.org/produit-d-epargne/c79398",
+          "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance SAS (empresa de servicios de inversión, ACPR CIB 19183; distribuidor designado por la gestora). En la CNMV figura ALDANA CAPITAL, S.A., A.V. como comercializadora de SPIKO SICAV."
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "SPIKO SICAV, compartimento SPIKO US T-BILLS MONEY MARKET FUND; sociedad gestora TWENTY FIRST CAPITAL (AMF GP 11000029)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones de capitalización de la clase USD (FR001400ODM9) del compartimento, inscritas a nombre del titular en DLT. Existe una clase EUR no cubierta (FR001400SBD3) con exposición al dólar."
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "USD"
+          },
+          {
+            "etiqueta": "Identificador",
+            "valor": "ISIN FR001400ODM9 (clase USD) · FR001400SBD3 (clase EUR no cubierta) · AMF SCV20240013"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Estado de la oferta · consulta 17/12/2026",
+            "valor": "Statut : Vivant · Type de souscripteurs : Tous souscripteurs",
+            "fechaDato": "2026-12-16",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://geco.amf-france.org/produit-d-epargne/c79398",
+            "alcance": "GECO 17/12/2026: vivo, todo tipo de suscriptores. Spiko publica en su API el valor liquidativo del 16/12/2026 (1,106587 $). Sin alta por nuestra parte. Localizador: ficha GECO del compartimento."
+          },
+          {
+            "etiqueta": "Comisiones · consulta 17/12/2026",
+            "valor": "Gastos de gestión y otros gastos administrativos u operativos: 0,25 % del valor de su inversión al año",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+            "alcance": "Máximo contractual del folleto: gestión 0,30 % + gastos operativos máx. 0,10 % (p. 24). Spiko dice que no cobra comisión de cambio y aplica el BFIX de Bloomberg de las 11:30 París. Localizador: KID ES 01/09/2026, p. 3."
+          },
+          {
+            "etiqueta": "Moneda y tipo de cambio · consulta 17/12/2026",
+            "valor": "Atención al riesgo de cambio ... la ganancia final dependerá del tipo de cambio entre ambas monedas. Este riesgo no se tiene en cuenta en el indicador anterior.",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+            "alcance": "Para un residente en España que invierte en euros, el resultado en euros puede ser negativo aunque el fondo suba en dólares. Localizador: KID ES p. 2."
+          },
+          {
+            "etiqueta": "Custodia · consulta 17/12/2026",
+            "valor": "Depositario: CACEIS Bank",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+            "alcance": "Riesgos DLT y de wallet descritos en el KID. Localizador: KID ES p. 1–2."
+          },
+          {
+            "etiqueta": "Riesgos · consulta 17/12/2026",
+            "valor": "Hemos clasificado este Producto en el indicador de riesgo 1 sobre 7",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+            "alcance": "No confundir SRI bajo con garantía. Localizador: KID ES pp. 1–2."
+          },
+          {
+            "etiqueta": "Registro de la SICAV en España",
+            "valor": "Spiko SICAV · CNMV n.º 2380 (30/01/2026) · IIC comunitaria (Francia)",
+            "fechaDato": "2026-01-30",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+            "alcance": "Registro de la CNMV de vehículos de inversión extranjeros, consultado el 17/12/2026: «SPIKO SICAV · 2380 · 30/01/2026 · SICAV · FRANCIA · IIC Comunitaria». La CNMV no detalla los fondos de la SICAV uno a uno."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 30 días",
+            "valor": "3,88 %",
+            "fechaDato": "2026-12-16",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://data.spiko.io/ustbl/",
+            "alcance": "Rendimiento neto anualizado en dólares de 30 días que publica Spiko (valor liquidativo del 16/12/2026, 1,106587 $, consultado el 17/12/2026). No incluye la variación del euro frente al dólar. Variable y no garantizado."
+          },
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "1 USD",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 17/12/2026. Clase USD; se puede depositar en euros con conversión."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Disponible para residentes en España tras el alta y la verificación (KYC) del proveedor.",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+            "alcance": "Comprobado de nuevo en la fuente el 17/12/2026. Tabla de disponibilidad del proveedor: columna T-Bills Dollar marcada para España."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles de Francia y EE. UU., con corte a las 11:30 (hora de París)",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-17",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 17/12/2026. Folleto de la SICAV y KID de la clase USD."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE"
+          ],
+          "excluidos": [
+            "US",
+            "GB",
+            "CH",
+            "HK",
+            "SG",
+            "AE",
+            "JP",
+            "BR",
+            "MX",
+            "CA",
+            "AU"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability (docs.spiko.io)",
+              "literal": "They can be distributed in France and, through the UCITS marketing passport, in every other country of the European Economic Area (EEA) where the share class has been registered. Outside the EEA, they can be distributed only where they are recognized under the local regime: in the United Kingdom, Smart Cash is recognized by the Financial Conduct Authority (FCA) under the Overseas Funds Regime (OFR).",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌ … 🇮🇹 Italy ✅ ✅ ✅ ❌ … 🇩🇪 Germany ✅ ✅ ✅ ❌ … 🇬🇧 United Kingdom ✅ ❌ ❌ ❌",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones: … North America: United States … Europe: Belarus, Monaco, Russia, Ukraine",
+              "consultadaEl": "2026-12-17"
+            },
+            {
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+              "titulo": "KID en español del compartimento",
+              "literal": "El Producto no se comercializa entre inversores estadounidenses que entran en la definición de « U.S. Persons», tal y como se resume en el folleto del Producto.",
+              "consultadaEl": "2026-12-17"
+            }
+          ],
+          "nota": "Spiko publica una tabla de los países donde puede venderse cada fondo: este fondo (T-Bills) está en los 29 países del Espacio Económico Europeo de la tabla; Bulgaria, que Spiko excluía hasta el 07/12/2026, ya se admite; no se vende a personas de EE. UU. y fuera de esa lista no puede distribuirse. España, confirmada.",
+          "notaEn": "Spiko publishes a per-country table: this fund (T-Bills) can be distributed in the 29 EEA countries listed; Bulgaria, excluded by Spiko until 07/12/2026, is now accepted; it is not sold to US persons, and outside that list it cannot be distributed. Spain confirmed.",
+          "verificadaEl": "2026-12-17"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-17",
+        "anadidaEl": "2026-11-02",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "documentoEspana": {
+          "cumple": true,
+          "motivo": "KID oficial en español para todo inversor; la SICAV figura en la CNMV (n.º 2380) y la tabla de países de Spiko marca España.",
+          "fuente": {
+            "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+            "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
+          },
+          "consultadaEl": "2026-12-17"
+        },
+        "minimoCorto": "1 USD",
+        "salidaCorta": "Reembolso diario",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          },
+          {
+            "texto": "KID en español",
+            "fuente": {
+              "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
+            }
+          }
+        ]
+      },
+      "nota": "Rentabilidad a 30 días en dólares 3,84 % → 3,88 % («31 días» pasa a «30 días»), con el valor liquidativo del 11/12 (1,106028 $) → 16/12/2026 (1,106587 $). Página de datos y API pública de Spiko."
+    }
+  ],
+  "retiradas": [],
+  "cambiosRadar": {},
+  "cierres": {},
+  "descartes": {
+    "binaryx-la-casa-espanola-villa-4": "Su ficha en Binaryx enseña la captación de la obra, pero ninguna fuente pública da el mínimo efectivo (la guía habla de un saldo de 500 USDT y otro precio por fracción) ni la salida: sin esas dos, la ficha no se puede montar. Entra Binaryx como plataforma.",
+    "binaryx-roots-villa-4": "Lo mismo que La Casa Española Villa 4: sin mínimo efectivo ni salida en fuente pública. Entra Binaryx como plataforma.",
+    "liqi-creditos-empresas": "tokens.liqi.com.br volvió a responder 403 el 17/12/2026. No se elude: la ficha venció el 16/12 y sigue sin cifras.",
+    "mtbill": "midas.app y docs.midas.app respondieron 403 el 17/12/2026. No se elude: la ficha venció el 16/12 y sigue sin cifras.",
+    "coinbase-tokenized-stocks": "coinbase.com/tokenize y el blog de Coinbase respondieron 403 el 17/12/2026: la plataforma no entra sin leer su fuente. Los diez folletos del 17/12 en ADGM van como noticia."
+  },
+  "grupos": [
+    "otras",
+    "spiko"
+  ],
+  "altasRevisadas": true,
+  "estadoProtegida": null
+}

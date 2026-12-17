@@ -1,4 +1,4 @@
-# Entrega 2026-12-16.2 · une en altas.json (lo lee preparar-entrega.mjs):
+# Entrega 2026-12-17 (copia de la 2026-12-16.2) · une en altas.json (lo lee preparar-entrega.mjs):
 #   · releidas/*.py: las fichas publicadas que se releen hoy (ACTUALIZACIONES) y lo que no se toca (DESCARTES), cada dato
 #     comprobado hoy en su fuente con comun.py;
 #   · altas-revisadas.json (opcional; lo deja la coordinación cuando acaba la investigación del día y su revisión): ofertas y
@@ -6,7 +6,7 @@
 #     formato de la 2026-12-11 ({ofertas:[{oferta,documentacion,transparencia,editorial}], plataformas:[{slug,nombre,publica,
 #     radar,fuentes,comprobaciones}], retiradas:[{slug,url,literales,lectura,motivo}], cierres:{slug:{fecha,prueba}},
 #     descartes:{}, textosEn:{}, regiones:[]}). Si no existe, la entrega es documental.
-#   python3 rwadar-app/data/verificaciones/2026-12-16.2-v2/altas.py
+#   python3 rwadar-app/data/verificaciones/2026-12-17-v2/altas.py
 import glob, importlib.util, json, os, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -58,8 +58,8 @@ unicos([p['slug'] for p in PLA], 'plataformas nuevas')
 unicos([f['id'] for p in PLA for f in p['fuentes']], 'fuentes nuevas')
 assert not ({a['slug'] for a in ACT} & {r['slug'] for r in RET}), 'una oferta releída y retirada a la vez'
 assert all(s not in comun.PROTEGIDAS for s in [a['slug'] for a in ACT] + [r['slug'] for r in RET] + [x['oferta']['slug'] for x in OFE])
-assert ESTADO and ESTADO['slug'] in comun.PROTEGIDAS and set(ESTADO) == {'slug', 'campo', 'antes', 'ahora', 'fuente', 'nota'}
-assert comun.PROTEGIDA_P not in CR and all(p['slug'] != comun.PROTEGIDA_P for p in PLA)
+assert ESTADO is None   # Cartagena 16 salió del catálogo el 17/12/2026: ya no hay oferta protegida
+assert all(p['slug'] != 'hausera' for p in PLA)
 # Comprobación de cada grupo de releídas con las lecturas de todos.
 for n, m in GRUPOS.items():
     print(f'--- {n}')

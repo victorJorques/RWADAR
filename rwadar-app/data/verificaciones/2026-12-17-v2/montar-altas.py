@@ -1,4 +1,4 @@
-# Entrega 2026-12-16.2 · convierte el paquete V4 del 16/12/2026 en lo que lee altas.py:
+# Entrega 2026-12-17 (copia de la 2026-12-16.2) · convierte la investigación V2 del 17/12/2026 en lo que lee altas.py:
 #   · grupos/plataformas/propuestas.json (propuestas.py): 3 plataformas nuevas con sus fuentes, comprobaciones e inglés;
 #   · ofertas-nuevas.json (ofertas.py): la oferta nueva de Franklin vía Tokinvest y lo que no entra, con su motivo;
 #   · las fichas que se releen van en releidas/*.py; los textos de EX.IO y OSL, en cambios-radar.json.
@@ -6,14 +6,14 @@
 #   python3 grupos/plataformas/propuestas.py && python3 cambios-radar.py && python3 ofertas.py && python3 montar-altas.py && python3 altas.py   (en esta carpeta)
 import glob, hashlib, json, os, re
 AQUI = os.path.dirname(os.path.abspath(__file__))
-FECHA = '2026-12-16'
+FECHA = '2026-12-17'
 lee = lambda *p: json.load(open(os.path.join(AQUI, *p), encoding='utf-8'))
 sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
 plano = lambda s: re.sub(r'[\s  ]+', ' ', s)
 
 PROP = lee('grupos', 'plataformas', 'propuestas.json')
 assert PROP['fecha'] == FECHA
-ENTRAN = ['binance-exchange-bstocks', 'dcp-dcjpy', 'openassets']
+ENTRAN = ['ccb-asia-ensemble-tx', 'wavist', 'binaryx']
 assert [a['slug'] for a in PROP['altas']] == ENTRAN, [a['slug'] for a in PROP['altas']]
 ALTAS = PROP['altas']
 
@@ -83,13 +83,13 @@ textos_en.update(CR.get('textosEn', {}))
 ON = lee('ofertas-nuevas.json')
 assert ON['fecha'] == FECHA
 OFERTAS = ON['ofertas']
-assert [x['oferta']['slug'] for x in OFERTAS] == ['tokinvest-franklin-onchain-usd-sgbenji']
+assert [x['oferta']['slug'] for x in OFERTAS] == ['tohkn-us-public-markets', 'securitize-stac', 'securitize-hlscope']
 # Lo que no entra va con una clave que no es el slug de una ficha publicada: no es una retirada.
-assert not set(ON.get('noEntran', {})) & {'liqi-creditos-empresas', 'mtbill', 'hashkey-jx-sbi-dividendo-japon'}
+assert set(ON.get('noEntran', {})) & {'liqi-creditos-empresas', 'mtbill'} == {'liqi-creditos-empresas', 'mtbill'}   # siguen publicadas, sin cifras: no se retiran
 
 VIG = [
- {'entidad': 'Binance (avisos y página «learn/bstocks»)', 'motivo': 'Los avisos pidieron CAPTCHA y la página «learn» redirige a la portada (16/12/2026). No se elude: lo publicado sale de su página de folletos, del registro de ADGM y de sus datos públicos de mercado. La admisión como garantía de margen no se ha podido leer y no se publica.'},
- {'entidad': 'Triple-A', 'motivo': 'Solo noticia: la licencia de VARA no acredita una plataforma de inversión en activos tokenizados.'},
+ {'entidad': 'Coinbase (tokenización de acciones)', 'motivo': 'coinbase.com/tokenize y su blog respondieron 403 el 17/12/2026. No se elude: la plataforma no entra sin leer su fuente. Los diez folletos de Coinbase Onchain SPV aprobados por ADGM el 17/12 se cuentan como noticia.'},
+ {'entidad': 'Binaryx (villas en obra)', 'motivo': 'Las fichas de las villas no dan en fuente pública el mínimo efectivo ni la salida: entra la plataforma, no sus ofertas.'},
 ]
 salida = {'fecha': FECHA, 'regiones': [], 'ofertas': OFERTAS, 'plataformas': PLATAFORMAS, 'retiradas': [], 'cierres': {},
           'cambiosRadar': {}, 'descartes': ON.get('noEntran', {}), 'textosEn': dict(sorted(textos_en.items())), 'textosEnOfertas': ON.get('textosEnOfertas', {}),

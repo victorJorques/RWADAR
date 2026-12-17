@@ -1,0 +1,140 @@
+{
+  "fecha": "2026-12-17",
+  "fuentesNuevas": 11,
+  "correctas": 11,
+  "contraste": [
+    {
+      "id": "ccb-nota",
+      "url": "https://www.asia.ccb.com/hongkong/doc/about_us/newsroom/20261102-press.pdf",
+      "horaUtc": "2026-12-17T10:17:42Z",
+      "copia": "fuentes/ccb-nota.txt",
+      "sha256": "23d70be8912a7a59a62f8cf294037ef0df27af613a2df604cdb5eedc4ad9bd99",
+      "comprobaciones": [
+        "China\\ Construction\\ Bank\\ \\(Asia\\)\\ \\(“CCB\\ \\(Asia\\)”\\)\\ announces\\ the\\ successful\\ launch\\ of\\ its\\ new\\ tokenized\\ deposit\\ platform\\.",
+        "By\\ accessing\\ the\\ 7×24\\ Central\\ Bank\\ Digital\\ Currency\\ \\(CBDC\\)\\ platform,\\ CCB\\ \\(Asia\\)\\ achieves\\ automated\\ clearing\\ and\\ reconciliation\\ for\\ cross\\-bank\\ tokenized\\ deposit\\ transactions"
+      ],
+      "ok": true
+    },
+    {
+      "id": "hkma-ensembletx",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/",
+      "horaUtc": "2026-12-17T10:17:48Z",
+      "copia": "fuentes/hkma-ensembletx.txt",
+      "sha256": "89ab9ee29d8c6b9cd7a4966862d244a4ba4261fad9b800ba4ac9978bdc47d3b7",
+      "comprobaciones": [
+        "has\\ entered\\ a\\ new\\ chapter\\ to\\ support\\ the\\ interbank\\ settlement\\ of\\ tokenised\\ deposit\\ transactions\\ in\\ tokenised\\ Central\\ Bank\\ Money\\ \\(CeBM\\)\\ on\\ a\\ 24/7\\ basis",
+        "enabling\\ real\\-value\\ transactions\\ involving\\ tokenised\\ deposits\\ and\\ digital\\ assets\\ under\\ a\\ controlled\\ pilot\\ environment",
+        "China\\ Construction\\ Bank\\ \\(Asia\\)\\ Corporation\\ Limited"
+      ],
+      "ok": true
+    },
+    {
+      "id": "hkma-registro-ccb",
+      "url": "https://vpr.hkma.gov.hk/eng/regulatory-resources/registers/register-of-ais-and-lros/info/100015",
+      "horaUtc": "2026-12-17T10:17:55Z",
+      "copia": "fuentes/hkma-registro-ccb.txt",
+      "sha256": "cddc60e735a3a8ba3cf205db364371b646c63b97273ef88f980656c75a890437",
+      "comprobaciones": [
+        "CHINA\\ CONSTRUCTION\\ BANK\\ \\(ASIA\\)\\ CORPORATION\\ LIMITED",
+        "Status\\ Licensed\\ Bank"
+      ],
+      "ok": true
+    },
+    {
+      "id": "wavist-recap",
+      "url": "https://wavist.io/blog/soneium-grand-premiere-recap-bringing-k-pops-live-business-onchain-c5a3157d",
+      "horaUtc": "2026-12-17T10:18:02Z",
+      "copia": "fuentes/wavist-recap.txt",
+      "sha256": "037b2768b621c8a41ec8ae1e042d836d7fcbe99b94c6f21eb13fde1ea5821623",
+      "comprobaciones": [
+        "WAVIST,\\ operated\\ by\\ Pledge\\ Inc\\.,\\ a\\ DayOneDream\\ company,\\ is\\ the\\ platform\\ through\\ which\\ DayOneDream\\ brings\\ its\\ K\\-pop\\ IP\\ onchain\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "wavist-cierre",
+      "url": "https://wavist.io/blog/fully-subscribed-in-3-days-the-first-k-pop-ip-bond-on-soneium-closes-bd5585b4",
+      "horaUtc": "2026-12-17T10:18:07Z",
+      "copia": "fuentes/wavist-cierre.txt",
+      "sha256": "8b8691c193586b955da00ee37dbc7cc61dfe8efa8f439efa876ab62c90a9c657",
+      "comprobaciones": [
+        "On\\ November\\ 17,\\ the\\ first\\ K\\-pop\\ IP\\ Bond\\ went\\ live\\ on\\ Soneium\\.\\ Three\\ days\\ later,\\ it\\ was\\ closed:\\ fully\\ subscribed,\\ funded,\\ and\\ issued\\ onchain\\.",
+        "Deals\\ on\\ this\\ site\\ are\\ not\\ registered\\ under\\ the\\ U\\.S\\.\\ Securities\\ Act\\ of\\ 1933\\ and\\ are\\ offered\\ only\\ outside\\ the\\ United\\ States\\ under\\ Regulation\\ S\\.",
+        "Residents\\ of\\ Korea\\ may\\ not\\ subscribe\\ to\\ deals\\ on\\ this\\ site\\.",
+        "WAVIST\\ does\\ not\\ sell\\ or\\ broker\\ securities;\\ offerings\\ are\\ made\\ only\\ by\\ the\\ issuer\\ through\\ its\\ own\\ offering\\ documents\\.",
+        "RWA\\ investments\\ carry\\ the\\ risk\\ of\\ loss\\ of\\ principal\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "soneium-kpop",
+      "url": "https://soneium.org/en/blog/k-pop-ip-onchain/",
+      "horaUtc": "2026-12-17T10:18:12Z",
+      "copia": "fuentes/soneium-kpop.txt",
+      "sha256": "6290337fdfa3005d9a6b4b1eccd541fd619694313636710da4b7dd2595f5fca0",
+      "comprobaciones": [
+        "DayOneDream’s\\ K\\-pop\\ IP\\ tokenization\\ platform"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bx-obra",
+      "url": "https://app.binaryx.com/construction",
+      "horaUtc": "2026-12-17T10:18:20Z",
+      "copia": "fuentes/bx-obra.txt",
+      "sha256": "23f4ab2385d7e6ce5dca58bc074f31b01d00f60aad3cb19610e8e22d6351c3ca",
+      "comprobaciones": [
+        "Construction\\ Properties",
+        "Indonesia,\\ Bingin,\\ Uluwatu\\ La\\ Casa\\ Española\\ villa\\ 4\\ Funds\\ collected:\\ 41\\.74%"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bx-alquiler",
+      "url": "https://app.binaryx.com/rental",
+      "horaUtc": "2026-12-17T10:17:14Z",
+      "copia": "fuentes/bx-alquiler.txt",
+      "sha256": "078c8967ff76e99c31765dfac30b66d61a6dc8c9c4726a34b396932124cb191a",
+      "comprobaciones": [
+        "Rental\\ Properties"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bx-spot",
+      "url": "https://app.binaryx.com/spot",
+      "horaUtc": "2026-12-17T10:17:20Z",
+      "copia": "fuentes/bx-spot.txt",
+      "sha256": "52fec3f785ed586ad48a59b29256b1f9965761cbe86fda96c0a2f9ce50376470",
+      "comprobaciones": [
+        "Markets\\ Buy\\ and\\ sell\\ shares\\ of\\ real\\-estate\\ properties\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "bx-terminos",
+      "url": "https://binaryx.com/terms-of-use",
+      "horaUtc": "2026-12-17T10:17:25Z",
+      "copia": "fuentes/bx-terminos.txt",
+      "sha256": "cf96362176a9deea0a9dab3ac579fbb62d434ca19008a8452110c528562e3c99",
+      "comprobaciones": [
+        "is\\ registered\\ and\\ operates\\ under\\ the\\ laws\\ of\\ the\\ United\\ States,\\ Wyoming\\.",
+        "Company\\ legal\\ name:\\ Binaryx\\ Protocol\\ DAO\\ LLC"
+      ],
+      "ok": true
+    },
+    {
+      "id": "bx-riesgos-md",
+      "url": "https://guide.binaryx.com/construction-investments/risks.md",
+      "horaUtc": "2026-12-17T10:21:01Z",
+      "copia": "fuentes/bx-riesgos-md.txt",
+      "sha256": "bbec75eba2503e8b18466347b6f9766d18ef9c46ad7fb0b753a2e67c84917297",
+      "comprobaciones": [
+        "The\\ developer\\ may\\ delay\\ or\\ cancel\\ construction\\.",
+        "Market\\ factors\\ may\\ reduce\\ the\\ value\\ of\\ the\\ property\\."
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 371 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-17.json (reutiliza el contraste de la entrega 2026-12-16, de esta mañana, y suma las 4 fuentes nuevas)."
+}

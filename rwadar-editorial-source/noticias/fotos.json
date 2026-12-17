@@ -2529,6 +2529,30 @@
      "sha256": "fc6598de12b70292ee69b20caae5f18ae7e17752fcfc7ba21558e0537b2e2793"
     }
    }
+  },
+  "seul-oficinas-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "torres de oficinas de cristal y piedra del centro de Seúl vistas desde una plaza con árboles, una mañana despejada",
+   "prompt": "Modern glass and stone office towers in central Seoul seen from a quiet plaza with trees, clear morning, empty paths, plain facades",
+   "semilla": 4101,
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "pagos-stablecoins"
+   ],
+   "bytes": 144634,
+   "sha256": "0eeff574a3e7eff5ff553a7fbbc1fb6f9ff07353d9d242dbcea69e7133f9e896",
+   "variantes": {
+    "480": {
+     "bytes": 28048,
+     "sha256": "23a8b1ebd42138271620a3e4433167e56c502a75acfa5a9f10ddd568335fe6d4"
+    },
+    "960": {
+     "bytes": 82814,
+     "sha256": "e06369d2ec04f18c5b2d20b2333c934a54b250158a84472eeac7d4a42597dd6c"
+    }
+   }
   }
  }
 }

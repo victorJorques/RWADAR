@@ -1,4 +1,4 @@
-// Entrega «2026-12-16» (el comprobador de la 2026-12-15, con el radar publicado de la 2026-12-15) · comprueba, con las mismas reglas que actualizar-catalogo.mjs, que cada una de las fuentes del
+// Entrega «2026-12-17» (el comprobador de la 2026-12-16, con el radar publicado de la 2026-12-16.3) · comprueba, con las mismas reglas que actualizar-catalogo.mjs, que cada una de las fuentes del
 // radar capturadas HOY (12/12/2026) sigue diciendo lo que respalda (data/comprobaciones-fuentes.json). Solo lee archivos
 // locales: la captura (node rwadar-app/capturar-fuentes.mjs 2026-12-11 capturas.json) y las copias de fuentes/.
 //
@@ -15,12 +15,12 @@ import { fileURLToPath } from 'node:url';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const APP = path.resolve(DIR, '../../..');
-const FECHA = '2026-12-16';
+const FECHA = '2026-12-17';
 const capturas = process.argv[2];
 if (!capturas) throw new Error('Uso: comprobar-radar.mjs capturas.json');
 const CAP = JSON.parse(fs.readFileSync(capturas, 'utf8'));
 const COMPROBACIONES = JSON.parse(fs.readFileSync(path.join(APP, 'data', 'comprobaciones-fuentes.json'), 'utf8')).fuentes;
-const radar = JSON.parse(fs.readFileSync(path.join(APP, 'data', 'verificaciones', '2026-12-15-v2', 'radar-canonico-26.json'), 'utf8'));
+const radar = JSON.parse(fs.readFileSync(path.join(APP, 'data', 'verificaciones', '2026-12-16.3-v2', 'radar-canonico-26.json'), 'utf8'));
 // Cambios de fuente comprobados a mano hoy (cambios-radar.json): se contrasta la página nueva.
 const CAMBIOS = JSON.parse(fs.readFileSync(path.join(DIR, 'cambios-radar.json'), 'utf8'));
 for (const f of radar.fuentes) {

@@ -1,0 +1,123 @@
+{
+ "radar-adgm-btech": {
+  "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+  "horaUtc": "2026-12-17T10:39:37Z",
+  "http": 200,
+  "archivo": "fuentes/radar-adgm-btech.txt",
+  "sha256": "ab8c0082c32c084eb9e91d9ba6427015afeb44e1c6c884119bd5cd64578da146",
+  "nota": "texto visible con Chromium, sin sesión, tras buscar «BTech Holdings Limited» en el buscador de la página"
+ },
+ "radar-blocksquare-terms": {
+  "url": "https://blocksquare.io/",
+  "horaUtc": "2026-12-17T10:44:49Z",
+  "http": 200,
+  "archivo": "fuentes/radar-blocksquare-terms.txt",
+  "sha256": "4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-blocksquare-web": {
+  "url": "https://blocksquare.io/",
+  "horaUtc": "2026-12-17T10:44:54Z",
+  "http": 200,
+  "archivo": "fuentes/radar-blocksquare-web.txt",
+  "sha256": "4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-17T10:38:18Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-duk.txt",
+  "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-colb-web": {
+  "url": "https://www.colb.finance/",
+  "horaUtc": "2026-12-17T10:38:23Z",
+  "http": 200,
+  "archivo": "fuentes/radar-colb-web.txt",
+  "sha256": "127361a62e796df03158095c5cf76084dcaadd604406c79bbf0c1e31d5fa5721",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-grbenji": {
+  "url": "https://www.ex.io/en/rwa-market/product/grBENJI",
+  "horaUtc": "2026-12-17T10:42:52Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-grbenji.txt",
+  "sha256": "642bcfd105c7e46e5ba5e792863b5c689488feb3310fb8fb97ce4789debb9bc0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-tkusd": {
+  "url": "https://www.ex.io/en/rwa-market/product/TKUSD",
+  "horaUtc": "2026-12-17T10:42:05Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-tkusd.txt",
+  "sha256": "5754a31c8f8c040af903d151ece7964a62dbd6065067896b2ebf18049ae21b89",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-goidr-preguntas": {
+  "url": "https://goidr.co.id/faq",
+  "horaUtc": "2026-12-17T10:38:30Z",
+  "http": 200,
+  "archivo": "fuentes/radar-goidr-preguntas.txt",
+  "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-17T10:38:35Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-c16-emision.txt",
+  "sha256": "6d0a9063024d2b303e8016a59cfe70b43566fc44a7804ebcd8de00d5e22cc46b",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "1ec0c7ca989e95b0707f530e0858c4972b3a57300c5c24de5e8d39daf29c7f12"
+ },
+ "radar-kucoin-anuncio-xstocks": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+  "horaUtc": "2026-12-17T10:38:41Z",
+  "http": 200,
+  "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+  "sha256": "19d0031676bb8f734d686453247e4e00babe0afceb68c419c2ab10f933597a06",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-nexbridge-rid-da": {
+  "url": "https://sv.nexbridge.finance/issuances/RID%20(ENG)%20-%20DA%20Series%20Apr%202026.pdf",
+  "horaUtc": "2026-12-17T10:38:58Z",
+  "http": 200,
+  "archivo": "fuentes/radar-nexbridge-rid-da.txt",
+  "sha256": "3bfad1b0f108624b1c6862ce487a72f9c398205db075fc2d4d16c9aa47af3e50",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "radar-paxg-occ": {
+  "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+  "horaUtc": "2026-12-17T10:38:42Z",
+  "http": 200,
+  "archivo": "fuentes/radar-paxg-occ.txt",
+  "sha256": "fc5259b6f9cb019f7250bdf4767c23bcf6b80564ff892c5320a0869222c5ac76",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "radar-pdax-bonds": {
+  "url": "https://pdax.ph/bonds/",
+  "horaUtc": "2026-12-17T10:38:48Z",
+  "http": 200,
+  "archivo": "fuentes/radar-pdax-bonds.txt",
+  "sha256": "4288d57cd2b43f8bbe893616f177ff04b0ca138de65b75f1a0ebef12306cbca0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-plume-web": {
+  "url": "https://plume.org/",
+  "horaUtc": "2026-12-17T10:38:53Z",
+  "http": 200,
+  "archivo": "fuentes/radar-plume-web.txt",
+  "sha256": "71c7b85cf58f80057d6cd7d9fac7f8024d3da7546b4e1e928e31def28669717e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-tribe-web": {
+  "url": "https://tribeinvest.co/",
+  "horaUtc": "2026-12-17T10:38:57Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tribe-web.txt",
+  "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

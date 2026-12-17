@@ -79,14 +79,6 @@
   "sha256": "8d4cd90f49b90c6c74ba3b596471c8566a42e5939dd5fb4570226968c9ad3aa5",
   "nota": "texto visible con Chromium, sin sesión"
  },
- "stac-ficha": {
-  "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
-  "horaUtc": "2026-12-17T10:17:28Z",
-  "http": 200,
-  "archivo": "fuentes/stac-ficha.txt",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "nota": "texto visible con Chromium, sin sesión"
- },
  "stac-lanzamiento": {
   "url": "https://investors.securitize.io/news/news-details/2025/Securitize-Launches-Tokenized-AAA-CLO-Fund-with-Services-Provided-by-BNY-Bringing-Institutional-Structured-Credit-Onchain-10-29-2025/default.aspx",
   "horaUtc": "2026-12-17T10:17:33Z",

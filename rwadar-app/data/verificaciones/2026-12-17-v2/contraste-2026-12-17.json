@@ -1,0 +1,184 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-17",
+  "etiqueta": "2026-12-17",
+  "revisionAnterior": "2525cfac-128d-8ef0-d1ad-205aaecb5f21",
+  "revisionNueva": "cd863609-8712-38c0-4505-30d6eb5aeb12",
+  "decision": "Investigación V2 del 17/12/2026 de la dirección: entran 3 plataformas en el radar (CCB Asia · Ensemble TX, WAVIST y Binaryx) y 3 ofertas (TOHKN US Public Markets, STAC y HLSCOPE de Securitize), se releen las tres fichas de Spiko, IROXX, HINC y Kraken xStocks, y el radar se comprueba entero. Por orden de la dirección, el texto de Hausera deja de nombrar Cartagena 16, retirada del catálogo el 17/12. Las villas de Binaryx no entran como ofertas (sin mínimo efectivo ni salida en fuente pública); Coinbase, Liqi y mTBILL no se pudieron leer (403) y no se elude.",
+  "archivos": {
+    "altas.json": "a76bbbeb0f69c787061b149e842fd4e7066f4e66ad2cd39ab2678025949c5542",
+    "cambios-radar.json": "68727e222b42a6cca293437218e1dd7965f2eb74e7e7f40f554445d7a347f3d4",
+    "radar-contraste-2026-12-17.json": "7dfa5ff11e17d5fc405c155cd5cb99bb9989510dd4049e7e47a042fae97d8dd0",
+    "fuentes/lecturas-buscador.json": "4377da4949c22997a26a0294095c7840f0086e71c348596b13b1e63cbbd83f67",
+    "fuentes/lecturas-curl.json": "3bb9f0e9ce6d99eb65b6469bd6c257449c47f07c0c3b83a2dda4fc8179dc49ca",
+    "fuentes/lecturas-fichas.json": "9dcf03fff8617f65368d89dc19240071649d6b39ab4f2c7c87874362c1fe1065",
+    "fuentes/lecturas-noticias.json": "00e41416479fcdd7d7302ae815058a7a0505b2885cb320e5f1f07edc610e00fa",
+    "fuentes/lecturas-ofertas.json": "38f0a07f5598ff357c75490bdfe7d416ad637296ef7103ea01f0f6534013bd2a",
+    "fuentes/lecturas-plataformas.json": "d216ded54d6d163c3561b99eafa0bbe60bdb440ed8a1a26a216ad710e1996ff7",
+    "fuentes/lecturas-radar-2026-12-17.json": "3a63e186d58b2026f6ce7da7990480c6e1b347726cd396d1e67a12fc39d2b87c",
+    "fuentes/lecturas-radar-curl.json": "912f32d8af9a43407348d62f20e9ec167a8f5fe95872a8efe96e377215d69af2",
+    "fuentes/lecturas-radar-manual.json": "e53db24b19596a6e4376cbe040e6d9d629e849fedc0b0d9c78be75af475628ab",
+    "fuentes/lecturas-releidas.json": "e893020cd131c628354cab0594738d028505ace1446fac44bd28189a22864a77"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "ccb-asia-ensemble-tx",
+      "wavist",
+      "binaryx"
+    ],
+    "ofertas": [
+      "tohkn-us-public-markets",
+      "securitize-stac",
+      "securitize-hlscope"
+    ]
+  },
+  "actualizaciones": [
+    "superstate-invesco-iroxx",
+    "securitize-hinc",
+    "kraken-xstocks",
+    "spiko-smart-cash-dolar",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar"
+  ],
+  "notas": {
+    "superstate-invesco-iroxx": "Cifras a 15/12/2026: patrimonio de 4.884.430 USD (antes 4.883.907) y 3,87 % SEC a 7 días (3,67 % sin la renuncia). Condiciones, sin cambios.",
+    "securitize-hinc": "Corrige los papeles: Securitize Capital es el asesor y Neuberger Berman el subasesor. Aviso de su llegada a Injective (16/12/2026).",
+    "kraken-xstocks": "Amplía el alcance: desde el 16/12/2026, también más de 280 empresas de Reino Unido, la UE y Hong Kong, en el horario de su bolsa. El mínimo de 1 € y la venta en España siguen siendo los de la página europea, que solo enseña las de EE. UU.",
+    "spiko-smart-cash-dolar": "Rendimiento anualizado a 30 días 4,37 % → 4,65 %, con el valor liquidativo del 11/12 (1,031528 $) → 16/12/2026 (1,031914 $); deja de describirse como el tipo diario que paga el banco del swap. Página de datos y API pública de Spiko.",
+    "spiko-letras-del-tesoro-euro": "Rentabilidad a 30 días 2,45 % → 2,46 % (Spiko la da a 30 días: «31 días» pasa a «30 días»), con el valor liquidativo del 13/12 (1,06499 €) → 16/12/2026 (1,065204 €). Página de datos y API pública de Spiko.",
+    "spiko-letras-del-tesoro-dolar": "Rentabilidad a 30 días en dólares 3,84 % → 3,88 % («31 días» pasa a «30 días»), con el valor liquidativo del 11/12 (1,106028 $) → 16/12/2026 (1,106587 $). Página de datos y API pública de Spiko."
+  },
+  "descartes": {
+    "binaryx-la-casa-espanola-villa-4": "Su ficha en Binaryx enseña la captación de la obra, pero ninguna fuente pública da el mínimo efectivo (la guía habla de un saldo de 500 USDT y otro precio por fracción) ni la salida: sin esas dos, la ficha no se puede montar. Entra Binaryx como plataforma.",
+    "binaryx-roots-villa-4": "Lo mismo que La Casa Española Villa 4: sin mínimo efectivo ni salida en fuente pública. Entra Binaryx como plataforma.",
+    "liqi-creditos-empresas": "tokens.liqi.com.br volvió a responder 403 el 17/12/2026. No se elude: la ficha venció el 16/12 y sigue sin cifras.",
+    "mtbill": "midas.app y docs.midas.app respondieron 403 el 17/12/2026. No se elude: la ficha venció el 16/12 y sigue sin cifras.",
+    "coinbase-tokenized-stocks": "coinbase.com/tokenize y el blog de Coinbase respondieron 403 el 17/12/2026: la plataforma no entra sin leer su fuente. Los diez folletos del 17/12 en ADGM van como noticia."
+  },
+  "retiradas": [],
+  "cierres": {},
+  "cambiosRadar": [
+    "bitwise-onchain",
+    "chinaamc-hk",
+    "nexbridge",
+    "plume",
+    "panthertrade",
+    "amina-bank",
+    "norvault",
+    "polymesh",
+    "hausera"
+  ],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": true,
+  "lecturasNoValidas": [
+    {
+      "id": "cb-ishares",
+      "url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "cb-tokenize",
+      "url": "https://www.coinbase.com/tokenize",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "liqi-tokens",
+      "url": "https://tokens.liqi.com.br/tokens",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "midas-mtbill",
+      "url": "https://midas.app/mtbill",
+      "http": 403,
+      "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+    },
+    {
+      "id": "scope-tron",
+      "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Launches-Private-Credit-Fund-on-TRON-Blockchain/default.aspx",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "stac-lanzamiento",
+      "url": "https://investors.securitize.io/news/news-details/2025/Securitize-Launches-Tokenized-AAA-CLO-Fund-with-Services-Provided-by-BNY-Bringing-Institutional-Structured-Credit-Onchain-10-29-2025/default.aspx",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "liqi-tokens",
+      "url": "https://tokens.liqi.com.br/tokens",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "midas-mtbill",
+      "url": "https://midas.app/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "midas-mtbill-docs",
+      "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "scope-2023",
+      "url": "https://investors.securitize.io/news/news-details/2023/Securitize-Expands-Access-to-Hamilton-Lanes-SCOPE-Fund-05-04-2023/default.aspx",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "scope-tron",
+      "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Launches-Private-Credit-Fund-on-TRON-Blockchain/default.aspx",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "stac-lanzamiento",
+      "url": "https://investors.securitize.io/news/news-details/2025/Securitize-Launches-Tokenized-AAA-CLO-Fund-with-Services-Provided-by-BNY-Bringing-Institutional-Structured-Credit-Onchain-10-29-2025/default.aspx",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "stac-solana",
+      "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Expands-STAC-Tokenized-AAA-CLO-Fund-to-Solana/default.aspx",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "cb-ishares",
+      "url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "cb-tokenize",
+      "url": "https://www.coinbase.com/tokenize",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "r17",
+      "url": "https://geco.amf-france.org/back-office/document/download/438274",
+      "http": 0,
+      "nota": "error: page.goto: Download is starting"
+    },
+    {
+      "id": "r23",
+      "url": "https://sppdownloaddocumentservice.l-p-a.com/api/DownloadDocument/UPI/CH1588667217/BF%20Final%20Terms%20AND%20Summary%20(PDF)",
+      "http": 0,
+      "nota": "error: page.goto: Download is starting"
+    }
+  ],
+  "colecciones": {
+    "principales": 51,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-17T10:15:49Z – 2026-12-17T10:15:53Z"
+}

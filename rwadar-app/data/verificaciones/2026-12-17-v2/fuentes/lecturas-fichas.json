@@ -55,14 +55,6 @@
   "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36",
   "nota": "texto visible con Chromium, sin sesión"
  },
- "securitize-hinc": {
-  "url": "https://securitize.io/hinc",
-  "horaUtc": "2026-12-17T10:17:44Z",
-  "http": 200,
-  "archivo": "fuentes/securitize-hinc.txt",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "nota": "texto visible con Chromium, sin sesión"
- },
  "spiko-eutbl": {
   "url": "https://data.spiko.io/eutbl/",
   "horaUtc": "2026-12-17T10:17:30Z",

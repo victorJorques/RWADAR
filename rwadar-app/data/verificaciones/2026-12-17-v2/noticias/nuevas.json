@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hitachi-datachain-privacidad-tokio",
+  "fecha": "2026-12-17",
+  "seccion": "hoy",
+  "categoria": "mercado",
+  "ambito": "Mundo",
+  "titulo": "¿Quién ve tus pagos en cadena? Hitachi entra en el debate",
+  "resumen": "Datachain anunció el 17/12 que Hitachi patrocinará el encuentro sobre seguridad y privacidad de las stablecoins y los depósitos en token que organiza con au Coincheck Digital Assets el 22/12 en Tokio, y que participará en su mesa redonda. Es gratis, con inscripción aprobada, para unas 200 personas.",
+  "porQueImporta": "Es un patrocinio, no un producto, una norma ni un acuerdo: el encuentro ya estaba anunciado. Hablarán la agencia financiera de Japón, bancos como SMBC y empresas como Progmat y JPYC de cómo usar dinero en cadena sin exponer datos.",
+  "en": {
+   "titulo": "Who sees your on-chain payments? Hitachi joins the debate",
+   "resumen": "Datachain announced on 17/12 that Hitachi will sponsor the summit on security and privacy for stablecoins and tokenised deposits that it is co-hosting with au Coincheck Digital Assets on 22/12 in Tokyo, and will join its panel. Admission is free, with approved registration, for about 200 people.",
+   "porQueImporta": "This is a sponsorship, not a product, a rule or a deal: the summit had already been announced. Japan’s financial regulator, banks such as SMBC and firms such as Progmat and JPYC will discuss using on-chain money without exposing data.",
+   "tituloInformativo": "Datachain announces on 17/12 that Hitachi will sponsor the Japan Onchain Security & Privacy Summit on 22/12 in Tokyo"
+  },
+  "fuente": {
+   "nombre": "Datachain, anuncio del 17/12/2026",
+   "url": "https://www.datachain.jp/news/japan-onchain-security-privacy-summit-2026-hitachi-sponsor",
+   "tipo": "empresa"
+  },
+  "consultadaEl": "2026-12-17",
+  "tituloInformativo": "Datachain anuncia el 17/12 que Hitachi patrocinará la Japan Onchain Security & Privacy Summit del 22/12 en Tokio",
+  "imagen": "tokio-torres-oficinas"
+ },
+ {
+  "id": "kcci-corea-stablecoins-reservas-2026-12-17",
+  "fecha": "2026-12-17",
+  "seccion": "hoy",
+  "categoria": "regulacion",
+  "ambito": "Mundo",
+  "titulo": "Cámara coreana: reservas de stablecoins, aparte del emisor",
+  "resumen": "La Cámara de Comercio e Industria de Corea publicó el 17/12 un informe que compara las normas de EE. UU., la UE, Japón, Hong Kong, Singapur y el Reino Unido. Propone que el emisor de una stablecoin tenga activos líquidos por lo emitido o más, guarde las reservas aparte, devuelva su valor nominal y no pague intereses.",
+  "porQueImporta": "Es una propuesta de la Cámara para el debate de la ley coreana, no una norma aprobada ni una decisión del supervisor. También pide abrir por etapas los ETF de criptoactivos al contado y permitir las emisiones de tokens (ICO) con folleto.",
+  "en": {
+   "titulo": "Korean chamber wants stablecoin reserves kept apart",
+   "resumen": "The Korea Chamber of Commerce and Industry published a report on 17/12 comparing the rules of the US, the EU, Japan, Hong Kong, Singapore and the UK. It proposes that stablecoin issuers hold liquid assets worth at least what they issue, keep reserves separate, redeem at face value and pay no interest.",
+   "porQueImporta": "It is the Chamber’s proposal for the debate on Korea’s law, not an approved rule or a supervisor’s decision. It also calls for phasing in spot crypto ETFs and allowing token offerings (ICOs) with a disclosure document.",
+   "tituloInformativo": "The Korea Chamber of Commerce and Industry publishes on 17/12 a report comparing digital-asset rules in six markets"
+  },
+  "fuente": {
+   "nombre": "Cámara de Comercio e Industria de Corea, informe del 17/12/2026 (red de cámaras)",
+   "url": "https://yongincci.korcham.net/front/boardlink/boardlinkContentsView.do?boardId=13&contId=20120946534&menuId=5104",
+   "tipo": "organismo"
+  },
+  "consultadaEl": "2026-12-17",
+  "tituloInformativo": "La Cámara de Comercio e Industria de Corea publica el 17/12 un informe que compara las normas de criptoactivos de seis mercados",
+  "imagen": "seul-oficinas-dia"
+ },
+ {
+  "id": "okx-siete-unified-tokenized-stocks-calendario",
+  "fecha": "2026-12-16",
+  "seccion": "hoy",
+  "categoria": "producto",
+  "ambito": "Mundo",
+  "titulo": "Bilibili ya se negocia en token en OKX: no eres accionista",
+  "resumen": "Actualizado el 17/12: el registro público de OKX ya muestra operaciones de ese día con xKUAISHOU, xBILI y xCRML (Critical Metals) contra USDT. xMEITUAN, xDIS, xDJT e xILMN siguen programados para el 18/12. OKX publicó el calendario el 16/12; se apoyan en xStocks, de Payward.",
+  "porQueImporta": "Siguen el precio de la acción, pero OKX avisa de que no dan la propiedad de la empresa ni derecho a voto. No se ofrecen a personas de EE. UU. y la disponibilidad depende del país: España no consta.",
+  "en": {
+   "titulo": "Bilibili now trades as a token on OKX, but not as a share",
+   "resumen": "Updated 17/12: OKX’s public trade record already shows trades that day in xKUAISHOU, xBILI and xCRML (Critical Metals) against USDT. xMEITUAN, xDIS, xDJT and xILMN remain scheduled for 18/12. OKX published the calendar on 16/12; they are powered by Payward’s xStocks.",
+   "porQueImporta": "They track the share price, but OKX warns they give no ownership of the company and no voting rights. They are not offered to US persons and availability depends on the country: Spain is not stated.",
+   "tituloInformativo": "OKX records trades on 17/12 in xKUAISHOU, xBILI and xCRML; four more are scheduled for 18/12"
+  },
+  "fuente": {
+   "nombre": "OKX, aviso del 16/12/2026 y operaciones del 17/12/2026",
+   "url": "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+   "tipo": "empresa"
+  },
+  "consultadaEl": "2026-12-17",
+  "tituloInformativo": "OKX registra el 17/12 operaciones con xKUAISHOU, xBILI y xCRML; otros cuatro, programados para el 18/12",
+  "imagen": "sala-mercados-dia"
+ }
+]

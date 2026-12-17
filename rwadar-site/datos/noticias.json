@@ -1,12 +1,81 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-16",
+  "actualizadoEl": "2026-12-17",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
-      "id": "binance-bstocks-byd-gigadevice-pop-mart",
+      "id": "hitachi-datachain-privacidad-tokio",
+      "fecha": "2026-12-17",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "¿Quién ve tus pagos en cadena? Hitachi entra en el debate",
+      "resumen": "Datachain anunció el 17/12 que Hitachi patrocinará el encuentro sobre seguridad y privacidad de las stablecoins y los depósitos en token que organiza con au Coincheck Digital Assets el 22/12 en Tokio, y que participará en su mesa redonda. Es gratis, con inscripción aprobada, para unas 200 personas.",
+      "porQueImporta": "Es un patrocinio, no un producto, una norma ni un acuerdo: el encuentro ya estaba anunciado. Hablarán la agencia financiera de Japón, bancos como SMBC y empresas como Progmat y JPYC de cómo usar dinero en cadena sin exponer datos.",
+      "en": {
+        "titulo": "Who sees your on-chain payments? Hitachi joins the debate",
+        "resumen": "Datachain announced on 17/12 that Hitachi will sponsor the summit on security and privacy for stablecoins and tokenised deposits that it is co-hosting with au Coincheck Digital Assets on 22/12 in Tokyo, and will join its panel. Admission is free, with approved registration, for about 200 people.",
+        "porQueImporta": "This is a sponsorship, not a product, a rule or a deal: the summit had already been announced. Japan’s financial regulator, banks such as SMBC and firms such as Progmat and JPYC will discuss using on-chain money without exposing data.",
+        "tituloInformativo": "Datachain announces on 17/12 that Hitachi will sponsor the Japan Onchain Security & Privacy Summit on 22/12 in Tokyo"
+      },
+      "fuente": {
+        "nombre": "Datachain, anuncio del 17/12/2026",
+        "url": "https://www.datachain.jp/news/japan-onchain-security-privacy-summit-2026-hitachi-sponsor",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-17",
+      "tituloInformativo": "Datachain anuncia el 17/12 que Hitachi patrocinará la Japan Onchain Security & Privacy Summit del 22/12 en Tokio"
+    },
+    {
+      "id": "kcci-corea-stablecoins-reservas-2026-12-17",
+      "fecha": "2026-12-17",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Cámara coreana: reservas de stablecoins, aparte del emisor",
+      "resumen": "La Cámara de Comercio e Industria de Corea publicó el 17/12 un informe que compara las normas de EE. UU., la UE, Japón, Hong Kong, Singapur y el Reino Unido. Propone que el emisor de una stablecoin tenga activos líquidos por lo emitido o más, guarde las reservas aparte, devuelva su valor nominal y no pague intereses.",
+      "porQueImporta": "Es una propuesta de la Cámara para el debate de la ley coreana, no una norma aprobada ni una decisión del supervisor. También pide abrir por etapas los ETF de criptoactivos al contado y permitir las emisiones de tokens (ICO) con folleto.",
+      "en": {
+        "titulo": "Korean chamber wants stablecoin reserves kept apart",
+        "resumen": "The Korea Chamber of Commerce and Industry published a report on 17/12 comparing the rules of the US, the EU, Japan, Hong Kong, Singapore and the UK. It proposes that stablecoin issuers hold liquid assets worth at least what they issue, keep reserves separate, redeem at face value and pay no interest.",
+        "porQueImporta": "It is the Chamber’s proposal for the debate on Korea’s law, not an approved rule or a supervisor’s decision. It also calls for phasing in spot crypto ETFs and allowing token offerings (ICOs) with a disclosure document.",
+        "tituloInformativo": "The Korea Chamber of Commerce and Industry publishes on 17/12 a report comparing digital-asset rules in six markets"
+      },
+      "fuente": {
+        "nombre": "Cámara de Comercio e Industria de Corea, informe del 17/12/2026 (red de cámaras)",
+        "url": "https://yongincci.korcham.net/front/boardlink/boardlinkContentsView.do?boardId=13&contId=20120946534&menuId=5104",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-17",
+      "tituloInformativo": "La Cámara de Comercio e Industria de Corea publica el 17/12 un informe que compara las normas de criptoactivos de seis mercados"
+    },
+    {
+      "id": "okx-siete-unified-tokenized-stocks-calendario",
       "fecha": "2026-12-16",
       "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Bilibili ya se negocia en token en OKX: no eres accionista",
+      "resumen": "Actualizado el 17/12: el registro público de OKX ya muestra operaciones de ese día con xKUAISHOU, xBILI y xCRML (Critical Metals) contra USDT. xMEITUAN, xDIS, xDJT e xILMN siguen programados para el 18/12. OKX publicó el calendario el 16/12; se apoyan en xStocks, de Payward.",
+      "porQueImporta": "Siguen el precio de la acción, pero OKX avisa de que no dan la propiedad de la empresa ni derecho a voto. No se ofrecen a personas de EE. UU. y la disponibilidad depende del país: España no consta.",
+      "en": {
+        "titulo": "Bilibili now trades as a token on OKX, but not as a share",
+        "resumen": "Updated 17/12: OKX’s public trade record already shows trades that day in xKUAISHOU, xBILI and xCRML (Critical Metals) against USDT. xMEITUAN, xDIS, xDJT and xILMN remain scheduled for 18/12. OKX published the calendar on 16/12; they are powered by Payward’s xStocks.",
+        "porQueImporta": "They track the share price, but OKX warns they give no ownership of the company and no voting rights. They are not offered to US persons and availability depends on the country: Spain is not stated.",
+        "tituloInformativo": "OKX records trades on 17/12 in xKUAISHOU, xBILI and xCRML; four more are scheduled for 18/12"
+      },
+      "fuente": {
+        "nombre": "OKX, aviso del 16/12/2026 y operaciones del 17/12/2026",
+        "url": "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-17",
+      "tituloInformativo": "OKX registra el 17/12 operaciones con xKUAISHOU, xBILI y xCRML; otros cuatro, programados para el 18/12"
+    },
+    {
+      "id": "binance-bstocks-byd-gigadevice-pop-mart",
+      "fecha": "2026-12-16",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "BYD y Pop Mart ya tienen token en Binance: no son acciones",
@@ -29,7 +98,7 @@
     {
       "id": "coinbase-certificados-acciones-folletos-adgm",
       "fecha": "2026-12-16",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "regulacion",
       "ambito": "Mundo",
       "titulo": "Coinbase registra en Abu Dabi otros 10 tokens de acciones",
@@ -50,32 +119,9 @@
       "tituloInformativo": "ADGM registra el 16/12 al menos 10 folletos de certificados sobre acciones de Coinbase Onchain SPV Ltd"
     },
     {
-      "id": "okx-siete-unified-tokenized-stocks-calendario",
-      "fecha": "2026-12-16",
-      "seccion": "hoy",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Kuaishou y Meituan en token: OKX ya les pone fecha",
-      "resumen": "OKX publicó el 16/12 el calendario de siete tokens ligados a acciones. El 17/12 empiezan a negociarse xKUAISHOU, xBILI y xCRML; el 18/12, xMEITUAN, xDIS, xDJT y xILMN. El 16/12 solo se abrían los depósitos. Se apoyan en xStocks, de Payward.",
-      "porQueImporta": "Siguen el precio de la acción, pero OKX avisa de que no dan la propiedad de la empresa ni derecho a voto. No se ofrecen a personas de EE. UU. y la disponibilidad depende del país: España no consta.",
-      "en": {
-        "titulo": "Kuaishou and Meituan tokens: OKX sets the dates",
-        "resumen": "On 16/12 OKX published the calendar for seven tokens linked to shares. xKUAISHOU, xBILI and xCRML start trading on 17/12; xMEITUAN, xDIS, xDJT and xILMN on 18/12. Only deposits were due to open on 16/12. They are powered by Payward’s xStocks.",
-        "porQueImporta": "They track the share price, but OKX warns they give no ownership of the company and no voting rights. They are not offered to US persons and availability depends on the country: Spain is not stated.",
-        "tituloInformativo": "OKX announces on 16/12 the trading of seven Unified Tokenized Stocks for 17 and 18/12"
-      },
-      "fuente": {
-        "nombre": "OKX, aviso del 16/12/2026",
-        "url": "https://www.okx.com/en-us/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-16",
-      "tituloInformativo": "OKX anuncia el 16/12 la negociación de siete Unified Tokenized Stocks para el 17 y el 18/12"
-    },
-    {
       "id": "triple-a-anuncia-licencia-vara-dubai",
       "fecha": "2026-12-16",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "regulacion",
       "ambito": "Mundo",
       "titulo": "Pagos con stablecoins: Triple-A ya tiene licencia en Dubái",
@@ -98,7 +144,7 @@
     {
       "id": "mirae-hong-kong-maps-rwa-arena",
       "fecha": "2026-12-16",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "Mirae lleva fondos y notas en token a su app de Hong Kong",
@@ -121,7 +167,7 @@
     {
       "id": "hkex-hkma-margen-nocturno-ehkd",
       "fecha": "2026-12-15",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "Hong Kong usa su dólar digital para pagar garantías de noche",
@@ -144,7 +190,7 @@
     {
       "id": "tzero-circle-usdc-liquidacion-valores",
       "fecha": "2026-12-15",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "tZERO quiere liquidar valores en token con USDC: es un plan",
@@ -167,7 +213,7 @@
     {
       "id": "nyse-chainlink-datos-bursatiles",
       "fecha": "2026-12-15",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "Los precios de la Bolsa de Nueva York llegan a la cadena",
@@ -190,7 +236,7 @@
     {
       "id": "redstone-securitize-nav-poscuantico-testnet",
       "fecha": "2026-12-15",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "producto",
       "ambito": "Mundo",
       "titulo": "Fondos en token prueban firmas contra ordenadores cuánticos",
@@ -209,29 +255,6 @@
       },
       "consultadaEl": "2026-12-16",
       "tituloInformativo": "RedStone y Securitize lanzan el 15/12 datos de valor liquidativo con firma poscuántica en la red de pruebas de Ethereum"
-    },
-    {
-      "id": "blackrock-buidl-red-adi-chain",
-      "fecha": "2026-12-10",
-      "seccion": "hoy",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "El fondo en token de BlackRock llega a una red de Abu Dabi",
-      "resumen": "ADI Foundation anunció que BUIDL, el fondo de liquidez en dólares de BlackRock tokenizado por Securitize, ya funciona en ADI Chain, la red de Abu Dabi que liquida DDSC, la moneda estable en dírhams. Es el primer proyecto del acuerdo que BlackRock y ADI Foundation firmaron en diciembre de 2025.",
-      "porQueImporta": "Es el mismo fondo institucional en una red más: no cambia quién puede invertir ni abre una nueva suscripción. BUIDL invierte en efectivo, letras del Tesoro de EE. UU. y repos, y solo pueden tenerlo los inversores que Securitize admite.",
-      "en": {
-        "titulo": "BlackRock’s tokenised fund lands on an Abu Dhabi chain",
-        "resumen": "ADI Foundation announced that BUIDL, BlackRock’s US dollar liquidity fund tokenised by Securitize, is live on ADI Chain, the Abu Dhabi network that already settles DDSC, the dirham stablecoin. It is the anchor project of the agreement BlackRock and ADI Foundation signed in December 2025.",
-        "porQueImporta": "It is the same institutional fund on one more network: it does not change who can invest or open a new subscription. BUIDL invests in cash, US Treasury bills and repos, and only investors whitelisted by Securitize can hold it.",
-        "tituloInformativo": "ADI Foundation announces on 10/12 the launch of BlackRock’s BUIDL, tokenised by Securitize, on ADI Chain"
-      },
-      "fuente": {
-        "nombre": "ADI Foundation, comunicado del 10/12/2026 (Zawya)",
-        "url": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-16",
-      "tituloInformativo": "ADI Foundation anuncia el 10/12 el lanzamiento de BUIDL, el fondo de BlackRock tokenizado por Securitize, en ADI Chain"
     },
     {
       "id": "euroclear-banque-france-pythagore-neu-cp",
@@ -531,29 +554,6 @@
       },
       "consultadaEl": "2026-12-15",
       "tituloInformativo": "La OCC empieza el 14/12 a aceptar solicitudes y peticiones de dispensa de emisores de stablecoins de pago bajo la ley GENIUS"
-    },
-    {
-      "id": "tether-bloquea-3800-carteras-2026",
-      "fecha": "2026-12-14",
-      "seccion": "importante",
-      "categoria": "riesgo",
-      "ambito": "Mundo",
-      "titulo": "Tether bloqueó 3.800 carteras: tu USDT no es intocable",
-      "resumen": "Tether, emisor del USDT, publicó el 14/12 su balance de 2026 con las autoridades: en los últimos 12 meses bloqueó más de 3.800 carteras, y en total ha congelado más de 7.200 millones de dólares en USDT ligados sobre todo a fraudes y robos. Dice que coopera con más de 375 agencias de 76 países.",
-      "porQueImporta": "Son cifras de la propia empresa. Muestran que el emisor de un token puede congelarlo, también en monederos propios, cuando se lo piden las autoridades. Es una diferencia con el efectivo que conviene conocer.",
-      "en": {
-        "titulo": "Tether blocked 3,800 wallets: your USDT can be frozen",
-        "resumen": "Tether, issuer of USDT, published its 2026 year-end review with law enforcement on 14/12: over the past 12 months it blocked more than 3,800 wallets, and in total it has frozen more than 7.2 billion dollars in USDT, mainly linked to fraud and theft. It says it works with more than 375 agencies in 76 countries.",
-        "porQueImporta": "These are the company’s own figures. They show that a token issuer can freeze it, including in self-custodied wallets, when authorities ask. A difference from cash worth knowing.",
-        "tituloInformativo": "Tether publishes its 2026 review on 14/12: more than 3,800 wallets blocked in 12 months and more than 7.2 billion in USDT frozen in total"
-      },
-      "fuente": {
-        "nombre": "Tether, comunicado del 14/12/2026",
-        "url": "https://tether.io/news/tether-froze-more-than-3-7-billion-in-illicit-assets-in-2026-from-north-koreas-binance-hack-to-irans-sanctioned-wallets/",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-14",
-      "tituloInformativo": "Tether publica el 14/12 su balance de 2026: más de 3.800 carteras bloqueadas en 12 meses y más de 7.200 millones en USDT congelados en total"
     }
   ]
 }

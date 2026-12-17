@@ -1,0 +1,50 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "cd863609-8712-38c0-4505-30d6eb5aeb12",
+  "hash": "cd863609871238c0450530d6eb5aeb1297e47f39eeecedd9418035dc38f328ed",
+  "revisionAnterior": "2525cfac-128d-8ef0-d1ad-205aaecb5f21",
+  "hashRevisionAnterior": "2525cfac128d8ef0d1ad205aaecb5f21bf12a7fd21e7c867004dd0335469505a",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-17-v2/lectura-publica/",
+  "etiqueta": "2026-12-17",
+  "fechaRadar": "2026-12-17",
+  "revisionDocumental": "2026-12-17",
+  "plataformas": 174,
+  "ofertas": 79,
+  "colecciones": {
+    "principales": 51,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-18",
+  "nuevasAltas": 3,
+  "ofertasAltas": [
+    "tohkn-us-public-markets",
+    "securitize-stac",
+    "securitize-hlscope"
+  ],
+  "plataformasAltas": [
+    "ccb-asia-ensemble-tx",
+    "wavist",
+    "binaryx"
+  ],
+  "ofertasReleidas": [
+    "superstate-invesco-iroxx",
+    "securitize-hinc",
+    "kraken-xstocks",
+    "spiko-smart-cash-dolar",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cierres": {},
+  "radarComprobadoEntero": true,
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

@@ -1,0 +1,52 @@
+{
+ "fecha": "2026-12-17",
+ "nota": "Textos base del radar (public.plataformas) de Hausera y Norvault, del 17/12/2026. Antes = lo que servía producción el 17/12 por la mañana (lectura-publica/plataformas-v2.json); ahora = Hausera ya no nombra Cartagena 16 (retirada del catálogo el 17/12 por orden de la dirección) y Norvault cuenta en pasado el plazo cerrado el 11/12 y el cierre y la emisión programados para el 17/12. Cada literal está en su copia, con hora y SHA-256 en fuentes/lecturas-*.json. El inglés (ahoraEn) va a rwadar-editorial-source/plataformas/textos-en.json. Los bloques del radar de las dos cambian aparte, dentro del lote 2026-12-17 (cambios-radar.json). Generado por generar-52.py desde cambios-textos-publicos.json; no editar a mano.",
+ "plataformas": {
+  "hausera": {
+   "nota": {
+    "antes": "Promotora inmobiliaria de Cartagena que financia cada proyecto con obligaciones tokenizadas en Polygon, desde 100 €. Su próximo proyecto, Cartagena 16, abre la preventa el 16/12/2026.",
+    "ahora": "Promotora inmobiliaria de Cartagena que financia cada proyecto con obligaciones tokenizadas en Polygon, desde 100 €.",
+    "ahoraEn": "Real estate developer from Cartagena that funds each project with tokenised bonds on Polygon, from 100 €.",
+    "motivo": "Cartagena 16 salió del catálogo el 17/12/2026 por orden de la dirección: la nota deja de nombrarla como su próximo proyecto. Lo demás sigue en el documento de emisión leído hoy (valor nominal de 100 € y contrato en Polygon)."
+   },
+   "fuentes": [
+    "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj"
+   ],
+   "literales": [
+    {
+     "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+     "literal": "Dirección del Smart Contract (Polygon)"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+     "literal": "Valor nominal de cada valor"
+    }
+   ]
+  },
+  "norvault": {
+   "nota": {
+    "antes": "Emisor de Liechtenstein de notas tokenizadas ligadas a activos de arte. Su primera serie, Bacon Series 001, da exposición indirecta a acciones de Art Share 002 S.A. y se vende en la plataforma CanTra a minoristas de Alemania y Liechtenstein hasta el 11/12/2026.",
+    "ahora": "Emisor de Liechtenstein de notas tokenizadas ligadas a activos de arte. Su primera serie, Bacon Series 001, da exposición indirecta a acciones de Art Share 002 S.A.; se vendió en la plataforma CanTra a minoristas de Alemania y Liechtenstein hasta el 11/12/2026, y su cierre y emisión están programados para el 17/12/2026.",
+    "ahoraEn": "Liechtenstein issuer of tokenised notes linked to art assets. Its first series, Bacon Series 001, gives indirect exposure to shares of Art Share 002 S.A.; it was sold on the CanTra platform to retail investors in Germany and Liechtenstein until 11/12/2026, and its closing and issuance are scheduled for 17/12/2026.",
+    "motivo": "La nota decía «se vende … hasta el 11/12/2026», en presente, con el plazo ya cerrado. El comunicado leído hoy da el cierre del libro el 11/12 y el cierre inicial y la emisión programados para el 17/12/2026."
+   },
+   "fuentes": [
+    "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?lang=en&publisherId=90446"
+   ],
+   "literales": [
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?lang=en&publisherId=90446",
+     "literal": "the book now closing on Friday 11 December 2026"
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?lang=en&publisherId=90446",
+     "literal": "Scheduled Initial Closing / Issue Date 17 Dec 2026"
+    },
+    {
+     "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?lang=en&publisherId=90446",
+     "literal": "Retail offers of Notes, including exchange consideration, are made only in Germany and Liechtenstein"
+    }
+   ]
+  }
+ }
+}
