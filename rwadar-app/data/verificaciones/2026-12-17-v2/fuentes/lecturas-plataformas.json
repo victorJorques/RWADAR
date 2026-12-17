@@ -1,0 +1,130 @@
+{
+ "adgm-folletos-aprobados": {
+  "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+  "horaUtc": "2026-12-17T10:17:40Z",
+  "http": 200,
+  "archivo": "fuentes/adgm-folletos-aprobados.txt",
+  "sha256": "27cac7c7525b641755c7ebc9ef9fa1dc1392983a0ef3e8e2811d8a8d0de4cc1d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bx-alquiler": {
+  "url": "https://app.binaryx.com/rental",
+  "horaUtc": "2026-12-17T10:17:14Z",
+  "http": 200,
+  "archivo": "fuentes/bx-alquiler.txt",
+  "sha256": "078c8967ff76e99c31765dfac30b66d61a6dc8c9c4726a34b396932124cb191a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bx-spot": {
+  "url": "https://app.binaryx.com/spot",
+  "horaUtc": "2026-12-17T10:17:20Z",
+  "http": 200,
+  "archivo": "fuentes/bx-spot.txt",
+  "sha256": "52fec3f785ed586ad48a59b29256b1f9965761cbe86fda96c0a2f9ce50376470",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bx-terminos": {
+  "url": "https://binaryx.com/terms-of-use",
+  "horaUtc": "2026-12-17T10:17:25Z",
+  "http": 200,
+  "archivo": "fuentes/bx-terminos.txt",
+  "sha256": "cf96362176a9deea0a9dab3ac579fbb62d434ca19008a8452110c528562e3c99",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cb-ishares": {
+  "url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
+  "horaUtc": "2026-12-17T10:17:34Z",
+  "http": 403,
+  "archivo": "fuentes/cb-ishares.txt",
+  "sha256": "5ae7634e7a61e9b33d2140949eb7ac99636af17ffafe854b8fed08b016f6db53",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cb-tokenize": {
+  "url": "https://www.coinbase.com/tokenize",
+  "horaUtc": "2026-12-17T10:17:30Z",
+  "http": 403,
+  "archivo": "fuentes/cb-tokenize.txt",
+  "sha256": "436459ea2b80179a19d685320b62b12bb8a857ebfb2a9bbe30fa1c030deb22ae",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ccb-nota": {
+  "url": "https://www.asia.ccb.com/hongkong/doc/about_us/newsroom/20261102-press.pdf",
+  "horaUtc": "2026-12-17T10:17:42Z",
+  "http": 200,
+  "archivo": "fuentes/ccb-nota.txt",
+  "sha256": "23d70be8912a7a59a62f8cf294037ef0df27af613a2df604cdb5eedc4ad9bd99",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "hausera-oportunidades-17": {
+  "url": "https://hausera.io/oportunidades/",
+  "horaUtc": "2026-12-17T10:18:28Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-oportunidades-17.txt",
+  "sha256": "82c7b8dd6c4cbe0c8485b161f2d7c18ba286c0389d9fb6b3041dc64977522886",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hausera-terms-17": {
+  "url": "https://hausera.io/terms/",
+  "horaUtc": "2026-12-17T10:18:32Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-terms-17.txt",
+  "sha256": "22482d441af5c2cb77021372a9f9b47105fd07a63e58e3543836e717efc506aa",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hausera-web-17": {
+  "url": "https://hausera.io/",
+  "horaUtc": "2026-12-17T10:18:23Z",
+  "http": 200,
+  "archivo": "fuentes/hausera-web-17.txt",
+  "sha256": "f66fd48652705649e9de3bf53c657c063ca4060d0b04d2adb2ebe57be40c25d4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hkma-ensembletx": {
+  "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/",
+  "horaUtc": "2026-12-17T10:17:48Z",
+  "http": 200,
+  "archivo": "fuentes/hkma-ensembletx.txt",
+  "sha256": "89ab9ee29d8c6b9cd7a4966862d244a4ba4261fad9b800ba4ac9978bdc47d3b7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hkma-registro-ccb": {
+  "url": "https://vpr.hkma.gov.hk/eng/regulatory-resources/registers/register-of-ais-and-lros/info/100015",
+  "horaUtc": "2026-12-17T10:17:55Z",
+  "http": 200,
+  "archivo": "fuentes/hkma-registro-ccb.txt",
+  "sha256": "cddc60e735a3a8ba3cf205db364371b646c63b97273ef88f980656c75a890437",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "norvault-ritzau-17": {
+  "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?lang=en&publisherId=90446",
+  "horaUtc": "2026-12-17T10:18:18Z",
+  "http": 200,
+  "archivo": "fuentes/norvault-ritzau-17.txt",
+  "sha256": "2bab1c449c1ed114e48fb544d3d3b0130496a9c1b31963c26efec85e974afec3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "soneium-kpop": {
+  "url": "https://soneium.org/en/blog/k-pop-ip-onchain/",
+  "horaUtc": "2026-12-17T10:18:12Z",
+  "http": 200,
+  "archivo": "fuentes/soneium-kpop.txt",
+  "sha256": "6290337fdfa3005d9a6b4b1eccd541fd619694313636710da4b7dd2595f5fca0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "wavist-cierre": {
+  "url": "https://wavist.io/blog/fully-subscribed-in-3-days-the-first-k-pop-ip-bond-on-soneium-closes-bd5585b4",
+  "horaUtc": "2026-12-17T10:18:07Z",
+  "http": 200,
+  "archivo": "fuentes/wavist-cierre.txt",
+  "sha256": "8b8691c193586b955da00ee37dbc7cc61dfe8efa8f439efa876ab62c90a9c657",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "wavist-recap": {
+  "url": "https://wavist.io/blog/soneium-grand-premiere-recap-bringing-k-pops-live-business-onchain-c5a3157d",
+  "horaUtc": "2026-12-17T10:18:02Z",
+  "http": 200,
+  "archivo": "fuentes/wavist-recap.txt",
+  "sha256": "037b2768b621c8a41ec8ae1e042d836d7fcbe99b94c6f21eb13fde1ea5821623",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "bx-guia-fracciones-md": {
+  "url": "https://guide.binaryx.com/construction-investments/fractions-of-construction-properties-or-tokens.md",
+  "horaUtc": "2026-12-17T10:21:00Z",
+  "http": 200,
+  "archivo": "fuentes/bx-guia-fracciones-md.txt",
+  "sha256": "164c194355b0aab20748f1556f5bffb303b097155cf395ba37d13fddd6e88f83",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "bx-riesgos-md": {
+  "url": "https://guide.binaryx.com/construction-investments/risks.md",
+  "horaUtc": "2026-12-17T10:21:01Z",
+  "http": 200,
+  "archivo": "fuentes/bx-riesgos-md.txt",
+  "sha256": "bbec75eba2503e8b18466347b6f9766d18ef9c46ad7fb0b753a2e67c84917297",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "cb-ishares": {
+  "url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
+  "horaUtc": "2026-12-17T10:18:56Z",
+  "http": 403,
+  "archivo": "fuentes/cb-ishares.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "cb-tokenize": {
+  "url": "https://www.coinbase.com/tokenize",
+  "horaUtc": "2026-12-17T10:18:56Z",
+  "http": 403,
+  "archivo": "fuentes/cb-tokenize.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "liqi-tokens": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-17T10:18:57Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-tokens.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "midas-mtbill": {
+  "url": "https://midas.app/mtbill",
+  "horaUtc": "2026-12-17T10:18:58Z",
+  "http": 403,
+  "archivo": "fuentes/midas-mtbill.txt",
+  "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "scope-tron": {
+  "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Launches-Private-Credit-Fund-on-TRON-Blockchain/default.aspx",
+  "horaUtc": "2026-12-17T10:18:56Z",
+  "http": 403,
+  "archivo": "fuentes/scope-tron.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "securitize-hinc": {
+  "url": "https://securitize.io/hinc",
+  "horaUtc": "2026-12-17T10:18:57Z",
+  "http": 200,
+  "archivo": "fuentes/securitize-hinc.txt",
+  "sha256": "7b278d0ac25e0ef0b8e1016e10e639e0a5ad549d017efad50f5f917f3b7d0e4a",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "stac-ficha": {
+  "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+  "horaUtc": "2026-12-17T10:18:56Z",
+  "http": 200,
+  "archivo": "fuentes/stac-ficha.txt",
+  "sha256": "6dcc1a74b69d093fc8114c9aaa39bd606be48a5a1b354db68668b9b42f16df8d",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "stac-lanzamiento": {
+  "url": "https://investors.securitize.io/news/news-details/2025/Securitize-Launches-Tokenized-AAA-CLO-Fund-with-Services-Provided-by-BNY-Bringing-Institutional-Structured-Credit-Onchain-10-29-2025/default.aspx",
+  "horaUtc": "2026-12-17T10:18:56Z",
+  "http": 403,
+  "archivo": "fuentes/stac-lanzamiento.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ }
+}

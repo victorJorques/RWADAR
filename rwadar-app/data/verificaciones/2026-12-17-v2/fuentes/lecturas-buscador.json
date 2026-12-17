@@ -1,0 +1,10 @@
+{
+ "adgm-coinbase-17": {
+  "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+  "horaUtc": "2026-12-17T10:19:36Z",
+  "http": 200,
+  "archivo": "fuentes/adgm-coinbase-17.txt",
+  "sha256": "c57edb82bc51aac9d0509d84693986c41927a0a206df09e1c73dde16c3147e62",
+  "nota": "texto visible con Chromium, sin sesión, tras buscar «Coinbase Onchain SPV Ltd» en el buscador de la página"
+ }
+}

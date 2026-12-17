@@ -1,0 +1,8 @@
+# Entrega 2026-12-17 (en curso) · no va a Git: lo que Python deja al ejecutar, los PDF, las respuestas en bruto del vigía y,
+# hasta pasar recortar-copias.py (nombres de personas fuera), las copias de texto de las fuentes. Sus lecturas (URL, hora UTC,
+# HTTP y SHA-256) sí van en fuentes/lecturas-*.json.
+__pycache__/
+*.pdf
+vigia-crudo/
+fuentes/*.txt
+fuentes/.*.pdf

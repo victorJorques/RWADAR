@@ -1,0 +1,122 @@
+{
+ "boss-shares": {
+  "url": "https://shares.bossinfo.com/",
+  "horaUtc": "2026-12-17T10:18:05Z",
+  "http": 200,
+  "archivo": "fuentes/boss-shares.txt",
+  "sha256": "acf6ef971d686a18c80df328908ef3a160032f3221903f637d104df0f60ec59f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-blog-eu-uk-hk": {
+  "url": "https://blog.kraken.com/product/xstocks/eu-uk-and-hong-kong-listed-companies",
+  "horaUtc": "2026-12-17T10:17:13Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-blog-eu-uk-hk.txt",
+  "sha256": "7991bce8a73a5d25609ecae69a5775e35273d6b64a4d7c72061d05af9dabe1dc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-eu-xstocks": {
+  "url": "https://eu.kraken.com/xstocks",
+  "horaUtc": "2026-12-17T10:17:20Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-eu-xstocks.txt",
+  "sha256": "954169bfd4cb075ef4ce416cf009c46b23a42d56e73abc555d1ef70e15c563b9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "liqi-tokens": {
+  "url": "https://tokens.liqi.com.br/tokens",
+  "horaUtc": "2026-12-17T10:17:49Z",
+  "http": 403,
+  "archivo": "fuentes/liqi-tokens.txt",
+  "sha256": "5db26adaf12dc9152351ff9cabf487d52f13e2faba4cb1b89f80006dc7e5a32b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-mtbill": {
+  "url": "https://midas.app/mtbill",
+  "horaUtc": "2026-12-17T10:17:53Z",
+  "http": 403,
+  "archivo": "fuentes/midas-mtbill.txt",
+  "sha256": "1808fc02557182f2255bfcc8bfd9d705ce8b037734d49017db5da10ec83ef6a2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "midas-mtbill-docs": {
+  "url": "https://docs.midas.app/resources/legal-product-documentation/mtbill",
+  "horaUtc": "2026-12-17T10:17:58Z",
+  "http": 403,
+  "archivo": "fuentes/midas-mtbill-docs.txt",
+  "sha256": "5402cad5ff627860ca2f9e27e5691c93858f49f8a723defe865b2e7123daa879",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-st12": {
+  "url": "https://www.nomura.co.jp/sto/st12/",
+  "horaUtc": "2026-12-17T10:18:28Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-st12.txt",
+  "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "securitize-hinc": {
+  "url": "https://securitize.io/hinc",
+  "horaUtc": "2026-12-17T10:17:44Z",
+  "http": 200,
+  "archivo": "fuentes/securitize-hinc.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-eutbl": {
+  "url": "https://data.spiko.io/eutbl/",
+  "horaUtc": "2026-12-17T10:17:30Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-eutbl.txt",
+  "sha256": "fca324fb6d35eef46653610ff634bc3385825b443b00ddb69812d32483ff1c05",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-safo-usd": {
+  "url": "https://data.spiko.io/safo-usd/",
+  "horaUtc": "2026-12-17T10:17:25Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-safo-usd.txt",
+  "sha256": "e536f68f11dc5711882b83ef4e39da44d7d7b6a49b05e662258b1fd263d0aef3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-ustbl": {
+  "url": "https://data.spiko.io/ustbl/",
+  "horaUtc": "2026-12-17T10:17:34Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-ustbl.txt",
+  "sha256": "4a5de58df1689ebc0400eade4f1102b65fa2d4f221da3bec4695f5f8d6466575",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "superstate-iroxx": {
+  "url": "https://superstate.com/assets/iroxx",
+  "horaUtc": "2026-12-17T10:17:39Z",
+  "http": 200,
+  "archivo": "fuentes/superstate-iroxx.txt",
+  "sha256": "4e32a4a759729cd71961d74a3cf006dba8f32cbf7f73b9987e184ee0123f71fe",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-iber1": {
+  "url": "https://www.tohkn.com/es/issuances/iber1",
+  "horaUtc": "2026-12-17T10:18:09Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-iber1.txt",
+  "sha256": "45e2c937b41dfcf995ce9cb39a1ce67562c6ad009f16b35cbe9a29efe87f49d9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-mmlti1": {
+  "url": "https://www.tohkn.com/es/issuances/mmlti1",
+  "horaUtc": "2026-12-17T10:18:14Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-mmlti1.txt",
+  "sha256": "4b0efe683b09c7317bbf9e50666dd66fd22caa81c0f71535482ca82b365ebfb5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-rncrrev": {
+  "url": "https://www.tohkn.com/es/issuances/rncrrev",
+  "horaUtc": "2026-12-17T10:18:19Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-rncrrev.txt",
+  "sha256": "1a2c0483e27ec20352bdfe41e57bee9baf7a8fdf01903a14dc99d76283755a11",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}
