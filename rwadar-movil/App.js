@@ -209,7 +209,7 @@ export default function App() {
   const [criteriosOfertasAbiertos, setCriteriosOfertasAbiertos] = useState(false);
   const [abierta, setAbierta] = useState(null);
   const [ofertaAbierta, setOfertaAbiertaBase] = useState(null);
-  // Una oferta con ficha propia (la Ficha clara de Cartagena 16, lib/destacadas.js) abre esa página dentro de la app.
+  // Una oferta con ficha propia (lib/destacadas.js) abre esa página dentro de la app.
   const [fichaPropiaAbierta, setFichaPropiaAbierta] = useState(null);
   const setOfertaAbierta = useCallback((valor) => {
     const o = typeof valor === 'function' ? null : valor;

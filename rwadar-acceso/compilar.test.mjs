@@ -303,6 +303,26 @@ test('la revalidación de una copia de conservación (304) también da 404, y la
   }
 });
 
+test('una oferta retirada con enlaces compartidos lleva con 301 a su plataforma (Cartagena 16 → Hausera, 17/12/2026)', async () => {
+  const retirada = await compilar(['ofertas/viva.html', 'plataformas/hausera.html'], 'oferta-retirada');
+  for (const ruta of ['/ofertas/hausera-cartagena-16', '/ofertas/hausera-cartagena-16.html', '/ofertas/hausera-cartagena-16/', '/ofertas/hausera-cartagena-16?via=whatsapp']) {
+    const { pedidas, env } = assetsDePrueba();
+    const r = await retirada.fetch(new Request(BASE_WEB + ruta), env, CTX);
+    assert.equal(r.status, 301, ruta);
+    assert.equal(r.headers.get('location'), '/plataformas/hausera' + new URL(BASE_WEB + ruta).search, ruta);
+    assert.equal(r.headers.get('cache-control'), 'no-store', ruta);
+    assert.deepEqual(pedidas, [], ruta);
+  }
+  // Las demás retiradas siguen dando 404; y si el destino no está publicado, también.
+  const sinDestino = await compilar(['ofertas/viva.html', 'plataformas/otra.html'], 'oferta-sin-destino');
+  for (const [worker, ruta] of [[retirada, '/ofertas/otra-retirada'], [retirada, '/ofertas/constructor'], [sinDestino, '/ofertas/hausera-cartagena-16']]) {
+    assert.equal((await worker.fetch(new Request(BASE_WEB + ruta), assetsDePrueba().env, CTX)).status, 404, ruta);
+  }
+  // Publicada otra vez, manda su ficha.
+  const publicada = await compilar(['ofertas/hausera-cartagena-16.html', 'plataformas/hausera.html'], 'oferta-vuelve');
+  assert.equal((await publicada.fetch(new Request(BASE_WEB + '/ofertas/hausera-cartagena-16'), assetsDePrueba().env, CTX)).status, 200);
+});
+
 test('una plataforma que cambia de carpeta redirige con 301 a la ficha que sí está en la lista', async () => {
   // Como tras descartar ARTEX (04/11/2026): su ficha pasa de plataformas/ a fuera-del-radar/.
   const worker = await compilar(['ofertas/viva.html', 'plataformas/sigue.html', 'fuera-del-radar/movida.html',

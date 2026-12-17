@@ -21,7 +21,12 @@ const PAGINAS_FICHAS = require('../rwadar-fichas-manifiesto.js');
    a la ficha que sí existe, sin pedir nada a ASSETS: así la dirección vieja
    no da 404 ni sirve la copia de conservación. Sale de la misma lista
    cerrada (el destino solo puede ser una ficha publicada) y va con no-store
-   para que un navegador no guarde el salto si la plataforma vuelve. */
+   para que un navegador no guarde el salto si la plataforma vuelve.
+
+   Oferta retirada con enlaces ya compartidos (17/12/2026, Cartagena 16).
+   OFERTAS_TRASLADADAS dice a qué ficha lleva su dirección vieja, con el mismo
+   301 y solo si la oferta ya no está publicada y el destino sí. */
+const OFERTAS_TRASLADADAS = Object.freeze({ 'hausera-cartagena-16': 'plataformas/hausera' });
 const CARPETAS_FICHAS = Object.freeze(['ofertas', 'plataformas', 'fuera-del-radar']);
 function fichasPublicadas(manifiesto = PAGINAS_FICHAS) {
   const fichas = manifiesto.filter(ruta => {
@@ -89,8 +94,12 @@ function fichaRetiradaRWAdar(request) {
 function fichaTrasladadaRWAdar(request) {
   if (request.method !== "GET" && request.method !== "HEAD") return null;
   const partes = rutaFichaRWAdar.exec(rutaNormalizadaRWAdar(request));
-  if (!partes || partes[2].includes(".") || partes[1] === "ofertas") return null;
+  if (!partes || partes[2].includes(".")) return null;
   if (fichasRWAdar.has(partes[1] + "/" + partes[2] + ".html")) return null;
+  if (partes[1] === "ofertas") {
+    const destino = Object.hasOwn(ofertasTrasladadasRWAdar, partes[2]) ? ofertasTrasladadasRWAdar[partes[2]] : "";
+    return destino && fichasRWAdar.has(destino + ".html") ? "/" + destino : null;
+  }
   const otra = partes[1] === "plataformas" ? "fuera-del-radar" : "plataformas";
   return fichasRWAdar.has(otra + "/" + partes[2] + ".html") ? "/" + otra + "/" + partes[2] : null;
 }
@@ -233,6 +242,7 @@ function construirWorker(raiz = __dirname, { fichas = PAGINAS_FICHAS, academy } 
     '\nreturn crearMedicionServidor; })();\n' + servidor + '\nconst configuracionRWAdar = Object.freeze(' + JSON.stringify(CONFIGURACION_PUBLICA) + ');\n' +
     'const cabecerasRWAdar = Object.freeze(' + JSON.stringify(CABECERAS_SEGURIDAD) + ');\n' +
     'const fichasRWAdar = new Set(' + JSON.stringify(publicadas) + ');\n' +
+    'const ofertasTrasladadasRWAdar = Object.freeze(' + JSON.stringify(OFERTAS_TRASLADADAS) + ');\n' +
     'const academyRWAdar = Object.freeze(' + JSON.stringify({ acceso, lecciones }) + ');\n' +
     ARCHIVOS_RETIRADOS_WORKER +
     'const accesoRWAdar = crearAccesoServidor({ academy: academyRWAdar });\n' +

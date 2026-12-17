@@ -34,10 +34,11 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 - Cada ficha vale **15 días** desde que se comprueba. **Si su web da una fecha de cierre, vale hasta ese día**; si ya
   cerró, se retira.
 - **Antes de que venzan, se releen.** Si no, la base retira la tarjeta.
-- **Cartagena 16 y Hausera, las primeras** en Inicio, Ofertas y Plataformas: no se tocan sin orden de Víctor.
-  - **Cartagena 16 se retira el 17/12 de la web y de las apps:** Víctor lo confirmó el 16/12 («Sí, retírala mañana»).
-    Cómo, en `rwadar-app/data/verificaciones/2026-12-17-v2/ENCARGO.md`.
-  - Hausera, como plataforma, sigue la primera hasta el 23/12.
+- **Cartagena 16 está retirada de la web y de las apps desde el 17/12** (orden de Víctor). No vuelve sin orden suya. Sus enlaces
+  viejos llevan a la ficha de Hausera (`_redirects` y `OFERTAS_TRASLADADAS` en `rwadar-acceso/compilar.cjs`).
+- **Hausera, como plataforma, sigue la primera** hasta el 23/12: no se toca sin orden de Víctor.
+- **Si hoy solo se retira una oferta y no se relee nada,** la entrega lleva la fecha de la última (`2026-12-16.3`, no `2026-12-17`):
+  el contrato del catálogo exige que la carpeta coincida con el último corte documental.
 - **Rentabilidad:** solo si la fuente la da. Reventa y «en camino» no llevan rentabilidad ni precio principal.
 - **España y países:** nunca se da un país por disponible solo porque no esté excluido; lo que no consta queda «sin
   confirmar».

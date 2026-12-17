@@ -12,9 +12,9 @@ const babel = require('@babel/core');
 const commonjs = require('@babel/plugin-transform-modules-commonjs');
 
 const RAIZ = path.resolve(__dirname, '..');
-function cargar(ruta, mocks = {}) {
+function cargar(ruta, mocks = {}, cambiar = (texto) => texto) {
   const nombre = path.join(RAIZ, ruta);
-  const codigo = babel.transformSync(fs.readFileSync(nombre, 'utf8'), {
+  const codigo = babel.transformSync(cambiar(fs.readFileSync(nombre, 'utf8')), {
     filename: nombre, babelrc: false, configFile: false, plugins: [commonjs],
   }).code;
   const salida = { exports: {} };
@@ -27,7 +27,14 @@ function cargar(ruta, mocks = {}) {
 }
 
 const contenido = cargar('lib/transparencia-contenido.js');
-const destacadas = cargar('lib/destacadas.js');
+// Hoy no hay ninguna oferta destacada (Cartagena 16 se retiró el 17/12/2026): se prueba el mecanismo con una de ejemplo.
+const publicada = cargar('lib/destacadas.js');
+const destacadas = cargar('lib/destacadas.js', {}, (texto) => {
+  const con = texto.replace("{ slug: '', hasta: '', colabora: '' }", "{ slug: 'destacada', hasta: '2026-12-23', colabora: 'x' }")
+    .replace('FICHAS_PROPIAS = Object.freeze({})', "FICHAS_PROPIAS = Object.freeze({ destacada: 'https://rwadar.pages.dev/campanas/destacada/' })");
+  assert.notEqual(con, texto);
+  return con;
+});
 const r = cargar('lib/recien-anadidas.js', { './transparencia-contenido': contenido, './destacadas': destacadas });
 // El mediodía UTC de un día: en España es ese mismo día (las 13:00 o las 14:00).
 const dia = (iso) => new Date(`${iso}T12:00:00Z`);
@@ -177,15 +184,24 @@ test('fechaTarjeta: la más reciente entre el alta, la verificación del catálo
   assert.equal(r.fechaTarjeta(con('vieja', '2026-11-20'), { ahora, tabla, catalogoCaducado: true }), null);
 });
 
-/* La oferta destacada (01/12/2026, lanzamiento de Cartagena 16): la primera en Inicio aunque esté «en camino», hasta su
+test('sin oferta destacada, ninguna sale la primera ni tiene ficha propia', () => {
+  assert.equal(publicada.OFERTA_DESTACADA.slug, '');
+  for (const slug of ['a', '', 'hausera-cartagena-16']) {
+    assert.equal(publicada.ofertaDestacada([oferta(slug)], { ahora: dia('2026-12-17') }), null);
+    assert.equal(publicada.esDestacada(oferta(slug)), false);
+    assert.equal(publicada.fichaPropia(oferta(slug)), null);
+  }
+});
+
+/* La oferta destacada (01/12/2026): la primera en Inicio aunque esté «en camino», hasta su
    último día; con el catálogo caducado o después, como siempre. */
 test('la oferta destacada va la primera en Inicio mientras dura', () => {
-  const tabla = { a: { anadidaEl: '2026-11-29' }, b: { anadidaEl: '2026-11-28' }, 'hausera-cartagena-16': { anadidaEl: '2026-12-01' } };
+  const tabla = { a: { anadidaEl: '2026-11-29' }, b: { anadidaEl: '2026-11-28' }, destacada: { anadidaEl: '2026-12-01' } };
   const ofertas = [{ ...oferta('a'), coleccion: 'principales' }, { ...oferta('b'), coleccion: 'principales' },
-    { ...oferta('hausera-cartagena-16'), coleccion: 'en_camino' }];
-  assert.deepEqual(r.ofertasDestacadas(ofertas, [], { tabla, ahora: dia('2026-12-01') }).map((o) => o.slug), ['hausera-cartagena-16', 'a', 'b']);
+    { ...oferta('destacada'), coleccion: 'en_camino' }];
+  assert.deepEqual(r.ofertasDestacadas(ofertas, [], { tabla, ahora: dia('2026-12-01') }).map((o) => o.slug), ['destacada', 'a', 'b']);
   assert.deepEqual(r.ofertasDestacadas(ofertas, [], { tabla, ahora: dia('2026-12-24') }).map((o) => o.slug), ['a', 'b']);
   assert.deepEqual(r.ofertasDestacadas(ofertas, [], { tabla, ahora: dia('2026-12-01'), catalogoCaducado: true }), []);
-  assert.equal(destacadas.fichaPropia({ slug: 'hausera-cartagena-16' }), 'https://rwadar.pages.dev/campanas/cartagena-16/');
+  assert.equal(destacadas.fichaPropia({ slug: 'destacada' }), 'https://rwadar.pages.dev/campanas/destacada/');
   assert.equal(destacadas.fichaPropia({ slug: 'a' }), null);
 });
