@@ -321,5 +321,5 @@ function comprobarRutas(rutas) {
   return rutas;
 }
 const RUTAS = Object.freeze(comprobarRutas({ version: 1, include: Object.freeze(['/*']), exclude: Object.freeze(['/assets/*']) }));
-module.exports = { construirWorker, RUTAS, CONFIGURACION_PUBLICA, CABECERAS_SEGURIDAD, CARPETAS_FICHAS, fichasPublicadas,
+module.exports = { construirWorker, RUTAS, CONFIGURACION_PUBLICA, CABECERAS_SEGURIDAD, CARPETAS_FICHAS, OFERTAS_TRASLADADAS, fichasPublicadas,
   ACCESOS_ACADEMY, academyPublicada, comprobarRutas, EXCLUSIONES_PERMITIDAS, LIMITES_RUTAS };
