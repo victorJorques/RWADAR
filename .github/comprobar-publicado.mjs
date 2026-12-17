@@ -45,6 +45,7 @@ import path from 'node:path';
 const require = createRequire(import.meta.url);
 const academyMod = require('../rwadar-academy.js');
 const paginasFichas = require('../rwadar-fichas-manifiesto.js');
+const { OFERTAS_TRASLADADAS } = require('../rwadar-acceso/compilar.cjs');
 const paginasIngles = require('../rwadar-fichas-en.js').leerManifiesto();
 const {ARCHIVOS_PUBLICABLES, PAGINAS_SECCIONES} = require('../rwadar-publicacion-segura.js');
 const tokenizacionModelo = require('../rwadar-movil/lib/tokenizacion.js');
@@ -334,9 +335,15 @@ ok(`el historial de Git da las fichas retiradas que hay que comprobar (${retirad
 const inexistente = await pedir('/ofertas/rwadar-comprobacion-ficha-inexistente');
 ok('una ficha que nunca existió da el 404 del worker', noEncontradaDelWorker(inexistente));
 /* Una plataforma que cambió de carpeta (de plataformas/ a fuera-del-radar/, o al
-   revés) no da 404: el worker redirige con 301 a la ficha publicada. */
+   revés) no da 404: el worker redirige con 301 a la ficha publicada. Tampoco una oferta
+   retirada de OFERTAS_TRASLADADAS (enlaces ya compartidos): lleva a su plataforma. */
 const trasladada = ficha => {
   const [carpeta, archivo] = ficha.split('/');
+  if (carpeta === 'ofertas') {
+    const slug = archivo.replace(/\.html$/, '');
+    const destino = Object.hasOwn(OFERTAS_TRASLADADAS, slug) ? OFERTAS_TRASLADADAS[slug] : '';
+    return destino && paginasFichas.includes(`${destino}.html`) ? `/${destino}` : null;
+  }
   const otra = { plataformas: 'fuera-del-radar', 'fuera-del-radar': 'plataformas' }[carpeta];
   return otra && paginasFichas.includes(`${otra}/${archivo}`) ? `/${otra}/${archivo.replace(/\.html$/, '')}` : null;
 };
