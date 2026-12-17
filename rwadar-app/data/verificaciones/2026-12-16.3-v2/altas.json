@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-12-17",
+ "regiones": [],
+ "plataformas": [],
+ "ofertas": [],
+ "actualizaciones": [],
+ "retiradas": [
+  {
+   "slug": "hausera-cartagena-16",
+   "url": "https://hausera.io/oportunidades/",
+   "literales": [
+    "Cartagena 16",
+    "PREVENTA ABIERTA"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-17T09:08:42Z",
+    "archivo": "fuentes/hausera-op.txt",
+    "sha256": "82c7b8dd6c4cbe0c8485b161f2d7c18ba286c0389d9fb6b3041dc64977522886"
+   },
+   "motivo": "Hausera pidió enseñar Cartagena 16 en RWAdar solo hasta el 16/12/2026 y la dirección confirmó ese día retirarla el 17/12. No es un cierre: su web, leída hoy, sigue marcando la preventa abierta. Hausera sigue en el radar sin cambios."
+  }
+ ],
+ "cambiosRadar": {},
+ "cierres": {},
+ "descartes": {},
+ "grupos": [
+  "hausera"
+ ],
+ "altasRevisadas": false
+}
