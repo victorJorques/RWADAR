@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-17";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-18";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -584,6 +584,39 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
+  "franklin-fobxx-benji-us": {
+    "verificadaEl": "2026-12-18",
+    "anadidaEl": "2026-12-18",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Es un fondo registrado en EE. UU.; el folleto dice que no está registrado en ningún país de la UE ni del EEE y la CNMV no lo supervisa.",
+      "fuente": {
+        "titulo": "Franklin Templeton · folleto de FOBXX",
+        "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P"
+      },
+      "consultadaEl": "2026-12-18"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Solo tiene folleto estadounidense; no hay KID europeo.",
+      "fuente": {
+        "titulo": "Franklin Templeton · folleto de FOBXX",
+        "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P"
+      },
+      "consultadaEl": "2026-12-18"
+    },
+    "minimoCorto": "20 USD (Stellar)",
+    "salidaCorta": "Reembolso en la app",
+    "puntos": [
+      {
+        "texto": "Gastos netos: 0,15 por 100 hasta 07/2028",
+        "fuente": {
+          "titulo": "Franklin Templeton · ficha de FOBXX",
+          "url": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund"
+        }
+      }
+    ]
+  },
   "franklin-onchain-euro-liquidity": {
     "verificadaEl": "2026-12-16",
     "anadidaEl": "2026-11-26",
@@ -608,6 +641,39 @@ export const TRANSPARENCIA_POR_SLUG = {
     "minimoCorto": "Sin publicar",
     "salidaCorta": "Sin publicar",
     "puntos": []
+  },
+  "global-x-hscei-covered-call-m1": {
+    "verificadaEl": "2026-12-18",
+    "anadidaEl": "2026-12-18",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Fondo de Hong Kong; su distribuidor tiene que tener licencia de la SFC de Hong Kong. No lo supervisa un supervisor de la UE ni la CNMV.",
+      "fuente": {
+        "titulo": "Mirae Asset · documento de datos de la clase tokenizada M1",
+        "url": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5"
+      },
+      "consultadaEl": "2026-12-18"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Tiene documento de datos de Hong Kong; no hay folleto ni KID europeos.",
+      "fuente": {
+        "titulo": "Mirae Asset · documento de datos de la clase tokenizada M1",
+        "url": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5"
+      },
+      "consultadaEl": "2026-12-18"
+    },
+    "minimoCorto": "5.000 HKD o 5.000 USD",
+    "salidaCorta": "Reembolso diario con el gestor",
+    "puntos": [
+      {
+        "texto": "Custodio del fondo: Cititrust",
+        "fuente": {
+          "titulo": "Mirae Asset · documento de datos de la clase tokenizada M1",
+          "url": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5"
+        }
+      }
+    ]
   },
   "groma-real-estate-trust": {
     "verificadaEl": "2026-12-04",
@@ -1770,7 +1836,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-dolar": {
-    "verificadaEl": "2026-12-17",
+    "verificadaEl": "2026-12-18",
     "anadidaEl": "2026-11-02",
     "supervisada": {
       "cumple": true,
@@ -1779,7 +1845,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-18"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1788,7 +1854,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-18"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario",
@@ -1810,7 +1876,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-euro": {
-    "verificadaEl": "2026-12-17",
+    "verificadaEl": "2026-12-18",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": true,
@@ -1819,7 +1885,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-18"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1828,7 +1894,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-18"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario",
@@ -1890,7 +1956,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-dolar": {
-    "verificadaEl": "2026-12-17",
+    "verificadaEl": "2026-12-18",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": true,
@@ -1899,7 +1965,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-18"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1908,7 +1974,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-17"
+      "consultadaEl": "2026-12-18"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario, con límites",
@@ -2377,7 +2443,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "touchstone-d-square-shin-sapporo": {
-    "verificadaEl": "2026-12-14",
+    "verificadaEl": "2026-12-18",
     "anadidaEl": "2026-12-02",
     "supervisada": {
       "cumple": false,
@@ -2386,7 +2452,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
         "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
       },
-      "consultadaEl": "2026-12-14"
+      "consultadaEl": "2026-12-18"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2395,7 +2461,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
         "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
       },
-      "consultadaEl": "2026-12-14"
+      "consultadaEl": "2026-12-18"
     },
     "minimoCorto": "1.000.000 JPY",
     "salidaCorta": "Al venderse el inmueble",

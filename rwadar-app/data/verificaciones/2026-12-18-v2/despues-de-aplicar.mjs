@@ -66,6 +66,9 @@ if (escribirLista(nuevas) !== antes) {
   const texto = fs.readFileSync(TRANSPARENCIA, 'utf8');
   const t = JSON.parse(texto);
   assert.equal(JSON.stringify(t, null, 2) + '\n', texto, 'formato de transparencia.json inesperado');
+  // transparencia.mjs no admite «%» en los puntos: el de FOBXX se dice igual sin el signo (no va en el SQL).
+  const SIN_SIGNO = { 'Gastos netos del 0,15 % hasta 07/2028': 'Gastos netos: 0,15 por 100 hasta 07/2028' };
+  for (const { transparencia: e } of A.ofertas) for (const p of e.puntos || []) if (SIN_SIGNO[p.texto]) p.texto = SIN_SIGNO[p.texto];
   for (const { oferta: o, transparencia: e } of A.ofertas) {
     if (t.ofertas[o.slug]) assert.deepEqual(t.ofertas[o.slug], e, `${o.slug}: ya tenía otra entrada`);
     t.ofertas[o.slug] = e;
