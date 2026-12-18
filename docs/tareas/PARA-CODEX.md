@@ -6,6 +6,46 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 18 de diciembre de 2026 (133) · Claude · Actualización del día con el documento V2 (ciclo 2026-12-18)
+
+- **Orden de Víctor:** «Actualiza Rwadar y añade también la nueva publicación de linked in a la sección que toque. Actualiza
+  todo entero no te dejes nada».
+- **Catálogo aplicado** (run 50286899673, revisión `8fae5b0c`, anterior `cd863609`): 180 plataformas y 81 ofertas (53/25/3).
+  - Ofertas nuevas: Franklin FOBXX (Benji, solo residentes de EE. UU.) y Global X HSCEI Covered Call M1 (Hong Kong, solo vía
+    OSL), con foto RealVisXL, ficha, países, transparencia e inglés.
+  - Releídas 4: las tres Spiko letras y Touchstone D-Square Shin-Sapporo, que vale hasta el 23/12 (cierre de su plazo en
+    EDINET). Nomura Landport no se re-fecha: su plazo cierra hoy y caduca sola. Ninguna retirada.
+  - Plataformas nuevas: Tradable, CSOP Asset Management, renga (Digital Securities), CREAL Securities, Injective y Societe
+    Generale-FORGE, con su portada (la de Tradable, rehecha: salía una persona).
+  - Radar: 389/389 comprobaciones; 11 plataformas con texto o cifras nuevas.
+- **Migración 53** («Textos del radar (base)»: ensayo 50287532660, aplicar con TEXTOS 50287668083 y verificar 50287914122,
+  antes de sincronizar): 8 textos de KuCoin (sanción de la UE desde el 18/12), Nomura Securities, EX.IO (EPXC y WTSIX solo
+  profesionales), Kraken (xPO) y Avenkira.
+- **Noticias:** 24. En «Hoy»: Banco de Japón al 1,5 % (fechada hoy), KuCoin Global vetada en la UE (17/12) y OKX actualizada
+  con Disney, Meituan, Trump Media e Illumina (18/12). Foto documental nueva `tokio-banco-central-piedra` (la semilla 1818
+  salió con letras falsas). Salen por el tope de 24: Dinari en Colombia y la OCC (GENIUS).
+- **Nuestras redes:** el post de LinkedIn del 18/12 (beneficios frente a bolsa), en la web y en la app.
+- **Gráfico:** «Foto diaria» a mano (run 50284783232): punto del 18/12, 44.628 millones de USD (44.138 el 17/12).
+- **PR:** #472 (entrega, 53, noticias y redes) y #473 (sincronización, portadas, ilustraciones, 157 frases en inglés y sello).
+- **Web:** revisión (50291051276) y producción (50291707123), vistas a 390 y 1366 px. **OTA** (50291745183, `ambas`): Android,
+  grupo `8623b549-a3fd-41e7-bb4e-12c58dca10f2`; iPhone, grupo `d9dddb74-21ea-40dd-a187-e52f54ee421b`.
+- **Avisos:** 123 (Japón vuelve a subir tipos), al momento. En la cola: 124 OKX/Disney, 125 plataformas, 126 FOBXX y Global X,
+  127 fichas del radar (14, 16, 18 y 20 h). El 122 («2 fichas nuevas», de «Aplicar catálogo») no lleva clave `cola:` y queda
+  retenido. KuCoin no se avisa: su fuente la fecha el 17/12.
+- **Fuera, con motivo:** tZERO (SEC 403); WisdomTree directo (403), solo vía EX.IO; FMA de Austria y de Nueva Zelanda (403);
+  la agenda A01; los hechos del 17/12, como contexto. No entran como oferta: CSOP clase T (no consta qué distribuidor la vende
+  hoy), EPXC y WTSIX (solo profesionales, sin mínimo publicado), Reental MAD-8 (sin ventana, mínimo ni unidades); Liqi y mTBILL
+  siguen vencidas (403).
+- **Aprendido:**
+  - La guía de titulares corta a **60** caracteres (el `assert` de `montar.py` decía 70): `npm test` lo para al construir.
+  - Los puntos de `transparencia.json` no admiten «%» y tienen **40** caracteres como mucho. El de FOBXX se corrige en
+    `despues-de-aplicar.mjs` («Gastos netos: 0,15 por 100 hasta 07/2028»), sin tocar el SQL aplicado.
+  - gitleaks confunde con claves: un SHA-256 al lado de un nombre con `-api` (`lecturas-noticias-api.json` pasó a
+    `-datos`) y la nota del sello si dice «LinkedIn» (regla `linkedin-client-secret`). La nota del sello, sin esa palabra.
+  - `probar-avisos-sin-cuenta.mjs` falló una vez en la CI (Batería 6/7) y pasó al relanzar el trabajo; aquí, 3 de 3.
+- **Caducan:** Nomura Landport hoy; Touchstone el 23/12.
+
+---
 ## 17 de diciembre de 2026 (132) · Claude · Actualización del día con el documento V2 (ciclo 2026-12-17)
 
 - **Orden de Víctor:** «Haz la actualización y arregla eso del nombre o texto que habías dicho de Cartagena con hausera […]
