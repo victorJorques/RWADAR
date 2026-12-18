@@ -1,0 +1,50 @@
+{
+ "boj-decision": {
+  "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "horaUtc": "2026-12-18T10:43:06Z",
+  "http": 200,
+  "archivo": "fuentes/boj-decision.txt",
+  "sha256": "ac7270f6f3064c064e3509a4539c985033a427f327599e210e1e569c74a70b20",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "boj-previa": {
+  "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
+  "horaUtc": "2026-12-18T10:43:06Z",
+  "http": 200,
+  "archivo": "fuentes/boj-previa.txt",
+  "sha256": "62f98b58ce8e9fec7677287032bcd9f1e4e709fc780a985aa3b95a8c6cef205e",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "fma-nz": {
+  "url": "https://www.fma.govt.nz/business/focus-areas/consultation/consultation-proposed-class-designation-for-nzd-referenced-and-backed-stablecoins/",
+  "horaUtc": "2026-12-18T10:43:21Z",
+  "http": 403,
+  "archivo": "fuentes/fma-nz.txt",
+  "sha256": "3657289fa91e05476c8d0448263355e4e2889267823727351d40c68d4df994b7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kucoin-reglamento-celex": {
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2846",
+  "horaUtc": "2026-12-18T10:43:05Z",
+  "http": 202,
+  "archivo": "fuentes/kucoin-reglamento-celex.txt",
+  "sha256": "d2af3c4ee0b907995cdfc00a640f9492685e7588230a7310d53706c5ef313a4b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-calendario": {
+  "url": "https://www.okx.com/en-eu/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+  "horaUtc": "2026-12-18T10:43:11Z",
+  "http": 200,
+  "archivo": "fuentes/okx-calendario.txt",
+  "sha256": "d2e5fb384b5b458db99bcfc703f64e01cf6afc93b030035d72e8bcdcadcf014b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-terminos": {
+  "url": "https://www.okx.com/es-la/help/unified-tokenized-stocks",
+  "horaUtc": "2026-12-18T10:43:16Z",
+  "http": 200,
+  "archivo": "fuentes/okx-terminos.txt",
+  "sha256": "ed31cff43c30793675e68eeac07a53d95419fec6cd3679913daa1ff3220a026b",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

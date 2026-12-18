@@ -1,0 +1,37 @@
+Trading
+RWA+
+Insights
+Custody
+Login
+Register
+Watchlist
+All Products
+Fund
+Money Market Fund
+Government & Sovereign Debt
+Private Credit Fund
+Equity Fund
+US Stock-Linked Product
+High-yield Bond Fund
+Other
+Note
+Depository / Trust Receipt
+Asset-Backed Token
+EPXC
+WisdomTree Equity Premium Income Digital Fund
+PI Only
+Tokenised
+T+0 ~ T+1
+USD
+Daily Dealing
+Risk: High
+Net Asset Value
+25.0530USD
+Reference Annualized Yield
+7.70%
+Product Overview
+The WisdomTree Equity Premium Income Digital Fund (WTPIX; token ticker EPXC) is a tokenized SEC‑registered U.S. open-end mutual fund that seeks to track the price and yield performance, before fees and expenses, of the Volos US Large Cap Target 2.5% PutWrite Index. It is the first WisdomTree Digital Fund to use a derivatives-based strategy directly, selling cash-secured put options on the SPDR S&P 500 ETF Trust (SPY) targeting a 2.5% premium while holding U.S. Treasury bills as collateral. The strategy seeks to generate income from option premiums with the potential for lower volatility and smaller drawdowns than the S&P 500 Index; however, upside is capped at the premiums received while the Fund can lose up to the full strike price of the options it sells. Digital representations of Fund shares are recorded on supported public blockchains through an integrated recordkeeping system, while official ownership is maintained in book-entry form by the Fund's transfer agent. The Fund does not invest in cryptocurrencies.
+This product is offered to Professional Investor only (as defined under the Securities and Futures Ordinance (Cap. 571) and its subsidiary legislation) and is not intended for distribution to, or use by, any person in any jurisdiction where such distribution or use would be contrary to applicable laws or regulations. It is the responsibility of any person who accesses this information to observe all applicable laws and regulations of their relevant jurisdiction. The information provided is for reference purposes only and does not constitute as an invitation, offer or recommendation to acquire, purchase or subscribe for any investment products or any solicitation of such an offer.
+Contact us
+Log in to subscribe
+Information about this fund cannot be made available publicly, please contact us for further details.

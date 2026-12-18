@@ -394,6 +394,9 @@
   },
   "seul-oficinas-dia": {
    "origen": "ia"
+  },
+  "tokio-banco-central-piedra": {
+   "origen": "ia"
   }
  }
 }

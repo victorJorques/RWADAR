@@ -2553,6 +2553,30 @@
      "sha256": "e06369d2ec04f18c5b2d20b2333c934a54b250158a84472eeac7d4a42597dd6c"
     }
    }
+  },
+  "tokio-banco-central-piedra": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "la cúpula verde y la cornisa de piedra clara de un edificio bancario de principios del siglo XX en el centro financiero de Tokio, con árboles, una mañana despejada",
+   "prompt": "Low angle view of a green copper dome and plain smooth stone cornice of an early twentieth century bank building in Tokyo, blank stone walls without any inscription, ginkgo trees, clear blue morning sky",
+   "semilla": 1819,
+   "encuadre": "50% 50%",
+   "temas": [
+    "bancos",
+    "internacional"
+   ],
+   "bytes": 148670,
+   "sha256": "3b7ad6c228c70a648dfbf5926c6b45a68797fb67b76b6079d44bbf69a848c25f",
+   "variantes": {
+    "480": {
+     "bytes": 30066,
+     "sha256": "da04a1bec315ac3a5b3ad438f19b3d64b3d2141dfc2fcd96dcef917297dccd00"
+    },
+    "960": {
+     "bytes": 80770,
+     "sha256": "db5b0be5c8ac80c12dc3fb03f05b35f1cc39d94f3865afacefbb6db0a51028fb"
+    }
+   }
   }
  }
 }

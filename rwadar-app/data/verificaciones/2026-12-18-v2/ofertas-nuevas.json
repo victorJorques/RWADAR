@@ -1,0 +1,488 @@
+{
+ "fecha": "2026-12-18",
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "franklin-fobxx-benji-us",
+    "tipo": "rendimiento",
+    "titulo": "FOBXX: el monetario tokenizado de Franklin Templeton (BENJI), en EE. UU.",
+    "plataformaSlug": "franklin-templeton",
+    "plataformaNombre": "Franklin Templeton",
+    "categoria": "Tesoro y fondos",
+    "pais": "US",
+    "resumen": "Monetario de EE. UU. de Franklin Templeton invertido en deuda pública estadounidense, efectivo y repos; cada participación es un token BENJI. Para residentes de EE. UU., desde 20 USD en Stellar. No se ofrece en la UE.",
+    "url": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+    "cta": "Ver fuente",
+    "imagenAlt": "FOBXX: el monetario tokenizado de Franklin Templeton (BENJI), en EE. UU.",
+    "verificadaEl": "2026-12-18",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "20 USD en Stellar (más en otras redes)"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Residentes de EE. UU.; no se ofrece en la UE ni en el EEE"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones de un monetario de deuda pública de EE. UU.; cada una, un token BENJI"
+     },
+     {
+      "etiqueta": "Gastos",
+      "valor": "0,19 % brutos y 0,15 % netos (límite hasta el 31/07/2028)"
+     },
+     {
+      "etiqueta": "Valor liquidativo",
+      "valor": "1,0000 USD (17/12/2026); busca mantener 1 USD, sin garantía"
+     },
+     {
+      "etiqueta": "Patrimonio",
+      "valor": "1.380 millones de USD (30/11/2026)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-18"
+     },
+     {
+      "texto": "Fondo de EE. UU. que no se ofrece en la UE ni en el EEE: desde España no se puede contratar, y no tiene folleto ni KID europeos.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-18"
+     },
+     {
+      "texto": "Busca mantener 1 USD por participación, pero no lo garantiza: puedes perder dinero. No es una cuenta bancaria ni tiene la garantía de depósitos de EE. UU.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-18"
+     },
+     {
+      "texto": "El mínimo depende de la red: 20 USD en Stellar, pero hasta 5.000.000 USD en Ethereum.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-18"
+     },
+     {
+      "texto": "El dinero del reembolso llega a tu banco en un máximo de siete días desde que se acepta la orden, no al momento.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-18"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+     "https://www.franklintempleton.com/forms-literature/download-preview/9001-P"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-18",
+    "descripcion": "Franklin OnChain U.S. Government Money Fund (FOBXX) es un fondo monetario estadounidense que invierte al menos el 99,5 % en valores públicos de EE. UU., efectivo y repos garantizados con ellos, y busca mantener 1 USD por participación, sin garantía. Su registro de partícipes está en varias redes (Stellar, Aptos, Base, Solana, Polygon, Arbitrum, Avalanche y Ethereum) y cada participación se representa con un token BENJI. Se contrata directamente con el fondo en la app Benji (particulares) o en su portal institucional; el mínimo inicial depende de la red: 20 USD en Stellar, 100 USD en Aptos, Base o Solana, 1.000 USD en Polygon o Arbitrum, 20.000 USD en Avalanche y 5.000.000 USD en Ethereum. Gastos del 0,19 % brutos y 0,15 % netos, con ese límite comprometido hasta el 31/07/2028. Está pensado para residentes de EE. UU.: el folleto dice que no se ofrece en ningún país de la UE ni del EEE, y excluye también Canadá. Qué se adquiere: una participación del fondo FOBXX representada por un token BENJI.",
+    "fuentes": [
+     "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+     "https://www.franklintempleton.com/forms-literature/download-preview/9001-P"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Franklin Templeton (Franklin Templeton Trust; gestor, Franklin Advisers)"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "Franklin OnChain U.S. Government Money Fund (FOBXX), fondo monetario de EE. UU."
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Una participación del fondo FOBXX representada por un token BENJI"
+     },
+     {
+      "etiqueta": "Canal",
+      "valor": "App Benji (particulares) o portal institucional, directamente con el fondo"
+     },
+     {
+      "etiqueta": "Redes",
+      "valor": "Stellar, Aptos, Base, Solana, Polygon, Arbitrum, Avalanche y Ethereum"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 18/12/2026",
+      "valor": "Abierto a residentes de EE. UU. en la app Benji",
+      "fechaDato": "2026-12-18",
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+      "alcance": "Folleto: «The Fund is available to individual or institutional investors that purchase shares directly from the Fund through the App or Institutional Web Portal (as applicable).»"
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 20 USD en Stellar (100 USD en Aptos, Base o Solana; hasta 5.000.000 USD en Ethereum)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+      "alcance": "Folleto: «Minimum Initial Investment: Stellar: $20 Aptos: $100 Base: $100 Solana: $100 Polygon: $1,000 Arbitrum: $1,000 Avalanche: $20,000 Ethereum: $5,000,000»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible desde España: el folleto excluye la UE y el EEE",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+      "alcance": "Folleto: «the Fund is not registered, and shares of the Fund have not been qualified for distribution, in any member country of the European Union (EU) or European Economic Area (EEA), and may not be directly or indirectly offered or distributed in any such country.»"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Por la app o el portal; el dinero llega al banco en un máximo de siete días",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+      "alcance": "Folleto: «Redemption proceeds will be sent by electronic funds transfer from your App account to your bank account within seven days after we receive your request in proper form.»"
+     },
+     {
+      "etiqueta": "Gastos del fondo",
+      "valor": "0,19 % brutos y 0,15 % netos",
+      "fechaDato": "2026-11-30",
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+      "alcance": "Ficha de Franklin Templeton (a 30/11/2026): «Gross Expense Ratio 0.19%», «Net Expense Ratio 0.15%»; folleto: «will not exceed 0.15% until July 31, 2028.»"
+     },
+     {
+      "etiqueta": "Valor liquidativo",
+      "valor": "1,0000 USD por participación",
+      "fechaDato": "2026-12-17",
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+      "alcance": "Ficha de Franklin Templeton: «$1.0000 As of 12/17/2026»."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "UE",
+      "EEE",
+      "CA"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "US"
+       ],
+       "requisito": "Ser residente de EE. UU. y abrir cuenta en la app Benji o en el portal institucional",
+       "requisitoEn": "Be a US resident and open an account in the Benji app or the institutional portal"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+       "titulo": "Franklin Templeton · folleto de FOBXX · EE. UU.",
+       "literal": "The Fund and other Franklin Templeton funds are intended for sale to residents of the United States, and, with very limited exceptions, are not registered or otherwise offered for sale in other jurisdictions.",
+       "consultadaEl": "2026-12-18"
+      },
+      {
+       "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+       "titulo": "Franklin Templeton · folleto de FOBXX · UE y EEE",
+       "literal": "the Fund is not registered, and shares of the Fund have not been qualified for distribution, in any member country of the European Union (EU) or European Economic Area (EEA), and may not be directly or indirectly offered or distributed in any such country.",
+       "consultadaEl": "2026-12-18"
+      },
+      {
+       "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+       "titulo": "Franklin Templeton · folleto de FOBXX · Canadá",
+       "literal": "Prospective investors may be required to declare that they are not Canadian residents and are not acquiring shares on behalf of any Canadian residents.",
+       "consultadaEl": "2026-12-18"
+      }
+     ],
+     "nota": "Pensado para residentes de EE. UU., con muy pocas excepciones que el folleto no detalla. No se ofrece en la UE ni en el EEE (tampoco en España) y excluye Canadá. El resto de países, sin confirmar.",
+     "notaEn": "Intended for US residents, with very limited exceptions the prospectus does not detail. Not offered in the EU or EEA (nor in Spain), and Canada is excluded. Other countries, unconfirmed.",
+     "verificadaEl": "2026-12-18"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-18",
+    "anadidaEl": "2026-12-18",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Es un fondo registrado en EE. UU.; el folleto dice que no está registrado en ningún país de la UE ni del EEE y la CNMV no lo supervisa.",
+     "fuente": {
+      "titulo": "Franklin Templeton · folleto de FOBXX",
+      "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P"
+     },
+     "consultadaEl": "2026-12-18"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Solo tiene folleto estadounidense; no hay KID europeo.",
+     "fuente": {
+      "titulo": "Franklin Templeton · folleto de FOBXX",
+      "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P"
+     },
+     "consultadaEl": "2026-12-18"
+    },
+    "minimoCorto": "20 USD (Stellar)",
+    "salidaCorta": "Reembolso en la app",
+    "puntos": [
+     {
+      "texto": "Gastos netos del 0,15 % hasta 07/2028",
+      "fuente": {
+       "titulo": "Franklin Templeton · ficha de FOBXX",
+       "url": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "global-x-hscei-covered-call-m1",
+    "tipo": "rendimiento",
+    "titulo": "Global X HSCEI Covered Call: el ETF de Hong Kong, en clase tokenizada (OSL)",
+    "plataformaSlug": "osl",
+    "plataformaNombre": "OSL",
+    "categoria": "Acciones y capital privado",
+    "pais": "HK",
+    "resumen": "Clases tokenizadas M1, en dólares de Hong Kong y en dólares, de un ETF activo de Hong Kong que compra acciones del índice HSCEI y vende opciones de compra sobre él. Solo en el mercado primario y hoy solo a través de OSL, desde 5.000 HKD o 5.000 USD.",
+    "url": "https://www.globalxetfs.com.hk/funds/hscei-covered-call-etf/",
+    "cta": "Ver fuente",
+    "imagenAlt": "Global X HSCEI Covered Call: el ETF de Hong Kong, en clase tokenizada (OSL)",
+    "verificadaEl": "2026-12-18",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "HKD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "5.000 HKD o 5.000 USD, según la clase (1.000 en las siguientes)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones no cotizadas de clase M1 de un ETF de Hong Kong, representadas con tokens"
+     },
+     {
+      "etiqueta": "Estrategia",
+      "valor": "Acciones del índice HSCEI y venta de opciones de compra sobre él"
+     },
+     {
+      "etiqueta": "Gastos corrientes",
+      "valor": "0,75 % al año (estimado)"
+     },
+     {
+      "etiqueta": "Valor liquidativo",
+      "valor": "9,26 HKD y 0,93 USD (17/12/2026)"
+     },
+     {
+      "etiqueta": "Dónde",
+      "valor": "Solo a través de OSL, en el mercado primario"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-18"
+     },
+     {
+      "texto": "Fondo de Hong Kong que se vende a través de OSL: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-18"
+     },
+     {
+      "texto": "Vender opciones de compra limita lo que se gana si el índice sube y no evita las pérdidas si baja: puedes perder dinero.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-18"
+     },
+     {
+      "texto": "Solo se suscribe y reembolsa con el gestor, a través de un distribuidor; no se puede vender a otra persona ni en un mercado.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-18"
+     },
+     {
+      "texto": "El reparto mensual no está garantizado y puede salir del capital, lo que reduce el valor de tu inversión.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-18"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.globalxetfs.com.hk/funds/hscei-covered-call-etf/",
+     "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5",
+     "https://www.globalxetfs.com.hk/research/first-tokenized-fund-for-global-x-etf/"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-18",
+    "descripcion": "Global X HSCEI Covered Call Active ETF es un ETF activo de Hong Kong, gestionado por Mirae Asset Global Investments (Hong Kong), que compra las acciones del índice Hang Seng China Enterprises (HSCEI) y vende opciones de compra sobre el índice para cobrar primas: eso limita lo que gana si el índice sube y no evita las pérdidas si baja. Sus clases M1 no cotizan: están tokenizadas, se suscriben y reembolsan cada día hábil solo en el mercado primario, a través de un distribuidor habilitado (hoy, solo OSL), y no se pueden transferir entre personas ni vender en un mercado secundario. El registro oficial de partícipes está fuera de la cadena y el pago es en efectivo. Mínimo inicial de 5.000 HKD o 5.000 USD, según la clase (1.000 en las siguientes); gastos corrientes estimados del 0,75 % al año. Reparte cada mes a discreción del gestor y puede pagar con cargo al capital. No es la clase que cotiza en la bolsa de Hong Kong (3416). Qué se adquiere: participaciones no cotizadas de clase M1 representadas mediante tokens.",
+    "fuentes": [
+     "https://www.globalxetfs.com.hk/funds/hscei-covered-call-etf/",
+     "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5",
+     "https://www.globalxetfs.com.hk/research/first-tokenized-fund-for-global-x-etf/"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "OSL (plataforma de activos virtuales con licencia de la SFC de Hong Kong), hoy el único distribuidor"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "Mirae Asset Global Investments (Hong Kong) Limited"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones no cotizadas de clase M1 representadas mediante tokens"
+     },
+     {
+      "etiqueta": "Custodia",
+      "valor": "Cititrust (fondo); OSL Digital Securities (tokens); agente de transferencias, Citicorp Financial Services"
+     },
+     {
+      "etiqueta": "Clases",
+      "valor": "M1 en HKD y M1 en USD (la M1 en RMB no se activa)"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 18/12/2026",
+      "valor": "Suscripción diaria en el mercado primario, a través de OSL",
+      "fechaDato": "2026-12-18",
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://www.globalxetfs.com.hk/research/first-tokenized-fund-for-global-x-etf/",
+      "alcance": "Global X: «Currently, this tokenised fund can only be purchased through OSL, a licensed virtual asset platform in Hong Kong.»"
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 5.000 HKD (clase M1 en HKD) o 5.000 USD (clase M1 en USD); 1.000 en las siguientes",
+      "fechaDato": "2026-08-27",
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5",
+      "alcance": "Documento de datos de la clase tokenizada: «Minimum initial investment: Class M1 (HKD) Shares: HKD5,000 Class M1 (RMB) Shares: RMB5,000 Class M1 (USD) Shares: USD5,000». «Minimum subsequent investment: Class M1 (HKD) Shares: HKD1,000 Class M1 (RMB) Shares: RMB1,000 Class M1 (USD) Shares: USD1,000»"
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar desde España: solo a través de OSL, plataforma con licencia en Hong Kong",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://www.globalxetfs.com.hk/research/first-tokenized-fund-for-global-x-etf/",
+      "alcance": "Global X: «Currently, this tokenised fund can only be purchased through OSL, a licensed virtual asset platform in Hong Kong.»"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Cada día hábil, solo con el gestor a través del distribuidor; sin mercado secundario",
+      "fechaDato": "2026-08-27",
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5",
+      "alcance": "Documento de datos: «Dealing frequency: Daily (each Business Day)». «Tokenised class(es) of shares of the Sub-Fund (as defined below) are only offered in the primary market and there is no trading on any secondary markets.» «Tokenised Shares are currently not permitted for peer-to-peer transfer or trading on any secondary markets.»"
+     },
+     {
+      "etiqueta": "Gastos corrientes",
+      "valor": "0,75 % al año (estimado)",
+      "fechaDato": "2026-08-27",
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5",
+      "alcance": "Documento de datos: «Class M1 (HKD) Shares: estimated to be 0.75%»."
+     },
+     {
+      "etiqueta": "Valor liquidativo",
+      "valor": "9,26 HKD (clase M1 en HKD) y 0,93 USD (clase M1 en USD)",
+      "fechaDato": "2026-12-17",
+      "fechaConsulta": "2026-12-18",
+      "fuente": "https://www.globalxetfs.com.hk/funds/hscei-covered-call-etf/",
+      "alcance": "Global X: «NAV Per Share (Unlisted Class M1 in HKD) HKD $9.26», «NAV Per Share (Unlisted Class M1 in USD) USD $0.93»."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [
+      {
+       "paises": [
+        "HK"
+       ],
+       "requisito": "Abrir cuenta en OSL y superar su verificación",
+       "requisitoEn": "Open an OSL account and pass its verification"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.globalxetfs.com.hk/research/first-tokenized-fund-for-global-x-etf/",
+       "titulo": "Global X · primer fondo tokenizado · cómo comprarlo",
+       "literal": "Currently, this tokenised fund can only be purchased through OSL, a licensed virtual asset platform in Hong Kong.",
+       "consultadaEl": "2026-12-18"
+      }
+     ],
+     "nota": "Hoy solo se compra a través de OSL, plataforma con licencia en Hong Kong. No publica qué otros países admite: España y el resto, sin confirmar.",
+     "notaEn": "Today it can only be bought through OSL, a licensed platform in Hong Kong. It does not publish which other countries are accepted: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-18"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-18",
+    "anadidaEl": "2026-12-18",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Fondo de Hong Kong; su distribuidor tiene que tener licencia de la SFC de Hong Kong. No lo supervisa un supervisor de la UE ni la CNMV.",
+     "fuente": {
+      "titulo": "Mirae Asset · documento de datos de la clase tokenizada M1",
+      "url": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5"
+     },
+     "consultadaEl": "2026-12-18"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Tiene documento de datos de Hong Kong; no hay folleto ni KID europeos.",
+     "fuente": {
+      "titulo": "Mirae Asset · documento de datos de la clase tokenizada M1",
+      "url": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5"
+     },
+     "consultadaEl": "2026-12-18"
+    },
+    "minimoCorto": "5.000 HKD o 5.000 USD",
+    "salidaCorta": "Reembolso diario con el gestor",
+    "puntos": [
+     {
+      "texto": "Custodio del fondo: Cititrust",
+      "fuente": {
+       "titulo": "Mirae Asset · documento de datos de la clase tokenizada M1",
+       "url": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  }
+ ],
+ "textosEnOfertas": {},
+ "noEntran": {
+  "csop-hkd-money-market-class-t": "Clase T HKD tokenizada del CSOP Hong Kong Dollar Money Market ETF: el documento pide no ponerle botón de contratación (no se confirma qué distribuidor la vende hoy) y la ficha lo exige. Va en el texto de la nueva plataforma CSOP Asset Management.",
+  "wisdomtree-wtpix-epxc-exio": "WisdomTree EPXC en EX.IO: solo para profesionales de Hong Kong y sin mínimo publicado; la gestora (wisdomtreeprime.com) respondió 403. Va en el texto del radar de EX.IO.",
+  "wisdomtree-wtsix-exio": "WisdomTree WTSIX en EX.IO: lo mismo que EPXC; la gestora (wisdomtreeconnect.com) respondió 403. Va en el texto del radar de EX.IO.",
+  "reental-madrid-8": "Reental MAD-8: su web no acredita ventana de suscripción, mínimo ni unidades disponibles (documento, sección 2).",
+  "liqi-creditos-empresas": "tokens.liqi.com.br volvió a responder 403. No se elude: sigue vencida y sin cifras.",
+  "mtbill": "midas.app respondió 403. No se elude: sigue vencida y sin cifras."
+ }
+}

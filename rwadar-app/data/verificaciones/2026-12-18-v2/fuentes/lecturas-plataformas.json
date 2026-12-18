@@ -1,0 +1,221 @@
+{
+ "creal-fondos": {
+  "url": "https://creal-sec.jp/funds",
+  "horaUtc": "2026-12-18T10:41:18Z",
+  "http": 200,
+  "archivo": "fuentes/creal-fondos.txt",
+  "sha256": "6651b94976bb63fef9be065d0155211019392ee32681f8a4c7c37e0f1698a194",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "creal-prtimes": {
+  "url": "https://prtimes.com/main/html/rd/p/000000004.000195526.html",
+  "horaUtc": "2026-12-18T10:41:14Z",
+  "http": 200,
+  "archivo": "fuentes/creal-prtimes.txt",
+  "sha256": "af5a0b5f08a3b16b94cee36de4bdb4a2920f4f1da95004a05c24545ae64c4675",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "545d5e6800090bfae8cfb833e89761e4ca677bb53c80eff2e1b5b8078b8503c2"
+ },
+ "creal-web": {
+  "url": "https://creal-sec.jp/",
+  "horaUtc": "2026-12-18T10:41:10Z",
+  "http": 200,
+  "archivo": "fuentes/creal-web.txt",
+  "sha256": "1cfbab5f97dc75448622fbe8d18ba302f107afd0be3d3fb82f2af1189a13aa39",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "injective-blog": {
+  "url": "https://injective.com/blog/injective-one-launch",
+  "horaUtc": "2026-12-18T10:41:30Z",
+  "http": 200,
+  "archivo": "fuentes/injective-blog.txt",
+  "sha256": "45e1a060a213670b960fa49e3b06982975b99b7689111bc31781f4409778e227",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "injective-one": {
+  "url": "https://one.injective.com/",
+  "horaUtc": "2026-12-18T10:41:25Z",
+  "http": 200,
+  "archivo": "fuentes/injective-one.txt",
+  "sha256": "4cd26965988b5180faee59f17002d956466ae9b6c4ce793101bc925f86799558",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "injective-securitize": {
+  "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Launches-Three-Institutional-Tokenized-Funds-on-Injective/default.aspx",
+  "horaUtc": "2026-12-18T10:41:36Z",
+  "http": 403,
+  "archivo": "fuentes/injective-securitize.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "f97eaca674a49c0595f71cd096ab2a45a7c7e6f84ef3b0b37dc89e80b79006be"
+ },
+ "kraken-oir-eu": {
+  "url": "https://blog.kraken.com/product/fixed-rate-rewards/oir-is-live-in-europe",
+  "horaUtc": "2026-12-18T10:39:59Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-oir-eu.txt",
+  "sha256": "e92a2018480e8005ae931c03db27ff08631c4b8034406dd1a43018c52ba11bc3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-oir-soporte": {
+  "url": "https://support.kraken.com/articles/360044886311-overview-of-opt-in-rewards-on-kraken",
+  "horaUtc": "2026-12-18T10:40:04Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-oir-soporte.txt",
+  "sha256": "ea3f04733aa587594a7c0576ca9a05271928bd436c703ab91b928dbfa41557c2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-xpo-blog": {
+  "url": "https://blog.kraken.com/news/introducing-xpos",
+  "horaUtc": "2026-12-18T10:39:55Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-xpo-blog.txt",
+  "sha256": "f126553e40d8535cc499dcd8fee5e8491ff4a8be12ec31b2adbaf5d487cafdac",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-xpo-payward": {
+  "url": "https://www.payward.com/press-release/payward-launches-xpo",
+  "horaUtc": "2026-12-18T10:39:50Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-xpo-payward.txt",
+  "sha256": "d9ca9a44ca31ed1c90ec3ca3e7232b896a58828feca939ea029a28684c95c683",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "bcbf7a61ce048122da44d27d0aac3a69850b13497d7597b706b4f128f19dc87b"
+ },
+ "kucoin-consejo": {
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+  "horaUtc": "2026-12-18T10:40:18Z",
+  "http": 403,
+  "archivo": "fuentes/kucoin-consejo.txt",
+  "sha256": "fe98b2e1c95d521f9e759234e386cc89e2a3654c28f0889da892dc594911ed51",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "2d44588f451a67d6734da79ebbc3e4f82b7259ecc7a15abdd6efb7a37d3784a0"
+ },
+ "kucoin-fma-autorizacion": {
+  "url": "https://www.fma.gv.at/en/granting-of-authorisation-kucoin-eu-exchange-gmbh/",
+  "horaUtc": "2026-12-18T10:40:34Z",
+  "http": 403,
+  "archivo": "fuentes/kucoin-fma-autorizacion.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "79b5832bc9cbb877d00c05926680a965092acb296c91e9128ca4967cb12bfe85"
+ },
+ "kucoin-fma-orden": {
+  "url": "https://www.fma.gv.at/en/announcement-fma-prohibits-kucoin-eu-exchange-gmbh-from-conducting-business-due-to-organisational-measures-to-be-implemented-regarding-the-observance-of-eu-sanctions-measures/",
+  "horaUtc": "2026-12-18T10:40:30Z",
+  "http": 403,
+  "archivo": "fuentes/kucoin-fma-orden.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "bc7c0297abc7ddb8e2365cec08bc4443e36550564458ccbd8724528f1fd4a12a"
+ },
+ "kucoin-regelex": {
+  "url": "https://regelex.com/legislation/32026R2846",
+  "horaUtc": "2026-12-18T10:40:14Z",
+  "http": 403,
+  "archivo": "fuentes/kucoin-regelex.txt",
+  "sha256": "f5f6922188020ab0d35d812114226a0093d28e392fc33b731a2c3f7020ab786a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kucoin-reglamento": {
+  "url": "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+  "horaUtc": "2026-12-18T10:40:09Z",
+  "http": 202,
+  "archivo": "fuentes/kucoin-reglamento.txt",
+  "sha256": "d00dab446af28ec94403b6c45aee36aa7095b84b512e2e06647deb96eaeef89c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kucoin-respuesta": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision",
+  "horaUtc": "2026-12-18T10:40:25Z",
+  "http": 200,
+  "archivo": "fuentes/kucoin-respuesta.txt",
+  "sha256": "42f310123ca499ae290a0093aeaf30d696bb1586afa7029d3598ca68fc832c21",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "renga-fondo4": {
+  "url": "https://renga.digitalsecurities.jp/fund/renga-04/",
+  "horaUtc": "2026-12-18T10:40:59Z",
+  "http": 404,
+  "archivo": "fuentes/renga-fondo4.txt",
+  "sha256": "2302c1cd94dd8424544032cc3d8885efa2223352657e271068a8caaa29ee85d7",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "a0c8ac491870d8d1a42da025e0b03e8cd3d976b713c80318640311432d418959"
+ },
+ "renga-prtimes": {
+  "url": "https://prtimes.com/main/html/rd/p/000000030.000126590.html",
+  "horaUtc": "2026-12-18T10:41:03Z",
+  "http": 200,
+  "archivo": "fuentes/renga-prtimes.txt",
+  "sha256": "e84200f7aded3ca681e1a069fbb91b8e5a23e6db5cfab78e93ed51a733a28d2c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "renga-requisitos": {
+  "url": "https://faq.renga.digitalsecurities.jp/answer/696e25ad9473b97603b46d45/",
+  "horaUtc": "2026-12-18T10:40:53Z",
+  "http": 200,
+  "archivo": "fuentes/renga-requisitos.txt",
+  "sha256": "32ab4a8dedbb863028a6ee86333536a7f6bd65b2464bbbf699be97c4976ceb66",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "renga-web": {
+  "url": "https://renga.digitalsecurities.jp/",
+  "horaUtc": "2026-12-18T10:40:46Z",
+  "http": 200,
+  "archivo": "fuentes/renga-web.txt",
+  "sha256": "859972e2b607647bc6c42fe31127575befa627a2526d757aaf9e0736e2aaddc3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "sgf-amf": {
+  "url": "https://www.amf-france.org/en/warnings/white-lists/casp/societe-generale-forge",
+  "horaUtc": "2026-12-18T10:41:55Z",
+  "http": 200,
+  "archivo": "fuentes/sgf-amf.txt",
+  "sha256": "33a1f05a82e35ede289aa6e020b3e9d88d3316bd6e1409d865098338a119031c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "sgf-ejecucion": {
+  "url": "https://www.sgforge.com/sgf-launches-crypto-asset-execution-services/",
+  "horaUtc": "2026-12-18T10:41:47Z",
+  "http": 200,
+  "archivo": "fuentes/sgf-ejecucion.txt",
+  "sha256": "6321427296733fbc99e861660cef6b42fbed08ec32313e931d4cf1e9982955ed",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "b97a1ce3f399c585fb4fe665bfeb5bfc839371e9201acb676331c8f272be8c61"
+ },
+ "sgf-tesoreria": {
+  "url": "https://www.sgforge.com/sg-intergrates-eurcv-into-group-treasury/",
+  "horaUtc": "2026-12-18T10:41:43Z",
+  "http": 200,
+  "archivo": "fuentes/sgf-tesoreria.txt",
+  "sha256": "548b24a267ad8aa63d9fdda0c199bcf56389f280adab0041865665d336d61ce8",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "7cabae88465fab7991c09ba80a5ff53f92c677f8564d3257880a66201e8a3ee5"
+ },
+ "tradable-stellar": {
+  "url": "https://stellar.org/press/tradable-agrees-to-bring-up-to-usd1-billion-in-tokenized-private-credit-assets-to-stellar",
+  "horaUtc": "2026-12-18T10:39:44Z",
+  "http": 200,
+  "archivo": "fuentes/tradable-stellar.txt",
+  "sha256": "45ec66f92c074311a3348a572cc07215aa7928a8fd7b6570e57c448e0474fa5c",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "4b420734909fd445b245002eb3ace278c473f574a93c9c995e2860e9b5c0dadf"
+ },
+ "tradable-vpc": {
+  "url": "https://www.victoryparkcapital.com/article/victory-park-capital-and-tradable-launch-valts-tokenizing-access-to-asset-backed-credit/",
+  "horaUtc": "2026-12-18T10:39:39Z",
+  "http": 200,
+  "archivo": "fuentes/tradable-vpc.txt",
+  "sha256": "e5e75dd36cbd1b9fac45b0fc64b9b891dcdf5cdcc2b21083867fd8e8f0372993",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "63348d0d3d078eb98fbb1df689e406639e9f26bf694dc042c67245efee066b09"
+ },
+ "tradable-web": {
+  "url": "https://www.tradable.xyz/",
+  "horaUtc": "2026-12-18T10:39:33Z",
+  "http": 200,
+  "archivo": "fuentes/tradable-web.txt",
+  "sha256": "8a1862de56a6531c89cbc86771553dbb7c6c319c1925ec5df5571462225e5a5e",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

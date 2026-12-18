@@ -1,0 +1,122 @@
+{
+ "fecha": "2026-12-18",
+ "nota": "Edición del 18/12/2026 con el documento V2 del día (N01–N03): 24 noticias. En «hoy», la del Banco de Japón (fechada hoy), la de KuCoin Global (norma del 17/12, con su fecha, que se aplica desde hoy) y la de OKX del 16/12, actualizada con las operaciones del 18/12 y con su fecha original, como pide el documento. Las demás bajan a «importante»; salen por el tope de 24 las más antiguas. Lecturas con el lector del proyecto (petición normal, sin eludir bloqueos); las copias no van a Git. EUR-Lex respondió 202 con el texto completo del reglamento (se cita como apoyo de la fecha del 18/12; la fuente de la noticia es la declaración de KuCoin, leída con 200).",
+ "documento": "RWAdar_2026-12-18_V2_Investigacion_Consolidada_Claude.md, noticias N01–N03 y A01",
+ "fuera": [
+  {
+   "id": "a01-nueva-zelanda-consulta-stablecoins-nzd",
+   "motivo": "El documento la deja para una Agenda que la web no tiene y la página de la FMA respondió 403 (no se elude): no entra como noticia."
+  },
+  {
+   "id": "kucoin-fma-austria",
+   "motivo": "La orden de la FMA de Austria a KuCoin EU Exchange GmbH respondió 403 (no se elude): la noticia no la cuenta."
+  },
+  {
+   "id": "hechos-del-17",
+   "motivo": "xPO de Payward, U.S. Bank con USDC, tZERO y FOBXX, la propuesta de la SEC, FAAST de Figure y Agora, las cifras de la SFC y la tanda de Coinbase en ADGM: el documento los da como contexto del 17, no como noticias del 18 (xPO entra en el radar de Kraken; FOBXX, como oferta)."
+  },
+  {
+   "id": "tope",
+   "motivo": "Por el tope de 24 salen de la edición: dinari-limo-dshares-colombia, occ-abre-solicitudes-emisores-stablecoins-genius."
+  }
+ ],
+ "noticias": [
+  {
+   "id": "boj-tipos-150-diciembre-2026",
+   "fechaFuente": "2026-12-18",
+   "seccion": "hoy",
+   "imagen": "tokio-banco-central-piedra",
+   "fuente": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+   "lecturas": [
+    {
+     "clave": "boj-decision",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+     "http": 200,
+     "horaUtc": "2026-12-18T10:43:06Z",
+     "sha256Lectura": "ac7270f6f3064c064e3509a4539c985033a427f327599e210e1e569c74a70b20"
+    },
+    {
+     "clave": "boj-previa",
+     "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
+     "http": 200,
+     "horaUtc": "2026-12-18T10:43:06Z",
+     "sha256Lectura": "62f98b58ce8e9fec7677287032bcd9f1e4e709fc780a985aa3b95a8c6cef205e"
+    }
+   ]
+  },
+  {
+   "id": "kucoin-global-ue-transacciones-18-diciembre",
+   "fechaFuente": "2026-12-17",
+   "seccion": "hoy",
+   "imagen": "real-comision-europea-berlaymont",
+   "fuente": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision",
+   "lecturas": [
+    {
+     "clave": "kucoin-respuesta",
+     "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision",
+     "http": 200,
+     "horaUtc": "2026-12-18T10:40:25Z",
+     "sha256Lectura": "42f310123ca499ae290a0093aeaf30d696bb1586afa7029d3598ca68fc832c21"
+    },
+    {
+     "clave": "kucoin-reglamento-celex",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2846",
+     "http": 202,
+     "horaUtc": "2026-12-18T10:43:05Z",
+     "sha256Lectura": "d2af3c4ee0b907995cdfc00a640f9492685e7588230a7310d53706c5ef313a4b"
+    }
+   ]
+  },
+  {
+   "id": "okx-siete-unified-tokenized-stocks-calendario",
+   "fechaFuente": "2026-12-16",
+   "seccion": "hoy",
+   "imagen": "sala-mercados-dia",
+   "fuente": "https://www.okx.com/en-eu/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+   "lecturas": [
+    {
+     "clave": "okx-calendario",
+     "url": "https://www.okx.com/en-eu/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+     "http": 200,
+     "horaUtc": "2026-12-18T10:43:11Z",
+     "sha256Lectura": "d2e5fb384b5b458db99bcfc703f64e01cf6afc93b030035d72e8bcdcadcf014b"
+    },
+    {
+     "clave": "okx-terminos",
+     "url": "https://www.okx.com/es-la/help/unified-tokenized-stocks",
+     "http": 200,
+     "horaUtc": "2026-12-18T10:43:16Z",
+     "sha256Lectura": "ed31cff43c30793675e68eeac07a53d95419fec6cd3679913daa1ff3220a026b"
+    },
+    {
+     "clave": "okx-trades-XMEITUAN",
+     "url": "https://www.okx.com/api/v5/market/trades?instId=XMEITUAN-USDT&limit=5",
+     "http": 200,
+     "horaUtc": "2026-12-18T10:43:21Z",
+     "sha256Lectura": "7db5fe7bc8eb7541b74a4ab6300fe2abfc9ef784e241837677a9236ee2d6e61c"
+    },
+    {
+     "clave": "okx-trades-XDIS",
+     "url": "https://www.okx.com/api/v5/market/trades?instId=XDIS-USDT&limit=5",
+     "http": 200,
+     "horaUtc": "2026-12-18T10:43:21Z",
+     "sha256Lectura": "d5a36cf44be248ffc530bd50a47561133350e52971262f0770a619fd9522c917"
+    },
+    {
+     "clave": "okx-trades-XDJT",
+     "url": "https://www.okx.com/api/v5/market/trades?instId=XDJT-USDT&limit=5",
+     "http": 200,
+     "horaUtc": "2026-12-18T10:43:22Z",
+     "sha256Lectura": "f7aaf70da8e113f93ee0ad46b78ead8dac47ad4124eebdf566de00ebb86821de"
+    },
+    {
+     "clave": "okx-trades-XILMN",
+     "url": "https://www.okx.com/api/v5/market/trades?instId=XILMN-USDT&limit=5",
+     "http": 200,
+     "horaUtc": "2026-12-18T10:43:22Z",
+     "sha256Lectura": "a45e2ffc4f6706e4155ccf4014273d61c1fbc3b858677a4ca6bb801eb9d56720"
+    }
+   ]
+  }
+ ]
+}

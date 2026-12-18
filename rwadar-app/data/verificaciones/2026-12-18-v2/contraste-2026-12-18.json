@@ -1,0 +1,241 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-18",
+  "etiqueta": "2026-12-18",
+  "revisionAnterior": "cd863609-8712-38c0-4505-30d6eb5aeb12",
+  "revisionNueva": "8fae5b0c-5430-c9c2-355b-1febef08d178",
+  "decision": "Investigación V2 del 18/12/2026 de la dirección: entran 6 plataformas en el radar (Tradable, CSOP, renga, CREAL Securities, Injective y Societe Generale-FORGE) y 2 ofertas (FOBXX de Franklin Templeton y Global X M1 de OSL), se releen las tres fichas de Spiko y Touchstone (que pasa a «No disponible desde España», como ya decía su ficha), y el radar se comprueba entero, con textos nuevos de KuCoin (prohibición de transacciones en la UE desde el 18/12), Kraken (xPO), EX.IO (EPXC y WTSIX solo para profesionales), Nomura (registro de la FSA) y Avenkira. Nomura Landport cierra hoy y no se re-fecha. CSOP clase T, EPXC, WTSIX, Reental MAD-8, Liqi y mTBILL no entran como ofertas; tZERO, WisdomTree, la FMA de Austria y la de Nueva Zelanda respondieron 403 y no se elude.",
+  "archivos": {
+    "altas.json": "601fef7b54fb2595af7f503849c150a2be961ad223f8169fe6144e1052226d59",
+    "cambios-radar.json": "6074a86df09aa99d0b30053dbbc2af90492cfacd4b3b3812e803457e500450b9",
+    "radar-contraste-2026-12-18.json": "01b090556568ab9c8b91ea7808cd478d324ca504ae2f973b5bcb2287649edf78",
+    "fuentes/lecturas-curl-pdf.json": "efe38f1af95f1cedf3b28a65d6d6c86c2d65252b38aef660952f59ca0fad9208",
+    "fuentes/lecturas-curl.json": "78f3de8cc1bdb41653cd8db30b7fcf632646bec69ea7e287442a308699f75dce",
+    "fuentes/lecturas-fichas.json": "8cabde69f8bf55965d8f8de21072e7094fddd403d72da95f4600dc76ef8839a0",
+    "fuentes/lecturas-noticias-datos.json": "7df75c53b3ec6d93b6e955ce287b030ca7d894221e8f81e3fdf560cd67d1b6cf",
+    "fuentes/lecturas-noticias.json": "245ccf8ede76dcd8861863d618bee263898599a7c675a4a8388b3ebd478ff3c2",
+    "fuentes/lecturas-ofertas.json": "24d39fc9512deba1f1c668b2e7bd7c4eba3828b0ae687b48e31fad6469c2af8a",
+    "fuentes/lecturas-plataformas.json": "1eb1737ed4e67655ad53c9e32e7b2e49599968855abe90f2f320b09740aefd82",
+    "fuentes/lecturas-radar-2026-12-18.json": "8aa37d22f51a9acf3c6cd5eab0b9e7d456f03d76f3e82ded1e953632a2861903",
+    "fuentes/lecturas-radar-buscador.json": "80b0b11737e74cac941eb2b8215c172a2e30a83447a786d0a36faf5469d83237",
+    "fuentes/lecturas-radar-curl.json": "b15825c982368d3f5c27a0f4b66cce66650faa32bef448128d650e3d73007e68",
+    "fuentes/lecturas-radar-manual.json": "a1d568156e5e3f03ab2892853c3131cb4eef0d5c4dd3d62ecdff2edbfd59e7e5",
+    "fuentes/lecturas-releidas.json": "4f7b680585f3d369afe8411e0ce5fb9f3b6c42e1468e7a46bfe54b77f80e1080"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "tradable",
+      "csop-asset-management",
+      "renga-digital-securities",
+      "creal-securities",
+      "injective",
+      "societe-generale-forge"
+    ],
+    "ofertas": [
+      "franklin-fobxx-benji-us",
+      "global-x-hscei-covered-call-m1"
+    ]
+  },
+  "actualizaciones": [
+    "touchstone-d-square-shin-sapporo",
+    "spiko-smart-cash-dolar",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar"
+  ],
+  "notas": {
+    "touchstone-d-square-shin-sapporo": "Releída: mismas condiciones (mínimo de 1.000.000 JPY, solicitudes hasta el 23/12/2026). El acceso desde España pasa a «No disponible», como ya decían su referencia y su tabla de países.",
+    "spiko-smart-cash-dolar": "Rendimiento anualizado a 30 días sin cambios (4,65 %), con el valor liquidativo del 16/12 (1,031914 $) → 17/12/2026 (1,032043 $). Página de datos y API pública de Spiko.",
+    "spiko-letras-del-tesoro-euro": "Rentabilidad a 30 días 2,46 % → 2,44 %, con el valor liquidativo del 16/12 (1,065204 €) → 17/12/2026 (1,065253 €). Página de datos y API pública de Spiko.",
+    "spiko-letras-del-tesoro-dolar": "Rentabilidad a 30 días en dólares 3,88 % → 3,91 %, con el valor liquidativo del 16/12 (1,106587 $) → 17/12/2026 (1,106717 $). Página de datos y API pública de Spiko."
+  },
+  "descartes": {
+    "nomura-landport-tokai-obu-yokohama-sugita": "Su plazo de venta acaba hoy (18/12/2026): no se re-fecha y su ficha caduca sola mañana.",
+    "csop-hkd-money-market-class-t": "Clase T HKD tokenizada del CSOP Hong Kong Dollar Money Market ETF: el documento pide no ponerle botón de contratación (no se confirma qué distribuidor la vende hoy) y la ficha lo exige. Va en el texto de la nueva plataforma CSOP Asset Management.",
+    "wisdomtree-wtpix-epxc-exio": "WisdomTree EPXC en EX.IO: solo para profesionales de Hong Kong y sin mínimo publicado; la gestora (wisdomtreeprime.com) respondió 403. Va en el texto del radar de EX.IO.",
+    "wisdomtree-wtsix-exio": "WisdomTree WTSIX en EX.IO: lo mismo que EPXC; la gestora (wisdomtreeconnect.com) respondió 403. Va en el texto del radar de EX.IO.",
+    "reental-madrid-8": "Reental MAD-8: su web no acredita ventana de suscripción, mínimo ni unidades disponibles (documento, sección 2).",
+    "liqi-creditos-empresas": "tokens.liqi.com.br volvió a responder 403. No se elude: sigue vencida y sin cifras.",
+    "mtbill": "midas.app respondió 403. No se elude: sigue vencida y sin cifras."
+  },
+  "retiradas": [],
+  "cierres": {
+    "touchstone-d-square-shin-sapporo": {
+      "fecha": "2026-12-23",
+      "prueba": {
+        "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+        "hora": "2026-12-18T11:04:14Z",
+        "literal": "2026年12月14日（月）から2026年12月23日（水）",
+        "copia": {
+          "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+          "sha256": "a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05",
+          "contiene": [
+            "（１）申込期間"
+          ],
+          "sha256Lectura": null
+        }
+      }
+    }
+  },
+  "cambiosRadar": [
+    "bitwise-onchain",
+    "chinaamc-hk",
+    "nexbridge",
+    "plume",
+    "panthertrade",
+    "amina-bank",
+    "avenkira",
+    "kucoin",
+    "kraken",
+    "ex-io",
+    "nomura-securities"
+  ],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": true,
+  "lecturasNoValidas": [
+    {
+      "id": "injective-securitize",
+      "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Launches-Three-Institutional-Tokenized-Funds-on-Injective/default.aspx",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "kucoin-consejo",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "kucoin-fma-autorizacion",
+      "url": "https://www.fma.gv.at/en/granting-of-authorisation-kucoin-eu-exchange-gmbh/",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "kucoin-fma-orden",
+      "url": "https://www.fma.gv.at/en/announcement-fma-prohibits-kucoin-eu-exchange-gmbh-from-conducting-business-due-to-organisational-measures-to-be-implemented-regarding-the-observance-of-eu-sanctions-measures/",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "kucoin-reglamento-c",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+      "http": 202,
+      "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+    },
+    {
+      "id": "renga-fondo4",
+      "url": "https://renga.digitalsecurities.jp/fund/renga-04/",
+      "http": 404,
+      "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+    },
+    {
+      "id": "tzero-fobxx-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726726/000121390026130559/ea0315937-425_tzero.htm",
+      "http": 403,
+      "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+    },
+    {
+      "id": "wt-epxc",
+      "url": "https://www.wisdomtreeprime.com/digital-funds/equity-fixed-income-funds/wtpix-epxc/",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "wt-gastos",
+      "url": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "wt-wtsix",
+      "url": "https://www.wisdomtreeconnect.com/digital-funds/asset-allocation/wtsix",
+      "http": 403,
+      "nota": "reto anti-bots: no se elude; lectura no válida"
+    },
+    {
+      "id": "fma-nz",
+      "url": "https://www.fma.govt.nz/business/focus-areas/consultation/consultation-proposed-class-designation-for-nzd-referenced-and-backed-stablecoins/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kucoin-reglamento-celex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2846",
+      "http": 202,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "tzero-fobxx-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/1726726/000121390026130559/ea0315937-425_tzero.htm",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "wt-epxc",
+      "url": "https://www.wisdomtreeprime.com/digital-funds/equity-fixed-income-funds/wtpix-epxc/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "wt-gastos",
+      "url": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "wt-wtsix",
+      "url": "https://www.wisdomtreeconnect.com/digital-funds/asset-allocation/wtsix",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "injective-securitize",
+      "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Launches-Three-Institutional-Tokenized-Funds-on-Injective/default.aspx",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kucoin-consejo",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kucoin-fma-autorizacion",
+      "url": "https://www.fma.gv.at/en/granting-of-authorisation-kucoin-eu-exchange-gmbh/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kucoin-fma-orden",
+      "url": "https://www.fma.gv.at/en/announcement-fma-prohibits-kucoin-eu-exchange-gmbh-from-conducting-business-due-to-organisational-measures-to-be-implemented-regarding-the-observance-of-eu-sanctions-measures/",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kucoin-regelex",
+      "url": "https://regelex.com/legislation/32026R2846",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "kucoin-reglamento",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+      "http": 202,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "renga-fondo4",
+      "url": "https://renga.digitalsecurities.jp/fund/renga-04/",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 53,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-18T10:36:57Z – 2026-12-18T10:37:00Z"
+}

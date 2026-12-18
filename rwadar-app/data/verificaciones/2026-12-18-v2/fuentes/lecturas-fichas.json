@@ -1,0 +1,34 @@
+{
+ "nomura-folleto": {
+  "url": "https://www.nomura.co.jp/sto/st12/pdf/2Y38C_mokuromisyo_2611.pdf",
+  "horaUtc": "2026-12-18T10:45:58Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-folleto.txt",
+  "sha256": "15c4c544fe8125c881bfe88ed475b4709988a1f6151c5fb042998e34c1b283f5",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "nomura-st12": {
+  "url": "https://www.nomura.co.jp/sto/st12/",
+  "horaUtc": "2026-12-18T10:45:56Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-st12.txt",
+  "sha256": "39c4315b3ed586ef503f1b8b719d626e2db4232df353f387647883601460ff36",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nomura-sto": {
+  "url": "https://www.nomura.co.jp/sto/",
+  "horaUtc": "2026-12-18T10:45:49Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-sto.txt",
+  "sha256": "79df97b636ee0188e5fb5ae816c897fcc2790f1e21f8b2874443bfdd5a134a95",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ts-tokai": {
+  "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+  "horaUtc": "2026-12-18T10:45:41Z",
+  "http": 200,
+  "archivo": "fuentes/ts-tokai.txt",
+  "sha256": "b591f102e9514f65087217289ffcb358bdade94ab6ce53d6fafad486362d28ed",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

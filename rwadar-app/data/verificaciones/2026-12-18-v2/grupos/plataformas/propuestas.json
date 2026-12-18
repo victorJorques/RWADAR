@@ -1,0 +1,640 @@
+{
+ "fecha": "2026-12-18",
+ "altas": [
+  {
+   "slug": "tradable",
+   "nombre": "Tradable",
+   "publica": {
+    "categoria_slug": "credito-privado",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "Alto",
+    "cadenas": "Stellar",
+    "web": "https://www.tradable.xyz/",
+    "aval": "Tradable Corp (EE. UU.) se presenta como mercado y plataforma de tokenización de activos privados. En las páginas leídas no cita licencia ni registro.",
+    "nota": "Mercado de crédito privado para gestoras e inversores institucionales: tokeniza fondos y préstamos y controla quién puede invertir y cobrar. Tokenizó VALTS, el fondo de crédito de Victory Park Capital en Stellar, que es para compradores cualificados de EE. UU. Desde España, sin confirmar."
+   },
+   "avalEn": "Tradable Corp (US) presents itself as a private asset marketplace and tokenization platform. The pages we read cite no licence or registration.",
+   "notaEn": "A private credit marketplace for asset managers and institutional investors: it tokenizes funds and loans and controls who can invest and receive distributions. It tokenized VALTS, Victory Park Capital’s credit fund on Stellar, which is for qualified purchasers in the US. From Spain, unconfirmed.",
+   "fuentes": [
+    {
+     "id": "tradable-web",
+     "tipo": "empresa",
+     "titulo": "Tradable · Liquidez para el crédito privado",
+     "url": "https://www.tradable.xyz/",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "tradable-vpc",
+     "tipo": "empresa",
+     "titulo": "Victory Park Capital · VPC y Tradable lanzan VALTS (15/10/2026)",
+     "url": "https://www.victoryparkcapital.com/article/victory-park-capital-and-tradable-launch-valts-tokenizing-access-to-asset-backed-credit/",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "tradable-stellar",
+     "tipo": "empresa",
+     "titulo": "Stellar · Tradable llevará hasta 1.000 millones de USD de crédito privado a Stellar (15/07/2026)",
+     "url": "https://stellar.org/press/tradable-agrees-to-bring-up-to-usd1-billion-in-tokenized-private-credit-assets-to-stellar",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    }
+   ],
+   "comprobaciones": {
+    "tradable-web": [
+     "Programmatic\\ compliance\\ AML/KYC,\\ accreditation\\ requirements,\\ and\\ transfer\\ restrictions\\ and\\ control\\ who\\ is\\ able\\ to\\ invest\\ in\\ the\\ asset\\ and\\ receive\\ distributions"
+    ],
+    "tradable-vpc": [
+     "VPC\\ has\\ partnered\\ with\\ Tradable\\ Corp\\ \\(“Tradable”\\),\\ a\\ private\\ asset\\ marketplace\\ and\\ tokenization\\ platform,\\ to\\ tokenize\\ VALTS\\.",
+     "The\\ Fund\\ will\\ initially\\ be\\ available\\ on\\ the\\ Stellar\\ blockchain\\ network\\.",
+     "VALTS\\ will\\ be\\ available\\ to\\ qualified\\ purchasers\\ in\\ the\\ United\\ States,\\ subject\\ to\\ onboarding,\\ KYC/AML\\ checks,\\ jurisdictional\\ eligibility\\ and\\ applicable\\ securities\\-law\\ requirements\\."
+    ],
+    "tradable-stellar": [
+     "today\\ announced\\ an\\ integration\\ with\\ the\\ Stellar\\ network\\ to\\ tokenize\\ up\\ to\\ \\$1\\ billion\\ of\\ private\\ credit\\ assets\\ onchain\\."
+    ]
+   },
+   "fuentesCompartidas": [],
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Victory Park Capital lanzó con Tradable VALTS, un fondo de acceso a su crédito respaldado por activos, tokenizado en Stellar (15/10/2026). Tradable anunció en julio que llevará a Stellar hasta 1.000 millones de USD en crédito privado.",
+     "fuentes": [
+      "tradable-vpc",
+      "tradable-stellar"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "En las páginas leídas Tradable no cita licencia ni registro; dice que aplica por programa los controles de identidad, de acreditación y de transferencia que fija cada operación.",
+     "fuentes": [
+      "tradable-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Es para gestoras e inversores institucionales; VALTS, por ejemplo, solo para compradores cualificados de EE. UU. No consta que se pueda desde España.",
+     "fuentes": [
+      "tradable-vpc",
+      "tradable-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_institucional",
+      "detalle": "No es para particulares: cada operación limita quién puede invertir (acreditación y verificación).",
+      "fuentes": [
+       "tradable-web"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Empresa de EE. UU. y productos de EE. UU.: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "fuentes": [
+       "tradable-vpc"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Victory Park Capital lanzó con Tradable VALTS, un fondo de acceso a su crédito respaldado por activos, tokenizado en Stellar (15/10/2026). Tradable anunció en julio que llevará a Stellar hasta 1.000 millones de USD en crédito privado.": "Victory Park Capital launched VALTS with Tradable, a feeder into its asset-backed credit, tokenized on Stellar (15/10/2026). In July Tradable announced it will bring up to USD 1 billion of private credit to Stellar.",
+    "En las páginas leídas Tradable no cita licencia ni registro; dice que aplica por programa los controles de identidad, de acreditación y de transferencia que fija cada operación.": "On the pages we read Tradable cites no licence or registration; it says it applies, by programme, the identity, accreditation and transfer controls set for each deal.",
+    "Es para gestoras e inversores institucionales; VALTS, por ejemplo, solo para compradores cualificados de EE. UU. No consta que se pueda desde España.": "It is for asset managers and institutional investors; VALTS, for example, only for qualified purchasers in the US. There is no evidence that it can be used from Spain.",
+    "No es para particulares: cada operación limita quién puede invertir (acreditación y verificación).": "It is not for retail investors: each deal limits who can invest (accreditation and verification).",
+    "Empresa de EE. UU. y productos de EE. UU.: sin folleto ni KID europeos y sin supervisión de la CNMV.": "A US company with US products: no European prospectus or KID and no CNMV supervision."
+   }
+  },
+  {
+   "slug": "csop-asset-management",
+   "nombre": "CSOP Asset Management",
+   "publica": {
+    "categoria_slug": "tesoro-y-fondos",
+    "region_slug": "asia-pacifico",
+    "actor": "Emisor",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.osl.com/hk-en/press-release/csop-hsbc-osl-launch-tokenised-money-market-fund",
+    "aval": "Gestora de Hong Kong. Su monetario en dólares de Hong Kong (CSOP Hong Kong Dollar Money Market ETF) está autorizado por la SFC desde el 29/06/2018, según el repositorio de fondos de HKEX.",
+    "nota": "Gestora de fondos de Hong Kong que lanzó en junio de 2026 una clase tokenizada no cotizada (clase T en HKD) de su monetario en dólares de Hong Kong, con HSBC como agente de tokenización. Solo se distribuye por distribuidores habilitados por la SFC; OSL tuvo seis meses de exclusiva. No confundir con la clase que cotiza en bolsa (3053). Desde España, sin confirmar."
+   },
+   "avalEn": "Hong Kong asset manager. Its Hong Kong dollar money market fund (CSOP Hong Kong Dollar Money Market ETF) has been authorised by the SFC since 29/06/2018, according to the HKEX fund repository.",
+   "notaEn": "Hong Kong fund manager that launched in June 2026 an unlisted tokenised class (Class T HKD) of its Hong Kong dollar money market fund, with HSBC as tokenisation agent. It is distributed only through distributors licensed by the SFC; OSL had six months of exclusivity. Not to be confused with the exchange-listed class (3053). From Spain, unconfirmed.",
+   "fuentes": [
+    {
+     "id": "csop-hkex",
+     "tipo": "regulador",
+     "titulo": "HKEX · Repositorio de fondos: CSOP Hong Kong Dollar Money Market ETF",
+     "url": "https://ifp.hkex.com.hk/fund-repository/fund/BMV635",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "csop-aviso",
+     "tipo": "documento_producto",
+     "titulo": "HKEX · Aviso de CSOP: nueva clase tokenizada T HKD (29/05/2026)",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0529/2026052901217.pdf",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "csop-prospecto-c",
+     "tipo": "folleto_regulatorio",
+     "titulo": "HKEX · Folleto de CSOP ETF Series (06/11/2026)",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600653.pdf",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "csop-osl",
+     "tipo": "empresa",
+     "titulo": "OSL · CSOP lanza su clase tokenizada con HSBC y firma con OSL (03/06/2026)",
+     "url": "https://www.osl.com/hk-en/press-release/csop-hsbc-osl-launch-tokenised-money-market-fund",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    }
+   ],
+   "comprobaciones": {
+    "csop-hkex": [
+     "SFC\\ authorisation\\ date\\ 29\\ Jun\\ 2018",
+     "Stock\\ code\\ 03053,\\ 83053"
+    ],
+    "csop-aviso": [
+     "the\\ Manager\\ will\\ launch\\ a\\ new\\ class\\ of\\ units\\ of\\ the\\ Sub\\-Fund,\\ namely\\ Class\\ T\\ HKD\\ Units\\ for\\ CSOP\\ Hong\\ Kong\\ Dollar\\ Money\\ Market\\ ETF\\ \\(“Class\\ T\\ HKD\\ Unit”\\)"
+    ],
+    "csop-prospecto-c": [
+     "Tokenisation\\ Agent¤\\ The\\ Hongkong\\ and\\ Shanghai\\ Banking\\ Corporation\\ Limited",
+     "“Eligible\\ Distributors”\\ means\\ any\\ SFC\\-licensed\\ virtual\\ asset\\ trading\\ platform\\ or\\ any\\ distributor\\ licensed\\ by\\ the\\ SFC\\ to\\ carry\\ on\\ Type\\ 1\\ regulated\\ activity\\ \\(dealing\\ in\\ securities\\)\\ appointed\\ to\\ distribute\\ tokenised\\ Unlisted\\ Class\\ of\\ Units"
+    ],
+    "csop-osl": [
+     "For\\ a\\ period\\ of\\ six\\ months,\\ CSOP\\ will\\ collaborate\\ with\\ OSL’s\\ SFC\\-licensed\\ virtual\\ asset\\ trading\\ platform\\ \\(VATP\\)\\ on\\ an\\ exclusive\\ basis"
+    ]
+   },
+   "fuentesCompartidas": [],
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "CSOP lanzó la clase T HKD, tokenizada y no cotizada, de su CSOP Hong Kong Dollar Money Market ETF el 03/06/2026, con HSBC como agente de tokenización; el folleto de noviembre la mantiene.",
+     "fuentes": [
+      "csop-aviso",
+      "csop-prospecto-c",
+      "csop-osl"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_documento_producto",
+     "detalle": "El repositorio de fondos de HKEX da la autorización del fondo por la SFC el 29/06/2018. Es la autorización del fondo, no un aval de cada canal.",
+     "fuentes": [
+      "csop-hkex"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "La clase tokenizada solo se distribuye por plataformas o intermediarios con licencia de la SFC; OSL tuvo seis meses de exclusiva desde junio y no consta qué distribuidor la ofrece hoy. No consta acceso desde España.",
+     "fuentes": [
+      "csop-prospecto-c",
+      "csop-osl"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "distribuidor_y_producto",
+      "detalle": "CSOP es la gestora, no un mercado ni un custodio: se contrata, si acaso, con un distribuidor habilitado.",
+      "fuentes": [
+       "csop-prospecto-c"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Fondo de Hong Kong: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "fuentes": [
+       "csop-hkex"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "CSOP lanzó la clase T HKD, tokenizada y no cotizada, de su CSOP Hong Kong Dollar Money Market ETF el 03/06/2026, con HSBC como agente de tokenización; el folleto de noviembre la mantiene.": "CSOP launched the unlisted tokenised Class T HKD of its CSOP Hong Kong Dollar Money Market ETF on 03/06/2026, with HSBC as tokenisation agent; the November prospectus keeps it.",
+    "El repositorio de fondos de HKEX da la autorización del fondo por la SFC el 29/06/2018. Es la autorización del fondo, no un aval de cada canal.": "The HKEX fund repository gives the fund’s SFC authorisation on 29/06/2018. It is the fund’s authorisation, not an endorsement of each channel.",
+    "La clase tokenizada solo se distribuye por plataformas o intermediarios con licencia de la SFC; OSL tuvo seis meses de exclusiva desde junio y no consta qué distribuidor la ofrece hoy. No consta acceso desde España.": "The tokenised class is only distributed through SFC-licensed platforms or intermediaries; OSL had six months of exclusivity from June and it is not known which distributor offers it today. There is no evidence of access from Spain.",
+    "CSOP es la gestora, no un mercado ni un custodio: se contrata, si acaso, con un distribuidor habilitado.": "CSOP is the manager, not a marketplace or a custodian: it is bought, if at all, through an eligible distributor.",
+    "Fondo de Hong Kong: sin folleto ni KID europeos y sin supervisión de la CNMV.": "A Hong Kong fund: no European prospectus or KID and no CNMV supervision."
+   }
+  },
+  {
+   "slug": "renga-digital-securities",
+   "nombre": "renga (Digital Securities)",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "asia-pacifico",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://renga.digitalsecurities.jp/",
+    "aval": "La opera Digital Securities Co., Ltd. (デジタル証券株式会社), inscrita en el registro de intermediarios de la FSA de Japón con el número 3471 de la Oficina de Kanto.",
+    "nota": "Plataforma japonesa que distribuye fondos inmobiliarios como valores digitales. Su cuarto fondo (dos edificios de alquiler en Tokio) captó 1.295 millones de JPY y empezó a funcionar el 17/12/2026: no está abierto. La cuenta exige nacionalidad japonesa y no vivir fuera de Japón seis meses o más al año."
+   },
+   "avalEn": "It is operated by Digital Securities Co., Ltd., listed in the Japanese FSA register of financial instruments business operators under Kanto number 3471.",
+   "notaEn": "Japanese platform that distributes real estate funds as digital securities. Its fourth fund (two rental buildings in Tokyo) raised JPY 1.295 billion and started operating on 17/12/2026: it is not open. An account requires Japanese nationality and not living outside Japan six months or more a year.",
+   "fuentes": [
+    {
+     "id": "renga-web",
+     "tipo": "empresa",
+     "titulo": "renga · Web de Digital Securities (aviso legal con su registro)",
+     "url": "https://renga.digitalsecurities.jp/",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "renga-requisitos",
+     "tipo": "empresa",
+     "titulo": "renga · Preguntas: quién puede abrir cuenta",
+     "url": "https://faq.renga.digitalsecurities.jp/answer/696e25ad9473b97603b46d45/",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "renga-prtimes",
+     "tipo": "empresa",
+     "titulo": "PR TIMES · Digital Securities: el fondo renga n.º 4 empieza a funcionar (17/12/2026)",
+     "url": "https://prtimes.com/main/html/rd/p/000000030.000126590.html",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    }
+   ],
+   "comprobaciones": {
+    "renga-web": [
+     "金融商品取引業：関東財務局長（金商）第3471号",
+     "デジタル証券株式会社"
+    ],
+    "renga-requisitos": [
+     "満18歳以上かつ満80歳未満\\ 日本国籍\\ 外国に年6ヶ月以上居住していない"
+    ],
+    "renga-prtimes": [
+     "募集総額12\\.95億円の資金調達を完了し、2026年12月17日から運用開始いたしました。"
+    ]
+   },
+   "fuentesCompartidas": [
+    "fsa-registro-intermediarios"
+   ],
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su cuarto fondo, sobre dos edificios de alquiler en Ryogoku y Magome (Tokio), cerró la captación de 1.295 millones de JPY y empezó a funcionar el 17/12/2026.",
+     "fuentes": [
+      "renga-prtimes"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "El registro de intermediarios de la FSA (corte del 31/10/2026) da a デジタル証券株式会社 con el número 3471 de la Oficina de Kanto, el mismo que declara su web.",
+     "fuentes": [
+      "fsa-registro-intermediarios",
+      "renga-web"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Para abrir cuenta como particular hay que tener entre 18 y 79 años, nacionalidad japonesa y no vivir fuera de Japón seis meses o más al año, entre otros requisitos. Desde España, no.",
+     "fuentes": [
+      "renga-requisitos"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_algunos_paises",
+      "detalle": "Solo para personas con nacionalidad japonesa que vivan en Japón y empresas con sede en Japón.",
+      "fuentes": [
+       "renga-requisitos"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Plataforma japonesa: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "fuentes": [
+       "renga-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Su cuarto fondo, sobre dos edificios de alquiler en Ryogoku y Magome (Tokio), cerró la captación de 1.295 millones de JPY y empezó a funcionar el 17/12/2026.": "Its fourth fund, on two rental buildings in Ryogoku and Magome (Tokyo), completed its JPY 1.295 billion raise and started operating on 17/12/2026.",
+    "El registro de intermediarios de la FSA (corte del 31/10/2026) da a デジタル証券株式会社 con el número 3471 de la Oficina de Kanto, el mismo que declara su web.": "The FSA register of financial instruments business operators (as of 31/10/2026) lists Digital Securities Co., Ltd. under Kanto number 3471, the same its website declares.",
+    "Para abrir cuenta como particular hay que tener entre 18 y 79 años, nacionalidad japonesa y no vivir fuera de Japón seis meses o más al año, entre otros requisitos. Desde España, no.": "To open a personal account you must be between 18 and 79, hold Japanese nationality and not live outside Japan six months or more a year, among other requirements. Not from Spain.",
+    "Solo para personas con nacionalidad japonesa que vivan en Japón y empresas con sede en Japón.": "Only for Japanese nationals living in Japan and companies based in Japan.",
+    "Plataforma japonesa: sin folleto ni KID europeos y sin supervisión de la CNMV.": "A Japanese platform: no European prospectus or KID and no CNMV supervision."
+   }
+  },
+  {
+   "slug": "creal-securities",
+   "nombre": "CREAL Securities",
+   "publica": {
+    "categoria_slug": "inmobiliario",
+    "region_slug": "asia-pacifico",
+    "actor": "Marketplace",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://creal-sec.jp/",
+    "aval": "CREAL Securities Inc. (クリアル証券株式会社), del grupo CREAL, declara el registro n.º 31 de la Oficina de Kanto. En la lista de la FSA del 31/10/2026 ese número figura a nombre de otra sociedad (臼木証券株式会社): no hemos comprobado que sea la misma con otro nombre.",
+    "nota": "Intermediario japonés del grupo CREAL para valores inmobiliarios digitales. Abrió su web y el alta de cuentas el 14/12/2026; el primer fondo está previsto para enero de 2027 y aún no hay ninguno abierto. Desde España, sin confirmar."
+   },
+   "avalEn": "CREAL Securities Inc., part of the CREAL group, declares Kanto registration number 31. In the FSA list of 31/10/2026 that number appears under another company name (Usuki Securities): we have not checked that it is the same company renamed.",
+   "notaEn": "Japanese CREAL group intermediary for digital real estate securities. It opened its website and account applications on 14/12/2026; the first fund is planned for January 2027 and none is open yet. From Spain, unconfirmed.",
+   "fuentes": [
+    {
+     "id": "creal-web",
+     "tipo": "empresa",
+     "titulo": "CREAL Securities · Web (aviso legal con su registro)",
+     "url": "https://creal-sec.jp/",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "creal-prtimes",
+     "tipo": "empresa",
+     "titulo": "PR TIMES · CREAL Securities abre su web el 14/12/2026",
+     "url": "https://prtimes.com/main/html/rd/p/000000004.000195526.html",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "creal-fondos",
+     "tipo": "empresa",
+     "titulo": "CREAL Securities · Lista de fondos",
+     "url": "https://creal-sec.jp/funds",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    }
+   ],
+   "comprobaciones": {
+    "creal-web": [
+     "商号：クリアル証券株式会社\\ 金融商品取引業者\\ 登録番号：関東財務局長（金商）第31号"
+    ],
+    "creal-prtimes": [
+     "初号ファンド公開予定時期は2027年1月を予定しております。",
+     "のウェブサイトを12月14日に公開し、口座開設を受付開始したことをお知らせいたします。",
+     "クリアルの完全子会社となり"
+    ],
+    "creal-fondos": [
+     "募集前/募集中のファンド\\ Coming\\ Soon",
+     "過去の募集実績はありません"
+    ]
+   },
+   "fuentesCompartidas": [
+    "fsa-registro-intermediarios"
+   ],
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Abrió su web y el alta de cuentas el 14/12/2026. Su lista de fondos está vacía («Coming Soon») y el primero está previsto para enero de 2027.",
+     "fuentes": [
+      "creal-prtimes",
+      "creal-fondos"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Su web declara el registro n.º 31 de la Oficina de Kanto. En la lista de la FSA del 31/10/2026 ese número es de 臼木証券株式会社; CREAL Securities dice que entró en el grupo CREAL en enero de 2025. No hemos comprobado que sean la misma sociedad.",
+     "fuentes": [
+      "creal-web",
+      "fsa-registro-intermediarios",
+      "creal-prtimes"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "No publica en las páginas leídas quién puede abrir cuenta ni desde qué países. No consta acceso desde España.",
+     "fuentes": [
+      "creal-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "lanzamiento",
+      "detalle": "Recién abierta: todavía no tiene ningún fondo publicado.",
+      "fuentes": [
+       "creal-fondos"
+      ]
+     },
+     {
+      "codigo": "fuera_ue",
+      "detalle": "Intermediario japonés: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "fuentes": [
+       "creal-web"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Abrió su web y el alta de cuentas el 14/12/2026. Su lista de fondos está vacía («Coming Soon») y el primero está previsto para enero de 2027.": "It opened its website and account applications on 14/12/2026. Its fund list is empty («Coming Soon») and the first fund is planned for January 2027.",
+    "Su web declara el registro n.º 31 de la Oficina de Kanto. En la lista de la FSA del 31/10/2026 ese número es de 臼木証券株式会社; CREAL Securities dice que entró en el grupo CREAL en enero de 2025. No hemos comprobado que sean la misma sociedad.": "Its website declares Kanto registration number 31. In the FSA list of 31/10/2026 that number belongs to Usuki Securities; CREAL Securities says it joined the CREAL group in January 2025. We have not checked that they are the same company.",
+    "No publica en las páginas leídas quién puede abrir cuenta ni desde qué países. No consta acceso desde España.": "The pages we read do not publish who can open an account or from which countries. There is no evidence of access from Spain.",
+    "Recién abierta: todavía no tiene ningún fondo publicado.": "Just opened: it has not published any fund yet.",
+    "Intermediario japonés: sin folleto ni KID europeos y sin supervisión de la CNMV.": "A Japanese intermediary: no European prospectus or KID and no CNMV supervision."
+   }
+  },
+  {
+   "slug": "injective",
+   "nombre": "Injective",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "global",
+    "actor": "Infraestructura",
+    "acceso": "Minorista",
+    "ticket": "No aplica",
+    "cadenas": "Injective",
+    "web": "https://one.injective.com/",
+    "aval": "Es una red de cadena de bloques, no una entidad financiera: en las páginas leídas no cita licencia. Cada producto que se emite en ella responde a su propio emisor.",
+    "nota": "Red de cadena de bloques para aplicaciones financieras que aloja instrumentos tokenizados. Securitize llevó a ella tres fondos (STAC, HINC y HLSCOPE) el 16/12/2026, y el 17/12 abrió Injective One, una aplicación para gestionar en un sitio cripto y activos tokenizados. Usarla no es suscribir esos fondos, que siguen con sus requisitos."
+   },
+   "avalEn": "It is a blockchain network, not a financial institution: the pages we read cite no licence. Each product issued on it is the responsibility of its own issuer.",
+   "notaEn": "Blockchain network for financial applications that hosts tokenised instruments. Securitize brought three funds to it (STAC, HINC and HLSCOPE) on 16/12/2026, and on 17/12 it opened Injective One, an app to manage crypto and tokenised assets in one place. Using it is not subscribing to those funds, which keep their own requirements.",
+   "fuentes": [
+    {
+     "id": "injective-one",
+     "tipo": "empresa",
+     "titulo": "Injective One · Aplicación",
+     "url": "https://one.injective.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "injective-blog",
+     "tipo": "empresa",
+     "titulo": "Injective · Presentamos Injective One (17/12/2026)",
+     "url": "https://injective.com/blog/injective-one-launch",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    }
+   ],
+   "comprobaciones": {
+    "injective-one": [
+     "The\\ New\\ Home\\ of\\ Onchain\\ Finance"
+    ],
+    "injective-blog": [
+     "Today,\\ we\\ are\\ launching\\ Injective\\ One,\\ a\\ new\\ home\\ for\\ onchain\\ finance\\ that\\ integrates\\ seamless\\ onboarding,\\ real\\-time\\ rewards,\\ and\\ portfolio\\ management\\ across\\ RWAs\\ and\\ crypto\\ into\\ a\\ single\\ intuitive\\ app\\.",
+     "Securitize\\ Brings\\ HINC,\\ STAC\\ and\\ HLSCOPE\\ to\\ Injective",
+     "December\\ 17,\\ 2026"
+    ]
+   },
+   "fuentesCompartidas": [],
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "El 17/12/2026 abrió Injective One, una aplicación para comprar, guardar y mover cripto y activos tokenizados en su red; el 16/12 Securitize anunció tres fondos en Injective.",
+     "fuentes": [
+      "injective-blog",
+      "injective-one"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es una red, no un intermediario: no cita licencia. La supervisión es la de cada emisor y cada distribuidor.",
+     "fuentes": [
+      "injective-blog"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "La aplicación está abierta en la web, pero no publica qué países admite ni qué productos tokenizados puede tener cada usuario. Desde España, sin confirmar.",
+     "fuentes": [
+      "injective-one"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "protocolo_no_emisor",
+      "detalle": "Que un fondo esté en Injective no lo hace accesible: STAC, HINC y HLSCOPE siguen siendo solo para inversores acreditados o cualificados.",
+      "fuentes": [
+       "injective-blog"
+      ]
+     },
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "Mezcla cripto y activos tokenizados en una misma aplicación: las recompensas en cripto no son rentabilidad de un producto regulado.",
+      "fuentes": [
+       "injective-blog"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "El 17/12/2026 abrió Injective One, una aplicación para comprar, guardar y mover cripto y activos tokenizados en su red; el 16/12 Securitize anunció tres fondos en Injective.": "On 17/12/2026 it opened Injective One, an app to buy, hold and move crypto and tokenised assets on its network; on 16/12 Securitize announced three funds on Injective.",
+    "Es una red, no un intermediario: no cita licencia. La supervisión es la de cada emisor y cada distribuidor.": "It is a network, not an intermediary: it cites no licence. Supervision is that of each issuer and distributor.",
+    "La aplicación está abierta en la web, pero no publica qué países admite ni qué productos tokenizados puede tener cada usuario. Desde España, sin confirmar.": "The app is open on the web, but it does not publish which countries are accepted or which tokenised products each user can hold. From Spain, unconfirmed.",
+    "Que un fondo esté en Injective no lo hace accesible: STAC, HINC y HLSCOPE siguen siendo solo para inversores acreditados o cualificados.": "A fund being on Injective does not make it accessible: STAC, HINC and HLSCOPE remain only for accredited or qualified investors.",
+    "Mezcla cripto y activos tokenizados en una misma aplicación: las recompensas en cripto no son rentabilidad de un producto regulado.": "It mixes crypto and tokenised assets in one app: crypto rewards are not a return on a regulated product."
+   }
+  },
+  {
+   "slug": "societe-generale-forge",
+   "nombre": "Societe Generale-FORGE",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "union-europea",
+    "actor": "Emisor",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.sgforge.com/",
+    "aval": "Filial de Société Générale autorizada en Francia como proveedor de servicios de criptoactivos bajo MiCA (AMF y ACPR, n.º A2025-007 / N2025-003): custodia, transferencia y, desde el 24/02/2026, ejecución de órdenes.",
+    "nota": "Filial de activos digitales de Société Générale, emisora de las stablecoins EUR CoinVertible y USD CoinVertible. El grupo usa EUR CoinVertible desde el 16/12/2026 para mover dinero entre sus filiales, y el 10/12 abrió un servicio de compraventa de criptoactivos solo para profesionales e instituciones. No es una plataforma para particulares."
+   },
+   "avalEn": "Société Générale subsidiary authorised in France as a crypto-asset service provider under MiCA (AMF and ACPR, no. A2025-007 / N2025-003): custody, transfer and, since 24/02/2026, order execution.",
+   "notaEn": "Société Générale’s digital asset subsidiary, issuer of the EUR CoinVertible and USD CoinVertible stablecoins. Since 16/12/2026 the group uses EUR CoinVertible to move cash between its entities, and on 10/12 it opened a crypto-asset trading service for professional and institutional clients only. It is not a retail platform.",
+   "fuentes": [
+    {
+     "id": "sgf-tesoreria",
+     "tipo": "empresa",
+     "titulo": "SG-FORGE · Société Générale integra EUR CoinVertible en su tesorería (16/12/2026)",
+     "url": "https://www.sgforge.com/sg-intergrates-eurcv-into-group-treasury/",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "sgf-ejecucion",
+     "tipo": "empresa",
+     "titulo": "SG-FORGE · Servicio de ejecución de criptoactivos (10/12/2026)",
+     "url": "https://www.sgforge.com/sgf-launches-crypto-asset-execution-services/",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    },
+    {
+     "id": "sgf-amf",
+     "tipo": "regulador",
+     "titulo": "AMF · Lista blanca de proveedores de criptoactivos: Société Générale - Forge",
+     "url": "https://www.amf-france.org/en/warnings/white-lists/casp/societe-generale-forge",
+     "primaria": true,
+     "consultadaEl": "2026-12-18"
+    }
+   ],
+   "comprobaciones": {
+    "sgf-tesoreria": [
+     "Societe\\ Generale\\ has\\ integrated\\ EUR\\ CoinVertible\\ as\\ a\\ settlement\\ rail\\ for\\ intra\\-Group\\ cash\\ flows\\ into\\ its\\ treasury\\ operations\\.",
+     "Paris,\\ 16\\ December\\ 2026"
+    ],
+    "sgf-ejecucion": [
+     "This\\ new\\ offering\\ enables\\ institutional\\ and\\ professional\\ clients\\ to\\ buy,\\ sell\\ and\\ exchange\\ crypto\\-assets\\ within\\ a\\ stringent\\ regulatory\\ framework,\\ in\\ compliance\\ with\\ the\\ MiCA\\ Regulation\\.",
+     "Paris,\\ 10\\ December\\ 2026"
+    ],
+    "sgf-amf": [
+     "CASP\\ Licensed\\ MICA\\ Licensing\\ number\\ A2025\\-007\\ /\\ N2025\\-003",
+     "Licensing\\ country\\ France"
+    ]
+   },
+   "fuentesCompartidas": [],
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Société Générale usa EUR CoinVertible desde el 16/12/2026 para liquidar movimientos de dinero entre sus filiales, y SG-FORGE abrió el 10/12 su servicio de compraventa de criptoactivos para clientes profesionales e institucionales.",
+     "fuentes": [
+      "sgf-tesoreria",
+      "sgf-ejecucion"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "confirmada_regulador",
+     "detalle": "La AMF la da como proveedor de servicios de criptoactivos con licencia MiCA en Francia (A2025-007 / N2025-003): custodia, transferencia y ejecución de órdenes.",
+     "fuentes": [
+      "sgf-amf"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Su servicio de ejecución es para clientes profesionales e institucionales; el uso de EUR CoinVertible en la tesorería es interno del grupo. No es para particulares.",
+     "fuentes": [
+      "sgf-ejecucion",
+      "sgf-tesoreria"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "Sus servicios son para profesionales e instituciones, no para particulares.",
+      "fuentes": [
+       "sgf-ejecucion"
+      ]
+     },
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "La tesorería con EUR CoinVertible es para mover dinero dentro del grupo: no es un producto de inversión.",
+      "fuentes": [
+       "sgf-tesoreria"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "Société Générale usa EUR CoinVertible desde el 16/12/2026 para liquidar movimientos de dinero entre sus filiales, y SG-FORGE abrió el 10/12 su servicio de compraventa de criptoactivos para clientes profesionales e institucionales.": "Société Générale has used EUR CoinVertible since 16/12/2026 to settle cash movements between its entities, and SG-FORGE opened on 10/12 its crypto-asset trading service for professional and institutional clients.",
+    "La AMF la da como proveedor de servicios de criptoactivos con licencia MiCA en Francia (A2025-007 / N2025-003): custodia, transferencia y ejecución de órdenes.": "The AMF lists it as a crypto-asset service provider licensed under MiCA in France (A2025-007 / N2025-003): custody, transfer and order execution.",
+    "Su servicio de ejecución es para clientes profesionales e institucionales; el uso de EUR CoinVertible en la tesorería es interno del grupo. No es para particulares.": "Its execution service is for professional and institutional clients; the use of EUR CoinVertible in treasury is internal to the group. It is not for retail investors.",
+    "Sus servicios son para profesionales e instituciones, no para particulares.": "Its services are for professionals and institutions, not for retail investors.",
+    "La tesorería con EUR CoinVertible es para mover dinero dentro del grupo: no es un producto de inversión.": "Treasury with EUR CoinVertible is for moving cash within the group: it is not an investment product."
+   }
+  }
+ ]
+}

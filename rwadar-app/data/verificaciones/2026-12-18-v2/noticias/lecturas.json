@@ -1,0 +1,82 @@
+{
+ "boj-decision": {
+  "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+  "horaUtc": "2026-12-18T10:43:06Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/boj-decision.txt",
+  "sha256": "ac7270f6f3064c064e3509a4539c985033a427f327599e210e1e569c74a70b20",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "boj-previa": {
+  "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
+  "horaUtc": "2026-12-18T10:43:06Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/boj-previa.txt",
+  "sha256": "62f98b58ce8e9fec7677287032bcd9f1e4e709fc780a985aa3b95a8c6cef205e",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "kucoin-respuesta": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision",
+  "horaUtc": "2026-12-18T10:40:25Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/kucoin-respuesta.txt",
+  "sha256": "42f310123ca499ae290a0093aeaf30d696bb1586afa7029d3598ca68fc832c21",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kucoin-reglamento-celex": {
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2846",
+  "horaUtc": "2026-12-18T10:43:05Z",
+  "http": 202,
+  "archivo": "(fuera de Git) fuentes/kucoin-reglamento-celex.txt",
+  "sha256": "d2af3c4ee0b907995cdfc00a640f9492685e7588230a7310d53706c5ef313a4b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-calendario": {
+  "url": "https://www.okx.com/en-eu/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+  "horaUtc": "2026-12-18T10:43:11Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/okx-calendario.txt",
+  "sha256": "d2e5fb384b5b458db99bcfc703f64e01cf6afc93b030035d72e8bcdcadcf014b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-terminos": {
+  "url": "https://www.okx.com/es-la/help/unified-tokenized-stocks",
+  "horaUtc": "2026-12-18T10:43:16Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/okx-terminos.txt",
+  "sha256": "ed31cff43c30793675e68eeac07a53d95419fec6cd3679913daa1ff3220a026b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-trades-XMEITUAN": {
+  "url": "https://www.okx.com/api/v5/market/trades?instId=XMEITUAN-USDT&limit=5",
+  "horaUtc": "2026-12-18T10:43:21Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/okx-trades-XMEITUAN.txt",
+  "sha256": "7db5fe7bc8eb7541b74a4ab6300fe2abfc9ef784e241837677a9236ee2d6e61c",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "okx-trades-XDIS": {
+  "url": "https://www.okx.com/api/v5/market/trades?instId=XDIS-USDT&limit=5",
+  "horaUtc": "2026-12-18T10:43:21Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/okx-trades-XDIS.txt",
+  "sha256": "d5a36cf44be248ffc530bd50a47561133350e52971262f0770a619fd9522c917",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "okx-trades-XDJT": {
+  "url": "https://www.okx.com/api/v5/market/trades?instId=XDJT-USDT&limit=5",
+  "horaUtc": "2026-12-18T10:43:22Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/okx-trades-XDJT.txt",
+  "sha256": "f7aaf70da8e113f93ee0ad46b78ead8dac47ad4124eebdf566de00ebb86821de",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "okx-trades-XILMN": {
+  "url": "https://www.okx.com/api/v5/market/trades?instId=XILMN-USDT&limit=5",
+  "horaUtc": "2026-12-18T10:43:22Z",
+  "http": 200,
+  "archivo": "(fuera de Git) fuentes/okx-trades-XILMN.txt",
+  "sha256": "a45e2ffc4f6706e4155ccf4014273d61c1fbc3b858677a4ca6bb801eb9d56720",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

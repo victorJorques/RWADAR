@@ -1,0 +1,120 @@
+{
+ "csop-aviso": {
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0529/2026052901217.pdf",
+  "horaUtc": "2026-12-18T10:38:13Z",
+  "http": 200,
+  "archivo": "fuentes/csop-aviso.txt",
+  "sha256": "0f04e8af8b28cef491bca88a2f2d2ee9ef8972112ee8cdddc1bb1b7fe1f3eb53",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "d67711751d9d63e66830ed0c4efc2e53948549ada21a38d1b673fe855f30d3a1"
+ },
+ "csop-hkex": {
+  "url": "https://ifp.hkex.com.hk/fund-repository/fund/BMV635",
+  "horaUtc": "2026-12-18T10:38:36Z",
+  "http": 200,
+  "archivo": "fuentes/csop-hkex.txt",
+  "sha256": "7c227f0dbd95510a68e391869c453b910f4db2b0f66d6f6b9c6e8a62cea58780",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "csop-osl": {
+  "url": "https://www.osl.com/hk-en/press-release/csop-hsbc-osl-launch-tokenised-money-market-fund",
+  "horaUtc": "2026-12-18T10:38:19Z",
+  "http": 200,
+  "archivo": "fuentes/csop-osl.txt",
+  "sha256": "8d50e037782e4089659022073e3ba742db5638c443cbe011dbe936e590b72295",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "e444587813624854c54ebab83e9f82d4cd91013aed4a9451c7511f2c91e2109f"
+ },
+ "csop-prospecto": {
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600653.pdf",
+  "horaUtc": "2026-12-18T10:38:13Z",
+  "http": 200,
+  "archivo": "fuentes/csop-prospecto.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: spawnSync pdftotext ENOBUFS"
+ },
+ "exio-epxc": {
+  "url": "https://www.ex.io/en/rwa-market/product/EPXC",
+  "horaUtc": "2026-12-18T10:38:53Z",
+  "http": 200,
+  "archivo": "fuentes/exio-epxc.txt",
+  "sha256": "c6b4d0250721971b3cdaa4c0db804252da13b42b689d0a5c3d7d7bcf304b9ae3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "exio-wtsix": {
+  "url": "https://www.ex.io/en/rwa-market/product/WTSIX",
+  "horaUtc": "2026-12-18T10:39:03Z",
+  "http": 200,
+  "archivo": "fuentes/exio-wtsix.txt",
+  "sha256": "6053cdd0235c3378f412b99aaa8a133ad653986b9b047e3e890255bfe6c5e77c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fobxx-ficha": {
+  "url": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+  "horaUtc": "2026-12-18T10:37:48Z",
+  "http": 200,
+  "archivo": "fuentes/fobxx-ficha.txt",
+  "sha256": "ced234e3dcb6311655e3b4a35be07545620c986604bf66d7f16b5a7cf2ab3742",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "globalx-hscei": {
+  "url": "https://www.globalxetfs.com.hk/funds/hscei-covered-call-etf/",
+  "horaUtc": "2026-12-18T10:38:03Z",
+  "http": 200,
+  "archivo": "fuentes/globalx-hscei.txt",
+  "sha256": "a18416300fa3252360778c103542daf5aa9720bfc60f1847c2ce3cad1c24202b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "globalx-m1-kfs": {
+  "url": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5",
+  "horaUtc": "2026-12-18T10:38:05Z",
+  "http": 200,
+  "archivo": "fuentes/globalx-m1-kfs.txt",
+  "sha256": "719ca33ea5ec774f5916546bd7d3efcae4cf8e62ff265c7ddad87ace14ebc78b",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "globalx-m1-osl": {
+  "url": "https://www.globalxetfs.com.hk/research/first-tokenized-fund-for-global-x-etf/",
+  "horaUtc": "2026-12-18T10:38:10Z",
+  "http": 200,
+  "archivo": "fuentes/globalx-m1-osl.txt",
+  "sha256": "631ea33268fe90650344e33e35777fd6f4c1147384a1d202f445579bb502155e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tzero-fobxx-sec": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1726726/000121390026130559/ea0315937-425_tzero.htm",
+  "horaUtc": "2026-12-18T10:37:53Z",
+  "http": 403,
+  "archivo": "fuentes/tzero-fobxx-sec.txt",
+  "sha256": "989ebd594ebe5babafd66a4c05c4099aa190224c4a9d6419085e527ba46a4e0e",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "08459c16337e20b58b0fb86ab93a0611cfbcd4f2d5985b3feeaae14de20bc711"
+ },
+ "wt-epxc": {
+  "url": "https://www.wisdomtreeprime.com/digital-funds/equity-fixed-income-funds/wtpix-epxc/",
+  "horaUtc": "2026-12-18T10:38:41Z",
+  "http": 403,
+  "archivo": "fuentes/wt-epxc.txt",
+  "sha256": "692512f7e44745d9392995c3d09d9bbeeec24da751a974bbcc49d3d7ed3309bf",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "8756fae519699312b34b9d1f309b1829facbd9b69e90aa0db758ef88b6af66e0"
+ },
+ "wt-gastos": {
+  "url": "https://www.wisdomtree.com/onchain/tokenized-funds",
+  "horaUtc": "2026-12-18T10:38:45Z",
+  "http": 403,
+  "archivo": "fuentes/wt-gastos.txt",
+  "sha256": "b3cc5991bfb3f910fe5e84f63c4033494cf6919e65fe7972f0f0356efa13518f",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "0ea3da7c3e8b09eab020a233b469ef221118e63bbd868272101c4b8813a37522"
+ },
+ "wt-wtsix": {
+  "url": "https://www.wisdomtreeconnect.com/digital-funds/asset-allocation/wtsix",
+  "horaUtc": "2026-12-18T10:38:57Z",
+  "http": 403,
+  "archivo": "fuentes/wt-wtsix.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "eac3a5282b9408e220760ef1c22785dd8c61c72266bd3a8d21a1d4e533504219"
+ }
+}

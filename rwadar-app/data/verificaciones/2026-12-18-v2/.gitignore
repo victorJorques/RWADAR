@@ -1,0 +1,17 @@
+# Entrega 2026-12-18 · no va a Git: lo que Python deja al ejecutar, los PDF, las respuestas en bruto del vigía y las copias de
+# texto de las fuentes (muchas traen nombres de personas); sus lecturas (URL, hora UTC, HTTP y SHA-256) sí van en
+# fuentes/lecturas-*.json.
+__pycache__/
+*.pdf
+vigia-crudo/
+fuentes/*.txt
+fuentes/.*.pdf
+# Las siete copias que respaldan la migración 53 (las lee probar-textos-radar-53.mjs), sin nombres ni correos de personas
+# (recortar-copias.py; la del registro de la FSA, solo el principio y los pasajes citados).
+!fuentes/kucoin-respuesta.txt
+!fuentes/fsa-registro-c.txt
+!fuentes/nomura-sto.txt
+!fuentes/exio-epxc.txt
+!fuentes/exio-wtsix.txt
+!fuentes/kraken-xpo-payward.txt
+!fuentes/radar-tendencia-avenkira.txt

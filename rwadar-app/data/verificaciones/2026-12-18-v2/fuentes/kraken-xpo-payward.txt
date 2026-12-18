@@ -1,0 +1,134 @@
+Trading
+Banking
+AI
+Asset Management
+Services
+About
+Payward Launches xPO, Bringing Private Company Capital Raising and Trading Onchain
+December 17, 2026
+Built on the market-leading xStocks framework, xPO extends Payward’s tokenization infrastructure into private capital markets, enabling companies to access capital from investors around the world by tokenizing their shares. The first three offerings are expected to launch in January 2027, with Payward targeting over $1 billion in capital raised through the initial round of sales
+
+HAMILTON, Bermuda — DECEMBER 17, 2026 — Payward, an integrated financial services and market infrastructure platform, today launched xPO, an offering that enables private companies to access onchain capital through tokenizing their shares for investors across the globe. Initially launching on Ink, Solana, alongside other blockchain networks, xPOs are designed to provide private companies with more opportunities to source liquidity and fund their operational growth, connecting private businesses with a global investor base onchain. The first three private companies are lined up to initiate their issuances via Kraken and participating xStocks Alliance partners in January 2027, with Payward targeting over $1 billion in aggregate capital raised through the initial round of sales.
+
+While tokenization is making public markets increasingly accessible worldwide, private markets remain fragmented and largely concentrated among institutional investors. Companies are staying private for longer and at higher valuations, leaving individual investors with limited opportunities to participate in their success as they grow. Meanwhile, private companies have few avenues to attract investment from a more diverse investor base while remaining privately held, and employees and early investors often wait years for an IPO or acquisition to realize the value of their holdings.
+
+Building on xStocks, Payward's market-leading tokenized equities framework, xPO addresses these structural limitations by unifying the issuance, distribution and secondary trading of tokenized private company shares. Through defined offering windows and an established global distribution network, participating companies can access global pools of capital beyond traditional institutional channels, while retaining control over whether and when to list publicly. Investors, in turn, gain new opportunities to participate in the growth of private businesses through tokenized exposure to the private company's underlying shares.
+
+“I thought the private markets would make capital easier for companies to reach as they scale. I was wrong. I thought the public markets would evolve. I was wrong again,” said [nombre recortado], Co-CEO of Payward. “More than $5 trillion of equity is now locked inside private companies all over the world, out of reach for most people and investors. xPO is one of our first steps toward a global capital market, where a company can reach people around the world and they can trade around the clock.”
+
+A New Model for Accessing Private Markets
+
+As part of the xPO framework, participating private companies will commit to varying levels of public disclosure, which may differ in scope, detail and frequency. Payward will make each respective company's disclosure commitments and the extent to which they are being fulfilled publicly visible, providing investors with the transparency needed to independently evaluate the tokenized offerings.
+
+For each offering, underlying shares will be held in a ring-fenced account of a Bermuda special purpose vehicle (SPV), with tokens minted and backed 1:1 by those shares. Each token issuance will be limited to the size of the offering, with distribution facilitated through participating xStocks Alliance members, including Kraken via its integrated token launchpad, Kraken Launch.
+
+Eligible investors across the globe can submit indications of interest during a defined offering window ahead of the token issuance and distribution. If an offering is oversubscribed, investors may receive a full, partial or no allocation, with any unallocated funds returned. The indications of interest for the first xPO offerings are expected to open in the coming weeks.
+
+Following an xPO issuance, tokens will be available for secondary trading on Kraken, via participating xStocks Alliance partners, as well as without permission onchain, subject to applicable regulatory requirements. Tokens will initially be issued on Solana, Ethereum, Ink, and X Layer with additional blockchain networks to be supported in the coming months.
+
+An xPO is not an initial public offering (IPO). xPOs provide economic exposure to private company shares without conferring direct share ownership, voting or governance rights. Tokens are not redeemable while the underlying company remains private. If the underlying company decides to go public through an IPO process, or is acquired by a publicly listed company, the tokens will be exchangeable into xStocks, subject to lock up periods and offering terms.
+
+Bringing Private Capital Markets Onchain at Scale
+
+The inaugural xPO issuances in January will mark the beginning of a broader rollout, with the framework designed to support private companies spanning a broad range of industries. Through xPO, Payward aims to establish a new global channel for private capital formation, enabling companies at various stages of growth to reach investors beyond traditional institutional markets.
+
+“Bringing private company shares onchain opens up access that has been out of reach for most investors. Solana is purpose built for this kind of global, always-on market activity, and we're eager to see what xPO unlocks for builders and users,” said [nombre recortado], Head of Partnerships, Solana Foundation.
+
+These launches broaden Payward's B2B Services offering, providing tailored opportunities for companies to engage capital markets through tokenization.
+
+The availability of individual offerings and secondary trading remains subject to applicable regulatory approvals, offering-specific terms and jurisdictional requirements.
+
+About Payward
+
+Payward, Inc. is an integrated financial services and market infrastructure platform advancing an open, global financial system. Built on a single shared architecture, Payward enables customers to hold, trade, earn, pay, and invest across asset classes without friction or fragmentation.
+
+At its core, Payward provides the infrastructure layer behind Kraken and a growing set of purpose-built products, including NinjaTrader, Reap, Breakout, xStocks, Krak and CF Benchmarks.
+
+Payward separates infrastructure from product expression. Each product surface is designed for a specific customer segment, regulatory regime, and use case, while operating on the same global foundation:
+
+One global liquidity pool
+
+One unified risk and margin engine
+
+One collateral and settlement system
+
+One compliance and licensing framework
+
+This shared architecture allows Payward to scale efficiently, launch new products at low marginal cost, and serve diverse global markets while maintaining consistent risk management, regulatory integrity, and operational resilience.
+
+Media contact
+
+[nombre recortado], press@payward.com
+
+xPOs are issued and offered to eligible Kraken customers via Payward Digital Solutions Ltd. (“PDSL”), a company licensed to conduct digital asset business by the Bermuda Monetary Authority. xPOs are not nor will be registered with any local securities regulators. PDSL (Kraken) does not provide investment advice and/or recommendations, and, no communication, through any Kraken App or website or otherwise, should be construed as such. Individual investors should make their own decisions or seek professional independent advice if they are unsure as to the suitability / appropriateness of any investment for their circumstances or needs, including potential tax treatment. Investing in xPOs involves elements of risk, including risk of loss and lack of liquidity. The value of an investment may go down as well as up, and past performance is not a reliable indicator of future results. Not available in the U.S. or to U.S. persons. Geo restrictions apply. Read more about xPO terms on the xStocks site.
+
+xStocks are issued by Backed Assets (JE) Limited (a Jersey private limited company) and offered to eligible Kraken customers via Payward Digital Solutions Ltd. (PDSL), a company licensed to conduct digital asset business by the Bermuda Monetary Authority. xStocks are not, nor will they be registered with any local securities regulators. Not available in the U.S. or to U.S. persons. Geo restrictions apply. Read Kraken's xStocks Risk Disclosure at kraken.com/legal/xstocks as well as the Base Prospectus and related Final Terms for xStocks at assets.backed.fi/legal-documentation to learn more.
+
+Share this article
+
+Latest news
+
+December 17, 2026
+
+xStocks Brings Kyivstar Onchain, Opening a US-Listed Ukrainian Company to Eligible Clients in Ukraine
+
+December 16, 2026
+
+xStocks Expands into Asian Capital Markets, Bringing 88 Hong Kong-Listed Equities Onchain
+
+December 15, 2026
+
+Payward Launches EURC Vault, Unlocking New Accessible Onchain Opportunities Across 110+ Markets
+
+Payward Inc.
+
+A collection of companies powering the open financial system.
+
+About Payward
+
+Public Policy
+
+Contact
+
+Trading
+
+Kraken
+
+Kraken Pro
+
+Kraken Wallet
+
+NinjaTrader
+
+Breakout
+
+Banking
+
+Krak
+
+Prime
+
+Asset Management
+
+Payward Asset Management
+
+Tribe Capital
+
+Services
+
+Payward Services
+
+xStocks
+
+CF Benchmarks
+
+Reap
+
+AI
+
+This website is provided for general informational purposes only and does not constitute legal, financial, or investment advice. Access to products and services described herein may be subject to eligibility requirements and jurisdictional restrictions. © Payward 2026. All rights reserved. Cookies Policy
+
+We use cookies to keep Payward secure and show you relevant content.
+Accept All Cookies
+Reject All
+Manage Cookie Settings
