@@ -7,7 +7,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.abspath(os.pat
 CICLO = os.path.dirname(AQUI)
 RUTA = os.path.join(RAIZ, 'rwadar-site/datos/noticias-v2.json')
 FUENTES = {}
-for n in ('lecturas-noticias.json', 'lecturas-noticias-api.json', 'lecturas-plataformas.json'):
+for n in ('lecturas-noticias.json', 'lecturas-noticias-datos.json', 'lecturas-plataformas.json'):
     FUENTES.update(json.load(open(os.path.join(CICLO, 'fuentes', n), encoding='utf-8')))
 plano = lambda t: re.sub(r'\s+', ' ', t)
 
