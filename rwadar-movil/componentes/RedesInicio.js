@@ -19,12 +19,12 @@ import { tacto } from '../lib/tacto';
    --------------------------------------------------------------------- */
 export const REDES = Object.freeze({
   post: Object.freeze({
-    url: 'https://www.linkedin.com/feed/update/urn:li:activity:7539260784653107201/',
-    imagen: 'https://rwadar.pages.dev/assets/redes/biologia-sintetica-2026-640.webp',
+    url: 'https://www.linkedin.com/feed/update/urn:li:activity:7539623805800013824/',
+    imagen: 'https://rwadar.pages.dev/assets/redes/beneficios-bolsa-2026-640.webp',
     proporcion: 4 / 5,
-    alt: 'Gráfico de RWAdar sobre biología sintética: la ciencia ya funciona, el reto es venderla. Mercado estimado de 69.000 millones de dólares en 2033, frente a 18.900 millones en 2025. China aprobó en unos 10 meses un ingrediente alimentario hecho por fermentación. ¿Y Europa? Fuente: Future Trends Forum, Fundación Innovación Bankinter.',
-    meta: 'Nuestro último post · 17/12',
-    titulo: 'China aprobó en unos 10 meses un ingrediente hecho por fermentación. ¿Cuánto habría tardado Europa? 👇',
+    alt: 'Gráfico de RWAdar: en la bolsa de EE. UU., los beneficios esperados para 2026 suben un 34 % y la bolsa, un 3 % en el año. Datos a 11 de diciembre de 2026.',
+    meta: 'Nuestro último post · 18/12',
+    titulo: 'Beneficios +34 %. Bolsa +3 %. ¿Quién se equivoca? 👇',
   }),
   linkedin: 'https://www.linkedin.com/company/rwadar/',
   x: 'https://x.com/RWAdarES',
