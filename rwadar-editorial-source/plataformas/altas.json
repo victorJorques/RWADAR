@@ -186,9 +186,17 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "creal-securities": {
+      "anadidaEl": "2026-12-18",
+      "lote": "2026-12-18-v2"
+    },
     "csd-prague": {
       "anadidaEl": "2026-12-02",
       "lote": "2026-12-02-v2"
+    },
+    "csop-asset-management": {
+      "anadidaEl": "2026-12-18",
+      "lote": "2026-12-18-v2"
     },
     "ctrl-alt": {
       "anadidaEl": "2026-11-26",
@@ -305,6 +313,10 @@
     "hwk-1365": {
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27.2-v2"
+    },
+    "injective": {
+      "anadidaEl": "2026-12-18",
+      "lote": "2026-12-18-v2"
     },
     "investax": {
       "anadidaEl": "2026-12-01",
@@ -550,6 +562,10 @@
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
     },
+    "renga-digital-securities": {
+      "anadidaEl": "2026-12-18",
+      "lote": "2026-12-18-v2"
+    },
     "republic": {
       "anadidaEl": "2026-09-21",
       "lote": "2026-09-21"
@@ -593,6 +609,10 @@
     "sinq": {
       "anadidaEl": "2026-12-14",
       "lote": "2026-12-14.2-v2"
+    },
+    "societe-generale-forge": {
+      "anadidaEl": "2026-12-18",
+      "lote": "2026-12-18-v2"
     },
     "spiko": {
       "anadidaEl": "2026-09-21",
@@ -669,6 +689,10 @@
     "toqen-kapital": {
       "anadidaEl": "2026-12-12",
       "lote": "2026-12-12-v2"
+    },
+    "tradable": {
+      "anadidaEl": "2026-12-18",
+      "lote": "2026-12-18-v2"
     },
     "tribe": {
       "anadidaEl": "2026-12-01",

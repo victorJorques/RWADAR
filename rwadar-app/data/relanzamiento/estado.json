@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-17",
+  "actualizadoEl": "2026-12-18",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-17 aplicado y migración 52 (textos del radar de Hausera y Norvault)",
+  "nota": "Ciclo del 18/12/2026: entrega 2026-12-18 aplicada (6 plataformas y 2 ofertas nuevas, Spiko y Touchstone releídas), migración 53 de textos del radar, noticias del 18/12 y publicación nueva en la franja de redes",
   "revisionAprobada": {
-    "commit": "373ea4fcc9732cedea1835791e725ba928b7f1a3",
-    "contenidoSha256": "sha256:321a6946d92aa5da854a9a48bdf930667c01b3aff4b31f6df3d396964b82750d",
+    "commit": "8f7acda96987fcecc5146a04056e43a773d8e3f5",
+    "contenidoSha256": "sha256:5223f95f970dc9386d9c43d7682dde9f50dbfd14c22fcdfe5715f2f5bcb84d19",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
