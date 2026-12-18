@@ -1,0 +1,71 @@
+{
+ "nota": "Portadas de las seis plataformas nuevas del radar de la entrega del 18/12/2026: realistas, generadas con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes; 1024×1024, sin texto). El maestro está en rwadar-editorial-source/<maestro>. No son la sede ni un edificio de la plataforma.",
+ "portadas": [
+  {
+   "empresa": "Tradable",
+   "maestro": "tradable.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Analistas de crédito revisando un dossier impreso en una sala de reuniones de día; personas de espaldas o desenfocadas, sin rostros reconocibles.",
+   "paginaReferencia": "https://www.tradable.xyz/",
+   "foto": {
+    "semilla": 1821,
+    "prompt": "documentary photo of an empty credit analysis desk in a quiet office, stacks of loan dossiers and ring binders, a closed laptop, reading glasses on paper, window daylight, no people"
+   }
+  },
+  {
+   "empresa": "CSOP Asset Management",
+   "maestro": "csop-asset-management.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Oficina de una gestora de activos en un rascacielos de Hong Kong de día, con mesas vacías y vistas al puerto; no es la sede de CSOP.",
+   "paginaReferencia": "https://ifp.hkex.com.hk/fund-repository/fund/BMV635",
+   "foto": {
+    "semilla": 1812,
+    "prompt": "a calm asset management office on a high floor in Hong Kong by day, empty desks with papers and folders, floor to ceiling windows overlooking Victoria Harbour and skyscrapers, documentary photo, no people, no screens showing content, no signs, no logos, no text"
+   }
+  },
+  {
+   "empresa": "renga (Digital Securities)",
+   "maestro": "renga-digital-securities.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Bloques de viviendas de media altura en un barrio residencial de Tokio de día; no son los inmuebles de ningún fondo concreto.",
+   "paginaReferencia": "https://renga.digitalsecurities.jp/",
+   "foto": {
+    "semilla": 1813,
+    "prompt": "mid-rise residential apartment buildings on a quiet street in a Tokyo residential neighborhood, bicycles parked, utility poles, clear daylight, documentary photo, no people close, no signs, no logos, no text"
+   }
+  },
+  {
+   "empresa": "CREAL Securities",
+   "maestro": "creal-securities.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Calle del distrito financiero de Marunouchi, en Tokio, con torres de oficinas de día; no es la sede de CREAL.",
+   "paginaReferencia": "https://creal-sec.jp/",
+   "foto": {
+    "semilla": 1814,
+    "prompt": "wide tree-lined avenue in the Marunouchi business district of Tokyo with tall glass office towers and an old brick building, clear winter daylight, documentary photo, few distant pedestrians, no signs, no logos, no text"
+   }
+  },
+  {
+   "empresa": "Injective",
+   "maestro": "injective.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Pasillo de una sala de servidores de un centro de datos, con armarios y cableado; imagen genérica de infraestructura, no es de Injective.",
+   "paginaReferencia": "https://injective.com/blog/injective-one-launch",
+   "foto": {
+    "semilla": 1815,
+    "prompt": "aisle of a clean modern data center with rows of server racks, neat cabling and small status lights, cool even lighting, documentary photo, no people, no screens, no signs, no logos, no text"
+   }
+  },
+  {
+   "empresa": "Societe Generale-FORGE",
+   "maestro": "societe-generale-forge.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Sala de tesorería de un banco en París de día, con mesas y documentos; no es la sede de Société Générale.",
+   "paginaReferencia": "https://www.sgforge.com/sg-intergrates-eurcv-into-group-treasury/",
+   "foto": {
+    "semilla": 1816,
+    "prompt": "a bank treasury department office in Paris La Defense by day, tidy desks with printed reports and calculators, dark switched-off monitors, large windows with office towers outside, documentary photo, no people, no screens showing content, no signs, no logos, no text"
+   }
+  }
+ ]
+}

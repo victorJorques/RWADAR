@@ -582,6 +582,20 @@
    "encuadre": "60% 55%",
    "concepto": "nave industrial moderna de una empresa mediana de día, imagen documental genérica del crédito a empresas; no es un prestatario del fondo",
    "prompt": "exterior of a modern mid-sized industrial warehouse and office building on a business park, trucks loading bays, landscaped trees, clear natural daylight, documentary photo, no signs, no logos, no lettering, no people"
+  },
+  "franklin-fobxx-benji-us": {
+   "modelo": "realvisxl",
+   "semilla": 1801,
+   "encuadre": "50% 50%",
+   "concepto": "mesa de operaciones de deuda pública de día, con documentos y calculadora; imagen documental genérica de un fondo monetario de letras del Tesoro, no es Franklin Templeton",
+   "prompt": "a quiet bond trading desk in a bright office by day, printed government bond reports, a calculator, coffee cup and dark switched-off monitors, large windows with city view, documentary photo, no people, no screens showing content, no signs, no logos, no lettering"
+  },
+  "global-x-hscei-covered-call-m1": {
+   "modelo": "realvisxl",
+   "semilla": 1802,
+   "encuadre": "50% 50%",
+   "concepto": "sala de mercados vacía en Hong Kong de día, imagen documental genérica de un fondo de acciones con opciones; no es Global X ni OSL",
+   "prompt": "an empty modern trading room in a Hong Kong office tower by day, rows of desks with dark switched-off monitors, large windows overlooking Victoria Harbour skyscrapers, natural daylight, documentary photo, no people, no screens showing content, no signs, no logos, no lettering"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "versionEsquema": 1,
- "revisadoEl": "2026-12-10",
+ "revisadoEl": "2026-12-18",
  "nota": "Una entrada por ficha. «concepto» completa la frase «Ilustración editorial de …». Las escenas están en escenas.mjs; los pasos y el lugar se comprueban contra la fuente de la ficha (sin cifras, marcas ni promesas).",
  "fichas": [
   {
@@ -1031,6 +1031,32 @@
     "Pides el reembolso mensual"
    ],
    "concepto": "crédito privado a empresas, representado por una nave industrial genérica"
+  },
+  {
+   "slug": "franklin-fobxx-benji-us",
+   "escena": "tesoro",
+   "op": {},
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Lo compras en su app Benji",
+    "Invierte en deuda del Tesoro",
+    "Reembolsas en día hábil"
+   ],
+   "concepto": "un fondo monetario de EE. UU. que invierte en deuda pública a corto plazo"
+  },
+  {
+   "slug": "global-x-hscei-covered-call-m1",
+   "escena": "empresa",
+   "op": {
+    "forma": "torre"
+   },
+   "lugar": "Hong Kong",
+   "pasos": [
+    "Lo suscribes a través de OSL",
+    "Acciones del índice HSCEI",
+    "Reembolsas en día hábil"
+   ],
+   "concepto": "un ETF de acciones chinas de Hong Kong que vende opciones de compra, representado por su distrito financiero"
   }
  ]
 }

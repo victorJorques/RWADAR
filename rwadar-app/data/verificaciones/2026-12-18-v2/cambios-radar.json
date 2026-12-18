@@ -1,0 +1,900 @@
+{
+ "fecha": "2026-12-18",
+ "etiqueta": "2026-12-18",
+ "nota": "Comprobación del radar entero el 18/12/2026, para re-fechar sus fuentes y sus plataformas al entrar Tradable, CSOP Asset Management, renga, CREAL Securities, Injective y Societe Generale-FORGE y cambiar los textos de KuCoin, Kraken, EX.IO, Nomura Securities y AVENKIRA. Lo que la captura no pudo confirmar se leyó a mano ese día, como aquí se apunta (copia en fuentes/, hora UTC y SHA-256).",
+ "fuentes": {},
+ "comprobacionesCambiadas": [
+  {
+   "id": "bitfinex-securities-web",
+   "motivo": "Precio del día de USTBL: hoy 1,077205 USDt. El texto del radar no lleva esa cifra y no cambia.",
+   "antes": [
+    "Con licencia en Kazajistán y El Salvador",
+    "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+    "iShares \\$ Treasury Bond 0-1yr UCITS ETF",
+    "1\\.07687 USDt 1 USDt",
+    "1 USD 120,000 USD",
+    "El-Salvador Listing",
+    "AIFC Listing",
+    "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+    "iFinex Inc\\."
+   ],
+   "ahora": [
+    "Con licencia en Kazajistán y El Salvador",
+    "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+    "iShares \\$ Treasury Bond 0-1yr UCITS ETF",
+    "1\\.077205 USDt 1 USDt",
+    "1 USD 120,000 USD",
+    "El-Salvador Listing",
+    "AIFC Listing",
+    "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+    "iFinex Inc\\."
+   ]
+  },
+  {
+   "id": "bitwise-pplus",
+   "motivo": "Depósitos del día en la bóveda PPLUS: hoy 43,147 millones de dólares. Cambia la cifra del texto del radar.",
+   "antes": [
+    "Bitwise Premium",
+    "Hastra PRIME, Huma PST, and sUSDai",
+    "September 22, 2026",
+    "~\\$100M",
+    "This vault is not available to U\\.S\\. persons",
+    "operated by Ember Protocol Inc\\., a company incorporated in Panama",
+    "Up to 5x",
+    "T\\+4 up to 25% of the vault, T\\+7 above 25%",
+    "15%, no hurdle",
+    "0\\.10%",
+    "\\$42\\.733M",
+    "risk of partial or total loss of deposited assets"
+   ],
+   "ahora": [
+    "Bitwise Premium",
+    "Hastra PRIME, Huma PST, and sUSDai",
+    "September 22, 2026",
+    "~\\$100M",
+    "This vault is not available to U\\.S\\. persons",
+    "operated by Ember Protocol Inc\\., a company incorporated in Panama",
+    "Up to 5x",
+    "T\\+4 up to 25% of the vault, T\\+7 above 25%",
+    "15%, no hurdle",
+    "0\\.10%",
+    "\\$43\\.147M",
+    "risk of partial or total loss of deposited assets"
+   ]
+  },
+  {
+   "id": "chinaamc-fondo-usd",
+   "motivo": "Valor liquidativo del día: 105,0313 USD el 18/12/2026. Cambia la cifra del texto del radar.",
+   "antes": [
+    "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+    "only to residents in Hong Kong that are not U\\.S\\. Persons",
+    "HK0001153532",
+    "Minimum Subscription \\(for primary dealing only\\) Nil",
+    "Class F USD USD 17-12-2026 105\\.0216",
+    "Futu Securities International \\(HK\\) Ltd",
+    "Commencement of Dealing 26 Oct 2026",
+    "price divergence from Net Asset Value",
+    "limited liquidity outside normal trading hours"
+   ],
+   "ahora": [
+    "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+    "only to residents in Hong Kong that are not U\\.S\\. Persons",
+    "HK0001153532",
+    "Minimum Subscription \\(for primary dealing only\\) Nil",
+    "Class F USD USD 18-12-2026 105\\.0313",
+    "Futu Securities International \\(HK\\) Ltd",
+    "Commencement of Dealing 26 Oct 2026",
+    "price divergence from Net Asset Value",
+    "limited liquidity outside normal trading hours"
+   ]
+  },
+  {
+   "id": "finma-bancos",
+   "motivo": "La FINMA publica la lista cada día con su fecha: hoy, la del 18.12.2026. Cambia la fecha del PDF en el texto de AMINA Bank.",
+   "antes": [
+    "Authorised banks and securities firms",
+    "AMINA Bank AG\\s+Zug\\s+Bank",
+    "17\\.12\\.2026 / 04:30"
+   ],
+   "ahora": [
+    "Authorised banks and securities firms",
+    "AMINA Bank AG\\s+Zug\\s+Bank",
+    "18\\.12\\.2026 / 04:30"
+   ]
+  },
+  {
+   "id": "nexbridge-emisiones",
+   "motivo": "Valor liquidativo total del día de USTBL: 32.364.541 USD. Cambia la cifra del texto del radar.",
+   "antes": [
+    "CNAD: AD-00004",
+    "Último Precio \\$1\\.0744 Oferta Circulante 30,125,142 Valor Neto del Activo \\$32,359,624",
+    "iShares 0-1yr US Treasury ETF ISIN IE00BGSF1X88",
+    "NexPlace · USTBL/USDT",
+    "Bitfinex · USTBL/USDT",
+    "Coinstore · USTBL/USDT",
+    "XT · USTBL/USDT",
+    "svMSTR MicroStrategy Incorporated ACTIVO",
+    "svTSLA Tesla, Inc\\. ACTIVO",
+    "svNSDQ Invesco QQQ Trust ACTIVO",
+    "USYLD U\\.S\\. Yield Token",
+    "NexBridge Digital Financial Solutions S\\.A\\. de C\\.V\\.",
+    "regida exclusivamente por la ley salvadoreña",
+    "PRÓXIMAMENTE"
+   ],
+   "ahora": [
+    "CNAD: AD-00004",
+    "Último Precio \\$1\\.0744 Oferta Circulante 30,125,142 Valor Neto del Activo \\$32,364,541",
+    "iShares 0-1yr US Treasury ETF ISIN IE00BGSF1X88",
+    "NexPlace · USTBL/USDT",
+    "Bitfinex · USTBL/USDT",
+    "Coinstore · USTBL/USDT",
+    "XT · USTBL/USDT",
+    "svMSTR MicroStrategy Incorporated ACTIVO",
+    "svTSLA Tesla, Inc\\. ACTIVO",
+    "svNSDQ Invesco QQQ Trust ACTIVO",
+    "USYLD U\\.S\\. Yield Token",
+    "NexBridge Digital Financial Solutions S\\.A\\. de C\\.V\\.",
+    "regida exclusivamente por la ley salvadoreña",
+    "PRÓXIMAMENTE"
+   ]
+  },
+  {
+   "id": "plume-vaults",
+   "motivo": "Depósitos del día en sus bóvedas: 280,6 millones de dólares. Cambia la cifra del texto del radar.",
+   "antes": [
+    "They are not offered nor sold in the U\\.S\\., to U\\.S\\. persons",
+    "\\$279\\.4M TVL",
+    "BlackOpal LiquidStone II",
+    "At capacity",
+    "Binance Wallet"
+   ],
+   "ahora": [
+    "They are not offered nor sold in the U\\.S\\., to U\\.S\\. persons",
+    "\\$280\\.6M TVL",
+    "BlackOpal LiquidStone II",
+    "At capacity",
+    "Binance Wallet"
+   ]
+  },
+  {
+   "id": "panthertrade-cumfu",
+   "motivo": "Precio del día de CUMFU/USD: 105,0000. Cambia la cifra del texto del radar.",
+   "antes": [
+    "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+    "105\\.0111",
+    "Ethereum \\(permissioned tokenized shares\\)",
+    "Official ownership is the off-chain register"
+   ],
+   "ahora": [
+    "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+    "105\\.0000",
+    "Ethereum \\(permissioned tokenized shares\\)",
+    "Official ownership is the off-chain register"
+   ]
+  },
+  {
+   "id": "panthertrade-camff",
+   "motivo": "Precio de CAMFF/HKD el 18/12: 103,3327, el de su última operación (17/12, hora de Hong Kong). Cambia la cifra del texto del radar. Fecha de la última operación de CAMFF/HKD: 17/12, hora de Hong Kong.",
+   "antes": [
+    "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+    "103\\.3254",
+    "Official ownership is the off-chain register",
+    "Trading 12/17 21:05 \\(HKT\\)"
+   ],
+   "ahora": [
+    "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+    "103\\.3327",
+    "Official ownership is the off-chain register",
+    "Trading 12/17 21:05 \\(HKT\\)"
+   ]
+  },
+  {
+   "id": "tendencia-avenkira",
+   "motivo": "La web dice hoy que el saldo virtual sirve para avanzar hacia la adquisición de tokens RGC (ya no nombra tokens RPC). Cambian los textos del radar. Y que el saldo de regalo se destina a la adquisición de tokens RGC.",
+   "antes": [
+    "AVENKIRA — MARKETPLACE DIGITAL",
+    "Arbo · Pontevedra",
+    "Tokenización para empresas y proyectos",
+    "no implica emitir tokens propios de AVENKIRA, publicar ofertas de inversión ni captar fondos",
+    "se asigna como saldo virtual para avanzar hacia la adquisición de tokens RGC o RPC",
+    "a la documentación del token correspondiente, que se facilitará",
+    "© 2026 AVENKIRA · Retorna Galicia Capital, S\\.L\\."
+   ],
+   "ahora": [
+    "AVENKIRA — MARKETPLACE DIGITAL",
+    "Arbo · Pontevedra",
+    "Tokenización para empresas y proyectos",
+    "no implica emitir tokens propios de AVENKIRA, publicar ofertas de inversión ni captar fondos",
+    "se asigna como saldo virtual para avanzar hacia la adquisición de tokens RGC",
+    "a la documentación del token correspondiente, que se facilitará",
+    "© 2026 AVENKIRA · Retorna Galicia Capital, S\\.L\\.",
+    "Saldo destinado a la adquisición de tokens RGC"
+   ]
+  }
+ ],
+ "verificacionesManuales": {
+  "paxg-occ": {
+   "motivo": "La captura no recibió el PDF de la OCC (la respuesta no era un PDF); leído con el lector estándar, el PDF se lee entero.",
+   "metodo": "PDF público leído con el lector estándar (acceso/leer.mjs) y pasado a texto con pdftotext; copia en fuentes/radar-paxg-occ.txt (SHA-256 fc5259b6f9cb019f7250bdf4767c23bcf6b80564ff892c5320a0869222c5ac76)",
+   "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:59:49Z",
+    "archivo": "fuentes/radar-paxg-occ.txt",
+    "sha256": "fc5259b6f9cb019f7250bdf4767c23bcf6b80564ff892c5320a0869222c5ac76"
+   },
+   "literales": [
+    "Trust Banks Active As of",
+    "Paxos Trust Company, National Association"
+   ]
+  },
+  "kucoin-anuncio-xstocks": {
+   "motivo": "La captura pinta la hora del anuncio en hora de España (01/12/2026, 04:27:00) y la comprobación guarda la de UTC (03:27:00); leída otra vez con Chromium (en UTC), dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-kucoin-anuncio-xstocks.txt (SHA-256 d071401f327c21143aad507c6c5368d2172723de90c664eaa645ceb42af9f057)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:59:49Z",
+    "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+    "sha256": "d071401f327c21143aad507c6c5368d2172723de90c664eaa645ceb42af9f057"
+   },
+   "literales": [
+    "01/12/2026, 03:27:00",
+    "GOOGLX/USDT, SPYX/USDT, QQQX/USDT, SNDKX/USDT y MUX/USDT",
+    "Red admitida: SOL-SPL",
+    "respaldado 1:1 por el activo subyacente",
+    "solo están disponibles para usuarios en jurisdicciones elegibles",
+    "volatilidad significativa en los precios"
+   ]
+  },
+  "colb-web": {
+   "motivo": "La portada sale hoy tapada por el aviso legal y de cookies (la captura y Chromium solo ven ese aviso); leída con Chromium y el texto completo de la página, sin aceptar nada, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-colb-web.txt (SHA-256 f77714d20eefd5a3da592fe623f56295319a6243fc858ee224f95ec604772cb8)",
+   "url": "https://www.colb.finance/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T11:00:50Z",
+    "archivo": "fuentes/radar-colb-web.txt",
+    "sha256": "f77714d20eefd5a3da592fe623f56295319a6243fc858ee224f95ec604772cb8"
+   },
+   "literales": [
+    "registered financial intermediary under Swiss law",
+    "member of ARIF",
+    "Pre-IPO opportunities"
+   ]
+  },
+  "shard-web": {
+   "motivo": "shard.africa redirige a shardprime.com (Shard Prime Ltd), cuya página falla al pintarse en el navegador («Something went wrong»); el HTML que sirve, leído con curl, dice lo mismo que antes.",
+   "metodo": "HTML de la página leído con curl (agente por defecto, sin sesión; acceso/leer-curl.py del ciclo); copia en fuentes/radar-shard-web.txt (SHA-256 2b103462699a1d56ae056814a65a5757ab3cd406869248051fc05ea8110c6e34)",
+   "url": "https://shard.africa/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:59:26Z",
+    "archivo": "fuentes/radar-shard-web.txt",
+    "sha256": "2b103462699a1d56ae056814a65a5757ab3cd406869248051fc05ea8110c6e34"
+   },
+   "literales": [
+    "Private beta opening soon",
+    "Join waitlist",
+    "Shard Prime Ltd",
+    "We work with relevant authorities and independent partners to verify assets",
+    "any country-specific restrictions will depend on the investment and applicable regulations",
+    "Min. invest ₦500K"
+   ]
+  },
+  "goidr-preguntas": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-goidr-preguntas.txt (SHA-256 730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d)",
+   "url": "https://goidr.co.id/faq",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T11:01:03Z",
+    "archivo": "fuentes/radar-goidr-preguntas.txt",
+    "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d"
+   },
+   "literales": [
+    "hasil kolaborasi antara Blocktogo dengan lembaga penyimpan emas",
+    "1 GOIDR merepresentasikan 1 gram emas",
+    "merk Galeri24 yang disimpan di Pegadaian",
+    "Anda dapat membeli GOIDR di Gudang Kripto dan Indodax",
+    "jaringan Polygon dengan standar ERC-20"
+   ]
+  },
+  "bondea-duk": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bondea-duk.txt (SHA-256 708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d)",
+   "url": "https://bondea.lt/lt/duk",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T11:00:56Z",
+    "archivo": "fuentes/radar-bondea-duk.txt",
+    "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d"
+   },
+   "literales": [
+    "Lietuvos banko licencijuota ir prižiūrima",
+    "Axiology DLT",
+    "Minimali investavimo suma „Bondea“ platformoje yra 500 arba 1000 EUR"
+   ]
+  },
+  "tribe-web": {
+   "motivo": "La respuesta del mínimo está plegada; leída con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-tribe-web.txt (SHA-256 b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1)",
+   "url": "https://tribeinvest.co/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T11:01:20Z",
+    "archivo": "fuentes/radar-tribe-web.txt",
+    "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1"
+   },
+   "literales": [
+    "licensed by VARA, through which investors hold tokenised real estate in Dubai, the UAE and beyond",
+    "List your tokens on our secondary marketplace",
+    "A sale depends on there being a buyer",
+    "Net rental income is paid to your wallet every month",
+    "on the XRP Ledger",
+    "Segregated with Zand Bank",
+    "can be from as little as AED 2,000",
+    "Get Verified"
+   ]
+  },
+  "plume-web": {
+   "motivo": "El pie de la página (sociedad y avisos) no sale en el texto visible; leído con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-plume-web.txt (SHA-256 daaf794b33540050c1db6e2d6ff0b9631ad019e52293db507a34cbedaa137fda)",
+   "url": "https://plume.org/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T11:01:15Z",
+    "archivo": "fuentes/radar-plume-web.txt",
+    "sha256": "daaf794b33540050c1db6e2d6ff0b9631ad019e52293db507a34cbedaa137fda"
+   },
+   "literales": [
+    "Open finance for institutional assets",
+    "Plume Foundation SEZC",
+    "Kimber Labs, the development company behind Plume"
+   ]
+  },
+  "pdax-bonds": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas y el navegador pinta junto «Treasury» y «Supported»; leída con Chromium y el texto completo, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-pdax-bonds.txt (SHA-256 14bae7a2cf5e693e37709b62160b0ad5b4789a53751ff2f889dde6c8c42fdde3)",
+   "url": "https://pdax.ph/bonds/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T11:01:09Z",
+    "archivo": "fuentes/radar-pdax-bonds.txt",
+    "sha256": "14bae7a2cf5e693e37709b62160b0ad5b4789a53751ff2f889dde6c8c42fdde3"
+   },
+   "literales": [
+    "Issued by the Bureau of TreasurySupported by PDAX Securities (formerly bonds.ph Inc.)",
+    "Treasury Bonds (RTBs)",
+    "Treasury Bills (T-bills)",
+    "with 3-month maturities",
+    "This will be facilitated by a licensed broker-dealer",
+    "Yes, you can buy RTBs on the secondary market through PDAX through your registered broker-dealer",
+    "To buy or sell RTBs on the secondary market",
+    "tokenized bonds, and other digital assets",
+    "Supervised by the Bangko Sentral ng Pilipinas (BSP), PDAX offers"
+   ]
+  },
+  "nbk-notas": {
+   "motivo": "El servidor del Banco Nacional de Kazajistán respondió 500 a Chromium sin interfaz; el HTML leído con curl dice lo mismo.",
+   "metodo": "HTML de la página leído con curl (agente por defecto, sin sesión; acceso/leer-curl.py del ciclo); copia en fuentes/radar-nbk-notas.txt (SHA-256 54457c203b7a909c026d34eb129095b9610f035c009aac3a894fac4cb327220e)",
+   "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:59:19Z",
+    "archivo": "fuentes/radar-nbk-notas.txt",
+    "sha256": "54457c203b7a909c026d34eb129095b9610f035c009aac3a894fac4cb327220e"
+   },
+   "literales": [
+    "Торги состоялись 9 ноября 2026 года в формате аукциона",
+    "из которых 10 млрд теңге приходится на токенизированные ноты",
+    "Срок обращения нот – 91 день",
+    "Права держателей токенизированных нот учитываются на платформе KASE с отражением в системе реестров Центрального депозитария ценных бумаг",
+    "с 1 мая 2026 года в Казахстане действует законодательная база для выпуска и обращения ЦФА",
+    "KASE первой прошла учетную регистрацию в Национальном Банке в качестве оператора платформы ЦФА и оператора торговой платформы цифровых активов"
+   ]
+  },
+  "openeden-bma-registro": {
+   "motivo": "El registro de la BMA responde 403 a Chromium sin interfaz; leído con curl (agente por defecto), solo la fila de OpenEden Digital Limited.",
+   "metodo": "HTML del registro leído con curl (agente por defecto, sin sesión; acceso/leer-curl.py del ciclo), solo la fila de OpenEden Digital Limited; copia en fuentes/radar-openeden-bma-registro.txt (SHA-256 12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0)",
+   "url": "https://www.bma.bm/regulated-entities",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:59:21Z",
+    "archivo": "fuentes/radar-openeden-bma-registro.txt",
+    "sha256": "12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0"
+   },
+   "literales": [
+    "OpenEden Digital Limited Digital Assets Business",
+    "License/Registration Type: Class F",
+    "Registration Number: 202403468",
+    "License Effective Date: 26 May 2026",
+    "Issuing, selling or redeeming virtual coins, tokens or any other form of digital asset"
+   ]
+  },
+  "hausera-c16-emision": {
+   "motivo": "Mismo documento de emisión; la extracción del texto da «no» donde el documento dice «nº».",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-hausera-c16-emision.txt (SHA-256 72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4)",
+   "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:59:42Z",
+    "archivo": "fuentes/radar-hausera-c16-emision.txt",
+    "sha256": "72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4"
+   },
+   "literales": [
+    "Entidad Responsable Inscripción y Registro (ERIR) Ursus-3 Capital AV, S.A (no Registro 251)",
+    "no es considerado un folleto informativo"
+   ],
+   "sinPatrones": "El patrón «Ursus-3 Capital AV, S\\.A \\(nº Registro 251\\)» no casa solo porque el visor extrae «nº» como «no»; el literal de la copia es «Ursus-3 Capital AV, S.A (no Registro 251)»."
+  },
+  "edinet-dsquare-shinsapporo-registro": {
+   "motivo": "La captura no extrae el texto japonés del PDF. El PDF se bajó hoy con curl y es byte a byte el del 12/12 y de los días siguientes (mismo SHA-256); la copia es el texto de ese mismo PDF, sin nombres de personas.",
+   "metodo": "PDF público bajado hoy con curl (agente por defecto, sin sesión), con el mismo SHA-256 que el del 12/12 y los días siguientes; texto extraído hoy con pdftotext de ese mismo PDF; copia en fuentes/radar-edinet-dsquare-shinsapporo-registro.txt (SHA-256 a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05)",
+   "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T11:04:14Z",
+    "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+    "sha256": "a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05"
+   },
+   "literales": [
+    "東海東京証券株式会社 愛知県名古屋市中村区名駅四丁目7番1号 31,010口",
+    "2026年12月14日（月）から2026年12月23日（水）",
+    "本邦以外の地域での発行 該当事項はありません",
+    "ibet for Fin"
+   ]
+  },
+  "spiko-regafi-pasaporte-es": {
+   "motivo": "La página de REGAFI pinta sus datos con JavaScript; se lee la API pública de pasaportes salientes del mismo registro.",
+   "metodo": "API pública de REGAFI (prd-banque-passeports-sortants), leída con curl (agente por defecto); copia en fuentes/radar-spiko-regafi-pasaporte-es.txt (SHA-256 fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6)",
+   "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T11:04:16Z",
+    "archivo": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+    "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6"
+   },
+   "literales": [
+    "ESPAGNE",
+    "Libre prestation de services"
+   ]
+  },
+  "bx-spot": {
+   "motivo": "La captura recibió la página del mercado secundario sin pintar (403 caracteres); leída otra vez con Chromium, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bx-spot.txt (SHA-256 112fbc67fbee0578ed287f109f93bf72ea31f7cf45f024bb171436eceabb08bb)",
+   "url": "https://app.binaryx.com/spot",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T11:00:25Z",
+    "archivo": "fuentes/radar-bx-spot.txt",
+    "sha256": "112fbc67fbee0578ed287f109f93bf72ea31f7cf45f024bb171436eceabb08bb"
+   },
+   "literales": [
+    "Markets Buy and sell shares of real-estate properties."
+   ]
+  },
+  "liqi-cvm-crowdfunding": {
+   "motivo": "La captura no abre el ZIP de datos abiertos de la CVM; se bajó hoy con curl y la copia guarda la cabecera y la fila de Liqi.",
+   "metodo": "ZIP de datos abiertos de la CVM bajado con curl (agente por defecto, sin sesión); la copia es la cabecera y la fila de Liqi, sin el correo ni el teléfono de contacto; copia en fuentes/liqi-cvm-crowdfunding.txt (SHA-256 fb9ba2277729f85cdc3e480bcb108b2513752e2506ee619be44c469cc5562505)",
+   "url": "https://dados.cvm.gov.br/dados/CROWDFUNDING/CAD/DADOS/cad_crowdfunding.zip",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T11:04:17Z",
+    "archivo": "fuentes/liqi-cvm-crowdfunding.txt",
+    "sha256": "fb9ba2277729f85cdc3e480bcb108b2513752e2506ee619be44c469cc5562505"
+   },
+   "literales": [
+    "54.414.102/0001-82",
+    "LIQI SECURITIZADORA S.A.;LIQI SECURITIZADORA S.A;2024-07-30;Em Funcionamento Normal;2024-07-30"
+   ]
+  },
+  "adgm-btech": {
+   "motivo": "El registro de folletos de ADGM enseña los diez más nuevos (hoy, los de Coinbase Onchain SPV del 17/12); leído con Chromium usando el buscador de la propia página por emisor («BTech Holdings Limited»), sin sesión: sigue recogiendo sus folletos de certificados sobre acciones.",
+   "metodo": "Registro de folletos de ADGM leído con Chromium (leer-buscador.mjs del ciclo, sin sesión), filtrado por emisor con el buscador de la página; copia en fuentes/radar-adgm-btech.txt (SHA-256 ab8c0082c32c084eb9e91d9ba6427015afeb44e1c6c884119bd5cd64578da146)",
+   "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:59:34Z",
+    "archivo": "fuentes/radar-adgm-btech.txt",
+    "sha256": "ab8c0082c32c084eb9e91d9ba6427015afeb44e1c6c884119bd5cd64578da146"
+   },
+   "literales": [
+    "BTech Holdings Limited",
+    "Certificates over Shares"
+   ]
+  }
+ },
+ "sustituciones": {},
+ "fuentesNuevas": [
+  {
+   "plataforma": "kucoin",
+   "fuente": {
+    "id": "kucoin-ue-prohibicion",
+    "tipo": "empresa",
+    "titulo": "KuCoin · Declaración sobre la prohibición de transacciones de la UE (17/12/2026)",
+    "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision"
+   },
+   "comprobaciones": [
+    "El\\ paquete\\ incluye\\ una\\ prohibición\\ de\\ transacciones\\ con\\ KuCoin\\ Global\\ \\(Peken\\ Global\\ Limited\\)\\.",
+    "La\\ medida\\ no\\ es\\ una\\ congelación\\ de\\ activos\\.",
+    "La\\ ley\\ de\\ la\\ UE\\ prohíbe\\ las\\ transacciones\\ con\\ KuCoin\\ Global,\\ incluidos\\ depósitos\\ y\\ retiros\\.",
+    "Otros\\ operadores\\ bajo\\ la\\ marca\\ KuCoin,\\ incluyendo\\ pero\\ no\\ limitado\\ a\\ KuCoin\\ EU\\ Exchange\\ GmbH\\ \\(Austria\\),\\ son\\ entidades\\ leg"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:40:25Z",
+    "archivo": "fuentes/kucoin-respuesta.txt",
+    "sha256": "42f310123ca499ae290a0093aeaf30d696bb1586afa7029d3598ca68fc832c21"
+   }
+  },
+  {
+   "plataforma": "kraken",
+   "fuente": {
+    "id": "kraken-xpo",
+    "tipo": "empresa",
+    "titulo": "Payward · Lanza xPO, ventas de acciones de empresas privadas en cadena (17/12/2026)",
+    "url": "https://www.payward.com/press-release/payward-launches-xpo"
+   },
+   "comprobaciones": [
+    "Payward\\ Launches\\ xPO,\\ Bringing\\ Private\\ Company\\ Capital\\ Raising\\ and\\ Trading\\ Onchain",
+    "The\\ first\\ three\\ offerings\\ are\\ expected\\ to\\ launch\\ in\\ January\\ 2027"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:39:50Z",
+    "archivo": "fuentes/kraken-xpo-payward.txt",
+    "sha256": "d9ca9a44ca31ed1c90ec3ca3e7232b896a58828feca939ea029a28684c95c683"
+   }
+  },
+  {
+   "plataforma": "kraken",
+   "fuente": {
+    "id": "kraken-oir-europa",
+    "tipo": "empresa",
+    "titulo": "Kraken · Opt-In Rewards con monedas estables, en Europa (17/12/2026)",
+    "url": "https://blog.kraken.com/product/fixed-rate-rewards/oir-is-live-in-europe"
+   },
+   "comprobaciones": [
+    "Opt\\-In\\ Rewards\\ is\\ now\\ live\\ in\\ Europe",
+    "Live\\ from\\ December\\ 16\\ for\\ eligible\\ clients\\ in\\ Europe",
+    "Now\\ USDC,\\ USDG\\ and\\ EURC\\ are\\ in\\."
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:39:59Z",
+    "archivo": "fuentes/kraken-oir-eu.txt",
+    "sha256": "e92a2018480e8005ae931c03db27ff08631c4b8034406dd1a43018c52ba11bc3"
+   }
+  },
+  {
+   "plataforma": "kraken",
+   "fuente": {
+    "id": "kraken-oir-condiciones",
+    "tipo": "documento_legal",
+    "titulo": "Kraken · Visión general de Opt-In Rewards (soporte)",
+    "url": "https://support.kraken.com/articles/360044886311-overview-of-opt-in-rewards-on-kraken"
+   },
+   "comprobaciones": [
+    "EL\\ PROGRAMA\\ OPT\\-IN\\ REWARDS\\ NO\\ ES\\ UN\\ PROGRAMA\\ DE\\ DEPÓSITO\\ NI\\ BANCARIO\\.",
+    "NINGUNA\\ ENTIDAD\\ DE\\ KRAKEN\\ ES\\ UN\\ BANCO\\ U\\ OTRA\\ INSTITUCIÓN\\ DE\\ DEPÓSITO\\."
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:40:04Z",
+    "archivo": "fuentes/kraken-oir-soporte.txt",
+    "sha256": "ea3f04733aa587594a7c0576ca9a05271928bd436c703ab91b928dbfa41557c2"
+   }
+  },
+  {
+   "plataforma": "ex-io",
+   "fuente": {
+    "id": "ex-io-epxc",
+    "tipo": "empresa",
+    "titulo": "EX.IO · EPXC, WisdomTree Equity Premium Income Digital Fund",
+    "url": "https://www.ex.io/en/rwa-market/product/EPXC"
+   },
+   "comprobaciones": [
+    "EPXC\\ WisdomTree\\ Equity\\ Premium\\ Income\\ Digital\\ Fund\\ PI\\ Only",
+    "selling\\ cash\\-secured\\ put\\ options\\ on\\ the\\ SPDR\\ S\\&P\\ 500\\ ETF\\ Trust\\ \\(SPY\\)"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:38:53Z",
+    "archivo": "fuentes/exio-epxc.txt",
+    "sha256": "c6b4d0250721971b3cdaa4c0db804252da13b42b689d0a5c3d7d7bcf304b9ae3"
+   }
+  },
+  {
+   "plataforma": "ex-io",
+   "fuente": {
+    "id": "ex-io-wtsix",
+    "tipo": "empresa",
+    "titulo": "EX.IO · WTSIX, WisdomTree Short-Duration Income Digital Fund",
+    "url": "https://www.ex.io/en/rwa-market/product/WTSIX"
+   },
+   "comprobaciones": [
+    "WTSIX\\ WisdomTree\\ Short\\-Duration\\ Income\\ Digital\\ Fund\\ PI\\ Only",
+    "It\\ is\\ an\\ actively\\ managed,\\ 100%\\ fixed\\ income\\ fund\\-of\\-funds\\ that\\ invests\\ in\\ a\\ diversified\\ portfolio\\ of\\ WisdomTree\\ bond\\ ETFs"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:39:03Z",
+    "archivo": "fuentes/exio-wtsix.txt",
+    "sha256": "6053cdd0235c3378f412b99aaa8a133ad653986b9b047e3e890255bfe6c5e77c"
+   }
+  },
+  {
+   "plataforma": "nomura-securities",
+   "fuente": {
+    "id": "fsa-registro-intermediarios",
+    "tipo": "regulador",
+    "titulo": "FSA de Japón · Registro de intermediarios financieros (corte del 31/10/2026)",
+    "url": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.pdf"
+   },
+   "comprobaciones": [
+    "関東財務局長\\(金商\\)第142号",
+    "野村證券株式会社\\ 6010001074037",
+    "関東財務局長\\(金商\\)第3471号\\ 令和7年5月29日\\ デジタル証券株式会社"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-18T10:46:14Z",
+    "archivo": "fuentes/fsa-registro-c.txt",
+    "sha256": "5597514cc437b78f580d0f3d947d851d846e2847f5289af7302708cde83038fb"
+   }
+  }
+ ],
+ "retiradas": {},
+ "plataformas": {
+  "bitwise-onchain": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 43,1 millones de dólares el 18/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.",
+    "fuentes": [
+     "bitwise-pplus"
+    ]
+   }
+  },
+  "chinaamc-hk": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (105,0313 USD el 18/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.",
+    "fuentes": [
+     "chinaamc-fondo-usd",
+     "chinaamc-web"
+    ]
+   }
+  },
+  "nexbridge": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web da hoy cinco tokens como activos: USTBL (30.125.142 en circulación, valor liquidativo total de 32.364.541 USD y último precio de 1,0744 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».",
+    "fuentes": [
+     "nexbridge-emisiones"
+    ]
+   }
+  },
+  "plume": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su página de bóvedas suma 280,6 millones de dólares depositados el 18/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.",
+    "fuentes": [
+     "plume-vaults",
+     "plume-binance"
+    ]
+   }
+  },
+  "panthertrade": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web daba el 18/12/2026 precio para CUMFU/USD (105,0000 USD) y CAMFF/HKD (103,3327 HKD, de su última operación, el 17/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.",
+    "fuentes": [
+     "panthertrade-cumfu",
+     "panthertrade-camff"
+    ]
+   }
+  },
+  "amina-bank": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 18/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.",
+    "fuentes": [
+     "finma-bancos"
+    ]
+   }
+  },
+  "avenkira": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web enseña el mercado de productos y servicios, las viviendas de Arbo y la inscripción al programa de saldo virtual. Del token RGC solo enseña el anuncio: no hemos comprobado su documentación ni si se pueden adquirir hoy.",
+    "fuentes": [
+     "tendencia-avenkira"
+    ]
+   },
+   "acceso": {
+    "estado": "no_verificable",
+    "detalle": "La inscripción es gratuita y pide confirmar el correo. No publica quién puede adquirir los tokens RGC ni desde qué países.",
+    "fuentes": [
+     "tendencia-avenkira"
+    ]
+   },
+   "alertasCriticas": [
+    {
+     "codigo": "sin_licencia_declarada",
+     "detalle": "Anuncia tokens y un porcentaje anual sobre lo pagado sin declarar supervisor, folleto ni licencia, y deja las condiciones para «antes de contratar».",
+     "fuentes": [
+      "tendencia-avenkira"
+     ]
+    },
+    {
+     "codigo": "acceso_sin_publicar",
+     "detalle": "El saldo virtual no es dinero: su web dice que no se canjea por efectivo y que se destina a adquirir tokens RGC, con las condiciones del programa.",
+     "fuentes": [
+      "tendencia-avenkira"
+     ]
+    }
+   ]
+  },
+  "kucoin": {
+   "licenciaRegistro": {
+    "estado": "sin_registro_declarado",
+    "detalle": "Sus condiciones de uso la presentan como una plataforma de intermediación de información y no dicen qué sociedad presta el servicio ni con qué licencia. KuCoin Global es Peken Global Limited. Según KuCoin, KuCoin EU Exchange GmbH (Austria) es otra sociedad, no incluida en las sanciones de la UE; su web europea no da sociedad ni número de licencia y no lo hemos comprobado en el registro de Austria.",
+    "fuentes": [
+     "kucoin-condiciones",
+     "kucoin-eu-web",
+     "kucoin-ue-prohibicion"
+    ]
+   },
+   "acceso": {
+    "estado": "no_verificable",
+    "detalle": "Desde el 18/12/2026 la UE prohíbe las transacciones con KuCoin Global (Peken Global Limited), también depósitos y retiradas: desde España no se puede usar. Fuera de la UE, sus condiciones excluyen, entre otros, EE. UU., Singapur, China continental y Hong Kong.",
+    "fuentes": [
+     "kucoin-ue-prohibicion",
+     "kucoin-condiciones",
+     "kucoin-anuncio-xstocks"
+    ]
+   },
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Anunció el 01/12/2026 que abría ese día en su mercado al contado GOOGLX, SPYX, QQQX, SNDKX y MUX frente a USDT, con depósitos por la red de Solana; según el anuncio, cada xStock está respaldado 1:1 por la acción o el ETF, en manos de un custodio regulado. Esos xStocks son del mercado de KuCoin Global.",
+    "fuentes": [
+     "kucoin-anuncio-xstocks"
+    ]
+   },
+   "alertasCriticas": [
+    {
+     "codigo": "sin_licencia_declarada",
+     "detalle": "No dice qué sociedad presta el servicio ni con qué licencia.",
+     "fuentes": [
+      "kucoin-condiciones"
+     ]
+    },
+    {
+     "codigo": "distribuidor_y_producto",
+     "detalle": "KuCoin solo lista los xStocks para negociarlos: no los emite. Su anuncio advierte de que los tokens recién listados pueden tener mucha volatilidad.",
+     "fuentes": [
+      "kucoin-anuncio-xstocks"
+     ]
+    },
+    {
+     "codigo": "procedimiento_regulador",
+     "detalle": "Sanción de la UE: desde el 18/12/2026 está prohibido operar con KuCoin Global desde la UE. KuCoin dice que no es una congelación de activos y que lo recurrirá.",
+     "fuentes": [
+      "kucoin-ue-prohibicion"
+     ]
+    }
+   ]
+  },
+  "kraken": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web de la UE vende xStocks desde 1 €, con negociación 24 horas de lunes a viernes. El 30/11/2026 abrió, hasta el 30/05/2027, un canje de bStocks por xStocks con un incentivo mensual pagado en xStocks, solo para clientes de fuera del EEE, el Reino Unido, Suiza, EE. UU., Canadá y Australia. El 17/12/2026 su matriz, Payward, anunció xPO, tokens ligados a acciones de empresas privadas, con las tres primeras ventas previstas para enero de 2027; y desde el 16/12 ofrece en Europa recompensas sobre saldos de USDG, USDC y EURC.",
+    "fuentes": [
+     "kraken-eu-xstocks",
+     "kraken-xstocks-canje",
+     "kraken-canje-condiciones",
+     "kraken-xpo",
+     "kraken-oir-europa"
+    ]
+   },
+   "alertasCriticas": [
+    {
+     "codigo": "grupo_multi_entidad",
+     "detalle": "Kraken vende con sociedades distintas según dónde vivas (Chipre en la UE, Bermudas fuera de ella), con licencias y condiciones distintas.",
+     "fuentes": [
+      "kraken-xstocks-canje",
+      "kraken-eu-xstocks"
+     ]
+    },
+    {
+     "codigo": "no_son_acciones",
+     "detalle": "Los xStocks no dan la titularidad de la acción: son certificados que emite Backed Assets (JE) Limited, una sociedad de Jersey.",
+     "fuentes": [
+      "kraken-eu-xstocks"
+     ]
+    },
+    {
+     "codigo": "promocion_no_es_rendimiento",
+     "detalle": "El incentivo del canje de bStocks es una promoción: no es interés ni rendimiento y no está asegurado.",
+     "fuentes": [
+      "kraken-xstocks-canje",
+      "kraken-canje-condiciones"
+     ]
+    },
+    {
+     "codigo": "recompensa_no_deposito",
+     "detalle": "Las recompensas sobre monedas estables no son un depósito: Kraken dice que su programa no es bancario ni está cubierto por un fondo de garantía, y a plazo fijo el saldo queda inmovilizado.",
+     "fuentes": [
+      "kraken-oir-condiciones",
+      "kraken-oir-europa"
+     ]
+    },
+    {
+     "codigo": "lanzamiento",
+     "detalle": "xPO aún no ha empezado: las primeras ventas están previstas para enero de 2027 y sus condiciones y países no están publicados.",
+     "fuentes": [
+      "kraken-xpo"
+     ]
+    }
+   ]
+  },
+  "ex-io": {
+   "acceso": {
+    "estado": "no_verificable",
+    "detalle": "Cada ficha dice para quién es: TKUSD admite a particulares en Hong Kong por distribuidores autorizados; grBENJI y los fondos digitales de WisdomTree EPXC (opciones de venta sobre el ETF SPY) y WTSIX (renta fija a corto plazo) son solo para inversores profesionales. No publica qué países admite: no consta que se pueda desde España.",
+    "fuentes": [
+     "ex-io-tkusd",
+     "ex-io-grbenji",
+     "ex-io-epxc",
+     "ex-io-wtsix"
+    ]
+   }
+  },
+  "nomura-securities": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "El registro de intermediarios de la FSA (corte del 31/10/2026) da a Nomura Securities (野村證券株式会社, n.º de sociedad 6010001074037) con el n.º 142 de la Oficina de Kanto, el que declara su web. Es el registro de la entidad, no un permiso para vender en España.",
+    "fuentes": [
+     "nomura-st",
+     "fsa-registro-intermediarios"
+    ]
+   }
+  }
+ },
+ "textosEn": {
+  "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 43,1 millones de dólares el 18/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.": "The PPLUS vault accepts USDC deposits on Ethereum and Sui: 43.1 million dollars on 18/12/2026, with a capacity of about 100 million; launched on 22/09/2026.",
+  "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (105,0313 USD el 18/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.": "Its website publishes the daily net asset value of the tokenised class of its US dollar money market fund (105.0313 USD on 18/12/2026), its distributors in Hong Kong and its portfolio, mostly time deposits and short-term debt.",
+  "Su web da hoy cinco tokens como activos: USTBL (30.125.142 en circulación, valor liquidativo total de 32.364.541 USD y último precio de 1,0744 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».": "Its website shows five tokens as live today: USTBL (30,125,142 in circulation, a total net asset value of USD 32,364,541 and a last price of USD 1.0744; on NexPlace, Bitfinex, Coinstore and XT) and, from its new series, svMSTR, svTSLA, svNSDQ and USYLD, linked to MicroStrategy, Tesla, the Invesco QQQ fund and a JPMorgan income fund. The rest (svNVDA, svSPY, USGRW and others) are shown as «coming soon».",
+  "Su página de bóvedas suma 280,6 millones de dólares depositados el 18/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.": "Its vaults page shows 280.6 million dollars deposited on 18/12/2026 (the largest vault, BlackOpal LiquidStone II, backed by card receivables in Brazil; one marked as full). Since 30/11 BlackOpal is also offered in Binance Wallet, and FalconX Credit will follow.",
+  "Su web daba el 18/12/2026 precio para CUMFU/USD (105,0000 USD) y CAMFF/HKD (103,3327 HKD, de su última operación, el 17/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.": "On 18/12/2026 its website showed prices for CUMFU/USD (USD 105.0000) and CAMFF/HKD (HKD 103.3327, from its last trade on 17/12). Each token is a share in the fund, and official ownership is the off-chain register of shareholders.",
+  "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 18/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.": "FINMA’s list of authorised banks and securities firms (PDF dated 18/12/2026) includes AMINA Bank AG, of Zug, as a bank. The licence belongs to the bank; it is not an endorsement of each fund it distributes.",
+  "Su web enseña el mercado de productos y servicios, las viviendas de Arbo y la inscripción al programa de saldo virtual. Del token RGC solo enseña el anuncio: no hemos comprobado su documentación ni si se pueden adquirir hoy.": "Its website shows the products and services marketplace, the Arbo homes and sign-up for the virtual balance programme. For the RGC token it only shows the announcement: we have not checked their documentation or whether they can be acquired today.",
+  "La inscripción es gratuita y pide confirmar el correo. No publica quién puede adquirir los tokens RGC ni desde qué países.": "Sign-up is free and requires confirming your email. It does not publish who can acquire the RGC tokens or from which countries.",
+  "El saldo virtual no es dinero: su web dice que no se canjea por efectivo y que se destina a adquirir tokens RGC, con las condiciones del programa.": "The virtual balance is not money: its website says it cannot be exchanged for cash and is meant for acquiring RGC tokens, under the programme’s conditions.",
+  "Sus condiciones de uso la presentan como una plataforma de intermediación de información y no dicen qué sociedad presta el servicio ni con qué licencia. KuCoin Global es Peken Global Limited. Según KuCoin, KuCoin EU Exchange GmbH (Austria) es otra sociedad, no incluida en las sanciones de la UE; su web europea no da sociedad ni número de licencia y no lo hemos comprobado en el registro de Austria.": "Its terms of use present it as an information intermediary platform and do not say which company provides the service or under which licence. KuCoin Global is Peken Global Limited. According to KuCoin, KuCoin EU Exchange GmbH (Austria) is a separate company, not covered by the EU sanctions; its European website names no company or licence number and we have not checked it in the Austrian register.",
+  "Desde el 18/12/2026 la UE prohíbe las transacciones con KuCoin Global (Peken Global Limited), también depósitos y retiradas: desde España no se puede usar. Fuera de la UE, sus condiciones excluyen, entre otros, EE. UU., Singapur, China continental y Hong Kong.": "Since 18/12/2026 the EU prohibits transactions with KuCoin Global (Peken Global Limited), including deposits and withdrawals: it cannot be used from Spain. Outside the EU, its terms exclude, among others, the US, Singapore, mainland China and Hong Kong.",
+  "Anunció el 01/12/2026 que abría ese día en su mercado al contado GOOGLX, SPYX, QQQX, SNDKX y MUX frente a USDT, con depósitos por la red de Solana; según el anuncio, cada xStock está respaldado 1:1 por la acción o el ETF, en manos de un custodio regulado. Esos xStocks son del mercado de KuCoin Global.": "It announced on 01/12/2026 that it was opening GOOGLX, SPYX, QQQX, SNDKX and MUX against USDT on its spot market that day, with deposits over the Solana network; according to the announcement, each xStock is backed 1:1 by the share or ETF, held with a regulated custodian. Those xStocks are on the KuCoin Global market.",
+  "No dice qué sociedad presta el servicio ni con qué licencia.": "It does not say which company provides the service or under which licence.",
+  "KuCoin solo lista los xStocks para negociarlos: no los emite. Su anuncio advierte de que los tokens recién listados pueden tener mucha volatilidad.": "KuCoin only lists xStocks for trading: it does not issue them. Its announcement warns that newly listed tokens can be very volatile.",
+  "Sanción de la UE: desde el 18/12/2026 está prohibido operar con KuCoin Global desde la UE. KuCoin dice que no es una congelación de activos y que lo recurrirá.": "EU sanction: since 18/12/2026 dealing with KuCoin Global from the EU is prohibited. KuCoin says it is not an asset freeze and that it will appeal.",
+  "Su web de la UE vende xStocks desde 1 €, con negociación 24 horas de lunes a viernes. El 30/11/2026 abrió, hasta el 30/05/2027, un canje de bStocks por xStocks con un incentivo mensual pagado en xStocks, solo para clientes de fuera del EEE, el Reino Unido, Suiza, EE. UU., Canadá y Australia. El 17/12/2026 su matriz, Payward, anunció xPO, tokens ligados a acciones de empresas privadas, con las tres primeras ventas previstas para enero de 2027; y desde el 16/12 ofrece en Europa recompensas sobre saldos de USDG, USDC y EURC.": "Its EU website sells xStocks from €1, trading 24 hours a day, Monday to Friday. On 30/11/2026 it opened, until 30/05/2027, an exchange of bStocks for xStocks with a monthly incentive paid in xStocks, only for clients outside the EEA, the United Kingdom, Switzerland, the US, Canada and Australia. On 17/12/2026 its parent, Payward, announced xPO, tokens linked to shares in private companies, with the first three sales planned for January 2027; and since 16/12 it offers rewards in Europe on USDG, USDC and EURC balances.",
+  "Kraken vende con sociedades distintas según dónde vivas (Chipre en la UE, Bermudas fuera de ella), con licencias y condiciones distintas.": "Kraken sells through different companies depending on where you live (Cyprus in the EU, Bermuda outside it), with different licences and conditions.",
+  "Los xStocks no dan la titularidad de la acción: son certificados que emite Backed Assets (JE) Limited, una sociedad de Jersey.": "xStocks do not give ownership of the share: they are certificates issued by Backed Assets (JE) Limited, a Jersey company.",
+  "El incentivo del canje de bStocks es una promoción: no es interés ni rendimiento y no está asegurado.": "The incentive for exchanging bStocks is a promotion: it is not interest or a return, and it is not assured.",
+  "Las recompensas sobre monedas estables no son un depósito: Kraken dice que su programa no es bancario ni está cubierto por un fondo de garantía, y a plazo fijo el saldo queda inmovilizado.": "Rewards on stablecoins are not a deposit: Kraken says its programme is not a banking programme and is not covered by any guarantee scheme, and on a fixed term the balance is locked.",
+  "xPO aún no ha empezado: las primeras ventas están previstas para enero de 2027 y sus condiciones y países no están publicados.": "xPO has not started yet: the first sales are planned for January 2027 and their terms and countries are not published.",
+  "Cada ficha dice para quién es: TKUSD admite a particulares en Hong Kong por distribuidores autorizados; grBENJI y los fondos digitales de WisdomTree EPXC (opciones de venta sobre el ETF SPY) y WTSIX (renta fija a corto plazo) son solo para inversores profesionales. No publica qué países admite: no consta que se pueda desde España.": "Each product page says who it is for: TKUSD accepts retail investors in Hong Kong through licensed distributors; grBENJI and the WisdomTree digital funds EPXC (put options on the SPY ETF) and WTSIX (short-duration fixed income) are for professional investors only. It does not publish which countries it accepts: there is no evidence that it can be used from Spain.",
+  "El registro de intermediarios de la FSA (corte del 31/10/2026) da a Nomura Securities (野村證券株式会社, n.º de sociedad 6010001074037) con el n.º 142 de la Oficina de Kanto, el que declara su web. Es el registro de la entidad, no un permiso para vender en España.": "The FSA register of financial instruments business operators (as of 31/10/2026) lists Nomura Securities (corporate number 6010001074037) under Kanto number 142, the one its website declares. It is the firm’s registration, not a permit to sell in Spain."
+ },
+ "cifrasDelDia": [
+  "amina-bank",
+  "bitwise-onchain",
+  "chinaamc-hk",
+  "nexbridge",
+  "panthertrade",
+  "plume"
+ ],
+ "retoques": [],
+ "porFuentesRetiradas": []
+}

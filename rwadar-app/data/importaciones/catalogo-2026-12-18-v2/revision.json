@@ -1,0 +1,52 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "8fae5b0c-5430-c9c2-355b-1febef08d178",
+  "hash": "8fae5b0c5430c9c2355b1febef08d17838d273b5886da59600a1b90fe1c723a0",
+  "revisionAnterior": "cd863609-8712-38c0-4505-30d6eb5aeb12",
+  "hashRevisionAnterior": "cd863609871238c0450530d6eb5aeb1297e47f39eeecedd9418035dc38f328ed",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-18-v2/lectura-publica/",
+  "etiqueta": "2026-12-18",
+  "fechaRadar": "2026-12-18",
+  "revisionDocumental": "2026-12-18",
+  "plataformas": 180,
+  "ofertas": 81,
+  "colecciones": {
+    "principales": 53,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-18",
+  "nuevasAltas": 2,
+  "ofertasAltas": [
+    "franklin-fobxx-benji-us",
+    "global-x-hscei-covered-call-m1"
+  ],
+  "plataformasAltas": [
+    "tradable",
+    "csop-asset-management",
+    "renga-digital-securities",
+    "creal-securities",
+    "injective",
+    "societe-generale-forge"
+  ],
+  "ofertasReleidas": [
+    "touchstone-d-square-shin-sapporo",
+    "spiko-smart-cash-dolar",
+    "spiko-letras-del-tesoro-euro",
+    "spiko-letras-del-tesoro-dolar"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cierres": {
+    "touchstone-d-square-shin-sapporo": "2026-12-23"
+  },
+  "radarComprobadoEntero": true,
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

@@ -1,0 +1,26 @@
+{
+ "radar-nbk-notas": {
+  "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
+  "horaUtc": "2026-12-18T10:59:19Z",
+  "http": 200,
+  "archivo": "fuentes/radar-nbk-notas.txt",
+  "sha256": "54457c203b7a909c026d34eb129095b9610f035c009aac3a894fac4cb327220e",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "radar-openeden-bma-registro": {
+  "url": "https://www.bma.bm/regulated-entities",
+  "horaUtc": "2026-12-18T10:59:21Z",
+  "http": 200,
+  "archivo": "fuentes/radar-openeden-bma-registro.txt",
+  "sha256": "12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión; solo la fila del registro que contiene «OpenEden Digital Limited» (página entera: 6387534 bytes, SHA-256 ea87d35e77cfcbba29098d7e0714e4163f055950f9f5f208569b3cd2d6e65201)"
+ },
+ "radar-shard-web": {
+  "url": "https://shard.africa/",
+  "horaUtc": "2026-12-18T10:59:26Z",
+  "http": 200,
+  "archivo": "fuentes/radar-shard-web.txt",
+  "sha256": "2b103462699a1d56ae056814a65a5757ab3cd406869248051fc05ea8110c6e34",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

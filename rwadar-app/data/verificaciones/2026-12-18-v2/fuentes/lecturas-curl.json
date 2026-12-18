@@ -1,0 +1,204 @@
+{
+ "cnmv-spiko-clp": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
+  "horaUtc": "2026-12-18T10:45:16Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-clp.txt",
+  "sha256": "92c2ad4c00d793156d85388b95e14aa85bb8151e98f22c6b531054483752c040",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "csop-prospecto-c": {
+  "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600653.pdf",
+  "horaUtc": "2026-12-18T10:39:11Z",
+  "http": 200,
+  "archivo": "fuentes/csop-prospecto-c.txt",
+  "sha256": "ef50fccc40492bf65809771a6f2565d5f4ba0c748f6f7e725a041aee668c1be5",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión",
+  "sha256Lectura": "322dfa4b019b4bef391c2101fea099ca99158b4789e22ac62e7711beee8d372d"
+ },
+ "fobxx-folleto": {
+  "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+  "horaUtc": "2026-12-18T10:39:10Z",
+  "http": 200,
+  "archivo": "fuentes/fobxx-folleto.txt",
+  "sha256": "17f1105e7866fc582cab4014bfc75d4ad90452a4b175248d7e63dc95f9a52f4d",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "fsa-registro-c": {
+  "url": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.pdf",
+  "horaUtc": "2026-12-18T10:46:14Z",
+  "http": 200,
+  "archivo": "fuentes/fsa-registro-c.txt",
+  "sha256": "5597514cc437b78f580d0f3d947d851d846e2847f5289af7302708cde83038fb",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión",
+  "sha256Lectura": "2772478b5dad4b62affeff4f8d295fcd3d5acbfb84f2b256b9d846a42bb54a31"
+ },
+ "injective-securitize": {
+  "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Launches-Three-Institutional-Tokenized-Funds-on-Injective/default.aspx",
+  "horaUtc": "2026-12-18T10:42:46Z",
+  "http": 403,
+  "archivo": "fuentes/injective-securitize.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "kid-eutbl-es": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+  "horaUtc": "2026-12-18T10:45:17Z",
+  "http": 200,
+  "archivo": "fuentes/kid-eutbl-es.txt",
+  "sha256": "fad250531c6ad4ec5d56e04ac1776391c64cf56bc711b4d00b5fe9a812e9eacc",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "kid-ustbl-es": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+  "horaUtc": "2026-12-18T10:45:18Z",
+  "http": 200,
+  "archivo": "fuentes/kid-ustbl-es.txt",
+  "sha256": "5ae3e9c846ce8ab43a91232f27814dca6e4126d6abf0ceed31359c997593cf02",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "kucoin-consejo": {
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+  "horaUtc": "2026-12-18T10:42:45Z",
+  "http": 403,
+  "archivo": "fuentes/kucoin-consejo.txt",
+  "sha256": "fe98b2e1c95d521f9e759234e386cc89e2a3654c28f0889da892dc594911ed51",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "kucoin-fma-autorizacion": {
+  "url": "https://www.fma.gv.at/en/granting-of-authorisation-kucoin-eu-exchange-gmbh/",
+  "horaUtc": "2026-12-18T10:42:46Z",
+  "http": 403,
+  "archivo": "fuentes/kucoin-fma-autorizacion.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "kucoin-fma-orden": {
+  "url": "https://www.fma.gv.at/en/announcement-fma-prohibits-kucoin-eu-exchange-gmbh-from-conducting-business-due-to-organisational-measures-to-be-implemented-regarding-the-observance-of-eu-sanctions-measures/",
+  "horaUtc": "2026-12-18T10:42:45Z",
+  "http": 403,
+  "archivo": "fuentes/kucoin-fma-orden.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "kucoin-reglamento-c": {
+  "url": "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/eng",
+  "horaUtc": "2026-12-18T10:42:45Z",
+  "http": 202,
+  "archivo": "fuentes/kucoin-reglamento-c.txt",
+  "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "r17c": {
+  "url": "https://geco.amf-france.org/back-office/document/download/438274",
+  "horaUtc": "2026-12-18T10:45:18Z",
+  "http": 200,
+  "archivo": "fuentes/r17c.txt",
+  "sha256": "ea438854c9a42b9bac2f62e1fb313a46b7a1284d64cd5e54a6c83cc5bffaeb7d",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "renga-fondo4": {
+  "url": "https://renga.digitalsecurities.jp/fund/renga-04/",
+  "horaUtc": "2026-12-18T10:42:47Z",
+  "http": 404,
+  "archivo": "fuentes/renga-fondo4.txt",
+  "sha256": "2302c1cd94dd8424544032cc3d8885efa2223352657e271068a8caaa29ee85d7",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-SAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/SAFO/latest",
+  "horaUtc": "2026-12-18T10:45:20Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-nav.txt",
+  "sha256": "0fa7d46f00464f81de2e2f628d5015ab32619395c8a42ed09253a7c0a12b64ab",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-SAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/SAFO/yield",
+  "horaUtc": "2026-12-18T10:45:20Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-yield.txt",
+  "sha256": "495d922bb297043429383b7064a6a171bba996a2dc0321211c19a32081041d4c",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eutbl-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/EUTBL/latest",
+  "horaUtc": "2026-12-18T10:45:21Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eutbl-nav.txt",
+  "sha256": "74f6d0f9e70adbb479f0dae836ed7e5958943337b8a21bf2ad38b55ec1db4ffa",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eutbl-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/EUTBL/yield",
+  "horaUtc": "2026-12-18T10:45:21Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eutbl-yield.txt",
+  "sha256": "8f1bd7dee70a0fabd94325f8c864b1ad98dc1565ebf2cf83b76ec328b937dc55",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-ustbl-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/USTBL/latest",
+  "horaUtc": "2026-12-18T10:45:22Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-ustbl-nav.txt",
+  "sha256": "4c861ebc8f74b1716eace020e703cb3fed259c26febd188fae724849344b8a5f",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-ustbl-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/USTBL/yield",
+  "horaUtc": "2026-12-18T10:45:22Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-ustbl-yield.txt",
+  "sha256": "c9ca427e78b41b84718a56eccc6c6691b7beefac358e7f59406864266af06392",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "ts-folleto-c": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "horaUtc": "2026-12-18T10:46:39Z",
+  "http": 200,
+  "archivo": "fuentes/ts-folleto-c.txt",
+  "sha256": "a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "ts-rectificacion-c": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZK5Y.pdf",
+  "horaUtc": "2026-12-18T10:46:42Z",
+  "http": 200,
+  "archivo": "fuentes/ts-rectificacion-c.txt",
+  "sha256": "729aaf0cc04c904d35fb705492c424c5e7981fe746d4f17b0c4f74bcb57f22cf",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "tzero-fobxx-sec": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1726726/000121390026130559/ea0315937-425_tzero.htm",
+  "horaUtc": "2026-12-18T10:39:10Z",
+  "http": 403,
+  "archivo": "fuentes/tzero-fobxx-sec.txt",
+  "sha256": "989ebd594ebe5babafd66a4c05c4099aa190224c4a9d6419085e527ba46a4e0e",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "wt-epxc": {
+  "url": "https://www.wisdomtreeprime.com/digital-funds/equity-fixed-income-funds/wtpix-epxc/",
+  "horaUtc": "2026-12-18T10:39:11Z",
+  "http": 403,
+  "archivo": "fuentes/wt-epxc.txt",
+  "sha256": "692512f7e44745d9392995c3d09d9bbeeec24da751a974bbcc49d3d7ed3309bf",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "wt-gastos": {
+  "url": "https://www.wisdomtree.com/onchain/tokenized-funds",
+  "horaUtc": "2026-12-18T10:39:11Z",
+  "http": 403,
+  "archivo": "fuentes/wt-gastos.txt",
+  "sha256": "b3cc5991bfb3f910fe5e84f63c4033494cf6919e65fe7972f0f0356efa13518f",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ },
+ "wt-wtsix": {
+  "url": "https://www.wisdomtreeconnect.com/digital-funds/asset-allocation/wtsix",
+  "horaUtc": "2026-12-18T10:39:11Z",
+  "http": 403,
+  "archivo": "fuentes/wt-wtsix.txt",
+  "sha256": "d44c878b16cb238c3c267f979438cd2a940ab62532af72961dde5e9cda9b23a4",
+  "nota": "reto anti-bots: no se elude; lectura no válida"
+ }
+}

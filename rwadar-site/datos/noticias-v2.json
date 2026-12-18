@@ -1,12 +1,84 @@
 {
  "version": 1,
- "actualizadoEl": "2026-12-17",
+ "actualizadoEl": "2026-12-18",
  "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
  "noticias": [
   {
-   "id": "hitachi-datachain-privacidad-tokio",
+   "id": "boj-tipos-150-diciembre-2026",
+   "fecha": "2026-12-18",
+   "seccion": "hoy",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "Japón sube tipos al 1,5 %: más listón para fondos en yenes",
+   "resumen": "El Banco de Japón decidió el 18/12, por siete votos a dos, que el tipo a un día se sitúe en torno al 1,5 %, desde el 1,25 % que fijó el 30/10. La nueva pauta se aplica desde el 21/12, y lo que paga por los saldos de los bancos en su cuenta también pasa al 1,5 %.",
+   "porQueImporta": "Para quien compara activos tokenizados en yenes, cambia el tipo de referencia con el que medir lo que pagan. No cambia por sí solo el reparto ni el valor de ningún token concreto.",
+   "en": {
+    "titulo": "Japan raises rates to 1.5%: the bar for yen funds goes up",
+    "resumen": "The Bank of Japan decided on 18/12, by a 7–2 vote, to guide the overnight rate to around 1.5%, from the 1.25% it set on 30/10. The new guideline applies from 21/12, and the rate it pays on banks’ current account balances also moves to 1.5%.",
+    "porQueImporta": "For anyone comparing yen-denominated tokenised assets, the benchmark rate they are measured against changes. It does not by itself change the payout or value of any specific token.",
+    "tituloInformativo": "The Bank of Japan raises its overnight rate guideline from around 1.25% to around 1.5%, effective 21/12"
+   },
+   "fuente": {
+    "nombre": "Banco de Japón, decisión del 18/12/2026",
+    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+    "tipo": "organismo"
+   },
+   "consultadaEl": "2026-12-18",
+   "tituloInformativo": "El Banco de Japón sube su pauta para el tipo a un día de en torno al 1,25 % a en torno al 1,5 %, desde el 21/12",
+   "imagen": "tokio-banco-central-piedra"
+  },
+  {
+   "id": "kucoin-global-ue-transacciones-18-diciembre",
    "fecha": "2026-12-17",
    "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "UE",
+   "titulo": "La UE veta KuCoin Global desde el 18/12: ¿quién te atiende?",
+   "resumen": "Las sanciones contra Rusia que la UE aprobó el 17/12 prohíben, desde el 18/12, las transacciones con KuCoin Global (Peken Global Limited), también depósitos y retiradas. KuCoin dice que no es una congelación de activos y que lo recurrirá ante el Tribunal de Justicia de la UE.",
+   "porQueImporta": "La marca no dice qué sociedad te atiende: según KuCoin, KuCoin EU Exchange GmbH (Austria) es otra entidad y no está en las sanciones. No damos indicaciones sobre retiradas: la norma prevé excepciones acotadas.",
+   "en": {
+    "titulo": "EU bans KuCoin Global from 18/12: which company serves you?",
+    "resumen": "The sanctions against Russia adopted by the EU on 17/12 ban, from 18/12, transactions with KuCoin Global (Peken Global Limited), including deposits and withdrawals. KuCoin says it is not an asset freeze and that it will challenge it before the EU Court of Justice.",
+    "porQueImporta": "The brand does not tell you which company serves you: according to KuCoin, KuCoin EU Exchange GmbH (Austria) is a separate entity and is not covered by the sanctions. We give no guidance on withdrawals: the rule has narrow exceptions.",
+    "tituloInformativo": "Regulation (EU) 2026/2846 bans transactions with KuCoin Global (Peken Global Limited) from 18/12"
+   },
+   "fuente": {
+    "nombre": "KuCoin, declaración del 17/12/2026 sobre el Reglamento (UE) 2026/2846",
+    "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-18",
+   "tituloInformativo": "El Reglamento (UE) 2026/2846 prohíbe desde el 18/12 las transacciones con KuCoin Global (Peken Global Limited)",
+   "imagen": "real-comision-europea-berlaymont"
+  },
+  {
+   "id": "okx-siete-unified-tokenized-stocks-calendario",
+   "fecha": "2026-12-16",
+   "seccion": "hoy",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "Disney ya se negocia en token en OKX: no te hace accionista",
+   "resumen": "Actualizado el 18/12: ya hay operaciones de las siete referencias del calendario de OKX. A Kuaishou, Bilibili y Critical Metals, que empezaron el 17/12, se sumaron el 18/12 Meituan, Disney, Trump Media e Illumina, contra USDT. OKX publicó el calendario el 16/12; se apoyan en xStocks, de Payward.",
+   "porQueImporta": "Siguen el precio de la acción, pero OKX avisa de que no dan la propiedad de la empresa ni derecho a voto. No se ofrecen a personas de EE. UU. y la disponibilidad depende del país: España no consta.",
+   "en": {
+    "titulo": "Disney now trades as a token on OKX, but not as a share",
+    "resumen": "Updated 18/12: all seven references in OKX’s schedule have now traded. Kuaishou, Bilibili and Critical Metals, which started on 17/12, were joined on 18/12 by Meituan, Disney, Trump Media and Illumina, against USDT. OKX published the schedule on 16/12; they are powered by Payward’s xStocks.",
+    "porQueImporta": "They track the share price, but OKX warns they give no ownership of the company and no voting rights. They are not offered to US persons and availability depends on the country: Spain is not stated.",
+    "tituloInformativo": "OKX records trades on 18/12 in xMEITUAN, xDIS, xDJT and xILMN: all seven references have now traded"
+   },
+   "fuente": {
+    "nombre": "OKX, aviso del 16/12/2026 y operaciones del 17 y el 18/12/2026",
+    "url": "https://www.okx.com/en-eu/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-18",
+   "tituloInformativo": "OKX registra el 18/12 operaciones con xMEITUAN, xDIS, xDJT e xILMN: ya han negociado las siete referencias",
+   "imagen": "sala-mercados-dia"
+  },
+  {
+   "id": "hitachi-datachain-privacidad-tokio",
+   "fecha": "2026-12-17",
+   "seccion": "importante",
    "categoria": "mercado",
    "ambito": "Mundo",
    "titulo": "¿Quién ve tus pagos en cadena? Hitachi entra en el debate",
@@ -30,7 +102,7 @@
   {
    "id": "kcci-corea-stablecoins-reservas-2026-12-17",
    "fecha": "2026-12-17",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "regulacion",
    "ambito": "Mundo",
    "titulo": "Cámara coreana: reservas de stablecoins, aparte del emisor",
@@ -50,30 +122,6 @@
    "consultadaEl": "2026-12-17",
    "tituloInformativo": "La Cámara de Comercio e Industria de Corea publica el 17/12 un informe que compara las normas de criptoactivos de seis mercados",
    "imagen": "seul-oficinas-dia"
-  },
-  {
-   "id": "okx-siete-unified-tokenized-stocks-calendario",
-   "fecha": "2026-12-16",
-   "seccion": "hoy",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "Bilibili ya se negocia en token en OKX: no eres accionista",
-   "resumen": "Actualizado el 17/12: el registro público de OKX ya muestra operaciones de ese día con xKUAISHOU, xBILI y xCRML (Critical Metals) contra USDT. xMEITUAN, xDIS, xDJT e xILMN siguen programados para el 18/12. OKX publicó el calendario el 16/12; se apoyan en xStocks, de Payward.",
-   "porQueImporta": "Siguen el precio de la acción, pero OKX avisa de que no dan la propiedad de la empresa ni derecho a voto. No se ofrecen a personas de EE. UU. y la disponibilidad depende del país: España no consta.",
-   "en": {
-    "titulo": "Bilibili now trades as a token on OKX, but not as a share",
-    "resumen": "Updated 17/12: OKX’s public trade record already shows trades that day in xKUAISHOU, xBILI and xCRML (Critical Metals) against USDT. xMEITUAN, xDIS, xDJT and xILMN remain scheduled for 18/12. OKX published the calendar on 16/12; they are powered by Payward’s xStocks.",
-    "porQueImporta": "They track the share price, but OKX warns they give no ownership of the company and no voting rights. They are not offered to US persons and availability depends on the country: Spain is not stated.",
-    "tituloInformativo": "OKX records trades on 17/12 in xKUAISHOU, xBILI and xCRML; four more are scheduled for 18/12"
-   },
-   "fuente": {
-    "nombre": "OKX, aviso del 16/12/2026 y operaciones del 17/12/2026",
-    "url": "https://www.okx.com/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-17",
-   "tituloInformativo": "OKX registra el 17/12 operaciones con xKUAISHOU, xBILI y xCRML; otros cuatro, programados para el 18/12",
-   "imagen": "sala-mercados-dia"
   },
   {
    "id": "binance-bstocks-byd-gigadevice-pop-mart",
@@ -530,54 +578,6 @@
    "consultadaEl": "2026-12-15",
    "tituloInformativo": "China Carbon Neutral (bolsa de Hong Kong, 14/12): mandato exclusivo para asesorar un proyecto de tokens de recursos naturales; sin emisión",
    "imagen": "real-mina-cobre-elshitsa"
-  },
-  {
-   "id": "dinari-limo-dshares-colombia",
-   "fecha": "2026-12-14",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "Colombia: las vueltas de cada compra, a acciones en token",
-   "resumen": "Dinari anunció el 14/12 una alianza con Limo, una fintech colombiana. Los usuarios elegibles de Limo en Colombia pueden redondear sus compras e invertir la diferencia, o programar aportes, en acciones y ETF de EE. UU. tokenizados con los dShares de Dinari. Colombia es el primero de 15 mercados que Limo quiere cubrir.",
-   "porQueImporta": "Según Dinari, cada dShare está ligado a una acción guardada por un custodio con licencia y conserva dividendos y voto cuando aplica. Es solo para usuarios elegibles en Colombia: no consta acceso desde España.",
-   "en": {
-    "titulo": "Colombia: spare change from purchases into tokenized shares",
-    "resumen": "Dinari announced on 14/12 a partnership with Limo, a Colombian fintech. Eligible Limo users in Colombia can round up purchases and invest the difference, or schedule contributions, in tokenized US shares and ETFs through Dinari's dShares. Colombia is the first of 15 markets Limo plans to serve.",
-    "porQueImporta": "According to Dinari, each dShare is linked to a share held by a licensed custodian and keeps dividends and votes where applicable. It is only for eligible users in Colombia: no access from Spain is stated.",
-    "tituloInformativo": "Dinari and Limo (14/12): eligible users in Colombia can invest spare change in tokenized US shares and ETFs via dShares"
-   },
-   "fuente": {
-    "nombre": "Dinari, comunicado del 14/12/2026",
-    "url": "https://dinari.com/blog/dinari-and-limo-expand-access-to-tokenized-u-s-equities-starting-in-colombia",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-15",
-   "tituloInformativo": "Dinari y Limo (14/12): los usuarios elegibles en Colombia pueden invertir las vueltas en acciones y ETF de EE. UU. tokenizados",
-   "imagen": "medellin-calle-arboles"
-  },
-  {
-   "id": "occ-abre-solicitudes-emisores-stablecoins-genius",
-   "fecha": "2026-12-14",
-   "seccion": "importante",
-   "categoria": "regulacion",
-   "ambito": "Mundo",
-   "titulo": "Stablecoins: EE. UU. ya acepta solicitudes de licencia",
-   "resumen": "La OCC, supervisor bancario federal de EE. UU., empezó el 14/12 a aceptar solicitudes de licencia y de dispensa de emisores de stablecoins de pago bajo la ley GENIUS, y publicó su manual. Pide a los que ya operan que las presenten cuanto antes para que la OCC pueda estudiar las dispensas antes del 18/01/2027.",
-   "porQueImporta": "Abrir la ventanilla no concede ninguna licencia: cada solicitud se estudia. El 18 de enero de 2027 entra en vigor la ley GENIUS, y la OCC espera que los emisores actuales pidan dispensas de algunos requisitos.",
-   "en": {
-    "titulo": "Stablecoins: the US now accepts licence applications",
-    "resumen": "The OCC, a US federal banking regulator, began on 14/12 to accept licence applications and waiver requests from payment stablecoin issuers under the GENIUS Act, and published the process manual. It asks issuers already operating to file as soon as possible so it can act on waiver requests by 18 January 2027.",
-    "porQueImporta": "Opening the window grants no licence: each application is reviewed. The GENIUS Act takes effect on 18 January 2027, and the OCC expects current issuers to request waivers from some requirements.",
-    "tituloInformativo": "OCC starts accepting applications and waiver requests from payment stablecoin issuers under the GENIUS Act on 14/12"
-   },
-   "fuente": {
-    "nombre": "OCC, comunicado del 14/12/2026",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
-    "tipo": "regulador"
-   },
-   "consultadaEl": "2026-12-15",
-   "tituloInformativo": "La OCC empieza el 14/12 a aceptar solicitudes y peticiones de dispensa de emisores de stablecoins de pago bajo la ley GENIUS",
-   "imagen": "real-tesoro-eeuu-fachada"
   }
  ]
 }

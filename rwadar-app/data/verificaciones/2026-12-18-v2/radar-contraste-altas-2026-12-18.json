@@ -1,0 +1,219 @@
+{
+  "fecha": "2026-12-18",
+  "fuentesNuevas": 18,
+  "correctas": 18,
+  "contraste": [
+    {
+      "id": "tradable-web",
+      "url": "https://www.tradable.xyz/",
+      "horaUtc": "2026-12-18T10:39:33Z",
+      "copia": "fuentes/tradable-web.txt",
+      "sha256": "8a1862de56a6531c89cbc86771553dbb7c6c319c1925ec5df5571462225e5a5e",
+      "comprobaciones": [
+        "Programmatic\\ compliance\\ AML/KYC,\\ accreditation\\ requirements,\\ and\\ transfer\\ restrictions\\ and\\ control\\ who\\ is\\ able\\ to\\ invest\\ in\\ the\\ asset\\ and\\ receive\\ distributions"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tradable-vpc",
+      "url": "https://www.victoryparkcapital.com/article/victory-park-capital-and-tradable-launch-valts-tokenizing-access-to-asset-backed-credit/",
+      "horaUtc": "2026-12-18T10:39:39Z",
+      "copia": "fuentes/tradable-vpc.txt",
+      "sha256": "e5e75dd36cbd1b9fac45b0fc64b9b891dcdf5cdcc2b21083867fd8e8f0372993",
+      "comprobaciones": [
+        "VPC\\ has\\ partnered\\ with\\ Tradable\\ Corp\\ \\(“Tradable”\\),\\ a\\ private\\ asset\\ marketplace\\ and\\ tokenization\\ platform,\\ to\\ tokenize\\ VALTS\\.",
+        "The\\ Fund\\ will\\ initially\\ be\\ available\\ on\\ the\\ Stellar\\ blockchain\\ network\\.",
+        "VALTS\\ will\\ be\\ available\\ to\\ qualified\\ purchasers\\ in\\ the\\ United\\ States,\\ subject\\ to\\ onboarding,\\ KYC/AML\\ checks,\\ jurisdictional\\ eligibility\\ and\\ applicable\\ securities\\-law\\ requirements\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "tradable-stellar",
+      "url": "https://stellar.org/press/tradable-agrees-to-bring-up-to-usd1-billion-in-tokenized-private-credit-assets-to-stellar",
+      "horaUtc": "2026-12-18T10:39:44Z",
+      "copia": "fuentes/tradable-stellar.txt",
+      "sha256": "45ec66f92c074311a3348a572cc07215aa7928a8fd7b6570e57c448e0474fa5c",
+      "comprobaciones": [
+        "today\\ announced\\ an\\ integration\\ with\\ the\\ Stellar\\ network\\ to\\ tokenize\\ up\\ to\\ \\$1\\ billion\\ of\\ private\\ credit\\ assets\\ onchain\\."
+      ],
+      "ok": true
+    },
+    {
+      "id": "csop-hkex",
+      "url": "https://ifp.hkex.com.hk/fund-repository/fund/BMV635",
+      "horaUtc": "2026-12-18T10:38:36Z",
+      "copia": "fuentes/csop-hkex.txt",
+      "sha256": "7c227f0dbd95510a68e391869c453b910f4db2b0f66d6f6b9c6e8a62cea58780",
+      "comprobaciones": [
+        "SFC\\ authorisation\\ date\\ 29\\ Jun\\ 2018",
+        "Stock\\ code\\ 03053,\\ 83053"
+      ],
+      "ok": true
+    },
+    {
+      "id": "csop-aviso",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0529/2026052901217.pdf",
+      "horaUtc": "2026-12-18T10:38:13Z",
+      "copia": "fuentes/csop-aviso.txt",
+      "sha256": "0f04e8af8b28cef491bca88a2f2d2ee9ef8972112ee8cdddc1bb1b7fe1f3eb53",
+      "comprobaciones": [
+        "the\\ Manager\\ will\\ launch\\ a\\ new\\ class\\ of\\ units\\ of\\ the\\ Sub\\-Fund,\\ namely\\ Class\\ T\\ HKD\\ Units\\ for\\ CSOP\\ Hong\\ Kong\\ Dollar\\ Money\\ Market\\ ETF\\ \\(“Class\\ T\\ HKD\\ Unit”\\)"
+      ],
+      "ok": true
+    },
+    {
+      "id": "csop-prospecto-c",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600653.pdf",
+      "horaUtc": "2026-12-18T10:38:13Z",
+      "copia": "fuentes/csop-prospecto.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comprobaciones": [
+        "Tokenisation\\ Agent¤\\ The\\ Hongkong\\ and\\ Shanghai\\ Banking\\ Corporation\\ Limited",
+        "“Eligible\\ Distributors”\\ means\\ any\\ SFC\\-licensed\\ virtual\\ asset\\ trading\\ platform\\ or\\ any\\ distributor\\ licensed\\ by\\ the\\ SFC\\ to\\ carry\\ on\\ Type\\ 1\\ regulated\\ activity\\ \\(dealing\\ in\\ securities\\)\\ appointed\\ to\\ distribute\\ tokenised\\ Unlisted\\ Class\\ of\\ Units"
+      ],
+      "ok": true
+    },
+    {
+      "id": "csop-osl",
+      "url": "https://www.osl.com/hk-en/press-release/csop-hsbc-osl-launch-tokenised-money-market-fund",
+      "horaUtc": "2026-12-18T10:38:19Z",
+      "copia": "fuentes/csop-osl.txt",
+      "sha256": "8d50e037782e4089659022073e3ba742db5638c443cbe011dbe936e590b72295",
+      "comprobaciones": [
+        "For\\ a\\ period\\ of\\ six\\ months,\\ CSOP\\ will\\ collaborate\\ with\\ OSL’s\\ SFC\\-licensed\\ virtual\\ asset\\ trading\\ platform\\ \\(VATP\\)\\ on\\ an\\ exclusive\\ basis"
+      ],
+      "ok": true
+    },
+    {
+      "id": "renga-web",
+      "url": "https://renga.digitalsecurities.jp/",
+      "horaUtc": "2026-12-18T10:40:46Z",
+      "copia": "fuentes/renga-web.txt",
+      "sha256": "859972e2b607647bc6c42fe31127575befa627a2526d757aaf9e0736e2aaddc3",
+      "comprobaciones": [
+        "金融商品取引業：関東財務局長（金商）第3471号",
+        "デジタル証券株式会社"
+      ],
+      "ok": true
+    },
+    {
+      "id": "renga-requisitos",
+      "url": "https://faq.renga.digitalsecurities.jp/answer/696e25ad9473b97603b46d45/",
+      "horaUtc": "2026-12-18T10:40:53Z",
+      "copia": "fuentes/renga-requisitos.txt",
+      "sha256": "32ab4a8dedbb863028a6ee86333536a7f6bd65b2464bbbf699be97c4976ceb66",
+      "comprobaciones": [
+        "満18歳以上かつ満80歳未満\\ 日本国籍\\ 外国に年6ヶ月以上居住していない"
+      ],
+      "ok": true
+    },
+    {
+      "id": "renga-prtimes",
+      "url": "https://prtimes.com/main/html/rd/p/000000030.000126590.html",
+      "horaUtc": "2026-12-18T10:41:03Z",
+      "copia": "fuentes/renga-prtimes.txt",
+      "sha256": "e84200f7aded3ca681e1a069fbb91b8e5a23e6db5cfab78e93ed51a733a28d2c",
+      "comprobaciones": [
+        "募集総額12\\.95億円の資金調達を完了し、2026年12月17日から運用開始いたしました。"
+      ],
+      "ok": true
+    },
+    {
+      "id": "creal-web",
+      "url": "https://creal-sec.jp/",
+      "horaUtc": "2026-12-18T10:41:10Z",
+      "copia": "fuentes/creal-web.txt",
+      "sha256": "1cfbab5f97dc75448622fbe8d18ba302f107afd0be3d3fb82f2af1189a13aa39",
+      "comprobaciones": [
+        "商号：クリアル証券株式会社\\ 金融商品取引業者\\ 登録番号：関東財務局長（金商）第31号"
+      ],
+      "ok": true
+    },
+    {
+      "id": "creal-prtimes",
+      "url": "https://prtimes.com/main/html/rd/p/000000004.000195526.html",
+      "horaUtc": "2026-12-18T10:41:14Z",
+      "copia": "fuentes/creal-prtimes.txt",
+      "sha256": "af5a0b5f08a3b16b94cee36de4bdb4a2920f4f1da95004a05c24545ae64c4675",
+      "comprobaciones": [
+        "初号ファンド公開予定時期は2027年1月を予定しております。",
+        "のウェブサイトを12月14日に公開し、口座開設を受付開始したことをお知らせいたします。",
+        "クリアルの完全子会社となり"
+      ],
+      "ok": true
+    },
+    {
+      "id": "creal-fondos",
+      "url": "https://creal-sec.jp/funds",
+      "horaUtc": "2026-12-18T10:41:18Z",
+      "copia": "fuentes/creal-fondos.txt",
+      "sha256": "6651b94976bb63fef9be065d0155211019392ee32681f8a4c7c37e0f1698a194",
+      "comprobaciones": [
+        "募集前/募集中のファンド\\ Coming\\ Soon",
+        "過去の募集実績はありません"
+      ],
+      "ok": true
+    },
+    {
+      "id": "injective-one",
+      "url": "https://one.injective.com/",
+      "horaUtc": "2026-12-18T10:41:25Z",
+      "copia": "fuentes/injective-one.txt",
+      "sha256": "4cd26965988b5180faee59f17002d956466ae9b6c4ce793101bc925f86799558",
+      "comprobaciones": [
+        "The\\ New\\ Home\\ of\\ Onchain\\ Finance"
+      ],
+      "ok": true
+    },
+    {
+      "id": "injective-blog",
+      "url": "https://injective.com/blog/injective-one-launch",
+      "horaUtc": "2026-12-18T10:41:30Z",
+      "copia": "fuentes/injective-blog.txt",
+      "sha256": "45e1a060a213670b960fa49e3b06982975b99b7689111bc31781f4409778e227",
+      "comprobaciones": [
+        "Today,\\ we\\ are\\ launching\\ Injective\\ One,\\ a\\ new\\ home\\ for\\ onchain\\ finance\\ that\\ integrates\\ seamless\\ onboarding,\\ real\\-time\\ rewards,\\ and\\ portfolio\\ management\\ across\\ RWAs\\ and\\ crypto\\ into\\ a\\ single\\ intuitive\\ app\\.",
+        "Securitize\\ Brings\\ HINC,\\ STAC\\ and\\ HLSCOPE\\ to\\ Injective",
+        "December\\ 17,\\ 2026"
+      ],
+      "ok": true
+    },
+    {
+      "id": "sgf-tesoreria",
+      "url": "https://www.sgforge.com/sg-intergrates-eurcv-into-group-treasury/",
+      "horaUtc": "2026-12-18T10:41:43Z",
+      "copia": "fuentes/sgf-tesoreria.txt",
+      "sha256": "548b24a267ad8aa63d9fdda0c199bcf56389f280adab0041865665d336d61ce8",
+      "comprobaciones": [
+        "Societe\\ Generale\\ has\\ integrated\\ EUR\\ CoinVertible\\ as\\ a\\ settlement\\ rail\\ for\\ intra\\-Group\\ cash\\ flows\\ into\\ its\\ treasury\\ operations\\.",
+        "Paris,\\ 16\\ December\\ 2026"
+      ],
+      "ok": true
+    },
+    {
+      "id": "sgf-ejecucion",
+      "url": "https://www.sgforge.com/sgf-launches-crypto-asset-execution-services/",
+      "horaUtc": "2026-12-18T10:41:47Z",
+      "copia": "fuentes/sgf-ejecucion.txt",
+      "sha256": "6321427296733fbc99e861660cef6b42fbed08ec32313e931d4cf1e9982955ed",
+      "comprobaciones": [
+        "This\\ new\\ offering\\ enables\\ institutional\\ and\\ professional\\ clients\\ to\\ buy,\\ sell\\ and\\ exchange\\ crypto\\-assets\\ within\\ a\\ stringent\\ regulatory\\ framework,\\ in\\ compliance\\ with\\ the\\ MiCA\\ Regulation\\.",
+        "Paris,\\ 10\\ December\\ 2026"
+      ],
+      "ok": true
+    },
+    {
+      "id": "sgf-amf",
+      "url": "https://www.amf-france.org/en/warnings/white-lists/casp/societe-generale-forge",
+      "horaUtc": "2026-12-18T10:41:55Z",
+      "copia": "fuentes/sgf-amf.txt",
+      "sha256": "33a1f05a82e35ede289aa6e020b3e9d88d3316bd6e1409d865098338a119031c",
+      "comprobaciones": [
+        "CASP\\ Licensed\\ MICA\\ Licensing\\ number\\ A2025\\-007\\ /\\ N2025\\-003",
+        "Licensing\\ country\\ France"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 382 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-18.json (las 382 del radar publicado y las 7 nuevas de KuCoin, Kraken, EX.IO y Nomura, leídas esta mañana)."
+}
