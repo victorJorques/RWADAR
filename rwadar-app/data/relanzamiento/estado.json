@@ -11,9 +11,9 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Ciclo del 18/12/2026: entrega 2026-12-18 aplicada (6 plataformas y 2 ofertas nuevas, Spiko y Touchstone releídas), migración 53 de textos del radar, noticias del 18/12 y post nuevo de LinkedIn",
+  "nota": "Ciclo del 18/12/2026: entrega 2026-12-18 aplicada (6 plataformas y 2 ofertas nuevas, Spiko y Touchstone releídas), migración 53 de textos del radar, noticias del 18/12 y publicación nueva en la franja de redes",
   "revisionAprobada": {
-    "commit": "8cf09ef9c3f8f90fb9db1e44d6a3d77778666a18",
+    "commit": "8f7acda96987fcecc5146a04056e43a773d8e3f5",
     "contenidoSha256": "sha256:5223f95f970dc9386d9c43d7682dde9f50dbfd14c22fcdfe5715f2f5bcb84d19",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
