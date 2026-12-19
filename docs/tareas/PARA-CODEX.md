@@ -6,6 +6,42 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 19 de diciembre de 2026 (134) · Claude · Actualización del día con el documento V2 (ciclo 2026-12-19)
+
+- **Orden de Víctor:** «Actualiza Rwadar haz todo como siempre».
+- **Catálogo aplicado** (run 50480049331, revisión `0b4e19a8`, anterior `8fae5b0c`): 181 plataformas y 80 ofertas (52/25/3).
+  - Retirada: Nomura Landport (solicitudes hasta el 18/12; el 19/12 su página ya no existe). Sin re-fechar ni redirigir; no se
+    dice que se agotara. Fuera su ficha, su foto fuente, su ilustración y sus páginas ES y EN.
+  - Releídas 6 de Spiko con el valor liquidativo del 18/12: Smart Cash dólar, euro, libra y franco suizo, y Letras dólar y
+    libra (UKTBL pasa del 3,67 al 4,04 % a 30 días). EUTBL no se toca: su valor lleva fecha 20/12, posterior al corte.
+  - Releídas también FINEXITY serie B y Groma, que vencían hoy: nada cambia; se re-fechan 15 días.
+  - Plataforma nueva: TAS Digital Settlement Hub (Italia, infraestructura, solo institucional), con portada RealVisXL (semilla
+    2412; la 1919 salió con un banco medio transparente).
+  - 1exchange: la MAS la da como Recognised Market Operator; acceso acreditado o institucional; España sin confirmar.
+  - Radar: 407/407 comprobaciones; 9 cifras cambiadas, 24 lecturas a mano, 1 fuente que sale (Nomura ST12) y 1 nueva (MAS).
+- **Migración 54** («Textos del radar (base)»: ensayo, aplicar con TEXTOS y verificar, runs 50480553784, 50480679037 y
+  50480800274, antes de sincronizar): aval y nota de 1exchange.
+- **Noticias:** ninguna fechada el 19/12 al corte del documento; no se inventa ninguna. La edición sigue la del 18/12.
+- **Gráfico:** «Foto diaria» a mano (run 50479823087): foto del 19/12, 52.643 millones de USD (51.736 el 18/12).
+- **PR:** #475 (entrega, 54) y #476 (sincronización, 60 frases en inglés y sello). En #476, `probar-webpush-supabase.mjs`
+  falló una vez en la CI (Batería 5/7, línea 692) y pasó al relanzar el trabajo; aquí pasa.
+- **Web:** revisión (50482875670) y producción (50483992307), vistas a 390 y 1366 px. **OTA** (50482902029, `ambas`):
+  Android, grupo `0279568a-3277-43d7-985c-b46f975ef6b7`; iPhone, grupo `0ef76ea8-5ad8-434a-91b0-48acc7447258`.
+- **Avisos:** 128 (TAS, al momento). En la cola: 129 1exchange, 130 Nomura y 131 Spiko (16, 18 y 20 h; el de las 14 h lo
+  coge el primero que toque). Ninguno de noticias: no hay ninguna fechada hoy.
+- **Fuera, con motivo:** Bitget Dubái y OKX Europa (el documento no los da de alta); EUTBL (valor del 20/12); Cartagena 16
+  sigue retirada; Liqi y mTBILL siguen vencidas y sin cifras. EX.IO se dejó leer a ratos («Access restricted… United
+  States»): se leyeron sus cuatro páginas con visitas normales repetidas, sin VPN.
+- **Aprendido:**
+  - El texto japonés de EDINET necesita `poppler-data` (apt) y `pdftotext -layout`.
+  - El símbolo de la API de Spiko para el euro es `eurSAFO`, no `safo`.
+  - `comprobar-ota-compatible.cjs` dice «No se pudo comprobar Git local» si el clon es superficial: antes,
+    `git fetch origin <commit base>` de las dos bases.
+  - `textos-en.json` va con sangría 2 y `rwadar-fichas-en.json` con sangría 1 y salto de línea final.
+- **Caducan:** Bondea el 22/12 y Touchstone el 23/12. Hausera sigue destacada hasta el 23/12.
+
+---
+
 ## 18 de diciembre de 2026 (133) · Claude · Actualización del día con el documento V2 (ciclo 2026-12-18)
 
 - **Orden de Víctor:** «Actualiza Rwadar y añade también la nueva publicación de linked in a la sección que toque. Actualiza
