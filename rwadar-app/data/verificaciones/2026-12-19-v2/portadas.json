@@ -1,0 +1,16 @@
+{
+ "nota": "Portada de la plataforma nueva del radar de la entrega del 19/12/2026: realista, generada con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes; 1024×1024, sin texto). El maestro está en rwadar-editorial-source/<maestro>. No es la sede ni un edificio de la plataforma.",
+ "portadas": [
+  {
+   "empresa": "TAS Digital Settlement Hub",
+   "maestro": "tas-digital-settlement-hub.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Exterior contemporáneo de un distrito financiero italiano bajo luz natural, sin personas reconocibles; no es un edificio identificado ni la sede de TAS.",
+   "paginaReferencia": "https://www.tasgroup.eu/insight/uncategorized/tas-connects-cdp-to-pontes-for-italys-first-digital-green-bond-settled-in-central-bank-money/",
+   "foto": {
+    "semilla": 2412,
+    "prompt": "documentary photo of a contemporary business district in northern Italy on a clear day, modern glass office towers beside older stone buildings, a wide pedestrian plaza with trees, natural daylight, distant small passers-by, no signs, no logos, no text"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# Entrega 2026-12-19 · no va a Git: lo que Python deja al ejecutar, los PDF, las respuestas en bruto del vigía y las copias de
+# texto de las fuentes (muchas traen nombres de personas); sus lecturas (URL, hora UTC, HTTP y SHA-256) sí van en
+# fuentes/lecturas-*.json.
+__pycache__/
+*.pdf
+vigia-crudo/
+fuentes/*.txt
+fuentes/.*.pdf
+# Las dos copias que respaldan la migración 54 (las lee probar-textos-radar-54.mjs), sin el nombre ni el teléfono de la persona
+# que da el directorio de la MAS (recortar-copias.py).
+!fuentes/mas-1x.txt
+!fuentes/onex-catalogo.txt

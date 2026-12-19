@@ -1,0 +1,116 @@
+{
+ "fecha": "2026-12-19",
+ "altas": [
+  {
+   "slug": "tas-digital-settlement-hub",
+   "nombre": "TAS Digital Settlement Hub",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "union-europea",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "Polygon (caso CDP)",
+    "web": "https://www.tasgroup.eu/insight/uncategorized/tas-connects-cdp-to-pontes-for-italys-first-digital-green-bond-settled-in-central-bank-money/",
+    "aval": "TAS S.p.A. (Italia) es un proveedor de software de pagos y mercados financieros. No se presenta como intermediario, emisor ni distribuidor de valores: es un proveedor tecnológico, no un servicio de inversión supervisado.",
+    "nota": "Infraestructura de TAS para que entidades financieras conecten sus sistemas de liquidación con infraestructuras como Pontes. TAS dio conectividad a Cassa Depositi e Prestiti en una emisión digital de 100 millones de euros ya colocada. No vende ese bono ni abre una vía para invertir."
+   },
+   "avalEn": "TAS S.p.A. (Italy) is a software provider for payments and financial markets. It does not present itself as an intermediary, issuer or distributor of securities: it is a technology provider, not a supervised investment service.",
+   "notaEn": "TAS infrastructure connects financial institutions’ settlement systems to networks such as Pontes. It provided connectivity to Cassa Depositi e Prestiti for a fully placed EUR 100 million digital bond. It is not a bond issuer, distributor or retail venue.",
+   "fuentes": [
+    {
+     "id": "tas-cdp",
+     "tipo": "empresa",
+     "titulo": "TAS · Conecta a CDP con Pontes para el primer bono verde digital de Italia (18/12/2026)",
+     "url": "https://www.tasgroup.eu/insight/uncategorized/tas-connects-cdp-to-pontes-for-italys-first-digital-green-bond-settled-in-central-bank-money/",
+     "primaria": true,
+     "consultadaEl": "2026-12-19"
+    },
+    {
+     "id": "tas-cdp-pr",
+     "tipo": "empresa",
+     "titulo": "TAS · Comunicado sobre la operación de CDP y BlockInvest (18/12/2026)",
+     "url": "https://www.tasgroup.eu/app/uploads/sites/2/2026/12/PR_TAS_CDP_BlockInvest_EN.pdf",
+     "primaria": true,
+     "consultadaEl": "2026-12-19"
+    },
+    {
+     "id": "cdp-bono-digital",
+     "tipo": "empresa",
+     "titulo": "CDP · Primer bono verde digital de Italia, 100 millones de euros (10/12/2026)",
+     "url": "https://www.cdp.it/pages/en/comunicati-stampa/cdp-successfully-placed-the-first-digital-green-bond-in-italy?contentId=CSA184183",
+     "primaria": true,
+     "consultadaEl": "2026-12-19"
+    }
+   ],
+   "comprobaciones": {
+    "tas-cdp": [
+     "announces\\ that,\\ through\\ its\\ Digital\\ Settlement\\ Hub,\\ it\\ provided\\ connectivity\\ between\\ the\\ systems\\ of\\ Cassa\\ Depositi\\ e\\ Prestiti\\ \\(CDP\\)\\ and\\ Pontes,\\ the\\ Eurosystem\\ solution\\ for\\ settling\\ transactions\\ in\\ tokenised\\ assets\\ in\\ central\\ bank\\ money\\.",
+     "Milan,\\ 18\\ December\\ 2026"
+    ],
+    "tas-cdp-pr": [
+     "CDP–Pontes\\ connectivity:\\ TAS\\ Digital\\ Settlement\\ Hub",
+     "Settlement:\\ Central\\ bank\\ money\\ via\\ Pontes"
+    ],
+    "cdp-bono-digital": [
+     "Nominal\\ Value:\\ 100\\ million\\ euro",
+     "Blockchain:\\ Polygon",
+     "Settlement\\ Date:\\ 9\\ December\\ 2026\\ \\(T\\+0\\)"
+    ]
+   },
+   "fuentesCompartidas": [],
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "TAS contó el 18/12/2026 que su Digital Settlement Hub conectó los sistemas de Cassa Depositi e Prestiti con Pontes, la plataforma del Eurosistema, para liquidar en dinero de banco central su bono verde digital de 100 millones de euros, emitido el 09/12 en Polygon y suscrito entero por tres bancos.",
+     "fuentes": [
+      "tas-cdp",
+      "tas-cdp-pr",
+      "cdp-bono-digital"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es un proveedor tecnológico: en las páginas leídas no se presenta como intermediario, emisor, operador de Pontes ni distribuidor, y RWAdar no lo ha catalogado como entidad supervisada de servicios de inversión.",
+     "fuentes": [
+      "tas-cdp",
+      "tas-cdp-pr"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es un servicio para entidades financieras. El bono de CDP ya está colocado entre bancos y la transmisión del 10/12 fue entre instituciones: no hay una vía para que un particular invierta.",
+     "fuentes": [
+      "tas-cdp-pr",
+      "cdp-bono-digital"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es software de liquidación para entidades financieras, no una plataforma para invertir: no vende el bono de CDP ni ningún otro.",
+      "fuentes": [
+       "tas-cdp",
+       "tas-cdp-pr"
+      ]
+     },
+     {
+      "codigo": "proveedor_no_emisor",
+      "detalle": "TAS no es el emisor del bono (CDP), ni quien lo tokenizó (BlockInvest), ni el operador de Pontes. Que el caso usara Polygon no implica que todos sus servicios usen esa red.",
+      "fuentes": [
+       "tas-cdp-pr",
+       "cdp-bono-digital"
+      ]
+     }
+    ]
+   },
+   "textosEn": {
+    "TAS contó el 18/12/2026 que su Digital Settlement Hub conectó los sistemas de Cassa Depositi e Prestiti con Pontes, la plataforma del Eurosistema, para liquidar en dinero de banco central su bono verde digital de 100 millones de euros, emitido el 09/12 en Polygon y suscrito entero por tres bancos.": "On 18/12/2026 TAS said its Digital Settlement Hub connected the systems of Cassa Depositi e Prestiti to Pontes, the Eurosystem platform, to settle in central bank money its EUR 100 million digital green bond, issued on 09/12 on Polygon and fully subscribed by three banks.",
+    "Es un proveedor tecnológico: en las páginas leídas no se presenta como intermediario, emisor, operador de Pontes ni distribuidor, y RWAdar no lo ha catalogado como entidad supervisada de servicios de inversión.": "It is a technology provider: in the pages we read it does not present itself as an intermediary, issuer, Pontes operator or distributor, and RWAdar has not catalogued it as a supervised investment firm.",
+    "Es un servicio para entidades financieras. El bono de CDP ya está colocado entre bancos y la transmisión del 10/12 fue entre instituciones: no hay una vía para que un particular invierta.": "It is a service for financial institutions. The CDP bond is already placed with banks and the 10/12 transfer was between institutions: there is no way for an individual to invest.",
+    "Es software de liquidación para entidades financieras, no una plataforma para invertir: no vende el bono de CDP ni ningún otro.": "It is settlement software for financial institutions, not an investment platform: it does not sell the CDP bond or any other.",
+    "TAS no es el emisor del bono (CDP), ni quien lo tokenizó (BlockInvest), ni el operador de Pontes. Que el caso usara Polygon no implica que todos sus servicios usen esa red.": "TAS is not the bond issuer (CDP), the tokenisation platform (BlockInvest) or the operator of Pontes. That this case used Polygon does not mean all its services use that network."
+   }
+  }
+ ]
+}

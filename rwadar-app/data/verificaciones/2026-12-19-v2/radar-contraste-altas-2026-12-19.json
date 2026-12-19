@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-19",
+  "fuentesNuevas": 3,
+  "correctas": 3,
+  "contraste": [
+    {
+      "id": "tas-cdp",
+      "url": "https://www.tasgroup.eu/insight/uncategorized/tas-connects-cdp-to-pontes-for-italys-first-digital-green-bond-settled-in-central-bank-money/",
+      "horaUtc": "2026-12-19T10:28:04Z",
+      "copia": "fuentes/tas-cdp.txt",
+      "sha256": "dfa1d4fb5b41e63f22ae0795fcf678168106fdcce8b26620e40cc4242f6a257a",
+      "comprobaciones": [
+        "announces\\ that,\\ through\\ its\\ Digital\\ Settlement\\ Hub,\\ it\\ provided\\ connectivity\\ between\\ the\\ systems\\ of\\ Cassa\\ Depositi\\ e\\ Prestiti\\ \\(CDP\\)\\ and\\ Pontes,\\ the\\ Eurosystem\\ solution\\ for\\ settling\\ transactions\\ in\\ tokenised\\ assets\\ in\\ central\\ bank\\ money\\.",
+        "Milan,\\ 18\\ December\\ 2026"
+      ],
+      "ok": true
+    },
+    {
+      "id": "tas-cdp-pr",
+      "url": "https://www.tasgroup.eu/app/uploads/sites/2/2026/12/PR_TAS_CDP_BlockInvest_EN.pdf",
+      "horaUtc": "2026-12-19T10:28:07Z",
+      "copia": "fuentes/tas-cdp-pr.txt",
+      "sha256": "4c1f1e260d1c4249d0e1c1e02638d38c26ec29d11e5ba6019feac51c857ec6ef",
+      "comprobaciones": [
+        "CDP–Pontes\\ connectivity:\\ TAS\\ Digital\\ Settlement\\ Hub",
+        "Settlement:\\ Central\\ bank\\ money\\ via\\ Pontes"
+      ],
+      "ok": true
+    },
+    {
+      "id": "cdp-bono-digital",
+      "url": "https://www.cdp.it/pages/en/comunicati-stampa/cdp-successfully-placed-the-first-digital-green-bond-in-italy?contentId=CSA184183",
+      "horaUtc": "2026-12-19T10:28:09Z",
+      "copia": "fuentes/cdp-bono-digital.txt",
+      "sha256": "3a4af1e6e345d4457f7511ceaae3c5e4c2ca8c21fca6ce1d99c29177156a3f37",
+      "comprobaciones": [
+        "Nominal\\ Value:\\ 100\\ million\\ euro",
+        "Blockchain:\\ Polygon",
+        "Settlement\\ Date:\\ 9\\ December\\ 2026\\ \\(T\\+0\\)"
+      ],
+      "ok": true
+    }
+  ],
+  "nota": "Las 406 fuentes de antes se comprobaron hoy: radar-contraste-2026-12-19.json (las 406 del radar publicado que quedan y la nueva de 1exchange, leídas esta mañana)."
+}

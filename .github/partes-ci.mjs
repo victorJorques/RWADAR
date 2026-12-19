@@ -104,6 +104,8 @@ export const PESOS = Object.freeze({
   'node probar-textos-radar-52.mjs': 3.5,
   // Textos del radar de KuCoin, Nomura, EX.IO, Kraken y Avenkira (migración 53, 18/12/2026): una sola base.
   'node probar-textos-radar-53.mjs': 3.5,
+  // Textos del radar de 1exchange (migración 54, 19/12/2026): una sola base.
+  'node probar-textos-radar-54.mjs': 3.5,
   // La secuencia de tokens (migración 37, 20/11/2026).
   'node probar-mercado-directo-secuencia.mjs': 9,
   'node --test probar-mapa-buscar.test.cjs': 0.2,

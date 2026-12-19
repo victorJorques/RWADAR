@@ -565,20 +565,6 @@
    "concepto": "un edificio de pisos en Buenos Aires"
   },
   {
-   "slug": "nomura-landport-tokai-obu-yokohama-sugita",
-   "escena": "empresa",
-   "op": {
-    "forma": "nave"
-   },
-   "lugar": "Aichi y Yokohama · Japón",
-   "pasos": [
-    "Lo pides en Nomura",
-    "Cobras el reparto cada semestre",
-    "Se venden las naves al final"
-   ],
-   "concepto": "naves logísticas en Japón"
-  },
-  {
    "slug": "spiko-letras-del-tesoro-libra",
    "escena": "tesoro",
    "op": {},

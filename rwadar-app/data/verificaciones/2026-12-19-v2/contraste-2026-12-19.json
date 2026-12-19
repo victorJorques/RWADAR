@@ -1,0 +1,110 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-19",
+  "etiqueta": "2026-12-19",
+  "revisionAnterior": "8fae5b0c-5430-c9c2-355b-1febef08d178",
+  "revisionNueva": "0b4e19a8-8d0e-64f7-4a4a-627381caf146",
+  "decision": "Documento verificado del 19/12/2026 de la dirección: entra 1 plataforma en el radar (TAS Digital Settlement Hub, infraestructura institucional de liquidación, sin acceso para particulares) y sale 1 oferta (Nomura Landport: su plazo de solicitudes en Japón terminó el 18/12; no se dice que se agotara). Se releen 8 fichas: seis de Spiko con el valor liquidativo del 18/12 (UKTBL pasa del 3,67 al 4,04 % a 30 días; las demás, igual) y FINEXITY serie B y Groma, que vencían hoy y siguen igual. EUTBL no se toca (Spiko fecha su último valor el 20/12). El radar se comprueba entero: 1exchange pasa a registro confirmado por la MAS (Recognised Market Operator) y Nomura Securities deja de citar la página de Landport, que da 404. No entra ninguna oferta nueva; noticias del 19, ninguna al corte.",
+  "archivos": {
+    "altas.json": "9b05611e2c9855baa032003c8c39db925f6b9bd3b385d9d4a95d03df4207885d",
+    "cambios-radar.json": "d967fb71cf5ce104a34eb8b5698c8873aa5edc9feb616980d7c288f927200c2b",
+    "radar-contraste-2026-12-19.json": "4947787aab1645e556448e102136d77eb87bec39197295edd1633530e489d577",
+    "fuentes/lecturas-curl-pdf.json": "d8a22e65d4d9f40514a997283dd4ae5f313003141baf4e89cadb341a556ad603",
+    "fuentes/lecturas-curl.json": "3fce634212faa349d2dd9fbb75144780538b2839b8e0f70ed25d7db9182352e0",
+    "fuentes/lecturas-radar-2026-12-19.json": "c511961375ef194116c514c8756907dbe0a26d2a2e3e382dd18c548d6692cea9",
+    "fuentes/lecturas-radar-buscador.json": "0db17e34b7c39e6c49752e66dcc14b6b569ad94f3a4f04ab316b1b111b0157d0",
+    "fuentes/lecturas-radar-curl.json": "41ba1f5aaddb36deb3cb5c26c2645ec8dfe2bb8880382041b6703c769002de0d",
+    "fuentes/lecturas-radar-manual.json": "0ab9b60437f10122f555d1794d226ea54ba99e8af23f2b4f42e3d16cf857bff8",
+    "fuentes/lecturas-releidas.json": "318798f0f74b37a35a4b238f7cf7ef22d214403d6005f9d3c9a07cec1e62571d",
+    "fuentes/lecturas-vencen.json": "1511375d8dc3b744d42fdc1df64e2cafe1dfc2bf80760907eed6d436ea4b5ca1"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "tas-digital-settlement-hub"
+    ],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "spiko-smart-cash-dolar",
+    "spiko-smart-cash-euro",
+    "spiko-smart-cash-libra",
+    "spiko-smart-cash-franco-suizo",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-letras-del-tesoro-libra",
+    "finexity-bono-2026-2030-serie-b",
+    "groma-real-estate-trust"
+  ],
+  "notas": {
+    "spiko-smart-cash-dolar": "Rendimiento anualizado a 30 días sin cambios (4,65 %), con el valor liquidativo del 17/12 (1,032043 $) → 18/12/2026 (1,032447 $). Página de datos y API pública de Spiko.",
+    "spiko-smart-cash-euro": "Rendimiento neto sin cambios (2,84 %), con el valor liquidativo del 11/12 → 18/12/2026 (1,020087 €, que la ficha no enseña). Página de datos y API pública de Spiko.",
+    "spiko-smart-cash-libra": "Rendimiento neto sin cambios (4,44 %), con el valor liquidativo del 11/12 (1,03152 £) → 18/12/2026 (1,032383 £). Página de datos y API pública de Spiko.",
+    "spiko-smart-cash-franco-suizo": "Rendimiento neto sin cambios (0,24 %), con el valor liquidativo del 11/12 (1,000515 CHF) → 18/12/2026 (1,000576 CHF). Página de datos y API pública de Spiko.",
+    "spiko-letras-del-tesoro-dolar": "Rentabilidad a 30 días en dólares sin cambios (3,91 %), con el valor liquidativo del 17/12 (1,106717 $) → 18/12/2026 (1,10682 $). Página de datos y API pública de Spiko.",
+    "spiko-letras-del-tesoro-libra": "Rentabilidad a 30 días en libras 3,67 % → 4,04 %, con el valor liquidativo del 11/12 (1,0389 £) → 18/12/2026 (1,0398 £); patrimonio 9.337.578 → 9.164.205 GBP. Página de datos de Spiko (data.spiko.io/uktbl) y API pública.",
+    "finexity-bono-2026-2030-serie-b": "Releída hoy (vencía hoy): hoja de términos, documento de datos fundamentales (KID) y web de inversores dicen lo mismo; se re-fecha.",
+    "groma-real-estate-trust": "Releída hoy (vencía hoy): precio 1,07 USD, reparto del 3T (3,97 % anualizado) y cifras de la cartera, iguales; se re-fecha."
+  },
+  "descartes": {
+    "reental-madrid-8": "Reental MAD-8: su catálogo no acredita ventana pública ni mínimo (documento, sección 2); no se confunde con Madrid 7.",
+    "binaryx-la-casa-espanola-4": "Binaryx: la cifra pública es recaudación mostrada, no mínimo, garantía, derecho verificado ni disponibilidad para España.",
+    "binaryx-roots-4": "Binaryx ROOTS 4: lo mismo; su FAQ genérica no son sus términos.",
+    "onex-lgelas-lgmmas-umint": "1exchange: los mínimos que muestra su canal no son órdenes con tamaño y vigencia verificables ni prueba de oferta abierta.",
+    "lofty-2208-murray-222-57th": "Lofty: siguen en revisión; precios de referencia, no órdenes; el pliego del DFI de Washington no es una sanción firme.",
+    "hausera-cartagena-16": "Retirada por decisión editorial desde el 17/12; no vuelve sin orden de la dirección.",
+    "spiko-letras-del-tesoro-euro": "EUTBL no se toca: Spiko fecha su último VL el 20/12, después del corte, sin fila del 18.",
+    "liqi-creditos-empresas": "tokens.liqi.com.br respondió 403 al documento. No se elude: sigue vencida y sin cifras.",
+    "mtbill": "midas.app respondió 403 al documento. No se elude: sigue vencida y sin cifras."
+  },
+  "retiradas": [
+    {
+      "slug": "nomura-landport-tokai-obu-yokohama-sugita",
+      "url": "https://www.nomura.co.jp/sto/",
+      "literales": [
+        "販売中商品",
+        "取扱実績"
+      ],
+      "lectura": {
+        "http": 200,
+        "horaUtc": "2026-12-19T10:28:00Z",
+        "archivo": "fuentes/nomura-sto.txt",
+        "sha256": "bffaa94a3acfd88f265536cd54b2bcfecadba08fde77a5db69f17f1f6f22a685"
+      },
+      "motivo": "Su plazo de solicitudes en Japón terminó el 18/12/2026 (ventana del 07/12 al 18/12 del folleto y de la página del colocador, comprobada el 18/12); la ficha caducaba ese día y no se re-fecha. Hoy el directorio de Nomura (leído con HTTP 200) ya no enlaza la emisión, y su página y su folleto responden 404: eso no prueba por sí solo ni que se agotara ni una retirada regulatoria. No se dice que se haya agotado; el pago (22/12) y la entrega (23/12) previstos no son prórroga."
+    }
+  ],
+  "cierres": {},
+  "cambiosRadar": [
+    "bitwise-onchain",
+    "nexbridge",
+    "panthertrade",
+    "reality",
+    "amina-bank",
+    "nomura-securities",
+    "1exchange"
+  ],
+  "fuentesRetiradas": [
+    "nomura-landport"
+  ],
+  "radarComprobadoEntero": true,
+  "lecturasNoValidas": [
+    {
+      "id": "nomura-st12",
+      "url": "https://www.nomura.co.jp/sto/st12/",
+      "http": 404,
+      "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+    },
+    {
+      "id": "nomura-st12-folleto",
+      "url": "https://www.nomura.co.jp/sto/st12/pdf/2Y38C_mokuromisyo_2611.pdf",
+      "http": 404,
+      "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 52,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-19T10:25:13Z – 2026-12-19T10:25:17Z"
+}

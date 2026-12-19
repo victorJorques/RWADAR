@@ -1,0 +1,139 @@
+{
+ "radar-blocksquare-terms": {
+  "url": "https://blocksquare.io/",
+  "horaUtc": "2026-12-19T10:46:35Z",
+  "http": 200,
+  "archivo": "fuentes/radar-blocksquare-terms.txt",
+  "sha256": "4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-blocksquare-web": {
+  "url": "https://blocksquare.io/",
+  "horaUtc": "2026-12-19T10:45:02Z",
+  "http": 200,
+  "archivo": "fuentes/radar-blocksquare-web.txt",
+  "sha256": "1e19423156fe8f92778a064449e236f49b825c285ed0fdd00fd0a0a73f9406a5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-19T10:44:17Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-duk.txt",
+  "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bx-spot": {
+  "url": "https://app.binaryx.com/spot",
+  "horaUtc": "2026-12-19T10:46:14Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bx-spot.txt",
+  "sha256": "e0df593e7fcd73a30f508c5036fbd1e33d3426c71761391f1f5623d0db3a1ab0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-colb-web": {
+  "url": "https://www.colb.finance/",
+  "horaUtc": "2026-12-19T10:44:27Z",
+  "http": 200,
+  "archivo": "fuentes/radar-colb-web.txt",
+  "sha256": "ae049ef19e8c02aa118aea4c2aed7ee3799b3baebbcd9f86cc2279346f3e70ec",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-epxc": {
+  "url": "https://www.ex.io/en/rwa-market/product/EPXC",
+  "horaUtc": "2026-12-19T10:48:12Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-epxc.txt",
+  "sha256": "cfb2a8d5e415252a68f959708dffc8675f6b86ee91286cd6069b00f1531c484a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-grbenji": {
+  "url": "https://www.ex.io/en/rwa-market/product/grBENJI",
+  "horaUtc": "2026-12-19T10:46:20Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-grbenji.txt",
+  "sha256": "8af3e1597c95e489d969687b514c8f224c1a385e6e4863b2f9e9a43869329c8a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-tkusd": {
+  "url": "https://www.ex.io/en/rwa-market/product/TKUSD",
+  "horaUtc": "2026-12-19T10:45:14Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-tkusd.txt",
+  "sha256": "83a90cadefb4b3494bd3958315f23bdcdb1a5edeb833677b996d36673a9d339d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-wtsix": {
+  "url": "https://www.ex.io/en/rwa-market/product/WTSIX",
+  "horaUtc": "2026-12-19T10:49:31Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-wtsix.txt",
+  "sha256": "dc17b038f179475c3b0877d10dcd6c3a27995d5af0756d79608d98c2cd77f635",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-goidr-preguntas": {
+  "url": "https://goidr.co.id/faq",
+  "horaUtc": "2026-12-19T10:44:34Z",
+  "http": 200,
+  "archivo": "fuentes/radar-goidr-preguntas.txt",
+  "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-19T10:45:07Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-c16-emision.txt",
+  "sha256": "9e8b3e2c2e147a33d2701e446fc4538accec548710a8ced7e56be3acac5d41c1",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "98b11421f860dafdae849cf38945b34637045767453d797bf4e0afb64d0e529b"
+ },
+ "radar-kucoin-anuncio-xstocks": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+  "horaUtc": "2026-12-19T10:44:40Z",
+  "http": 200,
+  "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+  "sha256": "8743eff4d9a353a33f18c2ccf1163912a6e909857e87f3d73bda92f9db50e3b8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-pdax-bonds": {
+  "url": "https://pdax.ph/bonds/",
+  "horaUtc": "2026-12-19T10:44:46Z",
+  "http": 200,
+  "archivo": "fuentes/radar-pdax-bonds.txt",
+  "sha256": "14bae7a2cf5e693e37709b62160b0ad5b4789a53751ff2f889dde6c8c42fdde3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-plume-web": {
+  "url": "https://plume.org/",
+  "horaUtc": "2026-12-19T10:44:52Z",
+  "http": 200,
+  "archivo": "fuentes/radar-plume-web.txt",
+  "sha256": "adc9fcde29641dc5c59bf899d5910d7981d06fcf1d72d91719b79d7a91a18337",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-reental-faq": {
+  "url": "https://www.reental.co/en/faqs",
+  "horaUtc": "2026-12-19T10:45:42Z",
+  "http": 200,
+  "archivo": "fuentes/radar-reental-faq.txt",
+  "sha256": "457609ffaf80af18311d53cc38571b4c567b60eee53f2b70da277deff0af06ee",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-token-city-cnmv-erir": {
+  "url": "https://api.cnmv.es/portal/Consultas/esi/erir_esi?nif=A25988981",
+  "horaUtc": "2026-12-19T10:45:36Z",
+  "http": 200,
+  "archivo": "fuentes/radar-token-city-cnmv-erir.txt",
+  "sha256": "039bfd12d8625b740efac0a450d9c8abd298ffa314f7014712af9a75176a6b5e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-tribe-web": {
+  "url": "https://tribeinvest.co/",
+  "horaUtc": "2026-12-19T10:44:57Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tribe-web.txt",
+  "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}
