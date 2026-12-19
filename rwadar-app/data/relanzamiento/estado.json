@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-18",
+  "actualizadoEl": "2026-12-19",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Ciclo del 18/12/2026: entrega 2026-12-18 aplicada (6 plataformas y 2 ofertas nuevas, Spiko y Touchstone releídas), migración 53 de textos del radar, noticias del 18/12 y publicación nueva en la franja de redes",
+  "nota": "Catálogo del 19/12/2026 aplicado (revisión 0b4e19a8): alta informativa de TAS Digital Settlement Hub, 1exchange como operador de mercado reconocido en Singapur, retirada de Nomura Landport por fin de plazo y seis fichas de Spiko con el valor liquidativo del 18/12.",
   "revisionAprobada": {
-    "commit": "8f7acda96987fcecc5146a04056e43a773d8e3f5",
-    "contenidoSha256": "sha256:5223f95f970dc9386d9c43d7682dde9f50dbfd14c22fcdfe5715f2f5bcb84d19",
+    "commit": "060a96341be6c50732092693d7727c0575f1c15d",
+    "contenidoSha256": "sha256:d5a00a84ec4d525f1f132f6802af840163f96174e71167544adbccd06f1b0f56",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
