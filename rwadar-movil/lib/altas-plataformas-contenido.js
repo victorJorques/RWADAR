@@ -167,6 +167,7 @@ export const ALTA_PLATAFORMA_POR_SLUG = {
   "synthesys": "2026-12-01",
   "tangany": "2026-12-04",
   "tangiblex": "2026-11-26",
+  "tas-digital-settlement-hub": "2026-12-19",
   "taurus": "2026-09-21",
   "terazo": "2026-11-26",
   "tohkn": "2026-11-26",

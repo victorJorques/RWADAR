@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-18";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-19";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -486,7 +486,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "finexity-bono-2026-2030-serie-b": {
-    "verificadaEl": "2026-12-04",
+    "verificadaEl": "2026-12-19",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -495,7 +495,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "FINEXITY · Hoja de términos del bono 2026/2030",
         "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf"
       },
-      "consultadaEl": "2026-12-04"
+      "consultadaEl": "2026-12-19"
     },
     "documentoEspana": {
       "cumple": false,
@@ -504,7 +504,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "FINEXITY · Hoja de términos («Public offer in Germany only»)",
         "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf"
       },
-      "consultadaEl": "2026-12-04"
+      "consultadaEl": "2026-12-19"
     },
     "minimoCorto": "1.000 €",
     "salidaCorta": "Al vencimiento (2030)",
@@ -676,7 +676,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "groma-real-estate-trust": {
-    "verificadaEl": "2026-12-04",
+    "verificadaEl": "2026-12-19",
     "anadidaEl": "2026-11-26",
     "supervisada": {
       "cumple": false,
@@ -685,7 +685,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Groma Real Estate Trust (Reg D 506(c) y Reg CF)",
         "url": "https://www.gromareit.com/"
       },
-      "consultadaEl": "2026-12-04"
+      "consultadaEl": "2026-12-19"
     },
     "documentoEspana": {
       "cumple": false,
@@ -694,7 +694,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Groma Real Estate Trust",
         "url": "https://www.gromareit.com/"
       },
-      "consultadaEl": "2026-12-04"
+      "consultadaEl": "2026-12-19"
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Sin salida publicada",
@@ -1385,39 +1385,6 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
-  "nomura-landport-tokai-obu-yokohama-sugita": {
-    "verificadaEl": "2026-12-07",
-    "anadidaEl": "2026-11-29",
-    "supervisada": {
-      "cumple": false,
-      "motivo": "La coloca una casa de valores japonesa con folleto en Japón; no la supervisa un supervisor de la UE ni está inscrita en la CNMV.",
-      "fuente": {
-        "titulo": "Nomura Securities · Landport",
-        "url": "https://www.nomura.co.jp/sto/st12/"
-      },
-      "consultadaEl": "2026-12-07"
-    },
-    "documentoEspana": {
-      "cumple": false,
-      "motivo": "El folleto y la ficha están en japonés; no hay folleto ni KID europeos.",
-      "fuente": {
-        "titulo": "Nomura Securities · Landport",
-        "url": "https://www.nomura.co.jp/sto/st12/"
-      },
-      "consultadaEl": "2026-12-07"
-    },
-    "minimoCorto": "1.000.000 JPY",
-    "salidaCorta": "Al venderse los inmuebles",
-    "puntos": [
-      {
-        "texto": "Naves Landport de Nomura Real Estate",
-        "fuente": {
-          "titulo": "Nomura Securities · Landport",
-          "url": "https://www.nomura.co.jp/sto/st12/"
-        }
-      }
-    ]
-  },
   "openeden-hybond": {
     "verificadaEl": "2026-12-15",
     "anadidaEl": "2026-12-15",
@@ -1836,7 +1803,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-dolar": {
-    "verificadaEl": "2026-12-18",
+    "verificadaEl": "2026-12-19",
     "anadidaEl": "2026-11-02",
     "supervisada": {
       "cumple": true,
@@ -1845,7 +1812,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-18"
+      "consultadaEl": "2026-12-19"
     },
     "documentoEspana": {
       "cumple": true,
@@ -1854,7 +1821,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko US T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-18"
+      "consultadaEl": "2026-12-19"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario",
@@ -1916,7 +1883,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-letras-del-tesoro-libra": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-19",
     "anadidaEl": "2026-12-01",
     "supervisada": {
       "cumple": true,
@@ -1925,7 +1892,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-19"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1934,7 +1901,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Spiko UK T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
         "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-19"
     },
     "minimoCorto": "1 GBP",
     "salidaCorta": "Reembolso diario",
@@ -1956,7 +1923,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-dolar": {
-    "verificadaEl": "2026-12-18",
+    "verificadaEl": "2026-12-19",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": true,
@@ -1965,7 +1932,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-18"
+      "consultadaEl": "2026-12-19"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1974,7 +1941,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-18"
+      "consultadaEl": "2026-12-19"
     },
     "minimoCorto": "1 USD",
     "salidaCorta": "Reembolso diario, con límites",
@@ -1989,7 +1956,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-euro": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-19",
     "anadidaEl": "2026-11-03",
     "supervisada": {
       "cumple": true,
@@ -1998,7 +1965,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-19"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2007,7 +1974,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos uno a uno)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-19"
     },
     "minimoCorto": "1 €",
     "salidaCorta": "Reembolso diario, con límites",
@@ -2022,7 +1989,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-franco-suizo": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-19",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": true,
@@ -2031,7 +1998,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-19"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2040,7 +2007,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-19"
     },
     "minimoCorto": "1 CHF",
     "salidaCorta": "Reembolso diario, con límites",
@@ -2055,7 +2022,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "spiko-smart-cash-libra": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-19",
     "anadidaEl": "2026-12-09",
     "supervisada": {
       "cumple": true,
@@ -2064,7 +2031,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-19"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2073,7 +2040,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Spiko SICAV, IIC extranjera n.º 2380 (no muestra sus fondos ni sus clases)",
         "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-19"
     },
     "minimoCorto": "1 GBP",
     "salidaCorta": "Reembolso diario, con límites",

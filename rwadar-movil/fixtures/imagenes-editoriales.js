@@ -58,7 +58,6 @@ const FUENTES_POR_FICHA = Object.freeze({
   'oferta-lofty-9-country-club-ln-n.webp': require('../assets/ofertas-editoriales/oferta-lofty-9-country-club-ln-n.webp'),
   'oferta-miller-f1-token.webp': require('../assets/ofertas-editoriales/oferta-miller-f1-token.webp'),
   'oferta-mtbill.webp': require('../assets/ofertas-editoriales/oferta-mtbill.webp'),
-  'oferta-nomura-landport-tokai-obu-yokohama-sugita.webp': require('../assets/ofertas-editoriales/oferta-nomura-landport-tokai-obu-yokohama-sugita.webp'),
   'oferta-openeden-hybond.webp': require('../assets/ofertas-editoriales/oferta-openeden-hybond.webp'),
   'oferta-osl-taikang-kaitai-usd-mmf.webp': require('../assets/ofertas-editoriales/oferta-osl-taikang-kaitai-usd-mmf.webp'),
   'oferta-ownitnow-own1.webp': require('../assets/ofertas-editoriales/oferta-ownitnow-own1.webp'),
