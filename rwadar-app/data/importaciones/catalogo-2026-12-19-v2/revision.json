@@ -1,0 +1,48 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "0b4e19a8-8d0e-64f7-4a4a-627381caf146",
+  "hash": "0b4e19a88d0e64f74a4a627381caf146746783f86f9ba185549038d4d17b0cf4",
+  "revisionAnterior": "8fae5b0c-5430-c9c2-355b-1febef08d178",
+  "hashRevisionAnterior": "8fae5b0c5430c9c2355b1febef08d17838d273b5886da59600a1b90fe1c723a0",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-19-v2/lectura-publica/",
+  "etiqueta": "2026-12-19",
+  "fechaRadar": "2026-12-19",
+  "revisionDocumental": "2026-12-19",
+  "plataformas": 181,
+  "ofertas": 80,
+  "colecciones": {
+    "principales": 52,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-22",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [
+    "tas-digital-settlement-hub"
+  ],
+  "ofertasReleidas": [
+    "spiko-smart-cash-dolar",
+    "spiko-smart-cash-euro",
+    "spiko-smart-cash-libra",
+    "spiko-smart-cash-franco-suizo",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-letras-del-tesoro-libra",
+    "finexity-bono-2026-2030-serie-b",
+    "groma-real-estate-trust"
+  ],
+  "retiradas": 1,
+  "ofertasRetiradas": [
+    "nomura-landport-tokai-obu-yokohama-sugita"
+  ],
+  "cierres": {},
+  "radarComprobadoEntero": true,
+  "tablasPublicas": [
+    "public.plataformas"
+  ],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

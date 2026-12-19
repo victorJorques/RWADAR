@@ -1,0 +1,182 @@
+{
+ "cdp-bono-digital": {
+  "url": "https://www.cdp.it/pages/en/comunicati-stampa/cdp-successfully-placed-the-first-digital-green-bond-in-italy?contentId=CSA184183",
+  "horaUtc": "2026-12-19T10:28:09Z",
+  "http": 200,
+  "archivo": "fuentes/cdp-bono-digital.txt",
+  "sha256": "3a4af1e6e345d4457f7511ceaae3c5e4c2ca8c21fca6ce1d99c29177156a3f37",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión",
+  "sha256Lectura": "5e3652d81acc244080aa1d3b81224e27b1a11c759bcfb48b4b94c90099c90feb"
+ },
+ "cnmv-spiko-clp": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
+  "horaUtc": "2026-12-19T10:27:57Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-clp.txt",
+  "sha256": "92c2ad4c00d793156d85388b95e14aa85bb8151e98f22c6b531054483752c040",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "mas-1x": {
+  "url": "https://eservices.mas.gov.sg/fid/institution/detail/220631-1X-EXCHANGE-PTE-LTD",
+  "horaUtc": "2026-12-19T10:28:11Z",
+  "http": 200,
+  "archivo": "fuentes/mas-1x.txt",
+  "sha256": "3d284891c586e4562d66f8afa67567b5a8330260f12da903fcbd1433927565bd",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión",
+  "sha256Lectura": "4d8e1cf0863e046f2aca1e71543f736c41b4602378290f5636f4277790742843"
+ },
+ "nomura-st12": {
+  "url": "https://www.nomura.co.jp/sto/st12/",
+  "horaUtc": "2026-12-19T10:28:01Z",
+  "http": 404,
+  "archivo": "fuentes/nomura-st12.txt",
+  "sha256": "f3f5ef7370223c66a99d1ad7119f478806a5a8cd7abd15d2fce83cdf20e2da08",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "nomura-st12-folleto": {
+  "url": "https://www.nomura.co.jp/sto/st12/pdf/2Y38C_mokuromisyo_2611.pdf",
+  "horaUtc": "2026-12-19T10:28:03Z",
+  "http": 404,
+  "archivo": "fuentes/nomura-st12-folleto.txt",
+  "sha256": "f3f5ef7370223c66a99d1ad7119f478806a5a8cd7abd15d2fce83cdf20e2da08",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "nomura-sto": {
+  "url": "https://www.nomura.co.jp/sto/",
+  "horaUtc": "2026-12-19T10:28:00Z",
+  "http": 200,
+  "archivo": "fuentes/nomura-sto.txt",
+  "sha256": "bffaa94a3acfd88f265536cd54b2bcfecadba08fde77a5db69f17f1f6f22a685",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "onex-catalogo": {
+  "url": "https://www.1x.exchange/investment-opportunities",
+  "horaUtc": "2026-12-19T10:28:12Z",
+  "http": 200,
+  "archivo": "fuentes/onex-catalogo.txt",
+  "sha256": "2551408af521cf9df01f3558456c8a38e5d362840aed3983aed38a2bea6ec441",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "r17c": {
+  "url": "https://geco.amf-france.org/back-office/document/download/438274",
+  "horaUtc": "2026-12-19T10:27:58Z",
+  "http": 200,
+  "archivo": "fuentes/r17c.txt",
+  "sha256": "ea438854c9a42b9bac2f62e1fb313a46b7a1284d64cd5e54a6c83cc5bffaeb7d",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-SAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/SAFO/latest",
+  "horaUtc": "2026-12-19T10:27:52Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-nav.txt",
+  "sha256": "e92e32f444a0e344a460f03d3cb96f9c9215784667816c7d2694e6037d9ec6d6",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-SAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/SAFO/yield",
+  "horaUtc": "2026-12-19T10:27:53Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-yield.txt",
+  "sha256": "ecb766dc9f8f789bca29a8c85979ebed78045fc65c1399251f656ec41f8a8ed8",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-chfSAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/chfSAFO/latest",
+  "horaUtc": "2026-12-19T10:27:55Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-chfSAFO-nav.txt",
+  "sha256": "559e22e772f6ad17f369a00405de38bacdb524c2c7e96324454aae4d6d5d5ab2",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-chfSAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/chfSAFO/yield",
+  "horaUtc": "2026-12-19T10:27:55Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-chfSAFO-yield.txt",
+  "sha256": "11dffe557cb0c0f9228735e074034a0c4897134bfafaa1134d32f2ef94eee489",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eurSAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/eurSAFO/latest",
+  "horaUtc": "2026-12-19T10:28:20Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eurSAFO-nav.txt",
+  "sha256": "0d7453451560c06796083322af3eb8f171323207c16409bffcc240dea06dca4e",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eurSAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/eurSAFO/yield",
+  "horaUtc": "2026-12-19T10:28:20Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eurSAFO-yield.txt",
+  "sha256": "61f835821a2cafbc80317d28919b62d099ce8af9dc7ce3327a837f0d96518f11",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-gbpSAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/gbpSAFO/latest",
+  "horaUtc": "2026-12-19T10:27:54Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-gbpSAFO-nav.txt",
+  "sha256": "ef53b2c979b0cac56a0481326dfdc585c6eddd4ca0451b306fc49009ce4f9db2",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-gbpSAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/gbpSAFO/yield",
+  "horaUtc": "2026-12-19T10:27:55Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-gbpSAFO-yield.txt",
+  "sha256": "0305579bdc46aecc2d84bec401e066eb03463b2e5e5fdf80f0140ace13e2291a",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-uktbl-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/UKTBL/latest",
+  "horaUtc": "2026-12-19T10:27:57Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-uktbl-nav.txt",
+  "sha256": "5d848d9221cf0de8bc41eba6fd21ca30ba0d6f43f89d8e92faee5e0f777c25d2",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-uktbl-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/UKTBL/yield",
+  "horaUtc": "2026-12-19T10:27:57Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-uktbl-yield.txt",
+  "sha256": "c5b6c44f2beff961b66b024a6f5bd6ad99f92cde51d923fd643eea8f25bf6a39",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-ustbl-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/USTBL/latest",
+  "horaUtc": "2026-12-19T10:27:56Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-ustbl-nav.txt",
+  "sha256": "1db7851a49de79c4fd95a633e049a3cbb46068ffc64521f11ff11d8e3d9f4044",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-ustbl-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/USTBL/yield",
+  "horaUtc": "2026-12-19T10:27:56Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-ustbl-yield.txt",
+  "sha256": "bb1c706c7432ed7694c15b00413c26b88ef33ff4fd41c5d337e1de1e43c023f0",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "tas-cdp": {
+  "url": "https://www.tasgroup.eu/insight/uncategorized/tas-connects-cdp-to-pontes-for-italys-first-digital-green-bond-settled-in-central-bank-money/",
+  "horaUtc": "2026-12-19T10:28:04Z",
+  "http": 200,
+  "archivo": "fuentes/tas-cdp.txt",
+  "sha256": "dfa1d4fb5b41e63f22ae0795fcf678168106fdcce8b26620e40cc4242f6a257a",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión",
+  "sha256Lectura": "a843968521ac649d3299433e7a3bba36d7dab81551f30395ff15fd00a4b2d564"
+ },
+ "tas-cdp-pr": {
+  "url": "https://www.tasgroup.eu/app/uploads/sites/2/2026/12/PR_TAS_CDP_BlockInvest_EN.pdf",
+  "horaUtc": "2026-12-19T10:28:07Z",
+  "http": 200,
+  "archivo": "fuentes/tas-cdp-pr.txt",
+  "sha256": "4c1f1e260d1c4249d0e1c1e02638d38c26ec29d11e5ba6019feac51c857ec6ef",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión",
+  "sha256Lectura": "a20dc82706f5316345cef1bd346bd86e7e29524fb738af00ac3d33796aa1bea2"
+ }
+}

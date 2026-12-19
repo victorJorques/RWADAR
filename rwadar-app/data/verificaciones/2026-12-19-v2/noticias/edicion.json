@@ -1,0 +1,36 @@
+{
+ "fecha": "2026-12-19",
+ "nota": "Edición del 19/12/2026 con el documento verificado del día: al corte (07:46 CET) no consta ninguna noticia RWA fechada el 19/12 en una fuente original, así que no entra ninguna y no se re-fecha ninguna del 18. Las que entraron el 18/12 en «hoy» bajan a «importante»; la edición sigue con 24.",
+ "documento": "RWAdar_2026-12-19_Investigacion_Verificada_Claude.md, bloques 1 y 5",
+ "bajanAImportante": [
+  "boj-tipos-150-diciembre-2026",
+  "kucoin-global-ue-transacciones-18-diciembre",
+  "okx-siete-unified-tokenized-stocks-calendario"
+ ],
+ "fuera": [
+  {
+   "id": "equiniti-sec-18-12",
+   "motivo": "Carta del personal de la SEC fechada el 18/12: el documento la da como contexto y pide no re-fecharla."
+  },
+  {
+   "id": "edx-sofi-18-12",
+   "motivo": "Comunicado del 18/12: contexto, no noticia del 19."
+  },
+  {
+   "id": "cdp-tas-18-12",
+   "motivo": "Relato del 18/12 sobre operaciones del 9–10/12: evidencia del alta de TAS en el radar, no noticia nueva."
+  },
+  {
+   "id": "ubs-reservas",
+   "motivo": "Los titulares del 19 remiten a documentación de EDGAR del 14/12."
+  },
+  {
+   "id": "agenda-canton-taipei-okx",
+   "motivo": "Agenda sin confirmación operativa o con fechas anteriores."
+  },
+  {
+   "id": "dws-hashport-datachain",
+   "motivo": "Del 18/12 y ya entregadas aparte: el documento no las cuenta como noticias del 19."
+  }
+ ]
+}

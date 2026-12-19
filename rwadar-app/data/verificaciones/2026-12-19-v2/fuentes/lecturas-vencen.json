@@ -1,0 +1,42 @@
+{
+ "fx-bib": {
+  "url": "https://content.finexity.com/hubfs/documents/finexity-group/Bond-2026-2030/FINEXITY_BIB_Anleihe26_30_ISIN_B.pdf",
+  "horaUtc": "2026-12-19T10:32:39Z",
+  "http": 200,
+  "archivo": "fuentes/fx-bib.txt",
+  "sha256": "56e053eb0c39c4285ac4c4e2b8d393dd2d7266037ccba40f2e29c87cacd7f2a5",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "fx-ir": {
+  "url": "https://finexity-group.com/investor-relations/bond-2026-2030",
+  "horaUtc": "2026-12-19T10:32:38Z",
+  "http": 200,
+  "archivo": "fuentes/fx-ir.txt",
+  "sha256": "7014439d944c9d2bc937772c8d21d8d707473f06644f19b71927f518051638a6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fx-ts": {
+  "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf",
+  "horaUtc": "2026-12-19T10:32:39Z",
+  "http": 200,
+  "archivo": "fuentes/fx-ts.txt",
+  "sha256": "f6406254627ad54f988134848ec61848622211634315448dd00dbe1e557e710c",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "groma-invest": {
+  "url": "https://invest.groma.com/",
+  "horaUtc": "2026-12-19T10:32:45Z",
+  "http": 200,
+  "archivo": "fuentes/groma-invest.txt",
+  "sha256": "fbef56af4d1e13f9fdc9da4d41253eb0228a19af048ce8f432a8b90dd7242a2e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "groma-reit": {
+  "url": "https://www.gromareit.com/",
+  "horaUtc": "2026-12-19T10:32:49Z",
+  "http": 200,
+  "archivo": "fuentes/groma-reit.txt",
+  "sha256": "70ceacf0419294936075a67024333a101313e20dc6988f8759857c9da82cc745",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

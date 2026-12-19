@@ -1,0 +1,10 @@
+{
+ "radar-adgm-btech": {
+  "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+  "horaUtc": "2026-12-19T10:44:44Z",
+  "http": 200,
+  "archivo": "fuentes/radar-adgm-btech.txt",
+  "sha256": "ab8c0082c32c084eb9e91d9ba6427015afeb44e1c6c884119bd5cd64578da146",
+  "nota": "texto visible con Chromium, sin sesión, tras buscar «BTech Holdings Limited» en el buscador de la página"
+ }
+}

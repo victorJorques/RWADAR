@@ -1,0 +1,45 @@
+{
+ "fecha": "2026-12-19",
+ "cambios": [
+  {
+   "slug": "1exchange",
+   "campo": "aval",
+   "antes": "Según su web, 1X Exchange Pte. Ltd. es un mercado reconocido (Recognised Market Operator) por la Autoridad Monetaria de Singapur (MAS); no lo hemos comprobado en el registro de la MAS.",
+   "ahora": "La MAS de Singapur identifica a 1X Exchange Pte. Ltd. como mercado reconocido (Recognised Market Operator). Es la autorización de la entidad, no una aprobación de cada valor que lista.",
+   "ahoraEn": "Singapore’s MAS lists 1X Exchange Pte. Ltd. as a Recognised Market Operator. It is the firm’s authorisation, not an approval of each security it lists.",
+   "motivo": "Documento del 19/12/2026 (P02): el directorio de entidades financieras de la MAS, leído hoy, da a 1X EXCHANGE PTE. LTD. como «Recognised Market Operator». El aval deja de decir que no lo hemos comprobado.",
+   "fuente": {
+    "url": "https://eservices.mas.gov.sg/fid/institution/detail/220631-1X-EXCHANGE-PTE-LTD",
+    "literal": "1X EXCHANGE PTE. LTD."
+   },
+   "fuentesAdicionales": [
+    {
+     "url": "https://eservices.mas.gov.sg/fid/institution/detail/220631-1X-EXCHANGE-PTE-LTD",
+     "literal": "Recognised Market Operator"
+    }
+   ]
+  },
+  {
+   "slug": "1exchange",
+   "campo": "nota",
+   "antes": "Mercado secundario de Singapur para valores tokenizados: lista 22 (fondos monetarios y de oro, acciones de EE. UU. referenciadas y participaciones privadas de Malasia), que se compran y venden entre inversores.",
+   "ahora": "Mercado secundario de Singapur para valores tokenizados: lista 22 (fondos monetarios y de oro, acciones de EE. UU. referenciadas y participaciones privadas de Malasia) para inversores acreditados o institucionales en Singapur. Las operaciones dependen del cruce de órdenes y no se ha confirmado el acceso desde España.",
+   "ahoraEn": "Singapore secondary market for tokenised securities: it lists 22 (money market and gold funds, referenced US shares and private holdings in Malaysia) for accredited or institutional investors in Singapore. Trading depends on matching orders; access from Spain has not been confirmed.",
+   "motivo": "Documento del 19/12/2026 (P02): su web dice hoy que en Singapur solo pueden invertir inversores acreditados o institucionales y que las operaciones se ejecutan cuando casan órdenes de compra y de venta; el acceso desde España no está confirmado.",
+   "fuente": {
+    "url": "https://www.1x.exchange/investment-opportunities",
+    "literal": "Investors in Singapore must qualify as Accredited Investors or Institutional Investors."
+   },
+   "fuentesAdicionales": [
+    {
+     "url": "https://www.1x.exchange/investment-opportunities",
+     "literal": "trades executed when buy and sell orders match"
+    },
+    {
+     "url": "https://www.1x.exchange/investment-opportunities",
+     "literal": "View all 22 tokens"
+    }
+   ]
+  }
+ ]
+}

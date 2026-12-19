@@ -1,12 +1,12 @@
 {
  "version": 1,
- "actualizadoEl": "2026-12-18",
+ "actualizadoEl": "2026-12-19",
  "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
  "noticias": [
   {
    "id": "boj-tipos-150-diciembre-2026",
    "fecha": "2026-12-18",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "mercado",
    "ambito": "Mundo",
    "titulo": "Japón sube tipos al 1,5 %: más listón para fondos en yenes",
@@ -30,7 +30,7 @@
   {
    "id": "kucoin-global-ue-transacciones-18-diciembre",
    "fecha": "2026-12-17",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "regulacion",
    "ambito": "UE",
    "titulo": "La UE veta KuCoin Global desde el 18/12: ¿quién te atiende?",
@@ -50,30 +50,6 @@
    "consultadaEl": "2026-12-18",
    "tituloInformativo": "El Reglamento (UE) 2026/2846 prohíbe desde el 18/12 las transacciones con KuCoin Global (Peken Global Limited)",
    "imagen": "real-comision-europea-berlaymont"
-  },
-  {
-   "id": "okx-siete-unified-tokenized-stocks-calendario",
-   "fecha": "2026-12-16",
-   "seccion": "hoy",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "Disney ya se negocia en token en OKX: no te hace accionista",
-   "resumen": "Actualizado el 18/12: ya hay operaciones de las siete referencias del calendario de OKX. A Kuaishou, Bilibili y Critical Metals, que empezaron el 17/12, se sumaron el 18/12 Meituan, Disney, Trump Media e Illumina, contra USDT. OKX publicó el calendario el 16/12; se apoyan en xStocks, de Payward.",
-   "porQueImporta": "Siguen el precio de la acción, pero OKX avisa de que no dan la propiedad de la empresa ni derecho a voto. No se ofrecen a personas de EE. UU. y la disponibilidad depende del país: España no consta.",
-   "en": {
-    "titulo": "Disney now trades as a token on OKX, but not as a share",
-    "resumen": "Updated 18/12: all seven references in OKX’s schedule have now traded. Kuaishou, Bilibili and Critical Metals, which started on 17/12, were joined on 18/12 by Meituan, Disney, Trump Media and Illumina, against USDT. OKX published the schedule on 16/12; they are powered by Payward’s xStocks.",
-    "porQueImporta": "They track the share price, but OKX warns they give no ownership of the company and no voting rights. They are not offered to US persons and availability depends on the country: Spain is not stated.",
-    "tituloInformativo": "OKX records trades on 18/12 in xMEITUAN, xDIS, xDJT and xILMN: all seven references have now traded"
-   },
-   "fuente": {
-    "nombre": "OKX, aviso del 16/12/2026 y operaciones del 17 y el 18/12/2026",
-    "url": "https://www.okx.com/en-eu/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-18",
-   "tituloInformativo": "OKX registra el 18/12 operaciones con xMEITUAN, xDIS, xDJT e xILMN: ya han negociado las siete referencias",
-   "imagen": "sala-mercados-dia"
   },
   {
    "id": "hitachi-datachain-privacidad-tokio",
@@ -122,6 +98,30 @@
    "consultadaEl": "2026-12-17",
    "tituloInformativo": "La Cámara de Comercio e Industria de Corea publica el 17/12 un informe que compara las normas de criptoactivos de seis mercados",
    "imagen": "seul-oficinas-dia"
+  },
+  {
+   "id": "okx-siete-unified-tokenized-stocks-calendario",
+   "fecha": "2026-12-16",
+   "seccion": "importante",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "Disney ya se negocia en token en OKX: no te hace accionista",
+   "resumen": "Actualizado el 18/12: ya hay operaciones de las siete referencias del calendario de OKX. A Kuaishou, Bilibili y Critical Metals, que empezaron el 17/12, se sumaron el 18/12 Meituan, Disney, Trump Media e Illumina, contra USDT. OKX publicó el calendario el 16/12; se apoyan en xStocks, de Payward.",
+   "porQueImporta": "Siguen el precio de la acción, pero OKX avisa de que no dan la propiedad de la empresa ni derecho a voto. No se ofrecen a personas de EE. UU. y la disponibilidad depende del país: España no consta.",
+   "en": {
+    "titulo": "Disney now trades as a token on OKX, but not as a share",
+    "resumen": "Updated 18/12: all seven references in OKX’s schedule have now traded. Kuaishou, Bilibili and Critical Metals, which started on 17/12, were joined on 18/12 by Meituan, Disney, Trump Media and Illumina, against USDT. OKX published the schedule on 16/12; they are powered by Payward’s xStocks.",
+    "porQueImporta": "They track the share price, but OKX warns they give no ownership of the company and no voting rights. They are not offered to US persons and availability depends on the country: Spain is not stated.",
+    "tituloInformativo": "OKX records trades on 18/12 in xMEITUAN, xDIS, xDJT and xILMN: all seven references have now traded"
+   },
+   "fuente": {
+    "nombre": "OKX, aviso del 16/12/2026 y operaciones del 17 y el 18/12/2026",
+    "url": "https://www.okx.com/en-eu/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-18",
+   "tituloInformativo": "OKX registra el 18/12 operaciones con xMEITUAN, xDIS, xDJT e xILMN: ya han negociado las siete referencias",
+   "imagen": "sala-mercados-dia"
   },
   {
    "id": "binance-bstocks-byd-gigadevice-pop-mart",
