@@ -3263,6 +3263,26 @@
       "revisionPortada": 6
     },
     {
+      "empresa": "TAS Digital Settlement Hub",
+      "archivo": "plataformas/tas-digital-settlement-hub.webp",
+      "pagina": null,
+      "paginaReferencia": "https://www.tasgroup.eu/insight/uncategorized/tas-connects-cdp-to-pontes-for-italys-first-digital-green-bond-settled-in-central-bank-money/",
+      "imagenOrigen": null,
+      "creador": "RWAdar",
+      "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+      "capturada": "2026-12-19T12:00:00.000Z",
+      "sha256": "919ccad3b815cbbf2f84da591cff2de2307a1706977939e5100bc3779209da3d",
+      "bytes": 71990,
+      "metodo": "Representación editorial generada para RWAdar y optimizada localmente sin metadatos.",
+      "tipoVisual": "Representación editorial generada",
+      "descripcionVisual": "Exterior contemporáneo de un distrito financiero italiano bajo luz natural, sin personas reconocibles; no es un edificio identificado ni la sede de TAS.",
+      "encuadre": "cover",
+      "foco": "50% 50%",
+      "origenVisual": "representacion-editorial-generada",
+      "uso": "Representación editorial creada por RWAdar para explicar infraestructura. No muestra un activo concreto de TAS Digital Settlement Hub ni implica afiliación, patrocinio o recomendación de inversión.",
+      "revisionPortada": 6
+    },
+    {
       "empresa": "Taurus",
       "archivo": "plataformas/taurus.webp",
       "pagina": null,
