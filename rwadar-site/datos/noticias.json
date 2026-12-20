@@ -1,8 +1,31 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-19",
+  "actualizadoEl": "2026-12-20",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
+    {
+      "id": "ethena-spiko-safo-fecha-verificada-2026-12-20",
+      "fecha": "2026-12-20",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Ethena y Spiko: la aprobación no fue hoy",
+      "resumen": "Un titular que circula con fecha del 20/12 atribuye a hoy la aprobación del fondo tokenizado de Spiko y Amundi como respaldo de USDe. El acta del comité de riesgos de Ethena lo aprobó el 18/11, con techos de 500 millones de dólares para 2026 y 1.000 millones para 2027.",
+      "porQueImporta": "Un techo es un límite de asignación, no dinero ya invertido. Para valorar una stablecoin cuenta lo que tiene de verdad en reserva, y una fecha mal puesta hace parecer nuevo lo que ya pasó.",
+      "en": {
+        "titulo": "Ethena and Spiko: the approval wasn’t today",
+        "resumen": "A headline circulating with a 20/12 date says today Ethena approved the Spiko–Amundi tokenised fund as USDe backing. Its risk committee had already approved it on 18/11, with allocation caps of 500 million dollars for 2026 and 1 billion for 2027.",
+        "porQueImporta": "A cap is an allocation limit, not money already deployed. What matters in a stablecoin is what it actually holds, and a wrong date makes old news look new.",
+        "tituloInformativo": "Ethena’s risk committee approved the Spiko–Amundi SAFO fund as eligible USDe backing on 18/11, not on 20/12"
+      },
+      "fuente": {
+        "nombre": "Foro de gobernanza de Ethena: voto del comité de riesgos del 18/11/2026",
+        "url": "https://gov.ethenafoundation.com/t/proposal-safo-as-usde-backing-asset/860/2",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-20",
+      "tituloInformativo": "El comité de riesgos de Ethena aprobó el 18/11, no el 20/12, el fondo SAFO de Spiko y Amundi como respaldo elegible de USDe"
+    },
     {
       "id": "boj-tipos-150-diciembre-2026",
       "fecha": "2026-12-18",
@@ -531,29 +554,6 @@
       },
       "consultadaEl": "2026-12-15",
       "tituloInformativo": "Los Comunes abren el 14/12 una investigación sobre stablecoins, libra digital y tokenización; aportaciones hasta el 25/01/2027"
-    },
-    {
-      "id": "china-carbon-neutral-carbonomi-acuerdo-rwa-hkex",
-      "fecha": "2026-12-14",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Recursos de Indonesia y Mongolia en token: aún es un plan",
-      "resumen": "China Carbon Neutral, cotizada en Hong Kong, comunicó a la bolsa el 14/12 que su filial firmó el 7/12 un mandato exclusivo para asesorar un proyecto que quiere emitir en Singapur tokens respaldados por recursos naturales de Indonesia y Mongolia, con una valoración preliminar de unos 150.500 millones de dólares.",
-      "porQueImporta": "La emisión depende de permisos en Singapur, de revisar los activos y de la salida a bolsa de la empresa que los tiene. Esos 150.500 millones son una valoración preliminar, no dinero captado ni tokens emitidos.",
-      "en": {
-        "titulo": "Indonesian and Mongolian resources as tokens: still a plan",
-        "resumen": "China Carbon Neutral, listed in Hong Kong, told the exchange on 14/12 that its subsidiary signed on 7/12 an exclusive mandate to advise a project to issue in Singapore tokens backed by natural resources in Indonesia and Mongolia. The company gives them a preliminary valuation of about 150.5 billion dollars.",
-        "porQueImporta": "The issue depends on approvals in Singapore, due diligence on the assets and the stock market listing of the company that holds them. That 150.5 billion is a preliminary valuation, not money raised or tokens issued.",
-        "tituloInformativo": "China Carbon Neutral (HKEX, 14/12): exclusive advisory mandate for an RWA tokenization project on natural resources; no issue yet"
-      },
-      "fuente": {
-        "nombre": "China Carbon Neutral Development Group, anuncio en la bolsa de Hong Kong (14/12/2026)",
-        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121400258.pdf",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-15",
-      "tituloInformativo": "China Carbon Neutral (bolsa de Hong Kong, 14/12): mandato exclusivo para asesorar un proyecto de tokens de recursos naturales; sin emisión"
     }
   ]
 }

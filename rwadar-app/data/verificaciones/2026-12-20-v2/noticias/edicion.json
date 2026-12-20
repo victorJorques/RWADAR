@@ -1,0 +1,46 @@
+{
+ "fecha": "2026-12-20",
+ "nota": "Edición del 20/12/2026 con el documento V2 consolidado del día: no consta ningún anuncio original del sector fechado el 20/12. Entra la verificación editorial de RWAdar (la aprobación de SAFO por el comité de Ethena fue el 18/11, no hoy), en «hoy» y la primera. Sale la más antigua para seguir en 24.",
+ "documento": "RWAdar_2026-12-20_V2_Investigacion_Consolidada_Claude.md, bloque 1",
+ "entra": [
+  "ethena-spiko-safo-fecha-verificada-2026-12-20"
+ ],
+ "sale": [
+  "china-carbon-neutral-carbonomi-acuerdo-rwa-hkex"
+ ],
+ "bajanAImportante": [],
+ "fuera": [
+  {
+   "id": "pulso-mercado-2026-12-20",
+   "motivo": "N02: el documento lo pide solo como nota de Mercado si hay un espacio aparte del feed; no lo hay. El dato sale en el gráfico con la foto diaria."
+  },
+  {
+   "id": "sec-reg-nms",
+   "motivo": "Adoptada el 18/12: no es de hoy."
+  },
+  {
+   "id": "tether-reservas",
+   "motivo": "Declaración del 19/12; la republicación del 20 no es la fuente."
+  },
+  {
+   "id": "bnb-hkgx-circle-canton",
+   "motivo": "Fechados el 18/12."
+  },
+  {
+   "id": "cvm-pilotos-dlt",
+   "motivo": "Original del 16/12."
+  },
+  {
+   "id": "sse-indices-reit",
+   "motivo": "Del 18/12 y son índices de REIT, no tokens."
+  },
+  {
+   "id": "goodman-estudio",
+   "motivo": "Estudio de un tercero sin hora comprobada; el documento no lo cuenta en el feed."
+  },
+  {
+   "id": "telcoin-etf-coinbase-dws-hashport",
+   "motivo": "Fechas anteriores o ya publicadas."
+  }
+ ]
+}

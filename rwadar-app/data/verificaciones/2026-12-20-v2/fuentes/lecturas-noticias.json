@@ -1,0 +1,42 @@
+{
+ "cointime-fecha": {
+  "url": "https://cointime.cloud/en/news/83125.html",
+  "horaUtc": "2026-12-20T09:52:13Z",
+  "http": 200,
+  "archivo": "fuentes/cointime-fecha.txt",
+  "sha256": "935354af76cdc0b500ff9bfe26306966899f8a24d9587f189668a4a4fa427878",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ethena-resumen": {
+  "url": "https://gov.ethenafoundation.com/t/ethenas-november-2026-governance-update/893",
+  "horaUtc": "2026-12-20T09:52:06Z",
+  "http": 200,
+  "archivo": "fuentes/ethena-resumen.txt",
+  "sha256": "4670a347792ab395a272336a852bc366b3c0904efc9c57e2ed7c0dcd501c1283",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ethena-resumen-json": {
+  "url": "https://gov.ethenafoundation.com/t/ethenas-november-2026-governance-update/893.json",
+  "horaUtc": "2026-12-20T09:52:13Z",
+  "http": 200,
+  "archivo": "fuentes/ethena-resumen-json.txt",
+  "sha256": "f5b4f7f36a46d997dd0da058562c8bc8f77bb20b3a1f312e2f1e4d981201fb6a",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "ethena-voto": {
+  "url": "https://gov.ethenafoundation.com/t/proposal-safo-as-usde-backing-asset/860/2",
+  "horaUtc": "2026-12-20T09:52:01Z",
+  "http": 200,
+  "archivo": "fuentes/ethena-voto.txt",
+  "sha256": "cea33d8064ae2959f02d2cf40647fec89892f4ccafded2e0a4e7234bcdcfbced",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ethena-voto-json": {
+  "url": "https://gov.ethenafoundation.com/t/860.json",
+  "horaUtc": "2026-12-20T09:52:14Z",
+  "http": 200,
+  "archivo": "fuentes/ethena-voto-json.txt",
+  "sha256": "709abf5cf98af04aee836502292a894e3287cdf81ed48d3b11224c1bdaf4ffbd",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

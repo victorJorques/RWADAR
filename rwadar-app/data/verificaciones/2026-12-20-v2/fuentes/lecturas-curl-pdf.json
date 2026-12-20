@@ -1,0 +1,12 @@
+{
+ "kid-eutbl-texto": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-20T09:46:05Z",
+  "http": 200,
+  "archivo": "fuentes/kid-eutbl-texto.txt",
+  "sha256": "15dd10e28a4abb8214c26e19e1abe3ccf9d8c7223ea4090767582281894c5d82",
+  "sha256Pdf": "cb1a621d8bd212909b106c7c302164443ff463ae9d61e7780d76d74806373325",
+  "nota": "PDF público, texto corrido con pdftotext; curl (agente por defecto), sin sesión"
+ }
+}

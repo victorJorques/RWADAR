@@ -2577,6 +2577,30 @@
      "sha256": "db5b0be5c8ac80c12dc3fb03f05b35f1cc39d94f3865afacefbb6db0a51028fb"
     }
    }
+  },
+  "mesa-analisis-carpetas-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una mesa de trabajo de análisis financiero con carpetas de cartón cerradas, una libreta y una planta junto a la ventana, con luz natural de día",
+   "prompt": "Documentary photo of a tidy wooden office desk with three closed plain brown cardboard folders, a closed notebook, a pen and a plant by a window in daylight, bare wall, no papers, no calendar, no text",
+   "semilla": 2013,
+   "encuadre": "50% 50%",
+   "temas": [
+    "pagos-stablecoins",
+    "fondos-monetarios"
+   ],
+   "bytes": 65610,
+   "sha256": "439740066bdfa7d33aacb80ccc13f5a091a422a6c3ec140b52903b6a9dd6e885",
+   "variantes": {
+    "480": {
+     "bytes": 13744,
+     "sha256": "9c3349257003a046ec7ebc20ecf9d4e38e581abfd4463c641aae5d3898df5231"
+    },
+    "960": {
+     "bytes": 32868,
+     "sha256": "ff6cbd487fb3bf2033167c643702c331981fcf1b6f1afa9a99b79f6272b199ba"
+    }
+   }
   }
  }
 }

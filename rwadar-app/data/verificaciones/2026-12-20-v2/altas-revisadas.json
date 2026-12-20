@@ -1,0 +1,407 @@
+{
+ "fecha": "2026-12-20",
+ "regiones": [],
+ "ofertas": [],
+ "plataformas": [
+  {
+   "slug": "stobox-rwa-terminal",
+   "nombre": "Stobox RWA Terminal",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "Base (módulo de emisión)",
+    "web": "https://www.stobox.io/terminal",
+    "aval": "Stobox Technologies Inc. (Wyoming, EE. UU.) se presenta como proveedor tecnológico no custodio: dice que no es bróker, asesor de inversión ni custodio y que la actividad regulada pasa por entidades con licencia. No hemos visto una licencia financiera propia.",
+    "nota": "Infraestructura para empresas que preparan una tokenización: organiza proyectos y documentación en una sala de datos, y su módulo Compass emite activos en Base. Abrió el 11/11/2026; el alta es gratis y la sala de datos cuesta 145 USD al mes por organización. No da acceso a ninguna inversión."
+   },
+   "fuentes": [
+    {
+     "id": "stobox-terminal",
+     "tipo": "empresa",
+     "titulo": "Stobox · RWA Terminal",
+     "url": "https://www.stobox.io/terminal",
+     "primaria": true,
+     "consultadaEl": "2026-12-20"
+    },
+    {
+     "id": "stobox-5010",
+     "tipo": "empresa",
+     "titulo": "Stobox · RWA Terminal 5.0.10: novedades desde el lanzamiento (15/11/2026)",
+     "url": "https://www.stobox.io/blog/stobox-rwa-terminal-5-0-10-whats-new",
+     "primaria": true,
+     "consultadaEl": "2026-12-20"
+    },
+    {
+     "id": "stobox-abierto",
+     "tipo": "empresa",
+     "titulo": "Stobox · Stobox RWA Terminal is open (12/11/2026)",
+     "url": "https://www.stobox.io/blog/stobox-rwa-terminal-is-open",
+     "primaria": true,
+     "consultadaEl": "2026-12-20"
+    },
+    {
+     "id": "stobox-precios",
+     "tipo": "empresa",
+     "titulo": "Stobox · Precios",
+     "url": "https://www.stobox.io/pricing",
+     "primaria": true,
+     "consultadaEl": "2026-12-20"
+    },
+    {
+     "id": "stobox-about",
+     "tipo": "empresa",
+     "titulo": "Stobox · Quiénes somos",
+     "url": "https://www.stobox.io/about",
+     "primaria": true,
+     "consultadaEl": "2026-12-20"
+    },
+    {
+     "id": "stobox-faq",
+     "tipo": "empresa",
+     "titulo": "Stobox · Preguntas frecuentes",
+     "url": "https://www.stobox.io/faq",
+     "primaria": true,
+     "consultadaEl": "2026-12-20"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "stobox-terminal": [
+     "The\\ data\\ room\\ opens\\ with\\ the\\ Terminal\\ subscription,\\ \\$145\\ per\\ organization\\ per\\ month\\."
+    ],
+    "stobox-5010": [
+     "Stobox\\ RWA\\ Terminal\\ opened\\ at\\ app\\.stobox\\.io\\ on\\ 11\\ November\\ 2026\\."
+    ],
+    "stobox-abierto": [
+     "Compass\\ issues\\ tokens\\ today\\.",
+     "holding\\ STBU\\ by\\ itself\\ gives\\ you\\ nothing,\\ no\\ income\\ and\\ no\\ status\\."
+    ],
+    "stobox-precios": [
+     "\\$145",
+     "per\\ organization,\\ a\\ month"
+    ],
+    "stobox-about": [
+     "Stobox\\ Technologies\\ Inc\\.,\\ incorporated\\ in\\ Wyoming,\\ United\\ States\\.",
+     "Not\\ a\\ broker\\-dealer,\\ investment\\ adviser,\\ custodian\\ or\\ law\\ firm\\.\\ Regulated\\ activity\\ runs\\ through\\ licensed\\ firms\\."
+    ],
+    "stobox-faq": [
+     "Stobox\\ is\\ a\\ non\\-custodial\\ technology\\ provider\\.",
+     "Issuance\\ runs\\ primarily\\ on\\ Base,\\ an\\ Ethereum\\ Layer\\-2"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Stobox cuenta que su RWA Terminal abrió el 11/11/2026 en app.stobox.io y ya va por la versión 5.0.10: organización, proyectos, sala de datos y el módulo Compass, que emite tokens sobre todo en Base. El alta es gratis; la sala de datos cuesta 145 USD al mes por organización.",
+     "fuentes": [
+      "stobox-terminal",
+      "stobox-5010",
+      "stobox-abierto",
+      "stobox-precios",
+      "stobox-faq"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Stobox Technologies Inc. (Wyoming, EE. UU.) dice que no es bróker, asesor de inversión ni custodio, y que la actividad regulada la hacen entidades con licencia. En las páginas leídas no cita una licencia financiera propia.",
+     "fuentes": [
+      "stobox-about",
+      "stobox-faq"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es un servicio para empresas que quieren tokenizar un activo: no ofrece una inversión ni una forma de comprar activos desde esta ficha. El acceso desde España para invertir no está confirmado.",
+     "fuentes": [
+      "stobox-terminal",
+      "stobox-precios"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es software para emisores (proyectos, sala de datos y emisión), no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.",
+      "fuentes": [
+       "stobox-terminal",
+       "stobox-abierto"
+      ]
+     },
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "Stobox se presenta como proveedor tecnológico no custodio y dice no ser bróker ni asesor: no hemos verificado ninguna licencia financiera propia.",
+      "fuentes": [
+       "stobox-about",
+       "stobox-faq"
+      ]
+     },
+     {
+      "codigo": "token_propio",
+      "detalle": "Stobox usa su propio token, STBU, para pagar servicios; según Stobox, tenerlo no da ingresos ni derechos. RWAdar no lo trata como oferta.",
+      "fuentes": [
+       "stobox-abierto"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "fairmint",
+   "nombre": "Fairmint",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "Varias (según el proyecto)",
+    "web": "https://www.fairmint.com/",
+    "aval": "Fairmint se presenta como agente de transferencias registrado en la SEC desde 2023. El registro de EDGAR no se dejó leer hoy (respondió 403), así que no lo hemos comprobado. La propia Fairmint aclara que ese registro no es un respaldo de la SEC.",
+    "nota": "Infraestructura para emisores de EE. UU.: lleva en cadena el registro de accionistas de una empresa y administra sus transferencias, con el formato abierto Open Cap Table. No es una oferta ni una plataforma para invertir."
+   },
+   "fuentes": [
+    {
+     "id": "fairmint-web",
+     "tipo": "empresa",
+     "titulo": "Fairmint · web",
+     "url": "https://www.fairmint.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-20"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "fairmint-web": [
+     "Fairmint\\ is\\ an\\ SEC\\-registered\\ transfer\\ agent\\ operating\\ that\\ record\\ onchain\\.",
+     "\\*\\ Registration\\ as\\ a\\ transfer\\ agent\\ is\\ not\\ an\\ endorsement\\ of\\ Fairmint\\ by\\ the\\ Commission\\.",
+     "Registered\\ to\\ the\\ SEC\\ since\\ 2023"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Fairmint cuenta en su web que lleva en cadena el registro oficial de accionistas de empresas emisoras, con el formato abierto Open Cap Table, como base para emitir, transmitir y financiar acciones.",
+     "fuentes": [
+      "fairmint-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Fairmint dice ser agente de transferencias registrado en la SEC desde 2023. El registro público de la SEC (EDGAR) respondió 403 a una lectura normal hoy: no lo hemos comprobado. Ese registro no la convierte en bolsa, bróker ni custodio.",
+     "fuentes": [
+      "fairmint-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es un servicio para empresas que llevan su registro de accionistas: no vende acciones ni abre una vía de inversión. El acceso desde España para invertir no está confirmado.",
+     "fuentes": [
+      "fairmint-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es infraestructura para emisores (registro de accionistas y transferencias), no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.",
+      "fuentes": [
+       "fairmint-web"
+      ]
+     },
+     {
+      "codigo": "registro_no_es_aval",
+      "detalle": "La propia Fairmint aclara que su registro como agente de transferencias no es un respaldo de la SEC ni un aval de ninguna emisión.",
+      "fuentes": [
+       "fairmint-web"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "rcm-protocol-xmaquina",
+   "nombre": "Robotics Capital Markets (RCM)",
+   "publica": {
+    "categoria_slug": "acciones-y-capital-privado",
+    "region_slug": "global",
+    "actor": "Emisor",
+    "acceso": "Acreditado",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://rcm.xmaquina.io/",
+    "aval": "El emisor de las notas es Humanoid Holdings Ltd.; XMAQUINA Foundation no es emisor ni garante. Según su propio aviso, el emisor no tiene licencia ni supervisión en las Islas Vírgenes Británicas ni en otro país, y su documentación no la ha aprobado ningún supervisor.",
+    "nota": "Portal de notas tokenizadas para profesionales elegibles con exposición económica a empresas de robótica de su cartera. Las notas son deuda subordinada y sin garantía del emisor, no acciones, sin reembolso ordinario ni mercado secundario asegurado. No está abierto a EE. UU.; desde España, sin confirmar."
+   },
+   "fuentes": [
+    {
+     "id": "rcm-portal",
+     "tipo": "empresa",
+     "titulo": "Robotics Capital Markets · portal del programa de notas",
+     "url": "https://rcm.xmaquina.io/",
+     "primaria": true,
+     "consultadaEl": "2026-12-20"
+    },
+    {
+     "id": "rcm-terminos",
+     "tipo": "empresa",
+     "titulo": "Robotics Capital Markets · términos de uso",
+     "url": "https://rcm.xmaquina.io/legal/terms",
+     "primaria": true,
+     "consultadaEl": "2026-12-20"
+    },
+    {
+     "id": "rcm-restricciones",
+     "tipo": "empresa",
+     "titulo": "Robotics Capital Markets · jurisdicciones restringidas",
+     "url": "https://rcm.xmaquina.io/legal/restricted-jurisdictions",
+     "primaria": true,
+     "consultadaEl": "2026-12-20"
+    },
+    {
+     "id": "rcm-aviso",
+     "tipo": "empresa",
+     "titulo": "Robotics Capital Markets · aviso sobre los RCM Note Tokens",
+     "url": "https://rcm.xmaquina.io/legal/rcm-token-disclaimer",
+     "primaria": true,
+     "consultadaEl": "2026-12-20"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "rcm-portal": [
+     "Robotics\\ Capital\\ Markets",
+     "Notes\\ are\\ not\\ shares\\ in\\ any\\ referenced\\ Portfolio\\ Company\\ and\\ do\\ not\\ provide\\ ownership\\ or\\ shareholder\\ rights\\ in\\ that\\ company\\."
+    ],
+    "rcm-terminos": [
+     "Humanoid\\ Holdings\\ Ltd\\."
+    ],
+    "rcm-restricciones": [
+     "The\\ offering\\ materials\\ are\\ unavailable\\ to\\ U\\.S\\.\\ persons\\ and\\ to\\ anyone\\ resident\\ or\\ located\\ in\\ the\\ United\\ States\\."
+    ],
+    "rcm-aviso": [
+     "The\\ Notes,\\ represented\\ by\\ RCM\\ Note\\ Tokens,\\ are\\ issued\\ solely\\ by\\ Humanoid\\ Holdings\\ Ltd\\.\\ XMAQUINA\\ Foundation\\ does\\ not\\ assume\\ any\\ of\\ the\\ issuer’s\\ obligations\\.",
+     "The\\ issuer\\ is\\ not\\ licensed,\\ registered\\ or\\ supervised\\ as\\ an\\ investment\\ business,\\ collective\\ investment\\ scheme,\\ deposit\\-taker\\ or\\ virtual\\-asset\\ service\\ provider\\ in\\ the\\ British\\ Virgin\\ Islands\\ or\\ in\\ any\\ other\\ jurisdiction\\.",
+     "Primary\\ issuance\\ is\\ available\\ only\\ to\\ eligible\\ investors\\ outside\\ Restricted\\ Jurisdictions\\ as\\ specified\\ in\\ the\\ Offering\\ Documentation,\\ who\\ are\\ professional\\ client,\\ qualified\\ investor,\\ institutional\\ investor,\\ accredited\\ or\\ professional\\ investor",
+     "Holders\\ of\\ RCM\\ Note\\ Tokens\\ do\\ not\\ have\\ an\\ ordinary\\ redemption\\ right\\ or\\ a\\ right\\ to\\ require\\ redemption,\\ repurchase\\ or\\ cash\\ settlement\\ at\\ their\\ discretion\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "El portal de Robotics Capital Markets publica un programa de notas tokenizadas (RCM Note Tokens) ligadas a posiciones en empresas de su cartera, solo para profesionales elegibles. No hemos visto una serie abierta con plazo, mínimo y cupo confirmados.",
+     "fuentes": [
+      "rcm-portal",
+      "rcm-aviso"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "El emisor, Humanoid Holdings Ltd., dice que no tiene licencia, registro ni supervisión como negocio de inversión, fondo, depositario o proveedor de activos virtuales, ni en las Islas Vírgenes Británicas ni en otro país. XMAQUINA Foundation no es emisor ni garante.",
+     "fuentes": [
+      "rcm-aviso",
+      "rcm-terminos"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Solo para inversores profesionales, cualificados, institucionales o acreditados fuera de las jurisdicciones restringidas; no para EE. UU. Que EE. UU. esté excluido no significa que España esté admitida: sin confirmar.",
+     "fuentes": [
+      "rcm-aviso",
+      "rcm-restricciones"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "La emisión es solo para profesionales elegibles fuera de las jurisdicciones restringidas: no es para particulares.",
+      "fuentes": [
+       "rcm-aviso"
+      ]
+     },
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "El emisor declara que no tiene licencia ni supervisión en ningún país y que ningún supervisor ha aprobado la documentación.",
+      "fuentes": [
+       "rcm-aviso"
+      ]
+     },
+     {
+      "codigo": "no_son_acciones",
+      "detalle": "Las notas no son acciones de las empresas de robótica: no dan propiedad, voto ni dividendos, y no tienen reembolso ordinario ni mercado secundario asegurado.",
+      "fuentes": [
+       "rcm-portal",
+       "rcm-aviso"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "retiradas": [],
+ "cierres": {},
+ "cambiosRadar": {},
+ "descartes": {
+  "reental-madrid-8": "Reental Madrid 8: su ficha corporativa (16/12) da el importe del proyecto (1.263.200 €), no un mínimo personal, y ni su página de proyectos ni su dapp acreditan una orden con mínimo, ventana o cupo.",
+  "rcm-series-01-1x": "RCM Series 01 (robótica): el aviso del programa acredita la estructura de notas, no una suscripción ejecutable; la apertura del 21/12 sale de una copia de un anuncio social que no se dejó leer. Entra RCM solo como plataforma informativa.",
+  "franklin-fobxx-tzero": "El anuncio de tZERO (17/12) es un canal futuro del mismo fondo: se añade como nota fechada en la ficha de FOBXX, no como oferta nueva.",
+  "hausera-cartagena-16": "Retirada por decisión editorial desde el 17/12; no vuelve sin orden de la dirección. Hausera sigue destacada hasta el 23/12.",
+  "spiko-otras-seis-clases": "Smart Cash EUR, USD, GBP y CHF, USTBL y UKTBL siguen con el VL del 18/12 (el vigía no ve cambios): no se tocan hoy.",
+  "binaryx-la-casa-espanola-4-roots-4": "Binaryx: las cifras públicas son recaudación mostrada, no mínimo ejecutable, derechos ni alta desde España.",
+  "lofty-2208-murray-222-57th": "Lofty: siguen sin una orden ejecutable desde la consulta pública; el pliego del DFI de Washington no es una resolución firme.",
+  "thkn1": "TOHKN THKN1: cerrada en origen; no se da de alta.",
+  "liqi-creditos-empresas": "tokens.liqi.com.br respondió 403 al documento. No se elude: sigue vencida y sin cifras.",
+  "mtbill": "midas.app respondió 403 al documento. No se elude: sigue vencida y sin cifras."
+ },
+ "textosEn": {
+  "El emisor de las notas es Humanoid Holdings Ltd.; XMAQUINA Foundation no es emisor ni garante. Según su propio aviso, el emisor no tiene licencia ni supervisión en las Islas Vírgenes Británicas ni en otro país, y su documentación no la ha aprobado ningún supervisor.": "The notes are issued by Humanoid Holdings Ltd.; XMAQUINA Foundation is neither issuer nor guarantor. According to its own disclaimer, the issuer is not licensed or supervised in the British Virgin Islands or elsewhere, and no supervisor has approved its documentation.",
+  "El emisor declara que no tiene licencia ni supervisión en ningún país y que ningún supervisor ha aprobado la documentación.": "The issuer states that it is not licensed or supervised anywhere and that no supervisor has approved the documentation.",
+  "El emisor, Humanoid Holdings Ltd., dice que no tiene licencia, registro ni supervisión como negocio de inversión, fondo, depositario o proveedor de activos virtuales, ni en las Islas Vírgenes Británicas ni en otro país. XMAQUINA Foundation no es emisor ni garante.": "The issuer, Humanoid Holdings Ltd., says it is not licensed, registered or supervised as an investment business, fund, deposit-taker or virtual asset provider, in the British Virgin Islands or anywhere else. XMAQUINA Foundation is neither issuer nor guarantor.",
+  "El portal de Robotics Capital Markets publica un programa de notas tokenizadas (RCM Note Tokens) ligadas a posiciones en empresas de su cartera, solo para profesionales elegibles. No hemos visto una serie abierta con plazo, mínimo y cupo confirmados.": "The Robotics Capital Markets portal publishes a programme of tokenised notes (RCM Note Tokens) linked to positions in portfolio companies, for eligible professionals only. We have not seen an open series with confirmed dates, minimum and allocation.",
+  "Es infraestructura para emisores (registro de accionistas y transferencias), no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.": "It is infrastructure for issuers (shareholder register and transfers), not an investment platform: RWAdar lists no offer here.",
+  "Es software para emisores (proyectos, sala de datos y emisión), no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.": "It is software for issuers (projects, data room and issuance), not an investment platform: RWAdar lists no offer here.",
+  "Es un servicio para empresas que llevan su registro de accionistas: no vende acciones ni abre una vía de inversión. El acceso desde España para invertir no está confirmado.": "It is a service for companies that keep their shareholder register: it sells no shares and opens no route to invest. Access from Spain to invest is not confirmed.",
+  "Es un servicio para empresas que quieren tokenizar un activo: no ofrece una inversión ni una forma de comprar activos desde esta ficha. El acceso desde España para invertir no está confirmado.": "It is a service for companies that want to tokenise an asset: it offers no investment and no way to buy assets from this listing. Access from Spain to invest is not confirmed.",
+  "Fairmint cuenta en su web que lleva en cadena el registro oficial de accionistas de empresas emisoras, con el formato abierto Open Cap Table, como base para emitir, transmitir y financiar acciones.": "Fairmint says on its website that it keeps issuers’ official shareholder register onchain, using the open Open Cap Table format, as the basis for issuing, transferring and financing shares.",
+  "Fairmint dice ser agente de transferencias registrado en la SEC desde 2023. El registro público de la SEC (EDGAR) respondió 403 a una lectura normal hoy: no lo hemos comprobado. Ese registro no la convierte en bolsa, bróker ni custodio.": "Fairmint says it has been an SEC-registered transfer agent since 2023. The SEC’s public register (EDGAR) returned 403 to a normal request today: we have not checked it. That registration does not make it an exchange, broker or custodian.",
+  "Fairmint se presenta como agente de transferencias registrado en la SEC desde 2023. El registro de EDGAR no se dejó leer hoy (respondió 403), así que no lo hemos comprobado. La propia Fairmint aclara que ese registro no es un respaldo de la SEC.": "Fairmint describes itself as a transfer agent registered with the SEC since 2023. The EDGAR record could not be read today (it returned 403), so we have not checked it. Fairmint itself notes that registration is not an SEC endorsement.",
+  "Infraestructura para emisores de EE. UU.: lleva en cadena el registro de accionistas de una empresa y administra sus transferencias, con el formato abierto Open Cap Table. No es una oferta ni una plataforma para invertir.": "Infrastructure for US issuers: it keeps a company’s shareholder register onchain and administers its transfers, using the open Open Cap Table format. It is not an offering or an investment platform.",
+  "Infraestructura para empresas que preparan una tokenización: organiza proyectos y documentación en una sala de datos, y su módulo Compass emite activos en Base. Abrió el 11/11/2026; el alta es gratis y la sala de datos cuesta 145 USD al mes por organización. No da acceso a ninguna inversión.": "Infrastructure for companies preparing a tokenisation: it organises projects and documents in a data room, and its Compass module issues assets on Base. It opened on 11/11/2026; registration is free and the data room costs USD 145 a month per organisation. It gives no access to any investment.",
+  "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 43,3 millones de dólares el 20/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.": "The PPLUS vault accepts USDC deposits on Ethereum and Sui: 43.3 million dollars on 20/12/2026, with a capacity of about 100 million; launched on 22/09/2026.",
+  "La emisión es solo para profesionales elegibles fuera de las jurisdicciones restringidas: no es para particulares.": "Issuance is only for eligible professionals outside restricted jurisdictions: it is not for retail investors.",
+  "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 20/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.": "FINMA’s list of authorised banks and securities firms (PDF dated 20/12/2026) includes AMINA Bank AG, of Zug, as a bank. The licence belongs to the bank; it is not an endorsement of each fund it distributes.",
+  "La propia Fairmint aclara que su registro como agente de transferencias no es un respaldo de la SEC ni un aval de ninguna emisión.": "Fairmint itself notes that its transfer agent registration is not an SEC endorsement, nor a backing of any issuance.",
+  "Las notas no son acciones de las empresas de robótica: no dan propiedad, voto ni dividendos, y no tienen reembolso ordinario ni mercado secundario asegurado.": "The notes are not shares in the robotics companies: they give no ownership, vote or dividends, and have no ordinary redemption or guaranteed secondary market.",
+  "Portal de notas tokenizadas para profesionales elegibles con exposición económica a empresas de robótica de su cartera. Las notas son deuda subordinada y sin garantía del emisor, no acciones, sin reembolso ordinario ni mercado secundario asegurado. No está abierto a EE. UU.; desde España, sin confirmar.": "Tokenised-note portal for eligible professional investors seeking economic exposure to robotics companies in its portfolio. The notes are subordinated, unsecured debt of the issuer, not shares, with no ordinary redemption right or guaranteed secondary market. Not open to the US; from Spain, unconfirmed.",
+  "Solo para inversores profesionales, cualificados, institucionales o acreditados fuera de las jurisdicciones restringidas; no para EE. UU. Que EE. UU. esté excluido no significa que España esté admitida: sin confirmar.": "Only for professional, qualified, institutional or accredited investors outside restricted jurisdictions; not for the US. The US exclusion does not mean Spain is admitted: unconfirmed.",
+  "Stobox Technologies Inc. (Wyoming, EE. UU.) dice que no es bróker, asesor de inversión ni custodio, y que la actividad regulada la hacen entidades con licencia. En las páginas leídas no cita una licencia financiera propia.": "Stobox Technologies Inc. (Wyoming, US) says it is not a broker-dealer, investment adviser or custodian, and that regulated activity is done by licensed firms. In the pages we read it cites no financial licence of its own.",
+  "Stobox Technologies Inc. (Wyoming, EE. UU.) se presenta como proveedor tecnológico no custodio: dice que no es bróker, asesor de inversión ni custodio y que la actividad regulada pasa por entidades con licencia. No hemos visto una licencia financiera propia.": "Stobox Technologies Inc. (Wyoming, US) describes itself as a non-custodial technology provider: it says it is not a broker-dealer, investment adviser or custodian and that regulated activity runs through licensed firms. We have not seen a financial licence of its own.",
+  "Stobox cuenta que su RWA Terminal abrió el 11/11/2026 en app.stobox.io y ya va por la versión 5.0.10: organización, proyectos, sala de datos y el módulo Compass, que emite tokens sobre todo en Base. El alta es gratis; la sala de datos cuesta 145 USD al mes por organización.": "Stobox says its RWA Terminal opened on 11/11/2026 at app.stobox.io and is now at version 5.0.10: organisation, projects, data room and the Compass module, which issues tokens mainly on Base. Registration is free; the data room costs USD 145 a month per organisation.",
+  "Stobox se presenta como proveedor tecnológico no custodio y dice no ser bróker ni asesor: no hemos verificado ninguna licencia financiera propia.": "Stobox describes itself as a non-custodial technology provider and says it is not a broker-dealer or adviser: we have not verified any financial licence of its own.",
+  "Stobox usa su propio token, STBU, para pagar servicios; según Stobox, tenerlo no da ingresos ni derechos. RWAdar no lo trata como oferta.": "Stobox uses its own token, STBU, to pay for services; according to Stobox, holding it gives no income or rights. RWAdar does not treat it as an offer.",
+  "Su página de bóvedas suma 285,2 millones de dólares depositados el 20/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.": "Its vaults page shows 285.2 million dollars deposited on 20/12/2026 (the largest vault, BlackOpal LiquidStone II, backed by card receivables in Brazil; one marked as full). Since 30/11 BlackOpal is also offered in Binance Wallet, and FalconX Credit will follow.",
+  "Su web da hoy cinco tokens como activos: USTBL (30.516.585 en circulación, valor liquidativo total de 32.788.794 USD y último precio de 1,0744 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».": "Its website shows five tokens as live today: USTBL (30,516,585 in circulation, a total net asset value of USD 32,788,794 and a last price of USD 1.0744; on NexPlace, Bitfinex, Coinstore and XT) and, from its new series, svMSTR, svTSLA, svNSDQ and USYLD, linked to MicroStrategy, Tesla, the Invesco QQQ fund and a JPMorgan income fund. The rest (svNVDA, svSPY, USGRW and others) are shown as «coming soon».",
+  "Su web daba el 20/12/2026 precio para CUMFU/USD (105,0000 USD) y CAMFF/HKD (103,3398 HKD, de su última operación, el 19/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.": "On 20/12/2026 its website showed prices for CUMFU/USD (USD 105.0000) and CAMFF/HKD (HKD 103.3398, from its last trade on 19/12). Each token is a share in the fund, and official ownership is the off-chain register of shareholders."
+ },
+ "textosEnOfertas": {},
+ "vigilanciaPlataformas": [
+  {
+   "entidad": "Bitget (BTGT MENA FZE, VARA)",
+   "motivo": "Licencia de VARA reconocida, pero la última comunicación del operador no confirma que opere ni catálogo RWA local."
+  },
+  {
+   "entidad": "OKX Europe",
+   "motivo": "Producto distinto de OKXICE (EE. UU.): no se extrapola entidad ni disponibilidad española."
+  },
+  {
+   "entidad": "Estar (Brasil)",
+   "motivo": "Relanzamiento sin autorización ni mercado funcional acreditados en diciembre."
+  },
+  {
+   "entidad": "Fairmint en EDGAR (SEC)",
+   "motivo": "EDGAR respondió 403 a una lectura normal (la SEC exige declarar el agente): no se elude; el registro se da como declarado por Fairmint."
+  }
+ ],
+ "noProcedePlataformas": [],
+ "sinCambioPlataformas": []
+}

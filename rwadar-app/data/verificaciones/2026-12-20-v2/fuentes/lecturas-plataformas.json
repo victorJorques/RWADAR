@@ -1,0 +1,114 @@
+{
+ "fairmint-edgar": {
+  "url": "https://data.sec.gov/submissions/CIK0001987611.json",
+  "horaUtc": "2026-12-20T09:47:13Z",
+  "http": 403,
+  "archivo": "fuentes/fairmint-edgar.txt",
+  "sha256": "d5926e74c32e02bd589a373dd7603cb896c47faa171fcbd27e87073289d0284f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fairmint-ta1a": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1987611/000137647426000681/primary_doc.xml",
+  "horaUtc": "2026-12-20T09:47:09Z",
+  "http": 403,
+  "archivo": "fuentes/fairmint-ta1a.txt",
+  "sha256": "f04e5e349e1ff6bbfede11cb9fb8b42053f2c648d20e2f5f6f8a17117301516f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fairmint-web": {
+  "url": "https://www.fairmint.com/",
+  "horaUtc": "2026-12-20T09:47:05Z",
+  "http": 200,
+  "archivo": "fuentes/fairmint-web.txt",
+  "sha256": "c38a5979faac0b140939d9bd0eef049cb51e2943c56cad30f5c674221acc42f6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "rcm-aviso": {
+  "url": "https://rcm.xmaquina.io/legal/rcm-token-disclaimer",
+  "horaUtc": "2026-12-20T09:47:33Z",
+  "http": 200,
+  "archivo": "fuentes/rcm-aviso.txt",
+  "sha256": "7b4038570a2412b60ba948b090a87bb429ea1f9d6f496564b6da78409ee190df",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "rcm-oportunidades": {
+  "url": "https://rcm.xmaquina.io/opportunities",
+  "horaUtc": "2026-12-20T09:47:38Z",
+  "http": 200,
+  "archivo": "fuentes/rcm-oportunidades.txt",
+  "sha256": "614bd61b5d7919968b650c5bddf12570982c27f7cc5475b006e8df8482eb047f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "rcm-portal": {
+  "url": "https://rcm.xmaquina.io/",
+  "horaUtc": "2026-12-20T09:47:20Z",
+  "http": 200,
+  "archivo": "fuentes/rcm-portal.txt",
+  "sha256": "f566a075395fbb9cf87f4ecbb25c9cf09efdac5538df5b8375ee6f7a6823117c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "rcm-restricciones": {
+  "url": "https://rcm.xmaquina.io/legal/restricted-jurisdictions",
+  "horaUtc": "2026-12-20T09:47:29Z",
+  "http": 200,
+  "archivo": "fuentes/rcm-restricciones.txt",
+  "sha256": "b51903411329d45f8d9af6cc26cd94f09b84df5b8de1c131c5743d0af6422dec",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "rcm-terminos": {
+  "url": "https://rcm.xmaquina.io/legal/terms",
+  "horaUtc": "2026-12-20T09:47:24Z",
+  "http": 200,
+  "archivo": "fuentes/rcm-terminos.txt",
+  "sha256": "146621f45f5316caad84e5a6589280d2e6bc119e53b3f14431096274935687bf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stobox-5010": {
+  "url": "https://www.stobox.io/blog/stobox-rwa-terminal-5-0-10-whats-new",
+  "horaUtc": "2026-12-20T09:46:41Z",
+  "http": 200,
+  "archivo": "fuentes/stobox-5010.txt",
+  "sha256": "9d7116cf94430f2e34874d81fe3df748aa5ec39340444b76ba60a5d335e5d217",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stobox-abierto": {
+  "url": "https://www.stobox.io/blog/stobox-rwa-terminal-is-open",
+  "horaUtc": "2026-12-20T09:46:45Z",
+  "http": 200,
+  "archivo": "fuentes/stobox-abierto.txt",
+  "sha256": "1e4c6f516310c4b93abef773b00c9400bf935e30db8d77b479018ba24c3f7bde",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stobox-about": {
+  "url": "https://www.stobox.io/about",
+  "horaUtc": "2026-12-20T09:46:55Z",
+  "http": 200,
+  "archivo": "fuentes/stobox-about.txt",
+  "sha256": "9badc728cc9ed2703d03246ee786b4edccd3eb5d62448246c67da8ca13b0db00",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stobox-faq": {
+  "url": "https://www.stobox.io/faq",
+  "horaUtc": "2026-12-20T09:46:59Z",
+  "http": 200,
+  "archivo": "fuentes/stobox-faq.txt",
+  "sha256": "77907332a832782dc73d8476c570f715a348b52d690c6d55efb2ca4e46b54893",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stobox-precios": {
+  "url": "https://www.stobox.io/pricing",
+  "horaUtc": "2026-12-20T09:46:50Z",
+  "http": 200,
+  "archivo": "fuentes/stobox-precios.txt",
+  "sha256": "82b4589cc4ce9991bef972fd04e0b9ed2ae1ac987a125b6a60be9a1548b957ad",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stobox-terminal": {
+  "url": "https://www.stobox.io/terminal",
+  "horaUtc": "2026-12-20T09:46:36Z",
+  "http": 200,
+  "archivo": "fuentes/stobox-terminal.txt",
+  "sha256": "82d1feea2a2f504b0f5806f73d47945b3d0a41bbfab5d5e37fe72d0b9901d235",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}
