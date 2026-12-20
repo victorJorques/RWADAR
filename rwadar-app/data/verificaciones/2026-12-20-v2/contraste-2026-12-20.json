@@ -3,12 +3,11 @@
   "fecha": "2026-12-20",
   "etiqueta": "2026-12-20",
   "revisionAnterior": "0b4e19a8-8d0e-64f7-4a4a-627381caf146",
-  "revisionNueva": "ee2f14ef-92c7-3ada-14e1-a56b45277c48",
+  "revisionNueva": "83cec4ed-1eab-c5c3-d1d9-b958320368c5",
   "decision": "Documento V2 consolidado del 20/12/2026 de la dirección: entran 3 plataformas en el radar, solo informativas y sin oferta (Stobox RWA Terminal, terminal de infraestructura para emisores; Fairmint, agente de transferencias que dice estar registrado en la SEC, sin comprobar en EDGAR porque respondió 403; y Robotics Capital Markets, notas tokenizadas solo para profesionales, con un emisor que declara no tener licencia). Se releen 3 fichas: Bondea Laisvės 59 tramo II (797.500 € de 1.580.000 €, contador de 12 días: vale hasta el 01/01/2027), Spiko Letras del Tesoro euro (valor liquidativo del 20/12, 2,46 % a 30 días según Spiko Data) y FOBXX (nota fechada: tZERO anunció el 17/12 que lo distribuirá en EE. UU., sin canal confirmado). No entra ni sale ninguna oferta; Madrid 8 y la serie de RCM no se dan de alta. El radar se comprueba entero con las cifras del día. Noticias: la verificación de la fecha de la aprobación de SAFO por Ethena (18/11, no hoy).",
   "archivos": {
-    "altas.json": "d96784bae3b329db9355293678542bc632cc22dda67aedf820e660a9466aa311",
-    "cambios-radar.json": "cefa9ea303ade485a1952f1b0f21c6a8577efc56a2002223dbad533bfd3deaf6",
-    "radar-contraste-2026-12-20.json": "02a5311bedf6e0c9a01eac8865e998e97a548b31b5b3d4f53c35c3f281450b97",
+    "altas.json": "c896fd5ae2350ba568e09c289e25ae3e1db6ce6c531182aa98d2c8472eb38da5",
+    "cambios-radar.json": "d737f449e8043c992826f5e0a70a91861168047a238bf66c41d3fd82eb7d556a",
     "fuentes/lecturas-curl-pdf.json": "83a07662fbc29ffdfd60db16dfd34c7fc90a8eb39e0878e1f8f1f28a7920011b",
     "fuentes/lecturas-curl.json": "4cf3d821bbe74103b48a9762ea517a10bfbfc3783cc2799b709a794610c984e0",
     "fuentes/lecturas-noticias.json": "34a592cbda8747b043b4644a959591f5118166df515067bfdf63cf5b1dc52829",
@@ -16,17 +15,13 @@
     "fuentes/lecturas-radar-2026-12-20.json": "4b3a7b16d6de59bf449f662e3428289ea2b4352e3bc0817b51c449af640481be",
     "fuentes/lecturas-radar-buscador.json": "28b9cbfadfb76d074142891309c6d80d44b0adbb647c4d0703f0894c7a03b09d",
     "fuentes/lecturas-radar-curl.json": "016df4ce2b29967c45dd44fe6962aa1532dc800bb03e849f0920deeea6823b44",
-    "fuentes/lecturas-radar-dtcc.json": "1c4120e64ed7ca65ba325b8aa5b798db5e1fa8eaed2c103d88e51eda0e0754f4",
+    "fuentes/lecturas-radar-dtcc.json": "0ff89d7296a8e4bffc39860da3123ef663b017f88113aa42ded40b90b7e02641",
     "fuentes/lecturas-radar-manual.json": "a61f0f0ffffacdc1128e337da5d77b87f97801d61f04c0e476e5901bb91c65aa",
     "fuentes/lecturas-releidas.json": "8ae89e8284fc3232e2d85727518a201646fa5700b3db61b54f39f521a196144e"
   },
   "altas": {
     "regiones": [],
-    "plataformas": [
-      "stobox-rwa-terminal",
-      "fairmint",
-      "rcm-protocol-xmaquina"
-    ],
+    "plataformas": [],
     "ofertas": []
   },
   "actualizaciones": [
@@ -69,15 +64,9 @@
       }
     }
   },
-  "cambiosRadar": [
-    "bitwise-onchain",
-    "nexbridge",
-    "panthertrade",
-    "plume",
-    "amina-bank"
-  ],
+  "cambiosRadar": [],
   "fuentesRetiradas": [],
-  "radarComprobadoEntero": true,
+  "radarComprobadoEntero": false,
   "lecturasNoValidas": [
     {
       "id": "fairmint-edgar",
@@ -107,7 +96,7 @@
       "id": "radar-dtcc-golive",
       "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
       "http": 429,
-      "nota": "texto visible con Chromium, sin sesión"
+      "nota": "texto visible con Chromium, sin sesión, tras 15 segundos"
     },
     {
       "id": "radar-dtcc-solana",

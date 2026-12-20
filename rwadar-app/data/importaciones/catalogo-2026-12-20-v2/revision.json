@@ -1,7 +1,7 @@
 {
   "versionEsquema": 2,
-  "revisionId": "ee2f14ef-92c7-3ada-14e1-a56b45277c48",
-  "hash": "ee2f14ef92c73ada14e1a56b45277c483fecf01a00288160890257e90ea9f6f8",
+  "revisionId": "83cec4ed-1eab-c5c3-d1d9-b958320368c5",
+  "hash": "83cec4ed1eabc5c3d1d9b958320368c596d03f9d5539000db6fe6eab358a9ea6",
   "revisionAnterior": "0b4e19a8-8d0e-64f7-4a4a-627381caf146",
   "hashRevisionAnterior": "0b4e19a88d0e64f74a4a627381caf146746783f86f9ba185549038d4d17b0cf4",
   "revisionAnteriorComprobadaEnRemoto": true,
@@ -9,7 +9,7 @@
   "etiqueta": "2026-12-20",
   "fechaRadar": "2026-12-20",
   "revisionDocumental": "2026-12-20",
-  "plataformas": 184,
+  "plataformas": 181,
   "ofertas": 80,
   "colecciones": {
     "principales": 52,
@@ -20,11 +20,7 @@
   "venceTrasEl": "2026-12-23",
   "nuevasAltas": 0,
   "ofertasAltas": [],
-  "plataformasAltas": [
-    "stobox-rwa-terminal",
-    "fairmint",
-    "rcm-protocol-xmaquina"
-  ],
+  "plataformasAltas": [],
   "ofertasReleidas": [
     "bondea-laisves-59-tramo-ii",
     "franklin-fobxx-benji-us",
@@ -35,10 +31,8 @@
   "cierres": {
     "bondea-laisves-59-tramo-ii": "2027-01-01"
   },
-  "radarComprobadoEntero": true,
-  "tablasPublicas": [
-    "public.plataformas"
-  ],
+  "radarComprobadoEntero": false,
+  "tablasPublicas": [],
   "estado": "borrador",
   "aplicadoEnRemoto": false,
   "publicacionWeb": false

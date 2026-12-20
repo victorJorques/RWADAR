@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "verificadoEl": "2026-12-20",
+  "verificadoEl": "2026-12-19",
   "publicable": false,
-  "alcance": "Revisión editorial de fuentes primarias del 20/12/2026: las 410 fuentes del radar se consultaron sin sesión ese día y seguían diciendo lo que respaldan (20 por lectura a mano); entran 3 plataformas con 11 fuentes. No acredita onboarding, oferta abierta ni rentabilidad.",
+  "alcance": "Revisión editorial de fuentes primarias del 19/12/2026: las 406 fuentes del radar se consultaron sin sesión ese día y seguían diciendo lo que respaldan (24 por lectura a mano); sale 1 fuente que ya no responde, entra 1 en una plataforma que ya estaba y 1 plataforma con 3 fuentes. No acredita onboarding, oferta abierta ni rentabilidad.",
   "politicaFechaCanonica": "Las fechas canónicas de julio/agosto de 2026 se conservan. Esta capa no las rejuvenece y solo añade evidencia fechada, matices y alertas.",
   "fuentes": [
     {
@@ -11,7 +11,7 @@
       "titulo": "ADDX",
       "url": "https://addx.co/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "addx-acceso",
@@ -19,7 +19,7 @@
       "titulo": "Inside ADDX",
       "url": "https://www.addx.co/en/inside-addx/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "addx-mas",
@@ -27,7 +27,7 @@
       "titulo": "MAS Financial Institutions Directory — ADDX Pte. Ltd.",
       "url": "https://eservices.mas.gov.sg/fid/institution/detail/246926-ADDX-PTE-LTD",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "archax-web",
@@ -35,7 +35,7 @@
       "titulo": "Archax",
       "url": "https://archax.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "archax-permisos",
@@ -43,7 +43,7 @@
       "titulo": "Archax UK regulatory permissions",
       "url": "https://uk.archax.com/regulatory-permissions",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "archax-cnmv",
@@ -51,7 +51,7 @@
       "titulo": "CNMV — Archax Markets Europe, S.V., S.A.",
       "url": "https://www.cnmv.es/portal/consultas/listadoentidad?id=1&tipoent=0",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "archax-eu",
@@ -59,7 +59,7 @@
       "titulo": "Archax Markets Europe",
       "url": "https://eu.archax.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "backed-web",
@@ -67,7 +67,7 @@
       "titulo": "Backed Finance",
       "url": "https://backed.fi/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "xstocks-legal",
@@ -75,7 +75,7 @@
       "titulo": "xStocks product legal overview",
       "url": "https://docs.xstocks.fi/docs/product-legal-overview",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "blocksquare-web",
@@ -83,7 +83,7 @@
       "titulo": "Blocksquare",
       "url": "https://blocksquare.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "blocksquare-terms",
@@ -91,7 +91,7 @@
       "titulo": "Blocksquare (su documentación para socios pide iniciar sesión)",
       "url": "https://blocksquare.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "centrifuge-github",
@@ -99,7 +99,7 @@
       "titulo": "Centrifuge · Repositorio público del protocolo (README)",
       "url": "https://raw.githubusercontent.com/centrifuge/protocol/main/README.md",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "courtyard-docs",
@@ -107,7 +107,7 @@
       "titulo": "Courtyard · Documentación (qué es Courtyard)",
       "url": "https://docs.courtyard.io/courtyard",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "courtyard-terms",
@@ -115,7 +115,7 @@
       "titulo": "Courtyard terms of service",
       "url": "https://docs.courtyard.io/courtyard/logistics-and-legal/user-agreements/terms-of-service",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "figure-web",
@@ -123,7 +123,7 @@
       "titulo": "Figure",
       "url": "https://figure.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "figure-open",
@@ -131,7 +131,7 @@
       "titulo": "Figure Markets OPEN disclosures",
       "url": "https://www.figuremarkets.com/disclosures/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "figure-finra",
@@ -139,7 +139,7 @@
       "titulo": "FINRA BrokerCheck — Figure Securities, Inc.",
       "url": "https://files.brokercheck.finra.org/firm/firm_307093.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "fireblocks-web",
@@ -147,7 +147,7 @@
       "titulo": "Fireblocks",
       "url": "https://fireblocks.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "fireblocks-trust",
@@ -155,7 +155,7 @@
       "titulo": "Fireblocks Trust Company",
       "url": "https://www.fireblocks.com/trustco",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "nydfs-virtual",
@@ -163,7 +163,7 @@
       "titulo": "NYDFS virtual currency businesses",
       "url": "https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "franklin-benji",
@@ -171,7 +171,7 @@
       "titulo": "Franklin Templeton Benji",
       "url": "https://digitalassets.franklintempleton.com/benji/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "franklin-prospectus",
@@ -179,7 +179,7 @@
       "titulo": "Franklin OnChain U.S. Government Money Fund prospectus",
       "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "inx-web",
@@ -187,7 +187,7 @@
       "titulo": "INX One",
       "url": "https://inx.co/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "inx-finra",
@@ -195,7 +195,7 @@
       "titulo": "FINRA BrokerCheck — INX Securities, LLC",
       "url": "https://files.brokercheck.finra.org/firm/firm_162182.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "inx-disclosure",
@@ -203,7 +203,7 @@
       "titulo": "INX funds availability disclosure",
       "url": "https://inx.co/funds-availability-disclosure",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "lofty-web",
@@ -211,7 +211,7 @@
       "titulo": "Lofty",
       "url": "https://lofty.ai/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "lofty-terms",
@@ -219,7 +219,7 @@
       "titulo": "Lofty terms and conditions",
       "url": "https://www.lofty.ai/terms",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "maple-web",
@@ -227,7 +227,7 @@
       "titulo": "Maple Finance",
       "url": "https://maple.finance/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "maple-terms",
@@ -235,7 +235,7 @@
       "titulo": "Maple interface terms — syrupUSDC and syrupUSDT",
       "url": "https://docs.maple.finance/legal/interface-terms-of-use-syrupusdc-and-syrupusdt",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "maple-institutional",
@@ -243,7 +243,7 @@
       "titulo": "Maple Institutional",
       "url": "https://maple.finance/earn/maple-institutional",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "midas-web",
@@ -251,7 +251,7 @@
       "titulo": "Midas · índice oficial de productos (llms.txt)",
       "url": "https://midas.app/llms.txt",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "midas-mtbill",
@@ -259,7 +259,7 @@
       "titulo": "Folleto base de Midas Software GmbH aprobado por la FMA de Liechtenstein el 17/07/2026 (copia publicada por la MFSA)",
       "url": "https://www.mfsa.mt/wp-content/uploads/2026/07/Midas-Software-GmbH-Base-Prospectus-Document-dated-17-July-2026.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "midas-old-prospectus",
@@ -267,7 +267,7 @@
       "titulo": "MFSA copy of 2024 Midas base prospectus",
       "url": "https://www.mfsa.mt/wp-content/uploads/2024/11/Midas-Software-GmbH-Base-Prospectus-Document-dated-17-July-2024.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ondo-web",
@@ -275,7 +275,7 @@
       "titulo": "Ondo Finance",
       "url": "https://ondo.finance/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ondo-usdy-access",
@@ -283,7 +283,7 @@
       "titulo": "Ondo USDY eligibility",
       "url": "https://docs.ondo.finance/general-access-products/usdy/eligibility",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "openeden-web",
@@ -291,7 +291,7 @@
       "titulo": "OpenEden",
       "url": "https://openeden.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "openeden-intro",
@@ -299,7 +299,7 @@
       "titulo": "OpenEden TBILL introduction",
       "url": "https://docs.openeden.com/tbill/introduction",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "openeden-onboarding",
@@ -307,7 +307,7 @@
       "titulo": "OpenEden investor onboarding",
       "url": "https://docs.openeden.com/tbill/investor-onboarding",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "paxg-web",
@@ -315,7 +315,7 @@
       "titulo": "Pax Gold (web oficial de PAXG)",
       "url": "https://www.paxg.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "paxg-nydfs",
@@ -323,7 +323,7 @@
       "titulo": "NYDFS approval of PAX Gold",
       "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr1909051",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "reental-web",
@@ -331,7 +331,7 @@
       "titulo": "Reental",
       "url": "https://reental.co/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "reental-faq",
@@ -339,7 +339,7 @@
       "titulo": "Reental FAQ",
       "url": "https://www.reental.co/en/faqs",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "reental-emision",
@@ -347,7 +347,7 @@
       "titulo": "Reental — emisión concreta y ERIR",
       "url": "https://www.reental.co/en/corporate/reental-lanza-la-primera-emision-de-un-security-token-inmobiliario-en-espana-autorizado-por-la-cnmv",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "republic-web",
@@ -355,7 +355,7 @@
       "titulo": "Republic Europe · centro de ayuda",
       "url": "https://help.republic.com/en/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "republic-entities",
@@ -363,7 +363,7 @@
       "titulo": "FINRA · Funding portals we regulate (OpenDeal Portal LLC)",
       "url": "https://www.finra.org/about/entities-we-regulate/funding-portals-we-regulate",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "republic-finra",
@@ -371,7 +371,7 @@
       "titulo": "FINRA BrokerCheck — OpenDeal Broker LLC",
       "url": "https://files.brokercheck.finra.org/firm/firm_291387.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "securitize-web",
@@ -379,7 +379,7 @@
       "titulo": "Securitize",
       "url": "https://securitize.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "securitize-finra",
@@ -387,7 +387,7 @@
       "titulo": "FINRA BrokerCheck — Securitize Markets, LLC",
       "url": "https://files.brokercheck.finra.org/firm/firm_283256.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "spiko-web",
@@ -395,7 +395,7 @@
       "titulo": "Spiko",
       "url": "https://spiko.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "spiko-access",
@@ -403,7 +403,7 @@
       "titulo": "Spiko Web3 use case and UCITS access",
       "url": "https://www.spiko.io/use-cases/web3",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "spiko-amf",
@@ -411,7 +411,7 @@
       "titulo": "AMF GECO — fondo Spiko",
       "url": "https://geco.amf-france.org/back-office/funds/compartment/c79399",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "superstate-web",
@@ -419,7 +419,7 @@
       "titulo": "Superstate",
       "url": "https://superstate.co/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "superstate-ustb",
@@ -427,7 +427,7 @@
       "titulo": "Superstate USTB",
       "url": "https://superstate.com/assets/ustb",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "swarm-web",
@@ -435,7 +435,7 @@
       "titulo": "Swarm",
       "url": "https://docs.swarm.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "swarm-terms",
@@ -444,7 +444,7 @@
       "url": "https://docs.swarm.com/about/terms/tos",
       "primaria": true,
       "publicadaEl": "2022-05-18",
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "taurus-web",
@@ -452,7 +452,7 @@
       "titulo": "Taurus",
       "url": "https://taurushq.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "taurus-disclosure",
@@ -460,7 +460,7 @@
       "titulo": "Taurus regulatory disclosure",
       "url": "https://www.taurushq.com/legal/taurus-sa-terms/important-risk-regulatory-disclosure/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "taurus-finma",
@@ -468,7 +468,7 @@
       "titulo": "FINMA authorised banks and securities firms",
       "url": "https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/pdf/beh.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tokeny-web",
@@ -476,7 +476,7 @@
       "titulo": "Tokeny",
       "url": "https://tokeny.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tokeny-terms",
@@ -484,7 +484,7 @@
       "titulo": "Tokeny general terms of service",
       "url": "https://tokeny.com/general-terms-of-service/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tzero-web",
@@ -492,7 +492,7 @@
       "titulo": "tZERO",
       "url": "https://tzero.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tzero-company",
@@ -500,7 +500,7 @@
       "titulo": "tZERO company and regulatory entities",
       "url": "https://tzero.com/company",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tzero-finra",
@@ -508,7 +508,7 @@
       "titulo": "FINRA BrokerCheck — tZERO Securities, LLC",
       "url": "https://files.brokercheck.finra.org/firm/firm_123421.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "paxg-occ",
@@ -516,7 +516,7 @@
       "titulo": "OCC — active national trust banks",
       "url": "https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/trust-by-name.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "spiko-regafi",
@@ -524,7 +524,7 @@
       "titulo": "REGAFI (ACPR) · Spiko Finance, empresa de inversión autorizada",
       "url": "https://www.regafi.fr/pages/fiche-banque/?refine.id_referentiel=751211",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "spiko-regafi-pasaporte-es",
@@ -532,7 +532,7 @@
       "titulo": "REGAFI (ACPR) · Pasaporte de Spiko Finance hacia España",
       "url": "https://www.regafi.fr/pages/fiche-banque/?refine.id_referentiel=751211",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "spiko-cnmv-iic",
@@ -540,7 +540,7 @@
       "titulo": "CNMV · SPIKO SICAV, vehículo de inversión extranjero (n.º 2380)",
       "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "spiko-cnmv-lps",
@@ -548,7 +548,7 @@
       "titulo": "CNMV · Spiko Finance, empresa de servicios de inversión en libre prestación (n.º 5325)",
       "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "alterna-web",
@@ -556,7 +556,7 @@
       "titulo": "ALTERNA · Web (ofertas y datos de la gestora)",
       "url": "https://alterna-z.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "amundi-indice",
@@ -564,7 +564,7 @@
       "titulo": "Amundi · «Amundi extends tokenisation to index investing» (05/11/2026)",
       "url": "https://about.amundi.com/article/amundi-extends-tokenisation-index-investing",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "blackrock-hkd",
@@ -572,7 +572,7 @@
       "titulo": "BlackRock Hong Kong · BlackRock HKD Digital Liquidity Fund",
       "url": "https://www.blackrock.com/hk/en/investment-ideas/hkd-digital-liquidity-fund",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "finexity-bono",
@@ -580,7 +580,7 @@
       "titulo": "FINEXITY · Bono 2026/2030 (relación con inversores)",
       "url": "https://finexity-group.com/investor-relations/bond-2026-2030",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "finexity-terminos",
@@ -588,7 +588,7 @@
       "titulo": "FINEXITY · Hoja de términos del bono 2026/2030",
       "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "groma-reit",
@@ -596,7 +596,7 @@
       "titulo": "Groma Real Estate Trust",
       "url": "https://www.gromareit.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "groma-invertir",
@@ -604,7 +604,7 @@
       "titulo": "Groma · Invertir",
       "url": "https://invest.groma.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tohkn-emisiones",
@@ -612,7 +612,7 @@
       "titulo": "TOHKN · Emisiones de activos digitales",
       "url": "https://www.tohkn.com/en/issuances",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tohkn-condiciones",
@@ -620,7 +620,7 @@
       "titulo": "TOHKN · Términos y condiciones",
       "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "raiz-web",
@@ -628,7 +628,7 @@
       "titulo": "Raíz · Invierte en real estate tokenizado",
       "url": "https://raiz.finance/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tokeniza-web",
@@ -636,7 +636,7 @@
       "titulo": "Tokeniza · Página inicial",
       "url": "https://tokeniza.com.br/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tokeniza-invista",
@@ -644,7 +644,7 @@
       "titulo": "Tokeniza · Invista (ofertas)",
       "url": "https://tokeniza.com.br/invista/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "etherfuse-web",
@@ -652,7 +652,7 @@
       "titulo": "Etherfuse · Activos soberanos tokenizados",
       "url": "https://etherfuse.com/es",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hator-web",
@@ -660,7 +660,7 @@
       "titulo": "HATOR Securities · Mercado de capitales digitales de Latinoamérica",
       "url": "https://hatorsecurities.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "realtokn-inversores",
@@ -668,7 +668,7 @@
       "titulo": "Real Tokn · Inversores",
       "url": "https://www.realtokn.com/en/investors.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bloktok-web",
@@ -676,7 +676,7 @@
       "titulo": "Bloktok · Tokenizar activos, ahora es infraestructura",
       "url": "https://www.bloktok.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bit2me-stx-cnmv",
@@ -684,7 +684,7 @@
       "titulo": "Bit2Me · «Bit2Me STX obtiene la autorización de la CNMV para lanzar su Bolsa de Valores nativa en blockchain»",
       "url": "https://blog.bit2me.com/es/bit2me-stx-obtiene-la-autorizacion-de-la-cnmv-para-lanzar-su-bolsa-de-valores-nativa-en-blockchain/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "assetera-web",
@@ -692,7 +692,7 @@
       "titulo": "Assetera · Your gateway to invest in tokenised securities",
       "url": "https://www.assetera.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "estating-web",
@@ -700,7 +700,7 @@
       "titulo": "Estating · Fintech para inmuebles y mercados privados",
       "url": "https://www.estating.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "estating-alianza",
@@ -708,7 +708,7 @@
       "titulo": "Estating · Alianza con Reental (26/10/2026)",
       "url": "https://www.estating.com/press-releases/estating-and-reental-sign-strategic-partnership-connecting-institutional-infrastructure-and-tokenised-investment-rails",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "seturion-web",
@@ -716,7 +716,7 @@
       "titulo": "Boerse Stuttgart Group · Seturion",
       "url": "https://group.boerse-stuttgart.com/en/seturion/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "digishares-web",
@@ -724,7 +724,7 @@
       "titulo": "DigiShares · Asset Tokenization Platform",
       "url": "https://digishares.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ctrlalt-web",
@@ -732,7 +732,7 @@
       "titulo": "Ctrl Alt · Institutional-Grade Tokenization Infrastructure",
       "url": "https://ctrl-alt.co/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "digift-comunicado-hines",
@@ -740,7 +740,7 @@
       "titulo": "DigiFT · Comunicado con Hines (03/02/2026)",
       "url": "https://www.prnewswire.com/news-releases/digift-collaborates-with-hines-to-bring-tokenized-access-to-institutionalquality-global-real-estate-302678381.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "sdax-listados",
@@ -748,7 +748,7 @@
       "titulo": "SDAX · Listings",
       "url": "https://www.sdax.co/listings/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "terazo-web",
@@ -756,7 +756,7 @@
       "titulo": "Terazo · Asset Tokenization Platform",
       "url": "https://www.terazo.network/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "terazo-oryx",
@@ -764,7 +764,7 @@
       "titulo": "Terazo · Invest in Oryx",
       "url": "https://www.terazo.network/invest-in-oryx",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tokinvest-vara",
@@ -772,7 +772,7 @@
       "titulo": "VARA · Registro público: Tokinvest DMCC",
       "url": "https://www.vara.ae/en/licenses-and-register/public-register/tokinvest-dmcc/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tokinvest-web",
@@ -780,7 +780,7 @@
       "titulo": "Tokinvest · Tokenise with us",
       "url": "https://tokinvest.capital/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "prypco-mint",
@@ -788,7 +788,7 @@
       "titulo": "PRYPCO Mint · Cómo invertir en inmuebles tokenizados",
       "url": "https://help.prypco.com/mint/en/articles/13627737-how-to-invest-in-tokenized-real-estate-on-prypco-mint",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "oaksvale-web",
@@ -796,7 +796,7 @@
       "titulo": "Oaksvale · Tokenized African Real Estate",
       "url": "https://oaksvale.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "cradle-web",
@@ -804,7 +804,7 @@
       "titulo": "Cradle · On-chain real-world assets for Africa",
       "url": "https://cradlemarkets.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "shard-web",
@@ -812,7 +812,7 @@
       "titulo": "Shard · A new way to own",
       "url": "https://shard.africa/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "luxivana-web",
@@ -820,7 +820,7 @@
       "titulo": "Luxivana · Tokenised Assets & Investment Infrastructure",
       "url": "https://www.luxivana.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tangiblex-web",
@@ -828,7 +828,7 @@
       "titulo": "TangibleX · Marketplace",
       "url": "https://www.tangiblex.com.au/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "caliber-nota",
@@ -836,7 +836,7 @@
       "titulo": "Caliber · Tokenización de tres ofertas inmobiliarias más",
       "url": "https://www.caliberco.com/caliber-goes-live-with-tokenization-of-three-more-real-estate-offerings/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "okxice-nota",
@@ -844,7 +844,7 @@
       "titulo": "OKX · «24/7 Securities Trading Arrives on OKXICE»",
       "url": "https://www.okx.com/en-eu/learn/okxice-tsv-launch-going-live",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "libeara-web",
@@ -852,7 +852,7 @@
       "titulo": "Libeara · Redesigning Capital Markets, On-Chain",
       "url": "https://libeara.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "libeara-ultra",
@@ -860,7 +860,7 @@
       "titulo": "Libeara · «FundBridge and Libeara Launch Regulated Tokenised Treasury Fund on Avalanche»",
       "url": "https://libeara.com/fundbridge-and-libeara-launch-regulated-tokenised-treasury-fund-on-avalanche/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "obligate-web",
@@ -868,7 +868,7 @@
       "titulo": "Obligate · Enabling Digital Securities",
       "url": "https://www.obligate.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "obligate-otfy",
@@ -876,7 +876,7 @@
       "titulo": "Obligate · oTFY (Trade Finance Yield)",
       "url": "https://www.obligate.com/otfy",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "colb-web",
@@ -884,7 +884,7 @@
       "titulo": "Colb · Página inicial",
       "url": "https://www.colb.finance/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "colb-canp",
@@ -892,7 +892,7 @@
       "titulo": "Colb · Colb Anthropic Token (CANP)",
       "url": "https://www.colb.finance/canp",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "m3sixty-mmf",
@@ -900,7 +900,7 @@
       "titulo": "M3Sixty · M3Sixty OnChain US Government Money Market Fund",
       "url": "https://m3sixtyfunds.com/u-s-government-mmf/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hastra-wylds",
@@ -908,7 +908,7 @@
       "titulo": "Hastra · What is wYLDS?",
       "url": "https://help.hastra.io/wylds/what-is-wylds",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hastra-prime",
@@ -916,7 +916,7 @@
       "titulo": "Hastra · What is PRIME (Staked wYLDS)?",
       "url": "https://help.hastra.io/prime/what-is-prime-%28staked-wylds%29",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "backpack-socios",
@@ -924,7 +924,7 @@
       "titulo": "Backpack · The infrastructure for tokenized equities",
       "url": "https://wallet.backpack.exchange/tokenized-stocks/partners",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "backpack-acciones",
@@ -932,7 +932,7 @@
       "titulo": "Backpack · Stocks onchain",
       "url": "https://wallet.backpack.exchange/tokenized-stocks",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "onre-docs",
@@ -940,7 +940,7 @@
       "titulo": "OnRe · OnRe Tokenized Reinsurance (ONyc)",
       "url": "https://docs.onre.finance/introduction/onre-tokenized-reinsurance-onyc",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "onre-app",
@@ -948,7 +948,7 @@
       "titulo": "OnRe · Interfaz pública",
       "url": "https://app.onre.finance/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hwk-anleihe",
@@ -956,7 +956,7 @@
       "titulo": "HWK 1365 · Die HWK 1365 Zukunftsanleihe",
       "url": "https://www.hwk1365.de/anleihe/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hwk-wib",
@@ -964,7 +964,7 @@
       "titulo": "HWK 1365 SE · Wertpapier-Informationsblatt (20/10/2026)",
       "url": "https://www.hwk1365.de/wp-content/uploads/2026/11/HWK1365SE_Wertpapier-Informationsblatt.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hsbc-classsd",
@@ -972,7 +972,7 @@
       "titulo": "HSBC Hong Kong · «HSBC RedCoin expands into wealth with tokenised fund access» (19/11/2026)",
       "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "daiwa-st",
@@ -980,7 +980,7 @@
       "titulo": "Daiwa Securities · ST（セキュリティ・トークン）",
       "url": "https://www.daiwa.jp/products/securitytoken/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "sfc-vatp-licenciadas",
@@ -988,7 +988,7 @@
       "titulo": "SFC · List of licensed virtual asset trading platforms",
       "url": "https://www.sfc.hk/en/Welcome-to-the-Fintech-Contact-Point/Virtual-assets/Virtual-asset-trading-platforms-operators/Lists-of-virtual-asset-trading-platforms",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "osl-tkusd",
@@ -996,7 +996,7 @@
       "titulo": "OSL · Taikang Kaitai USD Money Market Fund",
       "url": "https://www.osl.com/hk-en/bits/article/osl-taikang-kaitai-usd-money-market-fund",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "osl-tkusd-faq",
@@ -1004,7 +1004,7 @@
       "titulo": "OSL · Taikang Kaitai USD Money Market Fund: introducción y preguntas",
       "url": "https://www.osl.com/hk-en/support/taikang-kaitai-usd-money-market-fund---introduction-faqs",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "conda-devolo",
@@ -1012,7 +1012,7 @@
       "titulo": "CONDA · devolo solutions GmbH – Anleihe",
       "url": "https://conda-capital.com/campaign/devolo-solutions-anleihe/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "nyala-registro",
@@ -1020,7 +1020,7 @@
       "titulo": "NYALA · registro de criptovalores (eWpG)",
       "url": "https://www.nyala.de/en/products/electronic-securities",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "onex-oportunidades",
@@ -1028,7 +1028,7 @@
       "titulo": "1exchange · Explore Investment Opportunities",
       "url": "https://www.1x.exchange/investment-opportunities",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "pruv-regulatorio",
@@ -1036,7 +1036,7 @@
       "titulo": "Pruv · Regulatory Framework",
       "url": "https://pruv.gitbook.io/documentation/regulatory-framework",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "pruv-productos",
@@ -1044,7 +1044,7 @@
       "titulo": "Pruv · productos",
       "url": "https://app.pruv.finance/product",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "atlantida-emisiones",
@@ -1052,7 +1052,7 @@
       "titulo": "Banco Atlántida El Salvador · Emisiones de activos digitales",
       "url": "https://www.bancoatlantida.com.sv/emisiones/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "atlantida-t40",
@@ -1060,7 +1060,7 @@
       "titulo": "Leasing Atlántida · Aviso de oferta pública de activos digitales ALDT001-T40 (13/11/2026)",
       "url": "https://www.bancoatlantida.com.sv/utils/docs/emisiones/20261112_ANUNCIO_OFERTA_PUBLICA_LEASING_T40.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bondea-proyectos",
@@ -1068,7 +1068,7 @@
       "titulo": "Bondea · Proyectos de inversión",
       "url": "https://bondea.lt/lt/projektai",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bondea-duk",
@@ -1076,7 +1076,7 @@
       "titulo": "Bondea · Preguntas frecuentes",
       "url": "https://bondea.lt/lt/duk",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "axiology-web",
@@ -1084,7 +1084,7 @@
       "titulo": "Axiology · Capital Markets Made Easy",
       "url": "https://www.axiologyfinance.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "marketnode-web",
@@ -1092,7 +1092,7 @@
       "titulo": "Marketnode · Digital market infrastructure",
       "url": "https://www.marketnode.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "mas-marketnode",
@@ -1100,7 +1100,7 @@
       "titulo": "MAS · Financial Institutions Directory · Marketnode Pte. Ltd.",
       "url": "https://eservices.mas.gov.sg/fid/institution/detail/429075-MARKETNODE-PTE-LTD",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "winvesta-web",
@@ -1108,7 +1108,7 @@
       "titulo": "winvesta · Alternative Assets. Für alle.",
       "url": "https://www.winvesta.de/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "winvesta-faq",
@@ -1116,7 +1116,7 @@
       "titulo": "winvesta · Häufig gestellte Fragen",
       "url": "https://www.winvesta.de/faq/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "schindlersx-marketplace",
@@ -1124,7 +1124,7 @@
       "titulo": "SchindlersX · Marketplace",
       "url": "https://schindlersx.io/browse-by-project",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "schindlersx-about",
@@ -1132,7 +1132,7 @@
       "titulo": "SchindlersX · About",
       "url": "https://schindlersx.io/about",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "schindlersx-silverbits",
@@ -1140,7 +1140,7 @@
       "titulo": "SchindlersX · SilverBits SLVR",
       "url": "https://schindlersx.io/silverbits",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "vara-stake",
@@ -1148,7 +1148,7 @@
       "titulo": "VARA · Registro público · Stake RWA FZE",
       "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "stake-tokenized",
@@ -1156,7 +1156,7 @@
       "titulo": "Stake · Tokenized Properties",
       "url": "https://getstake.com/tokenized",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "stake-riesgos",
@@ -1164,7 +1164,7 @@
       "titulo": "Stake · Riesgos de los inmuebles tokenizados",
       "url": "https://getstake.com/legal/key-risks/tokenized-properties",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "vara-scintilla",
@@ -1172,7 +1172,7 @@
       "titulo": "VARA · Registro público · Scintilla Network FZE",
       "url": "https://www.vara.ae/en/licenses-and-register/public-register/scintilla-network-fze/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "scintilla-web",
@@ -1180,7 +1180,7 @@
       "titulo": "Scintilla Network",
       "url": "https://www.scintillanetwork.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "scintilla-greatx",
@@ -1188,7 +1188,7 @@
       "titulo": "Scintilla Network · GreatX",
       "url": "https://www.scintillanetwork.com/greatx",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bafin-21x",
@@ -1196,7 +1196,7 @@
       "titulo": "BaFin · Base de datos de entidades · 21X AG",
       "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=162185",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "21x-web",
@@ -1204,7 +1204,7 @@
       "titulo": "21X",
       "url": "https://21x.eu/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "21x-regulacion",
@@ -1212,7 +1212,7 @@
       "titulo": "21X · Regulatory",
       "url": "https://21x.eu/regulatory",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "nomura-st",
@@ -1220,7 +1220,7 @@
       "titulo": "Nomura Securities · Security tokens inmobiliarios",
       "url": "https://www.nomura.co.jp/sto/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hausera-web",
@@ -1228,7 +1228,7 @@
       "titulo": "Hausera · portada",
       "url": "https://hausera.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hausera-oportunidades",
@@ -1236,7 +1236,7 @@
       "titulo": "Hausera · Oportunidades",
       "url": "https://hausera.io/oportunidades/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hausera-terms",
@@ -1244,7 +1244,7 @@
       "titulo": "Hausera · Condiciones generales (HOLDTX SPAIN, S.L.)",
       "url": "https://hausera.io/terms/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "cnmv-ursus3",
@@ -1252,7 +1252,7 @@
       "titulo": "CNMV · Ursus-3 Capital A.V., emisiones inscritas como ERIR",
       "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A86796182&lang=es",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hausera-c16-emision",
@@ -1260,7 +1260,7 @@
       "titulo": "Hausera · documento de emisión de su proyecto en preventa",
       "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "token-city-cnmv-esi",
@@ -1268,7 +1268,7 @@
       "titulo": "CNMV · Empresas de servicios de inversión · Token City European Exchange, A.V., S.A.",
       "url": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A25988981&lang=es",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "token-city-cnmv-erir",
@@ -1276,7 +1276,7 @@
       "titulo": "CNMV · Entidad responsable del registro de valores basados en TRD (ERIR) · Token City European Exchange",
       "url": "https://api.cnmv.es/portal/Consultas/esi/erir_esi?nif=A25988981",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "progmat-web",
@@ -1284,7 +1284,7 @@
       "titulo": "Progmat · Plataforma de activos digitales",
       "url": "https://progmat.co.jp/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "progmat-concept",
@@ -1292,7 +1292,7 @@
       "titulo": "Progmat · Concept (cifras de valores tokenizados)",
       "url": "https://progmat.co.jp/concept/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "progmat-about",
@@ -1300,7 +1300,7 @@
       "titulo": "Progmat · About Us",
       "url": "https://progmat.co.jp/en/about/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tribe-vara",
@@ -1308,7 +1308,7 @@
       "titulo": "VARA · Registro público · Tribe Tokenisation FZE",
       "url": "https://www.vara.ae/en/licenses-and-register/public-register/tribe-tokenisation-fze/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tribe-web",
@@ -1316,7 +1316,7 @@
       "titulo": "Tribe",
       "url": "https://tribeinvest.co/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tribe-qatar",
@@ -1324,7 +1324,7 @@
       "titulo": "Tribe · Tribe Qatar",
       "url": "https://tribeinvest.co/tribe-qatar",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tribe-qfc-dal",
@@ -1332,7 +1332,7 @@
       "titulo": "QFC · Digital Assets Lab · Participantes",
       "url": "https://www.qfc.qa/en/digital-ai-and-technology/digital-assets-lab/dal-participants/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "synthesys-web",
@@ -1340,7 +1340,7 @@
       "titulo": "Synthesys",
       "url": "https://www.synthesys.co/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "synthesys-wisdomtree",
@@ -1348,7 +1348,7 @@
       "titulo": "Synthesys · Nota sobre los fondos tokenizados de WisdomTree en Singapur (PR Newswire)",
       "url": "https://www.prnewswire.com/news-releases/synthesys-announces-collaboration-with-wisdomtree-following-registration-of-three-tokenized-funds-in-singapore-302940804.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "streamex-gldy",
@@ -1356,7 +1356,7 @@
       "titulo": "Streamex · GLDY",
       "url": "https://www.streamex.com/gldy/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "streamex-web",
@@ -1364,7 +1364,7 @@
       "titulo": "Streamex · Aviso legal de GLDY (pie de la web)",
       "url": "https://www.streamex.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "streamex-equitytrust",
@@ -1372,7 +1372,7 @@
       "titulo": "Streamex · GLDY con Equity Trust (IRA)",
       "url": "https://www.streamex.com/equitytrust/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "dtcc-golive",
@@ -1380,7 +1380,7 @@
       "titulo": "DTCC · DTCC Tokenization Service Goes Live",
       "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "dtcc-solana",
@@ -1388,7 +1388,7 @@
       "titulo": "DTCC · DTCC Tokenization Service to Connect with Solana",
       "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "investax-web",
@@ -1396,7 +1396,7 @@
       "titulo": "InvestaX",
       "url": "https://investax.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ursus-3-capital-cnmv-esi",
@@ -1404,7 +1404,7 @@
       "titulo": "CNMV · Empresas de servicios de inversión · URSUS-3 Capital, A.V., S.A.",
       "url": "https://www.cnmv.es/portal/consultas/esi/esis?nif=A86796182&lang=es",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ursus-3-capital-cnmv-erir",
@@ -1412,7 +1412,7 @@
       "titulo": "CNMV · Entidad responsable del registro de valores basados en TRD (ERIR) · URSUS-3 Capital",
       "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?lang=es&nif=A86796182",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "reental-incidente-18-nov",
@@ -1420,7 +1420,7 @@
       "titulo": "Reental · Informe sobre el incidente de seguridad del 18 de noviembre",
       "url": "https://www.reental.co/corporate/incidente-seguridad-18-noviembre-2026",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "prypco-mint-mercado",
@@ -1428,7 +1428,7 @@
       "titulo": "PRYPCO Mint · Is the marketplace always available?",
       "url": "https://help.prypco.com/mint/en/articles/13774709-is-the-marketplace-always-available",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tokai-tokyo-sto",
@@ -1436,7 +1436,7 @@
       "titulo": "Tokai Tokyo Securities · valores inmobiliarios tokenizados",
       "url": "https://www.tokaitokyo.co.jp/sto/index.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tokai-tokyo-fsa-registro",
@@ -1444,7 +1444,7 @@
       "titulo": "FSA de Japón · Registro de intermediarios financieros (金融商品取引業者登録一覧, 31/10/2026)",
       "url": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "edinet-dsquare-shinsapporo-registro",
@@ -1452,7 +1452,7 @@
       "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
       "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "minos-cnmv-esi",
@@ -1460,7 +1460,7 @@
       "titulo": "CNMV · Empresas de servicios de inversión · Minos Securities, A.V., S.A.",
       "url": "https://www.cnmv.es/portal/consultas/esi/esis?lang=es&nif=A23875529",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "minos-cnmv-erir",
@@ -1468,7 +1468,7 @@
       "titulo": "CNMV · Entidad responsable del registro de valores basados en TRD (ERIR) · Minos Securities",
       "url": "https://www.cnmv.es/portal/consultas/esi/erir_esi?nif=A23875529",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "minos-web",
@@ -1476,7 +1476,7 @@
       "titulo": "Minos Securities",
       "url": "https://minos-securities.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "360x-esma",
@@ -1484,7 +1484,7 @@
       "titulo": "ESMA · Infraestructuras de mercado DLT autorizadas (régimen piloto) · 360X AG",
       "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "lise-esma",
@@ -1492,7 +1492,7 @@
       "titulo": "ESMA · Infraestructuras de mercado DLT autorizadas (régimen piloto) · LISE SA",
       "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "lise-portada",
@@ -1500,7 +1500,7 @@
       "titulo": "Lise · Lightning Stock Exchange",
       "url": "https://www.lise.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "lise-web",
@@ -1508,7 +1508,7 @@
       "titulo": "Lise · Unified market infrastructure",
       "url": "https://www.lise.com/en/about/unified-market-infrastructure",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "csd-prague-esma",
@@ -1516,7 +1516,7 @@
       "titulo": "ESMA · Infraestructuras de mercado DLT autorizadas (régimen piloto) · CSD Prague",
       "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "csd-prague-web",
@@ -1524,7 +1524,7 @@
       "titulo": "Centrální depozitář cenných papírů (CSD Prague)",
       "url": "https://www.cdcp.cz/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "csd-prague-dlt-dos-anos",
@@ -1532,7 +1532,7 @@
       "titulo": "CSD Prague · Dos años del registro DLT (23/11/2026)",
       "url": "https://www.cdcp.cz/dva-roky-dlt-evidence-centralni-depozitar-eviduje-cenne-papiry-za-pul-miliardy-korun-jeho-technologii-vyuzila-i-cnb/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "csd-prague-dlt-majitel",
@@ -1540,7 +1540,7 @@
       "titulo": "CSD Prague · Cuenta de titular en el registro DLT",
       "url": "https://www.cdcp.cz/dlt/majitel/informace-o-majetkovem-uctu-v-dlt/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bitfinex-securities-web",
@@ -1548,7 +1548,7 @@
       "titulo": "Bitfinex Securities",
       "url": "https://www.bitfinex.com/securities/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bitfinex-securities-about",
@@ -1556,7 +1556,7 @@
       "titulo": "Bitfinex Securities · Sobre nosotros",
       "url": "https://www.bitfinex.com/securities/about",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bitfinex-securities-terminos-aifc",
@@ -1564,7 +1564,7 @@
       "titulo": "Bitfinex Securities · Términos de servicio (AIFC)",
       "url": "https://www.bitfinex.com/legal/securities/AIFC/terms/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bitfinex-securities-terminos-sv",
@@ -1572,7 +1572,7 @@
       "titulo": "Bitfinex Securities · Términos de servicio (El Salvador)",
       "url": "https://www.bitfinex.com/legal/securities/El-Salvador/terms/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "nexbridge-emisiones",
@@ -1580,7 +1580,7 @@
       "titulo": "NexBridge · Emisiones",
       "url": "https://sv.nexbridge.finance/issuances",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "nexbridge-faq",
@@ -1588,7 +1588,7 @@
       "titulo": "NexBridge · Preguntas frecuentes",
       "url": "https://pre.nexbridge.io/es/faq",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kraken-cnmv-libre-prestacion",
@@ -1596,7 +1596,7 @@
       "titulo": "CNMV · ESI del EEE en libre prestación · Payward Europe Digital Solutions (CY) Limited",
       "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=4474",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kraken-eu-xstocks",
@@ -1604,7 +1604,7 @@
       "titulo": "Kraken UE · xStocks",
       "url": "https://eu.kraken.com/xstocks",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kraken-xstocks-canje",
@@ -1612,7 +1612,7 @@
       "titulo": "xStocks · Exchange your bStocks for xStocks (30/11/2026)",
       "url": "https://xstocks.fi/news/exchange-your-bstocks-for-xstocks",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kraken-canje-condiciones",
@@ -1620,7 +1620,7 @@
       "titulo": "Kraken · bStocks-to-xStocks Exchange Offer · condiciones oficiales",
       "url": "https://www.kraken.com/legal/bstocks-to-xstocks-exchange-offer",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kucoin-anuncio-xstocks",
@@ -1628,7 +1628,7 @@
       "titulo": "KuCoin · KuCoin Spot listará acciones tokenizadas: GOOGLX, SPYX, QQQX, SNDKX y MUX (01/12/2026)",
       "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kucoin-condiciones",
@@ -1636,7 +1636,7 @@
       "titulo": "KuCoin · Terms of Use",
       "url": "https://www.kucoin.com/legal/terms-of-use",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kucoin-eu-web",
@@ -1644,7 +1644,7 @@
       "titulo": "KuCoin EU",
       "url": "https://www.kucoin.eu/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "chinaamc-sfc-26pr174",
@@ -1652,7 +1652,7 @@
       "titulo": "SFC · SFC approves first-ever secondary trading of tokenised public funds (26/10/2026)",
       "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR174",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "chinaamc-fondo-usd",
@@ -1660,7 +1660,7 @@
       "titulo": "ChinaAMC (HK) · ChinaAMC USD Digital Money Market Fund (Tokenized Class (Primary and Secondary))",
       "url": "https://www.chinaamc.com.hk/detail?fundId=FUSDDMMF&fundName=ChinaAMC-USD-Digital-Money-Market-Fund-%28Tokenized-Class-%28Primary-and-Secondary%29%29",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "chinaamc-web",
@@ -1668,7 +1668,7 @@
       "titulo": "ChinaAMC (Hong Kong)",
       "url": "https://www.chinaamc.com.hk/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "panthertrade-sfc-registro",
@@ -1676,7 +1676,7 @@
       "titulo": "SFC · Public Register · Panthertrade (Hong Kong) Limited (BUY578)",
       "url": "https://apps.sfc.hk/publicregWeb/corp/BUY578/details",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "panthertrade-web",
@@ -1684,7 +1684,7 @@
       "titulo": "PantherTrade",
       "url": "https://www.panthertrade.com/en",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "panthertrade-cumfu",
@@ -1692,7 +1692,7 @@
       "titulo": "PantherTrade · CUMFU/USD · ChinaAMC USD Digital Money Market Fund Tokenized Class",
       "url": "https://www.panthertrade.com/en/markets/CUMFUUSD-CC/profile",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "panthertrade-camff",
@@ -1700,7 +1700,7 @@
       "titulo": "PantherTrade · CAMFF/HKD · ChinaAMC HKD Digital Money Market Fund Tokenized Class",
       "url": "https://www.panthertrade.com/en/markets/CAMFFHKD-CC/profile",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "polymesh-confidencial",
@@ -1708,7 +1708,7 @@
       "titulo": "Polymesh · Developer Portal · Confidential Assets",
       "url": "https://developers.polymesh.network/confidential-assets/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "polymesh-nota-polymath",
@@ -1716,7 +1716,7 @@
       "titulo": "Polymath · Polymath Launches Confidential Assets (PR Newswire, 01/12/2026)",
       "url": "https://www.prnewswire.com/news-releases/polymath-launches-confidential-assets-enabling-privacy-preserving-settlement-of-tokenized-assets-on-its-public-blockchain-302953666.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "reality-web",
@@ -1724,7 +1724,7 @@
       "titulo": "Reality · Bringing Global Stocks Onchain",
       "url": "https://realityfinance.xyz/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "alpaca-blog-finra",
@@ -1732,7 +1732,7 @@
       "titulo": "Alpaca · FINRA aprueba la custodia y compensación de valores digitales (02/12/2026)",
       "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "alpaca-disclosures",
@@ -1740,7 +1740,7 @@
       "titulo": "Alpaca · Avisos legales y acuerdos",
       "url": "https://alpaca.markets/disclosures",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "finra-alpaca",
@@ -1748,7 +1748,7 @@
       "titulo": "FINRA BrokerCheck · Alpaca Securities LLC (CRD 288202)",
       "url": "https://brokercheck.finra.org/firm/summary/288202",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "sharegain-web",
@@ -1756,7 +1756,7 @@
       "titulo": "Sharegain · Préstamo de valores como servicio",
       "url": "https://www.sharegain.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "da-sharegain",
@@ -1764,7 +1764,7 @@
       "titulo": "Digital Asset · Sharegain y Digital Asset, préstamo de valores tokenizados (02/12/2026)",
       "url": "https://blog.digitalasset.com/press-release/sharegain-and-digital-asset-partner-to-advance-securities-lending",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "finra-sharegain",
@@ -1772,7 +1772,7 @@
       "titulo": "FINRA BrokerCheck · Sharegain Securities Inc. (CRD 318555)",
       "url": "https://brokercheck.finra.org/firm/summary/318555",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "stokr-web",
@@ -1780,7 +1780,7 @@
       "titulo": "STOKR",
       "url": "https://stokr.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "stokr-featured",
@@ -1788,7 +1788,7 @@
       "titulo": "STOKR · Valores digitales",
       "url": "https://stokr.io/featured-assets",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "stokr-licencias",
@@ -1796,7 +1796,7 @@
       "titulo": "STOKR · Comunicados y aviso legal",
       "url": "https://stokr.io/press-releases",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "plume-web",
@@ -1804,7 +1804,7 @@
       "titulo": "Plume",
       "url": "https://plume.org/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "plume-vaults",
@@ -1812,7 +1812,7 @@
       "titulo": "Plume · Bóvedas",
       "url": "https://app.plume.org/vaults",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "plume-binance",
@@ -1820,7 +1820,7 @@
       "titulo": "Plume · Bóvedas en Binance Wallet (30/11/2026)",
       "url": "https://www.plume.org/blog/plume-expands-institutional-rwa-access-through-binance-wallet",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bitwise-pplus",
@@ -1828,7 +1828,7 @@
       "titulo": "Bitwise Onchain Solutions · Bóveda PPLUS",
       "url": "https://onchain.bitwiseinvestments.com/vaults/pplus",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "redstone-web",
@@ -1836,7 +1836,7 @@
       "titulo": "RedStone",
       "url": "https://www.redstone.finance/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "redstone-mtbill",
@@ -1844,7 +1844,7 @@
       "titulo": "RedStone · Settle para el reembolso inmediato de mTBILL de Midas",
       "url": "https://www.redstone.finance/blog/redstone-settle-powers-instant-redemptions-for-midass-mtbill/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "brickken-web",
@@ -1852,7 +1852,7 @@
       "titulo": "Brickken",
       "url": "https://www.brickken.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "brickken-live",
@@ -1860,7 +1860,7 @@
       "titulo": "Brickken · Tokenizaciones en marcha",
       "url": "https://www.brickken.com/live-tokenizations",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hokenfi-web",
@@ -1868,7 +1868,7 @@
       "titulo": "HokenFi",
       "url": "https://hokenfi.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tokenone-web",
@@ -1876,7 +1876,7 @@
       "titulo": "TokenOne",
       "url": "https://tokenone.com.br/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "mas-icsg",
@@ -1884,7 +1884,7 @@
       "titulo": "MAS · Directorio de entidades financieras · IC SG Pte. Ltd.",
       "url": "https://eservices.mas.gov.sg/fid/institution/detail/218349-IC-SG-PTE-LTD",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "lofty-dfi",
@@ -1892,7 +1892,7 @@
       "titulo": "DFI de Washington · Lofty AI, Inc. · Pliego de cargos S-22-3480-26-SC01 (13/11/2026)",
       "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "redswan-web",
@@ -1900,7 +1900,7 @@
       "titulo": "RedSwan · Portada y avisos legales",
       "url": "https://redswan.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "finra-redswan",
@@ -1908,7 +1908,7 @@
       "titulo": "FINRA BrokerCheck · RedSwan Markets, LLC (CRD 322259)",
       "url": "https://brokercheck.finra.org/firm/summary/322259",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "dreyfus-bclxx",
@@ -1916,7 +1916,7 @@
       "titulo": "Dreyfus · BNY Dreyfus On-Chain Liquidity Fund (BCLXX)",
       "url": "https://www.dreyfus.com/products/mm/fund/bny-dreyfus-on-chain-liquidity-fund.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hkma-cmudap",
@@ -1924,7 +1924,7 @@
       "titulo": "HKMA · Lanzamiento de CMU Digital Asset Platform (25/11/2026)",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "cmuomniclear-web",
@@ -1932,7 +1932,7 @@
       "titulo": "CMU OmniClear · Portada",
       "url": "https://www.cmuomniclear.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "nuva-web",
@@ -1940,7 +1940,7 @@
       "titulo": "NUVA · Portada",
       "url": "https://nuva.finance/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "animoca-nuva",
@@ -1948,7 +1948,7 @@
       "titulo": "Animoca Brands · Colaboración con Franklin Templeton para NUVA (09/10/2026)",
       "url": "https://www.animocabrands.com/announcement/animoca-brands-and-franklin-templeton-collaborate-to-expand-institutional-access-to-tokenized-investments",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "komainu-web",
@@ -1956,7 +1956,7 @@
       "titulo": "Komainu · Portada",
       "url": "https://www.komainu.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "komainu-about",
@@ -1964,7 +1964,7 @@
       "titulo": "Komainu · Quiénes somos",
       "url": "https://www.komainu.com/about",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "aviva-digital",
@@ -1972,7 +1972,7 @@
       "titulo": "Aviva Investors · Clase tokenizada del Sterling Liquidity Fund (26/10/2026)",
       "url": "https://www.avivainvestors.com/en-gb/about/company-news/2026/10/aviva-investors-launches-tokenised-share-class-for-sterling-liquidity-fund/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "caceis-quienes",
@@ -1980,7 +1980,7 @@
       "titulo": "CACEIS · Quiénes somos",
       "url": "https://www.caceis.com/who-we-are/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "caceis-web",
@@ -1988,7 +1988,7 @@
       "titulo": "CACEIS · Portada (EURXT)",
       "url": "https://www.caceis.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tangany-web",
@@ -1996,7 +1996,7 @@
       "titulo": "Tangany · Portada",
       "url": "https://www.tangany.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tangany-imprint",
@@ -2004,7 +2004,7 @@
       "titulo": "Tangany · Aviso legal",
       "url": "https://www.tangany.com/imprint",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "cashlink-web",
@@ -2012,7 +2012,7 @@
       "titulo": "Cashlink · Portada",
       "url": "https://cashlink.de/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "cashlink-imprint",
@@ -2020,7 +2020,7 @@
       "titulo": "Cashlink · Aviso legal",
       "url": "https://cashlink.de/en/imprint",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "nexbridge-rid-da",
@@ -2028,7 +2028,7 @@
       "titulo": "NexBridge · Documento de información (RID) de la serie de acciones, índices y carteras",
       "url": "https://sv.nexbridge.finance/issuances/RID%20(ENG)%20-%20DA%20Series%20Apr%202026.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "luxivana-premium",
@@ -2036,7 +2036,7 @@
       "titulo": "Luxivana · Acceso mayorista (25 Hardy Street, North Bondi, Fund 1)",
       "url": "https://www.luxivana.com/premium-access",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "axiology-orchestrate",
@@ -2044,7 +2044,7 @@
       "titulo": "Axiology · Acuerdo con Orchestrate Funds para colocar fondos y bonos entre profesionales (14/10/2026)",
       "url": "https://www.axiologyfinance.com/post/axiology-orchestrate-funds-bond-placement-partnership",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "axiology-appia",
@@ -2052,7 +2052,7 @@
       "titulo": "Axiology · Convocatoria de un consorcio para Appia, del Eurosistema (06/12/2026)",
       "url": "https://www.axiologyfinance.com/post/join-appia-tokenised-securities-consortium",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "oztokenize-web",
@@ -2060,7 +2060,7 @@
       "titulo": "OZTokenize · Australian asset tokenisation",
       "url": "https://oztokenize.com.au/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ondo-stocks-eligibility",
@@ -2068,7 +2068,7 @@
       "titulo": "Ondo Stocks eligibility",
       "url": "https://docs.ondo.finance/ondo-stocks/eligibility",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "dbs-mas",
@@ -2076,7 +2076,7 @@
       "titulo": "MAS · Financial Institutions Directory · DBS Bank Ltd.",
       "url": "https://eservices.mas.gov.sg/fid/institution/detail/166-DBS-BANK-LTD",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "norvault-ampliacion",
@@ -2084,7 +2084,7 @@
       "titulo": "NORVAULT AG · comunicado del 20/11/2026: amplía la oferta de Bacon Series 001 hasta el 11/12/2026 (copia de GlobeNewswire en Via Ritzau)",
       "url": "https://via.ritzau.dk/pressemeddelelse/15301719/norvault?publisherId=90446&lang=en",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "norvault-lanzamiento",
@@ -2092,7 +2092,7 @@
       "titulo": "NORVAULT AG · comunicado del 05/10/2026: lanza Bacon Series 001 (copia de GlobeNewswire en Yahoo Finanzas)",
       "url": "https://uk.finance.yahoo.com/news/norvault-ag-launches-bacon-series-060600347.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "norvault-gleif",
@@ -2100,7 +2100,7 @@
       "titulo": "GLEIF · registro LEI de Norvault AG (254900QHVFHX36BTQL05)",
       "url": "https://api.gleif.org/api/v1/lei-records/254900QHVFHX36BTQL05",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bafin-bmcp",
@@ -2108,7 +2108,7 @@
       "titulo": "BaFin · base de datos de empresas · BMCP GmbH (Wertpapierinstitut)",
       "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=155626",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bafin-cashlink",
@@ -2116,7 +2116,7 @@
       "titulo": "BaFin · Base de datos de empresas · CASHLINK Technologies GmbH",
       "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=160302",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bafin-tangany",
@@ -2124,7 +2124,7 @@
       "titulo": "BaFin · Base de datos de empresas · Tangany GmbH",
       "url": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=157349",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "goro-web",
@@ -2132,7 +2132,7 @@
       "titulo": "GORO · Portada",
       "url": "https://goro.id/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "goro-mercado",
@@ -2140,7 +2140,7 @@
       "titulo": "GORO · Marketplace",
       "url": "https://goro.id/en/marketplace",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "goro-nosotros",
@@ -2148,7 +2148,7 @@
       "titulo": "GORO · About us (quién opera la web)",
       "url": "https://goro.id/en/about-us",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ojk-ptijk-2026",
@@ -2156,7 +2156,7 @@
       "titulo": "OJK · Comunicado SP 29 del 05/02/2026, reunión anual del sector financiero 2026 (apartado del sandbox, datos a enero de 2026)",
       "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Pertemuan-Tahunan-Industri-Jasa-Keuangan-2026.aspx",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ojk-rdkb-marzo-2026",
@@ -2164,7 +2164,7 @@
       "titulo": "OJK · Comunicado SP 65 del 06/04/2026, reunión mensual de marzo de 2026 (apartado del sandbox, datos al 31/03/2026)",
       "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Maret-2026.aspx",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "goidr-preguntas",
@@ -2172,7 +2172,7 @@
       "titulo": "GOIDR · Preguntas frecuentes",
       "url": "https://goidr.co.id/faq",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "goidr-sobre",
@@ -2180,7 +2180,7 @@
       "titulo": "GOIDR · Tentang GOIDR (sobre el token)",
       "url": "https://goidr.co.id/about",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "goidr-cambio-nombre",
@@ -2188,7 +2188,7 @@
       "titulo": "GOIDR · Anuncio del cambio de nombre de GIDR a GOIDR (22/07/2026)",
       "url": "https://goidr.co.id/rebranding-gidr-to-goidr",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "blocktogo-id",
@@ -2196,7 +2196,7 @@
       "titulo": "Blocktogo · Portada",
       "url": "https://blocktogo.id/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "boostry-web",
@@ -2204,7 +2204,7 @@
       "titulo": "BOOSTRY · Portada (servicios y datos de la sociedad)",
       "url": "https://boostry.co.jp/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ibet-for-fin",
@@ -2212,7 +2212,7 @@
       "titulo": "ibet for Fin · Consorcio (emisiones y miembros)",
       "url": "https://www.ibet.jp/ibet-for-fin",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ibet-web",
@@ -2220,7 +2220,7 @@
       "titulo": "ibet · Plataforma",
       "url": "https://www.ibet.jp/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kaio-web",
@@ -2228,7 +2228,7 @@
       "titulo": "KAIO · Portada (fondos y avisos legales)",
       "url": "https://www.kaio.xyz/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kaio-acuerdo-adi",
@@ -2236,7 +2236,7 @@
       "titulo": "KAIO · Comunicado: acuerdo con ADI Foundation (08/12/2026)",
       "url": "https://kaio.xyz/post/adi-foundation-and-kaio-partner-to-bring-rwas-onchain",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "mas-conduit",
@@ -2244,7 +2244,7 @@
       "titulo": "MAS · Financial Institutions Directory · Conduit Asset Management Pte. Ltd.",
       "url": "https://eservices.mas.gov.sg/fid/institution/detail/218800-CONDUIT-ASSET-MANAGEMENT-PTE-LTD",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "cnmv-bit2me-stx",
@@ -2252,7 +2252,7 @@
       "titulo": "CNMV · Empresas de servicios de inversión · Bit2Me Security Tokens Exchange STX, A.V., S.A. (n.º 343)",
       "url": "https://www.cnmv.es/Portal/consultas/esi/esis?nif=A56759137",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "esma-dlt-autorizadas",
@@ -2260,7 +2260,7 @@
       "titulo": "ESMA · Infraestructuras de mercado DLT autorizadas (régimen piloto), lista leída el 11/12/2026",
       "url": "https://www.esma.europa.eu/sites/default/files/2026-01/Authorised_DLT_Market_Infrastructures.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "zamanat-web",
@@ -2268,7 +2268,7 @@
       "titulo": "Zamanat · Portada (qué hace y para quién)",
       "url": "https://www.zamanathq.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "zamanat-preguntas",
@@ -2276,7 +2276,7 @@
       "titulo": "Zamanat · Preguntas frecuentes",
       "url": "https://www.zamanathq.com/faq",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "amina-fondos-monetarios",
@@ -2284,7 +2284,7 @@
       "titulo": "AMINA Bank · Comunicado: fondos monetarios tokenizados para clientes elegibles (10/12/2026)",
       "url": "https://aminagroup.com/press/amina-brings-tokenised-money-market-funds-from-leading-asset-managers-directly-to-eligible-clients/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "amina-web",
@@ -2292,7 +2292,7 @@
       "titulo": "AMINA Bank · Portada (servicios y aviso de restricciones transfronterizas)",
       "url": "https://aminagroup.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "finma-bancos",
@@ -2300,7 +2300,7 @@
       "titulo": "FINMA · Lista de bancos y casas de valores autorizados (PDF del 11/12/2026)",
       "url": "https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/pdf/beh.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "allfunds-harmonia",
@@ -2308,7 +2308,7 @@
       "titulo": "Allfunds · Comunicado: primeros fondos admitidos en Project Harmonia (04/12/2026)",
       "url": "https://allfunds.com/es/blog/2026/04/12/Allfunds_Harmonia",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "allfunds-blockchain",
@@ -2316,7 +2316,7 @@
       "titulo": "Allfunds · Blockchain (página para distribuidores)",
       "url": "https://allfunds.com/en/distributors/blockchain",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "finstreet-web",
@@ -2324,7 +2324,7 @@
       "titulo": "Finstreet · Portada (inversores, emisores y servicios de activos)",
       "url": "https://www.finstreet.ae/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "adgm-finstreet",
@@ -2332,7 +2332,7 @@
       "titulo": "ADGM · Registro público de la FSRA · Finstreet Capital Limited (FSP 220148)",
       "url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/finstreet-capital-limited-220148",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "securitize-finstreet",
@@ -2340,7 +2340,7 @@
       "titulo": "Securitize y Finstreet · Comunicado de la alianza (10/12/2026)",
       "url": "https://www.prnewswire.com/news-releases/securitize-and-finstreet-announce-strategic-partnership-to-expand-access-to-tokenized-capital-markets-302962745.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "justoken-web",
@@ -2348,7 +2348,7 @@
       "titulo": "Justoken · Portada (productos, cifras y pie legal)",
       "url": "https://www.justoken.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "justoken-ypf-xrpl",
@@ -2356,7 +2356,7 @@
       "titulo": "Justoken · Comunicado: Enertoken con YPF Luz en XRP Ledger (marzo de 2026)",
       "url": "https://www.justoken.com/press-releases/ypf-luz-and-justoken-announce-one-of-the-worlds-largest-tokenized-energy-asset-projects-on-the-xrp-ledger",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "oceanpoint-web",
@@ -2364,7 +2364,7 @@
       "titulo": "Oceanpoint · Portada",
       "url": "https://oceanpoint.fi/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "oceanpoint-trade",
@@ -2372,7 +2372,7 @@
       "titulo": "Oceanpoint · Trade (mercado y cómo se compra)",
       "url": "https://oceanpoint.fi/trade",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "oceanpoint-about",
@@ -2380,7 +2380,7 @@
       "titulo": "Oceanpoint · About (sociedad y relación con Blocksquare)",
       "url": "https://oceanpoint.fi/about",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "oceanpoint-terminos",
@@ -2388,7 +2388,7 @@
       "titulo": "Oceanpoint · Terms of service (16/02/2022)",
       "url": "https://oceanpoint.fi/terms",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "landtoken-web",
@@ -2396,7 +2396,7 @@
       "titulo": "Landtoken · Portada (qué es, mínimo y pie legal)",
       "url": "https://landtoken.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "landtoken-proceso",
@@ -2404,7 +2404,7 @@
       "titulo": "Landtoken · Ayuda: cómo es el proceso para invertir",
       "url": "https://landtoken.io/faqs/como-es-el-proceso-para-invertir/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "r3al-business-web",
@@ -2412,7 +2412,7 @@
       "titulo": "R3AL Business · Portada (servicio, modelos de implantación y pie)",
       "url": "https://business.r3al.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "andx-web",
@@ -2420,7 +2420,7 @@
       "titulo": "AndX · Portada de activos reales (registros que declara, mínimo y quién puede invertir)",
       "url": "https://rwa.andx.ai/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "andx-ofertas",
@@ -2428,7 +2428,7 @@
       "titulo": "AndX · Catálogo de ofertas de activos reales",
       "url": "https://rwa.andx.ai/offerings",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "liquidmanzana-web",
@@ -2436,7 +2436,7 @@
       "titulo": "LiquidManzana · Portada (estado del lanzamiento y pie legal)",
       "url": "https://www.liquidmanzana.com/es",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "liquidmanzana-whitepaper",
@@ -2444,7 +2444,7 @@
       "titulo": "LiquidManzana · Whitepaper (token de plataforma, mercado y registro)",
       "url": "https://www.liquidmanzana.com/es/whitepaper",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "toqen-web",
@@ -2452,7 +2452,7 @@
       "titulo": "Toqen Kâpital · Portada (emisión TQK1, estructura y avisos)",
       "url": "https://toqenkapital.com/es",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "toqen-torremolinos",
@@ -2460,7 +2460,7 @@
       "titulo": "Toqen Kâpital · El proyecto de Torremolinos que financia la emisión TQK1",
       "url": "https://toqenkapital.com/es/torremolinos",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tendencia-avenkira",
@@ -2468,7 +2468,7 @@
       "titulo": "Tendencia Total · AVENKIRA, marketplace digital (tokens RGC y RPC, saldo virtual y pie)",
       "url": "https://www.tendenciatotal.com/avenkira/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bosko-token",
@@ -2476,7 +2476,7 @@
       "titulo": "Bosko · Página del token (qué se financia, mínimo, interés y pie)",
       "url": "https://bosko.es/token/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bosko-web",
@@ -2484,7 +2484,7 @@
       "titulo": "Bosko · Portada (qué hace la empresa y pie)",
       "url": "https://bosko.es/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "blockinvest-web",
@@ -2492,7 +2492,7 @@
       "titulo": "BlockInvest · Portada (qué ofrece, a quién y reconocimientos que declara)",
       "url": "https://blockinvest.it/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "blockinvest-cdp-bono-verde",
@@ -2500,7 +2500,7 @@
       "titulo": "BlockInvest · Nota sobre el bono verde digital de CDP (10/12/2026)",
       "url": "https://blockinvest.it/cdp-digital-bond-2026-green-digital-bond-blockinvest-pontes/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "fcx-web",
@@ -2508,7 +2508,7 @@
       "titulo": "FCX · Portada (qué es, para quién y licencias que declara)",
       "url": "https://fcx.com.au/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "zerocap-web",
@@ -2516,7 +2516,7 @@
       "titulo": "Zerocap · Portada (servicios, a quién van y avisos legales)",
       "url": "https://zerocap.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "nexfolio-web",
@@ -2524,7 +2524,7 @@
       "titulo": "Nexfolio · Portada (qué prepara y estado de su licencia)",
       "url": "https://www.nexfolio.com.au/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "mas-sbi-digital-markets",
@@ -2532,7 +2532,7 @@
       "titulo": "MAS · Directorio de entidades financieras: SBI Digital Markets Pte. Ltd.",
       "url": "https://eservices.mas.gov.sg/fid/institution/detail/248149-SBI-DIGITAL-MARKETS-PTE-LTD",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "sbi-digital-markets-web",
@@ -2540,7 +2540,7 @@
       "titulo": "SBI Digital Markets · Portada (qué hace y para quién)",
       "url": "https://sbidm.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "etherfuse-legal",
@@ -2548,7 +2548,7 @@
       "titulo": "Etherfuse · Preguntas legales",
       "url": "https://etherfuse.com/es/legal/legal-qa",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "landhive-web",
@@ -2556,7 +2556,7 @@
       "titulo": "LANDHIVE · Portada (servicios, proyectos y pie legal)",
       "url": "https://landhive.io/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "landhive-developers",
@@ -2564,7 +2564,7 @@
       "titulo": "LANDHIVE · Para promotores (cómo se estructura una captación)",
       "url": "https://landhive.io/developers",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "nexis-web",
@@ -2572,7 +2572,7 @@
       "titulo": "Nexis · Portada (servicios, cifras y proyecto activo)",
       "url": "https://www.nexis.fund/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "sinq-web",
@@ -2580,7 +2580,7 @@
       "titulo": "SINQ · Portada (financiación de la mina Sinclair y pie legal)",
       "url": "https://sinqtoken.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tytl-web",
@@ -2588,7 +2588,7 @@
       "titulo": "TYTL · Portada (tokens, socios y aviso legal)",
       "url": "https://tytl.ai/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "clear-street-nyse",
@@ -2596,7 +2596,7 @@
       "titulo": "Clear Street · Comunicado del 10/12/2026 (bróker de compensación de NYSE Digital ATS)",
       "url": "https://www.clearstreet.io/news/press-releases/clear-street-selected-as-the-clearing-broker-for-nyse-digital-ats",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "assetra-offerings",
@@ -2604,7 +2604,7 @@
       "titulo": "Assetra · Catálogo y aviso legal",
       "url": "https://www.assetra.finance/offerings",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "broadridge-dlx",
@@ -2612,7 +2612,7 @@
       "titulo": "Broadridge · Lanzamiento de DLX (9/9/2026)",
       "url": "https://www.broadridge.com/press-release/2026/broadridge-launches-dlx",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "settlemint-web",
@@ -2620,7 +2620,7 @@
       "titulo": "SettleMint · Portada (DALP)",
       "url": "https://www.settlemint.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "settlemint-cma",
@@ -2628,7 +2628,7 @@
       "titulo": "SettleMint · Acuerdo con CMA (9/12/2026)",
       "url": "https://news.settlemint.com/news/settlemint-and-cma-partner-to-develop-digital-asset-solutions-for-central-banks-and-market-operators",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "pala-web",
@@ -2636,7 +2636,7 @@
       "titulo": "Pala · Soluciones (tokenización para empresas)",
       "url": "https://www.palablockchain.io/es-ar/product-pages/solutions",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bluprynt-pr",
@@ -2644,7 +2644,7 @@
       "titulo": "Bluprynt · Lanzamiento de Explorer (8/12/2026)",
       "url": "https://www.prnewswire.com/news-releases/bluprynt-launches-explorer-a-public-registry-for-tokenized-asset-intelligence-302960729.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ownitnow-web",
@@ -2652,7 +2652,7 @@
       "titulo": "OWNITNOW · Portada y aviso legal",
       "url": "https://ownitnow.at/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ownitnow-terms",
@@ -2660,7 +2660,7 @@
       "titulo": "OWNITNOW · Condiciones generales del OWN1",
       "url": "https://ownitnow.at/terms",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "piece-web",
@@ -2668,7 +2668,7 @@
       "titulo": "Piece · Portada, licencia y avisos",
       "url": "https://piece.investments/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kryptofanten-web",
@@ -2676,7 +2676,7 @@
       "titulo": "Kryptofanten · Portada y proyecto actual",
       "url": "https://kryptofanten.de/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "elviria-web",
@@ -2684,7 +2684,7 @@
       "titulo": "Elviria · Portada",
       "url": "https://elviria.ch/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "elviria-invest",
@@ -2692,7 +2692,7 @@
       "titulo": "Elviria · Ofertas y aviso legal",
       "url": "https://elviria.ch/invest",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "espetopia-tokens",
@@ -2700,7 +2700,7 @@
       "titulo": "Espetopia · Tokens y aviso legal",
       "url": "https://www.espetopia.com/en/tokens",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "realtyx-web",
@@ -2708,7 +2708,7 @@
       "titulo": "RealtyX · Portada",
       "url": "https://www.realtyx.co/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "miller-web",
@@ -2716,7 +2716,7 @@
       "titulo": "Miller Forst & Land · Portada",
       "url": "https://forst-und-land.de/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "miller-proyecto",
@@ -2724,7 +2724,7 @@
       "titulo": "Miller Forst & Land · Proyecto actual (Miller F1)",
       "url": "https://forst-und-land.de/aktuelles-projekt/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "openeden-bma-registro",
@@ -2732,7 +2732,7 @@
       "titulo": "BMA (Bermudas) · Registro de entidades reguladas: OpenEden Digital Limited (Class F, n.º 202403468)",
       "url": "https://www.bma.bm/regulated-entities",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "openeden-bma-noticia",
@@ -2740,7 +2740,7 @@
       "titulo": "OpenEden · Comunicado del 15/12/2026 sobre la licencia Class F de su filial de Bermudas",
       "url": "https://openeden.com/news/openeden-bma-class-f-digital-asset-business-license/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "openeden-hybond",
@@ -2748,7 +2748,7 @@
       "titulo": "OpenEden · HYBOND (ficha, estructura y preguntas frecuentes)",
       "url": "https://openeden.com/hybond",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "liqi-cvm-crowdfunding",
@@ -2756,7 +2756,7 @@
       "titulo": "CVM (Brasil) · Datos abiertos · Plataformas de Crowdfunding: Informação Cadastral (ZIP con el CSV): Liqi Securitizadora S.A.",
       "url": "https://dados.cvm.gov.br/dados/CROWDFUNDING/CAD/DADOS/cad_crowdfunding.zip",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bdf-pythagore-en",
@@ -2764,7 +2764,7 @@
       "titulo": "Banque de France · Comunicado conjunto con Euroclear del 15/12/2026 sobre el papel comercial tokenizado (inglés)",
       "url": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bdf-pythagore-fr",
@@ -2772,7 +2772,7 @@
       "titulo": "Banque de France · Comunicado conjunto con Euroclear del 15/12/2026 sobre los NEU CP tokenizados (francés)",
       "url": "https://www.banque-france.fr/fr/communiques-de-presse/la-banque-de-france-et-euroclear-introduisent-les-titres-de-dette-court-terme-tokenises-sur-le",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "pdax-bonds",
@@ -2780,7 +2780,7 @@
       "titulo": "PDAX · Bonds (servicio, preguntas frecuentes y pie legal)",
       "url": "https://pdax.ph/bonds/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "pdax-rdb-learn",
@@ -2788,7 +2788,7 @@
       "titulo": "PDAX Learn · Qué son los bonos en dólares (RDB) y cómo se compran en PDAX Bonds",
       "url": "https://pdax.ph/learn/retail-dollar-bonds-rdbs-pdax/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "pdax-traslado",
@@ -2796,7 +2796,7 @@
       "titulo": "PDAX · Ayuda: el traslado de Bonds.PH by UnionBank a PDAX",
       "url": "https://support.pdax.ph/support/solutions/articles/1060000155805-what-is-the-change-about-",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tesoro-ph-rdb3",
@@ -2804,7 +2804,7 @@
       "titulo": "Tesoro de Filipinas · Aviso de oferta del RDB 3 y sus anexos (canales en línea)",
       "url": "https://www.treasury.gov.ph/?p=77639",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kase-dfa",
@@ -2812,7 +2812,7 @@
       "titulo": "KASE · Activos digitales y activos financieros digitales (instrumentos y participantes)",
       "url": "https://kase.kz/en/markets/dfa",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kase-notas",
@@ -2820,7 +2820,7 @@
       "titulo": "KASE · Registro de la emisión de notas digitales del Banco Nacional (001_NBRK_df1)",
       "url": "https://kase.kz/en/information/news/show/1580190",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "nbk-notas",
@@ -2828,7 +2828,7 @@
       "titulo": "Banco Nacional de Kazajistán · Comunicado sobre la colocación de notas tokenizadas en KASE (en ruso)",
       "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "monetae-confianza",
@@ -2836,7 +2836,7 @@
       "titulo": "Monetae · Centro de confianza (licencias, ofertas públicas y pie legal)",
       "url": "https://monetae.io/es/centro-de-confianza",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "monetae-whale",
@@ -2844,7 +2844,7 @@
       "titulo": "Monetae · Centro de ayuda: $WHALE (emisor, derechos del token, acceso y riesgos)",
       "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/18548582-whale",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "redstone-poscuantico",
@@ -2852,7 +2852,7 @@
       "titulo": "RedStone · Datos de valor liquidativo con firma poscuántica para los fondos de Securitize (15/12/2026)",
       "url": "https://www.redstone.finance/blog/securitize-tokenized-funds-get-post-quantum-nav-feeds-from-redstone/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "mirae-prn",
@@ -2860,7 +2860,7 @@
       "titulo": "Mirae Asset Securities (HK) · Lanzamiento de RWA Arena en MAPS (comunicado en PR Newswire, 16/12/2026)",
       "url": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "mirae-maps",
@@ -2868,7 +2868,7 @@
       "titulo": "MAPS (Mirae Asset Securities (HK)) · web de la app, licencias y avisos",
       "url": "https://maps.miraeasset.hk/en/index.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "mirae-sfc",
@@ -2876,7 +2876,7 @@
       "titulo": "SFC (Hong Kong) · Cambios de condiciones de licencia de abril de 2026: Mirae Asset Securities (HK) Limited, CE BJB333",
       "url": "https://www.sfc.hk/-/media/EN/files/LIC/pr/variation_condition_20260430.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ex-io-openeden-tbill",
@@ -2884,7 +2884,7 @@
       "titulo": "OpenEden · Su fondo TBILL, en el libro de órdenes de EX.IO (28/09/2026)",
       "url": "https://openeden.com/news/openeden-tbill-spot-trading-exio-hong-kong/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ex-io-tkusd",
@@ -2892,7 +2892,7 @@
       "titulo": "EX.IO · Taikang Kaitai US Dollar Money Market Fund, clase T (TKUSD)",
       "url": "https://www.ex.io/en/rwa-market/product/TKUSD",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ex-io-grbenji",
@@ -2900,7 +2900,7 @@
       "titulo": "EX.IO · Franklin OnChain U.S. Government Liquidity Fund (grBENJI)",
       "url": "https://www.ex.io/en/rwa-market/product/grBENJI",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "osl-reembolso-inmediato",
@@ -2908,7 +2908,7 @@
       "titulo": "OSL · «Instant Redemption» para productos tokenizados (02/11/2026)",
       "url": "https://www.osl.com/en/newsroom/osl-launches-instant-redemption-for-rwa-products-optimizing-liquidity-management-efficiency-for-on-chain-investments",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bstocks-docs",
@@ -2916,7 +2916,7 @@
       "titulo": "Binance · Folletos de los bStocks y entidades de Binance en ADGM",
       "url": "https://www.binance.com/en-UZ/about-legal-disclosures/bstocks-digital-securities-documentation-prospectuses",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "adgm-btech",
@@ -2924,7 +2924,7 @@
       "titulo": "ADGM (Abu Dabi) · Registro de folletos aprobados: BTech Holdings Limited",
       "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "binance-bydb-estado",
@@ -2932,7 +2932,7 @@
       "titulo": "Binance · Datos públicos de mercado: par BYDB/USDT",
       "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=BYDBUSDT",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "dcjpy-web",
@@ -2940,7 +2940,7 @@
       "titulo": "DCP · web de la plataforma de depósitos tokenizados",
       "url": "https://www.dcjpy.com/en/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "dcjpy-nota",
@@ -2948,7 +2948,7 @@
       "titulo": "DCP · Acuerdo con OpenAssets para usar DCJPY fuera de Japón (16/12/2026)",
       "url": "https://www.dcjpy.com/en/pressrelease/pr-20261216.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "openassets-aws",
@@ -2956,7 +2956,7 @@
       "titulo": "OpenAssets · Su software de tokenización, en AWS Marketplace (15/09/2026)",
       "url": "https://www.openassets.to/openassets-tokenization-infrastructure-now-available-in-aws-marketplace/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "openassets-partior",
@@ -2964,7 +2964,7 @@
       "titulo": "OpenAssets y Partior · Prueba de entrega contra pago con depósitos tokenizados (30/07/2026)",
       "url": "https://www.openassets.to/openassets-and-partior-complete-poc-demonstrating-atomic-dvp-with-tokenised-deposits-as-the-settlement-asset/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ccb-nota",
@@ -2972,7 +2972,7 @@
       "titulo": "CCB (Asia) · Nota de prensa: plataforma de depósitos tokenizados y EnsembleTX (02/11/2026)",
       "url": "https://www.asia.ccb.com/hongkong/doc/about_us/newsroom/20261102-press.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hkma-ensembletx",
@@ -2980,7 +2980,7 @@
       "titulo": "HKMA · EnsembleTX pasa a la liquidación 24/7 en dinero de banco central tokenizado (02/11/2026)",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "hkma-registro-ccb",
@@ -2988,7 +2988,7 @@
       "titulo": "HKMA · Registro de entidades autorizadas: China Construction Bank (Asia) Corporation Limited",
       "url": "https://vpr.hkma.gov.hk/eng/regulatory-resources/registers/register-of-ais-and-lros/info/100015",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "wavist-recap",
@@ -2996,7 +2996,7 @@
       "titulo": "WAVIST · Resumen del estreno de Soneium: quién opera WAVIST (02/11/2026)",
       "url": "https://wavist.io/blog/soneium-grand-premiere-recap-bringing-k-pops-live-business-onchain-c5a3157d",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "wavist-cierre",
@@ -3004,7 +3004,7 @@
       "titulo": "WAVIST · El primer bono de K-pop en Soneium, colocado en 3 días (25/11/2026)",
       "url": "https://wavist.io/blog/fully-subscribed-in-3-days-the-first-k-pop-ip-bond-on-soneium-closes-bd5585b4",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "soneium-kpop",
@@ -3012,7 +3012,7 @@
       "titulo": "Soneium · DayOneDream y WAVIST llevan la propiedad intelectual del K-pop a la cadena",
       "url": "https://soneium.org/en/blog/k-pop-ip-onchain/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bx-obra",
@@ -3020,7 +3020,7 @@
       "titulo": "Binaryx · Financiación de obra",
       "url": "https://app.binaryx.com/construction",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bx-alquiler",
@@ -3028,7 +3028,7 @@
       "titulo": "Binaryx · Inmuebles en alquiler",
       "url": "https://app.binaryx.com/rental",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bx-spot",
@@ -3036,7 +3036,7 @@
       "titulo": "Binaryx · Mercado secundario",
       "url": "https://app.binaryx.com/spot",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bx-terminos",
@@ -3044,7 +3044,7 @@
       "titulo": "Binaryx · Condiciones de servicio",
       "url": "https://binaryx.com/terms-of-use",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "bx-riesgos-md",
@@ -3052,7 +3052,7 @@
       "titulo": "Binaryx · Guía: riesgos de las fichas de obra",
       "url": "https://guide.binaryx.com/construction-investments/risks.md",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kucoin-ue-prohibicion",
@@ -3060,7 +3060,7 @@
       "titulo": "KuCoin · Declaración sobre la prohibición de transacciones de la UE (17/12/2026)",
       "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kraken-xpo",
@@ -3068,7 +3068,7 @@
       "titulo": "Payward · Lanza xPO, ventas de acciones de empresas privadas en cadena (17/12/2026)",
       "url": "https://www.payward.com/press-release/payward-launches-xpo",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kraken-oir-europa",
@@ -3076,7 +3076,7 @@
       "titulo": "Kraken · Opt-In Rewards con monedas estables, en Europa (17/12/2026)",
       "url": "https://blog.kraken.com/product/fixed-rate-rewards/oir-is-live-in-europe",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "kraken-oir-condiciones",
@@ -3084,7 +3084,7 @@
       "titulo": "Kraken · Visión general de Opt-In Rewards (soporte)",
       "url": "https://support.kraken.com/articles/360044886311-overview-of-opt-in-rewards-on-kraken",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ex-io-epxc",
@@ -3092,7 +3092,7 @@
       "titulo": "EX.IO · EPXC, WisdomTree Equity Premium Income Digital Fund",
       "url": "https://www.ex.io/en/rwa-market/product/EPXC",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "ex-io-wtsix",
@@ -3100,7 +3100,7 @@
       "titulo": "EX.IO · WTSIX, WisdomTree Short-Duration Income Digital Fund",
       "url": "https://www.ex.io/en/rwa-market/product/WTSIX",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "fsa-registro-intermediarios",
@@ -3108,7 +3108,7 @@
       "titulo": "FSA de Japón · Registro de intermediarios financieros (corte del 31/10/2026)",
       "url": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tradable-web",
@@ -3116,7 +3116,7 @@
       "titulo": "Tradable · Liquidez para el crédito privado",
       "url": "https://www.tradable.xyz/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tradable-vpc",
@@ -3124,7 +3124,7 @@
       "titulo": "Victory Park Capital · VPC y Tradable lanzan VALTS (15/10/2026)",
       "url": "https://www.victoryparkcapital.com/article/victory-park-capital-and-tradable-launch-valts-tokenizing-access-to-asset-backed-credit/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tradable-stellar",
@@ -3132,7 +3132,7 @@
       "titulo": "Stellar · Tradable llevará hasta 1.000 millones de USD de crédito privado a Stellar (15/07/2026)",
       "url": "https://stellar.org/press/tradable-agrees-to-bring-up-to-usd1-billion-in-tokenized-private-credit-assets-to-stellar",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "csop-hkex",
@@ -3140,7 +3140,7 @@
       "titulo": "HKEX · Repositorio de fondos: CSOP Hong Kong Dollar Money Market ETF",
       "url": "https://ifp.hkex.com.hk/fund-repository/fund/BMV635",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "csop-aviso",
@@ -3148,7 +3148,7 @@
       "titulo": "HKEX · Aviso de CSOP: nueva clase tokenizada T HKD (29/05/2026)",
       "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0529/2026052901217.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "csop-prospecto-c",
@@ -3156,7 +3156,7 @@
       "titulo": "HKEX · Folleto de CSOP ETF Series (06/11/2026)",
       "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1106/2026110600653.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "csop-osl",
@@ -3164,7 +3164,7 @@
       "titulo": "OSL · CSOP lanza su clase tokenizada con HSBC y firma con OSL (03/06/2026)",
       "url": "https://www.osl.com/hk-en/press-release/csop-hsbc-osl-launch-tokenised-money-market-fund",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "renga-web",
@@ -3172,7 +3172,7 @@
       "titulo": "renga · Web de Digital Securities (aviso legal con su registro)",
       "url": "https://renga.digitalsecurities.jp/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "renga-requisitos",
@@ -3180,7 +3180,7 @@
       "titulo": "renga · Preguntas: quién puede abrir cuenta",
       "url": "https://faq.renga.digitalsecurities.jp/answer/696e25ad9473b97603b46d45/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "renga-prtimes",
@@ -3188,7 +3188,7 @@
       "titulo": "PR TIMES · Digital Securities: el fondo renga n.º 4 empieza a funcionar (17/12/2026)",
       "url": "https://prtimes.com/main/html/rd/p/000000030.000126590.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "creal-web",
@@ -3196,7 +3196,7 @@
       "titulo": "CREAL Securities · Web (aviso legal con su registro)",
       "url": "https://creal-sec.jp/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "creal-prtimes",
@@ -3204,7 +3204,7 @@
       "titulo": "PR TIMES · CREAL Securities abre su web el 14/12/2026",
       "url": "https://prtimes.com/main/html/rd/p/000000004.000195526.html",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "creal-fondos",
@@ -3212,7 +3212,7 @@
       "titulo": "CREAL Securities · Lista de fondos",
       "url": "https://creal-sec.jp/funds",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "injective-one",
@@ -3220,7 +3220,7 @@
       "titulo": "Injective One · Aplicación",
       "url": "https://one.injective.com/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "injective-blog",
@@ -3228,7 +3228,7 @@
       "titulo": "Injective · Presentamos Injective One (17/12/2026)",
       "url": "https://injective.com/blog/injective-one-launch",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "sgf-tesoreria",
@@ -3236,7 +3236,7 @@
       "titulo": "SG-FORGE · Société Générale integra EUR CoinVertible en su tesorería (16/12/2026)",
       "url": "https://www.sgforge.com/sg-intergrates-eurcv-into-group-treasury/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "sgf-ejecucion",
@@ -3244,7 +3244,7 @@
       "titulo": "SG-FORGE · Servicio de ejecución de criptoactivos (10/12/2026)",
       "url": "https://www.sgforge.com/sgf-launches-crypto-asset-execution-services/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "sgf-amf",
@@ -3252,7 +3252,7 @@
       "titulo": "AMF · Lista blanca de proveedores de criptoactivos: Société Générale - Forge",
       "url": "https://www.amf-france.org/en/warnings/white-lists/casp/societe-generale-forge",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "mas-1x-registro",
@@ -3260,7 +3260,7 @@
       "titulo": "MAS · Directorio de entidades financieras: 1X Exchange Pte. Ltd.",
       "url": "https://eservices.mas.gov.sg/fid/institution/detail/220631-1X-EXCHANGE-PTE-LTD",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tas-cdp",
@@ -3268,7 +3268,7 @@
       "titulo": "TAS · Conecta a CDP con Pontes para el primer bono verde digital de Italia (18/12/2026)",
       "url": "https://www.tasgroup.eu/insight/uncategorized/tas-connects-cdp-to-pontes-for-italys-first-digital-green-bond-settled-in-central-bank-money/",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "tas-cdp-pr",
@@ -3276,7 +3276,7 @@
       "titulo": "TAS · Comunicado sobre la operación de CDP y BlockInvest (18/12/2026)",
       "url": "https://www.tasgroup.eu/app/uploads/sites/2/2026/12/PR_TAS_CDP_BlockInvest_EN.pdf",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     },
     {
       "id": "cdp-bono-digital",
@@ -3284,95 +3284,7 @@
       "titulo": "CDP · Primer bono verde digital de Italia, 100 millones de euros (10/12/2026)",
       "url": "https://www.cdp.it/pages/en/comunicati-stampa/cdp-successfully-placed-the-first-digital-green-bond-in-italy?contentId=CSA184183",
       "primaria": true,
-      "consultadaEl": "2026-12-20"
-    },
-    {
-      "id": "stobox-terminal",
-      "tipo": "empresa",
-      "titulo": "Stobox · RWA Terminal",
-      "url": "https://www.stobox.io/terminal",
-      "primaria": true,
-      "consultadaEl": "2026-12-20"
-    },
-    {
-      "id": "stobox-5010",
-      "tipo": "empresa",
-      "titulo": "Stobox · RWA Terminal 5.0.10: novedades desde el lanzamiento (15/11/2026)",
-      "url": "https://www.stobox.io/blog/stobox-rwa-terminal-5-0-10-whats-new",
-      "primaria": true,
-      "consultadaEl": "2026-12-20"
-    },
-    {
-      "id": "stobox-abierto",
-      "tipo": "empresa",
-      "titulo": "Stobox · Stobox RWA Terminal is open (12/11/2026)",
-      "url": "https://www.stobox.io/blog/stobox-rwa-terminal-is-open",
-      "primaria": true,
-      "consultadaEl": "2026-12-20"
-    },
-    {
-      "id": "stobox-precios",
-      "tipo": "empresa",
-      "titulo": "Stobox · Precios",
-      "url": "https://www.stobox.io/pricing",
-      "primaria": true,
-      "consultadaEl": "2026-12-20"
-    },
-    {
-      "id": "stobox-about",
-      "tipo": "empresa",
-      "titulo": "Stobox · Quiénes somos",
-      "url": "https://www.stobox.io/about",
-      "primaria": true,
-      "consultadaEl": "2026-12-20"
-    },
-    {
-      "id": "stobox-faq",
-      "tipo": "empresa",
-      "titulo": "Stobox · Preguntas frecuentes",
-      "url": "https://www.stobox.io/faq",
-      "primaria": true,
-      "consultadaEl": "2026-12-20"
-    },
-    {
-      "id": "fairmint-web",
-      "tipo": "empresa",
-      "titulo": "Fairmint · web",
-      "url": "https://www.fairmint.com/",
-      "primaria": true,
-      "consultadaEl": "2026-12-20"
-    },
-    {
-      "id": "rcm-portal",
-      "tipo": "empresa",
-      "titulo": "Robotics Capital Markets · portal del programa de notas",
-      "url": "https://rcm.xmaquina.io/",
-      "primaria": true,
-      "consultadaEl": "2026-12-20"
-    },
-    {
-      "id": "rcm-terminos",
-      "tipo": "empresa",
-      "titulo": "Robotics Capital Markets · términos de uso",
-      "url": "https://rcm.xmaquina.io/legal/terms",
-      "primaria": true,
-      "consultadaEl": "2026-12-20"
-    },
-    {
-      "id": "rcm-restricciones",
-      "tipo": "empresa",
-      "titulo": "Robotics Capital Markets · jurisdicciones restringidas",
-      "url": "https://rcm.xmaquina.io/legal/restricted-jurisdictions",
-      "primaria": true,
-      "consultadaEl": "2026-12-20"
-    },
-    {
-      "id": "rcm-aviso",
-      "tipo": "empresa",
-      "titulo": "Robotics Capital Markets · aviso sobre los RCM Note Tokens",
-      "url": "https://rcm.xmaquina.io/legal/rcm-token-disclaimer",
-      "primaria": true,
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-19"
     }
   ],
   "plataformas": [
@@ -3648,7 +3560,7 @@
       },
       "licenciaRegistro": {
         "estado": "confirmada_regulador",
-        "detalle": "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 20/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.",
+        "detalle": "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 19/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.",
         "fuentes": [
           "finma-bancos"
         ]
@@ -4256,7 +4168,7 @@
       "fechaCanonicaConservada": "2026-12-03",
       "estadoOperativo": {
         "estado": "observada",
-        "detalle": "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 43,3 millones de dólares el 20/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.",
+        "detalle": "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 43,2 millones de dólares el 19/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.",
         "fuentes": [
           "bitwise-pplus"
         ]
@@ -5793,48 +5705,6 @@
           "detalle": "Plataforma de Hong Kong. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
           "fuentes": [
             "sfc-vatp-licenciadas"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "fairmint",
-      "nombre": "Fairmint",
-      "fechaCanonicaConservada": "2026-12-20",
-      "estadoOperativo": {
-        "estado": "observada",
-        "detalle": "Fairmint cuenta en su web que lleva en cadena el registro oficial de accionistas de empresas emisoras, con el formato abierto Open Cap Table, como base para emitir, transmitir y financiar acciones.",
-        "fuentes": [
-          "fairmint-web"
-        ]
-      },
-      "licenciaRegistro": {
-        "estado": "no_verificable",
-        "detalle": "Fairmint dice ser agente de transferencias registrado en la SEC desde 2023. El registro público de la SEC (EDGAR) respondió 403 a una lectura normal hoy: no lo hemos comprobado. Ese registro no la convierte en bolsa, bróker ni custodio.",
-        "fuentes": [
-          "fairmint-web"
-        ]
-      },
-      "acceso": {
-        "estado": "no_aplica_plataforma",
-        "detalle": "Es un servicio para empresas que llevan su registro de accionistas: no vende acciones ni abre una vía de inversión. El acceso desde España para invertir no está confirmado.",
-        "fuentes": [
-          "fairmint-web"
-        ]
-      },
-      "alertasCriticas": [
-        {
-          "codigo": "infraestructura_b2b",
-          "detalle": "Es infraestructura para emisores (registro de accionistas y transferencias), no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.",
-          "fuentes": [
-            "fairmint-web"
-          ]
-        },
-        {
-          "codigo": "registro_no_es_aval",
-          "detalle": "La propia Fairmint aclara que su registro como agente de transferencias no es un respaldo de la SEC ni un aval de ninguna emisión.",
-          "fuentes": [
-            "fairmint-web"
           ]
         }
       ]
@@ -7594,7 +7464,7 @@
       "fechaCanonicaConservada": "2026-12-02",
       "estadoOperativo": {
         "estado": "observada",
-        "detalle": "Su web da hoy cinco tokens como activos: USTBL (30.516.585 en circulación, valor liquidativo total de 32.788.794 USD y último precio de 1,0744 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».",
+        "detalle": "Su web da hoy cinco tokens como activos: USTBL (30.516.585 en circulación, valor liquidativo total de 32.789.138 USD y último precio de 1,0744 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».",
         "fuentes": [
           "nexbridge-emisiones"
         ]
@@ -8349,7 +8219,7 @@
       "fechaCanonicaConservada": "2026-12-02",
       "estadoOperativo": {
         "estado": "observada",
-        "detalle": "Su web daba el 20/12/2026 precio para CUMFU/USD (105,0000 USD) y CAMFF/HKD (103,3398 HKD, de su última operación, el 19/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.",
+        "detalle": "Su web daba el 19/12/2026 precio para CUMFU/USD (105,0319 USD) y CAMFF/HKD (103,3398 HKD, de su última operación, el 19/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.",
         "fuentes": [
           "panthertrade-cumfu",
           "panthertrade-camff"
@@ -8519,7 +8389,7 @@
       "fechaCanonicaConservada": "2026-12-03",
       "estadoOperativo": {
         "estado": "observada",
-        "detalle": "Su página de bóvedas suma 285,2 millones de dólares depositados el 20/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.",
+        "detalle": "Su página de bóvedas suma 280,6 millones de dólares depositados el 18/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.",
         "fuentes": [
           "plume-vaults",
           "plume-binance"
@@ -8788,59 +8658,6 @@
           "detalle": "No declara licencia de valores: los tokens no tienen la protección de un producto supervisado. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
           "fuentes": [
             "raiz-web"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "rcm-protocol-xmaquina",
-      "nombre": "Robotics Capital Markets (RCM)",
-      "fechaCanonicaConservada": "2026-12-20",
-      "estadoOperativo": {
-        "estado": "observada",
-        "detalle": "El portal de Robotics Capital Markets publica un programa de notas tokenizadas (RCM Note Tokens) ligadas a posiciones en empresas de su cartera, solo para profesionales elegibles. No hemos visto una serie abierta con plazo, mínimo y cupo confirmados.",
-        "fuentes": [
-          "rcm-portal",
-          "rcm-aviso"
-        ]
-      },
-      "licenciaRegistro": {
-        "estado": "sin_registro_declarado",
-        "detalle": "El emisor, Humanoid Holdings Ltd., dice que no tiene licencia, registro ni supervisión como negocio de inversión, fondo, depositario o proveedor de activos virtuales, ni en las Islas Vírgenes Británicas ni en otro país. XMAQUINA Foundation no es emisor ni garante.",
-        "fuentes": [
-          "rcm-aviso",
-          "rcm-terminos"
-        ]
-      },
-      "acceso": {
-        "estado": "confirmado_condicionado",
-        "detalle": "Solo para inversores profesionales, cualificados, institucionales o acreditados fuera de las jurisdicciones restringidas; no para EE. UU. Que EE. UU. esté excluido no significa que España esté admitida: sin confirmar.",
-        "fuentes": [
-          "rcm-aviso",
-          "rcm-restricciones"
-        ]
-      },
-      "alertasCriticas": [
-        {
-          "codigo": "solo_profesionales",
-          "detalle": "La emisión es solo para profesionales elegibles fuera de las jurisdicciones restringidas: no es para particulares.",
-          "fuentes": [
-            "rcm-aviso"
-          ]
-        },
-        {
-          "codigo": "sin_licencia_declarada",
-          "detalle": "El emisor declara que no tiene licencia ni supervisión en ningún país y que ningún supervisor ha aprobado la documentación.",
-          "fuentes": [
-            "rcm-aviso"
-          ]
-        },
-        {
-          "codigo": "no_son_acciones",
-          "detalle": "Las notas no son acciones de las empresas de robótica: no dan propiedad, voto ni dividendos, y no tienen reembolso ordinario ni mercado secundario asegurado.",
-          "fuentes": [
-            "rcm-portal",
-            "rcm-aviso"
           ]
         }
       ]
@@ -9699,63 +9516,6 @@
           "detalle": "Plataforma de Dubái. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
           "fuentes": [
             "vara-stake"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "stobox-rwa-terminal",
-      "nombre": "Stobox RWA Terminal",
-      "fechaCanonicaConservada": "2026-12-20",
-      "estadoOperativo": {
-        "estado": "observada",
-        "detalle": "Stobox cuenta que su RWA Terminal abrió el 11/11/2026 en app.stobox.io y ya va por la versión 5.0.10: organización, proyectos, sala de datos y el módulo Compass, que emite tokens sobre todo en Base. El alta es gratis; la sala de datos cuesta 145 USD al mes por organización.",
-        "fuentes": [
-          "stobox-terminal",
-          "stobox-5010",
-          "stobox-abierto",
-          "stobox-precios",
-          "stobox-faq"
-        ]
-      },
-      "licenciaRegistro": {
-        "estado": "sin_registro_declarado",
-        "detalle": "Stobox Technologies Inc. (Wyoming, EE. UU.) dice que no es bróker, asesor de inversión ni custodio, y que la actividad regulada la hacen entidades con licencia. En las páginas leídas no cita una licencia financiera propia.",
-        "fuentes": [
-          "stobox-about",
-          "stobox-faq"
-        ]
-      },
-      "acceso": {
-        "estado": "no_aplica_plataforma",
-        "detalle": "Es un servicio para empresas que quieren tokenizar un activo: no ofrece una inversión ni una forma de comprar activos desde esta ficha. El acceso desde España para invertir no está confirmado.",
-        "fuentes": [
-          "stobox-terminal",
-          "stobox-precios"
-        ]
-      },
-      "alertasCriticas": [
-        {
-          "codigo": "infraestructura_b2b",
-          "detalle": "Es software para emisores (proyectos, sala de datos y emisión), no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.",
-          "fuentes": [
-            "stobox-terminal",
-            "stobox-abierto"
-          ]
-        },
-        {
-          "codigo": "sin_licencia_declarada",
-          "detalle": "Stobox se presenta como proveedor tecnológico no custodio y dice no ser bróker ni asesor: no hemos verificado ninguna licencia financiera propia.",
-          "fuentes": [
-            "stobox-about",
-            "stobox-faq"
-          ]
-        },
-        {
-          "codigo": "token_propio",
-          "detalle": "Stobox usa su propio token, STBU, para pagar servicios; según Stobox, tenerlo no da ingresos ni derechos. RWAdar no lo trata como oferta.",
-          "fuentes": [
-            "stobox-abierto"
           ]
         }
       ]

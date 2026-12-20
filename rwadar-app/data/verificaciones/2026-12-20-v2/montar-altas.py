@@ -13,9 +13,11 @@ plano = lambda s: re.sub(r'[\s  ]+', ' ', s)
 
 PROP = lee('grupos', 'plataformas', 'propuestas.json')
 assert PROP['fecha'] == FECHA
-ENTRAN = ['stobox-rwa-terminal', 'fairmint', 'rcm-protocol-xmaquina']
-assert [a['slug'] for a in PROP['altas']] == ENTRAN, [a['slug'] for a in PROP['altas']]
-ALTAS = PROP['altas']
+# Plan B del 20/12: DTCC no se deja leer (control anti-bots de Vercel) y el radar no se puede re-fechar entero; las 3 altas
+# (propuestas.json) entran en la entrega siguiente.
+ENTRAN = []
+assert [a['slug'] for a in PROP['altas']] == ['stobox-rwa-terminal', 'fairmint', 'rcm-protocol-xmaquina'], [a['slug'] for a in PROP['altas']]
+ALTAS = [a for a in PROP['altas'] if a['slug'] in ENTRAN]
 
 # ---------------------------------------------------------------- lecturas de hoy (todas las de fuentes/)
 LECT = {}

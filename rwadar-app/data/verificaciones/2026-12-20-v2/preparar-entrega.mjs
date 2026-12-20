@@ -1,8 +1,9 @@
 // Entrega del catálogo «2026-12-20» (sobre la 2026-12-19 publicada, 0b4e19a8), con el documento V2 consolidado del 20/12/2026.
-// Entran 3 plataformas en el radar (Stobox RWA Terminal, Fairmint y Robotics Capital Markets, solo informativas) y no sale ninguna
-// oferta; se releen 3 fichas publicadas (Bondea Laisvės 59 tramo II, con lo captado el 20/12 y su contador de 12 días; Spiko Letras
+// Entrega documental (plan B): las dos fuentes de DTCC respondieron toda la mañana con el control anti-bots de Vercel (429) y
+// no se elude; sin ellas el radar no se puede re-fechar entero, así que hoy no cambia y las 3 plataformas nuevas (Stobox RWA
+// Terminal, Fairmint y Robotics Capital Markets) van en la entrega siguiente. No sale ninguna oferta; se releen 3 fichas publicadas (Bondea Laisvės 59 tramo II, con lo captado el 20/12 y su contador de 12 días; Spiko Letras
 // del Tesoro euro, con el valor liquidativo del 20/12, y FOBXX, con la nota fechada del canal que anunció tZERO: releidas/*.py).
-// El radar se comprueba entero hoy (410 fuentes: cambios-radar.py), con las cifras del día. Preparación LOCAL, sin red.
+// El radar no cambia (cambios-radar.json, vacío). Preparación LOCAL, sin red.
 //
 //   python3 grupos/plataformas/propuestas.py && python3 cambios-radar.py && python3 montar-altas.py && python3 altas.py && node preparar-entrega.mjs
 //
@@ -343,14 +344,14 @@ for (const o of escaparate.ofertas) {
 }
 const ULTIMO = escaparate.ofertas.filter(o => !VENCIDAS.includes(o.slug)).map(o => masDias(o.verificadaEl, o.vigenciaDias)).sort()[0];
 assert.deepEqual([slugsRet, slugsO], [[], []], 'no sale ni entra ninguna oferta');
-assert.deepEqual([...slugsP].sort(), ['fairmint', 'rcm-protocol-xmaquina', 'stobox-rwa-terminal'], '3 plataformas nuevas');
+assert.deepEqual([...slugsP].sort(), [], 'ninguna plataforma nueva hoy (plan B)');
 const CAMBIADAS_ESPERADAS = [...new Set([...(CAMBIOS_RADAR.cifrasDelDia || [])])].sort();
 assert.deepEqual([CAMBIOS_RADAR.retoques, CAMBIOS_RADAR.porFuentesRetiradas], [[], []]);
-assert.deepEqual([[...CAMBIADAS].sort(), RADAR_CAMBIA], [CAMBIADAS_ESPERADAS, true], 'el radar cambia: las altas y las cifras del día');
+assert.deepEqual([[...CAMBIADAS].sort(), RADAR_CAMBIA], [[], false], 'el radar no cambia hoy');
 
 assert.equal(ULTIMO, '2026-12-23', 'la primera ficha vigente que caduca, el 23/12 (Touchstone, el cierre de su web)');
 assert.ok(ULTIMO >= FECHA, 'ninguna ficha ha caducado ya');
-const partes = ['3 plataformas nuevas en el radar (Stobox RWA Terminal, Fairmint y Robotics Capital Markets)', '3 ofertas publicadas releídas (Bondea Laisvės 59 tramo II, Spiko Letras del Tesoro euro y FOBXX)'];
+const partes = ['3 ofertas publicadas releídas (Bondea Laisvės 59 tramo II, Spiko Letras del Tesoro euro y FOBXX)'];
 if (RET.length) partes.push(`${RET.length} ${RET.length === 1 ? 'retirada' : 'retiradas'}`);
 if ((CAMBIOS_RADAR.cifrasDelDia || []).length) partes.push(`${CAMBIOS_RADAR.cifrasDelDia.length} ${CAMBIOS_RADAR.cifrasDelDia.length === 1 ? 'texto' : 'textos'} del radar con la cifra del día`);
 const RESUMEN = partes.join('; ');

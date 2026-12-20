@@ -93,8 +93,9 @@ if (escribirLista(nuevas) !== antes) {
 {
   const { default: sharp } = await import(pathToFileURL(require.resolve('sharp', { paths: [ROOT] })).href);
   const crypto = await import('node:crypto');
-  const P = leer(path.join(DIR, 'portadas.json')).portadas;
   const slugDe = x => x.maestro.replace(/\.webp$/, '');
+  // Plan B del 20/12: las portadas de las altas que no entran hoy esperan a su entrega.
+  const P = leer(path.join(DIR, 'portadas.json')).portadas.filter(x => PALTAS.includes(slugDe(x)));
   assert.deepEqual(P.map(slugDe).sort(), [...PALTAS].sort(), 'una portada por plataforma nueva (maestro = <slug>.webp)');
   const slugPortada = n => n.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const FUENTES = path.join(ROOT, 'rwadar-site/plataformas/fuentes.json');
