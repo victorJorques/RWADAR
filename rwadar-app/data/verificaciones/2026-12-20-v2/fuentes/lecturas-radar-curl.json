@@ -1,0 +1,44 @@
+{
+ "radar-cdp-bono-digital": {
+  "url": "https://www.cdp.it/pages/en/comunicati-stampa/cdp-successfully-placed-the-first-digital-green-bond-in-italy?contentId=CSA184183",
+  "horaUtc": "2026-12-20T10:03:53Z",
+  "http": 200,
+  "archivo": "fuentes/radar-cdp-bono-digital.txt",
+  "sha256": "5e3652d81acc244080aa1d3b81224e27b1a11c759bcfb48b4b94c90099c90feb",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "radar-fsa-registro-intermediarios": {
+  "url": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-20T09:57:21Z",
+  "http": 200,
+  "archivo": "fuentes/radar-fsa-registro-intermediarios.txt",
+  "sha256": "4e6282900b4a5e000c26ab6b94b72c91130ddecf6996795d6630b768729feb9f",
+  "sha256Pdf": "04fbcd34883f138ff8fb3b75c747bf8e0d3508a8fcc0d98f7f047edd4f6ec127",
+  "nota": "PDF público, texto corrido con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "radar-nbk-notas": {
+  "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
+  "horaUtc": "2026-12-20T09:57:13Z",
+  "http": 200,
+  "archivo": "fuentes/radar-nbk-notas.txt",
+  "sha256": "ce6b5f4fcf21509e17f5d77d52aba0b6d983176968942abcd9a8c89bae2bd48e",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "radar-openeden-bma-registro": {
+  "url": "https://www.bma.bm/regulated-entities",
+  "horaUtc": "2026-12-20T09:57:16Z",
+  "http": 200,
+  "archivo": "fuentes/radar-openeden-bma-registro.txt",
+  "sha256": "12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión; solo la fila del registro que contiene «OpenEden Digital Limited» (página entera: 6393307 bytes, SHA-256 fea521a9fac23eda025e6c37d60fe544e93cd347a413633c29fc4ade806a1897)"
+ },
+ "radar-shard-web": {
+  "url": "https://shard.africa/",
+  "horaUtc": "2026-12-20T09:57:19Z",
+  "http": 200,
+  "archivo": "fuentes/radar-shard-web.txt",
+  "sha256": "2b103462699a1d56ae056814a65a5757ab3cd406869248051fc05ea8110c6e34",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

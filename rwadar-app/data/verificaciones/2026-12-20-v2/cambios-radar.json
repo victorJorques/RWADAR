@@ -1,0 +1,16 @@
+{
+ "fecha": "2026-12-20",
+ "etiqueta": "2026-12-20",
+ "nota": "Entrega documental del 20/12/2026: el radar no cambia hoy. Las dos fuentes de DTCC respondieron con el control anti-bots de Vercel (429, «No se pudo verificar tu navegador») toda la mañana y no se elude; sin ellas el radar no se puede re-fechar entero, así que las 3 plataformas nuevas y las cifras del día del radar van en la entrega siguiente, cuando DTCC se deje leer.",
+ "fuentes": {},
+ "comprobacionesCambiadas": [],
+ "verificacionesManuales": {},
+ "sustituciones": {},
+ "fuentesNuevas": [],
+ "retiradas": {},
+ "plataformas": {},
+ "textosEn": {},
+ "cifrasDelDia": [],
+ "retoques": [],
+ "porFuentesRetiradas": []
+}

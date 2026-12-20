@@ -1,0 +1,153 @@
+{
+  "tipo": "ensayo_local_pglite",
+  "ejecutadoEl": "2026-12-20T11:03:14.356Z",
+  "etiqueta": "2026-12-20",
+  "revisionAnterior": "0b4e19a8-8d0e-64f7-4a4a-627381caf146",
+  "revisionNueva": "83cec4ed-1eab-c5c3-d1d9-b958320368c5",
+  "sha256AplicarYAprobar": "db015ed3c44705bd92e59bba86e7833ab6bf701cb01d5b0fbe72382fb46daa86",
+  "pruebas": [
+    "inventario: una transacción serializable; guarda (publicada 0b4e19a8 con su huella 0b4e19a88d0e…, catálogo no retirado, no antes del 20/12 ni después del 23/12 (día de España: la primera ficha que caduca), destino sin otra identidad); en public.* no se escribe nada; en rwadar_catalogo, 2033 inserts idempotentes de la revisión nueva (181 plataformas, 80 ofertas, 410 fuentes); Cartagena 16, fuera; las 77 ofertas no releídas, con su sentencia de la 2026-12-19; las 3 releídas, con la de hoy; sin borrados, sin DDL y sin current_date",
+    "cadena de producción (seed antes de ARTEX + 61 lotes, del 2026-10-22 a la 2026-12-19): la publicada es la 0b4e19a8",
+    "antes de aplicar, PGlite enseña la 2026-12-19 local (181 plataformas, 80 ofertas 53/25/3, documentación idéntica; migraciones 38 a 53 aplicadas tras su lote) y lo leído como visitante en lectura-publica/",
+    "idempotente: aplicarla dos veces da lo mismo",
+    "public.plataformas: las 187 de antes, idénticas (181 en el radar y 6 descartadas); regiones, igual; public.fuentes, avisos, emisiones y cambios de estado, intactos; las revisiones anteriores se conservan y la nueva queda aprobada",
+    "Spiko, publicada: en sus 7 ofertas (1 releídas hoy) la métrica y la referencia de la rentabilidad publicada dicen lo mismo que la rentabilidad mostrada; las 3 clases de Smart Cash en dólares, libras y francos dan España como la clase en euros («Disponible desde España según la fuente»)",
+    "reventa y próximas (28): ninguna con rentabilidad ni precio de portada; las 0 de Brickwise releídas dicen «Desde X € la participación en reventa (20/12)»",
+    "publicada la revisión nueva: 181 plataformas y 80 ofertas (52 principales, 25 de reventa y 3 en camino); 3 releídas hoy (20/12, 15 días), 0 nuevas y 0 retiradas; Hausera, igual en public.plataformas (sus textos del radar, al día); las demás ofertas y plataformas, iguales a la 2026-12-19 salvo la revisión y el manifiesto del lote; el lote (radar), del 19/12",
+    "lector de la web (validarLotePublicoV2) y de la app (adaptarCatalogoV2): aceptan 181 plataformas y 80 ofertas con 3 en camino; el lote vale del 19/12 al 08/01 y caduca al día siguiente; cada tarjeta vigente vale como mínimo hasta el 23/12 (2 vencidas el 16/12, sin cifras); las tarjetas no releídas no cambian y las 3 releídas salen completas y al día",
+    "sincronizador real con estas vistas: 181 plataformas, 80 ofertas y 6 descartadas (CSV de 187 filas); con la lista nueva salen 267 páginas, las 0 nuevas incluidas y en el sitemap",
+    "worker: se construye con la lista de fichas de siempre (no hay páginas nuevas)",
+    "si la revisión nueva y sus plataformas ya estaban dentro, el aplicador la aprueba y la publica sin duplicar ni cambiar filas",
+    "falla y no deja nada: la publicada no es la 2026-12-19 (es la 2026-12-02.2, c298f792) → Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+    "falla y no deja nada: la revisión publicada con otra huella → La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+    "falla y no deja nada: el catálogo está retirado → Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+    "falla y no deja nada: la revisión destino ya existe con otra huella → La revisión destino existe con otra identidad o está retirada",
+    "falla y no deja nada: aplicada después del último día vigente (lote caducado) → Lote caducado: sus fichas valían hasta el 23/12/2026. No aplicar este lote.",
+    "falla y no deja nada: una plataforma del radar no está en public.plataformas (catálogo incompleto) → Catálogo incompleto: se conserva el lote anterior",
+    "falla y no deja nada: aplicada antes de su fecha (el 10/12: revisión futura) → Revisión futura"
+  ],
+  "casos": [
+    {
+      "caso": "la revisión nueva ya estaba importada como borrador (con sus plataformas)",
+      "falla": false,
+      "publicada": "83cec4ed-1eab-c5c3-d1d9-b958320368c5"
+    },
+    {
+      "caso": "la publicada no es la 2026-12-19 (es la 2026-12-02.2, c298f792)",
+      "falla": true,
+      "error": "Publicación distinta de la revisión anterior prevista: c298f792-d94a-9050-f33f-6cc6a5a87ded. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión publicada con otra huella",
+      "falla": true,
+      "error": "La revisión publicada no tiene la identidad prevista o no está aprobada. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "el catálogo está retirado",
+      "falla": true,
+      "error": "Catálogo retirado o control ausente: este lote no autoriza reactivarlo.",
+      "todoIgual": true
+    },
+    {
+      "caso": "la revisión destino ya existe con otra huella",
+      "falla": true,
+      "error": "La revisión destino existe con otra identidad o está retirada",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada después del último día vigente (lote caducado)",
+      "falla": true,
+      "error": "Lote caducado: sus fichas valían hasta el 23/12/2026. No aplicar este lote.",
+      "todoIgual": true
+    },
+    {
+      "caso": "una plataforma del radar no está en public.plataformas (catálogo incompleto)",
+      "falla": true,
+      "error": "Catálogo incompleto: se conserva el lote anterior",
+      "todoIgual": true
+    },
+    {
+      "caso": "aplicada antes de su fecha (el 10/12: revisión futura)",
+      "falla": true,
+      "error": "Revisión futura",
+      "todoIgual": true
+    }
+  ],
+  "inventario": {
+    "rwadar_catalogo.revisiones": 1,
+    "rwadar_catalogo.fuentes": 410,
+    "rwadar_catalogo.plataformas": 181,
+    "rwadar_catalogo.plataforma_fuentes": 750,
+    "rwadar_catalogo.alertas": 287,
+    "rwadar_catalogo.alerta_fuentes": 324,
+    "rwadar_catalogo.ofertas": 80,
+    "public.regiones": 0,
+    "public.plataformas": 0
+  },
+  "lecturaPublica": true,
+  "spiko": {
+    "spiko-smart-cash-dolar": {
+      "mostrada": "4,65 %",
+      "verificadaEl": "2026-12-19",
+      "releida": false
+    },
+    "spiko-smart-cash-euro": {
+      "mostrada": "2,84 %",
+      "verificadaEl": "2026-12-19",
+      "releida": false
+    },
+    "spiko-letras-del-tesoro-dolar": {
+      "mostrada": "3,91 %",
+      "verificadaEl": "2026-12-19",
+      "releida": false
+    },
+    "spiko-letras-del-tesoro-euro": {
+      "mostrada": "2,46 %",
+      "verificadaEl": "2026-12-20",
+      "releida": true
+    },
+    "spiko-letras-del-tesoro-libra": {
+      "mostrada": "4,04 %",
+      "verificadaEl": "2026-12-19",
+      "releida": false
+    },
+    "spiko-smart-cash-libra": {
+      "mostrada": "4,44 %",
+      "verificadaEl": "2026-12-19",
+      "releida": false
+    },
+    "spiko-smart-cash-franco-suizo": {
+      "mostrada": "0,24 %",
+      "verificadaEl": "2026-12-19",
+      "releida": false
+    }
+  },
+  "minimosBrickwise": {},
+  "tarjetasNuevas": {},
+  "tarjetasReleidas": {
+    "bondea-laisves-59-tramo-ii": {
+      "minimo": "Desde 500 € (un bono)",
+      "espana": "Sin comprobar si se puede contratar desde España",
+      "salida": "Salida: Al vencimiento (23 meses); la ficha no menciona venta antes",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "franklin-fobxx-benji-us": {
+      "minimo": "Desde 20 USD en Stellar (100 USD en Aptos, Base o Solana; hasta 5.000.000 USD en Ethereum)",
+      "espana": "No disponible desde España según la fuente",
+      "salida": "Reembolso: Por la app o el portal; el dinero llega al banco en un máximo de siete días",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    },
+    "spiko-letras-del-tesoro-euro": {
+      "minimo": "1 €",
+      "espana": "Disponible desde España según la fuente",
+      "salida": "Reembolso: Diario en días hábiles, con corte a las 11:30 (hora de París); puede limitarse si se pide más del 10 % del fondo",
+      "estado": "Datos con fuente y fecha · consulta las condiciones",
+      "vencida": false
+    }
+  },
+  "resultado": "correcto"
+}

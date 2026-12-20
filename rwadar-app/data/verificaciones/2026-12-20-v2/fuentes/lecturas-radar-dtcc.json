@@ -1,0 +1,18 @@
+{
+ "radar-dtcc-golive": {
+  "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live",
+  "horaUtc": "2026-12-20T10:19:43Z",
+  "http": 429,
+  "archivo": "fuentes/radar-dtcc-golive.txt",
+  "sha256": "6fb603f2ec7f9eeef8bd6d06ba877d1f3d5039d8d12cb61b5cf7d7befddfc1df",
+  "nota": "texto visible con Chromium, sin sesión, tras 15 segundos"
+ },
+ "radar-dtcc-solana": {
+  "url": "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-to-connect-with-solana",
+  "horaUtc": "2026-12-20T10:04:46Z",
+  "http": 429,
+  "archivo": "fuentes/radar-dtcc-solana.txt",
+  "sha256": "baa635ad01014b321aac337321742dd786b8a4b23368e37ecc26b77da36a0df8",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

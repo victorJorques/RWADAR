@@ -1,0 +1,58 @@
+{
+ "cnmv-spiko-clp": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
+  "horaUtc": "2026-12-20T09:46:01Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-clp.txt",
+  "sha256": "92c2ad4c00d793156d85388b95e14aa85bb8151e98f22c6b531054483752c040",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "fairmint-edgar": {
+  "url": "https://data.sec.gov/submissions/CIK0001987611.json",
+  "horaUtc": "2026-12-20T09:47:41Z",
+  "http": 403,
+  "archivo": "fuentes/fairmint-edgar.txt",
+  "sha256": "004236cf3a2e2cbbc17b2ae8ab730a3e6551162c7473a7c3e0238cde2d005b0f",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "fairmint-ta1a": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1987611/000137647426000681/primary_doc.xml",
+  "horaUtc": "2026-12-20T09:47:41Z",
+  "http": 403,
+  "archivo": "fuentes/fairmint-ta1a.txt",
+  "sha256": "88f1952741740ec3aed0e07c121c604c14a08c4a7d44f8dfb8c830cf26d86dac",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "fobxx-folleto": {
+  "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+  "horaUtc": "2026-12-20T09:46:03Z",
+  "http": 200,
+  "archivo": "fuentes/fobxx-folleto.txt",
+  "sha256": "17f1105e7866fc582cab4014bfc75d4ad90452a4b175248d7e63dc95f9a52f4d",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-clases": {
+  "url": "https://public-api.spiko.io/v0/share-classes",
+  "horaUtc": "2026-12-20T09:46:22Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-clases.txt",
+  "sha256": "6e54e4a30a595be00c7c842c9e2a8dd4412770fdf28334f697bf0e61d11ab363",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eutbl-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/EUTBL/latest",
+  "horaUtc": "2026-12-20T09:46:21Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eutbl-nav.txt",
+  "sha256": "f193616b7c6d0da72296fc7a2408f4db52f9ccd55ad332edb8f821bfc8a7c44e",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eutbl-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/EUTBL/yield",
+  "horaUtc": "2026-12-20T09:46:21Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eutbl-yield.txt",
+  "sha256": "afd9a40d818b503d8d2c83bbf7826ce1c2634b3ac0438ea8872d987b3b78d1d6",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

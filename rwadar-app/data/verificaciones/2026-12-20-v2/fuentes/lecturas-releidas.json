@@ -1,0 +1,138 @@
+{
+ "bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-20T09:45:09Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-duk.txt",
+  "sha256": "1286af823bcbe6a7da4b3bc46a3c5cd0a022c8111c67a07cc6fa304c6dc048ed",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-duk-completo": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-20T09:49:36Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-duk-completo.txt",
+  "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-l59-en": {
+  "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+  "horaUtc": "2026-12-20T09:44:49Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-l59-en.txt",
+  "sha256": "3315be12bcc471fb358b3c4810515f8ab12f08d65624e03684112e166d691609",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-l59-lt": {
+  "url": "https://bondea.lt/lt/projektai/laisves-59-obligacijos-ii-etapas",
+  "horaUtc": "2026-12-20T09:44:55Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-l59-lt.txt",
+  "sha256": "642fa08e63311efd37cdec1507246cf9ed7dafb3175ae9370b35d55c6d1d634a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-lista": {
+  "url": "https://bondea.lt/lt/projektai",
+  "horaUtc": "2026-12-20T09:45:02Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-lista.txt",
+  "sha256": "2b92cb5d8e559640275357f68ef6502d623ca47b8d1f0c15b299c67ad48217ca",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fobxx-ficha": {
+  "url": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+  "horaUtc": "2026-12-20T09:45:54Z",
+  "http": 200,
+  "archivo": "fuentes/fobxx-ficha.txt",
+  "sha256": "af664e04592776a07ecd9d26c33b255bf2a84d60c15a367502c680ad2cc4f724",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r01": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+  "horaUtc": "2026-12-20T09:45:47Z",
+  "http": 200,
+  "archivo": "fuentes/r01.txt",
+  "sha256": "b4fae236651548792a07159b3533b39406c00782ff5dd9d6b2f2f160e6cae6ba",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r07": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/Terms_of_Use_EN.pdf",
+  "horaUtc": "2026-12-20T09:45:48Z",
+  "http": 200,
+  "archivo": "fuentes/r07.txt",
+  "sha256": "2bbf8a09fbc30c874689d2f0a6787168eb079ee0a758a360449192efcabf72df",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r08": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+  "horaUtc": "2026-12-20T09:45:48Z",
+  "http": 200,
+  "archivo": "fuentes/r08.txt",
+  "sha256": "fad250531c6ad4ec5d56e04ac1776391c64cf56bc711b4d00b5fe9a812e9eacc",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r11": {
+  "url": "https://docs.spiko.io/documentation/account_management/deposits_withdrawals",
+  "horaUtc": "2026-12-20T09:45:33Z",
+  "http": 200,
+  "archivo": "fuentes/r11.txt",
+  "sha256": "f0d113407a887268ef9dc2e523e94f345c33f99fe7e9d16ddd7dba1ff5044b34",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r12": {
+  "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+  "horaUtc": "2026-12-20T09:45:24Z",
+  "http": 200,
+  "archivo": "fuentes/r12.txt",
+  "sha256": "75b808a289408e43b076f9997aca8307bb91cb86bd35b81c07bcd0b88d2b78ad",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r14": {
+  "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+  "horaUtc": "2026-12-20T09:45:29Z",
+  "http": 200,
+  "archivo": "fuentes/r14.txt",
+  "sha256": "7baf4f6ad40265b8b59df9a7b5c3c666b0e7499117ac9c0825eab21413629234",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r20": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c79399",
+  "horaUtc": "2026-12-20T09:45:39Z",
+  "http": 200,
+  "archivo": "fuentes/r20.txt",
+  "sha256": "30563ec7097d3beeebf7dcb4cfa33ff0b6d470bf2827282ce871d1ada997079c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r29": {
+  "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+  "horaUtc": "2026-12-20T09:45:45Z",
+  "http": 200,
+  "archivo": "fuentes/r29.txt",
+  "sha256": "c6f73c81433a72e9f5bb5a56e82624f2c9ea673dbcf082038868317341cee283",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r34": {
+  "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+  "horaUtc": "2026-12-20T09:45:19Z",
+  "http": 200,
+  "archivo": "fuentes/r34.txt",
+  "sha256": "83d905a274bf851551ffd1d55bb08105968e2273b833f09d1b5bef587b02b085",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-eutbl": {
+  "url": "https://data.spiko.io/eutbl/",
+  "horaUtc": "2026-12-20T09:45:14Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-eutbl.txt",
+  "sha256": "cd94d4d654b3fc6c34306364d2dc0f1963ed27c9d0fc85a3ac5d0ed417de80f4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tzero-benji": {
+  "url": "https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized",
+  "horaUtc": "2026-12-20T09:45:58Z",
+  "http": 200,
+  "archivo": "fuentes/tzero-benji.txt",
+  "sha256": "b6b7654e182fd0a112f7a320c3c2057053475c6344e668753e9c9d11a215b6a6",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

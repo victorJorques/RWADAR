@@ -1,0 +1,39 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "83cec4ed-1eab-c5c3-d1d9-b958320368c5",
+  "hash": "83cec4ed1eabc5c3d1d9b958320368c596d03f9d5539000db6fe6eab358a9ea6",
+  "revisionAnterior": "0b4e19a8-8d0e-64f7-4a4a-627381caf146",
+  "hashRevisionAnterior": "0b4e19a88d0e64f74a4a627381caf146746783f86f9ba185549038d4d17b0cf4",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-20-v2/lectura-publica/",
+  "etiqueta": "2026-12-20",
+  "fechaRadar": "2026-12-20",
+  "revisionDocumental": "2026-12-20",
+  "plataformas": 181,
+  "ofertas": 80,
+  "colecciones": {
+    "principales": 52,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-23",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [
+    "bondea-laisves-59-tramo-ii",
+    "franklin-fobxx-benji-us",
+    "spiko-letras-del-tesoro-euro"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cierres": {
+    "bondea-laisves-59-tramo-ii": "2027-01-01"
+  },
+  "radarComprobadoEntero": false,
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

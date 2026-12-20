@@ -1,0 +1,38 @@
+{
+ "nota": "Portadas de las plataformas nuevas del radar de la entrega del 20/12/2026: realistas, generadas con el modelo «realvisxl» de rwadar-editorial-source/ofertas/fotos.json (mismo estilo, negativo y ajustes; 1024×1024, sin texto). El maestro está en rwadar-editorial-source/<maestro>. Ilustran el tema: no son la sede ni un edificio de la plataforma.",
+ "portadas": [
+  {
+   "empresa": "Stobox RWA Terminal",
+   "maestro": "stobox-rwa-terminal.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Oficina de operaciones de día con un archivador de expedientes y un portátil de espaldas, sin personas, marcas ni pantallas legibles; ilustración, no es una oficina de Stobox.",
+   "paginaReferencia": "https://www.stobox.io/terminal",
+   "foto": {
+    "semilla": 2020,
+    "prompt": "documentary photo of a bright operations office in daytime, a metal filing cabinet with plain document folders, a closed laptop seen from behind on a wooden desk, soft background, no people, no screens, no signs, no logos, no text"
+   }
+  },
+  {
+   "empresa": "Fairmint",
+   "maestro": "fairmint.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Archivo de registros societarios en una oficina luminosa, con estanterías de carpetas sin rótulos legibles; ilustración, no es una oficina de Fairmint.",
+   "paginaReferencia": "https://www.fairmint.com/",
+   "foto": {
+    "semilla": 2021,
+    "prompt": "documentary photo of a bright records room in a modern office, wooden shelves with rows of plain binders and archive boxes, a long table, natural daylight from tall windows, no people, no labels, no signs, no logos, no text"
+   }
+  },
+  {
+   "empresa": "Robotics Capital Markets (RCM)",
+   "maestro": "rcm-protocol-xmaquina.webp",
+   "herramienta": "RealVisXL V5.0 Lightning, generada en local (como las fotos de las ofertas)",
+   "descripcionVisual": "Taller de robótica de día con un brazo mecánico genérico de laboratorio sobre un banco de trabajo, sin figuras humanoides, personas ni marcas; ilustración, no es un producto de ninguna empresa.",
+   "paginaReferencia": "https://rcm.xmaquina.io/",
+   "foto": {
+    "semilla": 2022,
+    "prompt": "documentary photo of a clean robotics workshop in daytime, a generic industrial robotic arm on a workbench with tools and cables, natural light from large windows, no humanoid robot, no people, no logos, no signs, no text"
+   }
+  }
+ ]
+}

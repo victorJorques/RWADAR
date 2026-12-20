@@ -1,0 +1,898 @@
+{
+  "fecha": "2026-12-20",
+  "regiones": [],
+  "plataformas": [],
+  "ofertas": [],
+  "actualizaciones": [
+    {
+      "slug": "bondea-laisves-59-tramo-ii",
+      "oferta": {
+        "slug": "bondea-laisves-59-tramo-ii",
+        "tipo": "rendimiento",
+        "titulo": "Laisvės 59 en Vilna: segundo tramo de bonos en Bondea, ya en financiación",
+        "plataformaSlug": "bondea",
+        "plataformaNombre": "Bondea",
+        "categoria": "Inmobiliario",
+        "pais": "LT",
+        "resumen": "Bondea, plataforma lituana de financiación participativa, tiene en financiación el segundo tramo de bonos del proyecto Laisvės 59, en Vilna: quiere captar 1.580.000 € con bonos de 500 €, a 23 meses y con un interés anunciado del 8,5 % anual que se paga una vez al año. El 20/12 llevaba 797.500 € captados (el 50,47 % del objetivo) y su contador marcaba 12 días.",
+        "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+        "cta": "Ver fuente",
+        "imagenAlt": "Laisvės 59 en Vilna: segundo tramo de bonos en Bondea, ya en financiación",
+        "verificadaEl": "2026-12-20",
+        "vigenciaDias": 12,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": true,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "EUR",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Estado",
+            "valor": "En financiación: 797.500 € captados de 1.580.000 € (50,47 %); el contador marcaba 12 días (20/12/2026)"
+          },
+          {
+            "etiqueta": "Mínimo",
+            "valor": "500 € (un bono)"
+          },
+          {
+            "etiqueta": "Interés anunciado",
+            "valor": "8,5 % anual, pagado una vez al año (horquilla anunciada del 8,5 % al 10 %)"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "23 meses"
+          },
+          {
+            "etiqueta": "Préstamo sobre garantía",
+            "valor": "LTV del 70 %"
+          },
+          {
+            "etiqueta": "Riesgo según Bondea",
+            "valor": "B («bajo»), calificación de la propia plataforma"
+          },
+          {
+            "etiqueta": "Registro",
+            "valor": "Los bonos de Bondea se anotan en una cuenta de valores de Axiology DLT"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "Bondea lo tiene en financiación (su contador marcaba 12 días el 20/12/2026); se suscribe con una cuenta de Bondea y no hemos comprobado si admite residentes en España.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "Es financiación participativa a un promotor: si el proyecto no va bien, puedes perder lo invertido.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "La información completa del proyecto y sus documentos solo se ven con una cuenta de Bondea: no hemos leído el documento de este tramo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "La ficha anuncia hasta un 10 % que no se explica sin entrar en la cuenta; el interés anual que enseña es el 8,5 %.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "La calificación de riesgo «B (bajo)» es de la propia Bondea, no de una agencia independiente.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "A los no residentes en Lituania, Bondea les retiene un 15 % de impuesto lituano sobre los intereses.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "La financiación participativa no está cubierta por los fondos de garantía de depósitos ni de inversores.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          }
+        ],
+        "fuentesActuales": [
+          "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+          "https://bondea.lt/lt/duk"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-20",
+        "descripcion": "Bondea, plataforma lituana de financiación participativa, tiene en financiación («Finansuojamas») el segundo tramo de bonos del proyecto Laisvės 59, en Laisvės pr. 59 (Vilna, Lituania). Según su ficha pública, quiere captar 1.580.000 € con bonos de 500 € cada uno, a 23 meses, con un interés anual del 8,5 % que se paga una vez al año (la ficha anuncia una horquilla del 8,5 % al 10 %), un LTV del 70 % y una calificación de riesgo propia de «B (bajo)». El 20/12/2026 llevaba 797.500 € captados (el 50,47 % del objetivo) y su contador marcaba 12 días de colocación; la información completa pide cuenta. El primer tramo del mismo proyecto captó 656.000 € y figura como financiado. Según Bondea, los bonos que se compran en su plataforma se anotan en una cuenta de valores de Axiology DLT, sociedad de valores lituana.",
+        "fuentes": [
+          "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+          "https://bondea.lt/lt/duk"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Bondea (plataforma de financiación participativa de Lituania)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "La sociedad del proyecto (la ficha pública no da su nombre)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Bonos (obligaciones) del proyecto; no la propiedad del inmueble"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 500 € (un bono)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto en Bondea (Bond price: 500 EUR)."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: admite residentes de Lituania y de otros países, sin lista",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://bondea.lt/lt/duk",
+            "alcance": "Preguntas frecuentes de Bondea: quién puede invertir."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al vencimiento (23 meses); la ficha no menciona venta antes",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto (Bond duration: 23 months)."
+          },
+          {
+            "etiqueta": "Interés anunciado",
+            "valor": "8,5 % anual, una vez al año (horquilla anunciada del 8,5 % al 10 %)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto (Annual interest rate 8.50%; Annual profitability 8.50%-10%; Interest paid frequency: Yearly)."
+          },
+          {
+            "etiqueta": "Estado de la oferta · 20/12/2026",
+            "valor": "En financiación; 797.500 € de 1.580.000 € (50,47 %); quedan 12 días",
+            "fechaDato": "2026-12-20",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto (Finansuojamas 12 days left; Raised: 797 500 €; Goal: 1 580 000 €)."
+          },
+          {
+            "etiqueta": "Registro en DLT",
+            "valor": "Según Bondea, sus bonos se anotan en una cuenta de valores de Axiology DLT; no hemos visto el registro de este tramo",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://bondea.lt/lt/duk",
+            "alcance": "Preguntas frecuentes de Bondea."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "LT"
+          ],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://bondea.lt/lt/duk",
+              "titulo": "Bondea · preguntas frecuentes",
+              "literal": "Investuoti ir registruotis gali ne jaunesni nei 18 metų asmenys – tiek Lietuvos, tiek užsienio valstybių gyventojai.",
+              "consultadaEl": "2026-12-20"
+            }
+          ],
+          "nota": "Bondea admite a residentes de Lituania y de otros países, mayores de 18 años y con la identidad verificada, pero no publica qué países: fuera de Lituania, sin confirmar.",
+          "notaEn": "Bondea accepts residents of Lithuania and other countries, aged 18+ with verified identity, but does not say which countries: outside Lithuania, unconfirmed.",
+          "verificadaEl": "2026-12-20"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-20",
+        "anadidaEl": "2026-12-06",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Bondea dice tener licencia de financiación participativa del Banco de Lituania; no lo hemos comprobado en su registro, y no está inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "Bondea · preguntas frecuentes",
+            "url": "https://bondea.lt/lt/duk"
+          },
+          "consultadaEl": "2026-12-20"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "No hay documento en castellano a la vista: la ficha está en inglés y lituano, y la información completa pide cuenta.",
+          "fuente": {
+            "titulo": "Bondea · ficha del proyecto Laisvės 59 (tramo II)",
+            "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche"
+          },
+          "consultadaEl": "2026-12-20"
+        },
+        "minimoCorto": "500 €",
+        "salidaCorta": "Al vencimiento (23 meses)",
+        "puntos": []
+      },
+      "nota": "En financiación: 9.000 € → 797.500 € captados de 1.580.000 € (50,47 %); contador de 25 → 12 días. Ficha en inglés, en lituano y listado de Bondea, leídos hoy; bono de 500 €, 23 meses y 8,50 % anual, iguales. Vale hasta lo que marca el contador (01/01/2027)."
+    },
+    {
+      "slug": "franklin-fobxx-benji-us",
+      "oferta": {
+        "slug": "franklin-fobxx-benji-us",
+        "tipo": "rendimiento",
+        "titulo": "FOBXX: el monetario tokenizado de Franklin Templeton (BENJI), en EE. UU.",
+        "plataformaSlug": "franklin-templeton",
+        "plataformaNombre": "Franklin Templeton",
+        "categoria": "Tesoro y fondos",
+        "pais": "US",
+        "resumen": "Monetario de EE. UU. de Franklin Templeton invertido en deuda pública estadounidense, efectivo y repos; cada participación es un token BENJI. Para residentes de EE. UU., desde 20 USD en Stellar. No se ofrece en la UE.",
+        "url": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+        "cta": "Ver fuente",
+        "imagenAlt": "FOBXX: el monetario tokenizado de Franklin Templeton (BENJI), en EE. UU.",
+        "verificadaEl": "2026-12-20",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": false,
+        "eu": false,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "USD",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "20 USD en Stellar (más en otras redes)"
+          },
+          {
+            "etiqueta": "Para quién",
+            "valor": "Residentes de EE. UU.; no se ofrece en la UE ni en el EEE"
+          },
+          {
+            "etiqueta": "Qué compras",
+            "valor": "Participaciones de un monetario de deuda pública de EE. UU.; cada una, un token BENJI"
+          },
+          {
+            "etiqueta": "Gastos",
+            "valor": "0,19 % brutos y 0,15 % netos (límite hasta el 31/07/2028)"
+          },
+          {
+            "etiqueta": "Valor liquidativo",
+            "valor": "1,0000 USD (18/12/2026); busca mantener 1 USD, sin garantía"
+          },
+          {
+            "etiqueta": "Patrimonio",
+            "valor": "1.380 millones de USD (30/11/2026)"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "Fondo de EE. UU. que no se ofrece en la UE ni en el EEE: desde España no se puede contratar, y no tiene folleto ni KID europeos.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "Busca mantener 1 USD por participación, pero no lo garantiza: puedes perder dinero. No es una cuenta bancaria ni tiene la garantía de depósitos de EE. UU.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "El mínimo depende de la red: 20 USD en Stellar, pero hasta 5.000.000 USD en Ethereum.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "El dinero del reembolso llega a tu banco en un máximo de siete días desde que se acepta la orden, no al momento.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          }
+        ],
+        "fuentesActuales": [
+          "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+          "https://www.franklintempleton.com/forms-literature/download-preview/9001-P"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-20",
+        "descripcion": "Franklin OnChain U.S. Government Money Fund (FOBXX) es un fondo monetario estadounidense que invierte al menos el 99,5 % en valores públicos de EE. UU., efectivo y repos garantizados con ellos, y busca mantener 1 USD por participación, sin garantía. Su registro de partícipes está en varias redes (Stellar, Aptos, Base, Solana, Polygon, Arbitrum, Avalanche y Ethereum) y cada participación se representa con un token BENJI. Se contrata directamente con el fondo en la app Benji (particulares) o en su portal institucional; el mínimo inicial depende de la red: 20 USD en Stellar, 100 USD en Aptos, Base o Solana, 1.000 USD en Polygon o Arbitrum, 20.000 USD en Avalanche y 5.000.000 USD en Ethereum. Gastos del 0,19 % brutos y 0,15 % netos, con ese límite comprometido hasta el 31/07/2028. Está pensado para residentes de EE. UU.: el folleto dice que no se ofrece en ningún país de la UE ni del EEE, y excluye también Canadá. El 17/12/2026 tZERO anunció que distribuirá FOBXX en EE. UU. Es el mismo fondo; no se ha confirmado que ese canal esté operativo ni cuáles serían sus condiciones. Qué se adquiere: una participación del fondo FOBXX representada por un token BENJI.",
+        "fuentes": [
+          "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+          "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+          "https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Franklin Templeton (Franklin Templeton Trust; gestor, Franklin Advisers)"
+          },
+          {
+            "etiqueta": "Fondo",
+            "valor": "Franklin OnChain U.S. Government Money Fund (FOBXX), fondo monetario de EE. UU."
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Una participación del fondo FOBXX representada por un token BENJI"
+          },
+          {
+            "etiqueta": "Canal",
+            "valor": "App Benji (particulares) o portal institucional, directamente con el fondo"
+          },
+          {
+            "etiqueta": "Redes",
+            "valor": "Stellar, Aptos, Base, Solana, Polygon, Arbitrum, Avalanche y Ethereum"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Estado de la oferta · consulta 20/12/2026",
+            "valor": "Abierto a residentes de EE. UU. en la app Benji",
+            "fechaDato": "2026-12-20",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+            "alcance": "Folleto: «The Fund is available to individual or institutional investors that purchase shares directly from the Fund through the App or Institutional Web Portal (as applicable).»"
+          },
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 20 USD en Stellar (100 USD en Aptos, Base o Solana; hasta 5.000.000 USD en Ethereum)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+            "alcance": "Folleto: «Minimum Initial Investment: Stellar: $20 Aptos: $100 Base: $100 Solana: $100 Polygon: $1,000 Arbitrum: $1,000 Avalanche: $20,000 Ethereum: $5,000,000»."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "No disponible desde España: el folleto excluye la UE y el EEE",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+            "alcance": "Folleto: «the Fund is not registered, and shares of the Fund have not been qualified for distribution, in any member country of the European Union (EU) or European Economic Area (EEA), and may not be directly or indirectly offered or distributed in any such country.»"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Por la app o el portal; el dinero llega al banco en un máximo de siete días",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+            "alcance": "Folleto: «Redemption proceeds will be sent by electronic funds transfer from your App account to your bank account within seven days after we receive your request in proper form.»"
+          },
+          {
+            "etiqueta": "Gastos del fondo",
+            "valor": "0,19 % brutos y 0,15 % netos",
+            "fechaDato": "2026-11-30",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+            "alcance": "Ficha de Franklin Templeton (a 30/11/2026): «Gross Expense Ratio 0.19%», «Net Expense Ratio 0.15%»; folleto: «will not exceed 0.15% until July 31, 2028.»"
+          },
+          {
+            "etiqueta": "Valor liquidativo",
+            "valor": "1,0000 USD por participación",
+            "fechaDato": "2026-12-18",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+            "alcance": "Ficha de Franklin Templeton: «$1.0000 As of 12/18/2026»."
+          },
+          {
+            "etiqueta": "Canal anunciado · tZERO",
+            "valor": "tZERO anunció que distribuirá FOBXX en EE. UU.; sin confirmar que ya opere ni con qué condiciones",
+            "fechaDato": "2026-12-17",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized",
+            "alcance": "Comunicado de tZERO del 17/12/2026: «Under the agreement, tZERO will become the first third-party U.S. distributor of $FOBXX». Es el mismo fondo; no acredita una compra por tZERO hoy, ni su mínimo ni a quién llega."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [],
+          "excluidos": [
+            "UE",
+            "EEE",
+            "CA"
+          ],
+          "conRequisitos": [
+            {
+              "paises": [
+                "US"
+              ],
+              "requisito": "Ser residente de EE. UU. y abrir cuenta en la app Benji o en el portal institucional",
+              "requisitoEn": "Be a US resident and open an account in the Benji app or the institutional portal"
+            }
+          ],
+          "fuentes": [
+            {
+              "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+              "titulo": "Franklin Templeton · folleto de FOBXX · EE. UU.",
+              "literal": "The Fund and other Franklin Templeton funds are intended for sale to residents of the United States, and, with very limited exceptions, are not registered or otherwise offered for sale in other jurisdictions.",
+              "consultadaEl": "2026-12-20"
+            },
+            {
+              "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+              "titulo": "Franklin Templeton · folleto de FOBXX · UE y EEE",
+              "literal": "the Fund is not registered, and shares of the Fund have not been qualified for distribution, in any member country of the European Union (EU) or European Economic Area (EEA), and may not be directly or indirectly offered or distributed in any such country.",
+              "consultadaEl": "2026-12-20"
+            },
+            {
+              "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+              "titulo": "Franklin Templeton · folleto de FOBXX · Canadá",
+              "literal": "Prospective investors may be required to declare that they are not Canadian residents and are not acquiring shares on behalf of any Canadian residents.",
+              "consultadaEl": "2026-12-20"
+            }
+          ],
+          "nota": "Pensado para residentes de EE. UU., con muy pocas excepciones que el folleto no detalla. No se ofrece en la UE ni en el EEE (tampoco en España) y excluye Canadá. El resto de países, sin confirmar.",
+          "notaEn": "Intended for US residents, with very limited exceptions the prospectus does not detail. Not offered in the EU or EEA (nor in Spain), and Canada is excluded. Other countries, unconfirmed.",
+          "verificadaEl": "2026-12-20"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-20",
+        "anadidaEl": "2026-12-18",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Es un fondo registrado en EE. UU.; el folleto dice que no está registrado en ningún país de la UE ni del EEE y la CNMV no lo supervisa.",
+          "fuente": {
+            "titulo": "Franklin Templeton · folleto de FOBXX",
+            "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P"
+          },
+          "consultadaEl": "2026-12-20"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "Solo tiene folleto estadounidense; no hay KID europeo.",
+          "fuente": {
+            "titulo": "Franklin Templeton · folleto de FOBXX",
+            "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P"
+          },
+          "consultadaEl": "2026-12-20"
+        },
+        "minimoCorto": "20 USD (Stellar)",
+        "salidaCorta": "Reembolso en la app",
+        "puntos": [
+          {
+            "texto": "Gastos netos: 0,15 por 100 hasta 07/2028",
+            "fuente": {
+              "titulo": "Franklin Templeton · ficha de FOBXX",
+              "url": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund"
+            }
+          }
+        ]
+      },
+      "nota": "Valor liquidativo 1,0000 USD del 17/12 → 18/12/2026; se añade el anuncio de tZERO del 17/12 como canal futuro, sin confirmar que opere. Ficha de Franklin Templeton, folleto y comunicado de tZERO, leídos hoy."
+    },
+    {
+      "slug": "spiko-letras-del-tesoro-euro",
+      "oferta": {
+        "slug": "spiko-letras-del-tesoro-euro",
+        "tipo": "rendimiento",
+        "titulo": "Spiko Letras del Tesoro Euro",
+        "plataformaSlug": "spiko",
+        "plataformaNombre": "Spiko",
+        "categoria": "Tesoro y fondos",
+        "pais": "FR",
+        "resumen": "Fondo monetario UCITS en euros que invierte en letras del Tesoro de la zona euro, con acciones registradas en blockchain. Valor liquidativo variable y capital no garantizado.",
+        "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+        "cta": "Ver fuente",
+        "imagenAlt": "Spiko Letras del Tesoro Euro",
+        "verificadaEl": "2026-12-20",
+        "vigenciaDias": 15,
+        "permanente": false,
+        "disponibleEs": true,
+        "eu": null,
+        "fueraLadrillo": true,
+        "puntuacion": null,
+        "rentabilidad": {
+          "mostrada": "2,46 %",
+          "literal": "Rentabilidad histórica anualizada de los últimos 30 días que publica Spiko Data con el valor liquidativo del 20/12/2026 (1,065473 €); consultada el 20/12/2026. Variable y no garantizada."
+        },
+        "precio": null,
+        "metricas": [
+          {
+            "etiqueta": "Mínimo",
+            "valor": "1 EUR"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          },
+          {
+            "etiqueta": "Supervisor",
+            "valor": "AMF (fondo) · Spiko SICAV inscrita en la CNMV para su comercialización (n.º 2380); la CNMV no detalla sus fondos uno a uno"
+          },
+          {
+            "etiqueta": "Gastos corrientes (KID)",
+            "valor": "0,25 % anual"
+          },
+          {
+            "etiqueta": "Entrada / salida",
+            "valor": "0 % / 0 %"
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario, corte 11:30 (París)"
+          },
+          {
+            "etiqueta": "Riesgo KID",
+            "valor": "1 de 7, sin contar los riesgos del registro en blockchain y de la cartera digital (el KID los deja fuera)"
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 30 días · 20/12/2026",
+            "valor": "2,46 %"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "Capital no garantizado; la rentabilidad cambia a diario con los tipos de interés.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          },
+          {
+            "texto": "El reembolso puede limitarse si las solicitudes superan el 10 % del patrimonio del fondo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-20"
+          }
+        ],
+        "estadoRevision": "actual",
+        "fuentesActuales": [
+          "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+          "https://data.spiko.io/eutbl/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es"
+        ],
+        "coleccion": "principales",
+        "moneda": "EUR",
+        "patrocinada": false
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-20",
+        "descripcion": "Fondo monetario UCITS en euros que invierte en letras del Tesoro de la zona euro, con acciones registradas en blockchain. Valor liquidativo variable y capital no garantizado. Qué se adquiere: Acciones de capitalización de la clase EUR (FR001400ODL1) del compartimento, inscritas a nombre del titular en un registro DLT; el valor sigue el valor liquidativo diario.",
+        "fuentes": [
+          "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+          "https://data.spiko.io/eutbl/",
+          "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+          "https://docs.spiko.io/documentation/product_overview/fund_availability",
+          "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+          "https://geco.amf-france.org/produit-d-epargne/c79399",
+          "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+          "https://docs.spiko.io/documentation/account_management/deposits_withdrawals",
+          "https://cdn.spiko.finance/legal_docs/EN/Terms_of_Use_EN.pdf"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Spiko"
+          },
+          {
+            "etiqueta": "Entidad que comercializa",
+            "valor": "Spiko Finance SAS (empresa de servicios de inversión, ACPR CIB 19183; distribuidor y receptor de órdenes designado por la gestora). En el registro de la CNMV figura además ALDANA CAPITAL, S.A., A.V. como comercializadora de SPIKO SICAV en España."
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "SPIKO SICAV (SICAV francesa UCITS de compartimentos), compartimento SPIKO EU T-BILLS MONEY MARKET FUND; sociedad gestora TWENTY FIRST CAPITAL (AMF GP 11000029)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Acciones de capitalización de la clase EUR (FR001400ODL1) del compartimento, inscritas a nombre del titular en un registro DLT; el valor sigue el valor liquidativo diario."
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          },
+          {
+            "etiqueta": "Identificador",
+            "valor": "ISIN FR001400ODL1 · AMF SCV20240014 (compartimento) / SCV20240012 (SICAV) · LEI gestora 969500WSBA6KS8V1OR80"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Gestión publicada",
+            "valor": "0,25 %",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "alcance": "La ficha de producto describe esta comisión como anual. Condición observada; no se inventa una fecha de entrada en vigor."
+          },
+          {
+            "etiqueta": "Gestión publicada",
+            "valor": "0,25 %",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-20",
+            "alcance": "Observación en la fuente pública del proveedor el 20/12/2026. No acredita ejecución, elegibilidad individual ni un resultado garantizado."
+          },
+          {
+            "etiqueta": "Comisión de gestión · 20/12/2026",
+            "valor": "0,25 %",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "alcance": "Visto en la fuente oficial el 20/12/2026. Cifra indicativa y variable; no garantiza disponibilidad, elegibilidad ni rentabilidad futura."
+          },
+          {
+            "etiqueta": "Estado de la oferta · consulta 20/12/2026",
+            "valor": "Statut : Vivant · Type de souscripteurs : Tous souscripteurs",
+            "fechaDato": "2026-12-20",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://geco.amf-france.org/produit-d-epargne/c79399",
+            "alcance": "GECO 20/12/2026: vivo, todo tipo de suscriptores. Spiko publica en su API el valor liquidativo del 20/12/2026 (1,065473 €). No se ha hecho el alta. Localizador: ficha GECO del compartimento."
+          },
+          {
+            "etiqueta": "Comisiones · consulta 20/12/2026",
+            "valor": "Gastos de gestión y otros gastos administrativos u operativos: 0,25 % del valor de su inversión al año. Este porcentaje se basa en los costes reales del último año.",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "El folleto fija un máximo contractual distinto: gestión 0,30 % IVA incl. + gastos operativos máx. 0,10 % (p. 36). No sumar ni presentar 0,40 % como coste cobrado. Comisiones de red DLT a cargo del inversor y posible cargo de hasta 500 EUR + IVA por recuperar acceso a la wallet (p. 24/36). Localizador: KID ES 01/09/2026, p. 3 «Composición de los costes»."
+          },
+          {
+            "etiqueta": "Custodia · consulta 20/12/2026",
+            "valor": "Depositario: CACEIS Bank ... los activos del Producto conservados por el depositario no se verán afectados",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Segregación legal frente a la gestora y al depositario; riesgo de wallet y DLT recogido como riesgo no incluido en el indicador. Localizador: KID ES p. 1 «Otra información» y p. 2 «¿Qué ocurre si TWENTY FIRST CAPITAL no puede realizar los pagos?»."
+          },
+          {
+            "etiqueta": "Salida · consulta 20/12/2026",
+            "valor": "Las solicitudes ... son centralizadas por Spiko Finance a más tardar a las 11:30 (hora de París). Estas solicitudes se ejecutan sobre la base del último valor liquidativo conocido.",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Mecanismo de limitación de reembolsos (gate) si se alcanza el 10 % del patrimonio neto. La página comercial «Particulares» dice que las órdenes antes de las 15:00 (CET) llegan al día hábil siguiente (T+1): no coincide con el corte de 11:30 del KID y de docs.spiko.io; prevalece el KID. Localizador: KID ES p. 3 «¿Cuánto tiempo debo mantenerlo...?»."
+          },
+          {
+            "etiqueta": "Reembolso inmediato · consulta 20/12/2026",
+            "valor": "Instant transfers are supported for amounts up to €500,000 per day",
+            "fechaDato": "2026-06-30",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://docs.spiko.io/documentation/account_management/deposits_withdrawals",
+            "alcance": "Servicio de Spiko Finance (cesión de crédito), sujeto a elegibilidad y suspensión; no garantiza instantaneidad y la diferencia de VL del D+1 no se devuelve al cliente (ToU §12.2–12.3). Localizador: docs.spiko.io «Deposits and Withdrawals» · Terms of Use v2.2 art. 12."
+          },
+          {
+            "etiqueta": "Acceso desde España (particulares) · consulta 20/12/2026",
+            "valor": "Customer: a Customer may be a natural person with full legal capacity ... (i) a consumer",
+            "fechaDato": "2026-06-30",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Terms_of_Use_EN.pdf",
+            "alcance": "El KID ES dice «dirigido a todo tipo de inversores»; AMF: «Tous souscripteurs». Localizador: Terms of Use v2.2, art. 2 «Customer»; docs.spiko.io «Individuals»."
+          },
+          {
+            "etiqueta": "Riesgos · consulta 20/12/2026",
+            "valor": "Hemos clasificado este Producto en el indicador de riesgo 1 sobre 7 ... El capital no está garantizado",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Riesgos adicionales: tecnología DLT, custodia de la wallet, liquidación en tokens de dinero electrónico, rentabilidad negativa en periodos de tipos negativos. Localizador: KID ES pp. 1–2."
+          },
+          {
+            "etiqueta": "Rentabilidad publicada · 30 días",
+            "valor": "2,46 %",
+            "fechaDato": "2026-12-20",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://data.spiko.io/eutbl/",
+            "alcance": "Rentabilidad histórica anualizada a 30 días que publica Spiko Data con el valor liquidativo del 20/12/2026 (1,065473 €), consultada el 20/12/2026. Variable y no garantizada."
+          },
+          {
+            "etiqueta": "Mínimo de inversión (clase EUTBL)",
+            "valor": "Desde 1 €",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 20/12/2026. Suscripción inicial mínima de 1 EUR de la clase EUTBL (folleto de la SICAV); otras clases pueden tener otro mínimo."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Disponible para residentes en España tras el alta y la verificación (KYC) del proveedor.",
+            "fechaDato": "2026-11-26",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+            "alcance": "Comprobado de nuevo en la fuente el 20/12/2026. Tabla de disponibilidad del proveedor: España marcada; no se admiten personas estadounidenses."
+          },
+          {
+            "etiqueta": "Reembolso",
+            "valor": "Diario en días hábiles, con corte a las 11:30 (hora de París); puede limitarse si se pide más del 10 % del fondo",
+            "fechaDato": "2026-09-01",
+            "fechaConsulta": "2026-12-20",
+            "fuente": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+            "alcance": "Comprobado de nuevo en la fuente el 20/12/2026. KID en español y folleto."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "AT",
+            "BG",
+            "HR",
+            "CY",
+            "CZ",
+            "DK",
+            "EE",
+            "FI",
+            "FR",
+            "DE",
+            "GR",
+            "HU",
+            "IS",
+            "IE",
+            "IT",
+            "LV",
+            "LI",
+            "LT",
+            "LU",
+            "MT",
+            "NL",
+            "NO",
+            "PL",
+            "PT",
+            "RO",
+            "SK",
+            "SI",
+            "ES",
+            "SE"
+          ],
+          "excluidos": [
+            "US",
+            "GB",
+            "CH",
+            "HK",
+            "SG",
+            "AE",
+            "JP",
+            "BR",
+            "MX",
+            "CA",
+            "AU"
+          ],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability (docs.spiko.io)",
+              "literal": "They can be distributed in France and, through the UCITS marketing passport, in every other country of the European Economic Area (EEA) where the share class has been registered. Outside the EEA, they can be distributed only where they are recognized under the local regime: in the United Kingdom, Smart Cash is recognized by the Financial Conduct Authority (FCA) under the Overseas Funds Regime (OFR).",
+              "consultadaEl": "2026-12-20"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+              "titulo": "Spiko · Fund Availability · tabla por país",
+              "literal": "🇪🇸 Spain ✅ ✅ ✅ ❌ … 🇮🇹 Italy ✅ ✅ ✅ ❌ … 🇩🇪 Germany ✅ ✅ ✅ ❌ … 🇬🇧 United Kingdom ✅ ❌ ❌ ❌",
+              "consultadaEl": "2026-12-20"
+            },
+            {
+              "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+              "titulo": "Spiko · Onboarding Restrictions",
+              "literal": "For regulatory reasons, we can onboard clients from all countries except the following ones: … North America: United States … Europe: Belarus, Monaco, Russia, Ukraine",
+              "consultadaEl": "2026-12-20"
+            },
+            {
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+              "titulo": "KID en español del compartimento",
+              "literal": "El Producto no se comercializa entre inversores estadounidenses que entren en la definición de « U.S. Persons», tal y como se resume en el folleto del Producto.",
+              "consultadaEl": "2026-12-20"
+            }
+          ],
+          "nota": "Spiko publica una tabla de los países donde puede venderse cada fondo: este fondo (T-Bills) está en los 29 países del Espacio Económico Europeo de la tabla; Bulgaria, que Spiko excluía hasta el 07/12/2026, ya se admite; no se vende a personas de EE. UU. y fuera de esa lista no puede distribuirse. España, confirmada.",
+          "notaEn": "Spiko publishes a per-country table: this fund (T-Bills) can be distributed in the 29 EEA countries listed; Bulgaria, excluded by Spiko until 07/12/2026, is now accepted; it is not sold to US persons, and outside that list it cannot be distributed. Spain confirmed.",
+          "verificadaEl": "2026-12-20"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-20",
+        "anadidaEl": "2026-09-30",
+        "supervisada": {
+          "cumple": true,
+          "motivo": "Spiko Finance está autorizada en Francia (ACPR) y figura en la CNMV (n.º 5325) para tramitar órdenes sobre fondos.",
+          "fuente": {
+            "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+            "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+          },
+          "consultadaEl": "2026-12-20"
+        },
+        "documentoEspana": {
+          "cumple": true,
+          "motivo": "KID oficial en español para todo inversor; la SICAV figura en la CNMV (n.º 2380) y la tabla de países de Spiko marca España.",
+          "fuente": {
+            "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+            "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
+          },
+          "consultadaEl": "2026-12-20"
+        },
+        "minimoCorto": "1 €",
+        "salidaCorta": "Reembolso diario",
+        "puntos": [
+          {
+            "texto": "Inscrita en la CNMV (UE)",
+            "fuente": {
+              "titulo": "CNMV · Spiko Finance SASU, ESI del EEE en libre prestación n.º 5325",
+              "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es"
+            }
+          },
+          {
+            "texto": "KID en español",
+            "fuente": {
+              "titulo": "Spiko EU T-Bills Money Market Fund · Documento de datos fundamentales en español (01/09/2026)",
+              "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf"
+            }
+          }
+        ]
+      },
+      "nota": "Rentabilidad histórica anualizada a 30 días según Spiko Data 2,44 % → 2,46 %, con el valor liquidativo del 17/12 (1,065253 €) → 20/12/2026 (1,065473 €, fecha de valor que da Spiko). Página de datos y API pública de Spiko; la web comercial sigue en 2,44 % como «rentabilidad neta actual», otra métrica."
+    }
+  ],
+  "retiradas": [],
+  "cambiosRadar": {},
+  "cierres": {
+    "bondea-laisves-59-tramo-ii": {
+      "fecha": "2027-01-01",
+      "prueba": {
+        "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+        "hora": "2026-12-20T09:44:49Z",
+        "literal": "Finansuojamas 12 days left",
+        "copia": {
+          "archivo": "fuentes/bondea-l59-en.txt",
+          "sha256": "3315be12bcc471fb358b3c4810515f8ab12f08d65624e03684112e166d691609",
+          "contiene": [
+            "Time left before the end of distribution"
+          ]
+        }
+      }
+    }
+  },
+  "descartes": {
+    "reental-madrid-8": "Reental Madrid 8: su ficha corporativa (16/12) da el importe del proyecto (1.263.200 €), no un mínimo personal, y ni su página de proyectos ni su dapp acreditan una orden con mínimo, ventana o cupo.",
+    "rcm-series-01-1x": "RCM Series 01 (robótica): el aviso del programa acredita la estructura de notas, no una suscripción ejecutable; la apertura del 21/12 sale de una copia de un anuncio social que no se dejó leer. Entra RCM solo como plataforma informativa.",
+    "franklin-fobxx-tzero": "El anuncio de tZERO (17/12) es un canal futuro del mismo fondo: se añade como nota fechada en la ficha de FOBXX, no como oferta nueva.",
+    "hausera-cartagena-16": "Retirada por decisión editorial desde el 17/12; no vuelve sin orden de la dirección. Hausera sigue destacada hasta el 23/12.",
+    "spiko-otras-seis-clases": "Smart Cash EUR, USD, GBP y CHF, USTBL y UKTBL siguen con el VL del 18/12 (el vigía no ve cambios): no se tocan hoy.",
+    "binaryx-la-casa-espanola-4-roots-4": "Binaryx: las cifras públicas son recaudación mostrada, no mínimo ejecutable, derechos ni alta desde España.",
+    "lofty-2208-murray-222-57th": "Lofty: siguen sin una orden ejecutable desde la consulta pública; el pliego del DFI de Washington no es una resolución firme.",
+    "thkn1": "TOHKN THKN1: cerrada en origen; no se da de alta.",
+    "liqi-creditos-empresas": "tokens.liqi.com.br respondió 403 al documento. No se elude: sigue vencida y sin cifras.",
+    "mtbill": "midas.app respondió 403 al documento. No se elude: sigue vencida y sin cifras."
+  },
+  "grupos": [
+    "bondea",
+    "fobxx",
+    "spiko"
+  ],
+  "altasRevisadas": true,
+  "estadoProtegida": null
+}

@@ -397,6 +397,9 @@
   },
   "tokio-banco-central-piedra": {
    "origen": "ia"
+  },
+  "mesa-analisis-carpetas-dia": {
+   "origen": "ia"
   }
  }
 }
