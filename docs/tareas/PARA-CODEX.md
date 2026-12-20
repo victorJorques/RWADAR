@@ -6,6 +6,41 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 20 de diciembre de 2026 (135) · Claude · Actualización del día con el documento V2 (ciclo 2026-12-20)
+
+- **Orden de Víctor:** «Actualiza Rwadar».
+- **Catálogo aplicado** (run 50617825647, revisión `83cec4ed`, anterior `0b4e19a8`): 181 plataformas y 80 ofertas (52/25/3).
+  Entrega **documental** (PR #479): radar sin cambios.
+  - Bondea Laisvės 59, tramo II: 797.500 de 1.580.000 € y contador de 12 días el 20/12; vale hasta el 01/01/2027.
+  - Spiko Letras del Tesoro Euro: valor liquidativo 1,065473 € del 20/12; 2,46 % a 30 días (Spiko Data).
+  - Franklin FOBXX (Benji): canal anunciado por tZERO el 17/12, sin confirmar que funcione.
+- **Por qué documental:** las dos fuentes de DTCC del radar dieron 429 con el reto de Vercel («No se pudo verificar tu
+  navegador · Código 21») de 09:48 a por lo menos 12:00 UTC, con curl, Chromium y el buscador. No se eludió. La base exige
+  que todas las fuentes de una revisión se lean ese día, así que el radar no podía cambiar. **Quedan para la entrega
+  siguiente** (cuando DTCC se deje leer): Stobox RWA Terminal, Fairmint y RCM (Robotics Capital Markets), con sus portadas
+  ya hechas y vistas, y las cifras del radar del día (Bitfinex, Bitwise, FINMA, Nexbridge, Panthertrade, CAMFF, Plume,
+  AMINA). Todo está en el PR cerrado #478 (rama `claude/catalogo-2026-12-20`, commit `cc90b48`): `propuestas.py`,
+  `cambios-radar.py`, `comprobaciones-nuevas.json` (11) y las portadas; falta solo la lectura de DTCC.
+- **Noticias:** una nueva arriba en «Hoy»: «Ethena y Spiko: la aprobación no fue hoy» (el comité de Ethena la aprobó el
+  18/11; techos de 500 M$ en 2026 y 1.000 M$ en 2027). Foto nueva `mesa-analisis-carpetas-dia` (semilla 2013; la primera
+  salió con un calendario con letras falsas). Sale la más antigua (carbono de China); siguen 24.
+- **Gráfico:** «Foto diaria» a mano (run 50617859010): 53.828 millones de USD el 20/12 (52.643 el 19/12). La serie de
+  /mercado/ no se rehízo («se acabó el tiempo… se conserva la anterior»); relanzada (run 50622019842): 46.626 M$ (31 tokens),
+  y la web publicada otra vez (revisión 50624463075, producción 50624651831). Inicio sigue diciendo «Revisado el 19/12»: es la
+  fecha del radar, que hoy no cambia.
+- **Sincronización y sello:** PR #480 (15 frases nuevas en inglés). **Web:** revisión (50620455507) y producción
+  (50621338704), vistas a 390 y 1366 px. **OTA** (50620457334, `ambas`): Android, grupo
+  `ba31d477-1ace-465b-b57a-80bc4e8a819d`; iPhone, grupo `5ffeac2a-8ad6-4c80-953a-06fedcb5060b`.
+- **Avisos:** 132 (Ethena, al momento). En la cola: 133 Bondea, 134 FOBXX y Spiko, 135 gráfico. La campana enseña solo
+  el 132. Los avisos de las plataformas no se encolan hasta que estén publicadas.
+- **Fuera, con motivo:** Fairmint en EDGAR (403, no se elude); la nota de «pulso de mercado» (no hay sitio de notas de
+  mercado); Madrid 8 y las series de RCM (el documento no las da de alta); Cartagena 16 sigue retirada; Hausera destacada
+  hasta el 23/12 sin tocar.
+- **Aprendido:**
+  - El prompt de una foto no puede pasar de 77 piezas de CLIP: si no, se corta sin avisar.
+  - `rwadar-fichas-en.json` no se ordena: las frases nuevas se añaden al final.
+  - En Playwright, `waitUntil: 'load'` (con `networkidle` la web no termina nunca por el directo).
+
 ## 19 de diciembre de 2026 (134) · Claude · Actualización del día con el documento V2 (ciclo 2026-12-19)
 
 - **Orden de Víctor:** «Actualiza Rwadar haz todo como siempre».

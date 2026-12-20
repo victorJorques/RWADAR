@@ -28,6 +28,9 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 - Ninguna plataforma se descarta sin una fuente citable. Las licencias son las que declara cada plataforma.
 - En las copias de las fuentes no van nombres de personas.
 - Nada secreto en Git: gitleaks antes del PR.
+- **Si una fuente del radar pone un reto anti-bots** (DTCC, 20/12: 429 de Vercel toda la mañana), no se elude. Como la base
+  exige leer hoy todas las fuentes del radar para cambiarlo, ese día sale la entrega documental (ofertas y noticias, radar
+  igual) y las plataformas y cifras del radar van en la entrega siguiente, cuando la fuente se deje leer.
 
 ## 3. Ofertas
 
@@ -78,6 +81,8 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   ayer.
 - Tras publicar, se mira que el punto de hoy tenga sentido. El 14/12, CoinGecko dio una lectura incompleta que pintaba
   una caída falsa; `foto-diaria.mjs` ya la rechaza.
+- «Foto diaria» puede acabar en verde sin rehacer la serie de **/mercado/** («se acabó el tiempo para la serie diaria. Se
+  conserva la anterior», 20/12). Se mira su registro; si pasa, se relanza y se vuelve a publicar la web.
 
 ## 7. Publicar el catálogo (orden fijo)
 
