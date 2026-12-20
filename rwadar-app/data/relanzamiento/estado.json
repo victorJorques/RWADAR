@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-19",
+  "actualizadoEl": "2026-12-20",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo del 19/12/2026 aplicado (revisión 0b4e19a8): alta informativa de TAS Digital Settlement Hub, 1exchange como operador de mercado reconocido en Singapur, retirada de Nomura Landport por fin de plazo y seis fichas de Spiko con el valor liquidativo del 18/12.",
+  "nota": "Catálogo del 20/12/2026 (revisión 83cec4ed): 3 fichas releídas (Bondea Laisvės 59 tramo II, Spiko EUTBL y FOBXX) y la noticia del día; el radar no cambia porque DTCC no se deja leer",
   "revisionAprobada": {
-    "commit": "060a96341be6c50732092693d7727c0575f1c15d",
-    "contenidoSha256": "sha256:d5a00a84ec4d525f1f132f6802af840163f96174e71167544adbccd06f1b0f56",
+    "commit": "81f65bb28fa684e7ce31d490eac082763062979e",
+    "contenidoSha256": "sha256:7c98d9f5ed6195ebe54a2afb36616a0fe2a3ed906e4c9c843b508f5b34b6c52e",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
