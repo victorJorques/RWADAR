@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "API de lectura /api/v1 (ofertas, plataformas y noticias oficiales) en el servidor de la web; el catálogo, las noticias y las páginas no cambian",
+  "nota": "API de lectura /api/v1 con diez organismos oficiales; el catálogo, las noticias y las páginas no cambian",
   "revisionAprobada": {
-    "commit": "310556e423af06667f1829d394982d36b068e50b",
-    "contenidoSha256": "sha256:f4526217da4934d2526f606f764fe5b40304b1f3785a8b6e93a4c73924af1e38",
+    "commit": "137ac453595114b7c48b4e8e68bb9d65ee14be72",
+    "contenidoSha256": "sha256:2ccb8d9824fa3efb32402852208f125813c60f5d0a438fdf6624c0551766352e",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
