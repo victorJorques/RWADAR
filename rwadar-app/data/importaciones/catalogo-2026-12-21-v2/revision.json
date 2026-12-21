@@ -1,0 +1,37 @@
+{
+  "versionEsquema": 2,
+  "revisionId": "01cd00cc-6b32-c610-ddc5-63706a008a61",
+  "hash": "01cd00cc6b32c610ddc563706a008a61d8a44f1d040debea06f1b350b39ab1a7",
+  "revisionAnterior": "83cec4ed-1eab-c5c3-d1d9-b958320368c5",
+  "hashRevisionAnterior": "83cec4ed1eabc5c3d1d9b958320368c596d03f9d5539000db6fe6eab358a9ea6",
+  "revisionAnteriorComprobadaEnRemoto": true,
+  "lecturaPublica": "rwadar-app/data/verificaciones/2026-12-21-v2/lectura-publica/",
+  "etiqueta": "2026-12-21",
+  "fechaRadar": "2026-12-21",
+  "revisionDocumental": "2026-12-21",
+  "plataformas": 181,
+  "ofertas": 80,
+  "colecciones": {
+    "principales": 52,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "vigenciaDias": 20,
+  "venceTrasEl": "2026-12-23",
+  "nuevasAltas": 0,
+  "ofertasAltas": [],
+  "plataformasAltas": [],
+  "ofertasReleidas": [
+    "bondea-laisves-59-tramo-ii"
+  ],
+  "retiradas": 0,
+  "ofertasRetiradas": [],
+  "cierres": {
+    "bondea-laisves-59-tramo-ii": "2027-01-01"
+  },
+  "radarComprobadoEntero": false,
+  "tablasPublicas": [],
+  "estado": "borrador",
+  "aplicadoEnRemoto": false,
+  "publicacionWeb": false
+}

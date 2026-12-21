@@ -1,12 +1,150 @@
 {
   "version": 1,
-  "actualizadoEl": "2026-12-20",
+  "actualizadoEl": "2026-12-21",
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
+      "id": "investax-galactica-pegasus-4-financiacion-maritima-2026-12-21",
+      "fecha": "2026-12-21",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Ya no solo pisos: una naviera busca financiarse con tokens",
+      "resumen": "InvestaX anunció Pegasus 4, crédito privado de Galactica para financiar a corto plazo a una naviera de Yakarta. Su ficha fija un objetivo de 2,5 millones de dólares y un plazo de 180 días. Es solo para inversores acreditados e institucionales y la ficha pública solo permite registrar interés.",
+      "porQueImporta": "La financiación puente cubre el tiempo entre pagar un buque y recibir el préstamo bancario a largo plazo: la tokenización sale de los inmuebles y la bolsa. El objetivo de 2,5 millones no es dinero captado.",
+      "en": {
+        "titulo": "Not just flats: a shipping firm seeks funding with tokens",
+        "resumen": "InvestaX announced Pegasus 4, Galactica private credit providing short-term financing to a Jakarta shipping company. The deal page gives a USD 2.5 million target and a 180-day period. It is for accredited and institutional investors only and the public page only takes expressions of interest.",
+        "porQueImporta": "Bridge financing covers the time between paying for a vessel and securing long-term bank funding: tokenisation moves beyond property and shares. The USD 2.5 million target is not money raised.",
+        "tituloInformativo": "InvestaX and Galactica announce Pegasus 4, a tokenised maritime financing deal in Indonesia"
+      },
+      "fuente": {
+        "nombre": "InvestaX: comunicado de Pegasus 4 (21/12/2026)",
+        "url": "https://investax.io/blog/galactica-launches-pegasus-4-on-investax",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-21",
+      "tituloInformativo": "InvestaX y Galactica anuncian Pegasus 4, financiación marítima tokenizada en Indonesia"
+    },
+    {
+      "id": "bitget-eu-fma-mica-austria-2026-12-21",
+      "fecha": "2026-12-21",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "UE",
+      "titulo": "Bitget EU logra la licencia MiCA en Austria. ¿Y en España?",
+      "resumen": "Bitget anunció el 21/12 que su filial Bitget EU GmbH ha recibido de la FMA, el supervisor austriaco, la autorización para prestar servicios de criptoactivos con MiCA. Dice que ha iniciado el trámite para operar en otros países del Espacio Económico Europeo; su nueva plataforma sigue en lista de espera.",
+      "porQueImporta": "La autorización es de una sociedad concreta: no aprueba los productos de Bitget Global, ni acciones tokenizadas ni derivados. No está confirmado que ya preste el servicio en España.",
+      "en": {
+        "titulo": "Bitget EU wins a MiCA licence in Austria. What about Spain?",
+        "resumen": "Bitget announced on 21/12 that its subsidiary Bitget EU GmbH has received authorisation from Austria’s FMA to provide crypto-asset services under MiCA. It says it has started the process to operate in other European Economic Area countries; its new platform still has a waitlist.",
+        "porQueImporta": "The authorisation covers one specific company: it does not approve Bitget Global’s products, tokenised shares or derivatives. It is not confirmed that the service is already available in Spain.",
+        "tituloInformativo": "Bitget says Austria’s FMA has authorised Bitget EU as a crypto-asset service provider under MiCA"
+      },
+      "fuente": {
+        "nombre": "Bitget: comunicado de Bitget EU (21/12/2026)",
+        "url": "https://www.bitget.com/blog/articles/bitget-eu-micar-authorisation-austria",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-21",
+      "tituloInformativo": "Bitget anuncia que la FMA austriaca ha autorizado a Bitget EU como proveedor de servicios de criptoactivos con MiCA"
+    },
+    {
+      "id": "kakao-pay-coinbase-stablecoin-won-2026-12-21",
+      "fecha": "2026-12-21",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Kakao Pay y Coinbase exploran una stablecoin en won",
+      "resumen": "Kakao Pay anunció el 21/12 un acuerdo con Coinbase para estudiar cómo llevar una stablecoin en won surcoreano a más mercados, con la infraestructura de Coinbase. Es un acuerdo exploratorio: no hay moneda emitida, ni emisor, fecha de lanzamiento o red definitiva.",
+      "porQueImporta": "La cuestión no es solo crear el token, sino si podrá usarse en pagos internacionales y con qué reglas. ¿Para qué lo usarías antes: enviar dinero fuera o pagar a un proveedor?",
+      "en": {
+        "titulo": "Kakao Pay and Coinbase explore a Korean won stablecoin",
+        "resumen": "Kakao Pay announced on 21/12 an agreement with Coinbase to explore ways to take a Korean won stablecoin to more markets, using Coinbase’s infrastructure. It is exploratory: there is no live coin, issuer, launch date or production blockchain yet.",
+        "porQueImporta": "The question is not only whether the token can be issued, but whether it can be used for cross-border payments and under what rules.",
+        "tituloInformativo": "Kakao Pay signs an agreement with Coinbase to explore a Korean won stablecoin"
+      },
+      "fuente": {
+        "nombre": "News1 (Corea del Sur): el anuncio de Kakao Pay del 21/12/2026",
+        "url": "https://www.news1.kr/it-science/internet-platform/6393236",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-21",
+      "tituloInformativo": "Kakao Pay firma un acuerdo con Coinbase para estudiar una stablecoin en won"
+    },
+    {
+      "id": "okx-exchange-os-cuatro-pares-tokenizados-2026-12-21",
+      "fecha": "2026-12-21",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Nvidia y Meta, en token: OKX anuncia cuatro pares nuevos",
+      "resumen": "OKX anunció cuatro pares en Exchange OS: xSKHY, xDRAM, xNVDA y xMETA frente a USDⓈ. Abrió los depósitos el 21/12 a las 08:00 y fija el inicio de la negociación para el 22/12 a las 08:15, hora de España. Los tokens dan exposición al precio y no hacen dueño de las acciones ni dan derechos de accionista.",
+      "porQueImporta": "Que un token llegue a un mercado nuevo no cambia los derechos que compras. OKX avisa de que la disponibilidad depende de la región: no está confirmado el acceso desde España.",
+      "en": {
+        "titulo": "Nvidia and Meta as tokens: OKX announces four new pairs",
+        "resumen": "OKX announced four Exchange OS pairs: xSKHY, xDRAM, xNVDA and xMETA against USDⓈ. Deposits opened at 07:00 UTC on 21/12 and spot trading is scheduled for 07:15 UTC on 22/12. The tokens give price exposure, not ownership of the shares or shareholder rights.",
+        "porQueImporta": "A token reaching a new venue does not change the rights you buy. OKX says availability varies by region: access from Spain is not confirmed.",
+        "tituloInformativo": "OKX schedules four Exchange OS spot pairs for 22/12"
+      },
+      "fuente": {
+        "nombre": "OKX: anuncio de los pares de Exchange OS (21/12/2026)",
+        "url": "https://www.okx.com/es-es/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-21",
+      "tituloInformativo": "OKX programa cuatro pares al contado en Exchange OS para el 22/12"
+    },
+    {
+      "id": "tisi-jda-bonos-tokenizados-empresas-regionales-2026-12-21",
+      "fecha": "2026-12-21",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "¿Un bono tokenizado para la empresa local? Japón lo probará",
+      "resumen": "TISI y Japan Digital Asset (JDA) firmaron un acuerdo para preparar bonos corporativos tokenizados para empresas regionales de Japón. JDA diseñará la estructura con respaldo inmobiliario y TISI aportará su plataforma STLINK. Su objetivo es emitir en diciembre de 2027: hoy no hay ningún bono en venta.",
+      "porQueImporta": "El acuerdo mira a quién puede pedir financiación, no solo a cómo se registra un bono. La prueba llegará con un primer emisor y unas condiciones publicadas.",
+      "en": {
+        "titulo": "A tokenised bond for local firms? Japan plans to try it",
+        "resumen": "TISI and Japan Digital Asset (JDA) signed an agreement to develop tokenised corporate bonds for regional businesses in Japan. JDA will design the real estate-backed structure and TISI will provide its STLINK platform. They aim to issue in December 2027: no bond is on sale today.",
+        "porQueImporta": "The deal is about who gets to raise capital, not just how a bond is recorded. The test will come with a first issuer and published terms.",
+        "tituloInformativo": "TISI and Japan Digital Asset sign deal to develop tokenised bonds for regional businesses"
+      },
+      "fuente": {
+        "nombre": "TISI: comunicado del acuerdo con JDA (21/12/2026)",
+        "url": "https://www.tisi.jp/news/2026/tisi_news/20261221_1.html",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-21",
+      "tituloInformativo": "TISI y Japan Digital Asset firman un acuerdo para preparar bonos tokenizados de empresas regionales"
+    },
+    {
+      "id": "payments-nz-consulta-stablecoins-depositos-2026-12-21",
+      "fecha": "2026-12-21",
+      "seccion": "hoy",
+      "categoria": "regulacion",
+      "ambito": "Mundo",
+      "titulo": "Nueva Zelanda: ¿depósito tokenizado o stablecoin?",
+      "resumen": "Payments NZ, el organismo del sector de pagos neozelandés, apoya como paso provisional la propuesta para ciertas stablecoins en dólares neozelandeses. Y pide confirmar que un depósito bancario tokenizado conserva el trato legal, regulatorio y prudencial de un depósito normal. Es su posición, no una norma definitiva.",
+      "porQueImporta": "En la pantalla los dos parecen dinero digital, pero no son necesariamente el mismo derecho frente a la misma entidad. Payments NZ pide que esa diferencia quede clara antes de que crezca su uso.",
+      "en": {
+        "titulo": "New Zealand: tokenised deposit or stablecoin?",
+        "resumen": "Payments NZ, New Zealand’s payments industry body, supports the proposal for certain NZ dollar stablecoins as an interim step. It also asks for confirmation that tokenised bank deposits keep the legal, regulatory and prudential treatment of conventional deposits. This is its position, not a final rule.",
+        "porQueImporta": "On screen both look like digital money, but they may not be the same claim on the same institution. Payments NZ wants that difference to be clear as their use grows.",
+        "tituloInformativo": "Payments NZ publishes its response to the consultation on New Zealand dollar stablecoins"
+      },
+      "fuente": {
+        "nombre": "Payments NZ: respuesta a la consulta de la FMA (21/12/2026)",
+        "url": "https://www.paymentsnz.co.nz/resources/articles/submission-on-fma-consultation-on-new-zealand-dollar-stablecoins/",
+        "tipo": "organismo"
+      },
+      "consultadaEl": "2026-12-21",
+      "tituloInformativo": "Payments NZ publica su respuesta a la consulta sobre stablecoins en dólares neozelandeses"
+    },
+    {
       "id": "ethena-spiko-safo-fecha-verificada-2026-12-20",
       "fecha": "2026-12-20",
-      "seccion": "hoy",
+      "seccion": "importante",
       "categoria": "mercado",
       "ambito": "Mundo",
       "titulo": "Ethena y Spiko: la aprobación no fue hoy",
@@ -416,144 +554,6 @@
       },
       "consultadaEl": "2026-12-15",
       "tituloInformativo": "SHUAA Capital anuncia el 15/12 un memorando con Finstreet, ADI y DDSC para estudiar productos de inversión en token liquidados en dírhams"
-    },
-    {
-      "id": "openeden-class-f-bma-diciembre",
-      "fecha": "2026-12-15",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "Fondo de BNY, token de OpenEden: qué cubre su licencia",
-      "resumen": "OpenEden explicó el 15/12 que su filial OpenEden Digital tiene la licencia Class F, la completa, del supervisor de Bermudas (BMA). El registro la fecha el 26 de mayo de 2026: diciembre es la fecha del comunicado. En HYBOND, OpenEden Digital emite el token e Insight Investment, de BNY, gestiona el fondo que lo respalda.",
-      "porQueImporta": "Según OpenEden, el token no da derechos frente a BNY ni frente al fondo. Y solo acceden inversores no estadounidenses y no minoristas que pasen sus controles: la licencia del emisor no lo abre a cualquier particular.",
-      "en": {
-        "titulo": "BNY fund, OpenEden token: what its licence covers",
-        "resumen": "OpenEden explained on 15/12 that its subsidiary OpenEden Digital holds the Class F licence, the full one, from Bermuda's regulator (BMA). The BMA register dates it 26 May 2026: December is the date of the announcement. In HYBOND, OpenEden Digital issues the token and BNY's Insight Investment manages the fund behind it.",
-        "porQueImporta": "According to OpenEden, the token grants no rights against BNY or the fund. Only non-US, non-retail investors who pass its checks can access it: the issuer's licence does not open it to any private investor.",
-        "tituloInformativo": "OpenEden details its Bermuda Class F licence (register date 26/05/2026); it issues HYBOND, Insight Investment manages the fund"
-      },
-      "fuente": {
-        "nombre": "OpenEden, comunicado del 15/12/2026; registro de la BMA y ficha de HYBOND",
-        "url": "https://openeden.com/news/openeden-bma-class-f-digital-asset-business-license/",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-15",
-      "tituloInformativo": "OpenEden detalla su licencia Class F de Bermudas (26/05/2026 en el registro); emite HYBOND e Insight Investment gestiona el fondo"
-    },
-    {
-      "id": "zama-confidencialidad-bnb-chain-2027",
-      "fecha": "2026-12-15",
-      "seccion": "importante",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Tokens con importes ocultos llegan a BNB Chain, en pruebas",
-      "resumen": "Zama puso en marcha el 15/12 su protocolo en la red de pruebas de BNB Smart Chain. Permite tokens confidenciales, con el estándar ERC-7984, en los que saldos e importes van cifrados; las direcciones y la hora siguen a la vista. La red principal está prevista para el primer trimestre de 2027.",
-      "porQueImporta": "Hoy funciona solo en la red de pruebas. Zama dice que auditores y reguladores pueden recibir acceso de lectura y que los emisores de activos tokenizados mantienen sus reglas de transferencia.",
-      "en": {
-        "titulo": "Tokens with hidden amounts reach BNB Chain, on testnet",
-        "resumen": "Zama launched its protocol on the BNB Smart Chain testnet on 15/12. It enables confidential tokens, under the ERC-7984 standard, in which balances and amounts are encrypted; addresses and timing stay public. Mainnet is planned for the first quarter of 2027.",
-        "porQueImporta": "Today it only runs on the testnet. Zama says auditors and regulators can be given read access and that issuers of tokenized assets keep their transfer rules.",
-        "tituloInformativo": "Zama launches its confidential token protocol on BNB Smart Chain testnet on 15/12; mainnet planned for Q1 2027"
-      },
-      "fuente": {
-        "nombre": "Zama, artículo del 15/12/2026",
-        "url": "https://www.zama.org/post/zama-is-now-multichain-bringing-confidentiality-to-the-bnb-chain-ecosystem",
-        "tipo": "empresa"
-      },
-      "consultadaEl": "2026-12-15",
-      "tituloInformativo": "Zama lanza el 15/12 sus tokens confidenciales en la red de pruebas de BNB Smart Chain; red principal prevista a principios de 2027"
-    },
-    {
-      "id": "japon-pld-propuesta-bonos-fondos-acciones-tokenizados",
-      "fecha": "2026-12-15",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "El Partido Liberal Democrático pide deuda japonesa en token",
-      "resumen": "Un grupo del Partido Liberal Democrático de Japón aprobó el 15/12 su segunda propuesta de finanzas en cadena. Pide a Finanzas un plan para deuda pública y fondos monetarios en token este año fiscal, y a la agencia financiera, que en el verano de 2027 tenga un calendario para acciones cotizadas y bonos de empresa.",
-      "porQueImporta": "Son recomendaciones del partido, no decisiones del Gobierno ni emisiones. También pide ampliar los depósitos tokenizados y que las cuentas de los bancos en el Banco de Japón funcionen en cadena.",
-      "en": {
-        "titulo": "Japan's Liberal Democratic Party calls for tokenized debt",
-        "resumen": "A group in Japan's Liberal Democratic Party adopted its second on-chain finance proposal on 15/12. It asks the Finance Ministry for a roadmap for tokenized government bonds and money market funds this fiscal year, and the financial regulator to have a timetable for listed shares and corporate bonds by summer 2027.",
-        "porQueImporta": "These are party recommendations, not government decisions or new issues. It also calls for wider use of tokenized deposits and for banks' current accounts at the Bank of Japan to work on-chain.",
-        "tituloInformativo": "Japan's LDP working group adopts on 15/12 its second on-chain finance proposal: roadmaps for tokenized bonds, MMFs and shares"
-      },
-      "fuente": {
-        "nombre": "Partido Liberal Democrático de Japón, nota del 15/12/2026",
-        "url": "https://www.jimin.jp/news/policy/214853.html",
-        "tipo": "organismo"
-      },
-      "consultadaEl": "2026-12-15",
-      "tituloInformativo": "El Partido Liberal Democrático de Japón pide el 15/12 planes para deuda pública, fondos monetarios y acciones en token"
-    },
-    {
-      "id": "francia-pregunta-proteccion-inmobiliario-tokenizado",
-      "fecha": "2026-12-15",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "UE",
-      "titulo": "Inmuebles en token: Francia pregunta tras el caso RealT",
-      "resumen": "La Asamblea Nacional francesa publicó el 15/12 la pregunta escrita 20490 de una diputada al Ministerio de Economía sobre las ofertas de inmuebles tokenizados de plataformas de fuera de la UE. Cita la liquidación de RealT, plataforma de EE. UU. que, según la prensa, tenía unos 14.000 inversores franceses.",
-      "porQueImporta": "Pregunta qué deben contar influencers e intermediarios con licencia que difunden ofertas extranjeras y qué recursos tienen los ahorradores. Es una pregunta, no una sanción ni una regla nueva. RealT está fuera del radar de RWAdar.",
-      "en": {
-        "titulo": "Tokenized property: France asks questions after RealT",
-        "resumen": "France's National Assembly published on 15/12 written question 20490 from an MP to the Economy Ministry on tokenized property offers from platforms outside the EU. It cites the liquidation of RealT, a US platform that, according to the press, had about 14,000 French investors.",
-        "porQueImporta": "It asks what influencers and licensed intermediaries promoting foreign offers must disclose, and what redress savers have. It is a question, not a penalty or a new rule. RealT is outside the RWAdar radar.",
-        "tituloInformativo": "French National Assembly publishes on 15/12 written question 20490 on protecting savers from foreign tokenized property offers"
-      },
-      "fuente": {
-        "nombre": "Asamblea Nacional de Francia, pregunta escrita 20490 (15/12/2026)",
-        "url": "https://questions.assemblee-nationale.fr/q17/17-20490QE.htm",
-        "tipo": "organismo"
-      },
-      "consultadaEl": "2026-12-15",
-      "tituloInformativo": "La Asamblea Nacional publica el 15/12 la pregunta escrita 20490 sobre la protección ante ofertas extranjeras de inmuebles tokenizados"
-    },
-    {
-      "id": "fdic-regla-final-genius-depositos-tokenizados",
-      "fecha": "2026-12-14",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "El seguro de depósitos de EE. UU. no cubre tu stablecoin",
-      "resumen": "La FDIC, la agencia del seguro de depósitos de EE. UU., publicó el 14/12 su regla final sobre stablecoins de filiales de los bancos que supervisa. Aclara que las stablecoins de pago no tienen seguro federal de depósitos, aunque sus reservas estén en un banco. Entra en vigor el 18 de enero de 2027.",
-      "porQueImporta": "Un depósito tokenizado sigue siendo un depósito: la tecnología no cambia su seguro. Una stablecoin respaldada por depósitos, en cambio, no da al titular esa cobertura de hasta 250.000 dólares.",
-      "en": {
-        "titulo": "US deposit insurance does not cover your stablecoin",
-        "resumen": "The FDIC, the US deposit insurance agency, published on 14/12 its final rule on stablecoins issued by subsidiaries of banks it supervises. It makes clear that payment stablecoins have no federal deposit insurance, even if their reserves are held at a bank. It takes effect on 18 January 2027.",
-        "porQueImporta": "A tokenized deposit is still a deposit: the technology does not change its insurance. A stablecoin backed by deposits, by contrast, does not give its holder that cover of up to 250,000 dollars.",
-        "tituloInformativo": "FDIC final rule (Federal Register, 14/12): payment stablecoins are not covered by deposit insurance; tokenized deposits are still deposits"
-      },
-      "fuente": {
-        "nombre": "FDIC, regla final en el Registro Federal de EE. UU. (14/12/2026)",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25361.htm",
-        "tipo": "regulador"
-      },
-      "consultadaEl": "2026-12-15",
-      "tituloInformativo": "Regla final de la FDIC (Registro Federal, 14/12): las stablecoins de pago no tienen seguro de depósitos; un depósito tokenizado, sí"
-    },
-    {
-      "id": "parlamento-britanico-consulta-tokenizacion-libra-digital",
-      "fecha": "2026-12-14",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "El Parlamento británico investiga stablecoins y tokens",
-      "resumen": "El Comité del Tesoro de la Cámara de los Comunes abrió el 14/12 una investigación sobre stablecoins, la libra digital y la tokenización. Pregunta, entre otras cosas, cómo usan las stablecoins hogares y empresas y cómo afectaría la tokenización a los bancos ante fallos. Admite aportaciones hasta el 25/01/2027.",
-      "porQueImporta": "Cualquiera puede enviar su respuesta. Es una investigación parlamentaria, no una ley nueva ni el lanzamiento de una libra digital; estas investigaciones suelen acabar en un informe.",
-      "en": {
-        "titulo": "UK Parliament opens inquiry into stablecoins and tokens",
-        "resumen": "The House of Commons Treasury Committee opened an inquiry on 14/12 into stablecoins, the digital pound and tokenization. It asks, among other things, how households and businesses use stablecoins and how tokenization would affect banking resilience during disruption. Submissions are open until 25 January 2027.",
-        "porQueImporta": "Anyone can send a response. It is a parliamentary inquiry, not a new law or the launch of a digital pound; such inquiries usually end in a report.",
-        "tituloInformativo": "Treasury Committee opens on 14/12 an inquiry into stablecoins, the digital pound and tokenization; evidence until 25 January 2027"
-      },
-      "fuente": {
-        "nombre": "Comité del Tesoro de la Cámara de los Comunes, convocatoria del 14/12/2026",
-        "url": "https://committees.parliament.uk/call-for-evidence/4040",
-        "tipo": "organismo"
-      },
-      "consultadaEl": "2026-12-15",
-      "tituloInformativo": "Los Comunes abren el 14/12 una investigación sobre stablecoins, libra digital y tokenización; aportaciones hasta el 25/01/2027"
     }
   ]
 }

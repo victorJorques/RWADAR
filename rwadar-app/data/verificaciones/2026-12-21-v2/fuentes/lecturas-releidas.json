@@ -1,0 +1,34 @@
+{
+ "bondea-duk-completo": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-21T18:03:40Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-duk-completo.txt",
+  "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-l59-en": {
+  "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+  "horaUtc": "2026-12-21T18:02:15Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-l59-en.txt",
+  "sha256": "c766bb26e62a7cc442da0a8d3fe2c2c4801b3d96fc4a7c55320cfb4b3aa875b0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-l59-lt": {
+  "url": "https://bondea.lt/lt/projektai/laisves-59-obligacijos-ii-etapas",
+  "horaUtc": "2026-12-21T18:02:22Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-l59-lt.txt",
+  "sha256": "f4a7b2716f92b87a899467df80c3e0d2ed6f084c0936f34d0e496478c8d07614",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bondea-lista": {
+  "url": "https://bondea.lt/lt/projektai",
+  "horaUtc": "2026-12-21T18:02:29Z",
+  "http": 200,
+  "archivo": "fuentes/bondea-lista.txt",
+  "sha256": "9e567849e7a8acd240c85ca6128953e61eecbc8aa579164c9aa4f96b4065c8fb",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}
