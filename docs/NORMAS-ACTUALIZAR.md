@@ -19,6 +19,9 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   rápido, gastando poco uso.
 - **Una sola revisión** del trabajo. Las pruebas (`npm test`, la CI) y el sello sí se mantienen.
 
+- **Desde el 21/12, RWAdar tiene que actualizarse solo**, sin esperar el documento (Víctor: «se actualice solo y mande los
+  avisos cada 2 horas de 8 de la mañana a las 10 de la noche»). Cómo y en qué estado está: `docs/tareas/AUTOMATICO-DIARIO.md`.
+
 ## 2. Fuentes y datos
 
 - Cada dato, con su fuente leída hoy como visitante: `leer.mjs`, con URL, hora UTC, código HTTP y SHA-256.
@@ -120,7 +123,7 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 
 ## 8. Avisos
 
-- Uno por turno: **10, 12, 14, 16, 18, 20 y 22 h** de España. El día se cierra a las 22 h y nada pasa a mañana.
+- Uno por turno: **8, 10, 12, 14, 16, 18, 20 y 22 h** de España. El día se cierra a las 22 h y nada pasa a mañana.
 - **El único orden que importa es el día** (Víctor, 16/12: «Si es el día 14, la noticia sale el día 14»). Lo de hoy sale
   hoy, sin falta; el orden dentro del día da igual. Los avisos se encolan en el mismo momento en que se publica la web,
   nunca al final, y el primero sale al momento con «Avisar novedad» › `publicar-retenido` y su `id`.

@@ -329,7 +329,7 @@ por eso ya no se edita: cualquier cambio va en una migración nueva, como la
   notificación»).** «Avisar novedad» con `accion: encolar` (la de por omisión)
   deja el anuncio retenido con clave `cola:…`; el reloj de la base
   `rwadar-cola-avisos` (migración 44, `db/44_cola_avisos.sql`, función
-  `rwadar_cola.soltar()`) publica el más antiguo a las 10, 12, 14, 16, 18, 20 y
+  `rwadar_cola.soltar()`) publica el más antiguo a las 8, 10, 12, 14, 16, 18, 20 y
   22 h de España, si el último anuncio salió hace 1 h 55 min o más. Solo sale
   lo encolado hoy (día de España) y el día se cierra a las 22 h (Víctor,
   09/12/2026: «Después de las 10 no tiene que quedar ni una»): en ese turno,

@@ -8,10 +8,11 @@
 -- retraso y el 07/12 no soltó ninguno.
 --
 -- «Avisar novedad» (acción `encolar`) deja los avisos RETENIDOS con clave
--- `cola:…`. Esta función publica el más antiguo a las 10:00, 12:00, 14:00,
+-- `cola:…`. Esta función publica el más antiguo a las 8:00, 10:00, 12:00, 14:00,
 -- 16:00, 18:00, 20:00 y 22:00 de España (orden de Víctor del 08/12/2026:
 -- «Última noticia del día que se lanza a las 10… de la noche»; hasta ese
--- día salían a las 9, 11, 13, 15, 17, 19 y 21), si:
+-- día salían a las 9, 11, 13, 15, 17, 19 y 21; las 8 h, desde la orden de
+-- Víctor del 21/12/2026: «cada 2 horas de 8 de la mañana a las 10 de la noche»), si:
 --   · el último anuncio publicado (de cualquier tipo) salió hace 1 h 55 min
 --     o más (un aviso urgente con `anunciar` corre el turno al siguiente);
 --   · el aviso es DE HOY (entró en la cola hoy, día de España).
@@ -80,8 +81,8 @@ begin
      and (a.creado_el at time zone 'Europe/Madrid')::date < v_hoy;
   get diagnostics v_pasados = row_count;
 
-  if v_hora not in (10, 12, 14, 16, 18, 20, 22) then
-    v_hecho := format('No es hora de aviso (%s h en España): salen a las 10, 12, 14, 16, 18, 20 y 22.', v_hora);
+  if v_hora not in (8, 10, 12, 14, 16, 18, 20, 22) then
+    v_hecho := format('No es hora de aviso (%s h en España): salen a las 8, 10, 12, 14, 16, 18, 20 y 22.', v_hora);
   else
     select max(a.publicado_el) into v_ultimo
       from rwadar_novedades.anuncios a

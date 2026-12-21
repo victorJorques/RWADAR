@@ -93,7 +93,7 @@ begin
     end if;
     -- «Por salir» = los de hoy (día de España) que esperan, este incluido:
     -- es su puesto en la cola del día (encolar-avisos.mjs lo lee).
-    raise notice 'Anuncio % en la cola (% por salir). Sale a las 10, 12, 14, 16, 18, 20 o 22 h (uno cada 2 horas); lo que no salga hoy se retira a las 22 h.', v_id,
+    raise notice 'Anuncio % en la cola (% por salir). Sale a las 8, 10, 12, 14, 16, 18, 20 o 22 h (uno cada 2 horas); lo que no salga hoy se retira a las 22 h.', v_id,
       (select count(*) from rwadar_novedades.anuncios a
         where a.estado = 'retenido' and a.clave like 'cola:%'
           and (a.creado_el at time zone 'Europe/Madrid')::date
