@@ -6,6 +6,37 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 21 de diciembre de 2026 (136) · Claude · Actualización del día con el documento V2 de la tarde (ciclo 2026-12-21)
+
+- **Orden de Víctor:** «Actualiza Rwadar» (documento V2 consolidado, corte 18:51 CET; llegó por la tarde).
+- **Catálogo aplicado** (run 50868688521, revisión `01cd00cc`, anterior `83cec4ed`): 181 plataformas y 80 ofertas (52/25/3).
+  Entrega **documental** (PR #482), montada a mano como la del 20/12 (`comun.py`, `releidas/bondea.py`, `preparar-entrega.mjs`).
+  - Bondea Laisvės 59, tramo II: 799.000 de 1.580.000 € (50,57 %) y contador de 11 días el 21/12; sigue valiendo hasta el
+    01/01/2027.
+  - Radar igual: DTCC sigue con 429 (lo dice el propio documento). Stobox RWA Terminal, Fairmint y RCM siguen preparadas
+    en la rama cerrada del PR #478; TISI · STLINK (P01 del documento) también queda para esa entrega, sin portada aún.
+- **Noticias:** 6 fechadas hoy, en «Hoy» y las primeras: Pegasus 4 (InvestaX/Galactica), Bitget EU (MiCA en Austria),
+  Kakao Pay y Coinbase, OKX (xNVDA, xMETA…), TISI y JDA, y Payments NZ. Salen las 6 más antiguas; siguen 24. Ámbito `Mundo` o
+  `UE` (la app solo admite `España`, `UE` y `Mundo`).
+  - Dos fuentes no se dejaron leer y no se eludieron: el registro de la FMA (403) y la sala de prensa de Kakao Pay (502).
+    Bitget va atribuida a su comunicado; Kakao Pay, a la agencia News1, que fecha el anuncio el 21/12.
+  - Fotos documentales nuevas `japon-pyme-bono-tokenizado`, `credito-maritimo-puerto-indonesia` y `viena-licencia-casp`
+    (semilla 2112, miradas: sin letras ni personas). OKX, Kakao y Payments NZ llevan fotos reales de la biblioteca que no estaban
+    en la edición (`real-pantalla-cotizaciones-grafico`, `real-datafono-tarjeta`, `real-cajero-teclado`).
+- **Gráfico:** la foto del 21/12 ya estaba en `datos-tokenizacion` (53.922 M$, 15:38 UTC) y la serie también (46.550 M$,
+  16:08 UTC): no se relanzó «Foto diaria». Vistos en producción.
+- **Sincronización y sello:** PR #483 (3 frases de Bondea en inglés). **Web:** revisión (50872078850) y producción
+  (50872824145), vistas a 390 y 1366 px. **OTA** (50872081972, `ambas`), en verde.
+- **Avisos:** 2 en la cola, 20 h (las 6 noticias) y 22 h (Bondea y el gráfico).
+- **Fuera, con motivo:** A01 de ICE (no hay agenda); HashKey/HKUST, Binance, Eugene/BEATOZ y los anuncios de otros días; Pegasus 4
+  y GetSolar como oferta (solo registro de interés); Madrid 8, Valorix, RCM Series 01, Finloop/FWIN; las plataformas, por DTCC.
+- **Aprendido:**
+  - La API de Wikimedia Commons dio 429 al buscador: con poco tiempo, escena `realvisxl-documental` (el modelo baja en ~3 min a
+    44 MB/s con `snapshot_download`; ~1 min por toma con 4 núcleos).
+  - `probar-avisos-sin-cuenta.mjs` (Batería 6/7) volvió a fallar una vez en la CI y pasó al relanzar el trabajo.
+  - La guarda de `noticias-v1.cjs` corta el resumen a 320 caracteres y «Por qué importa» a 240.
+- **Caducan:** Touchstone el 23/12; Hausera sigue destacada hasta el 23/12.
+
 ## 20 de diciembre de 2026 (135) · Claude · Actualización del día con el documento V2 (ciclo 2026-12-20)
 
 - **Orden de Víctor:** «Actualiza Rwadar».

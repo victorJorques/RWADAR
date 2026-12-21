@@ -61,6 +61,8 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 - **Una migración de textos del radar se aplica antes de sincronizar** (17/12): si va después, «Publicar web» se para con el
   árbol sucio y hay que sincronizar, sellar y unir otra vez.
 - Los textos del radar sin inglés se traducen en `textos-en.json`.
+- **Si el radar no cambia (DTCC bloqueado), se le dice a Víctor en la primera línea** (21/12, tras preguntar «hay plataformas nuevas,
+  ofertas nuevas…?»): qué hay nuevo y qué no, cada bloque con un sí o un no.
 
 ## 5. Noticias
 
