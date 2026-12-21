@@ -49,7 +49,7 @@ base en línea, la OTA y la visibilidad siguen pidiendo la orden de Víctor (aba
    inventado no. Ninguna plataforma se descarta sin fuente citable. Si una fuente no se deja leer, no se elude: se dice.
 2. **Al día.** Lo de hoy se publica y se avisa hoy; a las 22 h no queda nada pendiente y mañana se empieza limpio.
 3. **Todo, y de una.** Del documento de Víctor entra todo lo publicable, en una sola actualización completa.
-4. **RWAdar se nota vivo.** Un aviso cada 2 horas, de 10 a 22 h, con gancho de verdad y sin engañar.
+4. **RWAdar se nota vivo.** Un aviso cada 2 horas, de 8 a 22 h, con gancho de verdad y sin engañar.
 5. **Como lo ve el usuario.** Antes de decir «hecho» se mira la pantalla de un móvil como visitante. Si Víctor dice que
    ve algo, se le cree y se mira su pantalla, no la cola ni los registros.
 6. **Soluciones, no excusas.** Víctor no quiere el porqué: quiere el arreglo y la prueba (captura o salida real). Los
@@ -75,7 +75,7 @@ base en línea, la OTA y la visibilidad siguen pidiendo la orden de Víctor (aba
 2. Una sola actualización completa: noticias (hasta 24, las de hoy en `hoy` y las primeras), catálogo, plataformas y
    gráfico. Antes de publicar se lanza a mano «Foto diaria de la tokenización», o el gráfico sale con el dato de ayer.
 3. Una entrega, una publicación de la web (revisión, comprobar, producción, comprobar) y una OTA.
-4. Los avisos del día a la cola, uno por turno que quede (10, 12, 14, 16, 18, 20 y 22 h), solo de lo de hoy.
+4. Los avisos del día a la cola, uno por turno que quede (8, 10, 12, 14, 16, 18, 20 y 22 h), solo de lo de hoy.
 5. Por la tarde, otro barrido de noticias fechadas hoy; lo que salga, publicado y avisado antes de las 22 h.
 6. A Víctor, ese día: qué quedó fuera y por qué.
 
@@ -102,7 +102,7 @@ dice a Víctor. Detalle en las órdenes de abajo y en la skill `noticias-automat
 
 ### Notificaciones
 
-- Una cada 2 horas, de 10 a 22 h; el día se cierra a las 22 h y nada pasa a mañana.
+- Una cada 2 horas, de 8 a 22 h; el día se cierra a las 22 h y nada pasa a mañana.
 - **Solo lo de hoy:** un aviso de noticias solo si su fuente la fecha hoy. Sin nada de hoy, el turno se queda vacío o
   lleva lo que RWAdar ha hecho hoy.
 - **La campana solo enseña y cuenta lo de hoy** (14/12/2026): lo de ayer no vuelve a salir como nuevo.
@@ -159,8 +159,8 @@ dice a Víctor. Detalle en las órdenes de abajo y en la skill `noticias-automat
   rwadar-app/encolar-avisos.mjs avisos.json` (comprueba todos y lanza «Avisar
   novedad» con `accion: encolar`, de uno en uno). **El reloj de la base**
   (migración 44, reloj `rwadar-cola-avisos` de Supabase) publica el más
-  antiguo a las **10, 12, 14, 16, 18, 20 y 22 h de España** (Víctor, 08/12/2026:
-  «Última noticia del día que se lanza a las 10… de la noche»): 7 al día.
+  antiguo a las **8, 10, 12, 14, 16, 18, 20 y 22 h de España** (Víctor, 08/12/2026:
+  «Última noticia del día que se lanza a las 10… de la noche»): 8 al día (las 8 h, desde el 21/12/2026).
   **El día se cierra a las 22 h** (Víctor, 09/12/2026: «desde que te doy el
   informe hasta las 10 de la noche tienen que salir todas las noticias cada 2
   horas y tú agrúpatelo como quieras. Después de las 10 no tiene que quedar ni

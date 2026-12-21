@@ -6,6 +6,16 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 21 de diciembre de 2026 (137) · Claude · Avisos desde las 8 h y plan automático sin IA
+
+- **Orden de Víctor:** «Qué noticias ofertas plataformas y el gráfico se actualice solo y mande los avisos cada 2 horas de 8 de
+  la mañana a las 10 de la noche hora de Madrid».
+- **Avisos:** la migración 44 y `encolar-avisos.mjs` añaden el turno de las 8 h (8 al día). Se activa con `aplicar-44` en
+  «Avisos a registrados (base)» después de unir.
+- **Automático sin IA:** Víctor lo precisó el mismo día («crea los apis eso si no estamos gastando uso de la IA»). El plan, en
+  `docs/tareas/AUTOMATICO-DIARIO.md`. No se creó ninguna tarea programada de IA.
+- **Pruebas:** `probar-avisos-registrados.mjs` (296 correctas) y relojes, avisos y flujos de `.github` (26 correctas).
+
 ## 21 de diciembre de 2026 (136) · Claude · Actualización del día con el documento V2 de la tarde (ciclo 2026-12-21)
 
 - **Orden de Víctor:** «Actualiza Rwadar» (documento V2 consolidado, corte 18:51 CET; llegó por la tarde).

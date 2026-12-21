@@ -1601,17 +1601,17 @@ const correSoltar = async (ahora) => {
   const publicados = async () => (await enCola()).filter((x) => x.estado === 'publicado').map((x) => x.titulo);
   // Solo los de esta prueba: el resto del archivo cuenta los anuncios publicados.
   const fijarUltimo = (d) => db.query("update rwadar_novedades.anuncios set publicado_el = $1 where estado = 'publicado' and clave like 'cola:%'", [d]);
-  // Cada día empieza con lo de ese día (día de España): los tres avisos entran «mañana» a las 9:00.
+  // Cada día empieza con lo de ese día (día de España): los tres avisos entran «mañana» a las 7:00.
   const entraEl = (d, donde = "clave like 'cola:%'") => db.query(`update rwadar_novedades.anuncios set creado_el = $1 where estado = 'retenido' and ${donde}`, [d]);
   await sesion(db);
-  await entraEl(a(9));
+  await entraEl(a(7));
 
   const pares = [];
-  for (const h of [8, 9, 11, 13, 21, 0]) pares.push(await correSoltar(a(h)));
-  paso('fuera de las 10, 12, 14, 16, 18, 20 y 22 h de España no sale nada (ni a las 8, 9, 11, 13, 21 o 0 h)',
+  for (const h of [7, 9, 11, 13, 21, 0]) pares.push(await correSoltar(a(h)));
+  paso('fuera de las 8, 10, 12, 14, 16, 18, 20 y 22 h de España no sale nada (ni a las 7, 9, 11, 13, 21 o 0 h)',
     pares.every((x) => !x.e && /No es hora de aviso/.test(x.r)) && (await publicados()).length === 0);
-  const s1 = await correSoltar(a(10));
-  paso('a las 10:00, con el último aviso de hace días, sale el más antiguo de la cola (y solo uno)',
+  const s1 = await correSoltar(a(8));
+  paso('a las 8:00, el primer turno, con el último aviso de hace días, sale el más antiguo de la cola (y solo uno)',
     !s1.e && /publicado desde la cola/.test(s1.r) && isDeepStrictEqual(await publicados(), [textos[0][0]]));
   await sesion(db);
   await fijarUltimo(a(11, 30)); // un aviso urgente (anunciar) a las 11:30

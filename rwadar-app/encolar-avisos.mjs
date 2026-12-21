@@ -20,7 +20,7 @@
  * aviso y espera a que cada ejecución acabe en verde antes de lanzar la
  * siguiente (GitHub solo guarda una ejecución en espera por grupo: lanzarlas
  * seguidas perdería avisos). El reloj de la base (migración 44) los publica
- * uno cada 2 horas: a las 10, 12, 14, 16, 18, 20 y 22 h de España.
+ * uno cada 2 horas: a las 8, 10, 12, 14, 16, 18, 20 y 22 h de España.
  *
  * El día se cierra a las 22 h (Víctor, 09/12/2026: «desde que te doy el
  * informe hasta las 10 de la noche tienen que salir todas las noticias cada 2
@@ -69,7 +69,7 @@ export function comprobarAviso(a, i = 0) {
  * Cada aviso sale en los turnos que quedan HOY. A las 22 h, después del
  * último, la base retira lo que quede, y lo que entró otro día no sale nunca
  * (Víctor, 09/12/2026: «que no se mantengan las noticias pasadas»). */
-export const HORAS_AVISO = Object.freeze([10, 12, 14, 16, 18, 20, 22]);
+export const HORAS_AVISO = Object.freeze([8, 10, 12, 14, 16, 18, 20, 22]);
 const PARTES_ES = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Madrid', hourCycle: 'h23',
   weekday: 'short', year: 'numeric', day: '2-digit', month: '2-digit', hour: '2-digit' });
 const DIAS = { Mon: 'lun', Tue: 'mar', Wed: 'mié', Thu: 'jue', Fri: 'vie', Sat: 'sáb', Sun: 'dom' };
@@ -190,7 +190,7 @@ async function main() {
     puesto = await encolarUno(a, i);
     hechos += 1;
   }
-  console.log(`${hechos} aviso(s) en la cola. Salen uno cada 2 horas: a las 10, 12, 14, 16, 18, 20 y 22 h (España); el de las 22 h es el último del día.`);
+  console.log(`${hechos} aviso(s) en la cola. Salen uno cada 2 horas: a las 8, 10, 12, 14, 16, 18, 20 y 22 h (España); el de las 22 h es el último del día.`);
   if (hechos < avisos.length) {
     console.error(`OJO: ${avisos.length - hechos} aviso(s) NO se han encolado porque ya no quedaban turnos (la cola de hoy iba más llena):`);
     avisos.slice(hechos).forEach((a) => console.error(`  · ${a.titulo.trim()}`));

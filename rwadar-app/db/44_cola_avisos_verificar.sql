@@ -41,9 +41,9 @@ begin
           and lower(btrim(command)) = 'select rwadar_cola.soltar()') then
     raise exception '44: debe haber un solo reloj rwadar-cola-avisos, a cada hora en punto y encendido';
   end if;
-  -- Las horas de la función instalada son las de hoy (10 a 22, cada 2 horas).
-  if position('(10, 12, 14, 16, 18, 20, 22)' in pg_get_functiondef('rwadar_cola.soltar(timestamptz)'::regprocedure)) = 0 then
-    raise exception '44: rwadar_cola.soltar no tiene las horas 10, 12, 14, 16, 18, 20 y 22 (aplicar-44)';
+  -- Las horas de la función instalada son las de hoy (8 a 22, cada 2 horas).
+  if position('(8, 10, 12, 14, 16, 18, 20, 22)' in pg_get_functiondef('rwadar_cola.soltar(timestamptz)'::regprocedure)) = 0 then
+    raise exception '44: rwadar_cola.soltar no tiene las horas 8, 10, 12, 14, 16, 18, 20 y 22 (aplicar-44)';
   end if;
   -- Y el día se cierra a las 22 h: solo sale lo de hoy y lo que queda se retira
   -- (Víctor, 09/12/2026: «Después de las 10 no tiene que quedar ni una»).
@@ -53,7 +53,7 @@ begin
      or position('''descartado:'' || a.id' in pg_get_functiondef('rwadar_cola.soltar(timestamptz)'::regprocedure)) = 0 then
     raise exception '44: rwadar_cola.soltar no tiene la regla «el día se cierra a las 22 h» (aplicar-44)';
   end if;
-  raise notice 'RWAdar 44 OK: un aviso de la cola a las 10, 12, 14, 16, 18, 20 y 22 h de España; solo lo de hoy, y a las 22 h se retira lo que quede.';
+  raise notice 'RWAdar 44 OK: un aviso de la cola a las 8, 10, 12, 14, 16, 18, 20 y 22 h de España; solo lo de hoy, y a las 22 h se retira lo que quede.';
 end
 $verificar$;
 

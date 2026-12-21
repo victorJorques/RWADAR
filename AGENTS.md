@@ -40,8 +40,8 @@ Lo de `docs/archive/` es histórico y no describe el estado vigente.
   lo nuevo del día se reparte en varios avisos con gancho (plataformas,
   ofertas, cada noticia que lo merezca…) y se encolan
   (`node rwadar-app/encolar-avisos.mjs avisos.json`); el reloj de la base
-  (migración 44, `rwadar-cola-avisos`) publica uno a las 10, 12, 14, 16, 18, 20
-  y 22 h de España (desde el 08/12/2026: «la última del día, a las 10 de la noche») (7 al día). El día se cierra a las 22 h (Víctor, 09/12/2026: «desde que te doy el informe hasta las 10 de la noche tienen
+  (migración 44, `rwadar-cola-avisos`) publica uno a las 8, 10, 12, 14, 16, 18, 20
+  y 22 h de España (desde el 08/12/2026: «la última del día, a las 10 de la noche») (8 al día; las 8 h, desde el 21/12/2026). El día se cierra a las 22 h (Víctor, 09/12/2026: «desde que te doy el informe hasta las 10 de la noche tienen
   que salir todas las noticias cada 2 horas y tú agrúpatelo como quieras. Después de las 10 no tiene que quedar ni
   una»): solo salen los avisos encolados hoy (día de España); a las 22 h sale el último y la base retira lo que
   quede; nada pasa al día siguiente. Todo el documento se reparte en los turnos que quedan hoy, agrupando varias
@@ -64,6 +64,11 @@ Lo de `docs/archive/` es histórico y no describe el estado vigente.
   radar» y «Las catástrofes ya tienen token: los reaseguros. Y 7 sorpresas
   más». Golpes de efecto sí, siempre ciertos; sin invitar a invertir ni dar a
   entender lo que no está comprobado.
+
+**Actualización automática sin IA (órdenes de Víctor del 21/12/2026):** noticias, ofertas, plataformas, gráfico y avisos
+(de 8 a 22 h) tienen que ir solos «si no estamos gastando uso de la IA». Lo hacen programas y API; no se crean tareas
+programadas de IA para esto. Qué funciona y qué falta: [`AUTOMATICO-DIARIO.md`](docs/tareas/AUTOMATICO-DIARIO.md). No
+cambia los permisos de abajo.
 
 **Investigación del catálogo: se prepara sola y se publica con la orden de
 Víctor.** Aplicar el SQL, publicar la web, enviar la OTA y avisar de la
