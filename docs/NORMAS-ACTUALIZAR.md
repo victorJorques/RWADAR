@@ -19,8 +19,8 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   rápido, gastando poco uso.
 - **Una sola revisión** del trabajo. Las pruebas (`npm test`, la CI) y el sello sí se mantienen.
 
-- **Desde el 21/12, RWAdar tiene que actualizarse solo**, sin esperar el documento (Víctor: «se actualice solo y mande los
-  avisos cada 2 horas de 8 de la mañana a las 10 de la noche»). Cómo y en qué estado está: `docs/tareas/AUTOMATICO-DIARIO.md`.
+- **Lo automático va con programas y API, sin gastar uso de IA** (Víctor, 21/12: «crea los apis eso si no estamos gastando
+  uso de la IA»). Qué va solo y qué falta: `docs/tareas/AUTOMATICO-DIARIO.md`.
 
 ## 2. Fuentes y datos
 

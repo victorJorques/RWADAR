@@ -65,11 +65,10 @@ Lo de `docs/archive/` es histórico y no describe el estado vigente.
   más». Golpes de efecto sí, siempre ciertos; sin invitar a invertir ni dar a
   entender lo que no está comprobado.
 
-**Actualización diaria automática (orden de Víctor del 21/12/2026):** «Qué noticias ofertas plataformas y el gráfico se
-actualice solo y mande los avisos cada 2 horas de 8 de la mañana a las 10 de la noche hora de Madrid». Es el permiso
-diario para catálogo, web, OTA y avisos si pasan todas las compuertas; sustituye al «dale» y a la espera del documento.
-Alcance, freno, textos y **estado (las tareas aún no están creadas)**:
-[`AUTOMATICO-DIARIO.md`](docs/tareas/AUTOMATICO-DIARIO.md).
+**Actualización automática sin IA (órdenes de Víctor del 21/12/2026):** noticias, ofertas, plataformas, gráfico y avisos
+(de 8 a 22 h) tienen que ir solos «si no estamos gastando uso de la IA». Lo hacen programas y API; no se crean tareas
+programadas de IA para esto. Qué funciona y qué falta: [`AUTOMATICO-DIARIO.md`](docs/tareas/AUTOMATICO-DIARIO.md). No
+cambia los permisos de abajo.
 
 **Investigación del catálogo: se prepara sola y se publica con la orden de
 Víctor.** Aplicar el SQL, publicar la web, enviar la OTA y avisar de la
