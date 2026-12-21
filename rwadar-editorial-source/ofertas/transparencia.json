@@ -1,9 +1,9 @@
 {
   "versionEsquema": 1,
   "nota": "Datos editoriales de RWAdar para la tarjeta y la ficha: puntos fuertes comprobados, textos cortos y dos de las cinco comprobaciones de transparencia (las otras tres se calculan con el catálogo). No es una recomendación de inversión. Se revisa en cada ciclo del catálogo: una oferta cuya verificadaEl no coincida con la del catálogo no enseña nada de esto.",
-  "revisadoEl": "2026-12-20",
-  "lote": "2026-12-20",
-  "revisionCatalogo": "83cec4ed-1eab-c5c3-d1d9-b958320368c5",
+  "revisadoEl": "2026-12-21",
+  "lote": "2026-12-21",
+  "revisionCatalogo": "01cd00cc-6b32-c610-ddc5-63706a008a61",
   "revision": {
     "evaluacion": "workflow «criterios-documentacion» (2 evaluadores y 1 escéptico por oferta con algún sí, 03/11/2026)",
     "decision": "Claude como CEO, con Víctor (03/11/2026)"
@@ -1459,7 +1459,7 @@
       ]
     },
     "bondea-laisves-59-tramo-ii": {
-      "verificadaEl": "2026-12-20",
+      "verificadaEl": "2026-12-21",
       "anadidaEl": "2026-12-06",
       "supervisada": {
         "cumple": false,
@@ -1468,7 +1468,7 @@
           "titulo": "Bondea · preguntas frecuentes",
           "url": "https://bondea.lt/lt/duk"
         },
-        "consultadaEl": "2026-12-20"
+        "consultadaEl": "2026-12-21"
       },
       "documentoEspana": {
         "cumple": false,
@@ -1477,7 +1477,7 @@
           "titulo": "Bondea · ficha del proyecto Laisvės 59 (tramo II)",
           "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche"
         },
-        "consultadaEl": "2026-12-20"
+        "consultadaEl": "2026-12-21"
       },
       "minimoCorto": "500 €",
       "salidaCorta": "Al vencimiento (23 meses)",

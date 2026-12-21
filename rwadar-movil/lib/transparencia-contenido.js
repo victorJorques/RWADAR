@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-20";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-21";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -172,7 +172,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "bondea-laisves-59-tramo-ii": {
-    "verificadaEl": "2026-12-20",
+    "verificadaEl": "2026-12-21",
     "anadidaEl": "2026-12-06",
     "supervisada": {
       "cumple": false,
@@ -181,7 +181,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Bondea · preguntas frecuentes",
         "url": "https://bondea.lt/lt/duk"
       },
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-21"
     },
     "documentoEspana": {
       "cumple": false,
@@ -190,7 +190,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Bondea · ficha del proyecto Laisvės 59 (tramo II)",
         "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche"
       },
-      "consultadaEl": "2026-12-20"
+      "consultadaEl": "2026-12-21"
     },
     "minimoCorto": "500 €",
     "salidaCorta": "Al vencimiento (23 meses)",

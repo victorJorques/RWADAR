@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-20",
+  "actualizadoEl": "2026-12-21",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo del 20/12/2026 (revisión 83cec4ed): 3 fichas releídas (Bondea Laisvės 59 tramo II, Spiko EUTBL y FOBXX) y la noticia del día; el radar no cambia porque DTCC no se deja leer",
+  "nota": "Catálogo 2026-12-21 (revisión 01cd00cc): Bondea releída, seis noticias del día con tres fotos documentales nuevas y el radar sin cambios (DTCC sigue con 429)",
   "revisionAprobada": {
-    "commit": "81f65bb28fa684e7ce31d490eac082763062979e",
-    "contenidoSha256": "sha256:7c98d9f5ed6195ebe54a2afb36616a0fe2a3ed906e4c9c843b508f5b34b6c52e",
+    "commit": "92f16ccb6c890e15d126276a0ab975acce0ecae3",
+    "contenidoSha256": "sha256:418822297c333ec66ed46d66244b0e1f03fd7c3e8802bca65e53d2503e662480",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
