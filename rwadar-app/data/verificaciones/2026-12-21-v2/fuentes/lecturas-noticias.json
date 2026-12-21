@@ -1,0 +1,90 @@
+{
+ "bitget-blog": {
+  "url": "https://www.bitget.com/blog/articles/bitget-eu-micar-authorisation-austria",
+  "horaUtc": "2026-12-21T18:06:49Z",
+  "http": 200,
+  "archivo": "fuentes/bitget-blog.txt",
+  "sha256": "01f84157f22f7a83d5571c5b2abfdfc79251a37ff7e71218a31b2ff7cb8de43d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fma-bitget": {
+  "url": "https://www.fma.gv.at/unternehmensdatenbank-suche/?bic=&category=&cname=Bitget+EU+GmbH&per_page=10&place=&submitted=1",
+  "horaUtc": "2026-12-21T18:08:13Z",
+  "http": 403,
+  "archivo": "fuentes/fma-bitget.txt",
+  "sha256": "2f5b84ab7b2613f05f6df28b176fece3c53c8f59b1dfbffb51a89d123ad25e88",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kakaopay-pr": {
+  "url": "https://kakaopay.com/news/pr",
+  "horaUtc": "2026-12-21T18:08:08Z",
+  "http": 502,
+  "archivo": "fuentes/kakaopay-pr.txt",
+  "sha256": "53bf0093ee81e5a202402de8b0b06bfa46b6ba796ebfe1606722b05a42172181",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "news1-kakao": {
+  "url": "https://www.news1.kr/it-science/internet-platform/6393236",
+  "horaUtc": "2026-12-21T18:07:18Z",
+  "http": 200,
+  "archivo": "fuentes/news1-kakao.txt",
+  "sha256": "f4611ddd50e739819b0fd76ba417870c9d9cf5920e397d339c449d6e819c5dc1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-en": {
+  "url": "https://www.okx.com/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
+  "horaUtc": "2026-12-21T18:06:43Z",
+  "http": 200,
+  "archivo": "fuentes/okx-en.txt",
+  "sha256": "bf61594e9dad39a9f7dece611f2cc6c795d3946e8e83125135265d3c8bcd0865",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "okx-es": {
+  "url": "https://www.okx.com/es-es/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
+  "horaUtc": "2026-12-21T18:06:38Z",
+  "http": 200,
+  "archivo": "fuentes/okx-es.txt",
+  "sha256": "6e86eb99d727195d6e93026494e33aea55d1f6581a1a16cd1dcff0656231c414",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "paymentsnz": {
+  "url": "https://www.paymentsnz.co.nz/resources/articles/submission-on-fma-consultation-on-new-zealand-dollar-stablecoins/",
+  "horaUtc": "2026-12-21T18:07:24Z",
+  "http": 200,
+  "archivo": "fuentes/paymentsnz.txt",
+  "sha256": "a5076c502085a0085d2feb638952cdba713569f2cfc84374b674051a733bd648",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "pegasus-blog": {
+  "url": "https://investax.io/blog/galactica-launches-pegasus-4-on-investax",
+  "horaUtc": "2026-12-21T18:06:28Z",
+  "http": 200,
+  "archivo": "fuentes/pegasus-blog.txt",
+  "sha256": "a29b5f02145aefdf53e10739a13fbd807d99f58db1c5b6030b7d51fdd80c6e6f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "pegasus-ficha": {
+  "url": "https://investax.io/deals/galactica-pegasus-4",
+  "horaUtc": "2026-12-21T18:06:32Z",
+  "http": 200,
+  "archivo": "fuentes/pegasus-ficha.txt",
+  "sha256": "3c765ac64f9c606042ea1972a8dbb2343671246f40c893f14fd1b14b6e70e0d1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tisi-jda": {
+  "url": "https://www.tisi.jp/news/2026/tisi_news/20261221_1.html",
+  "horaUtc": "2026-12-21T18:06:19Z",
+  "http": 200,
+  "archivo": "fuentes/tisi-jda.txt",
+  "sha256": "9545a275809f51c5595a08c8a45797b8f7c266b0cc3036691d51a415aae39fcf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tisi-prtimes": {
+  "url": "https://prtimes.com/main/html/rd/p/000002010.000011650.html",
+  "horaUtc": "2026-12-21T18:06:23Z",
+  "http": 200,
+  "archivo": "fuentes/tisi-prtimes.txt",
+  "sha256": "9a07d4f4252536091c4fb0a181b334c1c690b9cd89f684bcd420964f4dcb1e4f",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

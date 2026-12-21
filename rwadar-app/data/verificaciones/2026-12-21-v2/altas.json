@@ -1,0 +1,277 @@
+{
+  "fecha": "2026-12-21",
+  "regiones": [],
+  "plataformas": [],
+  "ofertas": [],
+  "actualizaciones": [
+    {
+      "slug": "bondea-laisves-59-tramo-ii",
+      "oferta": {
+        "slug": "bondea-laisves-59-tramo-ii",
+        "tipo": "rendimiento",
+        "titulo": "Laisvės 59 en Vilna: segundo tramo de bonos en Bondea, ya en financiación",
+        "plataformaSlug": "bondea",
+        "plataformaNombre": "Bondea",
+        "categoria": "Inmobiliario",
+        "pais": "LT",
+        "resumen": "Bondea, plataforma lituana de financiación participativa, tiene en financiación el segundo tramo de bonos del proyecto Laisvės 59, en Vilna: quiere captar 1.580.000 € con bonos de 500 €, a 23 meses y con un interés anunciado del 8,5 % anual que se paga una vez al año. El 21/12 llevaba 799.000 € captados (el 50,57 % del objetivo) y su contador marcaba 11 días.",
+        "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+        "cta": "Ver fuente",
+        "imagenAlt": "Laisvės 59 en Vilna: segundo tramo de bonos en Bondea, ya en financiación",
+        "verificadaEl": "2026-12-21",
+        "vigenciaDias": 11,
+        "permanente": false,
+        "disponibleEs": null,
+        "eu": true,
+        "fueraLadrillo": false,
+        "puntuacion": null,
+        "rentabilidad": null,
+        "precio": null,
+        "estadoRevision": "actual",
+        "coleccion": "principales",
+        "moneda": "EUR",
+        "patrocinada": false,
+        "metricas": [
+          {
+            "etiqueta": "Estado",
+            "valor": "En financiación: 799.000 € captados de 1.580.000 € (50,57 %); el contador marcaba 11 días (21/12/2026)"
+          },
+          {
+            "etiqueta": "Mínimo",
+            "valor": "500 € (un bono)"
+          },
+          {
+            "etiqueta": "Interés anunciado",
+            "valor": "8,5 % anual, pagado una vez al año (horquilla anunciada del 8,5 % al 10 %)"
+          },
+          {
+            "etiqueta": "Plazo",
+            "valor": "23 meses"
+          },
+          {
+            "etiqueta": "Préstamo sobre garantía",
+            "valor": "LTV del 70 %"
+          },
+          {
+            "etiqueta": "Riesgo según Bondea",
+            "valor": "B («bajo»), calificación de la propia plataforma"
+          },
+          {
+            "etiqueta": "Registro",
+            "valor": "Los bonos de Bondea se anotan en una cuenta de valores de Axiology DLT"
+          }
+        ],
+        "avisos": [
+          {
+            "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-21"
+          },
+          {
+            "texto": "Bondea lo tiene en financiación (su contador marcaba 11 días el 21/12/2026); se suscribe con una cuenta de Bondea y no hemos comprobado si admite residentes en España.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-21"
+          },
+          {
+            "texto": "Es financiación participativa a un promotor: si el proyecto no va bien, puedes perder lo invertido.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-21"
+          },
+          {
+            "texto": "La información completa del proyecto y sus documentos solo se ven con una cuenta de Bondea: no hemos leído el documento de este tramo.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-21"
+          },
+          {
+            "texto": "La ficha anuncia hasta un 10 % que no se explica sin entrar en la cuenta; el interés anual que enseña es el 8,5 %.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-21"
+          },
+          {
+            "texto": "La calificación de riesgo «B (bajo)» es de la propia Bondea, no de una agencia independiente.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-21"
+          },
+          {
+            "texto": "A los no residentes en Lituania, Bondea les retiene un 15 % de impuesto lituano sobre los intereses.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-21"
+          },
+          {
+            "texto": "La financiación participativa no está cubierta por los fondos de garantía de depósitos ni de inversores.",
+            "tono": "warn",
+            "esAntiguedad": false,
+            "verificadaEl": "2026-12-21"
+          }
+        ],
+        "fuentesActuales": [
+          "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+          "https://bondea.lt/lt/duk"
+        ]
+      },
+      "documentacion": {
+        "revisadaEl": "2026-12-21",
+        "descripcion": "Bondea, plataforma lituana de financiación participativa, tiene en financiación («Finansuojamas») el segundo tramo de bonos del proyecto Laisvės 59, en Laisvės pr. 59 (Vilna, Lituania). Según su ficha pública, quiere captar 1.580.000 € con bonos de 500 € cada uno, a 23 meses, con un interés anual del 8,5 % que se paga una vez al año (la ficha anuncia una horquilla del 8,5 % al 10 %), un LTV del 70 % y una calificación de riesgo propia de «B (bajo)». El 21/12/2026 llevaba 799.000 € captados (el 50,57 % del objetivo) y su contador marcaba 11 días de colocación; la información completa pide cuenta. El primer tramo del mismo proyecto captó 656.000 € y figura como financiado. Según Bondea, los bonos que se compran en su plataforma se anotan en una cuenta de valores de Axiology DLT, sociedad de valores lituana.",
+        "fuentes": [
+          "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+          "https://bondea.lt/lt/duk"
+        ],
+        "caracteristicas": [
+          {
+            "etiqueta": "Proveedor",
+            "valor": "Bondea (plataforma de financiación participativa de Lituania)"
+          },
+          {
+            "etiqueta": "Emisor",
+            "valor": "La sociedad del proyecto (la ficha pública no da su nombre)"
+          },
+          {
+            "etiqueta": "Qué se adquiere",
+            "valor": "Bonos (obligaciones) del proyecto; no la propiedad del inmueble"
+          },
+          {
+            "etiqueta": "Moneda",
+            "valor": "EUR"
+          }
+        ],
+        "referencias": [
+          {
+            "etiqueta": "Mínimo de inversión",
+            "valor": "Desde 500 € (un bono)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-21",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto en Bondea (Bond price: 500 EUR)."
+          },
+          {
+            "etiqueta": "Acceso desde España",
+            "valor": "Sin confirmar: admite residentes de Lituania y de otros países, sin lista",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-21",
+            "fuente": "https://bondea.lt/lt/duk",
+            "alcance": "Preguntas frecuentes de Bondea: quién puede invertir."
+          },
+          {
+            "etiqueta": "Salida",
+            "valor": "Al vencimiento (23 meses); la ficha no menciona venta antes",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-21",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto (Bond duration: 23 months)."
+          },
+          {
+            "etiqueta": "Interés anunciado",
+            "valor": "8,5 % anual, una vez al año (horquilla anunciada del 8,5 % al 10 %)",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-21",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto (Annual interest rate 8.50%; Annual profitability 8.50%-10%; Interest paid frequency: Yearly)."
+          },
+          {
+            "etiqueta": "Estado de la oferta · 21/12/2026",
+            "valor": "En financiación; 799.000 € de 1.580.000 € (50,57 %); quedan 11 días",
+            "fechaDato": "2026-12-21",
+            "fechaConsulta": "2026-12-21",
+            "fuente": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+            "alcance": "Ficha del proyecto (Finansuojamas 11 days left; Raised: 799 000 €; Goal: 1 580 000 €)."
+          },
+          {
+            "etiqueta": "Registro en DLT",
+            "valor": "Según Bondea, sus bonos se anotan en una cuenta de valores de Axiology DLT; no hemos visto el registro de este tramo",
+            "fechaDato": null,
+            "fechaConsulta": "2026-12-21",
+            "fuente": "https://bondea.lt/lt/duk",
+            "alcance": "Preguntas frecuentes de Bondea."
+          }
+        ],
+        "disponibilidad": {
+          "admitidos": [
+            "LT"
+          ],
+          "excluidos": [],
+          "conRequisitos": [],
+          "fuentes": [
+            {
+              "url": "https://bondea.lt/lt/duk",
+              "titulo": "Bondea · preguntas frecuentes",
+              "literal": "Investuoti ir registruotis gali ne jaunesni nei 18 metų asmenys – tiek Lietuvos, tiek užsienio valstybių gyventojai.",
+              "consultadaEl": "2026-12-21"
+            }
+          ],
+          "nota": "Bondea admite a residentes de Lituania y de otros países, mayores de 18 años y con la identidad verificada, pero no publica qué países: fuera de Lituania, sin confirmar.",
+          "notaEn": "Bondea accepts residents of Lithuania and other countries, aged 18+ with verified identity, but does not say which countries: outside Lithuania, unconfirmed.",
+          "verificadaEl": "2026-12-21"
+        }
+      },
+      "transparencia": {
+        "verificadaEl": "2026-12-21",
+        "anadidaEl": "2026-12-06",
+        "supervisada": {
+          "cumple": false,
+          "motivo": "Bondea dice tener licencia de financiación participativa del Banco de Lituania; no lo hemos comprobado en su registro, y no está inscrita en la CNMV.",
+          "fuente": {
+            "titulo": "Bondea · preguntas frecuentes",
+            "url": "https://bondea.lt/lt/duk"
+          },
+          "consultadaEl": "2026-12-21"
+        },
+        "documentoEspana": {
+          "cumple": false,
+          "motivo": "No hay documento en castellano a la vista: la ficha está en inglés y lituano, y la información completa pide cuenta.",
+          "fuente": {
+            "titulo": "Bondea · ficha del proyecto Laisvės 59 (tramo II)",
+            "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche"
+          },
+          "consultadaEl": "2026-12-21"
+        },
+        "minimoCorto": "500 €",
+        "salidaCorta": "Al vencimiento (23 meses)",
+        "puntos": []
+      },
+      "nota": "En financiación: 797.500 € → 799.000 € captados de 1.580.000 € (50,57 %); contador de 12 → 11 días. Ficha en inglés, en lituano y listado de Bondea, leídos hoy; bono de 500 €, 23 meses y 8,50 % anual, iguales. Vale hasta lo que marca el contador (01/01/2027)."
+    }
+  ],
+  "retiradas": [],
+  "cambiosRadar": {},
+  "cierres": {
+    "bondea-laisves-59-tramo-ii": {
+      "fecha": "2027-01-01",
+      "prueba": {
+        "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+        "hora": "2026-12-21T18:02:15Z",
+        "literal": "Finansuojamas 11 days left",
+        "copia": {
+          "archivo": "fuentes/bondea-l59-en.txt",
+          "sha256": "c766bb26e62a7cc442da0a8d3fe2c2c4801b3d96fc4a7c55320cfb4b3aa875b0",
+          "contiene": [
+            "Time left before the end of distribution"
+          ]
+        }
+      }
+    }
+  },
+  "descartes": {
+    "reental-madrid-8": "Reental Madrid 8: su ficha corporativa (16/12) da el importe del proyecto (1.263.200 €), no un mínimo personal, y ni su página de proyectos ni su dapp acreditan una orden con mínimo, ventana o cupo.",
+    "rcm-series-01-1x": "RCM Series 01 (robótica): el aviso del programa acredita la estructura de notas, no una suscripción ejecutable; la apertura del 21/12 sale de una copia de un anuncio social que no se dejó leer. Entra RCM solo como plataforma informativa.",
+    "franklin-fobxx-tzero": "El anuncio de tZERO (17/12) es un canal futuro del mismo fondo: se añade como nota fechada en la ficha de FOBXX, no como oferta nueva.",
+    "hausera-cartagena-16": "Retirada por decisión editorial desde el 17/12; no vuelve sin orden de la dirección. Hausera sigue destacada hasta el 23/12.",
+    "spiko-otras-seis-clases": "Smart Cash EUR, USD, GBP y CHF, USTBL y UKTBL siguen con el VL del 18/12 (el vigía no ve cambios): no se tocan hoy.",
+    "binaryx-la-casa-espanola-4-roots-4": "Binaryx: las cifras públicas son recaudación mostrada, no mínimo ejecutable, derechos ni alta desde España.",
+    "lofty-2208-murray-222-57th": "Lofty: siguen sin una orden ejecutable desde la consulta pública; el pliego del DFI de Washington no es una resolución firme.",
+    "thkn1": "TOHKN THKN1: cerrada en origen; no se da de alta.",
+    "liqi-creditos-empresas": "tokens.liqi.com.br respondió 403 al documento. No se elude: sigue vencida y sin cifras.",
+    "mtbill": "midas.app respondió 403 al documento. No se elude: sigue vencida y sin cifras."
+  },
+  "grupos": [
+    "bondea"
+  ],
+  "altasRevisadas": true,
+  "estadoProtegida": null
+}

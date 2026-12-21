@@ -1,0 +1,49 @@
+{
+ "fecha": "2026-12-21",
+ "nota": "Edición del 21/12/2026 con el documento V2 consolidado del día (corte 18:51 CET): entran las seis piezas fechadas hoy por su fuente, en «hoy» y las primeras. Salen las seis más antiguas para seguir en 24.",
+ "documento": "RWAdar_2026-12-21_V2_Investigacion_Consolidada_Claude.md, bloque 1",
+ "entra": [
+  "investax-galactica-pegasus-4-financiacion-maritima-2026-12-21",
+  "bitget-eu-fma-mica-austria-2026-12-21",
+  "kakao-pay-coinbase-stablecoin-won-2026-12-21",
+  "okx-exchange-os-cuatro-pares-tokenizados-2026-12-21",
+  "tisi-jda-bonos-tokenizados-empresas-regionales-2026-12-21",
+  "payments-nz-consulta-stablecoins-depositos-2026-12-21"
+ ],
+ "sale": [],
+ "bajanAImportante": [],
+ "fuera": [
+  {
+   "id": "ice-usdc-margen-2026-12-21",
+   "motivo": "A01: hito de vigencia, no anuncio del 21/12; el documento lo pide solo para una agenda, que RWAdar no tiene."
+  },
+  {
+   "id": "hashkey-hkust-informe-2027",
+   "motivo": "Informe de escenarios, no un lanzamiento: el documento lo deja fuera."
+  },
+  {
+   "id": "binance-perpetuos-tradfi",
+   "motivo": "Anuncio original del 18/12 y son futuros perpetuos, no RWA."
+  },
+  {
+   "id": "eugene-beatoz-dcp-openassets",
+   "motivo": "Fechas originales anteriores (21/09 y 15–16/12)."
+  },
+  {
+   "id": "otros-francia-asia-america",
+   "motivo": "Carrefour, CDC/BNP, TAS/Pontes, DWS, CREAL, Datachain, CVM y DFSA: fechas anteriores o no son del 21/12."
+  }
+ ],
+ "fuentesBloqueadas": [
+  {
+   "url": "https://www.fma.gv.at/unternehmensdatenbank-suche/?bic=&category=&cname=Bitget+EU+GmbH&per_page=10&place=&submitted=1",
+   "http": 403,
+   "nota": "No se elude: la noticia atribuye la autorización al comunicado de Bitget."
+  },
+  {
+   "url": "https://kakaopay.com/news/pr",
+   "http": 502,
+   "nota": "No se elude: la noticia va con la agencia News1, que fecha el anuncio el 21/12."
+  }
+ ]
+}

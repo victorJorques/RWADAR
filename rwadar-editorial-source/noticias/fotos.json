@@ -2601,6 +2601,78 @@
      "sha256": "ff6cbd487fb3bf2033167c643702c331981fcf1b6f1afa9a99b79f6272b199ba"
     }
    }
+  },
+  "japon-pyme-bono-tokenizado": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "la fachada de madera de un pequeño comercio familiar en una calle tranquila de una ciudad de provincias de Japón, con la persiana a medio subir y macetas, una mañana despejada",
+   "prompt": "Small family shop with traditional dark wooden facade on a quiet street in a provincial Japanese town, half open shutter, potted plants, tiled roof, no signs, no text, clear morning",
+   "encuadre": "50% 50%",
+   "temas": [
+    "bonos-deuda",
+    "internacional"
+   ],
+   "semilla": 2112,
+   "bytes": 124736,
+   "sha256": "e35110d7469a2cf7912e8e4b308775da8ba857a2722326e776a34b54c0f21c39",
+   "variantes": {
+    "480": {
+     "bytes": 25716,
+     "sha256": "21a596e63ef74a25a8313278f36b87b0720f63ad49609d470634ec4dec6e1aa8"
+    },
+    "960": {
+     "bytes": 66000,
+     "sha256": "217d36476caf56a0150c0003f9710d36f37a6e3eb2e20a0536aa216410332103"
+    }
+   }
+  },
+  "credito-maritimo-puerto-indonesia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "un buque de carga con contenedores atracado en un puerto, con grúas y el cielo algo brumoso, a media mañana",
+   "prompt": "General cargo ship moored at a tropical harbor quay, port cranes, plain unmarked shipping containers, palm trees, calm water, hazy blue sky, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "bonos-deuda",
+    "internacional"
+   ],
+   "semilla": 2112,
+   "bytes": 101290,
+   "sha256": "13c8f331a460f35481d190fc1cb26f01d6224f6ecca67b3db8da640a652c77a0",
+   "variantes": {
+    "480": {
+     "bytes": 19868,
+     "sha256": "e2708282314d5008ca690b768e60ee12fb8f26e16279012d98d8b4ba52e870b8"
+    },
+    "960": {
+     "bytes": 52506,
+     "sha256": "6cc253014a5ac53ce3d6cbc9ec12263361a0175fdd384b52040120d3e95fdb55"
+    }
+   }
+  },
+  "viena-licencia-casp": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una calle de fachadas clásicas de piedra clara en el centro de Viena, con tejados de cobre verde, una mañana de invierno despejada",
+   "prompt": "Street of ornate pale stone nineteenth century facades in central Vienna, green copper roof domes, bare winter trees, empty sidewalk, clear winter morning, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "regulacion-ue",
+    "internacional"
+   ],
+   "semilla": 2112,
+   "bytes": 142982,
+   "sha256": "ca746e1c3261253a4cc9ba482c29b7c017573b4b4eddfe11332151693d31f317",
+   "variantes": {
+    "480": {
+     "bytes": 29794,
+     "sha256": "770c3d2ffaef2590f6581ba1629dc958b60f31f3ed7a33fe17986fb7dc978a49"
+    },
+    "960": {
+     "bytes": 77862,
+     "sha256": "4b2940ddab52ed8bbdaa5768fd79eb73a38fb3f1d2f2a5d8ea54fa2b7a579824"
+    }
+   }
   }
  }
 }

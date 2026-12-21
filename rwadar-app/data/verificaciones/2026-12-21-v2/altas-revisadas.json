@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-21",
+ "regiones": [],
+ "ofertas": [],
+ "plataformas": [],
+ "retiradas": [],
+ "cierres": {},
+ "cambiosRadar": {},
+ "descartes": {
+  "reental-madrid-8": "Reental Madrid 8: su ficha corporativa (16/12) da el importe del proyecto (1.263.200 €), no un mínimo personal, y ni su página de proyectos ni su dapp acreditan una orden con mínimo, ventana o cupo.",
+  "rcm-series-01-1x": "RCM Series 01 (robótica): el aviso del programa acredita la estructura de notas, no una suscripción ejecutable; la apertura del 21/12 sale de una copia de un anuncio social que no se dejó leer. Entra RCM solo como plataforma informativa.",
+  "franklin-fobxx-tzero": "El anuncio de tZERO (17/12) es un canal futuro del mismo fondo: se añade como nota fechada en la ficha de FOBXX, no como oferta nueva.",
+  "hausera-cartagena-16": "Retirada por decisión editorial desde el 17/12; no vuelve sin orden de la dirección. Hausera sigue destacada hasta el 23/12.",
+  "spiko-otras-seis-clases": "Smart Cash EUR, USD, GBP y CHF, USTBL y UKTBL siguen con el VL del 18/12 (el vigía no ve cambios): no se tocan hoy.",
+  "binaryx-la-casa-espanola-4-roots-4": "Binaryx: las cifras públicas son recaudación mostrada, no mínimo ejecutable, derechos ni alta desde España.",
+  "lofty-2208-murray-222-57th": "Lofty: siguen sin una orden ejecutable desde la consulta pública; el pliego del DFI de Washington no es una resolución firme.",
+  "thkn1": "TOHKN THKN1: cerrada en origen; no se da de alta.",
+  "liqi-creditos-empresas": "tokens.liqi.com.br respondió 403 al documento. No se elude: sigue vencida y sin cifras.",
+  "mtbill": "midas.app respondió 403 al documento. No se elude: sigue vencida y sin cifras."
+ },
+ "textosEn": {},
+ "textosEnOfertas": {},
+ "vigilanciaPlataformas": [
+  {
+   "entidad": "Bitget (BTGT MENA FZE, VARA)",
+   "motivo": "Licencia de VARA reconocida, pero la última comunicación del operador no confirma que opere ni catálogo RWA local."
+  },
+  {
+   "entidad": "OKX Europe",
+   "motivo": "Producto distinto de OKXICE (EE. UU.): no se extrapola entidad ni disponibilidad española."
+  },
+  {
+   "entidad": "Estar (Brasil)",
+   "motivo": "Relanzamiento sin autorización ni mercado funcional acreditados en diciembre."
+  },
+  {
+   "entidad": "Fairmint en EDGAR (SEC)",
+   "motivo": "EDGAR respondió 403 a una lectura normal (la SEC exige declarar el agente): no se elude; el registro se da como declarado por Fairmint."
+  }
+ ],
+ "noProcedePlataformas": [],
+ "sinCambioPlataformas": []
+}

@@ -277,7 +277,7 @@ const FOTOS_IA = Object.freeze(['alerta-fraude', 'acciones-eeuu', 'red-europea',
   'aerogeneradores-colinas', 'zurich-rio-casco-antiguo', 'golfo-torres-anochecer', 'rio-centro-bahia', 'centro-datos-pasillo-claro', 'manhattan-calle-piedra', 'movil-cartera-mesa', 'shanghai-rio-torres',
   'paris-barrio-negocios-dia', 'medellin-calle-arboles', 'francia-calle-casas', 'hong-kong-oficinas-atardecer', 'oficina-financiera-dia', 'hong-kong-centro-financiero-manana',
   'dubai-oficinas-dia', 'sala-mercados-dia', 'seul-oficinas-dia', 'tokio-banco-central-piedra',
-  'mesa-analisis-carpetas-dia']);
+  'mesa-analisis-carpetas-dia', 'japon-pyme-bono-tokenizado', 'credito-maritimo-puerto-indonesia', 'viena-licencia-casp']);
 /* Las licencias que se aceptan (la misma lista que importar-foto.py: una
    prueba las compara). «atribucion»: si la licencia obliga a nombrar al autor. */
 const LICENCIAS_FOTO = Object.freeze({

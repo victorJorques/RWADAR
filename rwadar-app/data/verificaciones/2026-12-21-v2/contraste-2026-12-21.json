@@ -1,0 +1,64 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-21",
+  "etiqueta": "2026-12-21",
+  "revisionAnterior": "83cec4ed-1eab-c5c3-d1d9-b958320368c5",
+  "revisionNueva": "01cd00cc-6b32-c610-ddc5-63706a008a61",
+  "decision": "Documento V2 consolidado del 21/12/2026 de la dirección (corte 18:51 CET). Entrega documental (plan B, como la del 20/12): las dos fuentes de DTCC del radar siguen respondiendo 429 (control anti-bots de Vercel) por la mañana y por la tarde, y no se elude; sin ellas el radar no se puede re-fechar entero, así que hoy no cambia y las 3 plataformas preparadas el 20/12 (Stobox RWA Terminal, Fairmint y Robotics Capital Markets) y la nueva TISI · STLINK esperan a la entrega siguiente. Se relee 1 ficha: Bondea Laisvės 59 tramo II (799.000 € de 1.580.000 €, 50,57 %; contador de 11 días: vale hasta el 01/01/2027, como ayer). No entra ni sale ninguna oferta; Pegasus 4 entra solo como noticia. Noticias: las seis piezas del 21/12 (Pegasus 4, Bitget EU, Kakao Pay, OKX, TISI–JDA y Payments NZ).",
+  "archivos": {
+    "altas.json": "ef88941e8c9f2065dc63cbac94e45308c613896077a3b18be5bf75d92def4479",
+    "cambios-radar.json": "094068a9ed6bd2bdecbdca157b03bc06e55ab955a6542601941afa7da61448b9",
+    "fuentes/lecturas-releidas.json": "f4a4e8e4409a18c7172821d12cbc7d9c19ce89d56b99ffeef366cc7c72451063"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": []
+  },
+  "actualizaciones": [
+    "bondea-laisves-59-tramo-ii"
+  ],
+  "notas": {
+    "bondea-laisves-59-tramo-ii": "En financiación: 797.500 € → 799.000 € captados de 1.580.000 € (50,57 %); contador de 12 → 11 días. Ficha en inglés, en lituano y listado de Bondea, leídos hoy; bono de 500 €, 23 meses y 8,50 % anual, iguales. Vale hasta lo que marca el contador (01/01/2027)."
+  },
+  "descartes": {
+    "reental-madrid-8": "Reental Madrid 8: su ficha corporativa (16/12) da el importe del proyecto (1.263.200 €), no un mínimo personal, y ni su página de proyectos ni su dapp acreditan una orden con mínimo, ventana o cupo.",
+    "rcm-series-01-1x": "RCM Series 01 (robótica): el aviso del programa acredita la estructura de notas, no una suscripción ejecutable; la apertura del 21/12 sale de una copia de un anuncio social que no se dejó leer. Entra RCM solo como plataforma informativa.",
+    "franklin-fobxx-tzero": "El anuncio de tZERO (17/12) es un canal futuro del mismo fondo: se añade como nota fechada en la ficha de FOBXX, no como oferta nueva.",
+    "hausera-cartagena-16": "Retirada por decisión editorial desde el 17/12; no vuelve sin orden de la dirección. Hausera sigue destacada hasta el 23/12.",
+    "spiko-otras-seis-clases": "Smart Cash EUR, USD, GBP y CHF, USTBL y UKTBL siguen con el VL del 18/12 (el vigía no ve cambios): no se tocan hoy.",
+    "binaryx-la-casa-espanola-4-roots-4": "Binaryx: las cifras públicas son recaudación mostrada, no mínimo ejecutable, derechos ni alta desde España.",
+    "lofty-2208-murray-222-57th": "Lofty: siguen sin una orden ejecutable desde la consulta pública; el pliego del DFI de Washington no es una resolución firme.",
+    "thkn1": "TOHKN THKN1: cerrada en origen; no se da de alta.",
+    "liqi-creditos-empresas": "tokens.liqi.com.br respondió 403 al documento. No se elude: sigue vencida y sin cifras.",
+    "mtbill": "midas.app respondió 403 al documento. No se elude: sigue vencida y sin cifras."
+  },
+  "retiradas": [],
+  "cierres": {
+    "bondea-laisves-59-tramo-ii": {
+      "fecha": "2027-01-01",
+      "prueba": {
+        "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+        "hora": "2026-12-21T18:02:15Z",
+        "literal": "Finansuojamas 11 days left",
+        "copia": {
+          "archivo": "fuentes/bondea-l59-en.txt",
+          "sha256": "c766bb26e62a7cc442da0a8d3fe2c2c4801b3d96fc4a7c55320cfb4b3aa875b0",
+          "contiene": [
+            "Time left before the end of distribution"
+          ]
+        }
+      }
+    }
+  },
+  "cambiosRadar": [],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": false,
+  "lecturasNoValidas": [],
+  "colecciones": {
+    "principales": 52,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-21T18:03:56Z – 2026-12-21T18:04:00Z"
+}
