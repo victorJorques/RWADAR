@@ -4,6 +4,7 @@ import { crearTokenizacionServidor, crearTokenizacionDirectoServidor } from './t
 import { crearWebpushServidor } from './webpush-servidor.mjs';
 import { crearAvisosSinCuentaServidor } from './avisos-sin-cuenta-servidor.mjs';
 import { crearMedicionServidor } from './medicion-servidor.mjs';
+import { crearApiPublicaServidor } from './api-publica-servidor.mjs';
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const ORIGEN_AUTH = 'https://exgpmjpaaebyoolpwced.supabase.co';
 const COOKIE = '__Host-rwadar-acceso';
@@ -592,6 +593,7 @@ export function crearAccesoServidor({ fetchImpl = fetch, plazoMs = 8000, ahora =
   const webpush = crearWebpushServidor({ fetchImpl, ahora, plazoMs: plazoWebpushMs, api, cuerpoJSON, respuesta, reservarIntento });
   const atenderAvisosSinCuenta = crearAvisosSinCuentaServidor({ api, ahora, respuesta, reservarIntento, activo: avisosSinCuenta });
   const medicion = crearMedicionServidor({ api, respuesta, reservarIntento, sesion: sesionPeticion });
+  const atenderApiPublica = crearApiPublicaServidor({ fetchImpl, api, ahora, respuesta, leerTexto });
   async function atender(context) {
     const { request, env } = context; const url = new URL(request.url);
     // Set-Cookie de la sesión renovada en esta petición, también si después falla.
@@ -627,6 +629,12 @@ export function crearAccesoServidor({ fetchImpl = fetch, plazoMs = 8000, ahora =
     if (path === '/api/tokenizacion/directo') {
       const activo = context.activo || (env?.ASSETS ? ruta => env.ASSETS.fetch(new Request(ruta, { method: 'GET' })) : null);
       return atenderDirecto({ request, url, env, activo });
+    }
+    // API de lectura (21/12/2026): ofertas, plataformas y noticias. Pública, sin
+    // sesión, solo GET y sin parámetros (api-publica-servidor.mjs).
+    if (path === '/api/v1' || path.startsWith('/api/v1/')) {
+      const activo = context.activo || (env?.ASSETS ? ruta => env.ASSETS.fetch(new Request(ruta, { method: 'GET' })) : null);
+      return atenderApiPublica({ request, env, url, path, activo });
     }
     // The catalog, the Academy index, sources, RSS and SEO pages are public;
     // Academy lessons may require an account (puertaAcademy). Only the

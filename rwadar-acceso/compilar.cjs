@@ -167,13 +167,15 @@ function construirWorker(raiz = __dirname, { fichas = PAGINAS_FICHAS, academy } 
   const importWebpush = "import { crearWebpushServidor } from './webpush-servidor.mjs';";
   const importSinCuenta = "import { crearAvisosSinCuentaServidor } from './avisos-sin-cuenta-servidor.mjs';";
   const importMedicion = "import { crearMedicionServidor } from './medicion-servidor.mjs';";
+  const importApiPublica = "import { crearApiPublicaServidor } from './api-publica-servidor.mjs';";
   const original = fs.readFileSync(path.join(raiz, 'servidor.mjs'), 'utf8');
   if (original.split(importCartera).length !== 2) throw new Error('Falta la integración explícita de cartera.');
   if (original.split(importTokenizacion).length !== 2) throw new Error('Falta la integración explícita de la tokenización.');
   if (original.split(importWebpush).length !== 2) throw new Error('Falta la integración explícita de las notificaciones web.');
   if (original.split(importSinCuenta).length !== 2) throw new Error('Falta la integración explícita de los avisos sin cuenta.');
   if (original.split(importMedicion).length !== 2) throw new Error('Falta la integración explícita de la medición de campañas.');
-  const servidor = original.replace(importCartera, '').replace(importTokenizacion, '').replace(importWebpush, '').replace(importSinCuenta, '').replace(importMedicion, '');
+  if (original.split(importApiPublica).length !== 2) throw new Error('Falta la integración explícita de la API pública.');
+  const servidor = original.replace(importApiPublica, '').replace(importCartera, '').replace(importTokenizacion, '').replace(importWebpush, '').replace(importSinCuenta, '').replace(importMedicion, '');
   const modelo = fs.readFileSync(path.join(raiz, '../rwadar-movil/lib/cartera.js'), 'utf8');
   if (/\brequire\s*\(|\bimport\b\s*(?:\(|[{*'"\w])/.test(modelo)) throw new Error('El motor de cartera debe ser autónomo.');
   const importModelo = "import carteraModelo from '../rwadar-movil/lib/cartera.js';";
@@ -218,6 +220,13 @@ function construirWorker(raiz = __dirname, { fichas = PAGINAS_FICHAS, academy } 
   if (medicion.split(exportMedicion).length !== 2 || /\bexport\b/.test(medicion.replace(exportMedicion, ''))) {
     throw new Error('medicion-servidor.mjs solo puede exportar crearMedicionServidor.');
   }
+  /* API de lectura (21/12/2026): /api/v1/*. Autónoma y en su propio ámbito. */
+  const apiPublica = fs.readFileSync(path.join(raiz, 'api-publica-servidor.mjs'), 'utf8');
+  if (/\bimport\b\s*(?:\(|[{*'"\w])|\brequire\s*\(/.test(apiPublica)) throw new Error('La API pública no admite dependencias.');
+  const exportApiPublica = 'export function crearApiPublicaServidor(';
+  if (apiPublica.split(exportApiPublica).length !== 2 || /\bexport\b/.test(apiPublica.replace(exportApiPublica, ''))) {
+    throw new Error('api-publica-servidor.mjs solo puede exportar crearApiPublicaServidor.');
+  }
   // New dependencies require an explicit bundling decision.
   if (/\bimport\s*(?:\(|[{*'"\w])/.test(servidor) || /\bexport\s+default\b/.test(servidor)) {
     throw new Error('El servidor de acceso debe ser autónomo sin export default.');
@@ -228,7 +237,7 @@ function construirWorker(raiz = __dirname, { fichas = PAGINAS_FICHAS, academy } 
      «export function» / «export async function» (compilar.test.mjs lo comprueba
      además importando el worker). */
   for (const [nombre, codigo] of [['servidor.mjs', servidor], ['cartera-servidor.mjs', cartera], ['tokenizacion-servidor.mjs', tokenizacion],
-    ['webpush-servidor.mjs', webpush], ['avisos-sin-cuenta-servidor.mjs', sinCuenta], ['medicion-servidor.mjs', medicion]]) {
+    ['webpush-servidor.mjs', webpush], ['avisos-sin-cuenta-servidor.mjs', sinCuenta], ['medicion-servidor.mjs', medicion], ['api-publica-servidor.mjs', apiPublica]]) {
     const exportaciones = codigo.match(/\bexport\b(?!\s*(?:async\s+)?function\b)[^\n]{0,40}/g);
     if (exportaciones) throw new Error(`${nombre} solo puede exportar funciones: ${exportaciones[0].trim()}`);
   }
@@ -239,7 +248,9 @@ function construirWorker(raiz = __dirname, { fichas = PAGINAS_FICHAS, academy } 
     'const crearAvisosSinCuentaServidor = (() => {\n' + sinCuenta.replace(exportSinCuenta, 'function crearAvisosSinCuentaServidor(') +
     '\nreturn crearAvisosSinCuentaServidor; })();\n' +
     'const crearMedicionServidor = (() => {\n' + medicion.replace(exportMedicion, 'function crearMedicionServidor(') +
-    '\nreturn crearMedicionServidor; })();\n' + servidor + '\nconst configuracionRWAdar = Object.freeze(' + JSON.stringify(CONFIGURACION_PUBLICA) + ');\n' +
+    '\nreturn crearMedicionServidor; })();\n' +
+    'const crearApiPublicaServidor = (() => {\n' + apiPublica.replace(exportApiPublica, 'function crearApiPublicaServidor(') +
+    '\nreturn crearApiPublicaServidor; })();\n' + servidor + '\nconst configuracionRWAdar = Object.freeze(' + JSON.stringify(CONFIGURACION_PUBLICA) + ');\n' +
     'const cabecerasRWAdar = Object.freeze(' + JSON.stringify(CABECERAS_SEGURIDAD) + ');\n' +
     'const fichasRWAdar = new Set(' + JSON.stringify(publicadas) + ');\n' +
     'const ofertasTrasladadasRWAdar = Object.freeze(' + JSON.stringify(OFERTAS_TRASLADADAS) + ');\n' +

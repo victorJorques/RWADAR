@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Catálogo 2026-12-21 (revisión 01cd00cc): Bondea releída, seis noticias del día con tres fotos documentales nuevas y el radar sin cambios (DTCC sigue con 429)",
+  "nota": "API de lectura /api/v1 (ofertas, plataformas y noticias oficiales) en el servidor de la web; el catálogo, las noticias y las páginas no cambian",
   "revisionAprobada": {
-    "commit": "92f16ccb6c890e15d126276a0ab975acce0ecae3",
-    "contenidoSha256": "sha256:418822297c333ec66ed46d66244b0e1f03fd7c3e8802bca65e53d2503e662480",
+    "commit": "310556e423af06667f1829d394982d36b068e50b",
+    "contenidoSha256": "sha256:f4526217da4934d2526f606f764fe5b40304b1f3785a8b6e93a4c73924af1e38",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

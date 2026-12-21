@@ -61,6 +61,9 @@ test('la compilación rechaza un servidor que exporta algo que no es una funció
     const webpush = fs.readFileSync(path.join(AQUI, 'webpush-servidor.mjs'), 'utf8');
     const sinCuenta = fs.readFileSync(path.join(AQUI, 'avisos-sin-cuenta-servidor.mjs'), 'utf8');
     const medicion = fs.readFileSync(path.join(AQUI, 'medicion-servidor.mjs'), 'utf8');
+    // La API de lectura (21/12/2026), sin cambios salvo en su propia comprobación.
+    const apiPublica = fs.readFileSync(path.join(AQUI, 'api-publica-servidor.mjs'), 'utf8');
+    fs.writeFileSync(path.join(raiz, 'api-publica-servidor.mjs'), apiPublica);
     const escribir = (s, c = cartera, k = tokenizacion, w = webpush, sc = sinCuenta, m = medicion) => { fs.writeFileSync(path.join(raiz, 'servidor.mjs'), s);
       fs.writeFileSync(path.join(raiz, 'cartera-servidor.mjs'), c); fs.writeFileSync(path.join(raiz, 'tokenizacion-servidor.mjs'), k);
       fs.writeFileSync(path.join(raiz, 'webpush-servidor.mjs'), w); fs.writeFileSync(path.join(raiz, 'avisos-sin-cuenta-servidor.mjs'), sc);
@@ -82,6 +85,13 @@ test('la compilación rechaza un servidor que exporta algo que no es una funció
       escribir(servidor, cartera, tokenizacion, webpush, sinCuenta, medicion + '\n' + extra + '\n');
       assert.throws(() => construirWorker(raiz), /medicion-servidor\.mjs solo puede exportar/, extra);
     }
+    escribir(servidor);
+    for (const [codigo, motivo] of [[apiPublica + '\nexport function otra() {}\n', /solo puede exportar crearApiPublicaServidor/],
+      ["import x from 'node:crypto';\n" + apiPublica, /La API pública no admite dependencias/]]) {
+      fs.writeFileSync(path.join(raiz, 'api-publica-servidor.mjs'), codigo);
+      assert.throws(() => construirWorker(raiz), motivo);
+    }
+    fs.writeFileSync(path.join(raiz, 'api-publica-servidor.mjs'), apiPublica);
     /* Medición de campañas (27/11/2026): igual que los avisos sin cuenta. */
     escribir(servidor, cartera, tokenizacion, webpush, sinCuenta, medicion + '\nexport function otraMedicion() {}\n');
     assert.throws(() => construirWorker(raiz), /medicion-servidor\.mjs solo puede exportar crearMedicionServidor/);
