@@ -6,6 +6,16 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 21 de diciembre de 2026 (138) · Claude · API de lectura /api/v1, sin IA
+
+- **Orden de Víctor:** «crea los apis eso si no estamos gastando uso de la IA quiero lo de los apis».
+- **Qué hay:** `/api/v1/ofertas` y `/api/v1/plataformas` (de las vistas públicas de la base, copia de 5 minutos) y
+  `/api/v1/noticias` (la edición publicada y lo del sector que publican CNMV, BOE, ESMA, EBA, BCE y Consejo de la UE, leído
+  cada 30 minutos). Solo GET, sin sesión y sin escribir nada. Código: `rwadar-acceso/api-publica-servidor.mjs`.
+- **Pruebas:** `api-publica.test.mjs` y `compilar.test.mjs`.
+- **Pendiente:** enseñar en la web y la app las noticias oficiales, y los avisos escritos por programa
+  (`docs/tareas/AUTOMATICO-DIARIO.md`).
+
 ## 21 de diciembre de 2026 (137) · Claude · Avisos desde las 8 h y plan automático sin IA
 
 - **Orden de Víctor:** «Qué noticias ofertas plataformas y el gráfico se actualice solo y mande los avisos cada 2 horas de 8 de
