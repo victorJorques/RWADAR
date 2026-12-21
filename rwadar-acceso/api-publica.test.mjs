@@ -15,7 +15,12 @@ const FUENTES = {
     ['Speech on tokenisation', 'https://www.esma.europa.eu/3', HOY], ['Formica panels', 'https://www.esma.europa.eu/4', HOY], ['Old crypto note', 'https://www.esma.europa.eu/5', 'Mon, 05 Oct 2026 10:00:00 GMT'],
     ['Crypto del futuro', 'https://www.esma.europa.eu/6', 'Fri, 25 Dec 2026 10:00:00 GMT'], ['Crypto js', 'javascript:alert(1)', HOY]),
   'www.eba.europa.eu': rss(['Interest rates', 'https://www.eba.europa.eu/1', HOY]),
-  'www.ecb.europa.eu': rss(['Bank rates', 'https://www.ecb.europa.eu/1', HOY]),
+  'www.ecb.europa.eu': rss(['Bank rates', 'https://www.ecb.europa.eu/1', HOY], ['Emerging risks to cryptography', 'https://www.ecb.europa.eu/2', HOY],
+    ['Nombre Apellido: crypto and banks', 'https://www.ecb.europa.eu//press/key/date/2026/html/a.en.html', HOY]),
+  'www.fca.org.uk': rss(['Fees', 'https://www.fca.org.uk/1', HOY]),
+  'www.bankofengland.co.uk': rss(['Notes', 'https://www.bankofengland.co.uk/1', HOY]),
+  'www.sec.gov': rss(['Filing', 'https://www.sec.gov/1', HOY]),
+  'www.federalreserve.gov': rss(['Minutes', 'https://www.federalreserve.gov/1', HOY]),
   'www.consilium.europa.eu': rss(['Fisheries', 'https://www.consilium.europa.eu/1', HOY]),
 };
 function montar() {
@@ -58,7 +63,7 @@ test('noticias: solo lo del sector, con fecha válida, texto plano y enlace del 
   for (const n of d.oficiales) assert.doesNotMatch(n.titulo, /[<>]/);
   assert.ok(d.fuentes.every(f => f.leida));
   assert.ok(m.llamadas.some(l => l.url.pathname.endsWith('/sumario/20261221')));
-  await m.pedir('/api/v1/noticias'); assert.equal(m.llamadas.length, 6);
+  await m.pedir('/api/v1/noticias'); assert.equal(m.llamadas.length, 10);
 });
 test('una fuente caída no tumba las demás: se usa su copia y se dice; pasado un día, nada', async () => {
   const m = montar(); await m.pedir('/api/v1/noticias');

@@ -10,8 +10,8 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 - **Orden de Víctor:** «crea los apis eso si no estamos gastando uso de la IA quiero lo de los apis».
 - **Qué hay:** `/api/v1/ofertas` y `/api/v1/plataformas` (de las vistas públicas de la base, copia de 5 minutos) y
-  `/api/v1/noticias` (la edición publicada y lo del sector que publican CNMV, BOE, ESMA, EBA, BCE y Consejo de la UE, leído
-  cada 30 minutos). Solo GET, sin sesión y sin escribir nada. Código: `rwadar-acceso/api-publica-servidor.mjs`.
+  `/api/v1/noticias` (la edición publicada y lo del sector que publican CNMV, BOE, ESMA, EBA, BCE, Consejo de la UE, FCA, Banco de Inglaterra, SEC y Reserva
+  Federal, leído cada 30 minutos). Solo GET, sin sesión y sin escribir nada. Código: `rwadar-acceso/api-publica-servidor.mjs`.
 - **Pruebas:** `api-publica.test.mjs` y `compilar.test.mjs`.
 - **Pendiente:** enseñar en la web y la app las noticias oficiales, y los avisos escritos por programa
   (`docs/tareas/AUTOMATICO-DIARIO.md`).

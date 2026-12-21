@@ -34,11 +34,18 @@ const FUENTES = Object.freeze([
   { id: 'eba', nombre: 'EBA', idioma: 'en', servidor: 'eba.europa.eu', lector: 'rss', url: 'https://www.eba.europa.eu/rss.xml' },
   { id: 'bce', nombre: 'BCE', idioma: 'en', servidor: 'ecb.europa.eu', lector: 'rss', url: 'https://www.ecb.europa.eu/rss/press.html' },
   { id: 'consejo', nombre: 'Consejo de la UE', idioma: 'en', servidor: 'consilium.europa.eu', lector: 'rss', url: 'https://www.consilium.europa.eu/en/rss/pressreleases.ashx' },
+  { id: 'fca', nombre: 'FCA (Reino Unido)', idioma: 'en', servidor: 'fca.org.uk', lector: 'rss', url: 'https://www.fca.org.uk/news/rss.xml' },
+  { id: 'boe-uk', nombre: 'Banco de Inglaterra', idioma: 'en', servidor: 'bankofengland.co.uk', lector: 'rss', url: 'https://www.bankofengland.co.uk/rss/news' },
+  { id: 'sec', nombre: 'SEC (EE. UU.)', idioma: 'en', servidor: 'sec.gov', lector: 'rss', url: 'https://www.sec.gov/news/pressreleases.rss' },
+  { id: 'fed', nombre: 'Reserva Federal (EE. UU.)', idioma: 'en', servidor: 'federalreserve.gov', lector: 'rss', url: 'https://www.federalreserve.gov/feeds/press_all.xml' },
 ]);
 // Solo lo del sector, y con palabras que no dejan dudas.
-const SECTOR = /tokeni[sz]|criptoactiv|criptomoned|crypto|stablecoin|blockchain|cadena de bloques|distributed ledger|registros? distribuidos?|activos? digital(?:es)?|digital assets?|(?<![\p{L}\d])(?:MiCA|DLT)(?![\p{L}\d])/iu;
+const SECTOR = /tokeni[sz]|criptoactiv|criptomoned|crypto(?!gra)|stablecoin|blockchain|cadena de bloques|distributed ledger|registros? distribuidos?|activos? digital(?:es)?|digital assets?|(?<![\p{L}\d])(?:MiCA|DLT)(?![\p{L}\d])/iu;
 // Discursos y entrevistas: su titular casi siempre lleva el nombre de quien habla.
 const PERSONALES = /(?<!\p{L})(?:speech|keynote|interview|remarks|blog post|podcast|hearing|testimony|discurso|entrevista|comparecencia|nombra|cese|appoint\p{L}*)(?!\p{L})/iu;
+
+// Los discursos del BCE no lo dicen en el titular: se reconocen por su carpeta.
+const RUTA_PERSONAL = /\/(?:press\/key|speech(?:es)?|interviews?)\//i;
 
 const MESES = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
 const codigo = n => { try { return n > 31 ? String.fromCodePoint(n) : ' '; } catch { return ' '; } };
@@ -124,7 +131,8 @@ export function crearApiPublicaServidor({ fetchImpl, api, ahora = Date.now, resp
         const hoy = diaEspana(t), desde = diaEspana(t - DIAS * 86400000);
         const noticias = crudos.map(n => ({ titulo: n.titulo.slice(0, 300), fecha: n.fecha, enlace: enlaceDe(n.enlace, fuente),
           organismo: fuente.nombre, idioma: fuente.idioma }))
-          .filter(n => n.titulo && n.enlace && n.fecha && n.fecha >= desde && n.fecha <= hoy && SECTOR.test(n.titulo) && !PERSONALES.test(n.titulo));
+          .filter(n => n.titulo && n.enlace && n.fecha && n.fecha >= desde && n.fecha <= hoy && SECTOR.test(n.titulo) && !PERSONALES.test(n.titulo) &&
+            !RUTA_PERSONAL.test(n.enlace));
         return { noticias, leidoEn: t, repetirDesde: t + FUENTES_MS, leida: true };
       } catch {
         // Sin copia o con una de más de un día no se enseña nada de esa fuente.
