@@ -996,11 +996,11 @@ test('sin red: la cotización y la pantalla lo dicen y ofrecen reintentar, sin n
   void MercadoPantalla;
 });
 
-test('Inicio une «Mercado y noticias» tras «Ofertas»: la cotización, las 3 noticias y «Ver mercado y noticias →»; la pantalla lleva las noticias', () => {
+test('Inicio: las noticias, las ofertas, la cotización y «Aprende»; la pantalla «Mercado y noticias» lleva las noticias', () => {
   const inicio = fs.readFileSync(path.join(RAIZ, 'componentes/Inicio.js'), 'utf8');
   assert.match(inicio, /import \{ MercadoCotizacion, MercadoPantalla \} from '\.\/MercadoBolsa';/);
-  const ofertas = inicio.indexOf('<RecienAnadidas'), cot = inicio.indexOf('<MercadoCotizacion'), nt = inicio.indexOf('<NoticiasSector modo="compacta"'), ap = inicio.indexOf("abrir('aprende')");
-  assert.ok(ofertas > 0 && cot > ofertas && nt > cot && ap > nt);
+  const ofertas = inicio.indexOf('testID="inicio-ofertas"'), cot = inicio.indexOf('<MercadoCotizacion'), nt = inicio.indexOf('<NoticiasSector modo="compacta"'), ap = inicio.indexOf("abrir('aprende')");
+  assert.ok(nt > 0 && ofertas > nt && cot > ofertas && ap > cot);
   assert.doesNotMatch(inicio, /TokenizacionMundo|seccion === 'noticias'/);
   assert.match(inicio, /<MercadoPantalla onAbrirEnlace=\{onAbrirEnlace\}>\s*<NoticiasSector modo="lista" abrirId=\{noticiaId\} onAbrirEnlace=\{onAbrirEnlace\} \/>\s*<\/MercadoPantalla>/);
   assert.match(inicio, /onAbrir=\{\(noticia\) => abrir\('mercado', \{ noticia: noticia\?\.id \|\| null \}\)\}/);

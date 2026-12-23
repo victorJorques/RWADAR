@@ -920,10 +920,11 @@ test('App: solo con el interruptor se observan las novedades y se pinta la campa
   assert.match(APP, /const AVISOS_NOVEDADES_ACTIVOS = CUENTA_REMOTA_ACTIVA && AVISOS_NOVEDADES_REMOTOS === true;/);
   assert.match(APP, /useAvisosNovedades\(\{ cuenta, usuarioId: AVISOS_NOVEDADES_ACTIVOS \? usuarioAdmitido : null,[\s\S]{0,140}sinCuenta: AVISOS_SIN_CUENTA_ACTIVOS \? gestorSinCuenta\(\) : null \}\)/);
   assert.match(APP, /const avisosCampana = AVISOS_NOVEDADES_ACTIVOS \? novedadesCuenta : BANDEJA_AVISOS_ACTIVA \? bandejaAvisos\s*: AVISOS_PUBLICOS_ACTIVOS \? avisosPublicos : null;/);
-  // La campana sale en la cabecera, al lado del «?», y abre la lista; la tarjeta de Inicio y «Marcar como leídos» ya no están.
+  // La campana sale en la cabecera, al lado del país (23/12/2026), y abre la lista; la tarjeta de Inicio y «Marcar como leídos» ya no están.
   assert.match(APP, /const campana = useCampanaAvisos\(avisosCampana\);/);
   assert.match(APP, /campana=\{campana\.activa \? \{ noLeidos: campana\.noLeidos, onPress: abrirCampana \} : null\}/);
-  assert.match(APP, /\{campana \? <BotonCampana noLeidos=\{campana\.noLeidos\} onPress=\{campana\.onPress\} \/> : null\}\s*<Pressable\s*onPress=\{onAyuda\}/);
+  assert.match(APP, /\{campana \? <BotonCampana noLeidos=\{campana\.noLeidos\} onPress=\{campana\.onPress\} \/> : null\}/);
+  assert.match(APP, /<SelectorCabecera \/>[\s\S]{0,80}<BotonCampana|<SelectorCabecera \/>[\s\S]{0,120}\{campana \? <BotonCampana/);
   assert.match(APP, /<PantallaAvisos visible=\{campana\.abierta && Boolean\(avisosCampana\)\}/);
   assert.doesNotMatch(APP, /TarjetaAvisosInicio|tarjetaAvisos=|marcarTodosLeidos/);
   assert.match(APP, /panelNovedades=\{AVISOS_NOVEDADES_ACTIVOS \? \(/);
@@ -959,7 +960,7 @@ test('App: solo con el interruptor se observan las novedades y se pinta la campa
 test('App: tocar una notificación lleva a inicio, a ofertas nuevas o a la Academy, y espera a la cuenta', () => {
   const crear = new Function('destinoAvisoPendiente', 'cargando', 'usuarioAdmitido', 'setters', 'avisosCampana', 'campana',
     `const { setAbierta, setOfertaAbierta, setExplicando, setPrivacidad, setLeccion, setPestana, setOrdenOfertas,
-      setGrupoOfertas, setCategoriaOferta, setProveedorOferta, setGrupoProveedorAbierto, setBusquedaOfertas, setVistaBuscar,
+      setVistaPais, setCategoriaOferta, setBusquedaOfertas, setVistaBuscar,
       setDestinoAvisoPendiente, setBajaNotificacion } = setters; return (${efectoApp('destinoAvisoPendiente || cargando')});`);
   function ejecutar(destino, { cargando = false, usuario = UID } = {}) {
     const cambios = {}, recargas = [], aperturas = [];

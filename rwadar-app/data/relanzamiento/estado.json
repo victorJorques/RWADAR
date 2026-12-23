@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Interfaz nueva de la web según el prototipo del titular (23/12/2026), páginas de contenido, titulares automáticos sin IA y franja de redes en la app. Sin cambios de base de datos, cobros, publicidad ni cuentas.",
+  "nota": "App con la interfaz del prototipo de Víctor (cabecera con país, Guardados, radar de ofertas, ofertas por país y comparador) y diccionario inglés compartido. Sin cambios de catálogo ni de base.",
   "revisionAprobada": {
-    "commit": "1b5fc6de698794688134f140e87638ba9d413f1e",
-    "contenidoSha256": "sha256:8c1b59b387fc669935b1843f2ee6cc3286783de6f9243713028683461a376604",
+    "commit": "fa94f1809c4c6df1fe7202a9bca1952e73e73b4e",
+    "contenidoSha256": "sha256:5f9c2ab3a18319ccc5a54380d166ebf097a972ab0ffe05018499a1acc900a0c9",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

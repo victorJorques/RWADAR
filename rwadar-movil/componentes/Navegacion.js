@@ -168,19 +168,33 @@ export function Icono({ nombre, color = C.tx2, tamano = UI.icono }) {
           <Path d="M12 12l6.5-6.5" {...comun} />
         </>
       ) : null}
+      {/* Guardados, Academy y Perfil de la barra, con el dibujo de la web. */}
+      {nombre === 'marcador' ? <Path d="M6.5 4h11v16.5L12 16.8l-5.5 3.7z" {...comun} /> : null}
+      {nombre === 'birrete' ? (
+        <>
+          <Path d="M12 5 2.8 9.5 12 14l9.2-4.5z" {...comun} />
+          <Path d="M6.5 11.6V16c1.5 1.5 3.3 2.2 5.5 2.2s4-.7 5.5-2.2v-4.4M21.2 9.5v5" {...comun} />
+        </>
+      ) : null}
+      {nombre === 'persona' ? (
+        <>
+          <Circle cx="12" cy="8" r="3.8" {...comun} />
+          <Path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6" {...comun} />
+        </>
+      ) : null}
     </Svg>
   );
 }
 
-/* Cinco botones (ESPEC-INICIO §4, decisión de Víctor del 04/11/2026):
-   Inicio (la historia), Ofertas y Plataformas (las dos vistas de Buscar,
-   que ya no lleva selector dentro), Academy y Perfil. */
+/* Los cinco botones de la web y del prototipo (23/12/2026): Inicio, Ofertas,
+   Guardados, Academy y Perfil. Plataformas se abre desde Inicio («Ver
+   plataformas») y desde Ofertas. */
 const DESTINOS = [
   ['inicio', 'Inicio', 'inicio'],
-  ['ofertas', 'Ofertas', 'etiqueta'],
-  ['plataformas', 'Plataformas', 'diana'],
-  ['academy', 'Academy', 'academy'],
-  ['perfil', 'Perfil', 'perfil'],
+  ['ofertas', 'Ofertas', 'diana'],
+  ['guardados', 'Guardados', 'marcador'],
+  ['academy', 'Academy', 'birrete'],
+  ['perfil', 'Perfil', 'persona'],
 ];
 
 export default function Navegacion({ activa, guardados = 0, novedades = 0, onCambiar }) {
@@ -194,7 +208,7 @@ export default function Navegacion({ activa, guardados = 0, novedades = 0, onCam
     >
       {destinos.map(([id, etiqueta, icono]) => {
         const seleccionada = activa === id;
-        const insignia = id === 'perfil' ? guardados : id === 'inicio' ? novedades : 0;
+        const insignia = id === 'guardados' ? guardados : id === 'inicio' ? novedades : 0;
         const color = seleccionada ? C.senal : C.tx3;
         return (
           <Pressable

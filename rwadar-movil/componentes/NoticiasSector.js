@@ -6,7 +6,7 @@ import { FuenteOriginal, Pressable, ScrollView, Text, View, useIdioma } from './
 import { traducir } from '../lib/idioma';
 import { cargarCreditosFotos, cargarNoticias } from '../lib/noticias-sector-remota';
 import { CATEGORIAS, EN_INICIO, URL_FOTOS, anchoFoto, creditoFoto, etiquetaAmbito, etiquetaCategoria, etiquetaReciente, fechaBreve, fechaCorta, fechaLocal,
-  fuenteCorta as fuenteCortaModelo, notaFotos, rutaFoto, textos } from '../lib/noticias-sector';
+  antetitulo, fuenteCorta as fuenteCortaModelo, notaFotos, rutaFoto, textos } from '../lib/noticias-sector';
 import { C, F, R, T, UI, pulsado } from '../lib/tema';
 import { tacto } from '../lib/tacto';
 
@@ -181,6 +181,28 @@ function Tarjeta({ noticia, idioma, hoyISO, onAbrir, ancho, ancha = false, enFil
   );
 }
 
+/* La tarjeta de Inicio (23/12/2026), como la web y el prototipo: la foto a la
+   izquierda y, al lado, la sección y el ámbito, el titular, la fuente y la fecha. */
+function TarjetaInicio({ noticia, idioma, hoyISO, onAbrir, creditos }) {
+  const { t, reciente, meta, etiqueta, lengua } = datosTarjeta(noticia, idioma, hoyISO);
+  const color = CATEGORIAS[noticia.categoria]?.color || C.senal;
+  return (
+    <Pressable onPress={() => { tacto.abrir(); onAbrir(noticia); }} style={({ pressed }) => [e.inicio, pressed && e.pulsada]} testID="noticia-inicio"
+      accessibilityRole="button" noTraducir idiomaOriginal={lengua} accessibilityLabel={etiqueta}>
+      <FotoNoticia noticia={noticia} estilo={e.inicioFoto} ancho={130} />
+      <View style={e.inicioTexto}>
+        <View style={e.inicioAnteFila}>
+          <Text noTraducir style={[e.inicioAnte, { color }]}>{antetitulo(noticia, idioma)}</Text>
+          <Etiqueta cual={reciente} enDetalle primero />
+        </View>
+        <Text noTraducir style={e.inicioTit}>{t.titulo}</Text>
+        <Text noTraducir style={e.metaPeq}>{`${meta} · ${etiquetaCategoria(noticia.categoria, idioma)}`}</Text>
+        <CreditoTarjeta noticia={noticia} creditos={creditos} idioma={idioma} />
+      </View>
+    </Pressable>
+  );
+}
+
 /* Las tarjetas, en filas de dos (la última, sola y ancha si sobra una) o,
    con la letra grande, una debajo de otra. */
 function Tarjetas({ noticias, ancho, fontScale, ...resto }) {
@@ -334,17 +356,19 @@ export default function NoticiasSector({ onAbrirEnlace, cargar = cargarNoticias,
   const noticias = d ? (lista ? d.noticias : d.noticias.slice(0, EN_INICIO)) : [];
   // La verdad de las fotos que se ven: todas reales, todas de IA, de las dos o sin crédito.
   const nota = <Text noTraducir style={e.nota} testID="noticias-nota">{notaFotos(noticias, creditos, idioma)}</Text>;
-  const rejilla = d && noticias.length ? (
+  const rejilla = d && noticias.length ? (!lista ? (
+    <View style={e.inicioLista} testID="noticias-inicio">
+      {noticias.map((n) => <TarjetaInicio key={n.id} noticia={n} idioma={idioma} hoyISO={hoyISO} onAbrir={alAbrir} creditos={creditos} />)}
+    </View>
+  ) : (
     <View style={e.cuerpo}>
       <Portada noticia={noticias[0]} idioma={idioma} hoyISO={hoyISO} onAbrir={alAbrir} ancho={anchoCaja} creditos={creditos} />
-      {lista ? (
-        <Text noTraducir style={e.importaPortada} testID="noticia-importa">
-          <Text style={e.importaRot}>{'Por qué te importa'}</Text>{': '}{textos(noticias[0], idioma).porQueImporta}
-        </Text>
-      ) : null}
+      <Text noTraducir style={e.importaPortada} testID="noticia-importa">
+        <Text style={e.importaRot}>{'Por qué te importa'}</Text>{': '}{textos(noticias[0], idioma).porQueImporta}
+      </Text>
       <Tarjetas noticias={noticias.slice(1)} ancho={anchoCaja} fontScale={fontScale} idioma={idioma} hoyISO={hoyISO} onAbrir={alAbrir} creditos={creditos} />
     </View>
-  ) : null;
+  )) : null;
 
   return (
     <View onLayout={(ev) => { const w = Math.round(ev?.nativeEvent?.layout?.width || 0); if (w > 0 && w !== anchoMedido) setAnchoMedido(w); }}>
@@ -359,6 +383,13 @@ export default function NoticiasSector({ onAbrirEnlace, cargar = cargarNoticias,
 }
 
 const e = StyleSheet.create({
+  inicioLista: { marginTop: 14, gap: 12 },
+  inicio: { flexDirection: 'row', borderRadius: R.l, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1, overflow: 'hidden' },
+  inicioFoto: { width: '31%', minHeight: 128 },
+  inicioTexto: { flex: 1, minWidth: 0, padding: 12, gap: 5 },
+  inicioAnteFila: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: 8, rowGap: 4 },
+  inicioAnte: { flexShrink: 1, fontFamily: F.semi, fontSize: 11, lineHeight: 15, letterSpacing: 0.7, textTransform: 'uppercase' },
+  inicioTit: { fontFamily: F.negrita, fontSize: 16, lineHeight: 21, letterSpacing: -0.2, color: C.tx },
   foto: { overflow: 'hidden', backgroundColor: C.s2 },
   cuerpo: { marginTop: 12 },
   pulsada: { opacity: 0.85 },

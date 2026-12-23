@@ -25,8 +25,9 @@ import { OFERTA_DESTACADA } from '../lib/destacadas';
 import { textosInicio } from '../lib/inicio-contenido';
 import { URL_COLABORADORAS } from './Colaboradoras';
 
-/* Los cinco órdenes del selector de la web, con su mismo texto. */
+/* Los órdenes del selector de la web, con su mismo texto. */
 export const ORDENES_OFERTAS = Object.freeze([
+  ['parati', 'Recomendado para ti'],
   ['nuevas', 'Más nuevas primero'],
   ['aldia', 'Las más al día primero'],
   ['rent', 'Rentabilidad publicada (mayor primero)'],

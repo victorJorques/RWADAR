@@ -68,7 +68,7 @@ test('sin llamadas [n] en el texto, sin frases vetadas y con «Descartadas»', (
   assert.doesNotMatch(ingles, /Discard/i);
   const inicio = leer('componentes', 'Inicio.js');
   assert.doesNotMatch(inicio, /Fuera del radar|TextInput/, 'el radar vivo va sin caja de búsqueda');
-  assert.match(inicio, /<Radar datos=\{plataformas\} portada/);
+  assert.match(inicio, /<RadarOfertas ofertas=\{ofertas\}/);
 });
 
 test('las cifras del catálogo no se escriben a mano y faltan si no hay catálogo vigente', () => {
@@ -129,24 +129,26 @@ test('cada capítulo acaba en «Fuentes de este apartado» y las 38 fuentes van 
     ['portada', 'cap1', 'cap2', 'cap3', 'cap4', 'cap5', 'cap6', 'seleccion', 'legal']);
 });
 
-test('el aviso de riesgo va pegado al botón de la portada y, en pantallas bajas, antes', () => {
+test('el aviso de riesgo va en la portada, con el botón y las cifras, antes del radar (23/12/2026)', () => {
   const inicio = leer('componentes', 'Inicio.js');
-  const portada = inicio.slice(inicio.indexOf('<View style={[e.accionPortada'), inicio.indexOf('{/* Avisos de la cuenta'));
-  assert.ok(portada.length > 100, 'el bloque del botón está en la cabecera');
-  assert.match(portada, /avisoPrimero \? <Text noTraducir style=\{e\.avisoPortada\}>\{t\.portada\.aviso\}<\/Text> : null/);
+  const portada = inicio.slice(inicio.indexOf('<View style={e.portada}>'), inicio.indexOf('<RadarOfertas ofertas'));
+  assert.ok(portada.length > 100);
   assert.match(portada, /onDestino\('ofertas'\)/);
-  // Revisión del 04/11 (ESPEC-INICIO §3, «si se ve el botón, se ve el aviso»):
-  // ya no basta el alto de la pantalla. A 360 × 780, con «Revisión pendiente»
-  // o con letra grande el aviso quedaba bajo la barra; ahora se mide.
-  assert.match(inicio, /const compacta = altoPantalla < 700;/);
-  assert.match(inicio, /const avisoPrimero = compacta \|\| \(altoVisible > 0 && finAccion > altoVisible\);/);
-  assert.match(portada, /onLayout=\{medirAccion\}/);
-  assert.match(inicio, /onLayout=\{\(ev\) => setAltoVisible\(/);
+  assert.match(portada, /onDestino\('plataformas'\)/);
+  assert.match(portada, /<Text style=\{e\.avisoPortada\}>Invertir tiene riesgos\. RWAdar no asesora, no vende ni custodia tu dinero\.<\/Text>/);
+  assert.doesNotMatch(portada.slice(portada.indexOf('e.avisoPortada')), /numberOfLines/, 'el aviso no se corta');
+  // El orden del prototipo de Víctor: tira, portada, radar, noticias, ofertas, pasos y redes.
+  const orden = ['<Tira {', '<View style={e.portada}>', '<RadarOfertas ofertas', '<NoticiasSector modo="compacta"', 'testID="inicio-ofertas"', '<Pasos />',
+    '<RedesInicio', '<MercadoCotizacion'].map((x) => inicio.indexOf(x));
+  assert.ok(orden.every((x) => x > 0)); assert.deepEqual(orden, [...orden].sort((a, b) => a - b));
+  // Sin catálogo vigente no se afirma nada: ni cifras ni ofertas elegidas.
+  assert.match(inicio, /const elegidas = cifras\.vigente \? ofertasParaInicio\(/);
+  assert.match(inicio, /const disponibles = cifras\.vigente/);
   assert.equal(contenido.INICIO.es.portada.aviso,
     'Invertir tiene riesgos: puedes perder parte o todo lo que inviertas. RWAdar informa, no asesora ni vende.');
 });
 
-test('la Selección sale en el orden de la web y va en el carrusel «Ofertas» con sus 5 comprobaciones', () => {
+test('la Selección sale en el orden de la web y conserva sus 5 comprobaciones', () => {
   const { es, en } = contenido.INICIO;
   const src = fs.readFileSync(path.join(RAIZ, '..', 'rwadar-site', 'assets', 'catalogo-publico-20261022.js'), 'utf8');
   const { P, FUERA, EMI } = new Function(`${src};return {P,FUERA,EMI};`)();
@@ -158,12 +160,7 @@ test('la Selección sale en el orden de la web y va en el carrusel «Ofertas» c
   assert.deepEqual(puestos, [...puestos].sort((a, b) => a - b), 'Robinhood, Euro y Dólar, como la web (ESPEC §2.8)');
   assert.equal(es.seleccion.letraRespaldo, 'Puedes perder parte o todo lo que inviertas.');
   assert.equal(en.seleccion.letraRespaldo, 'You can lose some or all of what you invest.');
-  // Rediseño del 10/11/2026: la Selección va en el carrusel «Ofertas» de
-  // Inicio, junto a las recién añadidas y sin duplicados; cada tarjeta lleva
-  // su nota propia si la tiene, «Pasa las 5 comprobaciones» y, plegadas
-  // debajo, las 5 comprobaciones con su aviso.
-  const inicio = leer('componentes', 'Inicio.js');
-  assert.match(inicio, /ofertasDestacadas\(ofertas, cifras\.seleccion\)/);
+  // Desde el 23/12/2026 Inicio enseña tres ofertas de tu país (ofertasParaInicio); el carrusel conserva sus notas.
   const carrusel = leer('componentes', 'RecienAnadidas.js');
   assert.match(carrusel, /t\.seleccion\.letraPequena\[o\.slug\] \|\| ''/);
   assert.match(carrusel, /t\.seleccion\.criterios\.map/);

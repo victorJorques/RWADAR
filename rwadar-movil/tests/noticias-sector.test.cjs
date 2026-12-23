@@ -332,7 +332,7 @@ const URL_FOTOS = 'https://rwadar.pages.dev/noticias-editoriales/';
 // El estilo de un Pressable (función de «pressed»), aplanado.
 const estiloDe = (n) => Object.assign({}, ...[].concat(typeof n.props.style === 'function' ? n.props.style({ pressed: false }) : n.props.style).flat(9).filter(Boolean));
 
-test('Inicio en la app («Mercado y noticias»): cargando, después la portada con foto grande y tres tarjetas con foto, titular, fuente y fecha', async () => {
+test('Inicio en la app: cargando, después cuatro tarjetas con foto, titular, fuente y fecha (23/12/2026)', async () => {
   const { react, pintar } = crearReact();
   const Seccion = cargarSeccion(react);
   const abiertas = [];
@@ -353,24 +353,14 @@ test('Inicio en la app («Mercado y noticias»): cargando, después la portada c
   // Titular entero (sin numberOfLines en ningún texto), fuente y fecha: sin resumen. «Hoy» o «Ayer», después de la fuente.
   assert.equal(buscar(arbol, n => n.type === 'Text' && n.props.numberOfLines !== undefined).length, 0, 'ningún titular se corta');
   const hijos = buscar(filasOtroDia[1], n => n.type === 'Text').map(textoDe);
-  assert.ok(hijos.indexOf('Ayer') > hijos.indexOf(`${corta(n1)} · ${ddmmaaaa(n1.fecha)}`), 'la etiqueta, después de la fuente');
+  assert.ok(hijos.includes('Ayer'), 'la etiqueta, a la vista');
+  assert.ok(hijos.some((x) => x.startsWith(`${corta(n1)} · ${ddmmaaaa(n1.fecha)} · `)), 'fuente, fecha y tema');
   for (const n of DATOS.noticias.slice(0, 4)) assert.ok(!texto.includes(llano(n.resumen)), `sin resumen: ${n.id}`);
   assert.ok(texto.includes(`${corta(n0)} · ${ddmmaaaa(n0.fecha)}`));
-  // A 390 puntos y escala 2: la portada (358 × 2 = 716 px) baja la de 960; las tarjetas (173 × 2 = 346 px), la de 480.
-  assert.deepEqual(fotos(arbol), [`${URL_FOTOS}960/${n0.imagen}.webp`, ...DATOS.noticias.slice(1, 4).map((n, i) => `${URL_FOTOS}${i < 2 ? 480 : 960}/${n.imagen}.webp`)]);
-  // La portada: crece con la letra (minHeight 3:4 del ancho, nunca height), con su velo detrás del texto.
-  const portada = buscar(arbol, n => n.props?.testID === 'noticia-portada')[0];
-  assert.equal(portada, filas[0]);
-  assert.equal(estiloDe(portada).minHeight, Math.round(358 * 3 / 4));
-  assert.equal(estiloDe(portada).height, undefined, 'nunca un alto fijo');
-  const velos = buscar(arbol, n => n.type === 'Svg');
-  assert.equal(velos.length, 1, 'el velo, solo en la portada');
-  comprobarVelo(velos[0], buscar(portada, n => n.type === 'View' && n.children?.includes?.(velos[0]))[0] || buscar(portada, n => n.type === 'View' && buscar(n, x => x === velos[0]).length && estiloDe(n).paddingTop)[0]);
-  // La píldora de categoría no se lee en voz alta (la etiqueta accesible no cambia).
-  const pildora = buscar(portada, n => n.type === 'View' && n.props.accessible === false && n.props.importantForAccessibility === 'no-hide-descendants' && textoDe(n) === CATEGORIA_ES[n0.categoria]);
-  assert.equal(pildora.length, 1, 'la píldora de categoría, oculta al lector');
-  // Las tarjetas, en dos columnas.
-  assert.equal(buscar(arbol, n => n.props?.testID === 'noticias-dos-columnas').length, 1);
+  // La foto mide un tercio de la tarjeta: baja la de 480. Nunca un alto fijo: crece con la letra.
+  assert.deepEqual(fotos(arbol), DATOS.noticias.slice(0, 4).map((n) => `${URL_FOTOS}480/${n.imagen}.webp`));
+  assert.equal(buscar(arbol, n => n.props?.testID === 'noticia-inicio').length, 4);
+  for (const f of filas) assert.equal(estiloDe(f).height, undefined, 'nunca un alto fijo');
   assert.match(texto, /Imágenes ilustrativas generadas con IA, no fotos de la noticia\./);
   assert.equal(buscar(arbol, n => n.type === 'Modal').length, 0, 'en Inicio no hay detalle');
   filas[1].props.onPress();
@@ -398,6 +388,17 @@ test('debajo del gráfico: la portada con «Por qué te importa» debajo y las d
   assert.equal(buscar(arbol, n => n.type === 'Text' && n.props.numberOfLines !== undefined).length, 0, 'ningún titular se corta');
   // 6 noticias: la portada y 5 tarjetas, en filas de dos; la quinta, sola y ancha (sin hueco al lado).
   assert.equal(buscar(arbol, n => n.props?.testID === 'noticia-portada').length, 1);
+  // La portada: crece con la letra (minHeight 3:4 del ancho, nunca height), con su velo detrás del texto.
+  const portada = buscar(arbol, n => n.props?.testID === 'noticia-portada')[0];
+  assert.equal(portada, filas[0]);
+  assert.equal(estiloDe(portada).minHeight, Math.round(358 * 3 / 4));
+  assert.equal(estiloDe(portada).height, undefined, 'nunca un alto fijo');
+  const velos = buscar(arbol, n => n.type === 'Svg');
+  assert.equal(velos.length, 1, 'el velo, solo en la portada');
+  comprobarVelo(velos[0], buscar(portada, n => n.type === 'View' && n.children?.includes?.(velos[0]))[0] || buscar(portada, n => n.type === 'View' && buscar(n, x => x === velos[0]).length && estiloDe(n).paddingTop)[0]);
+  // La píldora de categoría no se lee en voz alta (la etiqueta accesible no cambia).
+  assert.equal(buscar(portada, n => n.type === 'View' && n.props.accessible === false && n.props.importantForAccessibility === 'no-hide-descendants'
+    && textoDe(n) === CATEGORIA_ES[n0.categoria]).length, 1, 'la píldora de categoría, oculta al lector');
   assert.deepEqual(fotos(arbol).slice(1, 5).map(u => u.replace(URL_FOTOS, '').split('/')[0]), ['480', '480', '480', '480']);
   assert.equal(fotos(arbol)[5], `${URL_FOTOS}960/${DATOS.noticias[5].imagen}.webp`, 'la tarjeta ancha, con la de 960');
   // La cuarta: anterior al día de la de hoy, así que ni «Hoy» ni «Ayer».
@@ -505,10 +506,10 @@ test('con la red caída: lo dice, sin noticias, y «Reintentar» vuelve a pregun
   assert.equal(fotos(arbol).length, 4);
 });
 
-test('Inicio pinta las noticias en «Mercado y noticias», tras la cotización y antes de «Aprende», y abren su pantalla', () => {
+test('Inicio pinta las noticias tras el radar y antes del mercado y de «Aprende», y abren su pantalla', () => {
   const inicio = fs.readFileSync(path.join(RAIZ, 'componentes/Inicio.js'), 'utf8');
   const tk = inicio.indexOf('<MercadoCotizacion'), nt = inicio.indexOf('<NoticiasSector modo="compacta"'), ap = inicio.indexOf("abrir('aprende')");
-  assert.ok(tk > 0 && nt > tk && ap > nt, 'el orden de la web: cotización, noticias, aprende');
+  assert.ok(nt > 0 && tk > nt && ap > tk, 'el orden de la web: noticias, cotización, aprende');
   assert.match(inicio, /onAbrir=\{\(noticia\) => abrir\('mercado', \{ noticia: noticia\?\.id \|\| null \}\)\}/);
   assert.match(inicio, /<NoticiasSector modo="lista" abrirId=\{noticiaId\} onAbrirEnlace=\{onAbrirEnlace\} \/>/);
 });
@@ -557,7 +558,7 @@ test('con la letra grande (fontScale 1,3 a 390) las tarjetas van en filas; a 360
   for (const [ancho, fontScale, dos] of [[390, 1.3, false], [390, 1.15, false], [360, 1, true], [390, 1, true]]) {
     const { react, pintar } = crearReact();
     const Seccion = cargarSeccion(react, { ancho, fontScale });
-    const arbol = await textoPintado(Seccion, pintar, { cargar: async () => DATOS, ahora: EL_DIA_DE_HOY, modo: 'compacta', onAbrir() {} });
+    const arbol = await textoPintado(Seccion, pintar, { cargar: async () => DATOS, ahora: EL_DIA_DE_HOY, modo: 'lista', onAbrirEnlace() {} });
     assert.equal(buscar(arbol, n => n.props?.testID === 'noticias-dos-columnas').length, dos ? 1 : 0, `${ancho} a ${fontScale}`);
     // La portada sigue creciendo con la letra: minHeight, nunca height.
     const portada = buscar(arbol, n => n.props?.testID === 'noticia-portada')[0];
@@ -570,9 +571,10 @@ test('con la letra grande (fontScale 1,3 a 390) las tarjetas van en filas; a 360
 test('el tamaño de la foto según la pantalla: escala 3 pide 1200 para la portada y 960 para las tarjetas', async () => {
   const { react, pintar } = crearReact();
   const Seccion = cargarSeccion(react, { escala: 3 });
-  const arbol = await textoPintado(Seccion, pintar, { cargar: async () => DATOS, ahora: EL_DIA_DE_HOY, modo: 'compacta', onAbrir() {} });
-  const [n0, ...resto] = DATOS.noticias.slice(0, 4);
-  assert.deepEqual(fotos(arbol), [`${URL_FOTOS}${n0.imagen}.webp`, ...resto.map((n, i) => `${URL_FOTOS}${i < 2 ? '960/' : ''}${n.imagen}.webp`)], 'la última, sola en su fila, va a lo ancho');
+  const arbol = await textoPintado(Seccion, pintar, { cargar: async () => DATOS, ahora: EL_DIA_DE_HOY, modo: 'lista', onAbrirEnlace() {} });
+  const [n0, ...resto] = DATOS.noticias;
+  assert.equal(resto.length, 5);
+  assert.deepEqual(fotos(arbol), [`${URL_FOTOS}${n0.imagen}.webp`, ...resto.map((n, i) => `${URL_FOTOS}${i < 4 ? '960/' : ''}${n.imagen}.webp`)], 'la última, sola en su fila, va a lo ancho');
 });
 
 test('si la variante no carga, la app prueba la de 1200; si tampoco, queda el fondo oscuro', async () => {
@@ -597,7 +599,7 @@ test('una edición de 1 o 2 noticias: la portada sola, o la portada y una tarjet
     const datos = { ...DATOS, noticias: DATOS.noticias.slice(0, cuantas) };
     const { react, pintar } = crearReact();
     const Seccion = cargarSeccion(react);
-    const arbol = await textoPintado(Seccion, pintar, { cargar: async () => datos, ahora: EL_DIA_DE_HOY, modo: 'compacta', onAbrir() {} });
+    const arbol = await textoPintado(Seccion, pintar, { cargar: async () => datos, ahora: EL_DIA_DE_HOY, modo: 'lista', onAbrirEnlace() {} });
     assert.equal(buscar(arbol, n => n.type === 'Pressable' && n.props.accessibilityRole === 'button').length, cuantas);
     if (cuantas === 2) assert.equal(fotos(arbol)[1], `${URL_FOTOS}960/${datos.noticias[1].imagen}.webp`, 'la tarjeta sola ocupa todo el ancho');
   }
