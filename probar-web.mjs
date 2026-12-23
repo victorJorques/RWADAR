@@ -2626,10 +2626,10 @@ for(const [nombre,alterar] of [
   prueba('al filtrar, el recuento se anuncia y el filtro puesto queda a la vista y se quita con un toque',
     /^\d+ de \d+ principales$/.test(anuncio)&&/data-of-quitar="cat"><span>Tesoro y fondos<\/span>/.test(activos)&&/data-emi-limpiar/.test(activos)&&
     p.obtiene('ofActivos').innerHTML===''&&p.obtiene('ofActivos').hidden===true);
-  const letra=[...cssX.matchAll(/([^{}]+)\{([^{}]*)\}/g)].filter(m=>/\.x-of|\.x-osc|\.x-chip/.test(m[1])).flatMap(m=>[...m[2].matchAll(/font(?:-size)?:[^;]*?(\d+(?:\.\d+)?)px/g)].map(x=>+x[1]));
+  const letra=[...cssX.matchAll(/([^{}]+)\{([^{}]*)\}/g)].filter(m=>/\.x-of|\.x-osc|\.x-chip/.test(m[1])).flatMap(m=>[...m[2].matchAll(/font(?:-size)?:[^;]*?(\d*\.?\d+)rem/g)].map(x=>+x[1]*16));
   const lista=p.obtiene('emiLista').innerHTML;
-  prueba('tarjeta: ninguna letra por debajo de 12 px, el lugar no se corta y los títulos son h4 bajo su grupo',
-    letra.length>=6&&Math.min(...letra)>=11&&!/text-overflow|line-clamp/.test(d(cssX,'.x-of-emi'))&&/<h3 id="ofTit-disponible">[\s\S]*?<h4 lang="es"/.test(lista)&&!/<article class="x-of[^>]*>(?:(?!<\/article>)[\s\S])*<h3/.test(lista));
+  prueba('tarjeta: letra en rem (crece con la del navegador), ninguna por debajo de 11 px, el lugar no se corta y los títulos son h4 bajo su grupo',
+    letra.length>=6&&Math.min(...letra)>=11&&!/font(?:-size)?:[^;{}]*\dpx(?:[\/;},]|$)(?!36px)/.test(cssX.replace(/\/36px/g,''))&&!/text-overflow|line-clamp/.test(d(cssX,'.x-of-emi'))&&/<h3 id="ofTit-disponible">[\s\S]*?<h4 lang="es"/.test(lista)&&!/<article class="x-of[^>]*>(?:(?!<\/article>)[\s\S])*<h3/.test(lista));
   // Lo patrocinado lo dice con palabras y sin color de acción; cada estado de país, con su color.
   const est=e=>(cssX.match(new RegExp('(?:^|[}\\n])\\.x-est-'+e+'\\{color:([^;}]+)'))||cssX.match(/\.x-est\{color:([^;}]+)/)||[])[1];
   prueba('tarjeta: «Patrocinada» va escrita, y Disponible, Con requisitos, Sin confirmar y No disponible llevan cada uno su color',

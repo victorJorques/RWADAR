@@ -352,13 +352,15 @@ verificar('fichas en inglés: completas, en su lista, con hreflang en los dos se
   const lista=[...salidas.keys()].filter(n=>n.startsWith('en/')).sort();
   assert.deepEqual(en.leerManifiesto(),lista,'rwadar-fichas-en-manifiesto.json al día (node rwadar-fichas.js)');
   for(const nombre of lista){
-    const html=salidas.get(nombre),es=salidas.get(nombre.slice(3)),ruta=en.rutaPublica(nombre.slice(3));
+    // La única página con dirección propia en inglés es la de países (/paises/ ↔ /en/tokenised-assets-by-country/).
+    const paises=nombre==='en/tokenised-assets-by-country/index.html',enEspanol=paises?'paises/index.html':nombre.slice(3);
+    const html=salidas.get(nombre),es=salidas.get(enEspanol),ruta=en.rutaPublica(enEspanol),rutaEn=paises?'/en/tokenised-assets-by-country/':'/en'+ruta;
     assert(html.startsWith('<!doctype html>\n<html lang="en">'),nombre);
-    assert(html.includes('<link rel="canonical" href="https://rwadar.app/en'+ruta+'">'),nombre);
+    assert(html.includes('<link rel="canonical" href="https://rwadar.app'+rutaEn+'">'),nombre);
     assert(!/idioma(?:-previo|-web)?-\d+\.js/.test(html)&&!html.includes('data-idioma-fuente="es"'),nombre);
     // Desde el 23/12/2026 se vuelve al español con el botón ES de la cabecera.
     assert(html.includes('<a href="'+ruta+'" hreflang="es" lang="es" translate="no" aria-label="Español">ES</a>'),nombre);
-    assert(es.includes('<link rel="alternate" hreflang="en" href="https://rwadar.app/en'+ruta+'">'),nombre);
+    assert(es.includes('<link rel="alternate" hreflang="en" href="https://rwadar.app'+rutaEn+'">'),nombre);
   }
   // Una frase sin traducir deja la página sin versión en inglés (nunca a medias).
   const t=en.crearTraductor({});
