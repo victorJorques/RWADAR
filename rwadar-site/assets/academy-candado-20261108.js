@@ -1,18 +1,18 @@
 /* =====================================================================
    RWAdar Academy · candado de las lecciones sin cuenta (08/11/2026)
    ---------------------------------------------------------------------
-   Petición: sin cuenta, las lecciones salen difuminadas y con un
-   candado; al registrarse y entrar, se desbloquean. Lo usan el índice
-   /academy/ y el bloque de lecciones de la portada, con el mismo HTML
-   (rwadar-academy.js, htmlCandado) y la misma hoja
-   (academy-candado-20261108.css).
+   Sin cuenta, el índice /academy/ y el bloque de lecciones de la portada se
+   leen enteros (desde el 23/12/2026, sin difuminar) con un recuadro encima:
+   la primera lección es abierta y el resto pide cuenta gratis. Con sesión, el
+   recuadro se quita. Mismo HTML (rwadar-academy.js, htmlCandado) y misma hoja
+   (academy-candado-20261108.css) en las dos páginas.
 
-   El HTML nace BLOQUEADO: data-estado="bloqueado" y las tarjetas con inert y
-   aria-hidden. Este script solo lo abre cuando el servidor confirma la sesión
+   El HTML nace con data-estado="bloqueado" (el recuadro a la vista). Este
+   script solo lo cambia cuando el servidor confirma la sesión
    (window.RWADAR_ACCESO.verificar() de acceso-privado.js, que pregunta a
    /api/acceso/sesion). Sin script, sin la pasarela, sin sesión o con una
-   respuesta rara, sigue bloqueado. Si la red o el servicio fallan, se dice en
-   una línea y sigue bloqueado.
+   respuesta rara, sigue el recuadro. Si la red o el servicio fallan, se dice
+   en una línea.
 
    Va en <head>, sin defer: marca html.candado-comprobando antes de pintar y
    el recuadro dice «Comprobando tu sesión…» en vez de invitar a crear una
@@ -45,7 +45,6 @@
       const capa = candado.querySelector('[data-academy-candado-capa]');
       // Si el foco estaba en el recuadro, pasa al primer enlace de lo que se abre.
       const enRecuadro = !!(capa && foco && typeof capa.contains === 'function' && capa.contains(foco));
-      if (contenido) { contenido.removeAttribute('inert'); contenido.removeAttribute('aria-hidden'); }
       if (capa) capa.hidden = true;
       candado.setAttribute('data-estado', 'abierto');
       const primero = enRecuadro && contenido && contenido.querySelector('a[href]');
@@ -61,38 +60,13 @@
       if (linea && linea.textContent !== texto) linea.textContent = texto;
     }
   }
-  // Confirmado que sigue cerrado. Si se llegó con un ancla a algo de dentro
-  // (/academy/#intermedio), el foco pasa al título del recuadro: si no, el Tab
-  // seguiría desde lo bloqueado y se saltaría «Crear cuenta gratis».
-  function enfocarRecuadro() {
-    if (abierto) return;
-    let destino = null;
-    try { destino = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null; } catch (_) { destino = null; }
-    const activo = document.activeElement;
-    if (!destino || (activo && activo !== document.body && activo !== raiz)) return;
-    for (const candado of candados()) {
-      const contenido = candado.querySelector('[data-academy-candado-contenido]');
-      const titulo = candado.querySelector('.candado-tit');
-      if (contenido && titulo && typeof contenido.contains === 'function' && contenido.contains(destino)) {
-        titulo.setAttribute('tabindex', '-1');
-        titulo.focus();
-        return;
-      }
-    }
-  }
-  function cerrado() {
-    decidido();
-    // Chromium aplica el ancla al terminar de cargar y entonces quita el foco:
-    // el recuadro se enfoca después, con la página ya cargada y pintada.
-    const luego = () => requestAnimationFrame(() => requestAnimationFrame(enfocarRecuadro));
-    if (document.readyState === 'complete') luego();
-    else window.addEventListener('load', luego, { once: true });
-  }
+  // Confirmado que sigue sin cuenta: se ven el recuadro y sus botones.
+  const cerrado = decidido;
 
   async function comprobar() {
     if (abierto || comprobando) return;
     // Sin la pasarela de sesión (página a medio redirigir o sin construir) no
-    // se puede comprobar nada: se queda bloqueado, con los botones.
+    // se puede comprobar nada: se queda el recuadro, con los botones.
     const acceso = window.RWADAR_ACCESO;
     if (!acceso || typeof acceso.verificar !== 'function') { cerrado(); return; }
     comprobando = true;

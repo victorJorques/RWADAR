@@ -159,31 +159,21 @@ test('en Chromium: campana con número (1…9 y 9+), globo de Perfil, diálogo q
       const barra = await pagina.evaluate(() => {
         const dentro = sel => { const n = document.querySelector(sel); if (!n || getComputedStyle(n).display === 'none') return null; const r = n.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth + 0.5; };
         const t = document.getElementById('movilCabeceraTitulo').getBoundingClientRect();
-        const i = document.querySelector('.movil-cabecera-idioma'), ri = i && getComputedStyle(i).display !== 'none' ? i.getBoundingClientRect() : null;
+        const i = document.querySelector('.movil-cabecera-ajustes'), ri = i && getComputedStyle(i).display !== 'none' ? i.getBoundingClientRect() : null;
         return { campana: dentro('#movilAvisos'), marca: dentro('.movil-marca'), ayuda: dentro('[data-movil-action="ayuda"]'), titulo: t.width,
           idioma: ri ? (ri.left >= 0 && ri.right <= innerWidth + 0.5 ? Math.round(ri.width) : -1) : 0, anchoDoc: document.documentElement.scrollWidth, ventana: innerWidth };
       });
-      assert.ok(barra.campana && barra.marca && barra.ayuda, ancho + ' px: ' + JSON.stringify(barra));
+      // En Inicio la ayuda deja su sitio al país y al idioma (23/12/2026).
+      assert.ok(barra.campana && barra.marca && barra.ayuda === null, ancho + ' px: ' + JSON.stringify(barra));
       // A 320 px el título ya cedía con «…» antes de la campana (la campana ocupa el sitio de la descarga).
-      // En Inicio (27/11/2026) el sitio del título es el del idioma, «ES | EN», que debe caber entero.
+      // En Inicio (27/11/2026) el sitio del título es el del país y el idioma, que deben caber enteros.
       assert.ok((barra.titulo >= 30 || barra.idioma >= 88) && barra.anchoDoc <= barra.ventana, ancho + ' px: ' + JSON.stringify(barra));
     }
     await pagina.setViewportSize({ width: 390, height: 844 });
     await pagina.waitForTimeout(200);
-    // La cápsula del idioma va a 3 px del primer icono que se ve, también sin la descarga (iPhone con RWAdar en la
-    // pantalla de inicio, 28/11/2026: dejaba el hueco de la descarga, unos 50 px).
-    for (const sinDescarga of [false, true]) {
-      const hueco = await pagina.evaluate(sin => {
-        const d = document.querySelector('.movil-descarga');
-        if (sin) { d.style.display = 'none'; d.hidden = true; }
-        const visibles = ['.movil-descarga', '#movilAvisos', '[data-movil-action="ayuda"]'].map(x => document.querySelector(x))
-          .filter(n => n && getComputedStyle(n).display !== 'none').map(n => n.getBoundingClientRect().left);
-        const h = Math.round(Math.min(...visibles) - document.querySelector('.movil-cabecera-idioma').getBoundingClientRect().right);
-        if (sin) { d.style.display = ''; d.hidden = false; }
-        return h;
-      }, sinDescarga);
-      assert.equal(hueco, 3, `cápsula del idioma a 3 px de los iconos${sinDescarga ? ' sin la descarga' : ''}`);
-    }
+    // El país y el idioma van a 6 px de la campana, sin pisarla.
+    assert.equal(await pagina.evaluate(() => Math.round(document.getElementById('movilAvisos').getBoundingClientRect().left -
+      document.querySelector('.movil-cabecera-ajustes').getBoundingClientRect().right)), 6);
 
     // Al tocarla se abre la bandeja con los nuevos marcados y la baja a la vista.
     // Abrirla ya es verlos (como un chat de WhatsApp): el número baja a 0.

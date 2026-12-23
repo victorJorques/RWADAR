@@ -30,12 +30,12 @@ const MAX_NOTICIAS = 24;
 const SECCIONES = Object.freeze(['hoy', 'importante']);
 const CATEGORIAS = Object.freeze({
   regulacion: Object.freeze({ es: 'Regulación', en: 'Regulation', color: '#9B8CFF' }),
-  mercado: Object.freeze({ es: 'Mercado', en: 'Market', color: '#32C9F5' }),
+  mercado: Object.freeze({ es: 'Mercado', en: 'Market', color: '#4CC9E8' }),
   producto: Object.freeze({ es: 'Producto', en: 'Product', color: '#4FE0B0' }),
   riesgo: Object.freeze({ es: 'Riesgo', en: 'Risk', color: '#FF8A80' }),
 });
 const AMBITOS = Object.freeze({
-  'España': Object.freeze({ es: 'España', en: 'Spain', color: '#F2B23C' }),
+  'España': Object.freeze({ es: 'España', en: 'Spain', color: '#E8A24A' }),
   'UE': Object.freeze({ es: 'UE', en: 'EU', color: '#5B8CFF' }),
   'Mundo': Object.freeze({ es: 'Mundo', en: 'World', color: '#8FD8FF' }),
 });

@@ -25,7 +25,7 @@ function cargar(ruta, mocks = {}) {
   return salida.exports;
 }
 
-const COLOR_CATEGORIA = { Inmobiliario: '#F2B23C', Infraestructura: '#9AA6BF' };
+const COLOR_CATEGORIA = { Inmobiliario: '#E8A24A', Infraestructura: '#9AA6BF' };
 const m = cargar('lib/mapa-ofertas.js', {
   './tema': { COLOR_CATEGORIA }, './leaflet-incrustado': { LEAFLET_JS: 'var L={};', LEAFLET_CSS: '.leaflet{}' },
 });
@@ -67,7 +67,7 @@ test('la búsqueda por zona y «Buscar aquí» recortan las filas', () => {
 test('la página del mapa: Leaflet va dentro, solo pide teselas a OpenStreetMap y ningún texto puede cerrar el script', () => {
   const filas = [{ oferta: { slug: 'a', titulo: '</script><img src=x onerror=alert(1)>', categoria: 'Inmobiliario' }, ubicacion: { lat: 1, lng: 2, precision: 'ciudad' } }];
   const puntos = m.puntosParaMapa(filas);
-  assert.deepEqual(puntos, [{ slug: 'a', lat: 1, lng: 2, color: '#F2B23C', titulo: '</script><img src=x onerror=alert(1)>', aprox: true }]);
+  assert.deepEqual(puntos, [{ slug: 'a', lat: 1, lng: 2, color: '#E8A24A', titulo: '</script><img src=x onerror=alert(1)>', aprox: true }]);
   const html = m.htmlMapa(puntos);
   assert.equal(html.split('</script>').length - 1, 2, 'solo cierran los dos scripts de la página');
   assert.ok(!html.includes('<img'), 'el título va escapado dentro del JSON');

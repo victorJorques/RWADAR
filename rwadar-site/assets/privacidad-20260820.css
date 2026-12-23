@@ -4,7 +4,7 @@
    prohibido por la política de seguridad del sitio.
    =================================================================== */
 :root{--noche:#0B0A0A;--noche-2:#100F0E;--sup:#171614;--linea:rgba(247,245,240,.09);
- --senal:#25E39A;--senal-cl:#6BF0C0;--tx:#F7F5F0;--tx-2:#BBB5AB;--tx-3:#8A8378;
+ --senal:#25E39A;--senal-cl:#6BF0C0;--tx:#F7F5F0;--tx-2:#C9C2B8;--tx-3:#A8A29E;
  --display:'Geist',system-ui,-apple-system,'Segoe UI Variable Display','Segoe UI',sans-serif;
  --mono:'Geist Mono',ui-monospace,'Cascadia Mono','Consolas',monospace}
 *{box-sizing:border-box;margin:0}

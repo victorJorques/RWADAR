@@ -327,7 +327,7 @@ function alturasLinea(valores, alto, m) {
    el resto. Devuelve null sin datos. */
 // El primero no es el verde de «sube» (#25E39A): junto a cifras verdes y rojas,
 // una barra verde parecía una subida (revisión de diseño del 11/11/2026).
-const COLORES_COMPACTO = Object.freeze(['#A78BFA', '#32C9F5', '#F2B23C', '#6E6A64']);
+const COLORES_COMPACTO = Object.freeze(['#A78BFA', '#4CC9E8', '#E8A24A', '#6E6A64']);
 function resumenCompacto(d, cuantos = 3) {
   if (!resumenValido(d) || d.fuente === 'sin-datos' || !d.total) return null;
   const mayores = d.tipos.slice().sort((a, b) => b.valor - a.valor).slice(0, cuantos);

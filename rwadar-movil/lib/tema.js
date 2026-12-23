@@ -44,11 +44,11 @@ export const C = {
   linea: 'rgba(255,255,255,0.08)',
   linea2: 'rgba(255,255,255,0.08)',
 
-  /* Texto en grises cálidos. El terciario sube a #958E83 para pasar AA
+  /* Texto en grises cálidos. El terciario sube a #A8A29E para pasar AA
      sobre s2. */
   tx: '#F7F5F0',
-  tx2: '#BBB5AB',
-  tx3: '#958E83',
+  tx2: '#C9C2B8',
+  tx3: '#A8A29E',
 
   /* La señal: el verde de un eco de radar. Solo para la acción principal,
      los botones y enlaces de texto, la ✓, el estado «ok», la pestaña activa,
@@ -66,8 +66,8 @@ export const C = {
   senal34: 'rgba(255,255,255,0.08)',
 
   /* Estados. */
-  aviso: '#FFB454',
-  avisoT: 'rgba(255,180,84,0.12)',
+  aviso: '#E8A24A',
+  avisoT: 'rgba(232,162,74,0.12)',
   alarma: '#FF8A80',
   alarmaT: 'rgba(255,59,48,0.14)',
 
@@ -79,7 +79,7 @@ export const C = {
   coral32: 'rgba(255,255,255,0.08)',
 
   /* Los cuatro dueños del explicador, iguales que en el 3D de la web. */
-  duenos: ['#25E39A', '#5B8CFF', '#F2B23C', '#B583FF'],
+  duenos: ['#25E39A', '#5B8CFF', '#E8A24A', '#A78BFA'],
 };
 
 /* Las seis categorías de activo. Las distancias entre estos colores
@@ -87,11 +87,11 @@ export const C = {
    sobre negro el espacio ya está lleno y cambiarlos «a mejor» suele
    empeorar alguna pareja. No tocar sin volver a medir. */
 export const COLOR_CATEGORIA = {
-  'Inmobiliario': '#F2B23C',
+  'Inmobiliario': '#E8A24A',
   'Crédito privado': '#5B8CFF',
-  'Tesoro y fondos': '#32C9F5',
-  'Acciones y capital privado': '#B583FF',
-  'Materias primas': '#FF8A5B',
+  'Tesoro y fondos': '#4CC9E8',
+  'Acciones y capital privado': '#A78BFA',
+  'Materias primas': '#F08A6B',
   'Infraestructura': '#9AA6BF',
 };
 

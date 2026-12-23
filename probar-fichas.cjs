@@ -150,8 +150,9 @@ for(const [nombre,contenido] of salidas){
       if(/src=/.test(match[1])) continue;
       assert(/application\/ld\+json/.test(match[1]));
       const ld=JSON.parse(match[2]);
-      assert.equal(ld['@type'],'WebPage');
-      assert(!/"@type":"(?:Offer|Product|AggregateRating)"|"price"/.test(match[2]));
+      // Fichas: WebPage. Las páginas editoriales (guías, preguntas, listados por país) llevan su tipo; nunca de venta.
+      assert((nombre.includes('ofertas/')||nombre.includes('plataformas/')?['WebPage']:['WebPage','Article','CollectionPage','FAQPage']).includes(ld['@type']),nombre+' '+ld['@type']);
+      assert(!/"@type":"(?:Offer|Product|AggregateRating|Review)"|"price"/.test(match[2]));
       assert.equal(ld.url,'https://rwadar.app'+ruta);
     }
     assert(!/https?:\/\/claude\.ai/.test(contenido));

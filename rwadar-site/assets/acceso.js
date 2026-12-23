@@ -116,6 +116,11 @@
       } catch { falla(); }
     });
   }
+  function verClave(ver) {
+    $('clave').type = ver ? 'text' : 'password'; $('ver-clave').setAttribute('aria-pressed', String(ver));
+    $('ver-clave').textContent = ver ? 'Ocultar contraseña' : 'Mostrar contraseña';
+  }
+  $('ver-clave').addEventListener('click', () => verClave($('clave').type === 'password'));
   function cambiar(siguiente) {
     vista = siguiente; $('clave').value = ''; $('condiciones').checked = false; $('avisos-novedades').checked = false;
     // «Mantener la sesión iniciada en este dispositivo»: solo al entrar y, cada
@@ -130,6 +135,8 @@
     $('info-datos').hidden = !(alta && AVISOS_CASILLA_ALTA);
     $('campo-clave').hidden = !['entrar', 'registrar', 'nueva-clave'].includes(vista);
     $('clave').required = !$('campo-clave').hidden;
+    // Lo que da la cuenta, los requisitos de la contraseña y verla al escribirla (23/12/2026).
+    $('ventajas-cuenta').hidden = !alta; $('ayuda-clave').hidden = $('campo-clave').hidden; $('nota-clave').hidden = !(alta || nueva); verClave(false);
     $('clave').autocomplete = alta || nueva ? 'new-password' : 'current-password';
     $('correo').readOnly = nueva; $('enviar').textContent = textos[vista];
     // El botón de la vista abierta no se repite debajo del formulario: en «Entrar»
@@ -289,6 +296,11 @@
   if (vieneDeAcademy && !hayRetorno) {
     $('introduccion').textContent = 'Las lecciones son gratis con cuenta. Si ya la tienes, entra.';
     cambiar(new URLSearchParams(location.search).get('vista') === 'entrar' ? 'entrar' : 'registrar');
+  }
+  // «Crear mi cuenta gratis» de la portada: /acceso?modo=registro abre el alta.
+  else if (!hayRetorno && new URLSearchParams(location.search).get('modo') === 'registro') {
+    $('introduccion').textContent = 'El radar se lee sin registro. La cuenta es para guardar, aprender y recibir avisos.';
+    cambiar('registrar');
   }
   if (cierrePendiente) {
     mensaje('El cierre anterior todavía no se confirmó. Necesitas conexión para terminarlo antes de entrar.');

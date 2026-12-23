@@ -77,7 +77,7 @@
   border-radius:var(--r-p);background:rgba(var(--velo),.88);font:600 .75rem/1.2 var(--body);letter-spacing:.02em}
 .nt-p-cat::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}
 .nt-cat--regulacion{color:#9B8CFF}
-.nt-cat--mercado{color:#32C9F5}
+.nt-cat--mercado{color:#4CC9E8}
 .nt-cat--producto{color:#4FE0B0}
 .nt-cat--riesgo{color:#FF8A80}
 /* «fuente · fecha» en línea: si no cabe, la fecha baja entera (sin dejar el punto solo). */

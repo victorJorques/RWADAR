@@ -290,7 +290,7 @@ test('en Chromium: «Mercado y noticias» al estilo de una app de bolsa: Inicio 
       assert.match(c.etiqueta, new RegExp(`^Mercado de activos tokenizados, suma de los ${SERIE.incluidos} mayores tokens: 42\\.947 millones de dólares, (sube|baja|sin cambios) \\S+\\s% en el último mes\\. Ver el gráfico$`));
       assert.equal(c.ver, 'Ver mercado y noticias→');
       assert.equal(c.fuente, `Datos: CoinGecko · categoría «Tokenized Assets» · serie diaria hasta el ${modelo.fechaCorta(ULTIMO.fecha)}`);
-      assert.deepEqual(c.cabecera, ['#emisiones', '/mercado/', '#tool', '/academy/', '/android'], 'la cabecera de Inicio lleva a «Mercado y noticias»');
+      assert.deepEqual(c.cabecera, ['#emisiones', '/mercado/', '#tool', '/academy/', '/aprende/'], 'la cabecera de Inicio lleva a «Mercado y noticias»');
       assert.equal(c.fuera, 0);
       assert.equal(c.anchoPagina, ancho);
       assert.ok(c.trasOfertas, 'después de «Ofertas»');

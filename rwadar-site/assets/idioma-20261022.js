@@ -103,6 +103,7 @@
           [/^cifras válidas (\d+) días? más$/,(m,n)=>'figures valid for '+n+(n==='1'?' more day':' more days')],
           [/^cifras válidas hasta hoy$/,()=>'figures valid until today'],
           [/^(\d+) avisos? en la ficha$/,(m,n)=>n+(n==='1'?' warning':' warnings')+' in the details'],
+          [/^Desde ([\d.]+(?:,\d+)?) (€|USD|CHF|GBP) la participación \((\d{2}\/\d{2})\)$/,(m,n,d,f)=>'From '+(d==='€'?'€'+n:n+' '+d)+' per unit ('+f+')'],
           [/^Desde (\d+(?:,\d+)?) € en reventa \((\d{2}\/\d{2})\)$/,(m,n,f)=>'From €'+n+' on resale ('+f+')'],
           [/^· consultada el (.+)$/,(m,f)=>'· checked on '+f],
           [/^(.*?)· dato del (\d{2}\/\d{2}\/\d{4})$/,(m,d,f)=>d+'· data from '+f],

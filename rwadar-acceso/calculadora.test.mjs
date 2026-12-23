@@ -233,6 +233,8 @@ test('en Chromium: «Calcula tus números» en Inicio (390 y 1366): ejemplo, tus
         assert.equal(v.chips[i].texto.includes('en dólares'), o.enDolares, o.slug);
       }
       const dolar = OFERTAS.find(o => o.enDolares) || OFERTAS[0];
+      // Plegado desde el 23/12/2026 («Usa la rentabilidad de una oferta»): se abre y se elige.
+      await pagina.click('#ciOfertas > summary');
       await pagina.click(`.ci-chip[data-oferta-rentabilidad="${dolar.slug}"]`);
       await esperar();
       v = await leer();

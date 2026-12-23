@@ -24,3 +24,6 @@ button{min-width:0;min-height:48px;padding:13px 16px;border:1px solid transparen
 #campo-mantener-enlace{margin:4px 0 18px}
 /* El radar de la marca, el mismo que en Inicio (01/12/2026). */
 .marca{display:inline-flex;align-items:center}.marca-radar-img{width:28px;height:28px;flex:0 0 28px;display:block;margin-right:9px}
+/* Lo que da la cuenta y ver la contraseña (23/12/2026). */
+.ventajas{margin:0 0 20px;color:#e3e0d8;font-size:15px;line-height:1.5}.ventajas ul{margin:0 0 10px;padding:0;list-style:none}.ventajas li{position:relative;padding:4px 0 4px 26px}.ventajas li::before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:700}.ventajas p{margin:0;color:var(--tenue);font-size:14px}.ventajas[hidden],.ayuda-clave[hidden],#nota-clave[hidden]{display:none}
+.ayuda-clave{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 14px;margin:-8px 0 14px}.ayuda-clave p{flex:1 1 200px;margin:0;color:var(--tenue);font-size:13px;line-height:1.5}.ayuda-clave button{width:auto;min-height:44px;padding:8px 0;border:0;background:none;color:var(--verde);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}

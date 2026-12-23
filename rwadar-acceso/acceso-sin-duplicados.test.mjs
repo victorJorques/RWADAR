@@ -20,7 +20,7 @@ function pagina() {
     const enAcciones = m.index > html.indexOf('<div class="acciones" id="acciones">') &&
       m.index < html.indexOf('<div class="acciones" id="acciones">') + finAcciones;
     const elemento = { value: '', checked: false, textContent: '', hidden: /\bhidden\b/.test(atributos), dataset: { vista },
-      eventos: {}, addEventListener(tipo, fn) { this.eventos[tipo] = fn; }, reportValidity: () => true, focus() {},
+      eventos: {}, setAttribute(n, v) { this[n] = v; }, addEventListener(tipo, fn) { this.eventos[tipo] = fn; }, reportValidity: () => true, focus() {},
       closest: selector => selector === '#acciones' && enAcciones ? {} : null };
     if (id) elementos.set(id, elemento);
     if (tag === 'button' && vista) botones.push(elemento);

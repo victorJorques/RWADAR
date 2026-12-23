@@ -1590,14 +1590,14 @@ const panelPerfilHTML = panelHTML('movilPanelMas');
 const aprendeHTML = lee('aprende/index.html');
 {
   // «Calcula tus números» (11/11/2026) va entre «Mercado y noticias» y Aprende: sus campos son los únicos de Inicio.
-  const orden = ['id="relPortada"', 'id="relNuevas"', 'id="mercado"', 'id="ntLista"', 'id="calculadora"', 'id="iniAprendeTit"', 'class="ini-pie"'].map(x => panelInicioHTML.indexOf(x));
+  const orden = ['id="relPortada"', 'id="relNuevas"', 'id="mercado"', 'id="ntLista"', 'id="iniComoTit"', 'id="calculadora"', 'id="iniFiarseTit"', 'id="iniAprendeTit"', 'id="iniFaqTit"', 'id="iniRedes"', 'class="ini-pie"'].map(x => panelInicioHTML.indexOf(x));
   const aCalc = panelInicioHTML.indexOf('<section class="ini-bloque calc-ini" id="calculadora"');
   const inicioSinCalc = panelInicioHTML.slice(0, aCalc) + panelInicioHTML.slice(panelInicioHTML.indexOf('</section>', aCalc));
-  prueba('Inicio son bloques cortos en orden (Cabecera, Ofertas, Mercado y noticias, Calcula tus números, Aprende y Pie), cada uno con su «Ver …», sin buscador',
+  prueba('Inicio son bloques cortos en orden (Cabecera, Ofertas, Mercado y noticias, Cómo funciona, Calcula, Por qué fiarte, Aprende, Preguntas, Redes y Pie), cada uno con su «Ver …», sin buscador',
     orden.every((x, i) => x > 0 && (i === 0 || x > orden[i - 1])) &&
     ['href="/mercado/"', 'href="/aprende/"', 'href="/aprende/#nota-legal"'].every(x => panelInicioHTML.includes(x)) && !panelInicioHTML.includes('href="/noticias/"') &&
     // La cifra de ofertas sale una vez (en las cifras): ni el botón ni el enlace del carrusel la repiten.
-    /<button class="b1 rel-cta" type="button" data-movil-ir="emisiones">Ver las ofertas<\/button>/.test(panelInicioHTML) &&
+    /<button class="b1 rel-cta" type="button" data-movil-ir="emisiones" data-ini-cta-pais><span id="iniCtaTxt">Explorar ofertas disponibles en tu país<\/span><\/button>/.test(panelInicioHTML) &&
     /<span>Ver todas las ofertas<\/span>/.test(panelInicioHTML) && !/\{ofertas\}/.test(panelInicioHTML) &&
     // El pie no es un <footer>: en el móvil, la hoja principal esconde los <footer> fuera de «Buscar».
     /<div class="ini-pie" role="note" aria-label="Nota legal">/.test(panelInicioHTML) && !/<footer\b/.test(panelInicioHTML) &&
@@ -1607,7 +1607,25 @@ const aprendeHTML = lee('aprende/index.html');
   prueba('Inicio no repite: sin capítulos, sin franja de novedades, sin escaparate aparte y un solo aviso de riesgo',
     !/id="relCap\d"|rel-novedades|noticias:ini|rel-refs|rel-empieza|class="rel-escaparate"|relTarjetas/.test(panelInicioHTML) &&
     (panelInicioHTML.match(/Invertir tiene riesgos/g) || []).length === 1 &&
-    (panelInicioHTML.match(/class="ini-bloque-tit"/g) || []).length === 4);
+    (panelInicioHTML.match(/class="ini-bloque-tit"/g) || []).length === 7);
+  // Plan «Escalón 2» (23/12/2026): las preguntas de Inicio son las primeras de /preguntas/, palabra por palabra, y se
+  // despliegan sin JavaScript; los enlaces de confianza llevan a páginas que existen.
+  {
+    const { PREGUNTAS, PAGINAS, ESPANA, GUIAS } = require('./rwadar-paginas.js');
+    const preguntas = lee('preguntas/index.html');
+    prueba('Inicio lleva las cinco preguntas de /preguntas/ y sus enlaces a quiénes somos, cómo gana dinero y el comparador',
+      PREGUNTAS.length === 5 && PREGUNTAS.every(([q, a]) => [panelInicioHTML, preguntas].every(h => h.includes('<details><summary>' + q + '</summary><p>' + a + '</p></details>'))) &&
+      ['href="/como-gana-dinero/"', 'href="/quienes-somos/"', 'href="/comparar/"', 'href="/acceso?modo=registro"'].every(x => panelInicioHTML.includes(x)));
+    const datosFaq = JSON.parse(preguntas.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    prueba('/preguntas/ anuncia a los buscadores solo las preguntas que se ven',
+      datosFaq['@type'] === 'FAQPage' && JSON.stringify(datosFaq.mainEntity.map(x => [x.name, x.acceptedAnswer.text])) ===
+      JSON.stringify([...preguntas.matchAll(/<details><summary>([^<]+)<\/summary><p>([^<]+)<\/p><\/details>/g)].map(m => [m[1], m[2]])));
+    prueba('las páginas de contenido son únicas: un título, una descripción y un h1 propios, en el mapa del sitio y sin datos de producto o valoraciones',
+      new Set(PAGINAS.map(x => lee(x).match(/<title>([^<]+)/)[1])).size === PAGINAS.length &&
+      new Set(PAGINAS.map(x => lee(x).match(/<meta name="description" content="([^"]+)"/)[1])).size === PAGINAS.length &&
+      PAGINAS.every(x => (lee(x).match(/<h1[ >]/g) || []).length === 1 && lee('sitemap.xml').includes('<loc>https://rwadar.app/' + x.replace(/index\.html$/, '') + '</loc>') &&
+        !/"@type":"(?:Product|Offer|AggregateRating|Review)"/.test(lee(x))) && ESPANA.length === 5 && GUIAS.length === 8);
+  }
   // «¿Quieres colaborar con nosotros?» (12/11/2026): un solo bloque (#colaboraPlantilla) que
   // ponerColabora() copia al final de Inicio (tras Aprende, antes del pie) y de Perfil (antes de
   // la nota final) y en la cuenta de escritorio.
@@ -1674,7 +1692,7 @@ const aprendeHTML = lee('aprende/index.html');
   const enlaces=[...aprendeHTML.matchAll(/<a class="rel-refs-url"([^>]*)>/g)].map(m=>m[1]);
   prueba('Aprende: cada apartado lleva a su grupo de fuentes y están todas las de HISTORIA-v2 §4, con enlace',
     f.fuentes.length===38&&['portada','cap1','cap2','cap3','cap4','cap5','cap6','legal'].every(g=>ir.some(m=>m[1]===g))&&
-    /href="\/aprende\/#fuentes-seleccion"/.test(panelInicioHTML)&&grupos.has('seleccion')&&
+    grupos.has('seleccion')&&
     ir.every(m=>grupos.has(m[1]))&&f.fuentes.every(x=>aprendeHTML.includes(`data-fuente="${x.n}"`))&&
     enlaces.length>=f.fuentes.length&&enlaces.every(a=>/href="https:\/\//.test(a)&&/target="_blank"/.test(a)&&/rel="noopener nofollow"/.test(a))&&
     (aprendeHTML.match(/class="b3 rel-refs-volver" type="button" hidden>/g)||[]).length===grupos.size);
@@ -1701,12 +1719,13 @@ prueba('Academy mueve el bloque real de lecciones y cuenta solo el progreso loca
   /contenedorAcademy\.appendChild\(leccionesAcademy\)/.test(js) &&
   /const uid=window\.RWADAR_ACCESO\?\.usuario\(\)\?\.id/.test(js) &&
   /localStorage\.getItem\('rwadar\.academy\.v1:'\+uid\)/.test(js));
-prueba('Perfil conserva favoritos locales separados por cuenta y explica su alcance',
+prueba('Perfil conserva favoritos locales separados por cuenta (y los de invitado, en su clave) y explica su alcance',
   /id="perfilEmpresas"[^>]*aria-live="polite"[^>]*hidden/.test(panelPerfilHTML) &&
   /id="perfilOfertas"[^>]*aria-live="polite"[^>]*hidden/.test(panelPerfilHTML) &&
   /const CLAVE='rwadar\.favoritos\.v1'/.test(js) &&
-  /const claveCuenta=\(\)=>\{const id=uid\(\);return id\?CLAVE\+':'\+id:null;\}/.test(js) &&
-  /localStorage\.setItem\(clave,JSON\.stringify\(datos\)\)/.test(js) &&
+  /const claveCuenta=\(\)=>\{const id=uid\(\);return id\?CLAVE\+':'\+id:INVITADO;\}/.test(js) &&
+  /localStorage\.setItem\(claveCuenta\(\),JSON\.stringify\(datos\)\)/.test(js) &&
+  /id="perfilComparar" href="\/comparar\/" hidden/.test(panelPerfilHTML) &&
   /class="movil-seguida/.test(js) && /escHtml\(p\.n\)/.test(js) &&
   /data-guardar-oferta="'\+escHtml\(o\.slug\)\+'"/.test(js) &&
   /data-movil-action="borrar-guardados"/.test(panelPerfilHTML));
@@ -2230,7 +2249,7 @@ prueba('HTML conserva sus recursos con huella sin depender de un precache del wo
   const datosCat = arrayDe(jsCatalogo, 'EMI');
   const conRent = datosCat.filter(o => o.rentabilidad && o.rentabilidad.mostrada);
   prueba('las rentabilidades de las ofertas no van escritas en el bloque: salen del catálogo que ya carga la web',
-    /<div class="ci-ofertas" id="ciOfertas" hidden>/.test(bloque) && conRent.length > 0 &&
+    /<details class="ci-ofertas ci-afinar" id="ciOfertas" hidden>/.test(bloque) && conRent.length > 0 &&
     conRent.every(o => !bloque.includes(o.rentabilidad.mostrada) && !bloque.includes(o.slug)) &&
     /if\(typeof RWAdarCalculadoraInicio!=='undefined'&&RWAdarCalculadoraInicio\.ofertas\)RWAdarCalculadoraInicio\.ofertas\(EMI,catalogoSinCifrasLocal\(\)\);/.test(js) &&
     js.indexOf('RWAdarCalculadoraInicio.ofertas(EMI') > js.indexOf('function pintarEmisiones(') && js.indexOf('RWAdarCalculadoraInicio.ofertas(EMI') < js.indexOf('const caja=document.getElementById(\'emiLista\')'));
@@ -2721,27 +2740,17 @@ for(const [nombre,alterar] of [
   // va de la más nueva a la más antigua, sin ese bloque.
   const ordenAntes=vm.runInContext('emiOrden',c);
   vm.runInContext("huellaInicio='';emiColeccion='principales';emiCat='';emiBusquedaLocal='';emiOrden='cierra';pintarEmisiones()",c);
-  // Desde el rediseño de Inicio (10/11/2026) la Selección va en el carrusel «Ofertas», con «Pasa las 5 comprobaciones».
-  // El carrusel enseña las 6 más nuevas (21/11/2026): cada tarjeta lleva el distintivo si, y solo si, pasa las 5.
-  const tarjetasInicio=p.obtiene('relNuevasLista').innerHTML.split('<li class="rel-tarjeta').slice(1);
-  const enInicio=tarjetasInicio.map(t=>(t.match(/data-perfil-oferta="([^"]+)"/)||[])[1]);
-  const inicioSel=tarjetasInicio.filter(t=>/Pasa las 5 comprobaciones/.test(t)).map(t=>(t.match(/data-perfil-oferta="([^"]+)"/)||[])[1]).sort();
   const lista=p.obtiene('emiLista').innerHTML;
   vm.runInContext("emiOrden="+JSON.stringify(ordenAntes)+";pintarEmisiones()",c);
   const bloqueSel=lista.slice(lista.indexOf('catalogo-seleccion'),lista.indexOf('emiRestoTit'));
   const buscarSel=[...bloqueSel.matchAll(/data-oferta-detalle="([^"]+)"/g)].map(m=>m[1]).sort();
   // Sin fijar la redacción de los avisos (decisión de Víctor, 04/11/2026).
-  prueba('la Selección son las ofertas con las 5 comprobaciones, en el carrusel de Inicio y en Principales',
-    esperadas.length>0&&enInicio.length>0&&JSON.stringify(inicioSel)===JSON.stringify(esperadas.filter(x=>enInicio.includes(x)))&&JSON.stringify(buscarSel)===JSON.stringify(esperadas)&&
-    p.obtiene('relEscaparate').hidden===(inicioSel.length===0)&&lista.indexOf('catalogo-seleccion')<lista.indexOf('emiRestoTit'));
-  const criterios=p.obtiene('inicioCriterios').innerHTML;
-  // ESPEC-INICIO §2.8: las 5 comprobaciones van abiertas y en llano, en el orden del archivo.
-  // Rediseño del 10/11/2026: sin superlativo («las mejor documentadas»); la tarjeta dice «Pasa las 5
-  // comprobaciones» y, justo debajo del carrusel, «¿Qué son las 5 comprobaciones?» las enseña con su aviso.
-  prueba('Inicio enseña las 5 comprobaciones bajo las ofertas, en llano y en el orden de transparencia.json',
-    (criterios.match(/<li>/g)||[]).length===5&&transparencia.criterios.every((k,i)=>vm.runInContext('CRITERIOS_INICIO',c)[k.id]===(criterios.match(/<li>([^<]+)<\/li>/g)||[])[i]?.slice(4,-5))&&
-    /<details class="ini-cinco" id="relEscaparate">\s*<summary>¿Qué son las 5 comprobaciones\?<\/summary>\s*<ol class="rel-cinco" id="inicioCriterios"/.test(html)&&
-    !/mejor documentadas/.test(panelInicioHTML));
+  prueba('la Selección son las ofertas con las 5 comprobaciones, arriba de Principales',
+    esperadas.length>0&&JSON.stringify(buscarSel)===JSON.stringify(esperadas)&&lista.indexOf('catalogo-seleccion')<lista.indexOf('emiRestoTit'));
+  // Portada corta (23/12/2026): las 5 comprobaciones ya no van en Inicio; siguen en cada ficha, con su motivo y su
+  // fuente (la prueba de la ficha, más abajo), y en /aprende/.
+  prueba('Inicio no lleva la lista de las 5 comprobaciones ni superlativos',
+    !/inicioCriterios|relEscaparate|mejor documentadas/.test(panelInicioHTML+js));
   // Falla cerrado: con otra verificadaEl la oferta pierde sus puntos fuertes y sale de la Selección.
   const sacada=esperadas[0];
   const cerrado=vm.runInContext(`(()=>{const e=TRANSPARENCIA_POR_SLUG['${sacada}'],antes=e.verificadaEl;e.verificadaEl='2000-01-01';
@@ -2779,8 +2788,8 @@ for(const [nombre,alterar] of [
   const minimos=emi.filter(o=>['1 €','1 USD'].includes(transparencia.ofertas[o.slug]?.minimoCorto));
   prueba('Inicio calcula sus cifras, mínimos y vigencia del catálogo, sin números escritos en el HTML',
     // El rótulo antes que el valor, en el orden en que se ve (WCAG 1.3.2), y la fecha en <time datetime>.
-    cifras.includes('<span>ofertas</span> <b>'+n[0]+'</b>')&&cifras.includes('<span>plataformas</span> <b>'+n[1]+'</b>')&&
-    (cifras.match(/<li /g)||[]).length===3&&/<span>revisado el<\/span> <b><time datetime="\d{4}-\d\d-\d\d">/.test(cifras)&&!/descartadas/.test(cifras)&&ci.minimos===minimos.length&&ci.usd===minimos.filter(o=>/USD/.test(transparencia.ofertas[o.slug].minimoCorto)).length&&
+    cifras.includes('<b>'+n[0]+'</b> <span>ofertas analizadas</span>')&&cifras.includes('<b>'+n[1]+'</b> <span>plataformas en el radar</span>')&&
+    (cifras.match(/<li /g)||[]).length===3&&/<span>datos revisados el<\/span> <b><time datetime="\d{4}-\d\d-\d\d">/.test(cifras)&&!/descartadas/.test(cifras)&&ci.minimos===minimos.length&&ci.usd===minimos.filter(o=>/USD/.test(transparencia.ofertas[o.slug].minimoCorto)).length&&
     pl('Ver las {ofertas} ofertas',false)==='Ver las '+n[0]+' ofertas'&&pl('See the {plataformas} platforms',true)==='See the '+n[1]+' platforms'&&
     /^Catálogo revisado el \d\d\/\d\d\/\d{4}\. Próxima revisión: \d\d\/\d\d\/\d{4}\.$/.test(pl('Catálogo revisado el {revisado}. Próxima revisión: {hasta}.',false))&&
     // Las frases con cifra ya no viven en Inicio: la cifra de ofertas sale una sola vez, en las cifras.
@@ -2795,10 +2804,10 @@ for(const [nombre,alterar] of [
   const sinCifras=['inicioCifras','inicioRadar','relNuevasLista','inicioRadarLista'].map(id=>p.obtiene(id).innerHTML);
   // La leyenda del radar (13/11/2026) se queda con los seis nombres, sin números.
   prueba('con el catálogo caducado Inicio no enseña cifras ni ofertas y la línea de riesgo se queda',
-    !/<b>\d+<\/b>/.test(sinCifras[0])&&/Revisión pendiente/.test(sinCifras[0])&&!/ir-et-n/.test(sinCifras[1])&&!sinCifras[2]&&
+    !/<b>\d+<\/b>/.test(sinCifras[0])&&/Revisión pendiente/.test(sinCifras[0])&&!sinCifras[2]&&
     (sinCifras[3].match(/<li class="ir-ley">/g)||[]).length===6&&!/ir-ley-n"|solo-lector|plataforma/.test(sinCifras[3])&&
     !/\d<\/span>/.test(sinCifras[3])&&p.obtiene('inicioRadarLista').hidden===false&&
-    ['relEscaparate','relNuevas'].every(id=>p.obtiene(id).hidden===true)&&pl('Ver las {ofertas} ofertas',false)===null&&
+    p.obtiene('relNuevas').hidden===true&&pl('Ver las {ofertas} ofertas',false)===null&&
     /Invertir tiene riesgos/.test(panelInicioHTML));
   // Sin cifras, cada frase vuelve a su texto en castellano del HTML (data-rel-sin), no al que hubiera en pantalla
   // (si la web arrancó en inglés, ese texto ya estaba traducido y se quedaba en inglés al pasar a castellano).
@@ -2808,32 +2817,24 @@ for(const [nombre,alterar] of [
   prueba('sin cifras, las frases con plantilla vuelven a su texto en castellano y el idioma lo traduce',
     conPlantilla.every(t=>/\sdata-rel-sin="/.test(t))&&/\?\?el\.getAttribute\('data-rel-sin'\)/.test(js)&&!/relInicial/.test(js));
   vm.runInContext("CATALOGO_CADUCADO=false;huellaInicio='';pintarInicio()",c);
-  // Inicio, «Ofertas» (21/11/2026, orden de Víctor): las de Principales por fecha de alta, de la más nueva a la más antigua y 6 como
-  // mucho; a igual fecha, primero las que pasan las 5 comprobaciones y después por proveedor y título. Sin huecos guardados.
+  // Inicio, «Ofertas para {país}» (23/12/2026, plan «Escalón 2»): tres como mucho, de Principales, nunca una no disponible
+  // en el país de quien mira; primero las disponibles, luego las de requisitos y las sin confirmar; una por tipo de activo.
   const altaIni=o=>transparencia.ofertas[o.slug]?.anadidaEl||'';
-  const enSelIni=new Set(JSON.parse(vm.runInContext("JSON.stringify(cifrasInicio().seleccion.map(o=>o.slug))",c)));
-  // La oferta destacada (01/12/2026, lanzamiento de Cartagena 16) va la primera mientras dura; después, como siempre.
+  const carrusel=()=>[...p.obtiene('relNuevasLista').innerHTML.matchAll(/data-perfil-oferta="([^"]+)"/g)].map(m=>m[1]);
+  const conAltas=carrusel(),grado={disponible:0,con_requisitos:1,sin_confirmar:2,no_disponible:3};
+  const estadosIni=JSON.parse(vm.runInContext("JSON.stringify(ofertasInicio().map(o=>estadoTextoPais(o,resumenEditorialOferta(o))))",c)),tiposIni=conAltas.map(slug=>emi.find(x=>x.slug===slug).categoria);
   const destIni=vm.runInContext("(ofertaDestacadaLocal()||{}).slug||''",c);
-  const espInicio=()=>[...(destIni?[destIni]:[]),...emi.filter(o=>o.coleccion==='principales'&&o.slug!==destIni).sort((a,b)=>altaIni(b).localeCompare(altaIni(a))||(enSelIni.has(b.slug)?1:0)-(enSelIni.has(a.slug)?1:0)||
-    a.plataformaNombre.localeCompare(b.plataformaNombre,'es')||a.titulo.localeCompare(b.titulo,'es')).map(o=>o.slug)].slice(0,6);
-  const destacadas=JSON.parse(vm.runInContext("JSON.stringify(ofertasInicio(cifrasInicio()).map(o=>o.slug))",c)),carrusel=()=>[...p.obtiene('relNuevasLista').innerHTML.matchAll(/data-perfil-oferta="([^"]+)"/g)].map(m=>m[1]);
-  const conAltas=carrusel(),oculto=p.obtiene('relNuevas').hidden,espHoy=espInicio();
-  vm.runInContext("var _a=Object.values(TRANSPARENCIA_POR_SLUG).map(e=>[e,e.anadidaEl]);_a.forEach(([e])=>e.anadidaEl='2000-01-01');huellaInicio='';pintarInicio()",c);
-  for(const e of Object.values(transparencia.ofertas))e._f=e.anadidaEl,e.anadidaEl='2000-01-01';
-  const sinAltas=[carrusel(),p.obtiene('relNuevas').hidden],espSin=espInicio();
-  for(const e of Object.values(transparencia.ofertas))e.anadidaEl=e._f,delete e._f;
-  vm.runInContext("_a.forEach(([e,f])=>e.anadidaEl=f);huellaInicio='';pintarInicio()",c);
-  prueba('Inicio: «Ofertas» pone las de Principales de la más nueva a la más antigua (a igual fecha, la Selección primero), sin duplicados y 6 como mucho',
-    JSON.stringify(conAltas)===JSON.stringify(destacadas)&&JSON.stringify(conAltas)===JSON.stringify(espHoy)&&conAltas.length<=6&&
-    new Set(conAltas).size===conAltas.length&&oculto===!conAltas.length&&
-    // Todas con la misma fecha: primero las de la Selección.
-    JSON.stringify(sinAltas[0])===JSON.stringify(espSin)&&sinAltas[0].filter(x=>x!==destIni).slice(0,Math.min(5,enSelIni.size)).every(x=>enSelIni.has(x))&&!sinAltas[1]&&
+  prueba('Inicio: tres ofertas como mucho para España, de Principales, por disponibilidad y una por tipo de activo',
+    conAltas.length===3&&new Set(tiposIni).size===3&&(!destIni||conAltas[0]===destIni)&&
+    conAltas.every(slug=>emi.find(x=>x.slug===slug).coleccion==='principales')&&!estadosIni.includes('no_disponible')&&
+    estadosIni.slice(destIni?1:0).every((e,i,l)=>!i||grado[l[i-1]]<=grado[e])&&!p.obtiene('relNuevas').hidden&&
+    JSON.parse(vm.runInContext("JSON.stringify(ofertasInicio(1).map(o=>o.slug))",c)).length===1&&
     /id="relPortada"[\s\S]*id="relNuevas"[\s\S]*id="mercado"/.test(panelInicioHTML));
   // 21/11/2026, orden de Víctor («lo que más actualizado esté, si la documentación la hemos actualizado o hemos añadido
   // la ficha»): cada tarjeta de Inicio lleva su fecha más reciente: «Añadida el» (alta), «Verificada el» (catálogo, solo
   // si la revisión pudo verificarla) o «Actualizada el» (documentación); a igual fecha, en ese orden.
   {
-    const fechas=[...p.obtiene('relNuevasLista').innerHTML.matchAll(/<p class="rel-nueva-fecha"><span>([^<]+)<\/span> <time datetime="([^"]+)">([^<]+)<\/time><\/p>/g)].map(m=>[m[1],m[2],m[3]]);
+    const fechas=[...p.obtiene('relNuevasLista').innerHTML.matchAll(/<p class="ini-of-fecha"><span>([^<]+)<\/span> <time datetime="([^"]+)">([^<]+)<\/time><\/p>/g)].map(m=>[m[1],m[2],m[3]]);
     // Lo esperado, con los datos de cada oferta (con el catálogo del 20/11, las seis salen «Verificada el 20/11/2026»).
     const esperadas=conAltas.map(slug=>{const o=emi.find(x=>x.slug===slug);let m=null;
       for(const [e,f] of [['Añadida el',altaIni(o)],['Verificada el',o.estadoRevision==='actual'?o.verificadaEl:''],['Actualizada el',o.documentacion?.revisadaEl||'']])
@@ -2876,7 +2877,7 @@ for(const [nombre,alterar] of [
       atributoHTML(m[1],'target')==='_blank'&&/\bnoopener\b/.test(atributoHTML(m[1],'rel')||'')));
   // Ninguna etiqueta encima de las imágenes y la línea de honestidad a la vista.
   const cajasFila=[...lista.matchAll(/<div class="escaparate-imagen">([\s\S]*?)<\/div>/g)].map(m=>m[1]);
-  const cajasInicio=[...p.obtiene('relNuevasLista').innerHTML.matchAll(/<div class="rel-tarjeta-img">([\s\S]*?)<\/div>/g)].map(m=>m[1]);
+  const cajasInicio=[...p.obtiene('relNuevasLista').innerHTML.matchAll(/<div class="ini-of-img">([\s\S]*?)<\/div>/g)].map(m=>m[1]);
   const cajaDetalle=(detalle.match(/<div class="escaparate-dialogo-imagen">([\s\S]*?)<\/div>/)||['',''])[1];
   prueba('ninguna etiqueta encima de las imágenes y la línea «Imágenes ilustrativas…» presente',
     cajasFila.length>0&&cajasFila.every(h=>/^<img [^>]*alt="Ilustración editorial[^"]*"[^>]*>(?:<button [^>]*data-guardar-oferta[^>]*>[^<]*<\/button>)?$/.test(h))&&
@@ -2899,73 +2900,42 @@ for(const [nombre,alterar] of [
     /white-space\s*:\s*nowrap/.test(declaracionesCSS(cssMovil,'#movilPanelRadar .emis-filtros .f').join(';'))&&
     /Todas <span class="ct">\d+<\/span>/.test(pills)&&!/display\s*:\s*none/.test(declaracionesCSS(cssMovil,'#movilPanelRadar .fichas-f .ct').join(';'))&&
     /<span class="empresa-visual__categoria">(?:Inmobiliario|Crédito|Tesoro|Acciones|Materias primas|Infraestructura)<\/span>/.test(p.obtiene('grid').innerHTML));
-  // Radar de Inicio (13/11/2026, «el radar de inicio se ve mal»): en el móvil, el radar sin texto
-  // (recortado al aro) y la leyenda en texto real a su lado; en tableta y escritorio
-  // (html.escritorio-relato), los rótulos alrededor. Los mismos nombres cortos y movimiento reducido en vivo.
-  const radar=p.obtiene('inicioRadar').innerHTML,vistaMovil=p.obtiene('inicioRadar').getAttribute('viewBox');
-  const leyenda=p.obtiene('inicioRadarLista').innerHTML,filas=[...leyenda.matchAll(/<li class="ir-ley( ir-ley-cero)?">([\s\S]*?)<\/li>/g)];
-  const porCat=JSON.parse(vm.runInContext('JSON.stringify(Object.keys(CATMETA).map(k=>[CATMETA[k].c,P.filter(p=>p.cat===k).length]))',c));
-  prueba('Inicio en el móvil: el radar sin rótulos dentro y la leyenda de seis filas, en su orden, con su color y su cifra',
-    !/<text\b/.test(radar)&&/class="radar-borde"/.test(radar)&&vistaMovil==='55 55 290 290'&&
-    filas.length===6&&filas.every((m,i)=>{const [col,n]=porCat[i];
-      return m[2]==='<svg class="ir-ley-punto" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="5" fill="'+col+'"/></svg>'+
-        '<span class="ir-ley-nombre">'+cortos[i]+'</span><span class="ir-ley-n" aria-hidden="true">'+n+'</span><span class="solo-lector">'+n+(n===1?' plataforma':' plataformas')+'</span>'&&
-        Boolean(m[1])===(n===0);}));
-  // Una categoría sin plataformas no desaparece: su fila sigue, con «0» atenuado.
+  // Radar de Inicio (23/12/2026, «Escalón 2»): el mismo dibujo en móvil y escritorio, un punto por plataforma, grados por
+  // fuera del aro, ningún nombre encima de los puntos y las categorías en píldoras que resaltan las suyas.
+  const radar=p.obtiene('inicioRadar').innerHTML,porCat=JSON.parse(vm.runInContext('JSON.stringify(Object.keys(CATMETA).map(k=>[CATMETA[k].c,P.filter(p=>p.cat===k).length,k]))',c));
+  const filas=[...p.obtiene('inicioRadarLista').innerHTML.matchAll(/<li class="ir-ley( ir-ley-cero)?">([\s\S]*?)<\/li>/g)];
+  const puntosIni=[...radar.matchAll(/<circle class="ir-p ir-c(\d)" cx="([\d.]+)" cy="([\d.]+)" r="([\d.]+)"/g)].map(m=>({c:+m[1],x:+m[2],y:+m[3],r:+m[4]}));
+  prueba('Inicio: el radar pone un punto por plataforma, sin nombres encima, y su leyenda son seis píldoras con su color y su cifra',
+    puntosIni.length===n[1]&&porCat.every(([,cuantas],i)=>puntosIni.filter(x=>x.c===i).length===cuantas)&&
+    [...radar.matchAll(/<text class="([^"]+)"[^>]*>([^<]*)</g)].every(m=>m[1]==='ir-grado'&&/^\d+$/.test(m[2]))&&/class="radar-borde"/.test(radar)&&
+    p.obtiene('inicioRadar').getAttribute('viewBox')==='28 28 344 344'&&
+    filas.length===6&&filas.every((m,i)=>{const [col,cuantas,cat]=porCat[i];
+      return m[2]==='<button type="button" data-ini-radar-cat="'+cat+'" aria-pressed="false"><svg class="ir-ley-punto" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="5" fill="'+col+'"/></svg>'+
+        '<span class="ir-ley-nombre">'+cortos[i]+'</span><span class="ir-ley-n" aria-hidden="true">'+cuantas+'</span><span class="solo-lector">'+cuantas+(cuantas===1?' plataforma':' plataformas')+'</span></button>'&&
+        Boolean(m[1])===(cuantas===0);}));
+  prueba('Inicio: dentro del radar, los puntos no se pisan y ninguno se sale del aro',
+    puntosIni.every(a=>Math.hypot(a.x-200,a.y-200)+a.r<=140)&&puntosIni.every((a,i)=>puntosIni.slice(i+1).every(b=>Math.hypot(a.x-b.x,a.y-b.y)>=a.r+b.r)));
+  // Una categoría sin plataformas no desaparece: su píldora sigue, con «0» atenuado.
   vm.runInContext("var _p=[...P];P.splice(0,P.length,..._p.filter(x=>x.cat!=='Materias primas'));huellaInicio='';pintarInicio()",c);
   const conCero=p.obtiene('inicioRadarLista').innerHTML;
   vm.runInContext("P.splice(0,P.length,..._p);huellaInicio='';pintarInicio()",c);
-  // En tableta y escritorio, los rótulos alrededor del radar, con su viewBox ancho.
-  vm.runInContext("document.documentElement={classList:{contains:x=>x==='escritorio-relato'}};huellaInicio='';pintarInicio()",c);
-  const radarEsc=p.obtiene('inicioRadar').innerHTML,vistaEsc=p.obtiene('inicioRadar').getAttribute('viewBox');
-  // En escritorio, la categoría sin plataformas también lleva su «0» atenuado (antes, el nombre suelto).
-  vm.runInContext("P.splice(0,P.length,..._p.filter(x=>x.cat!=='Materias primas'));huellaInicio='';pintarInicio()",c);
-  const radarEscCero=p.obtiene('inicioRadar').innerHTML;
-  vm.runInContext("P.splice(0,P.length,..._p);huellaInicio='';pintarInicio()",c);
-  const rotulosEsc=[...radarEsc.matchAll(/<text class="ir-et" x="([\d.]+)" y="([\d.]+)" text-anchor="(\w+)"[^>]*>([\s\S]*?)<\/text>/g)]
-    .map(m=>({x:+m[1],y:+m[2],ancla:m[3],lineas:Math.max(1,(m[4].match(/<tspan[^>]* x=/g)||[]).length)}));
-  vm.runInContext("delete document.documentElement;huellaInicio='';pintarInicio()",c);
-  prueba('el radar de Inicio usa los nombres cortos, cuenta plataformas y atiende el cambio de movimiento reducido',
-    (conCero.match(/<li class="ir-ley/g)||[]).length===6&&
-    /<li class="ir-ley ir-ley-cero"><svg [^>]*><circle [^>]*\/><\/svg><span class="ir-ley-nombre">Materias primas<\/span><span class="ir-ley-n" aria-hidden="true">0<\/span><span class="solo-lector">0 plataformas<\/span><\/li>/.test(conCero)&&
-    (conCero.match(/ir-ley-cero/g)||[]).length===porCat.filter(([,n],i)=>n===0||i===4).length&&
-    vistaEsc==='-14 6 416 388'&&(radarEsc.match(/<text class="ir-et"/g)||[]).length===6&&
-    /<tspan class="ir-et-n ir-et-cero" x="3" dy="15">0<\/tspan>/.test(radarEscCero)&&(radarEscCero.match(/ir-et-cero/g)||[]).length===porCat.filter(([,n],i)=>n===0||i===4).length&&
-    (radarEsc.match(/ir-et-cero/g)||[]).length===porCat.filter(([,n])=>n===0).length&&/\.rel \.ir-et-n\.ir-et-cero\{fill:var\(--tx-3\)\}/.test(css)&&
-    // Dónde van (medido en Chromium: con la letra a 14,6 unidades ninguno pisa el aro de 136 ni sus marcas de 144):
-    // arriba y abajo, a 24 del aro; los de los lados, en las esquinas, apoyados en y = 76 (arriba) o desde y = 340 (abajo).
-    rotulosEsc.length===6&&rotulosEsc.every(({x,y,ancla,lineas})=>ancla==='middle'?(y<=200-136-24||y>=200+136+24)&&x===200:
-      (ancla==='start'?x<=3:x>=385)&&(y+15*(lineas-1)<=76||y>=340))&&
-    cortos.every(nombre=>radarEsc.includes('>'+nombre+(nombre==='Inmobiliario'||nombre==='Acciones'?' ':'<')))&&
-    !/Inmuebles|>Infra<|>Materias</i.test(radarEsc)&&p.obtiene('inicioRadar').getAttribute('viewBox')==='55 55 290 290'&&
-    /matchMedia\('\(prefers-reduced-motion: reduce\)'\)[\s\S]{0,40}addEventListener==='function'\)mq\.addEventListener\('change'/.test(js));
-  // Los rótulos de escritorio, fuera del aro y de las marcas (medido en Chromium en
-  // rwadar-acceso/radar-inicio-navegador.test.mjs); sin la regla que los escondía en pantallas bajas.
   const cssSecciones=lee('./assets/secciones-20261110.css').replace(/\/\*[\s\S]*?\*\//g,'');
-  prueba('CSS del radar de Inicio: radar y leyenda lado a lado en el móvil, leyenda solo para el lector en escritorio',
-    !/\.ir-et\{display:none\}/.test(css)&&
-    /display:flex/.test(declaracionesCSS(cssSecciones,':root:not(.escritorio-relato) .ini-cab .rel-radar').join(';'))&&
-    // Sin min-width:0 la caja del radar ensanchaba la rejilla de la cabecera (a 320 × 720 la página se salía 24 px).
-    /(^|;)min-width:0(;|$)/.test(declaracionesCSS(cssSecciones,':root:not(.escritorio-relato) .ini-cab .rel-radar').join(';'))&&
-    /aspect-ratio:1\b/.test(declaracionesCSS(cssSecciones,':root:not(.escritorio-relato) .rel .ini-cab .rel-radar .inicio-radar').join(';'))&&
-    /clip-path:inset\(50%\)/.test(declaracionesCSS(cssSecciones,'.escritorio-relato .ir-leyenda').join(';'))&&
-    /white-space:nowrap/.test(declaracionesCSS(cssSecciones,'.ir-ley-nombre').join(';'))&&
-    // 320 × 568: el titular en tres líneas y la fecha sin crecer, para que «Ver las ofertas» quede sobre la barra de abajo.
-    /@media \(max-width:340px\) and \(max-height:700px\)\{\.ini-cab \.rel-portada-tit\{font-size:1\.375rem\}\}/.test(cssSecciones)&&
-    /@media \(max-width:359px\)\{[^@]*\.ini-cifra b\{font-size:1\.375rem\}[^@]*\.ini-cifra-fecha b\{font-size:1rem;/.test(cssSecciones));
+  prueba('el radar de Inicio conserva la píldora vacía con «0», atiende el movimiento reducido y sus píldoras tienen diana de 44 px',
+    (conCero.match(/<li class="ir-ley/g)||[]).length===6&&/ir-ley-cero"><button[^>]*data-ini-radar-cat="Materias primas"/.test(conCero)&&
+    /min-height:36px/.test(declaracionesCSS(cssSecciones,'.ir-ley button').join(';'))&&/inset:-5px 0/.test(declaracionesCSS(cssSecciones,'.ir-ley button::before').join(';'))&&
+    /white-space:nowrap/.test(declaracionesCSS(cssSecciones,'.ir-ley-nombre').join(';'))&&/\.ir-ley-cero \.ir-ley-n\{color:var\(--tx-3\)\}/.test(cssSecciones)&&
+    /matchMedia\('\(prefers-reduced-motion: reduce\)'\)[\s\S]{0,40}addEventListener==='function'\)mq\.addEventListener\('change'/.test(js));
   // Corrección (03/11), con el Inicio nuevo (04/11): Selección, aviso crítico y radar para el lector.
   const dc=s=>declaracionesCSS(css,s).join(';'),stop=vm.runInContext(`(()=>{const o={...EMI.find(x=>x.slug==='${sacada}')};
     o.avisos=[...(o.avisos||[]),{tono:'stop',texto:'AVISO_STOP'}];return {sel:enSeleccionOferta(o)}})()`,c);
-  const conNota=JSON.parse(vm.runInContext("JSON.stringify(ofertasInicio(cifrasInicio()).filter(o=>NOTAS_SELECCION[o.slug]).length)",c));
-  prueba('Ofertas de Inicio: tarjetas que encogen, del mismo ancho, con su nota propia y nunca una Selección con aviso crítico',
-    /min-width:0/.test(dc('.rel-tarjeta'))&&/grid-auto-columns:\d+%/.test(dc('.rel-tarjetas'))&&!stop.sel&&vm.runInContext(`enSeleccionOferta(EMI.find(x=>x.slug==='${sacada}'))`,c)===true&&
-    (p.obtiene('relNuevasLista').innerHTML.match(/<p class="rel-tarjeta-nota">[^<]+</g)||[]).length===conNota);
-  // La leyenda es la lista para el lector (13/11/2026): oye «Inmobiliario, 3 plataformas» una vez
-  // (el número a la vista va oculto y el SVG también); vive dentro del radar, que lleva a Plataformas.
+  prueba('nunca una Selección con aviso crítico',
+    !stop.sel&&vm.runInContext(`enSeleccionOferta(EMI.find(x=>x.slug==='${sacada}'))`,c)===true);
+  // La leyenda es la lista para el lector: oye «Inmobiliario, 3 plataformas» una vez (el número a la vista va oculto
+  // y el SVG también); lo que se elige se anuncia en la línea de debajo.
   prueba('radar: recuentos para el lector',
-    (p.obtiene('inicioRadarLista').innerHTML.match(/<span class="ir-ley-nombre">(?:Inmobiliario|Crédito|Tesoro|Acciones|Materias primas|Infraestructura)<\/span><span class="ir-ley-n" aria-hidden="true">(\d+)<\/span><span class="solo-lector">\1 plataformas?<\/span><\/li>/g)||[]).length===6&&
-    /<div class="rel-radar inicio-radar-caja" data-inicio-radar>\s*<svg class="inicio-radar" id="inicioRadar" viewBox="55 55 290 290" aria-hidden="true" focusable="false"><\/svg>\s*<ul class="ir-leyenda" id="inicioRadarLista" aria-label="Plataformas por tipo de activo"><\/ul>\s*<\/div>/.test(htmlInicio)&&
-    !/class="solo-lector" id="inicioRadarLista"/.test(htmlInicio)&&!/data-inicio-buscar/.test(htmlInicio));
+    (p.obtiene('inicioRadarLista').innerHTML.match(/<span class="ir-ley-n" aria-hidden="true">(\d+)<\/span><span class="solo-lector">\1 plataformas?<\/span><\/button><\/li>/g)||[]).length===6&&
+    /<svg class="inicio-radar" id="inicioRadar" viewBox="28 28 344 344" aria-hidden="true" focusable="false"><\/svg>/.test(htmlInicio)&&
+    /<ul class="ir-leyenda" id="inicioRadarLista" aria-label="Plataformas por tipo de activo"><\/ul>/.test(htmlInicio)&&/id="inicioRadarLee" aria-live="polite"/.test(htmlInicio));
 }
 {
   const p=pestanaCatalogo(),c=p.contexto,ampliado=snapshotLocalV2(c);
@@ -3816,7 +3786,8 @@ prueba('acceso y Perfil: casilla de 18 años, casilla de avisos del alta apagada
   const accesoHTML = lee('acceso.html');
   prueba(`la app de Android se enlaza por /android, sin el usuario de GitHub en la web (con él: ${[...conGithub, ...generadores].join(', ') || 'ninguno'})`,
     conGithub.length === 0 && generadores.length === 0 &&
-    accesoHTML.includes('<a href="/android" target="_blank" rel="noopener">Descubre la app para Android <span aria-hidden="true">↗</span></a>') &&
+    // Desde el 23/12/2026 el alta no empuja a descargar el APK: la dirección /android sigue valiendo.
+    !accesoHTML.includes('href="/android"') &&
     /^\/android +https:\/\/github\.com\/[^/\s]+\/RWAdar-downloads\/releases\/latest +302$/m.test(lee('_redirects')));
 }
 // Campana con número y «Notificaciones en este móvil» (12/11/2026): su inglés va en un diccionario
@@ -3871,7 +3842,7 @@ prueba('acceso y Perfil: casilla de 18 años, casilla de avisos del alta apagada
   // leídos»: la lista de Perfil se da por vista tras 1,5 s en pantalla (en Chromium, en
   // rwadar-acceso/campana-avisos-navegador.test.mjs).
   const cssPlano = css.replace(/\n\s*/g, '');
-  const campanaMovil = html.indexOf('id="movilAvisos"'), ayudaMovil = html.indexOf('data-movil-action="ayuda"'), descargaMovil = html.indexOf('class="movil-cabecera-accion movil-descarga"');
+  const campanaMovil = html.indexOf('id="movilAvisos"'), ayudaMovil = html.indexOf('data-movil-action="ayuda"');
   prueba('campana para todos: sin sesión cuenta los avisos publicados con su propia clave, junto al «?» y redonda, y sin «Marcar como leídos»',
     js.includes(" const CLAVE_LEIDOS_PUBLICOS='rwadar.avisos.leidos.publicos.v1';") &&
     /function modoCampana\(\)\{\n  if\(identidadConfirmada&&ses\)return AVISOS_BANDEJA_DISPONIBLE\?'cuenta':'';/.test(js) &&
@@ -3884,7 +3855,8 @@ prueba('acceso y Perfil: casilla de 18 años, casilla de avisos del alta apagada
     !/data-avisos-marcar|bandeja-marcar|Marcar como leídos<\/button>/.test(js + css + html) &&
     js.includes(' const VISTA_BANDEJA_MS=1500;') && /new IntersectionObserver\(entradas=>\{\n      if\(vistaBandeja\.obs!==obs\)return;/.test(js) &&
     js.includes('if(!vistaBandeja.obs)vistaBandeja.visible=true;') &&
-    campanaMovil > 0 && descargaMovil > campanaMovil && ayudaMovil > descargaMovil &&
+    // Sin «App Android» en la cabecera desde el 23/12/2026.
+    campanaMovil > 0 && ayudaMovil > campanaMovil && !/movil-descarga/.test(html) &&
     /\.movil-cabecera-accion\.movil-campana\{margin-right:47px\}/.test(cssPlano) &&
     /\.hdr-campana\{[^}]*border-radius:var\(--r-p\)/.test(cssPlano) &&
     /Sin cuenta, recuerda igual qué avisos publicados has visto en la campana/.test(privacidad.replace(/\s+/g, ' ')));
@@ -4239,12 +4211,14 @@ console.log('\n=== NOVEDADES DE RWADAR ===');
   const scriptsInicio = [...html.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*>/g)].map(m => m[1]);
   const scriptsPagina = [...pagina.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*>/g)].map(m => [m[1], /\bdefer\b/.test(m[0])]);
   marcadoEstricto('novedades-rwadar/index.html', pagina);
-  prueba('Inicio carga el modelo y la ventana (defer, antes del catálogo), su hoja y el hueco [data-novedades-producto="ventana"]',
+  // Desde el 23/12/2026 no salta ninguna ventana al entrar: el hueco es «avisos» (solo el recuadro para activar los avisos).
+  prueba('Inicio carga el modelo y el script de novedades (defer, antes del catálogo), su hoja y el hueco [data-novedades-producto="avisos"], sin ventana al entrar',
     scriptsInicio.indexOf('/assets/novedades-producto-modelo-20261112.js') >= 0 &&
     scriptsInicio.indexOf('/assets/novedades-producto-modelo-20261112.js') + 1 === scriptsInicio.indexOf('/assets/novedades-producto-20261112.js') &&
     scriptsInicio.indexOf('/assets/novedades-producto-20261112.js') < scriptsInicio.indexOf('/assets/catalogo-publico-20261022.js') &&
     html.includes('<link rel="stylesheet" href="/assets/novedades-producto-20261112.css">') &&
-    (html.match(/data-novedades-producto="ventana"/g) || []).length === 1);
+    (html.match(/data-novedades-producto="avisos"/g) || []).length === 1 && !/data-novedades-producto="ventana"/.test(html) &&
+    /if ?\(hueco[\s\S]{0,80}'ventana'/.test(lee('assets/novedades-producto-20261112.js')));
   prueba('/novedades-rwadar/ es una sección publicable, con su canonical, un h1, el detalle del archivo, la hoja y los scripts con defer',
     PAGINAS_SECCIONES.includes('novedades-rwadar/index.html') &&
     ['novedades-rwadar/index.html', 'datos/novedades-producto.json', 'assets/novedades-producto-modelo-20261112.js',
@@ -4519,11 +4493,14 @@ console.log('\n=== RWADAR ACADEMY ===');
   const conCuentaA = academy.acceso === 'cuenta';
   prueba('academy.json declara quién abre las lecciones y hoy es "cuenta"',
     academyMod.ACCESOS.join('|') === 'cuenta|publico' && conCuentaA);
-  prueba('el sitemap lleva el índice de la Academy y ninguna lección (van con cuenta)',
+  // La primera lección se lee sin cuenta (plan «Escalón 2», 23/12/2026); las demás siguen con cuenta.
+  const abiertasA = academy.abiertas;
+  prueba('hay una lección de muestra abierta y es la primera', abiertasA.length === 1 && abiertasA[0] === publicadasA[0].slug);
+  prueba('el sitemap lleva el índice de la Academy y solo la lección de muestra (las demás van con cuenta)',
     sitemapAcademy.includes('<loc>https://rwadar.app/academy/</loc>') &&
-    academy.lecciones.every(l => !sitemapAcademy.includes(`/academy/${l.slug}`)));
-  prueba('cada lección publicada lleva una sola etiqueta robots con noindex; el índice se indexa',
-    publicadasA.every(l => (paginaDe(l.slug).match(/<meta name="robots"[^>]*>/g) || []).join() === '<meta name="robots" content="noindex, nofollow">') &&
+    academy.lecciones.every(l => sitemapAcademy.includes(`/academy/${l.slug}</loc>`) === abiertasA.includes(l.slug)));
+  prueba('cada lección con cuenta lleva una sola etiqueta robots con noindex; el índice y la de muestra se indexan',
+    publicadasA.every(l => (paginaDe(l.slug).match(/<meta name="robots"[^>]*>/g) || []).join() === (abiertasA.includes(l.slug) ? '<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">' : '<meta name="robots" content="noindex, nofollow">')) &&
     indiceAcademy.includes('<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">'));
   const ldIndice = JSON.parse(indiceAcademy.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   prueba('los datos estructurados del índice no anuncian lecciones que no se indexan',
@@ -4533,9 +4510,9 @@ console.log('\n=== RWADAR ACADEMY ===');
   // En el índice, el que lleva a crear la cuenta es el recuadro del candado, justo bajo la
   // entradilla (revisión del 08/11/2026); la cabecera ya no repite el enlace.
   prueba('el índice y la portada dicen «Gratis con tu cuenta» y llevan a crear la cuenta, sin prometer lecciones que no hay',
-    textoIndice.includes('Gratis con tu cuenta') && textoIndice.includes('Las lecciones se abren con tu cuenta gratuita') &&
+    textoIndice.includes('Gratis con tu cuenta') && textoIndice.includes('La primera lección, sin cuenta. El resto, con tu cuenta gratuita') &&
     indiceAcademy.includes(`<a class="candado-boton candado-boton-p" href="${academyMod.ALTA_ACADEMY}">Crear cuenta gratis</a>`) && academyMod.ALTA_ACADEMY === '/acceso?volver=/academy/' &&
-    textoDe(bloqueAcademy).includes('Gratis con tu cuenta') && textoDe(bloqueAcademy).includes('Crea tu cuenta gratis para abrir las lecciones') &&
+    textoDe(bloqueAcademy).includes('Gratis con tu cuenta') && textoDe(bloqueAcademy).includes('Lee la primera sin cuenta y crea la tuya gratis para abrir el resto') &&
     textoDe(bloqueAcademy).includes(`${publicadasA.length} de ${academy.lecciones.length} lecciones disponibles`) &&
     !/\b9 lecciones (?:gratuitas|en 3 niveles)/.test(textoIndice + textoDe(bloqueAcademy)) &&
     !/lecciones gratuitas/i.test(indiceAcademy.match(/<meta name="description" content="([^"]+)"/)[1]));
@@ -4571,7 +4548,7 @@ console.log('\n=== RWADAR ACADEMY ===');
     !fs.readFileSync(path.join(publicado, 'baja.html'), 'utf8').includes('/assets/acceso-privado'));
   const workerPublicado = fs.readFileSync(path.join(publicado, '_worker.js'), 'utf8');
   prueba('el worker publicado lleva la puerta de la Academy con la lista cerrada de lecciones',
-    workerPublicado.includes('const academyRWAdar = Object.freeze(' + JSON.stringify({ acceso: 'cuenta', lecciones: publicadasA.map(l => l.slug).sort() }) + ');') &&
+    workerPublicado.includes('const academyRWAdar = Object.freeze(' + JSON.stringify({ acceso: 'cuenta', lecciones: publicadasA.map(l => l.slug).sort(), abiertas: abiertasA }) + ');') &&
     workerPublicado.includes('crearAccesoServidor({ academy: academyRWAdar })') &&
     pendientesA.every(l => !workerPublicado.includes(l.slug)));
   const codigoAcademy = lee('assets/academy-20261002.js');
@@ -4588,11 +4565,11 @@ console.log('\n=== RWADAR ACADEMY ===');
     }));
   // Candado de las lecciones sin cuenta (08/11/2026): índice y portada nacen bloqueados
   // y llevan la misma hoja y el mismo script, con huella; las lecciones no los cargan.
-  prueba('el publicado sale bloqueado por defecto en el índice y la portada, con la hoja y el script del candado con huella',
+  prueba('el publicado enseña las lecciones sin difuminar y el recuadro de la cuenta en el índice y la portada, con su hoja y su script con huella',
     ['academy/index.html', 'index.html'].every(nombre => {
       const salida = fs.readFileSync(path.join(publicado, ...nombre.split('/')), 'utf8');
       return salida.includes('<div class="candado" data-academy-candado data-estado="bloqueado">') &&
-        salida.includes('<div class="candado-contenido" data-academy-candado-contenido inert aria-hidden="true">') &&
+        salida.includes('<div class="candado-contenido" data-academy-candado-contenido>') && !/filter:blur/.test(lee('assets/academy-candado-20261108.css')) &&
         /\/assets\/academy-candado-20261108\.[0-9a-f]{12}\.css/.test(salida) && /\/assets\/academy-candado-20261108\.[0-9a-f]{12}\.js/.test(salida) &&
         !salida.includes('/assets/academy-candado-20261108.js"');
     }) && publicadasA.every(l => !fs.readFileSync(path.join(publicado, 'academy', `${l.slug}.html`), 'utf8').includes('academy-candado')));

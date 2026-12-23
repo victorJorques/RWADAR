@@ -488,6 +488,7 @@ function cargarAcademy() {
   const donde = 'academy.json';
   /* Quién abre las lecciones en la web: "cuenta" o "publico". El worker lo
      aplica (rwadar-acceso/compilar.cjs) y aquí cambian noindex, sitemap y textos. */
+  if (config.abiertas && !config.abiertas.every(slug => config.lecciones.some(l => l.slug === slug && l.estado === 'publicado'))) falla(donde, '"abiertas" nombra una lección que no está publicada');
   if (!ACCESOS.includes(config.acceso)) falla(donde, '"acceso" debe ser "cuenta" o "publico"');
   if (!Array.isArray(config.niveles) || !config.niveles.length) falla(donde, 'faltan los niveles');
   const ids = new Set(config.niveles.map(n => n.id));
@@ -551,7 +552,7 @@ function cargarAcademy() {
     }
     delete l.enlacesDeclarados;
   });
-  return { config, acceso: config.acceso, niveles: config.niveles, destinos: config.destinos, avisoComun: contexto.avisoComun, lecciones, avisos };
+  return { config, acceso: config.acceso, abiertas: config.abiertas || [], niveles: config.niveles, destinos: config.destinos, avisoComun: contexto.avisoComun, lecciones, avisos };
 }
 
 /* ------------------------------------------------------------------ */
@@ -689,7 +690,7 @@ ${extraMeta}<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${ICONO}">
 <script src="/assets/idioma-previo-20261104.js" data-idioma-en="/assets/idioma-en-20261022.js"></script>
 ${candado ? `<script src="${CANDADO_JS}"></script>\n` : ''}<link rel="stylesheet" href="${CSS}">
-${candado ? `<link rel="stylesheet" href="${CANDADO_CSS}">\n` : ''}<link rel="stylesheet" href="/assets/idioma-20261022.css">
+${candado ? `<link rel="stylesheet" href="${CANDADO_CSS}">\n` : ''}<link rel="stylesheet" href="/assets/idioma-20261022.css">${require('./rwadar-cabecera').ENLACE_CSS}${require('./rwadar-cabecera').ENLACE_JS}
 <script type="application/ld+json">
 ${JSON.stringify(jsonLd)}
 </script>
@@ -703,25 +704,27 @@ ${JSON.stringify(jsonLd)}
 /* Candado de las lecciones (petición de Víctor del 08/11/2026). Mismo HTML en
    el índice /academy/ y en el bloque de la portada; lo abre
    assets/academy-candado-20261108.js al confirmar la sesión. Nace BLOQUEADO:
-   sin script, o si la comprobación falla, las tarjetas siguen difuminadas, sin
-   poder pulsarse ni enfocarse (inert) y fuera del lector de pantalla
-   (aria-hidden); el lector oye solo el recuadro. Con "publico" no hay candado. */
+   el recuadro invita a crear la cuenta. Desde el 23/12/2026 (plan «Escalón 2»
+   de Víctor: «nada difuminado») el índice se ve entero y nítido, y las lecciones
+   de "abiertas" se leen sin cuenta; las demás las cierra el servidor, que manda a
+   /acceso y vuelve a la lección. Con "publico" no hay candado. */
 const CANDADO_SVG = '<svg class="candado-icono" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'
   + '<rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.6v2.4"/></svg>';
+const abierta = (academy, l) => academy.acceso !== 'cuenta' || (academy.abiertas || []).includes(l.slug);
 function htmlCandado(academy, { id, nivel, contenido }) {
   if (academy.acceso !== 'cuenta') return contenido;
   return `<div class="candado" data-academy-candado data-estado="bloqueado">
       <div class="candado-capa" data-academy-candado-capa>
         <section class="candado-caja" aria-labelledby="${id}Tit">
           ${CANDADO_SVG}
-          <h${nivel} class="candado-tit" id="${id}Tit">Las lecciones se abren con tu cuenta gratuita</h${nivel}>
+          <h${nivel} class="candado-tit" id="${id}Tit">La primera lección, sin cuenta. El resto, con tu cuenta gratuita</h${nivel}>
           <p class="candado-espera">Comprobando tu sesión…</p>
           <p class="candado-txt">Es gratis: solo necesitas un correo y una contraseña.</p>
           <p class="candado-acciones"><a class="candado-boton candado-boton-p" href="${esc(ALTA_ACADEMY)}">Crear cuenta gratis</a><a class="candado-boton candado-boton-s" href="${esc(ENTRAR_ACADEMY)}">Ya tengo cuenta: entrar</a></p>
           <p class="candado-error" data-academy-candado-error role="status"></p>
         </section>
       </div>
-      <div class="candado-contenido" data-academy-candado-contenido inert aria-hidden="true">
+      <div class="candado-contenido" data-academy-candado-contenido>
       ${contenido}
       </div>
     </div>`;
@@ -736,19 +739,7 @@ const MARCA_SVG = `<svg class="ac-marca-icono" width="32" height="32" viewBox="0
 
 function barraSuperior(activa) {
   return `<a class="ac-saltar" href="#contenido">Saltar al contenido</a>
-<header class="ac-cab">
-  <div class="ac-envoltura ac-cab-in">
-    <a class="ac-marca" href="/" aria-label="RWAdar, volver al radar">
-      ${MARCA_SVG}
-      <span class="ac-wm">RWA<span>dar</span></span><span class="ac-wm-sub">Academy</span>
-    </a>
-    <nav class="ac-cab-nav" aria-label="Secciones">
-      <a href="/academy/"${activa === 'academy' ? ' aria-current="page"' : ''}>Lecciones</a>
-      <a href="/#tool">Radar</a>
-      <a href="/#metodo">Método</a>
-    </nav>
-  </div>
-</header><div data-selector-idioma></div>`;
+${require('./rwadar-cabecera').cabecera({ activa: 'academy' })}<div data-selector-idioma></div>`;
 }
 
 function pieHtml() {
@@ -848,7 +839,7 @@ function paginaLeccion(academy, l) {
     tipoOg: 'article',
     jsonLd,
     extraMeta: `<meta property="article:published_time" content="${l.fechaPublicacion}">\n<meta property="article:modified_time" content="${l.revisionLegal}">\n<meta property="article:section" content="${esc(l.categoria)}">\n`,
-    robots: academy.acceso === 'cuenta' ? ROBOTS_CON_CUENTA : ROBOTS_INDEXABLE,
+    robots: abierta(academy, l) ? ROBOTS_INDEXABLE : ROBOTS_CON_CUENTA,
   })}
 <body class="ac-cuerpo-pagina">
 ${barraSuperior('leccion')}
@@ -975,7 +966,8 @@ function paginaIndice(academy) {
     const datos = `<span class="ac-tarjeta-num" aria-hidden="true">${dosCifras(l.modulo)}</span>
           <span class="ac-tarjeta-meta">Lección ${l.modulo} · ${esc(l.categoria)} · ${l.minutos} min</span>
           <span class="ac-tarjeta-tit">${esc(l.titulo)}</span>
-          <span class="ac-tarjeta-resumen">${esc(l.resumen)}</span>`;
+          <span class="ac-tarjeta-resumen">${esc(l.resumen)}</span>${conCuenta && l.estado === 'publicado' ? `
+          <span class="ac-tarjeta-acceso" data-academy-sin-cuenta>${abierta(academy, l) ? 'Ábrela sin cuenta' : 'Con cuenta gratuita'}</span>` : ''}`;
     if (l.estado !== 'publicado') {
       return `<li><div class="ac-tarjeta ac-tarjeta-pronto">
           ${datos}
@@ -1083,7 +1075,7 @@ function bloquePortada(academy) {
   const visibles = publicadas(academy);
   const niveles = academy.niveles.map((n, k) => {
     const items = academy.lecciones.filter(l => l.nivel === n.id).map(l => l.estado === 'publicado'
-      ? `<li><a href="${urlLeccion(l.slug)}"><span class="academia-num">${dosCifras(l.modulo)}</span><b>${esc(l.titulo)}</b><small>${esc(l.categoria)} · ${l.minutos} min</small></a></li>`
+      ? `<li><a href="${urlLeccion(l.slug)}"><span class="academia-num">${dosCifras(l.modulo)}</span><b>${esc(l.titulo)}</b><small>${esc(l.categoria)} · ${l.minutos} min</small>${academy.acceso === 'cuenta' ? `<small data-academy-sin-cuenta>${abierta(academy, l) ? 'Ábrela sin cuenta' : 'Con cuenta gratuita'}</small>` : ''}</a></li>`
       : `<li class="academia-pronto"><span class="academia-num">${dosCifras(l.modulo)}</span><b>${esc(l.titulo)}</b><small>Próximamente</small></li>`);
     return `<section class="academia-nivel" aria-labelledby="academiaNivel${k + 1}">
       <p class="academia-nivel-etiq">Nivel ${k + 1} · ${esc(n.lema)}</p>
@@ -1102,7 +1094,7 @@ function bloquePortada(academy) {
     ? `<p class="etiq" data-academy-sin-cuenta>Gratis con tu cuenta</p>
       <p class="etiq" data-academy-con-cuenta hidden>Lecciones desbloqueadas</p>
       <h3 id="academiaLeccionesTit">${visibles.length} de ${academy.lecciones.length} lecciones disponibles</h3>
-      <p data-academy-sin-cuenta>Cada nivel responde a una pregunta. Crea tu cuenta gratis para abrir las lecciones: un resumen de 30 segundos, un test corto y la fecha de la última revisión legal.</p>
+      <p data-academy-sin-cuenta>Cada nivel responde a una pregunta. Lee la primera sin cuenta y crea la tuya gratis para abrir el resto: un resumen de 30 segundos, un test corto y la fecha de la última revisión legal.</p>
       <p data-academy-con-cuenta hidden>Cada nivel responde a una pregunta. Ya puedes abrir todas las lecciones: un resumen de 30 segundos, un test corto y la fecha de la última revisión legal.</p>`
     : `<p class="etiq">${visibles.length} de ${academy.lecciones.length} lecciones disponibles</p>
       <h3 id="academiaLeccionesTit">${academy.lecciones.length} lecciones en ${academy.niveles.length} niveles</h3>
@@ -1144,7 +1136,7 @@ function bloqueSitemap(academy) {
   // Con cuenta, las lecciones (noindex) no van al sitemap: solo el índice.
   const urls = [
     `  <url>\n    <loc>${ORIGEN}/academy/</loc>\n    <lastmod>${ultima}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`,
-    ...(academy.acceso === 'cuenta' ? [] : visibles.map(l => `  <url>\n    <loc>${ORIGEN}${urlLeccion(l.slug)}</loc>\n    <lastmod>${l.revisionLegal}</lastmod>\n    <changefreq>yearly</changefreq>\n    <priority>0.6</priority>\n  </url>`)),
+    ...(visibles.filter(l => abierta(academy, l)).map(l => `  <url>\n    <loc>${ORIGEN}${urlLeccion(l.slug)}</loc>\n    <lastmod>${l.revisionLegal}</lastmod>\n    <changefreq>yearly</changefreq>\n    <priority>0.6</priority>\n  </url>`)),
   ];
   return `  <!-- academy:ini · generado por rwadar-academy.js -->\n${urls.join('\n')}\n  <!-- academy:fin -->`;
 }
@@ -1276,7 +1268,6 @@ function comprobarLeccionesPublicadas(directorio, academy = cargarAcademy()) {
   const leer = relativa => {
     try { return fs.readFileSync(path.join(directorio, ...relativa.split('/')), 'utf8'); } catch { return null; }
   };
-  const robots = academy.acceso === 'cuenta' ? ROBOTS_CON_CUENTA : ROBOTS_INDEXABLE;
   const conHuella = ruta => {
     const punto = ruta.lastIndexOf('.');
     return new RegExp(ruta.slice(0, punto).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\.[0-9a-f]{12}\\.' + ruta.slice(punto + 1));
@@ -1286,7 +1277,7 @@ function comprobarLeccionesPublicadas(directorio, academy = cargarAcademy()) {
   /* Con cuenta, el índice sale BLOQUEADO por defecto (candado del 08/11/2026):
      las tarjetas, inert y aria-hidden; la hoja y el script del candado, con huella. */
   else if (academy.acceso === 'cuenta' && (!indice.includes('<div class="candado" data-academy-candado data-estado="bloqueado">') ||
-      !indice.includes('<div class="candado-contenido" data-academy-candado-contenido inert aria-hidden="true">') ||
+      !indice.includes('<div class="candado-contenido" data-academy-candado-contenido>') ||
       !conHuella(CANDADO_CSS).test(indice) || !conHuella(CANDADO_JS).test(indice))) {
     fallos.push('academy/index.html no sale bloqueado por defecto (falta el candado, su hoja o su script con huella)');
   }
@@ -1298,7 +1289,7 @@ function comprobarLeccionesPublicadas(directorio, academy = cargarAcademy()) {
       [`data-academy-leccion="${l.slug}"`, 'su marca de lección'],
       [`<h1>${esc(l.titulo)}</h1>`, 'su título'],
       [`<link rel="canonical" href="${ORIGEN}${urlLeccion(l.slug)}">`, 'su URL canónica'],
-      [`<meta name="robots" content="${robots}">`, `robots «${robots}»`],
+      [`<meta name="robots" content="${abierta(academy, l) ? ROBOTS_INDEXABLE : ROBOTS_CON_CUENTA}">`, 'su etiqueta robots'],
       [`Contenido revisado el <time datetime="${l.revisionLegal}">${fechaLarga(l.revisionLegal)}</time>`, 'su fecha de revisión legal'],
     ]) if (!pagina.includes(texto)) fallos.push(`${nombre}: falta ${que}`);
     if ((pagina.match(/<meta name="robots"/g) || []).length !== 1) fallos.push(`${nombre}: lleva más de una etiqueta robots`);

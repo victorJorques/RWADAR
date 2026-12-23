@@ -656,5 +656,12 @@
     // idioma-web carga después (defer, en orden): se pinta con el idioma ya leído.
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => iniciarPagina(raizPagina), { once: true });
     else iniciarPagina(raizPagina);
-  } else if (document.querySelector('[data-novedades-producto="ventana"]')) { iniciarVentana(); iniciarAvisos(); }
+  } else {
+    /* Desde el 23/12/2026 (plan del Escalón 2: «nada que tape la portada al entrar») index.html pone «avisos»: la
+       ventana con lo nuevo ya no salta sola; lo nuevo está en Perfil › Novedades de RWAdar y en el pie. Con
+       «ventana» vuelve a salir una vez por versión. */
+    const hueco = document.querySelector('[data-novedades-producto="ventana"],[data-novedades-producto="avisos"]');
+    if (hueco && hueco.dataset.novedadesProducto === 'ventana') iniciarVentana();
+    if (hueco) iniciarAvisos();
+  }
 })();

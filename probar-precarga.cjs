@@ -173,13 +173,13 @@ prueba('el contenido de las lecciones de la base sellada se valida aunque produc
       assert.throws(()=>validarBase(base,recalcular()),new RegExp('Lecciones de la Academy incompletas en la base: '+ruta.replace(/[.]/g,'\\.')),cambio);
     }finally{fs.writeFileSync(p,original);}
   }
-  // Candado del índice (revisión del 08/11/2026): sin sesión, academy/index.html llega
-  // bloqueado. Si la base sellada lo trae abierto, sin inert o sin el script con huella,
-  // validarBase lo rechaza aunque el sello se recalcule.
+  // Recuadro de la cuenta del índice: sin sesión, academy/index.html llega con él a la vista y con las
+  // lecciones legibles (desde el 23/12/2026 no se tapan). Si la base sellada lo trae sin el recuadro, con
+  // las lecciones tapadas o sin el script con huella, validarBase lo rechaza aunque el sello se recalcule.
   const rutaIndice='academy/index.html', pIndice=path.join(base,rutaIndice), indiceOriginal=fs.readFileSync(pIndice,'utf8');
   for(const [cambio,mutado] of [
     ['abierto por defecto',indiceOriginal.replace('data-academy-candado data-estado="bloqueado"','data-academy-candado data-estado="abierto"')],
-    ['contenido sin inert ni aria-hidden',indiceOriginal.replace(' data-academy-candado-contenido inert aria-hidden="true">',' data-academy-candado-contenido>')],
+    ['lecciones tapadas con inert y aria-hidden',indiceOriginal.replace(' data-academy-candado-contenido>',' data-academy-candado-contenido inert aria-hidden="true">')],
     ['sin el script del candado con huella',indiceOriginal.replace(/<script src="\/assets\/academy-candado-20261108\.[0-9a-f]{12}\.js"><\/script>\n?/,'')],
   ]) {
     assert.notEqual(mutado,indiceOriginal,cambio);

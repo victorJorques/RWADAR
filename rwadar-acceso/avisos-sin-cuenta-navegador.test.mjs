@@ -114,7 +114,9 @@ function simular(cfg) {
   Object.defineProperty(sw, 'controller', { get: () => registro.active, configurable: true });
 }
 
-async function abrir(navegador, local, { dispositivo = 'Pixel 7', viewport = null, cfg = {}, ruta = '/' } = {}) {
+// ventana: desde el 23/12/2026 Inicio no abre la ventana de novedades (hueco «avisos»); la ventana sigue
+// en el código y se prueba con su hueco, puesto en el HTML que recibe el navegador.
+async function abrir(navegador, local, { dispositivo = 'Pixel 7', viewport = null, cfg = {}, ruta = '/', ventana = false } = {}) {
   const opciones = { ...playwright.devices[dispositivo], ...(viewport ? { viewport } : {}), serviceWorkers: 'block' };
   delete opciones.defaultBrowserType;
   const contexto = await navegador.newContext(opciones);
@@ -123,7 +125,11 @@ async function abrir(navegador, local, { dispositivo = 'Pixel 7', viewport = nul
     if (u.origin !== ORIGEN) return r.abort();
     const cabeceras = { ...r.request().headers() };
     if (cabeceras.origin) cabeceras.origin = local.url;
-    try { await r.fulfill({ response: await r.fetch({ url: local.url + u.pathname + u.search, headers: cabeceras }) }); }
+    try {
+      const response = await r.fetch({ url: local.url + u.pathname + u.search, headers: cabeceras });
+      if (ventana && u.pathname === '/') await r.fulfill({ response, body: (await response.text()).replace('data-novedades-producto="avisos"', 'data-novedades-producto="ventana"') });
+      else await r.fulfill({ response });
+    }
     catch { await r.abort().catch(() => {}); }
   });
   await contexto.addInitScript(simular, { claves: [SUS, SUS2], clave: CLAVE, ...cfg });
@@ -405,7 +411,7 @@ test('en Chromium: ventana de novedades sin sesión: el recuadro arriba y a la v
     for (const [dispositivo, ancho, alto] of [['iPhone 13', 390, 664], ['Pixel 7', 360, 640]]) {
       // En el iPhone, con la web instalada (simulada): si no, el recuadro lleva a los pasos.
       const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { dispositivo, viewport: { width: ancho, height: alto },
-        cfg: { persona: true, standalone: dispositivo === 'iPhone 13' } });
+        ventana: true, cfg: { persona: true, standalone: dispositivo === 'iPhone 13' } });
       await pagina.waitForSelector('#novedadesDialogo[open] [data-nov-recordatorio]', { timeout: 20000 });
       await pagina.waitForTimeout(200);
       const v = await pagina.evaluate(LEER_RECUADRO);
@@ -433,7 +439,7 @@ test('en Chromium: ventana de novedades sin sesión: el recuadro arriba y a la v
     }
     // iPhone 13 sin instalar: el botón lleva a los pasos de añadirla a la pantalla de inicio.
     {
-      const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { dispositivo: 'iPhone 13', cfg: { persona: true } });
+      const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { dispositivo: 'iPhone 13', ventana: true, cfg: { persona: true } });
       await pagina.waitForSelector('#novedadesDialogo[open] [data-nov-recordatorio]', { timeout: 20000 });
       const v = await pagina.evaluate(LEER_RECUADRO);
       assert.equal(v.modo, 'instalar');
@@ -451,7 +457,7 @@ test('en Chromium: ventana de novedades sin sesión: el recuadro arriba y a la v
     escenario = { activo: false };
     {
       const otro = await arrancarWorkerLocal({ raiz: path.join(RAIZ, 'rwadar-site'), puerto: 0, responder });
-      const { contexto, pagina, errores, rastro } = await abrir(navegador, otro, { viewport: { width: 360, height: 640 }, cfg: { persona: true } });
+      const { contexto, pagina, errores, rastro } = await abrir(navegador, otro, { viewport: { width: 360, height: 640 }, ventana: true, cfg: { persona: true } });
       await pagina.waitForSelector('#novedadesDialogo[open] [data-nov-recordatorio]', { timeout: 20000 });
       const v = await pagina.evaluate(LEER_RECUADRO);
       assert.deepEqual([v.modo, v.etiqueta], ['perfil', 'A']);
@@ -474,7 +480,7 @@ test('en Chromium: ventana de novedades sin sesión: el recuadro arriba y a la v
 // oscura, con el número de avisos publicados que este navegador no ha visto. Abrirla es verlos (como un
 // chat de WhatsApp): el número baja a 0 y se guarda en rwadar.avisos.leidos.publicos.v1, y los puntos
 // de «Sin leer» se quedan mientras la lista siga abierta. «Borrar lo guardado aquí» lo olvida.
-test('en Chromium: sin sesión, la campana junto al «?» cuenta los avisos publicados, abrirla es verlos y «Borrar lo guardado aquí» lo olvida', { skip: sinNavegador, timeout: 240000 }, async () => {
+test('en Chromium: sin sesión, la campana arriba a la derecha cuenta los avisos publicados, abrirla es verlos y «Borrar lo guardado aquí» lo olvida', { skip: sinNavegador, timeout: 240000 }, async () => {
   if (CAPTURAS) fs.mkdirSync(CAPTURAS, { recursive: true });
   escenario = { recientes: [aviso(4), aviso(3, { tipo: 'ofertas' }), aviso(2)] };
   const local = await arrancarWorkerLocal({ raiz: path.join(RAIZ, 'rwadar-site'), puerto: 0, responder });
@@ -484,15 +490,13 @@ test('en Chromium: sin sesión, la campana junto al «?» cuenta los avisos publ
     const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { viewport: { width: 390, height: 844 } });
     await pagina.waitForFunction(() => { const n = document.getElementById('movilAvisosN'); return !document.getElementById('movilAvisos').hidden && !n.hidden && n.textContent === '3'; }, null, { timeout: 15000 });
     const cabecera = await pagina.evaluate(() => {
-      const b = document.getElementById('movilAvisos'), a = document.querySelector('[data-movil-action="ayuda"]');
-      const rb = b.getBoundingClientRect(), ra = a.getBoundingClientRect(), eb = getComputedStyle(b), ea = getComputedStyle(a);
-      return { aria: b.getAttribute('aria-label'), hueco: Math.round(ra.left - rb.right), mismaFila: Math.abs(ra.top - rb.top) < 1,
-        tamano: [rb.width, rb.height], tamanoAyuda: [ra.width, ra.height], mismoRadio: eb.borderRadius === ea.borderRadius,
-        mismoFondo: eb.backgroundColor === ea.backgroundColor, ayudaALaDerecha: ra.right <= innerWidth && innerWidth - ra.right <= 24,
+      const b = document.getElementById('movilAvisos'), a = document.querySelector('.movil-cabecera-ajustes');
+      const rb = b.getBoundingClientRect(), ra = a.getBoundingClientRect(), eb = getComputedStyle(b);
+      return { aria: b.getAttribute('aria-label'), hueco: Math.round(rb.left - ra.right), mismaFila: Math.abs(ra.top + ra.height / 2 - rb.top - rb.height / 2) < 1,
+        tamano: [rb.width, rb.height], redonda: eb.borderRadius !== '0px', aLaDerecha: rb.right <= innerWidth && innerWidth - rb.right <= 24,
         sinDesborde: document.documentElement.scrollWidth <= innerWidth, trazo: b.querySelector('svg').getAttribute('stroke') };
     });
-    assert.deepEqual(cabecera, { aria: 'Avisos, 3 sin leer', hueco: 3, mismaFila: true, tamano: [44, 44], tamanoAyuda: [44, 44], mismoRadio: true,
-      mismoFondo: true, ayudaALaDerecha: true, sinDesborde: true, trazo: 'currentColor' });
+    assert.deepEqual(cabecera, { aria: 'Avisos, 3 sin leer', hueco: 6, mismaFila: true, tamano: [44, 44], redonda: true, aLaDerecha: true, sinDesborde: true, trazo: 'currentColor' });
     assert.equal(rpc(local, 'avisos_publicos').length, 1, 'una sola lectura de los avisos publicados');
     assert.equal(rpc(local, 'mis_avisos_recientes').length, 0, 'nada de ninguna cuenta');
     assert.ok((await rastro()).some(x => x[0] === 'sw' && x[1] === 'avisos-pendientes' && x[2] === 3), 'el service worker sabe el número');

@@ -84,7 +84,7 @@ function paginaIngles(nombre, html, enIngles, traductor) {
   empezarPagina();
   const rutaEs = rutaPublica(nombre), rutaEn = '/en' + rutaEs;
   const enlaceEn = ruta => enIngles.has(ruta) ? '/en' + ruta : ruta;
-  let salida = '';
+  let salida = ''; let enlaceIdioma = false;
   const trozos = html.split(/(<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>|<[^>]+>)/);
   for (const trozo of trozos) {
     if (!trozo) continue;
@@ -134,6 +134,10 @@ function paginaIngles(nombre, html, enIngles, traductor) {
         const ruta = '/' + decodeURIComponent(r);
         return enIngles.has(ruta) ? 'https%3A%2F%2Frwadar.app%2Fen%2F' + r : m;
       });
+      // Los botones de idioma de la cabecera: aquí son enlaces, porque la página ya está traducida.
+      if (/^<button type="button" data-elegir-idioma="es"/.test(tag)) { salida += '<a href="' + rutaEs + '" hreflang="es" lang="es" translate="no" aria-label="Español">'; enlaceIdioma = true; continue; }
+      if (/^<button type="button" data-elegir-idioma="en"/.test(tag)) { salida += '<a href="' + rutaEn + '" hreflang="en" lang="en" translate="no" aria-label="English" aria-current="true">'; enlaceIdioma = true; continue; }
+      if (enlaceIdioma && tag === '</button>') { salida += '</a>'; enlaceIdioma = false; continue; }
       // En vez del selector del navegador, un enlace fijo a la versión en castellano.
       if (tag === '<div data-selector-idioma>') {
         tag = '<div class="idioma-enlace"><a href="' + rutaEs + '" hreflang="es" lang="es">Leer en español</a>';

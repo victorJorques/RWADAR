@@ -65,6 +65,8 @@ const PAGINAS_HTML = ['index.html', 'privacidad.html', 'transparencia-comercial.
   'baja.html', ...PAGINAS_SECCIONES, ...PAGINAS_ACADEMY, ...PAGINAS_FICHAS.filter(nombre => nombre.endsWith('.html')),
   // Índices de ofertas y plataformas (06/12/2026): no son fichas, pero sí páginas propias.
   'ofertas/index.html', 'plataformas/index.html',
+  // Guías, España, otros países, comparador… (23/12/2026).
+  ...require('./rwadar-paginas').PAGINAS,
   // Fichas en inglés (/en/, 06/12/2026).
   ...require('./rwadar-fichas-en').leerManifiesto()];
 const SALIDA = path.join(__dirname, 'rwadar-publicado');
@@ -298,7 +300,9 @@ if (scriptsPropios.filter(s => s[1] === rutaCatalogo).length !== 1 ||
       // Disponibilidad por país (27/11/2026): el motor y el país del usuario, antes del comportamiento.
       '/assets/disponibilidad-pais-20261127.js','/assets/pais-usuario-20261127.js',
       // Compartir una ficha (01/12/2026): WhatsApp, correo y copiar enlace.
-      '/assets/compartir-20261201.js'])) {
+      '/assets/compartir-20261201.js',
+      // Buscador y menú de la cabecera única (23/12/2026).
+      '/assets/cabecera-20261223.js'])) {
   console.error('ERROR: el snapshot único del catálogo debe cargar con defer antes del comportamiento.');
   process.exit(1);
 }

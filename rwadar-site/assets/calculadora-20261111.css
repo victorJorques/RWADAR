@@ -71,7 +71,7 @@
 @media (forced-colors:active){.ci-opcion:has(input:checked){outline:2px solid Highlight}}
 
 /* «Usa la rentabilidad de una oferta» */
-.ci-ofertas{display:grid;gap:8px}
+.ci-ofertas>:not(summary){margin-top:8px}
 .ci-ofertas[hidden]{display:none}
 .ci-ofertas-lista{display:grid;gap:8px;margin:0;padding:0;list-style:none}
 .ci-oferta{display:flex;align-items:stretch;gap:6px;min-width:0}
@@ -187,3 +187,15 @@
    salía rota, con doble trazo al abrir. */
 .calc-ini :is(.ci-afinar,.ci-cuenta)>summary::after{content:'+';content:'+' / '';width:auto;height:auto;border:0;transform:none;transition:none}
 .calc-ini :is(.ci-afinar,.ci-cuenta)[open]>summary::after{content:'−';content:'−' / '';transform:none}
+
+/* Inicio en el móvil (23/12/2026, portada corta): el resultado y los tres números; el resto, con «Más opciones y gráfico». */
+.ci-mas{display:none}
+.ci-resto{display:grid;gap:16px;min-width:0}
+@media (max-width:767px){
+  .ci-mas{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 12px;border:1px solid var(--linea);border-radius:22px;background:none;color:var(--tx);font:600 .9375rem/1.2 var(--body);cursor:pointer}
+  .ci-mas:focus-visible{outline:2px solid var(--senal);outline-offset:2px}
+  .calc-ini:not(.ci-abierta) :is(.ci-resto,.ci-extra){display:none}
+  .calc-ini .ci-titular{font-size:1.25rem}
+  .calc-ini .ci-detalle{font-size:.9375rem}
+  .calc-ini .ci-datos{gap:12px;padding:16px}
+}

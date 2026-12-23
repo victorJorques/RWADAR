@@ -109,12 +109,12 @@ test('en Chromium: «¿Quieres colaborar con nosotros?» al final de Inicio (390
       const movil = ancho < 768;
       if (movil) { await pagina.click('#movilTabInicio'); await pagina.waitForTimeout(300); }
 
-      // Inicio: después de Aprende y justo antes del pie legal (en escritorio el pie no sale).
+      // Inicio: después de las redes (al final desde el 23/12/2026) y justo antes del pie legal (en escritorio el pie no sale).
       const inicio = await verBloque(pagina, 'inicio', `inicio-final-${ancho}x${alto}.png`);
       assert.equal(inicio.siguiente, 'ini-pie');
       assert.equal(await pagina.evaluate(() => {
         const s = document.querySelector('section.colabora[data-colabora="inicio"]');
-        return s.previousElementSibling && s.previousElementSibling.classList.contains('ini-aprende');
+        return s.previousElementSibling && s.previousElementSibling.id === 'iniRedes';
       }), true);
 
       if (movil) {

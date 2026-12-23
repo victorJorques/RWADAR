@@ -58,26 +58,36 @@ const Favoritos=(function(){
  const oyentes=new Set();
  let datos={empresas:[],ofertas:[]},identidad=null;
  const uid=()=>typeof window!=='undefined'&&window.RWADAR_ACCESO?.usuario()?.id||null;
- const claveCuenta=()=>{const id=uid();return id?CLAVE+':'+id:null;};
+ /* Sin cuenta también se guarda (plan «Escalón 2», 23/12/2026), en su propia clave de este navegador. Al entrar,
+    lo guardado como invitado pasa a la cuenta y la clave de invitado se borra: no se pierde ni se queda para otro. */
+ const INVITADO=CLAVE+':invitado';
+ const claveCuenta=()=>{const id=uid();return id?CLAVE+':'+id:INVITADO;};
+ const lee=clave=>{const j=JSON.parse(localStorage.getItem(clave)||'null');
+  return j&&typeof j==='object'?{empresas:limpia(j.empresas),ofertas:limpia(j.ofertas)}:{empresas:[],ofertas:[]};};
  const limpia=lista=>Array.isArray(lista)
   ?[...new Set(lista.filter(x=>typeof x==='string'&&x.length>0&&x.length<=160))].slice(0,MAX):[];
  function leer(){
   try{
-   identidad=uid();const clave=claveCuenta();
-   const j=JSON.parse(clave?localStorage.getItem(clave)||'null':'null');
-   datos=j&&typeof j==='object'?{empresas:limpia(j.empresas),ofertas:limpia(j.ofertas)}:{empresas:[],ofertas:[]};
+   identidad=uid();datos=lee(claveCuenta());
+   if(identidad){
+    const invitado=lee(INVITADO);
+    if(invitado.empresas.length||invitado.ofertas.length){
+     for(const tipo of ['empresas','ofertas'])datos[tipo]=limpia([...invitado[tipo],...datos[tipo]]);
+     localStorage.setItem(claveCuenta(),JSON.stringify(datos));localStorage.removeItem(INVITADO);
+    }
+   }
   }catch(e){datos={empresas:[],ofertas:[]};}
  }
  function avisarCambio(){oyentes.forEach(f=>{try{f();}catch(e){}});}
- function guardar(){try{const clave=claveCuenta();if(clave)localStorage.setItem(clave,JSON.stringify(datos));}catch(e){}}
+ function guardar(){try{localStorage.setItem(claveCuenta(),JSON.stringify(datos));}catch(e){}}
  function alternar(tipo,clave){
-  if(uid()!==identidad)leer();if(!uid())return false;
+  if(uid()!==identidad)leer();
   if(!Object.hasOwn(datos,tipo)||typeof clave!=='string'||!clave)return false;
   const i=datos[tipo].indexOf(clave);
   if(i>=0)datos[tipo].splice(i,1);else datos[tipo]=[clave,...datos[tipo]].slice(0,MAX);
   guardar();avisarCambio();return i<0;
  }
- function borrar(){datos={empresas:[],ofertas:[]};try{const clave=claveCuenta();if(clave)localStorage.removeItem(clave);}catch(e){}avisarCambio();}
+ function borrar(){datos={empresas:[],ofertas:[]};try{localStorage.removeItem(claveCuenta());}catch(e){}avisarCambio();}
  if(typeof localStorage!=='undefined')leer();
  if(typeof window!=='undefined'&&window.addEventListener)
   window.addEventListener('storage',e=>{if(e.key===claveCuenta()){leer();avisarCambio();}});
@@ -100,7 +110,6 @@ if(typeof document!=='undefined'&&document.addEventListener&&typeof fetch!=='und
   const b=e.target&&e.target.closest&&e.target.closest('[data-guardar-oferta]');
   if(!b)return;
   e.preventDefault();
-  if(window.RWADAR_ACCESO&&!window.RWADAR_ACCESO.usuario()){window.RWADAR_ACCESO.entrar();return;}
   const slug=b.dataset.guardarOferta,ahora=Favoritos.alternar('ofertas',slug);
   document.querySelectorAll('[data-guardar-oferta]').forEach(x=>{
    if(x.dataset.guardarOferta!==slug||x.closest('#perfilOfertas'))return;
@@ -196,11 +205,11 @@ const portadaEsIlustrativa=p=>PORTADAS_GENERADAS_MOVIL.has(p.n);
    tonos oscuros desaparecen. Estos seis están elegidos por separación de
    matiz y todos tienen luz suficiente para leerse a 8 px de diámetro. */
 const CATMETA={
- "Inmobiliario":{c:"#F2B23C",ic:'<path d="M3 10.5L12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>'},
+ "Inmobiliario":{c:"#E8A24A",ic:'<path d="M3 10.5L12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>'},
  "Crédito privado":{c:"#5B8CFF",ic:'<path d="M3 7h18v11H3z"/><circle cx="12" cy="12.5" r="2.6"/>'},
- "Tesoro y fondos":{c:"#32C9F5",ic:'<path d="M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 9l9-5 9 5z"/>'},
- "Acciones y capital privado":{c:"#B583FF",ic:'<path d="M4 18l5-5 3.5 3.5L20 8"/><path d="M15 8h5v5"/>'},
- "Materias primas":{c:"#FF8A5B",ic:'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>'},
+ "Tesoro y fondos":{c:"#4CC9E8",ic:'<path d="M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 9l9-5 9 5z"/>'},
+ "Acciones y capital privado":{c:"#A78BFA",ic:'<path d="M4 18l5-5 3.5 3.5L20 8"/><path d="M15 8h5v5"/>'},
+ "Materias primas":{c:"#F08A6B",ic:'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>'},
  "Infraestructura":{c:"#9AA6BF",ic:'<circle cx="6" cy="18" r="2.4"/><circle cx="18" cy="18" r="2.4"/><circle cx="12" cy="6" r="2.4"/><path d="M12 8.4v3.2M10.3 13.2L7.4 16M13.7 13.2L16.6 16"/>'},
 };
 /* Nombre corto para chips y casillas del móvil: «Acciones y capital privado»
@@ -1491,7 +1500,7 @@ function filtraDesdeRadar(cat){
 
 let S2={cat:"",reg:"",acc:"",tic:"",q:"",view:"grid",ord:"nuevas"};
 let compare=[];
-const LIMITE_MOVIL_RESULTADOS=6;
+const LIMITE_MOVIL_RESULTADOS=6,LIMITE_ESCRITORIO_RESULTADOS=12;
 let movilResultadosExpandidos=false;
 let movilFiltrosAbiertos=false;
 
@@ -1538,11 +1547,13 @@ function actualizarResultadosMoviles(total){
  const filtrando=hayFiltrosPlataformas();
  const todos=movilResultadosExpandidos||filtrando||S2.view!=='grid';
  g.classList.toggle('movil-resultados-abiertos',todos);
- b.hidden=S2.view!=='grid'||filtrando||total<=LIMITE_MOVIL_RESULTADOS;
+ b.hidden=S2.view!=='grid'||filtrando||total<=(typeof matchMedia==='function'&&matchMedia('(min-width:768px)').matches?LIMITE_ESCRITORIO_RESULTADOS:LIMITE_MOVIL_RESULTADOS);
  b.setAttribute('aria-expanded',movilResultadosExpandidos?'true':'false');
+ /* En tableta y escritorio se ven 12 (23/12/2026: la portada llegaba a 63.000 px de alto). */
+ const ancha=typeof matchMedia==='function'&&matchMedia('(min-width:768px)').matches,limite=ancha?LIMITE_ESCRITORIO_RESULTADOS:LIMITE_MOVIL_RESULTADOS;
  b.textContent=movilResultadosExpandidos
-  ?'Mostrar solo 6'
-  :'Ver '+(total-LIMITE_MOVIL_RESULTADOS)+' más';
+  ?'Mostrar solo '+limite
+  :'Ver '+(total-limite)+' más';
 }
 function alternarResultadosMoviles(){
  movilResultadosExpandidos=!movilResultadosExpandidos;
@@ -1861,9 +1872,10 @@ const emisionValida=e=>e&&typeof e==='object'&&String(e.t||'').trim()&&
  String(e.pl||'').trim()&&Object.hasOwn(CATMETA,String(e.cat||''))&&urlHttps(e.url)&&
  /^\d{4}-\d{2}-\d{2}$/.test(String(e.ver||''));
 
-/* Orden de Ofertas (26/11/2026, orden de Víctor: «pon las nuevas en primera portada tanto en inicio como en ofertas»):
-   por defecto, las más nuevas primero (fecha de alta). Sin catálogo V2 no hay fechas de alta y se vuelve a «cierra». */
-let emiOrden='nuevas',emiCat='',emiColeccion='principales';
+/* Ofertas (23/12/2026, documento de Víctor, «Escalón 2» § 2): se abre en «Para ti», agrupadas por si puedes
+   contratarlas en tu país (disponibles, con requisitos, sin confirmar; las no disponibles, plegadas al final) y,
+   dentro de cada grupo, la revisión más reciente. «Todo el radar» las enseña seguidas, sin agrupar. */
+let emiOrden='parati',emiCat='',emiColeccion='principales',emiVista='parati',emiMin=0;
 function emisionesVisibles(){
  const estados=new Set(['abierta','programada','en_estudio']);
  const actuales=EMI.filter(emisionValida).filter(e=>estados.has(e.est||'abierta')).filter(e=>{const d=diasHasta(e.cierra);return d===null||d>=0});
@@ -1935,34 +1947,30 @@ function pintarEmisiones(){
   const seleccion=catalogo.filter(o=>o.coleccion===emiColeccion),coincidencias=seleccion.filter(coincideOfertaLocal);
   const recuento=coincidencias.length+' de '+seleccion.length+' '+({principales:'principales',secundario:'en reventa',en_camino:'próximas'}[emiColeccion]);
   if(estado){estado.textContent=recuento;estado.classList.toggle('hay-ofertas',coincidencias.length>0)}
-  /* Como en la app: una pestaña por colección y se ve una cada vez. */
-  const cuantas=c=>catalogo.filter(o=>o.coleccion===c).length;
   if(caja.dataset)caja.dataset.coleccion=emiColeccion;
-  const pestanas=document.getElementById('emiColecciones');
-  if(pestanas){pestanas.hidden=false;pestanas.innerHTML=
-   [['principales','Principales'],['secundario','Reventa'],['en_camino','Próximas']].map(([c,t])=>
-    '<button type="button" role="tab" data-emi-coleccion="'+c+'" class="'+(emiColeccion===c?'on':'')+'" aria-selected="'+(emiColeccion===c)+'">'+t+' <em>'+cuantas(c)+'</em></button>').join('');}
-  const movil=vistaMovilOfertas(),elegidas=movil&&emiOrden!=='nuevas'?visibles.filter(enSeleccionOferta):[];
-  const resto=visibles.filter(o=>!elegidas.includes(o));
-  /* Móvil: primero la Selección (las que cumplen las cinco comprobaciones) y
-     después el resto, cada bloque en el orden del selector. Con «Más nuevas
-     primero», una sola lista: la más nueva arriba. */
-  /* Sin resultados por la búsqueda: lo dice y ofrece borrarla (QA móvil 04/11/2026). */
-  const filas=!visibles.length?(emiBusquedaLocal?'<div class="emis-vacio"><h3>Ninguna oferta coincide con «'+escHtml(emiBusquedaLocal)+'»</h3><p>Prueba con otra palabra o borra la búsqueda.</p>'+
+  pintarResumenOfertas(catalogo,principales);pintarMandosOfertas(catalogo);
+  const w=paisWeb(),pais=nombrePaisUsuario(),hayFiltros=!!(emiCat||emiBusquedaLocal||emiMin||emiTipoLocal!=='todos'||w&&w.soloAccesibles&&w.soloAccesibles());
+  const tarjetas=(lista,nivel=4)=>'<div class="of2-rejilla">'+lista.map(o=>tarjetaOfertaLocal(o,{nivel})).join('')+'</div>';
+  /* Sin resultados: qué pasa y cómo salir, nunca una lista en blanco (0.4). */
+  let filas='';
+  if(!visibles.length)filas=emiBusquedaLocal?'<div class="emis-vacio"><h3>Ninguna oferta coincide con «'+escHtml(emiBusquedaLocal)+'»</h3><p>Prueba con otra palabra o borra la búsqueda.</p>'+
    '<button type="button" class="b3" data-emi-borrar-busqueda>Borrar búsqueda</button></div>':
-   '<div class="emis-vacio"><h3>Ninguna oferta coincide</h3><p>Cambia los filtros para volver a ver todas las ofertas.</p></div>'):
-   elegidas.length?'<div class="catalogo-bloque catalogo-seleccion" role="group" aria-labelledby="emiSeleccionTit"><header class="catalogo-bloque-cab"><h3 id="emiSeleccionTit">Selección RWAdar <span>· pasan nuestras 5 comprobaciones</span></h3>'+
-    '</header>'+elegidas.map(o=>tarjetaOfertaLocal(o,{nivel:4})).join('')+'</div>'+
-    (resto.length?'<div class="catalogo-bloque" role="group" aria-labelledby="emiRestoTit"><header class="catalogo-bloque-cab"><h3 id="emiRestoTit">Otras ofertas principales</h3></header>'+resto.map(o=>tarjetaOfertaLocal(o,{nivel:4})).join('')+'</div>':''):
-   tarjetasPorProveedorHtml(visibles);
-  /* Con un filtro o una búsqueda, el recuento también a la vista (el lector ya lo oye en #movilOfertasEstado). */
-  caja.innerHTML=(movil?(emiCat||emiBusquedaLocal?'<p class="catalogo-recuento" aria-hidden="true">'+escHtml(recuento)+'</p>':'')+
-   '<p class="catalogo-nota-movil">No es una recomendación de inversión · RWAdar no recibe dinero de las inversiones.</p>':'')+
+   '<div class="emis-vacio"><h3>Ninguna oferta coincide</h3><p>Cambia los filtros para volver a ver todas las ofertas.</p>'+(hayFiltros?'<button type="button" class="b3" data-emi-limpiar>Limpiar todo</button>':'')+'</div>';
+  else if(emiVista==='todo')filas=tarjetas(visibles,3);
+  else{
+   const de=e=>visibles.filter(o=>estadoListaPais(o)===e);
+   const grupo=(e,titulo,nota)=>{const l=de(e);return l.length?'<section class="of2-grupo of2-grupo-'+e+'" aria-labelledby="of2Tit-'+e+'"><header class="of2-grupo-cab"><h3 id="of2Tit-'+e+'"><span class="of2-grupo-ico" aria-hidden="true"></span><span>'+titulo+'</span> <b>'+l.length+'</b></h3><p>'+nota+'</p></header>'+tarjetas(l)+'</section>':'';};
+   const no=de('no_disponible');
+   filas=grupo('disponible','Disponibles en tu país','La fuente dice que un residente puede contratarlas.')+
+    grupo('con_requisitos','Con requisitos','Puedes si cumples las condiciones que pide cada una.')+
+    grupo('sin_confirmar','Sin confirmar','No hemos encontrado una fuente que diga si admite residentes de tu país.')+
+    (no.length?'<details class="of2-plegado of2-no"><summary><h3>No disponibles en tu país</h3><span>'+no.length+'</span></summary><p>La fuente excluye a los residentes de tu país. Las dejamos por si cambian.</p>'+tarjetas(no)+'</details>':'');
+  }
+  caja.innerHTML=(emiCat||emiBusquedaLocal||emiMin?'<p class="catalogo-recuento" aria-hidden="true">'+escHtml(recuento)+'</p>':'')+
    (typeof destacadaOfertasHtml==='function'?destacadaOfertasHtml(catalogo):'')+
-   '<header class="catalogo-coleccion-cab"><h3>Ofertas principales</h3><p>'+visibles.length+' de '+principales.length+' fichas. Son informativas y gratuitas. Si puedes invertir, las condiciones y los riesgos los confirma la empresa que ofrece cada producto. RWAdar no recibe dinero de las inversiones.</p></header>'+
    '<div class="catalogo-principales">'+filas+'</div>'+
    seccionReferenciasCatalogo(catalogo,'secundario')+seccionReferenciasCatalogo(catalogo,'en_camino')+
-   '<p class="nota-ilustrativa catalogo-nota-imagenes">Imágenes ilustrativas, no fotos del activo</p>';
+   '<p class="catalogo-nota-movil">Imágenes ilustrativas, no fotos del activo. No es una recomendación de inversión: RWAdar no recibe dinero de las inversiones.</p>';
   return;
  }
  const v=emisionesVisibles();
@@ -2039,15 +2047,74 @@ function destacadaOfertasHtml(catalogo){
 }
 function seccionReferenciasCatalogo(catalogo,coleccion){
  const todas=catalogo.filter(o=>o.coleccion===coleccion);
- const visibles=todas.filter(o=>(!emiCat||o.categoria===emiCat)&&coincideBusquedaOfertaLocal(o)&&(!paisWeb()||paisWeb().pasaFiltro(o)))
-  .sort(emiOrden==='nuevas'?masNuevasPrimero:(a,b)=>a.plataformaNombre.localeCompare(b.plataformaNombre,'es')||a.titulo.localeCompare(b.titulo,'es'));
+ const visibles=ordenarOfertasLocales(todas.filter(coincideOfertaLocal));
+ if(!todas.length||!visibles.length&&emiColeccion!==coleccion)return '';
  const titulo=coleccion==='secundario'?'Reventa entre inversores':'Próximas ofertas';
  const alcance=coleccion==='secundario'
   ?'Ofertas de reventa entre inversores, tal como aparecen en su fuente. No confirman el precio de hoy, que se pueda comprar o vender ni que sigan disponibles.'
   :'Ofertas anunciadas en su fuente. No confirman que vayan a abrir, cuándo lo harán ni que puedas invertir.';
- return '<details class="catalogo-referencias" data-coleccion="'+coleccion+'"'+(emiColeccion===coleccion?' open':'')+'><summary><h3>'+titulo+'</h3><span>'+visibles.length+' de '+todas.length+' ofertas</span></summary>'+
-  '<p>'+alcance+' Ordenar por rentabilidad o por mínimo solo cambia el orden de las ofertas principales.</p><div class="emis-rejilla">'+
-  (visibles.length?tarjetasPorProveedorHtml(visibles):'<p>Ninguna referencia coincide con la búsqueda y la categoría.</p>')+'</div></details>';
+ return '<details class="of2-plegado catalogo-referencias" data-coleccion="'+coleccion+'"'+(emiColeccion===coleccion?' open':'')+'><summary><h3>'+titulo+'</h3><span>'+visibles.length+(visibles.length===todas.length?'':' de '+todas.length)+'</span></summary>'+
+  '<p>'+alcance+'</p>'+(visibles.length?'<div class="of2-rejilla">'+visibles.map(o=>tarjetaOfertaLocal(o,{nivel:4})).join('')+'</div>':'<p>Ninguna referencia coincide con la búsqueda y los filtros.</p>')+'</details>';
+}
+/* El estado de la lista: el del país elegido, y «no disponible» también si la fuente la cierra a España. */
+function estadoListaPais(o){return noDisponiblePais(o)?'no_disponible':estadoTextoPais(o,resumenEditorialOferta(o))}
+/* El título con el país y el resumen honesto: las cifras salen del mismo catálogo que la lista. */
+function pintarResumenOfertas(catalogo,principales){
+ const pais=document.getElementById('emiPaisTit'),caja=document.getElementById('ofResumen');
+ if(pais)pais.textContent=nombrePaisUsuario();
+ if(!caja)return;
+ const n={disponible:0,con_requisitos:0,sin_confirmar:0,no_disponible:0};
+ for(const o of principales)n[estadoListaPais(o)]++;
+ const reventa=catalogo.filter(o=>o.coleccion==='secundario').length,proximas=catalogo.filter(o=>o.coleccion==='en_camino').length;
+ caja.innerHTML=[[n.disponible,n.disponible===1?'disponible':'disponibles','si'],[n.con_requisitos,'con requisitos','req'],[n.sin_confirmar,'sin confirmar',''],[n.no_disponible,n.no_disponible===1?'no disponible':'no disponibles',''],
+   [reventa,'en reventa',''],[proximas,proximas===1?'próxima':'próximas','']].filter(x=>x[0]).map(([v,t,c])=>'<span'+(c?' class="of-res-'+c+'"':'')+'><b>'+v+'</b> <span>'+t+'</span></span>').join('')+
+  '<span class="of-res-total"><b>'+catalogo.length+'</b> <span>en el radar</span></span>';
+}
+const MINIMOS_OFERTA=[[0,'Cualquier mínimo'],[100,'Hasta 100 €'],[1000,'Hasta 1.000 €'],[10000,'Hasta 10.000 €'],[100000,'Hasta 100.000 €']];
+/* Los filtros que están puestos, como píldoras que se quitan de una en una, y «Limpiar todo». */
+function pintarMandosOfertas(){
+ const w=paisWeb(),solo=!!(w&&w.soloAccesibles&&w.soloAccesibles());
+ for(const b of document.querySelectorAll?document.querySelectorAll('[data-of-vista]'):[]){const si=b.dataset.ofVista===(solo?'solo':emiVista);b.setAttribute('aria-pressed',String(si));b.classList.toggle('on',si);}
+ const min=document.getElementById('ofMinimo');if(min)min.value=String(emiMin);
+ const orden=document.getElementById('emiOrden');if(orden&&orden.value!==emiOrden)orden.value=emiOrden;
+ const caja=document.getElementById('ofActivos');
+ if(caja){
+  const quitar=(que,texto,fuente)=>'<button type="button" class="of-activo" data-of-quitar="'+que+'"><span'+(fuente?' translate="no"':'')+'>'+escHtml(texto)+'</span><span class="of-activo-x" aria-hidden="true">×</span><span class="solo-lector">Quitar filtro</span></button>';
+  const activos=[emiCat?quitar('cat',emiCat):'',emiMin?quitar('min',(MINIMOS_OFERTA.find(x=>x[0]===emiMin)||[0,'Hasta '+milesES(emiMin)+' €'])[1]):'',emiBusquedaLocal?quitar('q','«'+emiBusquedaLocal+'»',true):'',solo?quitar('solo','Solo disponibles'):''].filter(Boolean);
+  caja.hidden=!activos.length;caja.innerHTML=activos.length?activos.join('')+'<button type="button" class="of-limpiar" data-emi-limpiar>Limpiar todo</button>':'';
+ }
+ guardarOfertasEnUrl();
+}
+function limpiarFiltrosOfertas(que){
+ const w=paisWeb();
+ if(!que||que==='cat')emiCat='';
+ if(!que||que==='min')emiMin=0;
+ if(!que||que==='q'){emiBusquedaLocal='';const b=document.getElementById('emiBuscar');if(b)b.value='';}
+ if(!que)emiTipoLocal='todos';
+ pintarFiltrosEmision();
+ if((!que||que==='solo')&&w&&w.ponerSoloAccesibles&&w.soloAccesibles())w.ponerSoloAccesibles(false);else pintarEmisiones();
+}
+/* La dirección lleva el país y los filtros, para compartir lo que se está viendo. Solo si se ha tocado algo. */
+let urlOfertasLista=false;
+function guardarOfertasEnUrl(){
+ if(!urlOfertasLista||typeof location==='undefined'||typeof history==='undefined'||!history.replaceState||location.pathname!=='/')return;
+ const w=paisWeb(),q=new URLSearchParams(location.search),pon=(k,v)=>{if(v)q.set(k,v);else q.delete(k)};
+ const algo=emiCat||emiMin||emiBusquedaLocal||emiOrden!=='parati'||emiVista!=='parati'||w&&w.soloAccesibles();
+ pon('tipo',emiCat);pon('min',emiMin?String(emiMin):'');pon('buscar',emiBusquedaLocal);pon('orden',emiOrden==='parati'?'':emiOrden);
+ pon('ver',w&&w.soloAccesibles()?'disponibles':emiVista==='todo'?'todo':'');pon('pais',algo&&w?w.codigo():'');
+ const cola=q.toString(),nueva=location.pathname+(cola?'?'+cola:'')+(algo&&!location.hash?'#emisiones':location.hash);
+ if(nueva!==location.pathname+location.search+location.hash)history.replaceState(history.state,'',nueva);
+}
+function leerOfertasDeUrl(){
+ if(typeof location==='undefined'||typeof URLSearchParams==='undefined')return;
+ const q=new URLSearchParams(location.search||''),w=paisWeb();
+ if(Object.hasOwn(CATMETA,q.get('tipo')||''))emiCat=q.get('tipo');
+ const m=Number(q.get('min'));if(MINIMOS_OFERTA.some(x=>x[0]===m))emiMin=m;
+ if(['parati','min','revision','nuevas','rent','az'].includes(q.get('orden')))emiOrden=q.get('orden');
+ if(q.get('ver')==='todo')emiVista='todo';
+ const texto=(q.get('buscar')||'').slice(0,60);if(texto){emiBusquedaLocal=texto;const b=document.getElementById('emiBuscar');if(b)b.value=texto;}
+ if(w&&w.verDesdeEnlace)w.verDesdeEnlace(q.get('pais')||'',q.get('ver')==='disponibles');
+ urlOfertasLista=true;
 }
 function pintarFiltrosEmision(){
  const caja=document.getElementById('emiFiltros');if(!caja)return;
@@ -2064,13 +2131,19 @@ function pintarFiltrosEmision(){
 (function mandosEmision(){
  activarDetallesOfertas();
  const filtros=document.getElementById('emiFiltros'),orden=document.getElementById('emiOrden');
- const pestanasEmi=document.getElementById('emiColecciones');
- if(pestanasEmi&&pestanasEmi.addEventListener)pestanasEmi.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-emi-coleccion]');if(!b)return;
-  emiColeccion=b.getAttribute('data-emi-coleccion')||'principales';pintarEmisiones();
-  const nueva=pestanasEmi.querySelector('[data-emi-coleccion="'+emiColeccion+'"]');if(nueva&&nueva.focus)nueva.focus();});
+ const seccionOf=document.getElementById('emisiones'),minimo=document.getElementById('ofMinimo');
+ leerOfertasDeUrl();
+ if(minimo&&minimo.addEventListener)minimo.addEventListener('change',()=>{emiMin=Number(minimo.value)||0;pintarEmisiones()});
+ if(seccionOf&&seccionOf.addEventListener)seccionOf.addEventListener('click',ev=>{
+  const b=ev.target&&ev.target.closest&&ev.target.closest('[data-of-vista],[data-of-quitar],[data-emi-limpiar]');if(!b)return;
+  if(b.hasAttribute('data-emi-limpiar'))return limpiarFiltrosOfertas();
+  if(b.dataset.ofQuitar)return limpiarFiltrosOfertas(b.dataset.ofQuitar);
+  const v=b.dataset.ofVista,w=paisWeb(),solo=v==='solo';emiVista=v==='todo'?'todo':'parati';
+  if(w&&w.soloAccesibles()!==solo)w.ponerSoloAccesibles(solo);else pintarEmisiones();
+ });
  if(filtros&&filtros.addEventListener)filtros.addEventListener('click',ev=>{const b=ev.target&&ev.target.closest&&ev.target.closest('[data-emi-cat]');if(!b)return;
   emiCat=b.getAttribute('data-emi-cat')||'';pintarFiltrosEmision();pintarEmisiones();if(typeof Sonido!=='undefined'&&Sonido.marcar)Sonido.marcar()});
- if(orden&&orden.addEventListener)orden.addEventListener('change',()=>{emiOrden=orden.value||'cierra';pintarEmisiones()});
+ if(orden&&orden.addEventListener)orden.addEventListener('change',()=>{emiOrden=orden.value||'parati';pintarEmisiones()});
  /* País de residencia (27/11/2026): el selector y el filtro; al cambiar, se repintan Ofertas e Inicio. */
  const w=paisWeb(),caja=document.getElementById('emiPaisCaja');
  if(w&&caja){w.montarSelector(caja);w.alCambiar(()=>{w.montarSelector(caja);pintarEmisiones();if(typeof pintarInicio==='function')pintarInicio()})}
@@ -2108,95 +2181,95 @@ function movimientoReducido(){
  try{return typeof window!=='undefined'&&typeof window.matchMedia==='function'&&
   window.matchMedia('(prefers-reduced-motion: reduce)').matches===true}catch(e){return false}
 }
-/* Radar de Inicio (13/11/2026, encargo: «arregla el radar de inicio que se ve
-   mal»). En el móvil los rótulos iban dentro del SVG: al escalarlo crecían y
-   se montaban sobre el aro y los puntos, y en pantallas bajas se escondían y
-   quedaba una bolita de puntos. Ahora:
-   - Móvil: el radar redondo SIN texto y, a su lado, la leyenda en texto real
-     (#inicioRadarLista, la pinta pintarInicio). El SVG va recortado al aro.
-   - Tableta y escritorio (html.escritorio-relato): el radar grande con los
-     rótulos alrededor, fuera del aro y de las marcas; la leyenda queda solo
-     para el lector de pantalla (la lee una vez; el SVG sigue oculto). */
-const VISTA_RADAR_INICIO={rotulos:'-14 6 416 388',solo:'55 55 290 290'};
-function radarInicioConRotulos(){
- try{const r=typeof document!=='undefined'&&document.documentElement;
-  return Boolean(r&&r.classList&&typeof r.classList.contains==='function'&&r.classList.contains('escritorio-relato'))}catch(e){return false}
-}
-let radarInicioModo=null;
-/* Pinta el radar en el modo que toca (con o sin rótulos) y su viewBox. */
+/* Radar de Inicio (23/12/2026, encargo de Víctor en el «Escalón 2»: «radar detallado e instrumentado, con muchos
+   puntos y menos juguete, protagonista en móvil con leyenda que resalta categorías», «ninguna etiqueta sobre
+   puntos»). Un solo dibujo en móvil y escritorio: aro con grados por fuera, anillos finos, retícula, un punto por
+   plataforma (todas) y el barrido con una estela corta. Las categorías van debajo, en píldoras de texto real
+   (#inicioRadarLista): al tocar una, sus puntos se quedan y los demás se atenúan (data-cat y la hoja de estilos). */
+const VISTA_RADAR_INICIO='32 32 336 336';
+let radarInicioCat='';
 function pintarRadarInicio(sin){
  const r=typeof document!=='undefined'&&document.getElementById('inicioRadar');if(!r)return;
- const rot=radarInicioConRotulos();radarInicioModo=rot;
- if(typeof r.setAttribute==='function')r.setAttribute('viewBox',rot?VISTA_RADAR_INICIO.rotulos:VISTA_RADAR_INICIO.solo);
- r.innerHTML=P.length?radarInicioSvg(sin,rot):'';
+ if(typeof r.setAttribute==='function')r.setAttribute('viewBox',VISTA_RADAR_INICIO);
+ r.innerHTML=P.length?radarInicioSvg(sin):'';
+ marcarCategoriaRadarInicio();
 }
-/* La leyenda: las seis categorías en el orden del radar (desde arriba, en el
-   sentido de las agujas), con su punto de color, el nombre corto y cuántas
-   plataformas tiene. Una categoría sin plataformas se queda con su «0»
-   atenuado; sin cifras (revisión vencida o sin comprobar), solo los nombres.
-   El número visible va oculto al lector, que oye «3 plataformas». */
+/* La banda de cada tipo de acceso, en partes del radio: las abiertas a cualquiera, dentro; las institucionales, cerca
+   del borde; las que no hemos podido confirmar, pegadas al aro (la misma lectura que el radar de Plataformas). */
+const BANDAS_RADAR_INICIO={Minorista:[.2,.46],Acreditado:[.48,.6],Empresas:[.62,.73],Institucional:[.74,.86],__no_verificable:[.87,.97]};
+/* Todas las plataformas, sin que dos puntos se toquen y sin filas de juguete: cada una prueba 48 sitios de su banda y
+   se queda con el más despejado. Los sitios salen de su nombre (no del azar): siempre el mismo dibujo. */
+function puntosRadarInicio(CX,CY,R){
+ const cats=Object.keys(CATMETA),puntos=[];
+ const semilla=t=>{let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619)>>>0;
+  return ()=>{h=Math.imul(h^(h>>>15),2246822507)>>>0;h=Math.imul(h^(h>>>13),3266489909)>>>0;h=(h^(h>>>16))>>>0;return h/4294967296;};};
+ P.forEach((p,i)=>{
+  const a=p.verificacionLocal&&p.verificacionLocal.acceso.estado==='no_verificable'?'__no_verificable':BANDAS_RADAR_INICIO[p.acceso]?p.acceso:'__no_verificable';
+  const c=Math.max(0,cats.indexOf(p.cat)),[r0,r1]=BANDAS_RADAR_INICIO[a],az=semilla(String(p.slug||p.n||i));
+  let mejor=null;
+  for(let k=0;k<48;k++){
+   const ang=-90+c*60+(az()-.5)*54,rad=R*(r0+(r1-r0)*az()),x=CX+Math.cos(ang*Math.PI/180)*rad,y=CY+Math.sin(ang*Math.PI/180)*rad;
+   let hueco=Infinity;for(const q of puntos){const d=Math.hypot(q.x-x,q.y-y);if(d<hueco)hueco=d;}
+   if(!mejor||hueco>mejor.hueco)mejor={ang,x,y,hueco};
+   if(hueco>13)break;
+  }
+  puntos.push({p,i,c,ang:mejor.ang,x:mejor.x,y:mejor.y,talla:az(),col:colOf(p)});
+ });
+ return puntos;
+}
+/* La leyenda: las seis categorías en el orden del radar, con su color y cuántas plataformas tiene. Cada una es un
+   botón que resalta sus puntos. Sin cifras (revisión vencida o sin comprobar), solo los nombres. */
 function leyendaRadarInicio(sin){
  return Object.keys(CATMETA).map(k=>{const n=P.filter(p=>p.cat===k).length;
-  return '<li class="ir-ley'+(!sin&&!n?' ir-ley-cero':'')+'">'+
+  return '<li class="ir-ley'+(!sin&&!n?' ir-ley-cero':'')+'"><button type="button" data-ini-radar-cat="'+escHtml(k)+'" aria-pressed="'+(radarInicioCat===k)+'">'+
    '<svg class="ir-ley-punto" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="5" fill="'+CATMETA[k].c+'"/></svg>'+
    '<span class="ir-ley-nombre">'+escHtml(catCorta(k))+'</span>'+
-   (sin?'':'<span class="ir-ley-n" aria-hidden="true">'+n+'</span><span class="solo-lector">'+n+(n===1?' plataforma':' plataformas')+'</span>')+'</li>';
+   (sin?'':'<span class="ir-ley-n" aria-hidden="true">'+n+'</span><span class="solo-lector">'+n+(n===1?' plataforma':' plataformas')+'</span>')+'</button></li>';
  }).join('');
 }
-/* El mismo reparto de puntos que el radar de Buscar (puntosRadar), más
-   grande. El barrido y los ecos van con animación SVG: cada eco lleva su
-   retardo como atributo, algo que la CSP no permite con style, y así se
-   encienden justo cuando el barrido pasa. Con movimiento reducido, quieto.
-   Los rótulos solo con «rotulos» (tableta y escritorio). */
-function radarInicioSvg(sin,rotulos){
- const CX=200,CY=200,R=136,quieto=movimientoReducido(),cats=Object.keys(CATMETA);
+/* Deja a la vista la categoría elegida: el radar (data-cat), las píldoras y la frase de debajo, con su enlace. */
+function marcarCategoriaRadarInicio(){
+ if(typeof document==='undefined'||typeof document.querySelectorAll!=='function')return;
+ const r=document.getElementById('inicioRadar'),n=Object.keys(CATMETA).indexOf(radarInicioCat);
+ if(r&&typeof r.setAttribute==='function'&&typeof r.removeAttribute==='function'){if(n>=0)r.setAttribute('data-cat',String(n));else r.removeAttribute('data-cat');}
+ [...document.querySelectorAll('[data-ini-radar-cat]')].forEach(b=>b.setAttribute('aria-pressed',String(b.getAttribute('data-ini-radar-cat')===radarInicioCat)));
+ const l=document.getElementById('inicioRadarLee');
+ if(l)l.innerHTML=n<0?'<span>Cada punto es una plataforma: cuanto más cerca del centro, más fácil entrar.</span>':
+  '<button type="button" class="b3" data-ini-radar-ver="'+escHtml(radarInicioCat)+'"><span>Ver las plataformas de</span> <span>'+nombreCatHtml(radarInicioCat)+'</span> <span aria-hidden="true">→</span></button>';
+}
+/* El barrido y los ecos van con animaciones CSS de transformación y opacidad (las mueve la tarjeta gráfica), al
+   ritmo de VUELTA; los ecos, solo en las añadidas hace poco, para que siga fluido con todas las plataformas. Con
+   movimiento reducido, quieto. */
+function radarInicioSvg(sin){
+ const CX=200,CY=200,R=140,quieto=movimientoReducido(),cats=Object.keys(CATMETA),n1=v=>v.toFixed(1);
  const pol=(a,r)=>[CX+Math.cos(a*Math.PI/180)*r,CY+Math.sin(a*Math.PI/180)*r];
- const n1=v=>v.toFixed(1);
- /* 27/11/2026: nítido, sin el relleno verde del círculo ni la cuña del barrido, que
-    sombreaban la parte de arriba de Inicio (Víctor). Queda la línea del barrido. */
  let s='';
- [0.40,0.60,0.76,0.90].forEach(f=>{s+='<circle class="radar-anillo" cx="200" cy="200" r="'+n1(R*f)+'"/>'});
- s+='<circle class="radar-borde" cx="200" cy="200" r="'+R+'"/>';
- for(let g=0;g<72;g++){
-  const [x1,y1]=pol(g*5,R),[x2,y2]=pol(g*5,R+(g%6===0?8:g%2===0?4:2.5));
-  s+='<line class="radar-tick'+(g%18===0?' fuerte':'')+'" x1="'+n1(x1)+'" y1="'+n1(y1)+'" x2="'+n1(x2)+'" y2="'+n1(y2)+'"/>';
- }
- /* Mismos nombres cortos que los chips y las casillas (Inmobiliario, Crédito,
-    Tesoro, Acciones, Materias primas, Infraestructura); el número es de
-    plataformas. Los de los lados, en las esquinas de su sector, y los de
-    arriba y abajo, a 24 unidades del aro: medido el 13/11/2026, ninguno pisa
-    el aro, las marcas ni un punto aunque rotulos() suba la letra a 14,6
-    unidades (radar de 320 px de alto), en castellano y en inglés. Antes
-    «Materias primas» e «Infraestructura» tocaban el aro. */
- cats.forEach((c,i)=>{
-  /* Una categoría sin plataformas lleva su «0» atenuado, como en la leyenda del móvil. */
-  const [x,y]=pol(-120+i*60,R),n=P.filter(p=>p.cat===c).length,cifra=sin?'':String(n),nombre=catCorta(c),claseN='ir-et-n'+(n?'':' ir-et-cero');
-  s+='<line class="radar-sector" x1="200" y1="200" x2="'+n1(x)+'" y2="'+n1(y)+'"/>';
-  if(!rotulos)return;
-  if(i%3===0){const ty=i?CY+R+24:CY-R-24;
-   s+='<text class="ir-et" x="200" y="'+ty+'" text-anchor="middle" dominant-baseline="middle" fill="'+CATMETA[c].c+'">'+escHtml(nombre)+
-    (cifra?' <tspan class="'+claseN+'">'+cifra+'</tspan>':'')+'</text>';return;}
-  /* Una sola línea por nombre (así se traduce entero) y el número debajo.
-     Los de arriba se apoyan en su última línea (rotulos() la mantiene ahí). */
-  const der=i<3,tx=der?385:3,arriba=i===1||i===5,lineas=cifra?[nombre,cifra]:[nombre];
-  const y0=arriba?CY-124-(lineas.length-1)*15:CY+140;
-  s+='<text class="ir-et" x="'+tx+'" y="'+y0+'" text-anchor="'+(der?'end':'start')+'" fill="'+CATMETA[c].c+'">'+
-   lineas.map((l,k)=>'<tspan'+(cifra&&k===lineas.length-1?' class="'+claseN+'"':'')+' x="'+tx+'"'+(k?' dy="15"':'')+'>'+escHtml(l)+'</tspan>').join('')+'</text>';
+ /* Ocho anillos finos y, entre ellos, otros a trazos; radios cada 15° y una retícula de coordenadas muy tenue. */
+ for(let k=1;k<16;k++)s+='<circle class="ir-anillo'+(k%2?' ir-anillo-t':k%4?'':' ir-anillo-f')+'" cx="200" cy="200" r="'+n1(R*k/16)+'"/>';
+ for(let k=-3;k<=3;k++){const d=k*35,h=Math.sqrt(R*R-d*d);if(k)s+='<path class="ir-cuadro" d="M'+n1(200+d)+' '+n1(200-h)+'V'+n1(200+h)+'M'+n1(200-h)+' '+n1(200+d)+'H'+n1(200+h)+'"/>';}
+ for(let g=0;g<180;g+=15){const [a,b]=pol(g,R),[c,d]=pol(g+180,R);s+='<line class="ir-reticula'+(g%90?'':' ir-reticula-f')+'" x1="'+n1(a)+'" y1="'+n1(b)+'" x2="'+n1(c)+'" y2="'+n1(d)+'"/>';}
+ s+='<circle class="radar-borde" cx="200" cy="200" r="'+R+'"/><circle class="ir-grados" cx="200" cy="200" r="'+(R+3)+'" pathLength="720"/>';
+ for(let g=0;g<360;g+=10){const [a,b]=pol(g,R),[c,d]=pol(g,R+(g%30?5:8));
+  s+='<line class="ir-marca'+(g%30?'':' ir-marca-f')+'" x1="'+n1(a)+'" y1="'+n1(b)+'" x2="'+n1(c)+'" y2="'+n1(d)+'"/>';}
+ /* Los grados, por fuera del aro y con su margen: 0° arriba, en el sentido de las agujas. */
+ for(let g=0;g<360;g+=30){const [x,y]=pol(g-90,R+18);s+='<text class="ir-grado" x="'+n1(x)+'" y="'+n1(y)+'" text-anchor="middle" dominant-baseline="central">'+g+'</text>';}
+ /* La estela: veinticuatro cuñas de 3° que se apagan detrás de la línea del barrido. */
+ let estela='';
+ for(let k=0;k<24;k++){const [a,b]=pol(-3*k,R),[c,d]=pol(-3*(k+1),R);
+  estela+='<path d="M200 200L'+n1(a)+' '+n1(b)+'A'+R+' '+R+' 0 0 0 '+n1(c)+' '+n1(d)+'Z" fill="#25E39A" opacity="'+(.2*(1-k/24)**2).toFixed(3)+'"/>';}
+ s+='<g'+(quieto?' transform="rotate(-38 200 200)"':' class="ir-barrido"')+'>'+estela+'<line x1="200" y1="200" x2="'+(CX+R)+'" y2="200" stroke="#25E39A" stroke-width="1.1" opacity=".8"/></g>';
+ const altas=typeof ALTA_PLATAFORMA_POR_SLUG!=='undefined'?ALTA_PLATAFORMA_POR_SLUG:{},recientes=new Set(P.map(p=>p.slug).filter(k=>Object.hasOwn(altas,k))
+  .sort((a,b)=>altas[b].localeCompare(altas[a])||a.localeCompare(b)).slice(0,30));
+ puntosRadarInicio(CX,CY,R).forEach(({p,x,y,ang,col,c,talla})=>{
+  const X=n1(x),Y=n1(y),nueva=recientes.has(p.slug),r=nueva?2.7:1.5+talla*.8;
+  /* El retardo de cada eco sale de su ángulo, en 72 pasos de 5° (clases ir-eco-0 … ir-eco-71: la CSP no deja escribirlo aquí). */
+  if(nueva&&!quieto)s+='<circle class="ir-eco ir-p ir-c'+c+' ir-eco-'+(Math.round((((ang%360)+360)%360)/5)%72)+'" cx="'+X+'" cy="'+Y+'" r="3.4" fill="'+col+'"/>';
+  s+='<circle class="ir-halo ir-p ir-c'+c+'" cx="'+X+'" cy="'+Y+'" r="'+(r*2.1).toFixed(1)+'" fill="'+col+'"/>'+
+   '<circle class="ir-p ir-c'+c+'" cx="'+X+'" cy="'+Y+'" r="'+r.toFixed(1)+'" fill="'+col+'"/>';
  });
- /* 04/12/2026 (Víctor: «mejora la fluidez y la animación general del radar»): el barrido y los ecos van con
-    animaciones CSS de transformación y opacidad (las mueve la tarjeta gráfica) en vez de SMIL, que
-    recalculaba el radio de cada eco en cada fotograma. Mismo dibujo y mismo ritmo (VUELTA). */
- s+='<g'+(quieto?' transform="rotate(-38 200 200)"':' class="ir-barrido"')+'>'+
-  '<line x1="200" y1="200" x2="'+(CX+R)+'" y2="200" stroke="#25E39A" stroke-width="1.6" opacity=".85"/></g>';
- puntosRadar(CX,CY,R,13).forEach(({x,y,ang,col})=>{
-  const X=n1(x),Y=n1(y);
-  /* El eco se enciende cuando pasa el barrido: su retardo sale del ángulo, en 72 pasos de 5°
-     (clases ir-eco-0 … ir-eco-71 de la hoja; la CSP no deja escribir el retardo en el elemento). */
-  if(!quieto)s+='<circle class="ir-eco ir-eco-'+(Math.round((((ang%360)+360)%360)/5)%72)+'" cx="'+X+'" cy="'+Y+'" r="5" fill="'+col+'"/>';
-  s+='<circle cx="'+X+'" cy="'+Y+'" r="5.6" fill="'+col+'" stroke="#0B0A0A" stroke-width="1.6"/>';
- });
- /* En el centro, el hexágono de la marca. */
- return s+'<g transform="translate(200 200) scale(1.15) translate(-52 -52)"><path d="M65 52L58.5 63.26L45.5 63.26L39 52L45.5 40.74L58.5 40.74Z" fill="#25E39A" stroke="#0B0A0A" stroke-width="1.4"/></g>';
+ /* En el centro, el hexágono de la marca tal cual: mitad de abajo oscura y borde derecho iluminado. */
+ return s+'<g transform="translate(200 200) translate(-52 -52)"><path d="M65 52L58.5 63.26L45.5 63.26L39 52L45.5 40.74L58.5 40.74Z" fill="#25E39A"/><path d="M65 52L58.5 63.26L45.5 63.26L39 52Z" fill="#0F7A57"/>'+
+  '<path d="M58.5 40.74L65 52L58.5 63.26" fill="none" stroke="#6BF0C0" stroke-width="1.6" stroke-linejoin="round"/></g>';
 }
 /* Miniatura quieta del radar para la franja plegada de Plataformas: los
    mismos puntos, sin rótulos ni barrido. */
@@ -2214,11 +2287,6 @@ const NOTAS_SELECCION={
  'robinhood-classic-stock-tokens':'Es un derivado que sigue el precio de la acción. No eres su dueño ni votas, y puedes perder todo lo invertido.',
  'spiko-letras-del-tesoro-euro':'Es un fondo monetario, no una letra del Tesoro ni un depósito. No está garantizado: puedes perder parte de lo invertido.',
  'spiko-letras-del-tesoro-dolar':'Es un fondo monetario en dólares, no una letra del Tesoro ni un depósito. No está garantizado: puedes perder parte de lo invertido, también si baja el dólar.'};
-/* Las 5 comprobaciones en llano, a la vista en Inicio (HISTORIA-v2 §2.7).
-   La 2 dice quién autoriza: un supervisor de la UE; la CNMV las inscribe. */
-const CRITERIOS_INICIO={contratable:'Se contrata hoy desde tu país de residencia.',supervisada:'Referencia España: la entidad está autorizada por un supervisor de la UE e inscrita en la CNMV.',
- documentoEspana:'Referencia España: tiene un documento oficial para su venta en España (folleto o KID).',
- minimoSalida:'Están documentados el mínimo y cómo salir.',vigente:'La revisamos esta semana y sus fuentes coinciden.'};
 const minimoCortoInicio=o=>{const e=transparenciaOferta(o);return e?textoLocal(e.minimoCorto).replace(/^(\d+(?:,\d+)?) USD$/,'$1 $'):''};
 const idiomaInicio=()=>{try{return typeof RWAdarIdioma!=='undefined'&&RWAdarIdioma.obtenerIdioma()==='en'?'en':'es'}catch(e){return 'es'}};
 /* Todas las cifras del relato salen de aquí: catálogo, transparencia.json y la
@@ -2243,27 +2311,27 @@ function plantillaInicio(p,c,en){
  const claves=[...String(p||'').matchAll(/\{(\w+)\}/g)].map(m=>m[1]);
  return !p||c.sin||claves.some(k=>!(k in v)||(k!=='usd'&&!v[k]))?null:p.replace(/\{(\w+)\}/g,(_,k)=>String(v[k]));
 }
-/* «Recién añadidas» de Inicio (04/11/2026): altaOferta, ofertaNueva y
-   masNuevasPrimero van junto a transparenciaOferta. Solo Principales: es la
-   lista que abre «Ver todas las ofertas nuevas». */
-const ofertasRecienAnadidas=()=>ofertasCatalogoInicio().filter(o=>o.coleccion==='principales'&&ofertaNueva(o,30)).sort(masNuevasPrimero).slice(0,6);
 function lugarTarjetaHtml(lugar){
  const partes=String(lugar).split(' · '),pais=partes.pop();
  return '<span class="rel-lugar">'+(partes.length?'<span translate="no" lang="es">'+escHtml(partes.join(' · '))+'</span> · ':'')+'<span>'+escHtml(pais)+'</span></span>';
 }
-/* Ofertas de Inicio (21/11/2026, orden de Víctor: «que salgan las nuevas
-   añadidas, las más recientes»): las de Principales por su fecha de alta, de
-   la más nueva a la más antigua, 6 como mucho y sin huecos guardados para las
-   antiguas. A igual fecha, primero las que pasan las 5 comprobaciones y
-   después por proveedor y título. Cada tarjeta dice por qué destaca («Nueva»,
-   «Pasa las 5 comprobaciones») y abre su ficha. La app hace lo mismo
-   (ofertasDestacadas de rwadar-movil/lib/recien-anadidas.js). */
-function ofertasInicio(c){
- const enSel=new Set(c.seleccion.map(o=>o.slug)),vistas=new Set(),destacada=typeof ofertaDestacadaLocal==='function'?ofertaDestacadaLocal():null;
- if(destacada)vistas.add(destacada.slug);
- const resto=ofertasCatalogoInicio().filter(o=>o&&typeof o.slug==='string'&&o.coleccion==='principales'&&!vistas.has(o.slug)&&vistas.add(o.slug))
-  .sort((a,b)=>altaOferta(b).localeCompare(altaOferta(a))||(enSel.has(b.slug)?1:0)-(enSel.has(a.slug)?1:0)||masNuevasPrimero(a,b));
- return (destacada?[destacada,...resto]:resto).slice(0,6);
+/* Ofertas de Inicio (23/12/2026, «Escalón 2»): tres como mucho y para el país de quien mira. El orden es público:
+   1) disponibles, 2) con requisitos, 3) sin confirmar (las no disponibles no salen); después, la revisión más
+   reciente y el mínimo más bajo. Una por tipo de activo, para que no salgan tres iguales. La destacada, si la hay,
+   la primera. La app hace lo mismo (ofertasPorPais de rwadar-movil/lib/recien-anadidas.js). */
+const ORDEN_ESTADO_PAIS={disponible:0,con_requisitos:1,sin_confirmar:2,no_disponible:3};
+function ofertasInicio(max=3){
+ const vistas=new Set(),tipos=new Set(),destacada=typeof ofertaDestacadaLocal==='function'?ofertaDestacadaLocal():null;
+ const lista=ofertasCatalogoInicio().filter(o=>o&&typeof o.slug==='string'&&o.coleccion==='principales'&&!vistas.has(o.slug)&&vistas.add(o.slug)&&!avisoBloqueoOferta(o))
+  .map(o=>{const r=resumenEditorialOferta(o),e=r&&r.minimo&&r.minimo.euros;
+   return {o,estado:noDisponiblePais(o)?'no_disponible':estadoTextoPais(o,r),fecha:fechaTarjetaInicio(o)?.fecha||'',min:Number.isFinite(e)?e:Infinity};})
+  .filter(x=>x.estado!=='no_disponible')
+  .sort((a,b)=>ORDEN_ESTADO_PAIS[a.estado]-ORDEN_ESTADO_PAIS[b.estado]||b.fecha.localeCompare(a.fecha)||(a.min===b.min?0:a.min-b.min)||masNuevasPrimero(a.o,b.o))
+  .map(x=>x.o);
+ const salida=destacada?[destacada]:[];if(destacada)tipos.add(destacada.categoria);
+ for(const o of lista)if(salida.length<max&&!salida.includes(o)&&!tipos.has(o.categoria)){tipos.add(o.categoria);salida.push(o);}
+ for(const o of lista)if(salida.length<max&&!salida.includes(o))salida.push(o);
+ return salida;
 }
 /* La fecha de cada tarjeta de Inicio (21/11/2026, orden de Víctor: «lo que más
    actualizado esté, si la documentación la hemos actualizado o hemos añadido
@@ -2282,23 +2350,26 @@ function fechaTarjetaInicio(o){
   if(fecha&&(!mejor||fecha>mejor.fecha))mejor={etiqueta,fecha};
  return mejor;
 }
-function tarjetaInicioHtml(o,i,seleccion){
- const img=imagenOfertaLocal(o),id='relNueva'+i,t=String(o.titulo||''),f=fechaTarjetaInicio(o),nueva=ofertaNueva(o,30),sel=seleccion.has(o.slug);
- const bloqueo=avisoBloqueoOferta(o),nota=NOTAS_SELECCION[o.slug];
- /* Todas las tarjetas con los mismos dos datos que la lista de Ofertas (21/11/2026): el mínimo y si se contrata desde España. */
- const dc=datosCortosOferta(o,resumenEditorialOferta(o)),noEsp=estadoVigenciaLocal(o).clase!=='caducado'&&noDisponiblePais(o);
- return '<li class="rel-tarjeta rel-nueva"><article aria-labelledby="'+id+'">'+
-  (img?'<div class="rel-tarjeta-img"><img data-src="'+escHtml(img.src)+'" alt="'+escHtml(img.alt)+'"'+respaldoImagen(img)+' lang="es" width="640" height="440" loading="lazy" decoding="async"></div>':'')+
-  '<div class="rel-tarjeta-cuerpo"><p class="rel-nueva-meta">'+(typeof OFERTA_DESTACADA!=='undefined'&&o.slug===OFERTA_DESTACADA.slug?'<span class="etq etq-destacada">Destacada</span>':'')+(nueva?'<span class="etq etq-ok">Nueva</span>':'')+(sel?'<span class="etq ini-etq-cinco">Pasa las 5 comprobaciones</span>':'')+'</p>'+
+/* El coste de la tarjeta, en una línea: lo que publica su fuente, sin el rótulo repetido, o «Sin confirmar». */
+function costeCortoInicio(r,o){
+ const m=typeof RWAdarFichaEditorial!=='undefined'?RWAdarFichaEditorial:null;
+ return m&&m.costeCorto?m.costeCorto(o,r):'Sin confirmar';
+}
+/* La tarjeta de Inicio (23/12/2026, corrección visual de Víctor): foto pequeña en la cabecera con el tipo de activo y
+   si está en tu país, en píldoras oscuras; debajo, el nombre y los datos en una línea. La estrella guarda sin cuenta. */
+function tarjetaInicioHtml(o,i){
+ const img=imagenOfertaLocal(o),id='relNueva'+i,t=String(o.titulo||''),f=fechaTarjetaInicio(o),r=resumenEditorialOferta(o),dc=datosCortosOferta(o,r),estado=estadoTextoPais(o,r);
+ return '<li class="ini-of rel-nueva"><article aria-labelledby="'+id+'">'+
+  '<div class="ini-of-img">'+(img?'<img data-src="'+escHtml(img.src)+'" alt="'+escHtml(img.alt)+'"'+respaldoImagen(img)+' lang="es" width="640" height="440" loading="lazy" decoding="async">':'')+
+   '<span class="ini-of-cat ini-of-cat-'+Math.max(0,Object.keys(CATMETA).indexOf(o.categoria))+'">'+escHtml(catCorta(o.categoria))+'</span>'+
+   '<span class="ini-estado ini-estado-'+estado+'">'+escHtml(ETIQUETAS_PAIS[estado]||'Sin confirmar')+'</span></div>'+
+  '<div class="ini-of-txt">'+
   '<h3 id="'+id+'" lang="es" translate="no"><button class="rel-nueva-abrir" type="button" data-perfil-oferta="'+escHtml(o.slug)+'"><span>'+escHtml(t)+'</span></button></h3>'+
-  '<p class="rel-tarjeta-plat"><span translate="no" lang="es">'+escHtml(o.plataformaNombre||'')+'</span>'+(img&&img.lugar?' · '+lugarTarjetaHtml(img.lugar):'')+'</p>'+
-  '<p class="rel-tarjeta-datos"><span>Mínimo</span> <b>'+escHtml(dc.minimo)+'</b><span class="rel-tarjeta-sep" aria-hidden="true"> · </span><span>'+escHtml(dc.pais)+'</span> <b>'+escHtml(noEsp?'No disponible':dc.espanaCorta)+'</b></p>'+
-  (noEsp?'<p class="rel-nueva-aviso escaparate-no-disponible">No disponible desde '+escHtml(dc.pais)+'</p>':'')+
-  (nota?'<p class="rel-tarjeta-nota">'+escHtml(nota)+'</p>':'')+
-  (typeof OFERTA_DESTACADA!=='undefined'&&o.slug===OFERTA_DESTACADA.slug?'<p class="rel-tarjeta-colabora">'+escHtml(OFERTA_DESTACADA.colabora)+'</p>':'')+
-  (bloqueo?'<p class="rel-nueva-aviso rel-nueva-bloqueo"><b>Importante</b> · <span lang="es" translate="no">'+escHtml(textoLocal(bloqueo.texto))+'</span></p>':'')+
-  (f?'<p class="rel-nueva-fecha"><span>'+f.etiqueta+'</span> <time datetime="'+escHtml(f.fecha)+'">'+escHtml(fechaES(f.fecha))+'</time></p>':'')+
-  '</div></article></li>';
+  '<p class="ini-of-plat">'+(typeof OFERTA_DESTACADA!=='undefined'&&o.slug===OFERTA_DESTACADA.slug?'<span class="etq etq-destacada">Destacada</span> ':'')+
+   '<span translate="no" lang="es">'+escHtml(o.plataformaNombre||'')+'</span></p>'+
+  '<dl class="ini-of-datos"><div><dt>Mínimo</dt><dd>'+escHtml(dc.minimo)+'</dd></div><div><dt>Coste</dt><dd class="ini-of-coste">'+escHtml(costeCortoInicio(r,o))+'</dd></div></dl>'+
+  (f?'<p class="ini-of-fecha"><span>'+f.etiqueta+'</span> <time datetime="'+escHtml(f.fecha)+'">'+escHtml(fechaES(f.fecha))+'</time></p>':'')+
+  '</div></article>'+(typeof botonGuardarOferta==='function'?botonGuardarOferta(o):'')+'</li>';
 }
 /* Las fotos de la Selección se piden al acercarse a la pantalla: con solo
    loading=lazy el navegador las adelanta 1250 px. */
@@ -2312,22 +2383,26 @@ function diferirFotosInicio(){
   if(e.isIntersecting){observadorFotosInicio.unobserve(e.target);cargar(e.target);}}),{rootMargin:'48px 160px'});
  fotos.forEach(img=>observadorFotosInicio.observe(img));
 }
-/* Ofertas por país en Inicio (27/11/2026): del catálogo vigente, al pintar. */
-function pintarInicioPais(){
- const caja=document.getElementById('iniPorPais'),w=paisWeb();if(!caja)return;
- const ofertas=ofertasCatalogoInicio();
- caja.innerHTML=w&&!inicioSinCifras()?w.inicioPaisHtml(ofertas)+w.porPaisHtml(ofertas):'';
- if(w)w.montarInicio(caja);
+/* El país en Inicio y en las dos cabeceras (23/12/2026). El idioma va aparte: cambiar el país nunca lo toca. */
+function pintarInicioPais(sin){
+ const w=paisWeb();if(!w)return;
+ const caja=document.getElementById('iniPais'),n=sin?0:ofertasCatalogoInicio().filter(o=>o.coleccion==='principales'&&w.accesible(o)).length;
+ if(caja&&w.lineaInicioHtml){caja.innerHTML=w.lineaInicioHtml(sin?null:n);w.montarCambio(caja);}
+ if(typeof document.querySelectorAll==='function'&&w.cabeceraHtml)[...document.querySelectorAll('[data-cab-pais]')].forEach(c=>{c.innerHTML=w.cabeceraHtml();w.montarCambio(c);});
+ const cta=document.getElementById('iniCtaTxt'),texto=sin||n?'Explorar ofertas disponibles en tu país':'Explorar todas las ofertas';
+ if(cta&&cta.textContent!==texto)cta.textContent=texto;
+ const p=document.getElementById('relNuevasPais');if(p)p.textContent=nombrePaisUsuario();
 }
 function pintarInicio(){
  const panel=document.getElementById('movilPanelInicio');
  if(!panel)return;
- const c=cifrasInicio(),sin=c.sin,en=idiomaInicio()==='en',nuevas=sin?[]:ofertasRecienAnadidas();
+ const c=cifrasInicio(),sin=c.sin,en=idiomaInicio()==='en',destacadas=sin?[]:ofertasInicio();
  const huella=[P.length,FUERA.length,sin,CATALOGO_EMBEBIDO_BLOQUEADO,c.revisado,c.hasta,en,c.ofertas,c.minimos,c.usd,
-  P.map(p=>p.slug+p.cat).join(),c.seleccion.map(o=>o.slug+fechaRevisionOferta(o)).join(),nuevas.map(o=>o.slug).join(),paisWeb()?paisWeb().codigo()+paisWeb().origen():'ES'].join('|');
+  P.map(p=>p.slug+p.cat).join(),c.seleccion.map(o=>o.slug+fechaRevisionOferta(o)).join(),destacadas.map(o=>o.slug).join(),paisWeb()?paisWeb().codigo()+paisWeb().origen():'ES'].join('|');
  if(huella===huellaInicio)return;
  huellaInicio=huella;
- pintarInicioPais();
+
+ pintarInicioPais(sin);
  const pon=(id,html)=>{const el=document.getElementById(id);if(el)el.innerHTML=html;return el;};
  const ocultar=(id,si)=>{const el=document.getElementById(id);if(el)el.hidden=si;};
  pintarRadarInicio(sin);
@@ -2343,20 +2418,17 @@ function pintarInicio(){
     lector de pantalla dice «revisado el 10/11/2026» (WCAG 1.3.2). */
  pon('inicioCifras',CATALOGO_EMBEBIDO_BLOQUEADO?'<li class="ini-cifra ini-cifra-aviso"><b>Catálogo no disponible</b> <span>Volverá en cuanto se publique de nuevo</span></li>':
   sin?'<li class="ini-cifra ini-cifra-aviso"><b>Revisión pendiente</b> <span>Sin cifras hasta renovarla</span></li><li class="ini-cifra ini-cifra-fecha"><span>última revisión</span> <b>'+t+'</b></li>':
-  (c.ofertas?'<li class="ini-cifra"><span>ofertas</span> <b>'+c.ofertas+'</b></li>':'')+
-  '<li class="ini-cifra"><span>plataformas</span> <b>'+c.plataformas+'</b></li>'+
-  '<li class="ini-cifra ini-cifra-fecha"><span>revisado el</span> <b>'+t+'</b></li>');
+(c.ofertas?'<li class="ini-cifra"><b>'+c.ofertas+'</b> <span>ofertas analizadas</span></li>':'')+
+  '<li class="ini-cifra"><b>'+c.plataformas+'</b> <span>plataformas en el radar</span></li>'+
+  '<li class="ini-cifra ini-cifra-fecha"><span>datos revisados el</span> <b>'+t+'</b></li>');
  if(typeof panel.querySelectorAll==='function')[...panel.querySelectorAll('[data-rel-plantilla]')].forEach(el=>{
   /* Sin cifras, la frase en castellano de data-rel-sin (el idioma la traduce
      si hace falta): no la que hubiera en pantalla, que puede estar en inglés. */
   const texto=plantillaInicio(el.getAttribute(en&&el.hasAttribute('data-rel-plantilla-en')?'data-rel-plantilla-en':'data-rel-plantilla'),c,en)??el.getAttribute('data-rel-sin')??'';
   if(el.textContent!==texto)el.textContent=texto;
  });
- const destacadas=sin?[]:ofertasInicio(c),enSeleccion=new Set(c.seleccion.map(o=>o.slug));
- ocultar('relEscaparate',sin||!destacadas.some(o=>enSeleccion.has(o.slug)));
- pon('inicioCriterios',criteriosTransparencia().map(k=>'<li>'+escHtml(CRITERIOS_INICIO[k.id]||k.texto)+'</li>').join(''));
  ocultar('relNuevas',!destacadas.length);
- pon('relNuevasLista',destacadas.map((o,i)=>tarjetaInicioHtml(o,i,enSeleccion)).join(''));
+ pon('relNuevasLista',destacadas.map((o,i)=>tarjetaInicioHtml(o,i)).join(''));
  diferirFotosInicio();
  if(relatoInicio)relatoInicio.repintar();
  const pendiente=typeof panel.querySelector==='function'&&panel.querySelector('[data-inicio-pendiente]');
@@ -2383,36 +2455,31 @@ var relatoInicio=(function(){
   if(radar&&radar.classList){radar.classList.toggle('movil-radar-abierto');sincronizarRadarPlegado();}
  });
  try{const mq=typeof window!=='undefined'&&typeof window.matchMedia==='function'?window.matchMedia('(prefers-reduced-motion: reduce)'):null;
-  if(mq&&typeof mq.addEventListener==='function')mq.addEventListener('change',()=>{const r=$('inicioRadar');
-   if(r&&typeof P!=='undefined'&&P.length){pintarRadarInicio(inicioSinCifras());rotulos();}});}catch(e){}
- /* Al cruzar de móvil a tableta o escritorio (o al revés), el radar cambia de
-    modo: con o sin rótulos. Lo marca html.escritorio-relato. */
- if(typeof MutationObserver==='function'&&raiz&&raiz.classList)new MutationObserver(()=>{
-  if(radarInicioModo===null||radarInicioConRotulos()===radarInicioModo||typeof P==='undefined'||!P.length)return;
-  pintarRadarInicio(inicioSinCifras());rotulos();
- }).observe(raiz,{attributes:true,attributeFilter:['class']});
+  if(mq&&typeof mq.addEventListener==='function')mq.addEventListener('change',()=>{
+   if($('inicioRadar')&&typeof P!=='undefined'&&P.length)pintarRadarInicio(inicioSinCifras());});}catch(e){}
  if(!panel||typeof panel.addEventListener!=='function'||!raiz||!raiz.classList||typeof panel.querySelectorAll!=='function')return null;
  const quieto=movimientoReducido;
- /* Rótulos del radar a 12 px en pantalla aunque el SVG se escale. Solo hay
-    rótulos en tableta y escritorio: en el móvil el radar va sin texto. */
- function rotulos(){
-  const r=$('inicioRadar');if(!r||typeof r.getScreenCTM!=='function'||!r.style)return;
-  const m=r.getScreenCTM();if(!m||!m.a)return;
-  const fs=Math.max(12,12/m.a);
-  r.style.setProperty('--ir-fs',fs.toFixed(2)+'px');
-  r.querySelectorAll('text.ir-et').forEach(t=>{const ts=t.querySelectorAll('tspan[dy]');if(!ts.length)return;
-   if(!t.dataset.y0)t.dataset.y0=t.getAttribute('y');const y0=parseFloat(t.dataset.y0),salto=fs*1.2;
-   ts.forEach(s=>s.setAttribute('dy',salto.toFixed(1)));if(y0<200)t.setAttribute('y',(y0+15*ts.length-salto*ts.length).toFixed(1));});
- }
  panel.addEventListener('click',e=>{
   /* «Ver todas las ofertas nuevas»: Principales con «Más nuevas primero»
      (data-movil-ir hace el resto). */
   const o=e.target.closest&&e.target.closest('[data-emi-orden]');
-  if(o){emiOrden=o.dataset.emiOrden;emiColeccion='principales';const s=$('emiOrden');if(s)s.value=emiOrden;
+  if(o){emiOrden=o.dataset.emiOrden==='nuevas'?'parati':o.dataset.emiOrden;emiVista='parati';emiMin=0;emiColeccion='principales';const s=$('emiOrden');if(s)s.value=emiOrden;
    /* Sin los filtros ni la búsqueda de antes, para que se vean todas las nuevas. */
    emiCat='';emiTipoLocal='todos';emiBusquedaLocal='';const b=$('emiBuscar');if(b)b.value='';
    pintarFiltrosEmision();pintarTiposOfertaLocal();pintarEmisiones();}
-  /* Tocar el radar o «Explorar el radar» abre el radar de Plataformas. */
+  /* La calculadora de Inicio, corta en el móvil: «Más opciones y gráfico» enseña el resto. */
+  const mas=e.target.closest&&e.target.closest('[data-ci-mas]');
+  if(mas){const abierta=$('calculadora').classList.toggle('ci-abierta');mas.setAttribute('aria-expanded',String(abierta));mas.firstElementChild.textContent=abierta?'Menos opciones':'Más opciones y gráfico';}
+  /* El botón principal enseña las ofertas del país elegido, solo si hay alguna (si no, todas). */
+  const mio=e.target.closest&&e.target.closest('[data-ini-cta-pais]');
+  if(mio){const w=paisWeb();if(w&&!inicioSinCifras())w.ponerSoloAccesibles(ofertasCatalogoInicio().some(x=>x.coleccion==='principales'&&w.accesible(x)));}
+  /* Las píldoras del radar resaltan su categoría; otra vez, la sueltan. «Ver las plataformas de…» las filtra. */
+  const pil=e.target.closest&&e.target.closest('[data-ini-radar-cat]');
+  if(pil){const k=pil.getAttribute('data-ini-radar-cat');radarInicioCat=radarInicioCat===k?'':k;marcarCategoriaRadarInicio();return;}
+  const ver=e.target.closest&&e.target.closest('[data-ini-radar-ver]');
+  if(ver){e.preventDefault();S2.cat=ver.getAttribute('data-ini-radar-ver')||'';render();
+   if(raiz.classList.contains('movil-ui')&&typeof Movil!=='undefined'&&Movil.ir)Movil.ir('tool',ver);else irA('tool');return;}
+  /* Tocar el radar abre el radar de Plataformas. */
   /* En tableta y escritorio (768 px o más) no hay pestañas: cada botón baja a su
      sección, el radar al radar interactivo de Plataformas y cada tarjeta abre su ficha. */
   const esc=!raiz.classList.contains('movil-ui')&&e.target.closest&&e.target.closest('[data-inicio-radar],[data-movil-ir],[data-perfil-oferta]');
@@ -2452,10 +2519,9 @@ var relatoInicio=(function(){
   barra.classList.toggle('on',!!portada&&window.scrollY>portada.offsetHeight*.6&&y<total+window.innerHeight);
  }
  window.addEventListener('scroll',()=>{if(pendiente)return;pendiente=true;requestAnimationFrame(()=>{pendiente=false;progreso();});},{passive:true});
- window.addEventListener('resize',()=>{alto();rotulos();progreso();},{passive:true});
+ window.addEventListener('resize',()=>{alto();progreso();},{passive:true});
  try{if(typeof RWAdarIdioma!=='undefined')RWAdarIdioma.suscribirIdioma(()=>{huellaInicio='';pintarInicio();});}catch(e){}
- const repintar=()=>{alto();rotulos();progreso();};
- /* Al volver a Inicio, el radar ya tiene tamaño: se mide otra vez. */
+ const repintar=()=>{alto();progreso();};
  if(typeof MutationObserver==='function'&&document.body)new MutationObserver(()=>{if(document.body.dataset.movilPestana==='inicio')requestAnimationFrame(repintar);})
   .observe(document.body,{attributes:true,attributeFilter:['data-movil-pestana']});
  repintar();
@@ -2640,9 +2706,11 @@ function coincideBusquedaOfertaLocal(o){
   ...metricasOfertaLocal(o).flatMap(x=>[x.etiqueta,x.valor]),...avisosOfertaLocal(o)].join(' ');
  return normalizaBuscaLocal(bolsa).includes(normalizaBuscaLocal(emiBusquedaLocal));
 }
+/* Con un tope de entrada solo salen las que publican un mínimo en euros igual o menor. */
+function coincideMinimoOferta(o){if(!emiMin)return true;const e=resumenEditorialOferta(o).minimo.euros;return Number.isFinite(e)&&e<=emiMin}
 function coincideOfertaLocal(o){
  const tipo=tipoOfertaLocal(o);
- return (emiTipoLocal==='todos'||tipo===emiTipoLocal)&&(!emiCat||o.categoria===emiCat)&&coincideBusquedaOfertaLocal(o)&&(!paisWeb()||paisWeb().pasaFiltro(o));
+ return (emiTipoLocal==='todos'||tipo===emiTipoLocal)&&(!emiCat||o.categoria===emiCat)&&coincideMinimoOferta(o)&&coincideBusquedaOfertaLocal(o)&&(!paisWeb()||paisWeb().pasaFiltro(o));
 }
 function ordenarOfertasLocales(lista){
  const estado=o=>estadoVigenciaLocal(o).clase==='caducado'?1:0;
@@ -2657,6 +2725,10 @@ function ordenarOfertasLocales(lista){
   az:(a,b)=>String(a.plataformaNombre||'').localeCompare(String(b.plataformaNombre||''),'es')||
    String(a.titulo||'').localeCompare(String(b.titulo||''),'es'),
   nuevas:masNuevasPrimero,
+  revision:(a,b)=>fechaFuente(b).localeCompare(fechaFuente(a))||masNuevasPrimero(a,b),
+  /* «Para ti»: primero lo que puedes contratar; a igualdad, la revisión más reciente y el mínimo más bajo. */
+  parati:(a,b)=>ORDEN_ESTADO_PAIS[estadoListaPais(a)]-ORDEN_ESTADO_PAIS[estadoListaPais(b)]||fechaFuente(b).localeCompare(fechaFuente(a))||
+   (entrada(a)===entrada(b)?0:entrada(a)-entrada(b))||masNuevasPrimero(a,b),
  }[emiOrden]||(()=>0);
  return lista.slice().sort(orden);
 }
@@ -2904,14 +2976,6 @@ function datosCortosOferta(o,resumen){
   textoBreveDatoTarjetaLocal(resumen.minimo);
  return {minimo,pais:nombrePaisUsuario(),espana:textoPaisOferta(o,resumen),espanaCorta:textoPaisOferta(o,resumen,true),salida:textoSalidaOferta(o,resumen)};
 }
-/* La tarjeta de la lista: una sola línea con el mínimo y el acceso desde España.
-   Si la oferta no se contrata desde España, el dato dice «No» (nunca «Sin
-   confirmar» al lado de «No disponible en España»). */
-function datosTarjetaOfertaHtml(o,resumen,noEspana=false){
- const d=datosCortosOferta(o,resumen);
- return '<dl class="escaparate-datos-clave escaparate-datos-linea" data-pais-estado="'+(noEspana?'no_disponible':estadoTextoPais(o,resumen))+'">'+[['Mínimo',d.minimo],[d.pais,noEspana?'No disponible':d.espanaCorta]]
-  .map(([dt,dd])=>'<div><dt>'+escHtml(dt)+'</dt><dd>'+escHtml(dd)+'</dd></div>').join('')+'</dl>';
-}
 /* Un problema de la revisión (caducada, no verificable o con fuentes en
    conflicto) se ve en la tarjeta. En Reventa y Próximas «no verificable» es
    su estado de siempre (liquidez o apertura sin confirmar): lo explican el
@@ -2951,48 +3015,58 @@ function transparenciaDetalleHtml(o,resumen){
    disponible en España». Los puntos fuertes, la vigencia, la salida, los
    avisos ordinarios y las fechas siguen en la ficha. Toda la tarjeta abre la
    ficha con un único botón («›»); guardar va aparte. */
-function tarjetaOfertaLocal(o,{secundario=false,nivel=3}={}){
- const estado=estadoVigenciaLocal(o),resumen=resumenEditorialOferta(o),imagen=imagenOfertaLocal(o);
- const bloqueo=avisoBloqueoOferta(o),revision=problemaRevisionOferta(o),nueva=ofertaNueva(o);
- const noEspana=estado.clase!=='caducado'&&noDisponiblePais(o);
- const cat=Object.hasOwn(CATMETA,o.categoria)?catClase({cat:o.categoria}):'';
- return '<article class="emi escaparate-oferta'+cat+(secundario?' escaparate-oferta-secundaria':'')+'">'+
-  '<div class="escaparate-imagen"><img src="'+escHtml(imagen.src)+'" alt="'+escHtml(imagen.alt)+'"'+respaldoImagen(imagen)+' lang="es" loading="lazy" decoding="async" width="640" height="440">'+botonGuardarOferta(o)+'</div>'+
-  '<div class="escaparate-cuerpo">'+
-   (o.patrocinada||nueva?'<p class="escaparate-marcas">'+(o.patrocinada?'<span class="escaparate-patrocinada">Patrocinada</span>':'')+
-    (nueva?'<span class="etq etq-ok emi-nueva">Nueva</span>':'')+'</p>':'')+
-   '<h'+nivel+' class="emi-tit" title="'+escHtml(o.titulo)+'">'+escHtml(o.titulo)+'</h'+nivel+'>'+
-   '<p class="escaparate-procedencia"><b class="emi-donde">'+escHtml(o.plataformaNombre)+'</b>'+
-   /* La ciudad es un dato (no se traduce); el país, sí, como en «Recién añadidas». */
-   (imagen&&imagen.lugar?'<span class="emi-lugar">'+lugarTarjetaHtml(imagen.lugar)+'</span>':'')+'</p>'+
-   datosTarjetaOfertaHtml(o,resumen,noEspana)+
-   /* Se ven todas; si no se ofrece en el país elegido, lo dice (27/11/2026). */
-   (revision||noEspana?'<p class="escaparate-alertas">'+(revision?'<span class="escaparate-estado escaparate-estado-linea caducado">'+escHtml(revision)+'</span>':'')+
-    (noEspana?'<span class="escaparate-no-disponible">No disponible desde '+escHtml(nombrePaisUsuario())+'</span>':'')+'</p>':'')+
-   (bloqueo?'<p class="escaparate-aviso-compacto escaparate-aviso-bloqueo"><b>Importante</b> · <span lang="es" translate="no">'+escHtml(textoLocal(bloqueo.texto))+'</span></p>':'')+
-   '<button class="escaparate-detalle-boton" type="button" data-oferta-detalle="'+escHtml(o.slug)+'" aria-label="Ver ficha de '+escHtml(o.titulo)+' en '+escHtml(o.plataformaNombre)+'"><span aria-hidden="true">›</span></button>'+
-  '</div></article>';
+/* La tarjeta de la lista (23/12/2026, documento 0.3): foto pequeña, nombre y empresa, si está en tu país, mínimo,
+   coste y fecha; guardar y comparar sin salir de la lista. Toda la tarjeta abre la ficha. */
+function tarjetaOfertaLocal(o,{nivel=3}={}){
+ const estado=estadoVigenciaLocal(o),resumen=resumenEditorialOferta(o),imagen=imagenOfertaLocal(o),dc=datosCortosOferta(o,resumen);
+ const bloqueo=avisoBloqueoOferta(o),revision=problemaRevisionOferta(o),nueva=ofertaNueva(o),f=typeof fechaTarjetaInicio==='function'?fechaTarjetaInicio(o):null;
+ const pais=estado.clase!=='caducado'&&noDisponiblePais(o)?'no_disponible':estadoTextoPais(o,resumen);
+ const cat=Object.hasOwn(CATMETA,o.categoria)?Object.keys(CATMETA).indexOf(o.categoria):0;
+ return '<article class="of2">'+
+  '<div class="of2-img"><img src="'+escHtml(imagen.src)+'" alt="'+escHtml(imagen.alt)+'"'+respaldoImagen(imagen)+' lang="es" loading="lazy" decoding="async" width="640" height="440"></div>'+
+  '<div class="of2-txt"><h'+nivel+' class="emi-tit" title="'+escHtml(o.titulo)+'">'+escHtml(o.titulo)+'</h'+nivel+'>'+
+   '<p class="of2-plat"><b class="emi-donde">'+escHtml(o.plataformaNombre)+'</b>'+(imagen&&imagen.lugar?'<span class="emi-lugar">'+lugarTarjetaHtml(imagen.lugar)+'</span>':'')+'</p></div>'+
+  '<p class="of2-pildoras"><span class="ini-estado ini-estado-'+pais+'">'+escHtml(ETIQUETAS_PAIS[pais]||'Sin confirmar')+'</span><span class="ini-of-cat ini-of-cat-'+cat+'">'+escHtml(catCorta(o.categoria))+'</span>'+
+   (o.patrocinada?'<span class="escaparate-patrocinada">Patrocinada</span>':'')+(nueva?'<span class="emi-nueva">Nueva</span>':'')+'</p>'+
+  '<dl class="of2-datos"><div><dt>Mínimo</dt><dd>'+escHtml(dc.minimo)+'</dd></div><div><dt>Coste</dt><dd>'+escHtml(costeCortoInicio(resumen,o))+'</dd></div></dl>'+
+  (revision?'<p class="of2-alerta"><span class="escaparate-estado escaparate-estado-linea caducado">'+escHtml(revision)+'</span></p>':'')+
+  (bloqueo?'<p class="of2-alerta escaparate-aviso-bloqueo"><b>Importante</b> · <span lang="es" translate="no">'+escHtml(textoLocal(bloqueo.texto))+'</span></p>':'')+
+  '<div class="of2-pie">'+(f?'<p class="of2-fecha"><span>'+f.etiqueta+'</span> <time datetime="'+escHtml(f.fecha)+'">'+escHtml(fechaES(f.fecha))+'</time></p>':'<p class="of2-fecha"></p>')+botonCompararOferta(o)+botonGuardarOferta(o)+'</div>'+
+  '<button class="escaparate-detalle-boton" type="button" data-oferta-detalle="'+escHtml(o.slug)+'" aria-label="Ver ficha de '+escHtml(o.titulo)+' en '+escHtml(o.plataformaNombre)+'"></button>'+
+ '</article>';
 }
-/* En el móvil las filas son compactas y van sueltas, sin grupos por
-   proveedor (una sola nota común arriba). En escritorio siguen los grupos
-   plegados, como antes. */
-let gruposPintadosMovil=null;
+/* Comparar sin salir de la lista (documento, § 9): hasta tres; la bandeja lleva a /comparar/. */
+const CLAVE_COMPARAR='rwadar-comparar-ofertas';
+let enComparacion=[];
+try{const j=JSON.parse(localStorage.getItem(CLAVE_COMPARAR)||'[]');if(Array.isArray(j))enComparacion=j.filter(x=>typeof x==='string').slice(0,3);}catch(e){/* empieza vacía */}
+function botonCompararOferta(o){
+ const on=enComparacion.includes(o.slug);
+ return '<button class="of2-comparar'+(on?' on':'')+'" type="button" data-comparar-oferta="'+escHtml(o.slug)+'" aria-pressed="'+on+'" aria-label="'+escHtml((on?'Quitar de la comparación: ':'Comparar: ')+o.titulo)+'"><span>Comparar</span></button>';
+}
+function pintarBandejaComparar(){
+ if(typeof document==='undefined'||!document.body||!document.querySelectorAll)return;
+ for(const b of document.querySelectorAll('[data-comparar-oferta]')){const on=enComparacion.includes(b.dataset.compararOferta);b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));}
+ const caja=document.getElementById('ofBandeja');if(!caja)return;
+ caja.hidden=!enComparacion.length;
+ const n=document.getElementById('ofBandejaN'),ir=document.getElementById('ofBandejaIr');
+ if(n)n.textContent=enComparacion.length===1?'1 de 3 elegida: añade otra':'Comparando '+enComparacion.length+' de 3';
+ if(ir){ir.href='/comparar/?o='+enComparacion.map(encodeURIComponent).join(',');ir.hidden=enComparacion.length<2;}
+}
+function compararOferta(slug){
+ if(slug===null)enComparacion=[];
+ else if(enComparacion.includes(slug))enComparacion=enComparacion.filter(x=>x!==slug);
+ else enComparacion=[...enComparacion,slug].slice(-3);
+ try{localStorage.setItem(CLAVE_COMPARAR,JSON.stringify(enComparacion));}catch(e){/* vale para esta visita */}
+ pintarBandejaComparar();
+}
+if(typeof document!=='undefined'&&document.addEventListener)document.addEventListener('click',e=>{
+ const b=e.target&&e.target.closest&&e.target.closest('[data-comparar-oferta],[data-comparar-vaciar]');if(!b)return;
+ e.stopPropagation();compararOferta(b.hasAttribute('data-comparar-vaciar')?null:b.dataset.compararOferta);
+});
 function vistaMovilOfertas(){
  try{return typeof window!=='undefined'&&typeof window.matchMedia==='function'&&
   window.matchMedia('(max-width: 767px), (max-width: 960px) and (max-height: 540px) and (hover: none) and (pointer: coarse)').matches===true;}
  catch(e){return false}
-}
-function tarjetasPorProveedorHtml(ofertas){
- gruposPintadosMovil=vistaMovilOfertas();
- /* Con «Más nuevas primero», sin grupos: la más nueva arriba también en escritorio. */
- if(gruposPintadosMovil||emiBusquedaLocal||emiCat||emiTipoLocal!=='todos'||emiOrden==='nuevas')return ofertas.map(o=>tarjetaOfertaLocal(o)).join('');
- const grupos=new Map();
- ofertas.forEach(o=>{const clave=o.plataformaSlug||o.plataformaNombre;
-  if(!grupos.has(clave))grupos.set(clave,[]);grupos.get(clave).push(o);});
- return [...grupos.values()].map(grupo=>grupo.length<2?tarjetaOfertaLocal(grupo[0]):
-  '<details class="ofertas-grupo"><summary><b>'+escHtml((P.find(p=>p.slug===grupo[0].plataformaSlug)||{}).n||grupo[0].plataformaNombre.split(' · ')[0])+'</b><span>Ver sus '+grupo.length+' ofertas</span></summary>'+
-  '<p>Ofertas de la misma empresa. Cada una tiene su fuente, sus condiciones y su fecha; no sumamos ni comparamos sus rentabilidades.</p>'+
-  '<div class="ofertas-grupo-rejilla">'+grupo.map(o=>tarjetaOfertaLocal(o)).join('')+'</div></details>').join('');
 }
 function filaSecundariaLocal(o){
  const estado=estadoVigenciaLocal(o),imagen=imagenOfertaLocal(o),vigente=estado.clase!=='caducado';
@@ -3376,13 +3450,6 @@ const Sonido=(()=>{
  };
 })();
 
-(function interruptorSonido(){
- const b=document.getElementById('snd'); if(!b) return;
- const pinta=()=>b.setAttribute('aria-pressed',Sonido.activo?'true':'false');
- pinta();
- b.addEventListener('click',()=>{Sonido.despertar();Sonido.activo=!Sonido.activo; pinta();});
-})();
-
 /* Pointerdown se reserva para la respuesta táctil. Los sonidos viven en
    click para que ratón, tacto, Enter, Espacio y lector de pantalla reciban
    exactamente el mismo cue y nunca dos. */
@@ -3396,7 +3463,7 @@ document.addEventListener('pointerdown',ev=>{
 document.addEventListener('click',ev=>{
  Sonido.despertar();
  const t=ev.target;
- if(t.closest('#snd')||t.closest('.paso'))return;
+ if(t.closest('#movilSonido')||t.closest('.paso'))return;
  const marca=t.closest('.cmp');
  if(marca) return marca.classList.contains('on')?Sonido.desmarcar():Sonido.marcar();
  if(t.closest('.abrir,.mm,.movil-ficha-abrir,.empresa-visual__abrir'))return Sonido.abrir();
@@ -5770,6 +5837,12 @@ const Cuenta = (function(){
   }
  }
  /* Perfil › Avisos: en el móvil, la pestaña Perfil; en escritorio, el panel de la cuenta. */
+ /* /#perfil, desde la barra de abajo o la cabecera de cualquier página (23/12/2026). */
+ function irAPerfil(){
+  if(typeof Movil!=='undefined'&&Movil.cambiar&&typeof matchMedia==='function'&&
+   matchMedia('(max-width:767px),(max-width:960px) and (max-height:540px) and (hover:none) and (pointer:coarse)').matches)Movil.cambiar('cuenta');
+  else abrirGestion().catch(()=>{});
+ }
  function irAPerfilAvisos(){
   const movil=typeof Movil!=='undefined'&&typeof matchMedia==='function'&&
    matchMedia('(max-width:767px),(max-width:960px) and (max-height:540px) and (hover:none) and (pointer:coarse)').matches;
@@ -6689,7 +6762,16 @@ const Cuenta = (function(){
    b.setAttribute('aria-label','Mis inversiones y mi cuenta');
   /* Sin sesión el botón lleva a entrar: dice «Entrar» (QA 04/11/2026, n.º 27). */
   }else{ b.textContent='Entrar'; b.setAttribute('aria-label','Entrar o crear una cuenta para registrar mis inversiones'); }
+  pintaCabeceras(!!(identidadConfirmada&&ses));
   pintaMovil();
+ }
+ /* La cabecera única (23/12/2026): con la sesión confirmada, «Mi perfil» en vez de «Entrar» y sin «Crear cuenta»; lo
+    apunta para las demás páginas, que no preguntan por la sesión. */
+ function pintaCabeceras(dentro){
+  if(!document.querySelectorAll)return;
+  for(const a of document.querySelectorAll('[data-cb-entrar]')){a.textContent=dentro?'Mi perfil':'Entrar';a.setAttribute('href',dentro?'#perfil':'/acceso');}
+  for(const a of document.querySelectorAll('[data-cb-crear],#btnCrear'))a.hidden=dentro;
+  try{if(dentro)localStorage.setItem('rwadar-con-cuenta','1');else localStorage.removeItem('rwadar-con-cuenta');}catch(e){/* sin guardar */}
  }
  function pintaMovil(){
   /* Solo la tarjeta «Tu perfil». Empresas y ofertas guardadas las pinta
@@ -6903,7 +6985,7 @@ const Cuenta = (function(){
  return {abrir:abrir,abrirGestion:abrirGestion,pintarVigilar:pintarVigilar,
          actualizarMovil:pintaMovil,hay:()=>SERVICIOS_USUARIO_DISPONIBLES&&identidadConfirmada&&!!ses,
          uid:()=>SERVICIOS_USUARIO_DISPONIBLES&&identidadConfirmada&&ses&&ses.uid,
-         avisosSinLeer:avisosSinLeer,abrirAvisos:abrirAvisos,irAPerfilAvisos:irAPerfilAvisos,abrirCampana:abrirCampana,
+         avisosSinLeer:avisosSinLeer,abrirAvisos:abrirAvisos,irAPerfilAvisos:irAPerfilAvisos,irAPerfil:irAPerfil,abrirCampana:abrirCampana,
          hayAvisosVistosAqui:hayAvisosVistosAqui,olvidarAvisosVistosAqui:olvidarAvisosVistosAqui,
          token:()=>identidadConfirmada&&ses?testigo():Promise.resolve(null)};
 })();
@@ -7333,6 +7415,11 @@ const Movil = (function(){
     </article>`;
    }).join('');
   }
+  const comparar=document.getElementById('perfilComparar');
+  if(comparar){
+   const vivas=ofertas.filter(slug=>typeof ofertaDetalleLocalPorSlug==='function'&&ofertaDetalleLocalPorSlug(slug)).slice(0,3);
+   comparar.hidden=vivas.length<2;comparar.href='/comparar/'+(vivas.length?'?o='+vivas.join(','):'');
+  }
  }
  /* Academy: cuántas lecciones has marcado como leídas en este navegador
     (la misma clave que usan las páginas de /academy/). */
@@ -7395,7 +7482,7 @@ const Movil = (function(){
    document.documentElement.classList.toggle('movil-ui',esMovil);
   /* Las filas de ofertas abren sus grupos solo en el móvil: al cruzar el
      punto de corte se vuelven a pintar con el estado que toca. */
-  if(gruposPintadosMovil!==null&&gruposPintadosMovil!==esMovil&&typeof pintarEmisiones==='function')pintarEmisiones();
+  if(false&&typeof pintarEmisiones==='function')pintarEmisiones();
   if(esMovil){cambiar(activa,{arriba:false});Cuenta.actualizarMovil();pintarSonidoMovil();pintarPerfil();pintarAcademy();}
   else{
    document.body.removeAttribute('data-movil-pestana');
@@ -7497,8 +7584,8 @@ const Movil = (function(){
   }
   if(accion.dataset.movilAction==='sonido'){
    e.preventDefault();
-   const interruptor=document.getElementById('snd');
-   if(interruptor)interruptor.click();
+   /* El interruptor vive solo aquí desde el 23/12/2026 (antes, también en la cabecera). */
+   Sonido.despertar();Sonido.activo=!Sonido.activo;
    pintarSonidoMovil();
   }
  });
@@ -7603,6 +7690,11 @@ const Movil = (function(){
 (function(){
  if(typeof location==='undefined'||typeof window==='undefined'||!window.addEventListener)return;
  const ir=()=>{
+  if(location.hash==='#perfil'){
+   if(typeof history!=='undefined'&&history.replaceState)history.replaceState(history.state,'',location.pathname+location.search);
+   if(typeof Cuenta!=='undefined'&&Cuenta.irAPerfil)Cuenta.irAPerfil();
+   return;
+  }
   if(location.hash!=='#perfil-avisos')return;
   if(typeof history!=='undefined'&&history.replaceState)history.replaceState(history.state,'',location.pathname+location.search);
   if(typeof Cuenta!=='undefined'&&Cuenta.irAPerfilAvisos)Cuenta.irAPerfilAvisos();
