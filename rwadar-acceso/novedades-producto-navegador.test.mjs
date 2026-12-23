@@ -217,7 +217,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
       await pagina.waitForSelector('#novedadesDialogo', { state: 'detached', timeout: 5000 });
       assert.equal(await pagina.evaluate(c => localStorage.getItem(c), CLAVE), NOVEDADES.version);
       // Se puede seguir usando Inicio (nada queda delante).
-      if (movil) { await pagina.click('#movilTabMas'); await pagina.waitForTimeout(250); await pagina.click('#movilTabInicio'); }
+      if (movil) { await pagina.click('#cbAbajo [data-cb-ir=perfil]'); await pagina.waitForTimeout(250); await pagina.click('#cbAbajo [data-cb-ir=inicio]'); }
       await abrirInicio(pagina, local.url + '/', { limpiar: false });
       await noSale(pagina, 'tras «Entendido»');
       if (CAPTURAS && movil) await pagina.screenshot({ path: path.join(CAPTURAS, `inicio-sin-ventana-${ancho}x${alto}.png`) });
@@ -239,12 +239,12 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
       await pagina.waitForSelector('#novedadesDialogo', { state: 'detached', timeout: 5000 });
       await pagina.waitForTimeout(600);
       const tras = await pagina.evaluate(c => ({ visto: localStorage.getItem(c), ruta: location.pathname, hash: location.hash,
-        abierta: document.documentElement.classList.contains('nov-abierta'), pestana: document.getElementById('movilTabMas').getAttribute('aria-selected'),
+        abierta: document.documentElement.classList.contains('nov-abierta'), pestana: document.querySelector('#cbAbajo [data-cb-ir=perfil]').getAttribute('aria-current'),
         foco: document.activeElement && document.activeElement.id, panel: !document.getElementById('movilPanelMas').hidden }), CLAVE);
       assert.equal(tras.visto, NOVEDADES.version, '«Activar avisos» cuenta como vista, como «Entendido»');
-      assert.deepEqual([tras.ruta, tras.hash, tras.abierta], ['/', '', false], 'en Inicio, sin el ancla y con la página libre');
+      assert.deepEqual([tras.ruta, tras.hash, tras.abierta], ['/', '#perfil', false], 'en Perfil (su dirección desde el 23/12/2026), sin el ancla de avisos y con la página libre');
       if (movil) {
-        assert.equal(tras.pestana, 'true', 'abre la pestaña Perfil');
+        assert.equal(tras.pestana, 'page', 'abre la pestaña Perfil');
         assert.ok(tras.panel, 'con el panel de Perfil a la vista');
         assert.equal(tras.foco, 'perfilAvisosTit', 'y el foco en «Avisos»');
         if (CAPTURAS) await pagina.screenshot({ path: path.join(CAPTURAS, `activar-avisos-perfil-${ancho}x${alto}.png`) });
@@ -310,11 +310,11 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
       // 6 · El camino a Perfil › Avisos: /#perfil-avisos se quita de la dirección y, en el móvil, abre Perfil en Avisos.
       await Promise.all([pagina.waitForURL(u => new URL(u).pathname === '/'), pagina.click('.nov-cta-boton')]);
       await pagina.waitForTimeout(600);
-      const perfil = await pagina.evaluate(() => ({ hash: location.hash, pestana: document.getElementById('movilTabMas').getAttribute('aria-selected'),
+      const perfil = await pagina.evaluate(() => ({ hash: location.hash, pestana: document.querySelector('#cbAbajo [data-cb-ir=perfil]').getAttribute('aria-current'),
         foco: document.activeElement && document.activeElement.id, panel: !document.getElementById('movilPanelMas').hidden }));
-      assert.equal(perfil.hash, '', 'el ancla se quita de la dirección');
+      assert.equal(perfil.hash, '#perfil', 'el ancla de avisos se cambia por la dirección de Perfil');
       if (movil) {
-        assert.equal(perfil.pestana, 'true', 'abre la pestaña Perfil');
+        assert.equal(perfil.pestana, 'page', 'abre la pestaña Perfil');
         assert.ok(perfil.panel, 'con el panel de Perfil a la vista');
         assert.equal(perfil.foco, 'perfilAvisosTit', 'y el foco en «Avisos»');
         if (CAPTURAS) await pagina.screenshot({ path: path.join(CAPTURAS, `perfil-avisos-${ancho}x${alto}.png`) });

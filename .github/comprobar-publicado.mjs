@@ -181,7 +181,7 @@ if (conCuenta) {
   }
 }
 ok(`el índice muestra ${publicadas.length} lecciones disponibles y ${pendientes.length} «Próximamente»`,
-  indice.texto.includes(`<progress max="${publicadas.length}"`) &&
+  indice.texto.includes(`<progress class="x-prog" max="${publicadas.length}"`) &&
   (indice.texto.match(/ac-tarjeta ac-tarjeta-pronto/g) || []).length === pendientes.length);
 const sinBarra = await pedir('/academy');
 ok('/academy redirige a /academy/', [301, 308].includes(sinBarra.estado) &&

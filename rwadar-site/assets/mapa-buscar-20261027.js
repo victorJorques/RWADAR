@@ -142,13 +142,13 @@
     const r=lienzo.getBoundingClientRect();
     if(lado==='arriba'){
      let tope=0;
-     for(const n of document.querySelectorAll('.hdr,.movil-cabecera'))if(n.getClientRects().length)tope=Math.max(tope,n.getBoundingClientRect().bottom);
+     for(const n of document.querySelectorAll('.cb'))if(n.getClientRects().length)tope=Math.max(tope,n.getBoundingClientRect().bottom);
      // Los avisos van arriba, sobre el mapa: la ficha se abre por debajo.
      if(avisos&&avisos.offsetHeight)tope=Math.max(tope,avisos.getBoundingClientRect().bottom);
      return 12+Math.max(0,tope-r.top);
     }
     let suelo=innerHeight;
-    for(const n of document.querySelectorAll('.movil-nav'))if(n.getClientRects().length)suelo=Math.min(suelo,n.getBoundingClientRect().top);
+    for(const n of document.querySelectorAll('.cb-abajo'))if(n.getClientRects().length)suelo=Math.min(suelo,n.getBoundingClientRect().top);
     const zoom=lienzo.querySelector('.leaflet-control-zoom');
     return 12+Math.max(zoom?r.bottom-zoom.getBoundingClientRect().top:0,r.bottom-suelo);
    }};

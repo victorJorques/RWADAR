@@ -142,7 +142,7 @@
     // El botón de la vista abierta no se repite debajo del formulario: en «Entrar»
     // sobraba «Ya tengo cuenta» (QA 04/11/2026, n.º 27).
     for (const otro of document.querySelectorAll('#acciones [data-vista]')) if (otro.closest && otro.closest('#acciones')) otro.hidden = otro.dataset.vista === vista;
-    $('titulo').textContent = nueva ? 'Elige tu nueva contraseña' : alta ? 'Crea tu cuenta gratuita' : vista === 'entrar' ? 'Tu radar, con tu cuenta' : 'Recupera tu acceso';
+    $('titulo').textContent = nueva ? 'Elige tu nueva contraseña' : alta ? 'Crear cuenta gratis' : vista === 'entrar' ? 'Entrar en tu cuenta' : 'Recupera tu acceso';
     mensaje('');
   }
   async function api(accion, data) {

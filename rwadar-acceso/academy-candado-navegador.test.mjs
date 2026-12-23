@@ -64,9 +64,11 @@ test('el índice y la portada enseñan todas las lecciones y un recuadro que dic
   for (const [nombre, html, nivelTitulo] of [['academy/index.html', indice, 'h2'], ['index.html (bloque de lecciones)', bloquePortada, 'h4']]) {
     const { caja, resto, ini } = partesCandado(html);
     // Todas las lecciones van dentro del contenido bloqueado, ninguna en el recuadro ni antes.
-    const lecciones = [...html.matchAll(/href="\/academy\/([a-z0-9-]+)"/g)].map(m => m[1]);
+    const lecciones = [...resto.matchAll(/href="\/academy\/([a-z0-9-]+)"/g)].map(m => m[1]);
     assert.equal(lecciones.length, 9, nombre);
-    assert.ok([...html.matchAll(/href="\/academy\/[a-z0-9-]+"/g)].every(m => m.index > ini + caja.length), nombre + ': ninguna lección fuera del bloque');
+    // Desde el 23/12/2026 (prototipo de Víctor) el índice abre con la «Ruta gratuita»: las tres del nivel 1, por su enlace corto.
+    const antes = [...html.slice(0, ini + caja.length).matchAll(/href="\/academy\/([a-z0-9-]+)"/g)].map(m => m[1]);
+    assert.deepEqual(antes, nombre === 'academy/index.html' ? lecciones.slice(0, 3) : [], nombre + ': antes del bloque, solo la ruta gratuita');
     assert.ok(lecciones.every(slug => resto.includes(`href="/academy/${slug}"`)), nombre);
     // Solo la primera lección dice «Ábrela sin cuenta»; las demás, «Con cuenta gratuita».
     assert.equal((resto.match(/Ábrela sin cuenta/g) || []).length, 1, nombre);
@@ -91,19 +93,23 @@ test('el índice y la portada enseñan todas las lecciones y un recuadro que dic
   assert.equal(academyMod.ENTRAR_ACADEMY, '/acceso?volver=/academy/&vista=entrar');
   // El tutorial 3D sigue nítido y público: fuera del candado en las dos páginas. En el
   // índice va detrás del bloque (revisión del 08/11/2026: el candado, en la primera pantalla).
-  assert.equal((indice.match(/Empezar tutorial 3D/g) || []).length, 1);
-  assert.ok(indice.indexOf('Empezar tutorial 3D') > partesCandado(indice).ini && indice.indexOf('Empezar tutorial 3D') < indice.indexOf('<p class="ac-nota">'));
+  // Desde el 23/12/2026 sale además como tercera ruta, antes del bloque.
+  assert.equal((indice.match(/Empezar tutorial 3D/g) || []).length, 2);
+  assert.ok(indice.indexOf('Empezar tutorial 3D') < partesCandado(indice).ini);
+  assert.ok(indice.lastIndexOf('Empezar tutorial 3D') > partesCandado(indice).ini && indice.lastIndexOf('Empezar tutorial 3D') < indice.indexOf('<p class="ac-nota">'));
   assert.ok(portada.indexOf('Empezar tutorial 3D') < portada.indexOf('data-academy-candado'));
   assert.equal((portada.match(/data-academy-candado /g) || []).length, 1, 'un solo candado en la portada: el de las lecciones');
 });
 
 // Revisión del 08/11/2026 (hallazgos 4, 5 y 6).
-test('el índice pone el candado justo bajo la entradilla, con los saltos de nivel dentro y el tutorial 3D detrás', () => {
+test('el índice abre con la ruta gratuita y las rutas, y pone el candado justo detrás, con los saltos de nivel dentro y el tutorial 3D detrás', () => {
   const { resto, ini } = partesCandado(indice);
-  const iniCab = indice.indexOf('<header class="ac-portada-cab">'), finCab = indice.indexOf('</header>', iniCab);
+  const iniCab = indice.indexOf('<header class="ac-portada-cab x-cab">'), finCab = indice.indexOf('</header>', iniCab);
   const cabecera = indice.slice(iniCab, finCab);
-  // Entre la cabecera y el candado no hay nada más: el candado es lo primero tras la entradilla.
-  assert.equal(indice.slice(finCab + '</header>'.length, ini).trim(), '');
+  // Entre la cabecera y el candado, solo la ruta gratuita y las tres rutas (prototipo de Víctor, 23/12/2026).
+  assert.deepEqual([...indice.slice(finCab, ini).matchAll(/<section[^>]*>/g)].map(m => m[0]),
+    ['<section class="x-ruta" aria-labelledby="rutaTit">', '<section aria-labelledby="rutasTit">']);
+  assert.deepEqual([...indice.slice(finCab, ini).matchAll(/href="([^"]+)"/g)].map(m => m[1]).slice(3), ['#intermedio', '#avanzado', '/#explain']);
   // En la cabecera, solo la sobrelínea «Gratis con tu cuenta» (sin repetir el botón del recuadro)
   // y su versión con cuenta, oculta; ni el tutorial 3D ni los saltos.
   assert.ok(cabecera.includes('<p class="ac-sobrelinea" data-academy-sin-cuenta>Gratis con tu cuenta</p>\n    <p class="ac-sobrelinea" data-academy-con-cuenta hidden>Lecciones desbloqueadas</p>'));
@@ -123,7 +129,7 @@ test('el índice pone el candado justo bajo la entradilla, con los saltos de niv
   // Con "publico", todo como antes: tutorial y saltos en la cabecera, sin marcas.
   const academy = academyMod.cargarAcademy();
   const publico = academyMod.construirSalidas({ ...academy, acceso: 'publico' }).get(path.join(SITIO, 'academy', 'index.html'));
-  const cabPublico = publico.slice(publico.indexOf('<header class="ac-portada-cab">'), publico.indexOf('</header>', publico.indexOf('<header class="ac-portada-cab">')));
+  const cabPublico = publico.slice(publico.indexOf('<header class="ac-portada-cab x-cab">'), publico.indexOf('</header>', publico.indexOf('<header class="ac-portada-cab x-cab">')));
   assert.ok(cabPublico.includes('<ol class="ac-saltos" aria-label="Niveles">') && cabPublico.includes('<section class="ac-extra ac-tutorial"') &&
     cabPublico.indexOf('ac-tutorial') < cabPublico.indexOf('ac-saltos') && !publico.includes('data-academy-sin-cuenta'));
 });
@@ -500,11 +506,13 @@ test('en Chromium: sin sesión se leen las lecciones con su recuadro (también s
       const [indiceEstado] = await estado(page);
       assert.deepEqual(indiceEstado, { estado: 'bloqueado', inert: false, ariaHidden: null, difuminado: false, capaVisible: true, enfocable: true, linea: '' });
       assert.deepEqual(await recuadro(page), CON_BOTONES, 'tras el 401 se ven los botones');
-      assert.deepEqual(await marcas(page), { sinCuenta: [true], conCuenta: [false] });
+      const m0 = await marcas(page);
+      assert.ok(m0.sinCuenta.length === 10 && m0.sinCuenta.every(Boolean), 'la sobrelínea y la etiqueta de las nueve lecciones');
+      assert.deepEqual(m0.conCuenta, [false]);
       // Con el teclado se llega al recuadro, a los niveles y a las lecciones.
       await page.evaluate(() => document.activeElement && document.activeElement.blur());
       const enfocados = [];
-      for (let i = 0; i < 40; i++) {
+      for (let i = 0; i < 80; i++) {
         await page.keyboard.press('Tab');
         enfocados.push(await page.evaluate(() => document.activeElement?.getAttribute('href') || document.activeElement?.tagName));
       }
@@ -556,8 +564,8 @@ test('en Chromium: sin sesión se leen las lecciones con su recuadro (también s
     for (const [ruta, ancho] of [['/academy/', 390], ['/academy/', 1280], ['/', 1280], ['/', 390]]) {
       const { page, contexto, violaciones } = await abrir(con, ruta, { ancho });
       await esperarEstado(page, 'abierto');
-      // En el móvil, las lecciones de la portada están en la pestaña Academy.
-      if (ruta === '/' && ancho < 768) await page.locator('[data-movil-tab="academy"]').click();
+      // Las lecciones de la portada van debajo del tutorial 3D (/#explain).
+      if (ruta === '/') { await page.evaluate(() => { location.hash = '#explain'; }); await page.waitForTimeout(300); }
       await page.waitForTimeout(450); // fin de la transición del difuminado
       for (const e of await estado(page)) {
         assert.deepEqual(e, { estado: 'abierto', inert: false, ariaHidden: null, difuminado: false, capaVisible: false, enfocable: true, linea: '' }, ruta);
@@ -571,7 +579,7 @@ test('en Chromium: sin sesión se leen las lecciones con su recuadro (también s
         const r = await page.evaluate(() => ({ alto: document.querySelector('[data-academy-candado-contenido]').getBoundingClientRect().height,
           etiqueta: [...document.querySelectorAll('.ac-portada-cab .ac-sobrelinea')].filter(e => getComputedStyle(e).display !== 'none').map(e => e.textContent) }));
         assert.ok(r.alto > 1200, JSON.stringify(r));
-        assert.deepEqual(r.etiqueta, ['RWAdar Academy', 'Lecciones desbloqueadas']);
+        assert.deepEqual(r.etiqueta, ['Lecciones desbloqueadas']);
       }
       if (ruta === '/') {
         const textos = await page.evaluate(() => [...document.querySelectorAll('.academia-lecciones-cab > *')]
@@ -623,25 +631,31 @@ test('en Chromium: sin sesión se leen las lecciones con su recuadro (también s
       assert.ok(Math.abs(lenta - 2000) < 150, `con respuesta lenta vuelve a ${lenta} (rápida: ${rapida})`);
       await contexto.close();
     }
-    // La primera pantalla, sin desplazar, enseña el recuadro con sus dos botones y, debajo, las lecciones nítidas.
+    // La primera pantalla, sin desplazar, enseña el título y la ruta gratuita con su primera lección (prototipo de Víctor); el
+    // recuadro, con sus dos botones, cabe en una pantalla y no pisa las lecciones.
     for (const [ancho, alto] of [[390, 844], [1280, 800], [1920, 1080]]) {
       const { page, contexto } = await abrir(sin, '/academy/', { ancho, alto });
       await decidido(page);
       const r = await page.evaluate(() => {
         const rect = e => e.getBoundingClientRect(), dentro = c => c.top >= 0 && c.bottom <= innerHeight && c.height > 0;
         const contenido = document.querySelector('[data-academy-candado-contenido]');
-        return { scrollY, titulo: dentro(rect(document.querySelector('.candado-tit'))),
+        const primera = scrollY === 0 && ['h1', '#rutaTit', '.x-lec'].map(q => dentro(rect(document.querySelector(q))));
+        document.querySelector('.candado-caja').scrollIntoView({ block: 'center' });
+        return { primera, titulo: dentro(rect(document.querySelector('.candado-tit'))),
           botones: [...document.querySelectorAll('.candado-boton')].map(b => dentro(rect(b))),
           sinPisar: rect(document.querySelector('.candado-caja')).bottom <= rect(contenido).top, nitido: getComputedStyle(contenido).filter === 'none' };
       });
-      assert.deepEqual(r, { scrollY: 0, titulo: true, botones: [true, true], sinPisar: true, nitido: true }, `${ancho}×${alto}`);
+      assert.deepEqual(r, { primera: [true, true, true], titulo: true, botones: [true, true], sinPisar: true, nitido: true }, `${ancho}×${alto}`);
       await contexto.close();
     }
-    // El foco: desde la entradilla, el Tab va a los dos botones y a los niveles; con un ancla, sigue en ese nivel.
+    // El foco: desde la entradilla, el Tab va a la primera lección; tras las rutas, a los dos botones y a los niveles; con un ancla, sigue en ese nivel.
     {
       const { page, contexto } = await abrir(sin, '/academy/', { ancho: 1280, alto: 800 });
       await decidido(page);
       await page.click('.ac-entradilla');
+      await page.keyboard.press('Tab');
+      assert.equal(await page.evaluate(() => document.activeElement.getAttribute('data-academy-paso')), 'que-significa-tokenizar-un-activo', 'lo primero, la lección abierta');
+      await page.locator('.x-rutas a').last().focus();
       const orden = [];
       for (let i = 0; i < 2; i++) { await page.keyboard.press('Tab'); orden.push(await activo(page)); }
       assert.deepEqual(orden, ['Crear cuenta gratis', 'Ya tengo cuenta: entrar']);
@@ -678,7 +692,9 @@ test('en Chromium: sin sesión se leen las lecciones con su recuadro (también s
       const [bloque] = await estado(page);
       assert.equal(bloque.estado, 'bloqueado'); assert.equal(bloque.inert, false); assert.equal(bloque.difuminado, false); assert.equal(bloque.capaVisible, true);
       assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('.academia-destacada')).filter), 'none');
-      assert.deepEqual(await marcas(page), { sinCuenta: [true, true], conCuenta: [false, false] });
+      const m1 = await marcas(page);
+      assert.ok(m1.sinCuenta.length === 11 && m1.sinCuenta.every(Boolean), 'los dos textos y la etiqueta de las nueve lecciones');
+      assert.deepEqual(m1.conCuenta, [false, false]);
       await contexto.close();
     }
     // De principio a fin: «Ya tengo cuenta: entrar» → /acceso abierto en «Entrar» → vuelve a /academy/ abierto.
@@ -700,9 +716,9 @@ test('en Chromium: sin sesión se leen las lecciones con su recuadro (también s
       await page.waitForURL(/\/academy\/$/, { timeout: 15000 });
       await esperarEstado(page, 'abierto');
       await page.waitForTimeout(450); // fin de la transición del difuminado
-      // Arriba del todo, sin bajar, se ve que se ha abierto (hallazgo 5): «Lecciones desbloqueadas» y los niveles nítidos.
+      // Arriba del todo, sin bajar, se ve que se ha abierto (hallazgo 5): «Lecciones desbloqueadas» y la primera lección.
       assert.deepEqual(await page.evaluate(() => {
-        const salto = document.querySelector('.ac-saltos a'), c = salto.getBoundingClientRect();
+        const salto = document.querySelector('.x-lec'), c = salto.getBoundingClientRect();
         const etiqueta = document.querySelector('.ac-portada-cab [data-academy-con-cuenta]');
         return { scrollY, etiqueta: getComputedStyle(etiqueta).display !== 'none' && etiqueta.textContent, salto: c.bottom <= innerHeight,
           nitido: getComputedStyle(document.querySelector('[data-academy-candado-contenido]')).filter };

@@ -636,8 +636,8 @@ test('rutaFoto con y sin ancho, srcsetFoto y atributosFoto por papel', () => {
   assert.equal(m.atributosFoto({}, 'portada'), null);
   assert.throws(() => m.atributosFoto(n, 'otro'), /papel/);
   assert.deepEqual(m.SIZES, {
-    portada: '(min-width:64em) min(66vw, 860px), calc(100vw - 32px)',
-    tarjeta: '(min-width:64em) min(33vw, 420px), (min-width:22em) calc(50vw - 22px), 112px',
+    portada: '(min-width:48em) min(53vw, 610px), 112px',
+    tarjeta: '(min-width:48em) 180px, 112px',
     ancha: '(min-width:64em) min(66vw, 860px), (min-width:22em) calc(100vw - 32px), 112px',
     anchaDos: '(min-width:64em) min(33vw, 420px), (min-width:22em) calc(100vw - 32px), 112px',
     anchaTres: '(min-width:64em) min(66vw, 860px), (min-width:22em) calc(50vw - 22px), 112px',

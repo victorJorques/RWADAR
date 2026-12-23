@@ -665,12 +665,13 @@ const rutaCatalogo = '/assets/catalogo-publico-20261022.js';
 // La sexta, «Noticias del sector» (10/11/2026); la séptima, «Mercado y noticias» al estilo de una app de bolsa (11/11/2026);
 // la novena, «Calcula tus números» (11/11/2026); la décima, «Novedades de RWAdar» (12/11/2026).
 // La undécima, «Compartir esta ficha» (01/12/2026).
-prueba('las once hojas propias versionadas cargan en el orden declarado',
+// La duodécima, la interfaz del prototipo de Víctor (23/12/2026): va la última y manda sobre las demás.
+prueba('las doce hojas propias versionadas cargan en el orden declarado',
   JSON.stringify(estilos.map(estilo=>estilo[1])) === JSON.stringify([
     '/assets/rwadar-20260820.css','/assets/cartera-cuenta-ui-20261028.css','/assets/idioma-20261022.css','/assets/mapa-buscar-20261027.css',
     '/assets/academy-candado-20261108.css','/assets/noticias-sector-20261110.css','/assets/mercado-20261111.css',
     '/assets/secciones-20261110.css','/assets/calculadora-20261111.css','/assets/novedades-producto-20261112.css',
-    '/assets/compartir-20261201.css']));
+    '/assets/compartir-20261201.css','/assets/interfaz-20261223.css']));
 for (const recurso of [rutaScriptApp, rutaCatalogo, rutaAnalitica, estilos[0][1], '/assets/privacidad-20260820.css', '/assets/error-20260820.css'])
   prueba(`existe ${recurso}`, fs.existsSync(path.join(sitio, '.' + recurso)));
 
@@ -3629,7 +3630,7 @@ prueba('privacidad: los avisos de novedades se explican, ya se activan en Perfil
     privacidadLineal.indexOf('<p id="firebase-android">') < privacidadLineal.indexOf('<h2>6 · Correos de servicio</h2>') &&
     privacidadLineal.includes('<a href="#firebase-android">apartado 5</a>') &&
     // 14/11/2026: notificaciones sin cuenta (§6 «Notificaciones sin cuenta»). 21/11/2026: la campana sin cuenta.
-    privacidad.includes('Versión revisada el <time datetime="2026-11-21">21 de noviembre de 2026</time>'));
+    privacidad.includes('Versión revisada el <time datetime="2026-12-23">23 de diciembre de 2026</time>'));
 }
 // Revisión legal del 06/11/2026: lo que ya es cierto con los avisos todavía apagados.
 const seccionAvisos =privacidadLineal.slice(privacidadLineal.indexOf('<h3 id="avisos-novedades">'), privacidadLineal.indexOf('<h2 id="consultas-b2b">'));

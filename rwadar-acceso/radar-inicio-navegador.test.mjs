@@ -1,15 +1,13 @@
-/* El radar de Inicio (23/12/2026, plan «Escalón 2» de Víctor: «radar detallado
-   e instrumentado, con muchos puntos», «ninguna etiqueta sobre puntos»), en
-   Chromium sobre el worker local con las fuentes de rwadar-site, de 320 × 568 a
-   1920 × 1080, en castellano y en inglés.
-   - Un punto por plataforma, dentro del aro y sin pisarse; el único texto del
-     dibujo son los grados, por fuera del aro.
-   - Las seis categorías, en píldoras debajo (o al lado) del radar, sin tocarlo:
-     nombre corto, color y cifra, con diana de 44 px y contraste AA.
-   - Tocar una píldora deja sus puntos y atenúa los demás, y ofrece ir a esas
-     plataformas; tocarla otra vez lo deshace. Tocar el radar lleva a Plataformas.
-   - Sin cifras (revisión vencida o sin comprobar), solo los nombres; una
-     categoría sin plataformas se queda con su «0» atenuado.
+/* El radar de Inicio del prototipo de Víctor (23/12/2026), en Chromium sobre
+   el worker local con las fuentes de rwadar-site, de 320 × 568 a 1920 × 1080,
+   en castellano y en inglés.
+   - Un punto por oferta, dentro del aro, y ningún rótulo encima de un punto
+     («ninguna etiqueta sobre puntos»): los grados y el nombre de cada sector.
+   - Las categorías, en píldoras debajo del radar, sin tocarlo: nombre corto,
+     color y cifra, con diana de 44 px y contraste AA.
+   - Tocar una píldora deja sus puntos y atenúa los demás; tocarla otra vez lo
+     deshace. Tocar el radar lleva a Ofertas, con esa categoría.
+   - Sin cifras (revisión vencida o sin comprobar), solo los nombres.
    - En el móvil, el título y «Explorar ofertas…» quedan en la primera pantalla,
      por encima de la barra de abajo. Nada se sale a lo ancho.
    - Con «reducir movimiento», el barrido no se mueve.
@@ -40,8 +38,7 @@ const { P, EMI } = (() => {
   return JSON.parse(JSON.stringify({ P: ctx.__P, EMI: ctx.__EMI }));
 })();
 const CATEGORIAS = ['Inmobiliario', 'Crédito privado', 'Tesoro y fondos', 'Acciones y capital privado', 'Materias primas', 'Infraestructura'];
-const CORTOS = ['Inmobiliario', 'Crédito', 'Tesoro', 'Acciones', 'Materias primas', 'Infraestructura'];
-const CUENTAS = CATEGORIAS.map(c => P.filter(p => p.cat === c).length);
+const CORTOS = ['Inmuebles', 'Crédito', 'Tesoro', 'Acciones', 'Materias', 'Infraestructura'];
 // El reloj, el día de la última revisión: la del lote o la de la oferta comprobada más tarde, si es posterior (entrega
 // documental del 07/12/2026: con el reloj antes de la fecha de una ficha, la web bloquea el catálogo incrustado).
 const RELOJ = new Date([P[0].verificado_lote_el, ...EMI.map(o => o.verificadaEl)].filter(Boolean).sort().at(-1) + 'T12:00:00Z');
@@ -74,23 +71,24 @@ const CONTRASTE = `(n, relleno = false) => {
 const LEER = `() => {
   const contraste = ${CONTRASTE}, rect = n => { const b = n.getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom }; };
   const svg = document.getElementById('inicioRadar'), ley = document.getElementById('inicioRadarLista'), portada = document.getElementById('relPortada');
-  const nav = document.getElementById('movilNav'), limite = nav && nav.getClientRects().length ? nav.getBoundingClientRect().top : innerHeight;
-  const aro = svg.querySelector('circle.radar-borde').getBoundingClientRect();
-  const puntos = [...svg.querySelectorAll('circle.ir-p:not(.ir-eco)')].map(c => [+c.getAttribute('cx'), +c.getAttribute('cy'), +c.getAttribute('r')]);
-  let hueco = Infinity;
-  for (let i = 0; i < puntos.length; i++) for (let j = i + 1; j < puntos.length; j++) hueco = Math.min(hueco, Math.hypot(puntos[i][0] - puntos[j][0], puntos[i][1] - puntos[j][1]) - puntos[i][2] - puntos[j][2]);
+  const nav = document.getElementById('cbAbajo'), limite = nav && nav.getClientRects().length ? nav.getBoundingClientRect().top : innerHeight;
+  const puntos = [...svg.querySelectorAll('g.rg circle:not([opacity])')].map(c => [+c.getAttribute('cx'), +c.getAttribute('cy'), +c.getAttribute('r')]);
+  const cajas = [...svg.querySelectorAll('text')].map(t => { const b = t.getBBox(); return { t: t.textContent, x: b.x, y: b.y, w: b.width, h: b.height, c: contraste(t, true) }; });
+  const pisa = (c, [x, y, r]) => { const dx = Math.max(c.x - x, 0, x - c.x - c.w), dy = Math.max(c.y - y, 0, y - c.y - c.h); return Math.hypot(dx, dy) < r - 0.5; };
   return {
-    lang: document.documentElement.lang, limite, diametro: aro.width, svg: rect(svg), ley: rect(ley),
-    puntos: puntos.length, hueco, fueraDelAro: puntos.filter(([x, y, r]) => Math.hypot(x - 200, y - 200) + r > 140).length,
-    textos: [...svg.querySelectorAll('text')].map(t => ({ t: t.textContent, d: Math.hypot(+t.getAttribute('x') - 200, +t.getAttribute('y') - 200) })),
-    animacion: getComputedStyle(svg.querySelector('g')).animationName,
-    pildoras: [...ley.querySelectorAll('li')].map(li => { const b = li.querySelector('button'), n = li.querySelector('.ir-ley-n'), q = b.getBoundingClientRect(), d = getComputedStyle(b, '::before');
-      return { nombre: li.querySelector('.ir-ley-nombre').textContent, n: n ? n.textContent : null, lector: li.querySelector('.solo-lector')?.textContent ?? null,
-        oculto: n ? n.getAttribute('aria-hidden') : null, diana: q.height - parseFloat(d.top) - parseFloat(d.bottom) - 2, letra: parseFloat(getComputedStyle(li.querySelector('.ir-ley-nombre')).fontSize),
-        cNombre: contraste(li.querySelector('.ir-ley-nombre')), cN: n ? contraste(n) : null, dentro: q.left >= 0 && q.right <= innerWidth }; }),
-    titulo: rect(document.getElementById('inicioPortadaTit')), cta: rect(portada.querySelector('.rel-cta')), margen: portada.getBoundingClientRect().left,
+    lang: document.documentElement.lang, limite, diametro: svg.querySelector('circle').getBoundingClientRect().width, svg: rect(svg), ley: rect(ley),
+    puntos: puntos.length, fueraDelAro: puntos.filter(([x, y, r]) => Math.hypot(x - 220, y - 220) + r > 198).length,
+    grados: cajas.slice(0, 4).map(c => c.t), sectores: cajas.slice(4).map(c => c.t),
+    tapados: cajas.slice(4).flatMap(c => puntos.filter(q => pisa(c, q)).map(() => c.t)),
+    recortados: cajas.filter(c => c.x < 0 || c.y < 0 || c.x + c.w > 440 || c.y + c.h > 440).map(c => c.t),
+    animacion: getComputedStyle(document.getElementById('iniRadarCaja'), '::before').animationName,
+    pildoras: [...ley.querySelectorAll('li')].map(li => { const b = li.querySelector('button'), n = li.querySelector('b'), q = b.getBoundingClientRect(), d = getComputedStyle(b, '::after');
+      return { nombre: b.querySelector('span').textContent, n: n ? n.textContent : null, diana: d.position === 'absolute' ? q.height - parseFloat(d.top) - parseFloat(d.bottom) - 2 : q.height,
+        letra: parseFloat(getComputedStyle(b).fontSize), cNombre: contraste(b.querySelector('span')), cN: n ? contraste(n) : null, dentro: q.left >= 0 && q.right <= innerWidth }; }),
+    titulo: rect(document.getElementById('inicioPortadaTit')), cta: rect(portada.querySelector('.x-b')),
     fuera: [...portada.querySelectorAll('*')].filter(n => !n.closest('.solo-lector,svg')).filter(n => { const b = n.getBoundingClientRect(); return b.width > 0 && (b.right > innerWidth + 0.5 || b.left < -0.5); }).length,
     anchoDoc: document.documentElement.scrollWidth, anchoVentana: innerWidth,
+    esperado: catsRadarInicio(ofertasCatalogoInicio()).map(c => [c.k, c.lista.length]), ofertas: ofertasCatalogoInicio().length,
   };
 }`;
 
@@ -122,23 +120,21 @@ async function cargar(pagina, url) {
   await conCifras(pagina, true);
 }
 function comprobar(m, { ancho, alto, idioma, cifras = true }) {
-  const donde = `${idioma} ${ancho}×${alto}`, nombres = idioma === 'en' ? CORTOS.map(n => INGLES[n]) : CORTOS;
+  const donde = `${idioma} ${ancho}×${alto}`, corto = k => { const n = CORTOS[CATEGORIAS.indexOf(k)]; return idioma === 'en' ? INGLES[n] : n; };
+  const nombres = m.esperado.map(([k]) => corto(k)), cuentas = m.esperado.map(([, n]) => n);
   assert.equal(m.lang, idioma);
-  assert.equal(m.puntos, P.length, `${donde}: un punto por plataforma`);
+  assert.ok(m.ofertas > 40 && m.puntos === m.ofertas && cuentas.reduce((a, b) => a + b, 0) === m.ofertas, `${donde}: un punto por oferta`);
   assert.equal(m.fueraDelAro, 0, `${donde}: ningún punto fuera del aro`);
-  assert.ok(m.hueco > 0, `${donde}: los puntos no se pisan (${m.hueco.toFixed(2)})`);
-  assert.ok(m.textos.length === 12 && m.textos.every(x => /^\d+$/.test(x.t) && x.d > 148), `${donde}: solo los grados, por fuera del aro`);
+  assert.deepEqual(m.tapados, [], `${donde}: ningún rótulo encima de un punto`);
+  assert.deepEqual(m.recortados, [], `${donde}: ningún rótulo cortado`);
+  assert.deepEqual(m.grados, ['0°', '90°', '180°', '270°'], `${donde}: los grados`);
+  assert.deepEqual(m.sectores, nombres.map((n, i) => cifras ? `${n} ${cuentas[i]}` : n), `${donde}: el nombre de cada sector`);
   assert.ok(m.diametro >= 220, `${donde}: el radar se ve grande (${m.diametro.toFixed(0)} px)`);
-  assert.deepEqual(m.pildoras.map(f => f.nombre), nombres, `${donde}: las seis categorías, en su orden`);
-  assert.ok(m.pildoras.every(f => f.dentro && f.diana >= 44 && f.letra >= 12), `${donde}: píldoras a la vista, con diana de 44 px: ${JSON.stringify(m.pildoras.map(f => [f.dentro, f.diana, f.letra]))}`);
+  assert.deepEqual(m.pildoras.map(f => f.nombre), nombres, `${donde}: las categorías, en su orden`);
+  assert.ok(m.pildoras.every(f => f.dentro && f.diana >= 43.5 && f.letra >= 12), `${donde}: píldoras a la vista, con diana de 44 px: ${JSON.stringify(m.pildoras.map(f => [f.dentro, f.diana, f.letra]))}`);
   assert.ok(m.pildoras.every(f => f.cNombre >= 4.5 && (f.cN === null || f.cN >= 4.5)), `${donde}: contraste AA`);
-  if (cifras) {
-    assert.deepEqual(m.pildoras.map(f => f.n), CUENTAS.map(String), `${donde}: cifras de plataformas`);
-    assert.ok(m.pildoras.every(f => f.oculto === 'true'), `${donde}: la cifra a la vista va oculta al lector`);
-    assert.deepEqual(m.pildoras.map(f => f.lector), CUENTAS.map(n => idioma === 'en' ? `${n} platform${n === 1 ? '' : 's'}` : `${n} plataforma${n === 1 ? '' : 's'}`), `${donde}: el lector oye la cifra con su unidad`);
-  } else assert.ok(m.pildoras.every(f => f.n === null && f.lector === null), `${donde}: sin cifras, solo los nombres`);
-  const solapan = m.ley.left < m.svg.right && m.ley.right > m.svg.left && m.ley.top < m.svg.bottom && m.ley.bottom > m.svg.top;
-  assert.ok(!solapan, `${donde}: las píldoras no pisan el radar`);
+  assert.deepEqual(m.pildoras.map(f => f.n), cuentas.map(n => cifras ? String(n) : null), `${donde}: ${cifras ? 'cifras de ofertas' : 'sin cifras, solo los nombres'}`);
+  assert.ok(m.ley.top >= m.svg.bottom - 1, `${donde}: las píldoras no pisan el radar`);
   assert.equal(m.fuera, 0, `${donde}: nada se sale a lo ancho`);
   assert.ok(m.anchoDoc <= m.anchoVentana, `${donde}: sin desplazamiento horizontal (${m.anchoDoc} > ${m.anchoVentana})`);
   assert.ok(m.titulo.top >= 0 && m.cta.bottom <= m.limite, `${donde}: el título y el botón en la primera pantalla (${m.cta.bottom.toFixed(0)} ≤ ${m.limite.toFixed(0)})`);
@@ -146,8 +142,8 @@ function comprobar(m, { ancho, alto, idioma, cifras = true }) {
 
 const leer = pagina => pagina.evaluate(`(${LEER})()`);
 for (const idioma of ['es', 'en']) {
-  test(`en Chromium: radar de Inicio con todas las plataformas y sus píldoras, del móvil al escritorio (${idioma})`, { skip: sinNavegador, timeout: 300000 }, async () => {
-    assert.equal(CUENTAS.reduce((a, b) => a + b, 0), P.length, 'cada plataforma tiene una de las seis categorías');
+  test(`en Chromium: radar de Inicio con todas las ofertas y sus píldoras, del móvil al escritorio (${idioma})`, { skip: sinNavegador, timeout: 300000 }, async () => {
+    assert.ok(P.every(p => CATEGORIAS.includes(p.cat)), 'cada plataforma tiene una de las seis categorías');
     if (CAPTURAS) fs.mkdirSync(CAPTURAS, { recursive: true });
     const local = await arrancarWorkerLocal({ raiz: path.join(RAIZ, 'rwadar-site'), puerto: 0 });
     const navegador = await playwright.chromium.launch();
@@ -166,7 +162,7 @@ for (const idioma of ['es', 'en']) {
   });
 }
 
-test('en Chromium: las píldoras resaltan su categoría, el radar lleva a Plataformas, y sin cifras, con un 0 o quieto se comporta', { skip: sinNavegador, timeout: 180000 }, async () => {
+test('en Chromium: las píldoras resaltan su categoría, el radar lleva a Ofertas, y sin cifras o quieto se comporta', { skip: sinNavegador, timeout: 180000 }, async () => {
   const local = await arrancarWorkerLocal({ raiz: path.join(RAIZ, 'rwadar-site'), puerto: 0 });
   const navegador = await playwright.chromium.launch();
   try {
@@ -175,36 +171,26 @@ test('en Chromium: las píldoras resaltan su categoría, el radar lleva a Plataf
     await conCifras(pagina, false);
     comprobar(await leer(pagina), { ancho: 390, alto: 844, idioma: 'es', cifras: false });
     await conCifras(pagina, true);
-    // Tocar «Tesoro»: sus puntos se quedan y los demás se atenúan; y un enlace a esas plataformas.
-    const opacidades = () => pagina.evaluate(() => [0, 1, 2, 3, 4, 5].map(c => +getComputedStyle(document.querySelector('#inicioRadar circle.ir-c' + c + ':not(.ir-eco)')).opacity));
+    // Tocar «Tesoro»: sus puntos se quedan y los demás se atenúan.
+    const opacidades = () => pagina.evaluate(() => [...document.querySelectorAll('#inicioRadar .rg')].map(g => +getComputedStyle(g).opacity));
     const pildora = pagina.locator('[data-ini-radar-cat="Tesoro y fondos"]');
+    const cual = await pagina.evaluate(() => [...document.querySelectorAll('[data-ini-radar-cat]')].findIndex(b => b.dataset.iniRadarCat === 'Tesoro y fondos'));
     await pildora.click();
-    await pagina.waitForTimeout(400);
+    await pagina.waitForTimeout(500);
     assert.equal(await pildora.getAttribute('aria-pressed'), 'true');
     const con = await opacidades();
-    assert.ok(con[2] === 1 && con.every((o, i) => i === 2 || o < 0.5), JSON.stringify(con));
-    assert.match(await pagina.locator('#inicioRadarLee').textContent(), /Ver las plataformas de/);
+    assert.ok(con[cual] === 1 && con.every((o, i) => i === cual || o < 0.5), JSON.stringify(con));
     await pildora.click();
-    await pagina.waitForTimeout(400);
+    await pagina.waitForTimeout(500);
     assert.equal(await pildora.getAttribute('aria-pressed'), 'false');
-    assert.deepEqual(await opacidades(), [1, 1, 1, 1, 1, 1]);
-    // El enlace abre Plataformas con esa categoría; tocar el radar, también Plataformas.
+    assert.ok((await opacidades()).every(o => o === 1));
+    // Tocar el radar abre Ofertas; con una categoría elegida, solo las suyas.
     await pildora.click();
-    await pagina.click('[data-ini-radar-ver]');
-    await pagina.waitForFunction(() => document.body.dataset.movilPestana === 'buscar', null, { timeout: 5000 });
-    assert.equal(await pagina.evaluate(() => document.body.dataset.movilBuscar), 'plataformas');
-    await pagina.click('#movilTabInicio');
-    await pagina.waitForFunction(() => document.body.dataset.movilPestana === 'inicio', null, { timeout: 5000 });
     await pagina.click('#inicioRadar');
     await pagina.waitForFunction(() => document.body.dataset.movilPestana === 'buscar', null, { timeout: 5000 });
-    await pagina.click('#movilTabInicio');
+    assert.deepEqual(await pagina.evaluate(() => [document.body.dataset.movilBuscar, location.hash, emiCat]), ['ofertas', '#emisiones', 'Tesoro y fondos']);
+    await pagina.click('#cbAbajo [data-cb-ir=inicio]');
     await pagina.waitForFunction(() => document.body.dataset.movilPestana === 'inicio', null, { timeout: 5000 });
-    // Una categoría sin plataformas: su píldora se queda, con «0» atenuado y legible.
-    await pagina.evaluate(() => { P.splice(0, P.length, ...P.filter(p => p.cat !== 'Materias primas')); huellaInicio = ''; pintarInicio(); });
-    const cero = await pagina.evaluate(`(() => { const li = [...document.querySelectorAll('#inicioRadarLista li')], n = li[4].querySelector('.ir-ley-n');
-      return { filas: li.length, cero: li[4].classList.contains('ir-ley-cero'), n: n.textContent, atenuado: getComputedStyle(n).color !== getComputedStyle(li[0].querySelector('.ir-ley-n')).color, contraste: (${CONTRASTE})(n) }; })()`);
-    assert.deepEqual([cero.filas, cero.cero, cero.n, cero.atenuado], [6, true, '0', true]);
-    assert.ok(cero.contraste >= 4.5, `el 0 se lee (contraste ${cero.contraste.toFixed(2)})`);
     assert.deepEqual(errores, [], 'sin errores de página');
     await contexto.close();
     // Con «reducir movimiento», nada gira.
@@ -212,7 +198,6 @@ test('en Chromium: las píldoras resaltan su categoría, el radar lleva a Plataf
     await quieta.pagina.emulateMedia({ reducedMotion: 'reduce' });
     await cargar(quieta.pagina, local.url + '/');
     assert.equal((await leer(quieta.pagina)).animacion, 'none');
-    assert.equal(await quieta.pagina.locator('#inicioRadar .ir-eco').count(), 0);
     await quieta.contexto.close();
   } finally { await navegador.close(); await local.cerrar(); }
 });

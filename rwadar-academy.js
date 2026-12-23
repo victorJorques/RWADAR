@@ -998,7 +998,7 @@ function paginaIndice(academy) {
      (que ya da el recuadro del candado, justo debajo), una sobrelínea que el
      script del candado cambia por «Lecciones desbloqueadas» al abrir. */
   const entradilla = conCuenta
-    ? `<p class="ac-entradilla">Empieza viéndolo. Después, aprende qué compras, quién responde y qué condiciones tiene la salida. Lecciones en ${academy.niveles.length} niveles, con un resumen de 30 segundos y un test corto.</p>
+    ? `<p class="ac-entradilla x-sub">Formación clara sobre activos tokenizados: qué compras, qué puede salir mal y cómo leer una ficha. Sin promesas de rentabilidad.</p>
     <p class="ac-sobrelinea" data-academy-sin-cuenta>Gratis con tu cuenta</p>
     <p class="ac-sobrelinea" data-academy-con-cuenta hidden>Lecciones desbloqueadas</p>`
     : `<p class="ac-entradilla">Empieza viéndolo. Después, aprende qué compras, quién responde y qué condiciones tiene la salida. ${academy.lecciones.length} lecciones gratuitas en ${academy.niveles.length} niveles, con un resumen de 30 segundos y un test corto.</p>`;
@@ -1023,6 +1023,35 @@ function paginaIndice(academy) {
       ${academy.niveles.map((n, k) => `<li><a href="#${n.id}"><span>Nivel ${k + 1}</span>${esc(n.nombre)} · ${esc(n.lema)}</a></li>`).join('\n      ')}
     </ol>`;
 
+  /* La portada del prototipo de Víctor (23/12/2026): la ruta gratuita con las lecciones del primer nivel y el progreso,
+     y las otras rutas en tres tarjetas. Debajo sigue la lista entera, con su candado. */
+  const primero = academy.niveles[0], pasos = academy.lecciones.filter(l => l.nivel === primero.id && l.estado === 'publicado');
+  const minutosDe = n => academy.lecciones.filter(l => l.nivel === n.id && l.estado === 'publicado').reduce((t, l) => t + l.minutos, 0);
+  const cuantas = n => academy.lecciones.filter(l => l.nivel === n.id && l.estado === 'publicado').length;
+  const icono = d => `<span class="x-ico">${require('./rwadar-cabecera').trazo(d, 19, 1.8)}</span>`;
+  const rutaNivel = (n, titulo, texto, dibujo) => `<li class="x-ruta-t">${icono(dibujo)}<h3>${titulo}</h3><p>${texto}</p><small>${cuantas(n)} lecciones · ${minutosDe(n)} min</small><a class="x-b2" href="#${n.id}">Ver ruta</a></li>`;
+  const ruta = `<section class="x-ruta" aria-labelledby="rutaTit">
+    <div>
+      <span class="x-gratis">Ruta gratuita</span>
+      <h2 id="rutaTit">Empieza aquí: fundamentos</h2>
+      <p>${pasos.length} lecciones para moverte por el radar con criterio, cada una con un resumen de 30 segundos y un test corto.</p>
+      <div data-academy-progreso><progress class="x-prog" max="${visibles.length}" value="0" aria-labelledby="progresoTxt"></progress>
+      <p class="x-prog-t" id="progresoTxt"><b data-academy-progreso-n>0</b> de ${visibles.length} lecciones leídas en este navegador</p></div>
+    </div>
+    <ol class="x-lecs">
+      ${pasos.map((l, i) => `<li><a class="x-lec" href="${urlLeccion(l.slug)}" data-academy-paso="${l.slug}"><span>${i + 1}. ${esc(l.titulo)}</span><small>${l.minutos} min</small></a></li>`).join('\n      ')}
+    </ol>
+  </section>
+  <section aria-labelledby="rutasTit">
+    <h2 class="x-h2" id="rutasTit">Rutas</h2>
+    <p class="x-sub">Profundiza por tema, a tu ritmo. El contenido es educativo, nunca una recomendación de inversión.</p>
+    <ul class="x-rutas">
+      ${academy.niveles[1] ? rutaNivel(academy.niveles[1], 'Riesgos, costes y marco legal', 'Cuándo un token es un valor, cuánto cuesta todo y cómo comprobar si podrás vender.', '<path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/>') : ''}
+      ${academy.niveles[2] ? rutaNivel(academy.niveles[2], 'Compara y ponlo en marcha', 'Cómo comparar proveedores con criterio, los documentos que te pedirán y qué pasa después de emitir.', '<path d="M4 19V6a2 2 0 012-2h13v13H6a2 2 0 00-2 2zm0 0a2 2 0 002 2h13"/>') : ''}
+      <li class="x-ruta-t">${icono('<path d="M4 20V9l8-5 8 5v11"/><path d="M9.5 20v-6h5v6"/>')}<h3>Mira cómo se tokeniza un edificio</h3><p>Un tutorial en 3D, sin cuenta: del activo a las participaciones y a quién las tiene.</p><small>4 pasos, también en texto</small><a class="x-b2" href="/#explain">Empezar tutorial 3D</a></li>
+    </ul>
+  </section>`;
+
   return `${cabeceraHtml({
     titulo: 'RWAdar Academy · Aprende a tokenizar sin promesas',
     descripcion: conCuenta
@@ -1037,17 +1066,15 @@ function paginaIndice(academy) {
 ${barraSuperior('academy')}
 
 <main id="contenido" class="ac-envoltura ac-portada" data-academy-indice-pagina data-academy-total="${visibles.length}">
-  <header class="ac-portada-cab">
-    <p class="ac-sobrelinea">RWAdar Academy</p>
-    <h1>Entiende la tokenización <em>antes</em> de decidir</h1>
+  <header class="ac-portada-cab x-cab">
+    <p class="x-ante">Academy · Aprende antes de invertir</p>
+    <h1><span>Entiende el RWA,</span><br><span>sin humo</span></h1>
     ${entradilla}
     ${conCuenta ? '' : `${tutorial}
-    `}<div class="ac-progreso" data-academy-progreso hidden>
-      <progress max="${visibles.length}" value="0" aria-labelledby="progresoTxt"></progress>
-      <p id="progresoTxt"><b data-academy-progreso-n>0</b> de ${visibles.length} lecciones leídas en este navegador</p>
-    </div>${conCuenta ? '' : `
-    ${saltos}`}
+    `}${conCuenta ? '' : saltos}
   </header>
+
+  ${ruta}
 
     ${htmlCandado(academy, { id: 'candadoAcademy', nivel: 2, contenido: conCuenta ? `${saltos}
 

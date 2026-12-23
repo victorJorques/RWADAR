@@ -18,7 +18,7 @@ const RAIZ = fileURLToPath(new URL('..', import.meta.url));
 const PUBLICADO = path.join(RAIZ, 'rwadar-publicado');
 const ejecutar = promisify(execFile);
 // Una de las que piden cuenta: la primera se lee sin ella desde el 23/12/2026.
-const LECCION = '/academy/expediente-de-tokenizacion';
+const LECCION = '/academy/quien-es-quien-actores-tokenizacion';
 const ABIERTAS = createRequire(import.meta.url)('../rwadar-academy/academy.json').abiertas;
 function exigirConstruida() {
   assert.ok(fs.existsSync(path.join(PUBLICADO, '_worker.js')) && fs.existsSync(path.join(PUBLICADO, 'academy', 'index.html')),
@@ -157,7 +157,7 @@ test('el arnés local abre la lección con la sesión de prueba y la cierra sin 
       assert.equal(r.headers.get('cache-control'), 'private, no-store');
       assert.equal(r.headers.get('x-robots-tag'), 'noindex'); assert.match(r.headers.get('vary'), /Cookie/);
       const texto = await r.text();
-      assert.ok(texto.includes('data-academy-leccion="expediente-de-tokenizacion"'));
+      assert.ok(texto.includes('data-academy-leccion="quien-es-quien-actores-tokenizacion"'));
       assert.ok(texto.includes('<meta name="robots" content="noindex, nofollow">'));
       // En http local la CSP no sube los recursos a https; el resto, como en producción.
       assert.match(r.headers.get('content-security-policy'), /script-src 'self'/);

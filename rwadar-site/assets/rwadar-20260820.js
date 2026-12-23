@@ -7038,14 +7038,15 @@ const Movil = (function(){
  }
  function ordenarBuscar(esMovil){
   if(!panelBuscar)return;
+  /* En la pantalla del tutorial 3D, las lecciones van detrás del tutorial. */
+  if(leccionesAcademy&&academyLeccion&&academyLeccion.parentNode&&academyLeccion.nextSibling!==leccionesAcademy)
+   academyLeccion.parentNode.insertBefore(leccionesAcademy,academyLeccion.nextSibling);
   if(esMovil){
    /* Mover los nodos reales evita que flex order enseñe una cosa mientras
       Tab y el lector de pantalla recorren otra. No se clona ningún dato. */
    const referencia=metodo&&metodo.parentNode===panelBuscar?metodo:null;
    ordenMovil.forEach(nodo=>panelBuscar.insertBefore(nodo,referencia));
    if(explicador&&academyLeccion&&explicador.parentNode!==academyLeccion)academyLeccion.appendChild(explicador);
-   if(leccionesAcademy&&contenedorAcademy&&leccionesAcademy.parentNode!==contenedorAcademy)
-    contenedorAcademy.appendChild(leccionesAcademy);
    if(academia)academia.hidden=!academyAbierta;
    if(academyAbierta&&panelAcademy)panelAcademy.appendChild(academia);
    const informacion=document.getElementById('emisInformacion');
@@ -7235,7 +7236,8 @@ const Movil = (function(){
    const volver=detalleHistorial&&history.state&&history.state.rwadarDetalle===detalleAbierto;
    cerrarDetalleVisual(false);if(volver)history.back();
   }
-  if(academyAbierta){
+  /* Repintar la misma pantalla (al cargar o al girar el móvil) no cierra el tutorial 3D de /#explain. */
+  if(academyAbierta&&id!=='academy'){
    const volver=academyHistorial&&history.state&&history.state.rwadarAcademy===true;
    cerrarAcademyVisual(false);if(volver)history.back();
   }
@@ -7588,23 +7590,6 @@ function ponerColabora(raiz){
 }
 if(typeof document!=='undefined'&&typeof document.querySelectorAll==='function')ponerColabora(document);
 
-/* Empresas colaboradoras (01/12/2026, encargo de Víctor: «al final de cada pestaña… empresas colaboradoras y el logo,
-   en pequeñito»). La franja vive una vez en el pie (#colaboradoras, a la vista en escritorio); en el móvil el pie no se
-   ve, así que se copia al final de cada pestaña. Nos facilitan su documentación; no pagan a RWAdar. */
-function ponerColaboradoras(doc){
- const modelo=doc.getElementById&&doc.getElementById('colaboradoras');
- if(!modelo||typeof modelo.cloneNode!=='function')return;
- const destinos={inicio:'#movilPanelInicio .movil-panel-cuerpo',ofertas:'#emisiones',plataformas:'#tool',academy:'#movilPanelAcademy .movil-panel-cuerpo',cuenta:'#movilPanelMas .movil-panel-cuerpo'};
- for(const [donde,sel] of Object.entries(destinos)){
-  const caja=doc.querySelector(sel);
-  if(!caja||caja.querySelector('.colab-seccion'))continue;
-  const copia=modelo.cloneNode(true);
-  copia.removeAttribute('id');copia.classList.add('colab-seccion');copia.classList.remove('wrap');
-  const t=copia.querySelector('.colab-tit');if(t){t.id='colabTit-'+donde;copia.setAttribute('aria-labelledby',t.id);}
-  caja.appendChild(copia);
- }
-}
-if(typeof document!=='undefined'&&typeof document.querySelectorAll==='function')ponerColaboradoras(document);
 
 /* El trabajador solo se registra en HTTP(S), nunca durante el pre-render ni
    al abrir el archivo directamente. `updateViaCache:none` y update() evitan

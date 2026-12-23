@@ -221,7 +221,7 @@ test('sin la casilla de edad marcada no se envía nada', async () => {
 
 test('desde una lección se abre «Crear cuenta gratis» con su aviso y se guarda la vuelta 24 horas', async () => {
   const p = pagina({ search: '?volver=%2Facademy%2Fcomo-leer-el-radar' });
-  assert.equal(p.elemento('titulo').textContent, 'Crea tu cuenta gratuita');
+  assert.equal(p.elemento('titulo').textContent, 'Crear cuenta gratis');
   assert.equal(p.elemento('enviar').textContent, 'Crear cuenta gratis');
   assert.equal(p.elemento('campo-condiciones').hidden, false);
   assert.match(p.elemento('introduccion').textContent, /^Las lecciones son gratis con cuenta\./);
@@ -265,7 +265,7 @@ test('el índice de la Academy (botón «Crea tu cuenta gratis» y puerta del tu
 test('«Ya tengo cuenta: entrar» del candado abre «Entrar» y, al entrar, vuelve a /academy/', async () => {
   const p = pagina({ search: '?volver=%2Facademy%2F&vista=entrar' });
   assert.equal(p.elemento('enviar').textContent, 'Entrar');
-  assert.equal(p.elemento('titulo').textContent, 'Tu radar, con tu cuenta');
+  assert.equal(p.elemento('titulo').textContent, 'Entrar en tu cuenta');
   assert.equal(p.elemento('campo-condiciones').hidden, true);
   assert.equal(p.elemento('introduccion').textContent, 'Las lecciones son gratis con cuenta. Si ya la tienes, entra.');
   p.elemento('correo').value = 'alta@example.test';

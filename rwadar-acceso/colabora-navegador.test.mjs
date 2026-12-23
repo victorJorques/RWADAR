@@ -92,7 +92,7 @@ async function verBloque(pagina, donde, captura) {
   return v;
 }
 
-test('en Chromium: «¿Quieres colaborar con nosotros?» al final de Inicio (390 y 1366) y de Perfil (390), con mailto, foco, contraste e inglés', { skip: sinNavegador, timeout: 180000 }, async () => {
+test('en Chromium: «¿Quieres colaborar con nosotros?» al final de Perfil (390 y 1366), con mailto, foco, contraste e inglés', { skip: sinNavegador, timeout: 180000 }, async () => {
   if (CAPTURAS) fs.mkdirSync(CAPTURAS, { recursive: true });
   const local = await arrancarWorkerLocal({ raiz: path.join(RAIZ, 'rwadar-site'), puerto: 0 });
   const navegador = await playwright.chromium.launch();
@@ -102,28 +102,14 @@ test('en Chromium: «¿Quieres colaborar con nosotros?» al final de Inicio (390
       const errores = [];
       pagina.on('pageerror', e => errores.push(e.message));
       await pagina.goto(local.url + '/', { waitUntil: 'load' });
-      await pagina.waitForSelector('section.colabora[data-colabora="inicio"]', { state: 'attached', timeout: 20000 });
+      await pagina.waitForSelector('section.colabora[data-colabora="perfil"]', { state: 'attached', timeout: 20000 });
       // Un solo bloque de cada, sin huecos sin rellenar.
       assert.equal(await pagina.locator('[data-colabora]:not(.colabora)').count(), 0);
-      assert.equal(await pagina.locator('section.colabora').count(), 2);
+      assert.equal(await pagina.locator('section.colabora').count(), 1);
       const movil = ancho < 768;
-      if (movil) { await pagina.click('#movilTabInicio'); await pagina.waitForTimeout(300); }
-
-      // Inicio: después de las redes (al final desde el 23/12/2026) y justo antes del pie legal (en escritorio el pie no sale).
-      const inicio = await verBloque(pagina, 'inicio', `inicio-final-${ancho}x${alto}.png`);
-      assert.equal(inicio.siguiente, 'ini-pie');
-      assert.equal(await pagina.evaluate(() => {
-        const s = document.querySelector('section.colabora[data-colabora="inicio"]');
-        return s.previousElementSibling && s.previousElementSibling.id === 'iniRedes';
-      }), true);
-
-      if (movil) {
-        // Perfil: el mismo bloque, antes de la nota final.
-        await pagina.click('#movilTabMas'); await pagina.waitForTimeout(300);
-        const perfil = await verBloque(pagina, 'perfil', `perfil-final-${ancho}x${alto}.png`);
-        assert.equal(perfil.siguiente, 'movil-nota-final');
-        await pagina.click('#movilTabInicio'); await pagina.waitForTimeout(300);
-      }
+      // Desde el 23/12/2026 (prototipo de Víctor) el bloque va en Perfil, en todos los anchos; en Inicio no.
+      await pagina.click(movil ? '#cbAbajo [data-cb-ir=perfil]' : '.cb-nav [data-cb-ir=perfil]'); await pagina.waitForTimeout(300);
+      await verBloque(pagina, 'perfil', `perfil-final-${ancho}x${alto}.png`);
 
       if (!movil) {
         // La cuenta de escritorio (#perfilPanel) solo se abre con sesión, y en local las cuentas
@@ -146,7 +132,7 @@ test('en Chromium: «¿Quieres colaborar con nosotros?» al final de Inicio (390
         titulo: s.querySelector('h2').textContent.trim(), nombre: s.querySelector('a').textContent.replace(/\s+/g, ' ').trim(),
         href: s.querySelector('a').getAttribute('href'), nota: s.querySelector('.colabora-nota').textContent.trim(),
         mas: s.querySelector('.colabora-mas a').textContent.trim(), masHref: s.querySelector('.colabora-mas a').getAttribute('href'), texto: s.querySelector('.ini-bloque-sub').textContent.trim() })));
-      assert.equal(enIngles.length, 2);
+      assert.equal(enIngles.length, 1);
       for (const b of enIngles) {
         assert.equal(b.titulo, 'Would you like to work with us?');
         assert.equal(b.nombre, 'Write to us: rwadares@gmail.com');
@@ -158,20 +144,13 @@ test('en Chromium: «¿Quieres colaborar con nosotros?» al final de Inicio (390
         assert.equal(b.masHref, '/transparencia-comercial');
       }
       if (CAPTURAS) {
-        await pagina.locator('section.colabora[data-colabora="inicio"]').scrollIntoViewIfNeeded();
+        await pagina.locator('section.colabora[data-colabora="perfil"]').scrollIntoViewIfNeeded();
         await pagina.waitForTimeout(200);
-        await pagina.screenshot({ path: path.join(CAPTURAS, `inicio-final-en-${ancho}x${alto}.png`) });
-        if (movil) {
-          await pagina.click('#movilTabMas'); await pagina.waitForTimeout(300);
-          await pagina.locator('section.colabora[data-colabora="perfil"]').scrollIntoViewIfNeeded();
-          await pagina.waitForTimeout(200);
-          await pagina.screenshot({ path: path.join(CAPTURAS, `perfil-final-en-${ancho}x${alto}.png`) });
-          await pagina.click('#movilTabInicio'); await pagina.waitForTimeout(300);
-        }
+        await pagina.screenshot({ path: path.join(CAPTURAS, `perfil-final-en-${ancho}x${alto}.png`) });
       }
       await pagina.evaluate(() => RWAdarIdioma.cambiarIdioma('es'));
       await pagina.waitForTimeout(300);
-      assert.equal(await pagina.textContent('section.colabora[data-colabora="inicio"] h2'), '¿Quieres colaborar con nosotros?');
+      assert.equal(await pagina.textContent('section.colabora[data-colabora="perfil"] h2'), '¿Quieres colaborar con nosotros?');
       assert.deepEqual(errores, []);
       await pagina.close();
     }

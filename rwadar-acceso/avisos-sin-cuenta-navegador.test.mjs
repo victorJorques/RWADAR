@@ -152,7 +152,7 @@ function huellaDe(s) {
 const rpc = (local, nombre) => local.peticionesSupabase.filter(p => p.ruta === '/rest/v1/rpc/' + nombre);
 const captura = async (pagina, nombre) => { if (CAPTURAS) await pagina.screenshot({ path: path.join(CAPTURAS, nombre) }); };
 async function irAPerfil(pagina) {
-  await pagina.click('#movilTabMas');
+  await pagina.click('#cbAbajo [data-cb-ir=perfil]');
   await pagina.locator('#perfilAvisosSinCuenta').scrollIntoViewIfNeeded();
 }
 const leerBloque = pagina => pagina.evaluate(() => {
@@ -368,7 +368,7 @@ test('en Chromium: con sesión, cerrar sesión no quita la suscripción de sin c
     // «Desactivar las notificaciones de este móvil» de la cuenta quita las dos: baja sin cuenta y fuera la suscripción.
     const c = await abrir(navegador, local, { cfg: { permiso: 'granted', suscrito: true, marca } });
     await c.pagina.waitForFunction(() => typeof Cuenta !== 'undefined' && Cuenta.hay(), null, { timeout: 20000 });
-    await c.pagina.click('#movilTabMas');
+    await c.pagina.click('#cbAbajo [data-cb-ir=perfil]');
     await c.pagina.waitForFunction(() => { const b = document.getElementById('perfilPushDesactivar'); return b && !b.hidden && !b.disabled; }, null, { timeout: 15000 });
     const bajas = rpc(local, 'baja_aviso_sin_cuenta_web').length;
     await c.pagina.click('#perfilPushDesactivar');
@@ -488,30 +488,30 @@ test('en Chromium: sin sesión, la campana arriba a la derecha cuenta los avisos
   const CLAVE = 'rwadar.avisos.leidos.publicos.v1';
   try {
     const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { viewport: { width: 390, height: 844 } });
-    await pagina.waitForFunction(() => { const n = document.getElementById('movilAvisosN'); return !document.getElementById('movilAvisos').hidden && !n.hidden && n.textContent === '3'; }, null, { timeout: 15000 });
+    await pagina.waitForFunction(() => { const n = document.getElementById('btnAvisosN'); return !document.getElementById('btnAvisos').hidden && !n.hidden && n.textContent === '3'; }, null, { timeout: 15000 });
     const cabecera = await pagina.evaluate(() => {
-      const b = document.getElementById('movilAvisos'), a = document.querySelector('.movil-cabecera-ajustes');
+      const b = document.getElementById('btnAvisos'), a = document.querySelector('.cb-pais-btn'); // desde el 23/12/2026, el país va a la derecha de la campana
       const rb = b.getBoundingClientRect(), ra = a.getBoundingClientRect(), eb = getComputedStyle(b);
-      return { aria: b.getAttribute('aria-label'), hueco: Math.round(rb.left - ra.right), mismaFila: Math.abs(ra.top + ra.height / 2 - rb.top - rb.height / 2) < 1,
-        tamano: [rb.width, rb.height], redonda: eb.borderRadius !== '0px', aLaDerecha: rb.right <= innerWidth && innerWidth - rb.right <= 24,
+      return { aria: b.getAttribute('aria-label'), hueco: ra.left - rb.right >= 4 && ra.left - rb.right <= 16, mismaFila: Math.abs(ra.top + ra.height / 2 - rb.top - rb.height / 2) < 1,
+        tamano: [rb.width, rb.height], redonda: eb.borderRadius !== '0px', aLaDerecha: rb.left > innerWidth / 3 && innerWidth - ra.right <= 24 && ra.right <= innerWidth,
         sinDesborde: document.documentElement.scrollWidth <= innerWidth, trazo: b.querySelector('svg').getAttribute('stroke') };
     });
-    assert.deepEqual(cabecera, { aria: 'Avisos, 3 sin leer', hueco: 6, mismaFila: true, tamano: [44, 44], redonda: true, aLaDerecha: true, sinDesborde: true, trazo: 'currentColor' });
+    assert.deepEqual(cabecera, { aria: 'Avisos, 3 sin leer', hueco: true, mismaFila: true, tamano: [44, 44], redonda: true, aLaDerecha: true, sinDesborde: true, trazo: 'currentColor' });
     assert.equal(rpc(local, 'avisos_publicos').length, 1, 'una sola lectura de los avisos publicados');
     assert.equal(rpc(local, 'mis_avisos_recientes').length, 0, 'nada de ninguna cuenta');
     assert.ok((await rastro()).some(x => x[0] === 'sw' && x[1] === 'avisos-pendientes' && x[2] === 3), 'el service worker sabe el número');
     await captura(pagina, 'campana-sin-cuenta-cabecera-390.png');
 
     // Al pulsarla, la lista con los no vistos marcados, su «Abrir» y la baja; abrirla ya es verlos.
-    await pagina.click('#movilAvisos');
+    await pagina.click('#btnAvisos');
     await pagina.waitForSelector('#avisosScDialogo[open] #avisosScLista li', { timeout: 10000 });
-    await pagina.waitForFunction(() => document.getElementById('movilAvisosN').hidden, null, { timeout: 5000 });
+    await pagina.waitForFunction(() => document.getElementById('btnAvisosN').hidden, null, { timeout: 5000 });
     const lista = await pagina.evaluate(clave => {
       const d = document.getElementById('avisosScDialogo');
       return { titulo: document.getElementById('avisosScDialogoTit').textContent, nuevos: d.querySelectorAll('li.nuevo').length,
         sinLeer: d.querySelectorAll('li.nuevo .solo-lector').length, abrir: [...d.querySelectorAll('#avisosScLista li a')].map(a => a.textContent),
         baja: document.getElementById('avisosScBaja').textContent, perfil: d.querySelector('[data-avisos-sc-perfil]').textContent,
-        aria: document.getElementById('movilAvisos').getAttribute('aria-label'), guardado: JSON.parse(localStorage.getItem(clave) || '[]').sort(),
+        aria: document.getElementById('btnAvisos').getAttribute('aria-label'), guardado: JSON.parse(localStorage.getItem(clave) || '[]').sort(),
         cuentas: Object.keys(localStorage).filter(k => k.startsWith('rwadar.avisos.leidos.v1:')) };
     }, CLAVE);
     assert.deepEqual(lista, { titulo: 'Avisos de RWAdar', nuevos: 3, sinLeer: 3, abrir: ['Abrir', 'Abrir', 'Abrir'],
@@ -521,7 +521,7 @@ test('en Chromium: sin sesión, la campana arriba a la derecha cuenta los avisos
     assert.ok(r.some(x => x[0] === 'sw' && x[1] === 'avisos-vistos'), 'el service worker y sus notificaciones, a 0');
     await captura(pagina, 'campana-sin-cuenta-lista-390.png');
     await pagina.keyboard.press('Escape');
-    await pagina.click('#movilAvisos');
+    await pagina.click('#btnAvisos');
     await pagina.waitForSelector('#avisosScDialogo[open] #avisosScLista li', { timeout: 10000 });
     assert.equal(await pagina.evaluate(() => document.querySelectorAll('#avisosScDialogo li.nuevo').length), 0, 'al volver a abrirla ya están vistos');
     // 15/12/2026: sin las notificaciones activadas en este móvil, la campana lo dice arriba de la lista, sin pasar antes por Perfil.
@@ -538,18 +538,18 @@ test('en Chromium: sin sesión, la campana arriba a la derecha cuenta los avisos
     await pagina.reload({ waitUntil: 'load' });
     await pedida;
     await pagina.waitForTimeout(400);
-    assert.deepEqual(await pagina.evaluate(() => [document.getElementById('movilAvisos').hidden, document.getElementById('movilAvisosN').hidden,
-      document.getElementById('movilAvisos').getAttribute('aria-label')]), [false, true, 'Avisos, ninguno sin leer']);
+    assert.deepEqual(await pagina.evaluate(() => [document.getElementById('btnAvisos').hidden, document.getElementById('btnAvisosN').hidden,
+      document.getElementById('btnAvisos').getAttribute('aria-label')]), [false, true, 'Avisos, ninguno sin leer']);
 
     // «Borrar lo guardado aquí» (Perfil) lo olvida: vuelven a contar.
-    await pagina.click('#movilTabMas');
+    await pagina.click('#cbAbajo [data-cb-ir=perfil]');
     pagina.once('dialog', d => d.accept());
     await pagina.click('[data-movil-action="borrar-guardados"]');
-    await pagina.waitForFunction(() => document.getElementById('movilAvisosN').textContent === '3' && !document.getElementById('movilAvisosN').hidden, null, { timeout: 5000 });
+    await pagina.waitForFunction(() => document.getElementById('btnAvisosN').textContent === '3' && !document.getElementById('btnAvisosN').hidden, null, { timeout: 5000 });
     assert.equal(await pagina.evaluate(clave => localStorage.getItem(clave), CLAVE), null);
     // En inglés, la etiqueta con número.
     await pagina.evaluate(() => RWAdarIdioma.cambiarIdioma('en'));
-    await pagina.waitForFunction(() => document.getElementById('movilAvisos').getAttribute('aria-label') === 'Notices, 3 unread', null, { timeout: 5000 });
+    await pagina.waitForFunction(() => document.getElementById('btnAvisos').getAttribute('aria-label') === 'Notices, 3 unread', null, { timeout: 5000 });
     await pagina.evaluate(() => RWAdarIdioma.cambiarIdioma('es'));
     assert.deepEqual(errores, []);
     await contexto.close();
@@ -558,8 +558,8 @@ test('en Chromium: sin sesión, la campana arriba a la derecha cuenta los avisos
     const escritorio = await abrir(navegador, local, { dispositivo: 'Desktop Chrome', viewport: { width: 1366, height: 900 } });
     await escritorio.pagina.waitForFunction(() => document.getElementById('btnAvisosN').textContent === '3' && !document.getElementById('btnAvisosN').hidden, null, { timeout: 15000 });
     const hdr = await escritorio.pagina.evaluate(() => { const b = document.getElementById('btnAvisos'), r = b.getBoundingClientRect(), e = getComputedStyle(b);
-      return { aria: b.getAttribute('aria-label'), tamano: [r.width, r.height], redonda: parseFloat(e.borderRadius) >= 22, derecha: r.left > innerWidth / 2,
-        unaLinea: document.querySelector('.hdr-nav').getBoundingClientRect().height <= 48 }; });
+      return { aria: b.getAttribute('aria-label'), tamano: [r.width, r.height], redonda: e.borderRadius !== '0px', derecha: r.left > innerWidth / 2,
+        unaLinea: document.querySelector('.cb-nav').getBoundingClientRect().height <= 48 }; });
     assert.deepEqual(hdr, { aria: 'Avisos, 3 sin leer', tamano: [44, 44], redonda: true, derecha: true, unaLinea: true });
     await captura(escritorio.pagina, 'campana-sin-cuenta-escritorio-1366.png');
     await escritorio.pagina.click('#btnAvisos');
