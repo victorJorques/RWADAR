@@ -13,7 +13,7 @@ una tarea programada de IA. Los relojes que importan van en Supabase: los de Git
 | Ofertas y plataformas caducadas | La base deja de enseñar sus cifras el día que toca | Funciona |
 | Reloj de avisos | 8, 10, 12, 14, 16, 18, 20 y 22 h | Funciona desde el 21/12/2026 (migración 44) |
 | API de lectura | `/api/v1/ofertas`, `/plataformas` y `/noticias` | `rwadar-acceso/api-publica-servidor.mjs`; sale con «Publicar web» |
-| Noticias oficiales en pantalla | La web y la app leen `/api/v1/noticias` | Por hacer |
+| Titulares en pantalla | `/mercado/` › «Más titulares del sector»: prensa en español y organismos, de `/api/v1/noticias` (medio, fecha y enlace; sin IA) | En la web desde el 23/12/2026; en la app, por hacer |
 | Avisos escritos por programa | Con plantillas fijas y solo con datos publicados | Por hacer |
 | Cifras de ofertas con API propia (Spiko, Aktionariat, Brickwise) | Leer su API y actualizar solo la cifra | Por hacer |
 

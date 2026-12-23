@@ -6,6 +6,20 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 23 de diciembre de 2026 (139) · Claude · Interfaz nueva de la web, según el prototipo de Víctor
+
+- **Qué es:** toda la web con la interfaz del prototipo navegable: Inicio, Ofertas por país (disponibles, con requisitos, sin
+  confirmar, no disponibles), Plataformas, fichas, Noticias, Guardados, Academy, Perfil, registro y 404. Datos, los reales.
+- **Piezas nuevas:** `rwadar-cabecera.js` (cabecera, pie y barra de todas las páginas), `rwadar-paginas.js` (guías, países,
+  comparador, preguntas, quiénes somos, cómo gana dinero) y `assets/interfaz-20261223.css`.
+- **Titulares automáticos** en `/mercado/`: los lee el servidor (`/api/v1/noticias`) de 6 medios en español y 10 organismos;
+  titular, fecha y enlace, sin IA. `docs/tareas/AUTOMATICO-DIARIO.md`.
+- **Fichas en inglés:** lo que se repinta al abrir (vigencia, fuentes) llega traducido en `data-textos-en`.
+- **Se fue de Inicio** el último post de LinkedIn (el prototipo lleva «Sigue el radar cada día» con los botones de las redes).
+  Sus imágenes siguen en `assets/redes/`: las piden las apps ya instaladas.
+- **Sin hacer aposta:** métricas nuevas en la base (necesitan migración y el sí de Víctor), cobros, publicidad, comisiones y
+  cuentas de terceros.
+
 ## 21 de diciembre de 2026 (138) · Claude · API de lectura /api/v1, sin IA
 
 - **Orden de Víctor:** «crea los apis eso si no estamos gastando uso de la IA quiero lo de los apis».

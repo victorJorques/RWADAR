@@ -4,11 +4,8 @@
    ---------------------------------------------------------------------
    Pinta la sección [data-noticias] con /datos/noticias-v2.json (estático,
    del propio despliegue; el navegador no habla con nadie más). Dos modos:
-   Desde el 14/11/2026 («noticias que entran por los ojos») las dos son la
-   misma rejilla (<ul class="nt-v">): la primera noticia, de portada, con la
-   foto grande y el titular encima; las demás, tarjetas con su foto.
-   - data-noticias="portada" (Inicio, bloque «Mercado y noticias» del
-     11/11/2026): la portada y dos tarjetas. Cada una es un enlace a su
+   (diseño del 23/12/2026: prototipo de Víctor; estilos en interfaz-20261223.css).
+   - data-noticias="portada" (Inicio): la primera, grande, y tres tarjetas. Cada una es un enlace a su
      detalle en /mercado/#<id>. «Hoy» o «Ayer» según la fecha de quien mira.
      Llegan ya escritas en el HTML publicado (rwadar-noticias-portada.js):
      si son de esta edición y la página está en castellano, no se rehacen.
@@ -42,7 +39,7 @@
 (() => {
   const modelo = globalThis.RWAdarNoticiasModelo;
   const RUTA = '/datos/noticias-v2.json', PLAZO_MS = 10000;
-  let seccion, modo, lista, estado, fecha, nota, dialogo, cuerpoDlg, datos = null, creditos = null, abierta = null, origenFoco = null, suscrito = false;
+  let seccion, modo, lista, estado, fecha, nota, dialogo, cuerpoDlg, datos = null, creditos = null, abierta = null, origenFoco = null, suscrito = false, filtro = 'todo';
 
   const idioma = () => (globalThis.RWAdarIdioma?.obtenerIdioma?.() === 'en' ? 'en' : 'es');
   const quieto = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -122,7 +119,7 @@
      traducidos: modelo.fuenteCorta) y la fecha, en pequeño. El mismo marcado
      que escribe el publicador en Inicio (rwadar-noticias-portada.js). */
   function metaFuente(n) {
-    const p = el('span', 'nt-meta');
+    const p = el('span', 'nt-meta x-nc-meta');
     const fuente = el('span', 'nt-fuente-corta', modelo.fuenteCorta(n, idioma()));
     fuente.lang = modelo.fuenteTraducida(n, idioma()) ? 'en' : 'es'; fuente.setAttribute('translate', 'no');
     const cuando = el('time');
@@ -130,6 +127,13 @@
     cuando.dateTime = n.fecha; cuando.textContent = modelo.fechaCorta(n.fecha, idioma());
     p.append(fuente, ' · ', cuando);
     return p;
+  }
+
+  /* «Tu país»: el que tienes elegido. Lo de la Unión Europea cuenta para quien vive en ella. */
+  const UE = new Set(['AT', 'BE', 'BG', 'CY', 'CZ', 'DE', 'DK', 'EE', 'ES', 'FI', 'FR', 'GR', 'HR', 'HU', 'IE', 'IT', 'LT', 'LU', 'LV', 'MT', 'NL', 'PL', 'PT', 'RO', 'SE', 'SI', 'SK']);
+  function esDeTuPais(n) {
+    let c = 'ES'; try { c = localStorage.getItem('rwadar-pais-residencia') || 'ES'; } catch { /* España */ }
+    return (n.ambito === 'España' && c === 'ES') || (n.ambito === 'UE' && UE.has(c));
   }
 
   async function pedirJSON(ruta) {
@@ -148,71 +152,48 @@
     try { return modelo.creditosValidos(await pedirJSON(modelo.RUTA_CREDITOS)); } catch { return null; }
   }
 
-  /* Una noticia de la rejilla (14/11/2026, «noticias que entran por los
-     ojos»): la primera, de portada (foto a sangre y el titular encima, sobre
-     un velo que nunca baja de 0,72 detrás de una letra); las demás, tarjetas
-     con su foto. En Inicio cada una es un enlace a su detalle en /mercado/;
-     en /mercado/ el titular es un botón que abre el diálogo (su ::after cubre
-     la tarjeta). El nombre del enlace o del botón empieza por el titular: la
-     píldora de categoría va oculta al lector y la fuente, después. «ancha»:
-     la última, cuando queda sola en su fila (modelo.esAncha). */
-  function tarjeta(n, i, total) {
-    const t = modelo.textos(n, idioma());
-    const portada = i === 0, ancha = modelo.esAncha(i, total);
-    const pre = portada ? 'nt-p' : 'nt-t';
-    const li = el('li', portada ? 'nt-v-portada' : (ancha ? 'nt-v-ancha' : ''));
-    const papel = portada ? 'portada' : modelo.papelTarjeta(i, total);
-    let caja;
-    if (modo === 'lista') {
+  /* Una noticia (23/12/2026, prototipo de Víctor): foto a la izquierda, antetítulo con su color, titular y «fuente ·
+     fecha»; en Inicio la primera va grande. En Inicio cada una es un enlace a su detalle; en /mercado/ el titular es un
+     botón que abre el diálogo (su ::after cubre la tarjeta). */
+  function tarjeta(n, i) {
+    const t = modelo.textos(n, idioma()), enLista = modo === 'lista', papel = i === 0 && !enLista ? 'portada' : 'tarjeta';
+    const li = el('li'), caja = el(enLista ? 'article' : 'a', 'x-nc x-cat-' + n.categoria), txt = el(enLista ? 'div' : 'span', 'x-nc-txt');
+    const ante = el('span', 'x-nc-ante'); ante.append(dato('span', '', modelo.antetitulo(n, idioma())));
+    let titular;
+    if (enLista) {
       li.id = n.id;
-      caja = el('article', pre);
       caja.setAttribute('aria-labelledby', 'nt-t-' + n.id);
-      const h = el(seccion.dataset.noticiasNivel === '3' ? 'h3' : 'h2', pre + '-tit nt-titular');
-      h.id = 'nt-t-' + n.id;
-      const b = el('button', 'nt-abrir');
-      b.type = 'button';
-      b.dataset.ntId = n.id;
-      b.append(dato('span', '', t.titulo));
-      h.append(b);
-      caja.append(foto(n, pre + '-foto', papel, { describir: true }), textoTarjeta(n, pre, h, portada, 'div'));
+      titular = el('h2', 'x-nc-tit'); titular.id = 'nt-t-' + n.id;
+      const b = el('button', 'nt-abrir'); b.type = 'button'; b.dataset.ntId = n.id; b.append(dato('span', '', t.titulo));
+      titular.append(b);
     } else {
-      caja = el('a', pre);
-      caja.href = '/mercado/#' + encodeURIComponent(n.id);
-      caja.dataset.ntId = n.id;
-      caja.append(foto(n, pre + '-foto', papel), textoTarjeta(n, pre, dato('span', pre + '-tit', t.titulo), portada, 'span'));
+      caja.href = '/mercado/#' + encodeURIComponent(n.id); caja.dataset.ntId = n.id;
+      titular = dato('span', 'x-nc-tit', t.titulo);
     }
+    txt.append(ante, titular, metaFuente(n));
+    caja.append(foto(n, 'x-nc-foto', papel, { describir: enLista }), txt);
     li.append(caja);
     const cr = credito(n);
     if (cr) li.append(cr);
-    // /mercado/: debajo de la portada, por qué te importa (el detalle lleva el resumen y eso).
-    if (portada && modo === 'lista') {
-      const importa = el('p', 'nt-v-importa');
-      importa.append(el('span', 'nt-v-importa-rot', 'Por qué te importa'), ': ', dato('span', '', t.porQueImporta));
-      li.append(importa);
-    }
     return li;
-  }
-  /* El texto: dentro de un enlace (Inicio), span; en /mercado/ lleva un h3, div. */
-  function textoTarjeta(n, pre, titular, portada, etiquetaCaja) {
-    const caja = el(etiquetaCaja, pre + '-txt');
-    if (portada) {
-      const cat = el('span', 'nt-p-cat nt-cat--' + n.categoria);
-      cat.setAttribute('aria-hidden', 'true');
-      cat.textContent = modelo.etiquetaCategoria(n.categoria, idioma());
-      caja.append(cat);
-    }
-    caja.append(titular, metaFuente(n));
-    return caja;
   }
   /* «Hoy» o «Ayer», según el día de quien mira, al final de «fuente · fecha». */
   function ponerRecientes() {
-    for (const m of lista.querySelectorAll('.nt-meta')) {
+    for (const m of lista.querySelectorAll('.x-nc-ante')) {
       m.querySelector('.nt-hoy')?.remove();
       const id = m.closest('[data-nt-id]')?.dataset.ntId || m.closest('li[id]')?.id;
       const n = datos.noticias.find(x => x.id === id);
       const cual = n && etiqueta(n);
       if (cual) m.append(' ', cual);
     }
+    pintarTitulos();
+  }
+  /* «Novedades de hoy» solo si alguna noticia lleva fecha de hoy; si no, «Últimas novedades». Nunca se dice «hoy» de más. */
+  function pintarTitulos() {
+    const deHoy = datos.noticias.some(n => n.fecha === hoy()), rotulo = deHoy ? 'Novedades de hoy' : 'Últimas novedades';
+    for (const id of ['ntTit', 'iniTiraRot']) { const x = document.getElementById(id); if (x && x.textContent !== rotulo && !(x.dataset.puesto === rotulo)) { x.textContent = rotulo; x.dataset.puesto = rotulo; } }
+    const tira = document.getElementById('iniTira'), txt = document.getElementById('iniTiraTxt'), primera = datos.noticias[0];
+    if (tira && txt && primera) { txt.textContent = modelo.textos(primera, idioma()).titulo; txt.lang = idioma(); tira.href = '/mercado/#' + encodeURIComponent(primera.id); tira.hidden = false; }
   }
 
   function pintar() {
@@ -256,12 +237,13 @@
     }
     delete lista.dataset.ntPrepintado;
     const enfocada = document.activeElement?.closest?.('[data-nt-id]')?.dataset.ntId;
-    const noticias = modo === 'lista' ? datos.noticias : datos.noticias.slice(0, modelo.EN_INICIO);
+    const noticias = modo === 'lista' ? datos.noticias.filter(n => modelo.pasaFiltro(n, filtro, esDeTuPais(n))) : datos.noticias.slice(0, modelo.EN_INICIO);
+    if (modo === 'lista' && !noticias.length) { estado.hidden = false; estado.textContent = 'Ninguna noticia con este filtro ahora mismo.'; }
     // La línea de debajo: la verdad de las fotos que se ven (todas reales, de IA, de las dos o sin crédito).
     nota.textContent = modelo.notaFotos(noticias, creditos, idioma());
     nota.lang = idioma(); nota.setAttribute('translate', 'no');
     nota.hidden = false;
-    lista.replaceChildren(...noticias.map((n, i) => tarjeta(n, i, noticias.length)));
+    lista.replaceChildren(...noticias.map(tarjeta));
     ponerRecientes();
     if (enfocada) lista.querySelector(`[data-nt-id="${CSS.escape(enfocada)}"]`)?.focus({ preventScroll: true });
     if (abierta && dialogo?.open) pintarDetalle(abierta);
@@ -339,6 +321,28 @@
     if (m && datos?.noticias.some(n => n.id === m[1])) abrir(m[1]);
   }
 
+  /* Titulares automáticos de /mercado/: prensa en español y organismos, del servidor de RWAdar. En inglés, solo los de los
+     organismos que publican en inglés. Texto plano y enlace https; si algo falla, el bloque se queda oculto. */
+  async function titulares() {
+    const caja = document.getElementById('titulares'), ul = document.getElementById('titularesLista');
+    if (!caja || !ul) return;
+    try {
+      const r = await fetch('/api/v1/noticias', { credentials: 'omit', headers: { Accept: 'application/json' } });
+      if (!r.ok) return;
+      const d = await r.json(), lengua = idioma();
+      const filas = [...(d.prensa || []), ...(d.oficiales || [])].filter(n => n && n.idioma === lengua && typeof n.titulo === 'string' && /^https:\/\//.test(n.enlace) && /^\d{4}-\d\d-\d\d$/.test(n.fecha))
+        .sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 12);
+      ul.replaceChildren(...filas.map(n => {
+        const li = el('li'), a = el('a', 'x-titular'), dia = el('time', '', modelo.fechaCorta(n.fecha, lengua)), pie = el('small');
+        a.href = n.enlace; a.target = '_blank'; a.rel = 'noopener noreferrer nofollow';
+        const t = el('b', '', n.titulo); t.lang = n.idioma; t.setAttribute('translate', 'no');
+        const medio = el('span', '', n.organismo); medio.setAttribute('translate', 'no');
+        dia.dateTime = n.fecha; pie.append(medio, ' · ', dia, ' ↗'); a.append(t, pie); li.append(a); return li;
+      }));
+      caja.hidden = !filas.length;
+    } catch { /* sin titulares: la página sigue igual */ }
+  }
+
   async function iniciar() {
     seccion = document.querySelector('[data-noticias]');
     lista = document.getElementById('ntLista');
@@ -361,10 +365,18 @@
       });
       dialogo.addEventListener('close', alCerrar);
       addEventListener('hashchange', abrirDesdeAncla);
+      const filtros = document.getElementById('ntFiltros');
+      filtros?.addEventListener('click', ev => {
+        const b = ev.target.closest('[data-nt-filtro]'); if (!b || !datos) return;
+        filtro = b.dataset.ntFiltro;
+        for (const x of filtros.querySelectorAll('[data-nt-filtro]')) x.setAttribute('aria-pressed', String(x === b));
+        pintar();
+      });
+      document.addEventListener('rwadar:pais', () => { if (datos && filtro === 'pais') pintar(); });
     }
     [datos, creditos] = await Promise.all([cargar(), cargarCreditos()]);
     pintar();
-    if (modo === 'lista') abrirDesdeAncla();
+    if (modo === 'lista') { abrirDesdeAncla(); titulares(); }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar, { once: true });
   else iniciar();

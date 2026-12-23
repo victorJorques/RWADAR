@@ -133,6 +133,8 @@ async function elegir(pagina, clave) {
 }
 /* La cruz a un «f» del ancho, con el dedo o con el ratón: { indice, fecha, valor }. */
 async function cruzEn(pagina, f, tactil) {
+  // El gráfico va debajo de las noticias (23/12/2026): centrado, para que el toque no caiga bajo la barra.
+  await pagina.evaluate(() => document.querySelector('.mk-graf').scrollIntoView({ block: 'center', behavior: 'instant' }));
   const caja = await pagina.locator('.mk-graf').boundingBox();
   const x = caja.x + caja.width * f, y = caja.y + caja.height / 2;
   if (tactil) await pagina.touchscreen.tap(x, y); else await pagina.mouse.move(x, y);
@@ -231,7 +233,7 @@ test('en Chromium: /mercado/ con las series finas reales: puntos por pestaña, t
         assert.equal(await pagina.evaluate(() => window.__llamadas), 0, `${ancho}: volver a una pestaña no recalcula`);
         // En inglés: las mismas horas; «13 Nov, 18:00» en las de cada hora; la fuente, con «Spain time».
         await pagina.evaluate(() => document.querySelector('[data-elegir-idioma="en"]').click());
-        await pagina.waitForFunction(() => document.querySelector('h1').textContent === 'Tokenised asset market');
+        await pagina.waitForFunction(() => document.querySelector('.mk-pestana[data-pestana="1d"]')?.textContent === '24H');
         for (const clave of ['1d', '1s']) {
           await elegir(pagina, clave);
           const g = modelo.graficoPestana(UNIDA, clave, 'en'), m = await leerGrafico(pagina);
@@ -246,10 +248,11 @@ test('en Chromium: /mercado/ con las series finas reales: puntos por pestaña, t
         assert.match(plano(await pagina.textContent('#tokenizacion .mk-fuente')), /Data: CoinGecko · "Tokenized Assets" category · series to 13 Nov 2026, 16:05 \(Spain time\)/);
         assert.equal((await datoClave(pagina, 'Period high')).extra, modelo.textoInstante(modelo.graficoPestana(UNIDA, '1s', 'en').estadisticas.max, 'en', '1h'));
         await pagina.evaluate(() => document.querySelector('[data-elegir-idioma="es"]').click());
-        await pagina.waitForFunction(() => document.querySelector('h1').textContent === 'Mercado de activos tokenizados');
+        await pagina.waitForFunction(() => document.querySelector('.mk-pestana[data-pestana="1d"]')?.textContent === '24 h');
 
         // Inicio: el minigráfico del mes, cada hora (721 puntos), con línea fina y dibujado al ancho de su columna.
         await pagina.goto(local.url + '/', { waitUntil: 'load' });
+        await pagina.click('#mercado > summary'); // plegado en Inicio (23/12/2026)
         await pagina.waitForSelector('#mercado .mk-ct .mk-mini-svg', { timeout: 20000 });
         const g1m = modelo.graficoPestana(UNIDA, '1m');
         const ini = await pagina.evaluate(() => {
@@ -321,7 +324,7 @@ test('en Chromium: /mercado/ con las series finas reales: puntos por pestaña, t
           await pagina.waitForSelector('#tokenizacion[data-mercado-series="5m,1h"] .mk-svg', { timeout: 20000 });
           if (lengua === 'en') {
             await pagina.evaluate(() => document.querySelector('[data-elegir-idioma="en"]').click());
-            await pagina.waitForFunction(() => document.querySelector('h1').textContent === 'Tokenised asset market');
+            await pagina.waitForFunction(() => document.querySelector('.mk-pestana[data-pestana="1d"]')?.textContent === '24H');
           }
           const fila = await pagina.evaluate(() => {
             const f = document.querySelector('.mk-pestanas'), r = f.getBoundingClientRect();
@@ -385,6 +388,7 @@ test('en Chromium: /mercado/ con las series finas reales: puntos por pestaña, t
         await elegir(pagina, '3m');
         assert.equal((await leerGrafico(pagina)).aviso, null);
         await pagina.goto(local.url + '/', { waitUntil: 'load' });
+        await pagina.click('#mercado > summary'); // plegado en Inicio (23/12/2026)
         await pagina.waitForSelector('#mercado .mk-ct .mk-mini-svg', { timeout: 20000 });
         const a1m = modelo.graficoPestana(unida, '1m').avisoFuera;
         assert.equal(await pagina.textContent('#mercado .mk-aviso-fuera'), a1m[0].toUpperCase() + a1m.slice(1) + '.', 'Inicio también lo dice');

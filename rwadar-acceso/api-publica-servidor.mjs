@@ -5,7 +5,8 @@
      GET /api/v1/ofertas       las ofertas publicadas, de la base
      GET /api/v1/plataformas   las plataformas del radar, de la base
      GET /api/v1/noticias      la edición publicada y lo último de los
-                               organismos oficiales, leído de sus RSS y API
+                               organismos oficiales y de la prensa del sector
+                               en español, leído de sus RSS y API
 
    Pública, sin sesión ni cookies, solo GET y sin parámetros. No escribe nada.
    - El catálogo sale de las mismas vistas públicas que la web y la app: lo que
@@ -24,6 +25,8 @@ const PLAZO_FUENTE_MS = 8000;
 const MAX_FUENTE = 6 * 1024 * 1024;
 const DIAS = 30;
 const MAX_OFICIALES = 40;
+const DIAS_PRENSA = 10;
+const MAX_PRENSA = 12;
 const USER_AGENT = 'RWAdar/1.0 (+https://rwadar.pages.dev)';
 const AVISO = 'Información con su fuente al lado. No es asesoramiento ni una recomendación de inversión.';
 
@@ -39,6 +42,19 @@ const FUENTES = Object.freeze([
   { id: 'sec', nombre: 'SEC (EE. UU.)', idioma: 'en', servidor: 'sec.gov', lector: 'rss', url: 'https://www.sec.gov/news/pressreleases.rss' },
   { id: 'fed', nombre: 'Reserva Federal (EE. UU.)', idioma: 'en', servidor: 'federalreserve.gov', lector: 'rss', url: 'https://www.federalreserve.gov/feeds/press_all.xml' },
 ]);
+// Prensa en español con RSS público (23/12/2026): titular, fecha y enlace a su web, nada más. La lista es cerrada.
+const PRENSA = Object.freeze([
+  { id: 'cointelegraph', nombre: 'Cointelegraph', idioma: 'es', servidor: 'cointelegraph.es', lector: 'rss', prensa: true, url: 'https://es.cointelegraph.com/rss' },
+  { id: 'bit2me', nombre: 'Bit2Me News', idioma: 'es', servidor: 'news.bit2me.com', lector: 'rss', prensa: true, url: 'https://news.bit2me.com/feed' },
+  { id: 'criptonoticias', nombre: 'CriptoNoticias', idioma: 'es', servidor: 'criptonoticias.com', lector: 'rss', prensa: true, url: 'https://www.criptonoticias.com/feed/' },
+  { id: 'territorio', nombre: 'Territorio Blockchain', idioma: 'es', servidor: 'territorioblockchain.com', lector: 'rss', prensa: true, url: 'https://territorioblockchain.com/feed' },
+  { id: 'cincodias', nombre: 'Cinco Días', idioma: 'es', servidor: 'cincodias.elpais.com', lector: 'rss', prensa: true, url: 'https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada' },
+  { id: 'funds-society', nombre: 'Funds Society', idioma: 'es', servidor: 'fundssociety.com', lector: 'rss', prensa: true, url: 'https://www.fundssociety.com/es/feed/' },
+]);
+// En la prensa, solo tokenización y su norma: el precio de las criptomonedas no es de este radar.
+const SECTOR_PRENSA = /tokeniz|activos? del mundo real|(?<![\p{L}\d])(?:RWA|MiCA)(?![\p{L}\d])/iu;
+// Licitaciones y anuncios del BOE (sección V): compras de la Administración, no novedades del sector.
+const ANUNCIO_BOE = /BOE-B-/;
 // Solo lo del sector, y con palabras que no dejan dudas.
 const SECTOR = /tokeni[sz]|criptoactiv|criptomoned|crypto(?!gra)|stablecoin|blockchain|cadena de bloques|distributed ledger|registros? distribuidos?|activos? digital(?:es)?|digital assets?|(?<![\p{L}\d])(?:MiCA|DLT)(?![\p{L}\d])/iu;
 // Discursos y entrevistas: su titular casi siempre lleva el nombre de quien habla.
@@ -78,12 +94,14 @@ const LECTORES = {
   }),
 };
 const diaEspana = ms => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(ms));
+// Sin las marcas de seguimiento que añaden algunos RSS.
+function sinRastreo(u) { for (const k of [...u.searchParams.keys()]) if (/^utm_/i.test(k)) u.searchParams.delete(k); return u; }
 // Un enlace solo vale si es https y del propio organismo.
 function enlaceDe(enlace, fuente) {
   try {
     const u = new URL(enlace, fuente.url);
     if (u.protocol === 'http:') u.protocol = 'https:';
-    return u.protocol === 'https:' && !u.username && !u.port && (u.hostname === fuente.servidor || u.hostname.endsWith('.' + fuente.servidor)) ? u.href : null;
+    return u.protocol === 'https:' && !u.username && !u.port && (u.hostname === fuente.servidor || u.hostname.endsWith('.' + fuente.servidor)) ? sinRastreo(u).href : null;
   } catch { return null; }
 }
 
@@ -128,11 +146,11 @@ export function crearApiPublicaServidor({ fetchImpl, api, ahora = Date.now, resp
         if (!r.ok && !sinEdicion) throw new Error('http_' + r.status);
         const crudos = sinEdicion ? [] : LECTORES[fuente.lector](await leerTexto(r, MAX_FUENTE));
         if (!sinEdicion && !crudos.length) throw new Error('sin_elementos');
-        const hoy = diaEspana(t), desde = diaEspana(t - DIAS * 86400000);
+        const hoy = diaEspana(t), desde = diaEspana(t - (fuente.prensa ? DIAS_PRENSA : DIAS) * 86400000), sector = fuente.prensa ? SECTOR_PRENSA : SECTOR;
         const noticias = crudos.map(n => ({ titulo: n.titulo.slice(0, 300), fecha: n.fecha, enlace: enlaceDe(n.enlace, fuente),
           organismo: fuente.nombre, idioma: fuente.idioma }))
-          .filter(n => n.titulo && n.enlace && n.fecha && n.fecha >= desde && n.fecha <= hoy && SECTOR.test(n.titulo) && !PERSONALES.test(n.titulo) &&
-            !RUTA_PERSONAL.test(n.enlace));
+          .filter(n => n.titulo && n.enlace && n.fecha && n.fecha >= desde && n.fecha <= hoy && sector.test(n.titulo) && !PERSONALES.test(n.titulo) &&
+            !RUTA_PERSONAL.test(n.enlace) && !ANUNCIO_BOE.test(n.enlace));
         return { noticias, leidoEn: t, repetirDesde: t + FUENTES_MS, leida: true };
       } catch {
         // Sin copia o con una de más de un día no se enseña nada de esa fuente.
@@ -153,12 +171,14 @@ export function crearApiPublicaServidor({ fetchImpl, api, ahora = Date.now, resp
       if (!Array.isArray(d.noticias)) throw new Error('edicion_ilegible');
       return { actualizadaEl: d.actualizadoEl, noticias: d.noticias };
     })().catch(() => null);
-    const lecturas = await Promise.all(FUENTES.map(leerFuente));
+    const todas = [...FUENTES, ...PRENSA], lecturas = await Promise.all(todas.map(leerFuente));
     const vistas = new Set();
-    const oficiales = lecturas.flatMap(l => l.noticias).filter(n => !vistas.has(n.enlace) && vistas.add(n.enlace))
-      .sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, MAX_OFICIALES);
-    return { version: 1, aviso: AVISO, edicion: await edicion, oficiales,
-      fuentes: FUENTES.map((f, i) => ({ nombre: f.nombre, leida: lecturas[i].leida,
+    const juntar = (desde, hasta, max) => lecturas.slice(desde, hasta).flatMap(l => l.noticias)
+      .filter(n => { const claves = [n.enlace, n.titulo.toLowerCase()]; if (claves.some(k => vistas.has(k))) return false; claves.forEach(k => vistas.add(k)); return true; })
+      .sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, max);
+    const oficiales = juntar(0, FUENTES.length, MAX_OFICIALES), prensa = juntar(FUENTES.length, todas.length, MAX_PRENSA);
+    return { version: 1, aviso: AVISO, edicion: await edicion, oficiales, prensa,
+      fuentes: todas.map((f, i) => ({ nombre: f.nombre, leida: lecturas[i].leida,
         leidaEl: lecturas[i].leidoEn ? new Date(lecturas[i].leidoEn).toISOString() : null })) };
   }
 

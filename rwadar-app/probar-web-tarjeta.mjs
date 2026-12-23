@@ -166,13 +166,13 @@ export async function probarTarjetaEnIngles({ c, prueba }) {
   })()`, c));
   const [en, es] = await Promise.all(['en', 'es'].map(idioma => traducirHtml(datos.lista, idioma, datos)));
   const tarjetas = d => d.body.querySelectorAll('#emiLista article');
-  const lugares = d => tarjetas(d).map(a => (a.querySelector('.emi-lugar') || { textContent: '' }).textContent);
+  const lugares = d => tarjetas(d).map(a => (a.querySelector('.rel-lugar') || { textContent: '' }).textContent);
   const esperado = lugar => { const partes = lugar.split(' · '), pais = partes.pop(); return [...partes, ingles(pais)].join(' · '); };
   const lugaresEn = lugares(en), lugaresEs = lugares(es);
   // La ciudad es un dato: se queda en castellano y el lector la pronuncia como tal; el país va en inglés.
   const marcado = tarjetas(en).every(a => {
-    const lugar = a.querySelector('.emi-lugar'); if (!lugar) return true;
-    const partes = lugar.querySelector('.rel-lugar'), pais = partes && partes.childNodes.at(-1);
+    const lugar = a.querySelector('.rel-lugar'); if (!lugar) return true;
+    const pais = lugar.childNodes.at(-1);
     return !!pais && pais.nodeType === 1 && lugar.querySelectorAll('[lang="es"]').every(x => x.getAttribute('translate') === 'no') &&
       pais.closest('[lang]') === en.html && en.html.lang === 'en';
   });
@@ -180,17 +180,17 @@ export async function probarTarjetaEnIngles({ c, prueba }) {
     lugaresEn.length === datos.ofertas.length && lugaresEn.every((t, i) => t === esperado(datos.ofertas[i].lugar)) &&
     lugaresEs.every((t, i) => t === datos.ofertas[i].lugar) && lugaresEn.filter((t, i) => t !== lugaresEs[i]).length >= 3 &&
     lugaresEn.every(t => !/Estados Unidos|Zona euro|Suiza|Chipre|Francia/.test(t)) && marcado);
-  const nombres = tarjetas(en).map(a => a.querySelector('[data-oferta-detalle]').getAttribute('aria-label'));
-  prueba('inglés: el botón de cada tarjeta se llama «View details for <título> from <plataforma>», sin partir los títulos con «en»',
+  const nombres = tarjetas(en).map(a => a.querySelector('[data-ficha-oferta]').getAttribute('aria-label'));
+  prueba('inglés: el enlace de cada tarjeta se llama «View details for <título>», sin partir los títulos con «en»',
     nombres.length === datos.ofertas.length && datos.ofertas.some(o => / en /.test(o.titulo)) &&
-    nombres.every((n, i) => n === `View details for ${datos.ofertas[i].titulo} from ${datos.ofertas[i].plataforma}`));
+    nombres.every((n, i) => n === `View details for ${datos.ofertas[i].titulo}`));
   const [ensayoEn, ensayoEs] = await Promise.all(['en', 'es'].map(idioma => traducirHtml(datos.ensayo, idioma, datos)));
   // «Recién añadidas» (tarjetaNuevaHtml) ya no se pinta desde el rediseño de Inicio del 10/11/2026 y se quitó
   // el 13/11/2026: el aviso crítico se comprueba en la tarjeta de Ofertas, la que se ve.
-  const avisos = d => ['#emiLista .escaparate-aviso-bloqueo'].map(s => (d.body.querySelector(s) || {}).textContent);
+  const avisos = d => ['#emiLista .x-of-alerta:has(b)'].map(s => (d.body.querySelector(s) || {}).textContent);
   prueba('inglés: el aviso crítico dice «Important ·» y deja el texto del catálogo en castellano, en Ofertas',
     avisos(ensayoEn).every(t => t === 'Important · ' + avisoEnsayo) && avisos(ensayoEs).every(t => t === 'Importante · ' + avisoEnsayo) &&
-    ensayoEn.body.querySelectorAll('.escaparate-aviso-bloqueo [lang="es"]').map(x => x.textContent).join('|') === avisoEnsayo);
+    ensayoEn.body.querySelectorAll('.x-of-alerta [lang="es"]').map(x => x.textContent).join('|') === avisoEnsayo);
 }
 
 // Cerrar la ficha con Escape o × retira su paso del historial. Al volver

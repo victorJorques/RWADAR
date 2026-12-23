@@ -44,6 +44,7 @@ import path from 'node:path';
 
 const require = createRequire(import.meta.url);
 const academyMod = require('../rwadar-academy.js');
+const { RUTAS: RUTAS_CONTENIDO } = require('../rwadar-paginas.js');
 const paginasFichas = require('../rwadar-fichas-manifiesto.js');
 const { OFERTAS_TRASLADADAS } = require('../rwadar-acceso/compilar.cjs');
 const paginasIngles = require('../rwadar-fichas-en.js').leerManifiesto();
@@ -66,6 +67,9 @@ const academy = academyMod.cargarAcademy();
 const publicadas = academy.lecciones.filter(l => l.estado === 'publicado');
 const pendientes = academy.lecciones.filter(l => l.estado !== 'publicado');
 const conCuenta = academy.acceso === 'cuenta';
+// Lecciones de muestra, legibles sin cuenta (23/12/2026).
+const abiertas = conCuenta ? publicadas.filter(l => academy.abiertas.includes(l.slug)) : [];
+const cerradas = publicadas.filter(l => !abiertas.includes(l));
 const publicado = fileURLToPath(new URL('../rwadar-publicado/', import.meta.url));
 const leerPublicado = relativa => {
   try { return fs.readFileSync(path.join(publicado, ...relativa.split('/')), 'utf8'); } catch { return null; }
@@ -148,10 +152,10 @@ ok('privacidad explica dónde se guarda el progreso de la Academy',
   privacidad.estado === 200 && privacidad.texto.includes('progreso de RWAdar Academy'));
 
 const sitemap = await pedir('/sitemap.xml');
-ok(conCuenta ? 'el mapa del sitio lista el índice de la Academy y ninguna lección (van con cuenta)'
+ok(conCuenta ? 'el mapa del sitio lista el índice de la Academy y solo las lecciones de muestra (las demás van con cuenta)'
   : 'el mapa del sitio lista la Academy publicada y nada más',
   sitemap.estado === 200 && sitemap.texto.includes(`<loc>https://rwadar.app/academy/</loc>`) &&
-  publicadas.every(l => conCuenta ? !sitemap.texto.includes(`/academy/${l.slug}`) : sitemap.texto.includes(`/academy/${l.slug}</loc>`)) &&
+  publicadas.every(l => conCuenta && !abiertas.includes(l) ? !sitemap.texto.includes(`/academy/${l.slug}`) : sitemap.texto.includes(`/academy/${l.slug}</loc>`)) &&
   pendientes.every(l => !sitemap.texto.includes(l.slug)));
 
 const indice = await pedir('/academy/');
@@ -163,13 +167,13 @@ else ok('el índice de la Academy responde 200 y su HTML se puede indexar (en la
   indiceIndexable);
 if (conCuenta) ok('el índice dice que es gratis con cuenta y enlaza el alta con vuelta a la Academy',
   indice.texto.includes('Gratis con tu cuenta') && indice.texto.includes(`href="${academyMod.ALTA_ACADEMY}"`));
-/* Candado del 08/11/2026: sin sesión, el índice llega BLOQUEADO (tarjetas
-   difuminadas, inert y aria-hidden) y su hoja y su script responden. */
+/* Desde el 23/12/2026 el índice se lee entero sin sesión; el recuadro de la
+   cuenta sigue y su hoja y su script responden. */
 if (conCuenta) {
   const candado = [...indice.texto.matchAll(/(?:href|src)="(\/assets\/academy-candado-20261108\.[0-9a-f]{12}\.(?:css|js))"/g)].map(m => m[1]);
-  ok('el índice llega bloqueado sin sesión: candado, tarjetas inertes y fuera del lector',
+  ok('el índice se lee sin sesión: recuadro de la cuenta y lecciones a la vista',
     indice.texto.includes('<div class="candado" data-academy-candado data-estado="bloqueado">') &&
-    indice.texto.includes('<div class="candado-contenido" data-academy-candado-contenido inert aria-hidden="true">'));
+    indice.texto.includes('<div class="candado-contenido" data-academy-candado-contenido>'));
   ok(`la hoja y el script del candado van con huella: ${candado.length}`, candado.length === 2);
   for (const ruta of candado) {
     const asset = await pedir(ruta);
@@ -177,7 +181,7 @@ if (conCuenta) {
   }
 }
 ok(`el índice muestra ${publicadas.length} lecciones disponibles y ${pendientes.length} «Próximamente»`,
-  indice.texto.includes(`<progress max="${publicadas.length}"`) &&
+  indice.texto.includes(`<progress class="x-prog" max="${publicadas.length}"`) &&
   (indice.texto.match(/ac-tarjeta ac-tarjeta-pronto/g) || []).length === pendientes.length);
 const sinBarra = await pedir('/academy');
 ok('/academy redirige a /academy/', [301, 308].includes(sinBarra.estado) &&
@@ -201,7 +205,7 @@ for (const carpeta of ['ofertas', 'plataformas']) {
    las alternas hreflang hacia la versión en castellano, que también las lleva. */
 for (const nombre of paginasIngles) {
   const ruta = '/' + nombre.slice(0, -5).replace(/(^|\/)index$/, '$1');
-  const rutaEs = ruta.slice(3);
+  const rutaEs = ruta === '/en/tokenised-assets-by-country/' ? '/paises/' : ruta.slice(3);
   const pagina = await pedir(ruta);
   ok(`${ruta} publicada en inglés con hreflang`, pagina.estado === 200 && pagina.texto.includes('<html lang="en">') &&
     pagina.texto.includes(`<link rel="canonical" href="https://rwadar.app${ruta}">`) &&
@@ -249,14 +253,18 @@ if (conCuenta) {
   ok('rwadar-publicado/ es lo que está publicado (el índice de la Academy coincide byte a byte)',
     leerPublicado('academy/index.html') === sinProteccionDeCorreo(indice.texto));
   const fallosLecciones = academyMod.comprobarLeccionesPublicadas(publicado, academy);
-  ok(`las ${publicadas.length} lecciones de rwadar-publicado/ llevan su contenido, su revisión legal y noindex` +
+  ok(`las ${publicadas.length} lecciones de rwadar-publicado/ llevan su contenido, su revisión legal y su etiqueta robots` +
     (fallosLecciones.length ? `: ${fallosLecciones.join('; ')}` : ''), fallosLecciones.length === 0);
   for (const l of publicadas) {
     for (const m of (leerPublicado(`academy/${l.slug}.html`) || '').matchAll(assetsLeccion)) assets.add(m[1]);
     const pagina = await pedir(`/academy/${l.slug}`, { headers: { Accept: 'text/html' } });
+    if (abiertas.includes(l)) {
+      ok(`lección ${l.modulo} (muestra) se lee sin sesión: ${pagina.estado}`, pagina.estado === 200 && pagina.texto.includes(`data-academy-leccion="${l.slug}"`));
+      continue;
+    }
     ok(`lección ${l.modulo} sin sesión: 303 a /acceso?volver=/academy/${l.slug}, sin guardarse: ${pagina.estado}`, mandaAEntrar(pagina, l.slug));
   }
-  const primera = publicadas[0].slug;
+  const primera = cerradas[0].slug;
   for (const ruta of [`/academy/${primera}.html`, `/academy/${primera}/`, `//academy/${primera}`, `/ACADEMY/${primera}`]) {
     const variante = await pedir(ruta, { headers: { Accept: 'text/html' } });
     ok(`${ruta} sin sesión también manda a entrar: ${variante.estado}`, mandaAEntrar(variante, primera));
@@ -393,6 +401,15 @@ for (const nombre of PAGINAS_SECCIONES) {
     pagina.texto.includes(`<link rel="canonical" href="https://rwadar.app${canonica}">`) &&
     (pagina.texto.match(/<h1\b[^>]*>/g) || []).length === 1 && /script-src 'self'/.test(pagina.cabeceras.get('content-security-policy') || ''));
 }
+// Guías, España, otros países, comparador… (23/12/2026): cada una con su canonical, un h1 y la CSP.
+for (const ruta of RUTAS_CONTENIDO) {
+  const pagina = await pedir(ruta);
+  ok(`página ${ruta} publicada con su canonical`, pagina.estado === 200 && pagina.texto.includes(`<link rel="canonical" href="https://rwadar.app${ruta}">`) &&
+    (pagina.texto.match(/<h1\b[^>]*>/g) || []).length === 1 && /script-src 'self'/.test(pagina.cabeceras.get('content-security-policy') || '') &&
+    sitemap.texto.includes(`<loc>https://rwadar.app${ruta}</loc>`));
+}
+const comparar = await pedir('/datos/comparar.json');
+ok('/datos/comparar.json es el del build', comparar.estado === 200 && comparar.texto === leerPublicado('datos/comparar.json'));
 // «Mercado y noticias» (11/11/2026): la serie de un año del gráfico es la del build.
 const serieMercado = await pedir('/datos/tokenizacion-serie.json');
 ok('/datos/tokenizacion-serie.json es el del build', serieMercado.estado === 200 && serieMercado.texto === leerPublicado('datos/tokenizacion-serie.json'));

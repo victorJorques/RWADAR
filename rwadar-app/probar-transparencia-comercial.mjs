@@ -108,6 +108,7 @@ paso('la ruta conserva canonical, sitemap y redirección; el worker no ofrece un
 const scriptsCsp = [
   '<script src="/assets/idioma-previo-20261104.js" data-idioma-en="/assets/idioma-en-20261022.js"></script>',
   '<script src="/assets/analitica-20260927.js" defer></script>',
+  '<script src="/assets/cabecera-20261223.js" defer></script>', // cabecera, pie y barra únicos (23/12/2026)
   '<script src="/assets/idioma-20261022.js" defer></script>',
   '<script src="/assets/idioma-web-20261022.js" defer></script>'
 ];

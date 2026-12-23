@@ -714,12 +714,14 @@
         (g.avisoTokens ? '; ' + g.avisoTokens : '') + (g.avisoFuera ? '; ' + g.avisoFuera : '') : '') +
       (atrasada() ? '; ' + tx('serie hasta el ', 'series to ') + modelo.fechaCorta(serie.puntos.at(-1).fecha, idioma()) : '') +
       '. ' + tx('Ver el gráfico', 'See the chart'));
-    const partes = [a];
-    // El % del mes es del tamaño del mercado, no una rentabilidad: también aquí.
-    if (g) partes.push(el('p', 'mk-explica mk-ct-explica', modelo.explicacionCambio(idioma())));
+    // El % del mes es del tamaño del mercado, no una rentabilidad: se explica al abrir «Cómo se calcula» (portada corta, 23/12/2026).
+    const detalle = el('details', 'mk-como'), resumen = el('summary', '', tx('Cómo se calcula', 'How it is calculated'));
+    detalle.append(resumen);
+    if (g) detalle.append(el('p', 'mk-explica mk-ct-explica', modelo.explicacionCambio(idioma())));
     // Si en la serie del mes queda un token fuera, el minigráfico acaba algo por debajo de la cifra: se dice.
-    if (g?.avisoFuera) partes.push(el('p', 'mk-aviso mk-aviso-fuera', g.avisoFuera[0].toUpperCase() + g.avisoFuera.slice(1) + '.'));
-    partes.push(lineaFuente({ conTotal: false }));
+    if (g?.avisoFuera) detalle.append(el('p', 'mk-aviso mk-aviso-fuera', g.avisoFuera[0].toUpperCase() + g.avisoFuera.slice(1) + '.'));
+    detalle.append(lineaFuente({ conTotal: false }));
+    const partes = [a, detalle];
     cuerpo.replaceChildren(...partes);
   }
 

@@ -30,12 +30,12 @@ const MAX_NOTICIAS = 24;
 const SECCIONES = Object.freeze(['hoy', 'importante']);
 const CATEGORIAS = Object.freeze({
   regulacion: Object.freeze({ es: 'Regulación', en: 'Regulation', color: '#9B8CFF' }),
-  mercado: Object.freeze({ es: 'Mercado', en: 'Market', color: '#32C9F5' }),
+  mercado: Object.freeze({ es: 'Mercado', en: 'Market', color: '#4CC9E8' }),
   producto: Object.freeze({ es: 'Producto', en: 'Product', color: '#4FE0B0' }),
   riesgo: Object.freeze({ es: 'Riesgo', en: 'Risk', color: '#FF8A80' }),
 });
 const AMBITOS = Object.freeze({
-  'España': Object.freeze({ es: 'España', en: 'Spain', color: '#F2B23C' }),
+  'España': Object.freeze({ es: 'España', en: 'Spain', color: '#E8A24A' }),
   'UE': Object.freeze({ es: 'UE', en: 'EU', color: '#5B8CFF' }),
   'Mundo': Object.freeze({ es: 'Mundo', en: 'World', color: '#8FD8FF' }),
 });
@@ -232,8 +232,8 @@ function srcsetFoto(n, { base = RUTA_FOTOS } = {}) {
    («anchaDos»); en tres, a dos o tres columnas («anchaTres»); o en las dos
    rejillas («ancha»). */
 const SIZES = Object.freeze({
-  portada: '(min-width:64em) min(66vw, 860px), calc(100vw - 32px)',
-  tarjeta: '(min-width:64em) min(33vw, 420px), (min-width:22em) calc(50vw - 22px), 112px',
+  portada: '(min-width:48em) min(53vw, 610px), 112px',
+  tarjeta: '(min-width:48em) 180px, 112px',
   ancha: '(min-width:64em) min(66vw, 860px), (min-width:22em) calc(100vw - 32px), 112px',
   anchaDos: '(min-width:64em) min(33vw, 420px), (min-width:22em) calc(100vw - 32px), 112px',
   anchaTres: '(min-width:64em) min(66vw, 860px), (min-width:22em) calc(50vw - 22px), 112px',
@@ -388,15 +388,27 @@ function papelTarjeta(i, total) {
   return enDos && enTres ? 'ancha' : enDos ? 'anchaDos' : enTres ? 'anchaTres' : 'tarjeta';
 }
 
-/* ---- Inicio: la portada y dos tarjetas ---- */
-const EN_INICIO = 3;
+/* ---- Inicio: una destacada y tres tarjetas (prototipo del 23/12/2026) ---- */
+const EN_INICIO = 4;
+/* El antetítulo de la tarjeta («Importante ahora · Global») y los filtros de la página: lo de «hoy» es lo importante
+   ahora; lo de España o la UE, «tu país» para quien vive allí; la regulación y lo demás, por su categoría. */
+const FILTROS = Object.freeze(['todo', 'ahora', 'pais', 'regulacion', 'producto', 'mercado']);
+function pasaFiltro(n, filtro, esDeTuPais = n.ambito === 'España') {
+  if (filtro === 'ahora') return n.seccion === 'hoy';
+  if (filtro === 'pais') return esDeTuPais;
+  return filtro === 'todo' || n.categoria === filtro;
+}
+function antetitulo(n, idioma = 'es') {
+  const en = idioma === 'en', que = n.seccion === 'hoy' ? (en ? 'Important now' : 'Importante ahora') : etiquetaCategoria(n.categoria, idioma);
+  return que + ' · ' + (n.ambito === 'Mundo' ? 'Global' : n.ambito === 'UE' ? (en ? 'European Union' : 'Unión Europea') : etiquetaAmbito(n.ambito, idioma));
+}
 /* La firma de lo que pinta Inicio (FNV-1a de 32 bits): lo que se ve de las
    tres primeras en castellano. El publicador la escribe en
    data-nt-prepintado y el JS la compara para no rehacer la lista: con dos
    ediciones el mismo día, la fecha no bastaría. Pura: sin reloj ni Intl. */
 function firmaPrepintado(datos) {
   const lista = Array.isArray(datos?.noticias) ? datos.noticias.slice(0, EN_INICIO) : [];
-  const texto = 'nt-v1|' + JSON.stringify(lista.map(n => [n.id, n.titulo, n.imagen || '', n.categoria, n.fecha, fuenteCorta(n, 'es')]));
+  const texto = 'nt-v2|' + JSON.stringify(lista.map(n => [n.id, n.titulo, n.imagen || '', n.categoria, n.seccion, n.fecha, fuenteCorta(n, 'es')]));
   let h = 0x811c9dc5;
   for (let i = 0; i < texto.length; i++) { h ^= texto.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
   return h.toString(16).padStart(8, '0');
@@ -524,8 +536,9 @@ const FUENTES_EN = Object.freeze({
 const INSTITUCION_ES = /\b(Autoridad|Banco|Comisión|Ministerio|Agencia|Consejo|Junta|Tesoro|Gobierno|Departamento|Oficina|Organización|Fondo|Reserva|Bolsa|Parlamento)\b/;
 const fuenteSinIngles = (noticia) => { const c = fuenteCorta(noticia, 'es'); return INSTITUCION_ES.test(c) && !FUENTES_EN[c] ? c : ''; };
 function fuenteCorta(noticia, idioma = 'es') {
-  const corta = String(noticia?.fuente?.nombre || '').split(',')[0].trim();
-  return idioma === 'en' && FUENTES_EN[corta] ? FUENTES_EN[corta] : corta;
+  /* «OKX: anuncio de los pares… (21/12/2026)» es «OKX»: la fecha ya va al lado y el nombre entero, en el detalle. */
+  const larga = String(noticia?.fuente?.nombre || '').split(',')[0].trim(), corta = larga.split(/:\s|\s\(/)[0].trim() || larga;
+  return idioma === 'en' ? FUENTES_EN[larga] || FUENTES_EN[corta] || corta : corta;
 }
 /* ¿Está «fuenteCorta» en inglés? (para el atributo lang de la web). */
 const fuenteTraducida = (noticia, idioma = 'es') => fuenteCorta(noticia, idioma) !== fuenteCorta(noticia, 'es');
@@ -535,6 +548,6 @@ module.exports = { RUTA, URL_DATOS, MAX_NOTICIAS, SECCIONES, CATEGORIAS, AMBITOS
   RUTA_FOTOS, URL_FOTOS, CLAVE_FOTO, NOTA_FOTOS, rutaFoto, clavesFotos, noticiasSinFoto, FUENTES_EN, fuenteCorta, fuenteTraducida,
   ANCHOS_FOTO, anchoFoto, srcsetFoto, SIZES, atributosFoto,
   RUTA_CREDITOS, URL_CREDITOS, FOTOS_IA, LICENCIAS_FOTO, SITIO_FOTOS, PAGINA_COMMONS, NOTAS_FOTOS, TEXTO_IA, TEXTO_RECORTE, validarCreditosFotos, creditosValidos,
-  creditoFoto, notaFotos, esAncha, papelTarjeta, EN_INICIO, firmaPrepintado, debeRepintar, REGLAS_TITULAR, revisarEdicion };
+  creditoFoto, notaFotos, esAncha, papelTarjeta, EN_INICIO, FILTROS, pasaFiltro, antetitulo, firmaPrepintado, debeRepintar, REGLAS_TITULAR, revisarEdicion };
 
 window.RWAdarNoticiasModelo=module.exports; })();

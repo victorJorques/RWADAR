@@ -192,10 +192,10 @@ test('encendida sin sesión: la campana sale con los avisos publicados no vistos
   assert.deepEqual(e.rpc(), [], 'nada de la cuenta');
   assert.deepEqual(e.publicas(), [['GET', 'omit']], 'una sola petición de los avisos publicados, sin cookies');
   assert.equal(e.nodo('btnAvisos').hidden, false);
-  assert.equal(e.nodo('movilAvisos').hidden, false);
+  assert.equal(e.nodo('btnAvisos').hidden, false);
   assert.equal(e.nodo('btnAvisosN').textContent, '2', 'la bienvenida no cuenta');
   assert.equal(e.nodo('btnAvisosN').hidden, false);
-  assert.equal(e.nodo('movilAvisosN').textContent, '2');
+  assert.equal(e.nodo('btnAvisosN').textContent, '2');
   assert.equal(e.context.cuentaPrueba.avisosSinLeer(), 0, 'el globo de Perfil sigue siendo de la cuenta');
   // Lo ya visto en este navegador no cuenta; lo de una cuenta (otra clave), tampoco se mezcla.
   const visto = entorno({ sesion: false, publicos: PUBLICOS,

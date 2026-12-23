@@ -13,6 +13,8 @@ const UID = '11111111-1111-4111-8111-111111111111';
 const TOKEN = 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIn0.prueba';
 const ENV = { SUPABASE_URL: 'https://exgpmjpaaebyoolpwced.supabase.co', SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_prueba' };
 const LECCION = 'que-significa-tokenizar-un-activo';
+// La de muestra (23/12/2026): se lee sin cuenta. Y una de las que la siguen pidiendo.
+const LECCION_ABIERTA = LECCION, LECCION_CERRADA = 'expediente-de-tokenizacion';
 const ACADEMY = { acceso: 'cuenta', lecciones: [LECCION, 'como-leer-el-radar'] };
 const HTML = 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8';
 
@@ -239,7 +241,7 @@ test('el worker lleva el modo y la lista cerrada de lecciones de academy.json', 
   assert.equal(academy.lecciones.length, 9);
   assert.ok(['expediente-de-tokenizacion', 'despues-de-emitir-ciclo-de-vida'].every(slug => academy.lecciones.includes(slug)));
   assert.deepEqual([...academy.pendientes], []);
-  assert.ok(construirWorker().includes('const academyRWAdar = Object.freeze(' + JSON.stringify({ acceso: 'cuenta', lecciones: academy.lecciones }) + ');'));
+  assert.ok(construirWorker().includes('const academyRWAdar = Object.freeze(' + JSON.stringify({ acceso: 'cuenta', lecciones: academy.lecciones, abiertas: [LECCION_ABIERTA] }) + ');'));
   // Una «Próximamente» no viaja en el worker (con una configuración simulada).
   const conPendiente = construirWorker(undefined, { academy: { acceso: 'cuenta', lecciones: [{ slug: LECCION, estado: 'publicado' },
     { slug: 'leccion-en-revision', estado: 'en_revision' }] } });
@@ -258,11 +260,17 @@ test('el worker lleva el modo y la lista cerrada de lecciones de academy.json', 
 test('el worker compilado aplica la puerta con sus cabeceras de seguridad y su página 404', async () => {
   const worker = await compilar();
   const sinSesion = assets();
-  const r = await worker.fetch(new Request(BASE + '/academy/' + LECCION, { headers: { accept: HTML } }), sinSesion.env, CTX);
-  mandaAEntrar(r);
+  const r = await worker.fetch(new Request(BASE + '/academy/' + LECCION_CERRADA, { headers: { accept: HTML } }), sinSesion.env, CTX);
+  mandaAEntrar(r, LECCION_CERRADA);
   assert.equal(r.headers.get('x-frame-options'), 'DENY');
   assert.match(r.headers.get('content-security-policy'), /script-src 'self'/);
   assert.deepEqual(sinSesion.pedidas, []);
+  // La primera lección, la de muestra, llega entera sin sesión, como cualquier página pública.
+  const muestra = assets();
+  const abiertaSinCuenta = await worker.fetch(new Request(BASE + '/academy/' + LECCION_ABIERTA, { headers: { accept: HTML } }), muestra.env, CTX);
+  assert.equal(abiertaSinCuenta.status, 200); assert.equal(await abiertaSinCuenta.text(), 'LECCION');
+  assert.equal(abiertaSinCuenta.headers.get('cache-control'), 'public, max-age=0, must-revalidate');
+  assert.deepEqual(muestra.pedidas, ['/academy/' + LECCION_ABIERTA]);
   // Las lecciones 8 y 9 (publicadas el 06/11/2026) siguen la misma puerta que las demás.
   for (const slug of ['expediente-de-tokenizacion', 'despues-de-emitir-ciclo-de-vida']) {
     const sin = assets();
@@ -288,12 +296,12 @@ test('el worker compilado aplica la puerta con sus cabeceras de seguridad y su p
     { slug: 'despues-de-emitir-ciclo-de-vida', estado: 'en_revision' }] } });
   await fuera(conPendiente, '/academy/despues-de-emitir-ciclo-de-vida');
   const conSesion = assets();
-  const leccion = await worker.fetch(new Request(BASE + '/academy/' + LECCION, { headers: { accept: HTML, cookie: '__Host-rwadar-acceso=' + TOKEN } }), conSesion.env, CTX);
+  const leccion = await worker.fetch(new Request(BASE + '/academy/' + LECCION_CERRADA, { headers: { accept: HTML, cookie: '__Host-rwadar-acceso=' + TOKEN } }), conSesion.env, CTX);
   assert.equal(leccion.status, 200); assert.equal(await leccion.text(), 'LECCION');
   assert.equal(leccion.headers.get('cache-control'), 'private, no-store');
   assert.equal(leccion.headers.get('x-robots-tag'), 'noindex'); assert.equal(leccion.headers.get('vary'), 'Cookie');
   assert.equal(leccion.headers.get('x-frame-options'), 'DENY');
-  assert.deepEqual(conSesion.pedidas, ['/academy/' + LECCION]);
+  assert.deepEqual(conSesion.pedidas, ['/academy/' + LECCION_CERRADA]);
   const indice = assets();
   const portada = await worker.fetch(new Request(BASE + '/academy/'), indice.env, CTX);
   assert.equal(portada.status, 200); assert.equal(portada.headers.get('cache-control'), 'public, max-age=0, must-revalidate');
@@ -301,7 +309,7 @@ test('el worker compilado aplica la puerta con sus cabeceras de seguridad y su p
   // Con "publico", el mismo worker sirve las lecciones a cualquiera, como antes.
   const abierto = await compilar({ academy: { acceso: 'publico', lecciones: [{ slug: LECCION, estado: 'publicado' }] } });
   const publico = assets();
-  const libre = await abierto.fetch(new Request(BASE + '/academy/' + LECCION, { headers: { accept: HTML } }), publico.env, CTX);
+  const libre = await abierto.fetch(new Request(BASE + '/academy/' + LECCION_CERRADA, { headers: { accept: HTML } }), publico.env, CTX);
   assert.equal(libre.status, 200); assert.equal(libre.headers.get('cache-control'), 'public, max-age=0, must-revalidate');
-  assert.deepEqual(publico.pedidas, ['/academy/' + LECCION]);
+  assert.deepEqual(publico.pedidas, ['/academy/' + LECCION_CERRADA]);
 });

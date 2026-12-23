@@ -206,7 +206,28 @@
       comprobadaEl:ultimo?.fechaConsulta || null,fechaDato:ultimo?.fechaDato || null},estado,
       cifrasVigentes:actual,vencida};
   }
-  const api = {resumenOferta, rotuloReferencia, rotuloTraducible, idiomaCita};
+  /* El coste en una línea para las tarjetas (23/12/2026). Se escribe a mano, oferta por oferta, y solo sale mientras
+     todas sus cifras sigan en el coste que publica la fuente: si cambia, la tarjeta remite a la ficha hasta revisarlo. */
+  const COSTES_CORTOS = Object.freeze({
+    'aktionariat': '0 % al comprar, 1,9 % al vender', 'dbs-oro-fisico-tokenizado': 'Hasta el 3 % sobre el oro',
+    'franklin-fobxx-benji-us': '0,15 % neto al año', 'global-x-hscei-covered-call-m1': '0,75 % al año (estimado)',
+    'kraken-xstocks': '1 % por compra, más diferencial', 'prosegur-digital-gold': '4 % al comprar, 6 % al vender',
+    'robinhood-classic-stock-tokens': '0,1 % por cambio de divisa',
+    'spiko-letras-del-tesoro-dolar': '0,25 % al año', 'spiko-letras-del-tesoro-euro': '0,25 % al año', 'spiko-letras-del-tesoro-libra': '0,25 % al año',
+    'spiko-smart-cash-dolar': '0,25 % al año, más hasta 0,10 %', 'spiko-smart-cash-euro': '0,25 % al año, más hasta 0,10 %',
+    'spiko-smart-cash-franco-suizo': '0,15 % al año, más hasta 0,10 %', 'spiko-smart-cash-libra': '0,25 % al año, más hasta 0,10 %',
+    'superstate-aprime': 'Hasta 0,35 % al año', 'superstate-invesco-iroxx': '0,20 % neto al año',
+    'tokinvest-franklin-onchain-usd-sgbenji': '0,10 % al entrar y hasta 0,20 % al año', 'tokinvest-great-hampton-street': '2 % al entrar',
+    'tokinvest-lingote-plata-record': '2 % al entrar, más 15 % de prima', 'tokinvest-lynxcap-bono': '2 % al entrar',
+  });
+  function costeCorto(oferta, resumen) {
+    const t = texto(resumen && resumen.costes && resumen.costes.texto);
+    if (!t || /no documentados|Confirma/i.test(t)) return 'Sin confirmar';
+    const numeros = x => (x.replace(/(\d)\.(\d)/g, '$1,$2').match(/\d+(?:,\d+)?(?=\s?%)/g) || []);
+    const corto = COSTES_CORTOS[oferta && oferta.slug], hay = new Set(numeros(t));
+    return corto && numeros(corto).every(n => hay.has(n)) ? corto : 'Detallado en la ficha';
+  }
+  const api = {costeCorto, COSTES_CORTOS, resumenOferta, rotuloReferencia, rotuloTraducible, idiomaCita};
   if (typeof module === 'object' && module.exports) module.exports = api;
   if (raiz) raiz.RWAdarFichaEditorial = api;
 })(typeof globalThis === 'object' ? globalThis : this);

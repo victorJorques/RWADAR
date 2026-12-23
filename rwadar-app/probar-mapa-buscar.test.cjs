@@ -158,8 +158,8 @@ test('zona local, vacío, filtros de colección, catálogo retirado y fallo del 
 });
 test('Mapa parte de todas las colecciones, filtra cada una y devuelve Lista a su selección original',async()=>{
  const e=entorno();e.contexto.emiColeccion='principales';
- const pestañas=e.nodos.get('emiColecciones');pestañas.hidden=false;
- await e.vistas[1].emitir('click');assert.equal(pestañas.hidden,true);
+ // Desde el 23/12/2026 la lista lleva las tres colecciones seguidas, sin pestañas: el mapa solo cambia la vista.
+ await e.vistas[1].emitir('click');assert.equal(e.nodos.get('emiLista').hidden,true);
  await e.nodos.get('mapaCargar').emitir('click');assert.equal(e.nodos.get('mapaResultados').children.length,porColeccion('todas'));
  // Cada fila dice de qué colección es (sin fijar la frase).
  for(const li of e.nodos.get('mapaResultados').children)assert.ok(descendientes(li).some(n=>n.className==='mapa-coleccion'&&n.textContent));
@@ -170,8 +170,7 @@ test('Mapa parte de todas las colecciones, filtra cada una y devuelve Lista a su
  }
  e.contexto.coincideOfertaLocal=o=>o.slug===unidas[0].oferta.slug;
  e.observadores[0]();assert.equal(e.nodos.get('mapaResultados').children.length,1);
- assert.equal(pestañas.hidden,true);
- await e.vistas[0].emitir('click');assert.equal(pestañas.hidden,false);assert.equal(e.contexto.emiColeccion,'principales');
+ await e.vistas[0].emitir('click');assert.equal(e.contexto.emiColeccion,'principales');
  assert.equal(e.nodos.get('emiLista').hidden,false);
 });
 test('los marcadores que se taparían van juntos y se rehacen al cambiar el zoom; sin teselas, aviso y Reintentar',async()=>{

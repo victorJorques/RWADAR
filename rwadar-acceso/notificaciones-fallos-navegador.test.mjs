@@ -167,7 +167,7 @@ async function abrir(navegador, local, { dispositivo = 'Pixel 7', cfg = {}, idio
   if (soloCargar) return { contexto, pagina, errores, visitas };
   await pagina.waitForFunction(() => typeof Cuenta !== 'undefined' && Cuenta.hay(), null, { timeout: 20000 });
   if (idioma === 'en') await pagina.evaluate(() => RWAdarIdioma.cambiarIdioma('en'));
-  await pagina.click('#movilTabMas');
+  await pagina.click('#cbAbajo [data-cb-ir=perfil]');
   await pagina.waitForSelector('#perfilPush', { state: 'attached', timeout: 10000 });
   return { contexto, pagina, errores, visitas, rastro: () => pagina.evaluate(() => window.__rastro) };
 }

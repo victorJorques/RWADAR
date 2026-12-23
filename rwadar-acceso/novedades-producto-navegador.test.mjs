@@ -101,6 +101,17 @@ const LEER_VENTANA = `() => {
     entendidoVisible: (() => { const b = d.querySelector('[data-nov-entendido]').getBoundingClientRect(); return b.height > 0 && b.top >= 0 && b.bottom <= innerHeight + 0.5; })() };
 }`;
 
+/* Desde el 23/12/2026 Inicio no abre la ventana (su hueco es «avisos», con el recuadro para activarlos). La ventana sigue
+   en el código: se prueba con su hueco, puesto en el HTML que recibe el navegador. */
+async function conVentana(navegador, opciones) {
+  const contexto = await navegador.newContext(opciones);
+  await contexto.route(u => u.pathname === '/', async r => {
+    const response = await r.fetch();
+    await r.fulfill({ response, body: (await response.text()).replace('data-novedades-producto="avisos"', 'data-novedades-producto="ventana"') });
+  });
+  return contexto;
+}
+
 async function abrirInicio(pagina, url, { limpiar = true } = {}) {
   if (limpiar) await pagina.evaluate(c => { try { localStorage.removeItem(c); } catch {} }, CLAVE).catch(() => {});
   await pagina.goto(url, { waitUntil: 'load' });
@@ -116,6 +127,19 @@ async function noSale(pagina, motivo) {
   assert.equal(await pagina.locator('#novedadesDialogo').count(), 0, `no sale ${motivo}`);
 }
 
+test('en Chromium: al entrar en Inicio no salta ninguna ventana (23/12/2026)', { skip: sinNavegador, timeout: 60000 }, async () => {
+  const local = await arrancarWorkerLocal({ raiz: path.join(RAIZ, 'rwadar-site'), puerto: 0 });
+  const navegador = await playwright.chromium.launch();
+  try {
+    const contexto = await navegador.newContext({ viewport: { width: 390, height: 844 } });
+    await contexto.addInitScript(COMO_PERSONA);
+    const pagina = await contexto.newPage();
+    await pagina.goto(local.url + '/', { waitUntil: 'load' });
+    await noSale(pagina, 'al entrar en Inicio');
+    assert.equal(await pagina.locator('dialog[open]').count(), 0, 'ni ningún otro diálogo');
+  } finally { await navegador.close(); await local.cerrar(); }
+});
+
 test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape la cierran, «Ver en detalle» abre /novedades-rwadar/ (390 y 1366)', { skip: sinNavegador, timeout: 300000 }, async () => {
   if (CAPTURAS) fs.mkdirSync(CAPTURAS, { recursive: true });
   const local = await arrancarWorkerLocal({ raiz: path.join(RAIZ, 'rwadar-site'), puerto: 0 });
@@ -123,7 +147,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
   try {
     for (const [ancho, alto] of [[390, 844], [1366, 900]]) {
       const movil = ancho < 768;
-      const contexto = await navegador.newContext({ viewport: { width: ancho, height: alto } });
+      const contexto = await conVentana(navegador, { viewport: { width: ancho, height: alto } });
       await contexto.addInitScript(COMO_PERSONA);
       const pagina = await contexto.newPage();
       const errores = [];
@@ -193,7 +217,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
       await pagina.waitForSelector('#novedadesDialogo', { state: 'detached', timeout: 5000 });
       assert.equal(await pagina.evaluate(c => localStorage.getItem(c), CLAVE), NOVEDADES.version);
       // Se puede seguir usando Inicio (nada queda delante).
-      if (movil) { await pagina.click('#movilTabMas'); await pagina.waitForTimeout(250); await pagina.click('#movilTabInicio'); }
+      if (movil) { await pagina.click('#cbAbajo [data-cb-ir=perfil]'); await pagina.waitForTimeout(250); await pagina.click('#cbAbajo [data-cb-ir=inicio]'); }
       await abrirInicio(pagina, local.url + '/', { limpiar: false });
       await noSale(pagina, 'tras «Entendido»');
       if (CAPTURAS && movil) await pagina.screenshot({ path: path.join(CAPTURAS, `inicio-sin-ventana-${ancho}x${alto}.png`) });
@@ -215,12 +239,12 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
       await pagina.waitForSelector('#novedadesDialogo', { state: 'detached', timeout: 5000 });
       await pagina.waitForTimeout(600);
       const tras = await pagina.evaluate(c => ({ visto: localStorage.getItem(c), ruta: location.pathname, hash: location.hash,
-        abierta: document.documentElement.classList.contains('nov-abierta'), pestana: document.getElementById('movilTabMas').getAttribute('aria-selected'),
+        abierta: document.documentElement.classList.contains('nov-abierta'), pestana: document.querySelector('#cbAbajo [data-cb-ir=perfil]').getAttribute('aria-current'),
         foco: document.activeElement && document.activeElement.id, panel: !document.getElementById('movilPanelMas').hidden }), CLAVE);
       assert.equal(tras.visto, NOVEDADES.version, '«Activar avisos» cuenta como vista, como «Entendido»');
-      assert.deepEqual([tras.ruta, tras.hash, tras.abierta], ['/', '', false], 'en Inicio, sin el ancla y con la página libre');
+      assert.deepEqual([tras.ruta, tras.hash, tras.abierta], ['/', '#perfil', false], 'en Perfil (su dirección desde el 23/12/2026), sin el ancla de avisos y con la página libre');
       if (movil) {
-        assert.equal(tras.pestana, 'true', 'abre la pestaña Perfil');
+        assert.equal(tras.pestana, 'page', 'abre la pestaña Perfil');
         assert.ok(tras.panel, 'con el panel de Perfil a la vista');
         assert.equal(tras.foco, 'perfilAvisosTit', 'y el foco en «Avisos»');
         if (CAPTURAS) await pagina.screenshot({ path: path.join(CAPTURAS, `activar-avisos-perfil-${ancho}x${alto}.png`) });
@@ -286,11 +310,11 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
       // 6 · El camino a Perfil › Avisos: /#perfil-avisos se quita de la dirección y, en el móvil, abre Perfil en Avisos.
       await Promise.all([pagina.waitForURL(u => new URL(u).pathname === '/'), pagina.click('.nov-cta-boton')]);
       await pagina.waitForTimeout(600);
-      const perfil = await pagina.evaluate(() => ({ hash: location.hash, pestana: document.getElementById('movilTabMas').getAttribute('aria-selected'),
+      const perfil = await pagina.evaluate(() => ({ hash: location.hash, pestana: document.querySelector('#cbAbajo [data-cb-ir=perfil]').getAttribute('aria-current'),
         foco: document.activeElement && document.activeElement.id, panel: !document.getElementById('movilPanelMas').hidden }));
-      assert.equal(perfil.hash, '', 'el ancla se quita de la dirección');
+      assert.equal(perfil.hash, '#perfil', 'el ancla de avisos se cambia por la dirección de Perfil');
       if (movil) {
-        assert.equal(perfil.pestana, 'true', 'abre la pestaña Perfil');
+        assert.equal(perfil.pestana, 'page', 'abre la pestaña Perfil');
         assert.ok(perfil.panel, 'con el panel de Perfil a la vista');
         assert.equal(perfil.foco, 'perfilAvisosTit', 'y el foco en «Avisos»');
         if (CAPTURAS) await pagina.screenshot({ path: path.join(CAPTURAS, `perfil-avisos-${ancho}x${alto}.png`) });
@@ -317,7 +341,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
 
     // En inglés (idioma guardado): la ventana sale con el inglés del archivo y su interfaz en inglés.
     {
-      const contexto = await navegador.newContext({ viewport: { width: 390, height: 844 } });
+      const contexto = await conVentana(navegador, { viewport: { width: 390, height: 844 } });
       await contexto.addInitScript(COMO_PERSONA);
       await contexto.addInitScript(() => { try { if (!localStorage.getItem('rwadar.idioma')) localStorage.setItem('rwadar.idioma', 'en'); } catch {} });
       const pagina = await contexto.newPage();
@@ -348,7 +372,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
 
     // El recuadro «Activa los avisos»: con las notificaciones ya activas en este navegador no sale; si no se sabe, sí.
     {
-      const contexto = await navegador.newContext({ viewport: { width: 390, height: 844 } });
+      const contexto = await conVentana(navegador, { viewport: { width: 390, height: 844 } });
       await contexto.addInitScript(COMO_PERSONA);
       await contexto.addInitScript(AVISOS_ACTIVOS);
       const pagina = await contexto.newPage();
@@ -372,7 +396,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
     // Encargo del 14/11/2026: el recuadro se ve SIN DESPLAZAR en un iPhone 13 con Safari (390 × 664 útiles)
     // y en un Android pequeño (360 × 640), en castellano y en inglés.
     for (const [ancho, alto, idioma] of [[390, 664, 'es'], [360, 640, 'es'], [360, 640, 'en']]) {
-      const contexto = await navegador.newContext({ viewport: { width: ancho, height: alto } });
+      const contexto = await conVentana(navegador, { viewport: { width: ancho, height: alto } });
       await contexto.addInitScript(COMO_PERSONA);
       if (idioma === 'en') await contexto.addInitScript(() => { try { if (!localStorage.getItem('rwadar.idioma')) localStorage.setItem('rwadar.idioma', 'en'); } catch {} });
       const pagina = await contexto.newPage();
@@ -390,7 +414,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
     }
     {
       // Sin soporte de notificaciones (no se puede saber): mejor recordar, sale.
-      const contexto = await navegador.newContext({ viewport: { width: 390, height: 844 } });
+      const contexto = await conVentana(navegador, { viewport: { width: 390, height: 844 } });
       await contexto.addInitScript(COMO_PERSONA);
       await contexto.addInitScript(() => { delete globalThis.PushManager; });
       const pagina = await contexto.newPage();
@@ -402,7 +426,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
     }
     {
       // A 320 px con la letra al 200 %: el contenido se desplaza y los botones siguen a la vista.
-      const contexto = await navegador.newContext({ viewport: { width: 320, height: 568 } });
+      const contexto = await conVentana(navegador, { viewport: { width: 320, height: 568 } });
       await contexto.addInitScript(COMO_PERSONA);
       await contexto.addInitScript(() => document.addEventListener('DOMContentLoaded', () => { document.documentElement.style.fontSize = '200%'; }));
       const pagina = await contexto.newPage();
@@ -430,7 +454,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
 
     // 7 · No sale: con ?avisos=1 (abre la campana), sin almacenamiento local ni en un navegador automatizado.
     {
-      const contexto = await navegador.newContext({ viewport: { width: 390, height: 844 } });
+      const contexto = await conVentana(navegador, { viewport: { width: 390, height: 844 } });
       await contexto.addInitScript(COMO_PERSONA);
       const pagina = await contexto.newPage();
       await pagina.goto(local.url + '/?avisos=1', { waitUntil: 'load' });
@@ -438,7 +462,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
       await contexto.close();
     }
     {
-      const contexto = await navegador.newContext({ viewport: { width: 390, height: 844 } });
+      const contexto = await conVentana(navegador, { viewport: { width: 390, height: 844 } });
       await contexto.addInitScript(COMO_PERSONA);
       await contexto.addInitScript(() => { Storage.prototype.getItem = () => { throw new Error('bloqueado'); }; });
       const pagina = await contexto.newPage();
@@ -451,7 +475,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
     {
       // Deja leer pero no guardar (almacenamiento lleno, Safari privado antiguo): antes salía en cada carga.
       // Ahora se prueba a guardar antes de enseñarla, y no sale ni en la primera carga ni en la segunda.
-      const contexto = await navegador.newContext({ viewport: { width: 390, height: 844 } });
+      const contexto = await conVentana(navegador, { viewport: { width: 390, height: 844 } });
       await contexto.addInitScript(COMO_PERSONA);
       await contexto.addInitScript(() => {
         const original = Storage.prototype.setItem;
@@ -471,7 +495,7 @@ test('en Chromium: la ventana de novedades sale una vez, «Entendido» y Escape 
       await contexto.close();
     }
     {
-      const contexto = await navegador.newContext({ viewport: { width: 390, height: 844 } });
+      const contexto = await conVentana(navegador, { viewport: { width: 390, height: 844 } });
       const pagina = await contexto.newPage();
       await pagina.goto(local.url + '/', { waitUntil: 'load' });
       assert.equal(await pagina.evaluate(() => navigator.webdriver), true);

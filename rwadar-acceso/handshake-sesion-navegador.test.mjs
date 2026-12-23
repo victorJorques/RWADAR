@@ -15,7 +15,7 @@ function browser({adopt=false,keepCookie=true,status=200,network=false,sessionUi
     const id=attrs.match(/\bid="([^"]+)"/)?.[1],view=attrs.match(/\bdata-vista="([^"]+)"/)?.[1];
     if(!id&&!view)continue;
     const node={value:'',checked:false,disabled:false,textContent:'',hidden:/\bhidden\b/.test(attrs),dataset:{vista:view},events:{},
-      addEventListener(kind,fn){this.events[kind]=fn;},reportValidity(){return true;},focus(){}};
+      setAttribute(n,v){this[n]=v;},addEventListener(kind,fn){this.events[kind]=fn;},reportValidity(){return true;},focus(){}};
     if(id)nodes.set(id,node);if(tag==='button'&&view)buttons.push(node);
   }
   const context=vm.createContext({

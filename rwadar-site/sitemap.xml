@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://rwadar.app/privacidad</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -44,6 +44,12 @@
     <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rwadar.app/academy/que-significa-tokenizar-un-activo</loc>
+    <lastmod>2026-10-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
   <!-- academy:fin -->
   <!--fichas:ini-->
@@ -581,5 +587,29 @@
 <url><loc>https://rwadar.app/en/plataformas/winvesta</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://rwadar.app/en/plataformas/zamanat</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://rwadar.app/en/plataformas/zerocap</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/aprende/activos-tokenizados-que-son/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/aprende/disponible-en-espana/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/guias/como-leer-una-ficha-rwa/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/guias/fondos-monetarios-tokenizados-euros-espana/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/guias/acciones-tokenizadas-no-eres-accionista/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/guias/regulacion-rwa-espana-cnmv-mica/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/guias/fiscalidad-activos-tokenizados-espana/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/comparativas/crowdfunding-inmobiliario-vs-tokenizacion/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/quienes-somos/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/como-gana-dinero/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/guias/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/preguntas/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/espana/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/espana/fondos-monetarios-tokenizados/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/espana/inmuebles-tokenizados/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/espana/acciones-tokenizadas/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/espana/oro-tokenizado/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/espana/credito-privado-tokenizado/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/mexico/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/argentina/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/colombia/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/paises/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/en/tokenised-assets-by-country/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://rwadar.app/comparar/</loc><lastmod>2026-12-19</lastmod></url>
   <!--fichas:fin-->
 </urlset>

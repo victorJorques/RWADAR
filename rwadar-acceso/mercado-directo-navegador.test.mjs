@@ -145,7 +145,8 @@ test('en Chromium: /mercado/ e Inicio con el directo, sus respaldos y el refresc
       assert.deepEqual(errores, [], `${ancho}: sin errores de JavaScript`);
       // Inicio: la misma cifra, del directo.
       await pagina.goto(local.url + '/', { waitUntil: 'load' });
-      await pagina.waitForSelector('#mercado[data-mercado-origen="directo"] .mk-mini-svg', { timeout: 20000 });
+      await pagina.click('#mercado > summary'); // plegado en Inicio (23/12/2026)
+      await pagina.waitForSelector('#mercado [data-mercado-origen="directo"] .mk-mini-svg', { timeout: 20000 });
       assert.equal(plano(await pagina.textContent('#mercado .mk-ct-cifra')), plano(modelo.millones(41815579529)));
       assert.equal(await pagina.$('#mercado .mk-ct-copia'), null);
       await pagina.locator('#mercado').scrollIntoViewIfNeeded();
@@ -168,7 +169,8 @@ test('en Chromium: /mercado/ e Inicio con el directo, sus respaldos y el refresc
       if (caso === 'atrasado') {
         await capturar(pagina, 'web-390-mercado-copia-con-aviso');
         await pagina.goto(local.url + '/', { waitUntil: 'load' });
-        await pagina.waitForSelector('#mercado[data-mercado-origen="archivo"] .mk-ct-copia', { timeout: 20000 });
+        await pagina.click('#mercado > summary');
+        await pagina.waitForSelector('#mercado [data-mercado-origen="archivo"] .mk-ct-copia', { timeout: 20000 });
         assert.equal(plano(await pagina.textContent('#mercado .mk-ct-copia')), 'copia de las 16:05');
       }
       await contexto.close();

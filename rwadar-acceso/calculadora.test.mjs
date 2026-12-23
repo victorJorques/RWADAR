@@ -70,7 +70,12 @@ test('en Chromium: «Calcula tus números» en Inicio (390 y 1366): ejemplo, tus
       const errores = [];
       pagina.on('pageerror', e => errores.push(e.message));
       await pagina.goto(local.url + '/', { waitUntil: 'load' });
-      await pagina.waitForSelector('#calculadora[data-calculadora-estado="ok"]', { timeout: 20000 });
+      await pagina.waitForSelector('#calculadora[data-calculadora-estado="ok"]', { state: 'attached', timeout: 20000 });
+      // Desde el 23/12/2026 (prototipo de Víctor) va plegada: un toque en su título la abre.
+      assert.equal(await pagina.evaluate(() => document.getElementById('calculadora').open), false, 'llega plegada');
+      await pagina.click('#calculadora > summary');
+      // En el móvil, el gráfico y las ofertas, tras «Más opciones y gráfico».
+      if (await pagina.isVisible('[data-ci-mas]')) await pagina.click('[data-ci-mas]');
       const leer = () => pagina.evaluate(() => {
         const s = document.querySelector('#calculadora');
         const fuera = [...s.querySelectorAll('*')].filter(n => !n.closest('.solo-lector'))
@@ -88,12 +93,12 @@ test('en Chromium: «Calcula tus números» en Inicio (390 y 1366): ejemplo, tus
       });
       const esperar = () => pagina.waitForTimeout(350);
 
-      // 1 · El sitio y la piel: entre «Mercado y noticias» y Aprende; el resultado arriba, en role="status".
+      // 1 · El sitio y la piel: debajo del mercado y antes del pie; el resultado arriba, en role="status".
       const sitio = await pagina.evaluate((ancho) => {
-        const s = document.getElementById('calculadora'), mercado = document.getElementById('mercado'), aprende = document.getElementById('iniAprendeTit');
+        const s = document.getElementById('calculadora'), mercado = document.getElementById('mercado'), aprende = document.querySelector('footer');
         const est = document.getElementById('ciEstado'), anuncio = document.getElementById('ciAnuncio'), caja = s.querySelector('.ci-resultado'), datos = s.querySelector('.ci-datos');
         return { tras: !!(mercado.compareDocumentPosition(s) & Node.DOCUMENT_POSITION_FOLLOWING), antes: !!(s.compareDocumentPosition(aprende) & Node.DOCUMENT_POSITION_FOLLOWING),
-          bloque: s.classList.contains('ini-bloque') && s.classList.contains('calc-ini'),
+          bloque: s.matches('details.x-plegable') && s.querySelector('summary h2').textContent.trim().startsWith('Calcula tus n'),
           // Lo que se anuncia es #ciAnuncio (una vez, al dejar de escribir); #ciEstado se repinta a cada tecla y no es una región viva.
           rol: anuncio.getAttribute('role'), vivo: anuncio.getAttribute('aria-live'), dentro: caja.contains(anuncio), estadoSinRol: !est.hasAttribute('role') && !est.hasAttribute('aria-live'),
           // En el móvil, encima de los campos; en escritorio, arriba a la derecha, a la altura de los campos.
@@ -102,7 +107,7 @@ test('en Chromium: «Calcula tus números» en Inicio (390 y 1366): ejemplo, tus
           etiquetas: [...s.querySelectorAll('.ci-input')].every(i => !!s.querySelector(`label[for="${i.id}"]`) && i.getAttribute('inputmode')),
           legal: s.querySelector('.ci-legal').textContent };
       }, ancho);
-      assert.ok(sitio.tras && sitio.antes, 'entre «Mercado y noticias» y Aprende');
+      assert.ok(sitio.tras && sitio.antes, 'debajo del mercado y antes del pie');
       assert.ok(sitio.bloque && sitio.etiquetas);
       assert.equal(sitio.rol, 'status'); assert.equal(sitio.vivo, 'polite'); assert.ok(sitio.dentro && sitio.estadoSinRol);
       assert.ok(sitio.resultadoArriba, 'el resultado, arriba');
@@ -134,7 +139,7 @@ test('en Chromium: «Calcula tus números» en Inicio (390 y 1366): ejemplo, tus
       assert.deepEqual(conFoco, antesFoco, 'el resultado y los campos no se mueven al entrar en un campo');
       assert.deepEqual(await medir(), antesFoco, 'ni al salir');
       assert.equal(v.estado, 'ci-estado ci-estado--gana');
-      assert.ok(v.ejemplo && v.grafico);
+      assert.ok(v.ejemplo && v.grafico, JSON.stringify(v));
       assert.deepEqual([v.valores.inversion, v.valores.rentabilidad, v.valores.anios, v.valores.impuestos], ['1.000', '4', '5', '19']);
       assert.equal(v.barras, 5); assert.equal(v.filas, 5);
       assert.deepEqual(v.fuera, []); assert.equal(v.anchoPagina, ancho, 'sin desbordes');
@@ -233,6 +238,8 @@ test('en Chromium: «Calcula tus números» en Inicio (390 y 1366): ejemplo, tus
         assert.equal(v.chips[i].texto.includes('en dólares'), o.enDolares, o.slug);
       }
       const dolar = OFERTAS.find(o => o.enDolares) || OFERTAS[0];
+      // Plegado desde el 23/12/2026 («Usa la rentabilidad de una oferta»): se abre y se elige.
+      await pagina.click('#ciOfertas > summary');
       await pagina.click(`.ci-chip[data-oferta-rentabilidad="${dolar.slug}"]`);
       await esperar();
       v = await leer();

@@ -10,7 +10,7 @@ const rss = (...items) => '<rss><channel>' + items.map(([t, l, f]) => `<item><ti
 const HOY = 'Mon, 21 Dec 2026 10:00:00 +0100';
 const FUENTES = {
   'www.cnmv.es': '<div class="blocks-single"><p class="fecha-con-hora">20/12/2026</p><a href="/portal/x">Nota sobre valores <b>tokenizados</b></a></div>',
-  'www.boe.es': '<r><fecha_publicacion>20261221</fecha_publicacion><item><titulo>Resolución sobre criptoactivos</titulo><url_html>https://www.boe.es/a</url_html></item><item><titulo>Otra cosa</titulo><url_html>https://www.boe.es/b</url_html></item></r>',
+  'www.boe.es': '<r><fecha_publicacion>20261221</fecha_publicacion><item><titulo>Resolución sobre criptoactivos</titulo><url_html>https://www.boe.es/a</url_html></item><item><titulo>Licitación de una plataforma blockchain</titulo><url_html>https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-1</url_html></item><item><titulo>Otra cosa</titulo><url_html>https://www.boe.es/b</url_html></item></r>',
   'www.esma.europa.eu': rss(['MiCA &amp;lt;script&amp;gt; register &amp;amp; rules', 'https://www.esma.europa.eu/1', HOY], ['Crypto trampa', 'https://evil.example/2', HOY],
     ['Speech on tokenisation', 'https://www.esma.europa.eu/3', HOY], ['Formica panels', 'https://www.esma.europa.eu/4', HOY], ['Old crypto note', 'https://www.esma.europa.eu/5', 'Mon, 05 Oct 2026 10:00:00 GMT'],
     ['Crypto del futuro', 'https://www.esma.europa.eu/6', 'Fri, 25 Dec 2026 10:00:00 GMT'], ['Crypto js', 'javascript:alert(1)', HOY]),
@@ -21,6 +21,12 @@ const FUENTES = {
   'www.bankofengland.co.uk': rss(['Notes', 'https://www.bankofengland.co.uk/1', HOY]),
   'www.sec.gov': rss(['Filing', 'https://www.sec.gov/1', HOY]),
   'www.federalreserve.gov': rss(['Minutes', 'https://www.federalreserve.gov/1', HOY]),
+  'es.cointelegraph.com': rss(['Acciones tokenizadas en París', 'https://cointelegraph.es/news/a?utm_source=rss_feed&amp;utm_medium=rss', HOY], ['Bitcoin sube', 'https://cointelegraph.es/news/b', HOY]),
+  'news.bit2me.com': rss(['Acciones tokenizadas en París', 'https://news.bit2me.com/repetida', HOY], ['Fondo tokenizado de letras', 'https://news.bit2me.com/c', 'Sun, 20 Dec 2026 10:00:00 GMT']),
+  'www.criptonoticias.com': rss(['Tokenización con trampa', 'https://otra.example/d', HOY]),
+  'territorioblockchain.com': rss(['Tokenización antigua', 'https://territorioblockchain.com/e', 'Tue, 01 Dec 2026 10:00:00 GMT']),
+  'feeds.elpais.com': rss(['La bolsa hoy', 'https://cincodias.elpais.com/f', HOY]),
+  'www.fundssociety.com': rss(['Nuevo gestor', 'https://www.fundssociety.com/es/g', HOY]),
   'www.consilium.europa.eu': rss(['Fisheries', 'https://www.consilium.europa.eu/1', HOY]),
 };
 function montar() {
@@ -63,7 +69,9 @@ test('noticias: solo lo del sector, con fecha válida, texto plano y enlace del 
   for (const n of d.oficiales) assert.doesNotMatch(n.titulo, /[<>]/);
   assert.ok(d.fuentes.every(f => f.leida));
   assert.ok(m.llamadas.some(l => l.url.pathname.endsWith('/sumario/20261221')));
-  await m.pedir('/api/v1/noticias'); assert.equal(m.llamadas.length, 10);
+  await m.pedir('/api/v1/noticias'); assert.equal(m.llamadas.length, 16);
+  // Prensa en español: solo tokenización, reciente, sin repetir titular, con enlace a su propia web y sin marcas de seguimiento.
+  assert.deepEqual(d.prensa.map(n => [n.organismo, n.enlace]), [['Cointelegraph', 'https://cointelegraph.es/news/a'], ['Bit2Me News', 'https://news.bit2me.com/c']]);
 });
 test('una fuente caída no tumba las demás: se usa su copia y se dice; pasado un día, nada', async () => {
   const m = montar(); await m.pedir('/api/v1/noticias');

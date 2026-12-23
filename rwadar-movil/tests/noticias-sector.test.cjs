@@ -36,7 +36,7 @@ const MESES_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep',
 const enCorta = iso => { const [a, mes, dia] = iso.split('-').map(Number); return `${dia} ${MESES_EN[mes - 1]} ${a}`; };
 const enBreve = iso => enCorta(iso).replace(/ \d{4}$/, '');
 // La fuente corta, como la escribe RWAdar: lo que va antes de la primera coma.
-const corta = n => n.fuente.nombre.split(',')[0].trim();
+const corta = n => require('../lib/noticias-sector').fuenteCorta(n, 'es');
 const CATEGORIA_ES = { regulacion: 'Regulación', mercado: 'Mercado', producto: 'Producto', riesgo: 'Riesgo' };
 const CATEGORIA_EN = { regulacion: 'Regulation', mercado: 'Market', producto: 'Product', riesgo: 'Risk' };
 const AMBITO_EN = { 'España': 'Spain', UE: 'EU', Mundo: 'World' };
@@ -332,7 +332,7 @@ const URL_FOTOS = 'https://rwadar.pages.dev/noticias-editoriales/';
 // El estilo de un Pressable (función de «pressed»), aplanado.
 const estiloDe = (n) => Object.assign({}, ...[].concat(typeof n.props.style === 'function' ? n.props.style({ pressed: false }) : n.props.style).flat(9).filter(Boolean));
 
-test('Inicio en la app («Mercado y noticias»): cargando, después la portada con foto grande y dos tarjetas con foto, titular, fuente y fecha', async () => {
+test('Inicio en la app («Mercado y noticias»): cargando, después la portada con foto grande y tres tarjetas con foto, titular, fuente y fecha', async () => {
   const { react, pintar } = crearReact();
   const Seccion = cargarSeccion(react);
   const abiertas = [];
@@ -344,7 +344,7 @@ test('Inicio en la app («Mercado y noticias»): cargando, después la portada c
   const texto = textoDe(arbol);
   assert.doesNotMatch(texto, /Cargando/);
   const filas = buscar(arbol, n => n.type === 'Pressable' && n.props.accessibilityRole === 'button');
-  assert.equal(filas.length, 3, 'solo 3 en Inicio');
+  assert.equal(filas.length, 4, 'solo 4 en Inicio');
   const [n0, n1] = DATOS.noticias;
   assert.equal(filas[0].props.accessibilityLabel, `${n0.titulo}. ${corta(n0)} · ${ddmmaaaa(n0.fecha)}. Hoy`);
   // La segunda (de «importante»), el día siguiente al de su fecha, dice «Ayer» también en su etiqueta accesible.
@@ -354,10 +354,10 @@ test('Inicio en la app («Mercado y noticias»): cargando, después la portada c
   assert.equal(buscar(arbol, n => n.type === 'Text' && n.props.numberOfLines !== undefined).length, 0, 'ningún titular se corta');
   const hijos = buscar(filasOtroDia[1], n => n.type === 'Text').map(textoDe);
   assert.ok(hijos.indexOf('Ayer') > hijos.indexOf(`${corta(n1)} · ${ddmmaaaa(n1.fecha)}`), 'la etiqueta, después de la fuente');
-  for (const n of DATOS.noticias.slice(0, 3)) assert.ok(!texto.includes(llano(n.resumen)), `sin resumen: ${n.id}`);
+  for (const n of DATOS.noticias.slice(0, 4)) assert.ok(!texto.includes(llano(n.resumen)), `sin resumen: ${n.id}`);
   assert.ok(texto.includes(`${corta(n0)} · ${ddmmaaaa(n0.fecha)}`));
   // A 390 puntos y escala 2: la portada (358 × 2 = 716 px) baja la de 960; las tarjetas (173 × 2 = 346 px), la de 480.
-  assert.deepEqual(fotos(arbol), [`${URL_FOTOS}960/${n0.imagen}.webp`, ...DATOS.noticias.slice(1, 3).map(n => `${URL_FOTOS}480/${n.imagen}.webp`)]);
+  assert.deepEqual(fotos(arbol), [`${URL_FOTOS}960/${n0.imagen}.webp`, ...DATOS.noticias.slice(1, 4).map((n, i) => `${URL_FOTOS}${i < 2 ? 480 : 960}/${n.imagen}.webp`)]);
   // La portada: crece con la letra (minHeight 3:4 del ancho, nunca height), con su velo detrás del texto.
   const portada = buscar(arbol, n => n.props?.testID === 'noticia-portada')[0];
   assert.equal(portada, filas[0]);
@@ -502,7 +502,7 @@ test('con la red caída: lo dice, sin noticias, y «Reintentar» vuelve a pregun
   await esperar(); await esperar();
   arbol = pintar(Seccion, props);
   assert.equal(llamadas, 2);
-  assert.equal(fotos(arbol).length, 3);
+  assert.equal(fotos(arbol).length, 4);
 });
 
 test('Inicio pinta las noticias en «Mercado y noticias», tras la cotización y antes de «Aprende», y abren su pantalla', () => {
@@ -521,7 +521,7 @@ test('la fuente corta: en inglés, los organismos traducidos («Consejo de la UE
   assert.equal(m.fuenteTraducida(n('Consejo de la UE, x'), 'en'), true);
   assert.equal(m.fuenteCorta(n('CNMV, nota de prensa del 15/10/2026'), 'en'), 'CNMV');
   assert.equal(m.fuenteTraducida(n('CNMV, nota'), 'en'), false);
-  assert.equal(m.fuenteCorta(n('Robinhood Assets (Jersey) Limited, suplemento'), 'en'), 'Robinhood Assets (Jersey) Limited');
+  assert.equal(m.fuenteCorta(n('Robinhood Assets (Jersey) Limited, suplemento'), 'en'), 'Robinhood Assets');
   assert.equal(m.fuenteCorta({}), '');
   // Todas las fuentes de las noticias publicadas salen en inglés sin nada en castellano que tenga traducción.
   // No se exige ninguna fuente en concreto: las noticias cambian cada mañana (noticias automáticas,
@@ -571,8 +571,8 @@ test('el tamaño de la foto según la pantalla: escala 3 pide 1200 para la porta
   const { react, pintar } = crearReact();
   const Seccion = cargarSeccion(react, { escala: 3 });
   const arbol = await textoPintado(Seccion, pintar, { cargar: async () => DATOS, ahora: EL_DIA_DE_HOY, modo: 'compacta', onAbrir() {} });
-  const [n0, n1, n2] = DATOS.noticias;
-  assert.deepEqual(fotos(arbol), [`${URL_FOTOS}${n0.imagen}.webp`, `${URL_FOTOS}960/${n1.imagen}.webp`, `${URL_FOTOS}960/${n2.imagen}.webp`]);
+  const [n0, ...resto] = DATOS.noticias.slice(0, 4);
+  assert.deepEqual(fotos(arbol), [`${URL_FOTOS}${n0.imagen}.webp`, ...resto.map((n, i) => `${URL_FOTOS}${i < 2 ? '960/' : ''}${n.imagen}.webp`)], 'la última, sola en su fila, va a lo ancho');
 });
 
 test('si la variante no carga, la app prueba la de 1200; si tampoco, queda el fondo oscuro', async () => {
@@ -589,7 +589,7 @@ test('si la variante no carga, la app prueba la de 1200; si tampoco, queda el fo
   assert.equal(img.props.source.uri, `${URL_FOTOS}${n1.imagen}.webp`, 'después, la de 1200');
   img.props.onError();
   arbol = pintar(Seccion, props);
-  assert.equal(buscar(arbol, n => n.type === 'Image').length, 2, 'y si falla también, sin foto');
+  assert.equal(buscar(arbol, n => n.type === 'Image').length, 3, 'y si falla también, sin foto');
 });
 
 test('una edición de 1 o 2 noticias: la portada sola, o la portada y una tarjeta ancha (sin hueco)', async () => {
@@ -636,8 +636,8 @@ test('rutaFoto con y sin ancho, srcsetFoto y atributosFoto por papel', () => {
   assert.equal(m.atributosFoto({}, 'portada'), null);
   assert.throws(() => m.atributosFoto(n, 'otro'), /papel/);
   assert.deepEqual(m.SIZES, {
-    portada: '(min-width:64em) min(66vw, 860px), calc(100vw - 32px)',
-    tarjeta: '(min-width:64em) min(33vw, 420px), (min-width:22em) calc(50vw - 22px), 112px',
+    portada: '(min-width:48em) min(53vw, 610px), 112px',
+    tarjeta: '(min-width:48em) 180px, 112px',
     ancha: '(min-width:64em) min(66vw, 860px), (min-width:22em) calc(100vw - 32px), 112px',
     anchaDos: '(min-width:64em) min(33vw, 420px), (min-width:22em) calc(100vw - 32px), 112px',
     anchaTres: '(min-width:64em) min(66vw, 860px), (min-width:22em) calc(50vw - 22px), 112px',
@@ -683,7 +683,7 @@ test('firmaPrepintado y debeRepintar: la firma de lo que pinta Inicio, sin reloj
   const firma = m.firmaPrepintado(d);
   assert.match(firma, /^[0-9a-f]{8}$/);
   assert.equal(m.firmaPrepintado(m.validarNoticias(PUBLICADO)), firma, 'misma edición, misma firma');
-  // Cambia si cambia lo que se ve de las tres primeras; no, si cambia la cuarta o un resumen.
+  // Cambia si cambia lo que se ve de las cuatro primeras; no, si cambia la quinta o un resumen.
   const otra = structuredClone(PUBLICADO);
   otra.noticias[0].titulo = otra.noticias[0].titulo.replace(/.$/, 'x');
   assert.notEqual(m.firmaPrepintado(m.validarNoticias(otra)), firma);
@@ -693,7 +693,7 @@ test('firmaPrepintado y debeRepintar: la firma de lo que pinta Inicio, sin reloj
   assert.notEqual(m.firmaPrepintado(m.validarNoticias(foto)), firma);
   const resumen = structuredClone(PUBLICADO);
   resumen.noticias[0].resumen += ' Más.';
-  if (resumen.noticias[3]) resumen.noticias[3].titulo = 'Otro titular de prueba';
+  if (resumen.noticias[4]) resumen.noticias[4].titulo = 'Otro titular de prueba';
   assert.equal(m.firmaPrepintado(m.validarNoticias(resumen)), firma);
   assert.equal(m.debeRepintar({ prepintado: firma, datos: d, idioma: 'es' }), false);
   assert.equal(m.debeRepintar({ prepintado: firma, datos: d, idioma: 'en' }), true, 'en inglés, se rehace');
@@ -849,7 +849,7 @@ test('en la app, sin el archivo de créditos: la foto real va sin crédito (nunc
   await esperar(); await esperar();
   let arbol = pintar(Seccion, props);
   const creditosEn = (a) => buscar(a, n => n.type === 'Text' && /^credito-/.test(n.props?.testID || '')).map(textoDe);
-  assert.deepEqual(creditosEn(arbol), ['Ilustración generada con IA', 'Ilustración generada con IA']);
+  assert.deepEqual(creditosEn(arbol), ['Ilustración generada con IA', 'Ilustración generada con IA', 'Ilustración generada con IA']);
   assert.doesNotMatch(textoDe(arbol), /Wikimedia|Foto: /);
   assert.equal(textoDe(buscar(arbol, n => n.props?.testID === 'noticias-nota')[0]), 'Imágenes ilustrativas, algunas generadas con IA: no son fotos de la noticia.');
   await idioma.cambiarIdioma('en');
@@ -860,7 +860,7 @@ test('en la app, sin el archivo de créditos: la foto real va sin crédito (nunc
     r2.pintar(S2, p2);
     await esperar(); await esperar();
     arbol = r2.pintar(S2, p2);
-    assert.deepEqual(creditosEn(arbol), ['Photo: Ana Ejemplo · CC BY-SA 4.0 · Wikimedia Commons', 'AI-generated illustration', 'AI-generated illustration']);
+    assert.deepEqual(creditosEn(arbol), ['Photo: Ana Ejemplo · CC BY-SA 4.0 · Wikimedia Commons', 'AI-generated illustration', 'AI-generated illustration', 'AI-generated illustration']);
     assert.equal(textoDe(buscar(arbol, n => n.props?.testID === 'noticias-nota')[0]),
       'Stock photos under free licences and AI-generated illustrations: they illustrate the topic, not the news itself.');
   } finally { await idioma.cambiarIdioma('es'); }

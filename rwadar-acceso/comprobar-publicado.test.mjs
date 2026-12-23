@@ -17,7 +17,9 @@ const { academyPublicada } = require('./compilar.cjs');
 const RAIZ = fileURLToPath(new URL('..', import.meta.url));
 const PUBLICADO = path.join(RAIZ, 'rwadar-publicado');
 const ejecutar = promisify(execFile);
-const LECCION = '/academy/que-significa-tokenizar-un-activo';
+// Una de las que piden cuenta: la primera se lee sin ella desde el 23/12/2026.
+const LECCION = '/academy/quien-es-quien-actores-tokenizacion';
+const ABIERTAS = createRequire(import.meta.url)('../rwadar-academy/academy.json').abiertas;
 function exigirConstruida() {
   assert.ok(fs.existsSync(path.join(PUBLICADO, '_worker.js')) && fs.existsSync(path.join(PUBLICADO, 'academy', 'index.html')),
     'Falta rwadar-publicado/: ejecuta antes npm run test:web (o node rwadar-publicar.js --local --sin-sincronizar).');
@@ -55,14 +57,14 @@ test('el comprobador de la web publicada pasa contra el worker compilado, sin re
   assert.equal(codigo === 0, sinHistorial === 0);
   assert.match(salida, /\(producción\) …/);
   const esperadas = [
-    'el mapa del sitio lista el índice de la Academy y ninguna lección (van con cuenta)',
+    'el mapa del sitio lista el índice de la Academy y solo las lecciones de muestra (las demás van con cuenta)',
     'el índice de la Academy responde 200 y se puede indexar',
     'el índice dice que es gratis con cuenta y enlaza el alta con vuelta a la Academy',
-    // Candado del 08/11/2026: el índice llega bloqueado y su hoja y su script responden.
-    'el índice llega bloqueado sin sesión: candado, tarjetas inertes y fuera del lector',
+    // Desde el 23/12/2026 el índice se lee entero, con el recuadro de la cuenta; su hoja y su script responden.
+    'el índice se lee sin sesión: recuadro de la cuenta y lecciones a la vista',
     'la hoja y el script del candado van con huella: 2',
     'rwadar-publicado/ es lo que está publicado (el índice de la Academy coincide byte a byte)',
-    `las ${academy.lecciones.length} lecciones de rwadar-publicado/ llevan su contenido, su revisión legal y noindex`,
+    `las ${academy.lecciones.length} lecciones de rwadar-publicado/ llevan su contenido, su revisión legal y su etiqueta robots`,
     'HEAD de una lección sin sesión: 303: 303',
     'una lección pedida sin sesión fuera de una página da 401 sin guardarse: 401',
     'una cookie inventada no abre la lección ni se borra: 303',
@@ -77,7 +79,8 @@ test('el comprobador de la web publicada pasa contra el worker compilado, sin re
     `el índice muestra ${academy.lecciones.length} lecciones disponibles y ${academy.pendientes.length} «Próximamente»`,
     'la página de baja de avisos responde 200, sin indexar ni guardarse: 200',
     'la baja rechaza un enlace sin forma de UUID: 400',
-    ...academy.lecciones.map(slug => `sin sesión: 303 a /acceso?volver=/academy/${slug}, sin guardarse: 303`),
+    ...ABIERTAS.map(() => '(muestra) se lee sin sesión: 200'),
+    ...academy.lecciones.filter(slug => !ABIERTAS.includes(slug)).map(slug => `sin sesión: 303 a /acceso?volver=/academy/${slug}, sin guardarse: 303`),
   ];
   for (const linea of esperadas) assert.ok(correcta(resultado.lineas, linea), 'Falta: ' + linea);
   assert.equal(academy.lecciones.length, 9); assert.deepEqual([...academy.pendientes], []);
@@ -154,7 +157,7 @@ test('el arnés local abre la lección con la sesión de prueba y la cierra sin 
       assert.equal(r.headers.get('cache-control'), 'private, no-store');
       assert.equal(r.headers.get('x-robots-tag'), 'noindex'); assert.match(r.headers.get('vary'), /Cookie/);
       const texto = await r.text();
-      assert.ok(texto.includes('data-academy-leccion="que-significa-tokenizar-un-activo"'));
+      assert.ok(texto.includes('data-academy-leccion="quien-es-quien-actores-tokenizacion"'));
       assert.ok(texto.includes('<meta name="robots" content="noindex, nofollow">'));
       // En http local la CSP no sube los recursos a https; el resto, como en producción.
       assert.match(r.headers.get('content-security-policy'), /script-src 'self'/);

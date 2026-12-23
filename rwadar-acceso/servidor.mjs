@@ -370,6 +370,8 @@ export function crearAccesoServidor({ fetchImpl = fetch, plazoMs = 8000, ahora =
     !academy.lecciones.every(slug => typeof slug === 'string' && SLUG_ACADEMY.test(slug)))) throw new Error('academy_invalida');
   const academyConCuenta = academy?.acceso === 'cuenta';
   const leccionesAcademy = new Set(academy?.lecciones || []);
+  // Lecciones de muestra (23/12/2026): se sirven como cualquier página, sin mirar la sesión.
+  const abiertasAcademy = new Set((academy?.abiertas || []).filter(slug => leccionesAcademy.has(slug)));
   async function api(env, path, { token, method = 'GET', data, maxBytes = 128 * 1024, representacion = false } = {}) {
     if (env.SUPABASE_URL !== ORIGEN_AUTH || !/^sb_publishable_[A-Za-z0-9_-]+$/.test(env.SUPABASE_PUBLISHABLE_KEY || '')) throw new Error('configuracion_pendiente');
     const abort = new AbortController(); const timer = setTimeout(() => abort.abort(), plazoMs);
@@ -559,6 +561,7 @@ export function crearAccesoServidor({ fetchImpl = fetch, plazoMs = 8000, ahora =
       return new Response(request.method === 'HEAD' ? null : 'No encontrado', { status: 404, headers: {
         'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' } });
     }
+    if (abiertasAcademy.has(pedida.slug)) return null;
     // Con la sesión renovada, la lección (o el error) lleva las cookies nuevas.
     let sesion;
     try { sesion = await sesionPeticion(env, request); }

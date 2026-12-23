@@ -181,10 +181,6 @@ export default function Inicio({
         </View>
       </View>
 
-      {/* Nuestras redes (16/12/2026): el último post de LinkedIn y los logos de LinkedIn y X, justo debajo
-          de la cabecera, como en la web (#iniRedes). */}
-      <RedesInicio onAbrirEnlace={onAbrirEnlace} />
-
       {/* Ofertas por país (27/11/2026): arriba, con el radar y las ofertas. Solo con el catálogo vigente. */}
       {cifras.vigente ? <PaisInicio ofertas={ofertas} /> : null}
       {cifras.vigente ? <OfertasPorPais ofertas={ofertas} /> : null}
@@ -201,6 +197,9 @@ export default function Inicio({
       {/* 2 · Ofertas: recién añadidas y Selección, sin duplicados. */}
       <RecienAnadidas ofertas={destacadas} seleccion={enSeleccion}
         onAbrirOferta={onAbrirOferta} onVerTodas={() => onDestino('ofertas')} />
+
+      {/* «Sigue el radar cada día» (23/12/2026): X y LinkedIn, tras las ofertas, como en la web (#iniRedes). */}
+      <RedesInicio onAbrirEnlace={onAbrirEnlace} />
 
       {/* 3 · Mercado y noticias: la cotización y las 3 noticias principales; el
           gráfico entero y todas las noticias, en su pantalla. */}

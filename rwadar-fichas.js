@@ -11,10 +11,11 @@ const { validarLotePublicoV2, MANIFIESTO_CATALOGO_V2 } = require('./rwadar-movil
 const permitidas = require('./rwadar-fichas-manifiesto');
 const { cargarActivosEditoriales } = require('./rwadar-ofertas-editoriales');
 const { paginasAcademy } = require('./rwadar-academy');
-const { resumenOferta, rotuloReferencia } = require('./rwadar-movil/lib/ficha-editorial');
+const { resumenOferta, costeCorto, rotuloReferencia } = require('./rwadar-movil/lib/ficha-editorial');
 const DISPONIBILIDAD = require('./rwadar-movil/lib/disponibilidad-pais');
 // Transparencia de cada oferta (validada por rwadar-editorial-source/ofertas/transparencia.mjs).
 const TRANSPARENCIA = JSON.parse(fs.readFileSync(path.join(__dirname,'rwadar-editorial-source/ofertas/transparencia.json'),'utf8'));
+const PAGINAS_CONTENIDO = require('./rwadar-paginas');
 const RAIZ = __dirname;
 const SITIO = path.join(RAIZ, 'rwadar-site');
 const ORIGEN = 'https://rwadar.app';
@@ -159,7 +160,9 @@ function fuentes(lista) {
 const { html: compartirHtmlComun } = require('./rwadar-site/assets/compartir-20261201.js');
 const compartirHtml = (url, titulo) => compartirHtmlComun({ url, titulo });
 
-function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',organizacion,oferta,seccion,tituloBuscador}) {
+const CABECERA = require('./rwadar-cabecera');
+const seccionDeRuta = r => (/^\/ofertas\//.test(r) ? 'ofertas' : /^\/(?:plataformas|fuera-del-radar)\//.test(r) ? 'plataformas' : r === '/comparar/' ? 'comparar' : r === '/guias/' ? 'guias' : r === '/cambios' ? 'cambios' : '');
+function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',organizacion,oferta,seccion,tituloBuscador,esquema,scripts=[],alternaEn,activa}) {
   /* tituloBuscador: el <title> pensado para lo que la gente busca (06/12/2026);
      el h1, og:title y JSON-LD siguen con el título de la ficha. */
   const base = tituloBuscador && tituloBuscador.length <= 55 ? tituloBuscador : titulo;
@@ -171,7 +174,7 @@ function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',org
     .map(r => r.fechaConsulta).filter(fecha).sort().at(-1) || oferta?.documentacion?.revisadaEl || revision);
   const datos = { '@context':'https://schema.org','@type':'WebPage',url:ORIGEN+ruta,
     name:titulo,description:descripcionMeta,inLanguage:'es',dateModified:revision,
-    isPartOf:{'@type':'WebSite',name:'RWAdar',url:ORIGEN+'/'},
+    isPartOf:{'@type':'WebSite',name:'RWAdar',url:ORIGEN+'/'},...(esquema || {}),
     ...(organizacion ? {about:{'@type':'Organization',name:organizacion.nombre,
       ...(enlace(organizacion.url) ? {url:enlace(organizacion.url)} : {})}} : {}),
     breadcrumb:{'@type':'BreadcrumbList',itemListElement:[
@@ -181,24 +184,22 @@ function pagina({titulo,descripcion,ruta,contenido,revision,imagen='/og.png',org
   return '<!doctype html>\n<html lang="es"><head><meta charset="utf-8">\n' +
     '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' +
     '<title>'+esc(tituloPestana)+'</title><meta name="description" content="'+esc(descripcionMeta)+'">\n' +
-    '<link rel="canonical" href="'+ORIGEN+ruta+'"><link rel="icon" href="/icono-192.png">\n' +
+    '<link rel="canonical" href="'+ORIGEN+ruta+'">'+(alternaEn ? '<link rel="alternate" hreflang="es" href="'+ORIGEN+ruta+'"><link rel="alternate" hreflang="en" href="'+ORIGEN+alternaEn+'"><link rel="alternate" hreflang="x-default" href="'+ORIGEN+ruta+'">' : '')+'<link rel="icon" href="/icono-192.png">\n' +
     '<meta property="og:type" content="article"><meta property="og:title" content="'+esc(titulo)+'">\n' +
     '<meta property="og:description" content="'+esc(descripcionMeta)+'"><meta property="og:url" content="'+ORIGEN+ruta+'">\n' +
     '<meta property="og:image" content="'+ORIGEN+imagen+'"><meta name="theme-color" content="#10100e">\n' +
     // Vista previa grande también en X y apps que solo leen twitter:card (QA 04/11/2026, n.º 29).
     '<meta name="twitter:card" content="summary_large_image">\n' +
     '<link rel="alternate" type="application/rss+xml" title="Novedades de RWAdar" href="/novedades.xml">\n' +
-    '<script src="/assets/idioma-previo-20261104.js" data-idioma-en="/assets/idioma-en-20261022.js"></script><link rel="stylesheet" href="/'+CSS+'"><link rel="stylesheet" href="/assets/idioma-20261022.css">'+(organizacion ? '<link rel="stylesheet" href="/assets/compartir-20261201.css">' : '')+'\n<script type="application/ld+json">'+json(datos)+'</script>\n' +
+    '<script src="/assets/idioma-previo-20261104.js" data-idioma-en="/assets/idioma-en-20261022.js"></script><link rel="stylesheet" href="/'+CSS+'"><link rel="stylesheet" href="/assets/idioma-20261022.css">'+CABECERA.ENLACE_CSS+(organizacion ? '<link rel="stylesheet" href="/assets/compartir-20261201.css">' : '')+'\n<script type="application/ld+json">'+json(datos)+'</script>\n' +
     (oferta ? '<script src="/'+COMPARTIDO+'" defer></script>\n' : '') +
     '<script src="/assets/idioma-20261022.js" defer></script><script src="/assets/idioma-web-20261022.js" defer></script>\n'+
     (organizacion ? '<script src="/assets/compartir-20261201.js" defer></script>\n' : '') +
     (oferta ? '<script src="/'+JS+'" defer></script>\n' : '') +
-    '</head><body><a class="saltar" href="#contenido">Saltar al contenido</a><header class="cabecera"><a class="marca" href="/" aria-label="RWAdar · Inicio"><img class="marca-radar-img" src="/assets/marca-radar-20261201.svg" width="30" height="30" alt="">RWA<span>dar</span></a>' +
-    '<nav aria-label="Principal"><a href="/#emisiones" data-volver="ofertas">Ofertas</a><a href="/#tool">Plataformas</a><a href="/academy/">Academy</a><a href="/cambios">Novedades</a></nav></header>' +
-    '<div data-selector-idioma></div><main id="contenido"'+(organizacion ? ' data-ficha-consulta' : ' data-idioma-documental="es"')+(oferta ? ' data-oferta="'+esc(json(oferta))+'"' : '')+'><p class="migas"><a href="/">Inicio</a> / '+(seccion ? '<a href="'+seccion.ruta+'">'+esc(seccion.nombre)+'</a> / ' : '')+'<span'+ORIGINAL+'>'+esc(titulo)+'</span></p>' +
-    '<h1'+(organizacion ? ORIGINAL : '')+'>'+esc(titulo)+'</h1>'+(organizacion ? compartirHtml(ORIGEN+ruta,titulo) : '')+contenido+'</main><footer><p>RWAdar es un catálogo gratuito con información propia. Que algo aparezca aquí no es una recomendación ni una garantía. Si inviertes, lo haces directamente con el proveedor.</p>' +
-    '<nav aria-label="Información"><a href="/metodologia">Cómo verificamos</a><a href="/transparencia-comercial">Transparencia comercial</a><a href="/privacidad">Privacidad y aviso legal</a>' +
-    '<a href="/novedades.xml">RSS</a><a href="mailto:rwadares@gmail.com">Comunicar un error</a></nav></footer></body></html>\n';
+    scripts.map(x=>'<script src="/'+x+'" defer></script>\n').join('') +
+    CABECERA.ENLACE_JS + '\n</head><body><a class="saltar" href="#contenido">Saltar al contenido</a>' + CABECERA.cabecera({abajo: false, activa: activa || (organizacion ? (oferta ? 'ofertas' : 'plataformas') : seccionDeRuta(ruta))}) +
+    '<main id="contenido"'+(organizacion ? ' data-ficha-consulta' : ' data-idioma-documental="es"')+(oferta ? ' data-oferta="'+esc(json(oferta))+'"' : '')+'><nav class="x-migas" aria-label="Dónde estás"><a href="/">Inicio</a><span aria-hidden="true">/</span>'+(seccion ? '<a href="'+(seccion.ruta==='/ofertas/' ? '/#emisiones' : seccion.ruta)+'">'+esc(seccion.nombre)+'</a><span aria-hidden="true">/</span>' : '')+'<span'+ORIGINAL+'>'+esc(titulo)+'</span></nav>' +
+    (oferta ? '' : '<h1'+(organizacion ? ORIGINAL : '')+'>'+esc(titulo)+'</h1>'+(organizacion ? compartirHtml(ORIGEN+ruta,titulo) : ''))+contenido+'</main>' + CABECERA.pie({ extra: [['Novedades por RSS','/novedades.xml'],['Descargar los datos','/rwadar.csv']] }) + CABECERA.barraAbajo(activa || (organizacion ? 'ofertas' : seccionDeRuta(ruta))) + '</body></html>\n';
 }
 
 const riesgos = '<section aria-labelledby="riesgos"><h2 id="riesgos">Antes de invertir</h2><ul class="riesgos">' +
@@ -219,7 +220,7 @@ const resumenDeLaRevision = (o,catalogo) => resumenOferta(o,catalogo.plataformas
    misma revisión). Falla cerrado: sin entrada de esa fecha, no consta. */
 const supervisadaCumple = o => { const t = TRANSPARENCIA.ofertas[o.slug];
   return Boolean(t && t.verificadaEl===o.verificadaEl && t.supervisada && t.supervisada.cumple===true); };
-/* Revisión legal del 06/11/2026, punto 5.3: «Ver oferta en X» solo donde «Se
+/* Revisión legal del 06/11/2026, punto 5.3: «Ver en la plataforma oficial» solo donde «Se
    contrata hoy desde España» es «Sí» Y la entidad que la ofrece está
    supervisada («supervisada» en «Sí»): la revisión nombra las dos condiciones.
    En las demás fichas, el enlace al proveedor dice que se sale de RWAdar.
@@ -333,28 +334,45 @@ function paginaOferta(o,catalogo,imagen) {
   /* Los avisos de la oferta, tal cual y arriba; el genérico ya lo dice la línea del botón. */
   const avisos = (o.avisos || []).map(a=>typeof a==='string' ? a : a && a.tono!=='ok' && (!a.esAntiguedad || a.tono==='stop') ? a.texto : '')
     .filter(x=>x && !/^Referencia editorial gratuita\b/.test(x));
-  const fichaImagen = imagen ? '<figure><img src="/'+esc(imagen.salida)+'" alt="'+esc(imagen.alt)+'" width="960" height="660"><figcaption>'+(imagen.oficial ? 'Render oficial del proyecto, facilitado por el promotor. No es una fotografía: el edificio aún no está construido.' : 'Ilustración editorial generada con IA. No es una fotografía del activo real.')+'</figcaption></figure>' : '';
-  const contenido = '<p class="intro"'+ORIGINAL+'>'+esc(intro || o.resumen)+'</p>'+fichaImagen+
-    '<p class="estado" role="status" data-campo="estado">Confirma las condiciones actuales en las fuentes.</p>'+
-    (avisos.length ? '<section aria-labelledby="avisos"><h2 id="avisos">Avisos de esta oferta</h2><ul class="riesgos"'+ORIGINAL+'>'+avisos.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></section>' : '')+
-    '<section aria-labelledby="que"><h2 id="que">Qué es y quién lo ofrece</h2><dl><div><dt>Proveedor</dt><dd'+ORIGINAL+'>'+esc(o.plataformaNombre)+'</dd></div>' +
-    '<div><dt>Tipo de activo</dt><dd'+ORIGINAL+'>'+esc(o.categoria)+'</dd></div>'+
-    (adquiere ? '<div><dt>Qué se adquiere</dt><dd'+ORIGINAL+'>'+esc(adquiere)+'</dd></div>' : '')+'<div><dt>Supervisión de la plataforma</dt><dd'+ORIGINAL+'>'+supervision+'</dd></div></dl>'+
-    (p ? '<p><a href="'+rutaPlataforma(p)+'">Consultar ficha de plataforma</a></p>' : '')+'</section>' +
-    '<section aria-labelledby="acceso"><h2 id="acceso">Acceso y condiciones</h2><p>La admisión depende de tu residencia, categoría de inversor y de las condiciones del proveedor.</p><dl>'+
-    '<div><dt>Mínimo</dt><dd data-campo="minimo"'+ORIGINAL+'>Consulta la fuente; no se presupone un mínimo vigente.</dd></div>'+
-    '<div><dt>Acceso desde España</dt><dd data-campo="accesoEspana"'+ORIGINAL+'>Sin comprobar si se puede contratar desde España.</dd></div>'+
-    '<div><dt>Costes</dt><dd data-campo="costes"'+ORIGINAL+'>Confirma los costes actuales con el proveedor.</dd></div></dl></section>'+
-    '<section aria-labelledby="salida"><h2 id="salida">Cómo se recupera el dinero</h2><p data-campo="salida"'+ORIGINAL+'>La salida no se da por garantizada; consulta la documentación del proveedor.</p></section>'+riesgos+
-    /* El botón, con su línea, justo después de los avisos y los riesgos (como en la ficha de la web). */
-    '<p class="aviso">No es una recomendación de inversión. RWAdar no vende ni recibe tu dinero: confirma las condiciones con el proveedor.</p>'+
-    '<p><a class="boton" href="'+esc(enlace(o.url))+'" target="_blank" rel="noopener noreferrer" data-campo="botonProveedor">'+
-    (verOfertaEnProveedor(o,catalogo) ? 'Ver oferta en '+esc(o.plataformaNombre) : SALIR_AL_PROVEEDOR)+' ↗</a></p>'+disponibilidadSeccion(o)+transparenciaOferta(o,catalogo)+
-    '<section aria-labelledby="fuentes"><h2 id="fuentes">Fuentes y fechas</h2><p>Revisamos esta ficha el <time datetime="'+esc(o.verificadaEl)+'">'+esc(corta(o.verificadaEl))+'</time>. Esa fecha no garantiza que las cifras sigan igual ni que la oferta siga abierta.</p>'+
-    '<p>Cada fuente lleva el día en que la consultamos. El dato puede ser más antiguo, y algunas fuentes no dicen de qué fecha es.</p>'+
-    (refs.length ? '<details><summary>Ver los '+refs.length+' datos consultados y sus fechas</summary><ul class="referencias"'+ORIGINAL+'>'+refs.map(r=>'<li><strong>'+esc(rotuloReferencia(r.etiqueta))+'</strong><br>Dato fechado: '+esc(corta(r.fechaDato))+' · Consulta: '+esc(corta(r.fechaConsulta))+'<br><a href="'+esc(enlace(r.fuente))+'" target="_blank" rel="noopener noreferrer">Abrir fuente ↗</a><p>'+esc(r.alcance || '')+'</p></li>').join('')+'</ul></details>' : '')+
-    fuentes([...(d.fuentes || []),...(o.fuentesActuales || [])])+'</section>'+
-    '<p><a href="mailto:rwadares@gmail.com?subject='+encodeURIComponent('Corrección de ficha: '+o.titulo)+'">¿Ves un error en esta ficha?</a></p>';
+  const fichaImagen = imagen ? '<figure class="x-ficha-fig"><img class="x-ficha-img" src="/'+esc(imagen.salida)+'" alt="'+esc(imagen.alt)+'" width="960" height="660"><figcaption>'+(imagen.oficial ? 'Render oficial del proyecto, facilitado por el promotor. No es una fotografía: el edificio aún no está construido.' : 'Ilustración editorial generada con IA. No es una fotografía del activo real.')+'</figcaption></figure>' : '';
+  /* Las cuatro cifras de arriba (23/12/2026, prototipo de Víctor): lo corto que ya está comprobado en su fuente; lo que
+     no consta, «Sin confirmar». ficha-pagina las retira si la revisión ha vencido. */
+  const t = TRANSPARENCIA.ofertas[o.slug], corta4 = t && t.verificadaEl===o.verificadaEl ? t : {}, resumen = resumenDeLaRevision(o,catalogo);
+  const custodia = (d.caracteristicas || []).find(x=>x && x.etiqueta==='Custodia');
+  const minimo = corta4.minimoCorto || 'Sin confirmar', celda = (rotulo,valor,nota) => '<div><dt>'+rotulo+'</dt><dd data-cifra>'+esc(valor)+'</dd><dd class="x-celda-n">'+nota+'</dd></div>';
+  const cifras = '<dl class="x-resumen">'+celda('Inversión mínima',minimo,'Según la plataforma oficial')+celda('Coste principal',costeCorto(o,resumen),'Detalle en «Costes»')+
+    celda('Liquidez',corta4.salidaCorta || 'Sin confirmar','Sin garantía de venta inmediata')+celda('Custodia',custodia ? custodia.valor : 'Sin confirmar','RWAdar no custodia tu dinero')+'</dl>';
+  /* El estado de cada país viaja en la página; sin JavaScript se lee el de España, que es la referencia. */
+  const porPais = {}; for (const {codigo} of DISPONIBILIDAD.listaPaises('es')) { const e = DISPONIBILIDAD.estadoEnPais(o,codigo).estado; if (e!=='sin_confirmar') (porPais[e] = porPais[e] || []).push(codigo); }
+  const enEspana = o.coleccion==='secundario' ? 'reventa' : o.coleccion==='en_camino' ? 'anunciada' : DISPONIBILIDAD.estadoEnPais(o,'ES').estado;
+  const ROTULOS = {disponible:'Disponible',con_requisitos:'Con requisitos',no_disponible:'No disponible',sin_confirmar:'Sin confirmar',reventa:'En reventa',anunciada:'Anunciada'};
+  const parte = (id,titulo,dentro,abierta) => '<details class="x-sec-f"'+(abierta ? ' open' : '')+'><summary><h2 id="'+id+'">'+titulo+'</h2></summary><div class="x-sec-in">'+dentro+'</div></details>';
+  const sinTitulo = html => html.replace(/^<section[^>]*><h2[^>]*>[^<]*<\/h2>/,'').replace(/<\/section>$/,'');
+  const contenido = '<div class="x-ficha"><div class="x-ficha-cuerpo"><p class="x-estado x-est-'+enEspana+'" data-ficha-estado="'+esc(json({coleccion:o.coleccion,paises:porPais}))+'"><span>'+ROTULOS[enEspana]+'</span>'+
+      (/^(?:reventa|anunciada)$/.test(enEspana) ? '' : ' <span>en</span> <span data-pais-nombre>España</span>')+' · <span>revisado el</span> <time datetime="'+esc(o.verificadaEl)+'">'+esc(corta(o.verificadaEl))+'</time></p>'+
+    '<h1'+ORIGINAL+'>'+esc(o.titulo)+'</h1><p class="x-ficha-emi"'+ORIGINAL+'>'+(p ? '<a href="'+rutaPlataforma(p)+'">'+esc(o.plataformaNombre)+'</a>' : '<span>'+esc(o.plataformaNombre)+'</span>')+' · <span>'+esc(o.categoria)+'</span></p>'+
+    fichaImagen+cifras+
+    '<p class="x-nota" role="status" data-campo="estado">Confirma las condiciones actuales en las fuentes.</p>'+
+    (avisos.length ? '<section class="x-aviso" aria-labelledby="avisos"><h2 id="avisos">Avisos de esta oferta</h2><ul'+ORIGINAL+'>'+avisos.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></section>' : '')+
+    parte('que','Qué compras realmente','<p'+ORIGINAL+'>'+esc(intro || o.resumen)+'</p><dl>'+(adquiere ? '<div><dt>Qué se adquiere</dt><dd'+ORIGINAL+'>'+esc(adquiere)+'</dd></div>' : '')+
+      '<div><dt>Proveedor</dt><dd'+ORIGINAL+'>'+esc(o.plataformaNombre)+'</dd></div><div><dt>Tipo de activo</dt><dd'+ORIGINAL+'>'+esc(o.categoria)+'</dd></div>'+
+      '<div><dt>Supervisión de la plataforma</dt><dd'+ORIGINAL+'>'+supervision+'</dd></div></dl>'+(p ? '<p><a href="'+rutaPlataforma(p)+'">Consultar ficha de plataforma</a></p>' : ''),true)+
+    parte('acceso','Mínimo y acceso','<dl><div><dt>Mínimo</dt><dd data-campo="minimo"'+ORIGINAL+'>Consulta la fuente; no se presupone un mínimo vigente.</dd></div>'+
+      '<div><dt>Acceso desde España</dt><dd data-campo="accesoEspana"'+ORIGINAL+'>Sin comprobar si se puede contratar desde España.</dd></div></dl><p>La admisión depende de tu residencia, categoría de inversor y de las condiciones del proveedor.</p>')+
+    parte('costes','Costes','<p data-campo="costes"'+ORIGINAL+'>Confirma los costes actuales con el proveedor.</p>')+
+    parte('salida','Cómo se recupera el dinero','<p data-campo="salida"'+ORIGINAL+'>La salida no se da por garantizada; consulta la documentación del proveedor.</p>')+
+    parte('riesgos','Riesgos','<div class="x-aviso"><b>Antes de seguir:</b> <span>puedes perder parte o todo lo que inviertas.</span></div>'+sinTitulo(riesgos))+
+    parte('disponibilidad','Disponibilidad por país',sinTitulo(disponibilidadSeccion(o)))+
+    parte('transparencia','Lo que hemos comprobado',sinTitulo(transparenciaOferta(o,catalogo)))+
+    parte('fuentes','Fuentes y fechas','<p>Revisamos esta ficha el <time datetime="'+esc(o.verificadaEl)+'">'+esc(corta(o.verificadaEl))+'</time>. Esa fecha no garantiza que las cifras sigan igual ni que la oferta siga abierta.</p>'+
+      '<p>Cada fuente lleva el día en que la consultamos. El dato puede ser más antiguo, y algunas fuentes no dicen de qué fecha es.</p>'+
+      (refs.length ? '<details><summary>Ver los '+refs.length+' datos consultados y sus fechas</summary><ul class="referencias"'+ORIGINAL+'>'+refs.map(r=>'<li><strong>'+esc(rotuloReferencia(r.etiqueta))+'</strong><br>Dato fechado: '+esc(corta(r.fechaDato))+' · Consulta: '+esc(corta(r.fechaConsulta))+'<br><a href="'+esc(enlace(r.fuente))+'" target="_blank" rel="noopener noreferrer">Abrir fuente ↗</a><p>'+esc(r.alcance || '')+'</p></li>').join('')+'</ul></details>' : '')+
+      fuentes([...(d.fuentes || []),...(o.fuentesActuales || [])]))+
+    '<div class="x-ficha-fin">'+compartirHtml(ORIGEN+rutaOferta(o),o.titulo)+'<a href="mailto:rwadares@gmail.com?subject='+encodeURIComponent('Corrección de ficha: '+o.titulo)+'">¿Ves un error en esta ficha?</a></div></div>'+
+    '<aside class="x-lado" aria-label="Contratar y guardar"><p class="x-lado-min"><span>Inversión mínima</span> <b data-cifra>'+esc(minimo)+'</b></p>'+
+      '<a class="x-b" href="'+esc(enlace(o.url))+'" target="_blank" rel="noopener noreferrer" data-campo="botonProveedor">'+(verOfertaEnProveedor(o,catalogo) ? 'Ver en la plataforma oficial' : SALIR_AL_PROVEEDOR)+' ↗</a>'+
+      '<div class="x-lado-ac"><button class="x-chip" type="button" data-ficha-guardar aria-pressed="false">♡ Guardar</button><a class="x-chip" href="/#perfil-avisos">Alertas</a><a class="x-chip" href="/comparar/?o='+esc(o.slug)+'">Comparar</a></div>'+
+      '<p class="x-lado-nota">El botón te lleva a la web oficial de la plataforma, fuera de RWAdar. Allí se contrata, con sus condiciones. <strong>RWAdar no custodia tu dinero</strong> ni recibe tus fondos. No es una recomendación de inversión.</p></aside></div>';
   return pagina({titulo:o.titulo,descripcion:descripcionOferta(o),ruta:rutaOferta(o),contenido,revision:o.verificadaEl,
     imagen:imagen ? '/'+imagen.salida : '/og.png',organizacion:{nombre:o.plataformaNombre,url:o.url},oferta:o,seccion:SECCION_OFERTAS});
 }
@@ -460,11 +478,16 @@ function construirSalidas({catalogo, paginasPermitidas = permitidas, sinIngles =
     for (const [nombre,html] of en.espanol) salidas.set(nombre,html);
     for (const [nombre,html] of en.paginas) salidas.set(nombre,html);
   }
+  /* Guías, España, otros países, comparador… (23/12/2026): ver rwadar-paginas.js. Solo en castellano, menos la tabla de países. */
+  for (const [nombre,html] of PAGINAS_CONTENIDO.construirPaginas(c,{pagina,resumenOferta,TRANSPARENCIA,DISPONIBILIDAD}))
+    if (!sinIngles || !nombre.startsWith('en/')) salidas.set(nombre,html);
   // Solo la página en castellano: la Ficha clara no está traducida y la versión en inglés se queda como está.
   for (const o of c.ofertas) { const n='ofertas/'+o.slug+'.html'; salidas.set(n,conFichaPropia(o,salidas.get(n))); }
+  // Lo que usa el menú de país de la cabecera única.
+  salidas.set(CABECERA.DATOS,CABECERA.datosCabecera(c));
   salidas.set(COMPARTIDO,fs.readFileSync(path.join(RAIZ,'rwadar-movil/lib/ficha-editorial.js'),'utf8'));
   const originales=fs.readFileSync(path.join(SITIO,'sitemap.xml'),'utf8').replace(/\s*<!--fichas:ini-->[\s\S]*?<!--fichas:fin-->/,'');
-  const urls=[...salidas.keys()].filter(n=>n.endsWith('.html')).map(n=>'<url><loc>'+ORIGEN+'/'+n.slice(0,-5).replace(/(^|\/)index$/,'$1')+'</loc><lastmod>'+c.revision+'</lastmod></url>').join('\n');
+  const urls=[...salidas.keys()].filter(n=>n.endsWith('.html') && n!=='index.html').map(n=>'<url><loc>'+ORIGEN+'/'+n.slice(0,-5).replace(/(^|\/)index$/,'$1')+'</loc><lastmod>'+c.revision+'</lastmod></url>').join('\n');
   salidas.set('sitemap.xml',originales.replace('</urlset>','  <!--fichas:ini-->\n'+urls+'\n  <!--fichas:fin-->\n</urlset>'));
   return salidas;
 }

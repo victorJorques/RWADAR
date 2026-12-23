@@ -35,7 +35,7 @@ const MESES_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep',
 const enCorta = iso => { const [a, mes, dia] = iso.split('-').map(Number); return `${dia} ${MESES_EN[mes - 1]} ${a}`; };
 const enBreve = iso => enCorta(iso).replace(/ \d{4}$/, '');
 // La fuente corta, como la escribe RWAdar: lo que va antes de la primera coma.
-const corta = n => n.fuente.nombre.split(',')[0].trim();
+const corta = n => modelo.fuenteCorta(n, 'es');
 const CATEGORIA_ES = { regulacion: 'Regulación', mercado: 'Mercado', producto: 'Producto', riesgo: 'Riesgo' };
 const CATEGORIA_EN = { regulacion: 'Regulation', mercado: 'Market', producto: 'Product', riesgo: 'Risk' };
 const AMBITO_EN = { 'España': 'Spain', UE: 'EU', Mundo: 'World' };
@@ -84,14 +84,14 @@ test('/datos/noticias-v2.json (y el v1 de la app instalada) se publican como rec
   // El script de la sección no usa innerHTML ni habla con nadie más que con su propio sitio.
   const js = lee('rwadar-site/assets/noticias-sector-20261110.js');
   assert.doesNotMatch(js, /innerHTML|insertAdjacentHTML|outerHTML|document\.write|https?:\/\/(?!www\.w3\.org\/2000\/svg')/);
-  assert.deepEqual([...js.matchAll(/'(\/(?:api|datos)\/[^']+)'/g)].map(m => m[1]), ['/datos/noticias-v2.json']);
+  assert.deepEqual([...js.matchAll(/'(\/(?:api|datos)\/[^']+)'/g)].map(m => m[1]), ['/datos/noticias-v2.json', '/api/v1/noticias']);
   assert.match(js, /rel = 'noopener noreferrer'/);
-  // En el HTML no hay ninguna noticia: en Inicio, dentro de «Mercado y noticias» (11/11/2026), tras la cotización y antes de «Aprende»; en /mercado/, la lista.
+  // En el HTML no hay ninguna noticia: en Inicio, tras el radar y antes de las ofertas (23/12/2026); en /mercado/, la lista.
   const html = lee('rwadar-site/index.html');
-  const inicio = html.indexOf('<section class="ini-bloque mk mk--inicio nt nt--portada" id="mercado"'), fin = html.indexOf('</section>', inicio);
-  assert.ok(inicio > html.indexOf('id="relNuevas"') && inicio < html.indexOf('id="iniAprendeTit"'));
+  const inicio = html.indexOf('<section class="x-sec" id="noticias"'), fin = html.indexOf('</section>', inicio);
+  assert.ok(inicio > html.indexOf('id="relPortada"') && inicio < html.indexOf('id="relNuevas"') && inicio < html.indexOf('id="iniRedesTit"'));
   const seccion = html.slice(inicio, fin);
-  assert.ok(seccion.indexOf('id="mkCuerpo"') < seccion.indexOf('id="ntLista"'));
+  assert.ok(seccion.includes('id="ntLista"'));
   for (const n of DATOS.noticias) assert.ok(!seccion.includes(n.titulo) && !seccion.includes(n.fuente.url));
   assert.ok(html.indexOf('/assets/noticias-sector-modelo-20261110.js') < html.indexOf('/assets/noticias-sector-20261110.js'));
   const pagina = lee('rwadar-site/mercado/index.html');
@@ -127,7 +127,7 @@ async function conFotos(pagina, pedidas) {
   await pagina.route('**/noticias-editoriales/**', r => { pedidas.push(new URL(r.request().url()).pathname); return r.fulfill({ status: 200, contentType: 'image/webp', body: FOTO_PRUEBA }); });
 }
 
-test('en Chromium: Inicio con la portada y dos tarjetas en «Mercado y noticias»; /mercado/ con las 6, teclado, diálogo, #id, /noticias/#id, inglés y archivo caído', { skip: sinNavegador, timeout: 180000 }, async () => {
+test('en Chromium: Inicio con una destacada y tres tarjetas y la franja de arriba; /mercado/ con las 6 y sus filtros, teclado, diálogo, #id, /noticias/#id, inglés y archivo caído', { skip: sinNavegador, timeout: 180000 }, async () => {
   // El dato de hoy no importa aquí: su API se corta y la cotización usa la copia estática.
   const local = await arrancarWorkerLocal({ raiz: path.join(RAIZ, 'rwadar-site'), puerto: 0,
     responder: async url => (url.hostname === 'api.coingecko.com' ? new Response('{}', { status: 429 }) : null) });
@@ -151,14 +151,14 @@ test('en Chromium: Inicio con la portada y dos tarjetas en «Mercado y noticias�
       pagina.on('request', r => { const u = new URL(r.url()); if (u.origin !== new URL(local.url).origin) terceros.push(u.href); });
       await conFotos(pagina, pedidas);
       await pagina.goto(local.url + '/', { waitUntil: 'load' });
-      await pagina.waitForSelector('#mercado[data-noticias-estado="listo"]', { timeout: 20000 });
-      await pagina.evaluate(() => document.getElementById('mercado').scrollIntoView());
+      await pagina.waitForSelector('#noticias[data-noticias-estado="listo"]', { timeout: 20000 });
+      await pagina.evaluate(() => document.getElementById('noticias').scrollIntoView());
       await pagina.waitForFunction(() => [...document.querySelectorAll('#ntLista img')].every(i => i.complete && i.naturalWidth > 0));
       const m = await pagina.evaluate(() => {
-        const s = document.getElementById('mercado'), l = document.getElementById('ntLista');
+        const s = document.getElementById('noticias'), l = document.getElementById('ntLista');
         const filas = [...l.querySelectorAll('a[data-nt-id]')];
-        const tit = filas[1].querySelector('.nt-t-tit'), estilo = getComputedStyle(tit);
-        const foto = filas[0].querySelector('.nt-p-foto').getBoundingClientRect();
+        const tit = filas[1].querySelector('.x-nc-tit'), estilo = getComputedStyle(tit);
+        const foto = filas[0].querySelector('.x-nc-foto').getBoundingClientRect();
         const fuera = [...s.querySelectorAll('*')].filter(n => { const b = n.getBoundingClientRect(); return b.width > 0 && (b.right > innerWidth + 0.5 || b.left < -0.5); });
         return {
           n: filas.length, tipos: filas.map(a => a.tagName), href: filas.map(a => a.getAttribute('href')),
@@ -167,49 +167,49 @@ test('en Chromium: Inicio con la portada y dos tarjetas en «Mercado y noticias�
           ayer: filas.filter(b => b.querySelector('.nt-hoy--ayer')?.textContent === 'Ayer').map(b => b.dataset.ntId),
           meta: filas.map(a => a.querySelector('.nt-meta').textContent),
           fotos: filas.map(a => { const i = a.querySelector('img'); return i && i.getAttribute('src'); }),
-          altVacio: filas.every(a => a.querySelector('img').getAttribute('alt') === '' && a.querySelector('[class$="-foto"]').getAttribute('aria-hidden') === 'true'),
-          portadaGrande: foto.width >= 300 && foto.height >= 200, primera: filas[0].className, svg: l.querySelectorAll('svg').length,
+          altVacio: filas.every(a => a.querySelector('img').getAttribute('alt') === '' && a.querySelector('.x-nc-foto').getAttribute('aria-hidden') === 'true'),
+          portadaGrande: innerWidth > 900 ? foto.width >= 400 && foto.height >= 172 : foto.width >= 100 && foto.height >= 100, primera: filas[0].className, svg: l.querySelectorAll('svg').length,
           anchoPagina: document.documentElement.scrollWidth, fuera: fuera.length,
-          clamp: estilo.webkitLineClamp, entero: [...l.querySelectorAll('.nt-p-tit,.nt-t-tit')].every(t => getComputedStyle(t).overflow === 'visible' && t.getBoundingClientRect().bottom <= t.closest('a,article').getBoundingClientRect().bottom + 1), color: estilo.color,
-          fecha: document.getElementById('ntFecha').textContent, cabecera: document.getElementById('ntTit').textContent,
-          bloque: document.getElementById('mkTit').textContent,
-          ver: s.querySelector('a.ini-ver[href="/mercado/"]')?.textContent.trim(), nota: document.getElementById('ntNota').textContent,
-          traCotizacion: document.getElementById('mkCuerpo').compareDocumentPosition(l) & Node.DOCUMENT_POSITION_FOLLOWING,
+          clamp: estilo.webkitLineClamp, entero: [...l.querySelectorAll('.x-nc-tit')].every(t => getComputedStyle(t).overflow === 'visible' && t.getBoundingClientRect().bottom <= t.closest('a,article').getBoundingClientRect().bottom + 1), color: estilo.color,
+          tira: [document.getElementById('iniTira').getAttribute('href'), document.getElementById('iniTiraRot').textContent, document.getElementById('iniTiraTxt').textContent], cabecera: document.getElementById('ntTit').textContent,
+          ante: filas.map(a => a.querySelector('.x-nc-ante > span').textContent),
+          ver: s.querySelector('a.x-enl[href="/mercado/#noticias"]')?.textContent.trim(), nota: document.getElementById('ntNota').textContent,
+          traRadar: document.getElementById('inicioRadar').compareDocumentPosition(l) & Node.DOCUMENT_POSITION_FOLLOWING,
           dialogo: !!document.getElementById('ntDialogo'),
         };
       });
       assert.deepEqual(errores, [], `${ancho}: sin errores de JavaScript`);
       assert.deepEqual(terceros, [], `${ancho}: el navegador no pide nada a terceros`);
-      assert.equal(m.n, 3, 'en Inicio, solo 3');
+      assert.equal(m.n, 4, 'en Inicio, solo 4');
       assert.ok(m.tipos.every(t => t === 'A'));
-      assert.deepEqual(m.href, DATOS_EJ.noticias.slice(0, 3).map(n => `/mercado/#${n.id}`));
+      assert.deepEqual(m.href, DATOS_EJ.noticias.slice(0, 4).map(n => `/mercado/#${n.id}`));
       assert.equal(m.conEtiqueta, 0, 'el nombre sale del texto visible, no de un aria-label');
       assert.deepEqual(m.hoy, [n0.id], 'el día de la de hoy, «Hoy» solo en ella');
-      assert.deepEqual(m.ayer, DATOS_EJ.noticias.slice(0, 3).filter(n => n.fecha === masDias(HOY, -1)).map(n => n.id),
-        'y «Ayer» en las del día anterior (en la edición del 12/11, ninguna de las 3; al día siguiente, más abajo)');
-      assert.equal(m.meta[0], `${corta(n0)} · ${ddmmaaaa(n0.fecha)} Hoy`, 'la fuente y la fecha, en pequeño');
-      assert.deepEqual(m.fotos, DATOS_EJ.noticias.slice(0, 3).map(n => `/noticias-editoriales/${n.imagen}.webp`));
+      assert.deepEqual(m.ayer, DATOS_EJ.noticias.slice(0, 4).filter(n => n.fecha === masDias(HOY, -1)).map(n => n.id),
+        'y «Ayer» en las del día anterior (en la edición del 12/11, ninguna de las 4; al día siguiente, más abajo)');
+      assert.equal(m.meta[0], `${corta(n0)} · ${ddmmaaaa(n0.fecha)}`, 'la fuente y la fecha, en pequeño');
+      assert.deepEqual(m.fotos, DATOS_EJ.noticias.slice(0, 4).map(n => `/noticias-editoriales/${n.imagen}.webp`));
       assert.ok(pedidas.length >= 1 && pedidas.every(r => /^\/noticias-editoriales\/(?:(?:480|960)\/)?[a-z0-9-]+\.webp$/.test(r)));
       assert.ok(m.altVacio, 'la foto es decorativa: el titular ya lo dice');
-      assert.ok(m.portadaGrande, 'la primera, de portada con la foto grande');
-      assert.equal(m.primera, 'nt-p');
+      assert.ok(m.portadaGrande, 'la primera, grande en el ordenador; en el móvil, como las demás (prototipo)');
+      assert.equal(m.primera, `x-nc x-cat-${n0.categoria}`);
+      assert.deepEqual(m.ante, DATOS_EJ.noticias.slice(0, 4).map(n => modelo.antetitulo(n, 'es')), 'el antetítulo: qué es y de dónde');
       assert.equal(m.svg, 0, 'sin ilustraciones SVG');
       assert.equal(m.anchoPagina, ancho, `${ancho}: sin desplazamiento horizontal de la página`);
       assert.equal(m.fuera, 0);
       assert.equal(m.clamp, 'none', 'los titulares no se cortan');
       assert.ok(m.entero, 'ningún titular recortado');
       assert.equal(m.color, 'rgb(247, 245, 240)');
-      assert.equal(m.bloque, 'Mercado y noticias');
-      assert.equal(m.cabecera, 'Noticias');
-      assert.equal(m.fecha, `Actualizadas el ${ddmmaaaa(DATOS_EJ.actualizadoEl).slice(0, 5)}`);
-      assert.equal(m.ver, 'Ver mercado y noticias→');
+      assert.equal(m.cabecera, 'Novedades de hoy');
+      assert.deepEqual(m.tira, [`/mercado/#${n0.id}`, 'Novedades de hoy', n0.titulo], 'la franja de arriba lleva a la primera');
+      assert.equal(m.ver.replace(/\s+/g, ' '), 'Todas las noticias →');
       assert.equal(m.nota, 'Imágenes ilustrativas generadas con IA, no fotos de la noticia.');
-      assert.ok(m.traCotizacion, 'debajo de la cotización');
+      assert.ok(m.traRadar, 'debajo del radar');
       assert.equal(m.dialogo, false, 'en Inicio no hay detalle: está en /mercado/');
-      for (const n of DATOS_EJ.noticias.slice(0, 3)) {
+      for (const n of DATOS_EJ.noticias.slice(0, 4)) {
         const cual = modelo.etiquetaReciente(n, HOY);
-        const meta = `${n.fuente.nombre.split(',')[0].trim()} · ${modelo.fechaCorta(n.fecha)}`;
-        assert.equal(await pagina.getByRole('link', { name: `${n.titulo} ${meta}${cual ? ' ' + cual : ''}`, exact: true }).count(), 1, n.titulo);
+        const meta = `${corta(n)} · ${modelo.fechaCorta(n.fecha)}`;
+        assert.equal(await pagina.getByRole('link', { name: `${modelo.antetitulo(n, 'es')}${cual ? ' ' + cual : ''} ${n.titulo} ${meta}`, exact: true }).count(), 1, n.titulo + '\n' + await pagina.locator('#ntLista').ariaSnapshot());
       }
       // Tocar una lleva a /mercado/ con su detalle abierto.
       await pagina.click(`#ntLista [data-nt-id="${DATOS_EJ.noticias[1].id}"]`);
@@ -224,17 +224,18 @@ test('en Chromium: Inicio con la portada y dos tarjetas en «Mercado y noticias�
       await ayer.clock.setFixedTime(aMediodia(masDias(HOY, 1)));
       await conFotos(ayer, []);
       await ayer.goto(local.url + '/', { waitUntil: 'load' });
-      await ayer.waitForSelector('#mercado[data-noticias-estado="listo"]', { timeout: 20000 });
+      await ayer.waitForSelector('#noticias[data-noticias-estado="listo"]', { timeout: 20000 });
       const a = await ayer.evaluate(() => {
         const filas = [...document.querySelectorAll('#ntLista a[data-nt-id]')];
         return { hoy: filas.filter(b => b.querySelector('.nt-hoy')?.textContent === 'Hoy').map(b => b.dataset.ntId),
           ayer: filas.filter(b => b.querySelector('.nt-hoy--ayer')?.textContent === 'Ayer').map(b => b.dataset.ntId),
-          meta: filas[0].querySelector('.nt-meta').textContent };
+          meta: filas[0].querySelector('.nt-meta').textContent, cabecera: document.getElementById('ntTit').textContent };
       });
       assert.deepEqual(a.hoy, [], `${ancho}: al día siguiente, ninguna dice «Hoy»`);
-      assert.deepEqual(a.ayer, DATOS_EJ.noticias.slice(0, 3).filter(n => n.fecha === HOY).map(n => n.id), 'y la de hoy dice «Ayer»');
-      assert.equal(a.meta, `${corta(n0)} · ${ddmmaaaa(n0.fecha)} Ayer`);
-      assert.equal(await ayer.getByRole('link', { name: `${n0.titulo} ${corta(n0)} · ${ddmmaaaa(n0.fecha)} Ayer`, exact: true }).count(), 1);
+      assert.deepEqual(a.ayer, DATOS_EJ.noticias.slice(0, 4).filter(n => n.fecha === HOY).map(n => n.id), 'y la de hoy dice «Ayer»');
+      assert.equal(a.meta, `${corta(n0)} · ${ddmmaaaa(n0.fecha)}`);
+      assert.equal(a.cabecera, 'Últimas novedades', 'sin ninguna de hoy, no se dice «de hoy»');
+      assert.equal(await ayer.getByRole('link', { name: `${modelo.antetitulo(n0, 'es')} Ayer ${n0.titulo} ${corta(n0)} · ${ddmmaaaa(n0.fecha)}`, exact: true }).count(), 1);
       await ayer.click(`#ntLista [data-nt-id="${n0.id}"]`);
       await ayer.waitForURL(/\/mercado\/#/);
       await ayer.waitForSelector('#ntDialogo[open]', { timeout: 20000 });
@@ -242,7 +243,7 @@ test('en Chromium: Inicio con la portada y dos tarjetas en «Mercado y noticias�
       assert.ok(!textoAyer.includes('Hoy') && textoAyer.includes('Ayer'), `del ${ddmmaaaa(n0.fecha)}, al día siguiente: «Ayer», no «Hoy»`);
       await ayer.close();
 
-      // ---- /mercado/, debajo del gráfico ----
+      // ---- /mercado/: primero las noticias, con sus filtros; el gráfico, debajo ----
       const lista = await navegador.newPage({ viewport: { width: ancho, height: alto } });
       await lista.clock.setFixedTime(aMediodia(HOY));
       const erroresL = [];
@@ -251,29 +252,35 @@ test('en Chromium: Inicio con la portada y dos tarjetas en «Mercado y noticias�
       await lista.goto(local.url + '/mercado/', { waitUntil: 'load' });
       await lista.waitForSelector('#noticias[data-noticias-estado="listo"]', { timeout: 20000 });
       const l = await lista.evaluate(() => {
-        const portada = document.querySelector('#ntLista .nt-v-portada article.nt-p');
-        const foto = portada.querySelector('.nt-p-foto').getBoundingClientRect();
+        const foto = document.querySelector('#ntLista article .x-nc-foto').getBoundingClientRect();
         return {
           n: document.querySelectorAll('#ntLista article').length, botones: [...document.querySelectorAll('#ntLista .nt-abrir')].map(b => b.tagName + ':' + b.type),
-          titulos: [...document.querySelectorAll('#ntLista .nt-titular')].map(h => h.tagName),
-          resumen: document.querySelector('#ntLista .nt-v-importa').textContent, sinResumen: document.querySelectorAll('#ntLista article p').length,
-          meta: document.querySelector('#ntLista .nt-meta').textContent, portadaGrande: foto.width >= 300,
-          anchoPagina: document.documentElement.scrollWidth, h1: document.querySelector('h1').textContent, h2: document.getElementById('ntTit').textContent,
-          traGrafico: document.getElementById('tokenizacion').compareDocumentPosition(document.getElementById('noticias')) & Node.DOCUMENT_POSITION_FOLLOWING,
+          titulos: [...document.querySelectorAll('#ntLista .x-nc-tit')].map(h => h.tagName),
+          filtros: [...document.querySelectorAll('[data-nt-filtro]')].map(b => b.textContent.trim() + '|' + b.getAttribute('aria-pressed')), sinResumen: document.querySelectorAll('#ntLista article p').length,
+          meta: document.querySelector('#ntLista .nt-meta').textContent, foto: foto.width >= 80,
+          anchoPagina: document.documentElement.scrollWidth, h1: document.querySelector('h1').textContent,
+          traGrafico: document.getElementById('noticias').compareDocumentPosition(document.getElementById('tokenizacion')) & Node.DOCUMENT_POSITION_FOLLOWING,
         };
       });
       assert.deepEqual(erroresL, []);
       assert.equal(l.n, 6, 'las 6');
       assert.ok(l.botones.every(b => b === 'BUTTON:button'));
-      assert.ok(l.titulos.every(t => t === 'H3'), 'bajo «Noticias relacionadas» (h2), los titulares son h3');
-      assert.equal(l.resumen, `Por qué te importa: ${DATOS_EJ.noticias[0].porQueImporta}`, 'debajo de la portada, por qué te importa');
+      assert.ok(l.titulos.every(t => t === 'H2'), 'bajo «Novedades de hoy» (h1), los titulares son h2');
+      assert.deepEqual(l.filtros, ['Todo|true', 'Importante ahora|false', 'Tu país · España|false', 'Regulación|false', 'Productos|false', 'Mercado|false']);
       assert.equal(l.sinResumen, 0, 'las tarjetas, solo titular, fuente y fecha (el resumen, en el detalle)');
-      assert.equal(l.meta, `${corta(n0)} · ${ddmmaaaa(n0.fecha)} Hoy`);
-      assert.ok(l.portadaGrande, 'la portada, con la foto grande');
+      assert.equal(l.meta, `${corta(n0)} · ${ddmmaaaa(n0.fecha)}`);
+      assert.ok(l.foto, 'cada tarjeta, con su foto');
       assert.equal(l.anchoPagina, ancho);
-      assert.equal(l.h1, 'Mercado de activos tokenizados');
-      assert.equal(l.h2, 'Noticias relacionadas');
-      assert.ok(l.traGrafico, 'debajo del gráfico');
+      assert.equal(l.h1, 'Novedades de hoy');
+      assert.ok(l.traGrafico, 'el gráfico, debajo');
+      // Los filtros: cada uno deja solo lo suyo; «Todo» lo devuelve.
+      for (const f of ['ahora', 'pais', 'regulacion', 'producto', 'mercado', 'todo']) {
+        await lista.click(`[data-nt-filtro="${f}"]`);
+        const quedan = await lista.evaluate(() => [...document.querySelectorAll('#ntLista > li')].map(x => x.id));
+        const enPais = n => n.ambito === 'España' || n.ambito === 'UE';
+        assert.deepEqual(quedan, DATOS_EJ.noticias.filter(n => modelo.pasaFiltro(n, f, enPais(n))).map(n => n.id), `filtro ${f}`);
+        assert.equal(await lista.isVisible('#ntEstado'), quedan.length === 0, `filtro ${f}: si no queda ninguna, lo dice`);
+      }
       // Teclado: el botón del titular abre el diálogo con el foco en «Cerrar».
       await lista.focus(`#ntLista [data-nt-id="${DATOS_EJ.noticias[1].id}"]`);
       await lista.keyboard.press('Enter');
@@ -315,12 +322,12 @@ test('en Chromium: Inicio con la portada y dos tarjetas en «Mercado y noticias�
       await lista.waitForFunction(() => !document.getElementById('ntDialogo').open && !document.documentElement.classList.contains('nt-dialogo-abierto'));
       // En inglés: los campos «en» de cada noticia y la interfaz del diccionario.
       await lista.evaluate(() => document.querySelector('[data-elegir-idioma="en"]').click());
-      await lista.waitForFunction(() => document.getElementById('ntTit').textContent === 'Related news');
+      await lista.waitForFunction(() => document.getElementById('ntTit').textContent === "Today's news");
       const en = await lista.evaluate(() => ({ fecha: document.getElementById('ntFecha').textContent,
-        primero: document.querySelector('#ntLista .nt-titular').textContent, hoy: document.querySelector('#ntLista .nt-hoy').textContent,
+        primero: document.querySelector('#ntLista .x-nc-tit').textContent, hoy: document.querySelector('#ntLista .nt-hoy').textContent,
         nota: document.getElementById('ntNota').textContent, h1: document.querySelector('h1').textContent }));
       assert.deepEqual(en, { fecha: `Updated on ${enBreve(DATOS_EJ.actualizadoEl)}`, primero: DATOS_EJ.noticias[0].en.titulo, hoy: 'Today',
-        nota: 'Illustrative AI-generated images, not photos of the news.', h1: 'Tokenised asset market' });
+        nota: 'Illustrative AI-generated images, not photos of the news.', h1: "Today's news" });
       await lista.click(`#ntLista [data-nt-id="${DATOS_EJ.noticias[0].id}"]`);
       await lista.waitForSelector('#ntDialogo[open]');
       const dEn = await lista.evaluate(() => document.getElementById('ntDialogo').textContent);
@@ -347,7 +354,7 @@ test('en Chromium: Inicio con la portada y dos tarjetas en «Mercado y noticias�
       const pagina = await navegador.newPage({ viewport: { width: 390, height: 844 } });
       await pagina.clock.setFixedTime(aMediodia(masDias(HOY, 2)));
       await pagina.goto(local.url + '/', { waitUntil: 'load' });
-      await pagina.waitForSelector('#mercado[data-noticias-estado="listo"]', { timeout: 20000 });
+      await pagina.waitForSelector('#noticias[data-noticias-estado="listo"]', { timeout: 20000 });
       assert.equal(await pagina.locator('#ntLista .nt-hoy').count(), 0);
       assert.equal(await pagina.getAttribute('#ntLista a[data-nt-id]', 'data-nt-id'), DATOS_EJ.noticias[0].id);
       await pagina.close();
@@ -357,18 +364,18 @@ test('en Chromium: Inicio con la portada y dos tarjetas en «Mercado y noticias�
       const pagina = await navegador.newPage({ viewport: { width: 390, height: 844 } });
       await pagina.route('**/noticias-editoriales/**', r => r.fulfill({ status: 404, body: '' }));
       await pagina.goto(local.url + '/', { waitUntil: 'load' });
-      await pagina.waitForSelector('#mercado[data-noticias-estado="listo"]', { timeout: 20000 });
-      await pagina.evaluate(() => document.getElementById('mercado').scrollIntoView());
-      await pagina.waitForFunction(() => document.querySelectorAll('#ntLista .nt-foto--sin').length === 3);
+      await pagina.waitForSelector('#noticias[data-noticias-estado="listo"]', { timeout: 20000 });
+      await pagina.evaluate(() => document.getElementById('noticias').scrollIntoView());
+      await pagina.waitForFunction(() => document.querySelectorAll('#ntLista .nt-foto--sin').length === 4);
       assert.equal(await pagina.locator('#ntLista img').count(), 0);
-      assert.equal(await pagina.locator('#ntLista .nt-p-tit, #ntLista .nt-t-tit').count(), 3);
+      assert.equal(await pagina.locator('#ntLista .x-nc-tit').count(), 4);
       await pagina.close();
     }
     // Sin el archivo: lo dice, sin ninguna noticia, y el resto de Inicio sigue.
     const pagina = await navegador.newPage({ viewport: { width: 390, height: 844 } });
     await pagina.route('**/datos/noticias-v2.json', r => r.fulfill({ status: 200, contentType: 'application/json', body: '{"version":1,"noticias":[]}' }));
     await pagina.goto(local.url + '/', { waitUntil: 'load' });
-    await pagina.waitForSelector('#mercado[data-noticias-estado="sin-datos"]', { timeout: 20000 });
+    await pagina.waitForSelector('#noticias[data-noticias-estado="sin-datos"]', { timeout: 20000 });
     assert.equal(await pagina.textContent('#ntEstado'), 'Ahora no podemos mostrar las noticias. Vuelve a intentarlo más tarde.');
     assert.equal(await pagina.isVisible('#ntLista'), false);
     assert.ok(await pagina.isVisible('#relPortada'));
@@ -382,12 +389,12 @@ const portadaNt = require('../rwadar-noticias-portada.js');
 const TEXTO_VIS = lee('rwadar-acceso/fixtures/noticias-visual.json');
 const VIS = JSON.parse(TEXTO_VIS);
 
-test('el HTML de las noticias de Inicio: portada y dos tarjetas con los atributos del modelo, escapado y sin estilos en línea', () => {
+test('el HTML de las noticias de Inicio: destacada y tres tarjetas con los atributos del modelo, escapado y sin estilos en línea', () => {
   const datos = modelo.validarNoticias(VIS);
   const h = portadaNt.htmlNoticiasInicio(VIS);
-  assert.deepEqual([...h.matchAll(/<li\b[^>]*>/g)].map(m => m[0]), ['<li class="nt-v-portada">', '<li>', '<li>']);
+  assert.deepEqual([...h.matchAll(/<li\b[^>]*>/g)].map(m => m[0]), ['<li>', '<li>', '<li>', '<li>']);
   const imgs = [...h.matchAll(/<img\b[^>]*>/g)].map(m => m[0]);
-  assert.equal(imgs.length, 3);
+  assert.equal(imgs.length, 4);
   imgs.forEach((img, i) => {
     const a = modelo.atributosFoto(datos.noticias[i], i === 0 ? 'portada' : 'tarjeta');
     assert.ok(img.includes(` src="${a.src}"`) && img.includes(` srcset="${a.srcset}"`) && img.includes(` sizes="${a.sizes}"`), img);
@@ -406,14 +413,12 @@ test('el HTML de las noticias de Inicio: portada y dos tarjetas con los atributo
   // Ni «Hoy» ni «Ayer» (dependen del día de quien mira: los pone el JS).
   assert.doesNotMatch(h, /nt-hoy|>Hoy<|>Ayer</);
   // Enlaces a su detalle, el titular primero en el DOM y la píldora oculta al lector.
-  for (const n of datos.noticias.slice(0, 3)) assert.ok(h.includes(`href="/mercado/#${n.id}" data-nt-id="${n.id}"`));
-  assert.match(h, /<span class="nt-p-cat nt-cat--riesgo" aria-hidden="true">Riesgo<\/span><span class="nt-p-tit"/);
-  // Con 1 noticia, la portada sola; con 2, la portada y una tarjeta ancha (sin hueco al lado).
-  const una = portadaNt.htmlNoticiasInicio({ ...VIS, noticias: VIS.noticias.slice(0, 1) });
-  assert.deepEqual([...una.matchAll(/<li\b[^>]*>/g)].map(m => m[0]), ['<li class="nt-v-portada">']);
-  const dos = portadaNt.htmlNoticiasInicio({ ...VIS, noticias: VIS.noticias.slice(0, 2) });
-  assert.deepEqual([...dos.matchAll(/<li\b[^>]*>/g)].map(m => m[0]), ['<li class="nt-v-portada">', '<li class="nt-v-ancha">']);
-  assert.ok(dos.includes(` sizes="${modelo.SIZES.anchaDos}"`));
+  for (const n of datos.noticias.slice(0, 4)) assert.ok(h.includes(`href="/mercado/#${n.id}" data-nt-id="${n.id}"`));
+  // El antetítulo («Importante ahora · Unión Europea») va antes del titular, con el color de su categoría en una clase.
+  datos.noticias.slice(0, 4).forEach(n => assert.ok(h.includes(`<a class="x-nc x-cat-${n.categoria}" `) &&
+    h.includes(`<span class="x-nc-ante"><span translate="no" lang="es">${portadaNt.esc(modelo.antetitulo(n, 'es'))}</span></span><span class="x-nc-tit"`)));
+  // Con menos de cuatro, las que haya.
+  for (const k of [1, 2]) assert.equal((portadaNt.htmlNoticiasInicio({ ...VIS, noticias: VIS.noticias.slice(0, k) }).match(/<li>/g) || []).length, k);
 });
 
 test('el HTML de Inicio no depende del reloj ni del huso: misma edición, mismos bytes', () => {
@@ -431,12 +436,14 @@ test('el HTML de Inicio no depende del reloj ni del huso: misma edición, mismos
 test('el index.html publicado: las noticias dentro de #ntLista, con su firma, «Cargando…» oculto y la nota visible; si algo no cuadra, se para', () => {
   const fuente = lee('rwadar-site/index.html');
   const salida = portadaNt.prepararInicioPublicado(fuente, VIS);
-  const ul = salida.match(/<ul class="nt-v" id="ntLista"([^>]*)>([\s\S]*?)<\/ul>/);
+  const ul = salida.match(/<ul class="x-nt x-nt--inicio" id="ntLista"([^>]*)>([\s\S]*?)<\/ul>/);
   assert.ok(ul);
   assert.equal(ul[1], ` aria-labelledby="ntTit" data-nt-prepintado="${modelo.firmaPrepintado(modelo.validarNoticias(VIS))}"`, 'sin hidden y con la firma');
   assert.equal(ul[2], portadaNt.htmlNoticiasInicio(VIS));
   assert.ok(salida.includes('<p class="nt-estado" id="ntEstado" role="status" hidden>Cargando las noticias…</p>'));
-  // La nota de las tres fotos que se ven (en la edición fija, escenas de IA: lo dice).
+  // La franja de arriba, con el primer titular y su enlace.
+  assert.ok(salida.includes(`<a class="x-tira" id="iniTira" href="/mercado/#${VIS.noticias[0].id}">`) && salida.includes(`id="iniTiraTxt" translate="no" lang="es">${portadaNt.esc(VIS.noticias[0].titulo)}</span>`));
+  // La nota de las cuatro fotos que se ven (en la edición fija, escenas de IA: lo dice).
   assert.ok(salida.includes('<p class="nt-nota" id="ntNota" translate="no" lang="es">Imágenes ilustrativas generadas con IA, no fotos de la noticia.</p>'));
   // Y en la fuente, sin saber qué fotos se verán, solo «ilustrativas».
   assert.ok(fuente.includes('<p class="nt-nota" id="ntNota" hidden>Imágenes ilustrativas, no fotos de la noticia.</p>'));
@@ -481,12 +488,13 @@ const conReales = (datos, claves) => { const d = structuredClone(datos); claves.
 test('el HTML de Inicio con fotos reales: el crédito corto fuera del enlace, con enlace a Commons; las de IA lo dicen; la nota, la verdad de las tres', () => {
   const creditos = modelo.validarCreditosFotos(CREDITOS_PRUEBA);
   const fuente = lee('rwadar-site/index.html');
-  // Las tres reales: «Foto: autor · licencia · Wikimedia Commons» (sin autor en dominio público) y la nota de las fotos reales.
-  const reales = conReales(VIS, ['sede-prueba', 'lingotes-prueba', 'sede-prueba-2']);
-  const tresReales = { ...creditos, fotos: { ...creditos.fotos, 'sede-prueba-2': { ...SEDE, pagina: 'https://commons.wikimedia.org/wiki/File:Otra_sede.jpg' } } };
+  // Las cuatro reales: «Foto: autor · licencia · Wikimedia Commons» (sin autor en dominio público) y la nota de las fotos reales.
+  const reales = conReales(VIS, ['sede-prueba', 'lingotes-prueba', 'sede-prueba-2', 'lingotes-prueba-2']);
+  const tresReales = { ...creditos, fotos: { ...creditos.fotos, 'sede-prueba-2': { ...SEDE, pagina: 'https://commons.wikimedia.org/wiki/File:Otra_sede.jpg' },
+    'lingotes-prueba-2': { ...LINGOTES, pagina: 'https://commons.wikimedia.org/wiki/File:Otros_lingotes.jpg' } } };
   const h = portadaNt.htmlNoticiasInicio(reales, tresReales);
   const lis = h.split('</li>').filter(Boolean);
-  assert.equal(lis.length, 3);
+  assert.equal(lis.length, 4);
   // Dos enlaces: la licencia, a su texto (CC BY-SA 4.0 pide su enlace), y «Wikimedia Commons», a la página del archivo.
   assert.ok(lis[0].endsWith('</a><span class="nt-credito nt-credito--foto" translate="no" lang="es">Foto: Ana Ejemplo · ' +
     '<a class="nt-credito-enl" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · ' +
@@ -499,15 +507,15 @@ test('el HTML de Inicio con fotos reales: el crédito corto fuera del enlace, co
   const salida = portadaNt.prepararInicioPublicado(fuente, reales, tresReales);
   assert.ok(salida.includes('<p class="nt-nota" id="ntNota" translate="no" lang="es">Fotos de archivo con licencia libre: ilustran el tema, no son de la noticia.</p>'));
   assert.equal(portadaNt.sinNoticiasInicio(salida), fuente);
-  // Una real y dos de IA: cada una con lo suyo y la nota lo dice.
+  // Una real y tres de IA: cada una con lo suyo y la nota lo dice.
   const mixta = portadaNt.prepararInicioPublicado(fuente, conReales(VIS, ['sede-prueba']), creditos);
   assert.ok(mixta.includes('>Foto: Ana Ejemplo · <a class="nt-credito-enl" href="https://creativecommons.org/licenses/by-sa/4.0/"'));
-  assert.equal((mixta.match(/<span class="nt-credito nt-credito--ia" translate="no" lang="es">Ilustración generada con IA<\/span>/g) || []).length, 2);
+  assert.equal((mixta.match(/<span class="nt-credito nt-credito--ia" translate="no" lang="es">Ilustración generada con IA<\/span>/g) || []).length, 3);
   assert.ok(mixta.includes('>Fotos de archivo con licencia libre e ilustraciones generadas con IA: ilustran el tema, no son de la noticia.</p>'));
   // Sin créditos: la real va sin crédito (nunca uno falso), las de IA siguen diciéndolo y la nota no dice que sean reales.
   const sin = portadaNt.prepararInicioPublicado(fuente, conReales(VIS, ['sede-prueba']), null);
   assert.doesNotMatch(sin, /Foto: |Wikimedia/);
-  assert.equal((sin.match(/>Ilustración generada con IA</g) || []).length, 2);
+  assert.equal((sin.match(/>Ilustración generada con IA</g) || []).length, 3);
   assert.ok(sin.includes('>Imágenes ilustrativas, algunas generadas con IA: no son fotos de la noticia.</p>'));
   // Un texto de crédito con comillas o un = no rompe el HTML ni la CSP.
   const raro = modelo.validarCreditosFotos({ version: 1, fotos: { 'sede-prueba': { ...SEDE, autor: 'Ana "La Fotógrafa" O\'Neil a=b' } } });
@@ -681,7 +689,7 @@ test('en Chromium, con fotos reales: el crédito debajo de cada tarjeta (con enl
   const leer = p => p.evaluate(() => ({
     creditos: [...document.querySelectorAll('#ntLista > li')].map(li => {
       const c = li.querySelector(':scope > .nt-credito');
-      return c ? { tag: c.tagName, texto: c.textContent, dentroEnlace: !!c.closest('a.nt-p,a.nt-t'),
+      return c ? { tag: c.tagName, texto: c.textContent, dentroEnlace: !!c.closest('a.x-nc'),
         enlaces: [...c.querySelectorAll('a')].map(a => ({ texto: a.textContent, href: a.getAttribute('href'), target: a.getAttribute('target'),
           rel: a.getAttribute('rel'), alto: a.getBoundingClientRect().height })) } : null;
     }),
@@ -689,7 +697,7 @@ test('en Chromium, con fotos reales: el crédito debajo de cada tarjeta (con enl
     nota: document.getElementById('ntNota').textContent, anchoPagina: document.documentElement.scrollWidth,
     // Nada se monta: cada crédito, debajo de su tarjeta y dentro de su <li>; la nota, debajo de todos.
     solapes: [...document.querySelectorAll('#ntLista > li')].filter(li => {
-      const c = li.querySelector(':scope > .nt-credito'), t = li.querySelector(':scope > .nt-p, :scope > .nt-t');
+      const c = li.querySelector(':scope > .nt-credito'), t = li.querySelector(':scope > .x-nc');
       if (!c) return false;
       const bc = c.getBoundingClientRect(), bt = t.getBoundingClientRect(), bl = li.getBoundingClientRect();
       return bc.top < bt.bottom - 0.5 || bc.bottom > bl.bottom + 0.5 || bc.bottom > document.getElementById('ntNota').getBoundingClientRect().top + 0.5;
@@ -705,15 +713,16 @@ test('en Chromium, con fotos reales: el crédito debajo de cada tarjeta (con enl
       assert.deepEqual(i.creditos.map(c => c && [c.tag, c.texto, c.enlaces.map(a => [a.texto, a.href]), c.dentroEnlace]), [
         ['SPAN', 'Foto: Ana Ejemplo · CC BY-SA 4.0 · Wikimedia Commons', [['CC BY-SA 4.0', SEDE.licenciaUrl], ['Wikimedia Commons', SEDE.pagina]], false],
         ['SPAN', 'Ilustración generada con IA', [], false],
-        ['SPAN', 'Foto: Dominio público · Wikimedia Commons', [['Wikimedia Commons', LINGOTES.pagina]], false]]);
+        ['SPAN', 'Foto: Dominio público · Wikimedia Commons', [['Wikimedia Commons', LINGOTES.pagina]], false],
+        ['SPAN', 'Ilustración generada con IA', [], false]]);
       assert.ok(i.creditos.flatMap(c => c.enlaces).every(a => a.target === '_blank' && a.rel === 'noopener noreferrer' && a.alto >= 24), 'enlaces que salen, con 24 px de alto');
       assert.ok(i.alts.every(a => a.alt === '' && a.oculta), 'en Inicio la foto va dentro del enlace: decorativa');
       assert.equal(i.nota, 'Fotos de archivo con licencia libre e ilustraciones generadas con IA: ilustran el tema, no son de la noticia.');
       assert.equal(i.anchoPagina, ancho, 'sin desplazamiento horizontal');
       assert.equal(i.solapes, 0, `${ancho}: ningún crédito se monta en su tarjeta ni en la nota`);
-      for (const n of edicion.noticias.slice(0, 3)) {
+      for (const n of edicion.noticias.slice(0, 4)) {
         const cual = modelo.etiquetaReciente(n, HOY);
-        assert.equal(await p.getByRole('link', { name: `${n.titulo} ${corta(n)} · ${modelo.fechaCorta(n.fecha)}${cual ? ' ' + cual : ''}`, exact: true }).count(), 1, 'el nombre del enlace sigue siendo el titular');
+        assert.equal(await p.getByRole('link', { name: `${modelo.antetitulo(n, 'es')}${cual ? ' ' + cual : ''} ${n.titulo} ${corta(n)} · ${modelo.fechaCorta(n.fecha)}`, exact: true }).count(), 1, 'el nombre del enlace sigue siendo el titular');
       }
       assert.equal(await p.getByRole('link', { name: 'CC BY-SA 4.0', exact: true }).count(), 1);
       assert.equal(await p.getByRole('link', { name: 'Wikimedia Commons', exact: true }).count(), 2);
@@ -759,14 +768,14 @@ test('en Chromium, con fotos reales: el crédito debajo de cada tarjeta (con enl
       const { p, errores } = await abrir('/', { creditos: null });
       const s = await leer(p);
       assert.deepEqual(errores, []);
-      assert.deepEqual(s.creditos.map(c => c && c.texto), [null, 'Ilustración generada con IA', null]);
+      assert.deepEqual(s.creditos.map(c => c && c.texto), [null, 'Ilustración generada con IA', null, 'Ilustración generada con IA']);
       assert.equal(s.nota, 'Imágenes ilustrativas, algunas generadas con IA: no son fotos de la noticia.');
       await p.close();
       // Y un archivo que miente (una escena de IA dada por foto real) no se usa entero.
       const mentira = structuredClone(CREDITOS_PRUEBA); mentira.fotos[edicion.noticias[1].imagen] = SEDE;
       const r = await abrir('/', { creditos: mentira });
       const x = await leer(r.p);
-      assert.deepEqual(x.creditos.map(c => c && c.texto), [null, 'Ilustración generada con IA', null]);
+      assert.deepEqual(x.creditos.map(c => c && c.texto), [null, 'Ilustración generada con IA', null, 'Ilustración generada con IA']);
       await r.p.close();
     }
   } finally { await navegador.close(); await local.cerrar(); }
@@ -825,14 +834,14 @@ test('en Chromium, sobre la web construida: Inicio llega con las noticias escrit
   const BLANCA = await require('sharp')({ create: { width: 1200, height: 800, channels: 3, background: '#ffffff' } }).webp().toBuffer();
   const datos = modelo.validarNoticias(VIS);
   try {
-    // 1 · Sin JS: se ven las tres, con su foto y la nota.
+    // 1 · Sin JS: se ven las cuatro, con su foto y la nota.
     {
       const ctx = await navegador.newContext({ viewport: { width: 390, height: 844 }, javaScriptEnabled: false, serviceWorkers: 'block' });
       const p = await ctx.newPage();
       await p.goto(local.url + '/', { waitUntil: 'load' });
       const r = await p.evaluate(() => ({ n: document.querySelectorAll('#ntLista > li').length, visible: !document.getElementById('ntLista').hidden,
         nota: !document.getElementById('ntNota').hidden, cargando: !document.getElementById('ntEstado').hidden }));
-      assert.deepEqual(r, { n: 3, visible: true, nota: true, cargando: false });
+      assert.deepEqual(r, { n: 4, visible: true, nota: true, cargando: false });
       await ctx.close();
     }
     // 2 · Con JS, en castellano: los mismos nodos (no se rehacen), «Hoy» si toca, y lo pintado por el JS es igual que lo escrito.
@@ -845,24 +854,26 @@ test('en Chromium, sobre la web construida: Inicio llega con las noticias escrit
       await p.route('**/datos/noticias-v2.json', async r => { await new Promise(f => setTimeout(f, 300)); return r.fulfill({ status: 200, contentType: 'application/json', body: TEXTO_VIS }); });
       await p.goto(local.url + '/', { waitUntil: 'domcontentloaded' });
       await p.evaluate(() => { window.__marca = document.querySelector('#ntLista > li'); window.__html = document.getElementById('ntLista').innerHTML; });
-      await p.waitForSelector('#mercado[data-noticias-estado="listo"]', { timeout: 20000 });
+      await p.waitForSelector('#noticias[data-noticias-estado="listo"]', { timeout: 20000 });
       const r = await p.evaluate(() => ({ mismo: window.__marca === document.querySelector('#ntLista > li'), n: document.querySelectorAll('#ntLista > li').length,
         sinHoy: document.getElementById('ntLista').innerHTML.replace(/ <span class="nt-hoy[^"]*">(?:Hoy|Ayer)<\/span>/g, '') === window.__html,
         firma: document.getElementById('ntLista').dataset.ntPrepintado, desborde: document.documentElement.scrollWidth - innerWidth }));
       assert.deepEqual(errores, []);
       assert.equal(r.mismo, true, `${ancho}: el JS no rehace la lista escrita`);
       assert.equal(r.sinHoy, true, `${ancho}: solo añade «Hoy» o «Ayer»`);
-      assert.equal(r.n, 3);
+      assert.equal(r.n, 4);
       assert.equal(r.desborde, 0);
       // Las fotos: la portada sin lazy, las tarjetas con lazy, y del tamaño justo.
-      await p.evaluate(() => document.getElementById('mercado').scrollIntoView());
+      await p.evaluate(() => document.getElementById('noticias').scrollIntoView());
       await p.waitForFunction(() => [...document.querySelectorAll('#ntLista img')].every(i => i.complete), null, { timeout: 20000 });
       const fotos = await p.evaluate(() => [...document.querySelectorAll('#ntLista img')].map(i => ({ lazy: i.loading, src: i.currentSrc, w: i.getBoundingClientRect().width })));
       assert.equal(fotos[0].lazy, 'auto');
       assert.ok(fotos.slice(1).every(f => f.lazy === 'lazy'));
       for (const f of fotos) {
         const real = Number((f.src.match(/noticias-editoriales\/(480|960)\//) || [0, 1200])[1]);
-        assert.ok(real <= Math.max(480, 1.5 * f.w * escala) + 1, `${ancho}: ${f.src} para ${Math.round(f.w)} px`);
+        // La más pequeña de las tres medidas que cubre lo que se ve (con un margen del 25 % por el recorte).
+        const justa = [480, 960, 1200].find(x => x >= 1.25 * f.w * escala) || 1200;
+        assert.ok(real <= justa, `${ancho}: ${f.src} para ${Math.round(f.w)} px`);
       }
       await ctx.close();
     }
@@ -875,7 +886,7 @@ test('en Chromium, sobre la web construida: Inicio llega con las noticias escrit
         return r.fulfill({ response: resp, body: (await resp.text()).replace(/data-nt-prepintado="[0-9a-f]{8}"/, 'data-nt-prepintado="00000000"') });
       });
       await p.goto(local.url + '/', { waitUntil: 'load' });
-      await p.waitForSelector('#mercado[data-noticias-estado="listo"]', { timeout: 20000 });
+      await p.waitForSelector('#noticias[data-noticias-estado="listo"]', { timeout: 20000 });
       // El HTML del publicador, leído por el propio navegador (así los dos se serializan igual).
       const r = await p.evaluate(esperado => { const t = document.createElement('template'); t.innerHTML = esperado;
         return { html: document.getElementById('ntLista').innerHTML.replace(/ <span class="nt-hoy[^"]*">(?:Hoy|Ayer)<\/span>/g, ''), esperado: t.innerHTML,
@@ -892,7 +903,7 @@ test('en Chromium, sobre la web construida: Inicio llega con las noticias escrit
       await p.goto(local.url + '/', { waitUntil: 'load' });
       const enIngles = await p.evaluate(() => document.documentElement.lang);
       if (enIngles === 'en') {
-        await p.waitForFunction(t => document.querySelector('#ntLista .nt-p-tit')?.textContent === t, VIS.noticias[0].en.titulo, { timeout: 20000 });
+        await p.waitForFunction(t => document.querySelector('#ntLista .x-nc-tit')?.textContent === t, VIS.noticias[0].en.titulo, { timeout: 20000 });
         assert.equal(await p.evaluate(() => document.getElementById('ntLista').dataset.ntPrepintado), undefined);
       }
       await ctx.close();
@@ -900,8 +911,8 @@ test('en Chromium, sobre la web construida: Inicio llega con las noticias escrit
       const p2 = await ctx2.newPage();
       await p2.route('**/datos/noticias-v2.json', r => r.fulfill({ status: 503, body: '' }));
       await p2.goto(local.url + '/', { waitUntil: 'load' });
-      await p2.waitForSelector('#mercado[data-noticias-estado="prepintado"]', { timeout: 20000 });
-      assert.equal(await p2.locator('#ntLista > li').count(), 3);
+      await p2.waitForSelector('#noticias[data-noticias-estado="prepintado"]', { timeout: 20000 });
+      assert.equal(await p2.locator('#ntLista > li').count(), 4);
       assert.equal(await p2.isVisible('#ntEstado'), false, 'sin el aviso de error: es la misma edición publicada');
       await ctx2.close();
     }
@@ -911,20 +922,26 @@ test('en Chromium, sobre la web construida: Inicio llega con las noticias escrit
       const p = await ctx.newPage();
       await p.route('**/noticias-editoriales/**', r => r.fulfill({ status: 200, contentType: 'image/webp', body: BLANCA }));
       await p.goto(local.url + '/', { waitUntil: 'load' });
-      await p.evaluate(() => { document.getElementById('mercado').scrollIntoView(); for (const i of document.querySelectorAll('#ntLista img')) i.loading = 'eager'; });
+      await p.evaluate(() => { document.getElementById('noticias').scrollIntoView(); for (const i of document.querySelectorAll('#ntLista img')) i.loading = 'eager'; });
       await p.waitForFunction(() => [...document.querySelectorAll('#ntLista img')].every(i => i.complete && i.naturalWidth > 0), null, { timeout: 20000 });
-      await p.waitForSelector('#mercado[data-noticias-estado]', { timeout: 20000 });
+      await p.waitForSelector('#noticias[data-noticias-estado]', { timeout: 20000 });
       await p.evaluate(() => {
         // El texto, transparente (por el CSSOM: la CSP no deja meter un <style>), conservando su caja.
-        for (const e of document.querySelectorAll('#ntLista .nt-p-txt *, #ntLista .nt-t-txt *')) e.style.setProperty('color', 'transparent', 'important');
-        document.querySelector('#ntLista .nt-p').scrollIntoView({ block: 'center' });
+        for (const e of document.querySelectorAll('#ntLista .x-nc-txt *')) e.style.setProperty('color', 'transparent', 'important');
+        document.querySelector('#ntLista .x-nc').scrollIntoView({ block: 'center' });
       });
       await p.waitForTimeout(300);
       // Las cajas del texto, medidas justo antes de la captura (la página ya no se mueve).
-      const cajas = await p.evaluate(ancho => {
-        const sel = ancho >= 1024 ? '#ntLista .nt-p-tit, #ntLista .nt-p .nt-meta, #ntLista .nt-t-tit, #ntLista .nt-t .nt-meta' : '#ntLista .nt-p-tit, #ntLista .nt-p .nt-meta';
-        return [...document.querySelectorAll(sel)].map(e => { const b = e.getBoundingClientRect(); return { x: b.x, y: b.y, w: b.width, h: b.height }; });
-      }, ancho);
+      const cajas = await p.evaluate(() => {
+        // Desde el 23/12/2026 (prototipo) el texto va al lado o debajo de la foto, no encima.
+        return [...document.querySelectorAll('#ntLista .x-nc-tit, #ntLista .x-nc .nt-meta')].map(e => {
+          const b = e.getBoundingClientRect(), nav = document.getElementById('cbAbajo'), arriba = document.querySelector('.cb').getBoundingClientRect().bottom;
+          const abajo = nav.getClientRects().length ? nav.getBoundingClientRect().top : innerHeight;
+          // Sin el hueco de la flecha (el relleno de la derecha) y solo lo que no tapan las barras fijas.
+          return { x: b.x, y: b.y >= arriba && b.bottom <= abajo ? b.y : -1, w: b.width - parseFloat(getComputedStyle(e).paddingRight), h: b.height };
+        });
+      });
+      assert.ok(cajas.length === 8 && cajas.filter(c => c.y >= 0).length >= 2);
       const png = await p.screenshot();
       if (process.env.RWADAR_CAPTURAS) fs.writeFileSync(path.join(process.env.RWADAR_CAPTURAS, `blanca-${ancho}.png`), png);
       const minimo = await p.evaluate(async ({ datos, cajas }) => {
@@ -949,8 +966,8 @@ test('en Chromium, sobre la web construida: Inicio llega con las noticias escrit
       assert.ok(minimo >= 7, `${ancho}: meta de diseño 7:1 (${minimo.toFixed(2)})`);
       // Movimiento reducido: al pasar el ratón, la foto no cambia.
       if (ancho >= 1024) {
-        await p.hover('#ntLista .nt-p');
-        assert.equal(await p.evaluate(() => getComputedStyle(document.querySelector('#ntLista .nt-p img')).transform), 'none');
+        await p.hover('#ntLista .x-nc');
+        assert.equal(await p.evaluate(() => getComputedStyle(document.querySelector('#ntLista .x-nc img')).transform), 'none');
       }
       await ctx.close();
     }
@@ -965,32 +982,46 @@ test('en Chromium, sobre la web construida: Inicio llega con las noticias escrit
       const r = await p.evaluate(() => {
         const l = document.getElementById('ntLista');
         const columnas = getComputedStyle(l).gridTemplateColumns.split(' ').length;
-        const portada = l.querySelector('.nt-p').getBoundingClientRect().height;
-        const fuera = [...l.querySelectorAll('.nt-p-tit,.nt-t-tit')].filter(t => t.getBoundingClientRect().bottom > t.closest('a').getBoundingClientRect().bottom + 1).length;
+        const portada = l.querySelector('.x-nc').getBoundingClientRect().height;
+        const fuera = [...l.querySelectorAll('.x-nc-tit')].filter(t => t.getBoundingClientRect().bottom > t.closest('a').getBoundingClientRect().bottom + 1).length;
         // Lo que salga de la pantalla en la sección (el resto de Inicio no es de esta prueba).
         const desborde = [...l.querySelectorAll('*')].filter(n => n.getBoundingClientRect().right > innerWidth + 0.5).length;
         return { columnas, portada, fuera, desborde };
       });
       assert.equal(r.columnas, 1, 'con la letra grande, una columna');
-      assert.ok(r.portada > 269, `la portada crece (${r.portada})`);
+      assert.ok(r.portada > 150, `la tarjeta crece con la letra (${r.portada})`);
       assert.equal(r.fuera, 0);
       assert.equal(r.desborde, 0);
       await ctx.close();
     }
-    // 5b · /mercado/ con 5 noticias: sin huecos al final de la rejilla (la última se estira) ni en 3 columnas ni en 2.
-    for (const [ancho, columnas] of [[1366, 3], [768, 2]]) {
+    // 5a · Titulares automáticos de /mercado/: en castellano, solo los que están en castellano; texto plano, enlace https y oculto si falla.
+    for (const caso of ['bien', 'falla']) {
+      const ctx = await navegador.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
+      const p = await ctx.newPage();
+      await p.route('**/api/v1/noticias', ruta => caso === 'falla' ? ruta.fulfill({ status: 503, body: '{}' }) : ruta.fulfill({ json: {
+        prensa: [{ titulo: 'Bono tokenizado <b>en París</b>', fecha: '2026-12-22', enlace: 'https://medio.example/a', organismo: 'Medio', idioma: 'es' },
+          { titulo: 'Con trampa', fecha: '2026-12-22', enlace: 'javascript:alert(1)', organismo: 'Medio', idioma: 'es' }],
+        oficiales: [{ titulo: 'In English', fecha: '2026-12-23', enlace: 'https://org.example/b', organismo: 'Org', idioma: 'en' }] } }));
+      await p.goto(local.url + '/mercado/', { waitUntil: 'load' });
+      await p.waitForTimeout(500);
+      const t = await p.evaluate(() => ({ oculto: document.getElementById('titulares').hidden,
+        filas: [...document.querySelectorAll('#titularesLista a')].map(a => [a.querySelector('b').textContent, a.getAttribute('href'), a.rel, a.target]) }));
+      assert.deepEqual(t, caso === 'falla' ? { oculto: true, filas: [] }
+        : { oculto: false, filas: [['Bono tokenizado <b>en París</b>', 'https://medio.example/a', 'noopener noreferrer nofollow', '_blank']] });
+      await ctx.close();
+    }
+    // 5b · /mercado/ con 5 noticias: sin huecos al final de la rejilla de dos columnas (la última se estira); en el móvil, una.
+    for (const [ancho, columnas] of [[1366, 2], [768, 2], [390, 1]]) {
       const ctx = await navegador.newContext({ viewport: { width: ancho, height: 900 }, serviceWorkers: 'block' });
       const p = await ctx.newPage();
       await p.goto(local.url + '/mercado/', { waitUntil: 'load' });
       await p.waitForSelector('#noticias[data-noticias-estado="listo"]', { timeout: 20000 });
       const r = await p.evaluate(() => {
         const l = document.getElementById('ntLista'), b = l.getBoundingClientRect(), ultimo = l.lastElementChild.getBoundingClientRect();
-        return { columnas: getComputedStyle(l).gridTemplateColumns.split(' ').length, derecha: Math.round(b.right - ultimo.right),
-          ancha: l.lastElementChild.classList.contains('nt-v-ancha') };
+        return { columnas: getComputedStyle(l).gridTemplateColumns.split(' ').length, derecha: Math.round(b.right - ultimo.right) };
       });
       assert.equal(r.columnas, columnas);
       assert.equal(r.derecha, 0, `${ancho}: la última llega al borde derecho (sin hueco)`);
-      assert.equal(r.ancha, true, 'y pide la foto de tarjeta ancha');
       await ctx.close();
     }
     // 6 · Tableta (1024 × 1366): la foto de portada se pide antes de acabar de leer el HTML del todo (antes del DOMContentLoaded).

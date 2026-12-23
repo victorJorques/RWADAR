@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 const PAGINAS_FICHAS = require('./rwadar-fichas-manifiesto');
+const { PAGINAS: PAGINAS_CONTENIDO, DATOS_COMPARAR } = require('./rwadar-paginas');
 // «Hoy» es el día de España (Europe/Madrid), como en la base, la web y la app.
 const { diaEspanaMs } = require('./rwadar-movil/lib/dia-espana');
 // Fichas en inglés: solo las que rwadar-fichas.js generó completas (rwadar-fichas-en.js).
@@ -168,6 +169,14 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   // Índices de ofertas y plataformas (06/12/2026): los genera rwadar-fichas.js, no son fichas.
   'ofertas/index.html',
   'plataformas/index.html',
+  // Guías, España, otros países y comparador (23/12/2026): rwadar-paginas.js.
+  ...PAGINAS_CONTENIDO,
+  DATOS_COMPARAR,
+  // Cabecera única (23/12/2026): rwadar-cabecera.js.
+  'datos/cabecera.json',
+  'assets/interfaz-20261223.css',
+  'assets/cabecera-20261223.js',
+  'assets/comparar-20261223.js',
   ...PAGINAS_INGLES,
   'assets/academy-20261002.css',
   'assets/acceso.css',

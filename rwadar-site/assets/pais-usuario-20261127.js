@@ -16,7 +16,6 @@
   const CLAVE = 'rwadar-pais-residencia';
   const motor = () => (typeof window !== 'undefined' && window.RWAdarDisponibilidad) || null;
   let estado = { codigo: 'ES', origen: 'defecto' };
-  let soloAccesibles = false;
   const oyentes = [];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const fechaES = iso => /^\d{4}-\d{2}-\d{2}$/.test(String(iso || '')) ? iso.slice(8, 10) + '/' + iso.slice(5, 7) + '/' + iso.slice(0, 4) : '';
@@ -60,22 +59,6 @@
   const etiqueta = e => { const m = motor(); return m ? m.etiquetaEstado(e, 'es') : 'Sin confirmar'; };
   const tieneReglas = o => { const m = motor(); return !!(m && m.disponibilidadDe(o)); };
   const accesible = o => { const e = estadoOferta(o).estado; return e === 'disponible' || e === 'con_requisitos'; };
-  const pasaFiltro = o => !soloAccesibles || accesible(o);
-
-  /* El selector de la cabecera de Ofertas: país (con «detectado por tu conexión») y el filtro. */
-  function montarSelector(caja) {
-    const m = motor();
-    if (!caja || !m) return;
-    const opciones = m.listaPaises('es').map(p => '<option value="' + p.codigo + '"' + (p.codigo === estado.codigo ? ' selected' : '') + '>' + esc(p.nombre) + '</option>').join('');
-    caja.innerHTML = '<div class="emis-pais-fila">' +
-      '<label class="emis-pais-chip" for="emiPais"><span class="emis-pais-globo" aria-hidden="true">◎</span><span class="emis-pais-rotulo">Tu país</span>' +
-      '<select id="emiPais" autocomplete="country" aria-label="Tu país de residencia"' + (estado.origen === 'detectado' ? ' aria-describedby="emiPaisNota"' : '') + '>' + opciones + '</select></label>' +
-      '<button type="button" class="f f-pais' + (soloAccesibles ? ' on' : '') + '" aria-pressed="' + soloAccesibles + '" data-emi-solo-pais><span class="f-switch" aria-hidden="true"></span><span>Solo las disponibles en tu país</span></button>' +
-      '</div>' + (estado.origen === 'detectado' ? '<p class="emis-pais-nota" id="emiPaisNota">Detectado por tu conexión. Si resides en otro país, cámbialo.</p>' : '');
-    const s = caja.querySelector('#emiPais'), f = caja.querySelector('[data-emi-solo-pais]');
-    if (s) s.addEventListener('change', () => elegir(s.value));
-    if (f) f.addEventListener('click', () => { soloAccesibles = !soloAccesibles; avisar(); });
-  }
 
   /* La ficha ampliada (27/11/2026): arriba, tu país y su estado en una tarjeta; debajo, los países por grupo
      como chips; las fuentes, plegadas. Los datos con versión inglesa llevan las dos (la hoja enseña la suya). */
@@ -108,63 +91,18 @@
       '</section>';
   }
 
-  /* Inicio, lo primero (27/11/2026): el país de residencia. Sin elegir, la pregunta con el detectado ya marcado y
-     «Confirmar»; elegido, el país, cuántas ofertas están a su alcance y «Cambiar». Se ven todas las ofertas igual. */
-  const bandera = c => /^[A-Z]{2}$/.test(c || '') ? String.fromCodePoint(...[...c].map(x => 0x1F1E6 + x.charCodeAt(0) - 65)) : '';
-  /* Inicio (27/11/2026, versión compacta): una fila con la bandera, el país y «Cambiar ▾», y las cifras en una línea. */
-  function inicioPaisHtml(ofertas) {
-    const m = motor();
-    if (!m) return '';
-    const lista = Array.isArray(ofertas) ? ofertas : [];
-    const n = e => lista.filter(o => estadoOferta(o).estado === e).length;
-    const opciones = m.listaPaises('es').map(p => '<option value="' + p.codigo + '"' + (p.codigo === estado.codigo ? ' selected' : '') + '>' + esc(p.nombre) + '</option>').join('');
-    const select = '<select data-ini-pais aria-label="Tu país de residencia">' + opciones + '</select>';
-    const elegido = estado.origen === 'elegido';
-    return '<section class="ini-pais' + (elegido ? ' ini-pais-elegido' : '') + '" aria-labelledby="iniPaisTit">' +
-      (elegido
-        ? '<div class="ini-pais-fila"><span class="ini-pais-bandera" aria-hidden="true">' + bandera(estado.codigo) + '</span>' +
-          '<div class="ini-pais-cab"><p class="ini-pais-ante">Tu país de residencia</p><h2 id="iniPaisTit" class="ini-pais-nombre">' + esc(nombre()) + '</h2></div>' +
-          '<label class="ini-pais-cambiar"><span>Cambiar</span>' + select + '</label></div>' +
-          '<ul class="ini-pais-cifras"><li class="ini-cifra-ok"><b>' + n('disponible') + '</b> <span>Disponibles</span></li>' +
-          '<li class="ini-cifra-req"><b>' + n('con_requisitos') + '</b> <span>Con requisitos</span></li>' +
-          '<li><b>' + lista.length + '</b> <span>En el radar</span></li></ul>'
-        : '<h2 id="iniPaisTit" class="ini-pais-pregunta">¿Cuál es tu país de residencia?</h2>' +
-          '<p class="ini-pais-sub">Así te decimos qué ofertas están a tu alcance. Verás todas las ofertas del mundo igualmente.</p>' +
-          '<div class="ini-pais-elegir"><label class="emis-pais-chip"><span class="emis-pais-globo" aria-hidden="true">◎</span>' + select + '</label>' +
-          '<button type="button" class="b1 ini-pais-ok" data-ini-pais-ok>Confirmar</button></div>' +
-          (estado.origen === 'detectado' ? '<p class="emis-pais-nota">Detectado por tu conexión. Si resides en otro país, cámbialo.</p>' : '')) +
-      '</section>';
-  }
-  function montarInicio(caja) {
-    if (!caja) return;
-    const s = caja.querySelector('[data-ini-pais]'), b = caja.querySelector('[data-ini-pais-ok]');
-    if (s) s.addEventListener('change', () => { if (estado.origen === 'elegido') elegir(s.value); });
-    if (b) b.addEventListener('click', () => elegir(s ? s.value : estado.codigo));
-  }
-
-  /* Inicio: cuántas ofertas hay de cada país (el país de la oferta, no el del usuario). */
-  function porPaisHtml(ofertas) {
-    const m = motor();
-    if (!m || !Array.isArray(ofertas) || !ofertas.length) return '';
-    const cuenta = new Map();
-    for (const o of ofertas) { const c = m.normalizarCodigo(o && o.pais); if (c) cuenta.set(c, (cuenta.get(c) || 0) + 1); }
-    const filas = [...cuenta.keys()].sort((a, b) => m.nombrePais(a, 'es').localeCompare(m.nombrePais(b, 'es'), 'es'));
-    if (!filas.length) return '';
-    /* Bandera y nombre en chips que se deslizan de lado (27/11/2026, compacto); el país del usuario, el primero. */
-    const orden = [...filas.filter(c => c === estado.codigo), ...filas.filter(c => c !== estado.codigo)];
-    return '<section class="ini-por-pais" aria-labelledby="iniPorPaisTit"><h2 id="iniPorPaisTit">Ofertas por país</h2>' +
-      '<p class="ini-por-pais-sub">Países donde se emiten u ofrecen las ofertas del radar.</p>' +
-      '<ul class="ini-por-pais-lista">' + orden.map(c => '<li' + (c === estado.codigo ? ' class="es-tuyo"' : '') + '><span class="ini-por-pais-bandera" aria-hidden="true">' + bandera(c) + '</span><span class="ini-por-pais-nombre">' + esc(m.nombrePais(c, 'es')) + '</span></li>').join('') + '</ul></section>';
-  }
-
   leerGuardado();
   if (typeof document !== 'undefined' && document.readyState === 'loading') document.addEventListener('DOMContentLoaded', detectar);
   else detectar();
 
+  /* Un enlace compartido lleva el país: vale para esta visita y no cambia lo guardado (23/12/2026). */
+  function verDesdeEnlace(codigo) {
+    const m = motor(), c = m && codigo && m.normalizarCodigo(codigo);
+    if (c) estado = { codigo: c, origen: 'elegido' };
+  }
+
   window.RWAdarPais = {
     codigo: () => estado.codigo, origen: () => estado.origen, nombre, elegir, alCambiar: f => { if (typeof f === 'function') oyentes.push(f); },
-    estadoOferta, etiqueta, tieneReglas, accesible, pasaFiltro, soloAccesibles: () => soloAccesibles,
-    ponerSoloAccesibles: v => { soloAccesibles = !!v; avisar(); },
-    montarSelector, detalleHtml, porPaisHtml, inicioPaisHtml, montarInicio,
+    estadoOferta, etiqueta, tieneReglas, accesible, verDesdeEnlace, detalleHtml,
   };
 })();

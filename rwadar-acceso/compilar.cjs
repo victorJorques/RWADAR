@@ -56,7 +56,10 @@ function academyPublicada(config = JSON.parse(fs.readFileSync(RUTA_ACADEMY, 'utf
   }
   const publicadas = lecciones.filter(l => l.estado === 'publicado').map(l => l.slug).sort();
   if (!publicadas.length) throw new Error('academy.json no publica ninguna lección.');
-  return Object.freeze({ acceso: config.acceso, lecciones: Object.freeze(publicadas),
+  // Lecciones de muestra, legibles sin cuenta (23/12/2026).
+  const abiertas = (config.abiertas || []).slice().sort();
+  if (!abiertas.every(s => publicadas.includes(s))) throw new Error('academy.json: "abiertas" nombra una lección que no está publicada.');
+  return Object.freeze({ acceso: config.acceso, lecciones: Object.freeze(publicadas), abiertas: Object.freeze(abiertas),
     pendientes: Object.freeze(lecciones.filter(l => l.estado !== 'publicado').map(l => l.slug).sort()) });
 }
 
@@ -161,7 +164,7 @@ async function servirArchivoRWAdar(request, env) {
 
 function construirWorker(raiz = __dirname, { fichas = PAGINAS_FICHAS, academy } = {}) {
   const publicadas = fichasPublicadas(fichas);
-  const { acceso, lecciones } = academyPublicada(academy);
+  const { acceso, lecciones, abiertas } = academyPublicada(academy);
   const importCartera = "import { crearCarteraServidor } from './cartera-servidor.mjs';";
   const importTokenizacion = "import { crearTokenizacionServidor, crearTokenizacionDirectoServidor } from './tokenizacion-servidor.mjs';";
   const importWebpush = "import { crearWebpushServidor } from './webpush-servidor.mjs';";
@@ -254,7 +257,7 @@ function construirWorker(raiz = __dirname, { fichas = PAGINAS_FICHAS, academy } 
     'const cabecerasRWAdar = Object.freeze(' + JSON.stringify(CABECERAS_SEGURIDAD) + ');\n' +
     'const fichasRWAdar = new Set(' + JSON.stringify(publicadas) + ');\n' +
     'const ofertasTrasladadasRWAdar = Object.freeze(' + JSON.stringify(OFERTAS_TRASLADADAS) + ');\n' +
-    'const academyRWAdar = Object.freeze(' + JSON.stringify({ acceso, lecciones }) + ');\n' +
+    'const academyRWAdar = Object.freeze(' + JSON.stringify({ acceso, lecciones, ...(abiertas.length ? { abiertas } : {}) }) + ');\n' +
     ARCHIVOS_RETIRADOS_WORKER +
     'const accesoRWAdar = crearAccesoServidor({ academy: academyRWAdar });\n' +
     'export default { async fetch(request, env, executionCtx) {\n' +

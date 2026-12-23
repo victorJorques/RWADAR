@@ -10,12 +10,12 @@
 /* ---- Bloques de Inicio ---- */
 /* Pulido visual (10/11/2026): el mismo ritmo en todos los bloques, con aire
    también debajo del «Ver …» antes de la raya del siguiente. */
-.ini-bloque{padding:40px 0 24px;border-top:var(--bd)}
-.ini-bloque.tk,.ini-bloque.nt{padding:40px 0 24px}
+.ini-bloque{padding:24px 0 12px;border-top:var(--bd)}
+.ini-bloque.tk,.ini-bloque.nt{padding:24px 0 12px}
 .rel-portada+.ini-bloque,.rel-portada+.ini-bloque[hidden]+.ini-bloque{border-top:0}
 .ini-bloque-cab{display:flex;flex-direction:column;gap:4px}
-.ini-bloque-tit{margin:0;color:var(--tx);font:700 1.5rem/1.2 var(--display);letter-spacing:-.02em}
-.ini-bloque-sub{margin:0;color:var(--tx-2);font:400 1rem/1.5 var(--body)}
+.ini-bloque-tit{margin:0;color:var(--tx);font:700 1.25rem/1.3 var(--display);letter-spacing:-.02em}
+.ini-bloque-sub{margin:0;color:var(--tx-2);font:400 .9375rem/1.45 var(--body)}
 .ini-bloque-sub[hidden]{display:none}
 /* «Ver …»: un enlace claro, con flecha, al final de cada bloque. */
 .ini-ver{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:8px 0 0 -8px;padding:0 8px;border-radius:var(--r-m);
@@ -26,75 +26,173 @@
 .ini-ver:hover .ini-ver-flecha,.ini-aprende-tarjeta:hover .ini-ver-flecha{transform:translateX(3px)}
 .ini-bloque .nota-ilustrativa,.ini-bloque .nt-nota{margin-top:10px;color:var(--tx-3);font:400 .75rem/1.4 var(--body)}
 
-/* ---- 1 · Cabecera compacta: cabe entera en la primera pantalla del móvil ---- */
-.rel-portada.ini-cab{grid-template-rows:auto auto;min-height:0;padding-bottom:28px;border-bottom:0}
-.ini-cab .rel-radar{height:176px}
-.rel .ini-cab .rel-radar .inicio-radar{inset:0;height:100%}
-/* Radar y leyenda (13/11/2026, encargo: «arregla el radar de inicio que se ve
-   mal»). En el móvil, el radar redondo sin texto y a su lado la leyenda en
-   texto real, centrados como un bloque y a la misma altura de antes (176 px;
-   128 px en pantallas bajas), para que «Ver las ofertas» siga en la primera
-   pantalla. El radar (160 px; 120 en pantallas bajas) deja 8 y 4 px de aire
-   arriba y abajo: recortado al aro, si no, la marca de arriba toca la barra.
-   Si no cabe a lo ancho (menos de 360 px con alto normal), encoge el radar,
-   no la leyenda: min-width:0 deja que la caja encoja dentro de la rejilla de
-   la cabecera; sin él, la caja la ensanchaba y la página se salía a lo ancho.
-   En tableta y escritorio (html.escritorio-relato) sigue el radar grande con
-   sus rótulos y la leyenda es solo para el lector de pantalla. */
-:root:not(.escritorio-relato) .ini-cab .rel-radar{display:flex;align-items:center;justify-content:center;gap:16px;min-width:0;margin:0}
-:root:not(.escritorio-relato) .rel .ini-cab .rel-radar .inicio-radar{position:static;flex:0 1 160px;width:160px;min-width:96px;height:auto;max-height:100%;aspect-ratio:1;margin:0}
-.ir-leyenda{display:flex;flex:none;flex-direction:column;gap:4px;margin:0;padding:0;list-style:none}
-.ir-ley{display:flex;align-items:center;gap:8px;min-height:20px;color:var(--tx-2);font:500 .8125rem/1.3 var(--body)}
-.ir-ley-punto{flex:none;width:9px;height:9px}
-.ir-ley-nombre{flex:1 1 auto;white-space:nowrap}
-.ir-ley-n{min-width:2ch;margin-left:10px;color:var(--tx);font:600 .8125rem/1.3 var(--mono);font-variant-numeric:tabular-nums;text-align:right}
-.ir-ley-cero .ir-ley-n{color:var(--tx-3);font-weight:500}
-.escritorio-relato .ir-leyenda{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.ini-cab .rel-portada-tit{margin-top:2px;font-size:1.75rem;line-height:1.12}
-.ini-cifras{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:0 20px;margin:16px 0 0;padding:14px 0 0;border-top:var(--bd);list-style:none}
-.ini-cifra{display:flex;flex-direction:column;justify-content:flex-start;gap:2px;min-width:0}
-.ini-cifra b{color:var(--tx);font:600 1.625rem/1.05 var(--mono);letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
-.ini-cifra span{color:var(--tx-3);font:500 .75rem/1.3 var(--body)}
-.ini-cifra span::first-letter{text-transform:uppercase}
-.ini-cifra-fecha b{font-size:1.0625rem;line-height:1.55}
-.ini-cifra-aviso{grid-column:1/3}
-.ini-cifra-aviso b{color:var(--aviso);font:600 .9375rem/1.3 var(--body)}
-.ini-cab .rel-cta{margin-top:18px}
-.ini-cab .rel-aviso{margin-top:10px;color:var(--tx-3);font-size:.8125rem;line-height:1.45}
+/* ---- 1 · Cabecera (23/12/2026): titular, tu país, el radar en su tarjeta, una acción y las ofertas asomando ---- */
+.rel-portada.ini-cab{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:0;min-height:0;margin:0;padding:10px 0 0;border-bottom:0;background:none}
+.ini-cab .rel-portada-txt{padding:0}
+.ini-cab .rel-portada-tit{margin:0;font-size:1.75rem;line-height:1.15;letter-spacing:-.03em}
+.ini-hero-sub{margin:6px 0 0;color:var(--tx-2);font:400 .9375rem/1.4 var(--body);text-wrap:pretty}
+.ini-solo-ancho{display:none}
+.ini-hero-pais{margin-top:8px}
+.ini-pais-linea{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:0;color:var(--tx-2);font:400 .9375rem/1.3 var(--body)}
+.ini-pais-pre{display:none}
+.ini-pais-otro{position:relative;display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 12px;border:1px solid var(--linea);border-radius:18px;background:var(--s1);color:var(--tx);cursor:pointer}
+.ini-pais-otro b{font-weight:600}
+.ini-pais-otro select{position:absolute;inset:-5px 0;width:100%;height:calc(100% + 10px);opacity:0;font-size:16px;cursor:pointer}
+.ini-pais-otro:focus-within{outline:2px solid var(--senal);outline-offset:2px}
+@media (hover:hover){.ini-pais-otro:hover{border-color:var(--tx-3)}}
+.ini-pais-nota b{margin-right:2px;color:var(--senal);font:700 1.0625rem/1 var(--body);font-variant-numeric:tabular-nums}
+.ini-pais-det{margin:4px 0 0;color:var(--tx-3);font:400 .75rem/1.4 var(--body)}
+/* El radar, protagonista, en su tarjeta de borde fino. Con una categoría elegida, sus puntos se quedan y los demás se atenúan. */
+.rel .ini-cab .rel-radar{position:relative;display:block;height:auto;margin:10px 0 0;padding:6px 8px 12px;border:1px solid var(--linea);border-radius:18px;cursor:default;
+  background:radial-gradient(70% 60% at 50% 42%,rgba(37,227,154,.06),transparent 70%),#0F0E0D}
+.ini-cab .inicio-radar-caja{position:relative;max-width:292px;margin:0 auto;cursor:pointer}
+.rel .ini-cab .rel-radar .inicio-radar{position:static;display:block;width:100%;height:auto;max-width:none;max-height:none;margin:0;aspect-ratio:1;overflow:visible}
+.ir-anillo{fill:none;stroke:var(--senal);stroke-width:.6;opacity:.16}
+.ir-anillo-t{stroke-width:.5;stroke-dasharray:1.5 3.5;opacity:.13}
+.ir-anillo-f{stroke-width:.7;opacity:.3}
+.ir-cuadro{fill:none;stroke:var(--tx);stroke-width:.4;opacity:.05}
+.ir-reticula{stroke:var(--senal);stroke-width:.5;opacity:.09}
+.ir-reticula-f{stroke-width:.6;opacity:.26}
+/* Las marcas finas del borde, una cada grado, en un solo círculo a trazos. */
+.ir-grados{fill:none;stroke:var(--senal);stroke-width:3;stroke-dasharray:.45 1.55;opacity:.38}
+.ir-marca{stroke:var(--senal);stroke-width:.7;opacity:.5}
+.ir-marca-f{stroke-width:1.2;opacity:.85}
+.ir-grado{fill:var(--tx-3);font:500 11.5px var(--body);font-variant-numeric:tabular-nums}
+.ir-p{transition:opacity var(--t-3) var(--ease)}
+.ir-halo{opacity:.17}
+.inicio-radar[data-cat] .ir-p{opacity:.1}
+.inicio-radar[data-cat] .ir-halo{opacity:0}
+.inicio-radar[data-cat] .ir-eco{visibility:hidden}
+.inicio-radar[data-cat="0"] .ir-c0,.inicio-radar[data-cat="1"] .ir-c1,.inicio-radar[data-cat="2"] .ir-c2,
+.inicio-radar[data-cat="3"] .ir-c3,.inicio-radar[data-cat="4"] .ir-c4,.inicio-radar[data-cat="5"] .ir-c5{opacity:1}
+.inicio-radar[data-cat="0"] .ir-halo.ir-c0,.inicio-radar[data-cat="1"] .ir-halo.ir-c1,.inicio-radar[data-cat="2"] .ir-halo.ir-c2,
+.inicio-radar[data-cat="3"] .ir-halo.ir-c3,.inicio-radar[data-cat="4"] .ir-halo.ir-c4,.inicio-radar[data-cat="5"] .ir-halo.ir-c5{opacity:.32}
+.ir-leyenda{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 5px;margin:8px 0 0;padding:0;list-style:none}
+.ir-ley button{position:relative;display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:0 9px;border:1px solid var(--linea);border-radius:17px;
+  background:var(--s1);color:var(--tx-2);font:500 .75rem/1 var(--body);cursor:pointer;transition:var(--tr),border-color var(--t-3) var(--ease)}
+.ir-ley button::before{content:"";position:absolute;inset:-6px 0}
+.ir-ley button[aria-pressed="true"]{border-color:var(--senal);background:#0E251C;color:var(--tx)}
+.ir-ley button:focus-visible{outline:2px solid var(--senal);outline-offset:2px}
+@media (hover:hover){.ir-ley button:hover{color:var(--tx);border-color:var(--tx-3)}}
+.ir-ley-punto{flex:none;width:7px;height:7px}
+.ir-ley-nombre{white-space:nowrap}
+.ir-ley-n{color:var(--tx);font:600 .75rem/1 var(--body);font-variant-numeric:tabular-nums}
+.ir-ley-cero .ir-ley-n{color:var(--tx-3)}
+.ir-lectura{margin:8px 0 0;color:var(--tx-3);font:400 .75rem/1.4 var(--body);text-align:center}
+.ir-lectura .b3{min-height:44px;margin:-6px 0 -8px;white-space:normal;font-size:.9375rem}
+.ini-hero-botones{display:grid;gap:0;margin-top:10px}
+.ini-cab .ini-hero-botones .rel-cta{order:0;width:100%;min-height:52px;margin:0;padding:0 16px;font-size:1rem}
+.ini-cta-2{min-height:44px;background:none;color:var(--tx-2)}
+/* Las cifras del catálogo, en una fila fina. */
+.ini-cifras{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;margin:4px 0 0;padding:10px 0;border-block:var(--bd);list-style:none}
+.ini-cifra{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 5px;min-width:0;color:var(--tx-2);font:400 .8125rem/1.4 var(--body)}
+.ini-cifra b{color:var(--tx);font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ini-cifra-aviso b{color:var(--aviso)}
+.ini-hero-indep{margin:10px 0 0;color:var(--tx-2);font:400 .875rem/1.45 var(--body)}
+.ini-cab .rel-aviso{margin:4px 0 0;color:var(--tx-3);font-size:.8125rem;line-height:1.45}
+/* En el móvil, las ofertas asoman justo después del botón; las cifras y el aviso van detrás de ellas. */
+@media (max-width:767px){
+  .rel{display:flex;flex-direction:column}
+  .rel>*{order:3}
+  .rel>.rel-portada{display:contents}
+  .rel-portada>:is(.rel-portada-txt,.rel-radar,.ini-hero-botones){order:0}
+  .rel>.ini-ofertas{order:1}
+  .rel-portada>.ini-hero-pie{order:2;padding-bottom:20px}
+  .ini-cab .rel-portada-txt{padding-top:10px}
+  .ini-hero-botones .ini-cta-2{display:none}
+  .ini-bloque.ini-ofertas{padding:18px 0 8px;border-top:0}
+}
+/* Pantallas bajas: el botón, antes que el radar, para que siempre se vea sin bajar. */
+@media (max-width:767px) and (max-height:759px){.rel-portada>.rel-radar{order:1}.rel>.ini-ofertas{order:2}}
 
-/* ---- 2 · Ofertas ---- */
-.ini-ofertas .rel-tarjetas{margin-top:16px}
-/* Como la lista de Ofertas (.emis-rejilla): las tarjetas de una fila miden lo
-   mismo y «Añadida el …» baja al pie. Con cada tarjeta a su alto (revisión del
-   10/11/2026), el carrusel del móvil dejaba un vacío bajo las cortas, fuera de
-   la tarjeta (pulido visual del 10/11/2026). */
-.ini-ofertas .rel-nueva-fecha{margin-top:auto}
-.ini-ofertas .rel-nueva-meta{display:flex;flex-wrap:wrap;gap:6px;min-height:0;margin:0 0 6px}
-.ini-ofertas .rel-nueva-meta:empty{display:none}
-.ini-etq-cinco{color:var(--senal);background:var(--senal-t)}
-.rel-nueva-fecha{margin-top:auto;padding-top:10px;color:var(--tx-3);font:400 .8125rem/1.4 var(--body);font-variant-numeric:tabular-nums}
-/* La piel de las tarjetas de Ofertas (.escaparate-oferta): «Nueva» y «Pasa las
-   5 comprobaciones» van sobre la foto, en su píldora oscura, y los títulos de
-   una fila empiezan a la misma altura; el título, en la letra de los titulares. */
-.ini-ofertas .rel-tarjeta article{position:relative}
-.ini-ofertas .rel-tarjeta-img+.rel-tarjeta-cuerpo .rel-nueva-meta{position:absolute;z-index:2;top:10px;left:10px;right:10px;margin:0;pointer-events:none}
-.ini-ofertas .rel-tarjeta-img+.rel-tarjeta-cuerpo .rel-nueva-meta .etq{padding:4px 10px;border-radius:var(--r-p);background:rgba(11,10,10,.72);
-  color:var(--senal);font:600 .75rem/1.3 var(--body)}
-.ini-ofertas .rel-tarjeta-cuerpo{padding:16px 18px 14px}
-.ini-ofertas .rel-tarjeta h3{margin-top:0;font:700 1.0625rem/1.3 var(--display);letter-spacing:-.01em;text-wrap:balance}
-.ini-ofertas .rel-tarjeta-plat{margin-top:6px}
-.ini-ofertas .rel-tarjeta-datos{margin-top:10px;color:var(--tx-2);font-size:.9375rem;line-height:1.45}
-.ini-ofertas .rel-tarjeta-datos b{color:var(--tx);font-weight:600}
-.ini-ofertas .rel-tarjeta-nota{margin-top:10px;color:var(--tx-2);font-size:1rem;line-height:1.5}
-.ini-cinco{margin-top:12px}
-.ini-cinco>summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-left:-8px;padding:0 8px;border-radius:var(--r-m);
-  color:var(--tx-2);font:500 .9375rem/1.3 var(--body);cursor:pointer;list-style:none}
-.ini-cinco>summary::-webkit-details-marker{display:none}
-.ini-cinco>summary::after{content:'+';color:var(--tx-3);font:500 1.125rem/1 var(--body)}
-.ini-cinco[open]>summary::after{content:'−'}
-.ini-cinco>summary:focus-visible{outline:2px solid var(--senal);outline-offset:2px}
-.ini-cinco .rel-cinco{margin:8px 0 0}
-.ini-cinco-nota{margin:10px 0 0;color:var(--tx-3);font:400 .8125rem/1.45 var(--body)}
+/* ---- 2 · Tres ofertas para tu país: foto pequeña en la cabecera, con el tipo y el estado encima, y los datos en una línea ---- */
+.ini-tres{display:grid;gap:12px;margin:12px 0 0;padding:0;list-style:none}
+@media (max-width:767px){
+  .ini-tres{grid-auto-flow:column;grid-auto-columns:min(272px,78%);margin-inline:-16px;padding:2px 16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:16px;scrollbar-width:none}
+  .ini-tres::-webkit-scrollbar{display:none}
+  .ini-tres>li{scroll-snap-align:start}
+}
+.ini-of{position:relative;min-width:0}
+.ini-of article{position:relative;display:flex;flex-direction:column;height:100%;overflow:hidden;border:var(--bd);border-radius:18px;background:var(--s1);
+  transition:transform var(--t-3) var(--ease),border-color var(--t-3) var(--ease),box-shadow var(--t-3) var(--ease)}
+.ini-of-img{position:relative;aspect-ratio:2/1;overflow:hidden;background:var(--s2)}
+.ini-of-img img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.86)}
+.ini-of-img>span{position:absolute;bottom:10px;display:inline-flex;align-items:center;gap:6px;min-height:26px;padding:0 10px;border-radius:13px;background:rgba(11,10,10,.86);color:var(--tx);font:600 .75rem/1 var(--body)}
+.ini-of-img>.ini-of-cat{top:10px;bottom:auto;left:10px}
+.ini-of-img>.ini-estado{left:10px}
+.ini-of-cat::before{content:"";width:7px;height:7px;border-radius:50%;background:#9AA6BF}
+.ini-of-cat-0::before{background:#E8A24A}.ini-of-cat-1::before{background:#5B8CFF}.ini-of-cat-2::before{background:#4CC9E8}.ini-of-cat-3::before{background:#A78BFA}.ini-of-cat-4::before{background:#F08A6B}
+.ini-of-txt{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0;padding:12px 14px 14px}
+.ini-of h3{margin:0;font:600 1.0625rem/1.3 var(--display);letter-spacing:-.01em}
+.ini-of .rel-nueva-abrir{display:block;padding:0;border:0;background:none;color:var(--tx);font:inherit;letter-spacing:inherit;text-align:left;cursor:pointer}
+.ini-of .rel-nueva-abrir::after{content:"";position:absolute;inset:0;border-radius:18px}
+.ini-of .rel-nueva-abrir span{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.ini-of .rel-nueva-abrir:focus-visible{outline:none}
+.ini-of .rel-nueva-abrir:focus-visible::after{outline:2px solid var(--senal);outline-offset:-2px}
+@media (hover:hover){.ini-of article:hover{transform:translateY(calc(-3px*var(--pm)));border-color:rgba(37,227,154,.45);box-shadow:0 18px 36px -20px rgba(0,0,0,.9)}}
+.ini-of article:active{transform:scale(calc(1 - .02*var(--pm)))}
+.ini-of p{margin:0}
+.ini-of-plat{color:var(--tx-2);font:400 .8125rem/1.4 var(--body)}
+.ini-of-datos{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;margin:6px 0 0}
+.ini-of-datos dt{color:var(--tx-3);font:400 .75rem/1.4 var(--body)}
+.ini-of-datos dd{margin:0;overflow:hidden;color:var(--tx);font:600 .875rem/1.4 var(--body);white-space:nowrap;text-overflow:ellipsis}
+.ini-of-fecha{margin-top:auto!important;padding-top:6px;color:var(--tx-3);font:400 .75rem/1.4 var(--body);font-variant-numeric:tabular-nums}
+.ini-of>.escaparate-guardar{position:absolute;z-index:2;top:6px;right:6px;display:grid;place-items:center;width:44px;height:44px;min-height:44px;padding:0;border:0;border-radius:50%;background:none;color:var(--tx);font-size:0;cursor:pointer}
+.ini-of>.escaparate-guardar::before{content:"";position:absolute;inset:5px;border-radius:50%;background:rgba(11,10,10,.8)}
+.ini-of>.escaparate-guardar::after{content:"";position:relative;width:18px;height:18px;background:currentColor;-webkit-mask:var(--i-estrella) center/contain no-repeat;mask:var(--i-estrella) center/contain no-repeat}
+.ini-of>.escaparate-guardar.on{background:none!important;color:var(--senal)}
+.ini-of>.escaparate-guardar.on::after{-webkit-mask-image:var(--i-estrella-llena);mask-image:var(--i-estrella-llena)}
+.ini-of>.escaparate-guardar:focus-visible{outline:2px solid var(--senal);outline-offset:-4px}
+/* Cada estado, con su icono y su texto, nunca solo color: ✓ disponible, i con requisitos, ? sin confirmar. */
+.ini-estado::before{content:"?";display:grid;place-items:center;width:14px;height:14px;border-radius:50%;background:#9AA6BF;color:#0B0A0A;font:700 .625rem/1 var(--body)}
+.ini-estado-disponible{color:var(--senal)!important}.ini-estado-disponible::before{content:"✓";background:var(--senal)}
+.ini-estado-con_requisitos{color:var(--aviso)!important}.ini-estado-con_requisitos::before{content:"i";background:var(--aviso)}
+/* Las tres entradas. */
+.ini-vias{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.ini-vias a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;height:100%;min-height:76px;padding:10px 6px;border:var(--bd);border-radius:14px;background:var(--s1);color:var(--tx);
+  font:500 .8125rem/1.25 var(--body);text-align:center;text-decoration:none;transition:border-color var(--t-3) var(--ease)}
+.ini-vias svg{color:var(--senal)}
+.ini-vias a:focus-visible{outline:2px solid var(--senal);outline-offset:2px}
+@media (hover:hover){.ini-vias a:hover{border-color:rgba(37,227,154,.45)}}
+
+/* ---- Cómo funciona, por qué fiarte y preguntas (23/12/2026) ---- */
+.ini-pasos,.ini-razones{display:grid;gap:0;margin:10px 0 0;padding:0;list-style:none;color:var(--tx);font:500 1rem/1.4 var(--body)}
+.ini-pasos{counter-reset:paso}
+.ini-pasos li,.ini-razones li{position:relative;display:flex;align-items:center;min-height:52px;padding:8px 0 8px 44px;border-bottom:var(--bd);counter-increment:paso}
+.ini-pasos li:last-child,.ini-razones li:last-child{border-bottom:0}
+.ini-pasos li::before,.ini-razones li::before{content:counter(paso);position:absolute;left:0;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E251C;color:var(--senal);font:600 .875rem/1 var(--body)}
+.ini-razones li::before{content:"✓"}
+.ini-enlaces{display:flex;flex-wrap:wrap;gap:0 18px;margin:8px 0 0}
+.ini-enlaces a{display:inline-flex;align-items:center;min-height:44px;color:var(--tx-2);font:500 .9375rem/1.3 var(--body);text-decoration:underline;text-underline-offset:3px}
+.ini-enlaces a:focus-visible{outline:2px solid var(--senal);outline-offset:2px}
+.faq{margin:12px 0 0}
+.faq details{border-bottom:var(--bd)}
+.faq summary{position:relative;display:flex;align-items:center;min-height:52px;padding:8px 32px 8px 0;color:var(--tx);font:600 1rem/1.35 var(--body);cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;color:var(--tx-2);font:500 1.25rem/1 var(--body)}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{outline:2px solid var(--senal);outline-offset:2px}
+.faq p{margin:0 0 16px;color:var(--tx-2);font:400 .9375rem/1.55 var(--body)}
+.faq p a{color:var(--senal)}
+
+/* ---- Noticias en Inicio: filas con foto pequeña; en escritorio, tres tarjetas iguales ---- */
+.nt--portada .nt-v{grid-template-columns:minmax(0,1fr);gap:0;margin-top:12px}
+.nt--portada .nt-v>li{grid-column:auto!important;grid-row:auto!important;display:flex;flex-direction:column;padding:12px 0;border-top:var(--bd)}
+.nt--portada .nt-v>li>:is(.nt-p,.nt-t){position:relative;flex:none;display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:center;justify-content:normal;aspect-ratio:auto;height:auto;min-height:72px;background:none}
+.nt--portada :is(.nt-p-foto,.nt-t-foto){position:static;width:72px;height:72px;aspect-ratio:auto;border-radius:14px}
+.nt--portada :is(.nt-p-foto,.nt-t-foto) img{object-position:center}
+.nt--portada :is(.nt-p-txt,.nt-t-txt){display:flex;flex-direction:column;gap:4px;padding:0;background:none}
+.nt--portada :is(.nt-p-tit,.nt-t-tit){margin:0;font:600 1.0625rem/1.3 var(--display);letter-spacing:-.01em;text-wrap:pretty}
+.nt--portada .nt-p-cat{display:none}
+.nt--portada .nt-v .nt-meta{order:0;color:var(--tx-3);font-size:.8125rem}
+.nt--portada .nt-credito{margin:4px 0 0 86px}
+@media (min-width:768px){
+  .nt--portada .nt-v{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .nt--portada .nt-v>li{padding:0;border-top:0}
+  .nt--portada .nt-v>li>:is(.nt-p,.nt-t){grid-template-columns:minmax(0,1fr);gap:12px;align-items:start}
+  .nt--portada :is(.nt-p-foto,.nt-t-foto){width:100%;height:auto;aspect-ratio:16/9}
+  .nt--portada .nt-credito{margin-left:0}
+}
 
 /* ---- 5 · Aprende: una sola tarjeta ---- */
 .ini-aprende-tarjeta{position:relative;display:flex;flex-direction:column;gap:8px;margin-top:16px;padding:20px 20px 12px;overflow:hidden;
@@ -138,26 +236,36 @@
   /* Los bloques, a lo ancho de la portada: el mismo borde izquierdo que el
      título de Inicio, la cabecera del sitio y la lista de Ofertas. */
   .escritorio-relato .rel>.ini-bloque,.escritorio-relato .rel>.ini-pie{max-width:none;margin-inline:0}
-  .escritorio-relato .rel-portada.ini-cab{min-height:0;padding:40px 0 48px}
-  .escritorio-relato .ini-cab .rel-radar{height:clamp(320px,calc(100svh - 360px),440px)}
-  .escritorio-relato .rel .ini-cab .rel-radar .inicio-radar{inset:0;height:100%}
-  .escritorio-relato .ini-cab .rel-portada-tit{font-size:clamp(2.5rem,4vw,3.5rem);line-height:1.05}
-  .escritorio-relato .ini-cifras{gap:0 40px;margin-top:28px;padding-top:20px}
-  .escritorio-relato .ini-cifra b{font-size:2.5rem}
-  .escritorio-relato .ini-cifra-fecha b{font-size:1.25rem;line-height:2}
-  .escritorio-relato .ini-cifra span{font-size:.8125rem}
-  .escritorio-relato .ini-cab .rel-aviso{font-size:.875rem}
-  .ini-bloque,.ini-bloque.tk,.ini-bloque.nt{padding:72px 0 40px}
-  .ini-bloque-tit{font-size:2rem}
+  .escritorio-relato .rel-portada.ini-cab{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:clamp(32px,5vw,72px);
+    align-items:start;min-height:0;padding:32px 0 40px;background:none}
+  .escritorio-relato .ini-cab .rel-portada-txt{display:block;grid-column:1;grid-row:1;max-width:none;padding:12px 0 0}
+  .escritorio-relato .ini-cab .rel-radar{grid-column:2;grid-row:1/4;height:auto;margin:0;padding:12px 16px 16px;border-radius:20px}
+  .escritorio-relato .ini-cab .inicio-radar-caja{max-width:min(520px,calc(100svh - 270px));min-width:300px}
+  .escritorio-relato .rel .ini-cab .rel-radar .inicio-radar{position:static;height:auto}
+  .escritorio-relato .ini-hero-botones{display:flex;flex-wrap:wrap;gap:12px;grid-column:1;grid-row:2;margin-top:22px}
+  .escritorio-relato .ini-hero-pie{grid-column:1;grid-row:3}
+  .escritorio-relato .ini-cab .rel-portada-tit{font-size:clamp(2.5rem,3.8vw,3.25rem);line-height:1.05}
+  .ini-solo-movil{display:none}
+  .ini-solo-ancho{display:block}
+  .escritorio-relato .ini-hero-sub{margin-top:14px;font-size:1.0625rem;line-height:1.5}
+  .escritorio-relato .ini-hero-pais{margin-top:20px}
+  .ini-pais-pre{display:inline}
+  .escritorio-relato .ini-cab .ini-hero-botones .rel-cta{order:0;width:auto;min-height:52px;margin:0;padding:0 24px}
+  .escritorio-relato .ini-cta-2{min-height:52px;padding:0 22px;background:var(--ton);color:var(--tx)}
+  .escritorio-relato .ini-cifras{justify-content:flex-start;gap:4px 28px;margin-top:24px;padding:14px 0}
+  .escritorio-relato .ini-cifra{font-size:.9375rem}
+  .escritorio-relato .rel-portada.ini-cab .rel-aviso{order:0;max-width:none;margin-top:6px;font-size:.875rem}
+  .ir-ley button{min-height:36px;padding:0 12px;font-size:.8125rem}
+  .ir-ley-n{font-size:.8125rem}
+  .ini-tres{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+  .ini-of-img{aspect-ratio:16/8}
+  .ini-vias{gap:12px;margin-top:20px}
+  .ini-vias a{flex-direction:row;min-height:56px;font-size:.9375rem}
+  .ini-pasos,.ini-razones{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:16px}
+  .ini-pasos li,.ini-razones li{border-bottom:0}
+  .ini-bloque,.ini-bloque.tk,.ini-bloque.nt{padding:40px 0 24px}
+  .ini-bloque-tit{font-size:1.625rem}
   .ini-bloque-sub{font-size:1.0625rem}
-  .escritorio-relato .ini-ofertas .rel-tarjetas{width:auto;margin:24px 0 0}
-  /* Tres por fila; con 4 o 5 ofertas, todas en una sola fila. */
-  .escritorio-relato .ini-ofertas .rel-tarjetas{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .escritorio-relato .rel .ini-ofertas .rel-tarjetas>li:nth-child(n):nth-child(n){grid-column:auto}
-  .escritorio-relato .ini-ofertas .rel-tarjetas:has(>li:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}
-  .escritorio-relato .ini-ofertas .rel-tarjetas:has(>li:nth-child(5):last-child){grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-  .escritorio-relato .ini-ofertas .rel-tarjetas:has(>li:nth-child(5):last-child) .rel-tarjeta-cuerpo{padding:14px 16px 12px}
-  .escritorio-relato .ini-ofertas .rel-tarjetas:has(>li:nth-child(5):last-child) .rel-tarjeta-nota{font-size:.9375rem}
   .ini-aprende-tarjeta{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:32px;padding:28px 32px}
   .ini-aprende-pasos{grid-row:1/3}
   .ini-aprende-tit{font-size:1.5rem}
@@ -169,19 +277,14 @@
      ni corta la página entre Inicio y el catálogo. */
   .escritorio-relato .ini-pie{display:none}
 }
-@media (max-width:359px){.ini-cifras{gap:0 12px}.ini-cifra b{font-size:1.375rem}.ini-cab .rel-portada-tit{font-size:1.5rem}
-  /* La fecha no crece por debajo de 360 px (la regla de arriba la subía a 22 px). */
-  .ini-cifra-fecha b{font-size:1rem;line-height:1.45}
-  /* Menos hueco entre radar y leyenda: así el radar encoge menos. */
-  :root:not(.escritorio-relato) .ini-cab .rel-radar{gap:12px}}
-/* Pantallas bajas del móvil: radar más pequeño para que el botón se vea. */
-@media (max-height:700px) and (max-width:767px){.ini-cab .rel-radar{height:128px}.ini-cab .rel-portada-tit{font-size:1.5rem}
-  :root:not(.escritorio-relato) .ini-cab .rel-radar{gap:14px}
-  :root:not(.escritorio-relato) .rel .ini-cab .rel-radar .inicio-radar{flex-basis:120px;width:120px}
-  .ir-leyenda{gap:1px}.ir-ley{min-height:0;font-size:.75rem}.ir-ley-n{font-size:.75rem}}
-/* 320 × 568: el titular en tres líneas, para que «Ver las ofertas» quede por
-   encima de la barra de abajo (antes quedaba tapado). */
-@media (max-width:340px) and (max-height:700px){.ini-cab .rel-portada-tit{font-size:1.375rem}}
+/* Tableta: una columna, el radar después del botón. En tres ofertas, una debajo de otra. */
+@media (min-width:768px) and (max-width:1023px){
+  .escritorio-relato .rel-portada.ini-cab{grid-template-columns:minmax(0,1fr);grid-template-rows:auto}
+  .escritorio-relato .ini-cab .rel-radar{grid-column:1;grid-row:3;margin-top:24px}
+  .escritorio-relato .ini-hero-pie{grid-row:4}
+  .ini-tres{gap:12px}
+}
+@media (max-width:359px){.ini-cab .rel-portada-tit{font-size:1.625rem}.ir-ley button{padding:0 7px;gap:4px}}
 
 /* =====================================================================
    Secciones propias: /mercado/, /noticias/ y /aprende/
@@ -303,3 +406,31 @@
   .ini-redes-siguenos-txt{grid-column:1/3;margin:0;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){.ini-redes-post,.ini-redes-red,.ini-redes-post .ini-ver-flecha{transition:none}}
+
+/* Cabecera de Inicio, igual que la de las demás páginas (assets/cabecera-20261223.css; 23/12/2026). */
+.hdr{border-bottom-color:#2C2A27}.hdr-in{min-height:68px;padding-block:0;gap:0}
+.hdr .marca{flex:none;gap:9px}.hdr .wm{white-space:nowrap}.hdr .wm{font-size:1.3125rem}.hdr .mk{width:32px;height:32px}
+.hdr-nav{flex:1;flex-wrap:nowrap;justify-content:flex-start;gap:2px;margin-left:14px}
+.hdr-link{padding:0 11px;font-size:.9375rem}
+.hdr-nav .cb-buscar{margin-left:auto}
+.hdr-nav :is(.cab-pais,.cab-idioma,.hdr-campana){margin:0 0 0 8px}
+.hdr-cuenta{margin-left:4px;padding:0 14px;background:none;font-size:.9375rem;font-weight:600}
+.hdr-nav .cb-menu{margin:0 -8px 0 4px}
+@media (max-width:1279px){.hdr-in{padding-inline:20px}.hdr-nav{margin-left:6px}.hdr-link{padding:0 9px}.hdr-nav .cb-buscar{flex-basis:180px}}
+@media (max-width:1123px){.hdr-nav .cb-buscar{display:none}.hdr-nav .cab-pais{margin-left:auto}.hdr-nav .cb-menu{display:inline-grid}}
+@media (min-width:900px) and (max-width:1023px){.hdr-link{display:inline-flex}}
+@media (max-width:899px){.hdr-link{display:none}}
+@media (min-width:768px) and (max-width:1023px){.hdr .cb-crear{display:none}.hdr .cab-pais-nombre{display:none}.hdr .cab-pais-cod{display:inline}}
+@media (max-width:767px),(max-width:960px) and (max-height:540px) and (hover:none) and (pointer:coarse){
+  .movil-cabecera,body[data-movil-pestana="inicio"] .movil-cabecera{display:block;padding:env(safe-area-inset-top) 16px 0;background:#0B0A0A;border-color:#2C2A27}
+  .movil-cabecera .movil-cabecera-superior{display:flex;align-items:center;gap:6px;min-height:60px;margin:0}
+  .movil-marca{margin-right:auto;gap:8px;font-size:1.125rem;font-weight:700}.movil-marca .mk{width:28px;height:28px}
+  .movil-cabecera-titulo{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important}
+  .movil-cabecera-accion.movil-campana,body[data-movil-pestana="inicio"] .movil-cabecera-accion.movil-campana{margin:0}
+  .movil-cabecera .cab-pais-chip{height:36px;padding:0 10px}.movil-cabecera .cab-pais-nombre{display:none}.movil-cabecera .cab-pais-cod{display:inline}
+  .movil-cabecera .cb-entrar{padding:0 8px}.movil-cabecera .cb-menu{display:inline-grid}
+  .cb-panel{max-height:calc(100dvh - 60px)}
+  /* Con avisos sin leer, la campana ocupa su sitio y la entrada queda en el menú y en Perfil. */
+  .movil-cabecera:has(#movilAvisos:not([hidden])) .movil-entrar{display:none}
+}
+@media (max-width:359px){.movil-cabecera .cab-pais-fl{display:none}}

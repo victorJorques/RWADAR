@@ -128,13 +128,13 @@ test('en Chromium: campana con número (1…9 y 9+), globo de Perfil, diálogo q
   try {
     escenario = { avisos: Array.from({ length: 12 }, (_, i) => aviso(i + 1)) };
     const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { dispositivo: 'Pixel 7', viewport: { width: 390, height: 844 } });
-    await pagina.waitForFunction(() => !document.getElementById('movilAvisos').hidden && document.getElementById('movilAvisosN').textContent === '9+', null, { timeout: 15000 });
+    await pagina.waitForFunction(() => !document.getElementById('btnAvisos').hidden && document.getElementById('btnAvisosN').textContent === '9+', null, { timeout: 15000 });
     const cabecera = await pagina.evaluate(() => {
-      const b = document.getElementById('movilAvisos'), n = document.getElementById('movilAvisosN'), r = b.getBoundingClientRect();
+      const b = document.getElementById('btnAvisos'), n = document.getElementById('btnAvisosN'), r = b.getBoundingClientRect();
       const g = document.getElementById('movilGuardadosBadge');
       return { aria: b.getAttribute('aria-label'), numero: n.textContent, numeroVisible: !n.hidden, ancho: r.width, alto: r.height,
         dentro: r.right <= innerWidth && r.left >= 0, anchoDoc: document.documentElement.scrollWidth, ventana: innerWidth,
-        globo: g.textContent, globoAvisos: g.classList.contains('movil-nav-insignia-avisos'), tab: document.getElementById('movilTabMas').getAttribute('aria-label'),
+        globo: g.textContent, globoAvisos: g.classList.contains('movil-nav-insignia-avisos'), tab: document.querySelector('#cbAbajo [data-cb-ir=perfil]').getAttribute('aria-label'),
         vivo: document.getElementById('avisosAnuncio').getAttribute('aria-live') };
     });
     // La base da como mucho 10 avisos (p_limite 10): 10 sin leer → «9+».
@@ -146,7 +146,7 @@ test('en Chromium: campana con número (1…9 y 9+), globo de Perfil, diálogo q
     assert.equal(cabecera.globo, '9+'); assert.ok(cabecera.globoAvisos); assert.equal(cabecera.tab, 'Perfil, 9+ avisos sin leer');
     assert.equal(cabecera.vivo, 'polite');
     // Blanco sobre el rojo de los globos: WCAG AA (4,5:1) para 11 px en negrita.
-    const contrastes = await pagina.evaluate(f => { const c = new Function('return ' + f)(); return [c('movilAvisosN'), c('movilGuardadosBadge')]; }, contraste.toString());
+    const contrastes = await pagina.evaluate(f => { const c = new Function('return ' + f)(); return [c('btnAvisosN'), c('movilGuardadosBadge')]; }, contraste.toString());
     assert.ok(contrastes.every(c => c >= 4.5), 'contraste de los globos: ' + contrastes.map(c => c.toFixed(2)).join(' y '));
     let r = await rastro();
     assert.deepEqual(r.filter(x => x[0] === 'setAppBadge'), [['setAppBadge', 10]], 'el número del icono va con la campana');
@@ -158,36 +158,24 @@ test('en Chromium: campana con número (1…9 y 9+), globo de Perfil, diálogo q
       await pagina.waitForTimeout(200);
       const barra = await pagina.evaluate(() => {
         const dentro = sel => { const n = document.querySelector(sel); if (!n || getComputedStyle(n).display === 'none') return null; const r = n.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth + 0.5; };
-        const t = document.getElementById('movilCabeceraTitulo').getBoundingClientRect();
-        const i = document.querySelector('.movil-cabecera-idioma'), ri = i && getComputedStyle(i).display !== 'none' ? i.getBoundingClientRect() : null;
-        return { campana: dentro('#movilAvisos'), marca: dentro('.movil-marca'), ayuda: dentro('[data-movil-action="ayuda"]'), titulo: t.width,
+        const i = document.querySelector('.cb-pais-btn'), ri = i && getComputedStyle(i).display !== 'none' ? i.getBoundingClientRect() : null;
+        return { campana: dentro('#btnAvisos'), marca: dentro('.cb-marca'),
           idioma: ri ? (ri.left >= 0 && ri.right <= innerWidth + 0.5 ? Math.round(ri.width) : -1) : 0, anchoDoc: document.documentElement.scrollWidth, ventana: innerWidth };
       });
-      assert.ok(barra.campana && barra.marca && barra.ayuda, ancho + ' px: ' + JSON.stringify(barra));
-      // A 320 px el título ya cedía con «…» antes de la campana (la campana ocupa el sitio de la descarga).
-      // En Inicio (27/11/2026) el sitio del título es el del idioma, «ES | EN», que debe caber entero.
-      assert.ok((barra.titulo >= 30 || barra.idioma >= 88) && barra.anchoDoc <= barra.ventana, ancho + ' px: ' + JSON.stringify(barra));
+      // Cabecera del prototipo (23/12/2026): el logo, la campana y el país.
+      assert.ok(barra.campana && barra.marca, ancho + ' px: ' + JSON.stringify(barra));
+      // El país debe caber entero.
+      assert.ok(barra.idioma >= 60 && barra.anchoDoc <= barra.ventana, ancho + ' px: ' + JSON.stringify(barra));
     }
     await pagina.setViewportSize({ width: 390, height: 844 });
     await pagina.waitForTimeout(200);
-    // La cápsula del idioma va a 3 px del primer icono que se ve, también sin la descarga (iPhone con RWAdar en la
-    // pantalla de inicio, 28/11/2026: dejaba el hueco de la descarga, unos 50 px).
-    for (const sinDescarga of [false, true]) {
-      const hueco = await pagina.evaluate(sin => {
-        const d = document.querySelector('.movil-descarga');
-        if (sin) { d.style.display = 'none'; d.hidden = true; }
-        const visibles = ['.movil-descarga', '#movilAvisos', '[data-movil-action="ayuda"]'].map(x => document.querySelector(x))
-          .filter(n => n && getComputedStyle(n).display !== 'none').map(n => n.getBoundingClientRect().left);
-        const h = Math.round(Math.min(...visibles) - document.querySelector('.movil-cabecera-idioma').getBoundingClientRect().right);
-        if (sin) { d.style.display = ''; d.hidden = false; }
-        return h;
-      }, sinDescarga);
-      assert.equal(hueco, 3, `cápsula del idioma a 3 px de los iconos${sinDescarga ? ' sin la descarga' : ''}`);
-    }
+    // El país va a la derecha de la campana, sin pisarla.
+    assert.ok(await pagina.evaluate(() => document.querySelector('.cb-pais-btn').getBoundingClientRect().left -
+      document.getElementById('btnAvisos').getBoundingClientRect().right) >= 4);
 
     // Al tocarla se abre la bandeja con los nuevos marcados y la baja a la vista.
     // Abrirla ya es verlos (como un chat de WhatsApp): el número baja a 0.
-    await pagina.click('#movilAvisos');
+    await pagina.click('#btnAvisos');
     await pagina.waitForSelector('#avisosDialogo[open] #avisosDialogoLista li', { timeout: 10000 });
     const dialogo = await pagina.evaluate(() => {
       const d = document.getElementById('avisosDialogo');
@@ -218,8 +206,8 @@ test('en Chromium: campana con número (1…9 y 9+), globo de Perfil, diálogo q
     const alFinal = await aLaVista();
     assert.ok(alFinal.lista > 0 && alFinal.baja && alFinal.gestionar, 'con la lista al final, la baja sigue a la vista: ' + JSON.stringify(alFinal));
     await pagina.evaluate(() => { document.querySelector('#avisosDialogo .avisos-dialogo-cuerpo').scrollTop = 0; });
-    await pagina.waitForFunction(() => document.getElementById('movilAvisosN').hidden, null, { timeout: 5000 });
-    const tras = await pagina.evaluate(uid => ({ aria: document.getElementById('movilAvisos').getAttribute('aria-label'),
+    await pagina.waitForFunction(() => document.getElementById('btnAvisosN').hidden, null, { timeout: 5000 });
+    const tras = await pagina.evaluate(uid => ({ aria: document.getElementById('btnAvisos').getAttribute('aria-label'),
       nuevos: document.querySelectorAll('#avisosDialogo li.nuevo').length,
       guardado: JSON.parse(localStorage.getItem('rwadar.avisos.leidos.v1:' + uid) || '[]').length,
       globo: document.getElementById('movilGuardadosBadge').hidden }), USUARIO_PRUEBA.id);
@@ -229,7 +217,7 @@ test('en Chromium: campana con número (1…9 y 9+), globo de Perfil, diálogo q
     assert.ok(r.some(x => x[0] === 'sw' && x[1] === 'avisos-vistos'), 'el service worker pone su contador a 0');
     await captura(pagina, 'campana-leidos-390.png');
     await pagina.keyboard.press('Escape');
-    await pagina.click('#movilAvisos');
+    await pagina.click('#btnAvisos');
     await pagina.waitForSelector('#avisosDialogo[open] #avisosDialogoLista li', { timeout: 10000 });
     assert.equal(await pagina.evaluate(() => document.querySelectorAll('#avisosDialogo li.nuevo').length), 0, 'al volver a abrirla ya están leídos');
     // «Notificaciones y avisos en Perfil» lleva a la baja.
@@ -240,18 +228,18 @@ test('en Chromium: campana con número (1…9 y 9+), globo de Perfil, diálogo q
     // Lo leído se recuerda en este navegador; un aviso nuevo enseña «1».
     escenario.avisos = [aviso(0), ...escenario.avisos];
     await pagina.reload({ waitUntil: 'load' });
-    await pagina.waitForFunction(() => !document.getElementById('movilAvisosN').hidden, null, { timeout: 15000 });
-    assert.equal(await pagina.textContent('#movilAvisosN'), '1');
-    assert.equal(await pagina.getAttribute('#movilAvisos', 'aria-label'), 'Avisos, 1 sin leer');
-    assert.equal(await pagina.getAttribute('#movilTabMas', 'aria-label'), 'Perfil, 1 aviso sin leer', 'en singular');
+    await pagina.waitForFunction(() => !document.getElementById('btnAvisosN').hidden, null, { timeout: 15000 });
+    assert.equal(await pagina.textContent('#btnAvisosN'), '1');
+    assert.equal(await pagina.getAttribute('#btnAvisos', 'aria-label'), 'Avisos, 1 sin leer');
+    assert.equal(await pagina.getAttribute('#cbAbajo [data-cb-ir=perfil]', 'aria-label'), 'Perfil, 1 aviso sin leer', 'en singular');
     assert.deepEqual((await rastro()).filter(x => x[0] === 'setAppBadge'), [['setAppBadge', 1]]);
     await captura(pagina, 'campana-1-390.png');
 
     // En inglés: la etiqueta con número y el diálogo, traducidos.
     await pagina.evaluate(() => RWAdarIdioma.cambiarIdioma('en'));
-    await pagina.waitForFunction(() => document.getElementById('movilAvisos').getAttribute('aria-label') === 'Notices, 1 unread', null, { timeout: 5000 });
-    assert.equal(await pagina.getAttribute('#movilTabMas', 'aria-label'), 'Profile, 1 unread notice');
-    await pagina.click('#movilAvisos');
+    await pagina.waitForFunction(() => document.getElementById('btnAvisos').getAttribute('aria-label') === 'Notices, 1 unread', null, { timeout: 5000 });
+    assert.equal(await pagina.getAttribute('#cbAbajo [data-cb-ir=perfil]', 'aria-label'), 'Profile, 1 unread notice');
+    await pagina.click('#btnAvisos');
     await pagina.waitForSelector('#avisosDialogo[open]');
     await pagina.waitForTimeout(300);
     assert.equal(await pagina.textContent('#avisosDialogoTit'), 'Your notices');
@@ -268,7 +256,7 @@ test('en Chromium: campana con número (1…9 y 9+), globo de Perfil, diálogo q
     escenario.avisos = [aviso(4), aviso(5)];
     const notificacion = await abrir(navegador, local, { dispositivo: 'Pixel 7', viewport: { width: 390, height: 844 }, ruta: '/?avisos=1#emisiones' });
     await notificacion.pagina.waitForSelector('#avisosDialogo[open] #avisosDialogoLista li', { timeout: 15000 });
-    await notificacion.pagina.waitForFunction(() => document.getElementById('movilAvisosN').hidden, null, { timeout: 5000 });
+    await notificacion.pagina.waitForFunction(() => document.getElementById('btnAvisosN').hidden, null, { timeout: 5000 });
     const desdeAviso = await notificacion.pagina.evaluate(() => ({ direccion: location.pathname + location.search + location.hash,
       baja: document.getElementById('avisosDialogoBaja').textContent, nuevos: document.querySelectorAll('#avisosDialogo li.nuevo').length }));
     assert.deepEqual(desdeAviso, { direccion: '/#emisiones', baja: BAJA, nuevos: 2 });
@@ -285,7 +273,7 @@ test('en Chromium: campana con número (1…9 y 9+), globo de Perfil, diálogo q
     await escritorio.pagina.waitForFunction(() => document.getElementById('btnAvisosN').textContent === '3', null, { timeout: 15000 });
     const hdr = await escritorio.pagina.evaluate(() => { const b = document.getElementById('btnAvisos'), r = b.getBoundingClientRect();
       return { visible: r.width > 0 && getComputedStyle(b).display !== 'none', aria: b.getAttribute('aria-label'), alto: r.height,
-        unaLinea: document.querySelector('.hdr-nav').getBoundingClientRect().height <= 48 }; });
+        unaLinea: document.querySelector('.cb-nav').getBoundingClientRect().height <= 48 }; });
     assert.deepEqual(hdr, { visible: true, aria: 'Avisos, 3 sin leer', alto: 44, unaLinea: true });
     // Redonda y oscura, como el «?» de la barra del móvil (21/11/2026).
     assert.ok(await escritorio.pagina.evaluate(() => parseFloat(getComputedStyle(document.getElementById('btnAvisos')).borderRadius) >= 22), 'campana redonda');
@@ -324,7 +312,7 @@ test('en Chromium: «Notificaciones en este móvil» en Android, en el mismo toq
   try {
     escenario = { avisos: [aviso(1)], estado: ESTADO };
     const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { dispositivo: 'Pixel 7', viewport: { width: 390, height: 844 } });
-    await pagina.click('#movilTabMas');
+    await pagina.click('#cbAbajo [data-cb-ir=perfil]');
     await pagina.waitForFunction(() => { const b = document.getElementById('perfilPushActivar'); return b && !b.hidden && !b.disabled; }, null, { timeout: 15000 });
     await pagina.locator('#perfilPush').scrollIntoViewIfNeeded();
     const antes = await pagina.evaluate(() => ({ tit: document.getElementById('perfilPushTit').textContent, estado: document.getElementById('perfilPushEstado').textContent,
@@ -364,12 +352,12 @@ test('en Chromium: «Notificaciones en este móvil» en Android, en el mismo toq
     assert.deepEqual(await quien(), { visible: true, texto: QUIEN_WEB, enlace: '/privacidad#garantias-push', junto: true }, 'también junto a «Desactivar»');
     await captura(pagina, 'perfil-avisos-activadas-390.png');
     // Con las notificaciones activadas, la campana ya no dice que este móvil no las recibe.
-    await pagina.click('#movilAvisos');
+    await pagina.click('#btnAvisos');
     await pagina.waitForSelector('#avisosDialogo[open]', { timeout: 10000 });
     assert.equal(await pagina.evaluate(() => document.getElementById('avisosDialogoFalta').hidden), true, 'activadas: sin el aviso de que no llegan');
     await pagina.click('#avisosDialogo [data-cerrar-avisos]');
     await pagina.waitForFunction(() => !document.getElementById('avisosDialogo').open, null, { timeout: 10000 });
-    await pagina.click('[data-movil-tab="cuenta"]');
+    await pagina.click('#cbAbajo [data-cb-ir=perfil]');
 
     // Desactivar: la base y el navegador.
     await pagina.click('#perfilPushDesactivar');
@@ -419,7 +407,7 @@ test('en Chromium: estados claros (denegadas, todavía no disponibles, falta el 
     for (const caso of casos) {
       escenario = { avisos: [], estado: caso.estado };
       const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { dispositivo: 'Pixel 7', viewport: { width: 390, height: 844 }, cfg: caso.cfg });
-      await pagina.click('#movilTabMas');
+      await pagina.click('#cbAbajo [data-cb-ir=perfil]');
       await esperarTexto(pagina, caso.espera);
       const e = await estadoPush(pagina);
       assert.equal(e.activar, caso.activar, caso.nombre);
@@ -432,7 +420,7 @@ test('en Chromium: estados claros (denegadas, todavía no disponibles, falta el 
     {
       const antes = rpc(local, 'registrar_aviso_webpush').length;
       const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { dispositivo: 'iPhone 13', viewport: { width: 390, height: 844 }, cfg: { standalone: true } });
-      await pagina.click('#movilTabMas');
+      await pagina.click('#cbAbajo [data-cb-ir=perfil]');
       await pagina.waitForFunction(() => { const b = document.getElementById('perfilPushActivar'); return b && !b.hidden && !b.disabled; }, null, { timeout: 15000 });
       await pagina.locator('#perfilPush').scrollIntoViewIfNeeded();
       await captura(pagina, 'perfil-avisos-iphone-envio-apagado-390.png');
@@ -449,7 +437,7 @@ test('en Chromium: estados claros (denegadas, todavía no disponibles, falta el 
     {
       const registradas = rpc(local, 'registrar_aviso_webpush').length;
       const { contexto, pagina, rastro } = await abrir(navegador, local, { dispositivo: 'Pixel 7', viewport: { width: 390, height: 844 } });
-      await pagina.click('#movilTabMas');
+      await pagina.click('#cbAbajo [data-cb-ir=perfil]');
       await esperarTexto(pagina, /^Las notificaciones en este móvil todavía no están disponibles; te lo diremos aquí cuando empecemos a enviarlas\./);
       assert.equal((await estadoPush(pagina)).activar, 'bloqueado');
       assert.equal((await rastro()).some(x => x[0] === 'requestPermission' || x[0] === 'subscribe'), false);
@@ -470,7 +458,7 @@ test('en Chromium: estados claros (denegadas, todavía no disponibles, falta el 
       escenario = { avisos: [], estado: caso.estado, registrado: true };
       const antes = { mi: rpc(local, 'mi_aviso_webpush_registrado').length, registrar: rpc(local, 'registrar_aviso_webpush').length };
       const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { dispositivo: 'Pixel 7', viewport: { width: 390, height: 844 }, cfg: { permiso: 'granted', suscrito: true } });
-      await pagina.click('#movilTabMas');
+      await pagina.click('#cbAbajo [data-cb-ir=perfil]');
       await esperarTexto(pagina, caso.espera);
       await pagina.waitForTimeout(300);
       const e = await estadoPush(pagina);
@@ -488,7 +476,7 @@ test('en Chromium: estados claros (denegadas, todavía no disponibles, falta el 
     // iPhone sin la web en la pantalla de inicio: tres pasos y el diálogo de siempre; no se pide nada.
     escenario = { avisos: [aviso(1)], estado: ESTADO };
     const iphone = await abrir(navegador, local, { dispositivo: 'iPhone 13', viewport: { width: 390, height: 844 } });
-    await iphone.pagina.click('#movilTabMas');
+    await iphone.pagina.click('#cbAbajo [data-cb-ir=perfil]');
     await esperarTexto(iphone.pagina, /^En iPhone y iPad las notificaciones solo funcionan con RWAdar en la pantalla de inicio/);
     await iphone.pagina.locator('#perfilPush').scrollIntoViewIfNeeded();
     const ios = await iphone.pagina.evaluate(() => ({ pasos: [...document.querySelectorAll('#perfilPushPasos li')].map(li => li.textContent),
@@ -507,7 +495,7 @@ test('en Chromium: estados claros (denegadas, todavía no disponibles, falta el 
 
     // El mismo iPhone con RWAdar en la pantalla de inicio: ya se puede activar.
     const instalada = await abrir(navegador, local, { dispositivo: 'iPhone 13', viewport: { width: 390, height: 844 }, cfg: { standalone: true } });
-    await instalada.pagina.click('#movilTabMas');
+    await instalada.pagina.click('#cbAbajo [data-cb-ir=perfil]');
     await instalada.pagina.waitForFunction(() => { const b = document.getElementById('perfilPushActivar'); return b && !b.hidden && !b.disabled; }, null, { timeout: 15000 });
     assert.equal(await instalada.pagina.evaluate(() => document.getElementById('perfilPushPasos').hidden), true);
     await instalada.contexto.close();

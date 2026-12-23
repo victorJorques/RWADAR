@@ -150,8 +150,9 @@ for(const [nombre,contenido] of salidas){
       if(/src=/.test(match[1])) continue;
       assert(/application\/ld\+json/.test(match[1]));
       const ld=JSON.parse(match[2]);
-      assert.equal(ld['@type'],'WebPage');
-      assert(!/"@type":"(?:Offer|Product|AggregateRating)"|"price"/.test(match[2]));
+      // Fichas: WebPage. Las páginas editoriales (guías, preguntas, listados por país) llevan su tipo; nunca de venta.
+      assert((nombre.includes('ofertas/')||nombre.includes('plataformas/')?['WebPage']:['WebPage','Article','CollectionPage','FAQPage']).includes(ld['@type']),nombre+' '+ld['@type']);
+      assert(!/"@type":"(?:Offer|Product|AggregateRating|Review)"|"price"/.test(match[2]));
       assert.equal(ld.url,'https://rwadar.app'+ruta);
     }
     assert(!/https?:\/\/claude\.ai/.test(contenido));
@@ -175,7 +176,7 @@ verificar('la ficha abierta reevalúa la caducidad al volver y sin HTML de la fu
   const codigo=fs.readFileSync(path.join(raiz,'rwadar-site/assets/ficha-pagina-20261022.js'),'utf8');
   const campos=Object.fromEntries(['minimo','accesoEspana','salida','costes','estado'].map(n=>[n,{textContent:'',appendChild(){}}]));
   const oferta=leerCatalogo().ofertas.find(o=>o.slug==='spiko-letras-del-tesoro-euro');
-  const pagina={dataset:{oferta:JSON.stringify(oferta)},querySelector:selector=>campos[selector.match(/"([^"]+)"/)[1]]};
+  const pagina={dataset:{oferta:JSON.stringify(oferta)},querySelector:selector=>campos[selector.match(/"([^"]+)"/)?.[1]] || null};
   let volver,intervalo,reloj=new Date('2026-10-21T12:00:00Z');
   const api=require('./rwadar-movil/lib/ficha-editorial');
   const contexto={globalThis:{RWAdarFichaEditorial:{resumenOferta:o=>api.resumenOferta(o,[],reloj)}},
@@ -192,9 +193,9 @@ verificar('escape y enlaces bloquean inyección, credenciales y artefactos priva
   assert.equal(esc('<img src=x onerror="x">'), '&lt;img src=x onerror=&quot;x&quot;&gt;');
   for(const u of ['javascript:alert(1)','https://u:p@example.com','https://claude.ai/code/artifact/x'])assert.equal(enlace(u),null);
 });
-verificar('la ficha fija enseña «Transparencia: lo que hemos comprobado» sin notas ni recomendación',()=>{
+verificar('la ficha fija enseña «Lo que hemos comprobado» sin notas ni recomendación',()=>{
   const pagina=salidas.get('ofertas/robinhood-classic-stock-tokens.html');
-  assert(pagina.includes('<h2 id="transparencia">Transparencia: lo que hemos comprobado</h2>'));
+  assert(pagina.includes('<h2 id="transparencia">Lo que hemos comprobado</h2>'));
   assert(pagina.includes('Es una comprobación de la documentación, no una recomendación de inversión.'));
   assert.equal((pagina.match(/<li data-cumple="(?:si|no)">/g)||[]).length,5);
   assert(/<p data-campo="vigencia"[^>]*>Se comprueba al abrir la página/.test(pagina));
@@ -205,21 +206,21 @@ verificar('la ficha fija enseña «Transparencia: lo que hemos comprobado» sin 
   const otroDia=structuredClone(catalogo);
   otroDia.ofertas.find(o=>o.slug==='robinhood-classic-stock-tokens').verificadaEl='2026-11-25';
   const sinPuntos=construirSalidas({catalogo:otroDia}).get('ofertas/robinhood-classic-stock-tokens.html');
-  assert(sinPuntos.includes('Transparencia: lo que hemos comprobado')&&!sinPuntos.includes('Datos comprobados a favor'));
+  assert(sinPuntos.includes('Lo que hemos comprobado')&&!sinPuntos.includes('Datos comprobados a favor'));
 });
 // Revisión legal 06/11/2026, punto 5.3: «Datos comprobados a favor» en vez de «Puntos fuertes»,
-// y «Ver oferta en X» solo donde «Se contrata hoy desde España» Y «supervisada» son «Sí».
+// y «Ver en la plataforma oficial» (hasta el 23/12/2026, «Ver oferta en X») solo donde «Se contrata hoy desde España» Y «supervisada» son «Sí».
 verificar('revisión legal 5.3: sin «Puntos fuertes» y el botón al proveedor según si se contrata hoy desde España y si la entidad está supervisada',()=>{
   for(const [nombre,contenido] of salidas)if(nombre.endsWith('.html'))assert(!/Puntos fuertes/i.test(contenido),nombre);
   const botones={};
   for(const o of catalogo.ofertas){
     const html=salidas.get('ofertas/'+o.slug+'.html');
-    const boton=[...html.matchAll(/<a class="boton"[^>]*data-campo="botonProveedor">([^<]*)<\/a>/g)].map(m=>m[1]);
+    const boton=[...html.matchAll(/<a\b[^>]*data-campo="botonProveedor">([^<]*)<\/a>/g)].map(m=>m[1]);
     assert.equal(boton.length,1,o.slug);
     const si=/<li data-cumple="si"><strong><span class="comprobacion-marca">✓ Sí<\/span> Se contrata hoy desde España/.test(html)&&
       /<li data-cumple="si"><strong><span class="comprobacion-marca">✓ Sí<\/span> Referencia España: autorizada/.test(html);
-    assert.equal(boton[0],si?'Ver oferta en '+esc(o.plataformaNombre)+' ↗':'Ir a la web del proveedor (sales de RWAdar) ↗',o.slug);
-    if(o.disponibleEs!==true)assert(!si&&!html.includes('Ver oferta en'),o.slug+': no consta que se contrate desde España');
+    assert.equal(boton[0],si?'Ver en la plataforma oficial ↗':'Ir a la web del proveedor (sales de RWAdar) ↗',o.slug);
+    if(o.disponibleEs!==true)assert(!si&&!html.includes('Ver en la plataforma oficial'),o.slug+': no consta que se contrate desde España');
     // Después de los avisos y de «Antes de invertir».
     assert(html.indexOf('data-campo="botonProveedor"')>html.indexOf('id="riesgos"'),o.slug);
     if(html.includes('id="avisos"'))assert(html.indexOf('data-campo="botonProveedor"')>html.indexOf('id="avisos"'),o.slug);
@@ -227,17 +228,17 @@ verificar('revisión legal 5.3: sin «Puntos fuertes» y el botón al proveedor 
   }
   assert.equal(botones.mtbill,'Ir a la web del proveedor (sales de RWAdar) ↗');
   assert.equal(botones['boss-info'],'Ir a la web del proveedor (sales de RWAdar) ↗');
-  assert.equal(botones['robinhood-classic-stock-tokens'],'Ver oferta en Robinhood Europe ↗');
-  // Se contratan desde España, pero quien las vende no está supervisado: tampoco «Ver oferta en».
+  assert.equal(botones['robinhood-classic-stock-tokens'],'Ver en la plataforma oficial ↗');
+  // Se contratan desde España, pero quien las vende no está supervisado: tampoco «Ver en la plataforma oficial».
   assert.equal(botones.aktionariat,'Ir a la web del proveedor (sales de RWAdar) ↗');
   assert.equal(botones['prosegur-digital-gold'],'Ir a la web del proveedor (sales de RWAdar) ↗');
-  assert(Object.entries(botones).filter(([,b])=>b.startsWith('Ver oferta en')).every(([slug])=>TRANSPARENCIA_FICHAS.ofertas[slug]?.supervisada?.cumple===true),
-    'solo las supervisadas dicen «Ver oferta en»');
-  // Un catálogo donde la fuente no dice que se contrate desde España tampoco dice «Ver oferta en».
+  assert(Object.entries(botones).filter(([,b])=>b.startsWith('Ver en la plataforma oficial')).every(([slug])=>TRANSPARENCIA_FICHAS.ofertas[slug]?.supervisada?.cumple===true),
+    'solo las supervisadas dicen «Ver en la plataforma oficial»');
+  // Un catálogo donde la fuente no dice que se contrate desde España tampoco dice «Ver en la plataforma oficial».
   const sinEspana=structuredClone(catalogo);
   for(const o of sinEspana.ofertas)o.disponibleEs=null;
   const otras=construirSalidas({catalogo:sinEspana});
-  for(const o of sinEspana.ofertas)assert(!otras.get('ofertas/'+o.slug+'.html').includes('Ver oferta en'),o.slug);
+  for(const o of sinEspana.ofertas)assert(!otras.get('ofertas/'+o.slug+'.html').includes('Ver en la plataforma oficial'),o.slug);
 });
 // Corrección (03/11): la página fija enlaza la fuente de cada comprobación, con la misma fecha que la ficha
 // de la web, y lo que escribe RWAdar se traduce (class="ui"); solo transparencia.json y el catálogo van como fuente.
@@ -257,9 +258,9 @@ verificar('con la revisión vencida la página fija deja de afirmar que se contr
   const fila=()=>{const marca={textContent:'✓ Sí'};return {dataset:{cumple:'si'},marca,querySelector:()=>marca};};
   const filas={contratable:fila(),minimoSalida:fila(),vigencia:fila()};
   const campos=Object.fromEntries(Object.entries(filas).map(([n,f])=>[n,{textContent:'',parentElement:f,appendChild(){}}]));
-  campos.botonProveedor={textContent:'Ver oferta en Robinhood Europe ↗'};
+  campos.botonProveedor={textContent:'Ver en la plataforma oficial ↗'};
   const oferta=catalogo.ofertas.find(o=>o.slug==='robinhood-classic-stock-tokens');
-  const pagina={dataset:{oferta:JSON.stringify(oferta)},querySelector:selector=>campos[selector.match(/"([^"]+)"/)[1]]};
+  const pagina={dataset:{oferta:JSON.stringify(oferta)},querySelector:selector=>campos[selector.match(/"([^"]+)"/)?.[1]] || null};
   let volver,reloj=new Date(oferta.verificadaEl+'T12:00:00Z');
   const api=require('./rwadar-movil/lib/ficha-editorial');
   const contexto={globalThis:{RWAdarFichaEditorial:{resumenOferta:o=>api.resumenOferta(o,catalogo.plataformas,reloj)}},
@@ -267,7 +268,7 @@ verificar('con la revisión vencida la página fija deja de afirmar que se contr
     window:{setInterval:()=>{}}};
   vm.runInNewContext(codigo,contexto,{timeout:1000});
   assert.equal(filas.contratable.dataset.cumple,'si');assert.equal(filas.minimoSalida.dataset.cumple,'si');assert.equal(filas.vigencia.dataset.cumple,'si');
-  assert.equal(campos.botonProveedor.textContent,'Ver oferta en Robinhood Europe ↗');
+  assert.equal(campos.botonProveedor.textContent,'Ver en la plataforma oficial ↗');
   reloj=new Date(Date.parse(oferta.verificadaEl+'T12:00:00Z')+(oferta.vigenciaDias+2)*864e5);volver(); // pasada su vigencia (15 días o más desde el 01/12/2026)
   for(const n of ['contratable','minimoSalida','vigencia']){assert.equal(filas[n].dataset.cumple,'no',n);assert.equal(filas[n].marca.textContent,'✗ No',n);}
   assert.match(campos.contratable.textContent,/^Pendiente de volver a comprobar: la revisión semanal ha caducado\.$/);
@@ -301,7 +302,7 @@ verificar('las consultas técnicas (API o JSON) no se enlazan en las páginas fi
   // ficha-pagina (al abrir la página): la referencia que es una API sale como texto, la otra como enlace.
   const codigo=fs.readFileSync(path.join(raiz,'rwadar-site/assets/ficha-pagina-20261022.js'),'utf8');
   const hijos=[],campos={minimo:{textContent:'',appendChild:n=>hijos.push(n)}};
-  const pagina={dataset:{oferta:'{}'},querySelector:selector=>campos[selector.match(/"([^"]+)"/)[1]]};
+  const pagina={dataset:{oferta:'{}'},querySelector:selector=>campos[selector.match(/"([^"]+)"/)?.[1]] || null};
   const resumen={minimo:{texto:'1 €',referencias:[{fuente:'https://x.com/api/precio',fechaConsulta:'2026-11-03',etiqueta:'Precio'},
     {fuente:'https://x.com/folleto.pdf',fechaConsulta:'2026-11-02',etiqueta:'Folleto'}]}};
   vm.runInNewContext(codigo,{URL,globalThis:{RWAdarFichaEditorial:{resumenOferta:()=>resumen}},
@@ -336,7 +337,7 @@ verificar('la característica «Qué se adquiere» sale una vez: en su fila con 
   let filas=0;
   for(const o of catalogo.ofertas){
     const html=salidas.get('ofertas/'+o.slug+'.html');
-    const intro=(html.match(/<p class="intro"[^>]*>([\s\S]*?)<\/p>/)||[])[1]||'';
+    const intro=(html.match(/<h2 id="que">[\s\S]*?<div class="x-sec-in"><p[^>]*>([\s\S]*?)<\/p>/)||[])[1]||'';
     const fila=[...html.matchAll(/<dt>Qué se adquiere<\/dt><dd[^>]*>([\s\S]*?)<\/dd>/g)].map(m=>m[1]);
     assert((intro.match(/Qué se adquiere:/g)||[]).length+fila.length<=1,o.slug);
     if(fila.length){filas++;assert(/[.!?…]$/.test(fila[0]),o.slug);assert(intro.trim(),o.slug);}
@@ -351,12 +352,15 @@ verificar('fichas en inglés: completas, en su lista, con hreflang en los dos se
   const lista=[...salidas.keys()].filter(n=>n.startsWith('en/')).sort();
   assert.deepEqual(en.leerManifiesto(),lista,'rwadar-fichas-en-manifiesto.json al día (node rwadar-fichas.js)');
   for(const nombre of lista){
-    const html=salidas.get(nombre),es=salidas.get(nombre.slice(3)),ruta=en.rutaPublica(nombre.slice(3));
+    // La única página con dirección propia en inglés es la de países (/paises/ ↔ /en/tokenised-assets-by-country/).
+    const paises=nombre==='en/tokenised-assets-by-country/index.html',enEspanol=paises?'paises/index.html':nombre.slice(3);
+    const html=salidas.get(nombre),es=salidas.get(enEspanol),ruta=en.rutaPublica(enEspanol),rutaEn=paises?'/en/tokenised-assets-by-country/':'/en'+ruta;
     assert(html.startsWith('<!doctype html>\n<html lang="en">'),nombre);
-    assert(html.includes('<link rel="canonical" href="https://rwadar.app/en'+ruta+'">'),nombre);
+    assert(html.includes('<link rel="canonical" href="https://rwadar.app'+rutaEn+'">'),nombre);
     assert(!/idioma(?:-previo|-web)?-\d+\.js/.test(html)&&!html.includes('data-idioma-fuente="es"'),nombre);
-    assert(html.includes('hreflang="es" lang="es">Leer en español</a>'),nombre);
-    assert(es.includes('<link rel="alternate" hreflang="en" href="https://rwadar.app/en'+ruta+'">'),nombre);
+    // Desde el 23/12/2026 se vuelve al español con el botón ES de la cabecera.
+    assert(html.includes('<a href="'+ruta+'" hreflang="es" lang="es" translate="no" aria-label="Español">ES</a>'),nombre);
+    assert(es.includes('<link rel="alternate" hreflang="en" href="https://rwadar.app'+rutaEn+'">'),nombre);
   }
   // Una frase sin traducir deja la página sin versión en inglés (nunca a medias).
   const t=en.crearTraductor({});

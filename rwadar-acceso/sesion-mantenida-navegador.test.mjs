@@ -25,7 +25,7 @@ function formulario() {
     if (!id && !vista) continue;
     const elemento = { value: '', checked: /\bchecked\b/.test(atributos), disabled: false, textContent: '',
       hidden: /\bhidden\b/.test(atributos), dataset: { vista }, eventos: {},
-      addEventListener(tipo, ejecutar) { this.eventos[tipo] = ejecutar; },
+      setAttribute(n, v) { this[n] = v; }, addEventListener(tipo, ejecutar) { this.eventos[tipo] = ejecutar; },
       reportValidity() { return true; }, focus() {}, closest: () => null };
     if (id) elementos.set(id, elemento);
     if (tag === 'button' && vista) botones.push(elemento);

@@ -199,6 +199,8 @@
         marca.hidden = false;
       }
     });
+    for (const paso of document.querySelectorAll('[data-academy-paso]'))
+      paso.classList.toggle('hecha', estado.leidas.includes(paso.getAttribute('data-academy-paso')));
     const progreso = document.querySelector('[data-academy-progreso]');
     const barra = progreso && progreso.querySelector('progress');
     const numero = document.querySelector('[data-academy-progreso-n]');

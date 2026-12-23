@@ -37,6 +37,9 @@
 !/rwadar-novedades-producto.js
 !/rwadar-fichas.js
 !/rwadar-fichas-manifiesto.js
+# Páginas de contenido y cabecera, pie y barra únicos (23/12/2026)
+!/rwadar-paginas.js
+!/rwadar-cabecera.js
 # Fichas en inglés (/en/, 06/12/2026)
 !/rwadar-fichas-en.js
 !/rwadar-fichas-en.json

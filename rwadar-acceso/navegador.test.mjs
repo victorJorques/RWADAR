@@ -16,19 +16,26 @@ test('favoritos web quedan separados por UUID sin importar la clave anónima ant
   assert.equal(f.total(),0);f.alternar('ofertas','solo-b');
   uid='11111111-1111-4111-8111-111111111111';handlers['rwadar:sesion']();
   assert.equal(f.lista('ofertas').join(','),'solo-a');
-  uid=null;handlers['rwadar:sesion']();assert.equal(f.total(),0);assert.equal(f.alternar('ofertas','nunca'),false);
+  // Sin sesión (23/12/2026) también se guarda, en una clave aparte que no enseña lo de ninguna cuenta…
+  uid=null;handlers['rwadar:sesion']();assert.equal(f.total(),0);assert.equal(f.alternar('ofertas','de-invitado'),true);
+  assert.equal(f.lista('ofertas').join(','),'de-invitado');
+  assert.deepEqual(JSON.parse(saved.get('rwadar.favoritos.v1:invitado')).ofertas,['de-invitado']);
+  // … y al entrar pasa a esa cuenta, junto a lo que ya tenía, y se borra la de invitado.
+  uid='22222222-2222-4222-8222-222222222222';handlers['rwadar:sesion']();
+  assert.deepEqual([...f.lista('ofertas')].sort(),['de-invitado','solo-b']);assert.equal(saved.has('rwadar.favoritos.v1:invitado'),false);
+  uid='11111111-1111-4111-8111-111111111111';handlers['rwadar:sesion']();assert.equal(f.lista('ofertas').join(','),'solo-a');
 });
 const bridge=fs.readFileSync(new URL('../rwadar-site/assets/acceso-privado.js',import.meta.url),'utf8');
-test('Guardar como invitado pide cuenta sin cambiar favoritos ni afirmar un guardado',()=>{
+test('Guardar como invitado guarda en este navegador sin mandar a crear la cuenta',()=>{
   let click,entradas=0,guardados=0,avisos=0;
   const inicio=web.indexOf("if(typeof document!=='undefined'&&document.addEventListener&&typeof fetch!=='undefined')");
   const handler=web.slice(inicio,web.indexOf('/* favoritos-locales:fin */',inicio));
   const context=vm.createContext({window:{RWADAR_ACCESO:{usuario:()=>null,entrar:()=>{entradas++;}}},
-    document:{addEventListener:(_,handler)=>{click=handler;}},fetch(){},
-    Favoritos:{alternar(){guardados++;}},avisar(){avisos++;}});
+    document:{addEventListener:(_,handler)=>{click=handler;},querySelectorAll:()=>[],getElementById:()=>null},fetch(){},
+    Favoritos:{alternar(){guardados++;return true;}},avisar(){avisos++;}});
   vm.runInContext(handler,context);
   click({target:{closest:()=>({dataset:{guardarOferta:'ejemplo'}})},preventDefault(){}});
-  assert.equal(entradas,1);assert.equal(guardados,0);assert.equal(avisos,0);
+  assert.equal(entradas,0);assert.equal(guardados,1);
 });
 function entornoBridge(fetch) {
   let borrados=0;const destinos=[],storage=new Map();

@@ -151,7 +151,8 @@
     }
     const aviso=document.createElement('span');aviso.dataset.idiomaAviso='';aviso.hidden=true;aviso.setAttribute('role','status');barra.appendChild(aviso);
     const lugar=document.querySelector('[data-selector-idioma]');
-    if(lugar)lugar.appendChild(barra);else document.body.insertBefore(barra,document.body.firstChild);
+    // Con la interfaz del 23/12/2026 el idioma está en el pie y en Perfil: la barra solo sale donde no haya botones.
+    if(lugar)lugar.appendChild(barra);else if(document.querySelector('[data-elegir-idioma]')){aviso.className='x-idioma-aviso';document.body.appendChild(aviso);}else document.body.insertBefore(barra,document.body.firstChild);
     idioma.suscribirIdioma(actualizar);
     // Botones de idioma de la página (cabecera e Inicio, 27/11/2026): los de la barra ya llevan el suyo.
     document.addEventListener('click',ev=>{
