@@ -25,6 +25,7 @@
 const fs = require('fs');
 const path = require('path');
 const { ingles } = require('./rwadar-movil/lib/idioma.js');
+const { resumenOferta, rotuloReferencia } = require('./rwadar-movil/lib/ficha-editorial.js');
 
 const RAIZ = __dirname;
 const ORIGEN = 'https://rwadar.app';
@@ -71,9 +72,49 @@ function crearTraductor(traducciones = fs.existsSync(TRADUCCIONES) ? JSON.parse(
     if (resultado === undefined) { faltan.add(limpio); if (enPagina) enPagina.add(limpio); return texto; }
     return (texto.match(/^\s*/)[0]) + resultado + (texto.match(/\s*$/)[0]);
   }
+  /* Sin traducción devuelve null y la apunta en las que faltan, pero la página sale igual. */
+  function traducirSuelta(texto) {
+    const previa = enPagina, limpio = normalizar(texto); enPagina = null;
+    const probar = t => { const estaba = faltan.has(t), en = traducir(t), falta = faltan.has(t); if (!estaba) faltan.delete(t); return falta ? null : en; };
+    let en = probar(limpio);
+    // «Salida: …» y «Comisiones: …; Gastos: …» se juntan al pintar: se traducen por partes, que ya están en la ficha.
+    const m = en === null && limpio.match(/^([^:]{3,60}): (.+)$/);
+    if (m) {
+      const suelta = (r, v) => { const x = probar(r), y = probar(v); return x === null || y === null ? null : x + ': ' + y; };
+      en = suelta(m[1], m[2]);
+      if (en === null && m[2].includes('; ')) {
+        const partes = limpio.split('; ').map(x => { const q = x.match(/^([^:]{3,60}): (.+)$/); return q ? suelta(q[1], q[2]) : null; });
+        if (partes.every(x => x !== null)) en = partes.join('; ');
+      }
+    }
+    enPagina = previa;
+    if (en === null) faltan.add(limpio);
+    return en;
+  }
   const empezarPagina = () => { enPagina = new Set(); };
   const terminarPagina = () => { const n = enPagina.size; enPagina = null; return n; };
-  return { traducir, faltan, empezarPagina, terminarPagina };
+  return { traducir, traducirSuelta, faltan, empezarPagina, terminarPagina };
+}
+
+/* Lo que ficha-pagina-20261022.js repinta al abrir la ficha (vigencia, fuentes, estado), en inglés: hoy y con la
+   revisión vencida. Va en data-textos-en para que la página inglesa no vuelva al castellano. */
+const DINAMICOS = ['Disponible', 'Con requisitos', 'No disponible', 'Sin confirmar', 'Por volver a comprobar', 'Guardar', 'Guardada',
+  'Consulta técnica', 'Fuente', 'consultada el', 'Sí', 'Ir a la web del proveedor (sales de RWAdar) ↗',
+  'Pendiente de volver a comprobar: la revisión semanal ha caducado.', 'Mínimo y salida por volver a comprobar: la revisión semanal ha caducado.',
+  'Sí: la revisión está vigente y las fuentes coinciden.',
+  'No: la revisión semanal ha caducado o no se pudo confirmar; consulta las condiciones en la fuente.'];
+function textosDinamicos(oferta, traductor) {
+  const textos = new Set(DINAMICOS), dia = Date.parse(oferta.verificadaEl || '') || Date.now();
+  for (const momento of [dia + 43200000, Date.now(), dia + 400 * 86400000]) {
+    const resumen = resumenOferta(oferta, [], new Date(momento));
+    for (const nombre of ['minimo', 'accesoEspana', 'salida', 'costes', 'estado']) {
+      const campo = resumen[nombre]; if (!campo) continue;
+      for (const t of [campo.texto, campo.unidadDocumentada, ...(campo.referencias || []).map(r => rotuloReferencia(r.etiqueta))]) if (typeof t === 'string' && t) textos.add(t);
+    }
+  }
+  const mapa = {};
+  for (const t of textos) { const en = traductor.traducirSuelta(t); if (en !== null && en !== t) mapa[t] = en; }
+  return mapa;
 }
 
 const rutaPublica = nombre => '/' + nombre.slice(0, -5).replace(/(^|\/)index$/, '$1');
@@ -118,6 +159,8 @@ function paginaIngles(nombre, html, enIngles, traductor) {
       let tag = trozo;
       if (/^<html\b/.test(tag)) tag = tag.replace('lang="es"', 'lang="en"');
       if (/^<link rel="stylesheet" href="\/assets\/idioma-\d+\.css">$/.test(tag)) continue;
+      const conOferta = tag.match(/^<main\b[^>]* data-oferta="([^"]*)"/);
+      if (conOferta) tag = tag.slice(0, -1) + ' data-textos-en="' + codificarAtributo(JSON.stringify(textosDinamicos(JSON.parse(decodificar(conOferta[1])), traductor))) + '">';
       tag = tag.replace(/ data-idioma-fuente="es" lang="es" translate="no"/g, '');
       if (/^<link rel="canonical"/.test(tag)) tag = '<link rel="canonical" href="' + ORIGEN + rutaEn + '">';
       if (/^<meta property="og:url"/.test(tag)) tag = '<meta property="og:url" content="' + ORIGEN + rutaEn + '">';

@@ -42,7 +42,7 @@ function cabecera({ activa = '', abajo = true, inicio = false } = {}) {
 }
 const ENLACES_PIE = Object.freeze([['Noticias', '/mercado/'], ['Plataformas', '/#tool'], ['Mercado', '/mercado/#tokenizacion'], ['Aprende', '/aprende/'], ['Guías', '/guias/'], ['Comparar ofertas', '/comparar/'],
   ['Metodología', '/metodologia'], ['Quién está detrás', '/quienes-somos/'], ['Cómo gana dinero', '/como-gana-dinero/'], ['Preguntas frecuentes', '/preguntas/'], ['Novedades de RWAdar', '/novedades-rwadar/'],
-  ['Para empresas', '/para-empresas'], ['Transparencia comercial', '/transparencia-comercial'], ['Privacidad y aviso legal', '/privacidad'], ['Contacto', 'mailto:rwadares@gmail.com'], ['Crear cuenta', '/acceso?modo=registro']]);
+  ['Transparencia comercial', '/transparencia-comercial'], ['Privacidad y aviso legal', '/privacidad'], ['Contacto', 'mailto:rwadares@gmail.com'], ['Crear cuenta', '/acceso?modo=registro']]);
 const idiomaBotones = () => '<span class="x-idioma" role="group" aria-label="Idioma · Language"><button type="button" data-elegir-idioma="es" lang="es" translate="no" aria-label="Español">ES</button>' +
   '<button type="button" data-elegir-idioma="en" lang="en" translate="no" aria-label="English">EN</button></span>';
 /* extra: los enlaces propios de las fichas (CSV, RSS…). idioma: false donde la página no se traduce. */

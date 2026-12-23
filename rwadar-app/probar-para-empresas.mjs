@@ -79,7 +79,7 @@ paso('el único CTA de contacto abre correo y no existe formulario de captación
   && /\bhref="mailto:rwadares@gmail\.com\?/.test(ctas[0][1])
   && !/<form\b/i.test(pagina)
   // Los botones de la cabecera común (país e idioma, 23/12/2026) no son de contacto.
-  && !/<button\b/i.test(pagina.replace(/<!--cab:ini-->[\s\S]*?<!--cab:fin-->/, '')));
+  && !/<button\b(?![^>]*(?:data-elegir-idioma=|class="cb-pais-btn"))/i.test(pagina));
 
 paso('muestra el correo copiable y enlaza la privacidad junto al CTA',
   /class="correo-copiable"[\s\S]*?>rwadares@gmail\.com<\/a>/.test(pagina)

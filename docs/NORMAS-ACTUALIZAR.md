@@ -147,6 +147,18 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
     plazas», «no te lo pierdas», «gana…», «regalo», «bono» (en singular), «descuento» y «autorizad…».
   - El enlace va a `https://rwadar.pages.dev/…`.
 
+## 8 bis. La interfaz (23/12/2026)
+
+- **Manda el prototipo navegable que pasó Víctor el 23/12** («aquí tienes como se tiene que ver todo»). Toda pantalla nueva o
+  cambiada se compara con él, en captura de móvil y de ordenador, **antes** de enseñarla: el 23/12 se quejó de que «en las
+  capturas no se veía como se debería ver».
+- Cabecera, pie y barra de abajo: solo en `rwadar-cabecera.js` (`node rwadar-cabecera.js`; `--comprobar`). La barra es
+  Inicio, Ofertas, Guardados, Academy y Perfil. Los estilos nuevos, en `interfaz-20261223.css`, con la letra en rem.
+- **Redes: solo las que existen** (X y LinkedIn). Instagram, YouTube y Telegram se añaden cuando Víctor dé su dirección.
+- Guardar una oferta funciona sin cuenta. `/para-empresas` sigue sin enlazarse (04/11).
+- Un archivo nuevo en la raíz hay que admitirlo en `.gitignore` (es una lista blanca): si no, no entra en Git.
+- Al terminar una publicación grande, los avisos push de lo nuevo (Víctor, 23/12).
+
 ## 9. Antes de decir «hecho»
 
 1. Visto en producción, en un móvil y como visitante: portada, noticias, fichas tocadas, gráfico y campana.

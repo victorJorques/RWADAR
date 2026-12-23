@@ -398,6 +398,7 @@ button.x-pf{cursor:pointer}.x-pf:last-child{border-bottom:0}:is(button,a,label).
   .x-pie{margin-top:26px;padding:18px 0}.x-pie-in{padding:0 14px}
   body[data-movil-pestana]:not([data-movil-pestana="buscar"]) footer.x-pie{display:block}
 }
+@media (max-width:374px){.x-of-txt{padding-inline:10px}.x-of-bot{gap:4px;padding-inline:8px}.x-of-bot .x-b2{padding-inline:2px;font-size:.71875rem}}
 @media (max-width:359px){.x-cifras li{margin-right:7px;padding-right:7px}.x-of{grid-template-columns:82px minmax(0,1fr)}.x-of-datos li:nth-child(2){display:none}.x-hero-b :is(.x-b,.x-b2){padding-inline:11px}}
 @media (prefers-reduced-motion:reduce){.x-radar::before,.x-radar::after,.x-tira::before,.cb-pais-menu{animation:none}.x-of,.x-of img,.x-nc,.x-nc img,.x-b,.x-red{transition:none}.x-of:hover,.x-nc:hover,.x-red:hover,.x-of:hover img,.x-nc:hover .x-nc-foto img{transform:none}}
 /* ---- Una pantalla cada vez, en el móvil y en el ordenador ---- */
