@@ -59,6 +59,8 @@ function crearTraductor(traducciones = fs.existsSync(TRADUCCIONES) ? JSON.parse(
     const limpio = normalizar(texto);
     if (!limpio || neutro(limpio)) return texto;
     let resultado = mapa.get(limpio);
+    // «1.000.000 USD»: solo cambian los puntos de los miles.
+    if (resultado === undefined && /^\d{1,3}(?:\.\d{3})*(?:,\d+)? [A-Z]{3}$/.test(limpio)) resultado = limpio.replace(/[.,]/g, c => (c === '.' ? ',' : '.'));
     if (resultado === undefined) {
       const motor = ingles(limpio);
       /* Algunas plantillas del motor traducen solo el principio de una frase

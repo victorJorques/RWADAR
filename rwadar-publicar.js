@@ -502,7 +502,7 @@ catch (e) { console.error('ERROR PORTADAS:', e.message); process.exit(1); }
 /* ---- 4 · inyectar entre marcas, de forma repetible ---- */
 function inyectar(html, id, contenido) {
   const marca = new RegExp(
-    `(<div class="[^"]*" id="${id}">)(<!--pre:ini-->[\\s\\S]*?<!--pre:fin-->)?`,
+    `(<div(?: class="[^"]*")? id="${id}">)(<!--pre:ini-->[\\s\\S]*?<!--pre:fin-->)?`,
     ''
   );
   if (!marca.test(html)) throw new Error(`contenedor "${id}" no encontrado`);
@@ -523,7 +523,7 @@ if (!/^Última revisión del catálogo: \d{2}\/\d{2}\/\d{4}( · pendiente de ren
   process.exit(1);
 }
 const escapaTexto = texto => texto.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const marcaPie = /(<p id="pieRevision">)[\s\S]*?(<\/p>)/;
+const marcaPie = /(<p class="x-wrap x-nota" id="pieRevision">)[\s\S]*?(<\/p>)/;
 if (!marcaPie.test(html)) {
   console.error('ERROR: no se encuentra pieRevision en index.html.');
   process.exit(1);
@@ -545,7 +545,6 @@ for (const [marca, cifra] of [
   [/(<span class="n oro" id="s1">)\d+(<\/span>)/, enRadar],
   [/(<span class="n coral" id="s4">)\d+(<\/span>)/, descartadas],
   [/(<span class="rl-t" id="rlTotal">)\d+( plataformas en el radar<\/span>)/, enRadar],
-  [/(<p class="movil-cabecera-sub" id="movilCabeceraSub">Ofertas y )\d+( plataformas contrastadas<\/p>)/, enRadar],
   [/(<meta property="og:image:alt" content="RWAdar · )\d+( plataformas )/, enRadar],
   [/(<meta name="twitter:image:alt" content="RWAdar · )\d+( plataformas )/, enRadar],
 ]) {
@@ -579,7 +578,7 @@ if (html !== htmlOriginal) fs.writeFileSync(FILE, html, 'utf8');
 const kb = (Buffer.byteLength(html, 'utf8') / 1024).toFixed(0);
 const nFichas = (capturado.grid.match(/class="abrir"/g) || []).length;
 const nFuera  = (capturado.outlist.match(/class="fila"/g) || []).length;
-const nEmisiones = (capturado.emiLista.match(/<article class="emi/g) || []).length;
+const nEmisiones = (capturado.emiLista.match(/<article class="x-of /g) || []).length;
 console.log(`Pre-renderizado: ${nFichas} fichas, ${nFuera} descartadas y ${nEmisiones} emisiones escritas en el HTML (${kb} kB).`);
 
 /* ---- 4b · histórico de «La tokenización en el mundo» (10/11/2026) ----

@@ -1768,7 +1768,7 @@ body.detalle-local-abierto{overflow:hidden}
    el título y el encabezado repetidos, para llegar antes a la primera oferta. */
 @media (max-width:767px),
        (max-width:960px) and (max-height:540px) and (hover:none) and (pointer:coarse){
-  #emisiones #emiTitulo,#emiLista>.catalogo-coleccion-cab h3{display:none}
+  #emiLista>.catalogo-coleccion-cab h3{display:none}
 }
 /* Tutorial Academy: controles explícitos, sin avance automático. */
 .tutorial-mandos{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:20px 0}

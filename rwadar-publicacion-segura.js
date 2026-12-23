@@ -174,8 +174,7 @@ const ARCHIVOS_PUBLICABLES = Object.freeze([
   DATOS_COMPARAR,
   // Cabecera única (23/12/2026): rwadar-cabecera.js.
   'datos/cabecera.json',
-  'assets/cabecera-20261223.css',
-  'assets/ofertas-lista-20261223.css',
+  'assets/interfaz-20261223.css',
   'assets/cabecera-20261223.js',
   'assets/comparar-20261223.js',
   ...PAGINAS_INGLES,

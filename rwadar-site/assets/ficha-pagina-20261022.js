@@ -10,8 +10,53 @@
     try {const u=new URL(String(url)); return /(?:^|\/)api(?:\/|$)/i.test(u.pathname) || /\.json$/i.test(u.pathname) ||
       /(?:^|&)(?:format|output)=json(?:&|$)/i.test(u.search.slice(1));} catch {return false;}
   };
+  /* Arriba, el estado en el país de quien mira (el de la cabecera). Con la revisión vencida no se afirma nada. */
+  const ROTULOS={disponible:'Disponible',con_requisitos:'Con requisitos',no_disponible:'No disponible',sin_confirmar:'Sin confirmar'};
+  function pintarEstado(vencida) {
+    const caja=pagina.querySelector('[data-ficha-estado]'); if (!caja) return;
+    let datos; try {datos=JSON.parse(caja.dataset.fichaEstado);} catch {return;}
+    if (datos.coleccion!=='principales') return;
+    let pais='ES'; try {pais=localStorage.getItem('rwadar-pais-residencia') || 'ES';} catch { /* España */ }
+    const estado=vencida ? 'sin_confirmar' : Object.keys(datos.paises).find(e=>datos.paises[e].includes(pais)) || 'sin_confirmar';
+    caja.className='x-estado x-est-'+estado;
+    if (caja.firstElementChild.textContent!==ROTULOS[estado]) caja.firstElementChild.textContent=ROTULOS[estado];
+    if (vencida) for (const n of document.querySelectorAll('[data-cifra]')) n.textContent='Por volver a comprobar';
+  }
+  /* Guardar desde la ficha: en la lista de este navegador, la misma de Guardados. Con la cuenta abierta, lo de invitado
+     pasa a ella al volver a Inicio; para quitarla se mira también la lista de esa cuenta si solo hay una. */
+  const PREFIJO='rwadar.favoritos.v1:', INVITADO=PREFIJO+'invitado';
+  function listasFavoritos() {
+    try {
+      const cuentas=localStorage.getItem('rwadar-con-cuenta')==='1' ? Object.keys(localStorage).filter(k=>k.startsWith(PREFIJO) && k!==INVITADO) : [];
+      return [INVITADO,...(cuentas.length===1 ? cuentas : [])];
+    } catch {return [];}
+  }
+  function leerFavoritos(clave) {
+    try {const x=JSON.parse(localStorage.getItem(clave) || '{}'); return {empresas:Array.isArray(x.empresas) ? x.empresas : [],ofertas:Array.isArray(x.ofertas) ? x.ofertas : []};}
+    catch {return {empresas:[],ofertas:[]};}
+  }
+  const guardar=pagina.querySelector('[data-ficha-guardar]');
+  const guardada=()=>listasFavoritos().some(k=>leerFavoritos(k).ofertas.includes(oferta.slug));
+  function pintarGuardar() {
+    if (!guardar) return;
+    const si=guardada();
+    guardar.setAttribute('aria-pressed',String(si)); guardar.classList.toggle('on',si); guardar.textContent=si ? '♥ Guardada' : '♡ Guardar';
+  }
+  if (guardar) guardar.addEventListener('click',()=>{
+    try {
+      const quitar=guardada();
+      for (const clave of quitar ? listasFavoritos() : [INVITADO]) {
+        const f=leerFavoritos(clave); f.ofertas=quitar ? f.ofertas.filter(x=>x!==oferta.slug) : [oferta.slug,...f.ofertas].slice(0,200);
+        localStorage.setItem(clave,JSON.stringify(f));
+      }
+    } catch { /* sin sitio en el navegador: no se guarda */ }
+    pintarGuardar();
+  });
+  pintarGuardar();
+  document.addEventListener('rwadar:pais',()=>pintar());
   function pintar() {
     const resumen=globalThis.RWAdarFichaEditorial.resumenOferta(oferta);
+    pintarEstado(resumen.vencida===true);
     for (const nombre of ['minimo','accesoEspana','salida','costes','estado']) {
       const nodo=pagina.querySelector('[data-campo="'+nombre+'"]');
       const campo=resumen[nombre];

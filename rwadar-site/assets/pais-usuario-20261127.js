@@ -13,24 +13,16 @@
    --------------------------------------------------------------------- */
 (function () {
   'use strict';
-  const CLAVE = 'rwadar-pais-residencia', CLAVE_SOLO = 'rwadar-solo-disponibles';
+  const CLAVE = 'rwadar-pais-residencia';
   const motor = () => (typeof window !== 'undefined' && window.RWAdarDisponibilidad) || null;
   let estado = { codigo: 'ES', origen: 'defecto' };
-  let soloAccesibles = false;
   const oyentes = [];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const fechaES = iso => /^\d{4}-\d{2}-\d{2}$/.test(String(iso || '')) ? iso.slice(8, 10) + '/' + iso.slice(5, 7) + '/' + iso.slice(0, 4) : '';
   const https = u => /^https:\/\//.test(String(u || '')) ? String(u) : '';
 
   function avisar() { for (const f of oyentes.slice()) { try { f(estado); } catch (e) { /* un oyente no rompe a los demás */ } } }
-  /* El filtro «Solo las disponibles» también se recuerda (23/12/2026): antes se perdía al recargar. */
-  function ponerSolo(v) {
-    soloAccesibles = !!v;
-    try { if (soloAccesibles) localStorage.setItem(CLAVE_SOLO, '1'); else localStorage.removeItem(CLAVE_SOLO); } catch (e) { /* vale para esta visita */ }
-    avisar();
-  }
   function leerGuardado() {
-    try { soloAccesibles = localStorage.getItem(CLAVE_SOLO) === '1'; } catch (e) { /* sin guardar */ }
     try {
       const m = motor(), c = m && m.normalizarCodigo(localStorage.getItem(CLAVE));
       if (c) { estado = { codigo: c, origen: 'elegido' }; return true; }
@@ -67,18 +59,6 @@
   const etiqueta = e => { const m = motor(); return m ? m.etiquetaEstado(e, 'es') : 'Sin confirmar'; };
   const tieneReglas = o => { const m = motor(); return !!(m && m.disponibilidadDe(o)); };
   const accesible = o => { const e = estadoOferta(o).estado; return e === 'disponible' || e === 'con_requisitos'; };
-  const pasaFiltro = o => !soloAccesibles || accesible(o);
-
-  /* El selector de la cabecera de Ofertas: país (con «detectado por tu conexión») y el filtro. */
-  function montarSelector(caja) {
-    const m = motor();
-    if (!caja || !m) return;
-    const opciones = m.listaPaises('es').map(p => '<option value="' + p.codigo + '"' + (p.codigo === estado.codigo ? ' selected' : '') + '>' + esc(p.nombre) + '</option>').join('');
-    caja.innerHTML = '<label class="of-sel of-sel--pais" for="emiPais"><span aria-hidden="true">' + bandera(estado.codigo) + '</span>' +
-      '<select id="emiPais" autocomplete="country" aria-label="Tu país de residencia"' + (estado.origen === 'detectado' ? ' aria-describedby="emiPaisNota"' : '') + '>' + opciones + '</select></label>' + (estado.origen === 'detectado' ? '<p class="emis-pais-nota" id="emiPaisNota">Detectado por tu conexión. Si resides en otro país, cámbialo.</p>' : '');
-    const s = caja.querySelector('#emiPais');
-    if (s) s.addEventListener('change', () => elegir(s.value));
-  }
 
   /* La ficha ampliada (27/11/2026): arriba, tu país y su estado en una tarjeta; debajo, los países por grupo
      como chips; las fuentes, plegadas. Los datos con versión inglesa llevan las dos (la hoja enseña la suya). */
@@ -111,41 +91,18 @@
       '</section>';
   }
 
-  /* El país en Inicio y en las cabeceras (23/12/2026): una línea con la bandera, el país y «Cambiar», y una cápsula
-     con la bandera y el código. El desplegable va encima, invisible, para que sea el del teléfono. */
-  const bandera = c => /^[A-Z]{2}$/.test(c || '') ? String.fromCodePoint(...[...c].map(x => 0x1F1E6 + x.charCodeAt(0) - 65)) : '';
-  const selector = () => '<select data-pais-cambio autocomplete="country" aria-label="Tu país de residencia">' + motor().listaPaises('es')
-    .map(p => '<option value="' + p.codigo + '"' + (p.codigo === estado.codigo ? ' selected' : '') + '>' + esc(p.nombre) + '</option>').join('') + '</select>';
-  const CHEVRON = '<svg class="cab-pais-fl" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
-  function lineaInicioHtml(accesibles) {
-    if (!motor()) return '';
-    return '<p class="ini-pais-linea"><span class="ini-pais-pre">Mostrando ofertas para</span> <label class="ini-pais-otro"><span aria-hidden="true">' + bandera(estado.codigo) + '</span> <b>' + esc(nombre()) + '</b>' +
-      '<span class="solo-lector">Cambiar</span>' + CHEVRON + selector() + '</label>' +
-      (accesibles == null ? '' : accesibles ? ' <span class="ini-pais-nota"><b>' + accesibles + '</b> <span>' + (accesibles === 1 ? 'oferta a tu alcance' : 'ofertas a tu alcance') + '</span></span>'
-        : ' <span class="ini-pais-nota"><span>Aún sin ofertas confirmadas: te enseñamos las demás.</span></span>') + '</p>' +
-      (estado.origen === 'detectado' ? '<p class="ini-pais-det">País detectado por tu conexión. Tócalo para cambiarlo.</p>' : '');
-  }
-  const cabeceraHtml = () => (motor() ? '<label class="cab-pais-chip"><span aria-hidden="true">' + bandera(estado.codigo) + '</span><span class="cab-pais-nombre" aria-hidden="true">' + esc(nombre()) + '</span><span class="cab-pais-cod" translate="no" aria-hidden="true">' + esc(estado.codigo) + '</span>' + CHEVRON + selector() + '</label>' : '');
-  function montarCambio(caja) {
-    const s = caja && caja.querySelector && caja.querySelector('[data-pais-cambio]');
-    if (s) s.addEventListener('change', () => elegir(s.value));
-  }
-
   leerGuardado();
   if (typeof document !== 'undefined' && document.readyState === 'loading') document.addEventListener('DOMContentLoaded', detectar);
   else detectar();
 
-  /* Un enlace compartido lleva el país y el filtro: valen para esta visita y no cambian lo guardado (23/12/2026). */
-  function verDesdeEnlace(codigo, solo) {
+  /* Un enlace compartido lleva el país: vale para esta visita y no cambia lo guardado (23/12/2026). */
+  function verDesdeEnlace(codigo) {
     const m = motor(), c = m && codigo && m.normalizarCodigo(codigo);
     if (c) estado = { codigo: c, origen: 'elegido' };
-    if (solo) soloAccesibles = true;
   }
 
   window.RWAdarPais = {
     codigo: () => estado.codigo, origen: () => estado.origen, nombre, elegir, alCambiar: f => { if (typeof f === 'function') oyentes.push(f); },
-    estadoOferta, etiqueta, tieneReglas, accesible, pasaFiltro, soloAccesibles: () => soloAccesibles,
-    ponerSoloAccesibles: v => { if (!!v !== soloAccesibles) ponerSolo(v); },
-    montarSelector, verDesdeEnlace, detalleHtml, lineaInicioHtml, cabeceraHtml, montarCambio, bandera,
+    estadoOferta, etiqueta, tieneReglas, accesible, verDesdeEnlace, detalleHtml,
   };
 })();

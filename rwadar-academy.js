@@ -739,16 +739,12 @@ const MARCA_SVG = `<svg class="ac-marca-icono" width="32" height="32" viewBox="0
 
 function barraSuperior(activa) {
   return `<a class="ac-saltar" href="#contenido">Saltar al contenido</a>
-${require('./rwadar-cabecera').cabecera({ activa: 'academy' })}<div data-selector-idioma></div>`;
+${require('./rwadar-cabecera').cabecera({ activa: 'academy', abajo: false })}`;
 }
 
 function pieHtml() {
-  return `<footer class="ac-pie">
-  <div class="ac-envoltura">
-    <p><b>RWAdar Academy</b> forma parte de RWAdar, un catálogo independiente de ofertas y plataformas tokenizadas. No es asesoramiento financiero.</p>
-    <p><a href="/">Radar</a> · <a href="/academy/">Academy</a> · <a href="/privacidad">Privacidad</a> · <a href="/transparencia-comercial">Transparencia comercial</a> · <a href="mailto:rwadares@gmail.com">rwadares@gmail.com</a></p>
-  </div>
-</footer>`;
+  const c = require('./rwadar-cabecera');
+  return c.pie() + c.barraAbajo('academy');
 }
 
 function htmlAvisoLegal(academy, leccion, ctx) {

@@ -78,30 +78,22 @@ function credito(n, creditos) {
 /* «CNMV · 11/11/2026», como metaFuente del JS. */
 function meta(n) {
   const traducida = modelo.fuenteTraducida(n, 'es');
-  return `<span class="nt-meta"><span class="nt-fuente-corta" lang="${traducida ? 'en' : 'es'}" translate="no">${esc(modelo.fuenteCorta(n, 'es'))}</span>` +
+  return `<span class="nt-meta x-nc-meta"><span class="nt-fuente-corta" lang="${traducida ? 'en' : 'es'}" translate="no">${esc(modelo.fuenteCorta(n, 'es'))}</span>` +
     ` · <time translate="no" lang="es" datetime="${esc(n.fecha)}">${esc(modelo.fechaCorta(n.fecha, 'es'))}</time></span>`;
 }
 
-/* La portada y las dos tarjetas de Inicio, en castellano. Recibe la edición
+/* Las cuatro de Inicio (una destacada y tres tarjetas), en castellano. Recibe la edición
    (la valida otra vez: misma entrada, misma salida). */
 function htmlNoticiasInicio(datos, creditos = null) {
   const limpios = modelo.validarNoticias(datos);
-  const lista = limpios.noticias.slice(0, modelo.EN_INICIO);
-  return lista.map((n, i) => {
-    const href = '/mercado/#' + encodeURIComponent(n.id);
-    const titular = `<span class="${i === 0 ? 'nt-p-tit' : 'nt-t-tit'}" translate="no" lang="es">${esc(n.titulo)}</span>`;
-    if (i === 0) {
-      return `<li class="nt-v-portada"><a class="nt-p" href="${esc(href)}" data-nt-id="${esc(n.id)}">${foto(n, 'nt-p-foto', 'portada')}` +
-        `<span class="nt-p-txt"><span class="nt-p-cat nt-cat--${esc(n.categoria)}" aria-hidden="true">${esc(modelo.etiquetaCategoria(n.categoria, 'es'))}</span>` +
-        `${titular}${meta(n)}</span></a>${credito(n, creditos)}</li>`;
-    }
-    const ancha = modelo.esAncha(i, lista.length);
-    return `<li${ancha ? ' class="nt-v-ancha"' : ''}><a class="nt-t" href="${esc(href)}" data-nt-id="${esc(n.id)}">${foto(n, 'nt-t-foto', modelo.papelTarjeta(i, lista.length))}` +
-      `<span class="nt-t-txt">${titular}${meta(n)}</span></a>${credito(n, creditos)}</li>`;
-  }).join('');
+  return limpios.noticias.slice(0, modelo.EN_INICIO).map((n, i) => `<li><a class="x-nc x-cat-${esc(n.categoria)}" href="${esc('/mercado/#' + encodeURIComponent(n.id))}" data-nt-id="${esc(n.id)}">` +
+    `${foto(n, 'x-nc-foto', i === 0 ? 'portada' : 'tarjeta')}<span class="x-nc-txt"><span class="x-nc-ante"><span translate="no" lang="es">${esc(modelo.antetitulo(n, 'es'))}</span></span>` +
+    `<span class="x-nc-tit" translate="no" lang="es">${esc(n.titulo)}</span>${meta(n)}</span></a>${credito(n, creditos)}</li>`).join('');
 }
+/* La franja «Novedades de hoy» de arriba del todo: el primer titular. */
+const TIRA = '<a class="x-tira" id="iniTira" href="/mercado/#noticias" hidden>', TIRA_TXT = '<span class="x-tira-t" id="iniTiraTxt" translate="no" lang="es"></span>';
 
-const LISTA = /<ul class="nt-v" id="ntLista"([^>]*)><\/ul>/g;
+const LISTA = /<ul class="x-nt x-nt--inicio" id="ntLista"([^>]*)><\/ul>/g;
 const ESTADO = '<p class="nt-estado" id="ntEstado" role="status">Cargando las noticias…</p>';
 // La nota de la fuente (rwadar-site/index.html): sin saber qué fotos se ven, solo «ilustrativas».
 const NOTA_FUENTE = modelo.NOTAS_FOTOS.ilustrativas.es;
@@ -118,16 +110,19 @@ function unaVez(html, buscado, que) {
    /datos/fotos-noticias.json, ya validados (modelo.validarCreditosFotos). */
 function inyectarNoticiasInicio(html, datos, creditos = null) {
   const listas = [...html.matchAll(LISTA)];
-  if (listas.length !== 1) throw new Error(`index.html: la lista de noticias vacía (<ul class="nt-v" id="ntLista" … hidden>) aparece ${listas.length} veces (se espera 1)`);
+  if (listas.length !== 1) throw new Error(`index.html: la lista de noticias vacía (<ul … id="ntLista" … hidden>) aparece ${listas.length} veces (se espera 1)`);
   const attrs = listas[0][1];
   if (!/\shidden(?=\s|$)/.test(attrs) || /data-nt-prepintado/.test(attrs)) throw new Error('index.html: la lista de noticias de la fuente debe estar vacía y con hidden');
   unaVez(html, ESTADO, '«Cargando las noticias…»');
   unaVez(html, NOTA, 'la nota de las fotos');
+  unaVez(html, TIRA, 'la franja de novedades'); unaVez(html, TIRA_TXT, 'el titular de la franja');
   const firma = modelo.firmaPrepintado(modelo.validarNoticias(datos));
-  const items = htmlNoticiasInicio(datos, creditos);
+  const items = htmlNoticiasInicio(datos, creditos), primera = modelo.validarNoticias(datos).noticias[0];
   const textoNota = modelo.notaFotos(modelo.validarNoticias(datos).noticias.slice(0, modelo.EN_INICIO), creditos, 'es');
   return html
-    .replace(LISTA, () => `<ul class="nt-v" id="ntLista"${attrs.replace(/\shidden(?=\s|$)/, '')} data-nt-prepintado="${firma}">${items}</ul>`)
+    .replace(TIRA, () => `<a class="x-tira" id="iniTira" href="${esc('/mercado/#' + encodeURIComponent(primera.id))}">`)
+    .replace(TIRA_TXT, () => TIRA_TXT.replace('></span>', `>${esc(primera.titulo)}</span>`))
+    .replace(LISTA, () => `<ul class="x-nt x-nt--inicio" id="ntLista"${attrs.replace(/\shidden(?=\s|$)/, '')} data-nt-prepintado="${firma}">${items}</ul>`)
     .replace(ESTADO, ESTADO.replace('role="status"', 'role="status" hidden'))
     .replace(NOTA, () => `<p class="nt-nota" id="ntNota" translate="no" lang="es">${esc(textoNota)}</p>`);
 }
@@ -140,7 +135,9 @@ function prepararInicioPublicado(html, datos, creditos = null) {
 /* El index.html publicado, sin las noticias (como lo deja la fuente). */
 function sinNoticiasInicio(html) {
   return String(html)
-    .replace(/<ul class="nt-v" id="ntLista"([^>]*?) data-nt-prepintado="[0-9a-f]{8}">[\s\S]*?<\/ul>/, '<ul class="nt-v" id="ntLista"$1 hidden></ul>')
+    .replace(/<a class="x-tira" id="iniTira" href="[^"]*">/, () => TIRA)
+    .replace(/<span class="x-tira-t" id="iniTiraTxt" translate="no" lang="es">[^<]*<\/span>/, () => TIRA_TXT)
+    .replace(/<ul class="x-nt x-nt--inicio" id="ntLista"([^>]*?) data-nt-prepintado="[0-9a-f]{8}">[\s\S]*?<\/ul>/, '<ul class="x-nt x-nt--inicio" id="ntLista"$1 hidden></ul>')
     .replace(ESTADO.replace('role="status"', 'role="status" hidden'), ESTADO)
     .replace(NOTA_PUBLICADA, NOTA);
 }

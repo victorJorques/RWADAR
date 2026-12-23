@@ -1,118 +1,105 @@
-/* Cabecera única (23/12/2026): buscador con sugerencias, menú, país y cuenta. En Inicio el país y la cuenta los lleva
-   la propia página (pais-usuario y rwadar); aquí solo el buscador y el menú. Los datos se piden al usarlos. */
+/* Cabecera única (23/12/2026, prototipo navegable de Víctor): el menú de país, los dos avisos que lo acompañan (idioma y
+   «en revisión») y la cuenta. En Inicio el país lo lleva pais-usuario (RWAdarPais); en las demás páginas, este archivo.
+   El país y el idioma van aparte: elegir país nunca cambia el idioma, solo lo ofrece. */
 (function () {
   'use strict';
   if (typeof document === 'undefined') return;
-  const CLAVE = 'rwadar-pais-residencia', CUENTA = 'rwadar-con-cuenta';
+  const CLAVE = 'rwadar-pais-residencia', CUENTA = 'rwadar-con-cuenta', POPULARES = ['ES', 'MX', 'AR', 'CO', 'US'], DE_INGLES = new Set(['US', 'GB', 'IE', 'AU', 'NZ', 'CA', 'SG', 'IN', 'ZA']);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-  const llano = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const enIngles = () => document.documentElement.lang === 'en';
+  const enIngles = () => document.documentElement.lang === 'en', di = (es, en) => (enIngles() ? en : es);
   let datos = null, pidiendo = null;
   const pedir = () => (datos ? Promise.resolve(datos) : (pidiendo = pidiendo || fetch('/datos/cabecera.json', { credentials: 'omit' })
     .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
     .then(d => (datos = d)).catch(e => { pidiendo = null; throw e; })));
+  const leer = (c, donde = 'localStorage') => { try { return window[donde].getItem(c) || ''; } catch (e) { return ''; } };
+  const guardar = (c, v, donde = 'localStorage') => { try { window[donde].setItem(c, v); } catch (e) { /* vale para esta página */ } };
 
-  /* ---- Buscador ---- */
-  function buscar(texto) {
-    const partes = llano(texto).split(/\s+/).filter(Boolean);
-    if (!datos || !partes.length) return [];
-    const de = (lista, tipo) => lista.map(x => {
-      const n = llano(x[0]), todo = n + ' ' + llano(x[1]) + ' ' + llano(x[3]);
-      // Por principio de palabra: «oro» no es «tesoro».
-      const palabras = todo.split(/[^a-z0-9]+/);
-      if (!partes.every(p => palabras.some(w => w.startsWith(p)))) return null;
-      return { nombre: x[0], detalle: (tipo ? tipo + ' · ' : '') + (x[1] || x[3]), ruta: x[2], peso: n.startsWith(partes[0]) ? 0 : n.includes(partes[0]) ? 1 : 2 };
-    }).filter(Boolean).sort((a, b) => a.peso - b.peso || a.nombre.localeCompare(b.nombre, 'es'));
-    const o = de(datos.ofertas, enIngles() ? 'Offer' : 'Oferta'), p = de(datos.plataformas, enIngles() ? 'Platform' : 'Plataforma');
-    return o.slice(0, Math.max(4, 7 - p.length)).concat(p).slice(0, 7);
+  let propio = /^[A-Z]{2}$/.test(leer(CLAVE)) ? leer(CLAVE) : 'ES', abierto = null;
+  const codigo = () => (window.RWAdarPais ? window.RWAdarPais.codigo() : propio);
+  const ficha = c => datos && datos.paises.find(x => x[0] === c);
+  const nombre = (c, idioma = enIngles() ? 'en' : 'es') => { const p = ficha(c); if (p) return p[idioma === 'en' ? 2 : 1];
+    try { return new Intl.DisplayNames([idioma], { type: 'region' }).of(c); } catch (e) { return c; } };
+  /* Lo que se sabe de cada país, contado en el catálogo publicado. Si no hay nada confirmado, se dice. */
+  function notaPais(c) {
+    const p = ficha(c); if (!p) return '';
+    if (!p[3] && !p[4]) return di('Aún sin ofertas confirmadas', 'No offers confirmed yet');
+    return [p[3] ? p[3] + di(p[3] === 1 ? ' disponible' : ' disponibles', ' available') : '', p[4] ? p[4] + di(' con requisitos', ' with requirements') : ''].filter(Boolean).join(' · ');
   }
-  function montarBuscador(form) {
-    const campo = form.querySelector('input'), lista = form.querySelector('.cb-lista');
-    let marcado = -1;
-    const opciones = () => [...lista.querySelectorAll('a')];
-    const cerrar = () => { lista.hidden = true; marcado = -1; campo.setAttribute('aria-expanded', 'false'); campo.removeAttribute('aria-activedescendant'); };
-    const marcar = n => {
-      const os = opciones(); if (!os.length) return;
-      marcado = (n + os.length) % os.length;
-      os.forEach((a, i) => a.setAttribute('aria-selected', String(i === marcado)));
-      campo.setAttribute('aria-activedescendant', os[marcado].id); os[marcado].scrollIntoView({ block: 'nearest' });
-    };
-    function pintar() {
-      const q = campo.value.trim();
-      if (q.length < 2) return cerrar();
-      const r = buscar(q);
-      lista.innerHTML = r.length ? r.map((x, i) => '<a role="option" aria-selected="false" tabindex="-1" id="' + lista.id + i + '" href="' + esc((enIngles() ? '/en' : '') + x.ruta) + '"><span translate="no" lang="es">' + esc(x.nombre) + '</span><small translate="no">' + esc(x.detalle) + '</small></a>').join('')
-        : '<p translate="no">' + (enIngles() ? 'Nothing with that name in RWAdar.' : 'No hay nada con ese nombre en RWAdar.') + '</p>';
-      marcado = -1; lista.hidden = false; campo.setAttribute('aria-expanded', 'true');
-    }
-    const abrir = () => pedir().then(pintar).catch(() => { /* sin datos: el formulario lleva al índice de ofertas */ });
-    campo.addEventListener('focus', abrir);
-    campo.addEventListener('input', abrir);
-    campo.addEventListener('keydown', e => {
-      if (e.key === 'ArrowDown') { e.preventDefault(); marcar(marcado + 1); }
-      else if (e.key === 'ArrowUp') { e.preventDefault(); marcar(marcado - 1); }
-      else if (e.key === 'Escape' && !lista.hidden) { e.preventDefault(); e.stopPropagation(); cerrar(); }
-    });
-    form.addEventListener('submit', e => {
-      const os = opciones(), a = os[marcado] || (!lista.hidden && os[0]);
-      e.preventDefault();
-      if (a) location.assign(a.href); else if (!datos) location.assign('/ofertas/');
-    });
-    form.addEventListener('focusout', e => { if (!form.contains(e.relatedTarget)) setTimeout(() => { if (!form.contains(document.activeElement)) cerrar(); }, 120); });
-  }
-
-  /* ---- Menú ---- */
-  function montarMenu() {
-    const panel = document.getElementById('cbPanel'), botones = [...document.querySelectorAll('[data-cb-menu]')];
-    if (!panel || !botones.length) return;
-    let origen = null;
-    const abierto = () => !panel.hidden;
-    function poner(abrir, devolver) {
-      if (abrir) for (const n of [origen && origen.closest('header')]) if (n && panel.parentNode !== n) n.appendChild(panel);
-      panel.hidden = !abrir;
-      for (const b of botones) b.setAttribute('aria-expanded', String(abrir));
-      document.documentElement.style.overflow = abrir ? 'hidden' : '';
-      if (!abrir && devolver && origen) origen.focus();
-    }
-    for (const b of botones) b.addEventListener('click', () => { origen = b; poner(!abierto()); });
-    panel.addEventListener('click', e => { if (e.target.closest('a')) poner(false); });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape' && abierto()) poner(false, true); });
-    document.addEventListener('click', e => { if (abierto() && !panel.contains(e.target) && !e.target.closest('[data-cb-menu]')) poner(false); });
-    window.addEventListener('pagehide', () => poner(false));
-  }
-
-  /* ---- País (fuera de Inicio) ---- */
-  const leer = c => { try { return localStorage.getItem(c) || ''; } catch (e) { return ''; } };
-  const guardar = (c, v) => { try { localStorage.setItem(c, v); } catch (e) { /* vale para esta página */ } };
-  const bandera = c => (/^[A-Z]{2}$/.test(c) ? String.fromCodePoint(...[...c].map(x => 0x1F1E6 + x.charCodeAt(0) - 65)) : '');
-  const nombre = c => { const p = datos && datos.paises.find(x => x[0] === c); if (p) return p[enIngles() ? 2 : 1];
-    try { return new Intl.DisplayNames([enIngles() ? 'en' : 'es'], { type: 'region' }).of(c); } catch (e) { return c; } };
-  let codigo = /^[A-Z]{2}$/.test(leer(CLAVE)) ? leer(CLAVE) : 'ES';
   function pintarPais() {
+    const c = codigo(), n = nombre(c);
     for (const caja of document.querySelectorAll('[data-cab-pais]')) {
-      caja.innerHTML = '<label class="cab-pais-chip"><span aria-hidden="true">' + bandera(codigo) + '</span><span class="cab-pais-nombre" translate="no" aria-hidden="true">' + esc(nombre(codigo)) + '</span><span class="cab-pais-cod" translate="no" aria-hidden="true">' + esc(codigo) + '</span>' +
-        '<svg class="cab-pais-fl" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>' +
-        '<select translate="no" autocomplete="country" aria-label="' + (enIngles() ? 'Your country of residence' : 'Tu país de residencia') + '">' + (datos ? datos.paises.map(p => '<option value="' + p[0] + '"' + (p[0] === codigo ? ' selected' : '') + '>' + esc(p[enIngles() ? 2 : 1]) + '</option>').join('') : '<option value="' + codigo + '">' + esc(nombre(codigo)) + '</option>') + '</select></label>';
-      caja.querySelector('select').addEventListener('change', e => {
-        codigo = e.target.value; guardar(CLAVE, codigo); pintarPais();
-        document.dispatchEvent(new CustomEvent('rwadar:pais', { detail: { codigo } }));
-      });
+      let b = caja.querySelector('.cb-pais-btn');
+      if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'cb-pais-btn'; b.innerHTML = '<i></i><span translate="no"></span>'; b.setAttribute('aria-expanded', 'false'); caja.append(b); }
+      b.querySelector('span').textContent = n; b.dataset.codigo = c;
+      b.setAttribute('aria-label', di('País de residencia: ' + n + '. Cambiar', 'Country of residence: ' + n + '. Change'));
     }
+    if (!window.RWAdarPais) for (const x of document.querySelectorAll('[data-pais-nombre]')) { x.setAttribute('translate', 'no'); x.textContent = n; }
+    pintarBandas();
   }
+  function cerrar(devolver) {
+    if (!abierto) return;
+    const { menu, boton } = abierto; abierto = null; menu.remove(); boton.setAttribute('aria-expanded', 'false');
+    if (devolver) boton.focus();
+  }
+  function abrir(boton) {
+    const caja = boton.closest('[data-cab-pais]'), menu = document.createElement('div'), c = codigo();
+    menu.className = 'cb-pais-menu'; menu.setAttribute('role', 'dialog'); menu.setAttribute('translate', 'no');
+    menu.setAttribute('aria-label', di('Elige tu país de residencia', 'Choose your country of residence'));
+    const lista = datos ? datos.paises : [[c, nombre(c, 'es'), nombre(c, 'en'), 0, 0]], orden = lista.slice().sort((a, b) => a[enIngles() ? 2 : 1].localeCompare(b[enIngles() ? 2 : 1], di('es', 'en')));
+    menu.innerHTML = '<h2>' + di('Tu país de residencia', 'Your country of residence') + '</h2><p>' + di('Determina qué ofertas puedes contratar. El idioma se elige aparte: cambiar de país nunca lo cambia por ti.', 'It decides which offers you can take up. Language is separate: changing country never changes it for you.') + '</p>' +
+      [...new Set([...(POPULARES.includes(c) ? [] : [c]), ...POPULARES])].map(k => '<button type="button" class="cb-pais-op" data-codigo="' + k + '" aria-pressed="' + (k === c) + '"><span>' + esc(nombre(k)) + '<small>' + esc(notaPais(k)) + '</small></span></button>').join('') +
+      '<label class="cb-pais-otro">' + di('Otro país', 'Another country') + '<select autocomplete="country">' + orden.map(p => '<option value="' + p[0] + '"' + (p[0] === c ? ' selected' : '') + '>' + esc(p[enIngles() ? 2 : 1]) + '</option>').join('') + '</select></label>';
+    caja.append(menu); boton.setAttribute('aria-expanded', 'true'); abierto = { menu, boton };
+    menu.addEventListener('click', e => { const o = e.target.closest('[data-codigo]'); if (o) { elegir(o.dataset.codigo); cerrar(true); } });
+    menu.querySelector('select').addEventListener('change', e => { elegir(e.target.value); cerrar(true); });
+    const primero = menu.querySelector('[aria-pressed=true]') || menu.querySelector('button'); if (primero) primero.focus({ preventScroll: true });
+  }
+  function elegir(c) {
+    if (window.RWAdarPais) window.RWAdarPais.elegir(c);
+    else { propio = c; guardar(CLAVE, c); }
+    pintarPais();
+    document.dispatchEvent(new CustomEvent('rwadar:pais', { detail: { codigo: c } }));
+  }
+
+  /* ---- Los dos avisos de debajo de la cabecera, solo con un país elegido y una vez por visita ---- */
+  function pintarBandas() {
+    const cab = document.getElementById('cbCabecera'), c = codigo(); if (!cab) return;
+    for (const b of document.querySelectorAll('.cb-banda')) b.remove();
+    if (!leer(CLAVE)) return;
+    const visto = k => leer('rwadar-aviso-' + k + '-' + c, 'sessionStorage') === '1', p = ficha(c);
+    const poner = (k, clase, html, si, textoSi, textoNo) => {
+      const d = document.createElement('div'); d.className = 'cb-banda' + clase; d.setAttribute('translate', 'no'); d.setAttribute('role', 'status');
+      d.innerHTML = '<div class="cb-banda-in"><p>' + html + '</p>' + (textoSi ? '<button type="button" class="cb-banda-si">' + textoSi + '</button>' : '') + '<button type="button" class="cb-banda-no">' + textoNo + '</button></div>';
+      const fuera = () => { guardar('rwadar-aviso-' + k + '-' + c, '1', 'sessionStorage'); d.remove(); };
+      const b = d.querySelector('.cb-banda-si'); if (b) b.addEventListener('click', () => { fuera(); si(); });
+      d.querySelector('.cb-banda-no').addEventListener('click', fuera);
+      cab.after(d);
+    };
+    const n = '<strong>' + esc(nombre(c)) + '</strong>';
+    if (p && !p[3] && !p[4] && !visto('revision')) poner('revision', ' cb-banda--ambar', di(n + ' está en revisión. Aún no hemos confirmado ninguna oferta para quien reside allí, así que no la damos por hecha.', n + ' is under review. We have not confirmed any offer for its residents yet, so we do not assume it.'), null, '', di('Entendido', 'Got it'));
+    if (DE_INGLES.has(c) && !enIngles() && document.querySelector('[data-elegir-idioma=en]') && !visto('idioma')) poner('idioma', '', 'Estás explorando ' + n + '. ¿Quieres ver RWAdar en inglés? Tu idioma no cambia solo por cambiar de país.',
+      () => document.querySelector('[data-elegir-idioma=en]').click(), 'Ver en English', 'Seguir en español');
+  }
+
   function montarPais() {
-    if (window.RWAdarPais) return;
+    document.addEventListener('click', e => {
+      const b = e.target.closest && e.target.closest('.cb-pais-btn'), otro = e.target.closest && e.target.closest('[data-cab-abrir-pais]');
+      const boton = b || (otro && document.querySelector('.cb-pais-btn'));
+      if (boton) { const ya = abierto && abierto.boton === boton; cerrar(); if (!ya) { if (otro) window.scrollTo({ top: 0 }); pedir().catch(() => {}).then(() => abrir(boton)); } return; }
+      if (abierto && !abierto.menu.contains(e.target)) cerrar();
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && abierto) { e.stopPropagation(); cerrar(true); } });
+    if (window.RWAdarPais) window.RWAdarPais.alCambiar(pintarPais);
     pintarPais();
     const alHueco = window.requestIdleCallback ? f => window.requestIdleCallback(f, { timeout: 2500 }) : f => setTimeout(f, 600);
     alHueco(() => pedir().then(pintarPais).catch(() => { /* se queda el país guardado */ }));
-    if (window.MutationObserver) new MutationObserver(pintarPais).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
-    document.addEventListener('rwadar:pais-externo', e => { codigo = e.detail.codigo; pintarPais(); });
+    if (window.MutationObserver) new MutationObserver(() => { cerrar(); pintarPais(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   }
-  /* Quien ha entrado en este navegador ve su perfil en vez de «Entrar». Lo apunta Inicio al confirmar la sesión. */
+  /* Quien ha entrado en este navegador ve su cuenta en vez de «Entrar». Lo apunta Inicio al confirmar la sesión. */
   function montarCuenta() {
     if (window.RWAdarPais || leer(CUENTA) !== '1') return;
-    for (const a of document.querySelectorAll('[data-cb-entrar]')) { a.textContent = 'Mi perfil'; a.href = '/#perfil'; }
-    for (const a of document.querySelectorAll('[data-cb-crear]')) a.hidden = true;
+    for (const a of document.querySelectorAll('[data-cb-entrar]')) { a.textContent = 'Mi cuenta'; a.href = '/#perfil'; }
   }
-  function iniciar() { document.querySelectorAll('[data-cb-buscar]').forEach(montarBuscador); montarMenu(); montarPais(); montarCuenta(); }
+  function iniciar() { montarPais(); montarCuenta(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar, { once: true }); else iniciar();
 })();
