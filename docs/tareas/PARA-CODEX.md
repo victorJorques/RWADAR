@@ -14,6 +14,8 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   Comparar ofertas (hasta tres) es `ComparativaOfertas`, en `Comparador.js`. Lo guardado sale de Perfil a su pestaña.
 - **Pruebas:** `tests/interfaz-20261223.test.cjs` (grupos, radar, Guardados y que todo texto nuevo tenga inglés); las que
   describían el diseño anterior, al día. Solo cambia JavaScript: va por OTA.
+- **Publicado el mismo día:** la OTA en Android e iPhone y la web en producción. La comprobación de después dio un fallo que no era de la
+  web: Cloudflare cifra el correo del «Contacto» del pie y `comprobar-publicado.mjs` no lo deshacía. Corregido.
 - **Ya no se usan en pantalla:** `PaisInicio`, `OfertasPorPais`, `RecienAnadidas`, `FichaOferta` e `IntroOfertas`.
 
 ## 23 de diciembre de 2026 (139) · Claude · Interfaz nueva de la web, según el prototipo de Víctor
