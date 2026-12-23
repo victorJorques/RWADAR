@@ -1,117 +1,60 @@
 import React from 'react';
-import { Image, StyleSheet } from 'react-native';
+import { StyleSheet } from 'react-native';
 import Svg, { Path, Rect } from 'react-native-svg';
 import { Pressable, Text, View } from './Idioma';
 import { C, F, R, T } from '../lib/tema';
 import { tacto } from '../lib/tacto';
 
 /* ---------------------------------------------------------------------
-   Nuestras redes (16/12/2026), la misma franja que la web (#iniRedes):
-   el último post de la página de RWAdar en LinkedIn (miniatura con la
-   cifra, la pregunta y «Opina en LinkedIn ↗») y «Síguenos» con los logos
-   oficiales de LinkedIn (#0A66C2 con la «in» blanca) y X (blanco sobre
-   negro). Pedida por la dirección el 15/12 («mini sección en primera plana
-   con nuestras redes… que vayan a nuestras redes sociales», «los enlaces que
-   sean los logos oficiales») y el 16/12, al no verla en la app.
-   Se cambia a mano con cada post, igual que en la web: la imagen (se sirve
-   desde la web, como el logo de Colaboradoras), el enlace, la fecha y el
-   texto, aquí, en rwadar-site/index.html y en lib/idioma-en.js.
+   «Sigue el radar cada día» (23/12/2026): la misma franja que la web
+   (#iniRedes), como en el prototipo de la interfaz: título, una frase y un
+   botón redondo por red. Solo las redes que existen: X y LinkedIn. Una red
+   nueva se añade aquí y en `rwadar-cabecera.js` de la web.
    --------------------------------------------------------------------- */
 export const REDES = Object.freeze({
-  post: Object.freeze({
-    url: 'https://www.linkedin.com/feed/update/urn:li:activity:7539623805800013824/',
-    imagen: 'https://rwadar.pages.dev/assets/redes/beneficios-bolsa-2026-640.webp',
-    proporcion: 4 / 5,
-    alt: 'Gráfico de RWAdar: en la bolsa de EE. UU., los beneficios esperados para 2026 suben un 34 % y la bolsa, un 3 % en el año. Datos a 11 de diciembre de 2026.',
-    meta: 'Nuestro último post · 18/12',
-    titulo: 'Beneficios +34 %. Bolsa +3 %. ¿Quién se equivoca? 👇',
-  }),
-  linkedin: 'https://www.linkedin.com/company/rwadar/',
   x: 'https://x.com/RWAdarES',
+  linkedin: 'https://www.linkedin.com/company/rwadar/',
 });
 
-const PATH_LI = 'M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z';
-const PATH_X = 'M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z';
+const PATH_X = 'M4 3h3.2l4.3 5.8L16.7 3H20l-6.9 8.2L20.5 21h-3.2l-4.7-6.3L7 21H3.7l7.4-8.8z';
+const PATH_LI = 'M8 10.5V17M8 7.4v.1M11.5 17v-3.6c0-1.5 1-2.6 2.4-2.6s2.4 1.1 2.4 2.6V17';
 
-function LogoLinkedIn({ tamano }) {
-  return (
-    <Svg width={tamano} height={tamano} viewBox="0 0 24 24" accessible={false}>
-      <Rect x="2.5" y="2.5" width="19" height="19" fill="#fff" />
-      <Path fill="#0A66C2" d={PATH_LI} />
-    </Svg>
-  );
-}
-function LogoX({ tamano }) {
-  return (
-    <Svg width={tamano} height={tamano} viewBox="0 0 24 24" accessible={false}>
-      <Path fill="#fff" d={PATH_X} />
-    </Svg>
-  );
-}
+const LogoX = () => <Svg width={19} height={19} viewBox="0 0 24 24" accessible={false}><Path fill={C.tx} d={PATH_X} /></Svg>;
+const LogoLinkedIn = () => (
+  <Svg width={19} height={19} viewBox="0 0 24 24" fill="none" stroke={C.tx} strokeWidth={1.9} strokeLinecap="round" strokeLinejoin="round" accessible={false}>
+    <Rect x="3.5" y="3.5" width="17" height="17" rx="3.5" />
+    <Path d={PATH_LI} />
+  </Svg>
+);
 
-// La miniatura: 132 px de ancho y 9/10 de proporción. La imagen la cubre entera,
-// pegada a la izquierda y centrada en alto, como en la web (object-fit: cover;
-// object-position: 0 50%). `proporcion` es ancho/alto de la imagen del post (16/9 si no se dice).
-const MINI_ANCHO = 132;
-const MINI_ALTO = Math.round(MINI_ANCHO * 10 / 9);
-function tamMini(proporcion = 16 / 9) {
-  const width = Math.max(MINI_ANCHO, Math.round(MINI_ALTO * proporcion));
-  const height = Math.round(width / proporcion);
-  return { width, height, top: Math.round((MINI_ALTO - height) / 2) };
+/* Los botones solos: también en el pie de Inicio. */
+export function BotonesRedes({ onAbrirEnlace, estilo }) {
+  const abrir = (url) => { tacto.abrir(); onAbrirEnlace?.(url); };
+  return (
+    <View style={[e.lista, estilo]}>
+      <Pressable testID="redes-x" onPress={() => abrir(REDES.x)} style={({ pressed }) => [e.red, pressed && e.redPulsada]}
+        accessibilityRole="link" accessibilityLabel="RWAdar en X"><LogoX /></Pressable>
+      <Pressable testID="redes-linkedin" onPress={() => abrir(REDES.linkedin)} style={({ pressed }) => [e.red, pressed && e.redPulsada]}
+        accessibilityRole="link" accessibilityLabel="RWAdar en LinkedIn"><LogoLinkedIn /></Pressable>
+    </View>
+  );
 }
 
 export default function RedesInicio({ onAbrirEnlace }) {
-  const abrir = (url) => { tacto.abrir(); onAbrirEnlace?.(url); };
-  const p = REDES.post;
   return (
     <View style={e.caja} testID="redes-inicio">
-      <Text style={e.oculto} accessibilityRole="header">Nuestras redes</Text>
-      <Pressable testID="redes-post" onPress={() => abrir(p.url)} style={({ pressed }) => [e.post, pressed && e.pulsado]}
-        accessibilityRole="link" accessibilityLabel={`${p.titulo} Opina en LinkedIn`}>
-        <View style={e.mini}>
-          <Image source={{ uri: p.imagen }} style={[e.miniImg, tamMini(p.proporcion)]} resizeMode="cover" accessibilityIgnoresInvertColors alt={p.alt} />
-        </View>
-        <View style={e.txt}>
-          <View style={e.meta}>
-            <LogoLinkedIn tamano={16} />
-            <Text style={e.metaTxt}>{p.meta}</Text>
-          </View>
-          <Text style={e.tit}>{p.titulo}</Text>
-          <Text style={e.cta}>Opina en LinkedIn<Text style={e.flecha}>{' ↗'}</Text></Text>
-        </View>
-      </Pressable>
-      <View style={e.siguenos}>
-        <Text style={e.siguenosTxt}>Síguenos</Text>
-        <Pressable testID="redes-linkedin" onPress={() => abrir(REDES.linkedin)} hitSlop={4}
-          style={({ pressed }) => [e.red, pressed && e.redPulsada]} accessibilityRole="link" accessibilityLabel="RWAdar en LinkedIn">
-          <LogoLinkedIn tamano={32} />
-        </Pressable>
-        <Pressable testID="redes-x" onPress={() => abrir(REDES.x)} hitSlop={4}
-          style={({ pressed }) => [e.red, e.redX, pressed && e.redPulsada]} accessibilityRole="link" accessibilityLabel="@RWAdarES en X">
-          <LogoX tamano={18} />
-        </Pressable>
-      </View>
+      <Text style={e.titulo} accessibilityRole="header">Sigue el radar cada día</Text>
+      <Text style={e.texto}>Novedades, nuevas ofertas y avisos de disponibilidad en tu país, también en redes.</Text>
+      <BotonesRedes onAbrirEnlace={onAbrirEnlace} />
     </View>
   );
 }
 
 const e = StyleSheet.create({
-  caja: { marginTop: 8, marginBottom: 4, borderRadius: R.l, borderWidth: 1, borderColor: C.bd, backgroundColor: C.s1, overflow: 'hidden' },
-  oculto: { position: 'absolute', width: 1, height: 1, opacity: 0 },
-  post: { flexDirection: 'row', alignItems: 'center', gap: 14, padding: 12 },
-  pulsado: { backgroundColor: C.s2 },
-  mini: { width: MINI_ANCHO, height: MINI_ALTO, borderRadius: R.m, overflow: 'hidden', backgroundColor: '#10100e' },
-  miniImg: { position: 'absolute', left: 0 },
-  txt: { flex: 1, minWidth: 0, gap: 6 },
-  meta: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-  metaTxt: { fontFamily: F.semi, fontSize: 12, lineHeight: 16, color: C.tx3 },
-  tit: { fontFamily: F.negrita, fontSize: 15, lineHeight: 20, letterSpacing: -0.15, color: C.tx },
-  cta: { fontFamily: F.semi, fontSize: 14, lineHeight: 19, color: '#4C9EEB' },
-  flecha: { fontFamily: F.semi, color: '#4C9EEB' },
-  siguenos: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 12, paddingVertical: 10,
-    borderTopWidth: 1, borderTopColor: C.bd },
-  siguenosTxt: { ...T.menor, flex: 1, fontFamily: F.semi, fontSize: 14, lineHeight: 19, color: C.tx2 },
-  red: { width: 44, height: 44, borderRadius: 10, alignItems: 'center', justifyContent: 'center' },
-  redX: { width: 40, height: 40, margin: 2, backgroundColor: '#000', borderWidth: 1, borderColor: 'rgba(255,255,255,0.22)' },
-  redPulsada: { opacity: 0.8 },
+  caja: { marginTop: 20, padding: 16, borderRadius: R.l, borderWidth: 1, borderColor: C.bd, backgroundColor: C.s1 },
+  titulo: { fontFamily: F.negrita, fontSize: 17, lineHeight: 22, letterSpacing: -0.2, color: C.tx },
+  texto: { ...T.menor, fontSize: 14, lineHeight: 20, color: C.tx2, marginTop: 4 },
+  lista: { flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 14 },
+  red: { width: 44, height: 44, borderRadius: 22, borderWidth: 1, borderColor: C.bd, backgroundColor: C.s2, alignItems: 'center', justifyContent: 'center' },
+  redPulsada: { opacity: 0.7 },
 });

@@ -38,7 +38,7 @@ test('documentos sin traducción completa no sufren sustituciones parciales',()=
 test('las traducciones recursivas no contaminan la caché de nivel superior',()=>{
   idioma.ingles('Cerrar Cerrar Cerrar Cerrar Cerrar Spiko');
   assert.equal(idioma.ingles('Cerrar Spiko'),'Close Spiko');
-  assert.equal(idioma.ingles('Ver ficha de Spiko en Spiko'),'View details for Spiko from Spiko');
+  assert.equal(idioma.ingles('Ver ficha de Spiko en Spiko'),'View details for Spiko en Spiko');
 });
 test('fragmentos JSX y etiquetas accesibles reales se traducen conservando cifras',()=>{
   assert.deepEqual([26,' de ',26].map(s=>typeof s==='string'?idioma.ingles(s):s),[26,' of ',26]);

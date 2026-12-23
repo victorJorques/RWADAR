@@ -78,7 +78,8 @@ paso('el único CTA de contacto abre correo y no existe formulario de captación
   ctas.length === 1
   && /\bhref="mailto:rwadares@gmail\.com\?/.test(ctas[0][1])
   && !/<form\b/i.test(pagina)
-  && !/<button\b/i.test(pagina));
+  // Los botones de la cabecera común (país e idioma, 23/12/2026) no son de contacto.
+  && !/<button\b/i.test(pagina.replace(/<!--cab:ini-->[\s\S]*?<!--cab:fin-->/, '')));
 
 paso('muestra el correo copiable y enlaza la privacidad junto al CTA',
   /class="correo-copiable"[\s\S]*?>rwadares@gmail\.com<\/a>/.test(pagina)
@@ -156,6 +157,7 @@ paso('la PWA elimina sus copias antiguas y no sirve la página desde caché',
 const scriptsCsp = [
   '<script src="/assets/idioma-previo-20261104.js" data-idioma-en="/assets/idioma-en-20261022.js"></script>',
   '<script src="/assets/analitica-20260927.js" defer></script>',
+  '<script src="/assets/cabecera-20261223.js" defer></script>', // cabecera, pie y barra únicos (23/12/2026)
   '<script src="/assets/idioma-20261022.js" defer></script>',
   '<script src="/assets/idioma-web-20261022.js" defer></script>'
 ];

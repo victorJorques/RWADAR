@@ -1,7 +1,6 @@
 'use strict';
 
-/* «Nuestras redes» en Inicio (16/12/2026): la app lleva la misma franja que la web (#iniRedes), con los mismos
-   enlaces, imagen, fecha y texto; va justo después de la cabecera y todos sus textos tienen inglés. */
+/* «Sigue el radar cada día» (23/12/2026): la app lleva la misma franja que la web (#iniRedes), con los mismos enlaces y textos. */
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -22,25 +21,25 @@ const cadena = (clave) => {
 };
 const bloqueWeb = web.slice(web.indexOf('id="iniRedes"'), web.indexOf('</section>', web.indexOf('id="iniRedes"')));
 
-test('los enlaces, la imagen y los textos son los de la franja de la web', () => {
+const TEXTOS = ['Sigue el radar cada día', 'Novedades, nuevas ofertas y avisos de disponibilidad en tu país, también en redes.'];
+
+test('los enlaces y los textos son los de la franja de la web, y no hay ninguna red que no exista', () => {
   assert.ok(bloqueWeb.length > 100, 'la web no tiene la franja #iniRedes');
-  for (const clave of ['url', 'linkedin', 'x']) assert.ok(bloqueWeb.includes(`href="${cadena(clave)}"`), clave);
-  assert.ok(bloqueWeb.includes(new URL(cadena('imagen')).pathname), 'imagen');
-  for (const clave of ['meta', 'titulo', 'alt']) assert.ok(bloqueWeb.includes(cadena(clave)), clave);
+  for (const clave of ['linkedin', 'x']) assert.ok(bloqueWeb.includes(`href="${cadena(clave)}"`), clave);
+  for (const t of TEXTOS) { assert.ok(bloqueWeb.includes(t), t); assert.ok(componente.includes(t), t); }
+  assert.equal((bloqueWeb.match(/class="x-red"/g) || []).length, 2);
+  assert.doesNotMatch(componente + bloqueWeb, /instagram\.com|youtube\.com|t\.me\//i);
 });
 
-test('va justo después de la cabecera, antes de Ofertas por país, y abre los enlaces con onAbrirEnlace', () => {
+test('va después de las ofertas, como en la web, y abre los enlaces con onAbrirEnlace', () => {
   const i = inicio.indexOf('<RedesInicio onAbrirEnlace={onAbrirEnlace} />');
-  assert.ok(i > inicio.indexOf('{t.portada.aviso}'), 'después de la cabecera');
-  assert.ok(i < inicio.indexOf('<PaisInicio'), 'antes de Ofertas por país');
+  assert.ok(i > inicio.indexOf('<RecienAnadidas'), 'después de las ofertas');
   assert.match(componente, /onAbrirEnlace\?\.\(url\)/);
-  for (const clave of ['url', 'linkedin', 'x', 'imagen']) assert.match(cadena(clave), /^https:\/\//);
+  for (const clave of ['linkedin', 'x']) assert.match(cadena(clave), /^https:\/\//);
 });
 
 test('todos sus textos tienen inglés', () => {
-  const textos = [cadena('meta'), cadena('titulo'), cadena('alt'), 'Nuestras redes', 'Opina en LinkedIn', 'Síguenos',
-    'RWAdar en LinkedIn', '@RWAdarES en X'];
   const fuente = leer(RAIZ, 'lib', 'idioma-en.js');
-  for (const t of textos) assert.ok(fuente.includes(JSON.stringify(t)), `sin inglés: ${t}`);
+  for (const t of [...TEXTOS, 'RWAdar en LinkedIn', 'RWAdar en X']) assert.ok(fuente.includes(JSON.stringify(t)), `sin inglés: ${t}`);
   assert.ok(dic);
 });

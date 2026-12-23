@@ -316,6 +316,10 @@ button.x-pf{cursor:pointer}.x-pf:last-child{border-bottom:0}:is(button,a,label).
 .x-idioma :is(button,a){min-width:38px;min-height:36px;padding:0 10px;border:0;border-radius:999px;background:none;color:var(--x-tx2);font:700 .78125rem/36px var(--x-letra);text-align:center;text-decoration:none;cursor:pointer}
 .x-idioma :is([aria-pressed=true],[aria-current=true]){background:var(--x-elev);color:var(--x-tx)}
 
+.x-titulares{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 0;padding:0;list-style:none}
+.x-titular{display:flex;flex-direction:column;justify-content:space-between;gap:6px;height:100%;min-height:64px;padding:13px 15px;border:1px solid var(--x-linea);border-radius:14px;background:var(--x-sup);color:var(--x-tx);text-decoration:none}
+.x-titular:hover{border-color:#3A3732}.x-titular b{font-size:.90625rem;font-weight:700;line-height:1.35}.x-titular small{color:var(--x-tx2);font-size:.75rem;line-height:1.4}
+@media (max-width:767px){.x-titulares{grid-template-columns:1fr}}
 @media (max-width:980px){
   .x-hero{grid-template-columns:minmax(0,1fr) 340px;gap:24px}
   .x-rejilla{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -367,9 +371,9 @@ button.x-pf{cursor:pointer}.x-pf:last-child{border-bottom:0}:is(button,a,label).
   .x-osc-cat,.x-osc-min{display:none}
   .x-osc-est{left:5px;right:5px;bottom:8px;max-width:none;justify-content:center;gap:4px;padding:4px 5px;line-height:1.2;text-align:left}
   .x-of-txt{padding:11px 12px 6px}.x-of-txt :is(h2,h3,h4){font-size:.90625rem}
-  .x-of-datos li{margin-right:7px;padding-right:7px}.x-of-datos b{font-size:.75rem}
+  .x-of-datos{flex-wrap:wrap;row-gap:2px}.x-of-datos li,.x-of-datos li:is(:first-child,:last-child){flex:0 0 auto;max-width:100%;margin-right:11px;padding-right:0;border:0}.x-of-datos li:last-child{margin:0}.x-of-datos b{font-size:.75rem}
   .x-of-bot{gap:5px;padding:2px 12px 11px}
-  .x-of-bot .x-b2{min-height:38px;padding:7px 6px;font-size:.75rem}.x-of-bot .x-chip{min-height:38px;padding:7px;font-size:.75rem}
+  .x-of-bot .x-b2{min-height:38px;padding:7px 4px;font-size:.75rem;white-space:nowrap}.x-of-bot .x-chip{min-height:38px;padding:7px;font-size:.75rem}
   .x-filtros{margin:0 -14px;padding-inline:14px}
   .x-pil{min-height:38px}
   .x-mas{grid-template-columns:1fr 1fr}.x-mas>:first-child{grid-column:1/-1}.x-mas .buscar-vistas{grid-column:1/-1}.x-mas .buscar-vistas button{flex:1}.x-mas :is(input[type=search],select){font-size:1rem}

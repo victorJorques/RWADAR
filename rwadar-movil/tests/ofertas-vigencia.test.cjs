@@ -103,6 +103,9 @@ function cargarWeb(ahora) {
   vm.createContext(contexto);
   vm.runInContext(DIA_ESPANA_WEB, contexto);
   vm.runInContext(codigo.slice(inicio, fin), contexto);
+  // La tarjeta del prototipo (23/12/2026) y los filtros nuevos de Ofertas viven fuera del fragmento.
+  Object.assign(contexto, { emiMin: '', emiVista: 'parati', botonCompararOferta: () => '', OFERTA_DESTACADA: { slug: '' }, pintarResumenOfertas() {}, pintarMandosOfertas() {} });
+  cargarFuncionesWeb(contexto, ['CATMETA', 'catTarjeta', 'claseCatOferta', 'rutaFichaOferta', 'paisWeb', 'nombrePaisUsuario', 'fechaTarjetaInicio', 'altaOferta', 'costeCortoInicio', 'estadoListaPais', 'lugarTarjetaHtml']);
   return { contexto, dialogo };
 }
 
@@ -131,14 +134,14 @@ test('web y móvil conservan el último día completo y retiran cifras al siguie
     assert.doesNotMatch(webVigente.tarjetaOfertaLocal(dato), centinelas);
     // «válidas hasta hoy» (LISTA-FINAL fila 14) va en la ficha; la tarjeta web
     // sencilla (05/11/2026) solo dice un problema de revisión.
-    assert.doesNotMatch(webVigente.tarjetaOfertaLocal(dato), /cifras válidas|escaparate-estado-linea/);
-    assert.match(webVigente.tarjetaOfertaLocal(dato), /aria-label="Ver ficha de Oferta de prueba en Proveedor"/);
+    assert.doesNotMatch(webVigente.tarjetaOfertaLocal(dato), /cifras válidas|x-of-alerta/);
+    assert.match(webVigente.tarjetaOfertaLocal(dato), /aria-label="Ver ficha de Oferta de prueba"/);
     assert.doesNotMatch(webCaducada.tarjetaOfertaLocal(dato), centinelas);
-    assert.match(webCaducada.tarjetaOfertaLocal(dato), /escaparate-estado-linea caducado/);
-    assert.match(webCaducada.tarjetaOfertaLocal(dato), /aria-label="Ver ficha de Oferta de prueba en Proveedor"/);
+    assert.match(webCaducada.tarjetaOfertaLocal(dato), /<p class="x-of-alerta">cifras por actualizar<\/p>/);
+    assert.match(webCaducada.tarjetaOfertaLocal(dato), /aria-label="Ver ficha de Oferta de prueba"/);
     for (const vista of [vistaVigente, vistaCaducada]) {
       vista.contexto.ESCAPARATE_LOCAL = { ofertas: [dato], secundario: [] };
-      assert.doesNotMatch(vista.contexto.tarjetaOfertaLocal(dato), /href=/);
+      assert.deepEqual([...vista.contexto.tarjetaOfertaLocal(dato).matchAll(/href="([^"]+)"/g)].map(m => m[1]), ['/ofertas/' + dato.slug], 'el único enlace de la tarjeta es su ficha');
       vista.contexto.abrirDetalleOfertaLocal(dato.slug);
       assert.ok(vista.dialogo.innerHTML.includes(`href="${dato.url}"`));
     }
@@ -225,7 +228,7 @@ test('una web abierta revisa las cifras a medianoche sin depender de una respues
     assert.ok(inicio > 0 && fin > inicio);
     vm.runInContext(codigo.slice(inicio, fin), contexto);
     contexto.refrescarVigenciaOfertas();
-    assert.doesNotMatch(html, /escaparate-estado-linea/);
+    assert.doesNotMatch(html, /x-of-alerta/);
     contexto.abrirDetalleOfertaLocal(oferta.slug);
     assert.match(contexto.document.getElementById().innerHTML, /97,13/);
     assert.match(contexto.document.getElementById().innerHTML, /válidas hasta hoy/);
@@ -233,7 +236,7 @@ test('una web abierta revisa las cifras a medianoche sin depender de una respues
     reloj.setTime(caducada.getTime());
     temporizador();
     assert.doesNotMatch(html, centinelas);
-    assert.match(html, /escaparate-estado-linea caducado/);
+    assert.match(html, /<p class="x-of-alerta">cifras por actualizar<\/p>/);
     contexto.abrirDetalleOfertaLocal(oferta.slug);
     assert.doesNotMatch(contexto.document.getElementById().innerHTML, centinelas);
   }
@@ -494,17 +497,19 @@ test('las 28 fichas reales conservan documentación y referencias fechadas en we
     assert.ok(movil.documentacionOferta(o, ahora), o.slug);
     const tarjetaWeb = contexto.tarjetaOfertaLocal(o);
     const tarjetaMovil = textoRenderizado(componentes.FichaOferta({ oferta: o }));
-    for (const tarjeta of [tarjetaWeb, tarjetaMovil]) {
+    // La web (23/12/2026) lo dice en su tarjeta: el estado en el país y el mínimo, o que las cifras están por actualizar.
+    assert.match(tarjetaWeb, /Sin confirmar/); assert.doesNotMatch(tarjetaWeb, /Pendiente de revisión/);
+    for (const tarjeta of [tarjetaMovil]) {
       assert.match(tarjeta, /No verificado/);
       assert.match(tarjeta, /Sin confirmar/);
       assert.doesNotMatch(tarjeta, /Pendiente de revisión/);
     }
-    // La tarjeta web sencilla (05/11/2026) no lleva fecha: la fecha de la fuente, en la ficha.
-    assert.doesNotMatch(tarjetaWeb, /<time\b|Fuente revisada el/);
+    // La tarjeta web (23/12/2026) lleva una sola fecha, la de su revisión; la de la fuente, en la ficha.
+    assert.ok((tarjetaWeb.match(/<time\b/g) || []).length <= 1 && !/Fuente revisada el/.test(tarjetaWeb));
     // Tampoco la móvil (05/11/2026): la consulta de la fuente, en la ficha.
     assert.doesNotMatch(tarjetaMovil, /\d{2}\/\d{2}\/\d{4}|Fuente consultada|Revisión documental/, o.slug);
     const ultimaConsulta = doc.referencias.map(r => r.fechaConsulta).sort().at(-1);
-    assert.ok(tarjetaWeb.includes('data-oferta-detalle="'+o.slug+'"'));
+    assert.ok(tarjetaWeb.includes('data-ficha-oferta="'+o.slug+'"'));
     assert.equal(contexto.ofertaDetalleLocalPorSlug(o.slug), o);
     contexto.abrirDetalleOfertaLocal(o.slug);
     const detalleWeb = dialogo.innerHTML;
@@ -647,7 +652,7 @@ function webV2Cliente(lote, ahora = new Date('2026-09-27T12:00:00Z')) {
   Object.assign(contexto, { MODO_LOCAL_SEGURO: false, ESCAPARATE_LOCAL: null,
     CATALOGO_EMBEBIDO_BLOQUEADO: false, CATALOGO_CADUCADO: false, CATALOGO_SIN_COMPROBAR: false,
     CATALOGO_RETIRADO: false, emiCat: '', emiOrden: 'rent', emiColeccion: 'principales' });
-  cargarFuncionesWeb(contexto, ['CATMETA', 'ACCESOS', 'TICKETS', 'EDITORIAL_OFERTA_POR_CATEGORIA', 'EDITORIAL_OFERTA_POR_SLUG',
+  cargarFuncionesWeb(contexto, ['ACCESOS', 'TICKETS', 'EDITORIAL_OFERTA_POR_CATEGORIA', 'EDITORIAL_OFERTA_POR_SLUG',
     'textoDato', 'numeroRemoto', 'booleanoOpcional', 'cifraCatalogoRemota',
     'ESTADOS_VERIFICACION_LOCAL', 'fuenteVerificacionLocal', 'campoVerificacionLocal', 'validarVerificacionLocal',
     'MANIFIESTO_CATALOGO_V2_ACEPTADO', 'metadatosCatalogoV2', 'validarManifiestoCatalogoV2',
@@ -669,12 +674,12 @@ test('V2 recorre REST y normalizadores hasta tres grupos web y detalles document
   contexto.pintarEmisiones();
   const html = nodos.emiLista.innerHTML;
   assert.match(nodos.movilOfertasEstado.textContent, /24 de 24 principales/);
-  assert.match(html, /21 de 21 ofertas/); assert.match(html, /4 de 4 ofertas/);
+  assert.match(html, /Reventa entre inversores<\/h3><small>\(21\)/); assert.match(html, /Próximas ofertas<\/h3><small>\(4\)/);
   assert.match(html, /No confirman el precio de hoy, que se pueda comprar o vender ni que sigan disponibles/);
   assert.match(html, /No confirman que vayan a abrir, cuándo lo harán ni que puedas invertir/);
   assert.doesNotMatch(html, /9043 CHF/);
-  const principales = html.slice(0, html.indexOf('<details class="catalogo-referencias"'));
-  assert.equal((principales.match(/data-oferta-detalle=/g) || []).length, 24);
+  const principales = html.slice(0, html.indexOf('data-coleccion="secundario"'));
+  assert.equal((principales.match(/data-ficha-oferta=/g) || []).length, 24);
   const componentes = componentesMoviles(ahora);
   for (const o of adaptado.ofertas.filter(o => o.coleccion !== 'principales')) {
     contexto.abrirDetalleOfertaLocal(o.slug);
@@ -722,7 +727,7 @@ test('V2 conserva los tres grupos y el detalle abierto al vencer el lote, con el
   assert.equal(contexto.P.length, 26); assert.equal(contexto.EMI.length, 49);
   assert.equal(contexto.CATALOGO_CADUCADO, true); assert.equal(contexto.CATALOGO_EMBEBIDO_BLOQUEADO, false);
   assert.equal(dialogo.open, true);
-  assert.match(nodos.emiLista.innerHTML, /data-oferta-detalle=/);
+  assert.match(nodos.emiLista.innerHTML, /data-ficha-oferta=/);
   assert.equal(nodos.avisoCatalogoOfertas.hidden, false);
   assert.match(nodos.avisoCatalogoOfertas.textContent, /^Revisión pendiente\. /);
   assert.ok(contexto.EMI.filter(o => o.coleccion === 'principales')
@@ -857,9 +862,9 @@ test('la entrega V2 real y versionada recorre 49 fichas, ambos clientes y el ven
     assert.equal(nativo.fecha, '2026-09-28');
     contexto.pintarEmisiones();
     assert.match(nodos.movilOfertasEstado.textContent, /24 de 24 principales/);
-    assert.match(nodos.emiLista.innerHTML, /21 de 21 ofertas/);
-    assert.match(nodos.emiLista.innerHTML, /4 de 4 ofertas/);
-    assert.equal((nodos.emiLista.innerHTML.match(/data-oferta-detalle=/g) || []).length, 49);
+    assert.match(nodos.emiLista.innerHTML, /Reventa entre inversores<\/h3><small>\(21\)/);
+    assert.match(nodos.emiLista.innerHTML, /Próximas ofertas<\/h3><small>\(4\)/);
+    assert.equal((nodos.emiLista.innerHTML.match(/data-ficha-oferta=/g) || []).length, 49);
     for (const o of nativo.ofertas) {
       const doc = o.documentacion;
       contexto.abrirDetalleOfertaLocal(o.slug);

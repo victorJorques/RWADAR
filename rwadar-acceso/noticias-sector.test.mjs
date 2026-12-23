@@ -84,7 +84,7 @@ test('/datos/noticias-v2.json (y el v1 de la app instalada) se publican como rec
   // El script de la sección no usa innerHTML ni habla con nadie más que con su propio sitio.
   const js = lee('rwadar-site/assets/noticias-sector-20261110.js');
   assert.doesNotMatch(js, /innerHTML|insertAdjacentHTML|outerHTML|document\.write|https?:\/\/(?!www\.w3\.org\/2000\/svg')/);
-  assert.deepEqual([...js.matchAll(/'(\/(?:api|datos)\/[^']+)'/g)].map(m => m[1]), ['/datos/noticias-v2.json']);
+  assert.deepEqual([...js.matchAll(/'(\/(?:api|datos)\/[^']+)'/g)].map(m => m[1]), ['/datos/noticias-v2.json', '/api/v1/noticias']);
   assert.match(js, /rel = 'noopener noreferrer'/);
   // En el HTML no hay ninguna noticia: en Inicio, tras el radar y antes de las ofertas (23/12/2026); en /mercado/, la lista.
   const html = lee('rwadar-site/index.html');
@@ -992,6 +992,22 @@ test('en Chromium, sobre la web construida: Inicio llega con las noticias escrit
       assert.ok(r.portada > 150, `la tarjeta crece con la letra (${r.portada})`);
       assert.equal(r.fuera, 0);
       assert.equal(r.desborde, 0);
+      await ctx.close();
+    }
+    // 5a · Titulares automáticos de /mercado/: en castellano, solo los que están en castellano; texto plano, enlace https y oculto si falla.
+    for (const caso of ['bien', 'falla']) {
+      const ctx = await navegador.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
+      const p = await ctx.newPage();
+      await p.route('**/api/v1/noticias', ruta => caso === 'falla' ? ruta.fulfill({ status: 503, body: '{}' }) : ruta.fulfill({ json: {
+        prensa: [{ titulo: 'Bono tokenizado <b>en París</b>', fecha: '2026-12-22', enlace: 'https://medio.example/a', organismo: 'Medio', idioma: 'es' },
+          { titulo: 'Con trampa', fecha: '2026-12-22', enlace: 'javascript:alert(1)', organismo: 'Medio', idioma: 'es' }],
+        oficiales: [{ titulo: 'In English', fecha: '2026-12-23', enlace: 'https://org.example/b', organismo: 'Org', idioma: 'en' }] } }));
+      await p.goto(local.url + '/mercado/', { waitUntil: 'load' });
+      await p.waitForTimeout(500);
+      const t = await p.evaluate(() => ({ oculto: document.getElementById('titulares').hidden,
+        filas: [...document.querySelectorAll('#titularesLista a')].map(a => [a.querySelector('b').textContent, a.getAttribute('href'), a.rel, a.target]) }));
+      assert.deepEqual(t, caso === 'falla' ? { oculto: true, filas: [] }
+        : { oculto: false, filas: [['Bono tokenizado <b>en París</b>', 'https://medio.example/a', 'noopener noreferrer nofollow', '_blank']] });
       await ctx.close();
     }
     // 5b · /mercado/ con 5 noticias: sin huecos al final de la rejilla de dos columnas (la última se estira); en el móvil, una.

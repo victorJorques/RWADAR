@@ -69,6 +69,8 @@
           [/^Añadir (.+) a la comparación$/,(m,n)=>'Add '+n+' to the comparison'],
           [/^Quitar (.+) de la comparación$/,(m,n)=>'Remove '+n+' from the comparison'],
           [/^Guardar: (.+)$/,(m,n)=>'Save: '+n],
+          [/^Comparar: (.+)$/,(m,n)=>'Compare: '+n],
+          [/^(\d+) lecciones para moverte por el radar con criterio, cada una con un resumen de 30 segundos y un test corto\.$/,(m,n)=>n+' lessons to help you read the radar with good judgement, each with a 30-second summary and a short test.'],
           [/^Quitar de guardadas: (.+)$/,(m,n)=>'Remove from saved: '+n],
           [/^Ver oferta en (.+)$/,(m,n)=>'See the offer on '+n],
           [/^Ficha oficial: (.+)$/,(m,n)=>'Official page: '+n],
@@ -104,9 +106,9 @@
           [/^cifras válidas hasta hoy$/,()=>'figures valid until today'],
           [/^(\d+) avisos? en la ficha$/,(m,n)=>n+(n==='1'?' warning':' warnings')+' in the details'],
           [/^Desde ([\d.]+(?:,\d+)?) (€|USD|CHF|GBP) la participación \((\d{2}\/\d{2})\)$/,(m,n,d,f)=>'From '+(d==='€'?'€'+n:n+' '+d)+' per unit ('+f+')'],
-          // El mínimo de la tarjeta de oferta («Desde 100 €»), en una sola frase: «Desde» suelto es «Since» en el gráfico.
-          [/^Desde (\d[\d.,]* ?(?:€|USD|USDC|USDT|CHF|GBP|HKD|SGD|[A-Z]{3}))$/,(m,n)=>'From '+t(n)],
           [/^Desde (\d+(?:,\d+)?) € en reventa \((\d{2}\/\d{2})\)$/,(m,n,f)=>'From €'+n+' on resale ('+f+')'],
+          // El mínimo de la tarjeta de oferta («Desde 100 €», «Desde 1 gramo de oro»), en una sola frase: «Desde» suelto es «Since» en el gráfico.
+          [/^Desde (\d.*)$/,(m,n)=>'From '+t(n)],
           [/^· consultada el (.+)$/,(m,f)=>'· checked on '+f],
           [/^(.*?)· dato del (\d{2}\/\d{2}\/\d{4})$/,(m,d,f)=>d+'· data from '+f],
           [/^Revisada el (\d{2}[./]\d{2}[./]\d{4}); (.+)\.$/,(m,f,e)=>'Reviewed on '+f+'; '+t(e)+'.'],

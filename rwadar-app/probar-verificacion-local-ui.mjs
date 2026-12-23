@@ -113,6 +113,6 @@ paso('el detalle permite consultar las fuentes sin duplicarlas ni ejecutar HTML'
   fuentesHtml.includes('28/09/2026') && !fuentesHtml.includes('javascript:') &&
   web.includes("'</ul></div>'+fuentesVerificacionHtml(verificacion)"));
 paso('el escaparate público no afirma que todas las referencias estén abiertas',
-  indice.includes('Activos y ofertas documentados') && !indice.includes('Abierto ahora mismo'));
+  indice.includes('Lo que sí puedes contratar desde tu país, primero.') && !indice.includes('Abierto ahora mismo'));
 
 console.log(`\n${correctas} correctas, 0 fallidas`);

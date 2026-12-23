@@ -72,6 +72,13 @@
       </div>
     </dialog>
   </section>
+  <!-- Titulares automáticos (23/12/2026), sin IA: los lee el servidor de los RSS de los medios y de los organismos (/api/v1/noticias).
+       Sin titulares o sin conexión, el bloque no sale. -->
+  <section class="x-sec" id="titulares" aria-labelledby="titularesTit" hidden>
+    <h2 class="x-h2" id="titularesTit">Más titulares del sector</h2>
+    <p class="x-sub">Se leen solos de cada medio y organismo: titular, fecha y enlace. RWAdar no los ha escrito ni comprobado.</p>
+    <ul class="x-titulares" id="titularesLista"></ul>
+  </section>
   <!-- El gráfico: lo pinta assets/mercado-20261111.js con datos de CoinGecko; aquí no hay ninguna cifra. -->
   <section class="mk mk--completo x-sec" id="tokenizacion" aria-labelledby="mkTit" data-mercado="completo">
     <h2 class="mk-tit x-h2" id="mkTit">Mercado de activos tokenizados</h2>

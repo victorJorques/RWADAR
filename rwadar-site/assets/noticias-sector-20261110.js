@@ -321,6 +321,28 @@
     if (m && datos?.noticias.some(n => n.id === m[1])) abrir(m[1]);
   }
 
+  /* Titulares automáticos de /mercado/: prensa en español y organismos, del servidor de RWAdar. En inglés, solo los de los
+     organismos que publican en inglés. Texto plano y enlace https; si algo falla, el bloque se queda oculto. */
+  async function titulares() {
+    const caja = document.getElementById('titulares'), ul = document.getElementById('titularesLista');
+    if (!caja || !ul) return;
+    try {
+      const r = await fetch('/api/v1/noticias', { credentials: 'omit', headers: { Accept: 'application/json' } });
+      if (!r.ok) return;
+      const d = await r.json(), lengua = idioma();
+      const filas = [...(d.prensa || []), ...(d.oficiales || [])].filter(n => n && n.idioma === lengua && typeof n.titulo === 'string' && /^https:\/\//.test(n.enlace) && /^\d{4}-\d\d-\d\d$/.test(n.fecha))
+        .sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 12);
+      ul.replaceChildren(...filas.map(n => {
+        const li = el('li'), a = el('a', 'x-titular'), dia = el('time', '', modelo.fechaCorta(n.fecha, lengua)), pie = el('small');
+        a.href = n.enlace; a.target = '_blank'; a.rel = 'noopener noreferrer nofollow';
+        const t = el('b', '', n.titulo); t.lang = n.idioma; t.setAttribute('translate', 'no');
+        const medio = el('span', '', n.organismo); medio.setAttribute('translate', 'no');
+        dia.dateTime = n.fecha; pie.append(medio, ' · ', dia, ' ↗'); a.append(t, pie); li.append(a); return li;
+      }));
+      caja.hidden = !filas.length;
+    } catch { /* sin titulares: la página sigue igual */ }
+  }
+
   async function iniciar() {
     seccion = document.querySelector('[data-noticias]');
     lista = document.getElementById('ntLista');
@@ -354,7 +376,7 @@
     }
     [datos, creditos] = await Promise.all([cargar(), cargarCreditos()]);
     pintar();
-    if (modo === 'lista') abrirDesdeAncla();
+    if (modo === 'lista') { abrirDesdeAncla(); titulares(); }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar, { once: true });
   else iniciar();
