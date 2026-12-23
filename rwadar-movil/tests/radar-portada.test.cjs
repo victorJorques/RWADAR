@@ -481,16 +481,10 @@ test('los ecos: uno por punto, en su sitio, sin toques, y se encienden cuando pa
   }
 });
 
-test('Inicio pinta el radar con su leyenda: sin rótulos dentro ni tamaños 120/176 a mano', () => {
+test('Inicio pinta el radar de ofertas (23/12/2026) y tocar un punto abre esa oferta', () => {
   const inicio = fs.readFileSync(path.join(RAIZ, 'componentes', 'Inicio.js'), 'utf8');
-  assert.match(inicio, /<Radar datos=\{plataformas\} portada compacta=\{compacta\} sinCifras=\{!cifras\.vigente\}/);
-  assert.match(inicio, /onAbrir=\{\(p\) => onAbrirPlataforma\?\.\(p\)\}/, 'tocar un punto sigue abriendo su plataforma');
-  assert.doesNotMatch(inicio, /sinRotulos|tamano=\{compacta/);
-  assert.match(inicio, /const compacta = altoPantalla < 700;/, 'la misma condición de pantalla baja');
+  assert.match(inicio, /<RadarOfertas ofertas=\{ofertas\} fecha=\{cifras\.vigente \? cifras\.revisado : ''\} sinCifras=\{!cifras\.vigente\} onAbrirOferta=\{onAbrirOferta\} \/>/);
+  assert.doesNotMatch(inicio, /<Radar datos/);
   const fuenteRadar = fs.readFileSync(path.join(RAIZ, 'componentes', 'Radar.js'), 'utf8');
   assert.doesNotMatch(fuenteRadar, /MARGEN_PORTADA|sinRotulos|CORTO_PORTADA\[c\]/);
-  // La altura del bloque ya no se fija a mano: la da el radar (168 + 4 + 4 = 176; en pantalla baja, 124).
-  assert.doesNotMatch(inicio, /radarCaja: \{[^}]*minHeight/);
-  assert.match(inicio, /radarCaja: \{ position: 'relative', alignItems: 'center', justifyContent: 'center', paddingVertical: 4 \}/);
-  assert.match(inicio, /radarCajaBaja: \{ paddingVertical: 0 \}/);
 });

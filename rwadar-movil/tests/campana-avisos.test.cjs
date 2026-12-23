@@ -288,11 +288,8 @@ test('la campana: textos en inglés, el dibujo de la web, la insignia de Inicio 
   assert.ok(web.includes(trazo), 'el trazo de la web');
   assert.match(nav, /nombre === 'campana' \? \([\s\S]{0,200}M6\.7 9\.8a5\.3 5\.3 0 0 1 10\.6 0c0 6 2\.2 6\.2 2\.2 7\.2h-15c0-1 2\.2-1\.2 2\.2-7\.2z/);
   // La insignia de la pestaña Inicio solo cuenta lo que le llega en `novedades` (los cambios sin ver).
-  assert.match(nav, /const insignia = id === 'perfil' \? guardados : id === 'inicio' \? novedades : 0;/);
-  // El botón: mismo círculo y tamaño que el «?» (accionCabecera de App.js).
-  const app = fs.readFileSync(path.join(RAIZ, 'App.js'), 'utf8');
-  assert.match(app, /accionCabecera: \{\s*width: 44, height: 44, borderRadius: R\.p, alignItems: 'center', justifyContent: 'center',\s*backgroundColor: C\.ton,/);
+  assert.match(nav, /const insignia = id === 'guardados' \? guardados : id === 'inicio' \? novedades : 0;/);
+  // El botón: un círculo de 44, la diana mínima.
   assert.match(archivo, /boton: \{ width: 44, height: 44, borderRadius: R\.p, alignItems: 'center', justifyContent: 'center', backgroundColor: C\.ton \}/);
   assert.match(archivo, /botonPulsado: \{ backgroundColor: C\.ton2 \}/);
-  assert.match(app, /accionCabeceraPulsada: \{ backgroundColor: C\.ton2 \}/);
 });

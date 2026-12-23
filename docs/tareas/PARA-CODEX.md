@@ -6,6 +6,16 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 23 de diciembre de 2026 (140) · Claude · La app con la misma interfaz que la web
+
+- **Qué es:** la app (Android e iPhone) con el prototipo de Víctor: cabecera con el país y la campana, barra Inicio · Ofertas ·
+  Guardados · Academy · Perfil, Inicio con el radar de ofertas y cuatro noticias, y Ofertas agrupadas por lo que consta para tu país.
+- **Piezas nuevas:** `SelectorCabecera`, `TarjetaOferta`, `OfertasPais`, `RadarOfertas` y `Guardados` (en `componentes/`).
+  Comparar ofertas (hasta tres) es `ComparativaOfertas`, en `Comparador.js`. Lo guardado sale de Perfil a su pestaña.
+- **Pruebas:** `tests/interfaz-20261223.test.cjs` (grupos, radar, Guardados y que todo texto nuevo tenga inglés); las que
+  describían el diseño anterior, al día. Solo cambia JavaScript: va por OTA.
+- **Ya no se usan en pantalla:** `PaisInicio`, `OfertasPorPais`, `RecienAnadidas`, `FichaOferta` e `IntroOfertas`.
+
 ## 23 de diciembre de 2026 (139) · Claude · Interfaz nueva de la web, según el prototipo de Víctor
 
 - **Qué es:** toda la web con la interfaz del prototipo navegable: Inicio, Ofertas por país (disponibles, con requisitos, sin

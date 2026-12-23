@@ -27,7 +27,7 @@ export const C = {
      la altura la da la luz, no la sombra. */
   s0: '#0B0A0A',   // fondo, cabecera y barra inferior
   s1: '#171614',   // tarjetas, filas agrupadas
-  s2: '#1E1D1B',   // hojas y menús encima de s1
+  s2: '#211F1C',   // hojas y menús encima de s1
   s3: '#2A2927',   // opción elegida de un segmentado
   ton: 'rgba(255,255,255,0.06)',   // relleno de controles: botón tonal, campo, chip
   ton2: 'rgba(255,255,255,0.10)',  // el mismo, pulsado o elegido
@@ -39,10 +39,11 @@ export const C = {
   noche: '#0B0A0A',
   noche2: '#0B0A0A',
   sup: '#171614',
-  sup2: '#1E1D1B',
+  sup2: '#211F1C',
   sup3: '#2A2927',
-  linea: 'rgba(255,255,255,0.08)',
-  linea2: 'rgba(255,255,255,0.08)',
+  // Las líneas de la interfaz del 23/12/2026, como la web.
+  linea: '#2C2A27',
+  linea2: '#3A3733',
 
   /* Texto en grises cálidos. El terciario sube a #A8A29E para pasar AA
      sobre s2. */

@@ -70,13 +70,13 @@ export default function TarjetaPlataforma({ p, ancho, comparada, onAbrir, onComp
         </View>
       </Pressable>
       {/* El «+» va encima de la foto, fuera del botón de abrir: son dos acciones. */}
-      <Pressable onPress={onComparar} hitSlop={6}
+      {onComparar ? <Pressable onPress={onComparar} hitSlop={6}
         style={({ pressed }) => [e.seguir, comparada && e.seguirOn, pressed && e.seguirPulsado]}
         accessibilityRole="button" noTraducir
         accessibilityLabel={traducir(comparada ? `Quitar ${p.nombre} de la comparación` : `Añadir ${p.nombre} a la comparación`)}
         accessibilityState={{ selected: !!comparada }}>
         <Text noTraducir style={[e.seguirTxt, comparada && e.seguirTxtOn]}>{comparada ? '✓' : '+'}</Text>
-      </Pressable>
+      </Pressable> : null}
     </View>
   );
 }

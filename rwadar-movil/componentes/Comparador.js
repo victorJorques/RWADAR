@@ -19,6 +19,7 @@ import { C, COLOR_CATEGORIA, F, R, T, UI, iniciales } from '../lib/tema';
 import { AVISO_TOPE_COMPARAR, TOPE_COMPARAR, alternarComparada, minimoPlataformaTexto } from '../lib/comparar-plataformas';
 import { etiquetaEstadoVerificacionLocal, fechaVerificacionLocalVisible } from '../lib/verificacion-local';
 import { etiquetaAcceso } from '../lib/filtros-plataformas';
+import { ESTADOS_PAIS, datosOferta, estadoOfertaPais } from './TarjetaOferta';
 
 export { AVISO_TOPE_COMPARAR, TOPE_COMPARAR, alternarComparada, minimoPlataformaTexto };
 
@@ -39,7 +40,7 @@ export function BarraComparar({ plataformas = [], onComparar, onVaciar }) {
   const listo = plataformas.length >= 2;
   return (
     <View style={e.barra} accessibilityLiveRegion="polite">
-      <View style={e.barraSiglas}>{plataformas.map((p) => <Sigla key={p.slug} p={p} />)}</View>
+      <View style={e.barraSiglas}>{plataformas.filter((p) => p.nombre).map((p) => <Sigla key={p.slug} p={p} />)}</View>
       <Text noTraducir style={e.barraTxt} numberOfLines={1}>
         {traducir(plataformas.length === 1 ? '1 seleccionada · elige otra' : `${plataformas.length} seleccionadas`)}
       </Text>
@@ -125,6 +126,66 @@ export function Comparativa({ visible, plataformas = [], ofertas = [], onCerrar,
                 ))}
               </View>
             </ScrollView>
+          </ScrollView>
+        </SafeAreaView>
+      </SafeAreaProvider>
+    </Modal>
+  );
+}
+
+/* Comparar ofertas (23/12/2026), como /comparar/ de la web: hasta tres, con lo que
+   dice la fuente de cada una. Los datos, de las mismas funciones que la tarjeta. */
+export function ComparativaOfertas({ visible, ofertas = [], catalogoCaducado = false, onCerrar, onAbrirOferta }) {
+  useIdioma();
+  const { width: anchoPantalla } = useWindowDimensions();
+  const columna = { width: Math.max(128, Math.floor((anchoPantalla - 2 * UI.margen - ROTULO - 2) / Math.max(1, ofertas.length))) };
+  const datos = new Map(ofertas.map((o) => [o.slug, datosOferta(o, { catalogoCaducado })]));
+  const dato = (o, campo) => (datos.get(o.slug).vencida ? 'Cifras por actualizar' : datos.get(o.slug)[campo]);
+  const filas = [
+    ['Tu país', (o) => { const s = ESTADOS_PAIS[estadoOfertaPais(o, { catalogoCaducado })]; return <Text style={[e.estado, { color: s.color }]}>{s.texto}</Text>; }],
+    ['Tipo de activo', (o) => <Text style={e.dato}>{o.categoria}</Text>],
+    ['Mínimo', (o) => <Text style={e.dato}>{dato(o, 'minimo')}</Text>],
+    ['Coste', (o) => <Text style={e.dato}>{dato(o, 'coste')}</Text>],
+    ['Cómo recuperar el dinero', (o) => <Text style={e.dato}>{dato(o, 'salida')}</Text>],
+    ['Revisión', (o) => <Text noTraducir style={e.dato}>{datos.get(o.slug).revisada || '—'}</Text>],
+    ['', (o) => (
+      <Pressable onPress={() => onAbrirOferta?.(o)} hitSlop={8} accessibilityRole="button" noTraducir accessibilityLabel={`${traducir('Ver ficha de')} ${o.titulo}`}>
+        <Text style={e.enlace}>Ver ficha</Text>
+      </Pressable>
+    )],
+  ];
+  return (
+    <Modal visible={visible} animationType="slide" onRequestClose={onCerrar}>
+      <SafeAreaProvider>
+        <SafeAreaView style={e.hoja} edges={['top', 'bottom']}>
+          <View style={e.cab}>
+            <Text style={e.cabTit} accessibilityRole="header">Comparar ofertas</Text>
+            <Pressable onPress={onCerrar} style={({ pressed }) => [e.cerrar, pressed && e.pulsado]}
+              accessibilityRole="button" accessibilityLabel="Cerrar"><Text noTraducir style={e.cerrarTxt}>✕</Text></Pressable>
+          </View>
+          <ScrollView contentContainerStyle={e.cuerpo}>
+            <ScrollView horizontal showsHorizontalScrollIndicator>
+              <View style={e.tabla}>
+                <View style={e.fila}>
+                  <View style={[e.celda, e.celdaRotulo, e.celdaCab]} />
+                  {ofertas.map((o) => (
+                    <View key={o.slug} style={[e.celda, columna, e.celdaCab]}>
+                      <Text noTraducir idiomaOriginal="es-ES" style={e.nombre}>{o.titulo}</Text>
+                      <Text noTraducir idiomaOriginal="es-ES" style={e.nota}>{o.plataformaNombre}</Text>
+                    </View>
+                  ))}
+                </View>
+                {filas.map(([rotulo, pintar], f) => (
+                  <View key={rotulo || 'ficha'} style={e.fila}>
+                    <View style={[e.celda, e.celdaRotulo, f === filas.length - 1 && e.celdaFinal]}>
+                      {rotulo ? <Text style={e.rotulo}>{rotulo}</Text> : null}
+                    </View>
+                    {ofertas.map((o) => <View key={o.slug} style={[e.celda, columna, f === filas.length - 1 && e.celdaFinal]}>{pintar(o)}</View>)}
+                  </View>
+                ))}
+              </View>
+            </ScrollView>
+            <Text style={e.nota}>No es una recomendación de inversión · RWAdar no recibe dinero de las inversiones.</Text>
           </ScrollView>
         </SafeAreaView>
       </SafeAreaProvider>

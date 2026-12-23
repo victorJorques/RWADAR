@@ -30,16 +30,18 @@ const sinTildes = (v) => String(v || '').normalize('NFD').replace(/[̀-ͯ]/g, ''
    píldoras a partes iguales. A la izquierda el país («◎ España ▾», borde
    verde); a la derecha el interruptor «Solo las disponibles en tu país». Las
    otras dos formas (botón con rótulo y «Cambiar ▾» de Inicio) no cambian. */
-export function SelectorPais({ pais, sinFiltro = false, textoBoton = 'Tu país de residencia', compacto = false, pildoras = false }) {
+export function SelectorPais({ pais, sinFiltro = false, textoBoton = 'Tu país de residencia', compacto = false, pildoras = false, boton = null }) {
   const idioma = useIdioma();
   const [abierto, setAbierto] = useState(false);
   const [busqueda, setBusqueda] = useState('');
   const paises = useMemo(() => listaPaises(idioma), [idioma]);
   const q = sinTildes(busqueda.trim());
   const visibles = q ? paises.filter((p) => sinTildes(p.nombre).includes(q) || p.codigo.toLowerCase() === q) : paises;
+  // «boton» (23/12/2026): la píldora de la cabecera pinta su propio botón y abre la misma lista.
   const elegir = (codigo) => { elegirPais(codigo, AsyncStorage); setAbierto(false); setBusqueda(''); };
   return (
-    <View style={compacto ? null : pildoras ? e.cajaPildoras : e.caja}>
+    <View style={compacto || boton ? null : pildoras ? e.cajaPildoras : e.caja}>
+      {boton ? boton(() => setAbierto(true)) : null}
       {/* Compacto (Inicio, 27/11/2026): solo «Cambiar ▾». */}
       {compacto ? (
         <Pressable onPress={() => setAbierto(true)} style={({ pressed }) => [e.cambiar, pressed && e.pulsado]} hitSlop={4}
@@ -63,7 +65,7 @@ export function SelectorPais({ pais, sinFiltro = false, textoBoton = 'Tu país d
           <Text style={[e.pildoraSoloTxt, pais.solo && e.pildoraSoloTxtOn]}>Solo las disponibles en tu país</Text>
         </Pressable>
       </View> : null}
-      {compacto || pildoras ? null : <View style={e.fila}>
+      {compacto || pildoras || boton ? null : <View style={e.fila}>
         <Pressable onPress={() => setAbierto(true)} style={({ pressed }) => [e.boton, pressed && e.pulsado]}
           accessibilityRole="button" accessibilityLabel={`Tu país de residencia: ${pais.nombre}`} accessibilityHint="Cambia el país para ver la disponibilidad de cada oferta">
           <Text style={e.etiqueta}>{textoBoton}</Text>
@@ -74,7 +76,7 @@ export function SelectorPais({ pais, sinFiltro = false, textoBoton = 'Tu país d
           <Text style={[e.chipTxt, pais.solo && e.chipTxtOn]}>{pais.solo ? '✓ ' : ''}Solo las disponibles en tu país</Text>
         </Pressable>}
       </View>}
-      {!compacto && pais.origen === 'detectado' ? <Text style={[e.nota, pildoras && e.notaPildoras]}>Detectado por tu conexión. Si resides en otro país, cámbialo.</Text> : null}
+      {!compacto && !boton && pais.origen === 'detectado' ? <Text style={[e.nota, pildoras && e.notaPildoras]}>Detectado por tu conexión. Si resides en otro país, cámbialo.</Text> : null}
       <Modal visible={abierto} animationType="slide" transparent onRequestClose={() => setAbierto(false)}>
         <View style={e.fondo}>
           <View style={e.hoja}>
@@ -94,6 +96,7 @@ export function SelectorPais({ pais, sinFiltro = false, textoBoton = 'Tu país d
                 </Pressable>
               ))}
             </ScrollView>
+            {boton && pais.origen === 'detectado' ? <Text style={e.nota}>Detectado por tu conexión. Si resides en otro país, cámbialo.</Text> : null}
             <Text style={e.nota}>La disponibilidad depende de tu país de residencia, no de dónde te conectes.</Text>
           </View>
         </View>

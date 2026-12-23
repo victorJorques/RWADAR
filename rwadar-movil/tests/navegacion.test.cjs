@@ -7,28 +7,28 @@ const path = require('node:path');
 const RAIZ = path.resolve(__dirname, '..');
 const leer = (...partes) => fs.readFileSync(path.join(RAIZ, ...partes), 'utf8');
 
-// Barra de cinco botones (ESPEC-INICIO §4, decisión de Víctor del 04/11/2026):
-// Ofertas y Plataformas sustituyen a «Buscar» y su selector interno.
-test('la navegación inferior ofrece Inicio, Ofertas, Plataformas, Academy y Perfil y respeta el safe area', () => {
+// Barra de cinco botones del prototipo de Víctor (23/12/2026): Guardados tiene
+// su pestaña y Plataformas vive dentro de Ofertas.
+test('la navegación inferior ofrece Inicio, Ofertas, Guardados, Academy y Perfil y respeta el safe area', () => {
   const codigo = leer('componentes', 'Navegacion.js');
 
   for (const destino of [
     "['inicio', 'Inicio', 'inicio']",
-    "['ofertas', 'Ofertas', 'etiqueta']",
-    "['plataformas', 'Plataformas', 'diana']",
-    "['academy', 'Academy', 'academy']",
-    "['perfil', 'Perfil', 'perfil']",
+    "['ofertas', 'Ofertas', 'diana']",
+    "['guardados', 'Guardados', 'marcador']",
+    "['academy', 'Academy', 'birrete']",
+    "['perfil', 'Perfil', 'persona']",
   ]) assert.ok(codigo.includes(destino), `falta el destino ${destino}`);
   for (const antiguo of ["'Siguiendo'", "'Avisos'", "'Más'", "'Radar'", "'Buscar'"]) {
     assert.ok(!codigo.includes(`, ${antiguo}, `), `sigue el destino antiguo ${antiguo}`);
   }
-  assert.match(codigo, /const insignia = id === 'perfil' \? guardados : id === 'inicio' \? novedades : 0;/);
+  assert.match(codigo, /const insignia = id === 'guardados' \? guardados : id === 'inicio' \? novedades : 0;/);
   assert.match(codigo, /useSafeAreaInsets\(\)/);
   assert.match(codigo, /paddingBottom: Math\.max\(insets\.bottom, 7\)/);
   assert.match(codigo, /accessibilityRole="tablist"/);
   assert.match(codigo, /accessibilityRole="tab"/);
   assert.match(codigo, /accessibilityState=\{\{ selected: seleccionada \}\}/);
-  for (const icono of ['inicio', 'etiqueta', 'diana', 'perfil', 'comunidad', 'guardar', 'guardada']) {
+  for (const icono of ['inicio', 'etiqueta', 'diana', 'perfil', 'comunidad', 'guardar', 'guardada', 'marcador', 'birrete', 'persona']) {
     assert.match(codigo, new RegExp(`nombre === '${icono}'`), `falta el icono ${icono}`);
   }
 });
@@ -37,21 +37,21 @@ test('el rediseño conserva radar, ofertas, 3D, detalle, descartes, avisos y pri
   const codigo = leer('App.js');
 
   assert.match(codigo, /const \[pestana, setPestana\] = useState\('inicio'\)/);
-  for (const pantalla of ['inicio', 'academy', 'perfil']) {
+  for (const pantalla of ['inicio', 'guardados', 'academy', 'perfil']) {
     assert.ok(codigo.includes(`pestana === '${pantalla}'`), `falta la pantalla ${pantalla}`);
   }
   assert.ok(codigo.includes("pestana === 'buscar' && vistaBuscar === 'empresas'"), 'Buscar perdió las empresas');
   assert.ok(codigo.includes("pestana === 'buscar' && vistaBuscar === 'ofertas'"), 'Buscar perdió las ofertas');
   // Sin selector dentro de Buscar: la barra elige la vista (ESPEC-INICIO §4).
   assert.ok(!codigo.includes('SelectorBuscar'), 'vuelve el selector Ofertas/Plataformas de Buscar');
-  assert.match(codigo, /const destinoBarra = pestana === 'buscar' \? \(vistaBuscar === 'ofertas' \? 'ofertas' : 'plataformas'\) : pestana;/);
+  assert.match(codigo, /const destinoBarra = pestana === 'buscar' \? 'ofertas' : pestana;/);
   assert.match(codigo, /activa=\{destinoBarra\}/);
   for (const viejo of ["pestana === 'sigo'", "pestana === 'avisos'", "pestana === 'mas'", 'PantallaMas']) {
     assert.ok(!codigo.includes(viejo), `queda la pantalla antigua ${viejo}`);
   }
 
   for (const pieza of [
-    '<Radar', '<Detalle', '<FichaOferta', '<DetalleOferta', '<ExclusionesOfertas',
+    '<Radar', '<Detalle', '<TarjetaOferta', '<Guardados', '<ComparativaOfertas', '<DetalleOferta', '<ExclusionesOfertas',
     '<Descartadas', '<PanelAvisos', '<Explicador', '<Privacidad', '<Inicio',
     '<PantallaPerfil', '<Academy',
     'alternarSeguimiento', 'sincronizarSeguimientoPendiente', 'borrarDatosDispositivo',
@@ -66,8 +66,6 @@ test('el rediseño conserva radar, ofertas, 3D, detalle, descartes, avisos y pri
   assert.match(codigo, /Buscar por oferta, empresa, país o activo/);
   assert.match(codigo, /no hay comisiones ni enlaces remunerados activos/);
   assert.match(codigo, /Una relación comercial debe identificarse y no cambia el orden editorial/);
-  assert.match(codigo, /oferta\.plataformaSlug !== proveedorOferta/);
-  assert.match(codigo, /proveedor\.slug/);
   assert.match(codigo, /cargarCatalogo\(\), cargarFuera\(\), siguiendo\(\)/);
   assert.match(codigo, /setRadar\(catalogo\.plataformas\); setFuera\(f\.datos\); setOfertas\(principales\)/);
 });
@@ -110,9 +108,10 @@ test('el aviso de catálogo se desplaza dentro de las listas de Buscar sin ocult
 
 test('Perfil reúne lo guardado y anuncia los avisos como próximamente', () => {
   const codigo = leer('App.js');
-  // Los dos grupos de guardados, con su número al lado, como en la web del móvil (07/12/2026).
-  assert.match(codigo, /<GrupoMenu titulo="Empresas guardadas" cuenta=\{seguidas\.length\} suelto>/);
-  assert.match(codigo, /<GrupoMenu titulo="Ofertas guardadas" cuenta=\{ofertasGuardadas\.length\} suelto>/);
+  // Lo guardado tiene su pestaña (23/12/2026): ofertas y plataformas, con su número, y las que ya no están.
+  assert.match(codigo, /<Guardados ofertas=\{ofertasGuardadasVisibles\} plataformas=\{seguidas\}\s*retiradas=\{guardadas\.length - ofertasGuardadasVisibles\.length\}/);
+  const pantallaGuardados = leer('componentes', 'Guardados.js');
+  for (const x of ['Ofertas guardadas', 'Plataformas guardadas', 'Una oferta guardada ya no está']) assert.ok(pantallaGuardados.includes(x), x);
   assert.match(codigo, /Los avisos llegarán a la app en una próxima actualización\./);
   assert.match(codigo, /\{USUARIO_LOCAL \? \(\s*<View style=\{e\.avisoProximo\}>/);
   assert.match(codigo, /guardada=\{!!ofertaAbierta && guardadas\.includes\(ofertaAbierta\.slug\)\}/);
@@ -196,50 +195,36 @@ test('las 52 imágenes originales se conservan y la interfaz usa la ilustración
 
 test('ofertas separa tres colecciones y adapta una, dos o tres columnas al ancho', () => {
   const app = leer('App.js');
-
-  assert.match(app, /const \[grupoOfertas, setGrupoOfertas\] = useState\('principales'\)/);
-  for (const grupo of ['principales', 'secundario', 'en_camino']) {
-    assert.match(app, new RegExp(`catalogo\\.ofertas\\.filter\\(o => o\\.coleccion === '${grupo}'\\)`));
-    assert.match(app, new RegExp(`activo=\\{grupoOfertas === '${grupo}'\\}[\\s\\S]{0,180}seleccionarGrupoOfertas\\('${grupo}'\\)`));
-  }
-  assert.doesNotMatch(app, /<SegmentoOferta texto="Todo"/);
-  assert.match(app, /No confirman el precio de hoy, que se pueda comprar o vender ni que sigan disponibles/);
-  assert.match(app, /No confirman que vayan a abrir, cuándo lo harán ni que puedas invertir/);
+  for (const grupo of ['principales', 'secundario', 'en_camino']) assert.match(app, new RegExp(`catalogo\\.ofertas\\.filter\\(o => o\\.coleccion === '${grupo}'\\)`));
+  const pais = leer('componentes', 'OfertasPais.js');
+  assert.match(pais, /No confirman el precio de hoy, que se pueda comprar o vender ni que sigan disponibles/);
+  assert.match(pais, /No confirman que vayan a abrir, cuándo lo harán ni que puedas invertir/);
   assert.match(app, /setSecundario\(\[\]\); setEnCamino\(\[\]\)/);
-
-  assert.match(app, /accessibilityLabel="Seleccionar grupo de ofertas"/);
-  assert.match(app, /accessibilityRole="tab"/);
-  assert.match(app, /accessibilityState=\{\{ selected: activo \}\}/);
   assert.match(app, /const \{ width: anchoPantalla \} = useWindowDimensions\(\)/);
   assert.match(app, /const columnasOfertas = anchoPantalla >= 1120 \? 3 : anchoPantalla >= 720 \? 2 : 1;/);
-  assert.match(app, /key=\{`ofertas-\$\{columnasOfertas\}-\$\{grupoOfertas\}-\$\{grupoProveedorAbierto \|\| 'lista'\}`\}/);
-  assert.match(app, /numColumns=\{columnasOfertas\}/);
-  assert.match(app, /columnWrapperStyle=\{columnasOfertas > 1 \? e\.filaOfertas : null\}/);
-  assert.match(app, /width: columnasOfertas > 1 \? anchoCeldaOferta : '100%'/);
+  assert.match(app, /columnas: columnasOfertas/);
+  assert.match(app, /filaOfertas: \{ flexDirection: 'row', gap: 12 \}/);
   // 07/12/2026: sin «Filtros ↓» (tipo y proveedor), como la web móvil; las categorías van en pastillas.
   assert.doesNotMatch(app, /filtrosOfertasAbiertos|tipoOferta|Filtros adicionales/);
   assert.match(app, /const \[categoriaOferta, setCategoriaOferta\] = useState\(''\)/);
   assert.match(app, /if \(categoriaOferta && oferta\.categoria !== categoriaOferta\) return false;/);
 });
 
-/* 07/12/2026 · Víctor: «usa la versión de mi iPhone y pon todas las versiones
-   móviles como está». La cabecera de Ofertas sigue el orden de la web móvil. */
-test('Ofertas: la cabecera sigue el orden de la web móvil y la lista lleva la destacada y la estrella de guardar', () => {
+/* 23/12/2026 · el prototipo de Víctor: título con tu país, cifras, píldoras de disponibilidad y grupos. */
+test('Ofertas: la cabecera sigue el orden de la web y la lista lleva la destacada, guardar y comparar', () => {
   const app = leer('App.js');
   const lista = app.slice(app.indexOf("pestana === 'buscar' && vistaBuscar === 'ofertas' ? ("), app.indexOf("pestana === 'academy' ? ("));
   const orden = [
-    '<IntroOfertas />',
+    '<CabeceraOfertasPais pais={pais} recuento={recuentoOfertas} />',
     '{avisoCatalogo}',
-    '<OrdenOfertas orden={ordenOfertas}',
+    '<FiltrosPais vista={vistaPais}',
     'accessibilityLabel="Buscar por oferta, empresa, país o activo"',
-    '<SelectorPais pais={pais} pildoras />',
-    'accessibilityLabel="Seleccionar grupo de ofertas"',
+    '<VistaOfertas vista={vistaOfertas}',
+    '<OrdenOfertas orden={ordenOfertas}',
     '<CategoriasOferta categorias={categoriasOferta} elegida={categoriaOferta}',
-    "'en reventa'",
-    'No es una recomendación de inversión · RWAdar no recibe dinero de las inversiones.',
+    '<OfertasMapa',
     '<TituloBloqueOfertas tipo="destacada" />',
     '<NotaDestacada onAbrirEnlace={abrirEnlace} />',
-    '<CabeceraColeccionOfertas titulo=',
     'renderItem=',
   ].map((trozo) => [trozo, lista.indexOf(trozo)]);
   for (const [trozo, posicion] of orden) assert.ok(posicion >= 0, `falta en Ofertas: ${trozo}`);
@@ -248,15 +233,16 @@ test('Ofertas: la cabecera sigue el orden de la web móvil y la lista lleva la d
   assert.match(app, /ofertaDestacada\(todasOfertas, \{ catalogoCaducado \}\)/);
   assert.match(app, /return oferta && pasaFiltrosOferta\(oferta\) \? oferta : null;/);
   // Cada fila puede guardarse sin abrir la ficha, y la lista se repinta al guardar.
-  assert.match(lista, /guardada=\{guardadas\.includes\(item\.oferta\.slug\)\} onGuardar=\{\(\) => alternarGuardada\(item\.oferta\)\}/);
-  assert.match(lista, /extraData=\{`\$\{pais\.version\}:\$\{guardadas\.join\('\|'\)\}`\}/);
+  assert.match(app, /guardada: guardadas\.includes\(oferta\.slug\), onGuardar: alternarGuardada/);
+  assert.match(lista, /<TarjetaOferta \{\.\.\.propsTarjeta\(item\.ofertas\[0\]\)\} \/>/);
+  assert.match(lista, /extraData=\{`\$\{pais\.version\}:\$\{guardadas\.join\('\|'\)\}:\$\{ofertasComparadas\.join\('\|'\)\}`\}/);
   assert.match(lista, /<SinOfertas/);
 
   const mandos = leer('componentes', 'OfertasMandos.js');
-  // Los cinco órdenes del selector de la web, con su texto (07/12/2026: «toda la app, no dejes ninguna parte por
-  // copiar»); abre con «Más nuevas primero».
-  assert.match(mandos, /\['nuevas', 'Más nuevas primero'\],\s*\['aldia', 'Las más al día primero'\],\s*\['rent', 'Rentabilidad publicada \(mayor primero\)'\],\s*\['min', 'Mínimo en euros \(menor primero\)'\],\s*\['az', 'Empresa \(A-Z\)'\],\s*\]\);/);
-  assert.match(app, /const \[ordenOfertas, setOrdenOfertas\] = useState\('nuevas'\);/);
+  // Los órdenes del selector de la web, con su texto (07/12/2026: «toda la app, no dejes ninguna parte por
+  // copiar»); abre con «Recomendado para ti» (23/12/2026).
+  assert.match(mandos, /\['parati', 'Recomendado para ti'\],\s*\['nuevas', 'Más nuevas primero'\],\s*\['aldia', 'Las más al día primero'\],\s*\['rent', 'Rentabilidad publicada \(mayor primero\)'\],\s*\['min', 'Mínimo en euros \(menor primero\)'\],\s*\['az', 'Empresa \(A-Z\)'\],\s*\]\);/);
+  assert.match(app, /const \[ordenOfertas, setOrdenOfertas\] = useState\('parati'\);/);
   assert.match(mandos, /accessibilityRole="radio" accessibilityState=\{\{ checked: valor === orden \}\}/);
   assert.match(mandos, /accessibilityLabel="¿Cómo ordenamos\?" accessibilityState=\{\{ expanded: criteriosAbiertos \}\}/);
   assert.match(mandos, /accessibilityState=\{\{ selected: activo \}\} accessibilityLabel=\{`Filtrar por \$\{texto\}`\}/);
@@ -330,8 +316,11 @@ test('las dianas y acciones principales comparten mínimos táctiles suficientes
   assert.ok(boton >= 48, `botón principal insuficiente: ${boton}`);
   assert.ok(nav >= 60, `barra inferior insuficiente: ${nav}`);
   assert.match(app, /minHeight: UI\.tactil/);
-  assert.match(app, /selectorOfertas:\s*\{\s*minHeight: UI\.tactil \+ 6/);
-  assert.match(app, /segmentoOferta:\s*\{\s*flex: 1, minHeight: UI\.tactil/);
+  // 23/12/2026: las píldoras de disponibilidad, los plegables, los botones de cada tarjeta y el país de la cabecera.
+  assert.match(leer('componentes', 'OfertasPais.js'), /pildora: \{ minHeight: 44/);
+  assert.match(leer('componentes', 'OfertasPais.js'), /plegable: \{ minHeight: 52/);
+  assert.match(leer('componentes', 'TarjetaOferta.js'), /boton: \{[^}]*minHeight: 44/);
+  assert.match(leer('componentes', 'SelectorCabecera.js'), /pildora: \{ minHeight: 44/);
   // 07/12/2026: «Filtros ↓» ya no existe; los mandos nuevos de Ofertas conservan la diana.
   const mandosOfertas = leer('componentes', 'OfertasMandos.js');
   assert.match(mandosOfertas, /criterios: \{ minHeight: UI\.tactil/);

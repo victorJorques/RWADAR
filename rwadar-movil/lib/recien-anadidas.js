@@ -99,3 +99,22 @@ export function ofertasDestacadas(ofertas = [], seleccion = [], { catalogoCaduca
       || (enSeleccion.has(b.slug) ? 1 : 0) - (enSeleccion.has(a.slug) ? 1 : 0) || porFecha(a, b));
   return (destacada ? [destacada, ...resto] : resto).slice(0, max);
 }
+
+/* «Disponibles ahora en España» de Inicio (23/12/2026), como ofertasInicio de la
+   web: primero lo que consta disponible en el país elegido, luego con requisitos
+   y sin confirmar (lo no disponible, nunca), de lo más al día a lo menos y sin
+   repetir tipo de activo mientras se pueda. `estadoDe` da el estado de cada una. */
+const ORDEN_ESTADO = { disponible: 0, con_requisitos: 1, sin_confirmar: 2 };
+export function ofertasParaInicio(ofertas = [], estadoDe, { max = 3, ahora = new Date(), bloqueada = () => false } = {}) {
+  const vistas = new Set();
+  const lista = ofertas.filter((o) => o && o.coleccion === 'principales' && !vistas.has(o.slug) && vistas.add(o.slug) && !bloqueada(o))
+    .map((o) => ({ o, puesto: ORDEN_ESTADO[estadoDe(o)], fecha: fechaTarjeta(o, { ahora })?.fecha || '' }))
+    .filter((x) => x.puesto !== undefined)
+    .sort((a, b) => a.puesto - b.puesto || b.fecha.localeCompare(a.fecha) || compararMasNuevas()(a.o, b.o))
+    .map((x) => x.o);
+  const destacada = ofertaDestacada(ofertas, { ahora });
+  const salida = destacada ? [destacada] : [], tipos = new Set(salida.map((o) => o.categoria));
+  for (const o of lista) if (salida.length < max && !salida.includes(o) && !tipos.has(o.categoria)) { tipos.add(o.categoria); salida.push(o); }
+  for (const o of lista) if (salida.length < max && !salida.includes(o)) salida.push(o);
+  return salida;
+}

@@ -292,6 +292,5 @@ test('la pestaña Academy sigue a la web del móvil: mismos bloques, mismo orden
 test('App: la pestaña Academy lleva la cabecera de la app; dentro de una lección, la de la Academy', () => {
   const app = leer('App.js');
   assert.match(app, /\{pestana !== 'academy' \|\| !LECCIONES\.some\(\(l\) => l\.publicado && l\.slug === leccion\) \? \(\s*<Cabecera/);
-  assert.match(app, /academy: \{ titulo: 'Academy', subtitulo: '' \},/);
   assert.match(leer('componentes', 'Academy.js'), /\{leccion \|\| onCerrar \? \(\s*<View style=\{e\.cab\}>/);
 });

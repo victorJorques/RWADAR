@@ -1,12 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Modal, RefreshControl, StyleSheet, useWindowDimensions } from 'react-native';
+import { Modal, RefreshControl, StyleSheet } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Pressable, ScrollView, Text, View, useIdioma } from './Idioma';
 
 import { Icono } from './Navegacion';
-import Radar from './Radar';
-import RecienAnadidas from './RecienAnadidas';
-import { OfertasPorPais, PaisInicio } from './Pais';
+import RadarOfertas from './RadarOfertas';
+import TarjetaOferta, { estadoOfertaPais } from './TarjetaOferta';
+import { avisosCriticos } from './Ofertas';
+import { usePais } from './Pais';
 import { MercadoCotizacion, MercadoPantalla } from './MercadoBolsa';
 import NoticiasSector from './NoticiasSector';
 import AprendeInicio, { enlaceCorto } from './AprendeInicio';
@@ -15,40 +16,33 @@ import Colabora from './Colabora';
 import Colaboradoras from './Colaboradoras';
 import RedesInicio from './RedesInicio';
 import { useVistoEnPantalla } from './CampanaAvisos';
-import { ofertasDestacadas } from '../lib/recien-anadidas';
+import { ofertasParaInicio } from '../lib/recien-anadidas';
+import { cargarNoticias } from '../lib/noticias-sector-remota';
+import { fechaLocal, textos as textosNoticia } from '../lib/noticias-sector';
 import { textosInicio } from '../lib/inicio-contenido';
 import { cifrasInicio } from '../lib/inicio-cifras';
 import { C, F, R, T, UI, pulsado } from '../lib/tema';
 import { tacto } from '../lib/tacto';
+import { traducir } from '../lib/idioma';
 
 export { enlaceCorto };
 
 /* ---------------------------------------------------------------------
-   Inicio por bloques (rediseño del 10/11/2026, el mismo orden que la web)
+   Inicio (23/12/2026), el de la web y el prototipo navegable de Víctor
    ---------------------------------------------------------------------
-   Víctor: «mucho lío en Inicio». Inicio es ahora una portada por bloques
-   cortos, cada uno con su enlace «Ver …» a su sección, donde está el
-   detalle; nada se repite:
-   1. Cabecera: el radar compacto con su leyenda, la frase de marca, tres cifras (ofertas,
-      plataformas y fecha de revisión), «Ver las ofertas» y un solo aviso
-      de riesgo, corto, pegado al botón (si se ve el botón, se ve el aviso).
-   2. Ofertas: un solo carrusel con las recién añadidas y las que pasan las
-      5 comprobaciones, sin duplicados (RecienAnadidas).
-   3. Mercado y noticias (unidos el 11/11/2026, como en una app de bolsa):
-      una tarjeta tipo cotización (nombre, cifra, cambio del mes en color y
-      un minigráfico del mes), las 3 noticias principales, compactas, y «Ver
-      mercado y noticias →», que abre su pantalla: el gráfico con sus
-      pestañas y, debajo, todas las noticias con su detalle (MercadoBolsa).
-   4. Calcula tus números (11/11/2026): la calculadora, con sus campos y su
-      resultado arriba (CalculadoraInicio). El explicador lleva hasta aquí.
-   5. Aprende: una tarjeta que abre la pantalla con los seis capítulos
-      (AprendeInicio), tal como estaban, con sus fuentes y la nota legal.
-   6. ¿Quieres colaborar con nosotros? (12/11/2026): el correo para
-      colaborar, el mismo bloque que al final de Perfil (Colabora).
-   7. Pie: una línea legal y «Nota legal completa →».
+   1. La tira «Novedades de hoy» con el primer titular.
+   2. Portada: «Todo el RWA, en un solo radar», «Explorar ofertas en <tu
+      país>» y «Ver plataformas», las cifras (ofertas, plataformas y
+      disponibles en tu país) y el aviso de riesgo.
+   3. El radar de mercado: un punto por oferta (RadarOfertas).
+   4. Noticias: las cuatro primeras (NoticiasSector).
+   5. «Disponibles ahora en <tu país>»: tres ofertas (TarjetaOferta).
+   6. Los tres pasos y «Sigue el radar cada día».
+   7. Detrás, lo que ya estaba: el mercado, la calculadora, Aprende,
+      colaborar y el pie legal.
    Las pantallas se abren encima de Inicio, como las fichas (un Modal a
-   pantalla completa; el botón atrás de Android vuelve a Inicio). Las
-   novedades de RWAdar salen de Inicio: están en Perfil (y en /cambios).
+   pantalla completa; el botón atrás de Android vuelve a Inicio). El país se
+   elige en la cabecera; las novedades de RWAdar están en Perfil.
    --------------------------------------------------------------------- */
 
 /* Una pantalla de Inicio («Mercado y noticias» o «Aprende»), encima de Inicio. */
@@ -72,27 +66,72 @@ function PantallaInicio({ visible, titulo, volver, onCerrar, children }) {
   );
 }
 
+/* El primer titular del día. «Novedades de hoy» solo si alguno lleva fecha de hoy. */
+function useTitulares() {
+  const [estado, setEstado] = useState({ primera: null, deHoy: false });
+  useEffect(() => {
+    let vivo = true;
+    Promise.resolve().then(() => cargarNoticias()).then((d) => {
+      if (vivo && d?.noticias?.length) setEstado({ primera: d.noticias[0], deHoy: d.noticias.some((n) => n.fecha === fechaLocal(new Date())) });
+    }, () => {});
+    return () => { vivo = false; };
+  }, []);
+  return estado;
+}
+
+/* La tira de arriba del todo. */
+function Tira({ primera, deHoy, onAbrir }) {
+  const idioma = useIdioma();
+  if (!primera) return null;
+  const titular = textosNoticia(primera, idioma).titulo;
+  return (
+    <Pressable onPress={() => { tacto.abrir(); onAbrir(primera); }} style={({ pressed }) => [e.tira, pressed && e.tiraPulsada]} testID="tira-novedades"
+      accessibilityRole="button" noTraducir accessibilityLabel={titular}>
+      <View style={e.tiraPunto} />
+      <Text style={e.tiraRot}>{deHoy ? 'Novedades de hoy' : 'Últimas novedades'}</Text>
+      <Text noTraducir style={e.tiraTxt} numberOfLines={1}>{titular}</Text>
+      <Text noTraducir style={e.tiraRot}>→</Text>
+    </Pressable>
+  );
+}
+
+/* Cómo funciona, en tres pasos. */
+function Pasos() {
+  const paso = (n, fuerte, resto) => (
+    <View style={e.pasoFila}>
+      <View style={e.pasoNum}><Text noTraducir style={e.pasoNumTxt}>{n}</Text></View>
+      <Text style={e.pasoTexto}><Text style={e.pasoFuerte}>{fuerte}</Text>{resto ? <Text noTraducir>{' '}</Text> : null}{resto ? <Text>{resto}</Text> : null}</Text>
+    </View>
+  );
+  return (
+    <View style={e.pasosCaja} testID="inicio-pasos">
+      {paso('1', 'Elige tu país')}
+      {paso('2', 'Compara', 'mínimo, costes y riesgos con su fuente')}
+      {paso('3', 'Contrata', 'en la plataforma oficial')}
+    </View>
+  );
+}
+
 export default function Inicio({
   refrescando, onActualizar, onDestino, onExplicar, fuera = [], cambios = [], renderCambio,
   plataformas = [], ofertas = [], fechaCatalogo = null, onAbrirPlataforma, onAbrirOferta, onAbrirEnlace,
   onCambiosVistos, irCalculadora = 0, onCalculadoraVista, onPantalla, cubierta = false,
+  guardadas = [], onGuardar, comparadas = [], onComparar,
 }) {
   const idioma = useIdioma();
   const t = textosInicio(idioma);
   const b = t.bloques;
-  // Si se ve el botón, se ve el aviso (ESPEC-INICIO §3, juez de normas). Por
-  // debajo de 700 px de alto el radar y su leyenda se encogen (124 de alto,
-  // la leyenda sigue entera). Y el aviso va antes del botón si, después,
-  // quedaría bajo la barra: se decide midiendo.
-  const { height: altoPantalla } = useWindowDimensions();
-  const compacta = altoPantalla < 700;
-  const [altoVisible, setAltoVisible] = useState(0);
-  const [finAccion, setFinAccion] = useState(0);
-  const avisoPrimero = compacta || (altoVisible > 0 && finAccion > altoVisible);
+  const pais = usePais();
+  const titulares = useTitulares();
+  const rotuloNoticias = titulares.deHoy ? 'Novedades de hoy' : 'Últimas novedades';
   const cifras = cifrasInicio({ ofertas, plataformas, descartadas: fuera, fechaCatalogo,
     orden: Object.keys(t.seleccion.letraPequena) });
-  const destacadas = cifras.vigente ? ofertasDestacadas(ofertas, cifras.seleccion) : [];
-  const enSeleccion = new Set(cifras.seleccion.map((o) => o.slug));
+  // El estado en tu país: lo mismo que dicen las tarjetas (pais.version repinta al cambiarlo).
+  const disponibles = cifras.vigente
+    ? ofertas.filter((o) => o.coleccion === 'principales' && estadoOfertaPais(o) === 'disponible').length : 0;
+  const elegidas = cifras.vigente ? ofertasParaInicio(ofertas, (o) => estadoOfertaPais(o),
+    { bloqueada: (o) => avisosCriticos(o)[0]?.tono === 'stop' }) : [];
+  const hayDisponibles = elegidas.some((o) => estadoOfertaPais(o) === 'disponible');
   // La pantalla abierta encima de Inicio: 'mercado' (con las noticias) o 'aprende'.
   const [seccion, setSeccion] = useState(null);
   const [noticiaId, setNoticiaId] = useState(null);
@@ -127,63 +166,56 @@ export default function Inicio({
     return () => clearTimeout(reloj);
   }, [irCalculadora]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const portadaY = useRef(null);
-  const accion = useRef(null);
-  const calcularFin = () => {
-    if (!accion.current || portadaY.current == null) return;
-    const fin = Math.round(portadaY.current + accion.current.y + accion.current.height);
-    setFinAccion((x) => (x === fin ? x : fin));
-  };
-  const medirAccion = (ev) => { accion.current = ev.nativeEvent.layout; calcularFin(); };
-  const cifra = (valor, rotulo, fecha = false) => (
-    <View style={e.cifra} accessible noTraducir accessibilityLabel={`${rotulo}: ${valor}`}>
-      <Text noTraducir style={e.cifraRotulo}>{rotulo}</Text>
-      <Text noTraducir style={[e.cifraValor, fecha && e.cifraFecha]}>{valor}</Text>
+  const cifra = (valor, rotulo, donde = '') => (
+    <View style={e.cifra} accessible noTraducir accessibilityLabel={`${valor} ${traducir(rotulo)}${donde ? ' ' + traducir(donde) : ''}`}>
+      <Text noTraducir style={[e.cifraValor, donde && e.cifraVerde]}>{valor}</Text>
+      <Text style={e.cifraRotulo}><Text>{rotulo}</Text>{donde ? <Text>{' '}{donde}</Text> : null}</Text>
     </View>
   );
 
   return (
     <>
     <ScrollView
-      onLayout={(ev) => setAltoVisible(Math.round(ev.nativeEvent.layout.height))}
       ref={lista} keyboardShouldPersistTaps="handled" keyboardDismissMode="on-drag" automaticallyAdjustKeyboardInsets
       contentContainerStyle={e.cuerpo}
       refreshControl={<RefreshControl refreshing={refrescando} onRefresh={onActualizar} tintColor={C.senal} />}
     >
-      {/* 1 · Cabecera: cabe entera en la primera pantalla, con el botón a la vista. */}
-      <View style={e.portada} onLayout={(ev) => { portadaY.current = ev.nativeEvent.layout.y; calcularFin(); }}>
-        {/* El radar sin texto dentro y, al lado, la leyenda de los seis tipos
-            con su recuento (13/11/2026: los rótulos dentro se montaban). Sin
-            catálogo vigente, la leyenda va sin cifras, como las de abajo. */}
-        <View style={[e.radarCaja, compacta && e.radarCajaBaja]}>
-          <Radar datos={plataformas} portada compacta={compacta} sinCifras={!cifras.vigente}
-            onAbrir={(p) => onAbrirPlataforma?.(p)} onFiltrar={() => {}} />
+      <Tira {...titulares} onAbrir={(noticia) => abrir('mercado', { noticia: noticia?.id || null })} />
+
+      {/* La portada. */}
+      <View style={e.portada}>
+        <Text style={e.antetitulo}>Independiente · Gratuito · Mundial</Text>
+        <Text style={e.titularPortada} accessibilityRole="header">
+          <Text>Todo el RWA,</Text>{'\n'}<Text>en un solo</Text> <Text style={e.verde}>radar</Text>
+        </Text>
+        <Text style={e.subPortada}>
+          <Text style={e.fuerte}>Activos reales tokenizados</Text> <Text>comparados con su fuente y disponibilidad verificada</Text>{' '}
+          <Text style={e.fuerte}>para residentes en</Text> <Text style={e.fuerte}>{pais.nombre}</Text>.
+        </Text>
+        <View style={e.acciones}>
+          <Pressable onPress={() => { tacto.abrir(); onDestino('ofertas'); }} style={({ pressed }) => [e.b1, e.accionAncha, pressed && pulsado('b1')]}
+            accessibilityRole="button" noTraducir accessibilityLabel={`${traducir('Explorar ofertas en')} ${traducir(pais.nombre)}`}>
+            <Text style={e.b1Txt}><Text>Explorar ofertas en</Text> <Text>{pais.nombre}</Text></Text>
+          </Pressable>
+          <Pressable onPress={() => { tacto.abrir(); onDestino('plataformas'); }} style={({ pressed }) => [e.b2, pressed && pulsado('b3')]} accessibilityRole="button">
+            <Text style={e.b2Txt}>Ver plataformas</Text>
+          </Pressable>
         </View>
-        <Text noTraducir style={[e.antetitulo, compacta && e.antetituloBaja]}>{t.portada.antetitulo}</Text>
-        <Text noTraducir style={e.titularPortada} accessibilityRole="header">{b.titular}</Text>
+        <View style={e.fe}>
+          <Icono nombre="privacidad" color={C.senal} tamano={17} />
+          <Text style={e.feTxt}>Nadie paga por aparecer mejor. Enlaces comerciales, siempre etiquetados.</Text>
+        </View>
         <View style={e.cifras}>
           {cifras.vigente ? <>
-            {cifra(String(cifras.ofertas), b.cifras.ofertas)}
-            {cifra(String(cifras.plataformas), b.cifras.plataformas)}
-            {cifra(cifras.revisado, b.cifras.revisado, true)}
-          </> : cifra(b.cifras.pendiente, b.cifras.ultima, true)}
+            {cifra(String(cifras.ofertas), 'ofertas')}
+            {cifra(String(cifras.plataformas), 'plataformas')}
+            {cifra(String(disponibles), disponibles === 1 ? 'disponible en' : 'disponibles en', pais.nombre)}
+          </> : cifra(traducir('Revisión pendiente'), 'Sin cifras hasta renovarla')}
         </View>
-        {/* El aviso va pegado al botón: si se ve el botón, se ve el aviso. */}
-        <View style={[e.accionPortada, compacta && e.accionPortadaBaja]} onLayout={medirAccion}>
-          {avisoPrimero ? <Text noTraducir style={e.avisoPortada}>{t.portada.aviso}</Text> : null}
-          <Pressable onPress={() => { tacto.abrir(); onDestino('ofertas'); }}
-            style={({ pressed }) => [e.b1, pressed && pulsado('b1')]} accessibilityRole="button" noTraducir
-            accessibilityLabel={t.portada.boton(0)}>
-            {/* Sin cifra: el número de ofertas ya está justo encima, en las cifras (que no se repita). */}
-            <Text noTraducir style={e.b1Txt}>{t.portada.boton(0)}</Text>
-          </Pressable>
-          {avisoPrimero ? null : <Text noTraducir style={e.avisoPortada}>{t.portada.aviso}</Text>}
-        </View>
+        <Text style={e.avisoPortada}>Invertir tiene riesgos. RWAdar no asesora, no vende ni custodia tu dinero.</Text>
       </View>
 
-      {/* Ofertas por país (27/11/2026): arriba, con el radar y las ofertas. Solo con el catálogo vigente. */}
-      {cifras.vigente ? <PaisInicio ofertas={ofertas} /> : null}
-      {cifras.vigente ? <OfertasPorPais ofertas={ofertas} /> : null}
+      {ofertas.length ? <RadarOfertas ofertas={ofertas} fecha={cifras.vigente ? cifras.revisado : ''} sinCifras={!cifras.vigente} onAbrirOferta={onAbrirOferta} /> : null}
 
       {/* Cambios en lo que sigues: solo si los hay. Los avisos de la cuenta
           están en la campana de la cabecera (21/11/2026). */}
@@ -194,34 +226,59 @@ export default function Inicio({
         </View>
       ) : null}
 
-      {/* 2 · Ofertas: recién añadidas y Selección, sin duplicados. */}
-      <RecienAnadidas ofertas={destacadas} seleccion={enSeleccion}
-        onAbrirOferta={onAbrirOferta} onVerTodas={() => onDestino('ofertas')} />
+      {/* Noticias: las cuatro primeras, con su foto. */}
+      <View style={e.bloque}>
+        <View style={e.bloqueCab}>
+          <Text style={[e.bloqueTit, e.titCorto]} accessibilityRole="header">{rotuloNoticias}</Text>
+          <Pressable onPress={() => { tacto.abrir(); abrir('mercado'); }} style={({ pressed }) => [e.verCab, pressed && pulsado('b3')]} accessibilityRole="button"
+            accessibilityLabel="Todas las noticias">
+            <Text style={e.verTxt}><Text>Todas las noticias</Text><Text noTraducir>{' →'}</Text></Text>
+          </Pressable>
+        </View>
+        <NoticiasSector modo="compacta" onAbrirEnlace={onAbrirEnlace}
+          onAbrir={(noticia) => abrir('mercado', { noticia: noticia?.id || null })} />
+      </View>
 
+      {/* Tres ofertas de tu país, primero lo que sí se puede contratar. */}
+      {elegidas.length ? (
+        <View style={e.bloque} testID="inicio-ofertas">
+          <Text style={e.bloqueTit} accessibilityRole="header">
+            <Text>{hayDisponibles ? 'Disponibles ahora en' : 'Ofertas para residentes en'}</Text> <Text>{pais.nombre}</Text>
+          </Text>
+          <Text style={e.bloqueSub}>{hayDisponibles ? 'Lo que sí puedes contratar desde tu país, primero.'
+            : 'Aún no hay ninguna confirmada para tu país: cada tarjeta dice su estado real.'}</Text>
+          <Pressable onPress={() => { tacto.abrir(); onDestino('ofertas'); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]} accessibilityRole="button"
+            accessibilityLabel="Ver todas las ofertas">
+            <Text style={e.verTxt}><Text>Ver todas las ofertas</Text><Text noTraducir>{' →'}</Text></Text>
+          </Pressable>
+          {elegidas.map((o) => (
+            <TarjetaOferta key={o.slug} oferta={o} onAbrir={onAbrirOferta} guardada={guardadas.includes(o.slug)} onGuardar={onGuardar}
+              comparada={comparadas.includes(o.slug)} onComparar={onComparar} />
+          ))}
+        </View>
+      ) : null}
+
+      <Pasos />
       {/* «Sigue el radar cada día» (23/12/2026): X y LinkedIn, tras las ofertas, como en la web (#iniRedes). */}
       <RedesInicio onAbrirEnlace={onAbrirEnlace} />
 
-      {/* 3 · Mercado y noticias: la cotización y las 3 noticias principales; el
-          gráfico entero y todas las noticias, en su pantalla. */}
+      {/* El mercado: la cotización; el gráfico entero, en su pantalla. */}
       <View style={e.bloque}>
-        <Text noTraducir style={e.bloqueTit} accessibilityRole="header">{b.mercado.titulo}</Text>
-        <Text noTraducir style={e.bloqueSub}>{b.mercado.sub}</Text>
+        <Text style={e.bloqueTit} accessibilityRole="header">Mercado de activos tokenizados</Text>
         <MercadoCotizacion onAbrir={() => abrir('mercado')} onAbrirEnlace={onAbrirEnlace} />
-        <NoticiasSector modo="compacta" onAbrirEnlace={onAbrirEnlace}
-          onAbrir={(noticia) => abrir('mercado', { noticia: noticia?.id || null })} />
         <Pressable onPress={() => { tacto.abrir(); abrir('mercado'); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]}
           accessibilityRole="button" noTraducir accessibilityLabel={b.mercado.ver}>
           <Text noTraducir style={e.verTxt}>{b.mercado.ver}{' →'}</Text>
         </Pressable>
       </View>
 
-      {/* 4 · Calcula tus números: que cada cual ponga sus números. */}
+      {/* Calcula tus números: que cada cual ponga sus números. */}
       <View style={e.bloque} onLayout={(ev) => { calculadoraY.current = ev.nativeEvent.layout.y; }}>
         <CalculadoraInicio ofertas={ofertas} catalogoVigente={cifras.vigente} onAbrirOferta={onAbrirOferta}
           onDesplazar={(y) => subir(32 + y)} onFlotante={setCalculoFlotante} />
       </View>
 
-      {/* 5 · Aprende: una sola tarjeta. */}
+      {/* Aprende: una sola tarjeta. */}
       <View style={e.bloque}>
         <Text noTraducir style={e.bloqueTit} accessibilityRole="header">{b.aprende.titulo}</Text>
         <Pressable onPress={() => { tacto.abrir(); abrir('aprende'); }} style={({ pressed }) => [e.aprende, pressed && e.aprendePulsada]}
@@ -239,10 +296,10 @@ export default function Inicio({
         </Pressable>
       </View>
 
-      {/* 6 · ¿Quieres colaborar con nosotros? (12/11/2026): el mismo bloque que al final de Perfil. */}
+      {/* ¿Quieres colaborar con nosotros? (12/11/2026): el mismo bloque que al final de Perfil. */}
       <Colabora />
 
-      {/* 7 · Pie: una línea legal y la nota completa (en «Aprende»). */}
+      {/* Pie: una línea legal y la nota completa (en «Aprende»). */}
       <View style={e.pie}>
         <Text noTraducir style={e.pieTxt}>{b.pie}</Text>
         <Pressable onPress={() => { tacto.eleccion(); abrir('aprende', { legal: true }); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]}
@@ -251,7 +308,7 @@ export default function Inicio({
         </Pressable>
       </View>
 
-      {/* 8 · Empresas colaboradoras (01/12/2026): la franja pequeña del final, como en la web. */}
+      {/* Empresas colaboradoras (01/12/2026): la franja pequeña del final, como en la web. */}
       <Colaboradoras onAbrirEnlace={onAbrirEnlace} />
     </ScrollView>
     <ResultadoFlotante estado={calculoFlotante} />
@@ -277,27 +334,49 @@ const e = StyleSheet.create({
 
   /* Botones de la guía (GUIA-ACABADOS §4). */
   b1: { minHeight: UI.boton, borderRadius: R.m, backgroundColor: C.senal, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 20 },
-  b1Txt: { fontFamily: F.semi, fontSize: 16, lineHeight: 21, color: C.enSenal },
+  b1Txt: { fontFamily: F.semi, fontSize: 16, lineHeight: 21, color: C.enSenal, textAlign: 'center' },
 
-  /* 1 · Cabecera */
-  portada: { paddingBottom: 8 },
-  antetitulo: { ...T.etiqueta, fontSize: 13, lineHeight: 18, color: C.tx3, marginTop: 10 },
-  antetituloBaja: { marginTop: 4 },
-  accionPortada: { marginTop: 18, gap: 10 },
-  accionPortadaBaja: { marginTop: 12, gap: 8 },
-  /* Alto del bloque: 168 + 8 = 176 (antes, 184); en pantalla baja, 124. */
-  radarCaja: { position: 'relative', alignItems: 'center', justifyContent: 'center', paddingVertical: 4 },
-  radarCajaBaja: { paddingVertical: 0 },
-  titularPortada: { ...T.titular, color: C.tx, marginTop: 6 },
-  cifras: { flexDirection: 'row', gap: 22, marginTop: 16, paddingTop: 14, borderTopWidth: 1, borderTopColor: C.bd },
-  cifra: { gap: 2 },
-  cifraRotulo: { ...T.menor, fontSize: 12, lineHeight: 16, color: C.tx3 },
-  cifraValor: { ...T.instrumento, fontSize: 26, lineHeight: 30, color: C.tx },
-  cifraFecha: { fontSize: 17, lineHeight: 30 },
-  avisoPortada: { ...T.menor, fontSize: 13, lineHeight: 19, color: C.tx3 },
+  accionAncha: { flex: 1.35 },
+  b2: { flex: 1, minHeight: UI.boton, borderRadius: R.m, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 12 },
+  b2Txt: { fontFamily: F.semi, fontSize: 15, lineHeight: 20, color: C.tx, textAlign: 'center' },
+
+  /* La tira de novedades */
+  tira: { minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, borderRadius: 22, borderWidth: 1, borderColor: 'rgba(37,227,154,0.45)', backgroundColor: C.senalT },
+  tiraPulsada: { backgroundColor: C.senal20 },
+  tiraPunto: { width: 8, height: 8, borderRadius: 4, backgroundColor: C.senal },
+  tiraRot: { fontFamily: F.semi, fontSize: 13, lineHeight: 18, color: C.senal },
+  tiraTxt: { flex: 1, minWidth: 0, ...T.menor, fontSize: 13, lineHeight: 18, color: C.tx2 },
+
+  /* La portada */
+  portada: { marginTop: 20 },
+  antetitulo: { ...T.etiqueta, fontSize: 12, lineHeight: 16, letterSpacing: 1.1, textTransform: 'uppercase', color: C.senal, textAlign: 'center' },
+  titularPortada: { fontFamily: F.extra, fontSize: 36, lineHeight: 40, letterSpacing: -1.2, color: C.tx, textAlign: 'center', marginTop: 10 },
+  verde: { color: C.senal },
+  subPortada: { ...T.menor, fontSize: 16, lineHeight: 23, color: C.tx2, textAlign: 'center', marginTop: 12 },
+  fuerte: { fontFamily: F.semi, color: C.tx },
+  acciones: { flexDirection: 'row', gap: 10, marginTop: 18 },
+  fe: { flexDirection: 'row', alignItems: 'flex-start', gap: 8, marginTop: 14 },
+  feTxt: { flex: 1, ...T.menor, fontSize: 13, lineHeight: 18, color: C.tx3 },
+  cifras: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 18, rowGap: 4, marginTop: 14, paddingVertical: 12, borderTopWidth: 1, borderBottomWidth: 1, borderColor: C.linea },
+  cifra: { flexDirection: 'row', alignItems: 'baseline', gap: 5 },
+  cifraRotulo: { ...T.menor, fontSize: 13, lineHeight: 18, color: C.tx3 },
+  cifraValor: { fontFamily: F.negrita, fontSize: 19, lineHeight: 24, color: C.tx },
+  cifraVerde: { color: C.senal },
+  avisoPortada: { ...T.menor, fontSize: 13, lineHeight: 19, color: C.tx3, marginTop: 10 },
+
+  /* Los tres pasos */
+  pasosCaja: { marginTop: 20, padding: 16, gap: 12, borderRadius: R.l, borderWidth: 1, borderColor: C.linea, backgroundColor: C.s1 },
+  pasoFila: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  pasoNum: { width: 26, height: 26, borderRadius: 13, backgroundColor: C.senalT, alignItems: 'center', justifyContent: 'center' },
+  pasoNumTxt: { fontFamily: F.negrita, fontSize: 13, lineHeight: 17, color: C.senal },
+  pasoTexto: { flex: 1, ...T.menor, fontSize: 15, lineHeight: 21, color: C.tx2 },
+  pasoFuerte: { fontFamily: F.semi, color: C.tx },
 
   /* Bloques: el mismo título y el mismo espacio en todos. */
-  bloque: { marginTop: 36, paddingTop: 32, borderTopWidth: 1, borderTopColor: C.bd },
+  bloque: { marginTop: 32 },
+  bloqueCab: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 10 },
+  verCab: { minHeight: UI.tactil, justifyContent: 'center', paddingHorizontal: 4 },
+  titCorto: { flexShrink: 1, fontSize: 20, lineHeight: 25 },
   bloqueTit: { fontFamily: F.negrita, fontSize: 24, lineHeight: 29, letterSpacing: -0.4, color: C.tx },
   bloqueSub: { ...T.menor, fontSize: 16, lineHeight: 23, color: C.tx2, marginTop: 4 },
   ver: { minHeight: UI.tactil, justifyContent: 'center', alignSelf: 'flex-start', marginLeft: -8, marginTop: 4, paddingHorizontal: 8, borderRadius: R.m },
