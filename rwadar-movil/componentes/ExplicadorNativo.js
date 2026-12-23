@@ -218,7 +218,7 @@ const e = StyleSheet.create({
   },
   pastillaOn: { backgroundColor: C.senal, borderColor: C.senal },
   avance: {
-    ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(11,10,10,0.22)',
+    position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, backgroundColor: 'rgba(11,10,10,0.22)',
     transformOrigin: 'left',
   },
   pastillaTxt: { ...T.dato, color: C.tx2 },

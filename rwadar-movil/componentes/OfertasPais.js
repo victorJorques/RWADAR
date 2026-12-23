@@ -34,7 +34,7 @@ export function recuentoPais({ principales = [], secundario = [], enCamino = [] 
 }
 
 /* Las filas de la lista: cabeceras, plegables y ofertas (de `columnas` en `columnas`).
-   `abiertos`: los plegables abiertos; con una búsqueda se abren solos. */
+   `abiertos`: los plegables abiertos; con una búsqueda y en «Todas» se abren solos. */
 export function filasPorPais({ principales = [], secundario = [], enCamino = [], vista = 'parati', abiertos = {}, columnas = 1, buscando = false, catalogoCaducado = false }) {
   const filas = [], opciones = { catalogoCaducado };
   const meter = (clave, lista) => {
@@ -50,7 +50,7 @@ export function filasPorPais({ principales = [], secundario = [], enCamino = [],
   }
   const plegable = (clave, titulo, lista, conPais = false) => {
     if (!lista.length) return;
-    const abierto = abiertos[clave] ?? (buscando || (vista === 'todo' && clave === 'no_disponible'));
+    const abierto = abiertos[clave] ?? (buscando || vista === 'todo');
     filas.push({ tipo: 'plegable', slug: `plegable:${clave}`, clave, titulo, conPais, total: lista.length, abierto, nota: NOTAS[clave] });
     if (abierto) meter(clave, lista);
   };

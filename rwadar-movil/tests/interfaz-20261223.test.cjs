@@ -56,11 +56,12 @@ test('Ofertas: grupos por país con su cuenta; las no disponibles, la reventa y 
   assert.equal(new Set(filas.map((f) => f.slug)).size, filas.length, 'claves únicas');
 });
 
-test('Ofertas: al desplegar o al buscar se ven; «Todas» enseña también las no disponibles; una píldora, solo su estado', () => {
+test('Ofertas: al desplegar o al buscar se ven; «Todas» las enseña todas, con la reventa y las próximas; una píldora, solo su estado', () => {
   const slugs = (o) => pais.filasPorPais({ principales, secundario, enCamino, ...o }).filter((f) => f.tipo === 'ofertas').flatMap((f) => f.ofertas.map((x) => x.slug));
   assert.deepEqual(slugs({ abiertos: { secundario: true } }), ['a', 'e', 'b', 'c', 'r1', 'r2']);
   assert.deepEqual(slugs({ buscando: true }), ['a', 'e', 'b', 'c', 'd', 'r1', 'r2', 'p1']);
-  assert.deepEqual(slugs({ vista: 'todo' }), ['a', 'e', 'b', 'c', 'd']);
+  assert.deepEqual(slugs({ vista: 'todo' }), ['a', 'e', 'b', 'c', 'd', 'r1', 'r2', 'p1']);
+  assert.deepEqual(slugs({ vista: 'todo', abiertos: { secundario: false } }), ['a', 'e', 'b', 'c', 'd', 'p1'], 'y se pueden plegar');
   assert.deepEqual(slugs({ vista: 'disponible' }), ['a', 'e']);
   assert.deepEqual(slugs({ vista: 'con_requisitos' }), ['b']);
   // En pantallas anchas, de dos en dos y sin perder ninguna.
@@ -121,4 +122,13 @@ test('todos los textos de las pantallas nuevas tienen su inglés', () => {
   // Iguales en los dos idiomas (o nombres de componentes y marcas).
   for (const x of [...faltan]) if (/: (?:radar|Blockchains)$/.test(x)) faltan.delete(x);
   assert.deepEqual([...faltan], []);
+});
+
+test('La foto de la tarjeta no la estira en el móvil: hueco absoluto y ningún absoluteFillObject (React Native ya no lo tiene)', () => {
+  const fs = require('node:fs'), path = require('node:path'), raiz = path.join(__dirname, '..');
+  assert.match(fs.readFileSync(path.join(raiz, 'componentes', 'TarjetaOferta.js'), 'utf8'),
+    /<View style=\{StyleSheet\.absoluteFill\}><ImagenOferta oferta=\{oferta\} decorativa estilo=\{e\.imagen\} \/><\/View>/);
+  // En el navegador sí existe, y por eso las capturas salían bien (23/12/2026).
+  const archivos = ['App.js', ...fs.readdirSync(path.join(raiz, 'componentes')).filter((f) => f.endsWith('.js')).map((f) => `componentes/${f}`)];
+  for (const f of archivos) assert.doesNotMatch(fs.readFileSync(path.join(raiz, f), 'utf8'), /absoluteFillObject/, f);
 });

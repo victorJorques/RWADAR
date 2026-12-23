@@ -93,7 +93,7 @@ const e = StyleSheet.create({
   volverTxt: { color: C.senal, fontSize: 16, fontFamily: F.media },
   titulo: { ...T.dato, color: C.tx2, flex: 1 },
   web: { flex: 1, backgroundColor: C.noche },
-  cargando: { ...StyleSheet.absoluteFillObject, alignItems: 'center', justifyContent: 'center' },
+  cargando: { position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, alignItems: 'center', justifyContent: 'center' },
   fallo: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 24, gap: 16 },
   falloTxt: { ...T.cuerpo, color: C.tx2, textAlign: 'center' },
   reintentar: { minHeight: 44, paddingHorizontal: 18, justifyContent: 'center', borderRadius: 12, backgroundColor: C.sup2 },

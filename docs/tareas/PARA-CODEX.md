@@ -6,6 +6,17 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 23 de diciembre de 2026 (141) · Claude · Tarjetas de oferta alargadas en el iPhone y «Todas» con las 80
+
+- **Qué vio Víctor:** en el iPhone, una sola oferta de miles de puntos de alto. La foto usaba `StyleSheet.absoluteFillObject`, que
+  React Native 0.86 ya no tiene y `react-native-web` sí: en las capturas del navegador salía bien. Ahora va en un hueco
+  absoluto. Había otros tres usos (`FichaPropia`, `Explicador`, `ExplicadorNativo`), también cambiados. Una prueba lo prohíbe.
+- **Cómo se comprobó:** los estilos de cada pantalla, pasados por `yoga-layout` (el motor de medidas del móvil) con `ERRATA_ALL`,
+  y comparados con el navegador. Reproduce el fallo antes del arreglo y no lo da después.
+- **«Todas» enseña las 80** (web y app): antes, la reventa y las próximas seguían plegadas y se veían 52.
+- **Publicidad:** «Hoy no hay publicidad ni cobramos nada. Si algún día cambia, lo contaremos aquí antes», en portada,
+  «Transparencia comercial» y la app (Víctor, 23/12).
+
 ## 23 de diciembre de 2026 (140) · Claude · La app con la misma interfaz que la web
 
 - **Qué es:** la app (Android e iPhone) con el prototipo de Víctor: cabecera con el país y la campana, barra Inicio · Ofertas ·
