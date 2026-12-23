@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-21",
+  "actualizadoEl": "2026-12-23",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "API de lectura /api/v1 con diez organismos oficiales; el catálogo, las noticias y las páginas no cambian",
+  "nota": "Interfaz nueva de la web según el prototipo del titular (23/12/2026), páginas de contenido, titulares automáticos sin IA y franja de redes en la app. Sin cambios de base de datos, cobros, publicidad ni cuentas.",
   "revisionAprobada": {
-    "commit": "137ac453595114b7c48b4e8e68bb9d65ee14be72",
-    "contenidoSha256": "sha256:2ccb8d9824fa3efb32402852208f125813c60f5d0a438fdf6624c0551766352e",
+    "commit": "1b5fc6de698794688134f140e87638ba9d413f1e",
+    "contenidoSha256": "sha256:8c1b59b387fc669935b1843f2ee6cc3286783de6f9243713028683461a376604",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
