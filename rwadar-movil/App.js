@@ -2208,7 +2208,7 @@ function Privacidad({ visible, onCerrar, onBorrar, borrando, estadoCuenta, idiom
               RWAdar no cobra comisión al inversor ni cobra ahora a las empresas por inversiones. Las fichas editoriales son gratuitas; no hay comisiones ni enlaces remunerados activos. Las comisiones por venta quedan para una fase futura, con revisión legal y acuerdo previo, nunca retroactivas. Una relación comercial debe identificarse y no cambia el orden editorial. El dinero de la inversión nunca pasa por RWAdar.
             </Text>
             <Text style={e.privacidadParrafo}>
-              La vía inicial de ingresos prevista es publicidad dentro de la app: una red publicitaria pagaría a RWAdar por los anuncios, en espacios separados y marcados como «Publicidad». No depende de invertir en un token. No hay campañas activas ni redes de anuncios integradas en esta versión.
+              Hoy no hay publicidad ni cobramos nada. Si algún día cambia, lo contaremos aquí antes. No hay campañas activas ni redes de anuncios integradas en esta versión.
             </Text>
 
             <Pressable onPress={() => abrirEnlace(URL_PRIVACIDAD)}

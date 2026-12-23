@@ -2054,7 +2054,7 @@ function seccionReferenciasCatalogo(catalogo,coleccion){
  const alcance=coleccion==='secundario'
   ?'Ofertas de reventa entre inversores, tal como aparecen en su fuente. No confirman el precio de hoy, que se pueda comprar o vender ni que sigan disponibles.'
   :'Ofertas anunciadas en su fuente. No confirman que vayan a abrir, cuándo lo harán ni que puedas invertir.';
- return '<details class="x-plegable" data-coleccion="'+coleccion+'"'+(emiColeccion===coleccion||emiBusquedaLocal?' open':'')+'><summary><h3>'+titulo+'</h3><small>('+visibles.length+(visibles.length===todas.length?'':' de '+todas.length)+')</small></summary>'+
+ return '<details class="x-plegable" data-coleccion="'+coleccion+'"'+(emiColeccion===coleccion||emiBusquedaLocal||emiVista==='todo'?' open':'')+'><summary><h3>'+titulo+'</h3><small>('+visibles.length+(visibles.length===todas.length?'':' de '+todas.length)+')</small></summary>'+
   '<div><p>'+alcance+'</p>'+(visibles.length?'<div class="x-rejilla">'+visibles.map(o=>tarjetaOfertaLocal(o,{nivel:4})).join('')+'</div>':'<p>Ninguna referencia coincide con la búsqueda y los filtros.</p>')+'</div></details>';
 }
 /* El estado de la lista: el del país elegido, y «no disponible» también si la fuente la cierra a España. */

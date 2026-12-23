@@ -238,7 +238,7 @@ const e = StyleSheet.create({
 
   web: { flex: 1, backgroundColor: C.noche },
   cargando: {
-    ...StyleSheet.absoluteFillObject, backgroundColor: C.noche,
+    position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, backgroundColor: C.noche,
     alignItems: 'center', justifyContent: 'center', gap: 14,
   },
   cargandoTxt: { ...T.cuerpo, color: C.tx2 },

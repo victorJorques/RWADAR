@@ -81,7 +81,8 @@ export default function TarjetaOferta({ oferta, onAbrir, catalogoCaducado = fals
     <View style={e.tarjeta} testID={`oferta-${oferta.slug}`}>
       <Pressable onPress={abrir} style={({ pressed }) => [e.foto, pressed && e.pulsada]} accessible={false} importantForAccessibility="no-hide-descendants"
         accessibilityElementsHidden>
-        <ImagenOferta oferta={oferta} decorativa estilo={e.imagen} />
+        {/* La foto va en un hueco absoluto: así su alto lo manda el texto y nunca estira la tarjeta en el móvil (23/12/2026). */}
+        <View style={StyleSheet.absoluteFill}><ImagenOferta oferta={oferta} decorativa estilo={e.imagen} /></View>
         <View style={e.estado}>
           <Text noTraducir style={[e.estadoMarca, { color: estado.color }]}>{estado.marca}</Text>
           <Text style={[e.estadoTxt, { color: estado.color }]}>{estado.texto}</Text>
@@ -129,7 +130,7 @@ export default function TarjetaOferta({ oferta, onAbrir, catalogoCaducado = fals
 const e = StyleSheet.create({
   tarjeta: { flexDirection: 'row', marginBottom: 12, borderRadius: R.l, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1, overflow: 'hidden' },
   foto: { width: '27%', minWidth: 92, maxWidth: 150, backgroundColor: C.s2 },
-  imagen: { ...StyleSheet.absoluteFillObject, width: '100%', height: '100%', borderRadius: 0 },
+  imagen: { width: '100%', height: '100%', borderRadius: 0 },
   estado: { position: 'absolute', left: 6, right: 6, bottom: 8, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 4,
     paddingHorizontal: 6, paddingVertical: 4, borderRadius: 12, backgroundColor: 'rgba(11,10,10,0.82)' },
   estadoMarca: { fontFamily: F.negrita, fontSize: 11, lineHeight: 14 },

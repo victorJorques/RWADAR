@@ -154,6 +154,10 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   capturas no se veía como se debería ver».
 - Cabecera, pie y barra de abajo: solo en `rwadar-cabecera.js` (`node rwadar-cabecera.js`; `--comprobar`). La barra es
   Inicio, Ofertas, Guardados, Academy y Perfil. Los estilos nuevos, en `interfaz-20261223.css`, con la letra en rem.
+- **Una captura en el navegador no prueba cómo se ve en el iPhone** (23/12: una oferta salía alargada y tapaba las demás). Todo
+  cambio de diseño de la app se pasa además por `yoga-layout`, el motor de medidas del móvil, antes de la OTA (PARA-CODEX, 141).
+- **«Todas» enseña todas las ofertas**, sin nada plegado (Víctor, 23/12: «Que se vean todas las ofertas»).
+- **Hoy no se cobra nada** (Víctor, 23/12): no se escribe que se prepara publicidad ni se le ponen cobros como pendientes.
 - **Redes: solo las que existen** (X y LinkedIn). Instagram, YouTube y Telegram se añaden cuando Víctor dé su dirección.
 - Guardar una oferta funciona sin cuenta. `/para-empresas` sigue sin enlazarse (04/11).
 - Un archivo nuevo en la raíz hay que admitirlo en `.gitignore` (es una lista blanca): si no, no entra en Git.
