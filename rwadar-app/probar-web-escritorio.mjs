@@ -196,14 +196,13 @@ export function probarEscritorio({ js, html, lee, prueba, ARCHIVOS_PUBLICABLES, 
       otras.every(r => r.inicial === ''));
     const principal = html.slice(html.indexOf('<main id="top">'), html.indexOf('</main>'));
     // Desde el rediseño de Inicio (10/11/2026), «Recién añadidas» es el bloque «Ofertas» (mismo id).
-    const portada = (html.match(/<section class="ini-bloque ini-ofertas" id="relNuevas"[^>]*>/) || [''])[0];
+    const portada = (html.match(/<section class="x-sec" id="relNuevas"[^>]*>/) || [''])[0];
     const letra = (css.match(/font-family:'Geist';font-style:normal;[^}]*src:url\(([^)]+)\)/) || [])[1];
-    prueba('el panel de Inicio va el primero en <main>, se ve con [hidden] (también en el móvil antes del JS) y «Recién añadidas» no aparece de golpe',
-      /^<main id="top">\s*(?:<!--[\s\S]*?-->\s*)?<section class="movil-panel" id="movilPanelInicio"/.test(principal) &&
+    prueba('el panel de Inicio va el primero en <main>, nace a la vista (sin esperar al JS) y sus ofertas no aparecen de golpe',
+      /^<main id="top">\s*(?:<!--[\s\S]*?-->\s*)*<section class="x-panel" id="movilPanelInicio"[^>]*>/.test(principal) &&
+      !/id="movilPanelInicio"[^>]*\shidden\b/.test(principal) &&
       principal.indexOf('id="movilPanelInicio"') < principal.indexOf('id="movilPanelRadar"') &&
-      /@media \(min-width:768px\)\{\s*\.escritorio-relato #movilPanelInicio\{display:block\}/.test(css) &&
-      /\.movil-relato:not\(\.movil-ui\) #movilPanelInicio\{display:block!important\}/.test(css) &&
-      /\.movil-relato:not\(\.movil-ui\) :is\(#movilPanelRadar,body>\[data-selector-idioma\]\)\{display:none\}/.test(css) &&
+      /<div id="movilPanelRadar"[^>]*\shidden>/.test(principal) &&
       portada && !/\shidden\b/.test(portada));
     prueba('la letra principal se precarga en <head> con el mismo archivo que usa el CSS',
       Boolean(letra) && html.slice(0, html.indexOf('</head>')).includes(`<link rel="preload" href="${letra}" as="font" type="font/woff2" crossorigin>`));
@@ -225,11 +224,10 @@ export function probarEscritorio({ js, html, lee, prueba, ARCHIVOS_PUBLICABLES, 
 
 // Necesita el contexto de la web ya cargado (pestanaCatalogo) con EMI y P.
 export function probarTarjetaYComparador({ c, prueba }) {
-  // Tarjeta sencilla (decisión de Víctor del 05/11/2026), en cada oferta del
-  // catálogo: Mínimo y España en corto (la misma función que «Lo esencial»),
-  // un único botón «›» con nombre accesible y nada anidado; y lo que sale de
-  // la tarjeta (puntos fuertes, vigencia, Salida, avisos ordinarios y fechas)
-  // sigue en la ficha. Se compara el HTML que ve la persona, no el código.
+  // Tarjeta del prototipo de Víctor (23/12/2026), en cada oferta del catálogo: estado en tu país, mínimo y coste (las
+  // mismas funciones que la ficha), un enlace a su ficha con nombre accesible, guardar y comparar, y nada anidado; y lo
+  // que no va en la tarjeta (puntos fuertes, vigencia, Salida y avisos ordinarios) sigue en la ficha. Se compara el
+  // HTML que ve la persona, no el código.
   const revisar = () => EMI.map(o => {
     const r = resumenEditorialOferta(o), d = datosCortosOferta(o, r), e = estadoVigenciaLocal(o), t = tarjetaOfertaLocal(o);
     abrirDetalleOfertaLocal(o.slug);
@@ -238,30 +236,32 @@ export function probarTarjetaYComparador({ c, prueba }) {
     const fechas = [o.verificadaEl, doc && doc.revisadaEl, r.fechas.fechaDato].filter(Boolean).map(fechaES);
     const ordinarios = avisosOfertaLocal(o).filter(x => !AVISO_GENERAL_OFERTA.test(x) && !(bloqueo && textoLocal(bloqueo.texto) === x)).map(escHtml);
     const puntos = puntosFuertesOferta(o).map(x => escHtml(textoLocal(x.texto)));
-    const fuera = [...puntos, ...ordinarios, ...fechas];
-    return { datos: [...t.matchAll(/<dt>([^<]+)<\/dt><dd>([^<]+)<\/dd>/g)].map(m => m[1] + '=' + m[2]).join('|'),
-      esperado: 'Mínimo=' + escHtml(d.minimo) + '|' + escHtml(d.pais) + '=' + escHtml(d.espanaCorta), corta: d.espanaCorta, larga: d.espana,
-      botones: (t.match(/<button\b/g) || []).length, anidado: /<button\b[^>]*>(?:(?!<\/button>)[\s\S])*<button\b/.test(t),
-      ver: t.includes('<button class="escaparate-detalle-boton" type="button" data-oferta-detalle="' + escHtml(o.slug) + '" aria-label="Ver ficha de ' +
-        escHtml(o.titulo) + ' en ' + escHtml(o.plataformaNombre) + '"><span aria-hidden="true">›</span></button>'),
-      sobra: [...fuera, '<time', '<dt>Salida</dt>', 'cifras válidas', 'Liquidez no confirmada', 'Apertura no confirmada', 'en la ficha'].filter(x => t.includes(x)),
+    const fuera = [...puntos, ...ordinarios];
+    const vencida = e.texto === 'cifras por actualizar', datos = (t.match(/<ul class="x-of-datos">([\s\S]*?)<\/ul>/) || [])[1] || '';
+    return { minimo: vencida || datos.includes(d.minimo + '</b>') || datos.includes(escHtml(d.minimo) + '</b>') || !/\d/.test(d.minimo) && datos.includes('<b>Mínimo sin confirmar</b>'),
+      coste: vencida ? (datos.match(/<li>/g) || []).length <= 1 && !/x-osc-min/.test(t) : datos.includes('<li><b>' + escHtml(costeCortoInicio(r, o)) + '</b></li>'),
+      estado: (t.match(/x-osc-est x-est x-est-[a-z_]+"><span>([^<]+)</) || [])[1], corta: d.espanaCorta, larga: d.espana, principal: e.clase !== 'caducado',
+      botones: (t.match(/<button\b/g) || []).length, anidado: /<(button|a)\b[^>]*>(?:(?!<\/\1>)[\s\S])*<(?:button|a)\b/.test(t),
+      ver: t.includes('<a class="x-b2" href="' + escHtml(rutaFichaOferta(o)) + '" data-ficha-oferta="' + escHtml(o.slug) + '" aria-label="Ver ficha de ' + escHtml(o.titulo) + '">Ver ficha</a>'),
+      sobra: [...fuera, 'cifras válidas', 'Liquidez no confirmada', 'Apertura no confirmada'].filter(x => t.includes(x)),
       ficha: [['Mínimo', d.minimo], [d.pais, d.espana], ['Salida', d.salida]].every(([k, v]) => esencial.includes('<dt>' + k + '</dt>') && esencial.includes(escHtml(v))) &&
-        fuera.every(x => f.includes(x)) && f.includes(escHtml(e.clase === 'caducado' ? e.texto : e.texto.replace(/^cifras /, ''))) };
+        [...fuera, ...fechas].every(x => f.includes(x)) && f.includes(escHtml(e.clase === 'caducado' ? e.texto : e.texto.replace(/^cifras /, ''))) };
   });
   const filas = vm.runInContext('(' + revisar + ')()', c);
-  // País de residencia (27/11/2026): la fila lleva el país elegido (España por defecto) y una de las cuatro etiquetas.
-  prueba('cada tarjeta: Mínimo y país en corto (misma función que la ficha) y un único «›» con nombre accesible, sin botones anidados',
-    filas.length > 0 && filas.every(f => f.datos === f.esperado && f.botones === 2 && !f.anidado && f.ver &&
-      ({ 'Disponible': 'Disponible, según la fuente', 'No disponible': 'No disponible, según la fuente',
-        'Con requisitos': 'Con requisitos, según la fuente', 'Sin confirmar': 'Sin confirmar' })[f.corta] === f.larga));
-  prueba('lo que sale de la tarjeta (puntos fuertes, vigencia, Salida, avisos ordinarios y fechas) sigue en la ficha de cada oferta',
+  // País de residencia (27/11/2026): la tarjeta lleva el estado en el país elegido (España por defecto), una de cuatro etiquetas.
+  const LARGAS = { 'Disponible': 'Disponible, según la fuente', 'No disponible': 'No disponible, según la fuente',
+    'Con requisitos': 'Con requisitos, según la fuente', 'Sin confirmar': 'Sin confirmar' };
+  prueba('cada tarjeta: estado en tu país, mínimo y coste (mismas funciones que la ficha), enlace a la ficha con nombre accesible, guardar y comparar, sin nada anidado',
+    filas.length > 0 && filas.every(f => f.minimo && f.coste && f.botones === 2 && !f.anidado && f.ver && f.estado in LARGAS &&
+      LARGAS[f.corta] === f.larga && (!f.principal || f.estado === f.corta)));
+  prueba('lo que no va en la tarjeta (puntos fuertes, vigencia, Salida y avisos ordinarios) sigue en la ficha de cada oferta',
     filas.every(f => f.sobra.length === 0 && f.ficha));
   // Los textos nuevos de la tarjeta tienen su inglés (diccionario compartido con la app).
   const { ingles } = createRequire(import.meta.url)('../rwadar-movil/lib/idioma.js');
-  prueba('inglés: «Sí», la línea de encima de la lista y el nombre del botón se traducen',
-    ingles('Sí') === 'Yes' && ingles('Ver ficha de Spiko Euro en Spiko') === 'View details for Spiko Euro from Spiko' &&
-    ingles('No es una recomendación de inversión · RWAdar no recibe dinero de las inversiones.') ===
-      'This is not an investment recommendation · RWAdar receives no money from investments.');
+  prueba('inglés: los textos de la tarjeta y la nota del pie de la lista se traducen',
+    ingles('Sí') === 'Yes' && ingles('Ver ficha de Spiko Euro') === 'View details for Spiko Euro' &&
+    ['Ver ficha', 'Comparar', '♡ Guardar', '♥ Guardada', 'Coste sin confirmar', 'Coste en la ficha', 'Mínimo sin confirmar', 'Desde 500 €', 'rev.',
+      'Imágenes ilustrativas, no fotos del activo. No es una recomendación de inversión: RWAdar no recibe dinero de las inversiones.'].every(t => ingles(t) !== t));
   // El comparador enseña el mínimo real (o «Sin documentar»), no el nivel de entrada.
   const minimosComparador=vm.runInContext(`P.map(p=>[p.slug,p.ticket,minimoPlataformaTexto(p),EMI.some(o=>o.plataformaSlug===p.slug)])`,c);
   vm.runInContext(`compare=[P.findIndex(p=>p.slug==='spiko'),P.findIndex(p=>p.slug==='addx')];openCompare()`,c);

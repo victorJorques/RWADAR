@@ -104,6 +104,8 @@
           [/^cifras válidas hasta hoy$/,()=>'figures valid until today'],
           [/^(\d+) avisos? en la ficha$/,(m,n)=>n+(n==='1'?' warning':' warnings')+' in the details'],
           [/^Desde ([\d.]+(?:,\d+)?) (€|USD|CHF|GBP) la participación \((\d{2}\/\d{2})\)$/,(m,n,d,f)=>'From '+(d==='€'?'€'+n:n+' '+d)+' per unit ('+f+')'],
+          // El mínimo de la tarjeta de oferta («Desde 100 €»), en una sola frase: «Desde» suelto es «Since» en el gráfico.
+          [/^Desde (\d[\d.,]* ?(?:€|USD|USDC|USDT|CHF|GBP|HKD|SGD|[A-Z]{3}))$/,(m,n)=>'From '+t(n)],
           [/^Desde (\d+(?:,\d+)?) € en reventa \((\d{2}\/\d{2})\)$/,(m,n,f)=>'From €'+n+' on resale ('+f+')'],
           [/^· consultada el (.+)$/,(m,f)=>'· checked on '+f],
           [/^(.*?)· dato del (\d{2}\/\d{2}\/\d{4})$/,(m,d,f)=>d+'· data from '+f],
@@ -129,7 +131,8 @@
           [/^Consultamos la fuente por última vez el (.+)$/,(m,f)=>'We last checked the source on '+f],
           [/^El dato es del (.+)$/,(m,f)=>'The data is from '+f],
           [/^(Guardar|Quitar|Cerrar|Abrir) (.+)$/,(m,a,b)=>({Guardar:'Save',Quitar:'Remove',Cerrar:'Close',Abrir:'Open'}[a])+' '+t(b)],
-          [/^Ver ficha de (.+?)(?: en (.+))?$/,(m,a,b)=>'View details for '+t(a)+(b?' from '+t(b):'')],
+          // El título de la oferta es un dato: se queda como está (y puede llevar « en » dentro).
+          [/^Ver ficha de (.+)$/,(m,a)=>'View details for '+a],
           [/^Ver (\d+) referencias de (.+)$/,(m,n,p)=>'View '+n+' references from '+p],
           [/^Ver (\d+) referencias$/,(m,n)=>'View '+n+' references'],
           [/^(.+): ver (\d+) referencias$/,(m,n,total)=>n+': view '+total+' references'],

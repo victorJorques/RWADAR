@@ -2058,7 +2058,7 @@ function seccionReferenciasCatalogo(catalogo,coleccion){
   '<div><p>'+alcance+'</p>'+(visibles.length?'<div class="x-rejilla">'+visibles.map(o=>tarjetaOfertaLocal(o,{nivel:4})).join('')+'</div>':'<p>Ninguna referencia coincide con la búsqueda y los filtros.</p>')+'</div></details>';
 }
 /* El estado de la lista: el del país elegido, y «no disponible» también si la fuente la cierra a España. */
-function estadoListaPais(o){return noDisponiblePais(o)?'no_disponible':estadoTextoPais(o,resumenEditorialOferta(o))}
+function estadoListaPais(o){return estadoTextoPais(o,resumenEditorialOferta(o))}
 /* El título con el país y el resumen honesto: las cifras salen del mismo catálogo que la lista. */
 function pintarResumenOfertas(catalogo,principales){
  pintarNombrePais();
@@ -2808,7 +2808,7 @@ function estadoTextoPais(o,resumen){
  if(w&&w.tieneReglas(o))return w.estadoOferta(o).estado;
  if(!esEspanaUsuario())return 'sin_confirmar';
  const a=resumen&&resumen.accesoEspana&&resumen.accesoEspana.estado;
- return a==='si'?'disponible':a==='no'?'no_disponible':'sin_confirmar';
+ return o&&o.disponibleEs===false||a==='no'?'no_disponible':a==='si'?'disponible':'sin_confirmar';
 }
 function textoPaisOferta(o,resumen,corto=false){
  const e=estadoTextoPais(o,resumen),t=ETIQUETAS_PAIS[e]||'Sin confirmar';
@@ -2860,20 +2860,21 @@ function transparenciaDetalleHtml(o,resumen){
    activo, si está en tu país y el mínimo; nombre y empresa; mínimo, coste y fecha en una línea; y ver ficha, guardar y
    comparar. Se ven siempre, si existen: el aviso crítico entero y un problema de la revisión. */
 function tarjetaOfertaLocal(o,{nivel=3}={}){
- const estado=estadoVigenciaLocal(o),resumen=resumenEditorialOferta(o),imagen=imagenOfertaLocal(o),minimo=datosCortosOferta(o,resumen).minimo;
- const bloqueo=avisoBloqueoOferta(o),revision=problemaRevisionOferta(o),f=fechaTarjetaInicio(o),conCifra=/\d/.test(minimo);
- const pais=estado.clase!=='caducado'&&noDisponiblePais(o)?'no_disponible':estadoTextoPais(o,resumen);
+ const resumen=resumenEditorialOferta(o),imagen=imagenOfertaLocal(o),bloqueo=avisoBloqueoOferta(o),todoVencido=typeof CATALOGO_CADUCADO!=='undefined'&&CATALOGO_CADUCADO,revision=problemaRevisionOferta(o)||(todoVencido?'cifras por actualizar':'');
+ /* Con las cifras caducadas (las suyas o las del catálogo entero) no va ninguna: lo dice la línea de aviso. */
+ const vencida=revision==='cifras por actualizar',minimo=vencida?'':datosCortosOferta(o,resumen).minimo,f=fechaTarjetaInicio(o),conCifra=/\d/.test(minimo);
+ const pais=estadoTextoPais(o,resumen);
  const desde=conCifra&&!/^(?:desde|hasta)/i.test(minimo),marcas=[o.patrocinada?'Patrocinada':'',OFERTA_DESTACADA.slug&&o.slug===OFERTA_DESTACADA.slug?'Destacada':'',ofertaNueva(o)?'Nueva':''].filter(Boolean);
  return '<article class="x-of '+claseCatOferta(o.categoria)+'">'+
   '<div class="x-of-img"><img src="'+escHtml(imagen.src)+'" alt="'+escHtml(imagen.alt)+'"'+respaldoImagen(imagen)+' lang="es" loading="lazy" decoding="async" width="640" height="440">'+
    '<span class="x-osc x-osc-cat"><span>'+escHtml(catTarjeta(o.categoria))+'</span></span><span class="x-osc x-osc-est x-est x-est-'+pais+'"><span>'+escHtml(ETIQUETAS_PAIS[pais]||'Sin confirmar')+'</span></span>'+
-   (conCifra?'<span class="x-osc x-osc-min" aria-hidden="true">'+(desde?'<span>desde</span> ':'')+'<b>'+escHtml(minimo)+'</b></span>':'')+'</div>'+
+   (conCifra?'<span class="x-osc x-osc-min" aria-hidden="true">'+'<b>'+(desde?'Desde ':'')+escHtml(minimo)+'</b></span>':'')+'</div>'+
   '<div class="x-of-txt"><h'+nivel+' lang="es" translate="no">'+escHtml(o.titulo)+'</h'+nivel+'>'+
    '<p class="x-of-emi">'+marcas.map(m=>'<b>'+m+'</b> · ').join('')+'<span translate="no" lang="es">'+escHtml(o.plataformaNombre)+'</span>'+(imagen&&imagen.lugar?' · '+lugarTarjetaHtml(imagen.lugar):'')+'</p>'+
    (revision?'<p class="x-of-alerta">'+escHtml(revision)+'</p>':'')+
    (bloqueo?'<p class="x-of-alerta"><b>Importante</b> · <span lang="es" translate="no">'+escHtml(textoLocal(bloqueo.texto))+'</span></p>':'')+
-   '<ul class="x-of-datos"><li>'+(desde?'<span>desde</span> <b>'+escHtml(minimo)+'</b>':conCifra?'<b>'+escHtml(minimo)+'</b>':'<b>'+(minimo==='Sin confirmar'?'Mínimo sin confirmar':escHtml(minimo))+'</b>')+'</li>'+
-    '<li><b>'+escHtml(costeCortoInicio(resumen,o))+'</b></li>'+(f?'<li><span>rev.</span> <b><time datetime="'+escHtml(f.fecha)+'">'+escHtml(fechaES(f.fecha).replace(/\d\d(\d\d)$/,'$1'))+'</time></b></li>':'')+'</ul></div>'+
+   '<ul class="x-of-datos">'+(vencida?'':'<li>'+(desde?'<b>Desde '+escHtml(minimo)+'</b>':conCifra?'<b>'+escHtml(minimo)+'</b>':'<b>'+(minimo==='Sin confirmar'?'Mínimo sin confirmar':escHtml(minimo))+'</b>')+'</li>'+
+    '<li><b>'+escHtml(costeCortoInicio(resumen,o))+'</b></li>')+(f?'<li><span>rev.</span> <b><time datetime="'+escHtml(f.fecha)+'">'+escHtml(fechaES(f.fecha).replace(/\d\d(\d\d)$/,'$1'))+'</time></b></li>':'')+'</ul></div>'+
   '<div class="x-of-bot"><a class="x-b2" href="'+escHtml(rutaFichaOferta(o))+'" data-ficha-oferta="'+escHtml(o.slug)+'" aria-label="Ver ficha de '+escHtml(o.titulo)+'">Ver ficha</a>'+botonGuardarOferta(o)+botonCompararOferta(o)+'</div>'+
  '</article>';
 }
@@ -4681,12 +4682,12 @@ const Cuenta = (function(){
    c.innerHTML=(typeof Favoritos!=='undefined'
      ?'<button class="btn-vigilar fav-local'+(fav?' on':'')+'" id="btnFav" type="button" aria-pressed="'+fav+'">'+
        (fav?'★ Guardada en favoritos':'☆ Guardar en favoritos')+'</button>'+
-      '<p class="pn-nota pn-nota-separada fav-local">Se guarda solo en este navegador. La encontrarás en Perfil.</p>':'')+
+      '<p class="pn-nota pn-nota-separada fav-local">Se guarda solo en este navegador. La encontrarás en Guardados.</p>':'')+
     '<p class="pn-nota pn-nota-separada fav-escritorio">El seguimiento está en pausa. Puedes consultar esta ficha y visitar la web del proveedor sin cuenta.</p>';
    const bf=typeof Favoritos!=='undefined'?$('btnFav'):null;
    if(bf)bf.addEventListener('click',()=>{
     const ahora=Favoritos.alternar('empresas',nombre);
-    avisar(ahora?nombre+' guardada en favoritos. La tienes en Perfil.':nombre+' quitada de favoritos.');
+    avisar(ahora?nombre+' guardada en favoritos. La tienes en Guardados.':nombre+' quitada de favoritos.');
     pintarVigilar(nombre);
    });
    return;
@@ -7404,7 +7405,7 @@ const Movil = (function(){
   const est=history.state&&typeof history.state==='object'?history.state:{};
   if(est.rwadarDetalle||est.rwadarAcademy||location.hash==='#explain'||location.hash==='#perfil-avisos')return;
   const s=seccionDeHash();if(s!==seccionActual())abrirSeccion(s,{historial:false,arriba:!location.hash||Object.values(HASH).includes(location.hash.slice(1))});
-  const n=location.hash.length>1&&document.getElementById(location.hash.slice(1));
+  const h=(location.hash||'').slice(1),n=h&&document.getElementById(h);
   if(n&&n.tagName==='DETAILS'){n.open=true;requestAnimationFrame(()=>n.scrollIntoView({block:'start'}));}
  }
  window.addEventListener('popstate',()=>{reconciliarEstadoSubvista(true);seguirDireccion();});

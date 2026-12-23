@@ -1780,7 +1780,7 @@
   "Activo y alcance": "Asset and scope",
   "☆ Guardar en favoritos": "☆ Save to favourites",
   "★ Guardada en favoritos": "★ Saved to favourites",
-  "Se guarda solo en este navegador. La encontrarás en Perfil.": "It is saved only in this browser. You will find it in Profile.",
+  "Se guarda solo en este navegador. La encontrarás en Guardados.": "It is saved only in this browser. You will find it in Saved.",
   "El seguimiento está en pausa. Puedes consultar esta ficha y visitar la web del proveedor sin cuenta.": "Following is paused. You can view these details and visit the provider's website without an account.",
   "Se abre la web oficial en otra pestaña. Comprueba siempre los datos en la web oficial.": "The official website opens in a new tab. Always check the details on the official website.",
   "El botón «Web oficial» abre otra pestaña. Comprueba siempre los datos en la web oficial.": "The «Official website» button opens a new tab. Always check the details on the official website.",
@@ -3971,6 +3971,7 @@
   "0,10 % al entrar y hasta 0,20 % al año": "0.10% on entry and up to 0.20% a year",
   "2 % al entrar": "2% on entry",
   "2 % al entrar, más 15 % de prima": "2% on entry, plus a 15% premium",
+  "Imágenes ilustrativas, no fotos del activo. No es una recomendación de inversión: RWAdar no recibe dinero de las inversiones.": "Illustrative images, not photos of the asset. This is not an investment recommendation: RWAdar receives no money from investments.",
 };
 if(typeof module==='object'&&module.exports)module.exports=Object.freeze(diccionario);else raiz.RWAdarEnglish=Object.freeze(diccionario);
 })(typeof globalThis==='object'?globalThis:this);
