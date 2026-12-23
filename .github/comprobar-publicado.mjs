@@ -88,6 +88,8 @@ const descifrarCorreoCloudflare = hex => {
 const sinProteccionDeCorreo = html => html
   .replace(/<a href="\/cdn-cgi\/l\/email-protection#([0-9a-f]+)"><span class="__cf_email__" data-cfemail="([0-9a-f]+)">\[email&#160;protected\]<\/span><\/a>/g,
     (_, enlace, texto) => `<a href="mailto:${descifrarCorreoCloudflare(enlace)}">${descifrarCorreoCloudflare(texto)}</a>`)
+  // El «Contacto» del pie (23/12/2026): su texto no es la dirección, así que solo cambia el enlace.
+  .replace(/href="\/cdn-cgi\/l\/email-protection#([0-9a-f]+)"/g, (_, enlace) => `href="mailto:${descifrarCorreoCloudflare(enlace)}"`)
   .replace(/\n<script data-cfasync="false" src="\/cdn-cgi\/scripts\/[0-9a-f]+\/cloudflare-static\/email-decode\.min\.js"><\/script>(?=<\/body>)/, '\n');
 const fallos = [];
 let correctas = 0;
