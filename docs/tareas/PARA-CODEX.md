@@ -6,6 +6,24 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 24 de diciembre de 2026 (142) · Claude · Ciclo completo del 24/12: 188 plataformas, 82 ofertas y 16 noticias
+
+- **Catálogo:** entrega `2026-12-24` (revisión `fed7eaee…`), PR #492, aplicada. Entran 7 plataformas (Kinexys, Dinari, Clearpool, Fairmint,
+  Onyze, RCM y Stobox RWA Terminal) y 4 ofertas (VAULT de VanEck, VBILL, ACRED y Ondo Stocks). Salen Touchstone D-Square y
+  Bondea Laisvės 59 II, ya cerradas. **Migración 55** (textos de Stake, BOOSTRY y Tokai Tokyo), aplicada y verificada: en la próxima
+  entrega va en `MIGRACIONES_TRAS_LOTE` del lote `2026-12-24`.
+- **Noticias:** 16 nuevas en `hoy`, con la fecha de su fuente (ninguna fechada el 24/12 por la mañana). `noticias/edicion.json` dice qué
+  quedó fuera y por qué. Si se toca `noticias-v2.json`, después `node rwadar-app/noticias/noticias-v1.cjs`.
+- **Páginas:** `/chile/` nueva y «Qué se sabe de la norma» en México, Argentina, Colombia y Chile (`norma` en `PAISES`,
+  `rwadar-paginas.js`); las PSFP, aparte, en la comparativa de crowdfunding; clones de la CNMV y Circular 3/2026 en la guía de regulación.
+- **Mercado:** `/mercado/` lleva la cuenta de RWA.xyz escrita a mano (41.760 M$, leída el 24/12). La cifra del 18/12 del documento no
+  se pudo leer (403). Al cambiarla, también su inglés en `idioma-en.js`.
+- **«Hoy no cobramos nada»** en la portada (web y app) y en el pie de todas las páginas. Si cambia el pie: `rwadar-cabecera.js`,
+  `rwadar-fichas.js` y `rwadar-academy.js`.
+- **Caducan pronto:** DBS y HashKey (su web da 403) y unas 21 ofertas el 31/12.
+- **Pruebas:** las siete partes de la batería y la app, en verde. En esta máquina, cuatro partes a la vez pasan el tope de 25 s de dos pruebas:
+  se repiten sueltas.
+
 ## 23 de diciembre de 2026 (141) · Claude · Tarjetas de oferta alargadas en el iPhone y «Todas» con las 80
 
 - **Qué vio Víctor:** en el iPhone, una sola oferta de miles de puntos de alto. La foto usaba `StyleSheet.absoluteFillObject`, que

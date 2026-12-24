@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-23",
+  "actualizadoEl": "2026-12-24",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Arreglo de la tarjeta de oferta en la app, «Todas» sin plegar en web y app, y textos: hoy no hay publicidad ni cobros. El catálogo no cambia.",
+  "nota": "Ciclo del 24/12/2026: catálogo aplicado (188 plataformas, 82 ofertas), 16 noticias, páginas de países, mercado y aviso de que hoy no se cobra nada",
   "revisionAprobada": {
-    "commit": "8dae275805916303c6a4d55009981dbc38671303",
-    "contenidoSha256": "sha256:593cbf54d9062f1b85300ba0d0dfc6cbc5e123e40075c498b8b01ea4fd7c47b9",
+    "commit": "de42891dc1bb21dea8822c3a51372ea378e08bfb",
+    "contenidoSha256": "sha256:705a4c332b67423cdc34ebe2f9501236ae7a4a6a1dee73cfb451c68d4623ad70",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

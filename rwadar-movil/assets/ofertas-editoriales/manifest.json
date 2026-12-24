@@ -167,26 +167,6 @@
       "revisadoEl": "2026-12-18"
     },
     {
-      "slug": "bondea-laisves-59-tramo-ii",
-      "categoria": "Inmobiliario",
-      "archivo": "oferta-bondea-laisves-59-tramo-ii.webp",
-      "ancho": 960,
-      "alto": 660,
-      "bytes": 110980,
-      "hashSha256": "aca3357da76df8ae5e8bf07fc4eb6a8dee3d480c01bf6368456875ff033ed608",
-      "alt": "Ilustración editorial de unos bloques nuevos de ladrillo de pocas plantas junto a una avenida de una ciudad báltica, imagen genérica; no el proyecto real, imagen generada con IA. Pasos: suscribes el bono cuando abra; interés una vez al año; recuperas el nominal al final. No es una foto del activo real.",
-      "concepto": "unos bloques nuevos de ladrillo de pocas plantas junto a una avenida de una ciudad báltica, imagen genérica; no el proyecto real",
-      "pasos": [
-        "Suscribes el bono cuando abra",
-        "Interés una vez al año",
-        "Recuperas el nominal al final"
-      ],
-      "lugar": "Vilna · Lituania",
-      "origen": "foto-generada",
-      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
-      "revisadoEl": "2026-12-18"
-    },
-    {
       "slug": "boss-info",
       "categoria": "Acciones y capital privado",
       "archivo": "oferta-boss-info.webp",
@@ -947,6 +927,26 @@
       "revisadoEl": "2026-12-18"
     },
     {
+      "slug": "ondo-stocks",
+      "categoria": "Acciones y capital privado",
+      "archivo": "oferta-ondo-stocks.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 59828,
+      "hashSha256": "f1241539ac597f4d8657337e2883c41630b68292b427d3334d1647053b79e14b",
+      "alt": "Ilustración editorial de calle del distrito financiero de Nueva York de día, imagen genérica del mercado de acciones de EE. UU.; no es la sede de la plataforma, imagen generada con IA. Pasos: ondo comprueba tu perfil; compras el token de la acción; lo devuelves a Ondo en dólares. No es una foto del activo real.",
+      "concepto": "calle del distrito financiero de Nueva York de día, imagen genérica del mercado de acciones de EE. UU.; no es la sede de la plataforma",
+      "pasos": [
+        "Ondo comprueba tu perfil",
+        "Compras el token de la acción",
+        "Lo devuelves a Ondo en dólares"
+      ],
+      "lugar": "Estados Unidos",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
       "slug": "openeden-hybond",
       "categoria": "Crédito privado",
       "archivo": "oferta-openeden-hybond.webp",
@@ -1107,6 +1107,26 @@
       "revisadoEl": "2026-12-18"
     },
     {
+      "slug": "securitize-acred",
+      "categoria": "Crédito privado",
+      "archivo": "oferta-securitize-acred.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 73936,
+      "hashSha256": "7183d98fcd317096ea1f43607069a8498500b62eec9e9cc7e45d528113649cec",
+      "alt": "Ilustración editorial de planta industrial mediana en marcha, de día, imagen documental genérica del crédito a empresas; no es una prestataria del fondo, imagen generada con IA. Pasos: securitize comprueba tu perfil; compras tokens del vehículo; pides recompra cada trimestre. No es una foto del activo real.",
+      "concepto": "planta industrial mediana en marcha, de día, imagen documental genérica del crédito a empresas; no es una prestataria del fondo",
+      "pasos": [
+        "Securitize comprueba tu perfil",
+        "Compras tokens del vehículo",
+        "Pides recompra cada trimestre"
+      ],
+      "lugar": "Estados Unidos",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
       "slug": "securitize-buidl",
       "categoria": "Tesoro y fondos",
       "archivo": "oferta-securitize-buidl.webp",
@@ -1180,6 +1200,26 @@
         "Compras partes del fondo",
         "El fondo invierte en CLO AAA",
         "Pides el reembolso diario"
+      ],
+      "lugar": "Islas Vírgenes Británicas",
+      "origen": "foto-generada",
+      "modelo": "RealVisXL V5.0 Lightning (SG161222)",
+      "revisadoEl": "2026-12-18"
+    },
+    {
+      "slug": "securitize-vbill",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-securitize-vbill.webp",
+      "ancho": 960,
+      "alto": 660,
+      "bytes": 52780,
+      "hashSha256": "9cae7fee31bb6a18e68daf1900e360ad24c485aa827ed0046e4c047f02877787",
+      "alt": "Ilustración editorial de despacho de tesorería de una empresa, de día, con archivadores y calculadora; imagen genérica de letras del Tesoro de EE. UU., no es la gestora, imagen generada con IA. Pasos: securitize comprueba tu perfil; compras tokens del fondo; pides el reembolso al fondo. No es una foto del activo real.",
+      "concepto": "despacho de tesorería de una empresa, de día, con archivadores y calculadora; imagen genérica de letras del Tesoro de EE. UU., no es la gestora",
+      "pasos": [
+        "Securitize comprueba tu perfil",
+        "Compras tokens del fondo",
+        "Pides el reembolso al fondo"
       ],
       "lugar": "Islas Vírgenes Británicas",
       "origen": "foto-generada",
@@ -1547,21 +1587,21 @@
       "revisadoEl": "2026-12-18"
     },
     {
-      "slug": "touchstone-d-square-shin-sapporo",
-      "categoria": "Inmobiliario",
-      "archivo": "oferta-touchstone-d-square-shin-sapporo.webp",
+      "slug": "vaneck-vault-vltxx",
+      "categoria": "Tesoro y fondos",
+      "archivo": "oferta-vaneck-vault-vltxx.webp",
       "ancho": 960,
       "alto": 660,
-      "bytes": 61184,
-      "hashSha256": "935a6dc55699a87a7fbf88aac8b0257cc977965f1cf7bdeaac6e199345134927",
-      "alt": "Ilustración editorial de una calle nevada de Sapporo con edificios modernos de pocas plantas, imagen genérica; no el edificio del producto, imagen generada con IA. Pasos: lo pides en Tokai Tokyo; reparto semestral, si lo hay; se vende el edificio al final. No es una foto del activo real.",
-      "concepto": "una calle nevada de Sapporo con edificios modernos de pocas plantas, imagen genérica; no el edificio del producto",
+      "bytes": 51808,
+      "hashSha256": "ac1028bcbcc8103739063c7fae61590dad36e191eea7aadf68465f826e504e78",
+      "alt": "Ilustración editorial de columnata de un edificio público de piedra de día, imagen documental genérica de la deuda pública de EE. UU.; no es la sede de la gestora, imagen generada con IA. Pasos: abres cuenta en Superstate; compras participaciones en token; pides el reembolso en dólares. No es una foto del activo real.",
+      "concepto": "columnata de un edificio público de piedra de día, imagen documental genérica de la deuda pública de EE. UU.; no es la sede de la gestora",
       "pasos": [
-        "Lo pides en Tokai Tokyo",
-        "Reparto semestral, si lo hay",
-        "Se vende el edificio al final"
+        "Abres cuenta en Superstate",
+        "Compras participaciones en token",
+        "Pides el reembolso en dólares"
       ],
-      "lugar": "Sapporo · Japón",
+      "lugar": "Estados Unidos",
       "origen": "foto-generada",
       "modelo": "RealVisXL V5.0 Lightning (SG161222)",
       "revisadoEl": "2026-12-18"

@@ -1,0 +1,138 @@
+{
+ "nt-amone": {
+  "url": "https://www.am-one.co.jp/pdf/news/535/20261223_NewsRelease.pdf",
+  "horaUtc": "2026-12-24T09:12:35Z",
+  "http": 200,
+  "archivo": "fuentes/nt-amone.txt",
+  "sha256": "855f75e281ad0932bc9cbaccb56a0b4c83b17d47486eb43cdaac968bbf6dcf3f",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "nt-boe": {
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26659",
+  "horaUtc": "2026-12-24T09:03:17Z",
+  "http": 200,
+  "archivo": "fuentes/nt-boe.txt",
+  "sha256": "f56f2b941edef1a656412c9562c05818ced95b308e8000f01bf278325b8170e0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-circular": {
+  "url": "https://www.tokenpiso.com/articulos/cnmv-circular-3-2026-infraestructuras-dlt-contabilidad-trimestral/",
+  "horaUtc": "2026-12-24T09:03:42Z",
+  "http": 200,
+  "archivo": "fuentes/nt-circular.txt",
+  "sha256": "1ba799325603774b73602f07f651c6acdffebcdba3480acb7c68f0bf980a5d72",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-cnmvadv": {
+  "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&lang=es",
+  "horaUtc": "2026-12-24T09:12:04Z",
+  "http": 200,
+  "archivo": "fuentes/nt-cnmvadv.txt",
+  "sha256": "f33c18d2dda7f536e0c2a185acc708fcff8c00706b665cd3cbc3edfa1529dcc7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-colombia": {
+  "url": "https://navirdo.com/radar-regulatorio-latam-6/",
+  "horaUtc": "2026-12-24T09:03:27Z",
+  "http": 200,
+  "archivo": "fuentes/nt-colombia.txt",
+  "sha256": "5b15f8903ecab8f3537934381f56377a2d64ca7e407a55d94ea6d257f80cc47a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-dtcc": {
+  "url": "https://www.meridial.io/resources/institutional-watch/incumbents-tokenized-assets-own-rails",
+  "horaUtc": "2026-12-24T09:04:22Z",
+  "http": 200,
+  "archivo": "fuentes/nt-dtcc.txt",
+  "sha256": "4ade86dabc151ad8a5d126127f7d147bf760ba959eeb244168e0813f3932330a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-econ": {
+  "url": "https://www.tokenpiso.com/articulos/ue-dlt-pilot-umbral-300000-millones-comision-econ/",
+  "horaUtc": "2026-12-24T09:03:21Z",
+  "http": 200,
+  "archivo": "fuentes/nt-econ.txt",
+  "sha256": "695c90e3d61b05e5ad514615f9b8c261bb7072852544d6f295bad9c438fda61d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-equiniti": {
+  "url": "https://www.davispolk.com/print/pdf/node/118096?x=.pdf",
+  "horaUtc": "2026-12-24T09:11:58Z",
+  "http": 200,
+  "archivo": "fuentes/nt-equiniti.txt",
+  "sha256": "7a5f2b30b95b2f9366761faa94d8c2dd942aecdf1281549f239ce11a1b76903a",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "nt-fcaboe": {
+  "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+  "horaUtc": "2026-12-24T09:03:16Z",
+  "http": 200,
+  "archivo": "fuentes/nt-fcaboe.txt",
+  "sha256": "31e1a93c7ff43ba23f93ccc0ca2f075b918e8f68de44e993f598dd2b098919a9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-inj": {
+  "url": "https://chainreport.co/securitize-brings-three-tokenized-funds-to-injective/",
+  "horaUtc": "2026-12-24T09:03:26Z",
+  "http": 200,
+  "archivo": "fuentes/nt-inj.txt",
+  "sha256": "00ccbfdc72aed3087303f4575a7776e3f4aa12c609c6d2b07e7515f53d5fa9f3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-investre": {
+  "url": "https://www.investre.eu/post/tokenisation-news-11th-november-2026",
+  "horaUtc": "2026-12-24T09:04:27Z",
+  "http": 200,
+  "archivo": "fuentes/nt-investre.txt",
+  "sha256": "14e81ac97c88269d80484415df958c8ec9cdc59d0d1b2ae0217d6f7434b00bdf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-onyze": {
+  "url": "https://bitdiario.com/anuncio-autorizacion-mica-onyze-cnmv-espana-17-diciembre-2026/",
+  "horaUtc": "2026-12-24T09:03:33Z",
+  "http": 200,
+  "archivo": "fuentes/nt-onyze.txt",
+  "sha256": "2ddf19a63baa0cc9ed883b9ffbedba6d1f1241bf630b0c78736ebc1680303967",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-orbe": {
+  "url": "https://www.orbefinance.ia.br/2026/12/brasil-tem-5614-ativos-tokenizados.html",
+  "horaUtc": "2026-12-24T09:03:37Z",
+  "http": 200,
+  "archivo": "fuentes/nt-orbe.txt",
+  "sha256": "78e2ed196345305b2dcdf927ba54c7f527f5e4fcfde60e28aa6bd3076adaace1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-paris": {
+  "url": "https://cointelegraph.es/news/paris-tokenized-stock-hub-2030-working-group",
+  "horaUtc": "2026-12-24T09:12:46Z",
+  "http": 200,
+  "archivo": "fuentes/nt-paris.txt",
+  "sha256": "849dbc80b312ccb351b0f64a9a7e2bef8535ccf0dba7f009d71918c48b100f55",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-safo": {
+  "url": "https://www.boursorama.com/bourse/actualites/spiko-la-pepite-francaise-qui-concurrence-blackrock-dans-la-tokenisation-06d386f68d2061424b9f5b9e8ed7647c",
+  "horaUtc": "2026-12-24T09:03:32Z",
+  "http": 200,
+  "archivo": "fuentes/nt-safo.txt",
+  "sha256": "33357325c5415556048ead0e786723dd3ff88ec1116e892c503e80911f332a49",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-vaneck": {
+  "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
+  "horaUtc": "2026-12-24T09:12:07Z",
+  "http": 200,
+  "archivo": "fuentes/nt-vaneck.txt",
+  "sha256": "1e5a4ee7eb93a6191fe48a46a3189b6a6546db21f11953e485c7f581926424b5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-xhk": {
+  "url": "https://observatorioblockchain.com/tokenizacion/xstocks-88-acciones-hong-kong/",
+  "horaUtc": "2026-12-24T09:12:39Z",
+  "http": 200,
+  "archivo": "fuentes/nt-xhk.txt",
+  "sha256": "1bf332b070ca6be126f7da33561d18a81d21bf8e74c15c5bc1e5051c4878da6f",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

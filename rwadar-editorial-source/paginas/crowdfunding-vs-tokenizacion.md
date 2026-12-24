@@ -19,6 +19,19 @@ Las dos cosas te enseñan la foto de un edificio y te dejan entrar con poco dine
 | Garantía de depósitos | No la hay | No la hay |
 | Vender antes | Difícil: depende de que haya comprador | También. El token permite transferir, pero no trae comprador |
 
+## Plataformas de crowdfunding autorizadas en España: no son tokenización
+
+Están en el registro de la CNMV como proveedoras de servicios de financiación participativa (PSFP). No las verás en el radar como tokenizadas, porque no consta que lo sean.
+
+| Plataforma | Registro de la CNMV | Desde cuánto |
+|---|---|---|
+| Urbanitae | PSFP n.º 4 (23/12/2022) | 500 € en la mayoría de proyectos |
+| Civislend | PSFP n.º 8 (20/10/2023) | Míralo en cada proyecto |
+| Wecity (Cityprive) | PSFP n.º 9 (20/10/2023) | Lo fija cada proyecto |
+| Crowpire | PSFP n.º 13 (10/11/2023) | Lo fija cada proyecto |
+
+Hay más inscritas. **Hausera y Reental, que sí están en el radar, no son PSFP**: usan otras figuras, y su ficha dice cuál.
+
 ## Cuándo se confunden
 
 - **«Eres dueño de un trocito».** Si el contrato dice préstamo, eres acreedor del promotor.

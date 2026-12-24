@@ -184,3 +184,7 @@
   .mk-mini-svg path,.mk-mini-svg line{vector-effect:non-scaling-stroke}
 }
 
+/* 24/12/2026: la otra forma de contar (RWA.xyz), en /mercado/. */
+.mk-fechas{list-style:none;margin:12px 0 0;padding:0;max-width:30rem}
+.mk-fechas li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:var(--bd);color:var(--tx-2);font:400 .9375rem/1.4 var(--body);font-variant-numeric:tabular-nums}
+.mk-fechas b{color:var(--tx);font-weight:600}

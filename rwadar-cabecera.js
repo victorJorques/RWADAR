@@ -47,7 +47,7 @@ const idiomaBotones = () => '<span class="x-idioma" role="group" aria-label="Idi
   '<button type="button" data-elegir-idioma="en" lang="en" translate="no" aria-label="English">EN</button></span>';
 /* extra: los enlaces propios de las fichas (CSV, RSS…). idioma: false donde la página no se traduce. */
 function pie({ idioma = true, extra = [], id = '' } = {}) {
-  return '<footer class="x-pie"' + (id ? ' id="' + id + '"' : '') + '><div class="x-pie-in"><p><strong>RWAdar informa y compara.</strong> No ofrece asesoramiento financiero, no vende productos y no custodia dinero. Nadie paga por aparecer mejor. Invertir tiene riesgos, incluida la pérdida del capital.</p>' +
+  return '<footer class="x-pie"' + (id ? ' id="' + id + '"' : '') + '><div class="x-pie-in"><p><strong>RWAdar informa y compara.</strong> No ofrece asesoramiento financiero, no vende productos y no custodia dinero. RWAdar es gratuito. Hoy no cobramos nada: ni a ti ni a las plataformas por aparecer mejor. Invertir tiene riesgos, incluida la pérdida del capital.</p>' +
     '<nav aria-label="Más de RWAdar">' + [...ENLACES_PIE, ...extra].map(([n, h]) => '<a href="' + h + '">' + n + '</a>').join('') + '</nav>' +
     '<div class="x-pie-fin">' + redes() + (idioma ? idiomaBotones() : '') + '</div></div></footer>';
 }
