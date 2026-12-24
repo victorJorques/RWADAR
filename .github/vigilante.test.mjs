@@ -139,6 +139,15 @@ test('Academy: una lección que se ve sin cuenta, o que manda a otro sitio, fall
   assert.equal(sinVuelta.detalle, 'da 303 hacia /acceso?volver=/');
 });
 
+test('Academy: con una lección abierta de muestra, se mira la primera que sí pide cuenta', async () => {
+  const academy = { acceso: 'cuenta', abiertas: ['muestra-abierta'],
+    lecciones: [{ slug: 'muestra-abierta', estado: 'publicado' }, { slug: LECCION, estado: 'publicado' }] };
+  const registro = [];
+  const r = buscar(await correr({ academy, registro }), 'Academy');
+  assert.equal(r.ok, true, r.detalle);
+  assert.deepEqual(registro.filter(x => x.url.includes('/academy/')).map(x => x.url), [`${WEB}/academy/${LECCION}`]);
+});
+
 test('Academy: si academy.json dice que son públicas, pide 200; sin academy.json falla claro', async () => {
   const publica = { ...ACADEMY, acceso: 'publico' };
   const r = buscar(await correr({ academy: publica, cambios: { [`${WEB}/academy/${LECCION}`]: () => new Response('ok', { status: 200 }) } }), 'Academy');

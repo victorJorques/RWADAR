@@ -1,0 +1,50 @@
+{
+ "clearpool-paises": {
+  "url": "https://docs.clearpool.finance/terms-and-conditions/restricted-countries",
+  "horaUtc": "2026-12-24T08:45:05Z",
+  "http": 200,
+  "archivo": "fuentes/clearpool-paises.txt",
+  "sha256": "819c3d3cacf239fd8d712001796c1f67599de3ac8bf589dad2b010c8f2cf0bd2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "dinari-dshares": {
+  "url": "https://docs.dinari.com/docs/what-are-dshares",
+  "horaUtc": "2026-12-24T08:45:21Z",
+  "http": 404,
+  "archivo": "fuentes/dinari-dshares.txt",
+  "sha256": "8ae7ef08e714990ab917f0bf4f53751f42be8f78ad594d91e925b2e6b3aef33e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "dinari-regiones": {
+  "url": "https://docs.dinari.com/docs/regional-requirements",
+  "horaUtc": "2026-12-24T08:45:11Z",
+  "http": 200,
+  "archivo": "fuentes/dinari-regiones.txt",
+  "sha256": "8c9a0485935c60f57df026acd2690633556411b8351d119af8191f8b169c42f9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "dinari-restricciones": {
+  "url": "https://docs.dinari.com/docs/restrictions",
+  "horaUtc": "2026-12-24T08:45:16Z",
+  "http": 200,
+  "archivo": "fuentes/dinari-restricciones.txt",
+  "sha256": "e38fb1924b27a050e7d3f4b563806041a1aa11c5fa7afcf6938e22579df338a0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "onyze-licencias": {
+  "url": "https://www.onyze.com/regulation",
+  "horaUtc": "2026-12-24T08:45:26Z",
+  "http": 404,
+  "archivo": "fuentes/onyze-licencias.txt",
+  "sha256": "e5e1f69efc81eee0ffc8d5f1d9e6358de4c64d33f4135d2bea071ea0bac77df4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "superstate-aptos": {
+  "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/vault",
+  "horaUtc": "2026-12-24T08:45:31Z",
+  "http": 404,
+  "archivo": "fuentes/superstate-aptos.txt",
+  "sha256": "bb393fbd95976755f26b00030119d8ec5d48702d0977489022eb1f4ffcc2805f",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "bw-asset-2rah5": {
+  "url": "https://www.brickwise.at/assets/at0000a2rah5",
+  "horaUtc": "2026-12-24T08:44:56Z",
+  "http": 200,
+  "archivo": "fuentes/bw-asset-2rah5.txt",
+  "sha256": "95861e2173a077d8e7524d4e7f58d15f17a34db946291d020d8846f15ab94210",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-asset-2t4d7": {
+  "url": "https://www.brickwise.at/assets/at0000a2t4d7",
+  "horaUtc": "2026-12-24T08:45:01Z",
+  "http": 200,
+  "archivo": "fuentes/bw-asset-2t4d7.txt",
+  "sha256": "1acb8ff9c5ffe3dcebee6fb2cb42deea8b404de500524a37f8662d1d5cf6188f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-asset-2ypq0": {
+  "url": "https://www.brickwise.at/assets/at0000a2ypq0",
+  "horaUtc": "2026-12-24T08:45:21Z",
+  "http": 200,
+  "archivo": "fuentes/bw-asset-2ypq0.txt",
+  "sha256": "322cb9e931e7bdc5c8a19474eb0ba8fa567509eedbe70a86632256113be04c55",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-asset-31kp7": {
+  "url": "https://www.brickwise.at/assets/at0000a31kp7",
+  "horaUtc": "2026-12-24T08:45:30Z",
+  "http": 200,
+  "archivo": "fuentes/bw-asset-31kp7.txt",
+  "sha256": "f3866c688d242c1072ebcd902bd0296ef32540d5b00ee4c18ca7d109b4be689b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-imprint": {
+  "url": "https://www.brickwise.at/imprint",
+  "horaUtc": "2026-12-24T08:45:40Z",
+  "http": 200,
+  "archivo": "fuentes/bw-imprint.txt",
+  "sha256": "e7a8aa0208f0b04669c54ae68cfb22978d6878925729f0a708942bf9a20f4ae5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-land": {
+  "url": "https://www.brickwise.at/support/kann-ich-einen-account-von-jedem-land-aus-eroffnen",
+  "horaUtc": "2026-12-24T08:45:49Z",
+  "http": 200,
+  "archivo": "fuentes/bw-land.txt",
+  "sha256": "b729750cbb8618b64539f4ba0865229d40856604b97079eb344711df5c3db391",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-marketplace": {
+  "url": "https://app.brickwise.at/desktopWeb/marketplace",
+  "horaUtc": "2026-12-24T08:50:42Z",
+  "http": 200,
+  "archivo": "fuentes/bw-marketplace.txt",
+  "sha256": "c9a3da3d052f6711678d8c78fbc68c72b3e61df801d085d64107db52fe767544",
+  "nota": "texto visible con Chromium, sin sesión, tras 15 segundos"
+ },
+ "bw-stall": {
+  "url": "https://www.brickwise.at/assets/at0000a2wcd0",
+  "horaUtc": "2026-12-24T08:45:10Z",
+  "http": 200,
+  "archivo": "fuentes/bw-stall.txt",
+  "sha256": "9f8d4cbb8e6a5e19454af774f3bdb0aa0563930bab72f3ec1104b341db4fe5b6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-steuer": {
+  "url": "https://www.brickwise.at/support/wie-sind-die-ertrage-zu-versteuern-2",
+  "horaUtc": "2026-12-24T08:45:54Z",
+  "http": 200,
+  "archivo": "fuentes/bw-steuer.txt",
+  "sha256": "9818c197ed46c077a240407b2bd19c0e3e6e86a5059908631ce68a4c951630f9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bw-web-marketplace": {
+  "url": "https://www.brickwise.at/marketplace",
+  "horaUtc": "2026-12-24T08:45:45Z",
+  "http": 200,
+  "archivo": "fuentes/bw-web-marketplace.txt",
+  "sha256": "28ef77e9866933f8280940d8d468f6a79a56939f8d3ba72848bc776790301c21",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bwre-j32": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A38J32",
+  "horaUtc": "2026-12-24T08:44:47Z",
+  "http": 200,
+  "archivo": "fuentes/bwre-j32.txt",
+  "sha256": "065053dea9f8f372d182963b52746217ba8bc441e06308a81c57780652002f83",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bwre-j40": {
+  "url": "https://bwrealestate.app.brickwise.at/api/v1/asset/AT0000A38J40",
+  "horaUtc": "2026-12-24T08:44:52Z",
+  "http": 200,
+  "archivo": "fuentes/bwre-j40.txt",
+  "sha256": "a346993fc452c3ae49031fed556e4907ff8016274835141fe620854c00b7609b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2u5v3": {
+  "url": "https://www.brickwise.at/assets/at0000a2u5v3",
+  "horaUtc": "2026-12-24T08:45:06Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2u5v3.txt",
+  "sha256": "4d8e460792daa3823f9883ed7bd044c71f063e49bcd5177e6911b6e726299b10",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2wce8": {
+  "url": "https://www.brickwise.at/assets/at0000a2wce8",
+  "horaUtc": "2026-12-24T08:45:15Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2wce8.txt",
+  "sha256": "a67c4ce7fa9859c5aa64da58b43ae86af35aac9fdf0b0e6db35d546d08cb75a4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a2zt84": {
+  "url": "https://www.brickwise.at/assets/at0000a2zt84",
+  "horaUtc": "2026-12-24T08:45:25Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a2zt84.txt",
+  "sha256": "e713af6dea3a2779e33571c71482da85a6692f368034aff4379baf9f64e8d24c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bws-brickwise-ficha-at0000a324b4": {
+  "url": "https://www.brickwise.at/assets/at0000a324b4",
+  "horaUtc": "2026-12-24T08:45:35Z",
+  "http": 200,
+  "archivo": "fuentes/bws-brickwise-ficha-at0000a324b4.txt",
+  "sha256": "3c1bb622e2a6971256de2514d3d80341cc08f2905acaedf8bbe36cacfb68c665",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

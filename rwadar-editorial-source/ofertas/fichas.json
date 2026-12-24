@@ -577,38 +577,6 @@
    "concepto": "un fondo monetario genérico que compra letras del Tesoro británico"
   },
   {
-   "slug": "touchstone-d-square-shin-sapporo",
-   "escena": "edificio",
-   "op": {
-    "pisos": 6,
-    "mat": "blanco",
-    "semilla": 1759
-   },
-   "lugar": "Sapporo · Japón",
-   "pasos": [
-    "Lo pides en Tokai Tokyo",
-    "Reparto semestral, si lo hay",
-    "Se vende el edificio al final"
-   ],
-   "concepto": "un edificio de clínicas y oficinas en Sapporo"
-  },
-  {
-   "slug": "bondea-laisves-59-tramo-ii",
-   "escena": "edificio",
-   "op": {
-    "pisos": 5,
-    "mat": "arena",
-    "semilla": 1206
-   },
-   "lugar": "Vilna · Lituania",
-   "pasos": [
-    "Suscribes el bono cuando abra",
-    "Interés una vez al año",
-    "Recuperas el nominal al final"
-   ],
-   "concepto": "un conjunto de edificios nuevos en Vilna"
-  },
-  {
    "slug": "spiko-smart-cash-dolar",
    "escena": "tesoro",
    "op": {},
@@ -1043,6 +1011,50 @@
     "Reembolsas en día hábil"
    ],
    "concepto": "un ETF de acciones chinas de Hong Kong que vende opciones de compra, representado por su distrito financiero"
+  },
+  {
+   "slug": "vaneck-vault-vltxx",
+   "escena": "tesoro",
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Abres cuenta en Superstate",
+    "Compras participaciones en token",
+    "Pides el reembolso en dólares"
+   ],
+   "concepto": "un fondo monetario de EE. UU. con deuda pública a corto plazo"
+  },
+  {
+   "slug": "securitize-vbill",
+   "escena": "tesoro",
+   "lugar": "Islas Vírgenes Británicas",
+   "pasos": [
+    "Securitize comprueba tu perfil",
+    "Compras tokens del fondo",
+    "Pides el reembolso al fondo"
+   ],
+   "concepto": "letras del Tesoro de EE. UU. dentro de un fondo"
+  },
+  {
+   "slug": "securitize-acred",
+   "escena": "credito",
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Securitize comprueba tu perfil",
+    "Compras tokens del vehículo",
+    "Pides recompra cada trimestre"
+   ],
+   "concepto": "préstamos y otra deuda de empresas"
+  },
+  {
+   "slug": "ondo-stocks",
+   "escena": "empresa",
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Ondo comprueba tu perfil",
+    "Compras el token de la acción",
+    "Lo devuelves a Ondo en dólares"
+   ],
+   "concepto": "acciones y ETF de EE. UU. que siguen los tokens"
   }
  ]
 }

@@ -1,0 +1,10 @@
+{
+ "onyze-legal": {
+  "url": "https://www.onyze.com/es/legal",
+  "horaUtc": "2026-12-24T08:46:01Z",
+  "http": 200,
+  "archivo": "fuentes/onyze-legal.txt",
+  "sha256": "1d168128609d7d258f493951e4e0f91a94d603a28ce1fcfc6afccf22566ce819",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

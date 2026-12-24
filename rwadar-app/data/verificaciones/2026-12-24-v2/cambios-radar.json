@@ -1,0 +1,1101 @@
+{
+ "fecha": "2026-12-24",
+ "etiqueta": "2026-12-24",
+ "nota": "Comprobación del radar entero el 24/12/2026, para re-fechar sus fuentes y sus plataformas al entrar 7 plataformas. Lo que la captura no pudo confirmar se leyó a mano ese día, como aquí se apunta (copia en fuentes/, hora UTC y SHA-256).",
+ "fuentes": {},
+ "comprobacionesCambiadas": [
+  {
+   "id": "bitfinex-securities-web",
+   "motivo": "Precio del día de USTBL: hoy 1,0778 USDt. El texto del radar no lleva esa cifra y no cambia.",
+   "antes": [
+    "Con licencia en Kazajistán y El Salvador",
+    "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+    "iShares \\$ Treasury Bond 0-1yr UCITS ETF",
+    "1\\.077165 USDt 1 USDt",
+    "1 USD 120,000 USD",
+    "El-Salvador Listing",
+    "AIFC Listing",
+    "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+    "iFinex Inc\\."
+   ],
+   "ahora": [
+    "Con licencia en Kazajistán y El Salvador",
+    "USTBL provides exposure to US Dollar-denominated short-term government bonds",
+    "iShares \\$ Treasury Bond 0-1yr UCITS ETF",
+    "1\\.0778 USDt 1 USDt",
+    "1 USD 120,000 USD",
+    "El-Salvador Listing",
+    "AIFC Listing",
+    "no se ofrecen ni se ponen a disposición de Personas Prohibidas",
+    "iFinex Inc\\."
+   ]
+  },
+  {
+   "id": "bitwise-pplus",
+   "motivo": "Depósitos del día en la bóveda PPLUS: hoy 43,975 millones de dólares. Cambia la cifra del texto del radar.",
+   "antes": [
+    "Bitwise Premium",
+    "Hastra PRIME, Huma PST, and sUSDai",
+    "September 22, 2026",
+    "~\\$100M",
+    "This vault is not available to U\\.S\\. persons",
+    "operated by Ember Protocol Inc\\., a company incorporated in Panama",
+    "Up to 5x",
+    "T\\+4 up to 25% of the vault, T\\+7 above 25%",
+    "15%, no hurdle",
+    "0\\.10%",
+    "\\$43\\.154M",
+    "risk of partial or total loss of deposited assets"
+   ],
+   "ahora": [
+    "Bitwise Premium",
+    "Hastra PRIME, Huma PST, and sUSDai",
+    "September 22, 2026",
+    "~\\$100M",
+    "This vault is not available to U\\.S\\. persons",
+    "operated by Ember Protocol Inc\\., a company incorporated in Panama",
+    "Up to 5x",
+    "T\\+4 up to 25% of the vault, T\\+7 above 25%",
+    "15%, no hurdle",
+    "0\\.10%",
+    "\\$43\\.975M",
+    "risk of partial or total loss of deposited assets"
+   ]
+  },
+  {
+   "id": "finma-bancos",
+   "motivo": "La FINMA publica la lista cada día con su fecha: hoy, la del 24.12.2026. Cambia la fecha del PDF en el texto de AMINA Bank.",
+   "antes": [
+    "Authorised banks and securities firms",
+    "AMINA Bank AG\\s+Zug\\s+Bank",
+    "19\\.12\\.2026 / 04:30"
+   ],
+   "ahora": [
+    "Authorised banks and securities firms",
+    "AMINA Bank AG\\s+Zug\\s+Bank",
+    "24\\.12\\.2026 / 04:30"
+   ]
+  },
+  {
+   "id": "nexbridge-emisiones",
+   "motivo": "USTBL hoy: 1,0753 USD y 32.808.721 USD (misma circulación). Cambian las cifras del texto del radar.",
+   "antes": [
+    "CNAD: AD-00004",
+    "Último Precio \\$1\\.0744 Oferta Circulante 30,516,585 Valor Neto del Activo \\$32,789,138",
+    "iShares 0-1yr US Treasury ETF ISIN IE00BGSF1X88",
+    "NexPlace · USTBL/USDT",
+    "Bitfinex · USTBL/USDT",
+    "Coinstore · USTBL/USDT",
+    "XT · USTBL/USDT",
+    "svMSTR MicroStrategy Incorporated ACTIVO",
+    "svTSLA Tesla, Inc\\. ACTIVO",
+    "svNSDQ Invesco QQQ Trust ACTIVO",
+    "USYLD U\\.S\\. Yield Token",
+    "NexBridge Digital Financial Solutions S\\.A\\. de C\\.V\\.",
+    "regida exclusivamente por la ley salvadoreña",
+    "PRÓXIMAMENTE"
+   ],
+   "ahora": [
+    "CNAD: AD-00004",
+    "Último Precio \\$1\\.0753 Oferta Circulante 30,516,585 Valor Neto del Activo \\$32,808,721",
+    "iShares 0-1yr US Treasury ETF ISIN IE00BGSF1X88",
+    "NexPlace · USTBL/USDT",
+    "Bitfinex · USTBL/USDT",
+    "Coinstore · USTBL/USDT",
+    "XT · USTBL/USDT",
+    "svMSTR MicroStrategy Incorporated ACTIVO",
+    "svTSLA Tesla, Inc\\. ACTIVO",
+    "svNSDQ Invesco QQQ Trust ACTIVO",
+    "USYLD U\\.S\\. Yield Token",
+    "NexBridge Digital Financial Solutions S\\.A\\. de C\\.V\\.",
+    "regida exclusivamente por la ley salvadoreña",
+    "PRÓXIMAMENTE"
+   ]
+  },
+  {
+   "id": "panthertrade-cumfu",
+   "motivo": "Precio del día de CUMFU/USD: 105,0961. Cambia la cifra del texto del radar.",
+   "antes": [
+    "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+    "105\\.0319",
+    "Ethereum \\(permissioned tokenized shares\\)",
+    "Official ownership is the off-chain register"
+   ],
+   "ahora": [
+    "CUMFUUSD ChinaAMC USD Digital Money Market Fund Tokenized Class",
+    "105\\.0961",
+    "Ethereum \\(permissioned tokenized shares\\)",
+    "Official ownership is the off-chain register"
+   ]
+  },
+  {
+   "id": "panthertrade-camff",
+   "motivo": "Precio de CAMFF/HKD: 103,3837. Cambia la cifra del texto del radar. Su última operación es del 24/12 a las 05:27 de Hong Kong.",
+   "antes": [
+    "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+    "103\\.3398",
+    "Official ownership is the off-chain register",
+    "Trading 12/19 01:33 \\(HKT\\)"
+   ],
+   "ahora": [
+    "CAMFFHKD ChinaAMC HKD Digital Money Market Fund Tokenized Class",
+    "103\\.3837",
+    "Official ownership is the off-chain register",
+    "Trading 12/24 05:27 \\(HKT\\)"
+   ]
+  },
+  {
+   "id": "plume-vaults",
+   "motivo": "Depósitos del día en sus bóvedas: 290,7 millones de dólares. Cambia la cifra del texto del radar.",
+   "antes": [
+    "They are not offered nor sold in the U\\.S\\., to U\\.S\\. persons",
+    "\\$280\\.6M TVL",
+    "BlackOpal LiquidStone II",
+    "At capacity",
+    "Binance Wallet"
+   ],
+   "ahora": [
+    "They are not offered nor sold in the U\\.S\\., to U\\.S\\. persons",
+    "\\$290\\.7M TVL",
+    "BlackOpal LiquidStone II",
+    "At capacity",
+    "Binance Wallet"
+   ]
+  },
+  {
+   "id": "chinaamc-fondo-usd",
+   "motivo": "Valor liquidativo del 24/12: 105,0998 USD. Cambia la cifra del texto del radar.",
+   "antes": [
+    "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+    "only to residents in Hong Kong that are not U\\.S\\. Persons",
+    "HK0001153532",
+    "Minimum Subscription \\(for primary dealing only\\) Nil",
+    "Class F USD USD 18-12-2026 105\\.0313",
+    "Futu Securities International \\(HK\\) Ltd",
+    "Commencement of Dealing 26 Oct 2026",
+    "price divergence from Net Asset Value",
+    "limited liquidity outside normal trading hours"
+   ],
+   "ahora": [
+    "is a regulated institution in Hong Kong by the Securities and Futures Commission",
+    "only to residents in Hong Kong that are not U\\.S\\. Persons",
+    "HK0001153532",
+    "Minimum Subscription \\(for primary dealing only\\) Nil",
+    "Class F USD USD 24-12-2026 105\\.0998",
+    "Futu Securities International \\(HK\\) Ltd",
+    "Commencement of Dealing 26 Oct 2026",
+    "price divergence from Net Asset Value",
+    "limited liquidity outside normal trading hours"
+   ]
+  },
+  {
+   "id": "hokenfi-web",
+   "motivo": "Su web suma ahora unos 97 M€ emitidos. El texto del radar no lleva esa cifra.",
+   "antes": [
+    "Instrumentos financieros, ahora tokenizados",
+    "Integración con la ERIR Ursus-3 Capital",
+    "Ethereum y Polygon",
+    "HokenFi es un software de Unknown Gravity",
+    "no es CASP, ESI, EAF, ERIR, entidad de crédito ni plataforma de financiación participativa",
+    "por unos 94 M€",
+    "26 emisiones"
+   ],
+   "ahora": [
+    "Instrumentos financieros, ahora tokenizados",
+    "Integración con la ERIR Ursus-3 Capital",
+    "Ethereum y Polygon",
+    "HokenFi es un software de Unknown Gravity",
+    "no es CASP, ESI, EAF, ERIR, entidad de crédito ni plataforma de financiación participativa",
+    "por unos 97 M€",
+    "26 emisiones"
+   ]
+  },
+  {
+   "id": "ibet-for-fin",
+   "motivo": "La cifra de BOOSTRY pasa a unos 190.000 millones de yenes. Cambia el texto del radar. Con fecha de diciembre de 2026.",
+   "antes": [
+    "約1,570億円",
+    "2026年11月現在（BOOSTRY社調べ）",
+    "野村證券",
+    "東海東京証券",
+    "BOOSTRY（事務局）"
+   ],
+   "ahora": [
+    "約1,900億円",
+    "2026年12月現在（BOOSTRY社調べ）",
+    "野村證券",
+    "東海東京証券",
+    "BOOSTRY（事務局）"
+   ]
+  },
+  {
+   "id": "tokai-tokyo-fsa-registro",
+   "motivo": "La FSA ya publica el registro con corte del 30/11/2026. Cambia la fecha del texto del radar.",
+   "antes": [
+    "金融商品取引業者登録一覧",
+    "令和8年10月31日 現在",
+    "東海財務局長（金商）第140号 平成22年4月1日 東海東京証券株式会社"
+   ],
+   "ahora": [
+    "金融商品取引業者登録一覧",
+    "令和8年11月30日 現在",
+    "東海財務局長（金商）第140号 平成22年4月1日 東海東京証券株式会社"
+   ]
+  },
+  {
+   "id": "spiko-web",
+   "motivo": "Su web dice lo mismo con otra redacción y nombra a la AMF.",
+   "antes": [
+    "UCITS approved by the French regulatory authorities"
+   ],
+   "ahora": [
+    "UCITS approved by the French markets regulator \\(AMF\\)"
+   ]
+  },
+  {
+   "id": "assetera-web",
+   "motivo": "La portada cambió de lema; sigue ofreciendo valores tokenizados bajo MiFID II en 30 países del EEE.",
+   "antes": [
+    "MiFID II",
+    "Your gateway to invest in tokenised securities"
+   ],
+   "ahora": [
+    "MiFID II",
+    "The regulated route for tokenised securities in Europe"
+   ]
+  },
+  {
+   "id": "stokr-web",
+   "motivo": "Mismo titular, con otra ortografía.",
+   "antes": [
+    "STOKR SECURES CASP & PI LICENSES IN LUXEMBOURG",
+    "Issued on Bitcoin.s Liquid Network",
+    "\\$2\\.1BN",
+    "\\$321M"
+   ],
+   "ahora": [
+    "STOKR SECURES CASP AND PI LICENCES IN LUXEMBOURG",
+    "Issued on Bitcoin.s Liquid Network",
+    "\\$2\\.1BN",
+    "\\$321M"
+   ]
+  },
+  {
+   "id": "kucoin-eu-web",
+   "motivo": "La web se sirvió en castellano; dice lo mismo.",
+   "antes": [
+    "MiCAR-aligned institution",
+    "KuCoin\\.eu"
+   ],
+   "ahora": [
+    "entidad alineada con MiCAR",
+    "KuCoin\\.eu"
+   ]
+  },
+  {
+   "id": "vara-stake",
+   "motivo": "El registro de VARA cambió la condición de la licencia: ya no la limita a clientes con base en Emiratos y añade la emisión de categoría 1. Cambia el texto del radar. Se amarra la fecha a la condición nueva.",
+   "antes": [
+    "VL/26/11/001",
+    "Licence Issued: 2026/11/09",
+    "Permitted to serve UAE-based customers only",
+    "Status: Active"
+   ],
+   "ahora": [
+    "VL/26/11/001",
+    "Licence Issued: 2026/11/09 Licence Condition:",
+    "Permitted to provide VA Issuance \\(Category 1\\) and VA Broker-Dealer Services to Retail Investors, Qualified Investors, and Institutional Investors",
+    "Status: Active"
+   ]
+  },
+  {
+   "id": "hausera-web",
+   "motivo": "La portada ya no enseña el importe por financiar: los proyectos que muestra están financiados. Cambia el texto del radar. Ya no enseña fechas de oferta pública.",
+   "antes": [
+    "Oportunidades",
+    "Importe a financiar",
+    "Inicio de oferta pública"
+   ],
+   "ahora": [
+    "Oportunidades",
+    "CRV FINANCIADA",
+    "Track record"
+   ]
+  },
+  {
+   "id": "hausera-oportunidades",
+   "motivo": "La lista enseña cada proyecto como financiado, en explotación o cerrado. Cambia el texto del radar. Ya no enseña fechas de oferta pública.",
+   "antes": [
+    "FINANCIADA",
+    "Importe a financiar",
+    "Inicio de oferta pública"
+   ],
+   "ahora": [
+    "FINANCIADA",
+    "EN EXPLOTACIÓN",
+    "CRV CERRADA"
+   ]
+  },
+  {
+   "id": "bondea-proyectos",
+   "motivo": "El segundo tramo de Laisvės 59 se completó (1.580.000 € de 1.580.000 €). Cambia el texto del radar.",
+   "antes": [
+    "Mūsų investiciniai projektai",
+    "Laisvės 59 obligacijos \\(II etapas\\)",
+    "Finansuojamas Liko",
+    "VPH vystomas prekybos parkas su Rimi parduotuve Rygoje \\(VI etapas\\)"
+   ],
+   "ahora": [
+    "Mūsų investiciniai projektai",
+    "Laisvės 59 obligacijos \\(II etapas\\)",
+    "Surinkta: 1 580 000 € Tikslas: 1 580 000 € Projekto informacija Finansavimas surinktas",
+    "VPH vystomas prekybos parkas su Rimi parduotuve Rygoje \\(VI etapas\\)"
+   ]
+  },
+  {
+   "id": "ownitnow-terms",
+   "motivo": "La web sirve sus condiciones en alemán o en inglés según la visita: se guarda lo que dicen las dos. En los dos idiomas. En los dos idiomas.",
+   "antes": [
+    "OWN1\\ Token\\ \\(ISIN\\ AT0000A3P9B3\\)\\ –\\ qualifiziert\\ nachrangige\\ tokenisierte\\ Schuldverschreibung\\ der\\ 4TF\\ ownitnow\\ GmbH\\.",
+    "gebilligte\\ EU\\-Wachstumsprospekt\\ vom\\ 15\\.3\\.2026",
+    "Österreich\\ oder\\ Deutschland\\ zeichnen"
+   ],
+   "ahora": [
+    "OWN1\\ Token\\ \\(ISIN\\ AT0000A3P9B3\\)",
+    "(gebilligte EU-Wachstumsprospekt vom 15\\.3\\.2026|EU Growth Prospectus dated 15 March 2026 approved by the Austrian Financial Market Authority)",
+    "(Österreich oder Deutschland zeichnen|public offering in Austria or Germany)"
+   ]
+  }
+ ],
+ "verificacionesManuales": {
+  "renga-web": {
+   "motivo": "Al navegador sin interfaz la web le respondió 502; el HTML que sirve, leído con curl (agente por defecto, sin sesión), responde 200 y dice lo mismo.",
+   "metodo": "HTML de la página leído con curl (agente por defecto, sin sesión; acceso/leer-curl.py del ciclo); copia en fuentes/radar-renga-web.txt (SHA-256 777ade90065a0369232330f6eac2cda43bdb3551c1523f06ec7faa38c29a62ff)",
+   "url": "https://renga.digitalsecurities.jp/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:55:29Z",
+    "archivo": "fuentes/radar-renga-web.txt",
+    "sha256": "777ade90065a0369232330f6eac2cda43bdb3551c1523f06ec7faa38c29a62ff"
+   },
+   "literales": [
+    "金融商品取引業：関東財務局長（金商）第3471号",
+    "デジタル証券株式会社"
+   ]
+  },
+  "kucoin-anuncio-xstocks": {
+   "motivo": "La captura pinta la hora del anuncio en hora de España (01/12/2026, 04:27:00) y la comprobación guarda la de UTC (03:27:00); leída otra vez con Chromium y el texto completo, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-kucoin-anuncio-xstocks.txt (SHA-256 df6ef2c783f96ca55c6e7699238daedc7400b5802cbe9d5d85cefe978eacc100)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:50:08Z",
+    "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+    "sha256": "df6ef2c783f96ca55c6e7699238daedc7400b5802cbe9d5d85cefe978eacc100"
+   },
+   "literales": [
+    "01/12/2026, 03:27:00",
+    "GOOGLX/USDT, SPYX/USDT, QQQX/USDT, SNDKX/USDT y MUX/USDT",
+    "Red admitida: SOL-SPL",
+    "respaldado 1:1 por el activo subyacente",
+    "solo están disponibles para usuarios en jurisdicciones elegibles",
+    "volatilidad significativa en los precios"
+   ]
+  },
+  "colb-web": {
+   "motivo": "La portada sale tapada por el aviso legal y de cookies y la captura no la lee; leída con Chromium y el texto completo de la página, sin aceptar nada, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-colb-web.txt (SHA-256 52f59bfac7e0ffff0e510cea7825df28da3cc7237b34436ba1f60b33074efa65)",
+   "url": "https://www.colb.finance/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:55:49Z",
+    "archivo": "fuentes/radar-colb-web.txt",
+    "sha256": "52f59bfac7e0ffff0e510cea7825df28da3cc7237b34436ba1f60b33074efa65"
+   },
+   "literales": [
+    "registered financial intermediary under Swiss law",
+    "member of ARIF",
+    "Pre-IPO opportunities"
+   ]
+  },
+  "shard-web": {
+   "motivo": "shard.africa redirige a shardprime.com (Shard Prime Ltd), cuya página falla al pintarse en el navegador; el HTML que sirve, leído con curl, dice lo mismo que antes.",
+   "metodo": "HTML de la página leído con curl (agente por defecto, sin sesión; acceso/leer-curl.py del ciclo); copia en fuentes/radar-shard-web.txt (SHA-256 5b757d020e40ecdb2d9525218e519c18c784164d86e86a47d64acea10bd445e5)",
+   "url": "https://shard.africa/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:52:50Z",
+    "archivo": "fuentes/radar-shard-web.txt",
+    "sha256": "5b757d020e40ecdb2d9525218e519c18c784164d86e86a47d64acea10bd445e5"
+   },
+   "literales": [
+    "Private beta opening soon",
+    "Join waitlist",
+    "Shard Prime Ltd",
+    "We work with relevant authorities and independent partners to verify assets",
+    "any country-specific restrictions will depend on the investment and applicable regulations",
+    "Min. invest ₦500K"
+   ]
+  },
+  "goidr-preguntas": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-goidr-preguntas.txt (SHA-256 730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d)",
+   "url": "https://goidr.co.id/faq",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:55:56Z",
+    "archivo": "fuentes/radar-goidr-preguntas.txt",
+    "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d"
+   },
+   "literales": [
+    "hasil kolaborasi antara Blocktogo dengan lembaga penyimpan emas",
+    "1 GOIDR merepresentasikan 1 gram emas",
+    "merk Galeri24 yang disimpan di Pegadaian",
+    "Anda dapat membeli GOIDR di Gudang Kripto dan Indodax",
+    "jaringan Polygon dengan standar ERC-20"
+   ]
+  },
+  "bondea-duk": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas; leídas con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bondea-duk.txt (SHA-256 708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d)",
+   "url": "https://bondea.lt/lt/duk",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:56:02Z",
+    "archivo": "fuentes/radar-bondea-duk.txt",
+    "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d"
+   },
+   "literales": [
+    "Lietuvos banko licencijuota ir prižiūrima",
+    "Axiology DLT",
+    "Minimali investavimo suma „Bondea“ platformoje yra 500 arba 1000 EUR"
+   ]
+  },
+  "tribe-web": {
+   "motivo": "La respuesta del mínimo está plegada; leída con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-tribe-web.txt (SHA-256 b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1)",
+   "url": "https://tribeinvest.co/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:56:17Z",
+    "archivo": "fuentes/radar-tribe-web.txt",
+    "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1"
+   },
+   "literales": [
+    "licensed by VARA, through which investors hold tokenised real estate in Dubai, the UAE and beyond",
+    "List your tokens on our secondary marketplace",
+    "A sale depends on there being a buyer",
+    "Net rental income is paid to your wallet every month",
+    "on the XRP Ledger",
+    "Segregated with Zand Bank",
+    "can be from as little as AED 2,000",
+    "Get Verified"
+   ]
+  },
+  "plume-web": {
+   "motivo": "El pie de la página (sociedad y avisos) no sale en el texto visible; leído con Chromium y el texto completo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-plume-web.txt (SHA-256 84bb4d8f10933971070b7bf4a96a76b3a64d7c4e85c912b3553832c32df7db9a)",
+   "url": "https://plume.org/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:56:12Z",
+    "archivo": "fuentes/radar-plume-web.txt",
+    "sha256": "84bb4d8f10933971070b7bf4a96a76b3a64d7c4e85c912b3553832c32df7db9a"
+   },
+   "literales": [
+    "Open finance for institutional assets",
+    "Plume Foundation SEZC",
+    "Kimber Labs, the development company behind Plume"
+   ]
+  },
+  "pdax-bonds": {
+   "motivo": "Las respuestas de las preguntas frecuentes están plegadas y el navegador pinta junto «Treasury» y «Supported»; leída con Chromium y el texto completo, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-pdax-bonds.txt (SHA-256 3b751391814f6564a6b7540e13d4304153a79ae5b5a8f8972863ea669e751c41)",
+   "url": "https://pdax.ph/bonds/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:56:08Z",
+    "archivo": "fuentes/radar-pdax-bonds.txt",
+    "sha256": "3b751391814f6564a6b7540e13d4304153a79ae5b5a8f8972863ea669e751c41"
+   },
+   "literales": [
+    "Issued by the Bureau of TreasurySupported by PDAX Securities (formerly bonds.ph Inc.)",
+    "Treasury Bonds (RTBs)",
+    "Treasury Bills (T-bills)",
+    "with 3-month maturities",
+    "This will be facilitated by a licensed broker-dealer",
+    "Yes, you can buy RTBs on the secondary market through PDAX through your registered broker-dealer",
+    "To buy or sell RTBs on the secondary market",
+    "tokenized bonds, and other digital assets",
+    "Supervised by the Bangko Sentral ng Pilipinas (BSP), PDAX offers"
+   ]
+  },
+  "nbk-notas": {
+   "motivo": "La captura no recibe la página del Banco Nacional de Kazajistán; el HTML leído con curl dice lo mismo.",
+   "metodo": "HTML de la página leído con curl (agente por defecto, sin sesión; acceso/leer-curl.py del ciclo); copia en fuentes/radar-nbk-notas.txt (SHA-256 d25b7bd24a1f69689a3697f932d3ddd6eed3b874d40c32bfab7b2786158a1f35)",
+   "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:52:43Z",
+    "archivo": "fuentes/radar-nbk-notas.txt",
+    "sha256": "d25b7bd24a1f69689a3697f932d3ddd6eed3b874d40c32bfab7b2786158a1f35"
+   },
+   "literales": [
+    "Торги состоялись 9 ноября 2026 года в формате аукциона",
+    "из которых 10 млрд теңге приходится на токенизированные ноты",
+    "Срок обращения нот – 91 день",
+    "Права держателей токенизированных нот учитываются на платформе KASE с отражением в системе реестров Центрального депозитария ценных бумаг",
+    "с 1 мая 2026 года в Казахстане действует законодательная база для выпуска и обращения ЦФА",
+    "KASE первой прошла учетную регистрацию в Национальном Банке в качестве оператора платформы ЦФА и оператора торговой платформы цифровых активов"
+   ]
+  },
+  "openeden-bma-registro": {
+   "motivo": "El registro de la BMA no se deja leer por Chromium sin interfaz; leído con curl (agente por defecto), solo la fila de OpenEden Digital Limited.",
+   "metodo": "HTML del registro leído con curl (agente por defecto, sin sesión; acceso/leer-curl.py del ciclo), solo la fila de OpenEden Digital Limited; copia en fuentes/radar-openeden-bma-registro.txt (SHA-256 12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0)",
+   "url": "https://www.bma.bm/regulated-entities",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:52:46Z",
+    "archivo": "fuentes/radar-openeden-bma-registro.txt",
+    "sha256": "12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0"
+   },
+   "literales": [
+    "OpenEden Digital Limited Digital Assets Business",
+    "License/Registration Type: Class F",
+    "Registration Number: 202403468",
+    "License Effective Date: 26 May 2026",
+    "Issuing, selling or redeeming virtual coins, tokens or any other form of digital asset"
+   ]
+  },
+  "hausera-c16-emision": {
+   "motivo": "Mismo documento de emisión; la extracción del texto da «no» donde el documento dice «nº».",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-hausera-c16-emision.txt (SHA-256 72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4)",
+   "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:50:02Z",
+    "archivo": "fuentes/radar-hausera-c16-emision.txt",
+    "sha256": "72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4"
+   },
+   "literales": [
+    "Entidad Responsable Inscripción y Registro (ERIR) Ursus-3 Capital AV, S.A (no Registro 251)",
+    "no es considerado un folleto informativo"
+   ],
+   "sinPatrones": "El patrón «Ursus-3 Capital AV, S\\.A \\(nº Registro 251\\)» no casa solo porque el visor extrae «nº» como «no»; el literal de la copia es «Ursus-3 Capital AV, S.A (no Registro 251)»."
+  },
+  "edinet-dsquare-shinsapporo-registro": {
+   "motivo": "La captura no extrae el texto japonés del PDF. El PDF se bajó hoy con curl y es byte a byte el del 12/12 y de los días siguientes (mismo SHA-256); la copia es el texto de ese mismo PDF, sin nombres de personas.",
+   "metodo": "PDF público bajado hoy con curl (agente por defecto, sin sesión), con el mismo SHA-256 que el del 12/12 y los días siguientes; texto extraído hoy con pdftotext de ese mismo PDF; copia en fuentes/radar-edinet-dsquare-shinsapporo-registro.txt (SHA-256 a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05)",
+   "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:58:24Z",
+    "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+    "sha256": "a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05"
+   },
+   "literales": [
+    "東海東京証券株式会社 愛知県名古屋市中村区名駅四丁目7番1号 31,010口",
+    "2026年12月14日（月）から2026年12月23日（水）",
+    "本邦以外の地域での発行 該当事項はありません",
+    "ibet for Fin"
+   ]
+  },
+  "spiko-regafi-pasaporte-es": {
+   "motivo": "La página de REGAFI pinta sus datos con JavaScript; se lee la API pública de pasaportes salientes del mismo registro.",
+   "metodo": "API pública de REGAFI (prd-banque-passeports-sortants), leída con curl (agente por defecto); copia en fuentes/radar-spiko-regafi-pasaporte-es.txt (SHA-256 fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6)",
+   "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:58:25Z",
+    "archivo": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+    "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6"
+   },
+   "literales": [
+    "ESPAGNE",
+    "Libre prestation de services"
+   ]
+  },
+  "bx-spot": {
+   "motivo": "La captura recibió la página del mercado secundario sin pintar; leída otra vez con Chromium, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-bx-spot.txt (SHA-256 6cf6454c256f8012ae6c5a7e029d82abec3dec92d627cb08d75ff0cadd6cfcef)",
+   "url": "https://app.binaryx.com/spot",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:49:54Z",
+    "archivo": "fuentes/radar-bx-spot.txt",
+    "sha256": "6cf6454c256f8012ae6c5a7e029d82abec3dec92d627cb08d75ff0cadd6cfcef"
+   },
+   "literales": [
+    "Markets Buy and sell shares of real-estate properties."
+   ]
+  },
+  "liqi-cvm-crowdfunding": {
+   "motivo": "La captura no abre el ZIP de datos abiertos de la CVM; se bajó hoy con curl y la copia guarda la cabecera y la fila de Liqi.",
+   "metodo": "ZIP de datos abiertos de la CVM bajado con curl (agente por defecto, sin sesión); la copia es la cabecera y la fila de Liqi, sin el correo ni el teléfono de contacto; copia en fuentes/liqi-cvm-crowdfunding.txt (SHA-256 fb9ba2277729f85cdc3e480bcb108b2513752e2506ee619be44c469cc5562505)",
+   "url": "https://dados.cvm.gov.br/dados/CROWDFUNDING/CAD/DADOS/cad_crowdfunding.zip",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:58:26Z",
+    "archivo": "fuentes/liqi-cvm-crowdfunding.txt",
+    "sha256": "fb9ba2277729f85cdc3e480bcb108b2513752e2506ee619be44c469cc5562505"
+   },
+   "literales": [
+    "54.414.102/0001-82",
+    "LIQI SECURITIZADORA S.A.;LIQI SECURITIZADORA S.A;2024-07-30;Em Funcionamento Normal;2024-07-30"
+   ]
+  },
+  "adgm-btech": {
+   "motivo": "El registro de folletos de ADGM enseña los diez más nuevos; leído con Chromium usando el buscador de la propia página por emisor («BTech Holdings Limited»), sin sesión: sigue recogiendo sus folletos de certificados sobre acciones.",
+   "metodo": "Registro de folletos de ADGM leído con Chromium (leer-buscador.mjs del ciclo, sin sesión), filtrado por emisor con el buscador de la página; copia en fuentes/radar-adgm-btech.txt (SHA-256 9309384e9e0314a22cf6705449a3153b43870613e48e4fc6b843193a1c8154e3)",
+   "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:52:59Z",
+    "archivo": "fuentes/radar-adgm-btech.txt",
+    "sha256": "9309384e9e0314a22cf6705449a3153b43870613e48e4fc6b843193a1c8154e3"
+   },
+   "literales": [
+    "BTech Holdings Limited",
+    "Certificates over Shares"
+   ]
+  },
+  "fsa-registro-intermediarios": {
+   "motivo": "La captura no extrae entero el texto japonés del registro de la FSA (un PDF de más de 1 MB); bajado hoy con curl y pasado a texto con pdftotext, trae las tres filas citadas.",
+   "metodo": "PDF público bajado hoy con curl (agente por defecto, sin sesión), con el mismo SHA-256 que el del 12/12 y los días siguientes; texto extraído hoy con pdftotext de ese mismo PDF; copia en fuentes/radar-fsa-registro-intermediarios.txt (SHA-256 76fedab949d7b1abe0f767f0aa23b82ba411c23f8c8722dc5a058f6edbf302a6)",
+   "url": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.pdf",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:52:51Z",
+    "archivo": "fuentes/radar-fsa-registro-intermediarios.txt",
+    "sha256": "76fedab949d7b1abe0f767f0aa23b82ba411c23f8c8722dc5a058f6edbf302a6"
+   },
+   "literales": [
+    "関東財務局長(金商)第142号",
+    "野村證券株式会社 6010001074037",
+    "関東財務局長(金商)第3471号 令和7年5月29日 デジタル証券株式会社"
+   ]
+  },
+  "blocksquare-web": {
+   "motivo": "La captura recibió la portada sin pintar; leída otra vez con Chromium, sin sesión, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-blocksquare-web.txt (SHA-256 4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1)",
+   "url": "https://blocksquare.io/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:49:43Z",
+    "archivo": "fuentes/radar-blocksquare-web.txt",
+    "sha256": "4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1"
+   },
+   "literales": [
+    "Tokenization infrastructure for real estate",
+    "Send Inquiry"
+   ]
+  },
+  "blocksquare-terms": {
+   "motivo": "Misma página que blocksquare-web (la portada de blocksquare.io); la captura la recibió sin pintar y, leída otra vez con Chromium, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-blocksquare-terms.txt (SHA-256 4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1)",
+   "url": "https://blocksquare.io/",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:49:38Z",
+    "archivo": "fuentes/radar-blocksquare-terms.txt",
+    "sha256": "4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1"
+   },
+   "literales": [
+    "Regulation Available soon",
+    "Ljubljana"
+   ]
+  },
+  "token-city-cnmv-erir": {
+   "motivo": "La captura recibe el texto de la CNMV con las tildes en entidades HTML («emisi&oacute;n»); leída con Chromium, dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-token-city-cnmv-erir.txt (SHA-256 e339c5075615e29c559622dd3b110f239d37e50e5becc18fe3781beba6aa8275)",
+   "url": "https://api.cnmv.es/portal/Consultas/esi/erir_esi?nif=A25988981",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:50:46Z",
+    "archivo": "fuentes/radar-token-city-cnmv-erir.txt",
+    "sha256": "e339c5075615e29c559622dd3b110f239d37e50e5becc18fe3781beba6aa8275"
+   },
+   "literales": [
+    "Emisiones inscritas de TOKEN CITY EUROPEAN EXCHANGE A.V., S.A.",
+    "SERIES A GRUPO UAE",
+    "por importe de 60.000 euros",
+    "06/11/2026",
+    "no implica que la CNMV haya validado las condiciones de la emisión"
+   ]
+  },
+  "ex-io-tkusd": {
+   "motivo": "A la captura EX.IO le respondió con su aviso de acceso restringido por país (Estados Unidos). Una visita normal con Chromium, sin sesión ni VPN, recibió la página del producto, que dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-ex-io-tkusd.txt (SHA-256 a0ba93d5bdf9d4e3d3eb611e420d438b273252f2e8e3c4fe77ae945d42e1b88c)",
+   "url": "https://www.ex.io/en/rwa-market/product/TKUSD",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:55:51Z",
+    "archivo": "fuentes/radar-ex-io-tkusd.txt",
+    "sha256": "a0ba93d5bdf9d4e3d3eb611e420d438b273252f2e8e3c4fe77ae945d42e1b88c"
+   },
+   "literales": [
+    "Retail investors are eligible to invest in Class T-USD tokenised Units, but only through SFC-licensed Eligible Distributors appointed by the Manager."
+   ]
+  },
+  "ex-io-grbenji": {
+   "motivo": "A la captura EX.IO le respondió con su aviso de acceso restringido por país (Estados Unidos). Una visita normal con Chromium, sin sesión ni VPN, recibió la página del producto, que dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-ex-io-grbenji.txt (SHA-256 df192ebf1843a0ec9101df1a66a07a32b206f0b0b6bcb7c01f4e8035a6a50363)",
+   "url": "https://www.ex.io/en/rwa-market/product/grBENJI",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:49:45Z",
+    "archivo": "fuentes/radar-ex-io-grbenji.txt",
+    "sha256": "df192ebf1843a0ec9101df1a66a07a32b206f0b0b6bcb7c01f4e8035a6a50363"
+   },
+   "literales": [
+    "grBENJI Franklin OnChain U.S. Government Liquidity Fund - AB (Ddis) USD PI Only"
+   ]
+  },
+  "ex-io-epxc": {
+   "motivo": "A la captura y a una primera visita EX.IO les respondió con su aviso de acceso restringido por país (Estados Unidos). Otra visita normal con Chromium, un minuto después, sin sesión ni VPN, recibió la página del producto, que dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-ex-io-epxc.txt (SHA-256 94b5c5354a4d7a1b6f3f4550838c9312e7c06276b880e792cbe45e2a9857d590)",
+   "url": "https://www.ex.io/en/rwa-market/product/EPXC",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:49:40Z",
+    "archivo": "fuentes/radar-ex-io-epxc.txt",
+    "sha256": "94b5c5354a4d7a1b6f3f4550838c9312e7c06276b880e792cbe45e2a9857d590"
+   },
+   "literales": [
+    "EPXC WisdomTree Equity Premium Income Digital Fund PI Only",
+    "selling cash-secured put options on the SPDR S&P 500 ETF Trust (SPY)"
+   ]
+  },
+  "cdp-bono-digital": {
+   "motivo": "A la captura y al navegador sin interfaz la web de CDP les respondió con su control anti-bots (no se elude); el HTML de la nota, leído con curl (agente por defecto, sin sesión), dice lo mismo.",
+   "metodo": "HTML de la página leído con curl (agente por defecto, sin sesión; acceso/leer-curl.py del ciclo); copia en fuentes/radar-cdp-bono-digital.txt (SHA-256 5e3652d81acc244080aa1d3b81224e27b1a11c759bcfb48b4b94c90099c90feb)",
+   "url": "https://www.cdp.it/pages/en/comunicati-stampa/cdp-successfully-placed-the-first-digital-green-bond-in-italy?contentId=CSA184183",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:55:30Z",
+    "archivo": "fuentes/radar-cdp-bono-digital.txt",
+    "sha256": "5e3652d81acc244080aa1d3b81224e27b1a11c759bcfb48b4b94c90099c90feb"
+   },
+   "literales": [
+    "Nominal Value: 100 million euro",
+    "Blockchain: Polygon",
+    "Settlement Date: 9 December 2026 (T+0)"
+   ]
+  },
+  "ex-io-wtsix": {
+   "motivo": "A la captura y a dos visitas EX.IO les respondió con su aviso de acceso restringido por país (Estados Unidos). Otra visita normal con Chromium, un minuto después, sin sesión ni VPN, recibió la página del producto, que dice lo mismo.",
+   "metodo": "Página leída con Chromium (lector estándar acceso/leer.mjs, sin sesión); copia en fuentes/radar-ex-io-wtsix.txt (SHA-256 9cf7a21990a93218ff852373ffd4eb9bfd5179241cfd44ad7eed84019d895be7)",
+   "url": "https://www.ex.io/en/rwa-market/product/WTSIX",
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:56:33Z",
+    "archivo": "fuentes/radar-ex-io-wtsix.txt",
+    "sha256": "9cf7a21990a93218ff852373ffd4eb9bfd5179241cfd44ad7eed84019d895be7"
+   },
+   "literales": [
+    "WTSIX WisdomTree Short-Duration Income Digital Fund PI Only",
+    "It is an actively managed, 100% fixed income fund-of-funds that invests in a diversified portfolio of WisdomTree bond ETFs"
+   ]
+  }
+ },
+ "sustituciones": {},
+ "fuentesNuevas": [
+  {
+   "plataforma": "spiko",
+   "fuente": {
+    "id": "spiko-certificado-amf",
+    "tipo": "documento_legal",
+    "titulo": "AMF · Certificado de autorización de SPIKO SICAV y sus compartimentos (23/02/2026), publicado por Spiko",
+    "url": "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf"
+   },
+   "comprobaciones": [
+    "AGREEMENT\\ CERTIFICATE",
+    "called\\ SPIKO\\ SICAV\\ has\\ been\\ authorised\\ on\\ the\\ 2024\\-04\\-05",
+    "SCV20240014\\ SPIKO\\ EU\\ T\\-BILLS\\ MONEY\\ MARKET\\ FUND",
+    "managed\\ by\\ the\\ management\\ compagny\\ TWENTY\\ FIRST\\ CAPITAL",
+    "depository\\ CACEIS\\ Bank"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:55:12Z",
+    "archivo": "fuentes/radar-spiko-carta-amf.txt",
+    "sha256": "b8754c06b3518a767296a6178ad978b0e5a02a17728e9857e396b39d90a90574"
+   }
+  },
+  {
+   "plataforma": "societe-generale-forge",
+   "fuente": {
+    "id": "sgf-esma-casp",
+    "tipo": "regulador",
+    "titulo": "ESMA · Registro MiCA de proveedores de criptoactivos: Société Générale - Forge",
+    "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
+   },
+   "comprobaciones": [
+    "Autorité\\ des\\ Marchés\\ Financiers\\ \\(AMF\\),FR,SOCIETE\\ GENERALE\\ \\-\\ FORGE",
+    "23/10/2025",
+    "providing\\ custody\\ and\\ administration\\ of\\ crypto\\-assets\\ on\\ behalf\\ of\\ clients",
+    "execution\\ of\\ orders\\ for\\ crypto\\-assets\\ on\\ behalf\\ of\\ clients",
+    "providing\\ transfer\\ services\\ for\\ crypto\\-assets\\ on\\ behalf\\ of\\ clients"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:58:26Z",
+    "archivo": "fuentes/radar-sgf-esma-casp.txt",
+    "sha256": "815788d354f855c1b5029f894bfafd11ec61851eb70e4991a19daf4b84d4121b"
+   }
+  }
+ ],
+ "retiradas": {
+  "spiko-amf": {
+   "motivo": "La web de la AMF francesa está cerrada por mantenimiento del 23/12/2026 a las 18 h al 28/12/2026 a las 9 h (aviso de la propia AMF): la página no se puede leer hoy y sale del radar.",
+   "lectura": {
+    "http": 418,
+    "horaUtc": "2026-12-24T08:58:27Z",
+    "archivo": "fuentes/radar-spiko-amf-cerrada.txt",
+    "sha256": "61df956efd994b7de628a902a603f041b1d2ec400e13b10130698e14c5762b66"
+   }
+  },
+  "sgf-amf": {
+   "motivo": "La web de la AMF francesa está cerrada por mantenimiento del 23/12/2026 a las 18 h al 28/12/2026 a las 9 h (aviso de la propia AMF): la página no se puede leer hoy y sale del radar.",
+   "lectura": {
+    "http": 503,
+    "horaUtc": "2026-12-24T08:58:27Z",
+    "archivo": "fuentes/radar-sgf-amf-cerrada.txt",
+    "sha256": "e0f194a1d0d40af8eb9bced6aa7e04a61d05a9bc2f9c7e9a6da59bf301787624"
+   }
+  }
+ },
+ "plataformas": {
+  "bitwise-onchain": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 44,0 millones de dólares el 24/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.",
+    "fuentes": [
+     "bitwise-pplus"
+    ]
+   }
+  },
+  "nexbridge": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web da hoy cinco tokens como activos: USTBL (30.516.585 en circulación, valor liquidativo total de 32.808.721 USD y último precio de 1,0753 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».",
+    "fuentes": [
+     "nexbridge-emisiones"
+    ]
+   }
+  },
+  "panthertrade": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web daba el 24/12/2026 precio para CUMFU/USD (105,0961 USD) y CAMFF/HKD (103,3837 HKD, de su última operación, el 24/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.",
+    "fuentes": [
+     "panthertrade-cumfu",
+     "panthertrade-camff"
+    ]
+   }
+  },
+  "plume": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su página de bóvedas suma 290,7 millones de dólares depositados el 24/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.",
+    "fuentes": [
+     "plume-vaults",
+     "plume-binance"
+    ]
+   }
+  },
+  "chinaamc-hk": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (105,0998 USD el 24/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.",
+    "fuentes": [
+     "chinaamc-fondo-usd",
+     "chinaamc-web"
+    ]
+   }
+  },
+  "boostry": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web ofrece a bancos, fiduciarias y casas de valores programas para emitir, llevar y vender valores tokenizados, y cuenta unos 190.000 millones de yenes emitidos en oferta pública por la red ibet for Fin hasta diciembre de 2026 (cifra de BOOSTRY).",
+    "fuentes": [
+     "boostry-web",
+     "ibet-for-fin"
+    ]
+   }
+  },
+  "amina-bank": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 24/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.",
+    "fuentes": [
+     "finma-bancos"
+    ]
+   }
+  },
+  "tokai-tokyo-securities": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "El registro de la FSA de Japón (al 30/11/2026) inscribe a Tokai Tokyo Securities como intermediario financiero con el n.º 140 de la Oficina de Finanzas de Tokai, desde el 01/04/2010.",
+    "fuentes": [
+     "tokai-tokyo-fsa-registro",
+     "tokai-tokyo-sto"
+    ]
+   },
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web lista nueve valores inmobiliarios tokenizados que ha colocado (todos con la venta cerrada) y, según el registro oficial del 20/11/2026, suscribe y coloca otro, D-Square Shin Sapporo, cuyo plazo de solicitudes fue del 14/12 al 23/12/2026.",
+    "fuentes": [
+     "tokai-tokyo-sto",
+     "edinet-dsquare-shinsapporo-registro"
+    ]
+   }
+  },
+  "bondea": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web muestra ya financiados todos sus proyectos, entre ellos los dos tramos de los bonos de Laisvės 59 (Vilna; el segundo reunió 1.580.000 €) y la fase VI del parque comercial de VPH en Riga: el 24/12/2026 no tenía ninguno en financiación.",
+    "fuentes": [
+     "bondea-proyectos"
+    ]
+   }
+  },
+  "hausera": {
+   "estadoOperativo": {
+    "estado": "observada",
+    "detalle": "Su web publica sus proyectos inmobiliarios con el importe y el estado de cada uno. El 24/12/2026 todos figuraban como financiados, en explotación o cerrados.",
+    "fuentes": [
+     "hausera-oportunidades",
+     "hausera-web"
+    ]
+   },
+   "acceso": {
+    "estado": "confirmado_condicionado",
+    "detalle": "La inversión se hace en hausera.io con la sociedad de cada proyecto. Según el documento de emisión de su último proyecto, la sociedad emisora solo admite a quien no es inversor profesional si considera que tiene experiencia y conocimientos suficientes.",
+    "fuentes": [
+     "hausera-terms",
+     "hausera-c16-emision"
+    ]
+   }
+  },
+  "stake": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "El registro público de VARA da a Stake RWA FZE licencia activa VL/26/11/001, del 09/11/2026, para intermediación (broker-dealer) y para emitir activos virtuales de categoría 1, limitada a los respaldados por inmuebles.",
+    "fuentes": [
+     "vara-stake",
+     "stake-riesgos"
+    ]
+   },
+   "acceso": {
+    "estado": "confirmado_condicionado",
+    "detalle": "VARA le permite atender a inversores minoristas, cualificados e institucionales, con ingresos y retiradas solo en dinero fiduciario. Su web invita a comprar «wherever you are in the world», pero no dice qué países admite: no consta España.",
+    "fuentes": [
+     "vara-stake",
+     "stake-tokenized"
+    ]
+   },
+   "alertasCriticas": [
+    {
+     "codigo": "producto_y_geografia",
+     "detalle": "Su licencia es de Dubái (VARA) y solo cubre tokens respaldados por inmuebles; su web no dice qué países admite.",
+     "fuentes": [
+      "vara-stake",
+      "stake-tokenized"
+     ]
+    },
+    {
+     "codigo": "lanzamiento",
+     "detalle": "Los inmuebles tokenizados aún figuran como «próximamente» en su web.",
+     "fuentes": [
+      "stake-tokenized"
+     ]
+    },
+    {
+     "codigo": "fuera_ue",
+     "detalle": "Plataforma de Dubái. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+     "fuentes": [
+      "vara-stake"
+     ]
+    }
+   ]
+  },
+  "spiko": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "Un certificado de la AMF francesa del 23/02/2026, que publica Spiko, dice que SPIKO SICAV está autorizada desde el 05/04/2024 y que SPIKO EU T-BILLS MONEY MARKET FUND es uno de sus compartimentos. Su gestora es Twenty First Capital, no Spiko, y el depositario es CACEIS Bank. La ficha pública de la AMF no se puede consultar hasta el 28/12/2026, por mantenimiento de su web. El registro REGAFI de la ACPR recoge a Spiko Finance como empresa de inversión autorizada (CIB 19183) desde el 15/12/2025. Los demás fondos de Spiko deben comprobarse uno a uno.",
+    "fuentes": [
+     "spiko-certificado-amf",
+     "spiko-regafi"
+    ]
+   },
+   "acceso": {
+    "estado": "confirmado_condicionado",
+    "detalle": "Spiko dice que Spiko Smart Cash y Spiko Treasury Bills son UCITS aprobados por el regulador francés (AMF). El registro REGAFI de la ACPR muestra que Spiko Finance tiene pasaporte de libre prestación de servicios en España desde el 08/01/2026 para recibir y transmitir órdenes sobre participaciones de IIC. La CNMV tiene inscritas a SPIKO SICAV como IIC extranjera (n.º 2380, con Aldana Capital como comercializadora) y a Spiko Finance como empresa de inversión en libre prestación (n.º 5325), pero no muestra qué compartimentos de la SICAV están dados de alta en España. No llegamos a darnos de alta.",
+    "fuentes": [
+     "spiko-web",
+     "spiko-regafi-pasaporte-es",
+     "spiko-cnmv-iic",
+     "spiko-cnmv-lps"
+    ]
+   },
+   "alertasCriticas": [
+    {
+     "codigo": "distribucion_espana",
+     "detalle": "Ser un fondo UCITS no basta, por sí solo, para poder contratarlo desde España: hay que comprobar el pasaporte, el distribuidor y la clase de participación.",
+     "fuentes": [
+      "spiko-cnmv-iic"
+     ]
+    }
+   ]
+  },
+  "societe-generale-forge": {
+   "licenciaRegistro": {
+    "estado": "confirmada_regulador",
+    "detalle": "El registro MiCA de la ESMA la incluye como proveedor de servicios de criptoactivos autorizado por la AMF francesa desde el 23/10/2025: custodia, transferencia y ejecución de órdenes, también en España.",
+    "fuentes": [
+     "sgf-esma-casp"
+    ]
+   }
+  }
+ },
+ "textosEn": {
+  "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 44,0 millones de dólares el 24/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.": "The PPLUS vault accepts USDC deposits on Ethereum and Sui: 44.0 million dollars on 24/12/2026, with a capacity of about 100 million; launched on 22/09/2026.",
+  "Su web da hoy cinco tokens como activos: USTBL (30.516.585 en circulación, valor liquidativo total de 32.808.721 USD y último precio de 1,0753 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».": "Its website shows five tokens as live today: USTBL (30,516,585 in circulation, a total net asset value of USD 32,808,721 and a last price of USD 1.0753; on NexPlace, Bitfinex, Coinstore and XT) and, from its new series, svMSTR, svTSLA, svNSDQ and USYLD, linked to MicroStrategy, Tesla, the Invesco QQQ fund and a JPMorgan income fund. The rest (svNVDA, svSPY, USGRW and others) are shown as «coming soon».",
+  "Su web daba el 24/12/2026 precio para CUMFU/USD (105,0961 USD) y CAMFF/HKD (103,3837 HKD, de su última operación, el 24/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.": "On 24/12/2026 its website showed prices for CUMFU/USD (USD 105.0961) and CAMFF/HKD (HKD 103.3837, from its last trade on 24/12). Each token is a share in the fund, and official ownership is the off-chain register of shareholders.",
+  "Su página de bóvedas suma 290,7 millones de dólares depositados el 24/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.": "Its vaults page shows 290.7 million dollars deposited on 24/12/2026 (the largest vault, BlackOpal LiquidStone II, backed by card receivables in Brazil; one marked as full). Since 30/11 BlackOpal is also offered in Binance Wallet, and FalconX Credit will follow.",
+  "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (105,0998 USD el 24/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.": "Its website publishes the daily net asset value of the tokenised class of its US dollar money market fund (105.0998 USD on 24/12/2026), its distributors in Hong Kong and its portfolio, mostly time deposits and short-term debt.",
+  "Su web ofrece a bancos, fiduciarias y casas de valores programas para emitir, llevar y vender valores tokenizados, y cuenta unos 190.000 millones de yenes emitidos en oferta pública por la red ibet for Fin hasta diciembre de 2026 (cifra de BOOSTRY).": "Its website offers banks, trust banks and securities firms software to issue, keep and sell tokenised securities, and counts about 190 billion yen issued in public offerings on the ibet for Fin network up to December 2026 (BOOSTRY’s figure).",
+  "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 24/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.": "FINMA’s list of authorised banks and securities firms (PDF dated 24/12/2026) includes AMINA Bank AG, of Zug, as a bank. The licence belongs to the bank; it is not an endorsement of each fund it distributes.",
+  "El registro de la FSA de Japón (al 30/11/2026) inscribe a Tokai Tokyo Securities como intermediario financiero con el n.º 140 de la Oficina de Finanzas de Tokai, desde el 01/04/2010.": "The register of Japan's FSA (as of 30/11/2026) lists Tokai Tokyo Securities as a financial instruments business operator under no. 140 of the Tokai Local Finance Bureau, since 01/04/2010.",
+  "Su web lista nueve valores inmobiliarios tokenizados que ha colocado (todos con la venta cerrada) y, según el registro oficial del 20/11/2026, suscribe y coloca otro, D-Square Shin Sapporo, cuyo plazo de solicitudes fue del 14/12 al 23/12/2026.": "Its website lists nine tokenised real estate securities it has placed (all with sales closed) and, according to the official filing of 20/11/2026, it underwrites and places another one, D-Square Shin Sapporo, whose application period ran from 14/12 to 23/12/2026.",
+  "Su web muestra ya financiados todos sus proyectos, entre ellos los dos tramos de los bonos de Laisvės 59 (Vilna; el segundo reunió 1.580.000 €) y la fase VI del parque comercial de VPH en Riga: el 24/12/2026 no tenía ninguno en financiación.": "Its website shows all its projects as already funded, including the two tranches of the Laisvės 59 bonds (Vilnius; the second raised 1,580,000 €) and phase VI of the VPH retail park in Riga: on 24/12/2026 none was in funding.",
+  "Su web publica sus proyectos inmobiliarios con el importe y el estado de cada uno. El 24/12/2026 todos figuraban como financiados, en explotación o cerrados.": "Its website lists its real estate projects with the amount and status of each one. On 24/12/2026 all of them were shown as funded, operating or closed.",
+  "La inversión se hace en hausera.io con la sociedad de cada proyecto. Según el documento de emisión de su último proyecto, la sociedad emisora solo admite a quien no es inversor profesional si considera que tiene experiencia y conocimientos suficientes.": "You invest on hausera.io with the company of each project. According to the issue document of its latest project, the issuer only admits non-professional investors if it considers they have enough experience and knowledge.",
+  "El registro público de VARA da a Stake RWA FZE licencia activa VL/26/11/001, del 09/11/2026, para intermediación (broker-dealer) y para emitir activos virtuales de categoría 1, limitada a los respaldados por inmuebles.": "VARA’s public register gives Stake RWA FZE an active licence VL/26/11/001, dated 09/11/2026, for broker-dealer services and category 1 virtual asset issuance, limited to those backed by real estate.",
+  "VARA le permite atender a inversores minoristas, cualificados e institucionales, con ingresos y retiradas solo en dinero fiduciario. Su web invita a comprar «wherever you are in the world», pero no dice qué países admite: no consta España.": "VARA permits it to serve retail, qualified and institutional investors, with deposits and withdrawals in fiat money only. Its website invites people to buy “wherever you are in the world”, but does not say which countries it accepts: Spain is not mentioned.",
+  "Su licencia es de Dubái (VARA) y solo cubre tokens respaldados por inmuebles; su web no dice qué países admite.": "Its licence is from Dubai (VARA) and only covers tokens backed by real estate; its website does not say which countries it accepts.",
+  "Un certificado de la AMF francesa del 23/02/2026, que publica Spiko, dice que SPIKO SICAV está autorizada desde el 05/04/2024 y que SPIKO EU T-BILLS MONEY MARKET FUND es uno de sus compartimentos. Su gestora es Twenty First Capital, no Spiko, y el depositario es CACEIS Bank. La ficha pública de la AMF no se puede consultar hasta el 28/12/2026, por mantenimiento de su web. El registro REGAFI de la ACPR recoge a Spiko Finance como empresa de inversión autorizada (CIB 19183) desde el 15/12/2025. Los demás fondos de Spiko deben comprobarse uno a uno.": "A certificate from the French AMF dated 23/02/2026, published by Spiko, states that SPIKO SICAV has been authorised since 05/04/2024 and that SPIKO EU T-BILLS MONEY MARKET FUND is one of its sub-funds. Its manager is Twenty First Capital, not Spiko, and the depositary is CACEIS Bank. The AMF’s public record cannot be consulted until 28/12/2026, because its website is under maintenance. The ACPR's REGAFI register lists Spiko Finance as an authorised investment firm (CIB 19183) since 15/12/2025. The other Spiko funds must be checked one by one.",
+  "Spiko dice que Spiko Smart Cash y Spiko Treasury Bills son UCITS aprobados por el regulador francés (AMF). El registro REGAFI de la ACPR muestra que Spiko Finance tiene pasaporte de libre prestación de servicios en España desde el 08/01/2026 para recibir y transmitir órdenes sobre participaciones de IIC. La CNMV tiene inscritas a SPIKO SICAV como IIC extranjera (n.º 2380, con Aldana Capital como comercializadora) y a Spiko Finance como empresa de inversión en libre prestación (n.º 5325), pero no muestra qué compartimentos de la SICAV están dados de alta en España. No llegamos a darnos de alta.": "Spiko says that Spiko Smart Cash and Spiko Treasury Bills are UCITS approved by the French regulator (AMF). The ACPR's REGAFI register shows that Spiko Finance has held a freedom-to-provide-services passport for Spain since 08/01/2026 to receive and transmit orders on units of collective investment undertakings (IIC). The CNMV has registered SPIKO SICAV as a foreign IIC (No. 2380, with Aldana Capital as distributor) and Spiko Finance as an investment firm under the freedom to provide services (No. 5325), but it does not show which sub-funds of the SICAV are registered in Spain. We did not go as far as signing up.",
+  "El registro MiCA de la ESMA la incluye como proveedor de servicios de criptoactivos autorizado por la AMF francesa desde el 23/10/2025: custodia, transferencia y ejecución de órdenes, también en España.": "ESMA’s MiCA register lists it as a crypto-asset service provider authorised by the French AMF since 23/10/2025: custody, transfer and order execution, in Spain too."
+ },
+ "cifrasDelDia": [
+  "amina-bank",
+  "bitwise-onchain",
+  "boostry",
+  "chinaamc-hk",
+  "nexbridge",
+  "panthertrade",
+  "plume",
+  "tokai-tokyo-securities"
+ ],
+ "retoques": [
+  "bondea",
+  "hausera",
+  "stake"
+ ],
+ "porFuentesRetiradas": [
+  "societe-generale-forge",
+  "spiko"
+ ]
+}

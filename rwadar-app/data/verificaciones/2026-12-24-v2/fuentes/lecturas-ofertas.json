@@ -1,0 +1,82 @@
+{
+ "acred-securitize": {
+  "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+  "horaUtc": "2026-12-24T08:45:19Z",
+  "http": 200,
+  "archivo": "fuentes/acred-securitize.txt",
+  "sha256": "a45f51946ebb0869abd8c85740b388ce665970f1280294b94a85b9cf756959bf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ondo-costes": {
+  "url": "https://docs.ondo.finance/ondo-global-markets/fees-and-taxes",
+  "horaUtc": "2026-12-24T08:45:29Z",
+  "http": 200,
+  "archivo": "fuentes/ondo-costes.txt",
+  "sha256": "a17c583425faf4bc7cb65374597d80a55f410ae48ef77107133dbb403e9337a1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ondo-elegibilidad": {
+  "url": "https://docs.ondo.finance/ondo-global-markets/eligibility",
+  "horaUtc": "2026-12-24T08:45:24Z",
+  "http": 200,
+  "archivo": "fuentes/ondo-elegibilidad.txt",
+  "sha256": "0b4b327982e9d791f2029e0d7a0c4f05987f5f0dd6deaea0131615b33151218a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ondo-resumen": {
+  "url": "https://docs.ondo.finance/ondo-global-markets/overview",
+  "horaUtc": "2026-12-24T08:45:34Z",
+  "http": 200,
+  "archivo": "fuentes/ondo-resumen.txt",
+  "sha256": "2836e8b37437b94d4fb0e3029b856bd55389a6151284f4886dc19a91a04b9555",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ondo-web": {
+  "url": "https://ondo.finance/global-markets",
+  "horaUtc": "2026-12-24T08:45:38Z",
+  "http": 200,
+  "archivo": "fuentes/ondo-web.txt",
+  "sha256": "330d9692a1b4ff76c5b9b92f98b8339220d2dc2274b9d6b34b426b04c79aba7d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "superstate-elegibles": {
+  "url": "https://docs.superstate.com/investors/getting-started/investor-eligibility",
+  "horaUtc": "2026-12-24T08:45:43Z",
+  "http": 404,
+  "archivo": "fuentes/superstate-elegibles.txt",
+  "sha256": "670df4f76466cb5e130083a61de7956474b77c88dabf17cb496d001215598b88",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "vault-nota": {
+  "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
+  "horaUtc": "2026-12-24T08:45:02Z",
+  "http": 200,
+  "archivo": "fuentes/vault-nota.txt",
+  "sha256": "1e5a4ee7eb93a6191fe48a46a3189b6a6546db21f11953e485c7f581926424b5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "vault-superstate": {
+  "url": "https://superstate.com/assets/vault",
+  "horaUtc": "2026-12-24T08:44:56Z",
+  "http": 200,
+  "archivo": "fuentes/vault-superstate.txt",
+  "sha256": "94a7c80cd4ef8936c2b5bafe6ef50c89a2b4837a8c1acdca3d9ca1ebc4545d1a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "vault-vaneck": {
+  "url": "https://www.vaneck.com/us/en/investments/onchain-money-market-fund-vltxx/",
+  "horaUtc": "2026-12-24T08:45:08Z",
+  "http": 200,
+  "archivo": "fuentes/vault-vaneck.txt",
+  "sha256": "689ae0c163c0e59286cf6af22426796449fd525ca498cdabc4e790d764410b51",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "vbill-securitize": {
+  "url": "https://securitize.io/primary-market/vaneck-vbill",
+  "horaUtc": "2026-12-24T08:45:13Z",
+  "http": 200,
+  "archivo": "fuentes/vbill-securitize.txt",
+  "sha256": "26faa6abca029677fa403b16c8072105f0c008b83dcd4e703679791f03aab4ef",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

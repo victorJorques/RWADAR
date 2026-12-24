@@ -1,0 +1,66 @@
+{
+ "clearpool-docs": {
+  "url": "https://docs.clearpool.finance/",
+  "horaUtc": "2026-12-24T08:45:36Z",
+  "http": 200,
+  "archivo": "fuentes/clearpool-docs.txt",
+  "sha256": "325d6c232722b2c37f51c44c819ab0a0c3de340114f8fa98af8772e6fc0c1a0f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "clearpool-web": {
+  "url": "https://clearpool.finance/",
+  "horaUtc": "2026-12-24T08:45:30Z",
+  "http": 200,
+  "archivo": "fuentes/clearpool-web.txt",
+  "sha256": "5f3750c7cf453dedfc459e936ce266ff05b2e991552d6d3ad9ec21c792babdc1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "dinari-docs": {
+  "url": "https://docs.dinari.com/",
+  "horaUtc": "2026-12-24T08:45:15Z",
+  "http": 200,
+  "archivo": "fuentes/dinari-docs.txt",
+  "sha256": "e4d083eefeb29688686d76786f9153fb6a9f0a8146a06883f9cc237782cb204c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "dinari-web": {
+  "url": "https://dinari.com/",
+  "horaUtc": "2026-12-24T08:45:10Z",
+  "http": 200,
+  "archivo": "fuentes/dinari-web.txt",
+  "sha256": "1fad1ab2886376c17757981ee1688f13c2b8fa47a58bec07cf7b389fdc491d27",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kinexys-da": {
+  "url": "https://www.jpmorgan.com/kinexys/digital-assets",
+  "horaUtc": "2026-12-24T08:45:21Z",
+  "http": 200,
+  "archivo": "fuentes/kinexys-da.txt",
+  "sha256": "487267fa989eb255bef7410a7dc86a5d88917ec1f12756a8386654e198a92a0f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kinexys-web": {
+  "url": "https://www.jpmorgan.com/kinexys/index",
+  "horaUtc": "2026-12-24T08:45:26Z",
+  "http": 200,
+  "archivo": "fuentes/kinexys-web.txt",
+  "sha256": "71fdaee4ffe29605a288723cecdd25399780142ccb7c27992d916ebf3c72373e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "onyze-noticia": {
+  "url": "https://bitdiario.com/anuncio-autorizacion-mica-onyze-cnmv-espana-17-diciembre-2026/",
+  "horaUtc": "2026-12-24T08:45:05Z",
+  "http": 200,
+  "archivo": "fuentes/onyze-noticia.txt",
+  "sha256": "2ddf19a63baa0cc9ed883b9ffbedba6d1f1241bf630b0c78736ebc1680303967",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "onyze-web": {
+  "url": "https://www.onyze.com/",
+  "horaUtc": "2026-12-24T08:44:56Z",
+  "http": 200,
+  "archivo": "fuentes/onyze-web.txt",
+  "sha256": "55fd327fab03e50fd567491685effa33f676f33fbf9ec8d84e8bb4eba1803db6",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

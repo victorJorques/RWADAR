@@ -1,0 +1,122 @@
+{
+ "lofty-0-e-45th-st": {
+  "url": "https://www.lofty.ai/property_deal/0-E-45Th-St_Jacksonville-FL-32208",
+  "horaUtc": "2026-12-24T08:44:53Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-0-e-45th-st.txt",
+  "sha256": "3638b5da5f16e31ef038ed32fda6d95cc274711d7e5a5330bb5711fc957a2172",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-1048-hilton-rd": {
+  "url": "https://www.lofty.ai/property_deal/1048-Hilton-Rd_Cinnaminson-NJ-08077",
+  "horaUtc": "2026-12-24T08:44:58Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1048-hilton-rd.txt",
+  "sha256": "28989b0a7f13821fc7ab92b5e82802b24e2ea98e60755e33b7074a9de4f43391",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-1190-ridgetop-ave": {
+  "url": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001",
+  "horaUtc": "2026-12-24T08:45:03Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1190-ridgetop-ave.txt",
+  "sha256": "ea9de9eabad3f2398c49de25023d278957c5ff3b1dea9108b857e4221fd807e4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-1317-south-solano-dr": {
+  "url": "https://www.lofty.ai/property_deal/1317-South-Solano-Dr_Las-Cruces-NM-88001",
+  "horaUtc": "2026-12-24T08:45:08Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1317-south-solano-dr.txt",
+  "sha256": "7685acd86b4c99bbb8f0bac257838c45192a228012ab5cfc8e0a42f41c569418",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-217-w-stone-st": {
+  "url": "https://www.lofty.ai/property_deal/217-W-Stone-St_Gibsonburg-OH-43431",
+  "horaUtc": "2026-12-24T08:45:13Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-217-w-stone-st.txt",
+  "sha256": "0e52712697150e2ec8bf87d9eaf285b9194293be9f854dd5ea38375034e5b26f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-2208-murray-ave": {
+  "url": "https://www.lofty.ai/property_deal/2208-Murray-Ave_Atlantic-City-NJ-08401",
+  "horaUtc": "2026-12-24T08:45:18Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-2208-murray-ave.txt",
+  "sha256": "3401664031ae8805b9bb25779502487fa3879c5ca8d1d5d5fd3ff60aa3fdd754",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-222-57th-st": {
+  "url": "https://www.lofty.ai/property_deal/222-57th-St_Pittsburgh-PA-15201",
+  "horaUtc": "2026-12-24T08:45:23Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-222-57th-st.txt",
+  "sha256": "8e5a24fd6a9ed767c458dbcb1d44f91b1dd5fce5cec8b04ee0fe253241ed218c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-29172-oakwood-st": {
+  "url": "https://www.lofty.ai/property_deal/29172-Oakwood-St_Inkster-MI-48141",
+  "horaUtc": "2026-12-24T08:45:28Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-29172-oakwood-st.txt",
+  "sha256": "0697acbe2f1ed13187b1f6455300c4be719ada1cadb513c73fcbd93727497174",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-4506-s-fallwood-ct": {
+  "url": "https://www.lofty.ai/property_deal/4506-S-Fallwood-Ct_Columbia-MO-65203",
+  "horaUtc": "2026-12-24T08:45:33Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-4506-s-fallwood-ct.txt",
+  "sha256": "b70e624fb9846bdb6a8fe24a20246f10ccbd08765d7dce2adadcbdc39f0198ea",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-6601-e-hearn-rd": {
+  "url": "https://www.lofty.ai/property_deal/6601-E-Hearn-Rd_Scottsdale-AZ-85254",
+  "horaUtc": "2026-12-24T08:45:38Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-6601-e-hearn-rd.txt",
+  "sha256": "86b4a4bc40c120e0188a054da11d2bd09b2944e2a11b806f44dad87b627b7a31",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-86-madison-ave": {
+  "url": "https://www.lofty.ai/property_deal/86-Madison-Ave_Albany-NY-12202",
+  "horaUtc": "2026-12-24T08:45:43Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-86-madison-ave.txt",
+  "sha256": "350619416fb5f5692ee468e4f71cc290a05530f120d91d63174ae6d2af791080",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-9-country-club-ln-n": {
+  "url": "https://www.lofty.ai/property_deal/9-Country-Club-Ln-N_Briarcliff-Manor-NY-10510",
+  "horaUtc": "2026-12-24T08:45:48Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-9-country-club-ln-n.txt",
+  "sha256": "5984329b5d8b34f3cf9f6faf594dd118de582b28669be4955f991139d2925f6f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-como-funciona": {
+  "url": "https://www.lofty.ai/how-it-works",
+  "horaUtc": "2026-12-24T08:44:48Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-como-funciona.txt",
+  "sha256": "6ac46e93d363753e533a9a493e910f838044599d206f44b97e1e97854f26dd79",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-dfi": {
+  "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+  "horaUtc": "2026-12-24T08:44:43Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-dfi.txt",
+  "sha256": "03fa3e092eb56cdd793b005c741164e701c6afc802b9363b5196517e718d49b1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-terms": {
+  "url": "https://www.lofty.ai/terms",
+  "horaUtc": "2026-12-24T08:45:52Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-terms.txt",
+  "sha256": "25db5501e05116e7fbcf20758e882a0fe516232b9a7042cb6ff599fa834be6c1",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

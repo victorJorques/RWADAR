@@ -331,20 +331,6 @@
    "concepto": "el Támesis y la City de Londres desde la orilla sur, imagen genérica del Reino Unido",
    "prompt": "the river Thames in London seen from an empty South Bank embankment, old stone buildings and towers of the City on the far bank, overcast morning, nobody around"
   },
-  "touchstone-d-square-shin-sapporo": {
-   "modelo": "realvisxl",
-   "semilla": 1759,
-   "encuadre": "70% 55%",
-   "concepto": "una calle nevada de Sapporo con edificios modernos de pocas plantas, imagen genérica; no el edificio del producto",
-   "prompt": "snowy street in Sapporo in winter with modern low-rise office buildings and an elevated railway in the distance, fresh snow on the pavements, soft morning light, no signs, no logos, no people"
-  },
-  "bondea-laisves-59-tramo-ii": {
-   "modelo": "realvisxl",
-   "semilla": 1206,
-   "encuadre": "70% 55%",
-   "concepto": "unos bloques nuevos de ladrillo de pocas plantas junto a una avenida de una ciudad báltica, imagen genérica; no el proyecto real",
-   "prompt": "new development of five-storey brick and pale pink blocks beside a wide tree-lined avenue in a Baltic city residential district, older panel housing blocks behind, autumn trees, clear daylight, no signs, no logos, no people"
-  },
   "dbs-oro-fisico-tokenizado": {
    "modelo": "realvisxl",
    "semilla": 1602,
@@ -589,6 +575,34 @@
    "encuadre": "50% 50%",
    "concepto": "sala de mercados vacía en Hong Kong de día, imagen documental genérica de un fondo de acciones con opciones; no es Global X ni OSL",
    "prompt": "an empty modern trading room in a Hong Kong office tower by day, rows of desks with dark switched-off monitors, large windows overlooking Victoria Harbour skyscrapers, natural daylight, documentary photo, no people, no screens showing content, no signs, no logos, no lettering"
+  },
+  "vaneck-vault-vltxx": {
+   "modelo": "realvisxl",
+   "semilla": 2411,
+   "encuadre": "60% 50%",
+   "concepto": "columnata de un edificio público de piedra de día, imagen documental genérica de la deuda pública de EE. UU.; no es la sede de la gestora",
+   "prompt": "stone colonnade of a neoclassical government building in daytime, wide steps, clean pale stone, trees and blue sky, documentary photo, no flags, no signs, no logos, no lettering, no people"
+  },
+  "securitize-vbill": {
+   "modelo": "realvisxl",
+   "semilla": 2412,
+   "encuadre": "60% 50%",
+   "concepto": "despacho de tesorería de una empresa, de día, con archivadores y calculadora; imagen genérica de letras del Tesoro de EE. UU., no es la gestora",
+   "prompt": "a tidy corporate treasury office in daytime, wooden desk with a calculator, plain ledger books and a green desk lamp, tall window with city view, documentary photo, no people, no screens, no signs, no logos, no lettering"
+  },
+  "securitize-acred": {
+   "modelo": "realvisxl",
+   "semilla": 2413,
+   "encuadre": "60% 55%",
+   "concepto": "planta industrial mediana en marcha, de día, imagen documental genérica del crédito a empresas; no es una prestataria del fondo",
+   "prompt": "interior of a bright mid-sized manufacturing plant in daytime, clean machinery, stacked pallets, high windows, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "ondo-stocks": {
+   "modelo": "realvisxl",
+   "semilla": 2414,
+   "encuadre": "60% 50%",
+   "concepto": "calle del distrito financiero de Nueva York de día, imagen genérica del mercado de acciones de EE. UU.; no es la sede de la plataforma",
+   "prompt": "quiet downtown Manhattan financial district street in daytime, stone and glass office towers, empty sidewalk, soft morning light, documentary photo, no signs, no flags, no logos, no lettering, no people"
   }
  }
 }

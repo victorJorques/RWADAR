@@ -1,0 +1,18 @@
+{
+ "bw-api-v1": {
+  "url": "https://api.app.brickwise.at/api/v1/assets",
+  "horaUtc": "2026-12-24T08:44:38Z",
+  "http": 200,
+  "archivo": "fuentes/bw-api-v1.txt",
+  "sha256": "a07ab8c017190326e326df3258f2f1d08904b072ed6747923e514e671ae27d98",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "bw-api-v2": {
+  "url": "https://api.app.brickwise.at/api/v2/assets",
+  "horaUtc": "2026-12-24T08:44:39Z",
+  "http": 200,
+  "archivo": "fuentes/bw-api-v2.txt",
+  "sha256": "dc68f3daac3eb317d9387c27edb15c6fbf55c40c8172b44d1015638ca03b51f4",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

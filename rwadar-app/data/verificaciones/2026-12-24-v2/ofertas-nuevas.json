@@ -1,0 +1,916 @@
+{
+ "fecha": "2026-12-24",
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "vaneck-vault-vltxx",
+    "tipo": "rendimiento",
+    "titulo": "VAULT: el monetario tokenizado de VanEck, desde 1.000 dólares",
+    "plataformaSlug": "superstate",
+    "plataformaNombre": "Superstate",
+    "categoria": "Tesoro y fondos",
+    "pais": "US",
+    "resumen": "Fondo monetario de EE. UU. de VanEck, lanzado el 22/12/2026: tiene efectivo, deuda pública estadounidense a corto plazo y repos. Cada token VAULT es una participación. Desde 1.000 USD, en Superstate.",
+    "url": "https://superstate.com/assets/vault",
+    "cta": "Ver fuente",
+    "imagenAlt": "VAULT: el monetario tokenizado de VanEck, desde 1.000 dólares",
+    "verificadaEl": "2026-12-24",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "1.000 USD"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones de un monetario de EE. UU.; cada una, un token VAULT"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Inversores de los países que admite Superstate; no publica la lista en la ficha"
+     },
+     {
+      "etiqueta": "Suscripción y reembolso",
+      "valor": "El mismo día, hasta las 16:00 (hora de Nueva York), en USD o USDC"
+     },
+     {
+      "etiqueta": "Gastos",
+      "valor": "0,20 % al año"
+     },
+     {
+      "etiqueta": "Patrimonio",
+      "valor": "10.002.168 USD (23/12/2026)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Fondo de EE. UU. sin folleto ni KID europeos y sin supervisión de la CNMV; el acceso desde España está sin confirmar.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Busca mantener 1 USD por participación, pero no lo garantiza: puedes perder dinero. No es una cuenta bancaria ni un depósito.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Acaba de empezar y espera tener como partícipes sobre todo a emisores de monedas estables: si varios reembolsan a la vez, el fondo puede sufrir.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "El token solo se puede guardar y traspasar entre wallets aprobadas; las comisiones de red de tus operaciones las pagas tú.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     }
+    ],
+    "fuentesActuales": [
+     "https://superstate.com/assets/vault",
+     "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
+     "https://www.vaneck.com/us/en/investments/onchain-money-market-fund-vltxx/"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-24",
+    "descripcion": "VanEck Automated U.S. Government Liquidity Trust (VLTXX) es un fondo monetario de EE. UU., registrado con la ley de 1940, que VanEck lanzó el 22/12/2026 con Superstate. Tiene efectivo, deuda pública estadounidense a corto plazo y repos garantizados con ella, y busca mantener 1 USD por participación, sin garantía. Las participaciones se pueden anotar en Ethereum: cada token VAULT es una participación, no un producto aparte. Se suscribe y reembolsa en USD o USDC cada día hábil, hasta las 16:00 de Nueva York, desde 1.000 USD, a través de Superstate, que admite inversores de los países que tiene habilitados. La comisión única es del 0,20 % anual y el custodio es State Street. A 23/12/2026 tenía 10.002.168 USD. Qué se adquiere: una participación del fondo VLTXX representada por un token VAULT.",
+    "fuentes": [
+     "https://superstate.com/assets/vault",
+     "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
+     "https://www.vaneck.com/us/en/investments/onchain-money-market-fund-vltxx/"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Superstate (agente de transferencias del registro en cadena: Superstate Services LLC)"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "VanEck Automated U.S. Government Liquidity Trust (VLTXX), monetario de EE. UU."
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Una participación del fondo VLTXX representada por un token VAULT"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "Van Eck Associates Corporation"
+     },
+     {
+      "etiqueta": "Custodia",
+      "valor": "State Street Bank and Trust Company"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Ethereum, o anotación tradicional"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 24/12/2026",
+      "valor": "Abierto en Superstate desde el 22/12/2026",
+      "fechaDato": "2026-12-22",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
+      "alcance": "Comunicado de VanEck: «Investors can access VAULT today directly through Superstate’s platform.»"
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 1.000 USD",
+      "fechaDato": "2026-12-22",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
+      "alcance": "Comunicado de VanEck: «The Fund is available with a $1,000 minimum»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: solo inversores de los países que admite Superstate, sin lista en la ficha",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://superstate.com/assets/vault",
+      "alcance": "Ficha de VAULT en Superstate: «Investors in supported jurisdictions»."
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "El mismo día hábil, hasta las 16:00 de Nueva York, en USD o USDC",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://superstate.com/assets/vault",
+      "alcance": "Ficha de VAULT: «Same-day, 4pm ET cutoff». «Subscriptions and redemptions are facilitated through USD or USDC, with liquidity each business day»"
+     },
+     {
+      "etiqueta": "Gastos del fondo",
+      "valor": "0,20 % al año",
+      "fechaDato": "2026-12-23",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://superstate.com/assets/vault",
+      "alcance": "Ficha de VAULT: «TOTAL EXPENSE RATIO 0.20%», a 23/12/2026."
+     },
+     {
+      "etiqueta": "Patrimonio",
+      "valor": "10.002.168 USD",
+      "fechaDato": "2026-12-23",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://superstate.com/assets/vault",
+      "alcance": "Ficha de VAULT: «ASSETS UNDER MANAGEMENT $10,002,168», a 23/12/2026."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://superstate.com/assets/vault",
+       "titulo": "Superstate · ficha de VAULT",
+       "literal": "Investors in supported jurisdictions",
+       "consultadaEl": "2026-12-24"
+      }
+     ],
+     "nota": "Superstate solo lo abre a inversores de los países que admite, pero la ficha no publica la lista: España y el resto, sin confirmar.",
+     "notaEn": "Superstate only opens it to investors in the jurisdictions it supports, but the page does not list them: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-24"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Fondo registrado en EE. UU. y supervisado por la SEC, no por un supervisor de la UE; no consta en la CNMV.",
+     "fuente": {
+      "titulo": "VanEck · lanzamiento de VLTXX",
+      "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Tiene folleto en inglés para EE. UU.; no hay KID europeo.",
+     "fuente": {
+      "titulo": "Superstate · ficha de VAULT",
+      "url": "https://superstate.com/assets/vault"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "minimoCorto": "1.000 USD",
+    "salidaCorta": "Reembolso el mismo día",
+    "puntos": [
+     {
+      "texto": "Custodio: State Street",
+      "fuente": {
+       "titulo": "Superstate · ficha de VAULT",
+       "url": "https://superstate.com/assets/vault"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "securitize-vbill",
+    "tipo": "rendimiento",
+    "titulo": "VBILL: letras del Tesoro de EE. UU. de VanEck, tokenizadas (Securitize)",
+    "plataformaSlug": "securitize",
+    "plataformaNombre": "Securitize",
+    "categoria": "Tesoro y fondos",
+    "pais": "US",
+    "resumen": "Fondo de VanEck domiciliado en las Islas Vírgenes Británicas que compra letras del Tesoro de EE. UU., efectivo y repos. Solo para compradores cualificados, desde 100.000 USD (1.000.000 USD en Ethereum).",
+    "url": "https://securitize.io/primary-market/vaneck-vbill",
+    "cta": "Ver fuente",
+    "imagenAlt": "VBILL: letras del Tesoro de EE. UU. de VanEck, tokenizadas (Securitize)",
+    "verificadaEl": "2026-12-24",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "100.000 USD en Avalanche, BNB Chain o Solana; 1.000.000 USD en Ethereum"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Solo compradores cualificados (categoría de la ley de EE. UU.)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones tokenizadas del VanEck Treasury Fund"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Inmediato según Securitize, tras 3 días de permanencia"
+     },
+     {
+      "etiqueta": "Gastos",
+      "valor": "0,20 % al año"
+     },
+     {
+      "etiqueta": "Patrimonio",
+      "valor": "59,52 millones de USD (leído el 24/12/2026)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Fondo de las Islas Vírgenes Británicas que coloca Securitize: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Solo para compradores cualificados que superen el alta de Securitize: no es para particulares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Busca un valor estable de 1 USD por token, pero no lo garantiza: puedes perder dinero. No es un depósito.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "El reembolso inmediato tiene horario y condiciones, y hay que mantener la inversión al menos 3 días.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     }
+    ],
+    "fuentesActuales": [
+     "https://securitize.io/primary-market/vaneck-vbill"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-24",
+    "descripcion": "VanEck Treasury Fund (VBILL) es un fondo domiciliado en las Islas Vírgenes Británicas que gestiona VanEck Absolute Return Advisers y que coloca Securitize Markets. Invierte sobre todo en efectivo, letras del Tesoro de EE. UU. y repos, busca un valor estable de 1 USD por token y reparte cada día en forma de nuevos tokens, sin garantía. Está en Avalanche, BNB Chain, Ethereum y Solana: el mínimo es de 100.000 USD, salvo en Ethereum, donde es de 1.000.000 USD. Solo admite compradores cualificados («qualified purchasers»). Comisión única del 0,20 % anual; se suscribe con USDC y se reembolsa en USDC o RLUSD. Qué se adquiere: participaciones tokenizadas del VanEck Treasury Fund, no las letras directamente.",
+    "fuentes": [
+     "https://securitize.io/primary-market/vaneck-vbill"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "VanEck Treasury Fund, domiciliado en las Islas Vírgenes Británicas"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones tokenizadas del fondo, no las letras directamente"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "VanEck Absolute Return Advisers Corporation"
+     },
+     {
+      "etiqueta": "Auditor",
+      "valor": "PricewaterhouseCoopers"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 24/12/2026",
+      "valor": "En el mercado primario de Securitize",
+      "fechaDato": "2026-12-24",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/vaneck-vbill",
+      "alcance": "Ficha de Securitize: «Subscription Frequency: Instant», «Create Account»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 100.000 USD (1.000.000 USD en Ethereum)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/vaneck-vbill",
+      "alcance": "Ficha de Securitize, «Available share classes»: Avalanche, BNB Chain y Solana, $100K; Ethereum, $1M."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares: solo compradores cualificados",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/vaneck-vbill",
+      "alcance": "Ficha de Securitize: «Eligible Investors Qualified Purchasers»."
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Inmediato según Securitize, hasta las 14:00 de Nueva York y tras 3 días de permanencia",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/vaneck-vbill",
+      "alcance": "Ficha de Securitize: «Liquidity Frequency: Instant», «Deadline: 2:00pm ET», «Hold Period: 3 days»."
+     },
+     {
+      "etiqueta": "Gastos del fondo",
+      "valor": "0,20 % al año",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/vaneck-vbill",
+      "alcance": "Ficha de Securitize: «Total Unitary Fee: 0.2%»."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://securitize.io/primary-market/vaneck-vbill",
+       "titulo": "Securitize · ficha de VBILL",
+       "literal": "Eligible Investors Qualified Purchasers",
+       "consultadaEl": "2026-12-24"
+      }
+     ],
+     "nota": "Lo coloca Securitize Markets solo a compradores cualificados. No publica qué países admite: España y el resto, sin confirmar.",
+     "notaEn": "Placed by Securitize Markets with qualified purchasers only. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-24"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Fondo de las Islas Vírgenes Británicas que coloca Securitize Markets desde EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+     "fuente": {
+      "titulo": "Securitize · ficha de VBILL",
+      "url": "https://securitize.io/primary-market/vaneck-vbill"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
+     "fuente": {
+      "titulo": "Securitize · ficha de VBILL",
+      "url": "https://securitize.io/primary-market/vaneck-vbill"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "minimoCorto": "100.000 USD",
+    "salidaCorta": "Reembolso inmediato tras 3 días",
+    "puntos": [
+     {
+      "texto": "Gestora conocida: VanEck",
+      "fuente": {
+       "titulo": "Securitize · ficha de VBILL",
+       "url": "https://securitize.io/primary-market/vaneck-vbill"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "securitize-acred",
+    "tipo": "rendimiento",
+    "titulo": "ACRED: crédito diversificado de Apollo, tokenizado (Securitize)",
+    "plataformaSlug": "securitize",
+    "plataformaNombre": "Securitize",
+    "categoria": "Crédito privado",
+    "pais": "US",
+    "resumen": "Vehículo de Securitize que compra participaciones del Apollo Diversified Credit Fund: préstamos y otra deuda de empresas. Solo para inversores acreditados, desde 50.000 USD y con recompras limitadas cada trimestre.",
+    "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+    "cta": "Ver fuente",
+    "imagenAlt": "ACRED: crédito diversificado de Apollo, tokenizado (Securitize)",
+    "verificadaEl": "2026-12-24",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "50.000 USD"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Solo inversores acreditados (categoría de la ley de EE. UU.)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones de un vehículo que tiene el fondo de Apollo"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Trimestral y limitado; próxima fecha tope, 29/01/2027"
+     },
+     {
+      "etiqueta": "Gastos",
+      "valor": "0,72 % del vehículo, 0,50 % de retención fiscal y 3,34 % del fondo de Apollo"
+     },
+     {
+      "etiqueta": "Patrimonio",
+      "valor": "76,69 millones de USD (leído el 24/12/2026)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Vehículo que coloca Securitize Markets (EE. UU.): sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Solo para inversores acreditados que superen el alta de Securitize: no es para particulares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Es crédito a empresas: puedes perder dinero si no pagan.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "No puedes salir cuando quieras: la recompra es trimestral y puede quedarse corta si muchos la piden a la vez.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Pagas gastos en dos niveles, los del vehículo y los del fondo de Apollo.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     }
+    ],
+    "fuentesActuales": [
+     "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-24",
+    "descripcion": "Securitize Tokenized Apollo Diversified Credit Fund (ACRED) es un vehículo que asesora Securitize Capital y que compra participaciones del Apollo Diversified Credit Fund, un fondo de crédito a empresas. Lo coloca Securitize Markets, intermediario registrado en EE. UU., solo a inversores acreditados, desde 50.000 USD y con USDC o USDG. La ficha vigente habla de recompras trimestrales de al menos el 5 % de las participaciones del fondo principal, aunque en su lanzamiento se presentó con salida diaria: manda la ficha. La próxima fecha tope para pedirla es el 29/01/2027. Está en siete redes. Qué se adquiere: participaciones tokenizadas del vehículo intermediario, no los préstamos ni participaciones directas en el fondo de Apollo.",
+    "fuentes": [
+     "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+     },
+     {
+      "etiqueta": "Vehículo",
+      "valor": "Securitize Tokenized Apollo Diversified Credit Fund, asesorado por Securitize Capital LLC"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones tokenizadas del vehículo, no los préstamos ni el fondo de Apollo"
+     },
+     {
+      "etiqueta": "Fondo principal",
+      "valor": "Apollo Diversified Credit Fund"
+     },
+     {
+      "etiqueta": "Redes",
+      "valor": "Aptos, Avalanche, Ethereum, Ink, Polygon, Sei y Solana"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 24/12/2026",
+      "valor": "En el mercado primario de Securitize",
+      "fechaDato": "2026-12-24",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+      "alcance": "Ficha de Securitize: «Subscription Frequency: Instant», «Create Account»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 50.000 USD",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+      "alcance": "Ficha de Securitize: «Minimum Investment $50,000»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares: solo inversores acreditados",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+      "alcance": "Ficha de Securitize: «Eligible Investors Accredited Investors»."
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Recompra trimestral y limitada; próxima fecha tope, 29/01/2027",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+      "alcance": "Ficha de Securitize: «The Fund provides periodic liquidity to shareholders by offering to repurchase no less than five percent of the underlying fund's outstanding shares on a quarterly basis». «Repurchase Request Deadline … 01/29/2027»."
+     },
+     {
+      "etiqueta": "Gastos",
+      "valor": "0,72 % del vehículo, 0,50 % de retención fiscal y 3,34 % del fondo de Apollo",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+      "alcance": "Ficha de Securitize: «Expense Ratio: 0.72%», «Withholding Tax Impact: 0.50%», «Underlying Fund Expenses: 3.34%»."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+       "titulo": "Securitize · ficha de ACRED",
+       "literal": "Eligible Investors Accredited Investors",
+       "consultadaEl": "2026-12-24"
+      }
+     ],
+     "nota": "Lo coloca Securitize Markets (EE. UU.) solo a inversores acreditados. No publica qué países admite: España y el resto, sin confirmar.",
+     "notaEn": "Placed by Securitize Markets (US) with accredited investors only. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-24"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lo coloca Securitize Markets desde EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este vehículo.",
+     "fuente": {
+      "titulo": "Securitize · ficha de ACRED",
+      "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos publicados para este vehículo.",
+     "fuente": {
+      "titulo": "Securitize · ficha de ACRED",
+      "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "minimoCorto": "50.000 USD",
+    "salidaCorta": "Recompra trimestral limitada",
+    "puntos": [
+     {
+      "texto": "Gestora conocida: Apollo",
+      "fuente": {
+       "titulo": "Securitize · ficha de ACRED",
+       "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "ondo-stocks",
+    "tipo": "rendimiento",
+    "titulo": "Ondo Stocks: más de 450 acciones y ETF de EE. UU. en token, para profesionales",
+    "plataformaSlug": "ondo-finance",
+    "plataformaNombre": "Ondo Finance",
+    "categoria": "Acciones y capital privado",
+    "pais": "US",
+    "resumen": "Tokens que siguen el precio de más de 450 acciones y ETF de EE. UU., emitidos por una sociedad de las Islas Vírgenes Británicas. No son las acciones. En España y el resto del EEE, su documentación solo admite a profesionales o cualificados.",
+    "url": "https://ondo.finance/global-markets",
+    "cta": "Ver fuente",
+    "imagenAlt": "Ondo Stocks: más de 450 acciones y ETF de EE. UU. en token, para profesionales",
+    "verificadaEl": "2026-12-24",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "Sin confirmar; admite fracciones de token"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "En el EEE, clientes profesionales o inversores cualificados"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Un token que sigue el precio de la acción o del ETF; no la acción"
+     },
+     {
+      "etiqueta": "Comisión",
+      "valor": "Sin comisión al emitir y 0,05 % al reembolsar, más la diferencia de precio y la red"
+     },
+     {
+      "etiqueta": "Dividendos",
+      "valor": "Se reinvierten, tras una retención del 30 % en las empresas de EE. UU."
+     },
+     {
+      "etiqueta": "Redes",
+      "valor": "Ethereum, BSC y Solana"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Los tokens no son acciones: no dan propiedad, voto ni derecho a recibir la acción. Dependes también del emisor.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Ondo se contradice sobre los particulares del EEE: su documentación exige ser profesional o cualificado, y su web dice que desde su folleto del 11/11/2026 muchos tokens también valen para minoristas. Mientras no lo aclare, seguimos la documentación.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "El folleto lo aprobó la FMA de Liechtenstein; esa aprobación no avala el producto y la CNMV no lo supervisa.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Puedes perder dinero si baja la acción, si falla el emisor o si hay pausas en la negociación.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     }
+    ],
+    "fuentesActuales": [
+     "https://ondo.finance/global-markets",
+     "https://docs.ondo.finance/ondo-global-markets/eligibility",
+     "https://docs.ondo.finance/ondo-global-markets/fees-and-taxes",
+     "https://docs.ondo.finance/ondo-global-markets/overview"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-24",
+    "descripcion": "Ondo Stocks es el catálogo de acciones y ETF de EE. UU. en token de Ondo Global Markets (BVI) Limited, sociedad de las Islas Vírgenes Británicas: más de 450 valores en Ethereum, BSC y Solana. Cada token sigue el resultado económico de su acción, con los dividendos reinvertidos tras impuestos, pero no es la acción ni da derecho a recibirla. No hay comisión al emitir y es del 0,05 % al reembolsar; además, Ondo se queda la diferencia entre su precio y el de mercado, y la red la pagas tú. Prohíbe el acceso, entre otros, a EE. UU., Canadá, Venezuela y Rusia. En el EEE su documentación exige ser cliente profesional o inversor cualificado, aunque su web dice que muchos tokens ya valen para minoristas desde el folleto del 11/11/2026. Qué se adquiere: un token que sigue el precio de una acción o de un ETF, no la acción.",
+    "fuentes": [
+     "https://ondo.finance/global-markets",
+     "https://docs.ondo.finance/ondo-global-markets/eligibility",
+     "https://docs.ondo.finance/ondo-global-markets/fees-and-taxes",
+     "https://docs.ondo.finance/ondo-global-markets/overview"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Ondo Finance (servicio de tokenización)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Ondo Global Markets (BVI) Limited, Islas Vírgenes Británicas"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Un token que sigue el precio de una acción o de un ETF, no la acción"
+     },
+     {
+      "etiqueta": "Folleto",
+      "valor": "Folleto de base de 11/11/2026 aprobado por la FMA de Liechtenstein, según Ondo"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 24/12/2026",
+      "valor": "En marcha: más de 450 valores",
+      "fechaDato": "2026-12-24",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://docs.ondo.finance/ondo-global-markets/overview",
+      "alcance": "Documentación de Ondo: «There are currently 450+ assets available»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Sin confirmar: la página de inversión no se abre en todos los países",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://docs.ondo.finance/ondo-global-markets/overview",
+      "alcance": "Documentación de Ondo: «Fractional tokens are supported. A full token is not required to invest.» El importe mínimo no consta en las páginas leídas."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares según su documentación: solo profesionales o cualificados",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://docs.ondo.finance/ondo-global-markets/eligibility",
+      "alcance": "Documentación de Ondo: «Any Member State of the European Economic Area ”Professional Client” under MiFID II, Annex II, Section I; or “Qualified Investor” under article 2(1)(e) of Prospectus Regulation (EU) 2017/1129». Su web dice otra cosa: «making many Ondo Stocks available to both professional and retail investors, though certain Ondo Stocks are only available to professional investors.»"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Con el emisor, al momento, para quien haya completado su alta; hay pausas de mercado",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://docs.ondo.finance/ondo-global-markets/overview",
+      "alcance": "Documentación de Ondo: «Minting and burning are instant.»"
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "Sin comisión al emitir; 0,05 % al reembolsar, más la diferencia de precio y la red",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://docs.ondo.finance/ondo-global-markets/fees-and-taxes",
+      "alcance": "Documentación de Ondo: «There is no fee to mint and a 0.05% (5bps) fee for each redemption.»"
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "US",
+      "CA",
+      "VE",
+      "RU",
+      "BY",
+      "CU",
+      "AF",
+      "KP",
+      "IR",
+      "LY",
+      "MM",
+      "SO",
+      "SS",
+      "SD",
+      "SY"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "EEE"
+       ],
+       "requisito": "Ser cliente profesional (MiFID II) o inversor cualificado y superar el alta del emisor",
+       "requisitoEn": "Be a professional client (MiFID II) or a qualified investor and pass the issuer’s onboarding"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://docs.ondo.finance/ondo-global-markets/eligibility",
+       "titulo": "Ondo · documentación de acceso · EEE",
+       "literal": "Any Member State of the European Economic Area ”Professional Client” under MiFID II, Annex II, Section I; or “Qualified Investor” under article 2(1)(e) of Prospectus Regulation (EU) 2017/1129",
+       "consultadaEl": "2026-12-24"
+      },
+      {
+       "url": "https://docs.ondo.finance/ondo-global-markets/eligibility",
+       "titulo": "Ondo · documentación de acceso · EE. UU.",
+       "literal": "United States, or any of its states, possessions, territories or federal districts*",
+       "consultadaEl": "2026-12-24"
+      },
+      {
+       "url": "https://docs.ondo.finance/ondo-global-markets/eligibility",
+       "titulo": "Ondo · documentación de acceso · países prohibidos",
+       "literal": "are prohibited from subscribing for, acquiring or redeeming Ondo Stocks",
+       "consultadaEl": "2026-12-24"
+      }
+     ],
+     "nota": "Según la documentación de Ondo, en el EEE (también en España) solo entran clientes profesionales o inversores cualificados; su web dice que muchos tokens ya valen para minoristas, sin detallar países. No se ofrece en EE. UU., Canadá ni otros países que cita. El resto, sin confirmar.",
+     "notaEn": "According to Ondo’s documentation, in the EEA (Spain included) only professional clients or qualified investors are admitted; its website says many tokens are now open to retail, without naming countries. Not offered in the US, Canada or other countries it lists. The rest, unconfirmed.",
+     "verificadaEl": "2026-12-24"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "El emisor es una sociedad de las Islas Vírgenes Británicas. La FMA de Liechtenstein aprobó su folleto, pero no supervisa el producto, y no consta en la CNMV.",
+     "fuente": {
+      "titulo": "Ondo · web de Ondo Stocks",
+      "url": "https://ondo.finance/global-markets"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Ondo dice que hay folleto de base y un KID por token; no hemos visto uno en castellano.",
+     "fuente": {
+      "titulo": "Ondo · web de Ondo Stocks",
+      "url": "https://ondo.finance/global-markets"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "minimoCorto": "Sin confirmar",
+    "salidaCorta": "Reembolso con el emisor",
+    "puntos": [
+     {
+      "texto": "Más de 450 acciones y ETF",
+      "fuente": {
+       "titulo": "Ondo · documentación de Ondo Stocks",
+       "url": "https://docs.ondo.finance/ondo-global-markets/overview"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  }
+ ],
+ "textosEnOfertas": {},
+ "noEntran": {
+  "landhive-madrid": "LANDHIVE Madrid (Puerta del Ángel): suscrita del 20/10 al 12/11/2026, cerrada. No es una oferta y no se publica su proyección.",
+  "schroders-em-centrifuge": "Schroders EM (vehículo de Centrifuge): solo profesionales fuera de EE. UU. y sin una ficha propia de contratación leída.",
+  "coinbase-tokens-acciones": "Tokens de acciones de Coinbase: el documento deja sin confirmar países y coste.",
+  "paxg-xaut": "PAXG y XAUT: el documento deja el acceso sin confirmar en los seis países; PAX Gold ya está en el radar como plataforma.",
+  "buidl-ustb-usyc-jltxx-sweep-wtgxx": "Fondos solo para elegibles con mínimos sin confirmar: el documento pide no publicarlos. BUIDL ya tiene ficha.",
+  "psfp-urbanitae-wecity-civislend-crowpire": "Financiación participativa regulada que no está tokenizada: no va en el catálogo; se explica aparte en la web.",
+  "liqi-creditos-empresas": "Sigue vencida y sin cifras: su web respondió 403 en las últimas lecturas y no se elude.",
+  "mtbill": "midas.app respondió 403 en las últimas lecturas. No se elude: sigue vencida y sin cifras."
+ }
+}

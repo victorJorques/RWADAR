@@ -1,0 +1,10 @@
+{
+ "aprime-factsheet": {
+  "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c",
+  "horaUtc": "2026-12-24T08:59:41Z",
+  "http": 200,
+  "archivo": "fuentes/aprime-factsheet.txt",
+  "sha256": "7aa0dd1de1a0a7aa3c9eb668ee22f48ebd5f923359b6227bce1973d1e70b591d",
+  "nota": "PDF público, texto con pdftotext"
+ }
+}

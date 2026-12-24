@@ -1,0 +1,1755 @@
+{
+ "fecha": "2026-12-24",
+ "regiones": [],
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "vaneck-vault-vltxx",
+    "tipo": "rendimiento",
+    "titulo": "VAULT: el monetario tokenizado de VanEck, desde 1.000 dólares",
+    "plataformaSlug": "superstate",
+    "plataformaNombre": "Superstate",
+    "categoria": "Tesoro y fondos",
+    "pais": "US",
+    "resumen": "Fondo monetario de EE. UU. de VanEck, lanzado el 22/12/2026: tiene efectivo, deuda pública estadounidense a corto plazo y repos. Cada token VAULT es una participación. Desde 1.000 USD, en Superstate.",
+    "url": "https://superstate.com/assets/vault",
+    "cta": "Ver fuente",
+    "imagenAlt": "VAULT: el monetario tokenizado de VanEck, desde 1.000 dólares",
+    "verificadaEl": "2026-12-24",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "1.000 USD"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones de un monetario de EE. UU.; cada una, un token VAULT"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Inversores de los países que admite Superstate; no publica la lista en la ficha"
+     },
+     {
+      "etiqueta": "Suscripción y reembolso",
+      "valor": "El mismo día, hasta las 16:00 (hora de Nueva York), en USD o USDC"
+     },
+     {
+      "etiqueta": "Gastos",
+      "valor": "0,20 % al año"
+     },
+     {
+      "etiqueta": "Patrimonio",
+      "valor": "10.002.168 USD (23/12/2026)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Fondo de EE. UU. sin folleto ni KID europeos y sin supervisión de la CNMV; el acceso desde España está sin confirmar.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Busca mantener 1 USD por participación, pero no lo garantiza: puedes perder dinero. No es una cuenta bancaria ni un depósito.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Acaba de empezar y espera tener como partícipes sobre todo a emisores de monedas estables: si varios reembolsan a la vez, el fondo puede sufrir.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "El token solo se puede guardar y traspasar entre wallets aprobadas; las comisiones de red de tus operaciones las pagas tú.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     }
+    ],
+    "fuentesActuales": [
+     "https://superstate.com/assets/vault",
+     "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
+     "https://www.vaneck.com/us/en/investments/onchain-money-market-fund-vltxx/"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-24",
+    "descripcion": "VanEck Automated U.S. Government Liquidity Trust (VLTXX) es un fondo monetario de EE. UU., registrado con la ley de 1940, que VanEck lanzó el 22/12/2026 con Superstate. Tiene efectivo, deuda pública estadounidense a corto plazo y repos garantizados con ella, y busca mantener 1 USD por participación, sin garantía. Las participaciones se pueden anotar en Ethereum: cada token VAULT es una participación, no un producto aparte. Se suscribe y reembolsa en USD o USDC cada día hábil, hasta las 16:00 de Nueva York, desde 1.000 USD, a través de Superstate, que admite inversores de los países que tiene habilitados. La comisión única es del 0,20 % anual y el custodio es State Street. A 23/12/2026 tenía 10.002.168 USD. Qué se adquiere: una participación del fondo VLTXX representada por un token VAULT.",
+    "fuentes": [
+     "https://superstate.com/assets/vault",
+     "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
+     "https://www.vaneck.com/us/en/investments/onchain-money-market-fund-vltxx/"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Superstate (agente de transferencias del registro en cadena: Superstate Services LLC)"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "VanEck Automated U.S. Government Liquidity Trust (VLTXX), monetario de EE. UU."
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Una participación del fondo VLTXX representada por un token VAULT"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "Van Eck Associates Corporation"
+     },
+     {
+      "etiqueta": "Custodia",
+      "valor": "State Street Bank and Trust Company"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Ethereum, o anotación tradicional"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 24/12/2026",
+      "valor": "Abierto en Superstate desde el 22/12/2026",
+      "fechaDato": "2026-12-22",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
+      "alcance": "Comunicado de VanEck: «Investors can access VAULT today directly through Superstate’s platform.»"
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 1.000 USD",
+      "fechaDato": "2026-12-22",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
+      "alcance": "Comunicado de VanEck: «The Fund is available with a $1,000 minimum»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: solo inversores de los países que admite Superstate, sin lista en la ficha",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://superstate.com/assets/vault",
+      "alcance": "Ficha de VAULT en Superstate: «Investors in supported jurisdictions»."
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "El mismo día hábil, hasta las 16:00 de Nueva York, en USD o USDC",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://superstate.com/assets/vault",
+      "alcance": "Ficha de VAULT: «Same-day, 4pm ET cutoff». «Subscriptions and redemptions are facilitated through USD or USDC, with liquidity each business day»"
+     },
+     {
+      "etiqueta": "Gastos del fondo",
+      "valor": "0,20 % al año",
+      "fechaDato": "2026-12-23",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://superstate.com/assets/vault",
+      "alcance": "Ficha de VAULT: «TOTAL EXPENSE RATIO 0.20%», a 23/12/2026."
+     },
+     {
+      "etiqueta": "Patrimonio",
+      "valor": "10.002.168 USD",
+      "fechaDato": "2026-12-23",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://superstate.com/assets/vault",
+      "alcance": "Ficha de VAULT: «ASSETS UNDER MANAGEMENT $10,002,168», a 23/12/2026."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://superstate.com/assets/vault",
+       "titulo": "Superstate · ficha de VAULT",
+       "literal": "Investors in supported jurisdictions",
+       "consultadaEl": "2026-12-24"
+      }
+     ],
+     "nota": "Superstate solo lo abre a inversores de los países que admite, pero la ficha no publica la lista: España y el resto, sin confirmar.",
+     "notaEn": "Superstate only opens it to investors in the jurisdictions it supports, but the page does not list them: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-24"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Fondo registrado en EE. UU. y supervisado por la SEC, no por un supervisor de la UE; no consta en la CNMV.",
+     "fuente": {
+      "titulo": "VanEck · lanzamiento de VLTXX",
+      "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Tiene folleto en inglés para EE. UU.; no hay KID europeo.",
+     "fuente": {
+      "titulo": "Superstate · ficha de VAULT",
+      "url": "https://superstate.com/assets/vault"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "minimoCorto": "1.000 USD",
+    "salidaCorta": "Reembolso el mismo día",
+    "puntos": [
+     {
+      "texto": "Custodio: State Street",
+      "fuente": {
+       "titulo": "Superstate · ficha de VAULT",
+       "url": "https://superstate.com/assets/vault"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "securitize-vbill",
+    "tipo": "rendimiento",
+    "titulo": "VBILL: letras del Tesoro de EE. UU. de VanEck, tokenizadas (Securitize)",
+    "plataformaSlug": "securitize",
+    "plataformaNombre": "Securitize",
+    "categoria": "Tesoro y fondos",
+    "pais": "US",
+    "resumen": "Fondo de VanEck domiciliado en las Islas Vírgenes Británicas que compra letras del Tesoro de EE. UU., efectivo y repos. Solo para compradores cualificados, desde 100.000 USD (1.000.000 USD en Ethereum).",
+    "url": "https://securitize.io/primary-market/vaneck-vbill",
+    "cta": "Ver fuente",
+    "imagenAlt": "VBILL: letras del Tesoro de EE. UU. de VanEck, tokenizadas (Securitize)",
+    "verificadaEl": "2026-12-24",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "100.000 USD en Avalanche, BNB Chain o Solana; 1.000.000 USD en Ethereum"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Solo compradores cualificados (categoría de la ley de EE. UU.)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones tokenizadas del VanEck Treasury Fund"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Inmediato según Securitize, tras 3 días de permanencia"
+     },
+     {
+      "etiqueta": "Gastos",
+      "valor": "0,20 % al año"
+     },
+     {
+      "etiqueta": "Patrimonio",
+      "valor": "59,52 millones de USD (leído el 24/12/2026)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Fondo de las Islas Vírgenes Británicas que coloca Securitize: sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Solo para compradores cualificados que superen el alta de Securitize: no es para particulares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Busca un valor estable de 1 USD por token, pero no lo garantiza: puedes perder dinero. No es un depósito.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "El reembolso inmediato tiene horario y condiciones, y hay que mantener la inversión al menos 3 días.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     }
+    ],
+    "fuentesActuales": [
+     "https://securitize.io/primary-market/vaneck-vbill"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-24",
+    "descripcion": "VanEck Treasury Fund (VBILL) es un fondo domiciliado en las Islas Vírgenes Británicas que gestiona VanEck Absolute Return Advisers y que coloca Securitize Markets. Invierte sobre todo en efectivo, letras del Tesoro de EE. UU. y repos, busca un valor estable de 1 USD por token y reparte cada día en forma de nuevos tokens, sin garantía. Está en Avalanche, BNB Chain, Ethereum y Solana: el mínimo es de 100.000 USD, salvo en Ethereum, donde es de 1.000.000 USD. Solo admite compradores cualificados («qualified purchasers»). Comisión única del 0,20 % anual; se suscribe con USDC y se reembolsa en USDC o RLUSD. Qué se adquiere: participaciones tokenizadas del VanEck Treasury Fund, no las letras directamente.",
+    "fuentes": [
+     "https://securitize.io/primary-market/vaneck-vbill"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "VanEck Treasury Fund, domiciliado en las Islas Vírgenes Británicas"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones tokenizadas del fondo, no las letras directamente"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "VanEck Absolute Return Advisers Corporation"
+     },
+     {
+      "etiqueta": "Auditor",
+      "valor": "PricewaterhouseCoopers"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 24/12/2026",
+      "valor": "En el mercado primario de Securitize",
+      "fechaDato": "2026-12-24",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/vaneck-vbill",
+      "alcance": "Ficha de Securitize: «Subscription Frequency: Instant», «Create Account»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 100.000 USD (1.000.000 USD en Ethereum)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/vaneck-vbill",
+      "alcance": "Ficha de Securitize, «Available share classes»: Avalanche, BNB Chain y Solana, $100K; Ethereum, $1M."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares: solo compradores cualificados",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/vaneck-vbill",
+      "alcance": "Ficha de Securitize: «Eligible Investors Qualified Purchasers»."
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Inmediato según Securitize, hasta las 14:00 de Nueva York y tras 3 días de permanencia",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/vaneck-vbill",
+      "alcance": "Ficha de Securitize: «Liquidity Frequency: Instant», «Deadline: 2:00pm ET», «Hold Period: 3 days»."
+     },
+     {
+      "etiqueta": "Gastos del fondo",
+      "valor": "0,20 % al año",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/vaneck-vbill",
+      "alcance": "Ficha de Securitize: «Total Unitary Fee: 0.2%»."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://securitize.io/primary-market/vaneck-vbill",
+       "titulo": "Securitize · ficha de VBILL",
+       "literal": "Eligible Investors Qualified Purchasers",
+       "consultadaEl": "2026-12-24"
+      }
+     ],
+     "nota": "Lo coloca Securitize Markets solo a compradores cualificados. No publica qué países admite: España y el resto, sin confirmar.",
+     "notaEn": "Placed by Securitize Markets with qualified purchasers only. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-24"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Fondo de las Islas Vírgenes Británicas que coloca Securitize Markets desde EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+     "fuente": {
+      "titulo": "Securitize · ficha de VBILL",
+      "url": "https://securitize.io/primary-market/vaneck-vbill"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
+     "fuente": {
+      "titulo": "Securitize · ficha de VBILL",
+      "url": "https://securitize.io/primary-market/vaneck-vbill"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "minimoCorto": "100.000 USD",
+    "salidaCorta": "Reembolso inmediato tras 3 días",
+    "puntos": [
+     {
+      "texto": "Gestora conocida: VanEck",
+      "fuente": {
+       "titulo": "Securitize · ficha de VBILL",
+       "url": "https://securitize.io/primary-market/vaneck-vbill"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "securitize-acred",
+    "tipo": "rendimiento",
+    "titulo": "ACRED: crédito diversificado de Apollo, tokenizado (Securitize)",
+    "plataformaSlug": "securitize",
+    "plataformaNombre": "Securitize",
+    "categoria": "Crédito privado",
+    "pais": "US",
+    "resumen": "Vehículo de Securitize que compra participaciones del Apollo Diversified Credit Fund: préstamos y otra deuda de empresas. Solo para inversores acreditados, desde 50.000 USD y con recompras limitadas cada trimestre.",
+    "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+    "cta": "Ver fuente",
+    "imagenAlt": "ACRED: crédito diversificado de Apollo, tokenizado (Securitize)",
+    "verificadaEl": "2026-12-24",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "50.000 USD"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Solo inversores acreditados (categoría de la ley de EE. UU.)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Participaciones de un vehículo que tiene el fondo de Apollo"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Trimestral y limitado; próxima fecha tope, 29/01/2027"
+     },
+     {
+      "etiqueta": "Gastos",
+      "valor": "0,72 % del vehículo, 0,50 % de retención fiscal y 3,34 % del fondo de Apollo"
+     },
+     {
+      "etiqueta": "Patrimonio",
+      "valor": "76,69 millones de USD (leído el 24/12/2026)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Vehículo que coloca Securitize Markets (EE. UU.): sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Solo para inversores acreditados que superen el alta de Securitize: no es para particulares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Es crédito a empresas: puedes perder dinero si no pagan.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "No puedes salir cuando quieras: la recompra es trimestral y puede quedarse corta si muchos la piden a la vez.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Pagas gastos en dos niveles, los del vehículo y los del fondo de Apollo.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     }
+    ],
+    "fuentesActuales": [
+     "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-24",
+    "descripcion": "Securitize Tokenized Apollo Diversified Credit Fund (ACRED) es un vehículo que asesora Securitize Capital y que compra participaciones del Apollo Diversified Credit Fund, un fondo de crédito a empresas. Lo coloca Securitize Markets, intermediario registrado en EE. UU., solo a inversores acreditados, desde 50.000 USD y con USDC o USDG. La ficha vigente habla de recompras trimestrales de al menos el 5 % de las participaciones del fondo principal, aunque en su lanzamiento se presentó con salida diaria: manda la ficha. La próxima fecha tope para pedirla es el 29/01/2027. Está en siete redes. Qué se adquiere: participaciones tokenizadas del vehículo intermediario, no los préstamos ni participaciones directas en el fondo de Apollo.",
+    "fuentes": [
+     "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Securitize Markets, LLC (intermediario registrado en EE. UU., FINRA/SIPC)"
+     },
+     {
+      "etiqueta": "Vehículo",
+      "valor": "Securitize Tokenized Apollo Diversified Credit Fund, asesorado por Securitize Capital LLC"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones tokenizadas del vehículo, no los préstamos ni el fondo de Apollo"
+     },
+     {
+      "etiqueta": "Fondo principal",
+      "valor": "Apollo Diversified Credit Fund"
+     },
+     {
+      "etiqueta": "Redes",
+      "valor": "Aptos, Avalanche, Ethereum, Ink, Polygon, Sei y Solana"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 24/12/2026",
+      "valor": "En el mercado primario de Securitize",
+      "fechaDato": "2026-12-24",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+      "alcance": "Ficha de Securitize: «Subscription Frequency: Instant», «Create Account»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 50.000 USD",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+      "alcance": "Ficha de Securitize: «Minimum Investment $50,000»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares: solo inversores acreditados",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+      "alcance": "Ficha de Securitize: «Eligible Investors Accredited Investors»."
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Recompra trimestral y limitada; próxima fecha tope, 29/01/2027",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+      "alcance": "Ficha de Securitize: «The Fund provides periodic liquidity to shareholders by offering to repurchase no less than five percent of the underlying fund's outstanding shares on a quarterly basis». «Repurchase Request Deadline … 01/29/2027»."
+     },
+     {
+      "etiqueta": "Gastos",
+      "valor": "0,72 % del vehículo, 0,50 % de retención fiscal y 3,34 % del fondo de Apollo",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+      "alcance": "Ficha de Securitize: «Expense Ratio: 0.72%», «Withholding Tax Impact: 0.50%», «Underlying Fund Expenses: 3.34%»."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund",
+       "titulo": "Securitize · ficha de ACRED",
+       "literal": "Eligible Investors Accredited Investors",
+       "consultadaEl": "2026-12-24"
+      }
+     ],
+     "nota": "Lo coloca Securitize Markets (EE. UU.) solo a inversores acreditados. No publica qué países admite: España y el resto, sin confirmar.",
+     "notaEn": "Placed by Securitize Markets (US) with accredited investors only. It does not publish which countries are accepted: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-24"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lo coloca Securitize Markets desde EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este vehículo.",
+     "fuente": {
+      "titulo": "Securitize · ficha de ACRED",
+      "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID europeos publicados para este vehículo.",
+     "fuente": {
+      "titulo": "Securitize · ficha de ACRED",
+      "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "minimoCorto": "50.000 USD",
+    "salidaCorta": "Recompra trimestral limitada",
+    "puntos": [
+     {
+      "texto": "Gestora conocida: Apollo",
+      "fuente": {
+       "titulo": "Securitize · ficha de ACRED",
+       "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "ondo-stocks",
+    "tipo": "rendimiento",
+    "titulo": "Ondo Stocks: más de 450 acciones y ETF de EE. UU. en token, para profesionales",
+    "plataformaSlug": "ondo-finance",
+    "plataformaNombre": "Ondo Finance",
+    "categoria": "Acciones y capital privado",
+    "pais": "US",
+    "resumen": "Tokens que siguen el precio de más de 450 acciones y ETF de EE. UU., emitidos por una sociedad de las Islas Vírgenes Británicas. No son las acciones. En España y el resto del EEE, su documentación solo admite a profesionales o cualificados.",
+    "url": "https://ondo.finance/global-markets",
+    "cta": "Ver fuente",
+    "imagenAlt": "Ondo Stocks: más de 450 acciones y ETF de EE. UU. en token, para profesionales",
+    "verificadaEl": "2026-12-24",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "Sin confirmar; admite fracciones de token"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "En el EEE, clientes profesionales o inversores cualificados"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Un token que sigue el precio de la acción o del ETF; no la acción"
+     },
+     {
+      "etiqueta": "Comisión",
+      "valor": "Sin comisión al emitir y 0,05 % al reembolsar, más la diferencia de precio y la red"
+     },
+     {
+      "etiqueta": "Dividendos",
+      "valor": "Se reinvierten, tras una retención del 30 % en las empresas de EE. UU."
+     },
+     {
+      "etiqueta": "Redes",
+      "valor": "Ethereum, BSC y Solana"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Los tokens no son acciones: no dan propiedad, voto ni derecho a recibir la acción. Dependes también del emisor.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Ondo se contradice sobre los particulares del EEE: su documentación exige ser profesional o cualificado, y su web dice que desde su folleto del 11/11/2026 muchos tokens también valen para minoristas. Mientras no lo aclare, seguimos la documentación.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "El folleto lo aprobó la FMA de Liechtenstein; esa aprobación no avala el producto y la CNMV no lo supervisa.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     },
+     {
+      "texto": "Puedes perder dinero si baja la acción, si falla el emisor o si hay pausas en la negociación.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-24"
+     }
+    ],
+    "fuentesActuales": [
+     "https://ondo.finance/global-markets",
+     "https://docs.ondo.finance/ondo-global-markets/eligibility",
+     "https://docs.ondo.finance/ondo-global-markets/fees-and-taxes",
+     "https://docs.ondo.finance/ondo-global-markets/overview"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-24",
+    "descripcion": "Ondo Stocks es el catálogo de acciones y ETF de EE. UU. en token de Ondo Global Markets (BVI) Limited, sociedad de las Islas Vírgenes Británicas: más de 450 valores en Ethereum, BSC y Solana. Cada token sigue el resultado económico de su acción, con los dividendos reinvertidos tras impuestos, pero no es la acción ni da derecho a recibirla. No hay comisión al emitir y es del 0,05 % al reembolsar; además, Ondo se queda la diferencia entre su precio y el de mercado, y la red la pagas tú. Prohíbe el acceso, entre otros, a EE. UU., Canadá, Venezuela y Rusia. En el EEE su documentación exige ser cliente profesional o inversor cualificado, aunque su web dice que muchos tokens ya valen para minoristas desde el folleto del 11/11/2026. Qué se adquiere: un token que sigue el precio de una acción o de un ETF, no la acción.",
+    "fuentes": [
+     "https://ondo.finance/global-markets",
+     "https://docs.ondo.finance/ondo-global-markets/eligibility",
+     "https://docs.ondo.finance/ondo-global-markets/fees-and-taxes",
+     "https://docs.ondo.finance/ondo-global-markets/overview"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Ondo Finance (servicio de tokenización)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Ondo Global Markets (BVI) Limited, Islas Vírgenes Británicas"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Un token que sigue el precio de una acción o de un ETF, no la acción"
+     },
+     {
+      "etiqueta": "Folleto",
+      "valor": "Folleto de base de 11/11/2026 aprobado por la FMA de Liechtenstein, según Ondo"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 24/12/2026",
+      "valor": "En marcha: más de 450 valores",
+      "fechaDato": "2026-12-24",
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://docs.ondo.finance/ondo-global-markets/overview",
+      "alcance": "Documentación de Ondo: «There are currently 450+ assets available»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Sin confirmar: la página de inversión no se abre en todos los países",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://docs.ondo.finance/ondo-global-markets/overview",
+      "alcance": "Documentación de Ondo: «Fractional tokens are supported. A full token is not required to invest.» El importe mínimo no consta en las páginas leídas."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible para particulares según su documentación: solo profesionales o cualificados",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://docs.ondo.finance/ondo-global-markets/eligibility",
+      "alcance": "Documentación de Ondo: «Any Member State of the European Economic Area ”Professional Client” under MiFID II, Annex II, Section I; or “Qualified Investor” under article 2(1)(e) of Prospectus Regulation (EU) 2017/1129». Su web dice otra cosa: «making many Ondo Stocks available to both professional and retail investors, though certain Ondo Stocks are only available to professional investors.»"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Con el emisor, al momento, para quien haya completado su alta; hay pausas de mercado",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://docs.ondo.finance/ondo-global-markets/overview",
+      "alcance": "Documentación de Ondo: «Minting and burning are instant.»"
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "Sin comisión al emitir; 0,05 % al reembolsar, más la diferencia de precio y la red",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-24",
+      "fuente": "https://docs.ondo.finance/ondo-global-markets/fees-and-taxes",
+      "alcance": "Documentación de Ondo: «There is no fee to mint and a 0.05% (5bps) fee for each redemption.»"
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "US",
+      "CA",
+      "VE",
+      "RU",
+      "BY",
+      "CU",
+      "AF",
+      "KP",
+      "IR",
+      "LY",
+      "MM",
+      "SO",
+      "SS",
+      "SD",
+      "SY"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "EEE"
+       ],
+       "requisito": "Ser cliente profesional (MiFID II) o inversor cualificado y superar el alta del emisor",
+       "requisitoEn": "Be a professional client (MiFID II) or a qualified investor and pass the issuer’s onboarding"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://docs.ondo.finance/ondo-global-markets/eligibility",
+       "titulo": "Ondo · documentación de acceso · EEE",
+       "literal": "Any Member State of the European Economic Area ”Professional Client” under MiFID II, Annex II, Section I; or “Qualified Investor” under article 2(1)(e) of Prospectus Regulation (EU) 2017/1129",
+       "consultadaEl": "2026-12-24"
+      },
+      {
+       "url": "https://docs.ondo.finance/ondo-global-markets/eligibility",
+       "titulo": "Ondo · documentación de acceso · EE. UU.",
+       "literal": "United States, or any of its states, possessions, territories or federal districts*",
+       "consultadaEl": "2026-12-24"
+      },
+      {
+       "url": "https://docs.ondo.finance/ondo-global-markets/eligibility",
+       "titulo": "Ondo · documentación de acceso · países prohibidos",
+       "literal": "are prohibited from subscribing for, acquiring or redeeming Ondo Stocks",
+       "consultadaEl": "2026-12-24"
+      }
+     ],
+     "nota": "Según la documentación de Ondo, en el EEE (también en España) solo entran clientes profesionales o inversores cualificados; su web dice que muchos tokens ya valen para minoristas, sin detallar países. No se ofrece en EE. UU., Canadá ni otros países que cita. El resto, sin confirmar.",
+     "notaEn": "According to Ondo’s documentation, in the EEA (Spain included) only professional clients or qualified investors are admitted; its website says many tokens are now open to retail, without naming countries. Not offered in the US, Canada or other countries it lists. The rest, unconfirmed.",
+     "verificadaEl": "2026-12-24"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "El emisor es una sociedad de las Islas Vírgenes Británicas. La FMA de Liechtenstein aprobó su folleto, pero no supervisa el producto, y no consta en la CNMV.",
+     "fuente": {
+      "titulo": "Ondo · web de Ondo Stocks",
+      "url": "https://ondo.finance/global-markets"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Ondo dice que hay folleto de base y un KID por token; no hemos visto uno en castellano.",
+     "fuente": {
+      "titulo": "Ondo · web de Ondo Stocks",
+      "url": "https://ondo.finance/global-markets"
+     },
+     "consultadaEl": "2026-12-24"
+    },
+    "minimoCorto": "Sin confirmar",
+    "salidaCorta": "Reembolso con el emisor",
+    "puntos": [
+     {
+      "texto": "Más de 450 acciones y ETF",
+      "fuente": {
+       "titulo": "Ondo · documentación de Ondo Stocks",
+       "url": "https://docs.ondo.finance/ondo-global-markets/overview"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  }
+ ],
+ "plataformas": [
+  {
+   "slug": "stobox-rwa-terminal",
+   "nombre": "Stobox RWA Terminal",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "Base (módulo de emisión)",
+    "web": "https://www.stobox.io/terminal",
+    "aval": "Stobox Technologies Inc. (Wyoming, EE. UU.) se presenta como proveedor tecnológico no custodio: dice que no es bróker, asesor de inversión ni custodio y que la actividad regulada pasa por entidades con licencia. No hemos visto una licencia financiera propia.",
+    "nota": "Infraestructura para empresas que preparan una tokenización: organiza proyectos y documentación en una sala de datos, y su módulo Compass emite activos en Base. Abrió el 11/11/2026; el alta es gratis y la sala de datos cuesta 145 USD al mes por organización. No da acceso a ninguna inversión."
+   },
+   "fuentes": [
+    {
+     "id": "stobox-terminal",
+     "tipo": "empresa",
+     "titulo": "Stobox · RWA Terminal",
+     "url": "https://www.stobox.io/terminal",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "stobox-5010",
+     "tipo": "empresa",
+     "titulo": "Stobox · RWA Terminal 5.0.10: novedades desde el lanzamiento (15/11/2026)",
+     "url": "https://www.stobox.io/blog/stobox-rwa-terminal-5-0-10-whats-new",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "stobox-abierto",
+     "tipo": "empresa",
+     "titulo": "Stobox · Stobox RWA Terminal is open (12/11/2026)",
+     "url": "https://www.stobox.io/blog/stobox-rwa-terminal-is-open",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "stobox-precios",
+     "tipo": "empresa",
+     "titulo": "Stobox · Precios",
+     "url": "https://www.stobox.io/pricing",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "stobox-about",
+     "tipo": "empresa",
+     "titulo": "Stobox · Quiénes somos",
+     "url": "https://www.stobox.io/about",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "stobox-faq",
+     "tipo": "empresa",
+     "titulo": "Stobox · Preguntas frecuentes",
+     "url": "https://www.stobox.io/faq",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "stobox-terminal": [
+     "The\\ data\\ room\\ opens\\ with\\ the\\ Terminal\\ subscription,\\ \\$145\\ per\\ organization\\ per\\ month\\."
+    ],
+    "stobox-5010": [
+     "Stobox\\ RWA\\ Terminal\\ opened\\ at\\ app\\.stobox\\.io\\ on\\ 11\\ November\\ 2026\\."
+    ],
+    "stobox-abierto": [
+     "Compass\\ issues\\ tokens\\ today\\.",
+     "holding\\ STBU\\ by\\ itself\\ gives\\ you\\ nothing,\\ no\\ income\\ and\\ no\\ status\\."
+    ],
+    "stobox-precios": [
+     "\\$145",
+     "per\\ organization,\\ a\\ month"
+    ],
+    "stobox-about": [
+     "Stobox\\ Technologies\\ Inc\\.,\\ incorporated\\ in\\ Wyoming,\\ United\\ States\\.",
+     "Not\\ a\\ broker\\-dealer,\\ investment\\ adviser,\\ custodian\\ or\\ law\\ firm\\.\\ Regulated\\ activity\\ runs\\ through\\ licensed\\ firms\\."
+    ],
+    "stobox-faq": [
+     "Stobox\\ is\\ a\\ non\\-custodial\\ technology\\ provider\\.",
+     "Issuance\\ runs\\ primarily\\ on\\ Base,\\ an\\ Ethereum\\ Layer\\-2"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Stobox cuenta que su RWA Terminal abrió el 11/11/2026 en app.stobox.io y ya va por la versión 5.0.10: organización, proyectos, sala de datos y el módulo Compass, que emite tokens sobre todo en Base. El alta es gratis; la sala de datos cuesta 145 USD al mes por organización.",
+     "fuentes": [
+      "stobox-terminal",
+      "stobox-5010",
+      "stobox-abierto",
+      "stobox-precios",
+      "stobox-faq"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Stobox Technologies Inc. (Wyoming, EE. UU.) dice que no es bróker, asesor de inversión ni custodio, y que la actividad regulada la hacen entidades con licencia. En las páginas leídas no cita una licencia financiera propia.",
+     "fuentes": [
+      "stobox-about",
+      "stobox-faq"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es un servicio para empresas que quieren tokenizar un activo: no ofrece una inversión ni una forma de comprar activos desde esta ficha. El acceso desde España para invertir no está confirmado.",
+     "fuentes": [
+      "stobox-terminal",
+      "stobox-precios"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es software para emisores (proyectos, sala de datos y emisión), no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.",
+      "fuentes": [
+       "stobox-terminal",
+       "stobox-abierto"
+      ]
+     },
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "Stobox se presenta como proveedor tecnológico no custodio y dice no ser bróker ni asesor: no hemos verificado ninguna licencia financiera propia.",
+      "fuentes": [
+       "stobox-about",
+       "stobox-faq"
+      ]
+     },
+     {
+      "codigo": "token_propio",
+      "detalle": "Stobox usa su propio token, STBU, para pagar servicios; según Stobox, tenerlo no da ingresos ni derechos. RWAdar no lo trata como oferta.",
+      "fuentes": [
+       "stobox-abierto"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "fairmint",
+   "nombre": "Fairmint",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "Varias (según el proyecto)",
+    "web": "https://www.fairmint.com/",
+    "aval": "Fairmint se presenta como agente de transferencias registrado en la SEC desde 2023. El registro de EDGAR no se dejó leer hoy (respondió 403), así que no lo hemos comprobado. La propia Fairmint aclara que ese registro no es un respaldo de la SEC.",
+    "nota": "Infraestructura para emisores de EE. UU.: lleva en cadena el registro de accionistas de una empresa y administra sus transferencias, con el formato abierto Open Cap Table. No es una oferta ni una plataforma para invertir."
+   },
+   "fuentes": [
+    {
+     "id": "fairmint-web",
+     "tipo": "empresa",
+     "titulo": "Fairmint · web",
+     "url": "https://www.fairmint.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "fairmint-web": [
+     "Fairmint\\ is\\ an\\ SEC\\-registered\\ transfer\\ agent\\ operating\\ that\\ record\\ onchain\\.",
+     "\\*\\ Registration\\ as\\ a\\ transfer\\ agent\\ is\\ not\\ an\\ endorsement\\ of\\ Fairmint\\ by\\ the\\ Commission\\.",
+     "Registered\\ to\\ the\\ SEC\\ since\\ 2023"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Fairmint cuenta en su web que lleva en cadena el registro oficial de accionistas de empresas emisoras, con el formato abierto Open Cap Table, como base para emitir, transmitir y financiar acciones.",
+     "fuentes": [
+      "fairmint-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Fairmint dice ser agente de transferencias registrado en la SEC desde 2023. El registro público de la SEC (EDGAR) respondió 403 a una lectura normal hoy: no lo hemos comprobado. Ese registro no la convierte en bolsa, bróker ni custodio.",
+     "fuentes": [
+      "fairmint-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es un servicio para empresas que llevan su registro de accionistas: no vende acciones ni abre una vía de inversión. El acceso desde España para invertir no está confirmado.",
+     "fuentes": [
+      "fairmint-web"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es infraestructura para emisores (registro de accionistas y transferencias), no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.",
+      "fuentes": [
+       "fairmint-web"
+      ]
+     },
+     {
+      "codigo": "registro_no_es_aval",
+      "detalle": "La propia Fairmint aclara que su registro como agente de transferencias no es un respaldo de la SEC ni un aval de ninguna emisión.",
+      "fuentes": [
+       "fairmint-web"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "rcm-protocol-xmaquina",
+   "nombre": "Robotics Capital Markets (RCM)",
+   "publica": {
+    "categoria_slug": "acciones-y-capital-privado",
+    "region_slug": "global",
+    "actor": "Emisor",
+    "acceso": "Acreditado",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://rcm.xmaquina.io/",
+    "aval": "El emisor de las notas es Humanoid Holdings Ltd.; XMAQUINA Foundation no es emisor ni garante. Según su propio aviso, el emisor no tiene licencia ni supervisión en las Islas Vírgenes Británicas ni en otro país, y su documentación no la ha aprobado ningún supervisor.",
+    "nota": "Portal de notas tokenizadas para profesionales elegibles con exposición económica a empresas de robótica de su cartera. Las notas son deuda subordinada y sin garantía del emisor, no acciones, sin reembolso ordinario ni mercado secundario asegurado. No está abierto a EE. UU.; desde España, sin confirmar."
+   },
+   "fuentes": [
+    {
+     "id": "rcm-portal",
+     "tipo": "empresa",
+     "titulo": "Robotics Capital Markets · portal del programa de notas",
+     "url": "https://rcm.xmaquina.io/",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "rcm-terminos",
+     "tipo": "empresa",
+     "titulo": "Robotics Capital Markets · términos de uso",
+     "url": "https://rcm.xmaquina.io/legal/terms",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "rcm-restricciones",
+     "tipo": "empresa",
+     "titulo": "Robotics Capital Markets · jurisdicciones restringidas",
+     "url": "https://rcm.xmaquina.io/legal/restricted-jurisdictions",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "rcm-aviso",
+     "tipo": "empresa",
+     "titulo": "Robotics Capital Markets · aviso sobre los RCM Note Tokens",
+     "url": "https://rcm.xmaquina.io/legal/rcm-token-disclaimer",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "rcm-portal": [
+     "Robotics\\ Capital\\ Markets",
+     "Notes\\ are\\ not\\ shares\\ in\\ any\\ referenced\\ Portfolio\\ Company\\ and\\ do\\ not\\ provide\\ ownership\\ or\\ shareholder\\ rights\\ in\\ that\\ company\\."
+    ],
+    "rcm-terminos": [
+     "Humanoid\\ Holdings\\ Ltd\\."
+    ],
+    "rcm-restricciones": [
+     "The\\ offering\\ materials\\ are\\ unavailable\\ to\\ U\\.S\\.\\ persons\\ and\\ to\\ anyone\\ resident\\ or\\ located\\ in\\ the\\ United\\ States\\."
+    ],
+    "rcm-aviso": [
+     "The\\ Notes,\\ represented\\ by\\ RCM\\ Note\\ Tokens,\\ are\\ issued\\ solely\\ by\\ Humanoid\\ Holdings\\ Ltd\\.\\ XMAQUINA\\ Foundation\\ does\\ not\\ assume\\ any\\ of\\ the\\ issuer’s\\ obligations\\.",
+     "The\\ issuer\\ is\\ not\\ licensed,\\ registered\\ or\\ supervised\\ as\\ an\\ investment\\ business,\\ collective\\ investment\\ scheme,\\ deposit\\-taker\\ or\\ virtual\\-asset\\ service\\ provider\\ in\\ the\\ British\\ Virgin\\ Islands\\ or\\ in\\ any\\ other\\ jurisdiction\\.",
+     "Primary\\ issuance\\ is\\ available\\ only\\ to\\ eligible\\ investors\\ outside\\ Restricted\\ Jurisdictions\\ as\\ specified\\ in\\ the\\ Offering\\ Documentation,\\ who\\ are\\ professional\\ client,\\ qualified\\ investor,\\ institutional\\ investor,\\ accredited\\ or\\ professional\\ investor",
+     "Holders\\ of\\ RCM\\ Note\\ Tokens\\ do\\ not\\ have\\ an\\ ordinary\\ redemption\\ right\\ or\\ a\\ right\\ to\\ require\\ redemption,\\ repurchase\\ or\\ cash\\ settlement\\ at\\ their\\ discretion\\."
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "El portal de Robotics Capital Markets publica un programa de notas tokenizadas (RCM Note Tokens) ligadas a posiciones en empresas de su cartera, solo para profesionales elegibles. No hemos visto una serie abierta con plazo, mínimo y cupo confirmados.",
+     "fuentes": [
+      "rcm-portal",
+      "rcm-aviso"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "El emisor, Humanoid Holdings Ltd., dice que no tiene licencia, registro ni supervisión como negocio de inversión, fondo, depositario o proveedor de activos virtuales, ni en las Islas Vírgenes Británicas ni en otro país. XMAQUINA Foundation no es emisor ni garante.",
+     "fuentes": [
+      "rcm-aviso",
+      "rcm-terminos"
+     ]
+    },
+    "acceso": {
+     "estado": "confirmado_condicionado",
+     "detalle": "Solo para inversores profesionales, cualificados, institucionales o acreditados fuera de las jurisdicciones restringidas; no para EE. UU. Que EE. UU. esté excluido no significa que España esté admitida: sin confirmar.",
+     "fuentes": [
+      "rcm-aviso",
+      "rcm-restricciones"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "solo_profesionales",
+      "detalle": "La emisión es solo para profesionales elegibles fuera de las jurisdicciones restringidas: no es para particulares.",
+      "fuentes": [
+       "rcm-aviso"
+      ]
+     },
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "El emisor declara que no tiene licencia ni supervisión en ningún país y que ningún supervisor ha aprobado la documentación.",
+      "fuentes": [
+       "rcm-aviso"
+      ]
+     },
+     {
+      "codigo": "no_son_acciones",
+      "detalle": "Las notas no son acciones de las empresas de robótica: no dan propiedad, voto ni dividendos, y no tienen reembolso ordinario ni mercado secundario asegurado.",
+      "fuentes": [
+       "rcm-portal",
+       "rcm-aviso"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "onyze",
+   "nombre": "Onyze",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "espana",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "No la publica",
+    "web": "https://www.onyze.com/",
+    "aval": "Onyze Digital Assets S.L. dice en su web que la regulan la ley andorrana de activos digitales y el régimen español de registro de valores (ERIR). El 15/12/2026 anunció la autorización MiCA de la CNMV, pero, según ella misma, no puede prestar esos servicios hasta completar su inscripción.",
+    "nota": "Tecnología española de custodia de activos digitales para bancos, gestoras y fintech: guarda las claves y da soporte a emisiones de valores tokenizados. Según su web, custodia más de 650 millones de euros y ha participado en más de 25 emisiones. No vende inversiones a particulares."
+   },
+   "fuentes": [
+    {
+     "id": "onyze-web",
+     "tipo": "empresa",
+     "titulo": "Onyze · web",
+     "url": "https://www.onyze.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "onyze-legal",
+     "tipo": "empresa",
+     "titulo": "Onyze · información legal",
+     "url": "https://www.onyze.com/es/legal",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "onyze-noticia",
+     "tipo": "prensa",
+     "titulo": "BitDiario · Onyze anuncia la autorización MiCA de la CNMV (17/12/2026)",
+     "url": "https://bitdiario.com/anuncio-autorizacion-mica-onyze-cnmv-espana-17-diciembre-2026/",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "onyze-web": [
+     "\\+650M€\\ AuC",
+     "\\+25\\ tokenized\\ issues",
+     "We\\ are\\ regulated\\ by\\ the\\ Llei\\ de\\ Actius\\ Digitals\\ and\\ ERIR,\\ among\\ other\\ regulations\\."
+    ],
+    "onyze-legal": [
+     "Onyze\\ Digital\\ Assets\\ S\\.L\\."
+    ],
+    "onyze-noticia": [
+     "la\\ empresa\\ podrá\\ empezar\\ a\\ prestar\\ los\\ servicios\\ autorizados\\ cuando\\ se\\ completen\\ los\\ trámites\\ societarios\\ y\\ administrativos\\ pendientes\\ y\\ las\\ formalidades\\ de\\ inscripción"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web presenta custodia propia de claves, gestión de wallets y soporte a emisiones tokenizadas para bancos, gestoras y fintech; dice sumar más de 650 millones de euros en custodia y más de 25 emisiones. Son cifras de la empresa.",
+     "fuentes": [
+      "onyze-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Onyze anunció el 15/12/2026 la autorización MiCA de la CNMV para custodia, ejecución, recepción y transmisión de órdenes y transferencias. Según su propio texto, falta completar la inscripción: hasta verla en el registro no la damos por operativa.",
+     "fuentes": [
+      "onyze-noticia",
+      "onyze-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es un servicio para entidades financieras y empresas: no hay alta para que un particular invierta desde esta ficha.",
+     "fuentes": [
+      "onyze-web",
+      "onyze-legal"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "autorizacion_en_tramite",
+      "detalle": "La autorización MiCA está anunciada por la empresa y pendiente de inscripción: no la trates todavía como un proveedor operativo.",
+      "fuentes": [
+       "onyze-noticia"
+      ]
+     },
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es tecnología para bancos, gestoras y empresas, no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.",
+      "fuentes": [
+       "onyze-web"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "dinari",
+   "nombre": "Dinari",
+   "publica": {
+    "categoria_slug": "acciones-y-capital-privado",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Empresas",
+    "ticket": "No aplica",
+    "cadenas": "Varias",
+    "web": "https://dinari.com/",
+    "aval": "Dinari, Inc. (EE. UU.) dice que compra las acciones y las guarda en una cuenta de valores, y que el cumplimiento se aplica en cada token. En las páginas leídas hoy no cita un número de licencia, y no lo hemos comprobado en un registro oficial.",
+    "nota": "Acciones y ETF de EE. UU. tokenizados (dShares), con más de 700 valores según su web. Vende la tecnología a otras plataformas, que son las que atienden al cliente final. Dice estar en 92 jurisdicciones, pero no publica la lista en su web: España, sin confirmar."
+   },
+   "fuentes": [
+    {
+     "id": "dinari-web",
+     "tipo": "empresa",
+     "titulo": "Dinari · web",
+     "url": "https://dinari.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "dinari-docs",
+     "tipo": "documento_tecnico",
+     "titulo": "Dinari · documentación para integradores",
+     "url": "https://docs.dinari.com/",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "dinari-restricciones",
+     "tipo": "documento_legal",
+     "titulo": "Dinari · países y sectores no admitidos",
+     "url": "https://docs.dinari.com/docs/restrictions",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "dinari-web": [
+     "dShares\\ are\\ available\\ in\\ 92\\ jurisdictions\\ including\\ the\\ U\\.S\\.",
+     "Dinari\\ acquires\\ the\\ underlying\\ securities\\ in\\ a\\ custodial\\ brokerage\\ account",
+     "Dividends\\ are\\ paid\\ in\\ USD\\+\\ stablecoin\\ on\\ the\\ issuer’s\\ schedule\\."
+    ],
+    "dinari-docs": [
+     "Dinari\\ is\\ infrastructure\\ for\\ tokenized\\ real\\-world\\ assets\\.",
+     "blockchain\\ tokens\\ backed\\ 1:1\\ by\\ real\\ securities,\\ mostly\\ U\\.S\\.\\ equities"
+    ],
+    "dinari-restricciones": [
+     "Unsupported\\ Countries",
+     "Croatia",
+     "Slovenia",
+     "Canada"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web y su documentación describen un servicio en marcha: tokens respaldados uno a uno por acciones y ETF, que se crean o se queman cuando la operación se liquida en una cuenta de valores real. Los dividendos se pagan en su moneda estable USD+.",
+     "fuentes": [
+      "dinari-web",
+      "dinari-docs"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_verificable",
+     "detalle": "Dinari habla de cumplimiento y de una cuenta de valores custodiada, pero las páginas leídas hoy no dan un número de licencia ni el nombre de la entidad regulada que ejecuta las órdenes.",
+     "fuentes": [
+      "dinari-web",
+      "dinari-docs"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Dice operar en 92 jurisdicciones a través de socios. Su documentación excluye Canadá y, entre otros, a Croacia y Eslovenia, que son de la UE. España no aparece ni admitida ni excluida: sin confirmar.",
+     "fuentes": [
+      "dinari-web",
+      "dinari-restricciones"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "proveedor_no_emisor",
+      "detalle": "Dinari trabaja con otras plataformas: las condiciones, el mínimo y el país admitido los fija la que te atienda.",
+      "fuentes": [
+       "dinari-web",
+       "dinari-docs"
+      ]
+     },
+     {
+      "codigo": "acceso_no_confirmado",
+      "detalle": "Que diga 92 jurisdicciones no confirma que esté disponible en España: no hemos visto la lista.",
+      "fuentes": [
+       "dinari-web"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "kinexys-digital-assets",
+   "nombre": "Kinexys Digital Assets (J.P. Morgan)",
+   "publica": {
+    "categoria_slug": "infraestructura",
+    "region_slug": "ee-uu",
+    "actor": "Infraestructura",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "Red propia y cadenas públicas",
+    "web": "https://www.jpmorgan.com/kinexys/digital-assets",
+    "aval": "Es la plataforma de cadena de bloques del banco estadounidense J.P. Morgan. Que el banco esté supervisado no avala los activos que otras entidades emitan con esta tecnología: cada fondo o bono tiene su emisor y su documentación.",
+    "nota": "Plataforma de J.P. Morgan para que bancos, gestoras e infraestructuras de mercado creen, muevan y liquiden activos tokenizados. Dice haber dado soporte a la emisión de fondos monetarios tokenizados en una cadena pública. No está abierta a particulares."
+   },
+   "fuentes": [
+    {
+     "id": "kinexys-da",
+     "tipo": "empresa",
+     "titulo": "J.P. Morgan · Kinexys Digital Assets",
+     "url": "https://www.jpmorgan.com/kinexys/digital-assets",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "kinexys-web",
+     "tipo": "empresa",
+     "titulo": "J.P. Morgan · Kinexys",
+     "url": "https://www.jpmorgan.com/kinexys/index",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "kinexys-da": [
+     "Kinexys\\ Digital\\ Assets\\ has\\ supported\\ the\\ issuance\\ of\\ tokenized\\ assets,\\ such\\ as\\ money\\ market\\ funds,\\ to\\ allow\\ for\\ on\\-chain\\ subscriptions,\\ redemptions\\ and\\ transfers\\ on\\ public\\ blockchain\\."
+    ],
+    "kinexys-web": [
+     "MOVE,\\ PROGRAM\\ \\&\\ SETTLE\\ MONEY"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "J.P. Morgan ofrece Kinexys Digital Assets como plataforma de tokenización para varios tipos de activo y cuenta que ha dado soporte a fondos monetarios tokenizados con suscripciones, reembolsos y traspasos en una cadena pública.",
+     "fuentes": [
+      "kinexys-da",
+      "kinexys-web"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "La presta un banco, J.P. Morgan. Las páginas leídas no detallan una licencia propia de la plataforma: la autorización que importa es la de cada emisor y la de cada producto.",
+     "fuentes": [
+      "kinexys-da",
+      "kinexys-web"
+     ]
+    },
+    "acceso": {
+     "estado": "no_aplica_plataforma",
+     "detalle": "Es para bancos, entidades financieras, empresas web3 e infraestructuras de mercado, que contactan con el banco. No hay alta ni mínimo para particulares, tampoco desde España.",
+     "fuentes": [
+      "kinexys-da"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "infraestructura_b2b",
+      "detalle": "Es infraestructura para instituciones, no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.",
+      "fuentes": [
+       "kinexys-da"
+      ]
+     },
+     {
+      "codigo": "registro_no_es_aval",
+      "detalle": "Que la tecnología sea de un gran banco no asegura el capital ni la calidad de los activos que otros emitan con ella.",
+      "fuentes": [
+       "kinexys-da",
+       "kinexys-web"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "slug": "clearpool",
+   "nombre": "Clearpool",
+   "publica": {
+    "categoria_slug": "credito-privado",
+    "region_slug": "global",
+    "actor": "Marketplace",
+    "acceso": "Institucional",
+    "ticket": "No aplica",
+    "cadenas": "Ethereum, Optimism, Base, Arbitrum, Mantle, Plume",
+    "web": "https://clearpool.finance/",
+    "aval": "En las páginas leídas hoy no declara ninguna licencia financiera ni supervisor. Cita a Hex Trust como socio de custodia, y su propia web aclara que la información no es una oferta en ningún país.",
+    "nota": "Mercado de crédito en cadena: empresas de trading, fintech y pagos piden prestado y otros aportan el dinero en bóvedas. Su web da 965 millones de dólares prestados desde 2021 y 30 millones depositados ahora. Tiene token propio (CLEAR), que RWAdar no trata como oferta."
+   },
+   "fuentes": [
+    {
+     "id": "clearpool-web",
+     "tipo": "empresa",
+     "titulo": "Clearpool · web",
+     "url": "https://clearpool.finance/",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "clearpool-docs",
+     "tipo": "documento_tecnico",
+     "titulo": "Clearpool · documentación",
+     "url": "https://docs.clearpool.finance/",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    },
+    {
+     "id": "clearpool-paises",
+     "tipo": "documento_legal",
+     "titulo": "Clearpool · países restringidos",
+     "url": "https://docs.clearpool.finance/terms-and-conditions/restricted-countries",
+     "primaria": true,
+     "consultadaEl": "2026-12-24"
+    }
+   ],
+   "fuentesCompartidas": [],
+   "comprobaciones": {
+    "clearpool-web": [
+     "\\$965M",
+     "TOTAL\\ LOANS\\ ORIGINATED",
+     "\\$30M",
+     "does\\ not\\ constitute\\ an\\ offer\\ to\\ buy\\ or\\ sell"
+    ],
+    "clearpool-docs": [
+     "Credit\\ vaults:\\ the\\ core\\ marketplace,\\ lending\\ to\\ vetted\\ institutions\\ such\\ as\\ trading\\ firms,\\ fintechs\\ and\\ payments\\ companies",
+     "In\\ strategic\\ partnership\\ with\\ Hex\\ Trust"
+    ],
+    "clearpool-paises": [
+     "Nationals\\ and\\ residents\\ of\\ the\\ following\\ countries\\ are\\ restricted\\ from\\ using\\ the\\ Clearpool\\ app:"
+    ]
+   },
+   "radar": {
+    "estadoOperativo": {
+     "estado": "observada",
+     "detalle": "Su web muestra 965 millones de dólares prestados en total, 30 millones depositados y 10 millones en intereses pagados. Prepara su llegada al XRP Ledger, que todavía no está abierta. Son cifras de la plataforma.",
+     "fuentes": [
+      "clearpool-web",
+      "clearpool-docs"
+     ]
+    },
+    "licenciaRegistro": {
+     "estado": "sin_registro_declarado",
+     "detalle": "Ni la web ni la documentación leídas hoy citan una licencia financiera propia. La custodia con licencia que menciona es la de su socio, Hex Trust.",
+     "fuentes": [
+      "clearpool-web",
+      "clearpool-docs"
+     ]
+    },
+    "acceso": {
+     "estado": "no_verificable",
+     "detalle": "Publica una lista de países restringidos en la que no figura España, pero no estar excluido no significa que esté admitida: sin confirmar. Algunas vías exigen verificar la identidad y ser una contraparte regulada.",
+     "fuentes": [
+      "clearpool-paises",
+      "clearpool-docs"
+     ]
+    },
+    "alertasCriticas": [
+     {
+      "codigo": "riesgo_alto",
+      "detalle": "Es crédito a empresas sin una garantía pública: si un prestatario no paga, quien aportó el dinero puede perderlo.",
+      "fuentes": [
+       "clearpool-docs"
+      ]
+     },
+     {
+      "codigo": "sin_licencia_declarada",
+      "detalle": "No hemos visto una licencia financiera propia en sus páginas: comprueba quién responde antes de aportar dinero.",
+      "fuentes": [
+       "clearpool-web",
+       "clearpool-docs"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "retiradas": [
+  {
+   "slug": "touchstone-d-square-shin-sapporo",
+   "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+   "literales": [
+    "2026年12月14日（月）から2026年12月23日（水）"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:58:24Z",
+    "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+    "sha256": "a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05"
+   },
+   "motivo": "Su plazo de solicitudes terminó el 23/12/2026, según el registro oficial (EDINET), leído hoy: la ficha valía hasta ese día y no se re-fecha. No se dice que se haya agotado."
+  },
+  {
+   "slug": "bondea-laisves-59-tramo-ii",
+   "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+   "literales": [
+    "Funding has been raised",
+    "Raised: 1 580 000 € Goal: 1 580 000 €"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-24T08:59:14Z",
+    "archivo": "fuentes/ret-bondea-laisves59.txt",
+    "sha256": "17ad91c66973ec07f3da0d5e3e5a1c6662800bba9730d66280d7756a7232803b"
+   },
+   "motivo": "El segundo tramo de Laisvės 59 reunió todo su importe (1.580.000 € de 1.580.000 €) y su página dice «Funding has been raised»: ya no se puede entrar."
+  }
+ ],
+ "cierres": {},
+ "cambiosRadar": {},
+ "descartes": {
+  "landhive-madrid": "LANDHIVE Madrid (Puerta del Ángel): suscrita del 20/10 al 12/11/2026, cerrada. No es una oferta y no se publica su proyección.",
+  "schroders-em-centrifuge": "Schroders EM (vehículo de Centrifuge): solo profesionales fuera de EE. UU. y sin una ficha propia de contratación leída.",
+  "coinbase-tokens-acciones": "Tokens de acciones de Coinbase: el documento deja sin confirmar países y coste.",
+  "paxg-xaut": "PAXG y XAUT: el documento deja el acceso sin confirmar en los seis países; PAX Gold ya está en el radar como plataforma.",
+  "buidl-ustb-usyc-jltxx-sweep-wtgxx": "Fondos solo para elegibles con mínimos sin confirmar: el documento pide no publicarlos. BUIDL ya tiene ficha.",
+  "psfp-urbanitae-wecity-civislend-crowpire": "Financiación participativa regulada que no está tokenizada: no va en el catálogo; se explica aparte en la web.",
+  "liqi-creditos-empresas": "Sigue vencida y sin cifras: su web respondió 403 en las últimas lecturas y no se elude.",
+  "mtbill": "midas.app respondió 403 en las últimas lecturas. No se elude: sigue vencida y sin cifras."
+ },
+ "textosEn": {
+  "Acciones y ETF de EE. UU. tokenizados (dShares), con más de 700 valores según su web. Vende la tecnología a otras plataformas, que son las que atienden al cliente final. Dice estar en 92 jurisdicciones, pero no publica la lista en su web: España, sin confirmar.": "Tokenised US shares and ETFs (dShares), with over 700 securities according to its website. It sells the technology to other platforms, which serve the end customer. It says it is available in 92 jurisdictions but does not publish the list on its website: Spain, unconfirmed.",
+  "Dice operar en 92 jurisdicciones a través de socios. Su documentación excluye Canadá y, entre otros, a Croacia y Eslovenia, que son de la UE. España no aparece ni admitida ni excluida: sin confirmar.": "It says it operates in 92 jurisdictions through partners. Its documentation excludes Canada and, among others, Croatia and Slovenia, which are in the EU. Spain is listed neither as accepted nor as excluded: unconfirmed.",
+  "Dinari habla de cumplimiento y de una cuenta de valores custodiada, pero las páginas leídas hoy no dan un número de licencia ni el nombre de la entidad regulada que ejecuta las órdenes.": "Dinari refers to compliance and a custodial brokerage account, but the pages read today give no licence number or name of the regulated entity that executes the orders.",
+  "Dinari trabaja con otras plataformas: las condiciones, el mínimo y el país admitido los fija la que te atienda.": "Dinari works with other platforms: the terms, minimum and accepted countries are set by the one that serves you.",
+  "Dinari, Inc. (EE. UU.) dice que compra las acciones y las guarda en una cuenta de valores, y que el cumplimiento se aplica en cada token. En las páginas leídas hoy no cita un número de licencia, y no lo hemos comprobado en un registro oficial.": "Dinari, Inc. (US) says it buys the shares and holds them in a brokerage account, and that compliance is enforced in each token. In the pages read today it cites no licence number, and we have not checked it in an official register.",
+  "El emisor de las notas es Humanoid Holdings Ltd.; XMAQUINA Foundation no es emisor ni garante. Según su propio aviso, el emisor no tiene licencia ni supervisión en las Islas Vírgenes Británicas ni en otro país, y su documentación no la ha aprobado ningún supervisor.": "The notes are issued by Humanoid Holdings Ltd.; XMAQUINA Foundation is neither issuer nor guarantor. According to its own disclaimer, the issuer is not licensed or supervised in the British Virgin Islands or elsewhere, and no supervisor has approved its documentation.",
+  "El emisor declara que no tiene licencia ni supervisión en ningún país y que ningún supervisor ha aprobado la documentación.": "The issuer states that it is not licensed or supervised anywhere and that no supervisor has approved the documentation.",
+  "El emisor, Humanoid Holdings Ltd., dice que no tiene licencia, registro ni supervisión como negocio de inversión, fondo, depositario o proveedor de activos virtuales, ni en las Islas Vírgenes Británicas ni en otro país. XMAQUINA Foundation no es emisor ni garante.": "The issuer, Humanoid Holdings Ltd., says it is not licensed, registered or supervised as an investment business, fund, deposit-taker or virtual asset provider, in the British Virgin Islands or anywhere else. XMAQUINA Foundation is neither issuer nor guarantor.",
+  "El portal de Robotics Capital Markets publica un programa de notas tokenizadas (RCM Note Tokens) ligadas a posiciones en empresas de su cartera, solo para profesionales elegibles. No hemos visto una serie abierta con plazo, mínimo y cupo confirmados.": "The Robotics Capital Markets portal publishes a programme of tokenised notes (RCM Note Tokens) linked to positions in portfolio companies, for eligible professionals only. We have not seen an open series with confirmed dates, minimum and allocation.",
+  "El registro MiCA de la ESMA la incluye como proveedor de servicios de criptoactivos autorizado por la AMF francesa desde el 23/10/2025: custodia, transferencia y ejecución de órdenes, también en España.": "ESMA’s MiCA register lists it as a crypto-asset service provider authorised by the French AMF since 23/10/2025: custody, transfer and order execution, in Spain too.",
+  "El registro de la FSA de Japón (al 30/11/2026) inscribe a Tokai Tokyo Securities como intermediario financiero con el n.º 140 de la Oficina de Finanzas de Tokai, desde el 01/04/2010.": "The register of Japan's FSA (as of 30/11/2026) lists Tokai Tokyo Securities as a financial instruments business operator under no. 140 of the Tokai Local Finance Bureau, since 01/04/2010.",
+  "El registro público de VARA da a Stake RWA FZE licencia activa VL/26/11/001, del 09/11/2026, para intermediación (broker-dealer) y para emitir activos virtuales de categoría 1, limitada a los respaldados por inmuebles.": "VARA’s public register gives Stake RWA FZE an active licence VL/26/11/001, dated 09/11/2026, for broker-dealer services and category 1 virtual asset issuance, limited to those backed by real estate.",
+  "En las páginas leídas hoy no declara ninguna licencia financiera ni supervisor. Cita a Hex Trust como socio de custodia, y su propia web aclara que la información no es una oferta en ningún país.": "In the pages read today it declares no financial licence or supervisor. It names Hex Trust as its custody partner, and its own website notes that the information is not an offer in any country.",
+  "Es crédito a empresas sin una garantía pública: si un prestatario no paga, quien aportó el dinero puede perderlo.": "It is lending to companies with no public guarantee: if a borrower does not repay, those who supplied the money can lose it.",
+  "Es infraestructura para emisores (registro de accionistas y transferencias), no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.": "It is infrastructure for issuers (shareholder register and transfers), not an investment platform: RWAdar lists no offer here.",
+  "Es infraestructura para instituciones, no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.": "It is infrastructure for institutions, not an investment platform: RWAdar lists no offer here.",
+  "Es la plataforma de cadena de bloques del banco estadounidense J.P. Morgan. Que el banco esté supervisado no avala los activos que otras entidades emitan con esta tecnología: cada fondo o bono tiene su emisor y su documentación.": "This is the blockchain platform of the US bank J.P. Morgan. The bank being supervised does not endorse the assets that other entities issue with this technology: each fund or bond has its own issuer and documentation.",
+  "Es para bancos, entidades financieras, empresas web3 e infraestructuras de mercado, que contactan con el banco. No hay alta ni mínimo para particulares, tampoco desde España.": "It is for banks, financial institutions, web3 companies and market infrastructures, which contact the bank. There is no sign-up or minimum for individuals, in Spain or elsewhere.",
+  "Es software para emisores (proyectos, sala de datos y emisión), no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.": "It is software for issuers (projects, data room and issuance), not an investment platform: RWAdar lists no offer here.",
+  "Es tecnología para bancos, gestoras y empresas, no una plataforma para invertir: RWAdar no recoge aquí ninguna oferta.": "It is technology for banks, asset managers and companies, not an investment platform: RWAdar lists no offer here.",
+  "Es un servicio para empresas que llevan su registro de accionistas: no vende acciones ni abre una vía de inversión. El acceso desde España para invertir no está confirmado.": "It is a service for companies that keep their shareholder register: it sells no shares and opens no route to invest. Access from Spain to invest is not confirmed.",
+  "Es un servicio para empresas que quieren tokenizar un activo: no ofrece una inversión ni una forma de comprar activos desde esta ficha. El acceso desde España para invertir no está confirmado.": "It is a service for companies that want to tokenise an asset: it offers no investment and no way to buy assets from this listing. Access from Spain to invest is not confirmed.",
+  "Es un servicio para entidades financieras y empresas: no hay alta para que un particular invierta desde esta ficha.": "It is a service for financial institutions and companies: there is no sign-up for individuals to invest from this listing.",
+  "Fairmint cuenta en su web que lleva en cadena el registro oficial de accionistas de empresas emisoras, con el formato abierto Open Cap Table, como base para emitir, transmitir y financiar acciones.": "Fairmint says on its website that it keeps issuers’ official shareholder register onchain, using the open Open Cap Table format, as the basis for issuing, transferring and financing shares.",
+  "Fairmint dice ser agente de transferencias registrado en la SEC desde 2023. El registro público de la SEC (EDGAR) respondió 403 a una lectura normal hoy: no lo hemos comprobado. Ese registro no la convierte en bolsa, bróker ni custodio.": "Fairmint says it has been an SEC-registered transfer agent since 2023. The SEC’s public register (EDGAR) returned 403 to a normal request today: we have not checked it. That registration does not make it an exchange, broker or custodian.",
+  "Fairmint se presenta como agente de transferencias registrado en la SEC desde 2023. El registro de EDGAR no se dejó leer hoy (respondió 403), así que no lo hemos comprobado. La propia Fairmint aclara que ese registro no es un respaldo de la SEC.": "Fairmint describes itself as a transfer agent registered with the SEC since 2023. The EDGAR record could not be read today (it returned 403), so we have not checked it. Fairmint itself notes that registration is not an SEC endorsement.",
+  "Infraestructura para emisores de EE. UU.: lleva en cadena el registro de accionistas de una empresa y administra sus transferencias, con el formato abierto Open Cap Table. No es una oferta ni una plataforma para invertir.": "Infrastructure for US issuers: it keeps a company’s shareholder register onchain and administers its transfers, using the open Open Cap Table format. It is not an offering or an investment platform.",
+  "Infraestructura para empresas que preparan una tokenización: organiza proyectos y documentación en una sala de datos, y su módulo Compass emite activos en Base. Abrió el 11/11/2026; el alta es gratis y la sala de datos cuesta 145 USD al mes por organización. No da acceso a ninguna inversión.": "Infrastructure for companies preparing a tokenisation: it organises projects and documents in a data room, and its Compass module issues assets on Base. It opened on 11/11/2026; registration is free and the data room costs USD 145 a month per organisation. It gives no access to any investment.",
+  "J.P. Morgan ofrece Kinexys Digital Assets como plataforma de tokenización para varios tipos de activo y cuenta que ha dado soporte a fondos monetarios tokenizados con suscripciones, reembolsos y traspasos en una cadena pública.": "J.P. Morgan offers Kinexys Digital Assets as a multi-asset tokenisation platform and says it has supported tokenised money market funds with subscriptions, redemptions and transfers on a public blockchain.",
+  "La autorización MiCA está anunciada por la empresa y pendiente de inscripción: no la trates todavía como un proveedor operativo.": "The MiCA authorisation has been announced by the company and is pending registration: do not treat it as an operational provider yet.",
+  "La bóveda PPLUS admite depósitos en USDC en Ethereum y Sui: 44,0 millones de dólares el 24/12/2026, con una capacidad de unos 100 millones; lanzada el 22/09/2026.": "The PPLUS vault accepts USDC deposits on Ethereum and Sui: 44.0 million dollars on 24/12/2026, with a capacity of about 100 million; launched on 22/09/2026.",
+  "La emisión es solo para profesionales elegibles fuera de las jurisdicciones restringidas: no es para particulares.": "Issuance is only for eligible professionals outside restricted jurisdictions: it is not for retail investors.",
+  "La inversión se hace en hausera.io con la sociedad de cada proyecto. Según el documento de emisión de su último proyecto, la sociedad emisora solo admite a quien no es inversor profesional si considera que tiene experiencia y conocimientos suficientes.": "You invest on hausera.io with the company of each project. According to the issue document of its latest project, the issuer only admits non-professional investors if it considers they have enough experience and knowledge.",
+  "La lista de la FINMA de bancos y casas de valores autorizados (PDF con fecha 24/12/2026) incluye a AMINA Bank AG, de Zug, como banco. La licencia es del banco, no un aval de cada fondo que distribuye.": "FINMA’s list of authorised banks and securities firms (PDF dated 24/12/2026) includes AMINA Bank AG, of Zug, as a bank. The licence belongs to the bank; it is not an endorsement of each fund it distributes.",
+  "La presta un banco, J.P. Morgan. Las páginas leídas no detallan una licencia propia de la plataforma: la autorización que importa es la de cada emisor y la de cada producto.": "It is provided by a bank, J.P. Morgan. The pages read give no separate licence for the platform: the authorisation that matters is that of each issuer and product.",
+  "La propia Fairmint aclara que su registro como agente de transferencias no es un respaldo de la SEC ni un aval de ninguna emisión.": "Fairmint itself notes that its transfer agent registration is not an SEC endorsement, nor a backing of any issuance.",
+  "Las notas no son acciones de las empresas de robótica: no dan propiedad, voto ni dividendos, y no tienen reembolso ordinario ni mercado secundario asegurado.": "The notes are not shares in the robotics companies: they give no ownership, vote or dividends, and have no ordinary redemption or guaranteed secondary market.",
+  "Mercado de crédito en cadena: empresas de trading, fintech y pagos piden prestado y otros aportan el dinero en bóvedas. Su web da 965 millones de dólares prestados desde 2021 y 30 millones depositados ahora. Tiene token propio (CLEAR), que RWAdar no trata como oferta.": "Onchain credit market: trading, fintech and payments firms borrow while others supply the money through vaults. Its website reports USD 965 million lent since 2021 and USD 30 million deposited now. It has its own token (CLEAR), which RWAdar does not treat as an offer.",
+  "Ni la web ni la documentación leídas hoy citan una licencia financiera propia. La custodia con licencia que menciona es la de su socio, Hex Trust.": "Neither the website nor the documentation read today cites a financial licence of its own. The licensed custody it mentions is that of its partner, Hex Trust.",
+  "No hemos visto una licencia financiera propia en sus páginas: comprueba quién responde antes de aportar dinero.": "We have not seen a financial licence of its own on its pages: check who is accountable before committing money.",
+  "Onyze Digital Assets S.L. dice en su web que la regulan la ley andorrana de activos digitales y el régimen español de registro de valores (ERIR). El 15/12/2026 anunció la autorización MiCA de la CNMV, pero, según ella misma, no puede prestar esos servicios hasta completar su inscripción.": "Onyze Digital Assets S.L. says on its website that it is regulated under Andorra’s digital assets law and Spain’s securities registration regime (ERIR). On 15/12/2026 it announced a MiCA authorisation from the CNMV but, by its own account, it cannot provide those services until its registration is completed.",
+  "Onyze anunció el 15/12/2026 la autorización MiCA de la CNMV para custodia, ejecución, recepción y transmisión de órdenes y transferencias. Según su propio texto, falta completar la inscripción: hasta verla en el registro no la damos por operativa.": "On 15/12/2026 Onyze announced a MiCA authorisation from the CNMV for custody, execution, reception and transmission of orders, and transfers. By its own account the registration is still to be completed: until we see it in the register we do not treat it as operational.",
+  "Plataforma de J.P. Morgan para que bancos, gestoras e infraestructuras de mercado creen, muevan y liquiden activos tokenizados. Dice haber dado soporte a la emisión de fondos monetarios tokenizados en una cadena pública. No está abierta a particulares.": "J.P. Morgan’s platform for banks, asset managers and market infrastructures to create, move and settle tokenised assets. It says it has supported the issuance of tokenised money market funds on a public blockchain. It is not open to individuals.",
+  "Portal de notas tokenizadas para profesionales elegibles con exposición económica a empresas de robótica de su cartera. Las notas son deuda subordinada y sin garantía del emisor, no acciones, sin reembolso ordinario ni mercado secundario asegurado. No está abierto a EE. UU.; desde España, sin confirmar.": "Tokenised-note portal for eligible professional investors seeking economic exposure to robotics companies in its portfolio. The notes are subordinated, unsecured debt of the issuer, not shares, with no ordinary redemption right or guaranteed secondary market. Not open to the US; from Spain, unconfirmed.",
+  "Publica una lista de países restringidos en la que no figura España, pero no estar excluido no significa que esté admitida: sin confirmar. Algunas vías exigen verificar la identidad y ser una contraparte regulada.": "It publishes a list of restricted countries that does not include Spain, but not being excluded does not mean it is accepted: unconfirmed. Some routes require identity checks and being a regulated counterparty.",
+  "Que diga 92 jurisdicciones no confirma que esté disponible en España: no hemos visto la lista.": "Saying 92 jurisdictions does not confirm it is available in Spain: we have not seen the list.",
+  "Que la tecnología sea de un gran banco no asegura el capital ni la calidad de los activos que otros emitan con ella.": "The technology coming from a large bank does not guarantee the capital or quality of the assets others issue with it.",
+  "Solo para inversores profesionales, cualificados, institucionales o acreditados fuera de las jurisdicciones restringidas; no para EE. UU. Que EE. UU. esté excluido no significa que España esté admitida: sin confirmar.": "Only for professional, qualified, institutional or accredited investors outside restricted jurisdictions; not for the US. The US exclusion does not mean Spain is admitted: unconfirmed.",
+  "Spiko dice que Spiko Smart Cash y Spiko Treasury Bills son UCITS aprobados por el regulador francés (AMF). El registro REGAFI de la ACPR muestra que Spiko Finance tiene pasaporte de libre prestación de servicios en España desde el 08/01/2026 para recibir y transmitir órdenes sobre participaciones de IIC. La CNMV tiene inscritas a SPIKO SICAV como IIC extranjera (n.º 2380, con Aldana Capital como comercializadora) y a Spiko Finance como empresa de inversión en libre prestación (n.º 5325), pero no muestra qué compartimentos de la SICAV están dados de alta en España. No llegamos a darnos de alta.": "Spiko says that Spiko Smart Cash and Spiko Treasury Bills are UCITS approved by the French regulator (AMF). The ACPR's REGAFI register shows that Spiko Finance has held a freedom-to-provide-services passport for Spain since 08/01/2026 to receive and transmit orders on units of collective investment undertakings (IIC). The CNMV has registered SPIKO SICAV as a foreign IIC (No. 2380, with Aldana Capital as distributor) and Spiko Finance as an investment firm under the freedom to provide services (No. 5325), but it does not show which sub-funds of the SICAV are registered in Spain. We did not go as far as signing up.",
+  "Stobox Technologies Inc. (Wyoming, EE. UU.) dice que no es bróker, asesor de inversión ni custodio, y que la actividad regulada la hacen entidades con licencia. En las páginas leídas no cita una licencia financiera propia.": "Stobox Technologies Inc. (Wyoming, US) says it is not a broker-dealer, investment adviser or custodian, and that regulated activity is done by licensed firms. In the pages we read it cites no financial licence of its own.",
+  "Stobox Technologies Inc. (Wyoming, EE. UU.) se presenta como proveedor tecnológico no custodio: dice que no es bróker, asesor de inversión ni custodio y que la actividad regulada pasa por entidades con licencia. No hemos visto una licencia financiera propia.": "Stobox Technologies Inc. (Wyoming, US) describes itself as a non-custodial technology provider: it says it is not a broker-dealer, investment adviser or custodian and that regulated activity runs through licensed firms. We have not seen a financial licence of its own.",
+  "Stobox cuenta que su RWA Terminal abrió el 11/11/2026 en app.stobox.io y ya va por la versión 5.0.10: organización, proyectos, sala de datos y el módulo Compass, que emite tokens sobre todo en Base. El alta es gratis; la sala de datos cuesta 145 USD al mes por organización.": "Stobox says its RWA Terminal opened on 11/11/2026 at app.stobox.io and is now at version 5.0.10: organisation, projects, data room and the Compass module, which issues tokens mainly on Base. Registration is free; the data room costs USD 145 a month per organisation.",
+  "Stobox se presenta como proveedor tecnológico no custodio y dice no ser bróker ni asesor: no hemos verificado ninguna licencia financiera propia.": "Stobox describes itself as a non-custodial technology provider and says it is not a broker-dealer or adviser: we have not verified any financial licence of its own.",
+  "Stobox usa su propio token, STBU, para pagar servicios; según Stobox, tenerlo no da ingresos ni derechos. RWAdar no lo trata como oferta.": "Stobox uses its own token, STBU, to pay for services; according to Stobox, holding it gives no income or rights. RWAdar does not treat it as an offer.",
+  "Su licencia es de Dubái (VARA) y solo cubre tokens respaldados por inmuebles; su web no dice qué países admite.": "Its licence is from Dubai (VARA) and only covers tokens backed by real estate; its website does not say which countries it accepts.",
+  "Su página de bóvedas suma 290,7 millones de dólares depositados el 24/12/2026 (la bóveda mayor, BlackOpal LiquidStone II, de cobros con tarjeta en Brasil; una marcada como llena). Desde el 30/11 BlackOpal se ofrece también en Binance Wallet y FalconX Credit llegará después.": "Its vaults page shows 290.7 million dollars deposited on 24/12/2026 (the largest vault, BlackOpal LiquidStone II, backed by card receivables in Brazil; one marked as full). Since 30/11 BlackOpal is also offered in Binance Wallet, and FalconX Credit will follow.",
+  "Su web da hoy cinco tokens como activos: USTBL (30.516.585 en circulación, valor liquidativo total de 32.808.721 USD y último precio de 1,0753 USD; en NexPlace, Bitfinex, Coinstore y XT) y, de su serie nueva, svMSTR, svTSLA, svNSDQ y USYLD, ligados a MicroStrategy, Tesla, el fondo Invesco QQQ y un fondo de renta de JPMorgan. Los demás (svNVDA, svSPY, USGRW y otros) figuran como «próximamente».": "Its website shows five tokens as live today: USTBL (30,516,585 in circulation, a total net asset value of USD 32,808,721 and a last price of USD 1.0753; on NexPlace, Bitfinex, Coinstore and XT) and, from its new series, svMSTR, svTSLA, svNSDQ and USYLD, linked to MicroStrategy, Tesla, the Invesco QQQ fund and a JPMorgan income fund. The rest (svNVDA, svSPY, USGRW and others) are shown as «coming soon».",
+  "Su web daba el 24/12/2026 precio para CUMFU/USD (105,0961 USD) y CAMFF/HKD (103,3837 HKD, de su última operación, el 24/12). Cada token es una participación del fondo, y la titularidad oficial es el registro de partícipes, fuera de la cadena.": "On 24/12/2026 its website showed prices for CUMFU/USD (USD 105.0961) and CAMFF/HKD (HKD 103.3837, from its last trade on 24/12). Each token is a share in the fund, and official ownership is the off-chain register of shareholders.",
+  "Su web lista nueve valores inmobiliarios tokenizados que ha colocado (todos con la venta cerrada) y, según el registro oficial del 20/11/2026, suscribe y coloca otro, D-Square Shin Sapporo, cuyo plazo de solicitudes fue del 14/12 al 23/12/2026.": "Its website lists nine tokenised real estate securities it has placed (all with sales closed) and, according to the official filing of 20/11/2026, it underwrites and places another one, D-Square Shin Sapporo, whose application period ran from 14/12 to 23/12/2026.",
+  "Su web muestra 965 millones de dólares prestados en total, 30 millones depositados y 10 millones en intereses pagados. Prepara su llegada al XRP Ledger, que todavía no está abierta. Son cifras de la plataforma.": "Its website shows USD 965 million lent in total, USD 30 million deposited and USD 10 million in interest paid. It is preparing its arrival on the XRP Ledger, which is not open yet. These are the platform’s own figures.",
+  "Su web muestra ya financiados todos sus proyectos, entre ellos los dos tramos de los bonos de Laisvės 59 (Vilna; el segundo reunió 1.580.000 €) y la fase VI del parque comercial de VPH en Riga: el 24/12/2026 no tenía ninguno en financiación.": "Its website shows all its projects as already funded, including the two tranches of the Laisvės 59 bonds (Vilnius; the second raised 1,580,000 €) and phase VI of the VPH retail park in Riga: on 24/12/2026 none was in funding.",
+  "Su web ofrece a bancos, fiduciarias y casas de valores programas para emitir, llevar y vender valores tokenizados, y cuenta unos 190.000 millones de yenes emitidos en oferta pública por la red ibet for Fin hasta diciembre de 2026 (cifra de BOOSTRY).": "Its website offers banks, trust banks and securities firms software to issue, keep and sell tokenised securities, and counts about 190 billion yen issued in public offerings on the ibet for Fin network up to December 2026 (BOOSTRY’s figure).",
+  "Su web presenta custodia propia de claves, gestión de wallets y soporte a emisiones tokenizadas para bancos, gestoras y fintech; dice sumar más de 650 millones de euros en custodia y más de 25 emisiones. Son cifras de la empresa.": "Its website offers in-house key custody, wallet management and support for tokenised issues for banks, asset managers and fintechs; it claims over EUR 650 million in custody and more than 25 issues. These are the company’s own figures.",
+  "Su web publica el valor liquidativo diario de la clase tokenizada del fondo monetario en dólares (105,0998 USD el 24/12/2026), sus distribuidores en Hong Kong y su cartera, sobre todo depósitos a plazo y deuda a corto plazo.": "Its website publishes the daily net asset value of the tokenised class of its US dollar money market fund (105.0998 USD on 24/12/2026), its distributors in Hong Kong and its portfolio, mostly time deposits and short-term debt.",
+  "Su web publica sus proyectos inmobiliarios con el importe y el estado de cada uno. El 24/12/2026 todos figuraban como financiados, en explotación o cerrados.": "Its website lists its real estate projects with the amount and status of each one. On 24/12/2026 all of them were shown as funded, operating or closed.",
+  "Su web y su documentación describen un servicio en marcha: tokens respaldados uno a uno por acciones y ETF, que se crean o se queman cuando la operación se liquida en una cuenta de valores real. Los dividendos se pagan en su moneda estable USD+.": "Its website and documentation describe a live service: tokens backed one to one by shares and ETFs, minted or burned once the trade settles in a real brokerage account. Dividends are paid in its USD+ stablecoin.",
+  "Tecnología española de custodia de activos digitales para bancos, gestoras y fintech: guarda las claves y da soporte a emisiones de valores tokenizados. Según su web, custodia más de 650 millones de euros y ha participado en más de 25 emisiones. No vende inversiones a particulares.": "Spanish custody technology for digital assets, aimed at banks, asset managers and fintechs: it holds the keys and supports issues of tokenised securities. According to its website, it has over EUR 650 million in custody and has taken part in more than 25 issues. It sells no investments to individuals.",
+  "Un certificado de la AMF francesa del 23/02/2026, que publica Spiko, dice que SPIKO SICAV está autorizada desde el 05/04/2024 y que SPIKO EU T-BILLS MONEY MARKET FUND es uno de sus compartimentos. Su gestora es Twenty First Capital, no Spiko, y el depositario es CACEIS Bank. La ficha pública de la AMF no se puede consultar hasta el 28/12/2026, por mantenimiento de su web. El registro REGAFI de la ACPR recoge a Spiko Finance como empresa de inversión autorizada (CIB 19183) desde el 15/12/2025. Los demás fondos de Spiko deben comprobarse uno a uno.": "A certificate from the French AMF dated 23/02/2026, published by Spiko, states that SPIKO SICAV has been authorised since 05/04/2024 and that SPIKO EU T-BILLS MONEY MARKET FUND is one of its sub-funds. Its manager is Twenty First Capital, not Spiko, and the depositary is CACEIS Bank. The AMF’s public record cannot be consulted until 28/12/2026, because its website is under maintenance. The ACPR's REGAFI register lists Spiko Finance as an authorised investment firm (CIB 19183) since 15/12/2025. The other Spiko funds must be checked one by one.",
+  "VARA le permite atender a inversores minoristas, cualificados e institucionales, con ingresos y retiradas solo en dinero fiduciario. Su web invita a comprar «wherever you are in the world», pero no dice qué países admite: no consta España.": "VARA permits it to serve retail, qualified and institutional investors, with deposits and withdrawals in fiat money only. Its website invites people to buy “wherever you are in the world”, but does not say which countries it accepts: Spain is not mentioned."
+ },
+ "textosEnOfertas": {},
+ "vigilanciaPlataformas": [
+  {
+   "entidad": "Bitget (BTGT MENA FZE, VARA)",
+   "motivo": "Licencia de VARA reconocida, pero la última comunicación del operador no confirma que opere ni catálogo RWA local."
+  },
+  {
+   "entidad": "DBS (oro físico tokenizado) y HashKey (JX/SBI)",
+   "motivo": "Sus webs respondieron 403 el 24/12/2026. No se elude: sus fichas valen hasta hoy y no se pueden re-fechar."
+  },
+  {
+   "entidad": "AMF (Francia)",
+   "motivo": "Su web está cerrada por mantenimiento hasta el 28/12/2026: las dos fichas que citaba el radar (Spiko y SG-FORGE) se sustituyen por el certificado de la AMF y el registro de la ESMA."
+  }
+ ],
+ "noProcedePlataformas": [],
+ "sinCambioPlataformas": []
+}

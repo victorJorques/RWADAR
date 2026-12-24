@@ -193,11 +193,13 @@ async function comprobarPrivacidad(pedir) {
   } catch (e) { return fallido(nombre, e.message, queHacer); }
 }
 
-/* La lección sale de rwadar-academy/academy.json: la primera publicada. Con
+/* La lección sale de rwadar-academy/academy.json: la primera publicada que no esté en «abiertas». Con
    "acceso": "cuenta" debe mandar a entrar; si algún día vuelve a ser pública,
    debe dar 200. */
 async function comprobarAcademy(pedir, academy) {
-  const leccion = academy?.lecciones?.find(l => l && l.estado === 'publicado' && /^[a-z0-9-]+$/.test(l.slug || ''));
+  // Las de academy.abiertas se leen sin cuenta (la muestra, desde el 23/12/2026): se mira una de las otras.
+  const abiertas = Array.isArray(academy?.abiertas) ? academy.abiertas : [];
+  const leccion = academy?.lecciones?.find(l => l && l.estado === 'publicado' && /^[a-z0-9-]+$/.test(l.slug || '') && !abiertas.includes(l.slug));
   if (!leccion) {
     return fallido('Una lección de la Academy sin cuenta manda a entrar',
       'no se pudo leer ninguna lección publicada de rwadar-academy/academy.json',
