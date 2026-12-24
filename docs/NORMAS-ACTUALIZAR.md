@@ -127,6 +127,10 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 - **El único orden que importa es el día** (Víctor, 16/12: «Si es el día 14, la noticia sale el día 14»). Lo de hoy sale
   hoy, sin falta; el orden dentro del día da igual. Los avisos se encolan en el mismo momento en que se publica la web,
   nunca al final, y el primero sale al momento con «Avisar novedad» › `publicar-retenido` y su `id`.
+- **El primer aviso es el de la propia actualización** (Víctor, 24/12: «una vez se mande la actualización, ese es el primer aviso, y
+  luego ya conforme haya más, pues se van añadiendo»). En cuanto la web está en producción y la OTA enviada: «Avisar novedad» ›
+  `anunciar`, tipo `actualizacion`, con lo que hay nuevo. Es aparte de los de cada 2 horas. El reloj se salta el turno siguiente si cae a menos
+  de 1 h 55 min: el aviso que tocaba se suelta a mano (`publicar-retenido`, su `id`) a esa hora, no más tarde de y cinco.
 - Se encolan con `node rwadar-app/encolar-avisos.mjs avisos.json`; antes se hace el ensayo con `--ensayo`.
 - `encolar-avisos.mjs` tiene que decir «N aviso(s) en la cola». Si no imprime nada, no ha encolado nada (16/12, Windows).
 - **Solo lo de hoy:** un aviso de noticias solo si su fuente la fecha hoy. Si no hay nada de hoy, el turno lleva lo
