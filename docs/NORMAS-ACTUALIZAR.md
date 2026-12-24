@@ -131,6 +131,9 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   luego ya conforme haya más, pues se van añadiendo»). En cuanto la web está en producción y la OTA enviada: «Avisar novedad» ›
   `anunciar`, tipo `actualizacion`, con lo que hay nuevo. Es aparte de los de cada 2 horas. El reloj se salta el turno siguiente si cae a menos
   de 1 h 55 min: el aviso que tocaba se suelta a mano (`publicar-retenido`, su `id`) a esa hora, no más tarde de y cinco.
+  - **Anuncia lo nuevo, no que «ya está actualizado»** (Víctor, 24/12, al ver «RWAdar acaba de actualizarse»: «no digas que ya está
+    actualizado y ya, sino eso anuncia pues la nueva actualización»). El título lleva lo que trae: «Nueva actualización: J.P. Morgan entra
+    en el radar, con 6 plataformas y 4 ofertas más».
 - Se encolan con `node rwadar-app/encolar-avisos.mjs avisos.json`; antes se hace el ensayo con `--ensayo`.
 - `encolar-avisos.mjs` tiene que decir «N aviso(s) en la cola». Si no imprime nada, no ha encolado nada (16/12, Windows).
 - **Solo lo de hoy:** un aviso de noticias solo si su fuente la fecha hoy. Si no hay nada de hoy, el turno lleva lo

@@ -177,7 +177,7 @@ dice a Víctor. Detalle en las órdenes de abajo y en la skill `noticias-automat
 - **El primer aviso, el de la actualización** (orden permanente de Víctor del 24/12/2026: «una vez lances la actualización, también
   mandes el aviso, aparte de los avisos que ya tienes planeados… ese es el primer aviso, y luego ya conforme haya más, pues se van
   añadiendo»). Nada más publicar la web y enviar la OTA sale al momento (`accion: anunciar`, tipo `actualizacion`); los demás, cada
-  2 horas. Cómo no perder el turno siguiente: `docs/NORMAS-ACTUALIZAR.md`, apartado 8.
+  2 horas. El título anuncia lo que trae la actualización, no que «ya está actualizado» (Víctor, mismo día). Cómo no perder el turno siguiente: `docs/NORMAS-ACTUALIZAR.md`, apartado 8.
 - **Las noticias de hoy se publican hoy** (orden permanente de Víctor del 10/12/2026, repetida dos días seguidos:
   «Las noticias de hoy se publican hoy, no mañana», «no quiero que quede trabajo ni atrasado ni nada, quiero que
   vayamos al día», «si es hasta las 10, pues publícalas todas hasta las 10»). Ir al día significa:
