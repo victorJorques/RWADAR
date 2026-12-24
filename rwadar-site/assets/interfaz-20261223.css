@@ -446,3 +446,9 @@ body[data-movil-buscar] :is(#explain,.academia):not(.movil-academy-abierta *){di
 @media(max-width:1180px){.colab.wrap{margin:34px 20px 0}}
 @media(max-width:760px){#movilPanelAcademy:not([hidden]){padding:16px 14px 0}.colab.wrap{margin:28px 14px 0;padding-top:18px}p.x-wrap.x-nota{padding:0 14px}}
 .x-ley{position:relative}.x-ley::after{content:"";position:absolute;inset:-7px 0}
+/* 24/12/2026: «Hoy» y «Ayer» van en la línea del tema, no encima de la foto, donde no se leían; el estado de la ficha no parte
+   palabras ni fechas en móvil; y el aviso de que RWAdar no cobra nada se ve también en móvil (documento del 24/12). */
+.x-nc-ante .nt-hoy{position:static;box-shadow:none}
+.x-estado{flex-wrap:wrap}
+.x-estado>:is(span,time){white-space:nowrap}
+@media (max-width:767px){.x-hero .x-fe{display:flex;order:4;margin:4px 0 0}}
