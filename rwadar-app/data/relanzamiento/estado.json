@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Ciclo del 24/12/2026: lo anterior y tres arreglos de estilo en móvil",
+  "nota": "Noticias de la tarde del 24/12/2026: entran dos fechadas hoy por su fuente (cuatro casas de bolsa coreanas; emisión completada de D-Square Shin Sapporo) y salen dos del 21/12. El catálogo no cambia.",
   "revisionAprobada": {
-    "commit": "b7749c4c8d9215e0c67fc1e9591f275a7d39ef4f",
-    "contenidoSha256": "sha256:1dc1939d517c2e1a9a9535b8d77ee1ee5a02588daf4c0e4bc2ef0b5bdce59b7a",
+    "commit": "3fadf74fca6bc2991d7fff5c19e55a2f0a26223b",
+    "contenidoSha256": "sha256:4f2415db684a05e086fac18cacc9bd0f77edeb123dc85305d014956d521d5667",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {

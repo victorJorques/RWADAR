@@ -4,6 +4,52 @@
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
+      "id": "corea-cuatro-casas-valores-token-2026-12-24",
+      "fecha": "2026-12-24",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Cuatro casas de bolsa coreanas se unen para vender tokens",
+      "tituloInformativo": "KB, Hanwha, Samsung y Eugene firman un acuerdo sobre valores tokenizados",
+      "resumen": "KB, Hanwha, Samsung y Eugene, cuatro casas de valores de Corea del Sur, anunciaron el 24/12 un acuerdo: compartir su red blockchain, buscar y emitir juntas valores en token y que cada una pueda ofrecer los de las otras. También mirarán cómo conectarse con mercados de fuera.",
+      "porQueImporta": "Si sale adelante, un valor en token de una casa llegaría a los clientes de las otras tres. Es un acuerdo de colaboración: el reparto de tareas aún se tiene que firmar y no hay productos ni fechas.",
+      "en": {
+        "titulo": "Four Korean brokers team up to sell tokenised assets",
+        "tituloInformativo": "KB, Hanwha, Samsung and Eugene sign an agreement on tokenised securities",
+        "resumen": "KB, Hanwha, Samsung and Eugene, four South Korean securities firms, announced an agreement on 24/12: share their blockchain network, find and issue tokenised securities together, and let each one offer the others’ products. They will also look at links with markets abroad.",
+        "porQueImporta": "If it goes ahead, one firm’s tokenised security would reach the clients of the other three. It is a cooperation agreement: who does what still has to be signed, and there are no products or dates."
+      },
+      "fuente": {
+        "nombre": "Newspim (Corea del Sur), 24/12/2026",
+        "url": "https://newspim.com/news/view/20261224000198",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-24"
+    },
+    {
+      "id": "touchstone-d-square-sapporo-emision-completada-2026-12-24",
+      "fecha": "2026-12-24",
+      "seccion": "hoy",
+      "categoria": "producto",
+      "ambito": "Mundo",
+      "titulo": "Un edificio médico de Sapporo ya está repartido en tokens",
+      "tituloInformativo": "Touchstone completa la emisión de D-Square Shin Sapporo por 2.977 millones de yenes",
+      "resumen": "Touchstone ha completado la oferta de D-Square Shin Sapporo, un edificio de consultas y oficinas: 31.010 participaciones en token por 2.977 millones de yenes. El plazo previsto es de unos 5 años. Estaba en el radar de RWAdar y salió el 24/12, al cerrarse.",
+      "porQueImporta": "La venta terminó: ya no se puede suscribir. Ahora piden que se negocie en START, un mercado japonés de estos valores; si no lo admiten, salir antes de tiempo será más difícil.",
+      "en": {
+        "titulo": "A Sapporo medical building is now split into tokens",
+        "tituloInformativo": "Touchstone completes the D-Square Shin Sapporo issue for 2.977 billion yen",
+        "resumen": "Touchstone has completed the offering of D-Square Shin Sapporo, a building with clinics and offices: 31,010 tokenised units for 2.977 billion yen. The planned term is about 5 years. It was on RWAdar’s radar and came off on 24/12 when it closed.",
+        "porQueImporta": "The sale is over: you can no longer subscribe. They now plan to apply for trading on START, a Japanese market for these securities; if it is not admitted, leaving early will be harder."
+      },
+      "fuente": {
+        "nombre": "Touchstone Capital Management: comunicado del 24/12/2026",
+        "url": "https://prtimes.com/main/html/rd/p/000000004.000194841.html",
+        "tipo": "empresa"
+      },
+      "consultadaEl": "2026-12-24"
+    },
+    {
       "id": "ondo-asset-management-one-etf-japon-2026-12-23",
       "fecha": "2026-12-23",
       "seccion": "hoy",
@@ -418,29 +464,6 @@
       "tituloInformativo": "Bitget anuncia que la FMA austriaca ha autorizado a Bitget EU como proveedor de servicios de criptoactivos con MiCA"
     },
     {
-      "id": "kakao-pay-coinbase-stablecoin-won-2026-12-21",
-      "fecha": "2026-12-21",
-      "seccion": "importante",
-      "categoria": "producto",
-      "ambito": "Mundo",
-      "titulo": "Kakao Pay y Coinbase exploran una stablecoin en won",
-      "resumen": "Kakao Pay anunció el 21/12 un acuerdo con Coinbase para estudiar cómo llevar una stablecoin en won surcoreano a más mercados, con la infraestructura de Coinbase. Es un acuerdo exploratorio: no hay moneda emitida, ni emisor, fecha de lanzamiento o red definitiva.",
-      "porQueImporta": "La cuestión no es solo crear el token, sino si podrá usarse en pagos internacionales y con qué reglas. ¿Para qué lo usarías antes: enviar dinero fuera o pagar a un proveedor?",
-      "en": {
-        "titulo": "Kakao Pay and Coinbase explore a Korean won stablecoin",
-        "resumen": "Kakao Pay announced on 21/12 an agreement with Coinbase to explore ways to take a Korean won stablecoin to more markets, using Coinbase’s infrastructure. It is exploratory: there is no live coin, issuer, launch date or production blockchain yet.",
-        "porQueImporta": "The question is not only whether the token can be issued, but whether it can be used for cross-border payments and under what rules.",
-        "tituloInformativo": "Kakao Pay signs an agreement with Coinbase to explore a Korean won stablecoin"
-      },
-      "fuente": {
-        "nombre": "News1 (Corea del Sur): el anuncio de Kakao Pay del 21/12/2026",
-        "url": "https://www.news1.kr/it-science/internet-platform/6393236",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-21",
-      "tituloInformativo": "Kakao Pay firma un acuerdo con Coinbase para estudiar una stablecoin en won"
-    },
-    {
       "id": "okx-exchange-os-cuatro-pares-tokenizados-2026-12-21",
       "fecha": "2026-12-21",
       "seccion": "importante",
@@ -485,29 +508,6 @@
       },
       "consultadaEl": "2026-12-21",
       "tituloInformativo": "TISI y Japan Digital Asset firman un acuerdo para preparar bonos tokenizados de empresas regionales"
-    },
-    {
-      "id": "payments-nz-consulta-stablecoins-depositos-2026-12-21",
-      "fecha": "2026-12-21",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "Mundo",
-      "titulo": "Nueva Zelanda: ¿depósito tokenizado o stablecoin?",
-      "resumen": "Payments NZ, el organismo del sector de pagos neozelandés, apoya como paso provisional la propuesta para ciertas stablecoins en dólares neozelandeses. Y pide confirmar que un depósito bancario tokenizado conserva el trato legal, regulatorio y prudencial de un depósito normal. Es su posición, no una norma definitiva.",
-      "porQueImporta": "En la pantalla los dos parecen dinero digital, pero no son necesariamente el mismo derecho frente a la misma entidad. Payments NZ pide que esa diferencia quede clara antes de que crezca su uso.",
-      "en": {
-        "titulo": "New Zealand: tokenised deposit or stablecoin?",
-        "resumen": "Payments NZ, New Zealand’s payments industry body, supports the proposal for certain NZ dollar stablecoins as an interim step. It also asks for confirmation that tokenised bank deposits keep the legal, regulatory and prudential treatment of conventional deposits. This is its position, not a final rule.",
-        "porQueImporta": "On screen both look like digital money, but they may not be the same claim on the same institution. Payments NZ wants that difference to be clear as their use grows.",
-        "tituloInformativo": "Payments NZ publishes its response to the consultation on New Zealand dollar stablecoins"
-      },
-      "fuente": {
-        "nombre": "Payments NZ: respuesta a la consulta de la FMA (21/12/2026)",
-        "url": "https://www.paymentsnz.co.nz/resources/articles/submission-on-fma-consultation-on-new-zealand-dollar-stablecoins/",
-        "tipo": "organismo"
-      },
-      "consultadaEl": "2026-12-21",
-      "tituloInformativo": "Payments NZ publica su respuesta a la consulta sobre stablecoins en dólares neozelandeses"
     },
     {
       "id": "kucoin-global-ue-transacciones-18-diciembre",
