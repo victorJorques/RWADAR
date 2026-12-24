@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Ciclo del 24/12/2026: catálogo aplicado (188 plataformas, 82 ofertas), 16 noticias, páginas de países, mercado y aviso de que hoy no se cobra nada",
+  "nota": "Ciclo del 24/12/2026: lo anterior y tres arreglos de estilo en móvil",
   "revisionAprobada": {
-    "commit": "de42891dc1bb21dea8822c3a51372ea378e08bfb",
-    "contenidoSha256": "sha256:705a4c332b67423cdc34ebe2f9501236ae7a4a6a1dee73cfb451c68d4623ad70",
+    "commit": "b7749c4c8d9215e0c67fc1e9591f275a7d39ef4f",
+    "contenidoSha256": "sha256:1dc1939d517c2e1a9a9535b8d77ee1ee5a02588daf4c0e4bc2ef0b5bdce59b7a",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
