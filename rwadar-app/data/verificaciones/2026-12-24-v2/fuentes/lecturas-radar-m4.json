@@ -1,0 +1,19 @@
+{
+ "radar-spiko-carta-amf": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+  "horaUtc": "2026-12-24T08:55:12Z",
+  "http": 200,
+  "archivo": "fuentes/radar-spiko-carta-amf.txt",
+  "sha256": "b8754c06b3518a767296a6178ad978b0e5a02a17728e9857e396b39d90a90574",
+  "nota": "PDF público, texto con pdftotext",
+  "sha256Lectura": "706b32f71b3c5b354e68acb0e7769c0c7faca3d1f83251fa1289e1c16a39f3e7"
+ },
+ "radar-spiko-kid-eutbl": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+  "horaUtc": "2026-12-24T08:55:13Z",
+  "http": 200,
+  "archivo": "fuentes/radar-spiko-kid-eutbl.txt",
+  "sha256": "fad250531c6ad4ec5d56e04ac1776391c64cf56bc711b4d00b5fe9a812e9eacc",
+  "nota": "PDF público, texto con pdftotext"
+ }
+}

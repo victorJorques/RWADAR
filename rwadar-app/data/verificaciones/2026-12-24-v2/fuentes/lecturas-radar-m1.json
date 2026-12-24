@@ -1,0 +1,74 @@
+{
+ "radar-blocksquare-terms": {
+  "url": "https://blocksquare.io/",
+  "horaUtc": "2026-12-24T08:49:38Z",
+  "http": 200,
+  "archivo": "fuentes/radar-blocksquare-terms.txt",
+  "sha256": "4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-blocksquare-web": {
+  "url": "https://blocksquare.io/",
+  "horaUtc": "2026-12-24T08:49:43Z",
+  "http": 200,
+  "archivo": "fuentes/radar-blocksquare-web.txt",
+  "sha256": "4ac160dbafc9e205b10cfee6ba8f13ace2efadd43a9fc25432d9e5afa443ced1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bondea-duk": {
+  "url": "https://bondea.lt/lt/duk",
+  "horaUtc": "2026-12-24T08:56:02Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bondea-duk.txt",
+  "sha256": "708d163806c0c02cffff445de8e25af43634aa3c6020777b7ef2ef7f25bd6d4d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-bx-spot": {
+  "url": "https://app.binaryx.com/spot",
+  "horaUtc": "2026-12-24T08:49:54Z",
+  "http": 200,
+  "archivo": "fuentes/radar-bx-spot.txt",
+  "sha256": "6cf6454c256f8012ae6c5a7e029d82abec3dec92d627cb08d75ff0cadd6cfcef",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-colb-web": {
+  "url": "https://www.colb.finance/",
+  "horaUtc": "2026-12-24T08:55:49Z",
+  "http": 200,
+  "archivo": "fuentes/radar-colb-web.txt",
+  "sha256": "52f59bfac7e0ffff0e510cea7825df28da3cc7237b34436ba1f60b33074efa65",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-goidr-preguntas": {
+  "url": "https://goidr.co.id/faq",
+  "horaUtc": "2026-12-24T08:55:56Z",
+  "http": 200,
+  "archivo": "fuentes/radar-goidr-preguntas.txt",
+  "sha256": "730736ecf6a01aa8c90a76032b3ff209999a73902940d6b019f5bf0fda226b3d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-pdax-bonds": {
+  "url": "https://pdax.ph/bonds/",
+  "horaUtc": "2026-12-24T08:56:08Z",
+  "http": 200,
+  "archivo": "fuentes/radar-pdax-bonds.txt",
+  "sha256": "3b751391814f6564a6b7540e13d4304153a79ae5b5a8f8972863ea669e751c41",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-plume-web": {
+  "url": "https://plume.org/",
+  "horaUtc": "2026-12-24T08:56:12Z",
+  "http": 200,
+  "archivo": "fuentes/radar-plume-web.txt",
+  "sha256": "84bb4d8f10933971070b7bf4a96a76b3a64d7c4e85c912b3553832c32df7db9a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-tribe-web": {
+  "url": "https://tribeinvest.co/",
+  "horaUtc": "2026-12-24T08:56:17Z",
+  "http": 200,
+  "archivo": "fuentes/radar-tribe-web.txt",
+  "sha256": "b2a255db9f34d2b2b25fafc0bb2641b189060a98c0ec5ecf187ab5a150b95de1",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

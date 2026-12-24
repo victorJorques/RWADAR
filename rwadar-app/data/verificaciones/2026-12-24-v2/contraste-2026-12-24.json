@@ -1,0 +1,264 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-24",
+  "etiqueta": "2026-12-24",
+  "revisionAnterior": "01cd00cc-6b32-c610-ddc5-63706a008a61",
+  "revisionNueva": "fed7eaee-c363-a551-0026-1eb0cdb93c09",
+  "decision": "Documento del 24/12/2026 de la dirección. Entran 7 plataformas (Stobox RWA Terminal, Fairmint y Robotics Capital Markets, que esperaban desde el 20/12 a que DTCC se dejara leer, y Onyze, Dinari, Kinexys Digital Assets y Clearpool) y 4 ofertas (VAULT de VanEck, VBILL y ACRED en Securitize y Ondo Stocks). Salen 2 que han cerrado: Touchstone D-Square Shin Sapporo (solicitudes hasta el 23/12) y el segundo tramo de Laisvės 59 en Bondea (reunió 1.580.000 € de 1.580.000 €). Se releen 36 fichas. El radar se comprueba entero: la web de la AMF francesa está cerrada por mantenimiento hasta el 28/12 y sus dos páginas se sustituyen por el certificado de la AMF que publica Spiko y por el registro MiCA de la ESMA; VARA cambió la condición de la licencia de Stake; Hausera y Bondea no tienen hoy proyectos abiertos. DBS y HashKey respondieron 403: no se elude, y sus fichas valen hasta hoy. Los mínimos, costes y accesos que el documento deja sin confirmar se publican como «sin confirmar».",
+  "archivos": {
+    "altas.json": "7096a351483f33c0357b089ee4bb32f829fd680968d05f72ef89a21eae373fa2",
+    "cambios-radar.json": "6b3a404fcf65206fa45f43b7711509c80fee7c23bead8af26bf8639d0dcca4bf",
+    "radar-contraste-2026-12-24.json": "c87c967387970c25941b25f2e401e7463adac85b085ecf8285b14582d6a8bd6e",
+    "fuentes/lecturas-altas-a.json": "7eea52e7f7cd972f64df5744264c17e2846e9fc8391f6adacf7f484d07e118d9",
+    "fuentes/lecturas-altas-b.json": "26cc8237122843d902e8f4e2497a11dc631e31173909a2458aba4e11519f5026",
+    "fuentes/lecturas-altas-c.json": "e8c52682819f10dcfb1f2e00691f4cffcd8877b4b705a284f697c4b46f1c6299",
+    "fuentes/lecturas-altas-d.json": "8c9faaf5e744c4a494ab0d79d167a9fbc520eb15f5c25f2bf6dd48734abbb7bb",
+    "fuentes/lecturas-curl.json": "bccade1c00f029dc4049af292b168f0bab89db21632c2e8c43975ef8cd6a6df8",
+    "fuentes/lecturas-ofertas.json": "cb123176ad1690669adb1cd1d67fd3d29a4d16c5fd06d59e97d1a806cee486de",
+    "fuentes/lecturas-radar-buscador.json": "fb9ddbb7477c01935fec1b3792484707f445a50f98d930ef9cdca2664f7cb25d",
+    "fuentes/lecturas-radar-curl.json": "b38c9886ea5f9298737c98a382c52e5526903db1e2e89d87781437f9616f4c72",
+    "fuentes/lecturas-radar-m1.json": "628783fdbbb625a6bcb83f6a2ea6e12481a066c1bf085e338cbec4ef2a5b322b",
+    "fuentes/lecturas-radar-m2.json": "eeac2875eeca7fd36de7a3241f2ca51572cb7e78b3b61d853a1b1d9242861d3c",
+    "fuentes/lecturas-radar-m3.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "fuentes/lecturas-radar-m4.json": "bf8a0fef750aaacc1f6b42305ed4ff50012bf2dced7a8a4d5e8e83841292048f",
+    "fuentes/lecturas-radar-m5.json": "713ec1030f204120d82a2087b7d2e77261b50535071459c70ff4d9381f9a9c94",
+    "fuentes/lecturas-radar-manual.json": "a60f84cb8b0e7ffbdfaef762cb931af6f5990d0f3574a3c42fbe8f940732bac8",
+    "fuentes/lecturas-releidas-brickwise.json": "7de5a1afe60c61bcec1fd098a93b97e7a35d460a1ab865f3849746dadc233c33",
+    "fuentes/lecturas-releidas-lofty.json": "8bb2d4346b222e354ab117dae2a4dd9158f736e953bdc36df322dc139e8bd217",
+    "fuentes/lecturas-releidas-otras.json": "ba8e8f2c73f5a220373609da8ef2dc6fbcd960dc41b14e99c0f2f635b54f63b5",
+    "fuentes/lecturas-releidas-suiza.json": "23ccc13d13f8a92f618c8ee66633439354aac23471412bec87b96ce679981f36",
+    "fuentes/lecturas-retiradas.json": "f942fbceecef588ea4f47aa7406c13530a6ee00ed9ee129ad69917c9be69a92a",
+    "fuentes/lecturas-vencen-2.json": "2aaab7ecb76a9ec3c22194ee5d64a3938ce59fcb2ac3814e91a9c796fbfb43e6",
+    "fuentes/lecturas-vigia.json": "a12c985b458fc38cc39bf3b9c192f40982f34922d0fba06e285ab798293cd4bc"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [
+      "stobox-rwa-terminal",
+      "fairmint",
+      "rcm-protocol-xmaquina",
+      "onyze",
+      "dinari",
+      "kinexys-digital-assets",
+      "clearpool"
+    ],
+    "ofertas": [
+      "vaneck-vault-vltxx",
+      "securitize-vbill",
+      "securitize-acred",
+      "ondo-stocks"
+    ]
+  },
+  "actualizaciones": [
+    "vivienda-pluddemanngasse-101-graz",
+    "vivienda-sonnleithnergasse-2-viena",
+    "local-de-estanco-klagenfurt",
+    "vivienda-stallhofstra-e-28-gratwein",
+    "vivienda-schwarzer-weg-18-graz",
+    "drautalresidenz-paternion",
+    "randhartingergasse-9-viena",
+    "apartamento-vacacional-hinterstoder-50",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt",
+    "fotovoltaica-greenpoint",
+    "fotovoltaica-cohotel",
+    "lofty-0-e-45th-st",
+    "lofty-217-w-stone-st",
+    "lofty-4506-s-fallwood-ct",
+    "lofty-1190-ridgetop-ave",
+    "lofty-2208-murray-ave",
+    "lofty-86-madison-ave",
+    "lofty-1048-hilton-rd",
+    "lofty-6601-e-hearn-rd",
+    "lofty-1317-south-solano-dr",
+    "lofty-29172-oakwood-st",
+    "lofty-9-country-club-ln-n",
+    "lofty-222-57th-st",
+    "etherfuse-cetes",
+    "etherfuse-tesouro",
+    "etherfuse-eurob",
+    "etherfuse-gilts",
+    "etherfuse-ustry",
+    "libeara-factr",
+    "boss-info",
+    "switzerlend",
+    "superstate-aprime",
+    "raiz-milaires-devoto",
+    "ownitnow-own1",
+    "miller-f1-token",
+    "openeden-hybond"
+  ],
+  "notas": {
+    "vivienda-pluddemanngasse-101-graz": "Releída hoy; mínimo de la tarjeta: 80 € → 85 €; venta más barata: 80,00 € por participación (2 a ese precio, orden del 28/09/2026) → 85,00 € por participación (2 a ese precio, orden del 10/08/2026); participaciones en venta: 333 → 331",
+    "vivienda-sonnleithnergasse-2-viena": "Releída hoy; mejor oferta de compra: 65,00 € (2 participaciones en 2 órdenes; la más antigua del 16/10/2026) → 66,00 € (1 participación, orden del 15/12/2026)",
+    "local-de-estanco-klagenfurt": "Releída hoy; venta más barata: 95,00 € por participación (16 a ese precio, en 3 órdenes de 5, 10, 1) → 95,00 € por participación (15 a ese precio, en 2 órdenes de 5, 10); orden de venta de menor importe: 1 participación a 95,00 € (96,43 € con el 1,5 %) → 1 participación a 99,10 € (100,59 € con el 1,5 %); participaciones en venta: 299 → 298; mejor oferta de compra: 15,00 € (1 participación, orden del 21/09/2026) → 91,00 € (10 participaciones, orden del 14/12/2026)",
+    "vivienda-stallhofstra-e-28-gratwein": "Releída hoy; orden de venta de menor importe: 1 participación a 69,90 € (70,95 € con el 1,5 %) → 1 participación a 70,00 € (71,05 € con el 1,5 %); participaciones en venta: 321 → 318",
+    "vivienda-schwarzer-weg-18-graz": "Releída hoy; mínimo de la tarjeta: 70,50 € → 71,90 €; venta más barata: 70,50 € por participación (1 a ese precio, orden del 11/12/2026) → 71,90 € por participación (1 a ese precio, orden del 18/09/2026); orden de venta de menor importe: 1 participación a 70,50 € (71,56 € con el 1,5 %) → 1 participación a 71,90 € (72,98 € con el 1,5 %); participaciones en venta: 288 → 287; mejor oferta de compra: 62,00 € (1 participación, orden del 10/12/2026) → 35,00 € (1 participación, orden del 01/07/2026)",
+    "drautalresidenz-paternion": "Releída hoy; mejor oferta de compra: 63,00 € (1 participación, orden del 10/12/2026) → 50,00 € (1 participación, orden del 29/09/2026)",
+    "randhartingergasse-9-viena": "Releída hoy; mejor oferta de compra: 65,00 € (1 participación, orden del 10/12/2026) → 65,00 € (1 participación, orden del 15/12/2026)",
+    "apartamento-vacacional-hinterstoder-50": "Releída hoy; mínimo de la tarjeta: 75 € → 76 €; venta más barata: 75,00 € por participación (25 a ese precio, en 2 órdenes de 10, 15) → 76,00 € por participación (45 a ese precio, en 3 órdenes de 10, 15, 20); participaciones en venta: 347 → 322; mejor oferta de compra: 25,00 € (1 participación, orden del 30/11/2026) → 30,00 € (1 participación, orden del 15/12/2026)",
+    "vivienda-pottendorfer-stra-e-62-wr-neustadt": "Releída hoy; mismas cifras que la ficha publicada (libro de órdenes de la API pública, igual que el del vigía)",
+    "fotovoltaica-greenpoint": "Releída hoy; venta más barata: 102,00 € por participación (6 a ese precio, en 2 órdenes de 5, 1) → 102,00 € por participación (5 a ese precio, orden del 05/09/2026); orden de venta de menor importe: 1 participación a 102,00 € (103,53 € con el 1,5 %) → 1 participación a 104,00 € (105,56 € con el 1,5 %); mejor oferta de compra: 29,00 € (1 participación, orden del 10/08/2024) → 30,00 € (1 participación, orden del 15/12/2026)",
+    "fotovoltaica-cohotel": "Releída hoy; participaciones en venta: 60 → 59; mejor oferta de compra: 3,00 € (1 participación, orden del 23/11/2024) → 10,00 € (1 participación, orden del 16/12/2026)",
+    "lofty-0-e-45th-st": "Releída hoy; cambia: inv 38 → 41.",
+    "lofty-217-w-stone-st": "Releída hoy; cambia: precio 61.50 → 52.81; inv 50 → 51; avg 1.61% → 6.16%; cur 1.61% → 6.16%.",
+    "lofty-4506-s-fallwood-ct": "Releída hoy; cambia: precio 44.90 → 45.92; inv 229 → 237; avg 14.27% → 13.95%; cur 14.27% → 13.95%.",
+    "lofty-1190-ridgetop-ave": "Releída hoy; cambia: precio 41.97 → 40.80; inv 199 → 202; avg 1.38% → 12.33%; cur 1.38% → 12.33%.",
+    "lofty-2208-murray-ave": "Releída hoy; cambia: precio 17.83 → 14.35; inv 220 → 216.",
+    "lofty-86-madison-ave": "Releída hoy; cambia: precio 13.83 → 14.82; inv 77 → 79.",
+    "lofty-1048-hilton-rd": "Releída hoy; cambia: inv 86 → 88.",
+    "lofty-6601-e-hearn-rd": "Releída hoy; cambia: precio 39.51 → 35.36; inv 429 → 433; avg 8.84% → 0.91%; cur 8.84% → 0.91%.",
+    "lofty-1317-south-solano-dr": "Releída hoy; cambia: precio 20.80 → 15.38; inv 294 → 292.",
+    "lofty-29172-oakwood-st": "Releída hoy; cambia: precio 27.39 → 26.94; inv 181 → 180.",
+    "lofty-9-country-club-ln-n": "Releída hoy; cambia: precio 16.40 → 13.86; inv 290 → 293.",
+    "lofty-222-57th-st": "Releída hoy; cambia: precio 49.61 → 47.15; inv 141 → 143; avg 9.43% → 10.24%; cur 9.43% → 10.24%.",
+    "etherfuse-cetes": "Releída hoy; cambia: precio 1,196473 MXN → 1,198533 MXN; circ 79.465.425 MXN → 56.445.229 MXN; atest 82.960.132 MXN → 59.360.932 MXN; cob 104% → 105%; informe de reservas del 25/11/2026 → 22/12/2026.",
+    "etherfuse-tesouro": "Releída hoy; cambia: apy 11.86% → 11.77%; precio 1,290929 BRL → 1,295862 BRL; circ 2.691.304 BRL → 2.732.583 BRL; atest 2.710.161 BRL → 2.777.969 BRL; cob 101% → 102%; informe de reservas del 25/11/2026 → 22/12/2026.",
+    "etherfuse-eurob": "Releída hoy; cambia: apy 2.16% → 2.22%; precio 1,034592 € → 1,035322 €; circ 505 € → 506 €; atest 7752 € → 7767 €; informe de reservas del 25/11/2026 → 22/12/2026.",
+    "etherfuse-gilts": "Releída hoy; cambia: apy 3.72% → 3.76%; precio 1,07736 GBP → 1,078653 GBP; circ 52.996 GBP → 8791 GBP; atest 92.274 GBP → 13.261 GBP; informe de reservas del 25/11/2026 → 22/12/2026.",
+    "etherfuse-ustry": "Releída hoy; cambia: apy 3.47% → 3.67%; precio 1,083362 US$ → 1,084609 US$; circ 12.456.724 US$ → 12.116.209 US$; atest 12.481.298 US$ → 12.146.420 US$; informe de reservas del 25/11/2026 → 22/12/2026.",
+    "libeara-factr": "Releída hoy: el comunicado de Libeara dice lo mismo; se re-fecha.",
+    "boss-info": "Releída hoy: última operación 7,30 → 6,70 ZCHF (986 acciones, 14/12/2026); venta más barata 8,40 → 8,29 ZCHF (104 acciones); mejor compra 7,00 → 6,70 ZCHF (14 acciones). Precio del emisor, 8,50 CHF, igual.",
+    "switzerlend": "Releída hoy: dos operaciones entre accionistas a 50,00 ZCHF (20 y 21/12/2026) y ninguna oferta de compra en el libro (el 11/12 había una, 5 acciones a 50,00). Venta más barata 60,00 ZCHF (10 acciones) y precio del emisor 68,01 CHF, igual.",
+    "superstate-aprime": "Patrimonio y valor por participación del 22/12/2026; lo demás, igual.",
+    "raiz-milaires-devoto": "Sin cambios: sigue «Disponible», con las mismas condiciones.",
+    "ownitnow-own1": "Sin cambios en las condiciones ni en el plazo (hasta el 02/03/2027).",
+    "miller-f1-token": "Sin cambios.",
+    "openeden-hybond": "Cifras del 24/12/2026: patrimonio, valor de cada HYBOND y YTM de la cartera; lo demás, igual."
+  },
+  "descartes": {
+    "landhive-madrid": "LANDHIVE Madrid (Puerta del Ángel): suscrita del 20/10 al 12/11/2026, cerrada. No es una oferta y no se publica su proyección.",
+    "schroders-em-centrifuge": "Schroders EM (vehículo de Centrifuge): solo profesionales fuera de EE. UU. y sin una ficha propia de contratación leída.",
+    "coinbase-tokens-acciones": "Tokens de acciones de Coinbase: el documento deja sin confirmar países y coste.",
+    "paxg-xaut": "PAXG y XAUT: el documento deja el acceso sin confirmar en los seis países; PAX Gold ya está en el radar como plataforma.",
+    "buidl-ustb-usyc-jltxx-sweep-wtgxx": "Fondos solo para elegibles con mínimos sin confirmar: el documento pide no publicarlos. BUIDL ya tiene ficha.",
+    "psfp-urbanitae-wecity-civislend-crowpire": "Financiación participativa regulada que no está tokenizada: no va en el catálogo; se explica aparte en la web.",
+    "liqi-creditos-empresas": "Sigue vencida y sin cifras: su web respondió 403 en las últimas lecturas y no se elude.",
+    "mtbill": "midas.app respondió 403 en las últimas lecturas. No se elude: sigue vencida y sin cifras."
+  },
+  "retiradas": [
+    {
+      "slug": "touchstone-d-square-shin-sapporo",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+      "literales": [
+        "2026年12月14日（月）から2026年12月23日（水）"
+      ],
+      "lectura": {
+        "http": 200,
+        "horaUtc": "2026-12-24T08:58:24Z",
+        "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+        "sha256": "a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05"
+      },
+      "motivo": "Su plazo de solicitudes terminó el 23/12/2026, según el registro oficial (EDINET), leído hoy: la ficha valía hasta ese día y no se re-fecha. No se dice que se haya agotado."
+    },
+    {
+      "slug": "bondea-laisves-59-tramo-ii",
+      "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+      "literales": [
+        "Funding has been raised",
+        "Raised: 1 580 000 € Goal: 1 580 000 €"
+      ],
+      "lectura": {
+        "http": 200,
+        "horaUtc": "2026-12-24T08:59:14Z",
+        "archivo": "fuentes/ret-bondea-laisves59.txt",
+        "sha256": "17ad91c66973ec07f3da0d5e3e5a1c6662800bba9730d66280d7756a7232803b"
+      },
+      "motivo": "El segundo tramo de Laisvės 59 reunió todo su importe (1.580.000 € de 1.580.000 €) y su página dice «Funding has been raised»: ya no se puede entrar."
+    }
+  ],
+  "cierres": {},
+  "cambiosRadar": [
+    "bitwise-onchain",
+    "nexbridge",
+    "panthertrade",
+    "plume",
+    "chinaamc-hk",
+    "boostry",
+    "amina-bank",
+    "tokai-tokyo-securities",
+    "bondea",
+    "hausera",
+    "stake",
+    "spiko",
+    "societe-generale-forge"
+  ],
+  "fuentesRetiradas": [
+    "sgf-amf",
+    "spiko-amf"
+  ],
+  "radarComprobadoEntero": true,
+  "lecturasNoValidas": [
+    {
+      "id": "dinari-dshares",
+      "url": "https://docs.dinari.com/docs/what-are-dshares",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "onyze-licencias",
+      "url": "https://www.onyze.com/regulation",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "superstate-aptos",
+      "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/vault",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "superstate-elegibles",
+      "url": "https://docs.superstate.com/investors/getting-started/investor-eligibility",
+      "http": 404,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-spiko-amf-cerrada",
+      "url": "https://geco.amf-france.org/back-office/funds/compartment/c79399",
+      "http": 418,
+      "nota": "La web de la AMF está cerrada por mantenimiento del 23/12/2026 a las 18 h al 28/12/2026 a las 9 h (aviso de la propia AMF)"
+    },
+    {
+      "id": "radar-sgf-amf-cerrada",
+      "url": "https://www.amf-france.org/en/warnings/white-lists/casp/societe-generale-forge",
+      "http": 503,
+      "nota": "La web de la AMF está cerrada por mantenimiento del 23/12/2026 a las 18 h al 28/12/2026 a las 9 h (aviso de la propia AMF)"
+    },
+    {
+      "id": "dbs-pgt-nota",
+      "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "dbs-pgt-producto",
+      "url": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "hashkey-jx",
+      "url": "https://support.hashkey.com/hc/en-gb/articles/63939550989593-HashKey-Earn-Channel-Lists-SBI-Japan-High-Dividend-Equity-Strategy-Token-JX",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "sbi-jx",
+      "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "vigia-geco-amf-france-org-1",
+      "url": "https://geco.amf-france.org/back-office/document/download/438274",
+      "http": 500,
+      "nota": "lectura del vigía (petición normal, agente por defecto de Node); copia en vigia-crudo/, fuera de Git"
+    }
+  ],
+  "colecciones": {
+    "principales": 54,
+    "secundario": 25,
+    "en_camino": 3
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-24T08:36:34Z – 2026-12-24T08:36:37Z"
+}

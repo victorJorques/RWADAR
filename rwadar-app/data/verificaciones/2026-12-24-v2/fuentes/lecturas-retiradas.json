@@ -1,0 +1,18 @@
+{
+ "ret-bondea-laisves59": {
+  "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche",
+  "horaUtc": "2026-12-24T08:59:14Z",
+  "http": 200,
+  "archivo": "fuentes/ret-bondea-laisves59.txt",
+  "sha256": "17ad91c66973ec07f3da0d5e3e5a1c6662800bba9730d66280d7756a7232803b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "ret-tokai-sto": {
+  "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+  "horaUtc": "2026-12-24T08:59:21Z",
+  "http": 200,
+  "archivo": "fuentes/ret-tokai-sto.txt",
+  "sha256": "b591f102e9514f65087217289ffcb358bdade94ab6ce53d6fafad486362d28ed",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

@@ -1,0 +1,14 @@
+# Entrega 2026-12-24 · no va a Git: lo que Python deja al ejecutar, los PDF, las respuestas en bruto del vigía y las copias de
+# texto de las fuentes (muchas traen nombres de personas); sus lecturas (URL, hora UTC, HTTP y SHA-256) sí van en
+# fuentes/lecturas-*.json.
+__pycache__/
+*.pdf
+vigia-crudo/
+fuentes/*.txt
+# Las tres copias que lee probar-textos-radar-55.mjs sí van (registro de VARA, ibet for Fin y Tokai Tokyo; sin nombres de personas).
+!fuentes/textos55-vara-stake.txt
+!fuentes/textos55-ibet.txt
+!fuentes/ret-tokai-sto.txt
+fuentes/.*.pdf
+# El contraste del radar cita pasajes largos de cada página (con nombres y correos de contacto): se queda en disco.
+radar-contraste-*.json

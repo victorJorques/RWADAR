@@ -1,0 +1,10 @@
+{
+ "radar-ownitnow-terms-de": {
+  "url": "https://ownitnow.at/terms",
+  "horaUtc": "2026-12-24T08:55:10Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ownitnow-terms-de.txt",
+  "sha256": "12c5fa8ff5584bd06fb7219eb7e6745bf72e5efec4878895c1f46e0f06e6c7bc",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "radar-cdp-bono-digital": {
+  "url": "https://www.cdp.it/pages/en/comunicati-stampa/cdp-successfully-placed-the-first-digital-green-bond-in-italy?contentId=CSA184183",
+  "horaUtc": "2026-12-24T08:55:30Z",
+  "http": 200,
+  "archivo": "fuentes/radar-cdp-bono-digital.txt",
+  "sha256": "5e3652d81acc244080aa1d3b81224e27b1a11c759bcfb48b4b94c90099c90feb",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "radar-fsa-registro-intermediarios": {
+  "url": "https://www.fsa.go.jp/menkyo/menkyoj/kinyushohin.pdf",
+  "metodo": "GET",
+  "horaUtc": "2026-12-24T08:52:51Z",
+  "http": 200,
+  "archivo": "fuentes/radar-fsa-registro-intermediarios.txt",
+  "sha256": "76fedab949d7b1abe0f767f0aa23b82ba411c23f8c8722dc5a058f6edbf302a6",
+  "sha256Pdf": "79366bd58a6de3fa992b6a6b05a418907c2175abc5e58c809a7024cddf67fe2a",
+  "nota": "PDF público, texto corrido con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "radar-nbk-notas": {
+  "url": "https://nationalbank.kz/ru/news/informacionnye-soobshcheniya/20619",
+  "horaUtc": "2026-12-24T08:52:43Z",
+  "http": 200,
+  "archivo": "fuentes/radar-nbk-notas.txt",
+  "sha256": "d25b7bd24a1f69689a3697f932d3ddd6eed3b874d40c32bfab7b2786158a1f35",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "radar-openeden-bma-registro": {
+  "url": "https://www.bma.bm/regulated-entities",
+  "horaUtc": "2026-12-24T08:52:46Z",
+  "http": 200,
+  "archivo": "fuentes/radar-openeden-bma-registro.txt",
+  "sha256": "12d8bd78e4e1d99cd04433fb3a0c583a7e290405b1d8bb9ac5cba7087e13a1a0",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión; solo la fila del registro que contiene «OpenEden» (página entera: 6402462 bytes, SHA-256 e846def592cad7dc045bda2693e5c430a5a2298f67a09a231e0ce06a271bb8f9)"
+ },
+ "radar-renga-web": {
+  "url": "https://renga.digitalsecurities.jp/",
+  "horaUtc": "2026-12-24T08:55:29Z",
+  "http": 200,
+  "archivo": "fuentes/radar-renga-web.txt",
+  "sha256": "777ade90065a0369232330f6eac2cda43bdb3551c1523f06ec7faa38c29a62ff",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "radar-shard-web": {
+  "url": "https://shard.africa/",
+  "horaUtc": "2026-12-24T08:52:50Z",
+  "http": 200,
+  "archivo": "fuentes/radar-shard-web.txt",
+  "sha256": "5b757d020e40ecdb2d9525218e519c18c784164d86e86a47d64acea10bd445e5",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

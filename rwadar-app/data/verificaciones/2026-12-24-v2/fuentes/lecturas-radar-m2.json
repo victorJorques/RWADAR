@@ -1,0 +1,67 @@
+{
+ "openeden-hybond": {
+  "url": "https://openeden.com/hybond",
+  "horaUtc": "2026-12-24T08:50:53Z",
+  "http": 200,
+  "archivo": "fuentes/openeden-hybond.txt",
+  "sha256": "cf5e9cd974e7b8d9032932bbfa08ab56d1efa2283b892ef6a239f037ef467cc7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-epxc": {
+  "url": "https://www.ex.io/en/rwa-market/product/EPXC",
+  "horaUtc": "2026-12-24T08:49:40Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-epxc.txt",
+  "sha256": "94b5c5354a4d7a1b6f3f4550838c9312e7c06276b880e792cbe45e2a9857d590",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-grbenji": {
+  "url": "https://www.ex.io/en/rwa-market/product/grBENJI",
+  "horaUtc": "2026-12-24T08:49:45Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-grbenji.txt",
+  "sha256": "df192ebf1843a0ec9101df1a66a07a32b206f0b0b6bcb7c01f4e8035a6a50363",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-tkusd": {
+  "url": "https://www.ex.io/en/rwa-market/product/TKUSD",
+  "horaUtc": "2026-12-24T08:55:51Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-tkusd.txt",
+  "sha256": "a0ba93d5bdf9d4e3d3eb611e420d438b273252f2e8e3c4fe77ae945d42e1b88c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-wtsix": {
+  "url": "https://www.ex.io/en/rwa-market/product/WTSIX",
+  "horaUtc": "2026-12-24T08:56:33Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-wtsix.txt",
+  "sha256": "9cf7a21990a93218ff852373ffd4eb9bfd5179241cfd44ad7eed84019d895be7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-hausera-c16-emision": {
+  "url": "https://drive.google.com/file/d/1yVtK2PBgo59NpJj_EHAZoO5mrx6VCEFj",
+  "horaUtc": "2026-12-24T08:50:02Z",
+  "http": 200,
+  "archivo": "fuentes/radar-hausera-c16-emision.txt",
+  "sha256": "72e91ba850d99e61e4d8c7f72c2e83591913112b0b980b37e017602850cbf6f4",
+  "nota": "texto visible con Chromium, sin sesión",
+  "sha256Lectura": "4451b9b9ba3cadbb09a6cef597f871f42ab8c610499e86cc02e0058c5f6bb0ca"
+ },
+ "radar-kucoin-anuncio-xstocks": {
+  "url": "https://www.kucoin.com/announcement/en-kucoin-spot-to-list-tokenized-stocks-googlx-spyx-qqqx-sndkx-and-mux",
+  "horaUtc": "2026-12-24T08:50:08Z",
+  "http": 200,
+  "archivo": "fuentes/radar-kucoin-anuncio-xstocks.txt",
+  "sha256": "df6ef2c783f96ca55c6e7699238daedc7400b5802cbe9d5d85cefe978eacc100",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-token-city-cnmv-erir": {
+  "url": "https://api.cnmv.es/portal/Consultas/esi/erir_esi?nif=A25988981",
+  "horaUtc": "2026-12-24T08:50:46Z",
+  "http": 200,
+  "archivo": "fuentes/radar-token-city-cnmv-erir.txt",
+  "sha256": "e339c5075615e29c559622dd3b110f239d37e50e5becc18fe3781beba6aa8275",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

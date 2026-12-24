@@ -1,0 +1,226 @@
+{
+ "cnmv-brickwise": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8",
+  "horaUtc": "2026-12-24T08:46:48Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-brickwise.txt",
+  "sha256": "3ce091a648637d9557eaf7f2367e7b3a9f3259bcec90bcd12270e77bf618185d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "dbs-mas": {
+  "url": "https://eservices.mas.gov.sg/fid/institution/detail/166-DBS-BANK-LTD",
+  "horaUtc": "2026-12-24T08:44:58Z",
+  "http": 200,
+  "archivo": "fuentes/dbs-mas.txt",
+  "sha256": "5b5497d67b1e3440d9f0f89209406820cc6c93cff573790e04ac27be81c5b685",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "dbs-pgt-nota": {
+  "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+  "horaUtc": "2026-12-24T08:46:57Z",
+  "http": 403,
+  "archivo": "fuentes/dbs-pgt-nota.txt",
+  "sha256": "07cc26fa1210ba8788d19128e4716c453fc662c934934da7c0f85e52177d59bd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "dbs-pgt-producto": {
+  "url": "https://www.dbs.com.sg/personal/investments/foreign-exchange-gold/physical-gold-token",
+  "horaUtc": "2026-12-24T08:46:52Z",
+  "http": 403,
+  "archivo": "fuentes/dbs-pgt-producto.txt",
+  "sha256": "be6c77825c71e950d144e5cf4f9c2111f287cfbf815a85476edbb4ec0fa0e8d3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "etherfuse-cetes": {
+  "url": "https://etherfuse.com/es/products/stablebonds/cetes",
+  "horaUtc": "2026-12-24T08:45:13Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-cetes.txt",
+  "sha256": "63eac44079c2085f2d9cf488d2e69c44e42550510c7305d5fb060df1a894b4af",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "etherfuse-custodia": {
+  "url": "https://etherfuse.com/es/legal/asset-security",
+  "horaUtc": "2026-12-24T08:45:03Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-custodia.txt",
+  "sha256": "0611a17a30cc0e940bc12855ec249b98c6797c34446083d2956ee307e9e4233f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "etherfuse-eurob": {
+  "url": "https://etherfuse.com/es/products/stablebonds/eurob",
+  "horaUtc": "2026-12-24T08:45:18Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-eurob.txt",
+  "sha256": "f44d8ac6cb1d139b402096f111f3700b52310a28fafd5959a0b3b2f5375436dc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "etherfuse-gilts": {
+  "url": "https://etherfuse.com/es/products/stablebonds/gilts",
+  "horaUtc": "2026-12-24T08:45:22Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-gilts.txt",
+  "sha256": "f9e82f1cd321f02275a6c33147096010c62a2e1f9053773f6a2110f35e7472bf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "etherfuse-legal": {
+  "url": "https://etherfuse.com/es/legal/legal-qa",
+  "horaUtc": "2026-12-24T08:45:08Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-legal.txt",
+  "sha256": "3e53f23d668dc08cc35188042ea650b31612eb590ab88a30a71e8179f9f83131",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "etherfuse-stablebonds": {
+  "url": "https://etherfuse.com/products/stablebonds",
+  "horaUtc": "2026-12-24T08:45:37Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-stablebonds.txt",
+  "sha256": "4ad909100252ba0915862bf2b7ac99fe754503cf8fb46d161d12122b3bd0cddd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "etherfuse-tesouro": {
+  "url": "https://etherfuse.com/es/products/stablebonds/tesouro",
+  "horaUtc": "2026-12-24T08:45:27Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-tesouro.txt",
+  "sha256": "d17a88d0858402f7362419b503898c6d49e105857a1a89b9e588d989eb3e56fb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "etherfuse-ustry": {
+  "url": "https://etherfuse.com/es/products/stablebonds/ustry",
+  "horaUtc": "2026-12-24T08:45:32Z",
+  "http": 200,
+  "archivo": "fuentes/etherfuse-ustry.txt",
+  "sha256": "6edfea2121a5c179727f3cec34c0f9a1fbf0ea146fe91c7ef2876613d4ab03e0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hashkey-jx": {
+  "url": "https://support.hashkey.com/hc/en-gb/articles/63939550989593-HashKey-Earn-Channel-Lists-SBI-Japan-High-Dividend-Equity-Strategy-Token-JX",
+  "horaUtc": "2026-12-24T08:46:41Z",
+  "http": 403,
+  "archivo": "fuentes/hashkey-jx.txt",
+  "sha256": "5bce2851a7e8bc255c7609a5fe022bc26290b997145aa522af15af535efe5824",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "inv-o-raiz-faqs-1211": {
+  "url": "https://raiz.finance/faqs",
+  "horaUtc": "2026-12-24T08:46:13Z",
+  "http": 200,
+  "archivo": "fuentes/inv-o-raiz-faqs-1211.txt",
+  "sha256": "14ee2cac4b3a5851a54c6e4a10741f918023d982f01c71fb2bb1c86cf23398d4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "inv-o-raiz-marco-legal-1211": {
+  "url": "https://raiz.finance/marco-legal",
+  "horaUtc": "2026-12-24T08:46:18Z",
+  "http": 200,
+  "archivo": "fuentes/inv-o-raiz-marco-legal-1211.txt",
+  "sha256": "3cd4d1416bc8d1c6843f1ef77525b1ed4bdae076a7644d1ec7cbc1b07b992708",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "inv-o-raiz-milaires-1211": {
+  "url": "https://raiz.finance/proyectos/milaires",
+  "horaUtc": "2026-12-24T08:46:27Z",
+  "http": 200,
+  "archivo": "fuentes/inv-o-raiz-milaires-1211.txt",
+  "sha256": "d1519464b479264f81863d431bc9fdc0f13e99d48c8e8f79d90fc08b68dcd225",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "inv-o-raiz-proyectos-1211": {
+  "url": "https://raiz.finance/proyectos",
+  "horaUtc": "2026-12-24T08:46:22Z",
+  "http": 200,
+  "archivo": "fuentes/inv-o-raiz-proyectos-1211.txt",
+  "sha256": "be279cbeb1a58552428c8f0fd8755da2245e0437d87cf04d7f8742dd6f6a4620",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "inv-o-superstate-aprime-ficha-1211": {
+  "url": "https://superstate.com/assets/aprime",
+  "horaUtc": "2026-12-24T08:46:32Z",
+  "http": 200,
+  "archivo": "fuentes/inv-o-superstate-aprime-ficha-1211.txt",
+  "sha256": "f3cc3f031f7e7f5e8a42dab7310e4e69506ae75b58be6614754c281176973e95",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "inv-o-superstate-doc-aprime-1211": {
+  "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/aprime",
+  "horaUtc": "2026-12-24T08:44:52Z",
+  "http": 200,
+  "archivo": "fuentes/inv-o-superstate-doc-aprime-1211.txt",
+  "sha256": "3eef2f5c4654e40d8171e8110cd8dea619ab97658b12bbee6f321e294d470d4a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "inv-o-superstate-getting-started-1211": {
+  "url": "https://docs.superstate.com/investors/getting-started",
+  "horaUtc": "2026-12-24T08:44:48Z",
+  "http": 200,
+  "archivo": "fuentes/inv-o-superstate-getting-started-1211.txt",
+  "sha256": "60c7d7629936b248243c5fedaa86d693fd1003b82349c70a4b077d1994104c35",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "libeara-factr": {
+  "url": "https://libeara.com/fundbridge-capital-and-libeara-to-launch-factr-providing-tokenised-access-to-bny-investments-dynamic-factor-premia-strategy/",
+  "horaUtc": "2026-12-24T08:45:59Z",
+  "http": 200,
+  "archivo": "fuentes/libeara-factr.txt",
+  "sha256": "b21e891aff45aa99011c8716db37c65279232c868e77399b752e7291ccb0be14",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "miller-proyecto": {
+  "url": "https://forst-und-land.de/aktuelles-projekt/",
+  "horaUtc": "2026-12-24T08:45:54Z",
+  "http": 200,
+  "archivo": "fuentes/miller-proyecto.txt",
+  "sha256": "48a22a784cb0b23edc67f2342c3b736de4507f3a32a86cdb54fc9553be109840",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "miller-web": {
+  "url": "https://forst-und-land.de/",
+  "horaUtc": "2026-12-24T08:45:48Z",
+  "http": 200,
+  "archivo": "fuentes/miller-web.txt",
+  "sha256": "e93cd7ae4935dcacc493fe18ded5f562b9973aa4495b3997e5c2dcc38399b507",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "own1-web": {
+  "url": "https://ownitnow.at/",
+  "horaUtc": "2026-12-24T08:46:04Z",
+  "http": 200,
+  "archivo": "fuentes/own1-web.txt",
+  "sha256": "52adb6a0f1e01abb55a33504a61947637913f26f2befb7101e186014261d6c88",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ownitnow-terms": {
+  "url": "https://ownitnow.at/terms",
+  "horaUtc": "2026-12-24T08:46:09Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ownitnow-terms.txt",
+  "sha256": "2e54aed5130b03b773a0700fb90b524215ed354c108a70b5d4d6c853d2c6256a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "sbi-jx": {
+  "url": "https://www.sbigroup.co.jp/news/2026/1105_16718.html",
+  "horaUtc": "2026-12-24T08:47:01Z",
+  "http": 403,
+  "archivo": "fuentes/sbi-jx.txt",
+  "sha256": "614b87f8285a77f8f2ad62cf6b4931ce4676854b82d22bdecedd3f7843de9b36",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "sec-iapd-superstate": {
+  "url": "https://adviserinfo.sec.gov/firm/summary/336188",
+  "horaUtc": "2026-12-24T08:44:43Z",
+  "http": 200,
+  "archivo": "fuentes/sec-iapd-superstate.txt",
+  "sha256": "10e0d40775246d37486d23933c7a645841b2cf5afc0f412f66672a9be5b0c6e9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "superstate-comunicado-aprime": {
+  "url": "https://superstate.com/newsroom/superstate-launches-the-first-fund-dedicated-to-apollo-multi-asset-prime-securities",
+  "horaUtc": "2026-12-24T08:46:36Z",
+  "http": 200,
+  "archivo": "fuentes/superstate-comunicado-aprime.txt",
+  "sha256": "bd6905487428c0a02eab379baaee9e1d65075931bfb1321de50a3853ccd0bb76",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

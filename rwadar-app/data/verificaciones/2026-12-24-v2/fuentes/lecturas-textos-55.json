@@ -1,0 +1,18 @@
+{
+ "textos55-ibet": {
+  "url": "https://www.ibet.jp/ibet-for-fin",
+  "horaUtc": "2026-12-24T09:01:37Z",
+  "http": 200,
+  "archivo": "fuentes/textos55-ibet.txt",
+  "sha256": "de113309d885c80a138eb94ca86c23ec0bdc36177e0fd536cf832bc5ec65c830",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "textos55-vara-stake": {
+  "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+  "horaUtc": "2026-12-24T09:01:31Z",
+  "http": 200,
+  "archivo": "fuentes/textos55-vara-stake.txt",
+  "sha256": "2c108a4e5dc95d6d03b8aa06679bfec3d78dd911ed6851b8fe149e8c5b983db2",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

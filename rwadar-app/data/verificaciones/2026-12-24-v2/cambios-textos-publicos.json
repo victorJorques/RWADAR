@@ -1,0 +1,63 @@
+{
+ "fecha": "2026-12-24",
+ "cambios": [
+  {
+   "slug": "stake",
+   "campo": "aval",
+   "antes": "Stake RWA FZE tiene licencia activa de VARA (Dubái), VL/26/11/001 desde el 09/11/2026, para intermediación, con permiso para atender solo a clientes con base en Emiratos.",
+   "ahora": "Stake RWA FZE tiene licencia activa de VARA (Dubái), VL/26/11/001 desde el 09/11/2026, para intermediación y para emitir tokens respaldados por inmuebles. Es la licencia de la entidad, no un aval de cada inmueble.",
+   "ahoraEn": "Stake RWA FZE has an active licence from VARA (Dubai), VL/26/11/001 since 09/11/2026, for broker-dealer services and for issuing tokens backed by real estate. It is the firm’s licence, not an endorsement of each property.",
+   "motivo": "El registro de VARA, leído hoy, cambió la condición de la licencia: ya no la limita a clientes con base en Emiratos y añade la emisión de categoría 1, solo de activos respaldados por inmuebles.",
+   "fuente": {
+    "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+    "literal": "Reference: VL/26/11/001"
+   },
+   "fuentesAdicionales": [
+    {
+     "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+     "literal": "Category 1 VA Issuance"
+    },
+    {
+     "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+     "literal": "Restricted to the issuance of Asset-Referenced Virtual Assets (ARVAs) backed by real estate assets."
+    }
+   ]
+  },
+  {
+   "slug": "boostry",
+   "campo": "nota",
+   "antes": "Empresa tecnológica japonesa que lleva la secretaría de ibet for Fin, la red de un consorcio de bancos y casas de valores para emitir y mover valores tokenizados (security tokens). Según BOOSTRY, por esa red se han emitido en oferta pública unos 157.000 millones de yenes hasta noviembre de 2026. En el consorcio están, entre otras, Nomura Securities y Tokai Tokyo Securities.",
+   "ahora": "Empresa tecnológica japonesa que lleva la secretaría de ibet for Fin, la red de un consorcio de bancos y casas de valores para emitir y mover valores tokenizados (security tokens). Según BOOSTRY, por esa red se han emitido en oferta pública unos 190.000 millones de yenes hasta diciembre de 2026. En el consorcio están, entre otras, Nomura Securities y Tokai Tokyo Securities.",
+   "ahoraEn": "Japanese technology company that runs the secretariat of ibet for Fin, the network of a consortium of banks and securities firms for issuing and moving tokenised securities (security tokens). According to BOOSTRY, about 190 billion yen has been issued in public offerings on that network up to December 2026. The consortium includes, among others, Nomura Securities and Tokai Tokyo Securities.",
+   "motivo": "La cifra de BOOSTRY pasó de unos 157.000 a unos 190.000 millones de yenes, con fecha de diciembre de 2026.",
+   "fuente": {
+    "url": "https://www.ibet.jp/ibet-for-fin",
+    "literal": "約1,900億円"
+   },
+   "fuentesAdicionales": [
+    {
+     "url": "https://www.ibet.jp/ibet-for-fin",
+     "literal": "2026年12月現在（BOOSTRY社調べ）"
+    }
+   ]
+  },
+  {
+   "slug": "tokai-tokyo-securities",
+   "campo": "nota",
+   "antes": "Casa de valores de Nagoya que vende en sus oficinas valores inmobiliarios tokenizados (security tokens); ha colocado nueve y el próximo, sobre el edificio D-Square Shin Sapporo, se pide del 14 al 23 de diciembre desde 1.000.000 de yenes.",
+   "ahora": "Casa de valores de Nagoya que vende en sus oficinas valores inmobiliarios tokenizados (security tokens). Su web lista nueve ya colocados, todos con la venta cerrada.",
+   "ahoraEn": "Securities firm from Nagoya that sells tokenised real estate securities (security tokens) at its branches. Its website lists nine already placed, all with sales closed.",
+   "motivo": "El plazo de solicitudes de D-Square Shin Sapporo terminó el 23/12/2026: la nota deja de anunciarlo como el próximo.",
+   "fuente": {
+    "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+    "literal": "※各商品の募集は終了しています。"
+   },
+   "fuentesAdicionales": [
+    {
+     "url": "https://www.tokaitokyo.co.jp/sto/index.html",
+     "literal": "9 大和ハウスＬｏｇｉトークン－門真・富里－"
+    }
+   ]
+  }
+ ]
+}

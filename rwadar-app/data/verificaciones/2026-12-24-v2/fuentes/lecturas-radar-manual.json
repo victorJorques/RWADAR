@@ -1,0 +1,54 @@
+{
+ "radar-edinet-dsquare-shinsapporo-registro": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf",
+  "horaUtc": "2026-12-24T08:58:24Z",
+  "http": 200,
+  "archivo": "fuentes/radar-edinet-dsquare-shinsapporo-registro.txt",
+  "sha256": "a2659b6f4eb62eddfa3ebad105b9cf23e5853bd892605e4b7704a06719325f05",
+  "sha256Pdf": "8a30f701c088297cf12526500e2e6b6ebea539ebafbc9d70a9ba8578e85b219d",
+  "nota": "PDF público bajado hoy con curl (agente por defecto, sin sesión): su SHA-256 es el mismo que el del 12/12 y los días siguientes. El texto se extrajo hoy de ese mismo PDF con pdftotext -layout."
+ },
+ "radar-spiko-regafi-pasaporte-es": {
+  "url": "https://www.regafi.fr/api/explore/v2.1/catalog/datasets/prd-banque-passeports-sortants/records?where=id_referentiel%3D751211%20and%20pays%3D%22ESPAGNE%22",
+  "horaUtc": "2026-12-24T08:58:25Z",
+  "http": 200,
+  "archivo": "fuentes/radar-spiko-regafi-pasaporte-es.txt",
+  "sha256": "fdf10d2d445b2cc90fec0c31215cd065cdab7c0a325cba03fceb47d2a7de66c6",
+  "api": true,
+  "nota": "API pública de pasaportes salientes de REGAFI, leída con curl (agente por defecto, sin sesión)"
+ },
+ "liqi-cvm-crowdfunding": {
+  "url": "https://dados.cvm.gov.br/dados/CROWDFUNDING/CAD/DADOS/cad_crowdfunding.zip",
+  "horaUtc": "2026-12-24T08:58:26Z",
+  "http": 200,
+  "archivo": "fuentes/liqi-cvm-crowdfunding.txt",
+  "sha256": "fb9ba2277729f85cdc3e480bcb108b2513752e2506ee619be44c469cc5562505",
+  "sha256Zip": "e300ebfb7be80a9f1207b052b54a218805f3901f28f966cb03646cfbe150a22b",
+  "nota": "Datos abiertos de la CVM bajados con curl (agente por defecto, sin sesión); la copia guarda la cabecera y la fila de Liqi sin el correo ni el teléfono"
+ },
+ "radar-sgf-esma-casp": {
+  "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+  "horaUtc": "2026-12-24T08:58:26Z",
+  "http": 200,
+  "archivo": "fuentes/radar-sgf-esma-casp.txt",
+  "sha256": "815788d354f855c1b5029f894bfafd11ec61851eb70e4991a19daf4b84d4121b",
+  "sha256Csv": "07dd4581f1c72c24578ab3ea134fe708e1e52bc5c5d6ce79117737222b2f64ad",
+  "nota": "CSV público del registro MiCA de la ESMA bajado con curl (agente por defecto, sin sesión); la copia guarda la cabecera y la fila de SG-FORGE"
+ },
+ "radar-spiko-amf-cerrada": {
+  "url": "https://geco.amf-france.org/back-office/funds/compartment/c79399",
+  "horaUtc": "2026-12-24T08:58:27Z",
+  "http": 418,
+  "archivo": "fuentes/radar-spiko-amf-cerrada.txt",
+  "sha256": "61df956efd994b7de628a902a603f041b1d2ec400e13b10130698e14c5762b66",
+  "nota": "La web de la AMF está cerrada por mantenimiento del 23/12/2026 a las 18 h al 28/12/2026 a las 9 h (aviso de la propia AMF)"
+ },
+ "radar-sgf-amf-cerrada": {
+  "url": "https://www.amf-france.org/en/warnings/white-lists/casp/societe-generale-forge",
+  "horaUtc": "2026-12-24T08:58:27Z",
+  "http": 503,
+  "archivo": "fuentes/radar-sgf-amf-cerrada.txt",
+  "sha256": "e0f194a1d0d40af8eb9bced6aa7e04a61d05a9bc2f9c7e9a6da59bf301787624",
+  "nota": "La web de la AMF está cerrada por mantenimiento del 23/12/2026 a las 18 h al 28/12/2026 a las 9 h (aviso de la propia AMF)"
+ }
+}
