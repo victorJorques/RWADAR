@@ -21,6 +21,12 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 - **«Hoy no cobramos nada»** en la portada (web y app) y en el pie de todas las páginas. Si cambia el pie: `rwadar-cabecera.js`,
   `rwadar-fichas.js` y `rwadar-academy.js`.
 - **Caducan pronto:** DBS y HashKey (su web da 403) y unas 21 ofertas el 31/12.
+- **Publicado:** PR #492, #493 y #494; web en producción (11:00 h), comprobada a 390 y 1366 px; OTA de Android (25) e iPhone (2).
+  Avisos: a las 11:07 el de la actualización (149, `anunciar`) y a las 11:58 el 143, a mano (`publicar-retenido`), porque el reloj se saltaba
+  ese turno; 14 h y 16 h, solos.
+- **Tarde (17:15 h):** dos noticias fechadas el 24/12 (cuatro casas de bolsa coreanas; Touchstone completa D-Square), con
+  `noticias/montar-tarde.py`; salen Nueva Zelanda y Kakao Pay. Alpha Modus–CycleX, fuera (403).
+- **Norma nueva de Víctor:** el primer aviso es el de la propia actualización y anuncia lo que trae (`NORMAS-ACTUALIZAR.md`, 8).
 - **Pruebas:** las siete partes de la batería y la app, en verde. En esta máquina, cuatro partes a la vez pasan el tope de 25 s de dos pruebas:
   se repiten sueltas.
 

@@ -39,6 +39,22 @@
   "sha256": "5b15f8903ecab8f3537934381f56377a2d64ca7e407a55d94ea6d257f80cc47a",
   "nota": "texto visible con Chromium, sin sesión"
  },
+ "nt-corea": {
+  "url": "https://newspim.com/news/view/20261224000198",
+  "horaUtc": "2026-12-24T16:17:03Z",
+  "http": 200,
+  "archivo": "fuentes/nt-corea.txt",
+  "sha256": "c03bec27d5f2e0cf72b584c96d0ab3625ba59daf37d720135021286e86416254",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-dsquare": {
+  "url": "https://prtimes.com/main/html/rd/p/000000004.000194841.html",
+  "horaUtc": "2026-12-24T16:16:57Z",
+  "http": 200,
+  "archivo": "fuentes/nt-dsquare.txt",
+  "sha256": "a733b035c375198437936b7e4f4c611ec3e94cf01458e1f01cf7bcd3348be3a2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
  "nt-dtcc": {
   "url": "https://www.meridial.io/resources/institutional-watch/incumbents-tokenized-assets-own-rails",
   "horaUtc": "2026-12-24T09:04:22Z",

@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-12-24",
+ "nota": "Barrido de la tarde: noticias fechadas hoy por su fuente.",
+ "entra": [
+  "corea-cuatro-casas-valores-token-2026-12-24",
+  "touchstone-d-square-sapporo-emision-completada-2026-12-24"
+ ],
+ "sale": [
+  "kakao-pay-coinbase-stablecoin-won-2026-12-21",
+  "payments-nz-consulta-stablecoins-depositos-2026-12-21"
+ ],
+ "fuera": [
+  {
+   "id": "alpha-modus-cyclex",
+   "motivo": "GlobeNewswire y la SEC responden 403; además, un documento de la SEC citado por el buscador habla de un comunicado anterior, del 07/12."
+  },
+  {
+   "id": "binance-kgi",
+   "motivo": "Su fuente la fecha el 23/12."
+  },
+  {
+   "id": "tesoro-genius-act",
+   "motivo": "Es del 23/12."
+  }
+ ]
+}
