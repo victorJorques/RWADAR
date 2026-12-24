@@ -219,7 +219,7 @@
 .x-nc-ante::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cat);flex:none}
 .x-nc-ante .nt-hoy{margin-left:auto}
 .x-nc .nt-hoy{padding:0;border:0;background:none;color:var(--x-verde);font-size:.75rem;font-weight:800;letter-spacing:0;text-transform:none;white-space:nowrap}
-.x-nc .nt-hoy::before{content:"● ";content:"● "/""}
+.x-nc .nt-hoy::before{content:""}
 .x-nc .nt-hoy--ayer{color:var(--x-tx2)}.x-nc .nt-hoy--ayer::before{content:none}
 .x-nc-tit{display:block;margin:0;color:var(--x-tx);font:700 .9375rem/1.32 var(--x-letra);letter-spacing:-.012em}
 .x-nc-tit .nt-abrir{display:inline;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;text-align:left;cursor:pointer}

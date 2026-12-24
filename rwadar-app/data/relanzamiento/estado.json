@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Noticias de la tarde del 24/12/2026: entran dos fechadas hoy por su fuente (cuatro casas de bolsa coreanas; emisión completada de D-Square Shin Sapporo) y salen dos del 21/12. El catálogo no cambia.",
+  "nota": "Un solo punto junto a «Hoy» en las tarjetas de noticias (CSS). El catálogo no cambia.",
   "revisionAprobada": {
-    "commit": "3fadf74fca6bc2991d7fff5c19e55a2f0a26223b",
-    "contenidoSha256": "sha256:4f2415db684a05e086fac18cacc9bd0f77edeb123dc85305d014956d521d5667",
+    "commit": "8d320f68049a6f2f15bd924312e6da9e890a9409",
+    "contenidoSha256": "sha256:0e78b6395b87132bcf2278c39eca54eb2abd159fa0c779fc3cd4ad8816e5ee89",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
