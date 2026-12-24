@@ -1,12 +1,396 @@
 {
  "version": 1,
- "actualizadoEl": "2026-12-21",
+ "actualizadoEl": "2026-12-24",
  "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
  "noticias": [
   {
-   "id": "investax-galactica-pegasus-4-financiacion-maritima-2026-12-21",
+   "id": "ondo-asset-management-one-etf-japon-2026-12-23",
+   "fecha": "2026-12-23",
+   "seccion": "hoy",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "Japón quiere sus ETF en token. Los japoneses, fuera",
+   "resumen": "La gestora japonesa Asset Management One y Ondo han firmado un acuerdo para estudiar cómo llevar sus ETF a blockchain. Es un memorando: no hay producto, fecha ni condiciones. Se dirige a residentes de fuera de Japón y de EE. UU., porque la plataforma de Ondo no admite a los de esos dos países.",
+   "porQueImporta": "Es la segunda gran gestora asiática que se acerca a Ondo este mes, tras la coreana Hanwha. Un acuerdo de estudio no es un lanzamiento: hoy no se puede comprar nada.",
+   "en": {
+    "titulo": "Japan wants its ETFs as tokens. Not for the Japanese",
+    "resumen": "Japanese manager Asset Management One and Ondo have signed an agreement to explore taking its ETFs onto a blockchain. It is a memorandum: there is no product, date or terms. It targets residents outside Japan and the US, because Ondo’s platform does not admit residents of those two countries.",
+    "porQueImporta": "It is the second large Asian manager to approach Ondo this month, after Korea’s Hanwha. An agreement to explore is not a launch: there is nothing to buy today.",
+    "tituloInformativo": "Asset Management One and Ondo sign an agreement to explore tokenising Japanese ETFs"
+   },
+   "fuente": {
+    "nombre": "Asset Management One: comunicado del 23/12/2026",
+    "url": "https://www.am-one.co.jp/pdf/news/535/20261223_NewsRelease.pdf",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "Asset Management One y Ondo firman un acuerdo para estudiar la tokenización de ETF japoneses",
+   "imagen": "tokio-torres-oficinas"
+  },
+  {
+   "id": "paris-acciones-tokenizadas-2030-informe-2026-12-23",
+   "fecha": "2026-12-23",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "UE",
+   "titulo": "París quiere ser la bolsa de las acciones en token en 2030",
+   "resumen": "Un grupo de trabajo del sector financiero francés propone que París sea un centro de acciones tokenizadas en 2030. Su informe, publicado por el Tesoro, el Banco de Francia y la AMF, hace 17 recomendaciones: pide que el régimen piloto de la UE sea permanente y que los países reconozcan igual estos valores.",
+   "porQueImporta": "Son propuestas, no normas. Pero señalan lo que falta para comprar una acción en token con los mismos derechos en toda la UE: una ley común.",
+   "en": {
+    "titulo": "Paris wants to be the home of tokenised shares by 2030",
+    "resumen": "A working group from France’s financial industry proposes making Paris a hub for tokenised shares by 2030. Its report, published by the Treasury, the Bank of France and the AMF, makes 17 recommendations: it asks for the EU pilot regime to become permanent and for countries to recognise these securities alike.",
+    "porQueImporta": "These are proposals, not rules. But they point to what is missing before a tokenised share carries the same rights across the EU: a common law.",
+    "tituloInformativo": "French working group proposes making Paris a hub for tokenised shares by 2030"
+   },
+   "fuente": {
+    "nombre": "Cointelegraph en español, 23/12/2026",
+    "url": "https://cointelegraph.es/news/paris-tokenized-stock-hub-2030-working-group",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "Un grupo de trabajo francés propone convertir París en un centro de acciones tokenizadas para 2030",
+   "imagen": "paris-barrio-negocios-dia"
+  },
+  {
+   "id": "vaneck-vltxx-vault-superstate-2026-12-22",
+   "fecha": "2026-12-22",
+   "seccion": "hoy",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "VanEck abre un fondo en token desde 1.000 dólares",
+   "resumen": "VanEck lanzó el 22/12 VLTXX, un fondo monetario registrado en EE. UU. que tiene efectivo, deuda pública y repos. Cada token VAULT es una participación y se entra desde 1.000 dólares en la plataforma de Superstate. Busca mantener 1 dólar por participación, pero no lo asegura: se puede perder dinero.",
+   "porQueImporta": "Otros fondos parecidos piden 100.000 dólares o más. No está confirmado que se pueda contratar desde España: su ficha en RWAdar lo dice.",
+   "en": {
+    "titulo": "VanEck opens a tokenised fund from 1,000 dollars",
+    "resumen": "On 22/12 VanEck launched VLTXX, a US-registered money market fund holding cash, government debt and repos. Each VAULT token is one share, with a 1,000 dollar minimum on Superstate’s platform. It seeks to keep a 1 dollar share price but cannot assure it: you can lose money.",
+    "porQueImporta": "Similar funds ask for 100,000 dollars or more. Access from Spain is not confirmed: its RWAdar page says so.",
+    "tituloInformativo": "VanEck launches its tokenised money market fund VLTXX with Superstate, represented by the VAULT token"
+   },
+   "fuente": {
+    "nombre": "VanEck: comunicado del 22/12/2026",
+    "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "VanEck lanza con Superstate su fondo monetario tokenizado VLTXX, representado por el token VAULT",
+   "imagen": "real-tesoro-eeuu-fachada"
+  },
+  {
+   "id": "cnmv-clones-astralis-alantra-diciembre-2026",
    "fecha": "2026-12-21",
    "seccion": "hoy",
+   "categoria": "riesgo",
+   "ambito": "España",
+   "titulo": "¿Tu asesor es el de verdad? La CNMV avisa de tres clones",
+   "resumen": "La CNMV avisó el 21/12 de una web que imita a Astralis Financial Services y, el 14/12, de otras dos que copian los nombres de Alantra e Investors Gate. Las firmas auténticas no tienen relación con esas webs. En las mismas fechas advirtió de otras seis entidades no registradas.",
+   "porQueImporta": "Un clon usa el nombre y el número de registro de una entidad real. Antes de enviar dinero, busca la web oficial en el registro de la CNMV y llama al teléfono que consta allí.",
+   "en": {
+    "titulo": "Is your adviser the real one? Spain warns of three clones",
+    "resumen": "On 21/12 the CNMV warned of a website imitating Astralis Financial Services and, on 14/12, of two others copying the Alantra and Investors Gate names. The genuine firms have no link to those websites. On the same dates it also warned of six other unregistered entities.",
+    "porQueImporta": "A clone uses the name and registration number of a real firm. Before sending money, look up the official website in the CNMV register and call the phone number listed there.",
+    "tituloInformativo": "Spain’s CNMV warns of websites posing as registered firms, on 14 and 21 December"
+   },
+   "fuente": {
+    "nombre": "CNMV: listado de advertencias (14 y 21/12/2026)",
+    "url": "https://www.cnmv.es/portal/ResultadoBusqueda?tipo=1&lang=es",
+    "tipo": "regulador"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "La CNMV advierte de webs que se hacen pasar por entidades registradas, el 14 y el 21 de diciembre",
+   "imagen": "real-cnmv-entrada-edison"
+  },
+  {
+   "id": "cnmv-circular-3-2026-infraestructuras-dlt",
+   "fecha": "2026-12-21",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "España",
+   "titulo": "Los mercados en blockchain rendirán cuentas como la Bolsa",
+   "resumen": "El BOE publicó el 21/12 la Circular 3/2026 de la CNMV. Incluye a los mercados autorizados con el régimen piloto europeo de blockchain en las normas contables de las infraestructuras españolas, con cuentas trimestrales. Entra en vigor el 1 de enero de 2027.",
+   "porQueImporta": "En España hay dos: Securitize Europe y Bit2Me STX. La norma vigila las cuentas de quien lleva el mercado; no avala lo que se negocie dentro ni asegura que haya compradores.",
+   "en": {
+    "titulo": "Blockchain markets in Spain will report like an exchange",
+    "resumen": "On 21/12 Spain’s official gazette published CNMV Circular 3/2026. It brings markets authorised under the EU blockchain pilot regime into the accounting rules for Spanish market infrastructures, with quarterly accounts. It takes effect on 1 January 2027.",
+    "porQueImporta": "Spain has two: Securitize Europe and Bit2Me STX. The rule covers the accounts of whoever runs the market; it does not endorse what trades there or ensure there will be buyers.",
+    "tituloInformativo": "CNMV Circular 3/2026 brings DLT markets under the accounting rules for market infrastructures"
+   },
+   "fuente": {
+    "nombre": "BOE: Circular 3/2026 de la CNMV (21/12/2026)",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26659",
+    "tipo": "organismo"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "La Circular 3/2026 de la CNMV incluye a los mercados DLT en las normas contables de las infraestructuras",
+   "imagen": "real-bolsa-madrid-fachada"
+  },
+  {
+   "id": "colombia-ley-cripto-ya-proyecto-2026-12-15",
+   "fecha": "2026-12-21",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "Mundo",
+   "titulo": "Colombia vuelve a intentar su ley cripto",
+   "resumen": "Un grupo de congresistas presentó el 15/12 el proyecto «Ley Cripto Ya». Propone un registro nacional a cargo de la Superintendencia Financiera, separar el dinero de los clientes del de la empresa y sanciones. El proyecto anterior se archivó en junio tras aprobar un solo debate.",
+   "porQueImporta": "Todavía no hay ley: quien ofrece estos servicios en Colombia no tiene ese registro. Si se aprobara, el Gobierno tendría seis meses para reglamentarla.",
+   "en": {
+    "titulo": "Colombia tries again with its crypto law",
+    "resumen": "On 15/12 a group of lawmakers filed the «Ley Cripto Ya» bill. It proposes a national register run by the financial supervisor, keeping client money separate from the firm’s, and penalties. The previous bill was shelved in June after passing only one debate.",
+    "porQueImporta": "There is no law yet: firms offering these services in Colombia have no such register. If passed, the government would have six months to write the detailed rules.",
+    "tituloInformativo": "Colombian lawmakers file the «Ley Cripto Ya» bill for virtual asset service providers"
+   },
+   "fuente": {
+    "nombre": "NAVIRDO: radar regulatorio del 21/12/2026",
+    "url": "https://navirdo.com/radar-regulatorio-latam-6/",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "Congresistas colombianos presentan el proyecto «Ley Cripto Ya» para los proveedores de activos virtuales",
+   "imagen": "medellin-calle-arboles"
+  },
+  {
+   "id": "brasil-5614-activos-tokenizados-2026-12-20",
+   "fecha": "2026-12-20",
+   "seccion": "hoy",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "Brasil ya suma 5.614 activos en token: qué hay dentro",
+   "resumen": "Brasil ha emitido 5.614 activos tokenizados desde 2012, por unos 13.550 millones de reales, según RWA Monitor. Solo hasta julio de 2026 se registraron 684, por 6.870 millones. La mayoría dan derechos de cobro, como facturas o participaciones, y no la propiedad de un inmueble.",
+   "porQueImporta": "La media de 2026 ronda los 10 millones de reales por emisión: son operaciones grandes, no para el pequeño ahorrador. La cifra es lo emitido, no lo que sigue vivo.",
+   "en": {
+    "titulo": "Brazil already counts 5,614 tokenised assets: what is inside",
+    "resumen": "Brazil has issued 5,614 tokenised assets since 2012, worth about 13.55 billion reais, according to RWA Monitor. In 2026, up to July, 684 were registered, worth 6.87 billion. Most give economic claims, such as receivables or stakes, not ownership of a property.",
+    "porQueImporta": "The 2026 average is around 10 million reais per issue: these are large deals, not for small savers. The figure is what has been issued, not what is still outstanding.",
+    "tituloInformativo": "Brazil totals 5,614 tokenised assets since 2012, worth about 13.55 billion reais"
+   },
+   "fuente": {
+    "nombre": "Orbe Finance, con datos de RWA Monitor (20/12/2026)",
+    "url": "https://www.orbefinance.ia.br/2026/12/brasil-tem-5614-ativos-tokenizados.html",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "Brasil acumula 5.614 activos tokenizados desde 2012, por unos 13.550 millones de reales",
+   "imagen": "rio-centro-bahia"
+  },
+  {
+   "id": "econ-parlamento-europeo-umbral-dlt-300000-millones",
+   "fecha": "2026-12-19",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "UE",
+   "titulo": "Europa quiere más sitio para los mercados en blockchain",
+   "resumen": "La comisión de Asuntos Económicos del Parlamento Europeo votó el 7/12, por 38 votos a 8, subir a 300.000 millones de euros el tope del régimen piloto para mercados en blockchain. También quiere que los supervise directamente la ESMA. No es ley: falta negociarlo con el Consejo.",
+   "porQueImporta": "Afecta a los dos mercados españoles autorizados, Securitize Europe y Bit2Me STX. Un tope más alto deja crecer al mercado, pero no trae por sí solo compradores.",
+   "en": {
+    "titulo": "Europe wants more room for blockchain markets",
+    "resumen": "On 7/12 the European Parliament’s economic affairs committee voted, 38 to 8, to raise the cap on the pilot regime for blockchain markets to 300 billion euros. It also wants ESMA to supervise them directly. It is not law: it still has to be negotiated with the Council.",
+    "porQueImporta": "It affects Spain’s two authorised markets, Securitize Europe and Bit2Me STX. A higher cap lets the market grow, but does not bring buyers by itself.",
+    "tituloInformativo": "European Parliament’s ECON committee backs raising the DLT pilot threshold to 300 billion euros"
+   },
+   "fuente": {
+    "nombre": "TokenPiso, 19/12/2026",
+    "url": "https://www.tokenpiso.com/articulos/ue-dlt-pilot-umbral-300000-millones-comision-econ/",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "La comisión ECON del Parlamento Europeo apoya subir a 300.000 millones el umbral del régimen piloto DLT",
+   "imagen": "real-parlamento-europeo-bruselas"
+  },
+  {
+   "id": "spiko-amundi-eursafo-2300-millones",
+   "fecha": "2026-12-18",
+   "seccion": "hoy",
+   "categoria": "mercado",
+   "ambito": "UE",
+   "titulo": "El fondo en euros de Spiko y Amundi ya mide 2.300 millones",
+   "resumen": "La clase en euros de SAFO, el fondo tokenizado de Spiko y Amundi, sumaba 2.300 millones de dólares el 18/12, según RWA.xyz: un tamaño parecido al de BUIDL, el fondo de BlackRock. La clase en dólares tenía otros 462,6 millones.",
+   "porQueImporta": "Un fondo europeo y en euros se pone a la altura del más conocido de EE. UU. El tamaño no dice si te conviene: mira en su ficha qué compra y cómo se sale.",
+   "en": {
+    "titulo": "Spiko and Amundi’s euro fund has reached 2.3 billion",
+    "resumen": "The euro share class of SAFO, the tokenised fund from Spiko and Amundi, stood at 2.3 billion dollars on 18/12, according to RWA.xyz: about the size of BUIDL, BlackRock’s fund. The dollar class held another 462.6 million.",
+    "porQueImporta": "A European fund in euros now matches the best-known US one in size. Size does not tell you whether it suits you: check its page for what it buys and how you exit.",
+    "tituloInformativo": "The euro share class of SAFO, Spiko and Amundi’s tokenised fund, reaches 2.3 billion dollars"
+   },
+   "fuente": {
+    "nombre": "Boursorama (Cryptoast), 18/12/2026",
+    "url": "https://www.boursorama.com/bourse/actualites/spiko-la-pepite-francaise-qui-concurrence-blackrock-dans-la-tokenisation-06d386f68d2061424b9f5b9e8ed7647c",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "La clase en euros de SAFO, el fondo tokenizado de Spiko y Amundi, llega a 2.300 millones de dólares",
+   "imagen": "real-monedas-euro-bandera"
+  },
+  {
+   "id": "sec-equiniti-conversion-acciones-token-2026-12-18",
+   "fecha": "2026-12-18",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "Mundo",
+   "titulo": "De acción a token casi al instante: la SEC no lo frena",
+   "resumen": "El personal de la SEC respondió el 18/12 que no actuará contra las empresas que usen el programa de Equiniti para convertir sus acciones en token, o al revés, sin registrar cada cambio. Hoy ese paso suele tardar varios días; en ciertos casos podrá ser casi inmediato, a cualquier hora.",
+   "porQueImporta": "Aquí el token es la acción, anotada en los libros de la empresa, no una copia que sigue su precio. La respuesta solo cubre una parte de la ley y la cuenta el despacho que la pidió.",
+   "en": {
+    "titulo": "Share to token almost instantly: the SEC does not object",
+    "resumen": "On 18/12 SEC staff replied that they will not act against companies using Equiniti’s programme to turn their shares into tokens, or back, without registering each change. That step usually takes several days today; in some cases it could be near-instant, at any hour.",
+    "porQueImporta": "Here the token is the share, recorded in the company’s books, not a copy that tracks its price. The reply covers only one part of the law and is reported by the law firm that asked for it.",
+    "tituloInformativo": "SEC staff do not object to Equiniti’s programme to move shares into tokens and back"
+   },
+   "fuente": {
+    "nombre": "Davis Polk, abogados de Equiniti (18/12/2026)",
+    "url": "https://www.davispolk.com/print/pdf/node/118096?x=.pdf",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "El personal de la SEC no se opone al programa de Equiniti para pasar acciones a token y al revés",
+   "imagen": "real-sec-washington"
+  },
+  {
+   "id": "onyze-anuncia-autorizacion-mica-cnmv",
+   "fecha": "2026-12-17",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "España",
+   "titulo": "Onyze anuncia su permiso MiCA. Aún no puede empezar",
+   "resumen": "La española Onyze anunció el 15/12 que la CNMV la ha autorizado como proveedor de criptoactivos con MiCA, para custodiar, ejecutar y transmitir órdenes y transferir. Según la empresa, podrá empezar cuando acabe los trámites pendientes y su inscripción.",
+   "porQueImporta": "Trabaja para bancos y entidades, no para particulares. Hasta que conste en el registro, en RWAdar aparece como «anunciado»: un comunicado de la empresa no sustituye al registro.",
+   "en": {
+    "titulo": "Onyze announces its MiCA permit. It cannot start yet",
+    "resumen": "Spain’s Onyze announced on 15/12 that the CNMV has authorised it as a crypto-asset provider under MiCA, covering custody, executing and passing on orders, and transfers. The company says it can start once it completes pending formalities and its registration.",
+    "porQueImporta": "It serves banks and institutions, not private individuals. Until it appears in the register, RWAdar shows it as «announced»: a company statement does not replace the register.",
+    "tituloInformativo": "Onyze announces MiCA authorisation from the CNMV and awaits final steps before operating"
+   },
+   "fuente": {
+    "nombre": "BitDiario, 17/12/2026",
+    "url": "https://bitdiario.com/anuncio-autorizacion-mica-onyze-cnmv-espana-17-diciembre-2026/",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "Onyze anuncia la autorización MiCA de la CNMV y espera a completar los trámites para operar",
+   "imagen": "movil-cartera-mesa"
+  },
+  {
+   "id": "xstocks-88-acciones-hong-kong-2026-12-16",
+   "fecha": "2026-12-17",
+   "seccion": "hoy",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "88 empresas de Hong Kong, en token. La lista no se publica",
+   "resumen": "xStocks, la marca de acciones en token del grupo de Kraken, anunció el 16/12 otros 88 tokens de empresas que cotizan en Hong Kong. Dice que cada uno se respalda con acciones reales en un custodio regulado. El comunicado no da la lista completa de empresas.",
+   "porQueImporta": "Un xStock sigue el precio de la acción, pero no te hace accionista. Qué tokens se pueden comprar depende del país: mira la ficha de Kraken xStocks en RWAdar.",
+   "en": {
+    "titulo": "88 Hong Kong companies as tokens. The list is not published",
+    "resumen": "xStocks, the tokenised share brand of Kraken’s group, announced on 16/12 another 88 tokens of companies listed in Hong Kong. It says each is backed by real shares held with a regulated custodian. The statement does not give the full list of companies.",
+    "porQueImporta": "An xStock tracks the share price but does not make you a shareholder. Which tokens you can buy depends on your country: see the Kraken xStocks page on RWAdar.",
+    "tituloInformativo": "xStocks adds 88 tokens of Hong Kong-listed shares with GTN"
+   },
+   "fuente": {
+    "nombre": "Observatorio Blockchain, 17/12/2026",
+    "url": "https://observatorioblockchain.com/tokenizacion/xstocks-88-acciones-hong-kong/",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "xStocks suma 88 tokens de acciones cotizadas en Hong Kong con GTN",
+   "imagen": "hong-kong-bahia-dia"
+  },
+  {
+   "id": "securitize-tres-fondos-injective-2026-12-16",
+   "fecha": "2026-12-16",
+   "seccion": "hoy",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "Tres fondos de crédito en token estrenan red: Injective",
+   "resumen": "Securitize anunció el 16/12 que tres fondos llegan a la red Injective: HINC, de deuda de alto riesgo; STAC, de préstamos a empresas empaquetados; y SCOPE, de crédito privado de Hamilton Lane. Solo para inversores que cumplan sus requisitos en los países permitidos.",
+   "porQueImporta": "La idea es poder usarlos como garantía de préstamos, pero el anuncio no dice que ya se acepten. Estar en otra red no cambia el riesgo del fondo ni quién puede entrar.",
+   "en": {
+    "titulo": "Three tokenised credit funds reach a new network: Injective",
+    "resumen": "On 16/12 Securitize announced that three funds are reaching the Injective network: HINC, high-yield debt; STAC, packaged corporate loans; and SCOPE, Hamilton Lane private credit. Only for investors who meet its requirements in permitted countries.",
+    "porQueImporta": "The aim is to use them as loan collateral, but the announcement does not say they are accepted yet. Being on another network does not change the fund’s risk or who can enter.",
+    "tituloInformativo": "Securitize brings the tokenised funds HINC, STAC and SCOPE to the Injective network"
+   },
+   "fuente": {
+    "nombre": "ChainReport, sobre el anuncio de Securitize del 16/12/2026",
+    "url": "https://chainreport.co/securitize-brings-three-tokenized-funds-to-injective/",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "Securitize lleva a la red Injective los fondos tokenizados HINC, STAC y SCOPE",
+   "imagen": "nueva-york-midtown-manana"
+  },
+  {
+   "id": "fca-banco-inglaterra-hoja-ruta-tokenizacion-2028",
+   "fecha": "2026-12-07",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "Mundo",
+   "titulo": "Londres pone fecha a los valores en token: 2028",
+   "resumen": "La FCA y el Banco de Inglaterra publicaron el 7/12 una hoja de ruta con 18 medidas. Prevén un régimen permanente para emitir y liquidar valores tokenizados a mediados de 2028 y conectarlos ese año con el dinero del banco central. Mientras, las empresas pueden usar su entorno de pruebas.",
+   "porQueImporta": "Reino Unido da un calendario mientras la UE aún negocia el suyo. Es para el mercado mayorista: bancos, gestoras e infraestructuras, no una puerta para particulares.",
+   "en": {
+    "titulo": "London sets a date for tokenised securities: 2028",
+    "resumen": "On 7/12 the FCA and the Bank of England published a roadmap with 18 measures. They plan a permanent regime for issuing and settling tokenised securities by mid-2028, linked that year to central bank money. Meanwhile, firms can use their sandbox.",
+    "porQueImporta": "The UK has a timetable while the EU is still negotiating its own. It is for the wholesale market: banks, managers and infrastructures, not a door for private individuals.",
+    "tituloInformativo": "The FCA and the Bank of England publish a roadmap with 18 measures for tokenisation"
+   },
+   "fuente": {
+    "nombre": "Autoridad de Conducta Financiera, 07/12/2026",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+    "tipo": "regulador"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "La FCA y el Banco de Inglaterra publican una hoja de ruta con 18 medidas para la tokenización",
+   "imagen": "londres-city-piedra"
+  },
+  {
+   "id": "amundi-stoxx600-schroders-emergentes-token",
+   "fecha": "2026-11-11",
+   "seccion": "hoy",
+   "categoria": "producto",
+   "ambito": "UE",
+   "titulo": "Amundi y Schroders: dos fondos en token, dos caminos",
+   "resumen": "En noviembre, Amundi creó una clase en token de su fondo STOXX Europe 600, de 22.800 millones de euros. El de Schroders, de deuda emergente, llegó a Solana de otra forma: un vehículo de las Islas Vírgenes compra el fondo y emite el token, desde 100.000 dólares y solo para profesionales de fuera de EE. UU.",
+   "porQueImporta": "En el primero tienes una participación del fondo europeo; en el segundo, un token de otra sociedad. Se parecen en la pantalla, pero tus derechos no son los mismos.",
+   "en": {
+    "titulo": "Amundi and Schroders: two tokenised funds, two routes",
+    "resumen": "In November, Amundi created a tokenised share class of its 22.8 billion euro STOXX Europe 600 fund. Schroders’ emerging market debt fund reached Solana another way: a British Virgin Islands vehicle buys the fund and issues the token, from 100,000 dollars, only for professionals outside the US.",
+    "porQueImporta": "With the first you hold a share of the European fund; with the second, a token from another company. They look alike on screen, but your rights are not the same.",
+    "tituloInformativo": "Amundi tokenises a STOXX Europe 600 fund share class and Schroders reaches Solana via an outside vehicle"
+   },
+   "fuente": {
+    "nombre": "Investre, 11/11/2026",
+    "url": "https://www.investre.eu/post/tokenisation-news-11th-november-2026",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "Amundi tokeniza una clase de su fondo STOXX Europe 600 y Schroders llega a Solana con un vehículo externo",
+   "imagen": "real-bolsa-francfort-toro-oso"
+  },
+  {
+   "id": "dtcc-tokenizacion-produccion-morgan-stanley",
+   "fecha": "2026-11-06",
+   "seccion": "hoy",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "El almacén de Wall Street ya guarda acciones en token",
+   "resumen": "El servicio de tokenización de DTCC, donde se registran casi todos los valores de EE. UU., funciona desde el 28/10 con 20 participantes y 34 valores admitidos: acciones del Russell 1000, ETF y deuda del Tesoro. Morgan Stanley dice ser de los primeros bancos en usarlo.",
+   "porQueImporta": "No es una copia creada por un tercero: la hace la propia infraestructura del mercado. Por ahora es para entidades participantes, no para particulares.",
+   "en": {
+    "titulo": "Wall Street’s vault now holds shares as tokens",
+    "resumen": "The tokenisation service of DTCC, where almost all US securities are recorded, has been live since 28/10 with 20 participants and 34 eligible securities: Russell 1000 shares, ETFs and Treasuries. Morgan Stanley says it is among the first banks to use it.",
+    "porQueImporta": "It is not a copy made by a third party: the market’s own infrastructure creates it. For now it is for participating institutions, not private individuals.",
+    "tituloInformativo": "DTCC’s tokenisation service has been live since 28 October with 20 participants"
+   },
+   "fuente": {
+    "nombre": "Meridial, 06/11/2026",
+    "url": "https://www.meridial.io/resources/institutional-watch/incumbents-tokenized-assets-own-rails",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-24",
+   "tituloInformativo": "El servicio de tokenización de DTCC funciona desde el 28 de octubre con 20 participantes",
+   "imagen": "manhattan-calle-piedra"
+  },
+  {
+   "id": "investax-galactica-pegasus-4-financiacion-maritima-2026-12-21",
+   "fecha": "2026-12-21",
+   "seccion": "importante",
    "categoria": "producto",
    "ambito": "Mundo",
    "titulo": "Ya no solo pisos: una naviera busca financiarse con tokens",
@@ -30,7 +414,7 @@
   {
    "id": "bitget-eu-fma-mica-austria-2026-12-21",
    "fecha": "2026-12-21",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "regulacion",
    "ambito": "UE",
    "titulo": "Bitget EU logra la licencia MiCA en Austria. ¿Y en España?",
@@ -54,7 +438,7 @@
   {
    "id": "kakao-pay-coinbase-stablecoin-won-2026-12-21",
    "fecha": "2026-12-21",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "producto",
    "ambito": "Mundo",
    "titulo": "Kakao Pay y Coinbase exploran una stablecoin en won",
@@ -78,7 +462,7 @@
   {
    "id": "okx-exchange-os-cuatro-pares-tokenizados-2026-12-21",
    "fecha": "2026-12-21",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "producto",
    "ambito": "Mundo",
    "titulo": "Nvidia y Meta, en token: OKX anuncia cuatro pares nuevos",
@@ -102,7 +486,7 @@
   {
    "id": "tisi-jda-bonos-tokenizados-empresas-regionales-2026-12-21",
    "fecha": "2026-12-21",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "producto",
    "ambito": "Mundo",
    "titulo": "¿Un bono tokenizado para la empresa local? Japón lo probará",
@@ -126,7 +510,7 @@
   {
    "id": "payments-nz-consulta-stablecoins-depositos-2026-12-21",
    "fecha": "2026-12-21",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "regulacion",
    "ambito": "Mundo",
    "titulo": "Nueva Zelanda: ¿depósito tokenizado o stablecoin?",
@@ -146,54 +530,6 @@
    "consultadaEl": "2026-12-21",
    "tituloInformativo": "Payments NZ publica su respuesta a la consulta sobre stablecoins en dólares neozelandeses",
    "imagen": "real-cajero-teclado"
-  },
-  {
-   "id": "ethena-spiko-safo-fecha-verificada-2026-12-20",
-   "fecha": "2026-12-20",
-   "seccion": "importante",
-   "categoria": "mercado",
-   "ambito": "Mundo",
-   "titulo": "Ethena y Spiko: la aprobación no fue hoy",
-   "resumen": "Un titular que circula con fecha del 20/12 atribuye a hoy la aprobación del fondo tokenizado de Spiko y Amundi como respaldo de USDe. El acta del comité de riesgos de Ethena lo aprobó el 18/11, con techos de 500 millones de dólares para 2026 y 1.000 millones para 2027.",
-   "porQueImporta": "Un techo es un límite de asignación, no dinero ya invertido. Para valorar una stablecoin cuenta lo que tiene de verdad en reserva, y una fecha mal puesta hace parecer nuevo lo que ya pasó.",
-   "en": {
-    "titulo": "Ethena and Spiko: the approval wasn’t today",
-    "resumen": "A headline circulating with a 20/12 date says today Ethena approved the Spiko–Amundi tokenised fund as USDe backing. Its risk committee had already approved it on 18/11, with allocation caps of 500 million dollars for 2026 and 1 billion for 2027.",
-    "porQueImporta": "A cap is an allocation limit, not money already deployed. What matters in a stablecoin is what it actually holds, and a wrong date makes old news look new.",
-    "tituloInformativo": "Ethena’s risk committee approved the Spiko–Amundi SAFO fund as eligible USDe backing on 18/11, not on 20/12"
-   },
-   "fuente": {
-    "nombre": "Foro de gobernanza de Ethena: voto del comité de riesgos del 18/11/2026",
-    "url": "https://gov.ethenafoundation.com/t/proposal-safo-as-usde-backing-asset/860/2",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-20",
-   "tituloInformativo": "El comité de riesgos de Ethena aprobó el 18/11, no el 20/12, el fondo SAFO de Spiko y Amundi como respaldo elegible de USDe",
-   "imagen": "mesa-analisis-carpetas-dia"
-  },
-  {
-   "id": "boj-tipos-150-diciembre-2026",
-   "fecha": "2026-12-18",
-   "seccion": "importante",
-   "categoria": "mercado",
-   "ambito": "Mundo",
-   "titulo": "Japón sube tipos al 1,5 %: más listón para fondos en yenes",
-   "resumen": "El Banco de Japón decidió el 18/12, por siete votos a dos, que el tipo a un día se sitúe en torno al 1,5 %, desde el 1,25 % que fijó el 30/10. La nueva pauta se aplica desde el 21/12, y lo que paga por los saldos de los bancos en su cuenta también pasa al 1,5 %.",
-   "porQueImporta": "Para quien compara activos tokenizados en yenes, cambia el tipo de referencia con el que medir lo que pagan. No cambia por sí solo el reparto ni el valor de ningún token concreto.",
-   "en": {
-    "titulo": "Japan raises rates to 1.5%: the bar for yen funds goes up",
-    "resumen": "The Bank of Japan decided on 18/12, by a 7–2 vote, to guide the overnight rate to around 1.5%, from the 1.25% it set on 30/10. The new guideline applies from 21/12, and the rate it pays on banks’ current account balances also moves to 1.5%.",
-    "porQueImporta": "For anyone comparing yen-denominated tokenised assets, the benchmark rate they are measured against changes. It does not by itself change the payout or value of any specific token.",
-    "tituloInformativo": "The Bank of Japan raises its overnight rate guideline from around 1.25% to around 1.5%, effective 21/12"
-   },
-   "fuente": {
-    "nombre": "Banco de Japón, decisión del 18/12/2026",
-    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-    "tipo": "organismo"
-   },
-   "consultadaEl": "2026-12-18",
-   "tituloInformativo": "El Banco de Japón sube su pauta para el tipo a un día de en torno al 1,25 % a en torno al 1,5 %, desde el 21/12",
-   "imagen": "tokio-banco-central-piedra"
   },
   {
    "id": "kucoin-global-ue-transacciones-18-diciembre",
@@ -220,270 +556,6 @@
    "imagen": "real-comision-europea-berlaymont"
   },
   {
-   "id": "hitachi-datachain-privacidad-tokio",
-   "fecha": "2026-12-17",
-   "seccion": "importante",
-   "categoria": "mercado",
-   "ambito": "Mundo",
-   "titulo": "¿Quién ve tus pagos en cadena? Hitachi entra en el debate",
-   "resumen": "Datachain anunció el 17/12 que Hitachi patrocinará el encuentro sobre seguridad y privacidad de las stablecoins y los depósitos en token que organiza con au Coincheck Digital Assets el 22/12 en Tokio, y que participará en su mesa redonda. Es gratis, con inscripción aprobada, para unas 200 personas.",
-   "porQueImporta": "Es un patrocinio, no un producto, una norma ni un acuerdo: el encuentro ya estaba anunciado. Hablarán la agencia financiera de Japón, bancos como SMBC y empresas como Progmat y JPYC de cómo usar dinero en cadena sin exponer datos.",
-   "en": {
-    "titulo": "Who sees your on-chain payments? Hitachi joins the debate",
-    "resumen": "Datachain announced on 17/12 that Hitachi will sponsor the summit on security and privacy for stablecoins and tokenised deposits that it is co-hosting with au Coincheck Digital Assets on 22/12 in Tokyo, and will join its panel. Admission is free, with approved registration, for about 200 people.",
-    "porQueImporta": "This is a sponsorship, not a product, a rule or a deal: the summit had already been announced. Japan’s financial regulator, banks such as SMBC and firms such as Progmat and JPYC will discuss using on-chain money without exposing data.",
-    "tituloInformativo": "Datachain announces on 17/12 that Hitachi will sponsor the Japan Onchain Security & Privacy Summit on 22/12 in Tokyo"
-   },
-   "fuente": {
-    "nombre": "Datachain, anuncio del 17/12/2026",
-    "url": "https://www.datachain.jp/news/japan-onchain-security-privacy-summit-2026-hitachi-sponsor",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-17",
-   "tituloInformativo": "Datachain anuncia el 17/12 que Hitachi patrocinará la Japan Onchain Security & Privacy Summit del 22/12 en Tokio",
-   "imagen": "tokio-torres-oficinas"
-  },
-  {
-   "id": "kcci-corea-stablecoins-reservas-2026-12-17",
-   "fecha": "2026-12-17",
-   "seccion": "importante",
-   "categoria": "regulacion",
-   "ambito": "Mundo",
-   "titulo": "Cámara coreana: reservas de stablecoins, aparte del emisor",
-   "resumen": "La Cámara de Comercio e Industria de Corea publicó el 17/12 un informe que compara las normas de EE. UU., la UE, Japón, Hong Kong, Singapur y el Reino Unido. Propone que el emisor de una stablecoin tenga activos líquidos por lo emitido o más, guarde las reservas aparte, devuelva su valor nominal y no pague intereses.",
-   "porQueImporta": "Es una propuesta de la Cámara para el debate de la ley coreana, no una norma aprobada ni una decisión del supervisor. También pide abrir por etapas los ETF de criptoactivos al contado y permitir las emisiones de tokens (ICO) con folleto.",
-   "en": {
-    "titulo": "Korean chamber wants stablecoin reserves kept apart",
-    "resumen": "The Korea Chamber of Commerce and Industry published a report on 17/12 comparing the rules of the US, the EU, Japan, Hong Kong, Singapore and the UK. It proposes that stablecoin issuers hold liquid assets worth at least what they issue, keep reserves separate, redeem at face value and pay no interest.",
-    "porQueImporta": "It is the Chamber’s proposal for the debate on Korea’s law, not an approved rule or a supervisor’s decision. It also calls for phasing in spot crypto ETFs and allowing token offerings (ICOs) with a disclosure document.",
-    "tituloInformativo": "The Korea Chamber of Commerce and Industry publishes on 17/12 a report comparing digital-asset rules in six markets"
-   },
-   "fuente": {
-    "nombre": "Cámara de Comercio e Industria de Corea, informe del 17/12/2026 (red de cámaras)",
-    "url": "https://yongincci.korcham.net/front/boardlink/boardlinkContentsView.do?boardId=13&contId=20120946534&menuId=5104",
-    "tipo": "organismo"
-   },
-   "consultadaEl": "2026-12-17",
-   "tituloInformativo": "La Cámara de Comercio e Industria de Corea publica el 17/12 un informe que compara las normas de criptoactivos de seis mercados",
-   "imagen": "seul-oficinas-dia"
-  },
-  {
-   "id": "okx-siete-unified-tokenized-stocks-calendario",
-   "fecha": "2026-12-16",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "Disney ya se negocia en token en OKX: no te hace accionista",
-   "resumen": "Actualizado el 18/12: ya hay operaciones de las siete referencias del calendario de OKX. A Kuaishou, Bilibili y Critical Metals, que empezaron el 17/12, se sumaron el 18/12 Meituan, Disney, Trump Media e Illumina, contra USDT. OKX publicó el calendario el 16/12; se apoyan en xStocks, de Payward.",
-   "porQueImporta": "Siguen el precio de la acción, pero OKX avisa de que no dan la propiedad de la empresa ni derecho a voto. No se ofrecen a personas de EE. UU. y la disponibilidad depende del país: España no consta.",
-   "en": {
-    "titulo": "Disney now trades as a token on OKX, but not as a share",
-    "resumen": "Updated 18/12: all seven references in OKX’s schedule have now traded. Kuaishou, Bilibili and Critical Metals, which started on 17/12, were joined on 18/12 by Meituan, Disney, Trump Media and Illumina, against USDT. OKX published the schedule on 16/12; they are powered by Payward’s xStocks.",
-    "porQueImporta": "They track the share price, but OKX warns they give no ownership of the company and no voting rights. They are not offered to US persons and availability depends on the country: Spain is not stated.",
-    "tituloInformativo": "OKX records trades on 18/12 in xMEITUAN, xDIS, xDJT and xILMN: all seven references have now traded"
-   },
-   "fuente": {
-    "nombre": "OKX, aviso del 16/12/2026 y operaciones del 17 y el 18/12/2026",
-    "url": "https://www.okx.com/en-eu/help/okx-to-list-unified-tokenized-stocks-xkuaishou-xbili-and-more-for-spot-trading",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-18",
-   "tituloInformativo": "OKX registra el 18/12 operaciones con xMEITUAN, xDIS, xDJT e xILMN: ya han negociado las siete referencias",
-   "imagen": "sala-mercados-dia"
-  },
-  {
-   "id": "binance-bstocks-byd-gigadevice-pop-mart",
-   "fecha": "2026-12-16",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "BYD y Pop Mart ya tienen token en Binance: no son acciones",
-   "resumen": "Desde el 16/12 a las 05:00 UTC se negocian en Binance certificados ligados a BYD, GigaDevice y Pop Mart, contra USDT. Los emite BTech Holdings Limited, no esas empresas. El registro de ADGM, el centro financiero de Abu Dabi, fecha sus tres folletos el 15/12.",
-   "porQueImporta": "Quien compra tiene un certificado de BTech sobre la acción, no la acción: no es accionista directo de BYD ni de las otras dos. Son folletos de Abu Dabi; no hemos podido confirmar que se pueda comprar desde España.",
-   "en": {
-    "titulo": "BYD and Pop Mart now have tokens on Binance: not shares",
-    "resumen": "Certificates linked to BYD, GigaDevice and Pop Mart have traded on Binance against USDT since 05:00 UTC on 16/12. They are issued by BTech Holdings Limited, not by those companies. The register of ADGM, Abu Dhabi’s financial centre, dates their three prospectuses 15/12.",
-    "porQueImporta": "Buyers hold a BTech certificate over the share, not the share itself: they are not direct shareholders of BYD or the other two. These are Abu Dhabi prospectuses; we could not confirm access from Spain.",
-    "tituloInformativo": "Binance starts trading BTech Holdings’ BYDB, GIGADEVB and POPMARTB certificates on 16/12, with prospectuses dated 15/12 at ADGM"
-   },
-   "fuente": {
-    "nombre": "ADGM, registro de folletos (15/12/2026), y datos de mercado de Binance (16/12/2026)",
-    "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
-    "tipo": "regulador"
-   },
-   "consultadaEl": "2026-12-16",
-   "tituloInformativo": "Binance empieza a negociar el 16/12 los certificados BYDB, GIGADEVB y POPMARTB de BTech Holdings, con folletos fechados el 15/12 en ADGM",
-   "imagen": "hong-kong-centro-financiero-manana"
-  },
-  {
-   "id": "coinbase-certificados-acciones-folletos-adgm",
-   "fecha": "2026-12-16",
-   "seccion": "importante",
-   "categoria": "regulacion",
-   "ambito": "Mundo",
-   "titulo": "Coinbase registra en Abu Dabi otros 10 tokens de acciones",
-   "resumen": "El registro de ADGM, el centro financiero de Abu Dabi, fecha el 16/12 al menos 10 folletos de Coinbase Onchain SPV para certificados sobre acciones como Fortinet, Docusign, Dexcom o Medline. A las 17:08 el registro sumaba 532 folletos de ese emisor.",
-   "porQueImporta": "Un folleto registrado no es una salida a la venta: el registro no dice cuándo se negocian ni en qué países. Son certificados de una sociedad de Coinbase sobre acciones, no las acciones, y desde España no consta acceso.",
-   "en": {
-    "titulo": "Coinbase registers 10 more share tokens in Abu Dhabi",
-    "resumen": "The register of ADGM, Abu Dhabi’s financial centre, dates to 16/12 at least 10 prospectuses from Coinbase Onchain SPV for certificates over shares such as Fortinet, Docusign, Dexcom and Medline. At 17:08 Spanish time the register listed 532 prospectuses from that issuer.",
-    "porQueImporta": "A registered prospectus is not a launch: the register does not say when or in which countries they will trade. They are certificates from a Coinbase company over shares, not the shares, and no access from Spain is stated.",
-    "tituloInformativo": "ADGM registers on 16/12 at least 10 prospectuses for certificates over shares issued by Coinbase Onchain SPV Ltd"
-   },
-   "fuente": {
-    "nombre": "ADGM, registro de folletos aprobados (16/12/2026)",
-    "url": "https://www.adgm.com/financial-services-regulatory-authority/listing-authority/approved-prospectuses/",
-    "tipo": "regulador"
-   },
-   "consultadaEl": "2026-12-16",
-   "tituloInformativo": "ADGM registra el 16/12 al menos 10 folletos de certificados sobre acciones de Coinbase Onchain SPV Ltd",
-   "imagen": "golfo-torres-anochecer"
-  },
-  {
-   "id": "triple-a-anuncia-licencia-vara-dubai",
-   "fecha": "2026-12-16",
-   "seccion": "importante",
-   "categoria": "regulacion",
-   "ambito": "Mundo",
-   "titulo": "Pagos con stablecoins: Triple-A ya tiene licencia en Dubái",
-   "resumen": "Triple-A, proveedor de pagos con stablecoins, anunció el 16/12 que su filial de Dubái tiene licencia de VARA para intermediar con activos virtuales. El registro oficial la muestra activa y fechada el 9/12, así que lo de hoy es el anuncio, no el permiso.",
-   "porQueImporta": "Permite, por ejemplo, cambiar activos virtuales por moneda local a clientes admitidos desde Dubái. No es una licencia para emitir stablecoins ni un producto de inversión nuevo.",
-   "en": {
-    "titulo": "Stablecoin payments: Triple-A is now licensed in Dubai",
-    "resumen": "Stablecoin payments provider Triple-A announced on 16/12 that its Dubai subsidiary holds a VARA licence for virtual asset broker-dealer services. The official register shows it as active and dated 9/12, so today’s news is the announcement, not the permit.",
-    "porQueImporta": "It allows, for example, converting virtual assets into local currency for eligible clients from Dubai. It is not a licence to issue stablecoins or a new investment product.",
-    "tituloInformativo": "Triple-A announces on 16/12 the VARA broker-dealer licence of Triple-A Technologies FZCO, dated 9/12"
-   },
-   "fuente": {
-    "nombre": "Triple-A, comunicado del 16/12/2026",
-    "url": "https://www.triple-a.io/newsroom/triple-a-receives-full-vara-licence-for-broker-dealer-services-in-dubai",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-16",
-   "tituloInformativo": "Triple-A anuncia el 16/12 la licencia de intermediación de VARA para Triple-A Technologies FZCO, fechada el 9/12",
-   "imagen": "dubai-oficinas-dia"
-  },
-  {
-   "id": "mirae-hong-kong-maps-rwa-arena",
-   "fecha": "2026-12-16",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "Mirae lleva fondos y notas en token a su app de Hong Kong",
-   "resumen": "Mirae Asset Securities presentó el 16/12 RWA Arena dentro de MAPS, su app de bolsa en Hong Kong. Los clientes que reúnan los requisitos pueden ver productos tokenizados seleccionados y pedir su suscripción o su reembolso desde su cuenta, junto a acciones y activos virtuales.",
-   "porQueImporta": "Solo para clientes que reúnan los requisitos y pasen la prueba de idoneidad; algunos productos, solo para profesionales. Fuera de la app no publica productos ni mínimos, y su web mira a residentes en Hong Kong: desde España no consta.",
-   "en": {
-    "titulo": "Mirae brings tokenised funds and notes to its Hong Kong app",
-    "resumen": "Mirae Asset Securities launched RWA Arena on 16/12 inside MAPS, its brokerage app in Hong Kong. Eligible clients can view selected tokenised products and submit subscription or redemption requests from their account, alongside shares and virtual assets.",
-    "porQueImporta": "Only for eligible clients who pass a suitability check; some products are for professionals only. Outside the app it lists no products or minimums, and its website targets Hong Kong residents: no access from Spain is stated.",
-    "tituloInformativo": "Mirae Asset Securities (HK) launches RWA Arena in its MAPS app on 16/12 to distribute tokenised products to eligible clients"
-   },
-   "fuente": {
-    "nombre": "Mirae Asset Securities (HK), comunicado del 16/12/2026 (PR Newswire)",
-    "url": "https://www.prnewswire.com/apac/news-releases/mirae-asset-securities-hk-launches-rwa-arena-in-its-maps-app--bringing-stocks-crypto-and-tokenised-products-in-one-app-302968585.html",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-16",
-   "tituloInformativo": "Mirae Asset Securities (HK) lanza el 16/12 RWA Arena en su app MAPS para distribuir productos tokenizados a clientes elegibles",
-   "imagen": "hong-kong-bahia-dia"
-  },
-  {
-   "id": "hkex-hkma-margen-nocturno-ehkd",
-   "fecha": "2026-12-15",
-   "seccion": "importante",
-   "categoria": "mercado",
-   "ambito": "Mundo",
-   "titulo": "Hong Kong usa su dólar digital para pagar garantías de noche",
-   "resumen": "La bolsa de Hong Kong (HKEX) y su autoridad monetaria lanzaron el 15/12 un sistema para que los miembros de su cámara de derivados depositen garantías por adelantado en la sesión de tarde y noche, fuera del horario de los bancos. Usa e-HKD, una moneda digital mayorista del banco central que funciona las 24 horas.",
-   "porQueImporta": "Es una herramienta mayorista para los miembros de la cámara de compensación, no una moneda para el público. Acompaña la ampliación del horario de los derivados prevista desde marzo de 2027, aún pendiente de aprobación.",
-   "en": {
-    "titulo": "Hong Kong uses its digital dollar to post margin at night",
-    "resumen": "Hong Kong’s exchange (HKEX) and the Hong Kong Monetary Authority launched on 15/12 a system that lets members of its derivatives clearing house make advance margin deposits during the after-hours session, outside banking hours. It uses e-HKD, a wholesale central bank digital currency that runs 24/7.",
-    "porQueImporta": "It is a wholesale tool for clearing house members, not a currency for the public. It supports the planned extension of derivatives trading hours from March 2027, still subject to approval.",
-    "tituloInformativo": "HKEX and the HKMA launch on 15/12 an e-HKD payment solution for advance margin deposits in the derivatives after-hours session"
-   },
-   "fuente": {
-    "nombre": "Autoridad Monetaria de Hong Kong, comunicado conjunto con HKEX del 15/12/2026",
-    "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-5/",
-    "tipo": "regulador"
-   },
-   "consultadaEl": "2026-12-16",
-   "tituloInformativo": "HKEX y la HKMA lanzan el 15/12 el pago con e-HKD de garantías anticipadas en la sesión de tarde y noche de derivados",
-   "imagen": "hong-kong-oficinas-atardecer"
-  },
-  {
-   "id": "tzero-circle-usdc-liquidacion-valores",
-   "fecha": "2026-12-15",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "tZERO quiere liquidar valores en token con USDC: es un plan",
-   "resumen": "tZERO anunció el 15/12 que planea colaborar con Circle para que USDC sea su moneda digital de liquidación por defecto en valores tokenizados: emisión, compraventa en su sistema de negociación y pagos a los inversores, sobre Arc, la red de Circle. También estudiarán la entrega contra pago.",
-   "porQueImporta": "Es un acuerdo previsto, pendiente de contratos definitivos, análisis regulatorio y aprobaciones, que se pondría en marcha por fases: hoy no hay un servicio abierto. Se dirige a las instituciones que usan la infraestructura de tZERO.",
-   "en": {
-    "titulo": "tZERO plans to settle tokenised securities in USDC",
-    "resumen": "tZERO announced on 15/12 that it plans to work with Circle so that USDC becomes its default digital-dollar settlement asset for tokenised securities: issuance, trading on its alternative trading system and investor distributions, on Arc, Circle’s blockchain. They will also explore delivery-versus-payment settlement.",
-    "porQueImporta": "It is a planned agreement, subject to definitive agreements, regulatory analysis and approvals, with phased implementation: there is no open service today. It is aimed at institutions using tZERO’s infrastructure.",
-    "tituloInformativo": "tZERO announces on 15/12 plans with Circle to bring USDC settlement to tokenised securities on Arc"
-   },
-   "fuente": {
-    "nombre": "tZERO, comunicado del 15/12/2026",
-    "url": "https://www.tzero.com/news/tzero-and-circle-to-bring-usdc-settlement-to-tokenized-financial-markets",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-16",
-   "tituloInformativo": "tZERO anuncia el 15/12 sus planes con Circle para liquidar valores tokenizados con USDC sobre Arc",
-   "imagen": "oficina-financiera-dia"
-  },
-  {
-   "id": "nyse-chainlink-datos-bursatiles",
-   "fecha": "2026-12-15",
-   "seccion": "importante",
-   "categoria": "mercado",
-   "ambito": "Mundo",
-   "titulo": "Los precios de la Bolsa de Nueva York llegan a la cadena",
-   "resumen": "En su vídeo informativo del 15/12, la Bolsa de Nueva York (NYSE) anunció que Chainlink lleva sus datos de mercado en tiempo real a la cadena de bloques. La página del vídeo no detalla qué datos, en qué redes ni en qué condiciones.",
-   "porQueImporta": "Lo que llega a la cadena son datos de precios, no acciones ni ETF: no es una bolsa tokenizada ni permite comprar nada. Sirve a las aplicaciones que necesitan cotizaciones de una fuente reconocida.",
-   "en": {
-    "titulo": "New York Stock Exchange prices arrive on the blockchain",
-    "resumen": "In its news video of 15/12, the New York Stock Exchange (NYSE) announced that Chainlink brings its real-time market data onchain. The video page does not say which data, on which networks or on what terms.",
-    "porQueImporta": "What goes onchain is price data, not shares or ETFs: it is not a tokenised exchange and you cannot buy anything through it. It serves applications that need quotes from a recognised source.",
-    "tituloInformativo": "NYSE says on 15/12 that Chainlink brings its real-time market data onchain"
-   },
-   "fuente": {
-    "nombre": "NYSE, vídeo informativo del 15/12/2026",
-    "url": "https://tv.nyse.com/nyse-pre-market-update-2/season%3A2/videos/12-15-2026-chainlink-brings-nyse-s-real-time-data-onchain",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-16",
-   "tituloInformativo": "La NYSE dice el 15/12 que Chainlink lleva sus datos de mercado en tiempo real a la cadena",
-   "imagen": "real-bolsa-nueva-york-fachada"
-  },
-  {
-   "id": "redstone-securitize-nav-poscuantico-testnet",
-   "fecha": "2026-12-15",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "Fondos en token prueban firmas contra ordenadores cuánticos",
-   "resumen": "RedStone y Securitize empezaron el 15/12 a publicar el valor liquidativo de BUIDL (BlackRock), HINC, SCOPE y ACRED firmado con ML-DSA, un estándar pensado para resistir a los ordenadores cuánticos. Por ahora funciona en una red de pruebas de Ethereum (Sepolia).",
-   "porQueImporta": "Es una prueba: la red principal llegará cuando Ethereum admita verificar esas firmas. Las transacciones y los propios tokens siguen con la criptografía de siempre, y los fondos no cambian: sus partícipes no tienen que hacer nada.",
-   "en": {
-    "titulo": "Tokenised funds test quantum-resistant signatures",
-    "resumen": "RedStone and Securitize began on 15/12 to publish the net asset value of BUIDL (BlackRock), HINC, SCOPE and ACRED signed with ML-DSA, a standard designed to withstand quantum computers. For now it runs on an Ethereum testnet (Sepolia).",
-    "porQueImporta": "It is a pilot: mainnet will follow once Ethereum supports verifying those signatures. Transactions and the tokens themselves still use classical cryptography, and the funds do not change: holders do not need to do anything.",
-    "tituloInformativo": "RedStone and Securitize launch on 15/12 post-quantum-signed NAV feeds for tokenised funds on the Ethereum testnet"
-   },
-   "fuente": {
-    "nombre": "RedStone, artículo del 15/12/2026",
-    "url": "https://www.redstone.finance/blog/securitize-tokenized-funds-get-post-quantum-nav-feeds-from-redstone/",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-16",
-   "tituloInformativo": "RedStone y Securitize lanzan el 15/12 datos de valor liquidativo con firma poscuántica en la red de pruebas de Ethereum",
-   "imagen": "real-servidores-cables"
-  },
-  {
    "id": "euroclear-banque-france-pythagore-neu-cp",
    "fecha": "2026-12-15",
    "seccion": "importante",
@@ -505,79 +577,7 @@
    },
    "consultadaEl": "2026-12-15",
    "tituloInformativo": "El Banco de Francia y Euroclear lanzan el 15/12 la infraestructura de los NEU CP en token; primeras emisiones previstas esta semana",
-   "imagen": "paris-barrio-negocios-dia"
-  },
-  {
-   "id": "bank-of-england-reglas-finales-stablecoins-sistemicas-gbp",
-   "fecha": "2026-12-15",
-   "seccion": "importante",
-   "categoria": "regulacion",
-   "ambito": "Mundo",
-   "titulo": "Stablecoins sistémicas en libras: reembolso en 24 horas",
-   "resumen": "El Banco de Inglaterra publicó el 15/12 sus reglas finales para los emisores de stablecoins en libras que el Tesoro británico reconozca como sistémicas: al menos el 30 % del respaldo en depósitos en el propio banco, hasta el 70 % en deuda pública británica a corto plazo y reembolsos en 24 horas.",
-   "porQueImporta": "Solo afecta a las que se reconozcan como sistémicas y no es una libra digital. El titular tendrá un derecho directo frente al emisor. El banco y la FCA prevén publicar en 2027 cómo encajan sus dos regímenes.",
-   "en": {
-    "titulo": "Systemic sterling stablecoins: redemption within 24 hours",
-    "resumen": "The Bank of England published on 15/12 its final policy and code for issuers of sterling stablecoins that the UK Treasury recognises as systemic. They must hold at least 30% of backing assets as deposits at the Bank and up to 70% in short-term UK government debt, and meet redemptions within 24 hours.",
-    "porQueImporta": "It only applies to those recognised as systemic and it is not a digital pound. Holders will have a direct claim against the issuer. The Bank and the FCA plan to publish in 2027 how their two regimes fit together.",
-    "tituloInformativo": "Bank of England publishes final rules for systemic sterling stablecoins on 15/12: 30% at the Bank, redemption within 24 hours"
-   },
-   "fuente": {
-    "nombre": "Banco de Inglaterra, política final y código de prácticas (15/12/2026)",
-    "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
-    "tipo": "regulador"
-   },
-   "consultadaEl": "2026-12-15",
-   "tituloInformativo": "El Banco de Inglaterra fija el 15/12 las reglas de las stablecoins sistémicas en libras: 30 % en el banco y reembolso en 24 horas",
-   "imagen": "londres-city-piedra"
-  },
-  {
-   "id": "nantx-ats-acciones-tokenizadas-finra",
-   "fecha": "2026-12-15",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "Acciones de NYSE y Nasdaq en token, con voto: NantX, en 2027",
-   "resumen": "Nant Global Finance anunció el 15/12 que FINRA aprobó a su filial NantX operar un sistema alternativo de negociación para acciones elegibles de NYSE, Nasdaq y otras bolsas de EE. UU. en forma de token. Prevé empezar en el primer trimestre de 2027, siempre que la SEC dé por efectivo su formulario ATS-N.",
-   "porQueImporta": "Según la empresa, serían las propias acciones, con el mismo código, voto y dividendos, no copias que solo siguen el precio. Hoy no está abierto: el acceso llegaría a través de intermediarios de EE. UU. e internacionales.",
-   "en": {
-    "titulo": "NYSE and Nasdaq shares as tokens, with votes: NantX in 2027",
-    "resumen": "Nant Global Finance announced on 15/12 that FINRA approved its subsidiary NantX to run an alternative trading system for eligible NYSE, Nasdaq and other US-listed shares in token form. It plans to start in the first quarter of 2027, provided the SEC declares its Form ATS-N effective.",
-    "porQueImporta": "According to the company, they would be the actual shares, with the same identifier, votes and dividends, not copies that only track the price. It is not open today: access would come through US and international brokers.",
-    "tituloInformativo": "Nant Global Finance: FINRA approves NantX ATS for tokenized US-listed shares; start planned for Q1 2027, subject to Form ATS-N"
-   },
-   "fuente": {
-    "nombre": "Nant Global Finance, comunicado del 15/12/2026, 12:00 UTC (Business Wire)",
-    "url": "https://www.financialcontent.com/article/bizwire-2026-12-15-nant-global-finance-announces-nantx-the-first-ever-nms-ats-for-exchange-listed-digital-asset-securities",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-15",
-   "tituloInformativo": "Nant Global Finance: FINRA aprueba NantX para negociar acciones cotizadas en token; inicio previsto en el primer trimestre de 2027",
-   "imagen": "manhattan-calle-piedra"
-  },
-  {
-   "id": "shuaa-finstreet-adi-ddsc-mou-uae",
-   "fecha": "2026-12-15",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "SHUAA estudia fondos en token liquidados en dírhams",
-   "resumen": "SHUAA Capital, firma financiera de Emiratos, firmó un memorando con Finstreet, ADI y DDSC para estudiar cómo emitir, gestionar y, en su caso, distribuir productos de inversión en token a inversores institucionales y cualificados. DDSC aportaría una moneda de liquidación en dírhams, según la agencia oficial WAM.",
-   "porQueImporta": "Un memorando es un acuerdo para explorar: no hay emisión ni producto disponible. Iría dirigido a inversores institucionales y cualificados, no a particulares. Finstreet opera bajo el supervisor financiero de ADGM, en Abu Dabi.",
-   "en": {
-    "titulo": "SHUAA explores tokenized funds settled in dirhams",
-    "resumen": "SHUAA Capital, a UAE financial firm, signed a memorandum with Finstreet, ADI and DDSC to explore infrastructure to issue, service and potentially distribute tokenized investment products to institutional and qualified investors. DDSC would provide a dirham settlement currency, according to the official WAM agency.",
-    "porQueImporta": "A memorandum is an agreement to explore: there is no issue and no product available. It would target institutional and qualified investors, not retail. Finstreet operates under the ADGM financial regulator in Abu Dhabi.",
-    "tituloInformativo": "SHUAA Capital announces on 15/12 an MoU with Finstreet, ADI and DDSC to explore tokenized investment products settled in dirhams"
-   },
-   "fuente": {
-    "nombre": "WAM, agencia de noticias de Emiratos, 15/12/2026, 09:39 UTC",
-    "url": "https://www.wam.ae/en/article/c3riyyu-shuaa-capital-collaborate-with-finstreet-adi-ddsc",
-    "tipo": "medio"
-   },
-   "consultadaEl": "2026-12-15",
-   "tituloInformativo": "SHUAA Capital anuncia el 15/12 un memorando con Finstreet, ADI y DDSC para estudiar productos de inversión en token liquidados en dírhams",
-   "imagen": "abu-dabi-isla-financiera"
+   "imagen": "oficina-financiera-dia"
   }
  ]
 }

@@ -1,0 +1,88 @@
+{
+ "fecha": "2026-12-24",
+ "nota": "Edición del 24/12/2026 con el documento de la dirección: 14 piezas del documento y 2 leídas hoy (Asset Management One–Ondo y el informe de París), todas en «hoy» con la fecha de su fuente. Ninguna fuente fecha hoy su noticia por la mañana.",
+ "documento": "RWADAR_ACTUALIZACION_PARA_CLAUDE_CODE_2026-12-24.md, apartado 5",
+ "entra": [
+  "ondo-asset-management-one-etf-japon-2026-12-23",
+  "paris-acciones-tokenizadas-2030-informe-2026-12-23",
+  "vaneck-vltxx-vault-superstate-2026-12-22",
+  "cnmv-clones-astralis-alantra-diciembre-2026",
+  "cnmv-circular-3-2026-infraestructuras-dlt",
+  "colombia-ley-cripto-ya-proyecto-2026-12-15",
+  "brasil-5614-activos-tokenizados-2026-12-20",
+  "econ-parlamento-europeo-umbral-dlt-300000-millones",
+  "spiko-amundi-eursafo-2300-millones",
+  "sec-equiniti-conversion-acciones-token-2026-12-18",
+  "onyze-anuncia-autorizacion-mica-cnmv",
+  "xstocks-88-acciones-hong-kong-2026-12-16",
+  "securitize-tres-fondos-injective-2026-12-16",
+  "fca-banco-inglaterra-hoja-ruta-tokenizacion-2028",
+  "amundi-stoxx600-schroders-emergentes-token",
+  "dtcc-tokenizacion-produccion-morgan-stanley"
+ ],
+ "sale": [
+  "ethena-spiko-safo-fecha-verificada-2026-12-20",
+  "boj-tipos-150-diciembre-2026",
+  "hitachi-datachain-privacidad-tokio",
+  "kcci-corea-stablecoins-reservas-2026-12-17",
+  "okx-siete-unified-tokenized-stocks-calendario",
+  "binance-bstocks-byd-gigadevice-pop-mart",
+  "coinbase-certificados-acciones-folletos-adgm",
+  "triple-a-anuncia-licencia-vara-dubai",
+  "mirae-hong-kong-maps-rwa-arena",
+  "hkex-hkma-margen-nocturno-ehkd",
+  "tzero-circle-usdc-liquidacion-valores",
+  "nyse-chainlink-datos-bursatiles",
+  "redstone-securitize-nav-poscuantico-testnet",
+  "bank-of-england-reglas-finales-stablecoins-sistemicas-gbp",
+  "nantx-ats-acciones-tokenizadas-finra",
+  "shuaa-finstreet-adi-ddsc-mou-uae"
+ ],
+ "bajanAImportante": [
+  "investax-galactica-pegasus-4-financiacion-maritima-2026-12-21",
+  "bitget-eu-fma-mica-austria-2026-12-21",
+  "kakao-pay-coinbase-stablecoin-won-2026-12-21",
+  "okx-exchange-os-cuatro-pares-tokenizados-2026-12-21",
+  "tisi-jda-bonos-tokenizados-empresas-regionales-2026-12-21",
+  "payments-nz-consulta-stablecoins-depositos-2026-12-21"
+ ],
+ "fuera": [
+  {
+   "id": "bit2me-stx-cnmv",
+   "motivo": "Ya publicada el 10/11/2026."
+  },
+  {
+   "id": "bce-garantia-dlt-2027",
+   "motivo": "Ya publicada el 26/11/2026."
+  },
+  {
+   "id": "franklin-euro-espana",
+   "motivo": "Ya publicada el 26/11/2026."
+  },
+  {
+   "id": "pythagore",
+   "motivo": "Ya publicada el 15/12/2026; sigue en la edición."
+  },
+  {
+   "id": "hinc-aave-horizon",
+   "motivo": "Su fuente (CryptoBriefing) respondió 403 y no se elude."
+  }
+ ],
+ "fuentesBloqueadas": [
+  {
+   "url": "https://cryptobriefing.com/neuberger-berman-hinc-aave-horizon-collateral/",
+   "http": 403,
+   "nota": "No se elude: la noticia queda fuera."
+  },
+  {
+   "url": "https://crypto.ro/en/news/kraken-extends-xstocks-eu-uk-hong-kong-listed-companies/",
+   "http": 403,
+   "nota": "No se elude: la noticia va con Observatorio Blockchain."
+  },
+  {
+   "url": "https://www.solvendiabogados.com/blog/cnmv-advierte-clones-alantra-investors-gate/",
+   "http": 0,
+   "nota": "No cargó: la noticia va con el listado oficial de la CNMV."
+  }
+ ]
+}

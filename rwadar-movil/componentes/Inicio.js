@@ -203,7 +203,7 @@ export default function Inicio({
         </View>
         <View style={e.fe}>
           <Icono nombre="privacidad" color={C.senal} tamano={17} />
-          <Text style={e.feTxt}>Nadie paga por aparecer mejor. Enlaces comerciales, siempre etiquetados.</Text>
+          <Text style={e.feTxt}>RWAdar es gratuito. Hoy no cobramos nada: ni a ti ni a las plataformas por aparecer mejor.</Text>
         </View>
         <View style={e.cifras}>
           {cifras.vigente ? <>

@@ -1,0 +1,32 @@
+[
+ {
+  "titulo": "Hoy hay 7 plataformas que ayer no estaban en tu radar. Una es de J.P. Morgan",
+  "texto": "Kinexys, Dinari, Clearpool, Onyze y tres más: qué hace cada una, quién la supervisa y qué no hemos podido confirmar. Míralas en RWAdar.",
+  "enlace": "https://rwadar.pages.dev/plataformas/"
+ },
+ {
+  "titulo": "Un fondo en token desde 1.000 dólares. Otro parecido pide 100.000",
+  "texto": "VAULT, de VanEck, y VBILL, en Securitize: los dos tienen deuda pública de EE. UU., pero no se entra igual. Las fichas nuevas están en RWAdar.",
+  "enlace": "https://rwadar.pages.dev/ofertas/vaneck-vault-vltxx"
+ },
+ {
+  "titulo": "¿Tu asesor es el de verdad? Así te cuelan un clon",
+  "texto": "La CNMV avisó el 14 y el 21 de diciembre de webs que copian el nombre de entidades registradas. Te contamos cómo comprobarlo antes de enviar dinero.",
+  "enlace": "https://rwadar.pages.dev/guias/regulacion-rwa-espana-cnmv-mica/"
+ },
+ {
+  "titulo": "El registro de Dubái ha cambiado la licencia de Stake. ¿En qué?",
+  "texto": "Lo hemos visto hoy al releerlo: ahora incluye emitir tokens respaldados por inmuebles. Qué significa y qué no, en su ficha de RWAdar.",
+  "enlace": "https://rwadar.pages.dev/plataformas/stake"
+ },
+ {
+  "titulo": "Urbanitae y Wecity no son tokens. ¿Sabes qué compras en cada caso?",
+  "texto": "Están en el registro de la CNMV, pero como crowdfunding. La diferencia con un inmueble en token, en una tabla. Míralo en RWAdar.",
+  "enlace": "https://rwadar.pages.dev/comparativas/crowdfunding-inmobiliario-vs-tokenizacion/"
+ },
+ {
+  "titulo": "¿Cuánto dinero hay de verdad en tokens? Depende de quién cuente",
+  "texto": "RWA.xyz marca hoy 41.760 millones de dólares, y aparte 449.220 que no se suman. Te explicamos por qué no coincide con el gráfico.",
+  "enlace": "https://rwadar.pages.dev/mercado/#otra-cuenta"
+ }
+]

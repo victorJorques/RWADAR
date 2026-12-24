@@ -4,7 +4,7 @@
    Es una comprobación de la documentación, no una recomendación de inversión.
    Una oferta sin entrada, o cuya verificadaEl no coincida con la del catálogo, no
    enseña puntos fuertes ni entra en la Selección. */
-export const TRANSPARENCIA_REVISADA_EL = "2026-12-21";
+export const TRANSPARENCIA_REVISADA_EL = "2026-12-24";
 
 export const CRITERIOS_TRANSPARENCIA = [
   {
@@ -114,7 +114,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "apartamento-vacacional-hinterstoder-50": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -123,7 +123,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -132,15 +132,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A31KP7)",
         "url": "https://cdn.brickwise.at/3aa9bf9c-ae7d-4dde-ab03-f6169dc9327a.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 75 € la participación (11/12)",
+    "minimoCorto": "Desde 76 € la participación (24/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (24/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -171,33 +171,8 @@ export const TRANSPARENCIA_POR_SLUG = {
     "salidaCorta": "Por el distribuidor",
     "puntos": []
   },
-  "bondea-laisves-59-tramo-ii": {
-    "verificadaEl": "2026-12-21",
-    "anadidaEl": "2026-12-06",
-    "supervisada": {
-      "cumple": false,
-      "motivo": "Bondea dice tener licencia de financiación participativa del Banco de Lituania; no lo hemos comprobado en su registro, y no está inscrita en la CNMV.",
-      "fuente": {
-        "titulo": "Bondea · preguntas frecuentes",
-        "url": "https://bondea.lt/lt/duk"
-      },
-      "consultadaEl": "2026-12-21"
-    },
-    "documentoEspana": {
-      "cumple": false,
-      "motivo": "No hay documento en castellano a la vista: la ficha está en inglés y lituano, y la información completa pide cuenta.",
-      "fuente": {
-        "titulo": "Bondea · ficha del proyecto Laisvės 59 (tramo II)",
-        "url": "https://bondea.lt/projects/laisves-59-bonds-2nd-tranche"
-      },
-      "consultadaEl": "2026-12-21"
-    },
-    "minimoCorto": "500 €",
-    "salidaCorta": "Al vencimiento (23 meses)",
-    "puntos": []
-  },
   "boss-info": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -206,7 +181,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Portal de acciones de Boss Info · aviso legal («not subject to prudential supervision»)",
         "url": "https://shares.bossinfo.com/"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -215,7 +190,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Portal de acciones de Boss Info · compra directa al emisor (sin folleto ni KID publicados)",
         "url": "https://shares.bossinfo.com/invest"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "100 CHF",
     "salidaCorta": "Venta a otros accionistas",
@@ -263,7 +238,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "drautalresidenz-paternion": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -272,7 +247,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -281,22 +256,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2YPQ0)",
         "url": "https://cdn.brickwise.at/2dcc086d-98b7-4707-8281-4ff3fa354109.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 75 € la participación (11/12)",
+    "minimoCorto": "Desde 75 € la participación (24/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (24/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "etherfuse-cetes": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -305,7 +280,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Etherfuse · Preguntas legales (situación regulatoria)",
         "url": "https://etherfuse.com/es/legal/legal-qa"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -314,13 +289,13 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Etherfuse · ficha de CETES (sin folleto ni KID)",
         "url": "https://etherfuse.com/es/products/stablebonds/cetes"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Reembolso en día hábil, según Etherfuse",
     "puntos": [
       {
-        "texto": "Informe de reservas del 25/11/2026",
+        "texto": "Informe de reservas del 22/12/2026",
         "fuente": {
           "titulo": "Fuente de la ficha · Etherfuse",
           "url": "https://etherfuse.com/es/products/stablebonds/cetes"
@@ -329,7 +304,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "etherfuse-eurob": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -338,7 +313,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Etherfuse · Preguntas legales (situación regulatoria)",
         "url": "https://etherfuse.com/es/legal/legal-qa"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -347,13 +322,13 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Etherfuse · ficha de EUROB (sin folleto ni KID)",
         "url": "https://etherfuse.com/es/products/stablebonds/eurob"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Reembolso en día hábil, según Etherfuse",
     "puntos": [
       {
-        "texto": "Informe de reservas del 25/11/2026",
+        "texto": "Informe de reservas del 22/12/2026",
         "fuente": {
           "titulo": "Fuente de la ficha · Etherfuse",
           "url": "https://etherfuse.com/es/products/stablebonds/eurob"
@@ -362,7 +337,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "etherfuse-gilts": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -371,7 +346,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Etherfuse · Preguntas legales (situación regulatoria)",
         "url": "https://etherfuse.com/es/legal/legal-qa"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -380,13 +355,13 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Etherfuse · ficha de GILTS (sin folleto ni KID)",
         "url": "https://etherfuse.com/es/products/stablebonds/gilts"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Reembolso en día hábil, según Etherfuse",
     "puntos": [
       {
-        "texto": "Informe de reservas del 25/11/2026",
+        "texto": "Informe de reservas del 22/12/2026",
         "fuente": {
           "titulo": "Fuente de la ficha · Etherfuse",
           "url": "https://etherfuse.com/es/products/stablebonds/gilts"
@@ -395,7 +370,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "etherfuse-tesouro": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -404,7 +379,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Etherfuse · Preguntas legales (situación regulatoria)",
         "url": "https://etherfuse.com/es/legal/legal-qa"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -413,13 +388,13 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Etherfuse · ficha de TESOURO (sin folleto ni KID)",
         "url": "https://etherfuse.com/es/products/stablebonds/tesouro"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Reembolso en día hábil, según Etherfuse",
     "puntos": [
       {
-        "texto": "Informe de reservas del 25/11/2026",
+        "texto": "Informe de reservas del 22/12/2026",
         "fuente": {
           "titulo": "Fuente de la ficha · Etherfuse",
           "url": "https://etherfuse.com/es/products/stablebonds/tesouro"
@@ -428,7 +403,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "etherfuse-ustry": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -437,7 +412,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Etherfuse · Preguntas legales (situación regulatoria)",
         "url": "https://etherfuse.com/es/legal/legal-qa"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -446,13 +421,13 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Etherfuse · ficha de USTRY (sin folleto ni KID)",
         "url": "https://etherfuse.com/es/products/stablebonds/ustry"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "Sin mínimo publicado",
     "salidaCorta": "Reembolso en día hábil, según Etherfuse",
     "puntos": [
       {
-        "texto": "Informe de reservas del 25/11/2026",
+        "texto": "Informe de reservas del 22/12/2026",
         "fuente": {
           "titulo": "Fuente de la ficha · Etherfuse",
           "url": "https://etherfuse.com/es/products/stablebonds/ustry"
@@ -519,7 +494,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "fotovoltaica-cohotel": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -528,7 +503,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -537,22 +512,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A38J40)",
         "url": "https://cdn.brickwise.at/da8e1df3-d334-4075-9311-299f93c8563e.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 110 € la participación (11/12)",
+    "minimoCorto": "Desde 110 € la participación (24/12)",
     "salidaCorta": "Nominal en 2038; antes, reventa",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (24/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "fotovoltaica-greenpoint": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -561,7 +536,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -570,15 +545,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A38J32)",
         "url": "https://cdn.brickwise.at/f6c7c7ff-f2f1-4272-86dd-39e02432868c.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 102 € la participación (11/12)",
+    "minimoCorto": "Desde 102 € la participación (24/12)",
     "salidaCorta": "Nominal en 2038; antes, reventa",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (24/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -842,7 +817,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "libeara-factr": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -851,7 +826,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Libeara · comunicado de FACTR",
         "url": "https://libeara.com/fundbridge-capital-and-libeara-to-launch-factr-providing-tokenised-access-to-bny-investments-dynamic-factor-premia-strategy/"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -860,7 +835,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Libeara · comunicado de FACTR",
         "url": "https://libeara.com/fundbridge-capital-and-libeara-to-launch-factr-providing-tokenised-access-to-bny-investments-dynamic-factor-premia-strategy/"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "Sin publicar",
     "salidaCorta": "Sin publicar",
@@ -892,7 +867,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     "puntos": []
   },
   "local-de-estanco-klagenfurt": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -901,7 +876,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -910,22 +885,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2U5V3)",
         "url": "https://cdn.brickwise.at/a53b857c-4664-4a58-a6a6-11e8b2a4f911.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 95 € la participación (11/12)",
+    "minimoCorto": "Desde 95 € la participación (24/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (24/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "lofty-0-e-45th-st": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -934,7 +909,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/0-E-45Th-St_Jacksonville-FL-32208"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -943,9 +918,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 51,25 USD la participación (12/12)",
+    "minimoCorto": "Desde 51,25 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -958,7 +933,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-1048-hilton-rd": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -967,7 +942,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/1048-Hilton-Rd_Cinnaminson-NJ-08077"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -976,9 +951,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 55,35 USD la participación (12/12)",
+    "minimoCorto": "Desde 55,35 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -991,7 +966,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-1190-ridgetop-ave": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1000,7 +975,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1009,9 +984,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 41,97 USD la participación (12/12)",
+    "minimoCorto": "Desde 40,80 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1024,7 +999,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-1317-south-solano-dr": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1033,7 +1008,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/1317-South-Solano-Dr_Las-Cruces-NM-88001"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1042,9 +1017,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 20,80 USD la participación (12/12)",
+    "minimoCorto": "Desde 15,38 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1057,7 +1032,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-217-w-stone-st": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1066,7 +1041,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/217-W-Stone-St_Gibsonburg-OH-43431"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1075,9 +1050,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 61,50 USD la participación (12/12)",
+    "minimoCorto": "Desde 52,81 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1090,7 +1065,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-2208-murray-ave": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1099,7 +1074,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/2208-Murray-Ave_Atlantic-City-NJ-08401"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1108,9 +1083,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 17,83 USD la participación (12/12)",
+    "minimoCorto": "Desde 14,35 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1123,7 +1098,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-222-57th-st": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1132,7 +1107,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/222-57th-St_Pittsburgh-PA-15201"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1141,9 +1116,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 49,61 USD la participación (12/12)",
+    "minimoCorto": "Desde 47,15 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1156,7 +1131,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-29172-oakwood-st": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1165,7 +1140,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/29172-Oakwood-St_Inkster-MI-48141"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1174,9 +1149,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 27,39 USD la participación (12/12)",
+    "minimoCorto": "Desde 26,94 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1189,7 +1164,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-4506-s-fallwood-ct": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1198,7 +1173,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/4506-S-Fallwood-Ct_Columbia-MO-65203"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1207,9 +1182,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 44,90 USD la participación (12/12)",
+    "minimoCorto": "Desde 45,92 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1222,7 +1197,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-6601-e-hearn-rd": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1231,7 +1206,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/6601-E-Hearn-Rd_Scottsdale-AZ-85254"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1240,9 +1215,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 39,51 USD la participación (12/12)",
+    "minimoCorto": "Desde 35,36 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1255,7 +1230,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-86-madison-ave": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1264,7 +1239,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/86-Madison-Ave_Albany-NY-12202"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1273,9 +1248,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 13,83 USD la participación (12/12)",
+    "minimoCorto": "Desde 14,82 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1288,7 +1263,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "lofty-9-country-club-ln-n": {
-    "verificadaEl": "2026-12-12",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-12",
     "supervisada": {
       "cumple": false,
@@ -1297,7 +1272,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
         "url": "https://www.lofty.ai/property_deal/9-Country-Club-Ln-N_Briarcliff-Manor-NY-10510"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1306,9 +1281,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
         "url": "https://www.lofty.ai/how-it-works"
       },
-      "consultadaEl": "2026-12-12"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 16,40 USD la participación (12/12)",
+    "minimoCorto": "Desde 13,86 USD la participación (24/12)",
     "salidaCorta": "Reventa en Lofty, si hay comprador",
     "puntos": [
       {
@@ -1321,7 +1296,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "miller-f1-token": {
-    "verificadaEl": "2026-12-14",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-14",
     "supervisada": {
       "cumple": false,
@@ -1330,7 +1305,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Miller Forst & Land · portada",
         "url": "https://forst-und-land.de/"
       },
-      "consultadaEl": "2026-12-14"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1339,7 +1314,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Miller Forst & Land · proyecto Miller F1",
         "url": "https://forst-und-land.de/aktuelles-projekt/"
       },
-      "consultadaEl": "2026-12-14"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "500 €",
     "salidaCorta": "Al vencimiento (2036)",
@@ -1385,8 +1360,41 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
+  "ondo-stocks": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "El emisor es una sociedad de las Islas Vírgenes Británicas. La FMA de Liechtenstein aprobó su folleto, pero no supervisa el producto, y no consta en la CNMV.",
+      "fuente": {
+        "titulo": "Ondo · web de Ondo Stocks",
+        "url": "https://ondo.finance/global-markets"
+      },
+      "consultadaEl": "2026-12-24"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "Ondo dice que hay folleto de base y un KID por token; no hemos visto uno en castellano.",
+      "fuente": {
+        "titulo": "Ondo · web de Ondo Stocks",
+        "url": "https://ondo.finance/global-markets"
+      },
+      "consultadaEl": "2026-12-24"
+    },
+    "minimoCorto": "Sin confirmar",
+    "salidaCorta": "Reembolso con el emisor",
+    "puntos": [
+      {
+        "texto": "Más de 450 acciones y ETF",
+        "fuente": {
+          "titulo": "Ondo · documentación de Ondo Stocks",
+          "url": "https://docs.ondo.finance/ondo-global-markets/overview"
+        }
+      }
+    ]
+  },
   "openeden-hybond": {
-    "verificadaEl": "2026-12-15",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-15",
     "supervisada": {
       "cumple": false,
@@ -1395,7 +1403,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "BMA · registro de entidades · OpenEden Digital Limited",
         "url": "https://www.bma.bm/regulated-entities"
       },
-      "consultadaEl": "2026-12-15"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1404,7 +1412,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "OpenEden · ficha de HYBOND",
         "url": "https://openeden.com/hybond"
       },
-      "consultadaEl": "2026-12-15"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "10.000 USD",
     "salidaCorta": "Reembolso en T+4, con tope diario",
@@ -1459,7 +1467,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "ownitnow-own1": {
-    "verificadaEl": "2026-12-14",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-14",
     "supervisada": {
       "cumple": false,
@@ -1468,7 +1476,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "OWNITNOW · aviso legal",
         "url": "https://ownitnow.at/"
       },
-      "consultadaEl": "2026-12-14"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1477,7 +1485,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "OWNITNOW · condiciones del OWN1",
         "url": "https://ownitnow.at/terms"
       },
-      "consultadaEl": "2026-12-14"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "1.000 €",
     "salidaCorta": "Al vencimiento (2036)",
@@ -1532,7 +1540,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "raiz-milaires-devoto": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-11-29",
     "supervisada": {
       "cumple": false,
@@ -1541,7 +1549,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Raíz · marco legal",
         "url": "https://raiz.finance/marco-legal"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1550,7 +1558,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Raíz · preguntas frecuentes",
         "url": "https://raiz.finance/faqs"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "50 USD",
     "salidaCorta": "Venta en Raíz, con un coste",
@@ -1565,7 +1573,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "randhartingergasse-9-viena": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -1574,7 +1582,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -1583,15 +1591,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2ZT84)",
         "url": "https://cdn.brickwise.at/8c331bfe-ab6a-436c-9d07-bb9c36aabad9.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 78 € la participación (11/12)",
+    "minimoCorto": "Desde 78 € la participación (24/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (24/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
@@ -1666,6 +1674,39 @@ export const TRANSPARENCIA_POR_SLUG = {
         "fuente": {
           "titulo": "SchindlersX · SilverBits SLVR",
           "url": "https://schindlersx.io/silverbits"
+        }
+      }
+    ]
+  },
+  "securitize-acred": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Lo coloca Securitize Markets desde EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV para este vehículo.",
+      "fuente": {
+        "titulo": "Securitize · ficha de ACRED",
+        "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+      },
+      "consultadaEl": "2026-12-24"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos publicados para este vehículo.",
+      "fuente": {
+        "titulo": "Securitize · ficha de ACRED",
+        "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
+      },
+      "consultadaEl": "2026-12-24"
+    },
+    "minimoCorto": "50.000 USD",
+    "salidaCorta": "Recompra trimestral limitada",
+    "puntos": [
+      {
+        "texto": "Gestora conocida: Apollo",
+        "fuente": {
+          "titulo": "Securitize · ficha de ACRED",
+          "url": "https://securitize.io/primary-market/apollo-diversified-credit-securitize-fund"
         }
       }
     ]
@@ -1798,6 +1839,39 @@ export const TRANSPARENCIA_POR_SLUG = {
         "fuente": {
           "titulo": "Injective · Securitize lleva HINC, STAC y HLSCOPE a Injective",
           "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+        }
+      }
+    ]
+  },
+  "securitize-vbill": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
+    "supervisada": {
+      "cumple": false,
+      "motivo": "Fondo de las Islas Vírgenes Británicas que coloca Securitize Markets desde EE. UU.; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+      "fuente": {
+        "titulo": "Securitize · ficha de VBILL",
+        "url": "https://securitize.io/primary-market/vaneck-vbill"
+      },
+      "consultadaEl": "2026-12-24"
+    },
+    "documentoEspana": {
+      "cumple": false,
+      "motivo": "No hay folleto ni KID europeos publicados para este fondo.",
+      "fuente": {
+        "titulo": "Securitize · ficha de VBILL",
+        "url": "https://securitize.io/primary-market/vaneck-vbill"
+      },
+      "consultadaEl": "2026-12-24"
+    },
+    "minimoCorto": "100.000 USD",
+    "salidaCorta": "Reembolso inmediato tras 3 días",
+    "puntos": [
+      {
+        "texto": "Gestora conocida: VanEck",
+        "fuente": {
+          "titulo": "Securitize · ficha de VBILL",
+          "url": "https://securitize.io/primary-market/vaneck-vbill"
         }
       }
     ]
@@ -2055,7 +2129,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "superstate-aprime": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-12-10",
     "supervisada": {
       "cumple": false,
@@ -2064,7 +2138,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "SEC · Investment Adviser Public Disclosure · Superstate Advisers LLC",
         "url": "https://adviserinfo.sec.gov/firm/summary/336188"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2073,7 +2147,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Superstate · hoja del fondo APRIME",
         "url": "https://assets.superstate.com/documents/funds/managed/60/aprime-aprime-fact-sheet.pdf?v=1fe4e89aa00c"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "minimoCorto": "100.000 USD",
     "salidaCorta": "Reembolso cada día hábil",
@@ -2121,7 +2195,7 @@ export const TRANSPARENCIA_POR_SLUG = {
     ]
   },
   "switzerlend": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -2130,7 +2204,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Switzerlend AG · Investor Relations (afiliación a PolyReg y mercado no supervisado)",
         "url": "https://www.lend.ch/de/investor-relations"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2139,9 +2213,9 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Switzerlend AG · Investor Relations («weder Anlageberatung noch ein Prospekt»)",
         "url": "https://www.lend.ch/de/investor-relations"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "1 acción (68,01 CHF a 11/12)",
+    "minimoCorto": "1 acción (68,01 CHF a 24/12)",
     "salidaCorta": "Venta a otros accionistas",
     "puntos": [
       {
@@ -2409,41 +2483,41 @@ export const TRANSPARENCIA_POR_SLUG = {
       }
     ]
   },
-  "touchstone-d-square-shin-sapporo": {
-    "verificadaEl": "2026-12-18",
-    "anadidaEl": "2026-12-02",
+  "vaneck-vault-vltxx": {
+    "verificadaEl": "2026-12-24",
+    "anadidaEl": "2026-12-24",
     "supervisada": {
       "cumple": false,
-      "motivo": "La coloca una casa de valores japonesa con registro oficial en Japón; no la supervisa un supervisor de la UE ni está inscrita en la CNMV.",
+      "motivo": "Fondo registrado en EE. UU. y supervisado por la SEC, no por un supervisor de la UE; no consta en la CNMV.",
       "fuente": {
-        "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
-        "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
+        "titulo": "VanEck · lanzamiento de VLTXX",
+        "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge"
       },
-      "consultadaEl": "2026-12-18"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
-      "motivo": "El registro oficial está en japonés; no hay folleto ni KID europeos.",
+      "motivo": "Tiene folleto en inglés para EE. UU.; no hay KID europeo.",
       "fuente": {
-        "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
-        "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
+        "titulo": "Superstate · ficha de VAULT",
+        "url": "https://superstate.com/assets/vault"
       },
-      "consultadaEl": "2026-12-18"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "1.000.000 JPY",
-    "salidaCorta": "Al venderse el inmueble",
+    "minimoCorto": "1.000 USD",
+    "salidaCorta": "Reembolso el mismo día",
     "puntos": [
       {
-        "texto": "Folleto registrado en Japón (EDINET)",
+        "texto": "Custodio: State Street",
         "fuente": {
-          "titulo": "EDINET · registro de la oferta (有価証券届出書, 20/11/2026)",
-          "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZIWF.pdf"
+          "titulo": "Superstate · ficha de VAULT",
+          "url": "https://superstate.com/assets/vault"
         }
       }
     ]
   },
   "vivienda-pluddemanngasse-101-graz": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -2452,7 +2526,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2461,22 +2535,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2RAH5)",
         "url": "https://cdn.brickwise.at/f96b7e13-f9cb-4e13-a3f8-10974353ec4e.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 80 € la participación (11/12)",
+    "minimoCorto": "Desde 85 € la participación (24/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (24/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "vivienda-pottendorfer-stra-e-62-wr-neustadt": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -2485,7 +2559,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2494,22 +2568,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A324B4)",
         "url": "https://cdn.brickwise.at/03bdd125-b005-4948-b29f-4e575d58e985.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 79 € la participación (11/12)",
+    "minimoCorto": "Desde 79 € la participación (24/12)",
     "salidaCorta": "Primera cancelación a 15 años; reventa",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (24/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "vivienda-schwarzer-weg-18-graz": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -2518,7 +2592,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2527,22 +2601,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2WCE8)",
         "url": "https://cdn.brickwise.at/4d0dd404-4a76-417a-b21d-606a1f11ba63.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 70,50 € la participación (11/12)",
+    "minimoCorto": "Desde 71,90 € la participación (24/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (24/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "vivienda-sonnleithnergasse-2-viena": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -2551,7 +2625,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2560,22 +2634,22 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2T4D7)",
         "url": "https://cdn.brickwise.at/8d71cb16-1152-4535-8c36-d41c07e5ec05.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 75 € la participación (11/12)",
+    "minimoCorto": "Desde 75 € la participación (24/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (24/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }
     ]
   },
   "vivienda-stallhofstra-e-28-gratwein": {
-    "verificadaEl": "2026-12-11",
+    "verificadaEl": "2026-12-24",
     "anadidaEl": "2026-09-30",
     "supervisada": {
       "cumple": false,
@@ -2584,7 +2658,7 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "CNMV · Effecta GmbH en libre prestación (nº 5003), pestaña Agentes: sin datos",
         "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5003&vista=8"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
     "documentoEspana": {
       "cumple": false,
@@ -2593,15 +2667,15 @@ export const TRANSPARENCIA_POR_SLUG = {
         "titulo": "Basisinformationsblatt (KID) del emisor, solo en alemán (ISIN AT0000A2WCD0)",
         "url": "https://cdn.brickwise.at/4f7737ce-d8b6-45e2-88ef-d6f6d6acafee.pdf"
       },
-      "consultadaEl": "2026-12-11"
+      "consultadaEl": "2026-12-24"
     },
-    "minimoCorto": "Desde 69 € la participación (11/12)",
+    "minimoCorto": "Desde 69 € la participación (24/12)",
     "salidaCorta": "Reventa en la app, si hay comprador",
     "puntos": [
       {
         "texto": "Reventa activa en la app",
         "fuente": {
-          "titulo": "Brickwise · mercado de reventa en la app (11/12/2026)",
+          "titulo": "Brickwise · mercado de reventa en la app (24/12/2026)",
           "url": "https://app.brickwise.at/desktopWeb/marketplace"
         }
       }

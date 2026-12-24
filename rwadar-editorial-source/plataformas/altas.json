@@ -166,6 +166,10 @@
       "anadidaEl": "2026-12-14",
       "lote": "2026-12-14.2-v2"
     },
+    "clearpool": {
+      "anadidaEl": "2026-12-24",
+      "lote": "2026-12-24-v2"
+    },
     "cmu-omniclear": {
       "anadidaEl": "2026-12-04",
       "lote": "2026-12-04-v2"
@@ -222,6 +226,10 @@
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
     },
+    "dinari": {
+      "anadidaEl": "2026-12-24",
+      "lote": "2026-12-24-v2"
+    },
     "dtcc": {
       "anadidaEl": "2026-12-01",
       "lote": "2026-12-01.2-v2"
@@ -249,6 +257,10 @@
     "ex-io": {
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27.2-v2"
+    },
+    "fairmint": {
+      "anadidaEl": "2026-12-24",
+      "lote": "2026-12-24-v2"
     },
     "fcx": {
       "anadidaEl": "2026-12-12",
@@ -337,6 +349,10 @@
     "kase-digital-financial-assets": {
       "anadidaEl": "2026-12-15",
       "lote": "2026-12-15-v2"
+    },
+    "kinexys-digital-assets": {
+      "anadidaEl": "2026-12-24",
+      "lote": "2026-12-24-v2"
     },
     "komainu": {
       "anadidaEl": "2026-12-04",
@@ -470,6 +486,10 @@
       "anadidaEl": "2026-11-27",
       "lote": "2026-11-27-v2"
     },
+    "onyze": {
+      "anadidaEl": "2026-12-24",
+      "lote": "2026-12-24-v2"
+    },
     "openassets": {
       "anadidaEl": "2026-12-16",
       "lote": "2026-12-16.2-v2"
@@ -537,6 +557,10 @@
     "raiz": {
       "anadidaEl": "2026-11-26",
       "lote": "2026-11-26.4-v2"
+    },
+    "rcm-protocol-xmaquina": {
+      "anadidaEl": "2026-12-24",
+      "lote": "2026-12-24-v2"
     },
     "real-tokn": {
       "anadidaEl": "2026-11-26",
@@ -621,6 +645,10 @@
     "stake": {
       "anadidaEl": "2026-11-29",
       "lote": "2026-11-29-v2"
+    },
+    "stobox-rwa-terminal": {
+      "anadidaEl": "2026-12-24",
+      "lote": "2026-12-24-v2"
     },
     "stokr": {
       "anadidaEl": "2026-12-03",
