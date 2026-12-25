@@ -25,6 +25,8 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   430 puntos: nada fuera ni estirado. Una foto de fondo va siempre en un hueco absoluto (`Fondo` en `BloquesInicio.js`): suelta con
   `width: undefined`, el móvil le puede dar su tamaño original, y el navegador no lo enseña.
 - **Pruebas:** base 59 de 59 partes, web 747, app 768 y acceso 415, en verde. Las que describían el diseño del 23/12 se han puesto al día; ninguna se ha quitado.
+- **DBS (oro) y HashKey (JX) vencieron el 24/12** y la base ya las sirve sin cifras: por eso «Publicar web» se paró con el árbol sucio y hubo que
+  sincronizar y sellar otra vez. Si una ficha vence la víspera, se ejecuta `sincronizar.js` antes de sellar, aunque el catálogo no cambie.
 
 ## 24 de diciembre de 2026 (142) · Claude · Ciclo completo del 24/12: 188 plataformas, 82 ofertas y 16 noticias
 
