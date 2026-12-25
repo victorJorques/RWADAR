@@ -24,3 +24,15 @@
 .tabla-numeros{width:100%;border-collapse:collapse;font-size:.9375rem;font-variant-numeric:tabular-nums}.tabla-numeros :is(th,td){padding:10px 0;border-bottom:1px solid var(--linea);text-align:right}.tabla-numeros :is(thead th:first-child,tbody th){text-align:left;font-weight:600}.tabla-numeros thead th{color:var(--suave);font-weight:600;font-size:.8125rem;line-height:1.25;vertical-align:bottom;padding-left:8px}.tabla-numeros thead th:first-child{padding-left:0}
 .ofertas-pais--corta li{display:flex;flex-wrap:wrap;gap:0 14px;justify-content:space-between;align-items:center;min-height:44px;padding:6px 0;border-bottom:1px solid var(--linea)}.ofertas-pais--corta span{color:var(--suave);font-size:.875rem}.ofertas-pais-req{margin:4px 0}
 @media (max-width:767px){.tabla-numeros{font-size:.875rem}.tabla-numeros thead th{font-size:.75rem;padding-left:6px}}
+/* Calculadora de coste (/calculadora/) y los mandos del comparador (25/12/2026, versión 22). */
+.coste-campo>span{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.coste-campo output{color:var(--menta);font-size:1.25rem;font-weight:800}
+.coste-campo input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--menta)}
+.coste-form{padding:18px;border:1px solid #2C4A3A;border-radius:26px;background:linear-gradient(155deg,#15291F,#141311 62%)}
+.coste-lista{display:grid;gap:12px;margin:12px 0 24px;padding:0;list-style:none}
+.coste-of{padding:17px;border:1px solid var(--linea);border-radius:24px;background:linear-gradient(150deg,#1D1B18,#141311)}
+.coste-of--elegida{border-color:var(--menta)}
+.coste-cab{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.coste-cab h3{margin:0;font-size:1.0625rem;line-height:1.3}.coste-cab h3 a{color:inherit;text-decoration:none}.coste-cab strong{flex:none;font-size:1.25rem;letter-spacing:-.02em;text-align:right}
+.coste-emi{margin:4px 0 0;color:var(--suave);font-size:.875rem;line-height:1.5}
+.coste-barra{display:block;width:100%;height:8px;margin:12px 0;border:0;border-radius:99px;overflow:hidden;background:#26231F;-webkit-appearance:none;appearance:none}.coste-barra::-webkit-progress-bar{background:#26231F}.coste-barra::-webkit-progress-value{background:var(--menta);border-radius:99px}.coste-barra::-moz-progress-bar{background:var(--menta)}
+.coste-of dl>div{display:block;margin:0;padding:0;border:0}.coste-of dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0}.coste-of dt{color:var(--suave);font-size:.8125rem}.coste-of dd{margin:2px 0 0;font-weight:700;font-size:.9375rem}
+@media (min-width:900px){.coste-lista{grid-template-columns:1fr 1fr}}

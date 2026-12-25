@@ -685,6 +685,9 @@
     const cuerpo = raiz.querySelector('#mkCuerpo');
     const hoy = valorHoy();
     cuerpo.removeAttribute('aria-busy');
+    // La misma cifra, arriba del todo, junto a las del catálogo.
+    const enPortada = document.getElementById('iniMercado'), cifraPortada = document.getElementById('iniMercadoN');
+    if (enPortada && cifraPortada) { enPortada.hidden = !hoy; cifraPortada.textContent = hoy ? modelo.millones(hoy.valor, idioma()) : ''; }
     raiz.dataset.mercadoEstado = !hoy ? 'sin-datos' : vivo ? vivo.fuente + (serie ? '+serie' : '') : 'solo-serie';
     if (!hoy) {
       cuerpo.replaceChildren(el('p', 'mk-estado', tx('Ahora no podemos mostrar los datos de CoinGecko. Vuelve a intentarlo más tarde.',

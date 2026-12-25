@@ -506,10 +506,10 @@ test('con la red caída: lo dice, sin noticias, y «Reintentar» vuelve a pregun
   assert.equal(fotos(arbol).length, 4);
 });
 
-test('Inicio pinta las noticias tras el radar y antes del mercado y de «Aprende», y abren su pantalla', () => {
+test('Inicio pinta las noticias tras el radar y el mercado, y antes de «Aprende», y abren su pantalla', () => {
   const inicio = fs.readFileSync(path.join(RAIZ, 'componentes/Inicio.js'), 'utf8');
   const tk = inicio.indexOf('<MercadoCotizacion'), nt = inicio.indexOf('<NoticiasSector modo="compacta"'), ap = inicio.indexOf("abrir('aprende')");
-  assert.ok(nt > 0 && tk > nt && ap > tk, 'el orden de la web: noticias, cotización, aprende');
+  assert.ok(tk > 0 && nt > tk && ap > nt, 'el orden de la web desde el 25/12/2026: cotización, noticias, aprende');
   assert.match(inicio, /onAbrir=\{\(noticia\) => abrir\('mercado', \{ noticia: noticia\?\.id \|\| null \}\)\}/);
   assert.match(inicio, /<NoticiasSector modo="lista" abrirId=\{noticiaId\} onAbrirEnlace=\{onAbrirEnlace\} \/>/);
 });
@@ -638,7 +638,7 @@ test('rutaFoto con y sin ancho, srcsetFoto y atributosFoto por papel', () => {
   assert.equal(m.atributosFoto({}, 'portada'), null);
   assert.throws(() => m.atributosFoto(n, 'otro'), /papel/);
   assert.deepEqual(m.SIZES, {
-    portada: '(min-width:48em) min(53vw, 610px), 112px',
+    portada: '(min-width:48em) 128px, 112px',
     tarjeta: '(min-width:48em) 180px, 112px',
     ancha: '(min-width:64em) min(66vw, 860px), (min-width:22em) calc(100vw - 32px), 112px',
     anchaDos: '(min-width:64em) min(33vw, 420px), (min-width:22em) calc(100vw - 32px), 112px',

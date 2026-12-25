@@ -12,7 +12,7 @@ const jsx = require('@babel/plugin-transform-react-jsx');
 const idioma = require('../lib/idioma');
 
 const RAIZ = path.resolve(__dirname, '..');
-const NUEVOS = ['TarjetaOferta', 'OfertasPais', 'RadarOfertas', 'Guardados', 'SelectorCabecera', 'Inicio', 'Comparador'];
+const NUEVOS = ['TarjetaOferta', 'OfertasPais', 'RadarOfertas', 'Guardados', 'SelectorCabecera', 'Inicio', 'Comparador', 'BloquesInicio', 'CalculadoraCoste'];
 const leer = (n) => fs.readFileSync(path.join(RAIZ, 'componentes', `${n}.js`), 'utf8');
 
 /* El módulo de verdad, con React y React Native de mentira. */
@@ -120,7 +120,7 @@ test('todos los textos de las pantallas nuevas tienen su inglés', () => {
     });
   }
   // Iguales en los dos idiomas (o nombres de componentes y marcas).
-  for (const x of [...faltan]) if (/: (?:radar|Blockchains)$/.test(x)) faltan.delete(x);
+  for (const x of [...faltan]) if (/: (?:radar|Blockchains|Academy|RWAdar · https:\/\/rwadar\.app)$/.test(x)) faltan.delete(x);
   assert.deepEqual([...faltan], []);
 });
 

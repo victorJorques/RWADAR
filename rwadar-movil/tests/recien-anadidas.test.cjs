@@ -146,8 +146,8 @@ test('Ofertas de Inicio (21/11/2026): Principales por fecha de alta, de la más 
   assert.deepEqual(ofertasDestacadas([null, { slug: 7 }, o('a')], [], { tabla }).map((x) => x.slug), ['a'], 'lo que no tiene slug no entra');
   // La web (23/12/2026, el prototipo) enseña 3: solo Principales, primero lo que está al alcance del país elegido y variando el tipo de activo.
   const web = fs.readFileSync(path.join(RAIZ, '../rwadar-site/assets/rwadar-20260820.js'), 'utf8');
-  assert.match(web, /function ofertasInicio\(max=3\)\{[\s\S]*?o\.coleccion==='principales'[\s\S]*?x\.estado!=='no_disponible'[\s\S]*?ORDEN_ESTADO_PAIS\[a\.estado\]-ORDEN_ESTADO_PAIS\[b\.estado\]/);
-  assert.match(web, /function ofertasInicio\(max=3\)\{[\s\S]*?destacada=typeof ofertaDestacadaLocal===.function.\?ofertaDestacadaLocal\(\):null/);
+  assert.match(web, /function ofertasInicio\(max=4\)\{[\s\S]*?o\.coleccion==='principales'[\s\S]*?x\.estado!=='no_disponible'[\s\S]*?ORDEN_ESTADO_PAIS\[a\.estado\]-ORDEN_ESTADO_PAIS\[b\.estado\]/);
+  assert.match(web, /function ofertasInicio\(max=4\)\{[\s\S]*?destacada=typeof ofertaDestacadaLocal===.function.\?ofertaDestacadaLocal\(\):null/);
 });
 
 // 21/11/2026, orden de Víctor: la tarjeta de Inicio pone la fecha más reciente: «Añadida el», «Verificada el»

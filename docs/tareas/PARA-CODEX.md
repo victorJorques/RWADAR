@@ -6,6 +6,26 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
 
 ---
 
+## 25 de diciembre de 2026 (143) · Claude · Versión 22 del prototipo, en la web y en la app
+
+- **Qué pidió Víctor:** pasó la versión 22 de su prototipo navegable y dijo «Actualiza Rwadar». No era el documento del día: no había
+  noticias, ofertas ni plataformas nuevas. El catálogo no cambia (82 ofertas, 188 plataformas, revisión `fed7eaee…`).
+- **Inicio (web y app):** portada con foto, «Lo último en tu país» (tres cambios con su fecha), categorías con foto, briefing de tres
+  pasos, «Tu semana», el radar por anillos (dentro, disponible; en medio, con requisitos; fuera, el resto) con la oferta elegida debajo,
+  herramientas, mercado, «Para ti en…» con 4 ofertas, noticias, Academy, redes y «Calcula tus números».
+- **Coste en euros:** `/calculadora/`, una fila en `/comparar/`, un bloque en cada ficha, el orden «Menor coste» en Ofertas y una pantalla en
+  la app. La cuenta está solo en `ficha-editorial` (`COSTES_PARTES`, `costePartes`, `costeEnEuros`), igual en web y app. Lo que la fuente no
+  publica es `null`: pone «Sin confirmar» y nunca suma como cero. **Una oferta nueva con coste necesita su línea en `COSTES_PARTES`.**
+- **También:** tarjetas con el corazón arriba, barra de abajo en píldora, «Para empezar hoy» en Guardados, «Cómo quieres verlo» en Perfil
+  (letra, contraste y movimiento; solo web), «Compruébalo tú» en la ficha y «Cómo juzgamos una plataforma».
+- **Del prototipo no se copió:** sus cifras de ejemplo, Instagram, YouTube y Telegram (no existen), el resumen diario a la hora elegida y
+  las alertas por tipo (no hay servidor que las haga) y «sin registro» en Academy (solo la primera lección).
+- **Fotos nuevas:** `rwadar-site/assets/inicio/` y `rwadar-movil/assets/inicio/`, sacadas del prototipo de Víctor. Ilustran el tipo de activo.
+- **La app en el iPhone:** 82 tarjetas, Inicio, Guardados, la calculadora y la barra, medidos con `yoga-layout` y `ERRATA_ALL` a 320, 390 y
+  430 puntos: nada fuera ni estirado. Una foto de fondo va siempre en un hueco absoluto (`Fondo` en `BloquesInicio.js`): suelta con
+  `width: undefined`, el móvil le puede dar su tamaño original, y el navegador no lo enseña.
+- **Pruebas:** base 59 de 59 partes, web 747, app 768 y acceso 415, en verde. Las que describían el diseño del 23/12 se han puesto al día; ninguna se ha quitado.
+
 ## 24 de diciembre de 2026 (142) · Claude · Ciclo completo del 24/12: 188 plataformas, 82 ofertas y 16 noticias
 
 - **Catálogo:** entrega `2026-12-24` (revisión `fed7eaee…`), PR #492, aplicada. Entran 7 plataformas (Kinexys, Dinari, Clearpool, Fairmint,

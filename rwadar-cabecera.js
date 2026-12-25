@@ -8,16 +8,16 @@ const path = require('node:path');
 
 const CSS = 'assets/interfaz-20261223.css', JS = 'assets/cabecera-20261223.js', DATOS = 'datos/cabecera.json';
 const SECCIONES = Object.freeze([
-  ['inicio', 'Inicio', '/'], ['ofertas', 'Ofertas', '/#emisiones'], ['noticias', 'Noticias', '/mercado/'],
-  ['guardados', 'Guardados', '/#guardados'], ['academy', 'Academy', '/academy/'], ['perfil', 'Perfil', '/#perfil'],
+  ['inicio', 'Inicio', '/'], ['ofertas', 'Ofertas', '/#emisiones'], ['guardados', 'Guardados', '/#guardados'], ['academy', 'Academy', '/academy/'],
+  ['perfil', 'Perfil', '/#perfil'], ['noticias', 'Noticias', '/mercado/'], ['mercado', 'Mercado', '/mercado/#tokenizacion'], ['plataformas', 'Plataformas', '/#tool'],
 ]);
 const trazo = (d, t = 20, g = 1.9) => '<svg width="' + t + '" height="' + t + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="' + g + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + d + '</svg>';
 const ABAJO = Object.freeze([
-  ['inicio', 'Inicio', '/', '<path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 9.8V20h11V9.8"/><path d="M10 20v-5h4v5"/>'],
-  ['ofertas', 'Ofertas', '/#emisiones', '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5" opacity=".65"/><path d="M12 12l6.2-6.2"/>'],
-  ['guardados', 'Guardados', '/#guardados', '<path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4.2L6 20V5a1 1 0 0 1 1-1z"/>'],
-  ['academy', 'Academy', '/academy/', '<path d="M12 5.5 2.8 10 12 14.5 21.2 10z"/><path d="M6.5 12.2V17c0 1.7 2.5 3 5.5 3s5.5-1.3 5.5-3v-4.8"/><path d="M21.2 10v5"/>'],
-  ['perfil', 'Perfil', '/#perfil', '<circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c1.4-3.4 4.2-5 7.5-5s6.1 1.6 7.5 5"/>'],
+  ['inicio', 'Inicio', '/', '<path fill="currentColor" stroke="none" d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/>'],
+  ['ofertas', 'Ofertas', '/#emisiones', '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><path d="M12 12l6.5-6.5"/>'],
+  ['guardados', 'Guardados', '/#guardados', '<path fill="currentColor" stroke="none" d="M12 21s-7-4.6-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 16.4 12 21 12 21z"/>'],
+  ['academy', 'Academy', '/academy/', '<path fill="currentColor" stroke="none" d="M12 4 2 9l10 5 10-5zM6 11.9V16c0 2.6 12 2.6 12 0v-4.1l-6 3z"/>'],
+  ['perfil', 'Perfil', '/#perfil', '<path fill="currentColor" stroke="none" d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm-9 9c1-4 5-6 9-6s8 2 9 6z"/>'],
 ]);
 /* Solo las cuentas que existen (Víctor, 16/12/2026). Instagram, YouTube y Telegram se añaden aquí cuando las haya. */
 const REDES = Object.freeze([
@@ -25,7 +25,10 @@ const REDES = Object.freeze([
   ['LinkedIn', 'https://www.linkedin.com/company/rwadar/', '<rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M8 10.5V17M8 7.4v.1M11.5 17v-3.6c0-1.5 1-2.6 2.4-2.6s2.4 1.1 2.4 2.6V17"/>'],
 ]);
 const redes = () => '<div class="x-red-lista">' + REDES.map(([n, u, d]) => '<a class="x-red" href="' + u + '" target="_blank" rel="noopener" aria-label="RWAdar en ' + n + '">' + trazo(d, 19) + '</a>').join('') + '</div>';
-const pais = () => '<div class="cb-pais" data-cab-pais><button class="cb-pais-btn" type="button" aria-expanded="false" aria-label="Cambiar tu país de residencia"><i></i><span translate="no">España</span></button></div>';
+const pais = () => '<div class="cb-pais" data-cab-pais><button class="cb-pais-btn" type="button" aria-expanded="false" aria-label="Cambiar tu país de residencia"><i aria-hidden="true">🇪🇸</i><span translate="no">España</span></button></div>';
+/* La franja verde de debajo de la cabecera y la lupa (25/12/2026, versión 22 del prototipo de Víctor). */
+const franja = () => '<p class="cb-gratis"><b>Gratuito.</b> <span>Hoy no cobramos nada: ni a ti ni a las plataformas por aparecer mejor.</span></p>';
+const lupa = () => '<a class="cb-lupa" href="/#emisiones" data-cb-buscar aria-label="Buscar ofertas">' + trazo('<circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/>', 20, 2.2) + '</a>';
 const campana = (id, n) => '<button class="campana" id="' + id + '" type="button" hidden aria-label="Avisos, ninguno sin leer">' + trazo('<path d="M6.7 9.8a5.3 5.3 0 0 1 10.6 0c0 6 2.2 6.2 2.2 7.2h-15c0-1 2.2-1.2 2.2-7.2z"/><path d="M9.7 20h4.6"/>', 20, 1.75) + '<span class="campana-n" id="' + n + '" aria-hidden="true" translate="no" hidden>0</span></button>';
 
 function barraAbajo(activa = '', { pestanas = false } = {}) {
@@ -36,8 +39,8 @@ function barraAbajo(activa = '', { pestanas = false } = {}) {
 function cabecera({ activa = '', abajo = true, inicio = false } = {}) {
   return '<header class="cb" id="cbCabecera" data-cabecera><div class="cb-in"><a class="cb-marca" href="/" data-cb-ir="inicio" aria-label="RWAdar · Inicio"><img src="/assets/marca-radar-20261201.svg" width="38" height="38" alt=""><span class="cb-nombre" translate="no">RWA<b>dar</b><small translate="yes">Ofertas y plataformas tokenizadas</small></span></a>' +
     '<nav class="cb-nav" aria-label="Secciones">' + SECCIONES.map(([id, n, h]) => '<a href="' + h + '" data-cb-ir="' + id + '"' + (id === activa ? ' aria-current="page"' : '') + '>' + n + '</a>').join('') + '</nav>' +
-    '<div class="cb-der">' + (inicio ? campana('btnAvisos', 'btnAvisosN') : '') + pais() +
-    (inicio ? '<button class="cb-entrar" id="btnCuenta" type="button" disabled>Entrar</button>' : '<a class="cb-entrar" href="/acceso" data-cb-entrar>Entrar</a>') + '</div></div></header>' +
+    '<div class="cb-der">' + (inicio ? campana('btnAvisos', 'btnAvisosN') : '') + lupa() + pais() +
+    (inicio ? '<button class="cb-entrar" id="btnCuenta" type="button" disabled>Entrar</button>' : '<a class="cb-entrar" href="/acceso" data-cb-entrar>Entrar</a>') + '</div></div></header>' + franja() +
     (abajo ? barraAbajo(activa, { pestanas: inicio }) : '');
 }
 const ENLACES_PIE = Object.freeze([['Noticias', '/mercado/'], ['Plataformas', '/#tool'], ['Mercado', '/mercado/#tokenizacion'], ['Aprende', '/aprende/'], ['Guías', '/guias/'], ['Comparar ofertas', '/comparar/'],

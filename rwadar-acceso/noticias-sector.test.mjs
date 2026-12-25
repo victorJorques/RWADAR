@@ -89,7 +89,7 @@ test('/datos/noticias-v2.json (y el v1 de la app instalada) se publican como rec
   // En el HTML no hay ninguna noticia: en Inicio, tras el radar y antes de las ofertas (23/12/2026); en /mercado/, la lista.
   const html = lee('rwadar-site/index.html');
   const inicio = html.indexOf('<section class="x-sec" id="noticias"'), fin = html.indexOf('</section>', inicio);
-  assert.ok(inicio > html.indexOf('id="relPortada"') && inicio < html.indexOf('id="relNuevas"') && inicio < html.indexOf('id="iniRedesTit"'));
+  assert.ok(inicio > html.indexOf('id="relPortada"') && inicio > html.indexOf('id="relNuevas"') && inicio < html.indexOf('id="iniRedesTit"'));
   const seccion = html.slice(inicio, fin);
   assert.ok(seccion.includes('id="ntLista"'));
   for (const n of DATOS.noticias) assert.ok(!seccion.includes(n.titulo) && !seccion.includes(n.fuente.url));
@@ -168,12 +168,12 @@ test('en Chromium: Inicio con una destacada y tres tarjetas y la franja de arrib
           meta: filas.map(a => a.querySelector('.nt-meta').textContent),
           fotos: filas.map(a => { const i = a.querySelector('img'); return i && i.getAttribute('src'); }),
           altVacio: filas.every(a => a.querySelector('img').getAttribute('alt') === '' && a.querySelector('.x-nc-foto').getAttribute('aria-hidden') === 'true'),
-          portadaGrande: innerWidth > 900 ? foto.width >= 400 && foto.height >= 172 : foto.width >= 100 && foto.height >= 100, primera: filas[0].className, svg: l.querySelectorAll('svg').length,
+          portadaGrande: foto.width >= 80 && foto.width <= 140 && foto.height >= 80, primera: filas[0].className, svg: l.querySelectorAll('svg').length,
           anchoPagina: document.documentElement.scrollWidth, fuera: fuera.length,
           clamp: estilo.webkitLineClamp, entero: [...l.querySelectorAll('.x-nc-tit')].every(t => getComputedStyle(t).overflow === 'visible' && t.getBoundingClientRect().bottom <= t.closest('a,article').getBoundingClientRect().bottom + 1), color: estilo.color,
           tira: [document.getElementById('iniTira').getAttribute('href'), document.getElementById('iniTiraRot').textContent, document.getElementById('iniTiraTxt').textContent], cabecera: document.getElementById('ntTit').textContent,
           ante: filas.map(a => a.querySelector('.x-nc-ante > span').textContent),
-          ver: s.querySelector('a.x-enl[href="/mercado/#noticias"]')?.textContent.trim(), nota: document.getElementById('ntNota').textContent,
+          ver: s.querySelector('a.x-b2[href="/mercado/#noticias"]')?.textContent.trim(), nota: document.getElementById('ntNota').textContent,
           traRadar: document.getElementById('inicioRadar').compareDocumentPosition(l) & Node.DOCUMENT_POSITION_FOLLOWING,
           dialogo: !!document.getElementById('ntDialogo'),
         };
@@ -191,7 +191,7 @@ test('en Chromium: Inicio con una destacada y tres tarjetas y la franja de arrib
       assert.deepEqual(m.fotos, DATOS_EJ.noticias.slice(0, 4).map(n => `/noticias-editoriales/${n.imagen}.webp`));
       assert.ok(pedidas.length >= 1 && pedidas.every(r => /^\/noticias-editoriales\/(?:(?:480|960)\/)?[a-z0-9-]+\.webp$/.test(r)));
       assert.ok(m.altVacio, 'la foto es decorativa: el titular ya lo dice');
-      assert.ok(m.portadaGrande, 'la primera, grande en el ordenador; en el móvil, como las demás (prototipo)');
+      assert.ok(m.portadaGrande, 'la foto, en miniatura a la izquierda, en el móvil y en el ordenador (versión 22, 25/12/2026)');
       assert.equal(m.primera, `x-nc x-cat-${n0.categoria}`);
       assert.deepEqual(m.ante, DATOS_EJ.noticias.slice(0, 4).map(n => modelo.antetitulo(n, 'es')), 'el antetítulo: qué es y de dónde');
       assert.equal(m.svg, 0, 'sin ilustraciones SVG');
@@ -201,15 +201,15 @@ test('en Chromium: Inicio con una destacada y tres tarjetas y la franja de arrib
       assert.ok(m.entero, 'ningún titular recortado');
       assert.equal(m.color, 'rgb(247, 245, 240)');
       assert.equal(m.cabecera, 'Novedades de hoy');
-      assert.deepEqual(m.tira, [`/mercado/#${n0.id}`, 'Novedades de hoy', n0.titulo], 'la franja de arriba lleva a la primera');
-      assert.equal(m.ver.replace(/\s+/g, ' '), 'Todas las noticias →');
+      assert.deepEqual(m.tira, [`/mercado/#${n0.id}`, 'Noticia de hoy', n0.titulo], 'la franja de arriba lleva a la primera');
+      assert.equal(m.ver.replace(/\s+/g, ' '), 'Todas las noticias ›');
       assert.equal(m.nota, 'Imágenes ilustrativas generadas con IA, no fotos de la noticia.');
       assert.ok(m.traRadar, 'debajo del radar');
       assert.equal(m.dialogo, false, 'en Inicio no hay detalle: está en /mercado/');
       for (const n of DATOS_EJ.noticias.slice(0, 4)) {
         const cual = modelo.etiquetaReciente(n, HOY);
         const meta = `${corta(n)} · ${modelo.fechaCorta(n.fecha)}`;
-        assert.equal(await pagina.getByRole('link', { name: `${modelo.antetitulo(n, 'es')}${cual ? ' ' + cual : ''} ${n.titulo} ${meta}`, exact: true }).count(), 1, n.titulo + '\n' + await pagina.locator('#ntLista').ariaSnapshot());
+        assert.equal(await pagina.getByRole('link', { name: `${modelo.antetitulo(n, 'es')}${cual ? ' ' + cual : ''} ${n.titulo} Por qué te importa: ${n.porQueImporta} ${meta}`, exact: true }).count(), 1, n.titulo + '\n' + await pagina.locator('#ntLista').ariaSnapshot());
       }
       // Tocar una lleva a /mercado/ con su detalle abierto.
       await pagina.click(`#ntLista [data-nt-id="${DATOS_EJ.noticias[1].id}"]`);
@@ -234,8 +234,8 @@ test('en Chromium: Inicio con una destacada y tres tarjetas y la franja de arrib
       assert.deepEqual(a.hoy, [], `${ancho}: al día siguiente, ninguna dice «Hoy»`);
       assert.deepEqual(a.ayer, DATOS_EJ.noticias.slice(0, 4).filter(n => n.fecha === HOY).map(n => n.id), 'y la de hoy dice «Ayer»');
       assert.equal(a.meta, `${corta(n0)} · ${ddmmaaaa(n0.fecha)}`);
-      assert.equal(a.cabecera, 'Últimas novedades', 'sin ninguna de hoy, no se dice «de hoy»');
-      assert.equal(await ayer.getByRole('link', { name: `${modelo.antetitulo(n0, 'es')} Ayer ${n0.titulo} ${corta(n0)} · ${ddmmaaaa(n0.fecha)}`, exact: true }).count(), 1);
+      assert.equal(a.cabecera, 'Noticias que importan', 'sin ninguna de hoy, no se dice «de hoy»');
+      assert.equal(await ayer.getByRole('link', { name: `${modelo.antetitulo(n0, 'es')} Ayer ${n0.titulo} Por qué te importa: ${n0.porQueImporta} ${corta(n0)} · ${ddmmaaaa(n0.fecha)}`, exact: true }).count(), 1);
       await ayer.click(`#ntLista [data-nt-id="${n0.id}"]`);
       await ayer.waitForURL(/\/mercado\/#/);
       await ayer.waitForSelector('#ntDialogo[open]', { timeout: 20000 });
@@ -722,7 +722,7 @@ test('en Chromium, con fotos reales: el crédito debajo de cada tarjeta (con enl
       assert.equal(i.solapes, 0, `${ancho}: ningún crédito se monta en su tarjeta ni en la nota`);
       for (const n of edicion.noticias.slice(0, 4)) {
         const cual = modelo.etiquetaReciente(n, HOY);
-        assert.equal(await p.getByRole('link', { name: `${modelo.antetitulo(n, 'es')}${cual ? ' ' + cual : ''} ${n.titulo} ${corta(n)} · ${modelo.fechaCorta(n.fecha)}`, exact: true }).count(), 1, 'el nombre del enlace sigue siendo el titular');
+        assert.equal(await p.getByRole('link', { name: `${modelo.antetitulo(n, 'es')}${cual ? ' ' + cual : ''} ${n.titulo} Por qué te importa: ${n.porQueImporta} ${corta(n)} · ${modelo.fechaCorta(n.fecha)}`, exact: true }).count(), 1, 'el nombre del enlace sigue siendo el titular');
       }
       assert.equal(await p.getByRole('link', { name: 'CC BY-SA 4.0', exact: true }).count(), 1);
       assert.equal(await p.getByRole('link', { name: 'Wikimedia Commons', exact: true }).count(), 2);

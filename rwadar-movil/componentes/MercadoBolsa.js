@@ -636,8 +636,9 @@ export function MercadoCotizacion({ onAbrir, onAbrirEnlace, cargarVivo, cargarLa
   // El minigráfico del mes: con la serie horaria si la hay (721 puntos; se pinta simplificado, sin perder máximos ni mínimos).
   const g = useMemo(() => (serie ? graficoPestana(serie, '1m', idioma) : null), [serie, idioma]);
   // Con la letra del sistema grande, el minigráfico baja a su propia fila: en una sola, «Activos tokenizados» se partía a media palabra.
-  const { fontScale: escalaLetra } = useWindowDimensions();
-  const apilada = escalaLetra > 1.1;
+  // Y desde el 25/12/2026, también en móviles de menos de 430 puntos de ancho: con «copia del…» a la derecha se partía igual.
+  const { fontScale: escalaLetra, width: anchoPantalla } = useWindowDimensions();
+  const apilada = escalaLetra > 1.1 || anchoPantalla < 430;
   if (hoy === null) {
     if (fase === 'cargando') return <Text noTraducir style={e.estado}>{en ? 'Loading CoinGecko data…' : 'Cargando los datos de CoinGecko…'}</Text>;
     return (

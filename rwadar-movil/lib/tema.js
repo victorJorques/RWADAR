@@ -157,9 +157,8 @@ export const E = {
 };
 E.e3 = E.e2;
 
-/* Radios: 8 · 12 · 16 · 24 (solo hojas y diálogos) · píldora
-   (GUIA-ACABADOS §3). Radio anidado = radio exterior − relleno. */
-export const R = { s: 8, m: 12, l: 16, xl: 24, p: 999 };
+/* Radios: 8 · 14 · 22 · 28 · píldora (versión 22 del prototipo, 25/12/2026; antes 8 · 12 · 16 · 24). Radio anidado = radio exterior − relleno. */
+export const R = { s: 8, m: 14, l: 22, xl: 28, p: 999 };
 
 /* Movimiento: 120 ms al pulsar, 160 para color y 200 para lo que aparece,
    siempre ease-out. `reducir` sigue a «reducir movimiento» del sistema: con

@@ -69,19 +69,19 @@ import { crearCarteraCuenta } from './lib/cartera-cuenta';
 // «Atrás» de Android cierra la cuenta abierta desde Perfil (07/12/2026).
 import { BackHandler } from 'react-native';
 import {
-  DetalleOferta, ExclusionesOfertas, ordenarOfertasLectura, ordenarOfertasPor,
+  DetalleOferta, ExclusionesOfertas, avisosCriticos, ordenarOfertasLectura, ordenarOfertasPor,
 } from './componentes/Ofertas';
 import { imagenEditorialOferta } from './fixtures/imagenes-editoriales';
 import { usePais } from './componentes/Pais';
 import { FILTROS_VACIOS, cumpleFiltros, filtrosActivos, ordenarPlataformas, regionesDe } from './lib/filtros-plataformas';
 import { BotonFiltros, PanelFiltrosPlataformas, TablaPlataformas, VistaPlataformas } from './componentes/PlataformasMandos';
 import { AVISO_TOPE_COMPARAR, BarraComparar, Comparativa, ComparativaOfertas, alternarComparada } from './componentes/Comparador';
-import TarjetaOferta from './componentes/TarjetaOferta';
+import TarjetaOferta, { estadoOfertaPais } from './componentes/TarjetaOferta';
 import Guardados from './componentes/Guardados';
 import { CabeceraGrupo, CabeceraOfertasPais, FiltrosPais, filasPorPais, ordenarParaTi, recuentoPais } from './componentes/OfertasPais';
 import SelectorCabecera from './componentes/SelectorCabecera';
 import OfertasMapa, { VistaOfertas } from './componentes/OfertasMapa';
-import { ordenarMasNuevas } from './lib/recien-anadidas';
+import { ofertasParaInicio, ordenarMasNuevas } from './lib/recien-anadidas';
 import { PantallaNovedades, VentanaAvisos, VentanaNovedades, useNovedadesRwadar } from './componentes/NovedadesRwadar';
 import { estadoAvisosMovil, textosNovedades } from './lib/novedades-rwadar';
 
@@ -805,12 +805,15 @@ export default function App() {
   const irA = (destino, url) => {
     if (destino === 'academy') abrirAcademy();
     else if (destino === 'novedades') { tacto.abrir(); novedadesRwadar.verDetalle(); }
+    else if (destino === 'guardados') { tacto.eleccion(); setPestana('guardados'); }
     else if (destino === 'web' && url) abrirEnlace(url);
     else if (destino === 'buscar' || destino === 'ofertas' || destino === 'ofertas-nuevas' || destino === 'fuera' || destino === 'plataformas') {
       tacto.eleccion();
       irADescartadas.current = destino === 'fuera' && fuera.length > 0;
       // «Ver todas las ofertas nuevas»: Principales con «Más nuevas primero».
       // Sin los filtros ni la búsqueda de antes, para que se vean todas las nuevas.
+      // Una categoría de Inicio: esa lista, entera y sin búsqueda.
+      if (destino === 'ofertas' && url) { setVistaPais('todo'); setCategoriaOferta(url); setBusquedaOfertas(''); }
       if (destino === 'ofertas-nuevas') {
         setOrdenOfertas('nuevas'); setVistaPais('parati');
         setCategoriaOferta(''); setBusquedaOfertas('');
@@ -1214,7 +1217,8 @@ export default function App() {
               retiradas={guardadas.length - ofertasGuardadasVisibles.length} catalogoCaducado={catalogoCaducado}
               refrescando={refrescando} onActualizar={refrescar} anchoTarjeta={anchoTarjeta} onAbrirEnlace={abrirEnlace}
               onAbrirOferta={(oferta) => setOfertaAbierta(oferta)} onQuitarOferta={alternarGuardada} onAbrirPlataforma={abrir}
-              onExplorar={() => cambiarPestana('ofertas')} onPlataformas={() => cambiarPestana('plataformas')} />
+              onExplorar={() => cambiarPestana('ofertas')} onPlataformas={() => cambiarPestana('plataformas')}
+              sugeridas={catalogoCaducado ? [] : ofertasParaInicio(todasOfertas, (o) => estadoOfertaPais(o), { bloqueada: (o) => avisosCriticos(o)[0]?.tono === 'stop' })} />
           ) : null}
 
           {pestana === 'academy' ? (

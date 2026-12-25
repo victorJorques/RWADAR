@@ -169,7 +169,7 @@ export function Icono({ nombre, color = C.tx2, tamano = UI.icono }) {
         </>
       ) : null}
       {/* Guardados, Academy y Perfil de la barra, con el dibujo de la web. */}
-      {nombre === 'marcador' ? <Path d="M6.5 4h11v16.5L12 16.8l-5.5 3.7z" {...comun} /> : null}
+      {nombre === 'marcador' ? <Path d="M12 20.3S3.8 15.4 3.8 9.4A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.2 2.4c0 6-8.2 10.9-8.2 10.9z" {...comun} fill={color} /> : null}
       {nombre === 'birrete' ? (
         <>
           <Path d="M12 5 2.8 9.5 12 14l9.2-4.5z" {...comun} />
@@ -201,8 +201,9 @@ export default function Navegacion({ activa, guardados = 0, novedades = 0, onCam
   const insets = useSafeAreaInsets();
   const destinos = DESTINOS;
   return (
+    <View style={[e.fondo, { paddingBottom: Math.max(insets.bottom, 7) }]}>
     <View
-      style={[e.barra, { paddingBottom: Math.max(insets.bottom, 7) }]}
+      style={e.barra}
       accessibilityRole="tablist"
       accessibilityLabel="Navegación principal"
     >
@@ -214,7 +215,7 @@ export default function Navegacion({ activa, guardados = 0, novedades = 0, onCam
           <Pressable
             key={id}
             onPress={() => onCambiar(id)}
-            style={({ pressed }) => [e.destino, pressed && e.pulsado]}
+            style={({ pressed }) => [e.destino, seleccionada && e.destinoOn, pressed && e.pulsado]}
             accessibilityRole="tab"
             accessibilityLabel={`${etiqueta}${insignia ? `, ${insignia}` : ''}`}
             accessibilityState={{ selected: seleccionada }}
@@ -235,18 +236,20 @@ export default function Navegacion({ activa, guardados = 0, novedades = 0, onCam
         );
       })}
     </View>
+    </View>
   );
 }
 
 const e = StyleSheet.create({
-  /* Opaca, sobre el fondo, con una línea de 1 px (GUIA-ACABADOS §6). */
+  /* Una píldora separada de los bordes (versión 22, 25/12/2026), opaca. */
+  fondo: { backgroundColor: C.s0, paddingHorizontal: 10, paddingTop: 4 },
   barra: {
-    minHeight: UI.nav, flexDirection: 'row', alignItems: 'flex-start',
-    backgroundColor: C.s0, borderTopWidth: 1,
-    borderTopColor: C.bd, paddingTop: 6,
+    minHeight: UI.nav, flexDirection: 'row', alignItems: 'center', padding: 6, gap: 2,
+    borderRadius: 26, borderWidth: 1, borderColor: C.linea2, backgroundColor: '#181614',
   },
+  destinoOn: { backgroundColor: C.senalT },
   destino: {
-    flex: 1, minHeight: 53, alignItems: 'center', justifyContent: 'center', gap: 3, borderRadius: R.m,
+    flex: 1, minHeight: 53, alignItems: 'center', justifyContent: 'center', gap: 3, borderRadius: 20,
   },
   pulsado: { backgroundColor: C.ton },
   iconoCaja: { width: 32, height: 26, alignItems: 'center', justifyContent: 'center' },

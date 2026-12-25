@@ -264,10 +264,8 @@ test('en Chromium: «Mercado y noticias» al estilo de una app de bolsa: Inicio 
       pagina.on('pageerror', e => errores.push(e.message));
       // Inicio: la tarjeta tipo cotización (nombre, cifra, cambio del mes y minigráfico), que lleva a /mercado/.
       await pagina.goto(local.url + '/', { waitUntil: 'load' });
-      // Desde el 23/12/2026 (prototipo de Víctor) el mercado va plegado al final de Inicio: un toque en su título lo abre.
+      // Desde el 25/12/2026 (versión 22) el mercado va a la vista en Inicio, sin plegar.
       await pagina.waitForSelector('#mercado [data-mercado-estado="coingecko+serie"]', { state: 'attached', timeout: 20000 });
-      assert.equal(await pagina.evaluate(() => document.getElementById('mercado').open), false, 'llega plegado');
-      await pagina.click('#mercado > summary');
       const g1m = modelo.graficoPestana(SERIE, '1m');
       const c = await pagina.evaluate(() => {
         const s = document.querySelector('#mercado');
@@ -277,9 +275,9 @@ test('en Chromium: «Mercado y noticias» al estilo de una app de bolsa: Inicio 
         return { href: a.getAttribute('href'), nombre: a.querySelector('.mk-ct-nom').textContent, sub: a.querySelector('.mk-ct-sub').textContent, cifra: a.querySelector('.mk-ct-cifra').textContent,
           cambio: a.querySelector('.mk-cambio').textContent, periodo: a.querySelector('.mk-ct-periodo').textContent, alcance: a.querySelector('.mk-ct-alcance')?.textContent ?? null, mini: !!a.querySelector('svg.mk-mini-svg .mk-linea'),
           explica: s.querySelector('.mk-ct-explica')?.textContent, cabecera: [...document.querySelectorAll('.cb-nav a')].map(x => x.getAttribute('href')),
-          etiqueta: a.getAttribute('aria-label'), ver: s.querySelector('a.x-enl[href="/mercado/#tokenizacion"]')?.textContent.replace(/\s+/g, ' ').trim(), fuente: s.querySelector('.mk-fuente').textContent,
+          etiqueta: a.getAttribute('aria-label'), ver: !s.matches('details'), fuente: s.querySelector('.mk-fuente').textContent,
           fuera: fuera.length, anchoPagina: document.documentElement.scrollWidth,
-          trasOfertas: document.getElementById('relNuevas').compareDocumentPosition(s) & Node.DOCUMENT_POSITION_FOLLOWING };
+          anteOfertas: document.getElementById('relNuevas').compareDocumentPosition(s) & Node.DOCUMENT_POSITION_PRECEDING };
       });
       assert.equal(c.href, '/mercado/');
       assert.equal(c.nombre, 'Activos tokenizados');
@@ -291,12 +289,12 @@ test('en Chromium: «Mercado y noticias» al estilo de una app de bolsa: Inicio 
       assert.equal(c.explica, modelo.explicacionCambio(), 'qué mide el %, también en Inicio');
       assert.ok(c.mini, 'el minigráfico del mes');
       assert.match(c.etiqueta, new RegExp(`^Mercado de activos tokenizados, suma de los ${SERIE.incluidos} mayores tokens: 42\\.947 millones de dólares, (sube|baja|sin cambios) \\S+\\s% en el último mes\\. Ver el gráfico$`));
-      assert.equal(c.ver, 'Ver el gráfico entero →');
+      assert.equal(c.ver, true, 'sin plegar');
       assert.equal(c.fuente, `Datos: CoinGecko · categoría «Tokenized Assets» · serie diaria hasta el ${modelo.fechaCorta(ULTIMO.fecha)}`);
       assert.ok(c.cabecera.includes('/mercado/'), 'la cabecera de Inicio lleva a «Noticias»: ' + c.cabecera.join(' '));
       assert.equal(c.fuera, 0);
       assert.equal(c.anchoPagina, ancho);
-      assert.ok(c.trasOfertas, 'después de «Ofertas»');
+      assert.ok(c.anteOfertas, 'antes de «Para ti» (versión 22)');
       // El pie del sitio, en todos los anchos, lleva al mercado y dice que RWAdar informa y no asesora.
       const pie = await pagina.evaluate(() => { const p = document.querySelector('footer.x-pie');
         return { alto: p.offsetHeight, texto: p.textContent, enlaces: [...p.querySelectorAll('nav a')].map(a => a.getAttribute('href')) }; });
@@ -511,7 +509,6 @@ test('en Chromium: «Mercado y noticias» al estilo de una app de bolsa: Inicio 
       assert.equal(await pagina.locator('#tokenizacion .mk-linea-cambio .mk-cambio').count(), 1);
       assert.equal(await pagina.textContent('#tokenizacion .mk-aviso-serie'), 'La serie llega hasta el 05/11/2026: la cifra grande y el gráfico son de ese día.');
       await pagina.goto(local.url + '/', { waitUntil: 'load' });
-      await pagina.click('#mercado > summary');
       await pagina.waitForSelector('#mercado .mk-ct', { timeout: 20000 });
       assert.equal(await pagina.locator('#mercado .mk-ct .mk-cambio').count(), 1);
       assert.equal(await pagina.textContent('#mercado .mk-ct-hasta'), 'serie hasta el 05/11/2026');

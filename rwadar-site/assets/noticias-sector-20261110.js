@@ -170,7 +170,8 @@
       caja.href = '/mercado/#' + encodeURIComponent(n.id); caja.dataset.ntId = n.id;
       titular = dato('span', 'x-nc-tit', t.titulo);
     }
-    txt.append(ante, titular, metaFuente(n));
+    const porque = el('span', 'x-nc-porque'); porque.append(el('b', '', 'Por qué te importa:'), ' ', dato('span', '', t.porQueImporta));
+    txt.append(ante, titular, porque, metaFuente(n));
     caja.append(foto(n, 'x-nc-foto', papel, { describir: enLista }), txt);
     li.append(caja);
     const cr = credito(n);
@@ -190,8 +191,8 @@
   }
   /* «Novedades de hoy» solo si alguna noticia lleva fecha de hoy; si no, «Últimas novedades». Nunca se dice «hoy» de más. */
   function pintarTitulos() {
-    const deHoy = datos.noticias.some(n => n.fecha === hoy()), rotulo = deHoy ? 'Novedades de hoy' : 'Últimas novedades';
-    for (const id of ['ntTit', 'iniTiraRot']) { const x = document.getElementById(id); if (x && x.textContent !== rotulo && !(x.dataset.puesto === rotulo)) { x.textContent = rotulo; x.dataset.puesto = rotulo; } }
+    const deHoy = datos.noticias.some(n => n.fecha === hoy()), rotulo = deHoy ? 'Novedades de hoy' : 'Noticias que importan';
+    for (const [id, texto] of [['ntTit', rotulo], ['iniTiraRot', deHoy ? 'Noticia de hoy' : 'Última noticia']]) { const x = document.getElementById(id); if (x && x.textContent !== texto && !(x.dataset.puesto === texto)) { x.textContent = texto; x.dataset.puesto = texto; } }
     const tira = document.getElementById('iniTira'), txt = document.getElementById('iniTiraTxt'), primera = datos.noticias[0];
     if (tira && txt && primera) { txt.textContent = modelo.textos(primera, idioma()).titulo; txt.lang = idioma(); tira.href = '/mercado/#' + encodeURIComponent(primera.id); tira.hidden = false; }
   }

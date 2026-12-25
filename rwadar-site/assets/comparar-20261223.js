@@ -18,6 +18,10 @@
     const vistas = new Set();
     return selectores.map(s => s.value).filter(v => v && !vistas.has(v) && vistas.add(v)).map(v => ofertas.find(o => o.slug === v)).filter(Boolean);
   }
+  /* El coste en euros del importe y los años elegidos, con lo que publica cada fuente (ficha-editorial). */
+  const IMPORTES = [100, 250, 500, 1000, 2500, 5000, 10000, 50000, 100000], modelo = globalThis.RWAdarFichaEditorial;
+  const euros = n => n.toLocaleString('es-ES', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2, useGrouping: 'always' }) + ' €';
+  const importe = () => IMPORTES[Number($('compararImporte').value)] || 1000, anios = () => Number($('compararAnios').value) || 1;
   const FILAS = [
     ['¿Desde tu país?', (o, pais) => {
       const e = motor.estadoEnPais(o, pais), caja = el('span');
@@ -27,6 +31,12 @@
       return caja;
     }],
     ['Tipo', o => o.categoria], ['Qué compras', o => o.adquiere], ['Mínimo', o => o.minimo], ['Costes', o => o.costes],
+    ['Coste en euros', o => {
+      const c = modelo && modelo.costeEnEuros(o.coste, importe(), anios()); if (!c) return '';
+      const caja = el('span'); caja.append(el('strong', '', (c.completo ? '' : 'Al menos ') + euros(c.total)));
+      caja.append(el('small', '', [['Al entrar', c.entrada], ['En ' + anios() + (anios() === 1 ? ' año' : ' años'), c.anual], ['Al salir', c.salida]].map(([t, v]) => t + ': ' + (v === null ? 'sin confirmar' : euros(v))).join(' · ') + (c.nota ? '. ' + c.nota : '')));
+      return caja;
+    }],
     ['Cómo se sale', o => o.salida], ['Quién lo guarda', o => o.custodia], ['Supervisión', o => o.supervision],
     ['Revisada', o => {
       const hoy = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' });
@@ -40,6 +50,7 @@
     }],
   ];
   function pintar() {
+    $('compararImporteTxt').textContent = euros(importe()); $('compararAniosTxt').textContent = anios();
     const lista = elegidas(), pais = $('compararPais').value;
     // Una oferta elegida en un hueco no se puede repetir en otro.
     for (const s of selectores) for (const op of s.options) op.disabled = !!op.value && op.value !== s.value && selectores.some(x => x !== s && x.value === op.value);
@@ -84,6 +95,7 @@
     [...new Set(pedidas)].slice(0, 3).forEach((v, i) => { selectores[i].value = v; });
     pintar();
     for (const s of selectores) s.addEventListener('change', pintar);
+    for (const id of ['compararImporte', 'compararAnios']) $(id).addEventListener('input', pintar);
     pais.addEventListener('change', () => { try { localStorage.setItem(CLAVE_PAIS, pais.value); } catch { /* vale para esta visita */ } pintar(); });
     $('compararForm').addEventListener('submit', e => e.preventDefault());
     $('compararCopiar').addEventListener('click', async e => {

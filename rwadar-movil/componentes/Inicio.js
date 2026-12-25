@@ -4,6 +4,8 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Pressable, ScrollView, Text, View, useIdioma } from './Idioma';
 
 import { Icono } from './Navegacion';
+import { BannerAcademy, Briefing, Categorias, Fondo, Herramientas, LoUltimo, Semana, Velo, useRutinaInicio } from './BloquesInicio';
+import CalculadoraCoste from './CalculadoraCoste';
 import RadarOfertas from './RadarOfertas';
 import TarjetaOferta, { estadoOfertaPais } from './TarjetaOferta';
 import { avisosCriticos } from './Ofertas';
@@ -25,21 +27,18 @@ import { C, F, R, T, UI, pulsado } from '../lib/tema';
 import { tacto } from '../lib/tacto';
 import { traducir } from '../lib/idioma';
 
+const FOTO_PORTADA = require('../assets/inicio/portada-movil.webp');
+
 export { enlaceCorto };
 
 /* ---------------------------------------------------------------------
    Inicio (23/12/2026), el de la web y el prototipo navegable de Víctor
    ---------------------------------------------------------------------
-   1. La tira «Novedades de hoy» con el primer titular.
-   2. Portada: «Todo el RWA, en un solo radar», «Explorar ofertas en <tu
-      país>» y «Ver plataformas», las cifras (ofertas, plataformas y
-      disponibles en tu país) y el aviso de riesgo.
-   3. El radar de mercado: un punto por oferta (RadarOfertas).
-   4. Noticias: las cuatro primeras (NoticiasSector).
-   5. «Disponibles ahora en <tu país>»: tres ofertas (TarjetaOferta).
-   6. Los tres pasos y «Sigue el radar cada día».
-   7. Detrás, lo que ya estaba: el mercado, la calculadora, Aprende,
-      colaborar y el pie legal.
+   Desde el 25/12/2026, el orden de la versión 22 del prototipo: portada con
+   foto, lo último en tu país, categorías, briefing, tu semana, el radar por
+   anillos (RadarOfertas), las herramientas, el mercado, ofertas para ti,
+   noticias, Academy y redes. Detrás, lo que ya estaba: «Calcula tus
+   números», Aprende, colaborar y el pie legal.
    Las pantallas se abren encima de Inicio, como las fichas (un Modal a
    pantalla completa; el botón atrás de Android vuelve a Inicio). El país se
    elige en la cabecera; las novedades de RWAdar están en Perfil.
@@ -79,39 +78,6 @@ function useTitulares() {
   return estado;
 }
 
-/* La tira de arriba del todo. */
-function Tira({ primera, deHoy, onAbrir }) {
-  const idioma = useIdioma();
-  if (!primera) return null;
-  const titular = textosNoticia(primera, idioma).titulo;
-  return (
-    <Pressable onPress={() => { tacto.abrir(); onAbrir(primera); }} style={({ pressed }) => [e.tira, pressed && e.tiraPulsada]} testID="tira-novedades"
-      accessibilityRole="button" noTraducir accessibilityLabel={titular}>
-      <View style={e.tiraPunto} />
-      <Text style={e.tiraRot}>{deHoy ? 'Novedades de hoy' : 'Últimas novedades'}</Text>
-      <Text noTraducir style={e.tiraTxt} numberOfLines={1}>{titular}</Text>
-      <Text noTraducir style={e.tiraRot}>→</Text>
-    </Pressable>
-  );
-}
-
-/* Cómo funciona, en tres pasos. */
-function Pasos() {
-  const paso = (n, fuerte, resto) => (
-    <View style={e.pasoFila}>
-      <View style={e.pasoNum}><Text noTraducir style={e.pasoNumTxt}>{n}</Text></View>
-      <Text style={e.pasoTexto}><Text style={e.pasoFuerte}>{fuerte}</Text>{resto ? <Text noTraducir>{' '}</Text> : null}{resto ? <Text>{resto}</Text> : null}</Text>
-    </View>
-  );
-  return (
-    <View style={e.pasosCaja} testID="inicio-pasos">
-      {paso('1', 'Elige tu país')}
-      {paso('2', 'Compara', 'mínimo, costes y riesgos con su fuente')}
-      {paso('3', 'Contrata', 'en la plataforma oficial')}
-    </View>
-  );
-}
-
 export default function Inicio({
   refrescando, onActualizar, onDestino, onExplicar, fuera = [], cambios = [], renderCambio,
   plataformas = [], ofertas = [], fechaCatalogo = null, onAbrirPlataforma, onAbrirOferta, onAbrirEnlace,
@@ -123,14 +89,16 @@ export default function Inicio({
   const b = t.bloques;
   const pais = usePais();
   const titulares = useTitulares();
-  const rotuloNoticias = titulares.deHoy ? 'Novedades de hoy' : 'Últimas novedades';
+  const rutina = useRutinaInicio();
+  const titular = titulares.primera ? textosNoticia(titulares.primera, idioma).titulo : '';
+  const rotuloNoticias = titulares.deHoy ? 'Novedades de hoy' : 'Noticias que importan';
   const cifras = cifrasInicio({ ofertas, plataformas, descartadas: fuera, fechaCatalogo,
     orden: Object.keys(t.seleccion.letraPequena) });
   // El estado en tu país: lo mismo que dicen las tarjetas (pais.version repinta al cambiarlo).
   const disponibles = cifras.vigente
     ? ofertas.filter((o) => o.coleccion === 'principales' && estadoOfertaPais(o) === 'disponible').length : 0;
   const elegidas = cifras.vigente ? ofertasParaInicio(ofertas, (o) => estadoOfertaPais(o),
-    { bloqueada: (o) => avisosCriticos(o)[0]?.tono === 'stop' }) : [];
+    { max: 4, bloqueada: (o) => avisosCriticos(o)[0]?.tono === 'stop' }) : [];
   const hayDisponibles = elegidas.some((o) => estadoOfertaPais(o) === 'disponible');
   // La pantalla abierta encima de Inicio: 'mercado' (con las noticias) o 'aprende'.
   const [seccion, setSeccion] = useState(null);
@@ -153,6 +121,12 @@ export default function Inicio({
   const refCambios = useVistoEnPantalla({ activo: cambios.length > 0 && !seccion && !cubierta,
     clave: cambios.map((c) => String(c.id)).join(','), onVisto: onCambiosVistos });
 
+  // Los tres pasos del briefing y las herramientas: cada una abre su sitio.
+  const ultimoY = useRef(0);
+  const verUltimo = () => lista.current?.scrollTo?.({ y: Math.max(0, ultimoY.current - 8), animated: true });
+  const paso = (n) => { rutina.hacer(n); if (n === 1) verUltimo(); else onDestino(n === 2 ? 'guardados' : 'academy'); };
+  const herramienta = (id) => { if (id === 'calculadora') abrir('coste'); else if (id === 'noticias') abrir('mercado'); else onDestino(id === 'comparador' ? 'ofertas' : id); };
+
   // «Calcula tus números»: Inicio sube hasta el resultado al escribir y, en
   // «Afinar», lo enseña arriba en pequeño (que el teclado no lo tape).
   const lista = useRef(null);
@@ -168,7 +142,7 @@ export default function Inicio({
 
   const cifra = (valor, rotulo, donde = '') => (
     <View style={e.cifra} accessible noTraducir accessibilityLabel={`${valor} ${traducir(rotulo)}${donde ? ' ' + traducir(donde) : ''}`}>
-      <Text noTraducir style={[e.cifraValor, donde && e.cifraVerde]}>{valor}</Text>
+      <Text noTraducir style={e.cifraValor}>{valor}</Text>
       <Text style={e.cifraRotulo}><Text>{rotulo}</Text>{donde ? <Text>{' '}{donde}</Text> : null}</Text>
     </View>
   );
@@ -180,40 +154,41 @@ export default function Inicio({
       contentContainerStyle={e.cuerpo}
       refreshControl={<RefreshControl refreshing={refrescando} onRefresh={onActualizar} tintColor={C.senal} />}
     >
-      <Tira {...titulares} onAbrir={(noticia) => abrir('mercado', { noticia: noticia?.id || null })} />
-
-      {/* La portada. */}
+      {/* La portada: la foto, qué es esto y las cifras del catálogo. */}
       <View style={e.portada}>
-        <Text style={e.antetitulo}>Independiente · Gratuito · Mundial</Text>
+        <Fondo foto={FOTO_PORTADA} />
+        <Velo id="veloPortada" alto="92%" />
+        <View style={e.chapa}><View style={e.chapaPunto} /><Text style={e.chapaTxt}><Text>{pais.nombre}</Text>{disponibles ? <Text noTraducir>{` · ${disponibles} ${traducir('para ti')}`}</Text> : null}</Text></View>
         <Text style={e.titularPortada} accessibilityRole="header">
-          <Text>Todo el RWA,</Text>{'\n'}<Text>en un solo</Text> <Text style={e.verde}>radar</Text>
+          <Text>Lo último,</Text>{'\n'}<Text style={e.verde}>en tu radar.</Text>
         </Text>
         <Text style={e.subPortada}>
-          <Text style={e.fuerte}>Activos reales tokenizados</Text> <Text>comparados con su fuente y disponibilidad verificada</Text>{' '}
-          <Text style={e.fuerte}>para residentes en</Text> <Text style={e.fuerte}>{pais.nombre}</Text>.
+          <Text>{disponibles ? 'Activos reales tokenizados que puedes contratar desde' : 'Activos reales tokenizados y su disponibilidad en'}</Text> <Text>{pais.nombre}</Text><Text>, con su coste, sus riesgos y su fuente. En 90 segundos.</Text>
         </Text>
-        <View style={e.acciones}>
-          <Pressable onPress={() => { tacto.abrir(); onDestino('ofertas'); }} style={({ pressed }) => [e.b1, e.accionAncha, pressed && pulsado('b1')]}
-            accessibilityRole="button" noTraducir accessibilityLabel={`${traducir('Explorar ofertas en')} ${traducir(pais.nombre)}`}>
-            <Text style={e.b1Txt}><Text>Explorar ofertas en</Text> <Text>{pais.nombre}</Text></Text>
-          </Pressable>
-          <Pressable onPress={() => { tacto.abrir(); onDestino('plataformas'); }} style={({ pressed }) => [e.b2, pressed && pulsado('b3')]} accessibilityRole="button">
-            <Text style={e.b2Txt}>Ver plataformas</Text>
-          </Pressable>
-        </View>
-        <View style={e.fe}>
-          <Icono nombre="privacidad" color={C.senal} tamano={17} />
-          <Text style={e.feTxt}>RWAdar es gratuito. Hoy no cobramos nada: ni a ti ni a las plataformas por aparecer mejor.</Text>
-        </View>
+        <Pressable onPress={() => { tacto.eleccion(); verUltimo(); }} style={({ pressed }) => [e.b1, pressed && pulsado('b1')]} accessibilityRole="button" accessibilityLabel="Ver lo último">
+          <Text style={e.b1Txt}><Text>Ver lo último</Text><Text noTraducir>{'  ↓'}</Text></Text>
+        </Pressable>
+        <Pressable onPress={() => { tacto.abrir(); onDestino('ofertas'); }} style={({ pressed }) => [e.b2, pressed && pulsado('b2')]} accessibilityRole="button">
+          <Text style={e.b2Txt}>Explorar ofertas</Text>
+        </Pressable>
         <View style={e.cifras}>
           {cifras.vigente ? <>
-            {cifra(String(cifras.ofertas), 'ofertas')}
-            {cifra(String(cifras.plataformas), 'plataformas')}
-            {cifra(String(disponibles), disponibles === 1 ? 'disponible en' : 'disponibles en', pais.nombre)}
+            {cifra(String(cifras.ofertas), 'ofertas en el radar')}
+            {cifra(String(cifras.plataformas), 'plataformas revisadas')}
           </> : cifra(traducir('Revisión pendiente'), 'Sin cifras hasta renovarla')}
         </View>
         <Text style={e.avisoPortada}>Invertir tiene riesgos. RWAdar no asesora, no vende ni custodia tu dinero.</Text>
       </View>
+      <Text style={e.gratis}><Text style={e.gratisF}>Gratuito.</Text> <Text>Hoy no cobramos nada: ni a ti ni a las plataformas por aparecer mejor.</Text></Text>
+
+      <View onLayout={(ev) => { ultimoY.current = ev.nativeEvent.layout.y; }}>
+        <LoUltimo ofertas={ofertas} plataformas={plataformas} pais={pais} vigente={cifras.vigente} titular={titular} deHoy={titulares.deHoy}
+          onNoticia={() => abrir('mercado', { noticia: titulares.primera?.id || null })} onAbrirOferta={onAbrirOferta} onPlataformas={() => onDestino('plataformas')}
+          alDia={rutina.alDia} onAlDia={rutina.alternarAlDia} />
+      </View>
+      <Categorias ofertas={ofertas} vigente={cifras.vigente} onCategoria={(cat) => onDestino('ofertas', cat)} />
+      <Briefing pasos={rutina.pasos} onPaso={paso} />
+      <Semana semana={rutina.semana} dias={rutina.dias} hoy={rutina.hoy} />
 
       {ofertas.length ? <RadarOfertas ofertas={ofertas} fecha={cifras.vigente ? cifras.revisado : ''} sinCifras={!cifras.vigente} onAbrirOferta={onAbrirOferta} /> : null}
 
@@ -223,6 +198,37 @@ export default function Inicio({
         <View style={e.seccion} ref={refCambios} collapsable={false}>
           <Text style={e.seccionTit}>Cambios en lo que sigues</Text>
           {cambios.map((c) => <View key={String(c.id)}>{renderCambio(c)}</View>)}
+        </View>
+      ) : null}
+
+      <Herramientas onAbrir={herramienta} />
+
+      {/* El mercado: la cotización; el gráfico entero, en su pantalla. */}
+      <View style={e.bloque}>
+        <Text style={e.bloqueTit} accessibilityRole="header">Mercado de activos tokenizados</Text>
+        <MercadoCotizacion onAbrir={() => abrir('mercado')} onAbrirEnlace={onAbrirEnlace} />
+        <Pressable onPress={() => { tacto.abrir(); abrir('mercado'); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]}
+          accessibilityRole="button" noTraducir accessibilityLabel={b.mercado.ver}>
+          <Text noTraducir style={e.verTxt}>{b.mercado.ver}{' →'}</Text>
+        </Pressable>
+      </View>
+
+      {/* Cuatro ofertas de tu país, primero lo que sí se puede contratar. */}
+      {elegidas.length ? (
+        <View style={e.bloque} testID="inicio-ofertas">
+          <Text style={e.bloqueTit} accessibilityRole="header">
+            <Text>{hayDisponibles ? 'Para ti en' : 'Ofertas para residentes en'}</Text> <Text>{pais.nombre}</Text>
+          </Text>
+          <Text style={e.bloqueSub}>{hayDisponibles ? 'Lo que sí puedes contratar desde tu país, primero.'
+            : 'Aún no hay ninguna confirmada para tu país: cada tarjeta dice su estado real.'}</Text>
+          <Pressable onPress={() => { tacto.abrir(); onDestino('ofertas'); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]} accessibilityRole="button"
+            accessibilityLabel="Ver todas las ofertas">
+            <Text style={e.verTxt}><Text>Ver todas las ofertas</Text><Text noTraducir>{' →'}</Text></Text>
+          </Pressable>
+          {elegidas.map((o) => (
+            <TarjetaOferta key={o.slug} oferta={o} onAbrir={onAbrirOferta} guardada={guardadas.includes(o.slug)} onGuardar={onGuardar}
+              comparada={comparadas.includes(o.slug)} onComparar={onComparar} />
+          ))}
         </View>
       ) : null}
 
@@ -239,38 +245,10 @@ export default function Inicio({
           onAbrir={(noticia) => abrir('mercado', { noticia: noticia?.id || null })} />
       </View>
 
-      {/* Tres ofertas de tu país, primero lo que sí se puede contratar. */}
-      {elegidas.length ? (
-        <View style={e.bloque} testID="inicio-ofertas">
-          <Text style={e.bloqueTit} accessibilityRole="header">
-            <Text>{hayDisponibles ? 'Disponibles ahora en' : 'Ofertas para residentes en'}</Text> <Text>{pais.nombre}</Text>
-          </Text>
-          <Text style={e.bloqueSub}>{hayDisponibles ? 'Lo que sí puedes contratar desde tu país, primero.'
-            : 'Aún no hay ninguna confirmada para tu país: cada tarjeta dice su estado real.'}</Text>
-          <Pressable onPress={() => { tacto.abrir(); onDestino('ofertas'); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]} accessibilityRole="button"
-            accessibilityLabel="Ver todas las ofertas">
-            <Text style={e.verTxt}><Text>Ver todas las ofertas</Text><Text noTraducir>{' →'}</Text></Text>
-          </Pressable>
-          {elegidas.map((o) => (
-            <TarjetaOferta key={o.slug} oferta={o} onAbrir={onAbrirOferta} guardada={guardadas.includes(o.slug)} onGuardar={onGuardar}
-              comparada={comparadas.includes(o.slug)} onComparar={onComparar} />
-          ))}
-        </View>
-      ) : null}
+      <BannerAcademy onAbrir={() => onDestino('academy')} />
 
-      <Pasos />
       {/* «Sigue el radar cada día» (23/12/2026): X y LinkedIn, tras las ofertas, como en la web (#iniRedes). */}
       <RedesInicio onAbrirEnlace={onAbrirEnlace} />
-
-      {/* El mercado: la cotización; el gráfico entero, en su pantalla. */}
-      <View style={e.bloque}>
-        <Text style={e.bloqueTit} accessibilityRole="header">Mercado de activos tokenizados</Text>
-        <MercadoCotizacion onAbrir={() => abrir('mercado')} onAbrirEnlace={onAbrirEnlace} />
-        <Pressable onPress={() => { tacto.abrir(); abrir('mercado'); }} style={({ pressed }) => [e.ver, pressed && pulsado('b3')]}
-          accessibilityRole="button" noTraducir accessibilityLabel={b.mercado.ver}>
-          <Text noTraducir style={e.verTxt}>{b.mercado.ver}{' →'}</Text>
-        </Pressable>
-      </View>
 
       {/* Calcula tus números: que cada cual ponga sus números. */}
       <View style={e.bloque} onLayout={(ev) => { calculadoraY.current = ev.nativeEvent.layout.y; }}>
@@ -320,6 +298,11 @@ export default function Inicio({
         </MercadoPantalla>
       </ScrollView>
     </PantallaInicio>
+    <PantallaInicio visible={seccion === 'coste'} titulo={traducir('Lo que te cuesta, en euros')} volver={b.volver} onCerrar={cerrar}>
+      <ScrollView contentContainerStyle={e.pantallaCuerpo}>
+        <CalculadoraCoste ofertas={ofertas} vigente={cifras.vigente} onAbrirOferta={(o) => { cerrar(); onAbrirOferta?.(o); }} />
+      </ScrollView>
+    </PantallaInicio>
     <PantallaInicio visible={seccion === 'aprende'} titulo={b.aprende.titulo} volver={b.volver} onCerrar={cerrar}>
       <AprendeInicio onDestino={ir} onExplicar={() => { setSeccion(null); onExplicar?.(); }} onAbrirEnlace={onAbrirEnlace}
         onMercado={() => abrir('mercado')} fuera={fuera} plataformas={plataformas} ofertas={ofertas} fechaCatalogo={fechaCatalogo}
@@ -332,45 +315,27 @@ export default function Inicio({
 const e = StyleSheet.create({
   cuerpo: { paddingHorizontal: UI.margen, paddingTop: 8, paddingBottom: 40 },
 
-  /* Botones de la guía (GUIA-ACABADOS §4). */
-  b1: { minHeight: UI.boton, borderRadius: R.m, backgroundColor: C.senal, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 20 },
-  b1Txt: { fontFamily: F.semi, fontSize: 16, lineHeight: 21, color: C.enSenal, textAlign: 'center' },
-
-  accionAncha: { flex: 1.35 },
-  b2: { flex: 1, minHeight: UI.boton, borderRadius: R.m, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 12 },
-  b2Txt: { fontFamily: F.semi, fontSize: 15, lineHeight: 20, color: C.tx, textAlign: 'center' },
-
-  /* La tira de novedades */
-  tira: { minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, borderRadius: 22, borderWidth: 1, borderColor: 'rgba(37,227,154,0.45)', backgroundColor: C.senalT },
-  tiraPulsada: { backgroundColor: C.senal20 },
-  tiraPunto: { width: 8, height: 8, borderRadius: 4, backgroundColor: C.senal },
-  tiraRot: { fontFamily: F.semi, fontSize: 13, lineHeight: 18, color: C.senal },
-  tiraTxt: { flex: 1, minWidth: 0, ...T.menor, fontSize: 13, lineHeight: 18, color: C.tx2 },
+  /* Botones en píldora (versión 22). */
+  b1: { minHeight: 50, borderRadius: R.p, backgroundColor: C.senal, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 20, marginTop: 14 },
+  b1Txt: { fontFamily: F.negrita, fontSize: 16, lineHeight: 21, color: C.enSenal, textAlign: 'center' },
+  b2: { minHeight: 50, borderRadius: R.p, borderWidth: 1, borderColor: 'rgba(255,255,255,0.24)', backgroundColor: 'rgba(20,19,17,0.72)', alignItems: 'center', justifyContent: 'center', paddingHorizontal: 20, marginTop: 9 },
+  b2Txt: { fontFamily: F.semi, fontSize: 16, lineHeight: 21, color: C.tx, textAlign: 'center' },
 
   /* La portada */
-  portada: { marginTop: 20 },
-  antetitulo: { ...T.etiqueta, fontSize: 12, lineHeight: 16, letterSpacing: 1.1, textTransform: 'uppercase', color: C.senal, textAlign: 'center' },
-  titularPortada: { fontFamily: F.extra, fontSize: 36, lineHeight: 40, letterSpacing: -1.2, color: C.tx, textAlign: 'center', marginTop: 10 },
+  portada: { minHeight: 520, marginTop: 4, padding: 18, justifyContent: 'flex-end', borderRadius: 30, overflow: 'hidden', borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1 },
+  chapa: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', gap: 8, paddingHorizontal: 13, paddingVertical: 7, borderRadius: R.p, borderWidth: 1, borderColor: 'rgba(255,255,255,0.2)', backgroundColor: 'rgba(11,10,10,0.72)' },
+  chapaPunto: { width: 8, height: 8, borderRadius: 4, backgroundColor: C.senal },
+  chapaTxt: { fontFamily: F.negrita, fontSize: 12, lineHeight: 16, letterSpacing: 0.7, textTransform: 'uppercase', color: C.tx },
+  titularPortada: { fontFamily: F.extra, fontSize: 38, lineHeight: 41, letterSpacing: -1.5, color: C.tx, marginTop: 12 },
   verde: { color: C.senal },
-  subPortada: { ...T.menor, fontSize: 16, lineHeight: 23, color: C.tx2, textAlign: 'center', marginTop: 12 },
-  fuerte: { fontFamily: F.semi, color: C.tx },
-  acciones: { flexDirection: 'row', gap: 10, marginTop: 18 },
-  fe: { flexDirection: 'row', alignItems: 'flex-start', gap: 8, marginTop: 14 },
-  feTxt: { flex: 1, ...T.menor, fontSize: 13, lineHeight: 18, color: C.tx3 },
-  cifras: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 18, rowGap: 4, marginTop: 14, paddingVertical: 12, borderTopWidth: 1, borderBottomWidth: 1, borderColor: C.linea },
-  cifra: { flexDirection: 'row', alignItems: 'baseline', gap: 5 },
-  cifraRotulo: { ...T.menor, fontSize: 13, lineHeight: 18, color: C.tx3 },
-  cifraValor: { fontFamily: F.negrita, fontSize: 19, lineHeight: 24, color: C.tx },
-  cifraVerde: { color: C.senal },
-  avisoPortada: { ...T.menor, fontSize: 13, lineHeight: 19, color: C.tx3, marginTop: 10 },
-
-  /* Los tres pasos */
-  pasosCaja: { marginTop: 20, padding: 16, gap: 12, borderRadius: R.l, borderWidth: 1, borderColor: C.linea, backgroundColor: C.s1 },
-  pasoFila: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  pasoNum: { width: 26, height: 26, borderRadius: 13, backgroundColor: C.senalT, alignItems: 'center', justifyContent: 'center' },
-  pasoNumTxt: { fontFamily: F.negrita, fontSize: 13, lineHeight: 17, color: C.senal },
-  pasoTexto: { flex: 1, ...T.menor, fontSize: 15, lineHeight: 21, color: C.tx2 },
-  pasoFuerte: { fontFamily: F.semi, color: C.tx },
+  subPortada: { ...T.menor, fontSize: 15.5, lineHeight: 22, color: C.tx, marginTop: 9 },
+  cifras: { flexDirection: 'row', gap: 8, marginTop: 14 },
+  cifra: { flex: 1, minWidth: 0, paddingHorizontal: 13, paddingVertical: 11, borderRadius: 16, borderWidth: 1, borderColor: 'rgba(255,255,255,0.17)', backgroundColor: 'rgba(17,17,15,0.72)' },
+  cifraRotulo: { ...T.menor, fontSize: 12.5, lineHeight: 17, color: C.tx2 },
+  cifraValor: { fontFamily: F.extra, fontSize: 20, lineHeight: 25, letterSpacing: -0.5, color: C.tx },
+  avisoPortada: { ...T.menor, fontSize: 12.5, lineHeight: 18, color: C.tx2, marginTop: 11 },
+  gratis: { ...T.menor, fontSize: 13, lineHeight: 19, color: C.tx2, textAlign: 'center', marginTop: 12 },
+  gratisF: { fontFamily: F.negrita, color: C.senal },
 
   /* Bloques: el mismo título y el mismo espacio en todos. */
   bloque: { marginTop: 32 },

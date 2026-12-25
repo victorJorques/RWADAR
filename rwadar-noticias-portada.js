@@ -88,7 +88,7 @@ function htmlNoticiasInicio(datos, creditos = null) {
   const limpios = modelo.validarNoticias(datos);
   return limpios.noticias.slice(0, modelo.EN_INICIO).map((n, i) => `<li><a class="x-nc x-cat-${esc(n.categoria)}" href="${esc('/mercado/#' + encodeURIComponent(n.id))}" data-nt-id="${esc(n.id)}">` +
     `${foto(n, 'x-nc-foto', i === 0 ? 'portada' : 'tarjeta')}<span class="x-nc-txt"><span class="x-nc-ante"><span translate="no" lang="es">${esc(modelo.antetitulo(n, 'es'))}</span></span>` +
-    `<span class="x-nc-tit" translate="no" lang="es">${esc(n.titulo)}</span>${meta(n)}</span></a>${credito(n, creditos)}</li>`).join('');
+    `<span class="x-nc-tit" translate="no" lang="es">${esc(n.titulo)}</span><span class="x-nc-porque"><b>Por qué te importa:</b> <span translate="no" lang="es">${esc(n.porQueImporta)}</span></span>${meta(n)}</span></a>${credito(n, creditos)}</li>`).join('');
 }
 /* La franja «Novedades de hoy» de arriba del todo: el primer titular. */
 const TIRA = '<a class="x-tira" id="iniTira" href="/mercado/#noticias" hidden>', TIRA_TXT = '<span class="x-tira-t" id="iniTiraTxt" translate="no" lang="es"></span>';

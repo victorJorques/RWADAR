@@ -11,7 +11,7 @@ const { validarLotePublicoV2, MANIFIESTO_CATALOGO_V2 } = require('./rwadar-movil
 const permitidas = require('./rwadar-fichas-manifiesto');
 const { cargarActivosEditoriales } = require('./rwadar-ofertas-editoriales');
 const { paginasAcademy } = require('./rwadar-academy');
-const { resumenOferta, costeCorto, rotuloReferencia } = require('./rwadar-movil/lib/ficha-editorial');
+const { resumenOferta, costeCorto, costePartes, costeEnEuros, rotuloReferencia } = require('./rwadar-movil/lib/ficha-editorial');
 const DISPONIBILIDAD = require('./rwadar-movil/lib/disponibilidad-pais');
 // Transparencia de cada oferta (validada por rwadar-editorial-source/ofertas/transparencia.mjs).
 const TRANSPARENCIA = JSON.parse(fs.readFileSync(path.join(__dirname,'rwadar-editorial-source/ofertas/transparencia.json'),'utf8'));
@@ -342,6 +342,12 @@ function paginaOferta(o,catalogo,imagen) {
   const minimo = corta4.minimoCorto || 'Sin confirmar', celda = (rotulo,valor,nota) => '<div><dt>'+rotulo+'</dt><dd data-cifra>'+esc(valor)+'</dd><dd class="x-celda-n">'+nota+'</dd></div>';
   const cifras = '<dl class="x-resumen">'+celda('Inversión mínima',minimo,'Según la plataforma oficial')+celda('Coste principal',costeCorto(o,resumen),'Detalle en «Costes»')+
     celda('Liquidez',corta4.salidaCorta || 'Sin confirmar','Sin garantía de venta inmediata')+celda('Custodia',custodia ? custodia.valor : 'Sin confirmar','RWAdar no custodia tu dinero')+'</dl>';
+  /* El coste en euros y las cinco comprobaciones (25/12/2026, versión 22 del prototipo de Víctor). */
+  const cuenta = costeEnEuros(costePartes(o,resumen),1000,3), eur = n => n===null ? 'Sin confirmar' : n.toLocaleString('es-ES',{minimumFractionDigits:Number.isInteger(n) ? 0 : 2})+' €';
+  const costeEuros = cuenta ? '<section class="x-coste" aria-labelledby="coste-euros"><h2 id="coste-euros">Coste en euros</h2><p>1.000 € durante 3 años, con lo que publica su fuente:</p><p class="x-coste-t">'+(cuenta.completo ? '' : '<span>Al menos</span> ')+'<b data-cifra>'+esc(eur(cuenta.total))+'</b></p>'+
+    '<dl>'+[['Al entrar',cuenta.entrada],['En 3 años',cuenta.anual],['Al salir',cuenta.salida]].map(([k,v])=>'<div><dt>'+k+'</dt><dd data-cifra>'+esc(eur(v))+'</dd></div>').join('')+'</dl>'+
+    (cuenta.completo ? '' : '<p class="x-nota">Lo que falta por confirmar no cuenta como cero: puede costar más.</p>')+'<p><a href="/calculadora/?o='+esc(o.slug)+'">Cambia el importe y los años</a></p></section>' : '';
+  const compruebalo = '<section class="x-compr" aria-labelledby="compruebalo"><h2 id="compruebalo">Compruébalo tú, en 30 segundos</h2><ul>'+['Sé qué compro de verdad y qué no compro','He visto quién responde, quién lo guarda y el documento oficial','Sé cómo salgo y qué pasa si nadie me compra','He mirado el coste en euros, no solo el porcentaje','Es dinero que puedo perder sin que cambie mi vida'].map(x=>'<li><label><input type="checkbox"> <span>'+x+'</span></label></li>').join('')+'</ul></section>';
   /* El estado de cada país viaja en la página; sin JavaScript se lee el de España, que es la referencia. */
   const porPais = {}; for (const {codigo} of DISPONIBILIDAD.listaPaises('es')) { const e = DISPONIBILIDAD.estadoEnPais(o,codigo).estado; if (e!=='sin_confirmar') (porPais[e] = porPais[e] || []).push(codigo); }
   const enEspana = o.coleccion==='secundario' ? 'reventa' : o.coleccion==='en_camino' ? 'anunciada' : DISPONIBILIDAD.estadoEnPais(o,'ES').estado;
@@ -360,7 +366,7 @@ function paginaOferta(o,catalogo,imagen) {
     parte('acceso','Mínimo y acceso','<dl><div><dt>Mínimo</dt><dd data-campo="minimo"'+ORIGINAL+'>Consulta la fuente; no se presupone un mínimo vigente.</dd></div>'+
       '<div><dt>Acceso desde España</dt><dd data-campo="accesoEspana"'+ORIGINAL+'>Sin comprobar si se puede contratar desde España.</dd></div></dl><p>La admisión depende de tu residencia, categoría de inversor y de las condiciones del proveedor.</p>')+
     parte('costes','Costes','<p data-campo="costes"'+ORIGINAL+'>Confirma los costes actuales con el proveedor.</p>')+
-    parte('salida','Cómo se recupera el dinero','<p data-campo="salida"'+ORIGINAL+'>La salida no se da por garantizada; consulta la documentación del proveedor.</p>')+
+    parte('salida','Cómo se recupera el dinero','<p data-campo="salida"'+ORIGINAL+'>La salida no se da por garantizada; consulta la documentación del proveedor.</p>')+costeEuros+
     parte('riesgos','Riesgos','<div class="x-aviso"><b>Antes de seguir:</b> <span>puedes perder parte o todo lo que inviertas.</span></div>'+sinTitulo(riesgos))+
     parte('disponibilidad','Disponibilidad por país',sinTitulo(disponibilidadSeccion(o)))+
     parte('transparencia','Lo que hemos comprobado',sinTitulo(transparenciaOferta(o,catalogo)))+
@@ -368,6 +374,7 @@ function paginaOferta(o,catalogo,imagen) {
       '<p>Cada fuente lleva el día en que la consultamos. El dato puede ser más antiguo, y algunas fuentes no dicen de qué fecha es.</p>'+
       (refs.length ? '<details><summary>Ver los '+refs.length+' datos consultados y sus fechas</summary><ul class="referencias"'+ORIGINAL+'>'+refs.map(r=>'<li><strong>'+esc(rotuloReferencia(r.etiqueta))+'</strong><br>Dato fechado: '+esc(corta(r.fechaDato))+' · Consulta: '+esc(corta(r.fechaConsulta))+'<br><a href="'+esc(enlace(r.fuente))+'" target="_blank" rel="noopener noreferrer">Abrir fuente ↗</a><p>'+esc(r.alcance || '')+'</p></li>').join('')+'</ul></details>' : '')+
       fuentes([...(d.fuentes || []),...(o.fuentesActuales || [])]))+
+    compruebalo+
     '<div class="x-ficha-fin">'+compartirHtml(ORIGEN+rutaOferta(o),o.titulo)+'<a href="mailto:rwadares@gmail.com?subject='+encodeURIComponent('Corrección de ficha: '+o.titulo)+'">¿Ves un error en esta ficha?</a></div></div>'+
     '<aside class="x-lado" aria-label="Contratar y guardar"><p class="x-lado-min"><span>Inversión mínima</span> <b data-cifra>'+esc(minimo)+'</b></p>'+
       '<a class="x-b" href="'+esc(enlace(o.url))+'" target="_blank" rel="noopener noreferrer" data-campo="botonProveedor">'+(verOfertaEnProveedor(o,catalogo) ? 'Ver en la plataforma oficial' : SALIR_AL_PROVEEDOR)+' ↗</a>'+

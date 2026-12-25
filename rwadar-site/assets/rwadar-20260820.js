@@ -2075,6 +2075,7 @@ function pintarMandosOfertas(){
  for(const b of document.querySelectorAll?document.querySelectorAll('[data-of-vista]'):[]){b.setAttribute('aria-pressed',String(b.dataset.ofVista===emiVista));}
  const min=document.getElementById('ofMinimo');if(min)min.value=String(emiMin);
  const orden=document.getElementById('emiOrden');if(orden&&orden.value!==emiOrden)orden.value=emiOrden;
+ for(const b of document.querySelectorAll?document.querySelectorAll('[data-of-orden]'):[])b.setAttribute('aria-pressed',String(b.dataset.ofOrden===emiOrden));
  const caja=document.getElementById('ofActivos');
  if(caja){
   const quitar=(que,texto,fuente)=>'<button type="button" class="x-pil on" data-of-quitar="'+que+'"><span'+(fuente?' translate="no"':'')+'>'+escHtml(texto)+'</span><span class="solo-lector">Quitar filtro</span></button>';
@@ -2108,7 +2109,7 @@ function leerOfertasDeUrl(){
  const q=new URLSearchParams(location.search||''),w=paisWeb();
  if(Object.hasOwn(CATMETA,q.get('tipo')||''))emiCat=q.get('tipo');
  const m=Number(q.get('min'));if(MINIMOS_OFERTA.some(x=>x[0]===m))emiMin=m;
- if(['parati','min','revision','nuevas','rent','az'].includes(q.get('orden')))emiOrden=q.get('orden');
+ if(['parati','min','coste','revision','nuevas','rent','az'].includes(q.get('orden')))emiOrden=q.get('orden');
  emiVista=Object.keys(VISTAS_URL).find(k=>VISTAS_URL[k]===q.get('ver'))||emiVista;
  const texto=(q.get('buscar')||'').slice(0,60);if(texto){emiBusquedaLocal=texto;const b=document.getElementById('emiBuscar');if(b)b.value=texto;}
  if(w&&w.verDesdeEnlace)w.verDesdeEnlace(q.get('pais')||'');
@@ -2123,8 +2124,8 @@ function pintarFiltrosEmision(){
     movía «Inmobiliario» al borde y la fila lo enseñaba partido. */
  const presentes=new Set(origen.map(e=>e.categoria||e.cat).filter(Boolean));
  const cats=[...Object.keys(CATMETA).filter(c=>presentes.has(c)),...[...presentes].filter(c=>!Object.hasOwn(CATMETA,c))];
- caja.innerHTML=cats.length?'<button class="x-pil" type="button" data-emi-cat="" aria-pressed="'+(!emiCat)+'">Todas</button>'+cats.map(c=>
-  '<button class="x-pil" type="button" data-emi-cat="'+escHtml(c)+'" aria-pressed="'+(emiCat===c)+'">'+escHtml(catTarjeta(c))+'</button>').join(''):'';
+ caja.innerHTML=cats.length?'<button class="x-pil" type="button" data-emi-cat="" aria-pressed="'+(!emiCat)+'"><span>Todas</span> <b>'+origen.length+'</b></button>'+cats.map(c=>
+  '<button class="x-pil '+claseCatOferta(c)+'" type="button" data-emi-cat="'+escHtml(c)+'" aria-pressed="'+(emiCat===c)+'"><span>'+escHtml(catTarjeta(c))+'</span> <b>'+origen.filter(e=>(e.categoria||e.cat)===c).length+'</b></button>').join(''):'';
 }
 (function mandosEmision(){
  activarDetallesOfertas();
@@ -2133,7 +2134,8 @@ function pintarFiltrosEmision(){
  leerOfertasDeUrl();
  if(minimo&&minimo.addEventListener)minimo.addEventListener('change',()=>{emiMin=Number(minimo.value)||0;pintarEmisiones()});
  if(seccionOf&&seccionOf.addEventListener)seccionOf.addEventListener('click',ev=>{
-  const b=ev.target&&ev.target.closest&&ev.target.closest('[data-of-vista],[data-of-quitar],[data-emi-limpiar]');if(!b)return;
+  const b=ev.target&&ev.target.closest&&ev.target.closest('[data-of-vista],[data-of-orden],[data-of-quitar],[data-emi-limpiar]');if(!b)return;
+  if(b.dataset.ofOrden){emiOrden=b.dataset.ofOrden;pintarEmisiones();return;}
   if(b.hasAttribute('data-emi-limpiar'))return limpiarFiltrosOfertas();
   if(b.dataset.ofQuitar)return limpiarFiltrosOfertas(b.dataset.ofQuitar);
   emiVista=b.dataset.ofVista;pintarEmisiones();
@@ -2195,31 +2197,55 @@ function pintarRadarInicio(sin){
  r.innerHTML=radarInicioSvg(ofertasCatalogoInicio(),sin);
  marcarCategoriaRadarInicio();
 }
+/* 25/12/2026 (versión 22 del prototipo de Víctor): el anillo dice si la oferta se puede contratar en el país elegido
+   (dentro, disponible; en medio, con requisitos; fuera, sin confirmar o no disponible) y el sector, su tipo de activo. */
+const ANILLOS_RADAR={disponible:[42,78],con_requisitos:[88,116],sin_confirmar:[128,186],no_disponible:[128,186]};
+let radarInicioPuntos=[],radarInicioSel='';
 function radarInicioSvg(ofertas,sin){
  const C=220,R=198,n1=v=>v.toFixed(1),pol=(g,r)=>{const a=(g-90)*Math.PI/180;return [C+Math.cos(a)*r,C+Math.sin(a)*r];};
- let s='<defs><radialGradient id="irFondo"><stop offset="0" stop-color="#10241B"/><stop offset=".72" stop-color="#0C1511"/><stop offset="1" stop-color="#0B0F0D"/></radialGradient></defs>'+
-  '<circle cx="220" cy="220" r="198" fill="url(#irFondo)" stroke="#25E39A" stroke-opacity=".8" stroke-width="1.6"/>';
- for(let g=0;g<360;g+=15){const [a,b]=pol(g,26),[c,d]=pol(g,R);s+='<path d="M'+n1(a)+' '+n1(b)+'L'+n1(c)+' '+n1(d)+'" stroke="#25E39A" stroke-opacity="'+(g%90?'.06':'.12')+'"/>';}
- for(let g=0;g<360;g+=5){const [a,b]=pol(g,R),[c,d]=pol(g,R-(g%30?5:12));s+='<path d="M'+n1(a)+' '+n1(b)+'L'+n1(c)+' '+n1(d)+'" stroke="#A8A29E" stroke-opacity="'+(g%30?'.35':'.75')+'"'+(g%30?'':' stroke-width="1.5"')+'/>';}
- for(const [g,x,y] of [[0,220,48],[90,390,224],[180,220,400],[270,50,224]])s+='<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="#A8A29E" font-size="12" font-weight="600">'+g+'°</text>';
- const cats=catsRadarInicio(ofertas),paso=360/(cats.length||1),todos=[],rotulos=[];
+ let s='<defs><radialGradient id="irFondo"><stop offset="0" stop-color="#22392B"/><stop offset=".48" stop-color="#111813"/><stop offset=".86" stop-color="#0B0F0C"/><stop offset="1" stop-color="#090B09"/></radialGradient></defs>'+
+  '<circle cx="220" cy="220" r="198" fill="url(#irFondo)" stroke="#25E39A" stroke-opacity=".8" stroke-width="1.8"/>';
+ for(const rad of [82,122])s+='<circle cx="220" cy="220" r="'+rad+'" fill="none" stroke="#F7F5F0" stroke-opacity=".16" stroke-width="1.4" stroke-dasharray="1 7" stroke-linecap="round"/>';
+ for(let g=0;g<360;g+=10){const [a,b]=pol(g,R+4),[c,d]=pol(g,R+(g%30?8:13));s+='<path d="M'+n1(a)+' '+n1(b)+'L'+n1(c)+' '+n1(d)+'" stroke="#F7F5F0" stroke-opacity="'+(g%30?'.16':'.36')+'"/>';}
+ const cats=catsRadarInicio(ofertas),paso=360/(cats.length||1),todos=[];radarInicioPuntos=[];
  cats.forEach(({k,lista},c)=>{
-  const medio=(c+.5)*paso,col=CATMETA[k].c,[rx,ry]=pol(medio,cats.length>4?132:120),texto=catRadar(k)+(sin?'':' '+lista.length),ancho=texto.length*7.4+14,lado=Math.abs(ry-220)<22&&Math.abs(rx-220)>60,caja={x:Math.min(414-ancho/2,Math.max(26+ancho/2,rx)),y:lado?ry-30:ry,w:ancho,h:26};
-  let g='';
+  const medio=(c+.5)*paso,col=CATMETA[k].c,[rx,ry]=pol(medio,cats.length>4?160:120),texto=catRadar(k)+(sin?'':' '+lista.length),ancho=texto.length*7.4+14,caja={x:Math.min(414-ancho/2,Math.max(26+ancho/2,rx)),y:ry,w:ancho,h:26};
+  const [lx,ly]=pol(c*paso,R),[mx,my]=pol(c*paso,40);
+  let g='';s+='<path d="M'+n1(mx)+' '+n1(my)+'L'+n1(lx)+' '+n1(ly)+'" stroke="#F7F5F0" stroke-opacity=".07"/>';
   for(const o of lista){
-   const az=semillaRadar(String(o.slug));let mejor=null;
-   for(let v=0;v<60;v++){
-    const ang=c*paso+4+az()*(paso-8),rad=38+az()*138,[x,y]=pol(ang,rad);
-    const tapa=Math.abs(x-caja.x)<caja.w/2+6&&Math.abs(y-caja.y)<caja.h/2+5;if(tapa)continue;
+   const az=semillaRadar(String(o.slug)),[dentro,fuera]=ANILLOS_RADAR[estadoListaPais(o)]||ANILLOS_RADAR.sin_confirmar,t=2.7+az()*1.5;let mejor=null;
+   for(let v=0;v<90;v++){
+    const ang=c*paso+4+az()*(paso-8),rad=Math.sqrt(dentro*dentro+az()*(fuera*fuera-dentro*dentro)),[x,y]=pol(ang,rad);
+    const tapa=Math.abs(x-caja.x)<caja.w/2+5&&Math.abs(y-caja.y)<caja.h/2+4;if(tapa)continue;
     let hueco=Infinity;for(const q of todos){const d=Math.hypot(q[0]-x,q[1]-y);if(d<hueco)hueco=d;}
-    if(!mejor||hueco>mejor.hueco)mejor={x,y,hueco};if(hueco>24)break;
+    if(!mejor||hueco>mejor.hueco)mejor={x,y,hueco};if(hueco>20)break;
    }
-   if(!mejor)continue;todos.push([mejor.x,mejor.y]);const t=3+az()*2.4;
+   if(!mejor)continue;todos.push([mejor.x,mejor.y]);radarInicioPuntos.push({slug:o.slug,x:mejor.x,y:mejor.y,k});
    g+='<circle cx="'+n1(mejor.x)+'" cy="'+n1(mejor.y)+'" r="'+n1(t*2.1)+'" fill="'+col+'" opacity=".2"/><circle cx="'+n1(mejor.x)+'" cy="'+n1(mejor.y)+'" r="'+n1(t)+'" fill="'+col+'"/>';
   }
   s+='<g class="rg" data-rg="'+c+'">'+g+'<text x="'+n1(caja.x)+'" y="'+n1(caja.y+5)+'" text-anchor="middle" font-size="14" font-weight="700" fill="'+col+'" stroke="#0B0F0D" stroke-width="4" paint-order="stroke">'+escHtml(texto)+'</text></g>';
  });
- return s+'<path d="M220 206.5l11.7 6.75v13.5L220 233.5l-11.7-6.75v-13.5z" fill="#25E39A"/><circle cx="220" cy="220" r="3.4" fill="#0B0A0A"/>';
+ return s+'<circle id="irSel" class="ir-sel" cx="220" cy="220" r="11" fill="none" stroke="#F7F5F0" stroke-width="2" visibility="hidden"/><path d="M210 206h20l10 14-10 14h-20l-10-14z" fill="#25E39A"/><path d="M200 220h40l-10 14h-20z" fill="#0F7A57"/>';
+}
+/* La oferta elegida en el radar: lo mismo que su tarjeta, con sus tres salidas. */
+function fichaRadarInicio(o){
+ if(!o)return '';
+ const r=resumenEditorialOferta(o),i=imagenOfertaLocal(o),d=datosCortosOferta(o,r),pais=estadoTextoPais(o,r),f=fechaTarjetaInicio(o),guardada=typeof Favoritos!=='undefined'&&Favoritos.tiene('ofertas',o.slug);
+ const minimo=/^\d/.test(d.minimo)?'Desde '+d.minimo:d.minimo==='Sin confirmar'?'Mínimo sin confirmar':d.minimo;
+ return '<div class="'+claseCatOferta(o.categoria)+'"><img src="'+escHtml(i.src)+'" alt=""'+respaldoImagen(i)+' width="640" height="440" loading="lazy" decoding="async"><div>'+
+  '<p class="x-of-cat"><span>'+escHtml(catTarjeta(o.categoria))+'</span> · <span class="x-est-'+pais+'">'+escHtml(ETIQUETAS_PAIS[pais])+'</span></p><h3 lang="es" translate="no">'+escHtml(o.titulo)+'</h3>'+
+  '<p class="x-of-datos-l"><span>'+escHtml(minimo)+'</span> · <span>'+escHtml(costeCortoInicio(r,o))+'</span></p>'+
+  '<p class="x-of-emi"><span translate="no" lang="es">'+escHtml(o.plataformaNombre)+'</span>'+(f?' · <time datetime="'+escHtml(f.fecha)+'">'+escHtml(fechaBarras(f.fecha))+'</time>':'')+'</p></div></div>'+
+  '<div class="x-radar-b"><a class="x-b" href="'+escHtml(rutaFichaOferta(o))+'" data-ficha-oferta="'+escHtml(o.slug)+'" aria-label="Ver ficha de '+escHtml(o.titulo)+'">Ver ficha</a>'+
+  '<button class="x-b2 fav-local'+(guardada?' on':'')+'" type="button" data-guardar-oferta="'+escHtml(o.slug)+'" aria-pressed="'+guardada+'" aria-label="'+escHtml((guardada?'Quitar de guardadas: ':'Guardar: ')+o.titulo)+'">'+(guardada?'♥ Guardada':'♡ Guardar')+'</button>'+
+  '<a class="x-b2" href="/#emisiones" data-ini-cat="'+escHtml(o.categoria)+'"><span>Ver</span> <span>'+escHtml(catTarjeta(o.categoria))+'</span></a></div>';
+}
+function elegirEnRadar(slug){
+ const lista=ofertasCatalogoInicio(),caja=document.getElementById('iniRadarFicha');if(!caja)return;
+ const o=lista.find(x=>x.slug===slug)||null;radarInicioSel=o?o.slug:'';
+ caja.hidden=!o||inicioSinCifras();caja.innerHTML=caja.hidden?'':fichaRadarInicio(o);
+ const p=radarInicioPuntos.find(x=>x.slug===radarInicioSel),m=document.getElementById('irSel');
+ if(m&&m.setAttribute){if(p){m.setAttribute('cx',p.x.toFixed(1));m.setAttribute('cy',p.y.toFixed(1));}m.setAttribute('visibility',p&&!caja.hidden?'visible':'hidden');}
 }
 function leyendaRadarInicio(sin){
  return catsRadarInicio(ofertasCatalogoInicio()).map(({k,lista})=>'<li><button type="button" class="x-ley '+claseCatOferta(k)+'" data-ini-radar-cat="'+escHtml(k)+'" aria-pressed="'+(radarInicioCat===k)+'"><span>'+escHtml(catRadar(k))+'</span>'+(sin?'':' <b>'+lista.length+'</b>')+'</button></li>').join('');
@@ -2280,7 +2306,7 @@ function lugarTarjetaHtml(lugar){
    reciente y el mínimo más bajo. Una por tipo de activo, para que no salgan tres iguales. La destacada, si la hay,
    la primera. La app hace lo mismo (ofertasPorPais de rwadar-movil/lib/recien-anadidas.js). */
 const ORDEN_ESTADO_PAIS={disponible:0,con_requisitos:1,sin_confirmar:2,no_disponible:3};
-function ofertasInicio(max=3){
+function ofertasInicio(max=4){
  const vistas=new Set(),tipos=new Set(),destacada=typeof ofertaDestacadaLocal==='function'?ofertaDestacadaLocal():null;
  const lista=ofertasCatalogoInicio().filter(o=>o&&typeof o.slug==='string'&&o.coleccion==='principales'&&!vistas.has(o.slug)&&vistas.add(o.slug)&&!avisoBloqueoOferta(o))
   .map(o=>{const r=resumenEditorialOferta(o),e=r&&r.minimo&&r.minimo.euros;
@@ -2322,6 +2348,33 @@ function pintarNombrePais(){
  if(typeof document==='undefined'||typeof document.querySelectorAll!=='function')return;
  const n=nombrePaisUsuario();for(const x of document.querySelectorAll('[data-pais-nombre]'))if(x.textContent!==n)x.textContent=n;
 }
+/* «Lo último en {país}» (versión 22): la oferta más nueva que se puede contratar, la primera noticia (la escribe
+   noticias-sector) y las plataformas más nuevas, cada una con su fecha real. Dice «Hoy» solo si algo es de hoy. */
+function pintarNovedadesInicio(sin){
+ const poner=(id,html)=>{const el=document.getElementById(id);if(el)el.innerHTML=html;},hoy=hoyEspana();
+ const fila=(href,attr,img,color,rot,fecha,titulo,texto)=>'<a class="x-fila-n" href="'+escHtml(href)+'"'+attr+'><img src="'+escHtml(img.src)+'" alt=""'+respaldoImagen(img)+' width="640" height="440" loading="lazy" decoding="async"><span><small'+(color?' class="'+color+'"':'')+'><span>'+rot+'</span> · <time datetime="'+escHtml(fecha)+'">'+escHtml(fechaBarras(fecha))+'</time></small><b>'+titulo+'</b><span class="x-fila-t">'+texto+'</span></span></a>';
+ const oferta=sin?null:ofertasCatalogoInicio().filter(o=>o.coleccion==='principales'&&altaOferta(o)&&!avisoBloqueoOferta(o)&&['disponible','con_requisitos'].includes(estadoListaPais(o))).sort(masNuevasPrimero)[0];
+ let fechaO='',fechaP='';
+ if(oferta){
+  const r=resumenEditorialOferta(oferta),d=datosCortosOferta(oferta,r),e=estadoTextoPais(oferta,r);fechaO=altaOferta(oferta);
+  poner('iniHoyOferta',fila(rutaFichaOferta(oferta),' data-ficha-oferta="'+escHtml(oferta.slug)+'"',imagenOfertaLocal(oferta),'',e==='disponible'?'Nueva para ti':'Nueva, con requisitos',fechaO,'<span lang="es" translate="no">'+escHtml(oferta.titulo)+'</span>',
+   '<span translate="no">'+escHtml(oferta.plataformaNombre)+'</span> · <span>'+escHtml(/^\d/.test(d.minimo)?'Desde '+d.minimo:d.minimo==='Sin confirmar'?'Mínimo sin confirmar':d.minimo)+'</span> · <span>'+escHtml(costeCortoInicio(r,oferta))+'</span>'));
+ }else poner('iniHoyOferta','');
+ const nuevas=sin?[]:P.filter(altaPlataforma).sort((a,b)=>altaPlataforma(b).localeCompare(altaPlataforma(a))||plataformasPorNombre(a,b));
+ if(nuevas.length){
+  fechaP=altaPlataforma(nuevas[0]);const misma=nuevas.filter(p=>altaPlataforma(p)===fechaP),otras=misma.length-1;
+  poner('iniHoyPlat',fila('/#tool',' data-movil-ir="tool"',{src:'/plataformas/'+nuevas[0].slug+'.webp'},'',misma.length===1?'Plataforma nueva':'Plataformas nuevas',fechaP,'<span translate="no">'+escHtml(misma.slice(0,3).map(p=>p.n).join(', '))+'</span>'+(misma.length>3?' <span>y '+(otras-2)+' más</span>':''),
+   '<span>Ya están en el radar, con su registro y lo que declaran.</span>'));
+ }else poner('iniHoyPlat','');
+ const alguna=[fechaO,fechaP].includes(hoy),rot=document.getElementById('iniHoyRot'),tit=document.getElementById('iniTitular');
+ if(rot)rot.textContent=alguna?'Hoy en':'Lo último en';if(tit)tit.textContent=alguna?'Lo que cambió hoy,':'Lo último,';
+}
+const FOTO_CATEGORIA={Inmobiliario:'inmueble','Crédito privado':'credito','Tesoro y fondos':'tesoro','Acciones y capital privado':'acciones','Materias primas':'materias',Infraestructura:'infraestructura'};
+const ORDEN_CATEGORIAS_INICIO=['Tesoro y fondos','Acciones y capital privado','Inmobiliario','Crédito privado','Materias primas','Infraestructura'];
+function categoriasInicioHtml(lista){
+ return ORDEN_CATEGORIAS_INICIO.map(k=>{const n=lista.filter(o=>o.categoria===k).length;return !n||!FOTO_CATEGORIA[k]?'':
+  '<li><a class="x-cat '+claseCatOferta(k)+'" href="/#emisiones" data-ini-cat="'+escHtml(k)+'"><img src="/assets/inicio/'+FOTO_CATEGORIA[k]+'-20261225.webp" alt="" width="624" height="464" loading="lazy" decoding="async"><span><b>'+escHtml(catTarjeta(k))+'</b><small><span>'+n+'</span> <span>en el radar</span></small></span></a></li>';}).join('');
+}
 function pintarInicio(){
  pintarNombrePais();
  const panel=document.getElementById('movilPanelInicio');
@@ -2339,11 +2392,15 @@ function pintarInicio(){
  pon('iniRadarFecha',CATALOGO_EMBEBIDO_BLOQUEADO?'':'<span>'+(sin?'pendiente de revisar desde el':'revisado')+'</span> '+t);
  pon('inicioCifras',CATALOGO_EMBEBIDO_BLOQUEADO?'<li><b>Catálogo no disponible</b> <span>Volverá en cuanto se publique de nuevo</span></li>':
   sin?'<li><b>Revisión pendiente</b> <span>Sin cifras hasta renovarla</span></li>':
-  (c.ofertas?'<li><b>'+c.ofertas+'</b> <span>ofertas</span></li>':'')+'<li><b>'+c.plataformas+'</b> <span>plataformas</span></li>'+
-  '<li class="si"><b>'+disponibles+'</b> <span><span>'+(disponibles===1?'disponible en':'disponibles en')+'</span> <span>'+escHtml(nombrePaisUsuario())+'</span></span></li>');
+  (c.ofertas?'<li><b>'+c.ofertas+'</b> <span>ofertas en el radar</span></li>':'')+'<li><b>'+c.plataformas+'</b> <span>plataformas revisadas</span></li>');
+ pon('iniParaTi',disponibles?' · <b>'+disponibles+'</b> <span>para ti</span>':'');
+ const subTxt=document.getElementById('iniSubTxt');if(subTxt)subTxt.textContent=disponibles?'Activos reales tokenizados que puedes contratar desde':'Activos reales tokenizados y su disponibilidad en';
+ pintarNovedadesInicio(sin);
+ pon('iniCatsLista',sin?'':categoriasInicioHtml(lista));{const cc=document.getElementById('iniCats');if(cc)cc.hidden=sin;}
+ elegirEnRadar(lista.some(o=>o.slug===radarInicioSel)?radarInicioSel:destacadas[0]&&destacadas[0].slug);
  const caja=document.getElementById('relNuevas');if(caja)caja.hidden=!destacadas.length;
  const tit=document.getElementById('relNuevasTxt'),sub=document.getElementById('relNuevasSub');
- if(tit)tit.textContent=hayDisponibles?'Disponibles ahora en':'Ofertas para residentes en';
+ if(tit)tit.textContent=hayDisponibles?'Para ti en':'Ofertas para residentes en';
  if(sub)sub.textContent=hayDisponibles?'Lo que sí puedes contratar desde tu país, primero.':'Aún no hay ninguna confirmada para tu país: cada tarjeta dice su estado real.';
  pon('relNuevasLista',destacadas.map(o=>tarjetaOfertaLocal(o)).join(''));
  const pendiente=typeof panel.querySelector==='function'&&panel.querySelector('[data-inicio-pendiente]');
@@ -2371,11 +2428,45 @@ function sincronizarRadarPlegado(){
   const mas=e.target.closest&&e.target.closest('[data-ci-mas]');
   if(mas){const abierta=$('calculadora').classList.toggle('ci-abierta');mas.setAttribute('aria-expanded',String(abierta));mas.firstElementChild.textContent=abierta?'Menos opciones':'Más opciones y gráfico';}
   const pil=e.target.closest&&e.target.closest('[data-ini-radar-cat]');
-  if(pil){const k=pil.getAttribute('data-ini-radar-cat');radarInicioCat=radarInicioCat===k?'':k;marcarCategoriaRadarInicio();return;}
-  /* Tocar el radar enseña las ofertas; con una categoría elegida, solo las suyas. */
-  const r=e.target.closest&&e.target.closest('[data-inicio-radar]');
-  if(r&&typeof Movil!=='undefined'){emiCat=radarInicioCat;emiVista='parati';pintarFiltrosEmision();pintarEmisiones();Movil.ir('emisiones',r);}
+  if(pil){const k=pil.getAttribute('data-ini-radar-cat');radarInicioCat=radarInicioCat===k?'':k;marcarCategoriaRadarInicio();const pr=radarInicioCat&&radarInicioPuntos.filter(x=>x.k===k).sort((a,b)=>Math.hypot(a.x-220,a.y-220)-Math.hypot(b.x-220,b.y-220))[0];if(pr)elegirEnRadar(pr.slug);return;}
+  const cat=e.target.closest&&e.target.closest('[data-ini-cat]');
+  if(cat&&typeof Movil!=='undefined'&&!(e.ctrlKey||e.metaKey||e.shiftKey)){e.preventDefault();emiCat=cat.getAttribute('data-ini-cat');emiVista='todo';pintarFiltrosEmision();pintarEmisiones();Movil.ir('emisiones',cat);return;}
+  /* Tocar el radar elige la oferta más cercana al dedo; debajo sale su resumen. */
+  const r=e.target.closest&&e.target.closest('[data-inicio-radar]'),svg=$('inicioRadar');
+  if(r&&svg&&svg.getBoundingClientRect){
+   const q=svg.getBoundingClientRect(),x=(e.clientX-q.left)*440/q.width,y=(e.clientY-q.top)*440/q.height,tope=26*440/Math.max(q.width,1);
+   const p=radarInicioPuntos.filter(z=>!radarInicioCat||z.k===radarInicioCat).map(z=>({z,d:Math.hypot(z.x-x,z.y-y)})).sort((m,n)=>m.d-n.d)[0];
+   if(p&&p.d<=tope)elegirEnRadar(p.z.slug);
+  }
  });
+})();
+
+/* Lo tuyo en Inicio (versión 22): «Ya estoy al día», los tres pasos y la semana. Vive solo en este navegador
+   (rwadar-inicio-dia y rwadar-inicio-dias); sin sitio donde guardar, vale para esta visita. */
+(function rutinaInicio(){
+ const $=id=>document.getElementById(id),boton=$('iniAlDia');
+ if(!boton||typeof boton.addEventListener!=='function'||typeof localStorage==='undefined'||typeof hoyEspana!=='function')return;
+ const HOY=hoyEspana(),leer=(k,def)=>{try{const v=JSON.parse(localStorage.getItem(k)||'null');return v==null?def:v}catch(e){return def}},poner=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){/* vale para esta visita */}};
+ const guardado=leer('rwadar-inicio-dia',null),dia=guardado&&guardado.d===HOY&&Array.isArray(guardado.p)?{d:HOY,p:guardado.p.filter(x=>[1,2,3].includes(x)),al:guardado.al===true}:{d:HOY,p:[],al:false};
+ const vistos=leer('rwadar-inicio-dias',[]),dias=[...new Set([...(Array.isArray(vistos)?vistos:[]).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x)),HOY])].sort().slice(-14);poner('rwadar-inicio-dias',dias);
+ const pintar=()=>{
+  boton.setAttribute('aria-pressed',String(dia.al));boton.textContent=dia.al?'Estás al día ✓':'Ya estoy al día';
+  for(const a of document.querySelectorAll('[data-brief]'))a.classList.toggle('hecho',dia.p.includes(Number(a.dataset.brief)));
+  const n=$('iniBriefN'),t=$('iniBriefTxt');if(n)n.textContent=dia.p.length+'/3';if(t)t.textContent=dia.p.length===3?'Ya estás al día. Hasta la próxima.':'Sin prisa: esto se acaba, no es una lista infinita.';
+  const caja=$('iniSemanaDias'),en=idiomaInicio()==='en'?'en':'es';
+  if(caja)caja.innerHTML=Array.from({length:7},(_,i)=>{const iso=new Date(Date.parse(HOY+'T00:00:00Z')-(6-i)*86400000).toISOString().slice(0,10),f=new Date(iso+'T00:00:00Z'),si=dias.includes(iso);
+   return '<li class="'+(si?'si':'')+(iso===HOY?' hoy':'')+'"><b aria-hidden="true">'+(si?'✓':Number(iso.slice(8)))+'</b><small translate="no">'+escHtml(f.toLocaleDateString(en,{weekday:'narrow',timeZone:'UTC'}))+'</small><span class="solo-lector" translate="no">'+escHtml(f.toLocaleDateString(en,{day:'numeric',month:'long',timeZone:'UTC'})+(si?(en==='en'?', visited':', visitado'):''))+'</span></li>';}).join('');
+ };
+ const hecho=p=>{if(!dia.p.includes(p))dia.p.push(p);poner('rwadar-inicio-dia',dia);pintar();};
+ boton.addEventListener('click',()=>{dia.al=!dia.al;if(dia.al)hecho(1);else{poner('rwadar-inicio-dia',dia);pintar();}});
+ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-brief]');if(a)hecho(Number(a.dataset.brief));
+  if(e.target.closest&&e.target.closest('[data-cb-buscar]')&&!(e.ctrlKey||e.metaKey||e.shiftKey)&&typeof Movil!=='undefined'){e.preventDefault();Movil.ir('emisiones',e.target);setTimeout(()=>{const b=$('emiBuscar');if(b)b.focus();},80);}
+ });
+ const compartir=$('iniCompartir');
+ if(compartir)compartir.addEventListener('click',async()=>{const url='https://rwadar.app/',title='RWAdar';
+  try{if(navigator.share){await navigator.share({title,url});return;}await navigator.clipboard.writeText(url);avisar('Enlace copiado.');}catch(e){if(!e||e.name!=='AbortError')avisar('No se ha podido copiar. La dirección es rwadar.app');}});
+ try{if(typeof RWAdarIdioma!=='undefined')RWAdarIdioma.suscribirIdioma(pintar);}catch(e){}
+ pintar();
 })();
 
 /* ---- escaparate de revisión local ---------------------------------
@@ -2575,6 +2666,10 @@ function ordenarOfertasLocales(lista){
   az:(a,b)=>String(a.plataformaNombre||'').localeCompare(String(b.plataformaNombre||''),'es')||
    String(a.titulo||'').localeCompare(String(b.titulo||''),'es'),
   nuevas:masNuevasPrimero,
+  /* «Menor coste»: lo que publican sus fuentes para 1.000 € en un año. Primero las que lo publican todo; las que no
+     publican nada, al final. */
+  coste:(a,b)=>{const c=o=>{const m=typeof RWAdarFichaEditorial!=='undefined'?RWAdarFichaEditorial:null;return m&&m.costePartes?m.costeEnEuros(m.costePartes(o,resumenEditorialOferta(o)),1000,1):null;},x=c(a),y=c(b),g=z=>!z?2:z.completo?0:1;
+   return g(x)-g(y)||(x&&y?x.total-y.total:0)||masNuevasPrimero(a,b);},
   revision:(a,b)=>fechaFuente(b).localeCompare(fechaFuente(a))||masNuevasPrimero(a,b),
   /* «Para ti»: primero lo que puedes contratar; a igualdad, la revisión más reciente y el mínimo más bajo. */
   parati:(a,b)=>ORDEN_ESTADO_PAIS[estadoListaPais(a)]-ORDEN_ESTADO_PAIS[estadoListaPais(b)]||fechaFuente(b).localeCompare(fechaFuente(a))||
@@ -2866,16 +2961,15 @@ function tarjetaOfertaLocal(o,{nivel=3}={}){
  const vencida=revision==='cifras por actualizar',minimo=vencida?'':datosCortosOferta(o,resumen).minimo,f=fechaTarjetaInicio(o),conCifra=/\d/.test(minimo);
  const pais=estadoTextoPais(o,resumen);
  const desde=conCifra&&!/^(?:desde|hasta)/i.test(minimo),marcas=[o.patrocinada?'Patrocinada':'',OFERTA_DESTACADA.slug&&o.slug===OFERTA_DESTACADA.slug?'Destacada':'',ofertaNueva(o)?'Nueva':''].filter(Boolean);
+const linea=vencida?'':'<li><b>'+(desde?'Desde ':'')+escHtml(!conCifra&&minimo==='Sin confirmar'?'Mínimo sin confirmar':minimo)+'</b></li><li><b>'+escHtml(costeCortoInicio(resumen,o))+'</b></li>';
  return '<article class="x-of '+claseCatOferta(o.categoria)+'">'+
-  '<div class="x-of-img"><img src="'+escHtml(imagen.src)+'" alt="'+escHtml(imagen.alt)+'"'+respaldoImagen(imagen)+' lang="es" loading="lazy" decoding="async" width="640" height="440">'+
-   '<span class="x-osc x-osc-cat"><span>'+escHtml(catTarjeta(o.categoria))+'</span></span><span class="x-osc x-osc-est x-est x-est-'+pais+'"><span>'+escHtml(ETIQUETAS_PAIS[pais]||'Sin confirmar')+'</span></span>'+
-   (conCifra?'<span class="x-osc x-osc-min" aria-hidden="true">'+'<b>'+(desde?'Desde ':'')+escHtml(minimo)+'</b></span>':'')+'</div>'+
-  '<div class="x-of-txt"><h'+nivel+' lang="es" translate="no">'+escHtml(o.titulo)+'</h'+nivel+'>'+
+  '<div class="x-of-img"><img src="'+escHtml(imagen.src)+'" alt="'+escHtml(imagen.alt)+'"'+respaldoImagen(imagen)+' lang="es" loading="lazy" decoding="async" width="640" height="440"></div>'+
+  '<div class="x-of-txt"><p class="x-of-cat"><span>'+escHtml(catTarjeta(o.categoria))+'</span></p><h'+nivel+' lang="es" translate="no">'+escHtml(o.titulo)+'</h'+nivel+'>'+
    '<p class="x-of-emi">'+marcas.map(m=>'<b>'+m+'</b> · ').join('')+'<span translate="no" lang="es">'+escHtml(o.plataformaNombre)+'</span>'+(imagen&&imagen.lugar?' · '+lugarTarjetaHtml(imagen.lugar):'')+'</p>'+
    (revision?'<p class="x-of-alerta">'+escHtml(revision)+'</p>':'')+
    (bloqueo?'<p class="x-of-alerta"><b>Importante</b> · <span lang="es" translate="no">'+escHtml(textoLocal(bloqueo.texto))+'</span></p>':'')+
-   '<ul class="x-of-datos">'+(vencida?'':'<li>'+(desde?'<b>Desde '+escHtml(minimo)+'</b>':conCifra?'<b>'+escHtml(minimo)+'</b>':'<b>'+(minimo==='Sin confirmar'?'Mínimo sin confirmar':escHtml(minimo))+'</b>')+'</li>'+
-    '<li><b>'+escHtml(costeCortoInicio(resumen,o))+'</b></li>')+(f?'<li><span>rev.</span> <b><time datetime="'+escHtml(f.fecha)+'">'+escHtml(fechaES(f.fecha).replace(/\d\d(\d\d)$/,'$1'))+'</time></b></li>':'')+'</ul></div>'+
+   (linea?'<ul class="x-of-datos">'+linea+'</ul>':'')+
+   '<p class="x-of-chips"><span class="x-osc x-osc-est x-est x-est-'+pais+'"><span>'+escHtml(ETIQUETAS_PAIS[pais]||'Sin confirmar')+'</span></span>'+(f?'<span class="x-osc x-osc-f"><span>rev.</span> <b><time datetime="'+escHtml(f.fecha)+'">'+escHtml(fechaES(f.fecha).replace(/\d\d(\d\d)$/,'$1'))+'</time></b></span>':'')+'</p></div>'+
   '<div class="x-of-bot"><a class="x-b2" href="'+escHtml(rutaFichaOferta(o))+'" data-ficha-oferta="'+escHtml(o.slug)+'" aria-label="Ver ficha de '+escHtml(o.titulo)+'">Ver ficha</a>'+botonGuardarOferta(o)+botonCompararOferta(o)+'</div>'+
  '</article>';
 }
@@ -7168,7 +7262,8 @@ const Movil = (function(){
   const empresas=Favoritos.lista('empresas'),ofertas=Favoritos.lista('ofertas');
   const total=Favoritos.total();
   const n=(id,v)=>{const x=document.getElementById(id);if(x)x.textContent=String(v);};
-  n('movilGuardadosTotal',total);n('perfilEmpresasN',empresas.length);
+  n('movilGuardadosTotal',total);n('perfilEmpresasN',empresas.length);n('pfGuardadas',ofertas.length);n('pfPlataformas',empresas.length);
+  if(typeof ofertasCatalogoInicio==='function')n('pfDisponibles',inicioSinCifras()?'–':ofertasCatalogoInicio().filter(o=>o.coleccion==='principales'&&estadoListaPais(o)==='disponible').length);
   n('perfilGuardadosTxt',ofertas.length?ofertas.length+(ofertas.length===1?' oferta en tu lista':' ofertas en tu lista'):'Aún no has guardado ninguna oferta');
   n('guardadosSub',ofertas.length?ofertas.length+(ofertas.length===1?' oferta guardada, con su estado en tu país.':' ofertas guardadas, con su estado en tu país.'):'Las ofertas que guardes, con su estado para tu país siempre a la vista.');
   /* El globo de Perfil: solo los avisos sin leer (12/11/2026). */
@@ -7203,6 +7298,9 @@ const Movil = (function(){
     return tarjetaOfertaLocal(o);
    }).join('');
   }
+  /* «Para empezar hoy» (versión 22): tres de las que se ven primero en Inicio, mientras no haya nada guardado. */
+  const empezar=document.getElementById('guardadosEmpezar'),empezarL=document.getElementById('guardadosEmpezarLista');
+  if(empezar&&empezarL){const l=ofertas.length||typeof ofertasInicio!=='function'||inicioSinCifras()?[]:ofertasInicio(3);empezar.hidden=!l.length;empezarL.innerHTML=l.map(o=>tarjetaOfertaLocal(o,{nivel:4})).join('');}
   const comparar=document.getElementById('perfilComparar');
   if(comparar){
    const vivas=ofertas.filter(slug=>typeof ofertaDetalleLocalPorSlug==='function'&&ofertaDetalleLocalPorSlug(slug)).slice(0,3);

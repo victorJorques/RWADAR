@@ -135,11 +135,13 @@ const PREGUNTAS_MAS = Object.freeze([
 
 const archivoDe = ruta => ruta.slice(1) + 'index.html';
 const RUTAS = Object.freeze([
-  ...GUIAS.map(g => g.ruta), ...INSTITUCIONALES.map(g => g.ruta), '/guias/', '/preguntas/', '/comparar/',
+  ...GUIAS.map(g => g.ruta), ...INSTITUCIONALES.map(g => g.ruta), '/guias/', '/preguntas/', '/comparar/', '/calculadora/',
   '/espana/', ...ESPANA.map(e => e.ruta), ...PAISES.map(p => p.ruta), '/paises/',
 ]);
 const PAGINA_EN = 'en/tokenised-assets-by-country/index.html';
 const DATOS_COMPARAR = 'datos/comparar.json';
+const importeYAnios = id => '<label class="comparar-campo coste-campo"><span>Importe <output id="' + id + 'ImporteTxt" for="' + id + 'Importe">1.000 €</output></span><input type="range" id="' + id + 'Importe" min="0" max="8" step="1" value="3"></label>' +
+  '<label class="comparar-campo coste-campo"><span>Años <output id="' + id + 'AniosTxt" for="' + id + 'Anios">3</output></span><input type="range" id="' + id + 'Anios" min="1" max="10" step="1" value="3"></label>';
 const PAGINAS = Object.freeze(RUTAS.map(archivoDe));
 
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -316,19 +318,29 @@ function construirPaginas(catalogo, { pagina, resumenOferta, TRANSPARENCIA, DISP
     return { slug: o.slug, titulo: o.titulo, plataforma: o.plataformaNombre, categoria: nombreCategoria(o.categoria), coleccion: o.coleccion, url: o.url, revisada: o.verificadaEl,
       caduca: new Date(Date.parse(o.verificadaEl + 'T00:00:00Z') + (o.vigenciaDias || 15) * 864e5).toISOString().slice(0, 10),
       adquiere: breve(adquiere && adquiere[1]), minimo: t.minimoCorto || '', salida: t.salidaCorta || '',
-      costes: r.costes && !/no documentados|Confirma/i.test(r.costes.texto) ? breve(r.costes.texto.replace(/^(?:Comisi(?:ones|ón)|Costes)[^:]{0,40}: /, ''), 190) : '', custodia: breve(primera(o, /^(custodia|depositario)/i)),
+      costes: r.costes && !/no documentados|Confirma/i.test(r.costes.texto) ? breve(r.costes.texto.replace(/^(?:Comisi(?:ones|ón)|Costes)[^:]{0,40}: /, ''), 190) : '', coste: require('./rwadar-movil/lib/ficha-editorial').costePartes(o, r) || undefined, custodia: breve(primera(o, /^(custodia|depositario)/i)),
       supervision: t.supervisada ? breve(t.supervisada.motivo, 200) : '',
       documentacion: { disponibilidad: d.disponibilidad || null } };
   });
   salidas.set(DATOS_COMPARAR, JSON.stringify({ revision: catalogo.revision, ofertas: datos }) + '\n');
   poner('/comparar/', { titulo: 'Compara hasta tres ofertas', seo: 'Comparador de ofertas tokenizadas', revision: catalogo.revision, descripcion: 'Pon hasta tres ofertas tokenizadas lado a lado: si puedes contratarlas desde tu país, mínimo, costes, salida, custodia y supervisión. Sin registro.',
-    scripts: ['assets/disponibilidad-pais-20261127.js', 'assets/comparar-20261223.js'],
+    scripts: ['assets/disponibilidad-pais-20261127.js', 'assets/ficha-editorial-20261022.js', 'assets/comparar-20261223.js'],
     contenido: '<p class="intro">Elige dos o tres ofertas y tu país de residencia. Se ve lo mismo de cada una, y lo que no hemos podido comprobar pone «Sin confirmar».</p>' +
       '<div id="comparar" class="comparar" data-datos="/' + DATOS_COMPARAR + '"><form class="comparar-form" id="compararForm"><label class="comparar-campo">Tu país de residencia<select id="compararPais"></select></label>' +
-      [1, 2, 3].map(n => '<label class="comparar-campo">Oferta ' + n + (n === 3 ? ' (opcional)' : '') + '<select id="compararO' + n + '"><option value="">Elige una oferta</option></select></label>').join('') + '</form>' +
+      [1, 2, 3].map(n => '<label class="comparar-campo">Oferta ' + n + (n === 3 ? ' (opcional)' : '') + '<select id="compararO' + n + '"><option value="">Elige una oferta</option></select></label>').join('') + importeYAnios('comparar') + '</form>' +
       '<p class="comparar-estado" id="compararEstado" role="status">Cargando las ofertas…</p><div id="compararTabla"></div>' +
       '<p class="comparar-acciones" id="compararAcciones" hidden><button type="button" class="boton" id="compararCopiar">Copiar el enlace de esta comparación</button></p></div>' +
       '<noscript><p>El comparador necesita JavaScript. Sin él, puedes abrir <a href="/ofertas/">las fichas de las ofertas</a> una a una.</p></noscript>' + pie });
+  /* La calculadora de coste (25/12/2026, versión 22 del prototipo de Víctor): los mismos datos que el comparador. */
+  poner('/calculadora/', { titulo: 'Lo que te cuesta, en euros', seo: 'Calculadora de costes de ofertas tokenizadas', revision: catalogo.revision, descripcion: 'Pon tu importe y tus años y mira cuánto cuesta cada oferta tokenizada que publica sus comisiones: al entrar, cada año y al salir. Sin registro.',
+    scripts: ['assets/disponibilidad-pais-20261127.js', 'assets/ficha-editorial-20261022.js', 'assets/coste-20261225.js'],
+    contenido: '<p class="intro">Pon tu importe y tus años. Sumamos lo que publica la fuente de cada oferta: al entrar, cada año y al salir. Lo que no publica pone «Sin confirmar» y no cuenta como cero.</p>' +
+      '<div id="coste" class="comparar coste" data-datos="/' + DATOS_COMPARAR + '"><form class="comparar-form coste-form" id="costeForm">' + importeYAnios('coste') +
+      '<label class="comparar-campo">Tu país de residencia<select id="costePais"></select></label></form>' +
+      '<p class="comparar-estado" id="costeEstado" role="status">Cargando las ofertas…</p><div id="costeLista"></div></div>' +
+      '<p class="nota">Es una cuenta sencilla sobre lo que pones: no supone que tu inversión suba o baje, ni incluye impuestos o el coste de la red. Donde la fuente da un tope, contamos el tope. No es una recomendación.</p>' +
+      '<p><a href="/comparar/">Compara hasta tres ofertas</a> · <a href="/#calculadora">Calcula lo que cobrarías</a></p>' +
+      '<noscript><p>La calculadora necesita JavaScript. Sin él, el coste de cada oferta está en <a href="/ofertas/">su ficha</a>.</p></noscript>' + pie });
   return salidas;
 }
 

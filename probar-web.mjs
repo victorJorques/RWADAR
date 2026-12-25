@@ -1558,17 +1558,17 @@ const panelGuardadosHTML = panelHTML('movilPanelGuardados');
 // páginas (en el pie) y la historia en seis capítulos, sus fuentes y la nota legal completa van en /aprende/.
 const aprendeHTML = lee('aprende/index.html');
 {
-  const orden = ['id="iniTira"', 'id="relPortada"', 'id="inicioRadar"', 'id="ntLista"', 'id="relNuevas"', 'class="x-pasos"', 'id="iniRedes"', 'id="mercado"', 'id="calculadora"'].map(x => panelInicioHTML.indexOf(x));
+  const orden = ['id="relPortada"', 'id="iniHoy"', 'id="iniTira"', 'id="iniCats"', 'id="iniBrief"', 'id="iniSemana"', 'id="inicioRadar"', 'id="iniHerr"', 'id="mercado"', 'id="relNuevas"', 'id="ntLista"', 'id="iniAcademy"', 'id="iniPlat"', 'id="iniRedes"', 'id="calculadora"'].map(x => panelInicioHTML.indexOf(x));
   const aCalc = panelInicioHTML.indexOf('id="calculadora"');
   const inicioSinCalc = panelInicioHTML.slice(0, aCalc);
-  prueba('Inicio sigue el prototipo: franja, cabecera con radar, noticias, ofertas de tu país, tres pasos, redes y, plegados, mercado y calculadora; sin buscador',
+  prueba('Inicio sigue el prototipo (versión 22): portada, lo último, categorías, briefing, semana, radar, herramientas, mercado, ofertas de tu país, noticias, Academy, plataformas, redes y la calculadora plegada; sin buscador',
     orden.every((x, i) => x > 0 && (i === 0 || x > orden[i - 1])) &&
-    ['href="/mercado/#noticias"', 'href="/#emisiones"', 'href="/#tool"', 'href="/mercado/#tokenizacion"'].every(x => panelInicioHTML.includes(x)) &&
+    ['href="/mercado/#noticias"', 'href="/#emisiones"', 'href="/#tool"', 'href="/mercado/#tokenizacion"', 'href="/comparar/"', 'href="/calculadora/"', 'href="/academy/"'].every(x => panelInicioHTML.includes(x)) &&
     // El país va en el botón y en el título de las ofertas; cambia con el que se elige arriba.
-    /<a class="x-b" href="\/#emisiones" data-movil-ir="emisiones"><span><span>Explorar ofertas en<\/span> <span data-pais-nombre>España<\/span><\/span><\/a>/.test(panelInicioHTML) &&
-    /<span id="relNuevasTxt">Disponibles ahora en<\/span> <span data-pais-nombre>España<\/span>/.test(panelInicioHTML) &&
+    /href="\/#emisiones" data-movil-ir="emisiones">(?:<span>)?Explorar ofertas/.test(panelInicioHTML) && /id="iniHoyRot"/.test(panelInicioHTML) &&
+    /<span id="relNuevasTxt">Para ti en<\/span> <span data-pais-nombre>España<\/span>/.test(panelInicioHTML) &&
     /<span>Ver todas las ofertas<\/span>/.test(panelInicioHTML) &&
-    ['mercado', 'calculadora'].every(id => new RegExp(`<details class="x-plegable[^"]*" id="${id}"(?![^>]*\\sopen)`).test(panelInicioHTML)) &&
+    ['calculadora'].every(id => new RegExp(`<details class="x-plegable[^"]*" id="${id}"(?![^>]*\\sopen)`).test(panelInicioHTML)) &&
     !/<(?:textarea|input|form|select)\b/i.test(inicioSinCalc) && !/<(?:textarea|form|select)\b/i.test(panelInicioHTML) && !/<footer\b/.test(panelInicioHTML) &&
     /<section class="movil-menu-grupo" id="perfilComunidad"[^>]*\shidden>/.test(panelPerfilHTML));
   prueba('Inicio no repite: sin capítulos, sin escaparate aparte, un solo titular principal y un solo aviso de riesgo',
@@ -1668,7 +1668,7 @@ const aprendeHTML = lee('aprende/index.html');
     /DE_PLATAFORMAS\.has\(h\)\)return 'plataformas'/.test(codigoShellMovil)&&
     /const s=seccionDeHash\(\);verEnBuscar\(s==='plataformas'\?s:'ofertas'\);/.test(codigoShellMovil)&&
     /if\(s==='ofertas'\|\|s==='plataformas'\)\{verEnBuscar\(s\);cambiar\('buscar',opciones\);\}/.test(codigoShellMovil)&&
-    /closest\('\[data-perfil-oferta\]'\)/.test(codigoShellMovil)&&/Movil\.ir\('emisiones',r\)/.test(js));
+    /closest\('\[data-perfil-oferta\]'\)/.test(codigoShellMovil)&&/Movil\.ir\('emisiones',cat\)/.test(js));
   prueba('Inicio: sin style= ni on…= y quieto con «reducir movimiento»',
     !/<[^>]*\s(?:style|on[a-z]+)\s*=/i.test(panelInicioHTML)&&
     !/\.rel-anim/.test(css)&&/\.rel-progreso\{transition:none!important\}/.test(css)&&/\.panel\[inert\]\{box-shadow:none\}/.test(css));
@@ -1945,14 +1945,14 @@ prueba('HTML conserva sus recursos con huella sin depender de un precache del wo
 {
   const tk = require('./rwadar-movil/lib/tokenizacion.js');
   const mercadoHTML = lee('mercado/index.html');
-  const a1 = html.indexOf('<details class="x-plegable" id="mercado">'), bloque = html.slice(a1, html.indexOf('</details>', a1));
+  const a1 = html.search(/<section class="x-caja x-mk" id="mercado"/), bloque = html.slice(a1, html.indexOf('</section>', a1));
   const n1 = html.indexOf('<section class="x-sec" id="noticias"'), bloqueNt = html.slice(n1, html.indexOf('</section>', n1));
-  prueba('Inicio lleva las noticias antes de las ofertas y el mercado plegado al final, cada uno con su enlace a /mercado/; el HTML no trae cifras',
-    n1 > html.indexOf('id="relPortada"') && n1 < html.indexOf('id="relNuevas"') && a1 > html.indexOf('id="iniRedes"') && !html.includes('data-tokenizacion') &&
-    bloque.includes('<h2 id="mkTit">Mercado de activos tokenizados</h2>') && /<div class="mk mk--inicio" data-mercado="inicio">/.test(bloque) &&
-    /<a class="x-enl" href="\/mercado\/#tokenizacion"><span>Ver el gráfico entero<\/span>/.test(bloque) &&
+  prueba('Inicio lleva el mercado a la vista antes de las ofertas y las noticias después, cada uno con su enlace a /mercado/; el HTML no trae cifras',
+    n1 > html.indexOf('id="relPortada"') && n1 > html.indexOf('id="relNuevas"') && a1 > html.indexOf('id="iniHerr"') && a1 < html.indexOf('id="relNuevas"') && !html.includes('data-tokenizacion') &&
+    bloque.includes('id="mkTit">Mercado de activos tokenizados</h2>') && /<div class="mk mk--inicio" data-mercado="inicio">/.test(bloque) &&
+    /id="iniMercado" href="\/mercado\/#tokenizacion"/.test(html) &&
     /data-noticias="portada"/.test(bloqueNt) && bloqueNt.includes('<ul class="x-nt x-nt--inicio" id="ntLista" aria-labelledby="ntTit" hidden></ul>') &&
-    /<a class="x-enl" href="\/mercado\/#noticias"><span>Todas las noticias<\/span>/.test(bloqueNt) &&
+    /<a class="x-b2 x-mini" href="\/mercado\/#noticias"><span>Todas las noticias<\/span>/.test(bloqueNt) &&
     [bloque, bloqueNt].every(b => !/\d/.test(b.replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, ''))) &&
     /<script src="\/assets\/mercado-20261111\.js" defer><\/script>/.test(html) && !/tokenizacion-20261110\.(js|css)/.test(html));
   const a2 = mercadoHTML.indexOf('<section class="mk mk--completo x-sec" id="tokenizacion"'), seccionMercado = mercadoHTML.slice(a2, mercadoHTML.indexOf('</section>', a2));
@@ -2019,8 +2019,8 @@ prueba('HTML conserva sus recursos con huella sin depender de un precache del wo
   // Prototipo de Víctor (23/12/2026): en Inicio, cuatro noticias (las pinta el script); todas y su detalle, en /mercado/.
   const mercadoNt = lee('mercado/index.html');
   const enLista = mercadoNt.slice(mercadoNt.indexOf('<section id="noticias"'), mercadoNt.indexOf('</section>', mercadoNt.indexOf('<section id="noticias"')));
-  prueba('las noticias van en Inicio antes de las ofertas, y el HTML no trae ninguna',
-    nt.EN_INICIO === 4 && panelInicioHTML.indexOf('id="ntLista"') > 0 && panelInicioHTML.indexOf('id="ntLista"') < panelInicioHTML.indexOf('id="relNuevas"') && !/ntDialogo/.test(panelInicioHTML) &&
+  prueba('las noticias van en Inicio después de las ofertas, y el HTML no trae ninguna',
+    nt.EN_INICIO === 4 && panelInicioHTML.indexOf('id="ntLista"') > 0 && panelInicioHTML.indexOf('id="ntLista"') > panelInicioHTML.indexOf('id="relNuevas"') && !/ntDialogo/.test(panelInicioHTML) &&
     panelInicioHTML.includes('<p class="nt-nota" id="ntNota" hidden>Imágenes ilustrativas, no fotos de la noticia.</p>') &&
     datosNt.noticias.every(n => !html.includes(n.titulo)));
   const scriptNt = lee('assets/noticias-sector-20261110.js');
@@ -2617,7 +2617,7 @@ for(const [nombre,alterar] of [
   prueba('los filtros, los botones de la tarjeta y las fuentes se pueden tocar sin pisarse',
     n(d(cssX,'.x-pil'),/min-height:(\d+)px/)>=36&&n(d(cssX,'.x-chip'),/min-height:(\d+)px/)>=36&&n(d(cssX,'.x-of-bot'),/gap:(\d+)px/)>=6&&
     n(d(cssX,'.x-of-bot .x-b2'),/min-height:(\d+)px/)>=36&&/min-height:44px/.test(en)&&/display:inline-flex/.test(en));
-  const sec=html.slice(html.indexOf('id="emisiones"')),pos=['id="emiTitulo"','id="ofResumen"','data-of-vista="parati"','id="emiFiltros"','id="ofMasBoton"','id="escaparateBusqueda"','id="ofMinimo"','id="emiOrden"','"buscar-vistas"','id="ofActivos"','id="emiLista"'].map(s=>sec.indexOf(s));
+  const sec=html.slice(html.indexOf('id="emisiones"')),pos=['id="emiTitulo"','id="ofResumen"','id="escaparateBusqueda"','data-of-orden="parati"','data-of-vista="parati"','id="emiFiltros"','id="ofMasBoton"','id="ofMinimo"','id="emiOrden"','"buscar-vistas"','id="ofActivos"','id="emiLista"'].map(s=>sec.indexOf(s));
   prueba('Ofertas: el foco sigue el orden de la vista y la barra fija no lo tapa',
     pos.every((x,i)=>x>0&&(!i||x>pos[i-1]))&&/scroll-padding-bottom:calc\(var\(--movil-nav-alto\)/.test(cssMovil)&&!/(?:^|;)order:/.test(d(cssX,'.x-filtros')+d(cssX,'.x-mas')));
   vm.runInContext("emiColeccion='principales';emiCat='Tesoro y fondos';emiBusquedaLocal='';pintarEmisiones()",c);
@@ -2676,7 +2676,7 @@ for(const [nombre,alterar] of [
   const minimoSacada=transparencia.ofertas[sacada].minimoCorto;
   prueba('la tarjeta enseña el estado en tu país, el mínimo, el coste y la fecha de revisión',
     /<span class="x-osc x-osc-est x-est x-est-disponible"><span>Disponible<\/span><\/span>/.test(fila)&&
-    fila.includes('<li><b>Desde '+minimoSacada+'</b></li>')&&(fila.match(/<li>/g)||[]).length===3&&/<li><span>rev\.<\/span> <b><time datetime="\d{4}-\d\d-\d\d">\d\d\/\d\d\/\d\d<\/time>/.test(fila));
+    fila.includes('<li><b>Desde '+minimoSacada+'</b></li>')&&(fila.match(/<li>/g)||[]).length===2&&/<span class="x-osc x-osc-f"><span>rev\.<\/span> <b><time datetime="\d{4}-\d\d-\d\d">\d\d\/\d\d\/\d\d<\/time>/.test(fila));
   probarTarjetaYComparador({ c, prueba });
   await probarTarjetaEnIngles({ c, prueba });
   // El aviso crítico nunca se resume ni se esconde en el móvil.
@@ -2696,9 +2696,9 @@ for(const [nombre,alterar] of [
   const minimos=emi.filter(o=>['1 €','1 USD'].includes(transparencia.ofertas[o.slug]?.minimoCorto));
   const dispEs=Number(vm.runInContext("EMI.filter(o=>o.coleccion==='principales'&&estadoListaPais(o)==='disponible').length",c));
   prueba('Inicio calcula sus cifras, mínimos y vigencia del catálogo, sin números escritos en el HTML',
-    cifras.includes('<li><b>'+n[0]+'</b> <span>ofertas</span></li>')&&cifras.includes('<li><b>'+n[1]+'</b> <span>plataformas</span></li>')&&
-    cifras.includes('<li class="si"><b>'+dispEs+'</b> <span><span>'+(dispEs===1?'disponible en':'disponibles en')+'</span> <span>España</span></span></li>')&&
-    (cifras.match(/<li\b/g)||[]).length===3&&/^<span>revisado<\/span> <time datetime="\d{4}-\d\d-\d\d">/.test(p.obtiene('iniRadarFecha').innerHTML)&&ci.minimos===minimos.length&&ci.usd===minimos.filter(o=>/USD/.test(transparencia.ofertas[o.slug].minimoCorto)).length&&
+    cifras.includes('<li><b>'+n[0]+'</b> <span>ofertas en el radar</span></li>')&&cifras.includes('<li><b>'+n[1]+'</b> <span>plataformas revisadas</span></li>')&&
+    texto(p.obtiene('iniParaTi').innerHTML||p.obtiene('iniParaTi').textContent).includes(String(dispEs))&&
+    (cifras.match(/<li\b/g)||[]).length===2&&/^<span>revisado<\/span> <time datetime="\d{4}-\d\d-\d\d">/.test(p.obtiene('iniRadarFecha').innerHTML)&&ci.minimos===minimos.length&&ci.usd===minimos.filter(o=>/USD/.test(transparencia.ofertas[o.slug].minimoCorto)).length&&
     pl('Ver las {ofertas} ofertas',false)==='Ver las '+n[0]+' ofertas'&&pl('See the {plataformas} platforms',true)==='See the '+n[1]+' platforms'&&
     /^Catálogo revisado el \d\d\/\d\d\/\d{4}\. Próxima revisión: \d\d\/\d\d\/\d{4}\.$/.test(pl('Catálogo revisado el {revisado}. Próxima revisión: {hasta}.',false))&&
     // Las frases con cifra ya no viven en Inicio: la cifra de ofertas sale una sola vez, en las cifras.
@@ -2730,17 +2730,17 @@ for(const [nombre,alterar] of [
   const conAltas=carrusel(),grado={disponible:0,con_requisitos:1,sin_confirmar:2,no_disponible:3};
   const estadosIni=JSON.parse(vm.runInContext("JSON.stringify(ofertasInicio().map(o=>estadoTextoPais(o,resumenEditorialOferta(o))))",c)),tiposIni=conAltas.map(slug=>emi.find(x=>x.slug===slug).categoria);
   const destIni=vm.runInContext("(ofertaDestacadaLocal()||{}).slug||''",c);
-  prueba('Inicio: tres ofertas como mucho para España, de Principales, por disponibilidad y una por tipo de activo',
-    conAltas.length===3&&new Set(tiposIni).size===3&&(!destIni||conAltas[0]===destIni)&&
+  prueba('Inicio: cuatro ofertas como mucho para España, de Principales, por disponibilidad y una por tipo de activo',
+    conAltas.length===4&&new Set(tiposIni).size===4&&(!destIni||conAltas[0]===destIni)&&
     conAltas.every(slug=>emi.find(x=>x.slug===slug).coleccion==='principales')&&!estadosIni.includes('no_disponible')&&
     estadosIni.slice(destIni?1:0).every((e,i,l)=>!i||grado[l[i-1]]<=grado[e])&&!p.obtiene('relNuevas').hidden&&
     JSON.parse(vm.runInContext("JSON.stringify(ofertasInicio(1).map(o=>o.slug))",c)).length===1&&
-    /id="relPortada"[\s\S]*id="relNuevas"[\s\S]*id="mercado"/.test(panelInicioHTML));
+    /id="relPortada"[\s\S]*id="mercado"[\s\S]*id="relNuevas"/.test(panelInicioHTML));
   // 21/11/2026, orden de Víctor («lo que más actualizado esté, si la documentación la hemos actualizado o hemos añadido
   // la ficha»): cada tarjeta lleva su fecha más reciente (desde el 23/12/2026, «rev. dd/mm/aa»): «Añadida el» (alta), «Verificada el» (catálogo, solo
   // si la revisión pudo verificarla) o «Actualizada el» (documentación); a igual fecha, en ese orden.
   {
-    const fechas=[...p.obtiene('relNuevasLista').innerHTML.matchAll(/<li><span>rev\.<\/span> <b><time datetime="([^"]+)">([^<]+)<\/time><\/b><\/li>/g)].map(m=>[m[1],m[2]]);
+    const fechas=[...p.obtiene('relNuevasLista').innerHTML.matchAll(/<span>rev\.<\/span> <b><time datetime="([^"]+)">([^<]+)<\/time><\/b>/g)].map(m=>[m[1],m[2]]);
     // Lo esperado, con los datos de cada oferta (con el catálogo del 20/11, las seis salen «Verificada el 20/11/2026»).
     const esperadas=conAltas.map(slug=>{const o=emi.find(x=>x.slug===slug);let m=null;
       for(const [e,f] of [['Añadida el',altaIni(o)],['Verificada el',o.estadoRevision==='actual'?o.verificadaEl:''],['Actualizada el',o.documentacion?.revisadaEl||'']])
@@ -2783,8 +2783,8 @@ for(const [nombre,alterar] of [
   const cajasDe=h=>[...h.matchAll(/<div class="x-of-img">([\s\S]*?)<\/div>/g)].map(m=>m[1]);
   const cajasFila=cajasDe(lista),cajasInicio=cajasDe(p.obtiene('relNuevasLista').innerHTML);
   const cajaDetalle=(detalle.match(/<div class="escaparate-dialogo-imagen">([\s\S]*?)<\/div>/)||['',''])[1];
-  prueba('sobre la foto solo van tipo, estado y mínimo, y la línea «Imágenes ilustrativas…» está presente',
-    cajasFila.length>0&&cajasInicio.length>0&&[...cajasFila,...cajasInicio].every(h=>/^<img [^>]*alt="Ilustración editorial[^"]*"[^>]*loading="lazy" decoding="async"[^>]*><span class="x-osc x-osc-cat"><span>[^<]+<\/span><\/span><span class="x-osc x-osc-est x-est x-est-[a-z_]+"><span>[^<]+<\/span><\/span>(?:<span class="x-osc x-osc-min" aria-hidden="true"><b>[^<]+<\/b><\/span>)?$/.test(h))&&
+  prueba('sobre la foto no va nada encima (tipo, estado y fecha, al lado), y la línea «Imágenes ilustrativas…» está presente',
+    cajasFila.length>0&&cajasInicio.length>0&&[...cajasFila,...cajasInicio].every(h=>/^<img [^>]*alt="Ilustración editorial[^"]*"[^>]*loading="lazy" decoding="async"[^>]*>$/.test(h))&&
     /^<img [^>]*alt="Ilustración editorial[^"]*"[^>]*>$/.test(cajaDetalle)&&
     detalle.includes('<p class="nota-ilustrativa">Imágenes ilustrativas, no fotos del activo</p>')&&
     !/Ilustración(?: editorial)?<\/span>/.test(p.obtiene('grid').innerHTML+lista)&&
@@ -2918,7 +2918,7 @@ for (const vacia of ['plataformas','ofertas']) {
     vm.runInContext('!CATALOGO_EMBEBIDO_BLOQUEADO&&P.length===P[0].plataformas_esperadas&&EMI.length===EMI[0].ofertas_esperadas',c));
 }
 prueba('las etiquetas públicas de ordenación describen los comparadores documentales reales',
-  /<select id="emiOrden">\s*<option value="parati" selected>Recomendado para ti<\/option><option value="min">Mínimo más bajo<\/option><option value="revision">Revisión más reciente<\/option><option value="nuevas">Más nuevas primero<\/option><option value="az">/.test(html) &&
+  /<select id="emiOrden">\s*<option value="parati" selected>Recomendado para ti<\/option><option value="min">Mínimo más bajo<\/option><option value="coste">Menor coste publicado<\/option><option value="revision">Revisión más reciente<\/option><option value="nuevas">Más nuevas primero<\/option><option value="az">/.test(html) &&
   !/Lo que cierra antes|Más avanzada/.test(html));
 prueba('el publicador usa ComSpec en Windows y evita el EINVAL de ejecutar npx.cmd directamente',
   /process\.env\.ComSpec \|\| 'cmd\.exe'/.test(publicador) &&
@@ -3157,11 +3157,11 @@ prueba('el cliente activa el catálogo solo en loopback y bloquea las APIs remot
       todosBotones.every(b => atributoHTML(b[1], 'type') === 'button' && atributoHTML(b[1], 'aria-pressed') === 'false'));
     prueba(`tarjeta ${caso.nombre}: fixture válido y documento largo aceptado`, render.valida && render.docValida);
     // Tarjeta del prototipo de Víctor (23/12/2026): foto con sus etiquetas, título, emisor, aviso, datos y botones.
-    const orden = ['class="x-of-img"', 'x-osc-cat', 'x-osc-est', 'class="x-of-txt"', '<h3 ', 'class="x-of-emi"', 'class="x-of-datos"', 'class="x-of-bot"'].map(x => tarjeta.indexOf(x));
+    const orden = ['class="x-of-img"', 'class="x-of-txt"', 'class="x-of-cat"', '<h3 ', 'class="x-of-emi"', 'class="x-of-chips"', 'x-osc-est', 'class="x-of-bot"'].map(x => tarjeta.indexOf(x));
     prueba(`tarjeta ${caso.nombre}: imagen, título, proveedor y datos siguen el orden de lectura`,
       /<img\b[^>]*alt="[^"]+"[^>]*loading="lazy"[^>]*width="\d+"[^>]*height="\d+"/.test(tarjeta) &&
       orden.every((x, k) => x > 0 && (!k || x > orden[k - 1])) && tarjeta.includes('>' + render.titulo + '</h3>') &&
-      tarjeta.slice(orden[5], orden[6]).includes(render.proveedor) && (tarjeta.match(/class="x-of-datos"/g) || []).length === 1 &&
+      tarjeta.slice(orden[4], orden[5]).includes(render.proveedor) && (tarjeta.match(/class="x-of-chips"/g) || []).length === 1 &&
       // País de residencia (27/11/2026): si la oferta no se ofrece allí, «No disponible», nunca «Sin confirmar».
       (!caso.espana || new RegExp('x-osc-est x-est x-est-no_disponible"><span>' + caso.espana + '<').test(tarjeta) && !tarjeta.includes('Sin confirmar')));
     prueba(`tarjeta ${caso.nombre}: no contiene documento, descripción, métricas auxiliares ni enlaces externos`,
@@ -3178,7 +3178,7 @@ prueba('el cliente activa el catálogo solo en loopback y bloquea las APIs remot
     prueba(`tarjeta ${caso.nombre}: un único enlace a su ficha con nombre accesible y, si las cifras vencieron, solo la fecha de revisión`,
       verFicha.length === 1 && atributoHTML(verFicha[0][1], 'data-ficha-oferta') === oferta.slug && verFicha[0][2] === 'Ver ficha' &&
       atributoHTML(verFicha[0][1], 'aria-label') === 'Ver ficha de ' + render.titulo &&
-      (tarjeta.match(/<time\b/g) || []).length === 1 && (!vencida || /<ul class="x-of-datos"><li><span>rev\.<\/span> <b><time [^>]*>[^<]+<\/time><\/b><\/li><\/ul>/.test(tarjeta) && !/x-osc-min/.test(tarjeta)));
+      (tarjeta.match(/<time\b/g) || []).length === 1 && (!vencida || /<span class="x-osc x-osc-f"><span>rev\.<\/span> <b><time [^>]*>[^<]+<\/time><\/b><\/span>/.test(tarjeta) && !/x-of-datos/.test(tarjeta)));
     prueba(`tarjeta y ficha ${caso.nombre}: cifras y contexto van completos al detalle y no reviven si caducan`,
       !tarjeta.includes(literal) && !tarjeta.includes(unidad) && !/6,50 %|100 EUR/.test(tarjeta) &&
       (render.vigente ? detalle.includes(render.referencia) : !detalle.includes(literal) && !detalle.includes(unidad)));

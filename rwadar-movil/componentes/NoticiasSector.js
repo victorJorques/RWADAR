@@ -384,9 +384,9 @@ export default function NoticiasSector({ onAbrirEnlace, cargar = cargarNoticias,
 
 const e = StyleSheet.create({
   inicioLista: { marginTop: 14, gap: 12 },
-  inicio: { flexDirection: 'row', borderRadius: R.l, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1, overflow: 'hidden' },
-  inicioFoto: { width: '31%', minHeight: 128 },
-  inicioTexto: { flex: 1, minWidth: 0, padding: 12, gap: 5 },
+  inicio: { flexDirection: 'row', alignItems: 'flex-start', gap: 13, padding: 12, borderRadius: 24, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1, overflow: 'hidden' },
+  inicioFoto: { width: 84, height: 100, borderRadius: 16 },
+  inicioTexto: { flex: 1, minWidth: 0, gap: 5 },
   inicioAnteFila: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: 8, rowGap: 4 },
   inicioAnte: { flexShrink: 1, fontFamily: F.semi, fontSize: 11, lineHeight: 15, letterSpacing: 0.7, textTransform: 'uppercase' },
   inicioTit: { fontFamily: F.negrita, fontSize: 16, lineHeight: 21, letterSpacing: -0.2, color: C.tx },

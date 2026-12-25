@@ -104,7 +104,7 @@ test('el índice y la portada enseñan todas las lecciones y un recuadro que dic
 // Revisión del 08/11/2026 (hallazgos 4, 5 y 6).
 test('el índice abre con la ruta gratuita y las rutas, y pone el candado justo detrás, con los saltos de nivel dentro y el tutorial 3D detrás', () => {
   const { resto, ini } = partesCandado(indice);
-  const iniCab = indice.indexOf('<header class="ac-portada-cab x-cab">'), finCab = indice.indexOf('</header>', iniCab);
+  const iniCab = indice.indexOf('<header class="ac-portada-cab x-cab ac-hero">'), finCab = indice.indexOf('</header>', iniCab);
   const cabecera = indice.slice(iniCab, finCab);
   // Entre la cabecera y el candado, solo la ruta gratuita y las tres rutas (prototipo de Víctor, 23/12/2026).
   assert.deepEqual([...indice.slice(finCab, ini).matchAll(/<section[^>]*>/g)].map(m => m[0]),
@@ -129,7 +129,7 @@ test('el índice abre con la ruta gratuita y las rutas, y pone el candado justo 
   // Con "publico", todo como antes: tutorial y saltos en la cabecera, sin marcas.
   const academy = academyMod.cargarAcademy();
   const publico = academyMod.construirSalidas({ ...academy, acceso: 'publico' }).get(path.join(SITIO, 'academy', 'index.html'));
-  const cabPublico = publico.slice(publico.indexOf('<header class="ac-portada-cab x-cab">'), publico.indexOf('</header>', publico.indexOf('<header class="ac-portada-cab x-cab">')));
+  const cabPublico = publico.slice(publico.indexOf('<header class="ac-portada-cab x-cab ac-hero">'), publico.indexOf('</header>', publico.indexOf('<header class="ac-portada-cab x-cab ac-hero">')));
   assert.ok(cabPublico.includes('<ol class="ac-saltos" aria-label="Niveles">') && cabPublico.includes('<section class="ac-extra ac-tutorial"') &&
     cabPublico.indexOf('ac-tutorial') < cabPublico.indexOf('ac-saltos') && !publico.includes('data-academy-sin-cuenta'));
 });
