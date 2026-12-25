@@ -91,6 +91,9 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 
 ## 7. Publicar el catálogo (orden fijo)
 
+- **Antes de sellar, `node rwadar-app/sincronizar.js`, aunque el catálogo no cambie** (25/12): si una ficha venció la víspera, la base la da sin
+  cifras, el árbol queda sucio y «Publicar web» se para.
+
 1. Cerrojo de las noticias: crear la rama `claude/cerrojo-ciclo-<fecha>`.
 2. Entrega en `rwadar-app/data/verificaciones/<fecha>-v2/`: `preparar-entrega.mjs` y `comprobar-entrega.mjs` (PGlite).
    - `comprobar-entrega.mjs` lleva en `LOTES` la entrega anterior y en `MIGRACIONES_TRAS_LOTE` sus migraciones.

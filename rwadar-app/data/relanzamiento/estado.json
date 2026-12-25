@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Interfaz del 25/12/2026 (versión 22 del prototipo) en la web y la app: Inicio, tarjetas, radar por anillos y coste en euros. El catálogo no cambia (entrega 2026-12-24).",
+  "nota": "Interfaz del 25/12/2026 (versión 22 del prototipo) en la web y la app, con el catálogo sincronizado: DBS y HashKey, vencidas el 24/12, pendientes de nueva revisión. Entrega 2026-12-24 sin cambios.",
   "revisionAprobada": {
-    "commit": "95d1c8ed5106a1f586b423ae5e3614d767f7ad26",
-    "contenidoSha256": "sha256:85c2b5399cf48a9cb88ad7dfe334959b42f036088ad921d7a69469b77993f247",
+    "commit": "d8ad836edb7e0221451002864018fc82b3877ede",
+    "contenidoSha256": "sha256:7f65f2a33301d29f03a5e81ff59843bc950ca237ce5834386986e251d54df357",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
