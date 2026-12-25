@@ -78,13 +78,15 @@ const LEER = `() => {
   return {
     lang: document.documentElement.lang, limite, diametro: svg.querySelector('circle').getBoundingClientRect().width, svg: rect(svg), ley: rect(ley),
     puntos: puntos.length, fueraDelAro: puntos.filter(([x, y, r]) => Math.hypot(x - 220, y - 220) + r > 198).length,
-    grados: cajas.slice(0, 4).map(c => c.t), sectores: cajas.slice(4).map(c => c.t),
-    tapados: cajas.slice(4).flatMap(c => puntos.filter(q => pisa(c, q)).map(() => c.t)),
+    sectores: cajas.map(c => c.t),
+    // Versión 22 (25/12/2026): el anillo dice lo que consta para el país; dentro, disponible; en medio, con requisitos; fuera, el resto.
+    anillos: radarInicioPuntos.filter(p => { const o = ofertasCatalogoInicio().find(x => x.slug === p.slug), [a, b] = ANILLOS_RADAR[estadoListaPais(o)], d = Math.hypot(p.x - 220, p.y - 220); return d < a - 0.5 || d > b + 0.5; }).length,
+    tapados: cajas.flatMap(c => puntos.filter(q => pisa(c, q)).map(() => c.t)),
     recortados: cajas.filter(c => c.x < 0 || c.y < 0 || c.x + c.w > 440 || c.y + c.h > 440).map(c => c.t),
     animacion: getComputedStyle(document.getElementById('iniRadarCaja'), '::before').animationName,
     pildoras: [...ley.querySelectorAll('li')].map(li => { const b = li.querySelector('button'), n = li.querySelector('b'), q = b.getBoundingClientRect(), d = getComputedStyle(b, '::after');
       return { nombre: b.querySelector('span').textContent, n: n ? n.textContent : null, diana: d.position === 'absolute' ? q.height - parseFloat(d.top) - parseFloat(d.bottom) - 2 : q.height,
-        letra: parseFloat(getComputedStyle(b).fontSize), cNombre: contraste(b.querySelector('span')), cN: n ? contraste(n) : null, dentro: q.left >= 0 && q.right <= innerWidth }; }),
+        letra: parseFloat(getComputedStyle(b).fontSize), cNombre: contraste(b.querySelector('span')), cN: n ? contraste(n) : null, dentro: q.left >= 0 && q.right <= innerWidth || /auto|scroll/.test(getComputedStyle(ley).overflowX) }; }),
     titulo: rect(document.getElementById('inicioPortadaTit')), cta: rect(portada.querySelector('.x-b')),
     fuera: [...portada.querySelectorAll('*')].filter(n => !n.closest('.solo-lector,svg')).filter(n => { const b = n.getBoundingClientRect(); return b.width > 0 && (b.right > innerWidth + 0.5 || b.left < -0.5); }).length,
     anchoDoc: document.documentElement.scrollWidth, anchoVentana: innerWidth,
@@ -127,7 +129,7 @@ function comprobar(m, { ancho, alto, idioma, cifras = true }) {
   assert.equal(m.fueraDelAro, 0, `${donde}: ningún punto fuera del aro`);
   assert.deepEqual(m.tapados, [], `${donde}: ningún rótulo encima de un punto`);
   assert.deepEqual(m.recortados, [], `${donde}: ningún rótulo cortado`);
-  assert.deepEqual(m.grados, ['0°', '90°', '180°', '270°'], `${donde}: los grados`);
+  assert.equal(m.anillos, 0, `${donde}: cada punto en el anillo de su disponibilidad`);
   assert.deepEqual(m.sectores, nombres.map((n, i) => cifras ? `${n} ${cuentas[i]}` : n), `${donde}: el nombre de cada sector`);
   assert.ok(m.diametro >= 220, `${donde}: el radar se ve grande (${m.diametro.toFixed(0)} px)`);
   assert.deepEqual(m.pildoras.map(f => f.nombre), nombres, `${donde}: las categorías, en su orden`);
@@ -184,9 +186,12 @@ test('en Chromium: las píldoras resaltan su categoría, el radar lleva a Oferta
     await pagina.waitForTimeout(500);
     assert.equal(await pildora.getAttribute('aria-pressed'), 'false');
     assert.ok((await opacidades()).every(o => o === 1));
-    // Tocar el radar abre Ofertas; con una categoría elegida, solo las suyas.
-    await pildora.click();
-    await pagina.click('#inicioRadar');
+    // Tocar un punto enseña su oferta debajo, con su ficha; y desde ahí, «Ver {tipo}» abre Ofertas con ese tipo.
+    const punto = await pagina.evaluate(() => { const p = radarInicioPuntos.find(x => x.k === 'Tesoro y fondos' && x.slug !== radarInicioSel), b = document.getElementById('inicioRadar').getBoundingClientRect();
+      return { slug: p.slug, x: b.width * p.x / 440, y: b.height * p.y / 440 }; });
+    await pagina.click('#inicioRadar', { position: { x: punto.x, y: punto.y } });
+    await pagina.waitForFunction(s => document.querySelector('#iniRadarFicha [data-ficha-oferta]')?.dataset.fichaOferta === s, punto.slug, { timeout: 5000 });
+    await pagina.click('#iniRadarFicha [data-ini-cat]');
     await pagina.waitForFunction(() => document.body.dataset.movilPestana === 'buscar', null, { timeout: 5000 });
     assert.deepEqual(await pagina.evaluate(() => [document.body.dataset.movilBuscar, location.hash, emiCat]), ['ofertas', '#emisiones', 'Tesoro y fondos']);
     await pagina.click('#cbAbajo [data-cb-ir=inicio]');

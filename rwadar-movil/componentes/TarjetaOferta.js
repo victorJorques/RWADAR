@@ -10,14 +10,14 @@ import { imagenEditorialOferta } from '../fixtures/imagenes-editoriales';
 import { esNueva, fechaTarjeta } from '../lib/recien-anadidas';
 import { esDestacada } from '../lib/destacadas';
 import { datosCortosOferta, estadoTextoPais, fechaES, noDisponiblePais } from '../lib/transparencia';
-import { C, F, R, T } from '../lib/tema';
+import { C, COLOR_CATEGORIA, F, R, T } from '../lib/tema';
 import { tacto } from '../lib/tacto';
 
 /* ---------------------------------------------------------------------
    La tarjeta de una oferta (23/12/2026), como en la web y en el prototipo:
-   la foto a la izquierda con lo que consta para tu país, el nombre y la
-   plataforma, una línea con «Desde X», el coste y la revisión, y tres
-   botones: «Ver ficha», «Guardar» y «Comparar». Las mismas funciones que la
+   (versión 22, 25/12/2026) la foto a la izquierda y, al lado, el tipo, el
+   nombre, la plataforma, «Desde X» y el coste, lo que consta para tu país y
+   la revisión; el corazón arriba y «Ver ficha» y «Comparar» abajo. Las mismas funciones que la
    ficha dan los datos: aquí no se escribe ninguna cifra.
    --------------------------------------------------------------------- */
 export const ESTADOS_PAIS = Object.freeze({
@@ -54,7 +54,7 @@ export function datosOferta(original, { catalogoCaducado = false, ahora = new Da
 
 function Corazon({ lleno }) {
   return (
-    <Svg width={15} height={15} viewBox="0 0 24 24" fill={lleno ? C.senal : 'none'} stroke={lleno ? C.senal : C.tx2} strokeWidth={2} strokeLinejoin="round" accessible={false}>
+    <Svg width={19} height={19} viewBox="0 0 24 24" fill={lleno ? C.senal : 'none'} stroke={lleno ? C.senal : C.tx} strokeWidth={2} strokeLinejoin="round" accessible={false}>
       <Path d="M12 20S4 15 4 9.3A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8 2.3C20 15 12 20 12 20z" />
     </Svg>
   );
@@ -83,15 +83,12 @@ export default function TarjetaOferta({ oferta, onAbrir, catalogoCaducado = fals
         accessibilityElementsHidden>
         {/* La foto va en un hueco absoluto: así su alto lo manda el texto y nunca estira la tarjeta en el móvil (23/12/2026). */}
         <View style={StyleSheet.absoluteFill}><ImagenOferta oferta={oferta} decorativa estilo={e.imagen} /></View>
-        <View style={e.estado}>
-          <Text noTraducir style={[e.estadoMarca, { color: estado.color }]}>{estado.marca}</Text>
-          <Text style={[e.estadoTxt, { color: estado.color }]}>{estado.texto}</Text>
-        </View>
       </Pressable>
       <View style={e.cuerpo}>
         <Pressable onPress={abrir} style={({ pressed }) => [e.texto, pressed && e.pulsada]} accessibilityRole="button"
           noTraducir idiomaOriginal={idioma === 'en' ? 'en-US' : 'es-ES'} accessibilityLabel={etiqueta}>
-          <Text noTraducir idiomaOriginal="es-ES" style={e.titulo} numberOfLines={3}>{oferta.titulo}</Text>
+          <Text style={[e.cat, { color: COLOR_CATEGORIA[oferta.categoria] || C.senal }, onGuardar && e.conCorazon]}>{oferta.categoria || ''}</Text>
+          <Text noTraducir idiomaOriginal="es-ES" style={[e.titulo, onGuardar && e.conCorazon]} numberOfLines={4}>{oferta.titulo}</Text>
           <Text noTraducir idiomaOriginal="es-ES" style={e.emisor} numberOfLines={2}>
             {marcas.map((m) => <Text key={m} noTraducir style={e.marca}>{`${traducir(m)} · `}</Text>)}
             {[oferta.plataformaNombre, lugar].filter(Boolean).join(' · ')}
@@ -99,21 +96,19 @@ export default function TarjetaOferta({ oferta, onAbrir, catalogoCaducado = fals
           {bloqueo ? <Text noTraducir idiomaOriginal="es-ES" style={e.alerta}><Text style={e.alertaMarca}>Importante</Text>{` · ${bloqueo.texto}`}</Text> : null}
           <View style={e.datos}>
             {datos.map((x) => <Text key={x} style={[e.dato, d.vencida && e.datoVencido]}>{x}</Text>)}
-            {revisada ? <Text noTraducir style={e.revision}>{`${traducir('rev.')} `}<Text noTraducir style={e.dato}>{revisada}</Text></Text> : null}
+          </View>
+          <View style={e.chapas}>
+            <View style={[e.estado, { borderColor: estado.color }]}>
+              <Text noTraducir style={[e.estadoMarca, { color: estado.color }]}>{estado.marca}</Text>
+              <Text style={[e.estadoTxt, { color: estado.color }]}>{estado.texto}</Text>
+            </View>
+            {revisada ? <Text noTraducir style={[e.estado, e.revision]}>{`${traducir('rev.')} `}<Text noTraducir style={e.dato}>{revisada}</Text></Text> : null}
           </View>
         </Pressable>
         <View style={e.botones}>
           <Pressable onPress={abrir} style={({ pressed }) => [e.boton, e.botonFicha, pressed && e.botonPulsado]} accessible={false} importantForAccessibility="no">
             <Text style={[e.botonTxt, e.botonFichaTxt]} numberOfLines={1}>Ver ficha</Text>
           </Pressable>
-          {onGuardar ? (
-            <Pressable onPress={() => onGuardar(oferta)} style={({ pressed }) => [e.boton, guardada && e.botonOn, pressed && e.botonPulsado]}
-              accessibilityRole="button" accessibilityState={{ selected: guardada }} noTraducir idiomaOriginal={idioma === 'en' ? 'en-US' : 'es-ES'}
-              accessibilityLabel={`${traducir(guardada ? 'Quitar de guardadas' : 'Guardar')}: ${oferta.titulo}`}>
-              <Corazon lleno={guardada} />
-              <Text style={[e.botonTxt, guardada && e.botonOnTxt]} numberOfLines={1}>{guardada ? 'Guardada' : 'Guardar'}</Text>
-            </Pressable>
-          ) : null}
           {onComparar ? (
             <Pressable onPress={() => onComparar(oferta)} style={({ pressed }) => [e.boton, comparada && e.botonOn, pressed && e.botonPulsado]}
               accessibilityRole="button" accessibilityState={{ selected: comparada }} noTraducir idiomaOriginal={idioma === 'en' ? 'en-US' : 'es-ES'}
@@ -123,37 +118,47 @@ export default function TarjetaOferta({ oferta, onAbrir, catalogoCaducado = fals
           ) : null}
         </View>
       </View>
+      {onGuardar ? (
+        <Pressable onPress={() => onGuardar(oferta)} style={({ pressed }) => [e.corazon, guardada && e.botonOn, pressed && e.botonPulsado]} hitSlop={4}
+          accessibilityRole="button" accessibilityState={{ selected: guardada }} noTraducir idiomaOriginal={idioma === 'en' ? 'en-US' : 'es-ES'}
+          accessibilityLabel={`${traducir(guardada ? 'Quitar de guardadas' : 'Guardar')}: ${oferta.titulo}`}>
+          <Corazon lleno={guardada} />
+        </Pressable>
+      ) : null}
     </View>
   );
 }
 
 const e = StyleSheet.create({
-  tarjeta: { flexDirection: 'row', marginBottom: 12, borderRadius: R.l, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1, overflow: 'hidden' },
-  foto: { width: '27%', minWidth: 92, maxWidth: 150, backgroundColor: C.s2 },
+  tarjeta: { flexDirection: 'row', alignItems: 'flex-start', gap: 13, marginBottom: 12, padding: 12, borderRadius: 24, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1, overflow: 'hidden' },
+  foto: { width: 92, height: 112, borderRadius: 18, overflow: 'hidden', backgroundColor: C.s2 },
   imagen: { width: '100%', height: '100%', borderRadius: 0 },
-  estado: { position: 'absolute', left: 6, right: 6, bottom: 8, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 4,
-    paddingHorizontal: 6, paddingVertical: 4, borderRadius: 12, backgroundColor: 'rgba(11,10,10,0.82)' },
-  estadoMarca: { fontFamily: F.negrita, fontSize: 11, lineHeight: 14 },
-  estadoTxt: { flexShrink: 1, fontFamily: F.semi, fontSize: 11, lineHeight: 14 },
-  cuerpo: { flex: 1, minWidth: 0, padding: 12, gap: 10 },
+  chapas: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: 6 },
+  estado: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 10, paddingVertical: 5, borderRadius: 14, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s2, overflow: 'hidden' },
+  estadoMarca: { fontFamily: F.negrita, fontSize: 12, lineHeight: 16 },
+  estadoTxt: { flexShrink: 1, fontFamily: F.semi, fontSize: 12, lineHeight: 16 },
+  cat: { fontFamily: F.negrita, fontSize: 11.5, lineHeight: 16, letterSpacing: 0.6, textTransform: 'uppercase' },
+  conCorazon: { paddingRight: 44 },
+  corazon: { position: 'absolute', right: 10, top: 10, width: 44, height: 44, borderRadius: 22, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s2, alignItems: 'center', justifyContent: 'center' },
+  cuerpo: { flex: 1, minWidth: 0, gap: 10 },
   texto: { gap: 3 },
   pulsada: { opacity: 0.8 },
-  titulo: { fontFamily: F.negrita, fontSize: 15.5, lineHeight: 20, letterSpacing: -0.2, color: C.tx },
+  titulo: { fontFamily: F.negrita, fontSize: 16, lineHeight: 21, letterSpacing: -0.2, color: C.tx },
   emisor: { ...T.menor, fontSize: 12.5, lineHeight: 17, color: C.tx3 },
   marca: { fontFamily: F.semi, color: C.senal },
   alerta: { ...T.menor, fontSize: 12.5, lineHeight: 17, color: C.alarma, marginTop: 4 },
   alertaMarca: { fontFamily: F.semi },
-  datos: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 12, rowGap: 2, marginTop: 6, paddingTop: 7, borderTopWidth: 1, borderTopColor: C.linea },
-  dato: { fontFamily: F.semi, fontSize: 12.5, lineHeight: 17, color: C.tx },
+  datos: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 12, rowGap: 2, marginTop: 4 },
+  dato: { fontFamily: F.semi, fontSize: 13.5, lineHeight: 18, color: C.tx },
   datoVencido: { color: C.aviso },
   revision: { ...T.menor, fontSize: 12.5, lineHeight: 17, color: C.tx3 },
-  botones: { flexDirection: 'row', gap: 5 },
-  boton: { flexGrow: 1, flexShrink: 1, flexBasis: 'auto', minHeight: 44, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 3, paddingHorizontal: 5, borderRadius: R.m,
+  botones: { flexDirection: 'row', gap: 7 },
+  boton: { flexShrink: 1, minHeight: 44, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 3, paddingHorizontal: 15, borderRadius: R.p,
     borderWidth: 1, borderColor: C.linea2 },
   botonFicha: { backgroundColor: C.s0 },
   botonOn: { borderColor: C.senal, backgroundColor: C.senalT },
   botonPulsado: { backgroundColor: C.ton2 },
-  botonTxt: { fontFamily: F.semi, fontSize: 12, lineHeight: 17, color: C.tx2, flexShrink: 1 },
+  botonTxt: { fontFamily: F.semi, fontSize: 13, lineHeight: 18, color: C.tx2, flexShrink: 1 },
   botonFichaTxt: { color: C.tx },
   botonOnTxt: { color: C.senal },
 });

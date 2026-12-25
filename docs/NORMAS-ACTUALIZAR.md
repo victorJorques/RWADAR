@@ -159,6 +159,8 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
 - **Manda el prototipo navegable que pasó Víctor el 23/12** («aquí tienes como se tiene que ver todo»). Toda pantalla nueva o
   cambiada se compara con él, en captura de móvil y de ordenador, **antes** de enseñarla: el 23/12 se quejó de que «en las
   capturas no se veía como se debería ver».
+  - **La vigente es la versión 22** (Víctor, 25/12/2026: la pasó con «Actualiza Rwadar»). Si llega un prototipo en vez del documento, la
+    orden es ponerlo en la web y en la app con los datos reales, nunca con sus cifras de ejemplo.
 - Cabecera, pie y barra de abajo: solo en `rwadar-cabecera.js` (`node rwadar-cabecera.js`; `--comprobar`). La barra es
   Inicio, Ofertas, Guardados, Academy y Perfil. Los estilos nuevos, en `interfaz-20261223.css`, con la letra en rem.
 - **Una captura en el navegador no prueba cómo se ve en el iPhone** (23/12: una oferta salía alargada y tapaba las demás). Todo

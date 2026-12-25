@@ -227,7 +227,31 @@
     const corto = COSTES_CORTOS[oferta && oferta.slug], hay = new Set(numeros(t));
     return corto && numeros(corto).every(n => hay.has(n)) ? corto : 'Detallado en la ficha';
   }
-  const api = {costeCorto, COSTES_CORTOS, resumenOferta, rotuloReferencia, rotuloTraducible, idiomaCita};
+  /* El coste en euros (25/12/2026, versión 22 del prototipo de Víctor): [% al entrar, % al año, % al salir, nota]. null es
+     «la fuente no lo dice», nunca cero. Vale lo mismo que COSTES_CORTOS: solo mientras sus cifras sigan en la fuente.
+     Donde la fuente da un tope, se cuenta el tope. */
+  const COSTES_PARTES = Object.freeze({
+    'aktionariat': [0, null, 1.9], 'franklin-fobxx-benji-us': [null, 0.15, null], 'global-x-hscei-covered-call-m1': [null, 0.75, null],
+    'kraken-xstocks': [1, null, null, 'Aparte, un diferencial que Kraken no publica.'], 'prosegur-digital-gold': [4, null, 6],
+    'robinhood-classic-stock-tokens': [0.1, null, 0.1], 'spiko-letras-del-tesoro-dolar': [null, 0.25, null],
+    'spiko-letras-del-tesoro-euro': [null, 0.25, null], 'spiko-letras-del-tesoro-libra': [null, 0.25, null],
+    'spiko-smart-cash-dolar': [0, 0.35, 0], 'spiko-smart-cash-euro': [0, 0.35, 0], 'spiko-smart-cash-libra': [0, 0.35, 0], 'spiko-smart-cash-franco-suizo': [0, 0.25, 0],
+    'superstate-aprime': [null, 0.35, null], 'superstate-invesco-iroxx': [null, 0.2, null],
+    'tokinvest-franklin-onchain-usd-sgbenji': [0.1, 0.2, null], 'tokinvest-great-hampton-street': [2, null, null],
+    'tokinvest-lingote-plata-record': [2, null, null, 'Aparte, una prima del 15 % sobre el precio.'], 'tokinvest-lynxcap-bono': [2, null, null],
+  });
+  function costePartes(oferta, resumen) {
+    const p = COSTES_PARTES[oferta && oferta.slug];
+    return p && costeCorto(oferta, resumen) === COSTES_CORTOS[oferta.slug] ? p : null;
+  }
+  /* Cuenta sencilla sobre lo que se pone, sin suponer que suba o baje. completo: la fuente publica los tres. */
+  function costeEnEuros(partes, importe, anios) {
+    if (!Array.isArray(partes) || !(importe > 0) || !(anios > 0)) return null;
+    const [entrada, anual, salida] = partes.map((x, i) => i > 2 ? x : Number.isFinite(x) ? Math.round(importe * x * (i === 1 ? anios : 1)) / 100 : null);
+    const sabidos = [entrada, anual, salida].filter(x => x !== null);
+    return sabidos.length ? {entrada, anual, salida, total: Math.round(sabidos.reduce((a, b) => a + b, 0) * 100) / 100, completo: sabidos.length === 3, nota: partes[3] || ''} : null;
+  }
+  const api = {costeCorto, COSTES_CORTOS, COSTES_PARTES, costePartes, costeEnEuros, resumenOferta, rotuloReferencia, rotuloTraducible, idiomaCita};
   if (typeof module === 'object' && module.exports) module.exports = api;
   if (raiz) raiz.RWAdarFichaEditorial = api;
 })(typeof globalThis === 'object' ? globalThis : this);

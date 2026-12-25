@@ -25,12 +25,15 @@
     if (!p[3] && !p[4]) return di('Aún sin ofertas confirmadas', 'No offers confirmed yet');
     return [p[3] ? p[3] + di(p[3] === 1 ? ' disponible' : ' disponibles', ' available') : '', p[4] ? p[4] + di(' con requisitos', ' with requirements') : ''].filter(Boolean).join(' · ');
   }
+  /* La bandera del país, con sus dos letras (donde el sistema no trae banderas, se ven las letras). */
+  const bandera = c => (/^[A-Z]{2}$/.test(c) ? String.fromCodePoint(...[...c].map(l => 127397 + l.charCodeAt(0))) : '');
   function pintarPais() {
     const c = codigo(), n = nombre(c);
     for (const caja of document.querySelectorAll('[data-cab-pais]')) {
       let b = caja.querySelector('.cb-pais-btn');
-      if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'cb-pais-btn'; b.innerHTML = '<i></i><span translate="no"></span>'; b.setAttribute('aria-expanded', 'false'); caja.append(b); }
+      if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'cb-pais-btn'; b.innerHTML = '<i aria-hidden="true"></i><span translate="no"></span>'; b.setAttribute('aria-expanded', 'false'); caja.append(b); }
       b.querySelector('span').textContent = n; b.dataset.codigo = c;
+      const i = b.querySelector('i'); if (i) i.textContent = bandera(c);
       b.setAttribute('aria-label', di('País de residencia: ' + n + '. Cambiar', 'Country of residence: ' + n + '. Change'));
     }
     if (!window.RWAdarPais) for (const x of document.querySelectorAll('[data-pais-nombre]')) { x.setAttribute('translate', 'no'); x.textContent = n; }
@@ -73,7 +76,7 @@
       const fuera = () => { guardar('rwadar-aviso-' + k + '-' + c, '1', 'sessionStorage'); d.remove(); };
       const b = d.querySelector('.cb-banda-si'); if (b) b.addEventListener('click', () => { fuera(); si(); });
       d.querySelector('.cb-banda-no').addEventListener('click', fuera);
-      cab.after(d);
+      (cab.nextElementSibling && cab.nextElementSibling.classList.contains('cb-gratis') ? cab.nextElementSibling : cab).after(d);
     };
     const n = '<strong>' + esc(nombre(c)) + '</strong>';
     if (p && !p[3] && !p[4] && !visto('revision')) poner('revision', ' cb-banda--ambar', di(n + ' está en revisión. Aún no hemos confirmado ninguna oferta para quien reside allí, así que no la damos por hecha.', n + ' is under review. We have not confirmed any offer for its residents yet, so we do not assume it.'), null, '', di('Entendido', 'Got it'));
@@ -100,6 +103,17 @@
     if (window.RWAdarPais || leer(CUENTA) !== '1') return;
     for (const a of document.querySelectorAll('[data-cb-entrar]')) { a.textContent = 'Mi cuenta'; a.href = '/#perfil'; }
   }
-  function iniciar() { montarPais(); montarCuenta(); }
+  /* Cómo lo ves (Perfil, versión 22): letra grande, más contraste y sin movimiento. Se guarda en este navegador. */
+  const VISTAS = ['letra', 'contraste', 'quieto'], CLAVE_VER = 'rwadar-ver';
+  function montarVer() {
+    let puestas = leer(CLAVE_VER).split(',').filter(x => VISTAS.includes(x));
+    const poner = () => { for (const v of VISTAS) document.documentElement.classList.toggle('ver-' + v, puestas.includes(v)); for (const b of document.querySelectorAll('[data-ver]')) b.setAttribute('aria-pressed', String(puestas.includes(b.dataset.ver))); };
+    document.addEventListener('click', e => {
+      const b = e.target.closest && e.target.closest('[data-ver]'); if (!b) return;
+      const v = b.dataset.ver; puestas = puestas.includes(v) ? puestas.filter(x => x !== v) : [...puestas, v]; guardar(CLAVE_VER, puestas.join(',')); poner();
+    });
+    poner();
+  }
+  function iniciar() { montarVer(); montarPais(); montarCuenta(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar, { once: true }); else iniciar();
 })();

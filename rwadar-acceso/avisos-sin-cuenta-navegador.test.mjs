@@ -490,9 +490,9 @@ test('en Chromium: sin sesión, la campana arriba a la derecha cuenta los avisos
     const { contexto, pagina, errores, rastro } = await abrir(navegador, local, { viewport: { width: 390, height: 844 } });
     await pagina.waitForFunction(() => { const n = document.getElementById('btnAvisosN'); return !document.getElementById('btnAvisos').hidden && !n.hidden && n.textContent === '3'; }, null, { timeout: 15000 });
     const cabecera = await pagina.evaluate(() => {
-      const b = document.getElementById('btnAvisos'), a = document.querySelector('.cb-pais-btn'); // desde el 23/12/2026, el país va a la derecha de la campana
-      const rb = b.getBoundingClientRect(), ra = a.getBoundingClientRect(), eb = getComputedStyle(b);
-      return { aria: b.getAttribute('aria-label'), hueco: ra.left - rb.right >= 4 && ra.left - rb.right <= 16, mismaFila: Math.abs(ra.top + ra.height / 2 - rb.top - rb.height / 2) < 1,
+      const b = document.getElementById('btnAvisos'), a = document.querySelector('.cb-pais-btn'), l = document.querySelector('.cb-lupa'); // desde el 25/12/2026: campana, lupa y país
+      const rb = b.getBoundingClientRect(), rl = l.getBoundingClientRect(), ra = a.getBoundingClientRect(), eb = getComputedStyle(b);
+      return { aria: b.getAttribute('aria-label'), hueco: rl.left - rb.right >= 4 && rl.left - rb.right <= 16, mismaFila: Math.abs(ra.top + ra.height / 2 - rb.top - rb.height / 2) < 1,
         tamano: [rb.width, rb.height], redonda: eb.borderRadius !== '0px', aLaDerecha: rb.left > innerWidth / 3 && innerWidth - ra.right <= 24 && ra.right <= innerWidth,
         sinDesborde: document.documentElement.scrollWidth <= innerWidth, trazo: b.querySelector('svg').getAttribute('stroke') };
     });

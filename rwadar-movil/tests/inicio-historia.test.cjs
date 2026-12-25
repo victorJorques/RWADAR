@@ -134,12 +134,12 @@ test('el aviso de riesgo va en la portada, con el botón y las cifras, antes del
   const portada = inicio.slice(inicio.indexOf('<View style={e.portada}>'), inicio.indexOf('<RadarOfertas ofertas'));
   assert.ok(portada.length > 100);
   assert.match(portada, /onDestino\('ofertas'\)/);
-  assert.match(portada, /onDestino\('plataformas'\)/);
+  assert.match(portada, /verUltimo\(\)/);
   assert.match(portada, /<Text style=\{e\.avisoPortada\}>Invertir tiene riesgos\. RWAdar no asesora, no vende ni custodia tu dinero\.<\/Text>/);
   assert.doesNotMatch(portada.slice(portada.indexOf('e.avisoPortada')), /numberOfLines/, 'el aviso no se corta');
-  // El orden del prototipo de Víctor: tira, portada, radar, noticias, ofertas, pasos y redes.
-  const orden = ['<Tira {', '<View style={e.portada}>', '<RadarOfertas ofertas', '<NoticiasSector modo="compacta"', 'testID="inicio-ofertas"', '<Pasos />',
-    '<RedesInicio', '<MercadoCotizacion'].map((x) => inicio.indexOf(x));
+  // El orden de la versión 22 del prototipo (25/12/2026), el mismo que la web.
+  const orden = ['<View style={e.portada}>', '<LoUltimo', '<Categorias', '<Briefing', '<Semana', '<RadarOfertas ofertas', '<Herramientas', '<MercadoCotizacion',
+    'testID="inicio-ofertas"', '<NoticiasSector modo="compacta"', '<BannerAcademy', '<RedesInicio', '<CalculadoraInicio'].map((x) => inicio.indexOf(x));
   assert.ok(orden.every((x) => x > 0)); assert.deepEqual(orden, [...orden].sort((a, b) => a - b));
   // Sin catálogo vigente no se afirma nada: ni cifras ni ofertas elegidas.
   assert.match(inicio, /const elegidas = cifras\.vigente \? ofertasParaInicio\(/);

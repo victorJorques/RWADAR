@@ -1066,7 +1066,8 @@ function paginaIndice(academy) {
 ${barraSuperior('academy')}
 
 <main id="contenido" class="ac-envoltura ac-portada" data-academy-indice-pagina data-academy-total="${visibles.length}">
-  <header class="ac-portada-cab x-cab">
+  <header class="ac-portada-cab x-cab ac-hero">
+    <img src="/assets/inicio/academy-20261225.webp" alt="" decoding="async">
     <p class="x-ante">Academy · Aprende antes de invertir</p>
     <h1><span>Entiende el RWA,</span><br><span>sin humo</span></h1>
     ${entradilla}

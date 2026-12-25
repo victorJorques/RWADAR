@@ -232,7 +232,7 @@ function srcsetFoto(n, { base = RUTA_FOTOS } = {}) {
    («anchaDos»); en tres, a dos o tres columnas («anchaTres»); o en las dos
    rejillas («ancha»). */
 const SIZES = Object.freeze({
-  portada: '(min-width:48em) min(53vw, 610px), 112px',
+  portada: '(min-width:48em) 128px, 112px',
   tarjeta: '(min-width:48em) 180px, 112px',
   ancha: '(min-width:64em) min(66vw, 860px), (min-width:22em) calc(100vw - 32px), 112px',
   anchaDos: '(min-width:64em) min(33vw, 420px), (min-width:22em) calc(100vw - 32px), 112px',

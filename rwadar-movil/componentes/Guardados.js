@@ -14,7 +14,7 @@ import { tacto } from '../lib/tacto';
    plataformas. Antes estaban en Perfil. Se guardan en este dispositivo.
    --------------------------------------------------------------------- */
 export default function Guardados({ ofertas = [], plataformas = [], retiradas = 0, catalogoCaducado = false, refrescando = false, onActualizar,
-  onAbrirOferta, onQuitarOferta, onAbrirPlataforma, onExplorar, onPlataformas, anchoTarjeta, onAbrirEnlace }) {
+  onAbrirOferta, onQuitarOferta, onAbrirPlataforma, onExplorar, onPlataformas, anchoTarjeta, onAbrirEnlace, sugeridas = [] }) {
   const pais = usePais();
   const vacio = !ofertas.length && !plataformas.length;
   return (
@@ -24,10 +24,16 @@ export default function Guardados({ ofertas = [], plataformas = [], retiradas = 
       {vacio ? (
         <View style={e.vacio} testID="guardados-vacio">
           <Text style={e.vacioTit} accessibilityRole="header">Aún no has guardado ninguna oferta</Text>
-          <Text style={e.vacioTxt}>Toca «Guardar» en cualquier oferta y aparecerá aquí, con su disponibilidad en tu país siempre actualizada.</Text>
+          <Text style={e.vacioTxt}>Toca el corazón de cualquier oferta y aparecerá aquí, con su disponibilidad en tu país siempre actualizada.</Text>
           <Pressable onPress={() => { tacto.abrir(); onExplorar?.(); }} style={({ pressed }) => [e.b1, pressed && pulsado('b1')]} accessibilityRole="button">
             <Text style={e.b1Txt}>Explorar ofertas</Text>
           </Pressable>
+        </View>
+      ) : null}
+      {!ofertas.length && sugeridas.length ? (
+        <View style={e.bloque} testID="guardados-empezar">
+          <Text style={e.bloqueTit} accessibilityRole="header">Para empezar hoy</Text>
+          {sugeridas.map((o) => <TarjetaOferta key={o.slug} oferta={o} catalogoCaducado={catalogoCaducado} onAbrir={onAbrirOferta} onGuardar={onQuitarOferta} />)}
         </View>
       ) : null}
       {ofertas.length ? (
@@ -70,9 +76,9 @@ const e = StyleSheet.create({
   vacio: { marginTop: 24, paddingHorizontal: 20, paddingVertical: 32, borderRadius: R.xl, borderWidth: 1, borderStyle: 'dashed', borderColor: C.linea2, alignItems: 'center' },
   vacioTit: { fontFamily: F.negrita, fontSize: 17, lineHeight: 22, color: C.tx, textAlign: 'center' },
   vacioTxt: { ...T.menor, fontSize: 15, lineHeight: 22, color: C.tx2, textAlign: 'center', marginTop: 8, marginBottom: 18 },
-  b1: { minHeight: 48, paddingHorizontal: 22, borderRadius: R.m, backgroundColor: C.senal, alignItems: 'center', justifyContent: 'center' },
+  b1: { minHeight: 48, paddingHorizontal: 22, borderRadius: R.p, backgroundColor: C.senal, alignItems: 'center', justifyContent: 'center' },
   b1Txt: { fontFamily: F.semi, fontSize: 15, lineHeight: 20, color: C.enSenal },
-  b2: { minHeight: 48, marginTop: 12, paddingHorizontal: 18, borderRadius: R.m, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1, alignItems: 'center', justifyContent: 'center' },
+  b2: { minHeight: 48, marginTop: 12, paddingHorizontal: 18, borderRadius: R.p, borderWidth: 1, borderColor: C.linea2, backgroundColor: C.s1, alignItems: 'center', justifyContent: 'center' },
   b2Txt: { fontFamily: F.semi, fontSize: 15, lineHeight: 20, color: C.tx },
   bloque: { marginTop: 24 },
   bloqueTit: { fontFamily: F.negrita, fontSize: 18, lineHeight: 23, color: C.tx, marginBottom: 12 },

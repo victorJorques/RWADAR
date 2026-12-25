@@ -252,7 +252,6 @@ test('en Chromium: /mercado/ con las series finas reales: puntos por pestaña, t
 
         // Inicio: el minigráfico del mes, cada hora (721 puntos), con línea fina y dibujado al ancho de su columna.
         await pagina.goto(local.url + '/', { waitUntil: 'load' });
-        await pagina.click('#mercado > summary'); // plegado en Inicio (23/12/2026)
         await pagina.waitForSelector('#mercado .mk-ct .mk-mini-svg', { timeout: 20000 });
         const g1m = modelo.graficoPestana(UNIDA, '1m');
         const ini = await pagina.evaluate(() => {
@@ -388,7 +387,6 @@ test('en Chromium: /mercado/ con las series finas reales: puntos por pestaña, t
         await elegir(pagina, '3m');
         assert.equal((await leerGrafico(pagina)).aviso, null);
         await pagina.goto(local.url + '/', { waitUntil: 'load' });
-        await pagina.click('#mercado > summary'); // plegado en Inicio (23/12/2026)
         await pagina.waitForSelector('#mercado .mk-ct .mk-mini-svg', { timeout: 20000 });
         const a1m = modelo.graficoPestana(unida, '1m').avisoFuera;
         assert.equal(await pagina.textContent('#mercado .mk-aviso-fuera'), a1m[0].toUpperCase() + a1m.slice(1) + '.', 'Inicio también lo dice');
