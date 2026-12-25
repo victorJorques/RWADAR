@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Interfaz del 25/12/2026 (versión 22 del prototipo) en la web y la app, con el catálogo sincronizado: DBS y HashKey, vencidas el 24/12, pendientes de nueva revisión. Entrega 2026-12-24 sin cambios.",
+  "nota": "Interfaz del 25/12/2026 (versión 22 del prototipo) y arreglo de la cabecera del móvil con la campana a la vista. Entrega 2026-12-24 sin cambios.",
   "revisionAprobada": {
-    "commit": "d8ad836edb7e0221451002864018fc82b3877ede",
-    "contenidoSha256": "sha256:7f65f2a33301d29f03a5e81ff59843bc950ca237ce5834386986e251d54df357",
+    "commit": "0215b46fd447500137bf5dac5abd93cbd00f8e71",
+    "contenidoSha256": "sha256:f3773293fe755fb84203a1b94dcc99021375fe260642fc905b7e85adab3a65dc",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
