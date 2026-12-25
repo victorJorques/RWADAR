@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizadoEl": "2026-12-24",
+  "actualizadoEl": "2026-12-25",
   "publicacionSolicitada": true,
   "perfilPublicacion": "editorial-gratuito",
   "modeloComercial": "publicidad-en-app-pendiente",
@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Un solo punto junto a «Hoy» en las tarjetas de noticias (CSS). El catálogo no cambia.",
+  "nota": "Interfaz del 25/12/2026 (versión 22 del prototipo) en la web y la app: Inicio, tarjetas, radar por anillos y coste en euros. El catálogo no cambia (entrega 2026-12-24).",
   "revisionAprobada": {
-    "commit": "8d320f68049a6f2f15bd924312e6da9e890a9409",
-    "contenidoSha256": "sha256:0e78b6395b87132bcf2278c39eca54eb2abd159fa0c779fc3cd4ad8816e5ee89",
+    "commit": "95d1c8ed5106a1f586b423ae5e3614d767f7ad26",
+    "contenidoSha256": "sha256:85c2b5399cf48a9cb88ad7dfe334959b42f036088ad921d7a69469b77993f247",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
