@@ -168,6 +168,7 @@ Las palabras exactas de cada orden están en `CLAUDE.md`.
   Inicio, Ofertas, Guardados, Academy y Perfil. Los estilos nuevos, en `interfaz-20261223.css`, con la letra en rem.
 - **Una captura en el navegador no prueba cómo se ve en el iPhone** (23/12: una oferta salía alargada y tapaba las demás). Todo
   cambio de diseño de la app se pasa además por `yoga-layout`, el motor de medidas del móvil, antes de la OTA (PARA-CODEX, 141).
+- **La cabecera se mira también con la campana encendida** (25/12), a 320, 360, 375 y 390 px: solo sale si hay avisos de hoy, y en local no hay.
 - **«Todas» enseña todas las ofertas**, sin nada plegado (Víctor, 23/12: «Que se vean todas las ofertas»).
 - **Hoy no se cobra nada** (Víctor, 23/12): no se escribe que se prepara publicidad ni se le ponen cobros como pendientes.
 - **Redes: solo las que existen** (X y LinkedIn). Instagram, YouTube y Telegram se añaden cuando Víctor dé su dirección.

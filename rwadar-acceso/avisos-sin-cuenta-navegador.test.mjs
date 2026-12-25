@@ -501,6 +501,14 @@ test('en Chromium: sin sesión, la campana arriba a la derecha cuenta los avisos
     assert.equal(rpc(local, 'mis_avisos_recientes').length, 0, 'nada de ninguna cuenta');
     assert.ok((await rastro()).some(x => x[0] === 'sw' && x[1] === 'avisos-pendientes' && x[2] === 3), 'el service worker sabe el número');
     await captura(pagina, 'campana-sin-cuenta-cabecera-390.png');
+    // En los móviles más estrechos la campana tampoco ensancha la página (25/12/2026: a 320 y 375 se deslizaba de lado).
+    const paisAntes = await pagina.evaluate(() => { const n = document.querySelector('.cb-pais-btn span'), t = n.textContent; n.textContent = 'Estados Unidos'; return t; });
+    for (const ancho of [320, 360, 375]) {
+      await pagina.setViewportSize({ width: ancho, height: 700 });
+      assert.deepEqual(await pagina.evaluate(() => [document.documentElement.scrollWidth <= innerWidth, document.querySelector('.cb-pais-btn').getBoundingClientRect().right <= innerWidth - 10]), [true, true], `cabecera con campana a ${ancho} px`);
+    }
+    await pagina.evaluate(t => { document.querySelector('.cb-pais-btn span').textContent = t; }, paisAntes);
+    await pagina.setViewportSize({ width: 390, height: 844 });
 
     // Al pulsarla, la lista con los no vistos marcados, su «Abrir» y la baja; abrirla ya es verlos.
     await pagina.click('#btnAvisos');

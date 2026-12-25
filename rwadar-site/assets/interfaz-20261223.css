@@ -769,3 +769,14 @@ html.ver-quieto :is(*,*::before,*::after){animation:none!important;transition:no
 .ac-portada .ac-hero{max-width:none}
 /* En el móvil, la cotización de Inicio: la línea baja a su propia fila y los textos tienen sitio. */
 @media (max-width:480px){.mk--inicio .mk-ct{grid-template-columns:minmax(0,1fr) auto}.mk--inicio .mk-ct .mk-mini-svg{grid-row:2;grid-column:1/-1;width:100%}}
+/* 25/12/2026: con la campana a la vista (hay avisos de hoy), la cabecera del móvil cede en el nombre del país y no ensancha la página. */
+@media (max-width:767px){
+  .cb-der,.cb-pais,.cb-pais-btn span{min-width:0}.cb-der{flex:0 1 auto}.cb-lupa,.cb .campana{flex:none}.cb-pais-btn{max-width:100%}
+  .x-cifra-mk{flex-grow:1.2}.x-cifras li:only-child b{white-space:normal}
+}
+@media (max-width:400px){.x-cifras b,.x-cifra-mk b{font-size:.9375rem}}
+@media (max-width:374px){.x-cifras li,.x-cifras li:last-child,.x-cifra-mk{padding-inline:8px}}
+@media (max-width:340px){
+  .x-cifras b,.x-cifra-mk b{font-size:.75rem}.x-cifra-mk{flex-grow:1}
+  .campana:not([hidden])~.cb-pais .cb-pais-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
