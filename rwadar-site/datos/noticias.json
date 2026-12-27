@@ -4,6 +4,75 @@
   "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
   "noticias": [
     {
+      "id": "oro-token-xaut-paxg-navidad-2026-12-27",
+      "fecha": "2026-12-27",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Dos tokens, la misma onza de oro y dos precios en Navidad",
+      "tituloInformativo": "Tether Gold cerró por encima de PAX Gold en todos los tramos medidos en Binance del 24 al 26 de diciembre",
+      "resumen": "Tether Gold y PAX Gold representan lo mismo: una onza de oro. Del 24 al 26/12, en Binance, el primero cerró más caro en los 702 tramos de cinco minutos en que se movieron los dos. La diferencia típica fue de 9,20 por onza; una semana antes, de 5,72.",
+      "porQueImporta": "El mismo oro puede costar distinto según quién emite el token y dónde se compra. La fuente avisa: la muestra no prueba que la Navidad fuera la causa.",
+      "en": {
+        "titulo": "Two tokens, one ounce of gold, two prices at Christmas",
+        "tituloInformativo": "Tether Gold closed above PAX Gold in every interval measured on Binance from 24 to 26 December",
+        "resumen": "Tether Gold and PAX Gold stand for the same thing: one ounce of gold. From 24 to 26/12 on Binance, the first closed higher in all 702 five-minute intervals in which both traded. The typical gap was 9.20 per ounce; a week earlier it was 5.72.",
+        "porQueImporta": "The same gold can cost a different amount depending on who issues the token and where you buy it. The source warns that the sample does not prove Christmas was the cause."
+      },
+      "fuente": {
+        "nombre": "TokenPost, 27/12/2026",
+        "url": "https://www.tokenpost.com/news/investing/82686",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    {
+      "id": "kraken-xstocks-chips-nvidia-amd-diciembre-2026-12-27",
+      "fecha": "2026-12-27",
+      "seccion": "hoy",
+      "categoria": "mercado",
+      "ambito": "Mundo",
+      "titulo": "Nvidia en token: la más negociada y la que más cayó",
+      "tituloInformativo": "El token de Nvidia concentra el 73 % de lo negociado en Kraken entre cinco fabricantes de chips",
+      "resumen": "En Kraken, el token de Nvidia movió unos 15,9 millones de dólares del 1 al 25/12: el 73 % de lo negociado entre cinco fabricantes de chips. También fue el que más bajó, un 8 %. El de AMD, segundo en volumen, subió un 10,7 %. Lo hemos contrastado con los datos de Kraken.",
+      "porQueImporta": "Que un token se negocie mucho no significa que vaya bien. Y ojo a la letra pequeña: estos tokens no dan derecho a voto como accionista.",
+      "en": {
+        "titulo": "Nvidia as a token: the most traded and the biggest faller",
+        "tituloInformativo": "Nvidia’s token takes 73% of trading on Kraken among five chipmakers",
+        "resumen": "On Kraken, the Nvidia token traded about 15.9 million dollars from 1 to 25/12: 73% of trading across five chipmakers. It was also the biggest faller, down 8%. AMD’s, second by volume, rose 10.7%. We checked this against Kraken’s own data.",
+        "porQueImporta": "Heavy trading does not mean a token is doing well. And mind the small print: these tokens carry no shareholder voting rights."
+      },
+      "fuente": {
+        "nombre": "Cointelegraph (Japón), 27/12/2026",
+        "url": "https://cointelegraph.jp/markets/nvidia-amd-micron-chip-stock-token-volume-december-2026",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    {
+      "id": "robinhood-chain-usar-prima-domingo-2026-12-27",
+      "fecha": "2026-12-27",
+      "seccion": "hoy",
+      "categoria": "riesgo",
+      "ambito": "Mundo",
+      "titulo": "Domingo, Bolsa cerrada: el token vale más que la acción",
+      "tituloInformativo": "El token de USA Rare Earth cotiza en la red de Robinhood por encima del último precio de su acción",
+      "resumen": "Con Wall Street cerrado, el token de USA Rare Earth se movía este domingo a 6,43 dólares en la red de Robinhood. La acción vale 6,10 en su mercado. El de Coinbase, en cambio, iba un 1,7 % por debajo. Lo tenían 31.421 carteras.",
+      "porQueImporta": "Un token de acciones se mueve también en fin de semana, cuando no hay Bolsa que marque el precio. Puedes pagar de más, o vender por menos, sin darte cuenta.",
+      "en": {
+        "titulo": "Sunday, market closed: the token costs more than the share",
+        "tituloInformativo": "USA Rare Earth’s token trades on Robinhood’s network above the last price of its share",
+        "resumen": "With Wall Street closed, USA Rare Earth’s token was trading at 6.43 dollars on Robinhood’s network this Sunday. The share is worth 6.10 on its own market. Coinbase’s token, by contrast, was 1.7% below. It was held by 31,421 wallets.",
+        "porQueImporta": "A stock token also moves at weekends, when no stock exchange is setting the price. You can overpay, or sell for less, without noticing."
+      },
+      "fuente": {
+        "nombre": "TokenPost, 27/12/2026",
+        "url": "https://www.tokenpost.com/news/investing/82648",
+        "tipo": "medio"
+      },
+      "consultadaEl": "2026-12-27"
+    },
+    {
       "id": "aktionariat-daks-liquidez-2026-12-27",
       "fecha": "2026-12-27",
       "seccion": "hoy",
@@ -485,75 +554,6 @@
       },
       "consultadaEl": "2026-12-24",
       "tituloInformativo": "La CNMV advierte de webs que se hacen pasar por entidades registradas, el 14 y el 21 de diciembre"
-    },
-    {
-      "id": "cnmv-circular-3-2026-infraestructuras-dlt",
-      "fecha": "2026-12-21",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "España",
-      "titulo": "Los mercados en blockchain rendirán cuentas como la Bolsa",
-      "resumen": "El BOE publicó el 21/12 la Circular 3/2026 de la CNMV. Incluye a los mercados autorizados con el régimen piloto europeo de blockchain en las normas contables de las infraestructuras españolas, con cuentas trimestrales. Entra en vigor el 1 de enero de 2027.",
-      "porQueImporta": "En España hay dos: Securitize Europe y Bit2Me STX. La norma vigila las cuentas de quien lleva el mercado; no avala lo que se negocie dentro ni asegura que haya compradores.",
-      "en": {
-        "titulo": "Blockchain markets in Spain will report like an exchange",
-        "resumen": "On 21/12 Spain’s official gazette published CNMV Circular 3/2026. It brings markets authorised under the EU blockchain pilot regime into the accounting rules for Spanish market infrastructures, with quarterly accounts. It takes effect on 1 January 2027.",
-        "porQueImporta": "Spain has two: Securitize Europe and Bit2Me STX. The rule covers the accounts of whoever runs the market; it does not endorse what trades there or ensure there will be buyers.",
-        "tituloInformativo": "CNMV Circular 3/2026 brings DLT markets under the accounting rules for market infrastructures"
-      },
-      "fuente": {
-        "nombre": "BOE: Circular 3/2026 de la CNMV (21/12/2026)",
-        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26659",
-        "tipo": "organismo"
-      },
-      "consultadaEl": "2026-12-24",
-      "tituloInformativo": "La Circular 3/2026 de la CNMV incluye a los mercados DLT en las normas contables de las infraestructuras"
-    },
-    {
-      "id": "brasil-5614-activos-tokenizados-2026-12-20",
-      "fecha": "2026-12-20",
-      "seccion": "importante",
-      "categoria": "mercado",
-      "ambito": "Mundo",
-      "titulo": "Brasil ya suma 5.614 activos en token: qué hay dentro",
-      "resumen": "Brasil ha emitido 5.614 activos tokenizados desde 2012, por unos 13.550 millones de reales, según RWA Monitor. Solo hasta julio de 2026 se registraron 684, por 6.870 millones. La mayoría dan derechos de cobro, como facturas o participaciones, y no la propiedad de un inmueble.",
-      "porQueImporta": "La media de 2026 ronda los 10 millones de reales por emisión: son operaciones grandes, no para el pequeño ahorrador. La cifra es lo emitido, no lo que sigue vivo.",
-      "en": {
-        "titulo": "Brazil already counts 5,614 tokenised assets: what is inside",
-        "resumen": "Brazil has issued 5,614 tokenised assets since 2012, worth about 13.55 billion reais, according to RWA Monitor. In 2026, up to July, 684 were registered, worth 6.87 billion. Most give economic claims, such as receivables or stakes, not ownership of a property.",
-        "porQueImporta": "The 2026 average is around 10 million reais per issue: these are large deals, not for small savers. The figure is what has been issued, not what is still outstanding.",
-        "tituloInformativo": "Brazil totals 5,614 tokenised assets since 2012, worth about 13.55 billion reais"
-      },
-      "fuente": {
-        "nombre": "Orbe Finance, con datos de RWA Monitor (20/12/2026)",
-        "url": "https://www.orbefinance.ia.br/2026/12/brasil-tem-5614-ativos-tokenizados.html",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-24",
-      "tituloInformativo": "Brasil acumula 5.614 activos tokenizados desde 2012, por unos 13.550 millones de reales"
-    },
-    {
-      "id": "econ-parlamento-europeo-umbral-dlt-300000-millones",
-      "fecha": "2026-12-19",
-      "seccion": "importante",
-      "categoria": "regulacion",
-      "ambito": "UE",
-      "titulo": "Europa quiere más sitio para los mercados en blockchain",
-      "resumen": "La comisión de Asuntos Económicos del Parlamento Europeo votó el 7/12, por 38 votos a 8, subir a 300.000 millones de euros el tope del régimen piloto para mercados en blockchain. También quiere que los supervise directamente la ESMA. No es ley: falta negociarlo con el Consejo.",
-      "porQueImporta": "Afecta a los dos mercados españoles autorizados, Securitize Europe y Bit2Me STX. Un tope más alto deja crecer al mercado, pero no trae por sí solo compradores.",
-      "en": {
-        "titulo": "Europe wants more room for blockchain markets",
-        "resumen": "On 7/12 the European Parliament’s economic affairs committee voted, 38 to 8, to raise the cap on the pilot regime for blockchain markets to 300 billion euros. It also wants ESMA to supervise them directly. It is not law: it still has to be negotiated with the Council.",
-        "porQueImporta": "It affects Spain’s two authorised markets, Securitize Europe and Bit2Me STX. A higher cap lets the market grow, but does not bring buyers by itself.",
-        "tituloInformativo": "European Parliament’s ECON committee backs raising the DLT pilot threshold to 300 billion euros"
-      },
-      "fuente": {
-        "nombre": "TokenPiso, 19/12/2026",
-        "url": "https://www.tokenpiso.com/articulos/ue-dlt-pilot-umbral-300000-millones-comision-econ/",
-        "tipo": "medio"
-      },
-      "consultadaEl": "2026-12-24",
-      "tituloInformativo": "La comisión ECON del Parlamento Europeo apoya subir a 300.000 millones el umbral del régimen piloto DLT"
     }
   ]
 }

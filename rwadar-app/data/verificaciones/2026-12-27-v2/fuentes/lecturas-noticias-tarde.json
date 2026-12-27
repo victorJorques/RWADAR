@@ -1,0 +1,66 @@
+{
+ "nt-oro": {
+  "url": "https://www.tokenpost.com/news/investing/82686",
+  "horaUtc": "2026-12-27T16:04:03Z",
+  "http": 200,
+  "archivo": "fuentes/nt-oro.txt",
+  "sha256": "b4eb2e15a8a2dc21501908e7acd4536a51033e6d9215b06c9a28c83ef245100b",
+  "nota": "párrafos que respaldan la pieza; publicada el 27/12/2026"
+ },
+ "nt-usar": {
+  "url": "https://www.tokenpost.com/news/investing/82648",
+  "horaUtc": "2026-12-27T16:04:03Z",
+  "http": 200,
+  "archivo": "fuentes/nt-usar.txt",
+  "sha256": "6309d881a9bd75764fb80b2d1ce68ec090d947ba108a981572639bb2f7dba03c",
+  "nota": "párrafos que respaldan la pieza; publicada el 27/12/2026"
+ },
+ "nt-nvda": {
+  "url": "https://cointelegraph.jp/markets/nvidia-amd-micron-chip-stock-token-volume-december-2026",
+  "horaUtc": "2026-12-27T16:04:04Z",
+  "http": 200,
+  "archivo": "fuentes/nt-nvda.txt",
+  "sha256": "b94a4c7cf19a47c9603336ed38486416318a05499a0c9629e7276385995b5646",
+  "nota": "párrafos que respaldan la pieza; publicada el 27/12/2026"
+ },
+ "nt-kraken-nvdax": {
+  "url": "https://api.kraken.com/0/public/OHLC?pair=NVDAxUSD&interval=1440&asset_class=tokenized_asset",
+  "horaUtc": "2026-12-27T16:04:04Z",
+  "http": 200,
+  "archivo": "fuentes/nt-kraken-nvdax.txt",
+  "sha256": "61ec934b26eb34ad21e42935c426333f76e5765d71a496ec8f672f42510e71bc",
+  "nota": "velas diarias públicas de Kraken"
+ },
+ "nt-kraken-amdx": {
+  "url": "https://api.kraken.com/0/public/OHLC?pair=AMDxUSD&interval=1440&asset_class=tokenized_asset",
+  "horaUtc": "2026-12-27T16:04:04Z",
+  "http": 200,
+  "archivo": "fuentes/nt-kraken-amdx.txt",
+  "sha256": "c0eba962fc43089646b45a5f1f69287262a970c5cd67036b3f2fa29860b092ed",
+  "nota": "velas diarias públicas de Kraken"
+ },
+ "nt-kraken-mux": {
+  "url": "https://api.kraken.com/0/public/OHLC?pair=MUxUSD&interval=1440&asset_class=tokenized_asset",
+  "horaUtc": "2026-12-27T16:04:04Z",
+  "http": 200,
+  "archivo": "fuentes/nt-kraken-mux.txt",
+  "sha256": "622738930b23420df7c00f69fef2c7ab8bc505c0a09b199e7eb7919c4a8670a9",
+  "nota": "velas diarias públicas de Kraken"
+ },
+ "nt-kraken-intcx": {
+  "url": "https://api.kraken.com/0/public/OHLC?pair=INTCxUSD&interval=1440&asset_class=tokenized_asset",
+  "horaUtc": "2026-12-27T16:04:04Z",
+  "http": 200,
+  "archivo": "fuentes/nt-kraken-intcx.txt",
+  "sha256": "cf715a1116502222d2b282457fdfbc3b39a7858d25281a4d735fbaa6d5861923",
+  "nota": "velas diarias públicas de Kraken"
+ },
+ "nt-kraken-tsmx": {
+  "url": "https://api.kraken.com/0/public/OHLC?pair=TSMxUSD&interval=1440&asset_class=tokenized_asset",
+  "horaUtc": "2026-12-27T16:04:05Z",
+  "http": 200,
+  "archivo": "fuentes/nt-kraken-tsmx.txt",
+  "sha256": "dd1b2aee03d24a8b4340ce3959fb9bd98044f44d87e62a99b4006fd10e2d5054",
+  "nota": "velas diarias públicas de Kraken"
+ }
+}
