@@ -11,10 +11,10 @@
     "cobros": false
   },
   "comisionVariableSobreInversion": false,
-  "nota": "Ciclo del 27/12/2026: catálogo 2026-12-27 aplicado (revisión 5fd96d24, 94 ofertas y 188 plataformas), 15 noticias nuevas, una sola regla de vigencia en comparador, calculadora y fichas, y el total del mercado sin lecturas incompletas de CoinGecko.",
+  "nota": "Tarde del 27/12/2026: tres noticias más fechadas hoy (oro en token, Nvidia en Kraken y USA Rare Earth en domingo) y notas del ciclo. Sin cambios en el catálogo ni en la app.",
   "revisionAprobada": {
-    "commit": "9263efa1d49bdbbe48bbbdfb86321378a5fc1355",
-    "contenidoSha256": "sha256:3c1907522fe5ab3ca04e280434d9cc4208c6d44c6f247043921866d182ae8e6b",
+    "commit": "a4a1e2183cc3e8930ee42a0df8252817ee058577",
+    "contenidoSha256": "sha256:36c1788248556be1ffa5d7602c611daa2a746ebf74d753dd29ffa98b431712ce",
     "alcanceSha256": "sha256:3b222495da245ad4c2cb649b79f0a870749fc40382b1035b37aa3a5554bb645b"
   },
   "controles": {
