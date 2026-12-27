@@ -22,6 +22,12 @@ herramienta sabe dónde está todo sin tener que adivinarlo.
   (app y web) y la tabla de `GUIA-TITULARES.md`.
 - **Escáner de secretos:** un texto entre comillas que acaba en `-token` o `-api` seguido de otro texto entre comillas salta como clave. No se toca el
   escáner: se cambia el orden de la lista. En local, la versión tiene que ser la de la CI (8.30.1): la 8.21.2 no lo veía.
+- **Publicado:** PR #500 y #501, web en producción (11:24 h, vista a 390 y 1366 px) y OTA para Android e iPhone (ejecución 52094560232). A las 11:28 h, el
+  aviso de la actualización (160, `anunciar`); los otros 6, en la cola. El de las 12 h hay que soltarlo a mano (`publicar-retenido`).
+- **Pendiente:** el texto de TOHKN en el radar aún dice que MMLTI1 está abierta: pide migración de textos y releer todas las fuentes del radar. En el
+  resumen de Lofty Tepuy 102 B falta un punto antes de «Se compran». Las dos cosas, en la próxima entrega.
+- **Para probar la campana en `rwadar.app`**, Chromium completo (`/opt/pw-browsers/chromium`, `--headless=new`): la variante recortada de Playwright se cierra
+  al pulsarla. Con la completa, misma versión, abre bien.
 - **Vencidas sin cifras (su web da 403):** Liqi, mTBILL, DBS y HashKey JX. **Vencen el 31/12:** EXIO USTNT, OSL Taikang (bloqueo por región) y Amundi
   STOXX Europe 600 (502).
 
