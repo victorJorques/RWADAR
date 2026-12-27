@@ -1,0 +1,290 @@
+{
+ "akt-registro": {
+  "url": "https://storage.googleapis.com/aktionariat/public/77/233613e7-3462-4aa5-b9b2-93d6684305f5/Registration%20Agreement.pdf",
+  "horaUtc": "2026-12-27T09:21:19Z",
+  "http": 200,
+  "archivo": "fuentes/akt-registro.txt",
+  "sha256": "640a59ca40f37c25783cfde3fb817c2415759a4ba7cc6a0af2e5d3147f039a12",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "amundi": {
+  "url": "https://about.amundi.com/article/amundi-extends-tokenisation-index-investing",
+  "horaUtc": "2026-12-27T09:21:18Z",
+  "http": 502,
+  "archivo": "fuentes/amundi.txt",
+  "sha256": "53bf0093ee81e5a202402de8b0b06bfa46b6ba796ebfe1606722b05a42172181",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cc-costes": {
+  "url": "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fees/",
+  "horaUtc": "2026-12-27T09:19:49Z",
+  "http": 200,
+  "archivo": "fuentes/cc-costes.txt",
+  "sha256": "794c96b07f0bb29a650672713f81ab4aea477795de2f674bc530306969891d69",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cc-fondo": {
+  "url": "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fund/",
+  "horaUtc": "2026-12-27T09:19:45Z",
+  "http": 200,
+  "archivo": "fuentes/cc-fondo.txt",
+  "sha256": "d884f813980ea7b8e8d1c3e7efc1d18160700bdeea51801a8b5c45f53a62148f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cc-web": {
+  "url": "https://www.spiko.io/es/spiko-cash-carry",
+  "horaUtc": "2026-12-27T09:20:28Z",
+  "http": 200,
+  "archivo": "fuentes/cc-web.txt",
+  "sha256": "b62ff4454781324ecefc9ce8cf3c94d9327475487324284ef34e129f110cbe65",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "franklin-euro": {
+  "url": "https://www.ftinstitutionalemea.com/press-releases/franklin-templeton-launches-tokenised-euro-money-market-fund",
+  "horaUtc": "2026-12-27T09:21:26Z",
+  "http": 200,
+  "archivo": "fuentes/franklin-euro.txt",
+  "sha256": "5af36d2a4d3912e8034c1873f743b98cac25ada1542cb4fa0f4e9447b313cabb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fx-bib": {
+  "url": "https://content.finexity.com/hubfs/documents/finexity-group/Bond-2026-2030/FINEXITY_BIB_Anleihe26_30_ISIN_B.pdf",
+  "horaUtc": "2026-12-27T09:20:45Z",
+  "http": 200,
+  "archivo": "fuentes/fx-bib.txt",
+  "sha256": "56e053eb0c39c4285ac4c4e2b8d393dd2d7266037ccba40f2e29c87cacd7f2a5",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "fx-ts": {
+  "url": "https://content.finexity.com/hubfs/documents/finexity-group/FINEXITY-Group_Bond-2026-2030_Term-Sheet_EN.pdf",
+  "horaUtc": "2026-12-27T09:20:46Z",
+  "http": 200,
+  "archivo": "fuentes/fx-ts.txt",
+  "sha256": "f6406254627ad54f988134848ec61848622211634315448dd00dbe1e557e710c",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "kasu-pr": {
+  "url": "https://prtimes.com/main/html/rd/p/000000141.000056997.html",
+  "horaUtc": "2026-12-27T09:20:50Z",
+  "http": 200,
+  "archivo": "fuentes/kasu-pr.txt",
+  "sha256": "c2819d09d616226d351dc2c67d0c05f973631389726771939291ef5dda1652b5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-dfi": {
+  "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+  "horaUtc": "2026-12-27T09:21:00Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-dfi.txt",
+  "sha256": "03fa3e092eb56cdd793b005c741164e701c6afc802b9363b5196517e718d49b1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mitsui-pr23": {
+  "url": "https://prtimes.com/main/html/rd/p/000000140.000056997.html",
+  "horaUtc": "2026-12-27T09:20:55Z",
+  "http": 200,
+  "archivo": "fuentes/mitsui-pr23.txt",
+  "sha256": "b5a8063c1007cfcd82405874ef2e33cbfb6f1e8901a6dafb7d763a6a6fb0f2e0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-boe-aeat": {
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42116",
+  "horaUtc": "2026-12-27T09:21:48Z",
+  "http": 502,
+  "archivo": "fuentes/nt-boe-aeat.txt",
+  "sha256": "53bf0093ee81e5a202402de8b0b06bfa46b6ba796ebfe1606722b05a42172181",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-gelex": {
+  "url": "https://gelex.vn/en/news-en/gelex-expands-international-technology-partnerships-in-blockchain-and-digital-finance.html",
+  "horaUtc": "2026-12-27T09:21:53Z",
+  "http": 403,
+  "archivo": "fuentes/nt-gelex.txt",
+  "sha256": "38f45eafe6d0ed5849c468f6f35aacb300dde63eb4ae4fdd9f7f4f29748f1552",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-watchdesk": {
+  "url": "https://cryptowatchdesk.com/news/glassnode-bitcoin-quantum-exposed-supply-falls-1-77-million-btc-30-days",
+  "horaUtc": "2026-12-27T09:21:36Z",
+  "http": 200,
+  "archivo": "fuentes/nt-watchdesk.txt",
+  "sha256": "02accbe55b08fcf479b11aea76bc128248952a9abb3ecd50062438b8da8761b9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r11": {
+  "url": "https://docs.spiko.io/documentation/account_management/deposits_withdrawals",
+  "horaUtc": "2026-12-27T09:19:41Z",
+  "http": 200,
+  "archivo": "fuentes/r11.txt",
+  "sha256": "47d84cc41d88143702f66f9d407bd3b7de082e137a19d1baf087150942403303",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r12": {
+  "url": "https://docs.spiko.io/documentation/product_overview/fund_availability",
+  "horaUtc": "2026-12-27T09:19:27Z",
+  "http": 200,
+  "archivo": "fuentes/r12.txt",
+  "sha256": "555f250c4520df762772824a2fa174cbee36b58fc1531b8927d23354927b8fa9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r13": {
+  "url": "https://docs.spiko.io/documentation/product_overview/fund_availability/",
+  "horaUtc": "2026-12-27T09:19:18Z",
+  "http": 200,
+  "archivo": "fuentes/r13.txt",
+  "sha256": "555f250c4520df762772824a2fa174cbee36b58fc1531b8927d23354927b8fa9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r14": {
+  "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions",
+  "horaUtc": "2026-12-27T09:19:32Z",
+  "http": 200,
+  "archivo": "fuentes/r14.txt",
+  "sha256": "51d0ca3600031c7354ff79df9c6fd8752432000cf2b360cd154e912f36d2f7ad",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r15": {
+  "url": "https://docs.spiko.io/documentation/product_overview/onboarding_restrictions/",
+  "horaUtc": "2026-12-27T09:19:23Z",
+  "http": 200,
+  "archivo": "fuentes/r15.txt",
+  "sha256": "51d0ca3600031c7354ff79df9c6fd8752432000cf2b360cd154e912f36d2f7ad",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r16": {
+  "url": "https://docs.spiko.io/documentation/product_overview/tbills/spiko_MMFs/",
+  "horaUtc": "2026-12-27T09:19:36Z",
+  "http": 200,
+  "archivo": "fuentes/r16.txt",
+  "sha256": "84e98454c5e0196f2e032f00a8e8dc6ffc3ed0ee96ab5b80ab3ff1f14da67dae",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r30": {
+  "url": "https://www.kraken.com/features/fee-schedule",
+  "horaUtc": "2026-12-27T09:20:35Z",
+  "http": 200,
+  "archivo": "fuentes/r30.txt",
+  "sha256": "168f5b86417d457f0ab0215001622bf9b1348e446ca35a929f22321af937701a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r31": {
+  "url": "https://www.kraken.com/legal/xstocks",
+  "horaUtc": "2026-12-27T09:20:40Z",
+  "http": 200,
+  "archivo": "fuentes/r31.txt",
+  "sha256": "739cefddf05099b5860becd097146d3bdb7a2fb4727f9fae0ed56feb103efedf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r32": {
+  "url": "https://www.spiko.io/es/spiko-dollar",
+  "horaUtc": "2026-12-27T09:19:54Z",
+  "http": 200,
+  "archivo": "fuentes/r32.txt",
+  "sha256": "59cfd1ee14bfd464922a0ecb88163138b4b8f84ca0eb64ce4b85384157fa13f6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r33": {
+  "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-dollar",
+  "horaUtc": "2026-12-27T09:20:14Z",
+  "http": 200,
+  "archivo": "fuentes/r33.txt",
+  "sha256": "f3ae2eab332bd4a5dc03b5118a272e815ccea2b4e333a8aa80cfe7abc456c51a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r34": {
+  "url": "https://www.spiko.io/es/spiko-letras-del-tesoro-euro",
+  "horaUtc": "2026-12-27T09:20:09Z",
+  "http": 200,
+  "archivo": "fuentes/r34.txt",
+  "sha256": "0524c95d1c9f93032864482c18df030253095defef18e795028c41947a0cd442",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r35": {
+  "url": "https://www.spiko.io/es/spiko-euro",
+  "horaUtc": "2026-12-27T09:20:19Z",
+  "http": 200,
+  "archivo": "fuentes/r35.txt",
+  "sha256": "fa6a3ec48b3f442bdd5fa8fe41d6a8b59641a86c4e04e1cbc34eb0dd7e4c48e8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r36": {
+  "url": "https://www.spiko.io/es/spiko-pound",
+  "horaUtc": "2026-12-27T09:19:59Z",
+  "http": 200,
+  "archivo": "fuentes/r36.txt",
+  "sha256": "de13a75046fb83e46f1ac62285487167717214be5521d12b6dbfdc0314110d36",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r37": {
+  "url": "https://www.spiko.io/es/spiko-swiss-franc",
+  "horaUtc": "2026-12-27T09:20:04Z",
+  "http": 200,
+  "archivo": "fuentes/r37.txt",
+  "sha256": "5d665ba0fa821fb4412808897022d0eabeb6fc235808c505d8a7a1f13551c877",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r38": {
+  "url": "https://www.spiko.io/es/usos-principales/particulares",
+  "horaUtc": "2026-12-27T09:20:24Z",
+  "http": 200,
+  "archivo": "fuentes/r38.txt",
+  "sha256": "cfcc3f8b51a5d4189271dc521b37f5c67fd23f6ea395c533c445e558ad98b91d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-kid": {
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/stock_tokens_kid_eu.pdf",
+  "horaUtc": "2026-12-27T09:20:30Z",
+  "http": 200,
+  "archivo": "fuentes/robin-kid.txt",
+  "sha256": "e362f06f040cc47c96d154e43608d9f2c6e5c81088076bd52f2241f12f83a51f",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "robin-kid-es": {
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/stock_and_etf_tokens_kid_es.pdf",
+  "horaUtc": "2026-12-27T09:20:30Z",
+  "http": 200,
+  "archivo": "fuentes/robin-kid-es.txt",
+  "sha256": "061f48d24529be3c98fb6b1005d8638a4bac9ff608c464fdb5b366ab24eaa18c",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "robin-servicios": {
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/description_of_services_financial_instruments_and_risks_eu.pdf",
+  "horaUtc": "2026-12-27T09:20:29Z",
+  "http": 200,
+  "archivo": "fuentes/robin-servicios.txt",
+  "sha256": "0f410e54cb9791036be2c190813a3554be04f8d6dc9ae5e25766ae9f157646f5",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "robin-tarifas": {
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/fee_schedule_EU.pdf",
+  "horaUtc": "2026-12-27T09:20:29Z",
+  "http": 200,
+  "archivo": "fuentes/robin-tarifas.txt",
+  "sha256": "99b3b2deb2ff05fee2b7b3e8b580b93ef3db86faa3d5434b50c94be08d4112dc",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "silverbits": {
+  "url": "https://schindlersx.io/silverbits",
+  "horaUtc": "2026-12-27T09:21:05Z",
+  "http": 200,
+  "archivo": "fuentes/silverbits.txt",
+  "sha256": "750c242b496f427278473e727dfd73ac18d14c2b5bebc03548f0d934687f97b4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "virgo-payward": {
+  "url": "https://www.payward.com/press-release/payward-virgo-abra-xpo",
+  "horaUtc": "2026-12-27T09:21:31Z",
+  "http": 200,
+  "archivo": "fuentes/virgo-payward.txt",
+  "sha256": "9f2dcf1a59d2c9428a5e2958a47d6e6f0f98c7d1d57ac4766f1f93f6d79a22d5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "virgo-web": {
+  "url": "https://www.kraken.com/xpo/virgo",
+  "horaUtc": "2026-12-27T09:20:45Z",
+  "http": 200,
+  "archivo": "fuentes/virgo-web.txt",
+  "sha256": "3f1395220721546cc0f01e4a9112972210c0b888ee73fb5814ada9cf63463103",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "virgo-soporte-en": {
+  "url": "https://support.kraken.com/articles/virgo-xpo",
+  "horaUtc": "2026-12-27T09:36:21Z",
+  "http": 200,
+  "archivo": "fuentes/virgo-soporte-en.txt",
+  "sha256": "d2223297027ce5b9c69a1d20d5a60dbda0e1f45ad0d126202f1e2f11d3dbc613",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "geco2-a": {
+  "url": "https://geco.amf-france.org/fund/79398",
+  "horaUtc": "2026-12-27T09:31:05Z",
+  "http": 200,
+  "archivo": "fuentes/geco2-a.txt",
+  "sha256": "87a4e0005dd861a73ef6e7283681a2e94edd08817ba09d7e353492f7ce70bba1",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

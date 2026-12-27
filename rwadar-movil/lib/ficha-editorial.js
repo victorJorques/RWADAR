@@ -216,6 +216,9 @@
     'spiko-letras-del-tesoro-dolar': '0,25 % al año', 'spiko-letras-del-tesoro-euro': '0,25 % al año', 'spiko-letras-del-tesoro-libra': '0,25 % al año',
     'spiko-smart-cash-dolar': '0,25 % al año, más hasta 0,10 %', 'spiko-smart-cash-euro': '0,25 % al año, más hasta 0,10 %',
     'spiko-smart-cash-franco-suizo': '0,15 % al año, más hasta 0,10 %', 'spiko-smart-cash-libra': '0,25 % al año, más hasta 0,10 %',
+    'monetae-hencorp-opportunity-token': '0,50 % al año', 'monetae-lunker1i-aria-utila': 'Sin comisión de compra; 0,25 % al revender',
+    'securitize-hlscope': '2,00 % al año, más 2,51 % del fondo', 'spiko-cash-carry-eur': '0,10 % y 1,00 % al año, más 25 % del exceso',
+    'spiko-cash-carry-usd': '0,10 % y 1,00 % al año, más 25 % del exceso', 'stake-us-healthcare-assets-stk-gfh-hcf5': '1,50 % al entrar y 0,50 % al año, más IVA',
     'superstate-aprime': 'Hasta 0,35 % al año', 'superstate-invesco-iroxx': '0,20 % neto al año',
     'tokinvest-franklin-onchain-usd-sgbenji': '0,10 % al entrar y hasta 0,20 % al año', 'tokinvest-great-hampton-street': '2 % al entrar',
     'tokinvest-lingote-plata-record': '2 % al entrar, más 15 % de prima', 'tokinvest-lynxcap-bono': '2 % al entrar',
@@ -236,6 +239,9 @@
     'robinhood-classic-stock-tokens': [0.1, null, 0.1], 'spiko-letras-del-tesoro-dolar': [null, 0.25, null],
     'spiko-letras-del-tesoro-euro': [null, 0.25, null], 'spiko-letras-del-tesoro-libra': [null, 0.25, null],
     'spiko-smart-cash-dolar': [0, 0.35, 0], 'spiko-smart-cash-euro': [0, 0.35, 0], 'spiko-smart-cash-libra': [0, 0.35, 0], 'spiko-smart-cash-franco-suizo': [0, 0.25, 0],
+    'monetae-hencorp-opportunity-token': [null, 0.5, null], 'monetae-lunker1i-aria-utila': [0, 0, 0.25],
+    'securitize-hlscope': [null, 4.51, null], 'spiko-cash-carry-eur': [0, 1.1, 0, 'Aparte, el 25 % de lo que supere al €STR.'],
+    'spiko-cash-carry-usd': [0, 1.1, 0, 'Aparte, el 25 % de lo que supere al SOFR.'], 'stake-us-healthcare-assets-stk-gfh-hcf5': [1.5, 0.5, null, 'Aparte, el IVA del 5 % y los gastos del fondo.'],
     'superstate-aprime': [null, 0.35, null], 'superstate-invesco-iroxx': [null, 0.2, null],
     'tokinvest-franklin-onchain-usd-sgbenji': [0.1, 0.2, null], 'tokinvest-great-hampton-street': [2, null, null],
     'tokinvest-lingote-plata-record': [2, null, null, 'Aparte, una prima del 15 % sobre el precio.'], 'tokinvest-lynxcap-bono': [2, null, null],
@@ -251,7 +257,26 @@
     const sabidos = [entrada, anual, salida].filter(x => x !== null);
     return sabidos.length ? {entrada, anual, salida, total: Math.round(sabidos.reduce((a, b) => a + b, 0) * 100) / 100, completo: sabidos.length === 3, nota: partes[3] || ''} : null;
   }
-  const api = {costeCorto, COSTES_CORTOS, COSTES_PARTES, costePartes, costeEnEuros, resumenOferta, rotuloReferencia, rotuloTraducible, idiomaCita};
+  /* La regla única de vigencia para comparar y calcular (27/12/2026): si la revisión ha vencido (día de España), si las
+     fuentes no coinciden o si la base ya no da sus cifras, no hay mínimo, coste, salida, país ni título comercial. Un
+     hueco es «Sin confirmar», nunca cero. La usan el comparador y la calculadora de la web y las fichas prepintadas. */
+  const SIN_CIFRAS = 'Cifras pendientes de nueva revisión';
+  const esPrincipal = o => !o.coleccion || o.coleccion === 'principales';
+  const sinCifrasEnLaBase = o => Boolean(o) && esPrincipal(o) && (o.cifrasPendientes === true || o.estadoRevision === 'fuentes_en_conflicto' ||
+    (Array.isArray(o.metricas) && o.metricas.some(m => m && m.valor === SIN_CIFRAS)));
+  function condicionesVigentes(o, ahora = new Date()) {
+    const hoy = hoyEspana(ahora), caduca = o && fecha(o.caduca);
+    return Boolean(hoy && caduca && hoy <= caduca) && o.estadoRevision !== 'fuentes_en_conflicto' &&
+      (!esPrincipal(o) || o.estadoRevision === 'actual') && !sinCifrasEnLaBase(o);
+  }
+  function paraComparar(o, ahora = new Date()) {
+    if (condicionesVigentes(o, ahora)) return o;
+    const {coste, ...resto} = o;
+    void coste;
+    return {...resto, vigente: false, titulo: texto(o.plataforma) + ' · ' + texto(o.categoria) + ' (por volver a comprobar)', minimo: '', salida: '', costes: '',
+      documentacion: {disponibilidad: null}};
+  }
+  const api = {sinCifrasEnLaBase, condicionesVigentes, paraComparar, costeCorto, COSTES_CORTOS, COSTES_PARTES, costePartes, costeEnEuros, resumenOferta, rotuloReferencia, rotuloTraducible, idiomaCita};
   if (typeof module === 'object' && module.exports) module.exports = api;
   if (raiz) raiz.RWAdarFichaEditorial = api;
 })(typeof globalThis === 'object' ? globalThis : this);

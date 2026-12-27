@@ -11,7 +11,7 @@ const { validarLotePublicoV2, MANIFIESTO_CATALOGO_V2 } = require('./rwadar-movil
 const permitidas = require('./rwadar-fichas-manifiesto');
 const { cargarActivosEditoriales } = require('./rwadar-ofertas-editoriales');
 const { paginasAcademy } = require('./rwadar-academy');
-const { resumenOferta, costeCorto, costePartes, costeEnEuros, rotuloReferencia } = require('./rwadar-movil/lib/ficha-editorial');
+const { resumenOferta, sinCifrasEnLaBase, costeCorto, costePartes, costeEnEuros, rotuloReferencia } = require('./rwadar-movil/lib/ficha-editorial');
 const DISPONIBILIDAD = require('./rwadar-movil/lib/disponibilidad-pais');
 // Transparencia de cada oferta (validada por rwadar-editorial-source/ofertas/transparencia.mjs).
 const TRANSPARENCIA = JSON.parse(fs.readFileSync(path.join(__dirname,'rwadar-editorial-source/ofertas/transparencia.json'),'utf8'));
@@ -340,8 +340,9 @@ function paginaOferta(o,catalogo,imagen) {
   const t = TRANSPARENCIA.ofertas[o.slug], corta4 = t && t.verificadaEl===o.verificadaEl ? t : {}, resumen = resumenDeLaRevision(o,catalogo);
   const custodia = (d.caracteristicas || []).find(x=>x && x.etiqueta==='Custodia');
   const minimo = corta4.minimoCorto || 'Sin confirmar', celda = (rotulo,valor,nota) => '<div><dt>'+rotulo+'</dt><dd data-cifra>'+esc(valor)+'</dd><dd class="x-celda-n">'+nota+'</dd></div>';
-  const cifras = '<dl class="x-resumen">'+celda('Inversión mínima',minimo,'Según la plataforma oficial')+celda('Coste principal',costeCorto(o,resumen),'Detalle en «Costes»')+
-    celda('Liquidez',corta4.salidaCorta || 'Sin confirmar','Sin garantía de venta inmediata')+celda('Custodia',custodia ? custodia.valor : 'Sin confirmar','RWAdar no custodia tu dinero')+'</dl>';
+  const porComprobar = 'Por volver a comprobar', vencidas = sinCifrasEnLaBase(o), vista = v => vencidas ? porComprobar : v;
+  const cifras = '<dl class="x-resumen">'+celda('Inversión mínima',vista(minimo),'Según la plataforma oficial')+celda('Coste principal',vista(costeCorto(o,resumen)),'Detalle en «Costes»')+
+    celda('Liquidez',vista(corta4.salidaCorta || 'Sin confirmar'),'Sin garantía de venta inmediata')+celda('Custodia',custodia ? custodia.valor : 'Sin confirmar','RWAdar no custodia tu dinero')+'</dl>';
   /* El coste en euros y las cinco comprobaciones (25/12/2026, versión 22 del prototipo de Víctor). */
   const cuenta = costeEnEuros(costePartes(o,resumen),1000,3), eur = n => n===null ? 'Sin confirmar' : n.toLocaleString('es-ES',{minimumFractionDigits:Number.isInteger(n) ? 0 : 2})+' €';
   const costeEuros = cuenta ? '<section class="x-coste" aria-labelledby="coste-euros"><h2 id="coste-euros">Coste en euros</h2><p>1.000 € durante 3 años, con lo que publica su fuente:</p><p class="x-coste-t">'+(cuenta.completo ? '' : '<span>Al menos</span> ')+'<b data-cifra>'+esc(eur(cuenta.total))+'</b></p>'+
@@ -376,7 +377,7 @@ function paginaOferta(o,catalogo,imagen) {
       fuentes([...(d.fuentes || []),...(o.fuentesActuales || [])]))+
     compruebalo+
     '<div class="x-ficha-fin">'+compartirHtml(ORIGEN+rutaOferta(o),o.titulo)+'<a href="mailto:rwadares@gmail.com?subject='+encodeURIComponent('Corrección de ficha: '+o.titulo)+'">¿Ves un error en esta ficha?</a></div></div>'+
-    '<aside class="x-lado" aria-label="Contratar y guardar"><p class="x-lado-min"><span>Inversión mínima</span> <b data-cifra>'+esc(minimo)+'</b></p>'+
+    '<aside class="x-lado" aria-label="Contratar y guardar"><p class="x-lado-min"><span>Inversión mínima</span> <b data-cifra>'+esc(vista(minimo))+'</b></p>'+
       '<a class="x-b" href="'+esc(enlace(o.url))+'" target="_blank" rel="noopener noreferrer" data-campo="botonProveedor">'+(verOfertaEnProveedor(o,catalogo) ? 'Ver en la plataforma oficial' : SALIR_AL_PROVEEDOR)+' ↗</a>'+
       '<div class="x-lado-ac"><button class="x-chip" type="button" data-ficha-guardar aria-pressed="false">♡ Guardar</button><a class="x-chip" href="/#perfil-avisos">Alertas</a><a class="x-chip" href="/comparar/?o='+esc(o.slug)+'">Comparar</a></div>'+
       '<p class="x-lado-nota">El botón te lleva a la web oficial de la plataforma, fuera de RWAdar. Allí se contrata, con sus condiciones. <strong>RWAdar no custodia tu dinero</strong> ni recibe tus fondos. No es una recomendación de inversión.</p></aside></div>';

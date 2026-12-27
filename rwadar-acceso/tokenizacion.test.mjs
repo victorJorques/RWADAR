@@ -163,6 +163,23 @@ test('si CoinGecko falla o da 429: la última foto con su fecha y «foto-guardad
   }
 });
 
+test('una lectura de CoinGecko sin un tipo que ayer estaba, o con el total a menos de la mitad, no se enseña: sale la última foto completa con su fecha (27/12/2026)', async () => {
+  const MAÑANA = Date.parse('2026-11-11T09:50:00Z');
+  const conHoy = cambiar => () => new Response(JSON.stringify(JSON.parse(COINGECKO).map(c => cambiar({ ...c, updated_at: '2026-11-11T09:43:40.000Z' }))), { status: 200 });
+  const leer = async cambiar => (await montar({ reloj: () => MAÑANA, coingecko: conHoy(cambiar) }).pedir()).json();
+  const buena = await leer(c => c);
+  assert.equal(buena.fuente, 'coingecko'); assert.equal(buena.fecha, '2026-11-11');
+  for (const cambiar of [
+    c => (c.id === 'tokenized-private-credit' ? { ...c, market_cap: 0 } : c),
+    c => (c.id === 'tokenized-products' ? { ...c, market_cap: c.market_cap * 0.4 } : c),
+  ]) {
+    const d = await leer(cambiar);
+    assert.equal(modelo.resumenValido(d), true);
+    assert.equal(d.fuente, 'foto-guardada'); assert.equal(d.fecha, '2026-11-10'); assert.equal(d.total.valor, 49683537033);
+    assert.ok(d.tipos.some(t => t.clave === 'credito-privado')); assert.equal(d.serie.at(-1).fecha, '2026-11-10');
+  }
+});
+
 test('un plazo corta a CoinGecko colgado (6 s en el servidor)', async () => {
   const servidor = crearAccesoServidor({ cacheTokenizacion: null, ahora: () => AHORA,
     fetchImpl: (url, init) => new Promise((_, rechazar) => init.signal.addEventListener('abort', () => rechazar(new Error('abortada')))) });

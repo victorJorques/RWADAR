@@ -1,0 +1,290 @@
+{
+ "akt-api": {
+  "url": "https://shares.aktionariat.com/api/brokerbotsettings?ticker=DAKS",
+  "horaUtc": "2026-12-27T09:20:09Z",
+  "http": 200,
+  "archivo": "fuentes/akt-api.txt",
+  "sha256": "df091b0b6538b75488d9f1a2c4b6382930837aa6f3d0485a7a69c0dd521e8c8c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-home": {
+  "url": "https://shares.aktionariat.com/",
+  "horaUtc": "2026-12-27T09:20:04Z",
+  "http": 200,
+  "archivo": "fuentes/akt-home.txt",
+  "sha256": "df12a47dd3a3c7da1db78e4b1185ea70bc05728d35bf53715e082d53b0ad73ae",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-invest": {
+  "url": "https://shares.aktionariat.com/invest",
+  "horaUtc": "2026-12-27T09:20:14Z",
+  "http": 200,
+  "archivo": "fuentes/akt-invest.txt",
+  "sha256": "b8ec9a8eff005d41e4f38d7c4c668c23843f7ec9eb0bd2a5e5b6aa3a7b0eb908",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-raiz": {
+  "url": "https://shares.aktionariat.com",
+  "horaUtc": "2026-12-27T09:19:59Z",
+  "http": 200,
+  "archivo": "fuentes/akt-raiz.txt",
+  "sha256": "a0acd3529d25d7993b299f006e195fea7a652ff47ba2e1d66d8e4ea3629d7f05",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-terms": {
+  "url": "https://shares.aktionariat.com/investor-page-terms",
+  "horaUtc": "2026-12-27T09:20:18Z",
+  "http": 403,
+  "archivo": "fuentes/akt-terms.txt",
+  "sha256": "828983192e0bcf0e28e910cdff5041912cceac6a38103cb609565e9f56586b86",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-trade": {
+  "url": "https://shares.aktionariat.com/trade",
+  "horaUtc": "2026-12-27T09:20:23Z",
+  "http": 200,
+  "archivo": "fuentes/akt-trade.txt",
+  "sha256": "0996ec4ba9f45728932ef2ae1a4dfd9166b50670f2869e1aff104b1e4f19a206",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cc-datos-eur": {
+  "url": "https://data.spiko.io/eurspkcc/",
+  "horaUtc": "2026-12-27T09:19:54Z",
+  "http": 200,
+  "archivo": "fuentes/cc-datos-eur.txt",
+  "sha256": "41c52e3aa893040d3a609d308265bcabb677237f5aa94bb2ee8105bdf16b73c5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cc-datos-usd": {
+  "url": "https://data.spiko.io/spkcc/",
+  "horaUtc": "2026-12-27T09:19:49Z",
+  "http": 200,
+  "archivo": "fuentes/cc-datos-usd.txt",
+  "sha256": "1b4873a2abc9693c65b76cb3b393f394a0fb00dd73def50839cb3a54c7b80287",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "groma-invest": {
+  "url": "https://invest.groma.com/",
+  "horaUtc": "2026-12-27T09:21:40Z",
+  "http": 200,
+  "archivo": "fuentes/groma-invest.txt",
+  "sha256": "fbef56af4d1e13f9fdc9da4d41253eb0228a19af048ce8f432a8b90dd7242a2e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "injective-3fondos": {
+  "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+  "horaUtc": "2026-12-27T09:21:30Z",
+  "http": 200,
+  "archivo": "fuentes/injective-3fondos.txt",
+  "sha256": "ed26be88e07516785d9991397c91f3e92fc94ee9ba84ca4e7671b8f696784437",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kasu-edinet": {
+  "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZQ1J.pdf",
+  "horaUtc": "2026-12-27T09:35:27Z",
+  "http": 200,
+  "archivo": "fuentes/kasu-edinet.txt",
+  "sha256": "d5ec09ab049385e67898c0a16fe81a3600d8ab2836d93e287630c889edc3b9a7",
+  "nota": "PDF leído con curl y su agente por defecto; texto extraído con PyMuPDF (el extractor de siempre no trae los caracteres japoneses). SHA-256 del PDF: a8e75a5c45db6089cbfd8ad22bda1370642e2b81a2fbb883400987e4a047070b"
+ },
+ "lunker-ficha": {
+  "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+  "horaUtc": "2026-12-27T09:21:16Z",
+  "http": 200,
+  "archivo": "fuentes/lunker-ficha.txt",
+  "sha256": "300a33bb1085ca324ef58da3eb93baea17f81f591faa31dcf99de75a592bd464",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-glassnode": {
+  "url": "https://quantum.glassnode.com/",
+  "horaUtc": "2026-12-27T09:22:02Z",
+  "http": 200,
+  "archivo": "fuentes/nt-glassnode.txt",
+  "sha256": "aa09236ad16fcf344f226d6e6c0db39707166c63e3770be1454021d83fc7103f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-htx": {
+  "url": "https://www.htx.com/news/us-stocks-are-closed-for-christmas-how-is-tron-traded-on-huo-DIAdnoJKH/",
+  "horaUtc": "2026-12-27T09:22:13Z",
+  "http": 200,
+  "archivo": "fuentes/nt-htx.txt",
+  "sha256": "fe0f5fa2ee1842b58e0332c273a727472e44ef8cc00e20e62740b67e2da43238",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-japanst": {
+  "url": "https://japan-st.jp/articles/monthly-2026-12/",
+  "horaUtc": "2026-12-27T09:22:08Z",
+  "http": 200,
+  "archivo": "fuentes/nt-japanst.txt",
+  "sha256": "d94e000fe6755a98d72d9278db4bed7feb6875bf228323e78d49637caae2cdf4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "opp-ficha": {
+  "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/15266306-opportunity",
+  "horaUtc": "2026-12-27T09:21:21Z",
+  "http": 200,
+  "archivo": "fuentes/opp-ficha.txt",
+  "sha256": "4f222dd5d49ff9378850143f0c1a55591625ca9cd32517cb7ceeaa2168118abb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "osl-tk-bits": {
+  "url": "https://www.osl.com/hk-en/bits/article/osl-taikang-kaitai-usd-money-market-fund",
+  "horaUtc": "2026-12-27T09:21:06Z",
+  "http": 200,
+  "archivo": "fuentes/osl-tk-bits.txt",
+  "sha256": "97df8e763130bef1c87aa8f200f82e972c89724d35d1fc2225bce3b61dba45ff",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "osl-tk-faq": {
+  "url": "https://www.osl.com/hk-en/support/taikang-kaitai-usd-money-market-fund---introduction-faqs",
+  "horaUtc": "2026-12-27T09:21:11Z",
+  "http": 200,
+  "archivo": "fuentes/osl-tk-faq.txt",
+  "sha256": "9f5c4c2bd5af838abc480f5e1209efd566fc83970bf304f647fca171699403f4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "prosegur-nota": {
+  "url": "https://www.prosegurcash.com/media/articulo/prensa/prosegur-crypto-extiende-a-eu-reino-unido-plataforma-invertir-oro",
+  "horaUtc": "2026-12-27T09:21:49Z",
+  "http": 200,
+  "archivo": "fuentes/prosegur-nota.txt",
+  "sha256": "a0570c757b2c1a2af3e9be7fdaa8675b66bb28488e9977e04d619522f3af9f45",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r17c": {
+  "url": "https://geco.amf-france.org/back-office/document/download/438274",
+  "horaUtc": "2026-12-27T09:20:28Z",
+  "http": 500,
+  "archivo": "fuentes/r17c.txt",
+  "sha256": "12fb62cad2a5f9d2ce9a614d6c0a59ea5b9f4259d4becb6eba2f85bd01ae46bc",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r18": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c124199",
+  "horaUtc": "2026-12-27T09:20:34Z",
+  "http": 200,
+  "archivo": "fuentes/r18.txt",
+  "sha256": "87a4e0005dd861a73ef6e7283681a2e94edd08817ba09d7e353492f7ce70bba1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r19": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c79398",
+  "horaUtc": "2026-12-27T09:20:44Z",
+  "http": 200,
+  "archivo": "fuentes/r19.txt",
+  "sha256": "87a4e0005dd861a73ef6e7283681a2e94edd08817ba09d7e353492f7ce70bba1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r20": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c79399",
+  "horaUtc": "2026-12-27T09:20:39Z",
+  "http": 200,
+  "archivo": "fuentes/r20.txt",
+  "sha256": "87a4e0005dd861a73ef6e7283681a2e94edd08817ba09d7e353492f7ce70bba1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r22": {
+  "url": "https://registers.esma.europa.eu/publication/searchRegister?core=esma_registers_priii_documents",
+  "horaUtc": "2026-12-27T09:21:55Z",
+  "http": 200,
+  "archivo": "fuentes/r22.txt",
+  "sha256": "c65f8813234d8afe7a21765903f959b1785c54ad5cc50161217c6468c1edf1e1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r24": {
+  "url": "https://support.kraken.com/articles/xstocks-availability",
+  "horaUtc": "2026-12-27T09:20:50Z",
+  "http": 200,
+  "archivo": "fuentes/r24.txt",
+  "sha256": "bf7d203ab3ce60b47e7c451231fb4dc698bbd2935dfde9516cdd916826c3804c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r25": {
+  "url": "https://support.kraken.com/articles/xstocks-faq",
+  "horaUtc": "2026-12-27T09:20:55Z",
+  "http": 200,
+  "archivo": "fuentes/r25.txt",
+  "sha256": "2633239832dbe27ea761d692eed4429ef021edbb45e0bd6241ad9b234aefea4c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-eutbl": {
+  "url": "https://data.spiko.io/eutbl/",
+  "horaUtc": "2026-12-27T09:19:36Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-eutbl.txt",
+  "sha256": "cb051e82683c86068c0865978290d43356a3bab3df65c13bfc59d8443d060078",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-safo-chf": {
+  "url": "https://data.spiko.io/safo-chf/",
+  "horaUtc": "2026-12-27T09:19:27Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-safo-chf.txt",
+  "sha256": "5c9c5d5de7489a5abb1ebcb60ae10408d3aabe0466c707ea276711a4926147d5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-safo-eur": {
+  "url": "https://data.spiko.io/safo-eur",
+  "horaUtc": "2026-12-27T09:19:45Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-safo-eur.txt",
+  "sha256": "84286615cc1b44acfdc6b7afbadf17413dda6527c6f1d69a98f90ff4bfc6c7ec",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-safo-gbp": {
+  "url": "https://data.spiko.io/safo-gbp/",
+  "horaUtc": "2026-12-27T09:19:23Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-safo-gbp.txt",
+  "sha256": "d412fc691dc1b998492c581567bb1bb69a18535ad42dc2ec9728da3c02b1dbd0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-safo-usd": {
+  "url": "https://data.spiko.io/safo-usd/",
+  "horaUtc": "2026-12-27T09:19:18Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-safo-usd.txt",
+  "sha256": "70975a62506d94bfa850c17adc7522f23bcb70732c36ad304c83dcd198b79f03",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-uktbl": {
+  "url": "https://data.spiko.io/uktbl/",
+  "horaUtc": "2026-12-27T09:19:32Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-uktbl.txt",
+  "sha256": "11e1c55c316b170fd0f54b03690c15499b6e1b7e4fbf915d819f91f674fe74e7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-data-ustbl": {
+  "url": "https://data.spiko.io/ustbl/",
+  "horaUtc": "2026-12-27T09:19:41Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-data-ustbl.txt",
+  "sha256": "8b1c48f3a62d9358292de3a34c9efdf71858fe56223978b7a0677f19bf9482e4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "superstate-iroxx": {
+  "url": "https://superstate.com/assets/iroxx",
+  "horaUtc": "2026-12-27T09:21:35Z",
+  "http": 200,
+  "archivo": "fuentes/superstate-iroxx.txt",
+  "sha256": "0db52817c5352126f7d6353eb8291343a3812cfe04ed1d4b5f0512a06dfdd4a4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tzero-benji": {
+  "url": "https://www.tzero.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized",
+  "horaUtc": "2026-12-27T09:21:26Z",
+  "http": 200,
+  "archivo": "fuentes/tzero-benji.txt",
+  "sha256": "b6b7654e182fd0a112f7a320c3c2057053475c6344e668753e9c9d11a215b6a6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "virgo-soporte": {
+  "url": "https://support.kraken.com/articles/virgo-xpo",
+  "horaUtc": "2026-12-27T09:20:59Z",
+  "http": 200,
+  "archivo": "fuentes/virgo-soporte.txt",
+  "sha256": "ef207770b14d0cae66ecf1fa3e9801695a826886d3c6e4d84f1eb961185c8661",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

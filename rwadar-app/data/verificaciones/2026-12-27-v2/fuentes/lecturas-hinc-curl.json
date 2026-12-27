@@ -1,0 +1,10 @@
+{
+ "hinc-html": {
+  "url": "https://securitize.io/hinc",
+  "horaUtc": "2026-12-27T09:35:10Z",
+  "http": 200,
+  "archivo": "fuentes/hinc-html.txt",
+  "sha256": "271852c0dbde8fa104617a19bc481c03ed7e0b489e82615ddf8057fa911a0f37",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

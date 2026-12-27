@@ -38,6 +38,16 @@ function entradaValida(e) {
   return { foto, leidaEn: foto ? leidaEn : 0, reintentarDesde };
 }
 
+/* ¿Le falta a la lectura de ahora algo que la última foto guardada de otro día sí traía, o su total baja a menos de la
+   mitad? La misma regla que foto-diaria.mjs. El 14/12 y el 27/12/2026 CoinGecko dejó a cero el crédito privado y el total
+   en directo pasó de 53.317 a 23.240 millones: una caída que no existía. Esa lectura no se enseña: sale la última foto
+   completa, con su fecha. */
+function lecturaIncompleta(foto, historico) {
+  const anterior = foto && historico.fotos.filter(f => f.fecha < foto.fecha).at(-1);
+  if (!anterior) return false;
+  return Object.keys(anterior.tipos).some(clave => !foto.tipos[clave]) || foto.total.valor < anterior.total.valor / 2;
+}
+
 export function crearTokenizacionServidor({ fetchImpl, ahora = Date.now, plazoMs = 6000, cache, respuesta, leerTexto }) {
   // undefined: la Cache API del worker si existe; null: sin Cache API (pruebas).
   const cacheApi = () => (cache !== undefined ? cache : globalThis.caches?.default || null);
@@ -117,7 +127,8 @@ export function crearTokenizacionServidor({ fetchImpl, ahora = Date.now, plazoMs
       typeof activo === 'function' ? leerHistorico(activo, url.origin) : tokenizacionModelo.historicoVacio(),
       fotoActual(url.origin, waitUntil),
     ]);
-    return respuesta(tokenizacionModelo.resumir({ historico, actual: actual.foto, fuente: actual.fuente }));
+    const foto = lecturaIncompleta(actual.foto, historico) ? null : actual.foto;
+    return respuesta(tokenizacionModelo.resumir({ historico, actual: foto, fuente: foto ? actual.fuente : 'foto-guardada' }));
   };
 }
 

@@ -1,0 +1,298 @@
+{
+ "globalx-hscei": {
+  "url": "https://www.globalxetfs.com.hk/funds/hscei-covered-call-etf/",
+  "horaUtc": "2026-12-27T09:20:45Z",
+  "http": 200,
+  "archivo": "fuentes/globalx-hscei.txt",
+  "sha256": "5a407676db36ecea91e60950ca9e87d8cbbb69ccf7f6561fe228ece3408ad419",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "globalx-m1-osl": {
+  "url": "https://www.globalxetfs.com.hk/research/first-tokenized-fund-for-global-x-etf/",
+  "horaUtc": "2026-12-27T09:20:51Z",
+  "http": 200,
+  "archivo": "fuentes/globalx-m1-osl.txt",
+  "sha256": "631ea33268fe90650344e33e35777fd6f4c1147384a1d202f445579bb502155e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hsbc-guia": {
+  "url": "https://www.hsbc.com.hk/investments/products/mutual-funds/guide-to-tokenised-funds/",
+  "horaUtc": "2026-12-27T09:21:19Z",
+  "http": 200,
+  "archivo": "fuentes/hsbc-guia.txt",
+  "sha256": "5edb2d8cc50c8d11c5ac243016f3783480c9abb8713962f0583332f6486e3703",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "kraken-eu-xstocks": {
+  "url": "https://eu.kraken.com/xstocks",
+  "horaUtc": "2026-12-27T09:21:01Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-eu-xstocks.txt",
+  "sha256": "a62047eee86988de441031103b402e00dc750c8adf14a8981e25ac9ed34e6d5d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "mercado-rwaxyz": {
+  "url": "https://app.rwa.xyz/",
+  "horaUtc": "2026-12-27T09:22:03Z",
+  "http": 200,
+  "archivo": "fuentes/mercado-rwaxyz.txt",
+  "sha256": "cfd8700a4ccfb40335a9908d814b9e9545ac8328e8c875137193b5b07cb14ec6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-cijuf": {
+  "url": "https://cijuf.org.co/normatividad/ley/2026/ley-2646.html",
+  "horaUtc": "2026-12-27T09:21:07Z",
+  "http": 200,
+  "archivo": "fuentes/nt-cijuf.txt",
+  "sha256": "f4bdd2fbb581b958ad08f52fca79cadb419596ae23ae1c81eb789b4466c91777",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-corea-dt": {
+  "url": "https://www.dt.co.kr/article/12102533",
+  "horaUtc": "2026-12-27T09:21:52Z",
+  "http": 200,
+  "archivo": "fuentes/nt-corea-dt.txt",
+  "sha256": "b53e95c7ef6cd8536c6aeb6f39fb6ff4b01c930a762e6674819a15bb78fbc9ce",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-criptoinforme": {
+  "url": "https://criptoinforme.com/legal/ley-2646-rescate-economico-firmada-5-cripto-colombia/",
+  "horaUtc": "2026-12-27T09:21:57Z",
+  "http": 200,
+  "archivo": "fuentes/nt-criptoinforme.txt",
+  "sha256": "4b0c710e91b12f9aa3f109d26fbbc3e82877da8d993927a6f9eeb4df7d0e4e1a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-ley2646": {
+  "url": "https://cijuf.org.co/sites/cijuf.org.co/files/normatividad/2026/LEY%202646%20-DE%20DIC%2024%202026.pdf",
+  "horaUtc": "2026-12-27T09:21:03Z",
+  "http": 200,
+  "archivo": "fuentes/nt-ley2646.txt",
+  "sha256": "9c7b6a9f5056fcfb18c985e7a952358a322f15b257bd251e8c4afdb29a60df70",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "nt-showa": {
+  "url": "https://www.s-l.co.jp/images/uploads/261225_sl_tz_jpysc_j.pdf",
+  "horaUtc": "2026-12-27T09:21:59Z",
+  "http": 200,
+  "archivo": "fuentes/nt-showa.txt",
+  "sha256": "f0a7d5faecd769ee515bd008d0d4dd2573e53aaf0a1bd551445501fcc2a02fde",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "prosegur-transp": {
+  "url": "https://prosegurdigitalgold.com/transparency",
+  "horaUtc": "2026-12-27T09:21:27Z",
+  "http": 200,
+  "archivo": "fuentes/prosegur-transp.txt",
+  "sha256": "6394878960af27594ab8ba11f63260e9f7ba8a246ee1c9c684dd9ad52250fcb9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r01-b": {
+  "url": "https://assets.backed.fi/legal-documentation",
+  "horaUtc": "2026-12-27T09:21:32Z",
+  "http": 200,
+  "archivo": "fuentes/r01-b.txt",
+  "sha256": "7e569bbca6ed1e427287758e85862804f3a3fd1af984f7c71e828da2d68ebf32",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r16-b": {
+  "url": "https://eu.kraken.com/legal/risk-disclosure",
+  "horaUtc": "2026-12-27T09:20:56Z",
+  "http": 200,
+  "archivo": "fuentes/r16-b.txt",
+  "sha256": "151d67cb006bd741f16de3f4d034cca46e1c2ac97d0693e30e6e935eac572909",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-en": {
+  "url": "https://robinhood.com/eu/en/invest",
+  "horaUtc": "2026-12-27T09:20:23Z",
+  "http": 200,
+  "archivo": "fuentes/robin-en.txt",
+  "sha256": "e396c12f54a9108d1a4d97e2a8ba4f7c0f9a818afe256a501ced4cdd53988c21",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-invest": {
+  "url": "https://robinhood.com/eu/es/invest",
+  "horaUtc": "2026-12-27T09:20:28Z",
+  "http": 200,
+  "archivo": "fuentes/robin-invest.txt",
+  "sha256": "d5169f0d8bbabb0bbef3b1024728547ad20d6e7e166ef26e9d83d700e8daedf9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-nota": {
+  "url": "https://robinhood.com/newsroom/europe-investment-gap-why-investors-are-turning-to-new-technologies-to-access-markets/",
+  "horaUtc": "2026-12-27T09:20:37Z",
+  "http": 200,
+  "archivo": "fuentes/robin-nota.txt",
+  "sha256": "00795cd72f9cde41dd6a97bdb95af09aab6db7f9727fecf4c7bfdea7f2cb1342",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-venta": {
+  "url": "https://robinhood.com/eu/es/support/articles/buy-and-sell-stock-tokens/",
+  "horaUtc": "2026-12-27T09:20:32Z",
+  "http": 200,
+  "archivo": "fuentes/robin-venta.txt",
+  "sha256": "24c6ce6767bd2e02489b45e505d3deb955430b28c4d5fce9b8f247c340dc6857",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "seza-aviso": {
+  "url": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/public-offering-notice-es-los-senderos-zacatecoluca.pdf",
+  "horaUtc": "2026-12-27T09:19:54Z",
+  "http": 200,
+  "archivo": "fuentes/seza-aviso.txt",
+  "sha256": "ef6cbd2161eaea7943ce8693b9824d23d1793ffb1c0fca05b600d3899b44c977",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "seza-cert": {
+  "url": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/certification-es-los-senderos-zacatecoluca.pdf",
+  "horaUtc": "2026-12-27T09:19:54Z",
+  "http": 200,
+  "archivo": "fuentes/seza-cert.txt",
+  "sha256": "d8b59145ae637775b1f61cd7f48b5a2bb472f633ca9dacee1b1f771409261d2d",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "seza-dir": {
+  "url": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf",
+  "horaUtc": "2026-12-27T09:19:54Z",
+  "http": 200,
+  "archivo": "fuentes/seza-dir.txt",
+  "sha256": "674900a04accca9999fabfcf705f886b2078f2df45d012e8b4b6d725fd13d952",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "seza-terminos": {
+  "url": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/terms-es-los-senderos-zacatecoluca.pdf",
+  "horaUtc": "2026-12-27T09:19:54Z",
+  "http": 200,
+  "archivo": "fuentes/seza-terminos.txt",
+  "sha256": "38ec17b499a6df3576247f7f868ef8ff76b24398cc045662eaead3b7cca555e7",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "seza-web": {
+  "url": "https://www.tohkn.com/es/issuances/SEZA",
+  "horaUtc": "2026-12-27T09:19:50Z",
+  "http": 200,
+  "archivo": "fuentes/seza-web.txt",
+  "sha256": "5f07a870d6c066ce814802cda53a3eb6c605a5eaf7d34e5cac741691d7140495",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "spiko-api-clases": {
+  "url": "https://public-api.spiko.io/v0/share-classes",
+  "horaUtc": "2026-12-27T09:21:12Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-clases.txt",
+  "sha256": "43dec9fc0b65158c6c620839d2ed6d91d9094561769428094c4373826069a693",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-vara": {
+  "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+  "horaUtc": "2026-12-27T09:21:37Z",
+  "http": 200,
+  "archivo": "fuentes/stake-vara.txt",
+  "sha256": "2c108a4e5dc95d6d03b8aa06679bfec3d78dd911ed6851b8fe149e8c5b983db2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-condiciones": {
+  "url": "https://tokinvest.capital/brokerage-terms",
+  "horaUtc": "2026-12-27T09:20:09Z",
+  "http": 200,
+  "archivo": "fuentes/tk-condiciones.txt",
+  "sha256": "4c2d794de5e165736d9176d75537a442c0b481bfcc1a573b250baf9f9296a8c0",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-franklin-caso": {
+  "url": "https://tokinvest.capital/case-studies/franklin-templeton",
+  "horaUtc": "2026-12-27T09:20:00Z",
+  "http": 200,
+  "archivo": "fuentes/tk-franklin-caso.txt",
+  "sha256": "b15813953a0a4811f31843d87f2ba35c9a32e4cee5ff1ed152cd0b22771dd050",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-great-caso": {
+  "url": "https://tokinvest.capital/case-studies/great-hampton-street-works",
+  "horaUtc": "2026-12-27T09:20:19Z",
+  "http": 200,
+  "archivo": "fuentes/tk-great-caso.txt",
+  "sha256": "ad9fb94375c7701f701f651a3bc2c6d6da835e49cfcff8aec295285f96ba0441",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-lynxcap-caso": {
+  "url": "https://tokinvest.capital/case-studies/lynxcap",
+  "horaUtc": "2026-12-27T09:20:04Z",
+  "http": 200,
+  "archivo": "fuentes/tk-lynxcap-caso.txt",
+  "sha256": "f9d112bad827f239ecd4f2f8c62f9923a2ba6796f1f34e69848a15faaeaec0a9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-plata-caso": {
+  "url": "https://tokinvest.capital/case-studies/worlds-largest-silver-bar",
+  "horaUtc": "2026-12-27T09:20:14Z",
+  "http": 200,
+  "archivo": "fuentes/tk-plata-caso.txt",
+  "sha256": "c5c9bada4babf067328f3d4dfdebd2b34677aac0063ab6a80aa5f45c95d083d9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-emisiones": {
+  "url": "https://www.tohkn.com/en/issuances",
+  "horaUtc": "2026-12-27T09:19:18Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-emisiones.txt",
+  "sha256": "467f20a282f8d29e5ae341f8fc5edaeec6a5a1bb60b23c5a020b8e1e47cbc786",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-iber1": {
+  "url": "https://www.tohkn.com/en/issuances/iber1",
+  "horaUtc": "2026-12-27T09:19:32Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-iber1.txt",
+  "sha256": "c52c2f6c41c4308360b24b5b509abd3de0e2806e022d0688df45ba6ebd67be2f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-mmlti1": {
+  "url": "https://www.tohkn.com/en/issuances/mmlti1",
+  "horaUtc": "2026-12-27T09:19:41Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-mmlti1.txt",
+  "sha256": "4ebb52cde6554f2e4f7dc8724e0029f9803abb095ed4be3d64d330009c2eaa24",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-rncrrev": {
+  "url": "https://www.tohkn.com/en/issuances/rncrrev",
+  "horaUtc": "2026-12-27T09:19:45Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-rncrrev.txt",
+  "sha256": "c37a78ce41e403ee67e4e3e3b663d2d7a9171d4b8a177c95219690c7586bd76d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-terms": {
+  "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+  "horaUtc": "2026-12-27T09:19:37Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-terms.txt",
+  "sha256": "8eb1fa8009e9f680833b2d44fa091a296418b225de984e8d440e2cf9583e50fa",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-us-ficha": {
+  "url": "https://www.tohkn.com/es/issuances/us-public-markets",
+  "horaUtc": "2026-12-27T09:19:23Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-us-ficha.txt",
+  "sha256": "ba5fec897ac29acf75f3681e65269d43437b90a541d1a49ce06c01e65f2c5c81",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tohkn-us-terminos": {
+  "url": "https://www.tohkn.com/assets/documents/issuances/us-public-markets/terms-es-us-public-markets.pdf",
+  "horaUtc": "2026-12-27T09:19:14Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-us-terminos.txt",
+  "sha256": "0e6f2fb653b79f02055795dbeee0bc268eebc5f3361c86800bfa55049feb7308",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "tohkn-us-transparencia": {
+  "url": "https://www.tohkn.com/es/issuances/us-public-markets/transparency",
+  "horaUtc": "2026-12-27T09:19:27Z",
+  "http": 200,
+  "archivo": "fuentes/tohkn-us-transparencia.txt",
+  "sha256": "11b413d902fc835d679e93aa47aca0f90069be53b67910f51328ca5c5bf2b236",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

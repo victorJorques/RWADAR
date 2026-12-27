@@ -1,0 +1,26 @@
+{
+ "z-exio-an": {
+  "url": "https://www.ex.io/en/support/announcements/new-offering-us-treasury-note-token-ustnt-is-now-available-on-ex-io",
+  "horaUtc": "2026-12-27T09:28:57Z",
+  "http": 200,
+  "archivo": "fuentes/z-exio-an.txt",
+  "sha256": "c9a3b6bb89be049204c4ce1b0405a48932eddbfcb3a8fa6d942f3da1a32a471f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "z-exio-b44": {
+  "url": "https://www.ex.io/en/rwa-market/product/USTNT-B44",
+  "horaUtc": "2026-12-27T09:28:52Z",
+  "http": 200,
+  "archivo": "fuentes/z-exio-b44.txt",
+  "sha256": "5fbf81a8b6085a8b3a5a9660789e7364953802f9647c8cb5d583723d959fe3fb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "z-exio-tk": {
+  "url": "https://www.ex.io/en/rwa-market/product/TKUSD",
+  "horaUtc": "2026-12-27T09:29:03Z",
+  "http": 200,
+  "archivo": "fuentes/z-exio-tk.txt",
+  "sha256": "fd6a5fbfc505f24a8be595b7dc6394bde057313de261bf3159131b4e6b99c757",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

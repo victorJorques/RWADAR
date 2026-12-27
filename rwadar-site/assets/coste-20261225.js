@@ -24,9 +24,10 @@
   function pintar() {
     const importe = IMPORTES[Number($('costeImporte').value)] || 1000, anios = Number($('costeAnios').value) || 1, pais = $('costePais').value;
     $('costeImporteTxt').textContent = euros(importe); $('costeAniosTxt').textContent = anios;
-    const lista = ofertas.map(o => ({ o, c: modelo.costeEnEuros(o.coste, importe, anios), e: motor.estadoEnPais(o, pais).estado })).filter(x => x.c && (x.e !== 'no_disponible' || x.o.slug === pedida))
+    const hoy = ofertas.map(o => modelo.paraComparar(o)); // lo vencido (día de España) no entra en la cuenta
+    const lista = hoy.map(o => ({ o, c: modelo.costeEnEuros(o.coste, importe, anios), e: motor.estadoEnPais(o, pais).estado })).filter(x => x.c && (x.e !== 'no_disponible' || x.o.slug === pedida))
       .sort((a, b) => (b.o.slug === pedida) - (a.o.slug === pedida) || a.c.total - b.c.total || a.o.titulo.localeCompare(b.o.titulo, 'es'));
-    const tope = Math.max(...lista.map(x => x.c.total), 0), caja = $('costeLista'), sin = ofertas.length - ofertas.filter(o => o.coste).length;
+    const tope = Math.max(...lista.map(x => x.c.total), 0), caja = $('costeLista'), sin = hoy.length - hoy.filter(o => o.coste).length;
     $('costeEstado').textContent = euros(importe) + ' durante ' + anios + (anios === 1 ? ' año' : ' años') + ' en ' + lista.length + ' ofertas que publican algún coste. Otras ' + sin + ' no lo publican o hay que leerlo en su ficha.';
     caja.replaceChildren();
     for (const [titulo, texto, grupo] of [['Publican todo', 'Al entrar, cada año y al salir.', lista.filter(x => x.c.completo)], ['Les falta algún dato', 'La suma es lo mínimo que sabemos: pueden costar más.', lista.filter(x => !x.c.completo)]]) {
