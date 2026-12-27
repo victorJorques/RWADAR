@@ -1,0 +1,26 @@
+{
+ "c-esma": {
+  "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+  "horaUtc": "2026-12-27T09:28:46Z",
+  "http": 200,
+  "archivo": "fuentes/c-esma.txt",
+  "sha256": "fec6ab7cb7e17bf453149e78937dc90ccd13008e13fba2445d4967ee73ab0ec4",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "c-ft": {
+  "url": "https://sppdownloaddocumentservice.l-p-a.com/api/DownloadDocument/UPI/CH1588667217/BF%20Final%20Terms%20AND%20Summary%20(PDF)",
+  "horaUtc": "2026-12-27T09:28:46Z",
+  "http": 200,
+  "archivo": "fuentes/c-ft.txt",
+  "sha256": "edf6ec33ebbae61a8c57f4076b0f11de9d6a0e6473fc70f8b9399416851b94e2",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "c-geco-doc": {
+  "url": "https://geco.amf-france.org/back-office/document/download/438274",
+  "horaUtc": "2026-12-27T09:28:45Z",
+  "http": 500,
+  "archivo": "fuentes/c-geco-doc.txt",
+  "sha256": "01e49909f55abfcc87547e599d42777e92ab74a2ec9cc5803782a8eef83cad59",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

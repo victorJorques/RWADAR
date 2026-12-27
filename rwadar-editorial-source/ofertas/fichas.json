@@ -312,17 +312,6 @@
    "concepto": "una planta de reciclaje de plástico"
   },
   {
-   "slug": "tohkn-mmlti1",
-   "escena": "cartera_credito",
-   "lugar": "El Salvador",
-   "pasos": [
-    "Compras tokens de deuda",
-    "MultiMoney paga interés mensual",
-    "Recuperas el capital al final"
-   ],
-   "concepto": "una oficina de crédito"
-  },
-  {
    "slug": "tohkn-rncrrev",
    "escena": "condominio",
    "lugar": "San Salvador · El Salvador",
@@ -1055,6 +1044,172 @@
     "Lo devuelves a Ondo en dólares"
    ],
    "concepto": "acciones y ETF de EE. UU. que siguen los tokens"
+  },
+  {
+   "slug": "stake-us-healthcare-assets-stk-gfh-hcf5",
+   "escena": "edificio",
+   "op": {
+    "pisos": 2,
+    "mat": "ladrillo",
+    "semilla": 2501
+   },
+   "lugar": "Estados Unidos",
+   "pasos": [
+    "Abres cuenta en Stake",
+    "Compras tokens del fondo",
+    "Reparto de rentas, si lo hay"
+   ],
+   "concepto": "un centro médico ambulatorio genérico en EE. UU."
+  },
+  {
+   "slug": "spiko-cash-carry-usd",
+   "escena": "tesoro",
+   "lugar": "París · Francia",
+   "pasos": [
+    "Abres cuenta con KYC",
+    "Transfieres dólares",
+    "Pides el reembolso"
+   ],
+   "concepto": "un fondo que combina activos al contado y futuros, representado por una oficina parisina genérica"
+  },
+  {
+   "slug": "spiko-cash-carry-eur",
+   "escena": "tesoro",
+   "lugar": "París · Francia",
+   "pasos": [
+    "Abres cuenta con KYC",
+    "Transfieres euros",
+    "Pides el reembolso"
+   ],
+   "concepto": "un fondo que combina activos al contado y futuros, representado por una sala de reuniones genérica de París"
+  },
+  {
+   "slug": "tohkn-sezaa-senderos-zacatecoluca",
+   "escena": "condominio",
+   "lugar": "Zacatecoluca · El Salvador",
+   "pasos": [
+    "Compras tokens del tramo A",
+    "Se venden las viviendas",
+    "Cobras de esas ventas"
+   ],
+   "concepto": "una vivienda sencilla de una urbanización"
+  },
+  {
+   "slug": "tohkn-sezab-senderos-zacatecoluca",
+   "escena": "condominio",
+   "lugar": "Zacatecoluca · El Salvador",
+   "pasos": [
+    "Compras tokens del tramo B",
+    "Se venden las viviendas",
+    "Cobras si supera el objetivo"
+   ],
+   "concepto": "una calle de viviendas junto a un volcán"
+  },
+  {
+   "slug": "monetae-lunker1i-aria-utila",
+   "escena": "edificio",
+   "op": {
+    "pisos": 6,
+    "mat": "blanco",
+    "semilla": 2506
+   },
+   "lugar": "Santa Tecla · El Salvador",
+   "pasos": [
+    "Compras tokens de ingresos",
+    "Se venden los apartamentos",
+    "Cobras lo que sobre, si sobra"
+   ],
+   "concepto": "una torre de apartamentos en Santa Tecla"
+  },
+  {
+   "slug": "monetae-hencorp-opportunity-token",
+   "escena": "cartera_credito",
+   "lugar": "El Salvador",
+   "pasos": [
+    "Compras tokens del fondo",
+    "El valor cambia cada día",
+    "Pides el rescate"
+   ],
+   "concepto": "una cartera de renta fija gestionada desde una oficina"
+  },
+  {
+   "slug": "alterna-kasumigaseki-osaka-hotel-2027",
+   "escena": "terreno",
+   "lugar": "Osaka · Japón",
+   "pasos": [
+    "Se abre el plazo en enero",
+    "El hotel paga por el suelo",
+    "Se vende al final"
+   ],
+   "concepto": "el suelo de un hotel en Osaka"
+  },
+  {
+   "slug": "kraken-virgo-vrgoxpo",
+   "escena": "empresa",
+   "op": {
+    "forma": "oficina"
+   },
+   "lugar": "Bermudas",
+   "pasos": [
+    "Kraken abre la venta",
+    "Pides tokens donde se admita",
+    "Recibes lo que te asignen"
+   ],
+   "concepto": "las oficinas de una empresa que prepara su salida a bolsa"
+  },
+  {
+   "slug": "lofty-tepuy-juan-dolio-102b",
+   "escena": "edificio",
+   "op": {
+    "pisos": 3,
+    "mat": "blanco",
+    "semilla": 2510
+   },
+   "lugar": "Juan Dolio · Rep. Dominicana",
+   "pasos": [
+    "Compras participaciones",
+    "El apartamento se alquila",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "un apartamento junto a la playa en Juan Dolio"
+  },
+  {
+   "slug": "lofty-84-madison-ave-albany",
+   "escena": "edificio",
+   "op": {
+    "pisos": 3,
+    "mat": "ladrillo",
+    "semilla": 84
+   },
+   "lugar": "Albany · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "La casa se alquila",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa adosada de ladrillo en Albany"
+  },
+  {
+   "slug": "lofty-724-3rd-ave-watervliet",
+   "escena": "casa",
+   "lugar": "Watervliet · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "La casa se alquila",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa de madera de dos plantas en Watervliet"
+  },
+  {
+   "slug": "lofty-323-e-9th-st-davenport",
+   "escena": "casa",
+   "lugar": "Davenport · EE. UU.",
+   "pasos": [
+    "Compras participaciones",
+    "La casa se alquila",
+    "Vendes a otro inversor"
+   ],
+   "concepto": "una casa unifamiliar con porche en Davenport"
   }
  ]
 }

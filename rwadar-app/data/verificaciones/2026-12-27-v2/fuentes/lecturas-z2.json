@@ -1,0 +1,26 @@
+{
+ "c-exio1": {
+  "url": "https://www.ex.io/en/rwa-market/product/USTNT-B44",
+  "horaUtc": "2026-12-27T09:28:47Z",
+  "http": 200,
+  "archivo": "fuentes/c-exio1.txt",
+  "sha256": "89bd478f4ff02558e8b73a52355fd62dd8a5c5315add5b05ec0d19ddd8a2cdc9",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "c-fobxx": {
+  "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+  "horaUtc": "2026-12-27T09:28:45Z",
+  "http": 200,
+  "archivo": "fuentes/c-fobxx.txt",
+  "sha256": "17f1105e7866fc582cab4014bfc75d4ad90452a4b175248d7e63dc95f9a52f4d",
+  "nota": "PDF público, texto con pdftotext; curl (agente por defecto), sin sesión"
+ },
+ "c-geco199": {
+  "url": "https://geco.amf-france.org/produit-d-epargne/c124199",
+  "horaUtc": "2026-12-27T09:28:46Z",
+  "http": 200,
+  "archivo": "fuentes/c-geco199.txt",
+  "sha256": "a263d1f9bdb102612284cdfafa47eef86205164154321c194e1e5a1d696736d9",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

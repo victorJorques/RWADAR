@@ -3,12 +3,14 @@
    portada (la misma clave de almacenamiento). La selección va en la dirección (?o=a,b,c), para poder compartirla; no
    se envía a RWAdar. Los datos salen de /datos/comparar.json, que rwadar-paginas.js escribe con el catálogo. */
 (() => {
-  const raiz = document.getElementById('comparar'), motor = globalThis.RWAdarDisponibilidad;
+  const raiz = document.getElementById('comparar'), motor = globalThis.RWAdarDisponibilidad, modelo = globalThis.RWAdarFichaEditorial;
   if (!raiz || !motor) return;
   const CLAVE_PAIS = 'rwadar-pais-residencia', SIN = 'Sin confirmar';
   const $ = id => document.getElementById(id);
   const selectores = [1, 2, 3].map(n => $('compararO' + n)), estado = $('compararEstado');
   let ofertas = [];
+  /* Con la revisión vencida (día de España) no se enseña mínimo, coste, salida, país ni título comercial. */
+  const aplicarVigencia = lista => modelo && modelo.paraComparar ? lista.map(o => modelo.paraComparar(o)) : [];
   const corta = d => /^\d{4}-\d\d-\d\d$/.test(d) ? d.split('-').reverse().join('/') : SIN;
   const el = (tag, clase, texto) => { const n = document.createElement(tag); if (clase) n.className = clase; if (texto !== undefined) n.textContent = texto; return n; };
   const guardado = () => { try { return motor.normalizarCodigo(localStorage.getItem(CLAVE_PAIS)); } catch { return ''; } };
@@ -16,10 +18,10 @@
 
   function elegidas() {
     const vistas = new Set();
-    return selectores.map(s => s.value).filter(v => v && !vistas.has(v) && vistas.add(v)).map(v => ofertas.find(o => o.slug === v)).filter(Boolean);
+    return selectores.map(s => s.value).filter(v => v && !vistas.has(v) && vistas.add(v)).map(v => aplicarVigencia(ofertas.filter(o => o.slug === v))[0]).filter(Boolean);
   }
   /* El coste en euros del importe y los años elegidos, con lo que publica cada fuente (ficha-editorial). */
-  const IMPORTES = [100, 250, 500, 1000, 2500, 5000, 10000, 50000, 100000], modelo = globalThis.RWAdarFichaEditorial;
+  const IMPORTES = [100, 250, 500, 1000, 2500, 5000, 10000, 50000, 100000];
   const euros = n => n.toLocaleString('es-ES', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2, useGrouping: 'always' }) + ' €';
   const importe = () => IMPORTES[Number($('compararImporte').value)] || 1000, anios = () => Number($('compararAnios').value) || 1;
   const FILAS = [
@@ -40,7 +42,7 @@
     ['Cómo se sale', o => o.salida], ['Quién lo guarda', o => o.custodia], ['Supervisión', o => o.supervision],
     ['Revisada', o => {
       const hoy = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' });
-      return corta(o.revisada) + (hoy > o.caduca ? ' · toca volver a comprobarla' : '');
+      return corta(o.revisada) + (hoy > o.caduca || o.vigente === false ? ' · toca volver a comprobarla' : '');
     }],
     ['Más detalle', o => {
       const caja = el('span', 'comparar-enlaces'), ficha = el('a', '', 'Ver ficha'), web = enlaceSeguro(o.url);
@@ -85,7 +87,7 @@
     const tipos = [...new Set(ofertas.map(o => o.categoria))].sort((a, b) => a.localeCompare(b, 'es'));
     for (const s of selectores) for (const tipo of tipos) {
       const g = document.createElement('optgroup'); g.label = tipo;
-      for (const o of ofertas) if (o.categoria === tipo) g.append(new Option(o.titulo, o.slug));
+      for (const o of aplicarVigencia(ofertas)) if (o.categoria === tipo) g.append(new Option(o.titulo, o.slug));
       s.append(g);
     }
     // Sin ofertas en la dirección, se empieza por las guardadas sin cuenta en este navegador.

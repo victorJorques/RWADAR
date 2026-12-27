@@ -1,0 +1,290 @@
+{
+ "alterna-campana": {
+  "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0",
+  "horaUtc": "2026-12-27T09:21:20Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-campana.txt",
+  "sha256": "b61b63a346dca3948006de4f35686d21bd110526cebf29452edd937fb51e3b2d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "alterna-faq": {
+  "url": "https://alterna-z.com/seminar/d9m61f28l0ho9ibt4ae0",
+  "horaUtc": "2026-12-27T09:21:25Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-faq.txt",
+  "sha256": "d2978f047d5781c14ee1caa561eaee76fce6e635db7b298446583230a415a42a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "alterna-web": {
+  "url": "https://alterna-z.com/",
+  "horaUtc": "2026-12-27T09:21:15Z",
+  "http": 200,
+  "archivo": "fuentes/alterna-web.txt",
+  "sha256": "8b0a76ca88e8e02d7312e77b953effe2cc938b5d6d2ef2eaf88eee93533c3358",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "bhkd-folleto": {
+  "url": "https://www.blackrock.com/hk/en/literature/prospectus/bpfii-blackrock-hkd-digital-liquidity-fund-prospectus-hk-en.pdf",
+  "horaUtc": "2026-12-27T09:21:10Z",
+  "http": 200,
+  "archivo": "fuentes/bhkd-folleto.txt",
+  "sha256": "5266d0873f103efa7756aec278bf085b48b6f3b44b753714a0581ff902c10fa1",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bhkd-kfs": {
+  "url": "https://www.blackrock.com/hk/en/literature/key-fact-statement/bpfii-blackrock-hkd-digital-liquidity-fund-tokenized-classes-product-key-facts-hk-en.pdf",
+  "horaUtc": "2026-12-27T09:21:09Z",
+  "http": 200,
+  "archivo": "fuentes/bhkd-kfs.txt",
+  "sha256": "d4c3726185b26cf83ab9c2cc44f831ba1fcc37f370177d2fe8784766b6273a46",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "bhkd-web": {
+  "url": "https://www.blackrock.com/hk/en/investment-ideas/hkd-digital-liquidity-fund",
+  "horaUtc": "2026-12-27T09:21:09Z",
+  "http": 200,
+  "archivo": "fuentes/bhkd-web.txt",
+  "sha256": "d49b3b553283182466825a56ab478433b58f27deb5431e37fd4c0e39d1231fcf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "buidl": {
+  "url": "https://securitize.io/blackrock/buidl",
+  "horaUtc": "2026-12-27T09:20:57Z",
+  "http": 200,
+  "archivo": "fuentes/buidl.txt",
+  "sha256": "81e08cc5ec38a716718d62c23ad966c4c03806143fc730087b263e64de76df8a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-5299": {
+  "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=5299",
+  "horaUtc": "2026-12-27T09:19:49Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-5299.txt",
+  "sha256": "f4db352168cd27ae90fa3d3102e1ec9bdfa2144c1d2908ef31926a8505021751",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-cripto": {
+  "url": "https://www.cnmv.es/Docportal/Proveedores-Servicios-Criptoactivos/Listado_ProveedoresCriptoactivos.pdf",
+  "horaUtc": "2026-12-27T09:19:51Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-cripto.txt",
+  "sha256": "a60a809dd3625cfaa287979689303cf14107142d6d30e0fb3e35cf9f280a40a5",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "cnmv-kraken-clp": {
+  "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp?tipo=CLP&numero=4474",
+  "horaUtc": "2026-12-27T09:20:12Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-kraken-clp.txt",
+  "sha256": "0c6955e42ff96c314eba0220795dcf25bf80a4c5669742c518bd79f8d1321569",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "cnmv-spiko-clp": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&lang=es",
+  "horaUtc": "2026-12-27T09:19:21Z",
+  "http": 200,
+  "archivo": "fuentes/cnmv-spiko-clp.txt",
+  "sha256": "bd0c8d569ada953fd4b00d7210ce594d87e5161be3b37cd5ad89266ad6f71c04",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "franklin-sg": {
+  "url": "https://www.franklintempleton.com.sg/our-funds/price-and-performance-money-funds/products/41715/A/franklin-onchain-u-s-dollar-short-term-money-market-fund/SGXZ71843866",
+  "horaUtc": "2026-12-27T09:21:43Z",
+  "http": 200,
+  "archivo": "fuentes/franklin-sg.txt",
+  "sha256": "ab2bd29a28e303d507e5f5ebe4f4a65c99b74baac872f63e438c4290488b209b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "globalx-m1-kfs": {
+  "url": "https://investments.miraeasset.com.hk/docs/ETF/eKFS-18-Global-X-HSCEI-Covered-Call-Active-ETF_tokenised-unlisted-class.pdf?v=1.5",
+  "horaUtc": "2026-12-27T09:21:37Z",
+  "http": 200,
+  "archivo": "fuentes/globalx-m1-kfs.txt",
+  "sha256": "719ca33ea5ec774f5916546bd7d3efcae4cf8e62ff265c7ddad87ace14ebc78b",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "groma-reit": {
+  "url": "https://www.gromareit.com/",
+  "horaUtc": "2026-12-27T09:21:47Z",
+  "http": 200,
+  "archivo": "fuentes/groma-reit.txt",
+  "sha256": "70ceacf0419294936075a67024333a101313e20dc6988f8759857c9da82cc745",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lynxcap-terminos": {
+  "url": "https://lynxcapinvestments.com/build/token/img/Final%20Terms%20LCL%20Opp%203_Tokens%20AC_rtl_exec.pdf",
+  "horaUtc": "2026-12-27T09:21:43Z",
+  "http": 200,
+  "archivo": "fuentes/lynxcap-terminos.txt",
+  "sha256": "042a3edfeb8397d38a14eb6b50c359b007bbeb28d99e413c7a310235c671da9e",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "monetae-confianza": {
+  "url": "https://monetae.io/centro-de-confianza",
+  "horaUtc": "2026-12-27T09:21:30Z",
+  "http": 200,
+  "archivo": "fuentes/monetae-confianza.txt",
+  "sha256": "46ffb0d0e6f2dcf92caa442e5f2574f4baaf09d53adfd517affc300cd8aca312",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-fpt": {
+  "url": "https://fpt.com/en/news/sbi-holdings-fpt-gelex-and-vixex-collaborate-to-advance-blockchain-technology-and-digital-finance",
+  "horaUtc": "2026-12-27T09:22:12Z",
+  "http": 200,
+  "archivo": "fuentes/nt-fpt.txt",
+  "sha256": "3ab0814b7ed344e2d06c20423c1fabc797b04ddc6fa262ab9dbb7579220e2957",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-glass-met": {
+  "url": "https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/",
+  "horaUtc": "2026-12-27T09:22:02Z",
+  "http": 200,
+  "archivo": "fuentes/nt-glass-met.txt",
+  "sha256": "5e9bbf10b8fd32877586d70f22131b145b930b6ebc06881d6bc064034edc2114",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-objective": {
+  "url": "https://theobjective.com/economia/2026-12-26/hacienda-confidencial-fiscalizar-criptomonedas/",
+  "horaUtc": "2026-12-27T09:22:07Z",
+  "http": 200,
+  "archivo": "fuentes/nt-objective.txt",
+  "sha256": "41903c3ab23d31db551e38d72cac8cdf63dac2588839121d15c306b96b5d9f8a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "opp-plus": {
+  "url": "https://monetae.io/cuenta-monetae-plus",
+  "horaUtc": "2026-12-27T09:21:35Z",
+  "http": 200,
+  "archivo": "fuentes/opp-plus.txt",
+  "sha256": "ce20a01d5911ad36cabcd54c650f835ca14402c9a6db2c9ed63ce5fdb72757af",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "prosegur-crypto": {
+  "url": "https://www.prosegurcrypto.com/digital-gold",
+  "horaUtc": "2026-12-27T09:21:56Z",
+  "http": 200,
+  "archivo": "fuentes/prosegur-crypto.txt",
+  "sha256": "5f09d3fad6258033963ba531d4ec44554b6e3c240ebbe4225d8e9f9648afc540",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r23c": {
+  "url": "https://sppdownloaddocumentservice.l-p-a.com/api/DownloadDocument/UPI/CH1588667217/BF%20Final%20Terms%20AND%20Summary%20(PDF)",
+  "horaUtc": "2026-12-27T09:21:57Z",
+  "http": 0,
+  "archivo": "fuentes/r23c.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: page.goto: Download is starting"
+ },
+ "r26": {
+  "url": "https://www.cnmv.es/portal/Consultas/Folletos/Pasaportes?denominacion=&lei=984500001AB7C6C7F577",
+  "horaUtc": "2026-12-27T09:19:58Z",
+  "http": 200,
+  "archivo": "fuentes/r26.txt",
+  "sha256": "86ef3b0ad189e2e59d87d85cb16ffb6c54ea236213831a14f9540ef973173f63",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r27": {
+  "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=4474",
+  "horaUtc": "2026-12-27T09:20:04Z",
+  "http": 200,
+  "archivo": "fuentes/r27.txt",
+  "sha256": "0c6955e42ff96c314eba0220795dcf25bf80a4c5669742c518bd79f8d1321569",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r28": {
+  "url": "https://www.cnmv.es/portal/consultas/esi/esisextranjeraslp?tipo=CLP&numero=5325&vista=17&lang=es",
+  "horaUtc": "2026-12-27T09:19:27Z",
+  "http": 200,
+  "archivo": "fuentes/r28.txt",
+  "sha256": "73f74cf77f323a367b1748eda3895dba648ffaa9046eb5d369cfb5d2109ca693",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r29": {
+  "url": "https://www.cnmv.es/portal/consultas/iic/iicextranjera?nif=N0401205J&lang=es",
+  "horaUtc": "2026-12-27T09:19:34Z",
+  "http": 200,
+  "archivo": "fuentes/r29.txt",
+  "sha256": "c6f73c81433a72e9f5bb5a56e82624f2c9ea673dbcf082038868317341cee283",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "robin-cnmv": {
+  "url": "https://www.cnmv.es/portal/Consultas/esi/esisextranjeraslp.aspx?tipo=CLP&numero=5299",
+  "horaUtc": "2026-12-27T09:19:42Z",
+  "http": 200,
+  "archivo": "fuentes/robin-cnmv.txt",
+  "sha256": "f4db352168cd27ae90fa3d3102e1ec9bdfa2144c1d2908ef31926a8505021751",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "scope-ficha": {
+  "url": "https://securitize.io/primary-market/hl-scope",
+  "horaUtc": "2026-12-27T09:20:52Z",
+  "http": 200,
+  "archivo": "fuentes/scope-ficha.txt",
+  "sha256": "eb62bbab2a5a54e3879ebdab5a850d1bc37e0ef8386687e193b0482c47355be9",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "securitize-hinc": {
+  "url": "https://securitize.io/hinc",
+  "horaUtc": "2026-12-27T09:21:02Z",
+  "http": 200,
+  "archivo": "fuentes/securitize-hinc.txt",
+  "sha256": "053fcd7a4d90cc25f66abada65e5487d4a720eac764d8016332883fd3a108815",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stac-ficha": {
+  "url": "https://securitize.io/primary-market/Securitize-BNY-CLO-Fund",
+  "horaUtc": "2026-12-27T09:20:47Z",
+  "http": 200,
+  "archivo": "fuentes/stac-ficha.txt",
+  "sha256": "135384e2ec3e3059885e8e11927a7c66de126bd48c2021b4d7645ee844839136",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-franklin": {
+  "url": "https://portal.tokinvest.capital/asset/edff764f-401b-4647-a70f-b57e7c596325/details",
+  "horaUtc": "2026-12-27T09:20:22Z",
+  "http": 200,
+  "archivo": "fuentes/tk-franklin.txt",
+  "sha256": "7e0368dc2c7f8d26c3c69b8ee434598b35387ad53972086c4d843809538e15d8",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-great": {
+  "url": "https://portal.tokinvest.capital/asset/107c9e39-ff0e-42da-8071-3796cdbfccf9/details",
+  "horaUtc": "2026-12-27T09:20:41Z",
+  "http": 200,
+  "archivo": "fuentes/tk-great.txt",
+  "sha256": "281f5cded5e6b3b3f9b8a7f302d6605b17b3fb9ba51937a6edacb27a7437d626",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-lynxcap": {
+  "url": "https://portal.tokinvest.capital/asset/67fbc27b-a27c-4f0e-816c-b43a66ce716c/details",
+  "horaUtc": "2026-12-27T09:20:32Z",
+  "http": 200,
+  "archivo": "fuentes/tk-lynxcap.txt",
+  "sha256": "f25a3126f53c1bfc7dc522a514c411fc80c4cdbedb923d751db37e5a7fed2854",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-plata": {
+  "url": "https://portal.tokinvest.capital/asset/d11c5129-9f6b-4bfe-8ca1-345b128cf050/details",
+  "horaUtc": "2026-12-27T09:20:37Z",
+  "http": 200,
+  "archivo": "fuentes/tk-plata.txt",
+  "sha256": "697b336fd286936cc23effc7ae37aa37b57fe6a58bf7b7feab5b8cb2aadde3eb",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "tk-portal": {
+  "url": "https://portal.tokinvest.capital/",
+  "horaUtc": "2026-12-27T09:20:27Z",
+  "http": 200,
+  "archivo": "fuentes/tk-portal.txt",
+  "sha256": "cf711206d2d3bdc519359481547debe55f399bb0898449364257d9c08e76d14e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "virgo-doc": {
+  "url": "https://xstocks.fi/documents/xpo/virgo-offering-disclosure-document.pdf",
+  "horaUtc": "2026-12-27T09:21:57Z",
+  "http": 200,
+  "archivo": "fuentes/virgo-doc.txt",
+  "sha256": "72a2ce8406b2aaee11911732759d012d534ee9cbbcb6cc2dec3bbaf94f282c68",
+  "nota": "PDF público, texto con pdftotext"
+ }
+}

@@ -187,7 +187,9 @@ const autor = Object.freeze({ '@type': 'Organization', name: 'RWAdar', url: ORIG
 function construirPaginas(catalogo, { pagina, resumenOferta, TRANSPARENCIA, DISPONIBILIDAD }) {
   const salidas = new Map();
   const poner = (ruta, datos) => salidas.set(archivoDe(ruta), pagina({ ruta, revision: REVISION, tituloBuscador: datos.seo, ...datos }));
-  const deTransparencia = o => { const t = TRANSPARENCIA.ofertas[o.slug]; return t && t.verificadaEl === o.verificadaEl ? t : {}; };
+  const { sinCifrasEnLaBase, paraComparar } = require('./rwadar-movil/lib/ficha-editorial');
+  /* Si la base ya no da las cifras de una oferta (revisión vencida o fuentes que no coinciden), tampoco su mínimo ni su salida. */
+  const deTransparencia = o => { const t = TRANSPARENCIA.ofertas[o.slug]; return !t || t.verificadaEl !== o.verificadaEl ? {} : sinCifrasEnLaBase(o) ? { ...t, minimoCorto: '', salidaCorta: '' } : t; };
   const nombreCategoria = c => ({ 'Acciones y capital privado': 'Acciones y capital privado' }[c] || c);
 
   for (const g of GUIAS) {
@@ -315,12 +317,13 @@ function construirPaginas(catalogo, { pagina, resumenOferta, TRANSPARENCIA, DISP
   const datos = catalogo.ofertas.slice().sort(porTitulo).map(o => {
     const t = deTransparencia(o), d = o.documentacion || {}, r = resumenOferta(o, catalogo.plataformas, new Date(o.verificadaEl + 'T12:00:00Z'));
     const adquiere = /Qué se adquiere: ([\s\S]+)$/.exec(d.descripcion || '');
-    return { slug: o.slug, titulo: o.titulo, plataforma: o.plataformaNombre, categoria: nombreCategoria(o.categoria), coleccion: o.coleccion, url: o.url, revisada: o.verificadaEl,
+    const dato = { slug: o.slug, titulo: o.titulo, plataforma: o.plataformaNombre, estadoRevision: o.estadoRevision, categoria: nombreCategoria(o.categoria), coleccion: o.coleccion, url: o.url, revisada: o.verificadaEl,
       caduca: new Date(Date.parse(o.verificadaEl + 'T00:00:00Z') + (o.vigenciaDias || 15) * 864e5).toISOString().slice(0, 10),
       adquiere: breve(adquiere && adquiere[1]), minimo: t.minimoCorto || '', salida: t.salidaCorta || '',
       costes: r.costes && !/no documentados|Confirma/i.test(r.costes.texto) ? breve(r.costes.texto.replace(/^(?:Comisi(?:ones|ón)|Costes)[^:]{0,40}: /, ''), 190) : '', coste: require('./rwadar-movil/lib/ficha-editorial').costePartes(o, r) || undefined, custodia: breve(primera(o, /^(custodia|depositario)/i)),
       supervision: t.supervisada ? breve(t.supervisada.motivo, 200) : '',
       documentacion: { disponibilidad: d.disponibilidad || null } };
+    return sinCifrasEnLaBase(o) ? paraComparar({ ...dato, cifrasPendientes: true }) : dato;
   });
   salidas.set(DATOS_COMPARAR, JSON.stringify({ revision: catalogo.revision, ofertas: datos }) + '\n');
   poner('/comparar/', { titulo: 'Compara hasta tres ofertas', seo: 'Comparador de ofertas tokenizadas', revision: catalogo.revision, descripcion: 'Pon hasta tres ofertas tokenizadas lado a lado: si puedes contratarlas desde tu país, mínimo, costes, salida, custodia y supervisión. Sin registro.',

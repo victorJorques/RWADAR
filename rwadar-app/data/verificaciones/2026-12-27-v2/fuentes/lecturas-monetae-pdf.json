@@ -1,0 +1,26 @@
+{
+ "lunker-aviso": {
+  "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+  "horaUtc": "2026-12-27T09:36:21Z",
+  "http": 200,
+  "archivo": "fuentes/lunker-aviso.txt",
+  "sha256": "5d517e392aa9bd1501b83c0cbcc2118f7612e275da54203254010977fe15bbce",
+  "nota": "Aviso de oferta pública de LUNKER1I: PDF enlazado en esta página (el enlace es temporal y no se publica). Texto con PyMuPDF. SHA-256 del PDF: 118e28bebda0936ff98a2ec170aa342044813942c20da1b394c20dbb3e9c8eac"
+ },
+ "lunker-dir": {
+  "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+  "horaUtc": "2026-12-27T09:36:21Z",
+  "http": 200,
+  "archivo": "fuentes/lunker-dir.txt",
+  "sha256": "b6814ce89dd23cc6a99672185709da1d3d118a5fc4495644abe2551c02857f19",
+  "nota": "DIR de LUNKER ONE: PDF enlazado en esta página (el enlace es temporal y no se publica). Texto con PyMuPDF. SHA-256 del PDF: 8156c27bd58a0f11f58670b30d67f075379f327629032dc3452241559be39ed9"
+ },
+ "opp-dir": {
+  "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/15266306-opportunity",
+  "horaUtc": "2026-12-27T09:36:21Z",
+  "http": 200,
+  "archivo": "fuentes/opp-dir.txt",
+  "sha256": "23254734ede1b1e9ed384ad6bf5bb459795979138f56533f20172c1112171463",
+  "nota": "DIR 2.0 de $OPPORTUNITY: PDF enlazado en esta página (el enlace es temporal y no se publica). Texto con PyMuPDF. SHA-256 del PDF: 38beede794a9d55f3ff785bb79b5f0ba1fbc1df3cbdf0aa1d139102b2aaab50d"
+ }
+}

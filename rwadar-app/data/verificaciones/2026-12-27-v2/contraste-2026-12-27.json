@@ -1,0 +1,260 @@
+{
+  "tipo": "altas",
+  "fecha": "2026-12-27",
+  "etiqueta": "2026-12-27",
+  "revisionAnterior": "fed7eaee-c363-a551-0026-1eb0cdb93c09",
+  "revisionNueva": "5fd96d24-8a45-99ff-ad2b-74aa328b21c4",
+  "decision": "Documento del 27/12/2026 de la dirección. Entrega documental: el documento no trae plataformas nuevas que añadir y el radar no cambia; sigue el que se comprobó entero el 24/12/2026. Entran 13 ofertas: el fondo de centros sanitarios de Stake, Spiko Cash & Carry en dólares y en euros, los bonos A y B de Los Senderos (TOHKN), LUNKER1I y Hencorp Opportunity (Monetae), el suelo de Osaka de ALTERNA y Virgo xPO de Kraken, estos dos en camino, y cuatro casas de Lofty en reventa. Sale MMLTI1 (TOHKN): su página dice que la colocación está cerrada. Se releen 46 fichas. DBS, HashKey JX, Liqi y mTBILL siguen respondiendo 403: no se elude, y sus fichas se enseñan sin cifras. EX.IO bloquea hoy por región: USTNT y Taikang conservan su fecha y valen hasta el 31/12/2026. Los objetivos ilustrativos (Stake y Los Senderos) no se publican como rentabilidad, y lo que las fuentes no dicen se publica como «sin confirmar».",
+  "archivos": {
+    "altas.json": "35f2cc8ce6f3bc2e0dead1bd95f565bf51b9014d2b95eb8e9e18d4e3459a6fd5",
+    "cambios-radar.json": "1c8187ebafb91bff08d5f1443f6e344ea311a603b9e46815eaeb6b99fb3dbda8",
+    "fuentes/lecturas-g0.json": "23eb2a976ee02d65f6d13d0498a50f76e0d48e24482e64f9c9d458032d877e74",
+    "fuentes/lecturas-g1.json": "5103b13e0fc42ee20dce7c6f576af28e3085cea3261701020629e519bbbd8a8d",
+    "fuentes/lecturas-g2.json": "919fec87b9388a2ab0620bd290fae8f72dcdd2cea392f46585cbd4e459b60a5a",
+    "fuentes/lecturas-g3.json": "75be3cb1ee9a7fec83ffb9cd81be82502d2f9a734a88143352829cf1931bb3a0",
+    "fuentes/lecturas-g4.json": "fa16e86b54e7f8e6339ba0661b613240b5a8c2daaab36790d48375648c3e597e",
+    "fuentes/lecturas-g5.json": "38e97240f52ae0833410b989657da35b6d080b142affe9e105dd2afd69843179",
+    "fuentes/lecturas-geco2.json": "d0c8b1d7b88b487e110c48cb67bc0b71e3e99de6895ec0b2ea8c1a7a8033c3f5",
+    "fuentes/lecturas-hinc-curl.json": "f93478f9b603738e62c59ea540fb3ced254d2ee60a8b2834985eeb4e7f2bd125",
+    "fuentes/lecturas-kraken-curl.json": "12625f80831d62d9d41b7f9acd474c1d4863c5d08ea1f482b2b5f5ab1fe3d577",
+    "fuentes/lecturas-monetae-pdf.json": "575a662317bba7f1355a5974e5d936775e109090dbf92f78aa0c4b290802db5d",
+    "fuentes/lecturas-noticias.json": "3f6e8f2946d2b3a202fbe48be899eb147ab1cda04b0ce00fab6a9dc6c528b0ad",
+    "fuentes/lecturas-r1.json": "590c7f48a80d495ce92989e566e07030102e66675b0c89f97ab0f62ec78eb368",
+    "fuentes/lecturas-spiko-datos.json": "150cf84abb9798d6b27003c592bd6507716f9b539d133732cb9b246851cb22d4",
+    "fuentes/lecturas-virgo-html.json": "0f69aafe08012fa8bf994dc6258cd7fdfa3f25e62b5383ee493b6386f7d14d4a",
+    "fuentes/lecturas-z1.json": "379dcbd2d8b30ca076fbd48e361b11b3776cbbd522f0939c994fc87b415d0a21",
+    "fuentes/lecturas-z2.json": "eb28fb067d6135a8de72523721486e04a9df4033fb56d18e9c6de3cde1c199e3",
+    "fuentes/lecturas-z3.json": "6514b02a2d12f9dcc53582ddcd72a01d90bd943e4453c5c3b9ecbf3bc58b21b4"
+  },
+  "altas": {
+    "regiones": [],
+    "plataformas": [],
+    "ofertas": [
+      "stake-us-healthcare-assets-stk-gfh-hcf5",
+      "spiko-cash-carry-usd",
+      "spiko-cash-carry-eur",
+      "tohkn-sezaa-senderos-zacatecoluca",
+      "tohkn-sezab-senderos-zacatecoluca",
+      "monetae-lunker1i-aria-utila",
+      "monetae-hencorp-opportunity-token",
+      "alterna-kasumigaseki-osaka-hotel-2027",
+      "kraken-virgo-vrgoxpo",
+      "lofty-tepuy-juan-dolio-102b",
+      "lofty-84-madison-ave-albany",
+      "lofty-724-3rd-ave-watervliet",
+      "lofty-323-e-9th-st-davenport"
+    ]
+  },
+  "actualizaciones": [
+    "lofty-0-e-45th-st",
+    "lofty-217-w-stone-st",
+    "lofty-4506-s-fallwood-ct",
+    "lofty-1190-ridgetop-ave",
+    "lofty-2208-murray-ave",
+    "lofty-86-madison-ave",
+    "lofty-1048-hilton-rd",
+    "lofty-6601-e-hearn-rd",
+    "lofty-1317-south-solano-dr",
+    "lofty-29172-oakwood-st",
+    "lofty-9-country-club-ln-n",
+    "lofty-222-57th-st",
+    "spiko-smart-cash-dolar",
+    "spiko-smart-cash-euro",
+    "spiko-smart-cash-libra",
+    "spiko-smart-cash-franco-suizo",
+    "spiko-letras-del-tesoro-dolar",
+    "spiko-letras-del-tesoro-libra",
+    "spiko-letras-del-tesoro-euro",
+    "blackrock-hkd-digital-liquidity",
+    "franklin-onchain-euro-liquidity",
+    "hashkey-grbenji",
+    "hsbc-hkd-money-fund-class-sd",
+    "hwk-1365-zukunftsanleihe",
+    "prosegur-digital-gold",
+    "robinhood-classic-stock-tokens",
+    "schindlersx-silverbits-slvr",
+    "securitize-hinc",
+    "finexity-bono-2026-2030-serie-b",
+    "groma-real-estate-trust",
+    "tokinvest-franklin-onchain-usd-sgbenji",
+    "tokinvest-lynxcap-bono",
+    "tokinvest-lingote-plata-record",
+    "tokinvest-great-hampton-street",
+    "franklin-fobxx-benji-us",
+    "global-x-hscei-covered-call-m1",
+    "superstate-invesco-iroxx",
+    "alterna-bono-digital-mitsui",
+    "aktionariat",
+    "tohkn-iber1",
+    "tohkn-rncrrev",
+    "tohkn-us-public-markets",
+    "securitize-stac",
+    "securitize-hlscope",
+    "kraken-xstocks",
+    "securitize-buidl"
+  ],
+  "notas": {
+    "lofty-0-e-45th-st": "Releída hoy; cambia: inv 38 → 41.",
+    "lofty-217-w-stone-st": "Releída hoy; cambia: precio 61.50 → 57.95; inv 50 → 51; avg 1.61% → 6.16%; cur 1.61% → 6.16%.",
+    "lofty-4506-s-fallwood-ct": "Releída hoy; cambia: precio 44.90 → 45.16; inv 229 → 237; avg 14.27% → 14.19%; cur 14.27% → 14.19%.",
+    "lofty-1190-ridgetop-ave": "Releída hoy; cambia: precio 41.97 → 40.64; inv 199 → 204; avg 1.38% → 6.86%; cur 1.38% → 6.86%.",
+    "lofty-2208-murray-ave": "Releída hoy; cambia: precio 17.83 → 15.03; inv 220 → 216.",
+    "lofty-86-madison-ave": "Releída hoy; cambia: precio 13.83 → 13.46; inv 77 → 79.",
+    "lofty-1048-hilton-rd": "Releída hoy; cambia: inv 86 → 89.",
+    "lofty-6601-e-hearn-rd": "Releída hoy; cambia: precio 39.51 → 37.28; inv 429 → 432; avg 8.84% → 0.92%; cur 8.84% → 0.92%.",
+    "lofty-1317-south-solano-dr": "Releída hoy; cambia: precio 20.80 → 16.40; inv 294 → 291.",
+    "lofty-29172-oakwood-st": "Releída hoy; cambia: precio 27.39 → 26.94; inv 181 → 180.",
+    "lofty-9-country-club-ln-n": "Releída hoy; cambia: inv 290 → 294.",
+    "lofty-222-57th-st": "Releída hoy; cambia: precio 49.61 → 51.25; inv 141 → 142; deuda '$269,950' → '$268,600'; avg 9.43% → 10.15%; cur 9.43% → 10.15%.",
+    "spiko-smart-cash-dolar": "Valor liquidativo del 18/12 → 23/12/2026 (1,032833 $); rentabilidad a 30 días sin cambios (4,65 %). Página de datos y API pública de Spiko; folleto leído en la web de Spiko (GECO, en mantenimiento).",
+    "spiko-smart-cash-euro": "Valor liquidativo del 18/12 → 23/12/2026 (1,020324 €, que la ficha no enseña); rentabilidad a 30 días sin cambios (2,84 %). Página de datos y API pública de Spiko; folleto leído en la web de Spiko (GECO, en mantenimiento).",
+    "spiko-smart-cash-libra": "Valor liquidativo del 18/12 → 23/12/2026 (1,032773 £); rentabilidad a 30 días sin cambios (4,44 %). Página de datos y API pública de Spiko; folleto leído en la web de Spiko (GECO, en mantenimiento).",
+    "spiko-smart-cash-franco-suizo": "Valor liquidativo del 18/12 → 23/12/2026 (1,000592 CHF); rentabilidad a 30 días sin cambios (0,24 %). Página de datos y API pública de Spiko; folleto leído en la web de Spiko (GECO, en mantenimiento).",
+    "spiko-letras-del-tesoro-dolar": "Valor liquidativo del 18/12 → 23/12/2026 (1,107415 $); rentabilidad a 30 días 3,91 % → 3,92 %. Página de datos y API pública de Spiko; folleto leído en la web de Spiko (GECO, en mantenimiento).",
+    "spiko-letras-del-tesoro-libra": "Valor liquidativo del 18/12 → 23/12/2026 (1,040388 £); rentabilidad a 30 días 4,04 % → 4,06 %. Página de datos y API pública de Spiko; folleto leído en la web de Spiko (GECO, en mantenimiento). Patrimonio 9.164.205 → 9.061.099 GBP.",
+    "spiko-letras-del-tesoro-euro": "Valor liquidativo que Spiko fecha el 20/12 → 27/12/2026 (1,066012 €); rentabilidad a 30 días 2,46 % → 2,49 %. Página de datos y API pública de Spiko.",
+    "blackrock-hkd-digital-liquidity": "Releída hoy: sin cambios.",
+    "franklin-onchain-euro-liquidity": "Releída hoy: sin cambios.",
+    "hashkey-grbenji": "Releída hoy: sin cambios.",
+    "hsbc-hkd-money-fund-class-sd": "Releída hoy: sin cambios.",
+    "hwk-1365-zukunftsanleihe": "Releída hoy: sin cambios.",
+    "prosegur-digital-gold": "Releída hoy: sin cambios.",
+    "robinhood-classic-stock-tokens": "Releída hoy: sin cambios.",
+    "schindlersx-silverbits-slvr": "Releída hoy: sin cambios.",
+    "securitize-hinc": "Releída hoy: sin cambios.",
+    "finexity-bono-2026-2030-serie-b": "Releída hoy: sin cambios.",
+    "groma-real-estate-trust": "Releída hoy: sin cambios.",
+    "tokinvest-franklin-onchain-usd-sgbenji": "Releída hoy: sin cambios.",
+    "tokinvest-lynxcap-bono": "Releída hoy: sin cambios.",
+    "tokinvest-lingote-plata-record": "Releída hoy: sin cambios.",
+    "tokinvest-great-hampton-street": "Releída hoy: sin cambios.",
+    "franklin-fobxx-benji-us": "Valor liquidativo del 24/12/2026 (1,0000 USD); lo demás, igual.",
+    "global-x-hscei-covered-call-m1": "Valor liquidativo 9,26 → 9,45 HKD y 0,93 → 0,95 USD (23/12/2026).",
+    "superstate-invesco-iroxx": "Datos del 23/12/2026: patrimonio 4.884.430 → 2.151.231 USD; rentabilidad SEC a 7 días 3,87 % → 3,99 % (3,79 % sin subvención).",
+    "alterna-bono-digital-mitsui": "Importe previsto 2.000 → 5.000 millones de yenes; sigue la pre-solicitud hasta el 05/01/2027 a las 15:00 de Japón.",
+    "aktionariat": "Mercado entre accionistas del 26/12 y del 27/12/2026: última operación 6,20 → 1,59 ZCHF (2 acciones), mejor compra 5,01 → 0,10 ZCHF, 79.953,72 CHF en 24 horas y compras nuevas al emisor a 7,25.",
+    "tohkn-iber1": "La ficha nueva de TOHKN dice que el inversor puede pedir la devolución anticipada pasados 6 meses, con 3 de preaviso; lo demás, igual.",
+    "tohkn-rncrrev": "La ficha nueva de TOHKN dice que el plazo de hasta 29 meses se puede ampliar y que la venta pública acaba el 30/04/2027; lo demás, igual.",
+    "tohkn-us-public-markets": "La ficha nueva de TOHKN la da por continua y bajo demanda; 498 valores con tantos tokens como títulos en custodia. Lo demás, igual.",
+    "securitize-stac": "Ficha nueva de Securitize: 322,33 millones de USD, gastos del 0,40 %, reembolso diario tras un día de permanencia, en Ethereum y Solana; mínimo y público, iguales.",
+    "securitize-hlscope": "Ficha nueva de Securitize: 3,71 millones de USD, gastos del 2,00 % más el 2,51 % del fondo principal, próximo reembolso mensual con fecha tope del 29/01/2027; mínimo y público, iguales.",
+    "kraken-xstocks": "Releída hoy: mínimo, comisión, dividendos y países, iguales.",
+    "securitize-buidl": "Securitize ya solo enseña los detalles a inversores admitidos: lo que hoy no se ve queda con la fecha en que se leyó (16/12/2026)."
+  },
+  "descartes": {
+    "lunker1d-aria-utila": "LUNKER1D (deuda del mismo proyecto): su primer tramo no se abre hasta que el inmueble esté inscrito; no hay tipo ni plazo confirmados.",
+    "kraken-abra-abrxxpo": "Abra xPO: anunciada para enero de 2027, sin fecha, precio ni mínimo. Se menciona en las noticias, no como ficha.",
+    "reental-madrid-8": "Reental Madrid 8: el documento la deja sin condiciones confirmadas.",
+    "exio-ustnt-y-taikang": "USTNT (EX.IO) y Taikang (EX.IO/OSL): su web bloquea hoy por región. No se elude: sus fichas valen hasta el 31/12.",
+    "liqi-mtbill-dbs-hashkey-jx": "Sus webs respondieron 403 en las últimas lecturas y no se elude: siguen vencidas y sin cifras."
+  },
+  "retiradas": [
+    {
+      "slug": "tohkn-mmlti1",
+      "url": "https://www.tohkn.com/en/issuances/mmlti1",
+      "literales": [
+        "Placement status Closed"
+      ],
+      "lectura": {
+        "http": 200,
+        "horaUtc": "2026-12-27T09:19:41Z",
+        "archivo": "fuentes/tohkn-mmlti1.txt",
+        "sha256": "4ebb52cde6554f2e4f7dc8724e0029f9803abb095ed4be3d64d330009c2eaa24"
+      },
+      "motivo": "La página de la emisión en TOHKN dice hoy «Placement status Closed»: la colocación está cerrada y ya no se puede entrar."
+    }
+  ],
+  "cierres": {
+    "alterna-bono-digital-mitsui": {
+      "fecha": "2027-01-05",
+      "prueba": {
+        "url": "https://alterna-z.com/news/campaign-d9m61f28l0ho9ibt4ae0",
+        "literal": "仮申込期間：2026年11月20日（金）07:00 〜2027年1月5日（火）15:00",
+        "copia": {
+          "archivo": "fuentes/alterna-campana.txt",
+          "sha256": "b61b63a346dca3948006de4f35686d21bd110526cebf29452edd937fb51e3b2d",
+          "contiene": [
+            "発行総額：5,000,000,000円"
+          ]
+        }
+      }
+    }
+  },
+  "cambiosRadar": [],
+  "fuentesRetiradas": [],
+  "radarComprobadoEntero": false,
+  "lecturasNoValidas": [
+    {
+      "id": "fobxx-folleto",
+      "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+      "http": 0,
+      "nota": "error: page.goto: Download is starting"
+    },
+    {
+      "id": "virgo-bma",
+      "url": "https://www.bma.bm/regulated-entities",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "radar-sgf-esma-casp",
+      "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+      "http": 0,
+      "nota": "error: page.goto: Download is starting"
+    },
+    {
+      "id": "akt-terms",
+      "url": "https://shares.aktionariat.com/investor-page-terms",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "r17c",
+      "url": "https://geco.amf-france.org/back-office/document/download/438274",
+      "http": 500,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "r23c",
+      "url": "https://sppdownloaddocumentservice.l-p-a.com/api/DownloadDocument/UPI/CH1588667217/BF%20Final%20Terms%20AND%20Summary%20(PDF)",
+      "http": 0,
+      "nota": "error: page.goto: Download is starting"
+    },
+    {
+      "id": "amundi",
+      "url": "https://about.amundi.com/article/amundi-extends-tokenisation-index-investing",
+      "http": 502,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "nt-boe-aeat",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42116",
+      "http": 502,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "nt-gelex",
+      "url": "https://gelex.vn/en/news-en/gelex-expands-international-technology-partnerships-in-blockchain-and-digital-finance.html",
+      "http": 403,
+      "nota": "texto visible con Chromium, sin sesión"
+    },
+    {
+      "id": "nt-odx",
+      "url": "https://www.odx.co.jp/files/st/stRptDailyRateRealEstate/20261225/ODX_ST_DAILY_REALESTATE_20261225.xlsx",
+      "http": 0,
+      "nota": "error: page.goto: Download is starting"
+    },
+    {
+      "id": "c-geco-doc",
+      "url": "https://geco.amf-france.org/back-office/document/download/438274",
+      "http": 500,
+      "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+    }
+  ],
+  "colecciones": {
+    "principales": 60,
+    "secundario": 29,
+    "en_camino": 5
+  },
+  "lecturaPublica": "Lectura como visitante (clave publicable, REST de Supabase, solo GET): 2026-12-27T09:18:18Z – 2026-12-27T09:18:22Z"
+}

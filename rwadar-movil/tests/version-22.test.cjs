@@ -35,3 +35,39 @@ test('en Inicio no hay redes que no existen, avisos por tipo ni cifras del proto
     assert.doesNotMatch(c, /Instagram|YouTube|Telegram|41\.770|\b181\b|XP\b/, f);
   }
 });
+
+/* La regla única de vigencia del comparador y la calculadora (27/12/2026): cuenta el día de España, no el UTC. */
+const { condicionesVigentes, paraComparar, sinCifrasEnLaBase } = require('../lib/ficha-editorial');
+const FILA = { slug: 'x', titulo: 'Oro desde 1 gramo, al 3 %', plataforma: 'DBS', categoria: 'Materias primas', coleccion: 'principales', estadoRevision: 'actual', caduca: '2026-12-31',
+  minimo: '1 gramo de oro', salida: 'Venta 24/7', costes: 'Hasta el 3 %', coste: [0, 0, 0], adquiere: 'Un token.', documentacion: { disponibilidad: { admitidos: ['ES'] } } };
+
+test('vigente hasta las 23:59:59 del último día en España y vencida un segundo después', () => {
+  const ultimo = new Date('2026-12-31T23:59:59+01:00'), siguiente = new Date('2027-01-01T00:00:00+01:00');
+  assert.equal(condicionesVigentes(FILA, ultimo), true);
+  assert.equal(paraComparar(FILA, ultimo), FILA);
+  assert.equal(condicionesVigentes(FILA, siguiente), false);
+  const v = paraComparar(FILA, siguiente);
+  assert.deepEqual([v.minimo, v.salida, v.costes, v.coste, v.documentacion.disponibilidad], ['', '', '', undefined, null]);
+  assert.equal(v.titulo, 'DBS · Materias primas (por volver a comprobar)');
+  assert.doesNotMatch(JSON.stringify(v), /1 gramo|3 %|24\/7/);
+  assert.equal(costeEnEuros(v.coste, 1000, 3), null, 'un hueco no es cero');
+});
+
+test('sin fecha, con fuentes que no coinciden o sin cifras en la base no hay condiciones; la reventa vigente sí las enseña', () => {
+  const hoy = new Date('2026-12-27T12:00:00Z');
+  for (const o of [{ ...FILA, caduca: undefined }, { ...FILA, estadoRevision: 'fuentes_en_conflicto' }, { ...FILA, estadoRevision: 'no_verificable' }, { ...FILA, cifrasPendientes: true }])
+    assert.equal(condicionesVigentes(o, hoy), false);
+  assert.equal(condicionesVigentes({ ...FILA, coleccion: 'secundario', estadoRevision: 'no_verificable' }, hoy), true);
+  assert.equal(condicionesVigentes(FILA, new Date('nada')), false);
+});
+
+test('los datos publicados del comparador no llevan condiciones de lo que la base da sin cifras', () => {
+  const { ofertas } = JSON.parse(fs.readFileSync(path.join(RAIZ, '..', 'rwadar-site', 'datos', 'comparar.json'), 'utf8'));
+  const sin = EMI.filter(sinCifrasEnLaBase).map((o) => o.slug);
+  for (const s of sin) {
+    const f = ofertas.find((o) => o.slug === s);
+    assert.deepEqual([f.minimo, f.salida, f.costes, f.coste, f.documentacion.disponibilidad], ['', '', '', undefined, null], s);
+    assert.match(f.titulo, /por volver a comprobar/, s);
+  }
+  assert.ok(ofertas.every((o) => o.caduca && o.estadoRevision), 'cada fila lleva su último día y su estado');
+});

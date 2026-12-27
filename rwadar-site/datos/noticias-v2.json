@@ -1,12 +1,372 @@
 {
  "version": 1,
- "actualizadoEl": "2026-12-24",
+ "actualizadoEl": "2026-12-27",
  "nota": "Selección editorial de RWAdar con enlace a la fuente. Titulares propios; el detalle dice lo que consta en la fuente. No es una recomendación.",
  "noticias": [
   {
-   "id": "corea-cuatro-casas-valores-token-2026-12-24",
+   "id": "aktionariat-daks-liquidez-2026-12-27",
+   "fecha": "2026-12-27",
+   "seccion": "hoy",
+   "categoria": "riesgo",
+   "ambito": "Mundo",
+   "titulo": "La misma acción en token: 7,25, 6,20 o 1,585. ¿Cuánto vale?",
+   "tituloInformativo": "El mercado de Aktionariat muestra tres precios muy distintos para sus propias acciones tokenizadas",
+   "resumen": "Aktionariat vende sus acciones en token (DAKS) a 7,25 francos. En su mercado de reventa, el vendedor más barato pide 6,20 y el mejor comprador ofrece 0,10. La última operación fue a 1,585: solo dos acciones, unos 3 francos en total. Los datos son del 27/12.",
+   "porQueImporta": "Tener un token no significa tener a quién vendérselo. Dos acciones bastan para mover el último precio: mira siempre cuánta gente compra, no solo la cifra grande.",
+   "en": {
+    "titulo": "One tokenised share: 7.25, 6.20 or 1.585. What is it worth?",
+    "tituloInformativo": "Aktionariat’s market shows three very different prices for its own tokenised shares",
+    "resumen": "Aktionariat sells its tokenised shares (DAKS) at 7.25 francs. On its resale market, the cheapest seller asks 6.20 and the best buyer offers 0.10. The last trade was at 1.585: just two shares, about 3 francs in total. Figures as of 27/12.",
+    "porQueImporta": "Holding a token does not mean having someone to sell it to. Two shares are enough to move the last price: always check how many buyers there are, not just the headline figure."
+   },
+   "fuente": {
+    "nombre": "Aktionariat: su mercado, consultado el 27/12/2026",
+    "url": "https://shares.aktionariat.com/trade",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "zurich-rio-casco-antiguo"
+  },
+  {
+   "id": "corea-sto-organizaciones-mercado-febrero-2026-12-27",
+   "fecha": "2026-12-27",
+   "seccion": "hoy",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "Corea abre su mercado de tokens el 4 de febrero: así se arma",
+   "tituloInformativo": "Las casas de bolsa coreanas reorganizan sus equipos antes de la entrada en vigor del marco de valores tokenizados",
+   "resumen": "Las grandes casas de bolsa coreanas han rehecho sus equipos y firmado alianzas antes del 4/2/2027, cuando entra en vigor la ley de valores en token: acciones, bonos y fondos incluidos. Cada red necesitará al menos tres entidades que la validen. 17 firmas prevén invertir 50.400 millones de wones.",
+   "porQueImporta": "Corea pasa de los ensayos a un mercado con fecha y ley. Aun así, buena parte de lo anunciado son acuerdos y pruebas: hoy todavía no se negocia ninguno de esos productos.",
+   "en": {
+    "titulo": "Korea opens its token market on 4 February: who is ready",
+    "tituloInformativo": "Korean brokers reshuffle their teams ahead of the tokenised securities framework",
+    "resumen": "Korea’s big brokers have reshuffled teams and signed alliances ahead of 4/2/2027, when the tokenised securities law takes effect, covering stocks, bonds and funds. Each network will need at least three institutions to validate it. 17 firms plan to spend 50.4 billion won.",
+    "porQueImporta": "Korea moves from trials to a market with a date and a law. Even so, much of what has been announced is agreements and tests: none of those products trades today."
+   },
+   "fuente": {
+    "nombre": "Digital Times (Corea del Sur), 27/12/2026",
+    "url": "https://www.dt.co.kr/article/12102533",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "seul-distrito-financiero-tarde"
+  },
+  {
+   "id": "corea-cripto-corporativa-retraso-2026-12-27",
+   "fecha": "2026-12-27",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "Mundo",
+   "titulo": "Corea abre la puerta a los tokens, pero no a las empresas",
+   "tituloInformativo": "Las normas para que las empresas coreanas operen con criptomonedas siguen sin llegar",
+   "resumen": "El regulador coreano prometió en 2025 que unas 3.500 empresas e inversores profesionales podrían operar con criptomonedas. Según Seoul Economic Daily, las normas siguen sin publicarse y el plan pasa a otro año, a la espera de una ley de activos digitales. Es un trámite distinto al de los valores en token.",
+   "porQueImporta": "Un mismo país puede correr con los valores en token y frenar con las criptomonedas. Si lees «Corea abre el mercado», mira de cuál de los dos habla.",
+   "en": {
+    "titulo": "Korea opens the door to tokens, but not to companies",
+    "tituloInformativo": "Rules letting Korean companies trade crypto have still not arrived",
+    "resumen": "In 2025 Korea’s regulator said about 3,500 companies and professional investors would be able to trade crypto. According to Seoul Economic Daily, the rules are still unpublished and the plan slips another year, pending a digital assets law. This is separate from tokenised securities.",
+    "porQueImporta": "One country can speed up on tokenised securities and hold back on crypto. If you read “Korea opens its market”, check which of the two it means."
+   },
+   "fuente": {
+    "nombre": "Seoul Economic Daily, 27/12/2026",
+    "url": "https://en.sedaily.com/finance/2026/12/27/corporate-crypto-trading-in-korea-delayed-into-another-year",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "seul-edificio-bancario-piedra"
+  },
+  {
+   "id": "bitcoin-exposicion-cuanti-glassnode-2026-12-27",
+   "fecha": "2026-12-27",
+   "seccion": "hoy",
+   "categoria": "riesgo",
+   "ambito": "Mundo",
+   "titulo": "Uno de cada cuatro bitcoins aún teme al ordenador cuántico",
+   "tituloInformativo": "Glassnode mide una caída récord de los bitcoins con la clave pública a la vista",
+   "resumen": "Glassnode calcula que 5,45 millones de bitcoins, el 27,1 % del total, tienen a la vista la clave que un ordenador cuántico podría atacar algún día. Hace un mes eran 1,77 millones más: es la mayor bajada de su serie. El dato es del 26/12.",
+   "porQueImporta": "Nadie ha roto Bitcoin: es un riesgo futuro, no un robo. Pero los tokens de activos reales usan una criptografía parecida, y su seguridad también dependerá de cómo se prepare cada red.",
+   "en": {
+    "titulo": "One in four bitcoins is still exposed to quantum computers",
+    "tituloInformativo": "Glassnode measures a record fall in bitcoins with a visible public key",
+    "resumen": "Glassnode estimates that 5.45 million bitcoins, 27.1% of supply, have visible the key a quantum computer could one day attack. A month ago it was 1.77 million more: the biggest fall in its series. Data as of 26/12.",
+    "porQueImporta": "Nobody has broken Bitcoin: this is a future risk, not a theft. But real-asset tokens use similar cryptography, and their safety will also depend on how each network prepares."
+   },
+   "fuente": {
+    "nombre": "Glassnode: su panel, consultado el 27/12/2026",
+    "url": "https://quantum.glassnode.com/",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "real-sala-servidores-bastidores"
+  },
+  {
+   "id": "colombia-ley-2646-normalizacion-cripto-2026-12-24",
+   "fecha": "2026-12-27",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "Mundo",
+   "titulo": "Ya es ley en Colombia: un 5 % por lo cripto sin declarar",
+   "tituloInformativo": "La Ley 2646, firmada el 24/12, crea un impuesto único para regularizar activos digitales",
+   "resumen": "Colombia firmó el 24/12 la Ley 2646. Quien tenga activos digitales que debió declarar y no declaró podrá regularizarlos una sola vez, pagando un 5 % hasta el 30/6/2027. No borra los impuestos de ganancias que no se declararon.",
+   "porQueImporta": "Es de las primeras leyes que ponen precio a regularizar activos digitales. Solo afecta a contribuyentes de Colombia que cumplan las condiciones; no cambia nada para quien tributa en España.",
+   "en": {
+    "titulo": "Now law in Colombia: 5% on undeclared crypto assets",
+    "tituloInformativo": "Law 2646, signed on 24/12, creates a one-off tax to regularise digital assets",
+    "resumen": "Colombia signed Law 2646 on 24/12. Anyone holding digital assets they should have declared but did not can regularise them once, paying 5% by 30/6/2027. It does not erase tax on gains that were never declared.",
+    "porQueImporta": "It is one of the first laws to put a price on regularising digital assets. It only affects Colombian taxpayers who meet the conditions; nothing changes for those taxed in Spain."
+   },
+   "fuente": {
+    "nombre": "TokenPost, 27/12/2026 (hora de España)",
+    "url": "https://www.tokenpost.com/news/regulation/82563",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "medellin-calle-arboles"
+  },
+  {
+   "id": "reental-entrevista-2026-12-26",
+   "fecha": "2026-12-26",
+   "seccion": "hoy",
+   "categoria": "mercado",
+   "ambito": "España",
+   "titulo": "¿Todo tokenizado en tres años? Es el pronóstico de Reental",
+   "tituloInformativo": "El consejero delegado de Reental cree que cualquier activo financiero acabará en token",
+   "resumen": "El consejero delegado de Reental dijo a Expansión que cualquier activo financiero estará en token en tres o cuatro años. La empresa declara 135 millones de euros invertidos en 131 proyectos, 51 de ellos terminados, y 50.000 inversores de 106 países.",
+   "porQueImporta": "Son cifras de la propia empresa y una opinión, no un hecho comprobado. Lo que decidirá si se cumple es lo de siempre: que comprar cueste menos y que puedas vender cuando lo necesites.",
+   "en": {
+    "titulo": "Everything tokenised in three years? Reental’s forecast",
+    "tituloInformativo": "Reental’s chief executive believes every financial asset will end up as a token",
+    "resumen": "Reental’s chief executive told Expansión that every financial asset will be tokenised within three or four years. The company reports 135 million euros invested in 131 projects, 51 of them completed, and 50,000 investors from 106 countries.",
+    "porQueImporta": "These are the company’s own figures and an opinion, not a verified fact. What will decide it is the usual: cheaper buying, and being able to sell when you need to."
+   },
+   "fuente": {
+    "nombre": "Expansión, 26/12/2026",
+    "url": "https://www.expansion.com/mercados/criptomonedas/2026/12/26/eric-sanchez-ceo-reental-activo-financiero-tokenizado-tres-anos.html",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "real-urbanizacion-punta-prima"
+  },
+  {
+   "id": "japon-st-balance-diciembre-liquidez-2026-12-26",
+   "fecha": "2026-12-26",
+   "seccion": "hoy",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "Pisos en token en Japón: en un día se revendieron solo 30",
+   "tituloInformativo": "En la sesión del 25/12, dos de los diez valores inmobiliarios de START tuvieron operaciones",
+   "resumen": "START es el mercado japonés donde se revenden inmuebles en token. El 25/12, dos de sus diez valores inmobiliarios tuvieron operaciones: 30 participaciones en todo el día, 1,48 millones de yenes. En noviembre fueron 309 en todo el mes.",
+   "porQueImporta": "Japón emite como pocos, pero revender es otra cosa. Es el dato de un solo día y de un solo mercado; aun así, enseña por qué conviene preguntar cómo se sale antes de entrar.",
+   "en": {
+    "titulo": "Tokenised homes in Japan: just 30 units resold in a day",
+    "tituloInformativo": "On 25/12, two of START’s ten property securities saw any trades",
+    "resumen": "START is the Japanese market where tokenised property is resold. On 25/12, two of its ten property securities saw trades: 30 units in the whole day, 1.48 million yen. In November it was 309 units in the entire month.",
+    "porQueImporta": "Japan issues like few others, but reselling is another matter. It is one day on one market; still, it shows why it pays to ask how you get out before you get in."
+   },
+   "fuente": {
+    "nombre": "JAPAN-ST.jp, 26/12/2026",
+    "url": "https://japan-st.jp/articles/monthly-2026-12/",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "osaka-rio-edificios-dia"
+  },
+  {
+   "id": "aeat-software-fiscal-cripto-reportaje-2026-12-26",
+   "fecha": "2026-12-26",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "España",
+   "titulo": "Hacienda busca un programa para calcular tus criptomonedas",
+   "tituloInformativo": "La Agencia Tributaria licita una herramienta de cálculo fiscal y declara confidencial parte de los requisitos",
+   "resumen": "El BOE del 23/12 recoge que Hacienda busca una herramienta para calcular los impuestos de las operaciones con criptoactivos. Las empresas pueden presentarse hasta el 26/1/2027. Según The Objective, qué debe hacer el programa y cuántas licencias se piden figura como confidencial.",
+   "porQueImporta": "No hay impuesto nuevo ni programa en marcha: es un concurso sin adjudicar. Pero indica hacia dónde va el control, así que guarda el historial de tus operaciones, también las de tokens.",
+   "en": {
+    "titulo": "Spain’s tax agency wants software to work out your crypto",
+    "tituloInformativo": "The tax agency tenders a tax-calculation tool and marks part of the requirements confidential",
+    "resumen": "Spain’s official gazette of 23/12 shows the tax agency is seeking a tool to work out tax on crypto transactions. Companies can bid until 26/1/2027. According to The Objective, what the program must do and how many licences are needed are marked confidential.",
+    "porQueImporta": "There is no new tax and no program running: the tender is not awarded. But it shows where checks are heading, so keep a record of your transactions, tokens included."
+   },
+   "fuente": {
+    "nombre": "The Objective, 26/12/2026",
+    "url": "https://theobjective.com/economia/2026-12-26/hacienda-confidencial-fiscalizar-criptomonedas/",
+    "tipo": "medio"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "mesa-analisis-carpetas-dia"
+  },
+  {
+   "id": "sbi-jpysc-ethereum-circulacion-2026-12-25",
+   "fecha": "2026-12-25",
+   "seccion": "hoy",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "Una moneda estable en yenes sale a Ethereum el 6 de enero",
+   "tituloInformativo": "SBI abrirá la circulación de JPYSC en una blockchain pública",
+   "resumen": "JPYSC, la moneda estable en yenes del grupo SBI, solo se movía dentro de las cuentas de SBI VC Trade. Desde el 6/1/2027 se podrá enviar y recibir por Ethereum. A 24/12 había emitidos 32.500 millones de yenes, contando los prestados.",
+   "porQueImporta": "Para pagar activos en token en su propia moneda hace falta dinero digital que circule. No es el yen digital del banco central, y para usarla hará falta cuenta en SBI VC Trade.",
+   "en": {
+    "titulo": "A yen stablecoin moves onto Ethereum on 6 January",
+    "tituloInformativo": "SBI will open JPYSC to circulation on a public blockchain",
+    "resumen": "JPYSC, the SBI group’s yen stablecoin, has only moved inside SBI VC Trade accounts. From 6/1/2027 it can be sent and received on Ethereum. As of 24/12, 32.5 billion yen had been issued, including lent balances.",
+    "porQueImporta": "Paying for tokenised assets in their own currency needs digital money that circulates. This is not the central bank’s digital yen, and you will need an SBI VC Trade account to use it."
+   },
+   "fuente": {
+    "nombre": "SBI VC Trade: comunicado del 25/12/2026",
+    "url": "https://www.sbivc.co.jp/newsview/antclunyhe",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "tokio-calle-oficinas-manana"
+  },
+  {
+   "id": "showa-sbi-jpysc-maquinaria-nft-2026-12-25",
+   "fecha": "2026-12-25",
+   "seccion": "hoy",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "Tres máquinas de obra, pagadas y entregadas en blockchain",
+   "tituloInformativo": "Showa Leasing prueba en una venta real el pago con JPYSC y el registro de la entrega con un NFT",
+   "resumen": "Dos empresas japonesas cerraron una venta real de tres máquinas de obra usadas por 13 millones de yenes. Se pagó con la moneda estable JPYSC y la entrega quedó apuntada con un NFT, un recibo digital único, después de confirmar el pago.",
+   "porQueImporta": "Es tokenización útil y sin promesas: menos papeleo en una compra corriente. Ojo, que el propio comunicado aclara que el NFT apunta la entrega, no da por sí solo la propiedad.",
+   "en": {
+    "titulo": "Three diggers, paid for and delivered on blockchain",
+    "tituloInformativo": "Showa Leasing tests payment in JPYSC and an NFT delivery record in a real sale",
+    "resumen": "Two Japanese companies closed a real sale of three used construction machines for 13 million yen. Payment was made in the JPYSC stablecoin and delivery was recorded with an NFT, a unique digital receipt, once payment was confirmed.",
+    "porQueImporta": "This is useful tokenisation without promises: less paperwork in an ordinary purchase. Note that the statement itself says the NFT records delivery; it does not grant ownership on its own."
+   },
+   "fuente": {
+    "nombre": "Showa Leasing, Tozai Boeki y SBI: comunicado del 25/12/2026",
+    "url": "https://www.s-l.co.jp/images/uploads/261225_sl_tz_jpysc_j.pdf",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "patio-maquinaria-excavadoras"
+  },
+  {
+   "id": "sbi-digift-jym-monetario-yen-2026-12-25",
+   "fecha": "2026-12-25",
+   "seccion": "hoy",
+   "categoria": "producto",
+   "ambito": "Mundo",
+   "titulo": "Un monetario en yenes, abierto 24 horas. No para Europa",
+   "tituloInformativo": "SBI y DigiFT anuncian JYM, un fondo monetario en yenes en token",
+   "resumen": "El grupo japonés SBI quiere ofrecer desde el 15/1/2027 un fondo monetario en yenes en forma de token, JYM, a través de DigiFT en Singapur y con operaciones a cualquier hora. Quedan fuera los residentes en el Espacio Económico Europeo, España incluida, y los de EE. UU.",
+   "porQueImporta": "Los monetarios en token son casi todos en dólares; este abre la vía del yen. Todavía no se puede comprar, y el fondo no garantiza el capital.",
+   "en": {
+    "titulo": "A yen money fund, open 24 hours. Not for Europeans",
+    "tituloInformativo": "SBI and DigiFT announce JYM, a tokenised yen money market fund",
+    "resumen": "Japan’s SBI group wants to offer from 15/1/2027 a yen money market fund as a token, JYM, through DigiFT in Singapore, with dealing at any hour. Residents of the European Economic Area, Spain included, and of the US are excluded.",
+    "porQueImporta": "Tokenised money funds are almost all in dollars; this one opens the way for the yen. It cannot be bought yet, and the fund does not guarantee capital."
+   },
+   "fuente": {
+    "nombre": "SBI Global Asset Management: comunicado del 25/12/2026",
+    "url": "https://tdnet-pdf.kabutan.jp/20261225/140120261225504037.pdf",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "singapur-bahia-oficinas-dia"
+  },
+  {
+   "id": "htx-tron-inc-xstock-navidad-2026-12-25",
+   "fecha": "2026-12-25",
+   "seccion": "hoy",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "Wall Street cerró por Navidad. Este token siguió abierto",
+   "tituloInformativo": "HTX mantuvo abierta la negociación de un certificado sobre la acción de Tron Inc.",
+   "resumen": "Con el Nasdaq cerrado por Navidad, la plataforma HTX siguió negociando TRONx, un certificado que sigue el precio de la acción de Tron Inc. Cada uno está respaldado por una acción guardada, según HTX. Su precio puede separarse del de la acción.",
+   "porQueImporta": "Que un token no cierre nunca tiene truco: con la bolsa parada no hay precio de referencia y puedes pagar de más. Tampoco es la acción, ni la criptomoneda TRX.",
+   "en": {
+    "titulo": "Wall Street shut for Christmas. This token stayed open",
+    "tituloInformativo": "HTX kept trading open in a certificate on Tron Inc. shares",
+    "resumen": "With Nasdaq shut for Christmas, the HTX platform kept trading TRONx, a certificate that follows the price of Tron Inc. shares. Each one is backed by a share held in custody, according to HTX. Its price can drift from the share’s.",
+    "porQueImporta": "A token that never closes has a catch: with the exchange shut there is no reference price and you may overpay. Nor is it the share itself, or the TRX cryptocurrency."
+   },
+   "fuente": {
+    "nombre": "HTX: publicación del 25/12/2026",
+    "url": "https://www.htx.com/news/us-stocks-are-closed-for-christmas-how-is-tron-traded-on-huo-DIAdnoJKH/",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "sala-mercados-dia"
+  },
+  {
+   "id": "vietnam-sbi-fpt-gelex-vixex-2026-12-25",
+   "fecha": "2026-12-25",
+   "seccion": "hoy",
+   "categoria": "mercado",
+   "ambito": "Mundo",
+   "titulo": "Vietnam prepara su mercado digital y Japón quiere el 49 %",
+   "tituloInformativo": "SBI, FPT, GELEX y VIXEX firman un acuerdo; SBI aspira al 49 % de VIXEX",
+   "resumen": "El grupo japonés SBI, las vietnamitas FPT y GELEX y la plataforma VIXEX han firmado un acuerdo de colaboración. SBI aspira a quedarse con el 49 % de VIXEX, si lo aprueban las autoridades. VIXEX es una de las cinco empresas que pasaron el primer filtro para operar en Vietnam.",
+   "porQueImporta": "Asia sigue repartiéndose el mercado digital antes de que abra. Por ahora es un acuerdo: ni la compra está cerrada, ni VIXEX tiene permiso definitivo, ni hay nada que contratar.",
+   "en": {
+    "titulo": "Vietnam readies its digital market; Japan wants 49%",
+    "tituloInformativo": "SBI, FPT, GELEX and VIXEX sign an agreement; SBI aims for 49% of VIXEX",
+    "resumen": "Japan’s SBI group, Vietnam’s FPT and GELEX and the VIXEX platform have signed a cooperation agreement. SBI aims to take 49% of VIXEX if the authorities approve. VIXEX is one of five companies that passed the first screening to operate in Vietnam.",
+    "porQueImporta": "Asia keeps dividing up the digital market before it opens. For now it is an agreement: the purchase is not closed, VIXEX has no final licence and there is nothing to sign up for."
+   },
+   "fuente": {
+    "nombre": "FPT: comunicado del 25/12/2026",
+    "url": "https://fpt.com/en/news/sbi-holdings-fpt-gelex-and-vixex-collaborate-to-advance-blockchain-technology-and-digital-finance",
+    "tipo": "empresa"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "hanoi-avenida-arboles-dia"
+  },
+  {
+   "id": "banco-japon-sandbox-dinero-central-onchain-2026-12-24",
    "fecha": "2026-12-24",
    "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "Mundo",
+   "titulo": "El Banco de Japón ensaya pagar tokens con dinero oficial",
+   "tituloInformativo": "El banco central cuenta cómo avanza su entorno de pruebas para liquidar activos tokenizados",
+   "resumen": "El Banco de Japón ha publicado cómo van sus pruebas para pagar activos en token con dinero del banco central. Conecta su red de ensayo con las de los bancos que quieren participar y usa dinero ficticio, solo para probar.",
+   "porQueImporta": "Si un token y su pago cambian de manos a la vez, nadie se queda a medias. Hoy es un ensayo: no hay yen digital para el público ni fecha para que lo haya.",
+   "en": {
+    "titulo": "Bank of Japan tests paying for tokens with official money",
+    "tituloInformativo": "The central bank reports on its test environment for settling tokenised assets",
+    "resumen": "The Bank of Japan has published how its tests are going for paying for tokenised assets with central bank money. It links its test network to those of banks that want to take part and uses dummy money, for testing only.",
+    "porQueImporta": "If a token and its payment change hands at the same time, nobody is left halfway. Today it is a trial: there is no digital yen for the public, nor a date for one."
+   },
+   "fuente": {
+    "nombre": "Banco de Japón: informe del 24/12/2026",
+    "url": "https://www.boj.or.jp/paym/digital/dig261224a1.pdf",
+    "tipo": "organismo"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "real-kasumigaseki-avenida"
+  },
+  {
+   "id": "tesoro-genius-act-regimen-estatal-transicion-2026-12-23",
+   "fecha": "2026-12-23",
+   "seccion": "hoy",
+   "categoria": "regulacion",
+   "ambito": "Mundo",
+   "titulo": "EE. UU. da hasta un año a las monedas estables ya activas",
+   "tituloInformativo": "El Tesoro publica la norma final sobre los regímenes estatales de la ley GENIUS",
+   "resumen": "El Tesoro de EE. UU. publicó el 23/12 la norma que decide cuándo la ley de un estado vale tanto como la federal para las monedas estables. Los emisores de hasta 10.000 millones de dólares podrán elegir la vía estatal, y los que ya tienen licencia estatal seguirán hasta doce meses.",
+   "porQueImporta": "Muchos tokens de activos reales se pagan con monedas estables en dólares. Esta norma evita un corte para las que ya funcionan, pero no autoriza a ninguna en concreto.",
+   "en": {
+    "titulo": "US gives existing stablecoins up to a year to adapt",
+    "tituloInformativo": "The Treasury publishes the final rule on state regimes under the GENIUS Act",
+    "resumen": "On 23/12 the US Treasury published the rule deciding when a state’s law is as good as the federal one for stablecoins. Issuers of up to 10 billion dollars may choose the state route, and those already licensed by a state can carry on for up to twelve months.",
+    "porQueImporta": "Many real-asset tokens are paid for with dollar stablecoins. This rule avoids a cut-off for those already running, but does not authorise any in particular."
+   },
+   "fuente": {
+    "nombre": "Tesoro de EE. UU.: nota del 23/12/2026",
+    "url": "https://home.treasury.gov/news/press-releases/sb0721",
+    "tipo": "regulador"
+   },
+   "consultadaEl": "2026-12-27",
+   "imagen": "real-tesoro-eeuu-fachada"
+  },
+  {
+   "id": "corea-cuatro-casas-valores-token-2026-12-24",
+   "fecha": "2026-12-24",
+   "seccion": "importante",
    "categoria": "mercado",
    "ambito": "Mundo",
    "titulo": "Cuatro casas de bolsa coreanas se unen para vender tokens",
@@ -30,7 +390,7 @@
   {
    "id": "touchstone-d-square-sapporo-emision-completada-2026-12-24",
    "fecha": "2026-12-24",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "producto",
    "ambito": "Mundo",
    "titulo": "Un edificio médico de Sapporo ya está repartido en tokens",
@@ -54,7 +414,7 @@
   {
    "id": "ondo-asset-management-one-etf-japon-2026-12-23",
    "fecha": "2026-12-23",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "producto",
    "ambito": "Mundo",
    "titulo": "Japón quiere sus ETF en token. Los japoneses, fuera",
@@ -78,7 +438,7 @@
   {
    "id": "paris-acciones-tokenizadas-2030-informe-2026-12-23",
    "fecha": "2026-12-23",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "regulacion",
    "ambito": "UE",
    "titulo": "París quiere ser la bolsa de las acciones en token en 2030",
@@ -102,7 +462,7 @@
   {
    "id": "vaneck-vltxx-vault-superstate-2026-12-22",
    "fecha": "2026-12-22",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "producto",
    "ambito": "Mundo",
    "titulo": "VanEck abre un fondo en token desde 1.000 dólares",
@@ -121,12 +481,12 @@
    },
    "consultadaEl": "2026-12-24",
    "tituloInformativo": "VanEck lanza con Superstate su fondo monetario tokenizado VLTXX, representado por el token VAULT",
-   "imagen": "real-tesoro-eeuu-fachada"
+   "imagen": "nueva-york-midtown-manana"
   },
   {
    "id": "cnmv-clones-astralis-alantra-diciembre-2026",
    "fecha": "2026-12-21",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "riesgo",
    "ambito": "España",
    "titulo": "¿Tu asesor es el de verdad? La CNMV avisa de tres clones",
@@ -150,7 +510,7 @@
   {
    "id": "cnmv-circular-3-2026-infraestructuras-dlt",
    "fecha": "2026-12-21",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "regulacion",
    "ambito": "España",
    "titulo": "Los mercados en blockchain rendirán cuentas como la Bolsa",
@@ -172,33 +532,9 @@
    "imagen": "real-bolsa-madrid-fachada"
   },
   {
-   "id": "colombia-ley-cripto-ya-proyecto-2026-12-15",
-   "fecha": "2026-12-21",
-   "seccion": "hoy",
-   "categoria": "regulacion",
-   "ambito": "Mundo",
-   "titulo": "Colombia vuelve a intentar su ley cripto",
-   "resumen": "Un grupo de congresistas presentó el 15/12 el proyecto «Ley Cripto Ya». Propone un registro nacional a cargo de la Superintendencia Financiera, separar el dinero de los clientes del de la empresa y sanciones. El proyecto anterior se archivó en junio tras aprobar un solo debate.",
-   "porQueImporta": "Todavía no hay ley: quien ofrece estos servicios en Colombia no tiene ese registro. Si se aprobara, el Gobierno tendría seis meses para reglamentarla.",
-   "en": {
-    "titulo": "Colombia tries again with its crypto law",
-    "resumen": "On 15/12 a group of lawmakers filed the «Ley Cripto Ya» bill. It proposes a national register run by the financial supervisor, keeping client money separate from the firm’s, and penalties. The previous bill was shelved in June after passing only one debate.",
-    "porQueImporta": "There is no law yet: firms offering these services in Colombia have no such register. If passed, the government would have six months to write the detailed rules.",
-    "tituloInformativo": "Colombian lawmakers file the «Ley Cripto Ya» bill for virtual asset service providers"
-   },
-   "fuente": {
-    "nombre": "NAVIRDO: radar regulatorio del 21/12/2026",
-    "url": "https://navirdo.com/radar-regulatorio-latam-6/",
-    "tipo": "medio"
-   },
-   "consultadaEl": "2026-12-24",
-   "tituloInformativo": "Congresistas colombianos presentan el proyecto «Ley Cripto Ya» para los proveedores de activos virtuales",
-   "imagen": "medellin-calle-arboles"
-  },
-  {
    "id": "brasil-5614-activos-tokenizados-2026-12-20",
    "fecha": "2026-12-20",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "mercado",
    "ambito": "Mundo",
    "titulo": "Brasil ya suma 5.614 activos en token: qué hay dentro",
@@ -222,7 +558,7 @@
   {
    "id": "econ-parlamento-europeo-umbral-dlt-300000-millones",
    "fecha": "2026-12-19",
-   "seccion": "hoy",
+   "seccion": "importante",
    "categoria": "regulacion",
    "ambito": "UE",
    "titulo": "Europa quiere más sitio para los mercados en blockchain",
@@ -242,342 +578,6 @@
    "consultadaEl": "2026-12-24",
    "tituloInformativo": "La comisión ECON del Parlamento Europeo apoya subir a 300.000 millones el umbral del régimen piloto DLT",
    "imagen": "real-parlamento-europeo-bruselas"
-  },
-  {
-   "id": "spiko-amundi-eursafo-2300-millones",
-   "fecha": "2026-12-18",
-   "seccion": "hoy",
-   "categoria": "mercado",
-   "ambito": "UE",
-   "titulo": "El fondo en euros de Spiko y Amundi ya mide 2.300 millones",
-   "resumen": "La clase en euros de SAFO, el fondo tokenizado de Spiko y Amundi, sumaba 2.300 millones de dólares el 18/12, según RWA.xyz: un tamaño parecido al de BUIDL, el fondo de BlackRock. La clase en dólares tenía otros 462,6 millones.",
-   "porQueImporta": "Un fondo europeo y en euros se pone a la altura del más conocido de EE. UU. El tamaño no dice si te conviene: mira en su ficha qué compra y cómo se sale.",
-   "en": {
-    "titulo": "Spiko and Amundi’s euro fund has reached 2.3 billion",
-    "resumen": "The euro share class of SAFO, the tokenised fund from Spiko and Amundi, stood at 2.3 billion dollars on 18/12, according to RWA.xyz: about the size of BUIDL, BlackRock’s fund. The dollar class held another 462.6 million.",
-    "porQueImporta": "A European fund in euros now matches the best-known US one in size. Size does not tell you whether it suits you: check its page for what it buys and how you exit.",
-    "tituloInformativo": "The euro share class of SAFO, Spiko and Amundi’s tokenised fund, reaches 2.3 billion dollars"
-   },
-   "fuente": {
-    "nombre": "Boursorama (Cryptoast), 18/12/2026",
-    "url": "https://www.boursorama.com/bourse/actualites/spiko-la-pepite-francaise-qui-concurrence-blackrock-dans-la-tokenisation-06d386f68d2061424b9f5b9e8ed7647c",
-    "tipo": "medio"
-   },
-   "consultadaEl": "2026-12-24",
-   "tituloInformativo": "La clase en euros de SAFO, el fondo tokenizado de Spiko y Amundi, llega a 2.300 millones de dólares",
-   "imagen": "real-monedas-euro-bandera"
-  },
-  {
-   "id": "sec-equiniti-conversion-acciones-token-2026-12-18",
-   "fecha": "2026-12-18",
-   "seccion": "hoy",
-   "categoria": "regulacion",
-   "ambito": "Mundo",
-   "titulo": "De acción a token casi al instante: la SEC no lo frena",
-   "resumen": "El personal de la SEC respondió el 18/12 que no actuará contra las empresas que usen el programa de Equiniti para convertir sus acciones en token, o al revés, sin registrar cada cambio. Hoy ese paso suele tardar varios días; en ciertos casos podrá ser casi inmediato, a cualquier hora.",
-   "porQueImporta": "Aquí el token es la acción, anotada en los libros de la empresa, no una copia que sigue su precio. La respuesta solo cubre una parte de la ley y la cuenta el despacho que la pidió.",
-   "en": {
-    "titulo": "Share to token almost instantly: the SEC does not object",
-    "resumen": "On 18/12 SEC staff replied that they will not act against companies using Equiniti’s programme to turn their shares into tokens, or back, without registering each change. That step usually takes several days today; in some cases it could be near-instant, at any hour.",
-    "porQueImporta": "Here the token is the share, recorded in the company’s books, not a copy that tracks its price. The reply covers only one part of the law and is reported by the law firm that asked for it.",
-    "tituloInformativo": "SEC staff do not object to Equiniti’s programme to move shares into tokens and back"
-   },
-   "fuente": {
-    "nombre": "Davis Polk, abogados de Equiniti (18/12/2026)",
-    "url": "https://www.davispolk.com/print/pdf/node/118096?x=.pdf",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-24",
-   "tituloInformativo": "El personal de la SEC no se opone al programa de Equiniti para pasar acciones a token y al revés",
-   "imagen": "real-sec-washington"
-  },
-  {
-   "id": "onyze-anuncia-autorizacion-mica-cnmv",
-   "fecha": "2026-12-17",
-   "seccion": "hoy",
-   "categoria": "regulacion",
-   "ambito": "España",
-   "titulo": "Onyze anuncia su permiso MiCA. Aún no puede empezar",
-   "resumen": "La española Onyze anunció el 15/12 que la CNMV la ha autorizado como proveedor de criptoactivos con MiCA, para custodiar, ejecutar y transmitir órdenes y transferir. Según la empresa, podrá empezar cuando acabe los trámites pendientes y su inscripción.",
-   "porQueImporta": "Trabaja para bancos y entidades, no para particulares. Hasta que conste en el registro, en RWAdar aparece como «anunciado»: un comunicado de la empresa no sustituye al registro.",
-   "en": {
-    "titulo": "Onyze announces its MiCA permit. It cannot start yet",
-    "resumen": "Spain’s Onyze announced on 15/12 that the CNMV has authorised it as a crypto-asset provider under MiCA, covering custody, executing and passing on orders, and transfers. The company says it can start once it completes pending formalities and its registration.",
-    "porQueImporta": "It serves banks and institutions, not private individuals. Until it appears in the register, RWAdar shows it as «announced»: a company statement does not replace the register.",
-    "tituloInformativo": "Onyze announces MiCA authorisation from the CNMV and awaits final steps before operating"
-   },
-   "fuente": {
-    "nombre": "BitDiario, 17/12/2026",
-    "url": "https://bitdiario.com/anuncio-autorizacion-mica-onyze-cnmv-espana-17-diciembre-2026/",
-    "tipo": "medio"
-   },
-   "consultadaEl": "2026-12-24",
-   "tituloInformativo": "Onyze anuncia la autorización MiCA de la CNMV y espera a completar los trámites para operar",
-   "imagen": "movil-cartera-mesa"
-  },
-  {
-   "id": "xstocks-88-acciones-hong-kong-2026-12-16",
-   "fecha": "2026-12-17",
-   "seccion": "hoy",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "88 empresas de Hong Kong, en token. La lista no se publica",
-   "resumen": "xStocks, la marca de acciones en token del grupo de Kraken, anunció el 16/12 otros 88 tokens de empresas que cotizan en Hong Kong. Dice que cada uno se respalda con acciones reales en un custodio regulado. El comunicado no da la lista completa de empresas.",
-   "porQueImporta": "Un xStock sigue el precio de la acción, pero no te hace accionista. Qué tokens se pueden comprar depende del país: mira la ficha de Kraken xStocks en RWAdar.",
-   "en": {
-    "titulo": "88 Hong Kong companies as tokens. The list is not published",
-    "resumen": "xStocks, the tokenised share brand of Kraken’s group, announced on 16/12 another 88 tokens of companies listed in Hong Kong. It says each is backed by real shares held with a regulated custodian. The statement does not give the full list of companies.",
-    "porQueImporta": "An xStock tracks the share price but does not make you a shareholder. Which tokens you can buy depends on your country: see the Kraken xStocks page on RWAdar.",
-    "tituloInformativo": "xStocks adds 88 tokens of Hong Kong-listed shares with GTN"
-   },
-   "fuente": {
-    "nombre": "Observatorio Blockchain, 17/12/2026",
-    "url": "https://observatorioblockchain.com/tokenizacion/xstocks-88-acciones-hong-kong/",
-    "tipo": "medio"
-   },
-   "consultadaEl": "2026-12-24",
-   "tituloInformativo": "xStocks suma 88 tokens de acciones cotizadas en Hong Kong con GTN",
-   "imagen": "hong-kong-bahia-dia"
-  },
-  {
-   "id": "securitize-tres-fondos-injective-2026-12-16",
-   "fecha": "2026-12-16",
-   "seccion": "hoy",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "Tres fondos de crédito en token estrenan red: Injective",
-   "resumen": "Securitize anunció el 16/12 que tres fondos llegan a la red Injective: HINC, de deuda de alto riesgo; STAC, de préstamos a empresas empaquetados; y SCOPE, de crédito privado de Hamilton Lane. Solo para inversores que cumplan sus requisitos en los países permitidos.",
-   "porQueImporta": "La idea es poder usarlos como garantía de préstamos, pero el anuncio no dice que ya se acepten. Estar en otra red no cambia el riesgo del fondo ni quién puede entrar.",
-   "en": {
-    "titulo": "Three tokenised credit funds reach a new network: Injective",
-    "resumen": "On 16/12 Securitize announced that three funds are reaching the Injective network: HINC, high-yield debt; STAC, packaged corporate loans; and SCOPE, Hamilton Lane private credit. Only for investors who meet its requirements in permitted countries.",
-    "porQueImporta": "The aim is to use them as loan collateral, but the announcement does not say they are accepted yet. Being on another network does not change the fund’s risk or who can enter.",
-    "tituloInformativo": "Securitize brings the tokenised funds HINC, STAC and SCOPE to the Injective network"
-   },
-   "fuente": {
-    "nombre": "ChainReport, sobre el anuncio de Securitize del 16/12/2026",
-    "url": "https://chainreport.co/securitize-brings-three-tokenized-funds-to-injective/",
-    "tipo": "medio"
-   },
-   "consultadaEl": "2026-12-24",
-   "tituloInformativo": "Securitize lleva a la red Injective los fondos tokenizados HINC, STAC y SCOPE",
-   "imagen": "nueva-york-midtown-manana"
-  },
-  {
-   "id": "fca-banco-inglaterra-hoja-ruta-tokenizacion-2028",
-   "fecha": "2026-12-07",
-   "seccion": "hoy",
-   "categoria": "regulacion",
-   "ambito": "Mundo",
-   "titulo": "Londres pone fecha a los valores en token: 2028",
-   "resumen": "La FCA y el Banco de Inglaterra publicaron el 7/12 una hoja de ruta con 18 medidas. Prevén un régimen permanente para emitir y liquidar valores tokenizados a mediados de 2028 y conectarlos ese año con el dinero del banco central. Mientras, las empresas pueden usar su entorno de pruebas.",
-   "porQueImporta": "Reino Unido da un calendario mientras la UE aún negocia el suyo. Es para el mercado mayorista: bancos, gestoras e infraestructuras, no una puerta para particulares.",
-   "en": {
-    "titulo": "London sets a date for tokenised securities: 2028",
-    "resumen": "On 7/12 the FCA and the Bank of England published a roadmap with 18 measures. They plan a permanent regime for issuing and settling tokenised securities by mid-2028, linked that year to central bank money. Meanwhile, firms can use their sandbox.",
-    "porQueImporta": "The UK has a timetable while the EU is still negotiating its own. It is for the wholesale market: banks, managers and infrastructures, not a door for private individuals.",
-    "tituloInformativo": "The FCA and the Bank of England publish a roadmap with 18 measures for tokenisation"
-   },
-   "fuente": {
-    "nombre": "Autoridad de Conducta Financiera, 07/12/2026",
-    "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
-    "tipo": "regulador"
-   },
-   "consultadaEl": "2026-12-24",
-   "tituloInformativo": "La FCA y el Banco de Inglaterra publican una hoja de ruta con 18 medidas para la tokenización",
-   "imagen": "londres-city-piedra"
-  },
-  {
-   "id": "amundi-stoxx600-schroders-emergentes-token",
-   "fecha": "2026-11-11",
-   "seccion": "hoy",
-   "categoria": "producto",
-   "ambito": "UE",
-   "titulo": "Amundi y Schroders: dos fondos en token, dos caminos",
-   "resumen": "En noviembre, Amundi creó una clase en token de su fondo STOXX Europe 600, de 22.800 millones de euros. El de Schroders, de deuda emergente, llegó a Solana de otra forma: un vehículo de las Islas Vírgenes compra el fondo y emite el token, desde 100.000 dólares y solo para profesionales de fuera de EE. UU.",
-   "porQueImporta": "En el primero tienes una participación del fondo europeo; en el segundo, un token de otra sociedad. Se parecen en la pantalla, pero tus derechos no son los mismos.",
-   "en": {
-    "titulo": "Amundi and Schroders: two tokenised funds, two routes",
-    "resumen": "In November, Amundi created a tokenised share class of its 22.8 billion euro STOXX Europe 600 fund. Schroders’ emerging market debt fund reached Solana another way: a British Virgin Islands vehicle buys the fund and issues the token, from 100,000 dollars, only for professionals outside the US.",
-    "porQueImporta": "With the first you hold a share of the European fund; with the second, a token from another company. They look alike on screen, but your rights are not the same.",
-    "tituloInformativo": "Amundi tokenises a STOXX Europe 600 fund share class and Schroders reaches Solana via an outside vehicle"
-   },
-   "fuente": {
-    "nombre": "Investre, 11/11/2026",
-    "url": "https://www.investre.eu/post/tokenisation-news-11th-november-2026",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-24",
-   "tituloInformativo": "Amundi tokeniza una clase de su fondo STOXX Europe 600 y Schroders llega a Solana con un vehículo externo",
-   "imagen": "real-bolsa-francfort-toro-oso"
-  },
-  {
-   "id": "dtcc-tokenizacion-produccion-morgan-stanley",
-   "fecha": "2026-11-06",
-   "seccion": "hoy",
-   "categoria": "mercado",
-   "ambito": "Mundo",
-   "titulo": "El almacén de Wall Street ya guarda acciones en token",
-   "resumen": "El servicio de tokenización de DTCC, donde se registran casi todos los valores de EE. UU., funciona desde el 28/10 con 20 participantes y 34 valores admitidos: acciones del Russell 1000, ETF y deuda del Tesoro. Morgan Stanley dice ser de los primeros bancos en usarlo.",
-   "porQueImporta": "No es una copia creada por un tercero: la hace la propia infraestructura del mercado. Por ahora es para entidades participantes, no para particulares.",
-   "en": {
-    "titulo": "Wall Street’s vault now holds shares as tokens",
-    "resumen": "The tokenisation service of DTCC, where almost all US securities are recorded, has been live since 28/10 with 20 participants and 34 eligible securities: Russell 1000 shares, ETFs and Treasuries. Morgan Stanley says it is among the first banks to use it.",
-    "porQueImporta": "It is not a copy made by a third party: the market’s own infrastructure creates it. For now it is for participating institutions, not private individuals.",
-    "tituloInformativo": "DTCC’s tokenisation service has been live since 28 October with 20 participants"
-   },
-   "fuente": {
-    "nombre": "Meridial, 06/11/2026",
-    "url": "https://www.meridial.io/resources/institutional-watch/incumbents-tokenized-assets-own-rails",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-24",
-   "tituloInformativo": "El servicio de tokenización de DTCC funciona desde el 28 de octubre con 20 participantes",
-   "imagen": "manhattan-calle-piedra"
-  },
-  {
-   "id": "investax-galactica-pegasus-4-financiacion-maritima-2026-12-21",
-   "fecha": "2026-12-21",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "Ya no solo pisos: una naviera busca financiarse con tokens",
-   "resumen": "InvestaX anunció Pegasus 4, crédito privado de Galactica para financiar a corto plazo a una naviera de Yakarta. Su ficha fija un objetivo de 2,5 millones de dólares y un plazo de 180 días. Es solo para inversores acreditados e institucionales y la ficha pública solo permite registrar interés.",
-   "porQueImporta": "La financiación puente cubre el tiempo entre pagar un buque y recibir el préstamo bancario a largo plazo: la tokenización sale de los inmuebles y la bolsa. El objetivo de 2,5 millones no es dinero captado.",
-   "en": {
-    "titulo": "Not just flats: a shipping firm seeks funding with tokens",
-    "resumen": "InvestaX announced Pegasus 4, Galactica private credit providing short-term financing to a Jakarta shipping company. The deal page gives a USD 2.5 million target and a 180-day period. It is for accredited and institutional investors only and the public page only takes expressions of interest.",
-    "porQueImporta": "Bridge financing covers the time between paying for a vessel and securing long-term bank funding: tokenisation moves beyond property and shares. The USD 2.5 million target is not money raised.",
-    "tituloInformativo": "InvestaX and Galactica announce Pegasus 4, a tokenised maritime financing deal in Indonesia"
-   },
-   "fuente": {
-    "nombre": "InvestaX: comunicado de Pegasus 4 (21/12/2026)",
-    "url": "https://investax.io/blog/galactica-launches-pegasus-4-on-investax",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-21",
-   "tituloInformativo": "InvestaX y Galactica anuncian Pegasus 4, financiación marítima tokenizada en Indonesia",
-   "imagen": "credito-maritimo-puerto-indonesia"
-  },
-  {
-   "id": "bitget-eu-fma-mica-austria-2026-12-21",
-   "fecha": "2026-12-21",
-   "seccion": "importante",
-   "categoria": "regulacion",
-   "ambito": "UE",
-   "titulo": "Bitget EU logra la licencia MiCA en Austria. ¿Y en España?",
-   "resumen": "Bitget anunció el 21/12 que su filial Bitget EU GmbH ha recibido de la FMA, el supervisor austriaco, la autorización para prestar servicios de criptoactivos con MiCA. Dice que ha iniciado el trámite para operar en otros países del Espacio Económico Europeo; su nueva plataforma sigue en lista de espera.",
-   "porQueImporta": "La autorización es de una sociedad concreta: no aprueba los productos de Bitget Global, ni acciones tokenizadas ni derivados. No está confirmado que ya preste el servicio en España.",
-   "en": {
-    "titulo": "Bitget EU wins a MiCA licence in Austria. What about Spain?",
-    "resumen": "Bitget announced on 21/12 that its subsidiary Bitget EU GmbH has received authorisation from Austria’s FMA to provide crypto-asset services under MiCA. It says it has started the process to operate in other European Economic Area countries; its new platform still has a waitlist.",
-    "porQueImporta": "The authorisation covers one specific company: it does not approve Bitget Global’s products, tokenised shares or derivatives. It is not confirmed that the service is already available in Spain.",
-    "tituloInformativo": "Bitget says Austria’s FMA has authorised Bitget EU as a crypto-asset service provider under MiCA"
-   },
-   "fuente": {
-    "nombre": "Bitget: comunicado de Bitget EU (21/12/2026)",
-    "url": "https://www.bitget.com/blog/articles/bitget-eu-micar-authorisation-austria",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-21",
-   "tituloInformativo": "Bitget anuncia que la FMA austriaca ha autorizado a Bitget EU como proveedor de servicios de criptoactivos con MiCA",
-   "imagen": "viena-licencia-casp"
-  },
-  {
-   "id": "okx-exchange-os-cuatro-pares-tokenizados-2026-12-21",
-   "fecha": "2026-12-21",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "Nvidia y Meta, en token: OKX anuncia cuatro pares nuevos",
-   "resumen": "OKX anunció cuatro pares en Exchange OS: xSKHY, xDRAM, xNVDA y xMETA frente a USDⓈ. Abrió los depósitos el 21/12 a las 08:00 y fija el inicio de la negociación para el 22/12 a las 08:15, hora de España. Los tokens dan exposición al precio y no hacen dueño de las acciones ni dan derechos de accionista.",
-   "porQueImporta": "Que un token llegue a un mercado nuevo no cambia los derechos que compras. OKX avisa de que la disponibilidad depende de la región: no está confirmado el acceso desde España.",
-   "en": {
-    "titulo": "Nvidia and Meta as tokens: OKX announces four new pairs",
-    "resumen": "OKX announced four Exchange OS pairs: xSKHY, xDRAM, xNVDA and xMETA against USDⓈ. Deposits opened at 07:00 UTC on 21/12 and spot trading is scheduled for 07:15 UTC on 22/12. The tokens give price exposure, not ownership of the shares or shareholder rights.",
-    "porQueImporta": "A token reaching a new venue does not change the rights you buy. OKX says availability varies by region: access from Spain is not confirmed.",
-    "tituloInformativo": "OKX schedules four Exchange OS spot pairs for 22/12"
-   },
-   "fuente": {
-    "nombre": "OKX: anuncio de los pares de Exchange OS (21/12/2026)",
-    "url": "https://www.okx.com/es-es/help/okx-to-list-exchange-os-spot-trading-pairs-for-xskhy-xdram-xnvda-and-xmeta",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-21",
-   "tituloInformativo": "OKX programa cuatro pares al contado en Exchange OS para el 22/12",
-   "imagen": "real-pantalla-cotizaciones-grafico"
-  },
-  {
-   "id": "tisi-jda-bonos-tokenizados-empresas-regionales-2026-12-21",
-   "fecha": "2026-12-21",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "Mundo",
-   "titulo": "¿Un bono tokenizado para la empresa local? Japón lo probará",
-   "resumen": "TISI y Japan Digital Asset (JDA) firmaron un acuerdo para preparar bonos corporativos tokenizados para empresas regionales de Japón. JDA diseñará la estructura con respaldo inmobiliario y TISI aportará su plataforma STLINK. Su objetivo es emitir en diciembre de 2027: hoy no hay ningún bono en venta.",
-   "porQueImporta": "El acuerdo mira a quién puede pedir financiación, no solo a cómo se registra un bono. La prueba llegará con un primer emisor y unas condiciones publicadas.",
-   "en": {
-    "titulo": "A tokenised bond for local firms? Japan plans to try it",
-    "resumen": "TISI and Japan Digital Asset (JDA) signed an agreement to develop tokenised corporate bonds for regional businesses in Japan. JDA will design the real estate-backed structure and TISI will provide its STLINK platform. They aim to issue in December 2027: no bond is on sale today.",
-    "porQueImporta": "The deal is about who gets to raise capital, not just how a bond is recorded. The test will come with a first issuer and published terms.",
-    "tituloInformativo": "TISI and Japan Digital Asset sign deal to develop tokenised bonds for regional businesses"
-   },
-   "fuente": {
-    "nombre": "TISI: comunicado del acuerdo con JDA (21/12/2026)",
-    "url": "https://www.tisi.jp/news/2026/tisi_news/20261221_1.html",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-21",
-   "tituloInformativo": "TISI y Japan Digital Asset firman un acuerdo para preparar bonos tokenizados de empresas regionales",
-   "imagen": "japon-pyme-bono-tokenizado"
-  },
-  {
-   "id": "kucoin-global-ue-transacciones-18-diciembre",
-   "fecha": "2026-12-17",
-   "seccion": "importante",
-   "categoria": "regulacion",
-   "ambito": "UE",
-   "titulo": "La UE veta KuCoin Global desde el 18/12: ¿quién te atiende?",
-   "resumen": "Las sanciones contra Rusia que la UE aprobó el 17/12 prohíben, desde el 18/12, las transacciones con KuCoin Global (Peken Global Limited), también depósitos y retiradas. KuCoin dice que no es una congelación de activos y que lo recurrirá ante el Tribunal de Justicia de la UE.",
-   "porQueImporta": "La marca no dice qué sociedad te atiende: según KuCoin, KuCoin EU Exchange GmbH (Austria) es otra entidad y no está en las sanciones. No damos indicaciones sobre retiradas: la norma prevé excepciones acotadas.",
-   "en": {
-    "titulo": "EU bans KuCoin Global from 18/12: which company serves you?",
-    "resumen": "The sanctions against Russia adopted by the EU on 17/12 ban, from 18/12, transactions with KuCoin Global (Peken Global Limited), including deposits and withdrawals. KuCoin says it is not an asset freeze and that it will challenge it before the EU Court of Justice.",
-    "porQueImporta": "The brand does not tell you which company serves you: according to KuCoin, KuCoin EU Exchange GmbH (Austria) is a separate entity and is not covered by the sanctions. We give no guidance on withdrawals: the rule has narrow exceptions.",
-    "tituloInformativo": "Regulation (EU) 2026/2846 bans transactions with KuCoin Global (Peken Global Limited) from 18/12"
-   },
-   "fuente": {
-    "nombre": "KuCoin, declaración del 17/12/2026 sobre el Reglamento (UE) 2026/2846",
-    "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision",
-    "tipo": "empresa"
-   },
-   "consultadaEl": "2026-12-18",
-   "tituloInformativo": "El Reglamento (UE) 2026/2846 prohíbe desde el 18/12 las transacciones con KuCoin Global (Peken Global Limited)",
-   "imagen": "real-comision-europea-berlaymont"
-  },
-  {
-   "id": "euroclear-banque-france-pythagore-neu-cp",
-   "fecha": "2026-12-15",
-   "seccion": "importante",
-   "categoria": "producto",
-   "ambito": "UE",
-   "titulo": "Francia abre la vía a pagarés en token: 8 emisores esperan",
-   "resumen": "El Banco de Francia y Euroclear pusieron en marcha el 15/12 la infraestructura para emitir en token los NEU CP, los pagarés negociables del mercado francés. Las primeras emisiones están previstas esta semana, con 8 emisores en la primera ola, y se conecta con Pontes para liquidar en dinero de banco central.",
-   "porQueImporta": "Los unos 300.000 millones de euros que se citan son todo el mercado de NEU CP, no lo emitido en token. El anuncio no da ninguna emisión por hecha. Participan bancos, gestoras y entidades públicas.",
-   "en": {
-    "titulo": "France readies tokenized commercial paper: 8 issuers due",
-    "resumen": "The Bank of France and Euroclear launched on 15/12 the infrastructure to issue NEU CP, the French market's negotiable commercial paper, as tokens. The first issues are scheduled for this week, with 8 issuers in the first wave, and it connects to Pontes for settlement in central bank money.",
-    "porQueImporta": "The roughly 300 billion euros quoted is the whole NEU CP market, not what has been issued as tokens. The announcement does not report any issue as completed. Participants are banks, asset managers and public bodies.",
-    "tituloInformativo": "Bank of France and Euroclear launch on 15/12 the infrastructure for tokenized NEU CP; first issues scheduled this week"
-   },
-   "fuente": {
-    "nombre": "Banco de Francia, comunicado conjunto con Euroclear del 15/12/2026",
-    "url": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market",
-    "tipo": "organismo"
-   },
-   "consultadaEl": "2026-12-15",
-   "tituloInformativo": "El Banco de Francia y Euroclear lanzan el 15/12 la infraestructura de los NEU CP en token; primeras emisiones previstas esta semana",
-   "imagen": "oficina-financiera-dia"
   }
  ]
 }

@@ -1,0 +1,290 @@
+{
+ "cc-folleto": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_SPKCC_EN.pdf",
+  "horaUtc": "2026-12-27T09:19:22Z",
+  "http": 200,
+  "archivo": "fuentes/cc-folleto.txt",
+  "sha256": "4a0aecb25675f2d30ed0f35baebad31bd5439b959d589ebd155da306dc024ef7",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "cc-kid-eur": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/KID_eurSPKCC_EN.pdf",
+  "horaUtc": "2026-12-27T09:19:24Z",
+  "http": 200,
+  "archivo": "fuentes/cc-kid-eur.txt",
+  "sha256": "905a413ee6b4117e8a7ab234fc91d7221f26ddfd5d9b51ee433a88c3e8946a00",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "cc-kid-usd": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/KID_SPKCC_EN.pdf",
+  "horaUtc": "2026-12-27T09:19:23Z",
+  "http": 200,
+  "archivo": "fuentes/cc-kid-usd.txt",
+  "sha256": "57a74b20b5394d57d9b861292e1ab319530c874b9e966c90311c37f4d8790d13",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "exio-a56": {
+  "url": "https://www.ex.io/en/rwa-market/product/USTNT-A56",
+  "horaUtc": "2026-12-27T09:19:36Z",
+  "http": 200,
+  "archivo": "fuentes/exio-a56.txt",
+  "sha256": "90992793c9fa2a5176175a093811d7ec1cee7cc4429b86347cb74c7004553079",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "exio-b44": {
+  "url": "https://www.ex.io/en/rwa-market/product/USTNT-B44",
+  "horaUtc": "2026-12-27T09:19:42Z",
+  "http": 200,
+  "archivo": "fuentes/exio-b44.txt",
+  "sha256": "2d5e6d6bf9a1991dbf00faf119d03e1c03d2ddddd3b3c0ff595d0de8175258a3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "exio-ustnt-anuncio": {
+  "url": "https://www.ex.io/en/support/announcements/new-offering-us-treasury-note-token-ustnt-is-now-available-on-ex-io",
+  "horaUtc": "2026-12-27T09:19:47Z",
+  "http": 200,
+  "archivo": "fuentes/exio-ustnt-anuncio.txt",
+  "sha256": "fb8163845d3785c17bf4ce7c63d3bcc2701095283122c44d63f31d3a91cf2599",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fx-ir": {
+  "url": "https://finexity-group.com/investor-relations/bond-2026-2030",
+  "horaUtc": "2026-12-27T09:20:41Z",
+  "http": 200,
+  "archivo": "fuentes/fx-ir.txt",
+  "sha256": "7014439d944c9d2bc937772c8d21d8d707473f06644f19b71927f518051638a6",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "grbenji-prn": {
+  "url": "https://www.prnewswire.com/news-releases/hashkey-exchange-and-franklin-templeton-to-bring-onchain-us-government-liquidity-fund-to-asia-302859057.html",
+  "horaUtc": "2026-12-27T09:20:36Z",
+  "http": 200,
+  "archivo": "fuentes/grbenji-prn.txt",
+  "sha256": "f7ab87697544aded3bdbce2222be087645be570ab27ac3668f6d027b568b6f14",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hwk-web": {
+  "url": "https://www.hwk1365.de/anleihe/",
+  "horaUtc": "2026-12-27T09:20:23Z",
+  "http": 200,
+  "archivo": "fuentes/hwk-web.txt",
+  "sha256": "0722225a5198a00817ba533a216a8c06351f51e87373042915a3b42cb61f6068",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "hwk-wib": {
+  "url": "https://www.hwk1365.de/wp-content/uploads/2026/11/HWK1365SE_Wertpapier-Informationsblatt.pdf",
+  "horaUtc": "2026-12-27T09:20:24Z",
+  "http": 200,
+  "archivo": "fuentes/hwk-wib.txt",
+  "sha256": "2836a84ac05c544098af132ff690dc398b02bcd009a8bbc82042f913e79426ae",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "kraken-blog-eu-uk-hk": {
+  "url": "https://blog.kraken.com/product/xstocks/eu-uk-and-hong-kong-listed-companies",
+  "horaUtc": "2026-12-27T09:20:46Z",
+  "http": 200,
+  "archivo": "fuentes/kraken-blog-eu-uk-hk.txt",
+  "sha256": "ea3f2aba53451438c97d6e070ef4d52c28b15e85c871aab6e8c730e6bd0e6f43",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lunker-web": {
+  "url": "https://www.lunker.com.sv/",
+  "horaUtc": "2026-12-27T09:20:56Z",
+  "http": 200,
+  "archivo": "fuentes/lunker-web.txt",
+  "sha256": "ff128bec97c4ec6c009955f3fcd223915245fbd2f0df7b92031196c38367fa98",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-boj": {
+  "url": "https://www.boj.or.jp/paym/digital/dig261224a1.pdf",
+  "horaUtc": "2026-12-27T09:20:26Z",
+  "http": 200,
+  "archivo": "fuentes/nt-boj.txt",
+  "sha256": "c153de8f610e3e308e218b78a5a63e76ca7e3f494f9b374ea74c4c1c7d5f7734",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "nt-boj-indice": {
+  "url": "https://www.boj.or.jp/paym/digital/index.htm",
+  "horaUtc": "2026-12-27T09:20:31Z",
+  "http": 200,
+  "archivo": "fuentes/nt-boj-indice.txt",
+  "sha256": "2450c993e2c907dd82047e0163f8f71f40233f62218e7bcbb70cc89a935a3b28",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-jym": {
+  "url": "https://tdnet-pdf.kabutan.jp/20261225/140120261225504037.pdf",
+  "horaUtc": "2026-12-27T09:21:08Z",
+  "http": 200,
+  "archivo": "fuentes/nt-jym.txt",
+  "sha256": "5c1d7ffe2fcee11d573c1ce842c9c74cdbf94224e8d010bf27ec3c48aa09a429",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "nt-reental": {
+  "url": "https://www.expansion.com/mercados/criptomonedas/2026/12/26/eric-sanchez-ceo-reental-activo-financiero-tokenizado-tres-anos.html",
+  "horaUtc": "2026-12-27T09:21:07Z",
+  "http": 200,
+  "archivo": "fuentes/nt-reental.txt",
+  "sha256": "a97274903b17293831db7ee43fb130fd67527f5e987e731e1b21206fe3e79fec",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-sedaily": {
+  "url": "https://en.sedaily.com/finance/2026/12/27/corporate-crypto-trading-in-korea-delayed-into-another-year",
+  "horaUtc": "2026-12-27T09:21:01Z",
+  "http": 200,
+  "archivo": "fuentes/nt-sedaily.txt",
+  "sha256": "935a00f002ddf0957414fa7e344ab131edabfea187eefafd87c5e31f44784358",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r01": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_Spiko_SICAV_EN.pdf",
+  "horaUtc": "2026-12-27T09:19:17Z",
+  "http": 200,
+  "archivo": "fuentes/r01.txt",
+  "sha256": "b4fae236651548792a07159b3533b39406c00782ff5dd9d6b2f2f160e6cae6ba",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r03": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_SAFO_ES.pdf",
+  "horaUtc": "2026-12-27T09:19:15Z",
+  "http": 200,
+  "archivo": "fuentes/r03.txt",
+  "sha256": "4854ba7c4d38bca0cb9dda0fa7addd57eafb544213f317bdc1a8fe6e42f92158",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r04": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_UKTBL_ES.pdf",
+  "horaUtc": "2026-12-27T09:19:18Z",
+  "http": 200,
+  "archivo": "fuentes/r04.txt",
+  "sha256": "9a861ff7e31e53d131192b097eb84d820d06b21ff82ff79e0fb534a18a89cc94",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r05": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_USTBL_ES.pdf",
+  "horaUtc": "2026-12-27T09:19:20Z",
+  "http": 200,
+  "archivo": "fuentes/r05.txt",
+  "sha256": "5ae3e9c846ce8ab43a91232f27814dca6e4126d6abf0ceed31359c997593cf02",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r06": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_chfSAFO_ES.pdf",
+  "horaUtc": "2026-12-27T09:19:16Z",
+  "http": 200,
+  "archivo": "fuentes/r06.txt",
+  "sha256": "990986c305a1865fb4a3b849fbb41528eafa3b904afca4370f6faeb872a4f64e",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r07": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/Terms_of_Use_EN.pdf",
+  "horaUtc": "2026-12-27T09:19:19Z",
+  "http": 200,
+  "archivo": "fuentes/r07.txt",
+  "sha256": "2bbf8a09fbc30c874689d2f0a6787168eb079ee0a758a360449192efcabf72df",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r07-b": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_eurSAFO_ES.pdf",
+  "horaUtc": "2026-12-27T09:19:21Z",
+  "http": 200,
+  "archivo": "fuentes/r07-b.txt",
+  "sha256": "1c714541db6b43f4b8dc717fc50a0a8cb38235b5cca670fa80792c84e215aec6",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r08": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_gbpSAFO_ES.pdf",
+  "horaUtc": "2026-12-27T09:19:16Z",
+  "http": 200,
+  "archivo": "fuentes/r08.txt",
+  "sha256": "afdfc0bfebdc5bad078533dda100b860a27b4b594103ba94642ba41158ae38ed",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "radar-ex-io-grbenji": {
+  "url": "https://www.ex.io/en/rwa-market/product/grBENJI",
+  "horaUtc": "2026-12-27T09:19:31Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-grbenji.txt",
+  "sha256": "743360338f59a9fda8b07c551d1c3378f586871dafda6bc43f39c415bb36b7b3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-ex-io-tkusd": {
+  "url": "https://www.ex.io/en/rwa-market/product/TKUSD",
+  "horaUtc": "2026-12-27T09:19:53Z",
+  "http": 200,
+  "archivo": "fuentes/radar-ex-io-tkusd.txt",
+  "sha256": "21ca9aebc73766322f3183df7e9c0f905b1383a24ee290921d94170a088e7e7e",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "radar-sgf-esma-casp": {
+  "url": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+  "horaUtc": "2026-12-27T09:20:41Z",
+  "http": 0,
+  "archivo": "fuentes/radar-sgf-esma-casp.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: page.goto: Download is starting"
+ },
+ "radar-spiko-carta-amf": {
+  "url": "https://cdn.spiko.finance/legal_docs/EN/SAFO_Letter_EN.pdf",
+  "horaUtc": "2026-12-27T09:19:14Z",
+  "http": 200,
+  "archivo": "fuentes/radar-spiko-carta-amf.txt",
+  "sha256": "706b32f71b3c5b354e68acb0e7769c0c7faca3d1f83251fa1289e1c16a39f3e7",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "radar-spiko-kid-eutbl": {
+  "url": "https://cdn.spiko.finance/legal_docs/ES/KID_EUTBL_ES.pdf",
+  "horaUtc": "2026-12-27T09:19:19Z",
+  "http": 200,
+  "archivo": "fuentes/radar-spiko-kid-eutbl.txt",
+  "sha256": "fad250531c6ad4ec5d56e04ac1776391c64cf56bc711b4d00b5fe9a812e9eacc",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "stake-costes": {
+  "url": "https://help.getstake.com/en/articles/19206153-what-fees-apply-to-tokenized-investments",
+  "horaUtc": "2026-12-27T09:20:12Z",
+  "http": 200,
+  "archivo": "fuentes/stake-costes.txt",
+  "sha256": "25586c17258fa4e5060e7117c25ec1fe1c95a123393c23be39b25f57de339ce7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-que": {
+  "url": "https://help.getstake.com/en/articles/19206073-what-is-a-tokenized-investment",
+  "horaUtc": "2026-12-27T09:20:02Z",
+  "http": 200,
+  "archivo": "fuentes/stake-que.txt",
+  "sha256": "20a1fd90a89f0dc19eb1620fad057ae29cf5eaf6944a70ec4cbcdc61c37ad97c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-quien": {
+  "url": "https://help.getstake.com/en/articles/19255065-who-can-invest-in-tokenized-investments",
+  "horaUtc": "2026-12-27T09:19:58Z",
+  "http": 200,
+  "archivo": "fuentes/stake-quien.txt",
+  "sha256": "2c6ec826c04e8bd4023af9acfcc54b1e70a6b6ca0f6a437197e77c002fc311ae",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-salida": {
+  "url": "https://help.getstake.com/en/articles/19206161-can-i-sell-my-tokens-before-the-investment-ends",
+  "horaUtc": "2026-12-27T09:20:07Z",
+  "http": 200,
+  "archivo": "fuentes/stake-salida.txt",
+  "sha256": "fdbae7b03109c0a333ede8d7e7f9ac751f0df76455093abd0bfc02cf2fec0626",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "stake-terminos": {
+  "url": "https://cdn.getstake.com/legal/rwa/Terms%20and%20Conditions.pdf",
+  "horaUtc": "2026-12-27T09:20:26Z",
+  "http": 200,
+  "archivo": "fuentes/stake-terminos.txt",
+  "sha256": "36cff94e0c38aec1c6cd1931bdb19a2d7eec57e17e590d8934552e6acb415fdc",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "stake-wp": {
+  "url": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+  "horaUtc": "2026-12-27T09:20:25Z",
+  "http": 200,
+  "archivo": "fuentes/stake-wp.txt",
+  "sha256": "9fc1ec9332c516265a916beae64520a92c8e7d45e1e3fef73bb1ca6e5b026cd9",
+  "nota": "PDF público, texto con pdftotext"
+ }
+}

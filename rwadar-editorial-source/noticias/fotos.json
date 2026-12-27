@@ -2673,6 +2673,174 @@
      "sha256": "4b2940ddab52ed8bbdaa5768fd79eb73a38fb3f1d2f2a5d8ea54fa2b7a579824"
     }
    }
+  },
+  "seul-distrito-financiero-tarde": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "torres de oficinas junto a un río ancho en una ciudad coreana, con un parque sin gente en primer plano, una tarde clara",
+   "prompt": "Office towers of Yeouido Seoul beside the wide Han river, riverside park in the foreground, clear afternoon, empty paths, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "bolsas-mercados"
+   ],
+   "semilla": 4301,
+   "bytes": 77236,
+   "sha256": "72ddcdacb4a56a5923c84683387a6f003f1449cbe12f43c1e07f87b5365b116f",
+   "variantes": {
+    "480": {
+     "bytes": 13046,
+     "sha256": "3cef8a1d8c034cf217517676f20de072809d59c7ecf96dbf1d2d46b7786ad5e2"
+    },
+    "960": {
+     "bytes": 34914,
+     "sha256": "a3bd481048e620e640e45091eb9426139e732108f35b51a1b65a2b83787aa992"
+    }
+   }
+  },
+  "seul-edificio-bancario-piedra": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "la fachada de piedra gris de un edificio bancario antiguo en una avenida del centro de una ciudad coreana, con árboles desnudos, una mañana de invierno",
+   "prompt": "Old grey stone bank building with arches on a central Seoul avenue, bare winter trees, empty sidewalk, cold clear morning, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "bancos"
+   ],
+   "semilla": 4302,
+   "bytes": 142268,
+   "sha256": "3f78106b50a21838b3c98c5144d21b15bf0a2ba06cefd271b83d396ace2315cb",
+   "variantes": {
+    "480": {
+     "bytes": 30006,
+     "sha256": "f806edb41f2c72cf60cec583547210777d4fb0f92142e1363e35cdeda67429b5"
+    },
+    "960": {
+     "bytes": 76634,
+     "sha256": "cf631240971ce92933295dd45b4595b4b2df868e915ade405d89e8d68a163371"
+    }
+   }
+  },
+  "osaka-rio-edificios-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "edificios de viviendas y oficinas junto a un canal con puentes en una ciudad japonesa, una mañana despejada",
+   "prompt": "Mid-rise apartment and office buildings along a river with low bridges in Osaka Japan, clear morning, calm water, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "inmobiliario"
+   ],
+   "semilla": 4303,
+   "bytes": 109092,
+   "sha256": "289c58f8ce0df3f5787a6dcae4bdc87888619e5c091aa0e5ae5fa7cc5df6f27e",
+   "variantes": {
+    "480": {
+     "bytes": 24720,
+     "sha256": "bcecc25e3e76a15c0e1778083ba4493bebcdc4b4aeb4068d0c7cfa7600335998"
+    },
+    "960": {
+     "bytes": 58874,
+     "sha256": "d6c866f1f494c722090c25cefcfd79d303b96e60e15c5b6c1c68390255fc97e6"
+    }
+   }
+  },
+  "tokio-calle-oficinas-manana": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una calle ancha con árboles y edificios de oficinas de piedra y cristal en el centro de Tokio, sin coches, una mañana despejada",
+   "prompt": "Wide tree-lined street with stone and glass office buildings in Marunouchi Tokyo, no cars, early clear morning, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "pagos-stablecoins"
+   ],
+   "semilla": 4304,
+   "bytes": 114190,
+   "sha256": "4d9c4bf79efcebe14874cd77a7585bbc845510571e07c886f4292caeb19acaab",
+   "variantes": {
+    "480": {
+     "bytes": 22548,
+     "sha256": "6b0ba4489e8e24761f2cbf37c5e9b52ebef54647a65bdbf830275ef68be30449"
+    },
+    "960": {
+     "bytes": 56922,
+     "sha256": "68f017b4c99adc0ff677b734401e8c2883fe978aee4dc4943ec736ed89b9f929"
+    }
+   }
+  },
+  "patio-maquinaria-excavadoras": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "el cazo de una excavadora amarilla usada apoyado en un patio de grava, con árboles al fondo, de día",
+   "prompt": "Close-up of a worn steel excavator bucket resting on gravel in an outdoor equipment yard, weathered yellow paint, trees blurred behind, overcast daylight",
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "emisiones-infraestructura"
+   ],
+   "semilla": 4315,
+   "bytes": 130168,
+   "sha256": "08fbd6e3d4a65145ad3d9692eb6955aa95637403da05428ba48659f7b4894d57",
+   "variantes": {
+    "480": {
+     "bytes": 29776,
+     "sha256": "f5be79eae1db50e5ba49fe1e480cbb6bbbcda45cea6578fa3022032e71c84813"
+    },
+    "960": {
+     "bytes": 71082,
+     "sha256": "af0cca433252f91ce823ae66e6f5fbf9060ed5609b7440253676b1804daa80fc"
+    }
+   }
+  },
+  "singapur-bahia-oficinas-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "torres de oficinas de cristal frente a una bahía en calma con vegetación tropical en Singapur, de día",
+   "prompt": "Glass office towers of Singapore financial district across a calm bay, tropical trees in the foreground, bright daytime, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "fondos-monetarios"
+   ],
+   "semilla": 4306,
+   "bytes": 123642,
+   "sha256": "1b681da5262905f2233a96b2f32df5135ed55f7fa78a138ecb05ffbfed400989",
+   "variantes": {
+    "480": {
+     "bytes": 20322,
+     "sha256": "bbbbacce397c555d019061363fdb58f95d02f1359606417ad910dc35a79feab3"
+    },
+    "960": {
+     "bytes": 59492,
+     "sha256": "cd35543a3ec33e398cf7d03884963f3aed35aa3dd97b02205b446a7cb114e8ac"
+    }
+   }
+  },
+  "hanoi-avenida-arboles-dia": {
+   "modelo": "realvisxl-documental",
+   "licencia": "CreativeML Open RAIL++-M",
+   "concepto": "una avenida con árboles grandes y edificios de oficinas en una ciudad vietnamita, con poca bruma, por la mañana",
+   "prompt": "Wide avenue with large old trees and modern office buildings in Hanoi Vietnam, light morning haze, empty road, no signs, no text",
+   "encuadre": "50% 50%",
+   "temas": [
+    "internacional",
+    "emisiones-infraestructura"
+   ],
+   "semilla": 4307,
+   "bytes": 93122,
+   "sha256": "142689e1190499c5efc6acfb2caf5bdd11423d4952ad221696de1373daafd320",
+   "variantes": {
+    "480": {
+     "bytes": 17058,
+     "sha256": "39d7bd3bfb598d93ed425826ddf3efbdaa0c38f09f67626569becf81aa14a596"
+    },
+    "960": {
+     "bytes": 45348,
+     "sha256": "e33987f76b4dcc8cead4d594bdc39e0906f9789bdd0082f63e90997b1f3fbf2b"
+    }
+   }
   }
  }
 }

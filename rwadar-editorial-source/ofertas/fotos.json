@@ -184,13 +184,6 @@
    "concepto": "una planta de reciclaje de plástico en Centroamérica, no la de la empresa",
    "prompt": "plastic recycling plant in Central America, plain white industrial hall with neatly stacked bales of sorted plastic in front of it, green hills behind, midday"
   },
-  "tohkn-mmlti1": {
-   "modelo": "realvisxl",
-   "semilla": 43,
-   "encuadre": "70% 55%",
-   "concepto": "una pequeña oficina de servicios financieros en una avenida de San Salvador, no la de la empresa",
-   "prompt": "small modern two-storey office building with white facade and glass storefront on a palm-lined avenue in San Salvador, morning"
-  },
   "tohkn-rncrrev": {
    "modelo": "realvisxl",
    "semilla": 229,
@@ -603,6 +596,97 @@
    "encuadre": "60% 50%",
    "concepto": "calle del distrito financiero de Nueva York de día, imagen genérica del mercado de acciones de EE. UU.; no es la sede de la plataforma",
    "prompt": "quiet downtown Manhattan financial district street in daytime, stone and glass office towers, empty sidewalk, soft morning light, documentary photo, no signs, no flags, no logos, no lettering, no people"
+  },
+  "stake-us-healthcare-assets-stk-gfh-hcf5": {
+   "modelo": "realvisxl",
+   "semilla": 2501,
+   "encuadre": "60% 50%",
+   "concepto": "edificio de consultas médicas de baja altura en EE. UU., de día; imagen genérica, no es uno de los cuatro inmuebles del fondo",
+   "prompt": "modern low-rise medical office building in an American suburb, glass and brick facade, landscaped entrance, empty parking lot, clear daytime, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "spiko-cash-carry-usd": {
+   "modelo": "realvisxl",
+   "semilla": 2502,
+   "encuadre": "60% 50%",
+   "concepto": "sala de gestión de un despacho financiero de París, de día; imagen genérica, no es la oficina de la gestora",
+   "prompt": "calm asset management office in a Haussmann building in Paris, long wooden desk, turned-off dark monitors, tall windows, daylight, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "spiko-cash-carry-eur": {
+   "modelo": "realvisxl",
+   "semilla": 2503,
+   "encuadre": "60% 50%",
+   "concepto": "mesa de reuniones junto a grandes ventanales con vistas a tejados de París; imagen genérica, no es la oficina de la gestora",
+   "prompt": "empty meeting table with leather chairs beside large French windows overlooking Paris zinc rooftops, morning daylight, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "tohkn-sezaa-senderos-zacatecoluca": {
+   "modelo": "realvisxl",
+   "semilla": 2504,
+   "encuadre": "60% 55%",
+   "concepto": "fachada de una vivienda de una planta en un barrio centroamericano, de día; imagen genérica, no es una de las viviendas del proyecto",
+   "prompt": "facade of a simple new single-storey house in Central America, painted concrete walls, metal roof, small front garden with tropical plants, midday sun, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "tohkn-sezab-senderos-zacatecoluca": {
+   "modelo": "realvisxl",
+   "semilla": 2505,
+   "encuadre": "60% 55%",
+   "concepto": "calle residencial con casas bajas y vegetación tropical en Centroamérica; imagen genérica, no es la urbanización del proyecto",
+   "prompt": "quiet residential street with rows of small single-storey houses in El Salvador, green volcano in the distance, paved road, bright daylight, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "monetae-lunker1i-aria-utila": {
+   "modelo": "realvisxl",
+   "semilla": 2506,
+   "encuadre": "60% 50%",
+   "concepto": "edificio residencial de cinco plantas en una ciudad centroamericana; imagen genérica, no es el edificio del proyecto",
+   "prompt": "five-storey residential apartment building with balconies in a Central American city, white concrete, tropical trees, green hills behind, daytime, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "monetae-hencorp-opportunity-token": {
+   "modelo": "realvisxl",
+   "semilla": 2507,
+   "encuadre": "60% 50%",
+   "concepto": "despacho de una gestora de fondos en una ciudad centroamericana, de día; imagen genérica, no es la oficina de la gestora",
+   "prompt": "tidy fund management office with wooden desk, closed folders and a calculator, window overlooking green tropical hills and a city, daylight, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "alterna-kasumigaseki-osaka-hotel-2027": {
+   "modelo": "realvisxl",
+   "semilla": 2508,
+   "encuadre": "60% 60%",
+   "concepto": "solar urbano vacío entre edificios en una ciudad japonesa; imagen genérica, no es el solar de la oferta",
+   "prompt": "empty fenced gravel building lot between mid-rise buildings in a Japanese city, Osaka neighbourhood, overcast daylight, power lines, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "kraken-virgo-vrgoxpo": {
+   "modelo": "realvisxl",
+   "semilla": 2509,
+   "encuadre": "60% 50%",
+   "concepto": "oficina de una empresa de tecnología financiera, de día; imagen genérica, no es la de la empresa",
+   "prompt": "bright empty fintech company office with rows of desks, closed laptops, plants, big windows with city skyline, daylight, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "lofty-tepuy-juan-dolio-102b": {
+   "modelo": "realvisxl",
+   "semilla": 2510,
+   "encuadre": "60% 55%",
+   "concepto": "apartamentos bajos con piscina y palmeras en la costa caribeña; imagen genérica, no es el apartamento de la ficha",
+   "prompt": "low-rise white condominium with terraces beside a swimming pool, palm trees, Caribbean coast, sunny daytime, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "lofty-84-madison-ave-albany": {
+   "modelo": "realvisxl",
+   "semilla": 2511,
+   "encuadre": "60% 50%",
+   "concepto": "casas adosadas de ladrillo en una calle histórica del estado de Nueva York; imagen genérica, no es la casa de la ficha",
+   "prompt": "historic red brick row houses with stoops on a quiet street in Albany New York, leafy trees, autumn daylight, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "lofty-724-3rd-ave-watervliet": {
+   "modelo": "realvisxl",
+   "semilla": 2512,
+   "encuadre": "60% 50%",
+   "concepto": "casa de tres viviendas, de madera, en una calle del estado de Nueva York; imagen genérica, no es la casa de la ficha",
+   "prompt": "three-storey wooden multi-family house with front porches in an old upstate New York town street, vinyl siding, overcast daylight, documentary photo, no people, no signs, no logos, no lettering"
+  },
+  "lofty-323-e-9th-st-davenport": {
+   "modelo": "realvisxl",
+   "semilla": 2513,
+   "encuadre": "60% 55%",
+   "concepto": "casa unifamiliar de madera con porche en el Medio Oeste de EE. UU.; imagen genérica, no es la casa de la ficha",
+   "prompt": "two-storey wooden single-family house with a front porch in an Iowa neighbourhood, green lawn, new shingle roof, sunny day, documentary photo, no people, no signs, no logos, no lettering"
   }
  }
 }

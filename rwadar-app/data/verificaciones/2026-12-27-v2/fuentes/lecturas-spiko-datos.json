@@ -1,0 +1,146 @@
+{
+ "spiko-api-EUTBL-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/EUTBL/latest",
+  "horaUtc": "2026-12-27T09:30:19Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-EUTBL-nav.txt",
+  "sha256": "eb3d0a50cae4c67519dc9a688e3fe7f79a66ffb093324fcccb7b343fc4d114fc",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-EUTBL-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/EUTBL/yield",
+  "horaUtc": "2026-12-27T09:30:19Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-EUTBL-yield.txt",
+  "sha256": "b8c41a459455d0ec24e20ed1c1ec2cb753926aca2a9c0143138d571526908de3",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-SAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/SAFO/latest",
+  "horaUtc": "2026-12-27T09:30:13Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-nav.txt",
+  "sha256": "e72fd1f478eaeea9b8ebde86270726fb16b9b42ed51874dc4d7a1e3f72ba3de0",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-SAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/SAFO/yield",
+  "horaUtc": "2026-12-27T09:30:14Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SAFO-yield.txt",
+  "sha256": "653c631e48634b5a00a4bd16a64fc1589fbc806c7a76127eabe9921475699faf",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-SPKCC-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/SPKCC/latest",
+  "horaUtc": "2026-12-27T09:30:19Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SPKCC-nav.txt",
+  "sha256": "16dcab6eebd8862a2a6f04ae6bd5639689726a04d9ec9484e84a49de3dccf5ea",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-SPKCC-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/SPKCC/yield",
+  "horaUtc": "2026-12-27T09:30:19Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-SPKCC-yield.txt",
+  "sha256": "e8d1a7aea740b0a04be39dc81f2c9b5d9e9b950647002d6b5e4fd632ea56f25f",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-UKTBL-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/UKTBL/latest",
+  "horaUtc": "2026-12-27T09:30:18Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-UKTBL-nav.txt",
+  "sha256": "08fe179d5b33213c75559a241aff1b920a8c5a6e89afac3e20e382adadbce67c",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-UKTBL-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/UKTBL/yield",
+  "horaUtc": "2026-12-27T09:30:18Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-UKTBL-yield.txt",
+  "sha256": "1d096a28c42340a321a3f789f82e35e830ba1f9ce129f13e4773c00e6bba5de5",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-USTBL-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/USTBL/latest",
+  "horaUtc": "2026-12-27T09:30:17Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-USTBL-nav.txt",
+  "sha256": "6fc999997d6686b3fa5499c8524ae3ee7e6d31930b6bb69f4df397343dc7fab6",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-USTBL-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/USTBL/yield",
+  "horaUtc": "2026-12-27T09:30:18Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-USTBL-yield.txt",
+  "sha256": "fba2f511f4414d94a80becc9e396073b57d518ec1bedc7bc8ad4118dda982c00",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-chfSAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/chfSAFO/latest",
+  "horaUtc": "2026-12-27T09:30:16Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-chfSAFO-nav.txt",
+  "sha256": "597d60d02904323044e7d10c285df26370918d3afed0ade2bc05c4e8b774269f",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-chfSAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/chfSAFO/yield",
+  "horaUtc": "2026-12-27T09:30:17Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-chfSAFO-yield.txt",
+  "sha256": "b46af21d9098867d546788bd14e77ad21d655f07487b5f4096f75e2109cfdfc0",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eurSAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/eurSAFO/latest",
+  "horaUtc": "2026-12-27T09:30:15Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eurSAFO-nav.txt",
+  "sha256": "555c438bb1b3fc9e7f5537c8bdf4fcb14afa74d8689e4011d3bf2fae7fcb407c",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eurSAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/eurSAFO/yield",
+  "horaUtc": "2026-12-27T09:30:15Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eurSAFO-yield.txt",
+  "sha256": "bdc70e4138848e997016e3c200d2d7e8aae024cf1353e0b7cae462c03172452b",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eurSPKCC-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/eurSPKCC/latest",
+  "horaUtc": "2026-12-27T09:30:20Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eurSPKCC-nav.txt",
+  "sha256": "fb05f2dee458e87749eebb8125b1a72cba4ec4ed20189fe45ff42001ccd01665",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-eurSPKCC-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/eurSPKCC/yield",
+  "horaUtc": "2026-12-27T09:30:20Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-eurSPKCC-yield.txt",
+  "sha256": "fe7d3ee455cfbc07cfb1cbe2d37b13c8f21b0013a86d18f323f4edd0ec16c23b",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-gbpSAFO-nav": {
+  "url": "https://public-api.spiko.io/v0/net-asset-values/gbpSAFO/latest",
+  "horaUtc": "2026-12-27T09:30:16Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-gbpSAFO-nav.txt",
+  "sha256": "57bdef2934011e88769651ec9b62c70f65e94160e5c7f3a6b4407c705f9630ab",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "spiko-api-gbpSAFO-yield": {
+  "url": "https://public-api.spiko.io/v0/share-classes/gbpSAFO/yield",
+  "horaUtc": "2026-12-27T09:30:16Z",
+  "http": 200,
+  "archivo": "fuentes/spiko-api-gbpSAFO-yield.txt",
+  "sha256": "80331101fa1df4fbbbf6589654137276bae8cdd15947d894772c9a62488c0f57",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

@@ -1,0 +1,298 @@
+{
+ "adi-buidl-zawya": {
+  "url": "https://www.zawya.com/en/press-release/companies-news/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain-2905523",
+  "horaUtc": "2026-12-27T09:21:53Z",
+  "http": 200,
+  "archivo": "fuentes/adi-buidl-zawya.txt",
+  "sha256": "0c8bdc30e046ad82700189f662c1d6a417c1a66d568689a42d1a571b1d15833a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-disclaimer": {
+  "url": "https://www.aktionariat.com/disclaimer",
+  "horaUtc": "2026-12-27T09:20:57Z",
+  "http": 200,
+  "archivo": "fuentes/akt-disclaimer.txt",
+  "sha256": "8e556d74c5c9d5a52d742f42c9864c817295576399d509e107fe1c202ce05777",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "akt-tos": {
+  "url": "https://www.aktionariat.com/terms-of-service",
+  "horaUtc": "2026-12-27T09:21:01Z",
+  "http": 200,
+  "archivo": "fuentes/akt-tos.txt",
+  "sha256": "df79dc8ab096e37fc95f223f6bbf82720de1a317e20b7bc141b1a359e0d26124",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "finma-control": {
+  "url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/",
+  "horaUtc": "2026-12-27T09:22:11Z",
+  "http": 200,
+  "archivo": "fuentes/finma-control.txt",
+  "sha256": "499f9d3e23b0b3dddf7ac17b0557b6c18b679ffbf8e9f99c46541d3b3d1917f2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fobxx-ficha": {
+  "url": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund",
+  "horaUtc": "2026-12-27T09:20:52Z",
+  "http": 200,
+  "archivo": "fuentes/fobxx-ficha.txt",
+  "sha256": "e0e05ead39fb1d5daeaabd1cea7969314552cb17d930cc50c1747efe53aa5ea3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "fobxx-folleto": {
+  "url": "https://www.franklintempleton.com/forms-literature/download-preview/9001-P",
+  "horaUtc": "2026-12-27T09:20:47Z",
+  "http": 0,
+  "archivo": "fuentes/fobxx-folleto.txt",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "nota": "error: page.goto: Download is starting"
+ },
+ "hsbc-anuncio": {
+  "url": "https://www.about.hsbc.com.hk/news-and-media/hsbc-redcoin-expands-into-wealth-with-tokenised-fund-access",
+  "horaUtc": "2026-12-27T09:21:59Z",
+  "http": 200,
+  "archivo": "fuentes/hsbc-anuncio.txt",
+  "sha256": "dd7b2010128fd56b605d4be07e7d54885e93e9bcb18a92155d7d1a276a575901",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-0-e-45th-st": {
+  "url": "https://www.lofty.ai/property_deal/0-E-45Th-St_Jacksonville-FL-32208",
+  "horaUtc": "2026-12-27T09:19:22Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-0-e-45th-st.txt",
+  "sha256": "6002d8bd889887e98bcba31542bf6035f5c26ecf24e10a9e2faa7044d2c79e3b",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-1048-hilton-rd": {
+  "url": "https://www.lofty.ai/property_deal/1048-Hilton-Rd_Cinnaminson-NJ-08077",
+  "horaUtc": "2026-12-27T09:19:55Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1048-hilton-rd.txt",
+  "sha256": "968d35a108791cf0d6f31a788542aaf6d4fd31c380b8b2ec41eec517e4835977",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-1190-ridgetop-ave": {
+  "url": "https://www.lofty.ai/property_deal/1190-Ridgetop-Ave_Las-Cruces-NM-88001",
+  "horaUtc": "2026-12-27T09:19:41Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1190-ridgetop-ave.txt",
+  "sha256": "9201555e91389ec25a1e7b73bd452f88eb25e3f7fdda90471ca9f13da42b3c7c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-1317-south-solano-dr": {
+  "url": "https://www.lofty.ai/property_deal/1317-South-Solano-Dr_Las-Cruces-NM-88001",
+  "horaUtc": "2026-12-27T09:20:05Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-1317-south-solano-dr.txt",
+  "sha256": "9f42f2ef2627ec525e23c13e3b1942779d14f51447704019dd78a92e0050e59d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-217-w-stone-st": {
+  "url": "https://www.lofty.ai/property_deal/217-W-Stone-St_Gibsonburg-OH-43431",
+  "horaUtc": "2026-12-27T09:19:32Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-217-w-stone-st.txt",
+  "sha256": "62aaf9c960ef68428e2d4352fbfe14a701d5e337fb134eb201b9ba952086a3f3",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-2208-murray-ave": {
+  "url": "https://www.lofty.ai/property_deal/2208-Murray-Ave_Atlantic-City-NJ-08401",
+  "horaUtc": "2026-12-27T09:19:46Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-2208-murray-ave.txt",
+  "sha256": "66d9c19c162d1827933027c2b665276fddb5567e69a1a94f65478519dfd8c22c",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-222-57th-st": {
+  "url": "https://www.lofty.ai/property_deal/222-57th-St_Pittsburgh-PA-15201",
+  "horaUtc": "2026-12-27T09:20:20Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-222-57th-st.txt",
+  "sha256": "42b222fe97235ee7af66a6044647e8ed4c4bf75add47e44a8f07fe476984ee15",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-29172-oakwood-st": {
+  "url": "https://www.lofty.ai/property_deal/29172-Oakwood-St_Inkster-MI-48141",
+  "horaUtc": "2026-12-27T09:20:10Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-29172-oakwood-st.txt",
+  "sha256": "0697acbe2f1ed13187b1f6455300c4be719ada1cadb513c73fcbd93727497174",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-323-e-9th-st-davenport": {
+  "url": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803",
+  "horaUtc": "2026-12-27T09:20:43Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-323-e-9th-st-davenport.txt",
+  "sha256": "a614c5169318b031b7183a1b4da1dea19a5a23a537978b3f770aeca89ee66402",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-4506-s-fallwood-ct": {
+  "url": "https://www.lofty.ai/property_deal/4506-S-Fallwood-Ct_Columbia-MO-65203",
+  "horaUtc": "2026-12-27T09:19:37Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-4506-s-fallwood-ct.txt",
+  "sha256": "3555ab50249945296b78fbea0f44c54f328ff6a5acbb7fc6ff0ace87ec45f54d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-6601-e-hearn-rd": {
+  "url": "https://www.lofty.ai/property_deal/6601-E-Hearn-Rd_Scottsdale-AZ-85254",
+  "horaUtc": "2026-12-27T09:20:00Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-6601-e-hearn-rd.txt",
+  "sha256": "ac1402314695ff02336c14dabf344c88a9399acb3a79615612969806c205c1b5",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-724-3rd-ave-watervliet": {
+  "url": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
+  "horaUtc": "2026-12-27T09:20:38Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-724-3rd-ave-watervliet.txt",
+  "sha256": "f93250456dd8fb2ce321986fef13548ab526ab477741be21333cda49b2fb4fa4",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-84-madison-ave-albany": {
+  "url": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202",
+  "horaUtc": "2026-12-27T09:20:34Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-84-madison-ave-albany.txt",
+  "sha256": "8312f056f4199b053be9991c4b0e4afbd69b0d225524ed21db8b5b71887f78ed",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-86-madison-ave": {
+  "url": "https://www.lofty.ai/property_deal/86-Madison-Ave_Albany-NY-12202",
+  "horaUtc": "2026-12-27T09:19:50Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-86-madison-ave.txt",
+  "sha256": "a5edbc3b955cb0746c8ad46ebeb801566c6dacfc13c261d565c1f1a49cfd7dfd",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-9-country-club-ln-n": {
+  "url": "https://www.lofty.ai/property_deal/9-Country-Club-Ln-N_Briarcliff-Manor-NY-10510",
+  "horaUtc": "2026-12-27T09:20:14Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-9-country-club-ln-n.txt",
+  "sha256": "999f52276bb31d1ee9cf64887182db12c41494ff37ffc05c295784f241c1b227",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-como-funciona": {
+  "url": "https://www.lofty.ai/how-it-works",
+  "horaUtc": "2026-12-27T09:19:18Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-como-funciona.txt",
+  "sha256": "6ac46e93d363753e533a9a493e910f838044599d206f44b97e1e97854f26dd79",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-mercado": {
+  "url": "https://www.lofty.ai/marketplace",
+  "horaUtc": "2026-12-27T09:20:24Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-mercado.txt",
+  "sha256": "e0a8e908b29bf4324589235012ce696f8d9a42bd984e5fa438685a97836c3ab2",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-tepuy-juan-dolio-102b": {
+  "url": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
+  "horaUtc": "2026-12-27T09:20:29Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-tepuy-juan-dolio-102b.txt",
+  "sha256": "1c0aeddf90051507b2fdd3d4aad2f837a21b8dc8a58585c0d8fd607ecfd07b37",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "lofty-terms": {
+  "url": "https://www.lofty.ai/terms",
+  "horaUtc": "2026-12-27T09:19:27Z",
+  "http": 200,
+  "archivo": "fuentes/lofty-terms.txt",
+  "sha256": "25db5501e05116e7fbcf20758e882a0fe516232b9a7042cb6ff599fa834be6c1",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-fsc-ruta": {
+  "url": "https://fsc.go.kr/eng/pr010101/84004",
+  "horaUtc": "2026-12-27T09:21:48Z",
+  "http": 200,
+  "archivo": "fuentes/nt-fsc-ruta.txt",
+  "sha256": "10b1897b69acdeb0224d02769e3486d94bece89c9c4f7be87b30603a0bc4945a",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-fsc-sto": {
+  "url": "https://www.fsc.go.kr/eng/pr010101/87834",
+  "horaUtc": "2026-12-27T09:21:25Z",
+  "http": 200,
+  "archivo": "fuentes/nt-fsc-sto.txt",
+  "sha256": "f23322750fca8eedcca0ffd2f8c5501f254c91894084500ae49f77b2d70c8983",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-jpysc": {
+  "url": "https://www.sbivc.co.jp/newsview/antclunyhe",
+  "horaUtc": "2026-12-27T09:22:32Z",
+  "http": 200,
+  "archivo": "fuentes/nt-jpysc.txt",
+  "sha256": "c9a8b43253e7f96061b6100f9776e0079954579eb40c1b4ee6205de0f4c6968f",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-tesoro": {
+  "url": "https://home.treasury.gov/news/press-releases/sb0721",
+  "horaUtc": "2026-12-27T09:22:37Z",
+  "http": 200,
+  "archivo": "fuentes/nt-tesoro.txt",
+  "sha256": "5ed0b3172687d03020bd5c511d816a75db5cb956f3a3701c3ba732794980133d",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "nt-tokenpost": {
+  "url": "https://www.tokenpost.com/news/regulation/82563",
+  "horaUtc": "2026-12-27T09:22:25Z",
+  "http": 200,
+  "archivo": "fuentes/nt-tokenpost.txt",
+  "sha256": "aa973d20bfcce42c58109d06c23c78f17d804397b30353400b43dc439bce3adf",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "prosegur-condiciones": {
+  "url": "https://app.prosegurdigitalgold.com/#/terms-service",
+  "horaUtc": "2026-12-27T09:22:05Z",
+  "http": 200,
+  "archivo": "fuentes/prosegur-condiciones.txt",
+  "sha256": "3e31453ae3d5abc35452202c388311d64547406007f056bf9343b414c1387b65",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "r02": {
+  "url": "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/69c684c9cf6e1070cfdd8851_Backed%20Assets_Final%20Terms%20Nr%20159%20(LITEx)_20260326.pdf",
+  "horaUtc": "2026-12-27T09:20:44Z",
+  "http": 200,
+  "archivo": "fuentes/r02.txt",
+  "sha256": "07e8d05a579b14814d0c21512ccd68319e3b22a31e75f30bc36d8dfafc8acbed",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r03-b": {
+  "url": "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/6a748b81c9b1aca19a11c102_Backed_Assets_Base%20Prospectus_20260727.pdf",
+  "horaUtc": "2026-12-27T09:20:46Z",
+  "http": 200,
+  "archivo": "fuentes/r03-b.txt",
+  "sha256": "712caf0b73e5ac61318be57068ade6acc14a07480a1c4c43758141ef06fef5ba",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "r04-b": {
+  "url": "https://cdn.prod.website-files.com/655f3efc4be468487052e35a/6abfbbd3fa37ee09ecfc3e34_Backed%20Assets%20Base%20Prospectus%20-%20Second%20Supplement%2029%20September%202026.pdf",
+  "horaUtc": "2026-12-27T09:20:46Z",
+  "http": 200,
+  "archivo": "fuentes/r04-b.txt",
+  "sha256": "b3ab76944c222b25c0e1f23dd64d8cc439074d99e4149c9f1d5efaa17bd71694",
+  "nota": "PDF público, texto con pdftotext"
+ },
+ "stake-oferta": {
+  "url": "https://getstake.com/us-tokenized-asset",
+  "horaUtc": "2026-12-27T09:22:16Z",
+  "http": 200,
+  "archivo": "fuentes/stake-oferta.txt",
+  "sha256": "1cb2a5b571866b358f1bd97234c0b55727630515980dfa2e945f2ff720fa5cd7",
+  "nota": "texto visible con Chromium, sin sesión"
+ },
+ "virgo-bma": {
+  "url": "https://www.bma.bm/regulated-entities",
+  "horaUtc": "2026-12-27T09:22:20Z",
+  "http": 403,
+  "archivo": "fuentes/virgo-bma.txt",
+  "sha256": "58404bdf6dc25c24fedd979469e69bfb8dc9ebca64a469929a858a12b12b9c30",
+  "nota": "texto visible con Chromium, sin sesión"
+ }
+}

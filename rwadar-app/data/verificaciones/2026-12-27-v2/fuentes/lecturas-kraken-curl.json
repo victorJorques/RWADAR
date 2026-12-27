@@ -1,0 +1,18 @@
+{
+ "kr-faq-html": {
+  "url": "https://support.kraken.com/articles/xstocks-faq",
+  "horaUtc": "2026-12-27T09:32:44Z",
+  "http": 200,
+  "archivo": "fuentes/kr-faq-html.txt",
+  "sha256": "38aa75b4eeaea993afb088c201a2938388aea6d6a41b61fd9bdd17a8858ff26f",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ },
+ "kr-fee-html": {
+  "url": "https://www.kraken.com/features/fee-schedule",
+  "horaUtc": "2026-12-27T09:32:44Z",
+  "http": 200,
+  "archivo": "fuentes/kr-fee-html.txt",
+  "sha256": "966e65403b792bf725a74be688cd4b2c27947af376655f01a5a5ec241d787a99",
+  "nota": "texto visible del HTML con curl (agente por defecto), sin sesión"
+ }
+}

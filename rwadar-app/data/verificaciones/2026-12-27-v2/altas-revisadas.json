@@ -1,0 +1,3390 @@
+{
+ "fecha": "2026-12-27",
+ "regiones": [],
+ "ofertas": [
+  {
+   "oferta": {
+    "slug": "stake-us-healthcare-assets-stk-gfh-hcf5",
+    "tipo": "rendimiento",
+    "titulo": "Cuatro edificios sanitarios de EE. UU. en un token, desde 500 dólares (Stake)",
+    "plataformaSlug": "stake",
+    "plataformaNombre": "Stake",
+    "categoria": "Inmobiliario",
+    "pais": "US",
+    "resumen": "Una nota que te pasa lo que reparta un fondo con cuatro edificios sanitarios de EE. UU. La emite Stake en Dubái, desde 500 USD y hasta el 28/02/2027. Sin salida anticipada: el dinero volvería hacia 2030.",
+    "url": "https://getstake.com/us-tokenized-asset",
+    "cta": "Ver fuente",
+    "imagenAlt": "Cuatro edificios sanitarios de EE. UU. en un token, desde 500 dólares (Stake)",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "500 USD (5 tokens; se paga en dírhams, 1.840 AED)"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Parte de una nota que paga lo que reparta el fondo; no los edificios"
+     },
+     {
+      "etiqueta": "Plazo",
+      "valor": "Unos 4 años, hasta 2030 aproximadamente; puede alargarse"
+     },
+     {
+      "etiqueta": "Objetivo ilustrativo de reparto",
+      "valor": "7,56 % anual de media, no asegurado; antes de la comisión de entrada y del IVA"
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "1,50 % al entrar y 0,50 % al año, más IVA (5 %)"
+     },
+     {
+      "etiqueta": "Suscripción",
+      "valor": "Del 24/12/2026 al 28/02/2027, o antes si llega a 5 millones de USD"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Stake RWA FZE, con licencia de VARA (Dubái) VL/26/11/001"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No puedes vender ni pedir la devolución antes de tiempo: Stake no recompra los tokens y hoy no hay mercado de reventa.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El 7,56 % es un ejemplo del folleto, no una promesa: el fondo puede pagar menos, tarde o nada, y puedes perder todo lo invertido.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Si no se reúnen 2 millones de USD, la oferta se cancela y se devuelve el dinero según el folleto.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Documentos solo en inglés, sin KID europeo; Stake no atiende a personas de EE. UU. y no publica si admite a residentes en España.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://getstake.com/us-tokenized-asset",
+     "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+     "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+     "https://help.getstake.com/en/articles/19255065-who-can-invest-in-tokenized-investments",
+     "https://help.getstake.com/en/articles/19206161-can-i-sell-my-tokens-before-the-investment-ends",
+     "https://help.getstake.com/en/articles/19206073-what-is-a-tokenized-investment",
+     "https://help.getstake.com/en/articles/19206153-what-fees-apply-to-tokenized-investments",
+     "https://cdn.getstake.com/legal/rwa/Terms%20and%20Conditions.pdf"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Stake RWA FZE, con licencia activa de la autoridad de activos virtuales de Dubái (VARA), ofrece del 24/12/2026 al 28/02/2027 tokens de 100 USD ligados a Investment Grade Healthcare Fund V, un fondo cerrado de las Islas Caimán gestionado por GFH Partners que tiene, de forma indirecta, cuatro edificios sanitarios alquilados en EE. UU. El token da parte de una nota que guarda un fiduciario independiente, Equiom: lo que reparta el fondo, menos gastos, llega cada mes en dírhams; el primer pago se espera en abril de 2027. El folleto pone como ejemplo un 7,56 % anual de media tras la comisión anual, antes de la de entrada y del IVA, sin asegurarlo. Los tokens estarán en Solana, en monederos de Stake, y no se pueden sacar. No hay recompra ni reventa: la salida llega cuando el fondo venda, hacia 2030, o más tarde. Qué se adquiere: derechos económicos proporcionales sobre una nota ligada al fondo, no los inmuebles ni participaciones del fondo.",
+    "fuentes": [
+     "https://getstake.com/us-tokenized-asset",
+     "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+     "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+     "https://help.getstake.com/en/articles/19255065-who-can-invest-in-tokenized-investments",
+     "https://help.getstake.com/en/articles/19206161-can-i-sell-my-tokens-before-the-investment-ends",
+     "https://help.getstake.com/en/articles/19206073-what-is-a-tokenized-investment",
+     "https://help.getstake.com/en/articles/19206153-what-fees-apply-to-tokenized-investments",
+     "https://cdn.getstake.com/legal/rwa/Terms%20and%20Conditions.pdf"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Stake"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Stake RWA FZE (Dubái, licencia VARA VL/26/11/001)"
+     },
+     {
+      "etiqueta": "Fondo de detrás",
+      "valor": "Investment Grade Healthcare Fund V (Islas Caimán), gestionado por GFH Partners"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Derechos económicos proporcionales sobre una nota ligada al fondo, no los inmuebles ni participaciones del fondo"
+     },
+     {
+      "etiqueta": "Fiduciario",
+      "valor": "Equiom Fiduciary Services (Middle East) Limited"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Solana (Token-2022), en monederos de Stake"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (se paga y se cobra en AED)"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 27/12/2026",
+      "valor": "Abierta hasta el 28/02/2027 o hasta reunir 5 millones de USD",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://getstake.com/us-tokenized-asset",
+      "alcance": "Página de la oferta: «US Healthcare Assets now open». Folleto 1.0 del 24/12/2026, F.9: «28 February 2027 (the \"Offer Closing Date\")»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 500 USD (5 tokens; 1.840 AED)",
+      "fechaDato": "2026-12-24",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+      "alcance": "Folleto 1.0 del 24/12/2026: «USD 500 (AED 1,840) minimum, the price of 5 Tokens». Aparte, la comisión de entrada y su IVA."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: excluye a personas de EE. UU. y a países de su política de sanciones, sin publicar la lista",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://help.getstake.com/en/articles/19255065-who-can-invest-in-tokenized-investments",
+      "alcance": "Ayuda de Stake: «Tokenized investments are not available to residents of countries excluded under our anti-money laundering and sanctions policies.»"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Cuando el fondo venda, hacia 2030; antes no se puede vender ni recuperar",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://help.getstake.com/en/articles/19206161-can-i-sell-my-tokens-before-the-investment-ends",
+      "alcance": "Ayuda de Stake: «there is currently no way to sell your tokens or cash them in early»."
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "1,50 % al entrar y 0,50 % al año, más IVA del 5 %; aparte, los gastos del fondo",
+      "fechaDato": "2026-12-24",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf",
+      "alcance": "Folleto: «A one-off fee of 1.5% of the amount you invest, up to about 0.05% that SRWA may keep through the fixed AED rate, and 0.50% a year taken from your payments.»"
+     },
+     {
+      "etiqueta": "Licencia del emisor",
+      "valor": "VARA VL/26/11/001, activa",
+      "fechaDato": "2026-11-09",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/",
+      "alcance": "Registro público de VARA (Dubái): emisión de activos virtuales de categoría 1 e intermediación, también a minoristas. No avala la inversión."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "US"
+     ],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://getstake.com/us-tokenized-asset",
+       "titulo": "Stake · página de la oferta",
+       "literal": "It isn’t available to US persons, meaning US citizens, green card holders and US residents.",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://help.getstake.com/en/articles/19255065-who-can-invest-in-tokenized-investments",
+       "titulo": "Stake · quién puede invertir",
+       "literal": "Tokenized investments are not available to residents of countries excluded under our anti-money laundering and sanctions policies.",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Mayores de 18 años con cuenta verificada y que pasen su prueba de idoneidad. Excluye a personas de EE. UU. y a los países de su política de sanciones, sin publicar la lista: España y el resto, sin confirmar.",
+     "notaEn": "Adults with a verified account who pass its suitability check. It excludes US persons and the countries in its sanctions policy, without publishing the list: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "La emite una sociedad con licencia de VARA (Dubái); no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+     "fuente": {
+      "titulo": "VARA · registro de Stake RWA FZE",
+      "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Hay folleto en inglés para Dubái; no hay KID europeo ni documento en castellano.",
+     "fuente": {
+      "titulo": "Stake · folleto del 24/12/2026",
+      "url": "https://cdn.getstake.com/whitepapers/us-healthcare-assets/whitepaper_en.pdf"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "500 USD",
+    "salidaCorta": "Hacia 2030, sin salida anticipada",
+    "puntos": [
+     {
+      "texto": "Emisor con licencia de VARA (Dubái)",
+      "fuente": {
+       "titulo": "VARA · registro de Stake RWA FZE",
+       "url": "https://www.vara.ae/en/licenses-and-register/public-register/stake-rwa-fze/"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "spiko-cash-carry-usd",
+    "tipo": "rendimiento",
+    "titulo": "Spiko Cash & Carry en dólares: el fondo que aprovecha la diferencia entre hoy y el futuro",
+    "plataformaSlug": "spiko",
+    "plataformaNombre": "Spiko",
+    "categoria": "Tesoro y fondos",
+    "pais": "FR",
+    "resumen": "Fondo francés para profesionales que busca ganar la diferencia entre el precio de hoy y el de futuros de activos digitales, sin comprarlos. Clase en dólares, desde 120.000 USD. Solo se vende en Francia.",
+    "url": "https://www.spiko.io/es/spiko-cash-carry",
+    "cta": "Ver fuente",
+    "imagenAlt": "Spiko Cash & Carry en dólares: el fondo que aprovecha la diferencia entre hoy y el futuro",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": {
+     "mostrada": "3,14 %",
+     "literal": "Rendimiento neto anualizado en dólares de los últimos 30 días que publica Spiko (valor liquidativo del 23/12/2026); consultado el 27/12/2026. Es pasado, cambia cada día y no está asegurado."
+    },
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "120.000 USD (1 USD después)"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Solo inversores profesionales o elegibles en Francia"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "En 2 días hábiles; órdenes hasta las 11:00 de París"
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "0,10 % de gestión y 1,00 % de la nota de Marex al año, más el 25 % de lo que supere al SOFR"
+     },
+     {
+      "etiqueta": "Valor liquidativo",
+      "valor": "1,033573 USD (23/12/2026)"
+     },
+     {
+      "etiqueta": "Patrimonio de la clase",
+      "valor": "5.795.754 USD (23/12/2026)"
+     },
+     {
+      "etiqueta": "Rentabilidad publicada · 30 días · 23/12/2026 · en USD",
+      "valor": "3,14 %"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No se vende en España: Spiko dice que solo se comercializa en Francia y a inversores elegibles.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No es un monetario ni una cuenta: es una estrategia con derivados ligada a criptoactivos, y puedes perder parte o todo lo invertido.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Todo pasa por una sola contraparte, Marex: si falla, el fondo puede perder.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Está en dólares: si inviertes en euros, una bajada del dólar te resta.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.spiko.io/es/spiko-cash-carry",
+     "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fund/",
+     "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fees/",
+     "https://cdn.spiko.finance/legal_docs/EN/Prospectus_SPKCC_EN.pdf",
+     "https://cdn.spiko.finance/legal_docs/EN/KID_SPKCC_EN.pdf",
+     "https://data.spiko.io/spkcc/"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Spiko Cash and Carry Fund es un fondo profesional especializado francés, registrado pero no autorizado por la AMF, que gestiona Twenty First Capital (sociedad autorizada). Intenta ganar la diferencia entre el precio de hoy y el de futuros de activos como el bitcoin o el ether, mediante notas ligadas a un índice, sin comprar los criptoactivos. Esta es la clase en dólares. El mínimo inicial es de 120.000 USD y después desde 1 USD. El reembolso tarda dos días hábiles. Cobra un 0,10 % de gestión, un 1,00 % anual por la nota de Marex y el 25 % de lo que supere al SOFR. A 23/12/2026 la clase tenía 5.795.754 USD. Qué se adquiere: participaciones de la clase FR0014010OM9 del fondo, registradas en blockchain; no criptoactivos.",
+    "fuentes": [
+     "https://www.spiko.io/es/spiko-cash-carry",
+     "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fund/",
+     "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fees/",
+     "https://cdn.spiko.finance/legal_docs/EN/Prospectus_SPKCC_EN.pdf",
+     "https://cdn.spiko.finance/legal_docs/EN/KID_SPKCC_EN.pdf",
+     "https://data.spiko.io/spkcc/"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Spiko (Spiko Finance SAS)"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "Spiko Cash and Carry Fund, fondo profesional especializado francés"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "Twenty First Capital (AMF GP-11000029)"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones de la clase FR0014010OM9 del fondo, registradas en blockchain; no criptoactivos"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "ISIN FR0014010OM9 · SPKCC"
+     },
+     {
+      "etiqueta": "Redes",
+      "valor": "Ethereum, Polygon, Arbitrum, Starknet, Base, Etherlink, Stellar y Solana"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 27/12/2026",
+      "valor": "Spiko publica su valor liquidativo y admite suscripciones de inversores elegibles en Francia",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.spiko.io/es/spiko-cash-carry",
+      "alcance": "Página del producto en Spiko: «disponible solo para usuarios elegibles. No se comercializa fuera de Francia.»"
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 120.000 USD (1 USD después)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://data.spiko.io/spkcc/",
+      "alcance": "Página de datos de Spiko: «MINIMUM INITIAL SUBSCRIPTION 120000 USD». El folleto habla del equivalente en dólares de 100.000 €."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible: solo se comercializa en Francia y a inversores elegibles",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.spiko.io/es/spiko-cash-carry",
+      "alcance": "Página del producto en Spiko: «disponible solo para usuarios elegibles. No se comercializa fuera de Francia.»"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "En 2 días hábiles, con órdenes hasta las 11:00 de París",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fund/",
+      "alcance": "Documentación de Spiko: «D+2 on business days», «11.00am Paris time»."
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "0,10 % de gestión y 1,00 % de la nota al año; 25 % de lo que supere al SOFR; 0 % al entrar y al salir",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fees/",
+      "alcance": "Documentación de Spiko: «Management Fee 0.10%», «Marex note cost 1.00%», «25% above SOFR»."
+     },
+     {
+      "etiqueta": "Rentabilidad publicada · 30 días",
+      "valor": "3,14 %",
+      "fechaDato": "2026-12-23",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://data.spiko.io/spkcc/",
+      "alcance": "Rendimiento neto anualizado de 30 días que publica Spiko con el valor liquidativo del 23/12/2026. Es pasado y no asegura el futuro."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "*"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "FR"
+       ],
+       "requisito": "Ser cliente profesional o inversor elegible y superar el alta de Spiko",
+       "requisitoEn": "Be a professional client or an eligible investor and pass Spiko’s onboarding"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.spiko.io/es/spiko-cash-carry",
+       "titulo": "Spiko · Cash & Carry",
+       "literal": "disponible solo para usuarios elegibles. No se comercializa fuera de Francia.",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Fondo para inversores profesionales o elegibles que solo se comercializa en Francia: desde España y el resto de países, no se puede.",
+     "notaEn": "Fund for professional or eligible investors, marketed only in France: not available from Spain or any other country.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "La gestora está autorizada por la AMF, pero el fondo solo está registrado, no autorizado, y no se comercializa en España.",
+     "fuente": {
+      "titulo": "Spiko · folleto del Cash and Carry Fund",
+      "url": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_SPKCC_EN.pdf"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Tiene folleto y KID, pero solo se comercializa en Francia.",
+     "fuente": {
+      "titulo": "Spiko · documento de datos fundamentales",
+      "url": "https://cdn.spiko.finance/legal_docs/EN/KID_SPKCC_EN.pdf"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "120.000 USD",
+    "salidaCorta": "En 2 días hábiles",
+    "puntos": [
+     {
+      "texto": "Riesgo 2 de 7 según Spiko",
+      "fuente": {
+       "titulo": "Spiko · Cash & Carry",
+       "url": "https://www.spiko.io/es/spiko-cash-carry"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "spiko-cash-carry-eur",
+    "tipo": "rendimiento",
+    "titulo": "Spiko Cash & Carry en euros: la misma estrategia, con la divisa cubierta",
+    "plataformaSlug": "spiko",
+    "plataformaNombre": "Spiko",
+    "categoria": "Tesoro y fondos",
+    "pais": "FR",
+    "resumen": "La clase en euros del fondo francés Spiko Cash & Carry, con la divisa cubierta. Busca ganar la diferencia entre el precio de hoy y el de futuros de activos digitales, sin comprarlos. Desde 100.000 € y solo en Francia.",
+    "url": "https://www.spiko.io/es/spiko-cash-carry",
+    "cta": "Ver fuente",
+    "imagenAlt": "Spiko Cash & Carry en euros: la misma estrategia, con la divisa cubierta",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": false,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": {
+     "mostrada": "1,46 %",
+     "literal": "Rendimiento neto anualizado en euros de los últimos 30 días que publica Spiko (valor liquidativo del 23/12/2026); consultado el 27/12/2026. Es pasado, cambia cada día y no está asegurado."
+    },
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "EUR",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "100.000 € (1 € después)"
+     },
+     {
+      "etiqueta": "Para quién",
+      "valor": "Solo inversores profesionales o elegibles en Francia"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "En 2 días hábiles; órdenes hasta las 11:00 de París"
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "0,10 % de gestión y 1,00 % de la nota de Marex al año, más el 25 % de lo que supere al €STR"
+     },
+     {
+      "etiqueta": "Valor liquidativo",
+      "valor": "1,004132 € (23/12/2026)"
+     },
+     {
+      "etiqueta": "Patrimonio de la clase",
+      "valor": "18.816.051 € (23/12/2026)"
+     },
+     {
+      "etiqueta": "Rentabilidad publicada · 30 días · 23/12/2026 · en EUR",
+      "valor": "1,46 %"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No se vende en España: Spiko dice que solo se comercializa en Francia y a inversores elegibles.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No es un monetario ni una cuenta: es una estrategia con derivados ligada a criptoactivos, y puedes perder parte o todo lo invertido.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Todo pasa por una sola contraparte, Marex: si falla, el fondo puede perder.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "La cobertura reduce el riesgo del dólar, no lo elimina, y su coste baja el resultado frente a la clase en dólares.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.spiko.io/es/spiko-cash-carry",
+     "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fund/",
+     "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fees/",
+     "https://cdn.spiko.finance/legal_docs/EN/Prospectus_SPKCC_EN.pdf",
+     "https://cdn.spiko.finance/legal_docs/EN/KID_eurSPKCC_EN.pdf",
+     "https://data.spiko.io/eurspkcc/"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Spiko Cash and Carry Fund es un fondo profesional especializado francés, registrado pero no autorizado por la AMF, que gestiona Twenty First Capital (sociedad autorizada). Intenta ganar la diferencia entre el precio de hoy y el de futuros de activos como el bitcoin o el ether, mediante notas ligadas a un índice, sin comprar los criptoactivos. Esta es la clase en euros, que cubre el cambio con el dólar. El mínimo inicial es de 100.000 € y después desde 1 €. El reembolso tarda dos días hábiles. Cobra un 0,10 % de gestión, un 1,00 % anual por la nota de Marex y el 25 % de lo que supere al €STR. A 23/12/2026 la clase tenía 18.816.051 €. Qué se adquiere: participaciones de la clase FR0014010ON7 del fondo, registradas en blockchain; no criptoactivos.",
+    "fuentes": [
+     "https://www.spiko.io/es/spiko-cash-carry",
+     "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fund/",
+     "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fees/",
+     "https://cdn.spiko.finance/legal_docs/EN/Prospectus_SPKCC_EN.pdf",
+     "https://cdn.spiko.finance/legal_docs/EN/KID_eurSPKCC_EN.pdf",
+     "https://data.spiko.io/eurspkcc/"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Spiko (Spiko Finance SAS)"
+     },
+     {
+      "etiqueta": "Fondo",
+      "valor": "Spiko Cash and Carry Fund, fondo profesional especializado francés"
+     },
+     {
+      "etiqueta": "Gestora",
+      "valor": "Twenty First Capital (AMF GP-11000029)"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones de la clase FR0014010ON7 del fondo, registradas en blockchain; no criptoactivos"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "ISIN FR0014010ON7 · eurSPKCC"
+     },
+     {
+      "etiqueta": "Redes",
+      "valor": "Ethereum, Polygon, Arbitrum, Starknet, Base, Etherlink, Stellar y Solana"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "EUR"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 27/12/2026",
+      "valor": "Spiko publica su valor liquidativo y admite suscripciones de inversores elegibles en Francia",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.spiko.io/es/spiko-cash-carry",
+      "alcance": "Página del producto en Spiko: «disponible solo para usuarios elegibles. No se comercializa fuera de Francia.»"
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 100.000 € (1 € después)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.spiko.io/es/spiko-cash-carry",
+      "alcance": "Página del producto en Spiko: «Suscripción inicial mínima 100.000,00 € (o equivalente en USD)»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible: solo se comercializa en Francia y a inversores elegibles",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.spiko.io/es/spiko-cash-carry",
+      "alcance": "Página del producto en Spiko: «disponible solo para usuarios elegibles. No se comercializa fuera de Francia.»"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "En 2 días hábiles, con órdenes hasta las 11:00 de París",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fund/",
+      "alcance": "Documentación de Spiko: «D+2 on business days», «11.00am Paris time»."
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "0,10 % de gestión y 1,00 % de la nota al año; 25 % de lo que supere al €STR; 0 % al entrar y al salir",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://docs.spiko.io/documentation/product_overview/cash_and_carry/fees/",
+      "alcance": "Documentación de Spiko: «Management Fee 0.10%», «Marex note cost 1.00%», «25% above €STR»."
+     },
+     {
+      "etiqueta": "Rentabilidad publicada · 30 días",
+      "valor": "1,46 %",
+      "fechaDato": "2026-12-23",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://data.spiko.io/eurspkcc/",
+      "alcance": "Rendimiento neto anualizado de 30 días que publica Spiko con el valor liquidativo del 23/12/2026. Es pasado y no asegura el futuro."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "*"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "FR"
+       ],
+       "requisito": "Ser cliente profesional o inversor elegible y superar el alta de Spiko",
+       "requisitoEn": "Be a professional client or an eligible investor and pass Spiko’s onboarding"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.spiko.io/es/spiko-cash-carry",
+       "titulo": "Spiko · Cash & Carry",
+       "literal": "disponible solo para usuarios elegibles. No se comercializa fuera de Francia.",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Fondo para inversores profesionales o elegibles que solo se comercializa en Francia: desde España y el resto de países, no se puede.",
+     "notaEn": "Fund for professional or eligible investors, marketed only in France: not available from Spain or any other country.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "La gestora está autorizada por la AMF, pero el fondo solo está registrado, no autorizado, y no se comercializa en España.",
+     "fuente": {
+      "titulo": "Spiko · folleto del Cash and Carry Fund",
+      "url": "https://cdn.spiko.finance/legal_docs/EN/Prospectus_SPKCC_EN.pdf"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Tiene folleto y KID, pero solo se comercializa en Francia.",
+     "fuente": {
+      "titulo": "Spiko · documento de datos fundamentales",
+      "url": "https://cdn.spiko.finance/legal_docs/EN/KID_eurSPKCC_EN.pdf"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "100.000 €",
+    "salidaCorta": "En 2 días hábiles",
+    "puntos": [
+     {
+      "texto": "Riesgo 2 de 7 según Spiko",
+      "fuente": {
+       "titulo": "Spiko · Cash & Carry",
+       "url": "https://www.spiko.io/es/spiko-cash-carry"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "tohkn-sezaa-senderos-zacatecoluca",
+    "tipo": "rendimiento",
+    "titulo": "Los Senderos A: cobra primero de la venta de 111 viviendas en El Salvador",
+    "plataformaSlug": "tohkn",
+    "plataformaNombre": "TOHKN",
+    "categoria": "Inmobiliario",
+    "pais": "SV",
+    "resumen": "Token ligado a la venta de 111 viviendas en Zacatecoluca (El Salvador). La clase A cobra primero, hasta que el proyecto rinda un 8 %. No es un interés fijo y puedes perderlo todo. Desde 1.000 USD, en TOHKN.",
+    "url": "https://www.tohkn.com/es/issuances/SEZA",
+    "cta": "Ver fuente",
+    "imagenAlt": "Los Senderos A: cobra primero de la venta de 111 viviendas en El Salvador",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "1.000 USD"
+     },
+     {
+      "etiqueta": "Qué cobras",
+      "valor": "Todo hasta que el proyecto rinda un 8 %; después, la mayor parte"
+     },
+     {
+      "etiqueta": "Plazo",
+      "valor": "Hasta 18 meses desde la primera emisión (estimado)"
+     },
+     {
+      "etiqueta": "Suscripción",
+      "valor": "Desde el 15/12/2026, hasta 6 meses"
+     },
+     {
+      "etiqueta": "Importe máximo",
+      "valor": "1.300.000 USD"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Desarrollo Urbano, S.A. de C.V. (El Salvador)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El 8 % es el tramo en el que la clase A cobra primero, no un interés: si el proyecto rinde menos, cobras menos.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No compras una vivienda ni acciones de la promotora: si las casas se venden peor o más tarde, cobras menos o nada, y puedes perder todo lo invertido.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No puedes transferir los tokens en los primeros 180 días, y después solo si TOHKN abre un mercado y aparece comprador.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Oferta registrada en El Salvador, sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.tohkn.com/es/issuances/SEZA",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/terms-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/certification-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/en/legal/terms-and-conditions"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Desarrollo Urbano, S.A. de C.V. construye 111 viviendas de una planta en Los Senderos, Zacatecoluca (El Salvador), y ofrece en TOHKN tokens de ingreso de dos clases, registrados en la autoridad salvadoreña (CNAD, AD-00270 la clase A). La clase A cobra todo lo que se reparta hasta que el proyecto alcance una rentabilidad interna del 8 % y, por encima, entre el 90 % y el 70 %. El dinero sale de lo que quede al vender las casas y cerrar las cuentas del proyecto, previsto para no más tarde del 31/12/2027 salvo prórroga, y se paga en USDT o USDC. Si entre las dos clases no se reúnen 100.000 USD en cuatro meses, se devuelve el dinero. Parte de lo que recaude la clase A sirve para devolver aportaciones a los accionistas. Está en Polygon. Qué se adquiere: derechos a los repartos de la clase A, con prioridad en el primer tramo; no una vivienda.",
+    "fuentes": [
+     "https://www.tohkn.com/es/issuances/SEZA",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/terms-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/certification-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/en/legal/terms-and-conditions"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "TOHKN (MIO3, S.A. de C.V., PSAD-0016)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Desarrollo Urbano, S.A. de C.V. (EAD-0058)"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Derechos a los repartos de la clase A, con prioridad en el primer tramo; no una vivienda"
+     },
+     {
+      "etiqueta": "Registro",
+      "valor": "CNAD AD-00270 (30/11/2026)"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Polygon"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (pagos en USDT o USDC)"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 27/12/2026",
+      "valor": "En suscripción desde el 15/12/2026, hasta 6 meses o hasta completar el importe",
+      "fechaDato": "2026-12-15",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.tohkn.com/es/issuances/SEZA",
+      "alcance": "Ficha de la emisión en TOHKN: «Período de suscripción 15 dic 2026 (hasta 6 meses)». No publica cuánto queda."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 1.000 USD",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.tohkn.com/es/issuances/SEZA",
+      "alcance": "Ficha de la emisión en TOHKN: «Orden mínima $1,000 USD»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: oferta pública en El Salvador; TOHKN no publica su lista de países restringidos",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.tohkn.com/en/legal/terms-and-conditions",
+      "alcance": "Términos de TOHKN §2.3: «Countries or territories expressly identified or designated as restricted by MIO3 based on its risk assessment.»"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Al vender las viviendas y cerrar las cuentas (hasta unos 18 meses); 180 días sin poder transferir",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf",
+      "alcance": "Documento de información relevante: cierre de cuentas no más tarde del 31/12/2027 salvo prórroga; pago en 30 días."
+     },
+     {
+      "etiqueta": "Reparto de lo que se cobre",
+      "valor": "Clase A: todo hasta que el proyecto rinda un 8 %; por encima, del 90 % al 70 %",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf",
+      "alcance": "Documento de información relevante, tabla de reparto por tramos de la rentabilidad interna del proyecto. No es un interés."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [
+      "SV"
+     ],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://www.tohkn.com/es/issuances/SEZA",
+       "titulo": "TOHKN · ficha de Los Senderos",
+       "literal": "La participación en esta oferta está sujeta a verificación de elegibilidad, aceptación de términos y cumplimiento regulatorio dentro de la app TOHKN.",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+       "titulo": "TOHKN · Términos y condiciones §2.3",
+       "literal": "MIO3 expressly reserves the right to restrict, suspend, or deny access to its services to Users located in: Countries or territories classified as high-risk or non-cooperative by the FATF.",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+       "titulo": "TOHKN · Términos y condiciones §2.3 (lista propia)",
+       "literal": "Countries or territories expressly identified or designated as restricted by MIO3 based on its risk assessment.",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Es una oferta pública registrada en El Salvador. TOHKN no atiende a residentes de países sancionados o de alto riesgo ni de los que ella misma marque como restringidos, y no publica esa lista: el resto de países queda sin confirmar.",
+     "notaEn": "It is a public offering registered in El Salvador. TOHKN does not serve residents of sanctioned or high-risk countries or of those it marks as restricted, and it does not publish that list: all other countries remain unconfirmed.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Registrada en la CNAD de El Salvador; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+     "fuente": {
+      "titulo": "TOHKN · ficha de Los Senderos",
+      "url": "https://www.tohkn.com/es/issuances/SEZA"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Hay documento en castellano para El Salvador, pero no un folleto ni un KID europeos.",
+     "fuente": {
+      "titulo": "Los Senderos · documento de información relevante",
+      "url": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "1.000 USD",
+    "salidaCorta": "Al vender las viviendas",
+    "puntos": [
+     {
+      "texto": "Registro CNAD AD-00270",
+      "fuente": {
+       "titulo": "TOHKN · ficha de Los Senderos",
+       "url": "https://www.tohkn.com/es/issuances/SEZA"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "tohkn-sezab-senderos-zacatecoluca",
+    "tipo": "rendimiento",
+    "titulo": "Los Senderos B: solo cobras si la promoción rinde más del 8 %",
+    "plataformaSlug": "tohkn",
+    "plataformaNombre": "TOHKN",
+    "categoria": "Inmobiliario",
+    "pais": "SV",
+    "resumen": "La clase B del proyecto de 111 viviendas de Zacatecoluca (El Salvador): solo cobra si el proyecto rinde más de un 8 %. Puede quedarse en cero. Desde 1.000 USD, en TOHKN.",
+    "url": "https://www.tohkn.com/es/issuances/SEZA",
+    "cta": "Ver fuente",
+    "imagenAlt": "Los Senderos B: solo cobras si la promoción rinde más del 8 %",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "1.000 USD"
+     },
+     {
+      "etiqueta": "Qué cobras",
+      "valor": "Nada hasta que el proyecto rinda un 8 %; después, del 10 % al 30 % del exceso"
+     },
+     {
+      "etiqueta": "Plazo",
+      "valor": "Hasta 18 meses desde la primera emisión (estimado)"
+     },
+     {
+      "etiqueta": "Suscripción",
+      "valor": "Desde el 15/12/2026, hasta 6 meses"
+     },
+     {
+      "etiqueta": "Importe máximo",
+      "valor": "100.000 USD"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Desarrollo Urbano, S.A. de C.V. (El Salvador)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Es la clase que cobra la última: si el proyecto no pasa del 8 %, no recibes nada.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No compras una vivienda ni acciones de la promotora: si las casas se venden peor o más tarde, cobras menos o nada, y puedes perder todo lo invertido.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No puedes transferir los tokens en los primeros 180 días, y después solo si TOHKN abre un mercado y aparece comprador.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Oferta registrada en El Salvador, sin folleto ni KID europeos y sin supervisión de la CNMV.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.tohkn.com/es/issuances/SEZA",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/terms-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/certification-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/en/legal/terms-and-conditions"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Desarrollo Urbano, S.A. de C.V. construye 111 viviendas de una planta en Los Senderos, Zacatecoluca (El Salvador), y ofrece en TOHKN tokens de ingreso de dos clases, registrados en la autoridad salvadoreña (CNAD, AD-00271 la clase B). La clase B no cobra nada hasta que el proyecto alcance una rentabilidad interna del 8 % y, por encima, se lleva entre el 10 % y el 30 %. El dinero sale de lo que quede al vender las casas y cerrar las cuentas del proyecto, previsto para no más tarde del 31/12/2027 salvo prórroga, y se paga en USDT o USDC. Si entre las dos clases no se reúnen 100.000 USD en cuatro meses, se devuelve el dinero. Parte de lo que recaude la clase A sirve para devolver aportaciones a los accionistas. Está en Polygon. Qué se adquiere: derechos a los repartos que superen el primer tramo, de la clase B; no una vivienda.",
+    "fuentes": [
+     "https://www.tohkn.com/es/issuances/SEZA",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/terms-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/certification-es-los-senderos-zacatecoluca.pdf",
+     "https://www.tohkn.com/en/legal/terms-and-conditions"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "TOHKN (MIO3, S.A. de C.V., PSAD-0016)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Desarrollo Urbano, S.A. de C.V. (EAD-0058)"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Derechos a los repartos que superen el primer tramo, de la clase B; no una vivienda"
+     },
+     {
+      "etiqueta": "Registro",
+      "valor": "CNAD AD-00271 (30/11/2026)"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Polygon"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (pagos en USDT o USDC)"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 27/12/2026",
+      "valor": "En suscripción desde el 15/12/2026, hasta 6 meses o hasta completar el importe",
+      "fechaDato": "2026-12-15",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.tohkn.com/es/issuances/SEZA",
+      "alcance": "Ficha de la emisión en TOHKN: «Período de suscripción 15 dic 2026 (hasta 6 meses)». No publica cuánto queda."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 1.000 USD",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.tohkn.com/es/issuances/SEZA",
+      "alcance": "Ficha de la emisión en TOHKN: «Orden mínima $1,000 USD»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: oferta pública en El Salvador; TOHKN no publica su lista de países restringidos",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.tohkn.com/en/legal/terms-and-conditions",
+      "alcance": "Términos de TOHKN §2.3: «Countries or territories expressly identified or designated as restricted by MIO3 based on its risk assessment.»"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Al vender las viviendas y cerrar las cuentas (hasta unos 18 meses); 180 días sin poder transferir",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf",
+      "alcance": "Documento de información relevante: cierre de cuentas no más tarde del 31/12/2027 salvo prórroga; pago en 30 días."
+     },
+     {
+      "etiqueta": "Reparto de lo que se cobre",
+      "valor": "Clase B: nada hasta que el proyecto rinda un 8 %; por encima, del 10 % al 30 %",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf",
+      "alcance": "Documento de información relevante, tabla de reparto por tramos de la rentabilidad interna del proyecto. No es un interés."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [
+      "SV"
+     ],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://www.tohkn.com/es/issuances/SEZA",
+       "titulo": "TOHKN · ficha de Los Senderos",
+       "literal": "La participación en esta oferta está sujeta a verificación de elegibilidad, aceptación de términos y cumplimiento regulatorio dentro de la app TOHKN.",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+       "titulo": "TOHKN · Términos y condiciones §2.3",
+       "literal": "MIO3 expressly reserves the right to restrict, suspend, or deny access to its services to Users located in: Countries or territories classified as high-risk or non-cooperative by the FATF.",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://www.tohkn.com/en/legal/terms-and-conditions",
+       "titulo": "TOHKN · Términos y condiciones §2.3 (lista propia)",
+       "literal": "Countries or territories expressly identified or designated as restricted by MIO3 based on its risk assessment.",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Es una oferta pública registrada en El Salvador. TOHKN no atiende a residentes de países sancionados o de alto riesgo ni de los que ella misma marque como restringidos, y no publica esa lista: el resto de países queda sin confirmar.",
+     "notaEn": "It is a public offering registered in El Salvador. TOHKN does not serve residents of sanctioned or high-risk countries or of those it marks as restricted, and it does not publish that list: all other countries remain unconfirmed.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Registrada en la CNAD de El Salvador; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+     "fuente": {
+      "titulo": "TOHKN · ficha de Los Senderos",
+      "url": "https://www.tohkn.com/es/issuances/SEZA"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Hay documento en castellano para El Salvador, pero no un folleto ni un KID europeos.",
+     "fuente": {
+      "titulo": "Los Senderos · documento de información relevante",
+      "url": "https://www.tohkn.com/assets/documents/issuances/los-senderos-zacatecoluca/dir-es-los-senderos-zacatecoluca.pdf"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "1.000 USD",
+    "salidaCorta": "Al vender las viviendas",
+    "puntos": [
+     {
+      "texto": "Registro CNAD AD-00271",
+      "fuente": {
+       "titulo": "TOHKN · ficha de Los Senderos",
+       "url": "https://www.tohkn.com/es/issuances/SEZA"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "monetae-lunker1i-aria-utila",
+    "tipo": "rendimiento",
+    "titulo": "LUNKER1I: lo que sobre al vender 38 apartamentos en Santa Tecla (El Salvador)",
+    "plataformaSlug": "monetae-el-salvador",
+    "plataformaNombre": "Monetae",
+    "categoria": "Inmobiliario",
+    "pais": "SV",
+    "resumen": "Token de ingresos de Aria Utila, una torre de 38 apartamentos en Santa Tecla. Cobras lo que quede después de pagar la obra y toda la deuda: puede ser cero. Desde 1.000 USD, en Monetae.",
+    "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+    "cta": "Ver fuente",
+    "imagenAlt": "LUNKER1I: lo que sobre al vender 38 apartamentos en Santa Tecla (El Salvador)",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "1.000 USD (1 token)"
+     },
+     {
+      "etiqueta": "Qué cobras",
+      "valor": "Lo que sobre tras la obra, los gastos y toda la deuda; puede ser cero"
+     },
+     {
+      "etiqueta": "Cuándo",
+      "valor": "Cada trimestre, solo cuando se pague la deuda y se escriture el 60 % de los apartamentos"
+     },
+     {
+      "etiqueta": "Plazo",
+      "valor": "Hasta 5 años, ampliable si quedan pisos por vender"
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "Sin comisión de compra ni de administración; 0,25 % si hay reventa"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "LUNKER ONE, S.A. de C.V. (EAD-0061)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Eres el último en cobrar: antes van la obra, los gastos, el crédito principal y el token de deuda LUNKER1D. Puedes no recibir nada y perder todo lo invertido.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El terreno todavía no es del emisor: lo compra con el dinero de esta colocación.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Si no se colocan 500.000 USD en 3 meses, la emisión se cancela y se devuelve el dinero.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Hoy no se puede revender: depende de que el emisor abra un mercado. Emisión de El Salvador, sin folleto ni KID europeos.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+     "https://www.lunker.com.sv/",
+     "https://monetae.io/centro-de-confianza"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "LUNKER ONE, S.A. de C.V. financia con dos tokens Aria Utila, una torre de 38 apartamentos en Santa Tecla (El Salvador). LUNKER1I es el de ingresos: cede a sus titulares todas las rentas netas del proyecto, es decir, lo que se cobre por los pisos menos la obra, los gastos, los impuestos, el crédito principal y el token de deuda LUNKER1D. No tiene tipo de interés ni mínimo, y puede acabar en cero. Se coloca desde el 22/12/2026 en Monetae: 500 tokens de 1.000 USD, que deben colocarse en 3 meses; hay otros 750 en reserva. Los pagos trimestrales solo empiezan cuando se haya pagado toda la deuda y se haya escriturado el 60 % de los apartamentos. Está registrado en la CNAD (AD-00275), en Polygon. Qué se adquiere: derechos económicos sobre lo que sobre del proyecto, no un apartamento ni deuda.",
+    "fuentes": [
+     "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+     "https://www.lunker.com.sv/",
+     "https://monetae.io/centro-de-confianza"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Monetae (Fintech Americas, S.A. de C.V., PSAD-0018)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "LUNKER ONE, S.A. de C.V. (EAD-0061)"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Derechos económicos sobre lo que sobre del proyecto, no un apartamento ni deuda"
+     },
+     {
+      "etiqueta": "Registro",
+      "valor": "CNAD AD-00275"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Polygon"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD o USDC"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 27/12/2026",
+      "valor": "En colocación desde el 22/12/2026; mínimo de 500.000 USD en 3 meses",
+      "fechaDato": "2026-12-22",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+      "alcance": "Aviso de oferta pública, enlazado en la ficha de Monetae: empieza el 22/12/2026 a las 8:00 de El Salvador (15:00 en España). No publica cuánto se ha colocado."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 1.000 USD (1 token)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+      "alcance": "Ficha de Monetae: «US$1,000, que equivale a un token»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: no está en «jurisdicciones restringidas», que Monetae no enumera",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+      "alcance": "Ficha de Monetae: «Los usuarios de Monetae que completen su verificación de identidad y sean autorizados para operar con estos tokens. La oferta no está disponible en jurisdicciones restringidas.»"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Con los repartos del proyecto (hasta 5 años, ampliables); la reventa, solo si el emisor la abre",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+      "alcance": "Ficha de Monetae: «Solo cuando el Emisor habilite el mercado secundario, lo cual es su facultad discrecional»."
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "Ninguna de compra ni de administración; 0,25 % a cada parte en la reventa",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+      "alcance": "Ficha de Monetae: «No pagas comisión de compra ni de administración». Puede haberlas por depósito, retirada o cambio de moneda."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [
+      "SV"
+     ],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1",
+       "titulo": "Monetae · LUNKER1",
+       "literal": "Los usuarios de Monetae que completen su verificación de identidad y sean autorizados para operar con estos tokens. La oferta no está disponible en jurisdicciones restringidas.",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Oferta pública de El Salvador para usuarios verificados de Monetae. No está disponible en «jurisdicciones restringidas», que no enumera: España y el resto, sin confirmar.",
+     "notaEn": "Public offering in El Salvador for verified Monetae users. Not available in “restricted jurisdictions”, which it does not list: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Registrada en la CNAD de El Salvador; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+     "fuente": {
+      "titulo": "Monetae · LUNKER1",
+      "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Hay documento en castellano para El Salvador, pero no un folleto ni un KID europeos.",
+     "fuente": {
+      "titulo": "Monetae · LUNKER1",
+      "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "1.000 USD",
+    "salidaCorta": "Al vender los apartamentos",
+    "puntos": [
+     {
+      "texto": "Registro CNAD AD-00275",
+      "fuente": {
+       "titulo": "Monetae · LUNKER1",
+       "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/19166454-lunker1"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "monetae-hencorp-opportunity-token",
+    "tipo": "rendimiento",
+    "titulo": "Hencorp Opportunity: un fondo salvadoreño en token, desde 5 dólares",
+    "plataformaSlug": "monetae-el-salvador",
+    "plataformaNombre": "Monetae",
+    "categoria": "Tesoro y fondos",
+    "pais": "SV",
+    "resumen": "Token que sigue el valor de un fondo de inversión abierto de Hencorp, en El Salvador. Desde 5 USD, en Monetae. No es una cuenta: el rendimiento varía, puede ser cero o negativo y recuperar el dinero tarda días.",
+    "url": "https://monetae.io/cuenta-monetae-plus",
+    "cta": "Ver fuente",
+    "imagenAlt": "Hencorp Opportunity: un fondo salvadoreño en token, desde 5 dólares",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "actual",
+    "coleccion": "principales",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Mínimo",
+      "valor": "5 USD"
+     },
+     {
+      "etiqueta": "Qué compras",
+      "valor": "Derechos sobre las cuotas del fondo que tiene el emisor, no las cuotas"
+     },
+     {
+      "etiqueta": "Precio",
+      "valor": "El último valor de la cuota del fondo; cambia"
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Hasta 6 días hábiles; 8 o 10 si se pide mucho a la vez"
+     },
+     {
+      "etiqueta": "Comisión",
+      "valor": "0,50 % al año, que se cobra en tokens; como máximo, 1 %"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Opportunity Token, S.A. de C.V. (EAD-0036)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No es una cuenta bancaria ni un depósito, aunque se anuncie dentro de «Cuenta Monetae Plus»: puedes perder dinero.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Monetae anuncia un rendimiento variable sin decir de qué fechas es: por eso aquí no se publica.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El regulador salvadoreño vigila el fondo y su gestora, no el token; el token no te hace partícipe del fondo.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Los reembolsos se pueden suspender si el fondo los suspende. Emisión de El Salvador, sin folleto ni KID europeos.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://monetae.io/cuenta-monetae-plus",
+     "https://intercom.help/monetae-25f214a4a3a6/en/articles/15266306-opportunity",
+     "https://monetae.io/centro-de-confianza"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Hencorp Opportunity Token ($OPPORTUNITY) lo emite Opportunity Token, S.A. de C.V., que compra cuotas del Fondo de Inversión Abierto Hencorp Opportunity, un fondo salvadoreño, y crea un token por cada cuota. Se compra en Monetae entre 5 y 250.000 USD, al último valor de la cuota; no tiene vencimiento ni reparte: lo que gane o pierda el fondo va en el precio. Las cuotas están pignoradas a favor de los titulares, lo que no asegura el capital. Para salir se pide el reembolso, que puede tardar hasta seis días hábiles, u ocho o diez si se piden muchos a la vez. Cobra un 0,50 % anual, con un máximo del 1 %. Está registrado en la CNAD (AD-00071), en Polygon. Qué se adquiere: derechos económicos ligados a las cuotas que tiene el emisor, no una cuenta ni participaciones del fondo.",
+    "fuentes": [
+     "https://monetae.io/cuenta-monetae-plus",
+     "https://intercom.help/monetae-25f214a4a3a6/en/articles/15266306-opportunity",
+     "https://monetae.io/centro-de-confianza"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Monetae (Fintech Americas, S.A. de C.V., PSAD-0018)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Opportunity Token, S.A. de C.V. (EAD-0036)"
+     },
+     {
+      "etiqueta": "Fondo de detrás",
+      "valor": "Fondo de Inversión Abierto Hencorp Opportunity (FA-0002-2022)"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Derechos económicos ligados a las cuotas que tiene el emisor, no una cuenta ni participaciones del fondo"
+     },
+     {
+      "etiqueta": "Registro",
+      "valor": "CNAD AD-00071"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Polygon"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 27/12/2026",
+      "valor": "Abierta de forma continua en Monetae Plus",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://monetae.io/cuenta-monetae-plus",
+      "alcance": "Página de Monetae Plus y condiciones de la emisión: suscripciones durante todo el plazo, sin vencimiento."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 5 USD (máximo, 250.000 USD)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://intercom.help/monetae-25f214a4a3a6/en/articles/15266306-opportunity",
+      "alcance": "Documento de información relevante 2.0, enlazado en la ficha de Monetae: «CINCO DÓLARES DE LOS ESTADOS UNIDOS DE AMÉRICA (USD $5.00)». Monetae puede poner otros límites dentro de esos."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: Monetae bloquea países de alto riesgo y no publica cuáles admite",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://intercom.help/monetae-25f214a4a3a6/en/articles/15266306-opportunity",
+      "alcance": "Documento de información relevante 2.0, enlazado en la ficha: «el PSAD utiliza tecnología de geofencing para impedir la participación de actores en jurisdicciones de alto riesgo»."
+     },
+     {
+      "etiqueta": "Reembolso",
+      "valor": "Hasta 6 días hábiles, o 8 o 10 si se pide mucho a la vez; se puede suspender",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://intercom.help/monetae-25f214a4a3a6/en/articles/15266306-opportunity",
+      "alcance": "Condiciones de la emisión: «dentro de un plazo máximo de hasta seis días hábiles, ampliable hasta ocho o diez días hábiles según el porcentaje de tokens en circulación involucrado en la solicitud»."
+     },
+     {
+      "etiqueta": "Comisiones",
+      "valor": "0,50 % al año, cobrado en tokens; máximo del 1 %",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://intercom.help/monetae-25f214a4a3a6/en/articles/15266306-opportunity",
+      "alcance": "Condiciones de la emisión: «la Comisión por Administración vigente es del 0.50% anual». Puede haber otras por cambio de moneda, transferencia o reventa."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [
+      "SV"
+     ],
+     "excluidos": [],
+     "conRequisitos": [],
+     "fuentes": [
+      {
+       "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/15266306-opportunity",
+       "titulo": "Hencorp Opportunity · documento de información relevante",
+       "literal": "el PSAD utiliza tecnología de geofencing para impedir la participación de actores en jurisdicciones de alto riesgo",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Oferta pública de El Salvador para usuarios verificados de Monetae, que bloquea países de alto riesgo sin publicar la lista: España y el resto, sin confirmar.",
+     "notaEn": "Public offering in El Salvador for verified Monetae users; it blocks high-risk countries without publishing the list: Spain and the rest, unconfirmed.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "El token está registrado en la CNAD de El Salvador, que no lo avala; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+     "fuente": {
+      "titulo": "Monetae · Cuenta Plus",
+      "url": "https://monetae.io/cuenta-monetae-plus"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Hay documento en castellano para El Salvador, pero no un folleto ni un KID europeos.",
+     "fuente": {
+      "titulo": "Monetae · Hencorp Opportunity",
+      "url": "https://intercom.help/monetae-25f214a4a3a6/en/articles/15266306-opportunity"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "5 USD",
+    "salidaCorta": "Reembolso en 6 a 10 días hábiles",
+    "puntos": [
+     {
+      "texto": "Registro CNAD AD-00071",
+      "fuente": {
+       "titulo": "Monetae · Cuenta Plus",
+       "url": "https://monetae.io/cuenta-monetae-plus"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "alterna-kasumigaseki-osaka-hotel-2027",
+    "tipo": "rendimiento",
+    "titulo": "El suelo de un futuro hotel en Osaka, en token: se abre el 20 de enero en Japón",
+    "plataformaSlug": "alterna",
+    "plataformaNombre": "ALTERNA",
+    "categoria": "Inmobiliario",
+    "pais": "JP",
+    "resumen": "ALTERNA venderá del 20 al 27/01/2027, solo a residentes en Japón, el derecho sobre un solar de Osaka donde Kasumigaseki Capital construirá un hotel. Desde 100.000 yenes. El hotel aún no existe.",
+    "url": "https://prtimes.com/main/html/rd/p/000000141.000056997.html",
+    "cta": "Ver fuente",
+    "imagenAlt": "El suelo de un futuro hotel en Osaka, en token: se abre el 20 de enero en Japón",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "no_verificable",
+    "coleccion": "en_camino",
+    "moneda": "JPY",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Estado",
+      "valor": "En camino: se podrá pedir del 20 al 27/01/2027"
+     },
+     {
+      "etiqueta": "Mínimo",
+      "valor": "100.000 JPY (10 unidades de 10.000)"
+     },
+     {
+      "etiqueta": "Qué se compra",
+      "valor": "Derecho de beneficiario sobre un fideicomiso con el suelo; no el hotel"
+     },
+     {
+      "etiqueta": "Plazo",
+      "valor": "Unos 5 años, hasta enero de 2032; ampliable a enero de 2033"
+     },
+     {
+      "etiqueta": "Importe previsto",
+      "valor": "1.990 millones de yenes (199.000 unidades)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Todavía no se puede contratar: las solicitudes se abren el 20/01/2027.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Solo pueden abrir cuenta en ALTERNA los residentes en Japón mayores de 18 años: desde España no se puede.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Es suelo, no un hotel en marcha: el alquiler y la venta final dependen de que Kasumigaseki Capital cumpla. Si falla, puedes cobrar menos o perder dinero.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "La venta puede adelantarse a noviembre de 2027 o retrasarse hasta enero de 2033, y transmitir el derecho está restringido.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://prtimes.com/main/html/rd/p/000000141.000056997.html",
+     "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZQ1J.pdf",
+     "https://alterna-z.com/"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Mitsui & Co. Digital Asset Management ofrecerá en ALTERNA, del 20 al 27/01/2027, 199.000 unidades de 10.000 yenes de un fideicomiso que tendrá el derecho sobre un solar de Fukushima-ku, en Osaka, donde Kasumigaseki Capital construirá un hotel. Según su comunicado, es el primer título digital de Japón sobre suelo para un hotel. El fideicomiso cobrará el alquiler del suelo desde antes de que abra el hotel y prevé vender el derecho a la propia Kasumigaseki Capital hacia enero de 2032, con posible venta anticipada desde noviembre de 2027 o prórroga hasta enero de 2033. Los particulares piden desde 10 unidades, sin comisión de solicitud; quien tenga 50 o más cada 31 de julio recibirá vales de hotel. Se registra en Progmat. Qué se adquiere: un derecho de beneficiario tokenizado del fideicomiso, no el solar ni el hotel.",
+    "fuentes": [
+     "https://prtimes.com/main/html/rd/p/000000141.000056997.html",
+     "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZQ1J.pdf",
+     "https://alterna-z.com/"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "ALTERNA (Mitsui & Co. Digital Asset Management)"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "ALTERNA Trust Co., como fiduciario"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Un derecho de beneficiario tokenizado del fideicomiso, no el solar ni el hotel"
+     },
+     {
+      "etiqueta": "Red",
+      "valor": "Progmat ST"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "JPY"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 27/12/2026",
+      "valor": "En camino: solicitudes del 20 al 27/01/2027",
+      "fechaDato": "2026-12-23",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZQ1J.pdf",
+      "alcance": "Registro oficial japonés (EDINET), documento del 23/12/2026: «2027年1月20日（水）から2027年1月27日（水）まで»."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 100.000 JPY (10 unidades)",
+      "fechaDato": "2026-12-23",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZQ1J.pdf",
+      "alcance": "Registro oficial japonés (EDINET): particulares, «10口以上10口単位», a 10.000 yenes por unidad."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible desde España: solo pueden abrir cuenta en ALTERNA los residentes en Japón mayores de 18 años",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://alterna-z.com/",
+      "alcance": "Preguntas frecuentes de ALTERNA: «18歳未満の方、日本非居住者のお客様は口座開設できません»."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Tras vender el derecho, hacia enero de 2032; entre noviembre de 2027 y enero de 2033",
+      "fechaDato": "2026-12-24",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://prtimes.com/main/html/rd/p/000000141.000056997.html",
+      "alcance": "Comunicado de Mitsui & Co. Digital Asset Management del 24/12/2026, notas 5 y 6."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "*"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "JP"
+       ],
+       "requisito": "Residir en Japón, tener 18 años o más y abrir cuenta en ALTERNA",
+       "requisitoEn": "Live in Japan, be 18 or older and open an ALTERNA account"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://alterna-z.com/",
+       "titulo": "ALTERNA · preguntas frecuentes",
+       "literal": "18歳未満の方、日本非居住者のお客様は口座開設できません",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZQ1J.pdf",
+       "titulo": "EDINET · registro de la emisión",
+       "literal": "2027年1月20日（水）から2027年1月27日（水）まで",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Se venderá en una plataforma japonesa que solo abre cuenta a residentes en Japón mayores de 18 años: desde España y el resto de países, no se podrá.",
+     "notaEn": "It will be sold on a Japanese platform that only opens accounts for residents of Japan aged 18 or over: it will not be available from Spain or any other country.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "La vende una entidad registrada en Japón; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+     "fuente": {
+      "titulo": "Mitsui & Co. Digital Asset Management · comunicado",
+      "url": "https://prtimes.com/main/html/rd/p/000000141.000056997.html"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "Documentos solo en japonés; no hay folleto ni KID europeos.",
+     "fuente": {
+      "titulo": "EDINET · registro de la emisión",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZQ1J.pdf"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "100.000 JPY",
+    "salidaCorta": "Hacia enero de 2032",
+    "puntos": []
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "kraken-virgo-vrgoxpo",
+    "tipo": "rendimiento",
+    "titulo": "Virgo, la primera empresa sin bolsa que Kraken venderá en token (y no en Europa)",
+    "plataformaSlug": "kraken",
+    "plataformaNombre": "Kraken (Payward Digital Solutions)",
+    "categoria": "Acciones y capital privado",
+    "pais": "BM",
+    "resumen": "Kraken prevé abrir el 04/01/2027 la venta de VRGOxpo, un token de deuda ligado a acciones de Virgo, una empresa que no cotiza. No es una acción ni da voto. No se ofrece en España ni en el resto del EEE.",
+    "url": "https://support.kraken.com/articles/virgo-xpo",
+    "cta": "Ver fuente",
+    "imagenAlt": "Virgo, la primera empresa sin bolsa que Kraken venderá en token (y no en Europa)",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": true,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "no_verificable",
+    "coleccion": "en_camino",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Estado",
+      "valor": "En camino: apertura prevista el 04/01/2027"
+     },
+     {
+      "etiqueta": "Precio y mínimo",
+      "valor": "Se confirman al abrir la venta"
+     },
+     {
+      "etiqueta": "Qué se compra",
+      "valor": "Una deuda del emisor respaldada por acciones de Virgo; no la acción"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Payward Digital Solutions Ltd. (Bermudas)"
+     },
+     {
+      "etiqueta": "Comisión de venta",
+      "valor": "Hasta un 5 %; la exacta, al abrir"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No se ofrece en España ni en ningún país del EEE; tampoco en EE. UU., Reino Unido, Canadá, Australia, Japón ni Emiratos.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Todavía no se puede contratar y Kraken no ha confirmado precio, tamaño ni mínimo en el documento de la oferta.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "No tienes voto, dividendos ni derecho a que te devuelvan el dinero: solo sales si encuentras comprador o si la empresa sale a bolsa o se vende.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Las acciones de Virgo no tienen precio de mercado independiente. Si la empresa quiebra, puedes perderlo todo.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://support.kraken.com/articles/virgo-xpo",
+     "https://xstocks.fi/documents/xpo/virgo-offering-disclosure-document.pdf",
+     "https://www.payward.com/press-release/payward-virgo-abra-xpo",
+     "https://www.kraken.com/xpo/virgo"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Virgo, una empresa de tecnología financiera fundada en 2019, será la primera que use xPO, el sistema de Payward (Kraken) para vender en token la exposición a empresas que no cotizan. El token VRGOxpo es una deuda de Payward Digital Solutions, sociedad con licencia de la autoridad monetaria de Bermudas, respaldada una a una por acciones de Virgo en una cuenta separada. No da voto, dividendos ni derecho a reembolso. Kraken espera recoger peticiones desde el 04/01/2027 y repartir los tokens el 12/01/2027; el precio, el tamaño y la comisión exacta se confirmarán al abrir. No se ofrece en el EEE, Estados Unidos, Reino Unido, Canadá, Australia, Japón ni Emiratos. Qué se adquiere: un token de deuda respaldado por acciones de Virgo, no las acciones.",
+    "fuentes": [
+     "https://support.kraken.com/articles/virgo-xpo",
+     "https://xstocks.fi/documents/xpo/virgo-offering-disclosure-document.pdf",
+     "https://www.payward.com/press-release/payward-virgo-abra-xpo",
+     "https://www.kraken.com/xpo/virgo"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Kraken"
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Payward Digital Solutions Ltd. (Bermudas, clase F de la BMA)"
+     },
+     {
+      "etiqueta": "Empresa",
+      "valor": "Virgo (VirgoCX), no cotizada"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Un token de deuda respaldado por acciones de Virgo, no las acciones"
+     },
+     {
+      "etiqueta": "Redes",
+      "valor": "Solana, Ethereum, Ink y X Layer"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Estado de la oferta · consulta 27/12/2026",
+      "valor": "En camino: apertura prevista el 04/01/2027",
+      "fechaDato": "2026-12-22",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://support.kraken.com/articles/virgo-xpo",
+      "alcance": "Ayuda de Kraken, 22/12/2026: «The offering window, when you can submit interest, is expected to open on January 4, 2027.»"
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Sin confirmar: se publicará al abrir la venta",
+      "fechaDato": "2026-12-22",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://support.kraken.com/articles/virgo-xpo",
+      "alcance": "Ayuda de Kraken: los límites por persona «are shown on the offering page»."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "No disponible en España ni en el resto del EEE",
+      "fechaDato": "2026-12-22",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://support.kraken.com/articles/virgo-xpo",
+      "alcance": "Ayuda de Kraken: «They are not available in the United States, the EEA, the UK, Australia, Japan, Canada or the UAE, or in sanctioned countries.»"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Solo vendiéndolo a otro o si la empresa sale a bolsa o se vende; no hay reembolso",
+      "fechaDato": "2026-12-21",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://xstocks.fi/documents/xpo/virgo-offering-disclosure-document.pdf",
+      "alcance": "Documento de la oferta: «Only by selling in the secondary market (PDSL exchange, if the xPO is listed, or on- chain), or after conversion on an IPO.»"
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [
+      "EEE",
+      "US",
+      "GB",
+      "AU",
+      "JP",
+      "CA",
+      "AE"
+     ],
+     "conRequisitos": [
+      {
+       "paises": [
+        "NZ"
+       ],
+       "requisito": "Solo clientes mayoristas",
+       "requisitoEn": "Wholesale clients only"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://support.kraken.com/articles/virgo-xpo",
+       "titulo": "Kraken · ayuda sobre Virgo xPO",
+       "literal": "They are not available in the United States, the EEA, the UK, Australia, Japan, Canada or the UAE, or in sanctioned countries.",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://support.kraken.com/articles/virgo-xpo",
+       "titulo": "Kraken · ayuda sobre Virgo xPO · Nueva Zelanda",
+       "literal": "In New Zealand, xPOs are available to wholesale clients only.",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://xstocks.fi/documents/xpo/virgo-offering-disclosure-document.pdf",
+       "titulo": "Payward Digital Solutions · documento de la oferta",
+       "literal": "They are not offered to anyone located in, resident in or organised under the laws of the United States, the European Union or European Economic Area, the United Kingdom, Canada, Australia, Japan",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Kraken no lo ofrecerá en el EEE (tampoco en España), EE. UU., Reino Unido, Australia, Japón, Canadá, Emiratos ni países sancionados. Dice que llegará a más de 100 países, sin la lista: el resto, sin confirmar.",
+     "notaEn": "Kraken will not offer it in the EEA (Spain included), the US, the UK, Australia, Japan, Canada, the UAE or sanctioned countries. It says it will reach over 100 countries, without listing them: the rest, unconfirmed.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "El emisor tiene licencia de la autoridad monetaria de Bermudas; no consta autorización de un supervisor de la UE ni inscripción en la CNMV.",
+     "fuente": {
+      "titulo": "Payward Digital Solutions · documento de la oferta",
+      "url": "https://xstocks.fi/documents/xpo/virgo-offering-disclosure-document.pdf"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "El documento está en inglés y dice que no se ofrece en la UE.",
+     "fuente": {
+      "titulo": "Payward Digital Solutions · documento de la oferta",
+      "url": "https://xstocks.fi/documents/xpo/virgo-offering-disclosure-document.pdf"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "Sin confirmar",
+    "salidaCorta": "Solo si encuentras comprador",
+    "puntos": []
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "lofty-tepuy-juan-dolio-102b",
+    "tipo": "rendimiento",
+    "titulo": "Apartamento vacacional Tepuy 102 B · Juan Dolio",
+    "plataformaSlug": "lofty",
+    "plataformaNombre": "Lofty",
+    "categoria": "Inmobiliario",
+    "pais": "DO",
+    "resumen": "Participaciones de la sociedad (LLC) dueña de un apartamento vacacional de 2 dormitorios a un paseo de la playa, sin hipoteca según la ficha, en Juan Dolio (República Dominicana) Se compran y se venden entre inversores en el mercado de Lofty; el 27/12/2026 la ficha marcaba 45,10 USD por participación.",
+    "url": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
+    "cta": "Ver fuente",
+    "imagenAlt": "Apartamento vacacional Tepuy 102 B · Juan Dolio",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "no_verificable",
+    "coleccion": "secundario",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Precio en el mercado de Lofty",
+      "valor": "45,10 USD por participación (27/12/2026)"
+     },
+     {
+      "etiqueta": "Tipo de inmueble",
+      "valor": "Apartamento para alquiler vacacional"
+     },
+     {
+      "etiqueta": "Valor total declarado",
+      "valor": "191.300 USD"
+     },
+     {
+      "etiqueta": "Deuda del inmueble",
+      "valor": "Ninguna, según la ficha"
+     },
+     {
+      "etiqueta": "Comisiones de Lofty",
+      "valor": "2,5 % al comprar y 3 % al vender"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso; solo venta a otro inversor en el mercado de Lofty"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (se opera con USDL, en la red Algorand)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El precio es el que marcaba el mercado entre inversores de Lofty el 27/12/2026 y cambia: compruébalo antes de operar. No hemos leído el libro de órdenes ni sabemos si hay compradores.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Es un alquiler vacacional: lo que ingresa depende de las reservas y cambia con la temporada.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El inmueble está en la República Dominicana y no hemos comprobado allí en el registro de quién es: compras una parte de la sociedad que describe Lofty, no una escritura.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Lofty dice en su web que no es un bróker ni un asesor registrado. El 13/11/2026 el regulador de valores del estado de Washington presentó cargos contra ella por vender participaciones sin registrar; es una acusación, no una resolución firme.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Se opera con USDL, una moneda digital de Lofty en la red Algorand; Lofty avisa de que USDL y USDC pueden cambiar de valor. Cobra un 2,5 % al comprar y un 3 % al vender.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Inviertes en un solo inmueble de otro país y en dólares: si no se alquila, pierde valor o baja el dólar, puedes perder parte o todo. Lofty avisa de retenciones fiscales en EE. UU. para los inversores de fuera.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Sociedad de EE. UU. sin registrar. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Participaciones de la sociedad (LLC) dueña de un apartamento vacacional de 2 dormitorios a un paseo de la playa, sin hipoteca según la ficha, en Juan Dolio (República Dominicana) Se compran y se venden entre inversores en el mercado de Lofty; el 27/12/2026 la ficha marcaba 45,10 USD por participación. Según Lofty, cada inmueble lo pone a la venta un tercero, que conserva al menos el 10 %, y ningún inversor puede tener más del 15 % de un inmueble. Qué se adquiere: Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty.",
+    "fuentes": [
+     "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Lofty (Lofty AI, Inc.)"
+     },
+     {
+      "etiqueta": "Entidad que comercializa",
+      "valor": "Lofty AI, Inc. lleva la web y el mercado; dice que no es un bróker ni un asesor registrado. Los inmuebles los ponen a la venta terceros."
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Una sociedad (LLC) propia de este inmueble, según Lofty"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty."
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (USDL en la red Algorand)"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "Tepuy Juan Dolio 102 B"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Precio · 27/12/2026",
+      "valor": "$45.10 /share",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
+      "alcance": "Ficha del inmueble en Lofty (09:20 UTC). Es el precio del mercado entre inversores y cambia."
+     },
+     {
+      "etiqueta": "Inversores · 27/12/2026",
+      "valor": "58",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
+      "alcance": "Número que muestra la ficha junto al precio (09:20 UTC)."
+     },
+     {
+      "etiqueta": "Valor total y deuda · consulta 27/12/2026",
+      "valor": "Total Property Value $191,300 … Debt None",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
+      "alcance": "Bloque «Offering Details» de la ficha. Cifras declaradas por el vendedor; no las hemos contrastado con un registro."
+     },
+     {
+      "etiqueta": "Rendimiento por alquiler que muestra Lofty · 27/12/2026",
+      "valor": "Avg Rental Yield 0.06% … Current Rental Yield 0.06%",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
+      "alcance": "Indicadores de la ficha individual («Avg Rental Yield» y «Current Rental Yield»). Son datos observados ese día, no una previsión ni una promesa."
+     },
+     {
+      "etiqueta": "Qué se adquiere · consulta 27/12/2026",
+      "valor": "Each property on Lofty is held in its own LLC. When you buy shares, you become a fractional member of that LLC",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty."
+     },
+     {
+      "etiqueta": "Comisiones · consulta 27/12/2026",
+      "valor": "A 2.5% fee on share purchases and a 3% fee on share sales.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty. Las órdenes a mercado llevan además un 2,5 % para quien da la contrapartida, según la misma página."
+     },
+     {
+      "etiqueta": "Supervisión · consulta 27/12/2026",
+      "valor": "This site is operated by Lofty AI, Inc., which is not a registered broker-dealer or investment advisor.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
+      "alcance": "Aviso legal al pie de la ficha. Sus términos añaden que no está registrada ante la SEC."
+     },
+     {
+      "etiqueta": "Procedimiento del regulador · consulta 27/12/2026",
+      "valor": "On November 13, 2026, the Washington State Department of Financial Institutions Division of Securities entered a Statement of Charges (S-22-3480-26-SC01) against Lofty AI, Inc..",
+      "fechaDato": "2026-11-13",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+      "alcance": "Regulador de valores del estado de Washington (DFI). Es un pliego de cargos: Lofty puede pedir una vista. No es una resolución firme."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 45,10 USD la participación en reventa (27/12)",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000",
+      "alcance": "Redacción en castellano del precio leído en la ficha el 27/12/2026. Lofty dice que el precio de una participación cambia de un inmueble a otro y suele rondar los 50 USD o menos; lo fija el mercado."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: Lofty dice que admite inversores de fuera de EE. UU. tras verificar su identidad; ningún registro español lo respalda",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.». Sus términos avisan de que sus productos pueden no estar disponibles en cada país. No hemos comprobado el alta desde España."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «There is no minimum holding period. List your shares on the 24/7 exchange at any time, at any price you choose. No redemption windows». No hemos leído el libro de órdenes de este inmueble."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [
+      {
+       "paises": [
+        "*"
+       ],
+       "requisito": "Ser mayor de edad y pasar la verificación de identidad de Lofty; no admite residentes de países sancionados",
+       "requisitoEn": "Be of legal age and pass Lofty’s identity verification; residents of sanctioned countries are not accepted"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.lofty.ai/how-it-works",
+       "titulo": "Lofty · Cómo funciona (quién puede invertir)",
+       "literal": "Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://www.lofty.ai/terms",
+       "titulo": "Lofty · Términos de uso",
+       "literal": "One or more of our Products may not be available or appropriate for use in your jurisdiction.",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Lofty dice que admite inversores de Estados Unidos y de otros países, salvo los residentes en países sancionados, si son mayores de edad y pasan su verificación de identidad. Sus términos avisan de que sus productos pueden no estar disponibles en tu país. Ningún registro español lo respalda.",
+     "notaEn": "Lofty says it accepts investors from the United States and from other countries, except residents of sanctioned countries, if they are of legal age and pass its identity verification. Its terms warn that its products may not be available in your country. No Spanish register backs this.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+     "fuente": {
+      "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+      "url": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+     "fuente": {
+      "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+      "url": "https://www.lofty.ai/how-it-works"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "Desde 45,10 USD la participación (27/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+     {
+      "texto": "Reventa entre inversores en Lofty",
+      "fuente": {
+       "titulo": "Fuente de la ficha · Lofty",
+       "url": "https://www.lofty.ai/property_deal/Tepuy-Juan-Dolio-102-B_Juan-Dolio-San%20Pedro%20de%20Macor%C3%ADs-21000"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "lofty-84-madison-ave-albany",
+    "tipo": "rendimiento",
+    "titulo": "Dúplex vacacional 84 Madison Ave · Albany",
+    "plataformaSlug": "lofty",
+    "plataformaNombre": "Lofty",
+    "categoria": "Inmobiliario",
+    "pais": "US",
+    "resumen": "Participaciones de la sociedad (LLC) dueña de una casa de dos plantas y 5 dormitorios para alquiler vacacional en un barrio histórico en Albany (Nueva York), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 27/12/2026 la ficha marcaba 36,55 USD por participación.",
+    "url": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202",
+    "cta": "Ver fuente",
+    "imagenAlt": "Dúplex vacacional 84 Madison Ave · Albany",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "no_verificable",
+    "coleccion": "secundario",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Precio en el mercado de Lofty",
+      "valor": "36,55 USD por participación (27/12/2026)"
+     },
+     {
+      "etiqueta": "Tipo de inmueble",
+      "valor": "Casa de dos plantas para alquiler vacacional"
+     },
+     {
+      "etiqueta": "Valor total declarado",
+      "valor": "394.050 USD"
+     },
+     {
+      "etiqueta": "Deuda del inmueble",
+      "valor": "207.983,43 USD"
+     },
+     {
+      "etiqueta": "Comisiones de Lofty",
+      "valor": "2,5 % al comprar y 3 % al vender"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso; solo venta a otro inversor en el mercado de Lofty"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (se opera con USDL, en la red Algorand)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El precio es el que marcaba el mercado entre inversores de Lofty el 27/12/2026 y cambia: compruébalo antes de operar. No hemos leído el libro de órdenes ni sabemos si hay compradores.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El 27/12/2026 la ficha mostraba un 0 % de rendimiento por alquiler: en ese momento no estaba repartiendo renta.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Es un alquiler vacacional: lo que ingresa depende de las reservas y cambia con la temporada.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "La ficha marca una reserva para gastos negativa (−233,53 USD): si hay una reparación, puede hacer falta más dinero o quedarse sin repartir renta.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El inmueble tiene una deuda de 207.983,43 USD sobre un valor total declarado de 394.050 USD: si los ingresos no cubren la deuda, los socios son los últimos en cobrar.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Lofty dice en su web que no es un bróker ni un asesor registrado. El 13/11/2026 el regulador de valores del estado de Washington presentó cargos contra ella por vender participaciones sin registrar; es una acusación, no una resolución firme.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Se opera con USDL, una moneda digital de Lofty en la red Algorand; Lofty avisa de que USDL y USDC pueden cambiar de valor. Cobra un 2,5 % al comprar y un 3 % al vender.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Inviertes en un solo inmueble de otro país y en dólares: si no se alquila, pierde valor o baja el dólar, puedes perder parte o todo. Lofty avisa de retenciones fiscales en EE. UU. para los inversores de fuera.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Sociedad de EE. UU. sin registrar. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Participaciones de la sociedad (LLC) dueña de una casa de dos plantas y 5 dormitorios para alquiler vacacional en un barrio histórico en Albany (Nueva York), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 27/12/2026 la ficha marcaba 36,55 USD por participación. Según Lofty, cada inmueble lo pone a la venta un tercero, que conserva al menos el 10 %, y ningún inversor puede tener más del 15 % de un inmueble. Qué se adquiere: Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty.",
+    "fuentes": [
+     "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Lofty (Lofty AI, Inc.)"
+     },
+     {
+      "etiqueta": "Entidad que comercializa",
+      "valor": "Lofty AI, Inc. lleva la web y el mercado; dice que no es un bróker ni un asesor registrado. Los inmuebles los ponen a la venta terceros."
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Una sociedad (LLC) de EE. UU. propia de este inmueble"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty."
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (USDL en la red Algorand)"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "84 Madison Ave"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Precio · 27/12/2026",
+      "valor": "$36.55 /share",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202",
+      "alcance": "Ficha del inmueble en Lofty (09:20 UTC). Es el precio del mercado entre inversores y cambia."
+     },
+     {
+      "etiqueta": "Inversores · 27/12/2026",
+      "valor": "20",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202",
+      "alcance": "Número que muestra la ficha junto al precio (09:20 UTC)."
+     },
+     {
+      "etiqueta": "Valor total y deuda · consulta 27/12/2026",
+      "valor": "Total Property Value $394,050 … Debt $207,983.43",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202",
+      "alcance": "Bloque «Offering Details» de la ficha. Cifras declaradas por el vendedor; no las hemos contrastado con un registro."
+     },
+     {
+      "etiqueta": "Rendimiento por alquiler que muestra Lofty · 27/12/2026",
+      "valor": "Avg Rental Yield 0% … Current Rental Yield 0%",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202",
+      "alcance": "Indicadores de la ficha individual («Avg Rental Yield» y «Current Rental Yield»). Son datos observados ese día, no una previsión ni una promesa."
+     },
+     {
+      "etiqueta": "Qué se adquiere · consulta 27/12/2026",
+      "valor": "Each property on Lofty is held in its own LLC. When you buy shares, you become a fractional member of that LLC",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty."
+     },
+     {
+      "etiqueta": "Comisiones · consulta 27/12/2026",
+      "valor": "A 2.5% fee on share purchases and a 3% fee on share sales.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty. Las órdenes a mercado llevan además un 2,5 % para quien da la contrapartida, según la misma página."
+     },
+     {
+      "etiqueta": "Supervisión · consulta 27/12/2026",
+      "valor": "This site is operated by Lofty AI, Inc., which is not a registered broker-dealer or investment advisor.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202",
+      "alcance": "Aviso legal al pie de la ficha. Sus términos añaden que no está registrada ante la SEC."
+     },
+     {
+      "etiqueta": "Procedimiento del regulador · consulta 27/12/2026",
+      "valor": "On November 13, 2026, the Washington State Department of Financial Institutions Division of Securities entered a Statement of Charges (S-22-3480-26-SC01) against Lofty AI, Inc..",
+      "fechaDato": "2026-11-13",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+      "alcance": "Regulador de valores del estado de Washington (DFI). Es un pliego de cargos: Lofty puede pedir una vista. No es una resolución firme."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 36,55 USD la participación en reventa (27/12)",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202",
+      "alcance": "Redacción en castellano del precio leído en la ficha el 27/12/2026. Lofty dice que el precio de una participación cambia de un inmueble a otro y suele rondar los 50 USD o menos; lo fija el mercado."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: Lofty dice que admite inversores de fuera de EE. UU. tras verificar su identidad; ningún registro español lo respalda",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.». Sus términos avisan de que sus productos pueden no estar disponibles en cada país. No hemos comprobado el alta desde España."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «There is no minimum holding period. List your shares on the 24/7 exchange at any time, at any price you choose. No redemption windows». No hemos leído el libro de órdenes de este inmueble."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [
+      {
+       "paises": [
+        "*"
+       ],
+       "requisito": "Ser mayor de edad y pasar la verificación de identidad de Lofty; no admite residentes de países sancionados",
+       "requisitoEn": "Be of legal age and pass Lofty’s identity verification; residents of sanctioned countries are not accepted"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.lofty.ai/how-it-works",
+       "titulo": "Lofty · Cómo funciona (quién puede invertir)",
+       "literal": "Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://www.lofty.ai/terms",
+       "titulo": "Lofty · Términos de uso",
+       "literal": "One or more of our Products may not be available or appropriate for use in your jurisdiction.",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Lofty dice que admite inversores de Estados Unidos y de otros países, salvo los residentes en países sancionados, si son mayores de edad y pasan su verificación de identidad. Sus términos avisan de que sus productos pueden no estar disponibles en tu país. Ningún registro español lo respalda.",
+     "notaEn": "Lofty says it accepts investors from the United States and from other countries, except residents of sanctioned countries, if they are of legal age and pass its identity verification. Its terms warn that its products may not be available in your country. No Spanish register backs this.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+     "fuente": {
+      "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+      "url": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+     "fuente": {
+      "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+      "url": "https://www.lofty.ai/how-it-works"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "Desde 36,55 USD la participación (27/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+     {
+      "texto": "Reventa entre inversores en Lofty",
+      "fuente": {
+       "titulo": "Fuente de la ficha · Lofty",
+       "url": "https://www.lofty.ai/property_deal/84-Madison-Ave_Albany-NY-12202"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "lofty-724-3rd-ave-watervliet",
+    "tipo": "rendimiento",
+    "titulo": "Tríplex 724 3rd Ave · Watervliet",
+    "plataformaSlug": "lofty",
+    "plataformaNombre": "Lofty",
+    "categoria": "Inmobiliario",
+    "pais": "US",
+    "resumen": "Participaciones de la sociedad (LLC) dueña de una casa con tres viviendas, dos alquiladas y una vacía en obras según la ficha, en Watervliet (Nueva York), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 27/12/2026 la ficha marcaba 21,92 USD por participación.",
+    "url": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
+    "cta": "Ver fuente",
+    "imagenAlt": "Tríplex 724 3rd Ave · Watervliet",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "no_verificable",
+    "coleccion": "secundario",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Precio en el mercado de Lofty",
+      "valor": "21,92 USD por participación (27/12/2026)"
+     },
+     {
+      "etiqueta": "Tipo de inmueble",
+      "valor": "Casa con tres viviendas en alquiler"
+     },
+     {
+      "etiqueta": "Valor total declarado",
+      "valor": "236.850 USD"
+     },
+     {
+      "etiqueta": "Deuda del inmueble",
+      "valor": "77.309,52 USD"
+     },
+     {
+      "etiqueta": "Comisiones de Lofty",
+      "valor": "2,5 % al comprar y 3 % al vender"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso; solo venta a otro inversor en el mercado de Lofty"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (se opera con USDL, en la red Algorand)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El precio es el que marcaba el mercado entre inversores de Lofty el 27/12/2026 y cambia: compruébalo antes de operar. No hemos leído el libro de órdenes ni sabemos si hay compradores.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El 27/12/2026 la ficha mostraba un 0 % de rendimiento por alquiler: en ese momento no estaba repartiendo renta.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "En julio de 2026 los socios votaron cambiar de gestor y emitir participaciones nuevas por 10.000 USD: si no pones más dinero, tu parte del inmueble se hace más pequeña. No hemos comprobado si ya se ha hecho.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "La reserva para gastos es de 1.432,75 USD: poca para una casa con una vivienda en obras.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El inmueble tiene una deuda de 77.309,52 USD sobre un valor total declarado de 236.850 USD: si los ingresos no cubren la deuda, los socios son los últimos en cobrar.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Lofty dice en su web que no es un bróker ni un asesor registrado. El 13/11/2026 el regulador de valores del estado de Washington presentó cargos contra ella por vender participaciones sin registrar; es una acusación, no una resolución firme.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Se opera con USDL, una moneda digital de Lofty en la red Algorand; Lofty avisa de que USDL y USDC pueden cambiar de valor. Cobra un 2,5 % al comprar y un 3 % al vender.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Inviertes en un solo inmueble de otro país y en dólares: si no se alquila, pierde valor o baja el dólar, puedes perder parte o todo. Lofty avisa de retenciones fiscales en EE. UU. para los inversores de fuera.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Sociedad de EE. UU. sin registrar. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Participaciones de la sociedad (LLC) dueña de una casa con tres viviendas, dos alquiladas y una vacía en obras según la ficha, en Watervliet (Nueva York), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 27/12/2026 la ficha marcaba 21,92 USD por participación. Según Lofty, cada inmueble lo pone a la venta un tercero, que conserva al menos el 10 %, y ningún inversor puede tener más del 15 % de un inmueble. Qué se adquiere: Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty.",
+    "fuentes": [
+     "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Lofty (Lofty AI, Inc.)"
+     },
+     {
+      "etiqueta": "Entidad que comercializa",
+      "valor": "Lofty AI, Inc. lleva la web y el mercado; dice que no es un bróker ni un asesor registrado. Los inmuebles los ponen a la venta terceros."
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Una sociedad (LLC) de EE. UU. propia de este inmueble"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty."
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (USDL en la red Algorand)"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "724 3rd Ave"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Precio · 27/12/2026",
+      "valor": "$21.92 /share",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
+      "alcance": "Ficha del inmueble en Lofty (09:20 UTC). Es el precio del mercado entre inversores y cambia."
+     },
+     {
+      "etiqueta": "Inversores · 27/12/2026",
+      "valor": "108",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
+      "alcance": "Número que muestra la ficha junto al precio (09:20 UTC)."
+     },
+     {
+      "etiqueta": "Valor total y deuda · consulta 27/12/2026",
+      "valor": "Total Property Value $236,850 … Debt $77,309.52",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
+      "alcance": "Bloque «Offering Details» de la ficha. Cifras declaradas por el vendedor; no las hemos contrastado con un registro."
+     },
+     {
+      "etiqueta": "Rendimiento por alquiler que muestra Lofty · 27/12/2026",
+      "valor": "Avg Rental Yield 0% … Current Rental Yield 0%",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
+      "alcance": "Indicadores de la ficha individual («Avg Rental Yield» y «Current Rental Yield»). Son datos observados ese día, no una previsión ni una promesa."
+     },
+     {
+      "etiqueta": "Qué se adquiere · consulta 27/12/2026",
+      "valor": "Each property on Lofty is held in its own LLC. When you buy shares, you become a fractional member of that LLC",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty."
+     },
+     {
+      "etiqueta": "Comisiones · consulta 27/12/2026",
+      "valor": "A 2.5% fee on share purchases and a 3% fee on share sales.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty. Las órdenes a mercado llevan además un 2,5 % para quien da la contrapartida, según la misma página."
+     },
+     {
+      "etiqueta": "Supervisión · consulta 27/12/2026",
+      "valor": "This site is operated by Lofty AI, Inc., which is not a registered broker-dealer or investment advisor.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
+      "alcance": "Aviso legal al pie de la ficha. Sus términos añaden que no está registrada ante la SEC."
+     },
+     {
+      "etiqueta": "Procedimiento del regulador · consulta 27/12/2026",
+      "valor": "On November 13, 2026, the Washington State Department of Financial Institutions Division of Securities entered a Statement of Charges (S-22-3480-26-SC01) against Lofty AI, Inc..",
+      "fechaDato": "2026-11-13",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+      "alcance": "Regulador de valores del estado de Washington (DFI). Es un pliego de cargos: Lofty puede pedir una vista. No es una resolución firme."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 21,92 USD la participación en reventa (27/12)",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189",
+      "alcance": "Redacción en castellano del precio leído en la ficha el 27/12/2026. Lofty dice que el precio de una participación cambia de un inmueble a otro y suele rondar los 50 USD o menos; lo fija el mercado."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: Lofty dice que admite inversores de fuera de EE. UU. tras verificar su identidad; ningún registro español lo respalda",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.». Sus términos avisan de que sus productos pueden no estar disponibles en cada país. No hemos comprobado el alta desde España."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «There is no minimum holding period. List your shares on the 24/7 exchange at any time, at any price you choose. No redemption windows». No hemos leído el libro de órdenes de este inmueble."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [
+      {
+       "paises": [
+        "*"
+       ],
+       "requisito": "Ser mayor de edad y pasar la verificación de identidad de Lofty; no admite residentes de países sancionados",
+       "requisitoEn": "Be of legal age and pass Lofty’s identity verification; residents of sanctioned countries are not accepted"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.lofty.ai/how-it-works",
+       "titulo": "Lofty · Cómo funciona (quién puede invertir)",
+       "literal": "Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://www.lofty.ai/terms",
+       "titulo": "Lofty · Términos de uso",
+       "literal": "One or more of our Products may not be available or appropriate for use in your jurisdiction.",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Lofty dice que admite inversores de Estados Unidos y de otros países, salvo los residentes en países sancionados, si son mayores de edad y pasan su verificación de identidad. Sus términos avisan de que sus productos pueden no estar disponibles en tu país. Ningún registro español lo respalda.",
+     "notaEn": "Lofty says it accepts investors from the United States and from other countries, except residents of sanctioned countries, if they are of legal age and pass its identity verification. Its terms warn that its products may not be available in your country. No Spanish register backs this.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+     "fuente": {
+      "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+      "url": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+     "fuente": {
+      "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+      "url": "https://www.lofty.ai/how-it-works"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "Desde 21,92 USD la participación (27/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+     {
+      "texto": "Reventa entre inversores en Lofty",
+      "fuente": {
+       "titulo": "Fuente de la ficha · Lofty",
+       "url": "https://www.lofty.ai/property_deal/724-3rd-Ave_Watervliet-NY-12189"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  },
+  {
+   "oferta": {
+    "slug": "lofty-323-e-9th-st-davenport",
+    "tipo": "rendimiento",
+    "titulo": "Vivienda 323 E 9th St · Davenport",
+    "plataformaSlug": "lofty",
+    "plataformaNombre": "Lofty",
+    "categoria": "Inmobiliario",
+    "pais": "US",
+    "resumen": "Participaciones de la sociedad (LLC) dueña de una vivienda unifamiliar de 5 dormitorios reformada, sin hipoteca según la ficha, en Davenport (Iowa), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 27/12/2026 la ficha marcaba 32,80 USD por participación.",
+    "url": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803",
+    "cta": "Ver fuente",
+    "imagenAlt": "Vivienda 323 E 9th St · Davenport",
+    "verificadaEl": "2026-12-27",
+    "vigenciaDias": 15,
+    "permanente": false,
+    "disponibleEs": null,
+    "eu": false,
+    "fueraLadrillo": false,
+    "puntuacion": null,
+    "rentabilidad": null,
+    "precio": null,
+    "estadoRevision": "no_verificable",
+    "coleccion": "secundario",
+    "moneda": "USD",
+    "patrocinada": false,
+    "metricas": [
+     {
+      "etiqueta": "Precio en el mercado de Lofty",
+      "valor": "32,80 USD por participación (27/12/2026)"
+     },
+     {
+      "etiqueta": "Tipo de inmueble",
+      "valor": "Vivienda unifamiliar en alquiler"
+     },
+     {
+      "etiqueta": "Valor total declarado",
+      "valor": "118.300 USD"
+     },
+     {
+      "etiqueta": "Deuda del inmueble",
+      "valor": "Ninguna, según la ficha"
+     },
+     {
+      "etiqueta": "Comisiones de Lofty",
+      "valor": "2,5 % al comprar y 3 % al vender"
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso; solo venta a otro inversor en el mercado de Lofty"
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (se opera con USDL, en la red Algorand)"
+     }
+    ],
+    "avisos": [
+     {
+      "texto": "Referencia editorial gratuita. El proveedor comprueba admisión, condiciones y riesgos; RWAdar no recibe dinero de inversiones.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El precio es el que marcaba el mercado entre inversores de Lofty el 27/12/2026 y cambia: compruébalo antes de operar. No hemos leído el libro de órdenes ni sabemos si hay compradores.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "El 27/12/2026 la ficha mostraba un 0 % de rendimiento por alquiler: en ese momento no estaba repartiendo renta.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "La ficha dice que está alquilada mes a mes por 1.375 USD: el inquilino puede irse con poco aviso, y no hemos comprobado que se cobre.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Lofty dice en su web que no es un bróker ni un asesor registrado. El 13/11/2026 el regulador de valores del estado de Washington presentó cargos contra ella por vender participaciones sin registrar; es una acusación, no una resolución firme.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Se opera con USDL, una moneda digital de Lofty en la red Algorand; Lofty avisa de que USDL y USDC pueden cambiar de valor. Cobra un 2,5 % al comprar y un 3 % al vender.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Inviertes en un solo inmueble de otro país y en dólares: si no se alquila, pierde valor o baja el dólar, puedes perder parte o todo. Lofty avisa de retenciones fiscales en EE. UU. para los inversores de fuera.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     },
+     {
+      "texto": "Sociedad de EE. UU. sin registrar. No tiene folleto ni KID europeos y la CNMV no la supervisa: lo que ofrece se rige por la ley de su país.",
+      "tono": "warn",
+      "esAntiguedad": false,
+      "verificadaEl": "2026-12-27"
+     }
+    ],
+    "fuentesActuales": [
+     "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ]
+   },
+   "documentacion": {
+    "revisadaEl": "2026-12-27",
+    "descripcion": "Participaciones de la sociedad (LLC) dueña de una vivienda unifamiliar de 5 dormitorios reformada, sin hipoteca según la ficha, en Davenport (Iowa), EE. UU. Se compran y se venden entre inversores en el mercado de Lofty; el 27/12/2026 la ficha marcaba 32,80 USD por participación. Según Lofty, cada inmueble lo pone a la venta un tercero, que conserva al menos el 10 %, y ningún inversor puede tener más del 15 % de un inmueble. Qué se adquiere: Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty.",
+    "fuentes": [
+     "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803",
+     "https://www.lofty.ai/how-it-works",
+     "https://www.lofty.ai/terms",
+     "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc"
+    ],
+    "caracteristicas": [
+     {
+      "etiqueta": "Proveedor",
+      "valor": "Lofty (Lofty AI, Inc.)"
+     },
+     {
+      "etiqueta": "Entidad que comercializa",
+      "valor": "Lofty AI, Inc. lleva la web y el mercado; dice que no es un bróker ni un asesor registrado. Los inmuebles los ponen a la venta terceros."
+     },
+     {
+      "etiqueta": "Emisor",
+      "valor": "Una sociedad (LLC) de EE. UU. propia de este inmueble"
+     },
+     {
+      "etiqueta": "Qué se adquiere",
+      "valor": "Participaciones de la sociedad (LLC) dueña del inmueble: tu parte de la renta, voto en las decisiones importantes y la posibilidad de venderlas en el mercado de Lofty."
+     },
+     {
+      "etiqueta": "Moneda",
+      "valor": "USD (USDL en la red Algorand)"
+     },
+     {
+      "etiqueta": "Identificador",
+      "valor": "323 E 9th St"
+     }
+    ],
+    "referencias": [
+     {
+      "etiqueta": "Precio · 27/12/2026",
+      "valor": "$32.80 /share",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803",
+      "alcance": "Ficha del inmueble en Lofty (09:20 UTC). Es el precio del mercado entre inversores y cambia."
+     },
+     {
+      "etiqueta": "Inversores · 27/12/2026",
+      "valor": "149",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803",
+      "alcance": "Número que muestra la ficha junto al precio (09:20 UTC)."
+     },
+     {
+      "etiqueta": "Valor total y deuda · consulta 27/12/2026",
+      "valor": "Total Property Value $118,300 … Debt None",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803",
+      "alcance": "Bloque «Offering Details» de la ficha. Cifras declaradas por el vendedor; no las hemos contrastado con un registro."
+     },
+     {
+      "etiqueta": "Rendimiento por alquiler que muestra Lofty · 27/12/2026",
+      "valor": "Avg Rental Yield 0% … Current Rental Yield 0%",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803",
+      "alcance": "Indicadores de la ficha individual («Avg Rental Yield» y «Current Rental Yield»). Son datos observados ese día, no una previsión ni una promesa."
+     },
+     {
+      "etiqueta": "Qué se adquiere · consulta 27/12/2026",
+      "valor": "Each property on Lofty is held in its own LLC. When you buy shares, you become a fractional member of that LLC",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty."
+     },
+     {
+      "etiqueta": "Comisiones · consulta 27/12/2026",
+      "valor": "A 2.5% fee on share purchases and a 3% fee on share sales.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Página «How it works» de Lofty. Las órdenes a mercado llevan además un 2,5 % para quien da la contrapartida, según la misma página."
+     },
+     {
+      "etiqueta": "Supervisión · consulta 27/12/2026",
+      "valor": "This site is operated by Lofty AI, Inc., which is not a registered broker-dealer or investment advisor.",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803",
+      "alcance": "Aviso legal al pie de la ficha. Sus términos añaden que no está registrada ante la SEC."
+     },
+     {
+      "etiqueta": "Procedimiento del regulador · consulta 27/12/2026",
+      "valor": "On November 13, 2026, the Washington State Department of Financial Institutions Division of Securities entered a Statement of Charges (S-22-3480-26-SC01) against Lofty AI, Inc..",
+      "fechaDato": "2026-11-13",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+      "alcance": "Regulador de valores del estado de Washington (DFI). Es un pliego de cargos: Lofty puede pedir una vista. No es una resolución firme."
+     },
+     {
+      "etiqueta": "Mínimo de inversión",
+      "valor": "Desde 32,80 USD la participación en reventa (27/12)",
+      "fechaDato": "2026-12-27",
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803",
+      "alcance": "Redacción en castellano del precio leído en la ficha el 27/12/2026. Lofty dice que el precio de una participación cambia de un inmueble a otro y suele rondar los 50 USD o menos; lo fija el mercado."
+     },
+     {
+      "etiqueta": "Acceso desde España",
+      "valor": "Sin confirmar: Lofty dice que admite inversores de fuera de EE. UU. tras verificar su identidad; ningún registro español lo respalda",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.». Sus términos avisan de que sus productos pueden no estar disponibles en cada país. No hemos comprobado el alta desde España."
+     },
+     {
+      "etiqueta": "Salida",
+      "valor": "Sin reembolso: vendes a otros inversores en el mercado de Lofty si hay comprador (3 % de comisión)",
+      "fechaDato": null,
+      "fechaConsulta": "2026-12-27",
+      "fuente": "https://www.lofty.ai/how-it-works",
+      "alcance": "Lofty, «How it works»: «There is no minimum holding period. List your shares on the 24/7 exchange at any time, at any price you choose. No redemption windows». No hemos leído el libro de órdenes de este inmueble."
+     }
+    ],
+    "disponibilidad": {
+     "admitidos": [],
+     "excluidos": [],
+     "conRequisitos": [
+      {
+       "paises": [
+        "*"
+       ],
+       "requisito": "Ser mayor de edad y pasar la verificación de identidad de Lofty; no admite residentes de países sancionados",
+       "requisitoEn": "Be of legal age and pass Lofty’s identity verification; residents of sanctioned countries are not accepted"
+      }
+     ],
+     "fuentes": [
+      {
+       "url": "https://www.lofty.ai/how-it-works",
+       "titulo": "Lofty · Cómo funciona (quién puede invertir)",
+       "literal": "Anyone, both US and international investors, except residents of sanctioned countries. You must be 18 or older and complete identity verification.",
+       "consultadaEl": "2026-12-27"
+      },
+      {
+       "url": "https://www.lofty.ai/terms",
+       "titulo": "Lofty · Términos de uso",
+       "literal": "One or more of our Products may not be available or appropriate for use in your jurisdiction.",
+       "consultadaEl": "2026-12-27"
+      }
+     ],
+     "nota": "Lofty dice que admite inversores de Estados Unidos y de otros países, salvo los residentes en países sancionados, si son mayores de edad y pasan su verificación de identidad. Sus términos avisan de que sus productos pueden no estar disponibles en tu país. Ningún registro español lo respalda.",
+     "notaEn": "Lofty says it accepts investors from the United States and from other countries, except residents of sanctioned countries, if they are of legal age and pass its identity verification. Its terms warn that its products may not be available in your country. No Spanish register backs this.",
+     "verificadaEl": "2026-12-27"
+    }
+   },
+   "transparencia": {
+    "verificadaEl": "2026-12-27",
+    "anadidaEl": "2026-12-27",
+    "supervisada": {
+     "cumple": false,
+     "motivo": "Lofty dice en su web que no es un bróker ni un asesor registrado; no tiene licencia de un supervisor del EEE ni está registrada en la CNMV.",
+     "fuente": {
+      "titulo": "Lofty · aviso legal de la ficha («not a registered broker-dealer or investment advisor»)",
+      "url": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "documentoEspana": {
+     "cumple": false,
+     "motivo": "No hay folleto ni KID: son participaciones de una sociedad de EE. UU. que se compran en el mercado de Lofty.",
+     "fuente": {
+      "titulo": "Lofty · Cómo funciona (participaciones de una LLC, sin folleto ni KID)",
+      "url": "https://www.lofty.ai/how-it-works"
+     },
+     "consultadaEl": "2026-12-27"
+    },
+    "minimoCorto": "Desde 32,80 USD la participación (27/12)",
+    "salidaCorta": "Reventa en Lofty, si hay comprador",
+    "puntos": [
+     {
+      "texto": "Reventa entre inversores en Lofty",
+      "fuente": {
+       "titulo": "Fuente de la ficha · Lofty",
+       "url": "https://www.lofty.ai/property_deal/323-E-9th-St_Davenport-IA-52803"
+      }
+     }
+    ]
+   },
+   "editorial": {}
+  }
+ ],
+ "plataformas": [],
+ "retiradas": [
+  {
+   "slug": "tohkn-mmlti1",
+   "url": "https://www.tohkn.com/en/issuances/mmlti1",
+   "literales": [
+    "Placement status Closed"
+   ],
+   "lectura": {
+    "http": 200,
+    "horaUtc": "2026-12-27T09:19:41Z",
+    "archivo": "fuentes/tohkn-mmlti1.txt",
+    "sha256": "4ebb52cde6554f2e4f7dc8724e0029f9803abb095ed4be3d64d330009c2eaa24"
+   },
+   "motivo": "La página de la emisión en TOHKN dice hoy «Placement status Closed»: la colocación está cerrada y ya no se puede entrar."
+  }
+ ],
+ "cierres": {},
+ "cambiosRadar": {},
+ "descartes": {
+  "lunker1d-aria-utila": "LUNKER1D (deuda del mismo proyecto): su primer tramo no se abre hasta que el inmueble esté inscrito; no hay tipo ni plazo confirmados.",
+  "kraken-abra-abrxxpo": "Abra xPO: anunciada para enero de 2027, sin fecha, precio ni mínimo. Se menciona en las noticias, no como ficha.",
+  "reental-madrid-8": "Reental Madrid 8: el documento la deja sin condiciones confirmadas.",
+  "exio-ustnt-y-taikang": "USTNT (EX.IO) y Taikang (EX.IO/OSL): su web bloquea hoy por región. No se elude: sus fichas valen hasta el 31/12.",
+  "liqi-mtbill-dbs-hashkey-jx": "Sus webs respondieron 403 en las últimas lecturas y no se elude: siguen vencidas y sin cifras."
+ },
+ "textosEn": {},
+ "textosEnOfertas": {},
+ "vigilanciaPlataformas": [
+  {
+   "entidad": "EX.IO y OSL (USTNT y Taikang)",
+   "motivo": "EX.IO bloquea hoy por región sus páginas. No se elude: las dos fichas valen hasta el 31/12/2026."
+  },
+  {
+   "entidad": "AMF (Francia)",
+   "motivo": "Su base GECO sigue en mantenimiento hasta el 28/12/2026: lo que solo decía GECO se queda con la fecha en que se comprobó."
+  }
+ ],
+ "noProcedePlataformas": [],
+ "sinCambioPlataformas": []
+}
