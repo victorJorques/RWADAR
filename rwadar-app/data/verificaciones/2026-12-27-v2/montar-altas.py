@@ -29,7 +29,8 @@ assert ON['fecha'] == FECHA
 OFERTAS = ON['ofertas']
 assert [x['oferta']['slug'] for x in OFERTAS] == [
     'stake-us-healthcare-assets-stk-gfh-hcf5', 'spiko-cash-carry-usd', 'spiko-cash-carry-eur', 'tohkn-sezaa-senderos-zacatecoluca', 'tohkn-sezab-senderos-zacatecoluca',
-    'monetae-lunker1i-aria-utila', 'monetae-hencorp-opportunity-token', 'alterna-kasumigaseki-osaka-hotel-2027', 'kraken-virgo-vrgoxpo',
+    'monetae-lunker1i-aria-utila', 'monetae-hencorp-opportunity-token'] + [
+    'alterna-kasumigaseki-osaka-hotel-2027', 'kraken-virgo-vrgoxpo',
     'lofty-tepuy-juan-dolio-102b', 'lofty-84-madison-ave-albany', 'lofty-724-3rd-ave-watervliet', 'lofty-323-e-9th-st-davenport']
 LM = next(l for l in LECT.values() if l['url'] == 'https://www.tohkn.com/en/issuances/mmlti1' and l['http'] == 200)
 prueba = lambda l: {'http': 200, 'horaUtc': l['horaUtc'], 'archivo': l['archivo'], 'sha256': l['sha256']}

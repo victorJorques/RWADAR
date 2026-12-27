@@ -345,7 +345,8 @@ for (const o of escaparate.ofertas) {
   if (slugsAct.includes(o.slug)) assert.equal(hasta, CIERRES[o.slug] || masDias(FECHA, 15), `${o.slug}: releída hoy, vale 15 días o hasta su cierre`);
 }
 const ULTIMO = escaparate.ofertas.filter(o => !VENCIDAS.includes(o.slug)).map(o => masDias(o.verificadaEl, o.vigenciaDias)).sort()[0];
-assert.deepEqual(slugsO, ['stake-us-healthcare-assets-stk-gfh-hcf5', 'spiko-cash-carry-usd', 'spiko-cash-carry-eur', 'tohkn-sezaa-senderos-zacatecoluca', 'tohkn-sezab-senderos-zacatecoluca', 'monetae-lunker1i-aria-utila', 'monetae-hencorp-opportunity-token', 'alterna-kasumigaseki-osaka-hotel-2027', 'kraken-virgo-vrgoxpo', 'lofty-tepuy-juan-dolio-102b', 'lofty-84-madison-ave-albany', 'lofty-724-3rd-ave-watervliet', 'lofty-323-e-9th-st-davenport'], 'las 13 ofertas nuevas');
+assert.deepEqual(slugsO, ['stake-us-healthcare-assets-stk-gfh-hcf5', 'spiko-cash-carry-usd', 'spiko-cash-carry-eur', 'tohkn-sezaa-senderos-zacatecoluca', 'tohkn-sezab-senderos-zacatecoluca', 'monetae-lunker1i-aria-utila', 'monetae-hencorp-opportunity-token']
+  .concat(['alterna-kasumigaseki-osaka-hotel-2027', 'kraken-virgo-vrgoxpo', 'lofty-tepuy-juan-dolio-102b', 'lofty-84-madison-ave-albany', 'lofty-724-3rd-ave-watervliet', 'lofty-323-e-9th-st-davenport']), 'las 13 ofertas nuevas');
 assert.deepEqual(slugsP, [], 'ninguna plataforma nueva hoy');
 assert.deepEqual([CAMBIOS_RADAR.cifrasDelDia, CAMBIOS_RADAR.retoques, CAMBIOS_RADAR.porFuentesRetiradas], [[], [], []]);
 assert.deepEqual([[...CAMBIADAS], RADAR_CAMBIA], [[], false], 'el radar no cambia hoy');
@@ -474,7 +475,7 @@ end $publico_comprobar$;
 const cuentaEn = (tabla, slugs, join) => !slugs.length ? '' : join
   ? `\n    or (select count(*) from rwadar_catalogo.plataformas c join public.plataformas p on p.id = c.plataforma_id
       where c.revision_id = v and p.slug in (${slugs.map(q).join(', ')})) <> ${slugs.length}`
-  : `\n    or (select count(*) from rwadar_catalogo.ofertas where revision_id = v and slug in (${slugs.map(q).join(', ')})) <> ${slugs.length}`;
+  : `\n    or (select count(*) from rwadar_catalogo.ofertas where revision_id = v and slug in (${[...slugs].sort((x, y) => x.endsWith('-token') - y.endsWith('-token')).map(q).join(', ')})) <> ${slugs.length}`;
 const resumenRef = RESUMEN;
 const aprobar = `do $aprobar$
 declare v uuid := '${nueva.revisionId}';

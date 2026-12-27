@@ -1,10 +1,10 @@
 {
   "tipo": "ensayo_local_pglite",
-  "ejecutadoEl": "2026-12-27T09:40:57.784Z",
+  "ejecutadoEl": "2026-12-27T09:57:46.504Z",
   "etiqueta": "2026-12-27",
   "revisionAnterior": "fed7eaee-c363-a551-0026-1eb0cdb93c09",
   "revisionNueva": "5fd96d24-8a45-99ff-ad2b-74aa328b21c4",
-  "sha256AplicarYAprobar": "ea020f4dd8e6ef234598aace762025a03968720b7920a7cf188e1bb43b829222",
+  "sha256AplicarYAprobar": "853d19d8815cba08e801d5cb59db0c88dcd34986bd0fe741877eebea1cded82d",
   "pruebas": [
     "inventario: una transacción serializable; guarda (publicada fed7eaee con su huella fed7eaeec363…, catálogo no retirado, no antes del 27/12 ni después del 31/12 (día de España: la primera ficha que caduca), destino sin otra identidad); en public.* no se escribe nada; en rwadar_catalogo, 2153 inserts idempotentes de la revisión nueva (188 plataformas, 94 ofertas, 432 fuentes); Cartagena 16, fuera; las 35 ofertas no releídas, con su sentencia de la 2026-12-24; las 46 releídas, con la de hoy; sin borrados, sin DDL y sin current_date",
     "cadena de producción (seed antes de ARTEX + 64 lotes, del 2026-10-22 a la 2026-12-24): la publicada es la fed7eaee",
