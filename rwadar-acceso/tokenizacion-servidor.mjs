@@ -42,7 +42,7 @@ function entradaValida(e) {
    mitad? La misma regla que foto-diaria.mjs. El 14/12 y el 27/12/2026 CoinGecko dejó a cero el crédito privado y el total
    en directo pasó de 53.317 a 23.240 millones: una caída que no existía. Esa lectura no se enseña: sale la última foto
    completa, con su fecha. */
-export function lecturaIncompleta(foto, historico) {
+function lecturaIncompleta(foto, historico) {
   const anterior = foto && historico.fotos.filter(f => f.fecha < foto.fecha).at(-1);
   if (!anterior) return false;
   return Object.keys(anterior.tipos).some(clave => !foto.tipos[clave]) || foto.total.valor < anterior.total.valor / 2;
